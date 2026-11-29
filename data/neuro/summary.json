@@ -132,18 +132,18 @@
       "prof": "봉정빈",
       "items": [
         {
-          "title": "두통 종류별 비교 — 일차성(편두통·긴장형·군발)·이차성(RCVS·SIH·IIH·SAH 등) (원인·검사·치료)",
+          "title": "두통 종류별 비교 — 일차성(편두통·긴장형·군발)·이차성(RCVS·SIH·IIH) (원인·검사·치료)",
           "html": "summary/bong-headache-types.html",
           "img": "summary/bong-headache-types.jpg",
           "pdf": "summary/bong-headache-types.pdf",
-          "src": "26 학습부 22번 · 두통 (⭐ = 26Pま, ま = 기출 연도, 그림은 강의 슬라이드, 강의에 없는 검사·치료는 일반 지식으로 표시)"
+          "src": "26 학습부 22번 · 두통 (⭐ = 26Pま 중심, 26P가 아닌 내용은 간단히, 그림은 강의 슬라이드, 강의에 없는 검사·치료는 일반 지식으로 표시)"
         },
         {
-          "title": "어지럼증 종류별 비교 — 말초성(전정신경염·메니에르·BPPV)·중추성(뇌간·소뇌 경색 등) (원인·검사·치료)",
+          "title": "어지럼증 종류별 비교 — 말초성(전정신경염·메니에르·BPPV)·중추성 (원인·검사·치료)",
           "html": "summary/bong-vertigo-types.html",
           "img": "summary/bong-vertigo-types.jpg",
           "pdf": "summary/bong-vertigo-types.pdf",
-          "src": "26 학습부 22번 · 현훈 (⭐ = 26Pま, ま = 기출 연도, 그림은 강의 슬라이드, 강의에 없는 치료는 일반 지식으로 표시)"
+          "src": "26 학습부 22번 · 현훈 (⭐ = 26Pま 중심, 26P가 아닌 내용은 간단히)"
         }
       ]
     }
