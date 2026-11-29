@@ -97,7 +97,7 @@ def main():
                                   E=f"{q['year']}년 {q['num']}번 문항과 같은 주제입니다. 복원 자료에 이 문항의 해설은 따로 없어 정답만 실었습니다. 같은 주제 해설: {e[:400]}"))
     seen, uniq = {}, []
     for it in items:
-        k = (it['year'], it['num'])
+        k = (it['year'], it.get('q', 1), it['num'])
         if k in seen:
             if seen[k].get('rel') is True and it.get('rel') is not True:
                 uniq[uniq.index(seen[k])] = it; seen[k] = it
