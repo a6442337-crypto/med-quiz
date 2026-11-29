@@ -124,7 +124,7 @@ def main():
     gorder = {name: i for c in CH for i, (name, _, _) in enumerate(c['groups'])}
     past = []
     for g in groups:
-        h = g[0]; keys = [f"{x['year'] % 100:02d}-{x['num']:02d}" for x in g]
+        h = g[0]; keys = [f"{x['year'] % 100:02d}-{'2Q-' if x.get('q') == 2 else ''}{x['num']:02d}" for x in g]
         N = h.get('note', '')
         if len({tuple(n(o) for o in x['opts']) for x in g}) > 1:
             N = (N + ' · ' if N else '') + '연도별 선지 순서가 달라 원래 번호는 ' + ', '.join(f"{x['year']} ⇒ {CIR[x['a']]}" for x in g)
