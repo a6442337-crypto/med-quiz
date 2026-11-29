@@ -82,7 +82,7 @@ def check(slug):
         if len(set(sprofs)) != len(sprofs): errs.append(f'{slug}: summary.json에 같은 교수가 두 번 있음')
         for p in set(sprofs) - {c['prof'] for c in chs.values()}:
             errs.append(f'{slug}: summary.json의 교수 {p}는 파트에 없음(표시 안 됨)')
-        for p in summary.get('profs', []):
+        for p in summary.get('profs', []) + [{'prof': '총정리', 'items': summary.get('total', [])}]:
             for x in p.get('items', []):
                 if not str(x.get('title', '')).strip(): errs.append(f"{slug}: 요약자료({p.get('prof')}) 제목 없음")
                 if not x.get('html') and not x.get('img'): errs.append(f"{slug}: 요약자료({x.get('title')}) html·img 둘 다 없음")

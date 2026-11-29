@@ -95,7 +95,7 @@ def build_subject(slug):
     pdf_link = f'<a class="pdf" href="{html.escape(pdf.name)}" download>문제집 PDF</a>' if pdf.exists() else ''
     sm = R / 'data' / slug / 'summary.json'  # 교수님별 요약자료 (선택, 별도 페이지 <slug>/summary.html)
     summary = json.loads(sm.read_text()) if sm.exists() else None
-    if summary and any(p.get('items') for p in summary.get('profs', [])):
+    if summary and (any(p.get('items') for p in summary.get('profs', [])) or summary.get('total')):
         pdf_link = '<a class="pdf" href="summary.html">요약자료</a>' + pdf_link  # 요약자료 버튼을 맨 앞에
     for ex in meta.get('extra_pdfs', []):  # 추가 PDF(예: 주관식 예상 문제집) — <slug>/extra/ 에 둔다(pdf.py가 <slug>/*.pdf를 지우므로)
         if (R / slug / ex['file']).exists():
@@ -114,10 +114,10 @@ def build_subject(slug):
     (R / slug / 'index.html').write_text(page)
     sp = R / slug / 'summary.html'
     if summary:
-        for pr in summary.get('profs', []):  # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다
-            for it in pr.get('items', []):
-                if it.get('html'):
-                    it['body'] = (R / 'data' / slug / it['html']).read_text()
+        # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다 (교수님별 items + 총정리 total)
+        for it in [i for pr in summary.get('profs', []) for i in pr.get('items', [])] + summary.get('total', []):
+            if it.get('html'):
+                it['body'] = (R / 'data' / slug / it['html']).read_text()
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary},
                            ensure_ascii=False).replace('</', '<\\/')
         sp.write_text((R / 'src/summary.html').read_text()
