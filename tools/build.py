@@ -121,7 +121,8 @@ def build_subject(slug):
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch']}, 'summary': summary},
                            ensure_ascii=False).replace('</', '<\\/')
         sp.write_text((R / 'src/summary.html').read_text()
-                      .replace('__NAME__', html.escape(meta['name'])).replace('__DATA__', sdata))
+                      .replace('__NAME__', html.escape(meta['name'])).replace('__DATA__', sdata)
+                      .replace('__PDF__', pdf_link.replace('class="pdf" href="summary.html"', 'class="pdf on" href="summary.html"', 1)))
     elif sp.exists():
         sp.unlink()
     card = {'slug': slug, 'name': meta['name'], 'past': len(past), 'var': len(var), 'years': years,
