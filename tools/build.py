@@ -100,8 +100,7 @@ def build_subject(slug):
     for ex in meta.get('extra_pdfs', []):  # 추가 PDF(예: 주관식 예상 문제집) — <slug>/extra/ 에 둔다(pdf.py가 <slug>/*.pdf를 지우므로)
         if (R / slug / ex['file']).exists():
             pdf_link += f'<a class="pdf" href="{html.escape(ex["file"])}" download>{html.escape(ex["label"])}</a>'
-    if pdf_link:
-        pdf_link = f'<div class="links">{pdf_link}</div>'
+    # 링크는 과목 페이지 상단 탭 줄(nav.tabs)에 그대로 들어간다
     gen = R / 'data' / slug / 'gen.js'
     tr = R / 'data' / slug / 'trends.json'  # 과목·교수님별 경향 분석 (선택, 페이지 맨 아래에 표시)
     trends = json.loads(tr.read_text()) if tr.exists() else None
