@@ -118,7 +118,7 @@ def build_subject(slug):
             for it in pr.get('items', []):
                 if it.get('html'):
                     it['body'] = (R / 'data' / slug / it['html']).read_text()
-        sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch']}, 'summary': summary},
+        sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary},
                            ensure_ascii=False).replace('</', '<\\/')
         sp.write_text((R / 'src/summary.html').read_text()
                       .replace('__NAME__', html.escape(meta['name'])).replace('__DATA__', sdata)
