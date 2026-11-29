@@ -8,6 +8,7 @@ a{color:inherit}
 .w{max-width:1140px;margin:0 auto;padding:0 16px}
 .gh{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.gh .r1{height:56px;display:flex;align-items:center;gap:10px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--pri);text-decoration:none;white-space:nowrap}.crumb{color:#C9CDD6}.sn{font-size:16px;white-space:nowrap}
+.dd{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:#FFF1E0;color:#9A4A00;white-space:nowrap}.dd:empty{display:none}.dd.past{background:#F0F2F6;color:var(--mute)}
 .gh .home{margin-left:auto;font-size:13px;font-weight:600;color:#3D4150;border:1px solid #E1E4EA;border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
 .tabs{display:flex;gap:26px;overflow-x:auto;font-size:15px}.tabs a{height:46px;display:flex;align-items:center;border-bottom:2px solid transparent;color:#4A4D55;font-weight:500;text-decoration:none;white-space:nowrap}.tabs a.on{border-color:var(--pri);color:var(--pri);font-weight:700}
 .tabs a.pdf{color:var(--mute)}.tabs a.pdf.on{color:var(--pri)}
@@ -50,13 +51,15 @@ figure img{display:block;width:100%;height:auto;border:1px solid var(--line);bor
 figcaption{font-size:12px;color:var(--mute);margin-top:4px}
 .empty{color:var(--mute);font-size:13.5px}
 </style></head><body>
-<header class="gh"><div class="w"><div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><a class="home" href="../">과목 바꾸기</a></div>
+<header class="gh"><div class="w"><div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><span class="dd" id="dd"></span><a class="home" href="../">과목 바꾸기</a></div>
 <nav class="tabs" aria-label="메뉴"><a href="./#study">문제 풀기</a><a href="./#exam">시험보기</a><a href="./#note">마이노트</a><a href="./#trend">경향 분석</a>__PDF__</nav></div></header>
 <main id="app"></main>
 <div id="zv" role="dialog" aria-label="표 크게 보기"><div class="bar"><span class="t"></span><button data-z="out" aria-label="축소">−</button><button data-z="in" aria-label="확대">+</button><button data-z="fit">맞춤</button><button data-z="close">닫기</button></div><div class="vp"><div class="pg"></div></div></div>
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent),M=D.meta,S=D.summary||{};
+/* 시험일 D-day (과목 페이지와 같은 표시) */
+(()=>{if(!M.exam)return;const t=new Date();t.setHours(0,0,0,0);const d=Math.round((new Date(M.exam+'T00:00:00')-t)/864e5);const e=document.getElementById('dd');e.textContent=d>0?`D-${d}`:d===0?'D-day':'시험 끝';if(d<0)e.classList.add('past')})();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* 교수님 순서는 퀴즈의 파트 순서를 따른다 */
 const byP=Object.fromEntries((S.profs||[]).map(p=>[p.prof,p]));
