@@ -1,5 +1,17 @@
 {
- "status": "skipped",
+ "status": "done",
  "note": "자동화 시작(2026-11-16) 전에 시작한 과목",
- "updated": "2026-11-16"
+ "updated": "2026-11-29",
+ "verified": true,
+ "level": "검안",
+ "years": [
+  2025,
+  2023,
+  2022,
+  2021,
+  2020
+ ],
+ "missing_years": [
+  2024
+ ]
 }
