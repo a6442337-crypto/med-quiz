@@ -97,7 +97,7 @@ def main():
                                   E=f"{q['year']}년 {q['num']}번 문항과 같은 주제입니다. 복원 자료에 이 문항의 해설은 따로 없어 정답만 실었습니다. 같은 주제 해설: {e[:400]}"))
     seen, uniq = {}, []
     for it in items:
-        k = (it['year'], it['num'])
+        k = (it['year'], it.get('q', 1), it['num'])
         if k in seen:
             if seen[k].get('rel') is True and it.get('rel') is not True:
                 uniq[uniq.index(seen[k])] = it; seen[k] = it
@@ -124,7 +124,7 @@ def main():
     gorder = {name: i for c in CH for i, (name, _, _) in enumerate(c['groups'])}
     past = []
     for g in groups:
-        h = g[0]; keys = [f"{x['year'] % 100:02d}-{x['num']:02d}" for x in g]
+        h = g[0]; keys = [f"{x['year'] % 100:02d}-{'2Q-' if x.get('q') == 2 else ''}{x['num']:02d}" for x in g]
         N = h.get('note', '')
         if len({tuple(n(o) for o in x['opts']) for x in g}) > 1:
             N = (N + ' · ' if N else '') + '연도별 선지 순서가 달라 원래 번호는 ' + ', '.join(f"{x['year']} ⇒ {CIR[x['a']]}" for x in g)

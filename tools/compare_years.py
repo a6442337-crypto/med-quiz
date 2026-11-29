@@ -58,7 +58,7 @@ def main():
                 continue
             _, s, o, r = best
             c = 'R' if s > 0.85 and o >= 0.8 and ans_text(q) == ans_text(r) else ('m' if s >= 0.5 or o >= 0.5 else 'M')
-            pairs.append(dict(c=c, y=q['year'], n=q['num'], ry=r['year'], rn=r['num'], s=round(s, 2), o=round(o, 2)))
+            pairs.append(dict(c=c, y=q['year'], n=('2Q-' if q.get('q') == 2 else '') + f"{q['num']:02d}", ry=r['year'], rn=('2Q-' if r.get('q') == 2 else '') + f"{r['num']:02d}", s=round(s, 2), o=round(o, 2)))
         cnt = collections.Counter(x['c'] for x in pairs); t = len(pairs)
         mode = 'minor' if t < 2 else 'repeat' if cnt['R'] >= 0.6 * t else 'major' if cnt['M'] >= 0.4 * t else 'minor'
         res[p] = dict(mode=mode, cnt=dict(cnt), pairs=pairs)
