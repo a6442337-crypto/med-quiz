@@ -48,6 +48,12 @@ body.zv-open{overflow:hidden}
 .sheet table.wide{min-width:900px}.sheet td.loc{background:#eef2f8;font-weight:700}.sheet td.loc small{display:block;font-weight:400;color:var(--mute)}
 .sheet td.muted{color:var(--mute);vertical-align:middle}.sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px}.sheet figure.fr figcaption{font-size:11px;margin-top:2px}
 .sheet .note{padding:8px 10px;font-size:13.5px}.sheet .note b{color:var(--ink)}.sheet .note ul{margin:4px 0 0;padding-left:20px}
+.sheet table.w6{min-width:1200px}
+.sheet table.total b{color:inherit}.sheet .wang{color:#c4161c;font-weight:800}
+.sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:#c4161c;border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
+.sheet table.total tr.grp td{background:#e3e9f3;color:#2f4a6d;font-weight:800;font-size:13.5px}
+.sheet table.total td.pt{background:#fff8ec}.sheet table.total td.name figure{margin:6px 0 0}.sheet table.total td.name figure img{max-height:110px;width:auto;max-width:100%}.sheet table.total tr{break-inside:avoid}.sheet table.total td.name figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
+.sm+.sm{margin-top:14px}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 figcaption{font-size:12px;color:var(--mute);margin-top:4px}
 .empty{color:var(--mute);font-size:13.5px}
@@ -72,7 +78,9 @@ const fig=x=>{const dl=[x.pdf&&`<a href="${esc(x.pdf)}" download>PDF 받기</a>`
 const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
 document.getElementById('app').innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
-${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`;
+${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
++((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>
+${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'');
 /* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ── */
 const designW=t=>{const m=parseFloat(getComputedStyle(t).minWidth);return m>0?m:900};
 function fitAll(){document.querySelectorAll('#app .sheet').forEach(sh=>{
