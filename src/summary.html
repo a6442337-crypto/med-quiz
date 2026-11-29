@@ -2,17 +2,23 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>__NAME__ 요약자료</title>
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--ink:#1f2633;--mute:#6b7385;--line:#e3e6ee;--pri:#1d3c6e}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;font-size:15px;line-height:1.6}
-header{background:var(--pri);color:#fff;padding:14px 18px}header h1{font-size:18px;margin:0}header p{margin:2px 0 0;font-size:12.5px;opacity:.8}
-.back{color:#fff;opacity:.8;font-size:12.5px;text-decoration:none}.back:hover{opacity:1}
-main{max-width:1140px;margin:0 auto;padding:16px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
-.sm h2{font-size:16px;margin:0 0 4px;color:var(--pri)}.sm .src{font-size:12px;color:var(--mute);margin-bottom:8px}
-.sm details{border-top:1px solid var(--line);padding:8px 0}.sm summary{cursor:pointer;font-weight:500;font-size:14px}
+:root{--bg:#fff;--card:#fff;--ink:#171719;--mute:#5A5D66;--line:#E6E8EE;--pri:#1E5EEB}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,'Pretendard Variable','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;font-size:15px;line-height:1.6;letter-spacing:-.01em}
+a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 16px}
+.gh{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.gh .r1{height:56px;display:flex;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--pri);text-decoration:none;white-space:nowrap}.crumb{color:#C9CDD6}.sn{font-size:16px;white-space:nowrap}
+.gh .home{margin-left:auto;font-size:13px;font-weight:600;color:#3D4150;border:1px solid #E1E4EA;border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+.tabs{display:flex;gap:26px;overflow-x:auto;font-size:15px}.tabs a{height:46px;display:flex;align-items:center;border-bottom:2px solid transparent;color:#4A4D55;font-weight:500;text-decoration:none;white-space:nowrap}.tabs a.on{border-color:var(--pri);color:var(--pri);font-weight:700}
+@media(max-width:600px){.gh .sn,.gh .crumb{display:none}.tabs{gap:18px;font-size:14px}}
+.panel h1{font-size:22px;margin:4px 0 2px}
+main{max-width:1140px;margin:0 auto;padding:20px 16px 48px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:14px}
+.sm h2{font-size:18px;margin:0 0 4px;color:var(--ink);font-weight:800}.sm .src{font-size:12px;color:var(--mute);margin-bottom:8px}
+.sm details{border-top:1px solid var(--line);padding:12px 0}.sm summary{cursor:pointer;font-weight:700;font-size:15px}
 .sm summary small{color:var(--mute);font-weight:400}
 figure{margin:12px 0 18px}figure h3{font-size:14px;margin:0 0 6px}
-figure .dl{display:flex;gap:6px;margin:0 0 8px}figure .dl a{font-size:12px;color:var(--pri);border:1px solid var(--pri);border-radius:6px;padding:2px 9px;text-decoration:none}
+figure .dl{display:flex;gap:6px;margin:0 0 8px}figure .dl a{font-size:12.5px;font-weight:600;color:#1748B8;background:#EEF3FF;border-radius:8px;padding:4px 10px;text-decoration:none}
 .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
 /* 좁은 화면: 표를 원래 너비로 그린 뒤 화면 너비에 맞게 통째로 줄인다(zoom). 글자라서 확대해도 선명하다 */
 .sheet.fit{cursor:zoom-in}.sheet.fit .inner{transform-origin:0 0}
@@ -21,7 +27,7 @@ figure .dl{display:flex;gap:6px;margin:0 0 8px}figure .dl a{font-size:12px;color
 /* 크게 보기: 전체 화면에서 두 손가락 확대·끌어서 이동 */
 #zv{position:fixed;inset:0;z-index:50;background:#fff;display:none;flex-direction:column}
 #zv.on{display:flex}
-#zv .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:var(--pri);color:#fff;font-size:13px}
+#zv .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#1B2133;color:#fff;font-size:13px}
 #zv .bar .t{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #zv .bar button{font:inherit;font-size:13px;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:6px;padding:5px 10px;min-width:36px}
 #zv .vp{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;background:#eef0f4;overscroll-behavior:contain}
@@ -43,7 +49,8 @@ figure img{display:block;width:100%;height:auto;border:1px solid var(--line);bor
 figcaption{font-size:12px;color:var(--mute);margin-top:4px}
 .empty{color:var(--mute);font-size:13.5px}
 </style></head><body>
-<header><a class="back" href="./">← __NAME__ 기출 퀴즈로</a><h1>__NAME__ 요약자료</h1><p>교수님별 정리표</p></header>
+<header class="gh"><div class="w"><div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><a class="home" href="../">과목 바꾸기</a></div>
+<nav class="tabs" aria-label="메뉴"><a href="./#study">문제 풀기</a><a href="./#exam">시험보기</a><a href="./#note">마이노트</a><a href="./#trend">경향 분석</a><a href="summary.html" class="on">요약자료</a></nav></div></header>
 <main id="app"></main>
 <div id="zv" role="dialog" aria-label="표 크게 보기"><div class="bar"><span class="t"></span><button data-z="out" aria-label="축소">−</button><button data-z="in" aria-label="확대">+</button><button data-z="fit">맞춤</button><button data-z="close">닫기</button></div><div class="vp"><div class="pg"></div></div></div>
 <script id="data" type="application/json">__DATA__</script>
