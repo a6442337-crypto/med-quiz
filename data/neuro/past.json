@@ -2694,8 +2694,10 @@
 "A": "③",
 "E": "26년 강의(시각 경로·PCA/MCA 시야 장애): 갑자기 생긴 양안 시야 장애는 뇌졸중을 의심한다. optic chiasm 뒤 병변은 반대쪽 시야 결손을 만들고, optic radiation이 지나는 parietal 병변은 quadrantanopia, occipital 병변은 hemianopia(macular sparing)를 일으킨다. 시야검사의 오른쪽 하사분맹은 왼쪽 마루엽 병변이다(③). 관자엽 병변은 상사분맹, 오른쪽 병변은 왼쪽 시야 결손을 만든다.",
 "B": "26 학습부 04번(검안) · 뇌혈관질환 1",
-"N": "그림(시야검사)은 원본 파일에서 가져오지 못함",
-"img": [],
+"N": "",
+"img": [
+"figs/23-64.jpg"
+],
 "v": false,
 "y": [
 2023
@@ -2723,8 +2725,10 @@
 "A": "②",
 "E": "26년 강의(INO): 옆을 볼 때 한쪽 눈이 안쪽으로 모이지 않고 반대쪽 눈에 외전 안진이 생기는 핵간안근마비(INO)다. 다리뇌(pons) 뒤쪽의 내측세로다발(MLF)이 손상되어 CN VI 핵의 신호가 반대쪽 CN III 핵으로 전달되지 않으며, 작은 경색으로도 복시가 생긴다(②). 학생들이 많이 고른 중뇌 병변이면 CN III 자체가 마비되어 눈이 외하방으로 치우친다. (정답률 71%)",
 "B": "26 학습부 05번(검안) · 뇌혈관질환 2",
-"N": "그림(안구 운동)은 원본 파일에서 가져오지 못함",
-"img": [],
+"N": "",
+"img": [
+"figs/23-65.jpg"
+],
 "v": false,
 "y": [
 2023
@@ -3962,7 +3966,8 @@
 "anterior temporal lobectomy",
 "vagus nerve stimulation",
 "corpus callosotomy",
-"hemispherectomy ➄ Gamma knife surgery"
+"hemispherectomy",
+"Gamma knife surgery"
 ],
 "a": 0,
 "A": "①",
