@@ -14,6 +14,7 @@ CIR = '①②③④⑤⑥⑦'
 MODE = {'repeat': '반복 출제', 'minor': '소폭 변형', 'major': '대폭 변형'}
 LV = {'minor': '소폭', 'major': '대폭'}
 e = html.escape
+RESOLVED = False  # meta.answer_basis == '교과서' → 미검증 문항도 복원 답이 아니라 교과서로 다시 푼 답
 
 
 def ytag(k):
@@ -44,6 +45,8 @@ def q_html(n, x, by_id):
     extra = ''
     if x.get('ok') is False and x.get('pred'):
         extra += '<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>'
+    elif x.get('ok') is False and RESOLVED:
+        extra += '<div class="note">※ 미검증: 복원 답을 그대로 싣지 않고 교과서·일반 의학 지식으로 다시 푼 답입니다. 26 학습부와는 아직 대조하지 않았습니다.</div>'
     elif x.get('ok') is False:
         extra += '<div class="note">※ 미검증: 2026년 강의 자료가 아직 없어 복원 해설의 답을 실었습니다.</div>'
     elif x.get('vb') == '초안':
@@ -63,7 +66,9 @@ def q_html(n, x, by_id):
 
 
 def render(slug):
+    global RESOLVED
     meta, qs = load_subject(slug)
+    RESOLVED = meta.get('answer_basis') == '교과서'
     for x in qs:
         x['_slug'] = slug
     by_id = {x['id']: x for x in qs}
@@ -88,7 +93,7 @@ def render(slug):
               '검증': ''}[label]
         out.append('<div class="principle"><b>정답 표기 원칙</b>: 복원 해설의 답을 그대로 따르지 않고, 2026년 강의 내용으로 다시 풀어 정답을 정했습니다. 복원 해설의 답과 다른 문항은 <span class="red">빨간 ※</span>로 표시했습니다.' + lv + '</div>')
     else:
-        out.append('<div class="principle"><b>정답 표기 원칙</b>: <span class="red">미검증판</span> — 2026년 강의 자료가 아직 없어 복원 해설의 답을 실었습니다(문항마다 <b>미검증</b> 표시). 강의 자료가 올라오면 다시 검증해 새 판을 올립니다.</div>')
+        out.append('<div class="principle"><b>정답 표기 원칙</b>: <span class="red">미검증판</span> — ' + ('2026년 강의 자료가 아직 없어, 복원 해설의 답을 그대로 따르지 않고 교과서·일반 의학 지식으로 모든 문항을 다시 풀어 정답과 해설을 정했습니다. 복원 해설의 답과 다른 문항은 <span class="red">빨간 ※</span>로 표시했습니다' if RESOLVED else '2026년 강의 자료가 아직 없어 복원 해설의 답을 실었습니다') + '(문항마다 <b>미검증</b> 표시). 강의 자료가 올라오면 다시 검증해 새 판을 올립니다.</div>')
     out.append(f'<table class="parts"><tr><th>파트</th><th>2026 담당</th><th>문항</th></tr>{rows}</table>')
     if notes:
         out.append(f'<div class="band">일러두기</div><ul class="notes">{notes}</ul>')
