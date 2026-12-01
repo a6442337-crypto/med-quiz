@@ -108,11 +108,11 @@ def build_subject(slug):
     mock = mockplan.plan(slug, meta, qs)  # meta.mock이 있으면 모의시험 출제 계획(tools/mock.py)
     na = ask_index.build(slug)  # 학습부 Q&A 색인(data/<slug>/ask/ → <slug>/ask/), 없으면 None
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask},
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
-            .replace('__GEN__', gen.read_text() if gen.exists() else GEN_STUB).replace('__DATA__', data))
+            .replace('__SYNCV__', hashlib.sha1((R / 'src/sync.js').read_bytes()).hexdigest()[:8]).replace('__GEN__', gen.read_text() if gen.exists() else GEN_STUB).replace('__DATA__', data))
     (R / slug).mkdir(exist_ok=True)
     (R / slug / 'index.html').write_text(page)
     sp = R / slug / 'summary.html'
@@ -161,9 +161,11 @@ def build_ask_assets():
     (R / 'assets').mkdir(exist_ok=True)
     core = (R / 'src/ask-core.js').read_text()
     (R / 'assets/ask-core.js').write_text(core)
+    (R / 'assets/sync.js').write_text((R / 'src/sync.js').read_text())
     (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text().replace("from './ask-core.js'", f"from './ask-core.js?v={ask_ver()}'"))
     w = (R / 'cloudflare/ask-worker.js').read_text()
     w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')
+    w = w.replace("import { notes } from './notes.js';", '// ── cloudflare/notes.js (build.py가 붙여 넣음) ──\n' + (R / 'cloudflare/notes.js').read_text().replace('export async function', 'async function') + '// ── 끝 ──')
     (R / 'cloudflare/ask-worker.bundle.js').write_text('// 자동 생성(tools/build.py) — 대시보드에 붙여 넣는 한 파일 버전. 고칠 때는 ask-worker.js·src/ask-core.js를 고친다.\n' + w)
 
 

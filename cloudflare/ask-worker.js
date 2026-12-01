@@ -4,14 +4,15 @@
 // 비밀값(wrangler secret put): GEMINI_KEY (필수), GROQ_KEY · OPENROUTER_KEY (선택, 예비)
 // 배포 방법은 cloudflare/README.md
 import { search } from '../src/ask-core.js';
+import { notes } from './notes.js';
 
 const LIMIT = { win: 10 * 60e3, n: 15, day: 80 };   // IP당 10분 15회 · 하루 80회 (Worker 인스턴스별, 최선 노력)
 const seen = new Map();
 const files = new Map();                           // 인스턴스 메모리 캐시 (색인 파일)
 
-function limited(ip) {
+function limited(ip, n = LIMIT.n) {
   const now = Date.now(), a = (seen.get(ip) || []).filter(t => now - t < 864e5);
-  if (a.filter(t => now - t < LIMIT.win).length >= LIMIT.n || a.length >= LIMIT.day) return true;
+  if (a.filter(t => now - t < LIMIT.win).length >= n || a.length >= Math.max(LIMIT.day, n * 20)) return true;
   a.push(now); seen.set(ip, a);
   if (seen.size > 5000) seen.clear();
   return false;
@@ -159,13 +160,18 @@ export default {
     const origin = req.headers.get('origin') || '';
     const allow = (env.ALLOW_ORIGIN || '').split(',').map(s => s.trim()).filter(Boolean);
     const ok = !allow.length || allow.includes(origin);
-    const H = { 'access-control-allow-origin': ok ? (origin || '*') : allow[0], 'access-control-allow-methods': 'POST, OPTIONS',
-      'access-control-allow-headers': 'content-type', 'content-type': 'application/json; charset=utf-8', vary: 'origin' };
+    const H = { 'access-control-allow-origin': ok ? (origin || '*') : allow[0], 'access-control-allow-methods': 'GET, POST, PUT, OPTIONS',
+      'access-control-allow-headers': 'content-type, authorization', 'content-type': 'application/json; charset=utf-8', vary: 'origin' };
     const out = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: H });
     if (req.method === 'OPTIONS') return new Response(null, { headers: H });
     if (req.method === 'GET' && new URL(req.url).pathname === '/health')
       return out({ ok: true, site: env.SITE || null, allow: env.ALLOW_ORIGIN || null, keys: Object.fromEntries(PROVIDERS.map(([id, has]) => [id, !!has(env)])), models: picked });
-    if (req.method !== 'POST' || new URL(req.url).pathname !== '/ask') return out({ error: 'POST /ask 만 받습니다' }, 404);
+    if (new URL(req.url).pathname !== '/ask') {  // 마이노트 계정 동기화 (cloudflare/notes.js)
+      if (!ok) return out({ error: '허용되지 않은 사이트' }, 403);
+      if (limited('n:' + (req.headers.get('cf-connecting-ip') || '?'), 60)) return out({ error: '요청이 너무 많아요. 잠시 뒤에 다시 해 주세요.' }, 429);
+      return (await notes(req, env, out)) || out({ error: '없는 경로' }, 404);
+    }
+    if (req.method !== 'POST') return out({ error: 'POST /ask 만 받습니다' }, 404);
     if (!ok) return out({ error: '허용되지 않은 사이트' }, 403);
     if (limited(req.headers.get('cf-connecting-ip') || '?')) return out({ error: '질문이 너무 많아요. 잠시 뒤에 다시 해 주세요.' }, 429);
     let b;

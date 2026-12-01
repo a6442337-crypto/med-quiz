@@ -46,3 +46,9 @@ npx wrangler deploy
 - 모델 이름은 정하지 않아도 된다: 기본 이름이 없어졌으면(404) Worker가 제공사 모델 목록에서 쓸 만한 무료 모델을 골라 다시 시도한다. 고른 모델은 `/health`에 보인다.
 - Gemini 무료 한도를 넘기면 Groq → OpenRouter 순으로 넘어가고, 모두 실패하면 학습부 구절만 돌려줍니다.
 - 무료 플랜 Gemini는 입력이 학습 개선에 쓰일 수 있으니 개인정보는 넣지 않습니다(색인에는 학생 이름·전화번호를 지워서 넣음).
+
+## 마이노트 계정 동기화 (학번 + PIN)
+- 같은 Worker의 `/auth`, `/notes`, `/logout`, `/pin` (cloudflare/notes.js). 저장소는 Cloudflare D1, 바인딩 이름 `DB`.
+- 준비: Cloudflare → Storage & Databases → D1 → Create (이름 `med-quiz-notes`) → Database ID를 `wrangler.toml`의 `[[d1_databases]]`에 적어 main에 올리면 자동 배포. 표는 첫 요청 때 자동 생성.
+- 저장 내용: 학번 SHA-256 해시, PIN PBKDF2 해시(사용자별 salt), 로그인 토큰 해시, 과목별 마이노트 JSON. PIN 5번 틀리면 15분 잠금.
+- PIN 초기화: D1 콘솔에서 해당 사용자 행 삭제(학번 해시는 `SHA-256("mq-sid:" + 학번 + ":")`).
