@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=115b59b5';
+import { search } from './ask-core.js?v=97122e3e';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -135,7 +135,7 @@ const QUICK = [
 ];
 
 // 이어 묻기: 같은 문항(또는 문항 밖) 대화에서 직전 3번의 문답을 함께 보낸다(Worker가 대화로 이어 붙임)
-const histOf = p => (p._turns || []).slice(-3).filter(t => t.answer).map(t => ({ q: (t.sel ? `「${t.sel.slice(0, 120)}」 ` : '') + t.q, a: t.answer.slice(0, 1200) }));
+const histOf = p => (p._turns || []).slice(-3).filter(t => t.answer).map(t => ({ q: (t.sel ? `「${t.sel.slice(0, 120)}」 ` : '') + t.q, a: t.answer.length > 1500 ? t.answer.slice(0, 300) + '\n…(중략)…\n' + t.answer.slice(-1200) : t.answer }));
 
 function showSel(p) {
   const c = p.querySelector('.ctxbar'), sel = p._sel || '';

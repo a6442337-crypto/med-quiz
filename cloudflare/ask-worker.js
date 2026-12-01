@@ -37,7 +37,8 @@ const SYS = (name) => `너는 의대 본과 2학년 '${name}' 공부를 돕는 �
 - 먼저 [자료]를 근거로 답하고, 자료에서 온 문장 끝에는 [1], [2]처럼 대괄호 안에 구절 번호만 붙인다(【1†…】 같은 다른 인용 형식은 쓰지 않는다).
 - 자료에 없거나 부족한 부분은 네 일반 의학·과학 지식으로 보충해도 된다. 단 그 부분 앞에 "(학습부 외 보충)"이라고 밝힌다. 자료와 다른 내용을 단정하지는 않는다.
 - 질문이 자료와 무관하면 "학습부에는 관련 내용이 없어요"라고 한 줄 밝힌 뒤 일반 지식으로 답한다.
-- 실제 대화하듯 자연스럽고 구체적으로 답한다. 길이는 질문에 맞게 정하고, 목록·표·**굵게** 같은 마크다운을 써도 된다.
+- 실제 대화하듯 자연스럽고 구체적으로 답한다. 길이는 질문에 맞게 정하고, 목록·표·**굵게** 같은 마크다운을 써도 된다. 표는 칸 내용을 짧게(한 칸 한두 줄) 쓰고, 긴 설명은 표 아래 목록으로 뺀다.
+- '이어서'·'계속' 같은 요청이면 직전 답이 끊긴 곳부터 겹치지 않게 이어서 쓴다.
 - 교수님 강조 표시(26Pま·王ま·pf) 등)가 자료에 있으면 "교수님 강조"로 짚어 준다. 기출 정답은 26 학습부 기준이라고 밝힌다.
 - 학습부를 쓴 학생 이름 같은 개인정보는 말하지 않는다.`;
 
@@ -61,6 +62,8 @@ const turns = (hist, msg) => [...hist.flatMap(t => [{ role: 'user', content: t.q
 // 무료 모델 이름은 제공사 사정으로 자주 바뀐다(옛 이름은 404·decommissioned).
 // 그래서 정한 이름이 없거나 실패하면 제공사의 모델 목록에서 쓸 만한 것을 골라 다시 한 번 시도한다(인스턴스 메모리에 기억).
 const picked = {};
+// 답이 출력 한도에 걸려 끊겼을 때 덧붙이는 안내(패널에서 '이어서'라고 물으면 이어 답함)
+const CUT = '\n\n> ⚠️ 답이 길어서 여기서 끊겼어요. "이어서"라고 물어보면 계속 답해요.';
 const gone = (st, body) => st === 404 || /not.?found|decommission|deprecat|no longer|does not exist|is not supported|unavailable|no endpoints/i.test(body);
 const short = t => t.replace(/\s+/g, ' ').slice(0, 160);
 
@@ -78,7 +81,7 @@ function prefer(ids, pats, bad = /(vision|audio|tts|whisper|guard|embed|image|li
 }
 
 async function geminiCall(env, model, sys, msgs, think) {
-  const g = { temperature: 0.4, maxOutputTokens: 2048 };
+  const g = { temperature: 0.4, maxOutputTokens: 8192 };
   if (think) g.thinkingConfig = { thinkingBudget: 0 };
   return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', signal: AbortSignal.timeout(25e3),
@@ -100,7 +103,9 @@ async function gemini(env, sys, msg) {  // msg = turns
     let body = r.ok ? '' : await r.text();
     if (!r.ok && r.status === 400 && /thinking/i.test(body)) { r = await geminiCall(env, model, sys, msg, false); body = r.ok ? '' : await r.text(); }
     if (r.ok) {
-      const t = ((await r.json()).candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
+      const c = (await r.json()).candidates?.[0];
+      let t = (c?.content?.parts || []).map(p => p.text || '').join('').trim();
+      if (t && c?.finishReason === 'MAX_TOKENS') t += CUT;
       if (!t) throw new Error(`gemini(${model}) 빈 답`);
       picked.gemini = model; return t;
     }
@@ -124,10 +129,12 @@ async function openaiLike(id, env, sys, msg) {
     const r = await fetch(`${P.url}/chat/completions`, {
       method: 'POST', signal: AbortSignal.timeout(25e3),
       headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, ...(P.extra || {}) },
-      body: JSON.stringify({ model, temperature: 0.4, max_tokens: 1536, messages: [{ role: 'system', content: sys }, ...msg] }),
+      body: JSON.stringify({ model, temperature: 0.4, max_tokens: 4096, messages: [{ role: 'system', content: sys }, ...msg] }),
     });
     if (r.ok) {
-      const t = (await r.json()).choices?.[0]?.message?.content?.trim();
+      const c = (await r.json()).choices?.[0];
+      let t = c?.message?.content?.trim();
+      if (t && c?.finish_reason === 'length') t += CUT;
       if (!t) throw new Error(`${id}(${model}) 빈 답`);
       picked[id] = model; return t;
     }
@@ -167,7 +174,7 @@ export default {
     const q = String(b.q || '').trim().slice(0, 500), sel = String(b.sel || '').trim().slice(0, 400), ctx = String(b.ctx || '').trim().slice(0, 800);
     if (!/^[a-z0-9]{2,20}$/.test(slug) || !q) return out({ error: '과목이나 질문이 비었습니다' }, 400);
     const lecs = (Array.isArray(b.lecs) ? b.lecs : []).map(Number).filter(Number.isInteger).slice(0, 5);
-    const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-3).map(t => ({ q: String(t.q || '').slice(0, 500), a: String(t.a || '').slice(0, 1200) })).filter(t => t.q && t.a);
+    const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-3).map(t => ({ q: String(t.q || '').slice(0, 500), a: (s => s.length > 1600 ? s.slice(0, 300) + '…' + s.slice(-1300) : s)(String(t.a || '')) })).filter(t => t.q && t.a);
     // "더 자세히" 같은 짧은 이어 묻기는 직전 질문 낱말로도 찾는다
     const sq = `${q} ${sel} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
     let hits, meta;
