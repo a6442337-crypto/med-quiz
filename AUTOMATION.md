@@ -161,6 +161,14 @@ python3 tools/assemble.py <slug> $W            # → data/<slug>/past.json, meta
    - 강의 자료가 없어 사용자가 "일반 지식으로 다시 풀어 달라"고 하면 문항은 `ok:false`로 두고(재검증 대상 유지) 정답·해설만 교과서 기준으로 다시 쓴 뒤 `meta.answer_basis:"교과서"`를 넣는다. 사이트·PDF의 미검증 안내가 '교과서로 다시 푼 답'으로 바뀐다(예: 감각계학 2026-11-30). 재검증 때 강의 자료로 확인하면 평소처럼 `ok:true`, `vb`를 넣는다.
    - 강의 자료를 기록할 때 판을 이름에 넣는다: `state.py source <slug> <file_id> --kind guide --name "강의 NN 검안"` (또는 `"강의 NN 초안"`).
 
+### 3-6b. 학습부 Q&A 색인 `data/<slug>/ask/`
+3-6에서 읽은 26 학습부(강의마다 검안 > 초안) 본문을 사이트의 「학습부에 묻기」 색인에 넣는다.
+1. `read_drive_file`의 **모든 부(part=1, 2, …)**를 파일로 남긴다. 결과가 크면 tool-results 파일로 저장되니 그 경로를 쓰고, 대화에 바로 나온 부는 Write로 `work/ask/lecNN-pK.txt`에 그대로 옮긴다.
+2. `python3 tools/ask_index.py add <slug> --lec NN --title "<강의명>" --prof <교수> --ver 검안|초안 <1부> <2부> …`
+   - 학생 이름·전화번호·링크·인사말·'관련 기출' 반복을 지운 `data/<slug>/ask/lecNN.txt`가 생긴다. **커밋 전에 앞 30줄을 열어** 이름·연락처가 남지 않았는지 본다(남았으면 그 줄을 지운다). validate가 전화번호·'○○ 학우'·링크를 막는다.
+   - 같은 강의를 다시 add하면 덮어쓴다(초안 → 검안 교체).
+3. build.py가 `<slug>/ask/`(역색인·조각)를 만들고 퀴즈 페이지에 「학습부에 묻기」 버튼을 띄운다. smoke가 구절 검색을 확인한다.
+
 ### 3-7. 변형문제
 `docs/variation-rules.md` §3을 그대로 따른다.
 - `data/<slug>/variants.json`에 쓴다. repeat 파트는 만들지 않는다. 정답 위치를 고르게 하고, `vn`에 바꾼 내용을 적는다.
@@ -264,6 +272,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
    - 검안본 도착이면 그 강의의 `vb:"초안"` 문항을 검안으로 다시 풀어 보고, 바뀐 정답·해설을 고친 뒤 `vb:"검안"`으로 바꾼다. 정답이 그대로여도 `vb`는 검안으로 바꾼다. 초안과 정답이 달라진 문항은 `N`에 "초안 기준 ③ → 검안 기준 ⑤"처럼 적는다.
 3. `meta.updated`를 오늘로 바꾸고, 모두 검증되면 `meta.verified:true`로 한다. notes의 "미검증판" 문구는 상태에 맞게 고친다.
 4. 3-9 빌드·확인을 하고, 리포트에 "재검증 (날짜)" 절을 추가한다(바뀐 정답 목록 포함). `state.py set <slug> --verified true|false --level 검안|초안|none` (3-11 기준).
+4b. 새로 읽은 강의 자료는 3-6b대로 Q&A 색인에도 넣는다(검안본 도착이면 그 강의를 검안으로 다시 add).
 5. 커밋하고 PR을 만든 뒤 3-12대로 머지한다(제목 `<과목명> 정답 재검증 (강의 자료 반영)`, 검안본만 반영했으면 `<과목명> 검안본 반영`). PR 본문에 검안·초안·미검증 문항 수를 적는다.
 
 ## 6. 마지막 보고 (세션 끝 메시지)
@@ -284,6 +293,8 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
 | `state/sources/<slug>.json` | 읽은 드라이브 파일 id 목록 (past/guide) |
 | `data/<slug>/meta.json · past.json · variants.json · chapters.json` | 과목 데이터 (형식: README.md) |
 | `<slug>/index.html · card.json · figs/ · *_기출문제집.pdf` | 빌드 결과 (사이트) |
+| `data/<slug>/ask/lectures.json · lecNN.txt` → `<slug>/ask/` | 학습부 Q&A 본문(정리본)과 색인 (tools/ask_index.py, 3-6b) |
+| `src/ask.js · ask-core.js` → `assets/` · `cloudflare/` · `config/ask.json` | 「학습부에 묻기」 패널 · AI 답변 Worker(배포는 cloudflare/README.md) · Worker 주소 |
 | `reports/<slug>.md` | 수집·판단 리포트 |
 | `docs/variation-rules.md` | 변형 규칙 |
 | `tools/` | timetable.py · state.py · extract_haeseol.py · compare_years.py · assemble.py · validate.py · build.py · pdf.py · smoke.js |

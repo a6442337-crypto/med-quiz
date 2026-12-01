@@ -98,6 +98,11 @@ def check(slug):
                     for rx, what in FORBIDDEN_RE:
                         m = rx.search(unicodedata.normalize('NFC', t))
                         if m: errs.append(f"{slug}: {x['html']}에 {what} 포함 ({m.group(0)})")
+    for f in sorted((d / 'ask').glob('*.txt')):  # 학습부 Q&A 본문(tools/ask_index.py add가 정리한 것)
+        t = unicodedata.normalize('NFC', f.read_text())
+        for rx, what in FORBIDDEN_RE + [(re.compile(r'https?://|youtu'), '링크')]:
+            m = rx.search(t)
+            if m: errs.append(f"{slug}: ask/{f.name}에 {what} 포함 ({m.group(0)})")
     # 복원 파일에서 온 글자는 자모가 분리된(NFD) 경우가 있어 합쳐서(NFC) 검사한다
     blob = unicodedata.normalize('NFC', json.dumps([meta, past, var, trends, summary], ensure_ascii=False))
     for rx, what in FORBIDDEN_RE:

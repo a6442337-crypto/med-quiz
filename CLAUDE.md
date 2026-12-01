@@ -4,7 +4,8 @@
 - 정답은 복원 해설이 아니라 2026년 강의 자료(26 학습부) 기준. 복원 답과 다르면 N(비고)에 적고 ra에 복원 답을 남긴다. 강의 자료가 없으면 ok:false(미검증).
 - 근거에 '학습부' 출처 표기는 해도 된다(예: "26 학습부 03번 · 강의명"). 단 학생 이름·전화번호는 사이트·PDF·데이터·커밋·PR 어디에도 넣지 않는다. 학습부 사진(기출 그림·강의 사진)은 사이트에 올려도 된다(사용자 허용, 2026-11-26). validate.py가 전화번호·'○○ 학우' 표기를 검사한다.
 - 데이터 수정은 data/<slug>/*.json → `python3 tools/build.py [--pdf <slug>]` → `node tools/smoke.js`.
-- 페이지는 외부 요청 없이 동작해야 한다(데이터·그림 모두 저장소 안). 홈은 같은 사이트의 <slug>/card.json만 읽는다.
+- 페이지는 외부 요청 없이 동작해야 한다(데이터·그림 모두 저장소 안). 홈은 같은 사이트의 <slug>/card.json만 읽는다. 예외: 「학습부에 묻기」의 AI 답변만 Cloudflare Worker(config/ask.json `worker`)를 부르고, Worker가 없거나 실패해도 같은 사이트 색인(<slug>/ask/)으로 구절 검색은 된다. API 키는 Worker 비밀값에만 둔다(저장소·페이지에 넣지 않음).
+- 학습부 Q&A 색인: 26 학습부 본문 → `tools/ask_index.py add` → data/<slug>/ask/lecNN.txt(이름·연락처 지운 정리본) → build가 <slug>/ask/ 생성(AUTOMATION.md 3-6b).
 - repeat 파트에는 변형 문항을 넣지 않는다. 내분비 gen.js 수정 후에는 정답 인덱스·선지 중복을 검사한다.
 - 시간표 파일(state/timetable.json, logs/timetable.log)은 auto/timetable-vNNN PR에서만 바꾼다(과목 PR과 충돌 방지).
 - 머지 뒤 배포 확인은 `gh api repos/<o>/<r>/actions/runs?per_page=1`(pages build and deployment 결과)·`deployments?per_page=1`로 한다. `pages`·`pages/builds` API와 GraphQL(`gh pr create` 등)은 이 환경의 프록시가 막아 403이 나니 호출하지 않는다(PR 생성은 REST `pulls`).
