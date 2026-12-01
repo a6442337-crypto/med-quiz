@@ -135,7 +135,7 @@ const QUICK = [
 ];
 
 // 이어 묻기: 같은 문항(또는 문항 밖) 대화에서 직전 3번의 문답을 함께 보낸다(Worker가 대화로 이어 붙임)
-const histOf = p => (p._turns || []).slice(-3).filter(t => t.answer).map(t => ({ q: (t.sel ? `「${t.sel.slice(0, 120)}」 ` : '') + t.q, a: t.answer.slice(0, 1200) }));
+const histOf = p => (p._turns || []).slice(-3).filter(t => t.answer).map(t => ({ q: (t.sel ? `「${t.sel.slice(0, 120)}」 ` : '') + t.q, a: t.answer.length > 1500 ? t.answer.slice(0, 300) + '\n…(중략)…\n' + t.answer.slice(-1200) : t.answer }));
 
 function showSel(p) {
   const c = p.querySelector('.ctxbar'), sel = p._sel || '';
