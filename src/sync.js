@@ -99,7 +99,7 @@
 #acct[hidden]{display:none}#acct .acbox{background:#fff;border-radius:14px;width:min(380px,100%);padding:20px;box-shadow:0 12px 40px rgba(20,30,60,.2)}
 #acct h3{margin:0 0 6px;font-size:18px}#acct p{margin:0 0 12px;font-size:13.5px;color:var(--mute,#5A5D66);line-height:1.55}
 #acct label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px;color:var(--sub,#3D4150)}
-#acct input{width:100%;font:inherit;font-size:16px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:10px 12px;letter-spacing:.05em}
+#acct,#acct input,#acct button{font-family:inherit}#acct input{width:100%;font:inherit;font-size:16px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:10px 12px}#acct input::placeholder{font-family:inherit}
 #acct .acrow{display:flex;gap:8px;margin-top:16px}#acct .acrow button{flex:1;display:block;text-align:center;justify-content:center;border-radius:10px;padding:11px;font-weight:700;border:1px solid var(--line2,#E1E4EA);background:#fff}
 #acct .acrow .pri{background:var(--pri,#1E5EEB);border-color:var(--pri,#1E5EEB);color:#fff}#acct .err{color:var(--bad,#C2410C);font-size:13px;min-height:18px;margin-top:8px}
 #acct .who{font-size:16px;font-weight:800;margin:4px 0 2px}`;
@@ -129,7 +129,7 @@
     } else {
       m.innerHTML = `<form class="acbox"><h3>로그인</h3>
 <p>학번과 PIN으로 로그인하면 오답노트·북마크·메모·풀이 기록이 기기 사이에 동기화돼요. 처음이면 사용할 PIN(숫자 4~8자리)을 정하면 계정이 만들어져요.</p>
-<label for="ac-sid">학번</label><input id="ac-sid" inputmode="numeric" autocomplete="username" maxlength="12" placeholder="예) 2024123456" required>
+<label for="ac-sid">학번</label><input id="ac-sid" inputmode="numeric" autocomplete="username" maxlength="12" placeholder="예) 20224165" required>
 <label for="ac-pin">PIN</label><input id="ac-pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="숫자 4~8자리" required>
 <div class="new" hidden><label for="ac-pin2">PIN 확인</label><input id="ac-pin2" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8" placeholder="PIN을 한 번 더"></div>
 <div class="err" aria-live="polite"></div>
