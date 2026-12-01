@@ -162,6 +162,7 @@ footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5
 #askbtn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;padding:11px 18px;box-shadow:0 6px 20px rgba(30,94,235,.3)}body:has(.etop) #askbtn,body:has(.etop) #askp,body:has(.etop) #asksel,body.onai #askbtn,body.onai #askp{display:none}
 /* 선지 글자도 드래그로 선택할 수 있게(홍렌AI에 묻기) — 드래그한 경우에는 선지가 골라지지 않음 */
 .qv .opt,.qv .opt *{-webkit-user-select:text;user-select:text}
+.ib.aib{width:auto;padding:0 10px;gap:4px;font-size:13px;font-weight:700;color:var(--pri)}.ib.aib span{white-space:nowrap}
 #asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style></head><body>
 <header class="gh"><div class="w">
@@ -197,6 +198,7 @@ const PROF=Object.fromEntries(M.ch.map(c=>[c.id,c.prof]));
 const SUMM=!!document.querySelector('a.pdf[href="summary.html"]');
 const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const IC={
+ai:'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Zm6 11l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9L18 14Z" fill="currentColor"/></svg>',
  x:'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
  bm:f=>`<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-3.5L7 20V4Z" stroke="currentColor" stroke-width="2" fill="${f?'currentColor':'none'}" stroke-linejoin="round"/></svg>`,
  memo:'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12l-4 4H5V4Zm10 16v-4h4M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>',
@@ -306,11 +308,12 @@ function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('
 function sbar(){const N=run.q.length;return `<div class="sbar"><b style="font-size:15px">${run.exam?'시험 모드':'학습 모드'}</b><span class="small">${esc(run.title||M.name+' · '+N+'문항')}${run.exam?'':` · 맞힌 문제 ${nOk()}`}</span>
  <div class="pg"><button class="btn sm" id="home">나가기</button><button class="ib nb" id="pv" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b>${run.i+1} / ${N}</b><button class="ib nb" id="nx" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div><div class="prog"><i style="width:${(run.i+1)/N*100}%"></i></div>`}
 function qhead(x){const h=H(x);return `<div class="qh"><b>${run.i+1}번</b><span class="tags">${tags(x)}</span><span class="small">${esc(PROF[x.ch])} 교수님</span>${h[0]?`<span class="seen">${IC.eye}${h[0]}회 풀이</span>`:''}
- <div class="tools">${!run.exam&&!isS(x)?`<button class="ib ${run.sm?'on':''}" id="smode" aria-label="선지 소거 모드" aria-pressed="${!!run.sm}" title="선지 소거 모드: 켜고 선지를 누르면 줄이 그어져요">${IC.x}</button>`:''}<button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${SUMM&&!run.exam?`<a class="ib" href="summary.html" aria-label="교수님 정리표(요약자료)" title="요약자료">${IC.book}</a>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
+ <div class="tools">${!run.exam&&!isS(x)?`<button class="ib ${run.sm?'on':''}" id="smode" aria-label="선지 소거 모드" aria-pressed="${!!run.sm}" title="선지 소거 모드: 켜고 선지를 누르면 줄이 그어져요">${IC.x}</button>`:''}<button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${D.ask&&!run.exam?`<button class="ib aib" id="aiexp" aria-label="홍렌AI 해설" title="홍렌AI에게 이 문항 해설 듣기">${IC.ai}<span>AI 해설</span></button>`:''}${SUMM&&!run.exam?`<a class="ib" href="summary.html" aria-label="교수님 정리표(요약자료)" title="요약자료">${IC.book}</a>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
  ${run.mo?`<div class="memo"><label for="mtx">내 메모 · 이 브라우저에 저장</label><textarea id="mtx" placeholder="헷갈린 포인트를 적어 두세요">${esc(memo[x.id]||'')}</textarea></div>`:''}`}
 function body(x){return `<div class="stem">${x.stem}</div>${(x.img||[]).map(s=>`<div class="img"><img src="${s}" alt="문항 그림"></div>`).join('')}<div class="dv"><i></i></div>`}
 function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm.delete(x.id):bm.add(x.id);LS.set('bm',[...bm]);again()};
  $('#mmo').onclick=()=>{run.mo=!run.mo;again();if(run.mo)$('#mtx').focus()};
+ const ae=$('#aiexp');if(ae)ae.onclick=()=>{if(window.askExplain)askExplain()};
  const t=$('#mtx');if(t)t.oninput=()=>{const v=t.value;if(v.trim())memo[x.id]=v;else delete memo[x.id];LS.set('memo',memo)};
  const s=$('#smode');if(s)s.onclick=()=>{run.sm=!run.sm;again()};
  const f=$('#flag');if(f)f.onclick=()=>{run.flags[x.id]=!run.flags[x.id];saveMock();again()}}
@@ -538,6 +541,9 @@ if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
  addEventListener('scroll',()=>{if(!sb.hidden)selCheck()},{passive:true});
  sb.addEventListener('pointerdown',e=>e.preventDefault());sb.addEventListener('mousedown',e=>e.preventDefault());
  sb.onclick=()=>{sb.hidden=true;askOpen({...askCtx(),sel:selTxt});getSelection().removeAllRanges()};
+ /* 문항 머리의 'AI 해설' 버튼: 이 문항 해설을 바로 요청(정답 확인 전이면 AI가 직접 풀어 설명) */
+ window.askExplain=()=>{const c=askCtx(),x=run&&run.q[run.i];if(!x)return;const done=run.ans[x.id]!==undefined;
+  askOpen({...c,auto:true,q:isS(x)?'이 주관식 문항의 모범답과 근거를 학습부 기준으로 해설해 줘.':(done?'이 문항의 정답이 왜 정답인지, 나머지 선지는 각각 왜 틀렸는지 학습부 근거로 해설해 줘.':'이 문항을 풀어서 정답을 고르고, 선지마다 맞고 틀린 이유를 학습부 근거로 해설해 줘.')})};
  /* 선지(버튼) 안에서 글자를 드래그해 선택했으면 그 클릭은 선지 고르기로 치지 않는다 */
  document.addEventListener('click',e=>{const o=e.target.closest&&e.target.closest('#app .qv .opt');if(!o)return;const s=getSelection();
   if(s&&!s.isCollapsed&&s.toString().trim().length>=2&&o.contains(s.anchorNode)){e.stopImmediatePropagation();e.preventDefault()}},true)}

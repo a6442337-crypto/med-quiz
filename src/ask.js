@@ -187,6 +187,7 @@ function setCtx(root, ctx) {
   showSel(root);
   const ta = root.querySelector('textarea');
   if (ctx.q) ta.value = ctx.q;
+  if (ctx.auto && ctx.q && !root._busy) { root.querySelector('form').requestSubmit(); return; }
   if (!matchMedia('(pointer:coarse)').matches || !root._sel) ta.focus({ preventScroll: true });
 }
 
