@@ -9,6 +9,11 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
  if(!(await pg.$('#loginbtn:not([hidden])')))errs.push('홈 로그인 버튼 없음');
+ /* 마이노트 모아 보기·사이트 안내 페이지 */
+ {const q=JSON.parse(fs.readFileSync(path.join(root,slugs[0],'qbank.json')));await pg.evaluate(([s,id])=>{localStorage.setItem(s+'_bm',JSON.stringify([id]))},[slugs[0].replace(/\/$/,''),q[0].id]);
+  await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');
+  await pg.goto(`http://localhost:${port}/guide.html`);if(!(await pg.$('article.how h3')))errs.push('사이트 안내 페이지 없음');
+  await pg.evaluate(()=>localStorage.clear());await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj')}
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 북마크 → 마이노트에 카드가 생기는지 */

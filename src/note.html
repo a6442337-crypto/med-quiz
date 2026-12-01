@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>마이노트 · 홍렌의 서재</title>
+<style>__STYLE__
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{border:1px solid var(--line2);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:600;color:var(--sub);cursor:pointer}
+.chips button.on{background:var(--pri);border-color:var(--pri);color:#fff}.chips button b{font-weight:800;margin-left:3px}
+.bar{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-bottom:22px}
+.sum a{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}.sum a:hover{border-color:#BFD0F7}
+.sum strong{font-size:15.5px}.sum .n{font-size:13px;color:var(--sub)}.sum .go2{font-size:12.5px;color:var(--pri);font-weight:700}
+.nq{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.nq .hd{display:flex;justify-content:flex-start;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:8px;font-size:12.5px;color:var(--mute)}
+.nq .hd>*{flex:none}.tag{font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 7px;white-space:nowrap}.tag.ts{background:var(--pri-bg);color:var(--pri-ink)}.tag.tw{background:#FFF3EC;color:#B43F00}.tag.tb{background:#FFF7E0;color:#8A5300}.tag.tm{background:#E8F5EE;color:#1F6B43}.tag.tv{background:#F3EEFF;color:var(--var)}
+.nq .stem{font-size:15px;line-height:1.65}.nq .stem div{margin:0 0 4px}.nq img{max-width:100%;border-radius:8px;margin:6px 0}
+.nq ol{margin:8px 0 0;padding-left:0;list-style:none;font-size:14.5px}.nq ol li{padding:3px 0}
+.nq details{margin-top:8px;font-size:14px}.nq summary{cursor:pointer;color:var(--pri);font-weight:700}.nq .ans li.ok{color:#1F6B43;font-weight:700}
+.nq .ex{background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:6px;white-space:pre-wrap;line-height:1.65}
+.nq .memo{background:#FFFBEA;border-left:3px solid #F5C451;border-radius:0 8px 8px 0;padding:8px 12px;margin-top:10px;font-size:14px;white-space:pre-wrap}
+.nq .lnk{margin-top:10px;font-size:13px}.nq .lnk a{color:var(--pri);font-weight:700}
+.empty{border:1px dashed var(--line2);border-radius:14px;padding:28px;text-align:center;color:var(--mute)}
+.more{display:block;margin:6px auto 0;border:1px solid var(--line2);background:#fff;border-radius:10px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+</style></head><body>
+__HEADER__
+<main><section><div class="sh"><h2>마이노트</h2><span class="small" id="where"></span></div>
+<div id="sum"></div><div class="bar" id="bar" hidden><div class="chips" id="fk"></div><div class="chips" id="fs"></div></div><div id="list"><div class="empty">불러오는 중…</div></div></section></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>const D=JSON.parse(document.getElementById('data').textContent);</script>
+<script src="assets/sync.js?v=__SYNCV__" defer></script>
+<script src="assets/note.js?v=__SYNCV__" defer></script></body></html>

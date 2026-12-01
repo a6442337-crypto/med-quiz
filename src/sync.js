@@ -68,6 +68,10 @@
     paint();
   }
   window.MQS = {
+    // 마이노트 모아보기(note.html)용: 로그인 여부, 과목별 서버 기록, 합치기
+    authed: () => !!auth(),
+    merge,
+    async fetchNotes(sl) { try { const r = await api('/notes?slug=' + sl); return r.ok ? r.j : null; } catch { return null; } },
     dirty(k) {
       if (!slug || !auth() || !KEYS.includes(k)) return;
       jset(MK, { ...meta(), dirty: true });
