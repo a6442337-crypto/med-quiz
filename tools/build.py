@@ -6,7 +6,7 @@
 
 빌드 전에 tools/validate.py 검사를 돌리고, 문제가 있으면 멈춘다.
 """
-import re, argparse, html, json, pathlib, subprocess, sys
+import re, argparse, hashlib, html, json, pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R, load_config, jload
 import mock as mockplan
@@ -107,7 +107,7 @@ def build_subject(slug):
     trends = json.loads(tr.read_text()) if tr.exists() else None
     mock = mockplan.plan(slug, meta, qs)  # meta.mock이 있으면 모의시험 출제 계획(tools/mock.py)
     na = ask_index.build(slug)  # 학습부 Q&A 색인(data/<slug>/ask/ → <slug>/ask/), 없으면 None
-    ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na} if na else None
+    ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
     data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
@@ -151,12 +151,17 @@ def build_home():
     (R / 'index.html').write_text((R / 'src/home.html').read_text().replace('__DATA__', data))
 
 
+def ask_ver():
+    """assets/ask.js 캐시 무효화용 버전(패널 코드가 바뀌면 바뀜)"""
+    return hashlib.sha1(((R / 'src/ask.js').read_text() + (R / 'src/ask-core.js').read_text()).encode()).hexdigest()[:8]
+
+
 def build_ask_assets():
     """학습부에 묻기: 브라우저 모듈을 assets/로, Worker 대시보드용 한 파일 번들을 cloudflare/로"""
     (R / 'assets').mkdir(exist_ok=True)
     core = (R / 'src/ask-core.js').read_text()
     (R / 'assets/ask-core.js').write_text(core)
-    (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text())
+    (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text().replace("from './ask-core.js'", f"from './ask-core.js?v={ask_ver()}'"))
     w = (R / 'cloudflare/ask-worker.js').read_text()
     w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')
     (R / 'cloudflare/ask-worker.bundle.js').write_text('// 자동 생성(tools/build.py) — 대시보드에 붙여 넣는 한 파일 버전. 고칠 때는 ask-worker.js·src/ask-core.js를 고친다.\n' + w)

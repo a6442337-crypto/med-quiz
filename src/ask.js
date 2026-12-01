@@ -65,7 +65,8 @@ async function ask(D, x) {
         body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', ctx: x.ctx || '', lecs: x.lecs || [] }),
       });
       const j = await r.json();
-      if (r.ok && (j.answer || (j.hits && j.hits.length))) return { answer: j.answer, hits: j.hits || [], note: j.answer ? '' : (j.error || '') };
+      const why = j.answer ? '' : (Array.isArray(j.detail) ? (j.detail.length ? ' [원인: ' + j.detail.join(' · ') + ']' : ' [원인: Worker에 API 키(GEMINI_KEY·GROQ_KEY·OPENROUTER_KEY)가 없음]') : '');
+      if (r.ok && (j.answer || (j.hits && j.hits.length))) return { answer: j.answer, hits: j.hits || [], note: j.answer ? '' : (j.error || '') + why };
       x.note = j.error || ('AI 서버 오류 ' + r.status);
     } catch (e) { x.note = 'AI 서버에 연결하지 못했어요'; }
   }
