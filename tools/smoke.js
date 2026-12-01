@@ -79,9 +79,9 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
     if(u.pathname==='/notes'&&m==='PUT'){puts.push(JSON.parse(r.request().postData()));return J({updated:6})}
     return J({ok:true})});
    const s0=slugs[0];await pg.goto(`http://localhost:${port}/${s0}`);await pg.evaluate(()=>{localStorage.clear()});await pg.reload();
-   await pg.click('#loginbtn');await pg.fill('#ac-sid','2024123456');await pg.fill('#ac-pin','1234');await pg.click('#acct .go');
+   await pg.click('#loginbtn');await pg.fill('#ac-sid','2024123456');await pg.fill('#ac-pin','1234');await pg.click('#acct .acgo');
    await pg.waitForSelector('#acct .new:not([hidden])');await pg.fill('#ac-pin2','1234');
-   await pg.click('#acct .go');const key=s0.replace(/\/$/,'')+'_bm';await pg.waitForFunction(k=>(localStorage.getItem(k)||'').includes('SERVER-ONLY'),key,{timeout:10000}).catch(()=>null);await pg.waitForLoadState('load');await pg.waitForTimeout(800);
+   await pg.click('#acct .acgo');const key=s0.replace(/\/$/,'')+'_bm';await pg.waitForFunction(k=>(localStorage.getItem(k)||'').includes('SERVER-ONLY'),key,{timeout:10000}).catch(()=>null);await pg.waitForLoadState('load');await pg.waitForTimeout(800);
    const st=await pg.evaluate(s=>({bm:localStorage.getItem(s+'_bm'),lab:document.getElementById('loginbtn').getAttribute('aria-label')}),s0.replace(/\/$/,''));
    const ok1=(st.bm||'').includes('SERVER-ONLY')&&st.lab.includes('2024123456');
    await pg.click('[data-k="all"]');await pg.click('#start');await pg.click('#bmk');await pg.waitForTimeout(2500);
