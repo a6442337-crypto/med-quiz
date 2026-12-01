@@ -77,4 +77,4 @@ Promise.all(D.subjects.map(s=>fetch(`${s.slug}/card.json`,{cache:'no-cache'}).th
  document.getElementById('up').innerHTML=up.length?`<div class="small" style="margin:6px 0 8px">준비 중 (과목 시작일에 자동으로 만들어집니다)</div>`+up.map(u=>`<div class="up"><span>${esc(u.name)}</span><span>시작 ${md(u.start)}${u.exam?` · 시험 ${md(u.exam)}`:''}</span></div>`).join(''):'';
 });
 </script>
-<script src="assets/sync.js?v=20789364" defer></script></body></html>
+<script src="assets/sync.js?v=fe695bb6" defer></script></body></html>
