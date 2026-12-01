@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=b94fcff1';
+import { search } from './ask-core.js?v=115b59b5';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -9,8 +9,16 @@ function inline(t) {
   return t.replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
     .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
 }
+// 모델마다 인용 표기가 달라서([1], 【1†L3】, [1†④], [1, 3], [2-4]) 모두 [n]으로 맞춘다
+export function cites(t) {
+  const list = s => s.split(/\s*[,，、]\s*/).flatMap(p => { const m = p.match(/^(\d{1,2})\s*[-–~]\s*(\d{1,2})$/); if (!m) return [p]; const o = []; for (let i = +m[1]; i <= +m[2] && o.length < 8; i++) o.push(i); return o; })
+    .map(n => `[${n}]`).join('');
+  return t.replace(/【\s*(\d{1,2})(?:\s*†[^】]*)?\s*】/g, '[$1]').replace(/\[(\d{1,2})\s*†[^\]]*\]/g, '[$1]')
+    .replace(/[\[【]\s*(\d{1,2}(?:\s*(?:[,，、]|[-–~])\s*\d{1,2})+)\s*[\]】]/g, (_, s) => list(s))
+    .replace(/【\s*(\d{1,2})\s*】/g, '[$1]');
+}
 export function md(src) {
-  const L = esc(src).split('\n'), out = [];
+  const L = esc(cites(src)).split('\n'), out = [];
   let list = null, tbl = null;
   const close = () => { if (list) { out.push(`</${list}>`); list = null; } if (tbl) { out.push('</table>'); tbl = null; } };
   for (const raw of L) {
