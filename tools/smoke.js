@@ -43,6 +43,14 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
    const ok=await pg.waitForSelector('#askp .askp',{timeout:10000}).catch(()=>null);console.log(s,'학습부에 묻기',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
    await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'학습부에 묻기 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
+   /* 드래그 선택 → 'AI에게 묻기' → 선택 구절·문항 맥락이 Worker 요청에 실리는지(가짜 Worker) */
+   let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'테스트 답 [1]',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
+   await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{D.ask.worker='https://w.test'});await pg.click('[data-k="all"]');await pg.click('#start');
+   await pg.evaluate(()=>{const e=document.querySelector('#app .qv .stem');const r=document.createRange();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)});
+   const sb=await pg.waitForSelector('#asksel:not([hidden])',{timeout:5000}).catch(()=>null);
+   if(sb){await sb.click();await pg.click('#askp .quick button >> nth=0');await pg.waitForSelector('#askp .ai sup',{timeout:10000}).catch(()=>null)}
+   const good=sent&&sent.sel&&sent.ctx.includes('문항')&&!sent.ctx.includes('정답 ');console.log(s,'드래그 선택 질문',good?'OK':'실패');if(!good)errs.push(s+' 드래그 선택 질문 실패 '+JSON.stringify(sent).slice(0,200));
+   await pg.unroute('https://w.test/ask');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}
  await b.close();srv.close();if(errs.length){console.log('오류',errs);process.exit(1)}console.log('smoke OK',slugs.length,'과목')})();

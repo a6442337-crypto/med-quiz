@@ -26,6 +26,11 @@ const CSS = `
 #askp form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
 #askp textarea{flex:1;resize:none;font:inherit;font-size:15px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
 #askp form button{border:0;border-radius:10px;background:var(--pri,#1E5EEB);color:#fff;font-weight:700;padding:0 16px}
+#askp .qlb{display:block;font-size:12px;color:var(--mute,#5A5D66)}
+#askp .ctxbar{padding:8px 12px 0;font-size:13px;position:relative}#askp .ctxbar[hidden]{display:none}#askp .ctxbar .lb{font-size:12px;color:var(--mute,#5A5D66)}
+#askp .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
+#askp .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
+#askp .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}#askp .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
 #askp .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}`;
 
 function passages(hits, open) {
@@ -36,7 +41,7 @@ function passages(hits, open) {
 }
 
 function render(el, D, x) {
-  const me = `<div class="me">${x.sel ? `<q>${esc(x.sel)}</q>` : ''}${esc(x.q)}</div>`;
+  const me = `<div class="me">${x.label ? `<small class="qlb">${esc(x.label)}</small>` : ''}${x.sel ? `<q>${esc(x.sel)}</q>` : ''}${esc(x.q)}</div>`;
   let a = '';
   if (x.pending) a = '<div class="ai dots">학습부를 찾아보는 중</div>';
   else {
@@ -69,13 +74,40 @@ async function ask(D, x) {
     (hits.length ? '' : ' 관련 구절이 없어요. 다른 낱말로 찾아보세요.') };
 }
 
+const QUICK = [
+  ['뜻 설명', '이 구절이 무슨 뜻인지 쉽게 설명해 줘.'],
+  ['정답과의 관계', '이 구절이 지금 문항의 정답·오답과 어떻게 관련돼?'],
+  ['교수님 강조점', '학습부에서 이 내용에 대해 교수님이 강조한 점(26Pま·王ま 등)은?'],
+  ['관련 기출', '이 내용과 관련된 기출 포인트를 정리해 줘.'],
+];
+
+// 이어 묻기: Worker는 대화를 기억하지 않으므로, 같은 문항에서 직전 2번의 문답을 ctx 앞에 붙여 보낸다(전체 800자 안)
+function ctxWith(p) {
+  const prev = (p._turns || []).slice(-2).map(t => `Q: ${t.sel ? '「' + t.sel.slice(0, 60) + '」 ' : ''}${t.q} / A: ${(t.answer || '').slice(0, 120)}`).join('\n');
+  const base = (p._ctx.ctx || '').slice(0, prev ? 470 : 800);
+  return (prev ? `[이전 대화]\n${prev.slice(0, 320)}\n` : '') + base;
+}
+
+function showSel(p) {
+  const c = p.querySelector('.ctxbar'), sel = p._sel || '';
+  c.hidden = !sel && !p._ctx.label;
+  c.innerHTML = (p._ctx.label ? `<span class="lb">${esc(p._ctx.label)} 맥락 포함</span>` : '') +
+    (sel ? `<q>${esc(sel.length > 120 ? sel.slice(0, 120) + '…' : sel)}</q><button type="button" class="selx" aria-label="선택한 구절 빼기">×</button>` : '') +
+    (sel ? `<div class="quick">${QUICK.map((x, i) => `<button type="button" data-k="${i}">${x[0]}</button>`).join('')}</div>` : '');
+  p.querySelector('textarea').placeholder = sel ? '선택한 구절에 대해 묻기 (또는 위 버튼)' : (p._ctx.label ? '이 문항에 대해 이어서 묻기' : '예) 베이즈 이론의 요지는?');
+  const x = c.querySelector('.selx'); if (x) x.onclick = () => { p._sel = ''; showSel(p); };
+  c.querySelectorAll('.quick button').forEach(b => b.onclick = () => {
+    p.querySelector('textarea').value = QUICK[+b.dataset.k][1]; p.querySelector('form').requestSubmit();
+  });
+}
+
 export function open(D, ctx = {}) {
   let p = document.getElementById('askp');
   if (!p) {
     const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
     p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '학습부에 묻기');
-    p.innerHTML = `<header>학습부에 묻기 <small>26 학습부 ${D.ask.n}구절</small><button type="button" class="askx" aria-label="닫기">×</button></header>
-<div class="log"></div><form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
+    p.innerHTML = `<header>학습부에 묻기 <small>26 학습부 ${D.ask.n}구절${D.ask.worker ? ' · AI 답변' : ''}</small><button type="button" class="askx" aria-label="닫기">×</button></header>
+<div class="log"></div><div class="ctxbar" hidden></div><form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
     document.body.appendChild(p);
     p.querySelector('.askx').onclick = () => { p.hidden = true; };
     p.addEventListener('keydown', e => { if (e.key === 'Escape') p.hidden = true; });
@@ -86,18 +118,22 @@ export function open(D, ctx = {}) {
     p.querySelector('form').onsubmit = async e => {
       e.preventDefault();
       const q = ta.value.trim(); if (!q) return;
-      const x = { q, sel: p._ctx.sel || '', ctx: p._ctx.ctx || '', lecs: p._ctx.lecs || [], pending: true };
-      p._ctx = {}; ta.value = '';
+      const x = { q, sel: p._sel || '', ctx: ctxWith(p), lecs: p._ctx.lecs || [], label: p._ctx.label || '', pending: true };
+      p._sel = ''; showSel(p); ta.value = '';
       const d = document.createElement('div'); log.appendChild(d); render(d, D, x); d.scrollIntoView({ block: 'end' });
       const btn = p.querySelector('form button'); btn.disabled = true;
       try { Object.assign(x, await ask(D, x)); } catch (err) { x.note = '검색 실패: ' + err.message; x.hits = []; }
       delete x.pending; btn.disabled = false; render(d, D, x); d.scrollIntoView({ block: 'end' });
-      const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, answer: x.answer, hits: x.hits, note: x.note }); save(D.meta.slug, h);
+      (p._turns = p._turns || []).push({ q: x.q, sel: x.sel, answer: x.answer });
+      const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, label: x.label, answer: x.answer, hits: x.hits, note: x.note }); save(D.meta.slug, h);
     };
   }
-  p.hidden = false; p._ctx = ctx;
+  // 다른 문항으로 넘어가면 이어 묻기 기록을 비운다
+  if ((ctx.label || '') !== ((p._ctx && p._ctx.label) || '') || (ctx.ctx || '') !== ((p._ctx && p._ctx.ctx) || '')) p._turns = [];
+  p.hidden = false; p._ctx = ctx; p._sel = ctx.sel || '';
+  showSel(p);
   const ta = p.querySelector('textarea');
   if (ctx.q) ta.value = ctx.q;
-  ta.focus();
+  if (!matchMedia('(pointer:coarse)').matches || !p._sel) ta.focus();
   return p;
 }
