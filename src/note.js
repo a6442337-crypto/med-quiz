@@ -73,7 +73,7 @@
     const key = q.k ? `20${q.k.slice(0, 2)} #${q.k.slice(3)}` : (q.dyn ? '자동 생성 문항' : '');
     return `<article class="nq"><div class="hd"><span class="tag ts">${esc(x.r.c.name)}</span>${q.v || q.dyn ? '<span class="tag tv">변형</span>' : ''}${x.w ? '<span class="tag tw">오답</span>' : ''}${x.bm ? '<span class="tag tb">북마크</span>' : ''}${x.memo ? '<span class="tag tm">메모</span>' : ''}
 <span>${esc(key)}${q.p ? ' · ' + esc(q.p) + ' 교수님' : ''}${q.g ? ' · ' + esc(q.g) : ''}</span></div>
-<div class="stem">${q.stem || ''}</div>${(q.img || []).map(s => `<img src="${esc(s)}" alt="문항 그림" loading="lazy">`).join('')}
+<div class="stem">${q.stem || ''}</div>${(q.img || []).map(s => `<a class="im" href="${esc(s)}" target="_blank" rel="noopener" title="누르면 원래 크기로 보기"><img src="${esc(s)}" alt="문항 그림" loading="lazy"></a>`).join('')}
 ${isS ? '' : `<ol>${q.o.map((o, i) => `<li>${CIR[i]} ${esc(o)}</li>`).join('')}</ol>`}
 <details><summary>정답·해설 보기</summary>${isS ? `<div class="ex"><b>모범답</b> ${esc(q.A)}</div>` : `<ol class="ans">${q.o.map((o, i) => `<li class="${i === q.a ? 'ok' : ''}">${CIR[i]} ${esc(o)}${i === q.a ? ' ✓' : ''}</li>`).join('')}</ol>`}
 ${q.E ? `<div class="ex">${esc(q.E)}</div>` : ''}</details>
