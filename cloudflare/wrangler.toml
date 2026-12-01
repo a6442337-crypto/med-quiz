@@ -1,5 +1,5 @@
 name = "med-quiz-ask"
-main = "ask-worker.js"
+main = "ask-worker.bundle.js"  # build.py가 만드는 한 파일 번들(Cloudflare Git 연결 배포용)
 compatibility_date = "2025-06-01"
 
 [vars]
