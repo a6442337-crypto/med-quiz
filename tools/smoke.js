@@ -42,6 +42,7 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
   if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 학습부에 묻기: Worker 없이도 구절 검색 결과가 나오는지 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
    const ok=await pg.waitForSelector('#askp .askp',{timeout:10000}).catch(()=>null);console.log(s,'학습부에 묻기',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
+   await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'학습부에 묻기 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}
  await b.close();srv.close();if(errs.length){console.log('오류',errs);process.exit(1)}console.log('smoke OK',slugs.length,'과목')})();
