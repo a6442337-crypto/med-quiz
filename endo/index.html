@@ -159,7 +159,8 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .tr details{border-top:1px solid var(--line);padding:12px 0}.tr summary{cursor:pointer;font-weight:700;font-size:15px}.tr summary small{color:var(--mute);font-weight:400}
 .tr .an{background:var(--varbg);border-radius:10px;padding:10px 14px;margin:8px 0}.tr .an b{color:var(--var);font-size:13px}.tr .an ul{margin:2px 0}.tr .cmp{font-size:12.5px;color:var(--mute);margin:4px 0 0 20px}
 footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5px;color:#6B4100;background:var(--warnbg);border-radius:12px}footer.miss summary{cursor:pointer}footer.miss ul{margin:4px 0 0;padding-left:18px}
-#askbtn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;padding:11px 18px;box-shadow:0 6px 20px rgba(30,94,235,.3)}body:has(.etop) #askbtn,body:has(.etop) #askp{display:none}
+#askbtn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;padding:11px 18px;box-shadow:0 6px 20px rgba(30,94,235,.3)}body:has(.etop) #askbtn,body:has(.etop) #askp,body:has(.etop) #asksel{display:none}
+#asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style></head><body>
 <header class="gh"><div class="w">
  <div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">내분비학</b><span class="dd" id="dd"></span><a class="home" href="../">과목 바꾸기</a></div>
@@ -643,5 +644,26 @@ function trendView(){app.innerHTML=trendsHtml()||'<div class="empty">이 과목�
 view=(['study','exam','note','trend'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
 render();
 /* 학습부에 묻기: 색인이 있는 과목만 버튼 표시, 누를 때 ../assets/ask.js를 불러온다 */
-if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;ab.onclick=()=>import('../assets/ask.js').then(m=>m.open(D)).catch(e=>alert('불러오기 실패: '+e.message))}
+if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
+ const askOpen=o=>import('../assets/ask.js').then(m=>m.open(D,o)).catch(e=>alert('불러오기 실패: '+e.message));
+ /* 지금 푸는 문항의 맥락(정답은 확인한 뒤에만) + 근거 강의 번호 */
+ const askCtx=()=>{if(!run||run.exam||!document.querySelector('#app .qv'))return{};const x=run.q[run.i];if(!x)return{};
+  const t=s=>{const d=document.createElement('div');d.innerHTML=s||'';return d.textContent.replace(/\s+/g,' ').trim()};
+  let c=`${PROF[x.ch]} 교수님 문항: ${t(x.stem)}`;if(x.o&&x.o.length)c+=' / 선지: '+x.o.map((o,i)=>CIR[i]+' '+o).join(' ');
+  if(run.ans[x.id]!==undefined)c+=` / 정답 ${x.A||CIR[x.a]} / 해설: ${(x.E||'').slice(0,250)}`;
+  return{ctx:c.slice(0,780),lecs:[...new Set([...(x.B||'').matchAll(/(?:학습부|강의) ?(\d+)/g)].map(m=>+m[1]))],label:`${M.name} ${run.i+1}번 문항`}};
+ ab.onclick=()=>askOpen(askCtx());
+ /* 문제 풀이 중 글자를 드래그(폰은 길게 눌러 선택)하면 'AI에게 묻기' 버튼 */
+ const sb=document.createElement('button');sb.id='asksel';sb.type='button';sb.hidden=true;sb.textContent='AI에게 묻기';document.body.appendChild(sb);
+ let selTxt='',sT;
+ const selCheck=()=>{const s=getSelection();const t=s&&!s.isCollapsed&&s.rangeCount?s.toString().replace(/\s+/g,' ').trim():'';
+  const a=t?s.getRangeAt(0).commonAncestorContainer:null;const el=a&&(a.nodeType===1?a:a.parentElement);
+  if(t.length<2||!el||!el.closest('#app .qv')||!run||run.exam){sb.hidden=true;return}
+  selTxt=t.slice(0,400);const r=s.getRangeAt(0).getBoundingClientRect(),touch=matchMedia('(pointer:coarse)').matches;
+  sb.hidden=false;sb.style.left=Math.min(innerWidth-130,Math.max(8,r.left+r.width/2-60))+'px';
+  sb.style.top=(touch||r.top<70?Math.min(innerHeight-60,r.bottom+14):r.top-46)+'px'};
+ document.addEventListener('selectionchange',()=>{clearTimeout(sT);sT=setTimeout(selCheck,200)});
+ addEventListener('scroll',()=>{if(!sb.hidden)selCheck()},{passive:true});
+ sb.addEventListener('pointerdown',e=>e.preventDefault());sb.addEventListener('mousedown',e=>e.preventDefault());
+ sb.onclick=()=>{sb.hidden=true;askOpen({...askCtx(),sel:selTxt});getSelection().removeAllRanges()}}
 </script></body></html>
