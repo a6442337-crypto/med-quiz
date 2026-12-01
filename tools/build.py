@@ -128,6 +128,12 @@ def build_subject(slug):
                       .replace('__PDF__', pdf_link.replace('class="pdf" href="summary.html"', 'class="pdf on" href="summary.html"', 1)))
     elif sp.exists():
         sp.unlink()
+    # 홈 「마이노트」(note.html)에서 과목을 넘나들며 볼 때 쓰는 문항 묶음 (그림 경로는 사이트 루트 기준)
+    prof = {c['id']: c['prof'] for c in meta['ch']}
+    qbank = [{'id': x['id'], 'k': (x.get('keys') or [None])[0], 'y': x.get('y'), 'v': bool(x.get('v')), 't': x.get('t'),
+              'p': prof.get(x.get('ch'), ''), 'g': x.get('g', ''), 'stem': x['stem'], 'o': x.get('o', []), 'a': x.get('a'), 'A': x.get('A', ''),
+              'E': x.get('E', ''), 'img': [f'{slug}/{i}' for i in x.get('img', [])]} for x in qs]
+    (R / slug / 'qbank.json').write_text(json.dumps(qbank, ensure_ascii=False, separators=(',', ':')))
     card = {'slug': slug, 'name': meta['name'], 'past': len(past), 'var': len(var), 'years': years,
             'verified': bool(meta.get('verified')), 'vlabel': label, 'vcount': vc, 'exam': meta.get('exam'), 'updated': meta.get('updated'),
             'pdf': f'{slug}/{pdf.name}' if pdf.exists() else None,
@@ -148,7 +154,16 @@ def build_home():
              'exam': tt.get(s['slug'], {}).get('exam'), 'auto': bool(s.get('auto'))}
             for s in cfg['subjects']]
     data = json.dumps({'subjects': subs, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}}, ensure_ascii=False).replace('</', '<\\/')
-    (R / 'index.html').write_text((R / 'src/home.html').read_text().replace('__DATA__', data).replace('__SYNCV__', hashlib.sha1((R / 'src/sync.js').read_bytes()).hexdigest()[:8]))
+    sv = hashlib.sha1((R / 'src/sync.js').read_bytes() + (R / 'src/note.js').read_bytes()).hexdigest()[:8]
+    home = (R / 'src/home.html').read_text()
+    (R / 'index.html').write_text(home.replace('__DATA__', data).replace('__SYNCV__', sv))
+    # 마이노트 모아보기·사이트 안내: 홈과 같은 스타일·머리글을 쓰는 별도 페이지
+    style = re.search(r'<style>(.*?)</style>', home, re.S).group(1)
+    header = re.search(r'<header class="gh">.*?</header>', home, re.S).group(0).replace(' class="on"', '')
+    for name, href in (('note.html', 'note.html'), ('guide.html', 'guide.html')):
+        h = header.replace(f'<a href="{href}">', f'<a href="{href}" class="on">')
+        (R / name).write_text((R / 'src' / name).read_text().replace('__STYLE__', style).replace('__HEADER__', h)
+                              .replace('__DATA__', data).replace('__SYNCV__', sv))
 
 
 def ask_ver():
@@ -162,6 +177,7 @@ def build_ask_assets():
     core = (R / 'src/ask-core.js').read_text()
     (R / 'assets/ask-core.js').write_text(core)
     (R / 'assets/sync.js').write_text((R / 'src/sync.js').read_text())
+    (R / 'assets/note.js').write_text((R / 'src/note.js').read_text())
     (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text().replace("from './ask-core.js'", f"from './ask-core.js?v={ask_ver()}'"))
     w = (R / 'cloudflare/ask-worker.js').read_text()
     w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')
