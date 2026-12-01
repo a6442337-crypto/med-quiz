@@ -47,7 +47,7 @@ def clean(raw):
     names = names_in(raw)
     raw = re.sub(r'<[^>\n]*학습부[^>\n]*>', '', raw)
     raw = PAGEHEAD.sub('\n', raw); raw = RUNHEAD.sub('\n', raw)
-    raw = PHONE.sub('', raw); raw = URL.sub('', raw)
+    raw = PHONE.sub('', raw); raw = URL.sub('', raw); raw = re.sub(r'\[그림 #\d+\]', '', raw)
     for n in sorted(names, key=len, reverse=True):
         raw = raw.replace(n, '')
     out, skip = [], False
