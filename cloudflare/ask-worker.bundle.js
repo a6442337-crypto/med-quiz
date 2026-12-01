@@ -97,40 +97,92 @@ function userMsg(hits, b) {
   return m + `[질문]\n${b.q}`;
 }
 
-async function gemini(env, sys, msg) {
-  const model = env.GEMINI_MODEL || 'gemini-2.5-flash';
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-    method: 'POST', signal: AbortSignal.timeout(25e3),
-    headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: msg }] }],
-      generationConfig: { temperature: 0.2, maxOutputTokens: 1024, thinkingConfig: { thinkingBudget: 0 } },
-    }),
-  });
-  if (!r.ok) throw new Error(`gemini ${r.status} ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`);
-  const j = await r.json();
-  const t = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
-  if (!t) throw new Error('gemini 빈 답');
-  return t;
+// 무료 모델 이름은 제공사 사정으로 자주 바뀐다(옛 이름은 404·decommissioned).
+// 그래서 정한 이름이 없거나 실패하면 제공사의 모델 목록에서 쓸 만한 것을 골라 다시 한 번 시도한다(인스턴스 메모리에 기억).
+const picked = {};
+const gone = (st, body) => st === 404 || /not.?found|decommission|deprecat|no longer|does not exist|is not supported|unavailable|no endpoints/i.test(body);
+const short = t => t.replace(/\s+/g, ' ').slice(0, 160);
+
+async function listJSON(url, headers) {
+  const r = await fetch(url, { headers, signal: AbortSignal.timeout(10e3) });
+  if (!r.ok) throw new Error(`모델 목록 ${r.status}`);
+  return r.json();
 }
 
-async function openaiLike(url, key, model, sys, msg, extra = {}) {
-  const r = await fetch(url, {
+// 이름 후보들 중 선호 패턴 순서대로 첫 번째
+function prefer(ids, pats, bad = /(vision|audio|tts|whisper|guard|embed|image|lite|preview|exp|thinking|search)/i) {
+  const ok = ids.filter(i => !bad.test(i));
+  for (const p of pats) { const m = ok.filter(i => p.test(i)).sort().reverse(); if (m.length) return m[0]; }
+  return ok[0] || ids[0];
+}
+
+async function geminiCall(env, model, sys, msg, think) {
+  const g = { temperature: 0.2, maxOutputTokens: 1536 };
+  if (think) g.thinkingConfig = { thinkingBudget: 0 };
+  return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', signal: AbortSignal.timeout(25e3),
-    headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, ...extra },
-    body: JSON.stringify({ model, temperature: 0.2, max_tokens: 1024, messages: [{ role: 'system', content: sys }, { role: 'user', content: msg }] }),
+    headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY },
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: msg }] }], generationConfig: g }),
   });
-  if (!r.ok) throw new Error(`${new URL(url).host} ${r.status} ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`);
-  const t = (await r.json()).choices?.[0]?.message?.content?.trim();
-  if (!t) throw new Error(`${new URL(url).host} 빈 답`);
-  return t;
+}
+
+async function geminiModels(env) {
+  const j = await listJSON('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { 'x-goog-api-key': env.GEMINI_KEY });
+  const ids = (j.models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name.replace(/^models\//, ''));
+  return prefer(ids, [/^gemini-flash-latest$/, /^gemini-[\d.]+-flash$/, /^gemini-.*flash/, /^gemini-/]);
+}
+
+async function gemini(env, sys, msg) {
+  let model = env.GEMINI_MODEL || picked.gemini || 'gemini-flash-latest', tried = false;
+  for (;;) {
+    let r = await geminiCall(env, model, sys, msg, true);
+    let body = r.ok ? '' : await r.text();
+    if (!r.ok && r.status === 400 && /thinking/i.test(body)) { r = await geminiCall(env, model, sys, msg, false); body = r.ok ? '' : await r.text(); }
+    if (r.ok) {
+      const t = ((await r.json()).candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
+      if (!t) throw new Error(`gemini(${model}) 빈 답`);
+      picked.gemini = model; return t;
+    }
+    if (tried || !gone(r.status, body)) throw new Error(`gemini(${model}) ${r.status} ${short(body)}`);
+    tried = true; model = await geminiModels(env);
+  }
+}
+
+const OAI = {
+  groq: { url: 'https://api.groq.com/openai/v1', key: e => e.GROQ_KEY, model: e => e.GROQ_MODEL, def: 'llama-3.3-70b-versatile',
+    pick: ids => prefer(ids, [/llama-3\.3-70b/, /llama.*70b/, /gpt-oss-120b/, /qwen.*3/, /llama/, /gpt-oss/]) },
+  openrouter: { url: 'https://openrouter.ai/api/v1', key: e => e.OPENROUTER_KEY, model: e => e.OPENROUTER_MODEL, def: 'meta-llama/llama-3.3-70b-instruct:free',
+    extra: { 'X-Title': 'med-quiz ask' },
+    pick: ids => prefer(ids.filter(i => i.endsWith(':free')), [/llama-3\.3-70b/, /gpt-oss-120b/, /deepseek/, /qwen/, /gemma/, /llama/]) },
+};
+
+async function openaiLike(id, env, sys, msg) {
+  const P = OAI[id], key = P.key(env);
+  let model = P.model(env) || picked[id] || P.def, tried = false;
+  for (;;) {
+    const r = await fetch(`${P.url}/chat/completions`, {
+      method: 'POST', signal: AbortSignal.timeout(25e3),
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, ...(P.extra || {}) },
+      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 1024, messages: [{ role: 'system', content: sys }, { role: 'user', content: msg }] }),
+    });
+    if (r.ok) {
+      const t = (await r.json()).choices?.[0]?.message?.content?.trim();
+      if (!t) throw new Error(`${id}(${model}) 빈 답`);
+      picked[id] = model; return t;
+    }
+    const body = await r.text();
+    if (tried || !gone(r.status, body)) throw new Error(`${id}(${model}) ${r.status} ${short(body)}`);
+    tried = true;
+    const j = await listJSON(`${P.url}/models`, { authorization: `Bearer ${key}` });
+    model = P.pick((j.data || []).map(m => m.id));
+    if (!model) throw new Error(`${id} 쓸 수 있는 모델 없음`);
+  }
 }
 
 const PROVIDERS = [
   ['gemini', e => e.GEMINI_KEY, (e, s, m) => gemini(e, s, m)],
-  ['groq', e => e.GROQ_KEY, (e, s, m) => openaiLike('https://api.groq.com/openai/v1/chat/completions', e.GROQ_KEY, e.GROQ_MODEL || 'llama-3.3-70b-versatile', s, m)],
-  ['openrouter', e => e.OPENROUTER_KEY, (e, s, m) => openaiLike('https://openrouter.ai/api/v1/chat/completions', e.OPENROUTER_KEY,
-    e.OPENROUTER_MODEL || 'meta-llama/llama-3.3-70b-instruct:free', s, m, { 'X-Title': 'med-quiz ask' })],
+  ['groq', e => e.GROQ_KEY, (e, s, m) => openaiLike('groq', e, s, m)],
+  ['openrouter', e => e.OPENROUTER_KEY, (e, s, m) => openaiLike('openrouter', e, s, m)],
 ];
 
 export default {
@@ -143,7 +195,7 @@ export default {
     const out = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: H });
     if (req.method === 'OPTIONS') return new Response(null, { headers: H });
     if (req.method === 'GET' && new URL(req.url).pathname === '/health')
-      return out({ ok: true, site: env.SITE || null, allow: env.ALLOW_ORIGIN || null, keys: Object.fromEntries(PROVIDERS.map(([id, has]) => [id, !!has(env)])) });
+      return out({ ok: true, site: env.SITE || null, allow: env.ALLOW_ORIGIN || null, keys: Object.fromEntries(PROVIDERS.map(([id, has]) => [id, !!has(env)])), models: picked });
     if (req.method !== 'POST' || new URL(req.url).pathname !== '/ask') return out({ error: 'POST /ask 만 받습니다' }, 404);
     if (!ok) return out({ error: '허용되지 않은 사이트' }, 403);
     if (limited(req.headers.get('cf-connecting-ip') || '?')) return out({ error: '질문이 너무 많아요. 잠시 뒤에 다시 해 주세요.' }, 429);
