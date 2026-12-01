@@ -1,58 +1,807 @@
-내분비계 병리 조직학 (2026/11/13)
-강의 내용은 작년과 거의 비슷하고 학습부 순서는 강의 순서를 따랐습니다. 교수님께서 야마, 피마를 잘 타주시는 편이고 작년엔 25Pま가 붙은 곳에서 2문제 출제되었습니다.
+순서는 강의 순서를 따랐습니다. 작년 학습부 중 올해 강의안에 없고 언급도 없던 내용(부갑상샘, 예전
+WHO 분류표, 갑상샘 해부 그림 등) 은 삭제했습니다. 교수님께서 야마, 피마를 잘 타주시는 편이고 작년
+엔 25Pま가 붙은 곳에서 2문제 출제되었습니다.
+기출 먼저 보시는 걸 추천드립니다. (너무 급하시면 기출만 봐도 될 것 같습니다.) 19년도(p. 54~)부터는
+기근홍 교수님 기출입니다. 경향이 너무 달라서 보실 필요 없습니다. 초안에서 크게 변화된 부분은 없습
+니다. 23ま 표기(25ま 아닙니다!) 추가한 게 있습니다. 단순한 오타 및 서식 수정, 가독성을 위한 수정은
+따로 기재하지 않았습니다.
+2p 설명 추가 / 3p 사진 교체 / 4p 설명 추가 / 7p 26검안) 추가 / 10p 23ま 표기 추가 / 14p 사진 추
+가
 Ⅰ. 갑상샘 병리 총론
-26pf) 수술전후 Follow-up할 때 biopsy(조직학적·세포학적 소견)가 특히 중요한 장기가 thyroid와 kidney → 시험에서도 thyroid, kidney는 사진으로 종종 나옴.
-1. 갑상샘(thyroid gland): 정상 thyroid는 목 한가운데 위치, 싱싱한 살코기처럼 팽팽하고 붉은 장기. 수없이 많은 빨간 방(follicle)으로 구성. 방의 바깥은 소포상피세포(follicular epithelial cell)가 피복, 방의 안은 colloid. 갑상샘의 세포는 두 가지: ① follicular epithelial cell(소포상피세포): 방을 피복, thyroid hormone(T3, T4) 분비 ② parafollicular cell(부소포세포, C cell): 방과 방 사이 바깥에 위치, 칼슘 조절을 하는 calcitonin 분비. 내분비 기관이므로 방 바로 바깥에 blood vessel이 가득 → 만든 호르몬을 관(duct)이 아니라 인접 혈관으로 바로 내보냄.
-26pf) 정상에서는 얇은 세포가 얇은 벽으로 피복하고 colloid가 꽉 차 있지만, hyperplastic해지면 피복하는 세포가 커지고 뚱뚱해짐
-2. 갑상샘 호르몬의 합성과 분비: ① 요오드 유입: 혈관에서 요오드가 channel을 통해 소포상피세포 안으로 → colloid로 내보냄 ② thyroglobulin 분비: 소포상피세포가 thyroglobulin(thyroid hormone의 주재료 단백질)을 colloid로 분비 ③ 요오드 산화 + 결합: colloid에서 요오드가 thyroid peroxidase에 의해 oxidation → thyroglobulin과 합체 (26pf: Hashimoto thyroiditis에서 thyroid peroxidase에 대한 antibody가 형성) ④ 재흡수·분해·분비: endocytosis로 세포 안으로 → proteolysis로 분해 → T3, T4가 혈관으로 빠져나감
-3. 갑상샘 질환의 분류: Hyperthyroidism / Hypothyroidism, thyroiditis, goiter (diffuse, multinodular), Graves Disease, neoplasms. 26pf) 내분비 기관의 증상은 ① 호르몬 과다 ② 호르몬 과소 ③ mass effect 세 가지로 나타남
-Ⅱ. Thyroiditis: Hashimoto, granulomatous, lymphocytic 세 가지를 다룸 (neoplasm과 감별해야 하기 때문)
-1. Hashimoto's thyroiditis 22,23,25,26Pま
-thyroid의 자가면역 질환 26Pま: hypothyroidism → Hashimoto / hyperthyroidism → Graves disease
-1) Pathogenesis: Breakdown in self-tolerance to thyroid auto-Ags; circulating auto-Abs against thyroglobulin & thyroid peroxidase 20ま. 자기 단백질을 self로 인정하지 않아 autoantibody가 공격 → thyroid 실질 자체가 파괴됨. 기전: ① CD8+ cytotoxic T cell이 thyroid epithelium 직접 파괴 ② CD4+ Th1 cell → IFN-γ → activated macrophage → thyrocyte injury ③ plasma cell의 anti-thyroid antibody 결합 → NK cell (ADCC)
-강의안 문제: 목이 붓고(goiter) 피곤함(hypothyroidism), TSH↑, 갑상샘과산화효소항체 매우 높음, 유리 T4 아직 정상, TSH 수용체 항체 정상(Graves R/O) → Hashimoto thyroiditis
-2) Morphology: usually diffusely enlarged. 현미경: extensive mononuclear inflammatory infiltrate, well-developed germinal centers(B cell이 plasma cell로 분화할 준비가 된 곳), abundant eosinophilic granular cytoplasm (Hurthle cell) 21Pま 20,21ま, delicate fibrosis. 갑상샘 실질이 파괴되고 lymphoid cell로 대체됨. Hurthle cell + 굉장히 심한 lymphocytic infiltration → Hashimoto
-2. Granulomatous (de Quervain) thyroiditis = Subacute thyroiditis
-S/O viral infection (mumps, measles, adenovirus, coxsackie virus 등), 유행 귀밑샘염·상기도 감염 등과 동반, >50%에서 바이러스 항체(+), 감염병과 유사한 임상경과. self-limited disease, pain과 granulomatous inflammation이 특징. granuloma, giant cell 형성. TB는 caseous necrosis가 있지만 de Quervain은 caseous necrosis 없음.
-26pf) 종양과 감별해야 함. 세포검사에서 giant cell이 나오면 tumor giant cell로 오인되어 수술하는 경우가 드물게 있음
-3. Subacute lymphocytic thyroiditis: goiterous enlargement, postpartum thyroiditis와 유사 → Hashimoto의 variant(anti-thyroid peroxidase Ab, 자가면역질환 가족력). 26pf) 제목만 알아두면 됨
+Ⅱ. Thyroiditis
+1. Hashimoto’s thyroiditis
+2. Granulomatous (de Quervain) thyroiditis
+3. Subacute lymphocytic thyroiditis
+Ⅲ. Graves Disease
+Ⅳ. Goiter (diffuse, multinodular)
+Ⅴ. Neoplasms
+Ⅵ. Thyroid Fine Needle Aspiration (FNA)
+Ⅶ. WHO classification
+Ⅷ. 갑상샘 종양 각론
+1. Follicular adenoma
+2. Follicular carcinoma
+3. NIFTP
+4. Papillary carcinoma
+5. Anaplastic carcinoma
+6. Medullary carcinoma
+Ⅸ. 기출문제 (p. 24~)
+Ⅰ. 갑상샘 병리 총론
+26pf) 수술 전후 Follow-up할 때 biopsy(조직학적·세포학적 소견)가 특히 중요한 장기가 thyroid와 kidney
+→ 시험에서도 thyroid, kidney는 사진으로 종종 나옴 . 거꾸로 생각하면 임상의가 환자를 follow-up할 때
+더 중요한 소견이라는 뜻
+1. 갑상샘(= 갑상선, thyroid gland)
+정상 thyroid: 목 한가운데 위치, 싱싱한 살코기처럼 탱탱하고 붉은 장기
+BV
+Follicular epithelial cell 소포상피세포
+구조: 수없이 많은 빨간 방(follicle)으로 구성
+- 방의 바깥 : 소포상피세포 (follicular epithelial cell)가 피복
+- 방의 안: colloid(액체 )가 들어있음
+갑상샘의 세포는 두 가지
+① follicular epithelial cell (소포상피세포): 방(follicle)을 피복 main
+② parafollicular cell( 부소포세포): 방과 방 사이 바깥 (간질)에 위치
+내분비 기관이므로 방 바로 바깥에 blood vessel(BV)이 가득 차 있음
+→ 만든 호르몬을 관(duct)으로 보내지 않고, 인접한 혈관으로 바로 내보내 circulation 시킴
+• 소포세포(follicular cell): 방을 둘러싸고 있으며, thyroid hormone(T3, T4) 분비
+• 부소포세포 (parafollicular cell, C cell): 칼슘 조절을 하는 calcitonin 분비
+26pf) 정상에서는 얇은 세포가 얇게 벽을 피복하고 colloid가 꽉 차 있지만, hyperplastic해지면 피복하는
+세포가 커지고 뚱뚱해짐
+26pf) 맨 왼쪽 그림은 세포를 구별하고 이해시키기 위해 소포상피세포를 과장해서 그린 그림
+2. 갑상샘 호르몬의 합성과 분비
+그림의 파란 방 = 소포상피세포
+① 요오드 유입: 인접한 blood vessel에서 요오드가 세포막의 channel 을 통해 소포상피세포 안으로 들어
+옴 → 세포는 요오드를 colloid( 안쪽 빨간 방)로 내보냄
+② thyroglobulin 분비: 소포상피세포가 thyroglobulin(thyroid hormone의 주재료인 단백질)을 같이 분비해
+colloid로 내보냄
+③ 요오드 산화 + 결합 (colloid 안 ): colloid 로 들어온 요오드가 thyroid peroxidase라는 효소에 의해
+oxidation → 이미 만들어져 있던 thyroglobulin과 합체해 큰 덩어리 형성
+26pf) Hashimoto thyroiditis에서 thyroid peroxidase에 대한 antibody가 형성
+④ 재흡수 , 분해, 분비 : 덩어리가 endocytosis 통해 다시 세포 안으로 → 단백질 분해효소(proteolysis)에
+의해 큰 가닥이 분해 → T3, T4가 각각 인접한 blood vessel로 빠져나감
+3. 갑상샘 질환의 분류
+Hyperthyroidism / Hypothyroidism
+thyroiditis
+goiter (diffuse, multinodular)
+Graves Disease
+neoplasms
+26pf) 내분비 기관의 증상은 ① 호르몬이 너무 많이 분비, ② 너무 적게 분비, ③ mass effect 이 3가지로
+증상이 나타남
+Ⅱ. Thyroiditis
+thyroiditis는 보통 Hashimoto thyroiditis, granulomatous thyroiditis, lymphocytic thyroiditis 3 가지를 다룸
+pf) neoplasm과 감별해야 하기 때문
+1. Hashimoto’s thyroiditis 22,23,25,26Pま
+thyroid의 자가면역 질환 26Pま : hypothyroidism → Hashimoto / hyperthyroidism → Graves disease
+1) Pathogenesis
+Breakdown in self-tolerance to thyroid auto-Ags
+: circulating auto-Abs against thyroglobulin & thyroid peroxidase 20ま
+자가면역(autoimmune disease) = self-tolerance가 깨지는 것 , 내가 나를 봐줘야 하는데 , 내 면역세
+포가 나를 봐주지 않음
+thyroid의 자기 단백질 (antigen)을 self로 인정하지 않음→ auto-antibody가 만들어져 공격
+- 대상 antigen: thyroglobulin, thyroid peroxidase(요오드 산화에 필요한 효소 )
+여러 immune reaction에 의해 결국 cytotoxicity가 일어나서 thyroid hormone을 분비할 수 있는
+thyroid 실질 자체가 다 파괴됨
+그림의 세 가지 기전: ① CD8+ cytotoxic T cell이 thyroid epithelium 직접 파괴(T-cell– mediated
+cytotoxicity) ② CD4+ Th1 cell → IFN- γ → activated macrophage → thyrocyte injury ③ plasma
+cell이 분비한
+anti-thyroid antibody가 결합 →
+cytotoxicity)
+NK cell
+(antibody-dependent cell-mediated
+26pf) 임종평
+정도 되면 이처럼 문제가 확대되어 나옴, 검토해보기. 문제 풀지않고 넘어갔습니다 .
+Q49. ④ 하시모토갑상샘염
+목이 붓는다 → goiterous하게 자람 / 피곤하다 → hypothyroidism
+갑상샘자극호르몬(TSH) ↑, 갑상샘과산화효소항체가 매우 높음, 유리 T4는 아직 정상
+갑상샘자극호르몬수용체항체: 정상이므로 Graves’ R/O → Hashimoto thyroiditis
+2) Morphology
+희끗희끗한 하트 모양
+= germinal center:
+germinal center B cell이 언제든 항체를 분비할
+plasma cell 로 분화할 준비를 하는 곳
+정상
+Hurthle cell: 납작한
+thyroid 벽이 아니라,
+왼쪽 1/3: 남은
+정상 thyroid
+갑상샘 실질이 파괴되고
+실질
+lymphoid cell 로 대체된 것,
+빨갛게(eosinophilic) 변한
+thyroid hormone을
+소포상피세포
+만들어내는 공장 자체가 다
+파괴됨
+• usually diffusely enlarged
+• 현미경적소견
+- extensive mononuclear inflammatory infiltrate, well-developed germinal centers
+- abundant eosinophilic granular cytoplasm (Hurthle cell) 20,21ま 21Pま
+- delicate fibrosis
+Clinical features
+Hurthle cell + 굉장히 심한 lymphocytic infiltration 소견 → Hashimoto
+2. Granulomatous (de Quervain) thyroiditis
+• Subacute thyroiditis = Granulomatous thyroiditis = De quervain thyroiditis
+1) Pathogenesis
+; S/O viral infection
+(mumps, measles, adenovirus, coxsackie virus, etc)
+- 유행 귀밑샘염, 상기도 감염, 간엽폐렴, 감염단핵구증 등과 동반 ↑
+- > 50%: 바이러스에 대한 항체 (+)
+- 감염병과 유사한 임상경과
+- Granulomatous (de Quervain) thyroiditis is a self-limited disease, probably secondary to a viral
+infection, and is characterized by pain and granulomatous inflammation of the thyroid
+granuloma, giant cell 형성 = histiocyte, macrophage들이 병변을 이루는 것 (오른쪽 사진 빨간 원)
+TB: granulomatous inflammation with caseous necrosis
+de Quervain: caseous necrosis 없음
+원인: 아직 모르지만 viral infection 때문일 것으로 의심
+26pf) 종양과 감별해야 한다. thyroid가 커져 세포검사를 했는데 큰 세포 · giant cell이 나오면,
+tumor giant cell 로 오인되어 수술하는 경우가 드물게 있음
+3. Subacute lymphocytic thyroiditis
+• goiterous enlargement of the gland
+• resembles postpartum thyroiditis
+→ variants of Hashimoto thyroiditis
+(circulating anti-thyroid peroxidase Ab, FHx. of autoimmune d’s)
+lymphocyte가 많이 침윤되어 있지만, Hashimoto 같은 autoimmune disease는 아닌 thyroiditis
+26pf) 제목만 한번 알아두면 됨
 Ⅲ. Graves Disease 20ま 22,23,26Pま
-내부 원인에 의한 hyperthyroidism의 가장 흔한 원인 20ま. 자가면역으로 갑상샘의 성장과 기능을 자극하는 항체에 의해 시작. 유전 관여(일란성 쌍둥이 일치율 30~40%)
-1) Pathogenesis 20ま: breakdown in self-tolerance; Multiple Anti-TSH receptor Abs: ① Thyroid-stimulating Immunoglobulin (약 90%, 가장 흔함) ② Thyroid growth-stimulating Immunoglobulin ③ TSH-binding inhibitor Immunoglobulin. 정상은 TSH가 TSH receptor에 결합해 호르몬 분비, Graves는 TSH receptor에 대한 autoantibody가 receptor를 자극해 호르몬 과다 분비. 26pf) 세 가지 이름을 다 외울 필요는 없음
-강의안 문제: 손 떨림·두근거림·체중 감소, 갑상샘스캔에서 전반적으로 미만성 비대, TSH↓ 유리 T4↑, TSH receptor Ab 증가 → Graves disease. 26pf) 방사성 요오드 섭취 검사 사진 + 어떤 항체 + T3·T4 상태로 진단을 맞추는 문제가 나옴
-2) Morphology: symmetrically enlarged because of diffuse hypertrophy & hyperplasia of thyroid follicular epithelial cells 20ま, soft meaty appearance. 방사성 요오드 섭취 검사에서 전체적으로 커지고 수치가 높으면 Graves. 26pf) mass effect 때문에 수술하는 경우도 간혹 있음
-Ⅳ. Goiter 갑상샘 종대
-1. Diffuse nontoxic (simple) goiter: diffusely and uniformly enlarged, 대부분 hyper/hypothyroidism 없음, colloid의 massive accumulation (Colloid goiter). nontoxic = 호르몬을 분비하지 않는
-2. Multinodular goiter 25Pま: hyperplasia와 involution의 반복 → 불규칙한 비대(오래된 simple goiter → multinodular). 가장 극단적인 갑상샘 비대, neoplasm으로 오인되기 쉬움. 오래되면 내부 석회화·출혈. sono에서 표면이 매끄러우면 benign, 모습이 안 좋으면 FNA
+• 내부 원인에 의한 hyperthyroidism의 가장 흔한 원인 20ま (병에 의한 것이 아님)
+26검안 ) 병에 의한 것이 아니라는 말은 아마 'secondary'한 질환이 아니라는 말 같습니다.
+• 자가면역으로 갑상샘의 성장과 기능을 자극하는 항체에 의해 시작
+• 유전적 결함 관여↑ - concordance rate in monozygotic twins: 30~40%
+1) Pathogenesis 20ま
+; breakdown in self-tolerance to thyroid auto-Ag
+Multiple Anti-TSH receptor Abs
+① Thyroid-stimulating Immunoglobulin (about 90%) (갑상샘 자극 면역글로불린 ) - m/c
+② Thyroid growth-stimulating Immunoglobulin (갑상샘 성장 면역글로불린 )
+③ TSH-binding inhibitor Immunoglobulin (갑상샘 자극호르몬 결합억제 면역글로불린)
+26pf) 세 가지 이름을 다 외울 필요 없고 , "자극 "해서 호르몬이 나오겠구나 정도로 이해
+<정상 >
+- thyroid 세포(소포상피세포 ) 표면에 TSH receptor가 있음
+- pituitary gland 에서 분비한 TSH가 결합 → thyroid hormone 분비 시작
+<Graves disease>
+- TSH receptor 에 대한 autoantibody가 생겨남
+- TSH가 아닌데도 항체가 receptor 를 건드리면 자극됨
+→ 호르몬을 분비해 버림 → 과도한 호르몬 분비 = Graves disease
+Q31: ④ 그레이브스병
+양쪽 손 떨림 / 가슴 두근거림 / 급격한 체중 감소 → hyperthyroidism 증상
+갑상샘 스캔: 전반적으로 미만성으로 커져 있는 thyroid (일부만 커진 mass와 다름 )
+TSH가 뚝 떨어지고 유리 T4는 많이 올라가 있음 (hyperthyroidism), 갑상샘과산화효소항체도 증가
+갑상샘자극호르몬수용체항체(TSH receptor Ab) 증가 → Graves disease
+26pf) 2 학년에서는 방사성 요오드 섭취 검사 사진 + 어떤 항체가 형성됐는지 + 현재 T3·T4 상태를
+보고 진단을 맞추는 문제가 나옴
+2) Morphology
+정상 thyroid(아래)와 달리
+물에 부은 듯 커진 thyroid의 모습(위)
+colloid를 lining 하는 follicular cell의
+hypertrophy & hyperplasia
+• symmetrically enlarged: 어느 한 쪽만 커진 게 아니라 thyroid 전체가 커짐
+; because of diffuse hypertrophy & hyperplasia of thyroid follicular epithelial cells 20ま
+• soft, meaty appearance
+• widespread hypertrophy & hyperplasia of follicular epithelium
+→ 방사성 요오드 섭취 검사에서 전체적으로 커져 있고 전체적으로 수치가 높아진 사진이면
+Graves disease 진단
+26pf) 질환 자체보다 너무 커져서 중요 기관을 누르는 mass effect 때문에 수술하는 경우도 간혹
+있음
+Ⅳ. Goiter (diffuse, multinodular) 갑상샘 종대
+goiter: thyroid의 enlargement(갑상샘 종대)
+diffuse하게 나타날 수도, 지저분한 결절이 여러 개 있는 것처럼 (multinodular) 나타날 수도 있음
+1. Diffuse nontoxic (simple) goiter
+• diffusely and uniformly enlarged
+with no evidence of hyper- or hypothyroidism in most cases
+• morphology
+- marked enlargement
+secondary to massive accumulation of colloid (Colloid goiter)
+26pf) nontoxic = 호르몬을 분비하지 않는(nonfunctional)
+2. Multinodular goiter 다결절 갑상샘종 25Pま
+• recurrent episode of hyperplasia and involution
+→ more irregular enlargement of the thyroid (long standing simple goiters → multinodular goiters)
+• the most extreme thyroid enlargement, more frequently mistaken for neoplasm
+크고 작은 hyperplastic 한 결절이 계속 생겼다 줄어들었다를 반복하면서 못생겨진 모습이 됨
+→ 오래되면 내부에 석회화, 출혈도 일어남
+오른쪽 사진 윗부분은 비교적 매끈한 결절, 아래 부분은 지저분한 결절 두 개
+→ neoplasm으로 오인할 수 있음
+대부분 내과에서 sono 검사
+→ 표면이 매끄러우면 benign lesion
+→ 모습이 안 좋으면 세침흡인검사(FNA)로 세포 검사를 함
 Ⅴ. Neoplasms
 follicular epithelial cell → Adenoma / papillary carcinoma / follicular carcinoma / anaplastic carcinoma
-parafollicular cell (C cell) → medullary carcinoma 20,21,25ま 23,25,26Pま (기원이 완전히 다른 종양)
-<종양별 대표 gene : BRAF / RAS / RET> 22,23,25,26Pま
-① Papillary carcinoma → BRAF mutation 25ま (가장 많고 중요). 26pf) FNA할 때 내과에서 BRAF 검사를 거의 routine으로 order
+parafollicular cell (C cell) → medullary carcinoma 20,21,25ま 23,25,26Pま
+: 수질암종 (medullary carcinoma) 은 완전히 기원이 다른 바깥쪽 C cell(parafollicular cell) 이 만드는 종양
+<종양별 대표 gene: BRAF / RAS / RET> 22,23,25,26Pま
+① Papillary carcinoma → BRAF mutation 23ま25ま
+- 가장 많고 중요한 mutation
+26pf) sono 소견이 안 좋아 cancer가 의심되어 FNA를 할 때, 내과에서 BRAF mutation 검사를 거의
+routine으로 order하는 경우 많음
 ② Follicular adenoma, follicular carcinoma → RAS mutation
-③ Medullary carcinoma → RET mutation
-- 분화가 나쁜 종양(poorly differentiated, anaplastic)으로 갈수록 TERT mutation 증가. 26pf) 처음부터 anaplastic으로 생기기도 하고, 기존 cancer가 나쁜 mutation을 획득해 progression하기도 함
-Ⅵ. Thyroid FNA (세침흡인검사): sono로 보면서 주사기로 세포를 흡인 → 병리과에서 세포 검사. 26pf) 1차 의료에서도 FNA 결과지를 받아보므로 알고 있어야 함
-Bethesda system: Nondiagnostic(세포가 너무 없음, 재검) / Benign / AUS(Atypia of undetermined significance) / Follicular neoplasm(FN, FN-OFN; category 4, adenoma인지 carcinoma인지 모름) / Suspicious for malignancy / Malignant. 26pf) 표를 외우라는 것이 아니라 임종평 때문에 소개
-강의안 문제 Q28: 갑상선 기능 정상, FNA에서 AUS, 3개월 뒤 재검도 AUS → ③ BRAF V600E 검사. Q39: 목 초음파에서 저에코 고형결절 → 다음 검사는 ② 세침흡인검사
-Ⅶ. WHO classification 25Pま (2022): Cell of origin, Pathologic features, Molecular profiles 26Pま, Biological behavior로 분류. 26pf) DNA·RNA mutation 검사가 있어야 진단 가능한 암종이 많아짐
-분류: Developmental abnormalities / Follicular cell-derived neoplasms(Benign, Low risk, Malignant) / C-cell derived carcinoma(medullary) / Mixed medullary and follicular / Salivary gland-type / uncertain histogenesis / Thymic / Embryonal
-NIFTP: low risk neoplasm, capsule이 분명해 바깥으로 나가지 않았는데 내부 세포는 papillary carcinoma의 핵(멍청한 핵, 핵 내 inclusion)을 가진 종양 = 예전 papillary carcinoma follicular variant → 너무 aggressive하게 치료하지 말고 지켜보라는 뜻. ICD code: 양성 /0, 악성 /3, NIFTP 같은 borderline은 /1 (전이·재발 가능해 close follow-up)
+③ C cell(medullary carcinoma) → RET mutation
+- 분화가 나쁜 종양(poorly differentiated, anaplastic)으로 갈수록 TERT mutation이 많이 나타남
+26pf) 처음부터 anaplastic carcinoma로 생길 수도 있지만 , 이전의 cancer가 오래되면서 다른 나쁜
+mutation을 획득해 점점 progression하는 경우도 있음. 예후가 아주 나쁘다 .
+Ⅵ. Thyroid Fine Needle Aspiration (FNA) Biopsy 세침흡인검사
+목 한가운데 있는 thyroid를 sono probe( 초음파)로 보면서 병변을 확인하고, 주사기를 넣어 세포를 흡인
+→ 세포를 slide에 털어서 병리과로 보내면 병리과에서 세포 검사
+26pf) 조직 검사도 obsessive한 작업인데 , 세포를 보는 것은 더 obsessive함.
+요즘은 molecular 검사(DNA 수준)까지 함
+26pf) 진단은 병리에서 하지만 내과·내분비외과 선생님들은 FNA 를 아주 잘 알아야 함. 1차 의료를 하더라
+도 내과·가정의학과에서 FNA를 많이 하고 결과지를 받아보게 되므로 결과지를 알고 있어야 함
+Bethesda system: 전 세계에서 thyroid FNA에 모두 동일하게 적용하여 진단하는 system
+- Nondiagnostic: 세포가 너무 없어서 읽을 수 없음
+- Benign
+- Atypia of undetermined significance(AUS)
+- Follicular neoplasm (FN) and follicular neoplasm –oncocytic follicular neoplasm (FN-OFN)
+→ category 4: follicular adenoma인지 carcinoma인지 잘 모르겠는 follicular neoplasm
+- Suspicious for malignancy(SFM): papillary든 뭐든 malignancy가 의심됨
+- Malignant: 진짜 malignancy
+26pf) 표를 외우라는 것이 아니라, 임종평 때문에 소개
+Q28: ③ BRAF V600E 검사
+갑상선 초음파 사진, 갑상선 기능검사는 정상(호르몬은 잘 분비) → 초음파 유도하 FNA 에서 AUS(atypia
+of undetermined significance) → 확진이 안 되어 3개월 뒤 다시 했는데 똑같이 AUS
+AUS 는 병리의사가 보이는 대로 쓰는 term이 아니라 Bethesda system에 정해진 term
+→ "세포 검사는 좀 이상한데 malignancy라고 하기에는 부족하구나 "로 인지해야 함
+pf) 처치는 임상 교수님과 공부하세요
+Q39: ② 세침흡인검사,
+목 초음파에서 저에코 고형결절이 나타남 → sono 를 봤는데 뭔가 이상하면 그 다음은 세침흡인검사
+Ⅶ. WHO classification 25Pま
+Tumors of the Thyroid Gland in the 2022 WHO Classification
+WHO classification은 전 세계 종양학자· 병리학자가 모여 주기적으로 바꾸며, 장기 별로 각각 바뀜
+→ 가장 최근 2022년에 thyroid cancer 분류 바뀜
+Allows for a clearer understanding of:
+• Cell of origin: 기원 세포가 follicular cell인지 parafollicular cell인지
+• Pathologic features: 생긴 모양
+• Molecular profiles 26Pま: DNA 검사상의 mutated type
+• Biological behavior
+26pf) 모든 장기의 분류에서 DNA·RNA mutation 검사를 해야만 진단할 수 있는 암종이 굉장히 많아짐
+전체분류:
+1. Developmental abnormalities (발생학적 이상)
+2. Follicular cell-derived neoplasms: Benign / Low risk / Malignant neoplasms
+3. Thyroid C-cell derived carcinoma: medullary carcinoma 1개
+4. Mixed medullary and follicular-cell derived carcinomas
+5. Salivary gland-type carcinomas of the thyroid
+6. Thyroid tumors of uncertain histogenesis
+7. Thymic tumors within the thyroid
+8. Embryonal thyroid neoplasms
+NIFTP: low risk neoplasm의 새 용어. capsule이 아주 분명하게 있어 바깥으로 튀어나가지는 않았는데 ,
+내부 세포는 papillary carcinoma의 핵 모습 (멍청하게 생긴 핵 , 핵 안의 동그란 inclusion) 을 가진 종양
+= 옛날엔 papillary carcinoma 의 follicular variant, 이제 너무 aggressive하게 치료하지 말고 지켜보거나
+커지면 수술하라는 뜻
+26pf) 수년 전 WHO 분류에 들어온 개념으로, 내분비를 하는 사람들은 꼭 알고 있어야 함
+(뒤에서 다시 나옵니다)
+ICD code : 모든 장기에서 양성 종양은 /0, 모든 악성 종양은 /3, NIFTP 같은 것은 /1을 붙임
+/1 = borderline tumor: 어디로 튈지 모름 → 지금은 악성이 아니지만 meta, recur 를 할 수 있어 계속
+close follow-up이 필요한 종양
 Ⅷ. 갑상샘 종양 각론
-1. Follicular adenoma vs Nodular hyperplasia: solitary mass, follicular hyperplasia·carcinoma와 감별 어려움. well-defined, intact capsule 21,23,25,26Pま → multinodular goiter(nodular hyperplasia)와 감별에 중요. capsule이 있으면 follicular adenoma, 없으면 nodular hyperplasia. 26pf) "Capsule이 있으면 follicular adenoma" 이것만 기억
-2. Follicular carcinoma: 육안으로 adenoma와 감별 어려움. capsule 안 세포 증식만으로는 양성/악성 구분 불가 → 진단 기준은 capsule 밖으로 나갔는가: capsular invasion 또는 angio/vascular invasion이 하나라도 있으면 follicular carcinoma. 분류: minimally invasive(capsule invasion only) / encapsulated angioinvasive(<4 vessels limited, ≥4 extensive) / widely invasive
-정리: 경계가 좋은 병변일 때 ① 벽(capsule) 없음 → nodular hyperplasia ② 벽이 360° 단단히 있음 → adenoma ③ adenoma + 뚫고 나가거나 혈관 안에 들어감 → follicular carcinoma
-1) Minimally invasive FC 22,23,25,26Pま: adenoma와 감별 위해 종양-피막-갑상샘 경계를 광범위하게 샘플링해 capsular/vascular invasion을 배제해야 함
-2) Widely invasive FC: 갑상샘 실질과 갑상샘 밖 연부조직까지 침윤, 소포 분화 감소, mitosis 증가
-3. NIFTP 25,26Pま: encapsulation 또는 clear demarcation, follicular growth pattern + <1% true papillae, psammoma body 없음, papillary carcinoma의 핵 소견(nuclear score 2-3), vascular·capsular invasion 없음, tumor necrosis 없음, low mitotic count (<3 mitosis/2mm²) 25Pま. mitosis 3–4개/2mm²이면 encapsulated PTC로 upgrade, ≥5개면 non-invasive high-grade FVPTC. 사례: 경계가 좋은데 핵이 papillary → NIFTP, 같은 핵인데 바깥으로 뚫으면 invasive encapsulated follicular variant PTC (IEFVPTC)
-4. Papillary carcinoma 유두암종 21,22,23,25Pま 21,22,23,25ま
-m/c form of thyroid cancer (>85%). 대부분 무증상 결절(single~multiple)이나 첫 증상이 경부 림프절 종괴일 수 있음. isolated cervical nodal metastases는 예후에 큰 영향 없음 22,23,25Pま 21ま (다른 장기와 다른 점)
-Morphology: solitary or multifocal, well circumscribed·encapsulated 또는 경계 불분명하게 침윤 21ま, cut surface의 papillary foci는 진단적. psammoma bodies(동심원 석회화)는 follicular·medullary ca.에는 없음 21ま 22,23Pま. Orphan Annie eye nuclei(핵이 하얗게 비어 보임), papillae(fibrovascular core를 가진 손가락 모양), 핵 안의 inclusion 26Pま = 가장 진단적인 clue
-variant: Hobnail, tall cell 등. 26pf) 기종평에서 tall cell variant 사진으로 BRAF를 답으로 유도한 문제가 있었음
-강의안 Q36: FNA에서 핵 내 inclusion → 흔한 유전자 이상 ① BRAF. Q37: 석회화(psammoma) 흔함, follicular neoplasm보다 multiple, 피막 형성 잘 안 됨, 경부 림프절 전이 흔하지만 젊은 환자에서 예후에 중요하지 않음
-5. Anaplastic carcinoma 역형성 암종 (제일 나쁜 종양): <5%, mortality 거의 100%(진단 1년 내 사망), 다른 갑상샘암보다 고령(대부분 60세 이상 여성), highly anaplastic cells, 빠르게 커지는 bulky mass. 26pf) "이게 어떻게 thyroid cancer야" 싶으면 anaplastic. 문제: 79세 여자, 갑상샘 전체를 침범한 5cm 종양, sarcoma처럼 생긴 비정형 세포 → ⑤ 역형성암종
-분자 분류: RAS-like carcinomas(FTC, IEFVPTC; 팽창성 성장, 피막, 소포 구조) / BRAF V600E-like(PTC; papillary·침윤성 성장, BRAF V600E 또는 RET·NTRK fusion) / Late event changes(TP53, TERT promoter, PI3K/PTEN/AKT 등) → high grade(PDTC, ATC). papillary는 BRAF, follicular는 RAS 26Pま
-6. Medullary carcinoma 수질 암종 22,23Pま: neuroendocrine neoplasms of parafollicular (C) cell origin 20,21,25ま. distinctive features 26Pま: ① 대부분 calcitonin 분비 ② stroma에 amyloid 침착(Congo red로 잘 보임) ③ MEN 2A, 2B와 연관 → medullary carcinoma면 다른 내분비 종양 study 필요. 빠르게 커지는 bulky mass, sporadic은 40-50세, MEN은 젊은 환자. 26pf) medullary carcinoma의 30~40%가 MEN의 한 항목
-MEN1: parathyroid hyperplasia/adenoma, pancreatic islet cell lesion, pituitary adenoma. MEN 2A: medullary thyroid carcinoma 25Pま, pheochromocytoma, parathyroid hyperplasia/adenoma. MEN 2B: medullary thyroid ca. + pheochromocytoma + neuroma/ganglioneuroma (parathyroid 제외)
-기출 메모: 25·23·21·20 기출 '기원세포가 다른 종양' → 수질암종(medullary carcinoma) 홍란 교수님 왕마. 25 기출 inclusion·papillae 사진 → 가장 많은 이상 유전자 BRAF. 23 기출 사진(유두암) 원인 유전자 → BRAF. 23·22 기출 갑상선 전절제 후 손발 저림·경련 → parathyroid resection(저칼슘혈증, 칼슘 투여). 21·20 기출 유두암 특징 → 갑상선암 중 석회화가 가장 흔함(Hurthle cell·림프구 침윤은 Hashimoto). Graves 설명 조합: 내부 원인 갑상샘항진증의 가장 흔한 원인, follicular epithelium hypertrophy & hyperplasia, self-tolerance breakdown 자가면역(Hurthle cell·thyroglobulin/TPO 항체는 Hashimoto). FNA에서 macrophage만 보이면 Bethesda 1 Nondiagnostic → 재검.
-부갑상샘: thyroid 뒤쪽 콩 같은 4개, parathyroid hormone(칼슘 대사). total thyroidectomy 때 같이 절제되는 경우가 흔해 병리 리포트에 parathyroid 유무·위치를 기재.
+1. Follicular adenoma(소포샘종), Nodular hyperplasia(결절성 증식) 감별
+• typically discrete, solitary mass, derived from follicular epithelium
+• difficult to differentiate from follicular hyperplasia, follicular carcinoma
+• in general, follicular adenomas are not forerunners to carcinomas ; nevertheless, shared genetic
+alterations raise the possibility that at least a subset of follicular carcinomas arises in preexisting
+adenomas
+1) morphology
+• gray-white to red-brown color (depend on cellularity and colloid content)
+well-defined, intact capsule 21,23,25,26Pま
+⇓ important in D/Dx with multinodular goiters (follicular nodular hyperplasia)
+follicular cell이 증식해서 덩어리를 만들면 감별할 것
+① nodular hyperplasia(GI tract의 hyperplastic polyp 같은 것)
+② follicular adenoma(명실상부한 종양)
+두 가지를 분류할 때 중요한 것 = 바깥에 아주 잘생긴 capsule이 있냐 없냐
+capsule이 있으면 follicular adenoma, 없으면 follicular (nodular) hyperplasia
+26pf) "Capsule이 있으면 follicular adenoma " 이것만 기억하면 된다.
+2. Follicular carcinoma 소포암종
+uniform cells forming small follicles containing
+육안검사로 소포샘종과 감별어려움
+내분비계 병리 조직학 (2026/11/13)
+colloid, reminiscent of normal thyroid
+- 14 -
+Encapsulated follicular cell-derived carcinoma
+1) minimally invasive: capsule invasion only
+2) encapsulated angioinvasive: limited (<4 vessels), extensive ( ≥4 vessels)
+3) widely invasive
+<adenoma vs carcinoma 감별 >
+- 육안 검사로는 전혀 감별이 어려움
+- capsule 안 세포의 증식만으로는 adenoma/carcinoma 인지(양성 / 악성) 구분할 수 없음
+<진단 기준: capsule 밖으로 나갔는가?>
+- capsule이 있어 adenoma라고 생각했는데, 어디에선가 capsule을 뚫은 것 (capsular invasion),
+혈관 안에 들어가 있는 것 (angio/vascular invasion)
+→ 하나라도 있으면 바로 follicular carcinoma 진단
+26pf) papillary carcinoma 는 진단이 그렇게 어렵거나 오래 걸리지 않지만,follicular lesion은 전체 둘레
+(side)를 전부 다 면밀히 검사해서 한 군데라도 뛰쳐나간 곳이 있는지 봐야 함
+정리
+경계가 좋은 병변일 때
+① 벽 (capsule)이 없음 → nodular hyperplasia
+② 벽이 360° 단단하게 있음 → adenoma
+③ adenoma + 어디선가 뚫고 나가거나, 혈관 안에 들어간 것이 있음 → follicular carcinoma
+1) Minimally invasive FC (미세 침습성 소포암종) 22,23,25,26Pま
+D/Dx with follicular adenoma
+⇒ require extensive histologic sampling of the tumor-capsule-thyroid interface to exclude
+capsular and/or vascular invasion
+1) capsule의 벽을 뚫고 종양이 자리 잡은 모습 ,
+2) 벽을 뚫고 나가고 있는 모습 (capsular invasion)
+3) 맨 오른쪽: slit 같은 얇은 혈관 안에 종양 세포가 들어가 있는 모습 (vascular invasion)
+= minimally invasive follicular carcinoma
+2) Widely invasive FC (광범위 침습성 소포암종)
+• infiltrate the thyroid parenchyma and extra-thyroidal soft tissue
+• ↓ evidence of follicular differentiation
+• ↑ mitotic activity
+거의 모든 thyroid를 헤집고 다니면서 엄청 크고 다 뛰쳐나간 경우(사진의 진한 덩어리들이 cancer)
+→ 고민할 필요 없이 widely invasive follicular carcinoma
+26pf) 경계가 아주 좋은 종양일 때는 위의 세 가지 감별 과정(hyperplasia / adenoma / carcinoma)
+을 거쳐야 함
+3. Non-invasive follicular thyroid neoplasm with papillary-like nuclear features
+(NIFTP) 25,26Pま
+• encapsulation or clear demarcation
+• follicular growth pattern with all of the following: <1% true papillae; no psammoma bodies
+• nuclear features of papillary carcinoma (nuclear score of 2-3)
+• no vascular or capsular invasion
+• no tumor necrosis
+• low mitotic count (<3 mitosis / 2mm²) 25Pま
+1) encapsulation이 아주 잘 되어 경계가 뚜렷한 병변 이면서
+2) papillary carcinoma에서 보이는 손가락 모양의 papillae는 거의 없어야 함( 있으면 안 됨)
+3) + papillary carcinoma 가 잘 만드는 calcification 덩어리 psammoma body도 있으면 안 됨
+4) 그런데 핵의 모습은 거의 papillary carcinoma(멍청하게 생긴 핵들)와 닮음
+→ 이럴 때 NIFTP 진단, 보수적으로 판단해서 이런 병변은 cancer로 내지 말라는 것
+If non-invasive follicular patterned tumor fulfill the histologic criteria of NIFTP but have an
+increased mitotic activity,
+1) 3 mitoses/2mm² doesn’t change diagnosis of NIFTP
+2) 3– 4 mitoses/2mm² allow upgrading to encapsulated PTC with a predominant follicular growth
+3) ≥ 5 mitoses/2mm² qualified as non-invasive high-grade follicular variant FVPTC
+26pf) 아래 세부 분류는 읽어만 보면 된다
+(위) 큰 mass → FNA 에서 AUS → 수술했더니 경계가 아주 좋은데, 내부의 핵이 papillary carcinoma
+세포처럼 멍청하게 하얀 세포들 → "papillary carcinoma 의 핵인데 경계가 너무 좋다" → NIFTP
+(아래 ) 똑같이 핵이 papillary carcinoma와 비슷, NIFTP 인 줄 알았는데, 어디에선가 바깥으로 뚫어버림
+→ invasive papillary carcinoma , 손가락 모양의 papillae는 없으므로 follicular variant (IEFVPTC)
+4. Papillary carcinoma 유두암종 21,22,23,25ま 21,22,23,25Pま
+• m/c form of thyroid cancer (>85%)
+• present as aSx. thyroid nodules (single ~ multiple),
+but the first manifestation may be a mass in a cervical LN
+• isolated cervical nodal metastases ; not have a significant impact on Px.
+- thyroid cancer 의 거의 대부분이 유두암종
+- 그 자체로는 대부분 무증상 → 건강 검진, 또는 "목에 뭔가 이상해요" 정도의 증상으로 병원에 가서
+FNA를 해 진단되는 경우가 많음 / 몽우리가 만져져 림프절 검사를 했는데, 전이된 유두암종으로 처음
+발견
+- 다른 장기에서는 node meta가 되면 병기가 높아지고, 중요한 prognostic marker가 되지만,
+papillary carcinoma에서는 다른 장기만큼 node meta 가 중요하지 않음 21ま 22,23,25Pま
+1) Morphology
+• solitary or multifocal lesions
+• well circumscribed and even encapsulated, or infiltrate adjacent parenchyma with ill-defined
+margins 21ま
+• cut surface: sometimes, papillary foci → diagnostic
+• concentrically calcified structures (psammoma bodies); not in follicular and medullary ca. 21ま
+22,23Pま
+Orphan Annie eye nuclei: 보통 cancer는 hyperchromatism으로 새까맣게 보여야 하는데 , 얘는 핵이
+하얗게 보임. 옛날 미국 애니메이션 Orphan Annie의 까만 눈동자 없는 눈처럼 보인다.
+papillae: 손가락 모양으로 길쭉길쭉하게 자람 → 손가락 안의 뼈, 찰흙 인형의 철사 심지처럼 가운
+데 혈관과 섬유화 조직이 심지(fibrovascular core)를 이루고 바깥에 세포가 들러붙는 모양
+psammoma body: calcification 이 오래되면서 동글동글 소용돌이치는(whorling) pattern, papillae와
+함께 중요한 morphologic marker
+핵 안의 inclusion 26Pま : 핵 안의 이슬 방울 같은 동그라미, papillary carcinoma 의 가장 진단적인
+clue
+26pf) 전형적인 papillary carcinoma여도 , inclusion 을 못 보면 진단할 때 1% 찝찝할 정도
+2) Papillary carcinoma의 variant
+전형적인 papillary carcinoma가 있는가 하면,
+일부에서는 조금 다르게 생긴 papillary carcinoma(Hobnail 등)도 있다.
+26pf) 학생들이 아형까지 알 필요는 없지만, 한 해 기종평에서 tall cell variant 사진을 내면서 BRAF
+mutation을 답으로 유도한 문제가 있음. 임종평이나 국시에서 이 정도 사진까지 제시하지는 않을
+것
+Q36: ① BRAF
+FNA 사진에서 핵 안의 동그라미(inclusion)가 clue
+→ 여기서 흔하게 관찰되는 유전자 이상을 찾는 문제
+Q37: ⑤
+① 석회화(psammoma body) 흔함 / ② follicular neoplasm 에 비해 multiple 로 나타나는 경향 /
+③ 피막 형성 잘 안 됨(capsule이 잘 만들어졌다면 follicular adenoma·carcinoma를 먼저 생각) /
+④ 여포암에 비해 경부 림프절 전이가 흔함
+→ ⑤ 그러나 젊은 환자에서 림프절 전이는 예후에 그렇게 중요하지 않음
+5. Anaplastic carcinoma 역형성 암종 (제일 나쁜 종양)
+• <5%
+• mortality rate: ≒ 100%
+• older than other thyroidal carcinoma
+• composed of highly anaplastic cells
+• present as a rapidly enlarging bulky mass
+follicular epithelial cell 유래 종양 중 제일 나쁨 : 역형성
+즉 좋은 쪽으로 maturation이 되어야 하는데 거꾸로 분화되어 버린 것
+mortality rate 거의 100%, 진단받으면 1년 이내에 사망 / 거의 대부분 60세 이상의 나이 든 여성
+26pf) 사진을 보고 "이게 어떻게 thyroid cancer야" 하면 anaplastic carcinoma
+→ 전혀 thyroid처럼 보이지 않는 , 악성도가 아주 높은 종양
+Q. 79세 여자가 목에서 덩이가 만져져서 병원에 왔다. 초음파 검사상 갑상샘 전체를 침범한 5 cm 직
+경의 종양이 발견되어 갑상샘 절제술을 받았다. 종양의 현미경 소견이다. 진단은?
+① 유두암종 ② 소포샘종 ③ 소포암종 ④ 수질암종 ⑤ 역형성암종
+답 ⑤ 역형성암종
+문제 사진도 굉장히 무섭게 생겼는데, 전혀 thyroid 같지 않고, 오른쪽 사진에서도 비정형적인 mitosis
+를 보여주며 sarcoma 처럼 무섭게 생겼는데 thyroid 종양이라면 → 역형성암종
+RAS-like carcinomas: FTC, IEFVPTC
+• predominant expansile but not infiltrative growth pattern, often (but not always) with clear
+encapsulation / • follicular architecture
+BRAF V600E-like carcinomas: PTC
+• papillary and/or infiltrative growth / • BRAF V600E or BRAF V600E-like mutations (including
+RET or NTRK gene fusions)
+Late event changes: TP53 mutations, TERT promoter mutations, PI3K/PTEN/AKT pathway gene
+mutations, cell cycle gene mutations/deletions 등 → High grade thyroid ca. (PDTC, ATC)
+papillary carcinoma, follicular carcinoma, adenoma 등이 나중에 anaplastic carcinoma 로 progression
+될 수도 있고, de novo로 anaplastic carcinoma 가 생길 수도 있음
+papillary carcinoma는 BRAF, follicular는 RAS
+26Pま→ 100%는 아니어서 모든 환자에서 나타나지는
+않지만 , 각 종류의 대표적인 종양 유전자로 임상에서도 잘 활용
+6. Medullary carcinoma 수질 암종 22,23Pま
+• neuroendocrine neoplasms of parafollicular (C) cell origin 20,21,25ま
+: follicular epithelial cell이 아니라 빨간 방들 사이의 parafollicular cell(calcitonin 분비)에서 기원하는
+1개의 종양
+26pf) 생긴 것도 뭔지 잘 모르게 생겼음 (병리의사만 알 수 있는 이상하게 생긴 덩어리들)
+• distinctive features 26Pま
+① secretion of calcitonin in most cases
+follicular epithelial cell 유래 종양은 거의 대부분 호르몬을 분비하지 않는데, 수질암종은 대부분 원
+래 자기가 분비하던 calcitonin을 분비
+② amyloid stroma in many cases
+오른쪽 사진: 까만 덩어리 = 종양 세포, 방바닥 같은 희끗희끗한 분홍색 물질 = amyloid
+→ stroma에 amyloid가 침착된 것이 큰 특징 → Congo red 검사를 하면 잘 보임
+③ a/w MEN syndrome 2A, 2B
+de novo로 혼자(isolated lesion) 나타날 수도 있지만, MEN syndrome 2A, 2B의 한 항목으로 나타나
+는 경우도 많음 → medullary carcinoma면 다른 endocrine organ 에 다른 종양이 없는지 study 해야
+함
+• quite rapidly and usually large, bulky masses
+• sporadic ; 40-50Yrs, MEN ; younger Pts
+1) MEN (Multiple Endocrine Neoplasia)
+MEN1(Multiple Endocrine Neoplasia type1)
+① parathyroid hyperplasia or multiple adenoma
+② pancreatic islet cell lesions
+③ pituitary adenoma
+MEN 2A
+① medullary thyroid carcinoma 25Pま
+② pheochromocytoma
+③ parathyroid hyperplasia or adenoma
+MEN 2B
+MEN 2A + neuroma or ganglioma - parathyroid hyperplasia
+26pf) medullary carcinoma 의 30~40%는 MEN의 한 항목으로 나오는 것으로 알려져 있음
+Ⅷ. 기출문제
+다음 갑상샘의 종양 중 발생 기원세포가 다른 종양은?
+① Anaplastic carcinoma
+② Follicular adenoma
+③ Follicular carcinoma
+④ Medullary carcinoma
+⑤ Papillary carcinoma
+답: ④
+홍란교수님 왕마입니다. 한글 용어들도 한번씩 눈에 익혀두세요.
+갑상샘은 follicular cell과 parafollicular cell로 이루어져 있습니다.
+① anaplastic carcinoma(역형성암종), ② follicular adenoma(소포선종), ③ follicular carcinoma( 소포암종 ),
+⑤ papillary carcinoma( 유두암종 )는 follicular cell에서 생기고,
+④ medullary carcinoma(수질암종)는 parafollicular cell에서 생깁니다.
+<내분비학 09번 홍란p 교수님>
+Ⅴ. Neoplasms Pま 대부분 수술
+Follicular epithelial cell →
+1. adenoma (benign)
+(샘을 형성)
+2. papillary carcinoma
+3. follicular carcinoma
+4. anaplastic carcinoma
+parafollicular cell(=C cell) →
+(calcitonin 분비)
+5. medullary carcinoma
+21,20ま 23, 25Pま 기원 세포가 다른 종
+양은?
+종양의 분자생물학적 특징 25추가된 내용
+- Papillary carcinoma : 연구상으로는 40~45%비율로 BRAF mutation을 보이지만 practice에서는 대부분 양
+성으로 확인됨 . (훨씬 높은 비율) 25Pま환자들도 알 만큼 유명하고, 상식처럼 알아야 합니다
+- Follicular carcinoma: RAS mutation 호발
+- Follicular adenoma: Follicular carcinoma로 ongoing 하는 종양은 아닌 것으로 알려져 있으나, RAS
+mutation을 공유하는 것으로 보아 상관관계가 있을 것으로 생각됨
+- 분화가 안좋은 종양으로 갈수록 TERT mutation이 많이 나타남
+주어진 사진에서 inclusion, digit 모양의 papillary 모양이 관찰되고 있습니다. 강의안 사진에 그대로 실려
+있는 papillary carcinoma이며,
+BRAF 유전자와 연관되어있습니다. 참고로 follicular carcinoma 와 연관되는
+것은 RAS 유전자입니다 .
+Ⅴ. Neoplasms Pま 대부분 수술
+Follicular epithelial cell →
+1. adenoma (benign)
+(샘을 형성)
+2. papillary carcinoma
+3. follicular carcinoma
+4. anaplastic carcinoma
+parafollicular cell(=C cell) →
+(calcitonin 분비)
+5. medullary carcinoma
+양은?
+21,20ま 23, 25Pま 기원 세포가 다른 종
+종양의 분자생물학적 특징 25추가된 내용
+- Papillary carcinoma : 연구상으로는 40~45%비율로 BRAF mutation을 보이지만 practice에서는 대부분 양
+성으로 확인됨 . (훨씬 높은 비율) 25Pま환자들도 알 만큼 유명하고, 상식처럼 알아야 합니다
+- Follicular carcinoma: RAS mutation 호발
+- Follicular adenoma: Follicular carcinoma로 ongoing 하는 종양은 아닌 것으로 알려져 있으나, RAS
+mutation을 공유하는 것으로 보아 상관관계가 있을 것으로 생각됨
+papillary carcinoma 가 발생하여 total thyroidectomy를 받은 환자입니다. 이때 parathyroid gland 까지 같
+이 절제되는 경우가 아주 흔하고 parathyroid hormone 부족으로 hypocalemia가 생겨 손발이 저리는 현
+상이 나타납니다. 이런 경우 치료는 calcium를 넣어주면 됩니다.
+22년 기출과 사진은 달라졌지만 문제 내용은 동일하게 출제되었습니다. 하지만 여전히 사진에서 서로 다
+른 형태의 thyroid gland와 parathyroid gland의 조직 형태를 모두 관찰할 수 있습니다 .
+2. 부갑상샘(=부갑상선, parathyroid glands)
+- Thyroid gland 뒤쪽에는 작은 콩 같은 것이 4개 박혀 있는데 이것을 parathyroid gland, 부갑상샘이
+라고 함
+- 칼슘 대사에 중요한 parathyroid hormone 분비
+- 고배율로 보면 지방 조직 안에 불그스름한 세포들이 박혀 있는 모습을 보임
+23) 그냥 보면 이게 parathyroid H.이다 하고 잘 보이지 않을 것
+Tyroidectomy를 한 환자의 specimen 사진
+- (왼쪽 ) 왼쪽 하방은 thyroid, 오른쪽의 길쭉한 것은 parathyroid
+- thyroid를 절제할 때 박혀있는 parathyroid가 어쩔 수 없이 같이 절제되는 경우가 있어 환자들이 증
+상을 호소할 때 일시적인 것인지 , parathyroid가 절제되어 칼슘 대사에 문제가 있는지 구분하기 위해
+thyroid 수술한 레포트에서 parathyroid hormone이 있는지, 어느쪽에 몇 개가 있는지 같이 기재
+(위 사진과 나온 임종평 문제) 22ま
+답 ①
+- Papillary carcinoma 수술하면서 parathyroid gland까지 모두 절제되어서 parathyroid hormone 부족
+으로 hypocalcemia가 생김 22ま
+- 치료로는 calcium을 넣어주기
+- 수술로 인한 complication으로 laryngeal nerve 문제도 생길 수 있음
+임상적으로 갑상선 질환은, 기능적으로 다음 두 가지로 나뉨
+
+Hyperthyroidism
+
+Hypothyroidism
+그중 질환을 하나하나씩 보면 크게 4분류로 나눌 수 있음
+
+thyroiditis
+
+goiter (diffuse, multinodular): 갑상선이 커지는 것
+
+Graves disease
+
+neoplasms
+23) 아래 4가지 분류로 간단하게 말씀드리겠습니다
+21년, 22년 모두 동일한 사진이 출제되었으나 이번년도에는 질문하는 포인트가 달라졌습니다.
+사진은 유두암종으로 갑상샘암의 가장 흔한 형태입니다. BRAF 변이 비율이 매우 높으며 요즘은 sono 소
+견과 함께 세포검사 하며 바로 BRAF mutation 검사를 한다고 합니다.
+3. Papillary carcinoma 유두암종 21,22,23P ま(가장 중요) 21,22ま
+ m/c form of thyroid cancer (>85%)
+가장 흔함, 임상에서는 95% 이상이 papillary carcinoma 같음
+ present as aSx. thyroid nodules (single~multiple),
+but the first manifestation may be a mass in a cervical LN
+우리나라는 건강검진이 워낙 잘 돼 있어 건강검진 하면서 초음파로 찾거나 , 우연히 thyroid가 아니
+라 주변 LN이 만져져서 검사했는데 detection되는 경우도 있음
+ isolated cervical nodal metastases: not have a significant impact on Px. 22,23P ま 21 ま
+node metastasis가 중요한 예후 인자가 되지 않는다는 것이 다른 장기와 다른 점
+1) Morphology
+ solitary or multifocal lesions
+ well circumscribed and even encapsulated(드물게), or
+대부분은 infiltrate adjacent parenchyma with
+ill-defined margins 21ま
+ cut surface: sometimes, papillary foci → diagnostic
+암 진단 기술의 발달로 조기 발견되면서 흔치 않음
+전형적이라 육안 소견만으로 진단 가능
+우측 사진처럼 큰 papillary carcinoma는 요즘 거의
+못 본다(대부분 1-2cm 미만)
+ concentrically calcified structures (psammoma bodies) ; not in follicular and medullary ca.
+21ま 22,23Pま → 매우 중요한 특징, 재검사 필요 (암 위험)
+follicular caracinoma나 medullary carcinoma에서는 거의 나타나지 않음
+Inclusion
+손가락 모양
+psammoma bodies: calcification이 되면서 onion ring처럼 생긴 모습.
+Sono 시 주변 경계가 안 좋고 석회화가 있으면 의심, fine needle
+aspiration 할 때 이 소견이 보이면 중요하게 생각
+(편집상 여백)
+남아있는 lymphoid cell
+다 thyroid cancer
+- 1번 선지: psammoma bodies, 중요 소견
+- 2~3번 선지: 다발성의 경향, 피막 형성 안 되어 있음
+- 4~5번 선지: 경부 림프절 전이가 흔하지만 다른 장기에 비하여 림프절 전이가 예후에 significant
+한 영향 미치지 않음 21Pま
+2) Molecular findings 22Pま, 23Pま
+- 아주 기본적인 검사로 각 종양별로 어디에 mutation이 있는지를 검사하고 있다.
+- Papillary thyroid carcinoma는 많은 유전자들이 관여하지만 학생수준에서는 그냥 BRAF, Follicular
+에서는 RAS, Medullary 에서는 RET가 가장 흔하다고 생각
+- Papillary thyroid carcinoma에서는 BRAF mutation이 굉장히 높게 나옴 22,23Pま
+papillary carcinoma면 BRAF이다 이렇게 상식으로 알아두기
+(FTC는 NRAS가 10-15% 정도로 별로 specific하지 않은데, PTC와 BRAF은 80%의 높은 correlation 보
+여서 BRAF mutation 하면 PTC라고 생각)
+- 간단하게 면역 염색을 통해서도 검사한다(듀얼로 체크)
+- 주변과 달리 papillary carcinoma에서는 BRAF 강하게 발현( 우측 사진 갈색)
+문제에서 말하는 단어들이 무엇을 의미하는 것인지 보자
+- 초음파 사진, 좌엽 우엽의 병변, 세침흡인검사 → 갑상선 유두암으로 진단이 된 환자
+- level II, III 에서 node가 커져 있었음, 세침흡인검사 → metastatic papillary carcinoma
+- 이 세포가 thyroid의 세포인지를 보려고 Thyroglobulin(thyroid에 있는 항원) 면역조직화학검사를
+한 것
+- 음성이면(=thyroid에서 생긴 것이 아니면) 그냥 metastatic carcinoma라고밖에 할 수 없지만,
+양성이면(=thyroid에서 생긴 것이면) metastatic papillary carcinoma 라고 할 수 있음
+23년도에는 강의안에 없는 문제입니다.
+홍란 교수님께서 처음으로 출제하신 유형이지만 강의안에서 사진이 그대로 사용되었고 다른 교수님들 수
+업에서도 여러 번 언급되었던 내용입니다.
+papillary carcinoma 가 발생하여 total thyroidectomy를 받은 환자입니다. 이때 parathyroid gland 까지 같
+이 절제되는 경우가 아주 흔하고 parathyroid hormone부족으로 hypocalemia가 생겨 손발이 저리는 현상
+이 나타납니다 . 이런 경우 치료는 calcium를 넣어주면 됩니다.
+따라서 정답은 ① parathyroid resection입니다 .
+2. 부갑상샘 (=부갑상선, parathyroid glands)
+- Thyroid gland 뒤쪽에는 작은 콩 같은 것이 4개 박혀 있는데 이것을 parathyroid gland, 부갑상샘이
+라고 함
+- 고배율로 보면 지방 조직 안에 불그스름한 세포들이 박혀 있는 모습을 보임
+- (오른쪽 사진) papillary carcinoma 가 발생해서 수술한 환자
+- (왼쪽 사진) 병리과에서 parathyroid 를 볼 때 parathyroid에 종양이 발생한 경우도 있지만, total
+thyroidectomy를 하다 보니까 옆에 있는 parathyroid gland까지 같이 절제되는 경우가 아주 흔함
+→ 임상에서 주로 보게 되는 모습
+답 ①
+- parathyroid gland까지 모두 절제되어서 parathyroid hormone 부족으로 hypocalcemia가 생김
+- 치료로는 calcium을 넣어주기
+- 수술로 인한 complication으로 laryngeal nerve 문제도 생길 수 있음
+임상적으로 갑상선 질환은, 기능적으로 다음 두 가지로 나뉨
+
+Hyperthyroidism
+
+Hypothyroidism
+그중 질환을 하나하나씩 보면 크게 4분류로 나눌 수 있음
+
+thyroiditis
+
+goiter (diffuse, multinodular): 갑상선이 커지는 것
+
+Graves disease
+
+neoplasms
+21 년도 문제와 거의 동일하게 출제되었습니다.
+교수님께서 수업시간에 풀어주신 문제 선지가 변형되어 출제되었습니다. 위 사진들의 특징을 보고
+papillary carcinoma( 유두암종 )을 의심할 수 있습니다.
+왼쪽 위) fibro-vascular core가 있는 papilli: 안쪽에 심지가 있고 , 바깥에 살이 붙어있는 형태
+오른쪽 위) clear 한 nuclear, 핵 내부가 비어있는 형태 (멍해 보임)
+왼쪽 아래) papillary foci
+오른쪽 아래 ) concentrically calcified structures (psammoma bodies)
+① 경계가 분명하고 피막이 형성되어 있거나, 주변 실질조직으로 경계가 불분명하게 침윤할 수 있습
+니다. (well circumscribed and even encapsulated, or infiltrate adjacent parenchyma with
+ill-defined margins)
+② 교수님께서 수업시간에 따로 설명해주시진 않았고, 강의안 문제의 옳은 선지로 나왔습니다.
+병리학 교과서(제 8판) 설명 : “이런( 사종체 ; psammoma bodies) 소견은 소포암종이나 수질암종에
+서는 거의 발견되지 않는 것으로 사종체가 발견된다면 그 병터는 유두암종을 의심해야 한다.“
+③ 단독 또는 다발결절로 존재합니다. 이 또한 교수님께서 따로 설명해주시진 않았습니다.
+병리학 교과서 설명 : “유두암종은 무통성으로 성장하고 경부의 림프절에 전이가 흔하다.”
+④ 다른 장기에 비하여 림프절 전이가 예후에 크게 영향을 미치지 않습니다.
+⑤ Hurthle cell 의 출과 심한 림프구의 침윤은 Hashimoto’s thyroiditis의 특징입니다.
+3. Papillary carcinoma 유두암종 21,22Pま( 가장 중요 ) 21ま
+ m/c form of thyroid cancer (>85%)
+가장 흔함, 임상에서는 95% 이상이 papillary carcinoma 같음
+ present as aSx. thyroid nodules (single~multiple),
+but the first manifestation may be a mass in a cervical LN
+우리나라는 건강검진이 워낙 잘 돼 있어 건강검진 하면서 초음파로 찾거나 , 우연히 thyroid가 아니
+라 주변 LN이 만져져서 검사했는데 detection되는 경우도 있음
+ isolated cervical nodal metastases: not have a significant impact on Px. 22Pま 21 ま
+node metastasis가 중요한 예후 인자가 되지 않는다는 것이 다른 장기와 다른 점
+1) Morphology
+ solitary or multifocal lesions
+ well circumscribed and even encapsulated(드물게), or
+대부분은 infiltrate adjacent parenchyma with ill-defined margins 21ま
+ cut surface: sometimes, papillary foci → diagnostic
+암 진단 기술의 발달로 조기 발견되면서 흔치 않음
+전형적이라 육안 소견만으로 진단 가능
+ concentrically calcified structures (psammoma bodies) ; not in follicular and medullary ca.
+21ま 22Pま → 유의미한 특징, 재검사 필요 (암 위험)
+psammoma bodies: calcification이 되면서 onion ring처럼 생
+긴 모습. Sono 시 주변 경계가 안 좋고 fine needle aspiration
+할 때 이 소견이 보이면 중요하게 생각
+남아있는
+lymphoid cell
+다 thyroid
+cancer
+- 1번 선지: psammoma bodies, 중요 소견
+- 2~4번 선지: 다발성의 경향, 피막 형성 안 되어 있음, 경부림프절 전이가 흔함
+- 5번 선지: 다른 장기에 비하여 림프절 전이가 예후에 significant한 영향 미치지 않음 21Pま
+2) Molecular findings 22Pま
+- 요즘 매우 중요해서 thyroid PTC 같은 사람들은 sono 소견과 함께 세포검사 하면서 바로 BRAF
+mutation 검사를 함
+- Papillary thyroid carcinoma에서는 BRAF mutation이 굉장히 높게 나옴 22Pま
+(FTC는 NRAS가 10-15% 정도로 별로 specific하지 않은데, PTC와 BRAF은 80%의 높은 correlation
+보여서 BRAF mutation 하면 PTC라고 생각)
+- DNA sequencing 검사(molecular 검사)로도 할 수 있음
+- 환자의 조직에 대해 단백질 발현을 보는 항원항체 검사
+- 표면에 있는 항원 단백질에 형광 항체를 결합시켜 염색해서 보는 면역염색을 통해 볼 수 있음
+- 사진은 BRAF 항체를 papillary thyroid carcinoma 에 붙여본 것으로 아주 진하게 발현됨 (왼쪽 위)
+문제에서 말하는 단어들이 무엇을 의미하는 것인지 보자
+- 초음파 사진, 좌엽 우엽의 병변, 세침흡인검사 → 갑상선 유두암으로 진단이 된 환자
+- level II, III 에서 node가 커져 있었음, 세침흡인검사 → metastatic papillary carcinoma
+- 이 세포가 thyroid의 세포인지를 보려고 Thyroglobulin(thyroid에 있는 항원) 면역조직화학검사를
+한 것
+- 음성이면(=thyroid에서 생긴 것이 아니면) 그냥 metastatic carcinoma라고밖에 할 수 없지만,
+양성이면(=thyroid에서 생긴 것이면) metastatic papillary carcinoma 라고 할 수 있음
+작년과 비슷하게 출제된 문제로 작년에는 선지가 한글로 나왔으니 영어와 한글이름 둘 다 봐주시면
+되겠습니다.
+갑상샘은 follicular cell과 parafollicular cell 로 이루어져 있습니다.
+① anaplastic carcinoma(역형성암종), ② follicular adenoma(소포선종), ③ follicular carcinoma( 소포암종 ),
+⑤ papillary carcinoma( 유두암종 )는 follicular cell에서 생기고
+④ medullary carcinoma(수질암종)는 parafollicular cell에서 생깁니다.
+Ⅴ. Neoplasms Pま 20ま 대부분 수술
+adenoma
+carcinoma
+→ 2가지로 나뉜다.
+ Follicular epithelial cell -> adenoma
+papillary carcinoma (m/c)
+follicular carcinoma
+anaplastic carcinoma
+ parafollicular cell (C cell) -> medullary carcinoma (수질암종, 신경내분비암종)
+p: 기원하는 세포가 다른 종양은? 20ま
+가장 흔한 neoplasm, 종양의 분류 (follicular / parafollicular) → 알아야 함 21Pま
+교수님께서 수업시간에 풀어주신 문제 선지가 변형되어 출제되었습니다. 위 사진들의 특징을 보고
+papillary carcinoma( 유두암종 )을 의심할 수 있습니다.
+왼쪽 위) fibro-vascular core가 있는 papilli: 안쪽에 심지가 있고 , 바깥에 살이 붙어있는 형태
+오른쪽 위) clear 한 nuclear, 핵 내부가 비어있는 형태 (멍해 보임)
+왼쪽 아래) papillary foci
+오른쪽 아래 ) concentrically calcified structures (psammoma bodies)
+① 경계가 분명하고 피막이 형성되어 있거나, 주변 실질조직으로 경계가 불분명하게 침윤할 수 있습
+니다. (well circumscribed and even encapsulated, or infiltrate adjacent parenchyma with
+ill-defined margins)
+② 교수님께서 수업시간에 따로 설명해주시진 않았고, 강의안 문제의 옳은 선지로 나왔습니다.
+병리학 교과서(제 8판) 설명 : “이런( 사종체 ; psammoma bodies) 소견은 소포암종이나 수질암종에
+서는 거의 발견되지 않는 것으로 사종체가 발견된다면 그 병터는 유두암종을 의심해야 한다.“
+③ 단독 또는 다발결절로 존재합니다. 이 또한 교수님께서 따로 설명해주시진 않았습니다.
+병리학 교과서 설명 : “유두암종은 무통성으로 성장하고 경부의 림프절에 전이가 흔하다.”
+④ 다른 장기에 비하여 림프절 전이가 예후에 크게 영향을 미치지 않습니다.
+⑤ Hurthle cell 의 출현과 심한 림프구의 침윤은 Hashimoto’s thyroiditis의 특징입니다.
+3. papillary carcinoma 유두암종 21王Pま
+ m/c form of thyroid cancer (>85%) 대부분의 carcinoma
+ present as aSx. thyroid nodules (single~multiple)
+ but the first manifestation may be a mass in a cervical LN
+ isolated cervical nodal metastases: not have a significant impact on Px.
+(1) Morphology
+ solitary or multifocal lesions
+ well circumscribed and even encapsulated, or infiltrate adjacent parenchyma with ill-defined
+margins
+ cut surface: sometimes, papillary foci -> diagnostic 암 진단 기술의 발달 → 흔치 않음
+-암종 대부분은 염색하면 진해지
+inclusion body
+는데 papillary carcinoma는 옅음.
+-clear 한 nuclear, 핵 내부가 비
+어있는 형태
+안쪽에는 심지가 있고 바깥에는 살이 붙어있는 형태를 띤, 즉
+혈관을 내포하는 fibro-vascular core 가 있는 papilli를 가짐
+(멍해 보임)
+concentrically calcified structures (psammoma bodies) → 유의미한 특징, 재검사 필요 (암 위험)
+- not in follicular and medullary ca.
+림프관 안에 종양이
+들어있는 모습
+왼쪽 아래 사진) 시커먼 것들이 림프구 – 림프절 안에 papillary ca.가 전이된 모습
+5번 선지: 다른 장기에 비하여 림프절 전이가 예후에 significant한 영향 미치지 않는다. 21Pま
+홍란 교수님이 수업 시간에 직접 언급하신 내용입니다. 큰 개념을 봐주시면 되겠습니다.
+갑상샘은 follicular epithelial cell과 parafollicular cell로 이루어져 있습니다.
+follicular
+epithelial
+cell에서는
+adenoma(소포선종,
+follicular
+adenoma가
+여기에
+papillary carcinoma, follicular carcinoma, anaplastic carcinoma가 생기고
+parafollicular cell 에서는 medullary carcinoma( 수질암종, 신경내분비암종)가 생깁니다.
+참고로 adenoma 는 glandular origin의 benign tumor,
+carcinoma 는 epithelial origin의 모든 malignant tumor입니다.
+#Ⅴ. Neoplasms Pま20Pま 대부분 수술
+adenoma
+carcinoma
+ Follicular epithelial cell -> adenoma
+papillary carcinoma (m/c)
+follicular carcinoma
+anaplastic carcinoma
+ parafollicular cell (C cell) -> medullary carcinoma (수질암종, 신경내분비암종)
+p: 기원하는 세포가 다른 종양은? Pま
+a) Hashimoto's thyroiditis에 대한 설명입니다. (X)
+b) Graves Disease로 인해 고갑상선혈증이 가장 흔하게 발생합니다. (O)
+c) Graves Disease의 Morphology 특징입니다. (O)
+d) Hashimoto's thyroiditis의 자가항체입니다. (X)
+e) Graves Disease의 Pathogenesis 특징입니다. (O)
+cf) 홍란교수님 문제로 예상되는데 관련 이론에 표시해놓았지만 보기 구성에 있어 강의안(학습부)에 있
+는 표현을 번역하시거나 그대로 영어로 내셨습니다.
+Ⅲ. Graves Disease Pま
+ 내부 원인에 의한 hyperthyroidism의 가장 흔한 원인-----------(b) 설명
+ 자가면역으로 갑상샘의 성장과 기능을 자극하는 항체에 의해 시작 (호르몬 과다 분비)
+ 유전적 결함 관여↑ - concordance rate in monozygotic twins: 30~40%
+ triad of clinical findings
+(1) Pathogenesis
+ breakdown
+in
+self-tolerance
+to
+thyroid
+auto-Ag----(e) 설명
+Multiple Anti-TSH receptor Abs
+① Thyroid-stimulating Immunoglobulin (about 90%)
+(갑상샘 자극 면역글로불린)
+② Thyroid growth-stimulating Immunoglobulin
+(갑상샘 성장 면역글로불린)
+갑상샘 세포를 키우는 면역글로불린
+③ TSH-binding inhibitor Immunoglobulin
+(갑상샘자극호르몬 결합억제 면역글로불린)
+TSH와 receptor가 만나는 것을 억제하고 receptor를 자극하는 면역글로불린
+Anti-TSH receptor Abs가 TSH처럼 행동, TSH-Thyroid H.에 대한 negative feedback이 작동하고 있
+음에도 계속해서 호르몬 생성
+(2) Morphology
+ symmetrically enlarged because of diffuse hypertrophy & hyperplasia of thyroid follicular
+epithelial cells----------(c) 설명
+ soft, meaty appearance
+ widespread hypertrophy & hyperplasia of follicular epithelium
+정상 thyroid(아래사진)보다 부어있고 부숭부숭한 느낌
+colloid 를 lining 하는 follicular cell들의 hypertrophy
+& hyperplasia (증식 & 비대)
