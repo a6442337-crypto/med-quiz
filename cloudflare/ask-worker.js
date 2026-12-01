@@ -57,7 +57,7 @@ async function gemini(env, sys, msg) {
       generationConfig: { temperature: 0.2, maxOutputTokens: 1024, thinkingConfig: { thinkingBudget: 0 } },
     }),
   });
-  if (!r.ok) throw new Error(`gemini ${r.status}`);
+  if (!r.ok) throw new Error(`gemini ${r.status} ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`);
   const j = await r.json();
   const t = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
   if (!t) throw new Error('gemini 빈 답');
@@ -70,7 +70,7 @@ async function openaiLike(url, key, model, sys, msg, extra = {}) {
     headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, ...extra },
     body: JSON.stringify({ model, temperature: 0.2, max_tokens: 1024, messages: [{ role: 'system', content: sys }, { role: 'user', content: msg }] }),
   });
-  if (!r.ok) throw new Error(`${new URL(url).host} ${r.status}`);
+  if (!r.ok) throw new Error(`${new URL(url).host} ${r.status} ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`);
   const t = (await r.json()).choices?.[0]?.message?.content?.trim();
   if (!t) throw new Error(`${new URL(url).host} 빈 답`);
   return t;
@@ -92,6 +92,8 @@ export default {
       'access-control-allow-headers': 'content-type', 'content-type': 'application/json; charset=utf-8', vary: 'origin' };
     const out = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: H });
     if (req.method === 'OPTIONS') return new Response(null, { headers: H });
+    if (req.method === 'GET' && new URL(req.url).pathname === '/health')
+      return out({ ok: true, site: env.SITE || null, allow: env.ALLOW_ORIGIN || null, keys: Object.fromEntries(PROVIDERS.map(([id, has]) => [id, !!has(env)])) });
     if (req.method !== 'POST' || new URL(req.url).pathname !== '/ask') return out({ error: 'POST /ask 만 받습니다' }, 404);
     if (!ok) return out({ error: '허용되지 않은 사이트' }, 403);
     if (limited(req.headers.get('cf-connecting-ip') || '?')) return out({ error: '질문이 너무 많아요. 잠시 뒤에 다시 해 주세요.' }, 429);

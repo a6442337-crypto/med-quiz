@@ -1,7 +1,7 @@
 // 「학습부에 묻기」 패널 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js';
+import { search } from './ask-core.js?v=cac3ddc6';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const cache = new Map();
@@ -65,7 +65,8 @@ async function ask(D, x) {
         body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', ctx: x.ctx || '', lecs: x.lecs || [] }),
       });
       const j = await r.json();
-      if (r.ok && (j.answer || (j.hits && j.hits.length))) return { answer: j.answer, hits: j.hits || [], note: j.answer ? '' : (j.error || '') };
+      const why = j.answer ? '' : (Array.isArray(j.detail) ? (j.detail.length ? ' [원인: ' + j.detail.join(' · ') + ']' : ' [원인: Worker에 API 키(GEMINI_KEY·GROQ_KEY·OPENROUTER_KEY)가 없음]') : '');
+      if (r.ok && (j.answer || (j.hits && j.hits.length))) return { answer: j.answer, hits: j.hits || [], note: j.answer ? '' : (j.error || '') + why };
       x.note = j.error || ('AI 서버 오류 ' + r.status);
     } catch (e) { x.note = 'AI 서버에 연결하지 못했어요'; }
   }
