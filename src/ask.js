@@ -6,7 +6,7 @@ import { search } from './ask-core.js';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
 function inline(t) {
-  return t.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
+  return t.replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
     .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
 }
 export function md(src) {

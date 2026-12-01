@@ -1,12 +1,12 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=aff86739';
+import { search } from './ask-core.js?v=c194fecd';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
 function inline(t) {
-  return t.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
+  return t.replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
     .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
 }
 export function md(src) {

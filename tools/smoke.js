@@ -44,12 +44,12 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    const ok=await pg.waitForSelector('#askp .askp',{timeout:10000,state:'attached'}).catch(()=>null);console.log(s,'홍렌AI 패널',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
    await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'홍렌AI 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
    /* 드래그 선택 → 'AI에게 묻기' → 선택 구절·문항 맥락이 Worker 요청에 실리는지(가짜 Worker) */
-   let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'**핵심**\n- 항목 [1]\n| a | b |\n|---|---|\n| 1 | 2 |',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
+   let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'**핵심**\n- 항목 [1]\n| a | b |\n|---|---|\n| 1<br>줄 | 2 |',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{D.ask.worker='https://w.test'});await pg.click('[data-k="all"]');await pg.click('#start');
    await pg.evaluate(()=>{const e=document.querySelector('#app .qv .stem');const r=document.createRange();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)});
    const sb=await pg.waitForSelector('#asksel:not([hidden])',{timeout:5000}).catch(()=>null);
    if(sb){await sb.click();await pg.click('#askp .quick button >> nth=0');await pg.waitForSelector('#askp .ai sup',{timeout:10000}).catch(()=>null)}
-   const mdok=await pg.$('#askp .ai b')&&await pg.$('#askp .ai li sup')&&await pg.$('#askp .ai table');if(!mdok)errs.push(s+' AI 답 마크다운 표시 실패');
+   const mdok=await pg.$('#askp .ai td br')&&!(await pg.$eval('#askp .ai',e=>e.textContent.includes('<br>')))&&await pg.$('#askp .ai b')&&await pg.$('#askp .ai li sup')&&await pg.$('#askp .ai table');if(!mdok)errs.push(s+' AI 답 마크다운 표시 실패');
    const good=sent&&sent.sel&&sent.ctx.includes('문항')&&!sent.ctx.includes('정답 ')&&Array.isArray(sent.hist);console.log(s,'드래그 선택 질문',good?'OK':'실패');if(!good)errs.push(s+' 드래그 선택 질문 실패 '+JSON.stringify(sent).slice(0,200));
    const closed=await pg.$$eval('#askp .log details',d=>d.every(x=>!x.open));if(!closed)errs.push(s+' 학습부 구절이 펼쳐져 있음');
    /* 홍렌AI 탭(큰 화면): 질문 → 답, 떠 있는 버튼은 숨김 */
