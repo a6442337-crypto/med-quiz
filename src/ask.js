@@ -122,7 +122,7 @@ async function ask(D, x) {
       x.note = j.error || ('AI 서버 오류 ' + r.status);
     } catch (e) { x.note = 'AI 서버에 연결하지 못했어요'; }
   }
-  const { hits } = await search(get, `${x.q} ${x.sel || ''} ${x.sq || ''}`, { k: 6, lecs: x.lecs || [] });
+  const { hits } = await search(get, `${x.q} ${x.sel || ''}`, { k: 6, lecs: x.lecs || [], extra: x.sq || '' });
   return { answer: '', hits, note: (x.note ? x.note + ' — ' : '') + (w ? '학습부 구절만 보여 드려요.' : 'AI 답변은 아직 연결 전이라 관련 학습부 구절만 보여 드려요.') +
     (hits.length ? '' : ' 관련 구절이 없어요. 다른 낱말로 찾아보세요.') };
 }

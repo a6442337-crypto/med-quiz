@@ -25,11 +25,23 @@ const pad = n => String(n).padStart(2, '0');
 //   lecs: 우선할 강의 번호(현재 문항의 근거 강의) → 점수 1.3배
 //   질문에 교수님 이름이 있으면 그 교수님 강의 → 점수 1.8배
 //   span: 1이면 각 결과에 같은 강의의 앞뒤 조각을 붙여 문맥을 넓힌다(AI에게 줄 때)
-export async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
+// 검색어 낱말 상한: Cloudflare 무료 플랜 CPU 한도(요청당 10ms) 안에서 색인 조각을 적게 읽도록.
+// 질문·선택 구절(q)의 낱말을 먼저, 문항 지문·선지 등(extra)은 남는 자리만큼. 흔한 조사·문제 틀 낱말은 뺀다.
+const STOP = new Set(['하는', '있는', '에서', '으로', '하고', '에는', '이다', '한다', '것은', '것이', '되는', '된다', '니다', '습니다', '합니', '있다', '없다', '하여', '에게', '부터', '까지', '이며', '이고',
+  '정답', '선지', '해설', '학습', '습부', '근거', '설명', '문항', '다음', '옳은', '가장', '틀린', '알맞', '맞은', '고르', '해줘', '줘.', '나머', '머지', '각각', '이유', '대해', '무엇', '어떤', '정리', '리해', '특징', '종류', '류별', '표로', '알려', '려줘', '명해', '자세', '세히', '요약', '약해', '비교', '교해']);
+const MAXT = 22;
+export function pickTokens(q, extra = '') {
+  const seen = new Set(), out = [];
+  const add = (s, cap) => { for (const t of tokens(s)) { if (out.length >= cap) return; if (!STOP.has(t) && !seen.has(t)) { seen.add(t); out.push(t); } } };
+  add(q, 14); add(extra, MAXT);
+  return out;
+}
+
+export async function search(get, q, { k = 6, lecs = [], span = 0, extra = '' } = {}) {
   const meta = await get('meta.json');
-  const qt = [...new Set(tokens(q))].slice(0, 160);
+  const qt = pickTokens(q, extra);
   if (!qt.length) return { meta, hits: [] };
-  const profLecs = Object.entries(meta.lec).filter(([, v]) => v.prof && q.includes(v.prof)).map(([n]) => +n);
+  const profLecs = Object.entries(meta.lec).filter(([, v]) => v.prof && (q + extra).includes(v.prof)).map(([n]) => +n);
   const shards = [...new Set(qt.map(t => shard(t, meta.S)))];
   const T = Object.assign({}, ...(await Promise.all(shards.map(s => get(`t/${pad(s)}.json`)))));
   const score = new Map(), k1 = 1.2, b = 0.75, N = meta.n;
