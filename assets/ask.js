@@ -12,9 +12,10 @@ const save = (s, h) => { try { localStorage.setItem(KEY(s), JSON.stringify(h.sli
 
 const CSS = `
 #askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
+#askp[hidden]{display:none}
 @media(max-width:600px){#askp{left:0;right:0;bottom:0;width:auto;max-height:86vh;border-radius:14px 14px 0 0}}
 #askp header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
-#askp header small{font-weight:500;color:var(--mute,#5A5D66)}#askp header button{margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
+#askp header small{font-weight:500;color:var(--mute,#5A5D66)}#askp header .askx{min-width:40px;min-height:40px;margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
 #askp .log{overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
 #askp .me{align-self:flex-end;background:var(--pri-bg,#EEF3FF);border-radius:12px;padding:8px 12px;max-width:90%;white-space:pre-wrap}
 #askp .me q{display:block;font-size:13px;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
@@ -73,10 +74,11 @@ export function open(D, ctx = {}) {
   if (!p) {
     const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
     p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '학습부에 묻기');
-    p.innerHTML = `<header>학습부에 묻기 <small>26 학습부 ${D.ask.n}구절</small><button type="button" aria-label="닫기">×</button></header>
+    p.innerHTML = `<header>학습부에 묻기 <small>26 학습부 ${D.ask.n}구절</small><button type="button" class="askx" aria-label="닫기">×</button></header>
 <div class="log"></div><form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
     document.body.appendChild(p);
-    p.querySelector('header button').onclick = () => { p.hidden = true; };
+    p.querySelector('.askx').onclick = () => { p.hidden = true; };
+    p.addEventListener('keydown', e => { if (e.key === 'Escape') p.hidden = true; });
     const log = p.querySelector('.log');
     for (const x of hist(D.meta.slug)) { const d = document.createElement('div'); render(d, D, x); log.appendChild(d); }
     const ta = p.querySelector('textarea');
