@@ -96,7 +96,7 @@
 #acct h3{margin:0 0 6px;font-size:18px}#acct p{margin:0 0 12px;font-size:13.5px;color:var(--mute,#5A5D66);line-height:1.55}
 #acct label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px;color:var(--sub,#3D4150)}
 #acct input{width:100%;font:inherit;font-size:16px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:10px 12px;letter-spacing:.05em}
-#acct .row{display:flex;gap:8px;margin-top:16px}#acct .row button{flex:1;border-radius:10px;padding:11px;font-weight:700;border:1px solid var(--line2,#E1E4EA);background:#fff}
+#acct .row{display:flex;gap:8px;margin-top:16px}#acct .row button{flex:1;display:block;text-align:center;justify-content:center;border-radius:10px;padding:11px;font-weight:700;border:1px solid var(--line2,#E1E4EA);background:#fff}
 #acct .row .pri{background:var(--pri,#1E5EEB);border-color:var(--pri,#1E5EEB);color:#fff}#acct .err{color:var(--bad,#C2410C);font-size:13px;min-height:18px;margin-top:8px}
 #acct .who{font-size:16px;font-weight:800;margin:4px 0 2px}`;
 
@@ -129,8 +129,8 @@
 <label for="ac-pin">PIN</label><input id="ac-pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="숫자 4~8자리" required>
 <div class="new" hidden><label for="ac-pin2">PIN 확인</label><input id="ac-pin2" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8" placeholder="PIN을 한 번 더"></div>
 <div class="err" aria-live="polite"></div>
-<div class="row"><button type="button" class="cancel">닫기</button><button class="pri go">로그인</button></div></form>`;
-      const f = m.querySelector('form'), err = m.querySelector('.err'), nw = m.querySelector('.new'), go = m.querySelector('.go');
+<div class="row"><button type="button" class="cancel">닫기</button><button class="pri acgo">로그인</button></div></form>`;
+      const f = m.querySelector('form'), err = m.querySelector('.err'), nw = m.querySelector('.new'), go = m.querySelector('.acgo');
       m.querySelector('.cancel').onclick = () => { m.hidden = true; };
       f.onsubmit = async e => {
         e.preventDefault();
