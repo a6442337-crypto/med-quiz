@@ -314,11 +314,13 @@ function dynamicQs(chs,n){const out=[];const gens=GEN.map(f=>f).filter(f=>true);
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);const M=D.meta;
 const CIR='①②③④⑤⑥⑦';const K=k=>M.slug+'_'+k;
+/* 기록이 어디에 저장되는지(로그인하면 계정, 아니면 이 기기) — 화면 문구용 */
+const SAVEDTXT=()=>{let a=null;try{a=localStorage.getItem('mq_auth')}catch(e){}return a?'내 계정에 저장 · 기기 사이 동기화':'이 기기에만 저장 · 로그인하면 계정에 저장돼요'};
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem(K(k)))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(K(k),JSON.stringify(v))}catch(e){}if(window.MQS)MQS.dirty(k)}};
 /* 기존 내분비 사이트의 오답노트(endo_wrong) 이어받기 */
 if(M.slug==='endo'){try{for(const k of['wrong','wrong_dyn','mix'])if(localStorage.getItem('endo_'+k)!==null&&localStorage.getItem(K(k))===null)localStorage.setItem(K(k),localStorage.getItem('endo_'+k))}catch(e){}}
 let wrong=new Set(LS.get('wrong',[]));let wdyn=LS.get('wrong_dyn',{});
-/* 마이노트: 북마크·메모·풀이 기록(문항 id → [푼 횟수, 맞힌 횟수])은 이 브라우저에 저장 */
+/* 마이노트: 북마크·메모·풀이 기록(문항 id → [푼 횟수, 맞힌 횟수])은 이 기기(localStorage)에 저장, 로그인하면 src/sync.js가 계정과 동기화 */
 let bm=new Set(LS.get('bm',[]));let memo=LS.get('memo',{});let hist=LS.get('hist',{});
 const YEARS=[...new Set(D.q.flatMap(x=>x.y||[]))].sort((a,b)=>b-a);
 const st={chs:new Set(M.ch.map(c=>c.id)),yrs:new Set(YEARS),kind:'all',fmt:LS.get('fmt','all'),order:'shuffle',n:20,mix:LS.get('mix',true),exam:false,lim:0};
@@ -408,7 +410,7 @@ function study(){
  ${frow('시험 모드','',`<button class="sw ${st.exam?'on':''}" id="exsw" role="switch" aria-checked="${st.exam}" aria-label="시험 모드"><i></i></button><span class="small">${st.exam?'켜짐 · 다 풀고 제출해야 채점과 해설이 열려요':'꺼짐 · 문제마다 바로 정답과 해설을 확인해요'}</span>${st.exam?`<span style="width:10px"></span><span class="small">제한 시간</span><span class="step"><button id="tmd" aria-label="시간 줄이기">−</button><b>${st.lim?st.lim+'분':'무제한'}</b><button id="tmu" aria-label="시간 늘리기">+</button></span>`:''}`)}
  </div>
  <div class="startbar"><span class="small">선택된 고정 문항 ${p.length}개${genOn()?' + 매번 새로 만드는 변형 문항':''}</span><button class="btn pri lg" id="start" ${p.length?'':'disabled'}>${nTake}문항 ${st.exam?'시험 시작':'풀기 시작'}</button></div></section>
- <details class="box info"><summary>반복 · 소폭 변형 · 대폭 변형 표시 안내</summary><p>${rep.length?`<b>반복</b> 표시 교수님(${esc([...new Set(rep)].join('·'))})은 해마다 같은 문항을 거의 그대로 내셔서 기출만 나옵니다. `:''}<b>소폭 변형</b> 표시 교수님은 보기·수치·발문만 바꿔 내시고, <b>대폭 변형</b> 표시 교수님은 같은 개념을 다른 증례나 형식으로 내셔서, 그 수준에 맞춘 예상 변형 문항을 함께 실었습니다.</p><p>기출 문항의 연도 태그는 같은 선지·정답으로 출제된 해를 모두 표시합니다. 보라색 <b style="color:var(--var)">변형</b> 문항은 기출을 바탕으로 만든 예상 문제이고, 원본 문항 번호를 함께 표시합니다. 틀린 문제·북마크·메모는 이 브라우저의 마이노트에 저장됩니다.</p></details>`;
+ <details class="box info"><summary>반복 · 소폭 변형 · 대폭 변형 표시 안내</summary><p>${rep.length?`<b>반복</b> 표시 교수님(${esc([...new Set(rep)].join('·'))})은 해마다 같은 문항을 거의 그대로 내셔서 기출만 나옵니다. `:''}<b>소폭 변형</b> 표시 교수님은 보기·수치·발문만 바꿔 내시고, <b>대폭 변형</b> 표시 교수님은 같은 개념을 다른 증례나 형식으로 내셔서, 그 수준에 맞춘 예상 변형 문항을 함께 실었습니다.</p><p>기출 문항의 연도 태그는 같은 선지·정답으로 출제된 해를 모두 표시합니다. 보라색 <b style="color:var(--var)">변형</b> 문항은 기출을 바탕으로 만든 예상 문제이고, 원본 문항 번호를 함께 표시합니다. 틀린 문제·북마크·메모는 마이노트에 저장됩니다(${SAVEDTXT()}).</p></details>`;
  app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=+b.dataset.c;if(st.chs.size===M.ch.length){st.chs=new Set([c])}else{st.chs.has(c)?st.chs.delete(c):st.chs.add(c);if(!st.chs.size)st.chs=new Set(M.ch.map(c=>c.id))}study()});
  app.querySelector('[data-all]').onclick=()=>{st.chs=new Set(M.ch.map(c=>c.id));study()};
  app.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{const y=+b.dataset.y;if(st.yrs.size===YEARS.length){st.yrs=new Set([y])}else{st.yrs.has(y)?st.yrs.delete(y):st.yrs.add(y);if(!st.yrs.size)st.yrs=new Set(YEARS)}study()});
@@ -445,7 +447,7 @@ function sbar(){const N=run.q.length;return `<div class="sbar"><b style="font-si
  <div class="pg"><button class="btn sm" id="home">나가기</button><button class="ib nb" id="pv" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b>${run.i+1} / ${N}</b><button class="ib nb" id="nx" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div><div class="prog"><i style="width:${(run.i+1)/N*100}%"></i></div>`}
 function qhead(x){const h=H(x);return `<div class="qh"><b>${run.i+1}번</b><span class="tags">${tags(x)}</span><span class="small">${esc(PROF[x.ch])} 교수님</span>${h[0]?`<span class="seen">${IC.eye}${h[0]}회 풀이</span>`:''}
  <div class="tools">${!run.exam&&!isS(x)?`<button class="ib ${run.sm?'on':''}" id="smode" aria-label="선지 소거 모드" aria-pressed="${!!run.sm}" title="선지 소거 모드: 켜고 선지를 누르면 줄이 그어져요">${IC.x}</button>`:''}<button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${D.ask&&!run.exam?`<button class="ib aib" id="aiexp" aria-label="홍렌AI 해설" title="홍렌AI에게 이 문항 해설 듣기">${IC.ai}<span>AI 해설</span></button>`:''}${SUMM&&!run.exam?`<a class="ib" href="summary.html" aria-label="교수님 정리표(요약자료)" title="요약자료">${IC.book}</a>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
- ${run.mo?`<div class="memo"><label for="mtx">내 메모 · 이 브라우저에 저장</label><textarea id="mtx" placeholder="헷갈린 포인트를 적어 두세요">${esc(memo[x.id]||'')}</textarea></div>`:''}`}
+ ${run.mo?`<div class="memo"><label for="mtx">내 메모 · ${SAVEDTXT()}</label><textarea id="mtx" placeholder="헷갈린 포인트를 적어 두세요">${esc(memo[x.id]||'')}</textarea></div>`:''}`}
 function body(x){return `<div class="stem">${x.stem}</div>${(x.img||[]).map(s=>`<div class="img"><img src="${s}" alt="문항 그림"></div>`).join('')}<div class="dv"><i></i></div>`}
 function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm.delete(x.id):bm.add(x.id);LS.set('bm',[...bm]);again()};
  $('#mmo').onclick=()=>{run.mo=!run.mo;again();if(run.mo)$('#mtx').focus()};
@@ -551,7 +553,7 @@ function examView(){const hs=LS.get('exam_hist',[]);const sv=D.mock&&LS.get('moc
  app.innerHTML=`${D.mock&&M.exam?`<div class="hero" style="margin-bottom:28px"><div><span class="bd">${esc($('#dd').textContent||'')} · 시험 ${+M.exam.slice(5,7)}월 ${+M.exam.slice(8)}일</span><strong>수업 시수대로 뽑은 모의시험 ${D.mock.total}문항,<br>실전처럼 시간 재고 풀어 보세요</strong></div>${sv?`<span class="small">${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 진행 중</span>`:''}</div>`:''}
  <section class="sec"><div class="sh"><h2>실전 모의시험</h2></div>${mockPanel()||'<div class="empty">이 과목은 아직 실전 모의시험이 없어요. 아래 셀프 모의시험으로 직접 구성해 풀 수 있어요.</div>'}</section>
  <section class="sec"><div class="sh"><h2>셀프 모의시험</h2></div><div class="box today"><div><b>교수님·연도·문항 수·제한 시간을 직접 골라 시험 모드로 풀어요</b><p class="small" style="margin-top:4px">정답은 제출한 뒤 한꺼번에 확인하고, 교수님별로 채점해 드려요.</p></div><button class="btn soft" id="selfGo">셀프 시험 설정하기</button></div></section>
- <section class="sec"><div class="sh"><h2>나의 시험 기록</h2><span class="small">· 이 브라우저에 저장</span>${hs.length?'<button class="btn sm danger" id="hclr" style="margin-left:auto">기록 지우기</button>':''}</div>
+ <section class="sec"><div class="sh"><h2>나의 시험 기록</h2><span class="small">· ${SAVEDTXT()}</span>${hs.length?'<button class="btn sm danger" id="hclr" style="margin-left:auto">기록 지우기</button>':''}</div>
  ${hs.length?`<div class="tbl"><table><tr><th class="l">날짜</th><th class="l">시험</th><th>점수</th><th>정답률</th><th>걸린 시간</th></tr>${hs.map(h=>`<tr><td class="l">${new Date(h.d).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})}</td><td class="l">${esc(h.t)}</td><td><b>${h.ok} / ${h.n}</b></td><td>${Math.round(h.ok/h.n*100)}%</td><td>${fmtT(h.ms)}</td></tr>`).join('')}</table></div>`:'<div class="empty">아직 응시한 시험이 없어요.</div>'}</section>`;
  wireMock();$('#selfGo').onclick=()=>{st.exam=true;go('study')};
  const c=$('#hclr');if(c)c.onclick=()=>{if(confirm('시험 기록을 모두 지울까요?')){LS.set('exam_hist',[]);examView()}}}
@@ -625,7 +627,7 @@ function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=i
  let list=ids.filter(i=>nst.k==='all'||(nst.k==='wrong'?W.has(i):nst.k==='bm'?bm.has(i):memo[i])).map(get);
  if(nst.profs.size)list=list.filter(x=>nst.profs.has(PROF[x.ch]));
  const profs=[...new Set(M.ch.map(c=>c.prof))];
- app.innerHTML=`<div class="sh"><h2>마이노트</h2><span class="small">· 틀린 문제·북마크·메모가 이 브라우저에 모여요</span></div>
+ app.innerHTML=`<div class="sh"><h2>마이노트</h2><span class="small">· 틀린 문제·북마크·메모가 모여요 · ${SAVEDTXT()}</span></div>
  <div class="row" style="margin-bottom:16px">${[['all','전체'],['wrong','오답'],['bm','북마크'],['memo','메모']].map(([k,t])=>`<button class="chip dk ${nst.k===k?'on':''}" data-nk="${k}">${t} ${cnt[k]}</button>`).join('')}
  <span style="margin-left:auto"></span><button class="btn sm" id="nf">${IC.flt}${nst.profs.size?`필터 · 교수님 ${nst.profs.size}`:'필터'}</button><button class="btn sm pri" id="nrun" ${list.length?'':'disabled'}>이 ${list.length}문항 풀기</button></div>
  ${list.length?`<div class="ngrid">${list.map((x,i)=>`<button class="ncard" data-ni="${i}"><p>${esc(plain(x.stem))}</p><div class="ft"><span>${esc(PROF[x.ch])} · ${x.v?'변형':esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</span><span style="margin-left:auto"></span>${W.has(x.id)?'<span class="bdg w">오답</span>':''}${bm.has(x.id)?'<span class="bdg b">북마크</span>':''}${memo[x.id]?'<span class="bdg m">메모</span>':''}</div></button>`).join('')}</div>`
