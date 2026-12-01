@@ -9,3 +9,9 @@ ALLOW_ORIGIN = "https://a6442337-crypto.github.io"
 # 특정 모델로 고정하고 싶을 때만 적는다: GEMINI_MODEL · GROQ_MODEL · OPENROUTER_MODEL
 
 # 비밀값은 여기 적지 말고: npx wrangler secret put GEMINI_KEY  (GROQ_KEY · OPENROUTER_KEY 도 같은 방법, 선택)
+
+# 마이노트 계정 동기화 저장소 (cloudflare/notes.js). 표는 첫 요청 때 자동 생성.
+[[d1_databases]]
+binding = "DB"
+database_name = "med-quiz-notes"
+database_id = "064e16c7-7b44-467c-b4f2-216e5218ea8b"
