@@ -19,7 +19,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:in
 .tabs a{height:46px;display:flex;align-items:center;border-bottom:2px solid transparent;color:#4A4D55;font-weight:500;white-space:nowrap}
 .tabs a.on{border-color:var(--pri);color:var(--pri);font-weight:700}.tabs a:hover{color:var(--ink)}
 .tabs a.pdf{color:var(--mute)}.tabs a.pdf:first-of-type{margin-left:auto}
-@media(max-width:600px){.tabs{flex-wrap:wrap;column-gap:16px!important;row-gap:0!important;overflow:visible}.tabs a{height:38px}.gh{position:static}.gh .r1{gap:6px}.logo{font-size:16px;gap:6px}.logo svg{width:22px;height:22px}.gh .crumb{margin:0 -2px}.sn{font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis}.gh .home{padding:5px 9px;font-size:12px}.tabs{gap:18px;font-size:14px}.tabs a.pdf:first-of-type{margin-left:0}}
+@media(max-width:600px){.tabs{flex-wrap:wrap;column-gap:16px!important;row-gap:0!important;overflow:visible}.tabs a{height:38px}.gh{position:static}.gh .r1{gap:6px}.logo{font-size:16px;gap:6px}.logo svg{width:22px;height:22px}.gh .crumb{margin:0 -2px}.sn{font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis}.gh .home,.gh .acct{padding:5px 9px;font-size:12px}.tabs{gap:18px;font-size:14px}.tabs a.pdf:first-of-type{margin-left:0}}
 .subline{font-size:12.5px;color:var(--mute);padding-top:12px}
 main{max-width:1200px;margin:0 auto;padding:20px 24px 64px}@media(max-width:600px){main{padding:16px 14px 48px}}
 /* 공통 */
@@ -163,10 +163,13 @@ footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5
 /* 선지 글자도 드래그로 선택할 수 있게(홍렌AI에 묻기) — 드래그한 경우에는 선지가 골라지지 않음 */
 .qv .opt,.qv .opt *{-webkit-user-select:text;user-select:text}
 .ib.aib{width:auto;padding:0 10px;gap:4px;font-size:13px;font-weight:700;color:var(--pri)}.ib.aib span{white-space:nowrap}
+/* 로그인 버튼(과목 바꾸기 왼쪽) */
+.gh .acct{display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:13px;font-weight:600;color:var(--sub);border:1px solid var(--line2);border-radius:8px;padding:6px 12px;background:#fff;white-space:nowrap}.gh .acct[hidden]{display:none}.gh .acct.on{color:var(--pri);border-color:var(--pri-line);background:var(--pri-bg)}.gh .acct:not([hidden])+.home{margin-left:8px}
+@media(max-width:600px){.gh .acct span{display:none}.gh .acct{padding:5px 8px}.gh .dd.past{display:none}}
 #asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style></head><body>
 <header class="gh"><div class="w">
- <div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><span class="dd" id="dd"></span><a class="home" href="../">과목 바꾸기</a></div>
+ <div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><span class="dd" id="dd"></span><button type="button" id="loginbtn" class="acct" hidden>로그인</button><a class="home" href="../">과목 바꾸기</a></div>
  <nav class="tabs" aria-label="메뉴"><a href="#study" data-v="study">문제 풀기</a><a href="#exam" data-v="exam">시험보기</a><a href="#note" data-v="note">마이노트</a><a href="#trend" data-v="trend" id="trtab">경향 분석</a><a href="#ai" data-v="ai" id="aitab">홍렌AI</a>__PDF__</nav>
 </div></header>
 <div class="w subline">__SUB__</div>
@@ -178,7 +181,7 @@ __FOOT__
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);const M=D.meta;
 const CIR='①②③④⑤⑥⑦';const K=k=>M.slug+'_'+k;
-const LS={get(k,d){try{return JSON.parse(localStorage.getItem(K(k)))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(K(k),JSON.stringify(v))}catch(e){}}};
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(K(k)))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(K(k),JSON.stringify(v))}catch(e){}if(window.MQS)MQS.dirty(k)}};
 /* 기존 내분비 사이트의 오답노트(endo_wrong) 이어받기 */
 if(M.slug==='endo'){try{for(const k of['wrong','wrong_dyn','mix'])if(localStorage.getItem('endo_'+k)!==null&&localStorage.getItem(K(k))===null)localStorage.setItem(K(k),localStorage.getItem('endo_'+k))}catch(e){}}
 let wrong=new Set(LS.get('wrong',[]));let wdyn=LS.get('wrong_dyn',{});
@@ -548,4 +551,5 @@ if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
  /* 선지(버튼) 안에서 글자를 드래그해 선택했으면 그 클릭은 선지 고르기로 치지 않는다 */
  document.addEventListener('click',e=>{const o=e.target.closest&&e.target.closest('#app .qv .opt');if(!o)return;const s=getSelection();
   if(s&&!s.isCollapsed&&s.toString().trim().length>=2&&o.contains(s.anchorNode)){e.stopImmediatePropagation();e.preventDefault()}},true)}
-</script></body></html>
+</script>
+<script src="../assets/sync.js?v=__SYNCV__" defer></script></body></html>

@@ -70,4 +70,21 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    await pg.unroute('https://w.test/ask');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}
+ /* 로그인·마이노트 동기화: 가짜 Worker로 첫 로그인(계정 만들기) → 서버 기록 합치기 → 북마크 변경이 서버로 감 */
+ {const W=JSON.parse(fs.readFileSync(path.join(root,'config/ask.json'))).worker.replace(/\/$/,'');let puts=[],made=false;
+  if(W){await pg.route(W+'/**',r=>{const u=new URL(r.request().url()),m=r.request().method();const J=(o,s=200)=>r.fulfill({status:s,contentType:'application/json',headers:{'access-control-allow-origin':'*','access-control-allow-headers':'content-type, authorization','access-control-allow-methods':'GET, POST, PUT, OPTIONS'},body:JSON.stringify(o)});
+    if(u.pathname==='/auth'){const b=JSON.parse(r.request().postData());if(!b.create&&!made)return J({need_create:true},404);made=true;return J({token:'a'.repeat(64),created:true})}
+    if(u.pathname==='/notes'&&m==='GET')return J({data:{bm:['SERVER-ONLY']},updated:5});
+    if(u.pathname==='/notes'&&m==='PUT'){puts.push(JSON.parse(r.request().postData()));return J({updated:6})}
+    return J({ok:true})});
+   const s0=slugs[0];await pg.goto(`http://localhost:${port}/${s0}`);await pg.evaluate(()=>{localStorage.clear()});await pg.reload();
+   await pg.click('#loginbtn');await pg.fill('#ac-sid','2024123456');await pg.fill('#ac-pin','1234');await pg.click('#acct .go');
+   await pg.waitForSelector('#acct .new:not([hidden])');await pg.fill('#ac-pin2','1234');
+   await pg.click('#acct .go');const key=s0.replace(/\/$/,'')+'_bm';await pg.waitForFunction(k=>(localStorage.getItem(k)||'').includes('SERVER-ONLY'),key,{timeout:10000}).catch(()=>null);await pg.waitForLoadState('load');await pg.waitForTimeout(800);
+   const st=await pg.evaluate(s=>({bm:localStorage.getItem(s+'_bm'),lab:document.getElementById('loginbtn').getAttribute('aria-label')}),s0.replace(/\/$/,''));
+   const ok1=(st.bm||'').includes('SERVER-ONLY')&&st.lab.includes('****');
+   await pg.click('[data-k="all"]');await pg.click('#start');await pg.click('#bmk');await pg.waitForTimeout(2500);
+   const ok2=puts.some(p=>(p.data.bm||[]).length>=2);
+   console.log('로그인·동기화',ok1&&ok2?'OK':'실패',JSON.stringify(st),puts.length);if(!(ok1&&ok2))errs.push('로그인·동기화 실패');
+   await pg.evaluate(()=>localStorage.clear())}}
  await b.close();srv.close();if(errs.length){console.log('오류',errs);process.exit(1)}console.log('smoke OK',slugs.length,'과목')})();
