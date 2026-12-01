@@ -34,7 +34,7 @@ const pad = n => String(n).padStart(2, '0');
 //   span: 1이면 각 결과에 같은 강의의 앞뒤 조각을 붙여 문맥을 넓힌다(AI에게 줄 때)
 async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
   const meta = await get('meta.json');
-  const qt = [...new Set(tokens(q))].slice(0, 80);
+  const qt = [...new Set(tokens(q))].slice(0, 160);
   if (!qt.length) return { meta, hits: [] };
   const profLecs = Object.entries(meta.lec).filter(([, v]) => v.prof && q.includes(v.prof)).map(([n]) => +n);
   const shards = [...new Set(qt.map(t => shard(t, meta.S)))];
@@ -51,7 +51,7 @@ async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
   // 우선 강의·교수님 강의 가중치는 상위를 자르기 전에 준다(meta.rng: 강의별 조각 번호 범위)
   const boost = new Map();
   for (const [n, [a, z]] of Object.entries(meta.rng || {})) {
-    const w = (lecs.includes(+n) ? 1.3 : 1) * (profLecs.includes(+n) ? 1.8 : 1);
+    const w = (lecs.includes(+n) ? 1.5 : 1) * (profLecs.includes(+n) ? 1.8 : 1);
     if (w !== 1) for (let d = a; d <= z; d++) boost.set(d, w);
   }
   for (const [d, v] of score) score.set(d, v * (boost.get(d) || 1));
@@ -254,7 +254,9 @@ export default {
     const lecs = (Array.isArray(b.lecs) ? b.lecs : []).map(Number).filter(Number.isInteger).slice(0, 5);
     const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-3).map(t => ({ q: String(t.q || '').slice(0, 500), a: (s => s.length > 1600 ? s.slice(0, 300) + '…' + s.slice(-1300) : s)(String(t.a || '')) })).filter(t => t.q && t.a);
     // "더 자세히" 같은 짧은 이어 묻기는 직전 질문 낱말로도 찾는다
-    const sq = `${q} ${sel} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
+    // 검색어: 질문 + 선택 구절 + 지금 문항의 지문·선지(sq). 'AI 해설'처럼 질문이 틀에 박힌 문장이면 sq가 검색을 이끈다
+    const qsq = String(b.sq || '').trim().slice(0, 400);
+    const sq = `${q} ${sel} ${qsq} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
     let hits, meta;
     try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1 })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
