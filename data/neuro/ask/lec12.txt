@@ -1066,3 +1066,975 @@ Anomic(명칭)
 국가와 언어에 따라 문자, 음성, 문법의 발달 양상이 다르며, 관련 분야에는 언어학, 언어치료, 언어장애 및 말더듬 연구 등이 있음.
 Ⅵ. Memory 20ま25ま 소뇌 – 조건화 기억에 관여
 기억은 인지기능의 핵심으로, 정보를 기억해야 이후의 인지적 처
+리가 가능하다.
+1) 기억의 분류 26Pま
+- 표현(서술)할 수 있는 기억 = declarative
+: 사건·사실 등 말로 표현할 수 있는 기억
+- 표현할 수 없는 기억 = non-declarative
+: 동작, 조건 반사, 감정(깜짝 놀라는 것, 공포)
+날 때 부터 갖게되는 유전자에 각인된 기억도 존재한다. + 문화적, 민족적 요소도 있을 것..
+22검) 사실, 사건, 동작, 두려움, 반사반응(조건화) 등을 기억하는 데 관여하는 영역이 모두 다르다.
+26 NEW
+작업기억(Working memory)
+- 잠시 필요한 정보를 유지하는 기억
+- 예: 전화번호를 듣고 전화를 걸 때까지 잠깐 기억하는 것
+서술 기억 → 주로 해마 / 비서술 기억 → 대개 기저핵·소뇌 / 감정 반응 → 편도
+25 강의안 p.109 (26 삭제)
+26 강의안 삭제 (25 강의안 기억 관련 슬라이드) short-term and long-term memory / The Troll's brain and MEMORY
+26 강의안 삭제
+(25 강의안) Long-term memory 분류: declarative(fact, event – medial temporal lobe & diencephalon) / nondeclarative(simple classical conditioning – emotional responses: amygdala, skeletal musculature: cerebellum / priming: neocortex / procedural skills & habits: striatum / non-associative: reflex pathway)
+2) 기억 기전: 장기강화(LTP) 15주ま 26 NEW 26Pま
+Hebb의 이론
+- 세포는 시냅스로 기억함
+- 시냅스는 어떻게 기억하나 → '함께 발화하는 뉴런은 함께 연결된다'
+= 공명(resonance) : 뉴런 10개가 동시에 움직이면 하나로 작동
+장기강화(Long-term potentiation, LTP) 26Pま
+: 시냅스가 반복적으로 자극되면서 신호 전달 효율이 장기간 증가하는 현상
+<장기강화 과정> 26Pま
+1. 강한 자극 또는 반복 자극이 발생함.
+2. 글루타메이트(Glutamate)가 작용함.
+3. NMDA 및 AMPA 수용체가 관여함.
+4. 칼슘 이온(Ca²⁺)이 유입되고 수용체의 변화가 발생함. pf) 시냅스 표면에 수용체의 수가 증가
+5. 시냅스의 민감도가 증가함.
+6. 자극이 지속되면 CREB 단백질이 활성화됨.
+7. 새로운 단백질이 합성됨.
+8. 수상돌기 가시(Dendritic spine)의 크기와 개수가 변화함.
+9. 장기적인 기억 흔적이 형성됨.
+26검) 언급 및 강조하신 부분 굵게 처리했습니다.
+<기억의 유지>
+- 수면 중에 receptor가 다시 만들어지는 과정을 거쳐야만 '기억'으로 살아남음 → 나머지는 단기 기억
+- 사용하지 않는 시냅스는 제거될 수 있음
+- 각인(imprinting) = 평생 사라지지 않는 기억 → 특히 생명에 위협이 될 만한 큰 사건
+26 강의안 삭제
+Long-term potentiation (LTP) is a persistent increase in synaptic strength following high-frequency stimulation of a chemical synapse
+A long-lasting enhancement in signal transmission between two neurons that results from stimulating them synchronously.
+LTP was discovered in the rabbit hippocampus by Terje Lømo in 1966.
+One of several phenomena underlying synaptic plasticity, the ability of chemical synapses to change their strength.
+One of the major cellular mechanisms that underlies learning and memory.
+자극을 주면, 그 자극에 대해 학습이 됨.
+→ 그 자극은 (같은 크기의 다른 자극에 비해) 큰 반응을 유도할 수 있음
+→ long-term potentiation(LTP) 15주ま
+-glutamate가 관여함.
+c.f. 반대는 long-term depression(LTD)(; fear)
+22P) 이건 복잡한데 시간이 없으니까 알아서 공부하시길
+26 강의안 삭제
+기억 mechanism은 하드웨어적이다.
+즉, 신경세포의 형태에 변화를 초래한다.
+단백질, 칼슘과 관련되어 신호 반응의 강조화를 시키게끔 한다.
+3) 해마: 기억 저장의 중추 — 삼중 시냅스 회로 26 NEW
+26) 아래 두 슬라이드는 이해하기 어렵다고 하시고 넘어가셨습니다
+- 다양한 모양의 시냅스들이 정보를 code해서 패턴으로 저장
+4) 해마의 독특한 공간·시간 지도 기능 26 NEW
+해마는 경험이 발생한 시간과 장소를 연결하는 역할을 함.
+- 장소세포(Place cell): 공간적 위치 정보
+- 격자세포(Grid cell): 공간 탐색 및 위치 정보
+- 시간세포(Time cell): 시간적 순서와 관련된 정보
+이러한 세포들은 경험이 언제, 어디서 발생했는지를 기록하는 데 관여함.
+5) 기억의 보관소 26 NEW 26Pま
+기억의 회상(Recall)
+- 기억을 떠올린다(회상) = 곳곳에 흩어져 저장된 신경세포 집단의 기억을 동시에 켜서 형태를 새로 구성하는 것
+- 회상은 지금 기억을 켜서 구성하는 것 -> 동일한 사건을 경험했더라도 개인의 주관적 성향에 따라 다르게 회상할 수 있음.
+26) 설명 없이 넘어가셨습니다.
+Ⅶ. 의식 (Consciousness) 26 NEW
+26) 의식 파트(강의안 p.108~113)는 26년도에 새로 추가되었습니다.
+1) 의식 — 깨어남 26Pま 26 NEW
+- 의식 = 깨어남 (각성: 정보를 처리할 수 있는 에너지 상태) + 인식(그것이 무엇인지 파악)
+→ 두 가지가 합쳐져야 의식
+- 깨어 있다고 의식이 있는 것이 아니라, 그것이 무엇인지 파악할 수 있어야 의식이 있는 것
+2) 의식을 만들어내는 3단계 신경학적 메커니즘 26Pま 26 NEW
+- ARAS = 단순히 '깨우는' 작용 (서로 연결된 그물망 구조를 자극해 동시에 신호를 보냄)
+/ 대뇌 피질 = '통합'의 과정
+- ARAS로 점화 → thalamus와 cortex의 loop 동기화 → 장거리 신경망 전체를 한꺼번에 통합해 연결
+3) 현대 뇌과학의 대표적인 두 가지 의식 이론 26Pま 26 NEW
+① GNWT = 전두엽-두정엽 네트워크라는 '무대'에 무엇을 끄집어 올려놓을 것인가
+(무엇에 focusing할 것인가)
+② IIT = 신경세포들이 얼마나 많이 연결되어 동시에 작동하는가
+그래서 '의식의 집중', '의식의 확장' 같은 다양한 의식 개념이 나옴
+4) 의식의 상태: Wakefulness × Awareness 26Pま 26 NEW
+x축 Wakefulness(깨어 있음)
+/ y축 Awareness(인식, 의식의 내용)
+Coma, general anesthesia(둘 다 낮음) → deep sleep
+→ light sleep → drowsiness
+→ conscious wakefulness(둘 다 높음) /
+REM sleep, lucid dreaming(wakefulness는 낮지만 awareness 비교적 높음) /
+vegetative state(wakefulness O, awareness X) /
+minimally conscious state(wakefulness O, awareness 약간)
+pf) 의식 = 깨어 있음(wakefulness)과 의식의 내용(awareness)이 있느냐 없느냐
+- 둘 다 없음 = coma(혼수)·전신마취
+→ 깨지도 못하고 인식하지도 못함
+- 약간의 인지 = sleep
+- REM(꿈꾸는 수면)은 내용이 조금 더 있음
+- 더 많이 있으면 lucid dreaming = 자각몽
+(꿈을 꾸면서 다 인지)
+- 깨어 있지만 내용이 없음 = vegetative state
+- 약간 있음 = minimally conscious state
+→ 두 가지가 다 갖춰져야만
+conscious wakefulness라고 한다.
+5) 주의(Attention): 무엇을 의식의 무대에 올릴 것인가 26 NEW
+- 의식의 내용 → 집중(attention) = 무엇에 focus할지, 무엇을 끄집어내 '무대'에 올려놓을지
+- dorsolateral prefrontal cortex(DLPFC) : 자발적으로 '이걸 해야지' = 의지
+- 두정엽(IPS) : 지금 이슈가 되는 요소들을 통합적으로 모아 놓은 것(compilation of currently conscious items and events)
+- 갑자기 신호가 들어와 관심이 확 바뀌는 것(involuntary shift), 무언가 맞지 않을 때(discrepancy) 집중하게 되는 요소도 있음
+- 깨워서 인식 → 처리 → 기억 → 잘했는지 판단해 변화를 줄 수 있어야 생존에 도움
+→ 그래서 작용하는 것이 reward system
+Ⅷ. Reward System, Emotion & Limbic System
+1) Brain's reward system 26 NEW 26Pま
+- reward system에서 중요한 것 = 동기부여와 감정
+– 동기부여(노력하려는 마음), 감정 반응 (재미·성취감·행복 또는 자책)
+(오른쪽그림)
+좋은 일이 생기면 뇌의 '행복 공장'이 물질(도파민·세로토닌·엔돌핀)을 만들어 기쁘고 자랑스럽게 느끼게 함 → 잘했으면 보상을 줘서 '또 잘해야지, 또 하고 싶다' → 동기부여
+26 NEW
+- 이때 작용하는 것이 도파민과 세로토닌 → 도파민 = 동기부여 / 세로토닌 = 즐거움·행복감·만족감
+- reward의 positive는 행복, negative는 그 반대 / 여기에 memory processing도 관련
+2) Neuroscientific model of Motivational process (25: 4) Motivation) 26Pま
+- 동기부여는 주로 앞쪽(전두엽)
+→ 전두엽이 망가지면 사람이 멍해지고 동기도 잘 생기지 않음
+- reward → 가치(value)를 알고 → '해야겠다'는 목표(goal) → 목표 의식이 생기면 그것을 하려는 drive가 생김
+그래서 전두부 손상은 의욕이 없거나 정서적으로 불안정한 외상성 행동장애 질환을 일으킬 수 있음
+이러한 부분들에 문제가 생겨 나타나는 치매의 모습을 나타낼 수도 있음
+3) Brain reward system: 도파민 경로 26 NEW 26Pま
+- 주로 작용하는 것 = 도파민 ('행복 호르몬'으로 불림)
+- 도파민 경로 = ① 욕구·동기 회로(mesolimbic) ② 가치 평가 및 충동 조절(mesocortical)
+- 여기에 변연계(limbic system: 기억 조절자–해마, 편도체)가 연결됨
+4) Emotion
+- 진화적으로는 좋고 나쁜 것만 있었지만, 심리학자들이 분노·슬픔·무서움·disgust·놀람·두려움·흥분 등 여러 형태로 분류
+- 문화에 따라 감정 반응도 디테일해지고 복잡·고차원적으로 다양해짐
+-수직 축은 각성도에 따라, 수평축은 행복한지 슬픈지에 따라 나눠놓은 것
+오른쪽, 왼쪽이 다르다.
+26 강의안 삭제
+* Kober의 Area6로 표현되는 것들 21Pま
+Lateral paralimbic group과 core limbilc group이 core affect area
+Cognitive/Motor group은 언어, 실행, 집중과 관련
+Medial posterior group, Medial PFC group은 그것을 개념화
+Occipital/Visual group은 시각과 관련
+emotion 관련된 곳이 어디인지 찾는 내용이다.
+5) 보상 시스템과 감정 회로의 해부학적 연결 26 NEW 26Pま
+- VTA & 측좌핵 = 보상 시스템의 핵심 축
+→ 나이가 들수록 많이 쇠퇴 → 그래서 나이 들수록 의욕 없는 (치매) 환자가 많음
+- 편도체 = 공포·불안·분노 같은 부정적 감정 → 나이가 들어도 크게 쇠퇴하지 않음
+pf) 유전적으로 공포를 모르는 사람(편도체 발달 X) → 위험을 피하지 못해 잘 죽음
+- OFC & vmPFC = 가치를 계산하고 감정 반응을 조절·충동을 억제하는 '브레이크'
+→ 고장 나면 충동적이고 분노 조절이 안 됨
+pf) OFC는 안와(orbit) 바로 위에 얹혀 있음 → 머리를 부딪쳐 뇌가 앞뒤로 흔들리는 traumatic brain injury(TBI)에서 잘 손상됨
+6) Limbic System 21ま25주ま 22Pま
+26 NEW
+The Limbic System and nearby structures: cingulate gyrus, corpus callosum, fornix, anterior nucleus of thalamus, mammillary body, mammillothalamic tract, hypothalamus, amygdaloid body, hippocampus(with dentate gyrus), parahippocampal gyrus, olfactory bulb·tract, septal nuclei, nucleus accumbens 등
+- 변연계(limbic system) = emotion과 관련 25주ま
+- 그림에서 olfactory tract이 앞에 있음
+→ 후각은 기억, 감정과 관련있다.
+- 해마, 그 앞의 편도체, mammillary body,
+hypothalamus, thalamus 등이 연결된 것이 변연계
+1) Limbic system 16ま 15주ま 26 강의안 삭제
+Limbic이 주로 관여하는 것 1) emotion 2) behavior 3) motivation(동기화) 4) long-term memory(기억) 5) olfaction(후각)
+* limbic area 구성: hippocampus,…
+* emotion과 mood는 학자들이 구분하는 것
+area가 감정에 따라 어떻게 작동하는가를 연구 했던 부분이고 이와 관련하여 상당히 중요한 부분이 limbic system
+21Pま 왼쪽 그림 : cingulate와 insula는 안에 들어와있는 피질인데 limbic system에 매우 중요 / 오른쪽 그림 : emotion이 관련돼 있는 것을 보여줌
+2) PAPEZ'S CIRCUIT 王ま 17주ま21ま22ま23ま22Pま23Pま 26 강의안 삭제
+limbic system의 main circuit
+Papez circuit가 midline circuit와 hippocampal circuit로 나눠진다. 이 시스템을 통해서 circuit가 negative or positive feedback을 하면서 서로 작용한다.
+이 부분은 시간이 없어 제목만 읽고 넘어갔으나 역대 왕마, 기출입니다.
+26 강의안 삭제
+Papez의 구성22ま
+25 학습부 그림
+25 학습부 그림
+26 강의안 삭제
+* hippocampus: 해마처럼 생김
+- 구조물: CA 1,2,3,4 (conus amonnis)
+* Neural Circuit in hippocampus
+- 복잡한 collateral
+- signal 자체를 증폭하거나 상쇄
+- 중요한 내용을 long term memory로 저장
+* Emotion facial expression / Sham rage – 26 강의안 삭제
+26 강의안 삭제
+감정이 없이도 전기자극을 통해 얼굴표정을 만들어낼 수 있다 (Duchenne)
+- 안면마비인데 웃어보라고 했더니 입 올라감
+- 표현가능한데 웃어보라고 했더니 못 움직임
+→ 의지적 표현과 감정적 표현이 서로 다르다
+26 강의안 삭제
+* Sham rage: 분노 발작 (고양이에서 특징적)
+hemisphere 잘랐더니 무조건 공격적
+hypothalamus 잘랐더니 없어짐
+→ 분노발작은 hypothalamus과 관련! (fight, memory와 관련)
+7) 변연계의 주요 구성 요소와 감정 조절 역할 26 NEW 26Pま
+변연계는 단일 기관이 아니라 여러 핵심 구조물이 유기적으로 연결된 네트워크
+- amygdala = 정서적 경보 시스템 → 무서움·공포·투쟁-도피
+분노와 무서움은 함께 감 (무서우면 분노하고, 분노하는 사람은 무서움이 더 큼)
+- 해마 = 일화 기억 / 시상하부 = 자율신경계 / 대상회 = 감정과 인식을 통합
+- 대상회(cingulate gyrus) : cortex 아래를 빙 둘러싼 부분
+→ 위쪽 cortex의 '인지'와 아래 변연계의 '감정' 사이의 차이를 조절
+- 측좌핵 = 보상·쾌락 처리 → 중독자는 여기가 과도한 도파민 자극을 받음
+→ 같은 것을 반복하면 발달하지만, 어느 이상 누적되면 중독에 빠짐
+8) 변연계와 전전두엽의 균형(감정 조절의 핵심) 26 NEW
+- 감정 생성(편도체·변연계 = 충동, 액셀) vs 감정 조율(전두엽 = 브레이크)
+- 트라우마·수면 부족·스트레스 → 편도체 활성화 + 브레이크가 작동하지 못하면 균형이 깨져 분노 폭발·우울감
+- 그래서 자율신경계·호르몬(HPA axis)과 연결됨
+9) The Circuitry of Fear: Amygdala 15주ま16ま19ま25주ま 21Pま
+- amygdala도 area별로 나뉘어 emotional behavior, autonomic response, hormonal response로 나감
+- amygdala(편도체)가 공포에 관여, 만약 결여된다면 무서운지 모르고 통증도 못 느끼는 전사가 된다. 따라서 발달한 편도체는 생존에 도움이 된다. 25주ま
+genetic defect로 이런 문제가 생기는 사람도 있다.
+자극이 오면 → thalamus를 통한 limbic area에서 다음 세가지 반응
+- emotional behavior
+- autonomic response(자율신경계 반응)
+- hormonal response
+이를 통해 공포, 공황, 불안이 어떤 식으로 나오는지에 대해 알 수 있다.
+Ⅸ. Homeostasis Control: hypothalamus가 조절 (15주ま)19ま21ま 22ま
+• Water Regulation
+• Food Regulation
+• Sleep-Waking Regulation
+• Various Hormonal control: fertility에 관련된 것
+• Autonomic Nerve Control: 주로 시상하부에 관련되어 있음
+- homeostasis의 센터 = hypothalamus → 무엇으로? 호르몬
+- 호르몬의 정의 = blood stream으로 분비되어 혈류를 따라 일정한 농도를 유지하는 정보 전달 물질
+→ 혈류를 타고 몸 전체에 동일하게 작용. 어디든 갈 수 있음
+- 호르몬의 작동 기조 = 농도 → 혈중 농도가 올라갔다 내려갔다 하는 리듬이 있음
+→ 호르몬 level에 따라 일정한 기능을 하고 변화함
+- 규칙적인 생활을 하라는 이유 = 호르몬이 일정한 level로 나오게 하려고
+→ 불규칙하면 (호르몬이) 갑자기 꺼졌다 켜졌다, 과열됐다 냉각됐다 하며 고장 나기 쉬움 (병이 잘 옴)
+(1) Hypothalamus
+- 시상하부의 magnocellular·parvocellular 세포에서 분비되는 양으로 pituitary 호르몬(ADH, prolactin 등)을 조절
+→ electrolyte, osmolarity, sex hormone 변화 등을 조절
+26 강의안 삭제
+시상하부는 ant., middle, post. region으로 나뉘어 있음.
+이 region들은 pituitary gland에 호르몬을 생성/저장
+여러 nucleus가 있는데 각 nucleus에는 세포들이 덩어리져서 집단을 이루고 있고 이 집단마다 기능이 나눠져있다.
+body temperature, thermal regulation ,GI tract, water balance, obesity, satiety, blood pressure, pituitary hormon system, autonomic nerve system, sleep-wake 등에 대한 homeostasis를 조절한다.
+26 강의안 삭제
+(Hypothalamic afferents / efferents )
+(2) Hypothalamo-Pituitary Axis
+- magnocellular·parvocellular system에서 분비되는 양
+→ pituitary 호르몬(ADH, prolactin 등)
+→ electrolyte·osmolarity, sex hormone 조절
+(3) Temperature homestasis
+- 체온이 중요한 이유 = 효소 활성도(효율성)
+→ 적절한 온도에서 효소 활성도가 최대 효과를 내도록 맞춤
+- osmolarity, pH(acid-base balance)도 중요
+(4) Central control of food intake: Signaling pathways
+- 움직이려면 에너지가 필요 → 에너지를 얻기 위해 먹이를 찾아 먹음
+- leptin, insulin, ghrelin 등 포만감(satiety)·배고픔(hunger) 신호 → 위장 등과 brain이 연결된 시스템으로 조절
+-food intake와 metabolism이 어떻게 작동하는가
+-비만과 날씬한 body shape와 어떻게 관련하는가
+Balance between satiety and adiposity signals
+Neuropeptide Y(NPY), Pro-opiomelanocortin (POMC), paraventricular Nucleus(PVN), lateral hypothalamic area(LHA), hypothalamicarcuate nucleus(ARC)
+(5) Sleep Control 19ま 26Pま
+- 대표적인 것 = sleep-wake cycle
+→ 잘 때는 쉬고, 깨어 있는 낮에는 일하고 활동
+- 잘 때: cortisol↓, melatonin↑, 활동을 안 하므로 체온↓
+- 깰 때: cortisol↑ → 에너지를 끌어올려 몸을 가동, 체온↑, 근육 움직이고, 효소활동↑
+체중, 에너지 대사와 관련
+26 강의안 삭제
+나이에 따라 REM, Non-REM 구성 차이가 생김
+26 강의안 삭제
+(25 학습부 그림)
+26 강의안 삭제
+biology clock = suprachiasmatic nucleus 19ま, 23pま23ま
+빛이 들어오면 일부 signal이 이 nucleus로 오는데 이를 통해 낮밤을 구분한다.
+vision과 melatonin이 관여
+(6) Circadian Rhythm 26 NEW
+- cortisol·melatonin·체온 등을 맞춰 몸을 올리고 내리는 과정 = circadian rhythm
+- circadian rhythm이 붕괴되면 신체적으로 매우 힘들고, 결국 노화도 빨라지고 매우 취약해짐
+26 강의안 삭제
+<25년도 새로 추가된 slide>
+강의안 마지막 페이지로 따로 언급 없으셨으나 교수님 특성상 한번 보고 가면 좋을 것 같습니다.
+23pf) 마지막 코멘트로 AI에 대한 얘기를 하셨는데 AI가 스스로 학습하고 최적의 방법을 찾아내려는 프로세싱 과정이 brain에서도 나타나며 AI가 인간보다 뛰어난 능력을 가지긴 했지만 막대한 에너지를 소모하기 때문에 경제성 면에서는 인간이 우위라는 내용이었습니다
+기출문제
+2025기출
+58
+감각기관에 대한 설명 중 옳은 것은?
+① 망막에서 빛을 감지하는 세포는 간상세포와 원추세포가 있는데 빛의 명암을 주
+로 감지하는 세포는 원추세포이다.
+② 달팽이관에서 고주파의 소리를 감지하는 부분은 이소골 중 등자뼈
+(stapedius)가 붙어 있는 시작부 쪽이다.
+③ 후각은 여러 감각기관 중 상대적으로 퇴화된 부분으로 감정 기억 언어 등 인지 기
+능에 미치는 영향은 별로 없는 편이다.
+④ 촉각은 고유감각과 통감으로 나누어져 서로 다른 경로로 대뇌피질에 전달된다.
+⑤미각은 단 맛, 짠맛, 쓴맛, 매운 맛, 감칠맛, 신맛으로 나뉘고 각각의 맛에 따라 고
+유한 분자가 따로 존재한다.
+답: ④
+정답률 58퍼입니다. 2번을 많이 찍었다고 합니다.
+① 빛의 명암을 주로 감지하는 세포는 간상세포입니다. 원추세포는 색을 구별하는 세포입니다.
+② 이쪽 공부를 덜 하고 시험을 봐서 그런가 현장에서는 이상함을 잘 못 느꼈는데 해설을 쓰다보니 왜 틀렸는지 잘 모르겠네요.. 달팽이관의 기저부에서 고주파를, 첨부에서 저주파를 감지하는 것은 맞습니다. 최대한 오류를 지적해보자면 교수님의 특성 상, “소리를 감지하는 것은 진동하는 부위가 아니라 유모세포다!”라고 할 수도 있겠습니다.
+④ 촉각에는 진동, 고유감각, 통증, 온도 등이 있는데 fine touch, vibration, two-point discrimination, proprioception은 Dorsal column-medial lemniscus (DCML)를 통하고 pain, temperature은 spinothalamic tract를 통해 최종적으로 대뇌피질에 전달됩니다.
+⑤ 매운맛은 통증인데 미각에 껴있어서 오답입니다. 학습부 상에도 ‘매운 맛: 맛이 아니라 통증‘으로 명시되어있습니다. 다만, 고유한 분자 이런 내용은 못 찾겠습니다. gemini의 설명에 따르면 맛에 따른 고유한 수용체와 분자가 존재한다고 합니다.
+(4) Seonsory pathway: Vision 21Pま
+*가시광선(400~700nm): 가시영역(빨간색~보라색)
+*적외선 : 파장 길고 열에너지
+*자외선 : 파장 짧고 에너지 큼
+우리가 볼 수 있는 가시광선 영역은 빛의 극히 일부일 뿐이다.
+● Cones: 세 가지 타입
+559nm: yellow
+531nm: green
+419nm: blue~purple
+* 빛의 3원색은 빨노파
+눈에서 빛을 받아들이는 부분은 망막인데 빛이 닿는 판이 있고 여기에 렉틴이라는 물질이 빛을 받으면 변성되어 신호가 만들어진다.
+lens가 focusing 조절
+->양쪽눈이 입체시를 만듦
+* cone은 파장에 대한 구분이고 rod는 한가지만 받아 명암을 본다. 실제로 파장의 기준이 되는 point는 531~496nm사이이다.
+* 색약과 색맹은 빛을 선명하게 받아들이지 않아도 되는 환경에서 명암도에 집중을 한 유전적 그룹에 해당하는 것, 결함이 아니다. 채색환경(빛에 대한 요구 X) vs 열대지방(초록색, 노란색 사이의 동물들을 발견)
+● Rods: 496nm(green)
+‘푸르다’ : 파랑색과 초록색이 서로 비슷한 파장 영역에 속해 둘의 구분이 쉽지 않음
+* 눈이 두 개인 이유는 거리감각을 잡기 위해
+∴ combination으로 color define (cortex에서 색을 인지), rods&cones action potential이 생겨나면 brain에서 감지하여 색을 인지함.
+- 세포마다 각자 잘 받아들이는 빛의 파장이 다른데 이 세포들을 photoreceptor cell이라 함.
+Cone cell: 오른쪽부터 각각 노란색, 초록 파랑-보라색을 주로 보는 파장
+rod cell: 빛의 강도(명암)를 보는 파장
+-> 두 개의 sensing차이로 색깔을 인식함
+23검)세포 하나가 하나의 색깔에 대응하는 것이 아니라, 세포들이 협조를 해서 머릿속에서 이 색깔에 대해 해석을 하는 것.
+25) 색맹, 색약은 defect가 아니고 진화적인 특성으로 색을 더 많이 보려고 진화를 더 한 그룹과 덜 한 그룹의 차이다.
+* Retina 21Pま
+23 추가된 그림
+-cone: 색을 구별
+-rod : 명암 구별
+빛이 들어오면 cone or rod 세포가 signal을 bipolar cell에 action potential을 일으켜 전달한다. 그리고 ganglion cell에 전달하는데 왜 바로 하지 않느냐 -> 신호가 너무 커 압축하기 위해서
+→ retinal pigmental epithelium의 chemical component 바뀜
+photo receptor: 눈동자에서 감지하는 해상도를 설명하시며 아이맥스 영화 예시를 드셨습니다. 우리 시각에서 감지하는 data 양은 어마어마한데 brain이 엄청난 양을 control하고 있다.
+(5) Seonsory pathway: Hearing 21Pま
+-receptor density(광수용체 분포)에 대한 그래프
+-rod와 cone의 분포가 다른데 가운데 cone의 밀도가 삐쭉 튀어나온 곳이 fovea다.
+-중간에 receptor가 아예 없는 구간이 있는데 이 구간이 optic disc = physiologic blind spot이다.
+:시신경이 지나갈 구멍이 필요하기 때문에 존재
+(신호의 출구가 필요 - 빈 공간인 암점이 됨)
+c.f. fovea(cones 최다, 선명함)
+* 암점을 느끼지 못하는 이유
+: constant하게 뇌에서 무시함
+* 양 쪽 눈에서 얻은 그림을 합치고, 불필요한 부분을 삭제하여 하나의 그림으로 인식. 같은 사물에도 개인마다 인식하는 선명도의 부분적 차이가 있음.
+→ 결론적으로 개인마다 사물 인식이 다름
+Retina
+: pigment epithelium이 안쪽에 있고 투명
+: 구성 - Cones, Rods, ...
+: 그림의 위쪽에서 빛이 들어옴
+->cone& rod 끝에서 작용함
+->Action potential이 axon을 통해 ganglion
+cell로 전달됨
+- Fovea
+중심시야로서 이곳의 빛을 가리지 않게끔 세포들이 옆으로 비켜줌, 선명도에 관여 17Pま
+빛을 더 많이 받을 수 있게끔 얇아서 안으로 들어가 있음
+여기서 나온 fiber들이 모인 신경이 지나는 곳을 optic disc라고 함
+optic disc는 대부분 n.로 구성되어 있어 시각을 담당하는 rod, cone cell이 없음
+=physiologic blind spot
+주변부: 색 인지에 관여
+- sound : 공기가 압축/이완하는 것
+- vibration frequency: 공기의 압력 변화가 1 초에 몇 번 일어나는지
+소리의 크기 = 진폭. 데시벨로 표현됨
+brain에서 해석하여 의미있는 단어/음압으로 나타냄.
+- 고막이 감당할 수 있는 공기의 세기가 있다
+- 고막을 stapes, incus가 잡아주고 있음
+- 귓불: (크기가 고막에 비해 커서) sound 증폭
+- malleus, incus로 전달: (뼈의 크기 작아지므로) 소리 또 증폭됨
+-너무 강한 충격이 오면 신경에 손상이 올 수도 있다. -> 이게 소음성 난청
+23검) 소리가 귓볼에서 모여서 고막이 흔들리고, ossicle에서 모집하여 떄리니까 진폭하는 효과가 있는데, 너무 강한 신호가 오면 달팽이 관 안에 있는 신경 손상을 초래할 수 있음
+* 가청영역 : 2~20000Hz, 그러나 보통 500~8000
+* ear drum의 단면적과 ear ossicle의 때리는 크기가 진폭비
+* 소리의 크기는 malleus, incus에 붙어있는 근육을 꽉 잡아당겨 힘을 덜가게끔, 또는 느슨하게 만들어 더가게끔함으로써 조절한다.
+23 추가 그림
+공기의 진동
+→ tympanic membrane(ear drum)의 흔들림
+(정도에 따라 초당 frequency 다름)
+→ stapes(이소골)의 두드림 → oval window
+→ scala media(림프액 흔들림)
+→ tectorial membrane이 붙었다 떨어졌다
+(전기적신호로 변환)
+→ 청신경이 sensing
+→ scala vestibula (완충작용) → round window
+(19설명) Oval window에서 최초의 진동을 일으켜서 1번부터 7번까지 진동이 퍼져나감. 가장 가까운 1번에서 가장 충격이 큼.
+따라서 소음성 난청은 1번을 손상시키는 high pitch에서 가장 많이 일어남.
+c.f. 메니에르 병은 저음성 난청
+22Pま-기저부: 고주파가 감지됨
+-첨부: 저주파가 감지됨
+-달팽이관의 구불구불한 구조를 길게 펼쳐 놓은 그림.
+-frequency에 따라 인식되는 부위(세포)가 다름
+-stapes가 진동을 받아 쿵쿵쿵 때리면 cochlear 안에 있는 물이 텅텅텅텅(...) 울리는데 이 충격이 tectorial membrane을 움직여 소리가 느껴진다.
+-앞부분은 고주파, apex에 가까울수록 저주파를 감지한다.
+* 고주파(high frequency)17ま19Pま
+- 기저부에서 감지 (오른쪽 그림 1번)
+- 빠르게 움직이는 부분
+- 달팽이관 펴보면 제일 안쪽
+- 소음성난청 : mechanical energy 많이 받음
+↳ 고주파 영역의 손상(receptor의 문제로 봄)
+노후화에 따라 점점 고주파 영역을 제대로 감지할 수 없게 됨
+* 저주파(low frequency)
+- 첨부에서 감지 (오른쪽 그림 7번)
+- 천천히 움직이면 저주파
+- 제일 끝
+- Meniere's disease
+↳ 저주파 영역의 손상
+가청영역: 50-1000Hz
+* 어느 frequency level에서의 청력 감지능력이 떨어지는지 청력검사를 통해서 시행하고, 청력검사에서 나타나는 패턴을 가지고 어떤 타입에 의한 손상인지를 판단
+22검) 극초음파 영역은 physically하게 reproduction안되어서 들을 수가 없는 것이다.
+* Auditory pathway
+각각의 주파수 영역에 있는 hearing cell들이 보낸 시그널이 action potential을 만들어 뇌의 Heschl's gyrus에 있는 primary auditory cortex로 전달된다.
+청신경은 같은 방향으로 가는 것이 있고 반대로 넘어가는 방향이 있다. 이처럼 청각 정보는 한쪽 귀에서 들어와도 뇌의 양쪽으로 모두 전달되는 양측성 특징을 가진다.
+(7) Seonsory pathway: Olfactory
+공기 중의 chemical+Rc.→ sensing
+* 후각과 미각 직접 chemical에 영향을 받기 때문에 chemical이 무엇이냐에 따라 독으로 작용할 수 있다. (균의 진입로로 작용할 수 있다)
+*후각과 미각은 pathway가 짧다
+(후각 → orbitofrontal cx. 로 연결)17ま
+인간은 시각에 많이 의존하여 후각이 상대적으로 약함
+: olfactory Rc. 중 중요한 것만 두고 나머지는 시각으로 전환하여 시각을 발달시킴
+후각은 계속 자극하면 금방 둔해짐(쉽게 지침)
+후각에서 중요한 Rc. 말고는 시각 등으로 재배분된다.
+반대로 시각이 망가지면 Rc.들을 후각 등의 다른 감각으로 재배분
+후각 Rc.가 많을수록 적은 농도의 분자에도 자극을 느낄 수 있음. olfactory는 재생이 잘 안되는 경향이 있다
+cf.
+- 이상한 맛이면 뱉어내게 함
+- 멀리에서 포식자와 피식자 구분
+23검) 후각은 오히려 simple하다. 신경 분지들이 뻗어 있고, 그 olfactory nerve에 냄새 분자들이 붙는다. 그런데 olfactory receptor 마다 인지할 수 있는 냄새 분자가 다르다. 혹은 인지할 수 있는 냄새 놈도가 다르다.
+22Pま 후각은 감정과 기억에 중요하다
+22초)　교수님께서 후각이 감정과 기억에 중요한 이유는 생존과 번식에 관련이 있기 때문이라고 하셨는데 무슨말인지는 잘 이해가 되지 않았습니다ㅠㅠ
+하지만 후각은 감정과 기억에 중요하다는 것 자체만 중요하다고 하셨으니 이것만 알고 넘어가주세요.
+22검) 저도 정확하게 이해한 것은 아니지만, 원시시대에서 생존과 번식에 후각이 중요한 역할을 했기 때문에 그렇다고 이해했습니다.
+23초) 인간은 후각이 퇴화되는 방식으로 적응 했는데 냄새는 냄새 분자가 직접 몸에 들어와야 하기 때문에 감지 거리가 짧지만 시각은 아주 먼 거리에서도 인지할 수 있기 때문이라는 여담?을 하셨습니다.
+25초)후각은 진화론적으로 보면 초기의 감지 센서로 볼 수 있으며 본능과 많이 관련되어 있는 구피질과 연관이 있고 본능과 관련이 된 많은 부분이 감정적 요소와 관련이 있어서 후각과 관련된 기억과 감정은 강하고 오래 유지되는 경향이 있다고 하셨습니다
+25검) 후각을 통한 mechanism에서 brain이 만들어진 부분들이 상당히 많이 있다.
+구피질- 후각과 밀접한 관련 있으며 생존과 직결된 본능적 기능, 본능과 관련된 감정적 요소와 깊은 연관이 있다.
+신피질- 사고, 추론 등 복잡하고 고차원적인 정신 활동 담당한다.
+중요한 기억들은 후각과 굉장히 밀접하다.
+cf) 이처럼 후각 정보가 뇌로 들어가면 내후각 피질은 그 정보를 받아 기억과 연결하는 핵심적인 역할을 한다고 합니다. 뒤의 limbic system에서 더 자세히 설명>>23년도 44번 문제
+(7) Seonsory pathway: Taste
+22검) 미각은 생존과 관련되어있다. but 현대사회에서는 비교적 안전한 음식들만 먹기에 위험해 보이는 맛은 쓴맛으로 통일됐다.
+- 단맛, 짠맛: 단맛은 영양분이고 짠 것은 몸의 osmolarity를 결정하므로 중요
+- 신 맛: aicd base balance 때문에 필요
+-> 단거, 짠거 신거는 몸의 상태에 따라 먹음
+- 쓴 맛: 못먹는 것으로 인지
+매운 맛: 맛이 아니라 통증. 매운 걸 많이 먹으면 손상이 많이 되어 미각이 빨리 떨어진다.
+-감칠맛: 아미노산을 감지.
+우리가 맛을 감지하는 이유는 맛있는 것(내몸에 필요한 영양소)을 더 먹기 위해서이다.
+맛도 사실 구피질 쪽에 해당되는 sense이다.
+* 후각과 미각은 pathway가 짧다
+(미각 → insula cx.로 연결)17ま
+(8) Somatosensory system 21Pま 23주ま 25pま
+-somatosensory와 motor는 연결되어 서로 영향을 주고받는다.
+-호문클루스에서 신체 각 부위의 크기 차이를 볼 수 있는데 system의 proportion 차이가 많이 난다는 것을 알려준다.
+- somatosensory에서 discriminative, prorprioception, 통증, 온도, 내장감각 등을 느낌. 내장감각은 좀 애매하다 하셨습니다
+내장감각은 자율신경계에서 처리되며 일반적인 통증(nociceptive pain)과 다른 mechanism을 가진다
+somatosensory는 상당히 정교한 시스템이다. somat(body) sense(감지) 즉 body의 감지.
+homunculus를 보면 입, 혀, 손이 엄청 큰 것을 알 수 있는데 이를 통해 몸에서 무엇을 제일 중요하게 생각 하는지 알 수 있다.
+저 그림이 brain의 개발 발달사를 정확히 나타내주는 그림이다.
+-다양한 Rc.가 존재함 23,25Pま
+Meissner : 두 점 감별촉각
+Pacinian : 진동 감지
+Ruffini : 피부의 stretch를 감지
+Merkel’s disks : 압력 감지
+이 4개의 앞 글자를 따 2MPR로 표현
+Free nerve endings : 대개 pain
+-모든 signal은 action potential을 만듦
+-fast adapting은 무감각해지는 시간이 빠른 것이고 slow adapting은 느리다.
+-위치, 거리감각 등 정확한 값을 요구할 때는 myelination된 neuron을 이용
+-반대편으로 갈 때 upper body는 convex한 쪽에 있고 lower body는 concave한 곳에 있음
+-반대로 갈 때 바로 넘어가기도 하고 동측으로 갔다가 medulla에서 넘어가기도 함
+23검) 대개의 sensory, motor은 반대로 넘어온다. 왜인지는 모름
+25초)proprioceptive는 주로 움직임을 감지하는 감각으로 대부분 교차 안하고 올라가고 pain, 온도 감각은 척수에서 교차한다
+22검) 뒤에 나오는 강의안인데 이해를 위해 추가하였습니다. lower body는 Central gyrus에서 concave한 곳으로 향하고, upper body는 바깥 쪽 convex한 곳으로 가는 것을 알 수 있습니다.
+Receptor field가 넓다는 것은 신경이 더 적게 분포한다는 것.
+Spinal cord내에서 이 신호의 control
+22검) 어떤 sensory가 dorsal division에서 med. 혹은 lat. 어디로 가느냐 나타낸 그림이다.
+23검) 좁다 = 신경이 많다
+넓다 = 신경이 많이 분포하지 않는다.
+- dermatome의 모양이 일정하지 않음
+22검) 얼굴에서 동심원 배에서 수평 팔다리 수직 등
+25) 예를들어 C3는 3번 cervical root로 vertebral body에서 삐져나오는 route.
+이는 topographic의 개념으로 어느 route가 망가졌느냐는 그 area가 감지가 안됨을 의미.
+dorsal, anterolateral column에 tract이 Sacral, Lumbar, Thoracic, Cervical 나눠져서 작용함
+tract을 타고 온 신호는 post-central gyrus의 primary sensory cortex에서 처리된다.
+Brodmann area로는 1,2,3 a&b에 해당한다.
+<25 교체 slide>
+p.28 somatosensory pathway spinothalamic tract가 이 슬라이드로 교체 되었습니다.
+이전 년도의 설명을 남겨두기 위해 그대로 두었습니다.
+DCML은 미세촉각, 진동, proprioception(고유 수용성 감각)등 정교한 감각을 전달.
+1차 뉴런: 피부 수용체에서 시작된 신호가 척수로 들어와 교차하지 않고 같은 쪽을 따라 위로 올라감.
+2차 뉴런: medulla(연수)에 도달하여 2차 뉴런으로 신호 전달하며 이 지점에서 반대쪽으로 교차.
+3차 뉴런: 신호는 thalamus(시상) 통해 최종적으로 대뇌 피질로 전달.
+spinothalamic tract는 통증과 온도 감각을 전달.
+1차 뉴런: 수용체에서 신호가 척수로 들어옴.
+2차 뉴런: 척수에서 2차 뉴런으로 즉시 연결. 바로 반대쪽으로 교차한 뒤 위로 올라감.
+3차 뉴런: 이 신호 역시 thalamus 거쳐 대뇌 피질로 전달.
+즉 정교한 감각 정보는 medulla에서 반대편으로 넘어가고 통증, 온도 정보는 척수에서 바로 반대편으로 넘어감.
+다른 교수님들 수업에서도 자주 나오는 내용이라 김후원 교수님은 자세하게 설명을 안하셨습니다.
+* Visual pathway 14Pま18Pま19Pま
+-lens를 통해 눈에서 상이 역전됨
+-> 상의 반을 각각 동측으로, 반대측으로 전달하고 다시 역전시킨 후 recombination함
+-> 머릿속에서 상을 만듦
+-입체로 보기 위해선 양쪽 눈을 통해서 봐야 한다.
+수정체는 가까운 곳, 먼 곳을 보기 위한 과정이다. 가까운 곳을 보기 위해 모아지고 먼곳을 보기 위해 넓어지며 이러한 과정인 굴절률이 필요하다.
+1) temporal lobe(아래쪽)
+: 상부시야와 교통 → 손상시 상반맹
+2) parietal lobe(위쪽)
+: 하부시야와 교통 → 손상시 하반맹
+3) hemianopia(=hemianopsia)이지만 중심시야는 보존(macular sparing)가능.
+(brain lesion이 생기더라도 occipital쪽은 blood supply 잘되어 있기 때문)
+-한 쪽 눈의 signal이 같은 쪽으로도 가고 반대 쪽으로도 간다.
+-visual pathway 중 망가지는 부분에 따라서
+결과가 달라짐
+: field test로 뇌의 어느부분이 손상되었는지 추정할 수 있음 22,23,25Pま
+- 가운데에 신경이 교차하는 곳을 optic chiasm이라 한다.
+* 상이 맺히면서 상하좌우가 바뀜(핵심)!
+- 아래가 절단 → superior homonymous
+- 위가 절단 → inferior homonymous
+읽진 않으셨으나 강의안에 노란 표시가 돼있는 부분입니다.
+optic nerve가 optic tract을 통해 optic cortex로 넘어가는 과정에서 왼쪽 그림과 같이 영역이 나눠지는데 나눠지는 부분에서 병변이 생기면 시각적으로 독특한 형태의 visual field defect가 나타남.
+이를 검사할 수 있으며 이러한 field의 defect가 있으면 그 부분의 brain에 문제가 생겼음을 알 수 있다.
+25P) 세세한 부분은 여러분이 따로 공부해보세요. 다른 교수님들이 강의 하실테니 오늘은 짧게 하고 넘어가겠습니다.
+2) 18기출문제
+① 영역 4 – 일차 감각 영역 → 일차 운동 영역
+② 영역 3,1,2 – 일차 운동 영역 → 감각 영역 (관련이론 윗부분에서는 그냥 sensory라고 나와있는데 아랫부분을 보면 위치상 primary sensory cortex에 해당합니다.)
+③ 영역 8 – 전운동(premotor) 영역 → frontal eye field
+④ 영역 6 – 보조운동영역 → 여기서부터 뇌정지가 좀 옵니다. 윗부분 이론에는 premotor area (secondary motor area)라 적혀있는데 아랫부분 내용을 보면 ‘2ndary motor area(M2)’에 1) premotor cortex & 2) supplementary motor cortex 이렇게 두 개가 있습니다. 그림 상으로도 Area 6에 PMA와 SMA 둘 다 들어가 있네요. 5번이 정답이라는데 4번을 ‘영역 6 – 보조 운동 영역, 전 운동 영역’이라고 완전하게 쓰지 않아서 오답인 것 같습니다. (피드백 시간에 정지연 교수님은 1번 2번이 바뀌고 3번 4번 설명이 바뀌었다고 하셨는데 3,4번의 경우에는 잘못 말하신 것 같습니다. 말이 안됩니다.)
+⑤ 영역 5,7 – 이차 감각 영역 (정답) : 관련 이론 윗부분을 보면 그림 상에서 5, 7번 영역의 색이 달라서 혼란이 오실 수 있는데 아랫부분을 같이 보면 의문이 풀립니다. 윗부분에서는 단순히 5, 7 : somatic sensory라고 적혀있지만 아랫부분을 보면 5번 영역이 1,2,3번 영역의 정보를 받고 7번 영역이 visual area에서 오는 신호를 통합하는 post. parietal cortex, 즉 하나의 secondary sensory cortex (S2)로 묶이는 것을 알 수 있습니다.
+2) Brodmann Area 20ま 22ま 21Pま 22Pま 23Pま25Pま
+3) Motor/Sensory Association P: 차원에 대한 개념으로 이해하라 (저차원 > 고차원) 19ま
+Region in the brain cortex defined in many different species based on its cytoarchitecture
+: 염색 기법에 의해 비슷한 염색 정도를 띄는 영역을 묶음
+- 같은 일을 하는 세포는 형태, 모양, 염색 정도가 같다는 발상에서 시작
+-뇌의 기능상 area를 측정하는데 중요
+뇌를 일일이 전부 커팅하고 염색해서 입체 구조를 분석했다 - 엄청난 일이다
+브로드만 영역과 기능에 의해 나뉘어진 영역이 서로 상관관계가 있음 - 같은 영역이 같은 기능을 함
+이 부분은 나중에 가면 꼭 외워야 한다.
+*Central sulcus를 기준으로 번호가 정해짐
+central sulcus 기준 뒤 쪽이 1,2,3 앞쪽 4, 6
+22P: 자주 쓰이는 area의 번호는 알고 있어라
+1,2,3 : sensory
+41, 42 : 청각 (Heschl’s gyrus)
+17, 18 : 시각
+5, 7 : somatic sensory
+44, 45 : Broca's area
+21, 22 : Wernickes's area
+4: primary motor area
+6: premotor area (secondary motor area)
+Primary Motor cortex(M1)
+: contractions of all the muscles needed for the chosen movement.
+2ndary Motor area(M2)
+1) Premotor cortex
+2) Supplementary motor cortex
+: precise sequence of contractions of the various muscles
+Primary sensory cortex(S1)
+Secondary sensory cortex(S2)
+Posterior parietal cortex
+: Area 5 receives information from somatosensory areas 1, 2, and 3 of the cortex. Area 7 further integrates the already highly integrated signals from the visual areas of the cortex.
+* primary, secondary는 신호의 집적화(점이 선이 되고 선이 면이 되듯이)
+* 시각과 촉각, 시각과 청각 등 각각의 감각을 서로 연결시키는 곳을 association area라고 함 21Pま
+* 연관 관련해 나타난 부분은 supramarginal gyrus, angular gyrus
+* central sulcus(뒤: sensory/앞: motor) 17ま
+* frontal lobe (2/3 of brain): signal을 조합하고 만듦 19ま
+- 감정을 만들고, 성격을 만들고, 계획을 세움
+- 철학, 신앙을 이야기함
+- 손상 시 억제 기능 상실, 성적 충동 억제 불가
+25) 이처럼 뇌는 각 부분이 전문화된 기능이 있으며 우리가 언어나 운동을 배우면 그림에 보이는 것과 같은 특정 뇌 영역들이 그 기능에 맞게 특화된다.
+또한 손상을 입더라도 가소성이라는 능력을 통해 스스로 재구성, 회복 할 수 있다.
+환상통: 만약 손이 절단 되더라도 뇌에서 손을 담당하던 분화된 영역은 남아있어 비정상적인 신호를 보내 통증 느끼는데 이것이 환상통이다.
+기억은 declarative/non-declarative로 나눌 수 있는데 non-declarative에는 procedure memory와 classical conditioning이 있습니다. classical conditioning, 고전적 조건화에는 skeletal musculature과 관련된 cerebellum과 emotional responses와 연관된 amygdala가 있습니다. 기출된 문제 중에 ‘조건화에 ~ 소뇌와 편도가 중요한 역할을 한다.’는 선지가 있긴 하지만 정확히 이번 문제 상황에서 둘 중 무엇을 골라야하는지에 대한 증거는 찾지 못했습니다. 다만, 교수님의 문제를 쭉 보면 편도체는 ‘공포, 감정’같은 키워드와 같이 다니고 ‘조건화’ 자체만 묻는다면 소뇌를 답으로 하는게 맞다고 보입니다.
+<gemini pro 추가설명>
+소뇌는 골격근 반응을 포함하는 조건화 학습에 필수적인 역할을 합니다.
+주요 역할: 소뇌는 특히 고전적 조건화(Classical Conditioning) 중 운동 반응(Motor Responses)과 관련된 학습과 기억을 형성하는 핵심 영역입니다.
+대표적인 예시 - 눈깜빡임 조건화 (Eyelid Conditioning):
+중립 자극(조건 자극, 예: 소리)과 혐오 자극(무조건 자극, 예: 눈에 바람 불기)을 짝지어 반복하면, 나중에는 소리만 들어도 눈을 깜빡이게 됩니다.
+이러한 조건화된 눈 깜빡임 반응을 학습하고 저장하는 데 소뇌의 소뇌 간핵(Interposed Nuclei)과 피층(Cortex)이 필수적이라는 것이 광범위한 연구를 통해 밝혀졌습니다.
+따라서 '조건화 기억'이라는 광범위한 개념 아래에서, 운동 반응을 포함하는 조건화에 국한한다면 소뇌가 정답이 될 수 있습니다. 이는 문제 출제자가 정서적 조건화(편도체)와 운동 조건화(소뇌) 중 후자에 초점을 맞춘 것으로 해석됩니다.
+8) Memory 20ま
+기억은 서술화 여부에 따라 나뉘어
+declarative, non-declarative memory.
+non-declarative memory는 서술화되기 어려운 조건화반사, 기술(skills, habits)이 해당되며, 각각 관여하는 영역이 다름
+기술, 사실적 일들, 학습: 해마
+날 때 부터 갖게되는 유전자에 각인된 기억도 존재한다. + 문화적, 민족적 요소도 있을 것..
+22검) 사실, 사건, 동작, 두려움, 반사반응(조건화) 등을 기억하는 데 관여하는 영역이 모두 다르다.
+Long-term potentiation (LTP) is a persistent increase in synaptic strength following high-frequency stimulation of a chemical synapse
+A long-lasting enhancement in signal transmission between two neurons that results from stimulating them synchronously.
+LTP was discovered in the rabbit hippocampus by Terje L￸mo in 1966.
+One of several phenomena underlying synaptic plasticity, the ability of chemical synapses to change their strength.
+One of the major cellular mechanisms that underlies learning and memory.
+자극을 주면, 그 자극에 대해 학습이 됨.
+→ 그 자극은 (같은 크기의 다른 자극에 비해) 큰 반응을 유도할 수 있음
+→ long-term potentiation(LTP) 15주ま
+-glutamate가 관여함.
+c.f. 반대는 long-term depression(LTD)(; fear)
+22P) 이건 복잡한데 시간이 없으니까 알아서 공부하시길
+기억 mechanism은 하드웨어적이다.
+즉, 신경세포의 형태에 변화를 초래한다.
+단백질, 칼슘과 관련되어 신호 반응의 강조화를 시키게끔 한다.
+<21 기출>
+27
+손상되었을 때 기억 장애를 동반할 수 있는 뇌 영역에 해당하는 것은?
+가) 해마 나) 편도 다) 시상 라) 미상핵 (caudate nucleus)
+① 가, 다
+② 나, 라
+③ 가, 나, 다
+④ 나, 다, 라
+⑤ 가, 나, 다, 라
+답 : ⑤
+<20 기출>
+30
+기억과 관련된 설명이다. 옳은 것은?
+① 후각, 기억, 감정, 동기화, 장기기억은 상당히 밀접한 연결을 가지고 있으며 이 기능에 공통적으로 작용하는 뇌구조의 모임을 limbic-system이라고 한다.
+② 기억을 구분하는데 언어로 표현될 수 있는 서술적 기억과 표현되기 어려운 비서술적 기억으로 나누고 서술적 기억에 주로 관여하는 부분이 해마를 포함하는 구조들이다.
+③ 파블로프가 실험하여 유명한 조건화에 해마는 관여하지 않고 소뇌와 편도가 중요한 역할을 한다.
+④ 기억은 단기기억과 장기기억으로 나누고 단기기억에서 초단기기억으로 작업 기억을 구부하는데 작업 기억은 전두엽에 단기기억은 측투엽에 그리고 장기기억의 저장부위는 뇌 전체에 분포하는 것으로 알려졌다.
+⑤ 모두 옳다
+<19 기출>
+24
+다음 중 뇌의 구조와 기능의 연결이 잘못된 것은?
+① 브로카 영역 – motor language area
+② 베르니케 영역 – sensory language area
+③ 해마 – 공포 기억
+④ Suprachiasmatic nucleus – 생체시계
+⑤ Paraventricular nucleus of hypothalamus – 스트레스호르몬 분비와 체온조절
+답 : ③
+정답: 4번
+13
+파페즈 회로 구성성분이 아닌것은?
+① 시상(thalamus)
+② 시상하부(hypothalamus)
+③ 대상회(cingulate gyrus)
+④ 바닥핵(basal ganglia)
+⑤ 해마형성체(hippocampal formation)
+14
+기억은 묘사와 기술을 할 수 있는 기억과 그렇지 않은 기억이 있다. 묘사 기술할 수 없는 기억(non-declarative memory)과 관계 없는 구조는?
+① 해마(hippocampus)
+② 편도(amygdala)
+③ 기저핵(basal ganglia)
+④ 소뇌(cerebellum)
+⑤ 전운동영역(premotor cortex)
+[정답] : ①
+13
+대뇌의 중요한 회로를 일컫는 말로 시상하부와 변연엽(limbic lobe)를 연결하는 회로로 감정표현의 조절에 중요한 역할을 한다. 그 구성은 '해마 - fornix - 유두체 - 유두시상로 - 전방시상핵 - 대상 - 내후각피질 - 해마'로 이루어져 있다. 이 회로의 이름은?
+정답: Papez circuit
+[출처] 16학번 7번 학습부 / 김후원p / 김정규()
+9. Papez's circuit에 해당하는 구조물을 그림에 맞게 고르시오.
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+2) A : mammillary body B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+3) A : amygdala B : fornix C : anterior nucleus of dorsal thalamus D : olfactory bulb
+4) A : parahippocampal gyrus B : fornix C : anterior nucleus of dorsal thalamus D : cingulate gyrus
+5) A : fornix B : cingulate gyrus C : basal forebrain nuclei D : mammillary body
+답) 1번
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+49. 대뇌 내측 기저부에 위치하며 후각 및 감정, 그리고 기억기능을 담당하는 구조물의 모임체로 해마, 편도, 유두, 시상의 내측핵, 대상회 등으로 구성된 것을 무엇이라고 하는가?
+답) Papez's circuit
+100.인간의 뇌 기억시스템에서 강한 감정변화에 관련된 기억 및 공포반응과 관련된 뇌 구조물의 이름을 적으시오 정답 : Amygdala
+09)82. 기억과 감정의 조절과 관계된 뇌의 대표적인 회로의 이름은 무엇인가?
+답) Papez's circuit
+08) 17. 파페즈 회로의 구조물을 쓰시오
+답) 해마, 편도, 시상전핵, 유두체, 뇌궁, 후각구, 대상피질
+< 15 기출>
+11. 뇌의 영역과 그 기능에 대한 설명으로 맞는 것을 고르시오.
+① 언어를 담당하는 영역은 문법과 발음 구조를 담당하는 브로카 영역과 내용의 이해를 담당하는 베르니케 영역, 그리고 그 둘 사이를 연결하는 엑스너 섬유속이 있다.
+② 운동 능력을 담당하는 부분은 전두엽의 중심회 앞쪽의 긴 띠를 이루는 일차운동피질이 있으며 측두엽에 전운동(premotor) 피질과 두정엽에 보조운동피질(supplementary motor cortex)이 있어 서로 상호적으로 작용하여 기능을 수행한다.
+③ 감각을 담당하는 운동 피질은 청각은 측두엽, 시각은 후두엽, 후각은 전두엽 하방, 미각은 섬피질(insular cortex)에 중추가 있으며 이러한 감각을 통합하여 해석하는데 관계된 부분은 두정엽의 각피질(insular cortex?)이다.
+④ 기억과 관련된 구조들로는 기술습득과 관련된 부위는 해마(hippocampus) 주변부, 전형적인 조건화 기억은 소뇌가 담당한다. 그리고 일반적인 사실이나 있었던 경험의 내용은 뇌 전체에 흩어져 기억된다.
+⑤ 시상하부는 다양한 생체의 항상성 유지에 관여하는 중요한 구조물로 빛의 양에 따른 시간의 흐름은 전시각핵(preoptic nucleus), 에너지 대사와 관련된 부분은 옆뇌실핵(paraventricular nucleus)과 측시상하부영역(lateral hypothalamic area), 그리고 수분대사를 조절하는 항이뇨호르몬 분비와 관련된 상시각핵(supraoptic nucleus)과 전시상하부영역(anterior hypothalamic area) 등이 있다.
+[정답] : ③
+[풀이]
+학습부엔 없고 강의안에만 있거나 강의안에도 없는 내용들입니다.
+① 브로카와 베르니케를 연결하는 것은 arcuate fasciculus, Exner's area는 writing production
+② 전운동 피질과 보조운동피질 모두 전두엽에 위치
+③ 정답
+④ 전형적 조건화 기억은 소뇌가 맞고 기술습득 -> striatum, 일반적 사실과 경험 -> med. temporal lobe & diencephalon
+⑤ 빛의 양에 따른 시간의 흐름 -> suprachiasmatic nucleus,
+항이뇨호르몬 -> supraoptic ncleus, paraventricular nuclues
+62
+인간의 감정과 행동 기억과 관련된 체계로 일련의 다양한 뇌 구조로 이루어진 것을 무어라고 하나? 영어로 적으시오.
+답: limbic system
+기출에는 Papez circuit가 많이 나와서 헷갈렸던 문제입니다. 많은 학생들이 Papez circuit을 썼지만 이 문제에서는 오답이라고 하셨습니다. 야마로 공부하면서 amygdala의 포함 유무로 limbic system과 Papez circuit을 구분할 수 있나 싶었지만 김후원 교수님 기준으로 그건 아닌 것 같고 ‘해마, 유두체, 뇌궁’ 같은 Papez circuit의 구조물들을 일일이 나열해주거나 ‘회로’라는 키워드가 들어가있다면 Papez circuit, 매우 broad한 개념을 지칭하고 있다면 limbic system으로 봐야할 것 같습니다. (해설을 쓰면서 생각한겁니다. 맹신하진 마세요.) 저는 애매한 기준을 갖고 고민하다 Papez circuit 적고 전사했으니 공부하시는 분들은 더 확실한 자기만의 기준을 챙기시길 바랍니다.
+‘① 후각, 기억, 감정, 동기화, 장기기억은 상당히 밀접한 연결을 가지고 있으며 이 기능에 공통적으로 작용하는 뇌구조의 모임을 limbic-system이라고 한다.’ 이런 정답 선지가 있습니다.
+7) Limbic System 21ま 22Pま
+1) Limbic system 16ま 15주ま
+Limbic이 주로 관여하는 것
+1) emotion
+2) behavior
+3) motivation(동기화)
+4) long-term memory(기억)
+5) olfaction(후각)
+* limbic area 구성: hippocampus,…
+* emotion과 mood는 학자들이 구분하는 것
+area가 감정에 따라 어떻게 작동하는가를 연구 했던 부분이고 이와 관련하여 상당히 중요한 부분이 limbic system
+21Pま
+왼쪽 그림 : cingulate와 insula는 안에 들어와있는 피질인데 limbic system에 매우 중요
+오른쪽 그림 : emotion이 관련돼 있는 것을 보여줌
+2) PAPEZ'S CIRCUIT 王ま 17주ま21ま22ま23ま22Pま23Pま
+limbic system의 main circuit
+Papez circuit가 midline circuit와 hippocampal circuit로 나눠진다. 이 시스템을 통해서 circuit가 negative or positive feedback을 하면서 서로 작용한다.
+이 부분은 시간이 없어 제목만 읽고 넘어갔으나 역대 왕마, 기출입니다.
+Papez의 구성22ま
+* hippocampus: 해마처럼 생김
+- 구조물: CA 1,2,3,4 (conus amonnis)
+* Neural Circuit in hippocampus
+- 복잡한 collateral
+- signal 자체를 증폭하거나 상쇄
+- 중요한 내용을 long term memory로 저장
+* Emotion facial expression
+감정이 없이도 전기자극을 통해 얼굴표정을 만들어낼 수 있다 (Duchenne)
+- 안면마비인데 웃어보라고 했더니 입 올라감
+- 표현가능한데 웃어보라고 했더니 못 움직임
+→ 의지적 표현과 감정적 표현이 서로 다르다
+* Sham rage: 분노 발작 (고양이에서 특징적)
+hemisphere 잘랐더니 무조건 공격적
+hypothalamus 잘랐더니 없어짐
+→ 분노발작은 hypothalamus과 관련!
+(fight, memory와 관련)
+9. Papez's circuit에 해당하는 구조물을 그림에 맞게 고르시오.
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+2) A : mammillary body B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+3) A : amygdala B : fornix C : anterior nucleus of dorsal thalamus D : olfactory bulb
+4) A : parahippocampal gyrus B : fornix C : anterior nucleus of dorsal thalamus D : cingulate gyrus
+5) A : fornix B : cingulate gyrus C : basal forebrain nuclei D : mammillary body
+답) 1번
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+49. 대뇌 내측 기저부에 위치하며 후각 및 감정, 그리고 기억기능을 담당하는 구조물의 모임체로 해마, 편도, 유두, 시상의 내측핵, 대상회 등으로 구성된 것을 무엇이라고 하는가?
+답) Papez's circuit
+09)82. 기억과 감정의 조절과 관계된 뇌의 대표적인 회로의 이름은 무엇인가?
+답) Papez's circuit
+08) 17. 파페즈 회로의 구조물을 쓰시오
+답) 해마, 편도, 시상전핵, 유두체, 뇌궁, 후각구, 대상피질
+63
+뇌의 이 영역이 파괴되거나 유전적으로 부적절하게 형성이 되면 무서움을 모르는 사람이 된다고 하는데 이 부분을 뭐라 하는가?
+답: 편도체, amygdala
+너무 특징적인 부위라 쉽게 맞출 수 있는 문제입니다. 두려움, 공포와 관련된 부위라 하면 편도체, amygdala를 쓰면 됩니다.
+학습부 설명은 이렇습니다. “amygdala가 공포에 관여, 만약 결여된다면 무서운지 모르고 통증도 못 느끼는 전사가 된다. 따라서 발달한 편도체는 생존에 도움이 된다.”
+<gemini pro 추가설명>
+주요 기능: 편도체는 인간과 동물의 정서(Emotion) 처리에 핵심적인 역할을 하는 뇌 구조입니다. 특히 공포(Fear), 불안(Anxiety), 그리고 위협적인 자극에 대한 반응을 인식하고 처리하며, 이에 대한 적절한 방어 행동(Defense behaviors)을 유발합니다.
+손상 효과: 편도체가 파괴되거나 기능적으로 부적절하게 형성되면, 개인은 외부의 위협이나 위험을 인식하고 이에 대해 공포 반응을 느끼는 능력이 심각하게 저하됩니다. 이로 인해 위험한 상황에서도 무서움을 느끼지 못하거나 위험 회피 행동을 하지 않아 무모한 행동을 보일 수 있습니다.
+3) THE CIRCUITRY OF FEAR 15주ま 16ま 19ま 21Pま
+amygdala가 공포에 관여, 만약 결여된다면 무서운지 모르고 통증도 못 느끼는 전사가 된다. 따라서 발달한 편도체는 생존에 도움이 된다 genetic defect로 이런 문제가 생기는 사람도 있다.
+자극이 오면
+→ thalamus를 통한 limbic area에서 다음 세가지 반응
+- emotional behavior
+- autonomic response(자율신경계 반응)
+- hormonal response
+이를 통해 공포, 공황, 불안이 어떤 식으로 나오는지에 대해 알 수 있다.
+<19 기출>
+24
+다음 중 뇌의 구조와 기능의 연결이 잘못된 것은?
+① 브로카 영역 – motor language area
+② 베르니케 영역 – sensory language area
+③ 해마 – 공포 기억
+④ Suprachiasmatic nucleus – 생체시계
+⑤ Paraventricular nucleus of hypothalamus – 스트레스호르몬 분비와 체온조절
+답 : ③
+100.인간의 뇌 기억시스템에서 강한 감정변화에 관련된 기억 및 공포반응과 관련된 뇌 구조물의 이름을 적으시오 정답 : Amygdala
+58
+1) lymbic system은 감정,기억에 관여하며 여기의 main circuit이 papez회로이다
+2) 브로카:언어만들어냄,베르니케:언어해석 ,exner: writing
+3) 인체생체시계----->suprachiasmatic nucleus
+4) 공포,불안-->amygdala
+5) angular gyrus
+[풀이]문제와 보기가 복원이 안된 것 같습니다.
+완벽하게 복원된 보기가 하나도 없습니다. 몇개 복원된 키워드 관련 내용을 첨부하겠습니다. 보기는 모두 맞는 키워드로 넣어 놓았습니다.
+1),2),5)
+23 기출
+43
+대뇌피질의 위치와 기능의 상관관계를 표현하는 말에 작은 난장이가 뇌 안에 산다는 표현을 영어로 표현하면?
+답: Homunculus
+대뇌 피질에서 담당하는 영역을 나타내고, 담당하는 영역의 크기를 반영해서 모아놓은 것이 Homuculus 입니다.
+1) sensory
+2) Motor
+-표상의 크기가 크면 뇌의 area가 넓은 영역에 걸쳐 존재. (실제의 영역의 크기와 다를 수 있다)
+-손과 얼굴 표정을 많이 쓰므로 크다
+-plasticity: brain cortex에서 많이 쓰면 발달하고 많이 안 쓰면 퇴하하는 것 (재활의 원리) 22Pま
+② Angular gyrus : visual to auditory conversation (42쪽)
+③ Precuneus gyrus : broaddmann area 17에 해당하며, 일차 시각 피질입니다.
+④ Entorhinal cortex : Memory, associative component와 관련 (45쪽
+⑤ Cingulate gyrus : limbic system에 중요. Emotion에 관련 (45
+전체적인 내용을 포함하셔서, 각 선지별로 해당하는 내용을 싣겠습니다.
+-1번 선지-
+브로드만 영역과 기능에 의해 나뉘어진 영역이 서로 상관관계가 있음 - 같은 영역이 같은 기능을 함
+*Central sulcus를 기준으로 번호가 정해짐
+22P: 자주 쓰이는 area의 번호는 알고 있어라
+1,2,3 : sensory
+41, 42 : 청각 (Heschl’s gyrus)
+17, 18 : 시각
+5, 7 : somatic sensory
+44, 45 : Broca's area
+21, 22 : Wernickes's area
+4: primary motor area
+6: premotor area (secondary motor area)
+* Auditory pathway
+각각의 주파수 영역에 있는 hearing cell들이 보낸 시그널이 action potential을 만들어 뇌의 Heschl's gyrus에 있는 primary auditory cortex로 전달된다.
+5) Auditory Cortex
+Heschl’s gyrus
+주파수에 따라 관여하는 영역이 다름
+* auditory cortex
+: 진동을 통해 평가
+- 20-2만Hz의 소리, rhythm을 사용
+* 수술 중간에 needle을 찔러 움직임의 반응 통해 cortex area를 평가. surgery area를 정함
+- microglia ⟶ 필요 없이 커진 부분을 제거
+-2번 선지-
+6) Language system
+Input –못 알아 듣는다.
+Primary sensory cortex
+Somatosensory
+Visual
+Auditory
+Processing
+Association cortex - Word meanings
+Wernicke's area - Phonetic word recognition
+Angular gyrus - Visual to auditory conversion
+Arcuate fasciculus - Transfer of information from Broca's to Wernicke's
+Output 19ま-언어 표현을 못한다.
+Broca's area - Speech production
+Exner’s area – Writing production
+결국, 느끼고 반응하는 것 외 사람간의 소통에서 나타나는 부분은 신체 내에서 일어나는 것을 벗어나는데 이는 신체와 관련되지 않은 언어, 감정, 관점 같은 것이며 이것 또한 사람의 뇌에서 일어난다.
+-3번 선지-
+해당하는 내용이 없어 구글링으로 찾아 해설에 첨부했습니다.
+-4, 5번 선지-
+1) Limbic system 16ま 15주ま
+Limbic이 주로 관여하는 것
+1) emotion
+2) behavior
+3) motivation(동기화)
+4) long-term memory(기억)
+5) olfaction(후각)
+* limbic area 구성: hippocampus,…
+* emotion과 mood는 학자들이 구분하는 것
+21Pま
+왼쪽 그림 : cingulate와 insula는 안에 들어와있는 피질인데 limbic system에 매우 중요
+오른쪽 그림 : emotion이 관련돼 있는 것을 보여줌
+2) PAPEZ'S CIRCUIT 王ま 17주ま21ま22ま22Pま23Pま
+limbic system의 main circuit
+Papez circuit가 midline circuit와 hippocampal circuit로 나눠진다. 이 시스템을 통해서 circuit가 negative or positive feedback을 하면서 서로 작용한다.
+<22 기출>
+<21 기출>
+27
+손상되었을 때 기억 장애를 동반할 수 있는 뇌 영역에 해당하는 것은?
+가) 해마 나) 편도 다) 시상 라) 미상핵 (caudate nucleus)
+① 가, 다
+② 나, 라
+③ 가, 나, 다
+④ 나, 다, 라
+⑤ 가, 나, 다, 라
+답 : ⑤
+<20 기출>
+30
+기억과 관련된 설명이다. 옳은 것은?
+① 후각, 기억, 감정, 동기화, 장기기억은 상당히 밀접한 연결을 가지고 있으며 이 기능에 공통적으로 작용하는 뇌구조의 모임을 limbic-system이라고 한다.
+② 기억을 구분하는데 언어로 표현될 수 있는 서술적 기억과 표현되기 어려운 비서술적 기억으로 나누고 서술적 기억에 주로 관여하는 부분이 해마를 포함하는 구조들이다.
+③ 파블로프가 실험하여 유명한 조건화에 해마는 관여하지 않고 소뇌와 편도가 중요한 역할을 한다.
+④ 기억은 단기기억과 장기기억으로 나누고 단기기억에서 초단기기억으로 작업 기억을 구부하는데 작업 기억은 전두엽에 단기기억은 측투엽에 그리고 장기기억의 저장부위는 뇌 전체에 분포하는 것으로 알려졌다.
+⑤ 모두 옳다
+<19 기출>
+24
+다음 중 뇌의 구조와 기능의 연결이 잘못된 것은?
+① 브로카 영역 – motor language area
+② 베르니케 영역 – sensory language area
+③ 해마 – 공포 기억
+④ Suprachiasmatic nucleus – 생체시계
+⑤ Paraventricular nucleus of hypothalamus – 스트레스호르몬 분비와 체온조절
+답 : ③
+정답: 4번
+13
+파페즈 회로 구성성분이 아닌것은?
+① 시상(thalamus)
+② 시상하부(hypothalamus)
+③ 대상회(cingulate gyrus)
+④ 바닥핵(basal ganglia)
+⑤ 해마형성체(hippocampal formation)
+14
+기억은 묘사와 기술을 할 수 있는 기억과 그렇지 않은 기억이 있다. 묘사 기술할 수 없는 기억(non-declarative memory)과 관계 없는 구조는?
+① 해마(hippocampus)
+② 편도(amygdala)
+③ 기저핵(basal ganglia)
+④ 소뇌(cerebellum)
+⑤ 전운동영역(premotor cortex)
+[정답] : ①
+13
+대뇌의 중요한 회로를 일컫는 말로 시상하부와 변연엽(limbic lobe)를 연결하는 회로로 감정표현의 조절에 중요한 역할을 한다. 그 구성은 '해마 - fornix - 유두체 - 유두시상로 - 전방시상핵 - 대상 - 내후각피질 - 해마'로 이루어져 있다. 이 회로의 이름은?
+정답: Papez circuit
+[출처] 16학번 7번 학습부 / 김후원p / 김정규()
+9. Papez's circuit에 해당하는 구조물을 그림에 맞게 고르시오.
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+2) A : mammillary body B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+3) A : amygdala B : fornix C : anterior nucleus of dorsal thalamus D : olfactory bulb
+4) A : parahippocampal gyrus B : fornix C : anterior nucleus of dorsal thalamus D : cingulate gyrus
+5) A : fornix B : cingulate gyrus C : basal forebrain nuclei D : mammillary body
+답) 1번
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+49. 대뇌 내측 기저부에 위치하며 후각 및 감정, 그리고 기억기능을 담당하는 구조물의 모임체로 해마, 편도, 유두, 시상의 내측핵, 대상회 등으로 구성된 것을 무엇이라고 하는가?
+답) Papez's circuit
+100.인간의 뇌 기억시스템에서 강한 감정변화에 관련된 기억 및 공포반응과 관련된 뇌 구조물의 이름을 적으시오 정답 : Amygdala
+09)82. 기억과 감정의 조절과 관계된 뇌의 대표적인 회로의 이름은 무엇인가?
+답) Papez's circuit
+08) 17. 파페즈 회로의 구조물을 쓰시오
+답) 해마, 편도, 시상전핵, 유두체, 뇌궁, 후각구, 대상피질
+< 15 기출>
+11. 뇌의 영역과 그 기능에 대한 설명으로 맞는 것을 고르시오.
+① 언어를 담당하는 영역은 문법과 발음 구조를 담당하는 브로카 영역과 내용의 이해를 담당하는 베르니케 영역, 그리고 그 둘 사이를 연결하는 엑스너 섬유속이 있다.
+② 운동 능력을 담당하는 부분은 전두엽의 중심회 앞쪽의 긴 띠를 이루는 일차운동피질이 있으며 측두엽에 전운동(premotor) 피질과 두정엽에 보조운동피질(supplementary motor cortex)이 있어 서로 상호적으로 작용하여 기능을 수행한다.
+③ 감각을 담당하는 운동 피질은 청각은 측두엽, 시각은 후두엽, 후각은 전두엽 하방, 미각은 섬피질(insular cortex)에 중추가 있으며 이러한 감각을 통합하여 해석하는데 관계된 부분은 두정엽의 각피질(insular cortex?)이다.
+④ 기억과 관련된 구조들로는 기술습득과 관련된 부위는 해마(hippocampus) 주변부, 전형적인 조건화 기억은 소뇌가 담당한다. 그리고 일반적인 사실이나 있었던 경험의 내용은 뇌 전체에 흩어져 기억된다.
+⑤ 시상하부는 다양한 생체의 항상성 유지에 관여하는 중요한 구조물로 빛의 양에 따른 시간의 흐름은 전시각핵(preoptic nucleus), 에너지 대사와 관련된 부분은 옆뇌실핵(paraventricular nucleus)과 측시상하부영역(lateral hypothalamic area), 그리고 수분대사를 조절하는 항이뇨호르몬 분비와 관련된 상시각핵(supraoptic nucleus)과 전시상하부영역(anterior hypothalamic area) 등이 있다.
+[정답] : ③
+[풀이]
+학습부엔 없고 강의안에만 있거나 강의안에도 없는 내용들입니다.
+① 브로카와 베르니케를 연결하는 것은 arcuate fasciculus, Exner's area는 writing production
+② 전운동 피질과 보조운동피질 모두 전두엽에 위치
+③ 정답
+④ 전형적 조건화 기억은 소뇌가 맞고 기술습득 -> striatum, 일반적 사실과 경험 -> med. temporal lobe & diencephalon
+⑤ 빛의 양에 따른 시간의 흐름 -> suprachiasmatic nucleus,
+항이뇨호르몬 -> supraoptic ncleus, paraventricular nuclues
+45
+우리 몸의 생체시계를 담당하는 시상하부의 핵은?
+① supraoptic nucleus
+② suprachiasmatic nucleus
+③ dorsomedial nucleus
+④ arcuate nucleus
+⑤ paraventricular nucleus
+답: ②
+빛이 들어오면 일부 신호가 suprachiasmatic nucleus로 들어오며, 이를 통해 낮과 밤을 구별합니다.
+<22기출>
+biology clock = suprachiasmatic nucleus 19ま, 23pま
+빛이 들어오면 일부 signal이 이 nucleus로 오는데 이를 통해 낮밤을 구분한다.
+vision과 melatonin이 관여
+<21 기출>
+28
+시상하부가 조절하는 신체 기능에 해당하는 것은?
+가) 체중조절 나) 수면-각성 주기 조절 다) 전해질 균형 라) 산-염기 균형
+① 가, 다
+② 나, 라
+③ 가, 나, 다
+④ 나, 다, 라
+⑤ 가, 나, 다, 라
+답 : ⑤
+22 기출문제
+25
+감정, 정서, 기억 등과 관련된 Papez 회로를 변연계에 포함되지 않는 것은?
+(문제가 좀 이상한데 원래 이랬습니다..)
+① 해마
+② 유두체
+③ 기저핵
+④ 시상
+⑤ 대상회
+답: ③
+#김후원P
+바로 아래 기출과 같은 문제입니다. Papez circuit은 해마-유두체(시상하부)-전방 시상핵-대상회(=띠이랑)-내후각피질&해마주위고랑 순으로 진행합니다. 회로의 구조물을 모두 정리하시고 한글 term도 알고 있어야 합니다.
+2) PAPEZ'S CIRCUIT 王ま 17주ま21ま22Pま
+Papez의 구성
+limbic system의 main circuit
+* hippocampus: 해마처럼 생김
+- 구조물: CA 1,2,3,4 (conus amonnis)
+* Neural Circuit in hippocampus
+- 복잡한 collateral
+- signal 자체를 증폭하거나 상쇄
+- 중요한 내용을 long term memory로 저장
+* Emotion facial expression
+감정이 없이도 전기자극을 통해 얼굴표정을 만들어낼 수 있다 (Duchenne)
+- 안면마비인데 웃어보라고 했더니 입 올라감
+- 표현가능한데 웃어보라고 했더니 못 움직임
+→ 의지적 표현과 감정적 표현이 서로 다르다
+* Sham rage: 분노 발작 (고양이에서 특징적)
+hemisphere 잘랐더니 무조건 공격적
+hypothalamus 잘랐더니 없어짐
+→ 분노발작은 hypothalamus과 관련!
+(fight, memory와 관련)
+9. Papez's circuit에 해당하는 구조물을 그림에 맞게 고르시오.
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+2) A : mammillary body B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+3) A : amygdala B : fornix C : anterior nucleus of dorsal thalamus D : olfactory bulb
+4) A : parahippocampal gyrus B : fornix C : anterior nucleus of dorsal thalamus D : cingulate gyrus
+5) A : fornix B : cingulate gyrus C : basal forebrain nuclei D : mammillary body
+답) 1번
+1) A : hippocampus B : amygdala C : fornix D : anterior nucleus of dorsal thalamus
+49. 대뇌 내측 기저부에 위치하며 후각 및 감정, 그리고 기억기능을 담당하는 구조물의 모임체로 해마, 편도, 유두, 시상의 내측핵, 대상회 등으로 구성된 것을 무엇이라고 하는가?
+답) Papez's circuit
+100.인간의 뇌 기억시스템에서 강한 감정변화에 관련된 기억 및 공포반응과 관련된 뇌 구조물의 이름을 적으시오 정답 : Amygdala
+09)82. 기억과 감정의 조절과 관계된 뇌의 대표적인 회로의 이름은 무엇인가?
+답) Papez's circuit
+08) 17. 파페즈 회로의 구조물을 쓰시오
+답) 해마, 편도, 시상전핵, 유두체, 뇌궁, 후각구, 대상피질
+26
+시상하부가
