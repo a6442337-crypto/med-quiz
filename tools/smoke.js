@@ -8,6 +8,7 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
 (async()=>{const port=srv.address().port;const b=await chromium.launch();const pg=await b.newPage();const errs=[];
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
+ if(!(await pg.$('#loginbtn:not([hidden])')))errs.push('홈 로그인 버튼 없음');
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 북마크 → 마이노트에 카드가 생기는지 */

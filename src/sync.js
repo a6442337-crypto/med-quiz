@@ -7,7 +7,8 @@
   if (!W || !btn) return;
   btn.hidden = false;
   const KEYS = ['wrong', 'wrong_dyn', 'bm', 'memo', 'hist', 'exam_hist'];
-  const slug = M.slug, AK = 'mq_auth', MK = 'mq_sync_' + slug;
+  // 홈(과목 없음)에서는 로그인·로그아웃만, 동기화는 과목 페이지에서
+  const slug = (typeof M !== 'undefined' && M.slug) || null, AK = 'mq_auth', MK = 'mq_sync_' + slug;
   const jget = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } };
   const jset = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch { } };
   const auth = () => jget(AK, null), meta = () => jget(MK, {});
@@ -42,7 +43,7 @@
   let timer = null, busy = false;
   async function push() {
     clearTimeout(timer); timer = null;
-    if (!auth() || busy) return;
+    if (!slug || !auth() || busy) return;
     busy = true;
     try {
       const r = await api('/notes', { method: 'PUT', body: JSON.stringify({ slug, data: read() }) });
@@ -51,7 +52,7 @@
   }
   // 페이지 시작·로그인 직후: 서버와 맞춘다. 이 기기 기록이 바뀌면 화면을 다시 불러온다.
   async function pull(first) {
-    if (!auth()) return;
+    if (!slug || !auth()) return;
     let r;
     try { r = await api('/notes?slug=' + slug); } catch { return; }
     if (!r.ok) return paint(r.j.error);
@@ -68,14 +69,14 @@
   }
   window.MQS = {
     dirty(k) {
-      if (!auth() || !KEYS.includes(k)) return;
+      if (!slug || !auth() || !KEYS.includes(k)) return;
       jset(MK, { ...meta(), dirty: true });
       clearTimeout(timer); timer = setTimeout(push, 1500);
     },
   };
   // 창을 닫거나 다른 앱으로 갈 때 밀린 변경을 보낸다
   const flush = () => {
-    if (!auth() || !meta().dirty) return;
+    if (!slug || !auth() || !meta().dirty) return;
     try { fetch(W + '/notes', { method: 'PUT', keepalive: true, headers: { 'content-type': 'application/json', authorization: 'Bearer ' + auth().token }, body: JSON.stringify({ slug, data: read() }) }); } catch { }
   };
   addEventListener('pagehide', flush);

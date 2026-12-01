@@ -147,8 +147,8 @@ def build_home():
     subs = [{'slug': s['slug'], 'name': s['name'], 'start': tt.get(s['slug'], {}).get('start'),
              'exam': tt.get(s['slug'], {}).get('exam'), 'auto': bool(s.get('auto'))}
             for s in cfg['subjects']]
-    data = json.dumps({'subjects': subs}, ensure_ascii=False).replace('</', '<\\/')
-    (R / 'index.html').write_text((R / 'src/home.html').read_text().replace('__DATA__', data))
+    data = json.dumps({'subjects': subs, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}}, ensure_ascii=False).replace('</', '<\\/')
+    (R / 'index.html').write_text((R / 'src/home.html').read_text().replace('__DATA__', data).replace('__SYNCV__', hashlib.sha1((R / 'src/sync.js').read_bytes()).hexdigest()[:8]))
 
 
 def ask_ver():
