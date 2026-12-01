@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=615ab478';
+import { search } from './ask-core.js?v=b94fcff1';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -43,8 +43,10 @@ export function md(src) {
 const cache = new Map();
 const get = p => { if (!cache.has(p)) cache.set(p, fetch('ask/' + p).then(r => { if (!r.ok) throw new Error('색인 ' + r.status); return r.json(); })); return cache.get(p); };
 const KEY = s => 'ask-hist-' + s;
-const hist = s => { try { return JSON.parse(localStorage.getItem(KEY(s)) || '[]'); } catch { return []; } };
-const save = (s, h) => { try { localStorage.setItem(KEY(s), JSON.stringify(h.slice(-10))); } catch { } };
+// 대화 기록은 sessionStorage: 새로고침·탭 이동은 유지, 창(탭)을 닫으면 지워진다
+const hist = s => { try { return JSON.parse(sessionStorage.getItem(KEY(s)) || '[]'); } catch { return []; } };
+const save = (s, h) => { try { sessionStorage.setItem(KEY(s), JSON.stringify(h.slice(-10))); } catch { } };
+try { for (const k of Object.keys(localStorage)) if (k.startsWith('ask-hist-')) localStorage.removeItem(k); } catch { }  // 예전(영구 저장) 기록 정리
 
 const CSS = `
 #askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}

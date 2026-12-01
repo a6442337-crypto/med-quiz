@@ -43,8 +43,10 @@ export function md(src) {
 const cache = new Map();
 const get = p => { if (!cache.has(p)) cache.set(p, fetch('ask/' + p).then(r => { if (!r.ok) throw new Error('색인 ' + r.status); return r.json(); })); return cache.get(p); };
 const KEY = s => 'ask-hist-' + s;
-const hist = s => { try { return JSON.parse(localStorage.getItem(KEY(s)) || '[]'); } catch { return []; } };
-const save = (s, h) => { try { localStorage.setItem(KEY(s), JSON.stringify(h.slice(-10))); } catch { } };
+// 대화 기록은 sessionStorage: 새로고침·탭 이동은 유지, 창(탭)을 닫으면 지워진다
+const hist = s => { try { return JSON.parse(sessionStorage.getItem(KEY(s)) || '[]'); } catch { return []; } };
+const save = (s, h) => { try { sessionStorage.setItem(KEY(s), JSON.stringify(h.slice(-10))); } catch { } };
+try { for (const k of Object.keys(localStorage)) if (k.startsWith('ask-hist-')) localStorage.removeItem(k); } catch { }  // 예전(영구 저장) 기록 정리
 
 const CSS = `
 #askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
