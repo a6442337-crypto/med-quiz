@@ -1,0 +1,705 @@
+261125 정중화p 의료정보학의 소개-1: 261125 정중화p 의료정보학의 소개-2:
+p.4, 11, 18 설명수정 / p.18 25ま추가(25 기출 18번의 validation set 선지) / p.18 26Pま추가
+<의료정보학의 소개>
+1. 여러 기술들의 소개
+2. Vibe coding
+3. 의료 정보의 역사: DNA → 단백질체학 → AlphaFold 6. AI 속의 논문
+25 학습부 목차 <의료정보학의 개요> 1. 의료정보학의 정의 2. 현대적인 HIT 개념 확장 3. 의료정보와 ‘데이터3법’ 4. Future direction of HIT
+<기출문제>
+이번 강의에선 의료정보학의 개요를 말로 설명하는 것보다, 최근 어떤 발전들이 이루어지고 있는지 직접 보여주는게 좋겠다고 하셨습니다.
+정중화 교수님께서 전남대 초청 강연에서 발표했던 ‘digital cardiology’ 라는 주제의 슬라이 드를 토대로, 이런 모습이 향후 의료 정보의 미래다~ 이 정도의 컨셉을 보여주겠다고 하셨습 니다.
+교수님 홈페이지 소개
+Ÿ 교수님이 직접 코딩한, 돌아가는 62개의 icon들
+-뒤에 관련 내용 또 나오지만 개별로 기능이 있음
+Ÿ 아이콘 중 호두까기 인형 (발레 공연) 눌러서 보여주심. 사진처럼 티켓도 나옴. 다른 오페 라 콘텐츠에는 대화가 있어 자막 시스템도 입히심
+Ÿ javascript 로 애니메이션 기능도 삽입하심
+smart glass 앱 소개
+Ÿ javascript 기반의 .ehpk 라는 설치 파일로 만든 암호 인증 시스템: OTP 6자리로 30초마다 바뀌는 암호가 안경 화면에 등장함
+뉴욕타임즈 기사 소개
+Ÿ The New York Times에 들어가면 TimesMachine이라는 기능이 있어 scan된 전문 기사를 날짜별로(1800년대까지도) 검색해 볼 수 있음.
+Ÿ 뉴욕타임즈는 daily front cover(1면 기사)를 공개함: 지금은 World Wide Web으로 통합되 어 있는데 옛날에 FTP, Gopher라는 것이 있었음. 이것이 RSS feed 라는 시스템으로 발전 해 날마다 1면 스캔본을 public 으로 release
+- 교수님은 1면 기사만 긁어오는 agent를 Linux Amazon 서버에 구축 →
+새벽 6시가 되면 이 1면 기사를 가져와 웹 페이지에 다 붙임
+Ÿ 89년 3월 1일자 1면 기사에 소개된, 전화기에 어떤 기계를 붙이면 발신자 번호가 보이는 시스템: 이런 세계적인 신문 1면에 이 정도 기술이 소개된 걸 보면 지난 40년 사이에 얼 마만큼 발전했는지 알 수 있음
+교수님이 경험한 1989년 당시 기술
+Ÿ 과외로 번 돈으로 지금은 없는 대우 컴퓨퍼의 아이큐 슈퍼 사심. A drive에는 MS-DOS 디스켓(운영체계), B drive에는 '페르시아 왕자' 게임 디스크 꽃으심.
+Ÿ MIDI 작곡도 하고, Borland사(프로그래밍 언어를 만드는 유명 회사)의 Turbo Prolog로 코 딩도 함. 당시 AI 프로그래밍을 할 수 있는 양대 언어가 LISP과 Prolog였음. 이걸로 코드
+를 짜서 하노이 탑 문제를 구현하심.
+※ 하노이 탑: 원반을 한 번에 하나씩 3개 기둥 사이로 옮기되, 작은 원반 위에 큰 원반을 올릴 수 없다는 규칙으로 왼쪽 기둥의 원반을 오른쪽 기둥으로 그대로 옮기는 문제. n이 4~8로 올라가면 사람 머리로 못 풀거나, 풀어도 1~2시간 걸리는 작업이 됨.
+vibe coding의 예시
+Ÿ 온라인 투표 시스템: 원래 다른 교수님들이 사용하는 Mentimeter, Slido 같은 시스템은 다 유료라 annual fee를 내야 함. 근데 직접 만들어서 QR로 보여주심.
+-> 기존에 유료로 사용되던 시스템까지도 개인이 무료로 만들어 적용할 수 있음
+발표 보조 앱-안경에 설치
+Ÿ 발표자가 청중의 질문에 당황하지 않도록 답을 눈앞에 draft 로 보여줌
+pf) 40년이 지난 지금 엄청난 기술의 진보가 있었는데, 흔히 의료의 진보라 하면 수술 능력 향상, 신약 개발, 새로운 영상 검사법 정도를 혁신이라고 생각함.
+그러나 그 혁신 뒤에는 엄청난 관련 논문, 실험 논문, 실험 노트가 있었음.
+위의 기술들이 의료에 뿌리를 내리면, 새로운 기술 자체에 환자의 의료 정보가 쌓이는 구 조가 됨 -> 결국 지난 40년 동안 인류가 이룬 기술의 진보는 ‘정보의 다양화, 정보의 진 보’로 볼 수 있음.
+즉, 결국 의료의 진보 = 의료 정보의 진보. 의료 정보학은 이를 다 아우를 수 있는 학문
+안경 앱
+• 화면에 slide가 뜨는 앱, Spotify 음악 들을 때 화면에 synchronized 가사가 나오는 앱도 만 들 수 있음
+Ÿ 회사에서 SDK를 release 했기 때문에 JavaScript packaging coding이 가능함. 회사가 SDK 를 내놓지 않으면 불가능함.
+◦ SDK = Software Development Kit.
+◦ 본인들이 만든 장비의 세부 기능들을 code로 구현하게 해주는 software 도구 묶음 정도로 생각하면 됨
+• JavaScript 만드는 방식:
+1. SDK 파일을 import함
+2. SDK 파일 안에 있는 기능들을 code로 구현함 (예: 화면 어느 position에 다음과 같은 글이 띄워지게 해라)
+3. .ehpk로 compile함
+4. 안경에 올리면 install되고 구현됨
+Ÿ 간단한 앱 중에서 의사 생활·개인 취미 활동을 할 때 유료 앱을 사서 쓰는 게 부담되거나 유료 앱에 원하는 기능이 release되지 않았을 때 → vibe coding을 해볼 수 있음
+vibe coding 26Pま
+Ÿ vibe coding을 대충 기계에 명령해서 만드는 정도로 폄하하는 사람이 많지만 Coding에 대한 기초 지식이 있어야 할 뿐 아니라, 만들고자 하는 주제의 전문성이 뒷받침돼야 함 pf) ai 분야로 돈이 많이 몰리는 Silicon Valley, San Francisco Bay Area에 근무하는 엔지니 어들도 전부 vibe coding을 함->오래 걸리는 코딩을 빠른 시간 안에 만들 수 있기 때문
+장점
+1. fast prototyping
+Ÿ flow state가 굉장히 중요 26Pま: 아이디어 기획 → 구현 → 결과물 사용 → 불편감을 feedback으로 원점에서 재작업 → 완성도 있는 결과물: 이를 위해 flow state가 유지돼야 함 (원래의 작업 취지를 기억하는 것)
+Ÿ 그러나 Coding을 manual로 하면 flow state가 무너져서, 지금 뭘 하고 있는지, 왜 밤새 monitor 앞에서 keyboard를 두드리고 있는지 잊어버릴 수 있음
+-> 짧은 시간 안에 코딩을 마무리할 수 있게 해주기 때문에 flow state 유지에 vibe coding 이 좋음
+2. boost creativity
+Ÿ 아무리 능력 좋은 coder도 자기 머리에 떠오른 아이디어를 다 code로 구현할 수 없음. 기술적으로 불가능한 부분도 있음.
+ex) Turbo Prolog로 하노이 탑 coding을 하면 천 줄이 넘어감 → 그때부턴 그전 1~200줄은 머릿속에 없음. 무아지경으로 짜서 나중에 자기가 이걸 어떻게 만들었는지 싶을 정도의 결과 물이 나옴 -> 중간에 creativity가 끊김 → 결국 도중에 포기하게 됨. 그러나 Vibe coding은 끝까지 만들게 할 수 있음
+Ÿ ai의 낮은 모델이 실현해주지 못한 code를 높은 모델은 더 짧은 시간에 만들어줌-> Vibe coding으로 자기 용도에 맞는 앱이나 code를 개발하려면, 현재 최고 단계의 모델을 쓸 수 있는 subscription을 쓸 것
+3. no tech jargon
+* 26초) tech jargon: 개발자들만 아는 용어
+Ÿ 요즘 Rust라는 programming language가 대세
+- Claude를 command line interface(DOS 화면 같은 창)로 열어 command로 agent를 부 리는 기술들(claude CLI)이 뜨고 있는데, 이것의 compiler들이 어느 순간 다 Rust로 바뀌 어 있음.
+- 다른 큰 회사들도 기존 code들을 Rust로 바꾸는 추세.
+- Python으로 coding해서 실행할 때 20초 걸리던 것이 Rust로 바꾸면 0.2~0.3초면 되기 때문
+ex) 아까 언급한 뉴욕타임즈 front cover
+1. Public으로 공개된 PDF scan본은 사진이기 때문에 컴퓨터가 활자를 인지하지 못함. 2. 그 활자를 OCR해서 text로 만든 다음, PDF 사진 위에 OCR된 text를 overlay로 깖 3. 화면은 PDF와 똑같이 보이지만 layer가 2개임 → 밑은 PDF 원 사진, 위는 text. 4. 그 text를 click/copy 가능하게 구현하려면 JavaScript가 아니라 C++이나 Python으로 짜야 하는데, 그 부분을 Rust로 전환하면 굉장히 빨리 OCR 작업을 구현할 수 있음.
+pf) 지금까지 들었을 땐 이 강의가 어디에 필요한지, 무슨 말인지 모르겠거나 기술 앞에 스스 로 주눅들 수도 있음. 하지만 그럴 필요 없고 그저 교수님의 선행 사례를 보며 자신에겐 어 떻게 도움이 될 수 있을지 생각해보면 됨.
+pf) 나중에 개원을 했다고 가정할 때 ai 사용료가 엄청날 것임. 뒤에 나오는 심전도 판독 모 델, chest X-ray 판독 모델 등 99.9% 판독되는 모델들이 이미 public으로 다 공개돼 있음. vibe coding을 잘 활용하면 이런 곳에 들어가는 비용을 절약할 수 있음
+4. smart integration
+Ÿ 교수님의 사례) 우리가 보통 구글/네이버 등으로 여러 서비스들을 가입 -> 나중에 잊어버 리거나 필요 없어서 안 쓰는 것들이 많음. 교수님은 이런 버려지는 기능들이 아까워 홈페 이지의 아이콘에 기능을 구현해놓음
+Ÿ platform이란 운영체계임 → Windows, Mac, Android, iOS, Linux.
+요즘 Linux가 다시 뜸.
+- 이유: 모든 system을 verbal order(음성 명령)시킬 수 있는 기능, 즉 voice integration 이 Linux에 추가됨.
+- 교수님 홈페이지는 전부 HTML로 구현돼 있어서 platform을 타지 않음 → 어느 system에 서든, 심지어 남의 컴퓨터에서라도 secure 창(browser)을 열고 주소만 치면 됨.
+웹에서 모두 기능이 구현돼있어, 새 프로그램을 다운받아 설치할 필요가 없음.
+- 다운로드는 network 속도에 따라 시간이 더 걸리기도 하고, 거기에 install까지 해야 함. 또 그 사이 다른 browser 창 열어 다른 작업을 하다가 프로그램 깐 이유 잊어버림 → flow state가 깨짐
+- Platform마다 오가면서 작업할 때 loss되는 시간이 엄청 많음.
+- 기기마다 Android, Windows, Mac 등 다르면 한 기능을 쓸 때 앱을 3개 따로따로 깔 아야 함. 운영체계마다 기능 설치가 다름 → 시간 걸리고 정보도 분산되어버림.
+이것이 싫어 교수님은 웹 페이지-자기 domain으로 다 통합해버림.
+Ÿ 구글 등의 드라이브->폴더로 정리돼있어도 모든 자료를 보진 않고 폴더마다 확인하려 눌 러보다가 flow state가 끊김. 게다가 모으기만 하고 쓰지 않으면 죽어있는 정보임 이것이 싫어 교수님은 HTML로 다 구현하심
+- Google Drive에 들어 있는 file type마다 필요한 format으로 다 전환함.
+- 웹 페이지에 62개의 icon을 만들어, icon만 누르면 그 데이터들까지 다 연동돼 archiving을 불러와 기능을 구현할 수 있게 만듦
+pf) 코딩이나 홈페이지 만드는 법 몰라도 할 수 있음. 대중교통에서 남는 시간에 sns를 보기 보다 본인이 코딩해서 구현한 정보를 빠르게 반복해서 습득할 수 있는 시스템 만들어보면 도움이 많이 될 것
+vibe coding 활용 예시들
+• 실제 호주 항공 비행기 정보를 뽑아 Google Map과 Cesium ion이라는 map 위에 뿌려냄. • Landing까지 계속 쫓아갈 수 있고, 자세히 들여다볼 수도 있음. 고도 확인도 가능 선박들의 live 신호도 확인 가능. 지구 위에 위성이 얼마나 떠 있는지도 볼 수 있음. 하나 찍 어서 궤도도 확인 가능
+• Street traffic · CCTV
+◦ Texas Austin의 주 의사당 모습. 보통 사거리마다 camera가 하나씩 설치돼 있음. 이 곳의 Traffic 신호까지 볼 수 있음.
+◦ 실제 Austin street 단위 차량 신호를 다 채집해 그 정보를 web으로 뿌려줌.
+pf) 개인 홈페이지에 이 정도 vibe coding을 할 수 있는 시대 → 거의 CIA, NSA, 국정원급 기술이 다 구현됨. 내가 어디까지 할 수 있을지 vibe coding을 시작해보도록 오늘 자극이 되 는 시간이었으면 함.
+Ÿ YouTube 자막 agent
+• YouTube 영상은 원래 동시 자막이 아님. 영어 자막이면 자동 번역해서 한국어 자막이 나 옴.
+• 교수님은 YouTube link만 넣으면 Amazon Linux 서버에서 바로 한영 자막을 붙여버림 →
+agent가 YouTube link를 상시 대기 중
+AI agent
+• Gemini 영상: 사람들이 자기 일상을 하는 동안 agent가 작업을 하고 있음.
+ex) 농부가 농사일을 할 때 agent가 가계부 작업 중
+Ÿ ChatGPT 6.2 에스트라 버전 광고도 경쟁 업체라 컨셉이 똑같은 것이 동시에 나옴.
+영상 내용) 회사 상사가 다른 일로 지체되는 잠깐 사이에 급한 업무를 직원들이 처리함 pf) 결론: Vibe coding이나 agent request를 가볍게 생각하지 말 것. 이것이 대세임. 비슷한 수준의 인재들 사이에서 Agent 사용이나 vibe coding을 잘 사용하면 우위를 점할 수 있음.
+• 다음 영상: 남자가 실제로는 blue screen 앞에 서 있지만 마치 실제 공간에 있듯이 물건들 을 쥠. GPT 6.2 astra가 만든 가상 공간 방
+pf) 이런 시대에 와 있음. 기술을 폄하하지 말고, 뒤쳐질 수도 있다는 경각심을 가지고 vibe coding agent 부리는 것을 시도해보길 추천
+Ÿ 3D Rendering
+• 2004년 워싱턴 학회 갔을 때 사진 → 3D rendering 돼 공간감이 있음-> 이 Rendering 이 미지를 가지고 발표 주제를 구현 (첫번째 사진의 빨간 리본이 두 번째 사진의 심전도 모양으 로 변함)
+-> 이렇게 숨어 있던 still 사진을 3D rendering시키고, 그 3D rendering된 공간 안에서 걸어 다닐 수 있는 시대가 옴.
+Ÿ 워싱턴 DC convention center 1층 로비를 가상 3D 환경으로 만들어, 그 속을 걸어 다니 며 과거의 추억을 되살림.
+pf) 본인 아기 때 기어다닐 때 사진 하나 확보해서 3D로 rendering 해서 기어다녀보아라
+ELIZA
+Ÿ MIT에서 1966년에 만든 대화형 program
+- 당시에는 natural language(우리가 쓰는 일반 언어)로 컴퓨터가 사람과 대화한다는 것은 상 상도 못하던 시절
+- 지금 보면 primitive-> 우리가 쓰는 LLM의 전신 정도
+- 이것을 의료용으로 파생시켜 쓰기도 함 → 정신과 상담 모델
+Steam 게임을 WebGL로
+Ÿ Steam 게임은 Android에서 안 돌아감 → WebGL로 바꿔서 HTML에서 돌아가게 함 • 원본은 Unity로 만든 3.3GB 정도의 게임인데, 이것을 WebGL로 converting하면서 300MB 로 압축 → HTML에서 돌아가게 되어 Android에서도 똑같이 실행됨. pf) 교수님은 Unity로 심장 초음파 AR, 혈액 배양 AR도 만드셨음.
+Ÿ 게임 대화창이 바로 번역될 수 있게 코딩으로 구현하심. 대화창 방향에 따라 번역창도 바
+뀌는 기능도 구현.
+게임 속 대사가 시적 표현이라 문맥 기반 AI 번역이 필요했음 → 게임 안의 6,348개 문장 을 모두 AI 번역되게 구현해 300MB 안에 넣음. -> 본인이 상상하는 것은 다 만들 수 있 다
+TAVUS
+Ÿ AI 인물과 직접 대화할 수 있음. 외국 인물이 한국말로 대답해줌. 직접 시연해주심 -Zoom으로 연결해서 미국인과 영어로 대화한다면 진짜 real Zoom 통화인지 알 정도의 수준 임.
+-Distant call의 약간의 지연 같은 것도 느껴짐 → 해외 영상 통화로 착각할 정도로 기술 발 전
+pf) 홈페이지의 상담원으로 채용해 자기를 찾는 사람들에게 gps 조회로 위치를 알려줄 수도 있음. 분당 요금이 charge 되는 시스템
+의료 정보의 역사: DNA → 단백질체학 → AlphaFold
+DNA 시대
+Ÿ 의료 정보가 한때 DNA에 몰두하던 시절- 90년대~2000년대는 전부 DNA sequencing 작 업(Sequencing 하나마다 1~2달러 하던 시절)
+• Human Genome Project가 엄청 많은 genome을 다 판독하며 2003년에 끝남.
+->이것으로 신약 개발, 유전병 치료가 가능해질 줄 알았으나 그렇지 않았음.
+◦ pinPoint mutation 정도는 가능하지만, 여러 개의 사슬이 involvement되는 병은 어려 움
+◦ 이유: corrupted sequence가 많음. ex) 38번~138번이 어떤 병과 연관돼 있는데, 막상 연구해 보면 47번부터 300몇 번까지가 또 다른 질환에 연결됨 → 복잡해서 더 이상 발전이 안 됨.
+-> 단백질체학(proteomics)으로 넘어감.
+단백질체학
+- 단백질체학의 가장 큰 문제점
+• 몸에 존재하는 단백질이 100만 개가 넘음.
+• 단백질은 변형됨 → 3차원 구조를 그림 + 작동할 때 on/off 기능이 있어 특정 상황에서 모 양이 또 바뀜
+• 단백질을 3차원 rendering하는 데도 photo scanner 등 엄청 많은 작업을 해서 겨우 하나 발견함 → 기술 진척 속도가 매우 오래 걸림. 단백질 구조 하나 밝히는 데 한 사람이 10년을 투자 → 100만 개를 혼자 다 찾는 것은 불가능함.
+그런데 답이 나옴 ->alphafold
+AlphaFold 26Pま
+• Google DeepMind에서 만든 AI 단백질 구조 detector
+• 분자 구조식의 추론(예: 탄소 2개의 결합이 얼마나 벌어지고 강한지 등)에 의해 3차원 구조 를 만들어냄.
+• 실제 실험 검증과 99.9%가 동일함 → 지금 이것으로 논문을 쓰고 연구를 함.
+• 더 이상 3D 모양을 만들기 위해 과학자들이 노력할 필요가 없음 → AlphaFold에 자기가 연구할 것만 입력하면 99.9%에 가까운 3D modeling이 바로 넘어와 자기 컴퓨터로 바로 받 을 수 있음.
+pf) 이 공로를 인정받아 DeepMind CEO가 2024년 Nobel Prize winner가 됨.
+• 이런 AI가 의료계로 들어오기 시작함 → TIME지에서도 AI가 환자 진료에 도움을 많이 줄 수 있는 시대가 왔다는 기사까지 나옴.
+• 지금은 버전이 2,3단계로 계속 올라가고 있고, 신약 개발까지 이어져 지금 임상에 들어간 신약들이 무수히 생겨남.
+AlphaFold 사이트와 API 활용
+*26초) API: 다른 사이트의 데이터, 기능을 내 프로그램에서 가져다 쓸 수 있게 열어둔 통로
+• Connexin 26
+◦ 우리 세포 사이에 있는 구멍 → 전기를 주변 세포로 넘겨줄 때 사용되는 그 구멍 (pore)을 구성하는 단백질이 connexin
+◦ Connexin 분자 하나의 amino acid sequence와 분자 모양이 나옴.
+• 홈페이지의 API -> 이 API를 활용하면?
+◦ 왼쪽: AlphaFold API에서 가져온 3D rendering.
+◦ 오른쪽: 이 API 정보를 가지고 교수님이 Python으로 짠 antigen–antibody 모양 → 실 시간으로 홈페이지에서 만들 수 있음.
+◦ Ribbon 모양으로도 바꿀 수 있음. 뒤에 background로 올라가는 것은 API를 이용한 Python code
+pf) 이런 기술 정보를 따라갈 수 있는지가 더욱 중요해질 것
+논문 속 AI
+Ÿ 기존의 논문 읽는 법
+논문은 그냥 text를 읽고, 형광펜 칠하고, summary 하는 것이 읽는 법이었음.
+-> AI 시대에는 논문 읽는 법이 달라짐.
+Ÿ 의료용 AI paper Top 5 journal
+• 의료용 AI paper가 가장 많이 실리는 top 5 journal을 모아놨음 → The Lancet Digital Health, NEJM AI, Nature Publishing(npj Digital Medicine) 등 대표적 journal
+• AI 모델을 연구해 논문으로 써서 발표하는데, 의료용만 채택해주는 journal
+• 이 journal들의 지난 몇 년 치를 추려서 classification함.
+• ai 에게 질문을 할 때는 ~이 무엇이냐 하는 단순한 질문보다 "최근 3년 impact factor가 가장 높은 AI 관련 journal의 최근 3년 치를 분야별로 summarize 해라" 같은 식으로 사용해 봐라
+• QR code를 찍으면 추려놓은 내용을 PDF로 볼 수 있음. 총 45편- PDF를 내리면 논문 하나 하나마다 DOI가 있고, 이를 누르면 논문 원문으로 바로 들어감.
+이런 식으로 의료 정보를 QR로 주고받고, AI에게 classification을 시킬 수 있게 order함.
+샘플 논문 ① — 심전도 MI subtyping deep learning model
+• 올해 최근 발표된 논문: 심전도로 진단하는 deep learning model을 MI(myocardial infarction) subtyping 하는 데 훈련시킴. NPJ(Nature Partner Journals) 계열 journal • 17만 명의 심전도를 학습시킨 모델
+• ROC(AUC) 0.96임 → 이 모델이 "STEMI일 가능성이 있다"고 한다면, 정확도 0.96이면 1에 가까우니 믿을 만한 것임.
+• 보정(calibration) 값은 0.99까지 올렸음 → 사실상 지금 본과생 수준보다 이 모델이 더 낫 고, 심근경색을 거의 100% 맞춤.
+모델과 code의 위치
+• 요즘은 모델을 개발하고, 그 모델을 control할 수 있는 Python code를 짜서 논문을 씀 → 원 모델(학습된 모델)과 Python code를 같이 올려놓음.
+• 모델 업로드 장소
+◦ Zenodo: CERN(유럽 입자물리연구소)에서 지원 받은 사이트
+◦ Hugging Face 등
+• GitHub의 source에 들어가면 Python code가, Zenodo에 들어가면 모델이 있음 • Source에 포함된 것
+- Python notebook 파일(.ipynb), h5, ckpt 파일
+- h5, ckpt는 모델 학습에 사용되는 파일
+- 특히 ckpt에는 weight(가중치)가 들어 있어, 저자들이 training시킨 결과가 함 께 포함된 모델
+• 논문에 실려 있는 모델도 직접 가져와서 내 심전도로 다시 검증할 수 있음.
+- 논문을 읽을 때 글만 읽는 게 아니라, 실제로 만들어진 모델을 가져와 내 진료에 이용 할 수 있음 → 이것이 최근 논문을 구현하는 방법
+• 심전도 AI 연구를 위해 공익적인 사람들이 미리 모아놓은 심전도 dataset이 있음 → PTB-XL, MIMIC-IV, CODE-15%, ECG-QA 등.
+• 이것들은 open 돼있음 -> 다운받아서 새로운 모델을 만들어 학습시킬 수 있고, 결과가 잘 나오면 논문을 쓸 수도 있음.
+• 모델 학습 과정
+1. 기본 모델(parameter)을 결정
+2. 가중치(weight)를 학습시킴 → ReLU라는 function에 의해 feedback을 계속 받아 기능 을 upgrade시킴
+3. 나중에 AUC(area under the roc curve)가 잘 나오는 모델로 training시킴 4. 외부 dataset으로 검증(validation)함.
+• Training data와 validation data는 달라야 함. 25ま
+◦ PTB-XL로 training했다면 PTB-XL 안의 심전도를 학습했기 때문에, PTB-XL로 시험 문 제를 내면 잘 맞춤.
+◦ 하지만 PTB-XL로 training한 모델에 MIMIC-IV를 가져와 question을 던지면 잘 못 맞 출 가능성이 많음.
+ex) 본인 병원의 심전도 1만 개로 학습·검정을 한다면 → 보통 0.7 정도로 training하고, training을 한 번도 시키지 않은 나머지로 validation해서 모델을 검증함
+샘플 논문 ② — 심전도를 학습시킨 LLM
+• 기존 AI 모델들은 단일 기능만 가짐
+ex) Chest X-ray AI 모델이면 chest X-ray만 판독, 심전도 모델이면 심전도만 판단 - LLM(Large language model)은 그렇지 않음 → 기본 대화, 답변, 수학 문제 해결도 가능 - LLM에 심전도를 학습시킨 결과 논문이 publish됨 → LLM도 의료용으로 사용할 수 있음
+• 우리나라에서 올해 1월 인공지능법이 시행됨.
+- 인공지능법 시행으로 LLM 기반 의료기기(AI as Medical Device)가 의료기기로 승인 나는 구조가 완성 26Pま
+- 올해 4월 우리나라에서 첫 chest X-ray AI 의료기기, LLM 의료기기가 승인남.
+• 이 LLM은 앞의 public data 4개를 다 가져와 학습시킴 → 70억 개 parameter. - 이 LLM은 parameter가 70억 개(7B). 요즘은 70B 모델도 흔하기 때문에 7B는 그리 크지 않 은 모델임. parameter 하나하나가 각각 dial 같은 기능을 가지고 있음.
+ex) 전 단계의 질문을 세분화해서 세부 질문을 가동시키는 기능 -> 각각의 특화된 기능별로 weight 값이 정해져 있음.
+ex) 숫자 1을 그림으로 보여줬을 때 모델이 1을 맞추려면, deep learning 모델 안 여러 층의 parameter들이 학습돼 있어야 함.
+◦ 학습시킬 때 그림을 잘게 쪼갬
+◦ 쪼갠 것을 parameter들로 분배해서 집어넣음
+◦ 예: 첫 층은 흑백화하는 층, 두 번째 층은 테두리를 걸러내는 층, 세 번째 층은 curve 만 분석하는 층
+- 여러 층에 배정되어 있는 각각의 사람 neuron 같은 것들 → 이것을 parameter라고 함. - Parameter의 가중치까지도 parameter라 불림 → 속에 들어 있는 function, 공식화된 function, 가중치 같은 것들이 다 parameter로 표현됨.
+- 70억 parameter 정도면 엄청 크지 않은 parameter를 가진 모델임.
+논문 ②의 평가
+• 평가 set은 처음에 학습시키지 않은 다른 ECG로 validation함 → GPT-4o.(당시의 가장 높은 모델)보다 높은 정답률을 보임
+• 원모델과 Python code를 어디에 올렸는지가 원 논문에 기록됨
+-> 일반 논문을 읽을 때와 AI 논문을 읽을 때는 다름.
+AI 논문을 읽을 때는 모델과 Python code가 각각 어디에 올라가 있는지를 보고, 두 개를 가져와 내가 구현할 수 있는 가능성을 보면서 읽어야 함
+논문 ② 모델 직접 구현
+• GitHub에 Python code를 올려놨고, demo도 올려놓음 → demo를 눌러봤더니 잘 작동되지 않음 pf) 교수님이 생각한 이유: 모델이 너무 좋아서, 일반 사용자들이 자기 모델로 심전도 질문을 할까 봐 막아놓은 것임(너무 정확해서).
+그래서 모델과 Python code를 가져다 교수님 웹 페이지에 만듦.
+• 아까 가져온 심전도를 넣어 Hugging Face에서 GPU를 이용해 모델을 돌림 → 심전도가 입 력되면 답이 어떻게 나오는지 보여줌.
+- 굉장히 잘 대답해냄.
+- AI 논문에 나온 모델을 이용해 내 심전도로 질문할 수 있고, 이 모델을 더 upgrade시키도 록 calibration, teaching(학습) 같은 것도 할 수 있음 → 개인이 이 정도까지 할 수 있는 시점 임.
+• 이 심전도를 ChatGPT의 가장 높은 버전인 '에스트라 6.2에게 물어봄.
+◦ 심전도만 특화해서 training 시킨 모델보다, 상용화된 LLM 모델의 최상위 버전이 더 훌 륭함. 그래서 기본·싼 모델 말고 비싼 모델을 쓸 것.
+pf) ChatGPT Pro(one hundred)만 해도 한 달 15만 원이 넘어가지만, 나의 쾌락에 쓰는 돈과 나의 발전을 위한 돈 사이에서 무엇이 더 중요할지 저울질해야 함.
+다음 시간에는 오늘 내용을 마무리하고, 의료 정보에 대한 전문 지식을 말씀드릴 예정이라며 강의 마치셨습니다. 뒷장부터는 25 학습부입니다.
+료정보학의 개요
+1. 의료정보학의 정의
+[영문명] health informatics, health information systems, biomedical informatics (위키피디아) 과거 정의: 종이 차트 대신 진료기록을 컴퓨터에 정리해 업로드하는 것.
+현대 정의: 모든 정보가 디지털로 기록되며 다루는 범위가 더 넓어짐. 30~40년밖에 되지 않은 학문이지만, 의과대학의 교육과 연구에 도입 통합되고 있는 필수적인 학문이 되어가고 있음.
+1) Health information technology (HIT)
+“The application of information processing involving both computer hardware and software that deals with the storage, retrieval, sharing, and use of health care data, information and knowledge for communication and decision making.”
+=> 과거 종이로 사용하던 정보를 컴퓨터 하드웨어, 소프트웨어를 이용해서 정보를 저장하고 빼내고 공유할 수 있는 것. 이는 커뮤니케이션과 결정을 내리는 데(decision making)에 이용됨.
+<Data, Information, Knowledge, Wisdom 개념 구분> 23ま25ま25Pま
+개념
+예시) 신호등 전산 시스템
+Wisdom
+신호등이 빨간 불이므로 멈춘다.
+knowledge : ‘information’을
+넘어선 개념. 맥락(context)적인
+개념을 포함.
+내가 가고 있는 방향에 빨간 불이 켜졌다.
+information : data에 의미를
+부여한 것
+남쪽을 바라보는 신호등에
+빨간불이 들어왔음.
+Data: 일반적으로 말하는 ‘data’는
+가공되지 않은 ‘raw data’를 칭함.
+빨간 신호에 대한 단순한 수치적
+정보
+-red, 192.234 (주소, Ip
+address값)
+-형태: 숫자, 이진수, 텍스트
+→ 결론: 의료정보학은 data, information, knowledge를 모두 다루는 학문이다.
+지금은 data라는 단어를 들으면 수치적 정보만 떠올리지만 과거에는 종이에 써진 정보도 data라고 부름.
+2) electronic health record(EHR) data 전자의무기록, 전자차트 23ま 기존의 종이 시스템을 전자로 구현한 전자 차트 시스템. 의료정보학의 가장 typical한 양식 병원 전산 시스템으로 쓰인다.
+1. 환자의 입원 당시 필요한 data
+- 왜 입원했나? / 환자가 사는 곳 / 어느
+과로 입원했나 / 국적은 어디인가? / 몇
+병동 몇 호실에 머무르는가?
+2. 진단적 data
+- 무엇 때문에 왔나? / 신체검찰 소견은?
+- 환자에게 어떤 검사를 시행했는지? / 검사
+결과는 어떠했는지
+pf) 입원부터 퇴원까지의 많은 정보가
+혼합되어 있다.
+25pf)
+* EHR 속의 주요 창 (의사가 실제로 보는 화면)
+(1) EMR (Electronic Medical Record)
+-전통적 의미의 전자의무기록 화면.
+-의사가 환자 진료 시 가장 많이 보는 창.
+-의무기록 입력 공간: Progress note, Admission note, Discharge summary, Outpatient note 등.
+ex) 환자가 chest pain으로 왔을 때 → chief complaint, present illness (어떤 성격의 pain인 지, onset, duration, radiation, associated symptoms) 등을 기록.
+(2) OCS (Order Communication System)
+-처방을 입력하는 프로그램.
+-처방 후에는 간호사 스테이션(Nurse station) 화면에 바로 반영.
+-환자가 간호사의 지시에 따라 진료실, 검사실을 왔다 갔다 함.
+ex) chest pain 환자 →OCS에서 심전도(ECG) 처방 →검사 실시→결과 확인 →필요시 chest X-ray, echo 처방.
+pf) 원래는 EMR과 OCS가 서로 다른 회사, 다른 프로그램으로 운영됨 (기록 vs 처방 성격이 달라서). 현 재는 대부분 통합 프로그램 안에서 창만 분리. 오래된 병원에서는 여전히 분리된 경우 존재.
+(3) 검사 결과 창
+-검사 결과, 검사 영상을 확인하는 별도 화면.
+-듀얼 모니터 환경에서는 EMR + OCS + 검사 결과창을 왔다 갔다 하면서 사용.
+1. 외래 환자 chest pain 호소 → EMR 창에 기록.
+2. OCS에서 ECG 처방 → 처방이 nurse station과 검사실 화면으로 전달 → 간호사가 환자를 심전도실로 보냄→ 검사 실시→ 환자는 진료실로 복귀, 의사는 검사 결과 확인
+3. 만약 ischemia sign (예: ST depression) 보이면 → OCS에서 chest X-ray, echo 추가 처방 →
+다시 검사 실시. 이때 나온 X-ray 결과는 PACS(picture archiving communication system) 서 버에 저장.
+4. 의사는 PACS 뷰어를 통해 X-ray 결과 확인 → 후속 처방 반복.....
+3) medical imaging data 전자이미지 11,12,19~25ま
+‘조지 워싱턴 전 대통령이 가진 질환: 폐렴 / 처치 방법 : (당시 유행하던) 사혈 → 처치 후 지켜보는 도중 사망함’이라고 적힌 종이 data. 그 시절 의학 데이터는 종이로만 이루어짐. picture archive 홀로 있다면 의미가 없다. (electronic health record는 완전히 텍스트 기반의 data<->medical imaging data는 완전히 영상 data)
+simple x ray, CT, MRI, PET scan 등 여러 의료 장비가 발전하며 medical imaging data가 나타남. 현대적인 영상정보를 관리하는 시스템(저장소)을 Picture archiving and communications systems(PACS)라고 부름. 25ま(문서 저장고=아카이브(archive)에서 따옴)
+CT를 만드는 글로벌 기업마다 시스템이 다른 것을 vendor difference라고 한다.
+HL7 형태로 받아들이고 DICOM으로 저장하는 등의 PACS를 이용한다.(추후에 설명)
+25pf)
+(1) PACS (Picture Archiving and Communication System)
+-의료영상 저장·전송 시스템
+-영상은 다양한 Imaging Modality(X-ray, Ultrasound, CT, MRI, PET 등)에서 생성됨 25ま -각 장비에서 촬영된 영상 → PACS로 전송 → 의사 화면에서 확인 가능
+(2) DICOM (Digital Imaging and Communications in Medicine) 25Pま -국제 표준 의료영상 파일 포맷.
+-대부분의 병원에서 PACS 서버는 DICOM 서버 기반. (일부는 HL7, 하이브리드 구조도 존재) -환자 영상 CD로 내보낼 때도 DICOM(.dcm) 파일 형식으로 저장됨.
+-CD 구조: 영상(.dcm)+ 목록(DICOMDIR) 형태
+(개별 영상 = .dcm 파일/ 전체 목록 = DICOMDIR 파일 → CD에 어떤 영상들이 들어있는지 리스트 제공)
+-PACS Viewer는 DICOMDIR 읽어와서 → 왼쪽에 리스트(Chest X-ray, Echo 등) → 클릭하면 오른쪽에 영상 출력.
+#예시
+1. 환자가 A병원에서 CT 촬영.
+2. A병원 PACS에서 영상을 CD로 구움 → .dcm 파일 + DICOMDIR 생성.
+3. 환자가 CD를 들고 B병원 방문.
+4. B병원에서 CD 삽입 → PACS 뷰어 실행.
+5. 뷰어는 DICOMDIR을 읽어서 리스트 출력 → 클릭하면 .dcm 영상 열림.
+4) medical laboratory data
+임상병리 검사 데이터, ex) CBC, LFT, serum Cr, UA 정보를 포함한 data
+현대판 의료 정보(하드디스크에 저장) =
+전자차트(전자의무기록, 환자 chief complain~past medical history)
++ 전자처방(어떤 약제, 어떤 처방) + 전자 이미지(PACS로 이미지 불러내 사용하는 데이터) => (차세대) 통합 전자 시스템 = 위의 모든 data (전자차트, 전자처방, 전자 이미지, medical laboratory data)를 한 개의 창으로 볼 수 있는 시스템
+25)
+- 영상의학과는 MRI실, CT실처럼 장비가 방마다 따로 떨어져 있지만,
+진단검사의학과는 CBC, Chemistry, Urinalysis, Serology, Cardiac marker 등 다양한 머신들이 한 공간에 줄지어 배치되어 있음.
+- 이들 머신에서 생성되는 데이터들, Clinlabomics 데이터는 총괄적으로 디지털화되어 병원 전산 시스템과 연결되고, 최종적으로 EHR에 통합됨.
+5) healthcare big data
+너무 방대한 data량을 어떻게 다뤄야 하지?
+현재 pubmed의 기본.
+NIH의 산하 ‘Medline’라는 단체 => 전 세계의 논문을 모아 수치화(digit)한 아카이브를 만듦. 1990년에 단 3장의 플로피 디스크(1.44MB)에 data를 모을 수 있었음.
+과거에는 3장의 플로피 디스크에 모을 수 있던 data가 점점 빅 데이터가 되어감.
+(현재: 개인용 컴퓨터의 하드디스크(SSD)에 메모리 형태로 정보를 저장함 -> 네트워크로 data 이동, 공유 가능
+과거: magnetic filed를 이용한 하드디스크를 사용함(=플로피 디스크, 2개의 사이즈가 있음. 하나는 5.25인치. 다른 하나는 3.5인치, 개당 1.44MB메가바이트. 시중에 팔리는 3.5인치 플로피 디스크는 단면-양면, 저화질-고화질 종류가 있었음. 포맷해서 사용함) => 그 많은 양을 어떻게 단 3장의 디스크에?
+=> 현 시점에서 의료정보학의 2가지 key word
+= Bid data + Artificial intelligence 인공지능
+25) 빅데이터 시대-> 데이터가 너무 많아 요약, 분석 필요 -> large language model(chat GPT, Claude, Gemini) 등장
+2. 현대적인 HIT 개념 확장
+• 의료정보학은 질병 데이터에서부터 의무기록, 영상의학자료, 처방 및 치료와 관련된 보험정보 등 의학과 병원을 포괄하는 광범위한 의학영역에서 생성되는 모든 데이터가 대상인 융합 학문분야이다.
+• 4차 산업혁명으로 전세계적으로 의료정보가 의료시장을 지배하는 시대의 도래에 따라 의료정보학의 중요성은 더욱 강조되고 있으며, 보건복지부는 2021년 보건 의료 데이터 · 인공지능 혁신전략에서 국민건강 증진과 4차 산업의 지속가능한 발전을 견인할 보건의료데이터 · AI 융합형 전문 인력 양성 방안을 발표하였다.
+• 임상 및 공공 의료 데이터와 유전체 기반 바이오 빅 데이터, 라이프로그 데이터 등 미래 데이터 구축 및 인공 지능 활용을 통한 의료혁신 및 의료산업 성장을 주도 할 학문적 영역으로 인식할 수 있겠다.
+→ 1. 공공 의료 데이터: 국민건강영양조사, (심사평가원의) 청구 시스템 2. 바이오 빅 데이터: 게놈지도 완성이후 유전체 기반 데이터의 축적, Omics big data
+25pf)
+(1) 의료기기의 개념 변화 → SaMD
+-과거: 의료기기 = 물리적 장비 (24시간 심전도기, 혈압측정기 등).
+-현재: 소프트웨어 자체도 의료기기로 인정 → SaMD(Software as a Medical Device). 즉, AI 기반 소프트웨어도 의료기기 승인 대상.
+ex) 학생이 ChatGPT와 협업해 의료 AI 소프트웨어 개발 → 검증 거쳐 식약처 등 규제기관 트랙으로 의료기기 승인 가능.
+(2) 의료기기의 규제와 승인 절차
+-과거: 규제가 느슨했음.
+-현재: Software의 판단으로 인해 환자가 위해를 입으면 책임 소재가 불분명해지기에 최근 규제가 강화되고 법안이 세분화되는 추세.
+ex) EU 등에서 SaMD 규제 강화, 위험도에 따라 레벨(등급) 부여.
+Omics big data : 다양한 phenotype 별로 여러 개의 데이터가 존재. (omics = 유전체 data) 가장 아래에 baseline에는 게놈(게놈의 옴–Ome을 따와 Omics라고 부름)
+그 위로 epigenome, transcriptiome, proteome, metabolome, microbiome이 있음. DNA, RNA뿐만 아니라 단백질, 대사 메카니즘 (미토콘드리아) 등 방대한 정보 big data가 존재함.
+유전적 data에 임상 자료를 붙여 응용한다.
+25pf)
+(1) 단백질 데이터
+-현재까지 약 2억 개 단백질 시퀀스가 밝혀짐. ex) 인슐린, 안지오텐시노젠 등등 -하지만 1차 서열(sequence)만 알아서는 의미 없음 → 단백질의 3차원 구조 (three-dimensional conformation)을 알아야 함!
+-신약·항체 개발에서는 단백질 3D 구조가 핵심.
+-3D 구조를 알아내는데 비용/시간 부담이 엄청남
+(2) AlphaFold 25Pま
+-구글 딥마인드의 AlphaFold: 단백질 시퀀스를 넣으면 3D 구조 예측 가능 -이미 200만 개 이상의 단백질 구조 데이터를 무료 공개
+-이를 API로 불러와 파이썬 코드 실행기(Colab 등)에서 활용하면 맞춤형 항체 설계도 가능 ex) 헤모글로빈 서브유닛 데이터를 불러와, 적합한 항체 구
+조를 코드 몇 줄로 생성 가능
+→결론: 2023년 LLM(large language model)의 등장으로 의료 정보학의 틀이 바뀜 개인도 접근 가능한 시대, 연구 패러다임의 대전환.
+3. 라이프로그 데이터 Lifelog data: wearable device에서 오는 모든 신호 23ま25ま ex) connected 된 자동 혈압계, 혈당측정기, PPG(photoplethysmography, 광용적 맥파 측정), 워치 등..
+=> IT가 healthcare를 만나면 잠재력이 무궁무진하다. 라이프로그 데이터의 양도 증가할 것.
+현 시점에서 의료정보학 : 전자차트, 전자처방, 전자 이미지, medical laboratory data에만 국한된 것이 아닌 공공 의료 데이터, 바이오빅데이터, 라이프로그 데이터 등을 포괄하는 정보를 다루는 학문
+25pf)
+-과거: 혈압, 심전도, 산소포화도 등은 병원 의료기기에서만 측정 가능 -현재: 갤럭시 워치, 스마트밴드, 스마트링, 패치 등 웨어러블 기기로 측정 가능
+*측정 기술: PPG(photoplethysmography, 광용적맥파법)
+-원리: 그린 라이트를 피부에 쏘고, 혈류 속 RBC에 반사된 빛의 벡터 신호를 감지 이 신호(PPG 곡선)를 AI가 학습(CNN등 딥러닝 활용)-> 혈압, 맥박, 심전도 수치로 변환.
+*CNN(convolutional neural network): PPG 신호를 작은 픽셀 단위(예:25x25블록)로 나누고, 겹쳐서 특징을 추출한 뒤(feature extraction), 수많은 예시로 학습하여, 새로운 신호에 대해 혈압·심전도 등 값을 예측하는 방식으로 동작
+1) 데이터 분석 방법
+과거: 단순히~
+1. 통계적 분석 방법 -> 통계적 유의성 찾기
+2. regression approach -> 흩어진 data의 공통적인 규칙 찾기
+현대 (아래 그래프): 분석, 가공 방법이 다양해졌음
+1. volume: 수많은 정보의 양을 어떻게 다룰지
+data가 방대해서 잘못된 정보, redundancy(중복) 포함 -> data curation 필요 2. velocity: 어느 시점까지의 정보를 처리할 것인지
+data mining: data를 자기 용도에 맞게 processing하는 과정
+3. variability: 예시) 대한민국 고혈압 치료 환자의 혈압변동을 분석하면, seasonal variation이 있음. -> 따라서 variability를 고려해야 함.
+4. variety: 데이터의 종류가 매우 다양함
+예시) 국민건강영양조사의 혈압데이터, 랩 데이터, 약물데이터 등 -> 이 다양한 데이터를 어떻게 fusion, discrimination, distributed 할 건지
+5. veracity: 데이터의 신뢰를 방해하는 요인들. 이 데이터가 믿을 수 있는 정보인가? 계획된 연구를 위해 채집한 환자 정보를 한데 모아도 extreme(극한으로 먼)한 데이터가 있음. 그러한 데이터를 noise reduction, data imputation 등의 방법을 통해 어떻게 걸러낼지
+25pf) big data를 그룹화하고 서로를 구분하는 과정에서 생기는 overfitting을 없애는 기술도 존재한다.
+25검) overfitting: machine learning에서 모델이 데이터를 너무 많이 학습하여 오히려 일반화된 예측을 하지 못하는 상태
+- 빅데이터의 cycle
+storage
+processing (원하는 정보를 이
+용해 원하는 방향으로 분석)
+learning (결과를 보고 교훈을
+얻음)
+visualization (결과를 눈에 잘
+보이게 도표, 그림 등으로 만
+들기) 25Pま
+fusion (다른 data와 합쳐져)
+→ cycle을 반복할수록 advanced된 data를 구할 수 있다.
+25) 분석하는 사람이 보기 좋게 하기 위해 visualization을 하기도 하지만, 머신러닝 알고리즘도 내부적으로 데이터를 visualization하여 (tensor형태로 변환) 학습에 활용함. -tensor: 고차원 데이터를 수학적으로 표현한 구조.
+Data storage – databade optimization
+- data allocation
+- data reduction : 중복 데이터(redundancy)를 없애는 것 Data fusion
+- algorhythm ensemble
+- transfer learning : 독특한 코호트 기반의 자료를 전혀 특성이 다른 집단에 적용. 예시) 서울대 코호트 알고리즘 예측도를 뉴욕 병원에서 사용할 수 있는가?
+(인종 등의 코호트가 다른데도 적용할 수 있는지의 문제)
+Data visualization : 그래프로 시각화
+Data processing and learning : 알고리즘에 데이터 붙이는 작업
+22) 가장 중요한 Key point는 Visualization이다.
+storage 된 raw data, processing의 수식, learning의 긴 글은 의미를 갖지 못함. 반드시 통계적인 visualization이 이루어져야 fusion이 되고 순환이 가능하다.
+3. 의료정보와 ‘데이터3법’
+- 의료법 제19조(비밀 누설 금지)
+의료인은 이 법이나 다른 법령에 특별히 규정된 경우 외에는 의료·조산 또는 간호를 하면서 알게 된 다른 사람의 비밀을 누설하거나 발표하지 못 한다
+: 오늘 특이한 환자 본 이야기 같은 거 사적으로도 하면 안 됨.
+- 의료법 제21조(기록 열람 등)
+① 의료인이나 의료기관 종사자는 환자가 아닌 다른 사람에게 환자에 관한 기록을 열람하게 하거나 그 사본을 내주는 등 내용을 확인할 수 있게 하여서는 아니 된다.<개정 2009.1.30.> : 원래 본인 진료 기록은 본인만 뗄 수 있다.
+근데 상황에 맞게 의료관계 종사자 등의 사람이 열람할 수 있는 경우도 있다. 25pf) 환자의 배우자나 직계 존속이 환자의 동의서와 친족 증명서를 갖춰 오는 경우 ② 제1항에도 불구하고 의료인이나 의료기관 종사자는 다음 각 호의 어느 하나에 해당하면 그 기록을 열람하게 하거나 그 사본을 교부하는 등 그 내용을 확인할 수 있게 하여야 한다. 다만, 의사·치과의사 또는 한의사가 환자의 진료를 위하여 불가피하다고 인정한 경우에는 그러하지 아니하다
+사례1) 개업한 교수님이 외래 컴퓨터에 조대병원의 스파이웨어를 설치함. 그리고 그 스파이웨어를 통해 환자 정보를 보고 진료를 함. → 환자가 신고
+사례2) 목적을 지닌 설문지에 환자의 이름과 병록번호를 기재하여 제출(피싱) → 환자 정보 누설, 처벌받음
+사례3) 학술대회에서 어떤 환자의 CT 캡쳐본에 차트번호, 이름, 생년월일 등 환자의 정보를 지우지 않음 → 환자 정보 누설, 신고 시 처벌 받음
+=> 환자의 정보를 레이어링이 가능하지 않은 이미지 에디터를 이용해 원 레이어 작업을 하여 정보를 확실하게 삭제해야한다.
+사례) 친한 제약회사 직원이 자사 약물이 얼마나 사용되는지 궁금해해서 의사나 병원 직원에게 EMR(전자의무기록) 화면 사진을 요청하여 이를 찍어주면-> 의료법 위반으로 처벌 받음
+1) 데이터 3법
+‘2000년도에 환자의 데이터를 익명으로 처리하면 유통하는데 문제가 없다.’
+데이터 3법 = 개인정보보호법 + 신용정보법 + 정보통신망법
+25) 개인 정보를 익명화 시키면(이름, 주민번호 등) 상업 통계 작성이나 연구, 공익적 기록 보존을 위해 사용 가능하다. 병원 빅데이터도 포함. (국민건강영양조사 등) 의료 보험 관련 국민 자료 등 의사들이 익명화된 자료를 사서 분석하고 연구에 이용할 수 있다. 익명화 알고리즘을 역으로 적용해서 원래의 자료가 나올 위험이 있다. 따라서, randomization 기술을 활용해야 함.
+한계: 데이터 3법 설립 전부터 이미 정부기관에서 기업에게 익명으로 정보를 제공하고 있었음. 데이터 3법 이후 익명으로 데이터를 제공하더라도 이미 공개된 내용이 있으면 누구의 데이터인지 역추적이 가능함. 따라서 데이터 3법이 통과되었다고 해도, 의사가 가진 모든 데이터를 익명으로 기업에게 제공해도 된다는 생각은 재고해 봐야 함.
+4. Future direction of HIT
+(강의안에 없는 자료를 보여주시며 간단히 언급하셨습니다.)
+25pf)
+1. Mayo Clinic 사례
+2. CNN 원리
+1. Input Layer: CT 영상 입력 (예: 128×128×64 voxel로 가공)
+2. Hidden Layer: 수많은 노드(가중치+함수) → 신호를 가공
+3. Feature Extraction: 영상 특징 추출 → 임계치 이상이면 “암”, 아니면 “정상”
+4. Output Layer: 최종 판정 제시
+-실제 활용: 이미 학습된 공개 모델들이 있음 (예: Hugging Face, 기업 공개 리포지토리) -의사는 이 모델을 가져다가 성능 강화(precision 향상), 특정 질환에 맞춰 재학습 (fine-tuning),
+전혀 다른 질환 영상에 적용할 수 있음.
+-이때 필요한 추가 데이터는 병원 IRB 승인을 거쳐 익명화된 자체 환자 데이터, 또는 NIH, EU 등에서 공개하는 대규모 영상 데이터(예: pancreatic CT segmentation 14GB)에서 확보 가 능.
+3. DICOM (DCM 파일 구조)
+DICOM = Digital Imaging and Communications in Medicine
+-의료 영상 저장·전송 표준
+(1) CD 구조
+-환자 폴더 → Study 폴더 안에 여러 DCM 파일(영상 데이터) 저장됨.
+-함께 있는 DICOMDIR 파일 = CD 안에 어떤 영상(DICOM 파일)이 있는지 정리한 목록 파 일.
+(2) 열람 방법
+-CD 안에 포함된 전용 뷰어 프로그램 또는 병원 PACS Viewer로 열람 가능.
+-또, 인터넷에는 연습·연구용으로 공개된 DICOM 샘플 데이터도 다수 제공됨.
+<기출문제>
+다음 예시를 보고, 용어의 개념 연결이 옳은 것을 고르시오.
+15
+조선대학교 정문 사거리에 설치된 교통신호등 중에서 정문에서 동구청 방향으로의신호등에서 발생되는 빨강신호의 Raw값은 Red, 192.234 235.245.678 이다.
+① Information - Red, 192.234.235.245.678
+② Data - 조선대 정문에서 직진하던 운전자의 눈에 빨간 신호가 인지되었다. ③ Knowledge - 조선대 정문에서 동구청 방향으로 직진 신호가 빨간색이다. ④ Wisdom - 이 방향으로 차량을 운행중인 운전자는 차를 멈춰야 한다.
+⑤ Knowhow - 주황색에서 적색으로 바뀌는 것을 보고 차를 빠르게 운행하여 통과한다.
+답: ④
+1) Data
+2) information
+3) information
+4) wisdom
+5) wisdom
+따라서 답은 4번입니다.
+<Data, Information, Knowledge, Wisdom 개념 구분> 23ま25Pま
+개념
+예시) 신호등 전산 시스템
+Wisdom
+신호등이 빨간 불이므로 멈춘다.
+knowledge : ‘information’을
+넘어선 개념. 맥락(context)적인
+개념을 포함.
+내가 가고 있는 방향에 빨간 불이 켜졌다.
+information : data에 의미를
+부여한 것
+남쪽을 바라보는 신호등에
+빨간불이 들어왔음.
+Data: 일반적으로 말하는 ‘data’는
+가공되지 않은 ‘raw data’를 칭함.
+빨간 신호에 대한 단순한 수치적
+정보
+-red, 192.234 (주소, Ip
+address값)
+-형태: 숫자, 이진수, 텍스트
+23. 다음 예시 를 보고, 용어의 개념 연결이 옳은 것을 고르시오.
+23
+조선대학교 정문 사거리에 설치된 교통신호등 중에서 정문에서 동구청 방향으로의 신호등에서 발생되는 빨강신호의 Raw값은 Red, 192.234 235.245.678 이다. ① Information - Red, 192.234.235.245.678
+② Data- 조선대 정문에서 직진하던 운전자의 눈에 빨간 신호가 인지되었다.
+③ Knowledge- 조선대 정문에서 동구청 방향으로 직진 신호가 빨간색이다.
+④ Wisdom - 이 방향으로 차량을 운행중인 운전자는 차를 멈춰야 한다.
+⑤ Knowhow - 주황색에서 적색으로 바뀌는 것을 보고 차를 빠르게 운행하여 통과한다.
+16 병원에서 의료 영상을 획득하는데 사용되는 CT나 MRI같은 검사의 종류를 언급할 때 사용되는 용어는?
+① HL7 server
+② DICOM server
+③ Imaging modalities
+④ PACS workstation
+⑤ RIS (Radiology information system)
+답: ③
+영상기구들은 imaging modalities라고 합니다.
+② Four major compnents of PACS 王Pま22,23pま 4가지 중요한 component
+• The imaging modalities - such as CT and MRI
+CT나 MRI같은 영상기구
+• A secured network for the transmission of patient information
+기계자체의 데이터를 다른 곳으로 옮길 수 있도록 하는 네트워크 (이때, 데이터의 보안이 필 요하다“)
+• Workstations for interpreting and reviewing images
+영상이 modalities에 찍혀서 서버로 넘어오면 분할해주는 곳.
+판독자가 interpreting 하는 곳과 user가 사용하는 곳이 따로 존재
+• Archives for the storage and retrieval of images and reports
+정보가 저장되고 분할되는 기록보관소(아카이브)
+작년 기출과 똑같이 나온 문제입니다. 정중화 교수님은 야마를 잘 타시기 때문에 기출 문제는 모두 외우셔야 합니다. wearable device에 오는 모든 신호는 lifelog data입니다.
+3. 라이프로그 데이터 Lifelog data: wearable device에서 오는 모든 신호 23ま ex) connected 된 자동 혈압계, 혈당측정기, PPG(photoplethysmography, 광용적 맥파 측정), 워치 등..
+=> IT가 healthcare를 만나면 잠재력이 무궁무진하다. 라이프로그 데이터의 양도 증가할 것.
+현 시점에서 의료정보학 : 전자차트, 전자처방, 전자 이미지, medical laboratory data에만 국한된 것이 아닌 공공 의료 데이터, 바이오빅데이터, 라이프로그 데이터 등을 포괄하는 정보를 다루는 학문
+25pf)
+-과거: 혈압, 심전도, 산소포화도 등은 병원 의료기기에서만 측정 가능 -현재: 갤럭시 워치, 스마트밴드, 스마트링, 패치 등 웨어러블 기기로 측정 가능
+*측정 기술: PPG(photoplethysmography, 광용적맥파법)
+-원리: 그린 라이트를 피부에 쏘고, 혈류 속 RBC에 반사된 빛의 벡터 신호를 감지 이 신호(PPG 곡선)를 AI가 학습(CNN등 딥러닝 활용)-> 혈압, 맥박, 심전도 수치로 변환.
+*CNN(convolutional neural network): PPG 신호를 작은 픽셀 단위(예:25x25블록)로 나누고, 겹쳐서 특징을 추출한 뒤(feature extraction), 수많은 예시로 학습하여, 새로운 신호에 대해 혈압·심전도 등 값을 예측하는 방식으로 동작
+머신러닝에서 overfitting을 방지하기 위한 data set은 validation set입니다.
+convoluton의 수학적 정의는 한 함수에 다른 함수를 역으로 곱하여 합성하고 구간에 대해 적분한 수학연산자가 맞습니다.
+의료 AI 분야에서 머신러닝을 이용해 질병의 유무, 범위, 병변의 크기나 정도를 진단하거나 측정하는데 활발하게 사용됩니다.
+다양한 ML 알고리즘을 통합하여 새로운 예측을 하는 것은 algorhythm ensemble이라고 합니다. 머신 러닝은 크게 supervised learning, unsupervised learning이 있는데 regression, classification은 supervised learning에 속합니다.
+기출문제도 아니었고 회색 글씨로 나와 있거나 설명을 생략한 부분에서 출제된 거라서 이런 경우에는 이 문제를 외워주시는 것 말고는 방법이 없다고 말씀드리고 싶습니다.
+25수합자) 작년 기출 문제에서 선지만 변형된 문제였습니다. 수업 내용이 조금씩 달라지면서 관련 내용이 삭제되어 학습부에는 첨부되지 않았으나 23년도 기출에는 실려있었습니다. 의료정보학에서는 수업명이 같더라도 내용이 달라지면서 학습부 관련 기출에 누락되는 문제가 있을 수 있으니 연도별 기출도 한번 확인하시는 것을 추천드립니다. 해당 기출은 관련 기출에 첨부했습니다.
+25pf) big data를 그룹화하고 서로를 구분하는 과정에서 생기는 overfitting을 없애는 기술도 존재한다.
+25검) overfitting: machine learning에서 모델이 데이터를 너무 많이 학습하여 오히려 일반화된 예측을 하지 못하는 상태
+storage
+processing (원하는 정보를 이
+용해 원하는 방향으로 분석)
+learning (결과를 보고 교훈을
+얻음)
+visualization (결과를 눈에 잘
+보이게 도표, 그림 등으로 만
+들기) 25Pま
+fusion (다른 data와 합쳐져)
+- 빅데이터의 cycle
+→ cycle을 반복할수록 advanced된 data를 구할 수 있다.
+25) 분석하는 사람이 보기 좋게 하기 위해 visualization을 하기도 하지만, 머신러닝 알고리즘도 내부적으로 데이터를 visualization하여 (tensor형태로 변환) 학습에 활용함. -tensor: 고차원 데이터를 수학적으로 표현한 구조.
+Data storage – databade optimization
+- data allocation
+- data reduction : 중복 데이터(redundancy)를 없애는 것 Data fusion
+- algorhythm ensemble
+- transfer learning : 독특한 코호트 기반의 자료를 전혀 특성이 다른 집단에 적용. 예시) 서울대 코호트 알고리즘 예측도를 뉴욕 병원에서 사용할 수
+있는가?
+(인종 등의 코호트가 다른데도 적용할 수 있는지의 문제)
+Data visualization : 그래프로 시각화
+Data processing and learning : 알고리즘에 데이터 붙이는 작업
+22) 가장 중요한 Key point는 Visualization이다.
+storage 된 raw data, processing의 수식, learning의 긴 글은 의미를 갖지 못함. 반드시 통계적인 visualization이 이루어져야 fusion이 되고 순환이 가능하다.
+Four classes of data mining 11,12,15,19,21,22ま,18,19,20,23ま 위에서 아래로 갈수록 발전된 방법이다.
+∙ Clustering
+: 대충 흩어져 있는 자료에서 대충 비슷한 것들을 모아 놓음 개, 고양이, 소 등등에서 인공지능이 대충 clustering함. 어떻게 찾았어?
+인공지능: 얼굴 전체 평수대비 콧구멍 평수 비율을 보면 돼~
+∙ Classification
+: 조금 자세하게 분류.
+이메일 프로그램에서 자동으로 스팸, 소셜, 퍼스널 메일로 분류해주는 시스템 해당 데이터를 분류하여 데이터가 가지는 의미를 파악 ex) 영유아자료, 중년자료 ∙ Regression
+: Low data를 clustering and classification 하다보니까 공통점들이 보임 18Pま 이 공통점들을 가지고 공식을 만들어냄 (통계에서의 회귀와 비슷, 규칙성을 공식화할 수 있음)
+여름엔 혈압이 괜찮다가 겨울에 혈압이 올라가는 seasonal variation을 보고 몇 퍼센트정도 올라가는지 측정해서 regression을 통해 function을 만들어낸다.
+->Data를 보고 function을 추려내는 작업
+25검) Association과도 관련 있는 개념
+물 위에 떠있는 새 사진을 자동으로 추려낼 수 있게 한 것. 사진의 규칙을 찾아내서 비슷한
+사진들을 다 찾아준다. 물에 떠있는 새 사진의 규칙을 만드는 작업. SPS에 들어있는 통계적인
+방법들이 대표적인 예. (요약: Data를 보고 function을 추려내는 작업. )
+데이터의 중복이나, 오기 등 오류값을 제외, 특정군집의 정보를 수식화함.
+ex) 우리환자 중 어디출신이 많은지
+대왕마입니다. 항상 나오니 숙제해주세요!
+PACS - Picture Archiving and Communication System
+Picture archiving and communication system (PACS) 22ま RIS와 EMR의 storage의 한계를 극복한 것이 PACS - 의료영상 저장 전송 시스템 11,12ま RIS 안에 기계, 판독 시스템, 저장 전송 시스템(PACS)이 있는 것이다. RIS와 PACS는 다름.
+• 정의: Picture - 의료 영상을 디지털 형태로 취득하고
+Archiving - 획득한 영상을 저장, 관리하며
+Communication - 고속의 통신망을 통하여 영상 전송하는
+System - 병원 전체의 통합적인 시스템
+• 방사선학적인 영상 진단장치를 통하여 진단한 영상을 디지털상태로 획득, 저장하고, 그 판독과 진료기록을 함께 각 단말기로 전송, 검색하는데 필요한 기능을 통합적으로 처리하는 디지털 의료영상저장 전송시스템. 영상 자체를 저장, 불러내서 분석하고, 넘긴다.
+PACS에 archiving 되는 data의 형태는 DICOM이고, 확장자명은 .dcm이다.
+한 병원에서 찍은 CT를 다른 병원에서 보려면 CD를 구워서 가져가는데 이때 CD 형식은 DICOM, 이를 읽으려면 DICOM viewer 가 필요하다.
+DICOM system자체는 여러 병원에서 호환되지만 서로 다른 회사의 DICOM viewer 를 쓸 경우 CD가 잘 읽히지 않고 로딩이 오래걸리는 문제가 발생하기도 한다.
+9p: PACS에 Archive 될 때는 찍어낸 영상의 file 형식이 중요. comparable해야 함.
+MRI 형식, 기계형식, CT에서 나온 형식... 각각의 방식을 modality라고 하는데
+이것들을 통일화 시켜야 함→이것이 바로 DICOM
+PACS는 EMR의 한 형태이다. 영상기반 소프트웨어가 PACS. 데이터는 archive에서 온다. archive 안의 데이터는 modality에서 DICOM형식으로 온다. 저장도 DICOM으로 저장된다.
+(15년도 설명)
+• EMR과 연동이 가능하며 저장, 가공, 통신되는 RIS의 형태. 모든 사진, 영상 등을 디지털화 함.
+해당영상을 통해 직접적으로 영상에 나타난 내용을 data화 하고 분석할 수 있음
+(ex 병변의 크기, 위치, 변화등)
+• 서로 다른 병원의 영상이 DICOM형식으로 저장이 되어야 다른 병원의 PACS 시스템에서도 볼 수 있다. 다시 말해 전세계 병원의 PACS시스템에서 저장되는 데이터는 DICOM형식으로 저장되어야 한다. (PACS의 확장자명은 .dcm)
+<2023>
+다음은 어떤 시스템에 대한 정의인지 고르시오.
+05
+의료 영상을 디지털 형태로 취득하고 획득한 영상을 저장, 관리하며 고속의 통신망을 통하여 영상을 전송하는 병원 전체의 통합적인 시스템
+① CPOE (Computer physician order entry)
+② EHR (Electronic Health Records)
+③ LIS (Laboratory Information System)
+④ PACS (Picture Archiving and Communication System)
+⑤ ADM (Automated Dispensing Machines)
+PACS (의료영상 저장 전송 시스템)의 정의입니다. 여러 의료영상들을 공유, 저장하기 위해 도입되었다고 합니다.
+2023 01번 학습부
+◎ Picture archiving and communication system (PACS) 21,22ま
+↑위 사진은 골연령을 자동으로 측정해주는 AI system
+: AI로 수만장의 사건을 training 시켜서 가장 비슷한 사진을 클릭하면 알아서 해석해줌 RIS와 EMR의 storage의 한계를 극복한 것이 PACS
+의료영상 저장 전송 시스템 11,12ま 여러 의료영상들을 공유도 하고 저장도 하기 위해서 도입됨 • 정의 : 의료영상을 디지털로 획득 후 고속의 전산망을 이용하여 전송하고 디지털 데이터로 의료영상을 저장하며 의료진들이 기존의 필름과 뷰박스 대신에 컴퓨터를 이용하여 의료 영상을 조회, 검색, 판독 가능 => 환자 진료 보조 획기적인 개선
+Picture - 의료 영상을 디지털 형태로 취득하고
+Archiving - 획득한 영상을 저장, 관리하며
+Communication - 고속의 통신망을 통하여 영상전송하는
+System - 병원 전체의 통합적인 시스템
+• 방사선학적인 영상 진단장치를 통하여 진단한 영상을 디지털상태로 획득, 저장하고, 그 판독과 진료기록을 함께 각 단말기로 전송, 검색하는데 필요한 기능을 통합적으로 처리하는 디지털 의료영상저장 전송시스템. 영상 자체를 저장, 불러내서 분석하고, 넘긴다.
+① PACS Services 23) 와닿지 않으니까 그냥 넘어가요~
+Ÿ Query/Retrieve
+Ÿ Modality worklist
+- Enables a piece of imaging equipment (a modality) to obtain details of patients and scheduledexaminations electronically
+Ÿ Modality performed procedure step
+Ÿ Printing
+Ÿ Off-line media (DICOM files)
+-file extension (.dcm)
+② Four major compnents of PACS 王Pま22,23pま 4가지 중요한 component
+• The imaging modalities - such as CT and MRI
+CT나 MRI같은 영상기구
+• A secured network for the transmission of patient information
+기계자체의 데이터를 다른 곳으로 옮길 수 있도록 하는 네트워크 (이 때, 데이터의 보안 이 필요하다“)
+• Workstations for interpreting and reviewing images
+영상이 modalities에 찍혀서 서버로 넘어오면 분할해주는 곳.
+판독자가 interpreting 하는 곳과 user가 사용하는 곳이 따로 존재
+• Archives for the storage and retrieval of images and reports
+정보가 저장되고 분할되는 기록보관소(아카이브)
+③ Types of images : Dicom 뒤에 들어가며, 어떤 Modality 인지 파악 가능
+약자만 봐도 그 영상이 어떤 영상인지 알 수가 있음
+CT, MRI 뿐만이 아니라 echocardiography, microscopy
+뭐든 다 들어갈 수 있다. 그렇지만 비용이 좀 더 발생한다.
+④ Four main uses of PACS (PACS의 주 용도)22pま cf) EMR, CPOE가 chart를 대체
+• Hard copy replacement 13Pま
+- Such as film archives : 과거의 필름을 대체한다. (옛날에는 환자 필름을 저장하는데 애를 먹었다.)
+• Remote access : 다른 곳에서 볼 수 있다.
+옛날에 필름 쓸 때는 잃어버리면 답이 없었지만 요즘은 data를 잃어버릴 일이 없음 • Electronic image integration platform
+- Interfacing with HIS, EMR, RIS :의료정보시스템으로 통합관리 가능
+• Radiology Workflow management
+⑤ Architecture of PACS
+⑥ Web-based interfaces of PACS (‘이런 게 있다’ 정도)
+• VPN(Virtual private network)이나 SSL(Secure sockets layer)을 이용하여 병원이 아닌 곳에 서도
+PACS를 열람할 수 있다.
+• 화상 원격진료에 사용된다.
+보안이 문제다... convenience와 연관돼있음.
+명찰을 리더기에 넣어야만 처방 가능 or 지문으로 확인 후 처방...
+둘 다 잃어버리거나 지문손상 시 다른 처방 방도가 없음
+사원증으로 할지 생체인식으로 할지 고민이 많음
+pf) 데이터가 쌓이면 쌓일수록 느려질 수밖에 없어서 클라우드 서비스를 사용한다. 이번에 시범적으로 네이버를 이용함
+련 기출
+15 PACS는 무엇의 약자인가?
+① Picture Architecture and Communication System
+② Picture Archiving and Communication System
+③ Picture Archiving and Computer System
+④ Picture Architecture and Computer System
+⑤ Physics and Astronomy Classification Scheme
+11,12,19,20,21년도 기출 동일
+10 정중화p
+PACS는 무엇의 약자인가?
+① Picture Architecture and Communication System
+② Picture Archiving and Communication System
+③ Picture Archiving and Computer System
+④ Picture Architecture and Computer System
+⑤ Physics and Astronomy Classification Scheme
+23. 다음 예시 를 보고, 용어의 개념 연결이 옳은 것을 고르시오.
+23
+조선대학교 정문 사거리에 설치된 교통신호등 중에서 정문에서 동구청 방향으로의 신호등에서 발생되는 빨강신호의 Raw값은 Red, 192.234 235.245.678 이다. ① Information - Red, 192.234.235.245.678
+② Data- 조선대 정문에서 직진하던 운전자의 눈에 빨간 신호가 인지되었다.
+③ Knowledge- 조선대 정문에서 동구청 방향으로 직진 신호가 빨간색이다.
+④ Wisdom - 이 방향으로 차량을 운행중인 운전자는 차를 멈춰야 한다.
+⑤ Knowhow - 주황색에서 적색으로 바뀌는 것을 보고 차를 빠르게 운행하여 통과한다.
+1) Data
+2) information
+3) information
+4) wisdom
+5) wisdom
+입니다.
+● Data information knowledge ‘Wisdom Pyramid’
+Data → Information → knowledge → wisdom
+p : Data에서 유용한 정보를 뽑아내서 구조화 시키면 information(정보).
+Information에 의미를 부여하면서 인사이트를 주면 Knowlege(지식).
+Knowlege를 토대로 배워 나가면 Wisdom(지혜). 과 같은 단계로 진행될 수 있음
+데이터 단계의 예시를 읽어주셨습니다.
+예시) (가공되지 않은 원본) 데이터: 환자의 CBC의 각 값이 얼마인지 정보: 위 데이터를 정제 및 가공하여 CBC에서 값이 얼마가 나오니까 anemia 라고 규정. 지식: anemia의 원인이 무엇일지 찾아보는 것.
+지혜: 지식을 토대로 다른 환자에도 적용시켜 봄.
+이러한 과정을 컴퓨터도 하게끔 하는 것. 이렇게 되도록 데이터 사이언스중 하나의 방법인 데이터
+마이닝을 이용.
+EHR의 효과에 대한 기출만 있었는데 포함되는 정보에 대한 문제는 처음 출제되었습니다. EHR은 환자의 의료정보, 의무기록에 대한 내용이므로 병동 화장실에 관한 정보는 포함되지 않습니다.
+4) EHR (EMR을 포함하는 개념) OCS와는 다른 data 22pま22ま ∙Electronic patient record (EPR) 의료정보
+∙A systematic collection of electronic health
+information about individual patients or populations
+<Data> 의무기록에 포함되어야 하는 것들, 우리나라와 같이 3분 진료에 이걸 다 물어보긴 어렵다-Demographics 21Pま
+-Medical history
+-Medications and allergies
+-Immunization status
+-Laboratory test results
+-Radiology images
+-Billing information 보험이냐 아니냐
+최근에는 병원마다 환자를 인식하는 방법을 구축했는데, 지문부터 망막까지... 생체인식 방식이 다 다름
+OCS는 처방 data. EMR과 다르다. 요즘은 OCS와 EMR이 하이브리드로 많이 되어있다.
+크게는 Health Record지만 특히 병원/의료기관에
+서 사용하는 걸 EMR이라고 부른다
+(왼쪽) 칸마다 클릭하는 시스템으로 데이터 입력 (오른쪽) 그림처럼 처방전에 그림을 그릴 수 있다...
+① Advantages of EHR 19,21,22ま 22pま
+∙Reduction of cost
+∙Improve quality of care
+∙Promote evidence-based medicin
+-> eCRF(electronic Case Record Forms)->알아두면 좋은단어 21Pま
+환자마다 하나씩 case 정리
+∙Record keeping and mobility 요즘은 한 환자에 여러 의료진이 돌아가면서 진료하는 체제 ; 기록만이 인계가능하기 때문에 이를 정확하고 모두가 알아들을 수 있도록 인계하는 것이 중 요하다
+왕마입니다. 영상기구들은 imaging modalities라고 합니다.
+② Four major compnents of PACS 王Pま22,23pま 4가지 중요한 component
+• The imaging modalities - such as CT and MRI
+CT나 MRI같은 영상기구
+• A secured network for the transmission of patient information
+기계자체의 데이터를 다른 곳으로 옮길 수 있도록 하는 네트워크 (이 때, 데이터의 보안 이 필요하다“)
+• Workstations for interpreting and reviewing images
+영상이 modalities에 찍혀서 서버로 넘어오면 분할해주는 곳.
+판독자가 interpreting 하는 곳과 user가 사용하는 곳이 따로 존재
+• Archives for the storage and retrieval of images and reports
+정보가 저장되고 분할되는 기록보관소(아카이브)
+life log date는 wearabe device에서 오는 모든 신호를 의미합니다.
+3. 라이프로그 데이터 Lifelog data: wearable device에서 오는 모든 신호
+ex) connected 된 자동 혈압계, 혈당측정기, PPG(photoplethysmography, 광용적 맥파 측정), 워치 등..
+=> IT가 healthcare를 만나면 잠재력이 무궁무진하다. 라이프로그 데이터의 양도 증가할 것.
+현 시점에서 의료정보학 : 전자차트, 전자처방, 전자 이미지, medical laboratory data에만 국한된 것이 아닌 공공 의료 데이터, 바이오빅데이터, 라이프로그 데이터 등을 포괄하는 정보를 다루는 학문
+<2022>
+11 다음 중 EMR의 효과가 아닌 것은?
+① 비용절감의 효과
+② 데이터에 대한 접근성의 향상
+③ 의사의 연구수준의 향상(eCRF와의연계 등)
+④ 환자 재원 기간의 증가
+⑤ 자료의 공유 및 의사 소통 량의 증가
+마찬가지로 王ま입

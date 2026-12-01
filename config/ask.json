@@ -1,0 +1,4 @@
+{
+ "worker": "",
+ "note": "학습부 Q&A Worker 주소(cloudflare/README.md). 비어 있으면 사이트는 학습부 구절 검색만 한다."
+}

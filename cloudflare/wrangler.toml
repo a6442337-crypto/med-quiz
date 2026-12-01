@@ -1,0 +1,13 @@
+name = "med-quiz-ask"
+main = "ask-worker.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+SITE = "https://a6442337-crypto.github.io/med-quiz"
+ALLOW_ORIGIN = "https://a6442337-crypto.github.io"
+# 모델을 바꾸고 싶으면 여기서 (무료 모델 이름은 제공사 사정으로 바뀔 수 있음)
+GEMINI_MODEL = "gemini-2.5-flash"
+GROQ_MODEL = "llama-3.3-70b-versatile"
+OPENROUTER_MODEL = "meta-llama/llama-3.3-70b-instruct:free"
+
+# 비밀값은 여기 적지 말고: npx wrangler secret put GEMINI_KEY  (GROQ_KEY · OPENROUTER_KEY 도 같은 방법, 선택)

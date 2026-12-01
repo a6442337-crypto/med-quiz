@@ -10,6 +10,7 @@ import re, argparse, html, json, pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R, load_config, jload
 import mock as mockplan
+import ask_index
 
 GEN_STUB = '/* 이 과목은 자동 생성 문항이 없습니다 */'
 
@@ -105,7 +106,9 @@ def build_subject(slug):
     tr = R / 'data' / slug / 'trends.json'  # 과목·교수님별 경향 분석 (선택, 페이지 맨 아래에 표시)
     trends = json.loads(tr.read_text()) if tr.exists() else None
     mock = mockplan.plan(slug, meta, qs)  # meta.mock이 있으면 모의시험 출제 계획(tools/mock.py)
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock},
+    na = ask_index.build(slug)  # 학습부 Q&A 색인(data/<slug>/ask/ → <slug>/ask/), 없으면 None
+    ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na} if na else None
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
@@ -129,7 +132,7 @@ def build_subject(slug):
             'verified': bool(meta.get('verified')), 'vlabel': label, 'vcount': vc, 'exam': meta.get('exam'), 'updated': meta.get('updated'),
             'pdf': f'{slug}/{pdf.name}' if pdf.exists() else None,
             'short': ns, 'missing_figs': {n: len(v) for n, v in missing_figs(past).items()},
-            'summary': f'{slug}/summary.html' if summary else None, 'mock': mock['total'] if mock else None,
+            'summary': f'{slug}/summary.html' if summary else None, 'mock': mock['total'] if mock else None, 'ask': na,
             'modes': {m: sum(1 for c in meta['ch'] if c['mode'] == m) for m in ('repeat', 'minor', 'major')}}
     # 홈 화면은 과목별 card.json을 읽는다 → 과목 PR끼리 index.html을 두고 충돌하지 않음
     (R / slug / 'card.json').write_text(json.dumps(card, ensure_ascii=False) + '\n')
@@ -148,6 +151,17 @@ def build_home():
     (R / 'index.html').write_text((R / 'src/home.html').read_text().replace('__DATA__', data))
 
 
+def build_ask_assets():
+    """학습부에 묻기: 브라우저 모듈을 assets/로, Worker 대시보드용 한 파일 번들을 cloudflare/로"""
+    (R / 'assets').mkdir(exist_ok=True)
+    core = (R / 'src/ask-core.js').read_text()
+    (R / 'assets/ask-core.js').write_text(core)
+    (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text())
+    w = (R / 'cloudflare/ask-worker.js').read_text()
+    w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')
+    (R / 'cloudflare/ask-worker.bundle.js').write_text('// 자동 생성(tools/build.py) — 대시보드에 붙여 넣는 한 파일 버전. 고칠 때는 ask-worker.js·src/ask-core.js를 고친다.\n' + w)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--pdf', nargs='*', help='PDF를 다시 만들 과목 slug (빈 값이면 전부)')
     a = ap.parse_args()
@@ -159,6 +173,7 @@ def main():
             subprocess.run([sys.executable, str(R / 'tools/pdf.py'), s], check=True)
     cards = [build_subject(s) for s in subjects()]
     build_home()
+    build_ask_assets()
     for c in cards:
         print(f"{c['slug']:8} 기출 {c['past']} · 변형 {c['var']} · {c['vlabel']} · PDF {'있음' if c['pdf'] else '없음'}")
 

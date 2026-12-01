@@ -1,10 +1,10 @@
 // 빌드 결과를 브라우저로 열어 오류가 없는지 확인한다.
 //   node tools/smoke.js            (저장소 루트에서; 임시 웹서버를 직접 띄움)
-// 홈 → 과목마다: 시작 → 첫 문항 선지 고르기 → 정답 확인 → 해설·북마크 → 마이노트 (주관식이 있으면 주관식도 한 문항) → 셀프 시험 제출 → (모의시험이 있으면 시험보기 탭에서 구성 검사·제출). 그림 누락 문항이 있으면 맨 아래 안내 확인. 콘솔 오류가 있으면 exit 1.
+// 홈 → 과목마다: (학습부 색인이 있으면 '학습부에 묻기' 구절 검색) 시작 → 첫 문항 선지 고르기 → 정답 확인 → 해설·북마크 → 마이노트 (주관식이 있으면 주관식도 한 문항) → 셀프 시험 제출 → (모의시험이 있으면 시험보기 탭에서 구성 검사·제출). 그림 누락 문항이 있으면 맨 아래 안내 확인. 콘솔 오류가 있으면 exit 1.
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const path=require('path');
 const root=path.resolve(__dirname,'..');
 const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';
- fs.readFile(path.join(root,p),(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'Content-Type':p.endsWith('.html')?'text/html; charset=utf-8':'application/octet-stream'});r.end(d)})}).listen(0);
+ fs.readFile(path.join(root,p),(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'Content-Type':p.endsWith('.html')?'text/html; charset=utf-8':p.endsWith('.js')?'text/javascript; charset=utf-8':p.endsWith('.json')?'application/json':'application/octet-stream'});r.end(d)})}).listen(0);
 (async()=>{const port=srv.address().port;const b=await chromium.launch();const pg=await b.newPage();const errs=[];
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
@@ -39,5 +39,9 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
    const tb=await pg.$$eval('#app .sheet table',t=>t.length);console.log(s,'요약자료',n,'명 · 표',tb,'개',bad.length?'그림 깨짐':'OK');if(!n)errs.push(s+' 요약자료 비어 있음');if(bad.length)errs.push(s+' 요약자료 그림 깨짐 '+bad);
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');}
+  if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 학습부에 묻기: Worker 없이도 구절 검색 결과가 나오는지 */
+   await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
+   const ok=await pg.waitForSelector('#askp .askp',{timeout:10000}).catch(()=>null);console.log(s,'학습부에 묻기',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
+   await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}
  await b.close();srv.close();if(errs.length){console.log('오류',errs);process.exit(1)}console.log('smoke OK',slugs.length,'과목')})();
