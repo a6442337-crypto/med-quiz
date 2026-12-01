@@ -251,7 +251,7 @@ b. 절단 부위 기준 변성 방향 (Anterograde vs. Retrograde degeneration)
 : 보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어주면 다시 연결된다.
 myelin도 다시 재생되어 기능 회복이 가능하다. wallerian degeneration 에서는 재생이 일어나고 세포가 죽는
 일은 많지 않다.
-하지만, 중간에 soft tissue가 게재되거나, hematoma와 같은 이유로 더 이상 진행하는데 어려움이 생기면 연결이 되지않고 증식만 하는데, 이때 종양처럼 큰 덩어리를 만들게 되고, 이를 traumatic neuroma라 한다. (학습부 9p 참고) 22Pま
+하지만, 중간에 soft tissue가 게재되거나, hematoma와 같은 이유로 더 이상 진행하는데 어려움이 생기면 연결이 되지않고 증식만 하는데, 이때 종양처럼 큰 덩어리를 만들게 되고, 이를 traumatic neuroma라 한다. ( 9p 참고) 22Pま
 ※ Axonal degeneration (Wallerian degeneration과 개념이 약간 다름) 15ま,17ま, 26Pま
 • 정의: 세포체의 대사 · 영양 상태가 극도로 나빠지면 Toxic material exposure or Anoxic environment 상황 등에 의해 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 신경 세포가 견디기 어려운 상태가 됨.
 → 이 때, Cell body를 최후까지 보전하기 위해 가장 먼 곳(원위부 말단)부터 차례대로 죽어 올라가며, 결국 마지막에는 신경 세포체(Cell body / Soma)까지 죽어버림. (신경말단부터 cell body쪽으로 죽어감)
@@ -801,3 +801,2762 @@ Amyloid precursor protein에는 α-, β-, γ-secretase의 cleavage site가 존�
 • 임상적 한계 : 이미 손상된 기억력을 정상으로 되돌리지는 못하며, 기억력 저하가 진행되는 속도를 유의미하게 늦추는 역할만 함.
 • 부작용 및 투여 전 필수 검사 (ApoE4 유전자 검사 & MRI) : 26Pま
 – 주요 부작용(ARIA
+)으로 심각한 뇌부종(Cerebral edema)및 미세출혈(Microbleed → 대뇌 피질 Hemosiderosis 침착)이 발생할 수 있으며, 심한 경우 사망에 이를 수 있음.
+– 특히 ApoE epsilon4 양성(Positive)인 환자는 뇌부종(Cerebral edema) 발생 위험이 매우 높으므로 투여 전 반드시 ApoE 유전자 검사를 시행해야 하며, 양성일 경우 투여를 피하는 것이 권고됨.
+– 투여 전 및 치료 중 부작용 모니터링을 위해 여러 차례 MRI등 정밀 검사가 필수적이며, 약값(18개월 기준 약 4~5천만 원)과 검사비 모두 비급여(100% 본인 부담)임.
+② role of tau 19Pま25Pま
+◆ Tau : axon 에 존재하는 microtubule-associated protein
+◆ Tangle : AD 의 tangle 은 somatic-dendritic distribution → 인산화
+→ microtubule 에 결합능 상실(microtubule disassembly)
+neurofibrillary tangle을 가지고 있는 세포는 정상적인 기능을 할 수 없고, 결국 죽게 된다.
+③ other genetic risk factors
+: apolipoprotein E (ApoE) allele ε4 (19번 염색체) →　Aβ generation and deposition 촉진
+ApoE epsilon4(ApoE4)대립유전자를 가진 경우 아밀로이드 축적에 훨씬 취약함
+④ role of inflammation
+: Aβ → microglia , astrocyte 로부터 염증반응 유발 → damage 초래
+Aβ 침착 자체가 염증(Inflammation)을 유발하여 이차적인 신경 손상에 기여함.
+⑤ basis for cognitive impairment
+<Dementia의 중증도와 상관관계가 있는 Factor들> 21ま
+– 높을수록(↑) 심각 :
+① Neurofibrillary tangle의 양
+② Amyloid burden (Aβ 축적량)
+– 낮을수록(↓) 심각 :
+③ Choline acetyltransferase (ChAT)활성 감소
+④ 신경세포의 Synaptophysin면역반응성(synapse 밀도) 감소
+⑥ biomarkers (예방이 불가능하기 때문에 early detection으로 질병 진행속도 늦춤) 15P, 17P, 18Pま
+• 아밀로이드 PET-MRI (Florbetaben / 18F-labeled amyloid binding compound, 과거 Pittsburgh compound):
+- 방사성 의약품을 주사한 뒤 MRI와 영상을 융합(Merge)하여 밝기(섭취 정도)와 위치로 아밀로이드 축적을 확인함. 단, 영상에서 명확히 보일 때는 이미 병이 상당히 진행된 상태임.
+• 뇌척수액(CSF) 정량 분석 (Lumbar puncture): 브레인 이미징보다 훨씬 이른 시기에 조기 진단(Early detection)할 수 있는 핵심 바이오마커 검사로, CSF 내 Aβ peptide 농도가 유의하게 감소(↓)해 있을 때 알츠하이머병 진단에 결정적 도움을 받음. 20ま22/23/25/26Pま
+26검) 가장 일찍 진단할 수 있다.
++ increased phosphorylated tau (CSF)
+→ preclinical detection
+→ pharmacologic trials
+CSF에서 Aβ peptiderk 줄어드네 좋은건가? → 아님
+: 그 이유는 Aβ peptide가 monomer 형태로 남아 있지 못하고, 서로 응집되어 oligomer 형태로 변해
+뇌 내에 침착되기 때문입니다.
+즉, Aβ가 뇌에 쌓이면서 CSF 내에 남아 있는 monomer가 줄어드는 것처럼 보이는 것입니다.
+또 다른 해석으로는, CSF 내에 존재하던 Aβ monomer가 substrate로 소비되어 결국 뇌 조직 내
+amyloid 형성에 사용되기 때문에 CSF 내 농도가 감소한다고도 설명할 수 있습니다.
+→ 결국 CSF 농도는 감소하지만 뇌 침착은 오히려 증가한다.
+26) Lumbar puncture로 CSF 내 Aβ peptide를 정량 분석하는 것은 brain imaging보다 훨씬 이른 시기에 조기 진단할 수 있는 중요한 바이오마커임.
+⓻ 임상 양상 - Gross
+- cortical atrophy : 넓적한 리본모양
+- 정상 뇌 무게 1300g 정도에서 800g~900g 정도로 줄고 심한 atrophy
+- gyrus sulcus flattening, cortical ribbon 얇아짐,
+compensatory hydrocephalus
+→ ventricle은 넓어지고, cortex는 줄어듦
+(4) Degenerative disease, motor neurons 강의안 중 밑줄만 언급하셨습니다
+26) UMN만, LMN만, 혹은 UMN & LMN이 연결되어 동시에 침범되는 뉴런의 선택성(selectivity)을 보임.
+① Upper motor neuron과 Low motor neuron의 종류와 발생하는 질병 UMN, LMN 구별해서 설명가능
+· Upper motor neuron disease → Amyotrophic lateral sclerosis (ALS) : 주로 corticospinal tracts을 침범
+- cerebral motor cortex
+- internal capsule
+- brain stem
+- corticospinal tract
+; corticospinal tracts의 atrophy, pallor (myelin과 axon의 소실)
+· lower motor neuron disease → Amyotrophic lateral sclerosis (ALS) : 주로 anterior motor horn cell을 침범
+- spinal anterior horn cell
+- cranial motor nuclei
+; muscular atrophy
+; spinal cord의 anterior root (spinal anterior horn cell) : gray discoloration, atrophy
+(myelin과 axon의 소실, spinal anterior horn cell의 감소)
+② site of degenerations in the spinal cord - 특정 부위 병변이 어떤 질환을 일으키는지 상기하세요
+1. dorsal column
+· subacute combined degeneration
+· Friedreich`s ataxia ま
+· tabes dorsalis (p19)
+2. anterior motor horn cells - LMN
+· motor neuron disease,
+· spino muscular atrophy ま
+3. Lateral cortico-spinal tracts
+· motor neuron disease ex) AML(루게릭)
+· subacute combined degeneration
+· Friedreich`s ataxia
+4. ventral cortico-spinal tracts
+· motor neuron disease
+5. spinocerebellar tracts
+· Friedreich`s ataxia
+(5) Degenerative disease affecting motor neurons
+① Amyotrophic lateral sclerosis (ALS)ま20Pま20ま21ま22ま23ま25ま =LouGehrig disease 루게릭병
+미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+- Autosomal Dominant trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 동시에 침범함
+→ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract 침범 = Upper motor neuron dz.
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : lat. corticospinal tract 침범, hyper-reflexia (lateral sclerosis - 측삭경화증)
+ant. horn cell의 소실로 인해 ant. horn이 shrinkage되고 atrophy 발생
+뒤의 신경보다 앞의 신경이 더 얇고 atrophy 일어났음을 확인해볼 수 있다.
+(ant. horn을 침범했다는 증거)
+<근생검 소견>
+·grouped atrophy
+·small angulated fiber
+·collateral sprouting→fiber type grouping(Re-innervation)
+- grouped atrophy일어난 모습.
+small angulated fiber
+- 시간이 지나면 나머지 정상 부분들도
+atrophy 일어남
+※ 임상소견: 구강 · 인두 근육 손상으로 침을 흘리고, 손 근육 손상으로 물건을 자꾸 떨어뜨리는 소견을 보임.
+- 대표적 사례로 물리학자 스티븐 호킹(Stephen Hawking)이 있으며, 진행 양상이 드라마틱하게 나타날 수 있음.
+1. 입을 다무는 근육조차 위축되어 침을 계속 흘리고
+2. 혀도 심하게 위축되어 음식물을 삼키는데 장애가 있고 발음도 불편해진다.
+3. 초기증상으로 물건을 자꾸 놓치고 깨고 떨어뜨린다. (못 걷는 것보다 이 증상이 먼저 발현)
+※ 핵심 분자병리 기전 — TDP-43 단백질 이상 축적 26NEW
+• 정상 기능 :
+– TDP-43은 원래 세포핵(Nucleus) 내부에 존재하는 정상 단백질로, 특히 RNA 스플라이싱(RNA splicing)을 담당하는 중요한 역할을 함.
+• ALS에서의 병변 :
+– ALS 환자에서는 핵 안에 있어야 할 TDP-43이 핵 밖으로 터져 나와 세포질(Cytoplasm)이나 축삭질(Axoplasm) 쪽에 응집체(Aggregate) 형태로 축적됨.
+• 치료제 개발 동향 :
+– 이 기전이 밝혀짐에 따라 TDP-43의 핵 밖 유출 및 응집을 차단하는 표적 치료제 임상 시험(Trial)이 진행 중이며, 고가의 신약으로 출시가 전망됨.
+2) Demyelination disease 17Pま23Pま
+- selective myelin loss
+- axon은 정상.26Pま
+- viral infection으로 인한 → abnormal immune response ?
+26) 주로 면역 반응(Immune response)의 이상으로 초래되며, 바이러스 감염(Viral infection) 등 다른 이차적 원인에 의해 탈수초화가 일어난 경우는 고유한 의미의 'Demyelinating disease' 범주에 넣지 않음.
+예외: 1) axon, cell body 파괴 후 myelin이 이차적으로 파괴되는 경우. (주종관계로 당연히 되니까)
+2) myelin의 선천성 대사이상 : leukodystrophy
+3) slow virus(jc virus) disease : (PML ?) 20Pま
+(1) Multiple sclerosis 20ま25Pま
+- 원인
+ⅰ) Auto-immunity
+: MS plaques 내 및 주변에 만성염증세포 (MS plaque 안에 CD4+ cell, CD8+ T cell, macrophage가 다글다글 모여 있음) 출현
+→ IFN-γ분비 → macrophage 활성화 → demyelination
+ⅱ) 유전 + 환경적 요인
+- incidence : m/c demyelinating disease 언급X
+- 미국 : 1/1000 (유럽 및 온대지방에 호발, 동양은 드물다)
+- HLA-DR2 antigen이 있는 사람에게 호발 : 유전적 소인과 환경적 요인이 모두 작용했을 것으로 예측한다.
+- M:F = 1:2
+- Age 20~40세 시작 언급X
+- White matter lesion: Oligodendrocyte가 주로 존재함.
+※ 핵심 병태생리 (White matter lesion) :
+– CNS에서 수초를 생성하는 Oligodendrocyte의 문제로 선택적인 수초 소실(Selective myelin loss)이 발생하는 백질 병변(White matter lesion)임.
+– 핵심 감별점 : Axon은 그대로 살아 있고(보존), 오직 Myelin만 선택적으로 사라짐. 26Pま
+- 임상증상
+> 오랜 기간 동안 재발과 회복 반복 (좋아지진 않음) 언급X
+> unilateral visual impairment (optic neuritis) : 초기증상으로 흔함
+> 감각이상, 운동장애, 방광증상, 안구진탕
+> 대뇌와 척수의 탈수초화 → 양측하지마비, 정신장애초래
+> 26Pま(특히나 진단에 도움이 되는소견이라고 하심)CSF : γ-grobulin 상승(Oligoclonal bands pattern), moderate pleocytosis (염증세포)
+-주로 ant. horn과 post. horn 주변의 periventricular space를 포함해서 이러한 sclerotic change가 관찰된다.
+-정상이라면 이 부위가 myelin 때문에 전부 white로 보여야한다.
+-demylination이 일어나 하얀색이 사라지고 음영이 달라지게 된다.
+Myelin stain (LFB stain)
+: 특히 periventricular region 중심으로 병변이 확산되는 양상이 보인다.
+- neruon 손상 X (axon은 정상)
+myelin 손상 O (glial cell이 있다.)
+abnormal한 경우는 CSF에서 oligoclonal bands가 나타난다. (plasma X)
+검사실적으로 자주 출제되는 단골 문제 중 하나가, MS(Multiple Sclerosis) 환자에서 보이는 특징적인 검사 소견을 보고 이 질환을 추론할 수 있느냐 하는 부분입니다.
+※ 다발성 경화증(MS) 진단 검사 소견 (전기영동 & CSF) 26Pま
+→ 검사 방법: 혈청(Serum)과 뇌척수액(CSF)을 반드시 동시에 로딩하여 비교
+• 진단 소견 (MS 부합):
+- CSF 특이적 Oligoclonal bands확인 (gamma-globulin 영역 상승,혈청에는 없음)
+- CSF 내 염증세포 증가(Pleocytosis)
+반대로, 두 시료 모두 같은 밴드 패턴을 보이면 비특이적일 수 있습니다
+※ LFB 염색 및 병변 내 구성요소 변화
+• 유지 (변화 없음): Axon(그대로 보존됨 — Degenerative disease와의 핵심 감별점)
+• 감소 (↓):
+- Myelin(선택적 소실 → LFB stain 시 하얗게/창백하게 보임)
+- Oligodendrocyte(수초 생성 세포 소실)
+• 증가 (↑) — 특히 혈관 주변(Perivascular)에 밀집:
+- Macrophage (Foamy macrophage):탈수초화된 myelin을 탐식해 뚱뚱해진 형태로 다수 출현
+- Lymphocyte(CD4+T cell, CD8+T cell 등)
+- Astrocyte: 줄어드는 것이 아니라 오히려 증가함 (함정 주의)
+<수업 중 형성평가> 스킵하셨습니다.
+정답: 4
+plexiform neurofibroma(NF1)가 발병한 부위에 방사선 치료 등의 강력한 자극이 발생하면
+malignant transformation 되어 MPNST가 된다.
+(2) Familial tumor syndrome
+a. Neurofibromatosis type1 (NF1) (22p와 동일한 내용)
+① Neurofibroma의 특징
+- Autosomal Dominant trait
+- 신경계 : neurofibroma(두둘두둘), optic nerve glioma <plexiform neurofibroma>
+- 눈 : pigmented nodules of the iris (Lisch nodules)
+- 피부 : cafe au lait spots of california.(우유+커피 색의 pigment) 비교적 매끈한 border 19Pま
+→ 사춘기 전: 5mm 이상 6개 이상.
+성인: 15mm 이상 6개 이상이면 cafe au lait spot이 NF1의 진단에 합당하다고 판단한다.
+- plexiform neurofibroma의 경우 malignant transformation 경향 증가 (5~13%)
+<cafe au lait spots of california>
+- cafe au lait spot이 california 해안처럼 말끔하게 보임
+→ NF type. 여러 개 있으면 neurofibromatosis
+- 만약 너덜너덜하게 보이면 McCune-Albright syndrome
+b. Neurofibromatosis type 2
+- Autosomal Dominant trait
+- bilateral VIII nerve schwannomas, multiple meningiomas가 흔함
+- glioma (ependymoma of spinal cord)
+c. Tuberous sclerosis complex (CNS의 corical tuber) → Epiloia
+- Autosomal Dominant trait
+- hamartomas in CNS - cortical tubers, subependymal hamartomas
+(hamartoma : 정상적으로 있는 조직인데 비정상적으로 양적 팽창한 것을 일컬음)
+- 기타 장기 : renal angiomyolipomas (AML, 밀접한 관련이 있음),
+retinal glial hamartomas, pulmonary and cardiac myomas
+- 각종 장기의 낭종 (pancreas, kidney 등의 cyst)
+- Epiloia(tuberous sclerosis의 symptom complex) : epilepsy, low mentality, angiofibroma
+- 위 3가지가 주로 combination 된다.
+- 왼쪽 : 편평한 부위가 관찰(cortical tuber)
+- 오른쪽 : hamartoma 때문에 cortex의 두께가 달라짐 (cortical ribbon이 cortex 끝까지 가야하는데 중간에
+끊김)
+- subependymal nodule
+; candle guttering (초에 촛농이 흘러내린 듯)
+- cortical hamartoma가 주변의 정상적인 soft cortex에 비하여 단단 → tubers
+- 피질의 hamartoma와 유사한 양상을 보이는 병변이 subependymal nodules로 ventricular surface 직하부에 나타나 ventricular system 내로 multiple droplike mess로 bulge
+- “candle guttering" : 양초 주변으로 촛농이 흐르는 것과 같은 모양, 이 부위에서 subependymal giant cell astrocytoma 발생
+④ Von Hippel-lindau disease (작년에는 수업안하신 부분이긴한데 올해 5초정도 읽으셨습니다.)
+- Autosomal Dominant trait
+- capillary hemangioblastoma (cerebellum, retina, brain stem, spinal cord)
+- 낭종 (간, 췌장)
+- renal cell carcinoma 발생 증가
+< 2025 >
+46
+Wallerian degeneration에 대한 설명으로 옳은 것은 무엇인가?
+① 손상된 신경축삭(axon)의 세포체(cell body)에서 변성이 먼저 시작된다.
+② 말초신경보다 중추신경에서 더 효과적으로 재생이 일어난다.
+③ 손상 부위의 원위부(distal part) 축삭과 수초가 파괴된다.
+④ 신경세포가 손상되면 바로 세포사멸(apoptosis)이 일어난다.
+⑤ Wallerian degeneration은 감각신경에서만 일어나는 특이적 현상이다.
+지금까지는 wallerian degeneration이 정답인 문제가 기출로 많이 나왔던 것 같은데 이번에는 wallerian degeneration에 대한 걸 물어보셨습니다.
+1. Wallerian degeneration의 경우 세포체가 아닌 축삭의 원위부에서 시작됩니다.
+2. 말초신경은 schwann cell이 있어서 중추신경보다 재생이 잘 일어납니다.
+3. 정답입니다.
+4. 세포체 자체가 죽는건 retrograde degeneration입니다.
+5. wallerian degeneration의 경우 감각, 자율, 운동신경을 가리지 않고 축삭이 끊긴 모든 병변에서 일어나는 현상입니다.
+(3) Wallerian degeneration (→ axonal injury, anterograde degeneration) 12ま19Pま20ま21Pま23ま25Pま
+① Wallerian degeneration의 정의 20ま
+: 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화.
+(반대방향으로도 최소 한칸의 랑비에 결절까지는 죽어간다.)
+- 산업형장이나 여러 생활환경에서 팔, 다리의 peripheral n.의 trunk가 예리한 칼 등에 의해 완전히 transection 되었거나, 중장비, 프레스 등에 의해 작업자가 완전히 crushing injury받게 된 다음 나타나는 대표적인 소견.
+② Wellerian degeneration의 진행 과정 21ま
+a. 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성된다.
+- Anterograde degeneration
+: 랑비에르 결절 부위에 절단이 일어났을 경우, 절단 부위에서 Synapse 방향으로 퇴행성 변화가
+발생한다. axon과 이를 감싸던 Schwann cell이 함께 소실된다.
+b. - Dying back;
+: Myelin 중간에서 절단이 일어났을 경우, 해당 부위에서 Cell body 쪽으로 Retrograde 변성이 일어나 절단된 Myelin이 소실되고 나면 다시 Synapse 방향으로 퇴행성 변화가 발생하는 현상.
+근위(proximal)에서는 절단 부위에서 가장 가까운 Ranvier node까지 소실된다.
+c. Central chromatolysis
+: 제일 먼저, Cell body에 Swelling이 일어나고, 중앙에 위치하던 핵이 주변부로 이동하여 숨어버리며,
+세포질에 Diffuse하게 분포되어 있던 Nissl body(RNA substance)는 Peripheral로 이동한다.
+- 핵과 nissl body가 가장자리로 밀려나 가운데가 텅 비어있는 듯한 모습을 보인다.
+cf) normal : 핵이 가운데 있고 그 주위에 Nissl substance(RNA 풍부)가 존재하고 있는 상황.
+③ Wellerian degeneration의 특징
+: 보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어주면 다시 연결된다.
+myelin도 다시 재생되어 기능 회복이 가능하다. wallerian degeneration 에서는 재생이 일어나고 세포가 죽는
+일은 많지 않다.
+하지만, 중간에 soft tissue가 게재되거나, hematoma와 같은 이유로 더 이상 진행하는데 어려움이 생기면 연결이 되지않고 증식만 하는데, 이때 종양처럼 큰 덩어리를 만들게 되고, 이를 traumatic neuroma라 한다. ( 9p 참고) 22Pま
+(4) Axonal degeneration (Wallerian degeneration과 개념이 약간 다름) 15ま,17ま
+① Axonal degeneration의 정의
+: Toxic material exposure or Anoxic environment 상황 등에 의해 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 신경 세포가
+견디기 어려운 상태가 된다. 이 때, Cell body를 최후까지 보전하기 위해 먼저 축삭변성(axonal
+degeneration)이 일어나는 경우를 말한다.
+Wallerian degeneration과는 달리 퇴행성 변화의 근원이 neuron에 있다.
+(신경말단부터 cell body쪽으로 죽어갑니다.)
+<Wallerian degeneration 소견들>
+① axon은 일정한 lead pattern을 보이며 정상 신경들은 온전한 검은색 줄이다. 주변부에서 점차 변성이 진행되는 모습이 관찰되며. P0 fiber를 보면 변화가 뚜렷하다. 변성이 진행된 곳은 끊긴 지점부터 말단으로 쭉 이어지는 곳에 beaded pattern으로 axon이 보임. (anterograde하게 죽음)
+② Toluidine blue 염색시 소화물질이 보인다. axon이 끊긴 부분에서 macrophage가 debris를 잡아먹어서 텅 비어 보이는 모습.
+③ macrophage의 phagocytosis에 의해 myelin이 분해되는 소견이 보이며, axon이 절단되면 주변에 염증반응이 동반되어 염증세포들이 myelin을 소화, 제거한다. myelin이 macrophage에 의해 잡아먹히거나 스스로 degeneration 되어 없어지는 myelin digestion chamber가 관찰된다.
+distal부위의 axon이 연속적으로 사멸하는 현상
+<Axonal degeneration>
+: Cell body 자체가 안 좋으면 세포체의 기능저하로 인해 말단부로의 영양공급이 차단되며,
+신경 말단부터 퇴행이 시작되어 근위부로 진행된다.
+① Dying back 말단부터 말라서 죽음
+: neuron 자체가 상해버렸기 때문에 cell body가 목숨 부지하기 힘든 상황. neuron은 시냅스 부위부터 Cell
+body 방향으로 죽어간다.
+② axonal degeneration은 reunion 불가능.
+③ myelin이 하나씩 사라져가는 모습
+몸퉁이만 살리려는 과정으로 Wallerian degeneration과 구분해야한다.
+: Axonal degeration에서 dying back이 일어난 경우, 세 개의 근섬유가 부모신경을 잃는 형태로 표현하였다.
+<traumatic neuroma> :신경줄기가 절단되면 proximal 부위에서 약 48시간 이내에 새로운 axon sprout를 형성하며, 이상적인 조건에서는 하루에 약 2mm씩 성장한다. 그러나 손상부위가 막혀있거나 길이 막힌 경우, 자라나던 axon이 더 이상 진행하지 못하고 말단에 덩어리를 형성하여 hypertrophic mass를 만든다. 이러한 병변은 traumatic neuroma라 하며, 절단된 신경의 distal 부위에서 흔히 관찰된다. 임상적으로는 의족 착용 시 압박 부위의 통증을 유발할 수 있으며 이 경우 debulking 수술이 필요하다.
+:cell이 각성되고 말단 axon이 여러 방향으로 sprout. 최선의 상황은 끊긴 자리가 다시 연결되는 것이지만 amputation 한 상황처럼 연결이 실패하면 뭉쳐서 큰 덩어리를 형성하고 끝냄. 22,23Pま
+<Wallerian degeneration VS Axonal degeneration> 20Pま
+Wallerian degeneration
+axonal degeneration
+발생 기전
+말초신경 절단
+neuron의 대사 이상
+Degeneration의 주된 방향
+Anterograde
+Retrograde
+Dying back
++
++
+Cell body 변성
+Perikaryon swelling, central chromatolysis
+16. 22세 젊은 남자 forearm deep laceration으로 median nerve의 transection 발생. 이후 이 신경에 초래할 변화는 ?
+① wallerian degeneration
+② fibrinod necrosis
+③ coagulation necrosis
+④ segmental degeneration
+⑤ chronic inflammation
+정답 : 1
+47
+Werdnig-Hoffmann disease의 병리학적 특징에 대한 설명으로 옳은 것은?
+① 중추신경계의 백질(white matter) 탈수초(demyelination)가 주된 병변이다.
+② 상위운동신경원(upper motor neuron)의 소실이 주된 원인이다.
+③ 척수 전각(anterior horn)의 운동신경원(motor neuron) 손실이 특징이다.
+④ 말초신경의 축삭 재생이 과도하게 일어나 근비대(hypertrophy)를 유발한다.
+⑤ 골격근에서 거대핵을 가진 세포가 비정상적으로 증식하는 것이 관찰된다.
+마찬가지로 Werdnig-Hoffmann dz.가 답으로 출제된 문제가 기출에 많았는데 이번에는 질병에 대한 것을 묻는 문제가 출제되었습니다.
+1. Multiple sclerosis에 대한 설명이고, SMA는 운동신경원 세포 자체의 손실입니다.
+2. Werdnig hoffmann은 LMN 질환입니다. 32p site of degenerations in the spinal cord를 정리해둔 부분에서 확인할 수 있습니다. 왜 삭제가 되었는지는 모르겠지만, 20년도 기출 주관식 1번의 관련 이론에서도 근거를 찾을 수 있습니다. 2020년 당해 에서는 SMA를 Anterior horn cell의 문제로 인해서 발생하는 Lower motor neuron disease. 로 정의해두었습니다.
+3. 정답입니다.
+4. 오히려 신경지배 손실로 위축되어 발생하는 질환입니다.
+5. SMA에서는 grouped atrophy 형태로 작아지고, 거대핵세포의 증식은 염증성 근육질환에서 나타납니다.
+a. Spinal muscular atrophy의 특징 王ま
+· neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표 질환 19,21,22Pま23Pま
+b. Spinal muscular atrophy의 임상 양상 18ま
+· floppy baby (고개도 못 가누고 사지도 축 처져 흐늘흐늘하다.)
+: 출생 직후~4개월부터 근육 위축 증상이 시작된다. 특히 pelvic, scapular girdle의 atrophy 증상이 심각해
+단 한 번도 스스로 일어나지 못하고 결국 삼킴 장애, 호흡 부전 등을 겪으며 3살 이전에 죽는다.
+·
+일반적인 denervating atrophy에서는 grouped atrophy와 small angular fiber가 나타난다. 그러나 SMA는 선천적으로 신경지배가 결여되어 있어 (한번도 커진 근육을 가진적이 없다.) angulated fiber가 관찰되지 않고, 일부 근섬유에서 비정상적 비대(hypertrophy)가 보인다. 전체 근육 다발이 위축되는 panfascicular atrophy 소견을 보이는 것이 특징이다
+c. SMA의 m/c type : Werdnig-Hoffmann disease 13ま20주ま23ま
+가장 잘 알려진 형태는 Werdnig–Hoffmann disease이다.
+뚜렷한 hypotonia가 나타나며, 근위부(proximal) 근육, 특히 아기의 trunk 근육부터 위축이 시작되어 점차 진행한다. 이로 인해 전신의 근육이 힘이 빠진 듯한 floppy appearance를 보이게 된다.
+d. Tx: 졸겐스마 (zolgensma)
+초기 치료제, 졸겐스마는 연 6회 주사해야 했고, 가격은 약 18억 원이었다. 2022년 8월부터 보험이 적용되어 환자 부담은 연 600만 원 수준으로 줄었다. 치료 성공률은 약 83%이다. 2023년 10월에는 Spinraza가 도입되어, 첫해 8억 원, 이후 연 4억 원이지만 보험 적용 시 780만 원으로 조정된다. 두 약은 모두 주사제이며, Evrysdi만 경구제이다.
+47. 6개월 여아가 사지를 모두 침범하는 점차적인 weakness로 움직이기가 어려워졌다. 부모의 말에 따르면 특별한 질환을 앓은 적이 없고, 만기 정상 분만을 하였다고 한다. 열은 없었으며 laboratory finding상 특이소견은 없었다. 근생검 소견상 근섬유의 grouped atrophy가 관찰되었다. 가장 가능성이 높은 질환은?
+1) Myasthenia gravis
+2) Werdnig-Hoffman disease
+3) Duchenne muscular dystrophy
+4) Polimyositis
+5) Pompe's disease
+48
+다음 중 Becker muscular dystrophy의 병리학적 특징으로옳은 것은?
+① 디스트로핀(dystrophin) 단백질이 완전히 결실되어 면역조직화학염색에서 발
+현이 관찰되지 않는다.
+② 근위축은 주로 상위운동신경원의 퇴화로 인해 발생한다.
+③ 근육생검에서 섬유화 없이 일관된 근섬유 위축만 관찰된다.
+④ 디스트로핀 단백질의 발현은 감소하거나 비정상적인 형태로 존재한다.
+⑤ 임상적으로는 주로 소아기 초기에 빠르게 진행되는 전신 근력저하를 보인다.
+문제를 풀기위해서는 Duchenne muscular dystrophy와 becker muscular dystrophy의 차이점을 알아야합니다.
+1. dystrophin 면역염색 시 정상보다 약하게 염색됩니다. 발현이 아예 관찰되지 않는 것은 뒤센 근위축증입니다.
+2. 근위축은 신경원성이 아닌 Myopathy의 일종입니다.
+3. 가장 초기에 muscle fiber의 degeneration이 일어나고, degeneration된 muscle들의 remyelination이 일어납니다. 조금 더 진행하게 되면 최소단위의 muscle 바깥의 perimysial space에 collagen이 침착되어 fibrosis가 일어납니다.
+4. 정답입니다. Becker muscular dystrophy의 핵심 병리 특징입니다. Dystophin의 절대양이 줄어든 것이지 아예 존재하지 않는 것은 아닙니다.
+5. 이것 역시 Duchenne muscular dystrophy의 전형적 임상 양상입니다. Becker형은 발병이 더 늦고 진행속도 역시 느립니다.
+2) Muscular dystrophies 王ま : 신경원성이 아니라 Myopathy의 일종이다.
+(1) Duchenne muscular dystrophy (뒤센 근위축증, 뒤센 근이영양증) 21Pま22ま23Pま25Pま
+: Dystrophin의 degeneration에 의해 발생한다.
+a. 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데
+이 ま dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+b. dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+① Duchenne muscular dystrophy 특징 18ま
+- 5세 이전 증상 발현
+- 10-12세경 휠체어 의존
+- 20대 초반 사망
+- Pelvic girdle부터 weakness 시작 몸의 중심부터 바깥쪽으로 23) 걸음 못걸음
+- Central부터 Peripheral 쪽으로 기능을 못하게 됨
+- Gower‘s sign 23Pま 무릎을 짚고 climbing 하듯이 일어난다
+- Gower's sign 25Pま
+: muscle이 위축되어 상체를 지탱할
+힘이 없다. 때문에 엎드려있는 아이
+를 일어나라고 하면 이 그림처럼 힘
+겹게 일어난다.
+(자기 자신을 지렛대 삼아 올라옴)
+- Calf muscle의 pseudohypertrophy
+(가성비대) 18ま:종아리 두껍기만 하다
+→ 근육 사이사이 섬유질과 지방이 증가하
+기 때문. 근육은 위축되고 사이사이에
+fat이 쌓여 volume을 증가시킴.
+첫 번째 사진: 어릴 때는 pyknotic nuclear change가 특징 소견이다.
+초기에는 fibrosis가 덜하며 degeneration이 일어나며
+진행될수록 일부 m.fiber는 regeneration하려 하지만
+중과부적이다.
+두 번째 사진: 염색을 해도 dystrophin이 관찰되지 않는다
+25) subsarcolemma location이기 때문에 정상이라면 갈색으로
+염색되어야하지만 완전 소실되어 관찰 X -> Duchenne
+세 번째 사진: 나이가 들수록, m.의 fibrosis와
+fat infilteration일어난다. -> pseudohypertrophy
+겨우남은 m.fiber는 커져있지만 atrophy가 초래된 병적상태
+<뒤센 근이영양증 biopsy>
+① 가장 초기에는 muscle fiber의 degeneration
+있음. 일부는 regeneration하려 하지만 중과부적. (pyknotic nucleus)
+② degeneration된 muscle들의 remyelination이
+일어남.
+③ 좀 더 진행하게 되면 최소단위의 muscle 바깥의 perimysial space에 collagen이 침착(fibrosis),
+fat이 침착. 23) 핵이 안쪽에 위치하게 됨
+부피는 늘어나는데 기능은 못하는 muscle들이
+증가.
+④ 더 진행되면 사이사이 염증에 생기고, fibrosis도 더 진행되면서 병적 진행
+muscle contraction이 잘 안됨
+<Dystrophin staining>19ま
+① 정상(왼쪽)의 경우 dystophin이 cell 근접 부분에 존재하기 때문
+에 subsarcolemma layer가 brown color로 염색이 됨.
+② 뒤센 근이영양증(오른쪽)에서는 Dystrophin이 염색되지 않는다.
+(Western blot시에도 dystrophin band 약하거나 나오지 않는다.)
+→ contraction 하고 싶어도 연결이 되어있지 않아 할 수
+없음.
+(2) Becker's muscular dystrophy (듀센이 20세쯤 사망하는 것에 비해 더 오래 생존!) 17ま21ま22ま
+- X-linked dystrophy이지만 양상이 조금 다르다. mild하다
+- Duchenne 보다 늦게 발현
+- 서서히 진행
+- 성인까지 생존
+- No myalgia 22Pま25ま(타질환과 감별중요 포인트) myalgia 없이 muscle의 weakness 온다.
+- late-onset (20대에 발병하지만 30대 이후에도 발생할 수도 있다. 건강하다가 특정 event 이후로 발병 양상을 보인다.)
+임상증상 경미, long survival, 말단보다는 central part(hip girdle)부터 muscle dystrophy 일으킴.
+- 과거 환자 소견을 들며 늦게 출현해서 progressive하다는 것 기억하라하셨습니다.
+-> Pseudohypertrophy
+① 12세 이하 (뒤센과 유사) : muscle의 degeneration 소견.
+② 다음 번 관찰 : regeneration 일어난 소견.
+③ 27세 : endomesial space에 fibrosis 일어나고, muscle fiber의 size가 다양. 핵이 internalization됨.
+이렇게 늦게 진단을 받게 될 경우, 최종 단계의 양상이 보인다.
+④ distrophin 면역염색 시 정상보다 약하게 염색됨. (뒤센은 dystrophin이 아예 없어지는 양상)
+-distrophin의 절대양이 줄어들었기 때문
+⑤ Western blot : 같은 size더라도 distrophin 양이 줄어들거나 abnormal한 size를 보임. 22Pま
+cf) Duchenne과 Becker를 비교해서 알아두세요!
+<2019 기출>
+03
+다음은 dystrophin에 대한 Western blot 소견이다. 진단은?
+답 : Duchenne muscular dystrophy
+<2018-3Q 기출>
+32
+Duchenne 근육퇴행위축의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+답 : ②
+<2016 기출>
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+(노영일) 15년도, 13년도 기출
+5세 남아가 근력 저하로 병원에 왔다. 누운 상태에서 일어설 때 먼저 손을 사용하여 옆으로 누운 다음, 다시 손을 사용하여 앉은 후 손으로 무릎을 짚고 손은 조금씩 넓적다리 쪽으로 옮기면서 일어섰다. PCR 검사에서 dystrophin 유전자 결실이 있었다. 진단은?
+① 전신형 중증근무력증
+② 선천 근육퇴행위축
+③ 듀센형 근육퇴행위축
+④ 아테토이드 뇌성 마비
+⑤ 중증 비대형 근육퇴행위축
+[정답] : ③ 듀샌형 근육퇴행위축
+<2015년도 기출>
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+<12년도 기출 (주관식)>
+1. 어려서부터 잘 걷지 못한다는 13세 남자가 내원했다. 두 돌이 되어서도 잘 걷지 못하였고, 요즘에도 잘 넘어지고 까치발로 걷는다고 한다. 외관상 또래에 비해 지능이 낮아 보였다. 신체검사상 종아리의 비후가 관찰되었고, 혈액검사에서 CK가 매우 상승되어 있었다. 근생검에서 dystrophin이 전혀 관찰되지 않았다. 이 환자에게 적절한 설명은?
+답 : Duchenne muscular dystrophy
+2. 빈 칸을 채우시오.
+2세가 되어도 걷지를 못하던 남자 어린이가 4세가 되어서 까치발을 하고 걷는다며 내원하였다. 혈액 검사 상 CK가 매우 상승되어 있었다. 근육생검에서 grouped atrophy와 fibrosis가 관찰되었으며 특징적으로 면역 화학 염색했을 때 근세포막에서 ( )이(가) 전혀 보이지 않았으며, 유전자 검사에서 Xp21에 변이가 관찰되어 Duchenne형 근이영양증으로 확진하였다.
+답) Dystrophin
+49
+다음 중 다발성 경화증(MS)의 병리학적 특징 및 병인기전에 관한 설명으로 가장 적절한 것은?
+① 말초신경계의 schwann cell이 주로 손상되어 감각 및 운동기능저하가 나타난
+다.
+② 병변에서는 Th2 세포와 IL-4의 분비가 우세하여 염증반응이 억제된다.
+③ 병변의 초기단계에서 oligodendrocyte의 손실과 macrophage 및
+microglia의 활성화가 관찰된다.
+④ 병변은 주로 대뇌피질의 회백질에서 발견되며, 백색질 손상은 드물다.
+⑤ MS에서 형성되는 탈수초성 병변은 신경근 접합부의 아세칠콜린수용체 결손과
+직접적인 연관이 있다.
+교수님께서 수업시간에 함정으로 자주 나오는 것들이라고 하셨습니다. 다발성 경화증에서 astrocyte와 macrophage는 늘어나고, oligodendrocyte/myelin은 줄어듭니다.
+1. 중추신경계의 oligodenrocyte입니다
+2. 염증반응이 발생합니다.
+4. oligodendrocyte가 존재하는 백색질에 병변이 발견됩니다.
+5. 아세틸콜린 수용체 결손과는 직접적인 연관이 없습니다.
+(1) Multiple sclerosis 20ま25Pま
+- 원인
+ⅰ) Auto-immunity
+: MS plaques 내 및 주변에 만성염증세포 (CD4+TH1 Tcell) 출현
+→ IFN-γ분비 → macrophage 활성화 → demyelination
+ⅱ) 유전 + 환경적 요인
+- incidence : m/c demyelinating disease
+- 미국 : 1/1000 (유럽 및 온대지방에 호발, 동양은 드물다)
+- HLA-DR2 antigen이 있는 사람에게 호발 : 유전적 소인과 환경적 요인이 모두 작용했을 것으로 예측한다.
+- M:F = 1:2
+- Age 20~40세 시작
+- White matter lesion: Oligodendrocyte가 주로 존재함.
+- 임상증상
+> 오랜 기간 동안 재발과 회복 반복 (좋아지진 않음)
+> unilateral visual impairment (optic neuritis) : 초기증상으로 흔함
+> 감각이상, 운동장애, 방광증상, 안구진탕
+> 대뇌와 척수의 탈수초화 → 양측하지마비, 정신장애초래
+> CSF : γ-grobulin 상승(Oligoclonal bands pattern), moderate pleocytosis (염증세포)
+-주로 ant. horn과 post. horn 주변의 periventricular space를 포함해서 이러한 sclerotic change가 관찰된다.
+-정상이라면 이 부위가 myelin 때문에 전부 white로 보여야한다.
+-demylination이 일어나 하얀색이 사라지고 음영이 달라지게 된다.
+Myelin stain (LFB stain)
+: 특히 periventricular region 중심으로 병변이 확산되는 양상이 보인다.
+- neruon 손상 X (axon은 정상)
+myelin 손상 O (glial cell이 있다.)
+abnormal한 경우는 CSF에서 oligoclonal bands가 나타난다. (plasma X)
+검사실적으로 자주 출제되는 단골 문제 중 하나가, MS(Multiple Sclerosis) 환자에서 보이는 특징적인 검사 소견을 보고 이 질환을 추론할 수 있느냐 하는 부분입니다.
+감마글로불린 영역에서 oligoclonal band가 나타나고, 또 CSF에서 염증세포 증가가 관찰될 수 있습니다.
+MS가 의심되는 환자에서 oligoclonal band를 확인하기 위해서는 혈청과 CSF를 반드시 동시에 로딩해야 합니다..
+그 결과, 혈청에서는 밴드가 없는데 CSF에서만 oligoclonal band가 나타난다면, 이는 MS 진단에 부합하는 소견입니다.
+반대로, 두 시료 모두 같은 밴드 패턴을 보이면 비특이적일 수 있습니다
+LFB stain과 같은 염색 소견이 문제로 자주 나옵니다.
+MS에서 감소한 구성요소는? 증가한 구성요소는?
+함정으로 자주 나오는 것들
+astrocyte가 줄어든다? → 아닙니다. 오히려 늘어납니다.
+macrophage(foamy macrophage)가 늘어난다? → 맞습니다.
+oligodendrocyte가 줄어든다? → 맞습니다.
+myelin이 줄어든다? → 당연히 맞죠.
+1) AChR 수 감소
+2) circulating Ab. to AChR(+) (autoantibody 형성)
+→ blocking 작용을 하여 ACh가 많아도 receptor에 작용하지 못한다. ACh감소와 같은 효과. (정상적 작용X)
+3)정상적인 neuromuscular junction에서는 nerve terminal 쪽에서 acetylcholine이 방출되고, 그다음 postsynaptic portion에 존재하는 AChR와 결합하여 자극전달
+→ myasthenia gravis (중증근무력증) 16,22ま23Pま25Pま MG의 설명하려는 그림들이구나로 아셔야합니다.
+ⅰ) autoimmune disease
+: Ach. receptor의 Auto Ab가 생성되어 Post-synaptic Achetylcholine Receptor가 사라진다.
+Ach releasing이나 nerve conduction이 정상이어도 skeletal muscle의 수축이 일어나지 못한다.
+ⅱ) thymic hyperplasia, thymoma와 관련
+<2016 기출>
+34
+눈꺼풀 처짐증, 복시, 구음장애가 나타났다 사라지는 증상이 반복되는 것을 주소로 40세 여자환자가 내원하였다. 증상은 아침에 경하나 저녁에 심해지는 경향이 있다. 이 질환의 특징과 가장 거리가 먼 것은?
+1) 흉선종
+2) anti-acetylcholine receptor antibody
+3) 호흡부전
+4) type 1 근섬유내 막대모양 과립
+5) cholinesterase inhibitor 투여에 의한 증상호전
+51
+루게릭병에서 주로 손상되는 신경세포는 무엇인가?
+답:상위운동신경원과 하위운동신경원/upper motor neuron과 lower motor neuron/상하운동세포/상하운동뉴런
+루게릭병(ALS)에서는 lower motor neuron과 upper motor neuron을 동시에 침범합니다. 위아래 다 적어야 정답입니다.
+(5) Degenerative disease affecting motor neurons
+① Amyotrophic lateral sclerosis (ALS) ま20Pま20ま21ま22ま23ま25Pま
+미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+= Lou Gehrig disease 루게릭병
+- Autosomal Dominant trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 동시에 침범함
+→ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract 침범 = Upper motor neuron dz.
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : lat. corticospinal tract 침범, hyper-reflexia (lateral)
+<2020>
+14
+다음 중 ALS에 대한 설명으로 옳지 않은 것은?
+① Papova virus와 연관되어 발생한다.
+② Ant. motor horn cell이 감소한다.
+③ Lat. corticospinal tract 침범한다.
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축
+답: ①
+주1
+다음과 같은 소견을 보이는 대표적인 질환은?
+① grouped angular atrophic muscle fibers
+② fiber-type grouping
+③ collateral sprouting of terminal axons
+④ reduced neurons in anterior horn of spinal cord
+답 : ALS(amyotrophic lateral sclerosis) or 루게릭(Lou Gehrig’s disease)
+04
+다음 중에서 퇴행성 신경질환은?
+① Lou Gehrig disease
+② multiple sclerosis
+③ Werdnig-Hoffmann disease
+④ Duchenne muscular dystrophy
+⑤ leukodystrophy
+20. 다음 중 ALS에 대한 설명으로 알맞지 않은 것은?
+① papovavirus와 연관되어 발병
+② 척수앞뿔의 운동신경원 침범
+③ 가쪽 피질척수로 침범
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축 및 근섬유속성연축
+정답 : ①
+<2023>
+01
+22세 남자가 forearm의 deep laceration으로 median nerve의 tansection이 발생하였다면 이후 이 신경에 초래될 변화는?
+① Wallerian degeneration
+② Fibrinoid necrosis
+③ Coagulative necrosis
+④ Segmental demyelination
+⑤ Chronic inflammation
+답: ①
+Wallerian degeneration은 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화로 문제의 설명에 해당합니다. 고대야마와 똑같이 출제되었습니다. 주관식으로도 출제된적이 있는 내용이므로 암기하면 좋을 것 같습니다.
+(3) Wallerian degeneration 12ま19Pま20ま21Pま (→ axonal injury, anterograde degeneration)
+① Wallerian degeneration의 정의 20ま
+: 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화.
+(반대방향으로도 최소 한칸의 랑비에 결절까지는 죽어간다.)
+- peripheral n.의 trunk가 예리한 칼 등에 의해 완전히 transection 되었거나, 중장비, 프레스 등에 의해 작업자가
+완전히 crushing injury받게 된 다음 나타나는 대표적인 소견.
+② Wellerian degeneration의 진행 과정 21ま
+a. Central chromatolysis
+: 제일 먼저, Cell body에 Swelling이 일어나고, 세포질에 Diffuse하게 분포되어 있던 Nissl body는
+Peripheral로 이동한다.
+- 핵과 nissl body가 가장자리로 밀려나고 가운데가 텅 비어있는 듯한 모습.
+cf) normal : 핵이 가운데 있고 그 주위에 Nissl substance(RNA 풍부)가 존재하고 있는 상황.
+b. 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성된다.
+- Anterograde degeneration
+: 랑비에르 결절 부위에 절단이 일어났을 경우, 절단 부위에서 Synapse 방향으로 퇴행성 변화가
+발생한다.
+- Dying back
+: Myelin 중간에서 절단이 일어났을 경우, 해당 부위에서 Cell body 쪽으로 Retrograde 변성이 일어나 절단된 Myelin이 소실되고 나면 다시 Synapse 방향으로 퇴행성 변화가 발생하는 현상.
+③ Wellerian degeneration의 특징
+: 보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어주면 다시 연결된다.
+myelin도 다시 재생되어 기능 회복이 가능하다. wallerian degeneration 에서는 재생이 일어나고 세포가 죽는
+일은 많지 않다.
+하지만, 중간에 soft tissue가 게재되거나, hematoma와 같은 이유로 더 이상 진행하는데 어려움이 생기면 연결이 되지않고 증식만 하는데, 이때 종양처럼 큰 덩어리를 만들게 되고, 이를 traumatic neuroma라 한다. ( 9p 참고) 22Pま → 뒤에 나옵니다
+16. 22세 젊은 남자 forearm deep laceration으로 median nerve의 transection 발생. 이후 이 신경에 초래할 변화는 ?
+① wallerian degeneration
+② fibrinod necrosis
+③ coagulation necrosis
+④ segmental degeneration
+⑤ chronic inflammation
+정답 : 1
+02
+Cerebral cortex가 조직학적으로 많은 neuritic plaques, neurofibrillary tangles, amyloid angiopathy가 관찰된다. 가장 관련 가능성이 높은 것은?
+① choreiform movement를 하는 48세 남자
+② 갑작스런 의식소실을 보이는 30세 여자
+③ progressive muscular weakness를 보이는 44세 여자
+④ Down's syndrome이 있는 40세 여자
+⑤ 시력장애와 neurologic function 장애를 갖는 2세 소년
+답: ④
+neuritic plaques, neurofibrillary tangles, amyloid angiopathy가 관찰된다는 점에서 Alzheimer disease임을 알 수 있습니다. 에서는 Down‘s syndrome과 alzheimer와의 연관성을 찾을 수 없지만 down‘s syndrome이 있으면 이른 나이에 alzheimer disease가 발병한다고 합니다. 고대야마에서 똑같이 출제됬기 때문에 어렵지 않게 풀 수 있었을 것 같습니다.
+(2) Degenerative disease, cortex
+① Alzheimer Disease 12ま,19Pま,23Pま
+: m/c cause of dementia in older adults.
+neurofibrillary tangles과 Senile(neuritic) plaque가 존재한다는 것이 가장 특징적!
+a. 임상 양상
+· Micro
+① neurofibrillary tangles : 단백질 tau가 비정상적으로 과인산화가 초래되어 형성
+→ 정상적인 ubiquitin-proteasome system을 거치지 못하고 발생
+② senile(neuritic) plaque : 주성분 Aβ-amyloid precursor ptn(APP)에서 유래 21ま
+③ cerebral amyloid angiopathy (CAA); 혈관 두꺼워짐 ⟶ perfusion, diffusion 장애
+④ selective loss of cerebrocortical neurons → 상대적으로 glial cell이 증가
+⑤ granulovacuolar degeneration
+⑥ Hirano bodies (그나마 살아있는 세포에서 inclusion을 갖는 소견)
+b. 분자 유전 & Pathogenesis : Aβ 와 tau protein의 축적이 가장 큰 특징! 23Pま
+· plaque: deposit of aggregated Aβ peptides in nueropil (plaque의 p와 peptides의 p)
+· tangle: aggregates of microtuble binding protein tau (tau는 ‘t’ 자로 시작하니까 tangle로 암기!)
+→양에 비례해서 증상을 초래하게 됩니다.
+- Alzheimer brain에서는 neuron 주위에 amyloid plaque가 축적되고(Aβ peptides)(세포바깥) microtubule protein인 neurofibrillary tangle(tau)이 neuron 세포질 내에서 관찰된다. 이는 axon 쪽에 존재하던 tau 단백질이 soma 쪽으로 재배치되어 일어나는 현상이다.
+① role of Aβ 19Pま
+: APP(amyloid precursor protein)가 secretase에 의해 분해되는
+과정의 오류로 인해
+Aβ peptide라는 불용성의 단백질이 형성
+→ 뇌실질과 혈관 주변에 침착
+→ Aβ와 amyloid가 신경세포 파괴
+→ 치매 초래
+- Aβ peptide에 의해 형성된 senile plaque
+- 정상 뇌세포
+: 세포막에 정상적으로 존재하는 APP가 α-secretase → γ-secretase에 의해 분해되면 soluble fragment 형성
+- Alzeheimer 뇌세포
+: β-secretase → γ-secretase에 의해 분해되면 Aβ peptide(insoluble)를 형성
+→ microglial cell에 의해 세포질 밖으로 방출되고 축적되어 amyloid fibrils를 만듦 (insoluble)
+→ 뇌실질과 혈관 주변에 침착되어 Aβ plaque를 만든다.
+→ Aβ amyloid에 더불어 Tau tangle까지 형성되면 신경세포 파괴 → 치매 초래
+=> 결국 amyloid fibril에 의한 tangle과 dystrophy가 일어남
+→ 왼쪽의 경우, 정상인의 경우로 알파, 베타, 감마 secretase가 다 작동해서 soluble
+→ 오른쪽의 경우 베타로 먼저 잘리고 감마로 잘린 것으로 Aβ peptide가 만들어지는데 얘는 insoluble
+→ 만들어진 Aβ monomer 도 insoluble 하며 얘들이 뭉쳐 Aβ oligomer 만들고 더 뭉쳐 세포 죽임
+(참고)
+② role of tau 19Pま
+- tau는 axon에 존재하는 microtubule-associated protein.
+AD 환자는 이 물질이 cell body로 이동해서 문제가 된다.
+- AD에서 tangle이 만들어지면 somatic-dendritic distribution이 일어나고 인산화 초래
+→ microtubule의 결합 능력 상실, 다른 곳으로 이동하면서 문제 발생.
+neurofibrillary tangle을 가지고 있는 세포는 정상적인 기능을 할 수 없고, 결국 죽게 된다.
+③ other genetic risk factors
+: apolipoprotein E (ApoE) allele ε4 (19번 염색체) ->　Aβ generation and deposition 촉진
+④ role of inflammation
+: Aβ -> microglia , astrocyte 로부터 염증반응 유발
+⑤ basis for cognitive impairment – <Dementia의 중증도와 상관관계가 있는 Factor들> 21ま
+- number of neurofibrillary tangle 많을수록
+- loss of choline acetyltransferase 얼마나 소실되었는가
+- synaptophysin immunoreactivity (synaptophysin의 면역염색정도) 정비례해서
+- amyloid burden 축적량이 얼마나 많은가
+⑥ biomarkers (예방이 불가능하기 때문에 early detection으로 질병 진행속도 늦춤) 15P, 17P, 18Pま
+- 18F-labeled amyloid binding compound
+: PIB(Pittsburgh compound B) 를 이용한 brain imaging(PET/CT) -> amyloid의 양적변화 확인
+너무 비싸다 (피츠버그 의과대학에서 만듦, 1-2명 환자에게 쓰이는 돈이 200만원,,자주 안쓰인다.)
+→이제 가격이 많이 내려갔다고 함.
+- increased phosphorylated tau
+- reduced Aβ in CSF 20Pま20ま22Pま23Pま(많아지는게 아니라 줄어듦)(가장 일찍 진단)
+: brain에 Aβ peptide가 모여 있거나 ELISA detector가 monomer Aβ peptide만을 인식할 수 있기 때문일 것으로 추측.
+: brain imaging보다 early detecting이 가능하다. (가장 early detecting)
+Cf. neuron에 oligomer 형태로 붙어서 monomer는 감소, oligomer는 증가.
+monomer의 감소가 심할수록 측정되지 않은 oligomer는 증가 → amyloid burden이 높다. (조기진단에 사용)
+→ preclinical detection
+→ pharmacologic trials
+③ 임상 양상 - Gross
+- cortical atrophy : 넓적한 리본모양
+- 정상 뇌 무게 1300g 정도에서 800g 정도로 줄고
+심한 atrophy
+- gyrus sulcus flattening, cortical ribbon 얇아짐,
+compensatory hydrocephalus
+→ ventricle은 넓어지고, cortex는 줄어듦
+: spinal muscular atrophy (SMA) 18ま (= infantile motor neuron disease)
+- 신생아가 태어나자마자 축 늘어져서 젖 빠는 힘은 고사하고 숨 쉴 힘조차 없어서 태어나자마자 죽거나 병이 심각한 상태로 지속되다가 2년 안에 죽게 되는 질병
+a. Spinal muscular atrophy의 특징 王ま
+· neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표 질환 19,21,22Pま23Pま
+b. Spinal muscular atrophy의 임상 양상 18ま
+· floppy baby (목도 못 가누고 사지도 축 처져 있음)
+: 출생 직후~4개월부터 근육 위축 증상이 시작된다. 특히 pelvic, scapular girdle의 atrophy 증상이 심각해
+단 한 번도 스스로 일어나지 못하고 결국 삼킴 장애, 호흡 부전 등을 겪으며 3살 이전에 죽는다.
+·
+23) grouped atropy보면 denervation atrophy 떠올려야함.
+- fascicle의 atrophy, grouped atrophy, fiber type grouping만 확인하면 됨.
+- neurogenic atrophy임에도 angulated fiber가 나타나지 않음 22Pま
+c. SMA의 m/c type : Werdnig-Hoffmann disease 13ま20주ま
+꿈의 약이라 불리는,
+한 번의 투약으로 치료가 가능한 졸겐스마.
+d. Tx: 졸겐스마 (zolgensma)
+원래 single shot에 20억하는 약. 올해 8월부터 보험적용이 되어 본인부담금 600만원 정도의 선에서 이용할 수 있다.
+47. 6개월 여아가 사지를 모두 침범하는 점차적인 weakness로 움직이기가 어려워졌다. 부모의 말에 따르면 특별한 질환을 앓은 적이 없고, 만기 정상 분만을 하였다고 한다. 열은 없었으며 laboratory finding상 특이소견은 없었다. 근생검 소견상 근섬유의 grouped atrophy가 관찰되었다. 가장 가능성이 높은 질환은?
+1) Myasthenia gravis
+2) Werdnig-Hoffman disease
+3) Duchenne muscular dystrophy
+4) Polimyositis
+5) Pompe's disease
+04
+Charcot-Marie-Tooth disease의 주된 침범 부위로 알맞은 것은?
+① Peripheral sensory nerve
+② Basal ganglia
+③ Substantia nigra
+④ Cerebral cortex
+⑤ Anterior horn of spinal cord
+답: ①
+임성철 교수님의 유일한 탈마문제이긴 하나 피마였습니다.
+Charcot-Marie-Tooth disease는 Hereditary motor and sensory nuropathy(HSMN) type 1입니다.
+periphera nerve의 demyelination이 일어나기 때문에 선지에서 periphera sensory nerve를 고를 수 있을 것 같습니다.
+4) Hereditary motor and sensory neuropathy (HSMN) 23PまOnion bulb pattern을 보인다.
+(1) Charcot-Marie-Tooth disease (참고; 삼성 이건희가 걸린 병이라고, CJ 이재현, 이부진까지...)
+(= HSMN type 1 = peroneal muscular atrophy)
+① HSMN의 특징
+- M/C hereditary peripheral neuropathy
+- autosomal dominant trait
+- normal life span
+- 하지 원위부 (특히, peroneal m.) atrophy
+-> 발목은 얇고 하지는 그대로여서 샴페인 병을 거꾸로 뒤집어 놓은 모양
+② HSMN의 임상증상
+- 증상은 10대에 출현
+- Pes cavus : Peroneal m.의 atrophy로 인한 요족. 발바닥 m.의 소실.
+(pes cavus. 사진 c, d, e)
+발의 위약감, 보행장애가 발생한다.
+- peripheral nerve의 demyelination
+→ remyelination위한 schwann cell hyperplasia 발생
+= onion bulb
+→ 근육은 grouped atrophy. connective tissue 증가
+- neuropathy이므로 small angulated fiber와
+grouped atrophy, fibrosis 의 특징을 보임
+(바로 위 사진은 강의안에는 없었으나 이해를 돕기 위해 남겨두었습니다.)
+- Onion bulb pattern
+(segmental demyelination 후
+remyelination 과정 중에 Schwann cell들이 증식하여 onion pattern나타남)
+muscle fiber들이 가늘어진 모습
+사이사이에 fibrosis 일어남
+→m. function↓
+처음 출제된 문제입니다.
+① Amyotrophic lateral sclerosis (ALS) ま20Pま20ま21ま22ま23Pま
+미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+= Lou Gehrig disease 루게릭병
+- Autosomal Dominant trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+→ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract의 neuron이 죽고 딱딱하게 변함 = Upper motor neuron dz.
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : lat. corticospinal tract 침범, hyper-reflexia (lateral)
+motor neuron이 소실되고 atrophy가 심하게 나타남 → gliosis로 대치됨
+뒤의 신경보다 앞의 신경이 더 얇고 atrophy 일어났음을 확인해볼 수 있다.
+(ant. horn을 침범했다는 증거)
+<Spinal cord 조직생검 소견>
+· grouped atrophy
+· small angulated fiber
+· collateral sprouting → fiber type grouping
+- grouped atrophy일어난 모습.
+small angulated fiber
+- 시간이 지나면 나머지 정상 부분들도
+atrophy 일어남
+임상소견을 잠깐 언급하셨습니다.
+1. 입을 다무는 근육조차 위축되어 침을 계속 흘리고
+2. 혀도 심하게 위축되어 음식물을 삼키는데 장애가 있고
+3. 초기증상으로 물건을 자꾸 놓치고 깨고 떨어뜨린다. (못 걷는 것보다 이 증상이 먼저 발현)
+<2022 기출>
+<2021 기출>
+14
+다음 중 ALS에 대한 설명으로 옳지 않은 것은?
+① Papova virus와 연관되어 발생한다.
+② Ant. motor horn cell이 감소한다.
+③ Lat. corticospinal tract 침범한다.
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축
+답: ①
+<2020 기출>
+주1
+다음과 같은 소견을 보이는 대표적인 질환은?
+① grouped angular atrophic muscle fibers
+② fiber-type grouping
+③ collateral sprouting of terminal axons
+④ reduced neurons in anterior horn of spinal cord
+답 : ALS(amyotrophic lateral sclerosis) or 루게릭(Lou Gehrig’s disease)
+04
+다음 중에서 퇴행성 신경질환은?
+① Lou Gehrig disease
+② multiple sclerosis
+③ Werdnig-Hoffmann disease
+④ Duchenne muscular dystrophy
+⑤ leukodystrophy
+20. 다음 중 ALS에 대한 설명으로 알맞지 않은 것은?
+① papovavirus와 연관되어 발병
+② 척수앞뿔의 운동신경원 침범
+③ 가쪽 피질척수로 침범
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축 및 근섬유속성연축
+정답 : ①
+<2022>
+12
+Duchenne muscular dystrophy의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 시작되는 근육퇴행위축
+② 상염색체 열성유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+답: ➁
+#임성철P
+2018, 2016, 2015년에 기출된 문제와 동일합니다.
+뒤센 근이영양증은 X염색체 열성 유전입니다.
+2) Muscular dystrophies 王ま : 신경원성이 아니라 Myopathy의 일종이다.
+(1) Duchenne muscular dystrophy (뒤센 근위축증, 뒤센 근이영양증) 19Pま21Pま
+: Dystrophin의 degeneration에 의해 발생한다.
+a. 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데
+이 ま dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+b. dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+① Duchenne muscular dystrophy 특징 18ま
+- 5세 이전 증상 발현
+- 10-12세경 휠체어 의존
+- 20대 초반 사망
+- Pelvic girdle부터 weakness 시작
+- Central부터 Peripheral 쪽으로 기능을 못하게 됨
+- Gower‘s sign
+- Gower's sign
+: muscle이 위축되어 상체를 지탱할
+힘이 없다. 때문에 엎드려있는 아이
+를 일어나라고 하면 이 그림처럼 힘
+겹게 일어난다.
+(자기 자신을 지렛대 삼아 올라옴)
+- Calf muscle의 pseudohypertrophy
+(가성비대) 18ま
+→ 근육 사이사이 섬유질과 지방이 증가하
+기 때문. 근육은 위축되고 사이사이에
+fat이 쌓여 volume을 증가시킴.
+첫 번째 사진: 어릴 때는 pyknotic nuclear change가 특징 소견이다. (degenerating과 regenerating)
+두 번째 사진: 염색을 해도 dystrophin이 관찰되지 않는 다.
+세 번째 사진: 나이가 들수록, m.의 fibrosis와 fat infilteration일어난다.
+-> pseudohypertrophy
+<뒤센 근이영양증 biopsy>
+① 가장 초기에는 muscle fiber의 degeneration 있음. (pyknotic nucleus)
+② degeneration된 muscle들의 remyelination이 일어남.
+③ 좀 더 진행하게 되면 최소단위의 muscle 바깥의
+perimysial space에 collagen이 침착(fibrosis), fat이 침착.
+부피는 늘어나는데 기능은 못하는 muscle들이 증가.
+④ 더 진행되면 사이사이 염증에 생기고, fibrosis도 더
+진행되면서 병적 진행
+muscle contraction이 잘 안됨
+<Dystrophin staining>19ま
+① 정상(왼쪽)의 경우 dystophin이 cell 근접 부분에 존재하기 때문
+에 subsarcolemma layer가 brown color로 염색이 됨.
+② 뒤센 근이영양증(오른쪽)에서는 Dystrophin이 염색되지 않는다.
+(Western blot시에도 dystrophin band 약하거나 나오지 않는다.)
+→ contraction 하고 싶어도 연결이 되어있지 않아 할 수
+없음.
+<2019 기출>
+03
+다음은 dystrophin에 대한 Western blot 소견이다. 진단은?
+답 : Duchenne muscular dystrophy
+<2018-3Q 기출>
+32
+Duchenne 근육퇴행위축의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+답 : ②
+<2016 기출>
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+(노영일) 15년도, 13년도 기출
+5세 남아가 근력 저하로 병원에 왔다. 누운 상태에서 일어설 때 먼저 손을 사용하여 옆으로 누운 다음, 다시 손을 사용하여 앉은 후 손으로 무릎을 짚고 손은 조금씩 넓적다리 쪽으로 옮기면서 일어섰다. PCR 검사에서 dystrophin 유전자 결실이 있었다. 진단은?
+① 전신형 중증근무력증
+② 선천 근육퇴행위축
+③ 듀센형 근육퇴행위축
+④ 아테토이드 뇌성 마비
+⑤ 중증 비대형 근육퇴행위축
+[정답] : ③ 듀샌형 근육퇴행위축
+<2015년도 기출>
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+<12년도 기출 (주관식)>
+1. 어려서부터 잘 걷지 못한다는 13세 남자가 내원했다. 두 돌이 되어서도 잘 걷지 못하였고, 요즘에도 잘 넘어지고 까치발로 걷는다고 한다. 외관상 또래에 비해 지능이 낮아 보였다. 신체검사상 종아리의 비후가 관찰되었고, 혈액검사에서 CK가 매우 상승되어 있었다. 근생검에서 dystrophin이 전혀 관찰되지 않았다. 이 환자에게 적절한 설명은?
+답 : Duchenne muscular dystrophy
+2. 빈 칸을 채우시오.
+2세가 되어도 걷지를 못하던 남자 어린이가 4세가 되어서 까치발을 하고 걷는다며 내원하였다. 혈액 검사 상 CK가 매우 상승되어 있었다. 근육생검에서 grouped atrophy와 fibrosis가 관찰되었으며 특징적으로 면역 화학 염색했을 때 근세포막에서 ( )이(가) 전혀 보이지 않았으며, 유전자 검사에서 Xp21에 변이가 관찰되어 Duchenne형 근이영양증으로 확진하였다.
+답) Dystrophin
+13
+장년 여성이 눈꺼풀처짐증, 복시, 구음장애가 발생하였다. 증상은 아침에 경하나 저녁으로 갈수록 심해지는 경향이 있었다. 이 환자의 질환과 관련된 특징으로 가장 거리가 먼 것은?
+① thymoma
+② anti-acetylcholine receptor antibodies
+③ 호흡곤란
+④ type 1 muscle fiber 내의 작은 막대모양 과립
+⑤ cholinesterase inhibitor 투여로 증상 호전
+답: ④
+#임성철P
+2016년에 동일한 문제가 기출되었습니다. 과거 기출까지 꼼꼼하게 보시는 것이 좋을 것 같습니다.
+환자에게서 나타난 임상증상, 특히 저녁으로 갈수록 심해지는 증상을 통해 중증근무력증에 대한 내용임을 알 수 있습니다.
+중증근무력증은 thymoma와 관련이 있고, Anti-acetylcholine receptor AB를 형성하며, 따라서 cholinesterase inhibitor의 투여로 증상이 호전될 수 있습니다. muscle의 수축이 일어나지 못해 호흡곤란이 나타날 수 있습니다.
+(2) small neuromuscular junction ex) Myasthenia gravis
+1) AChR 감소
+2) circulating Ab. to AChR(+) (autoantibody 형성)
+→ blocking 작용을 하여 ACh가 많아도 receptor에 작용하지 못한다. ACh감소와 같은 효과.
+→ myasthenia gravis (중증근무력증) 16ま
+ⅰ) autoimmune disease
+: Ach. receptor의 Auto Ab가 생성되어 Post-synaptic Achetylcholine Receptor가 사라진다.
+Ach releasing이나 nerve conduction이 정상이어도 skeletal muscle의 수축이 일어나지 못한다.
+ⅱ) thymic hyperplasia, thymoma와 관련
+<NMJ의 면역염색>19ま
+①
+정상 : NMJ 크고 진하게 염색
+- myasthenia 환자
+: congenital, acquired
+모두 NMJ 크기가 작아져 있다.
+② thymoma 환자에서
+myasthemia gravis 있는 경우
+: perimesium이나, endomesium
+space에 T 림프구가 잔뜩
+쌓여있다. (Lymphorrhages)
+(type 2 과민반응)
+[그
+림 #42]
+<Tensilon(anti-cholinesterase) test>
+: Mysathenia gravis를 진단하기 위한 검사.
+Tensilon(Ultra short acting anti-cholinesterase) 투여 전, 후 비교
+: Tensilon을 주입하자마자 안검의 근육 기능을 회복하면 M.G. 양성
+<2019 기출>
+<2016 기출>
+34
+눈꺼풀 처짐증, 복시, 구음장애가 나타났다 사라지는 증상이 반복되는 것을 주소로 40세 여자환자가 내원하였다. 증상은 아침에 경하나 저녁에 심해지는 경향이 있다. 이 질환의 특징과 가장 거리가 먼 것은?
+1) 흉선종
+2) anti-acetylcholine receptor antibody
+3) 호흡부전
+4) type 1 근섬유내 막대모양 과립
+5) cholinesterase inhibitor 투여에 의한 증상호전
+14
+다음 중 ALS에 대한 설명으로 옳지 않은 것은?
+① Papova virus와 연관되어 발생한다.
+② Ant. motor horn cell이 감소한다.
+③ Lat. corticospinal tract 침범한다.
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축
+답: ①
+#임성철P
+➀ALS는 papova virus와는 관련 없습니다. (틀린 보기)
+➁ALS는 ant. horn을 침범해 neuronal muscle atrophy가 일어납니다.
+➂ALS는 lat. corticospinal tr.을 침범합니다.
+➃, ➄ ALS는 LMN과 UMN 모두를 침범해 대칭적 반사과다 및 경직, 대칭적 근위축을 일으킵니다.
+(5) Degenerative disease affecting motor neurons
+① Amyotrophic lateral sclerosis (ALS) ま20Pま20ま21ま 미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+= Lou Gehrig disease 루게릭병
+- Autosomal Dominant trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+→ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract의 neuron이 죽고 딱딱하게 변함 = Upper motor neuron dz.
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : lat. corticospinal tract 침범, hyper-reflexia (lateral)
+임상소견을 잠깐 언급하셨습니다.
+1. 입을 다무는 근육조차 위축되어 침을 계속 흘리고
+2. 혀도 심하게 위축되어 음식물을 삼키는데 장애가 있고
+3. 초기증상으로 물건을 자꾸 놓치고 깨고 떨어뜨린다. (못 걷는 것보다 이 증상이 먼저 발현)
+<2021 기출>
+motor neuron이 소실되고 atrophy가 심하게 나타남 → gliosis로 대치됨
+뒤의 신경보다 앞의 신경이 더 얇고 atrophy 일어났음을 확인해볼 수 있다.
+(ant. horn을 침범했다는 증거)
+<Spinal cord 조직생검 소견>
+· grouped atrophy
+· small angulated fiber
+· collateral sprouting → fiber type grouping
+- grouped atrophy일어난 모습.
+small angulated fiber
+- 시간이 지나면 나머지 정상 부분들도
+atrophy 일어남
+<2020 기출>
+주1
+다음과 같은 소견을 보이는 대표적인 질환은?
+① grouped angular atrophic muscle fibers
+② fiber-type grouping
+③ collateral sprouting of terminal axons
+④ reduced neurons in anterior horn of spinal cord
+답 : ALS(amyotrophic lateral sclerosis) or 루게릭(Lou Gehrig’s disease)
+04
+다음 중에서 퇴행성 신경질환은?
+① Lou Gehrig disease
+② multiple sclerosis
+③ Werdnig-Hoffmann disease
+④ Duchenne muscular dystrophy
+⑤ leukodystrophy
+20. 다음 중 ALS에 대한 설명으로 알맞지 않은 것은?
+① papovavirus와 연관되어 발병
+② 척수앞뿔의 운동신경원 침범
+③ 가쪽 피질척수로 침범
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축 및 근섬유속성연축
+정답 : ①
+46
+척추 손상 후 하지근육이 위축되었다. 이때 하지근육생검시 나타나는 조직학적 특징 2개를 쓰시오. (2개 이상 쓰면 만점)
+답: Pyknotic nuclear clumps, Target fiber, Grouped atrophy, Small angulated fiber
+#임성철P
+임성철교수님 왕마입니다. 후천적 denervation atrophy의 특징 4가지는 다음과 같습니다.
+- Pyknotic nuclear clumps
+- Target fiber
+- Grouped atrophy
+- Small angulated fiber
+(7) Effect of Denervation 大王ま17객/주ま (근육의 atrophy로 인해 보인다.)
+① 후천적 denervation atrophy의 특징 19Pま21Pま王ま → neuropathic 소견임을 알 수 있다.
+· Pyknotic nuclear clumps : 세포의 크기가 줄어드는데 반해 핵이 진해지고 상대적으로 비중이 커짐 22Pま
+· target fiber (= Bull’s eye 양상) : NADH와 Gomori 염색을 통해 center의 target fiber 확인!
+(=bull’s eye) (denervation 있는 m. fiber라는 뜻)
+· grouped atrophy : 한 Type의 neuron이 변성되어 소실되면 denervation이 일어나고,
+해당 Type의 neuron으로부터 신경 지배받던 근육 다발들 모두가 atrophy 상태가 된다.
+여러 개의 muscle이 쪼그라들어 작아진 모습.
+→ 조금 지나면 regeneration 된다.22Pま
+· small angulated fiber : denervation에 의해 위축된 하나의 근육 다발의 양상. type1, 2 muscle fiber가
+교차하면서 있지 않고 끼리끼리 모여 있으며, 둥근 모습의 근육 세포가 각이 져
+모난 모양이 된다.
+다른 muscle fiber들은 둥글둥글한 반면 atrophy 되어 각진 모습을 볼 수 있다.
+(다른 n. fiber가 지배하는 근육들도 중간에 섞여있기 때문에 완전한 type grouping은 아닐 수 있음)
+교통사고 후 손상이 있는 다리 쪽을 오랫동안 사용하지 않으면 atrophy가 일어나는데, 이 때 type 2
+muscle fiber가 dominant하게 involved되어 small angulated fiber를 형성하게 된다.
+-> 이 경우는 checkboard 패턴과는 다른 양상을 띠기 때문에 reinnervation이 일어났을 것이라 볼 수 있다.
+교수님曰 : 근육 조직 염색 후 관찰했을 때 염색 양상이 명확하게 나뉘어져 보인다면, 즉 적당히 섞여 있지 않다면
+denervation이 있었고 그 이후 Reinnnervation까지 모두 완료 21ま22Pま되었다고 진단할 수 있다.
+(Fiber type grouping, checkboard pattern)
+(2) Becker's muscular dystrophy (듀센이 20세쯤 사망하는 것에 비해 더 오래 생존!) 17ま21ま
+- Duchenne 보다 늦게 발현
+- 서서히 진행
+- 성인까지 생존
+- No myalgia 22Pま
+- late-onset (20대에 발병하지만 30대 이후에도 발생할 수도 있다. 건강하다가 특정 event 이후로 발병 양상을 보인다.)
+임상증상 경미, long survival, 말단보다는 central part( hip girdle)부터 muscle dystrophy 일으킴.
+-> Pseudohypertrophy
+① 12세 이하 (뒤센과 유사) : muscle의 degeneration 소견.
+② 다음 번 관찰 : regeneration 일어난 소견.
+③ 27세 : endomesial space에 fibrosis 일어나고, muscle fiber의 size가 다양. 핵이 internalization됨.
+이렇게 늦게 진단을 받게 될 경우, 최종 단계의 양상이 보인다.
+④ distrophin 면역염색 시 정상보다 약하게 염색됨. (뒤센은 dystrophin이 아예 없어지는 양상)
+⑤ Western blot : distrophin이 줄어들거나 abnormal한 size를 보임. 22Pま
+<2021>
+1
+말초신경 생검상 수초의 감소(hypomyelinated)가 있고, 뚜렷한 onion bulb 양상을 보이는 대표적인 질환은?
+① Wallerian degeneration
+② werdnig-Hoffman disease
+③ Dejerine-Sottas disease
+④ Becker’s muscular dystrophy
+⑤ amyloid neuropathy
+처음 나온 유형의 문제입니다. 임성철 교수님께서 대탈마를 하셔서 21p마 꼼꼼하게 보세요,,
+일단 onion bulb 개념을 잡고가면,
+onion bulb는 retrograde하게 발생하는 axonal demyelination과 segmental demyelination에 의해 발생합니다. 수초의 감소와 onion bulb의 특징을 가지는 질환은 보기 중 3번뿐입니다.
+1 X : wallerian degeneration - anterograde degeneration
+2 X : werdnig-hoffman - spinal muscular atrophy 의 대표적인 type로 grouped atrophy가 특징
+3 O : Dejerine-Sottas dz - segmental demyelination의 대표적인 질환
+4 X : becker's muscular dystrophy - fiber size variation, dystrophin 결핍
+5 X : amyloid neuropathy - muscle fiber의 amyloid화
+(2) Segmental demyelination
+중간에 끊긴 듯한
+부분이 랑비에르 결절
+segmental demyelination
+<Multifocal motorneuropathy 환자의 신경 다발>
+- nerve biopsy 해서 병리과에 보내게 되면 n. fiber 하나만 needle로 째서 보게 됨 (teasing)
+- Silver stain으로 Axon을 염색하고, P₀ stain으로 Myelin을 염색(rustic. 녹슨듯함)하면 Nerve fiber의 형태를 관찰할 수 있다.
+① Normal axon
+- Myelin이 끊기지 않고 Exon 전체를 빙 둘러싼 모습을 관찰할 수 있다.
+- 초록색 원 내의 움푹 들어간 부분이 바로 랑비에르 결절이다.
+② Segmental demyelination 21Pま
+: demyelination이 nerve fiber 전체에 diffuse하게 나타나지 않고 두 랑비에르 결절 사이에서
+발생하는 것을 segmental demyelination이라 한다.
+- 전체가 아닌 부분이 분절로 demyelination 된 것을 볼 수 있다. axon은 그대로 지나가고 있는 것이
+관찰됨.
+- 여러 곳의 신경다발에서 보이면 multifocal motorneuropathy.
+▶ Hypomyelinated Axons in Dejerine-sottas d's : Demyelination에 의해 발생하는 질병 중 하나.
+<Dejerine-sottas disease> <Normal nerve>
+- Dejerine-sottas dz.
+: 초록색 원 안에 Hypomyelinated neuron이, 왼쪽 하단에서는 demyelinated neuron이 관찰됨. myelin이
+얇아져 있음.
+(위 disease그림 왼쪽 상단에서도 다른 axon들과 비교했을 때 axon 크기에 비해서 얇아진 myelin을 확인할 수 있음)
+③ Segmented Degeneration의 과정
+a. myelin digestion chamber가 나타난다.
+b. demyelination 후 denuded (벗겨진) axon에 의해 remyelination이 자극되어 정상과는 대조적으로 2개 이상의
+Schwann cell에 의해 myelin 형성. (정상 : 랑비에르 결절 하나에 Schwann cell 하나)
+c. myelin 손상이 반복되면 Schwann cell의 증식이 반복되어 Schwann cell의 cytoplasmic process가 axon을
+중심으로 onion bulb ま 형성
+- 빨간 원 : demyelinated axon
+- 검은색 화살표 : Schwann cells
+④ Onion bulb (=Nerve hypertrophic neuropathy) 王ま, 19Pま19ま21Pま
+← remyelination
+: 중간에 보이는 붉은 부분들
+이 schwann cell의 핵.
+핵이 여러 개이므로 여러 개
+의 슈반세포가 겹쳐져 있음을
+알 수 있다.
+· Onion bulb의 정의
+① demyelination에 대한 보상작용 19Pま 으로 인한 remyelination.
+② Nerve hypertrophic neuropathy의 일환.
+③ Retrograde하게 발생하는 Axonal demyelination과 Segmental demyelination에 의하여 발생함. ま
+· Onion bulb의 생성 기전
+: demyelination에 의해 기능 장애가 일어난 Nerve fiber가 기능 보전을 위해 Schwann cell의 과증식을 유도함으로써
+여러 개의 Schwann cell이 하나의 Myelin segment를 구성하게 된 것. 이러한 상태의 Nerve fiber 단면이 마치 양파
+의 단면과 비슷하여 Onion bulb라고 지칭함.
+(3) Wallerian degeneration 19Pま21Pま20ま (→ axonal injury, anterograde degeneration) 12ま
+① Wallerian degeneration의 정의 20ま
+: 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화.
+- peripheral n.의 trunk가 예리한 칼 등에 의해 완전히 transection 되었거나, 중장비, 프레스 등에 의해 작업자가
+완전히 crushing injury받게 된 다음 나타나는 대표적인 소견.
+② Wellerian degeneration의 진행 과정
+a. Central chromatolysis
+: 제일 먼저, Cell body에 Swelling이 일어나고, 세포질에 Diffuse하게 분포되어 있던 Nissl body는
+Peripheral로 이동한다.
+- 핵과 nissl body가 가장자리로 밀려나고 가운데가 텅 비어있는 듯한 모습.
+cf) normal : 핵이 가운데 있고 그 주위에 Nissl substance(RNA 풍부)가 존재하고 있는 상황.
+b. 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성된다.
+- Anterograde degeneration
+: 랑비에르 결절 부위에 절단이 일어났을 경우, 절단 부위에서 Synapse 방향으로 퇴행성 변화가
+발생한다.
+- Dying back
+: Myelin 중간에서 절단이 일어났을 경우, 해당 부위에서 Cell body 쪽으로 Retrograde 변성이 일어나 절단된 Myelin이 소실되고 나면 다시 Synapse 방향으로 퇴행성 변화가 발생하는 현상.
+③ Wellerian degeneration의 특징
+: 보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어주면 다시 연결된다.
+myelin도 다시 재생되어 기능 회복이 가능하다. wallerian degeneration 에서는 재생이 일어나고 세포가 죽는
+일은 많지 않다.
+⇒ 이 덕분에 신경이 다쳐도 잘린 신경 중간의 이물질들을 제거하고 다시 이어주면 reconstruction 되어 기능할 수 있다고
+합니다. 단, peripheral n.의 경우만 가능하고 CNS는 불가능하다고 합니다.
+4) Axonal degeneration (Wallerian degeneration과 개념이 약간 다름) 15ま, 17ま
+① Axonal degeneration의 정의
+: Toxic material exposure or Anoxic environment 상황 등에 의해 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 신경 세포가
+견디기 어려운 상태가 된다. 이 때, Cell body를 최후까지 보전하기 위해 먼저 축삭변성(axonal
+degeneration)이 일어나는 경우를 말한다.
+Wallerian degeneration과는 달리 퇴행성 변화의 근원이 neuron에 있다.
+(신경말단부터 cell body쪽으로 죽어갑니다.)
+axon이 끊어진 모습
+<Wallerian degeneration 소견들>
+① 정상 신경들은 온전한 검은색 줄. 신경이 끊긴
+애들은 끊긴 지점부터 말단으로 쭉 이어지는 곳에
+beaded pattern으로 axon이 보임
+(anterograde하게 죽음)
+② axon이 끊긴 부분에서 macrophage가 debris를
+잡아먹어서 텅 비어 보이는 모습
+③ myelin을 잡아먹고 있는 macrophage가
+chamber처럼 줄 지어 있는 것이 보임.
+(myelin digestion chamber)
+<Axonal degeneration>
+: 신경원 자체가 안 좋으면 신경 말단부터
+cell body 쪽으로 죽어나간다.
+① Dying back 말단부터 말라서 죽음
+: neuron 자체가 상해버렸기 때문에
+cell body가 목숨 부지하기 힘든 상황.
+neuron은 시냅스 부위부터 Cell body
+방향으로 죽어간다.
+② axonal degeneration은 reunion 불가능.
+<Wallerian degeneration VS Axonal degeneration> 20pま
+Wallerian degeneration
+axonal degeneration
+발생 기전
+말초신경 절단
+neuron의 대사 이상
+Degeneration의 주된 방향
+Anterograde
+Retrograde
+Dying back
++
++
+Cell body 변성
+Perikaryon swelling, central chromatolysis
+Neurogenic atrophy와 Muscular dystrophy의 특징을 구분하여 비교하는 것은 대왕마 중의 왕마입니다!
+곁들여 Wallerian degeneration과 Axonal degeneration의 특징을 구분, 비교하는 것도 중요하니 반드시 챙겨가세요!
+① target fibers ② small angulated fibers ④ grouped atrophy는 Neurogenic atrophy의 4대 특징 중 일부이고, ⑤ pyknotic nuclear clumps는 세포사멸 과정 중의 근육 세포에서 나타나는 비가역적인 염색체 응축으로 Muscular dystrophy에서 관찰할 수 있는 조직학적 소견입니다.
+③ onion bulb pattern은 Segmental demyelination과 Axonal degeneration에서 나타나는 조직학적 소견 중 하나이지만, 임성철 교수님께서 수업 시간에 Segmental demyelination의 가장 큰 특징으로 강조하셨으므로 Onion bulb pattern = Segmental demyelination! 으로 암기해주세요.
+26
+신경절단(transection)에 따른 변화를 설명한 것이다. 거리가 먼 것은?
+① axon의 dying-back 이 초래될 수 있다.
+② central chromatolysis
+③ perikaryon swelling
+④ axonal degeneration
+⑤ anterograde degeneration of axon
+[출처] 신경계학 12번 황종철 /임성철 교수님/김주혜()
+[정답] ④
+2
+Waller 변성의 변병진행 순서를 바르게 나열한 것은?
+① cell body degeneration - myelin degeneration - macrophage infiltration
+② axonal degeneration - myelin degeneration - macrophage infiltration
+③ myelin degeneration - axonal degeneration - macrophage infiltration
+④ axonal degeneration - macrophage infiltration - myelin degeneration
+⑤ cell body degeneration - macrophage infiltration - myelin degeneration
+이 문제도 처음 나온 문제입니다. wallerian degeneration이 진행하는 순서에 대해서 에서 내용을 찾을 수 없었습니다.
+일단 wallerian degeneration은 anterograde 하기 때문에 cell body는 degeneration이 없습니다.
+그래서 1, 5번은 제외할 수 있고 axon이 myelin보다 먼저 죽기 때문에 3번도 제외 가능합니다.
+교수님께서 2번이라 하시니, 저대로 통암기하는 것이 좋을 듯합니다. 구글링해서도 찾기 어려웠습니다.ㅠ
+그나마 찾은 문장에서 아래 코멘트가 있는데 myelin degeneration -> macrophage infiltration을 뒷받침할 수 있을 것 같습니다.
+* myelin이 손상되면 degeneration 발생 → macrophage 동원되어 손상된 myelin 제거.
+<Wallerian degeneration 소견들>
+① 정상 신경들은 온전한 검은색 줄. 신경이 끊긴
+애들은 끊긴 지점부터 말단으로 쭉 이어지는 곳에
+beaded pattern으로 axon이 보임
+(anterograde하게 죽음)
+② axon이 끊긴 부분에서 macrophage가 debris를
+잡아먹어서 텅 비어 보이는 모습
+③ myelin을 잡아먹고 있는 macrophage가
+chamber처럼 줄 지어 있는 것이 보임.
+(myelin digestion chamber)
+① Wallerian degeneration의 정의 20ま
+: 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화.
+- peripheral n.의 trunk가 예리한 칼 등에 의해 완전히 transection 되었거나, 중장비, 프레스 등에 의해 작업자가
+완전히 crushing injury받게 된 다음 나타나는 대표적인 소견.
+② Wellerian degeneration의 진행 과정
+a. Central chromatolysis
+: 제일 먼저, Cell body에 Swelling이 일어나고, 세포질에 Diffuse하게 분포되어 있던 Nissl body는
+Peripheral로 이동한다.
+- 핵과 nissl body가 가장자리로 밀려나고 가운데가 텅 비어있는 듯한 모습.
+cf) normal : 핵이 가운데 있고 그 주위에 Nissl substance(RNA 풍부)가 존재하고 있는 상황.
+b. 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성된다.
+- Anterograde degeneration
+: 랑비에르 결절 부위에 절단이 일어났을 경우, 절단 부위에서 Synapse 방향으로 퇴행성 변화가
+발생한다.
+- Dying back
+: Myelin 중간에서 절단이 일어났을 경우, 해당 부위에서 Cell body 쪽으로 Retrograde 변성이 일어나 절단된 Myelin이 소실되고 나면 다시 Synapse 방향으로 퇴행성 변화가 발생하는 현상.
+16. 22세 젊은 남자 forearm deep laceration으로 median nerve의 transection 발생. 이후 이 신경에 초래할 변화는 ?
+① wallerian degeneration
+② fibrinod necrosis
+③ coagulation necrosis
+④ segmental degeneration
+⑤ chronic inflammation
+정답 : 1
+3
+다음 근생검 소견을 보고 가장 가능성이 높은 질환은?
+① chronic denervation with reinnervation
+② chronic denervation without reinnervation
+③ duchenne muscular dystrophy
+④ Becker's muscular dystrophy
+⑤ acute dennervation with reinnervation
+강의안 그림에서 출제하신 것 같습니다. 근육 조직 염색을 했을 때 염색 양상이 grouping되어 있다면 denervation이 있었고 그 이후 reinnervation까지 모두 완료된 것입니다.
+(7) Effect of Denervation 大王ま17객/주ま (근육의 atrophy로 인해 핵이 커 보인다.)
+① 후천적 denervation atrophy의 특징 19Pま21Pま王ま → neuropathic 소견임을 알 수 있다.
+· Pyknotic nuclear clumps : 세포의 크기가 줄어드는데 반해 핵이 진해지고 상대적으로 비중이 커짐
+· target fiber (= Bull’s eye 양상) : NADH와 Gomori 염색을 통해 center의 target fiber 확인!
+(=bull’s eye) (denervation 있는 m. fiber라는 뜻)
+· grouped atrophy : 한 Type의 neuron이 변성되어 소실되면 denervation이 일어나고,
+해당 Type의 neuron으로부터 신경 지배받던 근육 다발들 모두가 atrophy 상태가 된다.
+여러 개의 muscle이 쪼그라들어 작아진 모습.
+→ 조금 지나면 regeneration 된다.
+· small angulated fiber : denervation에 의해 위축된 하나의 근육 다발의 양상.
+둥근 모습의 근육 세포가 각이 져 모난 모양이 된다.
+- 특징적으로, denervation된 muscle fiber는 reinnervation이 되든 안되든지 상관없이 grouped atrophy를
+일으킬 수 있다.
+- 다른 muscle fiber들은 둥글둥글한 반면 atrophy 되어 각진 모습을 볼 수 있다.
+(다른 n. fiber가 지배하는 근육들도 중간에 섞여있기 때문에 완전한 type grouping은 아닐 수 있음)
+교수님曰 : 근육 조직 염색 후 관찰했을 때 염색 양상이 명확하게 나뉘어져 보인다면, 즉 적당히 섞여 있지 않다면
+denervation이 있었고 그 이후 Reinnnervation까지 모두 완료 19Pま되었다고 진단할 수 있다.
+(Fiber type grouping)
+② 선천적 denervation atrophy의 예시
+: spinal muscular atrophy (SMA) 18ま (= infantile motor neuron disease)
+- 신생아가 태어나자마자 축 늘어져서 젖 빠는 힘은 고사하고 숨 쉴 힘조차 없어서 태어나자마자 죽거나 병이
+심각한 상태로 지속되다가 2년 안에 죽게 되는 질병
+a. Spinal muscular atrophy의 정의
+: Survival of motor neuron 1(SMN1) gene의 유전적 결함에 의해서 발병하는 panfascicular atrophy
+→ muscle fiber 전체 내지는 큰 다발이 한꺼번에 atrophy 돼서, 운동도, 걷지도, 서지도 못하게 됨.
+b. Spinal muscular atrophy의 특징 王ま
+· neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표 질환 19Pま21Pま
+c. Spinal muscular atrophy의 임상 양상 18ま
+· floppy baby (목도 못 가누고 사지도 축 처져 있음)
+: 출생 직후~4개월부터 근육 위축 증상이 시작된다. 특히 pelvic, scapular girdle의 atrophy 증상이 심각해
+단 한 번도 스스로 일어나지 못하고 결국 삼킴 장애, 호흡 부전 등을 겪으며 3살 이전에 죽는다.
+· SMA의 m/c type : Werdnig-Hoffmann disease 13ま20주ま
+· Anterior horn cell의 문제로 인해서 발생하는 Lower motor neuron disease. 18ま
+- O : grouped atrophy, pancytoatrophy, round fiber atrophy
+- X : angulated, fibrosis 19Pま
+< X- linked muscular dystrophy > 21년 추가
+: actin과 dystroglycans 연결해주는 dystrophin이 줄어들거나 없는 상태
+· actin: myocyte 세포질 내의 cytoskeleton
+· dystrophin : actin이 근육 수축에 관여하기 위해 cell membrane에 존재하는 transmembrane protein과
+결합할 때, 그 사이를 연결해주는 역할. 그래서 ECM의 anchor와도 연결 중.
+· trans memb. ptn.: sarcoglycan, dystroglycan 2종류.
+· laminin2: laminin2 단백질 내의 알파2 chain과 transmembrane protein의 사이에 anchor 단백질이 존재.
+- dystrophin이 x-linked하게 작용 못하게 되면 뒤센 타입, 베커 타입의 muscular dystrophy 가능
+- laminin의 α2-chain에 문제가 생기면 congenital muscular distrophy
+loss of choline acetyltransferase 얼마나 소실되었는가 -- 5번은 양의 상관관계가 아니라 음의 관계라서 틀린 보기
+즉 choline acetyltransferase가 적을수록 dementia와 상관관계가 있습니다.
+synaptophysin immunoreactivity (synaptophysin의 면역염색정도) 정비례해서 -- 2번
+amyloid burden 축적량이 얼마나 많은가 -- 1번
+4번 senile plaque도 Aβ-amyloid precursor ptn(APP)에서 유래하기 때문에 양의 상관관계입니다.
+(2) Degenerative disease, cortex
+① Alzheimer Disease 12ま, 19Pま
+: m/c cause of dementia in older adults.
+neurofibrillary tangles과 Senile(neuritic) plaque가 존재한다는 것이 가장 특징적!
+a. 임상 양상
+· Micro
+① neurofibrillary tangles : 단백질 tau가 비정상적으로 과인산화가 초래되어 형성
+→ 정상적인 ubiquitin-proteasome system을 거치지 못하고 발생
+② senile(neuritic) plaque : 주성분 Aβ-amyloid precursor ptn(APP)에서 유래
+③ cerebral amyloid angiopathy (CAA); 혈관 두꺼워짐 ⟶ perfusion, diffusion 장애
+④ selective loss of cerebrocortical neurons → 상대적으로 glia cell이 증가
+⑤ granulovacuolar degeneration
+⑥ Hirano bodies (그나마 살아있는 세포에서 inclusion을 갖는 소견)
+b. 분자 유전 & Pathogenesis : Aβ 와 tau protein의 축적이 가장 큰 특징!
+· plaque: deposit of aggregated Aβ peptides in nueropil (plaque의 p와 peptides의 p)
+· tangle: aggregates of microtuble binding protein tau (tau는 ‘t’ 자로 시작하니까 tangle로 암기!)
+→양에 비례해서 증상을 초래하게 됩니다.
+- Alzheimer brain에서는 neuron 주위에 amyloid plaque가 축적되고 microtubule protein인 neurofibrillary tangle이 neuron 세포질 내에서 관찰된다. 이는 axon 쪽에 존재하던 tau 단백질이 soma 쪽으로 재배치되어 일어나는 현상이다.
+① role of Aβ 19Pま
+: APP(amyloid precursor protein)가 secretase에 의해 분해되는
+과정의 오류로 인해
+Aβ peptide라는 불용성의 단백질이 형성
+→ 뇌실질과 혈관 주변에 침착
+→ Aβ와 amyloid가 신경세포 파괴
+→ 치매 초래
+- Aβ peptide에 의해 형성된 senile plaque
+- 정상 뇌세포
+: 세포막에 정상적으로 존재하는 APP가 α-secretase → γ-secretase에 의해 분해되면 soluble fragment 형성
+- Alzeheimer 뇌세포
+: β-secretase → γ-secretase에 의해 분해되면 Aβ peptide(insoluble)를 형성
+→ microglial cell에 의해 세포질 밖으로 방출되고 축적되어 amyloid fibrils를 만듦 (insoluble)
+→ 뇌실질과 혈관 주변에 침착되어 Aβ plaque를 만든다.
+→ Aβ amyloid에 더불어 Tau tangle까지 형성되면 신경세포 파괴 → 치매 초래
+=> 결국 amyloid fibril에 의한 tangle과 dystrophy가 일어남
+→ 왼쪽의 경우, 정상인의 경우로 알파, 베타, 감마 secretase가 다 작동해서 soluble
+→ 오른쪽의 경우 베타로 먼저 잘리고 감마로 잘린 것으로 Aβ peptide가 만들어 지는데 얘는 insoluble
+→ 만들어진 Aβ monomer 도 insoluble 하며 얘들이 뭉쳐 Aβ oligomer 만들고 더 뭉쳐 세포 죽임
+(참고)
+② role of tau 19Pま
+- tau는 axon에 존재하는 microtubule-associated protein.
+AD 환자는 이 물질이 cell body로 이동해서 문제가 된다.
+- AD에서 tangle이 만들어지면 somatic-dendritic distribution이 일어나고 인산화 초래
+→ microtubule의 결합 능력 상실, 다른 곳으로 이동하면서 문제 발생.
+neurofibrillary tangle을 갖고 있는 세포는 정상적인 기능을 할 수 없고, 결국 죽게 된다.
+▶ 정상적 neuron이라면 dendrite보다 axon이 훨씬 더 장축이어야 하지만, 짧다. microtubule assembly 되어 있어야
+할 tau가 neuronal cell body나 dendritic process 쪽으로 가 aggregate, 덩어리 형성, cell body를 죽여버림.
+③ other genetic risk factors
+: apolipoprotein E (ApoE) allele ε4 (19번 염색체) - Aβ generation and deposition 촉진
+최근 herpes simplex 에 걸리면 AD에 걸릴 확률이 높다고 결과가 나왔습니다.
+그 이유는 herpes simplex의 저강도, 끊임없는 만성 염증
+(치주염도 예시로 들어주셨습니다.)이 있는 사람에게 ApoE allele ε4가 많아
+Aβ peptide가 많아지기 때문입니다.
+④ role of inflammation
+Aβ : microglia , astrocyte 로부터 염증반응 유발 → damage 초래
+⑤ basis for cognitive impairment – <Dementia의 중증도와 상관관계가 있는 Factor들>
+- number of neurofibrillary tangle 많을수록
+- loss of choline acetyltransferase 얼마나 소실되었는가
+- synaptophysin immunoreactivity (synaptophysin의 면역염색정도) 정비례해서
+- amyloid burden 축적량이 얼마나 많은가
+⑥ biomarkers (빠른 detection으로 질병진행속도 늦춤) 15P, 17P, 18Pま
+- 18F-labeled amyloid binding compound
+: PIB(Pittsburgh compound B) 를 이용한 brain imaging (amyloid의 양적변화 확인)
+너무 비싸다 (피츠버그 의과대학에서 만듦, 1-2명 환자에게 쓰이는 돈이 200만원,,자주 안쓰인다.)
+→이제 가격이 많이 내려갔다고 함.
+- PET CT에 사용(불소와 당을 결합하여 주사한다. 종양은 당을 많이 먹어 종양을 잘 볼 수 있다)
+- increased phosphorylated tau
+- reduced Aβ in CSF 20Pま20ま
+: brain에 Aβ peptide가 모여 있거나 ELISA detector가 monomer Aβ peptide만을 인식할 수 있기 때문일 것으로 추측 중.
+(cf) neuron에 oligomer 형태로 붙어서 monomer는 감소, oligomer는 증가.
+monomer의 감소가 심할수록 측정되지 않은 oligomer는 증가 → amyloid burden이 높다. (조기진단에 사용)
+→ preclinical detection
+→ pharmacologic trials
+① PET-CT를 통한 뇌내 아밀로이드 측정도 가능하지만 가장 빨리 예측할 수 있는 진단법은 ② CSF 내 Aβ monomer의 감소입니다.
+주1
+다음과 같은 소견을 보이는 대표적인 질환은?
+① grouped angular atrophic muscle fibers
+② fiber-type grouping
+③ collateral sprouting of terminal axons
+④ reduced neurons in anterior horn of spinal cord
+답 : ALS(amyotrophic lateral sclerosis) or 루게릭(Lou Gehrig’s disease)
+ALS(Amyotrophic lateral sclerosis)환자 또는 루게릭병 환자의 spinal cord 생검 소견에는
+grouped atrophy, small angulated fiber, collateral sprouting, fiber-typing grouping이 있습니다. 또한 루게릭병은 ant. horn을 침범하여 amyotrophy를 일으킵니다.
+자세한 것은 관련이론을 참고해주세요.
+21년도 신경계학 1-1
+(5) Degenerative disease affecting motor neurons
+① Amyotrophic lateral sclerosis (ALS) ま20Pま21Pま20ま 미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+= Lou Gehrig disease 루게릭병
+- AD trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+→ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract의 neuron이 죽고 딱딱하게 변함 = Upper motor neuron dz.
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : lat. corticospinal tract 침범, hyper-reflexia (lateral)
+<Spinal cord 조직생검 소견>
+· grouped atrophy
+· small angulated fiber
+· collateral sprouting → fiber type grouping
+- grouped atrophy일어난 모습.
+small angulated fiber
+- 시간이 지나면 나머지 정상 부분들도
+atrophy 일어남
+뒤의 신경보다 앞의 신경이 더 얇고 atrophy 일어났음을 확인해볼 수 있다.
+(ant. horn을 침범했다는 증거)
+motor neuron이 소실되고 atrophy가 심하게 나타남 → gliosis로 대치됨
+ ant. horn(m. 로 바로 innervation함)이 amyotrophy를 일으킨다.
+= 모든 Skeletal muscle의 atrophy와 ataxia가 발생한다.
+- 입을 못 다뭄. 손에 힘이 없어 물건 놓치거나 컵 깨는 등의 증상. 숨도 못 쉬는 상황이 됨.
+- 스티븐 호킹도 루게릭 병.
+① Lou Gehrig disease은 progressive neurodegenerative disease입니다.
+② multiple sclerosis는 자가면역질환 중 하나이며 탈수초성 질환입니다.
+나머지 보기들은 유전적 소인이 있는 근육 질환이기 때문에 답이 될 수 없습니다
+20. 다음 중 ALS에 대한 설명으로 알맞지 않은 것은?
+① papovavirus와 연관되어 발병
+② 척수앞뿔의 운동신경원 침범
+③ 가쪽 피질척수로 침범
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축 및 근섬유속성연축
+정답 : ①
+<관련내용 : p. 13>
+② ALS는 ant. horn을 침범하여 UMN, LMN lesion을 모두 일으킴
+③ ALS의 정의 : ant. horn cell 손상 + pyramidal(corticospinal) tract 손상
+④ UMN lesion시 근육이 위축
+⑤ LMN lesion시 반사가 항진
+<관련내용 : p. 13>
+Amyotrophic lateral sclerosis (ALS) 11ま/ 12ま(재시)
+- Lou Gehrig disease 루게릭병, MOTOR NEURON DISEASE
+- AD trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : corticospinal tract 침범, hyperreflexia
+주2
+보행장애가 있는 남자의 종아리 근육 생검소견이 다음과 같고 dystrophin 면역염색소견이 제시된 사진과 같다면 진단명은?
+① endomysial fibrosis
+② fiber-size variation
+③ rounded atrophic fibers
+④ nuclear internalization
+답 : Becker’s muscular dystrophy
+남자의 나이가 나와 있지 않으므로 문제에서 주어진 조건만으로는 Duchenne muscular dystrophy와 Becker’s muscular dystrophy를 구별할 수 없습니다. (뒤센- 12살 이전 발병, becker- 성인에게서 발병)
+조직 사진을 보고 풀어야 하는 문제였습니다.
+Becker’s muscular dystrophy는 dystrophin 면역염색 시 정상보다 약하게 염색됩니다. (뒤센은 dystrophin이 아예 없어지는 양상)
+21년도 신경계학 1-1
+(2) Becker's muscular dystrophy (듀센이 20세 쯤 사망하는 것에 비해 더 오래 생존!)17ま
+- Duchenne 보다 늦게 발현
+- 서서히 진행
+- 성인까지 생존
+- late-onset (20대에 발병하지만 30대 이후에도 발생할 수도 있다. 건강하다가 특정 event 이후로 발병 양상을 보인다.)
+임상증상 경미, long survival, 말단보다는 central part( hip girdle)부터 muscle dystrophy 일으킴.
+- endomysial connective tissue 증가하여 calf muscle의 pseudohypertrophy
+- dystrophin mutation 되어 줄어들거나 molecular type이 변경된다. (Xp21에 병의 유전인자 존재)
+- serum CK : very high
+- mental retardation
+<Pseudohypertrophy>
+① 12세 이하 (뒤센과 유사) : muscle의 degeneration 소견.
+② 다음 번 관찰 : regeneration 일어난 소견.
+③ 27세 : endomesial space에 ibrosis 일어나고, muscle fiber의 size가 다양. 핵이 internalization됨.
+이렇게 늦게 진단을 받게 될 경우, 최종 단계의 양상이 보인다.
+④ distrophin 면역염색 시 정상보다 약하게 염색됨. (뒤센은 dystrophin이 아예 없어지는 양상)
+⑤ Western blot : distrophin이 줄어들거나 abnormal한 size를 보임.
+별다른 부가 설명 없이 Western blot 결과 사진만 보여주고 진단명을 적으라고 하셔서 모두를 당황하게 했던 문제입니다. Dystrophin을 암호화하는 유전자의 문제로 인해 생기는 질병에는 대표적으로 Duchenne muscular dystrophy와 Becker’s muscular dystrophy가 있습니다. 두 질병의 특징을 반드시 비교해서 암기해두세요!
+추가로 주관식을 대비하여 질병 명의 스펠링을 정확히 알아두세요. 또, 사람 이름은 반드시 첫 글자를 대문자로 작성해야 합니다!
+Duchenne muscular dystrophy는 dystrophin을 암호화하는 유전자 자체가 결여되어 근육 세포 내에 dystrophin이 존재하지 않습니다. 문제에 주어진 Western blot 소견과 일치하는 것은 Duchenne muscular dystrophy 입니다.
+이와 비교하여 Becker’s muscular dystrophy는 dystrophin 유전자의 개수가 일반인에 비해 매우 적거나 (decreased density), 개수는 비슷하나 dystrophin의 분자량이 정상적인 dystrophin에 비해 적은 양상 (size variation)을 보입니다.
+87
+32세 남자환자가 수년전부터 slowly progressive muscle weakness가 있어왔다. myalgia가 없고, 최근에 보행이 점점 힘들어지고 무거운 물건을 들기 어려웠다고 한다. 근생검상 fibrosis, Western blot상 dystropin이 focal positivity를 나타내었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+[정답] : ② Becker muscular dystrophy
+1
+젊은 22세 여자가 수년전부터 slowly progressive muscle weakness 가 있어왔다.
+myalgia는 없었다. 최근 보행하기가 힘들어지고, 무거운 물건을 들 수가 없다. Deltoid muscle biopsy 상 fiber size variation이 보였고, immunohistochemical staining 상 근섬유주변의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+정답 : Becker's muscular dystrophy
+32
+수년전부터 서서히 진행되고 있는 사지근육의 weakness를 주소로 30세 남자분이 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 약하게 염색되었다. 의심되는 질환은?
+① Myathenia gravis
+② Charcot-Marie-Tooth disease
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Becker muscular dystrophy
+[출처] 임성철교수님 20161103 18번 / 복원자 최홍익 [정답] : ⑤
+[풀이] 매년 출제되는 임성철 교수님 왕마입니다.
+근섬유의 dystrophin에 문제가 생기는 질환에는 Duchenne와 Becker muscular dystrophy가 있는데요, 여기 문제에서 30세환자가 수년전부터 서서히 증상이 진행되었다는 점에서 매우어릴 때 발병하여 20대에 사망하는 Duchenne와 감별할 수가 있습니다.
+16년도, 15년도 기출
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+(노영일) 15년도, 13년도 기출
+5세 남아가 근력 저하로 병원에 왔다. 누운 상태에서 일어설 때 먼저 손을 사용하여 옆으로 누운 다음, 다시 손을 사용하여 앉은 후 손으로 무릎을 짚고 손은 조금씩 넓적다리 쪽으로 옮기면서 일어섰다. PCR 검사에서 dystrophin 유전자 결실이 있었다. 진단은?
+① 전신형 중증근무력증
+② 선천 근육퇴행위축
+③ 듀센형 근육퇴행위축
+④ 아테토이드 뇌성 마비
+⑤ 중증 비대형 근육퇴행위축
+[정답] : ③ 듀샌형 근육퇴행위축
+<16년도 기출(3Q)>
+수년전부터 서서히 진행되고 있는 사지근육의 weakness를 주소로 30세 남자분이 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 약하게 염색되었다. 의심되는 질환은?
+① Myathenia gravis
+② Charcot-Marie-Tooth disease
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Becker muscular dystrophy
+정답 : ⑤
+<16년도 기출 (4Q) 주관식 >
+22세 여성이 slowly progressive muscle의 weakness를 주소로 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+답 : Becker muscular dystrophy
+14년도 기출
+32세 남자환자가 수년전부터 slowly progressive muscle weakness가 있어왔다. myalgia가 없고, 최근에 보행이 점점 힘들어지고 무거운 물건을 들기 어려웠다고 한다. 근생검상 fibrosis, Western blot상 dystropin이 focal positivity를 나타내었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+[정답] : ② Becker muscular dystrophy
+13년도 기출
+45. 28세 남자환자가 수년전부터 slowly progressive muscle Weakness가 있어왔다. myalgia가 없고, 최근에 보행 점점 힘들어지고, 무거운 물건을 들기가 어려웠다고 한다. triceps biopsy상 fibrosis, westren blot상 dystrophin 감소된 것을 볼 수 있었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+정답 : ②
+<12년도 기출 (주관식)>
+1. 어려서부터 잘 걷지 못한다는 13세 남자가 내원했다. 두 돌이 되어서도 잘 걷지 못하였고, 요즘에도 잘 넘어지고 까치발로 걷는다고 한다. 외관상 또래에 비해 지능이 낮아 보였다. 신체검사상 종아리의 비후가 관찰되었고, 혈액검사에서 CK가 매우 상승되어 있었다. 근생검에서 dystrophin이 전혀 관찰되지 않았다. 이 환자에게 적절한 설명은?
+답 : Duchenne muscular dystrophy
+2. 빈 칸을 채우시오.
+2세가 되어도 걷지를 못하던 남자 어린이가 4세가 되어서 까치발을 하고 걷는다며 내원하였다. 혈액 검사 상 CK가 매우 상승되어 있었다. 근육생검에서 grouped atrophy와 fibrosis가 관찰되었으며 특징적으로 면역 화학 염색했을 때 근세포막에서 ( )이(가) 전혀 보이지 않았으며, 유전자 검사에서 Xp21에 변이가 관찰되어 Duchenne형 근이영양증으로 확진하였다.
+답) Dystrophin
+20년도 기출
+01
+다발성 경화증 병소의 소견에 대한 내용이다. 다음 중 증가 소견을 보이는 것은?
+① axon
+② myelin
+③ oligodendrocyte
+④ astrocyte
+⑤ neuron
+다발성 경화증에서 특징적으로 astrocyte를 활성화, 증식시켜서 탈수초성 병변이 나타나게 됩니다.
+와 신경학 교과서에서 다발성 경화증에서 astrocyte의 증가에 대한 내용을 찾을 수 없어 관련 논문과 내용을 첨부합니다.
+Reactive astrocytes in multiple sclerosis impair neuronal outgrowth through TRPM7‐mediated chondroitin sulfate proteoglycan production, (A. Kamermans, 2018)
+“ In MS lesions, astrocytes gain a reactive phenotype due to dysfunction of the blood–brain barrier, ongoing inflammation and chronic demyelination. Reactive astrocytes can facilitate blood–brain barrier repair, secrete immunosuppressive molecules and exert neuroprotective properties.”
+다발성 경화증에서 astrocyte은 혈액-뇌 장벽의 기능부전, 염증과 탈수초화로 인해 반응성 표현형(?)을 가지게 됩니다. 활성형 astrocyte는 BBB의 복구를 촉진하고 면역억제 물질들을 분비합니다.
+(1) Multiple sclerosis
+- incidence: m/c demyelinating disease (∵ Auto-immunity)
+- 미국 : 1/1000 (유럽 및 온대지방에 호발, 동양은 드뭄)
+- HLA-DR2 antigen이 있는 사람에게 호발: 유전적 소인과 환경적 요인이 모두 작용했을 것으로 예측한다.
+- M:F=1:2
+- Age 20~40세 시작
+- White matter lesion: Oligodendrocyte가 주로 존재함.
+- 원인
+ⅰ) MS plaques 내 및 주변에 만성염증세포(TH1 Tcell)출현
+→ IFN-γ분비 → macrophage 활성화 → demyelination
+다발성 경화증은 자가면역질환이며 이로 인해 파괴되는 뇌조직을 복구하기 위해 astrocyte이 활성화되어 수가 많아지는 것이라고 유추하였습니다..
+1. 다발성 경화증(MULTIPLE SCLEROSIS)
+주로 뇌백질부 병변으로 원인은 잘 알려져 있지 않으나, 바이러스 감염에 의한 비정상적인 면역반응, 자가면역, 유전적 인자, 그리고 환경적 요소들이 관련된 것으로 파악된다. 이는 가장 흔한 탈수초성 질환으로서 미국의 경우 1천명당 1예의 빈도로 발생한다(유럽 및 온대지방에 많으나, 동양인은 드물다). 여성에서 더 흔하게 발생하며(M:F=1:2), 20-40세에 발병하여, 병의 경과가 오랜 기간의 재발과 회복을 반복한다. 증상은 감각이상, 운동장애, 방광증상, 안구진탕이 초래되며 대뇌와 척수의 탈수초화가 진행되면 양측 하지마비, 정신장애 등이 초래된다. 육안 병변의 소견은 sharply circumscribed gray discolorated regions(plaques)이 white matter에 산재되어 특징적인 “multiple" lesion을 형성하며, 이 병변은 surrounding white matter보다 더 단단하여 (”sclerosis") multiple sclerosis라 명명되었다. 호발 병소는 lateral ventricles의 angles이며, 주변과 sharply defined borders를 갖으며 주로 정맥(소정맥 or 세정맥)의 주위에 병변이 형성된다.
+cf) 다음은 보기 1번에서의 특정 HLA와 Multiple sclerosis의 관련성에 대한 지문입니다. (출처 wikipedia)
+Specific genes that have been linked with MS include differences in the human leukocyte antigen (HLA) system—a group of genes on chromosome 6 that serves as the major histocompatibility complex (MHC). That changes in the HLA region are related to susceptibility has been known since the 1980s, and additionally this same region has been implicated in the development of other autoimmune diseases such as diabetes type I and systemic lupus erythematosus. The most consistent finding is the association between multiple sclerosis and alleles of the MHC defined as DR15 and DQ6
+02
+Alzheimer disease를 임상적으로 가장 빨리 예측할 수 있는 진단법은?
+① PET-CT를 통한 뇌내 아밀로이드 측정
+② CSF 내 Aβ monomer의 감소
+③ senile plaque의 수
+④ tau의 인산화 정도
+⑤ 유전학적 소인평가
+① PET-CT를 통한 뇌내 아밀로이드 측정도 가능하지만 가장 빨리 예측할 수 있는 진단법은 ② CSF 내 Aβ monomer의 감소입니다.
+① role of Aβ 19Pま
+: APP(amyloid precursor protein)가 secretase에 의해 분해되는 과정의 오류로 인해
+Aβ peptide라는 불용성의 단백질이 형성되고, 그것이 축적되어 뇌신경세포를 파괴한 결과가 알츠하이머이다.
+-정상 뇌세포
+: 세포막에 정상적으로 존재하는 APP가 α-secretase → γ-secretase에 의해 분해되면 soluble fragment 형성
+-Alzeheimer 뇌세포
+: β-secretase → γ-secretase에 의해 분해되면 Aβ peptide(insoluble)를 형성
+→ microglial cell에 의해 세포질 밖으로 방출되고 축적되어 amyloid fibrils를 만듬 (insoluble)
+→ 뇌실질과 혈관 주변에 침착되어 Aβ plaque를 만든다.
+→Aβ amyloid에 더불어 Tau tangle까지 형성되면 신경세포 파괴 → 치매 초래
+=> 결국 amyloid fibril에 의한 tangle과 dystrophy가 일어남
+Huntington disease는 CAG서열이 반복되는 질환입니다.
+② Huntington Disease (HD) 11, 12주ま/ 17ま19ま
+a. Parkinson Disease의 증상
+- AD trait, paternal transmission
+- Huntingtin gene의 mutation(= polymorphic CAG trinuclotide repeat) 에 의해서 발생한다.
+- 30~40대에 대부분 증상이 시작 (인지 증상에 선행하여 운동 증상이 나타난다.)
+→ relentlessly progressive → 15년 정도 생존 후 사망
+- severe loss of striatal neurons (특히 caudate nucleus 위축 or 소실)
+Normal brain
+Huntington’s dz
+Huntington’s disease: caudate nucleus가 위축되어 concave, flatten 된 모양새
+brain atrophy가 심해 hydroencephalus가 발생하기도 한다.
+Normal brain: caudate nucleus가 통통하게 convex된 모양새
+- 움직임 통제 못하고 (uncontrolled movement) 진행되는 치매로 15년 정도 생존 후 사망
+- GABA-containing neuron 의 degeneration (caudate nucleus의 dopaminergic neuron 소실)
+→ striatal inhibitory control 상실되어 choreiform movement(무도병)를 보인다.
+- 원래 nigrostriatal, thalamocortical tract 등을 통해 motor cortex를 조율하게 되는데, 이 조율기능을 잃게 되는 것.
+- 증상: Chorea, 진행되면 bradykinesia와 rigidity 수반하는 parkinsonism 07주ま
+(parkinson disease가 아니라 parkinsonism!)
+Tri nucleotide의 축적으로 인해 생기는 질병에는 대표적으로 Huntington’s Disease (CAG), Friedreich’s Ataxia (GAA, Frataxin), Fragile X Syndrome (CGG) 등이 있습니다. 그 중, Huntington’s Disease와 Friedreich’s Ataxia는 임성철 교수님의 역대 기출에 자주 등장하는 질병이므로 꼭 숙지해주세요!
+삼염기 반복에 의하여 발생되며 질병의 경과가 심해질수록 운동 조화에 문제가 발생하며 종내에는 무도증까지 보일 수 있는 질병은 Huntington’s Disease 입니다. 헌팅턴 병의 환자들의 뇌 부검 상에서는 Caudate nucleus (꼬리핵, 미상핵)의 위축이 주로 관찰됩니다. 이와 달리 Parkinson’s Disease에서는 Substantia nigra (흑질)에서 탈색과 neuron degeneration, Lewy body 등이 관찰될 수 있다는 것을 반드시 알아두세요.
+<17-3Q 기출>
+19
+원위부 무도증, 인지장애, 정신장애 원인?
+⓵ 새줄무늬핵 Ach, GABA 감소
+⓶ 새줄무늬핵 GABA 감소
+⓷ 새줄무늬핵 dopamine 감소
+⓸ 새줄무늬핵 NE? 감소
+⓹ 창백핵의 serotonin 감소
+[출처] 12,13번 , 신경학책 / 김진호교수님 / 김둘이()
+[정답] ②
+[풀이] 헌팅톤병(Huntington disease, HD)은 보통염색체우성으로 유전되며 무도증과 더불어 정신증상과 인지장애의 3대 증상을 특징으로 하는 이상운동질환이다. 신경병리학적으로 이 질환은 주로 줄무늬체를 침범한다. (무도증은 주로 사지의 원위부는 물론 몸통과 얼굴, 목을 침범한다. 이러한 무도증이 주로 원위부에서 느리게 나타나는 경우 choreoathetosis(무도느린비틀림운동)이라고 하며, 무도증이 사지의 근위부에서 발생하여 진폭이 더 크고 격렬할 경우, ballsim(도리깨질)이라고 한다.) 헌팅톤병은 GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어 choreiform movement(무도병) 이다.
+새줄무늬핵은 neostriaum, 창백핵은 globus pallidus라고 한다.
+답을 확신할 수 없어서 이곳저곳 다 찾아봤는데 잘 모르겠습니다. 답은 새줄무늬핵 GABA감소입니다. 답을 맞춘 동기님께 직접 물어봤어요... 저도 왜 Ach감소가 아닌지 잘 모르겠습니다. 죄송합니다. 혹시 몰라서 책에서 찾은 내용은 그냥 올려둡니다.
+<16 기출>
+2
+중추신경을 침범하는 trinucleotide repeat disease를 1가지 이상 쓰시오
+[정답] : Huntington disease(헌팅턴병), Friedreich's Ataxia
+04
+다음 중에서 퇴행성 신경질환은?
+① Lou Gehrig disease
+② multiple sclerosis
+③ Werdnig-Hoffmann disease
+④ Duchenne muscular dystrophy
+⑤ leukodystrophy
+① Lou Gehrig disease은 progressive neurodegenerative disease입니다.
+② multiple sclerosis는 자가면역질환 중 하나이며 탈수초성 질환입니다.
+나머지 보기들은 유전적 소인이 있는 근육 질환이기 때문에 답이 될 수 없습니다.
+(5) Degenerative disease affecting motor neurons
+① Amyotrophic lateral sclerosis (ALS) ま, 20Pま 미국 야구선수 루게릭과 스티븐 호킹을 떠올리세요!
+= Lou Gehrig disease 루게릭병
+<Spinal cord 조직생검 소견>
+· grouped atrophy
+· small angulated fiber
+· collateral sprouting → fiber type grouping
+- AD trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+⇒ Amyotrophic = 근육의 atrophy = Low motor neuron disease
+lateral sclerosis = lat. corticospinal tract의 neuron이 죽고 딱딱하게 변함 = Upper motor neuron dz.
+> loss of lower motor n.: ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n.: lat. corticospinal tract 침범, hyper-reflexia (lateral)
+20. 다음 중 ALS에 대한 설명으로 알맞지 않은 것은?
+① papovavirus와 연관되어 발병
+② 척수앞뿔의 운동신경원 침범
+③ 가쪽 피질척수로 침범
+④ 대칭적 반사과다 및 경직
+⑤ 대칭적 근위축 및 근섬유속성연축
+정답 : ①
+<관련내용 : p. 13>
+② ALS는 ant. horn을 침범하여 UMN, LMN lesion을 모두 일으킴
+③ ALS의 정의 : ant. horn cell 손상 + pyramidal(corticospinal) tract 손상
+④ UMN lesion시 근육이 위축
+⑤ LMN lesion시 반사가 항진
+<관련내용 : p. 13>
+Amyotrophic lateral sclerosis (ALS) 11ま/ 12ま(재시)
+- Lou Gehrig disease 루게릭병, MOTOR NEURON DISEASE
+- AD trait(5-10%), chromosome 21관련
+- M>F, 40대 이상
+- lower motor neuron과 upper motor neuron 모두를 침범함
+> loss of lower motor n. : ant. horn 침범, neuronal muscle atrophy (amyotrophy)
+> loss of upper motor n. : corticospinal tract 침범, hyperreflexia
+주1
+3세 여아가 사지를 모두 침범하는 점차적인 weakness로 움직이기가 어려워졌다. 부모의 말에 따르면 특별한 질환을 앓은 적이 없고, 만기 정상분만을 하였다고 한다. 열은 없었으며 laboratory finding상 특이소견은 없었다. 근생검 소견상 근섬유의 grouped atrophy가 관찰되었다. 가장 가능성이 높은 질환은?
+답 : Werdnig-Hoffmann disease
+#임성철p
+관련이론 참고해주세요. 어린나이부터 사지를 침범하는 근력약화, grouped atrophy로부터 sma를 생각해주세요.
+#
+② 선천적 denervation atrophy의 예시: spinal muscular atrophy (SMA) 18ま
+<Floppy baby>
+노란색 실선 내i: denervation으로 인해 위축된 근육 다발
+연두색 점선 내: denervation되지 않은 근육 다발들이
+보상 반응으로 인해 hypertrophy를 일으킴.
+a. Spinal muscular atrophy의 정의
+: Survival of motor neuron 1(SMN1) gene의 유전적 결함에 의해서 발병하는 panfascicular atrophy
+(= infantile motor neuron disease)
+⇒ muscle fiber 전체 내지는 큰 다발이 한꺼번에 atrophy 돼서, 운동도, 걷지도, 서지도 못하게 됨.
+-3년 이상 못 산다.
+b. Spinal muscular atrophy의 특징 王ま
+· neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표 질환 19Pま
+· SMA의 m/c type: Werdnig-Hoffmann disease 13ま
+· Anterior horn cell의 문제로 인해서 발생하는 Lower motor neuron disease. 18ま
+c. Spinal muscular atrophy의 임상 양상 18ま
+· floppy baby (목도 못 가누고 사지도 축 처져 있음)
+: 출생 직후~4개월부터 근육 위축 증상이 시작된다. 특히 pelvic, scapular girdle의 atrophy 증상이 심각해
+단 한 번도 스스로 일어나지 못하고 결국 삼킴 장애, 호흡 부전 등을 겪으며 3살 이전에 죽는다.
+· O: grouped atrophy, pancytoatrophy, round fiber atrophy
+X: angulated, fibrosis 19Pま
+▶ denervation atrophy (선천적) : spinal muscular atrophy(SMA)
+- neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표질환
+① angulated X, fibrosis X, grouped atrophy O, pancytoatrophy O, round fiber atrophy O
+② SMA의 m/c type : Werdnig-Hoffmann disease 13ま
+③ floppy baby ; 한 번도 못 일어나고 3살 이전에 죽음
+주2
+말초신경이 절단되었을 때, 그 절단부이 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화를 무엇이라 하는가?
+답 : Wallerian degeneration
+#임성철p
+관련이론 참고해주세요. 절단부위 이하의 변성으로 정의를 외워주시면 쉽게 풀립니다.
+(3) Wallerian degeneration 19Pま (→axonal injury, anterograde degeneration) 12ま
+central chromatolysis
+anterograde degeneration
+dying back
+anterograde
+degeneration
+Wallerian degeneration
+① Wellerian degeneration의 정의
+: 말초신경이 절단 혹은 짓이겨졌을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성 변화.
+-peripheral n.의 trunk가 예리한 칼 등에 의해 완전히 transection 되었거나, 중장비, 프레스 등에 의해 작업자가 완전히 crushing injury받게 된 다음 나타나는 대표적인 소견.
+② Wellerian degeneration의 진행 과정
+a. Central chromatolysis
+: 제일 먼저, Cell body에 Swelling이 일어나고, 세포질에 Diffuse하게 분포되어 있던 Nissl body는 Peripheral로 이동한다.
+-핵과 nissl body가 가장자리로 밀려나고 가운데가 텅 비어있는 듯한 모습.
+cf) normal: 핵이 가운데 있고 그 주위에 nissl substance가 존재하고 있는 상황.
+b. 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성된다.
+Anterograde degeneration: 랑비에르 결절 부위에 절단이 일어났을 경우,
+절단 부위에서 Synapse 방향으로 퇴행성 변화가 발생한다.
+Dying back: Myelin 중간에서 절단이 일어났을 경우, 해당 부위에서 Cell body 쪽으로 Retrograde 변성이 일어나 절단된 Myelin이 소실되고 나면 다시 Synapse 방향으로 퇴행성 변화가 발생하는 현상.
+③ Wellerian degeneration의 특징
+: 보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어주면 다시 연결된다. myelin도 다시 재생되어
+기능 회복이 가능하다. wallerian degeneration 에서는 재생이 일어나고 세포가 죽는 일은 많지 않다.
+⇒ 이 덕분에 신경이 다쳐도 잘린 신경 중간의 이물질들을 제거하고 다시 이어주면 reconstruction 되어 기능할 수 있다고 합니다. 단, peripheral n.의 경우만 가능하고 CNS는 불가능하다고 합니다.
+Neurogenic atrophy와 Muscular dystrophy의 특징을 구분하여 비교하는 것은 대왕마 중의 왕마입니다!
+곁들여 Wallerian degeneration과 Axonal degeneration의 특징을 구분, 비교하는 것도 중요하니 반드시 챙겨가세요!
+① target fibers ② small angulated fibers ④ grouped atrophy는 Neurogenic atrophy의 4대 특징 중 일부이고, ⑤ pyknotic nuclear clumps는 세포사멸 과정 중의 근육 세포에서 나타나는 비가역적인 염색체 응축으로 Muscular dystrophy에서 관찰할 수 있는 조직학적 소견입니다.
+③ onion bulb pattern은 Segmental demyelination과 Axonal degeneration에서 나타나는 조직학적 소견 중 하나이지만, 임성철 교수님께서 수업 시간에 Segmental demyelination의 가장 큰 특징으로 강조하셨으므로 Onion bulb pattern = Segmental demyelination! 으로 암기해주세요.
+(7) Effect of Denervation 大王ま, 17ま객/주 (근육의 atrophy로 인해 핵이 커 보인다.)
+small grouped
+angulated (모가 있는, 각을 이룬)
+① 후천적 denervation atrophy의 특징 19Pま, 王ま
+· grouped atrophy: 한 Type의 neuron이 변성되어 소실되면 denervation이 일어나고,
+해당 Type의 neuron으로부터 신경 지배받던 근육 다발들 모두가 atrophy 상태가 된다.
+· small angulated fiber: denervation에 의해 위축된 하나의 근육 다발의 양상.
+둥근 모습의 근육 세포가 각이 져 모난 모양이 된다.
+· fiber type grouping
+· target fiber (= Bull’s eye 양상)
+- NADH와 Gomori 염색을 통해
+target fiber 확인!
+(=bull’s eye)
+(denervation 있는 m. fiber라는 뜻)
+(2) Segmental demyelination
+<Multifocal motorneuropathy 환자의 신경 다발>
+Silver stain으로 Axon을 염색하고, P₀ stain으로 Myelin을 염색하면 Nerve fiber의 형태를 관찰할 수 있다.
+① Normal axon
+· Myelin이 끊기지 않고 Exon 전체를 빙 둘러싼 모습을 관찰할 수 있다.
+· 빨간 원 내의 움푹 들어간 부분이 바로 랑비에르 결절이다.
+② Segmental demyelination
+: demyelination이 nerve fiber 전체에 diffuse하게 나타나지 않고 두 랑비에르 결절 사이에서 발생하는 것을
+segmental demyelination이라 한다.
+▶ Hypomyelinated Axons in Dejerine-sottas d's: Demyelination에 의해 발생하는 질병 중 하나.
+<Dejerine-sottas disease> <Normal nerve>
+·Dejerine-sottas dz.: 초록색 원 안에 Hypomyelinated neuron이, 빨간 원 안에 demyelinated neuron이 관찰됨.
+③ Segmented Demyelination의 과정
+a. myelin digestion chamber가 나타난다.
+b. demyelination 후 denuded (벗겨진) axon에 의해 remyelination이 자극되어 정상과는 대조적으로 2개 이상의
+Schwann cell에 의해 myelin 형성
+c. myelin 손상이 반복되면 Schwann cell의 증식이 반복되어 Schwann cell의 cytoplasmic process가 axon을
+중심으로 onion bulb ま 형성
+<Demyelination → Remyelination>
+<Remyelination>
+: 중간에 보이는 검은 부분이 Schwann cell의 핵.
+④ Onion bulb (=Nerve hypertrophic neuropathy) 王ま, 19Pま
+· Onion bulb의 정의
+① demyelination에 대한 보상작용 19Pま 으로 인한 remyelination.
+② Nerve hypertrophic neuropathy의 일환.
+③ Retrograde하게 발생하는 Axonal demyelination과 Segmental demyelination에 의하여 발생함. ま
+· Onion bulb의 생성 기전
+: demyelination에 의해 기능 장애가 일어난 Nerve fiber가 기능 보전을 위해 Schwann cell의 과증식을
+유도함으로써 여러 개의 Schwann cell이 하나의 Myelin segment를 구성하게 된 것.
+이러한 상태의 Nerve fiber 단면이 마치 양파의 단면과 비슷하여 Onion bulb라고 지칭함.
+<18-2Q 기출>
+19
+근　생검시 grouped atrophy, small angulated fiber, target fiber, fiber type grouping이 보일　때 진단명은? (영어 full term)
+답 : neurogenic atrophy
+<17-3Q 기출>
+27
+신경원성 근위축(neurogenic atrophy)의 특징적인 소견에 일치하지 않는 것은?
+⓵ Grouped atrophy
+⓶ Small angulated fiber
+⓷ Target cell
+⓸ fiber type grouping
+⓹ onion bulb pattern
+[정답] ⓹
+29
+수년간 진행되어 오는 대칭적 근육 weakness를 주소로 47세 남성이 입원하였다. 근육통 이나 관절통은 없었다. mental status의 변화도 없었다. 외상을 받은 적도 없다. 지난 2개월 전부터 음식물을 삼키거나, 대화하기가 점차 심해지고 있다. 근육 생검을 시행하였는데, 이때 예견되는 가장 가능성이 높은 소견은?
+①Grouped atrophy
+②Inflammation
+③Fibrosis
+④Irregular variation in fiber size
+⑤Fatty infiltration
+왕마 문제입니다.
+[출처] 2017년 10월 24일 12번 황종철 / 임성철 교수님 / 복원자: 김효진
+[정답]①
+[풀이] 1번은 neurogenic atrophy, 나머지는 muscular dystrophy에 대한 설명입니다.
+워낙 반복되는 문제라 그냥 외우셔도 문제 없습니다. 하지만 저처럼 나름 이해하고 싶으신 분들을 위해 풀이를 달아보자면, 우선 muscle 이상이므로 nerve 이상(neurogenic atrophy)에 의한 것인지, muscle 자체 이상(muscular dystrophy)에 의한 것인지를 구분해야 하는데, 그냥 위와 같은 지문이 나오면 nerve이상에 의한 것이라고 외워주시면 됩니다.
+<17-4Q 기출>
+17
+neurogenic atrophy의 부정적 소견 중 Grouped atrophy를 제외한 특징들을 쓰시오.
+정답: small angulated fiber, target fiber, fiber type grouping.
+33
+골격근의 neurogenic atrophy 시 관찰되는 특징적 생검소견을 쓰시오. (2개 이상 기술시 만점)
+정답: Grouped atrophy, small angulated fiber, target fiber, fiber type grouping 중 2가지
+<16-2Q 기출>
+1
+1. neurogenic atrophy의 부정적 소견 2가지를 쓰시오.
+[정답] : Grouped atrophy, small angulated fiber, target fiber, fiber type grouping.
+<15-1Q 기출>
+99
+신경원성 근위축 (neurogenic atrophy)의 특징적 소견에 일치하지 않는 것은?
+① Grouped atrophy
+② Small angulated fiber
+③ Target cell
+④ fiber type grouping
+⑤ onion bulb pattern
+[정답] : ⑤ onion bulb pattern
+<14-1Q 기출>
+85
+신경원성 근위축 (neurogenic atrophy)의 특징적 소견에 일치하지 않는 것은?
+① Grouped atrophy
+② Small angulated fiber
+③ Target cell
+④ fiber type grouping
+⑤ onion bulb pattern
+[정답] : ⑤ onion bulb pattern
+<13 기출>
+46. 신경원성 근위축(neurogenic atrophy)의 특징적인 소견에 일치하지 않는 것은?
+1) grouped atrophy
+2) small angulated fiber
+3) target cell
+4) fiber type grouping
+5) onion bulb pattern
+정답 : 5
+onion bulb pattern은 segmental degeneration의 특징임 (p.3)
+나머지 보기는 effect of denervation (p.6,7)
+36. muscle neurogenic dystrophy의 특징적인 근생검 소견을 쓰시오(2가지 이상)
+답 : grouped atrophy, small angulated fiber
+<관련내용 : p.6>
+▶ denervation atrophy (후천적)
+- grouped atrophy 11ま : denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임 13ま객/주
+<12 기출>
+02
+중년기에 mental function 장애와 motor coordination이 떨어지는 소견을 보이며, 특징적인 운동장애로는 choreoathetosis를 보였다. genetic test 상 trinucleotide CAG Repeats가 증가 되어 있었다. 부검 시 육안적 이상소견을 보일 가능성이 큰 부위는?
+① temporal lobe
+② mid brain
+③ caudate nucleus
+④ locus ceruleus
+⑤ dorsal root ganglion
+답 : ③
+Tri nucleotide의 축적으로 인해 생기는 질병에는 대표적으로 Huntington’s Disease (CAG), Friedreich’s Ataxia (GAA, Frataxin), Fragile X Syndrome (CGG) 등이 있습니다. 그 중, Huntington’s Disease와 Friedreich’s Ataxia는 임성철 교수님의 역대 기출에 자주 등장하는 질병이므로 꼭 숙지해주세요!
+삼염기 반복에 의하여 발생되며 질병의 경과가 심해질수록 운동 조화에 문제가 발생하며 종내에는 무도증까지 보일 수 있는 질병은 Huntington’s Disease 입니다. 헌팅턴 병의 환자들의 뇌 부검 상에서는 Caudate nucleus (꼬리핵, 미상핵)의 위축이 주로 관찰됩니다. 이와 달리 Parkinson’s Disease에서는 Substantia nigra (흑질)에서 탈색과 neuron degeneration, Lewy body 등이 관찰될 수 있다는 것을 반드시 알아두세요.
+② Huntington Disease (HD) 11, 12주ま/ 17ま
+a. Parkinson Disease의 증상
+- AD trait, paternal transmission
+- Huntingtin gene의 mutation(= polymorphic CAG trinuclotide repeat) 에 의해서 발생한다.
+- 30~40대에 대부분 증상이 시작 (인지 증상에 선행하여 운동 증상이 나타난다.)
+→ relentlessly progressive → 15년 정도 생존 후 사망
+- severe loss of striatal neurons (caudate nucleus 위축 or 소실)
+Huntington’s dz
+Normal brain
+Huntington’s disease: caudate nucleus가 위축되어 concave, flatten 된 모양새
+brain atrophy가 심해 hydroencephalus가 발생하기도 한다.
+Normal brain: caudate nucleus가 통통하게 convex된 모양새
+- 움직임 통제 못하고 진행되는 침해로 15년 정도 생존 후 사망
+- GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어 choreiform
+movement(무도병)를 보인다.
+- 증상: Chorea, 진행되면 bradykinesia와 rigidity 수반하는 parkinsonism 07주ま
+<17-3Q 기출>
+19
+원위부 무도증, 인지장애, 정신장애 원인?
+⓵ 새줄무늬핵 Ach, GABA 감소
+⓶ 새줄무늬핵 GABA 감소
+⓷ 새줄무늬핵 dopamine 감소
+⓸ 새줄무늬핵 NE? 감소
+⓹ 창백핵의 serotonin 감소
+[출처] 12,13번 , 신경학책 / 김진호교수님 / 김둘이()
+[정답] ②
+[풀이] 헌팅톤병(Huntington disease, HD)은 보통염색체우성으로 유전되며 무도증과 더불어 정신증상과 인지장애의 3대 증상을 특징으로 하는 이상운동질환이다. 신경병리학적으로 이 질환은 주로 줄무늬체를 침범한다. (무도증은 주로 사지의 원위부는 물론 몸통과 얼굴, 목을 침범한다. 이러한 무도증이 주로 원위부에서 느리게 나타나는 경우 choreoathetosis(무도느린비틀림운동)이라고 하며, 무도증이 사지의 근위부에서 발생하여 진폭이 더 크고 격렬할 경우, ballsim(도리깨질)이라고 한다.) 헌팅톤병은 GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어 choreiform movement(무도병) 이다.
+새줄무늬핵은 neostriaum, 창백핵은 globus pallidus라고 한다.
+답을 확신할 수 없어서 이곳저곳 다 찾아봤는데 잘 모르겠습니다. 답은 새줄무늬핵 GABA감소입니다. 답을 맞춘 동기님께 직접 물어봤어요... 저도 왜 Ach감소가 아닌지 잘 모르겠습니다. 죄송합니다. 혹시 몰라서 책에서 찾은 내용은 그냥 올려둡니다.
+<16 기출>
+2
+중추신경을 침범하는 trinucleotide repeat disease를 1가지 이상 쓰시오
+[정답] : Huntington disease(헌팅턴병), Friedreich's Ataxia
+<12 기출>
+3. triple nucleotide repeat에 의해 발생되는 신경계의 대표적인 유전질환 2가지 쓰기
+답) huntington’s disease , Friedreich`s Ataxia
+Huntington Disease (HD) ⇒ polymorphic CAG trinuclotide repeat (p.11)
+Friedreich's Ataxia (FA) ⇒ expansion of GAA trinucleotide-repeat (frataxin) (p.13)
+해설) 12기출과 동일
+Huntington Disease (HD) ⇒ polymorphic CAG trinuclotide repeat (p.11)
+Friedreich's Ataxia (FA) ⇒ expansion of GAA trinucleotide-repeat (frataxin) (p.13)
+03
+다음은 dystrophin에 대한 Western blot 소견이다. 진단은?
+답 : Duchenne muscular dystrophy
+별다른 부가 설명 없이 Western blot 결과 사진만 보여주고 진단명을 적으라고 하셔서 모두를 당황하게 했던 문제입니다. Dystrophin을 암호화하는 유전자의 문제로 인해 생기는 질병에는 대표적으로 Duchenne muscular dystrophy와 Becker’s muscular dystrophy가 있습니다. 두 질병의 특징을 반드시 비교해서 암기해두세요!
+추가로 주관식을 대비하여 질병 명의 스펠링을 정확히 알아두세요. 또, 사람 이름은 반드시 첫 글자를 대문자로 작성해야 합니다!
+Duchenne muscular dystrophy는 dystrophin을 암호화하는 유전자 자체가 결여되어 근육 세포 내에 dystrophin이 존재하지 않습니다. 문제에 주어진 Western blot 소견과 일치하는 것은 Duchenne muscular dystrophy 입니다.
+이와 비교하여 Becker’s muscular dystrophy는 dystrophin 유전자의 개수가 일반인에 비해 매우 적거나 (decreased density), 개수는 비슷하나 dystrophin의 분자량이 정상적인 dystrophin에 비해 적은 양상 (size variation)을 보입니다.
+2) Muscular dystrophies 王ま
+: 신경원성이 아니라 Myopathy의 일종이다.
+(1) Duchenne muscular dystrophy (뒤센 근위축증, 뒤센 근이영양증) 19Pま
+: Dystrophin의 degeneration에 의해 발생한다.
+= anchor protein
+lipid bilayer =
+① 정상적인 myocyte에서의 구조와 수축 기전
+· actin: myocyte 세포질 내의 cytoskeleton
+· dystrophin: actin이 근육 수축에 관여하기 위해 cell membrane에 존재하는 transmembrane protein과
+결합할 때, 그 사이를 연결해주는 역할. 그래서 ECM의 anchor와도 연결 중.
+· trans memb. ptn.: sarcoglycan, dystroglycan 2종류.
+· laminin2: laminin2 단백질 내의 알파2 chain과 transmembrane protein의 사이에 anchor 단백질이 존재.
+ 뒤센근이영양증: dystrophin이 아예 없거나, 존재가 미약하면 세포 내 actin이 바깥쪽 anchor와 연결되는데 문제가
+발생한다. 결국에는 근육의 수축 이완이 불가능하게 된다.
+ 선천성 근위축증: laminin2의 알파2 chain에 문제 있어 anchor 형성에 장애가 있을 시에는 congenital muscular
+dystrophy가 발병한다.
+② Duchenne muscular dystrophy 특징 18ま
+a. 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데
+이 ま dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+b. dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+c. 근육이 정상 기능을 잃게 됨
+: 5세 이전에 증상(weakness)이 나타나고 10~12세경에 휠체어를 타게 되며 20세 전후에 사망
+d. Gower's sign
+: muscle이 위축되어 상체를 지탱할 힘이 없다.
+때문에 엎드려있는 아이를 일어나라고 하면
+이 그림처럼 힘겹게 일어난다.
+e. Calf muscle의 pseudohypertrophy (가성비대) 18ま
+⇒ 근육 사이사이 섬유질과 지방이 증가하기 때문
+f. dystrophin 염색해봤을 때 염색이 안 되면 거의 듀센!
+g. serum CK : very high
+h. mental retardation
+I. X-linked recessive 18ま
+<뒤센 근이영양증 biopsy>
+① 가장 초기에는 muscle fiber의 degeneration 있음.
+(파란 원 안에 있는 것이 위축된 muscle fiber 하나하나.)
+①
+②
+③
+④
+② degeneration된 muscle들의 remyelination이 일어나게 됨.
+③ 좀 더 진행하게 되면 최소단위의 muscle 바로 바깥을 싸고 있는
+endomesium에 collagen이 침착(fibrosis).
+부피는 늘어나는데 기능은 못하는 muscle들이 증가하게 됨.
+④ 더 진행되면 사이사이 염증에 생기고, fibrosis도 더 진행되면서 병적 진행
+<Dystrophin staining>
+① 정상의 경우 dystophin이 cell 근접 부분에 존재하기 때문에
+subsarcolemma layer가 brown color로 염색이 됨.
+② 뒤센 근이영양증에서는 Dystrophin이 염색되지 않는다.
+(western blot시에도 dystrophin band 약하거나 나오지 않는다.)
+(2) Becker's muscular dystrophy (듀센이 20세 쯤 사망하는 것에 비해 더 오래 생존!)17ま
+① dystrophin mutation 되어 줄어들거나 molecular type이 변경된다. (Xp21에 병의 유전인자 존재)
+② late-onset (20대에 발병하지만 30대 이후에도 발생할 수도 있다. 건강하다가 특정 event 이후로 발병 양상을 보인다.)
+임상증상 경미, long survival
+③ endomysial connective tissue 증가하여 calf muscle의 pseudohypertrophy
+④ serum CK : very high
+⑤ mental retardation
+⑥ 뒤센 근이영양증의 최종 단계 양상
+· fibrosis.
+· muscle fiber의 size가 다양.
+· 핵이 internalization됨.
+①
+②
+③
+① 12세 이하
+: muscle의 degeneration 소견.
+② 다음 번 관찰
+: regeneration 일어난 소견.
+③ 27세
+: endomesial space에
+1. fibrosis 일어나고,
+2. muscle fiber의 size가 다양. 3. 핵이 internalization됨.
+이렇게 늦게 진단을 받게 될 경우, 최종 단계의 양상이 보인다.
+④ 웨스턴 블랏
+: control과는 다른 양상을 보임.
+1. size variation
+2. decreased density
+④
+<18-3Q 기출>
+32
+Duchenne 근육퇴행위축의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+답 : ②
+<17-4Q 기출>
+1
+젊은 22세 여자가 수년전부터 slowly progressive muscle weakness 가 있어왔다.
+myalgia는 없었다. 최근 보행하기가 힘들어지고, 무거운 물건을 들 수가 없다. Deltoid muscle biopsy 상 fiber size variation이 보였고, immunohistochemical staining 상 근섬유주변의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+정답 : Becker's muscular dystrophy
+16년도, 15년도 기출
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+(노영일) 15년도, 13년도 기출
+5세 남아가 근력 저하로 병원에 왔다. 누운 상태에서 일어설 때 먼저 손을 사용하여 옆으로 누운 다음, 다시 손을 사용하여 앉은 후 손으로 무릎을 짚고 손은 조금씩 넓적다리 쪽으로 옮기면서 일어섰다. PCR 검사에서 dystrophin 유전자 결실이 있었다. 진단은?
+① 전신형 중증근무력증
+② 선천 근육퇴행위축
+③ 듀센형 근육퇴행위축
+④ 아테토이드 뇌성 마비
+⑤ 중증 비대형 근육퇴행위축
+[정답] : ③ 듀샌형 근육퇴행위축
+<16년도 기출(3Q)>
+수년전부터 서서히 진행되고 있는 사지근육의 weakness를 주소로 30세 남자분이 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 약하게 염색되었다. 의심되는 질환은?
+① Myathenia gravis
+② Charcot-Marie-Tooth disease
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Becker muscular dystrophy
+정답 : ⑤
+<16년도 기출 (4Q) 주관식 >
+22세 여성이 slowly progressive muscle의 weakness를 주소로 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+답 : Becker muscular dystrophy
+15년도 기출
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+14년도 기출
+32세 남자환자가 수년전부터 slowly progressive muscle weakness가 있어왔다. myalgia가 없고, 최근에 보행이 점점 힘들어지고 무거운 물건을 들기 어려웠다고 한다. 근생검상 fibrosis, Western blot상 dystropin이 focal positivity를 나타내었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+[정답] : ② Becker muscular dystrophy
+13년도 기출
+45. 28세 남자환자가 수년전부터 slowly progressive muscle Weakness가 있어왔다. myalgia가 없고, 최근에 보행 점점 힘들어지고, 무거운 물건을 들기가 어려웠다고 한다. triceps biopsy상 fibrosis, westren blot상 dystrophin 감소된 것을 볼 수 있었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+정답 : ②
+<12년도 기출 (주관식)>
+1. 어려서부터 잘 걷지 못한다는 13세 남자가 내원했다. 두 돌이 되어서도 잘 걷지 못하였고, 요즘에도 잘 넘어지고 까치발로 걷는다고 한다. 외관상 또래에 비해 지능이 낮아 보였다. 신체검사상 종아리의 비후가 관찰되었고, 혈액검사에서 CK가 매우 상승되어 있었다. 근생검에서 dystrophin이 전혀 관찰되지 않았다. 이 환자에게 적절한 설명은?
+답 : Duchenne muscular dystrophy
+2. 빈 칸을 채우시오.
+2세가 되어도 걷지를 못하던 남자 어린이가 4세가 되어서 까치발을 하고 걷는다며 내원하였다. 혈액 검사 상 CK가 매우 상승되어 있었다. 근육생검에서 grouped atrophy와 fibrosis가 관찰되었으며 특징적으로 면역 화학 염색했을 때 근세포막에서 ( )이(가) 전혀 보이지 않았으며, 유전자 검사에서 Xp21에 변이가 관찰되어 Duchenne형 근이영양증으로 확진하였다.
+답) Dystrophin
+(편집상 여백)
+04
+다음은 neuromuscular junction 부위에 대한 esterase 염색소견이다. 진단은?
+답 : myasthenia gravis
+임성철 교수님의 신경병리 수업에서 다루었던 중증근무력증 환자의 신경근접합부 조직 슬라이드 사진입니다.
+신경근접합부에서 post synapse에 존재하는 AchR이 감소하게 되고, 결국에는 NMJ가 축소되는 양상을 보입니다.
+Esterase stain은, 신경근접합부의 T cell을 확인하는 염색법입니다. MG는 Thymoma와 관련이 있는 질환이며,
+NMJ에 도움T세포가 모여있는 소견을 보입니다.
+조직 사진을 구분할 수 있어야 하고, 철자에 주의하여 꼼꼼하게 질환명을 암기해야하는 문제였습니다.
+3) Disease of the neuromuscular junction
+(2) small neuromuscular junction ex) Myasthenia gravis
+- post synaptic change
+- Acetylcholine receptor 감소
+- Abnormal NMJs : NMJ 조그맣고
+- Lymphorrhages : Th cell이 NMJ 사이에 모여 있다.
+→ myasthenia gravis (중증근무력증) 16ま
+ⅰ) autoimmune disease
+: AchR의 Auto Ab가 생성되어 Post-synaptic AchR 사라짐
+Ach releasing이나 nerve conduction이 정상이어도
+skeletal muscle의 수축 안됨
+ⅱ) thymic hyperplasia, thymoma와 관련
+②
+①
+①
+➀ MG 환자 : congenital, acquired 모두 NMJ 작아져 있음
+➁ perimesium이나 endomesium space에 T림프구 축적됨 (Type2 과민반응)
+<Tensilon test>
+: Mysathenia gravis를 진단하기 위한 검사
+→ Tensilon(Ultra short acting anti-cholinesterase) 투여 전, 후 비교
+▶ Tensilon을 주입하자마자 안검의 근육 기능 회복 시, M.G. 양성
+매년 나오는 왕마 문제입니다. 관련 기출을 보니 임성철 교수님께서 내신 문제인 것 같습니다.
+(1) Duchenne muscular dystrophy 18Pま
+<Duchenne muscular dystrophy 특징>
+① 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데 이 dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+② dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+③ 근육이 정상기능을 잃게됨
+④ Gower's sign (muscle이 힘을 내지 못함. 제 기능 불가.)
+(엎드려있는 아이를 일어나라고 하면 이 그림대로 일어남. 상체를 지탱 할 힘이 없어서..)
+⑤ Calf muscle의 pseudohypertrophy (장딴지가 아주 튼실) ⇒ 근육 사이사이 섬유질과 지방이 증가
+⑥ 5세 이전에 증상(weakness)이 나타나고 10~12세경에 휠체어를 타게 되며 20세 전후에 사망
+⑦ dystrophin 염색해봤을 때 염색이 안 되면 거의 듀센!
+⑧ serum CK : very high
+⑨ mental retardation
+⑩ X-linked recessive
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+(노영일) 15년도, 13년도 기출
+5세 남아가 근력 저하로 병원에 왔다. 누운 상태에서 일어설 때 먼저 손을 사용하여 옆으로 누운 다음, 다시 손을 사용하여 앉은 후 손으로 무릎을 짚고 손은 조금씩 넓적다리 쪽으로 옮기면서 일어섰다. PCR 검사에서 dystrophin 유전자 결실이 있었다. 진단은?
+① 전신형 중증근무력증
+② 선천 근육퇴행위축
+③ 듀센형 근육퇴행위축
+④ 아테토이드 뇌성 마비
+⑤ 중증 비대형 근육퇴행위축
+[정답] : ③ 듀샌형 근육퇴행위축
+임성철 교수님 파트
+34
+Wallerian degeneration 관계 없는 것?
+① Central chromatolysis
+② Dying back do axon
+③ Anterograde degeneration
+④ 탈수초 이후에 뉴런 변성이 일어난다.
+⑤ Perikaryon swelling
+답 : ④
+Wallerian denervation 과 axonal denervation을 구별할 줄 아는지 물어보는 문제입니다.
+(3) Wallerian degeneration 18Pま (→axonal injury, anterograde degeneration) 12ま
+- 말초신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화
+- 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성되는 것뿐만 아니라, 절단점이 2개의 랑비에결절사이라면 그 전 랑비에결절부위까지도 근위로 거꾸로 올라가면서 변성을 보인다.
+보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어놔주면 다시
+연결되기 마련. myelin도 다시 재생되어 기능 회복이 가능하다. 보통 wallerian degeneration
+에서는 재생이 일어나고 세포가 죽는 일은 많지 않다. 이 덕분에 신경이 다쳐도 잘린 신경 중간의 이물질들을 제거하고 다시 이어주면 reconstruction 되어 기능할 수 있다고 합니다.
+단, peripheral n.의 경우만 가능하고 CNS는 불가능하다고 합니다.
+(4) Axonal degeneration ( Wallerian degeneration과 개념이 약간 다름) 15ま, 17ま
+- 신경세포의 대사이상에 의해 axon이 변성되는 경우를 axonal degeneration이라 하며, 그 근원은 neuron에 있다.
+- 말초신경의 대사기능이 떨어지면서 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 축삭변성(axonal degeneration)이 일어나는데, Wallerian degeneration과는 달리 원위부로부터 변성이 시작되어 근위부로 진행되는 dying back 현상이 나타난다. (신경 말단부터 cell body쪽으로 죽어간다)
+즉, Wallerian degeneration과 axonal degeneration의 개념을 명확히 알고 계시는 게 중요합니다.
+(문제 풀다보니 저는 약간 헷갈려서 교수님 말씀을 토대로 표로 정리해봤어요~)
+Wallerian degeneration
+axonal degeneration
+발생
+말초신경 절단
+neuron의 대사이상
+특징
+1. 절단부 이하의 axon 죽음
+(anterograde degeneration)
+2. axon 따라 당연히 myelin도 죽음
+(demyelination)
+3. cell body 변성 ; perikaryon swelling, central chromatolysis
+(아직 cell body는 죽지 않고 변성되기만 한 상태)
+--여기서 신경을 다시 이어주면 reconstruction이 가능하지만, 회복되지 못하고 최악의 경우엔---
+4. dying back : 절단된 부분에서 cell body로 손상 진행 되어 cell body까지 죽음
+neuron 자체가 상해버렸기 때문에 cell body가 목숨 부지하기 힘든 상황.
+neuron은 cell body로부터 제일 먼 데부터 죽는다.
+즉, 기본이 dying back
+월너변성은 cell body는 살아 reunion이 가능하지만, axonal degeneration은 다 죽는다는 특징이 있다고 하셨습니다.
+▶ denervation atrophy (선천적) : spinal muscular atrophy(SMA)
+panfascicular atrophy (= infantile motor neuron disease)
+muscle fiber 전체 내지는 큰 다발이 한꺼번에 atrophy되서, 운동도, 걷지도, 서지도 못하게 됨.
+- neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표질환
+① angulated X, fibrosis X, grouped atrophy O, pancytoatrophy O, round fiber atrophy O Pま
+② SMA의 m/c type : Werdnig-Hoffmann disease 13ま
+③ floppy baby ; 한 번도 못 일어나고 3살 이전에 죽음 (목도 못 가누고 사지도 축 처져 있음)
+<16년도 기출(3Q)>
+사지를 모두 침범하는 점차적인 weakness로 움직이기가 어려운 3세 여아가 입원하였다. 정상분만을 하였고 특별한 질환을 앓은 적이 없었다. 열은 없었으며 검사소견상 특이소견은 없었다. 근생검 소견상 근섬유의 grouped atrophy가 관찰되었다. 가장 가능성이 높은 질환은 무엇인가?
+① Myasthenia gravis
+② Werdnig-Hoffmann disease
+③ Duchenne muscular dystrophy
+④ Polymyositis
+⑤ Pompe's disease
+18년도 기말
+19
+근　생검시 grouped atrophy, small angulated fiber, target fiber, fiber type grouping이 보일　때 진단명은? (영어 full term)
+답 : neurogenic atrophy
+매년 나오는 왕왕왕마입니다!!!
+neurogenic atrophy의 특징 : grouped atrophy, small angulated fiber, target fiber, fiber type grouping
+(7) Effect of Denervation 大王ま, 17ま객/주 (근육의 atrophy로 인해 핵이 커보인다.)
+small grouped
+angulated(모가 있는, 각을 이룬)
+▶ denervation atrophy (후천적)
+- grouped atrophy 18ま, 11ま : fiber type이 grouping된다. reinnervation이 있다는 증거!
+denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 근육이 grouped atrophy, small angulated fiber의 특징을 보임 13ま객/주
+- NADH와 Gomori 염색을 통해
+target fiber 확인!
+(=bull’s eye)
+(denervation 있는 m. fiber라는 뜻)
+▹type grouping
+- 그림 1 : normal
+- 그림 2 : chronic denervation
+denervation 후 reinnervation통해 type1,2가 각각 grouping
+- denervation 일으킨 위축된 근섬유는 손상되지 않은 인접 운동단위 axon의 sprounting 통해 reinnervation
+- 근섬유의 유형이 분포된 신경에 따라 결정!! 새로운 근섬유의 유형을 가짐
+- 신경의 reinnervation 결과 홍씨의 점령 ->(fiber) type grouping
+20
+말초 신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화를 무엇이라 하는가?
+답 : Wallerian degeneration
+말초신경이 절단되었을 때 발생하는 퇴행성 변화는 Wallerian degeneration,
+신경세포의 대사이상에 의해 axon이 변성되는 경우를 axonal degeneration이라고 합니다.
+두 변성의 차이에 주목해서 봐주세요!
+(3) Wallerian degeneration 18Pま (→axonal injury, anterograde degeneration) 12ま
+1. 처음에는 절단부위 이하에 있는 axon과 myelin의 변성이 일어남
+2. 결국 시간이 지나면 cell body에서 apoptosis일어남
+근원은 cell body
+- 말초신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화
+- 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성되는 것뿐만 아니라, 절단점이 2개의 랑비에결절사이라면 그 전 랑비에결절부위까지도 근위로 거꾸로 올라가면서 변성을 보인다.
+보통 신경세포는 하루에 6mm 자라게 되므로 신경 끊긴 부분을 근접시켜놓거나, 묶어놔주면 다시
+연결되기 마련. myelin도 다시 재생되어 기능 회복이 가능하다. 보통 wallerian degeneration
+에서는 재생이 일어나고 세포가 죽는 일은 많지 않다. 이 덕분에 신경이 다쳐도 잘린 신경 중간의 이물질들을 제거하고 다시 이어주면 reconstruction 되어 기능할 수 있다고 합니다.
+단, peripheral n.의 경우만 가능하고 CNS는 불가능하다고 합니다.
+(4) Axonal degeneration ( Wallerian degeneration과 개념이 약간 다름) 15ま, 17ま
+- 신경세포의 대사이상에 의해 axon이 변성되는 경우를 axonal degeneration이라 하며, 그 근원은 neuron에 있다.
+- 말초신경의 대사기능이 떨어지면서 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 축삭변성(axonal degeneration)이 일어나는데, Wallerian degeneration과는 달리 원위부로부터 변성이 시작되어 근위부로 진행되는 dying back 현상이 나타난다. (신경 말단부터 cell body쪽으로 죽어간다)
+<wallerian degeneration 소견들>
+왼쪽: 정상 신경들은 온전한 검은색 줄.
+신경이 끊긴 애들은 끊긴 지점부터
+<axonal
+degenaration>
+신경원 자체
+가 안 좋으면
+신경 말단부터
+cell body 쪽으
+로 죽어나간다.
+말단으로 쭉 이어지는 곧에 bead
+pattern으로 axon이 보임
+오른쪽 위 : axon이 끊긴 부분에서
+macrophage가 debris를 잡아먹어서
+텅 비어 보이는 모습
+dying back
+오른쪽 아래 : myelin을 잡아먹고있는
+macrophage가 chamber처럼 줄 지어
+있는 것이 보임.
+즉, Wallerian degeneration과 axonal degeneration의 개념을 명확히 알고 계시는 게 중요합니다.
+(문제 풀다보니 저는 약간 헷갈려서 교수님 말씀을 토대로 표로 정리해봤어요~)
+Wallerian degeneration
+axonal degeneration
+발생
+말초신경 절단
+neuron의 대사이상
+특징
+1. 절단부 이하의 axon 죽음
+(anterograde degeneration)
+2. axon 따라 당연히 myelin도 죽음
+(demyelination)
+3. cell body 변성 ; perikaryon swelling, central chromatolysis
+(아직 cell body는 죽지 않고 변성되기만 한 상태)
+--여기서 신경을 다시 이어주면 reconstruction이 가능하지만, 회복되지 못하고 최악의 경우엔---
+4. dying back : 절단된 부분에서 cell body로 손상 진행 되어 cell body까지 죽음
+neuron 자체가 상해버렸기 때문에 cell body가 목숨 부지하기 힘든 상황.
+neuron은 cell body로부터 제일 먼 데부터 죽는다.
+즉, 기본이 dying back
+월너변성은 cell body는 살아 reunion이 가능하지만, axonal degeneration은 다 죽는다는 특징이 있다고 하셨습니다.
+<< 2017년 3Q >>
+19
+원위부 무도증, 인지장애, 정신장애 원인?
+⓵ 새줄무늬핵 Ach, GABA 감소
+⓶ 새줄무늬핵 GABA 감소
+⓷ 새줄무늬핵 dopamine 감소
+⓸ 새줄무늬핵 NE? 감소
+⓹ 창백핵의 serotonin 감소
+[출처] 12,13번 , 신경학책 / 김진호교수님 / 김둘이()
+[정답] ②
+[풀이] 헌팅톤병(Huntington disease, HD)은 보통염색체우성으로 유전되며 무도증과 더불어 정신증상과 인지장애의 3대 증상을 특징으로 하는 이상운동질환이다. 신경병리학적으로 이 질환은 주로 줄무늬체를 침범한다. (무도증은 주로 사지의 원위부는 물론 몸통과 얼굴, 목을 침범한다. 이러한 무도증이 주로 원위부에서 느리게 나타나는 경우 choreoathetosis(무도느린비틀림운동)이라고 하며, 무도증이 사지의 근위부에서 발생하여 진폭이 더 크고 격렬할 경우, ballsim(도리깨질)이라고 한다.) 헌팅톤병은 GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어 choreiform movement(무도병) 이다.
+새줄무늬핵은 neostriaum, 창백핵은 globus pallidus라고 한다.
+답을 확신할 수 없어서 이곳저곳 다 찾아봤는데 잘 모르겠습니다. 답은 새줄무늬핵 GABA감소입니다. 답을 맞춘 동기님께 직접 물어봤어요... 저도 왜 Ach감소가 아닌지 잘 모르겠습니다. 죄송합니다. 혹시 몰라서 책에서 찾은 내용은 그냥 올려둡니다.
+[관련내용]
+② Huntington Disease (HD) 12ま주 / 11ま주/ 객ま
+- AD trait
+- HD gene
+- polymorphic CAG trinuclotide repeat를 coading
+- paternal transmission
+- 20-50세에 증상이 시작
+- relentlessly progressive
+- 15년 정도 생존 후 사망
+- severe loss of striatal neurons (caudate nucleus 위축)
+- 움직임 통제 못하고 진행되는 침해로 15년정도 생존 후 사망
+- GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어
+choreiform movement(무도병)
+- 증상 : Chorea, 진행되면 bradykinesia와 rigidity 수반하는 parkinsonism 07ま주
+<신경학 p476>
+기저핵은 등쪽(dorsal)과 배쪽(ventral) 기저핵으로 나뉜다. 등쪽기저핵은 계통발생학적으로 새줄무늬체(neostriatum)와 옛줄무늬체(paleostriatum)로 구분한다. 새줄무늬체는 줄여서 줄무늬체라고도 하며 꼬리핵caudate nucleus), 조가비핵(putamen)으로 구성되고, 옛줄무늬체는 내측창백핵(globus pallidus interna, GPi)과 외측창백핵(globus pallidus externa, GPe)으로 구성된다. (중간내용생략)
+줄무늬체를 구성하는 세포의 대부분(80~95%)은 중간극신경세포(medium spiny neuron, MSN)이다. 이들은 대뇌피질과 시상으로부터 glutamatergic input을 받으며 창백핵(globus pallidus)으로 GABAergic project fiber를 보낸다. 이러한 신호전달을 조절하는 신경전달물질로는, substantia nigra pars compacta(SNc)로부터 dopaminergic input을 받으며, locus ceruleus(청색반점)으로부터 norepinephrine(NE), median raphe nucleus(MRN, 정중솔기핵)으로부터 serotonin입력을 받는다. MSN은 발현하는 도파민수용체의 종류에 따라 두가지로 나눌 수 있는데, D1 수용체를 발현하고 GPi로 투사하며 GABA, 디놀핀, supstance P를 분비하는 직접경로와 D2수용체를 발현하고 GPe로 투사하며 GABA, 엔케팔린을 분비하는 간접경로가 있다.
+<스넬 임상신경해부학 p346>
+헌팅톤병(Huntington Disease)
+...(중략) 억제성 줄무늬체흑색경로(striationigral pathway) 중에서 GABA, substance P, Ach을 분비하는 신경세포가 변성된다.(neostriatum와 substantia nigra 사이의 억제경로가 변성되기 때문에 substantia nigra에서 GABA, substance P, Ach의 분비가 감소) 그 결과 도파민을 합성하는 흑색질(substantia nigra) 신경세포가 지나치게 활성화되기 때문에 흑색줄무늬체경로(nigrostriatal pathway)가 꼬리핵과 조가비핵을 억제한다. 이 억제로 인하여 비정상적인 움직임이 나타나는 것이다. 컴퓨터단층촬영술을 시행하면 꼬리핵의 변성으로 인해 확장된 가쪽뇌실이 관찰된다. 헌팅톤무도병의 치료 결과는 좋지않다.
+cf) striatonigral fibers : 꼬리핵 및 조가비핵에서 시작되어 흑색질로 전달
+nigrostriate fibers : substantia nigra을 구성하는 신경세포들에서 시작된 축삭들은 꼬리핵과 조가비핵에 투사되는데 그 신경종말에서 신경전달물질인 dopamine이 분비된다.
+이 nigrostriate fibers는 억제성으로 작용하는 것으로 생각된다.
+√ striationigral pathway의 GABA, substance P, Ach 분비 신경세포 변성(substantia nigra에서 GABA, substance P, Ach의 분비 감소) → dopamine 합성하는 substantia nigra 신경세포의 지나친 활성화로 dopamine 증가 → nigrostriatal pathway가 neostriatum 억제 → GABA감소(neostriatum에서 globus pallidus로 전달되는 GABA감소) → hyperkinesia
+26
+신경절단(transection)에 따른 변화를 설명한 것이다. 거리가 먼 것은?
+① axon의 dying-back 이 초래될 수 있다.
+② central chromatolysis
+③ perikaryon swelling
+④ axonal degeneration
+⑤ anterograde degeneration of axon
+[출처] 신경계학 12번 황종철 /임성철 교수님/김주혜()
+[정답] ④
+[풀이] 임성철 교수님 15객관식과 같은 문제입니다. Wallerian denervation 과 axonal denervation을 구별할 줄 아는지 물어보는 문제입니다.
+[관련내용] 18) 정리한 표 아래에 추가합니다
+Wallerian degeneration
+axonal degeneration
+발생
+말초신경 절단
+neuron의 대사이상
+특징
+1. 절단부 이하의 axon 죽음
+(anterograde degeneration)
+2. axon 따라 당연히 myelin도 죽음
+(demyelination)
+3. cell body 변성 ; perikaryon swelling, central chromatolysis
+(아직 cell body는 죽지 않고 변성되기만 한 상태)
+--여기서 신경을 다시 이어주면 reconstruction이 가능하지만, 회복되지 못하고 최악의 경우엔---
+4. dying back : 절단된 부분에서 cell body로 손상 진행 되어 cell body까지 죽음
+neuron 자체가 상해버렸기 때문에 바로 dying back
+① axon의 dying-back이 초래될 수 있다. -> 교수님 강의안이나 에 보면 axonal degeneration의 특징으로 나와 있습니다만, 에 포함된 밑의 그림을 보시면 절단점이 2개의 랑비에결절사이라면 그 전 랑비에결절부위까지도 근위로 거꾸로 올라가면서 변성을 보임을 알 수 있습니다.
+②, ③ perikaryon은 cell body와 같은 의미로, 신경절단 시 central chromatolysis와 perikaryon swelling 되어 cell body 가운데 chromatin이 없어지고 가쪽으로 퍼져있는 양상으로 나타납니다.
+④ -> axonal degeneration이 아닌 Wallerian degeneration입니다.
+⑤ anterograde degeneration of axon -> 강조되었던 Wallerian degeneration의 특징입니다.
+(3) Axonal degeneration ( Wallerian degeneration과 개념이 약간 다름) 15ま
+- 신경세포의 대사이상에 의해 axon이 변성되는 경우를 axonal degeneration이라 하며, 그 근원은 neuron에 있다.
+- 말초신경의 대사기능이 떨어지면서 axoplasmic transport가 저하되면 신경말단부터 축삭의 유지를 위한 물질을 공급받지 못하고 노폐물을 제거하지 못해 축삭변성(axonal degeneration)이 일어나는데, Wallerian degeneration과는 달리 원위부로부터 변성이 시작되어 근위부로 진행되는 dying back 현상이 나타난다. (신경 말단부터 cell body쪽으로 죽어간다)
+(4) Wallerian degeneration (→axonal injury, anterograde degeneration) 12ま 16pま
+처음에는 절단부위 이하에 있는 axon과 myelin의 변성이 일어남
+결국 시간이 지나면 cell body에서 apoptosis일어남
+근원은 cell body
+- 말초신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화
+- 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성되는 것뿐만 아니라, 절단점이 2개의 랑비에결절사이라면 그 전 랑비에결절부위까지도 근위로 거꾸로 올라가면
+변성을 보인다.
+구글에서 찾은 사진과 강의 하실 때 보여주신
+ppt사진을 참고하시면 좋을 것 같습니다.
+27
+신경원성 근위축(neurogenic atrophy)의 특징적인 소견에 일치하지 않는 것은?
+⓵ Grouped atrophy
+⓶ Small angulated fiber
+⓷ Target cell
+⓸ fiber type grouping
+⓹ onion bulb pattern
+[출처] 12번 / 임성철 교수님 / 황종철 ()
+[정답] ⓹
+[풀이]
+대왕마입니다!! 14, 15년도 신경계학 시험과 동일한 문제입니다.
+Onion bulb pattern은 segmental demyelination의 특징입니다. myelin 손상이 반복되면서 Schwann cell의 증식이 반복되어 Schwann cell의 cytoplasmic process가 axon을 중심으로 onion bulb를 형성합니다. 나머지 보기는 신경원성 근위축의 특징에 해당합니다.
+[관련내용]
+▶ Onion bulb
+- 정상적인 nerve fiber에 비해서 두꺼워져있는 hypertrophic neuropathy를 보임
+- onion bulb는 Schwann cell이 마구 증식되어있는 상태
+- Schwann cell의 증식이 의미하는 바는 myelin이 demyelination 되가지고 demyelination에 대한 보상작용으로 remyelination이 일어나고 있다는 것
+- demyelination과 remyelination의 연속적인 발생으로 Schwann cell의 돌기들이 축적되면 Schwann cell의 세포질이 얇게 유수신경 축삭을 둘러싸는 기저막과 동심원의 층을 만듬
+(→ 마치 양파껍질같이 겹겹이 쌓임)
+▶neurogenic atrophy
+- grouped atrophy : denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임
+- NADH와 Gomori 염색을 통하여 target fiber 확인!
+- type grouping
+- 그림1 normal : type1, 2가 체크판 형태로 있음
+- 그림2 chronic denervation : denervation 후 reinnervation통해 type1,2가 각각 grouping
+- 현재는 reinnervation but denervation 되었었다는 것을 알 수 있음
+- denervation 일으킨 위축된 근섬유는 손상되지 않은 인접 운동단위의 axon의 sprounting을 통해 reinnervation 됨
+- 근섬유의 유형이 분포된 신경에 따라 결정!! 새로운 근섬유의 유형을 가짐
+- 신경의 reinnervation 결과 홍씨의 점령 -> type grouping
+29
+수년간 진행되어 오는 대칭적 근육 weakness를 주소로 47세 남성이 입원하였다. 근육통 이나 관절통은 없었다. mental status의 변화도 없었다. 외상을 받은 적도 없다. 지난 2개월 전부터 음식물을 삼키거나, 대화하기가 점차 심해지고 있다. 근육 생검을 시행하였는데, 이때 예견되는 가장 가능성이 높은 소견은?
+①Grouped atrophy
+②Inflammation
+③Fibrosis
+④Irregular variation in fiber size
+⑤Fatty infiltration
+왕마 문제입니다.
+[출처] 2017년 10월 24일 12번 황종철 / 임성철 교수님 / 복원자: 김효진
+[정답]①
+[풀이] 1번은 neurogenic atrophy, 나머지는 muscular dystrophy에 대한 설명입니다.
+워낙 반복되는 문제라 그냥 외우셔도 문제 없습니다. 하지만 저처럼 나름 이해하고 싶으신 분들을 위해 풀이를 달아보자면,
+우선 muscle 이상이므로 nerve 이상(neurogenic atrophy)에 의한 것인지, muscle 자체 이상(muscular dystrophy)에 의한 것인지를 구분해야 하는데, 그냥 위와 같은 지문이 나오면 nerve이상에 의한 것이라고 외워주시면 됩니다. 그럼 이제 각각에 대한 특징을 알아야 하는데, 제가 에 나온 내용을 토대로 다음 장 표로 정리해보았으니 외워주시면 됩니다.
+(다음 표는 내용 8쪽, 10쪽, 11쪽을 참고해 만들었습니다. 해당 쪽수로 가서 보시면 빨간 글씨로 표시해 놓았으니 참고해주세요)
+neurogenic atrophy
+(effects of denervation)
+muscular dystrophy
+(Duchenne, Becker)
+특징
+-grouped atrophy
+-small angulated fiber
+-target cell
+-fiber type grouping
+1. muscle fiber의 degeneration
+2. muscle fiber의 regeneration
+3. fibrosis
+4. inflammation
+Becker's m. dystrophy의 경우는 muscle fiber의 size 다양
+<< 2017년 4Q >>
+1
+젊은 22세 여자가 수년전부터 slowly progressive muscle weakness 가 있어왔다.
+myalgia는 없었다. 최근 보행하기가 힘들어지고, 무거운 물건을 들 수가 없다. Deltoid muscle biopsy 상 fiber size variation이 보였고, immunohistochemical staining 상 근섬유주변의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+정답 : Becker's muscular dystrophy
+[출처] 12번 / 임성철 교수님 / 최태민()
+[풀이] 매년출제되는 왕마 문제입니다 !!!!
+Dystrophin에 문제가 있구나 라는것을 판단하신　후 나이를 보고
+5세이전에 증상이 나타났다거나 10세 이전의 어린 나이이면, Duchenne muscular dystrophy
+20세 이후 이면 Becker's muscular dystrophy
+나이를 꼭 확인해 주세요!!!!
+[관련내용]
+* Muscular dystrophies
+(1) Duchenne muscular dystrophy
+① 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데 이 dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+② dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+③ 근육이 정상기능을 잃게됨
+④ Gower's sign
+⑤ Calf muscle의 pseudohypertrophy ⇒ 근육 사이사이 섬유질과 지방이 증가
+⑥ 5세 이전에 증상(weakness)이 나타나고 10~12세경에 휠체어를 타게 되며 20세 전후에 사망
+⑦ dystrophin 염색해봤을 때 염색이 안 되면 거의 듀센!
+⑧ serum CK : very high
+⑨ mental retardation
+⑩ X-linked recessive
+(2) Becker's muscular dystrophy (듀센이 20세쯤에 사망하는 것에 비해 더 오래 생존)
+① dystrophin mutation 되어 줄어들거나 molecular type이 변경된다. (Xp21에 병의 유전인자 존재)
+② late-onset(30대 이후에도 발생할 수도), 임상증상 경미, long survival
+③ endomysial connective tissue 증가하여 calf muscle의 pseudohypertrophy
+④ serum CK : very high
+⑤ mental retardation
+▶ 관련문제
+<16년도 기출 (4Q) 주관식 >
+22세 여성이 slowly progressive muscle의 weakness를 주소로 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 거의 관찰되지 않았다. 의심되는 질환은?
+답 : Becker muscular dystrophy
+<16년도 기출(3Q)>
+수년전부터 서서히 진행되고 있는 사지근육의 weakness를 주소로 30세 남자분이 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 약하게 염색되었다. 의심되는 질환은?
+① Myathenia gravis
+② Charcot-Marie-Tooth disease
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Becker muscular dystrophy
+정답 : ⑤
+15년도 기출
+98. Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+14년도 기출
+32세 남자환자가 수년전부터 slowly progressive muscle weakness가 있어왔다. myalgia가 없고, 최근에 보행이 점점 힘들어지고 무거운 물건을 들기 어려웠다고 한다. 근생검상 fibrosis, Western blot상 dystropin이 focal positivity를 나타내었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+[정답] : ② Becker muscular dystrophy
+13년도 기출
+45. 28세 남자환자가 수년전부터 slowly progressive muscle Weakness가 있어왔다. myalgia가 없고, 최근에 보행 점점 힘들어지고, 무거운 물건을 들기가 어려웠다고 한다. triceps biopsy상 fibrosis, westren blot상 dystrophin 감소된 것을 볼 수 있었다. 의심되는 질환은?
+① Dermatomyosistis
+② Becker muscular dystrophy
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Poliovirus infection
+정답 : ②
+<12년도 기출 (주관식)>
+1. 어려서부터 잘 걷지 못한다는 13세 남자가 내원했다. 두 돌이 되어서도 잘 걷지 못하였고, 요즘에도 잘 넘어지고 까치발로 걷는다고 한다. 외관상 또래에 비해 지능이 낮아 보였다. 신체검사상 종아리의 비후가 관찰되었고, 혈액검사에서 CK가 매우 상승되어 있었다. 근생검에서 dystrophin이 전혀 관찰되지 않았다. 이 환자에게 적절한 설명은?
+답 : Duchenne muscular dystrophy
+2. 빈 칸을 채우시오.
+2세가 되어도 걷지를 못하던 남자 어린이가 4세가 되어서 까치발을 하고 걷는다며 내원하였다. 혈액 검사 상 CK가 매우 상승되어 있었다. 근육생검에서 grouped atrophy와 fibrosis가 관찰되었으며 특징적으로 면역 화학 염색했을 때 근세포막에서 ( )이(가) 전혀 보이지 않았으며, 유전자 검사에서 Xp21에 변이가 관찰되어 Duchenne형 근이영양증으로 확진하였다.
+답) Dystrophin
+17
+neurogenic atrophy의 부정적 소견 중 Grouped atrophy를 제외한 특징들을 쓰시오.
+정답: small angulated fiber, target fiber, fiber type grouping.
+[출처] 16학번 12번 / 임성철p / 김정규()
+[관련내용]
+▶neurogenic atrophy
+- grouped atrophy : denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임
+- NADH와 Gomori 염색을 통하여 target fiber 확인!
+- type grouping
+- 그림1 normal : type1, 2가 체크판 형태로 있음
+- 그림2 chronic denervation : denervation 후 reinnervation통해 type1,2가 각각 grouping
+- 현재는 reinnervation but denervation 되었었다는 것을 알 수 있음
+- denervation 일으킨 위축된 근섬유는 손상되지 않은 인접 운동단위의 axon의 sprounting을 통해 reinnervation 됨
+- 근섬유의 유형이 분포된 신경에 따라 결정!! 새로운 근섬유의 유형을 가짐
+- 신경의 reinnervation 결과 홍씨의 점령 -> type grouping
+33
+골격근의 neurogenic atrophy 시 관찰되는 특징적 생검소견을 쓰시오. (2개 이상 기술시 만점)
+정답: Grouped atrophy, small angulated fiber, target fiber, fiber type grouping 중 2가지
+[출처] 2017년 10월 24일 12번 (황종철) / 임성철 교수님 / 임 채 리 ()
+[풀이] 임성철 교수님 기존 王마입니다.
+[관련내용]
+▶neurogenic atrophy
+- grouped atrophy : denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임
+- NADH와 Gomori 염색을 통하여 target fiber 확인!
+- type grouping
+- 그림1 normal : type1, 2가 체크판 형태로 있음
+- 그림2 chronic denervation : denervation 후 reinnervation통해 type1,2가 각각 grouping
+- 현재는 reinnervation but denervation 되었었다는 것을 알 수 있음
+- denervation 일으킨 위축된 근섬유는 손상되지 않은 인접 운동단위의 axon의 sprounting을 통해 reinnervation 됨
+- 근섬유의 유형이 분포된 신경에 따라 결정!! 새로운 근섬유의 유형을 가짐
+- 신경의 reinnervation 결과 홍씨의 점령 -> type grouping
+1. neurogenic atrophy의 부정적 소견 2가지를 쓰시오.
+[정답] : Grouped atrophy, small angulated fiber, target fiber, fiber type grouping.
+2016년 중간
+33. 수년간 진행되어 오는 대칭적 근육 weakness를 주소로 47세 남성이 입원하였다. 근육통이나 관절통은 없었다. mental status의 변화도 없었다. 외상을 받은 적도 없다. 지난 2개월 전부터 음식물을 삼키거나, 대화하기가 점차 심해지고 있다. 근육생검을 시행하였는데, 이때 예견되는 가장 가능성이 높은 소견은?
+① Grouped atrophy
+② Inflammation
+③ Fibrosis
+④ Irregular variation in fiber size
+⑤ Fatty infiltration
+[정답] : ①
+2014 중간고사
+85.신경원성 근위축 (neurogenic atrophy)의 특징적 소견에 일치하지 않는 것은?
+① Grouped atrophy
+② Small angulated fiber
+③ Target cell
+④ fiber type grouping
+⑤ onion bulb pattern
+[정답] : ⑤
+34
+Parkinsonism을 주 증상으로 내원한 환자에서 dopaminergic neurons의
+degeneration과 반응성 gliosis , Lewy body를 관찰 할 수 있는 부위는?
+정답 : substantia nigra
+[출처] 2017년 10월 24일 12번 (황종철) / 임성철 교수님 / 임 채 리 ()
+[풀이] 임성철 교수님 기존 王마입니다.
+[관련내용]
+Idiopathic Parkinson Disease(Paralysis agitans)
+- striatum으로 project 하는 substantia nigra 내 dopaminergic neurons의 degeneration 으로 striatal dopamine content 감소 → 운동기능 장애 (dopamine 양 감소에 비례하여 나타남)
+- IPD는 toxic agents나 known etiology 없이 점진적 parkinsonism 초래된 경우
+- AD와 같이 연령 증가에 따라 IPD는 증가하며, 어떤 때는 dementia 동반하여 AD와 임상증상이 유사할 수 있다.
+- 육안 소견상 substantia nigra가 창백하게 보이는데, 이는 현미경적으로 compact zone에 있는 pigmented, catecholaminergic neurons이 소실되고, gliosis가 초래되어 탈색됨으로 나타난다.
+- Lewy bodies가 remaining neurons에서 발견된다.
+lewy body
+- substantia nigra의 pigmented neuron내에 알파-synuclein의
+응집체를 포함 하고 있는 intracytoplasmic rounded eosinophilic inclusion
+관련기출
+2015년 기말고사
+89. Parkinsonism 을 주증상으로 내원한 환자에서 dopaminergic neurons 의 degeneration 과 반응성 gliosis , Lewy body를 관찰 할 수 있는 부위는?
+[정답] : substantia nigra
+2008년 주관식
+PD의 substantia nigra에서 발견한 세포 내 포합체 이름은?
+[정답] : lewy body
+2016년 기출
+31
+사지를 모두 침범하는 점차적인 weakness로 움직이기가 어려운 3세 여아가 입원하였다. 정상분만을 하였고 특별한 질환을 앓은 적이 없었다. 열은 없었으며 검사소견상 특이소견은 없었다. 근생검 소견상 근섬유의 grouped atrophy가 관찰되었다. 가장 가능성이 높은 질환은 무엇인가?
+① Myasthenia gravis
+② Werdnig-Hoffman disease
+③ Duchenne muscular dystrophy
+④ Polymyositis
+⑤ Pompe's disease
+[출처] 16년 11월 3일 18번 7쪽, 15학번 / 임성철 교수님 / 복원자 : 최강훈 () [정답] : ②
+[풀이] 선천적인 denervation atrophy(spinal muscular atrophy)의 m/c가 Werdnig-Hoffman입니다.
+Spinal muscular atrophy (SMA)의 m/c한 type1 disease가 바로 소아에서 잘 나타나는 Werdnig-Horrman disease입니다. neurogenic atrophy (neurophath) 가 일어나면 grouped atrophy 와 small angulated fiber의 특징을 보이는데, SMA에서는 grouped atrophy만 보이고 small angulated fiber는 나오지 않습니다.
+다른 중요한 특징으로 ★round atrophy를 보이는 것인데 성인은 각진 것과 비교해서 알아두세요.
+▶ denervation atrophy (선천적) : spinal muscular atrophy(SMA)
+- neurogenic atrophy임에도 불구하고 small angulated fiber가 나오지 않는 대표질환
+① angulated X, fibrosis X, grouped atrophy O, pancytoatrophy O, round fiber atrophy O
+② SMA의 m/c type : Werdnig-Hoffmann disease 13ま
+③ floppy baby ; 한 번도 못 일어나고 3살 이전에 죽음
+32
+수년전부터 서서히 진행되고 있는 사지근육의 weakness를 주소로 30세 남자분이 찾아왔다. 근육통은 없었으나, 최근 보행하기가 힘들어지고, 무거운 물건을 들 수 가 없다. deltoid muscle biopsy상 fiber size variation이 보였고, 면역염색상 근섬유 가장자리의 dystrophin이 약하게 염색되었다. 의심되는 질환은?
+① Myathenia gravis
+② Charcot-Marie-Tooth disease
+③ Werdnig-Hoffman disease
+④ Amyotrophic lateral sclerosis
+⑤ Becker muscular dystrophy
+[출처] 임성철교수님 20161103 18번 / 복원자 최홍익 [정답] : ⑤
+[풀이] 매년 출제되는 임성철 교수님 왕마입니다.
+근섬유의 dystrophin에 문제가 생기는 질환에는 Duchenne와 Becker muscular dystrophy가 있는데요, 여기 문제에서 30세환자가 수년전부터 서서히 증상이 진행되었다는 점에서 매우어릴 때 발병하여 20대에 사망하는 Duchenne와 감별할 수가 있습니다.
+▶관련내용
+* Muscular dystrophies
+(1) Duchenne muscular dystrophy
+① 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데 이 dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+② dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+③ 근육이 정상기능을 잃게됨
+④ Gower's sign
+⑤ Calf muscle의 pseudohypertrophy ⇒ 근육 사이사이 섬유질과 지방이 증가
+⑥ 5세 이전에 증상(weakness)이 나타나고 10~12세경에 휠체어를 타게 되며 20세 전후에 사망
+⑦ dystrophin 염색해봤을 때 염색이 안 되면 거의 듀센!
+⑧ serum CK : very high
+⑨ mental retardation
+⑩ X-linked recessive
+(2) Becker's muscular dystrophy (듀센이 20세쯤에 사망하는 것에 비해 더 오래 생존)
+① dystrophin mutation 되어 줄어들거나 molecular type이 변경된다. (Xp21에 병의 유전인자 존재)
+② late-onset(30대 이후에도 발생할 수도), 임상증상 경미, long survival
+③ endomysial connective tissue 증가하여 calf muscle의 pseudohypertrophy
+④ serum CK : very high
+⑤ mental retardation
+33
+수년간 진행되어 오는 대칭적 근육 weakness를 주소로 47세 남성이 입원하였다. 근육통이나 관절통은 없었다. mental status의 변화도 없었다. 외상을 받은 적도 없다. 지난 2개월전부터 음식물을 삼키거나, 대화하기가 점차 심해지고 있다. 근육생검을 시행하였는데, 이때 예견되는 가장 가능성이 높은 소견은?
+① Grouped atrophy
+② Inflammation
+③ Fibrosis
+④ Irregular variation in fiber size
+⑤ Fatty infiltration
+출처] 11월 3일 18번 16학번 /임성철 교수님/ 복원자: 허수민 ()
+[풀이] [정답] : ①
+따라서 후천적인 denervation에서 관찰할 수 있는 grouped atrophy가 정답이 됩니다.
+34
+눈꺼풀 처짐증, 복시, 구음장애가 나타났다 사라지는 증상이 반복되는 것을 주소로 40세 여자환자가 내원하였다. 증상은 아침에 경하나 저녁에 심해지는 경향이 있다. 이 질환의 특징과 가장 거리가 먼 것은?
+1) 흉선종
+2) anti-acetylcholine receptor antibody
+3) 호흡부전
+4) type 1 근섬유내 막대모양 과립
+5) cholinesterase inhibitor 투여에 의한 증상호전
+출처] 11월 3일 18번 15학번 / 임성철 교수님 / 복원자 : 신제윤 ()
+[풀이] [정답] : 4번
+(2) small neuromuscular junction
+- post synaptic change
+Acetylcholine receptor 감소
+Abnormal NMJs : NMJ 조그맣고
+Lymphorrhages : Th cell이 NMJ 사이에 모여 있다.
+→ myasthenia gravis
+ⅰ) autoimmune disease (Ach. receptor의 Auto Ab)
+ⅱ) thymic hyperplasia, thymoma와 관련
+임성철 교수님 에 있는 중증근무력증과 관련된 내용은 이것이 전부여서, 2016년 신경계 28번 에 있는 강현구 교수님의 중증근무력증에 대한 내용을 아래에 추가하였습니다.
+11~12p 참고하세요
+2. Clinical presentation
+① 가장 초기 증상 : Ocular symptoms
+- 눈이 쳐지고 잘 안 떠짐 , diplopia도 동반 됨
+- reading, TV시청 등 무언가에 집중할 때 더 나빠짐
+- Ice pack을 눈에 대고 있다가 떼었을 때 눈이 잘 떠지면 90%는 MG
+② typically fluctuates during the day
+- least in the morning 아침에 증상이 경함
+- worse as the day progresses 오후로 갈수록 증상이 심해짐
+- worst after prolonged use of affected muscles 점점 악화됨
+③ Jaw muscle weakness : 턱근육이 나빠지면 이미 눈은 나빠져 있음
+8. Diagnosis
+① Cholinesterase(ChE) inhibitors test = Edrophonium Chloride Test
+② Repetitive nerve simulation test (RNS test)
+- synapse에 신호를 계속 가하면 amplitude가 계속 줄게됨.
+- 10% decrement 되면 MG로 진단
+③ Single-fiber electromyography : 비싸고 아파서 잘 사용안함
+④ Ice-pack test : ptotic eyelid 위에 2분간 놓아두면 호전됨. 그러나 위양성이 높음.
+⇛ AchR-Ab와 RNS test가 specificity와 sensitivity가 높아 routine으로 사용됨.
+16 주관식
+1
+1. neurogenic atrophy의 부정적 소견 2가지를 쓰시오.
+[정답] : Grouped atrophy, small angulated fiber, target fiber, fiber type grouping.
+[출처] 11월 3일 18번 15학번 /임성철 교수님/ 복원자: 심기원 ()
+[풀이] ▶neurogenic atrophy
+- grouped atrophphy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임
+- NADH와 Gomori 염색을 통하여 target fiber 확인!
+2
+중추신경을 침범하는 trinucleotide repeat disease를 1가지 이상 쓰시오
+[정답] : Huntington disease(헌팅턴병), Friedreich's Ataxia
+[출처] 11월 3일 18번 15학번 11쪽, 13쪽 /임성철 교수님/ 복원자: 심기원 ()
+[풀이]
+3. Central nervous system
+1) Degenerative disease (이유, 선행질환 모르게 발병)
+- 점진적인 neuron 소실을 특징으로 하는 gray matter lesion
+- 선택적인 하나 혹은 둘 이상의 신경세포군을 침범
+- previous neurologic deficits 없던 사람에서 밝혀진 원인 없이 발병
+(1) Degenerative disease, basal ganglia & brain stem 16pま
+Huntington Disease (HD) 12ま주 / 11ま주/ 객ま
+- AD trait
+- HD gene
+- polymorphic CAG trinuclotide repeat를 coading
+- paternal transmission
+- 20-50세에 증상이 시작
+- relentlessly progressive
+- 15년 정도 생존 후 사망
+- severe loss of striatal neurons (caudate nucleus 위축)
+- 움직임 통제 못하고 진행되는 침해로 15년정도 생존 후 사망
+- GABA-containing neuron의 degeneration으로 striatal inhibitory control 상실되어 choreiform movement(무도병~)
+- 증상 : Chorea, 진행되면 bradykinesia와 rigidity 수반하는 parkinsonism 07ま주
+(3) Spinocerebellar Degeneration
+① Friedreich's Ataxia (FA) 12ま주 / 11ま주
+- intial symptoms : gait ataxia → hand clumsiness, dysarthria
+- DM (10%)이나 cardiac disease 유병률 높음
+- expansion of GAA trinucleotide-repeat (frataxin)
+15 기말고사
+89
+Parkinsonism을 주증상으로 내원한 환자에서 dopaminergic neurons의 degeneration과
+반응성 gliosis , Lewy body를 관찰 할 수 있는 부위는?
+[정답] : substantia nigra
+[출처] 신경계 임성철교수님 21번 , p.11
+[풀이] 기존 주관식 마 문제로, 파킨슨 환자에서 도파민 분비가 안되는 해부학적 부위를 물어보는 문제입니다.
+Idiopathic Parkinson Disease(Paralysis agitans) 11ま
+- striatum으로 project 하는 substantia nigra내 dopaminergic neurons의 degeneration으로 striatal dopamine content 감소 -> 운동기능 장애 (dopamine 양 감소에 비례하여 나타남)
+- IPD는 toxic agents나 known etiology 없이 점진적 parkinsonism 초래된 경우
+- AD와 같이 연령 증가에 따라 IPD는 증가하며, 어떤 때는 dementia 동반하여 AD와 임상증상이
+유사할 수 있다.
+- 육안 소견상 11ま주 substantia nigra가 창백하게 보이는데, 이는 현미경적으로 compact zone에 있는 pigmented, catecholaminergic neurons이 소실되고, gliosis가 초래되어 탈색됨으로 나타난다.
+- Lewy bodies가 remaining neurons에서 발견된다.
+lewy body 08ま주
+- substantia nigra의 pigmented neuron내에 알파-synuclein의
+응집체를 포함 하고 있는 intracytoplasmic rounded eosinophilic inclusion
+90
+말초 신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화를
+무엇이라 하는가?
+[정답] : Wallerian degeneration
+[출처] 21번 , 11월 2일 임성철 교수님, p5
+[풀이] 임성철 교수님 강의안에 있는 정의 그대로 물어보는 문제였습니다.
+(4) Wallerian degeneration (→axonal injury, anterograde degeneration) 12ま pま
+- 말초신경이 절단되었을 때, 그 절단부위 이하에 있는 axon과 myelin이 변성되는 퇴행성변화
+- 축삭이 절단되면 그로부터 원위(distal)에 있는 axon과 myelin이 변성되는 것뿐만 아니라, 절단점이 2개의 랑비에결절사이라면 그 전 랑비에결절부위까지도 근위로 거꾸로 올라가면서 변성을 보인다.
+15 중간고사
+97
+???? 올해엔 수업 안 하셨습니다....
+다음 중 다발경화증에 대한 설명으로 알맞지 않은 것은?
+① 특정 HLA를 지닌 사람들에서 발생률 증가
+② 뇌와 척수에 불규칙하게 산재된 탈수초화 병변
+③ 시신경, 뇌간, 뇌실주위 등이 흔히 침범
+④ 긴 무증상기 후에 급격히 증상발현 후 호전되는 양상
+⑤ 바이러스 질환 후 발생하는 광범위 탙수초화
+[정답] : ④ 긴 무증상기 후에 급격히 증상발현 후 호전되는 양상
+[출처] 21번 , 11월 2일 임성철 교수님 신경병리, p.14
+[풀이]
+임성철 교수님 탈마 문제입니다. 임성철 교수님 강의안 내용 중 문제 보기와 관련된 부분 밑줄 및 볼드체 표시했습니다.
+1. 다발성 경화증(MULTIPLE SCLEROSIS)
+주로 뇌백질부 병변으로 원인은 잘 알려져 있지 않으나, 바이러스 감염에 의한 비정상적인 면역반응, 자가면역, 유전적 인자, 그리고 환경적 요소들이 관련된 것으로 파악된다. 이는 가장 흔한 탈수초성 질환으로서 미국의 경우 1천명당 1예의 빈도로 발생한다(유럽 및 온대지방에 많으나, 동양인은 드물다). 여성에서 더 흔하게 발생하며(M:F=1:2), 20-40세에 발병하여, 병의 경과가 오랜 기간의 재발과 회복을 반복한다. 증상은 감각이상, 운동장애, 방광증상, 안구진탕이 초래되며 대뇌와 척수의 탈수초화가 진행되면 양측 하지마비, 정신장애 등이 초래된다. 육안 병변의 소견은 sharply circumscribed gray discolorated regions(plaques)이 white matter에 산재되어 특징적인 “multiple" lesion을 형성하며, 이 병변은 surrounding white matter보다 더 단단하여 (”sclerosis") multiple sclerosis라 명명되었다. 호발 병소는 lateral ventricles의 angles이며, 주변과 sharply defined borders를 갖으며 주로 정맥(소정맥 or 세정맥)의 주위에 병변이 형성된다.
+cf) 다음은 보기 1번에서의 특정 HLA와 Multiple sclerosis의 관련성에 대한 지문입니다. (출처 wikipedia)
+Specific genes that have been linked with MS include differences in the human leukocyte antigen (HLA) system—a group of genes on chromosome 6 that serves as the major histocompatibility complex (MHC). That changes in the HLA region are related to susceptibility has been known since the 1980s, and additionally this same region has been implicated in the development of other autoimmune diseases such as diabetes type I and systemic lupus erythematosus. The most consistent finding is the association between multiple sclerosis and alleles of the MHC defined as DR15 and DQ6
+98
+Duchenne 근육퇴행위축(muscular dystrophy)의 특징적인 소견으로 알맞지 않은 것은?
+① 근위부 근육부터 발병
+② 상염색체 열성 유전
+③ 근육내 dystrophin 결핍
+④ 가성비대
+⑤ 유전자의 결손 또는 돌연변이
+[정답] : ② 상염색체 열성 유전
+성염색체 열성 유전입니다..
+[출처] 21번 , 11월 2일 임성철 교수님 신경병리, p.8
+[풀이] ①은 아래의 에 있는 사진을 보면 유추할 수 있습니다.
+(1) Duchenne muscular dystrophy 12ま 11ま객/주 pま
+① 근육세포가 움직이기 위해 ECM의 anchor와 세포 내 cytoskeleton간의 link가 dystrophin에 의해 이루어지는데 이 dystrophin에 문제가 생김 (Xp21에 병의 유전인자 존재)
+② dystrophin이 태생적으로 만들어지지 않거나 만들어져도 양이 적거나 abnormal해서 발생
+③ 근육이 정상기능을 잃게됨
+④ Gower's sign
+⑤ Calf muscle의 pseudohypertrophy ⇒ 근육 사이사이 섬유질과 지방이 증가
+⑥ 5세 이전에 증상(weakness)이 나타나고 10~12세경에 휠체어를 타게 되며 20세 전후에 사망
+⑦ dystrophin 염색해봤을 때 염색이 안 되면 거의 듀센!
+⑧ serum CK : very high
+⑨ mental retardation
+⑩ X-linked recessive
+cf) 및 강의안에 언급되지 않은 보기 1번에 관한 내용 참고하세요. (출처 wikipedia)
+Symptoms usually appear in boys between the ages of 2 and 3 and may be visible in early infancy. Even though symptoms do not appear until early infancy, laboratory testing can identify children who carry the active mutation at birth. Progressive proximal muscle weakness of the legs and pelvis associated with loss of muscle mass is observed first. Eventually this weakness spreads to the arms, neck, and other areas. Early signs may include pseudohypertrophy (enlargement of calf and deltoid muscles), low endurance, and difficulties in standing without help or an inability to walk up stairs. As the condition progresses, muscle tissue experiences wasting and is eventually replaced by fat and fibrotic tissue (fibrosis).
+99
+신경원성 근위축 (neurogenic atrophy)의 특징적 소견에 일치하지 않는 것은?
+① Grouped atrophy
+② Small angulated fiber
+③ Target cell
+④ fiber type grouping
+⑤ onion bulb pattern
+[정답] : ⑤ onion bulb pattern
+[출처] 21번 , 11월 2일 임성철 교수님 신경병리, p.3,6,7
+[풀이]
+대왕마입니다!! 14년도 신경계학 시험과 동일한 문제입니다.
+onion bulb pattern은 segmental demyelination의 특징입니다. myelin 손상이 반복되면서 Schwann cell의 증식이 반복되어 Schwann cell의 cytoplasmic process가 axon을 중심으로 onion bulb를 형성합니다.
+나머지 보기는 신경원성 근위축증의 특징에 해당합니다.
+관련내용 첨부합니다.
+▶ Onion bulb
+- 정상적인 nerve fiber에 비해서 두꺼워져있는 hypertrophic neuropathy를 보임
+- onion bulb는 Schwann cell이 마구 증식되어있는 상태
+- Schwann cell의 증식이 의미하는 바는 myelin이 demyelination 되가지고 demyelination에 대한
+보상작용으로 remyelination이 일어나고 있다는 것
+- demyelination과 remyelination의 연속적인 발생으로 Schwann cell의 돌기들이 축적되면 Schwann cell의 세포질이 얇게 유수신경 축삭을 둘러싸는 기저막과 동심원의 층을 만듬 (→ 마치 양파껍질같이 겹겹이 쌓임)
+▶neurogenic atrophy
+- grouped atrophy : denervation 되면 지배받던 다발 다 atrophy!!
+- neurogenic atrophy (neuropathy)가 일어나면 grouped atrophy, small angulated fiber의 특징을 보임
+- NADH와 Gomori 염색을 통하여 target fiber 확인!
+- type grouping
+- 그림1 normal : type1, 2가 체크판 형태로 있음
+- 그림2 chronic denervation : denervation 후 reinnervation통해 type1,2가 각각 grouping
+- 현재는 reinnervation but denervation 되었었다는 것을 알 수 있음
+- denervation 일으킨 위축된 근섬유는 손상되지 않은 인접 운동단위의 axon의 sprounting을 통해 reinnervation 됨
+- 근섬유의 유형이 분포된 신경에 따라 결정!! 새로운 근섬유의 유형을 가짐
+- 신경의 reinnervation 결과 홍씨의 점령 -> type grouping
+100
+신경절단 (transsection)에 따른 변화를 설명한 것이다. 거리가 먼 것은?
+① axon의 dying-back이 초래될 수 있다.
+② central chromatolysis
+③ perikaryon swelling
+④ axonal degeneration
+⑤ anterograde degeneration of axon
+[정답] : ④ axonal degeneration
+[출처] 21번 , 11월 2일 임성철 교수님 신경병리, p.4~5
+[풀이]
+axonal degeneration과 Wallerian degeneration을 구별할 줄 아는가 물어보는 문제 같습니다.
+① axon의 dying-back이 초래될 수 있다. -> 교수님 강의안이나 에 보면 axonal d

@@ -2526,3 +2526,2548 @@ AVP > 1 pg/mL : Nephrogenic DI
 AVP < 1 pg/mL : Central DI
 -> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
 25p) 옛날에는 이걸 진단 기준으로 사용했지만 요즘은 잘 안쓰고 부정확해서 사용하지 못한다. pg가 너무 미세한 단위다보니 검사의 오차가 심하다. 요즘은 문제로도
+나오지 않는다. DI가 의심될 때 어떤 검사를 할 것인가? 라고 문제가 주어진다면, 선택지에 AVP만 있지 않는 이상은 답이 될 수 없다. 수분제한검사가 선택지에 함께 있다면 답은 수분제한검사가 된다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary postop. (대부분)
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+25p) 뇌하수체 종양이나 hypophysitis처럼 뇌하수체 수술 후 뇌하수체를 손상시킬 수 있는 모든 상태가 Central DI를 유발할 수 있다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+- 대부분 약물에 의한 경우.
+• Medication : Lithium
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま25Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+25p) Hypercalcemia를 유발할 수 있는 질환들도, 결국 hypercalcemia가 cAMP pathway에 영향을 미쳐 이를 둔감하게 만들기 때문에 nephrogenic DI의 원인이 될 수 있다는 점을 알고 있을 것.
+• Hypokalemia 22Pま23ま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용> 23Pま 22ま
+23)
+① 3L가 넘는지 확인하고 Urine osmolality를 재서 300이 넘는지 안 넘는지 측정한다.
+(이거 제가 5번 말했어요. 틀리면 진짜 쫓아갑니다.)
+② - 300이 넘으면 solute diuresis
+- 300이 안 넘으면 내분비적으로 문제가 있는 DI와 Primary polydipsia를 의심해야 하고
+water deprivation test를 통해 central과 nephrogenic을 구별한다.
+- 그 다음 plasma osmolarity도 떨어져 있는 경우 정신과적 병력이 있음을 짐작한다.
+; primary polydipsia
+25p) 원인들이 정말 많은데 굳이 전부 외울 필요는 없고, 뇌하수체 기능이 망가질 수 있는 모든 상태가 Central DI를 일으킬 수 있다고 이해하면 된다. Nephrogenic DI의 경우 lithium이 시험 문제에 가장 많이 나오는 원인이다. 그 외에 한번씩 언급되는 약물에는 demeclocycline과 amphotericin B 가 있고 이 정도는 알아두면 좋겠다.
+25검) nephrogenic DI 언급하신 원인 5개: Lithium, demeclocycline, amphotericin B, hypercalcemia, hypokalmeia (2개 추가 언급)
+<임상표현1 13번 김상용 다뇨-당뇨병 >
+5. 모든 당뇨병 환자는 다뇨를 동반할까?
+아님!!
+당뇨병은 초기에는 증상이 거의 없다. 모르고 있다가 검진 때 우연히 발견하는 경우가 많음.
+다뇨가 나오는 것은 거의 식후 혈당이 300, 400이상 올라갔을 때 나타난다. (공복은 150~200 정도)
+- 삼다증상 : 다음, 다뇨, 다식 증상이 있다면 이미 심해진 상태
+- 전신증상 : glucose 이용 못함(체중감소, 피로감), 식곤증, 치주염, 피부질환, 시야 흐림
+- 위에 설명했듯 처음에는 오히려 glucose를 더 많이 재흡수하기 때문에 무증상인 경우가 훨씬 많다.
+교수님 피마에서 출제되었습니다. glucose 흡수의 90%는 SGLT2로, 근위세뇨관에 위치합니다. SGLT2 inhibitor는 glucose 재흡수를 막아 200-300kcal의 정도의 손실을 일으키고 따라서 복용 시 glucosuria로 인해 다뇨가 발생할 수 있습니다.
+<임상표현1 12번 류영상P 다뇨-요붕증>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま22ま23ま25Pま
+25초) 이 5가지 원인들을 벗어나는 시험문제를 출제하지는 않겠다고 하셨습니다.
+(1) Glucose
+25p) 가장 흔하다
+포도당은 워낙 분자량이 작기 때문에
+소변으로 그대로 빠져나가지만,
+우리 몸에 중요한 에너지원이기 때문에
+몸에서 SGLT1과 SGLT2를 통해서
+재흡수하려고 한다.
+; 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+25초) 위의 사진 잘 봐달라고 하셨습니다. 한글이름까지 잘 봐주세요.25Pま
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체) (sodium glucose cotransporter)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1(minor)이 재흡수
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 160-180 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+25p) 160-180mg/dL까지 재흡수가 가능하기에 원칙적으로 소변에 당이 나가는 경우는 많지 않다.
+180mg/dL의 초과하는 경우 그 초과분은 소변으로 빠져나간다. 따라서 당뇨 환자 중 다뇨 증상 을 보이는 경우는 대부분 공복혈당이 아주 높은 경우에 해당한다.
+다뇨 증상이 나타나려면 대략 3-400mg/dL은 넘어가야된다.
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 23Pま 22ま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡요세관)
+25p) Glucose를 흡수하는 채널인 SGLT2는 집합관이나 말초처럼 신장에서 먼 쪽이 아닌, 사구체와 가까운 근위세뇨관에 위치한다.
+• SGLT2 inhibitor 22Pま23Pま25Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 kcal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+25p) SGLT2를 막아서 glucosuria를 조장하는 약물이다. 대략 하루에 밥 한공기 정도, 300kcal(glucose 약 70g)정도가 빠져나간다. 이런 식으로 빠져나가서 glucosuria를 일으키기 때문에 다뇨 증상의 원인이 된다.
+25초)
+일반적으로 다뇨는 혈당이 안정되지 않아 glucose 재흡수 임계치를 넘어 소변으로 빠져나오는 상태
+-> 당화혈색소가 6.5%인 환자인데(혈당이 안정적이라는 의미) 다뇨증상이 있다면 이건 당뇨병으로 인한 증상이 아니다. 다른 원인일 것. SGLT2 inhibitor를 복용 중이어서 그럴 수도 있다.
+25p) (시험 문제 냈다고 말씀하신 부분입니다)
+SGLT2 inhibitor의 efficacy는 eGFR dependent하게 떨어진다.
+신장 기능이 떨어지면 glomerulus에서 여과되는 정도가 떨어지고, 이는 여과되는 glucose의 절대량 감소로 이어진다.
+[SGLT2 inhibitor의 역할=’glomerulus에서 여과된 포도당‘의 재흡수를 억제하는 기능]이기에 eGFR dependent하게 efficacy도 떨어지는 것. 따라서 신장 기능이 떨어진 환자들은 SGLT inhibitor의 기능도 떨어진다.
+SGLT2 inhibitor는 eGFR 45 이상에서 당뇨 조절약제로 인정이 되고, 45 미만일때는 혈당 강하 효과는 없고 당뇨 합병증 면에서만(heart failure나 CKD progression 예방하는 기능 있음) 효과가 있다.
+교수님이 강조하셨던 피마입니다. 다뇨증 환자에서는 소변 삼투압을 검사하여 solute diuresis 인지 water diuresis 인지 감별해야 합니다(기준-300). 하루 총 소변량을 측정하여 다뇨인지 아닌지를 먼저 감별해야 할까 했으나 ‘다뇨 환자가 왔을 때 가장 먼저 하는 검사는 소변 삼투압 검사’를 강조하시기도 했고, 기출에서 출제된 문제라 4번으로 골랐습니다.
+<임상표현1 12번 류영상P 다뇨-요붕증>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+3. KMLE (25 진행 X)
+<임상표현1 13번 김상용P 다뇨-당뇨병>
+3. 다뇨를 보이는 환자에서 가장 먼저 해야 할 검사는? 25王Pま시험!!!
+ Urine osmolarity !! : water diuresis와 solute diuresis를 감별하기 위해 가장 먼저 해야 할 검사.
+(소변 삼투압 측정)
+Water diuresis < 200mosmol (강의안은 250이었지만 수업에선 200이라 하셨습니다)
+Solute diuresis > 300mosmol
+25검) 200~300사이로 애매한 수치가 나오면 환자의 history를 물어본다
+ex. 다뇨 있던 환자가 평소에 물 많이 먹다가 병원 가기 전 안 마셔 버리는 경우
+류영상 교수님 피마였습니다. 문제에서 다뇨라고 상황을 제시해 주었고, 다뇨를 확정한 뒤 가장 먼저 해야 할 것은 urine osmolarity를 확인해야 합니다.
+만약 Urine osmolarity가 300을 넘지 않는다면 plasma osmolarity를 보고 primary polydipsia와 DI를 구분해야 합니다. 혈장 삼투압이 정상범위 (약 285~295)에 해당하기 때문에 primary polydipsia를 배제할 수 있습니다.
+primary polydipsia를 배제했다면 Nephrogenic DI인지 Central DI인지 감별해야 하고 이는 원칙은 수분제한 검사입니다. 하지만 교수님께서 수분제한 검사가 없으면 plamsa AVP를 고르라고 하셨습니다.
+위 문제에서는 수분제한 검사가 있기 때문에 5번이 정답으로 적절합니다.
+2) Water diuresis 23Pま
+: 물만 나가는 경우 (병적인 상태), Urine osmolarity가 300 mmol 이하
+25p) Primary polydipsia, Central diabetes insipidus, Nephrogenic diabetes insipidus는 생각하지 말고 외워라.
+• Primary polydipsia (1차성 다음증 = ま: 원발성 다음증) 23Pま23ま
+: 물을 많이 마시는 경우, 즉 수분섭취가 증가한 상태로, 조현병과 같은 정신과적 병력이 있는 경우
+- 물을 많이 마시면 소변 내 sodium이 떨어짐
+-> Posm ↓, Uosm ↓
+- 물만 끊으면 치료가 됨 23ま
+• Central diabetes insipidus 23Pま25Pま
+: 뇌하수체에 문제가 있음
+• Nephrogenic diabetes insipidus 23Pま25Pま23ま
+: 신장에 문제가 있음
+-> Posm ↑ or - (high normal) , Uosm ↓
+※ Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 혈장이 희석되므로, plasma osm.이 떨어지게 됨
+(주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것 (Plasma osm. 상승)
+우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상적인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이
+high normal인 상태로 오게 된다.
+따라서, plasma osmolality 감소 -> Primary polydipsia
+plasma osmolality 증가 -> DI 이 차이를 이해하면 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+25p) 정상적인 경우에 생길 수 없는 질환. 하루에 수분을 5-10L 정도 섭취할 때 생긴다.
+(2) Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin
+= AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+25p) 호르몬 명칭은 알아야 한다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+소변의 water를 조절. 이 호르몬에 문제가 생기면 요붕증이 생길 수 있음.
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 cAMP가 매개인자로 작용하여 aquaporin 2 receptor가 발현시키고, free water를 재흡수하게 된다. 이 과정이 정상적으로 작동하면 문제가 없지만, 원활하지 않은 환경에서는 요붕증이 생길 수 있다.
+25p) 앞서 glucose 부분에서의 SGLT2는 proximal tubule에서 작용하는 반면, ADH는 collecting duct에서 작용한다. 즉, 마지막 단계에서 작용하기 때문에 여기서 문제가 생기면 보상을 할 수가 없다. 그 결과로 요붕증 같은 질환이 발생할 수 있다는 점 이해해 둘 것.
+25초) 저희는 내분비학을 이미 해서 배웠기에 복습 차원에서 다시 말씀해주셨습니다.
+Central DI의 기전
+- 뇌하수체에서 AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- AVP는 나오지만 kidney에서 작동이 안되는 상태
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+25p) 옛날에는 이걸 진단 기준으로 사용했지만 요즘은 잘 안쓰고 부정확해서 사용하지 못한다. pg가 너무 미세한 단위다보니 검사의 오차가 심하다. 요즘은 문제로도 나오지 않는다. DI가 의심될 때 어떤 검사를 할 것인가? 라고 문제가 주어진다면, 선택지에 AVP만 있지 않는 이상은 답이 될 수 없다. 수분제한검사가 선택지에 함께 있다면 답은 수분제한검사가 된다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary postop. (대부분)
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+25p) 뇌하수체 종양이나 hypophysitis처럼 뇌하수체 수술 후 뇌하수체를 손상시킬 수 있는 모든 상태가 Central DI를 유발할 수 있다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+- 대부분 약물에 의한 경우.
+• Medication : Lithium
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま25Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+25p) Hypercalcemia를 유발할 수 있는 질환들도, 결국 hypercalcemia가 cAMP pathway에 영향을 미쳐 이를 둔감하게 만들기 때문에 nephrogenic DI의 원인이 될 수 있다는 점을 알고 있을 것.
+• Hypokalemia 22Pま23ま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용> 23Pま 22ま
+23)
+① 3L가 넘는지 확인하고 Urine osmolality를 재서 300이 넘는지 안 넘는지 측정한다.
+(이거 제가 5번 말했어요. 틀리면 진짜 쫓아갑니다.)
+② - 300이 넘으면 solute diuresis
+- 300이 안 넘으면 내분비적으로 문제가 있는 DI와 Primary polydipsia를 의심해야 하고
+water deprivation test를 통해 central과 nephrogenic을 구별한다.
+- 그 다음 plasma osmolarity도 떨어져 있는 경우 정신과적 병력이 있음을 짐작한다.
+; primary polydipsia
+25p) 원인들이 정말 많은데 굳이 전부 외울 필요는 없고, 뇌하수체 기능이 망가질 수 있는 모든 상태가 Central DI를 일으킬 수 있다고 이해하면 된다. Nephrogenic DI의 경우 lithium이 시험 문제에 가장 많이 나오는 원인이다. 그 외에 한번씩 언급되는 약물에는 demeclocycline과 amphotericin B 가 있고 이 정도는 알아두면 좋겠다.
+25검) nephrogenic DI 언급하신 원인 5개: Lithium, demeclocycline, amphotericin B, hypercalcemia, hypokalmeia (2개 추가 언급)
+Q1
+: 15세 남자가 다음, 다뇨증으로 내원하였고. 1개월 전부터 심한 갈증을 느끼며 하루 6L 물을 섭취하고 소변량이 6L/day였다. 증상은 점차 악화되어 수면 장애 (밤사이 5회 정도 배뇨) 및 일상 생활의 불편감을 느껴 내원하였고 검사 결과는 아래와 같다.
+Fasting glucose 86 mg/mL
+BUN/Cr 6.0/0.7, Na/K/Cl 142/3.7/103
+SOsm 296msm/kg, uOsm 74 mosm/kg
+문항1) 이 환자에게 다음으로 시행해야 하는 검사는?
+1) 75 Oral glucose tolerance test 2) Plasma arginine vasopressin
+3) Dynamic pituitary reserve testing 4) Saline loading test
+5) Kidney Doppler sonography
+해설: 소변량이 3L가 넘는지를 확인하여 다뇨를 확정한 뒤 가장 먼저 해야 할 것은 Urine osmolarity를 확인하는 것. 그 뒤 Urine osm이 300을 넘지 않는다면 Plama Osm을 통해 Primary polydipsia와 DI를 구분해야 하는데 주어진 검사결과에는 Plasma osm(=SOsm)이 나와있으므로 Primary polydipsia는 제외가능하다. 그 뒤 Nephro인지 Central인지를 구별해줄 수 있는 ADH의 level을 확인해야 한다.
+25) 원칙은 Water deprivation test이지만 없으면 plasma AVP
+아래 관련이론 표를 참고하여 수분제한 검사를 해석하는 방법은 정확히 알아주세요.
+하루 소변량(6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 220mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydypsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 500mOsm/kg 이상으로 농축되므로 primary polydypsia입니다. 이때 처방은 수분섭취제한입니다.
+<임상표현(소변량 변화) 12번>
+2-4) Water deprivation test 22Pま23Pま 22ま
+: 수분을 제한한 상태에서 시간마다 plasma & urine osmolarity 변화 관찰
+검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin (AVP) or Desmopressin (DDAVP) 투약
+종료기준
+- 매시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간동안 시간당 삼투압 증가<30 mosm/kg)
+- 혈장 삼투압>=300mosm/kg
+- 체중 감소 3-5%
+- 환자 상태 악화
+Vasopressin test
+- 수분제한검사 종료 시점에 도달하면, aqueous vasopressin (Pitressin) 5unit or desmopressin 2μg IV 후 1시간, 2시간 뒤 uOsm 측정
+제일 중요한 것은 test 결과 해석해서 Central DI, Nephrogenic DI 구분하는 것!!
+23검) DI환자의 경우 물을 안먹고 6시간정도 지나면 소변을 한시간당 4~500씩 싸기 때문에 2kg도가빠지면서 돌아버린다. 만약 2kg가 안빠진다면 그만큼 hemoconcentration이 된다는 의미이므로 osm.이 팍팍 올라간다.
+23검) 교수님께서 water deprivation test의 해석을 중점적으로 수업하시고 종료기준이나 vasopressin test방법에 대해서는 언급하시지 않으셔서 회색 처리 했습니다. 아래의 해석을 중점적으로 보시면 좋을 것 같습니다.
+<Water deprivation test 해석> 23Pま 22ま
+23p) 감별진단에 관한 내용이 많이 출제된다.
+- 정상 : 물을 충분히 안마실 때 소변은 대부분 800이상으로 농축된다.
+- DI : 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다.
+논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+보통 Normal / Complete DI / Nephrogenic DI / Primary polydipsia를 감별해야 한다.
+이때 Complete DI와 Nephrogenic DI를 감별하기 위해 desmopressin을 투여한다.
+- Central (Complete DI) : AVP가 나오지 않기 때문에 AVP 투여시 uosm이 쭉 올라간다.
+- Nephrogenic : AVP 주더라도 변화가 없다.
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+- 위 water deprivation test 결과를 표로 정리한 것
+- DI는 osm이 300 이상으로는 안 올라가다가 DDAVP 투여시, central만 올라가게 되고
+nephrogenic은 그대로 유지
+- partial은 정상과 DI의 중간점
+galactorrhea, amenorrhea로 보아 prolactinoma입니다. 22기출에서는 PRL수치가 200이 넘어서 sella MRI가 답이었는데 23기출에서는 PRL수치가 64로 바뀌었습니다. PRL<200인 경우 원래는 MRI를 찍어야 한다고 교수님이 설명해주셨는데 23년도 교수님의 설명이 바뀌었습니다. 일단 PRL<200인 경우 일단 약을 끊어보거나 하는 방식으로 기다려볼 수 있다고 언급하셨습니다.
+30번과 36번이 동일문제로 복원되었으니 참고부탁드립니다..
+25검안) 25년도 수업에서는 PRL < 200, hyperprolactinemia를 유발하는 위장약을 먹고 있을 때 약을 끊으라는 말씀은 없으셨습니다.
+수치가 200이상 or 애매해도 감별을 위해 MRI를 찍는다는 올해 설명으로 인해 sella MRI로 혼동하실수도 있으실 것 같습니다.
+대신 수업 때 23년도에 PRL 수치와 관련된 야마를 출제했으며, 23년도에는 약물을 끊으라는 내용을 수업하셨으므로 약물 중단 후 f/u이 맞을 것 같습니다.
+약을 끊는 내용은 학습부 30페이지에 나와있고, 회색처리하지 않았으니 보신 분들은 넘어가시면 됩니다!
+1. Hyperprolactinemia : functioning tumor 중 m/c 20Pま22Pま23Pま 시험문제
+1) 원인 23Pま다 외우세요(왕야마) 국시 무조건 출제 19Pま20Pま
+----------------------------------------------------------------------------------------------------------------------
+I. Physiologic hypersecretion 빨간 글씨 및 굵은 글씨 위주로 읽으심
+Pregnancy, lactation, chest wall stimulation, sleep, stress
+23) Prolactin 올라간 젊은 여성은 다 임신 감별함
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor – Macroadenoma, craniopharygioma, suprasellar pituitary mass, meningioma, dysgerminoma, metastases
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk
+5. compression
+6. granuloma
+7. Rathke's cyst
+8. irradiation
+9. Trauma – pituitary stalk section, suprasellar surgery
+23) Tumor 중에서도 Macroadenoma과, 아래 기전을 알고 있어야 한다고 강조하심 23Pま
+(Prolactin을 분비하는 adenoma 말고) Non-functional pituitary adenoma가 너무 커지면 stalk을 손상시킴 → 위에서 내려오는 도파민 시그널 차단됨 → Prolactin 상승 (억제해주는 도파민이 사라지니까)
+도파민을 차단하는 약제(Dopamine Rc. blocker) 복용해도 똑같은 결과가 나옴.
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly – GH 생산하는 세포의 30%에서 prolactin 생산
+somatomammotrophin이 PRL과 GH를 같이 분비함
+IV. Systemic disorder (다른 질환에 의해 2차적으로 PRL이 증가하는 경우) 22Pま23Pま
+CRF(chronic renal failure) - renal excretion이 감소->혈중농도 증가
+Liver Cirrhosis - 대사가 잘 안돼서 ->혈중농도 증가
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)19Pま
+V. Drug-induced hypersecretion 약물(위장약, 정신과약)에 의한 것이 임상적으로 중요하다 19Pま22ま
+1. Dopamine receptor blockers 22Pま23Pま (대개 antipsychotic로 선지에 나옴)
+- Atypical antipsychotics: risperidone
+- Phenothiazines chlorpromazine, perphenazine
+- Butyrophenones: haloperidol
+- Thoxanthenes
+- Metoclopramide
+2. Dopamine synthesis inhibitors 23Pま– alpha-methyldopa (유명한 파킨슨 약)
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist 22Pま23Pま - cimetidine, ranitidine(항히스타민제제)
+6. Imipramine – amitriptyline, amoxapine
+7. Serotonin-reuptake inhibitors(SSRI) 22Pま - fluoxetine
+8. Calcium channel blockers(혈압약) 23Pま - verapamil, estrogens, thyrotropin-releasing hormone
+9. Hormones - estrogens, antiandrogens
+10. PPI(proton pump inhibitor) 23Pま 수업 중에 추가하신 항목
+----------------------------------------------------------------------------------------------------------------------
+• Hyperprolactinemia : m/c form of pituitary hyperfunction(남녀 모두에서 ま)
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다.-
+• Prolactinoma 21王Pま: m/c type of functional pituitary adenomas 23Pま 수치가 중요함
+adenoma 중에선 non-functioning이 더 많다
+- M:F ratio for microprolactinomas is 1:20, macroadenomas is 1:1
+→ 여자는 prolactin 변화에 민감해(menstrual distorder, galactorrhea) 금방 알아챔.
+남자는 prolactin 증가해도 galactorrhea 없고 libido나 potency가 떨어지는 정도의 변화만 있기 때 문에 mass가 커질때까지 방치함.(macroadenoma 상태로 발견)
+- Tumor size는 prolactin 농도와 직접적 연관 (size클수록 농도 올라감)
+- >250(200) g/L usually are associated with macroadenomas
+PRL이 보통 200 넘어가고 특히 macroadenoma는 한 1000~2000까지 상승
+- prolactin 농도가 200을 넘는다면 MRI를 찍는게 원칙. 21王Pま23Pま 22ま
+200 이하라면 복용 중인 약 끊어본다든가 하는 식으로 좀 더 기다려볼 수 있다.
+23) 지금까지 설명하신 내용이 국시나 류영상p 시험문제에 정말 많이 나온 것들이라고 하셨습니다.
+- Usually appearing during the reproductive years → galactorrhea & amenorrhea 유발하기 떄문에 알아차린다. 불임으로 많이 찾아옴 22Pま23Pま 21ま22ま
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma- 5%정도의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+23) 만약 위장약 먹고 있는데 Prolactin이 80, 110 나왔다면 일단 약을 끊어야 함. 참고로 아까 도파민 시그널 차단되는 pituitary stalk 손상 같은 경우에도 Prolactin이 200 넘어가진 않음.
+어지간해선 보통 100 내외 정도.
+(23년도 추가 슬라이드)
+Pituitary tumor 크기와 Prolactin level이 비례함을 보여주는 자료. Prolactin이 약제 등에 의해 감소하면 Tumor diameter도 감소한다.
+2) Clinical Features
+▪ 무월경(Amenorrhea) or 불규칙적인 월경(menstrual irregularity) 21ま
+a) inhibition by prolactin of hypothalamic LHRH production and release
+b) direct effects of prolactin on the ovaries - progesterone formation에 direct inhibitory effect
+▪ Galactorrhea 21ま → direct result of prolactin excess, 80%의 여성 환자에서 나타남
+a) may vary in color and consistency (transparent, milky, or bloody) and arise either unilaterally or bilaterally
+b)bloody discharges있을 때 Mammography or ultrasound(particularly from a single nipple), which may be caused by breast cancer.
+▪ Infertility
+a) Loss of potency and libido, with low testosterone levels → in male
+b) women with amenorrhea -- 10-40% 에서 hyperprolactinemia
+c) 1/3 of women with amenorrhea and galactorrhea have prolactin secreting pituitary tumor
+(여자는 증상이 확실하지만 남자는 불분명하므로 여자는 mass가 작을 때, 남자는 커졌을 때 발견됨.)
+▪ Headache, visual field defect (size가 커진 경우) : Bitemporal hemianopsia
+3) Diagnosis (간단! PRL level만 측정해보면 됨)
+① Serum prolactin levels
+• Male< 15ng/ml, Female < 20ng/ml.
+• 200 ng/ml 이상 → perform sellar MRI (200이상이면 MRI 찍어야함) 21王Pま22Pま23Pま
+이하 → rule out other causes of hyperprolactinemia 21王Pま22Pま23Pま
+• PRL levels <100 g/L → 원인이 microadenomas, other sellar lesions that decrease dopamine inhibition, or nonneoplastic causes of hyperprolactinemia. → MRI should be performed in all patients with hyperprolactinemia.
+(Hx.가 명확하지 않을 때 하래요 adenoma 말고 봤던 원인들은 100미만인 경우가 多)
+젊은 여자가 hyperprolactinemia, 생리x
+내원 시
+1) 가장 먼저 urine pregnancy test
+2) drug-medication history 조사
+(정신과약, 위장약, 피임약 등도 일으킬 수 있으므로 →약물이 원인인 경우가 많으므로 약물을 끊고 재검한다.)
+3) 반드시 thyroid function test할 것!! (계속 강조하심)
+② Diagnostic imaging
+• Skull X-ray
+• CT scanning with injection of contrast medium
+• MRI (Magnetic Resonance Imaging) 22ま
+23년도 추가 23Pま 학생 수준에선 이 정도만 이해
+Carefully investigate symptoms and signs
+Screening :　check serum PRL
+Rule out other causes of hyperprolactinemia (if PRL < 200ng/mL)
+4. Perform sellar MRI
+작년에 내셨던 기출에서 조금 바꿔 출제하신 문제입니다.
+dual effect가 존재하며 현존하는 약제 중 가장 좋은 것은 denosumab입니다.
+그러나 1-2년 끊으면 효과가 바로 없어지므로 잔류효과가 있는 bisphosphonate를 사용하며 끊어야 한다는 점에서 답을 유추할 수 있습니다.
+잔존효과가 있는 약물은 bisphosphonate입니다.
+5) Osteoporosis Medications (이름 정도는 알고 있기) 22Pま
+- Antiresorptive drugs 골흡수억제제
+• Bisphosphonate
+• SERM(selective estrogen receptor modulator)
+• Denosumab 22Pま
+23) antiresorptive drugs를 주로 사용한다. 급여에 해당돼 가격이 싸지만 효과가 더 느리다.
+- Anabolic drugs 골형성촉진제
+• Teriparatide
+• Abaloparatide (우리나라에서는 사용하지 않음)
+• Romosozumab 22Pま
+23) 효과가 더 빠르다. 증상이 정말 심한 사람들은 anabolic drugs를 먼저 쓰고 나중에 이것을 쓴다.
+; 위의 약들 이름을 다 알아두시는 것이 좋습니다. 특히 Denosumab, Romosozumab은 최근에 주목 받고 있는 약물이기 때문에 교수님이 더욱 강조하셨습니다.
+(1) Bisphosphonate (‘-dronate’) 23Pま
+: 약물이 뼈에 침착이 되어 파골세포가 뼈를 깎다 bisphosphonate를 먹게 되면 osteoclast가 Apoptosis를 일으키게 되어 골흡수가 억제되어 BMD가 올라가게 된다.
+사용 시 나타날 수 있는 대표적인 2가지 부작용
+① atypical femur fracture ②압골 괴사
+23) 종류는 외울 필요 없다고 하셨습니다.
+• Pamidronate
+• Risendronate
+• Ibandronate
+• Alendronate
+• Zoledronic acid (이런 약제들 이름 정도만 알면 됩니다.)
+(2) SERM(selective estrogen receptor modulator)
+23) 폐경 후 여성에서 osteoporosis가 생기는 이유는 estrogen이 부족해서이다. 그래서 SERM을 이용해 estrogen receptor를 selective하게 자극한다. bone, lipid에 있어 agonist 역할을 하고, uterus와 breast에서는 antagonist 역할을 한다. breast는 bone과 달리 오히려 estrogen에 의해 유방암이 발생할 수 있는데 SERM이 breast에서는 antagonist로 작용하여 현재 유방암 재발 억제 목적의 약제로 사용되고 있다.
+뼈에서는 골다공증 치료로 쓰이고, 유방이나 자궁에서 암을 억제 하는 방법으로 쓰여 선택적 작용제입니다. 정확한 기전은 알려지지 않았습니다.
+(3) Denosumab 22Pま 23Pま 아주 유명한 약제입니다.
+- RANKL ligand inhibitor로서 osteoclast의 activation을 막는다. (RANKL : 파골세포 활성 매개체)
+- 현재 존재하는 anti-resorptive 약제 중에 가장 강한 약제
+- 단점 : 6개월에 한번 맞는 약제인데 이를 중간에 중단하게 되면 뭉쳐져 있는 osteoclast precursor가 activation된다. 그로 인해 아무리 오래 약을 사용했어도 1년 정도 사용하 지 않은 뒤에는 BMD가 다시 떨어지게 된다.
+⇒ rebound (spinal)　fracture, 다발성 골절이 일어날 수 있다.
+denosumab을 끊을 때에는 1~2년 정도 잔류 효과가 있는 bisphosphonate를 사용하며 끊도록 한다.
+(4) Denosumab vs bisphosphonate 23Pま
+bisphosphonate (alendronate)
+- 뼈 표면 침착 Trabecular bone (lumbar spine)에 유리.
+- 잔류 효과(residual effect)가 있어 약를 끊었다 해도 10년, 20년 남아 있다. denosumab 을 끊을 때 사용하기도 한다.
+Denosumab : 혈액으로 이동, 뼈 내부까지 이동 Cortical bone에 유리.
+- 1-2년 끊으면 효과가 바로 없어진다. bisphosphonate를 사용하며 끊어야 한다.
+23) trabecular bone은 bisphosphonate와 denosumab 모두 효과가 좋은데, cortical bone은
+bisphosphonate보다 denosumab이 효과가 더 좋다.
+(5) PTH (Teriparatide가 PTH에 해당한다)
+뼈를 깎는 호르몬으로 알려져 있지만
+24시간 투여 시 뼈를 깎는 작용 (연속적)
+1시간 투여 시 조골세포 활성 (단기적) + 파골세포 억제
+이러한 원리로 PTH약제를 사용할 경우에는 잠깐 쓰고 빠지는 전략을 이용한다.
+23) Teriparatide는 하루에 한번씩 주사제로 맞는다. 한번 맞으면 농도가 치고 올라갔다가 바로 떨어지기 때문에 osteoblast를 activation시킨다.
+(6) Romosozumab : Sclerostin antibody 23Pま
+Romosozumab은 sclerostin에 대한 Ab이다.
+sclerostin :　osteoprogenitor이 osteoblast로 변하는 Wnt pathway 억제하여 osteoblast 억제
+조골세포 활성, 파골세포 억제
+Duel effect가 있는 약제->Romosozumab 21Pま22Pま22ま23Pま
+현존하는 약제 중에 가장 강한 약제로 가장 좋은 약제가 뭐냐 하면 romosozumab을 고르면 됨
+작년과 똑같은 문제입니다. 내분비학에선 다루지 않았던, 본과 2학년 1학기 마지막에 배웠던 소변량 감소의 내용을 출제하셨습니다.
+고칼슘혈증을 제외한 나머지 보기는 모두 solute diuresis에 해당합니다.
+고칼슘혈증은 대부분 원인이 cancer이며, 분류상 nephrogenic DI에 해당합니다.
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま 22ま
+23검) 여기서 2문제를 출제하셨고 야마랑 똑같지는 않지만 탈마는 하지 않으셨다고 합니다.
+(1) Glucose
+포도당은 워낙 분자량이 작기 때문에
+소변으로 그대로 빠져나가지만,
+우리 몸에 중요한 에너지원이기 때문에
+몸에서 재흡수하려고 한다.
+; 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 23Pま 22ま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡세관)
+23p) 모든 국시 문제는 한국어로 출제하도록 되어 있고, 작년 기출에도 한국어로 출제되었으니 알고 계셔야
+할 것 같습니다.
+• SGLT2 inhibitor 22Pま23Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 cal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+(2) Urea
+: Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재
+• Tissue catabolism (eg. due to glucocorticoid therapy) 22ま
+: steroid를 장기간 복용하게 되면 근육이 빠지면서 단백질의 tissue catabolism -> urea 증가
+=> 다뇨 유발
+• Resolution of AKI (드물다)
+: 신장이 망가지면 BUN, Creatinine 수치가 증가된다
+이 환자의 신장 기능이 호전될 때, urea가 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+23검) urea의 경우 소변으로 빠져나갈 때, 물을 가지고 빠져나가기 때문에 다뇨가 발생합니다.
+• High protein diet
+: urea를 이루는 구성성분 중 N(질소)는 단백질의 성분이다
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+: Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+• Diuretics 22ま
+: 몸에서 물을 배출하려면 소변으로 sodium이 나가야 한다
+환자가 오면 어떤 약을 먹는지 확인해야 함.
+혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+(4) Mannitol 22ま
+• Increased ICP patients
+: 신경외과 환자들이 뇌출혈로 입원 시 뇌압 낮추기 위해 mannitol을 사용한다
+mannitol을 많이 쓰게 되면 당뇨가 나타날 수 있다
+그러나 mannitol이 재흡수가 안 되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼림
+(5) Radiocontrast (조영제)
+: CT 찍을 때, 조영제는 삼투압이 높고 재흡수가 안 되기 때문에 일시적으로 다뇨 유발 가능
+(1)~(5) 총 5종류!! 꼭꼭꼭꼭꼭 외우는 게 좋을 것 같습니다.
+다뇨증으로 내원한 환자에서 시행한 water deprivation test 검사 결과입니다.
+소변의 오스몰 농도는 물을 제한해도 유의미하게 높아지지 않았고, 바소프레신을 투여한 후에도 높아지지 않았습니다. 이는 central DI가 아닌, nephrogenic DI에 해당합니다.
+nephrogenic DI는 hydrochlorothiazide로 치료합니다. 따라서 답은 ④입니다.
+water deprivation test(확진검사) 22ま 21王ま
+▶검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin(AVP) or Desmopressin (DDAVP) 투약
+▶종료기준
+- 매 시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간 동안 시간당 삼투압 증가<30mosm/Kg)
+- 혈장 삼투압 ≥300msom/Kg
+- 체중 감소 3~5%
+- 환자 상태 악화
+▶Vasopressin test
+- 수분 제한 검사 종료 시점에 도달하면 aqueous vasopressin (Pitressin) 5 unit or desmopressin 2μg IV 후 1시간, 2시간 뒤 소변삼투압 측정
+- Vasopressin이 생성되지 않아서 vasopressin을 투여하면 농축이 되는건 central DI이고, aquaporin receptor에 문제가 있어 vasopressin을 투여해도 농축이 되지 않는 것은 Nephrogenic DI이다.
+pf) 환자들은 한시간에 소변을 300ml씩 보는데, 이때 수분을 제한하면 소변양은 그대로이므로 체중이 2kg 이상씩 감소하게된다. 이 과정에서 free water 배출로 인해 체내 sodium 농도가 증가하는 원리를 사용하는 것
+Max. uOsm를 봐주세요. partial은 애매해서 안낸다고 교수님 말씀하셨습니다. 결국 central DI와 nephrogenic DI는 서로 최대 농도값이 비슷하지만 감별은 해야하니까 또 한 번 vasopressin을 준 후 변화를 관찰해 plateau에서 한층 오른다면 central, 그렇지 않다면 nephrogenic으로 구별한다.
+pf) 물을 많이마셔서 소변을 많이 보는 Normal 환자는 물을 끊으면 소변이 정상적으로 농축된다.
+반면 요붕증 환자는 그렇지 않다. 다만, Primary Polydipsia에서는 AVP 기능이 정상이므로 소변이 정상적으로 농축된다.
+농축이 되지 않는 Complete DI와 Nephrogenic DI는 AVP 투여 후 Central DI만 농축이 되는 것을 확인하여 구분한다. (Nephrogenic DI는 AVP 투여 이후에도 No change)
+Central DI 중 Partial은 임상적으로는 중요하나 애매한 경우가 많아 문제로 내진 않을 것.
+.
+23) 아래 3개의 표 반복되는 내용이라며 넘어가셨습니다.
+반복되는 내용입니다.
+다뇨 환자가 오면, 가장먼저 소변 osm를 측정하여 300미만이면
+water deprivation test나 ADH level을 측정하여 central DI와 nephrogenic DI를 구별한다.
+ADH level은 단위가 1피코그램으로 감별하기 위한 포인트로 쓰기엔 힘들다.
+교수님 요붕증 추가설명
+Primary polydipsia는 정신병 때문에 물을 많이 마시는데 치료로 물을 끊기가 정신병 환자한테는 쉽지 않다.
+Central DI는 MRI상에서 bright spot이 사라진다.
+DI는 neurosurgery나 trauma에 의해 가장 많이 발생한다.
+Findings suggestive for primary polydipsia
+- History of psychiatric disease or neurotic personality
+- MRI : Normal
+- Therapeutic trial with desmopressin
+- Persistent polydipsia
+- Development of hyponatremia
+pf) Sodium이 떨어져 물을 너무 많이 마시는 Primary polydipsia 환자들은 Hyponatremia로 응급실로 입원하고, 대부분 (99%) Psychiatric disease를 동반한다. 물을 제한하면 치료가 가능하다.
+Idiopathic CDI (central DI)
+25% of disease in adulthood
+No clinical evidence of injury or disease
+Sellar MRI
+- Absence of the posterior pituitary bright spot
+- Varying degrees of thickening of the pituitary stalk
+pf) 1/4 환자에서 원인도 모른채 발생하는 Central DI가 존재하고, 치료로 Vasopressin을 준다.
+Neurosurgery or trauma
+Hypothalamic – hypophyseal tract destruction
+Most cases : not permanent
+- Transient : 20~30% of pituitary surgeries
+begin 24 to 48 hours after surgery
+resolve over the first week
+- Permanent : 2~10% of pituitary surgeries
+pf) 뇌하수체 수술 후 하루 이틀에서 1주일 이내 DI가 발병하고, Post pituitary lobe을 전부 들어내는 큰 수술의 경우 영구적으로 DI가 생겨 평생 약을 먹는 경우가 10~20%정도 발생한다.
+4) Case 22Pま21,23王Pま (비슷한 문제를 냈을까요?)
+소변량 >3L/day , 소변 농도 < 300uOsm/kg →DI 진단
+답은 2번이지만 Water deprivation test가 선지에 있으면 첫 번째로 우선 선택하고, 그 다음으로 Plasma arginine vasopressin(AVP)를 선택!
+-Bright spot이 없음을 의도한 MRI 사진
+(Bright spot이 없는지 애매한 사진이다.)
+plasma AVP의 기준으로 봤을 때 MRI를 찍고 bright spot이 없으면 central DI이므로 일단 답은 1번입니다. 표에서 water derivation test의 기준으로 보면 vasopressin을 넣기 전에는 uOsm가 쭉 150정도였다가 넣은 후에는 급격히 농축하는 것을 보고 머리쪽에서 AVP가 안나오는 질환인 central DI로 진단내릴 수 있습니다.
+Partial central DI는 논란의 소지가 있어 정답으로 내지 않는다.
+23) 아래 그림 그냥 넘어가셨습니다.
+5) Therapy (치료) 16,22ま 22Pま
+(1) Central DI : ADH 보충 ま
+- Hormone replacement : Aqueous vasopressin, desmopressin(DDAVP) 22Pま
+- Non-hormonal agents : chlorpropamide, clofibrate, carbamazepine
+- intranasal로 투여하는 약이 effect가 좋지만 최근 약제사 사정 때문에 생산이 중단되어 최근에는 경구로 투여한다.
+(2) Nephrogenic DI : Tissue resistance syndrome 때문이므로 확실한 치료법 없음
+- 원인질환이 있으면 먼저 치료
+Fluid restriction
+Hydrochlorothiazideま,22Pま,23王Pま(thiazide diuretics) (nephrogenic DI의 primary therapy)
+: distal tubule에 작용해 diuresis를 일으켜서 volume depletion 시킴
+→prox. tubule에서 Na과 water 재흡수를 증가시키는 보상작용!
+(이렇게 함으로써 distal과 collecting tubule에서 수분재흡수 일어나지 못하는 효과를 상쇄시켜줄 수 있음)
+⇒ DI 증상 경감, 효과가 좋지는 않지만 유일한 약
++thiazide diuretics가 아닌 다른 diuretic인 Loop diuretics는 좀 더 proximal한 곳에 작용하여 distal쪽 에서 보상하기 때문에 effect가 잘 나타나지 않는다. thiazide diuretics가 사용된다는 것만 알면 됨.
+<관련 KMLE>
+2번 답: ③
+6번 답: ④
+10번 답: ⑤
+11번 답: ⑤
+36
+29세 여자 환자가 3개월 전부터 발생한 유루증, 무월경, 전신 쇠약감 등을 주소로 내원하였다. 내원 전 개인 의원에서 시행한 검사상 혈중 prolactin 농도는 62ng/ml이었으며 과거력상 2년 전 첫째 아이를 분만하였고 임신 반응 검사는 음성이었다. 평소에 속이 안 좋아 위장약을 복용하였다고 한다. 적절한 처치는?
+① pituitary function stimulation test
+② sellar MRI
+③ self medication 중단 후 serial prolactin f/u
+④ thyroid function test
+⑤ oral glucose tolerance test
+답: ③
+유루증, 무월경, 전신쇠약감 등과 prolactin 수치가 증가한 것을 보아 hyperprolactinemia입니다.
+작년까지의 기출은 prolactin이 200을 넘는 경우로 출제되었으며, 그 경우 MRI를 찍는 것이 원칙입니다.
+그러나 이번 케이스에서는 prolactin 농도가 62ng/ml입니다. 문제를 풀기 위해 단서를 더 찾아보면,
+‘평소에 속이 안 좋아 위장약을 복용하였다고 한다’라는 내용이 있습니다. 위장약에는 PPI(proton pump inhibitor)가 있으며 올해 수업 중에 추가하신 23Pま입니다. PPI는 drug-induced hypersecretion of prolactin을 일으킬 수 있는 약제입니다.
+교수님께서는 ‘만약 위장약 먹고 있는데 prolactin이 80, 110 나왔다면 일단 약을 끊어본다던가 하는 방식으로 기다려볼 수 있다.’고 언급하셨습니다. 따라서 답은 MRI가 아닌, self medication 중단 후 serial prolactin f/u에 가깝다고 볼 수 있을 것 같습니다.
+1. Hyperprolactinemia : functioning tumor 중 m/c 20Pま22Pま23Pま 시험문제
+1) 원인 23Pま다 외우세요(왕야마) 국시 무조건 출제 19Pま20Pま
+----------------------------------------------------------------------------------------------------------------------
+I. Physiologic hypersecretion 빨간 글씨 및 굵은 글씨 위주로 읽으심
+Pregnancy, lactation, chest wall stimulation, sleep, stress
+23) Prolactin 올라간 젊은 여성은 다 임신 감별함
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor – Macroadenoma, craniopharyngioma, suprasellar pituitary mass, meningioma, dysgerminoma, metastasis
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk
+5. compression
+6. granuloma
+7. Rathke's cyst
+8. irradiation
+9. Trauma – pituitary stalk section, suprasellar surgery
+23) Tumor 중에서도 Macroadenoma과, 아래 기전을 알고 있어야 한다고 강조하심 23Pま
+(Prolactin을 분비하는 adenoma 말고) Non-functional pituitary adenoma가 너무 커지면 stalk을 손상시킴 → 위에서 내려오는 도파민 시그널 차단됨 → Prolactin 상승 (억제해주는 도파민이 사라지니까)
+도파민을 차단하는 약제(Dopamine Rc. blocker) 복용해도 똑같은 결과가 나옴.
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly – GH 생산하는 세포의 30%에서 prolactin 생산
+somatomammotrophin이 PRL과 GH를 같이 분비함
+IV. Systemic disorder (다른 질환에 의해 2차적으로 PRL이 증가하는 경우) 22Pま23Pま
+CRF(chronic renal failure) - renal excretion이 감소->혈중농도 증가
+Liver Cirrhosis - 대사가 잘 안돼서 ->혈중농도 증가
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)19Pま
+V. Drug-induced hypersecretion 약물(위장약, 정신과약)에 의한 것이 임상적으로 중요하다 19Pま22ま
+1. Dopamine receptor blockers 22Pま23Pま (대개 antipsychotics로 선지에 나옴)
+- Atypical antipsychotics: risperidone
+- Phenothiazines chlorpromazine, perphenazine
+- Butyrophenones: haloperidol
+- Thoxanthenes
+- Metoclopramide
+2. Dopamine synthesis inhibitors 23Pま– alpha-methyldopa (유명한 파킨슨 약)
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist 22Pま23Pま - cimetidine, ranitidine(항히스타민제제)
+6. Imipramine – amitriptyline, amoxapine
+7. Serotonin-reuptake inhibitors(SSRI) 22Pま - fluoxetine
+8. Calcium channel blockers(혈압약) 23Pま - verapamil, estrogens, thyrotropin-releasing hormone
+9. Hormones - estrogens, antiandrogens
+10. PPI(proton pump inhibitor) 23Pま 수업 중에 추가하신 항목
+----------------------------------------------------------------------------------------------------------------------
+• Hyperprolactinemia : m/c form of pituitary hyperfunction(남녀 모두에서 ま)
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다.-
+• Prolactinoma 21王Pま: m/c type of functional pituitary adenomas 23Pま 수치가 중요함
+adenoma 중에선 non-functioning이 더 많다
+- M:F ratio for microprolactinoma is 1:20, macroadenoma is 1:1
+→ 여자는 prolactin 변화에 민감해(menstrual disorder, galactorrhea) 금방 알아챔.
+남자는 prolactin 증가해도 galactorrhea 없고 libido나 potency가 떨어지는 정도의 변화만 있기 때 문에 mass가 커질 때까지 방치함. (macroadenoma 상태로 발견)
+- Tumor size는 prolactin 농도와 직접적 연관 (size 클수록 농도 올라감)
+- >250(200) g/L usually are associated with macroadenoma
+PRL이 보통 200 넘어가고 특히 macroadenoma는 한 1000~2000까지 상승
+- prolactin 농도가 200을 넘는다면 MRI를 찍는게 원칙. 21王Pま23Pま 22ま
+200 이하라면 복용 중인 약 끊어본다든가 하는 식으로 좀 더 기다려볼 수 있다.
+23) 지금까지 설명하신 내용이 국시나 류영상p 시험문제에 정말 많이 나온 것들이라고 하셨습니다.
+- Usually appearing during the reproductive years → galactorrhea & amenorrhea 유발하기 떄문에 알아차린다. 불임으로 많이 찾아옴 22Pま23Pま 21ま22ま
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma- 5%정도의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+23) 만약 위장약 먹고 있는데 Prolactin이 80, 110 나왔다면 일단 약을 끊어야 함. 참고로 아까 도파민 시그널 차단되는 pituitary stalk 손상 같은 경우에도 Prolactin이 200 넘어가진 않음.
+어지간해선 보통 100 내외 정도.
+수업시간에 여러 번 강조하신 부분에서 출제되었습니다. 다뇨증 환자에게 소변 삼투압 검사를 가장 먼저 해야 한다는 점과 300이라는 숫자는 꼭 기억해주세요!!
+다뇨증인 환자에서 제일 선행해야하는 검사는 혈청 및 소변 오스몰 검사입니다. 소변 오스몰이 300 이상이면 solute diuresis, 300 이하라면 water diuresis임을 판단할 수 있습니다. 작년 기출과 동일한 문제입니다.
+<임상표현(소변량 변화) 12번>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것)
+-> Urine osmolarity (300 mmol) 22Pま23Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저 하는 검사는 소변 삼투압 검사 22ま
+<2022기출>
+16
+24세 남자가 다음, 다뇨증으로 내원하였다. 2주 전부터 심한 갈증을 느끼며 하루 4L 물을 섭취하고 새벽에도 3~4차례 일어나서 소변을 본다고 하였다. 일차적으로 계획 설정에 있어서 제일 선행해야 할 검사는?
+① 항이뇨호르몬
+② 혈청 및 소변 오스몰
+③ 소변검사 및 배양검사
+④ 혈청 혈당
+⑤ 신장 초음파
+답: ②
+<KMLE>
+4
+48세 여자가 다음 다뇨로 인해 증상이 심화되어 내원하였다. 하루에 6L의 물을 마셨고 수분제한 검사를 시행한 결과이다. 처방은?
+① 바소프레신
+② 데메클로사이클린
+③ 바소프레신
+④ 리튬
+⑤ 수분섭취제한
+답: ⑤->25초)바소프레신
+아래 관련이론 표를 참고하여 수분제한 검사를 해석하는 방법은 정확히 알아주세요.
+하루 소변량(6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 220mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydypsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 500mOsm/kg 이상으로 농축되므로 primary polydypsia입니다. 이때 처방은 수분섭취제한입니다.
+25초) 5시간의 수분 제한 후에도 소변 오스몰 농도가 800을 넘지 못한 점과 바소프레신 투여 후에 70이 오른 점을 고려하면 (640의 10퍼 이상) 바소프레신 투여에 반응을 보이는 partial central DI라고 생각합니다. (primary polydipsia라면 반응X) partial은 시험에 잘 내지 않는다고 하셨지만 이론에 나와있는 표에 따르면 partial central DI와 primary polydipsia는 uOsm change after desmopressin에서 차이가 있습니다. partial central DI라면 바소프레신을 추가투여하는게 좋다고 생각합니다.
+<임상표현(소변량 변화) 12번>
+2-4) Water deprivation test 22Pま23Pま 22ま
+: 수분을 제한한 상태에서 시간마다 plasma & urine osmolarity 변화 관찰
+검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin (AVP) or Desmopressin (DDAVP) 투약
+종료기준
+- 매시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간동안 시간당 삼투압 증가<30 mosm/kg)
+- 혈장 삼투압>=300mosm/kg
+- 체중 감소 3-5%
+- 환자 상태 악화
+Vasopressin test
+- 수분제한검사 종료 시점에 도달하면, aqueous vasopressin (Pitressin) 5unit or desmopressin 2μg IV 후 1시간, 2시간 뒤 uOsm 측정
+제일 중요한 것은 test 결과 해석해서 Central DI, Nephrogenic DI 구분하는 것!!
+23검) DI환자의 경우 물을 안먹고 6시간정도 지나면 소변을 한시간당 4~500씩 싸기 때문에 2kg 정도 빠지면서 돌아버린다. 만약 2kg가 안빠진다면 그만큼 hemoconcentration이 된다는 의미이므로 osm.이 팍팍 올라간다.
+23검) 교수님께서 water deprivation test의 해석을 중점적으로 수업하시고 종료기준이나 vasopressin test방법에 대해서는 언급하시지 않으셔서 회색 처리 했습니다. 아래의 해석을 중점적으로 보시면 좋을 것 같습니다.
+<Water deprivation test 해석> 23Pま 22ま
+23p) 감별진단에 관한 내용이 많이 출제된다.
+- 정상 : 물을 충분히 안 마실 때 소변은 대부분 800 이상으로 농축된다.
+- DI : 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다.
+논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+보통 Normal / Complete DI / Nephrogenic DI / Primary polydipsia를 감별해야 한다.
+이때 Complete DI와 Nephrogenic DI를 감별하기 위해 desmopressin을 투여한다.
+- Central (Complete DI) : AVP가 나오지 않기 때문에 AVP 투여시 uOsm이 쭉 올라간다.
+- Nephrogenic : AVP 주더라도 변화가 없다.
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+- 위 water deprivation test 결과를 표로 정리한 것
+- DI는 osm이 300 이상으로는 안 올라가다가 DDAVP 투여시, central만 올라가게 되고
+nephrogenic은 그대로 유지
+- partial은 정상과 DI의 중간점
+다뇨의 원인을 구분하는 문제가 반복적으로 출제되었습니다. 원인들을 명확히 구분해서 알아두세요!
+1,3,4,5번의 경우 solute diuresis의 원인이지만 2번은 water diuresis입니다.
+11-1
+다뇨의 원인 중 기전이 다른 것 하나는?
+① 조영제
+② 이뇨제
+③ 고칼륨혈증
+④ 나트륨
+⑤ 만니톨
+답: ③
+다뇨(polyuria) 파트에서 항상 출제되는 대왕 야마 문제입니다.
+다뇨를 일으키는 기전중 solute diuresis에 해당하는 것은 glucose, sodium, mannitol, 조영제, urea입니다.
+1번,2번,4번,5번은 solute diuresis가 다뇨의 원인이지만 3번은 그렇지 않으므로 답은 3번입니다.
+58-2
+아래 보기는 다뇨의 원인이다. 다음의 보기 중에서 기전 다른 것은?
+① 저칼륨혈증
+② 나트륨-포도당 공동 수용체-2
+③ 이뇨제
+④ 만니톨
+⑤ 조영제
+교수님께서 출제한다고 강조하신 내용입니다.
+solute diuresis의 5종류 glucose, urea, sodium, mannitol, radiocontrast는 꼭 기억해주세요!
+<임상표현(소변량변화) 4번>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것)
+-> Urine osmolarity (300 mmol) 22Pま23Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま 22ま
+23검) 여기서 2문제를 출제하셨고 야마랑 똑같지는 않지만 탈마는 하지 않으셨다고 합니다.
+(1) Glucose
+포도당은 워낙 분자량이 작기 때문에
+소변으로 그대로 빠져나가지만,
+우리 몸에 중요한 에너지원이기 때문에
+몸에서 재흡수하려고 한다.
+; 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 23Pま 22ま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡세관)
+23p) 모든 국시 문제는 한국어로 출제하도록 되어 있고, 작년 기출에도 한국어로 출제되었으니 알고 계셔야
+할 것 같습니다.
+• SGLT2 inhibitor 22Pま23Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 cal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+(2) Urea
+: Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재
+• Tissue catabolism (eg. due to glucocorticoid therapy) 22ま
+: steroid를 장기간 복용하게 되면 근육이 빠지면서 단백질의 tissue catabolism -> urea 증가
+=> 다뇨 유발
+• Resolution of AKI (드물다)
+: 신장이 망가지면 BUN, Creatinine 수치가 증가된다
+이 환자의 신장 기능이 호전될 때, urea가 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+23검) urea의 경우 소변으로 빠져나갈 때, 물을 가지고 빠져나가기 때문에 다뇨가 발생합니다.
+• High protein diet
+: urea를 이루는 구성성분 중 N(질소)는 단백질의 성분이다
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+: Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+• Diuretics 22ま
+: 몸에서 물을 배출하려면 소변으로 sodium이 나가야 한다
+환자가 오면 어떤 약을 먹는지 확인해야 함.
+혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+(4) Mannitol 22ま
+• Increased ICP patients
+: 신경외과 환자들이 뇌출혈로 입원 시 뇌압 낮추기 위해 mannitol을 사용한다
+mannitol을 많이 쓰게 되면 당뇨가 나타날 수 있다
+그러나 mannitol이 재흡수가 안 되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼림
+(5) Radiocontrast (조영제)
+: CT 찍을 때, 조영제는 삼투압이 높고 재흡수가 안 되기 때문에 일시적으로 다뇨 유발 가능
+(1)~(5) 총 5종류!! 꼭꼭꼭꼭꼭 외우는 게 좋을 것 같습니다.
+2) Water diuresis 23Pま
+: 물만 나가는 경우 (병적인 상태)
+• Primary polydipsia (1차성 다음증 = ま: 원발성 다음증) 23Pま
+: 물을 많이 마시는 경우, 즉 수분섭취가 증가한 상태로, 조현병과 같은 정신과적 병력이 있는 경우
+- 물을 많이 마시면 소변 내 sodium이 떨어짐
+-> Posm ↓, Uosm ↓
+- 물만 끊으면 치료가 됨
+• Central diabetes insipidus 23Pま
+: 뇌하수체에 문제가 있음
+• Nephrogenic diabetes insipidus 23Pま
+: 신장에 문제가 있음
+-> Posm ↑ or - (high normal) , Uosm ↓
+23p) 위 3가지를 잘 알고 있어야 한다.
+※ Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 plasma osm.이 떨어지게 됨
+(주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것 (Plasma osm. 상승)
+우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상적인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이
+high normal인 상태로 오게 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+(2)
+Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin
+= AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+23p) 용어들을 외우셨으면 좋겠습니다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+23p) 문제 되기는 애매해서 안 냄. 그래도 기본적인 내용이니까 암기는 하시고요. (???)
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 signal cascade에 의해
+Aquaporin 2 receptor가 발현이 되며 free water를 재흡수하게 된다.
+Central DI의 기전
+- AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+23p) 단위가 pg(피코)이어서 정확도가 떨어지는데 이것에 의존하기보다는 학생 수준에서 이런 방법도 있더라.. 정도로 알고 있으면 될 것 같다. 실제 임상에서는 단위의 오차가 심해서 잘 사용하지 않는다.
+암기는 해야 한다.
+23검) 교수님께서 central과 nephrogenic의 기전 차이, 구분하는 기준에 대해 알아두라고 하셨습니다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary post op. (대부분)
+23검) 교수님께서 뇌하수체 선종이 있을 때 수술하는 경우 post. pituitary lobe을 어쩔 수 없이 긁고 그로 인해 요붕증이 생긴다는 예시를 들어주셨습니다.
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+23검) 11p의 사진을 참고해주세요
+23검) 4명중 1명은 idiopathic이라고 하셨습니다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+23검) 대부분 약물에 의한 경우
+• Medication : Lithium
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+23p) 원래 강의안에 들어있어야 하는 내용이지만 빠져있다. 말한다는 건 시험에 나올 수 있다는 거겠죠
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+• Hypokalemia 22Pま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+22년도에 출제된 표와 똑같이 출제가 되었습니다. 22년도 문제에서는 치료방법에 대해서 물어봤는데 이번엔 진단에 대해서 물어보셨습니다.
+일단 하루 소변량이 5.6L로 3L보다 많으므로 다뇨인데 urine osmolarity가 300mOsm/kg이상이면 solute diuresis이고 300보다 작으면 water diuresis인데 64로 300보다 현저히 작으므로 water diuresis입니다. 수분 제한 검사에서 primary polydypsia는 500mOsm/kg 이상으로 농축되고 DI는 300mOsm/kg 이하인데 위 검사 결과 300mOsm/kg 이하이므로 DI에 해당합니다. 마지막으로 vasopressin 투여 후 거의 변화가 없으므로 nephrogenic DI입니다.
+(2) Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin
+= AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+23p) 용어들을 외우셨으면 좋겠습니다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+23p) 문제 되기는 애매해서 안 냄. 그래도 기본적인 내용이니까 암기는 하시고요. (???)
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 signal cascade에 의해
+Aquaporin 2 receptor가 발현이 되며 free water를 재흡수하게 된다.
+Central DI의 기전
+- AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+23p) 단위가 pg(피코)이어서 정확도가 떨어지는데 이것에 의존하기보다는 학생 수준에서 이런 방법도 있더라.. 정도로 알고 있으면 될 것 같다. 실제 임상에서는 단위의 오차가 심해서 잘 사용하지 않는다.
+암기는 해야 한다.
+23검)
+하루 소변량(5.6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 136mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydypsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 500mOsm/kg 이상으로 농축되므로 primary polydypsia입니다. 따라서 답은 ③ 수분 제한
+일차성 다음증은 과다한 수분섭취 때문에 발생하므로 수분 제한이 필요합니다.
+임상표현 12번 학습부
+<Water deprivation test 해석> 23Pま 22ま
+23p) 감별진단에 관한 내용이 많이 출제된다.
+- 정상 : 물을 충분히 안마실 때 소변은 대부분 800 이상으로 농축된다.
+- DI : 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다.
+논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+#류영상P
+강조하신 부분에서 출제되었습니다. 환자는 galactorrhea와 amenorrhea를 보이므로 prolactinoma임을 알 수 있습니다. Prolactin 농도가 200을 넘는다면 MRI를 찍는게 원칙입니다.
+• Hyperprolactinemia : m/c form of pituitary hyperfunction(남, 녀 모두에서ま)
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다.-
+• Prolactinoma 21王Pま: m/c type of functional pituitary adenoma
+adenoma 중에선 non-functioning이 더 많다
+- M:F ratio for microprolactinoma is 1:20, macroadenoma is 1:1
+→ 여자는 prolactin 변화에 민감해(menstrual disorder, galactorrhea) 금방 알아챔.
+남자는 prolactin 증가해도 galactorrhea 없고 libido나 potency가 떨어지는 정도의 변화만 있기 때 문에 mass가 커질때까지 방치함.(macroadenoma 상태로 발견)
+- Tumor size는 prolactin 농도와 직접적 연관 (size 클수록 농도 올라감)
+- >250(200) g/L usually are associated with macroadenoma
+- prolactin 농도가 200을 넘는다면 MRI를 찍는게 원칙. 21王Pま
+- Usually appearing during the reproductive years → galactorrhea & amenorrhea 22Pま, 21ま 유발하기 떄문에 알아차린다. ま
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma
+- 5%정도의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+2) Clinical Features
+▪ 무월경 or 불규칙적인 월경 21ま
+a) inhibition by prolactin of hypothalamic LHRH production and release
+b) direct effects of prolactin on the ovaries - progesterone formation에 direct inhibitory effect ▪ Galactorrhea 21ま → direct result of prolactin excess, 80%의 여성 환자에서 나타남
+a) may vary in color and consistency (transparent, milky, or bloody) and arise either unilaterally or bilaterally
+b) bloody discharges 있을 때 Mammography or ultrasound(particularly from a single nipple), which may be caused by breast cancer.
+▪ Infertility
+a) Loss of potency and libido, with low testosterone levels → in male
+b) women with amenorrhea -- 10-40% 에서 hyperprolactinemia
+c) 1/3 of women with amenorrhea and galactorrhea have prolactin secreting pituitary tumor
+(여자는 증상이 확실하지만 남자는 불분명하므로 여자는 mass가 작을 때, 남자는 커졌을 때 발견됨.)
+▪ Headache, visual field defect (size가 커진 경우)
+3) Diagnosis (간단! PRL level만 측정해보면 됨)
+① Serum prolactin levels
+• Male< 15ng/ml, Female < 20ng/ml.
+• 200 ng/ml 이상 → perform sellar MRI (200이상이면 MRI 찍어야함) 21王Pま 22Pま
+이하 → rule out other causes of hyperprolactinemia 21王Pま 22Pま
+• PRL levels < 100g/L → 원인이 microadenoma, other sellar lesions that decrease dopamine inhibition, or non-neoplastic causes of hyperprolactinemia. → MRI should be performed in all patients with hyperprolactinemia.
+(Hx.가 명확하지 않을 때 하래요. adenoma 말고 봤던 원인들은 100 미만인 경우가 多)
+② Diagnostic imaging (읽고 끝)
+• Skull X-ray
+• CT scanning with injection of contrast medium
+• MRI (Magnetic Resonance Imaging)
+젊은 여자가 hyperprolactinemia, 생리x
+내원 시
+1) 가장 먼저 urine pregnancy test
+2) drug-medication history 조사
+(정신과약, 위장약, 피임약 등도 일으킬 수 있으므로 →약물이 원인인 경우가 많으므로 약물을 끊고 재검한다.)
+3) 반드시 thyroid function test할 것!! (계속 강조하심)
+#류영상p
+강조하셨던 수업시간 case와 비슷하게 출제되었습니다.
+소변량이 3L를 초과하므로 다뇨이고 urine osmolarity가 300mOsm/kg 미만이므로 water deprivation test를 통해 central DI인지 nephrogenic DI인지 구분해야합니다. Vasopressin 투여 후 거의 변화가 없으므로 nephrogenic DI임을 알 수 있습니다. 따라서 치료는 Chlorothiazide를 써야합니다
+.
+22년도 소변량변화와 동일한 문제를 출제하셨습니다. 해당문제 첨부하겠습니다.
+3) Diagnosis (진단) 20Pま 21王ま 22Pま 시험문제
+지금 DI 진단 기준으로는 두 방법 모두 사용할 수 있다.
+① 기존 진단방법
+Urine osmolarity check (1st)
+water deprivation test (2nd)
+② Harrison Flow 방법
+Urine osmolarity check (1st)
+혈중 AVP(ADH)확인(2nd)
+1pg/mL보다 낮을 경우 Brain MRI에서 pituitary bright spot 확인. (3rd)
+urine volume이 많고, 농도가 떨어지면 DI로 진단하고, vasopressin 농도를 잰다. vasopressin의 농도를 통해 nephrogenic인지 central DI인지 구별한다. 그리고 MRI상 pituitary에 bright spot이 보이지 않는다면 central, 보인다면 primay polydipsia로 가닥을 잡는다.
+실제로 vasopressin의 농도를 재는데 있어서 어려움을 겪기 때문에 임상에서는 water deprivation test를 더 많이 한다.
+물을 많이 마셔서 소변을 많이 보는 Normal 환자는 물을 끊으면 소변이 정상적으로 농축된다. 반면 요붕증 환자는 그렇지 않다. Vasopressin이 생성되지 않아서 vasopressin을 투여하면 농축이 되는건 central DI고, aquaporin receptor에 문제가 있어 vasopressin을 투여해도 농축이 되지 않는 것은 Nephrogenic DI다.
+Primary polydipsia는 정신병 때문에 물을 많이 마시는 질환이다.
+water deprivation test(확진검사) 21王ま
+- 원리 : 수분을 어느 정도 제한한 후 ADH를 줘서 실제로 반응하는 것을 보는 테스트
+- 방법 : ①Urine osmolarity가 plateau에 이를 때까지 fluid restriction 시킴
+(3 consecutive hours 동안 hourly increase가 30mOsm/kg 이하가 될 때까지)
+②Urine osmolarity가 plateau에 이르고 3시간동안 변화 없으면(plateau까지 오르지 않았다고 해도 변화가 없으면)
+5U의 aqueous vasopressin을 subcutaneous로 inject하여 1시간 Urine osmolarity를
+측정한다.
+(Plasma osmolarity : test 전, water restriction 후, vasopressin 투여 후에 측정)
+반복되는 내용입니다.
+다뇨 환자가 오면, 가장 먼저 소변 osm를 측정하여 300미만이면
+water deprivation test나 ADH level을 측정하여 central DI와 nephrogenic DI를 구별한다.
+ADH level은 단위가 1피코그램으로 감별하기 위한 포인트로 쓰기엔 힘들다.
+Max. uOsm를 봐주세요. partial은 애매해서 안낸다고 교수님 말씀하셨습니다. 결국 central DI와 nephrogenic DI는 서로 최대 농도값이 비슷하지만 감별은 해야하니까 또 한 번 vasopressin을 준 후 변화를 관찰해 plateau에서 한층 오른다면 central, 그렇지 않다면 nephrogenic으로 구별한다.
+교수님 요붕증 추가설명
+Primary polydipsia는 정신병 때문에 물을 많이 마시는데 치료로 물을 끊기가 정신병 환자한테는 쉽지 않다.
+Central DI는 MRI상에서 bright spot이 사라진다.
+DI는 neurosurgery나 trauma에 의해 가장 많이 발생한다.
+4) Therapy (치료) 16ま 22Pま
+(1) Central DI : ADH 보충 ま
+- Hormone replacement : Aqueous vasopressin, desmopressin(DDAVP) 22Pま
+- Non-hormonal agents : chlorpropamide, clofibrate, carbamazepine
+(2) Nephrogenic DI : Tissue resistance syndrome 때문이므로 확실한 치료법 없음
+- 원인질환이 있으면 먼저 치료
+Fluid restriction
+ま- Hydrochlorothiazide 22Pま (thiazide diuretics) (nephrogenic DI의 primary therapy)
+: distal tubule에 작용해 diuresis를 일으켜서 volume depletion 시킴
+→prox. tubule에서 Na과 water 재흡수를 증가시키는 보상작용!
+(이렇게 함으로써 distal과 collecting tubule에서 수분재흡수 일어나지 못하는 효과를 상쇄시켜줄 수 있음)
+⇒ DI 증상 경감, 효과가 좋지는 않지만 유일한 약
+5) case 21王Pま 22Pま
+소변량 > 3L/day , 소변 농도 < 300uOsm/kg → DI 진단
+답은 2번이긴 한데, 2번은 실제 임상에서 잘 쓰지 않는 방법입니다. 교수님도 실제로
+2번에 선지를 water derivation test로 하려고 했는데 실수했다고 하시네요.
+Water deprivation test 있으면 그거 선택하고, 없으니까 2번 선택하면 된다.
+plasma AVP의 기준으로 봤을 때 MRI를 찍고 bright spot이 없으면 central DI이므로 일단 답은 1번입니다. 시험은 plasma AVP 말고 water derivation test로 어떤 종류의 DI인지 구별하는 것인지 물을테니까 water derivation test의 기준으로 보면 vasopressin을 넣기 전에는 uOsm가 쭉 150 정도였다가 넣은 후에는 급격히 상승하는 것을 보고 central DI로 진단내릴 수 있습니다.
+Bright spot이 없는지 애매한 사진이다..
+하지만 표를 보면 AVP를 투여하고 나서 농축이 되므로 머리쪽에서 AVP가 안 나오는 질환인 central DI임을 알 수 있다. Complete central DI를 고르면 된다. 따라서 1번이다. Partial central DI는 논란의 소지가 있어 정답으로 내지 않는다.
+<관련 KMLE>
+2번 답: ③
+6번 답: ④
+10번 답: ⑤
+11번 답: ⑤
+13
+아래 보기는 다뇨의 원인이다. 다음의 보기 중에서 기전이 다른 것은?
+① 조영제
+② 나트륨-포도당 공동 수용체-2
+③ 이뇨제
+④ 고칼슘혈증
+⑤ 마니톨
+답: ④
+#류영상p
+내분비학에서 다루지 않았던, 소변량변화 과목 내용을 출제하셨습니다...
+보기의 조영제, 나트륨-포도당 공동 수용체-2, 이뇨제, 마니톨은 소변의 건더기가 많아서 소변이 많이 나오는 것이고 고칼슘혈증은 calcium이 증가하면서 signal에 문제가 발생하여 Nephrogenic DI가 발생합니다.
+관련 22년도 소변량변화 학습부와 기출 첨부하겠습니다.
+1) Solute diuresis
+- Solute diuresis 5종류(Glucose, Urea, Sodium, Mannitol, Radiocontrast) 암기하기!! 22Pま 종류만 외워도 1문제 맞춤
+(1) Glucose
+- 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 glucose가 일부 소변으로 배설되게 됨 (당뇨)
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま (문제 냈을 수도 있음)
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 (한글말도 기억하기)
+•Uncontrolled diabetes
+- glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+•SGLT2 inhibitor 22Pま
+- Glucose의 재흡수를 막음으로써 배출을 증가시킴
+-> 따라서 당뇨병 치료제로 사용가능
+- 이 약제 사용 시 200 - 300 cal 정도의 포도당이 빠져나가게 된다.
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+(2) Urea
+- Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재
+• Tissue catabolism (eg. due to glucocorticoid therapy)
+- 스테로이드가 근육이나 지방에서 단백질의 catabolism을 일으켜서 다뇨 유발
+• Resolution of AKI (드물다)
+- 신장 기능 악화 시 BUN Creatinine 수치가 올라가게 되는데 이 환자의 신장 기능이 호전될 때 BUN이 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+• High protein diet
+- Urea를 이루는 구성성분 중 N(질소)는 단백질의 성분임
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+- Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+• Diuretics
+- 환자가 오면 어떤 약을 먹는지 확인해야함. 혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+(4) Mannitol
+• Increased ICP patients
+- 신경외과 환자들이 뇌출혈로 입원 시 뇌압 낮추기 위해 mannitol을 사용함. 그러나 이 mannitol이 재흡수가 안되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼려함
+(5) Radiocontrast
+- CT 찍을 때 사용하는 조영제는 삼투압이 높고 재흡수가 안되기 때문에 다뇨유발 가능.
+(1)~(5) 총 5종류!! 안외우면 후회하신다고 다시 언급하셨습니다!
+2) Water diuresis
+• Primary polydipsia (1차성 다음증)
+-> Posm ↓, Uosm ↓
+• Central diabetes insipidus
+• Nephrogenic diabetes insipidus
+-> Posm ↑ or - (high normal) , Uosm ↓
+曰: 위 3가지는 기본적인 내용이기 때문에 full term까지 외우기
+- Central DI와 Nephrogenic DI 구별 중요
+※Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 plasma osm.이 떨어지게 됨 (주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것(Plasma osm. 상승). 우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이 high normal인 상태로 오게 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+(2) Diabetes insipidus
+(2-1) DI의 기전
+Arginine vasopressin
+=AVP
+=ADH(Antidiuretic hormone)
+=Vasopressin
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당
+- AVP는 위 그림과 같이 collecting tubule에 위치한 V2 receptor에 작용하게 된다. 그 후 여러 가지 기전을 통해서 Aquaporin 2 receptor가 free water를 재흡수하게 된다.
+Central DI의 기전
+- AVP가 나오지 않아 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- Aquaporin 2 receptor 발현에 문제가 발생하여 재흡수 channel이 만들어지지 않아 물의 재흡수가 되지 않음
+-> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기
+추가로 혈중 AVP의 농도 측정은 오류가 잦아 임상에서는 잘 쓰이지 않지만, 시험에는 나오기 때문에 알아두라고 강조하셨습니다.
+(2-2). Diabetes insipidus의 원인
+(1) Central DI (Vasopressin sensitive)의 원인
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary post op.
+• Pituitary tumor
+• Hypophysitis
+(2) Nephrogenic DI의 원인
+• Medication (Lithium)
+- 정신과 환자들이 사용하는 약
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+• Hypokalemia 22Pま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용>
+曰: 먼저 3L가 넘는지를 확인한 다음 Urine osmolality를 재서 300이 넘는지 안 넘는지를 측정한다. 300이 넘으면 건더기 확인하고 300이 안 넘으면 DI와 Primary polydipsia를 생각한다. NP history가 있으면 primary polydipsia가 많다. 그렇지 않다면 water deprivation test 또는 ADH level 측정을 통해 Central과 Nephrogenic을 구분한다.
+#류영상p
+22피마였습니다.
+조골세포 활성 – 골형성 효과, 파골세포 억제 – 골흡수 억제로 Dual effect를 보는 약은
+Romosozumab입니다.
+5) Osteoporosis Medications (이름 정도는 알고 있기) 22Pま
+- Antiresorptive drugs
+• Bisphosphonate
+• SERM(selective estrogen receptor modulator)
+• Denosumab 22Pま
+- Anabolic drugs
+• Teriparatide
+• Abaloparatide (우리나라에서는 사용하지 않음)
+• Romosozumab 22Pま
+; 위의 약들 이름을 다 알아두시는 것이 좋습니다. 특히 Denosumab, Romosozumab은 최근에 주목 받고 있는 약물이기 때문에 교수님이 더욱 강조하셨습니다.
+(6) Romosozumab : Sclerostin antibody
+Sclerostin(조골세포 억제) : osteoprogenitor이 osteoblast로 변하는 Wnt pathway 억제
+조골세포 활성, 파골세포 억제 (Dual effect가 있는 약제->Romosozumab 21Pま22Pま)
+현존하는 약제 중에 가장 강한 약제로 가장 좋은 약제가 뭐냐 하면 이를 고르면 됨
+류영상 교수님이 꼭 기억하라고 하셨던 Solute diuresis입니다.
+polyuria는 Solute diuresis와 water diuresis로 나눌 수 있습니다.
+보기의 조영제, 나트륨-포도당 공동 수용체-2, 이뇨제, 마니톨은 소변의 건더기가 많아서 소변이 많이
+나오는 것이고 리튬은 소변에 맹물만 나오게 하는 water diuresis입니다.
+<소변량 변화 5번> 보기에 나온 부분 노란색으로 표시했습니다.
+1) Solute diuresis
+- Solute diuresis 5종류(Glucose, Urea, Sodium, Mannitol, Radiocontrast) 암기하기!! 22Pま 종류만 외워도 1문제 맞춤
+(1) Glucose
+- 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 glucose가 일부 소변으로 배설되게 됨 (당뇨)
+- Glucose를 재흡수하는 channel은 크게 SGLT1과 SGLT2가 있음
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま (문제 냈을수도 있음)
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 (한글말도 기억하기)
+•Uncontrolled diabetes
+- glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+•SGLT2 inhibitor 22Pま
+- Glucose의 재흡수를 막음으로써 배출을 증가시킴
+-> 따라서 당뇨병 치료제로 사용가능
+- 이 약제 사용 시 200 - 300cal 정도의 포도당이 빠져나가게 된다.
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+(2) Urea
+- Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재
+• Tissue catabolism (eg. due to glucocorticoid therapy)
+- 스테로이드가 근육이나 지방에서 단백질의 catabolism을 일으켜서 다뇨 유발
+• Resolution of AKI (드물다)
+- 신장 기능 악화 시 BUN Creatinine 수치가 올라가게 되는데 이 환자의 신장 기능이 호전될 때 BUN이 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+• High protein diet
+- Urea를 이루는 구성성분 중 N(질소)는 단백질의 성분임
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+- Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+• Diuretics
+- 환자가 오면 어떤 약을 먹는지 확인해야함. 혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+(4) Mannitol
+• Increased ICP patients
+- 신경외과 환자들이 뇌출혈로 입원 시 뇌압 낮추기 위해 mannitol을 사용함. 그러나 이 mannitol이 재흡수가 안되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼려함
+(5) Radiocontrast
+- CT 찍을 때 사용하는 조영제는 삼투압이 높고 재흡수가 안되기 때문에 다뇨유발 가능.
+(1)~(5) 총 5종류!! 안 외우면 후회하신다고 다시 언급하셨습니다!
+2) Water diuresis
+• Primary polydipsia (1차성 다음증)
+-> Posm ↓, Uosm ↓
+• Central diabetes insipidus
+• Nephrogenic diabetes insipidus
+-> Posm ↑ or - (high normal) , Uosm ↓
+曰: 위 3가지는 기본적인 내용이기 때문에 full term까지 외우기
+- Central DI와 Nephrogenic DI 구별 중요
+※Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 plasma osm.이 떨어지게 됨 (주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것(Plasma osm. 상승). 우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이 high normal인 상태로 오게 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+(2) Diabetes insipidus
+(2-1) DI의 기전
+Arginine vasopressin
+=AVP
+=ADH(Antidiuretic hormone)
+=Vasopressin
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당
+- AVP는 위 그림과 같이 collecting tubule에 위치한 V2 receptor에 작용하게 된다. 그 후 여러 가지 기전을 통해서 Aquaporin 2 receptor가 free water를 재흡수하게 된다.
+Central DI의 기전
+- AVP가 나오지 않아 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- Aquaporin 2 receptor 발현에 문제가 발생하여 재흡수 channel이 만들어지지 않아 물의 재흡수가 되지 않음
+-> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기
+추가로 혈중 AVP의 농도 측정은 오류가 잦아 임상에서는 잘 쓰이지 않지만, 시험에는 나오기 때문에 알아두라고 강조하셨습니다.
+(2-2). Diabetes insipidus의 원인
+(1) Central DI (Vasopressin sensitive)의 원인
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary post op.
+• Pituitary tumor
+• Hypophysitis
+(2) Nephrogenic DI의 원인
+• Medication (Lithium)
+- 정신과 환자들이 사용하는 약
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+• Hypokalemia 22Pま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용>
+曰: 먼저 3L가 넘는지를 확인한 다음 Urine osmolality를 재서 300이 넘는지 안 넘는지를 측정한다. 300이 넘으면 건더기 확인하고 300이 안 넘으면 DI와 Primary polydipsia를 생각한다. NP history가 있으면 primary polydipsia가 많다. 그렇지 않다면 water deprivation test 또는 ADH level 측정을 통해 Central과 Nephrogenic을 구분한다.
+Harrison표를 보시면 multiple myeloma, hypercalcemia, hypokalemia, demeclocylcine을
+확인할 수 있습니다. 특히 교수님께서 hypercalcemia, hypokalemia는 알아두라고 강조하셨습니다.
+<소변량 변화 5번>
+(2) Nephrogenic DI의 원인
+• Medication (Lithium)
+- 정신과 환자들이 사용하는 약
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+• Hypokalemia 22Pま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용>
+류영상 교수님께서 한글말도 꼭 기억하라고 하셨는데 조금 다른 표현으로 나왔습니다.
+SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 근위곱슬세관입니다.
+토리쪽곱슬세관 혹은 근위곡세관이라고도 합니다.
+<소변량 변화 5번>
+(1) Glucose
+- 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 glucose가 일부 소변으로 배설되게 됨 (당뇨)
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま (문제 냈을수도 있음)
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 (한글말도 기억하기)
+소변량이 3L를 넘으므로 다뇨증을 확정할 수 있습니다. 이때 가장 먼저 해야될 것은 Urine osmolarity가 300이 넘는지 확인해야합니다. 300이 넘으면 solute diuresis, 넘지 않으면 water diuresis입니다. 류영상 교수님이 강조하신 부분입니다. 관련 KMLE 문제 첨부합니다.
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것)
+-> Urine osmolarity (300 mmol) 22Pま
+- 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 무조건 암기!!
+- 300 mmol 이상: Solute diuresis
+- 300 mmol 이하: Water diuresis
+- 그래서 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사
+류영상 교수님이 강조하신 부분에서 출제되었습니다. solute diuresis 종류에는 glucose, urea, sodium, mannitol, radiocontrast가 있다. water diuresis 종류로는 primary polydipsia, Central diabetes insipidus, Nephrogenic diabetes insipidus가 있습니다. 따라서 답은 4번입니다. Diabetes mellitus는 solute diuresis 중 glucose에 해당합니다.
+1) Solute diuresis
+- Solute diuresis 5종류(Glucose, Urea, Sodium, Mannitol, Radiocontrast) 암기하기!! 22Pま 종류만 외워도 1문제 맞춤
+(1) Glucose
+- 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+- 혈청 glucose 농도의 역치는 180 - 200 mg/dL
+-> 위 역치값을 초과하게 되면 glucose가 일부 소변으로 배설되게 됨 (당뇨)
+- Glucose를 재흡수하는 channel은 크게 SGLT1과 SGLT2가 있음
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま (문제 냈을수도 있음)
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1이 재흡수
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 (한글말도 기억하기)
+•Uncontrolled diabetes
+- glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+•SGLT2 inhibitor 22Pま
+- Glucose의 재흡수를 막음으로써 배출을 증가시킴
+-> 따라서 당뇨병 치료제로 사용가능
+- 이 약제 사용시 200 – 300cal 정도의 포도당이 빠져나가게 된다.
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+(2) Urea
+- Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재
+• Tissue catabolism (eg. due to glucocorticoid therapy)
+- 스테로이드가 근육이나 지방에서 단백질의 catabolism을 일으켜서 다뇨 유발
+• Resolution of AKI (드물다)
+- 신장 기능 악화 시 BUN Creatinine 수치가 올라가게 되는데 이 환자의 신장 기능이 호전될 때 BUN이 소변으로 빠져나가서 일시적인 다뇨 발생가능
+• High protein diet
+- Urea를 이루는 구성성분 중 N(질소)는 단백질의 성분임
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+- Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+• Diuretics
+- 환자가 오면 어떤 약을 먹는지 확인해야함. 혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+(4) Mannitol
+• Increased ICP patients
+- 신경외과 환자들이 뇌출혈로 입원 시 뇌압 낮추기 위해 mannitol을 사용함. 그러나 이 mannitol이 재흡수가 안되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼려함
+(5) Radiocontrast
+- CT 찍을 때 사용하는 조영제는 삼투압이 높고 재흡수가 안되기 때문에 다뇨유발 가능.
+(1)~(5) 총 5종류!! 안외우면 후회하신다고 다시 언급하셨습니다!
+2) Water diuresis
+• Primary polydipsia (1차성 다음증)
+-> Posm ↓, Uosm ↓
+• Central diabetes insipidus
+• Nephrogenic diabetes insipidus
+-> Posm ↑ or - (high normal) , Uosm ↓
+曰: 위 3가지는 기본적인 내용이기 때문에 full term까지 외우기
+- Central DI와 Nephrogenic DI 구별 중요
+※Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 plasma osm.이 떨어지게 됨 (주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것(Plasma osm. 상승). 우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이 high normal인 상태로 오게 된다.
+원발성 다음증은 많이 마셔서 많이 배출되는 것으로 수분제한 상태에서 정상인과 같이 생각해주면 됩니다. 수분이 제한되면 혈장 vasopressin은 증가합니다. (AVP에 따른 소변 삼투압 변화가 아닙니다.) 물이 부족하니까 소변의 삼투압도 증가하겠죠? 밑에 있는 이론의 표를 정확히 이해하고 외워주시기 바랍니다.
+(2-4) Water deprivation test 22Pま 시험문제 출제
+검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin (AVP) or Desmopressin (DDAVP) 투약
+종료기준
+- 매시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간동안 시간당 삼투압 증가<30 mOsm/kg)
+- 혈장 삼투압>=300mOsm/kg
+- 체중 감소 3-5%
+- 환자 상태 악화
+Vasopressin test
+- 수분제한검사 종료 시점에 도달하면 aqueous vasopressin (Pitressin) 5unit or desmopressin 2μg IV 후 1시간, 2시간 뒤 소변 삼투압 측정
+-위 내용 쭉 읽으셨습니다
+-제일 중요한 것은 test 결과 해석해서 Central DI, Nephrogenic DI 구분하는 것!!
+<Water deprivation test 해석>
+- 이 표만 알면 2문제는 맞출 수 있다.
+- 정상에서는 물을 충분히 안 마실 때 소변은 대부분 800 이상으로 농축된다.
+- DI는 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다. 논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+- Central의 경우 AVP가 나오지 않기 때문에 AVP 투여 시 uOsm이 쭉 올라간다.
+- Nephrogenic은 AVP 주더라도 변화가 없다.
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+- 위 water deprivation test 결과를 표로 정리한 것
+- DI는 osm이 300 이상으로는 안 올라가다가 DDAVP 투여시 central만 올라가게 되고 nephrogenic은 그대로 유지된다.
+- partial은 정상과 DI의 중간점이다.
+<Before and during fluid deprivation-hypertonic saline infusion test>
+하루 소변량(6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 64mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydipsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 300mOsm/kg 이하이므로 DI입니다. 마지막으로 바소프레신 투여 후 변화로 central DI와 nephrogenic DI를 감별해야합니다. 바소프레신 투여 후 거의 변화가 없으므로 nephrogenic DI입니다. nephrogenic DI는 hydrochlorothiazide로 치료하므로 답은 ④ 클로로싸이아자이드입니다.
+<내분비학회에 실린 가이드라인>
+- uOsm이 300 이하이므로 DI와 polydipsia를 구별해야 하는 환자.
+- AVP 측정해서 1보다 낮으면 central DI, 1보다 높으면 nephrogenic DI
+- Central DI 의심 시 MRI 찍어서 bright spot 확인. bright spot 존재 시 primary polydipsia
+- Primary polydipsia 환자는 물을 많이 마시려고 하기 때문에 당연히 AVP 농도도 떨어지게 된다.
+- AVP level도 믿음직스럽지 못하기 때문에 Water deprivation test를 통해 central과 nephrogenic 구분한다.
+<Water deprivation test 해석>
+- 이 표만 알면 2문제는 맞출 수 있다.
+- 정상에서는 물을 충분히 안 마실 때 소변은 대부분 800 이상으로 농축된다.
+- DI는 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다. 논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+- Central의 경우 AVP가 나오지 않기 때문에 AVP 투여 시 uOsm이 쭉 올라간다.
+- Nephrogenic은 AVP 주더라도 변화가 없다.
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+<치료>
+- Central DI에서는 oral형으로 먹을 수 있는 AVP 약 존재.
+- Nephrogenic DI는 Hydrochlorothiazide를 사용한다.
+하루 소변량(5.6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 136mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydipsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 500mOsm/kg 이상으로 농축되므로 primary polydipsia입니다. 따라서 답은 ⑤ 일차성 다음증입니다.
+<Water deprivation test 해석>
+- 이 표만 알면 2문제는 맞출 수 있다.
+- 정상에서는 물을 충분히 안 마실 때 소변은 대부분 800 이상으로 농축된다.
+- DI는 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다. 논란이 있는 부분이기 때문에 partial이 답으로 나오진 않는다.
+- Central의 경우 AVP가 나오지 않기 때문에 AVP 투여시 uOsm이 쭉 올라간다.
+- Nephrogenic은 AVP 주더라도 변화가 없다.
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+프로락틴 상승하는 원인은 다양하기 때문에 무작정 prolactinoma로 진단하면 안되고 다양한 원인을 구별하고 배제해야합니다. 임신반응 검사에서 음성이 나왔으므로 임신은 배제할 수 있습니다. 평소에 위장약 복용력이 있으나 혈중 prolactin 농도가 214ng/mL로 200 이상의 진단적인 수치가 나왔으므로 prolactinoma를 충분히 의심할 수 있습니다. (+ 교수님께서 200이란 수치를 매우 강조하셨으므로 위장약에 의한 영향은 출제의도가 아닐 것이라 생각했습니다.) 또한 위 환자는 프로락틴종양(prolactinoma)의 3대증상인 유루증(galactorrhea), 무월경, 불임 중 2가지를 만족하고 있습니다.
+Prolactin 농도가 200을 넘는다면 Sellar MRI를 찍어 macroadenoma인지 microadenoma인지 알아야합니다.
+이전 기출문제의 정답은 2로 되어있으나, 올해 교수님의 강조점을 바탕으로 해설을 작성했습니다.
+1. hyperprolactinemia 20Pま functioning tumor 중 m/c
+1) 원인 (그냥 다 외우라고 하셨습니다.) 19Pま20Pま
+----------------------------------------------------------------------------------------------------------------------
+I. Physiologic hypersecretion
+Pregnancy, lactation, chest wall stimulation, sleep, stress
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor 얘만 언급하셨습니다. 나머지는 세세하게 알필요는 없다고 하셨습니다.
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk
+5. compression
+6. granuloma
+7. Rathke's cyst
+8. irradiation
+9. Trauma
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly – GH 생산하는 세포의 30%에서 prolactin 생산
+somatomammotrophin이 PRL과 GH를 같이 분비함
+IV. Systemic disorder (다른 질환에 의해 2차적으로 PRL이 증가하는 경우)
+CRF(chronic renal failure)- renal excretion이 감소->혈중농도 증가
+Cirrhosis - 대사가 잘 안돼서 ->혈중농도 증가
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)19Pま
+V. Drug-induced hypersecretion 약물(위장약, 정신과약)에 의한 것이 임상적으로 가장 중요하다19Pま
+1. Dopamine receptor blockers (대개 antipsychotic drug)
+- phenothiazine, butyrophenone, metoclopramide
+2. Dopamine synthesis inhibitors - alpha-methyldopa
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist - cimetidine, ranitidine
+6. Imipramine - amitriptyline
+7. Serotonin-reuptake inhibitors - fluoxetine
+8. Calcium channel blockers - verapamil
+9. Hormones - estrogens, antiandrogens
+--------------------------------------------------------------------------------------------------------
+• Hyperprolactinemia : m/c form of pituitary hyperfunction(남, 녀 모두에서ま)
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다.-
+• Prolactinoma 21王ま: m/c type of functional pituitary adenomas
+adenoma 중에선 non-functioning이 더 많다
+- M:F ratio for microprolactinoma is 1:20, macroadenoma is 1:1
+→ 여자는 prolactin 변화에 민감해(menstrual disorder, galactorrhea) 금방 알아챔.
+남자는 prolactin 증가해도 galactorrhea 없고 libido나 potency가 떨어지는 정도의 변화만 있기 때 문에 mass가 커질 때까지 방치함. (macroadenoma 상태로 발견)
+- Tumor size는 prolactin 농도와 직접적 연관.
+- >250(200) g/L usually are associated with macroadenoma
+- prolactin 농도가 200을 넘는다면 MRI를 찍는게 원칙. 21王ま
+- Usually appearing during the reproductive years → galactorrhea & amenorrhea 유발하기 떄문에 알아차린다. ま
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma
+- 5%정도의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+2) Clinical Features
+▪ 무월경 or 불규칙적인 월경
+a) inhibition by prolactin of hypothalamic LHRH production and release
+b) direct effects of prolactin on the ovaries - progesterone formation에 direct inhibitory effect
+▪ Galactorrhea → direct result of prolactin excess, 80%의 여성 환자에서 나타남
+a) may vary in color and consistency (transparent, milky, or bloody) and arise either unilaterally or bilaterally
+b) bloody discharges 있을 때 Mammography or ultrasound(particularly from a single nipple), which may be caused by breast cancer.
+▪ Infertility
+a) Loss of potency and libido, with low testosterone levels → in male
+b) women with amenorrhea -- 10-40% 에서 hyperprolactinemia
+c) 1/3 of women with amenorrhea and galactorrhea have prolactin secreting pituitary tumor
+(여자는 증상이 확실하지만 남자는 불분명하므로 여자는 mass가 작을 때, 남자는 커졌을 때 발견됨.)
+▪ Headache, visual field defect (size가 커진 경우)
+젊은 여자가 hyperprolactinemia, 생리x
+내원 시
+1) 가장 먼저 urine pregnancy test
+2) drug-medication history 조사
+(정신과약, 위장약, 피임약 등도 일으킬 수 있으므로 →약물이 원인인 경우가 많으므로 약물을 끊고 재검한다.)
+3) 반드시 thyroid function test할 것!! (계속 강조하심)
+3) Diagnosis (간단! PRL level만 측정해보면 됨)
+① Serum prolactin levels
+• Male< 15ng/ml, Female < 20ng/ml.
+• 200 ng/ml 이상 → perform sellar MRI (200이상이면 MRI 찍어야함) 21王ま
+이하 → rule out other causes of hyperprolactinemia 21王ま
+• PRL levels < 100 g/L → 원인이 microadenoma, other sellar lesions that decrease dopamine inhibition, or nonneoplastic causes of hyperprolactinemia. → MRI should be performed in all patients with hyperprolactinemia.
+(Hx.가 명확하지 않을 때 하래요. adenoma 말고 봤던 원인들은 100 미만인 경우가 多)
+② Diagnostic imaging (읽고 끝)
+• Skull X-ray
+• CT scanning with injection of contrast medium
+• MRI (Magnetic Resonance Imaging)
+4) Therapy 21王ま
+’prolactinoma로 인한 hyperprolactinemia의 치료는 medical therapy가 TOC임‘ 시험에 내셨대요! 18Pま
+▪ 수술은 특별한 경우가 아니면 안한다. micro든 macro든 대부분 약물 치료
+① Not all patients with microprolactinoma need therapy “꼭 모든 환자를 치료할 필요는 없다”
+; 5%만 macroadenoma로 progress하기 때문,
+LH, FSH 저하로 인해 estrogen 감소->골다공증 위험 등에선 치료해야함.
+② Most patients with macroprolactinoma require therapy
+a) Medical therapy (TOC) -Dopamine agonist 19Pま
+20Pま 수술이 TOC가 아닌 pituitary tumor는 prolactinoma가 유일! 약물치료가 원칙이다! 21王ま
+: suppress PRL secretion and synthesis as well as lactotrope cell proliferation
+17ま• Bromocriptine : effect는 usually not permanent (사용 중엔 피임해야함)
+- short-acting->임신을 원할 때 선호 (임신이 되면 바로 중단하여 약효를 없앨 수 있기 때문)
+- GI trouble이 심함. snack이랑 먹고 자고, 하면 낫다고 합니다.
+• Cabergoline(Primary choice) 부작용도 적고, 1주에 한번 쓰면 되니 편하지만 비싸서 잘 안쓰인다.)
+- long-acting dopamine agonist with high D2 receptor affinity
+- bromocriptine에 잘 안 듣는 경우, side-effect로 위장장애가 심해 잘 못 먹는 경우에 사용.
+b) Surgery
+- medical therapy가 효과가 없는 경우 / invasion이 심한 경우 / 환자가 fertility 유지하고 싶다할 때
+5) Pregnancy 21王ま
+- 임신 중 pituitary 크기 증가
+: microadenoma의 5%, macroadenoma의 15~30%가 커진다.
+기계적 피임(mechanical contraception)을 해야 함. 피임약 X
+- When pregnancy is confirmed, bromocriptine should be discontinued and PRL levels followed serially, especially if headaches or visual symptoms occur.
+(임신이 되면 약은 바로 끊고 PRL level 보면서 지켜봐야하는데, visual test 등을 통해 monitor. 시야가 손상된다거나 증상 심해지면 임신 시라도 수술, 그렇지 않다면 임신 끝날 때까지 지켜봄)
+- macroadenoma를 가진 여성은 정기적인 시야 검사를 추천하고, 종양의 성장이 뚜렷하면 약물을 재개해야한다.
+- Surgical decompression may be indicated if vision is threatened.
+- Patients should be advised of potential unknown deleterious effects and the risk of tumor growth during pregnancy.
+- Because cabergoline is long-acting with a high D2-receptor affinity, it is not recommended for use in women when fertility is desired.
+임신 시 약물은 끊는게 원칙.
+pituitary tumor가 너무 커서 stalk을 누를 가능성이 있을 때 약물을 투여하긴 함.
+임신 준비 중인 여성은 prolactin 농도가 올라가 있으면 bromocriptine을 쓰고 임신이 확인되면 중단.
+임신 중에서는 prolactin을 follow up 하지는 않는다.
+임신 중인 여성이 약물을 꼭 써야 한다면 cabergoline을 쓰지 않고 bromocriptine을 쓴다.
+예를 들어 임신 준비 중인 여성이 무월경 or 불규칙적인 월경으로 내원했다. prolactin 수치를 검사해보니 200 이상이었다. 그래서 MRI 찍었더니 prolactinoma로 진단되었다.
+어떤 약을 처방해야할까? a.) bromocriptine
+이런 문제가 나올거같습니다. 21王ま
+유니온 하이패스 요약부분을 첨부합니다.
+혈청 프로락틴 수치가 정상수치(대략 2~30ng/ml)보다 증가하였고 MRI소견상 Pituitary gland에 prolactinoma가 있는 것으로 생각됩니다. 따라서 prolactinoma에 의한 hyperprolactinemia 환자라고 생각되며 치료는 Bromocriptine 또는 Cabergoline입니다.
+6
+26세 여자 환자가 3개월 전부터 발생한 amenorrhea를 주소로 내원하였다. 환자는 내원 4개월 전부터 위궤양으로 진단받고 위장약을 꾸준하게 복용 중이었으며 증상은 최근 많이 호전되었다고 한다. 내원 시 소변 검사 상 임신반응은 음성이었으며 혈청 prolactin은 210ng/ml로 측정되었다. 그 외 간기능, 갑상선기능 등은 모두 정상이었다. 본 환자에서 다음으로 시행할 조치는?
+① 약물이 원인일 가능성이 높아 약물을 끊게 한 뒤 다시 재검한다.
+② 뇌하수체 MRI를 찍는다.
+③ 뇌하수체 기능검사를 시행한다.
+④ 혈청 IGF-1을 측정하고 확진을 위해 경구 당부하 검사를 시행한다.
+⑤ Bromocriptine을 투여하여 증상의 개선유무를 확인한다.
+[정답] : ①번->25초)②
+[출처] 08월 30일 15학번 2번 학습부 / 김상용 교수님/ 복원자 : 정청강 ()
+[풀이] 14년 기출과 동일, 15년도 22번과 동일
+가임기 여성의 amenorrhea의 주소를 보았을 때, hyperprolactinemia가 의심되는 환자입니다. 가임기 여성이기 때문에 가장 먼저 임신 검사부터 하였고, 여기서 음성, 이외의 간 기능 및 갑상선기능이 모두 정상이었습니다. 다른 원인이 무엇이 있나 찾아보면 환자가 4개월 전부터 위궤양으로 진단 받아 위장약을 꾸준히 복용해왔다는 실마리가 있습니다
+25초) 최근 설명 기준으로는 200 넘기면 종양 이외의 원인으로는 도달하기 어려운 수치라 MRI 찍는 것 같습니다.
+hyperprolactinemia의 원인으로는
+I. Physiologic hypersecretion
+Pregnancy, lactation, sleep, stress
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk compression
+5. Rathke's cyst
+6. trauma
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly - 30%에서, somatomammotrophs/ GH & PRL mixed type이 존재하기 때문
+IV. Systemic disorder
+CRF,
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)
+Cirrhosis - PRL 대사가 잘 안돼서
+V. Drug-induced hypersecretion
+1. Dopamine receptor blockers
+- phenothiazine, butyrophenone, metoclopramide
+2. Dopamine synthesis inhibitors - alpha-methyldopa
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist - cimetidine, ranitidine
+6. Imipramine - amitriptyline
+7. Serotonin-reuptake inhibitors - fluoxetine
+8. Calcium channel blockers - verapamil
+9. Hormones - estrogens, antiandrogens
+본 환자는 위궤양 치료 중이었고 위의 Drug-induced hypersecretion 항목 중에 H2 antagonist가 보입니다. 환자는 약제에 의한 hyperprolactinemia가 온 것으로 보이니, 당장 약을 끊어서 증상이 호전되는지 확인을 해야겠습니다. 위 표는 교수님이 모두다 외워야한다고 강조하신 왕피마이므로 잘 봐둡시다.
+26
+42세 여자 생리불순이 생겨버림 애3명 더 이상 임신계획 없음
+fT4 정상
+TSH 정상
+FSH 정상
+LH 정상
+에스트라디올 정상
+프로락틴 수치만 증가
+① 경과관찰
+② bromocriptine
+③ cogarelin
+④ somatostatin
+⑤ pituitary TSA
+정답: 1/ 3번 (Cabergoline으로 추정)
+굳이 임신계획이 없다는 지문을 준 것으로 보아 3번 보기가 Cabergoline이지 않았을까 싶습니다.
+Bromocriptine과 Cabergoline 두 약제 모두 dopamine d2 receptor agonist입니다.
+Bromocriptine과 Cabergoline이 둘 다 보기라고 생각하고 답을 생각해보았습니다.
+Bromocriptine은 반감기가 짧고 short-acting이라 "임신 계획"이 있을 때 쓰는데, 임신을 원할 때나 임신이 된 경우 끊으면 약효가 금방 사라지기 때문에 "임신 계획"이 있을 때 선호되는 약입니다.
+반대로 Carbegoline은 부작용도 적고, 1주에 한번 쓸 만큼 long-acting이라 향후 “임신 계획”이 없다는 문제 조건에서는 Carbegoline이 더 선호될 것 같아요. 퍼시픽에서도 first line으로 두 약제를 소개한 만큼 임신계획이 없다는 점에 초점을 맞춰야 할 것 같습니다. Carbegoline이 비싸서 안 쓴다는 말씀은 올해 안하셨습니다.
+hyperprolactinemia의 TOC가 수술이 아닌 Medical therapy라는 점을 무려 6번이나 말씀하시면서 강조하셨습니다. (이렇게 좋은 교수가 어디 있냐며...) 아래 관련내용에 Therapy 부분 올해 학습부 내용으로 교체하였습니다. 역대 왕마는 Bromocriptine이지만 차이점 잘 기억해주세요.
+26
+2번에 해당하는 것은? (그래프상 번호는 2번 외엔 임의)
+① normal
+② Primary failure of target tissue
+③ Target hormone resistance
+④ Pituitary failure
+⑤ Primary target organ hyperfunction
+교수님의 피피티에 있는 그림이 그대로 출제되었습니다. 왕마이므로 꼭 챙겨가주세요!
+2. Interpretation of Hormone level 17ま, 18, 19, 20Pま 21王ま
+trophic H
+(TSH/TRH)
+high
+①
+④
+normal
+low
+③
+②
+low
+normal
+high
+target H
+(T3, T4)
+Thyroid hormone를 예시로 들며 설명하셨습니다.T3, T4 ↓
+TSH ↑
+T3, T4 ↑
+TSH ↑
+T3, T4 ↑
+TSH ↓
+T3, T4 ↓
+TSH↓or N
+항상 Target H보다 Trophic 호르몬이 먼저 반응한다.
+ex)T3,T4가 떨어지기 전에 TRH, TSH가 증가 , 만약 그렇지 않다면 뭔가가 비정상인 것.
+① T3, T4 low / TSH high : Primary hypothyroidism / Primary target organ hypofunction
+② T3, T4 high / TSH low : Graves disease (Primary hyperthyroidism) / Primary target organ hyperfunction
+→ ①, ②는 뇌하수체 기능이 정상임을 알 수 있다.
+③ T3, T4 low / TSH low or N : central hypothyroidism
+Secondary or tertiary hypothyroidism = Pituitary failure
+↳ 정상인 경우가 오히려 많다. failure이라도 zero base까지 가진 않기 때문
+갑상선 기능 저하증으로 오진하고 갑상선 호르몬만 줘버리면
+metabolism이 증가해 오히려 악화.
+▪ secondary : 바로 상위 organ ex> Thyroid gland의 secondary = pituitary gland
+▪ tertiary : 상위의 상위 organ ex> Thyroid gland의 tertiary = hypothalamus
+④ T3, T4 high / TSH, TRH high : central hyperthyroidism, thyroid hormone resistance syndrome
+A. Pituitary hyperfunction : trophic organ의 hyperfunction
+B. Ectopic diseases : 엉뚱한 곳에서 호르몬 분비.
+예를 들어 small lung ca.의 경우 ACTH를 분비하는 경우(paraneoplastic SD)
+C. Tissue resistance syndrome : 호르몬이 작용하는 곳의 문제. (tissue의 rc.가 반응을 안한다든지.)
+몸은 hypothyroidism이라고 생각해 trophic hormone 계속 분비
+예) • type II DM (insulin high, serum glucose high),
+• nephrogenic DI : 신장 collecting duct에 aquaporinⅡ라는 vasopressin receptor가 있는데 vasopressin이 결합하지 못함 → 소변 재흡수 못하고 소변량 증가 but vasopressin 농도는 높음.
+▪ Target hormone과 Trophic hormone의 관계19Pま
+→ 내분비 질환의 평가, 호르몬 기능 평가에서 매우 중요
+35년 전 분만 시 과다출혈 후 Menstruation이 재개되지 않고, 정상적인 힘과 생기가 돌아오지 않는 걸로 봐서 Sheehan’s syndrome을 생각할 수 있습니다.
+Sheehan’s syndrome은 분만 시 출혈로 생긴 shock으로 인해 pituitary에 허혈성 괴사가 생깁니다. 분만 후 정상적인 힘과 생기가 돌아오지 않고 분만 시 제거한 음모가 다시 자라지 않는 특징이 있습니다. 또 hypothyroidism과 adrenal insufficiency가 뚜렷하지만 모든 종류의 호르몬 이상이 일어날 수 있습니다.
+뇌하수체에 문제가 생겨서 자극 Trophic Hormone Level이 낮고, 그 결과 Target Hormone Level이 낮은 Pituitary Failure가 답이 됩니다.
+25
+55세 여자환자로 내원 6일 전부터 상복부 동통, 구토, 설사 있었으며 점점 무기력해지고, 잠만 자며, 자극에 대한 반응 떨어지는 경향 보여 본원 응급실을 통해 입원하였다. 환자는 29세 때 임신 9개월 경 첫 아이 출산 하면서 다량의 출혈이 있었고, 약 한 달간 기운 없어 거동 못한 과거력이 있으며, 그 후 액모, 치모 소실되면서 무월경이 지속되었다고 한다. 다음 중 해당하는 그래프는?
+11
+다음은 체내호르몬검사결과이다. 검사결과 중 4번 구역에 대당하는 것은?
+Trophic H
+level
+high
+①
+②
+normal
+③
+low
+④
+⑤
+low
+normal
+high
+Target H
+level
+① normal
+② primary failure of target tissue
+③ ectopy or target hormone resistance
+④ pituitary failure
+⑤ primary target organ hyperfunction
+[정답] : ④번
+[출처] 2016년 8월 30일 2번 15학번 김윤희 학습부 / 김상용교수님 / 복원자: 유현정 ()
+[풀이]
+왕마 매년 기출!!
+20년도
+01
+68세 여자 환자가 전신쇠약감을 주소로 내원하였다. 환자는 35년 전 분만 시 출혈이 심하게 발생하였던 과거력이 있었으며 이후 생리는 재개되지 않았다고 한다. 이후 점차 피곤함과 전신쇠약감이 심해지던 중 3일 전부터 복부 통증과 함께 심한 전신쇠약감이 발생하여 내원하였다. 본 환자에서 호르몬 검사 시 예상되는 결과치에 해당하는 번호를 고르시오.
+1
+2
+3
+4
+5
+① 1
+② 2
+③ 3
+④ 4
+⑤ 5
+35년 전 분만 시 과다출혈 후 Menstruation이 재개되지 않고, 정상적인 힘과 생기가 돌아오지 않는 걸로 봐서 Sheehan’s syndrome을 생각할 수 있습니다.
+Sheehan’s syndrome은 분만 시 출혈로 생긴 shock으로 인해 pituitary에 허혈성 괴사가 생깁니다. 분만 후 정상적인 힘과 생기가 돌아오지 않고 분만 시 제거한 음모가 다시 자라지 않는 특징이 있습니다. 또 hypothyroidism과 adrenal insufficiency가 뚜렷하지만 모든 종류의 호르몬 이상이 일어날 수 있습니다.
+뇌하수체에 문제가 생겨서 자극 Trophic Hormone Level이 낮고, 그 결과 Target Hormone Level이 낮은 Pituitary Failure가 답이 됩니다.
+Sheehan's syndromeまPま (17-국가고시에 항상 잘 나오는 case라고 하셨습니다!)
+- Postpartum hypopituitarism resulting from ischemic necrosis of the pituitary, which is caused by shock from blood loss sustained at the time of delivery.
+※ 정상적 임신 시 pituitary gl.가 1~1.2cm정도로 커지게 되는데, 분만 시에 shock등에 의해 pituitary에 blood supply가 잘 이루어지지 않게 되면 ischemia가 오기 쉽다.
+※ 10~20년 전이 지나도록 모르는 경우가 많았으나 최근에는 산후관리가 잘 되어서 많이 줄어들었다.
+- The pituitary in pregnancy is enlarged and more vulnerable to infarction, which Sheehan believed to be caused by arteriolar spasm from the shock.
+- These women fail to lactate and show rapid mammary involution postpartum: they also do not resume menstruation.
+→ Normal strength and vigor are not regained after the delivery (예전만큼 힘이 안 남)
+→ The pubic hair shaved for the delivery does not regrow. (빠진 체모가 다시 안남)
+→ Hypothyroidism and adrenal insufficiency usually become manifest eventually, but all variations of hormonal loss may occur.
+→ The skin is waxy, and fine wrinkles appear about the eyes and mouth. (건조해지고 일찍 늙음)
+▶ 특징
+- 마지막 아이를 출산할 때 blood control이 잘 안 되는 경우 발병
+- Lactation X / Menstruation 재개 X / mammary gl. 퇴화
+→ 원래는 분만 6주 후쯤 재개 / 회복도 잘 안됨
+- 초기에는 Hypothyroidism으로 오진되는 경우도 많다.
+<※ Hypopituitarism - case 문제 (13, 15, 16, 17년도 수업)>
+History 잘 알아두자!! - Sheehan's syndrome의 전형적인 예
+"57세 여자 환자로 내원 6일 전부터 상복부 동통, 구토, 설사 있어, 개인 의원에서 3일 정도 치료 받으면서 지내던 중 점점 무기력 해지고, 잠만 자며, 자극에 대한 반응 떨어지는 경향 보여 본원 응급실 통해 입원. 환자는 29세 때 임신 9개월 경 첫 아이 출산하면서 다량의 출혈이 있었고, 약 한 달 간 기운 없어 거동 못한 과거력 있으며, 그 후 액모, 치모 소실되면서 무월경 지속됨. 이후에도 수 차례 전신 쇠약으로 치료받은 경력 있음.“
+다른 이상 징후
+1) Physical examination : reduced skin tugor (습도↓로 매끈매끈해짐)
+2) Neurologic examination :　DTRs 약간 감소
+Impressions
+Dehydration d/t Acute Gastroenteritis
+History 상 Sheehan's syndrome이 강력하게 의심되므로 관련된 검사
+Biochemical finding
+Cholesterol 약간 증가
+Serum Na = 104 --> Hyponatremia / Urine Na는 정상(serum Na 130~145가 정상)
+Pituitary function test (Combined pituitary stimulation test) 자극에도 반응하지 않음
+→ 따라서, Hypopituitarism으로 생각해볼 수 있다.
+Pituitary Infarction --> Sheehan's syndrome
+@
+“동창회에 오랜만에 참가 후 얼굴이 많이 변했다는
+말을 들음 / 예전에 신던 신발과 장갑이 맞지 않음”
+위 2가지를 보고 Growth hormone hypersecretion 중 Acromegaly를 의심할 수 있습니다.
+@
+당뇨병에 걸린 것도 Growth hormone hypersecretion에 의한 것일 가능성이 있습니다.
+참고 : 2020 강의안
+@
+우선적으로 시행할 검사는 선별검사인 serum IGF-I level입니다.
+serum IGF-I level이 상승되어 있으면 확진검사인 oral GTT를 합니다.
+CT나 MRI 검사 시기는 혈청학적으로 진단 된 후 mass가 있는지 볼 때이므로,
+우선적으로 시행할 검사는 아닌 것으로 생각됩니다.
+참고 : 2020 강의안
+3) Diagnosis 16, 17ま, 19王Pま20王Pま선별검사와 확진검사 잘 알아두기!!
+- GH levels : 측정하는 시간에 따라 큰 차이를 보인다.
+(serum IGF-1 level이 상승해 있으면 확진test로 oral GTT or MRI를 시행한다.)
+a) useful screening measure → serum IGF-I level (1st로!!!!!)
+(GH의 자극을 받아 liver에서 2차적으로 생성되는 성장인자.
+constant하여 측정 유용.
+나이가 들어감에 따라 GH가 감소하여 IGF-1도 감소하기는 함.)
+b) confirm test - Oral glucose tolerance tests (=oral GTT)
+- 정상적으로, 75g glucose를 주게 되면 insulin은 분비가 많이 되고, GH은 분비가 억제돼야함.
+- 경구로 glc. 먹으면 GH가 감소가 되는가 확인, 1 미만으로
+- glucose를 주면 acromegaly에선 오히려 GH가 증가하는 상황이 발생할 수 있다.
+* GH secreting pituitary tumor는 normal somatotroph에는 영향 주지 않는 stimuli에 반응
+이상 pattern! ex) TRH --> GH increase (80%)
+LHRH --> GH increase (10-15%)
+Dopamine agonists --> inhibit GH release (75% of Acromegalics)
+c) GH secretion의 pulsatility가 증가했기 때문에, single random GH level의 측정은 의미가 없음. 16ま
+prolactinemia와는 다르게 질환의 severity와 hormone level이 상관이 없음ま
+d) Radiologic investigation – CT, MRI 등 (혈청학적으로 진단이 되면 mass가 있는지 봄, 대개 macro)
+<기출문제>
+19‘
+37
+30세 여자가 뇌하수체 전엽 제거술을 하고 호르몬투여 치료 안할 때 나타날 수 있는 현상은?
+① 무월경
+② 수분 부족 시 소변농도 농축 X
+③ 포도당부하검사 시 인슐린 반응 X
+④ 스트레스 부하 시 카테콜아민 반응 X
+⑤ 칼슘저하 시 부갑상샘 반응 X
+답 : ①
+김상용 교수님 문제 같습니다. 보통 Hypopituitarism 관련 문제로 target hormone-trophic hormone lv. 그래프 문제, Sheehan’s Sd. 내셨습니다. 역대 기출을 찾아보았는데 호르몬 투여 치료 관련해서는 처음 출제하셨습니다. 올해19년 피마입니다.
+① (o) GH deficiency로 여성은 월경 장애 및 불임, 무월경 등이 옵니다. 호르몬 치료를 해야 합니다.
+② (X) 소변 부족시 소변 농도 농축관련은 ADH, 바소프레신으로 뇌하수체 후엽에서 관장합니다.
+③ (X) 인슐린은 췌장 β세포에서 분비하는 호르몬으로 뇌하수체 조절을 받지 않습니다.
+④ (X) 카테콜아민이 스트레스 반응에 관장하긴 하지만, 카테콜아민은 모노아민계열이고 생체 내 카테콜아민은 도파민, 노르에피네프린, 에피네프린이 있습니다. 노르에피네프린 에피네프린은 부신수질과 교감신경에 의해 작용하고 도파민은 중추신경에 작용합니다. 여기서는 glucocorticoid hormone인 cortisol을 말합니다. ACTH deficiency로 stress intolerance일으킵니다.
+⑤ (X) 혈중 칼슘농도가 저하되면, 부갑상선에서 PTH가 분비해서 혈중 [Ca]를 높이는데 부갑상샘 조절은 시상하부 뇌하수체 조절을 받지 않습니다.
+[김상용 교수님 문제이나 주변 이론은 김상용 교수님 외 다른 교수님 학습부 내용에서 가지고 왔습니다]
+4. Posterior Pituitary
+- 시상하부에서 생성되어 혈류를 타고 가서 분비한다.
+(1) ADH(=Vasopressin) : 체액보존, 삼투농도 조절
+- 기능 : ①신장에서 urine 생성을 억제 ②혈관 수축 → 혈압과 삼투압을 조절
+- 조절 : ①osmotic stimuli, ②blood volume stimuli에 의해 조절됨
+aquaporin을 만들어서 신장세포의 distal tubule, collecting tube에 끼워넣어 물(free water)의 재흡수를 촉진시킴
+- ADH deficiency : 요붕증(diabetes insipidus; DI)
+① Neurogenic DI = Central DI : ADH 분비 장애 (ADH 분비하는 supraoptic nucleus의 vasopressin세포 파괴)
+② Nephrogenic DI = Renal DI : ADH 분비O, 신장에서 ADH receptor (V2)에 이상이 생겨 반응이 안됨
+- 분비 : 혈중 삼투압 증가, 혈액량 감소, 혈압 감소 시 분비 증가
+┌ V1 receptor (blood vessel) → 2차전령으로 IP3, DAG → 혈관수축
+└ V2 receptor (collecting duct) → 2차전령으로 cAMP → 수분 재흡수
+- 표적세포 : kidney의 distal tubule & collecting duct , blood vessels
+- Urine 생성 감소 = urine 농축(항이뇨 호르몬), 체액보존에 중요한 호르몬.
+- Urea 재흡수 증가 (요소순환)
+3) Hypopituitarism의 Clinical features ま
+① Hormone specific features
+- GH deficiency : growth failure in children, no clinical effect in adults
+- Gonadotropin (LH, FSH) deficiency
+• 여성 : 월경 장애, 불임
+amenorrhea ま, breast atrophy, skin dryness, decreased vaginal secretions and libido
+※ amenorrhea는 infertility 상태이겠죠?
+• 남성 : 성기능저하, 불임, 이차성징소실
+testis atrophyま, loss of libido and potency decreased rate of growth of 2'ndary
+sexual hair, reduced muscular stength
+※ testis atrophy도 infertility 상태이겠죠?
+- TSH deficiency : hypothyroidism , 보통 나중에 생김
+cold intolerance, dry skin, pallorま , mental slowing,
+bradycardia, hoarseness, constipation
+- ACTH deficiency : lead to adrenal insufficiency , 보통 나중에 생김
+relative preseration of mineralocorticoid production
+weakness, malaise, postural hypotension, dehydration, cold intolerance, nausea, vomiting, severe hypothermia, depigmentation, axillary, pubic hair lossま
+→ stress에 대한 intolerance
+- Prolactin : absence of postpartum lactation
+※ 병변이 뇌하수체 후엽을 침범하면 polyuria, polydipsia 발생가능
+② General clinical features
+- skin : turgor 감소 , waxy (반질반질해짐)
+perioral and periorbital wrinkling - premature aging(늙어보임)
+- Nutrition : 양호 ま
+- Moderate anemia : 주로 Normochromic normocytic
+- Mental slowing, apathy, delusions, paranoid psychosis
+- Carbohydrate metabolism : 저혈당 경향 ま
+→ cortisol, growth hormone 둘다 insulin의 counterregulatory hormone이어서 혈당 상승작용
+4) Hypopituitarism의 Diagnosis
+① Evaluation of target-organ function
+- pituitary insufficiency의 생화학적 진단 : target hormone이 낮을 때 trophic hormone이 낮은지 확인
+- Biochemical diagnosis of pituitary insufficiency is made by demonstrating low levels of trophic hormones in the setting of low levels of target hormones.
+② Measurement of pituitary hormones
+- Provocative tests may be required. 19Pま
+thyroid는 constant하지만 diurnal variation을 보이는 GH, ACTH, cortisol은 체크시점에 따라 다르므로 target hormone만 체크해선 알 수 없다! hypothyroidism이 의심된다면 provocation test(유도검사)
+hyperthyroidism이 의심된다면 suppression test(억제검사)
+- ACTH reserve is most reliably assessed by measuring ACTH and cortisol levels during insulin-induced hypoglycemia
+- 저혈당을 유도하기 위한 인슐린 투여는 active CAD 또는 seizure disorder 환자에게 금기
+③ Dynamic pituitary function test (Cocktail test, Triple stimulation test) ま
+→ Pituitary gland를 자극하는 상위 호르몬들을 통해 자극함으로써 pituitary gland의 기능을 확인
+※ GHRH, CRH는 희귀의약품으로 검사에 이용하기 쉽지 않다. 특별한 경우가 아니면 아래의 3가지 이용
+i) Insulin stimulation - GH, ACTH, cortisol : dynamic variation을 보이는 hormone들!
+→ 가장 무식한 방법이라고 설명하심, 일부러 저혈당 만듦
+: insulin = 저혈당 = 배고프고, 손발 떨리고, 땀이 남
+→ Energy를 만들기 위해 : Shivering 등 → Epi, NE (수분 내) / Glucagon, GH, ACTH, Cortisol (30분 후)
+: insulin 주입 후, Counter regulatory hormone들이 제대로 반응하는지를 확인
+ii) TRH stimulation - TSH, Prolactin 18王Pま, 출제하셨다고 말씀
+→ TRH에 의해서 Prolactin 분비가 촉진
+: Hypothyroidism 시 → T3,T4 감소 → TSH, TRH 증가 → Hyperprolactinemia 동반 → amenorrhea
+(hyperprolactinemia의 원인으로 primary hypothyroidism)
+※ 이유는 모르겠지만 특이하므로 시험에 잘 나온다 하심. 특이한 경우이므로 외워둔다.
+iii) GnRH stimulation - LH, FSH
+⇨ 위의 세가지, Triple stimulation test (insulin, TRH, GnRH)를 써서 반응하는 호르몬을 볼 수 있다.
+<Triple stimulation test 정리>
+a. Insulin - GH, ACTH, Cortisol
+b. TRH - TSH, Prolactin
+c. GnRH - LH, FSH
+※ Quadraple stimulation test
+→ insulin을 쓸 수 없는 환자 (의식이 없는 환자같이 저혈당 유발 시 큰일 나는 환자)
+GHRH, CRH를 함께 쓰면 Insulin 쓴 효과를 볼 수 있다.
+cardiovascular damage가 심한 환자 (MI가 있다거나..)에게 사용하나 이런 경우는 거의 없다하심.
+a. GHRH stimulation - GH
+b. CRH stimulation - ACTH, cortisol
+c. TRH stimulation - TSH, Prolactin
+d. GnRH stimulation - LH, FSH
+※ a와 b는 insulin 대신 사용하나 약품이 비싸고 희귀해서 구하기 힘들다. 따라서 처음부터 이걸론 안함.
+5) Hypopituitarism의 Treatment
+① 기저원인을 치료
+② Hormone replacement : 대부분 target hormone 을 이용한다.19Pま ま
+(Target tissue는 주로 정상이고 trophic hormone은 비싸니까)
+but, kallman sd. 은 GnRH의 문제이기 때문에 trophic H.을 이용
+a) GH administration in children (not in adults), GRH in those with hypothalamic disease
+b) TSH deficiency : Thyroid hormone - Levothyroxine (0.1-0.2mg/day) 19Pま
+c) ACTH deficiency : glucocorticoid therapy19Pま
+- cortisone (25mg orally), hydrocortisone (20mg orally), prednisone (5 mg orally)
+- mineralocorticoid therapy 는 불필요 → prednisone으로 치료 가능하다. 18王Pま
+▪ Hypopituitarism에서 Mineralocorticoid action은 어느 정도 유지되기 때문
+▪ Primary adrenal insufficiency vs. Secondary adrenal insufficiency
+: Primary adrenal insufficiency의 경우에는 Mineralocorticoid therapy도 필요!!
+: Hypopituitarism = Secondary adrenal insufficiency --> Mineralocorticoid action은 어느 정도 유지
+▪ stress situation 에서는 dose 를 증가 시킨다
+d) LH & FSH deficiency
+- 환자가 fertility를 원하면 → gonadotropin치료 필요(HCG, HMG)
+- 성기능 발달, 유지 정도만 원하면 → Estrogen-progesterone combination : 월경 회복
+→ testosterone : libido, potency 회복
+e) ADH deficiency : desmopressin apply
+1. Parathyroid Hormone (PTH)
+Regulation of Calcium
+◦ Kidney : Calcium 배출 감소, 재흡수 증가
+◦ Intestine : Calcium 흡수 증가 (직접작용은 아니고 vitD 활성화 통해)
+◦ Bone : calcium 저장고; 필요할 때마다 Calcium 분해 증가
+=>Bone : Bone Remodeling ⇒ 이 과정에서 칼슘 분비 & 농도 유지 한다.
+oseteoclast가 bone resorption하여 혈중으로 칼슘 방출 →
+그 뒤를 이어 osteoblast가 bone formation을 진행
+⇒ 이 과정을 조절하는 호르몬이 PTH
+2. Regulation of PTH secretion
+Calcium sensing receptor
+기능 : Calcium 농도 인식하여 Parathyroid gland에서 negative feedback으로 PTH secretion,
+PTH gene transcription, Parathyroid cell proliferation을 억제. [칼슘대사에 관여]
+Calcitonin ⇒ Thyroid의 C-cell에서 분비, PTH의 counter regulator hormone
+Calcium sensing receptor가 존재하는 site 18pま
+Parathyroid gland
+Brain
+C-cell of Thyroid ⇒ Calcitonin 분비
+Kidney ⇒ PTH와는 별개로 calcium 재흡수 조절.
+#카테콜아민 계열 호르몬 (그냥 읽어보세요) 출처: 대한진단학회
+카테콜아민(catecholamine)은 부신수질(부신의 안쪽 부분)에서 생산되는 호르몬 그룹입니다. 부신은 작은 삼각형 모양의 기관으로 양 쪽 신장의 꼭대기에 위치합니다. 주된 카테콜아민은 도파민, 에피네프린(아드레날린), 및 노르에피네프린입니다. 이 호르몬들은 물리적 혹은 정서적 스트레스에 반응하여 혈류로 분비됩니다. 이들은 뇌에서 신경 자극을 전송하고, 에너지 생산을 위해 포도당과 지방산 유리를 증가시키고, 세기관지를 확장시키고, 동공을 확장시킨다. 노르에피네프린은 혈관을 수축시키고, 혈압을 올리며, 에피네프린은 심박과 대사를 증가시킨다. 이들의 작용이 완료된 후 호르몬은 비활성형 화합물로 대사됩니다. 도파민은 호모바닐린산(HVA)이 되고, 노르에피네프린은 노르메타네프린과 바닐릴만델산(VMA)으로 분해되며, 에피네프린은 메타네프린과 VMA가 됩니다. 호르몬과 이들의 대사물 모두 소변으로 배출됩니다. 정상적으로 카테콜아민과 이들의 대사물은 스트레스 도중과 직후에만 눈에 띄게 증가하는 양상으로 체내에서 소량이 오르락내리락하며 존재합니다.
+40
+54세 여성이 3개월 우측 편두통이 있었다. 자녀가 4명 있다. 뇌 MRI 검사 결과는 다음과 같다. 다음 중 옳은 검사법은?
+① 2시간 혈당경구유발 검사
+② 인슐린 유발 혈당저항검사
+③ 경과관찰
+④ overnight dexamethasone test
+⑤ 복합 뇌하수체 검사
+답 : ③
+empty sella syndrome에 해당하는 경우입니다. (뇌하수체 뇌졸증; pituitary apoplexy이 아닙니다.)
+이 경우에는 뇌하수체가 뇌하수체 안장(sella turcica)를 채우지 않아 그 사이를 CSF가 채우면서 발생하는 질환입니다. 다산부에서 호발되고 우연히 발견하는 경우가 많습니다.
+다행히 조직의 가장자리 둘레가 제 기능을 하고 있기 때문에 뇌하수체 기능은 정상입니다.
+따라서 경과관찰하는 것이 정답입니다.
+Ⅳ. Empty sella syndrome 'ま
+: primary는 우연히 찍었더니 sella가 비어있네
+secondary는 pituitary의 mass등의 문제로 수술하다가 발견
+① Pituitary가 sella turcica를 채우지 않으면 남은 공간을 CSF가 차지함.(subarachnoid space의 연장)
+∴ → “empty sella"
+② partial or totally empty sella : MRI에서 우연히 발견됨. Intracranial hypertension과 연관.
+③ 뇌하수체 기능은 정상 → 뇌하수체 조직의 가장자리 둘레는 functional 하다!
+④ CSF가 dural herniation을 채우면서 partial or totally empty sella가 진행하고 뇌하수체 종양은 infarction과 involution을 겪는다.
+⑤ 다산부에서 호발, 우연히 발견하는 경우가 많다.
+까맣게 보여서 비어있는 것처럼 보이지만 실제로는 CSF가 채우고 있다.
+▪ Treatments
+- No treatment other than reassurance is usually required for patients with a primary empty sella.
+→ 안 죽으니까 걱정 말라고 안심을 시켜준다.ま
+Ⅱ. Pituitary apoplexy(apoplexy = brain stroke) 드문 질환 18Pま
+① Acute intra-pituitary hemorrhagic vascular events로 뇌하수체와 주변 안장구조에 substantial damage를 일으킬 수 있다.
+② 위험요인 : preexisting adenoma / postpartum(Sheehan's syndrome) / diabetes / HTN /
+sickle cell anemia / acute shock
+③ 임신 시, 뇌하수체의 과증식 비대가 흔함 → hemorrhage & infarction 위험 증가
+④ 몇 안되는 endocrine emergency : 심한 저혈당, 저혈압, shock, CNS hemorrhage, death.
+⑤ 시력, 의식이 멀쩡한 환자는 high-dose glucocorticoids로 보존적 치료, 지켜본다
+시력, 의식 손상이 상당하면 긴급 감압술(surgical decompression) 필요
+⑥ apoplexy 후 hypopituitarism이 매우 흔함
+Ⅲ. Sheehan's syndrome ま 17ま,18,19Pま
+History가 중요. 분만시 출혈 control이 잘 안될 때. 2-30년 전 집에서 애기낳을 때나..
+① Pathophysiology - Postpartum hypopituitarism
+: 분만시 출혈로 인한 shock로 인해 pituitary에 허혈성 괴사가 옴.
+② 임신 중 pituitary는 비대해져 경색에 더 취약하게 됨
+(Sheehan의 원인이 shock로 인한 arteriolar spasm이라 여겨지는 이유)
+③ fail to lactate and show rapid mammary involution postpartum
+→ 분만 후 정상적인 힘과 생기가 돌아오지 않음
+→ 분만시 제거한 음모가 다시 자라지 않음
+→ 결국 hypothyroidism과 adrenal insufficiency가 뚜렷해짐
+but 모든 종류의 호르몬이상이 일어날 수 있다.
+→ 창백한 피부, 눈과 입가에 미세한 주름이 나타남.
+혈청 프로락틴 수치가 정상수치(대략 2~30ng/ml)보다 증가하였고 MRI소견상 Pituitary gland에 prolactinoma가 있는 것으로 생각됩니다. 따라서 prolactinoma에 의한 hyperprolactinemia 환자라고 생각되며 치료는 Bromocirptine 또는 Cabergoline입니다.
+3. Pituitary hyperfunction
+* Physiologically, hormone overproduction 은 feedback signals 의 변화에 의한다.
+.hyperprolactinemia in pregnancy
+.ACTH. TSH. Gonadotropin hypersecretion
+(gland의 기능저하로 인해 자극 호르몬의 생성이 증가)
+--- in primary hypofunction of the adrenal gland.
+primary hypofunction of the thyroid gland.
+primary hypofunction of the gonads.
+* Pathologic hyperfunction 의 경우
+.regulatory feedback mechanism 에 관계없이 pituitary hyperplasia or tumor 와 관련되어 올 수 있다.
+1) hyperprolactinemia
+①원인 (그냥 다 외우라고 하셨습니다.) 18Pま
+----------------------------------------------------------------------------------------------------------------------
+I. Physiologic hypersecretion
+Pregnancy, lactation, chest wall stimulation, sleep, stress
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk
+5. compression
+6. granuloma
+7. Rathke's cyst
+8. irradiation
+9. Trauma
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly - 30%에서, somatomammotrophs/ GH & PRL mixed type이 존재하기 때문
+IV. Systemic disorder
+CRF(chronic renal failure)- renal excretion이 감소->혈중농도 증가
+Cirrhosis - 대사가 잘 안돼서 ->혈중농도 증가
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)
+V. Drug-induced hypersecretion (외우긴하라시는데, 조합으로 문제내지는 않으신대요)
+1. Dopamine receptor blockers (대개 antipsychotic drug)
+- phenothiazine, butyrophenone, metoclopramide
+젊은 여자가 hyperprolactinemia, 생리x
+내원 시
+1) 가장 먼저 urine pregnancy test
+2) drug-medication history 조사
+(정신과약, 위장약, 피임약 등도 일으킬 수 있으므로 →약물이 원인인 경우가 많으므로 약물을 끊고 재검한다.)
+3) 반드시 thyroid function test할 것!! (계속 강조하심)
+2. Dopamine synthesis inhibitors - alpha-methyldopa
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist - cimetidine, ranitidine
+6. Imipramine - amitriptyline
+7. Serotonin-reuptake inhibitors - fluoxetine
+8. Calcium channel blockers - verapamil
+9. Hormones - estrogens, antiandrogens
+----------------------------------------------------------------------------------------------------------------------
+a. Hyperprolactinemia : m/c form of pituitary hyperfunction(남, 녀 모두에서)
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다.
+c. Prolactinoma : m/c type of functional pituitary adenomas
+- M:F ratio for microprolactinomas is 1:20, macroadenomas is 1:1 → 여자가 초기 진단율이 높아서임
+- Tumor size generally correlates directly with PRL concentrations values
+- >250 g/L usually are associated with macroadenomas
+- Usually appearing during the reproductive years causing galactorrhea & amenorrhea
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma
+- 5%정도의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+② Clinical Features
+▪ Amenorrhea or menstrual irregularity.
+a) inhibition by prolactin of hypothalamic LHRH production and release
+b) direct effects of prolactin on the ovaries - progesterone formation에 direct inhibitory effect
+▪ Galactorrhea → direct result of prolactin excess, 80%의 여성 환자에서 나타남
+a) may vary in color and consistency (transparent, milky, or bloody) and arise either unilaterally or bilaterally
+b)bloody discharges있을 때 Mammography or ultrasound(particularly from a single nipple), which may be caused by breast cancer.
+▪ Infertility
+a) Loss of potency and libido, with low testosterone levels → in male
+b) women with amenorrhea -- 10-40% 에서 hyperprolactinemia
+c) 1/3 of women with amenorrhea and galactorrhea have prolactin secreting pituitary tumor
+(여자는 증상이 확실하지만 남자는 불분명하므로 여자는 mass가 작을 때, 남자는 커졌을 때 발견됨.)
+▪ Headache, visual field defect (size가 커진 경우)
+③ Diagnosis (간단! PRL level만 측정해보면 됨)
+- Serum prolactin levels
+a) Male< 15ng/ml, Female < 20ng/ml. (대충 2-30정도라고 말씀하심)
+b) Higher than 200 ng/ml strongly suggests prolactinoma but PRL levels <100 g/L may be caused by microadenomas, other sellar lesions that decrease dopamine inhibition, or nonneoplastic causes of hyperprolactinemia. → MRI should be performed in all patients with hyperprolactinemia.
+(Hx.가 명확하지 않을 때 하래요 adenoma 말고 봤던 원인들은 100미만인 경우가 多)
+- Diagnostic imaging (읽고 끝)
+a) Skull X-ray
+b) CT scanning with injection of contrast medium
+c) MRI (Magnetic Resonance Imaging)
+④ Therapy ’prolactinoma로 인한 hyperprolactinemia의 치료는 medical therapy가 TOC임‘ 시험에 내셨대요! 18Pま
+▪ 수술은 특별한 경우가 아니면 안한다. micro든 macro든 대부분 약물 치료
+- Not all patients with microprolactinomas need therapy
+;5%만 macroadenoma로 progress하기 때문,
+LH, FSH저하로 인해 estrogen감소->골다공증 위험 등에선 치료해야함.
+- Most patients with macroprolactinomas require therapy
+a) Medical therapy (TOC) -Dopamine agonist
+- suppress PRL secretion and synthesis as well as lactotrope cell proliferation
+17ま· Bromocriptine 18Pま: effect 는 usually not permanent (사용중엔 피임해야함)
+- short-acting->preferred when pregnancy is desired(임신이 되면 바로 중단하여 약효를 없앨 수 있기 때문)
+- GI trrouble이 심함. snack이랑 먹고 자고, 하면 낫다고 합니다.
+· Cabergoline(부작용도 적고, 1주에 한번 쓰면 되니 편하지만 비싸서 잘 안쓰인다.)
+- long-acting dopamine agonist with high D2 receptor affinity
+- bromocriptine에 잘 안 듣는 경우, side-effect로 위장장애가 심해 잘 못 먹는 경우에 사용.
+b) Surgery
+- medical therapy가 효과가 없는 경우 / invasion이 심한 경우 only
+⑤ Pregnancy
+- The pituitary increases in size during pregnancy,
+- About 5% of microadenomas significantly increase in size, but 15 - 30% of macroadenomas grow during pregnancy.
+- For women taking bromocriptine who desire pregnancy, mechanical contraception should be used.
+- When pregnancy is confirmed, bromocriptine should be discontinued and PRL levels followed serially, especially if headaches or visual symptoms occur.
+(임신이 되면 약은 바로 끊고 PRL level보면서 지켜봐야하는데, visual test등을 통해 monitor. 시야가 손상된다거나 증상 심해지면 임신시라도 수술, 그렇지 않다면 임신 끝날 때 까지 지켜봄)
+- For women harboring macroadenomas, regular visual field testing is recommend, and the drug should be reinstituted if tumor growth is apparent
+- Surgical decompression may be indicated if vision is threatened.
+- Patients should be advised of potential unknown deleterious effects and the risk of tumor growth during pregnancy.
+- Because carbegoline is long-acting with a high D2-receptor affinity, it is not recommended for use in women when fertility is desired.
+<2017년도 기출>
+26
+42세 여자 생리불순이 생겨버림 애3명 더 이상 임신계획 없음
+fT4 정상
+TSH 정상
+FSH 정상
+LH 정상
+에스트라디올 정상
+프로락틴 수치만 증가
+① 경과관찰
+② bromocriptine
+③ cogarelin
+④ somatostatin
+⑤ pituitary TSA
+정답: 1/ 3번 (Cabergoline으로 추정)
+굳이 임신계획이 없다는 지문을 준 것으로 보아 3번 보기가 Cabergoline이지 않았을까 싶습니다.
+Bromocriptine과 Cabergoline 두 약제 모두 dopamine d2 receptor agonist입니다.
+Bromocriptine과 Cabergoline이 둘 다 보기라고 생각하고 답을 생각해보았습니다.
+Bromocriptine은 반감기가 짧고 short-acting이라 "임신 계획"이 있을 때 쓰는데, 임신을 원할 때나 임신이 된 경우 끊으면 약효가 금방 사라지기 때문에 "임신 계획"이 있을 때 선호되는 약입니다.
+반대로 Carbegoline은 부작용도 적고, 1주에 한번 쓸 만큼 long-acting이라 향후 “임신 계획”이 없다는 문제 조건에서는 Carbegoline이 더 선호될 것 같아요. 퍼시픽에서도 first line으로 두 약제를 소개한 만큼 임신계획이 없다는 점에 초점을 맞춰야 할 것 같습니다. Carbegoline이 비싸서 안 쓴다는 말씀은 올해 안하셨습니다.
+hyperprolactinemia의 TOC가 수술이 아닌 Medical therapy라는 점을 무려 6번이나 말씀하시면서 강조하셨습니다. (이렇게 좋은 교수가 어디 있냐며...) 아래 관련내용에 Therapy 부분 올해 학습부 내용으로 교체하였습니다. 역대 왕마는 Bromocriptine이지만 차이점 잘 기억해주세요.
+<2016년도 기출> (2015년, 2014년도 기출 동일)
+6
+26세 여자 환자가 3개월 전부터 발생한 amenorrhea를 주소로 내원하였다. 환자는 내원 4개월 전부터 위궤양으로 진단받고 위장약을 꾸준하게 복용 중이었으며 증상은 최근 많이 호전되었다고 한다. 내원 시 소변 검사 상 임신반응은 음성이었으며 혈청 prolactin은 210ng/ml로 측정되었다. 그 외 간기능, 갑상선기능 등은 모두 정상이었다. 본 환자에서 다음으로 시행할 조치는?
+① 약물이 원인일 가능성이 높아 약물을 끊게 한 뒤 다시 재검한다.
+② 뇌하수체 MRI를 찍는다.
+③ 뇌하수체 기능검사를 시행한다.
+④ 혈청 IGF-1을 측정하고 확진을 위해 경구 당부하 검사를 시행한다.
+⑤ Bromocriptine을 투여하여 증상의 개선유무를 확인한다.
+[정답] : ①
+2017
+25
+55세 여자환자로 내원 6일전부터 상복부 동통, 구토, 설사 있었으며 점점 무기력 해지고, 잠만 자며, 자극에 대한 반응 떨어지는 경향 보여 본원 응급실을 통해 입원하였다. 환자는 29세 때 임신 9개월 경 첫아이 출산 하면서 다량의 출혈이 있었고, 약 한달간 기운 없어 거동 못한 과거력이 있으며, 그 후 액모, 치모 소실되면서 무월경이 지속되었다고 한다. 다음 중 해당하는 그래프는?
+[출처] 2번 학습부 / 김상용 교수님 / 김지수 ()
+[풀이] 역대 빈출되었던 지문을 역시 빈출되었던 그래프와 연관지어 출제하셨습니다. Sheehan's syndrome의 메커니즘을 알고 있어야 풀 수 있습니다. Sheehan's syndrome은 정상 임신 시 pituitary gland가 1~1.2cm정도로 커지게 되는데 이때 blood supply가 잘 이루어지지 않게 되어 ischemic damage를 입고 오는 증후군입니다. Pituitary gland 기능저하로 GnRH가 부족하여 불임이 오는 것이니 ⓸가 정답입니다.
+[관련내용]
+Sheehan's syndromeまPまPま (17-국가고시에 항상 잘 나오는 case라고 하셨습니다!)
+- Postpartum hypopituitarism resulting from ischemic necrosis of the pituitary, which is caused by shock from blood loss sustained at the time of delivery.
+※ 정상적 임신 시 pituitary gl.가 1~1.2cm정도로 커지게 되는데, 분만 시에 shock등에 의해 pituitary에 blood supply가 잘 이루어지지 않게 되면 ischemia가 오기 쉽다.
+※ 10~20년 전이 지나도록 모르는 경우가 많았으나 최근에는 산후관리가 잘 되어서 많이 줄어들었다.
+- The pituitary in pregnancy is enlarged and more vulnerable to infarction, which Sheehan believed to be caused by arteriolar spasm from the shock.
+- These women fail to lactate and show rapid mammary involution postpartum: they also do not resume menstruation.
+→ Normal strength and vigor are not regained after the delivery (예전만큼 힘이 안남)
+→ The pubic hair shaved for the delivery does not regrow. (빠진 체모가 다시 안남)
+→ Hypothyroidism and adrenal insufficiency usually become manifest eventually, but all variations of hormonal loss may occur.
+→ The skin is waxy, and fine wrinkles appear about the eyes and mouth. (건조해지고 일찍 늙음)
+▶ 특징
+- 마지막 아이를 출산할 때 blood control이 잘 안 되는 경우 발병
+- Lactation X / Menstruation 재개 X / mammary gl. 퇴화
+→ 원래는 분만 6주 후 쯤 재개 / 회복도 잘 안됨
+- 초기에는 Hypothyroidism으로 오진되는 경우도 많다.
+<※ Hypopituitarism - case 문제 (13, 15, 16, 17년도 수업)>
+History 잘 알아두자!! - Sheehan's syndrome의 전형적인 예
+"57세 여자 환자로 내원 6일전부터 상복부 동통, 구토, 설사 있어, 개인 의원에서 3일 정도 치료 받으면서 지내던 중 점점 무기력 해지고, 잠만 자며, 자극에 대한 반응 떨어지는 경향 보여 본원 응급실 통해 입원. 환자는 29세 때 임신 9개월 경 첫 아이 출산 하면서 다량의 출혈이 있었고, 약 한달 간 기운 없어 거동 못한 과거력 있으며, 그 후 액모, 치모 소실되면서 무월경 지속됨. 이 후에도 수차례 전신 쇠약으로 치료 받은 경력 있음.“
+다른 이상 징후
+1) Physical examination : reduced skin tugor (습도↓로 매끈매끈해짐)
+2) Neurologic examination :　DTRs 약간 감소
+Impressions
+Dehydration d/t Acute Gastroenteritis
+History 상 Sheehan's syndrome이 강력하게 의심되므로 관련된 검사
+Biochemical finding
+Cholesterol 약간 증가
+Serum Na = 104 --> Hyponatremia / Urine Na는 정상(serum Na 130~145가 정상)
+Pituitary function test (Combined pituitary stimulation test) 자극에도 반응하지 않음
+→ 따라서, Hypopituitarism으로 생각해볼 수 있다.
+Pituitary Infarction --> Sheehan's syndrome
+26
+42세 여자 생리불순이 생겨버림 애3명 더 이상 임신계획 없음
+fT4 정상
+TSH 정상
+FSH 정상
+LH 정상
+에스트라디올 정상
+프로락틴 수치만 증가
+⓵ 경과관찰
+⓶ bromocriptine
+⓷ cogarelin
+⓸ somatostatin
+⓹ pituitary TSA
+정답: ⓶
+[출처] 2번 학습부 / 김상용 교수님 / 김지수 ()
+[풀이] 뇌하수체에서 분비되는 다른 호르몬의 농도는 정상이고 프로락틴 농도만 증가해있습니다. 프로락틴의 분비는 도파민에 의해 억제되므로 dopamine agonist로 작용하는 bromocriptine을 쓰면 됩니다. 다만 bromocriptine을 사용하기 위해서는 피임을 해야 하는데 마침 임신계획도 없다고 하네요. 보기 ⓷의 cogarelin은 무슨 약인지 찾지 못했습니다. 아시는 분은 제보 부탁드립니다.
+[관련내용]
+Hyperprolactinemia
+① Etiology 17- 그냥 다 외우라고 하셨습니다. 중요하다고 하셨습니다.
+I. Physiologic hypersecretion
+まPregnancy, lactation, sleep, stress
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk compression
+5. Rathke's cyst
+6. trauma
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly - 30%에서, somatomammotrophs/ GH & PRL mixed type이 존재하기 때문
+IV. Systemic disorder Pま
+CRF, Hypothyroidism - TRH에 의해 PRL 분비 증가 Pま, Cirrhosis - PRL 대사가 안 되서
+V. Drug-induced hypersecretion Pま (17- 약들 강조하셨고, 다 외우라고 하셨습니다!! )
+1. Dopamine receptor blockers - phenothiazine, butyrophenone, metoclopramide
+2. Dopamine synthesis inhibitors - alpha-methyldopa
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist - cimetidine, ranitidine
+6. Imipramine - amitriptyline
+7. Serotonin-reuptake inhibitors - fluoxetine
+8. Calcium channel blockers - verapamil
+9. Hormones - estrogens, antiandrogens
+a. Hyperprolactinemia : m/c form of pituitary hyperfunction Pま
+b. Pituitary tumor 중에서는 nonfunctioning tumor가 가장 많다. Pま
+c. Prolactinoma : m/c type of functional pituitary adenomas
+- M:F ratio for microprolactinomas is 1:20, macroadenomas is 1:1
+→ 여자가 초기 진단율이 높아서임
+- Tumor size generally correlates directly with PRL concentrations values
+- >250 g/L usually are associated with macroadenomas
+- Usually appearing during the reproductive years causing galactorrhea & amenorrhea ま
+- 초경이 오기 전, menopause가 온 후에는 증상을 볼 수 없어 알기 힘들다.
+- 대부분 1cm 미만의 microadenoma
+- 약 5%의 microadenoma만 macroadenoma로 진행 → microadenoma는 그냥 두는 경우가 많다.
+(가만히 놔둬도 30%는 저절로 없어짐)
+④ Therapy
+▪ 수술은 특별한 경우가 아니면 안한다. micro든 macro든 대부분 약물 치료(종양인데 약물치료. 독특함.)
+- Not all patients with microprolactinomas need therapy
+- Most patients with macroprolactinomas require therapy
+a) Medical therapy (TOC) Pま - 심한 Galactorrhea, 임신을 해야 하는 경우
+- suppress PRL secretion and synthesis as well as lactotrope cell proliferation
+→ Bromocriptine(dopamine agonist) : effect 는 usually not permanent Pま
+- Because it is short-acting, the drug is preferred when pregnancy is desired
+- dopamin level을 올려주기 때문에 prolactin의 level이 내려간다.
+- bromocriptine을 사용하기 위해서는 피임을 해야 한다.
+- 적은 양부터 천천히 증량해야 한다.
+→ Cabergoline(부작용도 적고, 2주에 한번 쓰면 되니 편하지만 비싸서 잘 안 쓰인다.)
+- long-acting dopamine agonist with high D2 receptor affinity
+- bromocriptine에 잘 안 듣는 경우, side-effect로 위장장애가 심해 잘 못 먹는 경우에 사용.
+b) Surgery
+- medical therapy가 효과가 없는 경우 / invasion이 심한 경우 only
+⑤ Pregnancy
+- When pregnancy is confirmed, bromocriptine should be discontinued and PRL levels followed serially, especially if headaches or visual symptoms occur. Pま
+(시야가 손상된다거나 증상 심해지면 임신시라도 수술. 그렇지 않다면 임신 끝날 때까지 지켜봄)
+27
+다음 학습부
+53세 남자환자가 최근 얼굴모습이 변하고 신발이 커짐을 주소로 내원하였다. 환자는 특별한 증세없이 지내던 중 최근 오랜만에 만난 친구들에게 얼굴이 변했다라는 소리를 들었으며 해마다 손발의 크기가 커져 신발과 장갑 등을 새로 구입하고는 하였다. 본 환자에서 의심되는 질환을 진단하기 위한 선별검사와 확진검사를 알맞게 짝지은 것은?
+⓵ serum growth hormone – 75g oral GTT (glucose tolerance test)
+⓶ serum growth hormone – serum IGF-1
+⓷ serum IGF-1 – 75g oral GTT
+⓸ serum IGF-1 – GHRH stimulation test
+⓹ 75g oral GTT – GHRH stimulation test
+정답: ⓷
+[출처] 2번 학습부 / 김상용 교수님 / 김지수 ()
+[풀이] 얼굴이 변했다는 말을 듣고, 손과 발의 크기가 커지는 등의 증상으로 보아하니 환자는 Growth Hormone 과다 분비에 의한 Acromegaly 증세가 나타난 것으로 해석이 됩니다.
+따라서 선별검사를 위해 혈중 GH level을 측정하나 GH level는 일중 변동이 매우 심하기 때문에 IGF-1로 대신해서 측정을 하게 됩니다. (serum IGF-1 level 측정)
+이에 대한 확진 검사로는 Oral glucose tolerance test를 이용하게 됩니다.
+[관련내용]
+Growth Hormone Hypersecretion
+▶ Gigantism → epiphyseal (성장판) closure 전 GH excess
+▶ Acromegaly → epiphyseal closure 후 GH excess
+① Etiology
+- 원인은 대부분 Pituitary adenoma(98%)
+② Clinical features
+- 같이 생활하는 사람들은 변화를 관찰하기 힘들다. 오랜만에 본 친구가 ‘얼굴이 좀 변했네?’하면 의심
+a) Children : increased linear growth of long bones - Gigantism
+b) Adult : soft tissue growth and bone enlargement
+- 주로 튀어나와 있는 부분 : 말단부분, 광대뼈, 턱뼈 등
+④ Metabolic changes
+a) decreased glucose tolerance (anti-insulin action of GH) ま - 인슐린 저항성 당뇨
+- overt diabetes - 25% (대게 20%이상이라고 생각하면 된다고 하심)
+- Most patients - abnormal glucose tolerance (내당능장애)
+b) Hyperprolactinemia ( galactorrhea, amenorrhea, libido감소 )
+- intrinsic lactogenic properties of GH
+- mixed adenoma producing both GH and prolactin
+- tumor가 pituitary stalk compression
+※ hyperprolactinemia 동반 시 수술 필요ま
+c) Hyperphosphatemia & Hypercalciuria
+※ acromegaly, gigantism 환자는 cardiovascular disease로 go to heaven하는 경우가 많다하심.
+⑤ Diagnosis ( 17- screening test 시험에 잘 나온다고 강조하셨습니다!!)
+- GH levels : 측정하는 시간에 따라 큰 차이를 보인다.
+a) useful screening measure → serum IGF-I level
+b) confirm test - Oral glucose tolerance tests (=oral GTT)
+c) Due to the pulsatility of GH secretion, measurement of a single random GH level is not useful for the diagnosis or exclusion of acromegaly and does not correlate with disease severity
+- Radiologic investigation - MRI 등
+※ Prolactinoma : 주로 microadenoma 16ま
+※ Acromegaly : 주로 macroadenoma → 천천히 진행되서 본인도 모르는 사이에 커짐.
+⑥ Therapy
+- 목적 : GH level 정상화, Tumor size 를 감소, Normal pituitary function 유지
+수술 시 soft tissue swelling : 바로 좋아짐.
+GH level : 1시간 내 좋아짐.
+IGF-1 level : 3~4일 내 좋아짐. 16ま
+- 첫 번째 치료가 수술! 그러나 완벽하게 긁어내기 쉽지 않게 때문에 adjuvant를 사용
+- Somatostatin analogues : Lowers GH levels
+※ long acting somatostatin analogue : Octreotide and lanreotide
+<기출문제> 2016
+1
+Sheehan SD에 대한 설명. 문제 및 보기 미복원. 틀린 것은?
+① 임신을 원할 시에 FSH, LH를 투여
+② 갑상선 자극호르몬이 갑상선 호르몬보다 효과가 좋다
+③ Mineralocorticoid는 투여할 필요가 없다
+④ hCG...
+⑤ 에스트로겐, 프로게스테론
+[정답] : ②번
+[출처] 8월 30일 15학번 24번 학습부 / 김상용 교수님/ 복원자: 우재연 ()
+[풀이] 2014년도 기출 24번 문제와 유사
+18‘Hormone replacement therapy는 target hormone을 이용
+Sheehan's syndrome 환자에 대한 설명으로, 이에 대한 treatment를 물어보는 문제였던 것으로 기억합니다.
+< Treatment >
+① Underlying causes of patient's pituitary insufficiency 치료
+② Hormone replacement : 대부분 target hormone 을 이용한다.
+a) GH administration in children (not in adults), GRH in those with hypothalamic disease
+b) TSH deficiency : Thyroid hormone - Levothyroxine (0.1-0.2mg/day) → ②번 보기
+c) ACTH deficiency : glucocorticoid therapy
+- cortisone (25mg orally), hydrocortisone (20mg orally), prednisone (5 mg orally)
+- mineralocorticoid therapy 는 불필요 → prednisone으로 치료 가능하다. → ③번 보기
+▪ Hypopituitarism에서 Mineralocorticoid action은 어느 정도 유지되기 때문
+▪ Primary adrenal insufficiency vs. Secondary adrenal insufficiency
+: Primary adrenal insufficiency --> Mineralocorticoid action도 많이 깨짐.
+: Hypopituitarism = Secondary adrenal insufficiency --> Mineralocorticoid action은 어느 정도 유지
+▪ stress situation 에서는 dose 를 증가 시킨다
+d) LH & FSH deficiency
+- If the patient desires fertility → therapy with Gonadotropins is required (HCG, HMG)→ ①,④번 보기
+- If it is desired only to develop & maintain sexual maturation
+→ Estrogen-progesterone combination-restore menstruation → ⑤번 보기
+→ Testosterone-restore libido & potency
+틀린 것을 고르라는 문제였던 것으로 기억하는데, 그렇다면 답은 2번이 되겠습니다. Hormone replacement therapy는 target hormone을 이용하므로, ‘갑상선자극호르몬보다 갑상선호르몬이 더 효과가 좋다’가 맞겠습니다.
+2
+다음 학습부
+53세 남자환자가 최근 얼굴모습이 변하고 신발이 커짐을 주소로 내원하였다. 환자는 특별한 증세 없이 지내던 중 최근 오랜만에 만난 친지들에게 얼굴이 변했다는 소리를 들었으며 해마다 손발의 크기가 커져 신발과 장갑 등을 새로 구입하고는 하였다. 옳은 것은?
+① 본 환자에서 아침 공복 시 혈중 성장호르몬 농도를 측정하는 것이 선별검사로 적당하다.
+② 외부적으로 손발이 커질 뿐 내부 장기의 크기증가는 관찰되지 않는다.
+③ 대부분 환자에서 당뇨병이 발생하며 수술 이후 호전되는 양상을 보인다.
+④ 75g 경구 포도당 부하 검사 상 성장호르몬이 억제되지 않는 양상을 보인다.
+⑤ 고프로락틴혈증이 동반되는 경우 수술보다는 약물치료가 우선시된다.
+[정답] : ④번
+[출처] 08월 30일 15학번 2번 학습부 / 김상용 교수님/ 복원자: 우재연 ()
+[풀이] 2015년도 23번문제와 동일
+① 본 환자에서 아침 공복 시 혈중 성장호르몬 농도를 측정하는 것이 선별검사로 적당하다.(X)
+‘Due to the pulsatility of GH secretion, measurement of a single random GH level is not useful for the diagnosis or exclusion of acromegaly and does not correlate with disease severity’
+⇒GH는 선별검사로 적당하지 않다!
+② 외부적으로 손발이 커질 뿐 내부 장기의 크기증가는 관찰되지 않는다.(X)
+→내부장기의 크기증가도 관찰된다!
+③ 대부분 환자에서 당뇨병이 발생하며 수술 이후 호전되는 양상을 보인다.(X)
+→20퍼센트에서 당뇨병 발생
+④ 75g 경구 포도당 부하 검사 상 성장호르몬이 억제되지 않는 양상을 보인다.(O)
+→oral clucose tolerence tests는 확진검사, oral glucose load(75g)후 1~2시간 내에 GH suppression(<1ug/L) 안됨.
+⑤ 고프로락틴혈증이 동반되는 경우 수술보다는 약물치료가 우선시된다.(X)
+→고프로락틴 혈증이 동반되는 경우, intrinsic lactogenic properties of GH 때문이거나, mixed adenoma producing both GH and prolactin, tumor가 pituitary stalk compression 등 이다. 첫 번째 치료는 수술.
+3
+다음 학습부
+acromegaly 사진, 옳은 것은?
+① 거대 종양의 경우 수술보다 소마토스타틴 유사체를 사용하는 것이 낫다.
+② 남성의 경우 1cm 이상의 거대 종양이 생기고, 여성의 경우 1cm 미만의 종양이 많다.
+③ 종양 크기에 비례해서 성장 호르몬이 증가한다.
+④ 대부분의 경우 당뇨병이 생기므로 관리해야 한다.
+⑤ 종양을 제거하면 성장 호르몬 수치가 수시간 이내에 정상으로 돌아온다.
+[정답] : ④ 수정→ ⑤번
+[출처] 08월 30일 15학번 2번 학습부 / 김상용 교수님/ 복원자 : 심기원 ()
+[풀이]
+Acromegaly는 epiphyseal closure 후 나타나는 GH의 과다분비이다.
+① 틀림. 첫 번째 therapy는 수술이다.
+- None is perfect
+- Surgery is the preferred primary treatment for GH-secreting microadenomas
+→ 첫 번째 치료가 수술! 그 러나 완벽하게 긁어내기 쉽지 않게 때문에 adjuvant를 사용
+- The high frequency of GH hypersecretion after macroadenoma resection usually necessitates adjuvant or primary medical therapy for these larger tumors.
+- Somatostatin analogues : Lowers GH levels
+→ 가장 효과적인 adjuvant therapy(residual tumor 줄이기 위함)
+② 틀림. acromegaly는 주로 macroadenoma(천천히 진행되서 본인도 모르는 사이에 커짐)
+③ 틀림. PRL의 경우 종양의 크기과 PRL concentration이 연관되어 있습니다.
+Diagnosis
+- GH levels : 측정하는 시간에 따라 큰 차이를 보인다.
+a) useful screening measure: serum IGF-I level (GH의 자극을 받아 liver에서 2차적으로 생성되는 성장인자. constant하여 측정 유용.
+b) confirm test: Oral glucose tolerance tests(경구로 glc먹으면 GH이 감소 되는지 확인)
+c) Due to the pulsatility of GH secretion, measurement of a single random GH level is not useful for the diagnosis or exclusion of acromegaly and does not correlate with disease severity
+종양 크기에 비례하여 성장 호르몬이 증가하지는 않을 것 같아요..
+④ metabolic change중에 decreased glucose torlerance(anti-insulin action of GH)
+- overt diabetes: 25%
+- most patients: abnormal glucose tolerance(내당능장애)
+(17 추가설명 : 성장호르몬 증가로 인한 내당능장애로 인한 혈당증가는 대부분의 환자가 겪지만, 명백한 당뇨병(overt diabetes)은 25%정도 발병한다. 그러므로 대부분이 당뇨병이 생긴다는 틀린 지문)
+⑤ 맞는 설명
+(17추가 설명: 강의시간에 교수님께서‘GH level은 한시간내, 몇시간내로 좋아진다’ 라고 언급하심)
+- soft tissue swelling: 바로 좋아짐
+- GH level: 1시간 내/ 몇시간 이내로 좋아짐
+- IGH-1 level: 3~4일 내 좋아짐
+4
+방사선 조사로 인해 뇌하수체 기능이 감소한 경우 초래되는 결과는?
+① 혈중 칼슘농도 저하로 인한 근경련
+② prolactin의 분비 증가
+③ 기초대사량 중증도 상승
+④ 스트레스에 대한 대처 반응 파괴
+⑤ 혈중내 과도한 Na+농도 저하
+[정답] : ④번
+[출처] 08월 30일 15학번 2번 학습부 / 김상용 교수님/ 복원자 : 정청강 ()
+[풀이] Hypopituitarism
+d) ACTH deficiency : lead to adrenal insufficiency
+- weakness, malaise, postural hypotension, dehydration, cold intolerance, nausea, vomiting, severe hypothermia, depigmentation, axillary, pubic hair loss
+→ stress에 대한 intolerance-④
+2) Clinical features
+① Hormone specific features
+a) GH deficiency : growth failure in children, no clinical effect in adults
+b) Gonadotropin (LH, FSH) deficiency
+- In women : amenorrhea
+, breast atrophy, skin dryness, decreased vaginal secretions and libido
+※ amenorrhea는 infertility 상태이겠죠?
+- In males : testis atrophy
+, loss of libido and potency decreased rate of growth of 2'ndary sexual hair, reduced muscular stength ※ testis atrophy도 infertility 상태이겠죠?
+c) TSH deficiency : hypothyroidism
+- cold intolerance, dry skin, pallor
+, mental slowing, bradycardia, hoarseness, constipation
+d) ACTH deficiency : lead to adrenal insufficiency
+- weakness, malaise, postural hypotension, dehydration, cold intolerance, nausea, vomiting, severe hypothermia, depigmentation, axillary, pubic hair loss
+→ stress에 대한 intolerance-④
+e) Prolactin : absence of postpartum lactation
+② General clinical features
+a) skin : turgor 감소 , waxy (반질반질해짐) perioral and periorbital wrinkling - premature aging
+b) Nutrition : 양호
+c) Moderate anemia : 주로 Normochromic normocytic
+d) Mental slowing, apathy, delusions, paranoid psychosis
+e) Carbohydrate metabolism : 저혈당 경향
+6
+26세 여자 환자가 3개월 전부터 발생한 amenorrhea를 주소로 내원하였다. 환자는 내원 4개월 전부터 위궤양으로 진단받고 위장약을 꾸준하게 복용 중이었으며 증상은 최근 많이 호전되었다고 한다. 내원 시 소변 검사 상 임신반응은 음성이었으며 혈청 prolactin은 210ng/ml로 측정되었다. 그 외 간기능, 갑상선기능 등은 모두 정상이었다. 본 환자에서 다음으로 시행할 조치는?
+① 약물이 원인일 가능성이 높아 약물을 끊게 한 뒤 다시 재검한다.
+② 뇌하수체 MRI를 찍는다.
+③ 뇌하수체 기능검사를 시행한다.
+④ 혈청 IGF-1을 측정하고 확진을 위해 경구 당부하 검사를 시행한다.
+⑤ Bromocriptine을 투여하여 증상의 개선유무를 확인한다.
+[정답] : ①번->25초)②
+[출처] 08월 30일 15학번 2번 학습부 / 김상용 교수님/ 복원자 : 정청강 ()
+[풀이] 14년 기출과 동일, 15년도 22번과 동일
+가임기 여성의 amenorrhea의 주소를 보았을 때, hyperprolactinemia가 의심되는 환자입니다. 가임기 여성이기 때문에 가장 먼저 임신 검사부터 하였고, 여기서 음성, 이외의 간 기능 및 갑상선기능이 모두 정상이었습니다. 다른 원인이 무엇이 있나 찾아보면 환자가 4개월 전부터 위궤양으로 진단 받아 위장약을 꾸준히 복용해왔다는 실마리가 있습니다
+hyperprolactinemia의 원인으로는
+I. Physiologic hypersecretion
+Pregnancy, lactation, sleep, stress
+II. Hypothalamic-pituitary stalk damage - 다른 호르몬은 감소, but PRL은 증가
+1. Tumor
+2. Empty sella
+3. Lymphocytic hypophysitis
+4. Adenoma with stalk compression
+5. Rathke's cyst
+6. trauma
+III. Pituitary hypersecretion
+1. Prolactinoma
+2. Acromegaly - 30%에서, somatomammotrophs/ GH & PRL mixed type이 존재하기 때문
+IV. Systemic disorder
+CRF,
+Hypothyroidism - TRH 증가에 의해 PRL 분비 증가 (이유는 아직 모름)
+Cirrhosis - PRL 대사가 잘 안되서
+V. Drug-induced hypersecretion
+1. Dopamine receptor blockers
+- phenothiazine, butyrophenone, metoclopramide
+2. Dopamine synthesis inhibitors - alpha-methyldopa
+3. Catecholamine depletors - reserpine
+4. Opiates
+5. H2 antagonist - cimetidine, ranitidine
+6. Imipramine - amitriptyline
+7. Serotonin-reuptake inhibitors - fluoxetine
+8. Calcium channel blockers - verapamil
+9. Hormones - estrogens, antiandrogens
+본 환자는 위궤양 치료 중이었고 위의 Drug-induced hypersecretion 항목 중에 H2 antagonist가 보입니다. 환자는 약제에 의한 hyperprolactinemia가 온 것으로 보이니, 당장 약을 끊어서 증상이 호전되는지 확인을 해야겠습니다. 위 표는 교수님이 모두다 외워야한다고 강조하신 왕피마이므로 잘 봐둡시다.
+7
+55세 여자환자로 내원 6일전부터 상복부 동통, 구토, 설사 있었으며 점점 무기력 해지고, 잠만 자며, 자극에 대한 반응 떨어지는 경향 보여 본원 응급실을 통해 입원하였다. 환자는 29세 때 임신 9개월 경 첫아이 출산 하면서 다량의 출혈이 있었고, 약 한달간 기운 없어 거동 못한 과거력이 있으며, 그 후 액모, 치모 소실되면서 무월경이 지속되었다고 한다. 이 환자에 대한 설명 중 틀린 것은?
+① 출산시 출혈로 인한 뇌하수체의 허혈성괴사에 의해 발생한다.
+② 성인에게도 성장호르몬 투여해야한다.
+③ 대부분 target hormone을 치료에 이용한다.
+④ 임신을 원할 시 gonadotropin으로 배란을 유도할 수 있다.
+⑤ glucocorticoid와 함께 mineralocorticoid의 보충이 반드시 필요하다.
+[정답] : ⑤번 → 수정 ②,⑤
+[출처] 8월 31일 2번 15학번 학습부/김상용 교수님/ 복원자: 김수현
+[풀이] 18‘ 번 선지는 일반적인 H Therapy의 설명으로 봐야할 것 같습니다.
+환자는 전형적인 Sheehan's syndrome의 원인이 되는 사건을 겪고 임상 증상을 보이고 있습니다. Sheehan's syndrome은 정상적 임신 시 pituitary gl.가 1~1.2cm정도로 커지게 되는데 이 때, blood supply가 잘 이루어지지 않게 되어 ischemic damage입고 오는 증후군입니다.
+특징을 보시면,
+- 마지막 아이를 출산할 때 blood control이 잘 안 되는 경우 발병
+- Lactation X / Menstruation 재개 X / mammary gl. 퇴화
+→ 원래는 분만 6주 후 쯤 재개 / 회복도 잘 안됨
+- 초기에는 Hypothyroidism으로 오진되는 경우도 많다.
+환자가 가진 증상이 잘 설명됩니다.
+➀ Sheehan's syndrome의 설명으로 옳은 보기입니다.
+② 성인에게 성장호르몬 투여는 필요하지 않습니다.
+➂ 치료 역시 hypopituitarism으로 인한 모든 질환에서 비슷하게 적용하는데,
+1) Underlying causes of patient's pituitary insufficiency 치료
+2) Hormone replacement : 대부분 target hormone 을 이용
+이 그 원칙입니다. 옳은 보기이네요!
+➃ pituitary 문제로 GnRH가 부족하여 불임이 오는 것이니, 임신을 방해하는 다른 문제를 갖고 있지 않다면 부족한 호르몬을 보충으로 임신이 가능합니다. 옳은 보기고요.
+➄ ACTH의 부족으로 glucocorticoid는 부족할 수 있으나, RASS등에 의해 mineralocorticoid는 어느 정도 유지가 됩니다. 특별한 보충은 필요 없습니다.
+8
+다음 학습부
+54세 남자환자가 얼굴의 변화를 주소로 내원하였다. 환자는 얼굴이 변했다는 말을 주위에서 자주 들었으며 최근 신발사이즈가 맞지 않아 신발을 교체했다고 한다. 다음은 환자의 자기공명영상 사진이다. 본 환자에서 올바른 설명은?
+① 거대 종양의 경우 수술보다는 소마토스타틴 유사체를 투여하는 것이 좋다.
+② 혈중 성장호르몬 농도는 종양의 크기에 비례하므로 이를 측정하여 진단할 수 있다.
+③ 대부분 당뇨병이 발생하므로 이에 대한 처치가 함께 필요하다.
+④ 남자에서 주로 1cm이상의 거대 종양이 많으나 여성은 주로 1cm 미만인 경우가 많다.
+⑤ 수술을 시행하여 제거하면 성장호르몬은 수 시간 내에 정상으로 회복된다.
+[정답] : ⑤번
+[출처] 2016년 8월 30일 2번 15학번 김윤희 학습부 /김상용 교수님/ 복원자 : 김윤희 ()
+[풀이]
+얼굴의 변화, 신발사이즈가 맞지 않아 신발을 교체했다는 것으로 보아 GH hypersecretion입니다.
+① 첫 번째 치료가 수술입니다. 그러나 완벽하게 긁어내기 쉽지 않으니 adjuvant를 사용하여야 합니다. somatostatin analogue는 GH level을 낮춰 residual tumor를 줄일 수 있는 가장 효과적인 adjuvant입니다.
+② 혈중 성장호르몬 농도는 측정하는 시간에 따라 큰 차이를 보이므로 serum IGF-1 level을 측정하여 screening합니다.
+③ 대개 20% 정도에서 당뇨병이 발생하므로 대부분이라고 보기에는 무리가 있습니다.
+④ 수업시간에 언급 안하신 부분입니다.
+⑤ 수업시간에 언급하신 부분입니다. 그래서 정답으로 하겠습니다.
+수술 시 soft tissue swelling : 바로 좋아짐.
+GH level : 1시간 내 좋아짐.
+IGF-1 level : 3~4일 내 좋아짐.
+9
+72세 여자 환자가 수년 전부터 지속된 전신무력감을 주소로 내원하였다. 내원 시 환자의 피부는 매우 건조하였으며 40년 전 막내 아이를 출산한 이후로 생리가 없었다고 한다. 본 환자에서 의심되는 질환에 대한 설명 중 옳은 것은?
+① 환자가 임신을 원할 경우 estrogen-progesterone을 혼합하여 주는 것이 효과적이다.
+② 환자가 성기능만 얻으려면 HCG와 HMG를 투여해주면 된다.
+③ 갑상선 자극 호르몬이 갑상선호르몬보다 효과가 빠르다.
+④ 어른에게도 성장호르몬 투여가 필요하다.
+⑤ mineralocorticosteroid 투여는 대부분 불필요하다.
+[정답] : ⑤번
+[출처] 2016년 8월 30일 2번 15학번 김윤희 학습부 / 김상용 교수님/ 복원자: 김윤희 ()
+[풀이]
+sheehan's syndrome - hypopituitarism
+①② 임신을 원할 경우 gonadotrohin(HCG, HMG)가 필요합니다.
+성기능만 원할 경우 estrogen-progesterone 혼합이 필요합니다.
+③ target hormone인 갑상선호르몬을 이용하면 됩니다.
+④ GH는 아이에게만 투여해야합니다.
+⑤ mineralocorticoid therapy는 불필요합니다. 정답입니다.
+3) Treatment
+① Underlying causes of patient's pituitary insufficiency 치료
+② Hormone replacement : 대부분 target hormone 을 이용한다.
+a) GH administration in children (not in adults), GRH in those with hypothalamic disease
+b) TSH deficiency : Thyroid hormone - Levothyroxine (0.1-0.2mg/day)
+c) ACTH deficiency : glucocorticoid therapy
+- cortisone (25mg orally), hydrocortisone (20mg orally), prednisone (5 mg orally)
+- mineralocorticoid therapy 는 불필요 → prednison으로 치료 가능하다.
+▪ Hypopituitarism에서 Mineralocorticoid action은 어느 정도 유지되기 때문
+▪ Primary adrenal insufficiency vs. Secondary adrenal insufficiency
+: Primary adrenal insufficiency --> Mineralocorticoid action도 많이 깨짐.
+: Hypopituitarism = Secondary adrenal insufficiency --> Mineralocorticoid action은 어느 정도 유지
+▪ stress situation 에서는 dose 를 증가 시킨다
+d) LH & FSH deficiency
+- If the patient desires fertility → therapy with Gonadotropins is required (HCG, HMG)
+- If it is desired only to develop & maintain sexual maturation
+→ Estrogen-progesterone combination-restore menstruation
+→ Testosterone-restore libido & potency
+10
+다음 학습부
+성인에서 성장호르몬 분비 증가로 초래될 수 있는 사항은?
+①
+②
+③ 인슐린 저항성 당뇨
+④
+⑤
+[정답] : ③번
+[출처] 2016년 8월 30일 2번 15학번 김윤희 학습부 /김상용 교수님/ 복원자: 김윤희 ()
+[풀이] 다른 보기가 뭐였는지 생각이 잘 안나네요ㅠㅠ
+11
+다음은 체내호르몬검사결과이다. 검사결과 중 4번 구역에 대당하는 것은?
+Trophic H
+level
+high
+①
+②
+normal
+③
+low
+④
+⑤
+low
+normal
+high
+Target H
+level
+① normal
+② primary failure of target tissue
+③ ectopy or target hormone resistance
+④ pituitary failure
+⑤ primary target organ hyperfunction
+[정답] : ④번
+[출처] 2016년 8월 30일 2번 15학번 김윤희 학습부 / 김상용교수님 / 복원자: 유현정 ()
+[풀이]
+왕마 매년 기출!!
+<2015년 기출>
+19
+17세 남자환자가 3개월 전부터 발생한 두통과 구토 증세를 주소로 내원하였다. 내원 시 체크한 환자의 검사소견은 다음 사진과 같다. 이 환자에게서 옳은 것은?
+① 주로 30대 이상에서 발견되며 매우 드물게 발생된다.
+② 대부분 suprasellar로 커지는 양상을 보인다.
+③ 약 10%에서는 석회화의 양상을 보여 일반 x-ray에서 발견되기도 한다.
+④ 뇌압의 증가소견보다는 호르몬 기능의 이상을 보이는 경우가 흔하다.
+⑤ 어린 나이에 발생하더라도 성장장애가 오는 경우는 드물다.
+[정답] : 2번
+[출처] 2번 학습부, 김상용 교수님, p.4-5
+[풀이]
+3) Other sellar masses
+① Craniopharyngiomas
+- pediatric pituitary area에서 m/c하게 생기는 tumor
+- Rathke's pouch에서 발생
+- 굉장히 크기가 커지는 것이 특징(천천히 커짐)
+→ suprasellar cistern으로 자람(2번 보기)
+- Large, Cystic and Locally invasive
+- Calcification이 많다.(Wall calcification)(3번보기)
+- 어린이에서 가장 흔하게 생김(1번 보기)
+- CT나 X-ray로도 발견 가능 → 크기가 커지기 때문에 발견이 쉽다.(3번 보기)
+- 주로 20대 이전에 발병
+→ ICP(intracranial pressure)를 증가시켜서 생기는 증상들
+: headache, vomiting, papilledema, and hydrocephalus
+- 크기가 커지면서 정상 Pituitary gland를 눌러 function을 떨어뜨린다.
+→ hypopituitarism 90%(기능 거의 못함)
+※ hormone producing은 흔하지 않고 주로 ICP증가로 인한 증상들이 나타난다.(4번 보기)
+- neurohyphysis쪽에 영향을 주어 D.I.(diabets insipidus) 10% → ADH분비 감소로 인한 증상
+- 소아 경우 GH 분비 감소로 인해 Growth retardation 초래(5번 보기)
+20
+다음은 뇌하수체 종양에 대한 설명이다. 옳은 것은?
+① 뇌하수체 종양은 거의 대부분 기능성 종양으로 호르몬 과다상태를 나타낸다.
+② 두개인두종(craniopharyngioma)은 성인에서 뇌하수체부위에 가장 흔한 종양이다.
+③ 뇌하수체종양은 크기와 상관없이 수술적 치료가 원칙이다.
+④ 뇌하수체종양은 infrasellar로 자라기가 쉬워서 optic chiasm을 침범하는 경우는 드물게 발생한다.
+⑤ 비기능성종양의 경우 기능성종양보다 뇌하수체 기능부전이나 mass effect를 나타내는 경우가 많다.
+[정답] : 5번
+[출처] 2번 학습부, 김상용교수님, p.4-7
+[풀이]
+2014년 기출과 동일.
+① 뇌하수체 종양은 거의 대부분 기능성 종양으로 호르몬 과다상태를 나타낸다. (x)
+→ 뇌하수체 종양은 거의 대부분 non-functioning입니다.
+② 두개인두종(craniopharyngioma)은 성인에서 뇌하수체부위에 가장 흔한 종양이다. (x)
+→ craniopharyngioma는 소아에서 가장 흔한 종양입니다.
+③ 뇌하수체종양은 크기와 상관없이 수술적 치료가 원칙이다. (x)
+→ 특별히 문제가 되지 않는다면 관찰합니다.
+④ 뇌하수체종양은 infrasellar로 자라기가 쉬워서 optic chiasm을 침범하는 경우는 드물게 발생한다. (x)
+→ suprasellar 방향으로 자랍니다. 밑은 bone이 가로막고 있기 때문에 자랄수가 없습니다.
+⑤ 비기능성종양의 경우 기능성종양보다 뇌하수체 기능부전이나 mass effect를 나타내는 경우가 많다. (o)
+→ non-function인 경우 커지면 mass effect로 인하여 Intrracranial Pressure(ICP) 증가 증상이 나타납니다.
+21
+다음은 체내호르몬검사결과이다. 검사결과 중 5번 구역에 대당하는 것은?
+Trophic H
+level
+high
+①
+②
+normal
+③
+low
+④
+⑤
+low
+normal
+high
+Target H
+level
+① normal
+② primary failure of target tissue
+③ ectopy or target hormone resistance
+④ pituitary failure
+⑤ primary target organ hyperfunction
+[정답] : 5번
+[출처] 2번 학습부, 김상용교수님, p.14
+[풀이]
+왕마 매년 기출!!
+22
+26세 여자 환자가 3개월 전부터 발생한 amenorrhea를 주소로 내원하였다. 환자는 내원 4개월 전부터 위궤양으로 진단받고 위장약을 꾸준하게 복용 중이었으며 증상은 최근 많이 호전되었다고 한다. 내원 시 소변 검사 상 임신반응은 음성이었으며 혈청 prolactin은 210ng/ml로 측정되었다. 그 외 간기능, 갑상선기능 등은 모두 정상이었다. 본 환자에서 다음으로 시행할 조치는?
+① 약물이 원인일 가능성이 높아 약물을 끊게 한 뒤 다시 재검한다.
+② 뇌하수체 MRI를 찍는다.
+③ 뇌하수체 기능검사를 시행한다.
+④ 혈청 IGF-1을 측정하고 확진을 위해 경구 당부하 검사를 시행한다.
+⑤ Bromocriptine을 투여하여 증상의 개선유무를 확인한다.
+[정답] : 1번->25초)②
+[출처] 2번 학습부, 김상용교수님
