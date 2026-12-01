@@ -1,0 +1,1068 @@
+신경계학 – 김후원 교수님 12번
+신경계의 구조와 기능 (2026/11/18)
+- 새로 추가된 부분: Human Brain 수치, Input–Brain–Output, Motor System(기저핵·추체로/추체외로·운동 학습·운동 프로그램), 베르니케-게쉬빈트 모델·실어증, 기억(LTP·해마·기억의 보관소), 의식, 보상 시스템·변연계, Circadian rhythm → 26 NEW로 표시했습니다.
+삭제된 부분은 회색처리하고, 26 강의안 삭제로 표시했습니다.
+'130장 정도라 충분히 다 설명하고 넘어가지 못한다'고 하시며 2시간 동안 매우 빠르게 진행하셨고, 신호전달 기전(강의안 p.81~91)은 거의 넘어가셨습니다.
+시험: 수업 마지막에 '시간당 2문제 → 여기서 4문제가 나온다', '대략적으로 얼마나 잘 들었는가를 확인하는 정도'라고 하셨습니다. 26 NEW와 26Pま 위주로 먼저 보시는 것을 추천드립니다.
+- 23년도(1시간 수업) 3문제, 25년도(2시간 수업) 6문제(58-63번) 출제되었습니다.
+- 과거 기출 문제를 보면 뒷부분의 뇌 영역에서 주로 출제하신다고 하니, 서론 위주의 앞부분은 이해하는 느낌으로 가볍게 읽고 뇌 관련 내용을 암기하는 것이 좋을 것 같습니다.
+25년 출제 1) 감각기관 관련 2) 시각 경로 3) 브로드만 영역과 기능 연결 4) 조건화 기억-소뇌
+주1) 변연계의 정의 주2) 편도체의 정의
+최근 기출을 보면 이 파트에서는 교수님이 비교적 간단한 해부학적 지식을 묻는 문제를 많이 출제하셔서 나름 대비해볼만 할 것 같다는 생각이 들면서도,, 역시는 역시라 과연 참공하는 것이 효율적일까 의문이 들기는 합니다. 너무 세부적인 내용보다는 담당하는 기능, 정의 위주로 암기하는 것이 좋을 것 같습니다.
+매년 강의안 사진이 많이 변경되어 분량이 너무 길어지는 듯하여 올해 수업하신 내용과 겹치는 회색글씨를 최대한 지웠으며, 가독성 향상을 위한 형식 수정, 자잘한 글자색 변경과 강의안 사진 수정은 검안사항에 포함시키지 않았습니다.
+<검안사항>
+19, 26, 37, 65p 26검 추가, 내용 추가
+25, 27, 34, 43, 49, 57, 68, 70, 76p 내용 수정 및 추가
+37p 26피마 추가
+목차
+Ⅰ. Neuroscience Introduction (강의안 p.3~67) – 감각계(Vision·Hearing·Vestibular·Olfactory·Taste·Somatosensory) 포함
+Ⅱ. Motor System (p.68~79)
+Ⅲ. 신호전달 기전 (p.80~91)
+Ⅳ. Anatomy of Nervous System (26 강의안 삭제)
+Ⅴ. Brain Topography (p.92~98) – History, Brodmann Area, Language
+Ⅵ. Memory (p.99~107)
+Ⅶ. 의식 (Consciousness) (p.108~113) 26 NEW
+Ⅷ. Reward System, Emotion & Limbic System (p.114~124)
+Ⅸ. Homeostasis Control (p.125~131)
+Ⅰ. Neuroscience Introduction
+1) Human Brain : The Number 20ま 26Pま 26 NEW
+26초) 25 강의안의 'Human Brain : The Number'(뇌 무게·뉴런 수 등)가 이 슬라이드로 교체되었습니다. 이전 년도 설명은 아래에 회색 글씨입니다.
+• 신경세포(neuron): 약 860억 개 – '소뇌에 집중된 압도적 밀도', 대뇌 160억, 소뇌 690억
+• 교세포(glia): 약 850억 개 – '뉴런과 1:1의 동등한 파트너', Oligodendrocyte >> astrocyte > microglia
+• 시냅스: 약 100조~1,000조 개 – '역동적으로 변하는 연결망', 생후 2~3세 유아기에 성인보다 훨씬 많이 생성 → 자주 쓰지 않는 연결을 정리하는 시냅스 가지치기(synaptic pruning) → 성인 수준의 효율적인 네트워크
+pf) - 뉴런은 재생되지 않음 → 태어날 때의 숫자를 죽을 때까지 유지
+- 뉴런 : glia = 과거 1:10 → 최근 재확인 결과 1:1
+- 대뇌 160억 vs 소뇌 690억 – 크기는 대뇌가 훨씬 크지만 소뇌에는 granule cell이 빽빽하게 밀집
+- 시냅스: 뉴런 1개당 약 1,000~10,000개
+- 시냅스 유지 = 연결을 유지하고 neurotransmitter를 계속 만들어 보내야 함 → 세포에 큰 부담
+- 세포 하나가 천~만 개의 세포와 연결 → 뇌의 복잡성
+• Adult brain weight = 1,300grams
+- 뇌의 무게와 지능은 비례하지 않다.
+- 몸무게 차이에 따른 뇌 무게 차이는 거의 없다.
+- 쇠퇴로 인해 노인에서는 축소됨
+- dementia인 뇌는 약 1.1kg정도. 심한 손상을 입은 뇌는 1kg도 되지 않는다.
+• Percent of body weight = ~2%
+- 몸무게에 따라 퍼센트 변동 가능(몸무게가 많이 나가면 더 낮은 퍼센트)
+• Percent of blood = 15-20%
+- 뇌는 에너지 소모가 많은 기관, 열 생산이 많다는 의미
+- 뇌는 두개골에 의해 보호
+- oxygen, glucose 공급
+- 에너지의 20%를 항상 사용하는 곳, metabolism이 아주 활발한 곳
+• Number of neurons = 100 Billion (천억 개)
+- c.f. glial cell(신경세포 지지)는 뉴런의 10~50배 정도
+• Number of glia = 1-5 Trillion (1~5조)
+• Number of synapses = 60 Trillion (60조)
+- 1개의 뉴런은 평균 600개. 적으면 2개에서 많으면 10000개까지 시냅스로 연결됨
+- electrical signal이 조합되어 엄청난 종류의 신호가 가능
+• Number of genes = < 70,000 (잘못 쓴 것 같다)
+- 유전학자들은 유전자(단백질의 개수)를 35000개에서 40000개로 계산.
+- 근육, 뼈 등에 비해 많은 유전자 사용
+- 구조 유지, 새로운 유전자 읽어서 새로운 변화에 반응
+2) Levels of organization
+- 복잡한 구조들이 단계적으로 구조를 이루고 있다.
+(molecules → organells → cells → circuits → modules → brain areas → major parts)
+- 이런 구조를 hierarchy라고 부른다
+- 각 범위(단계)마다 하는 일이 한 단계씩 달라짐 = 계층
+하나의 단계는 하나의 차원으로 볼 수 있음 (p.27 교수님 설명과 연관)
+25) area: 하나의 functional한 성질을 sharing하고 있다.
+전체적인 형태로 나타나는 소뇌, 대뇌, 해마 이런 식의 표현들은 major part로 구조적인 기반이 된다.
+3) Neuron 20ま
+대표적인 뉴런은 Pyramidal neuron
+E (dendrite): 위로 올라가 다른 세포들과 연결
+튀어나온 뿌리, 돌기
+B (Axon): 밑으로 뻗어
+까맣게 테두리 된 myelin이 싸고 있음
+F (soma): cell body
+* pyramidal neuron 외에도 다양한 형태의 뉴런이 존재함.
+pf) 뉴런 하면 피라미드 모양(pyramidal neuron)을 떠올리지만 pyramidal neuron이 대부분인 것은 절대 아님 → 뉴런은 매우 다양하고, 모양에 따라 이름이 붙음
+synapse(위쪽 그림 화살표)
+- synaptic vesicle에 neurotransmitter 저장되어 있다가 확산됨
+(D) Myelinated axons
+- 그림에서 axon(파란색염색)을 싸고 있는 두꺼운 층(myelin sheaths, 검정색)을 확인
+- 칭칭 감겨있는 lipid layer
+(G) Myelinated axon and node of Ranvier
+- 랑비에르 결절: myelin sheath 사이에 빈 틈
+4) Diversity of Neurons pf) brain에서 neurons 자체 모양들이 다 똑같지 않고 다양
+(A) neuron body에서 하나의 axon만 뻗어나감 (그대로 받아서 보내기만 하는 경우)
+(B) bipolar cell
+: axon과 dendrite로 나뉨
+: neruon 하나 당 시냅스 한 개 형성
+: 양쪽으로 뻗어나가는 부분, 들어오는 신호를 바로 보내는 경우
+: 들어와서 나가는 바로 연결 시켜주는 역할
+(c) Retinal ganglion cell
+: 많은 dendrite로부터 받아 하나의 axon을 통해 신호를 보냄
+(여러 개의 signal을 받아)
+(D) Retinal amacrine cell
+하나의 cell body에서 여러 돌기들을 뻗음
+(E) cortical pyramidal cell
+:Purkinje cell만큼은 아니지만 많은 시냅스 형성
+(F) cerebellar Purkinje cells
+: 수많은 dendrite로 연결. 시냅스가 만 개 이상, 세포 하나가 다른 만 개 세포와 연결 돼 있다.
+→ 다양한 세포들과의 연결성을 가지고 있다
+굉장히 많은 data의 중첩이 일어난다.
+* selection의 개념
+- 동일한 신호는 합쳐져서 보내짐
+- 즉, 공통 분모를 뽑아내는 역할을 한다.
+- 자극을 modulation 하는 세포 필요에 따라 모양을 바꾸어서 다양한 형태의 neuron이 있다는 것이 중요.
+pf) 형태가 다르면 기능이 달라지고, 기능이 다르면 다양한 형태를 가져야 함
+- 쓸모없는 것은 없어짐 → 남아 있다는 것은 쓸모가 있다는 것
+모양이 다양한 이유는 신호를 바로 전달해야 하냐, 여러 시그널 중에 감별해내는 과정이 필요하냐의 차이가 있기 때문.
+신호를 받아들이고 보내는 기본적인 메커니즘을 갖고 있는 세포로 이해하자
+5) Neuroglial cells – Glia: supporting, 신호전달, 면역에 관여
+brain은 fibroblast -> glia, macrophage -> astrocyte로 특별 대우를 받는 기관이라 blood supply에서 보는 supportive tissue나 immune cell은 못 들어오게 막아져 있다. 이게 BBB로 표현되며 뇌는 몸과 전혀 다른 시스템으로 자리 잡는다. lymphatics도 glymphatic으로 존재한다.
+Red: Ab against astrocyte specific antigen
+(A,D) astrocyte
+- 돌기가 많고 별처럼 생김
+: Action potential이 생기면서 신호가 별같은 모양으로(번쩍번쩍) 퍼져나간다.
+- 공간을 떠받치고 있는 structural cell
+- 역할: supporting
+* astro-: 별 모양
+In CNS tissue culture
+Ab against oligodendrocyte protein
+In pph axon (Red: myelin)
+(B,E) oligodendrocyte
+- 돌기가 적음
+- 역할: axon을 감고 있는 myelin sheath를 만듦
+- 슈반세포
+* oligo-: a few(수가 적은)
+pf) oligo- = '개수가 몇 개 안 되는' → dendrite(돌기)가 몇 개 안 된다는 뜻
+- glia 중 oligodendrocyte가 가장 많음
+→ myelin을 많이 만들어야 하므로 26Pま
+Microglia from spinal cord
+(C,G) microglial cell
+- 크기가 작음 → moving 할 수 있음
+- 역할: inflammation 뒤처리하는 scavenger
+- brain에는 WBC, 림프구가 없다.(BBB때문)
+* micro-: 작은
+* 가설: 염증성세포가 뇌로 들어와 microglial 형태로 변화 한다
+모양에 따라서 이름이 지어진 경우가 많다. ex) hippocampus, amygdala
+6) Neural Curcuits
+input으로 들어와 output으로 나가는 이 구조를 circuit이라고 한다.
+* Simple Reflex Circuit
+pf) circuit = 들어가고(input) 나오고(output) 가운데 중앙 처리가 있는 구조 → 대표적인 회로가 reflex circuit
+- 컴퓨터의 AND 회로·OR 회로 같은 회로 개념이 뉴런 시스템에도 들어가 있음
+: circuit의 대표적인 예는 DTR(tendon reflex)
+* 해머가 두드리면 sensory neuron에 자극
+→ motor neuron(extensor)에 자극
+→ interneuron에 자극
+→ motor neuron(flexor)에 변화
+→ 다리가 움직임
+- 이외에도 논리회로, 증폭회로, 차단회로 등 다양한 Curcuits이 brain안에 존재
+- feed back 개념이 적용됨
+① forward feedback : 증가시킴
+② negative feedback : 억제시킴
+해머가 두드리면 sensory neuron에 자극
+→ motor neuron(extensor)에 자극
+→ interneuron에 자극
+→ motor neuron(flexor)에 변화
+→ 다리가 움직임
+* interneuron을 통해서 modulation됨
+* 아주 기본적인 신경세포의 연결망
+7) Organization of the Central Nervous System
+- input을 해석해서 output으로 나타내는 조절기이다.
+1) input: sensory(시각, 청각, 후각, 미각, blance, somatosensory)
+(sensory – dorsal)
+2) output: motor(말, 행동, chemicals 분비, 소리(ex:박쥐가 초음파 방출하는 것))
+(motor – ventral)
+: internal, external environment가 sensory를 통해 signal을 받아들임
+→ signal을 processing해서 motor components 통해 effecting(발현: 뭔가 물질이 나오거나 근육이 움직이는 것)
+input과 output을 연결하는 processor가 brain, 즉 CNS
+3) Control system은 cerebrum, cerebellum, brainstem, and spinal cord - 이 것들은 기능이 아닌 모양을 가지고 구분한 것
+→
+외부에서 일어나는 상황을 인식하는 것(input)
+이를 해석하는 곳은 CNS system(brain) 으로, 여기서 무언가를 결정하여 spinal cord를 거쳐 skeletal m., smooth m., gland 등을 통해서 substance를 밖으로 내보내는 과정으로 이루어짐
+* 뉴런의 역할
+: 외부 신호를 받아들여서 외부로 표현하는 것
+무엇을 감지할 것인가 = sensory. 어떤 행동을 할 것인가 = motor
+그 감지와 행동 사이에 어떤 생각을 가지고 어떤 계획을 가지고 어떻게 할 것인가 이것이 기본적인 CNS의 mechanism이다.
+pf) 전체적으로 보면 input이 들어오고 output이 나가며 가운데에서 modulation
+8) Input – Brain – Output 26 NEW 26Pま
+26초) 26년도에 새로 추가된 슬라이드로, 뒤의 감각(sensory) → 운동(motor) → 언어·기억·의식·보상 파트의 큰 흐름울 보여주는 그림입니다.
+Input : sensory – external / internal
+- mode: somatosensory / special sensory(vision, auditory, olfactory, taste, vestibular)
+Brain: 인식, 해석, 판단, 결정, 계획, 실행, 분석, 보상
+Output: motor, sound, chemicals
+pf)
+- input = 만져서 느끼고, 보고, 듣고, 냄새·맛, 내 몸의 움직임을 sensing → 외부 환경 + 내부 환경
+- output = motor, sound, 물질을 만들어 퍼뜨리는 것(chemicals, ex. 냄새)
+- brain에서의 처리: 인식(신호가 들어옴) → 해석(무엇인가) → 판단(좋은가 나쁜가) → 결정(어떻게 할 것인가) → 계획 → 실행 → 분석(잘 되었는가) → 보상(잘함/못함)
+9) Neural pathway
+(1) Neural pathway: Eye movement
+26초) 올해는 이 슬라이드를 설명하지 않고 감각(sensory) 파트로 넘어가셨습니다.
+Image processing
+정지된 물체를 보는 것은 쉽지만,
+움직이는 물체를 보고 인식하는 것은 눈동자의 정교한 움직임을 통해 많은 시각 정보가 필요.
+(뇌의 여러 부위 동시에 사용)
+따라서 노화가 되면 쉽게 인지하지 못하고,
+추측을 통해 정보를 얻음(환각의 기전으로 추측)
+c.f. 현재 로보틱스, 아이디/패스워드 찾기(신호등을 찾으시오, 구분하시오) 과정, AI에 사물 인식 과정이 이용되고 있음.
+눈동자도 neural pathway를 통해 움직인다.
+눈동자를 움직이는 근육들의 벡터링을 통해 움직임이 형성되는데 이때 눈의 움직임은 수직이 아니다. 입체로 움직이기 때문.
+결국 근육이 눈동자를 잡아 당기면 curved한 움직임을 보일 수 밖에 없는데 이 때문에 눈동자의 움직임은 복잡하다. fovea와 눈동자 각도를 정확하게 맞춰야 하기 때문.
+- brain : 눈동자의 direction과 위치를 지정
+- brain stem : 눈근육의 움직임을 세세하게 조절
+- 눈동자의 움직임: 굉장히 정교함.
+- 눈동자의 근육은 6개며 커브돼있다 : 기능(원하는 위치에 눈동자를 돌리는)에 맞춰 진화가 일어난 것
+(2) Sensory pathway: Vision 21Pま
+pf) 감지한다 = 인식한다 → 인간은 환경을 인식하는 시스템을 진화적으로 발전시켜 옴
+- 어떤 물리적 환경에서 사느냐에 따라 감각의 요구(requirement)가 달라짐
+ex. 동굴 속에서 산다면 빛에 대한 요구가, 물속에서 산다면 소리에 대한 요구가 줄어듦
+*가시광선(400~700nm): 가시영역(빨간색~보라색)
+*적외선 : 파장 길고 열에너지
+*자외선 : 파장 짧고 에너지 큼
+- 우리가 볼 수 있는 가시광선 영역은 빛의 극히 일부일 뿐이다.
+강의안 p.14
+강의안 p.15
+- lens가 focusing 조절 → 양쪽눈이 입체시를 만듦
+* 눈이 두 개인 이유는 거리감각을 잡기 위해
+- 빛을 감지하는 neuron이 있는 retina에 빛을 모아줘야 함 → 빛을 모아 선명하게 만들기 위해 lens(수정체)가 필요
+- 빛을 가장 잘 감지하는 포인트(황반, fovea)에 빛을 모아 비춰줌
+pf) 중심 시야 = 깨끗하게(선명하게) 보는 것
+/ 주변 시야 = 변화를 감지하는 것 → 무엇인지는 몰라도 무언가 지나갔다는 것은 감지
+* Retina 21Pま25ま
+<광수용세포(Photoreceptor)>
+망막에는 빛을 감지하는 광수용세포가 존재한다. 광수용세포는 크게 두 종류로 구분된다.
+- 원추세포(Cone Cell): 색을 구별
+- 간상세포(Rod Cell): 명암 구별
+pf) 머리 빗는 '빗'처럼 넓은 판에 빛 센서를 쭉 붙여 놓은 구조 (rod는 길쭉, cone은 꼬깔 모양)
+<빛의 감지 과정>
+광수용세포에는 빛을 감지하는 물질이 존재한다. 빛이 들어오면 해당 물질에 변화가 발생하고, 이러한 변화를 통해 빛이 들어왔다는 사실을 감지한다.
+1. 외부에서 빛이 들어온다.
+2. 광수용세포의 빛 감지 물질이 반응한다. 빛에 의해 물질의 상태가 변화한다. (opsin → rhodopsin)
+3. 이러한 변화가 신호로 전환된다.
+4. 시냅스를 통해 다른 뉴런으로 신호가 전달된다.
+5. 전달된 신호를 통해 빛이 들어왔음을 인식한다.
+⇒ 빛에 의한 물질의 변화를 신경 신호로 전환하여 전달
+빛이 들어오면 cone or rod 세포가 signal을 bipolar cell에 action potential을 일으켜 전달한다. 그리고 ganglion cell에 전달하는데 왜 바로 하지 않느냐 -> 신호가 너무 커 압축하기 위해서
+→ retinal pigmental epithelium의 chemical component 바뀜
+- 눈에서 빛을 받아들이는 부분은 망막인데 빛이 닿는 판이 있고 여기에 로돕신(rhodopsin)이라는 물질이 빛을 받으면 변성되어 신호가 만들어진다.
+Retina
+: pigment epithelium이 안쪽에 있고 투명
+: 구성 - Cones, Rods, ...
+: 그림의 위쪽에서 빛이 들어옴 ->cone& rod 끝에서 작용함 ->Action potential이 axon을 통해 ganglion cell로 전달됨
+photo receptor: 눈동자에서 감지하는 해상도를 설명하시며 아이맥스 영화 예시를 드셨습니다. 우리 시각에서 감지하는 data 양은 어마어마한데 brain이 엄청난 양을 control하고 있다.
+● Cones: 세 가지 타입
+- 559nm: yellow
+- 531nm: green
+- 419nm: blue~purple
+* 빛의 3원색은 빨노파
+* cone은 파장에 대한 구분이고 rod는 한가지만 받아 명암을 본다. 실제로 파장의 기준이 되는 point는 531~496nm사이이다.
+● Rods: 496nm(green)
+- '푸르다' : 파랑색과 초록색이 서로 비슷한 파장 영역에 속해 둘의 구분이 쉽지 않음
+∴ combination으로 color define (cortex에서 색을 인지), rods&cones action potential이 생겨나면 brain에서 감지하여 색을 인지함.
+- 세포마다 각자 잘 받아들이는 빛의 파장이 다른데 이 세포들을 photoreceptor cell이라 함.
+- Cone cell: 오른쪽부터 각각 노란색, 초록 파랑-보라색을 주로 보는 파장
+- Rod cell: 빛의 강도(명암)를 보는 파장
+→ 두 개의 sensing 차이로 색깔을 인식함
+pf) (TV 모니터가 세 가지 화소로 되어 있는 것처럼) 시각 시스템에서도 서로 다른 파장에 반응하는 세포들의 신호를 조합하여 색을 인식한다.
+- 광수용세포는 빛의 파장에 따라 서로 다른 반응을 나타낸다.
+- 1:1 대응이 아님 (시각적인 것은 정확하지 않음)
+- (기계적 센서의 감지 방식과 달리) 눈이 감지할 수 있는 요소와, '빈 부분'이 있다
+-receptor density(광수용체 분포)에 대한 그래프
+-rod와 cone의 분포가 다른데 가운데 cone의 밀도가 삐쭉 튀어나온 곳이 fovea다.
+-중간에 receptor가 아예 없는 구간이 있는데 이 구간이 optic disc = physiologic blind spot이다.
+:시신경이 지나갈 구멍이 필요하기 때문에 존재
+(신호의 출구가 필요 - 빈 공간인 암점이 됨)
+pf) optic disc는 물리적으로 어쩔 수 없는 구조 – 신호를 밖으로 내보내는 길목은 모아서 나가야 하므로 retina cell을 배치하기 힘듦
+→ 그 포인트에 상이 맺히면 잘 안 보임
+c.f. fovea(cones 최다, 선명함)
+* 암점을 느끼지 못하는 이유 : constant하게 뇌에서 무시함
+* 양 쪽 눈에서 얻은 그림을 합치고, 불필요한 부분을 삭제하여 하나의 그림으로 인식. 같은 사물에도 개인마다 인식하는 선명도의 부분적 차이가 있음. → 결론적으로 개인마다 사물 인식이 다름
+Fovea (중심와)
+• 중심와는 시각적으로 선명하게 볼 수 있는 부위이다. (중심시야)
+• 망막의 구조적 배치를 통해 빛을 보다 효과적으로 감지할 수 있다.
+• 빛을 더 많이 받을 수 있게끔 얇아서 안으로 들어가 있음
+• 여기서 나온 fiber들이 모인 신경이 지나는 곳을 optic disc라고 함
+• optic disc는 대부분 n.로 구성되어 있어 시각을 담당하는 rod, cone cell이 없음 =physiologic blind spot
+주변부: 색 인지에 관여
+* Visual pathway 14Pま18Pま19Pま25ま
+강의안 p.21
+강의안 p.22
+-lens를 통해 눈에서 상이 역전됨
+→ 상의 반을 각각 동측으로, 반대측으로 전달하고 다시 역전시킨 후 recombination함
+→ 머릿속에서 상을 만듦
+-입체로 보기 위해선 양쪽 눈을 통해서 봐야 한다.
+pf) 한쪽 뇌가 양쪽 눈의 반쪽씩(반대쪽 시야)을 보도록 안쪽으로 나누어 교차 → 뇌의 한 부분이 망가지면 한쪽 눈 전체가 아니라 반반씩 나뉜 부분이 안 보임 → 양측두부 반맹 25ま
+강의안 p.23
+1) temporal lobe(아래쪽) : 상부시야와 교통 → 손상시 상반맹
+2) parietal lobe(위쪽) : 하부시야와 교통 → 손상시 하반맹
+3) hemianopia(=hemianopsia)이지만 중심시야는 보존(macular sparing)가능. (brain lesion이 생기더라도 occipital쪽은 blood supply 잘되어 있기 때문)
+-한 쪽 눈의 signal이 같은 쪽으로도 가고 반대 쪽으로도 간다.
+-visual pathway 중 망가지는 부분에 따라서 결과가 달라짐
+: field test로 뇌의 어느부분이 손상되었는지 추정할 수 있음 22,23,25,26Pま
+- 가운데에 신경이 교차하는 곳을 optic chiasm이라 한다.
+* 상이 맺히면서 상하좌우가 바뀜(핵심)!
+- 아래가 절단 → superior homonymous
+- 위가 절단 → inferior homonymous
+읽진 않으셨으나 강의안에 노란 표시가 돼있는 부분입니다.
+<시야 검사 (Visual Field Test)>
+optic nerve가 optic tract을 통해 optic cortex로 넘어가는 과정에서 왼쪽 그림과 같이 영역이 나눠지는데 나눠지는 부분에서 병변이 생기면 시각적으로 독특한 형태의 visual field defect가 나타남.
+이를 검사할 수 있으며 이러한 field의 defect가 있으면 그 부분의 brain에 문제가 생겼음을 알 수 있다.
+pf) 시야가 어떻게 안 보이는지로 뇌의 어느 부분이 망가졌는지 추론 → MRI·CT가 없던 시절에는 손을 보여주며 보이는지 확인하는 시야 검사로 병변 위치를 추론함
+25P) 세세한 부분은 여러분이 따로 공부해보세요. 다른 교수님들이 강의 하실테니 오늘은 짧게 하고 넘어가겠습니다.
+* 색각(color vision)의 진화 26Pま
+- 색약과 색맹은 빛을 선명하게 받아들이지 않아도 되는 환경에서 명암도에 집중을 한 유전적 그룹에 해당하는 것, 결함이 아니다. 채색환경(빛에 대한 요구 X) vs 열대지방(초록색, 노란색 사이의 동물들을 발견)
+- 색맹, 색약은 defect가 아니고 진화적인 특성으로 색을 더 많이 보려고 진화를 더 한 그룹과 덜 한 그룹의 차이다.
+pf) ① 야행성 동물
+- 야행성 동물은 어두운 환경에서 활동하므로 색깔보다 명암을 구별하는 능력이 중요하다.
+- 따라서 원추세포(Cone)보다 간상세포(Rod)의 기능이 중요하다.
+- 색을 구분하는 능력보다는 빛의 밝기 차이를 감지하는 능력이 강조된다.
+→ 사실상 색약
+② 주행성 동물
+- 빨강·노랑 같은 선명한 색을 잘 보게 됨
+- 녹색 숲속에서 살았고, 나무 열매는 노란색·빨간색이 많아 녹색과 보색 관계로 잘 띄기 때문
+→ 진화적 압력으로 색각이 또렷해짐
+∴ 야행성 → 주행성 동물이 되면서 색각을 얻기 시작
+* Visual cortex
+빛, 색깔, 점, 선, 면, 입체, 색, 구조, 속도, 방향 등이 association 되면서 점차 data processing양이 늘어난다.
+• medial temporal area (MT or V5)
+• the medial superior temporal area (MST)
+• ventral and lateral intraparietal areas (VIP and LIP)
+• MT는 movement를 주로 보는 것이고 나머지는 여러분이 찾아보세요.
+1차 - 빛 / 2차 - 면 / 3차 - 입체 / 4차 - color / 5차 – motion
+23설명) primary는 선, secondary는 면, 입체 tertiary는 공간 감각, 속도 감각, 색깔을 이룬다는 관점도 있다.
+V3: shape
+V4: color and shape
+V5: motion
+*visual cortex : color & brightness를 통해 평가
+pf) occipital 주변의 여러 영역이 각각 형태(shape)·색깔(color)·움직임(motion)에 특성을 가짐 (영역 이름은 그 형태를 따서 붙인 것)
+* Control of Eye Movement (26 강의안 삭제)
+눈동자 움직임도 졸릴 때 눈이 감기는 것처럼 자연적인 움직임은 parietal, 집중해서 무언가를 볼 때는 전두엽으로 기능이 나눠져있다.
+(3) Sensory pathway: Hearing 21Pま25ま
+- sound = 공기 압력의 변화
+= 공기가 압축/이완하는 것
+→ 공기가 있어야 소리가 남 (물속에도 소리는 있음)
+- vibration frequency: 공기의 압력 변화가 1초에 몇 번 일어나는지
+저주파 = 압박·이완 횟수가 적음 / 고주파 = 매우 빠른 속도로 반복
+- 소리의 크기 = 진폭. 데시벨로 표현됨
+소리(진동)도 빛처럼 하나의 에너지 → 강도에 따라 damage를 초래할 수 있음 (빛의 세기 = lux, 소리의 세기 = dB)
+brain에서 해석하여 의미있는 단어/음압으로 나타냄.
+* 가청영역 : 2~20000Hz, 그러나 보통 500~8000
+- 귓바퀴: (크기가 고막에 비해 커서) sound 증폭
+- malleus, incus로 전달: (뼈의 크기 작아지므로) 소리 또 증폭됨
+- 고막이 감당할 수 있는 공기의 세기가 있다
+- 고막을 stapes, incus가 잡아주고 있음
+-너무 강한 충격이 오면 신경에 손상이 올 수도 있다. → 이게 소음성 난청
+23검) 소리가 귓볼에서 모여서 고막이 흔들리고, ossicle에서 모집하여 떄리니까 진폭하는 효과가 있는데, 너무 강한 신호가 오면 달팽이 관 안에 있는 신경 손상을 초래할 수 있음
+* ear drum의 단면적과 ear ossicle의 때리는 크기가 진폭비
+* 소리의 크기는 malleus, incus에 붙어있는 근육을 꽉 잡아당겨 힘을 덜가게끔, 또는 느슨하게 만들어 더가게끔함으로써 조절한다.
+pf) 작은 소리는 확대 – 깔때기 원리: 귓바퀴로 들어온 소리가 좁은 관을 지나며 증폭 → 고막 → 이소골 (malleus, incus, stapes) → 달팽이관의 oval window를 때림
+- 고막과 oval window의 면적 차이 → 예) 10 : 1이면 소리가 10배 커짐 → 여러 단계에서 확대되므로 작은 소리도 잘 들림
+26검) 힘은 같지만 면적이 좁아지면 걸리는 압력이 증가하는 원리입니다.
+- 진동이 너무 세면 두 개의 근육(tensor tympani, stapedius)이 잡아당겨 tension을 주어 진동 강도를 줄임 (오른쪽 그림)
+cf) 실제 고막 : oval window(등골 족판) 면적비는 약 17:1이고, 이소골의 지렛대 효과까지 더해 약 20배 이상 증폭됩니다.
+23 추가 그림
+26초) 올해 언급X
+cf) 부위별 대표 질환: 외이 – 귀지(cerumen)·이물 / 중이 – 중이염·이경화증 / 내이 – 메니에르병
+23 추가 그림
+공기의 진동 → tympanic membrane(ear drum)의 흔들림 (정도에 따라 초당 frequency 다름) → stapes(이소골)의 두드림 → oval window → scala media(림프액 흔들림) → tectorial membrane이 붙었다 떨어졌다 (전기적신호로 변환) → 청신경이 sensing → scala vestibula (완충작용) → round window
+pf)
+- oval window를 두드리면 달팽이관 안 액체에 진동이 생기고, 한 바퀴 돌아 round window로 빠져나감
+- 안쪽의 막은 액체 위에 떠 있는 얇은 막 → 출렁출렁 진동
+- 막이 흔들리면서 옆의 섬모(cilia)를 건드림 → 신호 생성 → 청력
+Oval window에서 최초의 진동을 일으켜서 1번부터 7번까지 진동이 퍼져나감. 가장 가까운 1번에서 가장 충격이 큼.
+따라서 소음성 난청은 1번을 손상시키는 high pitch에서 가장 많이 일어남.
+c.f. 메니에르 병은 저음성 난청
+22Pま-기저부: 고주파가 감지됨 / -첨부: 저주파가 감지됨
+-달팽이관의 구불구불한 구조를 길게 펼쳐 놓은 그림.
+-frequency에 따라 인식되는 부위(세포)가 다름
+-stapes가 진동을 받아 쿵쿵쿵 때리면 cochlear 안에 있는 물이 텅텅텅텅(...) 울리는데 이 충격이 tectorial membrane을 움직여 소리가 느껴진다.
+-앞부분은 고주파, apex에 가까울수록 저주파를 감지한다.
+* 고주파(high frequency) 17ま25ま19Pま26Pま
+- 기저부에서 감지 (오른쪽 그림 1번)
+- 빠르게 움직이는 부분
+- 달팽이관 펴보면 제일 안쪽
+- 소음성난청 : mechanical energy 많이 받음 → 고주파 영역의 손상(receptor의 문제로 봄)
+- 노후화에 따라 점점 고주파 영역을 제대로 감지할 수 없게 됨
+* 저주파(low frequency)
+- 첨부에서 감지 (오른쪽 그림 7번)
+- 천천히 움직이면 저주파
+- 제일 끝
+- Meniere's disease →저주파 영역의 손상
+- 가청영역: 50-1000Hz
+* 어느 frequency level에서의 청력 감지능력이 떨어지는지 청력검사를 통해서 시행하고, 청력검사에서 나타나는 패턴을 가지고 어떤 타입에 의한 손상인지를 판단
+22검) 극초음파 영역은 physically하게 reproduction안되어서 들을 수가 없는 것이다.
+pf) 실제 소리는 저·중·고주파가 섞여 들어옴 → 빠른 진동(고주파)은 빨리 사라지고, 느린 진동(저주파)은 멀리(apex)까지 감
+- 빠르게 흔들리는 base는 mechanical damage를 받고, 느리게 흔들리는 apex는 damage를 덜 받음 → 소음성 난청은 고주파(base) 영역 문제
+- 어느 주파수 영역에서 감지했는지에 따라 신호가 따로 올라감 → 뇌가 저·중·고주파를 구분
+* Auditory pathway
+각각의 주파수 영역에 있는 hearing cell들이 보낸
+시그널이 action potential을 만들어
+뇌의 Heschl's gyrus에 있는 primary auditory cortex로 전달된다.
+청신경은 같은 방향으로 가는 것이 있고 반대로 넘어가는 방향이 있다. 이처럼 청각 정보는 한쪽 귀에서 들어와도 뇌의 양쪽으로 모두 전달되는 양측성 특징을 가진다.
+* Auditory Cortex
+Heschl’s gyrus
+- 주파수에 따라 관여하는 영역이 다름
+- 대뇌 옆(lateral sulcus)을 열면 보이는 부분
+→ 주파수별로 정해진 부분에 신호를 보냄
+pf) topography = area별로 각자 자기 일이 정해져 있는 것
+cf) 토포그라피(Topography): 감각 기관이나 외부 공간의 배치 순서가 뇌 피질 표면의 위치 배열로 그대로 이어지는 성질
+* auditory cortex
+: 진동을 통해 평가
+- 20-2만Hz의 소리, rhythm을 사용
+* 수술 중간에 needle을 찔러 움직임의 반응 통해 cortex area를 평가. surgery area를 정함
+- microglia ⟶ 필요 없이 커진 부분을 제거
+fMRI activation patterns according
+to the sources of auditory signals
+: speech, environmental, music에 따라 활성화 되는 영역의 차이가 있다.
+* Sympathetic/ Parasympathetic system (26 강의안 삭제)
+(4) Sensory pathway: Vestibular pf) 무게중심, 주변의 움직임의 변화를 감지하는 중추
+- 움직이는 모든 동물은 vestibular system이 있음
+- vestibular = 몸의 자세를 잡는 것,
+단 '움직임 속에서의 자세' → 가만히 서 있을 때는 sensing하지 않고, 몸이 기울거나 돌아갈 때 sensing
+(ex. 달리다 멈추면 몸이 앞으로 쏠림 → sensing → 쏠리는 방향에 힘을 주어 넘어지지 않게 제어
+ex. 고양이를 던지면 돌다가 다리에 힘을 주고 착지 → vestibular system이 발달)
+- vestibular system이 잘 발달된 사람이 운동을 잘함
+pf) 센서가 얼마나 발달했는지 = 그 사람의 재능(머리·몸, 지구력·순발력)
+- 모두 다 잘할 수는 없음 → 자원(뉴런의 수)은 한정되어 있기 때문
+- '뇌는 10%만 쓰고 90%는 논다'는 틀린 말 → 자원을 100% 쓰면 금방 망가지므로 돌아가며 쓰고, 필요할 때는 더 많은 자원을 동원 → range를 두고 쓰는 것이지 노는 것이 아님
+The balance system
+pf) vestibular system은 balance system중 하나
+- visual: 내가 똑바로 서 있는지 보고 확인
+- vestibular: 눈을 감고 있어도 나의 자세를 감지함
+- somatosensory proprioception: 무게중심을 유지하기 위해 다리가 바닥에 닿았는지 감지
+- CNS sensorimotor integration
+visual, vestibular, somatosensory proprioception, CNS가 어지러움이 생기는 4가지 mechanism이다.
+- Eye movements: 눈동자로 주변의 움직임 감지
+- Postural changes
+- Head position: 고개의 위치
+→ 이러한 것들의 신호가 종합돼 focus한다.
+→ 이 중 어느 하나가 문제가 생기면 어지럼증이 생긴다.
+-> 사냥꾼이 멀리 가는 동물을 잡아야 하는 것도 굉장히 많은 신호가 종합돼 일어나는 것
+-> brain system은 한 가지가 maximum이 되면 다른 것은 minimum이 돼야 하는 구조
+- balance function은 나이가 들면 떨어짐 → 관련 기능들이 하나씩 나빠지기 때문
+25) sup. semicircular canal, sup. semicircular duct, vestibule, cochlea, ampullae, oval window, round window 그림에서 언급
+Neural innervation of the labyrinth: semicircular canals(superior, posterior, horizontal), ampullae, utricle, saccule, Scarpa's ganglion, vestibular part·auditory part of cranial nerve Ⅷ, facial nerve, endolymphatic duct, cochlea
+Bony and membranous labyrinth
+1) otholiths (젤라틴 위에 떠있다) 23Pま
+: 이석의 흔들림(관성과 중력 감지)
+- balance와 중력에 의한 관성을 이용해 sensing
+pf) 움직임을 감지하는 mechanical sensor는 거의 다 cilia → 소리도, 전정도 움직임이 cilia를 건드려 sensing 26Pま
+- kinocilium : Hair cell에서 가장 큰 것
+- stereocilia : Hair cell에서 작은 것
+ampulla가 자극을 인지하고 kinocilium와 steocilia의 움직임을 어떻게 누르느냐에 따라 방향성이 정해짐
+26검) 교수님은 kinocilia라고 하셨지만
+‘가장’ 큰 것이 정확한 개념이며 따라서 단수형인 kinocilium을 쓴다고 합니다.
+라틴어 어원에 따라 둘 다 쓰인다고 해서 참고로만 알아두시면 좋을 것 같습니다.
+2) endolymphatic region
+: 액체의 흐름(회전에 따라)
+- semicircular canal에 있는 림프액의 움직임으로 평가, 섬모로 움직임 파악
+회전을 감지함
+회전의 sensor는 x,y,z축처럼 나눠져있는데 조금씩 각도가 달라서 이 각도와 몸의 각도, 고개의 움직임까지 맞추기 위해선 brain의 계산이 필요함
+- otoconia는 관성에 의해 내려와서 kinocilia, stereocilia 누름
+- kinocilia는 바깥쪽 → 수평 판단
+- stereocilia는 안쪽(utricle, secule에 존재)
+→ 수직 판단
+- 몸이 내려가게 되면 관성에 의해 올라감
+(sensor가 2개(귀 2개)가 자극에 대해 각각 다르게 감지하게 되면 어지럼증(vertigo)증상)
+- kinocilia와 stereocilia의 움직임이 sign으로 나타남. (대표적 증상은 vertigo)
+- 어느 방향으로 움직이느냐에 따라 감각 자극이 조절됨 21~26Pま
+- 짧은 섬모에서 긴 섬모 방향으로 휘어질 때
+: stereocilia가 kinocilia에 기댐
+→ stimulation (frequency 많아짐)
+- 긴 섬모에서 짧은 섬모 방향으로 휘어질 때
+: kinocilia가 stereocilia를 누름
+→ inhibition (frequency 느려짐)
+‘
+학습부에 있던 사진인데 참고해주세요.
+*고양이과의 동물들 (많이 달리고 쫒아가는 동물)
+: vestibular pathway가 잘 발달되어 있고, 뇌의 영역이 넓은 편 – 회전을 감지할 필요성이 큼
+c.f. 사람에서, 무게 중심>회전 인식
+전정기관에는 난형낭(Utricle), 구형낭(Saccule), 반고리관(Semicircular canal)이 있다.
+① 난형낭과 구형낭(Utricle & Saccule)
+- 이석(Otolith)과 관련된 기관
+- 중력과 관성에 따른 기울어짐 및 움직임을 감지
+- 이석의 움직임에 따라 섬모가 자극됨
+② 반고리관(Semicircular canal)
+- 회전성 움직임을 감지
+- 머리가 회전하면 내부 액체가 움직이며 섬모를 자극
+- 회전 방향에 따라 자극이 달라짐
+- 스테레오실리아와 키노실리아의 배치 방향에 따라 자극에 대한 반응이 달라짐
+* Balance control: Head turn and tilt 23Pま
+- semicircular canal : endolymph의 흐름을 통해 회전 운동 감지
+- semicircular canal이 앞, 뒤 ,측방으로 나뉘어져 있는데 또 수직이 아니라 삐뚤어져 있어서 회전 운동을 감지한다.
+- 고개를 돌리면 canal 안의 액체가 관성에 의해 고개의 반대 방향으로 회전하는데 이때 왼쪽, 오른쪽이 서로 반대 방향으로 움직임(그림 확인)
+- 결국 한 쪽은 stimulation 한 쪽은 inhibition됨.
+- 눈도 nervous system이 연결: 눈의 움직임, 목의 움직임 등과 연관되어 복잡하게 작용한다.
+- 초점을 고정한 상태로 고개를 돌리려면 한 쪽 눈은 medial rotation, 반대쪽 눈은 lateral rotation해야 함.
+- 이 때 눈동자가 움직이기 위해서는 서로 반대 방향으로 작용하는 눈동자 근육들은(ex: medial과 lateral rectus) 한 쪽이 stimulation되면 한 쪽은 inhibition돼야 함.
+- 이렇게 쌍으로 묶여있는 것을 yoked movement라 함.
+요약하자면 회전 운동은 반고리관의 액체가 움직여서 감지.
+기울임과 직선운동은 이석기관의 돌이 쏠리며 감지. 이 정보들을 통해 뇌는 몸의 균형을 잡음.
+전정-안구 반사를 통해 머리가 움직여도 시선을 안정적으로 고정시킴.
+(19설명) 환각에 관하여: 뇌에서는 환각도 만들어 낼 수 있다.(존재하지 않는 signal도 생산가능) 뇌는 이미 각 signal에 대해 프로그래밍되어있고, 비슷한 자극이 오면 기존 프래그래밍에 연결된다. 이것은 관념영역에 해당하고, 비슷한 신호를 잘못 해석하면 환각이 된다.
+23초) 학생 수준에서 이해하기엔 너무 어렵고 시험에 나올 거 같지는 않은데 워낙 오래 설명하셔서 피마는 달아두겠습니다..
+25) 역시 올해도 길게 설명하셨습니다.
+23 추가 그림 – 세 개의 nerve가 있다. cochlear nerve, vestibular nerve, vestibulocochlear nerve.
+고개를 왼쪽으로 돌리면, 관 속의 물은 고개의 반대 방향으로 움직인다. 그래서 오른쪽, 왼쪽이 고개 turning에 따라서 서로 반대 방향으로 움직인다.
+ch) 눈동자 : left. medial muscle 이 풀어주면, right. lateral muscle은 잡아주어야 시선을 한쪽 방향으로 둘 수 있다. (서로 반대 방향으로 작용하여 하나의 기능을 한다는 예시)
+23 추가 그림
+cf) 이 신호가 vestibular nucleus 쪽으로 가서 어떻게 작용하고 영향을 미치는지, 모두 연구되어 있음
+* Vestibular testing: Calori test 17,14Pま19Pま 26) 자세한 설명 없이 넘어가심
+-대류현상을 이용한 것이다.
+-고막을 향해 찬 온도의 물이나 공기를 불어넣는다. 그럼 -> 그 근처의 Endolymph가 무거워지며 가라앉게 되고 대류현상을 일으킨다. -> ampulla에 미세한 자극을 주고 신경이 자극된다.
+-따뜻한 물은 stimulation, 차가운 물은 inhibition된다.
+22검) 따뜻한 것은 차가운 것과 반대로 같은 방향으로 작용하겠죠? COWS – cold opposite warm same 이 움직임을 관찰하여 반응 유무를 확인할 수 있다.
+- 지나치게 감도가 예민하면 작은 움직임에도 어지러움을 느낄 수 있음
+- 감도를 잘 조절할 수 있는 사람은 무게중심을 정확히 잡을 수 있음 ex) 피겨스케이팅, 리듬체조 선수
+안진 방향은 COWS(Cold-opposite, Warm-same)
+2 Components of Nystagmus 1) S: Slow component – Direction of vestibular signal 2) F: fast component – Direction of voluntary corrective movement
+22검) 이러한 과정들, 이론 등을 종합해서 vertigo 환자의 원인을 localizing할 수 있다.
+pf) 어지럼증 환자 테스트 쪽 내용은 알아야 함, caloric test를 어떻게 하고 결과가 어떻게 나오는지는 이미 배웠을 것
+(19 참고) 귀에 차가운 물을 넣어주면 내림프액의 온도 변화가 나타나고 이것이 신호가 되어 전정신경으로 이동하여 전정 안구반사가 차례로 생깁니다. 신기하지만 귀에 차가운 물을 넣어주면 안구가 움직입니다! 이때 두 번의 안구 움직임이 생깁니다. 바로 안진과 편위입니다. 예를 들어 누군가 내 귀에 차가운 물을 갑자기 뿌리면 우리는 놀래서 차가운 물을 뿌린 쪽으로 눈이 돌아갑니다.(천천히) 그리고 다시 무슨일이 있었냐는 듯 원위치로 다시 돌아갈 것입니다.(빠르게) 여기서 처음 쳐다보는 것을 편위 다시 돌아오는 움직임을 안진이고 합니다. 즉 차가운 물을 넣어주면 차가운 물을 넣어준 쪽과 반대 방향으로 안진 방향이 생깁니다. 이번에는 뜨거운 물을 넣어준다면 차가운 물과는 정 반대의 안구 움직임이 생깁니다. 처음엔 뜨거운 물을 넣어준 쪽과 반대방향을 쳐다보고 다시 뜨거운 물을 넣어준 쪽을 쳐다보게 됩니다. 따라서 뜨거운 물을 넣으면 안진방향은 뜨거운 물과 같은 방향으로 생깁니다.
+* Vestibular pathway
+1) Vestibulo-ocular pathway / 2) Vestibulo-spinal pathway
+- vestibular system에서 head tilt, turn, 몸의 기울어짐 등을 인지하고 그에 맞춰서 몸의 근육을 무의식적으로 움직일 수 있도록 조절해준다. vestibular system가 노후화된 노인들은 낙상이 잘 생긴다
+pf) 이를 조절·관리·확인하는 cortex area도 밝혀져 있음
+지금까지 나온 vestibular pathway는 되게 복잡하고 교수님께서 신경과 하며 이거 외우면서 머리 깨졌다고 하셨습니다. 이런 tract과 pathway는 구조를 이해해야 구조상 이상을 이해할 수 있다. 결국은 이런 신호들은 뇌로 보내기 위한 것이다.
+pf) 이렇게 복잡한 구조는 어떻게 만들어졌을까?
+→ 신경이 같은 형태의 신호가 반복되면 그 형태로 달라짐
+- 기능에 맞춰 분화가 이루어짐 → 나중에 보면 '이걸 하려고 만들었구나' 싶지만, 실제로는 기능이 효율성을 찾아 자기 길을 찾아가다 보니 복잡하고 다양한 형태가 만들어진 것
+(5) Sensory pathway: Olfactory 25ま
+pf) 물속이나 어두운 환경에서 살았다면 후각·미각이 많이 발달했겠지만,
+밝은 환경으로 나와 걷고 뛰며 시각에 가장 의존 → 상대적으로 후각·미각은 퇴화 25ま
+ㄴolfactory Rc. 중 중요한 것만 두고 나머지는 시각으로 전환하여 시각을 발달시킴
+- 시각이 발달한 이유 = 거리 차이 (냄새 분자는 50~100m, 시각은 2~5km). 먼 거리까지 볼 수 있다.
+→ 후각·미각에 투자하는 뉴런 수가 줄어듦
+공기 중의 chemical+Rc.→ sensing
+* 후각과 미각 직접 chemical에 영향을 받기 때문에 chemical이 무엇이냐에 따라 독으로 작용할 수 있다. (균의 진입로로 작용할 수 있다)
+*후각과 미각은 pathway가 짧다 (후각 → orbitofrontal cx. 로 연결) 17ま
+- 후각은 계속 자극하면 금방 둔해짐(쉽게 지침)
+- 후각에서 중요한 Rc. 말고는 시각 등으로 재배분된다.
+- 반대로 시각이 망가지면 Rc.들을 후각 등의 다른 감각으로 재배분
+- 후각 Rc.가 많을수록 적은 농도의 분자에도 자극을 느낄 수 있음. olfactory는 재생이 잘 안되는 경향이 있다
+cf. - 이상한 맛이면 뱉어내게 함 - 멀리에서 포식자와 피식자 구분
+23검) 후각은 오히려 simple하다. 신경 분지들이 뻗어 있고, 그 olfactory nerve에 냄새 분자들이 붙는다. 그런데 olfactory receptor 마다 인지할 수 있는 냄새 분자가 다르다. 혹은 인지할 수 있는 냄새 농도가 다르다.
+pf) 후각: 각 substance(chemical)를 receptor로 감지 → receptor가 많으면 조금만 들어와도 빨리 감지 (개: 후각이 발달 = receptor 영역이 넓음 = 관련 유전자를 많이 발현)
+- 인간은 후각을 포기했고, 미각도 많은 부분을 포기
+후각은 감정과 기억에 중요하다 22Pま25ま
+22초) 교수님께서 후각이 감정과 기억에 중요한 이유는 생존과 번식에 관련이 있기 때문이라고 하셨는데 무슨말인지는 잘 이해가 되지 않았습니다ㅠㅠ 하지만 후각은 감정과 기억에 중요하다는 것 자체만 중요하다고 하셨으니 이것만 알고 넘어가주세요.
+22검) 저도 정확하게 이해한 것은 아니지만, 원시시대에서 생존과 번식에 후각이 중요한 역할을 했기 때문에 그렇다고 이해했습니다.
+23초) 인간은 후각이 퇴화되는 방식으로 적응 했는데 냄새는 냄새 분자가 직접 몸에 들어와야 하기 때문에 감지 거리가 짧지만 시각은 아주 먼 거리에서도 인지할 수 있기 때문이라는 여담?을 하셨습니다.
+25초)후각은 진화론적으로 보면 초기의 감지 센서로 볼 수 있으며 본능과 많이 관련되어 있는 구피질과 연관이 있고 본능과 관련이 된 많은 부분이 감정적 요소와 관련이 있어서 후각과 관련된 기억과 감정은 강하고 오래 유지되는 경향이 있다고 하셨습니다
+25검) 후각을 통한 mechanism에서 brain이 만들어진 부분들이 상당히 많이 있다.
+구피질- 후각과 밀접한 관련 있으며 생존과 직결된 본능적 기능, 본능과 관련된 감정적 요소와 깊은 연관이 있다.
+신피질- 사고, 추론 등 복잡하고 고차원적인 정신 활동 담당한다.
+중요한 기억들은 후각과 굉장히 밀접하다.
+cf) 이처럼 후각 정보가 뇌로 들어가면 내후각 피질은 그 정보를 받아 기억과 연결하는 핵심적인 역할을 한다고 합니다. 뒤의 limbic system에서 더 자세히 설명>>23년도 44번 문제
+(6) Sensory pathway: Taste 25ま
+22검) 미각은 생존과 관련되어있다. but 현대사회에서는 비교적 안전한 음식들만 먹기에 위험해 보이는 맛은 쓴맛으로 통일됐다.
+- 단맛, 짠맛: 단맛은 영양분이고 짠 것은 몸의 osmolarity를 결정하므로 중요
+- 신 맛: acid base balance 때문에 필요
+-> 단거, 짠거 신거는 몸의 상태에 따라 먹음
+- 쓴 맛: 못먹는 것으로 인지
+- 매운 맛: 맛이 아니라 통증. 매운 걸 많이 먹으면 손상이 많이 되어 미각이 빨리 떨어진다.
+-감칠맛: 아미노산을 감지.
+우리가 맛을 감지하는 이유는 맛있는 것(내몸에 필요한 영양소)을 더 먹기 위해서이다.
+맛도 사실 구피질 쪽에 해당되는 sense이다.
+* 후각과 미각은 pathway가 짧다 (미각 → insula cx.로 연결) 17ま
+pf) 우리가 아는 맛은 단맛·쓴맛·매운맛·신맛·감칠맛 등 몇 개 없음
+→ 몇 가지를 빼고 나머지는 다 쓴맛으로 느껴지며, 세부적으로 구분하기 어렵다.
+- 왜 쓴맛으로 느끼게 했나?
+→ 안 좋은 것·안 먹어 본 것 = 쓴 것
+VS 좋은 것 = 단 것(맛있는 것)
+→ '맛있다'
+= 내 몸에 도움이 된다는 뜻으로 해석
+(7) Somatosensory system 21Pま 23주ま 25pま
+-somatosensory와 motor는 연결되어 서로 영향을 주고받는다.
+-호문클루스에서 신체 각 부위의 크기 차이를 볼 수 있는데 system의 proportion 차이가 많이 난다는 것을 알려준다.
+- somatosensory에서 discriminative, prorprioception, 통증, 온도, 내장감각 등을 느낌.
+- ceptive로 구분: discriminative(구분하다)
+proprioceptive (proprio- = position 개념, '고유감각')
+nociceptive (noci- = pain)
+thermoceptive (온도)
+visceroceptive (viscero- = 내장)
+내장감각은 자율신경계에서 처리되며 일반적인 통증(nociceptive pain)과 다른 mechanism을 가진다
+somatosensory는 상당히 정교한 시스템이다. somat(body) sense(감지) 즉 body의 감지.
+저 그림이 brain의 개발 발달사를 정확히 나타내주는 그림이다.
+- homunculus에서 손이 큼 = 손을 감지하는 데 그만큼 투자함(손에 투자한 뉴런 영역이 넓음) → 손을 쓰는 인간은 손에 매우 많이 투자 26Pま
+- 압력·무게·뜨거움을 감지해야 해롭고 손상받을 수 있는 것을 피할 수 있음
+-다양한 Rc.가 존재함 23,25,26Pま
+pf) 신경 다발 끝을 여러 형태로 바꿔 감지하게 만든 것 = corpuscle(소체, 덩어리진 형태)
+Meissner : 두 점 감별촉각
+Pacinian : 진동 감지
+Ruffini : 피부의 stretch를 감지
+Merkel's disks : 압력 감지
+이 4개의 앞 글자를 따 2MPR로 표현
+Free nerve endings : 대개 pain
+- nerve ending을 그대로 둔 것
+- 해로운 물질이 들어오거나 찢어지면 통증
+-모든 signal은 action potential을 만듦
+-fast adapting은 무감각해지는 시간이 빠른 것이고 slow adapting은 느리다.
+- nerve ending을 구부려 동그라미·스프링처럼 만들어 잡아당김·눌림·진동을 잘 감지하게 한 것
+- 두 점 구분(discrimination): nerve ending의 눌리는 부분이 다르면 서로 다른 것으로 구분
+자극의 크기와 신호의 크기가 비례
+- 자극이 올 때마다 새로 신호를 만드는 것은 자원 낭비
+→ 기본 rhythm, 신호(예: 5Hz)를 유지하다가 자극이 오면 8Hz로 올리고, 줄면 2~3Hz로 내리는 식으로 modulation → 에너지 소모를 줄임
+Spinal cord내에서 이 신호의 control
+22검) 어떤 sensory가 dorsal division에서 med. 혹은 lat. 어디로 가느냐 나타낸 그림이다.
+dorsal, anterolateral column에 tract이 Sacral, Lumbar, Thoracic, Cervical 나눠져서 작용함
+* Neural pathway: Sensory 21Pま
+<25 교체 slide> 25ま26Pま
+- dermatome = 피부를 나누어 각 영역을 담당 신경에 지정해 놓은 것
+- 모양이 복잡한 이유 = 성장하면서 늘어났기 때문
+→ 처음엔 같은 모양으로 차례로 나뉘어 있었으나 성장하며 늘어난 부분과 그대로인 부분의 차이가 생김
+- 어느 dermatome에 문제가 있는지로 손상 부위를 추론 → 디스크·spinal cord 병변에서 어디가 눌렸는지 찾음
+성장에 따라 척추뼈와 spinal cord의 numbering 차이가 생김
+체절마다 연결돼 있었으나 성장하는데 신경학적 구조는 변할 수 없어 척추 뼈 개수와 체절의 수가 변형이 일어남
+ex) cervical : 뼈는 7개인데 cord는 8개 / coccyx : 뼈가 붙어 1개처럼 보이는데 cord는 5개
+* 체절 (somite) - 하나가 절편처럼 떨어져 있음 - 일종의 segment 개념 - 각각의 체절은 각각의 능력을 가짐 - 나름의 sensory input과 motor output - signal이 하나의 체절로 들어와 같은 체절에 속하는 muscle로 전해짐
+- 하나의 체절 손상 시 담당하는 sensory, motor 기능이 망가짐
+- 역으로 감각 떨어지면 어디 손상인지 알 수 있음
+- signal
+: visual, auditory, touch, somatosensory, taste, smell, balance (vestibular)
+얼굴은 특히 삼차신경을 통해 감각을 받아들임
+body의 sensory는 특히 dorsal root ganglion을 통해 들어와 넘어간다.
+각각의 감각신경들이 뇌로 보내질 때, 다양한 감각 정보들은 묶음으로 보내짐.
+처음 감각기관에서 나온 신경들은 ganglion 들을 거치며 압축되어 신호의 개수가 줄어들게 됨. 압축하지 않으면 데이터의 양이 너무 큼.
+모든 정보들을 다 받지 않고 detail한 부분들은 삭제하고 중요한 정보들만 빠른 속도로 받아서 의식하게 됨.
+- mechanical sensation과 pain and temperature 26Pま
+: 신호 전달 속도 차이
+1. 중요도, 반응 시간이 정보마다 다르므로 빠른 전달이
+필요한 정보에만 myelin sheath를 배정하는 것이 효율적.
+2. 모든 신경을 sheath로 감싸면 신경이 너무 굵어져
+공간적으로 비효율적.
+-> 중요한 신호들만 sheath로 싸서 빠르게 보냄
+- mechanical sensation : a-fiber
+->myelin sheath에 싸여 빠르게 뇌로 신호 전달됨
+- pain and temperature : (c-fiber)
+-> myelin sheath에 싸여 있지 않고 뇌로 신호 전달됨
+통각과 온도 정보는 비교적 덜 중요.
+26검) 다음 페이지에 정리되어 있지만, 교수님이 옆 강의안 사진을 보고 설명하셨어서 교수님의 표현으로 다시 정리해두었습니다.
+통증에도 날카로운 통증은 A-fiber, 둔한 통증은 C-fiber가 담당하여 접촉, 위험 자극에 대한 빠른 반사가 필요한 상황에서는 빠른 전달이 일어납니다.
+빠른 mechanical sensation은 DCML, 통증·온도는 spinothalamic으로
+DCML: 미세촉각, 진동, proprioception(고유 수용성 감각)등 정교한 감각을 전달
+-움직임, 자세, 신체 위치에 대한 감각
+-빠른 신경전달이 필요함
+-수초화(Myelination)된 신경섬유를 통해 빠르게 전달됨 26Pま
+-넘어지는 상황처럼 빠른 반응이 필요한 경우 중요함
+1차 뉴런: 피부 수용체에서 시작된 신호가 척수로 들어와 교차하지 않고 같은 쪽을 따라 위로 올라감.
+2차 뉴런: medulla(연수)에 도달하여 2차 뉴런으로 신호 전달하며 이 지점에서 반대쪽으로 교차.
+3차 뉴런: 신호는 thalamus(시상) 통해 최종적으로 대뇌 피질로 전달.
+Spinothalamic tract: 통증과 온도 감각을 전달
+-상대적으로 느린 전달이 가능함
+-수초화가 적거나 없는 신경섬유를 통해 전달됨 26Pま
+1차 뉴런: 수용체에서 신호가 척수로 들어옴.
+2차 뉴런: 척수에서 2차 뉴런으로 즉시 연결. 바로 반대쪽으로 교차한 뒤 위로 올라감.
+3차 뉴런: 이 신호 역시 thalamus 거쳐 대뇌 피질로 전달.
+- 위치, 거리감각 등 정확한 값을 요구할 때는 myelination된 neuron을 이용
+즉 정교한 감각 정보는 medulla에서 반대편으로 넘어가고 통증, 온도 정보는 척수에서 바로 반대편으로 넘어감.
+26) 올해 강의안X
+(23년도 slide: somatosensory pathways spinothalamic tract)
+-반대편으로 갈 때 upper body는 convex한 쪽에 있고 lower body는 concave한 곳에 있음
+-반대로 갈 때 바로 넘어가기도 하고 동측으로 갔다가 medulla에서 넘어가기도 함
+23검) 대개의 sensory, motor은 반대로 넘어온다. 왜인지는 모름
+25초)proprioceptive는 주로 움직임을 감지하는 감각으로 대부분 교차 안하고 올라가고 pain, 온도 감각은 척수에서 교차한다
+Receptor field가 넓다는 것은 신경이 더 적게 분포한다는 것.
+- 좁다 = 신경이 많다 / 넓다 = 신경이 많이 분포하지 않는다.
+두 점 식별(Two-point discrimination)
+- 피부의 두 지점을 동시에 자극하여 두 개의 자극을 구분할 수 있는지 검사함.
+- 두 점을 구별하면 감각 분별 능력이 높은 것
+- 하나의 자극으로 느끼면 감각 분별 능력이 낮은 것
+수용장(Receptive field): 하나의 감각신경이 자극을 감지하는 영역
+- 수용장이 좁을수록 감각의 구별 능력이 높음
+- 수용장이 넓을수록 감각의 구별 능력이 낮음
+- 감지 센서의 area(receptive field)가 작을수록 민감도↑, 넓을수록 민감도↓
+pf) 두 점을 찔렀을 때 따로 느끼면 감지 영역이 좁고 민감, 하나인지 둘인지 모르고 '아프다'만 느끼면 감별 능력이 떨어지는 것
+- dermatome의 모양이 일정하지 않음
+22검) 얼굴에서 동심원 배에서 수평 팔다리 수직 등
+25) 예를들어 C3는 3번 cervical root로 vertebral body에서 삐져나오는 route. 이는 topographic의 개념으로 어느 route가 망가졌느냐는 그 area가 감지가 안됨을 의미.
+26) 설명없이 넘어가셨습니다.
+-tract을 타고 온 신호는 post-central gyrus의 primary sensory cortex에서 처리된다.
+-Brodmann area 1·2·3, 5·7 등으로 전달
+26) 자세한 설명없이 넘어가셨습니다.
+진동 센서를 보는 테스트(tuning fork), 위치(position) 센서를 보는 테스트, two-point touch threshold 등
+Ⅱ. Motor System
+pf) somatosensory와 motor는 굉장히 중요 – 자기 몸의 위치나 운동을 감지할 때 motor와 sensory는 밀접하게 연결되어 같이 작동해야 함
+보고 듣는 것은 외부 정보 → 그 속에서 싸우거나 도망갈 때 내 위치에서 어떻게 해야 하는지 빠른 feedback이 필요 → 생존에 필수 → 많은 자원이 투자됨 → 그만큼 복잡
+1) Motor Cortex / Primary motor cortex 26 NEW
+(왼쪽그림)
+운동계(Motor system)에는 운동피질(Motor cortex)이 있고, 그 옆에 전운동피질(Premotor cortex)과 보조운동영역(Supplementary motor area)이 있음
+ㄴ motor / premotor / supplementary motor로 나뉜 이유 = motor가 복잡하기 때문
+① 일차운동피질(Primary motor cortex)
+- 근육과 연결된 신경을 자극하여 근육을 움직이게 하는 역할
+- 하지만 단순히 근육을 움직이는 것만으로는 복잡한 운동을 수행할 수 없음
+② 전운동피질(Premotor cortex)
+- 어떤 운동을 할 것인지 구체적인 계획을 세우는 역할
+③ 보조운동영역(Supplementary motor area)
+(오른쪽그림)
+운동피질에서 신체 부위별 분포
+- 운동피질은 신체의 모든 부위에 동일한 자원을 투자하지 않음
+- 특히 얼굴, 혀, 눈동자, 손가락 등에 많은 자원을 투자함
+- 반면 다리는 상대적으로 작은 영역을 차지함
+즉, 복잡하고 정교한 운동이 필요한 부위에 더 많은 신경 자원이 투자됨
+3) Motor/Sensory Association 19ま P: 차원에 대한 개념으로 이해하라 (저차원 > 고차원) – 26 강의안 삭제
+25 강의안 p.85 (26 삭제)
+• Primary Motor cortex(M1) : contractions of all the muscles needed for the chosen movement.
+• 2ndary Motor area(M2) 1) Premotor cortex 2) Supplementary motor cortex : precise sequence of contractions of the various muscles
+• Primary sensory cortex(S1)
+• Secondary sensory cortex(S2)
+Posterior parietal cortex : Area 5 receives information from somatosensory areas 1, 2, and 3 of the cortex. Area 7 further integrates the already highly integrated signals from the visual areas of the cortex.
+* primary, secondary는 신호의 집적화(점이 선이 되고 선이 면이 되듯이)
+* 시각과 촉각, 시각과 청각 등 각각의 감각을 서로 연결시키는 곳을 association area라고 함 21Pま
+* 연관 관련해 나타난 부분은 supramarginal gyrus, angular gyrus
+* central sulcus(뒤: sensory/앞: motor) 17ま
+* frontal lobe (2/3 of brain): signal을 조합하고 만듦 19ま
+- 감정을 만들고, 성격을 만들고, 계획을 세움
+- 철학, 신앙을 이야기함
+- 손상 시 억제 기능 상실, 성적 충동 억제 불가
+25) 이처럼 뇌는 각 부분이 전문화된 기능이 있으며 우리가 언어나 운동을 배우면 그림에 보이는 것과 같은 특정 뇌 영역들이 그 기능에 맞게 특화된다.
+또한 손상을 입더라도 가소성이라는 능력을 통해 스스로 재구성, 회복 할 수 있다.
+환상통: 만약 손이 절단 되더라도 뇌에서 손을 담당하던 분화된 영역은 남아있어 비정상적인 신호를 보내 통증 느끼는데 이것이 환상통이다.
+2) Planning of movement 26Pま 26 NEW
+<25년도 새로 추가된 slide>
+26) 영역별 한글 설명 추가
+Prefrontal cortex: 장기 운동 계획을 시작
+Premotor area: 운동을 계획하고 조직하고 상황에 따른 행동들을 결정
+Primary motor cortex(precentral gyrus): 연결된 근육에 신호를 보냄
+Posterior parietal cortex: 다양한 감각 신호를 통합하여 제공
+pf) <운동의 계획과 실행 과정>
+① 감각정보 입력
+- 시각, 청각, 체성감각을 통해 외부 상황을 인식함.
+② 후두정피질(Posterior parietal cortex)
+- 다양한 감각정보를 통합하여 현재 상황을 파악함. -> 중앙 처리 장치
+③ 전전두엽피질 (Prefrontal cortex)
+- 행동 결정.
+- 예: 상황에 따라 싸울 것인지, 도망갈 것인지 결정함.
+④ 전운동피질(Premotor cortex)
+- 결정된 행동을 수행하기 위한 구체적인 운동 계획을 세움.
+- 예: 싸우기로 결정한 후 발차기를 하자고 계획함.
+26) 아래 basal ganglia로 이어집니다.
+Prefrontal cortex에서 움직임의 전반적인 계획을 세움. Premotor area에서 계획된 움직임을 실행하기 위한 구체적인 순서와 방법을 조직. Primary motor cortex에서 최종적으로 근육에 움직이라는 명령을 보냄. Posterior parietal cortex에서 감각 정보를 통해 확인하고 오차가 있다면 다음 움직임에 반영하여 재조정.
+26 강의안 삭제
+<25년도 새로 추가된 slide>
+무언가를 해야겠다는 최초의 의도는 Prefrontal cortex에서 시작. 이 의도를 바탕으로 Premotor cortex에서 움직임의 초안(rough draft)을 만듦. 이 초안은 Basal ganglia와 Cerebellum 거치면서 불필요한 움직임은 억제되고 필요한 움직임은 더 정교하게 다듬어짐. 정교해진 최종 운동 계획은 Primary motor cortex로 전달되어 실제 근육을 움직이라는 명령을 내림.
+3) 적절한 운동 프로그램의 선택: 기저핵 26Pま 26 NEW
+<25년도 새로 추가된 slide>
+26) 오른쪽 설명이 추가됨
+• 기저핵(Basal Ganglia): 대뇌 피질(Cerebral Cortex) 아래에 위치한 회백질 신경핵들의 집합체.
+• 대뇌 피질 운동계(Cortical Motor System)와 긴밀하게 연결되어, 원하는 움직임을 시작(행동 선택)하고 불필요한 움직임을 억제하는 '운동 조절의 게이트(Gate)' 역할을 수행.
+⑤ 기저핵(Basal ganglia)
+- 여러 운동 프로그램 중 적절한 동작을 선택함.
+- 예: 앞차기, 돌려차기, 뒤차기 중 적절한 발차기를 선택함.
+⑥ 일차운동피질(Primary motor cortex)
+- 선택된 운동을 실행하도록 근육에 명령을 전달함
+pf) thalamus와의 시스템 속에서 가장 좋은 프로그램을 선택하고, 나머지 비슷한 프로그램들은 방해하지 않도록 막아줌
+운동 계획을 정교하게 다듬는 Basal ganglia의 해부학적 구조와 역할
+대뇌 피질에서 만들어진 다소 거친 움직임의 초안은 기저핵 회로로 보내짐. 기저핵은 이 계획을 받아서 Thalamus와의 상호작용을 통해 움직임을 더 부드럽고 정확하게 만들도록 조율. 이렇게 잘 다듬어진 계획은 다시 Primary motor cortex로 보내져 최종 명령으로 이어짐.
+4) 기저핵(Basal Ganglia): 구조와 직접·간접 경로 26 NEW 26Pま
+기저핵의 구조와 기능
+- 선조체: 입력부
+- 담창구: 억제성 신호와 관련
+- 시상하핵: 흥분성 신호를 출력
+- 흑질: 운동 조절부
+운동 조절 경로
+- 직접 경로(Direct Pathway): 운동을 촉진
+- 간접 경로(Indirect Pathway): 불필요한 운동을 억제
+5) Motor pathway: Pyramidal and Extrapyramidal 26 NEW 26Pま
+<운동 신호 전달 경로>
+① 피라미드로(Pyramidal Tract)
+- 대뇌 운동피질에서 근육으로 운동 명령을 전달
+- 연수(Medulla Oblongata) 앞쪽의 피라미드 모양 구조를 지나기 때문에 붙은 이름
+- 실제 동작을 직접 실행하는 역할
+- 예: 발을 차는 동작
+② 추체외로(Extrapyramidal Tract)
+- 운동 시 자세, 균형, 안정성을 조절
+- 동작을 수행할 수 있도록 몸을 지지하는 역할
+- 예: 발을 차기 전 몸의 자세와 각도를 조절
+두 경로를 구분하는 이유
+- 피라미드로: 실제 동작 수행
+- 추체외로: 동작을 위한 자세 및 균형 유지
+→ 역할을 분담하여 효율적인 운동 수행
+26 NEW
+6) LMN: from spinal cord anterior horn cells to muscles
+- Motor pathway : motor cortex ->spinal cord-> neuromuscular junction에서 Ach 분비->m. contraction
+- sign이 나타난다는 것은 pathway의 문제임 → 주위에 나타나는 증상과 더불어 진단
+- 뇌의 cortex에서 신호가 밑으로 내려간다.
+- 예) 주먹으로 누군가를 때리는 동작을 한다면 이것은 단순한 근육 하나의 움직임이 아니라 정교한 프로그래밍에 의해 짜여진 움직임이다.
+- 감각이 다리로 들어와 머리로 가고, 머리에서 다리로 명령을 전달, 즉 감각과 운동이 같은 부위에서 일어나므로 sensory, motor는 서로 연관됨(e.g., n. 손상 시 motor, sensory 둘 다 이상)
+- 신경과에서는 이러한 track을 아는 것이 중요: muscle fiber에서 수축이 강하면 이완이 일어나고, 이완이 강하면 수축이 일어나는 것이 무의식적으로 일어남 (조절이 중요)
+(A) motor spindle이 muscle에 작용
+(B) flexor, extensor muscle의 긴장도 조절 다름 - 컵을 들 때 - 컵에 콜라를 따를 때
+- c.f. 로봇의 계단 오르기 과정에는 굉장히 많은 데이터(flexor, extensor, 몸의 무게 중심 및 각도에 따른 근긴장도 등)가 필요함
+pf) anterior horn cell에서 나와 근육으로 가서 잡아당기는 등의 활동을 함 (짧게 언급)
+26 강의안 삭제
+<25년도 새로 추가된 slide>
+뇌에서 근육까지 운동 명령이 전달되는 최종 경로
+Motor cortex에서 생성된 최종 운동 명령은 Upper motor neurons을 통해 아래로 내려감. 이 신호는 Brainstem과 Spinal cord를 거쳐 Lower motor neurons에 전달. 최종적으로 하위 운동 신경이 Muscle을 수축시켜 실제 움직임이 일어나게 됨.
+7) Motor-Sensory association
+(cerebral somatotopic topography~Homunculus) 26Pま
+- brain에서 차지하고 있는 영역을 보여줌
+- 각 장기를 담당하고 있는 neuron의 수 나타냄
+영역의 분포에 따라 나타남
+- 넓은 부분은 더 많은 작용을 함
+- 환상지 : 손이 잘리게 되면 위치는 계속 존재하는데 위치가 줄어듦-손이 잘리고도 당분간 느껴지는 통증이 환상통 : 손은 없는데 감각 계속 느끼고, 시간이 지나면서 감각이 줄어듦. 손을 붙여주면 감각을 회복함
+- 손이나 발이 없는 선천기형: homunculus에 손, 발이 없음
+손에 연결된 뇌의 area가 넓다. 즉, 손을 많이 이용할수록 뇌가 많은 일을 하게 된다는 주장이 나올 수 있음. 치매 환자에게 손을 이용한 운동(젓가락)을 권장하기도 한다.
+22검) 뒤에 나오는 강의안인데 이해를 위해 추가하였습니다. lower body는 Central gyrus에서 concave한 곳으로 향하고, upper body는 바깥 쪽 convex한 곳으로 가는 것을 알 수 있습니다.
+<운동피질과 감각피질>
+① 위치와 관계
+- 운동피질(Motor Cortex): 중심앞이랑(Precentral Gyrus)
+- 감각피질(Sensory Cortex): 중심뒤이랑(Postcentral Gyrus)
+- 두 영역은 서로 인접하며 호문쿨루스의 신체 부위 배열도 유사함
+② 상호작용
+- 운동피질에서 근육 수축 명령 전달
+- 감각피질에서 힘, 관절 각도, 신체 위치 등의 정보 감지
+- 감각 정보를 즉시 전달하여 운동을 정밀하게 조절
+- 운동계와 감각계는 하나의 통합된 체계로 작동
+26 강의안 삭제
+1) sensory 2) Motor
+-표상의 크기가 크면 뇌의 area가 넓은 영역에 걸쳐 존재. (실제의 영역의 크기와 다를 수 있다)
+-손과 얼굴 표정을 많이 쓰므로 크다
+-plasticity: brain cortex에서 많이 쓰면 발달하고 많이 안 쓰면 퇴하하는 것 (재활의 원리) 22Pま
+8) 운동 학습: 기저핵과 소뇌 26 NEW 26Pま
+- 운동에는 근육의 수축 강도, 속도, 순서, 타이밍 등이 필요
+- 움직일 때마다 모든 요소를 개별적으로 계산하기 어려움
+- 따라서 여러 동작을 하나의 운동 프로그램으로 실행
+- 실행 결과를 평가하고 반복적으로 수정, 학습된 프로그램은 이후 재사용 가능 → 운동 학습
+<운동 학습(Motor Learning)>
+소뇌 (Cerebellum)
+- 지도 학습(Supervised Learning) 담당
+- 운동 과정에서 발생한 오차를 확인하고 수정
+- 정밀도, 힘 조절, 타이밍, 균형 조절
+- 반복 학습을 통해 정교한 운동 프로그램 형성
+- 예: 컵을 잡는 거리와 힘 조절, 균형 잡기
+기저핵 (Basal Ganglia)
+- 강화 학습(Reinforcement Learning) 담당
+- 보상 결과를 바탕으로 효과적인 운동 선택
+- 좋은 결과를 얻은 운동 방식을 강화
+- 운동 순서의 습관화와 관련
+- 예: 건반 악기 연주 순서의 습관화
+cf) 로보틱스에서 소뇌가 약함. 운동 제어 능력과 학습 능력을 향상시키기 위한 AI 훈련 및 로보틱스 연구 진행 중이다.
+26 강의안 삭제
+<25년도 새로 추가된 slide>
+움직임의 정확성을 높이는 Cerebellum의 학습 원리
+뇌가 근육에 motor command 내릴 때 동시에 명령의 복사본을 소뇌로 보냄. 소뇌는 이 복사본을 바탕으로 "이 명령대로 움직이면 어떤 감각이 느껴질 것이다"라고 결과를 예측.
+움직임이 실제로 일어난 후 몸에서 들어오는 실제 sensory feedback 정보와 소뇌가 예측했던 결과를 비교. 만약 둘 사이에 차이가 발생하면 소뇌는 이 오차를 수정하여 다음번에는 더 정확한 움직임이 일어나도록 운동 프로그램을 수정하고 학습함.
+이러한 반복적인 과정을 통해 자전거 타기나 피아노 치기 같은 정교한 동작이 점차 숙달.
+9) 운동 프로그램의 저장과 인출 26 NEW 26Pま
+① 운동 프로그램의 저장과 인출
+- 학습된 운동 프로그램을 저장하고 필요할 때 인출하여 사용
+- 기저핵: 운동 프로그램의 인출 스위치 역할
+- 보조운동영역(SMA): 외부 신호 없이 자발적이고 연속적인 동작 수행
+- 전운동피질(Premotor Cortex): 외부 상황에 대응하는 운동 조절
+② 기억의 저장
+- 운동 메모리는 그 일을 가장 많이 하는 area에 저장
+- 시각 기억: 후두엽의 시각피질
+- 청각 기억: 청각피질
+- 운동 기억: 운동과 관련된 영역
+Ⅲ. 신호전달 기전 (Nerve/neuron physiology, pharmacology)
+26 NEW
+pf) signal이 어떻게 생기고 conduction되며, myelination으로 action potential이 어떻게 더 빠르게 전달되는지 → 설명하려면 시간이 많이 걸림 (올해는 거의 넘어가심)
+26) 올해는 p.81~91을 거의 설명 없이 넘어가셨습니다. 학습부 55p 설명만 하시고 넘어가셨습니다.
+1) Electric signals of nerve cells 15-17ま
+Pacinian corpuscle in the skin / Hippocampal pyramidal neuron / Spinal motor neuron
+action potential의 진폭, 모양이 neuron마다 다르다.
+- signal이란? : electrical → AP 생성 → 탈분극 (전기적차이가 없어지는 것) : chemical (hormone, transmitter)
+- action potential: 전기적 차이가 나지 않는것
+- resting potential: 전기적 분포를 다르게 되어있는 것. K+가 큰 역할
+- 전위차 형성: 세포 내부 (K+)와 외부 (Na+)의 농도차가 필요(Ca도 중요하게 작용) → 신호 발생
+- 이 농도차를 유지시키는 것이 Na+-K+ ATPase pump.
+- muscle: 전위유지, signal 후 탈분극
+- brain: positive, negative 항상 바뀜 → rhythm으로 나타남(α,β,θ,δ파)
+신경신호의 가장 기본적인 원리는 이온의 이동이다.
+2) Source of Electric signal: Ionic transport 20ま 21Pま
+전기적 신호: electrolyte로 인한 전위차
+- electrolyte가 변화되어야 signal 형성, 이 변화가 움직여가는게 AP의 움직임
+- electrolyte가 한 번 바뀌면 다시 signal 형성 위해 원상복귀 필요. 이 때 에너지 소모가 큼
+- ion transporter : 직접 붙잡아서 보냄
+- channel : 농도 차이에 의한 확산
+- 채널은 전하가 있음: 같은 극을 가진 이온은 막고 다른 극을 가진 이온만 들여보낸다.
+- 아미노산이 단백질(채널)의 구조 이룸: 선택적으로 이온이 지나가는 구조가 생긴다.
+신호 받아서 Na⁺ channel 열림 → 어느 한도 이상 depolarization → voltage gated Na⁺ channel 열림 → action potential 생김 → K⁺ channel 열리고 퍼져나가면서 진행.
+3) Propagation of signal: Run of depolarization(action potential) / 4) Saltatory Conduction: Rapid conduction
+-myelinated fiber는 도약 전도로 빠르게 전달할 수 있음
+- 온도와 통증은 unmyelinated fiber가 많음
+- somatosensory는 전부 myelinated fiber
+랑비에르 결절: - 전달속도를 빠르게 하기 위해 존재 (c.f. 랑비에르 결절이 없는 경우 반응속도가 너무 느림) - myelin으로 잘 감겨 있어야 함
+5) Channels and transporters / 6) Maintaining ionic gradient: Active transporters
+electrolyte가 드나들기 위해서는 통로가 필요한데 이 통로를 채널이라 한다. 채널마다 통과시키는 이온의 종류가 다르다. 채널을 통해 전해질 이동을 조절되면서 신호의 변화가 만들어진다.
+Functional status of Voltage-gated Na and K channels
+voltage-gated channel : 어느 정도의 전압(threshold)을 넘어서면 열림 → Action potential 발생
+ligand-gated channel - neurotransmitter receptor
+- maintaining ionic gradient - ATPase통해 에너지가 작용 - conformation change
+7) Synaptic Transmission
+-synpase에서는 신호가 올때마다 NT가 vesicle에서 터져 나감
+-synapse 밑에 있는 세포에서 이 NT를 받아들인다.
+-synpatic vesicle의 양은 action potential에 비례함
+-synaptic vesicle(quanta)에 NT가 존재
+한번 분비할 때 몇 개의 receptor을 작동시키느냐에 따라 반응이 달라짐
+-Rc.의 변화로 cell이 작동 할 수 있게 됨 -> Rc.의 sensitivity, vesicle에서 나오는 양 등이 다양성을 만듦
+* 근육의 힘을 키우기 위한 방법 - 신호의 빠르기 증가시킴 - 하나의 NT에 자극받는 receptor의 수 증가
+(A) electronic synapse - 강도조절 불가 - gap junction으로 이루어짐
+(B) chemical synapse - vesicle이 여러 개 터질수록 더 강한 자극 (한 vesicle에 있는 양 동일) - 강도 조절이 가능 - 복잡한 단계를 거치기 때문에 취약 - toxin이 주로 chemical synapse에 작용 (예: 뱀독, 복어독)
+Transmission in chemical synapse: action potential 작동 → vesicle이 시냅스쪽으로 이동 → Ca²⁺유입으로 vesicle이 presynaptic membrane에 fusion → NT가 post synaptic receptor에 붙어서 Na⁺ channel OPEN → depolarization → 연결된 또다른 metabolic pathway 작동
+8) Neurotransmitters 16ま(NT의 종류) 19ま
+첫 번째 그림과 같이 여러 종류의 NT가 있고 이와 유사하게 만든 것이 약물
+분자량 작고 쉽게 분리 가능
+amino acid : glutamate, aspartate, GABA
+purines : ATP (purine이 깨지며 gout 생김)
+amines : catecholamines, indoleamine, imidazoleamine
+peptide - hormone : blood stream으로 방출해서 작동 - 엔돌핀, enkephalin : blood stream가지 않음
+- 정신과 질환, 신경계 질환 약: NT에 작용
+- α subunit, β subunit, inhibition, stimulation에 작용하는가에 따라 달라짐
+- behavior: neurotransmitter 영향 하에 있음 ex) glutamate↑- 학습 / serotonin - mood / catecholamine - 집중
+-약물은 신호전달과정에 개입함
+22검) 약물은 modulation 작용이기 때문에 미량으로도 작동 가능하다. modulation 되면 증폭을 통해 effect는 크게 나타날 수 있다.
+-호르몬 반응이 한번 퍼져나가기 시작하면 다 사라질 때 까지는 그 영향에서 벗어날 수 없음
+Neurotransmitters and their receptors * removal mechanism - ACh Esterase를 block: 근무력증, 치매 약물 <-> organophosphate(농약) - MAO inhibition : 파킨슨, 우울증 약물
+9) Various Receptors of Neurotransmitter
+channel
+- receptor 모양과 구조가 다양하다.
+- pore
+- subunit이 channel 형성
+- 대사의 변화를 초래
+- 적응하기 위해 계속 바뀌어가서 복잡하게 많은 종류가 존재
+Metabotrophic Rc
+<신경전달물질과 수용체>
+- 신경계는 화학물질을 이용해 신호 전달
+- 모든 종류의 신호마다 별도의 신경전달물질을 만들 수는 없음
+- 하나의 신경전달물질이 여러 종류의 수용체와 결합
+→ 수용체의 종류와 조합에 따라 다양한 반응 발생
+- 이를 통해 복잡한 신경 기능 수행
+cf. 교수님의 추가 설명
+1. 음식과 약은 다르다! - 음식 : 에너지를 얻기 위함 - 약 : 원하는 반응을 얻기 위함 / 반응을 일으키는 신호가 필요 (trigger) - 원하는 반응을 trigger하는 물질을 약으로 만듦
+2. 반응을 일으킨다 = 트리거에 대한 신호가 있다 - 대표적인 것이 호르몬 (신체적 반응을 일으킴) ex) 인슐린 – 글루코오스 떨어뜨림, 아드레날린 – 혈압을 올림
+- 호르몬을 surging해 신체적으로 광범위한 변화 일으킴 (non-selective, broad) - neuron은 selective, 좁은범위
+- neurotransmiter와 hormone은 크게 다르지 않다! - 적합한 반응을 유도하기 위해 신경전달물질, 호르몬을 적절하게 선택
+Ⅳ. Anatomy of Nervous System P: 그림을 보며 한 번 훑어보기 – 26 강의안 삭제
+23초) 앞 부분은 개론 느낌에 가깝고 실제 문제는 이 파트에서 주로 출제 되었습니다. (설명은 거의 안하심 ㅜㅜ) 25검) 저희도 1시간 40분 가량 수업 중 20분 정도만 수업하셨습니다 ㅜㅜ
+1) Anatominal directional terminology
+(26 강의안 삭제)
+2) Brain Anatomy
+(26 강의안 삭제)
+3) Cerebral Ventricle System
+25p) ventricle 참 묘하고 미래적으로 생겼어요 이 시스템을 가지고 고대 사람들은 뭔가의 체액이 흘러다니며 영혼도 거기 가있고 체액의 어떤 특성에 따라 사람의 기질이 결정된다 라고 생각하기도 했습니다
+Ⅴ. Brain Topography
+1) History brain은 topological area 이 문장이 중요하다 26Pま
+레오나르도 다빈치가 그린 뇌 해부그림 : ventricle에 대해서 : 흐름에 대한 개념 나타남
+고대 사람들은 뇌 안의 뇌실을 보고 여기에 영혼이 담긴 물이 들어있다고 생각했다.
+골(Gall)의 골상학(Phrenology)
+- 1790년대 두개골의 형태를 통해 뇌 기능 연구
+- 두개골이 움푹하게 들어간 부분을 보고, 뇌가 볼록 나온 부분이 일을 하고 그 때문에 두개골 모양이 생긴다고 생각
+- 뇌의 특정 영역이 특정 일을 한다는 초기 관점 제시
+2) Brodmann Area 20ま22ま25ま 21Pま22Pま23Pま25Pま26Pま
+Region in the brain cortex defined in many different species based on its cytoarchitecture
+: 염색 기법에 의해 비슷한 염색 정도를 띄는 영역을 묶음
+- 같은 일을 하는 세포는 형태, 모양, 염색 정도가 같다는 발상에서 시작
+-뇌의 기능상 area를 측정하는데 중요
+뇌를 일일이 전부 커팅하고 염색해서 입체 구조를 분석했다 - 엄청난 일이다
+브로드만 영역과 기능에 의해 나뉘어진 영역이 서로 상관관계가 있음 - 같은 영역이 같은 기능을 함
+*Central sulcus를 기준으로 번호가 정해짐
+central sulcus 기준 뒤 쪽이 1,2,3 앞쪽 4, 6
+22P: 자주 쓰이는 area의 번호는 알고 있어라
+1,2,3 : sensory
+뇌 전체를 염색해 비슷한 것끼리 묶은 것 = Brodmann area
+41, 42 : 청각 (Heschl's gyrus)
+17, 18 : 시각
+1, 2, 3: 일차체성감각피질
+5, 7 : somatic sensory
+44, 45 : Broca's area
+21, 22 : Wernickes's area
+4: primary motor area
+6: premotor area (secondary motor area)
+26 강의안 삭제
+– Broca's area, primary motor cortex, supramarginal gyrus, angular gyrus, inferior parietal lobule, primary auditory area, Wernicke's area)
+3) Language
+26 NEW LANGUAGE
+- 뇌의 정보처리(인식·분석·판단·결정·실행)은 결국 생존을 위한 것 → 무엇이 생존에 가장 도움이 되고 효율적인지에 따라 좋고 나쁨을 정함
+- 그중 상당히 중요한 것이 언어 → 인간은 동물과 달리 언어를 발달시켜 소통, 문화, 과학 발전시킴
+6) Language system – 26 강의안 삭제
+Input –못 알아 듣는다.
+• Primary sensory cortex • Somatosensory • Visual • Auditory
+Processing
+• Association cortex - Word meanings
+• Wernicke's area - Phonetic word recognition
+• Angular gyrus - Visual to auditory conversion
+• Arcuate fasciculus - Transfer of information from Broca's to Wernicke's 19ま
+Output -언어 표현을 못한다.
+• Broca's area - Speech production
+• Exner's area – Writing production
+결국, 느끼고 반응하는 것 외 사람간의 소통에서 나타나는 부분은 신체 내에서 일어나는 것을 벗어나는데 이는 신체와 관련되지 않은 언어, 감정, 관점 같은 것이며 이것 또한 사람의 뇌에서 일어난다.
+26 강의안 삭제
+The Major Brain Areas Involved in the Comprehension and Production of Language 16, 15ま
+브로카 : 언어를 만들어내는 과정
+베르니케 : 언어를 해석해내는 과정
+Arcuate fasciculus : 둘 사이 연결
+Exner's area : writing
+(1) 베르니케-게쉬빈트 모델(Wernicke-Geschwind model) 26 NEW 26Pま
+- 언어의 이해와 표현에 관여하는 뇌 영역 및 연결 관계를 설명
+주요 영역
+- 브로카 영역(Broca's Area): 언어 표현
+- 베르니케 영역(Wernicke's Area): 언어 이해
+- 청각피질(Auditory Cortex)
+- 각이랑(Angular Gyrus)
+- 궁상섬유속(Arcuate Fasciculus)
+26 강의안 삭제
+<language and associated areas>
+광부머리의 auditory cortex에 물체가 박혀서 수술하여 제거했더니 말을 못한 것을 보고 Broca가 발견
+(a) 듣고 발음할 때 듣고(auditory cortex) → 베르니케에서 해석 → 브로카에서 언어적으로 만들고 → motor cortex에서 vocalization
+(b) 보고 발음할 때 → visual cortex → 베르니케에서 해석 (이후 동일)
+* 제2외국어의 경우: 모국어를 거쳐서 나오는 pathway가 짧을수록 유창한 언어구사
+26 강의안 삭제
+Wernicke-Geschwind model이다.
+26 강의안 삭제
+Bihemispheric control model
+* 왼쪽의 브로카, 베르니케 영역과 비슷하게 오른쪽에도 같은 영역이 있는데 music, sound와 관련이 있다. (Joseph)
+* body languages는 우측과 관련있다
+* 왼쪽 뇌 망가져서 실어증 생긴 환자 body language통할까? - 처음에는 안 통하는데 시간이 지나면 통함 - 1,2차가 있어서 1차가 안되면 2차가 발달
+(2) 실어증: 언어 영역의 손상에 의한 증상 26 NEW 26Pま
+<실어증(Aphasia)의 종류>
+- 브로카 실어증(Broca's aphasia): 말을 표현하는 데 어려움이 있음.
+- 베르니케 실어증(Wernicke's aphasia): 언어를 이해하는 데 어려움이 있음.
+- 전실어증(Global aphasia): 언어 표현과 이해 모두 장애가 있음.
+- 초피질 운동실어증(Transcortical motor aphasia): 자발적인 언어 표현이 어렵지만 따라 말하기는 보존됨.
+- 초피질 감각실어증(Transcortical sensory aphasia): 언어 이해가 어렵지만 따라 말하기는 보존됨.
+- 전도실어증(Conduction aphasia): 따라 말하기에 주로 장애가 있음.
+참고) 실어증 정리표 — 따라말하기가 보존되면 transcortical
+유형
+유창성
+이해
+따라말하기
+주요 병변
+Broca(운동)
+×
+○
+×
+하전두회(BA 44, 45)
+Wernicke(감각)
+○
+×
+×
+상측두회 후부(BA 22)
+Global(전)
+×
+×
+×
+광범위(Broca + Wernicke)
+Conduction(전도)
+○
+○
+×
+arcuate fasciculus
+Transcortical motor
+×
+○
+○
+Broca 주변(전방)
+Transcortical sensory
+○
+×
+○
+Wernicke 주변(후방)
+Anomic(명칭)
+○
+○
+○
+다양(이름 대기 장애)
+(3) Neural basis of speech perception 21Pま
+발음에 대한 소리의 network, 글자입력의 network등 conceptual network가 많은 부분 관여하고 있다. (옆의 표에서 articulatory network, sensorimotor interface, lexical interface 읽으셨습니다.)21Pま
+<언어 처리 과정>
+- 어휘 인터페이스(Lexical interface): 단어와 관련된 언어 처리 영역
+- 음운(Phonology): 단어의 발음과 관련된 정보
+- 의미(Semantics): 단어의 의미와 관련된 정보
+- 어휘집(Lexicon): 단어에 대한 정보
+언어는 발음, 의미, 문법 등 다양한 요소로 구성됨.
+국가와 언어에 따라 문자, 음성, 문법의 발달 양상이 다르며, 관련 분야에는 언어학, 언어치료, 언어장애 및 말더듬 연구 등이 있음.
+Ⅵ. Memory 20ま25ま 소뇌 – 조건화 기억에 관여
+기억은 인지기능의 핵심으로, 정보를 기억해야 이후의 인지적 처

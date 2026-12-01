@@ -1,0 +1,877 @@
+대사증후군, 제2형 당뇨병, 부신질환 (2026/11/11)
+3p, 5p, 6p, 7p, 9p, 10p 내용 추가
+9p, 11p, 15p, 16p, 19p, 34p 표현 수정
+63p 기출 추가
+33p 피마 표시 추가
+11p, 21p, 29p 야마 표시 추가
+기타 오탈자, 문법, 띄어쓰기, 표현 등 수정, 서식 수정, 가독성 향상
+261113 수정사항) 5p 공식 가이드라인, 첨언 추가
+목차
+1. 대사증후군 및 제 2형 당뇨병의 병태생리
+1) 대사증후군의 정의
+2) Metabolic Syndrome 진단기준
+3) Type 2 DM
+4) SGLT-2
+5) Alpha cell
+6) Incretin
+7) Microbiome
+2. 부신질환
+Ⅰ. 부신질환 – 들어가기
+1. 부신의 해부학적 특징
+2. 부신은 호르몬을 분비하는 내분비 기관이다.
+3. 부신을 관장하는 기관 : HPA [Hypothalamic-Pituitary-Adrenal] axis
+4. Glucocorticoids (Cortisol)
+5. Mineralocorticoids (Aldosterone) - RAA system의 영향을 받아 움직인다.
+Ⅱ. 부신질환 – 호르몬 과다 (Excess)
+1. 개요
+2. Cushing syndrome
+3. Primary Aldosteronism
+4. Pheochromocytoma
+Ⅲ. 부신질환 – Adrenal gland Cancer
+기출문제
+대사증후군 및 제2형 당뇨병의 병태생리
+2. 부신질환 P. 47
+1. 대사증후군 및 제2형 당뇨병의 병태 생리
+1. 대사증후군 - 2형 당뇨병의 병태생리
+(1) 대사증후군의 정의
+“Syndrome” : 한 사람에게서 여러 가지 특성이 동시에 나타나는 것
+“대사 증후군” : 대사적 이상이 한 사람에게서 여러 개가 나타나는 것
+→ 비만, 당뇨병, 이상지질혈증, 고혈압 25Pま23Pま
+대사 증후군의 기저에는 인슐린 저항성(Insulin resistance)이 깔려 있음.
+ex) 인슐린 저항성을 기저에 가지고 있으면서 비만인 사람에게서 고지혈증, 고혈압 등 손에 손을 잡고 여러 질환이 따라온다. “증후군”이기 때문!
+∴ 따라서 우리는 대사적 이상을 가진 환자분들에게는 다른 질환이 올 수 있음을 안내할 수 있어야 한다.
+대사증후군이 중요한 이유 : 혈관을 망가뜨려 혈관에 혈전을 형성시킨다(atherosclerosis).
+→ 기관이 망가져 뇌졸중, 심근경색 등을 유발할 수 있다.
+“Atherosclerosis” 동맥경화증 : 대사증후군의 각 요소들이 혈관 안에 플라그 생성
+- 플라그가 끼면 조직에 영양분을 전달하는 혈류가 잘 도달하지 못하게 됨
+어느 순간 plaque rupture가 되면서 occlusion 발생 → Stroke(뇌), MI(심장)
+“Atherosclerosis 진행 단계에서 이전 단계로 회복은 불가능하다!”
+- 할 수 있는 건 더 이상의 진행을 막거나 최대한 천천히 진행하도록 하는 것 뿐임.
+- 따라서 최대한 빠르게 발견하여 관리에 들어가는 것이 핵심
+Risk factor : 대사증후군의 각 요소 (당뇨, 고혈압, 고지혈증, 비만), Smoking
+정리하면, 대사 증후군 환자들은 Cardiovascular disease risk가 증가하고 그로 인해 사망률이 증가할 수 있기 때문에 관리가 필요함.
+Ex. Heart disease, Stroke, Peripheral artery disease(다리혈관)
+관상동맥이 좁아진 협심증 환자에게 스탠트를 넣어 좁아진 혈관을 넓혀주기도 합니다.
+그러므로 진단이 중요하다!
+(2) Metabolic Syndrome 진단 기준 22,23,25Pま21,23ま25ま26王Pま
+다음 중 Metabolic syndrome의 요소가 아닌 것은? 시험 문제 출제 예정
+(수치까지 알기) 26Pま
+- LDL, BMI 함정으로 내놓거나 숫자만 바꾸는 형식으로 시험에 출제하기 좋겠다
+1) 비만의 기준 : 남자 허리둘레 90cm 이상, 여자 허리둘레 80cm 이상 (아시아인 기준)
+pf) 단순히 BMI로 판단하는 게 아니라 내장지방이 중요하므로 허리둘레로 판단한다.
+2) 혈압 : 수축기 혈압 130 이상 또는 이완기 혈압 85 이상이거나 고혈압 있을 때
+3) hyperglycemia : 공복혈당 100 이상이거나 당뇨병 있을 때 21ま
+4) hypertriglyceridemia : triglyceride 150 이상
+pf) 이미 고혈압, 고혈당, 고지혈증으로 진단받고 약을 먹고 있으면 수치에 상관없이 해당된다.
+5) Low HDL cholesterol : 남자 50 미만, 여자 40 미만
+✔ 고혈당(3) 고혈압(2) 비만(1) 이상지질혈증(4,5)에 대한 요소를 5개로 제시하였고, 이 중 3개 이상인 경우 Metabolic syndrome이라고 정의한다
+함정 포인트
+1) 비만의 기준은 BMI가 아닌 허리 둘레입니다.
+2) LDL이 아닌 HDL(많을수록 좋음)이 떨어진 것이 기준입니다.
+26검) 인터넷과 AI 검색 결과 low HDL 진단 기준이 남성은 <40mg/dL, 여성은 <50mg/dL로 교수님이 설명하신 기준과 서로 바뀌어 있습니다. 오른쪽의 질병관리청 공식 자료에서도 이렇게 나온 것으로 보아 이 수치가 맞는 것 같지만 매년 강의안 수치 기준으로 강의하셨으니 참고하시기 바랍니다.
+(3) Type 2 DM
+pf) 당뇨는 type 1,2 그리고 기타 당뇨가 있다. 기타가 多
+ex) 갑상선 호르몬 증가or부족, 내분비 질환에 의한 당뇨, 단일유전자 질환...
+당뇨병 개요
+암, infection, 치매 등 머리끝부터 발끝까지 모든 질환을 당뇨병 합병증으로 볼 수 있음
+- 당뇨병은 현재 8명 중 1명 꼴로 매우 많음.
+중년뿐만이 아니라 20~30대 청년에서도 당뇨병 유병률이 증가중임.
+- 당뇨병의 합병증 : “유병 기간이 길어질수록 합병증의 발생 위험도는 증가합니다” 25Pま
+Ex. 20살에 당뇨병 진단을 받은 환자의 10년 후 30세 때의 합병증 발생 위험과 50살에 당뇨병 진단을 받은 환자의 10년 후 60세 떄의 합병증 발생 위험은 동일합니다. (나이와 무관)
+따라서 합병증 발생을 방지하기 위해서는 조기에 진단하고 빠르게 치료에 들어가는 것이 중요합니다.
+- 합병증 예시: 뇌졸중, 심근경색, 다리혈관 막힘, 미세혈관(눈), 콩판, 신경 등
+여기서 더 나아가 감염, 인지기능장애(치매), 암, 골다공증도 연관되어 있음
+“모든 장기는 네트워크로 연결되어 있기 때문”
+당뇨병의 pathogenesis
+- Pathogenesis는 치료를 위해 알아야 함.
+- Insulin은 liver, muscle에 당을 uptake시켜 혈당을 낮춤 → 이렇게 저장되어 있던 당이 fasting 시 혈중으로 다시 공급되기 때문에 먹지 않아도 어느 정도 버틸 수 있음
+cf) 아무것도 먹지 않아도 버틸 수 있는 시간 “72시간(3일)”
+병적인 저혈당을 진단하기 위해 72시간 fasting test를 하는 이유 (3일 안에 저혈당이 오면 병적임을 의미)
+1) 베타 세포의 Insulin Secretion 문제: 베타 세포의 기능 문제 혹은 mass 자체가 적을 수도 있음
+2) Insulin Resistance: 분비는 잘 되지만 Insulin의 역할인 liver, muscle로의 uptake가 잘 이루어지지 않음.
+과거 2형 당뇨병의 Pathogenesis (교수님 학생 때 수준, Beta cell 장애)
+- Type II DM: insulin은 포도당을 필요한 기관으로 보내주고 남은 것은 해체하고 필요한 만큼만 두어야 하는데 그 일을 잘 못 한다. 2)기전
+- 일을 잘 못 하니까 수로 밀어붙여 hyperinsulinemia → 더 이상 Insulin을 분비하지 못하게 되면서 혈당이 올라감 1)기전
+- Liver에서 저혈당으로 착각해 gluconeogenesis 등의 작용으로 혈당의 생성 자체를 증가시킴
+- Adipose tissue에서 lipolysis, inflammation 등에 의해 Fatty acid가 혈당을 더 증가시킴
+- 이렇게 두 가지 기전이 함께 작용하여 발생하며, 어느 기전이 더 강하게 작용하냐에 따라 다양하게 존재
+26검) 올해 adipose tissue의 inflammation이 혈당이 올라가는 원인이라고 추가로 설명하셨습니다.
+개인적으로 의아하여 찾아보니 adipose tissue의 만성 염증이 염증성 사이토카인(TNF-α, IL-6 등) 분비를 늘리고, 이게 IκB kinase β라는 효소를 활성화해서 인슐린 신호 전달 단백질인 IRS-1를 공격하면서 인슐린 신호를 끊어버려 인슐린 저항성이 상승하는 기전이라고 합니다. 자세히 알 필요는 당연히 없지만 궁금하신 분들만 참고해주세요.
+과거의 Pathogenesis와 그에 따른 약물 계열
+1) Insulin resistance → Insulin resistance 개선 약제
+insulin이 일을 잘 못 해서 생기는 resistance 해결하려면? 일을 잘하게 해주면 된다.
+→ Metformin, TZD(thiazolidinedione) (나중에 다른 교수님이 알려줄 것)
+2) Beta cell의 Insulin secretion insufficiency → Insulin secretagogues (분비 촉진제)
+= Beta cell 장애를 해결하기 위한 Sulfonylurea (지친 beta cell을 쥐어짬)
+3) Beta cell의 Insulin secretion insufficiency → Insulin을 밖에서 넣어주는 약
+현재 2형 당뇨병의 Pathogenesis (추가된 기전)
+(4) SGLT-2
+- 포도당이 조금이라도 신장으로 나가버리면 안 됨
+- Proximal Tubule에 SGLT1(10% 흡수), SGLT2(가장 많은 역할, 90% 흡수) 존재 → 100% 흡수
+- 몸이 알아서 항상성을 유지함
+- 당뇨가 있으면 SGLT2가 수가 더 많아지며 일을 더 많이 하게 되며 흡수하는 양의 역치도 높아지게 된다 → 안 그래도 혈당이 높은데 정상적인 상태에서 못 받아들이는 양까지 다 재흡수해버린다. = 고장난 SGLT2
+→ pathogenesis 4) SGLT2에 의한 포도당 재흡수가 더 증가 → SGLT-2 inhibitor
+- 사용하다 보니 Cardiorenal benefit (보호효과)를 보이면서 사용영역을 넓혀가고 있음
+- 문제점: 소변에 당이 많아져 균이 자라기 좋아짐 → UTI
+(5) Alpha Cell
+- 역할: Glucagon(혈당을 올려줌) 분비
+- 이 Alpha cell도 고장남
+→ pathogenesis 5) Alpha cell의 과다작용 → Alpha cell 억제제 (아직 개발 단계)
++ pathogenesis 6) 뇌에서 NT의 문제 (아직 정확히 밝혀지진 않음)
+22ま
+(6) Incretin
+- 동일한 용량의 포도당을 경구투여했을 때 주사투여보다 Insulin이 훨씬 많이 분비됨 23Pま
+- 소장의 L cell, K cell에서 gut hormone이 나와 insulin 분비를 자극. 그 호르몬이 GIP, GLP-1 26Pま
+- Gut에서 분비하는 GIP, GLP-1 → Pancreas Beta cell 작용 → Insulin secretion 증가 → 혈당 낮춤
+- Insulin을 늘려준다는 의미로 Incretin(GIP, GLP-1 통칭)이라고 명명
+- 하지만 그동안은 Incretin을 inactive form으로 전환시켜 버리는 DPP-4 때문에 약으로의 개발이 어려웠음 → 기술이 발전해 DPP-4 Inhibitor 개발됨
+- 여기서 끝내지 않고 (억제론 부족) GIP, GLP-1 개발. 현재 일주일에 한 번 주사로 투여하는 GLP-1 주사제가 개발됨 (Peptide 성분으로 소화되기 때문에 경구투여 불가했지만 내년에 경구도 들어올 예정)
+- 처음에는 1)Insulin 분비 증가만을 목적으로 개발하였지만, 뇌에 작용하여 2)식욕을 떨어뜨리고 위에서 3)소화도 천천히 이루어지게 하는(포만감 유지, 포도당의 빠른 흡수를 막아줌) 효과가 나타남
+- 당뇨 치료제이자 동시에 비만 치료제 개발
+- 당뇨 치료제는 “Ozempic®” 비만 치료제는 “Wegovy®” (용량의 차이, 체중 감소 10% 정도)
+- GIP는 GLP-1과 비슷하게 작용하면서 지방을 태워주는 역할을 함. 같이 사용하면 성능 향상
+→ GLP-1, GIP dual agonist “Mounjaro®” (성분명 Tirzepatide, 체중 감소 15% 정도)
+- GLP-1의 위 배출 지연 효과 때문에 오심, 구토 등 부작용 발생 가능
+(7) Microbiome
+- 비만만 개선해주면 고혈압, 고지혈증도 좋아질 수 있다.
+- 비만만 해결해주면 되니까 새로운 치료제를 개발 중
+- 장내 세균들이 건강한 균총을 이루고 있는 경우 Metabolic syndrome 발생률이 줄어듦
+- 하지만 건강한 균총은 단시간에 형성되지 않으며, 장기간의 건강한 식습관이 축적되어 형성됨
+pf) 단순히 유산균을 날마다 먹는다고 되는 게 아니라, 유산균이 살아갈 수 있는 환경을 조성해야 한다. 그 방법은 건강한 식단을 형성하는 것.
+- 가공식품보다는 집밥이나 건강한 음식 위주로 첨가물 없이 꾸준히 먹어 줘야 건강한 microbiome을 형성할 수 있다.
+- 지금부터라도 열심히 하면 만성질환이 잘 오는 중년에 좋은 장내 균종으로 보호가 될 것
+Pathogenesis 정리 25ま26Pま
+- Beta cell의 장애 (insulin 분비 부족)
+- insulin resistance 증가
+- 신장에서 포도당 재흡수 증가
+- gut의 microbiome의 이상
+- incretin 반응 감소 또는 이상 25ま
+- 췌장 Alpha cell의 글루카곤 분비 증가
+- inflammation의 이상
+- 뇌의 NT의 이상
+이미지의 12가지 요소 강조 25Pま
+2. 부신
+Ⅰ. 부신질환 - 서론
+1. 부신(Adrenal Gland)의 해부학적 특징
+- Kidney 위에, 후복강 안에, 손으로 만져지지 않는, CT에서 ㅅ(시옷)자 모양, 삼각형 모양
+※ 부신이 두꺼워졌는지 (adrenal hyperplasia인지) 아는 방법
+▶ CT axial (transverse) view에서 횡격막 두께와 비교
+→ Normal: 횡격막 두께와 비슷
+→ Hyperplasia: 횡격막 두께보다 두꺼워짐
+▶동그라미 친 부분 정상 부신 ▶횡격막 두께와 부신 두께가 비슷하므로 정상
+2. 부신은 호르몬을 분비하는 내분비 기관이다.
+1) Mineralocorticoids (Aldosterone) : 우리 몸의 volume 유지
+2) Glucocorticoids (Cortisol) (Steroid) : 생활에 필요한 호르몬, 힘을 내게 하는 호르몬
+3) Adrenal androgen precursors (Dehydroepiandrosterone(DHEA), Androstenedione)
+pf) ovary나 testis에 비해 양과 작용이 미미하기 때문에 주로 다루지 않겠다
+- 이런 호르몬을 만드는 데 있어 원료가 되는 것은 콜레스테롤
+pf) 콜레스테롤은 무조건 나쁜 게 아니다. 많아졌을 때 문제고, 우리 몸에 필요한 만큼 있어야 한다.
+- 콜레스테롤이 부신 안의 여러 enzyme들을 통해 아래 그림의 과정을 거쳐 다양한 종류의 호르몬이 된다.
+- 선천적, 유전적으로 호르몬을 만드는 대사효소에 부족이나 이상이 있는 경우 호르몬 이상이 나타날 수 있다.　(소아과에서 다룰 이야기)
+이전 강의에서 언급하신 내분비 법칙 3가지
+1) 내분비 기관들은 서로 유기적으로 연결되어 있다.
+2) 호르몬이 체내 순환할 때 바로 기관에 작용하지 않도록 단백질에 결합하여 운반된다.
+3) 내분비 기관들은 서로가 서로를 negative/positive feedback으로 제어한다.
+3. 부신을 관장하는 기관 : HPA [Hypothalamic-Pituitary-Adrenal] axis
+- Hypothalamus (CRH 분비)
+▶ACTH 분비를 관리
+- Pituitary (ACTH 분비)
+▶ACTH는 glucocorticoid, androgen precursor 분비를 관리
+※ 그런데, Mineralocorticoids는 HPA axis의 영향을 받지 않는다!!
+▶Aldosterone은 Kidney(Glomerulus)의 영향을 받고,
+Glucocorticoids와 Adrenal androgen precursors만
+HPA axis 영향 하에 움직인다.
+※ HPA axis의 negative feedback
+▶ 정상인의 경우, 몸에서 steroid가 부족하면 ACTH 증가하고, steroid가 많으면 ACTH 감소한다.
+- Pituitary 수술병력 혹은 사고가 난 경우, tumor가 생긴 경우 ACTH 분비가 감소하고 결국 steroid도 분비가 잘 되지 않는다.
+스테로이드
+: 우리 몸이 스트레스 상황을 견뎌내게 하고, 혈압과 혈당도 유지시켜주고, 전해질도 맞춰주는 역할을 한다.
+-> 스트레스로 몸이 버텨야 될 것 같으면 어떻게든 스테로이드 수치가 올라야 하지만, 올라가지 않으면
+문제가 발생하는 것이다.
+4. Glucocorticoids (Cortisol)
+혈압, 혈당, 전해질을 유지해주는 중요한 호르몬
+일중 분비가 일정하지 않다 (Circadian rhythm)
+낮에는 힘을 : 코티솔 많이, 아침 8시-9시 피크
+밤에는 잠을 : 코티솔 적게, 저녁 10시-11시 최저
+밤에 스테로이드 많이 나오면 잠을 잘 못 잔다.
+※ 참고치를 정하기 어렵다
+▶ 한번 피 빼서 알 수 없다 (불가능은 아니지만 좋은 방법 아님)
+→ 왜냐면, 일중 시간에 따라서도 다르고, 스트레스 상황에 따라서도 다르기 때문에
+▶호르몬이 부족한지 알고 싶을 때 – 호르몬이 가장 많이 분비되는 아침에 검사
+▶호르몬이 과한지 알고 싶을 때 – 호르몬이 가장 적게 분비되는 밤에 검사
+5. Mineralocorticoids (Aldosterone) - RAA system의 영향을 받아 움직인다.
+- volume을 유지해 혈압 유지에 중요한 역할을 한다.
+ACTH(HPA axis)의 영향을 받지 않는다.
+kidney의 Juxtaglomerular cell에서 감지, 혈압이 떨어지면 RAAS 작동
+- 물과 소듐을 끌어들임으로써 volume을 조절하고 포타슘은 밖으로 내보낸다.
+고장나면 계속 분비돼서 혈압이 엄청 올라가고 포타슘을 내보내 hypokalemia 발생
+pf) 소듐은 kidney의 다른 장치 때문에 계속 올라가진 않는다.
+- 포타슘이 빠지면서 근육에 마비가 생길 수 있다.
+- primary aldosteronism(부신 문제)：고혈압약(CCB 등)으로 제어가 안 되는 고혈압. 포타슘을 아예 몸 밖으로 내보냄.
+pf) 초기에 빨리 발견하면 포타슘이 정상 수치로 나타날 수도 있기 때문에 함부로 r/o하지 말아야 한다. 젊은 나이에 조절되지 않는 고혈압이 있다면 의심.
+- thyrotoxic periodic paralysis : 갑상선 호르몬이 포타슘을 cell 내로 이동시켜 hypokalemia가 발생
+→ 항갑상선제, 베타차단제로 치료
+ex) 내 몸에 volume이 부족한거 같다
+(Juxtaglomerular cell에서 판단)
+→ Renin 분비 증가 → Angiotensin Ⅱ가 부신 자극
+→ Aldosterone 분비
+→ Na+ retention (물이 따라와 볼륨 유지),
+동시에 K+을 excretion
+▶ Aldosterone이 부신의 문제(Primary)로 과다 분비가 되면, Renin 감소,
+▶ Renin이 콩팥의 문제(Secondary)로 과다 분비가 되면, Aldosterone 과다 분비
+Ⅱ. 부신질환 – 호르몬 과다 (Excess)
+1. 개요
+- 호르몬이 과다한 환자들은 대부분 adrenal gland에 혹이 있다.
+pf) 혹에서 aldosterone 또는 cortisol을 분비할 수도, 둘 다 분비할 수도, 또 다른 물질을 분비할 수도 있다.
+- 양쪽이 커져 있거나 한쪽만 커져 있거나, mass가 한쪽 or 양쪽에 있거나 등의 문제가 있다.
+→ 삼각형 모양, ㅅ자 모양으로 보여야되는데 동그랗게 보인다.
+(동그랗게 보이면 adrenal mass인데 문제는 있어도 안만져짐)
+- 부신은 만져지지 않으므로, 다른 이유로 복부CT를 찍었다가 우연히 발견되는 경우가 가장 많음
+치료는 제거수술
+수술하지 않고 혈압약만 주다 보면 합병증이 올 수 있다.
+호르몬이 부족한 경우엔 호르몬을 준다.
+→ 알도스테론 부족엔 Fludrocortisone / cortisol 부족엔 steroid
+암이면 수술
+부신 질환 수술 적응증 간단히 언급하셨습니다
+a. 암이 의심될 때(adrenal mass 발견시 평가해볼 필요가 있어)
+-암 진단은 주로 Biopsy를 하지만, 부신은 굉장히 깊숙하게 있어서 Biopsy 하기가 어렵고, 다른장기가 손상받을 확률이 높습니다. Adrenal Gland에서는 주로 피질에 암이 발생하는데, 부신피질에 발생한 암은 바늘을 찔러 조직을 채취하는 것만으로는 진단할 수 없습니다. 거기다 잘못하면 주변 조직으로 seeding 가능성 또한 존재합니다. 하지만, 다른 암이 전이된 걸로 의심될 때, Lymphoma 등 부신피질암이 아닌 다른 암이라고 의심이 되면 위험해도 조직검사를 시행합니다.
+b. 호르몬에 이상이 있을 때 25Pま
+- Cortisol이 많아진 것 (부신 피질 문제) → Cushing syndrome
+- Aldosterone이 많아진 것 (부신 피질 문제) → Primary Aldosteronism
+- Catecholamine이 많아진 것 (부신 수질 23Pま 문제) → Pheochromocytoma
+: 부신 수질에 혹이 생기면 수질에서 분비하는 catecholamine이 많이 나오는 문제가 발생한다.
+- 치료는 공통적으로 3가지 다 mass만 제거해주면 깨끗이 낫는다. 23Pま
+2. Cushing syndrome – Cortisol 증가
+1) 특징적인 모습 22ま23ま
+cortisol 많아지면 지방이 늘어난다.
+- Moon face, 과거에 비해 턱선 사라짐, Buffalo hump (목 뒤, 어깨에 나타나는 특징적 소견) 21Pま, Central obesity (비만인데 중심성 비만; 팔다리는 복부에 비하면 가는 편), 자색 선조(복부에)
+- 환자에게 이런 모습이 보이면 당뇨약만 주고 끝낼 게 아니라 Cushing syndrome을 의심해야 한다.
+- 내부적으로는 당뇨, 고혈압, 고지혈증, 골다공증 23Pま이 올 수 있다.
+- 교수님은 막대를 짚고 다니는 20대 쿠싱신드롬 환자를 보셨다고 말씀해주시며 뼈가 너무 약했다는 것을 강조하셨습니다.
+원인: 부신에 문제(mass or hyperplasia)로 인한 primary
+2) 우리 몸에 Glucocorticoid가 증가할 수 있는 매커니즘
+① ACTH-independent Cushing SD = primary hypercortisolism
+ACTH 감소
+: Adrenal gland에서 Primary하게 (hyperplasia or mass)
+Glucocorticoid 생성 증가
+② ACTH-dependent Cushing SD = Secondary hypercortisolism
+ACTH 증가
+- Cushing Disease
+: Secondary로 Pituitary에서 ACTH가 많아져 Glucocorticoid 생성 증가
+- Ectopic Cushing Syndrome
+: 폐암과 같이 pituitary가 아닌 다른 곳에 생긴 암이나 암세포 자체에서 ACTH를 분비하여 glucocorticoid 생성 증가
+암세포의 작용 때문에 비만하지 않다.
+③ Tertiary hypercortisolism
+: hypothalamus에 있는 혹에서 CRH 분비 (너무 드물다)
+④ Iatrogenic Cushing SD
+: 스테로이드를 장기간 맞다보면 어쨌든 양이 많아짐.
+steroid를 써야만 하는 병(ex. 천식, 면역질환)에서는 cushing SD이 나타나도 약을 끊으면 안 되므로 혈압을 관리해주고 당뇨나 골다공증이 나타나지 않게 예방해준다.
+오남용 문제가 생겼을 때 발생 가능하다.
+ex) 운동선수 스테로이드, 시골에서 할머니들 무릎 통증 때문에 일주일마다 맞는 steroid
+→ 오남용일 땐 끊기
+→ 따라서, Cushing syndrome으로 의심되는 환자를 보면, 가장 첫 번째로 Steroid 투여 history를 물어본다. 22ま23,25Pま25ま26Pま
+- HPA axis는 정상인 상황에서 ‘외부에서’ 장기적으로 계속 스테로이드가 들어오면 HPA axis 퇴화
+: 약을 끊으면 외부요인으로 인해 Tertiary adrenal insufficiency가 발생함. (뒤에 24p.에서 설명)
+3) Cushing SD가 의심될 때 진단 22ま
+교수님이 말하신 사고의 흐름을 그대로 써보았습니다.
+환자가 쿠싱신드롬의 외견을 보인다.
+steroid 투여 history를 물어본다. 25ま
+history가 없다면 단순 비만 or 진짜 Cushing SD
+그럼 steroid를 확인해야 하는데, 일중 변동 때문에 피 빼는 것 한 번으로는 알 수가 없다.
+24시간 하루 중의 코르티솔의 양을 측정해야 한다.
+그런데 24시간 동안 피를 다 빼냐? 그건 안 된다.
+어차피 대사 후 소변으로 나올 테니까 24시간 동안 소변으로 나오는 코르티솔을 측정하면 되겠구나
+그런데 cortisol은 진짜로 일을 하는 free form과 CBG와 결합된 total form이 있는데?
+다행히 소변으로 나오는 cortisol은 free form이다.
+→ 24hr urinary free cortisol 측정
+① 검사방법
+1. 24hr urinary free cortisol 측정 - 소변으로 측정 정확성↑ 22ま23ま25Pま
+- 24시간 측정해야 하는 이유: Cortisol이 일중 변화를 보이기 때문에
+- Urine인 이유: Cortisol은 일중 분비되는 양이 다르고, 피를 24시간 내내 뽑을 수 없음
+- Urine이 가능한 이유: 우리는 활성도가 있는 free cortisol 수치가 궁금한데, Total cortisol 중 Cortisol Binding Globulin (CBG)에 결합한 것은 콩팥에서 걸러지고 소변에 free cortisol이 나와서
+- 한계: 24시간의 소변을 모으는 건 매우 불편하여 환자의 순응도 떨어지고 소변 신뢰성 떨어진다.
+2. Overnight Dexamethasone suppression test 19ま22ま23Pま26Pま
+- 외부에서 고용량 스테로이드(가장 강한 것이 dexamethasone)를 줘서 억지로 몸에서 코르티솔이 잘 안 나오는 상황을 유도한다.
+→ 밤에 자기 전에 덱사메타손 두 알을 복용한 후 다음 날 아침에 피 검사를 한다.
+→ 피 검사를 했을 때 정상이라면 밤에 많은 스테로이드가 들어왔기 때문에 코르티솔은 거의
+안 나와야 한다. (실제로 거의 체크가 안 된다.)
+→ 그런데 adrenal gland에 뭔가 문제가 있어서 cortisol을 계속 분비하고 있는 상황이라면 피 검사
+를 했을 때 수치가 높게 (6-10) 나타나므로 구분할 수 있다. (기준치 1.6)
+3. Midnight plasma (or salivary) cortisol check - 측정이 편한게 장점, 우리나라 상용화X
+- 호르몬 결핍 의심될 때 → 아침 8시에 뽑는다, ‘제일 많아야하는 시간임에도 불구하고 이거밖에 안나오네’ 확인 가능
+- 호르몬 과분비 의심될 때 : Midnight plasma (or salivary) cortisol check → 밤 11시에 뽑는다. ‘제일 적어야하는 시간임에도 불구하고 이렇게나 많이 나오네’ 확인 가능
+- 보통 mass가 있는 경우 일중변동 상관없이 지속적으로 높은 수치를 보인다.
+1번 or 2번 방법 사용. 하지만 선별검사임.
+위양성이 나올 수 있기 때문. 수술까지 해야 하는데 선별검사만으로 치료를 하면 안 된다.
+② 확진 검사
+Low dose DEX (dexamethasone) test
+- 선별검사 중 하나 양성 나오면 시행
+- 이틀 동안 덱사메타손 low dose를 6시간 간격으로 계속 준다 (총량은 많다). 그리고 마지막 날에 cortisol 피검사
+→ 낮다: 정상
+→ 높다: 쿠싱신드롬 확진
+- 덱사메타손 (인공합성 코티솔) 사용 이유
+: 작용시간이 매우 길기 때문
+③ 확진이 되면 치료를 위해 ACTH 검사로 axis 중 어디에 문제가 있는지 찾는다.
+※ Cushing SD 진단 후 수술하기 위해, HPA axis 어느 단계에 문제가 있는지 구분할 수 있는 Key는?
+: ACTH 20Pま23Pま
+pf) 그냥 피 한번 빼면 확인 가능.
+- ACTH가 감소해 있을 경우 : Adrenal gland 자체 문제 (Primary) → 복부 CT 22ま23Pま
+- ACTH가 증가해 있을 경우 : Pituitary gland에 문제 (Secondary) → Sella MRI 23Pま
+- Sella MRI를 찍었는데 mass가 없으면 ectopic을 의심하고 다른 곳을 찾아봐야 한다.
+- 부위를 결정해야 수술을 할 수 있기 때문에 매우 중요한 검사입니다.
+※ ACTH 수치가 애매하게 올라간 경우, Pituitary MRI했는데 mass가 안나오는 경우
+① inferior petrosal sinus sampling
+Sella MRI는 일반 MRI로 잘 보이지 않는 아주 작은 Sella(뇌하수체가 들어있음)를 찍는 것
+- MRI에 안잡히는 아주 작은 mass일 수도 있고 조영제를 주입 후 찰나의 타이밍을 놓칠 수 있음
+▶ 이때는 inferior petrosal sinus sampling 시행 (But, 위험해서 웬만하면 안 함)
+- angiography하면서 들어가서 pituitary vein이 만나는 inferior petrosal sinus에서 ACTH가 얼마나 나오는지 체크, 여기서 ACTH가 안 나오면 pituitary가 아닌 다른 곳이 원인이라고 생각
+② High dose Dexamethasone suppression test (8mg HDDST)
+고용량 steroid를 줘서 만약 뇌하수체 문제라면 그래도 기능이 살아있으므로 negative feedback을 어느 정도는 가능하다.
+하지만 ectopic이라면 고용량인지 눈치를 챌 수 없어서 전혀 억제되지 않는다.
+정리)
+선별검사: 1mg ONDST
+확진검사: 2-day LDDST
+위치감별: 8mg HDDST
+③ CRH stimulation test
+뇌하수체에 혹이 있으면 CRH를 주면 ACTH가 나오고 cortisol이 나온다.
+만약 ectopic이라면 CRH를 준다 하더라도 cortisol이 더 많이 나오진 않는다.
+pf) 하지만 요새는 기술이 좋아서 그냥 Sella MRI찍으면 웬만하면 다 나온다.
+※ 실제 케이스
+▶쿠싱신드롬으로 외래 와서 lung ca.를 찾은 케이스
+lung에 small cell lung carcinoma가 있어서 ACTH가 많이 나와 cortisol이 올라간 Cushing SD 환자.
+이 환자는 호흡기에서 암 치료를 하다가 포타슘이 떨어져서 내분비내과로 보냈다. 혹시나 해서 24시간 urine test 했더니 free cortisol이 증가해 있었다. 코티솔이 너무 많아지면 알도스테론 수용체에도 붙어 알도스테론 같은 작용을 해서 포타슘이 감소할 수 있다. 환자가 비만하지 않아서 쿠싱증후군은 아닌 이상하다..? 확인해보니 ectopic으로 carcinoma가 원인이었다. 암은 사람을 마르게 하기 때문에 환자가 비만하지 않은 것이다.
+결론: SCLC에서 ACTH를 많이 분비해 cortisol이 많이 분비되었다. 이 환자는 cortisol이 높지만 암 환자기 때문에 쿠싱신드롬의 전형적 모양이 보이지 않은 것이다.
+※ Iatrogenic Cushing SD에서 스테로이드를 어떻게 끊어줘야 할까? 25Pま26Pま
+- 신경과적 질환, 천식, 류마티스 등 스테로이드가 치료에 꼭 필요한 환자들은 어쩔 수 없이 계속 사용
+- 오남용한 경우 끊긴 해야 한다.
+→ 갑자기 끊으면 HPA axis가 바로 살아나지 못해 환자에게 악영향 (혈압, 소듐 등등 문제로)
+→ HPA axis가 살아날 때까지 hydrocortisone(합성 cortisol) 주입하고 점차 tapering해서 끊어줘야 한다!
+pf) 축이 살아날 때까지의 기간은 환자에 따라 다르고 얼마나 걸릴지 모른다. (한 1-2년)
+- 절대 바로 끊지 말 것
+ex) Adrenal insufficiency 알 수 있는 방법 – 힘이 없고, 토한다, Cushing SD 의심되어 1st로 무조건 steroid history 있는지 질문한다!
+-> 있으면 언제 Steroid 복용 그만두었는지 여쭤본다, ACTH 주사를 주고 30-60분 정도 있다가 cortisol이 15 이상으로 잘 나오면 정상. 나오지 않으면 비정상. (ACTH Stimulation Test)
+-> 부신 기능 부전 확인, Iatrogenic에서 사용
+Iatrogenic Cushing Syndrome 환자는 24h 소변 검사와 같은 것들을 하는게 아니라,
+History taking을 하고 ACTH stimulation test를 시행해 HPA axis가 살아있는지를 봐야 한다. 23Pま
+● 코티솔이 부족한 상황 분류
+① primary insufficiency : adrenal cortex에서 분비를 못하는 경우. ACTH가 올라가 있다.
+② secondary insufficiency : pituitary gl.에서 ACTH가 나오지 못하는 상황
+③ tertiary insufficiency : 보통 밖에서 코르티솔이 들어와서 발생 (iatrogenic)
+25p) hypothalamus 문제(CRH부족)인 경우는 매우 드물어서 여기서는 tertiary라고 하지 않는다.
+● primary, secondary, tertiary 모두 ACTH stimulation test로 검사를 하게 된다. 22ま26Pま
+ACTH 자극 후 30분, 60분 뒤에 변화를 측정
+* ②, ③에서는 외부에서 ACTH를 주면 부신에서 다시 호르몬을 분비할 수도 있지 않나요?
+→ 부신이 오랫동안 일을 쉬면 다시 ACTH로 자극을 줘도 일하는 걸 까먹어서 호르몬 생산을 못 한다.
+정상 이상 cortisol이 나와야 하는데 안 나오면 adrenal insufficiency.
+정리) dexamethasone은 adrenal 과다일 때 주고 여전히 많이 나오는 걸 확인, CRH stimulation은 위치찾을 때, ACTH는 부신부전일 때.
+● primary, secondary, tertiary 구분하는 법
+외부 원인은 History taking으로 구별한다.
+→ 스테로이드 복용 과거력 있으면 tertiary
+복용 과거력이 없는 경우는 ACTH 수치를 확인한다.
+→ ACTH 수치가 높다 : primary → 복부 CT
+→ ACTH 수치가 낮다 : secondary → sella MRI
+정리) Cushing SD에서 내용을 가져와서 보자면
+- ACTH가 감소해 있을 경우 : Adrenal gland 자체 문제 (Primary) → 복부 CT
+- ACTH가 증가해 있을 경우 : Pituitary gland에 문제 (Secondary) → Sella MRI
+primary만 보자면 당연히 복부 CT를 찍어야 하고, 당연히 Cushing에선 ACTH가 줄고 부전에선 ACTH가 늘어 있습니다.
+<Case>
+25)작년 학습부까지는 없던 case입니다.
+61세, 여성
+의식저하
+sodium 119, serum osmol 261mosm, urine Na 45
+고혈압, losartan/thiazis 복용
+vomiting 심해서 내원
+해설
+sodium이 낮은 원인은 cortisol insufficiency로 생각
+thiazid 때문인 줄 알고 중단했는데 증상이 여전히 지속되어 cortisol 부족 의심
+알고보니 힘나는 주사(dexamethasone IM Hx.)를 지속적으로 맞다가 최근 아들네 집에서 지내면서 주사
+중단 -> steroid 부족(iatrogenic Cushing syndrome, 의식 저하까지 갈 수 있음)
+-> hydrocortisone 15-25 처방(HPA axis가 살아날 때까지 생리적 dose의 corticosteroid 처방)
+- secondary인 경우 ACTH isolated deficiency는 드묾(Sheehan’s syndrome은 예외)
+- tertiary(Cushing’s syndrome)인 경우 steroid 복용 여부 문진
+pf) 스트레스 상황에서 일시적으로 adrenal insufficiency가 오는 경우도 있음
+-정리
+모양으로도 구별이 가능하다 25Pま
+-primary->손, 점막 등에 색소침착
+-secondary->백면증(얼굴에 백반증) 20ま
+-tertiary->Cushing SD의 모양보임.
+< Adrenal insufficiency >
+25) 오른쪽 표에서 hyponatremia, hyperkalemia 언급하셨습니다(둘은 늘 반대로 나타남)
+hyponatremia면 cortisol이 안나오는구나 의심가능
+3. Primary Aldosteronism 22Pま20-23ま
+1) 선별검사 – ARR (Aldosterone to Renin ratio) 21Pま21ま23Pま25Pま
+- 정상인에서 알도스테론 많이 분비되면 레닌 저하되는 원리를 이용해서 선별검사에 활용
+- 혈중 aldosterone 수치가 올라간 것 확인하면 되는데, 변동성이 있을 수 있기 때문에 renin이 떨어져 있는 것까지 확인해준다. → 알도스테론과 레닌의 비율을 확인한다.
+- Primary는 Aldosterone/Renin 비(ARR) 증가
+- Secondary는 ARR 감소
+- ARR이 30보다 올라가 있다면 primary aldosteronism 의심하고 Adrenal Gland CT를 찍어 본다
+- curable 23Pま 한 질환이기 때문에 early detection이 굉장히 중요하다.
+2) 확진검사
+① fluid를 많이 줬는데 aldosterone이 많이 나온다 → 확진
+② 플루드로코르티손 억제 검사 (FST)를 주고 negative feedback 확인 (안 줄면 확진)
+▶ 물을 많이 주거나 (Saline infusion) : 짧은 시간에 많은 양 투여(시간당 1L)
+▶ 소금을 많이 주거나 (Sodium loading)
+▶ 알도스테론 자체를 투여하거나 (Fludrocortisone suppression test)
+▶ ACE를 inhibition 시키거나 (Captopril (ACEi))
+→ But 확진 검사는 위험해서 특별한 경우 외에는 자주 하진 않는다.
+수치가 아예 높거나 젊은 사람에게는 ARR 선별검사로 충분히 잘 맞는다. 애매할 때만 한다.
+※ 실제 케이스
+젊은 나이에 혈압이 170/100. 매우 높다.
+포타슘은 3.5가 정상인데 3.2로 떨어져 있으므로 혈압약만 주고 보내면 안 된다.
+→ 피검사로 ARR 측정. ARR 50.
+고혈압, 저칼륨혈증 → primary aldosteronism을 의심 → 신체 진찰, TFT, renin과 aldosteronism 검사 23ま25ま (좀 열심히 공부한 친구들은 TFT까지 생각할 수 있다. 갑상선 항진증에도 고혈압이 나타나기 때문)
+→ ARR이 50으로 30보다 큼 → primary aldosteronism 의심 환자
+- Adrenal CT에서 mass 발견됐지만, mass가 발견되고 바로 수술하는 것이 아니다.
+발견된 Mass는 Non-Function mass이고, 반대쪽 부신에 호르몬을 과다 분비하는 mass가 너무 작아 발견되지 않는 경우가 있다.
+- 수술 전에 반드시 Adrenal Venous Sampling(AVS) 필요하다 21Pま21ま23Pま
+pf) 반대쪽 제거해버리면 문제 있는 부분만 남으니까. 쿠싱과 다르게 한 번 더 체크 필요.
+- 허벅지 쪽에서 카테터 들어가서 양쪽 부신으로부터 나오는 혈액에서 알도스테론 농도 측정
+→ 어느 쪽이 문제인지 확인
+- mass에 대한 수술을 할 예정이라면 AVS 해서 어느 쪽을 수술해야 하는지 확인해야 함
+- 40세 이하에선 매우 작은 mass가 큰 영향 주는 것은 드문 일이기 때문에 AVS 많이 생략하고 바로 수술(교과서에 나온 내용) 20,21,23ま25Pま 26)언급x
+- 40세 이상에선 돌다리 두드리는 마음으로 AVS 진행 후 수술
+- AVS로 어느 쪽인지 잘 확인해놓고 검사 결과지에 Rt., Lt. 잘못 적으면 안됨, 특히 주의 필요
+- 오른쪽 mass가 눈에 띄게 보이지만, AVS 결과 알도스테론 수치에 영향을 주고 있는 건 왼쪽
+- Rt. adrenal v.는 IVC에서 바로 직각으로 꺾여있어서 Lt.보다 접근하기 어려움(검사 중에 혈관 찢길 수도 있음) -> 침습적 검사이기 때문에 안할 수 있으면 좋음
+- 만약 양쪽 다 문제면 수술 X, Mineralocorticoid Receptor Antagonist로 치료.
+양쪽에 있는 경우 증상이 너무 심하고 약으로 조절되지 않는 경우, 한쪽을 절제하면 호전될 수도 있음
+원발성 알도스테론증(Primary Aldosteronism, PA)'의 공식 진단 및 치료 알고리즘
+AI로 설명 붙입니다. 그냥 원발성 알도스테론증 정리입니다.
+참고로 ⊕⊕〇〇 (Low): 근거 수준 낮음 (관찰 연구 등)
+1단계-선별 (Use ARR): 혈압이 높고 PA가 의심되는 환자에게 알도스테론/레닌 비(ARR) 혈액 검사를 시행하여 의심 환자를 걸러냅니다.
+2단계-확진 (Confirmatory testing): '생리식염수 부하 검사' 등 억제 검사를 통해 진짜 PA가 맞는지 최종 도장을 찍습니다.
+3단계-영상 검사 (Adrenal CT): 부신의 모양을 봅니다. 수술을 원하지 않는 환자라면 굳이 더 찌르지 않고 바로 약물 치료(MR antagonist)로 넘어갑니다.
+4단계-침습적 위치 확인 (AVS): 수술을 할 계획이라면, CT에 보이는 혹이 가짜(우연종)일 수 있으므로 허벅지로 카테터를 넣어 양쪽 피를 직접 뽑아보는 부신정맥채혈(AVS)을 반드시 시행합니다.
+5단계-최종 치료:
+- Unilateral: 해당 부신을 잘라내는 수술(Adrenalectomy)을 합니다.
+- Bilateral: 양쪽 다 문제라면 수술이 불가능하므로, 스피로노락톤 같은 알도스테론 수용체 길항제(MR antagonist) 약물로 치료합니다.
+4. Pheochromocytoma
+1) 개요
+- 부신수질에서 카테콜아민을 생산하는 종양
+- 신경절을 따라 분포하며 부신수질 뿐 아니라 부신 외에서도 발생 가능
+; sympathetic, parasympathetic nervous system 신경절
+pf) 신경절을 따라 분포하기 때문에 부신에 있는 것을 pheochromocytoma, 부신 밖에 있는 것을 paraganglioma라고 한다(둘다 catecholamine 분비).
+- 두통, 고혈압, 당뇨(카테콜아민이 올라가서) 올 수 있음
+- episodic한 양상 보임: 멀쩡하다가 갑자기 확 분비되어 증상 발생
+ex) 소변 보다가 갑자기 기절
+pf) 실제로 당뇨환자에서 secondary 원인 찾으려고 CT를 찍었는데 mass를 발견. 분명 선별 피검사에서는 괜찮았는데 mass가 굉장히 커서 의심됨
+→ 집에 가기 전에 한 번만 더 Plasma-free metanephrines 검사를 했더니 그때는 올라갔다.
+이 mass가 있다고 항상 수치가 올라가는 게 아니라 긴장하는 순간에 올라갈 수 있다.
+→ 그래서 24h urine VMA 검사로 가능.
+23) 교수님께서 ppt로 보여주신 표입니다. pheochromocytoma의 증상들 한 번씩 읽고 넘어가주세요.
+2) 선별검사
+- urine은 너무 불편.
+- 요즘에는 혈액에서 Plasma-free metanephrines 측정 (카테콜아민의 대사산물), 민감도 되게 좋다.
+= 혈액검사
+- 선별검사에 확인이 되면, CT로 위치 확인
+- 민감도 100%가 아니기 때문에 24hr 소변을 모아 대사산물 검사도 같이 한다. (VMA, metanephrine)
+3) 유전되는 Syndrome으로 나타나는 특징 (Pheochromocytoma-Associated Syndromes)
+- 유전자 이상으로 일어날 수 있으니까 gene 검사 필요
+- 가족력 확인 필요, 가족력이 없더라도 본인이 첫 번째 발현일 수도 있기 때문에 gene 검사 필요
+- 일종의 암으로 보고 전이, 재발 가능성 평가
+▶ Neurofibromatosis type 1 (NF1)
+▶ Multiple endocrine neoplasia type 2A and type 2B (MEN 2A, MEN 2B)
+▶ Von Hippel-Lindau syndrome (VHL)
+▶ Paraganglioma syndromes (PGL)
+▶ Familial pheochromocytoma (FP)
+26) 유전검사가 필요하다 정도로만 설명하셨습니다.
+4) 치료: 수술
+- 바로 수술하면 안 됨! 그냥 수술 들어가면, mass 만지는 순간 혈압이 쭉 올라갈 수 있다
+- 수술 2주 전부터 전처치 필요 → alpha blocker 줘서 카테콜아민 안정화
+- alpha blocker 줬는데 tachycardia 오면 beta blocker 추가
+- beta blocker만 주거나, beta 먼저 주고 alpha 주면 혈압이 쭉 올라갈 수 있기 때문에 주의
+항상 alpha
+순서 중요!! alpha blocker를 먼저 주고 필요하면 beta blocker를 추가한다!!! 19ま20,22,23,25,26Pま
+Primary로 adrenal gland에 문제가 생겨서 adrenal insufficiency 온 경우 ACTH가 상승한다.
+→ ACTH는 melatonin과 family라서 손, 점막 등의 피부에 색소침착
+이런 모습들만 봐도 ACTH가 높아 primary한 문제가 있는 환자임을 추측할 수 있다.
+Ⅲ. 부신질환 – Adrenal gland Cancer
+어디에 있든 혹이 있으면 암 or not이 중요. 부신에서는 암 말고도 function 유무가 중요.
+- 암이 의심되거나 호르몬 분비 기능을 할 때(Aldosteronism이나 Cushing, pheochromocytoma) 수술
+만져지지 않기 때문에 주로 우연히 CT를 하다 발견.
+- 조직검사는 잘 안 한다.
+이유: 부신 암 자체가 드물기도 하고 진단을 하려면 종양 전체를 떼어내서 비율로 진단해야 하며, specimen이 너무 작으면 진단할 수 없다(FNA 등 불가), 검사하려다가 파종 가능성도 존재한다.
+다른 암이 전이되어 검사 후 치료 방향을 바꿀 수 있다고 판단되면 한다.
+수술을 취소하고 전신 항암제나 약물로 치료해야 하는 방향으로 바꿔야 함.
+- 그 전에 꼭 Plasma-free metanephrines을 검사해서 Pheochromocytoma r/o해야함. 26Pま
+- 크기가 4cm 넘어가면 높은 확률로 암 20Pま21Pま26王Pま
+- Noncontrast CT attenuation value HU이 20보다 높으면 암일 확률 높다
+: HU(Hounsfield Unit) 낮으면 지방이 많다는 것. 지방이 많으면 암이 아닐 확률 높다.
+(암기하지 않아도 된다고 하셨습니다. 4cm는 꼭 알기)
+26) 참고로 다른 과목에서 배웠듯이 tumor니까 장축이 기준, 림프절은 단축이 기준
+- 조영제 washout rate가 낮다
+선별검사로 Cushing SD, Pheochromocytoma, Aldosteronism 선별검사해서 function 여부 확인
+25ま26Pま
+Cushing SD: 24h 소변 or 1mg ONDST
+Pheochromocytoma: 소변은 귀찮으니까 Plasma-free metanephrines
+Primary Aldosteronism: ARR 비
+다 정상이면 function 없는 것
+- Functional 문제 없더라도 Malignant 라면 수술. 수술은 주로 복강경.
+기출 문제
+1. 대사 증후군 및 제2형 당뇨병의 병태 생리 (21-25 총 5문제)
+25 기출
+30
+37세 여자 환자의 검진 결과이다. 대사증후군의 구성 요소 중, 이상 소견에 해당되는 것은?
+① 체질량지수: 26 kg/m²
+② 중성지방: 250 mg/dL
+③ 고밀도 콜레스테롤(HDL): 61 mg/dL
+④ 저밀도 콜레스테롤(LDL): 200 mg/dL
+⑤ 공복혈당: 95 mg/dL
+답:②
+1) 비만의 기준 : 남자 허리둘레 90cm 이상, 여자 허리둘레 80cm이상 (아시아인 기준)
+2) 혈압 : 수축기 혈압 130이상 또는 이완기 혈압 85이상이거나 고혈압 있을 때
+3) hyperglycemia : 공복혈당 100이상이거나 당뇨병 있을 때
+4) hypertriglycermidema : triglyceride 150이상
+5) Low HDL cholesterol : 남자 50 미만, 여자 40미만
+① 체질량지수는 대사증후군 진단 기준에 포함되지 않는다.
+② 150 이상이므로 해당된다.
+③ 진단기준(40) 이상이므로 해당되지 않는다.
+④ 저밀도 콜레스테롤(LDL)은 진단기준에 포함되지 않는다.
+⑤ 100 이하이므로 해당되지 않는다.
+내분비학 08번 김진화p 학습부
+(2) Metabolic Syndrome 진단 기준 22,23,25Pま21,23ま
+25Pf) 수업 포인트: 대사 증후군을 진단할 수 있어야 한다
+25Pま 다음 중 Metabolic syndrome의 요소가 아닌 것은?
+LDL, BMI 함정으로 내놓거나 숫자만 바꾸는 형식으로 시험에 출제하기 좋겠다고 언급하셨습니다.
+1) 비만의 기준 : 남자 허리둘레 90cm 이상, 여자 허리둘레 80cm이상 (아시아인 기준)
+2) 혈압 : 수축기 혈압 130이상 또는 이완기 혈압 85이상이거나 고혈압 있을 때
+3) hyperglycemia : 공복혈당 100이상이거나 당뇨병 있을 때 21ま
+4) hypertriglycermidema : triglyceride 150이상
+5) Low HDL cholesterol : 남자 50 미만, 여자 40미만
+✔ 고혈당(3) 고혈압(2) 비만(1) 이상지질혈증(4,5)에 대한 요소를 5개로 제시하였고, 이 중 3개 이상인 경우 Metabolic syndrome이라고 정의한다
+함정 포인트
+1) 비만의 기준은 BMI가 아닌 허리 둘레입니다.
+2) LDL이 아닌 HDL(많을수록 좋음)이 떨어진 것이 기준입니다.
+최근 이를 이용한 GLP-1(위고비), DPP-4 INH등의 약제도 개발되고 있습니다.
+나머지는 맞는 설명입니다.
+내분비학 08번 김진화p 학습부
+(3) Type 2 DM
+당뇨병 개요
+- 당뇨병은 현재 6명중 1명 꼴로 매우 많음.
+중년뿐만이 아니라 20~30대 청년에서도 당뇨병 유병률이 증가중임.
+- 당뇨병의 합병증 : “유병 기간이 길어질수록 합병증의 발생 위험도는 증가합니다” 25Pま
+Ex. 20살에 당뇨병 진단을 받은 환자의 10년 후 30세 때의 합병증 발생 위험과 50살에 당뇨병 진단을 받은 환자의 10년 후 60세 떄의 합병증 발생 위험은 동일합니다. (나이와 무관)
+따라서 합병증 발생을 방지하기 위해서는 조기에 진단하고 빠르게 치료에 들어가는 것이 중요합니다.
+- 합병증 예시: 뇌졸중, 심근경색, 다리혈관 막힘, 미세혈관(눈), 콩판, 신경 등
+여기서 더 나아가 감염, 인지기능장애(치매), 암, 골다공증도 연관되어 있음
+“모든 장기는 네트워크로 연결되어 있기 때문”
+당뇨병의 pathogenesis
+Pathogenesis는 치료를 위해 알아야 함.
+Insulin은 liver, muscle에 당을 uptake시켜 혈당을 낮춤 → 이렇게 저장되어 있던 당이 fasting 시 혈중으로 다시 공급되기 때문에 먹지 않아도 어느 정도 버틸 수 있음
+cf) 아무것도 먹지 않아도 버틸 수 있는 시간 “72시간(3일)”
+병적인 저혈당을 진단하기 위해 72시간 fasting test를 하는 이유 (3일 안에 저혈당이 오면 병적임을 의미)
+1) 베타 세포의 Insulin Secretion 문제: 베타 세포의 기능 문제 혹은 mass 자체가 적을수도 있음
+2) Insulin Resistance: 분비는 잘 되지만 Insulin의 역할인 liver, muscle로의 uptake가 잘 이루어지지 않음.
+Type I DM: pancreas 베타세포에서 Insulin이 아예 나오지 않음 (Autoimmune disease, Idiopathic) → Insulin을 투여하여 치료
+과거 2형 당뇨병의 Pathogenesis
+Type II DM: Insulin은 나오지만 Insulin resistance 문제로 일을 하지 못함 2)기전
+- 초반에는 hyperinsulinemia → 더 이상 Insulin을 분비하지 못하게 되면서 혈당이 올라감 1)기전
+- Liver에서 gluconeogenesis 등의 작용으로 혈당의 생성 자체를 증가시킴
+Adipose tissue에서 lipolysis 등에 의해 Fatty acid가 혈당을 더 증가시킴
+이렇게 두가지 기전이 함께 작용하여 발생하며, 어느 기전이 더 강하게 작용하냐에 따라 다양하게 존재
+22ま
+현재 2형 당뇨병의 Pathogenesis (추가 기전)
+pancreas의 beta cell 뿐만 아니라 글루카곤을 분비하는 alpha cell(liver에서의 글루코스 생산 증가 역할)의 과다생산 문제
+간에서의 당신생 증가
+지방분해 증가: 비만인 사람들은 지방분해가 더 많기 때문에 혈당이 더 올라가게 됨
+근육에서의 포도당 흡수 감소
+뇌의 신경전달물질 중 혈당을 올리는 물질들이 발견됨. 아직 정확히 밝혀지지는 않았지만 뇌에서도 관여를 한다 정도.
+인크레틴 효과 감소와 포도당 재흡수 증가 두가지 기전에 대해 이제부터 자세히 다룰 것임 (약이 개발되었기 때문)
+Pathogenesis에 따른 약물 계열
+1) Insulin resistance → Insulin resistance 개선 약제
+2) Beta cell의 Insulin secretion insufficiency → Insulin secretagogues
+3) Alpha cell의 과다작용(글루카곤) → Alpha cell 억제제 (아직 개발 단계)
+25년도에 강조하신 자료입니다!
+수업시간에 강조하신 내용입니다. 하나하나 정확히 숙지하고 계시면 좋을 것 같습니다.
+한 사람에게서 5개 중 3개 이상이 해당되면 대사증후군이라고 진단
+1) 비만의 기준 : 남자 허리둘레 90cm 이상, 여자 허리둘레 80cm이상
+2) 혈압 : 수축기 혈압 130 이상 또는 이완기 혈압 85 이상이거나, 고혈압 있을 때
+3) hyperglycemia : 공복혈당 100이상이거나 당뇨병 있을 때
+4) hypertriglycermidema : triglyceride 150이상
+5) Low HDL cholesterol : 남자 50 미만, 여자 40미만
+따라서, 저밀도 콜레스테롤은 진단기준에 포함되지 않습니다.
+1. 대사증후군 - 2형 당뇨병의 병태생리
+- 비만, 당뇨병, 이상지질혈증, 고혈압 23,22Pま 넷 중 하나만 오는 것이 아니라 여러개가 한꺼번에 온다.
+-> 이 네 가지 중 여러개가 한 사람한테서 나타나는 것을 대사증후군 metabolic syndrome이라고 한다.
+-> 다른 걸 미리 진단하고 예방하기 위해서 서로가 연관된다는 사실을 알고 있어야 한다.
+-> 저 넷중 하나만 있어도 다른 질환들 생길 가능성 존재
+- 네 가지 질병은 인슐린에 대한 작용이 떨어지는 인슐린 저항성을 기반으로 하고 있다.
+(1) 대사증후군의 정의
+비만, 당뇨병, 이상지질혈증, 고혈압이 한 개인에서 군집되어 나타나는 것
+기저에는 인슐린 저항성이 존재하며 상호유발할 수 있음 또한, 심혈관 질환의 위험을 증가시킴
+(2) Metabolic Syndrome 진단 기준 23,22,21Pま 21ま
+정확히 기억하고 있어야 한다고 하셨습니다. 23,22Pま 정확히 암기!
+한 사람에게서 5개 중 3개 이상이 해당되면 대사증후군이라고 진단
+1) 비만의 기준 : 남자 허리둘레 90cm 이상, 여자 허리둘레 80cm이상
+2) 혈압 : 수축기 혈압 130 이상 또는 이완기 혈압 85 이상이거나, 고혈압 있을때
+3) hyperglycemia : 공복혈당 100이상이거나 당뇨병 있을 때 21ま
+4) hypertriglycermidema : triglyceride 150이상
+5) Low HDL cholesterol : 남자 50 미만, 여자 40미만
+인크레틴 효과 감소, 인슐린 분비 장애(췌장 베타세포 이상), 글루카곤 분비 증가(췌장 알파세포 이상), 당신생 증가, 신경전달물질 이상, 포도당 흡수 감소, 포도당 재흡수 증가, 지방분해 증가
+추가로 교수님께서 비정상 gut microbiome 언급하셨습니다.
+현재 당뇨병의 Pathogenesis
+췌장에서 Beta cell의 인슐린 분비 장애 뿐만 아니라 Alpha cell이 분비하는 글루카곤 증가, 뇌에서 신경전달물질 이상, 신장에서 포도당 재흡수 증가, Incretin 효과 감소 등 다양한 기전이 나타난다. +) 비정상 Gut microbiome
+왜 알아야 하나? 반대작용을 일으킴으로써 치료에 이용하기 위해 (약을 개발하기 위해서)
+2. 대사증후군 - 2형 당뇨병의 병태생리
+(1) 대사증후군의 정의
+비만, 당뇨병, 이상지질혈증, 고혈압이 한 개인에서 군집되어 나타나는 것
+기저에는 인슐린 저항성이 존재하며 상호 유발할 수 있음 또한, 심혈관 질환의 위험을 증가시킴
+(2) Metabolic Syndrome 진단 기준 21Pま
+모두 읽어주셨으며 꼭 외워야 한다고 하셨습니다.
+한 사람에게서 5개 중 3개 이상이 해당되면 대사증후군이라고 진단
+2. 부신 질환
+25 기출
+29
+35세 남자가 두통을 호소하며 응급실에 내원하였다. 혈압은 190/100 mmHg였고 응급처치를 시행하였다. 다음 검사 중 시행하지 않아도 되는 것은?
+① Plasma renin, aldosterone
+② Serum K
+③ ACTH stimulating factor
+④ Plasma metanephrine
+⑤ 24시간 소변 free cortisol
+답: ③
+두통과 고혈압이 있고 CT상 부신에 mass가 보이는 것으로 보아 adrenal H가 과다분비되는 pheochromocytoma, primary aldosteronism, cushing SD 등이 의심된다.
+primary aldosteronism
+-aldosterone이 과다분비되면 k가 배출되므로 k농도를 측정해 aldosterone과잉 여부를 의심한다.
+(특히 고혈압, 하지마비가 나타난 경우 aldosteronism에 의한 hypokalemia 의심)
+-screening test: ARR(plasa renin, aldosterone)
+-확진검사: volume 증가 상황(물, 소금, 알도스테론, ACEI) 연출 후 알도스테론 수치 측정, 환자에게 위험할 수 있으므로 선별검사에서 정황이 확실한 경우는 건너뛰기도 한다.
+-이후 mass 여부를 확인하기 위해 복부CT를 찍고, mass가 있을 경우 양쪽 부신 중 진짜 호르몬 과다분비하는 쪽이 어딘지 확인하기 위해 Adrenal venous sampling 실시(위험하고 40세 이하에서는 보이지 않을 정도로 작은 mass가 영향을 주는 경우가 드물기 때문에 대체로 생략하고 수술한다)
+pheochromocytoma
+-선별검사: plasma metanephrine, 24hr urine VMA/metanephrine 등 실시한다
+-의심될 경우 복부CT
+cushing syndrome
+-가장 먼저 해야할 것: history taking!!!
+-선별검사: 24hr urine cortisol, overnight dexa suppression test, cortisol 일중 분비변동량 이용한 측정(침샘 이용)
+-확진검사: low dose dexa test
+-확진된 경우 ACTH ‘수치’를 측정하여 HPA axis중 어디가 문제인지 감별
+*ATCH stimulating test는 adrenal insufficiency를 확인하는 검사이다.
+-기타 참고사항
+해당 문제에서는 부신에 mass가 보이는 복부CT사진이 주어져 갑상샘질환을 배제하고 생각했지만, hyperthyroidism에서도 고혈압과 hypokalemia로 인한 하지마비가 나타날 수 있으므로 TFT도 생각해 볼 수 있다.
+예외적으로 steroid를 과다투여해 발생한 iatrogenic cushing sd은 HPA axis가 제대로 작동하는지 확인하기 위해 ACTH stimulating test를 실시한다.
+내분비학 13, 21번 김진화p 학습부
+2. Cushing syndrome – Cortisol 증가
+2-1) 특징적인 모습 22ま23ま
+- Moon face, 과거에 비해 턱선 사라짐, Buffalo hump (복부에 나타나는 특징적 소견) 21Pま, Central obesity (비만인데 중심성 비만; 팔다리는 복부에 비하면 가는편), 자색 선조
+- 환자에게 서보라고 하고, 팔다리는 가는데 가운데 부분만 비만하면 쿠싱 신드롬을 의심할 수 있다.
+- 23) 어떤 원인으로도 cortisol이 증가하면 이런 모습을 보이게 된다.
+- 25) 이런 모습 나타나면 cortisol이 증가했구나!
+- 내부적으로는 당뇨, 고혈압, 고지혈증, 골다공증(뼈가 약해짐) 23Pま이 올 수 있다.
+- 교수님은 막대를 짚고 다니는 20대 쿠싱신드롬 환자를 보셨다고 말씀해주시며 뼈가 너무 약했다는 것을 강조하셨습니다.
+2-2) 쿠싱신드롬이 의심될 때 진단 22ま
+25) 위에서 나온 쿠싱신드롬의 의견을 보인다고 해서 무조건 쿠싱신드롬이라고 확신할 수 없다. 배가 나왔으나 단순 비만일 수도 있다.
+→ 무조건 1순위로 Cushing Syndrome인지 아닌지부터 진단을 해줘야 한다.
+→ 그 진단을 시작함에 있어 iatrogenic은 history를 통해 먼저 제외해줘야 한다.
+→ iatrogenic이 아니라면, 아래의 선별검사와 확진검사를 시행한다.
+⓵ 1st. 가장 먼저. 스테로이드 투여 History를 물어봐야한다. 22ま23Pま25Pま
+: 아예 방향이 달라지기 때문에 iatrogenic 여부를 반드시 먼저 확인해야한다.
+→ iatrogenic history가 있다면 tapering 치료로 가면 되고,
+→ iatrogenic history가 없다면 우리 몸에서 내인성으로 많이 생산하는지 증거를 찾아라
+25) 환자의 신체는 멀쩡햇는데, 밖에서 스테로이드를 먹거나 바르거나 흡입하거나 주사를 맞아도 쿠싱신드롬의 모습을 보이기 때문에 itragenic을 감별해주는게 가장 우선이다. 방법은 환자에게 직접 물어보는 것이다.
+ex) 연고, 먹는 약 관절주사 → 정확히 처방전을 가져오게 한다.
+⓶ 쿠싱신드롬 선별검사 A,B,C : 내인성 맞는지 증거 찾기 23Pま 25검) 앞에 서론에서 다룬 내용들입니다.
+: 세가지 중 환자 상황에 맞게 하나만 한다 (ⅰ or ⅱ or ⅲ 이다, and가 아니다)
+- 현재 우리나라에서는 A, C 만 할 수 있다.
+: 시행한 검사에서 문제 있으면 확진검사로 넘어감
+A. 24hr urinary free cortisol 측정 – 소변으로 측정 정확성↑ 22ま23ま25Pま
+- 24시간 측정해야 하는 이유: Cortisol이 일중 변화를 보이기 때문에
+- Urine인 이유: Cortisol은 일중 분비되는 양이 다르고, 피를 24시간 내내 뽑을 수 없음
+- Urine이 가능한 이유: 우리는 활성도가 있는 free cortisol 수치가 궁금한데,
+Total cortisol 중 Cortisol Binding Globulin (CBG)에 결합한 것은
+콩팥에서 걸러지고 소변에 free cortisol이 나와
+- 한계: 24시간의 소변을 모으는건 매우 불편하여 환자의 순응도 떨어지고 소변 신뢰성 떨어져
+B. Midnight plasma (or salivary) cortisol check
+측정이 편한게 장점, 우리나라 상용화X
+▶ 호르몬 결핍 의심될 때
+→ 아침 8시에 뽑는다, ‘제일 많아야하는 시간임에도 불구하고 이거밖에 안나오네’ 확인 가능
+▶ 호르몬 과분비 의심될 때 : Midnight plasma (or salivary) cortisol check
+→ 밤 11시에 뽑는다, ‘제일 적어야하는 시간임에도 불구하고 이렇게나 많이 나오네’ 확인 가능
+- 보통 mass가 있는 경우 일중변동 상관없이 지속적으로 높은 수치를 보인다.
+C. Overnight Dexamethasone suppression test 19ま22ま23Pま
+- 외부에서 고용량 스테로이드를 줘서 억지로 몸에서 코르티솔이 잘 안나오는 상황을 유도한다.
+-> 밤에 자기 전에 덱사메타손 두 알을 복용한 후 다음 날 아침에 피 검사를 한다.
+-> 피 검사를 했을 때 정상이라면 밤에 많은 스테로이드가 들어왔기 때문에 코르티솔은 거의
+안 나와야 한다. (실제로 아침에 피 검사를 해보면 코르티솔이 1.6 아래로 거의 체크가 안 된다.)
+-> 그런데 adrenal gland에 뭔가 문제가 있어서 cortisol을 계속 분비하고 있는 상황이라면 피 검사
+를 했을 때 수치가 높게 (6-10) 나타나므로 코르티솔이 많이 나오는 사람임을 알 수 있다.
+⓷ 확진검사 – Low dose DEX (dexamethasone) test
+- 선별검사 중 하나 양성 나오면 확진검사로 시행
+- 이틀동안 덱사메타손 low dose를 6시간 간격으로 계속 준다(총량은 많다). 그리고 마지막 날에 코티솔 측정
+→ 낮다: 정상
+→ 높다: 쿠싱신드롬 확진
+- 덱사메타손 (인공합성 코티솔) 사용 이유
+: 작용시간이 매우 길기 때문
+⓸ 확진이 되면 ACTH 검사로 axis 중 어디에 문제가 있는지 찾는다. 정확한 치료를 위해.
+※ Cushing SD 진단 후 수술하기 위해, HPA axis 어느 단계에 문제가 있는지 구분할 수 있는 Key는?
+: ACTH 20Pま23Pま
+- ACTH가 감소해 있을 경우 : Adrenal gland 자체 문제 (Primary) -> 복부 CT 22ま23Pま
+- ACTH가 증가해 있을 경우 : Pituitary gland에 문제 (Secondary) -> Sella MRI 23Pま
+23) Sella MRI를 찍었는데 mass가 없으면 ectopic를 의심하고 다른 곳을 찾아봐야 한다.
+23) ACTH는 복부를 찍을지 머리를 찍을지 결정하는 너무 중요한 검사라고 계속 강조하셨습니다.
+부위를 결정해야 수술을 할 수 있기 때문에 매우 중요한 검사입니다.
+25검) ④는 ACTH stimulation test가 아니다. 그냥 ACTH 수치를 검사하는 것.
+3. Primary Aldosteronism 20ま21ま22ま23ま22Pま
+3-1) 선별검사 – ARR (Aldosterone to Renin ratio) 21ま22ま23Pま25Pま
+- 알도스테론 올라가면 혈압 올라가고(여기서 발생한 고혈압은 약으로 조절이 안됨) 포타슘 떨어져 (우리 수준에선 primary만 얘기)
+- 알도스테론 많이 분비되면 레닌 저하되는 원리를 이용해서 선별검사에 활용
+- 알도스테론을 레닌으로 나눈 비 (Aldosterone/Renin)
+- 30보다 올라가 있다면 primary aldosteronism을 의심하고 Adrenal Gland CT를 찍어본다
+ex) aldosterone이 20이고, renin이 0.4면 ARR은 30이 넘어 screening 검사에서 의심할 수 있다.
+23Pま위 항목들은 23년도에 새로 설명하신 내용입니다. 강조하셨습니다.
+23) 읽으신 부분 따로 정리하겠습니다.
+2. 환자들의 혈압이 엄청 올라가고, 호르몬 때문에 올라간 혈압은 일반 약으로 조절이 잘 안된다는 특성이 있다.
+3. 혈압이 많이 올라가고 포타슘이 떨어진다 (hypokalemia). 하지만 떨어지지 않는 사람도 있기 때문에
+해당되지 않는다고 배제해버리면 안된다. 칼륨이 떨어져 있으면 primary aldosteronism을 의심하자.
+6. 고혈압은 보통 중년 이상에서 온다고 하면, primary aldosteronism일 시에는 젊은 나이에도 고혈압이 온다. 예를 들어, 막 20대인데 고혈압 진단을 받았다면 무조건 선별 검사를 해줘야 한다.
+이런 것들을 의심해서 선별검사를 하고, ratio가 30이 넘으면 복부 CT 23Pま를 찍고, 부신의 mass를 발견하고 primary aldosteronism이라고 확신하여 수술을 하면 그 환자는 20대에 고혈압도 없어지고 행복하게 살아갈 수 있다. 하지만 이것을 아무것도 안하고 놓쳐버리고 혈압약만 준다면, 다수의 혈압약을 먹으며 오랜기간 살다보면 고혈압으로 인한 합병증이 이미 다 와버린 그때에는 돌이킬 수가 없다.
+curable 23Pま 한 질환이기 때문에 early detection이 굉장히 중요하다.
+3-2) 확진검사
+- primary aldosteronism에서는 확진 검사 자체가 위험해서 시행할 수도 있고 안 할 수도 있다.
+선별검사에서 정황이 너무 확실한 경우에는 확진검사를 건너뛰기도 한다.
+- 알도스테론이 억제될 수밖에 없는 상황(volume 증가 상황)을 연출해주고 알도스테론 수치 측정
+▶ 물을 많이 주거나 (Saline infusion) : 짧은 시간에 많은 양 투여(시간당 1L)
+▶ 소금을 많이 주거나 (Sodium loading)
+▶ 알도스테론 자체를 투여하거나 (Fludrocortisone suppression test)
+(Fludrocortisone: aldosterone=mineralocorticoid의 상품명)
+▶ ACE를 inhibition 시키거나 (Captopril (ACEi))
+- 안그래도 primary aldosteronism 환자들은 혈압이 너무 높은데(170, 180 정도) 이 검사 자체가
+응급상황을 만들 수 있기 때문에 매우 위험하다 -> 잘 시행하지 않는다
+ARR이 애매한 경우에만 시행함(case by case로 판단하에 시행)
+< 선별검사나 확진검사 이후 >
+- 선별검사나 확진검사 이후에는 머리가 아닌 adrenal gland의 영상을 찍는다. : primary이기 때문에
+- 이뇨제가 hypokalemia를 유발할 수 있기 때문에 중단해보고, 그럼에도 hypokalemia가 지속되면
+의심해야 함
+- 고혈압 등의 증상들은 Mass로 인해서 나타나기 때문에 수술하면 해결된다.
+- 고혈압의 이유를 모르고 오랜 시간 조절되지 않으면 이미 합병증이 발생하여 혈관이 망가지면
+되돌릴 수 없기 때문에 빠른 진단이 중요함(약으로 조절되지 않는 고혈압, hypokalemia -> 의심!)
+- 하지만, mass가 발견되고 바로 수술하는 것이 아니다. CT에 잡히지 못할 정도의 아주 작은 변화(mass)만 있어도 증상들이 나타나는데, 아주 드문 경우지만 CT상에서 mass는 한쪽에서 보이는데, 이 mass는 function을 하지 않아 호르몬에 아무런 영향을 주지 않고 그 반대쪽에 CT에
+잡히지 않을 정도로 너무 작은 mass가 부신에 있어 거기에서 aldosterone이 많이 나와 증상을
+일으키는 경우도 있다. 그런 경우에는 CT에서 발견한 큰 mass를 수술해봤자 그대로 작은 mass가
+남아 증상을 유발할 수 있기 때문에 한번 더 확인을 거쳐야 한다.
+-> Adrenal Venous Sampling 23Pま
+- 허벅지 femoral a.를 통해 카테터가 들어가서 양쪽 부신으로부터 나오는 혈액에서 알도스테론/코티솔 측정해 어느 쪽이 진짜 문제인가 확인한다.
+- mass를 절제할 예정이라면 AVS를 통해 localization하여 어느 쪽을 수술해야하는지 확인해야함.
+내분비학을 전공하게 되면 AVS를 해서 알도스테론 수치를 코르티솔로 보정해 비를 구해서 보게 된다. 하지만 우리는 알 필요가 없다.
+mass는 한쪽에 있었는데 양쪽에서 aldosterone이 과분비되는 경우도 있다. 그럴 때에는 한쪽을 수술해봤자 의미가 없기 때문에 mineralocorticoid를 억제하는 antagonist를 줘서 약물 치료를 하게 된다.
+- 40세 이하에선 매우 작은 mass가 큰 영향 주는 것은 드문 일이기 때문에 AVS 많이 생략하고 바로 수술(교과서에 나온 내용) 20,21,23ま 25Pま
+- 40세 이상에선 돌다리 두드리는 마음으로 AVS 진행 후 수술
+- AVS로 어느 쪽인지 잘 확인해놓고 검사 결과지에 Rt., Lt. 잘못 적으면 안됨, 특히 주의 필요
+- 오른쪽 mass가 눈에 띄게 보이지만, AVS 결과 알도스테론 수치에 영향을 주고 있는 건 왼쪽
+- Rt. adrenal v.는 IVC에서 바로 직각으로 꺾여있어서 Lt.보다 접근하기 어려움(검사 중에 혈관
+찢길 수도 있음) -> 침습적 검사이기 때문에 안할 수 있으면 좋음
+<Case>
+29세, 남성
+건강검진에서 혈압 170/100 mmHg, 약물복용력 (-), 과거력 (-), hypokalemia (K 3.2)
+Plasma renin activity 0.6ng/nl·h
+Aldosterone 30ng/dL
+ARR 50 (30/0.6)
+해설)
+고혈압, 저칼륨혈증 → primary aldosteronism을 의심 → 신체 진찰, TFT, renin과 aldosteronism 검사 23ま
+(좀 열심히 공부한 친구들은 TFT까지 생각할 수 있다. 갑상선 항진증에도 고혈압이 나타나기 떄문)
+→ ARR이 50으로 30보다 큼 → primary aldosteronism 의심 환자
+*확진검사는 위험하기도 하고 위 환자의 경우는 확실해서 건너뛰었다고 하셨습니다.
+=> Adrenal CT 촬영에서 mass를 발견
+바로 mass를 제거하지 않음! 복부 CT에서 발견된 mass는 function하지 않는 혹일 수도 있기 때문
+-> CT에서 잡힌 것 외의 작은 mass가 있지는 않은지 확인하기 위해 adrenal venous sampling을 실시
+-> 오른쪽과 왼쪽 중 어느 쪽 adrenal gland에서 aldosterone이 많이 나오고 있는지 측정 -> 해당 mass를
+수술하면 cure되는 것!
+* 만약 adrenal venous sampling으로 찾아낸 mass를 제거한 후에도 계속해서 증상이 나타난다면
+function하는 mass가 양쪽에 있었던 것일 수 있다. 이때는 한쪽을 수술해도 의미가 없기 때문에
+mineralocorticoid 수용체에 대한 antagonist(spironolactone)를 주면서 약물치료를 하게 된다.
+양쪽에 있는 경우 증상이 너무 심하고 약으로 조절되지 않는 경우, 한쪽을 절제하면 호전될 수도 있음
+4. Pheochromocytoma
+4-1) 개요
+- 부신수질에서 카테콜아민을 생산하는 종양
+- 부신수질 뿐 아니라 sympathetic, parasympathetic nervous system 신경절에서도 발생 가능
+pf) 신경절을 따라 분포하기 때문에 부신에 있는 것을 pheochromocytoma, 부신 밖에 있는 것을 paraganglioma라고 한다(둘다 catecholamine 분비). 방광에 있는 경우도 있어, 소변을 보다가
+갑자기 자극되어 기절하는 환자도 있다.
+- 두통, 고혈압, 당뇨 올 수 있고
+episodic한 양상 보임(멀쩡하다가 갑자기 확 분비되어 증상 발생) 25Pま
+pf) 놀라면 catecholamine 수치가 오를 수 있다. 교수님께 mass 결과 듣고 놀래서 catecholamine 수치가 많이 오른 환자에 대해 말씀해주셨습니다.
+선별검사로 plasma free metanephrine 측정 결과는 정상이었고 weight loss와 당뇨가 갑자기
+발생하여 cancer 의심했지만 CT상 췌장이 정상이었고 다른 복부 mass가 발견되었다. 검사
+결과를 듣는 중 plasma free metanephrine을 측정하니 수치가 엄청 높아짐
+-> pheochromocytoma로 진단
+- 치료는 수술
+23) 교수님께서 ppt로 보여주신 표입니다. pheochromocytoma의 증상들 한 번씩 읽고 넘어가주세요.
+4-2) 선별검사
+- 옛날: episodic하기 때문에, 상태 좋은 sample만 모일 가능성 때문에 2-3일치 소변을 모음
+- 22ま23Pま요즘: 혈액에서 Plasma-free metanephrines 측정 (카테콜아민의 대사산물), 민감도 99%
+- 선별검사에 확인이 되면, CT로 위치 확인
+- 민감도 100%가 아니기 때문에 24hr 소변을 모아 대사산물 검사도 같이 한다.
+(VMA, metanephrine)
+4-3) 유전되는 Syndrome으로 나타나는 특징 (Pheochromocytoma-Associated Syndromes)
+- 가족력 확인 필요, 가족력이 없더라도 본인이 첫 번째 발현일 수도 있기 때문에 gene 검사 필요
+- 일종의 암으로 보고 전이, 재발 가능성 평가
+▶ Neurofibromatosis type 1 (NF1)
+▶ Multiple endocrine neoplasia type 2A and type 2B (MEN 2A, MEN 2B)
+▶ Von Hippel-Lindau syndrome (VHL)
+▶ Paraganglioma syndromes (PGL)
+▶ Familial pheochromocytoma (FP)
+pheochromocytoma는 큰 mass와 갈색이 특징적이다.
+23Pま 24h urine을 보니 VMA나 metanephrine이 증가하여 pheochromocytoma가 의심되면
+복부 CT를 찍어본다.
+23) 계속 복부 CT를 강조하신다고, 문제에 나오면 그냥 복부 CT로 하면 될 것 같다 하셨습니다.
+4-4) 치료: 수술 23Pま
+- catecholamine을 분비하기 때문에 바로 수술하면 절대 안됨!
+그냥 수술 시, mass 만지는 순간 혈압이 쭉 올라갈 수 있다(200 이상)
+- 수술 2주 전부터 전처치 필요 → alpha blocker 줘서 카테콜아민 안정화
+- alpha blocker 줬는데 tachycardia 오면 beta blocker 추가
+- beta blocker만 주거나, beta 먼저 주고 alpha 주면 혈압이 쭉 올라갈 수 있기 때문에 금기
+19ま20,22,23,25Pま 순서 중요!! alpha blocker를 먼저주고 필요하면 beta blocker를 추가한다!!!
+25)시험문제 내기 좋다고 하셨습니다->19년도에 출제된 적도 있습니다.
+K 저하만 가지고 둘을 감별할 수는 없지만, 혈압 양상이 TPP보다는 primary aldosteronism과 더 맞는 것 같습니다. 환자는 calcium channel blocker를 복용하는데도 혈압이 180/100 mmHg이고, 확장기압도 높습니다. 또한, 지문에는 빈맥, 떨림, 체중감소, 갑상샘종, 고탄수화물 식사, 운동 후 휴식 뒤 발작 같은 갑상샘중독증을 설명할 추가적인 히스토리가 없습니다. 오히려 젊은 나이의 저항성 고혈압에 심한 저칼륨혈증이 동반된 것은 원발성 알도스테론증의 전형적인 양상이라고 생각합니다. 관련 이론은 7번학습부 p.29를 참고해주시면 감사하겠습니다.
+primary aldosteronism에서 먼저 할 검사는 혈장 renin과 aldosterone 측정(aldosterone-to-renin ratio, ARR)입니다. 물론, 베타블락커 투여도 혈압 조절을 위해서 필요한 것도 맞으나, K을 투여중으로 이미 응급한 고비(?)를 넘긴 것으로 보이고, 아직 primary aldosteronism이 배제된 상황도 아니기 때문에 더 적절한 처치는 3번인 것 같습니다. 나머지 선지가 검사 항목이라는 점도 출제 의도가 고혈압과 저칼륨혈증의 원인감별로 보입니다.
+1번이 정답이 되려면 빈맥이나 과거력에서 갑상샘중독 증상이 있고, TSH 감소와 free T4 증가가 있고, 소변 칼륨 배설이 낮고, 고혈압이 없거나 수축기 위주라면 TPP가 맞고 비선택적 베타차단제인 propranolol과 항갑상선제를 주는 게 맞다고 생각합니다.
+27세 남자가 하지 마비로 응급실에 내원하였고 Potassium이 부족한 것을 확인할 수 있습니다.
+Thyrotoxic periodic paralysis로 원인은 잘 모르지만 갑상선 호르몬이 포타슘을 세포 안으로 넣어버리면서 발생하고 동양 젊은 남자에서 많이 나타납니다.
+치료 : 포타슘 넣어주면서 갑상선 호르몬 낮춰주는 치료(항갑선제) + beta blocker(propranolol)
+<Graves’ disease와 갑상선염의 감별>21,22,23Pま
+Key point : TSH Rc Ab, Thyroid uptake scan
+Graves' disease
+Thyroiditis
+Onset
+Insidious
+acute
+Severity
+mild-severe
+mild
+Duration
+> 3 months
+< 3 months
+Goiter
+less firm, small-large
+firm, small
+Bruit
+(+)
+-
+Proptosis
+(+)
+-
+T3/T4 ratio
+> 20
+< 20
+RAIU
+increased
+decreased
+TSH-R Ab
+(+)
+-
+ TSH - Rc Ab 검사가 애매할 때(10이 정상인데 10.5로 나옴) uptake scan을 통해 진단.
+ thyroiditis의 경우에는 T3가 별로 안 올라간다.
+ Graves' dz : 방사선 I Scan에서 Uptake가 정상보다 많이 됨
+ TSH Rc Ab → 요즘엔 기술이 좋아져서 방사선 Scan없이 Auto Ab만 Scan해도 됨
+신체검사 상 Graves' 증상 + TSH-Rc Ab 양성이면 Grave's disease / TSH-Rc Ab 음성이면 아님!
+TPO Ab는 진단하는데 큰 영향을 주지 않음. TSH-Rc Ab 양성인 사람이 TPO Ab 양성일 수도 있고, 음성일 수도 있음.
+Thyroiditis : scan 시 uptake 안된 모습 25p) scan을 통해 Grave’s와 구분가능
+애매할 때 찍고 실제론 잘 하지 않지만, 시험 문제(국시)로 내기에는 예쁘다
+이렇게 나왔다면 Thyroiditis
+Q. 아까 치료할 때 131I가 follicle cell 파괴한다면서요
+A. 용량의 차이. scan할 때는 2-3정도, 치료할 때는 10이상, 암치료는 30이상. 이라서 이 정도로는 괜찮다.
+가볍게 읽고 넘어가세요~
+CASE #3 : Graves’ disease 22ま
+[Case 해석]
+① fT4(1.8까지 정상), T3가 올라가 있다. → Thyrotoxicosis
+갑상선 호르몬이 왜 올라가 있는지 알아야 치료를 할 수 있다. 특별한 치료를 하지 않을 것인지, anti-thyroid drug(methimazole)를 줄 건지. → TSH 검사
+② TSH 억제되어 있다. → Primary Hyperthyroidism
+25p) 먼저 history taking(T4 다이어트 약 먹었나 등)
+→ 외부 요인은 아니라면 갑상선에 문제. 갑상선 안에 호르몬을 많이 생산하는 혹이 있는 건지(toxic ad

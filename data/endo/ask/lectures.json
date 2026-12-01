@@ -1,0 +1,135 @@
+[
+ {
+  "lec": 1,
+  "title": "내분비계 기능과 생리",
+  "prof": "전제열",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "당뇨병과 대사",
+  "prof": "박정희",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "갑상선기능검사, 갑상선기능이상질환",
+  "prof": "김진화",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "갑상선염 및 갑상선암",
+  "prof": "김진화",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "뇌하수체, 칼슘대사, 골다공증",
+  "prof": "류영상",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "소아내분비질환1",
+  "prof": "김은영",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "대사증후군 및 제2형 당뇨병의 병태생리, 부신질환",
+  "prof": "김진화",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "부신의 외과적 치료",
+  "prof": "김민석",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "당뇨병성 콩팥병",
+  "prof": "신병철",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "소아내분비질환2",
+  "prof": "김은영",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "당뇨병의 진단",
+  "prof": "김상용",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "당뇨병의 치료, 급성 당뇨 합병증",
+  "prof": "김상용",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "당뇨병의 급성합병증 및 저혈당",
+  "prof": "김상용",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "내분비핵의학",
+  "prof": "정아리",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "골다공증, 기타내분비질환, 지질대사",
+  "prof": "류영상",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "갑상선, 부갑상선 수술",
+  "prof": "김유석",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "내분비계 병리조직학",
+  "prof": "홍란",
+  "ver": "초안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "당뇨병성 신경병증",
+  "prof": "봉정빈",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "당뇨병성망막병증",
+  "prof": "양성원",
+  "ver": "검안",
+  "file": "lec19.txt"
+ }
+]

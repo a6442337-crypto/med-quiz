@@ -1,0 +1,938 @@
+내분비학 – 박정희 교수님 02번 김진
+당뇨병과 대사 (2026/11/09)
+수업은 강의안 구성과 크게 상관없이 진행되었습니다. 교수님 수업 방식에 맞춰 순서대로 학습부 본문을 작성하면 가독성이 매우 떨어질 것 같아, Pま를 바탕으로 제가 따로 내용 정리했습니다. 수업 도중 교수님이 산발적으로 언급하신 부분들을 맥락에 맞춰 하나로 정리했습니다. 시간 없으신 분들은 정리 + 야마만 보고 가셔도 괜찮을 것 같습니다.
+학습부 본문은 작년 내용 + 올해 내용을 적절히 첨삭해 재구성했습니다. 정리본과 중복되는 설명은 제외한 것도 있기에, 반드시 <수업내용 정리>를 숙지하시길 바라겠습니다. 정리본에 모든 Pま를 넣어두어 본문에는 따로 표시하지 않았습니다. 올해 언급조차 안 하신 부분들은 회색 처리했습니다.
+<목차>
+<수업내용 정리>
+I. 당뇨병과 대사
+0. 개요
+1. Metabolism
+2. Maintenance of blood glucose level
+3. Absorption of glucose
+4. Gluconeogenesis
+5. Insulin
+6. Glucose in kidney
+7. Diabetes Mellitus
+8. Control of absorption
+9. Glycemic index, Glycemic load
+10. Soluble and insoluble fiber
+11. Added sugars and caloric sweetener
+12. Incretin
+13. Diabetic ketoacidosis
+14. Type 1 diabetes mellitus
+15. Type 2 diabetes mellitus
+Ⅱ. 기출문제
+<수업 내용 정리> 전체가 26Pま입니다. 학습부 본문엔 Pま따로 표시하지 않았습니다.
+DM은 혈관병. 혈당이 계속 조절이 안 되며 혈관이 망가지는 병.
+-> 지속적인 고혈당(Hyperglycemia): 혈중 포도당이 계속 높은 상태로 유지
+pf) 간에서 자체 생성하는 당의 양은 적으므로, 결국 섭취와 흡수의 문제. 젊을 때는 간/근육에 저장하거나 지방으로 합성해 소모하지만, 나이가 들수록 기능이 떨어짐.
+-> 고인슐린혈증(Hyperinsulinemia): 혈당을 낮추기 위해 췌장의 인슐린 과분비 기간이 길어짐
+-> 인슐린 저항성(Insulin resistance) 발생: 결국 과량의 포도당을 처리하는 곳은 근육과 지방세포인데, 세포가 인슐린에 반응하지 않는 인슐린 비감수성(Insulin insensitivity) 상태에 빠짐 (Type2 DM)
+-> 췌장 과부하 및 beta-cell 손상: 췌장이 한계에 다다라 결국 인슐린을 분비하는 베타세포가 파괴됨 (Type1 DM)
+-> 혈관 손상: 혈당 조절 실패가 장기화되며 전신 혈관이 망가짐.
+cf) ‘당뇨’ = 요당(Glycosuria)이 검출된다는 것 자체가 신장의 재흡수 한계치를 넘은 심각한 단계. 체중이 빠지며 혈관 손상도 이미 동반된 상태 -> 이미 인슐린 비감수성(Insensitivity)과 베타세포 손상이 진행된 상태에서는 외부에서 인슐린을 투여해도 근본적 해결이 어려움. 따라서 최신 연구 흐름이 애초에 유입량(Input)을 줄이는 방향(예: 위고비, 마운자로)으로 이동함.
+2. Incretin 제제(위고비, 마운자로) 약물보다도 근본적인 것은 적게 먹고, 건강한 음식(Glycemic index가 낮은 음식, 소화가 천천히 되는 식이섬유(Fiber)가 풍부한 음식, 단백질을 함께)을 섭취하는 것이 중요. 22,23,25ま
+- 인크레틴(Incretin): 포도당은 반감기가 짧음. 단백질 섭취 시 인슐린이 분비되면서 우리 몸에 "그만 먹으라"는 신호를 주는데, 인크레틴 제제 역시 인슐린 분비를 지속시켜 식욕을 억제함.
+-> 췌장 결절(Pancreatic nodule) 증가, 췌장염(Pancreatitis), 장마비(Ileus) 발생 가능. (고도비만이 아닌 사람은 더욱 부작용 위험)
++ 결국 굶어서 살을 빼는 것과 같은 원리이므로 근육량이 함께 빠져 마른 비만(Sarcopenic obesity)이 되고, 장기적으로 더 살이 찌기 쉬운 체질로 변함.
+- 단기간에 해결되는 병이 아니며, 당뇨병(DM)과 고혈압(HTN) 모두 초기 자각 증상이 없어 환자의 순응도(Compliance)가 매우 낮다. 치료 중간에도 증상 없으면 순응도가 떨어진다. 결국 증상이 발현되고 혈관이 돌이킬 수 없이 망가진 후에야 내원·재원하게 되는 경향이 있으니, 그전에 예방하는 것이 중요.
++소화·흡수가 빨라 혈당을 급격히 올리는 음식은 피해야 하나, 혈당지수(Glycemic Index, GI)보다 더 중요한 것은 결국 '총 섭취량'임 (권장 칼로리 범위 내라면 맥도날드만 먹어도 괜찮). 단, 개인의 소화 능력(소화가 빠를수록 혈당 급상승)과 근육량(근육이 많을수록 혈당 상승 폭 감소)에 따라 반응은 다름.
+3. 포도당 수송체(GLUT)는 K값이 낮을수록 포도당 친화도(Affinity)가 높다. 친화도가 높을수록 가장 먼저 포도당을 흡수한다.
+- GLUT3(뇌, 신경세포): K값이 가장 낮아 혈중 포도당을 1등으로 가져감
+- GLUT4I근육, 지방): 그 다음 순서로 포도당을 흡수함. Insulin에 의해 활성이 조절됨 22,25ま
+혈중 포도당이 급격히 오르지 않게 조절해야 인슐린 저항성과 당뇨병을 막을 수 있음. 운동선수들이 소량씩 자주 섭취하는 것도 혈당을 천천히 올려 단백질을 서서히 합성하기 위함.
+4. 당뇨병성 케톤산증(Diabetic Ketoacidosis, DKA)
+발생 기전: 혈중에 포도당이 부족하거나(또는 인슐린 부족으로 세포가 인지하지 못해) 뇌가 손상되는 것을 막기 위해 대체 에너지원으로 케톤체(Ketone body)를 생성함.
+제1형 당뇨병 환자가 응급실에 내원할 때 혈당은 매우 높지만, 몸이 이를 이용하지 못해 케톤체를 과다 생성함. 이로 인해 포도당, 케톤, 산(Acid)이 모두 증가하여 혈액 및 뇌 삼투압이 급상승하고 전신의 수분을 끌어당겨 심각한 탈수와 의식 저하를 유발함(교수님 PK시절, 혈당 500 mg/dL 상태에서 의식이 돌아오지 않는 사례).
+I. 당뇨병과 대사
+0. 개요 23,25Pま
+< 오늘 꼭 기억해야하는 당뇨병의 포인트>
+1) 당뇨란?
+: 대사에 문제, 혈관이 망가지는 병 (혈당이 올라가는 병 x, 소변으로 당이 나오는 병 x)
+> 작은 혈관부터 망가지므로 눈, 신장, 말초가 먼저 영향을 받음
+: 4~50대에 많이 발병하고, 젊었을 때는 autoimmune 관련
+2) Type 2 DM (인슐린 저항성이 생기는 이유 기억하셔야합니다!)
+너무 많이 잘 먹으면 glucose ↑ → insulin 분비 증가 → Hyperinsulinemia 25Pま
+→ insulin receptor 감소, insulin에 대한 sensitivity 감소 → insulin 분비 증가
+→ 이 vicious cycle 계속 반복 → 어느 순간 췌장의 ß cell 망가짐 → insulin 분비 감소
+⇒ 인슐린 저항성 획득
+25) 당뇨를 예방하는 방법은 고혈당 상태를 안 만드는 것!
+3) 섭취했을 때 insulin을 분비시키는 것 : glucose, amino acid
+4) insulin : 대표적인 anabolic hormone (합성,저장)
+5) insulin이 insulin receptor에 결합하고 세포막에 발현시키는 것 : GLUT4 22ま25ま
+(세포 내로 들어올 때 glucose, amino acid는 transporter가 필요하고 지방은 필요없음)
+6) 환자에게 인슐린 저항성이 생기지 않게 해야함
+: 혈중 인슐린이 상승하지 않는 생활습관이 필요
+7) 우리나라는 40대부터 건강검진으로 조기진단 및 예방 가능
+1. Metabolism
+- Caloric intake → catabolism을 통해 분해 → ATP 생성 (에너지원)
+anabolism : 다시 합성하는 것
+- GH, estrogen, progestin 등 다른 anabolic hormone도 있지만,
+먹었을 때 제일 먼저 분비되는 anabolic hormone은 insulin
+⇒ catabolism + anabolism = metabolism (항상성 유지하는 방향)
+에너지원으로 흡수하는 영양소
+: 탄수화물, 단백질, 지방
+모두 분해되면서 결국 Acetyl CoA를 거쳐 간다는 것이 중요 22Pま
+TCA cycle은 미토콘드리아에서 이루어지고 산소 필요로 함
+우리 몸에서 가장 1순위로 사용하는 에너지원 : glucose 22Pま
+25) Glucose, Fatty acids, Amino acids → Acetyl CoA → TCA cycle → ATP 정도만 언급하시고 넘어가셨습니다.
+2. Maintenance of blood glucose level 25Pま
+RBC가 조직에 glucose를 공급하고 남은 것들은 liver, muscle, adipose tissue에 분배되어 저장
+→ 이 셋이 어떻게 작용하는지에 따라 DM이 조절됨
+liver, muscle, adipose tissue에 가장 많이 저장됨에도 불구하고 glucose가 너무 많이 남아 blood에서 감당이 안 되면
+→ kidney로 배출
+- Blood glucose level을 유지하는 것이 중요
+- 혈당을 올리는 방법(insulin이 조절) :  먹어서  못 먹을 때는 간에서 합성
+- liver, muscle, adipose tissue에서 glucose를 감당 못해 glucose가 kidney로 배출이 될 정도면
+이미 당뇨병이 많이 진행된 상황이고, 식이조절을 하는 것보다는 약을 써야함
+우리가 만날 환자는 liver, muscle, adipose tissue에 glucose를 저장하는 단계에 문제가 생긴 환자이므로 먹는 것에 대한 잔소리를 해야함. (아직 덜 망가진 상태)
+만들어내는 것은 우리가 조절할 수 없으므로 우리가 무엇을 어떻게 먹는지에 따라 혈당이 조절됨
+→ 당뇨병의 치료에서 생활 습관이 중요한 이유. pf) Input이 중요하다
+Glucose만 에너지원으로 사용하는 기관 : brain, RBC 22Pま
+→ 에너지를 많이 사용하는 기관이나 cornea같이 혈류가 잘 가지 못하는 곳들이 해당됨
+3. Absorption of glucose
+1) 당의 종류
+가장 많이 섭취하는 상태의 당 : starch, lactose, sucrose
+장관으로 최종 흡수되는 형태 : 단당류인 glucose, fructose, galactose
+-> 혈당을 올리려면 glucose가 되야한다!
+소장 상피세포 SGLT1 수송체를 통해 능동수송으로 가져와야 하는 것: glucose, galacotose
++ fructose는 GLUT5를 통한 촉진확산(Facilitated diffusion) (수동)으로 흡수됩니다
+2) SGLT (Sodium-glucose transport proteins)
+SGLT를 통해 glucose, galactose 흡수 (fructose는 GLUT5)
+이때 glucose는 sodium과 같이 들어가고, 이 과정은 active transport
+(만약 passive transport라면 농도가 높은 곳에서 낮은 곳으로 이동하게 되는데, 우리 몸에서는 섭취한 glucose가 모자란 상태라면 하나라도 더 흡수시켜야 하므로 active transport가 필요하다)
+3) Glucose transport proteins (GLUT)
+25) GLUT4만 언급하셨습니다
+GLUT 1 : basal requirements
+GLUT 2 : hyperglycemic conditions
+GLUT 3 : neuron, brain – glucose를 1순위로 사용
+GLUT 4 : insulin-sensitive cells 22ま25ま -2순위로 사용
+- 인슐린이 작용해서 glucose intake 하는 cell
+ex) skeletal m. fiber, adipose tissue, cardiac m., liver 23,25Pま
+GLUT 5 : fructose
+GLUT 7 : glucose from ER to cytosol
+Low Km = high affinity = 먼저 glucose 가지고 감
+= 농도가 낮아도 glucose를 가지고 들어감 = glucose가 무조건 필요
+ex) neuron
+High Km = low affinity = 남는 것을 가져간다 = glucose가 부족해도 critical 하지 않음
+⇒ brain, RBC는 affinity가 높은 GLUT를 가지고 있어야 함
+brain, liver, muscle, adipose tissue로 갈수록 Km이 높고 affinity가 낮음.
+affinity가 높은 brain이나 liver에서 가져가게 하려면 천천히 glucose를 올리는 게 중요하다.
+(glucose가 빨리 올라가면 affinity가 낮은 쪽에서 다 가져가버림)
+그러기 위해서는 fiber와 같이 glycemic index가 낮은 식품을 먹거나 단백질을 함께 섭취 25ま
+운동선수가 조금씩 자주 먹는 것도 이러한 맥락이다.
+4. Gluconeogenesis
+overnight fasting 이후 간에서 일어남
+간의 glycogen, 지방의 glycerol(TG -> glycerol + fatty acid. fatty acid는 gluconeogenesis 말고 Acetyl CoA로 가고 glycerol만 glucose 생성), alanine, lactic acid 22Pま를 재료로 glucose 생성
+25검) gluconeogenesis의 3가지 재료 – lactate / glycerol / alanine
+왼쪽 그림)
+Glucose를 많이 사용하면 glucose가 TCA cycle 대신 무산소 해당과정을 통해 lactate를 혈중에 내보냄
+근육에서는 장시간의 운동이나 단식상태에서 근육단백질을 분해, protein을 잘게 쪼개 아미노산으로 분해, alanine을 간에서 재료로 사용
+오른쪽 그림) Fructose, galactose는 glucose로 전환되어야 우리 몸에서 사용 가능
+5. Insulin
+polypeptide 호르몬
+ß cell에서 분비 (α cell에서는 glucagon)
+혈당을 낮춤
+반감기는 3~5분 (엄청 짧다)
+인슐린이 분비되는 경우
+- 혈당이 높아지는 경우(=glucose dependent, sensitive)
+- 장에서 incretin(GLP-1) 분비
+- GH, estrogen, progestin(anabolic hormone)의 분비에 chronic exposure
+장에서의 incretin(GLP-1) 분비 (마운자로, 위고비의 chief analogue = incretin) 25ま
+-> incretin에 의해 ‘그만 먹으라는 신호’로 insulin이 계속 나옴
+-> 쉬고 있는 pancreas가 계속 자극됨 -> 부작용: 과자극으로 췌장 망가짐.
+-> 동양인은 서양인의 췌장용량의 절반이라, 더 빨리 망가지며 췌장염.
+α-adrenergic agonist (운동할 때)
+: adrenergic 자극이 오면 교감신경 흥분 → 혈당 증가 → 인슐린 억제
+anabolic hormone으로 작용 23,25Pま (insulin은 major anabolic hormone이다!)
+간 - glucose를 glycogen으로 저장
+- adipose tissue로 fatty acids 보내 TG 합성
+- albumin과 같은 protein 합성 촉진
+골격근 - glucose를 glycogen으로 저장
+- amino acid uptake로 protein 합성
+지방세포 - TG 합성
+glucose 사용 촉진
+Fuel mobilization 억제
+- C-peptide의 양을 측정하여 인슐린 생성의 문제인지 인슐린 수용체의 문제인지 확인할 수 있음
+6. Glucose in kidney
+기본적으로 glucose는 kidney에서 100% 재흡수되기 때문에 urine으로 배출되면 안 됨.
+pf) 윤영민 교수님이 잘 해주시겠죠
+당뇨환자의 첫 번째 문제 :　작은 혈관들부터 문제가 생긴다 -> nephropathy
+- glucose를 uptake 하는 것이 SGLT
+> ATP를 사용해서 active transport 하므로 농도 gradient와 상관없음 22Pま
+Sodium dependent glucose co-transporter 1 (SGLT1) : high affinity, low capacity
+- brain, skeletal m., intestine, lungs, liver, kidney에 존재
+SGLT2 : low affinity, high capacity
+23) SGLT-2가 더 위쪽에 있어 여과된 포도당의 90%를 재흡수하고, SGLT-1이 아래쪽에서 나머지 10%를 재흡수합니다.
+1) 당화혈색소 6.5% 이상 또는
+2) 8시간 이상 공복 후 혈장포도당 126mg/dL 이상 또는
+3) 75g 경구포도당부하 2시간 후 혈장포도당 200mg/dL 이상 또는
+4) 당뇨병의 전형적인 증상(다뇨,다음,설명되지 않는 체중감소) 있으면서 무작위 혈장포도당 200mg/dL 이상
+7. Diabetes Mellitus 같은 내용의 반복
+insulin 안 만들어지는 환자들은 주로 소아 때 발병하기 때문에 우리는 인슐린 저항성이 높은 환자들을 주로 진료하게 됨
+25Pま 너무 많이 잘 먹으면 glucose ↑ → insulin 분비 증가 → Hyperinsulinemia 25Pま
+→ insulin receptor 감소, insulin에 대한 sensitivity 감소 → insulin 분비 증가
+→ 이 vicious cycle 계속 반복 → 어느 순간 췌장의 ß cell 망가짐 → insulin 분비 감소
+⇒ 인슐린 저항성 획득
+인슐린을 가장 자극하는 요소 : blood glucose level
+그래프에서 인슐린 분비 양상은 빠져있지만 혈당이 급증하면서 인슐린도 급증함
+당뇨병 환자에서는 blood glucose level이 chronic하게 높은 상태로 유지됨
+- 당뇨병에서 glucose 농도를 떨어트리는 것도 중요하지만, 혈당이 올라가는 속도(얼마나 빨리 올라가는지) 도 중요 (남은 glucose를 저장하는 공간의 한계 때문; liver, muscle, adipocyte)
+- 따라서 적은 양을 천천히 흡수하도록 해야 함
+- (저장 불가능할 정도로) 많은 양의 glucose를 섭취할 경우, muscle에 저장하거나 muscle이 소모하는
+방법밖에 없음
+- 가장 이상적인 방법은 muscle 양을 늘려서 기초대사량 높아져 에너지 소모량 많아지는 것, 더 많이
+먹을 수 있으나 어려운 방법
+⇒ 결국 생활 습관 바꾸는 것이 중요
+25) 아래는 올해 언급하지 않은 내용이지만 이해를 위해 가볍게 읽어보시면 좋을 것 같습니다.
+- 우리 몸은 지금까지 glucose를 최대한 많이, 빠르게 잘 흡수하는 쪽으로 발달함
+- 결국 당뇨병은
+➀ insulin이 안 만들어짐 (ß-cell이 망가짐) - 소아, autoimmune disease로 인해 망가진 경우
+➁ insulin이 있는데도 작용을 못 해서 혈당이 계속 높은 경우
+이 두 가지 기전을 통해 발병
+- insulin이 아예 안 만들어지는 경우에서 응급상황이 더 많음
+ex) 저혈당 쇼크, 심각한 고혈당, ketoacidosis
+- 혈당이 높아지게 되면 혈액 삼투압이 정상(280~295mOsm/kg)에서 400~500 정도로 높아져 (조직의) 물 을 끌어당기는 상태, 이런 환자들에게 바로 insulin 투여하면 insulin이 들어갈 때 sodium을 가지고 들어 가 potassium이 정상 범위보다 급감해 심장에 문제 발생
+8. Control of absorption 25년 새로운 자료로 바뀌었으나 표가 중요하진 않음.
+숫자는 중요하지 않고 변화의 맥락이 중요. 2025년 기준에서 탄수화물 감소, 단백질 증가
+1. 탄수화물 좀만 먹어도 된다.
+2. 단백질은 좀 더 먹어야 한다
+3. 임신부도 그렇게까지 먹지 않아도 된다.
+정제 탄수화물 식사 -> 단백 위주 식사로 넘어갈 필요성이 있다. 요즘은 바뀌고 있다.
+한국은 세대별로 식문화의 차이가 많이 다르니, 어떤 사람에게 어떤 조언을 해야할지 잘 생각해봐라
+우리나라 사람들은 쌀이 주식이기 때문에 탄수화물 섭취량이 기준치(55~65)보다 훨씬 높다는 것을 알 수 있음
+케토제닉이 효과적이지 않다는 연구가 최근들어 나오고있지만 그래도 탄수화물은 줄이는 것이 좋다
+- 가장 중요한 것은 어느 한쪽으로 영양소가 치우치지 않게 하는 것임 23Pま
+25검) 탄수화물을 절반만 먹어야 한다!
+2020 한국인 영양소 섭취 기준 (5년마다 발표) : 탄수화물 55~65%, 단백질 7~20%, 지방 15~30%
+하지만 영양소 섭취 기준을 따르지 않고, 탄수화물과 지방을 많이 섭취하고 단백질은 적게 먹음.
+요즘은 단백질을 많이 먹는 추세임 (sarcopenia 때문에)
+sarcopenia(근감소증) : 2040년쯤 되면 우리나라의 중위연령이 60대가 됨.
+혈압과 당뇨 등도 중요하지만 고령사회에서는 삶의 질을 떨어트리는 근감소증과 골다공증이 중요함 (근감소증은 최근에 질병코드 등록됨)
+9. Glycemic Index, Glycemic load 23ま역시 같은 내용 반복입니다...
+- 똑같이 먹더라도 당이 급격하게 올라가는 정도에 따라 인슐린 분비가 달라짐
+혈당이 급격하게 올라갔을 때 인슐린이 급격히 분비되면 혈당이 더 아래로 떨어짐
+(롤러코스터 효과)
+췌장에 계속 무리를 주고, 또 다시 배고파지고, 졸리게 된다. (인슐린 저항성의 문제)
+영양소가 치우치지 않는 것도 중요하지만 혈당이 빨리 올라가는 정도가 더 중요
+Glycemic response : 일정한 양의 탄수화물을 섭취(보통 50g의 동일한 양의 탄수화물 섭취) 후
+2시간 동안 혈당이 얼마나 증가되었는지 알아보는 것
+Glycemic index (혈당지수)
+: 표준과 glycemic response를 비교한 것, 1부터 100까지 수치화
+→ GI가 낮은 음식을 먹어야 천천히 흡수되어(혈당이 천천히 올라) 내가 필요한 곳으로만 가며,
+남으면 남을수록 지방으로 가서 안 좋음
+Glycemic load (혈당부하) 22ま
+: 실질적으로 사용하는 것.
+수박은 당이 많아 glycemic index가 높지만 물이 많아 glycemic load는 낮음. (질량당 당수 낮음)
+GI × carbohydrate content(g) / 100(g)
+ex) 수박은 100g에 5g의 carbohydrate → GI 72, GL = 72×5/100 = 3.6
+- glycemic load가 낮은 음식 : 복잡한 구조의 당(starch의 비율 높음), 셀룰로스 같은 diet fiber로
+이루어져 있는 음식 22Pま
+- 당뇨 환자들 : glucose spike를 막기 위해
+22,23ま25Pま  천천히 먹고,  소화안되는 음식(fiber가 많이 들어있음)을 먹어야 함
+- fiber가 많이 들어있는 음식 : 차전자피, 질경이 씨앗, 딥트
+25검) 지방이나 단백질이 많은 음식을 먹으면 소화를 방해해 혈당 상승을 방지할 수 있다.
+GI 높은 음식 섭취(당이 높은 음식, 탄산음료 등) → 롤러코스터 효과에 의한 중독성
+→ chronic hyperglycemia, hyperinsulinemia, blood lipids, BP, body fat 상승
+→ 췌장 망가짐, insulin 감수성 감소
+중요한 것 같진 않으나, ‘제로’음식에 들어가는 Sweetners
+10. Soluble and insoluble fiber (식이섬유)
+Soluble fiber : 장에서 발효됨, 다시 에너지원으로
+사용할 수도 있음
+- fruits, legumes, oats에 많음
+- Pectins : gel과 유사한 특성을 가짐
+- Gums : injury site
+- Mucilages : transpiration 예방
+Insoluble fiber : 대사 작용 X
+- cereals, grains(현미), legumen(콩과식물)에 많음
+- 셀룰로스가 mature cell wall에 많이 존재
+fiber 중요성
+1. Glucose 혈중농도가 빠르게 오르지 않게 함.
+2. 장의 microbiome이 건강하게 유지.
+3. 콜레스테롤을 갖고 나가는 이점.
+최대한 복잡한 carbohydrate를 섭취하여 소화가 덜 되게 만드는 것이 glycemic response를 천천히 나타나게 하는 효과가 있고, 장에서 건강한 normal flora를 유지하고 좋은 배변 습관을 유지하는 데 도움이 됨 23ま22,25Pま
+최근 몇 년간 brain에서 발생하는 염증성 질환이 normal flora에 문제가 생겼을 때 나타날 수 있다는 연구 결과가 나오고 있음
+최근 우리나라에서 대장암의 발병률이 높아짐
+→ fiber의 중요성이 높아짐!
+11. Added sugars and caloric sweetener
+당 첨가물과 단 음식들이 가장 문제가 됨 (소화, 흡수가 너무 빠르기 때문)
+빈부격차가 크면 비만 인구가 늘어남, 경제력이 낮을수록 배고픔을 달래기 위한 식사를 하며 정크푸드 같은 음식을 많이 먹을 가능성 높기 때문
+High-fructose corn syrup (HFCS, 액상과당) : glucose+fructose, 흡수가 빨라 몸에 안 좋음
+25검) 장기복용 시 데이터가 존재하지 않음 → 부작용 위험
+sugar 섭취를 줄이기 위해 stevia, aspartame, acesulfame potassium, saccharin, sucralose 등 당을 대체하는 인공감미료 사용 증가 → 부작용이 많이 밝혀지지 않았지만, 소화가 안 되어 대장으로 내려가면 normal flora에 영향을 주는 점이 위험할 수 있음
+erythritol : 심장 질환 유발
+단 거 먹고 혈당이 올라가 기분이 좋아져야 하는데 혈당이 올라가지 않음. 그래서 인공감미료를 더 많이 먹게 된다.
+미라클 베리 : 신맛을 단맛으로 느끼게 해주나 당을 줄이는데 효과가 없어 사용안함
+12. Incretin 23,25ま위고비, 마운자로는 incretin analogue
+glucose level을 간접적으로 내리는 호르몬 (insulin은 직접적으로 내리는 호르몬)
+eating 후 장 상피에서 분비됨 (insulin 분비를 촉진)
+포만감(Brain) → 음식물 섭취 감소 → 영양분 흡수 감소 → 생활 습관 개선에 도움
+glucagon 분비 억제
+reduced gastric emptying > reduced food intake > reduced rate of absorption of nutrients
+gastric emptying을 줄여서 위장관이 덜 움직이고 소화활동 감소, 식욕감소
+GIP(glucose-dependent insulinotropic peptide)와 GLP-1(glucagon-like peptide-1) 두 종류
+반감기는 2분 (대체로 분해가 빨라서 약으로 쓰기 어려움)
+간에서 DPP-4에 의해 분해됨
+⇒ 당뇨에서 실제로 drug로 이용하는 호르몬
+incretin을 당뇨약으로 개발했는데 부작용으로 배가 안고프게 됨
+> 삭센다, 오젬픽, Wegovy, 마운자로 : GLP-1 agonist, 식욕 감소
+장점) 체중감량
+단점) GI tract가 움직이지 않아 장폐색, 장마비, pancreatic nodule. 그리고 췌장염이 다른 당뇨약보다 많이 일어남. + 굶어서 살을 빼는 것과 마찬가지라 결국 근육 감소. 마른비만.
+13. Diabetic ketoacidosis 올해는 fasting보단, Type1 DM에 맞춰 설명
+- 응급실에서 종종 볼 수 있는 질환
+- type 2 DM 환자보다 type 1 DM 환자에게 더 많이 생김
+25) Type 1 DM은 인슐린 자체가 없으니까, ketone body 만드는 일이 훨씬 많이 일어남
+- type 2 DM 환자에서 ketone body가 생겼다면 ‘인슐린 저항성이 매우 높고 내분비가 완전 망가졌다’고 생각할 수 있음
+- fasting : TG가 FA로 분해돼서 muscle, liver로 → 직접 사용하기도 하고 간에서 glycerol로 gluconeogenesis, FA로 ketone body 형성(간에서는 ketone body 안씀) → fasting 계속 지속되면 ketone body 농도 상승 → ketoacidosis
+Type1 DM 환자는 혈당이 높아도, Insulin이 세포에 당을 가지고 들어가지 못하니, liver에서는 Glucose가 없다고 생각함 -> keton대사가 더 활발 -> 혈액의 삼투압이 케톤+Glucose로 매우 올라감 -> 온몸의 물을 다 흡수하며 심한 부종. 특히 뇌. 여기에 인슐린을 주면, 세포가 포타슘을 같이 들고가며 사망
+→ 처음에 fasting 하면 근육에서 protein부터 분해하고, brain은 ketone body 사용
+→ 더 시간이 지나 protein 부족해지면 fatty acid를 brain만 사용하게 되고 muscle은 사용 불가
+→ acetyl CoA가 계속 ketone body(acid)를 만들고 protein은 덜 분해
+→ ketone body가 계속 만들어지면서 acidosis가 발생
+glucose 농도 유지를 위해 ß-Hydroxybutyrate가 계속 증가함
+14. Type 1 diabetes mellitus
+25pf) 가볍게 읽어보라고 하셨습니다
+근육은 glucagon receptor가 없어서 혈당의 영향보다는 교감신경의 자극에 더 크게 반응하지만,
+지방세포는 insulin, glucagon의 영향을 모두 받음.
+- ketone이 증가하면 호흡시 아세톤 냄새가 난다.
+- ketoacidosis의 결과로 삼투압이 증가하는데 brain에도 영향을 준다는 점이 문제
+25) cerebral edema
+이때 insulin을 투여하면 급성저칼륨혈증이 일어날 수 있기 때문에 천천히 투여량을 조절해야함
+25) insulin은 포도당과 함께 칼륨을 세포안으로 이동시키기 때문
+15. Type 2 diabetes mellitus
+23) 두 번째 그림 : 비만 -> 지방조직 분비의 변화 -> 인슐린 저항성
+세 번째 그림만 읽으셨습니다. 해당 설명은 내용정리와 동일. hyperinsulinemia -> insulin resistance -> 췌장의 과부하로 beta cell 고장 -> 혈당이 더 올가가고 Ketone도 올라가며 악화 -> 요당 관찰 가능 = 3단계. 이미 심각한 상태. 우리는 1단계에 미리 진단하고 조절해야 한다.
+25pf) 생각해보면 당연하다!
+결국 DM은 끝이 가장 좋지 않다. 혈관이 모두 파괴. 괴사까지 이어짐.
+아래는 25 교수님 설명입니다. 굳이 읽지 않아도 되나, 큰 줄기는 올해 설명과 유사점이 있어 남겨두었습니다.
+25년도 교수님 마무리 말씀입니다 25Pま
+<다이어트> 23ま
+- 황제 다이어트 : 당을 절제하고 단백질을 많이 먹는데, 단백질도 결국 인슐린을 올리게 된다.
+- 케토제닉 다이어트 : 균형이 깨지면(하나를 뚝 끊으면) 오히려 몸이 저장하려는 방향으로 가게되며, 최 근의 추적연구 결과 체중감량에 효과적이지 못하다는 결과가 보고
+- 가장 좋은 다이어트 : 균형이 잡힌 식단 + 천천히 흡수
+glycemic index, glycemic load를 떨어트리기 위해 식이섬유, 정제되지 않은 음식을 먹는다.
+밀가루, 설탕 등 정제된 음식은 피하기!
+<환자들에게 설명할 내용> 23Pま
+- 상추쌈을 기억 : 상추먹고-> 고기먹고-> 마지막에 냉면
+- 식이섬유, 단백질, 탄수화물 순서로 먹는게 glycemic index, load를 가장 천천히 올리는 방법 22ま
+23) 단백질이 탄수화물보다 소화도 천천히 되고 인슐린도 더 적게 올림
+- 혈당을 천천히 올려야 인슐린 농도도 천천히 올라가며 인슐린 저항성도 생기지 않는다.
+- 장내세균총도 엄청 중요한 역할을 함(장내세균총이 망가져서 장염이 생겼을 때 뇌염이 생길 수 있음)
+<Diabetic ketoacidosis로 죽는 이유>
+대사성 산증 -> 호흡증가, 당뇨성 혼수 -> 사망
+사망 위험 때문에 응급실에서 CBC와 electrolyte 지속적 f/u
+<응급실에 온 Diabetic ketoacidosis(DKA) 환자>
+- 환자에게 당이 많다고 바로 insulin 투여하면 사망위험 (주로 type1 일 때)
+- 이유 :  세포 내로 sodium이 같이 들어감. osmotic pressure 상승하기 때문 25) 삼투압을 생각하자
+ 혈중 potassium 농도가 급감해 심장마비 (정상 : 3.5~5.5 mEq/L)
+- 처치 : 당을 천천히 낮춰줘야 함
+> osmotic pressure에 의한 충격을 줄이고 포타슘 농도도 control 할 수 있음
+<마지막 꼭 기억하라 하신 내용> 23,25Pま
+- insulin은 anabolic hormone
+- 당뇨예방법 : 평소에 hyperinsulinemic situation을 만들지 않는 것!
+- hyperinsulinemic situation이 당뇨 되는 이유 : 인슐린 저항성!
+insulin receptor↓ -> insulin sensitivity↓ -> 어느 순간 혈당과 인슐린 농도 올라가다가 ß cell 망가짐 , ketogenesis
+Ⅱ. 기출문제 <25년도>
+19
+당뇨의 예방과 치료에는 식습관의 조절이 매우 중요하다. 다음 보기 중 당뇨를 예방하기 위한 식습관으로 가장 바람직한 것은?
+① 저탄수화물 고지방의 식사
+② 단백질의 함량이 높은 식사
+③ 당부하지수가 낮고 충분한 식이섬유를 포함한 식사
+④ 소화가 잘되는 식사
+⑤ 칼로리가 낮은 식사
+답:③
+교수님께서 항상 강조하시는 포인트입니다.
+당뇨를 예방하기 위해서는 혈당 스파이크를 방지해야 하며 이를 위해 GI 지수가 낮은, 즉 복잡한 구조의 당, 셀룰로스 등으로 이루어져 있는 음식들을 섭취해야 합니다. GI 지수가 높은 음식을 먹을 경우 인슐린 감수성이 감소하여 당뇨에 걸리게 됩니다
+<내분비학 02번 박정희 교수님>
+9. Glycemic Index, Glycemic load 23ま
+- 똑같이 먹더라도 당이 급격하게 올라가는 정도에 따라 인슐린 분비가 달라짐
+혈당이 급격하게 올라갔을 때 인슐린이 급격히 분비되면 혈당이 더 아래로 떨어짐
+(롤러코스터 효과)
+췌장에 계속 무리를 주고, 또 다시 배고파지고, 졸리게 된다. (인슐린 저항성의 문제)
+영양소가 치우치지 않는 것도 중요하지만 혈당이 빨리 올라가는 정도가 더 중요
+Glycemic response : 일정한 양의 탄수화물을 섭취(보통 50g의 동일한 양의 탄수화물 섭취) 후
+2시간 동안 혈당이 얼마나 증가되었는지 알아보는 것
+Glycemic index (혈당지수)
+: 표준과 glycemic response를 비교한 것, 1부터 100까지 수치화
+→ GI가 낮은 음식을 먹어야 천천히 흡수되어(혈당이 천천히 올라) 내가 필요한 곳으로만 가며,
+남으면 남을수록 지방으로 가서 안 좋음
+Glycemic load (혈당부하) 22ま
+: 실질적으로 사용하는 것.
+수박은 당이 많아 glycemic index가 높지만 물이 많아 glycemic load는 낮음. (질량당 당수 낮음)
+GI × carbohydrate content(g) / 100(g)
+ex) 수박은 100g에 5g의 carbohydrate → GI 72, GL = 72×5/100 = 3.6
+- glycemic load가 낮은 음식 : 복잡한 구조의 당(starch의 비율 높음), 셀룰로스 같은 diet fiber로
+이루어져 있는 음식 22Pま
+- 당뇨 환자들 : glucose spike를 막기 위해
+22,23ま25Pま  천천히 먹고,  소화안되는 음식(fiber가 많이 들어있음)을 먹어야 함
+- fiber가 많이 들어있는 음식 : 차전자피, 질경이 씨앗, 딥트
+25검) 지방이나 단백질이 많은 음식을 먹으면 소화를 방해해 혈당 상승을 방지할 수 있다.
+GI 높은 음식 섭취(당이 높은 음식, 탄산음료 등) → 롤러코스터 효과에 의한 중독성
+→ chronic hyperglycemia, hyperinsulinemia, blood lipids, BP, body fat 상승
+→ 췌장 망가짐, insulin 감수성 감소
+10. Soluble and insoluble fiber (식이섬유)
+Soluble fiber : 장에서 발효됨, 다시 에너지원으로
+사용할 수도 있음
+25검) fiber는 glucose를 천천히 올리고,
+정상세균총을 유지하는 효과가 있음
+- fruits, legumes, oats에 많음
+- Pectins : gel과 유사한 특성을 가짐
+- Gums : injury site
+- Mucilages : transpiration 예방
+Insoluble fiber : 대사 작용 X
+- cereals, grains(현미), legumen(콩과식물)에 많음
+- 셀룰로스가 mature cell wall에 많이 존재
+최대한 복잡한 carbohydrate를 섭취하여 소화가 덜 되게 만드는 것이 glycemic response를 천천히 나타나게 하는 효과가 있고, 장에서 건강한 normal flora를 유지하고 좋은 배변 습관을 유지하는 데 도움이 됨 23ま22,25Pま
+최근 몇 년간 brain에서 발생하는 염증성 질환이 normal flora에 문제가 생겼을 때 나타날 수 있다는 연구 결과가 나오고 있음
+최근 우리나라에서 대장암의 발병률이 높아짐
+→ fiber의 중요성이 높아짐!
+포도당 전달체 중 insulin에 의해 그 활성이 조절되는 것은 GLUT 4입니다.
+수업시간에 다루신 것은 GLUT4 뿐입니다.
+<내분비학 02번 박정희 교수님>
+3) Glucose transport proteins (GLUT)
+25) GLUT4만 언급하셨습니다
+GLUT 1 : basal requirements
+GLUT 2 : hyperglycemic conditions
+GLUT 3 : neuron
+GLUT 4 : insulin-sensitive cells 22ま
+- 인슐린이 작용해서 glucose intake 하는 cell
+ex) skeletal m. fiber, adipose tissue, cardiac m., liver 23,25Pま
+GLUT 5 : fructose
+GLUT 7 : glucose from ER to cytosol
+Low Km = high affinity = 먼저 glucose 가지고 감
+= 농도가 낮아도 glucose를 가지고 들어감 = glucose가 무조건 필요
+ex) neuron
+High Km = low affinity = 남는 것을 가져간다 = glucose가 부족해도 critical 하지 않음
+⇒ brain, RBC는 affinity가 높은 GLUT를 가지고 있어야 함
+25검) brain, liver, muscle, adipose tissue로 갈수록 Km이 높고 affinity가 낮음.
+affinity가 높은 brain이나 liver에서 가져가게 하려면 천천히 glucose를 올리는 게 중요하다.
+(glucose가 빨리 올라가면 affinity가 낮은 쪽에서 다 가져가버림)
+그러기 위해서는 fiber와 같이 glycemic index가 낮은 식품을 먹어야 한다!
+Ⅱ. 기출문제 <23년도>
+19
+당뇨의 예방과 치료에는 식습관의 조절이 매우 중요합니다. 다음 보기 중 당뇨를 예방하기 위한 식습관으로 가장 바람직한 것은 무엇인가요?
+① 저탄수화물 고지방의 식사
+② 단백질의 함량이 높은 식사
+③ 당부하지수가 낮고 충분한 식이섬유를 포함한 식사
+④ 소화가 잘되는 식사
+⑤ 칼로리가 낮은 식사
+답: ③
+교수님께서 항상 강조하시는 포인트입니다.
+당뇨를 예방하기 위해서는 혈당 스파이크를 방지해야 하며 이를 위해 GI 지수가 낮은, 즉 복잡한 구조의 당, 셀룰로스 등으로 이루어져 있는 음식들을 섭취해야 합니다. GI 지수가 높은 음식을 먹을 경우 인슐린 감수성이 감소하여 당뇨에 걸리게 됩니다.
+9. Glycemic Index, Glycemic load 23Pま
+- 23pf) 영양소가 치우치지 않는 것도 중요하지만 혈당이 빨리 올라가는 정도가 더 중요하다.
+- 똑같이 먹더라도 당이 급격하게 올라가는 정도에 따라 인슐린 분비가 달라짐
+혈당이 급격하게 올라갔을 때 인슐린이 급격히 분비되면 혈당이 더 아래로 떨어짐
+(롤러코스터 효과)　23검) 쾌감을 주는 대신, 췌장에 계속 무리를 주고, 또 다시 배고파지고, 졸리게 된다.
+밥먹고 졸린 사람들 : 인슐린이 급격히 올라가고 혈당이 급격히 떨어진 것
+23검) 즉, 계속해서 몸에 인슐린 저항성을 단련시키고 있는 것
+Glycemic response : 일정한 양의 탄수화물을 섭취(보통 50g의 동일한 양의 탄수화물 섭취) 후
+2시간 동안 혈당이 얼마나 증가되었는지 알아보는 것
+23) 표 전부 언급x
+Glycemic index (혈당지수)
+: 표준과 glycemic response를 비교한 것, 1부터 100까지 수치화
+→ GI가 낮은 음식을 먹어야 천천히 흡수되어(혈당이 천천히 올라) 내가 필요한 곳으로만 감,
+남으면 남을수록 지방으로 가서 안 좋음
+Glycemic load (혈당부하) 22ま
+: 실질적으로 사용하는 것.
+수박은 당이 많아 glycemic index가 높지만 물이 많아 glycemic load는 낮음. (질량당 당수 낮음)
+GI × carbohydrate content(g) / 100(g)
+ex) 수박은 100g에 5g의 carbohydrate → GI 72, GL = 72×5/100 = 3.6
+- glycemic load가 낮은 음식 : 복잡한 구조의 당(starch의 비율 높음), 셀룰로스 같은 diet fiber로
+이루어져 있는 음식 22Pま
+- 당뇨 환자들 : glucose spike를 막기 위해
+22ま23Pま 천천히 먹고, 소화안되는 음식(fiber가 많이 들어있음)을 먹어야 함
+- fiber가 많이 들어있는 음식 : 차전자피, 질경이 씨앗, 딥트
+GI 높은 음식 섭취(당이 높은 음식, 탄산음료 등) → 롤러코스터 효과에 의한 중독성
+→ chronic hyperglycemia, hyperinsulinemia, blood lipids, BP, body fat 상승
+→ 췌장 망가짐, insulin 감수성 감소
+① 원래 고혈압 당뇨병 치료제로서 개발되었다
+② 글루카곤의 분비를 촉진한다 억제한다
+③ 위장관 운동을 촉진하여 소화를 돕는다; 위장관 움직임을 줄려 소화가 안돼 배가 고프지 않게 합니다
+⑤ 반감기가 혈중에서 2시간 2분 정도이다
+12. Incretin 22Pま
+glucose level을 간접적으로 내리는 호르몬 (insulin은 직접적으로 내리는 호르몬)
+eating 후 장 상피에서 분비됨 (insulin 분비 증강) - (insulin 분비를 촉진)
+포만감 → 음식물 섭취 감소 → 영양분 흡수 감소 → 생활 습관 개선에 도움
+glucagon 분비 억제
+reduced gastric emptying > reduced food intake > reduced rate of absorption of nutrients
+23검) gastric emptying을 줄여 위장관이 잘 안 움직여 소화가 안돼 배가 안고프게 됨
+GIP(glucose-dependent insulinotropic peptide)와 GLP-1(glucagon-like peptide-1) 두 종류
+반감기는 2분 (약으로 쓰기 어려움)
+간에서 DPP-4에 의해 분해됨
+⇒ 당뇨에서 실제로 drug로 이용하는 호르몬
+incretin을 당뇨약으로 개발했는데 부작용으로 배가 안고프다.
+삭센다, 오젬픽, Wegovy : GLP-1 agonist임, 식욕을 떨어트림
+장점) 살빠짐
+단점) GI tract이 움직이지 않아 장폐색, 장마비가 다른 당뇨약보다 많이 일어남.
+인슐린 저항성이 안생기는 게 중요한데 insulin을 억지로 분비시키기 때문에 도움 안됨
+Ⅱ. 기출문제 - 22 기출 2문제만 박정희 교수님 문제입니다.
+24
+당뇨의 예방과 치료에는 식습관의 조절이 매우 중요합니다. 다음 보기 중 당뇨를 예방하기 위한 식습관으로 가장 바람직한 것은 무엇인가요?
+① 저탄수화물 고지방의 식사
+② 단백질의 함량이 높은 식사
+③ 당부하지수가 낮고 충분한 식이섬유를 포함한 식사
+④ 소화가 잘되는 식사
+⑤ 칼로리가 낮은 식사
+답:③
+올해부터 들어오신 박정희 교수님께서 새로 출제하신 문제 같습니다. 교수님께서 마지막에 정리해주신 부분에서 출제되었습니다.
+당뇨병에서 glucose 농도를 떨어트리는 것도 중요하지만, 남은 glucose를 저장하는 공간의 한계 때문에 혈당이 올라가는 속도(얼마나 빨리 올라가는지)도 중요합니다. 따라서 적은 양을 천천히 흡수하도록 해야 하는데 여기서 나오는 개념이 당부하지수 Glycemic load입니다.
+일정한 양의 탄수화물을 섭취(보통 50g의 동일한 양의 탄수화물 섭취) 후 2시간 동안 혈당이 얼마나 증가되었는지 알아보는 것이 glycemic response인데 glycemic reponse를 표준과 비교한 것이 glycemic indes입니다. 이 glycemic index를 carbohydrate content와 곱한 것이 바로 당부하지수 Glycemic load입니다.
+이 당부하지수가 낮은 음식을 먹어 소화가 천천히 되도록해야 혈당이 천천히 올라서 당뇨의 예방에 좋은데 당부하지수가 낮은 음식에는 복잡한 구조의 당, 또는 셀룰로스 같은 diet fiber로 이루어져 있는 음식이 있습니다.
+따라서 답은 ③ 당부하지수가 낮고 충분한 식이섬유를 포함한 식사가 됩니다.
+7. Diabetes Mellitus
+insulin 안 만들어지는 환자들은 주로 소아 때 발병하기 때문에 우리는 인슐린 저항성이 높은 환자들을 주로 진료하게 됨
+22Pま 너무 많이 잘 먹어서 glucose 섭취 ↑ → insulin이 계속 분비됨 → hyperinsulinemic situation
+→ insulin receptor 감소, insulin에 대한 sensitive 감소 ⇒ 인슐린 저항성 획득
+당뇨병 환자에서는 blood glucose level이 chronic하게 높은 상태로 유지됨
+당뇨병에서 glucose 농도를 떨어트리는 것도 중요하지만, 혈당이 올라가는 속도(얼마나 빨리 올라가는지)도 중요 (남은 glucose를 저장하는 공간의 한계 때문; liver, muscle, adipocyte)
+따라서 적은 양을 천천히 흡수하도록 해야 함
+(저장 불가능할 정도로) 많은 양의 glucose를 섭취할 경우, muscle에 저장하거나 muscle이 소모하는 방법밖에 없음
+가장 이상적인 방법은 muscle 양을 늘려서 기초대사량 높아져 에너지 소모량 많아지는 것, 더 많이 먹을 수 있으나 어려운 방법
+⇒ 결국 생활 습관 바꾸는 것이 중요
+8. Control of absorption
+우리나라 사람들은 쌀이 주식이기 때문에 탄수화물 섭취량이 기준치(55~65)보다 훨씬 높다는 것을 알 수 있음
+9. Glycemic Index, Glycemic load
+얼마나 빨리 혈당이 올라가는지가 중요한 문제
+Glycemic response : 일정한 양의 탄수화물을 섭취(보통 50g의 동일한 양의 탄수화물 섭취) 후
+2시간 동안 혈당이 얼마나 증가되었는지 알아보는 것
+Glycemic index (혈당지수) : 표준과 glycemic response를 비교한 것, 1부터 100까지 수치화
+→ GI가 낮은 음식을 먹어야 천천히 흡수되어(혈당이 천천히 올라) 내가 필요한 곳으로만 감,
+남으면 남을수록 지방으로 가서 안 좋음
+Glycemic load (혈당부하) : 실질적으로 사용하는 것, GI × carbohydrate content(g) / 100(g)
+ex) 수박은 100g에 5g의 carbohydrate → GI 72, GL = 72×5/100 = 3.6
+- 당뇨 환자들은 소화가 잘 안 되는 음식을 먹어야 함
+- glycemic load가 낮은 음식 : 복잡한 구조의 당(starch의 비율 높음), 셀룰로스 같은 diet fiber로
+이루어져 있는 음식 22Pま
+22검) 교수님이 glycemic load가 올라가는 경우로 설명하셨지만 낮은 경우가 맞는 것 같습니다.
+GI 높은 음식 섭취(당이 높은 음식, 탄산음료 등) → 롤러코스터 효과에 의한 중독성
+→ chronic hyperglycemia, hyperinsulinemia, blood lipids, BP, body fat 상승
+→ 췌장 망가짐, insulin 감수성 감소
+10. Soluble and insoluble fiber (식이섬유)
+Soluble fiber : 장에서 발효됨, 다시 에너지원으로 사용할 수도 있음
+- fruits, legumes, oats에 많음
+- Pectins : gel과 유사한 특성을 가짐
+- Gums : injury site
+- Mucilages : transpiration 예방
+Insoluble fiber : 대사 작용 X
+- cereals, grains(현미), legumen(콩과식물)에 많음
+- 셀룰로스가 mature cell wall에 많이 존재
+최대한 복잡한 carbohydrate를 섭취하여 소화가 덜 되게 만드는 것이 glycemic response를 천천히 나타나게 하는 효과가 있고, 장에서 건강한 normal flora를 유지하고 좋은 배변 습관을 유지하는 데 도움이 됨 22Pま
+최근 몇 년간 brain에서 발생하는 염증성 질환이 normal flora에 문제가 생겼을 때 나타날 수 있다는 연구 결과가 나오고 있음
+최근 우리나라에서 대장암의 발병률이 높아짐
+→ fiber의 중요성이 높아짐!
+정리) 당뇨병이 발병하는 경우 : 너무 많이 먹거나 빨리 먹음
+→ 적게 먹던지 최대한 소화 덜 되는 것 먹기
+→ 천천히 혈당 올라가서 우리 몸이 감당할 수 있음
+→ 가장 좋은 방법은 적게 먹고 muscle 양 늘려주기
+→ 어렵다면, 최대한 천천히 당을 흡수하도록 식습관 조절해주기라도!
+22년 새로 들어오신 교수님 문제입니다.
+박정희P가 시험에 냈다고 대놓고 말한 Pま였습니다.
+포도당 전달체 중 insulin에 의해 그 활성이 조절되는 것은 GLUT 4입니다.
+3) Glucose transport proteins (GLUT)
+GLUT 1 : basal requirements
+GLUT 2 : hyperglycemic conditions
+GLUT 3 : neuron
+GLUT 4 : insulin-sensitive cells 22Pま
+- 인슐린이 작용해서 glucose intake 하는 cell
+ex) skeletal m. fiber, adipose tissue, cardiac m., liver
+GLUT 5 : fructose
+GLUT 7 : glucose from ER to cytosol
+Km 값이 낮다 = high affinity = 농도가 낮아도 glucose를 가지고 들어감 = glucose가 무조건 필요
+ex) neuron
+Km 값이 높다 = 남는 것을 가져간다 = glucose가 부족해도 critical 하지 않음
+⇒ brain, RBC는 affinity가 높은 GLUT를 가지고 있어야 함
+없습니다.
+②~⑤번까지는 해당과정에 참여하는 효소이고, ①번만 지방 대사에 관여합니다.
+glycogen synthase은 insulin의 가장 강력한 target으로 간과 근육에 glucose를 glycogen으로 저장합니다.
+pyruvate kinase와 PFK2는 해당과정의 효소로 glycolysis의 증가를 직접적으로 조절합니다.
+glucokinase(glucose → G-6-P로 인산화), PFK1(F-6-P → F1,6BP로 인산화)는 학습부 상에는 인슐린에 의해 조절되는 것으로 배우지 않았습니다.
+acetyl CoA carboxylase는 glycogen합성하고 남은 glucose를 지방산으로 합성합니다.
+2. insulin (혈당에 의해 반응한다.)
+- 이자의 Langerhans islet의 β cell에서 분비되는 peptide hormone
+- 반감기 : 6분
+- 간과 신장의 insulinase에 의해 분해
+- 작용 : glycogen, TG, 단백질 합성 촉진
+- secretory granule에 저장되고, exocytosis에 의해 분비
+- 간과 신장의 insulinase에 의해 분해
+- insulin/glucagon balane가 잘 유지되면, 간에서의 glc합성비율 = 말초조직에서의 glc 사용비율
+1) insulin 분비의 조절
+(1) glucose : 가장 강력한 regulator
+(2) minor regulator로도 insulin이 조절
+2) insulin의 metabolic effect
+합성을 증가시키는 작용 (참고로 phosphorylase kinase A 는 protein phosphatase 1에 의해 탈인산화 되면서 비활성화 되는데 이것까진 알 필요는 없을 것 같고 결국 이런 과정으로 글리코겐 분해 억제도 작용한다는 사실을 알면 좋을 것 같습니다.)
+(1) 탄수화물 대사
+- 간 : gluconeogenesis 억제
+- 근육과 간 : glycogen 합성 촉진
+- 근육과 지방세포 : 세포막의 glucose transporter 수를 증가시켜 당 intake를 높임
+- 효소 활성화
+pyruvate kinase, phosphofructokinase 2: 활성화 되면 Glycolysis 증가
+glycogen synthase: 활성화 되면 Glycogen 합성 증가
+acetyl CoA carboxylase Pま: 증가된 Glycolysis로 생성된 glc를 지방으로 합성
+(2) 지방 대사
+(3) 단백질 대사
+4. 혈당의 조절
+6) insulin
+✔ 인슐린에 의해 활성이 증가되는 효소 4가지 21Pま ★★★★
+1) glycogen synthase : liver와 muscle에서 glucose를 glycogen으로 저장 (200~300g정도)
+↳ insulin의 가장 강력한 target
+2) PFK2 : glycolysis를 간접적으로 조절 → F2,6BP를 활성화시켜서 F1,6BP를 활성화시킴
+3) Pyruvate Kinase 19ま: glycolysis를 직접적21Pま으로 조절
+4) acetyl CoA carboxylase : Glycogen을 합성하고도 glucose가 여전히 높으면 지방산 합성 유도
+※ glycolysis 조절하는 것 2가지 ; 하나는 direct 하나는 indirect
+< 간대사 >
+✔ 간에서만 일어나는 대사
+gluconeogenesis (G-6 phosphatase 효소가 간에만 있어서)
+fructose 대사 (aldolase B 효소가 간에만 있어서)
+Ethanol 대사
+✔ 간에서 가장 많이 하는 대사는 gluconeogenesis (하루 18시간)
+그러나 술먹고 ethanol이 들어오면 ethanol 대사가 1순위가 됨 (ethanol은 toxic하니까)
+< 당뇨 치료제 >
+✔ SGLT2 inhibitor
+SGLT2 (kidney proximal tubule의 S1, S2 segment에서 포도당 재흡수의 90%담당)
+를 억제, 포도당이 오줌으로 배출되도록 함
+✔ DPP-4 inhibitor
+DPP-4 억제 ⇒ incretin (GIP, GLP-1) 증가
+⇒ glucagon 감소 & insulin 증가 ⇒ 혈당 감소
+<19 기출>
+Insulin이 작용하는 효소에는 glycogen synthase, PFK2, Pyruvate Kinase, acetylCoA carboxylase, F1,6 biphosphatase 등등이 있습니다. 이중에서 PFK2는 간접적으로, pyruvate kinase는 직접적으로 glycolysis 과정에 관여합니다.
+<18 기출>
+06
+6. 다음 중 인슐린에 의해 활성화되는 효소는?
+pyruvate kinase
+glycogen phosphorylase
+glucokinase
+Aldolase
+Phosphofructokinase1
+답 :
+탈마 문제였습니다. (관련기출X)
+포도당신생합성, 당대사 과정에 관여하는 효소 중 insulin이 작용하는 target enzyme을 물었습니다.
+glycogen phosphorylase는 Glycogen을 분해하는 작용을 하여 혈당을 높일 수 있으므로 쉽게 지울 수 있습니다.
+glucokinase는 glucose를 G-6-p로 만드는 작용을 하기 때문에 인슐린과 같이 혈당을 낮출 수 있으므로 정답 후보
+aldolase 역시 fructose metabolism에 관여하므로 혈당을 낮출 수 있어 정답 후보
+PFK도 Glucose metabolism에 관여, 정답 후보
+혈중 포도당 농도를 낮추는 insulin의 작용을 머리에 떠올리며 2번 보기는 지울 수 있었으나 다른 보기들은 지울 수 없었습니다. 답을 맞추기 위해선 인슐린의 작용을 정확히 외워야 풀 수 있었던 문제입니다.
+4
+Acetyl CoA carboxylase 활성화 시키는 호르몬은? 18년도 강의안
+① Insulin
+② Glucagon
+③ Epinephrine
+④ AMP
+⑤ AMPK
+정답 : ① Insulin
+[출처] 내분비학 7번 학습부 / 이병래 교수님 / 복원자 최승진 ()
+[풀이] 이 문제 역시 새로운 유형의 문제입니다. 학습부에서도 관련 내용을 찾을 수가 없었습니다. 위키피디아 검색을 통해 답을 찾을 수 있었습니다.
+전체 내용은 아래에 첨부한 관련 내용과 주소를 통해 직접 보시면 되겠고, 간략하게 설명해보자면 Acetyl coA carboxylase는 인산화 되었을 때 불활성화 됩니다. 글루카곤과 에피네프린이 세포 표면의 수용체에 결합하면 carboxylase가 인산화 됩니다. 또한 인산화는 AMPK에 의해 일어나는데, 세포의 에너지 상태가 낮을 때 AMP의 증가로 촉진됩니다. 따라서 글루카곤, 에피네프린, AMP, AMPK는 모두 인산화를 시키는 요소라고 할 수 있습니다. 인슐린은 AMPK를 억제하는 동시에 Protein phosphatase2를 활성화시켜 carboxylase를 활성화합니다.
+[관련내용]
+Phosphorylation can result when the hormones glucagon or epinephrine bind to cell surface receptors, but the main cause of phosphorylation is due to a rise in AMP levels when the energy status of the cell is low, leading to the activation of the AMP-activated protein kinase (AMPK). AMPK is the main kinase regulator of ACC, able to phosphorylate a number of serine residues on both isoforms of ACC.[15] On ACC1, AMPK phosphorylates Ser79, Ser1200, and Ser1215. Protein kinase A also has the ability to phosphorylate ACC, with a much greater ability to phosphorylate ACC2 than ACC1. However, the physiological significance of protein kinase A in the regulation of ACC is currently unknown. Researchers hypothesize there are other ACC kinases important to its regulation as there are many other possible phosphorylation sites on ACC.[16]
+When insulin binds to its receptors on the cellular membrane, it activates a phosphatase enzyme called protein phosphatase 2A (PP2A) to dephosphorylate the enzyme; thereby removing the inhibitory effect. Furthermore, insulin induces a phosphodiesterase that lowers the level of cAMP in the cell, thus inhibiting PKA, and also inhibits AMPK directly.
+출처 :
+20년도 기출문제
+43
+식사직후 fructose를 섭취하면 주로 생성되는 물질은?
+① glucose
+② galactose
+③ amino acid
+④ ketone bodies
+⑤ fatty acid
+비교적 쉬운 난이도의 탈마 문제입니다. 식사직후라는 말은 혈당이 높을 때를 의미하고 혈당이 높을 때 fructose 섭취시 지방산으로 합성됩니다. 교수님께서는 식사 직후 과일을 먹으면 살찐다고 설명해 주셨습니다.
+4) fructose 당 중에서 단맛이 제일 강함
+- fructose는 과일에 많음. 매우 강한 단맛
+- HFCS : 단맛을 만드려고 xylose isomerase를 이용하여 Glu→Fru로 바꿔서 Glu와 혼합하여 만든 시럽, 설탕시럽보다 싸서 많이 이용됨
+▶ fructose의 대사 (Fru→Glu)
+- fructose 대사는 주로 간에서 일어남 : 혈당 낮을 때 Flu→Glu 로 바꿔서 E로 이용
+- 혈당 높을 때 fructose 섭취 시 지방산으로 합성 → 밥 먹고 과일 먹으면 살찜
+- aldolase B : Fructose 1-p를 끊을 수 있는 효소, 간에만 존재 20Pま19Pま
+- aldolase A : musle에 존재, fructose 농도 높을 때만 Fructose 1,6-bp 끊을 수 있음
+- aldolase A,B,C : Fructose 1,6-bp 끊을 수 있음
+Incretin은 small intestine에서 분비되어 liver의 DPP-4에 의해 분해됩니다.
+Incretin은 insulin secretion을 증가시켜 indirect하게 혈당을 감소시킵니다.
+대표적 예시로는 GIP, GLP-1이 있습니다.
+DPP-4가 incretin을 분해하는 기전을 이용해 DPP-4 inhibitor를 당뇨병에 대한 약물로 사용합니다.
+▶ Incretin 17ま,19Pま
+: intestinal cell에서 생성, indirect로 혈당을 감소시키는 호르몬, intestinal lumen에 당이 증가하면 분비
+① incretin의 작용
+- insulin 분비를 촉진시키고, pancreatic α cell glucagon 분비를 억제하여 혈당 감소시킴
+- nutrient의 흡수속도를 낮춤
+- 반감기 : 2분
+② GIP, GLP-1 : incretin의 한 종류
+- 19まsmall intestine에서 분비하고 혈액 돌아다니다가 liver의 혈관내피세포의 DPP-4에 의해 분해
+- DPP-4 inhibitor 20Pま
+Incretin level을 올리는 작용으로 당뇨병 약으로 현재 많이 사용되고 있다. 19ま,20Pま
+③ Incretin 발견 경로
+- 당을 주사(IV)한 것보다 당을 경구 섭취 했을 때(Oral)
+Insulin level이 훨씬 올라감
+→ 장 상피세포의 glucose 농도가 높아지면 장에서 Incretin이 분비되어 pancreatic beta cell에서 Insulin의 분비를 증가시키기 때문에 발생하는 현상이다.
+19 기출문제
+4
+DPP-4가 주로 합성되는 장소는?
+① Stomach
+② Pancreas
+③ Liver
+④ Small intestine
+⑤ Fat
+출처:
+21학습부) 교수님이 수업시간에 전혀 안알려주신 내용이 시험에 나온 것 같습니다. 시간이 되시는 분들은 아래 사진과 출처의 pdf파일 한번 봐주시기 바랍니다
+DPP protein에 대한 RNA expression, protein expression 둘 다 가장 높은 곳이 GI라서 small intestine를 주된 분비기관으로 볼 수 있을 듯...
+(4) Incretin 17ま,18Pま
+: intestinal cell에서 생성, indirect로 혈당을 감소시키는 호르몬, intestinal lumen에 당이 증가하면 분비
+① incretin의 작용 19Pま
+- insulin 분비를 촉진시키고, pancreatic α cell glucagon 분비를 억제하여 혈당 감소시킴
+- nutrient의 흡수속도를 낮춤
+- 반감기 : 2분
+② GIP, GLP-1 : incretin의 한 종류
+- small intestine에서 분비하고 혈액 돌아다니다가 liver의 혈관내피세포의 DPP-4에 의해 분해
+- DPP-4 inhibitor 19Pま : incretin level을 올리는 작용으로 당뇨병 약으로 사용됨
+③ 당의 섭취방법에 따른 incretin의 분비
+- 당을 주사한 것보다 당을 먹으면 insulin level이 훨씬 올라감
+→ 당을 먹으면 incretin이 분비되어 insulin분비를 증폭하기 때문 (주사로 주면 incretin X)
+Insulin이 작용하는 효소에는 glycogen synthase, PFK2, Pyruvate Kinase, acetylCoA carboxylase, F1,6 biphosphatase 등등이 있습니다. 이중에서 PFK2는 간접적으로, pyruvate kinase는 직접적으로 glycolysis 과정에 관여합니다.
+2) insulin
+(1) Insulin이 작용하는 효소 18Pま 19Pま 18ま
+1) glycogen synthase : liver와 muscle에서 glucose를 glycogen으로 저장 (200~300g정도)
+↳ insulin의 가장 강력한 target
+2) PFK2 : glycolysis를 간접적으로 조절 → F2,6BP를 활성화시켜서 F1,6BP를 활성화시킴
+3) Pyruvate Kinase : glycolysis를 직접적으로 조절
+4) acetylCoA carboxylase : Glycogen을 합성하고도 glucose가 여전히 높으면 지방산 합성 유도
+5) F1,6 biphosphatase
+<18 기출>
+06
+6. 다음 중 인슐린에 의해 활성화되는 효소는?
+pyruvate kinase
+glycogen phosphorylase
+glucokinase
+Aldolase
+Phosphofructokinase1
+답 :
+탈마 문제였습니다. (관련기출X)
+포도당신생합성, 당대사 과정에 관여하는 효소 중 insulin이 작용하는 target enzyme을 물었습니다.
+glycogen phosphorylase는 Glycogen을 분해하는 작용을 하여 혈당을 높일 수 있으므로 쉽게 지울 수 있습니다.
+glucokinase는 glucose를 G-6-p로 만드는 작용을 하기 때문에 인슐린과 같이 혈당을 낮출 수 있으므로 정답 후보
+aldolase 역시 fructose metabolism에 관여하므로 혈당을 낮출 수 있어 정답 후보
+PFK도 Glucose metabolism에 관여, 정답 후보
+혈중 포도당 농도를 낮추는 insulin의 작용을 머리에 떠올리며 2번 보기는 지울 수 있었으나 다른 보기들은 지울 수 없었습니다. 답을 맞추기 위해선 인슐린의 작용을 정확히 외워야 풀 수 있었던 문제입니다.
+【 4. 인슐린 】18년도 강의안 내용
+60. 다음 중 insulin에 관한 설명으로 적절치 않은 것은?
+① 인슐린 분비는 포도당이나 아미노산에 의해서 조절된다.
+② pro-insulin은 혈액 내에서 발견되는 인슐린의 주 형태이다.
+③ 인슐린의 반감기는 6분 정도로 매우 짧다.
+④ 인슐린은 지방세포의 lipase 활성을 억제한다.
+⑤ 인슐린은 근육세포의 단백질합성을 촉진한다.
+인슐린의 분비 조절은 포도당이 주가 되지만, 부로써 아미노산도 있습니다. 반감기는 올해 언급 안하신 내용이나 저만큼 짧은 것 그냥 외우고 가셔요. 제발요.
+인슐린은 혈당을 낮춰야하는 임무를 가진 만큼 근육세포에선 단백질 분해가 아닌 합성을, 지방세포에서도 지방의 분해가 아닌 합성을 촉진합니다. 혈당이 많으니 지방을 분해해서 에너지를 생산할 필요가 없으니까요. lipase는 지방의 분해에 작용하는 녀석이니 결과적으로 인슐린은 이 녀석을 억제하겠네요.
+답은 2번이네요. pro insulin은 췌장의 베타세포의 ER에서 형성이 되고 golgi body에서 insulin으로 이미 분해되어 혈액 내로 release됩니다.
+답 ②
+10‘20. preproinsulin이 발견되는 장소는?18년도 강의안에 없음
+① cytosol ② ER ③ Golgi complex ④ Cell membrane ⑤ Nucleus
+의전10‘29. C-peptide가 발견되는 장소는?18년도 강의안에 없음
+① cytosol ② Endoplasmic reticulum ③ Golgi complex ④ Cell membrane ⑤ Nucleus
+답 : 10‘20. ②
+의전 10‘29. ③
+08‘42. 인슐린 수용체에서 인슐린과 결합하는 부위는? 18년도 강의안에 없음
+① Alpha subunits ② Beta subunits ③ IRS ④ Phosphorylated beta subunits
+⑤ Phosphorylated IRS
+insulin은 Rc 중 α-subunit에 결합합니다!
+답 ①
+09'54. 인슐린 수용체에서 인슐린과 결합하는 부위는? 18년도 강의안에 없음
+① Alpha subunits ② Beta subunits ③ IRS ④ Phosphorylated beta subunits
+⑤ Phosphorylated IRS
+바로 위와 동일한 문제입니다.
+답 ①
+10‘22. 인슐린 수용체에서 인슐린이 결합 후 먼저 일어나는 반응은? 18년도 강의안에 없음
+① Alpha subunits phophorylation ② Beta subunits phosphorylation
+③ Beta subunits dephosphorylation ④ IRS phosphorylation ⑤ IRS dephosphorylation
+▶ 기전
+① β subunit은 tyrosine에 autophos-phorylated 된다.
+② 인산화된 β subunit은 다른 protein을 인산화시킨다.
+③ receptor가 dephophorylation되면 모든 활동이 불활성화 된다.
+④ insulin-receptor complex는 세포 안으로 들어오게 되고, receptor는 재이용되는 반면 insulin은 lysosome에서 분해된다.
+답 ②
+의전10‘31. 인슐린 수용체에 결합된 인슐린의 fate는? 18년도 강의안에 없음
+① 수용체에서 떨어져 재이용된다.
+② 수용체에서 떨어져 불 활성화된다.
+③ 세포 안으로 들어가 수용체와 함께 분해된다.
+④ 세포 안으로 들어가 수용체는 재이용되고 인슐린은 분해된다.
+⑤ 혈당이 증가하면 재이용되고 혈당이 떨어지면 분해된다.
+위의 해설을 보면 알 수 있듯이 insulin-receptor complex는 세포 안으로 들어오게 되고, receptor는 재이용되는 반면 insulin은 lysosome에서 분해됩니다.
+답 ④
+4. 인슐린 분비를 억제하는 물질은? 18년도 강의안 내용
+가. 포도당
+나. 에피네프린(Epinephrine)
+다. 알라닌(alanine)
+라. 글루카곤(glucagon)
+①가,나,다 ②가,다 ③나,라 ④라 ⑤가,나,다,라
+18기출문제
+06
+6. 다음 중 인슐린에 의해 활성화되는 효소는?
+pyruvate kinase
+glycogen phosphorylase
+glucokinase
+Aldolase
+Phosphofructokinase1
+답 :
+탈마 문제였습니다. (관련기출X)
+포도당신생합성, 당대사 과정에 관여하는 효소 중 insulin이 작용하는 target enzyme을 물었습니다.
+glycogen phosphorylase는 Glycogen을 분해하는 작용을 하여 혈당을 높일 수 있으므로 쉽게 지울 수 있습니다.
+glucokinase는 glucose를 G-6-p로 만드는 작용을 하기 때문에 인슐린과 같이 혈당을 낮출 수 있으므로 정답 후보
+aldolase 역시 fructose metabolism에 관여하므로 혈당을 낮출 수 있어 정답 후보
+PFK도 Glucose metabolism에 관여, 정답 후보
+혈중 포도당 농도를 낮추는 insulin의 작용을 머리에 떠올리며 2번 보기는 지울 수 있었으나 다른 보기들은 지울 수 없었습니다. 답을 맞추기 위해선 인슐린의 작용을 정확히 외워야 풀 수 있었던 문제입니다.
+<Target Enzymes of Insulin>
+Insulin이 작용하는 효소 18Pま
+∙Pyruvate Kinase : glycolysis를 직접적으로 조절
+∙PFK2 : glycolysis를 간접적으로 조절
+∙glycogen synthase - liver와 muscle에서 glycogen으로 저장(200~300g정도)
+∙acetylCoA carboxylase - Glycogen을 합성하고도 glucose가 여전히 높으면 지방산 합성 유도
+∙F1,6 biphosphatase
+밥 먹고 2시간 만에 혈당 낮추는데 관여하는 것? glycogen synthase, acetylCoA carboxylase
+07
+포도당 소화흡수에 관여하는 glucose transporter(GLUT)는?
+① GLUT 1
+② GLUT 2
+③ GLUT 4
+④ SGLT 1
+⑤ SGLT 2
+답 :
+Glucose transporter 관련문제입니다.
+GLUT 1 - 모든 세포에 존재, Low (혈당이 낮아도 작동한다.)
+GLUT 2 - High (혈당이 높을 때만 작동한다. 식후 2시간까지)
+GLUT 4 - insulin sensitive transporter
+SGLT 1 - 소장에서 glucose를 세포 안으로 들여보냄
+SGLT 2 – 주로 신장에서 glucose 재흡수에 관여
+포도당 소화흡수를 물었으므로 소장에서 작용하는 Glucose transporter를 골라야겠죠.
+위 그림은 소장 epithelial cell의 그림이다.
+• glucose는 세포막을 자유롭게 통과하지 못하여 transport의 도움이 필요하다.
+두 가지 종류의 transport가 존재한다.
+1. glucose를 세포 안으로 들여보내는 것 : SGLT1, GLUT5 (sodium과 glucose를 함께 이동시킨다)
+2. 세포 안에서 혈액으로 glucose를 방출 하는 것 : GLUT2
+Sodium-dependent glucose cotransporters
+(sodium-glucose linked transporter, SGLT) (강의안 내용 추가)
+-Found in the intestinal mucosa (enterocytes) of the small intestine (SGLT1) and the proximal tubule of the nephron (SGLT1 and SGLT2).
+-SGLT1 : located in the brain, skeletal muscle, intestine, lungs, liver, and kidney.
+-In the kidneys, filtered glucose in the glomerulus has to be reabsorbed along the nephron.
+1. 소장에서 포도당 흡수에 관여하는 glucose transporter는? 18년도 수업
+① Na dependent glucose transporter ② GLUT1 ③ GLUT2 ④ GLUT3 ⑤ GLUT4
+올해 설명해주시지는 않으셨지만, 소장의 내강에서 당을 흡수할 때 이용되는 transporter는 능동수동형 포도당 수용체 (SGLT1, sodium-glucose co-transporter)라고 합니다. 꼭 암기해주세요!!!
+답 ① (SGLT1 = sodium dependent glucose co transporter)
+【 1. lipoprotein 】 18년도 강의안에 없음
+3. lipoprotein lipase Km 값이 가장 낮은 장기는?
+① Liver ② Skeletal muscle ③ Kidney ④ Adipose tissue ⑤ Lung
+- skeletal muscle(Low Km) and adipose tissue(High Km)
+에너지 소모가 많은 근육에서는 에너지원으로 쓰기 위해 지방의 양이 적어도 uptake해야 하므로 Km값이 작고, 지방에서는 남는 지방을 에너지로 저장해야하므로 지방의 양이 적을 때는 uptake를 할 필요가 없습니다. 때문에 지방에서는 Km 값이 크게 나타납니다. 다른 기관의 Km값은 크게 언급하시지 않으셨고, 이 문제는 왕마이니 꼭 외우세요!
+답 ②
+09'53. lipoprotein lipase Km 값이 가장 낮은 장기는?
+① Liver ② Skeletal muscle ③ Kidney ④ Adipose tissue ⑤ Lung
+위와 동일한 문제입니다. 왕 마. 꼭 외우세요!
+답 ②
+08'41. lipoprotein lipase을 활성화 시키는 것은?
+① Apo A-I ② Apo A-II ③ Apo B48 ③ Apo C-I ⑤ Apo C-II
+Chylomicrons part에서 설명하신 내용입니다! LPL은 Apo C-Ⅱ에 의해 활성 됩니다.
+답 ⑤
+10‘21. lipoprotein lipase activator는?
+① Apo A-I ② Apo A-II ③ Apo B100 ③ Apo C-I ⑤ Apo C-II
+위와 동일한 문제입니다. 이 역시 자주 나오는 듯한 문제이네요. 암기합시다.
+답 ⑤
+58. Apolipoprotein C-II의 생리작용은?
+① LDL receptor binding ② Lipoprotein lipase activation ③ Scavenger receptro binding
+④ LCAT activation ⑤ Apolipoprotein transfer
+바로 위의 2문제에서 보기와 지문이 바뀐 형태의 기출입니다.
+답 ②
+의전10‘30. LDL receptor가 인식하는 것은?
+① Apo A-I ② Apo A-II ③ Apo B100 ③ Apo C-I ⑤ Apo C-II
+LDL receptor는 apoB100, E를 인식한다. 올해 이것만 언급하고 넘어가셨는데 기출이네요. 답 ③
+【 2. glucose transporter 】
+1. 소장에서 포도당 흡수에 관여하는 glucose transporter는? 18년도 수업
+① Na dependent glucose transporter ② GLUT1 ③ GLUT2 ④ GLUT3 ⑤ GLUT4
+올해 설명해주시지는 않으셨지만, 소장의 내강에서 당을 흡수할 때 이용되는 transporter는 능동수동형 포도당 수용체 (SGLT1, sodium-glucose co-transporter)라고 합니다. 꼭 암기해주세요!!!
+답 ① (SGLT1 = sodium dependent glucose co transporter)
+08'39. glucose trasnporter(GLUT) 중 Km 값이 가장 높은 것은? 18년도 강의안 내용
+① GLUT1 ② GLUT2 ③ GLUT3 ④ GLUT4 ⑤ GLUT5
+답 ②
+09‘51. glucose trasnporter(GLUT) 중 인슐린에 의해서 작용이 조절되는 것은? 18년도 강의안 내용
+① GLUT1 ② GLUT2 ③ GLUT3
+④ GLUT4 ⑤ GLUT5
+답 ④
+의전10‘28. insulin sensitive glucose transporter(GLUT)는?
+① GLUT1 ② GLUT2 ③ GLUT3 ④ GLUT4 ⑤ GLUT5
+답 ④18년도 강의안 내용
+10‘19. 근육세포에 존재하는 glucose transporter(GLUT)는?
+① GLUT1 ② GLUT2 ③ GLUT3 ④ GLUT4 ⑤ GLUT5
+답 ④ 18년도 강의안 내용
+9‘51, 의전10’28, 10‘19 모두 위에 첨부한 표로 쉽게 맞출 수 있는 부분입니다.
+【 3. 당뇨환자 ketone body 】
+59. 다음 중 당뇨병환자에서 ketone body증가와 관련이 가장 적은 것은? 18년도 강의안에 없음
+① 당질 대사의 감소 ② 지방세포의 지방산 유리증가
+③ 혈액 유리지방산 증가 ④ 간의 지방 beta-oxidation 증가 ⑤ 간세포 NADH 감소
+① 인슐린 부족으로 cell내로 glucose uptake가 활발히 이루어지지 않아서 당질대사가 감소하게 된다.
+②,③ 몸에서는 glucose가 부족한 것으로 인식하여 지방세포의 지방산 유리가 증가하게 된다.
+④ 간에서는 지방대사로 생성된 Acyl CoA가 beta oxidation을 통해 Acetyl CoA로 전환되어 에너지 생성에 이용된다.
+⑤ liver는 independent하게 glucose를 uptake할 수 있기 때문에 TCA cycle이 활발하게 돌아가고 있어서 NADH가 풍부하고 NAD+가 고갈된 상태가 된다.
+올해는 당뇨병 환자의 Ketone body에 관해서는 설명 안 해주셨는데요, 작년 선배님 설명을 참고하시면 풀 수 있을것 같아요. 작년 선배님 문제 해설 첨부합니다!
+답 ⑤
+08‘40. 당뇨병환자에서 ketone body 중 acetoacetate가 주로 합성되는 이유는?
+18년도 강의안에 없음
+① Ketone body 중 acetoacetate가 최종산물이다.
+② 간세포 ATP/ADP ratio 증가 ③ 간세포 ATP/ADP ratio 감소
+④ 간세포 ATP/NADH ratio 증가 ⑤ 간세포 ATP/NADH ratio 감소
+헷갈리지 말아야 할 것은 ketone body 중 혈중 가장 높은 것은 β-hydroxybutyrate입니다. 문제에서 ketone body 중 acetoacetate가 주로 합성된다고 하였는데 출제 의도는 왜 ketogenesis가 일어나는지를 묻고 있는 것 같습니다.
+▶ 당뇨병 환자의 경우 혈당이 높더라도 cell내로 glucose uptake가 제대로 이루어지지 않아 당 대사가 감소한다. 따라서 말초조직에서는 glucose가 부족한 것으로 인식하여 지방세포의 지방산 유리가 증가하게 된다.
+▶ 혈중 지방산이 높으면 간에서 지방산을 uptake하여 β-oxidation을 통해 acetyl CoA를 생성한다.
+▶ liver는 independent하게 glucose를 uptake할 수 있고, β-oxidation을 통해 acetyl CoA도 계속적으로 공급받기 때문에 TCA cycle이 활발하게 돌아가게 되면서 NADH가 풍부하고 NAD+가 고갈된 상태가 된다.
+▶ fatty acid를 이용하여 ketone body를 생성하는 과정에서 acetoacetate가 저절로 acetone으로 전환되면 기화되어 호흡기를 통해 빠져나간다. 또한 acetoacetate β-hydroxybutyrate로 전환되면 NAD+가 공급되게 된다.
+답 ⑤
+09‘52. 당뇨병환자에서 ketone body 중 acetoacetate가 합성이 많은 이유는?18년도 강의안에 없음
+① Ketone body 중 acetoacetate가 최종산물이다.
+② 간세포 ATP/ADP ratio 증가 ③ 간세포 ATP/ADP ratio 감소
+④ 간세포 ATP/NADH ratio 증가 ⑤ 간세포 ATP/NADH ratio 감소
+설명은 없으셨는데 기출이 꽤 됐었던 부분이네요.. 답치기 하는 걸로..
+답 ⑤
+【 4. 인슐린 】18년도 강의안 내용
+60. 다음 중 insulin에 관한 설명으로 적절치 않은 것은?
+① 인슐린 분비는 포도당이나 아미노산에 의해서 조절된다.
+② pro-insulin은 혈액 내에서 발견되는 인슐린의 주 형태이다.
+③ 인슐린의 반감기는 6분 정도로 매우 짧다.
+④ 인슐린은 지방세포의 lipase 활성을 억제한다.
+⑤ 인슐린은 근육세포의 단백질합성을 촉진한다.
+인슐린의 분비 조절은 포도당이 주가 되지만, 부로써 아미노산도 있습니다. 반감기는 올해 언급 안하신 내용이나 저만큼 짧은 것 그냥 외우고 가셔요. 제발요.
+인슐린은 혈당을 낮춰야하는 임무를 가진 만큼 근육세포에선 단백질 분해가 아닌 합성을, 지방세포에서도 지방의 분해가 아닌 합성을 촉진합니다. 혈당이 많으니 지방을 분해해서 에너지를 생산할 필요가 없으니까요. lipase는 지방의 분해에 작용하는 녀석이니 결과적으로 인슐린은 이 녀석을 억제하겠네요.
+답은 2번이네요. pro insulin은 췌장의 베타세포의 ER에서 형성이 되고 golgi body에서 insulin으로 이미 분해되어 혈액 내로 release됩니다.
+답 ②
+10‘20. preproinsulin이 발견되는 장소는?18년도 강의안에 없음
+① cytosol ② ER ③ Golgi complex ④ Cell membrane ⑤ Nucleus
+의전10‘29. C-peptide가 발견되는 장소는?18년도 강의안에 없음
+① cytosol ② Endoplasmic reticulum ③ Golgi complex ④ Cell membrane ⑤ Nucleus
+답 : 10‘20. ②
+의전 10‘29. ③
+08‘42. 인슐린 수용체에서 인슐린과 결합하는 부위는? 18년도 강의안에 없음
+① Alpha subunits ② Beta subunits ③ IRS ④ Phosphorylated beta subunits
+⑤ Phosphorylated IRS
+insulin은 Rc 중 α-subunit에 결합합니다!
+답 ①
+09'54. 인슐린 수용체에서 인슐린과 결합하는 부위는? 18년도 강의안에 없음
+① Alpha subunits ② Beta subunits ③ IRS ④ Phosphorylated beta subunits
+⑤ Phosphorylated IRS
+바로 위와 동일한 문제입니다.
+답 ①
+10‘22. 인슐린 수용체에서 인슐린이 결합 후 먼저 일어나는 반응은? 18년도 강의안에 없음
+① Alpha subunits phophorylation ② Beta subunits phosphorylation
+③ Beta subunits dephosphorylation ④ IRS phosphorylation ⑤ IRS dephosphorylation
+▶ 기전
+① β subunit은 tyrosine에 autophos-phorylated 된다.
+② 인산화된 β subunit은 다른 protein을 인산화시킨다.
+③ receptor가 dephophorylation되면 모든 활동이 불활성화 된다.
+④ insulin-receptor complex는 세포 안으로 들어오게 되고, receptor는 재이용되는 반면 insulin은 lysosome에서 분해된다.
+답 ②
+의전10‘31. 인슐린 수용체에 결합된 인슐린의 fate는? 18년도 강의안에 없음
+① 수용체에서 떨어져 재이용된다.
+② 수용체에서 떨어져 불 활성화된다.
+③ 세포 안으로 들어가 수용체와 함께 분해된다.
+④ 세포 안으로 들어가 수용체는 재이용되고 인슐린은 분해된다.
+⑤ 혈당이 증가하면 재이용되고 혈당이 떨어지면 분해된다.
+위의 해설을 보면 알 수 있듯이 insulin-receptor complex는 세포 안으로 들어오게 되고, receptor는 재이용되는 반면 insulin은 lysosome에서 분해됩니다.
+답 ④
+4. 인슐린 분비를 억제하는 물질은? 18년도 강의안 내용
+가. 포도당
+나. 에피네프린(Epinephrine)
+다. 알라닌(alanine)
+라. 글루카곤(glucagon)
+①가,나,다 ②가,다 ③나,라 ④라 ⑤가,나,다,라

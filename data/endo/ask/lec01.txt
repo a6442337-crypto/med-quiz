@@ -1,0 +1,1061 @@
+내분비학 – 전제열 교수님 01번
+내분비계 기능과 생리 (2026/11/09)
+참고로 25년 기출은 두 문제로 모두 수업하지 않으신 뒷부분 회색글씨의 과거 수업 내용인 시상하부/뇌하수체 파트에서 나왔습니다. 회색글씨임에도 해당부분 학습해주시길 바랍니다. 이런 기출 성향을 보면 공부하실 때 ま위주로 공부하시는 게 좋을 듯 합니다.
+[ 25년 기출 문제 주제 ]
+42번 hypothalamo-hypophyseal portal circulation 장애 시 호르몬 변화
+43번 뇌하수체 전엽 절제 시 발생할 수 있는 증세
+<검안 수정 내역>
+1. 올해 언급 내용 색상 전환 (회색 to️ 검정):
+- p.4 칼슘 조절 3대 호르몬(PTH, calcitonin, Vit D) 및 호르몬 나노/피코몰 극미량 농도
+- p.8 솔방울샘(Pineal gland)의 멜라토닌 수면 조절
+- p.16 Second messenger 중 DAG 언급 반영
+- p.20 Responsiveness vs Sensitivity S자 반응곡선 설명
+2. 마 표시 보완
+- 26Pま 추가: 호르몬 3대 재료(p.3), 분비 방식(p.7), 부신 호르몬 결손 시 사망 시간(p.8), 펩타이드/스테로이드 합성 비교(p.10), 이차전령계(p.16)
+- 25ま 표시 추가: 뇌하수체 전엽/후엽 발생 및 호르몬(p.23), Prolactin의 GnRH 억제(p.27)
+- 26pf 문장 구어체 수정
+3. 오탈자 교정
+<목차>
+Ⅰ. Endocrinology(내분비계 총론)
+0. Objective
+1. Endocrine System
+2. 호르몬이 조절하는 일반적인 기능
+3. 내분비질환의 일반적인 원칙
+4. 신경계와 내분비계의 관계
+5. 호르몬의 분비 방식
+6. 호르몬의 종류 (화학적 성상)
+7. 호르몬의 합성과 분비
+8. 호르몬의 분류
+9. 호르몬 분비의 조절
+10. Hormone Transport
+11. Hormone Clearance
+12. Mechanism of Hormone Actions
+13. Responsivity to Hormones
+14. 혈액의 Hormone 농도 측정
+Ⅱ. 시상하부와 뇌하수체
+기출문제
+I. Endocrinology(내분비계 총론)
+0. Objective
+본과 1학년 때 배웠던 내분비 general part에 해당되는 내용으로 학습 목표를 대부분 읽어주셨습니다.
+1) 호르몬의 분비방식 (endocrine, paracrine, autocrine)
+2) 호르몬과 각각의 target cell, receptor
+3) 호르몬의 종류(peptides, steroids, thyroid)와 작용하는 기전, 반감기
+4) receptor의 위치 – 세포막 또는 세포 내(세포질, 핵)
+5) hormone-binding protein의 역할
+6) 호르몬의 분비 조절 mechanism
+7) 호르몬의 분비와 파괴, 배설 과정
+8) 위의 내용들을 측정하고 평가하는 방법 (나노나 피코단위)
+25) 전체내용을 공부하고 나서 위의 학습목표로 가볍게 복습하시면 좋을 것 같습니다.
+1. Endocrine System
+- 호르몬 : 내분비샘에서 body fluid로 분비되어 target tissue로 가서 생체 내에 생리학적 활성을 가짐
+재료 26Pま : ① 아민(amine) ② 폴리펩타이드(polypeptide) ③ 스테로이드(steroid)
+→ 이렇게 화학적 구조로 나누는 이유는 작용방식 차이(세포막 투과 여부 등) 때문
+endocrine gland : 혈액 내로 직접 분비, 호르몬 합성 장소, 호르몬 분비 장소
+cf) Exocrine system : 위장관과 같이 어떠한 관으로 분비됨
+2. 호르몬이 조절하는 일반적인 기능
+① Growth and development : 성장과 발달
+ex) GH, insulin, 갑상선호르몬(중추 신경계 발달) 22Pま, 성호르몬(생식기, 이차성징)
+② Maintenance of the Internal environment : 항상성 유지 21Pま
+ex) ADH, aldosterone, ANP 등 : ECF volume 조절
+renin, angiotensin, aldosterone 등 : blood pressure 조절
+이 밖에도 electrolyte balance 조절(ex. 칼슘 조절) 등
+칼슘 조절하는 대표적인 3가지 호르몬 : parathyroid hormone, calcitonin, Vit. D 26Pま
+26pf) 호르몬은 나노(nano), 피코(pico) 단위의 극미량으로 존재하여 미세한 변화로도 항상성이 깨진다. 측정이 까다로워 병원에서도 외부 전문기관에 위탁 검사를 맡긴다.
+③ Reproduction : 생식으로 종족 보전
+ex) 생식호르몬(LH, FSH)
+④ Energy flux =metabolism(대사) 25Pま : 3대 영양소의 합성과 분해
+ex) 혈당 강하 : 인슐린(1대5로 작용하기 때문에 중요 25,26Pま)
+혈당 증가 : glucagon, cortisol, GH, catecholamine(norepinephrine, epinephrine), thyroid H.
+25검) insulin이 대사의 중심이 되는 호르몬이다!
+인슐린이 작동하지않아 hyperglycemia 상태로 인한 만성적인 고혈당
+→ retinopathy, neuropathy, nephropathy
+칼륨이 높을 때(고칼륨혈증) 인슐린을 사용하면 인슐린은 혈액 속에 있는 칼륨과 포도당을 세포안으로 이동시킴 (저혈당 방지를 위해 포도당 용액도 함께 투여)
+26pf) 혈당을 올리는 호르몬은 5개라 하나가 없어도 버티지만, 혈당을 내리는 호르몬은 인슐린 하나뿐이라 인슐린이 없으면 안 된다.
+⑤ Behavior : 행위
+ex) melatonin(수면 유도), ghrelin(공복감 유발/식욕 촉진), leptin(식욕 억제)
+26pf) leptin은 지방세포에서 분비되어 식욕을 억제 26Pま
+⑥ Responding to infection, trauma, emotional stress
+ex) stress 상황 ⇒ 교감신경 흥분, 스테로이드 호르몬 분비
+(ACTH, cortisol 22,26Pま, catecholamine, steroid H)
+염증, 면역반응 억제 등 많은 역할을 하기 때문에 거의 모든 과에서 쓰는 만병통치약 26P
+잘 쓰면 명의가 되지만 잘못 쓰면 부작용이 심하기도 함
+3. 내분비질환의 일반적인 원칙 21Pま
+1) Underproduction 21Pま
+① Primary underproduction : 내분비샘(호르몬 분비기관)에 문제 (thyroid gland 자체에 문제)
+ex) 갑상선에서 갑상선호르몬 분비 X : hypothyroidism (갑상선호르몬 감소, TSH증가)
+ex) adrenal gland에 문제 생기면 cortisol 분비 X : adrenal insufficiency
+② Secondary underproduction : 상위 중추 장기의 호르몬 분비에 문제 (thyroid gland는 정상)
+ex) 뇌하수체에서 TSH가 분비 X → 갑상선호르몬 분비 X (갑상선호르몬 감소, TSH감소)
+ex) 뇌하수체에서 ACTH가 분비 X → cortisol 분비 X (cortisol 농도 감소)
+→ primary인지 secondary인지는 혈청 호르몬 농도로 구분, 일차성인지 이차성인지에 따라 치료 달라짐
+③ Apparent underproduction : 호르몬 분비는 정상. target cell의 수용체 반응 X (sensitivity↓) 26Pま
+ex) 요붕증, insulin-resistant diabetes mellitus
+ex) 남성에서 testosterone은 정상인데 receptor에 defect가 있어 여성화가 되어버림
+: testicular feminization
+ex) 부갑상샘 호르몬은 정상인데 receptor에 문제가 있는 경우
+: pseudohypoparathyroidism(가성부갑상샘기능저하증)
+26pf) 호르몬이 있는데도 작용을 못 하는 건 receptor의 문제 → apparent underproduction (testicular feminization: 남성호르몬이 있어도 receptor가 없어 작용 못 함) 26Pま
+2) Overproduction : 1)과 반대 (주로 암이 원인)
+① Primary overproduction
+ex) adrenal gland에 tumor가 있어서 cortisol이 과다하게 분비되는 경우
+② Secondary overproduction
+ex) adrenal gland는 정상인데 뇌하수체에 tumor가 있어서 ACTH 과다하게 분비되는 경우
+③ Apparent overproduction : 표적세포에서 receptor가 과도하게 활성화된 경우 (sensitivity↑)
+이소성 조직에서 해당 호르몬을 분비
+ex) 가성갑상선 기능 항진증, adenoma에서 호르몬 분비, paraneoplastic
+syndrome
+ex) Liddle syndrome : sodium receptor가 증가로 인해 aldosterone의 sensitivity가 증가하여 신장에서 sodium permeability가 높아져 재흡수 증가함
+같은 내분비질환이어도 primary, secondary에 따라 병리가 달라짐 23Pま
+(첫 번째 그림) 시상하부의 병적 요인으로 과분비가 생김 : 시상하부에서 CRH 증가 → 뇌하수체에서 ACTH 증가 → 부신피질에서 Cortisol 증가
+(두 번째 그림) 뇌하수체의 병적 요인으로 이차적인 과분비가 생김 : 뇌하수체에서 ACTH 증가 → 부신피질에서 Cortisol 증가 → negative feedback으로 시상하부에서 CRH는 감소
+(세 번째 그림) 부신피질의 병적 요인으로 일차적인 과분비가 생김 : 부신피질에서 Cortisol 증가 → negative feedback으로 시상하부에서 CRH 감소, 뇌하수체에서 ACTH 감소
+26pf) 같은 secondary라도 CRH, ACTH, cortisol 농도를 모두 측정해 봐야 시상하부인지 뇌하수체인지 병변 위치를 알 수 있다. 그래서 호르몬 측정이 중요하다. 26Pま
+4. 신경계와 내분비계의 관계
+외부, 내부 환경의 변화, 자극에 반응하여 신경계와 내분비계가 동시에 작동(협동)하여 항상성(homeostasis)을 유지
+호르몬은 시간이 오래 걸리고, 신경계는 작용이 빨리 이루어짐
+ex) 혈당 감소 ⇒ 교감신경계 작동 / hypothalamus에 작용 / anterior pituitary에서 GH 분비 /
+adrenal cortex에서 cortisol 분비 / adrenal medulla에서 norepinephrine 분비 /
+pancreas에서 glucagon 분비
+정상 glucose 농도: 80~120
+뇌는 glucose만 에너지원으로 사용하기 때문에 40 정도 떨어지면 coma
+ex) 혈액량 감소 ⇒ 교감신경계 작동 / RAAS 시스템 작동 및 ADH 분비
+5. 호르몬의 분비 방식 20ま
+1) Mode of hormone delivery (공급되는 4가지 방식)
+① Endocrine(내분비) 26Pま : classical mode.
+호르몬이 혈액으로 분비되며, 이동 후 먼 거리에 있는 표적세포에 작용 – 우리가 중점적으로 볼 것
+② Paracrine(측분비) : 바로 옆 세포(주변)에 작용 (blood가 직접적으로 작용 X)
+diffused to its target cells through immediate extracellular space
+ex) 프로스타글란딘, 류코트리엔
+③ Neuroendocrine(신경내분비) 26Pま
+신경세포 말단에서 호르몬이 생성되어 혈액으로 분비, 표적세포에 작용
+ex) 시상하부에서 생성, 뇌하수체 후엽에서 분비 → ADH, oxytocin
+④ Autocrine(자가분비)
+분비된 호르몬이 분비세포 자신에게 작용하여 스스로 분비량 조절 (피드백 역할)
+cf) 이 중에서 혈액을 통한 이동에는 endocrine, neuroendocrine
+*neuroendocrine과 neuron의 차이점
+: neuroendocrine은 신경 말단에서 분비된 호르몬이 혈액을 통해 이동, neuron은 신경 말단에서 분비된 물질이 시냅스를 통해서 이동하여 전달됨.
+2) Inputs to Endocrine Cells
+endocrine cell은 다음과 같은 자극들을 받아서 호르몬을 만듦
+① Neuron : neuroendocrine
+ex) 뇌하수체 후엽의 Oxytocin, ADH
+② Hormones : ex) TSH가 갑상샘 자극 → 갑상선호르몬 분비, CRH → ACTH → Cortisol
+③ Ion : ex) 혈중 Na, K(Aldosterone), Ca(Calcitonin, PTH. Vit D)
+④ Organic nutrients : ex) 혈중 포도당(인슐린), 아미노산, 지방
+3) major endocrine glands 종류
+Pineal gland : melatonin(수면 조절)
+- Pituitary gland : anterior, posterior 중 하나만 망가져도 심각한 문제
+- Thyroid gland : 우리 몸의 가장 큰 내분비샘
+Parathyroid glands : calcium 조절
+- Adrenal glands : kidney 위에 존재. 우리의 생명을 좌우하는 중요한 호르몬 2가지가 분비된다.
+➀ Aldosterone 26Pま – sodium, potassium 조절하는 역할
+24시간 안에 조절 안 되면 심장의 작용이 달라져 사망
+➁ Cortisol 25,26Pま – stress에 대항하여 분비되는 아주 중요한 호르몬, 각성상태를 유지
+분비 안 되면 stress에 대항하지 못해 2~3일 안에 사망
+면역반응을 억제, 항염증작용 ex) 신장이식, dexamethasone
+Pancreas : insulin, glucagon(당 조절) - 인슐린은 A부터 Z까지 다 알아야 한다
+Testes, Ovaries
+그 외에 kidney(renin), stomach, heart(ANP, BNP)에서 분비되는 호르몬 등이 있음
+6. 호르몬의 종류 ま
+원재료, 운반 형태, 작용 방식이 다름
+Peptides and proteins
+Amino acid derivatives(파생물)
+Steroids
+1) 아민(amine) 21Pま
+: 아미노산 유도체
+(1) Tyrosine 유도체 : thyroid H(T4, T3), catecholamine(dopamine, norepinephrine, epinephrine)
+갑상선 호르몬은 tyrosine계에서 만들어지며, 카테콜아민은 교감신경 말단과 부신수질에서 분비됨
+- thyroid H 21Pま : 아민 계열 호르몬 중 유일하게 세포막 통과
+핵 내의 수용체에 결합 → 필요한 유전자 전사 → 필요한 단백질 합성
+아이오딘이 4개면 T4(Thyroxine), 3개면 T3(Triiodothyronine).
+T4는 target tissue에 작용할 때 T3로 변함
+T3, T4는 요오드의 개수가 다른 것으로 말초에 작용할 때 action은 T3가 강함.
+norepinephrine : 신경전달물질(신경말단에서 분비) + 호르몬(부신 수질에서 분비)
+Adrenal medulla에서 분비되는 호르몬의 90% : epinephrine / 10% : NE
+(2) 트립토판 유도체 : 세로토닌, 멜라토닌
+2) 스테로이드(steroids) ま
+: 콜레스테롤 유도체 (lipid soluble) ⇒ 세포막 투과, 세포 내의 수용체에 결합. 21Pま
+- glucocorticoid(cortisol) : 혈당 증가, 면역 억제, 교감신경계와 함께 stress에 대항
+- mineralocorticoid(aldosterone) : ion 조절
+- 성호르몬: Androgen(testosterone), Estrogen(estradiol, estrone),Progestogen=progestin(progesterone)
+- Vitamin D3
+26pf) 스테로이드, 갑상선H, Vit D는 지용성이라 혈액에 안 녹아서 운반 단백질(알부민, 글로불린) 필수, Vitamin D의 재료는 콜레스테롤 26Pま
+glucocorticoid와 aldosterone은 부신피질호르몬
+콜레스테롤을 간에서 말초로 운반해주는 것은 LDL이고 말초에서 간으로 운반해주는 것은 HDL
+3) 펩타이드(peptides), 단백질(proteins) ま
+- TSH, FSH, LH, GH, PRL, ADH, insulin, glucagon 등 스테로이드 호르몬과 아민 호르몬 이외
+모든 호르몬
+26pf) 아미노산 20개 이하 정도를 peptide, 그 이상을 protein이라고 한다.
+7. 호르몬의 합성과 분비
+1) 펩타이드 호르몬 (인슐린, 글루카곤 등)
+▶ 왼쪽 그림 : 내분비 세포에서 특정한 유전자가 발현되어 ER에서 미리 합성
+→ 골지체를 거쳐 분비소낭에 prohormone(inactive form)으로 저장
+→ 자극이 오면 Ca, cAMP가 증가, 소포가 세포막과 융합
+→ 세포 외로 분비(exocytosis)되어 target tissue로 감
+신경 말단에서 neurotransmitter가 분비될 때 Ca, cAMP(ATP)에 의해 exocytosis, 분비촉진
+▶ 오른쪽 그림 : 합성되어 있는 호르몬은 active한 형태가 아니라 여러 가지가 붙어있는 복합체,
+inactive한 형태(preprohormone, prohormone)
+ex) ACTH : Proopiomelanocortin(POMC)라는 복합체 형태로 분비됨
+이 inactive hormone이 대사되면 ACTH(α-MSH와 CLIP)와 함께 endorphin, α-MSH 등
+다른 호르몬의 농도도 증가함
+AVP(arginine vasopressin) : Neurophysin이 붙은 Propressophysin 형태
+TRH : Prothyrotropin-releasing hormone이라는 형태로 분비됨.
+→ 이런 형태로 혈중에 과도하게 나오는 것은 endocrine activity가 크거나 tumor가 있는 것
+병 있으면 양이 증가 되어 있음
+2) 스테로이드 호르몬
+: 미리 저장해 놓지 않고, 자극이 오면 합성하여 분비
+8. 호르몬의 분류 22ま25Pま
+구분
+펩타이드 호르몬
+스테로이드 호르몬
+아민 호르몬 (티로신 유도체)
+카테콜아민
+갑상샘 호르몬
+합성 및 저장
+이미 만들어져서 골지체에 저장되어 있음
+저장 x,
+자극이 오면
+그때 만들어져서 분비됨
+이미 만들어져 저장되어 있음
+분비
+exocytosis
+lipid soluble 하기 때문에 diffusion
+exocytosis
+혈액에서의 운반 22ま
+혈장에 잘 녹아 그대로 운반됨
+혈액에 잘 안 녹아 carrier protein 필요
+혈장에 잘 녹아 그대로 운반됨
+혈액에 잘 안 녹아 carrier protein 필요
+반감기
+가장 짧음
+중간
+가장 길다
+수용체의 위치 22ま
+세포막
+세포막을 투과하기 때문에 세포질 18ま,
+일부는 핵에 존재
+세포막
+핵★ 18ま
+수용체-리간드 결합에 대한 반응
+세포막에 붙어
+G protein 활성화, second messenger를 통해 작용
+gene transcription
+세포막에 붙어
+G protein 활성화, second messenger를 통해 작용
+gene transcription
+★ thyroid hormone을 대사 호르몬이라고도 하는 만큼 대사를 촉진시키기 위해 에너지가 많이 필요함
+= Na+/K+ pump 이동량이 많음 = 세포막에서 pump 작동시키기 위한 효소(ATPase) 많이 만들어냄
+결국, thyroid hormone이 핵에 있는 수용체와 결합하여 특정 유전자 발현시켜서 원하는 효소(필요한 효소) 생성 → 대사 촉진하는 메커니즘
+23) 혈액에서의 운반, 반감기, 수용체의 위치 언급하시고 넘어가셨습니다. 22ま
+25) 가볍게 전체적으로 읽어주셨습니다.
+26pf) 수용체 위치: 갑상선호르몬 - 핵(Nucleus) / 스테로이드 -️ 세포질(Cytosol) / 수용성 -️
+세포막(Cell membrane), 스테로이드는 물에 안 녹는다.
+9. 호르몬 분비의 조절
+1) Release Pattern of Hormones
+호르몬은 24시간 내내 분비되는 것이 아니라 주기, release되는 pattern이 존재
+rhythm을 가지고 분비와 분해를 반복하며 일정한 농도로 유지
+- Endogenous rhythmicity
+┌ Circhoral : 보통 한 시간 이내 증감
+│ Ultradian : 한 시간 이상 24시간 이내 증감
+└ Circadian = diurnal rhythms : 24시간마다(하루에) 특정 시기에 분비 증가
+(sleep-wake cycle 등)
+ex) GH, melatonin : 밤(잘 때)에 많이 분비
+ACTH, cortisol : 아침에 많이 분비
+26pf) 성장호르몬은 잠잘 때 올라가고 아침에 떨어짐 → 아기들이 잠을 많이 자는 이유(자꾸 깨우면 성장 못 함) / ACTH, cortisol은 아침(새벽)에 올라감
+체온, 혈압
+insulin은 자극하면 15분 이내 분비
+▶ 왼쪽 그림 (A,B) : 체온, 혈압 - 잠을 잘 땐 떨어졌다가 활동할 때 다시 상승
+▶ 오른쪽 위 그림 (C) : GH - 밤에 많이 분비
+▶ 오른쪽 가운데 그림 (D) : ACTH - 아침에 많이 분비
+2) Hormone production의 피드백 조절
+① Negative feedback : 혈중 호르몬 농도↑ → 상위 호르몬 분비↓, 대부분의 호르몬이 해당됨
+26초) 한글 파일로 보면 움직임이 보입니다.
+▶ 왼쪽 그림
+: [ hypothalamus에서 TRH → ant. pituitary에서 TSH → thyroid gland에서 T3, T4 ] 순서로 분비
+혈중에 T3, T4가 많으면 hypothalamus의 activity 줄여줌 (TRH 분비 ↓)
+T3, T4가 부족하면 hypothalamus 활성화 (TRH 분비 ↑)
+▶ 오른쪽 그림
+: [ hypothalamus에서 GnRH → ant. pituitary에서 FSH, LH → testis에서 testosterone ] 순서로 분비
+testosterone의 혈중 농도의 많고 적음에 따라 hypothalamus나 ant. pituitary의 활성 달라짐
+② Positive feedback : 혈중 호르몬 농도↑ → 상위 호르몬 분비↑ (반응의 증폭)
+ex1) 지혈: 혈관 손상 → 혈소판끼리 plug 형성 → 다른 혈소판 aggregation
+ex2) 분만 시 oxytocin → 반응 증폭되며 자궁수축 촉진
+ex3) Ovulation(배란) 19,21,22Pま (오른쪽 그림)
+: 여성의 생식 주기에서
+[ ant. pituitary에서 FSH, LH → ovary에서 estrogen ] 순서로 분비
+estrogen이 증가하면 평소에는 음성 피드백을 하지만
+배란 직전에는 양성 피드백을 하여 LH surge → 배란이 일어남
+10. Hormone Transport ま
+1) 수용성 호르몬
+종류 : catecholamine, 대부분의 peptide, protein hormone
+Binding protein(Carrier) X. unbound (free) form으로 운반 → 체액에 녹아 움직임
+수용체는 세포 표면에 있음
+2) 지용성 호르몬
+종류 : 스테로이드 호르몬, 갑상샘 호르몬 21Pま, vitamin D
+Binding protein(Carrier)이 필요함 ex) 특정한 글로불린, 대개 알부민 26Pま
+26pf) 스테로이드, 갑상선 호르몬, vitamin D는 혈액에 잘 녹지 않기 때문에 carrier가 필요하다.
+수용체는 세포질이나 핵 안에 있음
+3) 호르몬의 half life
+: 호르몬이 protein에 binding 되어있는 percentage에 비례함 (protein binding form↑ → 반감기↑)
+ex) T4 : 99.95%가 binding 되어있음 ⇒ 반감기가 6일(가장 길다)
+aldosterone : 15%가 binding 되어있음 ⇒ 반감기가 25분(짧음)
+11. Hormone Clearance
+호르몬은 다음과 같은 방식으로 제거됨
+① target cell uptake
+② metabolic degradation (간 or 신장)
+- if) 간경화 : H 분해 감소 → H에 이상이 없어도 H의 작용이 증가
+③ urinary and biliary excretion
+- Metabolic clearance rate(MCR) : ① + ② + ③
+→ 반감기 길면 MCR 느리다 = 작용이 길게 나타난다
+26pf) 호르몬 질환이 있으면 혈중 globulin이나 albumin도 같이 측정
+▶내분비 세포에서 호르몬이 분비되면,
+혈중에 Free hormone으로 존재
+1) carrier와 결합하면 carrier-bound hormone
+2) receptor에 결합 → biological effect 나타남
+3) hormone이 자체적으로 degradation 됨
+→ 이 과정들에 의해 free hormone의 양 결정됨
+▶ circulating transport proteins의 종류
+- corticosteroid binding globulin
+(cortisol, aldosterone)
+- thyroxine-binding globulin (thyroid hormone)
+- 일부는 albumin과 결합
+→ globulin과 albumin이 carrier 역할 23Pま
+12. Mechanism of Hormone Actions
+1) Hormones and their receptors 21,22Pま12,13,14,15,18ま
+Hormone
+Class of hormone
+Receptor Location
+호르몬 종류
+Amine
+(epinephrine)
+Water- soluble
+Cell surface
+E, NE
+Amine (thyroid H)
+21Pま
+Lipid- soluble 21Pま
+Nucleus
+18ま 21,22,26Pま
+T4
+Peptide/protein
+Water- soluble
+Cell surface 26Pま
+TSH, FSH, LH, GH ,ADH, insulin, glucagon , PRL
+Steroids and Vit. D
+21Pま
+Lipid- soluble 21Pま
+Intracellular
+18ま 21,26Pま
+코티솔, 알도스테론, androgen, estrogen, progestogen
+water-soluble은 세포막을 통과하지 못하므로 수용체가 세포막에 존재
+lipid-soluble은 세포막을 통과하므로 수용체가 세포 내와 핵에 존재
+23,25) 전체적으로 읽고 넘어가셨습니다. 26초) 수용체의 위치 세 번 물어보셨습니다.
+2) Intracellular signaling after hormone receptor activation
+hormone이 receptor에 결합한 다음, 다음 4가지 중 하나가 일어남으로써 신호가 전달됨
+① Ion channel-linked receptor : ion channel을 엶으로써 신호가 전달됨
+ex) Ach, Ca channel, Sodium channel 호르몬이 붙으면 열려서 특정 이온이 들어옴
+② G protein-linked hormone receptor : G protein을 활성화함으로써 신호가 전달됨
+ex) ADH / 콜레라 toxin, 디프테리아 20Pま
+③ Enzyme-linked hormone receptor : enzyme이 활성화되면서 cascade로 신호가 전달됨
+ex) tyrosine kinase
+- 수용체가 효소와 바로 연결되어 있음 ⇒ 호르몬 결합 시 효소 활성화, 반응 발생
+- enzyme-linked receptor의 리간드 : 렙틴, 인슐린, GH
+④ Intracellular hormone receptor and activation of genes : 호르몬이 세포내 또는 핵내 수용체에 결합하고 gene 발현해 특정 물질 만들어냄
+ex) steroid H, thyroid H 핵에 들어가서 특정 유전자 발현
+< Mechanism of activation of a G protein-coupled receptor > ②번 내용
+▶ 왼쪽 : inactive : hormone 결합 X, G protein이 GDP와 결합한 상태
+▶ 가운데 : active : hormone 결합, GDP → GTP, GTP와 α subunit 결합하면서 α subunit 활성화
+▶ 오른쪽 : G protein이 효소와 결합한 α subunit과 βγ subunit으로 분리, 효소가 일련의 반응
+< Enzyme-linked receptor-the leptin receptor > ③번 내용
+▶ leptin : 지방 대사와 관련, 지방세포에서 분비, hypothalamus에 작용하여 식욕 억제 및 에너지 소비 증가
+▶ leptin과 leptin 수용체 결합 → 수용체에 결합된 enzyme 활성화 → cascade → 특정 gene 발현 → 단백질 합성 → 새로이 합성된 단백질이 생리학적인 역할을 수행
++ JAK2는 tyrosine kinase
+3) Second messenger(이차전령계) mechanisms 22,23,25,26Pま
+종류 5가지 21Pま : cAMP, cGMP, IP3, DAG, Ca2+
+ATP가 adenylyl cyclase(=adenylate cyclase)에 의해서 cAMP로, GTP가 guanylyl cyclase(=guanylate cyclase)에 의해서 cGMP로 변한다.
+adenylyl cyclase는 second messenger인 cAMP를 만드는 효소이고, guanylyl cyclase는 second messenger인 cGMP를 만드는 효소이다. phospholipid membrane에서는 IP3(inositol 1,4,5-trisphosphate)가 second messenger로 작용한다. 세포 내에서는 칼슘이 증가해서 second messenger로 작용하게 된다.
+호르몬(peptide&protein hormone)이 receptor에 결합 → G protein 활성화
+→ effector(adenylyl cyclase, guanylyl cyclase, 세포막의 phospholipase C) 활성화 18ま
+→ second messenger(cAMP, cGMP, IP3, DAG) 생성
+→ target cell에서 인산화되어 생리적 반응(second messenger mechanism)
+↳ 설명 : second messenger = ‘실제적으로 생리적 반응을 일으키는 마지막 산물’로서, 호르몬이
+receptor에 결합하면 → 어떠어떠한 과정을 통해 second messenger가 만들어지고 → 이 second
+messenger가 실제적으로 생리적 반응을 일으키는 역할을 한다.
+< second messenger 중 cAMP, cGMP, IP3, DAG에 관한 그림 >
+① 호르몬(1st messenger) → G-protein → Adenylate cyclase → cAMP(2nd messenger) 18,17ま
+: cAMP에 의해서 protein kinase A(PKA)가 활성화되고 이것이 다른 protein을 인산화 시켜 세포 반응
+유도
+ex) adenylate cyclase 매개 호르몬 : ACTH, CRH, CT, FSH, Glucagon, hCG, LH, MSH, PTH, TSH
+카테콜아민 : 심장에서 cAMP를 만들어내게 함 → 실제로 심장의 수축을 유도하는 건 cAMP
+② 호르몬(1st messenger) → G-protein → Guanylate cyclase → cGMP(2nd messenger)
+: protein kinase G(PKG)가 활성화됨
+ex) ANP, nitric oxide 17,19Pま
+③ 호르몬(1st messenger) → G-protein → phospholipase C → 세포막 인지질이 IP3 & DAG
+(2nd messenger)로 분해 18ま
+- DAG는 protein kinase C를 통해 작용
+- IP3는 ER에서 칼슘을 방출시킴
+ex) IP3 매개 호르몬 : ADH(V1), GnRH, TRH, Oxytocin, GHRH, Angiotensin II
+< second messenger 중 calcium에 관한 그림 >
+④ Calcium-Calmodulin
+: 호르몬이 수용체에 결합 → Ca이 G단백질 매개로
+칼슘 채널을 통해 세포 외부에서 세포 내부로 유입
+(위에서 아래로 내려오는 화살표)
+& ER에 저장된 Ca가 세포 내로 분비
+(왼쪽에서 오른쪽으로 가는 화살표)
+→ 두 경로로 증가한 Ca(2nd messenger)가
+calmodulin과 결합 → 생화학적 작용
+* 일반적으로 ①~④가 secondary messenger입니다. : cAMP, cGMP, IP3, DAG, Ca
+⑤ Vit. D, steroid, and thyroid hormones 21Pま (second messenger가 아닌 유전자 발현)
+: carrier 통해 세포 내로 들어와 21Pま receptor와 결합 후 핵 내로 들어와 특정 gene을 발현
+→ Gene Transcription
+→ 생리학적 기능을 하는 특정한 단백질 만들어냄
+ex) 알도스테론은 핵 내에 작용하여 소듐채널의 합성을 증가시킴, 갑상샘호르몬은 ATPase 합성을 증가
+★09ま 다음 중 이차전령계인 IP3를 경유하여 작용을 나타내는 호르몬은?
+가) ADH(V1 receptor) 나) ANP 다) Oxytocin 라) Thyroid hormone
+①가나다 ②가다 ③나라 ④라 ⑤가나다라
+암기법: 시상하부 기원 호르몬인 GnRH, GHRH, oxytocin, ADH 들이 IP3 경유 작용을 하며 여기에 하나 더해 Angiotensin II 까지 암기하면 됩니다.
+★10, 08ま 다음중 표적세포에서 Inositol triphosphate (IP3)
+생성을 통하여 효과를 나타내는 호르몬은?
+가) Angiotensin II 나) Oxytocin 다) ADH(V1 receptor) 라) TSH
+①가나다 ②가다 ③나라 ④라 ⑤가나다라
+올해도 그냥 넘어가셨는데 족보에 있어서 넣어봅니다. (17,18,19년)
+23,25) 올해도 넘어가셨습니다.
+Synergism : 여러 가지 자극이 반응해서 더 큰 효과
+Permissiveness : 일을 잘 못하는 호르몬을 다른 호르몬이 도와줌
+Antagonism : 반대 작용
+글루카곤 + 에피네프린 + 코티솔 세 개가 같이 작용하면 더 강력해짐
+13. Responsivity to Hormones 22,23ま
+- 호르몬의 작용은 호르몬 농도, receptor 수, 호르몬 노출 간격, exposure 기간 20ま 등에 의해 결정됨
+▶ 농도(hormone concentration)-반응(hormone effect) 그래프 : sigmoidal shape
+- 호르몬 농도가 증가할 때마다 반응 증가
+- 역치(threshold) 농도 이상이 되어야 세포 반응이 일어남 (너무 낮은 농도에서는 반응 X)
+- 일정 농도(반응 100%에 대응하는 H 농도) 이상에서는 반응 일정함(최대치)
+↳ ∵ 수용체의 saturation 때문 (수용체 수는 한정되어 있기 때문)
+- 50% 반응을 했을 때의 농도(half-maximal concentration)를 통해 sensitivity를 비교할 수 있음
+▶ 왼쪽 그래프 : Responsiveness 감소 (그래프가 아래로 이동)
+(target cell, 총 receptor 수 감소 → 최대 반응도 감소 → 효과 감소) 26Pま
+▶ 오른쪽 그래프 : Sensitivity 감소 (그래프가 오른쪽으로 이동) 22,23ま25,26Pま
+(receptor 자체의 민감도 감소, 혹은 경쟁적 억제제 존재)
+(최대반응도는 변화X, 같은 반응을 얻기 위해 더 높은 농도의 호르몬을 필요로 함)
+26pf) 아무리 농도를 높여도 끝까지 못 가면 responsiveness 감소(밑으로 떨어짐), 같은 농도에서 반응이 거의 없다가 농도를 높이면 끝까지 가면 sensitivity 감소
+14. 혈액의 Hormone 농도 측정
+- 호르몬은 농도가 picogram(10-12) 단위로 굉장히 낮기에 혈액검사를 하기 힘듦
+- 다음 두 가지 방법으로 측정
+- 엄청 낮은 농도이기 때문에 Lab 검사할 때 외주를 맡김
+(1) RIA (Radioimmunoassay) → 방사능 위험 때문에 요새는 거의 사용 X
+26pf) 방사성 물질을 쓰기 때문에 비싸고 위험해서 요즘은 거의 안 쓰고 ELISA를 쓴다.
+▶ Radioactive 호르몬(H*)과 그에 대한 Ab가 결합하면 발광
+ex) 펩타이드 경우엔 아이오딘이 붙어있고, 스테로이드 호르몬의 경우엔 탄소기나 수소기가 붙어있는 radioactive hormone을 만들어 붙임
+생체 내 호르몬(H)은 해당 Ab에 대해 H*와 경쟁적으로 결합
+⇒ 생체 내 호르몬(H) 농도가 높을수록 Ab에 결합하는 H*의 양은 적어져 빛이 어두워짐
+호르몬에 방사성 물질 붙이고 항체랑 결합하면 정상 호르몬 있는 애랑 섞이고 붙은 정도에 따라 호르몬의 활성도를 파악할 수 있음 (standard curve와 비교를 통해 측정)
+(2) ELISA (Enzyme-Linked immunosorbent Assay) 21Pま → 많이 사용함
+▶ fluorescent enzyme-linked Ab에 의해 형광 기질이 발색
+▶ 비커에 특정 호르몬에 대한 AB1를 붙이고 호르몬이 결합 → 호르몬 반대쪽에 AB2를 붙임
+→ AB2와 결합할 수 있고 enzyme을 붙인 AB3를 넣음 → 결합 → enzyme이 활성화 → 인산화
+⇒ 인산화되는 정도를 측정해 호르몬의 활성도를 검사
+26pf) ELISA가 더 정확하다. 농도가 낮아서 우리 병원에서는 직접 측정을 못 하고 측정 기관에 맡긴다.
+25) 이후의 내용은 수업하지 않았던 부분입니다만, 과거 기출에 출제되었던 범위라 남겨두도록 하겠습니다. (작년 출제 부분만 검정색으로 남김)
+26초) 올해도 ELISA까지만 수업하고 끝내셨습니다. 하지만 25년도에는 교수님 2문제(42, 43번)가 모두 수업하지 않은 이 시상하부/뇌하수체 파트에서 출제되었으니 꼭 보고 가세요. (25ま 표시, 25년 출제 부분 검정색)
+Ⅱ. 시상하부와 뇌하수체
+20ま
+왼쪽 : 후엽
+시상하부에서 만들어진 신경호르몬 이
+후엽을 거쳐 그대로 분비된다 신경계가 와서 이미 만들어진 호르몬을 혈관으로 항이뇨 옥시토신
+오른쪽 : 전엽
+시상하부에서 신경호르몬이 뇌하수체에 분비되고 전엽에서 새로운 호르몬을 만들어서 target tissue로 간다.
+1. 뇌하수체 (Pituitary gland)
+구강 위에 존재하며, 전엽과 후엽으로 구성
+6개의 호르몬이 나옴
+① 전엽 (Adenohypophysis) : 상피조직(H생성세포 존재), master gland (다른 내분비샘의 호르몬 분비를 조절)
+- Rathke’s pouch라는 oral ectoderm에서 유래 (발생과정에서 아래에서 위로 올라감)
+- 시상하부로부터 합성된 조절 호르몬이 portal system을 거쳐 뇌하수체 전엽에서 호르몬이 합성되고
+혈액을 통해 target cell로 이동한다.
+② 후엽 (Neurohypophysis) : 신경조직 20ま
+- 후엽 호르몬은 모두 시상하부의 신경말단에서 분비되는 신경호르몬으로, 후엽은 경유역할만 한다.
+발생과정에서 위에서 아래로 내려옴
+’M
+뇌하수체는 “Master” gland라고 불리는데, 그 이유는 뇌하수체 호르몬이 다른 내분비샘을 통제하기 때문이다. 23Pま
+2. Hormones of the Anterior Pituitary 21,23,25ま
+① GH (Growth H) = Somatotropin
+② TSH (Thyroid-Stimulating H) = Thyrotropin
+③ ACTH (Adrenocorticotropic H) = Corticotropin
+④ Prolactin (PRL) : 보통상태에서 호르몬 합성이 억제됨 by 시상하부의 dopamine 14,17ま
+BUT, hypophyseal portal system에 손상이 오면 다른 뇌하수체 호르몬들은
+모두 분비가 줄어들지만 PRL은 증가! 17,21,25ま
+다만 pituitary stalk 손상 같은 시상하부-뇌하수체 연결 손상 시에 PRL이 늘어나는 것이지,
+뇌하수체가 직접 손상받아 PRL 분비세포 자체가 죽어버린다면 PRL은 떨어지게 됩니다.
+Somatostatin의 영향으로 GH도 증가하는 것 아니냐고 생각하실 수 있지만 GH분비는 somatostatin보다
+GHRH의 영향을 더 많이 받기 때문에 GH또한 감소합니다.
+⑤ FSH & LH (Follicle-Stimulating H & Luteinizing H) = 둘을 통칭해서 gonadotropin 25ま
+- ②③④⑤은 특정 표적기관을 자극해서 거기서 또 다른 호르몬 분비를 자극하며,
+①GH만 실제로 전신에 작용.
+- 뇌하수체의 분비를 컨트롤 하는 기관은 hypothalamus ⇒ 억제H과 자극H에 의한 dual regulation
+- TRH는 TSH 뿐만 아니라 PRL 분비도 증가시킴
+촉진/억제→평형상태
+그림 내용 20ま
+남성에서는 dopamine에 의해 PRL이 억제되어 작용하지 않는다.
+뇌하수체 전엽 호르몬은 6개가 있으며 뇌하수체 전엽이 잘라져버리면 호르몬의 조절에 문제가 생길 수 있겠죠라고 언급하셨습니다. 뒷부분 각각의 호르몬에 대한 각론은 수업하지 않으셨습니다.
+1) Growth Hormone
+09,10,20ま
+- 분비세포 : Somatotroph
+- 분비조절 : 시상하부의 GHRH에 의해 분비 자극
+시상하부의 GHIH(somatostatin)에 의해 억제
+- receptor : Tyrosine kinase receptor
+GHRH이 세포막 Rc.에 붙으면 G protein이 작용하여
+cAMP활성화
+cf. SRIF=GHIH=소마토스타틴
+▶Functions of GH 15, 16ま19Pま 왕ま (GH function과 세포별 action을 종합적으로 물어봄)
+① Glucose uptake & metabolism 감소
+: GH작용으로 혈당이 올라감
+→ 보상작용으로 인슐린이 분비되지만 GH작용에 의해 glucose가 세포내로 들어가지 못함
+→ GH의 과도한 분비에 의해 인슐린 저항성 당뇨(뇌하수체성 당뇨, type2)가 생길 수 있다.
+포도당을 사용할 수 없고, GH가 아미노산을 단백질로 합성시켜 아미노산도 사용할 수 없음→ 에너지원으로 지방을 사용
+② 지방분해 증가 : adipocyte에서 지방분해, 혈중 fatty acid의 농도 증가, 당 대신 에너지로 사용
+③ Amino acid uptake 증가 : 세포 내에서 단백 합성이 증가, 혈중 a.a 농도 감소,
+positive nitrogen balance, 요소 합성 감소
+⇒ 19Pま 합병증 : ①당뇨 ②cardiovascular 합병증(지방이 혈관에 끼므로)
+- GH 과다 분비로 인한 거인증 환자는 cardiovascular disease로 수명이 짧다.
+▶ Action of GH on specific cell types 19Pま
+① Muscle cell : lean body mass 증가, 체중증가
+- a.a uptake 증가, 단백질 합성 증가, glucose uptake 감소
+② Chondrocytes : linear growth 증가, 뼈의 길이 성장 증가 (epiphyseal plate)
+- sulfur의 uptake 증가
+- 길이성장 : cartilage 층이 확장되고 난 후 골화가 일어나면서 길이 성장이 이루어짐.
+- 두께성장 : 사춘기 후 연골세포가 모두 골화되어 두께가 커짐.
+③ Adipocyte : 지방분해로 인해 adiposity 감소
+- 포도당 uptake 감소, lipolysis 증가
+④ Hepatocyte
+- GH가 직접 작용하지 않고, 간세포에서 somatomedin(IGF-1, insulin-like Growth factor)의 합성을 자극함
+⇒ 합성된 IGF-1이 skeletal muscle, cartilage등 target cell에서 action을 한다.
+⑤ Other cell type in general : organ size 증가와 기능의 향상
+- 단백질 합성, DNA 합성, RNA합성, cell size, cell 수의 증가
+- GH는 성장기 때 밤에 분비된다.
+▶성장호르몬 분비를 조절하는 상황
+- Stimuli that increase secretion : hypoglycemia, exercise, fasting, a.a(특히 Arginine), protein meal,
+going to sleep, estrogen and androgen, glucagon, stressful
+- Stimuli that decrease secretion : REM sleep, glucose, cortisol, 유리지방산, GH, IGF-1
+▶Pathophysiology of abnormal GH secretion
+1) Hyposecretion
+① 성장기 : 키↓, 생식기 발달↓, 지능↓(성장속도 느림)
+② 성인 : 큰 문제는 없음. 일찍 노화정도.
+2) Hypersecretion
+① 성장기 : Gigantism(거인증)
+② 성인 : Acromegaly 06,06,08,10,15,16,19ま
+: Insulin resistance(인슐린저항성 당뇨) / Soft tissue swelling(손,발) / Increased sweating /
+Bone change(두꺼워지고 Mandible 커짐) / Organomegaly
+2) Prolactin (PRL) : 유즙분비 호르몬
+- 분비세포 : mammotroph (= lactotroph)에서 분비함
+- 분비조절 : 시상하부로부터 dual modulation (도파민에 의해 분비억제, TRH에 의해 분비자극) 10,09ま
+but 주로 도파민의 억제 작용이 더 우세하여 평상시 inhibitory control
+- 모유 수유 산모: 곧바로 임신 불가 (PRL이 GnRH 분비를 감소시켜 배란을 억제하기 때문)
+- 모유 대신 우유(분유) 먹이는 산모: 배란이 정상 회복되어 임신 가능 O
+- hypophyseal portal system이 손상될 경우 prolactin은 증가. 大王ま 25ま
+(but, 뇌하수체 자체가 제거되면 prolactin도 감소함)
+- 기능 09,10ま19Pま
+① Lactogenesis : milk production → 남성에서 유즙나오면 도파민 주기!
+② GnRH의 합성과 분비를 억제 10,12ま 25ま
+(→ FSH, LH 합성 저하 → ovulation 억제 = amenorrhea)
+③ Spermatogenesis 억제
+cf. Lactation : sucking → 유방 자극 → PRL↑, oxytocin↑
+- Oxytocin : myoepithelial cell을 수축시켜 유즙을 빠져나오게 함
+3) CRH & ACTH
+시상하부에서 뇌하수체 전엽으로 오면 cAMP를 통해 ACTH를 생성해 부신겉질에 작용하여 glucocorticoid(cortisol)을 생산한다.
+- POMC라는 전구체가 쪼개지면서 ACTH가 생김.
+POMC → ACTH, α-MSH, CLIP, β-MSH, γ-MSH,β-endorphin, β-LPH, γ-LPH
+- ACTH 자체에 MSH 시퀀스가 있어 피부 색소 침착을 조장할 수 있다.
+4) TSH
+- TRH (2nd messenger로써 IP3 사용) → TSH → 갑상샘 호르몬 분비 증가
+5) FSH & LH : Gonadotropins
+- 시상하부에서 분비되는 GnRH에 의해서 분비 자극됨.
+- 성호르몬의 분비를 자극하는 동시에, germ cell을 발달시켜 정자 난자를 만드는데 결정적 역할. (여성:estrogen, 남성:testosterone)
+4. Posterior Pituitary
+- 시상하부에서 생성되어 신경 축삭(axonal transport)을 타고 내려와 혈류를 타고 가서 분비한다.
+뇌하수체 후엽 호르몬은 ADH, OXYTOCIN이 있다고 언급하셨습니다. 뒷부분 각각의 호르몬에 대한 각론은 수업하지 않으셨습니다.
+(1) ADH(=Vasopressin) : 체액보존, 삼투농도 조절
+- 기능 : ①신장에서 urine 생성을 억제 ②혈관 수축 → 혈압과 삼투압을 조절
+- 조절 : ①osmotic stimuli, ②blood volume stimuli에 의해 조절됨
+aquaporin을 만들어서 신장세포의 distal tubule, collecting tube에 끼워넣어 물(free water)의 재흡수를 촉진시킴
+- ADH deficiency : 요붕증(diabetes insipidus; DI)
+① Neurogenic DI = Central DI : ADH 분비 장애 (ADH 분비하는 supraoptic nucleus의 vasopressin세포 파괴)
+② Nephrogenic DI = Renal DI : ADH 분비O, 신장에서 ADH receptor (V2)에 이상이 생겨 반응이 안됨
+- 분비 : 혈중 삼투압 증가, 혈액량 감소, 혈압 감소 시 분비 증가
+┌ V1 receptor (blood vessel) → 2차전령으로 IP3, DAG → 혈관수축
+└ V2 receptor (collecting duct) → 2차전령으로 cAMP → 수분 재흡수
+- 표적세포 : kidney의 distal tubule & collecting duct , blood vessels
+- Urine 생성 감소 = urine 농축(항이뇨 호르몬), 체액보존에 중요한 호르몬.
+- Urea 재흡수 증가 (요소순환)
+(2) Oxytocin; OT
+- 분비장소 : hypothalamus의 paraventricular nucleus; PVN
+- neuroendocrine reflex에 의해 분비된다.
+- 기능 : ①smooth muscle의 수축작용 (임신말기에 증가해 자궁근육을 수축시켜 분만을 촉진시킴(분만유도제))
+(저농도에선 rhythmical contraction, 고농도에선 sustained tetanic uterine contraction)
+②유즙 분비 촉진
+- 수유 중 mammary gland의 myoepithelial cell 수축, sucking이 주된 자극원
+5. Hypothalamic Releasing Hormones
+- Hypothalamus : 자율신경계 중추 → 여러 자극을 통합해 신경계와 호르몬을 통해 조절한다.
+- 시상하부 호르몬은 신경호르몬으로, 신경에서 합성 및 분비한다.
+P曰 : 읽어봐~
+★09ま 다음 호르몬들에 의해 자극되는 호르몬이 알맞게 짝지어지지 않은 것은?
+①insulin – ACTH ②TRH – TSH ③LHRH – FSH ④CRH – prolactin ⑤GHRH – growth hormone
+⇒ prolactin은 TRH에 의해 자극됨.
+< 기출문제 > 2025년 기출
+42
+젊은 여성이 자동차 사고 이후 hypothalamo-hypophyseal portal circulation에 장애를 초래한 뇌손상을 입었다. 사고 이후 분비가 증가하는 호르몬은?
+① LH
+② 옥시토신
+③ 성장호르몬
+④ 프로락틴
+⑤ 바소프레신
+답: ④
+매년 동일하게, 조금씩 다르게 출제되는 부분입니다. hypothalamo-hypophyseal portal circulation 이 장애를 받게되면 도파민이 뇌하수체에 영향을 줄 수 없어서 평소에 도파민의 억제 작용을 받고 있던 프로락틴이 분비가 증가하게 됩니다. 나머지 뇌하수체 호르몬들은 시상하부의 분비 자극이 없으니 분비가 감소하게 됩니다
+II. 시상하부와 뇌하수체
+1. 뇌하수체 (Pituitary gland)
+구강 위에 존재하며, 전엽과 후엽으로 구성
+6개의 호르몬이 나옴
+① 전엽 (Adenohypophysis) : 상피조직(H생성세포 존재), master gland (다른 내분비샘의 호르몬 분비를 조절)
+- Rathke’s pouch라는 oral ectoderm에서 유래 (발생과정에서 아래에서 위로 올라감)
+- 시상하부로부터 합성된 조절 호르몬이 portal system을 거쳐 뇌하수체 전엽에서 호르몬이 합성되고
+혈액을 통해 target cell로 이동한다.
+② 후엽 (Neurohypophysis) : 신경조직
+- 후엽 호르몬은 모두 시상하부의 신경말단에서 분비되는 신경호르몬으로, 후엽은 경유역할만 한다.
+발생과정에서 위에서 아래로 내려옴
+2. Hormones of the Anterior Pituitary
+① GH (Growth H) = Somatotropin
+② TSH (Thyroid-Stimulating H) = Thyrotropin
+③ ACTH (Adrenocorticotropic H) = Corticotropin
+④ Prolactin (PRL) : 보통상태에서 호르몬 합성이 억제됨 by 시상하부의 dopamine 17,14ま
+BUT, hypophyseal portal system에 손상이 오면 다른 뇌하수체 호르몬들은
+모두 분비가 줄어들지만 PRL은 증가!
+다만 pituitary stalk 손상 같은 시상하부-뇌하수체 연결 손상 시에 PRL이 늘어나는 것이지,
+뇌하수체가 직접 손상받아 PRL 분비세포 자체가 죽어버린다면 PRL은 떨어지게 됩니다.
+Somatostatin의 영향으로 GH도 증가하는 것 아니냐고 생각하실 수 있지만 GH분비는 somatostatin보다
+GHRH의 영향을 더 많이 받기 때문에 GH또한 감소합니다.
+⑤ FSH & LH (Follicle-Stimulating H & Luteinizing H) = 둘을 통칭해서 gonadotropin
+- ②③④⑤은 특정 표적기관을 자극해서 거기서 또 다른 호르몬 분비를 자극하며,
+①GH만 실제로 전신에 작용.
+- 뇌하수체의 분비를 컨트롤 하는 기관은 hypothalamus ⇒ 억제H과 자극H에 의한 dual regulation
+- TRH는 TSH 뿐만 아니라 PRL 분비도 증가시킴
+촉진/억제→평형상태
+남성에서는 dopamine에 의해 PRL이 억제되어 작용하지 않는다.
+왼쪽 : 후엽
+시상하부에서 만들어진 신경호르몬이
+후엽을 거쳐 그대로 분비된다
+오른쪽 : 전엽
+시상하부에서 신경호르몬이 뇌하수체에 분비되고 전엽에서 새로운 호르몬을 만들어서 target tissue로 간다.
+<20‘ 기출>
+45
+시상하부에서 호르몬 분비에 대한 설명으로 맞는 것을 보기에서 모두 고르시오.
+ㄱ. 시상하부에서 분비외는 호르몬은 신경에서 합성되고 분비한다.
+ㄴ. 뇌하수체 후엽에서 분비되는 호르몬은 신경호르몬이다.
+ㄷ. 시상하부에서 dopamine 분비 감소 시 prolactin 분비가 증가한다.
+ㄹ. 성장호르몬의 분비는 시상하부의 촉진 호르몬에 의해서만 조절된다.
+① ㄱ,ㄴ,ㄷ
+② ㄱ,ㄴ,ㄹ
+③ ㄱ,ㄷ,ㄹ
+④ ㄴ,ㄷ,ㄹ
+⑤ ㄱ,ㄴ,ㄷ,ㄹ
+43
+30세 여자가 종양 때문에 뇌하수체 전엽 절제 수술을 받았다. 호르몬 보충을 하지 않으면 나타날 수 있는 소견은?
+① 수분이 부족해도 소변 농축이 일어나지 않음
+② 스트레스에 노출되어도 카테콜아민 분비 반응 소실
+③ 포도당부하검사시 인슐린 분비 장애
+④ 저칼슘혈증시 부갑상샘 호르몬 분비 조절 장애
+⑤ 무월경
+답: ⑤
+23년 기출과 동일한 문제입니다. 호르몬이 어디에서 나오는지와 기능을 묻는 문제였습니다.
+관련 이론이 좀 길긴 한데 뇌하수체 전엽, 후엽 호르몬의 역할을 간단하게 숙지하고 계시면 풀 수 있는 문제입니다. 25년 기준 수업 시간에 언급 안 하신 부분도 있지만 내분비학에서 다른 교수님들께서 수도 없이 언급하시는 부분들이어서 문제 푸는데 지장은 없었습니다
+뇌하수체 전엽에서 분비되는 호르몬 : FSH&LH, GH, TSH, PRL, ACTH
+뇌하수체 후엽에서 분비되는 호르몬 : ADH, oxytocin
+① 수분이 부족해도 소변 농축이 일어나지 않음(X) → ADH(후엽 분비)
+② 스트레스에 노출되어도 카테콜아민 분비 반응 소실(X)
+→ 카테콜아민은 호르몬이 아닌 신경 지배를 받아 부신 수질에서 분비
+③ 포도당 부하 검사 시 인슐린 분비 장애 (X)
+→ 인슐린은 식후 위장관호르몬 분비와 혈중 아미노산 증가, 혈중 포도당 농도 증가에 의해
+이자의 베타세포에서 분비
+④ 저칼슘혈증 시 부갑상샘 호르몬 분비 조절 장애 (X)
+→ 혈중 칼슘 농도 감소를 부갑상샘 자체적으로 인지하여 PTH 분비
+⑤ 무월경(0) → FSH&LH(전엽 분비)
+2. Hormones of the Anterior Pituitary 21,23ま
+① GH (Growth H) = Somatotropin
+② TSH (Thyroid-Stimulating H) = Thyrotropin
+③ ACTH (Adrenocorticotropic H) = Corticotropin
+④ Prolactin (PRL) : 보통상태에서 호르몬 합성이 억제됨 by 시상하부의 dopamine 17,14ま
+BUT, hypophyseal portal system에 손상이 오면 다른 뇌하수체 호르몬들은
+모두 분비가 줄어들지만 PRL은 증가! 21,17ま
+다만 pituitary stalk 손상 같은 시상하부-뇌하수체 연결 손상 시에 PRL이 늘어나는 것이지,
+뇌하수체가 직접 손상받아 PRL 분비세포 자체가 죽어버린다면 PRL은 떨어지게 됩니다.
+Somatostatin의 영향으로 GH도 증가하는 것 아니냐고 생각하실 수 있지만 GH분비는 somatostatin보다
+GHRH의 영향을 더 많이 받기 때문에 GH또한 감소합니다.
+⑤ FSH & LH (Follicle-Stimulating H & Luteinizing H) = 둘을 통칭해서 gonadotropin
+- ②③④⑤은 특정 표적기관을 자극해서 거기서 또 다른 호르몬 분비를 자극하며,
+①GH만 실제로 전신에 작용.
+- 뇌하수체의 분비를 컨트롤 하는 기관은 hypothalamus ⇒ 억제H과 자극H에 의한 dual regulation
+- TRH는 TSH 뿐만 아니라 PRL 분비도 증가시킴
+그림 내용 20ま
+촉진/억제→평형상태
+남성에서는 dopamine에 의해 PRL이 억제되어 작용하지 않는다.
+뇌하수체 전엽 호르몬은 6개가 있으며 뇌하수체 전엽이 잘라져버리면 호르몬의 조절에 문제가 생길 수 있겠죠라고 언급하셨습니다. 뒷부분 각각의 호르몬에 대한 각론은 수업하지 않으셨습니다.
+1) Growth Hormone
+20,10,09ま
+- 분비세포 : Somatotroph
+- 분비조절 : 시상하부의 GHRH에 의해 분비 자극
+시상하부의 GHIH(somatostatin)에 의해 억제
+- receptor : Tyrosine kinase receptor
+GHRH이 세포막 Rc.에 붙으면 G protein이 작용하여
+cAMP활성화
+cf. SRIF=GHIH=소마토스타틴
+▶Functions of GH 15, 16ま19Pま 왕ま (GH function과 세포별 action을 종합적으로 물어봄)
+① Glucose uptake & metabolism 감소
+: GH작용으로 혈당이 올라감
+→ 보상작용으로 인슐린이 분비되지만 GH작용에 의해 glucose가 세포내로 들어가지 못함
+→ GH의 과도한 분비에 의해 인슐린 저항성 당뇨(뇌하수체성 당뇨, type2)가 생길 수 있다.
+포도당을 사용할 수 없고, GH가 아미노산을 단백질로 합성시켜 아미노산도 사용할 수 없음→ 에너지원으로 지방을 사용
+② 지방분해 증가 : adipocyte에서 지방분해, 혈중 fatty acid의 농도 증가, 당 대신 에너지로 사용
+③ Amino acid uptake 증가 : 세포 내에서 단백 합성이 증가, 혈중 a.a 농도 감소,
+positive nitrogen balance, 요소 합성 감소
+⇒ 19Pま 합병증 : ①당뇨 ②cardiovascular 합병증(지방이 혈관에 끼므로)
+- GH 과다 분비로 인한 거인증 환자는 cardiovascular disease로 수명이 짧다.
+▶ Action of GH on specific cell types 19Pま
+① Muscle cell : lean body mass 증가, 체중증가
+- a.a uptake 증가, 단백질 합성 증가, glucose uptake 감소
+② Chondrocytes : linear growth 증가, 뼈의 길이 성장 증가 (epiphyseal plate)
+- sulfur의 uptake 증가
+- 길이성장 : cartilage 층이 확장되고 난 후 골화가 일어나면서 길이 성장이 이루어짐.
+- 두께성장 : 사춘기 후 연골세포가 모두 골화되어 두께가 커짐.
+③ Adipocyte : 지방분해로 인해 adiposity 감소
+- 포도당 uptake 감소, lypolysis 증가
+④ Hepatocyte
+- GH가 직접 작용하지 않고, 간세포에서 somatomedin(IGF-1, insulin-like Growth factor)의 합성을 자극함
+⇒ 합성된 IGF-1이 skeletal muscle, catrilage등 target cell에서 action을 한다.
+⑤ Other cell type in general : organ size 증가와 기능의 향상
+- 단백질 합성, DNA 합성, RNA합성, cell size, cell 수의 증가
+- GH는 성장기 때 밤에 분비된다.
+▶성장호르몬 분비를 조절하는 상황
+- Stimuli that increase secretion : hypoglycemia, exercise, fasting, a.a(특히 Arginine), protein meal,
+going to sleep, estrogen and androgen, glucagon, stressful
+- Stimuli that decrease secretion : REM sleep, glucose, cortisol, 유리지방산, GH, IGF-1
+▶Pathophysiology of abnormal GH secretion
+1) Hyposecretion
+① 성장기 : 키↓, 생식기 발달↓, 지능↓(성장속도 느림)
+② 성인 : 큰 문제는 없음. 일찍 노화정도.
+2) Hypersecretion
+① 성장기 : Gigantism(거인증)
+② 성인 : Acromegaly 19,16,15,10,08,06,05ま
+: Insulin resistance(인슐린저항성 당뇨) / Soft tissue swelling(손,발) / Increased sweating /
+Bone change(두꺼워지고 Mandible 커짐) / Organomegaly
+2) Prolactin (PRL) : 유즙분비 호르몬
+- 분비세포 : mammotroph (= lactotroph)에서 분비함
+- 분비조절 : 시상하부로부터 dual modulation (도파민에 의해 분비억제, TRH에 의해 분비자극) 10,09ま
+but 주로 도파민의 억제 작용이 더 우세하여 평상시 inhibitory control
+- 수유를 하는 산모는 곧바로 임신되지 X
+우유를 먹이는 산모는 임신O (PRL이 GnRH의 분비를 감소시켜 ovulation을 억제하기 때문)
+- hypophyseal portal system이 손상될 경우 prolactin은 증가. 大王ま
+(but, 뇌하수체 자체가 제거되면 prolactin도 감소함)
+- 기능 10,09ま19Pま
+① Lactogenesis : milk production → 남성에서 유즙나오면 도파민 주기!
+② GnRH의 합성과 분비를 억제 12,10ま
+(→ FSH, LH 합성 저하 → ovulation 억제 = amenorrhea)
+③ Spermatogenesis 억제
+cf. Lactation : sucking → 유방 자극 → PRL↑, oxytocin↑
+- Oxytocin : myoepithelial cell을 수축시켜 유즙을 빠져나오게 함
+3) CRH & ACTH
+시상하부에서 뇌하수체 전엽으로 오면 cAMP를 통해 ACTH를 생성해 부신겉질에 작용하여 glucocorticoid(cortisol)을 생산한다.
+- POMC라는 전구체가 쪼개지면서 ACTH가 생김.
+POMC → ACTH, α-MSH, CLIP, β-MSH, γ-MSH,β-endorphin, β-LPH, γ-LPH
+- ACTH 자체에 MSH 시퀀스가 있어 피부 색소 침착을 조장할 수 있다.
+4) TSH
+- TRH (2nd messenger로써 IP3 사용) → TSH → 갑상샘 호르몬 분비 증가
+5) FSH & LH : Gonadotropins
+- 시상하부에서 분비되는 GnRH에 의해서 분비 자극됨.
+- 성호르몬의 분비를 자극하는 동시에, germ cell을 발달시켜 정자 난자를 만드는데 결정적 역할. (여성:estrogen, 남성:testosterone)
+4. Posterior Pituitary
+- 시상하부에서 생성되어 혈류를 타고 가서 분비한다.
+뇌하수체 후엽 호르몬은 ADH, OXYTOSIN이 있다고 언급하셨습니다. 뒷부분 각각의 호르몬에 대한 각론은 수업하지 않으셨습니다.
+(1) ADH(=Vasopressin) : 체액보존, 삼투농도 조절
+- 기능 : ①신장에서 urine 생성을 억제 ②혈관 수축 → 혈압과 삼투압을 조절
+- 조절 : ①osmotic stimuli, ②blood volume stimuli에 의해 조절됨
+aquaporin을 만들어서 신장세포의 distal tubule, collecting tube에 끼워넣어 물(free water)의 재흡수를 촉진시킴
+- ADH deficiency : 요붕증(diabetes insipidus; DI)
+① Neurogenic DI = Central DI : ADH 분비 장애 (ADH 분비하는 supraoptic nucleus의 vasopressin세포 파괴)
+② Nephrogenic DI = Renal DI : ADH 분비O, 신장에서 ADH receptor (V2)에 이상이 생겨 반응이 안됨
+- 분비 : 혈중 삼투압 증가, 혈액량 감소, 혈압 감소 시 분비 증가
+┌ V1 receptor (blood vessel) → 2차전령으로 IP3, DAG → 혈관수축
+└ V2 receptor (collecting duct) → 2차전령으로 cAMP → 수분 재흡수
+- 표적세포 : kidney의 distal tubule & collecting duct , blood vessels
+- Urine 생성 감소 = urine 농축(항이뇨 호르몬), 체액보존에 중요한 호르몬.
+- Urea 재흡수 증가 (요소순환)
+<10‘ 기출>
+1. 뇌하수체 제거시 초래되는 것은? 10ま
+가) 무월경이 초래된다.
+나) 스트레스에 대한 카테콜라민 분비 반응소실
+다) 수분이 모자라도 소변 농축이 안됨
+라) 저칼슘혈중에 대한 부갑상선 호르몬 분비조절 장애
+①가,나,다 ②가,다 ③나,라 ④라 ⑤가,나,다,라
+1. 답: ②
+2023 기출
+13
+다음은 내분비 악성 종양 환자의 지방세포 실험결과 얻어진 인슐린 용량 반응 그래프이다. 분리된 지방세포에 포도당을 투여 후 인슐린을 증량하면서 포도당 운반을 측정하였다. 아래 그래프는 실선(대조군)을, 점선(환자의 결과)을 나타낸다. 대조군과 비교하여 환자의 인슐린 반응도와 민감도를 나타낸 것으로 옳은 것은?
+① insulin responsiveness 감소 / insulin sensitivity 변화 없음
+② insulin responsiveness 감소 / insulin sensitivity 증가
+③ insulin responsiveness 감소 / insulin sensitivity 감소
+④ insulin responsiveness 변화없음 / insulin sensitivity 감소
+⑤ insulin responsiveness 변화없음 / insulin sensitivity 증가
+답: ④
+그래프 최고 높이의 상하이동은 responsiveness의 변화를, 그래프 자체의 좌우 이동은 receptor의 민감도 변화를 의미합니다. 그래프가 우측으로 이동했다는 것은 같은 정도의 인슐린에 대해 더 적게 반응한다는 것으로 민감도의 감소를 의미합니다.
+13. Responsivity to Hormones 22ま
+- 호르몬의 작용은 호르몬 농도, receptor 수, 호르몬 노출 간격, exposure 기간 20ま 등에 의해 결정됨
+▶ 농도(hormone concentration)-반응(hormone effect) 그래프 : sigmoidal shape
+- 호르몬 농도가 증가할 때마다 반응 증가
+- 역치(threshold) 농도 이상이 되어야 세포 반응이 일어남 (미만이면 X)
+- 일정 농도(반응 100%에 대응하는 H 농도) 이상에서는 반응 일정 멕시멈임
+↳ ∵ 수용체의 saturation 때문 (수용체 수는 한정되어 있기 때문)
+- 50% 반응을 했을 때의 농도(half-maximal concentration)를 통해 sensitivity를 비교할 수 있음
+▶ 왼쪽 그래프 : Responsiveness 감소 (그래프가 아래로 이동)
+(target cell, 총 receptor 수 감소 → 최대 반응도 감소 → 효과 감소)
+▶ 오른쪽 그래프 : Sensitivity 감소 (그래프가 오른쪽으로 이동)22ま
+(receptor 자체의 민감도 감소, 혹은 경쟁적 억제제 존재)
+(최대반응도는 변화X, 같은 반응을 얻기 위해 더 높은 농도의 호르몬을 필요로 함)
+21년 기출과 동일한 문제입니다. 호르몬이 어디에서 나오는지와 기능을 묻는 문제입니다. 교수님께서 PRL만이 HPS에 손상이 올 때 증가한다는 점을 강조하셨습니다.
+뇌하수체 전엽에서 분비되는 호르몬 : FSH&LH, GH, TSH, PRL, ACTH
+뇌하수체 후엽에서 분비되는 호르몬 : ADH, oxytocin
+① 무월경(0) → FSH&LH(전엽 분비)
+② 수분이 부족해도 소변 농축이 일어나지 않음(X) → ADH(후엽 분비)
+③ 스트레스에 노출되어도 카테콜아민 분비 반응 소실(X)
+→ 카테콜아민은 호르몬이 아닌 신경 지배를 받아 부신 수질에서 분비
+④ 포도당부하검사시 인슐린 분비 장애 (X)
+→ 인슐린은 식후 위장관호르몬 분비와 혈중 아미노산 증가, 혈중 포도당 농도 증가에 의해
+이자의 베타세포에서 분비
+⑤ 저칼슘혈증 시 부갑상샘 호르몬 분비 조절 장애 (X)
+→ 혈중 칼슘 농도 감소를 부갑상샘 자체적으로 인지하여 PTH 분비
+2. Hormones of the Anterior Pituitary 21ま,23Pま
+① GH (Growth H) = Somatotropin
+② TSH (Thyroid-Stimulating H) = Thyrotropin
+③ ACTH (Adrenocorticotropic H) = Corticotropin
+④ Prolactin (PRL) : 보통상태에서 호르몬 합성이 억제됨 by 시상하부의 dopamine 17,14ま
+BUT, hypophyseal portal system에 손상이 오면 다른 뇌하수체 호르몬들은
+모두 분비가 줄어들지만 PRL은 증가! 21,17ま
+다만 pituitary stalk 손상 같은 시상하부-뇌하수체 연결 손상 시에 PRL이 늘어나는 것이지,
+뇌하수체가 직접 손상받아 PRL 분비세포 자체가 죽어버린다면 PRL은 떨어지게 됩니다.
+Somatostatin의 영향으로 GH도 증가하는 것 아니냐고 생각하실 수 있지만 GH분비는 somatostatin보다
+GHRH의 영향을 더 많이 받기 때문에 GH또한 감소합니다.
+⑤ FSH & LH (Follicle-Stimulating H & Luteinizing H) = 둘을 통칭해서 gonadotropin
+- ②③④⑤은 특정 표적기관을 자극해서 거기서 또 다른 호르몬 분비를 자극하며,
+①GH만 실제로 전신에 작용.
+- 뇌하수체의 분비를 컨트롤 하는 기관은 hypothalamus ⇒ 억제H과 자극H에 의한 dual regulation
+- TRH는 TSH 뿐만 아니라 PRL 분비도 증가시킴
+그림 내용 20ま
+남성에서는 dopamine에 의해 PRL이 억제되어 작용하지 않는다.
+뇌하수체 전엽 호르몬은 6개가 있으며 뇌하수체 전엽이 잘라져버리면 호르몬의 조절에 문제가 생길 수 있겠죠라고 언급하셨습니다. 뒷부분 각각의 호르몬에 대한 각론은 수업하지 않으셨습니다.
+1) Growth Hormone
+20,10,09ま
+- 분비세포 : Somatotroph
+- 분비조절 : 시상하부의 GHRH에 의해 분비 자극
+시상하부의 GHIH(somatostatin)에 의해 억제
+- receptor : Tyrosine kinase receptor
+GHRH이 세포막 Rc.에 붙으면 G protein이 작용하여
+cAMP활성화
+cf. SRIF=GHIH=소마토스타틴
+▶Functions of GH 15, 16ま19Pま 왕ま (GH function과 세포별 action을 종합적으로 물어봄)
+① Glucose uptake & metabolism 감소
+: GH작용으로 혈당이 올라감
+→ 보상작용으로 인슐린이 분비되지만 GH작용에 의해 glucose가 세포내로 들어가지 못함
+→ GH의 과도한 분비에 의해 인슐린 저항성 당뇨(뇌하수체성 당뇨, type2)가 생길 수 있다.
+포도당을 사용할 수 없고, GH가 아미노산을 단백질로 합성시켜 아미노산도 사용할 수 없음→ 에너지원으로 지방을 사용
+② 지방분해 증가 : adipocyte에서 지방분해, 혈중 fatty acid의 농도 증가, 당 대신 에너지로 사용
+③ Amino acid uptake 증가 : 세포 내에서 단백 합성이 증가, 혈중 a.a 농도 감소,
+positive nitrogen balance, 요소 합성 감소
+⇒ 19Pま 합병증 : ①당뇨 ②cardiovascular 합병증(지방이 혈관에 끼므로)
+- GH 과다 분비로 인한 거인증 환자는 cardiovascular disease로 수명이 짧다.
+▶ Action of GH on specific cell types 19Pま
+① Muscle cell : lean body mass 증가, 체중증가
+- a.a uptake 증가, 단백질 합성 증가, glucose uptake 감소
+② Chondrocytes : linear growth 증가, 뼈의 길이 성장 증가 (epiphyseal plate)
+- sulfur의 uptake 증가
+- 길이성장 : cartilage 층이 확장되고 난 후 골화가 일어나면서 길이 성장이 이루어짐.
+- 두께성장 : 사춘기 후 연골세포가 모두 골화되어 두께가 커짐.
+③ Adipocyte : 지방분해로 인해 adiposity 감소
+- 포도당 uptake 감소, lypolysis 증가
+④ Hepatocyte
+- GH가 직접 작용하지 않고, 간세포에서 somatomedin(IGF-1, insulin-like Growth factor)의 합성을 자극함
+⇒ 합성된 IGF-1이 skeletal muscle, catrilage등 target cell에서 action을 한다.
+⑤ Other cell type in general : organ size 증가와 기능의 향상
+- 단백질 합성, DNA 합성, RNA합성, cell size, cell 수의 증가
+- GH는 성장기 때 밤에 분비된다.
+▶성장호르몬 분비를 조절하는 상황
+- Stimuli that increase secretion : hypoglycemia, exercise, fasting, a.a(특히 Arginine), protein meal,
+going to sleep, estrogen and androgen, glucagon, stressful
+- Stimuli that decrease secretion : REM sleep, glucose, cortisol, 유리지방산, GH, IGF-1
+▶Pathophysiology of abnormal GH secretion
+1) Hyposecretion
+① 성장기 : 키↓, 생식기 발달↓, 지능↓(성장속도 느림)
+② 성인 : 큰 문제는 없음. 일찍 노화정도.
+2) Hypersecretion
+① 성장기 : Gigantism(거인증)
+② 성인 : Acromegaly 19,16,15,10,08,06,05ま
+: Insulin resistance(인슐린저항성 당뇨) / Soft tissue swelling(손,발) / Increased sweating /
+Bone change(두꺼워지고 Mandible 커짐) / Organomegaly
+2) Prolactin (PRL) : 유즙분비 호르몬
+- 분비세포 : mammotroph (= lactotroph)에서 분비함
+- 분비조절 : 시상하부로부터 dual modulation (도파민에 의해 분비억제, TRH에 의해 분비자극) 10,09ま
+but 주로 도파민의 억제 작용이 더 우세하여 평상시 inhibitory control
+- 수유를 하는 산모는 곧바로 임신되지 X
+우유를 먹이는 산모는 임신O (PRL이 GnRH의 분비를 감소시켜 ovulation을 억제하기 때문)
+- hypophyseal portal system이 손상될 경우 prolactin은 증가. 大王ま
+(but, 뇌하수체 자체가 제거되면 prolactin도 감소함)
+- 기능 10,09ま19Pま
+① Lactogenesis : milk production → 남성에서 유즙나오면 도파민 주기!
+② GnRH의 합성과 분비를 억제 12,10ま
+(→ FSH, LH 합성 저하 → ovulation 억제 = amenorrhea)
+③ Spermatogenesis 억제
+cf. Lactation : sucking → 유방 자극 → PRL↑, oxytocin↑
+- Oxytocin : myoepithelial cell을 수축시켜 유즙을 빠져나오게 함
+3) CRH & ACTH
+시상하부에서 뇌하수체 전엽으로 오면 cAMP를 통해 ACTH를 생성해 부신겉질에 작용하여 glucocorticoid(cortisol)을 생산한다.
+- POMC라는 전구체가 쪼개지면서 ACTH가 생김.
+POMC → ACTH, α-MSH, CLIP, β-MSH, γ-MSH,β-endorphin, β-LPH, γ-LPH
+- ACTH 자체에 MSH 시퀀스가 있어 피부 색소 침착을 조장할 수 있다.
+4) TSH
+- TRH (2nd messenger로써 IP3 사용) → TSH → 갑상샘 호르몬 분비 증가
+5) FSH & LH : Gonadotropins
+- 시상하부에서 분비되는 GnRH에 의해서 분비 자극됨.
+- 성호르몬의 분비를 자극하는 동시에, germ cell을 발달시켜 정자 난자를 만드는데 결정적 역할. (여성:estrogen, 남성:testosterone)
+<10‘ 기출>
+1. 뇌하수체 제거시 초래되는 것은? 10ま
+가) 무월경이 초래된다.
+나) 스트레스에 대한 카테콜라민 분비 반응소실
+다) 수분이 모자라도 소변 농축이 안됨
+라) 저칼슘혈중에 대한 부갑상선 호르몬 분비조절 장애
+①가,나,다 ②가,다 ③나,라 ④라 ⑤가,나,다,라
+1. 답: ②, 나)의 경우 카테콜아민이 아니라 ACTH나 코티솔이 더 적절할 것 같아 제외했습니다.
+가) FSH, LH 영향, 다) ADH 영향, 라) PTH 영향
+18 추가 : (나) : 뇌하수체 조절 x. 교감신경 preganglionic neuron에 의한 신경자극으로 조절됨.
+(다) : 뇌하수체 조절 x
+참고: 앞서 나왔던 hypothalamus-pituitary 사이의 stalk에 문제가 생겼을 시에 초래되는 PRL 과다 분비와는 반대로
+뇌하수체 자체가 제거되거나 문제가 생기면 PRL 조차도 분비 되지 않습니다. 이때에는 조절 자체가 먹혀 들지 않으므로
+반드시 둘을 구분하여야 합니다.
+22 기출
+41
+다음은 내분비 악성 종양 환자의 지방세포 실험결과 얻어진 인슐린 용량 반응 그래프이다. 분리된 지방세포에 포도당을 투여 후 인슐린을 증량하면서 포도당 운반을 측정하였다. 아래 그래프는 실선(대조군)을, 점선(환자의 결과)을 나타낸다. 대조군과 비교하여 환자의 인슐린 반응도와 민감도를 나타낸 것으로 옳은 것은?
+인슐린 반응도 / 인슐린 민감도
+① 감소 / 변화없음
+② 감소 / 증가
+③ 감소 / 감소
+④ 변화없음 / 감소
+⑤ 변화없음 / 증가
+답:④
+#전제열P
+그래프가 평행으로 오른쪽 방향으로 이동하였습니다. 높이 변화가 없기에 반응도는 변화가 없다는 것을 뜻하고, 오른쪽 방향으로 그래프가 이동한 것은 같은 인슐린 농도(x축)에 비해 반응(y축)의 변화가 덜 민감하다는 의미이다.
+13. Responsivity to Hormones
+- 호르몬의 작용은 호르몬 농도, receptor 수, 호르몬 노출 간격, exposure 기간 20ま 등에 의해 결정됨
+▶ 농도(hormone concentration)-반응(hormone effect) 그래프 : sigmoidal shape
+- 호르몬 농도가 증가할 때마다 반응 증가
+- 역치(threshold) 농도 이상이 되어야 세포 반응이 일어남 (미만이면 X)
+- 일정 농도(반응 100%에 대응하는 H 농도) 이상에서는 반응 일정
+↳ ∵ 수용체의 saturation 때문 (수용체 수는 한정되어 있기 때문)
+- 50% 반응을 했을 때의 농도(half-maximal concentration)를 통해 sensitivity를 비교할 수 있음
+▶ 왼쪽 그래프 : Responsiveness 감소 (그래프가 아래로 이동)
+(target cell, 총 receptor 수 감소 → 최대 반응도 감소 → 효과 감소)
+▶ 오른쪽 그래프 : Sensitivity 감소 (그래프가 오른쪽으로 이동)
+(receptor 자체의 민감도 감소, 혹은 경쟁적 억제제 존재)
+(최대반응도는 변화X, 같은 반응을 얻기 위해 더 높은 농도의 호르몬을 필요로 함)
+① prolactin은 펩타이드호르몬으로 혈액에 잘 녹아 그대로 운반되어 세포막 수용체와 결합합니다.
+② 코티솔은 스테로이드 호르몬으로 혈액에 잘 녹지 않아 단백질과 결합하여 이동합니다.
+③갑상선호르몬은 아민 호르몬으로 아민중에서도 갑상샘호르몬은 혈액에 잘 녹지 않아 단백질과 결합하여 이동하고 핵에 작용합니다.
+④ 황체호르몬은 펩타이드호르몬으로 혈액에 잘 녹아 세포막 수용체에 작용합니다.
+⑤알도스테론은 스테로이드 호르몬으로 단백질과 결합하여 이동하고 세포질 수용체에 작용합니다.
+6. 호르몬의 종류 (화학적 성상) ま (이 호르몬은 어떤 계통이다 하는 게 자주 출제)
+원재료, 운반 형태, 작용 방식이 다름
+1) 아민(amine) 21Pま
+: 아미노산 유도체
+(1) 티로신 유도체 : thyroid H(T4, T3), catecholamine(dopamine, norepinephrine, epinephrine)
+- thyroid H 21Pま : 아민 계열 호르몬 중 유일하게 세포막 통과
+핵 내의 수용체에 결합 → 필요한 유전자 전사 → 필요한 단백질 합성
+아이오딘이 4개면 T4(Thyroxine), 3개면 T3(Triiodothyronine).
+T4는 target tissue에 작용할 때 T3로 변함
+- norepinephrine : 신경전달물질(신경 말단에서 분비) 겸 호르몬(부신 수질에서 분비),
+스트레스에 대항하는 호르몬
+(2) 트립토판 유도체 : 세로토닌, 멜라토닌
+2) 스테로이드(steroids) ま
+: 콜레스테롤 유도체 (lipid soluble) ⇒ 세포막 투과, 세포 내의 수용체에 결합. 21Pま
+- glucocorticoid(cortisol) : 혈당 증가, 면역 억제
+- mineralocorticoid(aldosterone) : ion 조절
+- Androgen(testosterone), Estrogen(estradiol, estrone), Progestogen=progestin(progesterone)
+- Vitamin D3
+추가로 glucocorticoid와 aldosterone이 부질피질호르몬으로 생명을 좌우할 수 있단 것과 콜레스테롤을 간에서 말초로 운반해주는 것은 LDL이고 말초에서 간으로 운반해주는 것은 HDL이라고 하셨습니다.
+3) 펩타이드(peptides), 단백질(proteins) ま
+- TSH, FSH, LH, GH, PRL, ADH, insulin, glucagon 등 스테로이드 호르몬과 아민 호르몬 이외 모든 호르몬
+7. 호르몬의 합성과 분비
+1) 펩타이드 호르몬 (인슐린, 글루카곤 등)
+▶ 왼쪽 그림 : 내분비 세포에서 특정한 유전자가 발현되어 ER에서 미리 합성
+→ 골지체를 거쳐 분비소낭에 Preprohormone(inactive form)으로 저장
+→ 자극이 오면 Ca, cAMP가 증가, 소포가 세포막과 융합
+→ 세포 외로 분비(exocytosis)되어 target tissue로 감
+신경 말단에서 neurotransmitter가 분비될 때 필요로 하는 두 가지 물질: Ca, cAMP(ATP)
+▶ 오른쪽 그림 : 합성되어 있는 호르몬은 active한 형태가 아니라 여러 가지가 붙어있는 복합체,
+inactive한 형태(preprohormone, prohormone)
+ex) ACTH : Proopiomelanocortin(POMC)라는 복합체 형태로 분비됨
+이 inactive hormone이 대사되면 ACTH(α-MSH와 CLIP)와 함께 endorphin, α-MSH 등
+다른 호르몬의 농도도 증가함
+AVP(arginine vasopressin) : Neurophysin이 붙은 Propressophysin 형태
+TRH : Prothyrotropin-releasing hormone이라는 형태로 분비됨.
+→ 이런 형태로 혈중에 과도하게 나오는 것은 endocrine activity가 크거나 tumor가 있는 것
+2) 스테로이드 호르몬
+: 미리 저장해 놓지 않고, 자극이 오면 합성하여 분비
+8. 호르몬의 분류 22Pま 각 호르몬들의 차이 알기 (언급하신 부분들 타이핑했습니다.)
+펩타이드 호르몬
+스테로이드 호르몬
+아민 호르몬 (티로신 유도체)
+카테콜아민
+갑상샘 호르몬
+합성 및 저장
+이미 만들어져서 골지체에 저장되어 있음
+저장 x,
+자극이 오면
+그때 만들어져서 분비됨
+이미 만들어져 저장되어 있음
+분비
+exocytosis
+lipid soluble 하기 때문에 diffusion
+exocytosis
+혈액에서의 운반
+혈장에 잘 녹아 그대로 운반됨
+혈액에 잘 안 녹아 carrier protein 필요
+혈장에 잘 녹아 그대로 운반됨
+혈액에 잘 안 녹아 carrier protein 필요
+반감기
+가장 짧음
+중간
+가장 길다
+수용체의 위치
+세포막
+세포막을 투과하기 때문에 세포질 18ま,
+일부는 핵에 존재
+세포막
+핵★ 18ま
+수용체-리간드 결합에 대한 반응
+세포막에 붙어
+G protein 활성화, second messenger를 통해 작용
+gene transcription
+세포막에 붙어
+G protein 활성화, second messenger를 통해 작용
+gene transcription
+22검) 나머지는 보면 된다~ 하셨고, “각 호르몬의 차이를 알아둬라” 이런 직접적인 말씀은 없으셨지만 전후의 수업 내용이 전반적으로 정리된 표이므로 알아두시면 좋을 것 같습니다. 갑상샘 호르몬의 수용체가 핵에 있는 이유에 대해서 아래처럼 조금 자세하게 설명하셨습니다.
+★ thyroid hormone을 대사 호르몬이라고도 하는 만큼 대사를 촉진시키기 위해 에너지가 많이 필요함
+= Na+/K+ pump 이동량이 많음 = 세포막에서 pump 작동시키기 위한 효소(ATPase) 많이 만들어냄
+결국, thyroid hormone이 핵에 있는 수용체와 결합하여 특정 유전자 발현시켜서 원하는 효소(필요한 효소) 생성 → 대사 촉진하는 메커니즘
+<보기>
+ㄱ. 글루카곤은 (가) 경로 수용체를 통한다.
+ㄴ. 여포자극 호르몬은 (나) 경로 수용체를 통한다.
+ㄷ. 알도스테론은 (다) 경로 수용체를 통한다.
+ㄹ. 갑상선 호르몬은 단백질과 결합형태로 운반되어 (라) 경로 수용체를 통한다.
+① ㄱ, ㄴ, ㄷ ② ㄱ, ㄴ, ㄹ ③ ㄱ, ㄷ, ㄹ ④ ㄴ, ㄷ, ㄹ ⑤ ㄱ, ㄴ, ㄷ, ㄹ
+[정답] : 3
+14년도 기출
+1. 호르몬의 혈중 이동 및 작용에 대한 설명이다. 맞는 것은?
+① Prolactin은 단백질과 결합하여 이동, 세포막 수용체에 작용한다.
+② 코르티솔은 free 상태로 이동하며 세포막 수용체에 작용한다.
+③ 갑상선 호르몬은 단백질과 운반되어 세포질 수용체에 작용한다.
+④ 황체호르몬은 free 상태로 이동하며 세포질 수용체에 작용한다.
+⑤ 알도스테론은 단백질과 운반되어 세포질 수용체에 작용한다.
+<해설>
+1) P
