@@ -162,7 +162,10 @@ def build(slug):
         (O / 't' / f'{k:02d}.json').write_text(json.dumps(post[k], ensure_ascii=False, separators=(',', ':')))
     for g in range(0, len(docs), G):
         (O / 'c' / f'{g // G:02d}.json').write_text(json.dumps(docs[g:g + G], ensure_ascii=False, separators=(',', ':')))
-    meta = dict(v=1, n=len(docs), S=S, G=G, avgdl=round(sum(dl) / max(1, len(dl)), 1), dl=dl,
+    rng = {}  # 강의별 조각 번호 범위 [처음, 끝] — 조각은 강의 순서로 들어 있음
+    for i, (lec, _, _) in enumerate(docs):
+        rng.setdefault(str(lec), [i, i])[1] = i
+    meta = dict(v=1, n=len(docs), S=S, G=G, avgdl=round(sum(dl) / max(1, len(dl)), 1), dl=dl, rng=rng,
                 lec={str(x['lec']): dict(title=x['title'], prof=x['prof'], ver=x['ver']) for x in L})
     (O / 'meta.json').write_text(json.dumps(meta, ensure_ascii=False, separators=(',', ':')))
     return len(docs)
