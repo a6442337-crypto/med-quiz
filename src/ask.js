@@ -4,6 +4,42 @@
 import { search } from './ask-core.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+// 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
+function inline(t) {
+  return t.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
+    .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
+}
+export function md(src) {
+  const L = esc(src).split('\n'), out = [];
+  let list = null, tbl = null;
+  const close = () => { if (list) { out.push(`</${list}>`); list = null; } if (tbl) { out.push('</table>'); tbl = null; } };
+  for (const raw of L) {
+    const l = raw.trimEnd();
+    let m;
+    if (/^\s*\|.*\|\s*$/.test(l)) {
+      if (/^\s*\|[\s:|-]+\|\s*$/.test(l)) continue;
+      const cells = l.trim().slice(1, -1).split('|').map(c => inline(c.trim()));
+      if (!tbl) { close(); out.push('<table>'); tbl = 1; out.push('<tr>' + cells.map(c => `<th>${c}</th>`).join('') + '</tr>'); }
+      else out.push('<tr>' + cells.map(c => `<td>${c}</td>`).join('') + '</tr>');
+      continue;
+    }
+    if ((m = l.match(/^(\s*)[-*•]\s+(.*)$/)) || (m = l.match(/^(\s*)\d+[.)]\s+(.*)$/))) {
+      const t = /^\s*\d/.test(l) ? 'ol' : 'ul';
+      if (tbl) close();
+      if (list !== t) { if (list) out.push(`</${list}>`); out.push(`<${t}>`); list = t; }
+      out.push(`<li${m[1].length >= 2 ? ' class="sub"' : ''}>${inline(m[2])}</li>`);
+      continue;
+    }
+    close();
+    if (!l.trim()) continue;
+    if ((m = l.match(/^#{1,4}\s+(.*)$/))) out.push(`<h4>${inline(m[1])}</h4>`);
+    else if ((m = l.match(/^&gt;\s?(.*)$/))) out.push(`<blockquote>${inline(m[1])}</blockquote>`);
+    else out.push(`<p>${inline(l)}</p>`);
+  }
+  close();
+  return out.join('');
+}
+
 const cache = new Map();
 const get = p => { if (!cache.has(p)) cache.set(p, fetch('ask/' + p).then(r => { if (!r.ok) throw new Error('색인 ' + r.status); return r.json(); })); return cache.get(p); };
 const KEY = s => 'ask-hist-' + s;
@@ -19,7 +55,7 @@ const CSS = `
 #askp .log{overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
 #askp .me{align-self:flex-end;background:var(--pri-bg,#EEF3FF);border-radius:12px;padding:8px 12px;max-width:90%;white-space:pre-wrap}
 #askp .me q{display:block;font-size:13px;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
-#askp .ai{white-space:pre-wrap;line-height:1.65}#askp .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
+#askp .ai{line-height:1.7}#askp .ai p{margin:0 0 8px}#askp .ai h4{margin:10px 0 4px;font-size:15px}#askp .ai ul,#askp .ai ol{margin:0 0 8px;padding-left:20px}#askp .ai li.sub{margin-left:16px;list-style:circle}#askp .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:13.5px;display:block;overflow-x:auto}#askp .ai th,#askp .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}#askp .ai th{background:var(--soft,#F7F8FA)}#askp .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}#askp .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}#askp .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
 #askp .note{font-size:13px;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
 #askp details{font-size:13.5px;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}#askp summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
 #askp .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}#askp .askp:first-of-type{border-top:0}#askp .askp b{color:var(--pri-ink,#1748B8)}#askp .askp.hl{background:#FFFBE6}
@@ -45,7 +81,7 @@ function render(el, D, x) {
   let a = '';
   if (x.pending) a = '<div class="ai dots">학습부를 찾아보는 중</div>';
   else {
-    if (x.answer) a += `<div class="ai">${esc(x.answer).replace(/\[(\d)\]/g, '<sup data-i="$1">[$1]</sup>')}</div>`;
+    if (x.answer) a += `<div class="ai">${md(x.answer)}</div>`;
     if (x.note) a += `<div class="note">${esc(x.note)}</div>`;
     a += passages(x.hits || [], !x.answer);
   }
@@ -62,7 +98,7 @@ async function ask(D, x) {
     try {
       const r = await fetch(w.replace(/\/$/, '') + '/ask', {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', ctx: x.ctx || '', lecs: x.lecs || [] }),
+        body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', ctx: x.ctx || '', lecs: x.lecs || [], hist: x.hist || [] }),
       });
       const j = await r.json();
       const why = j.answer ? '' : (Array.isArray(j.detail) ? (j.detail.length ? ' [원인: ' + j.detail.join(' · ') + ']' : ' [원인: Worker에 API 키(GEMINI_KEY·GROQ_KEY·OPENROUTER_KEY)가 없음]') : '');
@@ -82,12 +118,8 @@ const QUICK = [
   ['관련 기출', '이 내용과 관련된 기출 포인트를 정리해 줘.'],
 ];
 
-// 이어 묻기: Worker는 대화를 기억하지 않으므로, 같은 문항에서 직전 2번의 문답을 ctx 앞에 붙여 보낸다(전체 800자 안)
-function ctxWith(p) {
-  const prev = (p._turns || []).slice(-2).map(t => `Q: ${t.sel ? '「' + t.sel.slice(0, 60) + '」 ' : ''}${t.q} / A: ${(t.answer || '').slice(0, 120)}`).join('\n');
-  const base = (p._ctx.ctx || '').slice(0, prev ? 470 : 800);
-  return (prev ? `[이전 대화]\n${prev.slice(0, 320)}\n` : '') + base;
-}
+// 이어 묻기: 같은 문항(또는 문항 밖) 대화에서 직전 3번의 문답을 함께 보낸다(Worker가 대화로 이어 붙임)
+const histOf = p => (p._turns || []).slice(-3).filter(t => t.answer).map(t => ({ q: (t.sel ? `「${t.sel.slice(0, 120)}」 ` : '') + t.q, a: t.answer.slice(0, 1200) }));
 
 function showSel(p) {
   const c = p.querySelector('.ctxbar'), sel = p._sel || '';
@@ -119,14 +151,14 @@ export function open(D, ctx = {}) {
     p.querySelector('form').onsubmit = async e => {
       e.preventDefault();
       const q = ta.value.trim(); if (!q) return;
-      const x = { q, sel: p._sel || '', ctx: ctxWith(p), lecs: p._ctx.lecs || [], label: p._ctx.label || '', pending: true };
+      const x = { q, sel: p._sel || '', ctx: p._ctx.ctx || '', hist: histOf(p), lecs: p._ctx.lecs || [], label: p._ctx.label || '', pending: true };
       p._sel = ''; showSel(p); ta.value = '';
       const d = document.createElement('div'); log.appendChild(d); render(d, D, x); d.scrollIntoView({ block: 'end' });
       const btn = p.querySelector('form button'); btn.disabled = true;
       try { Object.assign(x, await ask(D, x)); } catch (err) { x.note = '검색 실패: ' + err.message; x.hits = []; }
       delete x.pending; btn.disabled = false; render(d, D, x); d.scrollIntoView({ block: 'end' });
       (p._turns = p._turns || []).push({ q: x.q, sel: x.sel, answer: x.answer });
-      const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, label: x.label, answer: x.answer, hits: x.hits, note: x.note }); save(D.meta.slug, h);
+      const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, label: x.label, answer: x.answer, hits: (x.hits || []).map(t => ({ ...t, text: t.text.slice(0, 600) })), note: x.note }); save(D.meta.slug, h);
     };
   }
   // 다른 문항으로 넘어가면 이어 묻기 기록을 비운다

@@ -32,20 +32,31 @@ async function getter(env, slug) {
   };
 }
 
-const SYS = (name) => `너는 의대 본과 2학년 '${name}' 과목의 학습부(학생들이 만든 강의 정리 자료) 도우미다.
-규칙:
-- 반드시 아래 [자료] 구절만 근거로 한국어로 답한다. 자료에 없는 내용은 지어내지 말고 "학습부에서 찾지 못했어요"라고 말한다.
-- 근거로 쓴 구절 번호를 문장 끝에 [1], [2]처럼 붙인다.
-- 짧고 시험공부에 바로 쓰이게: 핵심 3~6줄, 필요하면 목록. 교수님이 강조한 표시(26Pま·王ま 등)가 있으면 알려 준다.
-- 정답이 연도마다 다를 수 있는 기출 내용은 2026년 학습부(26) 기준이라고 밝힌다.`;
+const SYS = (name) => `너는 의대 본과 2학년 '${name}' 공부를 돕는 친절한 튜터다. 질문마다 동기들이 만든 2026년 강의 정리(26 학습부) 구절이 [자료]로 함께 온다.
+답하는 법:
+- 먼저 [자료]를 근거로 답하고, 자료에서 온 문장 끝에는 [1], [2]처럼 구절 번호를 붙인다.
+- 자료에 없거나 부족한 부분은 네 일반 의학·과학 지식으로 보충해도 된다. 단 그 부분 앞에 "(학습부 외 보충)"이라고 밝힌다. 자료와 다른 내용을 단정하지는 않는다.
+- 질문이 자료와 무관하면 "학습부에는 관련 내용이 없어요"라고 한 줄 밝힌 뒤 일반 지식으로 답한다.
+- 실제 대화하듯 자연스럽고 구체적으로 답한다. 길이는 질문에 맞게 정하고, 목록·표·**굵게** 같은 마크다운을 써도 된다.
+- 교수님 강조 표시(26Pま·王ま·pf) 등)가 자료에 있으면 "교수님 강조"로 짚어 준다. 기출 정답은 26 학습부 기준이라고 밝힌다.
+- 학습부를 쓴 학생 이름 같은 개인정보는 말하지 않는다.`;
 
-function userMsg(hits, b) {
-  const src = hits.map((h, i) => `[${i + 1}] (강의 ${String(h.lec).padStart(2, '0')} ${h.title || ''} · ${h.prof || ''} 교수님 · ${h.ver || ''})\n${h.h ? h.h + '\n' : ''}${h.text}`).join('\n\n');
-  let m = `[자료]\n${src}\n\n`;
+// cap: 제공사별 자료 글자 수 한도(Gemini는 넉넉히, Groq·OpenRouter 무료는 분당 토큰이 작아서 줄인다)
+function userMsg(hits, b, cap) {
+  const src = []; let n = 0;
+  for (const [i, h] of hits.entries()) {
+    const t = `[${i + 1}] (강의 ${String(h.lec).padStart(2, '0')} ${h.title || ''} · ${h.prof || ''} 교수님 · ${h.ver || ''})\n${h.h ? h.h + '\n' : ''}${h.text}`;
+    if (n && n + t.length > cap) break;
+    src.push(t.slice(0, cap)); n += t.length;
+  }
+  let m = `[자료]\n${src.join('\n\n')}\n\n`;
   if (b.ctx) m += `[지금 풀고 있는 문항]\n${b.ctx}\n\n`;
   if (b.sel) m += `[학생이 선택한 구절]\n${b.sel}\n\n`;
   return m + `[질문]\n${b.q}`;
 }
+
+// 대화: 이전 문답(hist) + 이번 질문 → [{role:'user'|'assistant', content}]
+const turns = (hist, msg) => [...hist.flatMap(t => [{ role: 'user', content: t.q }, { role: 'assistant', content: t.a }]), { role: 'user', content: msg }];
 
 // 무료 모델 이름은 제공사 사정으로 자주 바뀐다(옛 이름은 404·decommissioned).
 // 그래서 정한 이름이 없거나 실패하면 제공사의 모델 목록에서 쓸 만한 것을 골라 다시 한 번 시도한다(인스턴스 메모리에 기억).
@@ -66,13 +77,13 @@ function prefer(ids, pats, bad = /(vision|audio|tts|whisper|guard|embed|image|li
   return ok[0] || ids[0];
 }
 
-async function geminiCall(env, model, sys, msg, think) {
-  const g = { temperature: 0.2, maxOutputTokens: 1536 };
+async function geminiCall(env, model, sys, msgs, think) {
+  const g = { temperature: 0.4, maxOutputTokens: 2048 };
   if (think) g.thinkingConfig = { thinkingBudget: 0 };
   return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', signal: AbortSignal.timeout(25e3),
     headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY },
-    body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: msg }] }], generationConfig: g }),
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: msgs.map(m => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })), generationConfig: g }),
   });
 }
 
@@ -82,7 +93,7 @@ async function geminiModels(env) {
   return prefer(ids, [/^gemini-flash-latest$/, /^gemini-[\d.]+-flash$/, /^gemini-.*flash/, /^gemini-/]);
 }
 
-async function gemini(env, sys, msg) {
+async function gemini(env, sys, msg) {  // msg = turns
   let model = env.GEMINI_MODEL || picked.gemini || 'gemini-flash-latest', tried = false;
   for (;;) {
     let r = await geminiCall(env, model, sys, msg, true);
@@ -113,7 +124,7 @@ async function openaiLike(id, env, sys, msg) {
     const r = await fetch(`${P.url}/chat/completions`, {
       method: 'POST', signal: AbortSignal.timeout(25e3),
       headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, ...(P.extra || {}) },
-      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 1024, messages: [{ role: 'system', content: sys }, { role: 'user', content: msg }] }),
+      body: JSON.stringify({ model, temperature: 0.4, max_tokens: 1536, messages: [{ role: 'system', content: sys }, ...msg] }),
     });
     if (r.ok) {
       const t = (await r.json()).choices?.[0]?.message?.content?.trim();
@@ -129,10 +140,11 @@ async function openaiLike(id, env, sys, msg) {
   }
 }
 
+// [id, 키 있음?, 호출, 자료 글자 한도]
 const PROVIDERS = [
-  ['gemini', e => e.GEMINI_KEY, (e, s, m) => gemini(e, s, m)],
-  ['groq', e => e.GROQ_KEY, (e, s, m) => openaiLike('groq', e, s, m)],
-  ['openrouter', e => e.OPENROUTER_KEY, (e, s, m) => openaiLike('openrouter', e, s, m)],
+  ['gemini', e => e.GEMINI_KEY, (e, s, m) => gemini(e, s, m), 14000],
+  ['groq', e => e.GROQ_KEY, (e, s, m) => openaiLike('groq', e, s, m), 5000],
+  ['openrouter', e => e.OPENROUTER_KEY, (e, s, m) => openaiLike('openrouter', e, s, m), 7000],
 ];
 
 export default {
@@ -155,16 +167,19 @@ export default {
     const q = String(b.q || '').trim().slice(0, 500), sel = String(b.sel || '').trim().slice(0, 400), ctx = String(b.ctx || '').trim().slice(0, 800);
     if (!/^[a-z0-9]{2,20}$/.test(slug) || !q) return out({ error: '과목이나 질문이 비었습니다' }, 400);
     const lecs = (Array.isArray(b.lecs) ? b.lecs : []).map(Number).filter(Number.isInteger).slice(0, 5);
+    const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-3).map(t => ({ q: String(t.q || '').slice(0, 500), a: String(t.a || '').slice(0, 1200) })).filter(t => t.q && t.a);
+    // "더 자세히" 같은 짧은 이어 묻기는 직전 질문 낱말로도 찾는다
+    const sq = `${q} ${sel} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
     let hits, meta;
-    try { ({ hits, meta } = await search(await getter(env, slug), `${q} ${sel}`, { k: 6, lecs })); }
+    try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1 })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
     const name = b.name ? String(b.name).slice(0, 20) : slug;
     if (!hits.length) return out({ answer: '학습부에서 관련 구절을 찾지 못했어요. 다른 낱말로 물어봐 주세요.', provider: null, hits: [] });
-    const sys = SYS(name), msg = userMsg(hits, { q, sel, ctx });
+    const sys = SYS(name);
     const errs = [];
-    for (const [id, has, call] of PROVIDERS) {
+    for (const [id, has, call, cap] of PROVIDERS) {
       if (!has(env)) continue;
-      try { return out({ answer: await call(env, sys, msg), provider: id, hits }); }
+      try { return out({ answer: await call(env, sys, turns(hist, userMsg(hits, { q, sel, ctx }, cap))), provider: id, hits }); }
       catch (e) { errs.push(String(e.message || e)); }
     }
     return out({ answer: null, provider: null, hits, error: 'AI 답변을 만들지 못했어요(무료 한도 초과일 수 있음). 아래 학습부 구절을 참고하세요.', detail: errs }, 200);

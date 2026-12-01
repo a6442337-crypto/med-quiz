@@ -21,11 +21,15 @@ export function shard(t, S) {
 
 const pad = n => String(n).padStart(2, '0');
 
-// get(상대경로) → JSON.  lecs: 우선할 강의 번호(현재 문항의 근거 강의) → 점수 1.3배
-export async function search(get, q, { k = 6, lecs = [] } = {}) {
+// get(상대경로) → JSON.
+//   lecs: 우선할 강의 번호(현재 문항의 근거 강의) → 점수 1.3배
+//   질문에 교수님 이름이 있으면 그 교수님 강의 → 점수 1.8배
+//   span: 1이면 각 결과에 같은 강의의 앞뒤 조각을 붙여 문맥을 넓힌다(AI에게 줄 때)
+export async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
   const meta = await get('meta.json');
-  const qt = [...new Set(tokens(q))].slice(0, 60);
+  const qt = [...new Set(tokens(q))].slice(0, 80);
   if (!qt.length) return { meta, hits: [] };
+  const profLecs = Object.entries(meta.lec).filter(([, v]) => v.prof && q.includes(v.prof)).map(([n]) => +n);
   const shards = [...new Set(qt.map(t => shard(t, meta.S)))];
   const T = Object.assign({}, ...(await Promise.all(shards.map(s => get(`t/${pad(s)}.json`)))));
   const score = new Map(), k1 = 1.2, b = 0.75, N = meta.n;
@@ -37,12 +41,36 @@ export async function search(get, q, { k = 6, lecs = [] } = {}) {
       score.set(d, (score.get(d) || 0) + idf * f * (k1 + 1) / (f + k1 * (1 - b + b * meta.dl[d] / meta.avgdl)));
     }
   }
-  const top = [...score].sort((a, b) => b[1] - a[1]).slice(0, k * 3);
-  const groups = [...new Set(top.map(([d]) => Math.floor(d / meta.G)))];
-  const C = {}; (await Promise.all(groups.map(g => get(`c/${pad(g)}.json`)))).forEach((c, i) => { C[groups[i]] = c; });
-  const hits = top.map(([d, s]) => {
-    const [lec, h, text] = C[Math.floor(d / meta.G)][d % meta.G];
-    return { id: d, lec, h, text, s: lecs.includes(lec) ? s * 1.3 : s, ...(meta.lec[lec] || {}) };
-  }).sort((a, b) => b.s - a.s).slice(0, k);
-  return { meta, hits };
+  // 우선 강의·교수님 강의 가중치는 상위를 자르기 전에 준다(meta.rng: 강의별 조각 번호 범위)
+  const boost = new Map();
+  for (const [n, [a, z]] of Object.entries(meta.rng || {})) {
+    const w = (lecs.includes(+n) ? 1.3 : 1) * (profLecs.includes(+n) ? 1.8 : 1);
+    if (w !== 1) for (let d = a; d <= z; d++) boost.set(d, w);
+  }
+  for (const [d, v] of score) score.set(d, v * (boost.get(d) || 1));
+  const C = {};
+  const load = async ids => {
+    const gs = [...new Set(ids.map(d => Math.floor(d / meta.G)))].filter(g => !C[g]);
+    (await Promise.all(gs.map(g => get(`c/${pad(g)}.json`)))).forEach((c, i) => { C[gs[i]] = c; });
+  };
+  const row = d => C[Math.floor(d / meta.G)]?.[d % meta.G];
+  const top = [...score].sort((a, b) => b[1] - a[1]).slice(0, k);
+  await load(top.map(([d]) => d));
+  const hits = top.map(([d, s]) => ({ d, lec: row(d)[0], s }));
+  if (span) {
+    const want = hits.flatMap(h => [h.d - 1, h.d + 1]).filter(d => d >= 0 && d < N);
+    await load(want);
+  }
+  const used = new Set();
+  const out = [];
+  for (const { d, lec, s } of hits) {
+    if (used.has(d)) continue;
+    let ids = [d];
+    if (span) ids = [d - 1, d, d + 1].filter(x => x >= 0 && x < N && !used.has(x) && row(x) && row(x)[0] === lec);
+    ids.forEach(x => used.add(x));
+    const [, h] = row(d);
+    const text = ids.map(x => { const [, hh, t] = row(x); return (x !== d && hh && hh !== h ? hh + ' ' : '') + t; }).join(' ');
+    out.push({ id: d, lec, h, text, s, ...(meta.lec[lec] || {}) });
+  }
+  return { meta, hits: out };
 }
