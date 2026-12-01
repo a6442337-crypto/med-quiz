@@ -56,6 +56,12 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    await pg.click('[data-v="ai"]');await pg.waitForSelector('#aipage textarea');await pg.fill('#aipage textarea','큰 화면 질문');await pg.click('#aipage form button');
    const big=await pg.waitForSelector('#aipage .ai sup',{timeout:10000}).catch(()=>null);const fb=await pg.$eval('#askbtn',e=>getComputedStyle(e).display==='none');
    console.log(s,'홍렌AI 탭',big&&fb?'OK':'실패');if(!(big&&fb))errs.push(s+' 홍렌AI 탭 실패');
+   /* 선지 글자 드래그 → 'AI에게 묻기' 버튼, 선지는 골라지지 않음 */
+   await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');if(await pg.$('[data-f="mc"]'))await pg.click('[data-f="mc"]');await pg.click('#start');
+   {const bb=await (await pg.$('.opt >> nth=0')).$eval('span',e=>{const r=e.getBoundingClientRect();return{x:r.x,y:r.y,w:r.width,h:r.height}});
+    await pg.mouse.move(bb.x+2,bb.y+bb.h/2);await pg.mouse.down();await pg.mouse.move(bb.x+Math.max(10,Math.min(bb.w-2,100)),bb.y+bb.h/2,{steps:8});await pg.mouse.up();
+    const ob=await pg.waitForSelector('#asksel:not([hidden])',{timeout:3000}).catch(()=>null);const picked=await pg.$('.opt.sel');
+    console.log(s,'선지 드래그 질문',ob&&!picked?'OK':'실패');if(!ob||picked)errs.push(s+' 선지 드래그 실패')}
    await pg.unroute('https://w.test/ask');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}
