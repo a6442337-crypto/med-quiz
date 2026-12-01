@@ -162,12 +162,12 @@ python3 tools/assemble.py <slug> $W            # → data/<slug>/past.json, meta
    - 강의 자료를 기록할 때 판을 이름에 넣는다: `state.py source <slug> <file_id> --kind guide --name "강의 NN 검안"` (또는 `"강의 NN 초안"`).
 
 ### 3-6b. 학습부 Q&A 색인 `data/<slug>/ask/`
-3-6에서 읽은 26 학습부(강의마다 검안 > 초안) 본문을 사이트의 「학습부에 묻기」 색인에 넣는다.
+3-6에서 읽은 26 학습부(강의마다 검안 > 초안) 본문을 사이트의 「홍렌AI」 색인에 넣는다.
 1. `read_drive_file`의 **모든 부(part=1, 2, …)**를 파일로 남긴다. 결과가 크면 tool-results 파일로 저장되니 그 경로를 쓰고, 대화에 바로 나온 부는 Write로 `work/ask/lecNN-pK.txt`에 그대로 옮긴다.
 2. `python3 tools/ask_index.py add <slug> --lec NN --title "<강의명>" --prof <교수> --ver 검안|초안 <1부> <2부> …`
    - 학생 이름·전화번호·링크·인사말·'관련 기출' 반복을 지운 `data/<slug>/ask/lecNN.txt`가 생긴다. **커밋 전에 앞 30줄을 열어** 이름·연락처가 남지 않았는지 본다(남았으면 그 줄을 지운다). validate가 전화번호·'○○ 학우'·링크를 막는다.
    - 같은 강의를 다시 add하면 덮어쓴다(초안 → 검안 교체).
-3. build.py가 `<slug>/ask/`(역색인·조각)를 만들고 퀴즈 페이지에 「학습부에 묻기」 버튼을 띄운다. smoke가 구절 검색을 확인한다.
+3. build.py가 `<slug>/ask/`(역색인·조각)를 만들고 퀴즈 페이지에 「홍렌AI」 버튼을 띄운다. smoke가 구절 검색을 확인한다.
 
 ### 3-7. 변형문제
 `docs/variation-rules.md` §3을 그대로 따른다.
@@ -294,7 +294,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
 | `data/<slug>/meta.json · past.json · variants.json · chapters.json` | 과목 데이터 (형식: README.md) |
 | `<slug>/index.html · card.json · figs/ · *_기출문제집.pdf` | 빌드 결과 (사이트) |
 | `data/<slug>/ask/lectures.json · lecNN.txt` → `<slug>/ask/` | 학습부 Q&A 본문(정리본)과 색인 (tools/ask_index.py, 3-6b) |
-| `src/ask.js · ask-core.js` → `assets/` · `cloudflare/` · `config/ask.json` | 「학습부에 묻기」 패널 · AI 답변 Worker(배포는 cloudflare/README.md) · Worker 주소 |
+| `src/ask.js · ask-core.js` → `assets/` · `cloudflare/` · `config/ask.json` | 「홍렌AI」 패널 · AI 답변 Worker(배포는 cloudflare/README.md) · Worker 주소 |
 | `reports/<slug>.md` | 수집·판단 리포트 |
 | `docs/variation-rules.md` | 변형 규칙 |
 | `tools/` | timetable.py · state.py · extract_haeseol.py · compare_years.py · assemble.py · validate.py · build.py · pdf.py · smoke.js |

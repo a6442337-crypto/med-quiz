@@ -1,4 +1,4 @@
-// 「학습부에 묻기」 패널 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
+// 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
 import { search } from './ask-core.js';
@@ -50,24 +50,30 @@ const CSS = `
 #askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
 #askp[hidden]{display:none}
 @media(max-width:600px){#askp{left:0;right:0;bottom:0;width:auto;max-height:86vh;border-radius:14px 14px 0 0}}
-#askp header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
-#askp header small{font-weight:500;color:var(--mute,#5A5D66)}#askp header .askx{min-width:40px;min-height:40px;margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
-#askp .log{overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
-#askp .me{align-self:flex-end;background:var(--pri-bg,#EEF3FF);border-radius:12px;padding:8px 12px;max-width:90%;white-space:pre-wrap}
-#askp .me q{display:block;font-size:13px;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
-#askp .ai{line-height:1.7}#askp .ai p{margin:0 0 8px}#askp .ai h4{margin:10px 0 4px;font-size:15px}#askp .ai ul,#askp .ai ol{margin:0 0 8px;padding-left:20px}#askp .ai li.sub{margin-left:16px;list-style:circle}#askp .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:13.5px;display:block;overflow-x:auto}#askp .ai th,#askp .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}#askp .ai th{background:var(--soft,#F7F8FA)}#askp .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}#askp .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}#askp .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
-#askp .note{font-size:13px;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
-#askp details{font-size:13.5px;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}#askp summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
-#askp .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}#askp .askp:first-of-type{border-top:0}#askp .askp b{color:var(--pri-ink,#1748B8)}#askp .askp.hl{background:#FFFBE6}
-#askp form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
-#askp textarea{flex:1;resize:none;font:inherit;font-size:15px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
-#askp form button{border:0;border-radius:10px;background:var(--pri,#1E5EEB);color:#fff;font-weight:700;padding:0 16px}
-#askp .qlb{display:block;font-size:12px;color:var(--mute,#5A5D66)}
-#askp .ctxbar{padding:8px 12px 0;font-size:13px;position:relative}#askp .ctxbar[hidden]{display:none}#askp .ctxbar .lb{font-size:12px;color:var(--mute,#5A5D66)}
-#askp .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
-#askp .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
-#askp .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}#askp .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
-#askp .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}`;
+.hrai header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
+.hrai header small{font-weight:500;color:var(--mute,#5A5D66)}.hrai header .askx{min-width:40px;min-height:40px;margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
+.hrai .log{overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
+.hrai .me{align-self:flex-end;background:var(--pri-bg,#EEF3FF);border-radius:12px;padding:8px 12px;max-width:90%;white-space:pre-wrap}
+.hrai .me q{display:block;font-size:13px;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
+.hrai .ai{line-height:1.7}.hrai .ai p{margin:0 0 8px}.hrai .ai h4{margin:10px 0 4px;font-size:15px}.hrai .ai ul,.hrai .ai ol{margin:0 0 8px;padding-left:20px}.hrai .ai li.sub{margin-left:16px;list-style:circle}.hrai .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:13.5px;display:block;overflow-x:auto}.hrai .ai th,.hrai .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}.hrai .ai th{background:var(--soft,#F7F8FA)}.hrai .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}.hrai .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}.hrai .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
+.hrai .note{font-size:13px;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
+.hrai details{font-size:13.5px;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}.hrai summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
+.hrai .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}.hrai .askp:first-of-type{border-top:0}.hrai .askp b{color:var(--pri-ink,#1748B8)}.hrai .askp.hl{background:#FFFBE6}
+.hrai form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
+.hrai textarea{flex:1;resize:none;font:inherit;font-size:15px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
+.hrai form button{border:0;border-radius:10px;background:var(--pri,#1E5EEB);color:#fff;font-weight:700;padding:0 16px}
+.hrai .qlb{display:block;font-size:12px;color:var(--mute,#5A5D66)}
+.hrai .ctxbar{padding:8px 12px 0;font-size:13px;position:relative}.hrai .ctxbar[hidden]{display:none}.hrai .ctxbar .lb{font-size:12px;color:var(--mute,#5A5D66)}
+.hrai .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
+.hrai .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
+.hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
+.hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}.hrai header .full{margin-left:auto;font-size:13px;font-weight:600;color:var(--pri,#1E5EEB)}.hrai header .full+.askx{margin-left:0}
+.hrai .log{position:relative;overscroll-behavior:contain;min-height:0}.hrai .hello{color:var(--mute,#5A5D66);font-size:14px;background:var(--soft,#F7F8FA);border-radius:10px;padding:10px 12px}
+.hrpage{display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:420px;max-width:860px;margin:16px auto 24px;border:1px solid var(--line2,#E1E4EA);border-radius:14px;background:#fff}
+.hrpage header{flex-wrap:wrap}.hrpage header .tip{flex-basis:100%;font-size:12.5px;font-weight:400;color:var(--mute,#5A5D66)}
+.hrpage .log{padding:16px 20px}.hrpage .me{max-width:75%}
+@media(max-width:600px){.hrpage{height:calc(100dvh - 190px);margin:8px 0 0;border-radius:12px}.hrpage .log{padding:12px}}
+`;
 
 function passages(hits, open) {
   if (!hits.length) return '';
@@ -83,7 +89,7 @@ function render(el, D, x) {
   else {
     if (x.answer) a += `<div class="ai">${md(x.answer)}</div>`;
     if (x.note) a += `<div class="note">${esc(x.note)}</div>`;
-    a += passages(x.hits || [], !x.answer);
+    a += passages(x.hits || [], false);
   }
   el.innerHTML = me + a;
   el.querySelectorAll('sup[data-i]').forEach(s => s.onclick = () => {
@@ -134,39 +140,86 @@ function showSel(p) {
   });
 }
 
+// 대화 화면 하나(떠 있는 패널 #askp 또는 홍렌AI 탭 페이지)를 root 안에 만든다
+function build(D, root, head) {
+  root.classList.add('hrai');
+  root.innerHTML = `<header>${head}</header><div class="log"></div><div class="ctxbar" hidden></div>
+<form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
+  root._ctx = {}; root._sel = ''; root._turns = [];
+  const log = root.querySelector('.log'), ta = root.querySelector('textarea');
+  ta.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); root.querySelector('form').requestSubmit(); } };
+  ta.oninput = () => { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight, 140) + 'px'; };
+  root.querySelector('form').onsubmit = async e => {
+    e.preventDefault();
+    const q = ta.value.trim(); if (!q) return;
+    const x = { q, sel: root._sel || '', ctx: root._ctx.ctx || '', hist: histOf(root), lecs: root._ctx.lecs || [], label: root._ctx.label || '', pending: true };
+    root._sel = ''; showSel(root); ta.value = ''; ta.style.height = '';
+    const d = document.createElement('div'); log.appendChild(d); render(d, D, x); toBottom(log);
+    const btn = root.querySelector('form button'); btn.disabled = true; root._busy = true;
+    try { Object.assign(x, await ask(D, x)); } catch (err) { x.note = '검색 실패: ' + err.message; x.hits = []; }
+    delete x.pending; btn.disabled = false; root._busy = false; render(d, D, x);
+    log.scrollTop = Math.max(0, d.offsetTop - 8);  // 새 답은 처음부터 읽히게
+    root._turns.push({ q: x.q, sel: x.sel, answer: x.answer });
+    const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, label: x.label, answer: x.answer, hits: (x.hits || []).map(t => ({ ...t, text: t.text.slice(0, 600) })), note: x.note }); save(D.meta.slug, h);
+    root._n = h.length;
+  };
+  fill(D, root);
+  return root;
+}
+
+// 저장된 대화로 다시 채우고 맨 아래(최근 대화)로 (다른 화면에서 나눈 대화도 반영)
+function fill(D, root) {
+  if (root._busy) return;
+  const h = hist(D.meta.slug);
+  if (root._n === h.length && root._filled) { toBottom(root.querySelector('.log')); return; }
+  const log = root.querySelector('.log'); log.innerHTML = '';
+  if (!h.length) log.innerHTML = `<div class="hello">${esc(D.meta.name)} 26 학습부 ${D.ask.n}구절을 찾아 답해요. 문제를 풀다가 글자를 드래그해서 바로 물어볼 수도 있어요.</div>`;
+  for (const x of h) { const d = document.createElement('div'); render(d, D, x); log.appendChild(d); }
+  root._n = h.length; root._filled = true;
+  toBottom(log);
+}
+const toBottom = log => { log.scrollTop = log.scrollHeight; requestAnimationFrame(() => { log.scrollTop = log.scrollHeight; }); };
+
+function setCtx(root, ctx) {
+  // 다른 문항으로 넘어가면 이어 묻기 기록을 비운다
+  if ((ctx.label || '') !== (root._ctx.label || '') || (ctx.ctx || '') !== (root._ctx.ctx || '')) root._turns = [];
+  root._ctx = ctx; root._sel = ctx.sel || '';
+  showSel(root);
+  const ta = root.querySelector('textarea');
+  if (ctx.q) ta.value = ctx.q;
+  if (!matchMedia('(pointer:coarse)').matches || !root._sel) ta.focus({ preventScroll: true });
+}
+
+const sub = D => `<small>26 학습부 ${D.ask.n}구절${D.ask.worker ? '' : ' · 구절 검색만'}</small>`;
+function style() {
+  if (document.getElementById('hrai-css')) return;
+  const st = document.createElement('style'); st.id = 'hrai-css'; st.textContent = CSS; document.head.appendChild(st);
+}
+
+// 오른쪽 아래 떠 있는 패널
 export function open(D, ctx = {}) {
+  style();
   let p = document.getElementById('askp');
   if (!p) {
-    const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
-    p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '학습부에 묻기');
-    p.innerHTML = `<header>학습부에 묻기 <small>26 학습부 ${D.ask.n}구절${D.ask.worker ? ' · AI 답변' : ''}</small><button type="button" class="askx" aria-label="닫기">×</button></header>
-<div class="log"></div><div class="ctxbar" hidden></div><form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
+    p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '홍렌AI');
     document.body.appendChild(p);
+    build(D, p, `<b>홍렌AI</b> ${sub(D)}<a class="full" href="#ai" title="큰 화면으로">크게 보기</a><button type="button" class="askx" aria-label="닫기">×</button>`);
     p.querySelector('.askx').onclick = () => { p.hidden = true; };
+    p.querySelector('.full').onclick = () => { p.hidden = true; };
     p.addEventListener('keydown', e => { if (e.key === 'Escape') p.hidden = true; });
-    const log = p.querySelector('.log');
-    for (const x of hist(D.meta.slug)) { const d = document.createElement('div'); render(d, D, x); log.appendChild(d); }
-    const ta = p.querySelector('textarea');
-    ta.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); p.querySelector('form').requestSubmit(); } };
-    p.querySelector('form').onsubmit = async e => {
-      e.preventDefault();
-      const q = ta.value.trim(); if (!q) return;
-      const x = { q, sel: p._sel || '', ctx: p._ctx.ctx || '', hist: histOf(p), lecs: p._ctx.lecs || [], label: p._ctx.label || '', pending: true };
-      p._sel = ''; showSel(p); ta.value = '';
-      const d = document.createElement('div'); log.appendChild(d); render(d, D, x); d.scrollIntoView({ block: 'end' });
-      const btn = p.querySelector('form button'); btn.disabled = true;
-      try { Object.assign(x, await ask(D, x)); } catch (err) { x.note = '검색 실패: ' + err.message; x.hits = []; }
-      delete x.pending; btn.disabled = false; render(d, D, x); d.scrollIntoView({ block: 'end' });
-      (p._turns = p._turns || []).push({ q: x.q, sel: x.sel, answer: x.answer });
-      const h = hist(D.meta.slug); h.push({ q: x.q, sel: x.sel, label: x.label, answer: x.answer, hits: (x.hits || []).map(t => ({ ...t, text: t.text.slice(0, 600) })), note: x.note }); save(D.meta.slug, h);
-    };
   }
-  // 다른 문항으로 넘어가면 이어 묻기 기록을 비운다
-  if ((ctx.label || '') !== ((p._ctx && p._ctx.label) || '') || (ctx.ctx || '') !== ((p._ctx && p._ctx.ctx) || '')) p._turns = [];
-  p.hidden = false; p._ctx = ctx; p._sel = ctx.sel || '';
-  showSel(p);
-  const ta = p.querySelector('textarea');
-  if (ctx.q) ta.value = ctx.q;
-  if (!matchMedia('(pointer:coarse)').matches || !p._sel) ta.focus();
+  p.hidden = false;
+  fill(D, p);
+  setCtx(p, ctx);
   return p;
+}
+
+// 상단 메뉴 「홍렌AI」 탭: 화면 전체를 쓰는 대화 페이지
+export function page(D, host, ctx = {}) {
+  style();
+  const p = document.getElementById('askp'); if (p) p.hidden = true;
+  host.classList.add('hrpage');
+  build(D, host, `<b>홍렌AI</b> ${sub(D)}<span class="tip">학습부 근거는 [번호]를 누르면 보여요 · 학습부에 없는 내용은 '학습부 외 보충'으로 표시</span>`);
+  setCtx(host, ctx);
+  return host;
 }

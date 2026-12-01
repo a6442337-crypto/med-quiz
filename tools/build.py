@@ -157,7 +157,7 @@ def ask_ver():
 
 
 def build_ask_assets():
-    """학습부에 묻기: 브라우저 모듈을 assets/로, Worker 대시보드용 한 파일 번들을 cloudflare/로"""
+    """홍렌AI: 브라우저 모듈을 assets/로, Worker 대시보드용 한 파일 번들을 cloudflare/로"""
     (R / 'assets').mkdir(exist_ok=True)
     core = (R / 'src/ask-core.js').read_text()
     (R / 'assets/ask-core.js').write_text(core)

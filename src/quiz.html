@@ -159,17 +159,17 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .tr details{border-top:1px solid var(--line);padding:12px 0}.tr summary{cursor:pointer;font-weight:700;font-size:15px}.tr summary small{color:var(--mute);font-weight:400}
 .tr .an{background:var(--varbg);border-radius:10px;padding:10px 14px;margin:8px 0}.tr .an b{color:var(--var);font-size:13px}.tr .an ul{margin:2px 0}.tr .cmp{font-size:12.5px;color:var(--mute);margin:4px 0 0 20px}
 footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5px;color:#6B4100;background:var(--warnbg);border-radius:12px}footer.miss summary{cursor:pointer}footer.miss ul{margin:4px 0 0;padding-left:18px}
-#askbtn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;padding:11px 18px;box-shadow:0 6px 20px rgba(30,94,235,.3)}body:has(.etop) #askbtn,body:has(.etop) #askp,body:has(.etop) #asksel{display:none}
+#askbtn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:999px;background:var(--pri);color:#fff;font-weight:700;padding:11px 18px;box-shadow:0 6px 20px rgba(30,94,235,.3)}body:has(.etop) #askbtn,body:has(.etop) #askp,body:has(.etop) #asksel,body.onai #askbtn,body.onai #askp{display:none}
 #asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style></head><body>
 <header class="gh"><div class="w">
  <div class="r1"><a class="logo" href="../" aria-label="홍렌의 서재 홈"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1E5EEB"/><path d="M8 8.5h5.2c1 0 1.8.8 1.8 1.8V20c0-.8-.7-1.4-1.5-1.4H8V8.5Zm12 0v10.1h-5.5c-.8 0-1.5.6-1.5 1.4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>홍렌의 서재</a><span class="crumb">/</span><b class="sn">__NAME__</b><span class="dd" id="dd"></span><a class="home" href="../">과목 바꾸기</a></div>
- <nav class="tabs" aria-label="메뉴"><a href="#study" data-v="study">문제 풀기</a><a href="#exam" data-v="exam">시험보기</a><a href="#note" data-v="note">마이노트</a><a href="#trend" data-v="trend" id="trtab">경향 분석</a>__PDF__</nav>
+ <nav class="tabs" aria-label="메뉴"><a href="#study" data-v="study">문제 풀기</a><a href="#exam" data-v="exam">시험보기</a><a href="#note" data-v="note">마이노트</a><a href="#trend" data-v="trend" id="trtab">경향 분석</a><a href="#ai" data-v="ai" id="aitab">홍렌AI</a>__PDF__</nav>
 </div></header>
 <div class="w subline">__SUB__</div>
 <main id="app"></main>
 __FOOT__
-<button id="askbtn" type="button" hidden>학습부에 묻기</button>
+<button id="askbtn" type="button" hidden>홍렌AI</button>
 <script id="data" type="application/json">__DATA__</script>
 <script>__GEN__</script>
 <script>
@@ -213,7 +213,7 @@ const right=(x,a)=>isS(x)?!!(a&&a.ok):a===x.a;
 const nS=D.q.filter(isS).length;
 /* 시험일 D-day */
 (()=>{if(!M.exam)return;const t=new Date();t.setHours(0,0,0,0);const d=Math.round((new Date(M.exam+'T00:00:00')-t)/864e5);const e=$('#dd');e.textContent=d>0?`D-${d}`:d===0?'D-day':'시험 끝';if(d<0)e.classList.add('past')})();
-if(!D.trends)$('#trtab').remove();
+if(!D.trends)$('#trtab').remove();if(!D.ask)$('#aitab').remove();
 /* 변형 문항의 연도 = 원본 문항의 연도 */
 const yrsOf=x=>x.v?((byId[x.base]||{}).y||[]):(x.y||[]);
 function pool(){let q=D.q.filter(x=>st.chs.has(x.ch));
@@ -236,11 +236,13 @@ const top0=()=>scrollTo(0,0);
 
 /* ── 화면 전환: 상단 탭(#study #exam #note #trend) ── */
 function setTabs(){document.querySelectorAll('.tabs [data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===view))}
-function render(){setTabs();({study,exam:examView,note:noteView,trend:trendView}[view]||study)()}
+function render(){setTabs();document.body.classList.toggle('onai',view==='ai');({study,exam:examView,note:noteView,trend:trendView,ai:aiView}[view]||study)()}
+/* 홍렌AI 탭: 큰 화면 대화 (assets/ask.js의 page) */
+function aiView(){if(!D.ask){view='study';return render()}app.innerHTML='<section id="aipage" aria-label="홍렌AI"><div class="small" style="padding:20px">불러오는 중…</div></section>';import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>{const el=$('#aipage');if(el)m.page(D,el)}).catch(e=>{app.innerHTML='<p class="small">불러오기 실패: '+esc(e.message)+'</p>'})}
 function home(){run=null;render()}
 function go(v){view=v;run=null;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();top0()}
 document.querySelectorAll('.tabs [data-v]').forEach(t=>t.onclick=e=>{e.preventDefault();const v=t.dataset.v;if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);view=v;run=null;render();top0()});
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend'].includes(v)){view=v;run=null;render();top0()}});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai'].includes(v)){view=v;run=null;render();top0()}});
 function startRun(q,opt={}){run={q,i:0,ans:{},sel:{},strk:{},...opt};if(run.exam){run.perm=run.perm||{};run.flags={};run.t0=Date.now();examShow()}else show();top0()}
 
 /* ── 문제 풀기 (설정) ── */
@@ -509,9 +511,9 @@ function trendsHtml(){const T=D.trends;if(!T)return'';
  <ul>${(x.points||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(x.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${x.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}<div class="cmp">연도 비교: ${esc(cmp(p))}</div></details>`}).join('')}</div>`}
 function trendView(){app.innerHTML=trendsHtml()||'<div class="empty">이 과목은 아직 경향 분석이 없어요.</div>'}
 
-view=(['study','exam','note','trend'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
+view=(['study','exam','note','trend','ai'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
 render();
-/* 학습부에 묻기: 색인이 있는 과목만 버튼 표시, 누를 때 ../assets/ask.js를 불러온다 */
+/* 홍렌AI: 색인이 있는 과목만 버튼 표시, 누를 때 ../assets/ask.js를 불러온다 */
 if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
  const askOpen=o=>import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>m.open(D,o)).catch(e=>alert('불러오기 실패: '+e.message));
  /* 지금 푸는 문항의 맥락(정답은 확인한 뒤에만) + 근거 강의 번호 */

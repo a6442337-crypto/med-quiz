@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""학습부 Q&A 색인 (사이트의 '학습부에 묻기'와 cloudflare/ask-worker.js가 쓴다)
+"""학습부 Q&A 색인 (사이트의 '홍렌AI'와 cloudflare/ask-worker.js가 쓴다)
 
   python3 tools/ask_index.py add <slug> --lec 1 --title 진료의사결정시스템 --prof 박건 --ver 검안 <본문.txt …>
       drive-mcp read_drive_file로 받은 학습부 본문(1부, 2부 … 순서대로)을 정리해
