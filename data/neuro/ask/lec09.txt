@@ -1,0 +1,1091 @@
+신경계학 – 김치호 교수님 9번
+신경계학 (중추신경계, 선천성질환) (2026/11/18)
+<검안사항>
+26검: p.2,7,9,11,12,14,15,19,20
+p.3: rhombencephalon에서 분화하는 뇌신경: CN(5~7) -> (5~12)
+Development of Central Nervous System
+1. 중추신경계 신경관형성
+1) 일차 신경관 형성 primary neurulation ➔ cerebrum, S2 segment 까지
+2) 이차 신경관 형성 secondary neurulation ➔ S2 segment 이하부터 film terminale까지
+2. 중추신경계 선천성질환의 원인
+3. 증상 발현 형태와 진단시 주의점
+1) 고정된 신경기능 장애
+2) 이상운동과 전간
+3) 진행성 신경기능장애
+4) 수술적 치료의 적응증
+4. 선천성 질환
+5. 기출문제
+시작하기 전
+pf) 오늘 할 내용 (선천성 중추신경계 기형)과 관련된 ‘오디세이’의 괴물이다. 뒤에 나오는 단안증, holoprosencephaly의 형태 중 하나.
+Development of Central Nervous System
+1. 중추신경계 신경관형성 (Neurulation) 21ま22ま23ま
+26검) 중추신경계의 neurulation은 크게 primary와 secondary로 나뉜다.
+1) Primary neurulation 26pま
+- cerebrum ~ S2 segment
+- gastrulation : Endoderm, Mesoderm, Ectoderm
+→ Ectoderm에서 nervous system, dermatologic system이 형성됨 21,22,23,25ま
+- organizer region → notochord → CNS
+pf) neural plate → neural fold → neural groove → (fusion) → neural tube가 되고 이 밑에 notochord가 있다. notochord에서 BMP-4를 억제하는 물질이 나와서 신경이 분화하게 된다.
+26검) 그저 개인적으로 넣어본 거라서 넘기셔도 됩니다. AI검색결과, BMP4(Bone Morphogenetic Protein 4)는, 외배엽 세포가 신경 조직으로 분화하는 것을 억제하는 역할을 하는 일종의 TGF-b입니다.
+pf) view를 좀 다르게 본 fusion 과정.
+읽으신 부분 (26: 노란색)
+pf) prosenephalon이 제대로 분화되지 않아서 eye cup이 두 개로 나눠지지 않으면 아까 본 단안증이 되는 것이다. 이런 건 좀 어렵지만 알아두면 좋을 것 같다.
+(해당 그림은 전체적으로 읽고 넘어가셨습니다.) 25Pま
+이 과정에서 이상이 생기면 치명적인 기형이나 질병이 생길 수가 있다.
+prosencephalon (CN1,2)
+mesencephalon (CN3,4)
+rhombencephalon (CN5~12)
+pf) 이렇게 뇌신경도 위치마다 분화되는 것이 다르다.
+pf) 계속 이런 뇌신경 관련된 것들이다~
+pf) neural tube가 만들어질 때 위치에 따라 아래쪽은 basal, 위쪽은 alar region.
+두 region이 3가지 layer로 나뉘는데 안쪽부터 ependymal, mantle, marginal layer다.
+pf) 척추 쪽에서는 anterior horn, posterior horn으로 나뉜다.
+posterior horn 쪽으로 감각이 들어오고, anterior horn 쪽으로 motor가 나온다.
+Alar plate → dorsal → posterior horn(epidermis 쪽)
+Basal plate → ventral → anterior horn
+앞or뒤, 등or배쪽, Alar or Basal 구별 25Pま
+이런 분화 가정이 있다
+pf) 위치마다 spinal cord, cerebellum, cerebral cortex 이런 식으로 zone이 나눠지는 그림이다.
+여기까지가 primary neurulation.
+2) Secondary neurulation (이차 신경관 형성)
+- S2 segment 이하부터 filum terminale까지의 과정 21P, 22Pま25Pま
+- Posterior neuropore closure 후
+pf) 꼬리쪽부터 시작되는 분화로, lumbar 보다 밑인 sacrum 2 segment에서 시작된다.
+caudal cell mass (CCM) → vacuolization → canalization → fuse with primary neural tube → filum terminale 25Pま26Pま
+pf) caudal cell mass가 뭉치면 긴 관을 형성한다. CCM 안이 비어지는 과정을 vacuolization (공포화)라고 하고, 길쭉해지면서 관을 형성하는 것이 canalization이다. 이게 primary neural tube와 합쳐지고 끝 쪽부터 retro하게 regression이 일어나면 filum terminale이 만들어진다. 이 과정에 이상이 있으면 기형이 발생할 수 있다.
+position of conus medullaris → L1~2
+위) Secondary Neurulation을 Chicken과 Mouse에서 단계별로 보여준 것
+아래) fusion 이후 regression, conus medullaris가 L1~2로 올라가는 과정. regression이 일어나면서 lumbar 밑에 쪽에 filum terminale가 보인다.
+pf) 왼쪽 사진: primary, secondary neurulation을 다른 그림으로 보는 것. 퍼져 있던 세포들 (mesenchymal cell)이 뭉치게 되는 것을 epithelialization 라고 한다. 이후엔 아까 말했던 condensation, vacuolization, canalization, regression을 거친다.
+오른쪽 사진: mesenchymal condensation을 이루고 cavity를 만든다.
+→ primary neurulation 부분과 fusion
+pf) caudal cell mass나 caudal eminence나 거의 같은 말이라고 생각하면 된다. 이런 식으로 primary와 secondary가 합쳐져 spinal cord를 만든다.
+(앞에 했던 것의 반복) 합쳐지고, regression 되면서 conus medullaris, filum terminale 형성
+신경계의 발달 (요약) 18Pま 21, 22pま
+카네기 발생기
+배란 후 경과 일
+발달 단계
+기형
+8
+18
+Neural plate
+Craniorachischisis
+9
+20
+Neural fold
+Craniorachischisis
+10
+22
+Folds begin to form tube
+Craniorachischisis
+11
+24
+Anterior neuropore closure
+Anencephaly
+12
+26
+Posterior neuropore closure
+myelomeningocele
+13-23
+28-56
+Secondary neurulation
+Lipomyelomeningocele,
+occult spinal dysraphism
+(spinal cord 쪽에 문제)
+26검) 배란 후 날짜에 따른 신경 발달의 과정이다. 카네기 발생기 12까지가 primary neurulation이고, 그 이후가 secondary neurulation이다.
+primary가 잘못되는 경우는 craniorachischisis: 선천적인 두개척추파열 (머리척추갈림증)이 생길 수 있다. 뇌와 척수가 모두 열려서 가장 심각한 상태의 신경관 결손이며 초창기에 생기기 때문에 더 심각하다. 그 외에 anencephaly, myelomeningocele가 생길 수 있다. 25ま26Pま
+secondary가 잘못되면 LMMC가 생길 수 있다.
+secondary neurulation은 primary보단 증상이 덜하다 21ま25ま
+fold가 tube로 형성되는 단계까지의 이상 - Craniorachischisis : 대부분 유산, 사산 (뇌와 척추가 열려버림, 초창기에 생겨서 더 심각)
+Anencephaly : 무뇌증, 거의 살아서 나오기 힘들다 (myelomeningocele부터 소극적인 치료가 가능하다.)
+2. 중추신경계 선천성질환의 원인
+ Congenital dermal sinus
+pf) spine 쪽의 secondary neurulation 관련된 것이다.
+: 피부 외배엽과 신경계 외배엽의 불완전 분리
+: lumbosacral lipoma와 흔하게 연관
+: dermoid/epidemoid cyst 및 spinal cord tethering 동반
+오른쪽) 이런 식으로 tract이 제대로 닫히지 않아 남아있는 것. 그 사이로 지방 조직이 형성돼서 겉으로는 잘 안보이는 기형이 생길 수 있다.
+ Secondary neurulation 및 발생 이상 18Pま
+: caudal cell mass → vesicle → fusion → secondary neural canal → fuse with primary neural tube
+→ regression of Secondary neural tube, → filum terminale
+: Thickened filum terminale - filum terminale가 두꺼워진다.
+: lumbosacral lipoma – lipoma가 생길 수 있다.
+: caudal regression syndrome – 이렇게 부르기도 한다.
+ 신경세포 증식, 분화, 이주 과정
+pf) 증식/분화/이주 과정에 이상이 생기면 cortex에 주름 (gyrus)이 없는 agyria가 생길 수 있다.
+: Brain neuronal migration
+: Germinal matrix 생성 분화 → radial glial cell을 따라 이주 → 피질의 각 층을 형성
+: 이주 장애 heterotopic position → cerebral cortex 형성 부전 (cortical dysplasia, agyria)
+ 신경계 구획화 과정
+: one canal → flexure → vesicle → bilateral vesicle → bilateral hemisphere
+: holoprosencephaly (hemisphere를 만들어주는 fissure가 안 만들어져 brain이 하나만 만들어진 것)
+pf) 구획화 과정에 이상이 생기면 아까 본 holoprosencephaly같은 cyclopia가 생길 수 있다.
+ Cerebrovascular development
+: Arteriovenous malformation
+: Vein of Galen
+: Hydroencephlay
+pf) vein of Galen 이상 시 심한 hydroencephaly가 생길 수 있고, 사진처럼 수두무뇌증이 생길 수 있다.
+ CSF production and absorption CSF circulation이 막히거나 문제가 생겼을 때
+: intraventricular vessels development → choroid plexus → CSF
+: ventricle → subarachnoid space → venous system
+: Hydrocephalus(수두증) - 흔하게 발생
+: arachnoid cyst : subarachnoid space 소통 불량 구획 형성 및 확장
+환자에 따라 예후가 다름
+pf) hydrocephalus나 arachonoid cyst가 생길 수 있다.
+3. 증상 발현 형태와 진단 시 주의점 20,22,23Pま
+1) 고정된 신경기능 장애 19ま
+: 신경조직의 비정상적 형성, 괴사 등으로 인한 인지, 언어, 감각, 운동 등의 고정된 신경 기능 장애
+: 증상에 의하여 2차적인 손상 (운동 마비에 의한 인대와 근육의 구축, 신경인성 방광에 의한 신장 손상 등) 때문에 비신경계 장기에 영향
+: 신경계 병변은 진행하지 않고 신경학적 결손으로 고정되어 조기진단이 예후에 큰 영향을 미치지는 않는다.
+26검) 증상 발현 형태에 따라 고정된 신경기능장애와 진행되는 신경기능장애로 나눠볼 수 있다. 고정된 상태인 경우, 조기 진단하는 것이 예후에 큰 영향이 없다.
+ 증상이 더 심한 경우 21,22,23ま,23Pま
+① 병변이 발생 과정 초기에 생기는 경우
+② 염색체 이상이나 자궁 내 감염이 동반된 경우
+③ 병변이 일차적으로 신경 실질에 발생하는 경우
+④ 병변이 광범위한 경우
+2) 이상운동과 전간 (간질) pf) 경련 파트 교수님께서 말씀하실 거예요.
+Neuronal migration disorder, Brain lipoma, Sturge Weber syndrome, Cerebrovascular disorder, Mirror movement (neural circuit), Congenital brain tumor
+3) 진행성 신경기능장애 ➔ 수술의 적응증 (악화될 가능성이 있는 것들)
+: 신경조직의 압박, 두개강내압항진, 신경계 국소 혈류의 점차적 감소, 신경조직의 견인, 감염, 화학적 염증, 종양조직의 침윤 등에 의해 신경 기능이 점차 악화됨
+: 수술적 치료의 적응증
+: Hydrocephalus, Dandy-Walker, Chiari, arachnoid cyst, Vascular malformation, Congenital tumor, Myelomeningocele, Lipomyelomeningocele, Tethered cord syndrome, Congenital dermal sinus, Perineurentic cyst
+pf) 이런게 있을 수 있습니다~
+4. 선천성 질환
+1) Callosal dysgenesis
+양쪽 뇌를 연결해 주는 가운데 부분의
+corpus callosum이 agenesis
+2) Lipoma
+분화 과정에서 mesoderm이 끼어들어 비정상적인 lipoma 조직 형성.
+pf) lipoma가 있을 수도 있구요.
+3) Dandy walker 기형 19,20Pま,21(주)ま,22,23ま25Pま26Pま
+cystic formation
+cerebellar vermis가 제대로 형성되지 않아 4th ventricle이 과도하게 확장되는 사진이 특징적.
+cerebellum이 안 보이고
+ventricle만 보임↓
+4th ventricle이 기형적으로 큼
+심하게 수두증이 동반되기도 한다. 4번째 뇌실이 커져있고 Cerebellum 이 거의 보이지 않는다.↑
+(1) Dandy walker 특징 3가지 王ま25ま
+① 제 4 뇌실의 낭종성 확장
+② 소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+③ 소뇌 천막 및 주위 정맥동의 상방 전위
+3) Holoprosencephaly
+: interhemisphere가 없음 → 좌뇌 우뇌 구분 X
+신경학적 증상을 일으킬 수 있다.
+전뇌가 하나로 발달 돼버리는 것.
+4) Microcephaly (소뇌증) 21,22Pま
+: 브라질 등 남미에서 모기를 매개로 임산부가 지카 바이러스에 감염되었을 때 아이가 소두증에 걸릴 수 있다. 머리뼈가 제대로 발달이 안돼 뇌 발달장애가 생길 수 있다. (ex. 기능/인식 장애, gray matter 이상)
+26검) 그러므로 임산부는 여행갈 때 주의해야 한다.
+5) Heterotopic gray matter
+: gray matter가 있어야 할 위치에 white matter가 있는 경우. 뇌 26검) gray matter의 이상이다.
+6) Pachygyria-polymicrogyria
+: cell 이동이 제대로 되지 않아 gyrus 안에 gyrus가 생김
+7) Schizencephaly : 대뇌 반구에 비정상적인 틈이나 갈라짐이 존재
+8) Hemimegalencephaly : 한쪽 brain이 크거나 atrophy, 얼굴도 한쪽만 성장하는 기형을 보임.
+26pf) 한쪽만 이렇게 자라는 것도 있다.
+9) Neurofibromatosis type 1,2
+: 17번 염색체 NF1 유전자의 돌연변이 -> neurofibromin 형성 -> 세포의 성장과 증식 조절이 안 돼서 과다하게 증식하는, 겉으로 보기에도 안 좋아 보이는 기형이 동반된다. (좌: type 1. 우: type 2)
+10) Von Hippel Lindau: vascular malformation
+- VHL 유전자 돌연변이
+혈관 신생과 세포 증식 물질이 과하게 생겨 혈관성 문제가 잘 생기는 종양. hemangio-blastoma.
+11) Tuberous sclerosis complex
+: TSC1, TSC2 유전자 돌연변이 -> mTOR pathway 과도하게 활성
+: 뇌전증 발생 가능, 결절이 보이는게 특징적이다.
+mass형성
+12) Sturge-Weber Syndrome
+atrophy
+pf) 특징적인 신드롬이라 이런 상태를 보이면 진단 가능하다. (어떤 증상인진 안 읽으셨습니다.)
+13) Arachnoid cysts (거미막 낭종) 21,22Pま
+CSF 생성이나 흡수에 이상이 생겼을 때, 심하지 않으면 무증상인 경우가 많다. 심할 경우, 증상을 일으킬 수 있어서 그럴 땐 수술의 적응증이 될 수 있다.
+brain 휑하다
+14) Brain Congenital dysraphism (머리 유합 부전) (dysraphism : neural tube 제대로 닫히지 않은 것)
+occult와 open의 차이 -> 피부가 덮냐 (occult) 덮지 않냐 (open) 의 차이
+- Open cranial dysraphism 25Pま25ま ➔ 겉으로도 보이고 심한 정도
+Anencephaly
+Encephalocele
+Meningoencephalocele
+Encephlaocystocele
+- Occult cranial dysraphism ➔ 겉으로 잘 안 보이고 잠재적임
+Cranial congenital dermal sinus
+(1) structure 에 따른 구분 21,22Pま 26p) 알아두면 도움이 될 것 같아요
+Meningocele: CSF 탈출
+Encephalocele: Brain 탈출
+Meningoencephalocele: CSF + Brain 탈출
+Encephalocystocele: Brain + ventricle 탈출
+Encephalocystomeningocele: CSF + Brain + Ventricle 26검) 전체적으로 다 탈출한 경우
+(2) location 에 따른 분류 26p) 이런 것까지 알 필요 없어요
+머리 뒤쪽에 venous sinus 가 모이는 부위인 torcular를 기준으로 위- supratorcular 아래- infratorcular
+앞쪽은 frontal, sincipital, nasofrontal 등으로 나눠진다.
+26p) 구분해서 보기 쉬운 모식도
+15) Meningoencephalocele
+CSF+brain이 같이 탈출해 겉으로 보기에도 심해서 제거가 필요해 보인다.
+16) Meningocele
+잘라내고 덮기만 하면 돼서 수술 간단, 진단이 중요하다. / CSF만 나왔기 때문!
+*encephalocele은 크게 절개해서 brain을 넣어줘야 하기 때문에 수술이 더 어려움
+17) Spine Congenital dysraphism (척수 유합 부전) post. neuropore가 안 닫혀서 문제
+: Open spinal dysraphism 25Pま25ま → 피부가 open되어 있음
+Myelomeningocele – brain과 거의 연결되는 부분. 척수와 뇌수막이 탈출하여 바깥에서 보임 빨리 수술해줘야 됨
+: Occult spinal dysraphism → 피부가 closed되어 있음.
+Lumbosacral lipoma, Lipomyelomeningocele (LMMC), Myelocystocele
+Thick filum terminale, Diastematomyelia, Congenital dermal sinus etc
+18) Chiari Malformation 21Pま,22,23,25ま26Pま
+vermis가 탈출해서
+foramen magnum을 막음↓
+선 : foramen magnum
+그 아래로 vermis 탈출
+↓
+CSF가 순환이 안돼서
+:syringomyelia가 생김
+pf) cerebellum이 depression 되면서 syrings가 생겨 증상이 발생하면 감압수술이 필요할 수 있다.
+(1) 정의: 후두대공 (Foramen magnum)쪽에 cerebellar vermis 탈출 → 후두대공이 막혀 CSF 순환이 안 됨 → 이차적 hydrocephalus 발생 가능 (spinal cord 압박-수술/ syringomyelia(척수공동증) 동반 많음)
+(2) 수술
+26검) craniectomy가 필요할 수도 있는 상태이다.
+동영상: spinal cord 와 cerebellum이 눌릴 수 있다 -> 신경 부분의 감압이 목표
+19) Lipomyelomeningocele(지방척수수막류, LMMC) 26Pま
+26) 교수님이 직접 Ai 돌린 이미지라고 합니다.
+LMMC와 myelomeningocele의 구분이 필요하다.
+LMMC는 피부로 닫혀 있고 (occult spinal dysraphism), 피하지방과 신경이 연결된 채 뒤쪽으로 탈출이 되어 있다. (신경과 지방이 섞여 있다) 이런 경우 cord가 꼬여서 tension이 굉장히 높아 성장하면서 증상이 생길 수 있다. (Tethered cord syndrome과 긴밀히 연결됨)
+lumbosacral lipoma 처럼 secondary neurulation에 이상이 있을 때 생김
+26) 수술 영상 (강의안 61p)– lipoma를 박리해서 dura를 넓혀주고 풀어준다.
+20) Dermal cutaneous sinus tract 20ま
+: ectoderm에서 피부 외배엽과 신경계 외배엽 분리가 안된 것
+: dermal sinus의 track이 skin과 연결되어 있다. 통로가 생기고 안쪽으로 피부 조직이 자란다.
+26초) 이름만 읽고 넘어가셨습니다.
+21) Myelomeningocele 21,22,23,25Pま26Pま (26p: 아까 사진과 구별해서 보면 좋을 것 같습니다)
+LMMC와 차이점: MMC는 primary neurulation 이상, 피부가 없다 (open 형)
+: 신경관이 제대로 닫히지 않아서 생긴 기형으로 키아리 2형, 수두증과 많이 연관된다.
+: caudal 쪽에 neural tube가 closing이 되지 않아 flat하게 펴져있는 모습을 관찰할 수 있다
+: 상대적으로 흔함 -> P : 요즘은 수술 많이 안함. 엽산섭취와 산전 진찰로 많이 줄어듦
+pf) 이런식으로 탈출된 것을 볼 수 있다.
+(1) 수술적 치료 - 동영상 (슬라이드 72p)
+pf) 열린 곳에서 튀어나온 부분을 제거하고 dura mater 닫아주는 수술을 한다.
+(사진 언급x)
+위 슬라이드 언급X
+22) Type 1 CRS
+23) Anterior sacral meningocele 26p) 이런식으로 sacral 쪽으로 meningocele이 생길 수도 있다.
+24) Split notocord syndrome conus
+medullaris가 밑으로 당겨져 있음. filum terminale 잘라주는 수술
+notochord가 분리된 기형으로 임상에서 이런 환자를 볼 일은 거의 없다.
+25) Diastematomyelia (척수이분증)
+척수 자체가 절반으로 나눠지는 이상
+희귀하다
+26) Hemivertebrae:
+Vertebra body 기형. 모양이 외견상으로도 이상해 균형 장애가 생길 수 있다.
+27) Thoracic dextroscoliosis
+body 자체가 발달이 제대로 안 된 것.
+28) Dorsal spinal meningocele 26초) 이름만 읽고 넘어가셨습니다.
+29) Tethered cord syndrome (종사 비후) 20ま, 25Pま, 26Pま
+: conus medullaris가 L1-2에 있어야 되는데 그것보다 더 아래에 있을 때 23Pま
+- secondary neurulation에서 regression이 제대로 안 된 경우, 일부 조직이 filum terminale랑 연결되면서 지방종이 형성되고 척수가 묶이게 된다. 환자들이 성장하면서 심한 통증 등 신경학적 이상이 생길 수 있기 때문에 수술로 풀어줘야 한다.
+26검) LMMC와 연관이 있을 수 있고, cord자체에 tension이 가해져 있다.
+: 수술 시에는 신경 모니터링하면서 두꺼워진 filum terminale 절제, 유착되는 조직을 풀어주는 치료가 필요
+(수술영상 슬라이드 84p)
+- 유착 조직으로 판단되는 곳을 박리, coagulation 해서 절개해가지고 신경을 free하게 해줌
+신경 자체를 절개해버릴 수도 있기 때문에 조심해서 수술해야 됨
+30) Craniosynostosis (두개골 조기 유합증) 25Pま
+머리 suture들이 비정상적으로 닫히면서 여러 특징적인 두개골 발달 이상이 보일 수 있다.
+왼쪽 그림)
+- sagittal suture 조기유합 - 장두증
+- coronal suture 편측 조기유합 - 사두증
+- coronal suture 양측 조기유합 - 단두증
+- metopic suture 조기유합 - 삼각두
+- lambdoid suture 편측 조기유합 - 후사두증
+26검) sagittal, coronal, lambdoid suture 정도 읽어주셨고, 왼쪽 사진에서 ‘그림 보고 이름 정도만 좀 알고 있으면 되지 않을까 싶고요’라고 말씀하셨습니다. 윗 설명은 작년에도 있는 설명으로, 교수님께서 metopic이나 장두증과 같은 이름을 언급하지 않으셨지만, 일단 남겨두었습니다.
+25초) 왼쪽 그림 case별로 suture 이름과 위치, 병명 알아두셔야 할 것 같습니다
+아래 수술 방법은 학생 수준에서 굳이 알 필요 없다.
+기출 문제
+112
+다음 중 중추신경계의 선천성 기형의 발생과정에 대한 설명 중 옳은 것을 고르세요.
+① 신경계는 중배엽에서 분화되며, 피부외배엽의 분리가 실패하면 선천성 피부동이 발생할 수 있다.
+② 신경계 정중선 유합 부전이 발생하게되면 무뇌증이나 척수수막류가 발생할 수 있다.
+③ 척추 정중선 유합부전증이 머리 쪽에서 발생하면 척수수막류가 발생한다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 불량하다.
+⑤ 이차 신경배형성으로 발생하는 종사 비후 (thick filum terminale)와 같은 기형은 일차 신경배 형성으로 발생하는 기형에 비하여 수술적인 치료가 어렵고, 예후도 훨씬 불량하다.
+(정답률 99%)
+새로 들어오신 교수님인데 주창일 교수님 야마를 완벽하게 타주셨습니다.
+1. 신경계는 외배엽에서 분화됩니다.
+2. 맞는 선지
+3. 척추 정중선 유합부전증이 머리 쪽에서 발생하면 뇌류가 발생합니다.
+4. 측부의 병소에서 예후가 좋습니다.
+5. 이차 신경배형성으로 발생하는 시형은 일차 신경배형성으로 발생하는 기형보다 수술적인 치료가 쉽고 예후도 좋습니다.
+Development of Central Nervous System
+1. 중추신경계 신경관형성 21ま22ま
+신경관 형성은 primary, secondary 2가지로 나뉜다.
+1) Primary neurulation (일차 신경관 형성)
+- cerebrum ~ S2 segment 까지 발생
+신경계학 (중추신경계, 선천성 질환) (2020/11/11)
+- gastrulation : Endoderm, Mesoderm, Ectoderm 세 가지 층이 만들어지는 과정
+→ Ectoderm에서 nervous system, dermatologic system이 형성됨 21,22,23,25Pま
+∴ nervous system과 dermatologic system은 밀접한 관계가 있다.
+→ 신경과 피부는 동반된 질환이 많다.
+- norganizer region → notochord → CNS : notochord가 신경계 분화를 촉진시키는 역할을 함
+- neural plate → neural fold → neural groove → neural tube → 세 개의 층이 발생
+neural plate가 fold를 이루고 groove가 되어 tube를 형성하는 과정
+- veterbral column을 형성하는 notochord 존재
+2) Secondary neurulation (이차 신경관 형성)
+- S2 segment 이하부터 filum terminale까지의 과정 21P, 22Pま25Pま
+- Anterior, Posterior neuropore closure 이후
+caudal cell mass → vacuolization(공포 형성) → canalization (tube 형성) → fuse with primary neural tube → regression 하며 filum terminale 형성 25Pま (conus medullaris가 L1~2에서 멈춤, 그 아래는 filum terminale)
+다음과 같은 과정으로 primary tube 와 fusion 되면서 신경관이 형성
+위) Secondary Neurulation을 Chicken과 Mouse에서 단계별로 보여준 것
+아래) fusion 이후 regression, conus medullaris가 L1~2로 올라가는 과정
+- 이 과정에서 이상이 생기면 여러 가지 기형이 생길 수 있다.
+→ position of conus medullaris : L1-2 21,22,23Pま
+- vertebral body와 척수의 성장속도가 다름
+➔ vertebral body의 성장속도가 빠르고, nerve system의 성장속도가 느리기 때문에
+conus medullary가 아래쪽에 있다가 상대적 위로 올라가게 되어 L1,2에 위치한다!
+* conus medullaris의 위치가 L1-2보다 아래에 있다면 문제가 생긴다.
+→ Conus medullaris의 위치는 임상적으로 굉장히 중요함 (heterocord syndrome의 진단 기준이 됨)
+선천성기형의 판단에 매우 중요한 기준
+MRI상 기형을 확인할 때, conus medullaris의 위치와 filum terminale의 두께와 형태를 확인한다.
+태어날때 L1,2로 정상적이게 위치해야 하겠죠? 라고 언급하셨습니다
+뒤에 기출에 보시면 태어날때 conus medullaris가 L1,2에 위치한다라는 선지를 틀렸다고 하였는데, 교수님의 말씀 기준으로 맞은 선지가 될 것 같습니다. 해부학때 배운 바완 다르지만 교수님 말씀 기준으로 적어놓도록 하겠습니다.
+*작년 학습부 설명 : 보통 이보다 더 낮은데 위치하면 자라면서 nerve root의 traction을 일으켜 하지 근력 저하 및 대소변 장애 등의 신경학적 증상을 일으킴(아래 그림 C는 태어났을 때 conus medullaris가 L3~4정도에 위치하다가 L1~L2까지 자리 잡는 것을 볼 수 있습니다.)
+23검) ththered cord syndrome같은 경우 conus medullaris가 아래쪽으로 내려와 있고, filum terminal이 두꺼워져 있어 형태를 보고 선천성 기형을 진단 할 수 있다.
+epithelialization - mesenchymal cell들이 뭉치는 과정
+→ caudal eminence, caudal mass 형성 (vacuolization, canalization)
+→ primary neurulation 부분과 fusion
+(앞에 했던 것의 반복) 합쳐지고, regression 되면서 conus medullaris, filum terminale 형성
+신경계의 발달 (요약) 18Pま 21, 22pま
+카네기 발생기
+배란 후 경과 일
+발달 단계
+기형
+8
+18
+Neural plate
+Craniorachischisis
+9
+20
+Neural fold
+Craniorachischisis
+10
+22
+Folds begin to form tube
+Craniorachischisis
+11
+24
+Anterior neuropore closure
+Anencephaly
+12
+26
+Posterior neuropore closure
+myelomeningocele
+13-23
+28-56
+Secondary neurulation
+Lipomyelomeningocele,
+occult spinal dysraphism
+(spinal cord 쪽에 문제)
+neural tube은 앞부터 닫힌다.
+secondary neuraltion은 primary보단 증상이 덜하다 21ま
+myelomeningocele은 흔한데, 심하면 신경이 보일 수 있다. 응급수술 해야 한다.
+해당표 내용은 과거 기출에 출제된 내용으로, 암기해 주세요
+fold가 tube로 형성되는 단계까지의 이상 - Craniorachischisis : 대부분 유산, 사산 (뇌와 척추가 열려버림)
+posterior neuropore closure과 secondary neurulation만 치료 가능
+Anencephaly : 무뇌증, 거의 살아서 나오기 힘들다
+(myelomeningocele부터 소극적인 치료가 가능하다.)
+* 카네기 발생기와 배란 후 경과 일에 대해서는 언급하시지 않으셨습니다.
+myelomeningocele : 흔히 볼 수 있음
+occult spinal dysraphism : closure되지 않아 CNS가 exposure되는 것
+- 요즘엔 산전 진단이 잘 되어 있고 산모들에게 vit B12섭취를 시키기 때문에 보기 드물다.
+1) anterior neuropore closure (배란 후 24일 경과) :
+2) posterior neuropore closure (배란 후 26일 경과) :
+답 :
+1) anencephaly
+2) myelomeningocele
+33
+신경관 형성시기의 이상으로 인한 질병으로 옳은 것은?
+① 뇌량이형성증
+② 공뇌증
+③ 통앞뇌증(holoencephaly)
+④ 척수수막류 (myelomeningocele)
+⑤ 뇌이랑없음증(lissencephaly)
+답 : ④
+86
+중추신경계 발달 단계와 이와 관련된 기형을 알맞게 짝지은 것은? (보기 미복원)
+가. Anterior neuropore closure - Anencephaly
+나. Posterior neuropore closure - meningocele
+다. 2ndary neurulation - Lipomyelomeningocele
+라. primary neurulation - thickened filum terminale
+답 : 가, 나, 다 -> 20검안 수정 가,다
+46
+Anterior neuropore closure 장애로 발생하는 질환은?
+답 : Anencephaly
+47
+Posterior neuropore closure 장애로 발생하는 질환?
+답 : Myelomeningocele
+17
+신경계 발생과정과 기형 발생에 대한 설명중 옳은 조합은?
+가) 신경계는 외배엽에서 발생한다.
+나) 1차 neurulation은 cerebreum에서 s2분절까지 발생하며 S2 이하부위는 2차 neurulation 과정에서 만들어진다.
+다) 태어날 때 conus medullaris 위치는 L1-L2 부위가 정상적이다.
+라) filum terminale 는 1차 neurulation때 만들어지는 구조물이다.
+1) 가,나,다 2) 가,다 3) 나, 라 4) 라 5) 가,나,다,라
+[정답] 없음(가,나만 정답) ->20수정 가,나,다 로 1번 → 21 가,나 또는 가,나,다
+[풀이]
+가) 옳은 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum, S2 segment 까지16王Pま
+: 낭배 형성에 의하여 외배엽(ectoderm: nervous system, dermatologic system), 중배엽(mesoderm), 내배엽
+(endoderm) 형성
+: 외배엽에서 신경계와 피부발생 -> 신생아에서 신경학적 질환에는 피부질환이 동반 흔함
+피부 질환은 신경학적 질환을 의심
+나) 옳은 보기 라) 틀린 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum => S2 segment 까지
+2) 이차 신경관 형성 Secondary neurulation : S2 segment => filum terminale까지 <- (라)보기
+다) 틀린 보기 -> 20년도 맞는보기
+Conus Medullaris 위치를 수업시간에 강조하셨습니다. L1-L2 반드시 기억하라고.. 근데 이 위치는 성인에서의 위치이고,..문제에서 정확히 태어났을 때 위치를 물었습니다. 태어났을 때 위치는 다음장의 그림상 L3-L4입니다. 학습부상에서도 L1-L2는 “자리잡은 위치“ 즉 의미상 최종적 위치만을 언급하고 있고 태생기와 관련된 text는 없었는데 그림은 있었습니다.
+20년도) 태어날때 L!,2에 위치한다고 언급하셨습니다.
+21년도) 구체적으로 얘기하지 않고 성장하면서 올라간다라고만 하셨기에 작년 수업이 맞는지 이번해 수업이 맞는지 알 수 없습니다.
+16p마 position of conus medullary L1-2 (conus medullaris가 위로 올라가면서 자리잡는 위치, 반드시 기억) 학습부에 　A B C D 그림만 실려있는데 시기별로 cornus medullars 의 위치변화를 나타냅니다.
+A) 8 weeks gestation B) 24 weeks gestation C) Newbron D) Adulthood
+라) 틀린 보기
+Filum terminale는 2차신경관형성(secondary nerulation)시 형성되는 구조입니다.
+16년 주관식 대비
+1) 신경관 형성 과정에 관한 것이다. 아래 빈 칸을 채우시오
+~부터
+~까지
+Primary neurulation
+(가)
+(나)
+Secondary neurulation
+(다)
+(라)
+2) 성인에서의 conus medullaris level 은 ?
+************답
+1)
+가 : cerebrum 나 : S2
+다 : S2 라 : filum terminale
+2) L1 ~L2
+18
+신경계 발달 과정의 이상에 대한 설명 중 옳은 것은?
+가)anterior neruopore closing에 문제가 생기면 anecephaly가 발생한다.
+나)posterior neruopore closing에 문제가 생기면 myelomeningocele이 발생한다.
+다)secondary neurulation에 문제가 생기면 lipomyelomeningocele이 발생할 수 있다.
+라)secondary neurulation에 문제가 생기면 두부에서 척추까지 신경계 전반에 걸친 기형이 발생하게 된다.
+1) 가,나,다 2) 가,다 3) 나, 라 4) 라 5) 가,나,다,라
+[정답] : 1번
+[풀이]
+1. 중추신경계 신경관형성
+1) 일차 신경관 형성 Primary neurulation ➔ cerebrum~ S2 segment 까지
+2) 이차 신경관 형성 Secondary neurulation ➔ S2 segment 이하부터 filum terminale까지
+113
+선천성 신경계 기형 질환에서 소뇌가 후두대공을 통하여 경추 쪽으로 탈출된 현상을 말하는 질환으로 심한 경우 제４뇌실까지 탈출될 수 있다. 이러한 병변을 무엇이라고 하는가요？
+답: Chiari malformation of Arnold-chiari malformation or 아놀드키아리 기형
+왕마입니다. 관련 이론에 Chiari malformation 이론 첨부할테니 스펠링 완벽하게 외워두세요.
+18) Chiari Malformation 21Pま,22ま25Pま
+(1) 정의
+vermis가 탈출해서
+foramen magnum을 막음↓
+선 : foramen magnum
+그 아래로 vermis 탈출
+↓
+CSF가 순환이 안돼서
+syringomyelia가 생김
+: Foramen magnum쪽에 cerebellar vermis가 탈출 → Foramen magnum이 막혀 CSF circulation이 안 됨
+→ 2차적으로 hydrocephalus가 생길 수 있다. (spinal cord 압박-수술/ syringomyelia(척수공동증) 동반된 경우 많음)
+type에 따라 예후가 다르다
+(2) 수술
+spinal cord 와 cerebellum이 눌릴 수 있다.
+cranio-occiptial junction 쪽으로 뒤를 열어서 craniectomy 나 laminectomy 시행
+brain 뒤쪽을 누르고 있는 밴드를 잘라만 줘도 CSF circulation 되는 경우도 있다.
+-> 신경 부분의 감압이 목표
+심한 경우, dura 열고 tonsil도 자르며 CSF circulation이 되도록 수술한다. (초음파로 확인)
+1. Foramen magnum decompression,
+2. duroplasty,
+3. tonsil 절개
+요즘은 초음파로 간단히 해결.
+1. 제4뇌실의 낭종성 확장
+2. 소뇌 충부의 무형성이나 형성 저하증
+3. 소뇌 천막 및 주위 정맥동의 상방 전위
+4. 소뇌 편도가 대후두공을 통해 하방으로 전위
+① 1, 2
+② 1, 2, 3
+③ 1, 3, 4
+④ 2, 3, 4
+⑤ 3, 4
+(정답률 99%)
+Dandy-Walker anomaly의 특징
+1. 제4뇌실의 낭종성 확장
+2. 소뇌 충부의 무형성이나 형성 저하증
+3. 소뇌 천막 및 주위 정맥동의 상방 전위
+3) Dandy walker 기형 19Pま,20Pま,21(주)ま,22,25Pま
+cystic formation
+4th ventricle이 커져있고, Atrophy된 cerebellum 소견
+vermis가 거의 없거나 살짝 보일 정도로 눌리면서 tentorium과 같은 뇌 후방의 구조물들을 위로 올림
+cerebellum이 안 보이고
+ventricle만 보임↓
+4th ventricle이 기형적으로 큼
+4번째 뇌실이 커져있고 Cerebellum 이 거의 보이지 않는다.↑
+25) 특징적인 사진 기억
+(1) 특징 3가지 21,22Pま 무조건 암기!
+① 제 4 뇌실의 낭종성 확장
+② 소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+③ 소뇌 천막 및 주위 정맥동의 상방 전위
+(2) 수술(증상만 완화 해줌. 소뇌 기능 x. CSF 줄여서 증상 호전 시킴)
+: Ventriculoperitoneal shunt, cystoperitoneal shunt, endoscopic 3rd ventriculotomy
+➔ shunt 수술로 hydrocephalus를 교정 - drainage를 통해 ICP를 낮춤
+<08 기출>
+73. Dandy-walker anomaly 에 대한 정의에 대하여 설명하시오.
+[정답] : 제 4 뇌실의 낭종성 확장
+소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+소뇌 천막 및 주위 정맥동의 상방 전위
+<23기출>
+27
+다음 중 수정란에서 신경계가 발달하는 과정에서 중추신경계의 선천성 기형에 대한 예후를 설명한 내용 중에서 옳은 것을 고르시오
+① 병소의 크기가 크거나 재태 기간 중 진행성 병소의 경우 예후가 양호하다
+② 조기에 진단된 경우일수록 예후가 양호하다
+③ 염색체 이상, 자궁 내 감염, 다른 장기 중요 기형이 동반된 경우에는 예후가 불량하다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 불량하다
+답: ③
+자비로우신 교수님께서 꽤나 많은 문제를 베푸셨습니다. 무조건 외우고 들어가시길,, 권합니다.
+① 병소의 크기가 크거나 재태 기간 중 진행성 병소의 경우 예후가 불량합니다.
+② 조기에 진단된 경우일수록 예후가 불량합니다.
++ 해설자 개인의 사고: 보통 다른 경우에서는 잠복되어있다가 후기에 발견되는 것보다 조기 진단이 예후가 좋습니다. 그 이유는 치료나 예방을 빨리 할 수 있기 때문인데 사실 선천성 기형은 치료나 예방이 마땅히 없기 때문에 그렇지 않을까 생각했습니다.
+또한 ‘조기’의 뜻을 <조기에 발견 vs 숨어있다가 나중에 발견> 이것이 아니라 <초기 vs 후기>라고 생각하는 편이 나은 것 같습니다. 초기에 생기면 이른 시기에 발견하게 되고 이 병변은 예후가 불량할 확률이 높을 것 같습니다.. 예.. 아무래도 선천성 기형은 이제 발생하는 과정이라 숨을 곳이 없으니까요.. 학습부에 아직 애매하게 적혀있어 사담을 풀었습니다..
+④ 중앙부 병소보다 측부의 병소에서 예후가 양호합니다.
+ 선천성 기형의 증상이 더 심한 경우 21ま,22ま,23Pま
+P : 상식적으로 이해할 수 있을거예요~
+① 병변이 발생 과정 초기에 생기는 경우 (3 vesicle 발생과정에서 발생하면 더 큰 damage)
+② 염색체 이상이나 자궁 내 감염이 동반된 경우 (대표적인 것이 지카 바이러스 감염으로 인한 소두증)
+③ 병변이 일차적으로 신경 실질에 발생하는 경우 (white matter보다 gray matter에서 문제가 크다.)
+④ 병변이 광범위한 경우
++ 조기에 진단될수록 예후가 불량하다
+/ 강의안에는 조기진단이 예후에 영향을 미치지 않는다고 하였고, 교수님도 이를 강조하는 듯이 말씀하셨으나, 19피드백때 옳은 선지라고 하셨다고 합니다....개인의 결정에 맡기겠습니다 ㅠ
++ 병소의 크기가 크거나 재태 기간중 진행성 병소의 경우 예후가 불량하다
++ 중앙부 병소가 측부의 병소보다 예후가 불량하다
+-> 수업하시진 않으셨지만 기출되는 선지입니다.
+23검) 가끔씩 내신다는데 그냥 매년 내십니다.
+22 기출
+<14>
+다음 중 중추신경계의 선천성 기형에 대한 예후를 설명한 내용 중에서 옳은 조합을 고르세요.
+가) 병소의 크기가 크거나 제대 기간 중 진행성 병소의 경우 예후가 불량하다.
+나) 조기에 진단된 경우일수록 예후가 불량하다.
+다) 염색체 이상, 자궁내 감염, 다른 장기 중요 기형이 동반된 경우에는 예후가 불량하다
+라) 측부 병소보다 중앙부의 병소에서 예후가 양호하다.
+①가, 나, 다
+②가, 다
+③나, 라
+④라
+⑤가, 나, 다, 라
+28
+Dandy-walker anomaly에 대한 특징이 틀린 것을 고르시오
+① 제4뇌실의 낭종성 확장
+② 소뇌 충부의 무형성이나 형성 저하증
+③ 소뇌 천막 및 주위 정맥동의 상방 전위
+④ 소뇌 편도가 대후두공을 통해 하방으로 전위
+답: ④
+매년 출제되는 문제입니다. Dandy-walker anomaly의 특징 세가지는
+① 제 4 뇌실의 낭종성 확장
+② 소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+③ 소뇌 천막 및 주위 정맥동의 상방 전위 입니다.. 따라서 정답은 ④
+3) Dandy walker 기형 19Pま,20Pま,21(주)ま,22Pま
+cystic formation
+4th ventricle이 커져있고, Atrophy된 cerebellum 소견
+vermis가 거의 없거나 살짝 보일 정도로 눌리면서 tentorium과 같은 뇌 후방의 구조물들을 위로 올림
+cerebellum이 안 보이고
+ventricle만 보임↓
+4th ventricle이 기형적으로 큼
+4번째 뇌실이 커져있고 Cerebellum 이 거의 보이지 않는다.↑
+(1) 특징 3가지 21,22Pま 무조건 암기!
+① 제 4 뇌실의 낭종성 확장
+② 소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+③ 소뇌 천막 및 주위 정맥동의 상방 전위
+(2) 수술(증상만 완화 해줌. 소뇌 기능 x. CSF 줄여서 증상 호전 시킴)
+: Ventriculoperitoneal shunt, cystoperitoneal shunt, endoscopic 3rd ventriculotomy
+➔ shunt 수술로 hydrocephalus를 교정 - drainage를 통해 ICP를 낮춤
+21기출
+<20 기출>
+<17 기출>
+34
+Dandy-Walker anomaly에 대한 정의를 바르게 설명한 것을 3가지를 고르세요.
+① 제4뇌실의 낭종성 확장
+② 소뇌 충부의 무형성이나 형성 저하증
+③ 소뇌 천막 및 주위 정맥동의 상방 전위
+④ 소뇌 편도가 대후두공을 통해 하방으로 전위
+답 : ①,②,③
+46
+Dandy-Walker syndrome의 정의를 쓰시오
+정답: 소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)으로 제 4 뇌실이 낭종성 확장됨.
+소뇌 천막 및 주위 정맥동의 상방 전위
+<08 기출>
+73. Dandy-walker anomaly 에 대한 정의에 대하여 설명하시오.
+[정답] : 제 4 뇌실의 낭종성 확장
+소뇌 충부(Vermis)의 무형성(Aplasia)이나 형성 저하증(Hypoplasia)
+소뇌 천막 및 주위 정맥동의 상방 전위
+29
+다음 중 중추신경계의 선천성 기형의 발생과정에 대한 설명 중 옳은 것을 고르세요.
+① 신경계는 중배엽에서 분화되며, 피부외배엽의 분리가 실패하면 선천성 피부동이 발생 할 수 있다.
+② 신경계 정중선 유합부전이 발생하게 되면 무뇌증이나 척수수막류가 발생할 수 있다.
+③ 척추 정중선 유합부전증이 머리 쪽에서 발생하면 척수수막류가 발생한다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 불량하다
+⑤ 이차 신경배형성으로 발생하는 thick filum terminale 와 같은 기형은 일차신경배형성으로 발생하는 기형에 비하여 수술적인 치료가 어렵고 예후도 불량하다
+답: ②
+① 신경계는 외배엽에서 분화합니다. 피부외배엽과의 분리가 실패하면 선천성 피부동이 발생할 수 있다고 강조하셨습니다.
+③ 척추 정중선 유합부전증이 머리쪽에서 발생하면 뇌류가 발생합니다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 양호합니다.
+⑤ 이차 신경배형성으로 발생하는 총사 비후 (thick filum terminale)와 같은 기형은 일차 신경배형성으로 발생하는 기형에 비하여 수술적인 치료가 어렵고, 예후도 훨씬 불량하다.
+→ 초기에 병변이 생기는 것이 예후가 불량하기 때문에 일차 신경배 형성 기형이 더 예후가 나쁩니다.
+1. 중추신경계 신경관형성 21ま22ま
+23검 신경관 형성은 primary, secondary 2가지로 나뉜다.
+1) Primary neurulation (일차 신경관 형성)
+- cerebrum ~ S2 segment 까지 발생
+신경계학 (중추신경계, 선천성 질환) (2020/11/11)
+신경계학 (중추신경계, 선천성 질환) (2023/10/25)
+- gastrulation : Endoderm, Mesoderm, Ectoderm 세 가지 층이 만들어지는 과정
+→ Ectoderm에서 nervous system, dermatologic system이 형성됨 21,22,23Pま
+∴ nervous system과 dermatologic system은 밀접한 관계가 있다.
+→ 신경과 피부는 동반된 질환이 많다.
+- norganizer region → notochord → CNS : notochord가 신경계 분화를 촉진시키는 역할을 함
+- neural plate → neural fold → neural groove → neural tube → 세 개의 층이 발생
+neural plate가 있다가 함몰되면서 tube가 만들어짐 -> 신경계 형성
+(위쪽 tube 폐쇄시 뇌, 아래쪽 tube 폐쇄시 conus medullaris와 같은 척추 하방 부위가 만들어짐)
+이것이 분리되어 nervous와 dermatologic system이 분리됨
+neural tube defect는 이 neural tube가 동그랗게 말아져야 하나 말아지지 않은 것
+신경관이 닫히는 순서
+- 가운데에서 fold가 닫히고 ➔ 위쪽(앞쪽, 머리쪽) ➔ 아래쪽(뒤쪽, 꼬리쪽)
+: 앞쪽에서 brain이 만들어지고 뒤쪽에서 spinal cord 말단 부분 만들어짐
+: 신경관이 닫히는 과정에 문제가 생겨 신경관 결손(neural tube defect)이 발생하는 경우 기형 유발
+ex) 위쪽이 안 붙으면 anencephaly , 뒤쪽이 안 붙으면 meningomyelocele
+: 전신경공(머리쪽)이 23~25일에 닫히고, 후신경공(꼬리쪽)이 25~27일에 닫히면서 신경관 형성 완료됨
+(해당 그림은 전체적으로 읽고 넘어가셨습니다.)
+neural tube가 만들어지다가 vesicle이 만들어짐.
+3개의 Vesicle -> 5개의 Vesicle로 분화
+prosencephalon - telencephalon - cerebrum
+(CN1,2) - dicencephaon - thalamus, 중추 기관
+mesencephalon - mesencephalon - midbrain
+(CN3,4)
+rhombencephalon - metencephalon - pons, cerebellum
+(CN5-7,8) - myelencephalon - medulla oblongata
+-> 각 cephalon이 CN 몇번을 담당하는지 마지막에 한번 읽으심 (21) 22년도 읽으셨습니다!
+23검) Cranial N. 또한 telencephalon, diencephalon, mesencephalon, rhombencephalon 차례차례 만들어진다.
+mesencephalic flexure, cervical flexure, pontine flexure가 꺾이면서 중추신경계의 모양이 만들어지고,
+spinal cord의 발생과정에서 sensory neuron은 post. part를 이루고, motor neruon은 ant. part를 이룬다. 22pま,23pま
+23검) 여러번 꺽임(flexure)을 통해 중추신경계의 모양이 만들어진다. mesencephalic flexure, cervical flexure을 하여 앞부분이 만들어지고 pontine flexure을 통해 뒷부분이 만들어진다. 이러한 꺽이는 과정 중에 문제가 생기면 심각한 기형 장애가 발생한다.
+* 아래 표는 작년 학습부 내용으로 위의 그림을 잘 정리하여 남겨놓았습니다. 21Pま
+3 뇌포기
+5 뇌포기
+최종 구조물
+뇌척수액 공간
+신경관
+(Neural tube)
+앞뇌, 전뇌
+(prosencephalon)
+CN1,2번은 여기서 만들어진다.
+끝뇌
+(Telencephalon)
+대뇌겉질
+(Cerebral cortex)
+백색질
+(White matter)
+바닥핵
+(Basal ganglia)
+측뇌실
+사이뇌
+(Diencephalon)
+시상상부
+(Epithalamus): 솔방울샘
+(Pineal gland)
+시상 (Thalamus)
+시상밑부 (Subthalamus)
+시상하부 (Hypothalamus)와 뇌하수체(Pituitary)
+제3뇌실
+중간뇌, 중뇌
+(Mesencephalon)
+CN3,4번은 여기서 만들어진다.
+중간뇌
+(Mesencephalon)
+덮개(Tectum)
+뒤판(Tegmentum)
+대뇌다리 (Cerebral peduncle)
+수도관
+마름뇌, 능형뇌
+(Rhombencephalon)
+CN5~7,8번은 여기서 만들어진다.
+다리뇌
+(Pons)
+신경핵(Nucleus)
+신경로(Fiber tract)
+제4뇌실
+소뇌
+(cerebellum)
+소뇌겉질
+(Cerebellar cortex)
+소뇌핵
+(Cerebellar nuclei)
+소뇌다리
+(Cerebellar peduncle)
+숨뇌, 연수
+(Medulla oblongata)
+신경핵(Nucleus)
+신경로(Fiber tract)
+P : 중요한 것은 세포가 발달하는 과정에서 각각의 cortex에 맞는 세포들이 위치하게 되죠
+아래 그림 설명하시면서)
+이 그림은 교수님께서 전체적으로 읽고 넘어가셨습니다.
+1. 위치에 맞게 발달
+- Neural tube : ventricular zone(안쪽)/ intermediate zone/ marginal zone (바깥쪽)
+- Spinal cord and medulla : Central canal (ventricular zone/ intermediate zone/ marginal zone)
+- Cerebellum : Ventricle (granule cell layer & Purkinje cell layer 이동)
+- Cerebral cortex : Ventricle (안쪽 - white matter, 바깥쪽 - gray matter(= neocortex))
+각각의 위치의 층별로 어떤 세포가 위치하는지 전부 언급하셨습니다.
+- Neural migration : 신경계를 이루는 각 세포들이 정확하게 자기 위치로 이동을 해야 함 23pま
+- Neural migration이 제대로 이루어지지 않으면 anomaly가 생김
+22검) 그러나 중요한 것은, 어떤 세포가 있는지 보다는, 신경계마다 구성하는 세포가 다르며, 이처럼 정확한 세포의 이주가 발생하지 않으면 Anomaly가 생긴다는 것을 기억하시면 될 듯 합니다.
+- 특히 중요한 게 cerebrum
+→ cerebrum에서 migration이 제대로 안 되면 microcephaly 발생
+(지카 바이러스가 microcephaly를 발생시키는 기전)
+2) Secondary neurulation (이차 신경관 형성)
+- S2 segment 이하부터 filum terminale까지의 과정 21P, 22Pま
+- Posterior neuropore closure 이후
+caudal cell mass → vacuolization → canalization (tube 형성) → fuse with primary neural tube
+다음과 같은 과정으로 primary tube 와 fusion 되면서 신경관이 형성
+→ position of conus medullaris : L1-2 21,22,23Pま
+- vertebral body와 척수의 성장속도가 다름
+➔ vertebral body의 성장속도가 빠르고, nerve system의 성장속도가 느리기 때문에
+conus medullary가 아래쪽에 있다가 상대적 위로 올라가게 되어 L1,2에 위치한다!
+* conus medullaris의 위치가 L1-2보다 아래에 있다면 문제가 생긴다.
+→ Conus medullaris의 위치는 임상적으로 굉장히 중요함 (heterocord syndrome의 진단 기준이 됨)
+선천성기형의 판단에 매우 중요한 기준
+MRI상 기형을 확인할 때, conus medullaris의 위치와 filum terminale의 두께와 형태를 확인한다.
+태어날때 L1,2로 정상적이게 위치해야 하겠죠? 라고 언급하셨습니다
+뒤에 기출에 보시면 태어날때 conus medullaris가 L1,2에 위치한다라는 선지를 틀렸다고 하였는데, 교수님의 말씀 기준으로 맞은 선지가 될 것 같습니다. 해부학때 배운 바완 다르지만 교수님 말씀 기준으로 적어놓도록 하겠습니다.
+*작년 학습부 설명 : 보통 이보다 더 낮은데 위치하면 자라면서 nerve root의 traction을 일으켜 하지 근력 저하 및 대소변 장애 등의 신경학적 증상을 일으킴(아래 그림 C는 태어났을 때 conus medullaris가 L3~4정도에 위치하다가 L1~L2까지 자리 잡는 것을 볼 수 있습니다.)
+23검) ththered cord syndrome같은 경우 conus medullaris가 아래쪽으로 내려와 있고, filum terminal이 두꺼워져 있어 형태를 보고 선천성 기형을 진단 할 수 있다.
+신경계의 발달 (요약) 22, 21pま18Pま
+카네기 발생기
+배란 후 경과 일
+발달 단계
+기형
+8
+18
+Neural plate
+Craniorachischisis (CNS 자체 발생 X)
+9
+20
+Neural fold
+Craniorachischisis (CNS 자체 발생 X)
+10
+22
+Folds begin to form tube
+Craniorachischisis (CNS 자체 발생 X)
+11
+24
+Anterior neuropore closure
+Anencephaly
+12
+26
+Posterior neuropore closure
+myelomeningocele
+13-23
+28-56
+Secondary neurulation
+Lipomyelomeningocele,
+occult spinal dysraphism
+(spinal cord 쪽에 문제)
+neural tube은 앞부터 닫힌다.
+secondary neuraltion은 primary보단 증상이 덜하다 21ま
+myelomeningocele은 흔한데, 심하면 신경이 보일 수 있다. 응급수술 해야 한다.
+해당표 내용은 과거 기출에 출제된 내용으로, 암기해 주세요
+Craniorachischisis : 대부분 유산, 사산
+posterior neuropore closure과 secondary neurulation만 치료 가능
+(myelomeningocele부터 소극적인 치료가 가능하다.)
+* 카네기 발생기와 배란 후 경과 일에 대해서는 언급하시지 않으셨습니다.
+myelomeningocele : 흔히 볼 수 있음
+occult spinal dysraphism : closure되지 않아 CNS가 exposure되는 것
+- 요즘엔 산전 진단이 잘 되어 있고 산모들에게 vit B12섭취를 시키기 때문에 보기 드물다.
+22기출
+1) anterior neuropore closure (배란 후 24일 경과) :
+2) posterior neuropore closure (배란 후 26일 경과) :
+답 :
+1) anencephaly
+2) myelomeningocele
+33
+신경관 형성시기의 이상으로 인한 질병으로 옳은 것은?
+① 뇌량이형성증
+② 공뇌증
+③ 통앞뇌증(holoencephaly)
+④ 척수수막류 (myelomeningocele)
+⑤ 뇌이랑없음증(lissencephaly)
+답 : ④
+86
+중추신경계 발달 단계와 이와 관련된 기형을 알맞게 짝지은 것은? (보기 미복원)
+가. Anterior neuropore closure - Anencephaly
+나. Posterior neuropore closure - meningocele
+다. 2ndary neurulation - Lipomyelomeningocele
+라. primary neurulation - thickened filum terminale
+답 : 가, 나, 다 -> 20검안 수정 가,다
+46
+Anterior neuropore closure 장애로 발생하는 질환은?
+답 : Anencephaly
+47
+Posterior neuropore closure 장애로 발생하는 질환?
+답 : Myelomeningocele
+17
+신경계 발생과정과 기형 발생에 대한 설명중 옳은 조합은?
+가) 신경계는 외배엽에서 발생한다.
+나) 1차 neurulation은 cerebreum에서 s2분절까지 발생하며 S2 이하부위는 2차 neurulation 과정에서 만들어진다.
+다) 태어날 때 conus medullaris 위치는 L1-L2 부위가 정상적이다.
+라) filum terminale 는 1차 neurulation때 만들어지는 구조물이다.
+1) 가,나,다 2) 가,다 3) 나, 라 4) 라 5) 가,나,다,라
+[정답] 없음(가,나만 정답) ->20수정 가,나,다 로 1번 → 21 가,나 또는 가,나,다
+[풀이]
+가) 옳은 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum, S2 segment 까지16王Pま
+: 낭배 형성에 의하여 외배엽(ectoderm: nervous system, dermatologic system), 중배엽(mesoderm), 내배엽
+(endoderm) 형성
+: 외배엽에서 신경계와 피부발생 -> 신생아에서 신경학적 질환에는 피부질환이 동반 흔함
+피부 질환은 신경학적 질환을 의심
+나) 옳은 보기 라) 틀린 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum => S2 segment 까지
+2) 이차 신경관 형성 Secondary neurulation : S2 segment => filum terminale까지 <- (라)보기
+다) 틀린 보기 -> 20년도 맞는보기
+Conus Medullaris 위치를 수업시간에 강조하셨습니다. L1-L2 반드시 기억하라고.. 근데 이 위치는 성인에서의 위치이고,..문제에서 정확히 태어났을 때 위치를 물었습니다. 태어났을 때 위치는 다음장의 그림상 L3-L4입니다. 학습부상에서도 L1-L2는 “자리잡은 위치“ 즉 의미상 최종적 위치만을 언급하고 있고 태생기와 관련된 text는 없었는데 그림은 있었습니다.
+20년도) 태어날때 L!,2에 위치한다고 언급하셨습니다.
+21년도) 구체적으로 얘기하지 않고 성장하면서 올라간다라고만 하셨기에 작년 수업이 맞는지 이번해 수업이 맞는지 알 수 없습니다.
+16p마 position of conus medullary L1-2 (conus medullaris가 위로 올라가면서 자리잡는 위치, 반드시 기억) 학습부에 　A B C D 그림만 실려있는데 시기별로 cornus medullars 의 위치변화를 나타냅니다.
+A) 8 weeks gestation B) 24 weeks gestation C) Newbron D) Adulthood
+라) 틀린 보기
+Filum terminale는 2차신경관형성(secondary nerulation)시 형성되는 구조입니다.
+16년 주관식 대비
+1) 신경관 형성 과정에 관한 것이다. 아래 빈 칸을 채우시오
+~부터
+~까지
+Primary neurulation
+(가)
+(나)
+Secondary neurulation
+(다)
+(라)
+2) 성인에서의 conus medullaris level 은 ?
+************답
+1)
+가 : cerebrum 나 : S2
+다 : S2 라 : filum terminale
+2) L1 ~L2
+18
+신경계 발달 과정의 이상에 대한 설명 중 옳은 것은?
+가)anterior neruopore closing에 문제가 생기면 anecephaly가 발생한다.
+나)posterior neruopore closing에 문제가 생기면 myelomeningocele이 발생한다.
+다)secondary neurulation에 문제가 생기면 lipomyelomeningocele이 발생할 수 있다.
+라)secondary neurulation에 문제가 생기면 두부에서 척추까지 신경계 전반에 걸친 기형이 발생하게 된다.
+1) 가,나,다 2) 가,다 3) 나, 라 4) 라 5) 가,나,다,라
+[정답] : 1번
+[풀이]
+1. 중추신경계 신경관형성
+1) 일차 신경관 형성 Primary neurulation ➔ cerebrum~ S2 segment 까지
+2) 이차 신경관 형성 Secondary neurulation ➔ S2 segment 이하부터 filum terminale까지
+30
+선천성 신경계 기형 질환에서 소뇌가 후두대공을 통하여 경추쪽으로 탈출된 현상을 말하는 질환으로, 심한 경우 제 4뇌실까지 탈출 될 수 있다. 이러한 병변을 무엇이라고 하나요?
+답: Chiari malformation
+Chiari malformation의 정의입니다. Foramen magnum쪽에 cerebellar vermis가 탈출하고 이 때문에 foramen magnum이 막혀서 CSF 순환이 멈춥니다. 이차적으로 뇌수두증이 발생할 수 있습니다.
+18) Chiari Malformation 21Pま,22ま 23검) 수술영상 보여주십니다. 27분 15초
+(1) 정의
+vermis가 탈출해서
+foramen magnum을 막음↓
+선 : foramen magnum
+그 아래로 vermis 탈출
+↓
+CSF가 순환이 안돼서
+syringomyelia가 생김
+: Foramen magnum쪽에 cerebellar vermis가 탈출 → Foramen magnum이 막혀 CSF circulation이 안 됨
+→ 2차적으로 hydrocephalus가 생길 수 있다. (spinal cord 압박-수술/ syringomyelia(척수공동증) 동반된 경우 많음)
+(2) 수술
+P : 뒤를 열어서 CSF circulation되게 공간을 확보해준다.
+brain 뒤쪽을 누르고 있는 밴드를 잘라만 줘도 CSF circulation 되는 경우도 있다.
+심한 경우, dura 열고 tonsil도 자르며 CSF circulation이 되도록 수술한다. (초음파로 확인)
+1. Foramen magnum decompression,
+2. duroplasty,
+3. tonsil 절개
+요즘은 초음파로 간단히 해결.
+22년도 기출
+왕마 문제입니다. 실제 시험에서도 선지가 4개만 나왔습니다.
+① 병소의 크기가 크거나 재태기간 중 진행성 병소의 경우 예후가 불량하다.
+② 조기에 진단된 경우일수록 예후가 불량하다.
+③ 염색체 이상, 자궁내 감염, 다른 장기 중요 기형이 동반된 경우에는 예후가 불량하다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 양호하다.
+ 선천성 기형의 증상이 더 심한 경우 22, 21Pま,21ま
+P : 상식적으로 이해할 수 있을거예요~
+① 병변이 발생 과정 초기에 생기는 경우
+② 염색체 이상이나 자궁 내 감염이 동반된 경우 (대표적인 것이 지카 바이러스 감염으로 인한 소두증)
+③ 병변이 일차적으로 신경 실질에 발생하는 경우
+④ 병변이 광범위한 경우
++ 조기에 진단될수록 예후가 불량하다
+/ 강의안에는 조기진단이 예후에 영향을 미치지 않는다고 하였고, 교수님도 이를 강조하는 듯이 말씀하셨으나, 19피드백때 옳은 선지라고 하셨다고 합니다....개인의 결정에 맡기겠습니다 ㅠ
++ 병소의 크기가 크거나 재태 기간중 진행성 병소의 경우 예후가 불량하다
++ 중앙부 병소가 측부의 병소보다 예후가 불량하다
+-> 수업하시진 않으셨지만 기출되는 선지 입니다.
+<14>
+다음 중 중추신경계의 선천성 기형에 대한 예후를 설명한 내용 중에서 옳은 조합을 고르세요.
+가) 병소의 크기가 크거나 제대 기간 중 진행성 병소의 경우 예후가 불량하다.
+나) 조기에 진단된 경우일수록 예후가 불량하다.
+다) 염색체 이상, 자궁내 감염, 다른 장기 중요 기형이 동반된 경우에는 예후가 불량하다
+라) 측부 병소보다 중앙부의 병소에서 예후가 양호하다.
+①가, 나, 다
+②가, 다
+③나, 라
+④라
+⑤가, 나, 다, 라
+62
+다음 중 중추신경계의 선천성 기형의 발생과정에 대한 설명 중 옳은 것을 고르세요.
+① 신경계는 중배엽에서 분화되며, 피부외배엽의 분리가 실패하면 선천성 피부동이 발생할 수 있다.
+② 신경계 정중선 유합부전이 발생하게 되면 무뇌증이나 척수수막류가 발생할 수 있다.
+③ 척추 정중선 유합부전증이 머리 쪽에서 발생하면 척수수막류가 발생한다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 불량하다
+⑤ 이차 신경배형성으로 발생하는 종사비후와 같은 기형은 일차신경배형성으로 발생하는 기형에 비하여 수술적인 치료가 어렵고 예후도 불량하다.
+#주창일P
+작년과 거의 똑같이 출제된 왕마 문제로 선지가 조금씩만 바뀌었습니다.
+① 신경계는 외배엽에서 분화되며 피부외배엽의 분리가 실패하면 선천성 피부동이 발생할 수 있다.
+② 신경계 정중선 유합 부전이 발생하게 되면 무뇌증이나 척수수막류가 발생할 수 있다.
+③ 척추 정중선 유합부전증이 머리쪽에서 발생하면 뇌류가 발생한다.
+④ 중앙부 병소보다 측부의 병소에서 예후가 양호하다.
+⑤ 이차 신경배형성으로 발생하는 총사 비후 (thick filum terminale)와 같은 기형은 일차 신경배형성으로 발생하는 기형에 비하여 수술적인 치료가 어렵고, 예후도 훨씬 불량하다. 이차 신경관 기형이 일차 신경관 기형보다 증상이 덜하다.
+1. 중추신경계 신경관형성 ま 21ま
+1) Primary neurulation (일차 신경관 형성)
+2) Secondary neuraltion (이차 신경관 형성)
+1) Primary neuraltion (일차 신경관 형성)
+- cerebrum~ S2 segment 까지 발생
+신경계학 (중추신경계, 선천성 질환) (2020/11/11)
+신경계학 (중추신경계, 선천성 질환) (2022/11/01)
+- gastrulation : Endoderm, Mesoderm, Ectoderm 세 가지 층이 만들어지는 과정
+→ Ectoderm에서 nervous system, dermatologic system이 형성됨 22,21Pま
+∴ nervous system과 dermatologic system은 밀접한 관계가 있다.
+-> 신경과 피부는 붙어다닌다고 생각!
+- neural plate → neural groove → neural tube → 세 개의 층이 발생
+- norganizer region → notochord → CNS : notochord가 신경계 분화를 촉진시키는 역할을 함
+아래그림을 review 라고 읽으시며 가볍게 넘어가셨습니다.
+neural tube가 있다가 함몰되면서 tube 가 만들어짐 -> 신경계 형성 (위쪽 tube 폐쇄시 뇌, 아래쪽 tube 폐쇄시 conus medullaris와 같은 척추 하방 부위가 만들어짐)
+이것이 분리되어 nervous와 dermatologic system이 분리됨
+neural tube defect는 이 neural tube가 동그랗게 말아져야 하나 말아지지 않은 것
+2) Secondary neurulation (이차 신경관 형성)
+- S2 segment 이하부터 filum terminale까지의 과정 22, 21Pま
+- Posterior neuropore closure 이후
+caudal cell mass → vacuolization → canalization (tube 형성) → fuse with primary neural tube
+다음과 같은 과정으로 primary tube 와 fusion 되면서 신경관이 형성
+신경계의 발달 (요약) 22, 21pま18Pま
+카네기 발생기
+배란 후 경과 일
+발달 단계
+기형
+8
+18
+Neural plate
+Craniorachischisis (CNS 자체 발생 X)
+9
+20
+Neural fold
+Craniorachischisis (CNS 자체 발생 X)
+10
+22
+Folds begin to form tube
+Craniorachischisis (CNS 자체 발생 X)
+11
+24
+Anterior neuropore closure
+Anencephaly
+12
+26
+Posterior neuropore closure
+myelomeningocele
+13-23
+28-56
+Secondary neurulation
+Lipomyelomeningocele,
+occult spinal dysraphism
+(spinal cord 쪽에 문제)
+neural tube은 앞부터 닫힌다.
+secondary neuraltion은 primary보단 증상이 덜하다 21ま
+myelomeningocele은 흔한데, 심하면 신경이 보일 수 있다. 응급수술 해야 한다.
+해당표 내용은 과거 기출에 출제된 내용으로, 암기해 주세요
+posterior neuropore closure과 secondary neurulation만 치료 가능
+22검) Craniorachischisis와 같은 경우, 사망한 채로 출생하기 때문에 치료가 의미가 없다.
+* 카네기 발생기와 배란 후 경과 일에 대해서는 언급하시지 않으셨습니다.
+* Craniorachischisis : 심각해서 대부분 유산, 사산
+myelomeningocele : 흔히 볼 수 있음
+occult spinal dysraphism : closure되지 않아 CNS가 exposure되는 것
+- 요즘엔 산전 진단이 잘 되어 있고 산모들에게 vit B12섭취를 시키기 때문에 보기 드물다.
+2. 중추신경계 선천성질환의 원인
+과거 기출에 구분하는 내용이 출제되었습니다.
+ Split notochord (Notochord 자체가 갈라지는 것)
+: Diastematomyelia, 외배엽과 내배엽의 유착, 척삭이 이곳을 지나가지 못해 피하여 생기면서 2개의 척삭으로 형성
+: spinal cord가 두 개 발생
+ Primitive neurenteric canal
+: 내배엽, 외배엽, 척삭, 중배엽이 서로 연결성, yolk sac과 amniotic cavity가 교통, 서로 다른 배엽의 세포들이 포함,
+occult spinal dysraphism (neurenteric cyst)
+ Congenital dermal sinus
+: 피부 외배엽과 신경계 외배엽의 연결성 (같은 ectoderm에서 발생하면서 분리가 안 되는 것) -> 피부 세포들이 신경계로 들어감 (아래에서 추가 설명)
+: 너무 일찍 분리
+: lumbosacral lipoma (피부질환과 신경계질환의 동반) 22검) 올해는 언급
+➔ 엉덩이나 등에 털 자람, 자라면서 하지통증, 대소변 장애
+=>Spinal cord안으로 lipid가 차는 질환. 항문 바로 위에 조그마한 dipple이 있는데 이 dipple의 방향이
+cranial쪽을 향하게 되면 congenital anomaly 발생할 가능성 많고, anus쪽을 향하게 되면 단순히 그냥 dipple이 됨
+ Secondary neurulation and regression 이상 시 발생하는 기형 18Pま
+: caudal cell mass → vesicle → fusion → secondary neural canal → fuse with primary neural tube
+→ regression of Secondary neural tube, → filum terminale
+①Thickened filum - filum terminale형성에 이상이 생김
+terminale secondary neuralation 이상시, film terminale이 두꺼워져서 땡겨진다.
+-> conus medullaris의 위치가 아래쪽으로 내려간다. (L1-2가 아닌 그 이하로 내려간다)
+②lumbosacral lipoma 신경발생은 dermatome에서 유래하기 때문에 skin cell들이 끼어들어갈 수 있다.
+③terminal myelocystocele
+④caudal regression syndrome
+위의 질환들 한번씩 읽으셨습니다.
+→ 비뇨 생식기, 말단부 장관 및 항문, 척추말단부, 천미부 피부에 영향
+ 신경세포 증식, 분화, 이주 과정
+: Brain neuronal migration
+: Germinal matrix 생성 분화 → radial glial cell을 따라 이주 → 피질의 각 층을 형성
+: 이주 장애 heterotopic position → cerebral cortex 형성 부전 (cortical dysplasia, agyria)
+소뇌증 등
+ 신경계 구획화 과정
+: one canal → flexure → vesicle → bilateral vesicle → bilateral hemisphere
+: holoprosencephlay (hemisphere를 만들어주는 fissure가 안 만들어져 brain이 하나만 만들어진것)
+ Cerebrovascular development
+: Arteriovenous malformation
+: Vein of Galen
+: Hydroencephlay
+ CSF production and absorption P : 상당히 흔하게 발생 22검) 이런게 있다 정도만~
+: intraventricular vessels development → choroid plexus → CSF
+: ventricle → subarachnoid space → venous system
+: Hydrocephalus(수두증) - 흔하게 발생, 치료 가능한, 양호한 선천성 기형 중 하나
+: arachnoid cyst : cerebellum 등의 구역으로 가게되면 발생. subarachnoid space 소통 불량 구획 형성 및 확장
+1) anterior neuropore closure (배란 후 24일 경과) :
+2) posterior neuropore closure (배란 후 26일 경과) :
+답 :
+1) anencephaly
+2) myelomeningocele
+33
+신경관 형성시기의 이상으로 인한 질병으로 옳은 것은?
+① 뇌량이형성증
+② 공뇌증
+③ 통앞뇌증(holoencephaly)
+④ 척수수막류 (myelomeningocele)
+⑤ 뇌이랑없음증(lissencephaly)
+답 : ④
+86
+중추신경계 발달 단계와 이와 관련된 기형을 알맞게 짝지은 것은? (보기 미복원)
+가. Anterior neuropore closure - Anencephaly
+나. Posterior neuropore closure - meningocele
+다. 2ndary neurulation - Lipomyelomeningocele
+라. primary neurulation - thickened filum terminale
+답 : 가, 나, 다 -> 20검안 수정 가,다
+46
+Anterior neuropore closure 장애로 발생하는 질환은?
+답 : Anencephaly
+47
+Posterior neuropore closure 장애로 발생하는 질환?
+답 : Myelomeningocele
+17
+신경계 발생과정과 기형 발생에 대한 설명중 옳은 조합은?
+가) 신경계는 외배엽에서 발생한다.
+나) 1차 neurulation은 cerebreum에서 s2분절까지 발생하며 S2 이하부위는 2차 neurulation 과정에서 만들어진다.
+다) 태어날 때 conus medullaris 위치는 L1-L2 부위가 정상적이다.
+라) filum terminale 는 1차 neurulation때 만들어지는 구조물이다.
+1) 가,나,다 2) 가,다 3) 나, 라 4) 라 5) 가,나,다,라
+[정답] 없음(가,나만 정답) ->20수정 가,나,다 로 1번 → 21 가,나 또는 가,나,다
+[풀이]
+가) 옳은 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum, S2 segment 까지16王Pま
+: 낭배 형성에 의하여 외배엽(ectoderm: nervous system, dermatologic system), 중배엽(mesoderm), 내배엽
+(endoderm) 형성
+: 외배엽에서 신경계와 피부발생 -> 신생아에서 신경학적 질환에는 피부질환이 동반 흔함
+피부 질환은 신경학적 질환을 의심
+나) 옳은 보기 라) 틀린 보기
+1) 일차 신경관 형성 Primary neurulation : cerebrum => S2 segment 까지
+2) 이차 신경관 형성 Secondary neurulation : S2 se

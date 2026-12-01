@@ -1,0 +1,866 @@
+신경계학 – 봉정빈 교수님 23번
+척수, 말초 신경 질환 (2026/11/24)
+<검안사항>
+3P. 강의안 사진 추가
+39P 강의안 내용으로 수정
+강의안 볼드체 반영
+4,5,7,11,12,14,15,16,17,18,19,20,22,23,25,26,29,30,34,35,39,40,43,44,50,51,56,59P 26검 추가
+5,10,..... 많은 페이지의 (귀찮아서 표기 안함) 26Pま 추가
+< 목차 >
+Ⅰ. 척수 질환(Spinal Cord Disease)
+[1] Anatomy
+[2] sensory, motor tract
+[3] spinal cord syndrome
+Ⅱ. 말초신경질환(Peripheral neuropathy)
+서론
+[1] Polyneuropathy
+1. Guillain-Barre syndrome(GBS)
+2. CIDP
+[2] Hereditary peripheral nerve disorder
+[3] Mononeuropathy
+기출문제
+서론
+▶ < CNS와 PNS의 해부학적인 구조를 보여주는 그림 >
+오늘은 (1) spinal cord (2) peripheral nerve 까지를 배울 것임.
+내일은 (3) neuromuscular junction (4) muscle 과 관련된 질환에 대해서 배울 것임.
+26초) 올해는 하루(6시간)에 (1) spinal cord (2) peripheral nerve (3) neuromuscular junction (4) myopathy를 모두 강의하셨습니다.
+수업 성과
+● 척수 질환 환자의 신경학적 검진에서 관찰되는 특징적인 증상과 징후들을 설명할 수 있다.
+● 주요 척수 질환의 원인을 열거하고 그 특징을 설명할 수 있다.
+● 말초신경 질환들을 침범 부위, 원인, 임상 경과에 따라 분류할 수 있다.
+● 길랑-바레 증후군, 만성염증탈수초다발신경병증의 원인과 기전, 치료법에 대해서 설명할 수 있다.
+크게 cord level에서의 손상인 척수 질환과 척수에 갈라져 나온 말초신경과 관련된 질환으로 나뉩니다. 척수 질환은 손상된 부위에 어떤 tract이 있는지, 그 tract은 어떤 기능이 있는지를 중심으로 구분하면 될 것 같고 말초신경질환은 길랑 바레같은 유명한 질환들 위주로 공부하면 될 것 같습니다.
+Ⅰ. 척수 질환(Spinal Cord Disease)
+[1] Anatomy
+- 경부 척수 8개
+흉부 척수 12개
+요부 척수 5개
+천부 척수 5개
+꼬리 척수 1개
+= 총 31개의 segment
+- medulla 이후부터 척수, 총 31개 segment
+- 척추뼈는 총 30개(8번 경추 없음)
+- 성인의 경우, L1,2 척추뼈 쯤에서
+spinal cord가 끝남
+경추 뼈는 사실 7개인데 척수 segment를 나눌 때는 8개이다.
+C1 spinal nerve usually has no sensory root
+26검) 횡단면을 보면, spnial n. 양쪽으로 나온 게 보이고 감각신경으로 이루어진 sensory, 운동신경으로 이루어진 ventral ramus, dorsal root ganglion이 있고 각각 이런 모양으로 생김.
+spinal cord에서 앞으로 오는 것이 motor를 담당하는 ventral root, 뒤로 나오는 것이 sensory 담당하는 dorsal root이고 두 개가 합쳐져 spinal nerve를 이룬다.
+26) C8 spinal n.은 C7 척추뼈와 T1 척추뼈 사이로 나간다. 즉 경추에서는 spinal n.가 자기 번호 척추뼈보다 위에서 나오고(C7 n.은 C7 척추뼈 위로), 경부 척수 segment가 하나 더 많기 때문에 그 아래(흉추·요추)부터는 자기 척추뼈 아래로 나온다(예: L4 n.은 L4 척추뼈 아래). 경추 부분 척수가 척추뼈보다 1개 더 많아서 생기는 일.
+26검) lumbosacral radiculopathy같은 것들이 더 많아서 L4같은 경우 자기 척추뼈 아래에서 나온다고 설명하셨습니다.
+1. Dermatome 22Pま23Pま
+: 각각의 spinal n.가 담당하는 감각 빨간색 표시만 외워두면 된다
+C1 sensory root가 없어서 dermatome이 없다. 21Pま
+C2 Mandible angle
+(※ 앞쪽의 얼굴 : trigeminal n.)
+C4 쇄골
+C6 엄지
+C7 행운의 V
+C8 반지, 새끼
+T4 젖꼭지 20Pま 26Pま
+T10 배꼽 21ま20Pま 26Pま
+L4 엄지발가락
+L5 가운데 발가락,
+가운데 발바닥
+S1 바깥쪽 복숭아뼈
+S1,2 허벅지와 종아리
+S5 항문
+- C1 spinal n.은 sensory root(dorsal root)가 없고, motor로만 이뤄졌기 때문에 Dermatome이 없음
+26) C2 dermatome(mandible angle 아래쪽)이 trigeminal n.와의 경계. 외상 등으로 trigeminal n. 감각저하를 호소하는데 목 쪽(C2 영역)까지 같이 먹먹하다고 하면 진짜 trigeminal n. 문제가 아닐 수 있음(거짓말·secondary gain 여부 확인할 때 쓰는 경계)
+26) 흉부에서는 T4 젖꼭지, T10 배꼽 두 가지는 "꼭 꼭" 알아두라고 하심 26Pま
+2. Myotomes –운동 담당 영역
+: 각각의 spinal n.가 근육을 innervation
+C1/C2: neck flexion/extension
+C4/5: shoulder elevation/abduction
+C8/T1: finger flexion/abduction
+*C3~T1정도가 팔 담당, L1~S1,2는 하지 담당 21ま
+3. Level of injury and Extent of paralysis “참고적으로 아세요”
+▶ < spinal cord의 어디에 병변이 생겼을 때 어떤 증상을 호소할 수 있는가를 보여주는 그림 >
+C4 injury : quadriplegia(사지마비), 목 바로 아래부터 증상
+C6 injury : quadriplegia(사지마비). 조금 더 아래쪽부터 마비가 옴.
+T6 injury : paraplegia(하반신마비)
+(팔 쪽으로 가는 신경들은 다 나온 다음에 다쳤기 때문에 상지는 괜찮음)
+L1 injury : paraplegia(하반신마비). 조금 더 아래쪽부터 마비가 옴.
+26) C4·C6는 둘 다 quadriplegia이고 어깨까지 포함하냐 안 하냐 정도의 차이, T6·L1은 둘 다 paraplegia이고 복부 근육까지 포함하냐 안 하냐의 차이. 병변 레벨 아래로 plegia가 생긴다는 그림.
+[2] sensory, motor tract
+* tract : brain ~ peripheral 사이를 연결하고 오가는 신경 다발들(fibers)
+26검) 올라갈 때는 감각 정보를 전달하고 내려갈 때는 운동 명령을 전달한다.
+1. sensory ascending tract
+fiber 굵기에 따라 나눠진다.
+① 초록색 경로: pain, temperature - small fiber
+: dorsal root > 그 level에서 바로 cross(decussation) > spinothalamic tract > dorsal column > medial lemniscus > thalamus > sensory cortex
+② 빨간색 경로: position, vibration, light touch(진동, 위치, 촉각식별) - large fiber
+: dorsal root > cross하지 않고 dorsal columns > medulla에서 cross(decussation) > medial lemniscus > thalamus > postcentral gyrus
+2. motor descending tract
+motor cortex에서 나와 medulla에서 cross(decussation) > 동측의 corticospinal tract.
+(corticospinal tract = pyramidal tract)
+brain에 stroke이 있으면 decussation이 일어나는 medulla보다 높기 때문에 병변 반대측에 motor weakness가 생김.
+하지만 spinal cord level의 injury라면 medulla보다 아래 level이기 때문에 동측에 문제가 생김.
+3. cross되는 장소와 동측/반대측의 이해
+- tract가 척수 level에서 바로 cross되면 -> tract가 (척수 level에서) 손상 시 반대측에 장애가 생김
+- tract가 medulla에서 cross되면 -> tract가 (척수 level에서) 손상 시 동측에 장애가 생김
+21 : 교수님께서 이 내용을 이렇게 따로 빼서 설명하진 않으셨고 여기저기에서 계속 언급만 하셨는데요, 정리하고 넘어가시는 게 편하실 것 같아서 그림과 설명을 적어봤습니다.
+22 : 마찬가지로 이해에 좋은 자료인 것 같아 남깁니다.
+4. 계속해서 tract에 대한 설명
+Corticospinal tract. (descending)
+Spinothalamic tract. (ascending)
+- medulla에서 decussation(교차)하고 내려온다.
+- 척수 level에서 손상 시 동측 운동 저하
+- spinal cord에서 decussation(교차)하고 올라간다.
+- 척수 level에서 손상 시 반대측 통증과 온도 감각 저하
+5. 최종 정리 21Pま 22Pま 23Pま 26Pま
+Dorsal(post.) column : 동측 촉각식별, 진동감각, 위치감각 (position, vibration, proprioception)
+Spinothalamic tract : 반대측 통증과 온도감각 (pain, temperature)
+Corticospinal tract : 동측 몸과 사지의 운동
+여러개 있지만 꼭 알아둬야 할 것은 이렇게 3가지, 알고 있어야 뒤에 나오는 내용이 이해된다.
+- Dorsal column: medulla에서 decussation하는 경우
+- Spinothalamic, Corticospinal tract: 들어오자마자 decussation하는 경우
+(23)ㄴ작년 설명인데 이상한 것 같습니다 corticospinal tract은 medulla에서 교차합니다.
+1) Ascending tracts (sensory) (위 그림 오른쪽의 파란색들)
+- Spinothalamic tract : pain, temperature 담당.
+spinal cord에 들어가자마자 그 level에서 바로 교차.
+앞쪽 척수 손상 시 반대측 통증과 온도 감각 저하.
+- Dorsal Columns : 진동, 위치, 촉각식별 담당.
+medulla에서 교차.
+뒤쪽 척수 손상 시 동측 진동, 위치, 촉각식별 감각 저하.
+2) Descending tracts (motor) (위 그림 왼쪽의 빨간색들)
+- Corticospinal tract : medulla에서 교차.
+척수 손상 시 동측 운동 저하.
+26pf) 예) 오른쪽 corticospinal tract 병변 → position/vibration은 병변 아래 동측(오른쪽) 저하
+spinothalamic tract이 담당하는 pain/temperature는 right thoracic level에서 문제가 생기면 반대측(왼쪽 다리)에서 pain/temperature 저하
+26검) corticospinal tract에서 decussation 다 하고 내려와서 우측 thoracic cord에 병변이 있으면 오른쪽 다리에 문제
+transverse로 다 망가지면 그냥 paraplegia이고, 이건 한쪽에만 병변이 있을 때 좌우를 구분하는 이야기.
+26pf) UMN = corticospinal tract(뇌에서 척수 lateral까지 내려오는 신경), LMN = anterior horn cell root, peripheral nerve (전각세포, 신경근, 말초신경)
+가장 큰 차이는 DTR 항진 vs 저하. 26Pま UMN 아래 단계는 원래 억제 기능을 하는데 그게 안 돼서 항진됨.
+- 무릎을 굽히려면 펴는 근육(extensor)은 억제돼야 하는데 UMN에 문제가 있으면 펴는 근육에도 계속 힘이 들어가 뻣뻣함 = spasticity(힘 빼라고 하고 다리를 들어보면 뻣뻣한 나무토막처럼 느껴짐). 근긴장도가 항진됨.
+-LMN은 그냥 힘이 없는 flaccid.
+-Babinski sign, ankle clonus(병적반사)는 UMN에 문제
+-근위축·근섬유다발수축은 LMN(특히 anterior horn 이하 문제).
+[3] spinal cord syndrome 20Pま
+A. Normal spinal cord
+B. Anterior spinal artery syndrome - 23검) ant. spinal a. 문제
+C. Posterior column syndrome - 23검) post. spinal a. 문제 or 특정질환(Q. 이곳을 지나가는 tract?)
+D. Postero-lateral column syndrome
+E. Brown-Séquard Syndrome - spinal cord 절반(lateral, dorsal column)을 다 침범
+F. Central cord syndrome
+G. Anterior horn cell syndrome
+H. Combined anterior horn cell and pyramidal tract(23검, = cortical spinal tract) syndrome
+- 병변의 위치를 통해 분류, 원인에 따른 분류가 아님
+26) 조금 고전적인 분류. MRI가 발달하지 않았던 시절, 환자의 임상양상(동측 pain/temperature 저하, 반대측 position/vibration 저하 등)을 조합해 병터의 위치·레벨을 추정하던 개념이고 하나의 질환을 말하는 것이 아님.
+그냥 외우기보다 병변의 위치에 따라 어떤 tract이 영향 받는 지를 생각하면 쉽습니다.
+26검) Anterior spinal artery가 보통 spinal cord의 앞쪽 3분의 2의 혈액 공급을 해주기 때문에, 여기에 문제가 있으면은 Anterior spinal artery syndrome. 그리고 뒤쪽은 posterior column syndrome이 있고, 이제 또 이 경우에는 posterolateral column syndrome 여기까지 같이 involve가 돼 있는 경우고요.
+편측이 됐을 때는 Brown-Séquard syndrome이라고 하고, 가운데 aqueduct 주변으로 이렇게 퍼져나가는 경우를 이제 Central cord syndrome.
+motor neuron만 involve하는 Anterior horn cell syndrome. 그리고 이제 anterior horn cell과 여기 corticospinal tract, 같은 말로 pyramidal tract이죠. 이것을 involve하는 Combined anterior horn cell and pyramidal tract 로 나눌 수가 있습니다.
+1. Anterior spinal artery syndrome
+< spinal cord의 blood supply를 보여주는 그림 >
+- 앞쪽 2/3의 blood supply를 담당 : anterior spinal artery 1개
+- 뒤쪽 1/3의 blood supply를 담당 : posterior spinal artery 2개
+위쪽에서는 vertebral a. > spinal cord supply
+아래쪽에서는 thoracic aorta >Great vertebral radicular a. > spinal cord supply
+더 아래쪽에서는 int. iliac a. > spinal cord supply
+- 실제로 ant. spinal a.가 이렇게 하나로 이루어진 건 아니고 여러 혈관들이 얽혀 있는 것
+- ant. spinal artery는 1개이고 범위가 넓어서 막히면 앞 전범위의 기능 저하 발생, 증상도 심함
+- post. spinal artery는 왼쪽, 오른쪽 2개여서 보상 작용이 가능하고 범위도 좁음
+< axial cut 그림 >
+26검) 앞쪽 3분의 2에 이상이 생기면 이쪽에 위치한 Anterior horn cell, corticospinal tract이 영향을 받아 어떤 임상 양상을 나타내겠다는 생각을 해볼 수 있음.
+앞쪽은 ant. spinal a. / 뒤쪽은 2개의 post. spinal a.
+thoracic level에서는 radicular a.가 nerve root를 타고 같이 들어와 ant. spinal a.를 이룸
+1) Vascular syndrome of the spinal cord
+(1) Ant. spinal artery syndrome
+- 혈관 문제라서 갑자기 생김(abrupt onset), 극심한 통증(radicular pain) or girdle pain
+- 급격하게 진행하는(rapidly progressive) 이완성(flaccid) & areflexic(DTR 소실) paraplegia
+- spinothalamic tract 문제 ⇒ 병변 이하의 통증, 온도 감각 문제 23검) 양쪽변병
+- preservation of proprioception & vibration sensation (dorsal column은 문제 X)
+- impaired bowel & bladder control
+22) ant. spinal a. : 앞 2/3
+- spinothalamic tract(pain/temperature), corticospinal tract(motor) 문제
+- dorsal column은 영향 없으니 position, vibration, proprioception 문제 X
+23) myelitis와 달리 굉장히 acute(23검, hyperacute)하게 증상이 온다. 발생률은 물론 myelitis가 훨씬 높다. lumbar쪽 병변이 흔하기 때문에 이완성 하지 마비가 대표 증상이지만 위쪽에 병변이 생기면 당연히 위쪽 마비도 생길 수 있다.
+26) DTR이 저하되는 이유: anterior horn(LMN)이 침범되어 반사궁(근방추 sensory fiber → 바로 motor n. → 근육)이 끊기므로 병변 이하 DTR 저하·소실. 앞 2/3 문제라 좌우 구분 없이 병변 이하로 pain/temp 저하.
+(2) Post. spinal artery syndrome
+- dorsal column 문제 ⇒ position, proprioception, vibration 문제
+- preservation of pain & temperature sensation (spinothalamic tract는 문제X)
+- loss of myotatic & cutaneous reflexes below involved segment
+- Motor weakness (-)
+post. spinal a.는 뒤쪽 dorsal column만 문제, ant.와 반대로 생각하면 된다.
+23검) 23추가된 내용
+그림에 나오는 cutaneous reflex나 DTR같은 reflex는 자극이 가해지면 dorsal root로 들어와서 brain까지 가지 않고 바로 motor로 전해지는데 post. spinal a.에 병변이 생기면 이런 반사 또한 소실될 수 있다. 무릎반사가 안 나올 수도 있다.
+26) cutaneous reflex 예: 복부 피부를 가볍게 긁으면 복근이 움찔하는 반응(abdominal reflex). post. 쪽 병변이면 이런 반사도 사라질 수 있다. corticospinal(pyramidal) tract은 안 걸리므로 weakness는 없음.
+2) Spinal cord infarction
+왼쪽 그림
+: spinal cord infarction이 잘 생길 수 있는 부분, 허혈에 취약(watershed or boundary zones)
+: T1-T4 segments and L1 segment (m/c)
+26검) 왼쪽 그림 빨간색 동그라미 2개 watershed zone : Upper thoracic (T1~T4) & L1 강조 26Pま
+오른쪽 그림
+: ant. spinal a.는 실제로 왼쪽처럼 통통한 굵기로 쭉 내려온다기보다는, 오른쪽처럼 서로서로 anastomosis 돼있으면서 blood supply를 해줌. vertebral a.에서 시작된 ant spinal a.가 upper thoracic level 정도에 오면 굉장히 가늘어짐.
+22검) T4와 L1은 blood supply를 direct로 받지 못하는 watershed zone이기 때문에 허혈에 취약
+26) watershed zone = 두 혈관의 경계라 양쪽에서 다 받는 부분, 혈류 저하 시 가장 먼저 영향.
+뇌에서 MCA-ACA borderzone과 같은 개념.
+2. Posterior column syndrome
+posterior column에 병변이 있다는 점에서 post. spinal a. syndrome이랑 거의 비슷함. 원인이 artery인가 아닌가 정도의 차이.
+◆ 대표적인 질환 : Tabes dorsalis (척수매독) 21Pま
+• a complication of late stage syphilis infection 매독균에 의해 척수 쪽에 문제, 매독의 후기증상(neurosyphilis)
+26) 매독 감염 후 약 20년 정도 지난 후에 생긴다.
+• progressive locomotor ataxia 운동실조: 걸을 때 비틀비틀 걷는다.
+• degeneration of the dorsal root & post. columns of the spinal cord
+-post. column뿐만 아니라 dorsal root 침범 -> pain을 호소하기도
+-해당 부위 이하로 DTR의 소실
+• Impaired vibration & position sense post. column -> position, vibration
+• Sensory ataxia : d/t loss of proprioception sense (체성감각의 장애로 인한 운동실조; 비틀비틀)
+26검) ataxia: cerebellum의 정교한 운동 조절이 잘 안될 때
+26) motor weakness도 없고 cerebellum도 괜찮은데 환자는 계속 중심을 못 잡겠다고 함 → 아래에서 오는 proprioception(내 다리가 어디 있는지)이 잘 안되는 경우 = sensory(locomotor) ataxia. (sensory ataxia, locomotor ataxia를 거의 같은 용어로 설명하심 )
+post. column을 침범하는 SCD(subacute combined degeneration) 그리고 sensory가 망가지는 peripheral neuropathy에서도 sensory ataxia 보일 수 있음.
+– 'stomping', 'double tapping' is characteristic. 26Pま
+proprioception 문제로 걸을 때 어느 정도까지 발을 올려야 하는지 넘어질까봐 쿵쿵거리면서 걷 게됨
+26) steppage gait와 구별! steppage gait는 foot drop(peroneal neuropathy)이라 발목을 못 올려서 발을 높이 들어 걷는 것, stomping gait는 위치감각이 없어 "어디쯤 왔지" 하며 두드려 보면서(double tapping) 조심스럽게 걷는 것.
+• Absent patellar and ankle jerk 25Pま
+• Lancinating pain 26검) dorsal root ganglion에서 발생 가능
+• Dx: serum VDRL, serum FTA-ABS ->
+CSF VDRL, CSF FTA-ABS 물론 일부 환자에서 음성으로 나올 수도 있다.
+23검) 23추가된 내용 Lancinating pain ~ Dx:
+3. Postero-lateral column syndrome
+질환
+① Subacute combined degeneration (SCD) 22ま 22Pま23Pま25Pま26Pま “잘 알아야하는 이유가 있겠죠? (imaging까지)” 23검) 강의안 색깔에 맞게 검은색으로 변경
+원인
+- Vitamin B12(23검, cobalamin) deficiency; gastrectomy
+비타민 B12가 원인, 위암환자들 위절제하면 intrinsic factor가 부족해 소장(23검, 회장)에서 흡수되지 못함
+26검) posterior와 lateral쪽을 침범
+26) case) "10년 전 위암으로 위전절제술 받았는데 얼마 전부터 걸을 때 균형을 못 잡고 넘어질 것 같아요" → cobalamin deficiency 의심. 위에서 intrinsic factor가 분비돼야 회장에서 B12 흡수 가능.
+26) 치료: 먹어도 흡수가 안 되므로 경구 X → IM 주사로 보충. 처음엔 일주일에 한 번 정도 자주, 좋아지면 한 달 간격으로.
+- nitrous oxide abuse
+NO abuse: 아산화질소(웃음가스)23Pま, 비타민 B12의 조효소의 기능이 망가져서 결핍됨
+26) 해피벌룬(동남아·클럽에서 풍선 흡입) 남용한 동남아 유학생이 걸을 때 균형이 안 잡혀 와서 찍어보니 SCD(post. column 쪽 spinal cord에 문제가 있음) 아산화질소가 B12를 산화시켜 기능을 못 하게 함 → 몸에 B12가 아무리 많아도 spinal cord에서는 부족하다고 인식해 SCD 발생.
+23검) NO abuse(꼭 알아 두세요, 교수님께서 계속 일산화질소라고 읽으십니다.)
+② HIV- associated myelopathy (Vacuolar myelopathy)
+26) 병리학적으로 공포(vacuole)를 형성해서 vacuolar myelopathy라고도 부름.
+증상
+ Signs of dorsal column dysfunction
+ Loss of proprioception & vibration sense in legs : position, vibration 망가짐
+ Sensory ataxia with Romberg sign (+) 26Pま
+Romberg sign: 환자를 차렷해서 똑바로 세워놓고 눈을 뜬 상태에서 균형을 잡으라고 했을 때는 비교적 잘하는데 눈을 감으라고 하면 (시각적인 보상을 차단했을 때는) 균형을 잡지 못하고 쓰러짐, Dorsal column(position, proprioception)을 검사하는 신경학적 검사
+26검) sensory ataxia -> proprioception에 문제가 있을 때
+proprioception = 고유감각 (위치감각, 운동감각)
+26) 어지럽지 않으려면 세 가지 감각(전정·시각·고유감각)이 중요하고 Romberg test는 이걸 이용한 것. 눈을 감아 시각 보상을 없애 proprioception 문제를 드러내는 검사.
+26) 눈 떴을 때와 감았을 때 차이가 있을 때만 양성, 그 외는 다 음성. 처음부터 못 서 있는 환자(소뇌질환, stroke)도 Romberg 음성(검사 의미 없음). "소뇌질환 = Romberg 양성"이라고 하면 안 됨!
+ Bilateral corticospinal tract dysfunction
+ Spasticity, hyperreflexia, Bilateral Babinski signs (+)
+lateral도 함께 침범하므로 corticospinal tract이 망가졌을때의 증상들 발생(upper motor neuron)
+26검) corticospinal tract를 involve하기 때문에 DTR도 항진
+26) corticospinal tract 문제로 걸을 때 불편한 건 weakness 때문이 아니라(anterior horn cell은 침범 X) 무릎을 굽혀야 하는데 extensor가 계속 힘을 줘서 뻣뻣하게 걷는 것.
+ D/Dx.
+- Demyelinating disease
+- Neurosyphilis (tabes dorsalis) : posterior column만 침범. lateral column은 x.
+Subacute combined degeneration (SCD) 22ま 22Pま23Pま(23검, 시험에 나온 적 있으니 꼭 잘 알아 두세요.)
+왼) sagittal cut: C2~4 level에 뒤쪽으로만 T2 high signal intensity lesion 보임
+- 왼쪽이 앞(얼굴), 오른쪽이 뒤
+오) axial cut: dorsal column만 하얗게 손상된 모습 = inverted V sign (빨간 원) 25,26Pま
+26) 해피벌룬 환자 케이스 리포트 사진이라고 하심. axial에서 post. column에만 high signal = inverted V sign, SCD에서 확인할 수 있다.
+- 아래가 뒤쪽, 위가 앞쪽
+◆ case 19Pま21Pま
+중년의 남성이 위전절제술을 한 과거력이 있고 최근에 다리의 위치, 진동 감각 저하와 spasticity, hyperreflexia같은 corticospinal tract dysfunction을 보였다. (특징적인 spine MRI 소견을 보여주며)
+의심할 수 있는 질환은? SCD!
+4. Brown-Séquard Syndrome
+: Lesions affecting the spinal cord hemisection (편측 절단 증후군)
+척수의 편측에 문제가 생긴 것. injury나 myelitis 등이 원인
+◆ 증상
+ Unilateral spinal cord lesion (한쪽 손상)
+- ipsilateral motor deficit
+- ipsilateral dorsal column deficit
+- contralateral loss of pain and temperature sensation
+22) 왼쪽의 spinal cord에 문제가 생기면 문제가 생긴 부분 이하로
+- 동측의 motor (corticospinal tract)
+- 동측의 position vibration (dorsal column)
+- 반대측의 pain temperature (spinothalamic tract) <- 얘만 cord 들어오자마자 교차
+26검) medulla에서 decussation되어서 spinal cord는 동측으로 내려오는 상황
+dorsal column도 들어온 쪽에서 그대로 올라가다가 medulla의 medial lemniscus(안쪽섬유띠)에서
+decussation을 하기 때문에 동측
+pain/temperature는 들어오자마자 decussation을 했기 때문에 오른쪽에 병변이 있으면
+왼쪽 다리의 pain/temperature가 떨어진다고 기억을 하면 됩니다.
+5. Central cord syndrome
+--------------------------------------------------------------------------------------------------------------
+23검) 사진 추가 아래 사진이 23강의안 사진입니다.
+MRI에선 myelitis와 다르게 하얀 색 high signal로 보이면서 약간 부어있음.
+• Lesions affecting the spinal cord centrally cord 가운데로 병변이 생김
+유발원인 (대표질환)
+• Syringomyelia(척수공동증) Hydromyelia, Hematomyelia, Intramedullary tumor
+23검, 척수공동증만 한글명 말씀해주십니다.
+증상
+• ‘Dissociation of sensory loss’ 26검) spinal cord의 가운데쯤에서 병변이 점점 커지는 경우
+(21 : 어떤 것은 괜찮고 어떤 것은 문제인 상황을 dissociation이라고 하는 것 같습니다.)
+23초) 통각, 온도감각은 소실되지만 가벼운 접촉 감각, 고유 운동 감각 등은 보존 되는 것. syringomyelia의 특징적인 증상이기도 함.
+the decussating fibers of the spinothalamic tract are compromised
+• ‘cape-like' distribution 망토를 걸친 것처럼 팔~몸통까지 영향
+• Loss of pain and temperature sensation in the upper extremities
+• Preservation of position and vibration sensation
+22) 들어오자마자 cross하는 신경은 가운데가 병변이므로 양쪽으로 문제가 생긴다
+- spinothalamic tract: 통증, 온도감각 양측으로 문제생긴다
+- 뒤쪽까지는 침범하지 않는 경우가 많아 position, vibration은 보존
+26) syringomyelia 등은 cervical cord에 잘 생김. cervical cord에서 central cord 주변으로 병변이 있으면 그 병변 위아래 몇 개의 segment에서 양쪽으로 cross하고 있는 spinothalamic fiber가 다 영향받음 → 양측 증상.
+더 아래(thoracic, lumbar)에서 들어온 fiber는 이미 cross를 마치고 lateral의 spinothalamic tract을 타고 올라가는 중이라 영향 X → 망토(cape-like) 패턴.
+6. Anterior horn cell syndrome 22추가
+• Anterior horn cell, cranial motor nuclei involved
+anterior horn cell에는 cranial n.의 motor 성 있는데, 이걸 침범한 것
+대표질환
+• Spinal muscular atrophy (autosomal recessive) 소아신경과에서 배울 것
+• Poliomyelitis (poliovirus infection) 소아마비, 간혹 ant. horn cell까지 침범하면 다리를 절뚝이게 됨
+ㄴ enterovirus 중 하나기 때문에 처음엔 위장관 감염으로 시작하지만 ant. horn까지 침범하기도 함.
+26) SMA는 autosomal recessive, 소아신경에서 배움. poliovirus는 anterior horn cell을 가장 좋아함(gray matter라 에너지·대사가 활발). 지금 60~70대 분들 중 어릴 때 소아마비를 앓아 sensory 등은 괜찮은데 한쪽 다리만 절뚝이는 있음.
+증상
+• Only lower motor neuron sign
+– Diffuse weakness and atrophy, fasciculations
+– Muscle tone & DTR 저하
+– Sensation: intact
+sensory와는 전혀 관련 없고 corticospinal tract에도 영향을 못주기 때문에 LMN sign만 발생
+7. Combined anterior horn cell and pyramidal tract syndrome
+ant. horn cell + corticospinal tract(=lateral column, pyramidal tract) 침범
+Amyotrophic lateral sclerosis (Lou Gehrig) 22ま 25ま 23Pま 25Pま 26Pま(23검, 잘알아두면 도움이 될 것 같아요.)
+• Degenerative changes in the ant. horn cell of spinal cord, motor nuclei of the brain stem, and the corticospinal tract motor 관련된 건 다 침범
+26검) corticospinal tract를 involve하면 LMN, UMN 모두 관련되어 brain에 있는 motor nerve를
+involve하는 질환이 루게릭병이다.
+26) 근위축 "측삭" 경화증 – 축삭 아니고 lateral 측삭! 이름은 뉴욕 양키스 야구선수 루 게릭이 이 병을 앓아서 붙음.
+원인: Alzheimer, Parkinson disease와 같은 신경퇴행성 질환의 대표 질환. 대부분 idiopathic이지만 젊은 환자는 유전자 이상(가족성), 특히 SOD1 gene.(치료제가 나와있기 때문에 뒤에서 다시 언급하겠다) 비정상 단백질 응집, glutamate 독성, 산화 스트레스, mitochondria 기능장애 등으로 진행.
+보통 1~2년 전부터 서서히 힘이 빠지다가 확실히 나빠져서 옴. 처음엔 asymmetric(몇 년 전 오른손 에 힘이 없음 → 어느 순간 왼손도).
+◆ 증상
+• Lower motor neuron sign ant. horn cell 침범
+– progressive muscular atrophy, paresis, and fasciculation
+(근육이 다발적으로 수축하는 움찔움찔하는 소견)
+• Upper motor neuron sign corticospinal tract 침범
+– spasticity and extensor plantar response
+* 20) lower motor neuron sign + upper motor neuron sign이 동시에 관찰 : 루게릭병 의심 25ま
+"Weakness가 있어서 왔는데(LMN) DTR이 항진 돼 있다(UMN)."
+• Onset : focal, unilateral muscle cramp
+처음에는 일부만 증상, 점점 심해진다(2년 전부터 오른쪽 손에 힘이 없다가 1년 전부터는 왼쪽도 그러더니 이젠 걷는 것도 불편해요)
+• Sensory change : usually absent motor만 침범한다
+(ALS 환자가 sensory symptom을 호소한다면, 당뇨가 동반되어있거나, 다른 원인)
+• Urinary & rectal sphincters are unaffected
+• Bulbar or pseudobulbar impairment brain stem의 motor nuclei 침범해서 Bulbar Sx. 나타남
+– dysarthria, dysphagia
+– tongue fasciculation, atrophy, or weakness
+23검) DTR항진, 혀의 변화
+26) 치료: neurodegenerative disease라 근본 치료는 없음. 산화 독성 관련 약 등으로 증상 완화(근본 치료 X).
+Tofersen(상품명 Qalsody)은 유전자 치료로 SOD1 gene mutation 환자에만 사용, 26Pま주기적으로 intrathecal(척수강 내) 투여, 우리나라에서도 몇 명 치료받는 중.
+------------------------------여기까지가 일반적으로 말하는 spinal cord syndrome-----------------------------
+8. Spinal cord disease – cause
+• Inflammation (myelitis) spinal cord에 염증이 발생하면 myelitis
+– Infection : Viral, bacterial, fungal, parasitic
+– non-infection : Idiopathic, Postinfectious, postvaccinal, CNS demyelinating disease, Connective tissue disease(i.e. rheumatologic disease), paraneoplastic
+22검) myelitis 환자는 non-infection이 원인인 경우가 훨씬 많음
+다른 원인을 다 배제하면 idiopathic을 생각할 수 있는데 idiopathic은 보통 재발하지는 않는다.
+26) myelitis 중 idiopathic이 약 20% 정도.
+23검) 백신 맞고 나서 myelitis가 생기는 경우도 있다.
+• Vascular
+– Spinal cord infarction, hematomyelia(척수에도 출혈이 생길 수 있음), spinal dural AV Fistula
+26) AVM보다는 나중에 생기는 것이라 AV fistula가 맞는 표현. spinal a. 쪽에서 생길 수 있고 MRI상 myelitis 의심으로 오는데 steroid 쓰니 오히려 악화되는 있음 → MRI 다시 보며 AV fistula 의심.
+잠함병(decompression sickness): 잠수했다가 갑자기 확 올라오면 질소 기포가 spinal a.를 막아서 생기기도 함.
+26검) 잠수병 -> 잠함병으로 수정
+• Etc.
+– Metabolic, toxic
+– Spinal cord tumor
+– Spinal stenosis, Herniated discs
+– Hematoma
+– Abscess
+원인들을 전반적으로 다 읽고 가셨습니다.
+26) 압박(compression)에 의한 것은 신경외과에서 배움. metabolic/toxic: 비타민 결핍, 아산화질소(해피벌룬). 암 방사선 치료 후 radiation-induced myelopathy도 있음. 나머지 유전성, ALS 같은 neurodegenerative disease.
+#횡단척수염(transverse myelitis) 26new
+· 척수의 급성~아급성 경과: 운동·감각·자율신경 장애 + sensory level
+· 원인: 감염 후/백신 후, 다발성 경화증, NMOSD, MOGAD, 자가면역질환, 결합조직병, 20%는 특발성(idiopathic)
+· MRI: T2 high signal intensity,
+– 3개 척추뼈분절 이상의 LETM의 경우 자가항체가 검출되지 않아도 재발 위험 있음
+· 뇌척수액: 중등도의 세포 증가증(50-100/mm³), 단백질 증가, oligoclonal band (-)
+· 치료: IV methylprednisolone 1 g/day × 3~5일, 반응 불량 시 혈장교환술 / IVIg
+· 예후: 약 1/3 완전히 회복, 일부는 보행 장애 지속
+26) 횡단척수염(transverse myelitis): 염증(myelitis)이 척수 단면 전체에 생긴 것. 급성~아급성(대부분 급성). 운동·감각 증상, sensory level(병변 이하 감각저하), 자율신경 증상.
+원인:
+감염 후/백신 후 : GBS처럼 감염에 대항한 면역반응이 신경을 공격
+CNS demyelinating disease(5교시에 배울 것)의 하나의 presentation으로 myelitis로 나타날 수 있고 connective tissue disease(류마티스 질환이 신경계로 발현하는 경우가 생각보다 많음 – 이것저것 다 해봤는데 안 나오고 FANA 양성이면 류마티스 쪽 문제인 경우 종종 있음).
+MRI: T2W image에서 high signal. LETM = 병변이 길쭉한(longitudinally extensive) 경우, 대부분 NMOSD 환자가 LETM 형태. 자가항체(NMOSD 등의 항체)가 검출되지 않아도 재발 위험 있음.
+CSF: 염증이라 세포 증가는 조금 있지만 infection처럼 200~300을 넘지 않음, 단백 증가. oligoclonal band는 MS에서 양성, idiopathic transverse myelitis에서는 oligoclonal band가 일반적으로 음성.
+치료: 고용량 steroid 1g 3~5일. 반응 불량 시 plasma exchange, IVIG – 무조건 다 쓸 수 있는 건 아니고 NMOSD 확인되면 plasma exchange 가능. idiopathic transverse myelitis는 보통 steroid만 쓰고 경과 관찰.
+예후: 1/3은 완전 회복, 일부는 보행장애 지속.
+9. spinal cord의 끝쪽에 병변
+conus medullaris에 문제가 생기냐, cauda equina에 문제가 생기냐에 따라 증상이 다르다
+1) conus medullaris lesions
+22) 의자에 닿는 부분에 감각이 무뎌짐 (오른쪽 그림), 통증은 흔하지 않다
+* spinal cord가 쭉 내려오다가, L1,2 vertebra 정도에서 끝나는데, 이 부분 : conus medullaris
+* 그 밑 : cauda equina
+• Paralysis of pelvic floor muscles
+cord의 끝 쪽에서 나오는 신경은 pelvic 쪽 근육, bladder 등을 조절하므로 여기에 병변이 생기면 보통 대소변 장애가 초기에 나온다.
+26검)conus medullaris가 S1~S4이므로 이쪽 관련된 근육들이 pelvic floor muscle을 involve 가능.
+증상
+• Early sphincter dysfunction
+• Autonomous neurogenic bladder (자율신경인성방광 23검, 잔뇨량 증가)
+(loss of voluntary initiation of micturition, increased residual urine, absent vesical sensation)
+• Constipation, impaired erection & ejaculation
+• Symmetric saddle anesthesia 말 안장 앉는 부위의 감각이 무딤 25Pま
+• Pain is not common but may occur late 25Pまcauda equina와 비교하면 나중에 옴.
+- symmetric하게 생김
+pain이 dominant하지는 않음
+sphincter dysfunction이 초기에 생김
+2) cauda equina lesions
+23검) 강의안 사진 추가
+22) 대부분 디스크에 의해 발생, L3 이하의 lumbar, sacral root에서 발생, 심한 통증
+disc나 spinal stenosis 때문에 생김
+23검) 교수님께서 왼쪽 그림을 보고 L2이하라고 말씀하시지만 강의안 내용을 보신 후로는 L3이하라고 하십니다.
+• Due to compression of lumbar & sacral roots below L3 vertebral level
+• Radicular pain in distribution of lumbosacral roots
+• Pain may be unilateral or asymmetric 눌리는 게 원인이기 때문에 보통 한 쪽만
+• With extensive lesions, flaccid, hypotonic, areflexic paralysis that affects glutei, post thigh m., anterolat m. of leg & foot.
+• Asymmetric sensory loss in saddle region (anal, perineal & genital regions extending to dorsal aspect of thigh, anterolateral aspect of leg & outer aspect of foot)
+• Achilles tendon reflex(S1-S2) : absent
+• Patellar reflex (L2-L4) : variable
+• Sphincter change는 conus medullaris lesion과 유사하나 더 후기에 발생하는 경향
+asymmetric하게 생김
+pain이 dominant. 특히 radicular pain.
+sphincter dysfunction이 후기에 생김
+paralysis that affects glutei, post thigh m., anterolateral m. of leg & foot
+26검) pain은 cauda equina, symmetric은 conus medullaris 이 정도로만 기억! 26Pま
+* Conus medullaris lesions VS cauda equina lesions 20Pま21Pま 26Pま 읽어보세요
+Conus medullaris lesions 항문 주변의 감각이 먹먹하다
+late pain, early sphincter dysfunction
+symmetrical sensory manifestation
+Cauda equina 항문 주변의 통증이 주 호소
+early pain, late sphincter manifestations 25Pま
+asymmetrical sensory findings
+26) pain dominant하면 cauda equina, symmetric하면 conus medullaris 정도로만 기억하라고 하심.
+22검) 앞에서는 해부학적 구조에 따라 병을 구분했다면, 이번엔 원인에 따라 구분한 것입니다.
+Ⅱ. 말초신경질환(Peripheral neuropathy)
+지금까지 배운 건 spinal cord, 이제부터는 peripheral에 대해 배워볼 것
+수업성과
+• 말초신경질환들을 침범 부위, 원인, 임상 경과에 따라 분류할 수 있다.
+• 기얭-바레 증후군 (Guillain-Barre syndrome, GBS), 만성염증탈수초다발
+신경병증 (Chronic inflammatory demyelinating polyneuropathy, CIDP)
+의 원인과 기전, 치료법에 대해서 설명할 수 있다.
+서론
+1. peripheral nerve system
+22) 해부학적으로 CNS와 PNS의 경계 : spinal cord를 싸고 있는 pia mater
+< peripheral nerve system을 구성하고 있는 것들 >
+- Nerve root (dorsal + ventral)
+- Dorsal root ganglion Sensory는 DRG에 핵이 존재하고, motor은 ant. horn cell에 핵이 존재
+- Nerve plexus : spinal n.가 자기들끼리 얼기설기 얽혔다가 peripheral n.를 이루면서 나감
+예) brachial plexus (오른쪽 그림), lumbosacral plexus
+- peripheral nerve ex) median n., ulnar n.
+- Cranial nerve (1,2번 뇌신경제외)
+- Autonomic nerve
+※ cranial n.도 peripheral nerve system임!(Cranial n. palsy 포함) 그러나 1,2번은 발생학적으로 CNS에 속함
+26) 5교시 CNS demyelinating disease에서 2번 신경 optic neuritis가 증상으로 잘 나타나는 것을 봐도 2번은 peripheral n.가 아님.
+2. Large/Small fiber
+nerve마다 크기가 다르고 myelination의 정도, 역할이 다르다.
+- motor는 모두 large fiber
+- position, vibration, position perception 관련은 large fiber (post. column 쪽으로 올라가는)
+- pain, temperature 관련은 small fiber (Spinothalamic tract으로 올라가는)
+- autonomic n.도 small fiber
+26) 당뇨는 small fiber 먼저 → 심해지면 large fiber, GBS는 주로 myelin을 침범하므로 large fiber에 훨씬 크게 영향.
+26검) large fiber는 다 myelin이 되어 있고 small fiber는 myelin이 안되어 있을 수도 있다.
+대표적으로 c fiber가 autonomic
+당뇨는 우선 미세 혈액순환 장애가 오기 때문에 small fiber가 먼저 영향을 받고 이후에 large fiber가 영향을 받는다.
+GBS는 주로 myelin을 침범하는 개념이기 때문에 large fiber에 영향을 크게 받는 점이 다름
+#classification of peripheral neuropathy by distribution
+26검) 다발단일신경병증: peroneal neuropathy와 ulnar neuropathy가 같이 존재
+26) multiple mononeuropathy의 대표 질환: vasculitis.
+26검) 다발신경병증: polyneuropathy
+중첩된 다발 단일신경병증: 다발신경병증이 오래되면 헷갈릴수도 있고 기본적으로 distal symmetric polyneuropathy가 있는데 압박되기 쉬운 부분에 mononeuropathy가 같이 있는 믹스된 타입의 증상 패턴을 보임.(당뇨 환자에서 잘 나타남).
+polyneuropathy의 m/c원인은 당뇨
+Large/Small fiber 침범에 따라 증상이 다르다.
+당뇨는 우선 미세 혈액순환 장애가 오기 때문에 small fiber가 먼저 영향을 받고 이후에 large fiber가 영향을 받는다.
+- Large fiber Neuropathy: position, vibration, light touch, motor에 문제
+- Small fiber neuropathy: motor weakness가 없다. (motor는 모두 Large fiber!)
+- Acute mononeuropathies: CN III, VI만 단독으로 문제되는 mononeuropathy도 생길 수 있다.
+- Entrapments: 당뇨환자의 peripheral n.는 굉장히 약해져 있으므로 똑같이 눌려도 neuropathy 발생률이 높다. (median, ulnar, popliteal n.) - 교수님께서는 radial, ulnar, peroneal에 잘 발생한다 하셨습니다.
+3. History taking & N/Ex
+peripheral neuropathy가 의심되는 환자가 왔을 때, history taking과 neurologic exam가 중요
+1) Temporal profile 26Pま
+: 질병의 경과 (acute하게 생겼는지/subacute하게 생겼는지/chronic하게 생겼는지)
+acute 4주 이내
+subacute 4주 ~ 두 달 정도
+chronic 두 달 이상
+26) 올해는 acute 4주 이내, chronic 2개월 이상, 그 사이를 subacute라고 하심
+(26초: acute기준 수치 바뀜. 2주 -> 4주)
+2) focal, multifocal or diffuse : 병변의 위치
+왼) mononeuropathy : focal하게 한 부분에만 국소적으로 생김
+가운데) polyneuropathy : symmetric하게 distal부터 위쪽으로 diffuse하게 진행되는 분포.
+오) mononeuropathy multiplex = multiple mononeuropathy : focal한 부분이 여러 군데 있음
+3) 감각 증상
+- Negative Sx. : sensory loss, hypoesthesia
+- Positive Sx. : paresthesia, dysesthesia, pain, causalgia
+(음성증상 - peripheral n.의 기능이 저하됐을 때; 감각이 무디다)
+(양성증상 - peripheral n.가 너무 과민해졌을 때; 망가졌다 regeneration, inflammation -> 저리다)
+26) ex. diabetic neuropathy(small fiber) : 처음엔 저릿저릿한 양성 증상 → 시간 지나 망가지면 음성 증상(먹먹하고 발을 딛어도 무슨 느낌인지 모르겠고 양말을 3~4겹 신은 느낌).
+4) 운동 증상
+- Negative Sx. (음성증상) : muscle weakness
+- Positive Sx. (양성증상) : fasciculation, myokymia, tremor,
+muscle cramp(근육이 수축했다가 잘 이완하지 못하고 있는 상태)
+5) 자율신경증상
+- orthostatic hypotension, sweating disorder, urinary, bowel dysfunction, sexual dysfunction
+4. nomenclature in the description of pain and abnormal sensation
+22) -esthesia: 감각의 문제 / -algesia: 통각의 문제
+22검) Hyperpathia는 hyperalgesia와 동일하게 한글로 해석되지만, 뜻이 다릅니다.
+26) paresthesia가 가장 넓은 감각이상을 의미, dysesthesia는 불쾌한 감각을 의미 (더 좁은 의미) allodynia: 보통은 통증이 아닌 자극인데 chronic pain 환자가 살짝 닿아도 너무 아파하는 것. hyperpathia: 저강도 자극에서는 오히려 통각 저하인데 반복적 고강도 자극에서는 hyperalgesia처럼 느끼는 것.
+26초) 아래 두 가지 구분 주의하라 하셨습니다.
+allodynia vs hyperpathia
+hyperalgesia vs hyperpathia
+22검) 똑같은 뜻이니 읽어보세요~ 하고 넘어가심
+5-1. Diagnostic test – Edx. 21Pま 22Pま 23Pま
+peripheral neuropathy가 있는 환자를 진단하기 위해서, 진단학적으로 어떤 검사들이 있는지
+Nerve conduction study(NCS) 신경전도검사
+Electromyography(EMG) 근전도검사
+: 근육에 바늘을 찔러서 전기적 신호를 본다. neuropathy에서 근육 위축을 보는데 사용됨.
+Repetitive nerve stimulation test (RNST) 반복신경자극검사 = Jolly test
+: 내일 배울 neuromuscular junction disorder[예) myasthenia gravis] 진단하기 위해서 사용 20주ま
+(오늘 배울 peripheral n. system은 위의 두 가지 검사가 중요)
+Evoked potentials (EP) 23검) 유발전이검사
+– Somatosensory evoked potentials :감각 신경을 자극해서 brain에서의 반응 기록
+– Motor evoked potentials : 위와 반대. brain에 자기장을 이용해서 자극을 봄.
+26검) 신경전도검사: 전극을 붙인 후 전기자극을 줘서 신경의 크기나 속도 등을 기록
+근전도 검사: 해당 근육을 찔러서 neuropathic인지 myopathic인지 구별
+신경과 의사는 환자가 힘이 없다고 해서 오면은
+UMN (뇌, 척수, corticospnial tract의 문제)
+LMN
+3. Neuromuscular junction
+4. Myopathy
+4가지 중 어디가 문제인지를 생각해야 한다.
+이런 검사들을 전기 생리학적 검사라 한다. LMN 증상을 보는 데 유용한 검사.
+22) 환자가 와서 검사해봤는데 motor weakness가 있다 > 어디가 문제일지 생각해봐야 한다.
+23검) 23추가된 내용 Evoked potentials, 강의안 색깔에 맞게 NCS, EMG, RNST, EP 검은색으로 변경
+Motor weakness – 병변의 위치를 알아야 한다.
+- Upper motor neuron(MEP)
+: Motor cortex / white matter / basal ganglia / brainstem / spinal cord
+DTR 항진되고 spasticity가 보이면 UMN > CNS쪽을 검사(brain MRI)
+- Lower motor neuron (NCS/EMG/RNST)
+DTR 감소, fasciculation 보이면 LMN > NCS/EMG/RNST
+• Neuropathy ⟫Anatomically : Root/plexus/some nerve(s) (N/Ex 통해 해부학적 위치 감별)
+⟫Pathologically (NCS, EMG) : Axonal type, Demyelinating type
+- Neuromuscular junction (RNST) 신호를 못 받는 문제일 수 있다.
+- Myopathy (EMG) 신경은 문제없는데 근육의 문제일 수 있다.
+NCS/EMG/RNST는 Lower motor neuron의 이상을 보는 검사! 21Pま 26Pま
+예) 뇌경색 환자의 경우 upper motor neuron의 이상에 의한 motor weakness가 나타남.
+NCS/EMG/RNST 검사를 해도 이상이 나오지 않음.
+26) MEP는 자기장 stimulator로 motor cortex를 자극해 근육에서 기록 → UMN 경로 문제 확인
+.NCS/EMG는 LMN이하의 peripheral nerve 확인. 환자가 뇌경색으로 힘이 없으면 NCS/EMG에 이상은 없다. 물론 시간이 아주 지나 안 써서 muscle atrophy가 오면 이상이 나올 수 있지만, 이론적으로 급성기 뇌경색 환자는 NCS/EMG 이상 X.
+Lower motor neuron의 이상에 의한 motor weakness에는 Neuropathy, Neuromuscular junction,
+Myopathy가 있음
+Neuropathy 환자에게 NCS를 통해 axonal type과 demyelinating type(발생한 기전이 axon의 문제인지 demyelinating의 문제인지)를 구별할 수 있음
+26) 어려울 수 있고 다 알 필요는 없지만 나중에 실습 나왔을 때 "이런 검사구나" 할 수 있게 이야기하셨다고 함.
+19 설명) - Upper motor neuron sign (spasticity, hyperreflexia 등)을 보이면
+neurologic exam만으로도 감별이 가능하다.
+- Lower motor neuron sign이 보이면 EMG/NCS/RNST 로 감별한다.
+Myopathy : EMG로 특징적인 fasciculation이나 fibrillation 확인
+Neuropathy : NCS로 Axonal type과 Demyelinating type 구분
+Neuromuscular junction : (myasthenia gravis 같은 경우) RNST 시행
+환자의 증상을 보고 필요한 적절한 검사를 선택하여 시행한다.
+23검) 강의안 내용과 색깔에 맞게 변경
+5-2. Diagnostic test – lab, biopsy, gene study
+• Serology – 말초신경질환은 내과적 질환 때문에 생기는 경우가 많기 때문에 중요.
+– CBC, ESR, CRP, glucose, HbA1c 26Pま, BUN/Cr, LFT, TFT, vit B12, folate, protein EP, immunofixation EP, VDRL, HIV
+26) 말초신경은 전신에 있다. 따라서 어떤 전신질환이든 말초신경병증을 일으킬 수 있음.
+HbA1c : 매우 중요. 당뇨 감별., Diabetic neuropathy도 중요
+protein EP/IFE : monoclonal gammopathy, multiple myeloma 감별 (Ig 증가 → peripheral n. 침범).
+– ganglioside Ab : GBS 길랑바레 증후군
+– AchR Ab : MG 근무력증
+– paraneoplastic auto Ab : Paraneoplastic syndrome. 종양에 대한 면역반응으로 자가 항체가 생김.
+peripheral n.가 전신에 있으므로 systemic disease가 동반되는 경우가 많으므로 serum 검사
+- hematologic malignancy(monoclonal gammopathy)가 있을 때도 있으므로 immunofixation EP 검사
+- VDRL, HIV같은 infection도 확인
+• Imaging: MRI, ultrasonography 신경의 구조적인 문제 보려고 할 때, 특히 compressive lesion 의심 시 MRI
+• Biopsy : Nerve, Muscle, Skin pathologic하게 confirm하기 위해
+• Gene study, Pedigree 유전질환이 원인인 경우도 많아 유용하다.
+#approach to peripheral neuropathy 26new
+26초) 표 전체적으로 읽고 넘어가셨습니다.
+6. 해부학적 형태 또는 임상 증상에 따른 분류
+peripheral neuropathy를, 해부학적인 위치나 또는 임상양상에 따라서 6가지로 정도로 구분
+1. Mononeuropathy 하나의 말초신경에 병변
+2. Polyneuropathy 다발성
+3. Multiple mononeuropathies(mononeuritis multiplex) mononeuropathy가 여러 개 있는 경우
+4. Pure motor or sensory neuropathy motor나 sensory만 있는 경우
+5. Plexopathy plexus에 병변이 생긴 경우
+6. Radiculopathy or polyradiculopathy nerve root에 문제가 생긴 경우, 여러개의 n. root 문제인 경우
+7. 원인에 따른 분류
+1. Inflammation
+2. Toxic, Metabolic – diabetic
+3. Vasculitic rheumatologic disease에 동반해 발생되는 경우
+4. Compression, entrapment 압박이 잘 생기는 부분에 발생
+5. Hereditary 유전적으로 생기는 경우
+6. paraneoplastic 암과 동반
+슥 훑고 가셨습니다.
+이제부터는 이 중에서, 대표적인 질환들에 대해 볼 것.
+[각론]
+Polyneuropathy
+1) Guillain-Barre syndrome
+2) Chronic inflammatory demyelinating polyradiculoneuropathy
+2. Hereditary peripheral nerve disorder
+3. Mononeuropathy
+각론
+[1] Polyneuropathy
+1. Guillain-Barre syndrome (GBS) 20,21,22ま 25ま 19,20,21,22,23Pま 26Pま
+26) GBS가 중요하다 – 시험에도 나오고, 신경과 의사가 아니더라도 환자를 놓쳐서는 안 되니 잘 알아둬야 함.
+길랑 바레라고 많이 발음하는데 실제 발음은 기앵 바레라고 합니다.
+26) 예전엔 길랑바레/길랭바레였지만 이제 교과서에도 기앵-바레 증후군으로 바뀌었다고 하심.
+1) Introduction
+• Characteristics 20ま
+– Acute 23Pま, frequently severe, rapidly damages peripheral nerves acute, severe, rapidly
+– Polyradiculoneuropathy peripheral뿐만 아니라 root도 같이 침범한 경우
+– Autoimmune 기전은 자가면역으로 인한 염증
+– Areflexic motor paralysis with or without sensory disturbance
+Areflexia(DTR의 소실)가 특징, 감각증상은 있을 수도 없을 수도
+• Incidence
+– 1-2 cases per 100,000 world wide
+• Named after French neurologists : George Guillain & Jean Alexandre Barre (1916년)
+George Guillain과 Jean Alexandre Barre라는 neurology 의사가, 군의관으로 1차 세계 대전에 참전했을 때 병사 두 명 정도가 증상들을 보여서 발견 ⇒ Named after french neurologists : George Guillain & Jean Alexandre Barre (1916)
+• Most common cause of sudden-onset flaccid paralysis
+응급실로 오는(sudden-onset) 축쳐진 이완성마비의 가장 흔한 원인
+• Males > Females : 1.5-2배
+26) 1차 세계대전 때 군인들이 갑자기 마비됐다가 시간 지나 완전히 회복되는 걸 보고 두 신경과 의사 이름을 붙임. 응급실로 오는 flaccid(이완성, spasticity 아님) 마비의 가장 흔한 원인, 이유는 모르지만 남자에서 조금 더 많음.
+2) Antecedent events(선행요인) 22검) 75% 정도는 GBS의 선행사건이 있다.
+: 60~70% of cases of GBS are preceded 1 to 3 weeks by an acute infectious process, usually
+respiratory or gastrointestinal : 감염 과거력을 가지는 경우가 많기 때문에 꼭 history확인!
+26) 올해는 1~3주 전 선행 감염이 60~70%(구:75%) 환자에서 있다고 하심.
+예) 설사 후 힘들어서 못 걷는 줄 알았는데 회복됐는데도 다리에 힘이 없어서 못 걷겠어요.
+- Campylobacter jejuni (25~50%) 26Pま AMAN type 잘 일으킴
+(i.e. 2주 전에 5일간 장염에 걸렸었는데 3~4일 전부터 힘이 없어요)
+- Human herpes virus infection, often
+- CMV or Epstein-Barr virus
+- Mycoplasma pneumoniae
+- Recent immunization 25ま 26Pま 백신도 원인일 수 있음!
+: swine influenza vaccine, influenza vaccines, rabies vaccine
+↳ 1976년 돼지독감 때 미국에서 대규모로 백신 접종을 시행했는데 GBS 유병률이 더 높아짐
++) 코로나 백신도, 인플루엔자 백신처럼 벡터기반으로 만들어진 아스트라제네카 백신 같은 경우에는 GBS를 유발할 수 있음. 화이자나 모더나 같은 mRNA 백신의 경우에는 아직까 지는 관련성 X.
+26검) GBS는 백신 맞고 생길 수 있다 기억해주세요! 26Pま
+3) Pathophysiology - Molecular mimicry
+1. pathogen(campylobacter jejuni)이 들어왔을 때 우리 몸에서는 싸우기 위해서 여러 면역 반응들이 일어남
+2. 그렇게 해서 antibody가 만들어짐
+3. 이 antibody가 Campylobacter jejuni 나 pathogen들하고만 반응을 하고 끝나야 되는데, neuron에 있는 ganglioside 쪽에서 molecular mimicry(유사한 구조)가 보여서 여기로 와서 침범
+⇒ postinfectious로 생길 수 있는 autoimmune neuropathy다!
+26검)강의안 22p로 전면 수정
+4) Clinical manifestations subtype과 관계없이 공통적인 증상 19Pま, 21ま
+• Ascending paralysis(하지부터 시작하여 상지로 올라감), hours to a few days 21ま
+-legs are usually more affected than the arms
+이틀전부터 다리에 힘이 없었는데 오늘은 젓가락질도 안돼요
+facial diparesis is present in 50% of affected individuals 50% : facial diparesis(양쪽 얼굴마비) 20ま 25ま
+-보통 구안와사는 한쪽만 오는데 GBS는 양쪽으로 온다. ascending paralysis와 같이 나타나면 거의 GBS를 확신할 수 있다.
+• bulbar weakness and difficulty with handling secretions and maintaining an airway
+⇒ dysarthria, dysphagia
+• Cranial nerve involvement
+-50% of patients
+-Bilateral facial weakness (m/c, ophthalmoplegia, bulbar weakness)
+• Deep tendon reflexes usually disappear
+-within the first few days of onset 20ま
+• Cutaneous sensory deficits sensory는 있을 수도, 없을 수도 있습니다
+: pain, temperature 문제는 비교적 mild.
+: functions of large sensory fibers, such as deep tendon reflexes and proprioception, are more severely affected
+AIDP 같은 경우 demyelinating이기 때문에 DTR, position, vibration, proprioception 같은 large fiber 문제는 조금 더 severely affected.
+• Autonomic involvement is common
+: Blood pressure fluctuation, postural hypotension, cardiac dysrhythmias.
+이러한 autonomic 증상이 심하면(dysrhythmia) 급사 가능. 예후가 안 좋음.
+• 20-30% require ventilatory assistance
+인공호흡기까지 필요한 호흡마비 동반
+• Deep aching pain in weakened muscles, which patients liken to having overexercised the previous day.
+운동하고 나서 호소하는 근육통처럼 myalgia 동반될 수 있음, 갑자기 nerve에 문제가 생기면서 m.의 denervation에 의한 myalgia
+23검) 강의안 색깔에 맞게 파랑색으로변경 Deep aching pain, 예후가 안 좋음
+내용 추가 functions of sensory fibers, such as deep tendon reflexes and proprioception, are more severely affected
+5) Subtype “Full term에 질병의 특징이 잘 나와있어요”
+• AIDP (acute inflammatory demyelinating polyneuropathy)
+대표적인 subtype, 예전에는 길랑바레 하면 AIDP뿐이었음, 요새 아시아는 AMAN type도 많다
+• AMAN (acute motor axonal neuropathy) 26검)축삭 자체를 망가뜨림
+– Acute axonal form of GBS
+• AMSAN (acute motor and sensory axonal neuropathy)
+• Miller Fisher syndrome -소뇌 쪽도 같이 침범
+– Ophthalmoplegia(눈동자가 잘 안움직여 diplopia 호소), ataxia, areflexia
+• 기타
+ ASAN (acute sensory ataxic neuropathy)
+ Bickerstaff`s brainstem encephalopathy
+ Acute ophthalmoplegia without ataxia
+ Pharyngeal-cervical-brachial variant 등
+23검) 사진추가, 언급 x
+22) AIDP - demyelinating: myelin이 벗겨지는 증상
+- AMAN – axonal: axon이 침범
+- AMSAN – motor, sensory 둘다 involve
+- Miller Fisher – triad: ophthalmoplegia(눈이 안움직임 – diplopia..), ataxia(weakness는 아니고 비틀비틀 걷는 수준), areflexia
+- Bickerstaff’s brainstem encephalopathy: brain stem만 침범해서 의식저하 동반
+- pharyngeal-cervical-brachial(PCB) variant: GBS는 보통 하지쪽 영향주는데 상지쪽 weakness만 있음
+26) GBS variant별 증상 패턴 (위 그림) 26new
+· Classic sensorimotor : 가장 전형적, 예전(서양)엔 AIDP가 더 흔함
+· Pure motor : 운동만 침범
+· Pure sensory : 감각만 침범, 흔하지 않음
+· Paraparetic : 양쪽 다리만 침범
+· Pharyngeal-cervical-brachial : 잘 걸어다니는데 삼킴이 안 돼 콧줄, 팔을 못 올림
+· Bilateral facial palsy with paresthesia : 양측 안면마비 + 감각이상
+· Miller Fisher : weakness가 아니라 균형을 못 잡고 흔들리는 ataxia 26Pま
+· Bickerstaff brainstem encephalitis : CNS 침범이라 의식저하 동반 가능(GBS는 원래 의식저하 X). 기전이 ganglioside Ab라서 GBS에 포함
+26) AMAN·AMSAN(axonal type)은 C. jejuni 감염 후에 더 많이 오고 weakness가 심함
+6) Miller Fisher Syndrome (MFS) 21Pま 25ま 25Pま
+• Subtype 중 하나
+• 실제적으로 weakness는 아님
+• Rapidly evolving ataxia and areflexia (DTR 소실) of limbs without weakness,
+and ophthalmoplegia often with pupillary paralysis – triad를 보임 (빨간글씨)
+• 5% of all GBS cases
+• Anti-GQ1b IgG antibodies are found in 90% 23王Pま 25ま 25Pま 26Pま 항체 이름(꼭알아두세요.)
+26) GBS는 acute이지만 관련 antibody들은 IgM이 아니라 대부분 IgG type이라고 생각하면 됨. MFS는 복시를 많이 호소(눈동자 움직임 X), DTR 소실, weakness는 아님.
+↳ 주로 extraocular motor nerve에 많이 작용
+길랑바레에는 anti-GM, GD, GQ Ab 존재.
+MFS에서는 특징적으로 anti-GQ가 많다.
+• Anti-GQ1b antibodies are not found in other forms of GBS unless there is extraocular motor nerve involvement.
+• Extraocular motor nerves are enriched in GQ1b gangliosides in comparison to limb nerves.
+GQ1b Ab가 extraocular motor n. 공격하여 extraocular symptom 발생.
+7) Laboratory Features - 진단에 도움이 되는 건 맞지만 절대적인 확진 검사는 아니다.
+• CSF findings 20, 21Pま, 22ま
+- Elevated CSF protein level
+- 50 to 300 mg/dL without accompanying pleocytosis
+( 정상 : 50미만 - 안성환 교수님 부분에서 15~50으로 배웠습니다. )
+: Protein은 100에서 많게는 1000까지 증가할 수 있음 20ま21Pま
+: “Albuminocytologic dissociation” 20,21,25,26Pま20,25ま 22) AIDP type에서 조금 더 특징적
+: 알부민, 즉 protein은 많이 증가하고, WBC는 거의 증가하지 않는, 둘이 서로 다른 소견을 보임
+: Often normal when symptoms have been present for 48 hrs
+- 초기에는 정상으로 보임→처음에 검사해서 이상소견이 안 보였다고 해서 GBS를 rule-out X 25Pま
+- By the end of the first week transient increase in the CSF white cell count (10~100/uL)
+: WBC는 거의 증가하지 않음 (많아야 20개 미만정도) 20ま21Pま
+Protein이 증가하는 건 뇌수막염 같은 감염성 질환에서도 나타나지만 WBC가 거의 증가하지 않는 게 감별 포인트
+• Anti-ganglioside antibody 23검) 23추가된 내용
+이런 antibody들이 나타날 수 있는데 Miller Fisher syndrome은 GQ1b라는 거 꼭 기억!!
+26검) Acute motor axonal neuropathy – GM1
+Pharyngeal – cervical – brachial weakness – GT1a
+Miller Fisher syndrome - GQ1b
+8) Electrodiagnostic features : 전기진단적 검사; NCS, EMG
+: 신경전도검사(NCS)가 제일 중요! Demyelination인지 axon문제인지 감별해야함!
+• Mild or absent in the early stages of GBS and lag behind the clinical symptoms.
+22) 검사소견이 증상보다 뒤쪽으로 반영되어, 이미 증상이 나타나 못 걸어다니는데 신경전도검사는 괜찮은걸로 나올 수 있음
+왼쪽 사진 설명 – (26초)올해 강의안엔 없습니다
+위: distal에서 자극했을 때/ 아래: proximal에서 자극했을 때
+왼) demyelinating neuropathy: myelin이 벗겨지면서 전도(속도)가 느려짐, 크기는 비교적 문제없음
+오) axonal neuropathy: 속도는 괜찮은데 크기가 작아져 있음
+26) 오른쪽 사진 설명 26new
+강의안 그림은 scale이 달라서(2mV vs 1mV) 두 개 크기가 비슷해 보이지만 axonal 쪽이 더 작은 것이라고 하심.
+A. demyelinating = 늘어나는 쪽(distal latency 증가, velocity 저하)
+B. axonal = 작아지는 쪽(amplitude 감소, CMAP 감소)
+이 정도로만 기억하면 된다.
+• Demyelination 속도 저하 -> AIDP는 demyelination이 특징적
+- prolonged distal latencies
+- conduction velocity slowing
+- evidence of conduction block
+- temporal dispersion of compound action potential
+• Axonal pathology 크기 저하 -> AMAN type
+- reduced amplitude of compound action potentials without conduction slowing or prolongation of distal latencies
+22검) 위에 회색표시한 내용들은 그래프 해석을 말로 풀어 표현한 것입니다.
+9) Diagnostic criteria (Asbury and Cornblath, Ann Neurol 1990) 21ま
+: 1990년도에 발표된 고전적인 기준. 개정이 계속 되고 있지만 일단..
+REQUIRED 26Pま: 필수 조건
+1. Progressive weakness of 2 or more limbs
+: 진행하는 weakness가 최소 두 개 이상의 팔다리에서 보임 20ま
+2. Areflexia or hyporeflexia
+: DTR은 없거나 저하 20ま
+SUPPORTIVE
+1. progression < 4 weeks 21Pま
+: 4주 이내로 progression해야 함. 대부분은 5일 전부터 발생해서 많이 옴.
+if) 환자가 두 달 전부터 그랬다고 한다면 GBS보다는 다른 걸 생각.
+2. Relatively symmetric weakness
+3. sensory symptom or signs
+4. Facial nerve or other cranial nerve involvement
+5. Autonomic dysfunction
+6. CSF protein elevation, CSF cell count < 20/mm³ 21ま20ま21Pま
+일반적 infection과는 다른 소견
+7. Electrophysiologic evidence of demyelinating or axonal neuropathy
+: 신경전도 검사에서 demyelinating이나 axonal type의 이상을 보일 수 있음
+8. Recovery 21Pま, 23Pま(23검, 가장 중요한 것은)
+: 회복이 될 수 있음. 가장 안 좋은 시기까지 가더라도 조금씩이라도 좋아져서 full recovery가
+되거나, 후유증은 남지만 그래도 안 좋았을 때보다는 훨씬 더 recovery됨.
+23검) GBS는 회복이 되는 질환이다. 계속 재발 시, 다음에 나오는 CIDP를 의심해야 한다.
+[e.g., vasculitis ( polyarteritis nodosa , systemic lupus erythematosus, Churg-Strauss syndrome),
+toxins(organophosphates, lead), botulism, diphtheria, porphyria, localized spinal cord or cauda equina syndrome]
+26) GBS와 증상이 비슷한 다른 질환들. 배제 진단 필요.
+26검) ganglioside antibody가 항상 잘 나오지는 않고 그래서 GBS가 아니라고 할 수 없어서 배제 진단이 필요
+* 다른 진단기준 23추가
+여러 subtype에 대한 내용을 반영한 새로운 진단기준. Miller Fisher syndrome에 GQ1b확인.
+26) 2014년 기준. 다 읽어볼 필요 없고 이런 subtype들이 있더라 정도로만.
+pharyngeal-cervical-brachial weakness같은 경우 dysarthria, dysphagia 아주 심하고 상지 쪽 weakness가 나타나는데 GT1a나 GQ1b가 나타난다.
+26) ganglioside antibody는 항상 잘 나오지 않음 – 나오면 땡큐지만 안 나왔다고 GBS가 아니라고 할 수 없으므로 배제진단(vasculitis, toxin 등)을 꼭 생각해야 함. 1990년 진단기준을 지금도 씀.
+10) Treatment 20,21,22ま 20王Pま21,22,23,25,26Pま ”중요하다는 건 이유가 있겠죠?“
+• If the diagnosis is strongly suspected, treatment should be initiated without waiting for evolution of the characteristic electrodiagnostic and CSF findings to occur.
+: 길리안바레증후군이 강하게 의심된다면, 지체 없이 26Pま 치료를 시작해야함! 25Pま
+첫 번째 운동증상이 나오고 2주가 지나면 immunotherapy는 더 이상 효과가 없음.
+진행 속도가 빠른 경우 IVIG 투여까지의 시간이 예후에 큰 영향을 미친다.
+다른 병으로 확인 되어도 늦게 투여하여 발생한 후유증보다는 낫기 때문에 지체 없이 사용한다.
+26) 조금이라도 의심되면 기다리지 말고 치료. CSF protein이 정상인 건 치료 시작에 중요하지 않음(48시간 이내엔 정상일 수 있고 더 지나도 안 오르는 사람도 있음).
+선행감염 확실 + 갑자기 weakness → 치료 : 2주(길게는 4주) 넘어가서 치료하는 건 의미 없음 – 안해도 회복될 건 회복되고 sequelae(후유증) 남을 건 남으므로 무조건 빨리!
+★★★ High-dose intravenous immune globulin (IVIg)(면역글로불린) 22Pま21ま20ま 20Pま21Pま
+- 사용하기 쉽고 안전
+- 하루 5번, 총 2g/kg
+★ Plasmapheresis(혈장교환술) IVIg와 효과는 동일하지만 훨씬 침습적이라 IVIg를 먼저 사용 22Pま
+- 효과는 동등
+– 40 to 50 mL/kg plasma exchange four times over a week
+– Complications : Shock, arrhythmia, central catheter infection
+- 두 개를 같이 썼을 때 효과가 더 좋아지는 것은 아니다. IVIg만 쓰거나 Plasmapheresis만 시행.
+(IVIG는 주사. Plasmapheresis는 투석할 때처럼 central line도 잡고, 투석 기계 돌리고 해야됨.)
+26) 효과가 같으므로 더 편한 IVIG주로 사용. 두 개 같이 하는 건 효과도 별로 없고 심평원 기준상 삭감되므로 둘 중 하나만 빨리.
+☆ Glucocorticoids(스테로이드)는 효과 없음. 20,21,22,26Pま,20ま
+- 대부분의 면역질환에서 스테로이드는 효과적이지만, GBS에는 효과 없음
+- 정확한 원인 모른다. 스테로이드는 기본적으로 antibody 생성 과정에 관여해 새로운 Ab가 생기는 걸 막는 데 초점이 맞춰져 있는데 GBS는 이미 만들어진 Ab들이 증상을 일으키는 것이기 때문.
+- 또 스테로이드는 macrophage도 억제하는데 macrophage가 신경 손상이 있을 때 상황을 정리하는 역할을 하기 때문에 오히려 신경에 더 damage를 줄 수 있음.
+11) Critical care
+• Vital capacity, cardiovascular status, and chest physiotherapy
+• 30% of patients with GBS require ventilatory assistance
+• Prevention of pressure sore
+• Daily range-of-motion exercises to avoid joint contractures
+• Daily reassurance as to the generally good outlook for recovery
+: 갑자기 생기는 질환이다보니 환자가 무서워할 수 있음. 환자가 weakness가 심해서 꼼짝도 못하고 있더라도 이것은 좋아질 수 있는 질환이라고 계속적으로 이야기를 해줘야됨. 그렇다고 모든 환자가 다 100프로 회복되는 건 아님...
+26) GBS가 확실하다면 3~4주 ventilator를 하고 있더라도 대부분 ventilator는 벗어날 정도로 회복되니 안심시켜주면 된다.
+12) Prognosis
+• Approximately 80% : a full functional recovery within several months to a year
+대부분 예후 좋다
+• Mortality rate : 3-10% - 주로 pulmonary complication으로 사망
+• Minor findings on examination (such as areflexia) may persist.
+• Worst in patients with severe proximal motor and sensory axonal damage
+– successful regeneration cannot occur
+• Poor prognostic factor AMAN type은 특히 회복이 더 잘 안됨
+: Advanced age, a fulminant or severe attack, a delay in the onset of treatment
+• 1 to 6% : relapses 재발 잘 안함. 너무 자주 재발한다면 뒤에서 배울 CIDP 등을 잘못 진단한 것 일 수도 있음을 염두해야함
+26) demyelinating보다 axonal type이 예후가 안 좋고 sequelae도 더 많이 남음. 나쁜 예후인자: 심하게 왔을 때, 고령이면 아무래도 다른 문제를 가지고 있고, 치료 지연.
+----------------------------------------------------------------------------------------------------------------
+<GBS 요약> 전반적으로 다 읽고 넘어가셨습니다. 26초) 올해는 요약x 도움 될 거 같아 남겨둡니다.
+• 병태생리
+- Acute inflammatory demyelinating polyradiculoneuropathy (AIDP)
+- Acute motor axonal neuropathy (AMAN)
+- 뇌신경을 포함한 말초신경의 급성 마비성 질환 (1,2번 제외)
+22검) dysarthria 등의 facial palsy가 잘 동반됨
+- 조기치료로 완전한 회복을 기대할 수 있으므로 초기진단이 중요
+- 70% 에서 상기도감염, 위장관 질환의 선행이 보고됨. AMAN에서 C.jejuni로 인한 장염 후 많이 오는 듯..?
+• 임상증상
+- 대칭성 상행성(ascending paralysis)사지마비
+- 하지에서 상지로, 수일안에 진행하는 급성경과
+- DTR 소실
+- 뇌신경마비 (안면신경, 구음장애) & 호흡근마비 (호흡부전) -> 인공호흡기 필요할 수도 있음
+• 검사소견
+- CSF : 세포 수는 증가하지 않고 단백질만 증가. (albumino-cytologic dissociation)
+- Myelin 항원에 대한 항체 – GM, GD, GQ antibody (anti-ganglioside Ab로 애매한 경우 확진가능)
+- 신경전도속도(NCS)검사 – 신경전도속도의 저하(AIDP), 활동 전위의 감소(AMAN)
+• 치료 20Pま(한 번 더 강조하셨습니다.)
+- 입원치료가 원칙 : 호흡부전의 위험성, 기관내 삽관, 인공환기
+- 자율신경계 부조화로 인한 심혈관계 감시, 합병증 관리
+- 면역치료 : IVIG, plasmapheresis (steroid X) IVIG가 첫 번째 치료!! 스테로이드는 효과 없음!!
+19PまGBS에 대한 설명 중 맞는 것은?
+1. DTR 이 소실되어 있다. (O)
+2. 구음장애나 안면마비는 나타나지 않는다. (X) 나타날 수 있다.
+3. 자율신경장애가 뚜렷하면 사망률이 높아진다. (O)
+4. 가능한 조기에 IVIG 를 사용한다. (O)
+5. 재발방지를 위해 steroid를 수개월간 유지한다. (X) 효과 딱히 없다.
+┗무조건 치료는 IVIG!! 반응 없으면 혈장교환술
+----------------------------------------------------------------------------------------------------------------
+2. CIDP 21,22ま 25ま
+만성 염증성 탈수초성 다발성 신경병증(Chronic inflammatory demyelinating polyradiculoneuropathy)
+axonal도 있긴 하지만 demyelinating이 더 많아서 CIDP. radiculopathy는 root까지 침범할 수 있다는 것.
+1) Introduction
+• Chronic Inflammatory Demyelinating Polyneuropathy
+– chronic immune-mediated disorder affecting peripheral nerves
+– One of the treatable neuropathies.
+– Shows clinical features similar to GBS.
+26) GBS의 만성 버전, 재발 버전으로 생각. immune-mediated는 treatable하므로 진단이 중요. 다만 GBS처럼 놓친다고 큰일 나는 건 아니라 조금 차분하게 진단해도 됨.
+– Characterized by a chronic or relapsing course.
+– Prevalence: 1-9 cases per 100,000 people, more common in
+males.
+– Most frequently occurs in individuals aged 40 to 60 years.
+26) 10만 명당 1~9명. 여자보다 남자에서 호발. 40-60세에 호발.
+2) Clinical presentation
+• Clinical features
+– Progressive symmetric muscle weakness (proximal and distal muscle) and sensory disturbances
+– lasting at least 8 weeks 21ま 25, 26Pま
+– Clinical course: Relapsing-remitting or chronic progressive
+– Decreased or absent deep tendon reflexes
+– Typical presentation: 50% of CIDP cases
+– Atypical presentatio

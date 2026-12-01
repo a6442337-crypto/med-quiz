@@ -136,8 +136,16 @@ def build(slug):
     if not lp.exists():
         return None
     L = json.loads(lp.read_text())
-    docs, seen = [], []
+    import hashlib
+    src = hashlib.sha1((lp.read_text() + ''.join((D / x['file']).read_text() for x in L) + str(S) + str(G)).encode()).hexdigest()[:12]
+    mp = R / slug / 'ask' / 'meta.json'
+    if mp.exists():  # 본문이 그대로면 다시 만들지 않는다(중복 제거가 느림)
+        old = json.loads(mp.read_text())
+        if old.get('src') == src:
+            return old['n']
+    docs = []
     for x in L:
+        seen = []  # 중복 비교는 같은 강의 안에서만(반복은 주로 한 학습부의 '관련 이론'끼리) — 전체 비교는 너무 느림
         for h, t in chunks_of((D / x['file']).read_text()):
             if len(TOC.findall(t)) >= 8 and len(TOC.findall(t)) * 45 > len(t):
                 continue  # 목차(번호만 줄줄이) — 검색 상위를 차지하므로 뺀다
@@ -165,7 +173,7 @@ def build(slug):
     rng = {}  # 강의별 조각 번호 범위 [처음, 끝] — 조각은 강의 순서로 들어 있음
     for i, (lec, _, _) in enumerate(docs):
         rng.setdefault(str(lec), [i, i])[1] = i
-    meta = dict(v=1, n=len(docs), S=S, G=G, avgdl=round(sum(dl) / max(1, len(dl)), 1), dl=dl, rng=rng,
+    meta = dict(v=1, src=src, n=len(docs), S=S, G=G, avgdl=round(sum(dl) / max(1, len(dl)), 1), dl=dl, rng=rng,
                 lec={str(x['lec']): dict(title=x['title'], prof=x['prof'], ver=x['ver']) for x in L})
     (O / 'meta.json').write_text(json.dumps(meta, ensure_ascii=False, separators=(',', ':')))
     return len(docs)

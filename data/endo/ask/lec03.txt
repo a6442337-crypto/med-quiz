@@ -1,0 +1,1940 @@
+갑상선기능검사, 갑상선기능이상질환 (2026/11/09)
+강조하신 부분은 빨간색과 26Pま, 25년에 출제된 주제에는 25ま, 교수님 말씀은 파란색, 따로 덧붙인 내용은 보라색, 올해 수업에서 다루지 않은 내용은 회색으로 표시했습니다. 초록색은 검안용으로 비워 두었습니다.
+<수정사항>
+내용 삭제: 초안 기준 30p, 31p, 36p, 37p, 38p
+기출 삭제: 33번
+기출 가독성 향상
+<검안2 수정사항>
+39번 기출 답 수정 및 삭제. 해당 기출은 7번 학습부에서 확인해주시면 됩니다.
+33pg 관련 25ま삭제
+<목차>
+1. 갑상선 기능검사
+2. 갑상선 기능이상질환
+- Hypothyroidism
+1) Hypothyroidism의 원인
+2) Hashimoto’s Thyroiditis
+3) 갑상선 기능저하증의 치료
+4) Myxedema coma
+5) Subclinical Hypothyroidism
+- Hyperthyroidism
+1) Thyrotoxicosis
+2) Graves’ disease
+3) Thyrotoxicosis, Hyperthyroidism, Graves‘ dz의 구분
+4) Grave’s dz 치료
+3. Thyroiditis
+1) clinical course of thyroiditis
+2) Thyroiditis의 종류
+3) Thyroiditis의 치료
+1. 갑상선 기능 검사 25ま
+1) 갑상선의 위치, 모양
+ 목젖 아래에 나비 모양으로 위치. 남자의 Adam's apple 아래 = Thyroid Cartilage의 밑 = trachea(기관) 앞에 위치.
+ 왼쪽 lobe, 오른쪽 lobe이 있고, 그 사이를 연결하는게 isthmus portion
+ 너무 작아서 안 만져지는 것이 정상. 만져진다면 교수님에게 외래로 가면 됩니다.
+ 갑상선이 만져지거나 눈에 띄게 보인다는 것은 갑상선이 커졌거나 결절(혹)이 있는 것을 의미 -> 앞에서 만지거나 뒤에서 목젖 아래를 만져서 확인
+ 청진기를 통해 bruit을 들을 수 있다
+26pf) 요즘에는 기술이 발달해서 뭔가 이상하면 진료실에서 바로 초음파를 보므로 촉진이나 청진을 굳이 하지 않는다.
+ 촉진순서는 위의 그림과 같이 isthmus 에서 양옆 순서이다.
+ 갑상선은 갑상선 호르몬을 분비해서 항상성을 유지시키는 역할을 함.
+ 위 사진은 현미경으로 본 사진이다. 조직학적으로는 Follicle로 이루어짐
+ follicle의 테두리를 두르며 Follicular cell이 있고, 안의 공간을 Colloid라고 함.
+ follicular cell에서 갑상선 호르몬을 생성하고, 호르몬이 colloid 안에 저장되어 있다.
+ 자극이 와서 호르몬을 분비해야 하는 순간이 오면 follicle에 저장되어 있던 호르몬이 밖으로 나옴
+ follicular cell과 follicular cell 가운데에 있는 것을 parafollicular cell이라고 한다. 26Pま
+26pf) 칼시토닌이 나오는 parafollicular cell에서 기원한 암이 수질암(medullary carcinoma)이다. follicular cell에서 기원한 암은 더 흔한 유두암이다. 기원이 서로 다르니까 암의 재발을 볼 때 쓰는 지표가 다르다(갑상선암 수업 때 다시 설명).
+26pf) 요즘 위고비 같은 비만 치료제가 갑상선 수질암 위험력을 올린다고 이야기가 자주 나온다.
+2) 갑상선 호르몬: T3, T4는 어떻게 생성되는가?
+왜 이름이 T3, T4일까?
+ 갑상선 호르몬의 재료는 I(요오드, 아이오딘) : 미역, 다시마, 김치 안의 소금 등에 많다. 따로 섭취할
+필요 없음
+26pf) 우리나라는 요오드가 부족한 국가가 아니다. 고기, 미역, 김치, 된장찌개 등에 들어가는 소금 안에 충분한 요오드가 들어 있기 때문에 요오드를 굳이 일부러 섭취하지 않아도 되는, 약간의 과잉 상태인 국가이다. 그래서 본인이 요오드를 굳이 찾아서 섭취한다면 과잉 상태가 된다.
+※ Reverse T3은 Inactive form
+① NIS(Sodium/Iodide symporter) channel로 I가 들어옴
+② 들어온 I는 TPO(Thyroid peroxidase) 21Pま25Pま26Pま에 의해 oxidation(H2O2)되어 산화된 iodide를 만들게 됨.
+③ 산화된 I는 colloid에 있는 Thyroglobulin과 tyrosine residue와 결합하여 iodothyronine을 만듦(coupling). ┌ T3: I가 3개 붙은 형태
+└ T4: I가 4개 붙은 형태
+④ Thyroglobulin 21Pま이랑 T3, T4가 붙은 형태로 colloid안에 존재
+⑤ 호르몬 방출 신호가 오면 Thyroglobulin에서 분리되어 T3, T4가 방출됨
+26pf) 갑상선 호르몬을 필요할 때만 적당히 나가게 하고, 부족할 때를 대비해 저장하고 있는 역할을 하는게 thyroglobulin이다. 서로가 서로를 붙잡고 있다.
+26pf) Thyroglobulin은 갑상선 follicle 안에만 특이하게 있는 물질이다(태반 등 다른 곳에는 아주 미세하게만 있음).
+ 갑상선에서 나오는 호르몬의 75%는 T4. 나머지 25%가 T3.
+ 말초의 receptor에 가서 일하는 건 T3다.
+ 갑상선의 기능을 대변하는건 T4이다.
+Q : T4가 많이 분비되는데, 왜 실제 작용하는 것은 T3인가요?
+A : 각 기관에서 T4를 자기가 필요한 만큼 T3으로 전환시켜서 씁니다.
+→ 말초(Target organ)에서 T4가 Deiodinase 1, 2에 의해 T3로 변환되어 실제 작용함.
+일부 T4는 Deiodinase 3에 의해 reverse T3(비활성된 상태)로 변할 수도 있음.
+만들어진 T4는 혈액 중을 떠다니다가 할 일이 끝나면 inactive 상태로 바꿔줘야 한다. 비활성화된 상태는 아무리 많아도 일을 하지 않음
+3) Hypothalamic-Pituitary-Thyroid Axis (HPT axis) 26Pま
+Positive
+feedback
+Negative
+feedback
+iodine이 갑상샘에 T3,T4로 저장되어 있다가, 필요하면 pituitary gland에서 TSH 분비한다.
+TSH가 갑상샘을 자극하면 T4, T3(일부)가 분비되고, 기관은 T4를 T3로 변환해서 사용(물론 T3은 그대로 사용).
+negative feedback/positive feedback으로 제어
+예를 들어서 T3,T4 과다분비되면
+TRH, TSH 분비가 영향을 받고,
+TSH가 적게 분비되어
+결과적으로 T3,T4 적게 분비된다.
+이것이 HPT Axis
+내분비학의 법칙 1: 내분비 기관들은 이렇게 유기적으로 연결되어 negative/positive feedback이 일어남
+26pf) 호르몬은 일중 변동이 있고 스트레스에도 변하므로, 이 원리를 이용해 어떤 약을 쓰고 어떤 검사를 하고 어떤 치료를 할지 다이나믹하게 결정한다.
+negative feedback : Thyroid hormone이 충분히 나왔으니 그만 나오라고 뇌하수체와 시상하부에 자극을 주는 것.
+positive feedback : Thyroid hormone이 부족하니 호르몬을 더 만들게끔 자극을 주는 것.
+pituitary gland에서 TSH 분비를 한 번 더 위에서 관장해주는 것이 hypothalamus에서 나오는 TRH(thyroid releasing hormone).
+ pituitary gland에 문제가 생겼을 때
+TSH가 너무 적게 분비되면 T3, T4도 적게 분비된다. -> hypothyroidism
+TSH 과다분비되면 T3,T4도 과다분비 된다. -> hyperthyroidism
+ 이런 Hyper/Hypothyroidism의 문제가
+- 갑상선 자체에 문제 시 : primary
+- 갑상선은 괜찮은데 그 위의 pituitary gland 문제시 : secondary
+- pituitary gland까지 괜찮은데 그 위의 hypothalamus가 문제시 : tertiary
+이 중 primary가 제일 많다.
+※ Log-Linear relationship of free T4(fT4)와 TSH
+Euthyroidism : 갑상선 호르몬이 일정 범위 안에서 잘 조절되는 상태
+hyperthyroidism : 갑상선 호르몬 과다분비
+hypothyroidism : 갑상선 호르몬 분비 감소
+→ TSH가 negative feedback으로 조절
+- T4, T3보다 TSH가 가장 민감하게 반응한다.
+- TSH는 T3, T4가 정상 범위(Euthyroidism) 안에서 조금만 움직여도 굉장히 예민하게 반응한다. 25Pま 26Pま
+26pf) 갑상선호르몬이 변하기도 전에 이미 일을 하고 있는 게 TSH이다!
+ 그래프 : fT4와 TSH는 fold값이 50배 차이가 날 정도로 TSH가 민감함.
+fT4가 조금만 부족해져도 TSH는 엄청 늘어나고, fT4가 조금만 많아져도 TSH는 확 줄어든다.
+fT4 조금만 변해도 TSH는 많이 변해야 하는데 그렇지 않으면 병이다. (TSH를 분비하는 뇌하수체에 문제가 생긴 것.) Euthyroidism 상황에서도 갑상샘 호르몬이 부족할 것 같으면 많이, 반대로 많을 것 같으면 적게 조절해야 하는데, 이미 호르몬이 다 나온 상태에서 조절하면 늦는다.(병적 상황)
+Thyroid function test(TFT) : T3, free T4, TSH 측정하는 것. 25Pま26Pま
+- fT4는 갑상선을 대변하니까 측정해야함
+- TSH는 fT4가 어느 곳에 문제가 있어서 올랐는지/내렸는지를 확인가능 -> primary / secondary
+- T3는 그냥 옆에서 해석을 도와줌 (크게 중요하지않음)
+- 그런데 비용 문제로 이 3개 중 딱 하나만 측정하고 싶으면 TSH를 측정한다.
+→ 가장 예민하게 움직이는 게 TSH이기 때문이다. 22Pま23Pま25Pま
+즉, TSH가 정상이면 나머지도 정상이다. (갑상선 H가 조금만 변해도 TSH가 변하니까)
+26pf) TFT = TSH, free T4, T3 이렇게 검사한다는 게 약속이다! 피를 한 번 뽑을 때 같이 낸다. 다만, 건강검진처럼 수많은 사람을 검사할 때는 비용 효과를 위해 가장 예민한 TSH 하나만 본다.
+ fT4(free T4)란?
+내분비학의 법칙 2: 호르몬이 몸을 돌아다닐 때 바로 기관에 작용하지 않도록 단백질이 결합한다. 즉, 호르몬에는 free form과 total form이 있다. total form은 active form(free form)과 inactive form(단백질이 결합한 형태)을 합쳐서 부르는 것이다.
+- T4도 Thyroid H binding globulin(TBG)과 결합되어 inactive form으로 존재
+- 실제로 작용하는 것은 혼자 다니는 free form이다. 즉, free T4, free T3.
+- Total T4 = free T4 + TBG랑 결합된 T4(inactive form)
+26pf) 퀴즈!
+Q: Total T4가 올라간 이유가 free T4가 아니라 TBG 결합 T4 때문이라면 환자에게 증상이 나타날까?
+A: No! 다른 상황들 때문에 TBG 결합 T4가 올라간 경우로, 갑상선 호르몬 증가라고 하지 않는다. 오히려 Total T4는 낮은데 free T4가 올라간 사람이 더 문제고 갑상선 호르몬 증가 환자라고 한다.
+- TBG랑 T4가 아무리 많아져도 free T4가 정상이면 증상이 없으므로 상관없다. 그래서 T4 측정할 때도 ‘total T4’나 ‘TBG 결합된 T4’가 아니라 ‘free T4(=실제 작용하는 것)’를 재야한다. 25Pま26Pま
+피임약 복용 등으로 인해 TBG 증가(에스트로겐이 증가하면 TBG가 증가함) → TBG와 결합된 갑상선 호르몬 증가 → total T4 증가 → 아무리 많아져도 증상을 전혀 일으키지 않음. 당연히 치료할 필요도 없음.
+26pf) 예전에는 total T4를 재서 free T4 index를 계산했지만, 요즘은 free T4를 바로 측정하므로 total T4를 잴 이유가 없다.
+ 그럼 T3도 마찬가지로 free T3 재야 하는 거 아닌가요?
+아직 free T3가 기술적으로 정확하지 않고, T3는 peripheral에서 conversion 되기 때문에 몸 상태에 따라 많아지고 적어질 수 있어 free T3는 측정 안 한다. Total T3를 측정한다. 어차피 T3는 갑상선을 대변하지 않으므로 크게 상관없다.
+26pf) TFT 셋 중 제일 안 해도 되는 것은 T3다.
+‘갑상선’의 기능에 대해 검사하고 싶은 거니까 75% 차지하는 free T4가 주!
+(아까 설명한 내용이라 그냥 넘어가셨습니다) - 다 앞에 나온 내용입니다.
+Total T4 (T4) = bound TBG + Free T4
+Total T3 (T3) = bound TBG + Free T3
+ 호르몬 분비는 담당 기관들끼리 통제를 하는데 갑상선 호르몬 통제의 마지막이 TBG
+ 분비된 호르몬은 TBG(Thyroxine Binding Globulin)과 결합해 있음 (필요할 때 필요한 곳에서 일하
+기 위해) - TBG와 붙어 있는 갑상선 호르몬은 Inactive form.
+ 결합하지 않고 혼자 다니는 애들(Free form)이 기관에 가서 작용하게 되는 것이다. 21Pま
+- TBG가 많아지는 상황 : 예시) Estrogen이 증가하는 상황
+→ bound TBG ↑ → Total T4는 많아지는데 fT4값은 변함없이 정상. 치료 필요 없다.
+갑상선 호르몬 = T3, T4 / 실제로 작용하는 form은 fT3, fT4
+fT3는 말초에서 변환된 것 일수도 있으며, 영향을 받는 factor가 많아서 정확도가 떨어짐
+갑상선 기능 자체를 보려면 갑상선에서 많이 분비하는 T4 그 중에서도 fT4를 본다. 21Pま
+- 갑상선에 문제가 생겨 호르몬이 많이/적게 분비되었는지 알고 싶다면 fT4를 처방.
+→ fT4가 증가/감소했는데 왜 증가/감소했는지 이유를 알고 싶다면 TSH를 추가.
+5p에서는 TSH, T3, T4라고 말했는데 이제는 fT4로 이해하면 될 것 같다. 아직 기술이 fT3은 알아낼 수 없으며, T3는 peripheral conversion이 일어나므로 갑상선을 대변하는 것은 T4라고 할 수 있다.
+(T3는 peripheral, 즉 몸 상태의 영향을 많기 때문)
+갑상선에 병이 있어서 호르몬을 많이 생산한다, 적게 생산한다 를 이야기 할 때 갑상선 자체를 반영하는 것은 free T4(fT4)이다. T4가 75%로 만들어지고, T3는 peripheral에서 전환되기 때문.
+T3는 peripheral 쪽에서 많이 전환시켜서 증가할 수 있고, 적게 전환시키면 떨어질 수도 있는데, 병에 걸렸을 때 전환시키는 양의 차이가 날 수 있어 영향을 많이 받는다. free T3는 갑상샘 기능을 잘 반영하지 못하며, 기술상의 이유로 잘 이용하지 않는다.
+그래서 갑상선 자체의 병을 알고 싶을 때 fT4 검사를 하게 된다.
+TFT : fT4 + TSH + total T3 이 세 가지가 대부분의 병원에서 구성하는 TFT.
+만약 환자 혈액 검사 결과 fT4 올라가있다면 왜 올라가 있는지 알아야 된다.
+어느 곳이 문제가 있는지 확인하는데 TSH가 중요한 역할을 한다.
+HPT axis가 정상적인 사람에서 갑상선 호르몬이 올라가면 TSH는 떨어지고 / 갑상선 호르몬이 떨어지면 TSH는 올라간다.
+CASE #1 21ま
+- 정상 공복혈당은 99mg/dL까지가 정상
+건강검진에서는 가장 효과적이고(TSH가 먼저 변하기 때문에), 저렴한 검사를 하기 때문에 TSH만 확인 -> TSH 정상
+혈당이 높으니까 당뇨 전단계인줄만 알고 외래로 방문
+history taking을 해보니 Craniopharyngioma op. 즉, 뇌하수체쪽 수술이력이 있음 25ま
+→ 이런 경우 뇌하수체에서 분비되는 TSH 농도를 믿을 수 없다
+TSH가 정상이면 나머지 호르몬이 정상이라는 말(TSH만 보면 된다)은 HPT axis(뇌하수체), feedback이
+정상일 때 하는 말이다. 22Pま23Pま25Pま25ま26Pま
+-> 그러므로 TSH 농도를 믿을 수 없으니 fT4(free T4)를 체크한다.
+- fT4가 0.4로 떨어지면, 정상적이라면 TSH는 20, 30, 80, 100 이렇게 쭉쭉 올라가야 하는데, TSH가 2.5(reference range)에 있는 상황이다.
+→ 뇌하수체 수술로 인한 hypothyroidism이다. (갑상선기능저하증으로 인해 혈당이 올라간 것이다.)
+⇒ 갑상선 호르몬(levothyroxine)을 줘서 hypothyroidism을 치료했더니 혈당이 정상으로 떨어졌던 case.
+4) Free T4와 TSH가 불일치하는 경우
+즉, HPT axis가 비정상인 경우
+HPT axis가 전혀 맞지 않을 때. 여러 cytokine 등이 관여하게 되면서 feedback들이 정상과 다르게 자기 마음대로 움직여 버린다.
+① 시상하부 또는 뇌하수체 병변이 있을 때 (바로 앞의 case)
+② TSH 분비에 영향을 주는 약제 : steroid, dopamine, lithium, iodide, amiodarone 등의 약제가 영향을 준다. (약제 외울 필요없음. 전공의 수준임)
+26pf) TSH를 올리는 약, 떨어뜨리는 약 이런 거 시험 문제 내지 않고 외울 이유가 전혀 없다고 하셨습니다만, 약 때문에도 TSH가 바뀔 수 있다는 것과 대표적인 약으로 스테로이드, 리튬, 아미오다론 3개 정도는 기억하라고 하셨습니다!
+amiodarone(항부정맥약) / lithium(정신분열증약)
+이러한 약을 복용하고 있을 때 특히 TSH에 영향을 준다. 다시 말해, 갑상선 자체는 멀쩡한데 이 약 자체가 TSH를 올려버리거나 떨쳐버려서 문제를 일으킨다는 것이다. 약 중단하면 정상으로 돌아옴.
+③ Nonthyroidal illness 22ま25Pま
+: 몸의 다른 곳이 많이 아플 때 (예 : 폐렴, sepsis, 수술, 중환자실에 입원할 정도의 상태)
+thyroid, pituitary, hypothalamus 모두 아무 문제 없는데 이상한 TSH, T4, T3 수치가 나옴
+(HPT axis에 맞지 않는 수치) → 이럴 경우 병이 나을 때까지 기다린 후에 회복되면 다시 검사
+26pf) 중환자실처럼 전신 상태가 나쁘면 피드백이 제대로 돌지 않으므로 TFT를 해석하려고 하지 말고, 컨디션이 좋아져 일반 병실로 나왔을 때 다시 검사한다.
+그래서 너무 아플 때는 전공의선생님들한테 갑상선 호르몬 이상이 강력하게 의심되는 상황이라면 TFT 검사를 하겠지만, 어차피 검사해도 정확하게 반영하고 있지 않기 때문에 굳이 할 필요 없다고 얘기하신다고 합니다.
+ Nonthyroidal illness에 대한 설명
+예를 들어 중환자실 환자들의 경우, 몸이 너무 아파서 혈압 떨어지고 의식 없고 기계 달고 있고 하면 HPT axis가 정상일 리가 없다. 그런 환자들은 명확한 갑상선 관련 symptom이 있지 않은 한 Thyroid function test하지 않는다. 어차피 비정상 수치가 나올 텐데, 그건 biochemical한 수치 변화이기 때문이다. 다 낫고 퇴원할 때면 TFT가 정상으로 나온다.
+23초) Sick euthyroid syndrome이라는 용어 언급하셨습니다.(의미는 같음.)
+④ 갑상선 기능상태가 불안정할 때
+이런 경우 제외하면 TSH가 잘 반영한다.
+⇒ 즉, TSH만 검사하면 모든 것을 알 수 있다! 라는 상황은 뇌하수체가 정상일 때, 이러한 약제들을 아무것도 복용하고 있지 않을 때라는 전제 하이다.
+5) Gestational transient thyrotoxicosis
+26pf) TSH에는 α-subunit과 β-subunit이 있는데, β-subunit는 TSH의 고유한 구조이지만, α-subunit은 LH, FSH, hCG 등과 구조적으로 동일합니다.
+21Pま
+ 임신 1분기(3개월까지)에 hCG가 올라가다가 임신 2기에 떨어진다.
+입덧을 하는 이유가 hCG이다!
+ hCG와 TSH가 α subunit을 공유해 hCG가 갑상선을 자극한다. 25초) 교수님이 β subunit을 공유한다고 하셨는데 잘못 말씀하신 것 같습니다.
+→ 임신 초반 높은 hCG의 농도로 인해 fT4가
+올라간다.
+→ Negative feedback으로 TSH가 낮아진다.
+⇒ 임신 초기에 TSH가 낮아진 것은 정상!
+ 11주 정도 지나 임신 중기로 들어서 hCG가 정상 수준으로 낮아지게 되면 다른 수치들도 정상화 된다.
+26pf) 임신 초반에는 태아의 갑상선이 발달을 안해서 갑상선호르몬을 못 만든다 → 산모가 갑상선호르몬을 나눠줘야 하기 때문에 hCG가 올라가서 갑상선호르몬을 더 만든다 → 산모의 갑상선호르몬 검사를 해보면 정상인데 실제로는 그 보다 약간 더 생산되고 있다고 생각하면 된다
+26pf) hCG를 분비하는 난소의 종양이 있는 경우도 문제가 생길 수 있다.
+26pf) 갑상선 호르몬은 아기의 뇌 발달에 아주 중요하다. 기관형성기에 엄마의 갑상선호르몬을 가져다 쓴다.
+※ Gestational transient thyrotoxicosis
+→ 일반적으로 수치들이 약간씩 변하지만 변화 정도가 심한 산모들 존재
+: 임신 중 hCG가 정상 범위 이상으로 올라가고, 그에 따라 fT4가 정상 범위 이상으로 많이 올라감.
+→ 그런 산모들은 입덧을 많이 함. 나중에 치료 없이 저절로 좋아짐(약 쓰지 않음). 아기한테도 별 문제 없음.
+* 진짜 갑상선항진증과 구분 필요함.
+- 갑상선기능항진증의 일종인 그레이브스병은 약으로 조절해주지 않으면 유산할 수 있기에
+Gestational transient thyrotoxicosis와 구분해야 한다.
+그레이브스병은 자가항체(TSH Rc Ab)가 양성으로 확인할 수 있고, Gestational transient thyrotoxicosis은 HCG의 증가(많이 올라감)로 확인할 수 있다.
+6) 이상이 생긴 단계 명명
+(다른 호르몬에서도 primary, secondary 등의 표현을 쓴다.)
+내분비학의 법칙 3: 내분비 기관들은 서로가 서로를 제어하고 연결되어 있다.
+- Primary : 호르몬 분비기관 문제 ex) Thyroid
+- Secondary : 그 위 단계 문제 ex) Pituitary gl.
+- Tertiary : 그 위 단계 문제 ex) Hypothalamus
+26pf) 교수님이 말씀하신 내분비의 세 가지 법칙: ① positive, negative feedback ② free form과 total form ③ 이상이 생긴 단계에 따른 이름(primary, secondary).
+25초) 교수님께서 내분비 법칙 1도 내분비 기관들은 서로 연결되어 있다. 라고 말씀하셨는데,
+법칙1은 서로 연결되어서 negative/positive feedback을 주고 받는것이고,
+법칙3은 연결되어 있는 기관들 중 호르몬 분비 이상이 어느 단계에서 발생했는지에 따라 primary, secondary, tertiary로 구분하는 것을 말하는 것 같습니다.
+실제로 이러한 법칙이 존재하는 건 아니고 교수님께서 내분비 기관들의 특징 3가지를 각각 말씀하신 것 같습니다.
+<TFT의 해석>
+① Primary hypothyroidism - 갑상선 자체가 호르몬을 생산하지 못하는 병에 걸렸다.
+→ fT4↓, TSH↑ (pituitary 정상일 때)
+② Secondary hypothyroidism - pituitary gl. 문제로 TSH 생산 x (갑상선은 정상)
+→ fT4↓, TSH↓
+또는 p.5의 case처럼 fT4가 낮아도 TSH가 확 올라가지 않음
+③ Primary hyperthyroidism - 갑상선 자체에서 호르몬을 많이 생산
+→ fT4↑, TSH↓(pituitary 정상일 때)
+④ Secondary hyperthyroidism - pituitary gl.에 TSH를 많이 생산하는 혹이 생김 (갑상선은 정상)
+→ fT4↑, TSH↑
+lab data를 보고 위 예시의 과정과 거꾸로 판단할 수 있어야 한다.
+26pf) 예시
+fT4 0.2, TSH 200 -> primary hypothyroidism
+fT4 0.2, TSH 0.1 -> secondary hypothyroidism
+CASE #2
+[Case 해석]
+fT4 ↓ : hypothyroidism. 여기서 끝내면 안 되고 TSH도 확인 (어디가 문제인지 알아야 치료를 정확히 할 수 있기 때문)
+fT4 ↓, TSH ↑ → Primary hypothyroidism이라고 생각하고 약 주면 안 된다! (물론 이렇게 말해줘야 내가 수업하는 재미가 있어~)
+fT4가 저렇게나 떨어져 있으면 TSH는 20, 30, 거의 100 정도로 쭉 올라가야 하지만 조금밖에 안 오름 25Pま26Pま
+→ Pituitary gland 문제가 의심됨 → secondary hypothyroidism
+그래서 pituitary gland가 분비하는 다른 호르몬(FSH, LH) 검사해보니 다음과 같았다.
+[case 해석] - 위 62세 남성 환자의 추가 호르몬 검사임
+- Testosterone이 많이 떨어짐
+→ Negative feedback으로 LH, FSH가 증가해야 하는데 증가하지 않음
+cortisol도 낮은 것.
+→ Secondary Hypothyroidism (뇌하수체 문제)
+→ 나중에 MRI 찍어보니 pituitary에 mass가 확인되었음
+→ TSH뿐만 아니라 다른 호르몬들도 증가하지 않기 때문에 hypopituitarism
+25초) hypopituitarism은 나중에 배운다고 따로 추가설명은 없었습니다.
+→ Panhypopituitarism 때문에 고지혈증 온 것이었다. panhypopituitarism이 왜 왔는지 알기 위해 검사해야 한다
+피곤, 남성호르몬 부족, 고지혈증 → 갑상선 호르몬만 주는 것이 아니라 다른 호르몬도 다 같이 넣어줘야 한다.
+7) Subclinical hypo/hyperthyroidism
+ fT4는 정상인데 TSH만 변하는 경우
+(TSH는 민감해서 fT4가 정상범위 내에서 조금 움직인 걸로 변하는 게 가능)
+→ “Subclinical”을 앞에 붙인다. = “임상증상이 나타나지 않는”
+ fT4는 정상범위인데 TSH만 올라가있다 → Subclinical Hypothyroidism
+fT4가 정상인데 TSH가 올라가 있다는 것은 지금 갑상선 호르몬이 부족해지려고 하는 상황이다 라고 이미 신호가 간 것. 그래서 아직 임상증상이 나타나지 않은 subclinical
+ fT4는 정상범위인데 TSH만 떨어져있다 → Subclinical Hyperthyroidism
+반대로 fT4는 정상인데 TSH만 떨어져 있는 것은 자극하지 말라고 이미 신호를 보낸 것.
+26pf) 자세한 내용은 전공의 수준이고, 간단히만 얘기하자면 첫 번째로, subclinical 단계 자체로도 병을 유발할 수 있다. 두 번째로, hyper/hypothyroidism의 전 단계로 볼 수 있어서 상황에 따라 미리 약으로 치료하기도 하고 관찰하기도 한다.
+*임산부일 때는 주의해야한다. fT4는 정상이고 TSH가 올라간 상황(subclinical hypothyroidism)은 갑상선호르몬이 부족해지기 전 단계이기 때문에 빨리 산모한테 약(levothyroxine)을 줘야한다.
+2. 갑상선 기능이상질환
+ 갑상선 호르몬은 일정 범위 내에서 유지가 되어야 함
+ 갑상선 호르몬은 다양한 곳에 작용함 ( 머리카락, 심장, 호흡, 혈액 순환, 정신..)
+갑상선 호르몬은 머리끝부터 발끝까지 영향을 안 미치는 데가 없는 호르몬.
+<Hypothyroidism>
+ 갑상선 호르몬이 떨어지면 ‘모든 게 떨어진다’
+→ 피곤함, 부음, 살찜, 기억력 저하(치매로 오인), 변비, 심박동수 떨어짐, 빈혈, 저나트륨혈증, 허스키한 목소리, 머리카락이 푸석푸석해지고, 심장과 폐에 물이 찰 수도 있다.
+갑상선 호르몬 기능 저하인데, 치매로 오인해서 치매약 먹다가 응급실 실려 오는 분도 있다. 와서 보면 갑상선 기능은 바닥인데, TSH는 엄청 올라가있다.
+이렇게 갑상선 호르몬 부족해지면 혼수상태로 죽는데, 이런 응급상황을 myxedema coma라고 한다.
+이런 hypothyroidism의 치료는 갑상선 호르몬 주는 것이다.
+1) Hypothyroidism의 원인
+어떤 이유에서건 호르몬이 부족하면 증상이 다 똑같고, 어떤 이유에서건 호르몬이 올라가면 증상이 다 똑같다. 원인 찾아서 치료해야 하는데, 이렇게 증상이 같은 건 원인 찾기 어렵게 한다.
+증상만으로는 세부적인 진단을 할 수 없다. 다시 말해, 이러한 증상을 가진 환자분들이 오면 history taking을 잘해야하고, Thyroid function test(TSH, fT4, T3)를 해줘야 한다.
+※ Primary 원인 25ま
+- 선천적으로 갑상선이 없음
+- 갑상선암에 걸려서 인위적 제거 (수술 등)
+- 다른 곳으로부터 갑상선으로 전이된 암
+- 구리 등의 물질이 침착
+- 목에 방사선 or 갑상선 target 방사선 동위원소치료
+- 약
+- 갑상선염
+- autoimmune dz : Hashimoto’s Thyroiditis m/c 21Pま22Pま23Pま
+: 갑상선 자체에 병이 걸려 갑상선호르몬을 생산하지 못함
+자가면역질환 : 항체가 외부의 균을 공격하지 않고 내 몸에 있는 기관에 영향을 줌
+※ Secondary : 뇌하수체에서 TSH가 나오지 않음 등.
+※ Tertiary : 더 위에서 문제 생긴 경우.
+방사선치료, 전이된 암, 수술 등의 원인이 있을 수 있으니까 history taking이 중요
+26pf) 요오드 결핍은 우리나라에서는 드물다(김치, 된장, 고기를 아예 안 먹는 경우 정도). 항암제 때문에 저하증이 오기도 한다.
+26pf) 신생아 선별검사에 TSH가 들어가 있다. 선천성 저하증 아기도 레보티록신만 주면 문제없이 자란다.
+2) Hashimoto’s Thyroiditis
+(1) Pathogenesis of Hashimoto’s Thyroiditis
+사람이 genetic, 환경적 요인에 노출된다. 그러다 결국 helper T cell, CD8 T cell, 또는 항체 분비하는 면역 과정에 의해 갑상선 세포 파괴됨
+그래서 lymphocyte가 침착되고 follicle들이 유지 안 되는데, 그러다 보면 호르몬 생성 및 분비에 장애 오는 저하증이 온다.
+ 갑상선 기능저하증에서 발견할 수 있는 갑상선에 대한 자가항체(여러 자가항체 공존 가능)
+- anti-TPO, anti-Tg, anti-TSH-R, anti-NIS
+이 중 anti TPO가 가장 특징적!
+Anti-TPO antibody 21Pま23Pま25Pま 26Pま
+- follicle에 들어온 I 산화하는 효소(TPO)에 대한 항체
+- 이 항체가 갑상선에 아주 낮은 강도의 면역반응(염증반응)을 일으킴
+- 갑상선에 lymphocyte 침착, 조직 파괴로 기능을
+점점 잃어감
+→ Fibrosis, 기능저하증까지 진행 가능
+anti-TPO에 양성 : 향후 갑상선 기능 저하를 일으킬 수 있다. (Hashimoto's thyroditis)
+26pf) 보통 1년에 1% 정도 진행한다고 말한다. 진행을 막는 치료는 현대 의학에 아직 없다.
+- 갑상선 호르몬 정상, 갑상선 모양 정상인데 anti-TPO 양성이면, 음성인 사람에 비해 갑상선 기능 저하가 올 확률이 높기 때문에 정기적으로 검사를 해 주면 됨.
+- 반대로 이미 증상 있고 갑상샘 저하가 의심되고, history taking 했는데 수술병력도 없고, 방사선 맞은 적도 없고, 전이된 암 history도 없다 → Hashimoto 의심 → anti-TPO 검사!
+=> 저하증 환자에서 혈액검사 상 anti-TPO 양성이면 Hashimoto's thyroditis 에 의한 환자
+(2) Hashimoto 갑상선의 초음파 사진
+25p) 갑상선을 초음파 찍을땐 한번에 전체를 다 찍기 힘듦
+→ 왼쪽, 오른쪽 나눠서 찍는다.
+(위 사진)
+- 정상 갑상선은 초음파상에서 매끈해야 함
+(아래사진) Hashimoto’s Thyroiditis, 만성적 염증세포가 침착되어 있는 상태.
+- 정상에 비해 균일하지 않음. ‘Coarse Echo’(모래알을 흩뿌려놓은 것 같이 보임)
+갑상선이 커지고 앞으로 볼록 튀어나옴. (사람마다 질병 정도에 따라, 관리함에 따라 커지기도 작아지기도함)
+- Hashimoto's thyroiditis ; anti-TPO 항체가 생기면 갑상선을 서서히 fibrosis 시키면서 결국 hypothyroidism을 만들 수도 있고 안만들 수도 있다.
+- 아직까지는 정상으로 되돌릴 수 있는 치료법 없음. 항체를 음성으로 만들 수 있는 방법도 없음.
+- 크기가 커지고 anti-TPO 항체가 양성이어도 갑상선 호르몬 분비만 잘하고 있으면 특별히 치료하지 않음. 더 진행하지 않도록 건강한 생활을 하면서 살면 됨. 하지만 정기적 TFT는 꼭 해야함.(호르몬 저하가 올 수 있기 때문)
+26pf) 보기 싫게 튀어나오면 미용 목적으로 수술하기도 한다. 다만 눈에 띄게 튀어나올 정도면 대부분 호르몬 이상이 와 있어, 호르몬이 부족해 TSH 자극으로 커진 것이므로 levothyroxine을 보충하면 줄어들기도 한다.
+25p) Hashimoto’s thyroiditis가 있으면 euthyroidism이라도 cancer risk가 올라가니까 정기적으로 검사해야하고, 특히 가임기 여성한텐 임신하면 꼭 검사받으러 오라고 얘기해줘야함. 임신했을 때 갑상선호르몬을 많이 분비해야하는데 분비를 잘 못할수 있으므로
+*euthyroidism : 갑상선 기능 정상, T3,T4,TSH 수치 정상
+< Hashimoto’s thyroiditis 정리 >
+hypothyroidism 원인 중에 hashimoto’s thyroiditis가 있다.
+진단은 anti-TPO Ab. 확인
+Hashimoto라고 반드시 hypothyroidism 오는 것은 아니다.
+Hashimoto면서 euthyroidism이라면 지금 당장 치료는 필요 없고 정기적 TFT검사 필요.
+hypothyroidism이 온다면 치료는 부족한 갑상선 호르몬을 넣어주는 것.
+3) 갑상선 기능저하증의 치료 21ま22ま25ま
+- 원인이 뭐든 치료는 오직 T4 (Levothyroxine) !! 23Pま25Pま26Pま 치료는 하나뿐!!
+- 하시모토 갑상선염, 방사선 조사 등으로 인해 손상되거나 수술로 제거한 갑상선은 호르몬을 생성하도록 정상으로 되돌리는 방법은 현재까지 존재하지 않는다.
+- 하지만 갑상선 호르몬과 똑같이 만든, 먹을 수 있는 약제가 나옴.
+위 사진은 T4약 사진이다. 용량이 다양하다.
+T4 : Levothyroxine(신지로이드 정) 하루에 1번 섭취(반감기 길어서) → 환자들은 적게 먹는 T4 선호
+26pf) T4, T3 모두 약이 있지만 환자들이 하루 한 번 먹는 T4를 원해 T4(Levothyroxine)를 주로 쓴다. 상품명은 신지로이드, 씬지록신이다. 아주 적은 용량 차이도 크기 때문에 알약이 용량별로 아주 많이(색도 여러 가지로) 나와 있다.
+T3 : 하루에 3번 섭취(반감기 짧음) : T4->T3로 전환시키는 receptor에 문제있는 경우같은 매우 특수한 상황에 사용하긴함
+<Levothyroxine 복용법> 王ま 25Pま 26Pま
+ 약이 진짜 흡수가 안 됨
+ 위산이 있어야 흡수가 잘됨 → 아침 공복에 약 복용해야 함
+※ 포도주스, 우유, 버섯 달인 물, 유산균 등과 같이 먹으면 위산 중화가 되면서 효과 없어짐.(최소 6시간) 맹물에 먹어야 함
+ PPI(위산 억제), 제산제, 철분제 등과 먹어도 효과 없어짐 25ま
+26pf) 저하가 다시 왔을 때 원인은 유산균인 경우가 90%이고 철분제도 있다. 위산을 중화시키는 유산균, 우유, 두유, 요구르트는 약이 다 흡수되도록 6시간 이상 간격을 두어야 한다.
+약 먹고 나서 밥은 1시간 뒤에 섭취
+ 약 효과가 나타나기까지 2-3개월이나 걸린다.
+26pf) 복용을 잘못해서 다시 복용 시작하면 정상화시키는데 또 2-3개월 걸림. 그동안 갑상선 호르몬이 떨어진 상태로 있는거니까 복용법 지도가 굉장히 중요함.
+Q. 갑상선기능저하증으로 Levothyroxine 0.1mg을 복용하고 있는 환자가 내원했다. 갑상선 기능
+검사 결과 fT4 부족하고 TSH가 22으로 나왔다. 환자에게 물어보니 약을 빠뜨리지 않고 잘
+먹었다고 한다. 이때 의사는 어떻게 해야 할 것인가?
+A. 약을 증량한다. (X)
+→ 먼저 환자에게 물어봐야 한다. (O) 21,25ま 26Pま
+① 약은 잘 먹었습니까? - Yes
+② 복용법 확인 : 공복에, 맹물에 잘 먹었습니까?
+흡수를 방해하는 다른 약(철분제, 위장약) 복용 여부 확인
+- 만약 흡수 방해하는 다른 약물을 복용하고 있었다면 그 약물 복용을 중단하고, Levothyroxine을
+공복에 단독으로 먹고 1~2달 후 f/u
+- 외부요소 다 제거했는데도 안 맞으면 그때 용량 올린다. 25ま
+26pf) 체중과 생활이 달라지면 필요한 양도 달라지므로 1년에 한 번 정도 TFT로 용량을 교정한다. 결과가 정상 범위면 그 용량을 유지하고, TSH가 낮으면 과한 것이니 줄인다.
+26pf) 용량이 과해 iatrogenic hyperthyroidism을 만들면 TSH만 낮은 상태로도 골다공증 위험이 있다(65~70세, 골다공증 치료 중인 환자).
+4) Myxedema coma
+: hypothyroidism의 응급상황. 갑상선 호르몬이 거의 0.1까지 떨어짐(0.78이 정상)
+- 의식 없고, 폐 심장에 물 차 있고, 부어 있고, 체온이 떨어져 죽을 수 있음.
+- 치료는 Levothyroxine.
+- 하지만 효과 매우 느리게 나타나고 의식이 없어 경구로 복용이 불가능하기 때문에 우리나라에서는 갈아서 코 관을 통해 넣어줌. (주사제가 있지만 우리나라에 들어오지 않음)
+- 깨어날 때까지 기다리면서 supportive treatment도 시행.
+26pf) 이렇게 오면 깨우는 데만 거의 1달이 걸린다. 그러니 TFT 해서 의심가는 환자들에게 약을 잘 주자.
+Q. 갑상선 호르몬이 0.1 까지 내려가 있으니 levothyroxine을 20알 정도 많이 주면 안되나?
+A. 갑상선 호르몬 저하 상태에서 갑자기 많은 용량을 주면 오히려 반등효과로 인해 악화됨. 저용량부터 천천히 올려주도록 되어 있다. (특히 고령이거나 심부전이 있을수록)(전공의 수준)
+5) Subclinical Hypothyroidism
+26pf) 예전에는 가르치지 않았는데 국가고시에 이런 것까지 나와서 언급한다고 하십니다.
+ fT4는 정상인데 TSH만 올라간 상황 (시험에 잘 x)
+→ Subclinical Hypothyroidism
+TSH가 10을 넘어갈 때 / 증상이 있을 때 / 심혈관 질환이 있을 때 / 임신을 계획하고 있을 때 26Pま / 병이 진행될 거 같을 때 / 하시모토 있을 때 / TPO antibody 있을 때 치료한다. 진행될 확률은 2~4%로 너무 적다...
+26pf) TSH가 10 넘어갈 때, 증상이 있을 때, 그리고 임신을 계획하고 있을때는 levothyroxine 준다는 걸 알아야 한다!!
+대부분 TSH만 올라가 있는 상황에서는 치료하지 않으나, 임신했거나 임신 계획의 경우에는 꼭 약을 줘야 하는데, 갑상선 호르몬이 아기의 뇌 발달, 움직임 발달에 큰 영향을 주기 때문이다.
+26pf) TSH가 4.5까지 정상인데 5~7이고 증상이 없으면 3개월 뒤 다시 검사하면 된다. 하지만 임신 중이면 아기를 위해 바로 레보티록신을 주고, 임신을 계획 중이거나 시험관 시술 중이면 이 상태로는 임신이 잘 안 되므로 그때도 준다. 심부전이 있거나 증상이 있을 때도 치료한다.
+<Hyperthyroidism>
+ 갑상선 호르몬이 올라가면 신진대사를 너무 활성화시키다 못해 소모시킴
+→ 빈맥, 살 빠짐, 불안함, 화남, 발한, 더운 느낌, 설사 등으로 장운동↑, 두근거림(심하면 심박동수가 200가까이 돼서 Heart Failure까지 올 수도 있다고), 숨참, 손떨림, 집중력 저하
+∴꼭 치료해야함 (저하증도 마찬가지)
+26pf) hypo랑 다르게 치료가 다 다르기 때문에 정확한 진단을 해야 합니다.
+1) Thyrotoxicosis 26Pま
+: 이유 불문 갑상선 호르몬이 증가한 상태
+hyperthyroidism 증상이 나타남.
+1. 살 빼는 약이라며 levothyroxine 먹었을 때
+2. 갑상선 자체에 문제가 생겨 호르몬을 많이 생산할 때(primary)
+3. 뇌하수체 문제(secondary)
+4. 갑상선이 외상으로 인해 깨지면서 호르몬이 혈중으로 나올 때
+5. 갑상선에 염증이 생겨 파괴되었을 때
+6. 난소에 종양이 있어서 hCG를 분비하여 TSH처럼 갑상선 자극할 때
+26pf) 하필 염증이 갑상샘에 오면 호르몬이 전부 일시적으로 방출된다고 합니다
+26pf) 미국에서 햄버거 패티에 돼지의 갑상샘이 들어있는 경우도 있었다고 합니다.
+→ history taking이 중요
+※ Primary Hyperthyroidism의 원인 (갑상선 자체의 문제)
+- Graves’ disease (Autoimmune disease) m/c 가장 많기 때문에 hyperthyroidism에서 가장 먼저 감별. 26Pま
+갑상선 약 너무 많이 먹은 경우 : 살빼는 약이라고 생각해서
+- Toxic adenoma : 갑상선의 혹(nodule) 자체가 자율적으로 호르몬을 분비 (TSH와 무관)
+: 갑상선의 혹이 호르몬 생산 자동능을 획득하여 지속적으로 호르몬을 분비하는 경우
+: Scan 상 toxic nodule이 관찰되며, nodule의 개수에 따라 하나면 toxic adenoma, 여러 개면 multiple toxic adenoma라고 함.
+26pf) 갑상선 혹이 있는데 거기서 autonomy를 획득하여 function을 하는 경우을 toxic nodule이라고 한다. toxic nodule은 수술로 그 부분을 드러낸다.
+- Toxic multinodular goiter : multiple toxic adenoma와 동반하여 갑상샘이 커진 상태
+* goiter : 기능 상관없이 갑상샘이 커져 있는 상태를 표현하는 용어 22ま
+anti-TPO가 생겨서 Hashimoto가 오면 갑상선 커짐 / TSH Rc-Ab가 자극해서 Graves로 인해 커짐 → 둘 다 goiter. 즉, goiter가 있다고 해서 hyper- hypo- 구분하지는 않음.
+toxic : 기능은 하고 있고 호르몬 분비 증가한 상태
+- Struma ovarii : hCG 올라가는 상황 → 갑상선 호르몬 분비 자극(난소에 혹이 있는 경우)
+=>치료는 난소 종양 제거
+- Trophoblastic tumor : Struma ovari랑 같은 개념. hCG 올라가있음
+- Thyrotoxicosis factitia
+ex) Hypothyroidism 환자의 약(호르몬)을 다이어트 약으로 속여 판 경우
+- Hamburger toxicosis : 동물 갑상선 호르몬이 포함된 고기를 섭취
+- 갑상선은 멀쩡한데 TSH, TRH 문제일수도 있음
+- 갑상선 염증으로 인해 Cell이 다 파괴되어 Follicle안에 있던 갑상선 호르몬이 유출될 수도 있음
+P : 유형별로 치료방법이 다르기 때문에 구분을 어떻게 하느냐를 아는 게 수업목표입니다
+2) Graves’ disease 23ま
+autoimmune disease – hyperthyroidism 중 m/c
+(1) Autoimmune disease
+: TSH Rc-Ab 21Pま23Pま26Pま
+(thyroid stimulating Ab)
+- 갑상선 기능을 자극하는 Ab 작용 → follicular cell들이 크게 부풀어 오름. T, B cell, IL, INF도 작용하여 갑상선이 커짐.
+→ 갑상선 호르몬의 과다한 생산
+항체가 생겨 계속 자극을 하게 되면 갑상선이 호르몬을 많이 생산하게 되고, 갑상선 자체의 크기도 커짐. 항체뿐만 아니라 B cell, T cell 관련해서 여러 면역 작용들이 같이 작용.
+치료 안하면 항체가 계속 작용해서 호르몬이 올라가고, 결국 thyroid storm 온다. 그러므로 치료해야한다.
+cf) Hashimoto, Graves’ 모두 TSH Rc Ab. , anti-TPO Ab. 등 다양한 Autoimmune Ab.를 동시에 가질 수 있는데, Hashimoto는 TPO Ab 수치가 훨씬 높고, Graves’는 TSH Rc Ab수치가 훨씬 높다.
+(2) 진단
+- 혈액 검사로 TSH Rc-Ab 존재 확인 : 양성이면 Grave’s ds 확진, 음성이면 배제 가능. 23Pま,26Pま
+26pf) 예전에는 방사성 물질을 먹고 스캔을 찍어야 했지만 지금은 피 한 번 뽑아 TSH receptor antibody를 보면 된다. 스캔은 toxic nodule이 의심되거나 정말 애매할 때만 가끔 한다.
+- 만약 Ab 검사가 불가능하거나, 검사 결과 수치가 애매한 경우라면 scan이 필요함. 자주 안함.
+(TSH Rc-Ab <10이 정상인데, 검사 결과 10.5 가 나온 경우)
+Thyroid uptake scans
+thyroid uptake scan의 원리 : 요오드에 동위원소를 붙이고 입을 통해서 또는 주사를 통해 체내로 넣으면 요오드를 원료로 사용하기 위해 갑상선으로 이동함. 이 때 사진을 찍는 것. 적당히 가면 정상
+- 정상 : 나비 모양으로 찍힘
+그레이브스병 : 갑상선호르몬을 많이 생산해서
+요오드를 많이 uptake
+- C, D : toxic multinodular goiter로 특정 부위만 uptake
+→ 수술이나 방사성 동위원소로 혹 제거해서 치료
+- E : Thyroiditis - follicular cell들이 깨져 요오드
+아예 uptake 못 함
+→ 저절로 좋아짐. 갑상선 생산 못하게 하는 약 줄 필요없음
+한국에서는 증상과 함께 receptor Ab를 보면 되니까 thyroid uptake scan은 애매할때 가끔 한다.
+25p) Graves’는 TSH Rc Ab있는데, C,D,E는 없다.
+- thyroid ultrasonography
+ 초음파로도 커져있음을 볼 수 있음
+ 활성화되어 있어 혈류도 굉장히 많이 감.
+(3) Graves' dz의 특징적인 징후
+ INF, Cytokine들이 갑상선에도 영향
+ 눈 주위 근육에 TSH Rc Ab가 있어서 눈 주위 근육에도 영향을 줌
+항상 양쪽으로 오는 것은 아님. 한 쪽으로 치켜뜨는 양상으로 근육이 두꺼워져 있다.
+ 치켜뜨게 되거나, 튀어나오거나, CT로도 근육이 커져있는걸 확인 가능
+→ Ophthalmopathy (Graves’의 중요한 clue) 26Pま
+ 너무 심한 경우 복시나 사시가 나타나기도 하고, 미용 상 문제가 될 수 있음.
+ Ophthalmopathy는 receptor Ab에 의한 것이기 때문에 갑상선 호르몬 수치 변화에 따라 좋아지거나 악화되지 않음.
+→ receptor Ab.를 안정화 시켜야 목도 들어가고 눈도 호전됨
+→ receptor Ab를 안정화시키는 약이 없어 눈의 증상을 치료하기 힘듦
+26pf) 너무 심해 눈이 안 감기는 응급 상황에는 고용량 스테로이드를 IV로 준다. 최근 치료제가 개발됐지만 아주 비싸서(억 단위) 아직 우리나라에는 들어와 있지 않다. 항갑상선제를 먹는다고 눈이 들어가지는 않는다.
+IF) 살 뺀다고 Levothyroxine 많이 먹으면? → 나타나지 않음.
+IF) hormone 분비하는 mass가 있으면? → 나타나지 않음
+위 사람은 TSH Rc Ab가 없으니까. TSH Rc Ab가 존재하는 Graves' disease 일 때만 나타나는 특징.
+Graves’ disease의 중요한 특징
+ Goiter, Ophthalmopathy
+TSH Rc Ab가 갑상선을 자극하기 때문에 갑상선이 커짐. → goiter
+26pf) goiter는 하시모토에서도 나타날 수 있으니까 이것만 가지고 진단하면 안되고 항체검사를 해야한다. 그러나, 살뺀다고 갑상선 호르몬을 먹은 경우 등과는 감별하는데 도움이 될 수 있다.
+단, 나이가 들면 두드러지는 특징이 안보이게 될 수도 있어서 겉모습만으로는 감별이 안 됨
+3) Thyrotoxicosis, Hyperthyroidism, Graves‘ dz의 구분
+: (포함되는 관계이다)
+ Thyrotoxicosis : 무슨 이유건 갑상선 호르몬이 상승
+해 있는 상태
+ Hyperthyroidism : 여러 이유 중 갑상선 자체가 호
+르몬을 많이 생산 함
+(ex. hot nodule)
+ Graves' disease : 그 중 Autoimmune disease (TSH receptor antibody) - m/c
+TSH Rc Ab 존재 확인!!
+→ 왜 구분해야하는가?
+- thyroiditis와 Graves' dz의 치료 방법이 다르기 때문.
+- Thyroiditis는 self-limited한 질병으로 시간이 지나면 저절로 좋아지기 때문에 치료하지 않아도 됨.
+4) Grave’s dz 치료 23ま25ま
+ー근본적인 치료는 Rc Ab.를 낮춰야 하는데 이 방법은 없음
+ーTSH Rc Ab.가 떨어져야 결국 약물 복용 중단 가능, 병 안정화됨. 어떻게 해야 병이 좋아지나?
+→ 저절로 좋아짐. (건강하게 생활했다고 가정했을 때 평균 2-3년)
+좋아질 때까진 갑상선호르몬 생산을 낮추는 약제(Antithyroid Drug)를 줘야한다.
+좋아져서 약물 복용 중단해도 50%가 재발함.
+26pf) 건강하게 생활하면(술, 담배 X, 새벽까지 게임 X) 1년 반~2년쯤 TSH receptor Ab가 안정되고,
+그때 약을 끊는다. 끊어도 50%가 재발하고, 재발하면 다른 치료로 넘어간다.
+(1) “Antithyroid Drug” 23ま
+Methimazole 23ま, PTU(propylthiouracil), Carbimazole(이건 많이 안 씀)
+26pf) 전 세계적으로 Methimazole, PTU, Carbimazole 딱 3개뿐이다. Carbimazole은 몸에서
+Methimazole로 바뀐다.
+ 호르몬 생성 일련의 과정을 차단
+ 효과 매우 천천히 나타남. 한 번 호르몬 올라간 것이 정상까지 떨어지는 데 2-3개월 걸림.
+ 처음부터 고용량, 이후 용량 줄여서 유지용법 (처음부터 천천히주는 hypothyroidism치료와 다름)
+: hyperthyroidism 증상으로 인해 심부전 등의 합병증이 생길 수 있으므로 빠르게 T4 낮춰주기 위해
+고용량으로 시작.
+26pf) 약을 시작해 fT4가 정상이 되어도 TSH는 처음 6개월 정도 계속 낮을 수 있다(TSH의 기억이 오래 간다). 그렇다고 초반에 용량을 다시 올리지는 않는다.
+ 도플러로 확인할 수도 있다.
+※ ATD는 약효가 천천히 나타나서 (2-3개월), 환자의 증상 조절을 위한 약을 써줘야 한다. 21ま22Pま
+: 초반엔 ATD + non-specific β-blocker 26Pま
+(Propranolol : Thyroid hormone은 전신에 작용하기 때문에 systemic한 β-blocker 사용)
+: 호르몬이 정상화되면 BB빼고 ATD만 유지용량으로
+(2) “Radioactive Iodine”(RAI) 앞의 scan과 같은 방식인데 용량이 훨씬 더 많다.
+ I에 방사선 동위원소(131) 붙인 것을 먹어서, 갑상선에 uptake된 I가 follicle cell 파괴
+scan할 때와 달리 갑상선을 파괴할 정도로 많은 양의 방사선 동위원소를 붙임.
+ 처음엔 높던 호르몬 농도가 정상치로 떨어지지만 시간이 지나면 정상보다 낮아져서 호르몬 보충
+요법이 필요
+ 갑상선을 없애버림. 사람이 살아가는데 갑상선 호르몬이 필요하기 때문에 평생 필요한 만큼 Levothyroxine 보충. 효과가 매우 천천히 나타남. 몇 개월 후 결국은 replacement 필요.
+(3) “Total Thyroidectomy”
+ 갑상선 자체에서 너무 많이 분비될 때는 수술로 제거하기도 함
+ 평생 Levothyroxine으로 호르몬 보충해야함 수술 끝나자마자 바로 복용.
+※ 이 세 가지는 동일 선상에 있어 환자 상태와 환경을 고려해서 치료방법 선택
+나라마다 다름! 우리나라는 약 선호
+23) toxic nodule의 경우 항갑상선제로 치료X, 방사선동위원소나 수술로 제거해야 함.
+26pf) ATD는 fT4, T3 수치 보면서 조정하기 때문에 3개월마다 피검사를 해야하는데 환자 상태나 환경(남극이나 아프리카 등 오지)에 따라 불가능할 수 있음. → 이럴 땐 levothryoxine은 1년에 한번만 검사하면 되기 때문에 RAI나 갑상선제거를 하는게 낫다.
+<Thyroid storm>
+갑상선기능 항진증의 응급 : thyroid storm ( HR>200, 39도 이상의 발열 등 호흡곤란으로 사망 가능)
+25p) thyroid storm – 최대한 빨리 TH농도 떨어뜨려야함
+치료
+1. PTU : peripheral에서 T4에서 T3로 conversion되는걸 막아줌 (methimazole 써도 되는데 PTU를 더 선호)
+2. non-specific β-blocker(propranolol) : 심박수 조절
+3. steroid : 통증 완화
+4. 요오드
+: 갑자기 다량의 요오드가 들어오면 갑상선이 일을 안하고 호르몬을 안만들어버림 (Wolff–Chaikoff effect)
+: 하지만 2주 정도 지나면 다시 들어왔던 요오드를 모두 이용해버리고 갑상선호르몬 더 많이 생산하게 됨.
+→ 반드시 항갑상선제, RAI, 갑상선제거수술 등으로 보조가 필요하다.
+cf) 갑상선기능 저하증의 응급 : myxedema coma
+<항갑상선제의 공통 부작용> 20~23ま 25Pま
+ hepatotoxicity : 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+간수치를 정기적으로 f/u하면서 약을 줘야함. PTU가 다른 것들에 비해 조금 더 부작용 심함.
+26pf) 그래서 예전에는 두 약을 같은 선상에 두었지만 지금은 Methimazole이 1차 약제이고, 메티마졸을 쓸 수 없을 때 PTU를 쓴다(first line은 Methimazole). 26Pま
+ 피부발진
+ 혈관염 25초) 혈관염은 밑에 표에서 언급만 하심
+ 관절염
+ Agranulocytosis 王ま 23ま 26Pま - 갑자기 발생, 예상할 수 없음 (만 명당 한 명 발생)
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count < 500)
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 무조건 병원 방문하라고 할 것.
+전조증상이 없기 때문에 열이 나고 편도가 붓는 증상이 있으면 반드시 약 중단하고 병원가서 피검사(백혈구 수치)하라고 교육해야함.
+★ 38~39도의 열이 나고 편도선이 부으면(목 아프면) 병원에 와서 백혈구를 확인하자 26Pま
+→ CBC 확인하여 ANC가 500미만이다 이렇게 떨어져 있으면 균에 감염되어 패혈증으로 사망 가능 25ま
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다 (이 사이에 감염되지 않도록 격리 병실 치료)
+→ 그 이후에는 Methimazole, PTU, cabimazole 모두 사용할 수 없다. 25Pま 25ま
+→ 수술이나 방사선 치료
+agranulocytosis가 한 번 이라도 온 환자는 항갑상선제 중단, 금기.
+25p) 만약 이미 감염이 되었다면 항생제를 쓰기도하고, 경우에 따라서 GSF 같은 백혈구를 올려주는 약을 쓴다.
+26pf) 열이 나는 환자에게 CBC를 확인하지 않고 아스피린, 타이레놀, NSAID만 주고 집에 보내면 죽을 수 있다. 열이 나면 CBC 확인이 첫 번째로 해야할 일이다.
+26pf) 부작용 때문에 약 안 먹는다는 건 말이 안 됨! 이거 무서워서 약 안 먹으면 thyroid storm으로 온다. 무과립구증은 만 명 중 한 명꼴이다.
+3. Thyroiditis
+- thyrotoxicosis의 여러 원인 중 하나
+- 갑상샘의 follicle에 inflammatory cell들이 침착이 되면서 follicle의 destruction이 나타남
+→ follicle이 머금고 있던 T4, T3가 혈중으로 나오게 됨
+→ thyroid hormone이 증가하게 됨 (이 상태를 thyrotoxicosis라고 한다.)
+→ 증상 : 체중감소, 불안, 심장 두근거림, 땀
+- T4 T3올라가니까 TSH 감소되는 패턴을 보임
+※ 그레이브스병과 thyroiditis 는 치료가 다르기 때문에 꼭 감별해야함!! 20Pま25Pま
+- thyroiditis → 시간 지나면 저절로 호전 (하루이틀만에 약으로 깨진 cell을 회복시킬순없음)
+- Graves’ dz → 수술, 약(anti-thyrodrug), 방사선 동위원소 치료
+- 모습을 보고 감별!
+- 그레이브스병은 눈 커져 있고 goiter
+26pf) 염증이 오면 머금고 있던 호르몬이 일시적으로 쏟아져 thyrotoxicosis가 되고, 다 대사되어
+사라지면 회복될 때까지 hypothyroid phase로 간다.
+1) Clinical course of thyroiditis 20Pま21Pま23Pま
+1. thyrotoxic phase
+: 세포가 깨져 fT4 높아짐(TSH 떨어진 상태), 갑상선기능항진증 증상(두근거림, 살 빠짐, 숨참) 나타남 → 증상 치료만 함
+2. hypothyroid phase
+: 다시 생성 못하니까 fT4 감소(유출이 다 되어서 떨어진 상태), TSH 증가
+→ 일시적으로 T4(Levothyroxine)로 치료 (아픈상태로 둘 순 없으니까 증상 호전될 때 까진 사용)
+3. recovery phase
+: follicle들이 다시 회복되어 호르몬 다시 생성, TSH 정상 회복 → 약 끊음
+→ 총 걸리는 시간 : 약 6개월(22년 설명) 18주. 이 기간에 맞춰서
+시간이 지나면 저절로 좋아진다. 시간이 오래 걸림(18주에서 6개월)
+26pf) 올해는 회복까지 보통 1년~1년 6개월이 걸린다고 하셨습니다.
+2) Thyroiditis의 치료
+- 시간 지나면 좋아지기 때문에 Antithyroid drug 안 써도 된다.
+- 그러나 통증이 있는 경우(subacute) → 조절위해 NSAIDs 간혹 너무 아프다고 하면 steroid 쓰기도함
+- 어쨌든 호르몬이 증가한 상태라 hyperthyroidism의 증상이 있는 경우 → heart rate 떨어뜨리기 위한 β-blocker 사용
+(Propranolol 23Pま25ま: Thyroid hormone은 전신에 작용하기 때문에 systemic한 β-blocker 사용)
+- 계속 주는 게 아니라, 호르몬이 증가한 phase를 견딜 수 있을 때까지만.
+- 호르몬이 떨어지면 다시 levothyroxine
+<Graves’ disease와 갑상선염의 감별>21,22,23,26Pま
+Key point : TSH Rc Ab, Thyroid uptake scan
+Graves' disease
+Thyroiditis
+Onset
+Insidious
+acute
+Severity
+mild-severe
+mild
+Duration
+> 3 months
+< 3 months
+Goiter
+less firm, small-large
+firm, small
+Bruit
+(+)
+-
+Proptosis
+(+)
+-
+T3/T4 ratio
+> 20
+< 20
+RAIU
+increased
+decreased
+TSH-R Ab
+(+)
+-
+ TSH - Rc Ab 검사가 애매할 때(10이 정상인데 10.5로 나옴) uptake scan을 통해 진단.
+ thyroiditis의 경우에는 T3가 별로 안 올라간다.
+ Graves' dz : 방사선 I Scan에서 Uptake가 정상보다 많이 됨
+ TSH Rc Ab → 요즘엔 기술이 좋아져서 방사선 Scan없이 Auto Ab만 Scan해도 됨
+신체검사 상 Graves' 증상 + TSH-Rc Ab 양성이면 Grave's disease / TSH-Rc Ab 음성이면 아님!
+TPO Ab는 진단하는데 큰 영향을 주지 않음25ま. TSH-Rc Ab 양성인 사람이 TPO Ab 양성일 수도 있고, 음성일 수도 있음.
+Thyroiditis : scan 시 uptake 안된 모습 26pf) scan을 통해 Grave’s와 구분가능
+26pf) 애매할 때 찍고 실제론 잘 하지 않지만, 시험 문제(국시)로 내기에는 예쁘다. 갑상선염 때 스캔이
+하얗게 나오거나 uptake가 0%, 1%처럼 거의 안 된다는 식으로 문제를 내기도 한다.
+Q. 아까 치료할 때 131I가 follicle cell 파괴한다면서요
+A. 용량의 차이. scan할 때는 2-3정도, 치료할 때는 10이상, 암치료는 30이상. 이라서 이 정도로는 괜찮다.
+가볍게 읽고 넘어가세요~
+CASE #3 : Graves’ disease 22ま
+[Case 해석]
+① fT4(1.8까지 정상), T3가 올라가 있다. → Thyrotoxicosis
+갑상선 호르몬이 왜 올라가 있는지 알아야 치료를 할 수 있다. 특별한 치료를 하지 않을 것인지, anti-thyroid drug(methimazole)를 줄 건지. → TSH 검사
+② TSH 억제되어 있다. → Primary Hyperthyroidism
+먼저 history taking(T4 다이어트 약 먹었나 등)
+→ 외부 요인은 아니라면 갑상선에 문제. 갑상선 안에 호르몬을 많이 생산하는 혹이 있는 건지(toxic adenoma), 그레이브스병, thyroiditis 인지 생각해야 함.
+→ toxic adenoma는 엄청 드무니까 일단 놔두고 그레이브즈랑 thyroiditis 중 하나로 생각하고 환자 모습 확인
+③ Goiter, Ophthalmopathy 보인다.
+-> primary hyperthyroidism + goiter, ophthalmopathy 만으로 Grave’s disease 같다고 생각하여 약주면 안된다. TSH Rc Ab를 꼭 확인해서 Graves’ disease인지 판단해야 한다.
+④ 확진을 위해 마지막 TSH Rc Ab까지 확인했을 때(15까지 정상인데 56까지 올라가 있음) Graves’ disease 확진 가능
+⑤ 약물, 수술, RAI 중 선택
+약물을 선택→ Methimazole, PTU 처방
+1차 선택 약물은 Methimazole (PTU는 간수치가 더 잘 올라감)
+※ fT4가 5점대에서 1점대까지 떨어지는데 2~3개월 걸린다. 항갑상선제 약 효과 매우 느림.
+- 그 초반 기간 동안 항진증에 의한 증상(가슴 두근거리고 손 떨려요)은 beta-blocker(Propranolol;
+nonspecific한 약이다) 등으로 증상 조절
+심장이 빨리 뛰는 것을 놔두면 어느 순간 지쳐서 heart failure 발생 가능. 심박동 조절 해줘야 함.
+순환기 내과에서는 심장에 specific 한 베타블로커 사용하지만, 현재 심장뿐만 아니라 손도 떨리고 정신도 떨리고 불안하기 때문에 non-specific한 전체에 효과가 있는 propranolol 사용.
+β-blocker는 증상만 개선되면 중단 가능. 항갑상선제 치료로 호르몬 정상되면 증상들 사라질 것이기 때문에 그 때까지 증상 완화를 위해 사용. methimazole은 계속 유지
+열 나거나 편도(목) 아프면 병원 오라고 알려주자
+→ 몇 개월 후 f/u : 환자 증상X, 갑상선 fT4 1.8로 정상 범위로 돌아옴
+→ 항갑상선약 용량 줄이고 beta-blocker 중단.
+CASE #4 : thyrotoxic periodic paralysis 王ま
+23세 남자. 갑자기 하지마비 생겨서 응급실 왔다.
+→ 이런 애들 꼭 potassium 검사해야함. 근육 수축에 중요하기 때문. 확인해보니 1.9로 뚝 떨어져 있다. 3.5가 하한선
+어떤 이유에서든지 potassium이 낮으면 근육이 이완되고 수축이 안되는 마비가 온다. 하지 마비뿐만 아니라 심장 근육에도 마비가 와서 사망할 수 있다.
+26pf) 이런 애들 뇌 MRI나 CT 찍지 말고 K 농도 꼭 확인할 것.
+→ 가장 먼저 potassium 공급!! 26Pま그리고 원인 고려.
+포타슘이 떨어질 수 이유는 보통 kidney 문제인데, 여기서는 갑상선 호르몬이 올라가 있을 때 떨어지는 것을 다룸.
+- 원인은 아직 잘 모르지만 그 중 하나가 Graves’ disease이다. 동양 젊은 남자에서 많이 나타난다.
+- 갑상선 호르몬이 포타슘을 세포 안으로 넣어버린다. 그래서 전체 포타슘 양은 괜찮은데 cell 안으로 potassium이 다 들어가 있어서 혈중(cell 밖)에 측정되는 potassium 이 낮음.
+- 병명 : thyrotoxic periodic paralysis
+- trigger factor : 낮에 운동 많이 하고, 탄산음료 먹고, 밤에 집에 와서 밥 먹고, 자기 전에 라면이나 빵 등 탄수화물 먹고 잠 → 하지마비. 갑상선호르몬 정상되면 이런 일 발생하지 않지만, 그 전까진 방금 했던 것 하지 말라고 환자에게 말해줘야 한다. 25ま
+26pf) 그 중 가장 많은 게 밤에 탄수화물 섭취
+- 치료는 포타슘 넣어주면서 갑상선 호르몬 낮춰주는 치료(항갑상선제) + beta blocker(propranolol) 26Pま
+26pf) beta adrenergic 자극도 K를 세포 안으로 넣기 때문에, 항갑상선제보다 빠른 propranolol로 급한 불부터 끈다
+26pf) 갑상선 호르몬이 정상으로 떨어지면 이런 일이 생기지 않으므로 평생 밤에 라면을 못 먹는 것은 아니다. 그때까지는 밤에 라면을 먹지 말라고 교육한다.
+- 환자 얼굴 자세히 보고, TFT 검사 필수!!
+Goiter : 갑상샘이 커진 것. 병적 의미 갖기 보다는 단순히 커진 것만을 얘기 함.
+multinodular goiter : 결절이 여러개 있으면서 갑상선이 이렇게 커져있다.
+diffuse goiter : 갑상선이 전반적으로 커져있다.
+갑상선이 커져있다고(goiter) 해서 무조건 항진증이거나 저하증은 아니다. 그레이브즈 떄문일 수도 있고 하시모토 일 수도 있음. 25ま
+하시모토라고 해서 또 무조건 다 저하증이 오는 것도 아니고, 정상 유지될 수 있다. 그래서 갑상선 호르몬은 정상일 수도 있고 떨어져 있을 수도 있으므로 검사해야한다.
+오늘의 숙제 : 갑상선이 커져서 온 환자는 무슨 검사를 해야 할까요? 25ま
+2025년도 기출문제
+32
+28세 남자가 열이 나고 목이 아프다고 왔다. 1개월 전 Graves’ disease 진단을 받고 PTU 20mg을 복용 중이다. 신체 징후는 다음과 같다. 다음 중 우선적으로 해야 할 처치는?
+HR 102회/min
+체온 39.4℃
+BP 110/70 mmHg
+① Absolute neutrophil count 확인
+② TSH, T3, T4 확인
+③ NSAID 투여
+④ PTU 감량
+⑤ PTU를 methimazole로 대체
+답: ①
+항갑상선제(PTU, MMI, cabimazole등) 복용 중 발열, 목 통증(편도선 부음) 등의 증상이 나타나면 agranulocytosis를 의심해 CBC, absolute neutrophil count(ANC)를 확인해야 한다.
+ANC<500에서 약 중단하고 감염되지 않도록 격리병실에서 1~2주 치료한다.
+한번 agranulocytosis가 발생한 이후로는 어떤 항갑상선제도 사용할 수 없으며 수술이나 방사선 치료만 가능하다.
+내분비학 03 김진화p 학습부
+<항갑상선제의 공통 부작용> 20~23ま 25Pま
+ hepatotoxicity : 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+25p) 간수치를 정기적으로 f/u하면서 약을 줘야함. PTU가 다른 것들에 비해 조금 더 부작용 심함.
+ 피부발진
+ 혈관염 25초) 혈관염은 밑에 표에서 언급만 하심
+ 관절염
+ Agranulocytosis 王ま 23ま - 갑자기 발생, 예상할 수 없음 (만 명당 한 명 발생)
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count < 500)
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 무조건 병원 방문하라고 할 것.
+전조증상이 없기 때문에 열이 나고 편도가 붓는 증상이 있으면 반드시 약 중단하고 병원가서 피검사(백혈구 수치)하라고 교육해야함.
+★ 38~39도의 열이 나고 편도선이 부으면(목 아프면) 병원에 와서 백혈구를 확인하자
+→ CBC 확인하여 ANC가 500미만이다 이렇게 떨어져 있으면 균에 감염되어 패혈증으로 사망 가능
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다 (이 사이에 감염되지 않도록 격리 병실 치료)
+→ 그 이후에는 Methimazole, PTU, cabimazole 모두 사용할 수 없다. 25Pま
+→ 수술이나 방사선 치료
+agranulocytosis가 한 번 이라도 온 환자는 항갑상선제 중단, 금기.
+25p) 만약 이미 감염이 되었다면 항생제를 쓰기도하고, 경우에 따라서 GSF 같은 백혈구를 올려주는 약을 쓴다.
+25p) 부작용 때문에 약 안먹는다는 건 말이 안됨!
+1. PTU를 methimazole로 교체하고 propranolol을 추가한다.
+2. PTU를 증량하고 propranolol을 추가한다.
+3. Hydrocortisone를 정주한다.
+4. Aspirin 및 광범위항생제를 투여한다.
+5. PTU를 중단하고, CBC를 시행한다.
+32
+34세 여자가 1일 전부터 발열과 인후통이 있다. 갑상선에 이상이 있다는 말을 들었고, 2일 전부터 propylthiouracil(PTU) 200mg/day를 복용중이었다. 체온 39.5도, 혈압 120/80 mmHg, 경부갑상선종의 소견을 보였다. 다음 조치는?
+① CBC를 검사하여 absollute neutrophil count를 확인한다.
+② TSH, free T4를 검사한다.
+③ PTU를 methimazole로 교체한다.
+④ hydrocortisone을 투여한다.
+⑤ amoxicillin/sulbactam을 투여한다.
+39
+(문제가 제대로 복원되지 않아서 비슷한 17기출을 첨부했습니다) 34세 여자가 1일전부터 발생한 발열 및 인후통으로 내원, 2개월 전부터 PTU 200mg 복용 중, 발열39도 과 혈압 140/90, 경부 갑상선종.. 다음 중 처치는?
+① PTU를 메티마졸로 교체하고 베타 블록커 투여
+② PTU를 증량하고 베타 블록커 투여
+③ hydrocortisone 투여하고 발열을 줄이기 위해 aspirin 투여
+④ PTU 중단하고 CBC 검사
+⑤ 경부 CT나 MRI
+답 : ④
+<17년도 기출>
+41
+(복원 상 두 개였던 41번 문제가 같은 문제인 것 같아 합쳤습니다.)
+34세 여자가 1일전부터 발생한 발열 및 인후통으로 내원, 2개월 전부터 PTU 200mg 복용중, 발열39도 과 혈압 140/90, 경부 갑상선종.. 다음 중 처치는?
+⓵ PTU를 메티마졸로 교체하고 베타 블록커 투여
+⓶ PTU를 증량하고 베타 블록커 투여
+⓷ hydrocortisone 투여하고 발열을 줄이기 위해 aspirin 투여
+⓸ PTU 중단하고 CBC 검사
+⓹ 경부 CT나 MRI
+답 : ⓸
+[출처] 내분비학 3번학습부 / 김진화교수님 / 복원자 이현정()
+[풀이] 약을 복용 후 발열등의 문제가 생겼네요. drug toxicity가 일어난 것 같습니다. 항상 메티마졸을 복용하다 일어난 case를 문제로 내셨는데 이번엔 PTU네요. 당황하지마시고 같은 방법으로 풀어나가시면 될 것 같습니다.
+우선 해당약제를 끊고 CBC검사를 통해 부작용의 확인 후 치료법을 바꾸면 되겠습니다.
+<16년도 기출>
+35
+25세 여자가 그레이브스 병을 진단받고 메티마졸 투여 중, 2일 전부터 고열과 인후통이 발생하였다. 백혈구 1,000/㎣, absolute neutrophil count(ANC) 300/㎣이다. 올바른 처치는?
+① 루골용액을 2주 이상 투여한다.
+② 즉시 메티마졸을 중단한다.
+③ Hydrocortisone 100mg을 정주한다.
+④ 발열감소를 위하여 아스피린을 투여한다.
+⑤ 메티마졸을 프로필티오우라실(propylthiouracil)로 변경한다.
+[정답] : ②번
+[출처] 8월 31일 3번 15학번 학습부 13쪽 / 배학연교수님 / 복원자: 조지웅
+[풀이] 2012년 43번과 일치
+★まDrug toxicity
+- Skin rash, itching, joint pain
+- Transient leukopenia
+- ★Agranulocytosis; occurs in less than 0.5% of patients
+메티마졸 투여 후 발생한 drug toxicity입니다. leukopenia와 agranulocytosis 증상을 보이므로 즉시 항갑상선제를 끊고 치료법을 바꾸어야 합니다.
+①번의 루골용액은 potassim iodine으로, thyroidectomy 시행 7~10일 전 thyroid vascularity 감소 목적으로 사용하거나, thyrotoxic crisis 치료 시에 사용합니다.
+<15년도 기출>
+10
+40세 여자가 그레이브스병을 진단받고 메티마졸을 투여중이다. 투약 2개월 뒤 갑작스런 고열 및 인후통을 주소로 내원하였다. 가장 먼저 확인해야 할 검사는?
+① TSH
+② Free T4
+③ CBC
+④ Na/K
+⑤ AST/ALT
+[정답] : ③
+34
+갑상선 유두암으로 갑상선 전절제술을 시행한 50세 여성이 갑작스러운 체중증가와 부종 및 전신 쇠약을 주소로 내원하였다. Levothyroxine 0.1mg을 복용하고 있으며 TSH가 99로 나타났다. 앞으로 해야할 처치는?
+① levothyroxine 0.15mg으로 증량
+② levothyroxine 0.1mg으로 유지
+③ levothyroxine 0.075mg으로 감량
+④ Thyroglobulin, Thyroglobulin Ab를 검사한다
+⑤ 위장약을 같이 먹고 있는지 확인한다
+답: ⑤
+갑상선 유두암으로 전절제술을 시행한 환자는 TSH 억제요법을 위해 Levothyroxine를 복용해야 합니다.
+현재 Levothyroxine 0.1mg을 복용 중인데 TSH가 99로 높게 나타났습니다.
+약을 증량하는 것이 아니라 먼저 환자에게 물어봐야 합니다. 공복에, 맹물에 잘 먹었는지, 흡수를 방해하는 다른 약(철분제, 위장약)을 복용했는지 여부를 확인해야 합니다.
+3) 갑상선 기능저하증의 치료 21ま22ま
+- 원인이 뭐든 치료는 오직 T4 (Levothyroxine) !! 23Pま25Pま
+- 하시모토 갑상선염, 방사선 조사 등으로 인해 손상되거나 수술로 제거한 갑상선은 정상으로 되돌
+리는 방법은 현재까지 존재하지 않는다.
+- 하지만 갑상선 호르몬과 똑같이 만든, 먹을 수 있는 약제가 나옴
+위 사진은 T4약 사진이다. 용량이 다양하다.
+T4 : Levothyroxine(신지로이드 정) 하루에 1번 섭취(반감기 길어서) → 환자들은 적게 먹는 T4 선호
+T3 : 하루에 3번 섭취(반감기 짧음) : T4->T3로 전환시키는 receptor에 문제있는 경우같은 매우 특수한 상황에 사용하긴함
+<Levothyroxine 복용법> 王ま 25Pま
+ 약이 진짜 흡수가 안 됨
+ 위산이 있어야 흡수가 잘됨 → 아침 공복에 약 복용해야 함
+※ 포도주스, 우유, 버섯 달인 물, 유산균 등과 같이 먹으면 위산 중화가 되면서 효과 없어짐.(최소 6시간) 맹물에 먹어야 함
+ PPI(위산 억제), 제산제, 철분제 등과 먹어도 효과 없어짐
+약 먹고 나서 밥은 1시간 뒤에 섭취
+ 약 효과가 나타나기까지 2-3개월이나 걸린다.
+25p) 복용을 잘못해서 다시 복용 시작하면 정상화시키는데 또 2-3개월 걸림. 그동안 갑상선 호르몬이 떨어진 상태로 있는거니까 복용법 지도가 굉장히 중요함.
+Q. 갑상선기능저하증으로 Levothyroxine 0.1mg을 복용하고 있는 환자가 내원했다. 갑상선 기능
+검사 결과 fT4 부족하고 TSH가 22으로 나왔다. 환자에게 물어보니 약을 빠뜨리지 않고 잘
+먹었다고 한다. 이때 의사는 어떻게 해야 할 것인가?
+A. 약을 증량한다. (X)
+→ 먼저 환자에게 물어봐야 한다. (O) 21ま
+① 약은 잘 먹었습니까? - Yes
+② 복용법 확인 : 공복에, 맹물에 잘 먹었습니까?
+흡수를 방해하는 다른 약(철분제, 위장약) 복용 여부 확인
+- 만약 흡수 방해하는 다른 약물을 복용하고 있었다면 그 약물 복용을 중단하고, Levothyroxine을
+공복에 단독으로 먹고 1~2달 후 f/u
+- 외부요소 다 제거했는데도 안 맞으면 그때 용량 올린다.
+13. 55세 여자가 T4(levothyroxine) 0.125 mg을 복용하고 있다. 10년 전 갑상선 암으로 갑상선전절제술을 받았고, 방사선 동위원소 치료 후 복용 중이었다. 검사 결과는 다음과 같다.
+TSH 20, Free T4(1.0 ng/dL), T3 90
+가장 먼저 시행해야 할 것은?
+①TSH가 증가 되었으므로 증상여부를 확인한다.
+②TSH가 증가 되었으므로 TSH Rc Ab를 검사한다.
+③TSH가 증가 되었으므로 anti microsome Ab 검사한다.
+④Levothyroxine의 보관법을 확인한다.
+⑤Levothyroxine을 공복 상태에서 매일 복용했는지 확인한다.
+13번 정답: 5번?
+해설
+TSH 정상수치 : 0.3-6mU/L
+free T4 정상수치 : 0.8~2.4
+T3 정상수치 : 80~180
+갑상선 절제 수술 후 발생한 primary hypothyroidism에 의해 T4를 복용하는 환자입니다. levotyroxine을 복용하는 TSH suppression theraphy를 받게 되면 TSH를 억제하게 되어 재발이 적어집니다. 그러나 환자는 TSH 수치가 매우 증가 되어 있습니다.
+환자는 levothyroxine을 복용 중이었으므로 복용 여부를 묻는 것이 제일 먼저 시행되어야 할 검사가 아닐 까요? 잘 모르겠습니다. ㅠㅠ
+44. 56세 여자가 갑상선기능저하증으로 T4(levothyroxine) 0.1mg을 복용 중이다. 5년 전 뇌하수체 수술 후 복용하기 시작하였다고 한다. 다음과 같은 검사 결과를 보일 때 처치는?
+TSH 0.21 mIU/L(0.4~4.0), Free T4 1.4mg/dL(0.8~1.8), T3 100 ng/dL(80~180)
+① T3를 추가한다.
+② T4(levothyroxine)을 감량한다.
+③ T4(levothyroxine)을 증량한다.
+④ T4(levothyroxine)을 중단한다.
+⑤ T4(levothyroxine) 현 용량을 유지한다.
+44번 답: 5
+#뇌하수체 수술 후 발생한 secondary hypothyroidism에 의해 T4를 복용하는 환자입니다. pituitary 이상이므로 TSH가 감소되어 있습니다. 치료효과 판정 시 일차성인 경우 TSH level을 측정하지만 이차성인 경우 fT4 level을 측정해야 합니다.
+현재 환자는 fT4가 정상이므로 T4의 현 용량을 유지하는 처치를 해야 합니다
+39. 위(바로 윗번 문제) 여성은 갑상선전절제술(total thyroidectomy)를 받았고 thyroid papillary carcinoma였다. 이후 매일 갑상선 호르몬제를 복용중이다. 3년 후 건강검진을 했는데, 갑상선 기능검사에 이상이 있다고 내원하였다. 갑상선 기능검사 소견이다. 처치는?
+TSH 0.2 mlU/L (참고치 0.34~4.25)
+free T4 1.4 ng/dL (참고치 0.8~1.7)
+T3 98 ng/dL (참고치 77~135)
+① 현 갑상선호르몬제 증량
+② 현 갑상선호르몬제 감량
+③ 현 갑상선호르몬제 중단
+④ 현 갑상선호르몬제 복용 지속
+⑤ TSH R Ab를 측정한다.
+39번 답: ④
+풀이: TSH를 억제하면 재발이 작아지므로 수술 후 TSH를 정상보다 낮게 유지한다. (0.1~0.5mlU/L로 유지)
+지문에서 제시된 환자의 TSH는 0.2 mlU/L 이므로 치료농도를 잘 유지하고 있다. 그러므로 현 갑상선호르몬제 복용을 지속하면 된다.
+- TSH를 정상범위보다 낮게 유지하도록(정상: 4mIU/L, 치료농도 0.1-0.5mIU/L로 유지) Levothyroxine을 투여하는 치료. TSH를 억제하게 되면 재발이 작아짐.
+- Total thyroidectomy 시행 후 thyroid hormone 복용하는 이유
+① Hormone 농도조절 ② TSH suppression
+36
+TSH 4.3(참고치 0.3~4.25), T4 0.4(참고치 0.8~1.8)일 때 확인해야할 것은?
+① 뇌하수체 수술력을 확인한다
+② 하시모토 Thyroiditis를 확인한다
+③ 갑상선 수술력을 확인한다
+④ 갑상선 방사선동위원소 치료력을 확인한다
+⑤ 추적관찰한다
+답: ①
+T4가 떨어져 있으면 TSH는 20,30 정도로 쭉 올라가야 하는데 정상치입니다.
+이런 경우 Pituitary gland의 문제에 의한 secondary hypothyroidism이 의심됩니다.
+따라서 뇌하수체 질환이나 수술력을 확인해봐야 합니다. 관련 이론의 CASE#2 참고 바랍니다.
+최종검토) 수업시간에 case로 강조하셨던 파트입니다. 김진화 교수님 수업은 열심히 들으세요!!
+6) 이상이 생긴 단계 명명
+(다른 호르몬에서도 primary, secondary 등의 표현을 쓴다.)
+- Primary : 호르몬 분비기관 문제 ex) Thyroid
+- Secondary : 그 위 단계 문제 ex) Pituitary gl.
+- Tertiary : 그 위 단계 문제 ex) Hypothalamus
+25p) 내분비 기관들은 서로가 서로를 제어하고 연결되어 있다. (내분비 법칙 3)
+25초) 교수님께서 내분비 법칙 1도 내분비 기관들은 서로 연결되어 있다. 라고 말씀하셨는데,
+법칙1은 서로 연결되어서 negative/positive feedback을 주고 받는것이고,
+법칙3은 연결되어 있는 기관들 중 호르몬 분비 이상이 어느 단계에서 발생했는지에 따라 primary, secondary, tertiary로 구분하는 것을 말하는 것 같습니다.
+실제로 이러한 법칙이 존재하는 건 아니고 교수님께서 내분비 기관들의 특징 3가지를 각각 말씀하신 것 같습니다.
+<TFT의 해석>
+① Primary hypothyroidism - 갑상선 자체가 호르몬을 생산하지 못하는 병에 걸렸다.
+→ fT4↓, TSH↑ (pituitary 정상일 때)
+② Secondary hypothyroidism - pituitary gl. 문제로 TSH 생산 x (갑상선은 정상)
+→ fT4↓, TSH↓
+또는 case처럼 fT4가 낮아도 TSH가 확 올라가지 않음
+③ Primary hyperthyroidism - 갑상선 자체에서 호르몬을 많이 생산
+→ fT4↑, TSH↓(pituitary 정상일 때)
+④ Secondary hyperthyroidism - pituitary gl.에 TSH를 많이 생산하는 혹이 생김 (갑상선은 정상)
+→ fT4↑, TSH↑
+lab data를 보고 위 예시의 과정과 거꾸로 판단할 수 있어야 한다.
+CASE #2
+[Case 해석]
+fT4 ↓ : hypothyroidism. 여기서 끝내면 안 되고 TSH도 확인 (어디가 문제인지 알아야 치료를 정확히 할 수 있기 때문)
+fT4 ↓, TSH ↑ → Primary hypothyroidism이라고 생각하고 약 주면 안 된다.
+fT4가 저렇게나 떨어져 있으면 TSH는 20,30 정도로 쭉 올라가야 하지만 조금밖에 안 오름 25Pま
+→ Pituitary gland 문제가 의심됨 → secondary hypothyroidism
+그래서 pituitary gland가 분비하는 다른 호르몬(FSH, LH) 검사해보니 다음과 같았다.
+[case 해석] - 위 62세 남성 환자의 추가 호르몬 검사임
+- Testosterone이 많이 떨어짐
+→ Negative feedback으로 LH, FSH가 증가해야 하는데 증가하지 않음
+→ Secondary Hypothyroidism (뇌하수체 문제)
+→ 나중에 MRI 찍어보니 pituitary에 mass가 확인되었음
+→ TSH뿐만 아니라 다른 호르몬들도 증가하지 않기 때문에 hypopituitarism
+25초) hypopituitarism은 나중에 배운다고 따로 추가설명은 없었습니다.
+→ Panhypopituitarism 때문에 고지혈증 온 것이었다. panhypopituitarism이 왜 왔는지 알기 위해 검사해야 한다
+피곤, 남성호르몬 부족, 고지혈증 → 갑상선 호르몬만 주는 것이 아니라 다른 호르몬도 다 같이 넣어줘야 한다.
+야마와 똑같이 출제되었습니다.
+현재 환자는 갑상선이 단순히 커진 goiter 상태로, 갑상선 기능 이상 여부나 원인을 알 수 없습니다.
+따라서, TFT, TSH R Ab, TPO Ab, Thyroid ultrasonography 등 추가 검사를 시행하여 원인을 감별해야 합니다.
+<Hyperthyroidism>
+ 갑상선 호르몬이 올라가면 신진대사를 너무 활성화시키다 못해 소모시킴
+→ 빈맥, 살 빠짐, 불안함, 화남, 발한, 더운 느낌, 설사 등으로 장운동↑, 두근거림(심하면 심박동수가 200가까이 돼서 Heart Failure까지 올 수도 있다고), 숨참
+∴꼭 치료해야함 (저하증도 마찬가지)
+1) Thyrotoxicosis
+: 이유 불문 갑상선 호르몬이 증가한 상태
+hyperthyroidism 증상이 나타남.
+살 빼는 약이라며 levothyroxine 먹었을 때 / 갑상선 자체에 문제가 생겨 호르몬을 많이 생산할 때(primary) / 뇌하수체 문제(secondary) / 갑상선이 외상으로 인해 깨지면서 호르몬이 혈중으로 나올 때 / 갑상선에 염증이 생겨 파괴되었을 때 / 난소에 종양이 있어서 hCG를 분비하여 TSH처럼 갑상선 자극할 때
+→ history taking이 중요
+※ Primary Hyperthyroidism의 원인 (갑상선 자체의 문제)
+- Graves’ disease (Autoimmune disease) m/c 가장 많기 때문에 hyperthyroidism에서 가장 먼저 감별.
+갑상선 약 너무 많이 먹은 경우 : 살빼는 약이라고 생각해서
+- Toxic adenoma : 다른 곳(mass)에서 TSH 분비
+: 갑상선의 혹이 호르몬 생산 자동능을 획득하여 지속적으로 호르몬을 분비하는 경우
+: Scan 상 toxic nodule이 관찰되며, nodule의 개수에 따라 하나면 toxic adenoma, 여러 개면 multiple toxic adenoma라고 함.
+- Toxic multinodular goiter : multiple toxic adenoma와 동반하여 갑상샘이 커진 상태
+* goiter : 기능 상관없이 갑상샘이 커져 있는 상태를 표현하는 용어 22ま
+anti-TPO가 생겨서 Hashimoto가 오면 갑상선 커짐 / TSH Rc-Ab가 자극해서 Graves로 인해 커짐 → 둘 다 goiter. 즉, goiter가 있다고 해서 hyper- hypo- 구분하지는 않음.
+toxic : 기능은 하고 있고 호르몬 분비 증가한 상태
+- Struma ovari : hCG 올라가는 상황 → 갑상선 호르몬 분비 자극(난소에 혹이 있는 경우)
+=>치료는 난소 종양 제거
+- Trophoblastic tumor : Struma ovari랑 같은 개념. hCG 올라가있음
+- Thyrotoxicosis factitia
+ex) Hypothyroidism환자의 약(호르몬)을 다이어트 약으로 속여 판 경우
+- Hamburger toxicosis : 동물 갑상선 호르몬이 포함된 고기를 섭취
+- 갑상선은 멀쩡한데 TSH, TRH 문제일수도 있음
+- 갑상선 염증으로 인해 Cell이 다 파괴되어 Follicle안에 있던 갑상선 호르몬이 유출될 수도 있음
+P : 유형별로 치료방법이 다르기 때문에 구분을 어떻게 하느냐를 아는 게 수업목표입니다
+CASE #4 : thyrotoxic periodic paralysis 王ま
+23세 남자. 갑자기 하지마비 생겨서 응급실 왔다.
+→ 이런 애들 꼭 potassium 검사해야함. 근육 수축에 중요하기 때문. 확인해보니 1.9로 뚝 떨어져 있다. 3.5가 하한선
+어떤 이유에서든지 potassium이 낮으면 근육이 이완되고 수축이 안되는 마비가 온다. 하지 마비뿐만 아니라 심장 근육에도 마비가 와서 사망할 수 있다.
+→ 가장 먼저 potassium 공급!! 그리고 원인 고려.
+포타슘이 떨어질 수 이유는 보통 kidney 문제인데, 여기서는 갑상선 호르몬이 올라가 있을 때 떨어지는 것을 다룸.
+- 원인은 아직 잘 모르지만 그 중 하나가 Graves’ disease이다. 동양 젊은 남자에서 많이 나타난다.
+- 갑상선 호르몬이 포타슘을 세포 안으로 넣어버린다. 그래서
+전체 포타슘 양은 괜찮은데 cell 안으로 potassium이 다 들어가 있어서 혈중(cell 밖)에 측정되는 potassium 이 낮음.
+- 병명 : thyrotoxic periodic paralysis
+- trigger factor : 낮에 운동 많이 하고, 탄산음료 먹고, 밤에 집에 와서 밥 먹고, 자기 전에 라면이나 빵 등 탄수화물 먹고 잠 → 하지마비. 갑상선호르몬 정상되면 이런 일 발생하지 않지만, 그 전까진 방금 했던 것 하지 말라고 환자에게 말해줘야 한다.
+- 치료는 포타슘 넣어주면서 갑상선 호르몬 낮춰주는 치료(항갑상선제) + beta blocker(propranolol)
+- 환자 얼굴 자세히 보고, TFT 검사 필수!!
+검사결과가 복원이 안돼있네요 ....
+여태까지의 기출과 교수님께서 가르친 내용으로 미루어 짐작하자면, 검사 결과에서는 심박수와 체온이 상승해있고, 혈압은 떨어진 결과였을 것입니다.
+methimazole과 propylthiouracil 등의 항갑상선제들의 공통 부작용 중 가장 무서운 것은 agranulocytosis입니다. 갑자기 발생하며, 38~39℃의 열이 나고 편도선이 부어 목이 아프면 꼭 CBC를 통해 absolute neutrophil count가 500 이하로 떨어진 것을 확인해야 합니다. 따라서 답은 ①입니다.
+참고로 agranulocytosis가 발생한 경우 methimazole을 복용 중이었다면 반드시 끊고 PTU도 복용할 수 없습니다. 수술이나 방사선으로 치료합니다.
+<항갑상선제의 공통 부작용>21,22,23Pま20,21,22ま
+ 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+ 피부발진, 혈관염
+ 관절염
+ Agranulocytosis - 갑자기 발생, 예상할 수 없음 (만 명당 한 명 발생)
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count ↓)
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 무조건 병원 방문하라고 할 것.
+- 38~39도의 열이 나고 편도선이 부으면(목 아프면) 병원에 와서 백혈구를 확인하자 → CBC 확인하여 ANC가 500미만이다 이렇게 떨어져 있으면 균에 감염되어 패혈증으로 사망 가능
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다 이 사이에 감염되지 않도록 격리 병실 치료
+→ 그 이후에는 Methimazole, PTU, cabimazole 모두 사용할 수 없다. → 수술이나 방사선 치료
+agranulocytosis가 한 번 이라도 온 환자는 항갑상선제 중단, 금기.
+- 생활감염 가능 → Sepsis로 사망
+1. PTU를 methimazole로 교체하고 propranolol을 추가한다.
+2. PTU를 증량하고 propranolol을 추가한다.
+3. Hydrocortisone를 정주한다.
+4. Aspirin 및 광범위항생제를 투여한다.
+5. PTU를 중단하고, CBC를 시행한다.
+32
+34세 여자가 1일 전부터 발열과 인후통이 있다. 갑상선에 이상이 있다는 말을 들었고, 2일 전부터 propylthiouracil(PTU) 200mg/day를 복용중이었다. 체온 39.5도, 혈압 120/80 mmHg, 경부갑상선종의 소견을 보였다. 다음 조치는?
+① CBC를 검사하여 absollute neutrophil count를 확인한다.
+② TSH, free T4를 검사한다.
+③ PTU를 methimazole로 교체한다.
+④ hydrocortisone을 투여한다.
+⑤ amoxicillin/sulbactam을 투여한다.
+39
+(문제가 제대로 복원되지 않아서 비슷한 17기출을 첨부했습니다) 34세 여자가 1일전부터 발생한 발열 및 인후통으로 내원, 2개월 전부터 PTU 200mg 복용 중, 발열39도 과 혈압 140/90, 경부 갑상선종.. 다음 중 처치는?
+① PTU를 메티마졸로 교체하고 베타 블록커 투여
+② PTU를 증량하고 베타 블록커 투여
+③ hydrocortisone 투여하고 발열을 줄이기 위해 aspirin 투여
+④ PTU 중단하고 CBC 검사
+⑤ 경부 CT나 MRI
+답 : ④
+41
+(복원 상 두 개였던 41번 문제가 같은 문제인 것 같아 합쳤습니다.)
+34세 여자가 1일전부터 발생한 발열 및 인후통으로 내원, 2개월 전부터 PTU 200mg 복용중, 발열39도 과 혈압 140/90, 경부 갑상선종.. 다음 중 처치는?
+⓵ PTU를 메티마졸로 교체하고 베타 블록커 투여
+⓶ PTU를 증량하고 베타 블록커 투여
+⓷ hydrocortisone 투여하고 발열을 줄이기 위해 aspirin 투여
+⓸ PTU 중단하고 CBC 검사
+⓹ 경부 CT나 MRI
+답 : ⓸
+[출처] 내분비학 3번학습부 / 김진화교수님 / 복원자 이현정()
+[풀이] 약을 복용 후 발열등의 문제가 생겼네요. drug toxicity가 일어난 것 같습니다. 항상 메티마졸을 복용하다 일어난 case를 문제로 내셨는데 이번엔 PTU네요. 당황하지마시고 같은 방법으로 풀어나가시면 될 것 같습니다.
+우선 해당약제를 끊고 CBC검사를 통해 부작용의 확인 후 치료법을 바꾸면 되겠습니다.
+35
+25세 여자가 그레이브스 병을 진단받고 메티마졸 투여 중, 2일 전부터 고열과 인후통이 발생하였다. 백혈구 1,000/㎣, absolute neutrophil count(ANC) 300/㎣이다. 올바른 처치는?
+① 루골용액을 2주 이상 투여한다.
+② 즉시 메티마졸을 중단한다.
+③ Hydrocortisone 100mg을 정주한다.
+④ 발열감소를 위하여 아스피린을 투여한다.
+⑤ 메티마졸을 프로필티오우라실(propylthiouracil)로 변경한다.
+[정답] : ②번
+[출처] 8월 31일 3번 15학번 학습부 13쪽 / 배학연교수님 / 복원자: 조지웅
+[풀이] 2012년 43번과 일치
+★まDrug toxicity
+- Skin rash, itching, joint pain
+- Transient leukopenia
+- ★Agranulocytosis; occurs in less than 0.5% of patients
+메티마졸 투여 후 발생한 drug toxicity입니다. leukopenia와 agranulocytosis 증상을 보이므로 즉시 항갑상선제를 끊고 치료법을 바꾸어야 합니다.
+①번의 루골용액은 potassim iodine으로, thyroidectomy 시행 7~10일 전 thyroid vascularity 감소 목적으로 사용하거나, thyrotoxic crisis 치료 시에 사용합니다.
+10
+40세 여자가 그레이브스병을 진단받고 메티마졸을 투여중이다. 투약 2개월 뒤 갑작스런 고열 및 인후통을 주소로 내원하였다. 가장 먼저 확인해야 할 검사는?
+① TSH
+② Free T4
+③ CBC
+④ Na/K
+⑤ AST/ALT
+[정답] : ③
+42
+39세 남자가 1개월 전부터 피곤해서 병원에 왔다. 가만히 있어도 가슴이 두근거리고 손이 떨려서 일을 할 수가 없다고 한다. 1개월간 몸무게가 7kg 감소하였다고 한다. 혈압 140/90 mmHg, 맥박 110회/분, 호흡
+18회/분. 체온 36.9°c이다. 앞 목에 덩이가 부드럽게 만져지고 압통은 없다. 혈액검사 결과는 다음과 같다.
+갑상생 초음파검사 사진이다. 조치는?
+T3 242 mg/dL (참고치, 77~135)
+유리 T4 3.9 mg/dl (참고치 , 0.8~1.7)
+갑상샘자극호르몬 0.01 mIU/L (참고치, 0.34~4.25)
+갑상생글로불린항체 145 IU/mL (참고치, 30~70)
+갑상샘자극호르몬수용체항체 98 IU/L (참고치, ≤1.75)
+적혈구침강속도 4 mm/시간 (참고치, 0~15)
+① 경과관찰
+② 메티마졸
+③ 알파차단제
+④ 프레드니솔론
+⑤ NSAID
+답: ②
+가만히 있어도 가슴이 두근거림, 손 떨림, 체중 감소 등의 전형적인 갑상선호르몬항진증 증상을 보이고 있습니다. 또한, 갑상샘자극호르몬수용체항체가 양성이므로 이 환자는 Grave's disease입니다. 치료로는 antithyroid drug인 methimazole 또는 PTU를 사용합니다.
+2) Graves’ disease
+autoimmune disease – hyperthyroidism 중 m/c
+cf) Hashimoto's thyroiditis ; anti-TPO 항체가 생기면 갑상선을 서서히 fibrosis 시키면서 결국 hypothyroidism을 만들 수도 있고 안만들 수도 있다.
+(1) Autoimmune disease
+: TSH Rc-Ab 21Pま23Pま(thyroid stimulating Ab)
+항체 자체를 없애는 치료는 없다...
+- 갑상선 기능을 자극하는 Ab 작용 → follicular cell들이 크게 부풀어 오름. T, B cell, IL, INF도 작용
+하여 갑상선이 커짐. → 갑상선 호르몬의 과다한 생산
+치료 안하면 항체가 계속 작용해서 호르몬이 올라가고, 결국 thyroid storm 온다. 그러므로 치료해야한다.
+cf) Hashimoto, Graves’ 모두 TSH Rc Ab, TPO Ab 등 다양한 Autoimmune Ab를 가질 수 있는데, Hashimoto는 무조건 TPO Ab를 가져야 하고, Graves’는 무조건 TSH Rc Ab를 가져야 한다.
+Graves' : 항체가 생겨 계속 자극을 하게 되면 갑상선이 호르몬을 많이 생산하게 되고, 갑상선 자체의 크기도 커짐. 항체뿐만 아니라 B cell, T cell 관련해서 여러 면역 작용들이 같이 작용.
+(2) 진단
+- 혈액 검사로 TSH Rc-Ab 존재 확인 : 양성이면 Grave’s ds 확진, 음성이면 배제 가능. 23Pま
+- 만약 Ab 검사가 불가능하거나, 검사 결과 수치가 애매한 경우라면 scan이 필요함.
+(TSH Rc-Ab <10이 정상인데, 검사 결과 10.5 가 나온 경우)
+Thyroid uptake scans
+한국에서는 증상과 함께 receptor Ab를 보면 되니까 thyroid uptake scan을 안 해도 됨..
+- 정상 : 나비 모양으로 찍힘
+그레이브스병 : 갑상선호르몬을 많이 생산해서
+요오드를 많이 uptake
+- D : toxic multinodular goiter
+→ 수술이나 방사성 동위원소로 치료
+- E : Thyroiditis - follicular cell들이 깨져 요오드
+uptake 못 함
+→ 저절로 좋아짐
+thyroid uptake scan의 원리 : 요오드에 동위원소를 붙이고 입을 통해서 또는 주사를 통해 체내로 넣으면 요오드를 원료로 사용하기 위해 갑상선으로 이동함. 이 때 사진을 찍는 것.
+적당히 가면 정상
+E : 아예 uptake가 안 되면 흡수를 해야 할 세포들이 다 파괴된 것
+Graves' : uptake가 굉장히 많이 되면 자극이 되고 있어 활성화 된 것
+D : 특정 부위만 uptake 되면 toxic adenoma mass 있는 것.
+- thyroid ultrasonography
+ 초음파로도 커져있음을 볼 수 있음
+ 활성화되어 있어 혈류도 굉장히 많이 감.
+(3) Graves' dz의 특징적인 징후
+ INF, Cytokine들이 갑상선에도 영향을 주는데 눈 주위 근육에도 영향을 줌
+항상 양쪽으로 오는 것은 아님. 한 쪽으로 치켜뜨는 양상으로 근육이 두꺼워져 있다.
+→ 근육이 붓고, Hypertrophy가 온다.
+ 치켜뜨게 되거나, 튀어나오거나, CT로도 근육이 커져있는걸 확인 가능 → Ophthalmopathy
+ 너무 심한 경우 복시가 나타나기도 하고, 미용 상 문제가 될 수 있음.
+Ophthalmopathy는 receptor Ab에 의한 것이기 때문에 갑상선 호르몬 수치 변화에 따라 좋아지거나 악화되지 않음 → receptor Ab를 안정화시키는 약이 없어 눈의 증상을 치료하기 힘듦
+IF) 살 뺀다고 Levothyroxine 많이 먹으면? → 나타나지 않음.
+IF) hormone 분비하는 mass가 있으면? → 나타나지 않음
+위 사람은 TSH Rc Ab가 없으니까. TSH Rc Ab가 존재하는 Graves' disease 일 때만 나타나는 특징.
+Graves’ disease의 중요한 특징
+ Goiter, Ophthalmopathy
+TSH Rc Ab가 갑상선을 자극하기 때문에 갑상선이 커짐. → goiter
+ 단, 나이가 들면 두드러지는 특징이 안보이게 될 수도 있어서 겉모습만으로는 감별이 안 됨
+4) Grave’s dz 치료
+갑상선기능 항진증의 응급 : thyroid storm ( HR>200, 39도 이상의 발열 등 호흡곤란으로 사망 가능)
+cf) 갑상선기능 저하증의 응급 : myxedema coma
+(1) “Antithyroid Drug” - Methimazole, PTU(propylthiouracil)23Pま Carbimazole(이건 많이 안 씀)
+ 호르몬 생성 일련의 과정을 차단, Hormone level 정상화까지 2-3 개월 걸림.
+ 근본적인 치료는 Rc Ab를 낮춰야 하는데 이 방법은 없음
+ 도플러로 확인할 수도 있다.
+ 효과 매우 천천히 나타남. 한 번 호르몬 올라간 것이 정상까지 떨어지는 데 2-3개월 걸림.
+TSH Rc Ab가 떨어져야 결국 약물 복용 중단 가능, 병 안정화됨. 어떻게 해야 병이 좋아지나?
+→ 저절로 좋아짐.(평균 2-3년) 좋아질 때까지 약제를 주면서 기다리는 것.
+좋아져서 약물 복용 중단해도 50%가 재발함.
+(2) “Radioactive Iodine”(RAI) 앞의 scan과 같은 방식인데 용량이 훨씬 더 많다.
+ I에 방사선 동위원소 붙인 것을 먹어서, 갑상선에 uptake된 I가 follicle cell 파괴
+scan할 때와 달리 갑상선을 파괴할 정도로 많은 양의 방사선 동위원소를 붙임.
+ 처음엔 높던 호르몬 농도가 정상치로 떨어지지만 시간이 지나면 정상보다 낮아져서 호르몬 보충
+요법이 필요
+ 갑상선을 없애버림. 사람이 살아가는데 갑상선 호르몬이 필요하기 때문에 평생 필요한 만큼 Levothyroxine 보충. 효과가 매우 천천히 나타남. 몇 개월 후 결국은 replacement 필요.
+(3) “Total Thyroidectomy”
+ 갑상선 자체에서 너무 많이 분비될 때는 수술로 제거하기도 함
+ 평생 Levothyroxine(p.12) 등으로 호르몬 보충해야함 수술 끝나자마자 바로 복용.
+※ 이 세 가지는 동일 선상에 있어 환자 상태와 환경을 고려해서 치료방법 선택 나라마다 다름!
+우리나라는 약 선호
+23) toxic nodule의 경우 항갑상선제로 치료X, 방사선동위원소나 수술로 제거해야 함.
+※ ATD는 약효가 천천히 나타나서 (2개월), 환자의 증상 조절을 위한 약을 써줘야 한다. 21ま22Pま
+처음엔 ATD+ β-blocker (Propranolol : Thyroid hormone은 전신에 작용하기 때문에 systemic한 β-blocker 사용), 호르몬이 정상화되면 ATD만 주면서 유지.
+현재 환자는 갑상선이 단순히 커진 goiter 상태입니다. 따라서 TSH, TSH Rc. Ab, TPO Ab. Thyroid ultrasonography 등의 추가적인 검사를 통해 원인을 감별해야 합니다.
+CASE #1
+[Case 해석]
+- fT4(1.8까지 정상), T3가 올라가 있다. → Thyrotoxicosis
+- TSH 억제되어 있다. → Primary Hyperthyroidism
+Lab 결과만 보고 약 처방하는 게 아니라, Graves’ disease인지 판단해야 한다.
+Goiter, Ophthalmopathy
+확진을 위해 마지막 TSH Rc Ab까지 확인했을 때 Graves’ disease 확진 가능
+약을 선택→ Methimazol, PTU 처방
+※ fT4가 5점대에서 1점대까지 떨어지는데 2~3개월 걸린다.
+- 그 초반 기간 동안 항진증에 의한 증상(가슴 두근거리고 손 떨려요)은 -blocker(Propranolol;
+nonspecific한 약이다)등으로 증상 조절
+열 나거나 편도(목) 아프면 병원 오라고 알려주자
+→ 몇 개월 후 f/u : 환자 증상X, 갑상선 fT4 1.8로 정상 범위로 돌아옴
+→ 항갑상선약 용량 줄이고 -blocker 중단.
+23세 남자. 갑자기 하지마비 생겨서 응급실 왔다.
+->이런 애들 꼭 potassium 검사해야함. 근육 수축에 중요하기 때문. 확인해보니 1.9로 뚝 떨어져 있다.
+-원인은 아직 잘 모르지만 그 중 하나가 Graves’ disease이다. 동양 젊은 남자에서 많이 나타나는 건데, 갑상선 호르몬이 포타슘을 안으로 넣어버리기 때문이다. 그래서 포타슘이 작용 못하는 것.
+병명 : thyrotoxic periodic paralysis
+치료는 포타슘 넣어주면서 갑상선 호르몬 낮춰주는 치료 + beta blocker(propranolol)
+trigger factor : 낮에 운동 많이 하고 밤에 지에 와서 밥 먹고, 자기 전에 라면이나 빵 등 탄수화물 먹고 잠 -> 하지마비. 갑상선호르몬 정상되면 이런 일 발생하지 않지만, 그 전까진 방금 했던 것 하지 말라고 환자에게 말해줘야 한다.
+Goiter : 갑상샘이 커진 것. 병적 의미 갖기 보다는 단순히 커진 것만을 얘기 함.
+multinodular goiter : 결절이 여러개 있으면서 갑상선이 이렇게 커져있다.
+diffuse goiter : 갑상선이 전반적으로 커져있다.
+갑상선이 커져있다고 해서 무조건 항진증이거나 저하증은 아니다. 그레이브즈 떄문일 수도 있고 하시모토 일 수도 있음. 하시모토라고 해서 또 무조건 다 저하증이 오는 것도 아니고, 정상 유지될 수 있다. 그래서 갑상선 호르몬은 정상일 수도 있고 떨어져 있을 수도 있으므로 검사해야한다.
+오늘의 숙제 : 갑상선이 커져서 온 환자는 무슨 검사를 해야할까요?
+문제에서 주어진 TSH수치가 정상치보다 낮습니다.
+① 임신 1분기에는 TSH 수치를 0.1-2.5mlU/L로 유지한다고 합니다.
+②, ④, ⑤ 의 경우 levothyroxine을 복용중이기 때문에 TSH가 낮게 나타나고 이를 유지합니다.
+③ 패혈증, 뇌출혈, 심근경색으로 중환자실에 입원중인 50세 남자의 경우 TSH가 낮을 이유가 없는데 낮게 관찰 되므로 이를 치료해 주어야합니다.
+25검안
+③ 중환자실에 입원할 정도의 환자에서는 몸의 다른 곳이 많이 아파서 nonthyroidal illness가 일어나 HPT axis가 비정상이 되어 갑상선, 뇌하수체, 시상하부가 정상이라도 TSH 수치가 비정상으로 나올 수 있습니다. 이런 경우 병이 다 나으면 TFT가 정상으로 돌아오기 때문에 dosage 변화는 필요 없습니다.
+④ 갑상선 기능 저하증에서는 TSH 수치를 기준으로 약물 용량을 조절합니다. TSH가 높은 경우는 갑상선 호르몬을 증량하고 TSH가 억제된 경우에는 감량해야 합니다. 선지의 상황에서는 약물이 필요 이상으로 들어와서 TSH가 억제된 상황이므로 dosage 변화가 필요합니다.
+해당 내용이 나와있는 25년도 강의안 첨부합니다.
+ 갑상선 기능저하증의 치료 21ま
+- 원인이 뭐든 치료는 오직 T4 (Levothyroxine) !! 22Pま
+- 하시모토 갑상선염, 방사선 조사 등으로 인해 손상되거나 수술로 제거한 갑상선은 정상으로 되돌
+리는 방법은 현재까지 존재하지 않는다.
+- 하지만 갑상선 호르몬과 똑같이 만든, 먹을 수 있는 약제가 나옴
+위 사진은 T4약 사진이다. 용량이 다양하다.
+T4 : Levothyroxine(신지로이드 정) 하루에 1번 섭취(반감기 길어서) → 환자들은 적게 먹는 T4 선호
+T3 : 하루에 3번 섭취
+22Pま Levothyroxine 복용법
+ 약이 진짜 흡수가 안 됨
+ 위산이 있어야 흡수가 잘됨 → 아침 공복에 약 복용해야 함
+※ 주스, 우유, 버섯 달인 물, 유산균 등과 같이 먹으면 효과 없어짐. 맹물에 먹어야 함
+PPI(위산 억제), 제산제, 철분제 등과 먹어도 효과 없어짐 (참고로 유산균도 위산 중화함)
+약 먹고 나서 밥은 1시간 뒤에 섭취
+ 약 효과가 나타나기까지 2개월이나 걸린다. 그래서 이상한 인터넷 건강보조식품 먹으면서 갑상선약 끊은 사람이 응급실에 실려오기도 하는데, 다시 정상화 되기까지 2~3개월 걸린다.
+다른 약은 4시간 뒤에 복용( 동시 복용 x )
+Q. 갑상선기능저하증으로 Levothyroxine 0.1mg을 복용하고 있는 환자가 내원했다. 갑상선 기능
+검사 결과 fT4 부족하고 TSH가 20으로 나왔다. 환자에게 물어보니 약을 빠뜨리지 않고 잘
+먹었다고 한다. 이때 의사는 어떻게 해야 할 것인가?
+A. 약을 증량한다. (X)
+→ 먼저 환자에게 물어봐야 한다. (O) 21ま
+① 약은 잘 먹었습니까? - Yes
+② 복용법 확인21Pま : 공복에, 맹물에 잘 먹었습니까?
+흡수를 방해하는 다른 약(철분제, 위장약) 복용 여부 확인
+- 만약 흡수 방해하는 다른 약물을 복용하고 있었다면 그 약물 복용을 중단하고, Levothyroxine을
+공복에 단독으로 먹고 1~2달 후 f/u
+외부요소 다 제거했는데도 안 맞으면 그때 용량 올린다.
+-구글링하여 찾은 논문입니다. : 대한 내과학회지 제 85권 제2호 2013 <임신 중 또는 산후 갑상선 질환의 해석 및 치료- 서울대학교 병원 강남센터 내분비내과>
+항갑상선제의 공통 부작용으로 agranulocytosis가 나타날 수 있습니다. agranulocytosis의 임상증상은 열이 나고 편도선이 붓습니다. 이런 증상이 있을 경우 반드시 병원에 내원하여 CBC를 통해 백혈구 수치를 확인합니다.
+<항갑상선제의 공통 부작용>21,22Pま20,21ま
+ 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+ 피부발진, 혈관염
+ Agranulocytosis - 갑자기 발생
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count ↓)
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 병원 방문하라고 할 것.
+- 38~39도의 열이 나고 편도선이 부으면(목 아프면) 병원에 와서 백혈구를 확인하자 → CBC 확인하여 ANC가 500미만이다
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다
+→ 그 이후에는 Methimazole, PTU등 사용했던 약은 다시 쓸 수 없다. → 수술이나 방사선 치료
+- 생활감염 가능 → Sepsis로 사망
+cf) Hashimoto, Graves’ 모두 TSH Rc Ab, TPO Ab 등 다양한 Autoimmune Ab를 가질 수 있는데, Hashimoto는 무조건 TPO Ab를 가져야 하고 Graves’는 무조건 TSH Rc Ab를 가져야 한다.
+- 정상 : 나비 모양으로 찍힘
+그레이브스병 : 갑상선호르몬을 많이 생산해서
+요오드를 많이 uptake
+- D : toxic multinodular goiter
+→ 수술이나 방사성 동위원소로 치료
+- E : Thyroiditis - follicular cell들이 깨져 요오드
+uptake 못 함
+→ 저절로 좋아짐
+한국에서는 증상과 함께 receptor Ab를 보면 되니까 thyroid uptake scan을 안 해도 됨..
+ 초음파로도 커져있음을 볼 수 있음
+과거 기출과 동일
+위 환자는 갑상선전절제술 (total thyroidectomy)로 인한 hypothyroidism으로 인해 Levothyroxine을 복용중입니다. Levothyroxine의 투여 목적은 TSH를 정상범위보다 낮게 유지하여 (정상: 4mlU/L, 치료농도: 0,1-0.5mlU/L) 재발을 예방하는 것입니다.
+하지만 위 환자의 TSH는 정상범위보다 더 높은 수치를 보입니다. 이 경우 우선적으로 환자가 복용법을 제대로 지키고 있는지 확인해야합니다.
+ 갑상선 기능저하증의 치료
+- 하시모토 갑상선염, 방사선 조사 등으로 인해 손상되거나 수술로 제거한 갑상선은 정상으로 되돌
+리는 방법은 현재까지 존재하지 않는다.
+- 하지만 갑상선 호르몬과 똑같이 만든, 먹을 수 있는 약제가 나옴
+위 사진은 T4약 사진이다.
+T4 : Levothyroxine(신지로이드 정) 하루에 1번 섭취 → 환자들은 적게 먹는 T4 선호
+T3 : 하루에 3번 섭취
+21Pま Levothyroxine 복용법
+ 약이 진짜 흡수가 안 됨
+ 위산이 있어야 흡수가 잘됨 → 아침 공복에 약 복용해야 함
+※ 녹차, 우유, 버섯 달인 물, 유산균 등과 같이 먹으면 효과 없어짐. 맹물에 먹어야 함
+PPI(위산 억제), 제산제, 철분제 등과 먹어도 효과 없어짐
+약 먹고 나서 밥은 1시간 뒤에 섭취
+다른 약은 4시간 뒤에 복용( 동시 복용 x ) 회색
+Q. 갑상선기능저하증으로 Levothyroxine 0.1mg을 복용하고 있는 환자가 내원했다. 갑상선 기능
+검사 결과 fT4는 정상인데 TSH가 20으로 나왔다. 환자에게 물어보니 약을 빠뜨리지 않고 잘
+먹었다고 한다. 이 때 의사는 어떻게 해야 할 것인가?
+A. 약을 증량한다. (X)
+→ 먼저 환자에게 물어봐야 한다. (O)
+① 약은 잘 먹었습니까? - Yes
+② 복용법 확인21Pま : 공복에, 맹물에 잘 먹었습니까?
+흡수를 방해하는 다른 약(철분제, 위장약) 복용 여부 확인
+- 만약 흡수 방해하는 다른 약물을 복용하고 있었다면 그 약물 복용을 중단하고, Levothyroxine을
+공복에 단독으로 먹고 1~2달 후 f/u
+(5) 치료
+1번은 수술, 그리고 이외에 갑상선암의 특성에 따른 도움이 되는 치료를 받을 수 있음
+follicular cell의 고유한 기능(특성) : Iodide uptake
+follicular cell이 특성을 잃지 않고 암세포가 됨
+➡︎ 분화암 (Papillary ca. / Follicular ca.)
+follicular cell이 특성을 잃고 암세포가 됨
+➡︎ 미분화암 (Anaplastic ca.) ; 예후가 나쁨
+① follicular cell의 고유한 특성을 이용해 Radioactive iodine therapy를 할 수 있음
+(수술로 제거해도 남아있을 수 있는 세포단위까지 없애고 싶을 때)
+아이오다이드에 방사성 동위원소를 많이 붙여서 환자가 먹으면 몸속에 들어가 갑상선세포든, 암세포든 다 부수게 되는 것 -> 그럼으로써 재발확률이 낮아짐
+그러나, 아무리 제거해도 암세포가 남아있을 수 있음. 그래서 두 번째로는 TSH에 영향을 받는 특성을 이용➜ TSH가 낮으면 자극을 덜 받기 때문에 재발 확률이 적다. ② TSH를 낮게 유지를 해줌
++) 치료 후 재발하지 말라고 TSH 억제 (환자마다 억제해줘야 하는 양이 다르다.)
+수술 후 갑상선을 다 들어내면 갑상선 호르몬(levothyroxine) 먹기
+(9) 재발
+갑상샘암은 예후가 좋은 암 -> 사망률 매우 낮음, 그래서 우린 재발률을 생각
+(물론 medullary ca. or anaplastic ca.는 그렇지 않지만 papillary ca.는 예후가 좋음)
+1. 재발 막으려면 TSH억제해야한다. 어떤 환자는 0.1 아래로, 다른 환자는 2아래로 강의안에 수치나와 있다. -> 환자마다 다르다
+먼저, 수술 후 갑상선이 아예 없다면 T4를 필요한 만큼 먹어줘야 함, 안 먹는다면 뇌하수체에서 TSH 상승, pre T4 감소 -> hypothyroidism이 발생할 수 있음
+그래서 먹어줘야 하는데 동시에 재발하지 말라고 TSH를 맞춰줘야 함 -> T4용량을 조절
+만약 T4를 적게 줘 TSH가 기준보다 높다면 T4를 올려주는 식
+2. 재발을 계속 감시해야 함 (갑상선초음파와 scan) ; 목, 임파선을 정기적으로 f/u
+3. 재발을 하는지 확인하려면 thyroglobulin 수치 확인 20Pま19ま
+아이오다이드 산화시키는 것 TPO, 그것을 못나가게 하는 TG
+thyroglobulin은 우리 몸에서 갑상선 안에만 있기 때문에, 갑상선 제거하면 혈중에 thyroglobulin 없어야 한다. 그래서 항상 감시해야 하는데 TG가 1미만으로 굉장히 유지가 잘 되다가 몇 년 후, 갑자기 50으로 올라갔다 -> 어딘가에서 재발한 것!
+TG를 믿을 수 없는 경우 : TG Ab가 존재할 때는 TG가 높아도 낮게 측정될 수 있음
+➜ 그래서 검사할 때 TG, TG Ab를 같이 검사를 하고 TSH 확인하고 정기적으로 초음파, 필요할 때scan하기
+TSH 일부러 올려서 숨어있는 Thyroglobulin 나오게 하면 더 정확하다.
+갑상샘 없는 환자에서 TSH 높이려면?
+1. 한달 정도 레보타이록신 투여중지 (옛날)
+2. 인공적으로 만든 TSH (요즘)
+TSH 는 0.34~4.25 μIU/mL(KMLE참고) 가 정상! 증가된 상태네요
+① TSH Rc. Ab의 존재로 인해 갑상선 호르몬이 증가하는 질병으로 negative feedback에 의해
+TSH는 감소합니다.
+③ 이것도 negative feedback에 의해 TSH는 감소
+④ 뇌하수체 절제했으면 TSH가 분비가 안될 것.
+⑤ 갑상선 호르몬이 체내에 과해지니.. 이것도 TSH 감소.
+② 갑상선 전절제후 갑상선 호르몬 보충을 위해 levothyroxine을 먹는데, 철분제와 함께 먹으면 흡수를 방해해서 갑상선 호르몬이 적정농도로 유지가 안될테고, 이건 TSH 증가를 야기합니다.
+42
+50세 남, 피곤해서 내원, 3년 전부터 갑상선기능저하증 판정받고 levothyroxine 0.1mg 복용중, 다음 중 처지는?
+TSH 15, fT4 0.7, T3 75
+⓵ levothyroxine 용량 유지
+⓶ levothyroxine 증량
+⓷ 식전복용여부 확인
+⓸ 철분제와 같이 투여
+⓹ TRH Rc Ab, TPO Ab 검사
+정답: ⓷
+[출처] 내분비학 3번학습부 / 김진화교수님 / 복원자 이현정()
+[풀이] T3 75 (참고치 70~190) fT4 0.7 (참고치 0.8~1.8) TSH 15 (참고치 0.4~5.0)
+TSH만 증가되어 있음
+갑상선호르몬제(levothyroxine)를 복용 중 TSH가 증가해 있으면
+1) 약을 잘 복용하고 있는지 질문하여 아니라면 처음 약 용량대로 잘 먹도록 한다.
+2) 잘 먹고 있다고 한다면 복용법을 준수했는지 묻고 아니라면 재교육한다.
+3) 다 잘 하고 있다면 그때 증량을 결정
+이 순서에 따라 앞으로 방침을 결정하면 됩니다.
+약을 잘 먹고 있는지를 가장 먼저 물을 수 있는데 답지에 없으므로 복용법을 준수했는지를 물을 수 있을 것 같습니다.
+정답 : ④
+46
+48세 여자가 T4 (levothyroxine) 0.1mg을 복용 중이다. 검사 결과는 다음과 같다.
+TSH 9, fT4 0.9, T3 150
+다음 조치는 무엇인가?
+⓵ levothyroxine을 증량한다.
+⓶ levothyroxine을 감량한다.
+⓷ levothyroxine 현 용량을 유지한다.
+⓸ 잘 복용하고 있는지 확인한다.
+⓹ 미복원
+[출처] 내분비학 3번학습부 / 김진화 교수님 / 복원자 이현정()
+[풀이] T3 150 (참고치 70~190) fT4 0.9 (참고치 0.8~1.8) TSH 9 (참고치 0.4~5.0)
+TSH의 양이 증가되어 있습니다.
+갑상선호르몬제(levothyroxine)를 복용중 TSH가 증가해 있으면
+1) 약을 잘 복용하고 있는지 질문하여 아니라면 처음 약 용량대로 잘 먹도록 한다.
+2) 잘 먹고 있다고 한다면 복용법을 준수했는지 묻고 아니라면 재교육한다.
+3) 다 잘 하고 있다면 그때 증량을 결정
+이 순서에 따라 앞으로 방침을 결정하면 됩니다. 그러므로 답은 ⓸가 되겠습니다.
+9
+34세 여자의 TSH가 0.1uIU/ml로 감소되어 있었다. 가능성이 낮은 경우는?
+① 원발성 갑상샘 기능 항진증
+② 뇌하수체 질환으로 인한 중추성 갑상샘 기능저하
+③ 갑상샘 호르몬을 임의로 과다 복용한 경우
+④ 갑상샘 전 절제술 시행 후 갑상선 호르몬을 복용하지 않은 경우
+⑤ 아급성 갑상샘염의 급성기
+[정답] : ④
+[출처] 3번 학습부, 배학연 교수님, p.4-7
+[풀이]
+<Regulation of Thyroid hormone secretion>
+negative feedback system을 설명하는 그림
+- feedback 을 운영하는 것은 T3와 T4의 free form이다.
+- free form이 많아지면 TSH↓, free form이 적어지면 TSH↑.
+- 기능저하 시, T3,T4 감소 : TSH가 가장 민감하게 반응
+TSH를 보면 환자 진단에 유용
+① 원발성 갑상샘 기능항진증 : T3, T4 high / TSH low
+② 뇌하수체 질환으로 인한 중추성 갑상샘 기능 저하 : T3, T4, TSH low
+③ 갑상샘 호르몬을 임의로 과다 복용한 경우 : negative feedback에 의해 TSH 분비 억제
+⑤ 아급성 갑상샘염의 급성기 :
+Thyrotoxic phase(초기): (Free T4↑, TSH↓) free T4가 증가하는 것이 임상적으로 의미 有
+T3, T4의 양이 많아지게 되면 thyrotoxic 증상 (더위에 약하고, 체중 감소, 심계항진, tremer등)
+ESR(급성염증반응물질)의 증가
+④ 갑상샘 전 절제술 시행 후 갑상선 호르몬을 복용하지 않은 경우
+: 갑상선 호르몬을 복용하지 않으면 negative feedback이 되지 않아 TSH가 많이 분비됨
+13. 55세 여자가 T4(levothyroxine) 0.125 mg을 복용하고 있다. 10년 전 갑상선 암으로 갑상선전절제술을 받았고, 방사선 동위원소 치료 후 복용 중이었다. 검사 결과는 다음과 같다.
+TSH 20, Free T4(1.0 ng/dL), T3 90
+가장 먼저 시행해야 할 것은?
+①TSH가 증가 되었으므로 증상여부를 확인한다.
+②TSH가 증가 되었으므로 TSH Rc Ab를 검사한다.
+③TSH가 증가 되었으므로 anti microsome Ab 검사한다.
+④Levothyroxine의 보관법을 확인한다.
+⑤Levothyroxine을 공복 상태에서 매일 복용했는지 확인한다.
+13번 정답: 5번?
+해설
+TSH 정상수치 : 0.3-6mU/L
+free T4 정상수치 : 0.8~2.4
+T3 정상수치 : 80~180
+갑상선 절제 수술 후 발생한 primary hypothyroidism에 의해 T4를 복용하는 환자입니다. levotyroxine을 복용하는 TSH suppression theraphy를 받게 되면 TSH를 억제하게 되어 재발이 적어집니다. 그러나 환자는 TSH 수치가 매우 증가 되어 있습니다.
+환자는 levothyroxine을 복용 중이었으므로 복용 여부를 묻는 것이 제일 먼저 시행되어야 할 검사가 아닐 까요? 잘 모르겠습니다. ㅠㅠ
+44. 56세 여자가 갑상선기능저하증으로 T4(levothyroxine) 0.1mg을 복용 중이다. 5년 전 뇌하수체 수술 후 복용하기 시작하였다고 한다. 다음과 같은 검사 결과를 보일 때 처치는?
+TSH 0.21 mIU/L(0.4~4.0), Free T4 1.4mg/dL(0.8~1.8), T3 100 ng/dL(80~180)
+① T3를 추가한다.
+② T4(levothyroxine)을 감량한다.
+③ T4(levothyroxine)을 증량한다.
+④ T4(levothyroxine)을 중단한다.
+⑤ T4(levothyroxine) 현 용량을 유지한다.
+44번 답: 5
+#뇌하수체 수술 후 발생한 secondary hypothyroidism에 의해 T4를 복용하는 환자입니다. pituitary 이상이므로 TSH가 감소되어 있습니다. 치료효과 판정 시 일차성인 경우 TSH level을 측정하지만 이차성인 경우 fT4 level을 측정해야 합니다.
+현재 환자는 fT4가 정상이므로 T4의 현 용량을 유지하는 처치를 해야 합니다
+39. 위(바로 윗번 문제) 여성은 갑상선전절제술(total thyroidectomy)를 받았고 thyroid papillary carcinoma였다. 이후 매일 갑상선 호르몬제를 복용중이다. 3년 후 건강검진을 했는데, 갑상선 기능검사에 이상이 있다고 내원하였다. 갑상선 기능검사 소견이다. 처치는?
+TSH 0.2 mlU/L (참고치 0.34~4.25)
+free T4 1.4 ng/dL (참고치 0.8~1.7)
+T3 98 ng/dL (참고치 77~135)
+① 현 갑상선호르몬제 증량
+② 현 갑상선호르몬제 감량
+③ 현 갑상선호르몬제 중단
+④ 현 갑상선호르몬제 복용 지속
+⑤ TSH R Ab를 측정한다.
+39번 답: ④
+풀이: TSH를 억제하면 재발이 작아지므로 수술 후 TSH를 정상보다 낮게 유지한다. (0.1~0.5mlU/L로 유지)
+지문에서 제시된 환자의 TSH는 0.2 mlU/L 이므로 치료농도를 잘 유지하고 있다. 그러므로 현 갑상선호르몬제 복용을 지속하면 된다.
+- TSH를 정상범위보다 낮게 유지하도록(정상: 4mIU/L, 치료농도 0.1-0.5mIU/L로 유지) Levothyroxine을 투여하는 치료. TSH를 억제하게 되면 재발이 작아짐.
+- Total thyroidectomy 시행 후 thyroid hormone 복용하는 이유
+① Hormone 농도조절 ② TSH suppression
+27
+40세 남자가 건강검진을 하였고, TSH 2.3 ulU/mL (참고치, 0.34~4.25)이다. 20세 때
+craniopharyngoma 수술을 하였다고 한다. 맞는 내용은?
+① TSH가 정상 범위이므로 더 이상의 검사는 요하지 않는다.
+② free T4를 검사한다.
+③ free T3를 검사한다.
+④ Prolactin을 검사한다.
+⑤ ACTH, cortisol을 검사한다.
+답 : 2(?)
+TSH가 정상 수치이지만 환자는 Craniopharynioma op. 기왕력이 있으므로 수치의 신뢰도가 떨어진다고 볼 수 있으므로 이럴 때엔 T3, T4를 확인해야 합니다. 보기 2, 3번 중에 고민을 하게 될 것입니다.
+fT3는 T4가 말초에서 변환된 것 외에 영향을 주는 factor가 많아서 정확도가 떨어진다고 합니다. 따라서 TFT에서 갑상선 기능자체를 보려면 갑상선에서 주로 분비하는 T4 수치 중 fT4를 주로 검사하게 됩니다. 이 내용은 21P마였으니 김진화교수님 수업은 피마를 꼭 챙겨가시는 것을 추천합니다.
+CASE #1
+- 정상 공복혈당은 99mg/dL까지가 정상
+- 갑상선 기능 검사 : TSH, fT4, T3 측정 → 어느 곳에 문제가 있는지 확인
+- 17세에 Craniopharyngioma op.로 pituitary 수술 기왕력 +
+TSH 가 정상이면 나머지 호르몬이 정상이라는 말은 뇌하수체가 정상일 때 하는 말이다~
+[Case 해석]
+‘공복혈당 좀 높고, 갑상선은 이상 없다’가 아니다.
+TSH는 예민한 검사이지만 결과의 신뢰도에 이상이 있는 경우가 있다.
+TSH를 분비하는 곳은 pituitary gl.인데 수술력이 있으므로 수치의 신뢰도가 떨어진다.
+이럴 땐 T3나 T4를 확인해야한다.
+→ fT4가 떨어져 있다. (전 페이지 그래프)를 보면 정상인에서는 fT4가 0.4정도로 떨어진다면 TSH는
+60정도로 올라가야 하는데 환자 케이스에서는 2.5정도로 낮다.
+pituitary gland에 문제가 있어 TSH가 낮기 때문에 fT4도 낮은 것이다.
+공복혈당이 올라간 이유가 갑상선기능저하증 때문이다.
+→ 이 환자의 진단은 갑상선기능저하증(hypothyroidism)
+21Pま 보통 갑상선 기능검사에서 TSH, T3, T4를 측정하는데 만약 3개 중 하나만 검사해야 한다면?
+→ TSH! (가장 민감하니까! 단, 뇌하수체 수술여부와 약 복용하는 게 있는지 확인 후)
+위의 파랑 글씨 밑줄 친 부분이 아래내용을 말한다.
+※ Free T4와 TSH가 불일치하는 경우
+- 시상하부 또는 뇌하수체 병변
+- Nonthyroidal illness 몸의 다른 곳이 많이 아플 때 (예 : 폐렴, sepsis, 수술 등)
+- 갑상선 기능상태가 불안정할 때
+- TSH 분비에 영향을 주는 약제 steroid 등의 약제가 영향을 준다. (약제 외울 필요x)
+→ 갑상선 H에 대해서 검사, 해석할 때 pituitary 기능은 정상인지, 약제 먹는 것은 없는지, 전신상
+태 영향은 있지 않은지를 모두 배제하는 것이 필요하다.
+Total T4 (T4) = bound TBG + Free T4
+Total T3 (T3) = bound TBG + Free T3
+ 호르몬 분비는 담당 기관들끼리 통제를 하는데 갑상선 호르몬 통제의 마지막이 TBG
+ 분비된 호르몬은 TBG(Thyroxine Binding Globulin)과 결합해 있음 (필요할 때 필요한 곳에서 일하
+기 위해) - TBG와 붙어 있는 갑상선 호르몬은 Inactive form.
+ 결합하지 않고 혼자 다니는 애들(Free form)이 기관에 가서 작용하게 되는 것이다. 21Pま
+- TBG가 많아지는 상황 : 예시) Estrogen이 증가하는 상황
+→ bound TBG ↑ → Total T4는 많아지는데 fT4값은 변함없이 정상. 치료 필요 없다.
+갑상선 호르몬 = T3, T4 / 실제로 작용하는 form은 fT3, fT4
+fT3는 말초에서 변환된 것 일수도 있으며, 영향을 받는 factor가 많아서 정확도가 떨어짐
+갑상선 기능 자체를 보려면 갑상선에서 많이 분비하는 T4 그 중에서도 fT4를 본다. 21Pま
+- 갑상선에 문제가 생겨 호르몬이 많이/적게 분비되었는지 알고 싶다면 fT4를 처방.
+→ fT4가 증가/감소했는데 왜 증가/감소했는지 이유를 알고 싶다면 TSH를 추가.
+5p에서는 TSH, T3, T4라고 말했는데 이제는 fT4로 이해하면 될 것 같다. 아직 기술이 fT3은 알아낼 수 없으며, T3는 peripheral conversion이 일어나므로 갑상선을 대변하는 것은 T4라고 할 수 있다.
+(T3는 peripheral, 즉 몸 상태의 영향을 많기 때문)
+관련기출 없습니다.
+T3, fT4의 증가 / 갑상선 자극 호르몬인 TSH 감소 / TSH Rc Ab(+)로 그레이브스 병을 알 수 있습니다.
+그레이브스 병치료 약물은 antithyroid drug – mehimazole, PTU입니다.
+22검) 환자는 심박수도 120이고 심장이 빨리 뛰는 등의 증상을 호소하고 있습니다. 이런 경우 Antithyroid drug 에 증상 조절을 위한 propranolol을 함께 처방해야합니다.
+<Graves’ disease> 갑상선기능항진증 질병 중 m/c
+ Autoimmune disease : TSH Rc-Ab 21Pま(thyroid stimulating Ab)
+항체 자체를 없애는 치료는 없다...
+- 갑상선 기능을 자극하는 Ab 작용 → follicular cell들이 크게 부풀어 오름. T, B cell, IL, INF도 작용
+하여 갑상선이 커짐. → 갑상선 호르몬의 과다한 생산
+cf) Hashimoto, Graves’ 모두 TSH Rc Ab, TPO Ab 등 다양한 Autoimmune Ab를 가질 수 있는데, Hashimoto는 무조건 TPO Ab를 가져야 하고 Graves’는 무조건 TSH Rc Ab를 가져야 한다.
+- 정상 : 나비 모양으로 찍힘
+그레이브스병 : 갑상선호르몬을 많이 생산해서
+요오드를 많이 uptake
+- D : toxic multinodular goiter
+→ 수술이나 방사성 동위원소로 치료
+- E : Thyroiditis - follicular cell들이 깨져 요오드
+uptake 못 함
+→ 저절로 좋아짐
+ 초음파로도 커져있음을 볼 수 있음
+도플러로 확인할 수도 있다.
+※ Graves' dz의 특징적인 징후
+ INF, Cytokine들이 갑상선에도 영향을 주는데 눈 주위 근육에도 영향을 줌
+→ 근육이 붓고, Hypertrophy가 온다.
+ 치켜뜨게 되거나, 튀어나오거나, CT로도 근육이 커져있는걸 확인 가능 → Ophthalmopathy
+Ophthalmopathy는 receptor Ab에 의한 것이기 때문에 갑상선 호르몬 수치 변화에 따라 좋아지거나 악화되지 않음 → receptor Ab를 안정화시키는 약이 없어 눈의 증상을 치료하기 힘듦
+IF) 갑상선 호르몬을 살 빼는 목적으로 먹으면? → 이상 없음
+위 사람은 TSH Rc Ab가 없으니까
+Graves’ disease의 중요한 특징
+ Goiter, Ophthalmopathy
+ 단, 나이가 들면 두드러지는 특징이 안보이게 될 수도 있어서 겉모습만으로는 감별이 안 됨
+한국에서는 증상과 함께 receptor Ab를 보면 되니까 scan을 안 해도 됨..
+※ Thyrotoxicosis, Hyperthyroidism, Graves‘ dz의 구분 (포함되는 관계이다)
+ Thyrotoxicosis : 무슨 이유건 갑상선 호르몬이 상승
+해 있는 상태
+ Hyperthyroidism : 여러 이유 중 갑상선 자체가 호
+르몬을 많이 생산 함
+ Graves' disease : 그 중 Autoimmune disease
+→ 왜 구분해야하는가?
+- thyroditis와 Graves' dz의 치료 방법이 다르기 때문.
+- Thyroditis는 self-limited한 질병으로 시간이 지나면 저절로 좋아지기 때문에 치료하지 않아도 됨.
+ Grave’s dz 치료
+(1) “Antithyroid Drug” - Methimazole, PTU(propylthiouracil)
+ 호르몬 생성 일련의 과정을 차단, Hormone level 정상화까지 1년 반~2년 정도 걸림
+ 근본적인 치료는 Rc Ab를 낮춰야 하는데 이 방법은 없음
+<항갑상선제의 공통 부작용>21Pま20ま
+ 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+ 피부발진, 혈관염
+ Agranulocytosis - 갑자기 발생
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 병원 방문하라고 할 것.
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count ↓)
+- 생활감염 가능 → Sepsis로 사망
+- 38~39도의 열이 나고 편도선이 부으면 백혈구를 확인하자 → CBC 확인하여 ANC가 500미만이다
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다
+→ 그 이후에는 Methimazole, PTU등 사용했던 약은 다시 쓸 수 없다. → 수술이나 방사선 치료
+(2) “Radioactive Iodine” 앞의 scan과 같은 방식인데 용량이 훨씬 더 많다.
+ I에 방사선 동위원소 붙인 것을 먹어서, 갑상선에 uptake된 I가 follicle cell 파괴
+ 처음엔 높던 호르몬 농도가 정상치로 떨어지지만 시간이 지나면 정상보다 낮아져서 호르몬 보충
+요법이 필요
+(3) “Total Thyroidectomy”
+ 감상선 자체에서 너무 많이 분비될 때는 수술로 제거하기도 함
+ 평생 Levothyroxine(p.12) 등으로 호르몬 보충해야함
+※ 환자 상태와 환경을 고려해서 치료방법 선택 나라마다 다름!
+<Graves’ disease와 갑상선염의 감별>21Pま Key point : TSH Rc Ab, Thyroid uptake scan
+thyroiditis의 경우에는 T3가 별로 안 올라간다.
+Graves' disease
+Thyroiditis
+Onset
+Insidious
+acute
+Severity
+mild-severe
+mild
+Duration
+> 3 months
+< 3 months
+Goiter
+less firm, small-large
+firm, small
+Bruit
+(+)
+-
+Proptosis
+(+)
+-
+T3/T4 ratio
+> 20
+< 20
+RAIU
+increased
+decreased
+TSH-R Ab
+(+)
+-
+ Graves' dz : 방사선 I Scan에서 Uptake가 정상보다 많이 됨
+ TSH Rc Ab → 요즘엔 기술이 좋아져서 방사선 Scan없이 Auto Ab만 Scan해도 됨 회색
+Thyroiditis : scan 시 uptake 안된 모습
+(참고용: 설명하지 않았으나 교수님 피피티에 있던 사진)
+CASE #3
+[Case 해석]
+- fT4(1.8까지 정상), T3가 올라가 있다. → Thyrotoxicosis
+- TSH 억제되어 있다. → Primary Hyperthyroidism
+Lab 결과만 보고 약 처방하는 게 아니라, Graves’ disease인지 판단해야 한다.
+Goiter, Ophthalmopathy
+확진을 위한 마지막 TSH Rc Ab까지 확인했을 때 Graves’ disease 확진 가능
+→ Methimazol, PTU 처방
+※ fT4가 5점대에서 1점대까지 떨어지는데 2~3개월 걸린다.
+- 그 초반 기간 동안 항진증에 의한 증상(가슴 두근거리고 손 떨려요)은 -blocker(Propranolol;
+nonspecific한 약이다)등으로 증상 조절
+→ 몇 개월 후 f/u : 환자 증상X, 갑상선 fT4 1.8로 정상 범위로 돌아옴
+→ 항갑상선약 용량 줄이고 -blocker 중단.
+<20 기출>
+경부 갑상선종(Goiter) 소견으로 보아 Grave’s disease로 인해 항갑상샘제(Antithyroid drug) 중에서 PTU를 복용하고 있었음을 알 수 있습니다.
+그런데 38도 이상의 열이 나고 인후통이 발생한 것으로 보아 PTU의 부작용인 Agranulocytosis가 발생한 것으로 보입니다. 이 때 해야 할 조치는 PTU를 중단하고 백혈구 검사인(CBC)를 시행해야 합니다. 이를 통해 ANC가 500 미만임을 확인하면 확진 할 수 있습니다.
+<오답노트>
+③ PTU를 methimazole로 교체한다. → MTZ 역시 agranulocytosis가 발생할 수 있습니다.
+<19 기출>
+11
+23세 남자가 새벽 2시에 잠에서 깼는데 양쪽 다리를 움직일 수가 없어서 응급실에 왔다. 라면과 빵을 먹고 잠에 들었다고 한다. 맥박은 120회/분이고, 혈액검사 상 K은 1.6mEq(정상 : 3.5-5.5)이다. 가장 확인이 필요한 검사는?
+① Total Calcium, Ionized Calcium
+② ACTH, Cortisol
+③ Renin, Aldosterone
+④ TSH, Free T4, T3
+⑤ Plasma metanephrine
+답 : ⓸
+김진화 교수님께서 젊은 남성이 밤에 탄수화물 섭취 후 갑작스러운 하반신 마비로 병원 내원한 케이스를 설명해주셨습니다. (관련 이론에도 첨부했습니다) 혈중 포타슘 이온 농도가 낮은 것으로 보아 갑상선 세포가 자극 받는 Graves’ disease를 의심할 수 있고, TSH, Free T4, T3 농도를 검사해 주시면 되겠습니다.
+<18 기출>
+33
+28세 여자가 1개월 동안 59Kg에서 49Kg으로 체중이 감소되었다. 가슴이 두근거리고, 눈이 돌출되게 변했다고 한다. 가장 적절치 않은 검사는?
+① TSH
+② 갑상선초음파
+③ TSH R Ab
+④ Free T4
+⑤ Thyroglobulin
+답 : ⑤
+체중감소, 가슴 두근거림으로 thyrotoxicosis를 예상할 수 있고, Graves' disease의 특징적인 증상인 Ophthalmopathy 도 있네요.
+아래 관련이론에 알고리즘을 보시면, Graves' disease 의심 시 TSH, fT4, TSH R Ab을 측정함을 알 수 있습니다.
+(한 가지 팁은, 갑상선 기능 이상(hypo-, hyper- 둘 다)시 TSH, fT4를 가장 먼저 측정합니다.)
+갑상선초음파는 학습부에 내용이 없어서 찾아보니, Graves' disease시 전반적으로 갑상선이 커지면서 내부에 혈관들이 발달되어 과혈관성으로 보인다고 합니다.
+<17 기출>
+39
+33세 여자가 최근 1개월간 63kg에서 55kg으로 체중이 감소하였다. 가슴이 두근거렸다. 시행해야 할 검사는?
+⓵ T3
+⓶ total calcium
+⓷ hemoglobin
+⓸ TSH
+⓹ LDL cholesterol
+[출처] 3번 유지영 학습부 / 김진화 교수님 / 복원자 : 이민혁
+[풀이] 체중이 1개월에 8kg이 빠지고 가슴이 두근거리는 것으로 보아 갑상선에 이상이 있다고 예상되므로 TSH를 검사해보아야 합니다.
+[관련내용]
+▷ TSH : 갑상선 검사 시 민감도가 가장 높음 Pま
+- T4가 조금만 변해도 TSH는 급격히 변화
+- T4가 안좋아지려 할 때 (정상인 범위에서) TSH는
+이미 변화되어 있음
+Q. 갑상선 호르몬을 많이 생산하는지 판단하기 위해
+무엇을 검사?
+A. T4 (T3는 conversion된 것일 수도 있기 때문에)
+44
+30세 여자가 발열 및 인후통으로 왔다. 2개월 전부터 prophythiouracil(PTU) 200mg/day를 복용중이다. 체온 39℃, 혈압 140/90mmHg, 경부갑상선종의 소견을 보였다. 다음 조치는?
+1. PTU를 methimazole로 교체하고 propranolol을 추가한다.
+2. PTU를 증량하고 propranolol을 추가한다.
+3. Hydrocortisone를 정주한다.
+4. Aspirin 및 광범위항생제를 투여한다.
+5. PTU를 중단하고, CBC를 시행한다.
+항갑상선제이 PTU, Methimazole은 둘다 부작용으로 agranulocytosis를 보일 수 있습니다.
+위 케이스처럼 항갑상선제 복융 중 발열과 인후통의 증상을 보이면 CBC를 해서 ANC를 확인합니다.
+agranulocytosis가 의심된다면 복용 중인 약 중단하고 이후에는 사용하지 않는다고 합니다.
+<Graves’ disease> 갑상선기능항진증 질병 중 m/c
+ Grave’s dz 치료
+(1) “Antithyroid Drug” - Methimazole, PTU(propylthiouracil)
+ 호르몬 생성 일련의 과정을 차단, Hormone level 정상화까지 1년 반~2년 정도 걸림
+ 근본적인 치료는 Rc Ab를 낮춰야 하는데 이 방법은 없음
+<항갑상선제의 공통 부작용>21Pま20ま
+ 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Total bilirubin상승
+ 피부발진, 혈관염
+ Agranulocytosis - 갑자기 발생
+- agranulocytosis의 부작용이 약의 용량과 관련 없이 발생한다.
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 병원 방문하라고 할 것.
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count ↓)
+- 생활감염 가능 → Sepsis로 사망
+- 38~39도의 열이 나고 편도선이 부으면 백혈구를 확인하자 → CBC 확인하여 ANC가 500미만이다
+→ 약 끊고 격리 병실에서 1주~2주 있으면 정상화 된다
+→ 그 이후에는 Methimazole, PTU등 사용했던 약은 다시 쓸 수 없다. → 수술이나 방사선 치료
+(2) “Radioactive Iodine” 앞의 scan과 같은 방식인데 용량이 훨씬 더 많다.
+ I에 방사선 동위원소 붙인 것을 먹어서, 갑상선에 uptake된 I가 follicle cell 파괴
+ 처음엔 높던 호르몬 농도가 정상치로 떨어지지만 시간이 지나면 정상보다 낮아져서 호르몬 보충
+요법이 필요
+(3) “Total Thyroidectomy”
+ 감상선 자체에서 너무 많이 분비될 때는 수술로 제거하기도 함
+ 평생 Levothyroxine(p.12) 등으로 호르몬 보충해야함
+※ 환자 상태와 환경을 고려해서 치료방법 선택 나라마다 다름!
+1. postpartum thyroiditis는 subacute thyroiditis의 일종으로 T4,T3가 올라가니까 TSH 감소됨. 맞음
+2. methimazol은 antithyroid drug로 정상화단계 까지 2년정도 걸리기 때문에 TSH 아직 낮을수있음
+3,5. 뇌하수체 절제 했으니까 TSH가 안오름.
+4. 갑상선 전 절제술 후 levothyroxine을 복용 안하면 갑상선 호르몬 수치 떨어지니까 TSH오름
+(3)Thyroiditis의 종류
+①19まsubacute thyroiditis
+이유 모름 (손 못 댈 정도의 통증)
+ESR CRP 올라감
+시간 지나면 호전 (한달지나면 통증 사라짐)
+history taking : 한 두 달 전에 감기 앓은 history 가 공통적으로 있다. 바이러스와 연관있지 않을까?? 따라서 환자한테 한두달 전에 감기 걸린적 있으세요 하고 물어본다.
+(cf. 코로나19환자가 subacute thyroiditis로 옴)
+②silent (painless)/postpartum thyroiditis
+안 아픈데 염증세포 침착
+출산 몇 개월 후
+TPO에 대한 antibody를 가진 경우가 많음
+③acute thyroiditis
+세균감염 -> 빨갛게 붓고 발적 통증
+치료 : 항생제
+④drug, radation
+GI에선 interferon, 순환기에선 amiodarone, 방사선 등에서 나타날 수 있는데 드문 경우
+-> 공통적으로 thyrotoxicosis
+-> subacute thyroiditis 와 silent(painless)/postpartum thyroiditis가 m/c
+(4)case20Pま
+-그레이브스 아님
+-pain 없음 출산 TPO Ab 양성 -> postpartum thyroiditis 진단
+- 치료 : 저절로 좋아짐 (methimazole X)
+- 하지만 증상조절 해줘야하니까
+- 처음(thyrotoxic phase)엔 β-blocker (propranolol)
+- 그 다음(hypothyroid phase)엔 T4 (levothyroxine)
+ Grave’s dz는 치료가 필요함
+(왼쪽) “Antithyroid Drug” - Methimazol, PTU(propylthiouracil)
+ 호르몬 생성 일련의 과정을 차단, Hormone level 정상화까지 2년 정도 걸림
+ 근본적인 치료는 Rc Ab를 낮춰야 하는데 이 방법은 없음
+(가운데) “Radioactive Iodine”
+ I에 방사선 동위원소 붙인 것을 먹어서, 갑상선에 uptake된 I가 follicle cell 파괴
+ 처음엔 높던 호르몬 농도가 정상치로 떨어지지만 시간이 지나면 정상보다 낮아져서 호르몬 보충요법이 필요
+(오른쪽) “Total Thyroidectomy”
+ 감상선 자체에서 너무 많이 분비될때는 수술로 제거하기도 함
+ 평생 Levothyroxine(p.12) 등으로 호르몬 보충해야함
+※환자 상태와 환경을 고려해서 치료방법 선택
+32
+34세 여자가 1일 전부터 발열과 인후통이 있다. 갑상선에 이상이 있다는 말을 들었고, 2일 전부터 propylthiouracil(PTU) 200mg/day를 복용중이었다. 체온 39.5도, 혈압 120/80 mmHg, 경부갑상선종의 소견을 보였다. 다음 조치는?
+① CBC를 검사하여 absollute neutrophil count를 확인한다.
+② TSH, free T4를 검사한다.
+③ PTU를 methimazole로 교체한다.
+④ hydrocortisone을 투여한다.
+⑤ amoxicillin/sulbactam을 투여한다.
+경부 갑상선종(Goiter) 소견으로 보아 Grave’s disease로 인해 항갑상샘제(Antithyroid drug) 중에서 PTU를 복용하고 있었음을 알 수 있습니다.
+그런데 38도 이상의 열이 나고 인후통이 발생한 것으로 보아 PTU의 부작용인 Agranulocytosis가 발생한 것으로 보입니다. 이 때 해야 할 조치는 PTU를 중단하고 백혈구 검사인(CBC)를 시행해야 합니다. 이를 통해 ANC가 500 미만임을 확인하면 확진 할 수 있습니다.
+<오답노트>
+③ PTU를 methimazole로 교체한다. → MTZ 역시 agranulocytosis가 발생할 수 있습니다.
+<항갑상선제의 공통 부작용>
+ 간수치 상승이 심한 경우에는 Hepatic Failure → 간이식, Toral bilirubin 상승
+ 피부발진, 혈관염
+ Agranulocytosis 20P王ま - 갑자기 발생
+- Neutrophil, WBC가 떨어질 수 있다. (ANC: absolute neutrophil count ↓)
+- 생활감염 가능 → Sepsis로 사망
+- 발생한 경우에는 약 끊고 1~2주 기다려야 한다. 약 끊으면 다시 백혈구 수치 정상화됨.
+- 이 증상이 발생한 환자에겐 Antithyroid drug 다시 안 씀 → 수술이나 방사선 치료
+- 증상 : 38 ~ 39도의 열, 편도 부음 (※ 열 난다고 Aspirin주는거 x)
+→ 환자에게 약 처방할 때 반드시 설명하고 증상 발생 시 병원 방문하라고 할 것.
+→ 이런 증상으로 병원 오면 약 바로 끊고 격리..
+2019년도 기출 문제
+11
+23세 남자가 새벽 2시에 잠에서 깼는데 양쪽 다리를 움직일 수가 없어서 응급실에 왔다. 라면과 빵을 먹고 잠에 들었다고 한다. 맥박은 120회/분이고, 혈액검사 상 K은 1.6mEq(정상 : 3.5-5.5)이다. 가장 확인이 필요한 검사는?
+① Total Calcium, Ionized Calcium
+② ACTH, Cortisol
+③ Renin, Aldosterone
+④ TSH, Free T4, T3
+⑤ Plasma metanephrine
+답 : ⓸
+김진화 교수님께서 젊은 남성이 밤에 탄수화물 섭취 후 갑작스러운 하반신 마비로 병원 내원한 케이스를 설명해주셨습니다. (관련 이론에도 첨부했습니다) 혈중 포타슘 이온 농도가 낮은 것으로 보아 갑상선 세포가 자극 받는 Graves’ disease를 의심할 수 있고, TSH, Free T4, T3 농도를 검사해 주시면 되겠습니다.
+3) GRAVES’ DISEASE TSH의 receptor에 자가항체가 붙어 갑상선 호르몬이 증가된 병
+갑상선 질환 중 유명하니 기억합시다. 19Pま
+19P: 안타깝게도 TSH Rc,에 붙은 항체를 떨궈내기가 어렵네요
+(1) 기전 :
+- DC, B cell, T cell의 작용으로
+Thyroid-stimulating Ab (TSI)가
+Rc.(주로 TSH, Thyroid gl.)에 결합하여
+자극하면 갑상선 호르몬 생산이 증가
+- T cell과 B cell이 cytokine들을 분비해
+갑상선 세포를 자극.
+∴ Thyroid epithelial cell의 hypertrophy가 일어남
+(2) autoimmune disease
+Thyrotoxicosis 중 m/c (60-80%)
+(3) 임상 증상 : goiter, opthalmopathy, weight loss가 대표적
+- TSH Rc Ab가 계속 자극시켜 Hormone을 계속 생산하여 goiter가 생김
+- 눈 근육을 침범하면 opthalmopathy (눈이 충혈되고 눈동자가 커져 치켜뜬 눈이 된다.)
+- 곤봉지가 나타남
+- 대사 작용이 증가하여 몸무게가 감소하며 땀이 많이 남
+(4) 진단 : 임상적 특징, 혈액 검사에서 TSH Rc Ab (TRAb) 로 진단하거나 18Pま
+(핵의학 검사방법) 방사선 동위원소인 I를 먹여서 스캔한다.
+19P: 진단한 후 방치하면 안된다. 즉각 치료가 필요하다
+A. normal
+B. Graves' disease
+(5) 치료
+다음 세가지 치료방법은 환자의 상태에 따라서 결정. 19P: 최고의 치료는? 다 똑같아요.
+① antithyroidal drugs 19, 18 王Pま
+TPO에 붙어서 호르몬 생산 억제하는 약
+▶ Propylthiouracil (PTU) : 간독성
+▶ methimazole/ carbimazole : first line therapy, 못 쓸 때 PTU
+② Radioactive iodine : cell necrosis시킨다. Radioactive iodine의 용량이 2~3이면 사진 찍는데 쓰이고,
+Radioactive iodine의 용량이 10~15면 갑상선 세포를 파괴하는 그레이브스의 약으로 쓰인다.
+(단위를 언급 안하셔서..우선 숫자만 적어봅니다..)
+19P: 방사선 치료를 하면 다시 갑상선호르몬이 증가할 가능성이 있다. → 정기적인 검사가 필요하다.
+③ Total thyroidectomy 19P: 갑상선 호르몬 분비 못하게 제거
+가장 왼쪽의 그래프를 보시면
+- antithyroid drug의 경우는 titration이 필요해서 혈액검사 자주 해야한다. 병원에 자주 못오는 경우는 비선 호하는 방법이다.
+- antithyroid drug의 치료 효과가 나타나려면 3개월이 걸린다. 그때까지 손떨림등의 증상 완화를 위해
+- Propranolol (nonspecific β receptor blockers)을 처방한다. 19Pま, 18ま
+★ 따라서 치료 초반에 메티마졸과 nonspecific β receptor blockers를 같이 주다가 호르몬수치가 정상으로
+떨어지면 메티마졸만 처방한다.
+⑤ antithyroidal drugs 부작용 (PTU든 Methimazole이든 마찬가지)
+: agranulocytosis 19王Pま 국시ま
+★ ANC(Absolute Neutrophil Count) < 500
+- fever가 생겨 환자에게 열이 나면 즉시 병원으로 오게 교육시킨다.
+- 내원 시 약을 중단하고 백혈구 검사 시행(CBC) 시행 19王Pま, 18ま
+- 열 등 부작용이 지속되면 입원/격리하여 수술 및 방사선 치료 시행. (예방적 항생제 사용.)
+- 1~2주 내에 정상으로 회복한 후 환자가 안정을 찾아도 약은 다시 사용하지 않음
+- 다른 치료를 고려(방사선, 수술) ; Hepatotoxicity 도 있으나 드물다.
+<종합문제> 王ま, 王Pま
+♣ Case1
+젊은 남자. 밤에 라면 (탄수화물) 섭취
+· Age/Sex : 23/M
+· Chief complain : Paralysis of both lower extremities
+· Na/K/Cl 141mEq/L/1.9mEq/L/109mEq/L
+갑작스러운 하반신 마비로 병원 내원
+K가 정상수치 3.5(~5.5)에 비해 훨씬 낮은 1.9
+19P: 써보세요. 뇌출혈, 뇌경색? 머리 부딪힌 적 없어요. Brain CT는 찍어볼만한... X-ray도 찍어볼까?
+이렇게 된 이유에는 내분비적으로 해석해 보자면,
+Thyrotoxic periodic paralysis (TPP) ; Graves disease일 가능성이 높다.
+갑상선 호르몬이 많아지면, 세포 안으로 K+ uptake하여 혈액 안에있는 K+이 낮아진,
+hypokalemia를 초래한다. (근수축 저하, 심지어 심근에도 악영향을 주는....)
+젊은남자, 동양인에서 볼 수 있고 특히 밤에 탄수화물 섭취 시 악화된다.
+∴ 따라서 이 환자는 치료는 우선 K를 천천히 넣어주고
+(내과서 배우세요)
+원인 치료로서, 갑상선 호르몬을 낮춰주는
+치료(methimazole/PTU, beta-blocker)를 해준다.
+- thyrodoxicosis에서 구분 (thyroid scan 검사에서
+진하게 보이는 부분이 보이냐 보이지 않느냐?)
+- hypothyroidism ☞ Levothyroxine 투여
+- 이제 회복이 되면 stop
+19P: 젊은 남자... 여성들은 걱정 없어요.
+외관적 증상(exophthalmos, goiter 등)을 확인하는 게 병적 경과를 확하는데 도움이 되요!!
+< KMLE 풀이 및 이론부분 >
+갑상샘 항진의 증상을 보여오던 환자에서 다리를 움직일 수 없는 증상이 나타날 때에는 Thyrotoxic periodic paralysis를 의심합니다. 기본적인 기전은 hypokalemic periodic paralysis와 동일하므로 칼륨검사가 필요합니다.
+① 10% of thyrotoxic patients에서 발생
+② clinical manifestation은 hypokalemic periodic paralysis와 비슷함
+- hypokalemia
+- episodic weakness; proximal limb paralysis
+- decrease DTR, cardiac arrhythmia
+③ 기전
+-T3,T4↑→ glucose흡수↑→insulin↑→glucose: cell 내로 이동↑→ K+도 같이 이동 →hypokalemia
+④ 치료
+- hyperthyroidism의 correction이 기본원칙
+- acute attack: KCl 투여
+21
+29세 여자가 목통증과 손떨림이 있어 내원하였다. 갑상선 부위에 압통이 있었고 맥박수는 130회/분이었다. 다음은 99mTc scan이다. 적절한 처치는?
+lab : T3 180 fT4 3.4 TSH 0.3 TSH Rc. Ab 1.0 ESR 120
+① PTU
+② NSAID
+③ Propranolol
+④ NSAID + Propranolol
+⑤ 경과관찰
+답 : ④
+17년도 기출문제와 똑같습니다. 목통증, 손떨림이 있는 환자입니다. 갑상선항진증을 추측할 수 있습니다. fT4가 증가한 상태이고 TSH가 낮은 상태입니다. 목이 아파 ESR 염증 수치도 증가하였습니다. Subacute Thyroiditis 입니다. Subacute Thyroisitis의 치료는 ① propranolol 15mg ② NSAIDS ③ PDS 15mg (4wks tapering)입니다. 이 환자에게는 증상 완화를 위해 propranolol을 쓰고 통증 완화를 위해 NSAIDS를 주면 됩니다. scan 사진은 정아리 교수님께서 내분비핵의학 시간에 보여주신 아급성갑상선염의 급성기 사진과 똑같습니다.
+올해 김진화 교수님 파트 학습부에서 Subacute Thyroisitis 관련 설명을 찾지 못했습니다. 과거 복원에 있는 설명을 첨부합니다.
+★ Subacute thyroiditis
+1) high ESR level과 low radioiodine uptake로 확진
+2) WBC↑ , thyroid antibodies(-)
+3) TSH는 follicular cell의 iodine uptake(tapping) 촉진 → subacute thyroiditis는 TSH가 감소된 상태 → radioiodine uptake가 떨어진다. (→ Graves' disease와 감별진단)
+※참고 ESR 정상 : 대략 20mm/hr 까지
+TSH 정상 : 0.4-4.0mU/L
+fT4 정상 : 0.8-1.8ng/dL
+문제에서 ESR 증가, TSH 감소, fT4 정상 이므로 Subacute thyroiditis로 진단할 수 있음.
+1) anti-thyroid drug는 쓰지 않다
+2) aspirin, NSAIDs를 사용하여 증상을 완화 시킨다.
+3) 위의 두 약물로 증상이 잘 치료가 안되면 steroid를 사용할 수 있다.
+4) β-adrenergic blockers를 사용하여 증상을 완화 시킬 수 있다. → thyrotoxicosis시기에 사용
+① Aspirin (e.g,. 600mg every 4-6hr) or NSAIDs
+② Glucocorticoids : aspirin이나 NSAIDS로 적절히 control 되지않거나 확연한 local or systemic symptoms.
+③ β-blockers : thyrotoxicosis 시기에 증상완화. 이 시기에 anti-thyroid drug는 필요 없다.
+④ Levothyroxine replacement : hypothyroid phase가 지속되는 경우 사용한다. 하지만 많은 양을 사용하지는 않는다.
+<17년 기출>
+43
+28세 여자가 목통증으로 내원하였다. 목 부위를 누르니 통증을 느꼈으며 맥박은 130이었다. 갑상선 스캔을 해보니 다음과 같았으며 혈액 검사상 수치는 다음과 같았다. 이 환자에게 어떠한 치료를 해야 하는가?
+TPO Ab(-) TSH R Ab(-) T3 180 (상승) fT4 3.4 (상승) TSH 0.3 (저하)
+⓵ 메타마졸, propranolol
+⓶ NSAIDs, propranolol
+⓷ PTU, propranolol
+⓸ Radioiodine 치료 (→ 한글로 제시됨)
+⓹ 갑상선 전절제술
+정답 : ⓶
+<16년 기출>
+20
+40세 여자가 5일전부터 앞 목 부위가 부어오르고 통증이 생겼다. 경부통증은 턱과 귀밑으로 전파되었고 환자는 가슴이 두근거리고, 손 떨림, 불안을 호소하였다. ESR 65mm/hr, 총 T3 280 ng/dL, FT4;2.5 ng/dL, TSH;0.03 uU/mL, RAIU; 5% 이었다면 사용할 수 있는 약은?
+① propylthiouracil
+② potassium iodide
+③ radioactive iodine
+④ methimazole
+⑤ NSAIDs
+[정답] : ⑤번
+<12년 기출>
+40. 52세 여성이 목의 앞부분이 아프다고 내원하였다. 갑상선 위치를 만졌더니 심한 압통을 호소한다. 2주 전부터 가슴이 두근거려왔다. 1개월 전에 감기를 앓았다고 한다. 다음 처치는?
+① 수술한다.
+② ESR을 검사한다.
+③ 광범위 항생제를 투여한다.
+④ 방사성 동위원소 치료를 시행한다.
+⑤ 갑상선초음파 유도 하 세침흡인 검사를 시행한다.
+40번 답: ②
+2018년도 기출 문제
+33
+28세 여자가 1개월 동안 59Kg에서 49Kg으로 체중이 감소되었다. 가슴이 두근거리고, 눈이 돌출되게 변했다고 한다. 가장 적절치 않은 검사는?
+① TSH
+② 갑상선초음파
+③ TSH R Ab
+④ Free T4
+⑤ Thyroglobulin
+답 : ⑤
+체중감소, 가슴 두근거림으로 thyrotoxicosis를 예상할 수 있고, Graves' disease의 특징적인 증상인 Ophthalmopathy 도 있네요.
+아래 관련이론에 알고리즘을 보시면, Graves' disease 의심 시 TSH, fT4, TSH R Ab을 측정함을 알 수 있습니다.
+(한 가지 팁은, 갑상선 기능 이상(hypo-, hyper- 둘 다)시 TSH, fT4를 가장 먼저 측정합니다.)
+갑상선초음파는 학습부에 내용이 없어서 찾아보니, Graves' disease시 전반적으로 갑상선이 커지면서 내부에 혈관들이 발달되어 과혈관성으로 보인다고 합니다.
+수업을 안하신건지... 학습부에 내용이 많이 없어서 강의안이랑 KMLE 퍼시픽 책도 참고했습니다.
+#18 내분비학 김진화교수님 강의안 - 갑상선기능 및 기능이상강의안 p.9
+※Signs and symptoms of thyrotoxicosis
+->위 증상으로 Thyrotoxicosis를 예상 할 수 있습니다.
+#18 내분비학 김진화교수님 강의안 - 갑상선기능 및 기능이상강의안 p.14 & KMLE 퍼시픽
+※Evaluation of thyrotoxicosis
+위는 강의안 알고리즘입니다. 아래는 같은 내용인데 좀 더 간략하게 나온 알고리즘으로 퍼시픽 책에서 가져왔습니다. 어떤 흐름인지는 읽어보시면 쉽게 이해할 수 있습니다. 갑상선 이상 환자(Hyper-, Hypo- 둘 다)는 TSH, fT4를 기본으로 측정합니다. Graves' disease가 의심되는 상황이기 때문에 TR Ab(TSH R Ab)도 측정함을 알 수 있습니다.
+36
+37세 여성 TSH가 9이다. 가능성 높은 것은?
+① grave’s disease
+② 갑상전 전절제후 식후 철분제와 함께 레보티록신
+③ thyroid nodule hyperfunctioning
+④ 뇌하수체 수술 후 하이드로콜티솔과 levothyroxine 복용
+⑤ levothyroxine 과다복용
+답 : ②
+TSH 는 0.34~4.25 μIU/mL(KMLE참고) 가 정상! 증가된 상태네요
+① TSH Rc. Ab의 존재로 인해 갑상선 호르몬이 증가하는 질병으로 negative feedback에 의해
+TSH는 감소합니다.
+③ 이것도 negative feedback에 의해 TSH는 감소
+④ 뇌하수체 절제했으면 TSH가 분비가 안될 것.
+⑤ 갑상선 호르몬이 체내에 과해지니.. 이것도 TSH 감소.
+② 갑상선 전절제후 갑상선 호르몬 보충을 위해 levothyroxine을 먹는데, 철분제와 함께 먹으면 흡수를 방해해서 갑상선 호르몬이 적정농도로 유지가 안될테고, 이건 TSH 증가를 야기합니다.
+37
+29세 여자가 가슴이 두근거린다고 내원했다. 5개월 전 출산했고 호흡수는 130회/분이다. 갑상샘은 부드럽게 커져있고 부드럽게 커져있고 압통은 없었다. 99mTc 갑상샘 스캔사진. 치료는?
+T3 290ng/ml 상승
+free T4 3.4ng/ml 상승
+TSH 0.02mIU/mL 감소
+TSH R Ab ?mIU/ml ( 참고치 1.75이하)
+TPO Ab 46 mIU/ml ( 참고치 35이하)
+① propranol
+② prednisolone
+③ NSAID
+④ PTU
+⑤ methimazole
+답 : ①
+수업시간에 다뤄주신 케이스와 같네요! TSH Rc. Ab수치는 복원이 안됐는데.. 정상범위라고 보세요.
+Case 2
+35세 여성
+체중감소
+가슴 두근거림, 손떨림
+피곤 →Thyroid scan
+TSH 0.01(↓), free T4 5.1(↑), T3 600(↑)
+TSH R Ab : 3 (0-15)
+Anti-TPO Ab(+)
+통증(-), 바이러스 감염력(-)
+6개월 전 출산 history(+) 특정 약 복용 history(-)
+goiter, ophthalmopathy 증상 없음
+thyrotoxicosis 상태
+TSH R Ab가 정상수치이므로 thyrotoxicosis의 원인은 thyroditis인데 출산 history 존재하므로 postpartum thyroiditis
+scan으로는 subacute과 감별이 어려우나 추가로 ESR 수치를 검사해보면 subacute와 감별할 수 있음
+thyrotoxic phase때 propranol이 치료제
+Hypothyroid phase때 갑상선 호르몬이 치료제
+3. Silent Thyroiditis(Chronic thyroditis)
+Chronic thyroditis
+(=Lymphocytic thyroditis = postpartum hyroditis = painless thyroditis = silent thyroditis )
+원인
+① autoimmune thyroid disease를 가진 환자들에게서 발병
+② postpartum 후 3-6개월 사이 여성의 5%에서 발병
+특징
+① 전형적으로, 2-4주간의 thyrotoxicosis 시기를 지나 4-12주 간 hypothyroidism 이후 resolution
+② ESR 정상, anti TPO Ab (+)
+치료
+① Glucocorticoids는 쓰지 않는다.
+② Propranolol : severe한 thyrotoxic 증상일 경우 사용한다.
+갑상선염 간단히 정리된 표입니다.
+王ま
+acute
+subacute
+chronic
+= silent thyroditis
+pain의 유무
+O
+O
+X
+원인
+주로 선천성 기형에 의한 bacterial infection
+주로 viral infection
+감기에 걸린 history가 있다.(2~3주전)
+주로 autoimmune
+갑상선 관련 증상이 생기거나 출산 후에 병원에 와서 발견
+치료
+antibiotics,
+β1 receptor blockers, pain control drug
+(aspirin, NSAID, steroid)
+β1 receptor blockers,
+pain control drug
+(aspirin, NSAID, steroid)
+β1 receptor blockers
+ESR
+↑
+↑
+-
+39
+(문제가 제대로 복원되지 않아서 비슷한 17기출을 첨부했습니다) 34세 여자가 1일전부터 발생한 발열 및 인후통으로 내원, 2개월 전부터 PTU 200mg 복용 중, 발열39도 과 혈압 140/90, 경부 갑상선종.. 다음 중 처치는?
+① PTU를 메티마졸로 교체하고 베타 블록커 투여
+② PTU를 증량하고 베타 블록커 투여
+③ hydrocortisone 투여하고 발열을 줄이기 위해 aspirin 투여
+④ PTU 중단하고 CBC 검사
+⑤ 경부 CT나 MRI
+답 : ④
+PTU약을 쓰는 도중에 고열, 인후통 등이 생겼네요. agranulocytosis가 의심되는 상황입니다. 즉시 PTU를 중단하고 CBC를 해봐야 합니다.
+⑤ antithyroidal drugs 부작용 (PTU든 Methimazole이든 마찬가지)
+: agranulocytosis 17ま, 18王Pま국시 빈출. 국시에서 내면 나도 내지 않겠나?
+백혈구 수치 < 500
+fever가 생긴다. 환자에게 열이 나면 즉시 병원으로 오게 교육시킨다. 내원 시 백혈구 검사 시행(CBC)
+부작용이 나타나면 약을 중단(약 교체 아님)하고 입원/격리하여 수술 및 방사선 치료 시행. 예방적 항생제 사용.
+1~2주 내에 정상으로 회복
+이후 환자가 안정을 찾아도 약은 다시 사용하지 않는다. 다른 치료를 고려(방사선, 수술)
+: Hepatotoxicity 도 있으나 드물다.
+2017년도 기출 문제
+7
+Thyroid hormone, T3(triiodothyronin), T4(thyroxine)에 대하여 맞는 것은?
+① T3 and T4 are stored extracellularly in the colloid as thyroglobulin.
+② T4 is 5~10 times more potent than T3 in the tissue.
+③ T3 and T4 are mainly trasported in the blood bound to albumin.
+④ T3 is converted into T4 in the tissue.
+⑤ T3 and T4 are secreted by the thyroid in equal quantities.
+답 : ①
+[출처] 내분비학 3번 학습부 / 김진화 교수님 / 복원자 최승진 ()
+[풀이] 이 문제 역시 관련 내용을 학습부에서 찾기가 힘들었습니다. 그나마 김진화 교수님의 수업에서 관련 내용을 조금 찾을 수 있었는데요. 위키피디아 검색과 학습부 내용을 통해 보기를 하나씩 설명하겠습니다.
+2번 보기 : T3의 Receptor 친화력이 T4에 비해 10배 이상 높기 때문에 틀린 내용입니다.
+(김진화 교수님 학습부)
+3번 보기 : 이 부분은 위키피디아에서 검색을 해서 찾았습니다.
+Plasma transport
+Most of the thyroid hormone circulating in the blood is bound to transport proteins. Only a very small fraction of the circulating hormone is free (unbound) and biologically active, hence measuring concentrations of free thyroid hormones is of great diagnostic value.
+When thyroid hormone is bound, it is not active, so the amount of free T3/T4 is what is important. For this reason, measuring total thyroxine in the blood can be misleading.
+갑상선 호르몬들이 TBG에만 결합하는 것은 아니고, 여러 단백질들에 결합하여 수송됩니다.
+위의 표에서 보시듯이, 갑상선 호르몬은 TBG에 가장 많이 결합합니다.
+4번 보기 : 조직에서 작용하는 형태는 T3이고, T4에서 T3로 전환되어 작용하기 때문에 T3가 조직에서 T4로 전환된다는 내용은 틀립니다. (김진화 교수님 수업 내용)
+5번 보기 : T4가 주로 분비되는 형태(75%)이므로 동일한 양이 분비된다는 서술은 틀립니다.
+(김진화 교수님 수업 내용)
+따라서 1번이 답임을 확인할 수 있습니다. 복원이 완벽하지 않은 것인지 지문이 다소 논란의 여지가 있지만, T3와 T4가 Tg와 결합한 상태로 follicle 내에 저장되어 있는 것은 세포 바깥쪽이므로 extracellular가 맞습니다.
+39
+33세 여자가 최근 1개월간 63kg에서 55kg으로 체중이 감소하였다. 가슴이 두근거렸다. 시행해야 할 검사는?
+⓵ T3
+⓶ total calcium
+⓷ hemoglobin
+⓸ TSH
+⓹ LDL cholesterol
+정답: ④
+[출처] 3번 유지영 학습부 / 김진화 교수님 / 복원자 : 이민혁
+[풀이] 체중이 1개월에 8kg이 빠지고 가슴이 두근거리는 것으로 보아 갑상선에 이상이 있다고
