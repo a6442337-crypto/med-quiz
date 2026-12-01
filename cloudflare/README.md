@@ -35,7 +35,7 @@ npx wrangler deploy
 한 번 연결해 두면 main에 Worker 코드가 바뀔 때마다 Cloudflare가 알아서 다시 배포합니다(붙여 넣기 불필요).
 1. Worker `med-quiz-ask` → **Settings → Build → Connect** (Git repository) → GitHub 계정 연결 → 저장소 `med-quiz` 선택
 2. Branch `main`, **Root directory `cloudflare`**, Build command 비움, Deploy command `npx wrangler deploy`
-3. 저장. 비밀값(GEMINI_KEY 등)은 그대로 유지되고, `SITE`·`ALLOW_ORIGIN`은 wrangler.toml 값으로 배포됩니다.
+3. 저장. 배포가 되면 GitHub 커밋에 Cloudflare 확인 표시(Workers Builds)가 붙습니다. 비밀값(GEMINI_KEY 등)은 그대로 유지되고, `SITE`·`ALLOW_ORIGIN`은 wrangler.toml 값으로 배포됩니다.
 
 ## 3. 사이트에 연결
 `config/ask.json`의 `worker`에 주소를 적고 빌드 → PR (Claude에게 "Worker 주소 이거야"라고 알려 주면 됩니다. 주소는 비밀값이 아님).
