@@ -5,19 +5,25 @@ const {chromium}=require('playwright');const http=require('http');const fs=requi
 const root=path.resolve(__dirname,'..');
 const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';
  fs.readFile(path.join(root,p),(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'Content-Type':p.endsWith('.html')?'text/html; charset=utf-8':p.endsWith('.js')?'text/javascript; charset=utf-8':p.endsWith('.json')?'application/json':'application/octet-stream'});r.end(d)})}).listen(0);
+/* 클래스 이름 충돌 검사: 한 요소의 클래스 둘 이상이 각각 단독 규칙(.x{…})을 가지면 의도치 않은 스타일이 섞인 것(예: 배지 w ↔ 레이아웃 .w) */
+const CLS_OK=new Set(['w subline','box today']);
+const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of document.styleSheets){let rs;try{rs=sh.cssRules}catch(e){continue}
+ const walk=a=>{for(const r of a){if(r.cssRules&&!r.selectorText)walk(r.cssRules);if(r.selectorText)for(const x of r.selectorText.split(',')){const m=x.trim().match(/^\.([\w-]+)$/);if(m)solo.add(m[1])}}};walk(rs)}
+ const bad=new Set();for(const el of document.querySelectorAll('[class]')){const c=[...el.classList].filter(x=>solo.has(x));if(c.length>1&&!ok.includes(c.join(' ')))bad.add(el.tagName.toLowerCase()+'.'+[...el.classList].join('.'))}return [...bad]},[...CLS_OK]);
 (async()=>{const port=srv.address().port;const b=await chromium.launch();const pg=await b.newPage();const errs=[];
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
  if(!(await pg.$('#loginbtn:not([hidden])')))errs.push('홈 로그인 버튼 없음');
+ {const c=await clsClash(pg);if(c.length)errs.push('홈 클래스 충돌 '+c)}
  /* 마이노트 모아 보기·사이트 안내 페이지 */
  {const q=JSON.parse(fs.readFileSync(path.join(root,slugs[0],'qbank.json')));await pg.evaluate(([s,id])=>{localStorage.setItem(s+'_bm',JSON.stringify([id]))},[slugs[0].replace(/\/$/,''),q[0].id]);
-  await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');
+  await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');{const c=await clsClash(pg);if(c.length)errs.push('note.html 클래스 충돌 '+c)}
   await pg.goto(`http://localhost:${port}/guide.html`);if(!(await pg.$('article.how h3')))errs.push('사이트 안내 페이지 없음');
   await pg.evaluate(()=>localStorage.clear());await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj')}
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 북마크 → 마이노트에 카드가 생기는지 */
-  await pg.click('#bmk');await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const nc=await pg.$('.ncard');console.log(s,'마이노트',nc?'OK':'실패');if(!nc)errs.push(s+' 마이노트 북마크 없음');
+  await pg.click('#bmk');await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const nc=await pg.$('.ncard');{const c=await clsClash(pg);if(c.length)errs.push(s+' 클래스 충돌 '+c)}console.log(s,'마이노트',nc?'OK':'실패');if(!nc)errs.push(s+' 마이노트 북마크 없음');
   await pg.click('[data-v="study"]');await pg.click('[data-k="all"]');
   if(hasS){/* 주관식: 답 입력 → 답 확인 → 정답·채점 버튼 → '맞음'으로 바꾸기 */
    await pg.click('[data-f="s"]');await pg.click('#start');await pg.fill('#sa','테스트 답');await pg.click('#chk');

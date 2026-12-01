@@ -96,12 +96,12 @@
   }
 
   const CSS = `#acct{position:fixed;inset:0;z-index:70;background:rgba(23,23,25,.45);display:flex;align-items:flex-start;justify-content:center;padding:90px 16px 16px}
-#acct[hidden]{display:none}#acct .box{background:#fff;border-radius:14px;width:min(380px,100%);padding:20px;box-shadow:0 12px 40px rgba(20,30,60,.2)}
+#acct[hidden]{display:none}#acct .acbox{background:#fff;border-radius:14px;width:min(380px,100%);padding:20px;box-shadow:0 12px 40px rgba(20,30,60,.2)}
 #acct h3{margin:0 0 6px;font-size:18px}#acct p{margin:0 0 12px;font-size:13.5px;color:var(--mute,#5A5D66);line-height:1.55}
 #acct label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px;color:var(--sub,#3D4150)}
 #acct input{width:100%;font:inherit;font-size:16px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:10px 12px;letter-spacing:.05em}
-#acct .row{display:flex;gap:8px;margin-top:16px}#acct .row button{flex:1;display:block;text-align:center;justify-content:center;border-radius:10px;padding:11px;font-weight:700;border:1px solid var(--line2,#E1E4EA);background:#fff}
-#acct .row .pri{background:var(--pri,#1E5EEB);border-color:var(--pri,#1E5EEB);color:#fff}#acct .err{color:var(--bad,#C2410C);font-size:13px;min-height:18px;margin-top:8px}
+#acct .acrow{display:flex;gap:8px;margin-top:16px}#acct .acrow button{flex:1;display:block;text-align:center;justify-content:center;border-radius:10px;padding:11px;font-weight:700;border:1px solid var(--line2,#E1E4EA);background:#fff}
+#acct .acrow .pri{background:var(--pri,#1E5EEB);border-color:var(--pri,#1E5EEB);color:#fff}#acct .err{color:var(--bad,#C2410C);font-size:13px;min-height:18px;margin-top:8px}
 #acct .who{font-size:16px;font-weight:800;margin:4px 0 2px}`;
 
   function modal() {
@@ -116,9 +116,9 @@
     const a = auth();
     if (a) {
       const t = meta().t;
-      m.innerHTML = `<div class="box"><h3>내 계정</h3><div class="who">${esc(a.label)}</div>
+      m.innerHTML = `<div class="acbox"><h3>내 계정</h3><div class="who">${esc(a.label)}</div>
 <p>오답노트·북마크·메모·풀이 기록이 이 계정에 저장돼 다른 기기에서도 이어서 볼 수 있어요.${t ? `<br>마지막 동기화 ${new Date(t).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
-<div class="row"><button type="button" class="sync">지금 동기화</button><button type="button" class="out">로그아웃</button></div>
+<div class="acrow"><button type="button" class="sync">지금 동기화</button><button type="button" class="out">로그아웃</button></div>
 <div class="err"></div><p style="margin-top:10px">PIN을 잊으면 제작자 권홍록에게 알려 주세요.</p></div>`;
       m.querySelector('.sync').onclick = async () => { await pull(false); await push(); modal(); };
       m.querySelector('.out').onclick = async () => {
@@ -127,13 +127,13 @@
         jset(AK, null); m.hidden = true; paint();
       };
     } else {
-      m.innerHTML = `<form class="box"><h3>로그인</h3>
+      m.innerHTML = `<form class="acbox"><h3>로그인</h3>
 <p>학번과 PIN으로 로그인하면 오답노트·북마크·메모·풀이 기록이 기기 사이에 동기화돼요. 처음이면 사용할 PIN(숫자 4~8자리)을 정하면 계정이 만들어져요.</p>
 <label for="ac-sid">학번</label><input id="ac-sid" inputmode="numeric" autocomplete="username" maxlength="12" placeholder="예) 2024123456" required>
 <label for="ac-pin">PIN</label><input id="ac-pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="숫자 4~8자리" required>
 <div class="new" hidden><label for="ac-pin2">PIN 확인</label><input id="ac-pin2" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8" placeholder="PIN을 한 번 더"></div>
 <div class="err" aria-live="polite"></div>
-<div class="row"><button type="button" class="cancel">닫기</button><button class="pri acgo">로그인</button></div></form>`;
+<div class="acrow"><button type="button" class="cancel">닫기</button><button class="pri acgo">로그인</button></div></form>`;
       const f = m.querySelector('form'), err = m.querySelector('.err'), nw = m.querySelector('.new'), go = m.querySelector('.acgo');
       m.querySelector('.cancel').onclick = () => { m.hidden = true; };
       f.onsubmit = async e => {
