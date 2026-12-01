@@ -84,12 +84,12 @@ async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
 // ── 끝 ──
 // ── cloudflare/notes.js (build.py가 붙여 넣음) ──
 // 마이노트 계정 동기화 (학번 + PIN) — Cloudflare D1 (바인딩 이름 DB)
-//   POST /auth   {sid, pin, create?}  → {token, created} | 404 {need_create} | 401 | 423(잠김)
+//   POST /auth   {sid, pin, create?}  → {token, created} | 404 {need_create} | 401
 //   GET  /notes?slug=…                → {data, updated}        (Authorization: Bearer <token>)
 //   PUT  /notes  {slug, data}         → {updated}
 //   POST /logout                      → {ok}
 //   POST /pin    {pin, newPin}        → {ok}
-// 저장: 학번은 SHA-256 해시(원문 저장 안 함), PIN은 사용자별 salt + PBKDF2, 토큰은 해시만 저장.
+// 저장: 학번은 SHA-256 해시(원문 저장 안 함), PIN은 사용자별 salt + PBKDF2, 토큰은 해시만 저장. PIN 실패 잠금은 두지 않음(사용자 결정, 2026-12-02).
 // 표는 처음 요청 때 자동으로 만든다(콘솔 작업 불필요).
 
 const SCHEMA = [
@@ -106,7 +106,7 @@ const sha = async s => hex(await crypto.subtle.digest('SHA-256', enc.encode(s)))
 
 async function pinHash(pin, salt) {
   const k = await crypto.subtle.importKey('raw', enc.encode(pin), 'PBKDF2', false, ['deriveBits']);
-  // 무료 플랜 CPU 한도(10ms) 때문에 반복 수는 작게 — 대신 실패 5회면 15분 잠금
+  // 무료 플랜 CPU 한도(10ms) 때문에 반복 수는 작게
   return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode(salt), iterations: 5000 }, k, 256));
 }
 
@@ -149,13 +149,7 @@ async function notes(req, env, out) {
       await env.DB.prepare('INSERT INTO users (sid, salt, pin, created) VALUES (?, ?, ?, ?)').bind(sh, salt, await pinHash(pin, salt), now).run();
       created = true;
     } else {
-      if (u.lock_until > now) return out({ error: `PIN을 여러 번 틀려 잠겼어요. ${Math.ceil((u.lock_until - now) / 6e4)}분 뒤에 다시 해 주세요.` }, 423);
-      if (await pinHash(pin, u.salt) !== u.pin) {
-        const f = (u.fails || 0) + 1;
-        await env.DB.prepare('UPDATE users SET fails = ?, lock_until = ? WHERE sid = ?').bind(f >= 5 ? 0 : f, f >= 5 ? now + 15 * 6e4 : 0, sh).run();
-        return out({ error: f >= 5 ? 'PIN을 5번 틀려 15분 동안 잠겼어요.' : `PIN이 맞지 않아요. (${f}/5)` }, 401);
-      }
-      if (u.fails) await env.DB.prepare('UPDATE users SET fails = 0 WHERE sid = ?').bind(sh).run();
+      if (await pinHash(pin, u.salt) !== u.pin) return out({ error: 'PIN이 맞지 않아요.' }, 401);
     }
     const tok = hex(crypto.getRandomValues(new Uint8Array(32)));
     await env.DB.prepare('INSERT INTO sessions (token, sid, created, last) VALUES (?, ?, ?, ?)').bind(await sha('tok:' + tok), sh, now, now).run();

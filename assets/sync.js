@@ -147,7 +147,7 @@
           m.querySelector('#ac-pin2').focus(); return;
         }
         if (!r.ok) { err.textContent = r.j.error || '로그인하지 못했어요.'; return; }
-        jset(AK, { token: r.j.token, label: sid.slice(0, 2) + '****' + sid.slice(-2) });
+        jset(AK, { token: r.j.token, label: sid });
         m.hidden = true; paint();
         await pull(true);
       };

@@ -82,7 +82,7 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    await pg.waitForSelector('#acct .new:not([hidden])');await pg.fill('#ac-pin2','1234');
    await pg.click('#acct .go');const key=s0.replace(/\/$/,'')+'_bm';await pg.waitForFunction(k=>(localStorage.getItem(k)||'').includes('SERVER-ONLY'),key,{timeout:10000}).catch(()=>null);await pg.waitForLoadState('load');await pg.waitForTimeout(800);
    const st=await pg.evaluate(s=>({bm:localStorage.getItem(s+'_bm'),lab:document.getElementById('loginbtn').getAttribute('aria-label')}),s0.replace(/\/$/,''));
-   const ok1=(st.bm||'').includes('SERVER-ONLY')&&st.lab.includes('****');
+   const ok1=(st.bm||'').includes('SERVER-ONLY')&&st.lab.includes('2024123456');
    await pg.click('[data-k="all"]');await pg.click('#start');await pg.click('#bmk');await pg.waitForTimeout(2500);
    const ok2=puts.some(p=>(p.data.bm||[]).length>=2);
    console.log('로그인·동기화',ok1&&ok2?'OK':'실패',JSON.stringify(st),puts.length);if(!(ok1&&ok2))errs.push('로그인·동기화 실패');
