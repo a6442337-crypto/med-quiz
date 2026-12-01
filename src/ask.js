@@ -9,8 +9,16 @@ function inline(t) {
   return t.replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
     .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
 }
+// 모델마다 인용 표기가 달라서([1], 【1†L3】, [1†④], [1, 3], [2-4]) 모두 [n]으로 맞춘다
+export function cites(t) {
+  const list = s => s.split(/\s*[,，、]\s*/).flatMap(p => { const m = p.match(/^(\d{1,2})\s*[-–~]\s*(\d{1,2})$/); if (!m) return [p]; const o = []; for (let i = +m[1]; i <= +m[2] && o.length < 8; i++) o.push(i); return o; })
+    .map(n => `[${n}]`).join('');
+  return t.replace(/【\s*(\d{1,2})(?:\s*†[^】]*)?\s*】/g, '[$1]').replace(/\[(\d{1,2})\s*†[^\]]*\]/g, '[$1]')
+    .replace(/[\[【]\s*(\d{1,2}(?:\s*(?:[,，、]|[-–~])\s*\d{1,2})+)\s*[\]】]/g, (_, s) => list(s))
+    .replace(/【\s*(\d{1,2})\s*】/g, '[$1]');
+}
 export function md(src) {
-  const L = esc(src).split('\n'), out = [];
+  const L = esc(cites(src)).split('\n'), out = [];
   let list = null, tbl = null;
   const close = () => { if (list) { out.push(`</${list}>`); list = null; } if (tbl) { out.push('</table>'); tbl = null; } };
   for (const raw of L) {
