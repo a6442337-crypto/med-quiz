@@ -184,9 +184,9 @@ export default {
     // "더 자세히" 같은 짧은 이어 묻기는 직전 질문 낱말로도 찾는다
     // 검색어: 질문 + 선택 구절 + 지금 문항의 지문·선지(sq). 'AI 해설'처럼 질문이 틀에 박힌 문장이면 sq가 검색을 이끈다
     const qsq = String(b.sq || '').trim().slice(0, 400);
-    const sq = `${q} ${sel} ${qsq} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
+    const sq = `${q} ${sel}`, extra = `${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''} ${qsq}`;
     let hits, meta;
-    try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1 })); }
+    try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1, extra })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
     const name = b.name ? String(b.name).slice(0, 20) : slug;
     if (!hits.length) return out({ answer: '학습부에서 관련 구절을 찾지 못했어요. 다른 낱말로 물어봐 주세요.', provider: null, hits: [] });
