@@ -1,6 +1,6 @@
 // 빌드 결과를 브라우저로 열어 오류가 없는지 확인한다.
 //   node tools/smoke.js            (저장소 루트에서; 임시 웹서버를 직접 띄움)
-// 홈 → 과목마다: (학습부 색인이 있으면 '학습부에 묻기' 구절 검색) 시작 → 첫 문항 선지 고르기 → 정답 확인 → 해설·북마크 → 마이노트 (주관식이 있으면 주관식도 한 문항) → 셀프 시험 제출 → (모의시험이 있으면 시험보기 탭에서 구성 검사·제출). 그림 누락 문항이 있으면 맨 아래 안내 확인. 콘솔 오류가 있으면 exit 1.
+// 홈 → 과목마다: (학습부 색인이 있으면 '홍렌AI' 구절 검색) 시작 → 첫 문항 선지 고르기 → 정답 확인 → 해설·북마크 → 마이노트 (주관식이 있으면 주관식도 한 문항) → 셀프 시험 제출 → (모의시험이 있으면 시험보기 탭에서 구성 검사·제출). 그림 누락 문항이 있으면 맨 아래 안내 확인. 콘솔 오류가 있으면 exit 1.
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const path=require('path');
 const root=path.resolve(__dirname,'..');
 const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';
@@ -39,10 +39,10 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
    const tb=await pg.$$eval('#app .sheet table',t=>t.length);console.log(s,'요약자료',n,'명 · 표',tb,'개',bad.length?'그림 깨짐':'OK');if(!n)errs.push(s+' 요약자료 비어 있음');if(bad.length)errs.push(s+' 요약자료 그림 깨짐 '+bad);
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');}
-  if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 학습부에 묻기: Worker 없이도 구절 검색 결과가 나오는지 */
+  if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 홍렌AI: Worker 없이도 구절 검색 결과가 나오는지 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
-   const ok=await pg.waitForSelector('#askp .askp',{timeout:10000}).catch(()=>null);console.log(s,'학습부에 묻기',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
-   await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'학습부에 묻기 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
+   const ok=await pg.waitForSelector('#askp .askp',{timeout:10000,state:'attached'}).catch(()=>null);console.log(s,'홍렌AI 패널',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
+   await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'홍렌AI 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
    /* 드래그 선택 → 'AI에게 묻기' → 선택 구절·문항 맥락이 Worker 요청에 실리는지(가짜 Worker) */
    let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'**핵심**\n- 항목 [1]\n| a | b |\n|---|---|\n| 1 | 2 |',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{D.ask.worker='https://w.test'});await pg.click('[data-k="all"]');await pg.click('#start');
@@ -51,6 +51,11 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
    if(sb){await sb.click();await pg.click('#askp .quick button >> nth=0');await pg.waitForSelector('#askp .ai sup',{timeout:10000}).catch(()=>null)}
    const mdok=await pg.$('#askp .ai b')&&await pg.$('#askp .ai li sup')&&await pg.$('#askp .ai table');if(!mdok)errs.push(s+' AI 답 마크다운 표시 실패');
    const good=sent&&sent.sel&&sent.ctx.includes('문항')&&!sent.ctx.includes('정답 ')&&Array.isArray(sent.hist);console.log(s,'드래그 선택 질문',good?'OK':'실패');if(!good)errs.push(s+' 드래그 선택 질문 실패 '+JSON.stringify(sent).slice(0,200));
+   const closed=await pg.$$eval('#askp .log details',d=>d.every(x=>!x.open));if(!closed)errs.push(s+' 학습부 구절이 펼쳐져 있음');
+   /* 홍렌AI 탭(큰 화면): 질문 → 답, 떠 있는 버튼은 숨김 */
+   await pg.click('[data-v="ai"]');await pg.waitForSelector('#aipage textarea');await pg.fill('#aipage textarea','큰 화면 질문');await pg.click('#aipage form button');
+   const big=await pg.waitForSelector('#aipage .ai sup',{timeout:10000}).catch(()=>null);const fb=await pg.$eval('#askbtn',e=>getComputedStyle(e).display==='none');
+   console.log(s,'홍렌AI 탭',big&&fb?'OK':'실패');if(!(big&&fb))errs.push(s+' 홍렌AI 탭 실패');
    await pg.unroute('https://w.test/ask');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]')}
   const pdf=await pg.$('a.pdf[download]');if(pdf){const h=await pdf.getAttribute('href');if(!fs.existsSync(path.join(root,s,decodeURIComponent(h))))errs.push(s+' PDF 링크 깨짐')}}

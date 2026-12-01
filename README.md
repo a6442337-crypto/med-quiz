@@ -67,7 +67,7 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
 ## 저장소 이름
 옛 `endo-quiz`(내분비학 한 과목)를 여러 과목용으로 옮긴 저장소입니다. 내분비학은 `/endo/`에 있습니다.
 
-## 학습부에 묻기 (Q&A)
+## 홍렌AI (학습부 Q&A)
 - 색인: `data/<slug>/ask/lectures.json`(강의 번호·제목·교수·판)과 `lecNN.txt`(정리본) → build가 `<slug>/ask/meta.json · t/NN.json(역색인, 한글 두 글자·영문 단어 BM25) · c/NN.json(조각 [강의, 소제목, 본문])`을 만든다.
-- 페이지: 색인이 있는 과목만 오른쪽 아래 「학습부에 묻기」 버튼(시험 중에는 숨김). 누를 때 `assets/ask.js`를 불러온다.
+- 페이지: 색인이 있는 과목만 상단 메뉴 「홍렌AI」 탭(#ai, 큰 화면 대화)과 오른쪽 아래 「홍렌AI」 버튼(시험 중에는 숨김). 누를 때 `assets/ask.js`를 불러온다.
 - AI 답변: `config/ask.json`의 `worker`가 있으면 `POST <worker>/ask {slug,name,q,sel,ctx,lecs}` → Worker가 같은 색인으로 구절을 찾아 Gemini → Groq → OpenRouter 순으로 답한다. 없거나 실패하면 구절만 보여 준다. 배포: `cloudflare/README.md`.
