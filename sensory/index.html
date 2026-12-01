@@ -144,7 +144,7 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .ncard{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:160px;background:#fff;text-align:left}
 .ncard:hover{border-color:var(--pri-line)}.ncard p{margin:0;font-size:14px;line-height:1.65;color:var(--ink2);flex:1;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .ncard .ft{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--mute)}
-.bdg{font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:6px}.bdg.w{background:var(--badbg);color:var(--bad-ink)}.bdg.b{background:var(--pri-bg);color:var(--pri-ink)}.bdg.m{background:#FFF7DB;color:#7A5B00}
+.bdg{font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:6px}.bdg.bw{background:var(--badbg);color:var(--bad-ink)}.bdg.bb{background:var(--pri-bg);color:var(--pri-ink)}.bdg.bm{background:#FFF7DB;color:#7A5B00}
 .empty{border:1px dashed var(--line2);border-radius:14px;padding:36px;text-align:center;color:var(--mute);font-size:14px}
 .plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;max-height:320px;overflow:auto}.plist label{display:flex;gap:8px;align-items:center;padding:7px 0;font-size:14px;cursor:pointer}
 .plist input{width:16px;height:16px;accent-color:var(--pri)}
@@ -498,7 +498,7 @@ function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=i
  app.innerHTML=`<div class="sh"><h2>마이노트</h2><span class="small">· 틀린 문제·북마크·메모가 모여요 · ${SAVEDTXT()}</span></div>
  <div class="row" style="margin-bottom:16px">${[['all','전체'],['wrong','오답'],['bm','북마크'],['memo','메모']].map(([k,t])=>`<button class="chip dk ${nst.k===k?'on':''}" data-nk="${k}">${t} ${cnt[k]}</button>`).join('')}
  <span style="margin-left:auto"></span><button class="btn sm" id="nf">${IC.flt}${nst.profs.size?`필터 · 교수님 ${nst.profs.size}`:'필터'}</button><button class="btn sm pri" id="nrun" ${list.length?'':'disabled'}>이 ${list.length}문항 풀기</button></div>
- ${list.length?`<div class="ngrid">${list.map((x,i)=>`<button class="ncard" data-ni="${i}"><p>${esc(plain(x.stem))}</p><div class="ft"><span>${esc(PROF[x.ch])} · ${x.v?'변형':esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</span><span style="margin-left:auto"></span>${W.has(x.id)?'<span class="bdg w">오답</span>':''}${bm.has(x.id)?'<span class="bdg b">북마크</span>':''}${memo[x.id]?'<span class="bdg m">메모</span>':''}</div></button>`).join('')}</div>`
+ ${list.length?`<div class="ngrid">${list.map((x,i)=>`<button class="ncard" data-ni="${i}"><p>${esc(plain(x.stem))}</p><div class="ft"><span>${esc(PROF[x.ch])} · ${x.v?'변형':esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</span><span style="margin-left:auto"></span>${W.has(x.id)?'<span class="bdg bw">오답</span>':''}${bm.has(x.id)?'<span class="bdg bb">북마크</span>':''}${memo[x.id]?'<span class="bdg bm">메모</span>':''}</div></button>`).join('')}</div>`
  :`<div class="empty">${ids.length?'조건에 맞는 문항이 없어요.':'아직 모인 문항이 없어요. 문제를 풀다가 틀리거나, 북마크·메모를 남기면 여기에 모여요.'}</div>`}
  ${nst.modal?`<div class="ov"><div class="dlg" role="dialog" aria-label="교수님 선택"><div style="display:flex;justify-content:space-between;align-items:center"><strong>교수님 선택 (${nst.profs.size})</strong><button class="ib nb" id="nfx" aria-label="닫기">${IC.x}</button></div>
  <div class="plist">${profs.map(p=>`<label><input type="checkbox" data-np="${esc(p)}" ${nst.profs.has(p)?'checked':''}>${esc(p)}</label>`).join('')}</div>
