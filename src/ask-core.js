@@ -27,7 +27,7 @@ const pad = n => String(n).padStart(2, '0');
 //   span: 1이면 각 결과에 같은 강의의 앞뒤 조각을 붙여 문맥을 넓힌다(AI에게 줄 때)
 export async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
   const meta = await get('meta.json');
-  const qt = [...new Set(tokens(q))].slice(0, 80);
+  const qt = [...new Set(tokens(q))].slice(0, 160);
   if (!qt.length) return { meta, hits: [] };
   const profLecs = Object.entries(meta.lec).filter(([, v]) => v.prof && q.includes(v.prof)).map(([n]) => +n);
   const shards = [...new Set(qt.map(t => shard(t, meta.S)))];
@@ -44,7 +44,7 @@ export async function search(get, q, { k = 6, lecs = [], span = 0 } = {}) {
   // 우선 강의·교수님 강의 가중치는 상위를 자르기 전에 준다(meta.rng: 강의별 조각 번호 범위)
   const boost = new Map();
   for (const [n, [a, z]] of Object.entries(meta.rng || {})) {
-    const w = (lecs.includes(+n) ? 1.3 : 1) * (profLecs.includes(+n) ? 1.8 : 1);
+    const w = (lecs.includes(+n) ? 1.5 : 1) * (profLecs.includes(+n) ? 1.8 : 1);
     if (w !== 1) for (let d = a; d <= z; d++) boost.set(d, w);
   }
   for (const [d, v] of score) score.set(d, v * (boost.get(d) || 1));

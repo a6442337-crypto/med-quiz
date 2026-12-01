@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=97122e3e';
+import { search } from './ask-core.js?v=0368d747';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -114,7 +114,7 @@ async function ask(D, x) {
     try {
       const r = await fetch(w.replace(/\/$/, '') + '/ask', {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', ctx: x.ctx || '', lecs: x.lecs || [], hist: x.hist || [] }),
+        body: JSON.stringify({ slug: D.meta.slug, name: D.meta.name, q: x.q, sel: x.sel || '', sq: x.sq || '', ctx: x.ctx || '', lecs: x.lecs || [], hist: x.hist || [] }),
       });
       const j = await r.json();
       const why = j.answer ? '' : (Array.isArray(j.detail) ? (j.detail.length ? ' [원인: ' + j.detail.join(' · ') + ']' : ' [원인: Worker에 API 키(GEMINI_KEY·GROQ_KEY·OPENROUTER_KEY)가 없음]') : '');
@@ -122,7 +122,7 @@ async function ask(D, x) {
       x.note = j.error || ('AI 서버 오류 ' + r.status);
     } catch (e) { x.note = 'AI 서버에 연결하지 못했어요'; }
   }
-  const { hits } = await search(get, `${x.q} ${x.sel || ''}`, { k: 6, lecs: x.lecs || [] });
+  const { hits } = await search(get, `${x.q} ${x.sel || ''} ${x.sq || ''}`, { k: 6, lecs: x.lecs || [] });
   return { answer: '', hits, note: (x.note ? x.note + ' — ' : '') + (w ? '학습부 구절만 보여 드려요.' : 'AI 답변은 아직 연결 전이라 관련 학습부 구절만 보여 드려요.') +
     (hits.length ? '' : ' 관련 구절이 없어요. 다른 낱말로 찾아보세요.') };
 }
@@ -162,7 +162,7 @@ function build(D, root, head) {
   root.querySelector('form').onsubmit = async e => {
     e.preventDefault();
     const q = ta.value.trim(); if (!q) return;
-    const x = { q, sel: root._sel || '', ctx: root._ctx.ctx || '', hist: histOf(root), lecs: root._ctx.lecs || [], label: root._ctx.label || '', pending: true };
+    const x = { q, sel: root._sel || '', sq: root._ctx.sq || '', ctx: root._ctx.ctx || '', hist: histOf(root), lecs: root._ctx.lecs || [], label: root._ctx.label || '', pending: true };
     root._sel = ''; showSel(root); ta.value = ''; ta.style.height = '';
     const d = document.createElement('div'); log.appendChild(d); render(d, D, x); toBottom(log);
     const btn = root.querySelector('form button'); btn.disabled = true; root._busy = true;

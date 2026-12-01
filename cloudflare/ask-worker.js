@@ -176,7 +176,9 @@ export default {
     const lecs = (Array.isArray(b.lecs) ? b.lecs : []).map(Number).filter(Number.isInteger).slice(0, 5);
     const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-3).map(t => ({ q: String(t.q || '').slice(0, 500), a: (s => s.length > 1600 ? s.slice(0, 300) + '…' + s.slice(-1300) : s)(String(t.a || '')) })).filter(t => t.q && t.a);
     // "더 자세히" 같은 짧은 이어 묻기는 직전 질문 낱말로도 찾는다
-    const sq = `${q} ${sel} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
+    // 검색어: 질문 + 선택 구절 + 지금 문항의 지문·선지(sq). 'AI 해설'처럼 질문이 틀에 박힌 문장이면 sq가 검색을 이끈다
+    const qsq = String(b.sq || '').trim().slice(0, 400);
+    const sq = `${q} ${sel} ${qsq} ${q.length < 25 && hist.length ? hist[hist.length - 1].q : ''}`;
     let hits, meta;
     try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1 })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
