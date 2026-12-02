@@ -1,0 +1,782 @@
+종양열, 호중구감소성 발열 (2026/12/01)
+<목차>
+Ⅰ. Fever
+1. Normal body temperature
+2. Fever versus hyperthermia
+3. Pathogenesis of fever
+4. Approach to the patient with fever
+Ⅱ. Neoplastic fever
+1. Definition
+2. Clinical significance & manifestations
+3. Infectious fever versus neoplastic fever
+4. Differential diagnosis for fever in cancer patients
+5. Diagnostic criteria & Naproxen test
+6. Pathophysiology of neoplastic fever
+7. Cancers most associated with neoplastic fever (Castleman’s disease, Lymphoma, HLH)
+8. Treatment
+Ⅲ. Neutropenic fever
+1. Definition
+2. Case
+Ⅰ. Fever
+1. Normal Body Temperature
+- Normal body temperature maintained despite environmental variations because the hypothalamic thermoregulatory center balances
+시상하부의 체온조절중추(thermoregulatory center)가 열 생산과 열 손실의 균형을 맞추기 때문에, 주변 환경(온도)이 바뀌어도 정상 체온이 유지된다.
+- Body temperatures have diurnal and seasonal variation
+· low levels at 8 a.m. and during summer and higher levels at 4 p.m. and during winter
+정상 체온도 일중 변동과 계절 변동이 있다. 하루 중에는 오전 8시에 가장 낮고 오후 4시경에 가장 높으며, 여름보다 겨울에 더 높다.
+- Baseline temperatures are also affected by age, demographics, comorbid conditions
+· lower by 0.02°C for every 10-year increase in age
+· African-American women have temperatures 0.052°C higher than white men
+· Cancer is associated with 0.02°C higher temperatures
+· Hypothyroidism is linked to temperatures lower by 0.01°C
+기저 체온은 연령, 인구학적 특성(인종·지역), 동반 질환에 따라 조금씩 다르다.
+- 나이: 10살 많아질 때마다 0.02°C씩 낮아짐
+- 아프리카계 미국인 여성은 백인 남성보다 높음
+- 암 환자는 높음 / 갑상선기능저하증 환자는 낮음
+아이들은 원래 기초 체온이 좀 높아서 열이 잘 난다. 이후 연령이 올라갈수록 체온은 떨어진다
+- Rectal temperatures are generally 0.4°C higher than oral
+직장 체온은 구강 체온보다 보통 0.4°C 높게 측정된다.
+- Lower-esophageal temperatures closely reflect core temperature
+중심 체온(core temperature)을 가장 잘 반영하는 것은 하부 식도 체온이다.
+- In women who menstruate,
+· the a.m. temperature is generally lower during the 2 weeks before ovulation; it then rises by ~0.6°C (1°F) with ovulation and stays at that level until menses occur
+월경을 하는 여성에서는 배란 전 2주 동안 아침 체온이 가장 낮게 유지되다가, 배란이 일어나면 약 0.6°C 상승하여 다음 월경이 시작될 때까지 그 수준을 유지한다.
+2. Fever versus Hyperthermia
+26pf) 교과서에 열(fever)과 고체온증(hyperthermia)을 잘 구별해야 한다고 되어있다
+1) Fever
+- Fever is an elevation of body temperature that exceeds the normal daily variation and occurs in conjunction with an increase in the hypothalamic set point
+Fever(발열) = 정상적인 일중 변동을 넘어서는 체온 상승으로, 시상하부 set point의 상승과 함께 일어난다.
+- Hypothalamic set point is raised → neurons in the vasomotor center are activated and vasoconstriction commences
+Set point가 올라가면 혈관운동중추(vasomotor center)의 뉴런이 활성화되어 말초 혈관 수축이 시작된다.
+혈관 수축(vasoconstriction)으로 열 손실을 억제하고, 거기에 더해 몸을 떠는 shivering을 통해 열을 생성해내는 역할을 한다
+- A fever of >41.5°C (>106.7°F) is called hyperpyrexia.
+· This extraordinarily high fever can develop in patients with severe infections but most commonly occurs in patients with central nervous system (CNS) hemorrhages
+정상을 한참 넘어서, 41.5°C를 넘는 열을 hyperpyrexia라고 한다. septic condition처럼 아주 심한 감염에서도 생길 수 있지만 가장 흔한 원인은 CNS 출혈이다.
+2) Hyperthermia
+- Hyperthermia is characterized by an uncontrolled increase in body temperature that exceeds the body’s ability to lose heat
+- The setting of the hypothalamic thermoregulatory center is unchanged
+Hyperthermia = 몸의 열 방출 능력을 넘어서 체온이 통제되지 않고 올라가는 것.
+Fever와 달리 시상하부 체온조절중추의 setting(set point) 자체는 변하지 않는다는 것이 가장 큰 특징
+- Exogenous heat exposure and endogenous heat production are two mechanisms by which hyperthermia can result in dangerously high internal temperatures
+기전: ① 외부 열 노출 ② 몸 안에서의 과도한 열 생산
+예: 한여름 더운 날 오랜 시간 밖에서 일하다가 오는 열사병 → exogenous heat exposure 그리고 heat production이 과도하게 일어나는 경우에도 발생할 수 있다
+- It is important to distinguish between fever and hyperthermia since hyperthermia can be rapidly fatal and characteristically does not respond to antipyretics 26Pま
+Hyperthermia는 빠르게 치명적일 수 있고, set point가 올라간 것이 아니므로 해열제에 반응하지 않는다 → fever와 반드시 구별해야 한다.
+Hyperthermia는 급작스럽게 fatal하게 되고 해열제 반응이 없기 때문에 잘 구별해서 치료해야 한다
+3. Pathogenesis of Fever
+Fever의 pathogenesis는 크게 두 가지 원인, pyrogens와 pyrogenic cytokines로 나눠볼 수 있다
+1) Pyrogens
+- Exogenous pyrogens : derived from outside the patient
+· microbial products, microbial toxins, or whole microorganisms (including viruses)
+Pyrogen = 열을 일으키는 물질. 외인성 발열원은 우리 몸 밖에서 들어오는 물질로, 미생물의 산물, 미생물 독소 또는 바이러스를 포함한 미생물 그 자체가 될 수 있다.
+2) Pyrogenic cytokines
+- Cytokines are small proteins (molecular mass, 10,000–20,000 Da) that regulate immune, inflammatory, and hematopoietic processes
+- Some cytokines also cause fever called pyrogenic cytokines
+- include IL-1, IL-6, tumor necrosis factor (TNF), ciliary neurotropic factor, a member of the IL-6 family
+사이토카인은 면역·염증·조혈 과정을 조절하는 작은 단백질이다. 이 중 열을 일으키는 것을 pyrogenic cytokine이라 하며, IL-1, IL-6, TNF, ciliary neurotropic factor, IL-6 family 등이 있다.
+3) Elevation of the hypothalamic set point by cytokines
+- Myeloid and endothelial cells are the primary cell types that produce pyrogenic cytokines
+- Pyrogenic cytokines such as IL-1, IL-6, and TNF are released from these cells and enter the systemic circulation
+- these circulating cytokines lead to fever by inducing the synthesis of PGE2, they also induce PGE2 in peripheral tissues
+- elevation of PGE2 in the brain that starts the process of raising the hypothalamic set point for core temperature
+Pyrogenic cytokine을 주로 만드는 세포는 myeloid cell과 endothelial cell이다.
+IL-1, IL-6, TNF같은 Pyrogenic cytokine가 분비되어 전신 순환 → PGE2 합성 유도 → 뇌 안의 PGE2 상승이 시상하부 set point를 올리는 과정을 시작 (말초 조직에서도 PGE2가 유도된다)
+4) Production of cytokines in the CNS
+- Cytokines produced in the CNS can raise the hypothalamic set point, bypassing the circumventricular organs
+- Cytokines produced in the brain may account for the hyperpyrexia of CNS hemorrhage, trauma, or infection.
+CNS 안에서 직접 만들어진 사이토카인은 (circumventricular organ을 거치지 않고 바로) hypothalamic set point를 올릴 수 있다. 이것이 CNS 출혈, 외상, 감염에서 앞서 말한 hyperpyrexia가 생기는 이유를 설명해 준다.
+도식화해서 보면, exogenous pyrogen(infection, microbial toxin, 염증 매개물질)이 들어와 면역 반응이 일어나면 monocyte, macrophage, endothelial cell이 activation되고 이 세포들에서 pyrogenic cytokine이 유리된다. 이것이 순환하면서 hypothalamic endothelium을 자극해 PGE2를 생성하고, cyclic AMP를 활성화시켜 thermoregulatory set point를 증가시킨다 그 결과 열이 손실되지 않도록 heat conservation과 heat production이 일어나면서 fever가 발생한다
+4. Approach to the patient with fever
+환자가 왔을 때 4대활력징후(혈압, 맥박, 호흡수, 체온)를 보게 되는데, 체온이 상승되어 온 환자에게 어떻게 접근해야 하는지 보면 가장 중요한 것은 history와 physical exam이다
+1) History and physical examination 26Pま
+- The chronology of events preceding fever, including exposure to other symptomatic individuals or to vectors of disease, should be ascertained
+열이 나기 전에 어떤 일들이 있었는지 시간 순서대로 확인한다. 증상이 있는 다른 사람과의 접촉, 질병 매개체(vector)에 대한 노출을 확인해야 한다.
+History에서는 환자가 열 나기 전에 어떤 과정이 있었는지 보는 게 제일 중요하다
+- 감염원 노출: COVID 환자나 influenza 환자와 접촉이 있었는지
+- 여행력: 어느 지역에 다녀왔는지 예) 강원도 철원 등에서 군 복무하고 제대한 젊은 남자가 갑자기 열이 났다 떨어졌다 하는 경우 → 말라리아가 생길 수 있는 지역
+- 리케치아 감염, 톡소플라스마 등 → 애완견, 고양이 같은 동물 접촉력
+- 결핵 → 활동성 결핵 환자와의 접촉
+- Electronic devices for measuring oral, tympanic membrane, or rectal temperatures are reliable, but the same site should be used consistently to monitor a febrile disease
+구강, 고막, 직장 체온을 재는 전자 체온계는 모두 믿을 만하지만, 발열 질환을 모니터링할 때는 같은 부위에서 일관되게 측정해야 한다.
+실제로는 구강이나 직장 체온은 잘 재지 않고 대개 고막 체온을 많이 쓴다 처음에 고막 체온계로 쟀으면 이후에도 계속 고막 체온계로 측정해서 serial하게 변화를 보는 게 모니터링에 의미가 있다
+Physical exam: 감염 질환, autoimmune disease, 종양 관련 질환 등 여러 가지가 있을 수 있으므로 환자를 전체적으로 싹 살펴본다. Lymph node를 만져보고, hepatosplenomegaly가 있는지 만져보고, 피부에 rash가 있는지, 외부에 상처가 있는지 등을 잘 봐야 한다
+2) Laboratory tests
+- CBC with differential count
+· to the identification of neutrophil juvenile or band forms (lt. shift, toxic granulations, and Döhle bodies) : bacterial infection
+· Neutropenia : may be present with some viral infections
+CBC는 반드시 differential count까지 확인한다. 미성숙 호중구(band form)가 늘어난 left shift, toxic granulation, Döhle body가 보이면 세균 감염을 시사한다. 반면 일부 바이러스 감염에서는 호중구감소증이 동반될 수 있다.
+CBC에서 백혈구가 증가되어 있다고 해서 다 infection이라고 할 수는 없다. Leukemia에서도 백혈구가 증가할 수 있기 때문에 결국 differential count를 봐야 한다.
+Neutrophil이 올라가 있으면 PB smear를 해보고, 젊어서 핵이 아직 다 갈라지지 않아 band form으로 나타나는 neutrophil이 있는지 (left shift), toxic granule이 있는지를 파악하고, 이런 것들이 있으면 bacterial infection의 힌트를 얻을 수 있다
+- Circulating cytokines : not helpful d/t below the detection limit of the assay or do not coincide with fever
+혈중 사이토카인 측정은 검사의 검출 한계 이하이거나 발열 시점과 일치하지 않아 한계가 있다
+앞서 본 pyrogenic cytokine(IL-1, IL-6 등)을 측정해보면 되지 않겠냐고 생각할 수 있지만, 랩으로 측정하는 데 한계가 있어 별로 도움이 되지 않는다
+- CRP (C-reactive protein) & ESR (erythrocyte sedimentation rate) : These markers of inflammatory processes are particularly helpful in detecting occult disease
+CRP와 ESR은 염증 과정의 marker로, 숨어 있는 질환(occult disease)을 찾는 데 특히 도움이 된다.
+Disease Categories That Present with Fever as a Cardinal Sign (발열이 주 증상인 질환군)
+- Infectious diseases (감염 질환)
+- Autoimmune and noninfectious inflammatory disorders (자가면역·비감염성 염증 질환)
+- Cancer (암)
+- Medication related (e.g., vaccines, drug fever) (약물 관련 - 백신, 약물열)
+- Endocrine disorders (e.g., hyperthyroidism) (내분비 질환 - 갑상선기능항진증)
+- Intrinsic hypothalamic malfunction (시상하부 자체의 기능 이상)
+특히 소아과 아이들처럼 백신 접종 후 열이 나는 경우, 약제 부작용에 의해 열이 나는 경우가 있다 Intrinsic hypothalamic malfunction은 체온 조절 중추인 시상하부에 문제가 생겨 열이 나는 경우이다
+3) Fever in patients receiving anticytokine therapy
+- Patients receiving long-term treatment with anticytokine-based regimens are at increased risk of infection because of lowered host defenses.
+· latent Mycobacterium tuberculosis infection can disseminate in patients receiving anti-TNF therapy (in Crohn, RA, psoriasis)
+· blocking of cytokine activity has the distinct clinical draw back of lowering the level of host defenses against both routine bacterial and opportunistic infections such as M. tuberculosis and fungal infections
+Anticytokine 치료를 장기간 받는 환자는 숙주 방어 능력이 떨어져 감염 위험이 증가한다. Crohn병, RA, 건선 등에서 anti-TNF 치료를 받는 환자는 잠복결핵이 파종될 수 있고, 일반 세균 감염뿐 아니라 결핵·진균 같은 기회감염에 대한 방어도 떨어진다.
+그래서 Anticytokine 치료를 받는 환자에서 열이 났을 때 주의해야 한다.
+- The febrile response is also blunted in patients receiving chronic glucocorticoid therapy or anti-inflammatory agents such as nonsteroidal anti-inflammatory drugs (NSAIDs)
+스테로이드를 장기 복용하거나 NSAIDs 같은 소염제를 쓰는 환자는 발열 반응 자체가 둔해진다.
+종양내과 환자들이나 IBD, RA 같은 rheumatologic disease 환자는 스테로이드를 많이 사용하고, 통증 때문에 NSAIDs를 쓰는 환자도 있다 이런 환자에서는 fever 자체가 masking될 수 있다 → infection이 있음에도 불구하고 열이 안 날 수 있고 그래서 주의해야 한다
+Ⅱ. Neoplastic fever
+1. Definition
+- fever caused by cancer itself
+- neoplastic fever is a diagnosis of exclusion 26Pま
+종양열 = 다른 원인이 아니라 암 그 자체에 의해 발생하는 열. 종양열을 확진할 수 있는 검사가 따로 없기 때문에, 감염 등 다른 원인을 모두 배제한 뒤에야 진단할 수 있는 배제 진단이다.
+Neoplastic fever는 exclusion diagnosis, 배제 진단이라는 게 가장 중요하다 이거 제외하고 저거 제외하고 다 제외하고나서 남은 게 neoplastic fever라고 정의해 볼 수 있다
+- 불명열(FUO, Fever of Unknown Origin)의 주요 비감염성 원인 중 하나
+지난 20년간 대규모 연구를 모은 FUO 원인: Infection, Noninfectious inflammatory disease, Malignancy, Miscellaneous, No diagnosis
+→ Malignancy 비율(median): Western Europe 11%, Other European & Turkey 14%, Middle East 7%, Asia 13%
+러프하게 FUO의 한 10~15% 정도는 malignancy와 관련이 있다고 알고 있으면 될 것 같다
+2. Clinical significance & manifestations
+1) Clinical significance
+- 진단 지연 시 불필요한 광범위 항생제 장기 투여 및 입원기간 연장 초래
+- 종양의 활성도, 재발 또는 진행을 시사하는 초기 징후일 수 있음
+진단이 지연되면 불필요한 광범위 항생제를 오랫동안 사용해야 하고, 어쨌든 열이 나니까 환자를 퇴원시킬 수 없어 입원 기간이 연장된다 → 여러 가지 불필요한 자원이 사용될 수 있다
+열 자체가 종양이 다시 활성화되었거나 재발 및 진행하고 있다는 신호일 수 있다
+예) 환자가 처음에 malignancy 진단 전에 열로 와서 원인을 찾았더니 암이 진단되었다. 암 치료를 잘해서 열이 호전되었고 외래 f/u 중인데 다시 열이 발생했다면, 이 열은 infection이 아니고 neoplastic fever로서 병의 재발을 시사하는 징후일 수 있다
+2) Clinical manifestations
+- characterized by a sensation of warmth and sweating, but manifests with less chills than other types of fever
+- Tachycardia and mental changes are lacking or mild
+- less responsive to acetylsalicylic acid and acetaminophen, but exhibits a more dramatic response to nonsteroidal antiinflammatory drugs
+종양열은 열감과 땀이 특징이고 다른 열에 비해 오한이 적다. 빈맥이나 의식 변화는 없거나 경미하다. Aspirin, acetaminophen에는 반응이 적지만 NSAIDs에는 극적으로 반응한다
+다른 열과 다르게 neoplastic fever 환자는 그렇게 힘들어하지 않는다 "좀 열이 있는 것 같아요, 열감이 있는 것 같아요, 조금씩 식은땀도 나는 것 같아요" 정도로 이야기하고, 열이 나는 온도에 비해서 그닥 힘들어하지 않는다
+3. Infectious fever versus neoplastic fever 26Pま
+구분 항목
+감염성 발열 (Infectious Fever)
+종양성 발열 (Neoplastic Fever)
+발열패턴
+Spiking fever with chills, warmth, and periodic sweating
+sensation of warmth and sweating with less chills
+전신상태
+Tachycardia, hypotension, occasionally mental change
+Tachycardia and mental changes are lacking or mild.
+혈액·염증 표지자
+Leukocytosis (lt. shift, toxic granule) or leukopenia, Procalcitonin 현저히 상승
+ESR·CRP·Ferritin 상승하나, Procalcitonin은 정상이거나 경미하게 상승
+항생제 반응
+적절한 경험적·표적 항생제 투여 후 48~72시간 내 해열
+광범위 항생제 투여에도 발열 지속 (배양 검사 음성)
+해열제 (NSAIDs) 반응
+아세트아미노펜이나 NSAIDs에 일시적·부분적 해열 반응
+Naproxen 등 NSAIDs 투여 시 빠르고 극적인 해열 반응 (Naproxen test)
+- 발열 패턴: 감염은 대개 chills를 동반한 spiking fever, 열감을 크게 호소하고 주기적으로 땀이 나기도 한다. 종양성 발열은 warmth sensation만 호소하는 경우가 많고 chills는 그닥 없다
+- 전신 상태: 감염은 진행되면 septic condition으로 빠지기 때문에 tachycardia, 혈압 저하, mental change가 생길 수 있다. 종양성 발열에서는 이런 전신 증상이 흔하지 않다
+- 혈액 검사: 감염성 발열은 left shift, toxic granule 같은 leukocytosis 또는 leukopenia가 있을 수 있고 procalcitonin라는 infection marker가 현저히 상승한다. 종양성 발열에서는 ESR, CRP, ferritin은 inflammatory marker이기 때문에 상승하지만, infection marker로서 좀 더 specific한 procalcitonin은 크게 올라가지 않는다
+- 항생제: 감염은 적절한 항생제를 썼다면 대개 2~3일 내에 해열되지만, 종양성 발열은 항생제로 해열되지 않는다
+- 해열제: 감염성 발열은 acetaminophen이나 NSAIDs로 일시적으로 해열되지만 다시 열이 날 수 있다. 종양성 발열은 naproxen 같은 NSAIDs에 빠르고 극적으로 해열된다
+4. Differential diagnosis for fever in cancer patients
+Causes
+Examples
+Infections 26Pま
+Bacterial, viral, fungal, and parasitic
+Neoplastic origin
+Renal carcinoma, acute leukemias, Hodgkin’s lymphoma, and others
+Chemotherapy-induced
+Bleomycin, daunorubicin, cisplatin, asparaginase, and interferons
+Blood transfusion reaction
+Drug reaction
+Drug fever
+Central nervous system metastasis
+Hypothalamic involvement, meningeal leukemia, and meningeal carcinomatosis
+Radiation-induced
+Radiation pneumonitis and radiation pericarditis
+Adrenal crisis
+Steroid-induced adrenal insufficiency
+26) 모든 항목 언급하셨습니다
+Bacteria, virus, fungus, parasite 등 감염이 있는지가 가장 중요하다
+Chemotherapy-induced: interferon, bleomycin, daunorubicin, cisplatin 같은 항암제를 썼을 때 열이 날 수 있고, 최근에는 유방암에서 사용하는 HER2 타겟 약제 같은 약들도 열이 발생할 수 있다 그래서 항암할 때 미리 해열제를 처방하기도 한다
+Drug reaction : 항생제나 다른 약제를 썼을 때의 drug fever
+Adrenal crisis: 구토를 많이 유발하는 항암제(highly emetogenic)를 투여할 때 구토를 경감시키는 약제를 전처치로 쓰는데, 여기에 스테로이드도 같이 쓴다. 3주에 한 번씩 고용량 스테로이드를 사용하게 되면 adrenal insufficiency가 올 수 있고, 이 상황에서 컨디션이 안 좋아지면 adrenal crisis가 오면서 열이 발생할 수 있다
+5. Diagnostic criteria & Naproxen test
+1) Diagnostic criteria for neoplastic fever
+- I. Temperature over 37.8°C at least once each day
+- II. Duration of fever over 2 weeks
+- III. Lack of evidence of infection on
+· A. Physical examination
+· B. Laboratory examinations, e.g., sputum smears or cultures, cultures of blood, urine, stool, bone marrow, spinal fluid, pleural fluid, and discharge from local lesions
+· C. Imaging studies, e.g., chest radiograph and computed tomographic scans of the head, abdomen, and pelvis
+- IV. Absence of allergic mechanisms, e.g., drug allergy, transfusion reaction, and radiation or chemotherapeutic drug reaction
+- V. Lack of response of fever to an empiric, adequate antibiotic therapy for at least 7 days
+- VI. Prompt, complete lysis of fever by the naproxen test with sustained normal temperature while receiving naproxen
+① 하루 한 번 이상 37.8°C 초과
+② 2주 이상 지속
+③ 신체검사·검사실(각종 배양)·영상검사에서 감염 근거 없음 배제진단
+④ 알레르기 기전(약물·수혈·방사선/항암제 반응) 없음
+⑤ 적절한 경험적 항생제를 7일 이상 써도 열이 안 떨어짐
+⑥ Naproxen test에서 빠르고 완전한 해열 + 복용 중 정상 체온 유지
+Infection의 evidence는 physical exam에서도 확인해야 하고, laboratory examination에서 CBC뿐 아니라 blood culture, urine culture, 그리고 환자가 도관(배액관)을 가지고 있다면 그 부위의 culture를 했을 때 균이 동정되지 않아야 한다. Imaging study로 X-ray부터 시작해서 CT까지 했는데도 특별한 infection focus가 관찰되지 않을 때 infection의 evidence가 없다고 이야기할 수 있다
+2) Naproxen test 26Pま
+- 250mg naproxen per oral twice daily
+- In patients with neoplastic fever, the fever lysis was complete within 24h, and the afebrile state was sustained as long as the patients were maintained on naproxen.
+- defervescence was followed by profuse diaphoresis for a few hours, and then an obvious symptomatic improvement, which was apparent within 24h.
+- side effects : gastritis, gastrointestinal bleeding, especially in the thrombocytopenic patient
+- relative contraindication ; significant cardiac, renal, and hepatic dysfunction
+Naproxen 250mg을 하루 2번 경구 투여한다. 종양열이면 24시간 이내에 드라마틱하게 열이 완전히 떨어지고, naproxen을 복용하는 동안 정상 체온이 유지된다. 해열되면서 몇 시간 동안 땀을 많이 흘린 뒤(diaphoresis) 24시간 안에 열 때문에 있던 증상들이 뚜렷하게 좋아진다.
+부작용: 위염, 위장관 출혈 — 특히 혈소판감소증 환자에서 주의
+상대적 금기: 심한 심장·신장·간 기능 장애
+NSAIDs는 renal function, cardiac function, liver function에 영향을 주기 때문에 이런 dysfunction이 있는 환자에서는 상대적 금기
+6. Pathophysiology of neoplastic fever
+- major pyrogenic cytokines released by cancer cells include interleukin (IL)-1, IL-6, tumor necrosis factor (TNF)-α, and interferon → PGE2 induction → raise the hypothalamic set point
+· In RCC, increased IL-6 have been associated with an increased incidence of neoplastic fever and also with advanced stage, poor performance status, and decreased responsiveness to immunotherapy
+· In lymphomas, high levels of IL-6 and IL-10 have been observed, and the presence of B-symptoms correlates with serum levels of IL-6
+- Tumor necrosis is other mechanism for neoplastic fever
+종양열도 기본 기전은 앞의 감염성 발열과 같다
+pyrogenic cytokine → PGE2 → hypothalamic set point ↑.
+차이는 사이토카인을 분비하는 주체가 암세포
+- RCC: IL-6 증가 → 종양열 빈도 증가, 진행된 병기, 나쁜 수행 능력(performance status), 면역치료 반응 저하와 연관
+- Lymphoma: IL-6, IL-10이 높음, B symptom(발열·야간발한·체중감소) 유무가 혈청 IL-6 수치와 상관
+- Tumor necrosis(종양 괴사)도 종양열의 또 다른 기전
+앞에서는 macrophage나 endothelial cell에서 pyrogenic cytokine이 분비된다고 했는데, 여기서는 cancer cell에 의해 분비된다
+Lymphoma에서 발생하는 B symptom이 IL-6와 관련이 있다
+Tumor necrosis: 암이 빠르게 progression하면 가운데 중앙 부분은 necrosis가 일어나게 되고, 이런 tumor necrosis가 있으면 열이 발생한다. bone metastasis나 bone marrow metastasis가 있으면 그 안에서 necrosis가 일어나 열이 발생한다고 알려져 있다
+7. Cancers most associated with neoplastic fever
+- Hematologic malignancies
+· Castleman’s disease
+· HL, NHL B symptom
+· AML
+· Hairy cell leukemia
+· Blast crisis of CML
+· Multiple myeloma
+- Solid tumors
+· RCC
+· HCC
+· Glioblastoma multiforme brain tumor
+· Ovarian cancer
+· Atrial myxoma
+Neoplasms causing FUO
+- Hematologic malignancies: Amyloidosis, angioimmunoblastic lymphoma, Castleman’s disease, hemophagocytic syndrome (HLH), Hodgkin’s disease, hypereosinophilic syndrome, leukemia, lymphomatoid granulomatosis, malignant histiocytosis, multiple myeloma, myelodysplastic syndrome, myelofibrosis, non-Hodgkin’s lymphoma, plasmacytoma, systemic mastocytosis, vaso-occlusive crisis in sickle cell disease
+- Solid tumors: Most solid tumors and metastases can cause fever. Those most common causing FUO are breast, colon, hepatocellular, lung, pancreatic, and renal cell carcinomas.
+- Benign tumors: Angiomyolipoma, cavernous hemangioma of the liver, craniopharyngioma, necrosis of dermoid tumor in Gardner’s syndrome, tumoral calcinosis
+hematologic malignancy는 거의 대부분 다 있다
+Amyloidosis는 multiple myeloma 배울 때 monoclonal gammopathy로 배웠던 같은 부류의 질환이다. 그 외 Castleman’s disease, MDS, myelofibrosis, Hodgkin lymphoma 등이 있을 수 있다
+Hypereosinophilic syndrome: eosinophil이 비정상적으로 올라가 있으면서 열이 있고 rash도 있을 수 있는 질환이다
+Solid tumor는 대부분의 solid tumor에서, 특히 metastasis가 이루어지는 모든 암에서 발생할 수 있다. Breast, colon, hepatocellular, lung, pancreas, renal cell carcinoma 등 대부분이 다 올 수 있다
+1) Castleman’s disease
+- rare lymphoproliferative disorder can be localized or multicentric
+- there can be hyperactivation of the immune system, hypersecretion of cytokines and proliferation of B and T cells
+- IL-6 is the most commonly elevated cytokine and is pivotal to the pathophysiology of Castleman’s disease
+림프증식성 질환으로, 한 부위에 국한(localized, unicentric)되거나 여러 부위(multicentric)를 침범한다. 면역계의 과활성화, 사이토카인 과분비, B·T 세포 증식이 일어나며, IL-6가 가장 흔히 상승하는 사이토카인으로 병태생리의 핵심이다.
+결국 IL-6가 pyrogenic cytokine이기 때문에 이것 때문에 열과 연결할 수 있다
+2) Lymphoma
+- High levels of IL-6 and IL-10 have been observed in lymphomas,
+- the presence of B symptoms correlates with serum levels of IL-6
+림프종에서는 IL-6, IL-10이 높고, B symptom의 유무는 혈청 IL-6 수치와 상관관계가 있다.
+3) HLH (hemophagocytic lymphohistiocytosis)
+- Rare severe inflammatory disease characterized by high fevers and pancytopenia
+- Other features include lymphadenopathy, hepatosplenomegaly, rash and neurological symptoms.
+- Evidence of hemophagocytosis (histiocytes eating other blood cells) is found on bone marrow or lymph node biopsy
+- Can be inherited or associated with infection, rheumatological disorders or malignancy, particularly T- or NK-cell leukemias and lymphomas
+- Genetic defects of cytotoxicity and/or acquired absence of NK-cell function leads to immune activation and inflammatory cytokine production
+HLH = 드물지만 심한 염증성 질환으로, 고열과 범혈구감소증이 특징이다. 림프절병증, 간비종대, 발진, 신경학적 증상도 동반될 수 있다.
+진단: 골수나 림프절 조직검사에서 hemophagocytosis(조직구가 다른 혈구를 잡아먹는 것)를 확인
+원인: 유전성(primary) 또는 감염, 류마티스 질환, 악성종양(특히 T·NK cell 백혈병/림프종)과 관련된 이차성(secondary)
+기전: 세포독성의 유전적 결함 또는 후천적인 NK cell 기능 소실 → 면역 활성화와 염증성 사이토카인 과다 생성
+정확하게 진단하려면 말 그대로 hemophagocytosis를 확인하는 게 가장 중요하다 26Pま Bone marrow나 lymph node biopsy, 혹은 splenomegaly가 있을 때 spleen이나 liver에서 조직검사를 해서 hemophagocytosis를 확인하면 분명하게 HLH를 진단할 수 있다
+그런데 hemophagocytosis를 증명하기가 쉽지 않아서, 실질적으로는 환자가 되게 안 좋아지는 코스로 간다 → severe한 질병 경과를 겪는 질환이다
+Inherited하게 발생할 수도 있지만 대개는 infection이 심한 경우, rheumatologic disease나 malignancy가 있는 경우에 2차적으로 발생한다. 2차적으로 발생했다면 원인에 대한 치료를 하고, inherited하게 발생했다면 HLH 자체에 대한 치료를 시행한다
+예전에 비해 지금은 조금 더 유심히 관찰하기 때문에 더 잘 발견되지 않나 싶기도 하다. 대개 감염내과로 오거나 종양내과로 온다
+8. Treatment
+- Cancer treatment
+- Symptomatic treatment
+· NSAIDs (naproxen, indomethacin, ibuprofen) and other anti-inflammatory agents can be an effective tool for symptom palliation
+· Steroids such as dexamethasone inhibit a variety of cytokines, including IL-2, IL-4, IL-6, IL-10, IL-12, interferon (IFN) γ and TNFα.
+근본 치료는 원인인 암을 치료하는 것이다. 증상 완화를 위해 NSAIDs(naproxen, indomethacin, ibuprofen)나 다양한 사이토카인을 억제하는 스테로이드(dexamethasone)를 사용할 수 있다.
+Cancer가 유발한 열이기 때문에 cancer 자체를 치료해야 한다.
+환자가 그렇게 힘들어하지는 않지만 어쨌든 열이 계속 있으면 symptomatic treatment를 하게 된다
+Ⅲ. Neutropenic fever (febrile neutropenia)
+Neoplastic fever는 주로 terminal stage 때 많이 오게 되고, 사실 종양내과에서 가장 많이 보게 되는 건 neutropenic fever이다
+1. Definition 26Pま
+- >38.3 °C or ≥38.0°C over 1h and ANC < 500 cells/µL (0.5 × 10⁹/L), or <1,000 cells/µL expected to drop below 500 cells/µL within 48 hours
+발열 기준: 1회 측정 시 38.3°C 초과, 또는 38.0°C 이상이 1시간 이상 지속
+호중구 기준: ANC(absolute neutrophil count) < 500/µL, 또는 현재 < 1,000/µL이면서 48시간 내 500/µL 미만으로 떨어질 것으로 예상되는 경우
+→ 두 가지(발열 AND 호중구감소)를 모두 만족해야 한다.
+- Common complication of intensive chemotherapy regimens
+강도 높은 항암치료 후의 흔한 합병증이다.
+예를 들면 leukemia 환자에서 chemotherapy를 하거나, DLBCL에서 R-CHOP을 하는 등 cytotoxic chemotherapy를 하고 나면 백혈구가 떨어지게 된다
+Tumor cell이 빠르게 증식할수록 chemo에 더 잘 반응하기 때문에 cytotoxic chemotherapy는 cell proliferation이 빠른 세포를 타겟하는 것이 원칙이다
+그런데 우리 몸에는 정상적으로도 빨리 자라는 세포들이 있다 → 골수 내 세포 (백혈구·적혈구·혈소판이 정상적으로 turnover), 생식세포, 땀샘에 있는 세포, 상피세포 등의 세포도 Cytotoxic drug이 타겟으로 하기 때문에 골수의 WBC, RBC, platelet이 다 떨어지게 되고, 일정 기간 떨어지면 neutropenia가 발생하며 이때 열이 나면 neutropenic fever가 된다
+- It also occurs in chemo-naive patients with bone marrow failure in acute leukemias or metastatic tumors to BM
+항암치료를 받지 않은 환자에서도, 급성 백혈병이나 골수로 전이된 종양 때문에 골수 부전이 있으면 생길 수 있다.
+Acute leukemia에서 비정상적인 세포가 증가하면 나머지 정상 세포들이 떨어지게 되고, gastric cancer나 lung cancer 등이 아주 심하게 진행되어 bone marrow까지 metastasis가 되면 bone marrow failure처럼 neutrophil, 백혈구 다 떨어지게 된다. 이런 경우에도 ANC 500개 미만으로 떨어지면서 열이 나면 neutropenic fever라고 진단할 수 있다
+- Growth factors such as granulocyte colony-stimulating factor (G-CSF) and granulocyte–macrophage colony-stimulating factor (GM-CSF) are used routinely to lessen the duration of neutropenic fever
+G-CSF, GM-CSF 같은 성장인자는 호중구 생성을 촉진하여 neutropenic fever의 기간을 줄이기 위해 일상적으로 사용된다.
+G-CSF를 사용하면 neutropenic fever의 duration을 짧게 해주고, 미리 prophylactic하게 사용하면 neutropenia가 일어나는 것을 막아줄 수 있다 — 이 정도만 알고 있으면 될 것 같다 26Pま
+2. Case 26Pま
+- 46/F,
+- C/C 내원 2일전부터 전신 위약감과 함께 양쪽 다리 저림, 설사, 그리고 1일전부터 발생한 38도 이상의 열
+- P/Hx. 일주일 전 자궁경부암으로 항암치료 시행
+위 주소로 응급실에 내원 일주일 전 자궁경부암으로 pembrolizumab + paclitaxel + carboplatin + bevacizumab(아바스틴)으로 항암치료를 시행했고, 일주일 만에 응급실로 왔다
+History: 열이 있는 환자에서 어떻게 본다고 했는지 떠올리기
+환자 history 확인 → 이 환자는 다른 데 가지 않고 집에 있었는지, 어디 다른 데 갔는지, 안 먹던 음식을 먹었는지 등을 다 물어봐야 한다
+- P/Ex.
+· Central line (chemoport or PICC (Peripherally Inserted Central Catheter)) 유무
+· Other catheter 유무 : pleural cath., PTGBD or PTBD, PCN, foley cath., ascites cath.
+Physical exam에서는 감염 focus가 될 수 있는 중심정맥관과 각종 카테터가 있는지 반드시 확인한다.
+- Chemoport: 피하에 매립하는 중심정맥 포트(port-a-cath)
+- PICC: 팔의 말초정맥으로 삽입하여 중심정맥까지 넣은 카테터
+- Pleural cath.: 흉수 배액관
+흉수가 많은 경우 계속 입원할 수 없으니 이걸 가지고 퇴원하는 경우가 있다
+- PTGBD / PTBD: 경피경간 담낭 배액술 / 경피경간 담도 배액술
+담낭 염증이 있는 고령 환자에서 cholecystectomy를 하지 않고 염증을 줄이기 위해 경피적으로 GB를 배액하는 것이 PTGBD
+- PCN: 경피적 신루설치술(percutaneous nephrostomy)
+Ureter나 bladder가 막혀 hydronephrosis가 있는 경우 신장에서 바로 소변을 배출할 수 있게
+- Foley cath.: 유치 도뇨관
+- Ascites cath.: 복수 배액관
+복수를 날마다 빼러 오기 힘들기 때문에 배액관을 가지고 있는 경우
+(왼쪽) Chemoport: 쇄골하정맥을 통해 상대정맥까지 카테터를 넣고 포트는 피하에 삽입 → 바늘로 포트를 찔러(needling) 약물 주입 / (오른쪽) PICC: 팔 정맥으로 넣은 중심정맥관, 피부 밖으로 관이 나와 있음
+종양내과 환자는 혈관이 별로 좋지 않다 때로는 1주·4주마다 IV를 잡아야 하는데 혈관이 약하면 extravasation으로 문제가 생길 수 있어서 중심정맥을 잡는다
+Chemoport: subclavian vein으로 통하게 해서 port를 피하에 삽입한다. 피부로 덮여 있고, 환자가 오면 라인 잡는 것처럼 port에 needling을 해서 약물을 주입한다. 피부로 덮여 있기 때문에 씻는 데 별 문제가 없다. 다만 때때로 port 부위에 infection이 생기는 경우도 있다
+PICC: 똑같이 중심정맥으로 연결되는데 팔에서 들어가고, 피부 밖으로 관이 나와 있다 환자가 이걸 계속 가지고 있어야 하니까 infection focus가 될 수 있다
+- Lab. Finding
+· CBC 1350/7.4/99K, (Neutrophil count : 390/µL)
+· ESR/CRP 34mm/hr (0~20), 8.99mg/dL (0~0.3)
+· Procalcitonin 0.20 ng/ml (0~0.5)
+· Urine analysis
+· Blood culture
+CBC: WBC 1,350/µL, Hb 7.4 g/dL, PLT 99,000/µL → 범혈구감소증, ANC 390/µL(< 500) + 38°C 이상 발열 → neutropenic fever
+ESR·CRP 상승, procalcitonin은 정상 범위
+항암 후 cytotoxic chemotherapy에 의한 pancytopenia(chemotherapy-induced pancytopenia)가 일어났고, ANC가 390개밖에 안 되어 500개 미만이면서 38도 이상의 열이 발생했기 때문에 neutropenic fever라고 말할 수 있다. ESR은 34로 약간 증가, CRP도 올라가 있었지만 procalcitonin은 normal range였다
+Chemoport도 있었기 때문에 urine analysis, blood culture를 시행했다. 실제로 UA에서 특별한 이상 소견이 없었고 blood culture에서도 특별한 균이 동정되지 않았다 하지만 blood culture는 결과가 나오기까지 5일 동안 키워야 하기 때문에, neutropenic fever가 오면 결과를 기다리지 않고 바로 치료가 들어가야 한다
+- Imaging test
+X-ray를 비롯해 필요하면 CT까지 하겠지만, 이 환자는 호흡기 증상도 없어 X-ray를 했는데 pneumonia를 의심할 만한 소견이 없었다
+- Treatment
+· Empirical antibiotics
+· G-CSF
+Neutropenic fever가 오면 처음에 바로 empirical antibiotics를 사용하고, neutropenia가 있으므로 G-CSF를 투여해 neutropenic fever의 기간을 감소시킬 수 있다
+Empirical antibiotics 선택: 이 환자는 infection focus가 확인되지 않았지만, 암 환자는 병원을 자주 왔다 갔다 하기 때문에 hospital-acquired infection을 고려해서 Pseudomonas를 타깃하는 항생제를 사용해야 한다. 이 환자는 Pseudomonas를 커버하는 piperacillin-tazobactam을 사용했고, 해열되고 백혈구가 올라갔으며, 최종적으로 blood culture도 음성으로 나왔다.
+<기출문제> 26년도 감염학 김다영P
+18
+8세 여성이 패혈성 쇼크로 중환자실에 입원 중이다. 광범위 항생제를 투여받고 있으며, 입원 7일째부터 항생제와 무관하게 38.3℃ 이상의 발열이 지속되고 있다. 활력징후는 혈압 110/70 mmHg, 맥박수 72/min, 호흡수 16/min, 체온 38.8℃이다. 혈얙배양검사는 음성이다. 투여 중인 약물에 의한 drug fever를 의심할 때, 이에 대한 설명으로 옳지 않은 것은?
+① Drug fever를 잘 유발하는 대표적인 항생제는 베타락탐계열 항생제이다.
+② 체온은 일주기 변화가 있다.
+③ Drug fever는 대부분 heart rate 상승과 급격한 hypotension을 잘 동반한다.
+④ 체온 조절 중추는 뇌의 시상하부이다.
+⑤ 발열은 설정점(set point)의 증가가 동반된다.
+답: ③
+2025년도에 출제된 문제와 선지 자체는 동일하며, 문제 발문에 case 상황이 추가되었습니다. 결론적으로 문제가 물어보는 바는 크게 다르지 않습니다.
+① Drug fever를 일으키는 원인 약물 중 하나가 항생제입니다. 그 중에서도 베타락탐계열 항생제가 대표적이고 흔한 예입니다. (𝛽-Lactams //ex. penicillin, cephalosporin, carbapenem..)
+②체온은 아침(새벽)에는 떨어졌다가, 오후(밤)에는 올라가는 일주기성을 갖습니다.
+③Drug fever의 중요한 임상적 특징 중 하나는 relative bradycardia이며, 급성 알레르기 반응이 아닌 이상 대개 급격한 저혈압을 동반하지 않고 활력 징후가 안정적인 편입니다. 따라서 ‘heart rate의 상승과 급격한 hypotension’을 동반하는 경우는 드뭅니다.
+④ 체온 조절 중추는 뇌의 시상하부 preoptic area입니다. hypothalamus에서 heat loss mechanism을 통해 체온을 유지합니다.
+⑤fever는 hypothalamic set point의 상향 조정이 기본적인 개념, 기전입니다.
+여러 이론이 조금씩 섞여서 출제된 문제라 해당 학습부에서 관련된 이론 부분만 잘라 붙여둡니다.
+1. 정의 ★25Pま★26Pま
+1) Fever(발열)
+- 생물/무생물의 외부 공격 인자에 대한 생체방어기전 ; 면역이 작동하고 있다는 기준이 됨
+- Heat loss 보다는 heat production의 문제→heat loss, heat production의 균형 통해 체온 유지
+- Hypothalamic set point의 증가 25ま
+- Core temperature (심부체온-정상 ; 36.5~37.5℃)의 상승 ; 발열의 기준
+: Core-Brain, Thoracic viscera, Arterial&Central venous blood//Shell-Skin Subcutaneous fat
+ex) 세균 및 toxin 침입 시 몸이 위기상황이라고 느끼고 hypothalamic set point를 39도로 올림.
+나는 정상체온인데도 몸이 여전히 너무 춥다고 느끼면서, 열을 발산하기 위해 몸을 굉장히 떨게됨.
+따라서 열과 오한이 같이 발생하게 됨.
+2) Hyperthermia, heat stroke (고체온, 이상고온)
+- 체온조절 항상성이 깨진 상태
+- Heat loss가 적절히 이루어지지 않아 발생
+- Hypothalamic set point는 변화 없음
+외부(exogenous)에서 열이 과하게 오거나 endogenous하게 열 생성 -> 체온 상승
+- Pyrogenic molecules에 의한 것이 아님 → 해열제에 반응하지 않음
+물리적으로 체온 낮춰줄 수밖에 없음
+예시) 여름에 뙤약볕 운동장에서 심하게 운동 → 탈진, 경련, heat stroke(열사병)
+Ex)
+환경노출 : heat cramps, heat exhaustion, heat stroke
+대사질병 : hyperthyroidism ← endogenous하게 열이 생성되는 대표적인 예 (Na, K ch 개수 및 활성 증가시킴. 따라서 열 에너지가 증가하는 현상)
+약리적 요인 : anticholinergic or neuroleptic drug, TCA, succinylcholine, halothane
+→ heat loss를 줄이고 heat production이 일어나게 하는 약제
+pf) Fever과 Hyperthermia를 구분해서 알아야 한다. 26Pま
+2. 체온조절 기전
+- Thermoregulatory center : anterior hypothalamus 25ま
+- heat production form tissue (특히 liver, muscle) <-> heat loss mechanism
+정상: 37℃의 체온을 유지하는데 필요한 양보다 더 많은 에너지 대사가 간, 근육에서 이루어짐
+-> hypothalamus에서 heat loss mechanism -> 체온 유지
+26초) 교수님께서 언급하신 부분 형광펜 쳤습니다. 유형만 구분하시고 바로 넘어가셨습니다.
+- Drug Fever도 relative bradycardia를 유발23,25Pま
+열이 난다고 해서 다 감염병은 아니다
+대표적인 것이
+Infectious causes에서는
+Salmonella typhi (Typhoid fever)
+Noninfectious causes에서는
+Drug fever
+; 환자에서 eosinophil도 올라가 있고, rash가 있는, drug에 의한 side effect일 가능성이 높은 현상을 보이는 경우 多
+→약을 끊게 되면 발열 사라짐
+CNS lesions (infarction, hemorrhage),
+뇌 기저 병변 때문에 열 날 수 있음
+blood가 흡수되면서 나는 hemorrhage reabsorption fever
+Malignant lymphoma
+7. Drug Fever 23Pま ★25Pま25ま★26Pま
+(1) 임상 양상
+prolonged, any pattern(다양한 패턴으로 나타날 수 있음) -> diurnal variation이 적음
+pf) 비교적 꾸준하게 열이 유지됨
+relative bradycardia 나타남 25Pま
+heart rate 상승 없음
+hypotension 적음 25ま(hypotention은 잘 안 온다)
+→ 이러한 특성들로 인해 환자 컨디션이 stable하다 (본인이 열이 나는지 모를 때도 많음)
+eosinophilia (호산구 증가증) (1/5 patients), rash (동반될 수도 안될 수도 있음)
+발생시기 : 원인 약제 투약 1-3주 후
+해열시기 : 원인 약제 중단 후 2-3일이면 해열됨 (해열제로는 해열이 안됨)
+(2) 원인약제 – 23) 모든 약이 원인이 될 수 있음
+항생제 (𝛽-Lactams 25ま26Pま ->흔함 ex. penicillin, cephalosporin, carbapenem..)
+Cardiovascular drugs – quinidine
+Antineoplastic drug
+- CNS drugs - phenytoin
+이전 해설 참고) 김다영 교수님 별표 파트/과거부터 Pま/이전 김동민 교수님 출제 문제와 유사합니다.
+① 불명열의 정의는 38.3°C 이상의 발열이므로 옳은 선지입니다.
+② 병원성 불명열의 원인에는 septic thrombophlebitis, sinusitis, C. difficile colitis, drug fever가 있습니다. 따라서 원인이 될 수 없다는 말은 틀린 설명입니다.
+③ 위 해설과 마찬가지로, C. difficile colitis는 병원성 불명열의 원인이 될 수 있습니다.
+④ 병원성 불명열의 정의에 ‘3일 이상의 검사에도 원인이 밝혀지지 않았을 때’가 있습니다.
+⑤ 병원성 불명열은 입원 후 48~72시간 후에 발생하는 열 (입원 직후 발생한 열은 병원성 불명열이 아님)을 의미합니다.
+4. 원인 불명의 열 (Fever of Unknown origin, FUO)의 정의
+1) Petersdorf and Beeson (1961)
+38.3℃ (101℃) 이상의 발열
+3주 이상 지속되는 발열
+1주간 입원하여 검사하였음에도 진단을 내릴 수 없는 경우
+2) Durack and Street (1991)
+30년동안 진단도구가 발전해 기존 일주일의 입원기간에 비해 기간 단축 & 외래에서도 충분한 평가가 가능해짐 -> 3일간 입원 혹은 3회의 외래 방문 평가기간 제시
+카테고리 세분화
+1) Classic FUO (고전적 불명열)
+2) Nosocomial FUO (병원성 불명열)
+3) Neutropenic FUO (호중구감소에 동반된 불명열)
+4) HIV-associated FUO (HIV 감염 관련 불명열)
+3) Fever Unknown Origin
+Prolonged febrile illnesses without an established etiology despite intensive evaluation and diagnostic testing
+4) Harrison's 22th ed. 23Pま★25Pま★26Pま
+- Fever ≥ 38.3°C인 발열이 2회 이상, 3주 이상 지속
+면역저하 상태(immunocompromised state)가 아닌 환자
+적절한 평가(history taking, physical examination, obligatory investigation) 했음에도 진단불명
+→ 3주 기준을 둔 이유 : 일반적인 viral infection등은 3주 내에 자연호전되기에 이와같은 급성감염을 배제하기 위해서
+2) 원인
+① Classic FUO (고전적 불명열) (기본 불명열 정의와 동일)
+38.3℃(101℃) 이상의 발열
+3주 이상 지속
+3번의 외래 방문 or 3일간 입원으로도 원인이 밝혀지지 않았을 때
+원인 : infection, malignancy, inflammatory diseases, drug fever 등 다양
+② Nosocomial FUO (병원성 불명열) 23Pま ★25Pま25ま★26Pま
+: 병원 안에서 입원 중에 발생한 fever
+38.3℃ (101℃) 이상의 발열
+- 입원 후 48-72시간 후에 발생하는 열 → 입원하자마자 발생한 열은 nosocomial FUO 가 아님!
+3일 이상의 검사에도 원인이 밝혀지지 않았을 때
+원인
+• Septic thrombophlebitis : 병원 입원 중 IV 주사를 위해서 central/peripheral venous catheter
+장시간 거치 시 thrombus 잘 생길 수 있고, 그것으로 인한 염증.
+• sinusitis : 구강 식이가 불가능한 환자들이 Levin tube 삽입 상태에서 배농이 원활하지 않을 경우
+• Clostridium difficile colitis : 항생제 노출 후 발생하는 colitis
+• drug fever : 항생제뿐 아니라 모든 투약 가능 약물이 원인이 될 수 있음
+<18년도 9번>
+Nosocomial FUO에 대한 설명으로 옳지 않은 것은?
+① 2일간의 잠복기를 포함하여 3일 이상 입원
+② 입원당시 감염이나 잠복기 상태가 아니어야 함
+③ 병원에서 38.3℃이상의 발열이 증명
+④ 대표적인 원인 병원체는 Candida albicans
+⑤ 병원내에서 감염된 것으로 추청된다.
+답 : ④
+<2017년 기출>
+40. 다음중 Nosocomial FUO에 대한 설명으로 옳은 것은?
+가. 병원에서 38.3도 이상의 발열증명
+나. 입원 당시 감염, 잠복기에 있어서는 안됨
+다. 2일간의 잠복기간 포함, 3일 이상 입원
+라. 대표적인 것으로 Candida, Aspergillosis
+① 가,나,다 ② 가,다 ③ 나,라 ④ 라 ⑤ 가,나,다,라
+답 : ①
+<2014, 2013년 기출>
+다음중 Nosocomial FUO에 대한 설명으로 옳은 것은?
+가. 대표적인 원인균은 Candida, Aspergillosis이다.
+나. 병원에 입원해 있는 동안 발생한 발열이며, 퇴원 후 발생한 발열은 포함되지 않는다.
+다. 가장 흔한 원인은 감염, 암, 결체조직 질환이다.
+라. 흔한 원인 중 septic thrombophlebitis나 drug fever가 있다.
+① 가,나,다 ② 가,다 ③ 나,라 ④ 라 ⑤ 가,나,다,라
+23검) 답 : ④
+해설 : 나 – 과거 김동민 교수님 수업에 의하면 퇴원 후 발생한 발열도 포함됩니다.
+20
+55세 남성이 폐렴 의심 하에 응급실에 내원하였다. 활력징후는 혈압 82/54 mmHg, 맥박수 124/min, 호흡수 32/min, 체온 39.2°C이다. 혈액 검사에서 WBC 21,000mm³, Lactate 4.8mmol/L이었으며 의식 저하가 동반되어 패혈성 쇼크로 진단하였다. Sepsis 1-hour bundle에 포함되는 처치로 옳지 않은 것은?
+① 광범위 항생제를 투약한다.
+② serum lactate level을 측정한다.
+③ 항생제 투약 전 혈액배양검사를 시행한다.
+④ 혈압 저하 동반시 IV Crystalloid fluid(30ml/Kg)를 투약한다.
+⑤ 적절한 수액 처치에도 불구하고 목표혈압이 달성되지 않을 경우 IV hydrocortisone 200mg을 투약한다.
+답: ⑤
+2025년도에 출제된 문제와 선지 자체는 동일하며, 문제 발문에 case 상황이 추가되었습니다. 결론적으로 문제가 물어보는 바는 크게 다르지 않습니다.
+또한 2023년도 기출과 비슷한 내용이며, 이전에 다른 블록(외과총론)에서도 배운 내용이므로 참고하시면 좋을 것 같습니다.
+<1-Hour bundle>은 다음과 같습니다.
+1) serum lactate level 측정 (②번)
+2) 항생제 투약 전에 신속하게 blood culture (③번)
+3) broad spectrum antibiotics 추가 (①번)
+4) 혈압 떨어졌을 시 crystalloid 30 mL/kg 로딩 (④번)
+5) 혈압 유지 안 될 시 승압제(Vasopressors) 주입
+: ⑤ 승압제로 Hydrocortisone이 아니라, aldosterone을 사용해야 합니다.
+7. Sepsis management 23ま(1H bundle이 아닌것은?)
+1) Microbiologic culture
+- Sepsis 환자는 Bacteremia 동반 가능성 높음 pf) 쉽게 말하면 혈액에서 균이 돌고 있다는 이야기
+→ 항생제를 써버리면 균이 죽어 검출되지 않을 수 있음 (Vibrio등은 특히 항생제 한 번으로도 빠르게 사멸해 배양이 안될 수 있음)
+→ 반드시 항생제 투여 전에 Blood culture 필수!! 23,25Pま
+26초) 경험적 항생제를 쓰기 전부터 Blood cuture을 해야하는 것입니다. (균이 죽어서 검출 불가능한 방지.) 균의 종류를 파악해 그에 걸맞는 항생제를 쓰기 전에 cuture하자는 목적이 아니므로 헷갈리지 않으시기 바랍니다.
+2) IV antibiotics (within 1h)
+빠른 혈액배양 검사 시행 후 empirical broad spectrum 항생제를 내원 1시간 이내 정주
+감염의 원인이 될 수 있는 모든 병원체를 커버하는 broad-spectrum antibiotic 먼저 투약 → culture 결과에 따라 범위를 좁혀 step down.
+3) 필요시 source control
+abscess 같은 명확한 감염 source 존재 시 항생제 치료만으로 좋아지기 힘들다
+→ I & D, PCD insertion등의 Surgical intervention 반드시 필요
+Stone in Urinary tract (Obstructive UTI, Hydronephrosis) → PCN, Surgical intervention
+4) Fluid resuscitation 23Pま26Pま
+반드시 IV Crystalloid fluid 로 30mL/Kg 주입. within the first 3hrs
+이후에도 필요시 Balanced crystalloid or Saline로 균형 맞추기
+5) Inotropics
+shock에 빠졌을 때 필요한 경우 사용
+수액치료만으로 혈압 오르지 않을 때 사용
+수액에도 MAP ≥ 65 mmHg 유지 안 될 때 이를 목표로 Inotropics 사용
+Norepinephrine : first choice 23Pま26Pま
+vasopressin (up to 0.03 U/min), epinephrine
+: NE 최대용량으로 써도 좋아지지 않을 때 추가로 사용
+Requiring vasopressors have an arterial catheter placed as soon as practical if resources are available
+6) 1-Hour bundle 23,25Pま23ま25ま★26Pま
+이 그림에 나와있는 모든 것들이 1시간 내에 이루어져야 한다
+① serum lactate level 측정
+② 항생제 투약 전에 신속하게 blood culture
+③ broad spectrum antibiotics 추가 (경험적 항생제)
+④ 혈압 떨어졌을 시 crystalloid 30 mL/kg 로딩
+⑤ 혈압 유지 안 될 시 승압제(Vasopressors) 주입
+26초) 위 내용을 앞에 쓴 것과 같이 순서대로 설명하셨으나, 순서보다는 이 전부를 1시간 안에 동시다발적으로 시행해야한다는 것이 더 중요하지 않을까 개인적으로 생각합니다.
+(Blood culture이 경험적 항생제 투여보다 먼저라는 것은 강조하셨습니다.)
+6. Antipyretic therapy
+1) 장점
+: 주관적인 증상을 경감시켜줄 수 있다
+모든 대사과정을 탕진
+단백질 분해
+체중감소 촉진
+심박수 증가
+염분과 수분 소실 등의 조절
+2) 단점
+Disease course의 변화 → fever pattern을 알 수 없음
+NSAID & Glucocorticoid -> 국소감염의 염증반응 masking -> spread 조장
+Drug 부작용 (ex. aspirin -> Reye’s SD, 불쾌한 오한 유발, hypotension, hypothermia)
+<Antipyretic therapy의 적응증 = 적극적 해열이 필요한 경우>
+21Pま 23Pま 23ま ★25Pま
+- 5세 이하의 소아 어린아이는 열성 경련의 위험
+・ 발열이 있을 경우 14% 정도에서 경련
+・ 열성 경련 소아에서 경련 시 체온이 대부분 39℃ 이상
+・ 발열 시 해열제를 투여한다고 열성 경련의 재발이 줄지는 않음
+・ 성인과 달리 소아는 고열 시 더욱 적극적인 대처 필요
+- 임산부 : 1st trimester 때 해열제를 쓰지 않으면 neural tube defect의 위험이 증가
+→ 태아에게 영향이 안가는 해열제 투여
+Hyperpyrexia (41℃ 이상의 고열)
+심폐질환/CNS 기저 질환23ま을 가진 성인
+・ 열과 오한으로 metabolic demand 증가
+→ 심장에 무리가 되고 물이 찰 수 있는 등 이차적인 문제가 생길 수 있기 때문에 주의
+・ 맥박 및 산소 요구량이 증가하는 정도를 견딜 수 없는 기저질환을 가진 상태라면
+적극적인 해열 필요
+ex) 부정맥 환자 고열 → 심박수 상승 → 부정맥 악화
+폐질환 환자에서 발열 → 산소 요구량 증가로 위급한 상황 올 수 있음
+3) 해열에 대한 일반적 원칙
+NSAID 해열, 진통, 소염효과 / 타이레놀은 소염효과 없음
+- 해열제의 효과 : 해열 효과, 진통 효과, 소염제 효과(일부 해열제)
+- 소아, 임산부, 심폐질환가진 성인, 노인 등에게는 조금 더 적극적인 해열 고려 23Pま25Pま
+- 일정한 간격으로 투약(호전될 때까지 routine 투여) vs 간헐적 투약(열 날 때만 투여)
+: 간헐적으로 투약하는 경우 잦은 체온 변화로 인한 shivering으로 대사 요구량이 더욱 증가
+즉 일정한 간격으로 투약하는 것이 이득이다.
+해열제를 사용해야 하는 상황인지를 먼저 파악한 후,
+해열제 사용한다면 반감기를 고려해 일정하게 주면서 체온 유지하는 것이 좋다.
+일정한 간격으로 주면 체온변화가 적어 metabolic demand가 적기 때문이다.
+그러려면, 진단과 치료계획이 다 세워진 후에 주는 것이 좋다.
+<2023 기출>
+학습부 하나에서 개념이 조금씩 여러개 나온 유형입니다. 하지만 큰 맥락을 잡고 풀면 어렵지 않은 문제입니다!
+① 체온은 아침(새벽)에는 떨어졌다가, 오후(밤)에는 올라가는 일주기성을 갖습니다. → 옳은 보기
+② 체온 조절 중추는 뇌의 시상하부이며, hypothalamus에서 heat loss mechanism을 통해 체온을 유지합니다. → 옳은 보기
+③ fever는 hypothalamic set point의 증가가 기본적인 개념, 기전입니다. → 옳은 보기
+④ Drug fever는 모든 약제가 원인이 될 수 있습니다. 그 중 대표적인 예시들은 다음과 같습니다.
+:항생제 (𝛽-Lactams ->흔함 ex. penicillin, cephalosporin, carbapenem..)
+Cardiovascular drugs – quinidine
+Antineoplastic drug
+CNS drugs – phenytoin
+→ 옳은 보기
+⑤ Drug fever는 대부분 급격한 hypotension을 동반하는 경우는 드묾니다. → 틀린 보기
+발열
+1. 정의 21Pま ★25Pま(올해 추가)
+1) Fever(발열)
+- 생물/무생물의 외부 공격 인자에 대한 생체방어기전 ; 면역이 작동하고 있다는 기준이 됨
+- Heat loss 보다는 heat production의 문제→heat loss, heat production의 균형 통해 체온 유지
+- Hypothalamic set point의 증가
+- Core temperature (심부체온-정상 ; 36.5~37.5℃)의 상승 ; 발열의 기준
+: Core-Brain, Thoracic viscera, Arterial&Central venous blood//Shell-Skin Subcutaneous fat
+2. 체온조절 기전
+- Thermoregulatory center : anterior hypothalamus
+- heat production form tissue (특히 liver, muscle) <-> heat loss mechanism
+- 정상: 37℃의 체온을 유지하는데 필요한 양보다 더 많은 에너지 대사가 간, 근육에서 이루어짐
+→ hypothalamus에서 heat loss mechanism → 체온 유지
+3. 체온측정 23Pま★25Pま
+23) 체온은 우리가 언제, 어떤 방법으로 측정을 하느냐에 따라 variation이 있을 수 있음
+- Normal diurnal(주행성) variation → 체온은 일주기 변동 폭이 있다!
+- 새벽 (2-4AM) – low
+→ 25검)찾아보니 오전에는 체온이 상승해서 4-6시에 peak를 찍고 8시이후에는 하강한다고 합니다.
+바로 아래에서 4pm에 37.7도로 가장 높다 하셨습니다.
+- 오후, 밤 (6-10PM) – high
+(1) Oral temperature
+- Normal range : 36.8 ± 0.4℃
+- 정상 구강 최대 온도 = 37.2℃ (6 AM) / 37.7℃ (4 PM)
+(2) Tympanic membrane temperature
+(3) Axillary temperature
+(4) Rectal temperature
+- 직장 체온, 액와 체온 등이 있고, 재는 방법에 따라 체온은 조금씩 차이가 있다.
+pf) 구강체온은 직장체온보다 좀 더 낮고 고막 체온보다는 조금 더 높음
+일일이 다 외울 수는 없지만 36~37℃ 초반까지는 정상.
+7. Drug Fever 23Pま ★25Pま
+(1) 임상 양상
+prolonged, any pattern(다양한 패턴으로 나타날 수 있음) -> diurnal updown이 적음
+pf) 비교적 꾸준하게 열이 유지됨
+relative bradycardia 25Pま
+heart rate 상승 없음
+hypotension 적음 (hypotention은 잘 안 온다)
+→ 이러한 특성들로 인해 환자 컨디션이 stable하다
+eosinophilia (1/5 patients), rash (동반될 수도 안될 수도 있음)
+발생시기 : 원인 약제 투약 1-3주 후
+해열시기 : 원인 약제 중단 후 2-3일이면 해열됨 (해열제로는 해열이 안됨)
+(2) 원인약제 – 23) 모든 약이 원인이 될 수 있음
+항생제 (𝛽-Lactams → 흔함 ex. penicillin, cephalosporin, carbapenem..)
+Cardiovascular drugs – quinidine
+Antineoplastic drug
+CNS drugs – phenytoin
+<2023 기출>
+01
+다음 중 발열이 있을 때 적극적 해열제 사용이 필요한 경우는?
+① 급성 백혈병 환자에서 2주째 지속되는 39도 열
+② 만성 골수염으로 입원한 90세 남자의 38도 열
+③ 경련성 질환이 있는 17세 여자의 39도 열
+④ Covid 19에 걸려 입원한 40세 남자의 38도 열
+⑤ 원인이 밝혀지지 않은 3주 이상 지속된 35세 남자의 38도 열
+답: ③
+정답률 50%대 문제입니다. ① 선지를 선택한 비율도 높았던 것으로 기억합니다. (교수님께서 ‘급성 백혈병‘ 이라는 단어 때문에 학생들이 많이 선택한 것으로 보인다고 말씀하셨습니다.) ’적극적 해열제 사용이 필요한 경우‘는 교수님께서 강의안에 별표를 쳐주신 23P마 내용이었습니다.
+문제 선지들을 보았을 때 ’5세 이하의 소아‘ 환자는 존재하지 않고, ’임산부‘, ’41도 이상의 고열‘ 환자 역시 없습니다. 따라서 ’심폐질환 / CNS 기저 질환을 가진 성인‘ 환자가 있는지 살펴보면, ’③ 경련성 질환’ 환자를 확인할 수 있습니다. 경련성 질환은 신경세포에 문제가 생겨 발생하는 만성 질환으로서, 적극적 해열제 사용이 필요한 경우라고 할 수 있습니다.
+6. Antipyretic therapy
+1) 장점
+모든 대사과정을 탕진
+단백질 분해
+체중감소 촉진
+심박수 증가
+염분과 수분 소실 등의 조절
+2) 단점
+Disease course의 변화
+NSAID & Glucocorticoid -> 국소감염의 염증반응 masking -> spread 조장
+Drug 부작용 (ex. aspirin -> Reye’s SD, 불쾌한 오한 유발, hypotension, hypothermia)
+<Antipyretic therapy의 적응증> 21Pま 23Pま
+- 5세 이하의 소아 어린아이는 열성 경련의 위험
+・ 발열이 있을 경우 14% 정도에서 경련
+・ 열성 경련 소아에서 경련 시 체온이 대부분 39℃ 이상
+・ 발열 시 해열제를 투여한다고 열성 경련의 재발이 줄지는 않음
+・ 성인과 달리 소아는 고열 시 더욱 적극적인 대처 필요
+- 임산부 -> 열이 나면 태아에게 문제가 있을 수 있음 - 태아에게 영향이 안가는 해열제 투여
+Hyperpyrexia (41℃ 이상의 고열)
+심폐질환/CNS 기저 질환을 가진 성인
+・ 열과 오한으로 metabolic demand 증가
+→ 심장에 무리가 되고 물이 찰 수 있는 등 이차적인 문제가 생길 수 있기 때문에 주의
+・ 맥박 및 산소 요구량이 증가하는 정도를 견딜 수 없는 기저질환을 가진 상태라면
+적극적인 해열 필요
+pf) 체온이 올라갈 때 HR 상승이 있을 수 있고, 또 산소 요구량이 올라가는 경향이 있기 때문 에 적극적인 해열이 필요하다
+3) 해열에 대한 일반적 원칙
+NSAID 해열, 진통, 소염효과 / 타이레놀은 소염효과 없음
+- 해열제는 진통 효과도 있음
+- 소아, 임산부, 심폐질환가진 성인, 노인 등에게는 조금 더 적극적인 해열 고려 23Pま
+- 일정한 간격으로 투약 vs 간헐적 투약
+: 간헐적으로 투약하는 경우 잦은 체온 변화로 인한 shivering으로 대사 요구량이 더욱 증가
+즉 일정한 간격으로 투약하는 것이 이득이다.
+해열제를 사용해야 하는 상황인지를 먼저 파악한 후,
+해열제 사용한다면 반감기를 고려해 일정하게 주면서 체온 유지하는 것이 좋다.
+일정한 간격으로 주면 체온변화가 적어 metabolic demand가 적기 때문이다.
+그러려면, 진단과 치료계획이 다 세워진 후에 주는 것이 좋다.
+김다영 교수님이 처음 강의하신 부분으로, 아래는 윤나라P 기출문제입니다.
+B : NSAIDs ⇒ PGE2 생성 감소
+따라서 A에 steroid, B에 NSAIDs 약물이 오는 것을 골라야 합니다.
+선택지 중 steroid는 Dexamethasone, prednisolone이 있고
+NSAIDs에는 celecoxib, dicolfenac, aceclofenac, naproxen, ibuprofen이 있습니다.
+Acetaminophen=paracetamol (Tyrenol)은 NSAIDs와 비슷하지만 해열, 진통만 하고 소염작용이 없으므로 NSAIDs로 분류하지 않습니다. Acetaminophen의 작용 기전은 정확하게 밝혀지지 않았습니다.
+따라서 답은 5번입니다. 서준원 교수님 학습부 내용만으론 풀기 힘든 것 같습니다
+2022 감염학 학습부 2번 10p
+● Chronology of events required for the induction of fever
+<Harrison에 나오는 그림>
+발열의 기전: fever가 발생하면 fever를 떨어뜨리려는 노력 즉, 보상반응을 하는데 대표적인 것이 vasoconstriction ; heat loss를 줄이고 cold sense를 느끼게 하고 shivering을 일으켜 heat production을 하게 됨.
+NSAIDs 기전은 약리학 때 다 배웠을 것이라고 넘어가셨습니다.
+대표적인 해열제 21ま
+-Antipyretics (NSAIDs) : PGE2를 억제
+-Steroid : pyrogenic cytokine을 억제 ex) dexamethasone
+① 불명열의 정의: 38.3°C 이상의 발열 → 옳은 보기
+② 병원성 불명열의 원인: septic thrombophlebitis, sinusitis, C. difficile colitis, drug fever (이 부분은 Pま로 외우고 계셔야 합니다!) → 틀린 보기 ∴ 정답 체크!
+③ 병원성 불명열의 원인: septic thrombophlebitis, sinusitis, C. difficile colitis, drug fever (이 부분은 Pま로 외우고 계셔야 합니다!) → 옳은 보기
+④ 병원성 불명열이란, 3일 이상의 검사에도 원인이 밝혀지지 않았을 때를 말합니다. → 옳은 보기
+⑤ 병원성 불명열은 입원 후 42~72시간 후에 발생하는 열로, 입원하자마자 발생한 열은 nosocomial FUO 가 아닙니다. → 옳은 보기
+더 자세한 내용은 꼭꼭 학습부 참고해서 읽어보시기 바랍니다! 왕마입니다!
+4. 원인 불명의 열 (Fever of Unknown origin, FUO)의 정의
+4) Harrison's 22th ed. 22Pま22ま23Pま25Pま(강의안 별표)
+- Fever ≥ 38.3°C인 발열이 2회 이상, 3주 이상 지속
+면역저하 상태(immunocompromised state)가 아닌 환자
+적절한 평가(history taking, physical examination, obligatory investigation) 했음에도 진단불명
+→ 3주 기준을 둔 이유 : 일반적인 viral infection등은 3주 내에 자연호전되기에 이와같은 급성감염을 배제하기 위해서
+5. 불명열의 원인
+2) 원인
+② Nosocomial FUO (병원성 불명열) 23P,25Pま(강의안 별표)
+: 병원 안에서 입원 중에 발생한 fever
+38.3℃ (101℃) 이상의 발열
+- 입원 후 48-72시간 후에 발생하는 열 → 입원하자마자 발생한 열은 nosocomial FUO 가 아님!
+3일 이상의 검사에도 원인이 밝혀지지 않았을 때
+원인
+• Septic thrombophlebitis : 병원 입원 중 central/peripheral venous catheter 장시간 거치시
+• sinusitis : Levin tube 삽입 상태에서 배농이 원활하지 않을 경우
+• Clostridium difficile colitis : 항생제 노출 후 발생하는 colitis
+• drug fever : 항생제뿐 아니라 모든 투약 가능 약물이 원인이 될 수 있음
+<18년도 9번>
+80
+Nosocomial FUO에 대한 설명 중 옳지 않은 것은?
+① 부비동염이 흔한 원인이다.
+② 입원 당시 감염이나 잠복기 상태가 아니어야 한다.
+③ 병원에서 38.3℃ 이상의 발열이 증명
+④ 대표적인 원인은 약열이나 시술과 관련이 있다.
+⑤ 감염, 종양, 결체조직 질환이 흔한 원인이다.
+Nosocomial FUO에 대한 설명으로 옳지 않은 것은?
+① 2일간의 잠복기를 포함하여 3일 이상 입원
+② 입원당시 감염이나 잠복기 상태가 아니어야 함
+③ 병원에서 38.3℃이상의 발열이 증명
+④ 대표적인 원인 병원체는 Candida albicans
+⑤ 병원내에서 감염된 것으로 추청된다.
+답 : ④
+<2017년 기출>
+40. 다음중 Nosocomial FUO에 대한 설명으로 옳은 것은?
+가. 병원에서 38.3도 이상의 발열증명
+나. 입원 당시 감염, 잠복기에 있어서는 안됨
+다. 2일간의 잠복기간 포함, 3일 이상 입원
+라. 대표적인 것으로 Candida, Aspergillosis
+① 가,나,다 ② 가,다 ③ 나,라 ④ 라 ⑤ 가,나,다,라
+답 : ①
+<2014, 2013년 기출>
+다음중 Nosocomial FUO에 대한 설명으로 옳은 것은?
+가. 대표적인 원인균은 Candida, Aspergillosis이다.
+나. 병원에 입원해 있는 동안 발생한 발열이며, 퇴원 후 발생한 발열은 포함되지 않는다.
+다. 가장 흔한 원인은 감염, 암, 결체조직 질환이다.
+라. 흔한 원인 중 septic thrombophlebitis나 drug fever가 있다.
+① 가,나,다 ② 가,다 ③ 나,라 ④ 라 ⑤ 가,나,다,라
+23검)
+답 : ④
+해설 : 나 – 과거 김동민 교수님 수업에 의하면 퇴원 후 발생한 발연도 포함됩니다.
+80
+Sepsis management의 1 hour bundle에 포함되는 처치가 아닌 것은?
+① 항생제 투약 전에 혈액배양검사를 시행한다.
+② 광범위항생제를 투약한다.
+③ serum lactate level을 측정한다.
+④ 혈압 저하 시 IV Crystalloid 수액을 30ml/kg 투약한다.
+⑤ 적절한 수액처치에도 불구하고 목표혈압이 달성되지 않을 경우 IV Hydrocortisone 200mg을 투약한다.
+답: ⑤
+23년도 기출과 유사하게 출제되었습니다! 이 또한 王Pま이기 때문에 꼭 숙지하시기 바랍니다!
+<1-Hour bundle>은 다음과 같습니다.
+1) serum lactate level 측정
+2) 항생제 투약 전에 신속하게 blood culture
+3) broad spectrum antibiotics 추가
+4) 혈압 떨어졌을 시 crystalloid 30 mL/kg 로딩
+5) 혈압 유지 안 될 시 승압제(Vasopressors) 주입
+⑤ 적절한 수액처치에도 불구하고 목표혈압이 달성되지 않을 경우 IV Hydrocortisone 200mg을 투약한다. → Hydrocortisone이 아니라, aldosterone을 사용해야 합
