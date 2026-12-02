@@ -1,5 +1,6 @@
 수업은 작년과 유사하게 진행되었으나, 시간 관계상 올해는 작년과 달리 ‘점막과 내분비질환’ 까지는 진도를 안 나가셨습니다. 18년도 기출까지 ‘점막과 내분비질환’ 관련 문항을 모두 삭제했으나, 18년도 이전 기출엔 같이 수록되어 있으니 참고 부탁드립니다.
 해당 학습부에 해당하는 25년도 기출은 67, 68번으로 매번 출제해오시던 파트에서 두 문제 출제하셨습니다. 올해 교수님께서 설명하지 않은 내용은 회색으로, 첨언하신 내용은 pf)로 표시했습니다. 기출문항 및 빈출되는 파트와 26Pま, 올해 새롭게 추가된 26 NEW 위주로 학습하시면 충분할 것 같습니다.
+검안) 내용추가：4,12,22p / p마 추가 : 5,14,18p
 <목차>
 Ch.14 감염 피부질환 - 피부곰팡이증[Dermatomycosis] : Fungi, Yeast
 0. 총 론
@@ -26,16 +27,13 @@ Dermatophytes(피부사상균) : stratum corneum(각질층), hair, nail에만 �
 pf) 피부를 감염시키는 피부사상균에는 크게 microsporum, trichophyton, epidermophyton로 세 종류가 있다. 생태학적으로는 각각 사람친화성, 동물친화성, 지질친화성으로 구분한다.
 사람친화성 진균이 가장 공격성이 덜하고 증상이 심하지 않은 반면, 동물친화성 및 지질친화성 진균에 감염 시 임상 증상이 심하다. 그렇기에 가축 축산업이나 농업 종사자들이 감염되는 경우 경과가 좋지 않다. 피부를 덮고 있는 superficial, 피부 외피(두피부터 손발톱까지)는 다 곰팡이들이 감염될 수 있다.
 1) 분류
-
 - 위치에 따라 : 1. 두부 2. 수염 3. 얼굴 4. 몸통 5. 손 6. 발 7. 사타구니 8. 손발톱
 - 형태등에 따라 : 소포자균[Microsporum], 백선균[Trichophyton], 표피균[Epidermophyton]
 - 생태학적으로 : 사람친화성[Anthropophilic], 동물친화성[Zoophilic], 흙친화성[Geophilic]
 동물친화성과 흙친화성이 감염시 사람에게 임상증상이 심하다. 사람친화성은 병원성이 심하지 않다.
-
-pf) zoophilic이랑 geophilic이 임상증상이 심하겠죠.
+pf) zoophilic이랑 geophilic이 임상증상이 심하다.
 26) 바로 아래에 나오는 ectothrix, endothrix 언급하셨습니다.
 - 모발의 감염 양상에 따라
-
 그림) (좌) hyphae 감염, (우) spore 감염
 - ectothrix: 머리카락 표면을 감염시켜서, 밖에서 부러트리는 형태, Wood lamp (+). 대부분의 microsporum균이 여기에 해당
 - endothrix: 머리카락 안(medulla)에서부터 감염시키고 파괴해서 모발을 부러트리는 형태, Wood lamp (-), 임상 증상 더 심함
@@ -53,17 +51,16 @@ pf) 곰팡이는 축축하고 습한 환경을 좋아하니까, 땀 많이 흘�
 ② 사람마다 곰팡이 감염에 유전학적 취약성이 있다는 보고도 있음
 - 곰팡이는 사람 피부의 keratin이나 lipid를 먹는다 → keratin&lipid와 관련된 유전학적 소인이 있을 수 있다. 하지만 불분명하다.
 ③ ABO혈액형 중 A형인 사람이 곰팡이 질환을 만성적으로 끌고 간다는 보고도 있음
-pf) A형인 사람들이 만성질환에 조금 더 잘 걸리기는 한다.
+pf) A형인 사람들이 만성질환(ex: 무좀)에 조금 더 잘 걸리기는 한다.
 ④ 증상이 없는 (carrier) 백선균[Trichophyton] 감염(T. rubrum)이 상염색체 우성 유전(AD)된다는 보고 도 있음
 ⑤ 건조하지 못한 습한(humid) 환경에 대한 노출
-pf) 땀 많이 나는 사람들에 잘 생긴다. 더러워서 생기는게 아니다. 잘 씻는 사람도 많이 걸리므로 창피해 할 필요가 없다. 중요한 건 발가락 사이 등을 건조하게 유지하기.
+pf) 곰팡이는 여름에 많이 생기는데, 땀 많이 나는 사람들에 잘 생긴다. 더러워서 생기는게 아니다. 잘 씻는 사람도 많이 걸리므로 창피해 할 필요가 없다. 중요한 건 발가락 사이 등을 건조하게 유지하기.
 - 21P) 유전학적 인자보다 환경적 인자가 훨씬 더 중요함
 - 환경적 요인이 제일 중요하고 건조하게 유지하는 것이 중요함! 17ま
 3) Antifungal therapy : 증상이 경하면 국소적(topical) vs 심하면 전신적(systemic)
 ▪ Topical agents provide safe, cost-effective therapy for limited superficial fungal infections.
 ▪ Available agents include clotrimazole, naftifine, miconazole, ciclopirox, econazole, oxiconazole, ketoconazole, sulconazole, tolnaftate, butenafine, and terbinafine.
-pf) 곰팡이는 다행히 항생제와 달리 내성 균주 발현이 그리 심하지 않다. 곰팡이는 세균이나 바이러스만큼 포악하지 않고 순한 존재이지만, 요샌 양상이 좀 바뀌어서 내성 균주가 좀 많이 나타나고 있다.
-그래도 전통적인 약제 대부분 효과가 좋다. azole 계통이 더 광범위하고, Terbinafine 계통은 좀 더 협소하게 작용한다. 아래에 나오는 Itraconazole이나 Terbinafine이 대표적인 항진균제이다.
+pf) 곰팡이는 세균과 달리 그동안 내성 균주가 그리 심하게 나타나지 않았다. 세균이나 바이러스만큼 공격적이지 않은, 비교적 순한 존재이기 때문이다. 하지만 최근에는 양상이 바뀌어 내성 균주가 점점 많이 나타나고 있다. 그럼에도 전통적인 항진균제는 대부분 여전히 효과가 좋다. 대표적인 항진균제로는 azole 계열의 Itraconazole과 allylamine 계열의 Terbinafine이 있으며, azole 계열은 더 넓은 범위의 곰팡이에, Terbinafine은 더 좁은 범위에 작용한다.
 - Terbinafine(LamisilⓇ) : allylamine 계통, 피부 사상균에 specific(TOC), 무좀연고, 가장 많이 사용, tinea versicolor. (어루러기)에 효과 떨어지는 것 외엔 좋다.
 - Ketoconazole(NizoralⓇ, SporanoxⓇ): 간독성(oral 제형) 때문에 잘 안 씀. 무좀약이 독하다는 오명의 주범.
 pf) Ketoconazole의 경우 7-80년대까진 많이 쓰였지만, oral 제형은 이제 간독성 때문에 거의 사용하지 않는다. Nizoral의 경우 Ketoconazole 샴푸로 쓰이고 있다.
@@ -73,8 +70,7 @@ pf) Ketoconazole의 경우 7-80년대까진 많이 쓰였지만, oral 제형은 
 23검) Fluconazole은 Candida쪽에 효과가 좋고 plus therapy가 가능하여 내과에서 선호
 피부 사상균 감염이면 1차로 Terbinafine을 쓰고 다른 균주가 의심되면 Itraconazole이 TOC
 Ⅰ. 표재곰팡이증 Superficial mycosis : 백선, 칸디다증, 어루러기(전풍)
-이제 어느 부위에 감염되느냐에 따른 특징과 치료법을 봅시다.
-pf) 머리부터 쭉 내려가보겠습니다.
+26검) 앞으로 나올 내용은 머리부터 시작해 아래쪽 부위로 내려가는 순서로 정리되어 있습니다. 공부하실 때, 감염 부위별로 어떤 특징이 있는지, 그리고 각각 어떻게 치료하는지를 중심으로 보면 될 것 같습니다.
 1. 백선[Dermatophytosis, Tinea] 18,19,20,21,22,23,25ま 26Pま
 1) 두부백선 Tinea capitis
 pf) 두부백선의 경우 애완동물 키우는 사람들에게 많이 생긴다. 피부에 생기면 그렇게 심하지 않은데,모발에 감염될 경우 모낭까지 파괴되어 흉터성 탈모(땜빵)으로 이어질 수 있다. 머리나 수염 등 털이 많은 곳에 감염이 이루어졌을 경우 치료를 잘 해야 한다. 손톱 발톱같은 경우에도 약 먹어야한다.
@@ -125,12 +121,10 @@ T.schoenleinii
 ectothrix는 대부분 형광(+)이며 주로 Microsporum
 endothrix는 대부분 형광(-)이며 주로 Trichophyton.
 즉 Wood's light를 이용하면 ectothrix 계열의 Microsporum을 발견할 수 있다.
-pf) wood lamp 양성 여부에 따라 곰팡이인지 아닌지를 감별할 수 있는건 아니다.
-제일 중요한건 KOH 검사.
-② KOH smear : 슬라이드에 검체를 올려놓고 KOH 떨어트려 fungus의 hyphae(실 모양), spore 관찰.
+pf) 모든 균주에서 양성을 보이는 것은 아니기 때문에, wood lamp 양성 여부에 따라 곰팡이인지 아닌지를 감별할 수 있는건 아니다. 진단에서 제일 중요하고 먼저하는 검사는 KOH 검사이다.
+② KOH smear : 슬라이드에 검체를 올려놓고 KOH 떨어트려 fungus의 hyphae(실 모양), spore 관찰. 26Pま
 pf) 제일 먼저 할 수 있는 검사이다. 피부 각질이나 머리카락을 채취하여 슬라이드에 올린 뒤, KOH(수산화포타슘)를 떨어뜨려 각질을 녹인 뒤 현미경으로 관찰한다. KOH 검사는 각질층과 겹쳐 보이기 때문에 숙달된 의사가 아니면 양성을 확인하기 어렵다. 애매하면 culture 진행한다. culture는 2-4주 걸리기 때문에 배양을 맡겨놓고 KOH 양성 여부를 확인한다.
-
-pf) (왼쪽 위) 각질이 뭉쳐져 있는 모습을 볼 수 있다. 곰팡이를 자세히 보기 어렵다. 양성률이 70% 정도로 높지 않기 때문에 이렇게 SDA에서 culture도 진행한다.(왼쪽 아래) 심각한 감염이다 하면 피부 조직으로 PCR 돌리기도 한다.
+pf) (왼쪽 위) 각질이 뭉쳐져 있는 모습을 볼 수 있다. 곰팡이를 자세히 보기 어렵다. 양성률이 70% 정도로 높지 않기 때문에 이렇게 SDA(곰팡이 배양배지)에서 culture도 진행한다.(왼쪽 아래) 심각한 감염이다 하면 피부 조직으로 PCR 돌리기도 한다.
 ③ Fungus Culture : 4~6주 배지에 자라난 모습 확인. hyphae 관찰. 균주 확인
 -> 진단은 주로 임상양상과 KOH smear(임상에서 주로), 애매하면 culture를 해서 확인
 요즘은 별개로 PCR 돌려서 확인하는 방법 주로 사용한다.
@@ -139,7 +133,6 @@ alopecia areata(원형탈모), lupus erythematosus, trichotillomania 등 감별�
 특히 trichotillomania(모발벽)은 머리를 뽑는 습관성 질환으로 머리가 빠지긴 하지만 머리카락
 길이가 불규칙하고 출혈 소견이 동반되어 임상적으로 감별할 수 있다.
 pf) 머리가 가렵고, 농 나오고, 머리카락이 빠진다 하면 1차적으로 Tinea capitis와 감별해야한다.
-
 (5) Tx : oral antifulgal을 기본적으로 사용, antifungal shampoo사용(ketoconazole계열, Nizoral)
 국소도포제(Topical)만으로 치료 불가. 약(systemic steroid)을 먹어야 하는 경우 대부분.
 17ま23Pま
@@ -153,21 +146,19 @@ steroid 꼭 금기 아니다
 KOH(-)이거나 임상적으로 머리 잘나면 약 2~4주 더 먹고 끊음
 - Grisefulvin : 어린이한테 많이 사용하지만 우리나라는 사용 안함
 - ketoconazole 계열 shampoo(니조랄): 재발 방지 위해 계속 사용하는 것을 권장
+26검) 두부 백선은 두피에 흉터가 남으면 그 자리에 머리카락이 다시 나지 않기 때문에 바르는 약만으로 끝내지 않고 2~4개월 길게는 반년까지 항진균제로 치료합니다. 치료하는 동안 항진균 샴푸 같은 바르는 약도 함께 사용합니다.
 (5) 임상 양상
 - 모발의 감염 양상에 따라
-
-pf) Endothrix가 머리카락 안에서부터 감염시켜서 모발이 끊어지니까 임상 증상이 더 심하겠죠.
+pf) Endothrix가 머리카락 안에서부터 감염시켜서 모발이 끊어지니까 임상 증상이 더 심하다.
 치료 늦음-Scar
-
-
 독창(kerion celsii)
 (왼쪽사진) black dot, ring worm : 농도 차고, 벌레가 좀 먹은 것처럼 모발이 뚝뚝 끊어져 점처럼 남았다.
 : 붉은색 홍반이 보이므로 원형탈모가 아니라 염증. 누르면 아픔
 (오른쪽 사진) 독창: 애완동물 등에 감염된 경우가 많다. 농도 많고 모발이 잘 안난다.
 - 심한 경우 감염증으로 인해 전신적으로 hematogenous하게 Id-eruption 유발 가능(원발 감염증이 해소되지 않아 전신 증상 나타남). 빨갛게 피부염, 물집, 각질 형태 농포 등이 전신적으로 발생하 지만 균주가 퍼지는 것은 아니다. -> antifungal, steroid 사용(염증을 줄이기 위해)
 Id-eruption: 피부염 한 쪽이 심해진 경우, 동떨어진 부위에 염증이 이차적으로 생기는 것. 발가락에 무좀이 있는데, 손에 피부염이 생긴다. 손을 검사해보면 곰팡이는 안 나옴. 곰팡이로 인한 Id-eruption은 dermatophytid라고 함
-pf) 실제 임상에서 곰팡이는 놓치기 쉽다. 일반 의원에선 보통 잘 모르는 상태에서 스테로이드 연고를 뿌려주기 때문에, 항염증 효과로 잠깐 좋아졌다가 결국 다시 심해지게 되어있다. 애매하면 빨리 곰팡이 검사를 해야한다. 곰팡이 감염증의 경우 보통 둥근 형태로 피부염이 나타나는데, 스테로이드로 좋아지지 않고 이상하면 꼭 곰팡이 검사를 의뢰해야 한다.
-잘 낫지 않으면, Id reaction(전신 반응)이 나타나기도 하고 dermatophytid(증상이 온몸으로 퍼져나감)가 나타나기도 한다.
+pf) 곰팡이 감염은 임상에서 많이 놓친다. 피부과 의원에서 대개 스테로이드 연고 처방하는데, 스테로이드는 항염증 효과가 있어 잠깐 좋아지는 것처럼 보이지만 원인균을 치료하지 못하므로 결국 더 심해진다. 곰팡이 질환은 대체로 둥근 모양으로 나타나므로 둥근 피부염이 스테로이드로 잘 낫지 않고 양상이 이상하다면 꼭 진균 검사를 의뢰하는 것이 좋다.
+곰팡이 감염이 잘 치료되지 않으면 이드 반응(id reaction)이 생길 수 있다. 특히 곰팡이를 계속 방치하면 곰팡이 항원이 혈행성으로 전신에 퍼지는 피부사상균진(dermatophytid)이 나타난다. 이 병변에서 곰팡이가 항상 발견되는 것은 아니지만, 양상이 심해져 물집이 잡히기도 하고 온몸으로 퍼지기도 한다. 예를 들어 무좀이 심한 환자나 평소 곰팡이 감염이 드물던 사람의 한쪽 발이 갑자기 가렵고 심해졌다면 어딘가 치료되지 않은 곰팡이 병변이 있고 그로 인해 피부사상균진이나 이드 반응이 동반된 것일 수 있다. 이런 경우에는 열나고 아프기도 하다.
 2) Tinea Barbae 수염백선, 수발백선 면도하다 많이 옮김, 감별 중요!
 pf) 수염도 털이다. 털에 감염되면 예후가 좋지 않으므로 치료를 잘 해야한다. 앞의 경우와 마찬가지로 oral 약제를 투여하는 것이 좋고 치료도 비슷하다.
 (1) type : superficial vs deep ☞ deep type은 systemic하게 약을 먹어야 한다. 수염이 나지 않고 흔적이 남음.
@@ -178,9 +169,6 @@ pf) 수염도 털이다. 털에 감염되면 예후가 좋지 않으므로 치�
 - Deep nodular suppurative lesion : like kerion(=독창, 단발포진) 즉 심재형은 머리백선과 유사
 (4) 진단 : KOH를 통해 균주확인
 (5) 치료 : Oral 제재 Tx.는 tinea capitis와 유사 피부부속기를 살리려면 무조건 oral 써야함
-
-
-
 pf) (왼쪽 사진) 이 사람도 수염 안 나올 확률이 높다.
 - 둥글게 둥글게 생긴 것이 특징. boggy, tender(물렁물렁함). 오랫동안 방치되면 육아종성 모양이 됨 (맨 오른쪽 사진)
 털 있는 부위는 가급적이면 약을 먹는 것이 좋다. 공짜제모라고 생각하지 말자. scar 남으므로.
@@ -190,14 +178,12 @@ pf) 털이 별로 없는 부분이기 때문에 바르는 것만으로도 치료
 애들이 많고 성인은 적음
 (2) 진단 : 오진될 확률이 있으므로 꼭 KOH 검사 및 배양검사
 (3) 예후가 좋기 때문에 빠르게 치료하는 것이 좋다.
-
 동전, 원형 형태의 병변
 discoid lupus와 감별 어려움.->R/O잘해야 한다.
 둥글둥글하게 margin이 퍼져나가면
 곰팡이 검사 확인
 어린이들이 흙 등에서 감염 많이 됨.
 pf) 어린 아이들에게 많이 생긴다. 애완동물도 많이 만지고 놀이터에서 놀다 보면 생기는 경우가 많다.
-
 - 애완동물로부터 옮았을 확률 있음
 - 스테로이드로 치료했다가 낫지 않아서 코 쪽까지 퍼지는 형태
 ↳ 스테로이드는 염증을 가라 앉히지만 제균 효과는 없음. 그래서 처음엔 낫는 듯 보이지만, 면역을 떨어뜨려서 결국 곰팡이가 크게 퍼진다.
@@ -214,12 +200,8 @@ pf) 범위도 넓고 보통 둥글게 퍼진다. 멈췄다 퍼졌다 반복하�
 pf) 머리쪽 병변과는 달리 털이 많지 않으므로, topical한 약제를 바르는 걸로 충분하다.
 물론 모낭염이 있는 경우엔 약을 먹어야 한다.
 - extensive하면 systemic antifungal treatment
-
 1번째 사진: central은 healing 되는데 margin 쪽은 뻗어나감 – 물결치는 듯한 형태의 각질 형성(scale)
 4번째 사진: 사타구니부터 시작하여 엉덩이까지 많이 나타남. 중환자실이나 노인 환자분들의 경우 소변을 잘 못가리시는 분이 많아서, 습한 환경에 노출되고 엉덩이에 백선이 생긴다.
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
@@ -234,7 +216,6 @@ which the follicles are distended with viscid purulent material.
 pf) 곰팡이 생각을 못하고 스테로이드를 많이 바르다보니 형태가 이상해진다. 곰팡이가 숨는 양상으로 독특한 분포를 보인다.
 Tx. Anti-fungal therapy
 ← Tinea incognito
-
 -> 위의 두 질환은 history taking, KOH 검사 등으로 진단을 빨리 하는 것이 중요 21ま23Pま
 pf) 왼쪽 위 사진 보면 누가 이걸 곰팡이라고 생각할수 있을지 싶을 정도로 모낭염이나 습진과 구분이 어렵다. 이상하다 싶으면 biopsy도 진행해야 한다.
 5) Tinea Cruris 샅백선(사타구니 백선=서혜부 백선)
@@ -251,20 +232,18 @@ pf) 서혜부 습진은 아토피 환자를 제외하고는 별로 없다.
 겨울에는 사라짐. 심한 가려움증 동반.
 (4) D/Dx (differential diagnosis = 감별진단) 19,23ま21,22,23Pま25Pま
 - 칸디다증 (소수포가 융합, 주위에 위성병변=딸 병변 형성, 균사가 가늘고 가성균사 형성)
-: Candida는 scrotum에 생기고 Tinea는 음낭 침범X (thigh쪽 inguinal fold에 잘 생긴다).
+: Candida는 scrotum에 생기고 Tinea는 음낭 침범X 25ま(thigh쪽 inguinal fold에 잘 생긴다).
 - Erythrasma(홍색음선) : 겨드랑이, 사타구니 등 접히는 쪽에서 세균에 의해 발생.
 Wood’s light로 비췄을 때 산호색으로 나타남
 - 지루 피부염 : ex) 시험기간 머리 비듬
-
-
 위성병소가 보이긴 함 -> candida와 감별 애매
 -> 음낭 침범 유무로 감별 가능
-pf) 이런것들이 다 서혜부 백선이다. 여름철에 심하다 하면 거의 다 곰팡이다.
+pf) 서혜부 백선사진으로 여름철에 심하다 하면 거의 다 곰팡이다.
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안 된 줄 알고 많이 다시 온다. (치료 후 착색은 신경 안써도 된다. 이미 염증 다 끝난 것)
 Tinea는 terbinafine, Candida는 itraconazole을 쓴다.
 6) Tinea Pedis 발백선, 발무좀, athlete's foot, 운동선수 발 17,22,23,25まm/c,
-pf) 발 무좀이 제일 흔하다. 발에 땀 많은 사람들(운동선수)에서 많이 생긴다.
+pf) 발 무좀이 제일 흔하고 발에 땀 많은 사람들(운동선수)에서 많이 생긴다.
 (1) 원인균 : T. rubrum(m/c) 25ま, T. mentagrophytes, E. floccossum
 앞에서 id-eruption설명했듯, 발 무좀이 오래 방치되고 염증이 낫지 않으면 dermatophytid생긴다. dominant hand로 발 긁으면 손에도 무좀이 옮는다. 그래서 발생하는 무좀의 특징은 both feet and one hand disease. 이것이 습진과의 감별 포인트가 되기도 한다.
 (2) type : Interdigital type[지간형, toe web], Vesicular type[잔물집형],
@@ -272,7 +251,7 @@ dry squamous[각화형, 건조비늘형]
 (3) 증상 : 지간형(digital area, 발가락 사이) (m/c), 소수포형, 각화형, 사실 구분은 어렵다
 → 한 환자에서 두 가지의 병형이 동반 可
 1 hand 2 feet: 손으로 가려운 발을 만져서 자주쓰는 손+ 발이 같이 나타나는 경우
-- 지간형 : 제 4지간에 m/c (4번째와 5번째 발가락 사이) 14,15,17,18,19,21,23ま
+- 지간형 : 제 4지간에 m/c (4번째와 5번째 발가락 사이) 14,15,17,18,19,21,23,25ま
 제3지간 (2nd 흔함), 소양감, 다한증 동반시 냄새
 - 소수포형 : 소수포 안에는 점액성의 황색 장액
 - 각화형 : 발바닥 정상피부색의 각질층이 두꺼워지고, 긁으면 가루 떨어짐, 만성/난치성.
@@ -280,17 +259,13 @@ dry squamous[각화형, 건조비늘형]
 무좀 때문에 상처가 생겨 세균이 들어가면 봉와직염이 생길 수 있다. 봉와직염에 걸린 사람은 무좀 있는지 살펴봐야 한다.
 (4) 진단 : KOH검사 및 biopy, 진균 배양 검사 (발에 생긴 병변 중 발백선이 아닌 것이 많기 때문)
 (5) 치료 : Tropic Antifungal, -azole계열, Lamisil
-Keratolytic agents, 각질 용해제(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 각질이 두꺼워서 바르는 약이 잘 침투하지 못하기 때문에 각질 용해제를 같이 사용해야 빨리 효과봄.
+Keratolytic agents, 각질 용해제(salicylic acid, lactic acid, urea cream)25ま - 손, 발바닥은 각질이 두꺼워서 바르는 약이 잘 침투하지 못하기 때문에 각질 용해제를 같이 사용해야 빨리 효과봄.
 pf) 빙초산을 쓰는 것은 burn을 일으켜 무좀균이 살아가는 각질층을 없애는 것이라, 무식하지만 효과는 있다.
 26 NEW
-
 pf) 곰팡이들도 요새 내성 균주 발생이 많다. 코로나 때 위생이 좋지 않은 지역에서 흑색곰팡이증(털곰팡이증)으로 사람이 많이 죽었는데, 곰팡이는 면역 저하 상태에서 감염될 경우 매우 위험하다.
 최근 Trichophyton indotineae 같은 내성 균주가 인도에서부터 퍼지고 있는데, 임상증상이 심각하다.
 아시아뿐만 아니라 우리나라에서도 유병률이 높아졌다.
-(6) 예방 : 건조한 환경이 중요! (Ex:땀 덜 흘리기) 씻고 안 씻고가 중요한게 아니고, 잘 말려야 함
-
-
-
+(6) 예방 : 건조한 환경이 중요!(Ex:땀 덜 흘리기) 씻고 안 씻고가 중요한게 아니고, 잘 말려야 함 25ま,
 Toe web(위): 4-5번 발가락 사이 vesicular(bullous) type: 물집형
 모카신 형태(아래): 만성형 <1 hand 2 feet disease>
 무좀 걸린 발을 오른손으로 만졌다.
@@ -316,8 +291,8 @@ eg) 발에 물집 등을 심하게 긁었을 때 몸통/사지에서 유사한 �
 ▶ 손&발백선의 치료 : Terbinafine(LamisilⓇ), Itraconazole(SporanoxⓇ)
 손, 발 무좀 치료법 (묶어서 설명하셨습니다)
 손하고 발은 각질이 두꺼운데, 각질이 두꺼울수록 약이 투과되고 효과 발휘하기가 쉽지 않다. 또한 곰팡이가 각질 먹고 산다. 그러므로 각질을 조금 제거해주는 keratolytic agent를 쓴다. keratolytic agent로 lactic acid, urea cream(요즘 많이 씀)을 쓴다. 민간요법으로 식초를 쓰는 분도 있는데, 식초 쓰면 각질 벗겨저서 운 좋게 낫는 경우도 있겠지만, 득보다 실이 훨씬 많다. burn, 즉 상쳐 생겨서 균이 더 깊게 침투할 수 있다. 그러므로 요소(urea) 크림, lactic acid를 약국에서 사서 각질 제거하고, 그러서 항진균제 먹고 바르면 된다.
-8) *Tinea Unguium, **Onychomycosis, 손발톱백선
-pf) 손발톱엔 혈관이 없어서 약 흡수가 잘 안된다. 건강한 손발톱 나올때까지 nail 안쪽( nail matrix, nail bed)으로 약을 전달해줘야 한다. 손발톱이 새로 자라기까지 3-6개월 걸린다.
+8) *Tinea Unguium, **Onychomycosis, 손발톱백선 26Pま
+pf) 손발톱엔 혈관이 없어서 약 흡수가 잘 안되어 건강한 손발톱 나올 때까지 nail 안쪽( nail matrix, nail bed)으로 약을 전달해줘야 한다. 손발톱이 새로 자라기까지 3-6개월 걸린다.
 - 손발톱은 혈관無, inert state임 → drug 도달 힘듬 → 오래 먹어야됨, 2~4개월 anti-fungal agents
 - 간독성 때문에 약 복용이 어려울 경우 laser 치료
 (1) 원인균 : T. rubrum(m/c) > T.mentagrophytes > E.floccosum
@@ -330,12 +305,8 @@ pf) 손발톱엔 혈관이 없어서 약 흡수가 잘 안된다. 건강한 손�
 안좋다.( DM 등 immunocompromised p/t)
 피부감염은 보통 distal에 되기 쉬운데 prox.부터->systemic한 감염 시사한다. 면역저하 생각
 ④ Candida onychomycosis : 칸디다 감염으로 발생. 무식하게 많이 파괴됨(농포, 손발톱 빠짐)
-
-
 Distal subungual onychomycosis(m/c)
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis (rare)
 Candida onychomycosis
 pf) ① Distal subungual onychomycosis: 제일 흔하다, 원위부부터 감염
@@ -348,7 +319,6 @@ pf) ① Distal subungual onychomycosis: 제일 흔하다, 원위부부터 감염
 진단양성율도 50%이하이라서 진단 어려움 → culture로 확진
 (6) Tx : 손발톱은 혈관이 없기에 완치하려면 오래 걸린다. (oral antifungal agent)
 pf) 손발톱엔 혈관이 없어서 3-6개월간 또는 1년까지 약을 오래 먹어야 한다. ketoconazole과 같은 곰팡이 약이 독하다는 선입견이 많아서, 먹는 약을 거부하는 환자들이 많고 바르는 약 을 선호하는 경우가 더 많다.
-
 pf) 26 NEW 과거엔 로푸록스(성분명: Ciclopirox)나 아모롤핀(Amorolfine) 같은 손톱을 갈아내고 발라 야 하는 약들을 썼다. 최근엔 일본에서 수입한 에피나코나졸(Efinaconazole) 26Pま이라는, 손톱을 안 갈고 발라도 되는 약이 나왔다. 먹는 약만큼이나 효과가 있다. 근데 써보면 먹는 약이 제일 효 과가 좋다.
 (Topical 약제 성공률 50% 이하)
 systemic 한 약제 사용.
@@ -364,7 +334,7 @@ pf) 약물에 따라 치료 기간은 달라질 수 있는데, 3-4개월 길게�
 - Laser 치료: 대부분의 약이 liver대사를 거치기 때문에 oral agent꺼리는 환자에게 사용.
 pf) laser 치료의 경우 돈 많은 사람 아니고선 별로 추천 안한다.
 2. Candidiasis Candidosis 칸디다증 = moniliasis C. Albicans가 많다 GI, GU에 상주하는 우리의 친구 (normal flora.) 17ま
-pf) 내시경 하다가 식도 점막에 하얀색 판(plaque)이 linear하게 있는 경우 칸디다증을 의심할 수 있다. 면역 저하 상태에서 normal flora가 병원균으로 작용할 수 있기에 자주 생기게 된다. 피부 곰팡이들 은 접히는 곳을 좋아하기 때문에 목 뒤나 사타구니 쪽에 많이 나타난다,
+pf) 내시경 하다가 식도 점막에 하얀색 판(plaque)이 linear하게 있는 경우 칸디다증을 의심할 수 있다. 면역 저하 상태에서 normal flora가 병원균으로 작용할 수 있기에 자주 생기게 된다. 피부 곰팡이들 은 접히는 곳을 좋아하기 때문에 목 뒤나 사타구니 쪽에 많이 나타난다.
 우리 몸에 사는 대표적인 효모균으로 malassezia, candida가 있다. candida는 normal flora이며 oral cavity, upper GI tract, Genitourinary tract에 살고 있다. C. albicans가 asymptomatic하게 나오는 경우가 많다. 그래서 pathogen/normal flora를 잘 구분해야 한다.=>피부염 있고, KOH/culture에서 나왔다면 원인 균주(pathogen)가 된 것.
 - 앞에서 본 진균은 mold, hyphae을 가지고 있고, 칸디다는 yeast이므로 pseudohyphae를 가지고 있음
 - 칸디다 균종도 피부 및 점막에 상재하는 정상균총이고, 숙주 면역기능 저하 시 기회감염 야기
@@ -379,7 +349,6 @@ pf) 잘 모르겠으면 Biopsy해서 곰팡이 stain하면 이틀만에 나옴.
 위생, 면역 떨어져 있고 구강 상태 불량한 환자들 내시경 했을 때의 사진(하얀 판이 기찻길처럼 식도를 쭉-길게 내려간 사진)을 보여주면서 치료법 물어보는 문제 자주 출제됨
 - 식도 캔디다증!
 (교수님께서 언급하신 국가고시 문제 찾아 첨부합니다)
-
 - 칸디다는 피부도 좋아하지만 호흡기-소화기 기도점막도 좋아합니다 : 인후두, 혀, 식도
 -> weight loss
 - 평소에는 침이 칸디다 성장 억제하여 candidiasis가 안생긴다.
@@ -392,8 +361,8 @@ pf) 중환자실의 고령 환자분들이나 영양 상태가 안 좋으신 분
 - 세균일 수도 있지만 오랫동안 안 나으면, candida가 창궐해서 안 낫는 경우가 많다.
 - 거짓균사 형태(pseudohypae)
 - 백태 끼면 거의 candida라고 생각하기. 이런 환자들 내시경 해보면 식도에도 발병해있음.
-
-pf) 위 조커처럼 maceration(입 주위 상처) 형태로도 생긴다. 거짓균사 형태, 아구창의 모습도 관찰 가능하다. 편도 감염 사진과 함께 하얀색 판이 보이면 칸디다증을 생각해야 한다. (국시 단골문제)
+pf) 위 조커처럼 maceration(입 주위 상처) 형태로도 생긴다. 거짓균사 형태, 아구창의 모습도 관찰 가능하다. 편도 감염 사진과 함께 하얀색 판이 보이면 칸디다증을 생각해야 한다.
+위 사진들 주어지고 치료제 묻는 문제가 국시 단골문제로 출제된다.
 3) Candidal intertrigo 칸디다 간찰진(피부스침증)
 (1) 호발부위
 - 유아, 신생아 : neck (애기들 태어나면 목을 못 가눠서 접힌 부위에 땀이 많음), 기저귀 차는 부위(genitourinary tract에 많이 사니까)
@@ -404,16 +373,12 @@ pf) 위 조커처럼 maceration(입 주위 상처) 형태로도 생긴다. 거�
 - candida 무좀으로 진행 가능
 - 캔디다 조갑주위염이 치료가 안 돼서 손톱이 다 날아가는 경우가 있다. (아래 가운데에서 오른쪽의 손톱 주변 사진)
 음낭침범
-
-
-
-
 바로 왼쪽 사진 손을 보면
 candidemia가 있음을 알 수 있다.
 systemic 하게 생긴 경우
 pf) 해당 동그라미 부위처럼 병변 부위 주변에 위성 병변 (딸 병변, 퍼져있는 양상)이 나타나면 Tinea cruris는 아니다. 음낭을 침범하면서 위성 병변이 보이면 Candida 생각해야 한다.
 이외에도 가슴 밑이나 손가락 옆 등 다양한 부위에서 관찰 가능하다.
-(2) 샅 부위에서 Tinea cruris(샅 백선)와 Candidal intertrigo의 차이점
+(2) 샅 부위에서 Tinea cruris(샅 백선)와 Candidal intertrigo의 차이점 26Pま
 15,19ま,21,23Pま25Pま王ま
 샅 백선
 Tinea cruris
@@ -423,11 +388,9 @@ satellite lesion
 (딸/위성 병소)
 ×
 ○
-
 음낭으로 이환
 ×
 ○
-
 4) Diaper candidiasis
 skin fold area에 생기는 형태
 D/Dx : Diaper dermatitis Tinea는 fold부분에 안생기지만 candida는 fold부분에도 생김
@@ -442,9 +405,6 @@ Tx. : antifungal agent + 건조하게 유지
 - 비듬 샴푸 쓸 때, 그 샴푸가 말라세지아 때려 잡을 수 있는 항진균 효과 있는 샴푸다.
 (2) Dx- KOH ☛ 21Pま “Spaghetti & meatball” 뿌셔뿌셔 형태 (short hyphae)
 pf) 앞에서 설명한대로 skin 긁은 뒤 용액 떨어뜨려서 현미경으로 관찰한다.
-
-
-
 Spaghetti & meatball : 짧은 mycelium(균사체)와 수많은 spores(아포)를 볼 수 있음
 (3) D/Dx : 지루피부염, 다른 pityriasis (잔비늘증) 질환 등 몸통에 생기는 다른 여러 피부질환들.
 ; KOH로 감별필요
@@ -453,8 +413,6 @@ Ketoconazole shampoo( Nizoral, 이 샴푸로 머리, 어깨 씻으면 어우러�
 pf) 땀이나 피지 분비를 최대한 관리해야 하며, 치료가 쉽지는 않다.
 23검) head&shoulder 샴푸에 ketoconazole 성분이 있어 직구해서 쓰면 좋다고 하셨습니다...
 (5) Sx : 피부색이 갈색이며 얼룩덜룩함. 유색인종은 하얗게 보이기도 함. 가렵지 않음(mild itch)
-
-
 - 하얗게 보이는 경우 백반증과 감별하기 위해 Wood lamp나 KOH stain하기도 함
 - 미세한 각질(finely scaling), 다양한 색깔(white, pink, or brown), asymptomatic or mild itching
 ▶ Pityrosporum(=Malassezia) folliculitis 여름철 한정, 계절적 변화가 있는 모낭염
@@ -465,7 +423,6 @@ pf) 어루러기가 치료되고 안 되고를 떠나서 그냥 모낭염이 생
 여름철에 국한해서, 몸통 여드름이라 생각하고 항생제 치료해도 낫지 않아 뒤늦게 모낭염을 발견되는 케이스가 많다. (아래 왼쪽 사진)
 Biopsy하면 모낭 안쪽에 빨갛고 땡글땡글한 것이 모여 있는 모습
 치료는 항진균샴푸+ 땀 덜나기
-
 어루러기로 인한 모낭염 Tx. = 항진균제
 빨갛고 동글동글한 것
 : Malassezia colony(spore)
@@ -491,10 +448,7 @@ KOH 로 잘 안 나옴. 확진은 배양소견으로 한다. 근데 꼭 별모�
 19,22ま Itraconazole (heart failure, 부정맥 등 기저질환 없으면 쓴다)
 -> 15ま Potassium iodide[KI]-> azole 계통은 순환기 약과 상호작용이 있어서 대신 사용. (heart failure등의 심장질환 환자에게 itraconazole 못씀)
 갑상샘에 영향을 줘서 사용에 제한 있다.
-
 ; 찔린 곳이 있고 따라서 올라가는 형태.
-
-
 별모양소체
 림프관을 따라 병소가 배열되는 모습
 pf) 별모양소체는 Sporotrichosis뿐 아니라 육아종이 있는 질환에서도 나타나는 소견이다.
@@ -525,7 +479,7 @@ TB ulcer
 TB gumma[결핵성 고무종, TB abscess]
 TB cellulitis
 󰊴 Tuberculids[결핵발진] ☞ 온 몸 or 특정부위에 발진양상
-pf) 특이하다. 균이 나올수도 있고 안 나올수도 있다.
+pf) caseous necrosis가 나타날 때도 있고 특이하다. 균이 나올수도 있고 안 나올수도 있다.
 Papulonecrotic tuberculid[구진괴사성결핵발진]
 Lichen scrofulosorum[샘병태선]
 Erythema induratum[경결홍반]
@@ -549,6 +503,7 @@ Korean Guideline for Tuberculosis, 2011
 - 혈액검사로 memory T cell이 분비하는 IFN-γ의 수치를 측정
 - ex) QuantiFERON(조선대병원) ; 교수님도 언급하셨습니다.
 IGRA는 예방접종 상관 없이 감염자만 양성 나오는 테스트인데, 교수님께서 미국에 있었을 때 IGRA 하셨다고 합니다. 양성 나왔지만, 활성기 결핵은 아니라서 치료하지 않고 살고 있다.결핵균 피부감염은 우리나라에서 굉장히 드문 케이스가 되었기 때문에 넘어간다고 하셨습니다.
+26검) 결핵을 확진하려면 IGRA하고 biopsy로 조직을 얻은 뒤 AFB stain을 하고 TB-PCR까지 해야 결핵인 것을 알 수 있습니다. 교과서나 자료에 나오는 전형적인 결핵 사진은 대부분 인도처럼 결핵 유병률이 높은 지역에서 나온 것들입니다.
 1. Inoculation from an exogenous source 26) 매우 드물다며 넘기셨습니다
 자세한건 알 필요없고 이런런 type이 있다는 거만 알아도된다. 우리나라에서는 보기 어렵다.
 1) Primary inoculation TB[일차접종결핵, primary TB complex, TB chancre]
@@ -558,7 +513,6 @@ IGRA는 예방접종 상관 없이 감염자만 양성 나오는 테스트인데
 - 병인 : 면역력이 정상이거나 강한 사람들에서 주로 생김(중등도 or 고도의 면역을 가진 사람)
 - 호발부위 : 성인은 손가락&손의 등(dorsum), 소아는 발목이나 buttock
 - 투베르쿨린 검사시 매우 강양성으로 나옴
-
 이 사진 보면 중지 정도는 사마귀라고 할 수 있는데, 2번째 손가락은 면역력이 엄청 떨어진거 아닌 이상 사마귀치고 너무 크다. 일반 사마귀 치료도 효과 없고 양상이 심상치 않아서 결핵 생각해봄. 그래서 Tuberculin test 해보니 무려 40mm
 3) Lupus vulgaris[보통루푸스]
 25) 교수님께서 endogenous라고 설명하셨는데, 찾아보니 둘 다 가능하다고 합니다.
@@ -571,10 +525,6 @@ lupus erythematosus, lupus vulgaris에서 나타남.
 - 임상증상 : 안면에서는 심한 조직 파괴(코가 눌러 앉음), 위축 흉터, 켈로이드, 림프부종 등으로
 이리(lupus) 모양 얼굴이 됨.
 - 진단 : PCR 돌리면 양성율이 높다.
-
-
-
-
 이리처럼 생겼다.
 면역력 좋은 사람들이 이렇게 걸리는 것이다.
 사마귀모양피부결핵
@@ -589,13 +539,11 @@ Lupus Vulgaris
 axilla에도 lymph node 쪽에서 검출된다.
 - Mantoux test는 강양성으로 나옴
 Lesion이 drain, sinus 생성 및 , ulcer가 생길 수 있다.
-
 2) TB cutis orificialis[TCO, 구멍피부결핵, TB ulcerosa cutis et mucosae]
 - 호발부위 : 주로 점막 or 피부점막 경계 부위(코, 입, 항문, 비뇨생식기 vagina)
 - 주로 면역저하된 사람에서 많이 발생 → Mantoux test (-)
 - Visceral TB가 피부로 흘러나온다. 특히 lung, larynx, genitourinary tract에 잘생김.
 코나 입술, 항문 쪽 점막, 즉 mucocutaneous border 쪽에서 TB가 나와서 생긴다.
-
 입술에 탱탱 붓고 힘든데, 우리나라에선 이런 환자 보기 힘듦
 대부분 동남아, 인도
 3. Hematogenous spread to the skin 피부가 문제가 아니라 숨을 헐떡임
@@ -619,15 +567,13 @@ Miliary TB는 lung에도 생기고, meninges에도 생기고, 피 타고 여러 
 - 전형적인 병소 크기는 다양 : 2~8㎜
 피부에 띠를 연속성으로 나타나고, 찬 지역을 좋아한다. 피부 보면 따뜻한 피부 영역엔 잘 안 생기고 ,겨울에 더 심해진다.
 2) Lichen scrofulosorum[샘병태선]
-
 3) Erythema induratum[경결홍반] -m/c 결핵 검사 해보기
 - 종아리에 단단하게 뭐가 잡히고 궤양이 생기면 보통 erythema induratum 생각함
 - erythema induratum은 종아리, erythema nodosum은 정강이 – 이렇게 site로 감별가능
 - 조직검사 해보면 꼭 결핵병 감염처럼 보이기 때문에 이것저것 해봐서 안 나오면 결핵균 치료 해보면 낫는 경우 있다.
-
 pf) 무릎 뒤에 생기는 경우가 간혹 있다. 다음 시간에 배울 내용.
 Ch.14 감염 피부질환 - Atypical mycobacteriosis 오히려 문제가 되는 것
-pf) TV의 경우 mycobacterium이 사람 전파도 있지만 자연에서 획득되는 경우도 있다.
+pf) TB의 경우 mycobacterium이 사람 전파도 있지만 자연에서 획득되는 경우도 있다.
 MOTT (Mycobacterium Other Than Tuberculosis)으로 배웠을 건데, 그렇게 치명적이진 않지만 피부에 감염되면 잘 안 낫는다. 진단도 어렵다.
 - 주로 NTM
 - 결핵이나 나병을 일으키는 균을 제외한 항산균을 의미
@@ -663,9 +609,6 @@ M.abscessus
 - Dx : 피부조직검사(skin biopsy) : 중성구가 피부에 침착, TB culture, PCR 통해 감별
 - Tx : 일반적인 TB 치료와 다름( rifampin도 사용은 가능하지만, 보통 항생제 사용),
 minocycline+clarithromycin(TOC) 21,22,23,25ま
-
-
-
 pf) 이런것들이 보균자다.
 sporotrichosis와 증상이
 유사하다.
@@ -698,8 +641,6 @@ Wood’s light로 비췄을 때 산호색으로 나타남
 - 지루 피부염 : ex) 시험기간 머리 비듬
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안 된 줄 알고 많이 다시 온다. Tinea는 terbinafine, Candida는 itraconazole을 쓴다.
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17,22ま23まm/c, 운동선수들 발에 땀이 많아서 잘생김
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) type : Interdigital type[지간형, toe web], Vesicular type[잔물집형],
@@ -719,9 +660,6 @@ Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 
 약이 잘 침투하지 못하기 때문에 사용함. 민간요법 빙초산이 이래서 효과 있음
 터뜨리지 않아야 한다.
 (6) 예방 : 건조한 환경이 중요! 잘 말려야 함
-
-
-
 Toe web/ vesicular/ 모카신 형태 <1 hand 2 feet disease>
 무좀 걸린 발을 오른손으로 만졌다.
 -> 오른손잡이임을 알 수 있음
@@ -771,12 +709,8 @@ systemic 한 약제 사용.
 - Itraconazole(SporanoxⓇ)/turbinafine
 - Fluconazole : 플루코나졸은 예전에 많이 쓰던 약(치료율은 낮은 편, 일주일에 한 번 먹어 p/t 순응도는 높음)
 - Laser 치료: 대부분의 약이 liver대사를 거치기 때문에 oral agent꺼리는 환자에게 사용.
-
-
 Distal subungual onychomycosis(m/c)
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis (rare)
 Candida onychomycosis
 오랫동안 외상 받거나 systemic하게 간, 콩팥 안 좋은 사람들이 손발톱 2차 변형 오는 경우가 있다. 아니면 계속 물어뜯거나 부딪히거나 신발 오래 신고 있거나 해서 발톱 변형이 오면 두꺼워지는데, 그게 발톱 무좀이랑 헷갈리는 경우가 많다. 무좀이 안 낫는다고 대학 병원에 오는데, 그러면 발톱 열심히 갈아서 균이 진짜로 보이는지 culture 해본다. 양성률 얼마 안 나오므로 여러 번 반복하는데, 확진되면 곰팡이 치료한다. 치료는 대신 되게 오래 걸리는데, 머리카락은 2개월~6개월 걸리지만, 발톱은 자라는데 1년에서 1년 6개월 걸린다. 근데 그 무좀균이 먹는 그 발톱은 훨씬 늦게 자란다. 그래서 건강한 발톱이 자랄 때까지 1년 가까이 무좀약을 먹는 경우가 많다. 약은 -azole 또는 turbinafine 계통을 되게 오래 먹는다. 요즘엔 매니큐어처럼 바르는 약도 나왔다.
@@ -822,8 +756,6 @@ Candida onychomycosis
 - Dx : 피부조직검사(skin biopsy) : 중성구가 피부에 침착, TB culture
 - Tx : 일반적인 TB 치료와 다름(결핵약 rifampin 사용X),
 minocycline+clarithromycin(TOC) 21,22ま23ま
-
-
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
 ※ History 특이한 두 가지 질환 王ま
@@ -851,8 +783,6 @@ Wood’s light로 비췄을 때 산호색으로 나타남
 - 지루 피부염 : ex) 시험기간 머리 비듬
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안 된 줄 알고 많이 다시 온다. Tinea는 terbinafine, Candida는 itraconazole을 쓴다.
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17,22まm/c, 운동선수들 발에 땀이 많아서 잘생김
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) type : Interdigital type[지간형, toe web], Vesicular type[잔물집형],
@@ -867,15 +797,11 @@ dry squamous[각화형, 건조비늘형]
 민간요법으로 식초액에 담그는 경우 chemical burn 위험.
 무좀 때문에 상처가 생겨 세균이 들어가면 봉와직염이 생길 수 있다. 봉와직염에 걸린 사람은 무좀 있는지 살펴봐야 한다.
 (4) 진단 : KOH검사 및 진균 배양 검사 (발에 생긴 병변 중 발백선이 아닌 것이 많기 때문)
-(5) 치료 : Tropic
-Antifungal, -azole계열, Lamisil
+(5) 치료 : Tropic Antifungal, -azole계열, Lamisil
 Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 각질이 두꺼워서
 약이 잘 침투하지 못하기 때문에 사용함. 민간요법 빙초산이 이래서 효과 있음
 터뜨리지 않아야 한다.
 (6) 예방 : 건조한 환경이 중요! 잘 말려야 함
-
-
-
 Toe web/ vesicular/ 모카신 형태 <1 hand 2 feet disease>
 무좀 걸린 발을 오른손으로 만졌다.
 -> 오른손잡이임을 알 수 있음
@@ -925,12 +851,8 @@ systemic 한 약제 사용.
 - Itraconazole(SporanoxⓇ)/turbinafine
 - Fluconazole : 플루코나졸은 예전에 많이 쓰던 약(치료율은 낮은 편, 일주일에 한 번 먹어 p/t 순응도는 높음)
 - Laser 치료: 대부분의 약이 liver대사를 거치기 때문에 oral agent꺼리는 환자에게 사용.
-
-
 Distal subungual onychomycosis(m/c)
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis (rare)
 Candida onychomycosis
 오랫동안 외상 받거나 systemic하게 간, 콩팥 안 좋은 사람들이 손발톱 2차 변형 오는 경우가 있다. 아니면 계속 물어뜯거나 부딪히거나 신발 오래 신고 있거나 해서 발톱 변형이 오면 두꺼워지는데, 그게 발톱 무좀이랑 헷갈리는 경우가 많다. 무좀이 안 낫는다고 대학 병원에 오는데, 그러면 발톱 열심히 갈아서 균이 진짜로 보이는지 culture 해본다. 양성률 얼마 안 나오므로 여러 번 반복하는데, 확진되면 곰팡이 치료한다. 치료는 대신 되게 오래 걸리는데, 머리카락은 2개월~6개월 걸리지만, 발톱은 자라는데 1년에서 1년 6개월 걸린다. 근데 그 무좀균이 먹는 그 발톱은 훨씬 늦게 자란다. 그래서 건강한 발톱이 자랄 때까지 1년 가까이 무좀약을 먹는 경우가 많다. 약은 -azole 또는 turbinafine 계통을 되게 오래 먹는다. 요즘엔 매니큐어처럼 바르는 약도 나왔다.
@@ -977,8 +899,6 @@ Candida onychomycosis
 - Dx : 피부조직검사(skin biopsy) : 중성구가 피부에 침착, TB culture
 - Tx : 일반적인 TB 치료와 다름(결핵약 rifampin 사용X),
 minocycline+clarithromycin(TOC) 21,22ま23Pま
-
-
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
 ※ History 특이한 두 가지 질환 王ま
@@ -1028,12 +948,9 @@ endothrix는 대부분 형광(-)이며 주로 Trichophyton. 즉 Wood's light를 
 요즘은 별개로 PCR 돌려서 확인하는 방법 주로 사용한다.
 (4) D/Dx : 머리 빠지는 질환들 감별해야 – 지루성피부염 등
 두부백선은 환자 머리카락을 들어올려보면 딱지까지 같이 들어 올려지는 경우가 많음
-
 KOH 사진: 노폐물이랑 각질 tinea hyphae가 겹쳐 보여서 이렇게 잘나오기 힘들다. KOH 양성률이 70%를 넘지 못함 즉, 30%는 놓치게 된다. 그래서 culture하는 것.
 black dot, ring worm(모발이 뚝뚝 끊어져 점처럼 남았다.)
 kerion celsii
-
-
 5) Tinea Cruris 샅백선(서혜부백선) ; 남자가 군대가면 많이 생기고 습진으로 오해.
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) 증상(사타구니쪽) : scrotum에는 이환되지 않음(칸디다와 차이점). 22Pま 19Pま17ま
@@ -1049,8 +966,6 @@ kerion celsii
 - 지루 피부염 : ex) 시험기간 머리 비듬
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안 된 줄 알고 많이 다시 온다. Tinea는 terbinafine, Candida는 itraconazole을 쓴다.
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17ま m/c, 운동선수들이 발에 땀이 많아서 잘생김
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) type : Interdigital type[지간형, toe web], Vesicular type[잔물집형],
@@ -1072,9 +987,6 @@ Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 
 손으로 가려운 발을 만져서
 손 + 발이 같이 나타나는 경우가 많다.
 1hand 2 feet disease
-
-
-
 모카신 형태 1 hand 2 feet disease
 무좀 걸린 발을 오른손으로 만졌다.
 -> 오른손잡이임을 알 수 있음
@@ -1134,10 +1046,7 @@ KOH 로 잘 안 나옴. 확진은 배양소견으로 한다. 근데 꼭 별모�
 19ま Itraconazole (heart failure, 부정맥 등 기저질환 없으면 쓴다), Terbinafine, Amphotericin B
 Potassium iodide[KI] 15ま ->azole 계통은 순환기 약과 상호작용이 있어서 대신 사용
 갑상샘에 영향을 줘서 사용에 제한 있다.
-
 ; 찔린 곳이 있고 따라서 올라가는 형태.
-
-
 별모양소체
 림프관을 따라 병소가 배열되는 모습
 참고. 15년도 교수님 말씀.
@@ -1209,8 +1118,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 - Tx : 일반적인 TB 치료와 다름(결핵약 rifampin 사용x), minocycline + clarithromycin 21ま
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
-
-
 ※ History 특이한 두 가지 질환 王ま
 ① Sporotrichosis (스포로트릭스증) : 정원사가 가시에 찔림.
 ② 수족관/수영장/수조 육아종[swimming pool/aquarium/fish tank granuloma]
@@ -1227,8 +1134,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 - Tx : 일반적인 TB 치료와 다름(결핵약 rifampin 사용x), minocycline + clarithromycin
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
-
-
 ※ History 특이한 두 가지 질환 王ま
 ① Sporotrichosis (스포로트릭스증) : 정원사가 가시에 찔림.
 ② 수족관/수영장/수조 육아종[swimming pool/aquarium/fish tank granuloma]
@@ -1265,7 +1170,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 ④ amphotericin B
 ⑤ KI
 답 : ⑤ KI
-[출처] 17년 11월 23일 17번 김효진 학습부 /나찬호 교수님/ 복원자 : 김효진
 [풀이] 매년 출제되는 왕마입니다.
 [관련내용] 장미가시에 찔린 상태이므로 심재곰팡이증의 치료제를 묻는 문제입니다. 보기 5개는 모두 치료제에 해당하나 심부전과 고지혈증을 앓고 있다고 하여 broadspectrum을 가진 itraconazole을 제외하고 피부에 국한되었다는 단서로 KI를 답으로 고를 수 있습니다.
 <2016> 2015, 2014 기출문제 동일
@@ -1277,7 +1181,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 ④ Tinea versicolor
 ⑤ Erythema Multiforme
 [정답] : 1
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 13,14,15기출에서는 치료방법을 물었습니다. 이번에는 치료법이 아닌 진단명을 물었습니다. 올해는 치료법을 묻지 않았지만, 울혈성 심부전과 고지혈증 등을 앓고 있다면 치료로 Itraconazole을 사용하는 것이 아닌 KI를 사용한다는 것을 꼭 숙지하고 계셔야 합니다.
 (Itraconazole 복용시 : 심부전, HIV 환자에게 사용시 반드시 조심해야함! drug interaction 때문에)
 1번을 제외하고 답가지가 역시 복원되지 않아서 임의로 채워넣었습니다.
@@ -1338,11 +1241,8 @@ endothrix는 대부분 형광(-)이며 주로 Trichophyton. 즉 Wood's light를 
 (4) D/Dx : 머리 빠지는 질환들 감별해야 – 지루성피부염 등
 두부백선은 환자 머리카락을 들어올려보면 딱지까지 같이 들어 올려지는 경우가 많음
 kerion celsii
-
 KOH 사진: 노폐물이랑 각질 tinea hyphae가 겹쳐 보여서 이렇게 잘나오기 힘들다. KOH 양성률이 70%를 넘지 못함 즉, 30%는 놓치게 된다. 그래서 culture하는 것.
 black dot, ring worm(모발이 뚝뚝 끊어져 점처럼 남았다.)
-
-
 2) Tinea Barbae 수염백선, 수발백선 수염 기른 농부, 목축업하시는 분들에서..
 (1) type : superficial vs deep ☞ deep type은 systemic하게 약을 먹어야 한다.
 (2) 원인균 : T. rubrum(표재형의 대부분), T. mentagrophytes(심재형), T. verrucosum(심재형)
@@ -1352,9 +1252,6 @@ black dot, ring worm(모발이 뚝뚝 끊어져 점처럼 남았다.)
 - Deep nodular suppurative lesion : like kerion(=독창, 단발포진) 즉 심재형은 머리백선과 유사
 (4) 진단 : KOH를 통해 균주확인
 (5) 치료 : Oral 제재 Tx.는 tinea capitis와 유사
-
-
-
 - 둥글게 둥글게 생긴 것이 특징. 오랫동안 방치되면 육아종성 모양이 됨 (맨 오른쪽 사진)
 털 있는 부위는 가급적이면 약을 먹는 것이 좋다.
 3) Tinea faciale 얼굴백선 (수업중 말씀 않으셨지만 검색결과 이것도 T. rubrum(m/c))
@@ -1364,7 +1261,6 @@ black dot, ring worm(모발이 뚝뚝 끊어져 점처럼 남았다.)
 애들이 많고 성인은 적음
 (2) 진단 : 오진될 확률이 있으므로 꼭 KOH 검사 및 배양검사
 (3) 예후가 좋기 때문에 빠르게 치료하는 것이 좋다.
-
 동전, 원형 형태의 병변
 discoid lupus와 감별 어려움.->R/O잘해야 한다.
 둥글둥글하게 margin이 퍼져나가면
@@ -1373,7 +1269,6 @@ discoid lupus와 감별 어려움.->R/O잘해야 한다.
 - 애완동물로부터 옮았을 확률 있음
 - 스테로이드로 치료했다가 낫지 않아서 코 쪽까지 퍼지는 형태
 ↳ 스테로이드는 염증을 가라앉히지만 제균 효과는 없음
-
 4) Tinea Corporis (Tinea circinata) 체부백선 몸통백선
 (1) 원인균 : T. rubrum(m/c), M. canis, T. mentagrophytes, T. tonsurans, M. ferrugineum, M. gypeseum
 (2) 증상
@@ -1383,13 +1278,9 @@ discoid lupus와 감별 어려움.->R/O잘해야 한다.
 → 장미색비강진 등과 유사하기 때문에 꼭 KOH해야
 (4) 치료 - 대부분 topical therapy 머리쪽 병변과는 달리 topical만 열심히 해도 나을 수 있다. 19ま18ま
 - extensive하면 systemic antifungal treatment
-
 central은 healing되는데 margin 쪽은 뻗어나감
 (스테로이드 써서 치료되는 것처럼 보였지만 결국 margin쪽으로 퍼져나감)
 ↳ 스테로이드는 제균 효과가 없다!
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
@@ -1406,7 +1297,6 @@ Tx. Anti-fungal therapy
 손으로 가려운 발을 만져서
 손 + 발이 같이 나타나는 경우가 많다.
 1hand 2 feet disease
-
 -> 위의 두 질환은 history taking, KOH 검사 등으로 진단을 빨리 하는 것이 중요
 5) Tinea Cruris 샅백선(서혜부백선) ; 남자가 군대가면 많이 생기고 습진으로 오해.
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
@@ -1423,8 +1313,6 @@ Tx. Anti-fungal therapy
 - 지루 피부염 : ex) 시험기간 머리 비듬
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안 된 줄 알고 많이 다시 온다.
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17ま m/c, 운동선수들이 발에 땀이 많아서 잘생김
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) type : Interdigital type[지간형, toe web], Vesicular type[잔물집형],
@@ -1443,9 +1331,6 @@ dry squamous[각화형, 건조비늘형]
 Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 각질이 두꺼워서
 약이 잘 침투하지 못하기 때문에 사용함.
 (6) 예방 : 건조한 환경이 중요! 잘 말려야 함
-
-
-
 모카신 형태 1 hand 2 feet disease
 무좀 걸린 발을 오른손으로 만졌다.
 -> 오른손잡이임을 알 수 있음
@@ -1484,12 +1369,8 @@ Terbinafine(LamisilⓇ), Itraconazole(SporanoxⓇ)
 피부감염은 보통 distal에 되기 쉬운데 prox.부터->systemic한 감염 시사한다.
 ③ White superficial onychomycosis : 발톱 상층만 하얗게. (드물다)
 ④ Candida onychomycosis : 칸디다 감염으로 발생. 무식하게 많이 파괴됨
-
-
 Distal subungual onychomycosis(m/c)
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis (rare)
 Candida onychomycosis
 (3) 증상 : yellowish discoloration, brittle(잘 부서짐, 조갑박리), subungual keratosis(두꺼워짐)
@@ -1521,12 +1402,6 @@ systemic 한 약제 사용.
 거짓균사 형태
 아구창
 편도 감염
-
-
-
-
-
-
 perleche
 oral candidiasis
 esophageal candidiasis
@@ -1535,10 +1410,6 @@ esophageal candidiasis
 - 유아, 신생아 : neck(애기들 태어나면 목을 못 가누니까), 기저귀 차는 부위
 → 일반적 steroid 치료해보고 호전되지 않으면 antifungal Tx, 파우더 뿌림
 - 모든 접히는 부위, 샅, 겨드랑이, buttock, 배 접히는 부위, 배꼽 주위, 손가락 사이, 손발톱 주변, 음낭침범 21Pま
-
-
-
-
 (2) 샅 부위에서 Tinea cruris(샅 백선)와 Candidal intertrigo의 차이점19ま,15ま,21Pま王
 ★★★ 21P曰) 이 내용이 보기 중에 하나로 들어가 있을 겁니다.
 샅 백선
@@ -1549,11 +1420,9 @@ satellite lesion
 (딸/위성 병소)
 ×
 ○
-
 음낭으로 이환
 ×
 ○
-
 4) Diaper candidiasis
 skin fold area에 생기는 형태
 D/Dx : Diaper dermatitis Tinea는 fold부분에 안생기지만 candida는 fold부분에도 생김
@@ -1624,13 +1493,9 @@ Tx. : antifungal agent + 건조하게 유지
 → 장미색비강진 등과 유사하기 때문에 꼭 KOH해야
 (4) 치료 - 대부분 topical therapy 머리쪽 병변과는 달리 topical만 열심히 해도 나을 수 있다. 19ま18ま
 - extensive하면 systemic antifungal treatment
-
 central은 healing되는데 margin 쪽은 뻗어나감
 (스테로이드 써서 치료되는 것처럼 보였지만 결국 margin쪽으로 퍼져나감)
 ↳ 스테로이드는 제균 효과가 없다!
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
@@ -1644,7 +1509,6 @@ which the follicles are distended with viscid purulent material.
 무분별한 국소 스테로이드(topical corticosteroid, calcineurin inhibitor) 사용으로 나타나는 비전형적인 임상양상. 즉, 진균피부감염 환자가 위 약제를 사용했을 때, 일시적으로 피부병변이 호전되는 것처럼 보이나 균주가 사멸된 것이 아니므로 계속해 재발, 호전과 재발을 반복하며 생김.
 Tx. Anti-fungal therapy
 ← Tinea incognito
-
 -> 위의 두 질환은 history taking, KOH 검사 등으로 진단을 빨리 하는 것이 중요
 <19 기출>
 <16 기출> - 13.14년도 동일 문항 출제
@@ -1679,8 +1543,6 @@ Kerion celsii(독창)- 심한형태 는 모낭 침범하므로 systemic 치료 �
 - ketoconazole 계열 shampoo(니조랄), 모발 살리려면 보통 2~4개월 치료해야
 - 모낭침범질환은 영구적인 흉터성 탈모를 유발해서 oral agents를 꼭 사용해야한다.
 kerion celsii ↑
-
-
 2) Tinea Barbae 수염백선, 수발백선 수염 기른 목축업하시는 분들에서..
 (1) type : superficial vs deep ☞ deep type은 systemic하게 약을 먹어야 한다.
 (2) 원인균 : T. rubrum(표재형의 대부분), T. mentagrophytes(심재형), T. verrucosum(심재형)
@@ -1690,9 +1552,6 @@ kerion celsii ↑
 - Deep nodular suppurative lesion : like kerion(=독창, 단발포진) 즉 심재형은 머리백선과 유사
 (4) 진단 : KOH를 통해 균주확인
 (5) 치료 : Oral 제재 Tx.는 tinea capitis와 유사
-
-
-
 - 둥글게 둥글게 생긴 것이 특징. 오랫동안 방치되면 육아종성 모양이 됨 (맨 오른쪽 사진)
 털 있는 부위는 가급적이면 약을 먹는 것이 좋다.
 3) Tinea faciale 얼굴백선 (수업중 말씀 않으셨지만 검색결과 이것도 T. rubrum(m/c))
@@ -1702,7 +1561,6 @@ kerion celsii ↑
 애들이 많고 성인은 적음
 (2) 진단 : 오진될 확률이 있으므로 꼭 KOH 검사 및 배양검사
 (3) 예후가 좋기 때문에 빠르게 치료하는 것이 좋다.
-
 동전, 원형 형태의 병변
 discoid lupus와 감별 어려움.
 둥글둥글하게 margin이 퍼져나가면
@@ -1717,13 +1575,9 @@ discoid lupus와 감별 어려움.
 → 장미색비강진 등과 유사하기 때문에 꼭 KOH해야
 (4) 치료 - 대부분 topical therapy 19ま18ま
 - extensive하면 systemic antifungal treatment
-
 central은 healing되는데 margin 쪽은 뻗어나감
 (스테로이드 써서 치료되는 것처럼 보였지만 결국 margin쪽으로 퍼져나감)
 ↳ 스테로이드는 제균 효과가 없다!
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
@@ -1733,7 +1587,6 @@ tinea incognito
 ② Tinea incognito 잠행백선 19ま 19Pま18Pま王ま
 무분별한 국소 스테로이드(topical corticosteroid, calcineurin inhibitor) 사용으로 나타나는 비전형적인 임상양상. 즉, 진균피부감염 환자가 위 약제를 사용했을 때, 일시적으로 피부병변이 호전되는 것처럼 보입니다. 그로테스크하게 나타남. Tx. Anti-fungal therapy
 ← Tinea incognito
-
 -> 위의 두 질환은 history taking, KOH 검사 등으로 진단을 빨리 하는 것이 중요
 5) Tinea Cruris 샅백선(서혜부백선) ; 남자가 군대가면 많이 생기고 습진으로 오해.
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
@@ -1750,8 +1603,6 @@ tinea incognito
 - Seborrheic dermatitis(지루 피부염) : ex) 시험기간 머리 비듬
 (5) 진단 : KOH검사, 배양검사
 (6) 치료 : antifungal 치료해주며 건조하게 유지(환기, 환풍), 라미실/steroid 사용 시 더 심해질 수 있음/ 치료 후 postinflammatory hyperpigmentation으로 색깔이 남아있어서 치료가 안된 줄 알고 많이 다시 온다.
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17ま m/c, 운동선수들이 발에 땀이 많아서 잘생김
 손으로 가려운 발을 만져서
 손 + 발이 같이 나타나는 경우가 많다.
@@ -1761,7 +1612,8 @@ tinea incognito
 dry squamous[각화형, 건조비늘형]
 (3) 증상 : 지간형(m/c), 소수포형, 각화형, 사실 구분은 어렵다
 → 한 환자에서 두 가지의 병형이 동반 可
-- 지간형 : 제 4지간에 m/c(4번째와 5번째 발가락 사이) 19ま 14,15,17ま,18ま
+- 지간형 : 제 4지간에 m/c(4번째와
+5번째 발가락 사이) 19ま 14,15,17ま,18ま
 제3지간 (2nd 흔함), 소양감, 다한증 동반시 냄새
 - 소수포형 : 소수포 안에는 점액성의 황색 장액
 - 각화형 : 발바닥 정상피부색의 각질층이 두꺼워지고, 긁으면 가루 떨어짐, 만성/난치성.
@@ -1772,9 +1624,6 @@ dry squamous[각화형, 건조비늘형]
 Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 각질이 두꺼워서
 약이 잘 침투하지 못하기 때문에 사용함.
 (6) 예방 : 건조한 환경이 중요! 잘 말려야 함
-
-
-
 모카신 형태 1 hand 2 feet disease
 8) Tinea Unguium, Onychomycosis, 손발톱백선 발톱무좀의 최강자
 - 손발톱은 혈관無, inert state임 → drug 도달 힘듬 → 오래 먹어야됨, 2~4개월 anti-fungal agents
@@ -1783,16 +1632,11 @@ Keratolytic agents(salicylic acid, lactic acid, urea cream) - 손, 발바닥은 
 (2) distal vs prox. 구분 14, 15, 17ま
 ① Distal subungual onychomycosis (m/c) : 원위부부터, 손발무좀 있던 사람인 경우
 ② Prox. subungual onychomycosis (rare) : 근위부부터, 발톱뿌리부터 감염
-안좋다.(HI
-V, DM 등 immunocompromised p/t)19ま18ま
+안좋다.(HIV, DM 등 immunocompromised p/t)19ま18ま
 ③ White superficial onychomycosis : 발톱 상층만 하얗게. (드물다)
 ④ Candida onychomycosis : 칸디다 감염으로 발생
-
-
 Distal subungual onychomycosis
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis
 Candida onychomycosis
 (3) 증상 : yellowish discoloration, brittle(잘 부서짐, 조갑박리), subungual keratosis(두꺼워짐)
@@ -1819,9 +1663,6 @@ systemic 한 약제 사용.
 광범위 항생제 사용시 유발할 수 있음
 2) Perleche 구각미란증 angular cheilitis(구각염)
 원인균 : 1번은 candida, 2번은 bacteria S. aureus, Gram(-)로 추정함.
-
-
-
 perleche
 oral candidiasis
 esophageal candidiasis
@@ -1830,9 +1671,6 @@ esophageal candidiasis
 - 유아, 신생아 : neck(애기들 태어나면 목을 못 가누니까), 기저귀 차는 부위
 → 일반적 steroid 치료해보고 호전되지 않으면 antifungal Tx, 파우더 뿌림
 - 모든 접히는 부위, 샅, 겨드랑이, buttock, 배 접히는 부위, 배꼽 주위, 손가락 사이, 손발톱 주변
-
-
-
 (2) 샅 부위에서 Tinea cruris(샅 백선)와 Candidal intertrigo의 차이점 19ま,15ま
 샅 백선
 Tinea cruris
@@ -1842,11 +1680,9 @@ satellite lesion
 (딸/위성 병소)
 ×
 ○
-
 음낭으로 이환
 ×
 ○
-
 ① HIV 환자에서 proximal subungal onychomycosis가 흔하게 나타납니다.
 ② 음낭을 침범하고 위성병소가 있다면 칸디다증일 확률이 높습니다. (o)
 ③ 발 백선은 4번째 지간에 가장 많이 발생합니다.
@@ -1909,10 +1745,7 @@ KOH 로 잘 안 나옴. 확진은 배양소견으로 한다
 19ま Itraconazole (갑상선 질환 있으면), Terbinafine, Amphotericin B,
 Potassium iodide[KI] 15ま -> azole 계통은 순환기 약과 상호작용이 있어서 대신 사용
 갑상샘에 영향을 줘서 사용에 제한 있다.
-
 ; 찔린 곳이 있고 따라서 올라가는 형태.
-
-
 별모양소체
 림프관을 따라 병소가 배열되는 모습
 참고. 15년도 교수님 말씀.
@@ -1952,8 +1785,6 @@ M.abscessus
 - Tx : 일반적인 TB 치료와 다름(결핵약 rifampin 사용x), minocycline + clarithromycin
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
-
-
 ※ History 특이한 두 가지 질환 王ま
 ① Sporotrichosis (스포로트릭스증) : 정원사가 가시에 찔림.
 ② 수족관/수영장/수조 육아종[swimming pool/aquarium/fish tank granuloma]
@@ -1981,7 +1812,6 @@ M.abscessus
 ④ amphotericin B
 ⑤ KI
 답 : ⑤ KI
-[출처] 17년 11월 23일 17번 김효진 학습부 /나찬호 교수님/ 복원자 : 김효진
 [풀이] 매년 출제되는 왕마입니다.
 [관련내용] 장미가시에 찔린 상태이므로 심재곰팡이증의 치료제를 묻는 문제입니다. 보기 5개는 모두 치료제에 해당하나 심부전과 고지혈증을 앓고 있다고 하여 broadspectrum을 가진 itraconazole을 제외하고 피부에 국한되었다는 단서로 KI를 답으로 고를 수 있습니다.
 <2016> 2015, 2014 기출문제 동일
@@ -1993,7 +1823,6 @@ M.abscessus
 ④ Tinea versicolor
 ⑤ Erythema Multiforme
 [정답] : 1
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 13,14,15기출에서는 치료방법을 물었습니다. 이번에는 치료법이 아닌 진단명을 물었습니다. 올해는 치료법을 묻지 않았지만, 울혈성 심부전과 고지혈증 등을 앓고 있다면 치료로 Itraconazole을 사용하는 것이 아닌 KI를 사용한다는 것을 꼭 숙지하고 계셔야 합니다.
 (Itraconazole 복용시 : 심부전, HIV 환자에게 사용시 반드시 조심해야함! drug interaction 때문에)
 1번을 제외하고 답가지가 역시 복원되지 않아서 임의로 채워넣었습니다.
@@ -2046,8 +1875,6 @@ Kerion celsii(독창)- 심한형태 는 모낭 침범하므로 systemic 치료 �
 - ketoconazole 계열 shampoo(니조랄), 모발 살리려면 보통 2~4개월 치료해야
 - 모낭침범질환은 oral agents를 꼭 사용해야한다.
 kerion celsii ↑
-
-
 5) Tinea Cruris 샅백선(서혜부백선) ; 남자가 군대가면 많이 생기고 습진으로 오해.
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 (2) 증상(성기쪽) : scrotum에는 이환되지 않음. 19Pま17ま
@@ -2065,8 +1892,6 @@ kerion celsii ↑
 topical antifungal 사용 시
 빨간 염증 반응 후 갈색으로 변화한 후 시간이 지난 후 완전히 돌아옴
 습진이 아니다!
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot 17ま m/c, 운동선수들이 발에 땀이 많아서 잘생김
 (1) 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 손으로 가려운 발을 만져서
@@ -2084,9 +1909,6 @@ dry squamous[각화형, 건조비늘형]
 (4) 진단 : KOH검사 및 진균 배양 검사 (발에 생긴 병변 중 발백선이 아닌 것이 많기 때문)
 (5) 치료 : azole계열, Lamisil, Keratolytic agents(salicylic acid, lactic acid, urea cream)
 (6) 예방 : 건조한 환경이 중요! 잘 말려야 함
-
-
-
 만성무좀 2 feet 1 hand disease
 ★ id eruption(reaction) 이드반응 = Dermatophytid of the hand
 - 정의 : 백선의 염증성 병소에서 생산된 병원균의 대사물질 또는 균자체가 혈행성으로 전신에 순 환되어 감작된 피부에 반응하여 국소 혹은 전신에 피부발진이 발생하는 것. 면역반응에 의함
@@ -2107,12 +1929,8 @@ eg) 발에 물집 등을 심하게 긁었을 때 몸통/사지에서 유사한 �
 안좋다.(HIV, DM 등 immunocompromised p/t)18ま
 ③ White superficial onychomycosis : 발톱 상층만 하얗게. (드물다)
 ④ Candida onychomycosis : 칸디다 감염으로 발생
-
-
 Distal subungual onychomycosis
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis
 Candida onychomycosis
 (3) 증상 : yellowish discoloration, brittle(잘 부서짐, 조갑박리), subungual keratosis(두꺼워짐)
@@ -2185,10 +2003,7 @@ Dimorphic fungus (37℃에서는 yeast form, 실온(25℃)에서는 균사체 my
 Itraconazole, Terbinafine, Amphotericin B,
 Potassium iodide[KI] 15ま -> Itraconazole 등이 간독성이 심해서 대신 사용하기도,
 여드름과 같은 부작용 심해서 요즘 잘 안씀.
-
 ; 찔린 곳이 있고 따라서 올라가는 형태.
-
-
 별모양소체
 림프관을 따라 병소가 배열되는 모습
 <17 기출>
@@ -2200,7 +2015,6 @@ Potassium iodide[KI] 15ま -> Itraconazole 등이 간독성이 심해서 대신 
 ④ amphotericin B
 ⑤ KI
 답 : ⑤ KI
-[출처] 17년 11월 23일 17번 김효진 학습부 /나찬호 교수님/ 복원자 : 김효진
 [풀이] 매년 출제되는 왕마입니다.
 [관련내용] 장미가시에 찔린 상태이므로 심재곰팡이증의 치료제를 묻는 문제입니다. 보기 5개는 모두 치료제에 해당하나 심부전과 고지혈증을 앓고 있다고 하여 broadspectrum을 가진 itraconazole을 제외하고 피부에 국한되었다는 단서로 KI를 답으로 고를 수 있습니다.
 <16 기출>
@@ -2212,7 +2026,6 @@ Potassium iodide[KI] 15ま -> Itraconazole 등이 간독성이 심해서 대신 
 ④ Tinea versicolor
 ⑤ Erythema Multiforme
 [정답] : 1
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 13,14,15기출에서는 치료방법을 물었습니다. 이번에는 치료법이 아닌 진단명을 물었습니다. 올해는 치료법을 묻지 않았지만, 울혈성 심부전과 고지혈증 등을 앓고 있다면 치료로 Itraconazole을 사용하는 것이 아닌 KI를 사용한다는 것을 꼭 숙지하고 계셔야 합니다.
 (Itraconazole 복용시 : 심부전, HIV 환자에게 사용시 반드시 조심해야함! drug interaction 때문에)
 1번을 제외하고 답가지가 역시 복원되지 않아서 임의로 채워넣었습니다.
@@ -2242,8 +2055,6 @@ Potassium iodide[KI] 15ま -> Itraconazole 등이 간독성이 심해서 대신 
 - Tx : 일반적인 TB 치료와 다름(결핵약 사용x), minocycline + clarithromycin
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
-
-
 <18, 16, 15, 14, 13 동일 기출>
 82
 47세 여자환자가 손등에 발생한 압통성 결절을 주소로 내원하였다. 1개월 전 수족관 청소
@@ -2282,13 +2093,9 @@ Potassium iodide[KI] 15ま -> Itraconazole 등이 간독성이 심해서 대신 
 → 장미색비강진 등과 유사하기 때문에 꼭 KOH해야
 (4) 치료 - 대부분 topical therapy 18ま
 - extensive하면 systemic antifungal treatment
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
-
 central은 healing되는데 margin 쪽은 뻗어나감
 ★Tinea Corporis의 특이한 아형 두가지
 ① Fungal folliculitis (Majocchi granuloma) : 만성형, 종기 형태로 발견됨
@@ -2298,7 +2105,6 @@ which the follicles are distended with viscid purulent material.
 ② Tinea incognito 잠행백선 19Pま18Pま王ま 요즘 많이 발병한다고 하셨어요!
 무분별한 국소 스테로이드(topical corticosteroid, calcineurin inhibitor) 사용으로 나타나는 비전형적인 임상양상. 즉, 진균피부감염 환자가 위 약제를 사용했을 때, 일시적으로 피부병변이 호전되는 것처럼 보입니다. 그로테스크하게 나타남. Tx. Anti-fungal therapy
 ← Tinea incognito
-
 <16 기출>
 25
 28세 남자환자가 3개월 전부터 몸통에 발생한 여러 개의 홍반성 판을 주소로 내원하였다. 개인의원에서 습진 의심하에 스테로이드 연고 치료 후 일시적으로 호전을 보였으나 점차 심해지는 양상이었다. 환자는 집에서 고양이를 키우고 있다고 한다. 의심되는 병명과 가장 먼저 해보아야할 검사방법은?
@@ -2367,8 +2173,6 @@ which the follicles are distended with viscid purulent material.
 ▶ D/Dx : 칸디다증(소수포가 융합, 주위에 위성병변 형성, 균사가 가늘고 가성균사 형성)
 ▶ 진단 : KOH검사, 배양검사
 ▶ 치료 : antifungal 치료해주며 건조하게 유지
-
-
 6) Tinea Pedis 발백선, 발무좀, athlete's foot m/c, 운동선수들이 발에 땀이 많아서 잘생김 17ま
 ▶ 원인균 : T. rubrum(m/c), T. mentagrophytes, E. floccossum
 손으로 가려운 발을 만져서
@@ -2384,9 +2188,6 @@ dry squamous[각화형, 건조비늘형]
 민간요법으로 식초액에 담그는 경우 chemical burn 위험.
 ▶ 진단 : KOH검사 및 진균 배양 검사 (발에 생긴 병변 중 발백선이 아닌 것이 많기 때문)
 ▶ 치료 : azole계열, Lamisil
-
-
-
 ★ id eruption(reaction) 이드반응 = Dermatophytid of the hand
 - 정의 : 백선의 염증성 병소에서 생산된 병원균의 대사물질 또는 균자체가 혈행성으로 전신에 순환되어 감작된 피부에 반응하여 국소 혹은 전신에 피부발진이 발생하는 것. 면역반응에 의함
 - 원발병소에서 염증, 습진 등이 매우 심할 경우 → 멀리 떨어진 곳까지 2차적으로 염증소견이 생길 수 있음.
@@ -2405,12 +2206,8 @@ eg) 발에 물집 등을 심하게 긁었을 때 몸통/사지에서 유사한 �
 안좋다. (HIV, DM 등 immunocompromised p/t)
 ③ White superficial onychomycosis : 발톱 상층만 하얗게. (드물다)
 ④ Candida onychomycosis : 칸디다 감염으로 발생
-
-
 Distal subungual onychomycosis
 White superficial onychomycosis
-
-
 Prox. subungual onychomycosis
 Candida onychomycosis
 ▶ 증상 : yellowish discoloration, brittle(잘 부서짐, 조갑박리), subungual keratosis(두꺼워짐)
@@ -2451,7 +2248,6 @@ Candida onychomycosis
 ④ amphotericin B
 ⑤ KI
 답 : ⑤ KI
-[출처] 17년 11월 23일 17번 김효진 학습부 /나찬호 교수님/ 복원자 : 김효진
 [풀이] 매년 출제되는 왕마입니다.
 [관련내용] 장미가시에 찔린 상태이므로 심재곰팡이증의 치료제를 묻는 문제입니다. 보기 5개는 모두 치료제에 해당하나 심부전과 고지혈증을 앓고 있다고 하여 broadspectrum을 가진 itraconazole을 제외하고 피부에 국한되었다는 단서로 KI를 답으로 고를 수 있습니다.
 Ⅱ. 심재곰팡이증 Deep mycoses : Sporotrichosis 王ま 17ま 18Pま
@@ -2471,10 +2267,7 @@ Dimorphic fungus(37℃에서는 yeast form, 실온(25℃)에서는 균사체 myc
 - Itraconazole, Terbinafine, Amphotericin B,
 Potassium iodide[KI] 15ま -> Itraconazole 등이 듣지 않으면 사용,
 부작용 심해서 요즘 잘 안씀.
-
 ; 찔린 곳이 있고 따라서 올라가는 형태.
-
-
 별모양소체
 림프관을 따라 병소가 배열되는 모습
 참고. 15년도 교수님 말씀.
@@ -2493,7 +2286,6 @@ Potassium iodide[KI] 15ま -> Itraconazole 등이 듣지 않으면 사용,
 ④mycobacterium marinum, clarithromycin
 ⑤mycobacterium haemophilium, rifampicin
 답: ④
-[출처] 17년 11월 23일 17번 김효진 학습부 /나찬호 교수님/ 복원자 : 김효진
 [풀이] 14년도 기출과 동일합니다.
 [관련내용]
 Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
@@ -2509,8 +2301,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 - Tx : 일반적인 TB 치료와 다릅니다, minocycline + clarithromycin
 ☞암기법.
 마린놈(마린보이)(marinum) 민호(minocycline) 어항 닦다가 클났네(clarithromycin)
-
-
 ※ History 특이한 두 가지 질환 王ま
 ① Sporotrichosis (스포로트릭스증) : 정원사가 가시에 찔림.
 ② 수족관/수영장/수조 육아종[swimming pool/aquarium/fish tank granuloma]
@@ -2523,7 +2313,6 @@ Ch.14 감염 피부질환 - Atypical mycobacteriosis 문제가 되는 것
 ④복부초음파 검사
 ⑤당뇨부하검사
 답: ②
-[출처] 17년 11월 23일 17번 김효진 학습부 / 나찬호 교수님/ 복원자 : 김효진
 [풀이] 16년도 기출과 동일합니다.
 [관련내용]
 Ⅱ. 흑색가시세포증 Acanthosis nigricans 王ま, 임종평기출, 17ま 18Pま
@@ -2546,8 +2335,6 @@ Acanthosis nigricans associated with insulin-resistant states & SD
 ☞ m/c
 eg. 비만인 사람 보면 목 뒤에 velvety한 피부나 ‘쥐젖(skin tag)’ 볼 수 있음
 -비만 환자는 체중 감소로 피부병변 소실 可
-
-
 ; ↑ Tripe palm ↑ 목 뒷덜미 까맣게. ↑흑색가시세포증 위에 쥐젖.
 - 성상호르몬 치료받는 애들에게 Ⅲ가 많이 생긴다. DM이력 체크해보면 진단 유용
 -> 당뇨, 비만과 동반되는 경우에는 기저질환 치료를 해야 합니다.
@@ -2560,7 +2347,6 @@ eg. 비만인 사람 보면 목 뒤에 velvety한 피부나 ‘쥐젖(skin tag)�
 ⓸ 포도막염, 망막혈관염 등이 발생할 수 있으며 실명이 가장 심한 합병증이다.
 ⓹ 피부증상으로 다형홍반, 여드름모양 농포진 등이 동반된다.
 답: ⓸
-[출처] 피부과 17번 학습부 / 나찬호 교수님 / 장동순 ()
 [풀이]
 16년도 기출과 보기만 아주 약간 변형되었습니다. 따로 작년 기출을 찾아보실 필요는 없을 것 같습니다.
 ① Pathergy skin test 양성 소견인 질환은 pyoderma gangrenosum, Sweed SD, bowel-associated dermatosis 등 여러 가지가 있으므로 질병 특이적이지 않다. 또한 Pathergy test 의 sensitivity가 떨어져서 진단에 필수적이지 않다.
@@ -2597,11 +2383,6 @@ Ch. 20 점막질환 D's of the Mucous Membrane 王ま
 그때 그때 합병증 관리해줌
 눈은 실명 가능하므로 증상 없어도 안과로 꼭꼭꼭! 보내야합니다. 18Pま
 → 일반적으로 예후가 괜찮지만, CNS/Small&Large bowel를 침범하면 위험하고, 실명 가능성!
-
-
-
-
-
 16년도
 23
 백선과 칸디다증에 대한 설명 중 알맞은 것은?
@@ -2611,7 +2392,6 @@ Ch. 20 점막질환 D's of the Mucous Membrane 王ま
 ④ 몸통 백선은 전신적인 항진균제 투여가 꼭 필요하다.
 ⑤ 건조하게 발리는 것 보다 자주 씻는 것이 예방에 도움이 된다.
 [정답] : 1
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 14,15기출문제와 동일 문제입니다. 객관식 답가지가 복원되지 않아, 역대 기출을 토대로 임의 복원했습니다.
 [관련이론] 17년도 23번 문제 참조.
 25
@@ -2622,7 +2402,6 @@ Ch. 20 점막질환 D's of the Mucous Membrane 王ま
 ④ Tinea Corporis - 우드등 검사
 ⑤ Erythema Multiforme - KOH 검사
 [정답] : 2
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 13,14기출문제와 동일 문제입니다. 기존에 한글텀에서 영어로 물어봐서 당황하셨을 수 있을 것 같네요. 스테로이드 연고 치료 후에 잠시 호전되었다가 다시 악화 되었다는 내용이 포인트입니다.
 [관련이론] 18학습부로 수정
 4) Tinea Corporis 체부백선 몸통백선
@@ -2632,10 +2411,6 @@ Ch. 20 점막질환 D's of the Mucous Membrane 王ま
 - Majocchi's granuloma : 모낭 주위에 심재성으로 백선성 육아종 형성(oral agents사용)
 ▶ 진단 : margin에서 인설을 충분한 양 채취하여 KOH 검사 시행, culture
 → 장미색비강진 등과 유사하기 때문에 꼭 KOH해야
-
-
-
-
 annular lesion
 Majocchi granuloma(rare)
 tinea incognito
@@ -2647,7 +2422,6 @@ which the follicles are distended with viscid purulent material.
 ▶ Tinea incognito 잠행백선 18Pま 王ま 요즘 많이 발병한다고 하셨어요!
 무분별한 국소 스테로이드(topical corticosteroid, calcineurin inhibitor) 사용으로 나타나는 비전형적인 임상양상. 즉, 진균피부감염 환자가 위 약제를 사용했을 때, 일시적으로 피부병변이 호전되는 것처럼 보입니다. Tx. Anti-fungal therapy
 ← Tinea incognito
-
 26
 50대 정원사가 3개월 전 장미가시에 찔린 후 팔에 국한된 여러개의 홍반성 결절을 주소로 내원하였다. 환자는 현재 울혈성 심부전과 고지혈증 치료 중이다. 치료제로 KI를 사용하여 병변이 치료되었다. 진단명은?
 ① Sporotrichosis
@@ -2656,7 +2430,6 @@ which the follicles are distended with viscid purulent material.
 ④ Tinea versicolor
 ⑤ Erythema Multiforme
 [정답] : 1
-[출처] 12월 1일 21번 15학번 학습부/나찬호 교수님/ 복원자: 황인준 ()
 [풀이] 13,14,15기출에서는 치료방법을 물었습니다. 이번에는 치료법이 아닌 진단명을 물었습니다. 올해는 치료법을 묻지 않았지만, 울혈성 심부전과 고지혈증 등을 앓고 있다면 치료로 Itraconazole을 사용하는 것이 아닌 KI를 사용한다는 것을 꼭 숙지하고 계셔야 합니다.
 (Itraconazole 복용시 : 심부전, HIV 환자에게 사용시 반드시 조심해야함! drug interaction 때문에)
 1번을 제외하고 답가지가 역시 복원되지 않아서 임의로 채워넣었습니다.
@@ -2703,12 +2476,10 @@ hyperthyroidism은 관련 피부질환 좋아지지 않음 15ま
 - 얼굴변화가 특징적 : 넓어진 코, 두꺼운 입술, 큰 혀, 눈꺼풀 부종, 무표정한 얼굴
 - carotenemia : 손바닥이 노랗게
 - diffuse hair loss, 모발과 손톱이 약해지고 눈썹 외측 ⅓이 빠지기도 합니다.
-
 2. Hyperthyroidism : Grave's d's
 - ophthalmopathy, pretibial myxedema(bilateral, 가장 특징적)
 - 정강이 부위가 붓고, 심하면 코끼리 다리 모양
 - thyroid acropachy [갑상선 지단비대] - 말단이 좀 커지는 것
-
 ; Pretibial myxedema
 ▶Hypo-/Hyper-thyroidism의 myxedema의 차이
 Hypo는 mucopolysaccharide침착, 전신형
@@ -2735,7 +2506,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 ④ 몸통 백선은 전신적인 항진균제 투여가 꼭 필요하다.
 ⑤ 건조하게 발리는 것 보다 자주 씻는 것이 예방에 도움이 된다.
 [정답] : 2
-[출처] 11월 25일 23번 15학번 학습부 5-9쪽/나찬호 교수님/ 복원자: 김태영 ()
 [풀이] 17년도 23번 문제 참조
 24
 갑상샘과 관련된 피부병증에 대한 설명이다. 가장 옳은 것은?
@@ -2747,7 +2517,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 황색으로 착색될 수 있다.
 ⑤갑상샘항진증으로 인해 외측 눈썹의 탈모현상이 빈번하게 발생한다.
 [정답] : 2
-[출처] 11월 25일 23번 15학번 학습부 17쪽/나찬호 교수님/ 복원자: 김태영 ()
 [풀이] 16년도 29번 문제 참조
 25
 50대 정원사가 3개월 전 장미가시에 찔린 후 팔에 국한된 여러개의 홍반성 결절을 주소로 내원하였다. 환자는 현재 울혈성 심부전과 고지혈증 치료 중이다. 치료제로 고려해볼 수 있는 약제는?
@@ -2757,7 +2526,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 ④ amphotericin B
 ⑤ KI
 [정답] : 5
-[출처] 11월 25일 23번 15학번 학습부 11쪽/나찬호 교수님/ 복원자: 김태영 ()
 [풀이] 15년도 수업시간에 말씀하신 문제입니다. 앞의 학습부에서 설명드했듯이 피부에만 국한되어있는 상태이니 KI용액 사용이 옳은 답으로 보입니다.
 [관련내용] 17년도 24번 문제 참조
 26
@@ -2768,7 +2536,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 ④ mycobacterium marinum, clarithromycin
 ⑤ mycobacterium haemophilium, riampicin
 [정답] : 4
-[출처] 12월 1일 21번 16학번 학습부 13쪽/나찬호 교수님
 [풀이] 17년도 26번 문제 참조
 27
 57세 남자환자가 3개월 전부터 목과 겨드랑이에 검고 두꺼운 벨벳 모양의 병변이 발생하였고, 손바닥이 창자주름처럼 쭈글거리는 양상으로 내원하였다. 당장 시행해보아야할 전신검사로 가장 적합한 것은?
@@ -2778,7 +2545,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 ④ 복부 초음파 검사
 ⑤ 당뇨부하검사
 [정답] : 2
-[출처] 12월 1일 21번 16학번 학습부 15쪽/나찬호 교수님
 [풀이] 17년도 27번 문제 참조
 29
 베체트 병에 대한 설명이다. 가장 옳은 것은?
@@ -2788,7 +2554,6 @@ cf) 보기 2번의 소실 되지 않는다. 보기 3번의 glycosaminoglycan 내
 ④ 포도막염, 망막혈관염 등이 발생할 수 있으나 실명의 위험은 거의 없다.
 ⑤ 피부증상으로 결절홍반, 여드름모양 농포진 등이 나타난다.
 [정답] : 5
-[출처] 12월 1일 21번 16학번 학습부 14쪽/나찬호 교수님
 [풀이] 17년도 29번 문제 참조
 14년도
 1. 백선과 칸디다증에 대한 설명 중 가장 알맞지 않은 것은?
@@ -3005,7 +2770,8 @@ anthrophilic
 ☞Micosporum[소포자균] 계열 : M.canis
 → 독창(Kerion celsi)
 ☞Trichophyton[백선균] 계열 : T.tonsurans,
-T.violaceum → 검은점형태(black-dot)
+T.violaceum → 검은점형태(
+black-dot)
 (02)28. 두부 백선으로 우리나라에 흔한 동물호성 피부사상균은?
 ① M. audouinii ② M. canis ③ T. rubrum
 ④ T. ferrugineum ⑤ T. mentagrophyte
@@ -3044,4 +2810,138 @@ T.violaceum → 검은점형태(black-dot)
 - Perianal candidiasis
 - Candidal paronychia
 - Chronic mucocutaneous candidiasis
-- Systemic
+- Systemic candidiasis
+(08)20. 전풍에 대한 설명으로 옳지 않은 것은?
+① 대부분 자각증상은 없다.
+② 건강한 성인에 흔하다.
+③ 미세한 인설이 있다.
+④ 병변의 색깔이 다양하다.
+⑤ 진단은 배양검사로 한다.
+정답⑤
+☞어루러기(전풍) Tinea versicolor
+-증상 : 미세한 각질(finely scaling), 다양한 색깔(white, pink, or brown), asymptomatic or mild itching
+-진단 : KOH “Spaghetti & meatball”, 짧은 균사와 둥근 아포가 혼재되어 나타남
+(05)09. 전풍의 임상소견을 쓰시오.
+- 가슴, 등, 겨드랑이, 목 같이 피지선이 많이 분포된 체간 상부나 두피에 다양한 크기의 황토색, 황갈색, 적갈색 등 다양한 색깔의 인설반
+- 일광 노출부위, 특히 안면에서 저색소침착반으로 나타나는 경우가 흔해 백반과 감별 요망
+- 병소를 긁어 가는 인설이 있으면 본 질환일 가능성 크다.
+- 여름에 악화, 가을과 겨울에 호전
+(08)02. 스포로트리쿰증의 원인은?
+① 피부사상균 ② Dimorphic 진균 ③ 접합균류
+④ 혐기성 방선균 ⑤ 효모균
+정답②
+☞Sporothrix schenkii, dimorphic fungus
+37℃에서는 yeast form, 실온(25℃)에서는 균사체 mycellial(mold) form
+(06) 6. 스포로트리쿰증의 호발 부위는?
+① 두피 ② 얼굴 ③ 팔
+④ 가슴 ⑤ 간찰부위
+정답③
+☞정원사가 가시에 찔렸을 때 잘걸린다고~
+그럼 손or팔이겠져~?
+(04)29. 스포로트리쿰증의 호발부위는?
+① 두피 ② 얼굴 ③ 팔 ④ 가슴 ⑤ 간찰부위
+정답③
+(11)31. 곰팡이 피부질환에 대한 설명이다. 맞는 것은?
+① 사람친화성이 동물친화성 또는 흙친화성 피부 사상균보다 병변이 심하다.
+② 두피에 영구 탈모가 생기는 경우는 black-
+dot ringworm이다.
+③ 샅백선은 주로 여성에서 많다.
+④ 발백선은 제1발가락 사이에서 가장 흔하다.
+⑤ 소포자균(microsporum)은 손발톱은 침범하지 않는다.
+정답⑤
+①× 동물친화성의 병변, 증상이 더 심함
+②× 두피땜빵은 Kerion celsi(독창)에서 나타남
+③× 샅백선은 남자(군대!), 단 scrotum에 이환×
+④× 발백선은 제4지간(4th~5th발가락 사이)에 m/c
+⑤○ 손발톱백선의 원인균은 T. rubrum(m/c)
+> T.mentagrophytes > E.floccosum
+☞ 즉, 소포자균[Microsporum], 백선균[Trichophyton], 표피균[Epidermophyton] 중 소포자균은 해당 없음
+(11)32. 다음은 손발톱백선에 관한 설명이다. 다음중 맞는 것은?
+① 발톱성장은 가장 짧은 발가락에서 가장 빠르다.
+② 발톱무좀은 약 1개월 정도의 약물복용이 필요하다.
+③ 가족간의 전염은 일으키지 않는다.
+④ 대부분의 몸백선은 자기의 발이나 발톱에 있는 진균에 의해 발생한다.
+⑤ 발톱무좀 환자의 발톱성장은 정상인보다 빠르다.
+정답④
+<기존 해설>
+1. 그렇다면 난 비정상
+2. 3-12개월
+5. 환자의 정상 손발톱의 길이의 변화가 없거나 감소할 때는 치료실패를 의미
+<감염피부질환 - Mycobacterial D's>
+(06)1. 피부선병(Scrofuloderma)의 호발 부위는?
+① 두부
+② 손등이나 손가락
+③ 액와부 림프선
+④ 안면
+⑤ 구간
+정답③
+안배움
+<기존 해설>
+얼굴, 겨드랑이에서 호발한다고 김민성 교수님이 설명해주셨는데.. 답이 나뉘어있네요. 야마 답은 3번입니다.
+(11)34. 다음 중 결핵에 대한 면역력이 가장 좋은 환자에서 생기는 피부 결핵은?
+① 보통루푸스
+② 구진괴사결핵발진
+③ 좁쌀 결핵
+④ 피부샘병
+⑤ 사마귀모양 피부 결핵
+정답①
+<기존 해설>
+① 보통 루푸스는 가장 흔한 형태이다. 면역력이 가장 좋은 환자에게서 생기는 특징이 있다.
+② 비증상이고, 양측성 발진을 특징적으로 한다.
+④ 피부내 Cold Abcess 가 형성되는 특징이 있다.
+⑤ 면역력이 좋으나 minor wound 를 통해서 감염된다. 의사나 정육점 직원에 흔하다.
+<점막질환>
+(06-2)8. Pathergy test가 진단에 도움이 되는 질환은?
+① 한센병
+② 사면발이
+③ 베체트병
+④ 펠라그라
+⑤ 아프타 구내염
+정답③
+(07-2)37. Pathergy test가 진단에 유용한 질환은?
+① 임질
+② 연성하감
+③ 접촉성 구순염
+④ 베체트병
+⑤ 황색종
+정답④
+(07-2)44. 베체트병의 가장 흔한 증상은?
+① 성기의 궤양
+② 안구 통증
+③ 구강 궤양
+④ 부고환염
+⑤ 관절염
+정답③
+☞ 베체트 하면, 아프타 구내염이죠. 1년에 3번 이상 입이 헐어야 함(oral aphthous ulceration)
+<내분비 질환>
+(06-2)5. 흑색 극세포증의 원인이 아닌 것은?
+① 자외선
+② 비만
+③ 스테로이드 복용
+④ 선암(adenocarcinoma)
+⑤ 상염색체 우성 유전
+정답①
+☞ Acanthosis nigricans의 원인
+▶ 원인 : 인슐린 저항성(m/c), 악성종양, 약물, 특발성, 기타
+<기존 해설>
+-비만, 당뇨, 암 환자 등에서 생길 수 있다.
+-특히, stomach의 adenocarcinoma에서 흔하게 나타남.
+-약물이 원인이 될 수도 있다고 하네요. 책 660p. 경구피임약, somatotrophin, testosterone, glucocorticoid 등의 전신투여 등...
+(07-2)40. 49세의 남성이 목과 겨드랑이에 회색 및 갈색의 색소 침착과 유두종성융기로 피부병변이 두꺼워져 벨벳 모양이었다. 병변은 무증상이었고, 액와부에도 비슷한 병변이 보였다. 일반 혈액검사와 매독혈청검사 및 간기능 검사에서 정상범위였다. 이 환자에서 가장 필요한 추가 검사는?
+① 갑상선 기능검사
+② 내장의 암검사
+③ 광과민 검사
+④ 안저검사
+⑤ 매독 혈청검사
+정답②
+☞회색, 갈색 색소 침착, 벨벳모양 피부병변으로 보아 흑색가시세포종입니다.
+나찬호 교수님도 Acanthosis nigricans에서는 GI Tract(stomach)에서 adenocarcinoma 검사를 위해 내시경 해봐야한다고 말씀하셨죠
+(07-2)43. 갑상선 기능항진증과 관련이 없는 것은?
+① 표피가 두꺼워진다.
+② 땀 분비가 감소
+③ 두피의 털이 없어진다.
+④ 가려움증이 발생
+⑤ 피부 온도의 상승
+정답②
+☞땀 분비는 증가
+(문서 끝. 총 4부)

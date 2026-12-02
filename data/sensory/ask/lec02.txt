@@ -7,6 +7,15 @@
 옴진드기(6주 잠복기·finger web 70~80%·전원 동시치료)
 KOH wet mount
 알레르기 피부검사 전 스테로이드·항히스타민제 중단.
+오류 수정
+- 34p: Tzanck smear-HSV/VZV 감별 불가 ↔ PCR-HSV/VZV 감별 가능
+교수님 첨언 및 설명 보충
+- 4,7,9,10,13,14,23,24,25,26,34p
+26Pま 추가내용
+- 4p: 표피에는 혈관이 없고, 유두 진피부터 혈관이 있다. (pinpoint bleeding)
+- 13p: melanosome은 각질형성세포의 핵 위에서 우산처럼 자외선을 차단하여 핵을 보호한다.
+- 15p: DEJ
+- 33p: diascopy-홍반/자반 감별; 홍반은 눌렀을 때 옅어지고, 자반은 색이 그대로이다.
 목차
 Chapter. 1 피부의 구조와 기능
 I. Skin
@@ -31,8 +40,6 @@ Opening) 우리 몸에서 가장 넓고 큰 장기? 피부! 눈에 보이는 것
 - 외부에서 오는 인자를 막아주는 장벽(세균, 자외선 등)
 - 가장 넓은 부분을 차지하는 면역 반응을 일으키는 부위이다.
 Pf) 피부이식은 그동안 타 장기와 달리 면역 억제제만으로 면역반응을 억제하기 어려워 한계가 있었으나 최근에 들어서 약제 개발로 이식이 가능하게 되었다-> 그만큼 면역 기능을 상당히 많이 책임지고 있다
-
-
 Cuboid 형태
 - 피부는 크게 3층으로 이루어짐
 ① Epidermis (표피) : St. corneum, St. granulosum, St. spinosum, St. basale의 4층으로 구성된다.
@@ -48,7 +55,7 @@ hair follicle, sebaseous gland, arrector pili m., sweat gland 등이 분포한�
 1. 표피(epidermis)
 - 형태학적 차이로 4가지 층으로 더 나뉜다. (뒤에 나올 내용)
 - 4가지 층들은 모두 세포이다 (혈관X)
-- 표피에는 혈관이 없고 진피부터 혈관이 존재 23Pま
+- 표피에는 혈관이 없고 진피부터 혈관이 존재 23Pま, 26Pま
 - 표피는 얇기 때문에 자극을 주면 쉽게 진피(층)의 혈관이 터지고 purpura가 생긴다
 ex) 눈꺼풀은 표피가 매우 얇아서 너무 많이 비비거나 꼬집으면 핏줄이 잘 터지고 잘 빨개짐.
 - 표피와 진피는 위치마다 두께가 다르다. 과거Pま 16,17ま25Pま 26Pま
@@ -77,8 +84,8 @@ dermis나 fat 층에 넣어주어 피부가 두껍게 튀어올라오도록 하�
 26pf) 비만과 만성 염증 기전 26Pま: 요즘은 비만(BMI 25 이상)을 만성 염증 상태로 봄. 지방세포(adipocyte) 비대 → 서로 부딪히고 눌림 → 저산소증(hypoxia)·영양 부족 → 세포 괴사(necrosis) → 염증성 사이토카인 분비 → 전신·피부 만성 염증 질환 유발·악화. 체중 감량 시 증상 완화.
 - 역할: 기계적 완충, 열량을 보존, 내분비 기능, 조직 리모델링
 * 지방이식 : 자신의 배나 허벅지에서 지방을 얻어 지방이식이 필요한 부위에 넣어주는 것.
+26pf) 피하지방층에는 다양한 줄기세포(stem cell)가 존재하며, 이를 이용하기도 함.
 4. Diagrammatic cross-section of the skin and panniculus 22,23ま(그림인덱스)
-
 25) 인덱스를 모두 짚으면서 알려주셨고 시험 문제에도 출제되었기 때문에 인덱스를 외우는 것이 좋을 듯 합니다(빨간색 박스)
 - sebaceous gland는 일반적으로 털, 즉 hair follicle 옆으로 개구한다
 머리부터 발끝까지 털이 있지만 손바닥, 발바닥에는 털이 존재하지 않는다.
@@ -114,8 +121,8 @@ Sebaceous gl. 에서 분비되는 기름의 기능
 - 털의 유무와 상관없이 피부로 직접 개구 23Pま
 - 손바닥, 발바닥 등 털이 없는 부분을 포함, 온몸에 다 있다!
 II. Epidermis 22,23ま(그림 인덱스)
-
 25) 4p 그림과 마찬가지로 인덱스를 하나씩 짚으면서 설명해주셨습니다. 기출된 적도 있으므로 빨간색 표시된 부분과 주요 세포의 인덱스는 외우셔야 할 것 같습니다(4개 층+4개 cell)
+26pf) 표피는 각질화 중층편평상피로 이루어짐.
 - 표피에 존재하는 4가지 cell : keratinocyte, melanocyte, Langerhans cell, Merkel cell
 26Pま (림프구 등 염증세포 존재 시 무조건 비정상)
 - 다른 세포(lymphocyte, neutrophil 와 같은 염증세포)가 있으면 비정상 상태! 20,22,25Pま18ま
@@ -130,7 +137,6 @@ II. Epidermis 22,23ま(그림 인덱스)
 - Melanocyte, Merkel cell은 basal layer에 있고,
 Langerhans cell은 외부 병원체를 빠르게 잡아먹고 항원 제시를 위해 basal layer보다 위에 있음
 0. epidermis의 구조
-
 - 바깥층부터 stratum corneum(각질층), stratum lucidum(투명층), stratum granulosum(과립층),
 stratum spinosum(가시층), stratum basale(기저층)로 구성된다.
 - 각질형성세포들이 아래에서 위로 올라가면서 세포들의 모양이 바뀌고, 이를 4층으로 구분한다.
@@ -156,20 +162,19 @@ granular layer까지만 핵이 존재하고 그 위로는 핵이 존재하지 �
 새로 만들어진 피부 세포가 탈락하기까지 보통 4주가 걸린다.
 건선(psoriasis) : basal layer의 proliferation이 너무 빨라서 2~3일(3-4일)만에 각질층에 도달하게 되고, 각질층에 세포들이 누적되면서 매우 두꺼운 각질층을 형성하는 피부질환
 [26강의: 3~5일]
-
-3번째 층인 Granular layer는 granule을 가진 cell들이 2~3층으로 구성됨.
+26pf) 건선에서는 미성숙한 세포가 빠르게(3-5일) 올라와 각질이 쌓이고, 두꺼운 은백색 인설이 나타남.
+3번째 층인 Granular layer는 granule을 가진 cell들이 1~3층으로 구성됨.
 Granular layer cell의 핵 주변에는 크게 두 가지 종류의 granule이 분포
 ┏ Lamellar granule: lipid를 각질에 분비해 피부를 촉촉하게 유지해줌 25Pま 25ま
 ┗ Keratohyalin granule: 단백질인 loricrin, profilaggrin을 분비해 피부를 단단하게 해줌
 이 두 가지 성분들이 세포 바깥으로 배출, 각질층에서 여러 장벽 기능을 수행
-
+26pf) lamellar granule은 지질을 세포 사이로 분비하고, profilaggrin은 filaggrin으로 바뀌어 keratin을 뭉치게 함으로써 피부를 단단하게 해줌.
 spinous layer부터 시작해서 세포 내에 축적되기 시작
 - Lamellar granule이 stratum granulosum에 도달하게 되면 세포막과 연결돼 exoccytosis되어 corneocyte 사이로 기름과 지방성분을 분비 ex) cholesterol, ceramides, free fatty acid
 이렇게 나온 지방성분은 각질층을 기름칠. 기름을 머금고 유지할 수 있게 한다.
 - 같이 나오는 Keratohyalin granule은 loricrin, profilaggrin과 같은 단백질 성분을 가지며 위와 더불어 각질층의 keratin 성분을 한데 뭉쳐 단단하게 고정, cornified envelope을 형성
 → 결과적으로 두 granule이 작용하여 각질층을 단단하게 고정하고,
 여기에 기름칠까지 더해 방어 및 보습 역할을 수행함 → 때를 밀지 말아야 하는 이유
-
 Brick and mortar model : 벽돌(케라틴물질) 사이사이로 회반죽(기름층)을 바르는 것과 같이,
 기름층 성분과 분비물들이 단단히 그 사이사이를 고정하면서 각질층을 이룸
 lamellar granule에서 생성된 기름성분들이 회반죽처럼 세포 사이사이에 기름층을 형성하고 있음
@@ -183,8 +188,8 @@ ceramide, free fatty acid, cholesterol이 피부의 기름층을 형성
 → 때를 밀게 되면 각질층이 다 벗겨져 위 기능을 못하게 됨
 1. Keratinocyte - 각질형성세포 과거Pま
 - 표피의 90%를 구성. 1st m/c 21ま
-면역기능 20Pま21Pま
 - keratin 성분을 가지며 외부로부터 장벽, 보습 역할을 담당한다.
+면역기능 20Pま21Pま
 - 각종 cytokines를 생성 → 피부염증 및 면역 반응에 중요 역할
 - 선천 면역체계로 작용
 - 향균펩티드 (antimicrobial peptide) 생성
@@ -216,7 +221,7 @@ cf) 백반증- 국소부위에 melanocyte가 존재하지 않아서 그 부위�
 melanocyte에 달린 손가락이 melanocyte에서 만든 melanosome을 위로 전달시켜준다.
 (핵 옆으로 이동하면 자외선을 막아주지 못하므로 의미가 없다)
 그러면 keratinocyte들이 melanosome을 먹어서 핵 위로 데려가 우산을 씌워준다.
-- melanosome이 핵 위에서 우산처럼 핵을 보호하며 UV를 흡수함
+- melanosome이 핵 위에서 우산처럼 핵을 보호하며 UV를 흡수함 26Pま
 - 자외선(발암 물질) → 더 많은 melanosome을 형성 → 핵 바로 위쪽으로 이동 → 자외선 차단
 - 암이 생긴다는 것은 DNA의 mutation이 일어났다는 것을 의미
 → 가장 활발하게 mitosis하고 있는 세포가 가장 먼저 타격을 받음
@@ -227,12 +232,12 @@ melanocyte에 달린 손가락이 melanocyte에서 만든 melanosome을 위로 �
 - 암이 생기기 전 단계(전암단계) →광선 각화증(actinic keratosis)
 * 광선각화증: 광선이 누적이 돼서 피부의 각질에 변화가 생기는 것
 조직검사를 해보면 basal cell와 위쪽 세포들이 mutation된 상태(dysplasia)
-
 17Pま
 - basal layer에 존재하는 melanocyte가 가장 중요
 - basal cell이 1 : 4-10의 분포로 존재.
 얼굴이나 생식기는 더 높은 밀도(1:4)로, 그 외의 부위는 낮은 밀도(1:10)로 존재 위치마다 차이O
 - Epidermo-melanin unit: 멜라닌세포 1개당 각질형성세포(keratinocyte) 36개의 비율로 담당
+26pf) 각질형성세포로 전달된 멜라닌은 세포가 각질층까지 올라가 탈락할 때 함께 제거됨.
 - 멜라닌세포 노화: 나이가 들면서 10년마다 약 10%씩 수가 감소
 → 노년기에 생기는 하얀 점들이 모두 백반증은 아님. 26NEW
 26pf) 멜라닌세포 추위(Cold) 취약성 & 냉동치료 부작용 26Pま:
@@ -243,8 +248,6 @@ melanocyte에 달린 손가락이 melanocyte에서 만든 melanosome을 위로 �
 외부 항원 접촉이 많은 몸통보다 사지(팔·다리)에 밀도가 높음. 26NEW
 나이가 들거나 만성적 햇빛 노출에 감소 26NEW
 림프절에서 T세포에 항원 제시 후 apoptosis로 제거(또는 각질층 탈락). 26NEW
-
-
 - 면역기능 과거,20,23,25Pま
 : immature Langerhans cell이 돌기(dendrite)로 외부 항원을 잡아 림프관을 통해
 lymph node로 가서 naive T cell에 전달하는 Antigen Presenting Cell(APC)이다. 22ま23ま
@@ -255,7 +258,7 @@ lymph node로 가서 naive T cell에 전달하는 Antigen Presenting Cell(APC)�
 basal layer에 없다!
 Basal layer보다 위쪽에 분포하여 외부에서 침입하는 물질들을 보다 빠르게 감지한다. 22,23Pま
 - UV radiation에 약하여 UV를 쪼이면 Langerhans cell이 주변 림프절로 도망가서
-면역기능이 떨어진다. 17ま, 25Pま 26Pま
+면역기능이 떨어진다. 17ま, 25Pま 26Pま (UVB 광선치료)
 26pf) 단순포진(HSV) 재발 기전: 신경절 잠복 바이러스가 피로·생리·트라우마·과도한 UV 노출로 면역이 떨어지면 역행성(retrograde)으로 피부에 재활성화됨..
 4) Merkel cell – Touch receptor 16,17,19ま
 - touch에 대한 sensation을 관장
@@ -263,13 +266,12 @@ Basal layer보다 위쪽에 분포하여 외부에서 침입하는 물질들을 
 - 가장 아래쪽인 기저층(basal layer)에 분포. light touch를 감지하는 역할을 한다.
 - 가끔 Merkel cell에서 cancer가 발생하는 경우가 있는데 피부과적으로 많이 죽거나 그러진 않음.
 26pf) 올해 강의에서는 Merkel cell carcinoma (MCC)가 가끔 생기며 '예후가 좋지 않다'고 설명하심.
+26pf) 이전 학습부 내용과 올해 설명하신 내용이 상충되는 것 같아 찾아본 결과, Merkel cell carcinoma는 드물지만, 재발/전이 위험이 높은 피부암으로 예후가 좋지 않습니다.
 ※ 표피의 세포 분포 빈도
 : 각질형성세포(90%) > 멜라닌세포(8%) > 랑게르한스세포 > 머켈세포 王ま21ま
 → 표피에 이 4가지 세포들 외에 염증세포와 같은 다른 세포들이 존재하는 것은 정상이 아니다.
 (Dermis에는 있을 수 있다. 혈관이 있으니 새어나올 수 있다.)
-III. Dermal-epidermal junction 과거,20Pま25Pま
-
-
+III. Dermal-epidermal junction 과거,20Pま,25Pま,26Pま
 - keratinocyte들이 아주 작은 구멍들로 연결되어 있는데 이를 desmosome이라고 한다.
 - desmosome을 통해 정보와 같은 여러가지를 전달한다.
 Basal layer의 세포들은 세포들과 연결이 되어있는데 아래로는 막과 연결되어 있어 이를
@@ -286,9 +288,6 @@ Dermal-epidermal junction
 26pf) 백반증 수술 시 피부 깎는 기계(dermabrader)로 표피를 깎다가 pinpoint bleeding이 나오는 순간 멈춰야 함(표피가 다 벗겨지고 진피가 막 시작된 지표).
 아스팔트 바닥에 무릎을 쓸렸을 때, 처음에는 피가 안 나다가, 시간이 지나면 피가 몽글몽글 생김
 → 처음에 epidermis만 벗겨졌을 때는 혈관이 없으므로 피가 안나다가 dermis가 papaillary 모양으로 epidermis와 맞물려있기 때문에 몽글몽글하게 점상 출혈이 나타난다
-
-
-
 (강의안 사진 아님, 이해를 돕기 위한 이미지)
 pin point bleeding이 일어날 때까지만 피부에 손상이 가해지면 흉터가 남지 않는다.
 하지만 더 밑에까지 벗겨지면 상처가 회복이 안되고 흉터가 남는다.
@@ -310,7 +309,6 @@ cf) 얼굴이 창백할 정도로 하얀 사람은 얼굴에 점을 뺄 때 흉�
 wound heeling이 잘됨. → 젊은 사람이 wound heeling 잘됨.
 곰팡이의 경우에도 마찬가지. 곰팡이가 hair follicle 내로 들어가 문제 일으키는 것을 sebaceous gland가 차단시켜줌.
 - 백반증의 경우 치료 과정에서 음압을 걸어서 dermal-epidermal junction을 분리시키는데,
-
 젊은 사람의 경우 DE junction이 깍지를 끼고 있어 잘 안 벗겨짐
 하지만 나이가 들면 오른쪽 사진처럼 변하는데 DE junction이 일직선이 되어 papillary dermis가 사라진 것을 확인할 수 있다
 ① skin이 얇아진다
@@ -320,8 +318,6 @@ wound heeling이 잘됨. → 젊은 사람이 wound heeling 잘됨.
 - 때를 밀면 “쫘악” 벗겨진다. (dermis와 epidermis의 분리)
 ④ Wrinkle formation
 - 자연적이나 UV를 쪼이는 경우 더 심해진다
-
-
 DE junction 사이에는 다양한 미세구조물들이 자리잡고 있다.
 ① 표피와 진피의 부착시키고, 외부의 전단력(shearing force, 미끌리는 힘)에 저항
 ② 표피를 지지하여 성장방향을 결정
@@ -361,12 +357,8 @@ IV. 진피 (dermis) 王ま 25Pま→(아교섬유-장력/탄력섬유-탄력성)
 6. 세포: 섬유모세포, 대식세포, 비만세포, 림프구, 형질세포, 염증세포, 기타 백혈구
 ↳ 아교섬유나 탄력섬유를 만들어내는 세포
 → Epidermis와 다르게 dermis에는 면역세포가 정상적으로 존재함
-
-
 빈공간을 채우고 있는게 hyaluronic acid
 ㄴ 그림에서 두꺼운 게 Collagen, 얇은 건 elastic fiber
-
-
 - 젊을 때는 collagen fiber가 빽빽하게 자리잡고 있음.
 - 나이가 들면 collagen이 줄어듦
 - 나이도 더 먹고 photo damage도 받게 되면 감소량 더 증가 → photo aging이 추가돼 더 나이들어보임
@@ -381,7 +373,6 @@ V. 피부부속기(adnexa) 17Pま
 1. Sebaceous gland 22Pま21ま26Pま
 26pf) 기능 - 피지샘 보상적 비대 & Wound healing 26Pま:
 나이가 들어 피지샘 기능이 떨어지면 보상 작용으로 자극을 받아 피지샘이 비대해짐 → 입술 경계부(vermilion border)의 Fordyce's spot이나 얼굴의 노란 구진(sebaceous hyperplasia)이 눈에 띔. 또한 피지샘은 상처 치유(wound healing)에 매우 중요해 기름·여드름이 많은 얼굴은 치유가 잘 되지만, 기름 없이 하얗고 깨끗한 얼굴은 점을 빼거나 다치면 100% 흉터가 남기 쉬움.
-
 - 보통 털 주위에 분포하여 털에 개구
 - 예외적으로 입점막, 입술의 경계부 (Fordyce’s spot), 여성의 유륜부(Montgomery’s tubercle),
 남성의 포피의 안쪽면(Tyson’s granule), 소음순, 눈꺼풀(Meibomian gland)은 모낭과 연결 없이
@@ -397,7 +388,6 @@ V. 피부부속기(adnexa) 17Pま
 pf) 입술 경계부에 노랗게 점(Fordyce spot) 찍혀 있는 걸 보고 병원 와서 제거해달라는 분들이 있는데 정상입니다.
 2. Eccrine & apocrine sweat gland unit 이전Pま 17ま 26Pま (단두분비로 감별)
 • 아포크린 땀샘: 겨드랑이·외이도·눈꺼풀·유방에 잔존하며 단두분비(decapitation secretion)가 조직학적 감별점.
-
 단두분비 (lumen으로 일부 성분들이 튀어나와 있음)
 ⓵ apocrine gland
 - 털에 개구하여 털에 분비하는 방식. 털이 있는 부위에만 존재.
@@ -419,7 +409,6 @@ Apocrine gland 자체의 문제가 아닌 여기서 분비되는 액에 세균 �
 * Apocrine gland의 병인 액취증의 경우 겨드랑이를 다 도려내서 apocrine gland 자체를 제거하는 치료를 하거나, 이 gland가 지방층과 dermis 층 사이에 있는 것을 이용해 지방흡입으로 제거함.
 Eccrine gland와 다르게 apocrine gland는 분포가 넓지 않아 compensatory hyperhidrosis는 발생하지 않음. 22Pま
 3. 털 – 털에도 melanocyte가 존재하기 때문에 까맣게 보인다 26Pま
-
 1) Hair (그림 참조) 22Pま
 - hair는 원래 90도로 서 있지 않고 사선으로 누워있음
 - 털세움근 (arrector pili muscle)
@@ -430,10 +419,9 @@ Eccrine gland와 다르게 apocrine gland는 분포가 넓지 않아 compensator
 과거엔 모구(matrix)만 중요하다 여겼으나, matrix를 잘라내고 bulge만 심어도 털이 다시 자람.
 - 오른쪽 아래 그림 : hair follicle에서 hair가 계속 자라고 빠지고를 반복. 나이가 들수록 hair follicle 도 기능이 떨어지기 때문에 머리카락 수는 자연스럽게 줄어든다
 2) Phase of the growth cycle of a hair 17ま,19,21,25,26Pま (3년 3주 3개월!)
-
-① 생장기(anagen, 90~93%, 3~5년, 10만 개) - 억지로 뽑으면 주위에 하얀 조직과 까만 끝이 붙어 나옴)
+① 생장기(anagen, 90~93%, 3~5년, 10만 개): 억지로 뽑으면 주위에 하얀 조직과 까만 끝이 붙어 나옴
 ② 퇴행기(catagen, <1%, 2~3주)
-③ 휴지기(telogen, 6~9%, 3개월, 1만 개 - 끝이 곤봉 모양(club hair)이고 주위에 아무것도 안 붙음).
+③ 휴지기(telogen, 6~9%, 3개월, 1만 개): 끝이 곤봉 모양(club hair)이고 주위에 아무것도 안 붙음.
 ④ 탈락기 (exogen): 휴지기 1만 개의 1%가 매일 빠지므로(exogen) 하루 100개까지 정상.
 pf) 사람의 머리는 한 달에 1cm 정도 자란다. 1년에 12cm가 자라고 anagen phase는 3~5년 정도인데 3년이라고 쳐보자. 3년 동안 36cm의 머리가 자라는데 그렇다면 우리 중에 36cm 이상 자란 머리는 없어야 한다. (36cm 이상 자란 머리는 빠져야 하기 때문)
 26pf) 올해는 성장기 3~5년 기준 이론상 최대 60cm(한 달 2cm 기준 120cm)로 계산해 설명하심.
@@ -455,9 +443,15 @@ Anagen의 hair들이 한꺼번에 telogen hair로 넘어가는 것을 말함.
 따라서 이 머리카락들이 안빠지고 있다가 출산을 한 후 telogen hair들이 한꺼번에 빠지게 됨.
 <임신/출산 시 탈모 정리>
 임신 시 모든 주기(anagen, catagen, telogen)가 길어져 머리가 잘 안 빠지다가, 출산 이후 주기가 정상으로 돌아와 두 번 hair가 급격히 빠진다. 출산과 동시에는 telogen에 갇혀있던 hair들이, 출산 3개월 이후에는 임신 당시 anagen에 머물러 있다가 한번에 telogen으로 넘어왔던 hair들이 길어져 또 빠진다.(telogen은 ‘3개월 유지‘니까 3개월 후 머리 빠짐) 이때 3개월 이후 빠지는 양이 더 많다.
+26pf) 올해 수업에서는 퇴행기에 대한 언급 없이, 생장기와 휴지기가 길어진다고 설명하셨습니다.
+- 임신 중 생장기(anagen)와 휴지기(telogen)가 길어져 모발이 평소보다 덜 빠진다.
+- 출산 직후에는 길어졌던 휴지기가 끝나면서 모발이 한꺼번에 빠질 수 있다.
+- 또 임신 중 생장기에 머물렀던 모발이 출산 후 한꺼번에 휴지기로 넘어가면서,
+출산 약 3개월 뒤 다시 탈락이 늘 수 있다.
+cf) 모발 탈락 시점이 ’3개월‘과 ’3개월 3주‘로 혼용되어 있는데, 휴지기 탈모에서도 모낭은 퇴행기를 거칩니다. 강의에서 제시한 퇴행기 3주와 휴지기 3개월을 단순히 합하면 3개월 3주이며, 교수님께서 말씀하신 ’약 3개월 뒤‘는 이를 대략적으로 나타낸 표현인 것 같습니다. 두 시점 모두 맞는 설명으로 보셔도 될 것 같습니다.
 4. 손발톱 19ま25ま26Pま (Lunula=눈에 보이는 nail matrix, 다치면 손톱 변형)
-
 손톱과 머리털은 친구이다. 머리털에 문제가 있으면 손톱도 항상 문제가 있다.
+26pf) 모발질환에 손발톱 소견이 동반될 수 있다. 예를 들어 원형탈모에 nail pitting이 나타날 수 있다.
 - nail matrix : nail root. Wedge 형태로 두층으로 되어있다, 손톱을 만드는 부위 25Pま
 - lunula : 눈으로 확인할 수 있는(하얀 반달모양) 손톱뿌리 [nail matrix] 부분. 19,20,21,25Pま25ま
 → 눈에 보이는 lunula까지가 nail matrix가 존재하는 부분
@@ -477,21 +471,16 @@ Chapter 2. # 피부조직병리학 17ま26Pま
 유사각화증 (parakeratosis)17ま : 정상적으로는 기저층부터 각질층까지 올라오는 데 2주가 소요되나
 그보다 훨씬 빨리 올라와서 핵이 있는 세포가 각질층에 존재하는 것 (원래 각질층엔 핵이 x)
 - 유사각화증이 나타나는 질환: 건선, 곰팡이(무좀)
-
-
 hyperkeratosis
 parakeratosis
 2. 고과립증 (hypergranulosis) : 정상적인 2-3층 정도인 granular layer가 과다 증식한 것 (4층,5층~)
 ↳ Lichen planus(편평태선)의 특징적 소견
 과립층감소 (hypogranulosis) : 세포들이 위쪽으로 너무 빨리 올라가서 granular layer가 얇아진 것 (핵이 없어질 시간도 없이 빠르게 올라와서) - 건선에서 많이 보임
-
-
+26pf) 건선 = parakeratosis(유사각화증) + hypogranulosis(과립층 감소)
 hypergranulosis
 hyporgranulosis
 3. 표피위축 (epidermal atrophy) : 표피가 얇아진 것
 가시세포증 (acanthosis) : 표피가 두꺼워진 것
-
-
 acanthosis
 epidermal atrophy
 epidermis가 두꺼워짐
@@ -501,18 +490,15 @@ desmosome(그림 내 화살표)이 남아있어서 완전히 분리되지는 않
 (원래 desmosome이 안보여야 정상)
 가시세포해리 (acantholysis) : keratinocyte가 완전히 분리되어서 공간이 형성되고 사이에 물이 참
 (다리마저 끊어져 섬이 됨) 물집이 생김
-
-
 spongiosis
 acantholysis
 5. 이상각화증 (dyskeratosis) : 세포들이 비정상적으로 각화되어 각질층으로 올라오기도 전에 핵이 없어진 것
+26pf) 올해는 이상각화증(dyskeratosis)을 표피 각질형성세포의 비정상적인 각화로 설명하셨습니다.
 → epidermis의 keratinocyte가 정상적으로 분화를 해나가야 하는데 분화가 이상하게 되어버린 것
 아래 왼쪽그림 화살표 끝부분에 빨간 부분 (보통 cancer와 관련되는 경우가 있음)
 햇빛 등에 의해 actinic keratinosis로 바뀜(암 전구단계이므로 가만 두면 sq. cell carcinoma로 진행)
 표피의 풍선변성 (ballooning degeneration) : 바이러스 감염과 관련,
 이후 사이가 쫙 벌어지면서 물집이 됨 → 앞의 챙크스펴바른 검사
-
-
 balloning degeneration
 → 이러한 조직소견 하나만으로 진단을 낼 수는 없음.
 반드시 환자의 history, 임상증상, 병변의 모양, 형태, 배열, 분포, 색깔 등 여러 소견을 종합하여
@@ -562,42 +548,32 @@ dermis 안에 papule보다 큰게 자리잡음 → nodule
 농포(농이 듬) ( vesicle들이 시간 지나며 염증반응에 의해 변함 ) → pustule
 Primary lesion
 papule & plaque
-
-
 papule (구진) 작다
 크기 5mm이하 1cm 미만(숫자 중요X)
 튀어 올라나온 병변
 (↔nodule은 구진 중 깊고 더 크게 존재/papule은 위쪽으로만 튀어나옴)
-
-
 plaque (판) 크다
 papule보다 큰거
 튀어 올라나온(별로 튀어나오지는 않음) 병변
 대강 크기가 크냐, 작냐 정도로 구분
 macule & patch
-
 macule (반점, 왼쪽사진)
 크기 작음
 튀어 올라나오지 않고 색깔만 변함, 평평
 → 크기가 커지면 ‘patch(반, 오른쪽 사진)’ (0.5-1cm이상)
 nodule & cyst
-
 nodule (dermis 안 쪽에 뭔가 만져짐)
 (↔ papule 위로 튀어나오긴 했는데 안에는 뭔가 없음)
 exophytic: 튀어나오고 밑에 뭔가 만져짐
 endophytic: 튀어나오진 X, 근데 밑에 뭔가 만져짐
 cyst (낭종)
 nodule의 일종, 안에 물이 차서 말랑말랑
-
-
-
 wheal (팽진) 22,23,25ま
 피부가 붓는 것 (Transient swelling)
 모기 물린 모습으로 두드러기 (100%)의
 전형적 특징 wheal and flare
 발적을 동반한 채로 부어 올라와 있음
 vesicle & bullae & pustule
-
 vesicle - 작은 물집, 안에 물이 들어있음
 bullae - 큰 물집 (5mm이상)
 → 표피층에 물이 차있음
@@ -605,59 +581,38 @@ pustule – 농포
 → 표피층에 물 대신 농이 차면 농포
 대게는 vesicle들이 시간이 지나면서 염증반응에 의해 pustule로 바뀜
 Secondary lesion
-
-
 Scale – 각질이 두껍게 모여 있음.
 왼쪽 사진은 건선
-
-
 Excoration - 긁은 자리에 생긴 것
 주로 표고버섯(Shiitake) 먹고 생김(표고버섯 피부염이라고 함)
-
-
 Fissure - 손발 갈라진 것. 노화된 피부
 ex) 발뒤꿈치
-
-
 crust - 딱지
-
-
 Erosion
 벗겨지는 것
 epidermis만 벗겨진 것 – 피가 안 남
 몸의 어느 부위던지 흉터 안 남는다
-
-
 Ulcer
 erosion보다 더 벗겨지는 것
 epidermis 아래층까지 패인 것
 dermis까지 떨어져 피가 남
 흉터가 남을 수 있다
-
-
 Lichenification (태선화)
 가렵거나 해서 계속 만지고 자극하면
 피부가 증식되어 두꺼워진 것
 (피부 보호 위한 몸의 compensation)
 (나무껍질 같음)
-
 scar – 흉터
-
-
-
 Furuncle (작은 종기)
 Carbuncle (큰 종기) car(차)가 들어갈 정도로 큰 종기..
 피부가 두꺼운 부위에 잘 생김→배농이 잘 안돼서 염증이 아래로 계속 퍼져서 carbuncle 형성
 노랗게 생기면 abscess 생겼다! ->염증이 생김
-
 cf. ecchymosis - 반상출혈, 작은거
 왼쪽(purpura) - 자색반, ecchymosis보다 큼
 혈관 피들이 새어나와서 자주색을 띄는 반점
 누른다고 해서 그 색깔이 하얗게 변하지 않는다 [홍반과 자반을 구별하는 방법] 21,22,23ま
 오른쪽 위(telangiectasia), 오른쪽 아래(infarct-썩음)
 2. Shape(형태) 진단 시 중요한 단서 19ま
-
-
 ->whorled lesion: 파도치는듯한병변
 가운데 부분은 정상이고, 경계만 둥글게 문제가 있음 (≠ round)
 22,23, 25) 맨 위에 4개 그림은 설명 안하시고 1~6번 사진을 보시며 각 형태와 이름을 match 하고 넘어가셨습니다. 위 1~6번 사진 잘봐주세요!
@@ -684,7 +639,6 @@ arcuate: Urticaria, subacute LE
 ☆ 퀘브너(Koebner) 현상에 의해 생기는 질환 : 건선, 백반증
 * Dermatomal : 피부 신경절을 따라 한쪽으로 치우쳐서 생기는 것, 대표적인 예, 대상포진
 대상포진 : 그룹이 지어져있는 물집(Grouped lesion), 피부 신경절을 따라 한쪽에 치우쳐서 생김
-
 - 어느 위치에 어떤 배열을 가지고 있느냐에 따라 여러 가지 진단을 하는데 있어 도움이 될 수 있음
 4. color(색깔) ← erythema와 purpura 구분이 중요 17,18,20,21Pま
 ① Flesh - 정상적인 색깔
@@ -692,8 +646,7 @@ arcuate: Urticaria, subacute LE
 ③ Erythema(홍반) : 혈관이 확장돼서 생긴 것. 빨간 것. diascopy test시 압력을 가하면 하얗게 변함.
 ④ Purpura(자반), petechia : 혈관 밖으로 혈액이 빠져나와서 생기는 것(extravasation)
 압력을 가해도 색깔이 그대로임. 검붉음
-
-※ 홍반과 자색반을 구별하는 방법 22,23Pま21,22,23ま
+※ 홍반과 자색반을 구별하는 방법 22,23Pま,26Pま 21,22,23ま
 diascopy로 erythema와 purpura 구분! (피부병변을 눌러보는 것)
 erythema는 검사 시, 하얗게 될 수 있음
 (vessel이 dilatation 되어 있는 것이므로),
@@ -709,13 +662,11 @@ but 피부관련은 자외선 B이다.
 → 기미 검사, 백반증 검사, 머릿속 살고있는 곰팡이 볼 때(곰팡이가 분비하는 형광물질 확인),
 겨드랑이세균검사, 소변검사 중 prophyria 검
 3. 압시경검사 (diascopy) : 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16,21,22ま
-
 4. KOH wet mount : 곰팡이를 볼 때, 가장 정확하고 빠르게 볼 수 있는 검사 중 하나
 26Pま (전공의 1년차 필수 능력, 100% 확진)
 KOH를 떨어뜨리면 각질은 녹이고,
 각질을 먹고 사는 곰팡이들은 세포막 등에 의해 녹이지 못함 : 곰팡이만 보임 17Pま
 → 중요한 진단법. 주위는 다 녹고 여기서 hyphae가 보인다면 곰팡이 질환!
-
 KOH 검사
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
@@ -723,28 +674,28 @@ margin 부위의 각질을 핀셋으로 긁어서
 -> 각질이 녹음
 만약에 곰팡이가 있다면 녹지 않고 보이면서, Septation, hyphae 관찰된다.
 문제에서 KOH 나오면 무조건 곰팡이!!
-5. Tzank smear test 17,18Pま 15,17,21ま - 기출에서 “챙크펴바른검사“로 출제
+5. Tzanck smear test 17,18Pま 15,17,21ま - 기출에서 “챙크펴바른검사“로 출제
 26pf) 요즘은 손이 많이 가 거의 안 하고 PCR(스왑) 검사로 대체됨. (HSV/VZV 구별 불가는 동일)
+26pf) Txanck smear에서는 HSV, VZV 감별 불가 ↔ PCR에서는 HSV, VZV 감별 가능
 → 어떤 수포성 병변이 virus 병변인지 알아보는 검사. 병변을 긁어서 Giemsa stain했을 때
 multi-nucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알 수 있다.
 대표적으로 herpes simplex virus, varicella zoaster virus를 알 수 있다. 20,21Pま
 둘 중 어떤 바이러스인지 구별은 불가능. viral vesicle이라는 것만 알 수 있다! 25Pま
 → 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
 : 간단해서 바로 시행 가능! 시간도 얼마 안걸림!
-
 Giemsa stain
 물집
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병, 전염성임 (군 생활, 요양병원) 26Pま
 26pf) 요양병원 환자 폭증. 손가락 사이(finger web) 가렵고 병변 있으면 70~80% 옴. 잠복기 약 6주라 증상 전 이미 전파되어 무한 반복되므로 가족 및 접촉자 전원 동시 치료가 필수!
 → 피부 겹치는 부위에 (특히 finger web(손가락 사이), 손목, 사타구니, 성기, 엉덩이 부위) 호발
 → 잘 긁어서 → 오일을 떨어뜨려서 현미경으로 관찰 [oil mount 검사] 19ま
-
 ㄴ 그림 기출된 적 있습니다.
+26pf) 옴 검사에서 긇어낸 검체를 현미경으로 보면 진드기와 충란을 확인할 수 있음.
 ※ 옴은 감염이 되더라도 바로 증상을 일으키는 것이 아니라 증상이 나타나는데 보통 6주 정도
 시간이 걸리므로 그 사이 기간동안 전파가 될 가능성이 높음. atypical 해서 놓치기도 한다.
-
 7. 암시야검사 (darkfield examination) - 매독 볼 때 25ま
 [26pf: 일본 등 매독 창궐 중이나 현재는 혈액검사로 진단]
+26pf) 배양검사와 피부생검은 필수라고 언급하셨습니다.
 8. 배양검사 (culture) - 세균이나 곰팡이 배양
 9. 피부생검 (biopsy)
 - punch biopsy (펀치로 뚫어서 검사)
@@ -761,12 +712,6 @@ Giemsa stain
 3. 투베르쿨린검사 (Tbuerculin test) - TB 감염 위양성 가능성 높다.
 4. 즉시형 피내검사 (immediate intradermal test), 단자검사 (prick test), 긁어냄검사 (scratch test)
 5. 혈액을 이용한 알레르기검사
-
-
-
-
-
-
 1
 2
 3
@@ -784,13 +729,11 @@ Giemsa stain
 답: ③
 epidermis의 3번째 층인 granular layer에 있는 granualr layer cell의 주변에는 lamella granule과 keratohyalin granule, 이 두 종류의 granule이 존재합니다.
 Lamellar granule은 lipid를 각질에 분비해 피부를 촉촉하게 유지해주는 역할을 하고 keratohyalin granule은 단백질인 loricrin, profilaggrin을 분비해 피부를 단단하게 해주는 역할을 합니다.
-
 3번째 층인 Granular layer는 granule을 가진 cell들이 2~3층으로 구성됨.
 Granular layer cell의 핵 주변에는 크게 두 가지 종류의 granule이 분포
 ┏ Lamellar granule: lipid를 각질에 분비해 피부를 촉촉하게 유지해줌 25Pま
 ┗ Keratohyalin granule: 단백질인 loricrin, profilaggrin을 분비해 피부를 단단하게 해줌
 이 두 가지 성분들이 세포 바깥으로 배출, 각질층에서 여러 장벽 기능을 수행
-
 spinous layer부터 시작해서 세포 내에 축적되기 시작
 - Lamellar granule이 stratum granulosum에 도달하게 되면 세포막과 연결돼 exoccytosis되어 corneocyte 사이로 기름과 지방성분을 분비 ex) cholesterol, ceramides, free fatty acid
 - 이렇게 나온 지방성분은 각질층을 기름칠. 기름을 머금고 유지할 수 있게 한다.
@@ -799,7 +742,6 @@ spinous layer부터 시작해서 세포 내에 축적되기 시작
 여기에 기름칠까지 더해 방어 및 보습 역할을 수행함 → 때를 밀지 말아야 하는 이유
 pf) Keratohyalin granule에 있는 filaggrin에 유전적 문제가 생기면 아토피피부염
 25) 위 내용을 설명한 모델이 바로 아래 Brick and mortal model입니다
-
 Brick and mortar model : 벽돌(케라틴물질) 사이사이로 회반죽(기름층)을 바르는 것과 같이,
 기름층 성분과 분비물들이 단단히 그 사이사이를 고정하면서 각질층을 이룸
 lamellar granule에서 생성된 기름성분들이 회반죽처럼 세포 사이사이에 기름층을 형성하고 있음
@@ -811,9 +753,7 @@ pf) 보습제에서 흔히 사용하는 ceramide 성분이 lamellar granule 안�
 ② 외부 물리적 손상 보호
 ③ 세균 등의 생물학적 공격 방어
 → 때를 밀게 되면 각질층이 다 벗겨져 위 기능을 못하게 됨
-눈으로 확인할 수 있는 nail matrix는 하얀 반달 모양인 lunula입니다.
 4. 손발톱 19ま
-
 손톱과 머리털은 친구이다. 머리털에 문제가 있으면 손톱도 항상 문제가 있다.
 - nail matrix : nail root. Wedge 형태로 두층으로 되어있다, 손톱을 만드는 부위 25Pま
 - lunula : 눈으로 확인할 수 있는(하얀 반달모양) 손톱뿌리 [nail matrix] 부분. 19,20,21,25Pま
@@ -832,42 +772,32 @@ pf) 보습제에서 흔히 사용하는 ceramide 성분이 lamellar granule 안�
 두드러기의 전형적 특징은 모기 물린 모습인 팽진(wheal)입니다.
 Primary lesion
 papule & plaque
-
-
 papule (구진) 작다
 크기 5mm이하 1cm 미만(숫자 중요X)
 튀어 올라나온 병변
 (↔nodule은 구진 중 깊고 더 크게 존재/papule은 위쪽으로만 튀어나옴)
-
-
 plaque (판) 크다
 papule보다 큰거
 튀어 올라나온(별로 튀어나오지는 않음) 병변
 대강 크기가 크냐, 작냐 정도로 구분
 macule & patch
-
 macule (반점, 왼쪽사진)
 크기 작음
 튀어 올라나오지 않고 색깔만 변함, 평평
 → 크기가 커지면 ‘patch(반, 오른쪽 사진)’ (0.5-1cm이상)
 nodule & cyst
-
 nodule (dermis 안 쪽에 뭔가 만져짐)
 (↔ papule 위로 튀어나오긴 했는데 안에는 뭔가 없음)
 exophytic: 튀어나오고 밑에 뭔가 만져짐
 endophytic: 튀어나오진 X, 근데 밑에 뭔가 만져짐
 cyst (낭종)
 nodule의 일종, 안에 물이 차서 말랑말랑
-
-
-
 wheal (팽진) 22,23ま
 피부가 붓는 것 (Transient swelling)
 모기 물린 모습으로 두드러기 (100%)의
 전형적 특징 wheal and flare
 발적을 동반한 채로 부어 올라와 있음
 vesicle & bullae & pustule
-
 vesicle - 작은 물집, 안에 물이 들어있음
 bullae - 큰 물집 (5mm이상)
 → 표피층에 물이 차있음
@@ -875,57 +805,37 @@ pustule – 농포
 → 표피층에 물 대신 농이 차면 농포
 대게는 vesicle들이 시간이 지나면서 염증반응에 의해 pustule로 바뀜
 Secondary lesion
-
-
 Scale – 각질이 두껍게 모여 있음.
 왼쪽 사진은 건선
-
-
 Excoration - 긁은 자리에 생긴 것
 주로 표고버섯(Shiitake) 먹고 생김(표고버섯 피부염이라고 함)
-
-
 Fissure - 손발 갈라진 것. 노화된 피부
 ex) 발뒤꿈치
-
-
 crust - 딱지
-
-
 Erosion
 벗겨지는 것
 epidermis만 벗겨진 것 – 피가 안 남
 몸의 어느 부위던지 흉터 안 남는다
-
-
 Ulcer
 erosion보다 더 벗겨지는 것
 epidermis 아래층까지 패인 것
 dermis까지 떨어져 피가 남
 흉터가 남을 수 있다
-
-
 Lichenification (태선화)
 가렵거나 해서 계속 만지고 자극하면
 피부가 증식되어 두꺼워진 것
 (피부 보호 위한 몸의 compensation)
 (나무껍질 같음)
-
 scar – 흉터
-
-
-
 Furuncle (작은 종기)
 Carbuncle (큰 종기) car(차)가 들어갈 정도로 큰 종기..
 피부가 두꺼운 부위에 잘 생김→배농이 잘 안돼서 염증이 아래로 계속 퍼져서 carbuncle 형성
 노랗게 생기면 abscess 생겼다! ->염증이 생김
-
 cf. ecchymosis - 반상출혈, 작은거
 왼쪽(purpura) - 자색반, ecchymosis보다 큼
 혈관 피들이 새어나와서 자주색을 띄는 반점
 누른다고 해서 그 색깔이 하얗게 변하지 않는다 [홍반과 자반을 구별하는 방법] 21,22,23ま
 오른쪽 위(telangiectasia), 오른쪽 아래(infarct-썩음)
-압시경 검사와 tzank 검사에 대한 문제는 빈출되었으나 매독감염 검사인 암시야 검사는 처음 출제되었습니다. 학습부에서 피마표시도 없었고 단 한줄 적혀있던 부분에서 출제되었으므로, 피부과적 검사는 모두 꼼꼼히 알아두시면 좋을 것 같습니다.
 1. 확대경검사 (dermoscopy) : 확대해서 볼 수 있다. 눈으로 직접 볼 수 있는 덜 정교한 현미경,
 병변의 색 및 특별한 형태를 확인할 때 사용
 2. 우드등검사 (Wood's light examination) : 365nm의 자외선A(투과력이 높다)를 가하여 검사
@@ -938,12 +848,10 @@ but 피부관련은 자외선 B이다.
 옛날엔 자외선B (SPF) 만 막는 썬크림을 썻는데 요즘 썬크림은 UV A block (PA)이 중요
 왜? 피부관련은 자외선B인데 A를 조심? A가 B에 비해 양이 많아서 가랑비에 옷 젖듯이...
 3. 압시경검사 (diascopy) : 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16,21,22ま
-
 4. KOH wet mount : 곰팡이를 볼 때, 가장 정확하고 빠르게 볼 수 있는 검사 중 하나
 KOH를 떨어뜨리면 각질은 녹이고,
 각질을 먹고 사는 곰팡이들은 세포막 등에 의해 녹이지 못함 : 곰팡이만 보임 17Pま
 → 중요한 진단법. 주위는 다 녹고 여기서 hyphae가 보인다면 곰팡이 질환!
-
 KOH 검사
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
@@ -958,7 +866,6 @@ multi-nucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알
 둘 중 어떤 바이러스인지 구별은 불가능. viral vesicle이라는 것만 알 수 있다! 25Pま
 → 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
 : 간단해서 바로 시행 가능! 시간도 얼마 안걸림!
-
 Giemsa stain
 물집
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병, 전염성임 (군 생활, 요양병원)
@@ -966,12 +873,10 @@ Giemsa stain
 → 잘 긁어서 → 오일을 떨어뜨려서 현미경으로 관찰 [oil mount 검사] 19ま cf. KOH하면 녹아버림
 → 원래는 사라지는 추세였지만 요양병원이 많아지면서 다시 많아지고 있음. 옴은 전염병이다.
 노르웨이 옴 = 딱지 옴 [일반적인 옴보다 지독하다. 옆을 지나가기만 해도 옮겨 붙는다.]
-
 ㄴ 그림 기출된 적 있습니다.
 ※ 옴은 감염이 되더라도 바로 증상을 일으키는 것이 아니라 증상이 나타나는데 보통 6주 정도
 시간이 걸리므로 그 사이 기간동안 전파가 될 가능성이 높음. atypical 해서 놓치기도 한다.
 7. 암시야검사 (darkfield examination) - 매독 볼 때
-
 Punch biopsy
 Excisional biopsy
 Incisional biopsy
@@ -983,6 +888,37 @@ Shave biopsy
 - incisional biopsy(일부분만 도려내어 감사)
 - shave bipsy(칼날로 표면 부위만 떠서 검사)
 <16년도>
+24
+사진과 같은 검사를 무엇이라 하는가?
+① 확대경 검사
+② 우드등 검사
+③ Tzanck 검사
+④ 암시야 검사
+⑤ 압시경 검사
+답: ⑤
+24
+사진과 같은 검사를 무엇이라 하는가?
+① 확대경 검사
+② 압시경 검사
+③ Tzanck 검사
+④ 암시야 검사
+⑤ 우드등 검사
+답:②
+33
+붉은색 피부병변을 슬라이드 글라스로 눌러도 변화가 없었다.
+① 구진
+② 반점
+③ 소수포
+④ 태선화
+⑤ 자반
+62
+다음 피부과적 검사중 홍반과 자반을 구분하는 검사는?
+① Diascopy test
+② Wood’s light
+③ Tzank smear
+④ KOH
+⑤ Dermoscopy
+정답 : ①
 2. 홍반(erythema)와 자반(purpura)를 구분하는 검사는? (보기는 임의복원)
 ① 압시경검사 (diascopy)
 ② 확대경검사 (dermoscopy)
@@ -993,7 +929,6 @@ Shave biopsy
 23년도
 21
 다음의 모식도 중 항원제시세포로 작용하는 것은?
-
 ① 가
 ② 나
 ③ 다
@@ -1003,7 +938,6 @@ Shave biopsy
 항원제시세포는 langerhans cell이며 외부 병원체를 빠르게 잡아먹기 위해 basal layer보다 위에 있습니다.
 가)Merkel cell (나)Melanocyte (라)Keratinocyte (마)Dead keratinocyte
 II. Epidermis
-
 위 오른쪽 그림의 네 층을 간단히 언급하고 가셨습니다. (뒤쪽에서 다시 언급됩니다.)
 - 표피에 존재하는 4가지 cell : keratinocyte, melanocyte, Langerhans cell, Merkel cell
 - 다른 세포(lymphocyte, neutrophil 와 같은 염증세포)가 있으면 비정상 상태! 20,22Pま18ま
@@ -1016,10 +950,8 @@ II. Epidermis
 - Langerhans cell은 면역기능 수행을 위해 가지를 많이 뻗음.
 - Melanocyte, Merkel cell은 basal layer에 있고,
 Langerhans cell은 외부 병원체를 빠르게 잡아먹기 위해 basal layer보다 위에 있음.
-강조하신 질환입니다.
 가) apocrine gl에서 가장 호발하는 병은 액취증입니다.
 4. Diagrammatic cross-section of the skin and panniculus 과거Pま
-
 머리부터 발끝까지 털이 있지만 손바닥, 발바닥에는 존재하지 않는다.
 털, 즉 hair follicle 옆에는 sebaceous gland가 존재한다.
 (그래서 손, 발바닥에는 sebaceous gland가 없어서 미끌거리지 않는다.)
@@ -1050,109 +982,73 @@ Sebaceous gl. 에서 분비되는 기름의 기능 (뒤쪽에서 더 자세히 �
 - 우리가 일반적으로 아는 땀샘
 - 털의 유무와 상관없이 피부로 직접 개구 23Pま
 - 손바닥, 발바닥 등 털이 없는 부분을 포함, 온몸에 다 있다!
-모기 물린 것 같은 모습으로 두드러기의 전형적 특징으로, 팽진(wheal)입니다.
 Primary lesion
 papule & plaque
-
-
 papule (구진)
 크기 5mm이하 1cm 미만
 (의미 없다. 작으면 papule!)
 튀어 올라나온 병변
 대강 크기가 크냐, 작냐 정도로 구분
-
-
 plaque (판)
 papule보다 큰거
 튀어 올라나온 병변
 대강 크기가 크냐, 작냐 정도로 구분
 macule & patch
-
-
 macule (반점)
 크기 작음
 튀어 올라나오지 않고 색깔만 변함, 평평
 → 크기가 커지면 ‘patch(반)’ (0.5-1cm이상)
 nodule & cyst
-
-
 nodule (dermis 안 쪽에 뭔가 만져짐)
 ↔ papule (위로 튀어나오긴 했는데 안에는 뭔가 없음)
 튀어나오고 밑에 뭔가 만져짐 (exophytic)
 튀어나오진 X,
 근데 밑에 뭔가 만져짐 (endophytic)
-
 cyst (낭종)
 nodule의 일종, 안에 물이 차서 말랑말랑
-
-
-
 wheal (팽진) 22ま
 피부가 붓는 것 (Transient swelling)
 모기 물린 모습으로 두드러기 (100%)의
 전형적 특징 wheal and flare
 발적을 동반한 채로 부어 올라와 있음
 vesicle & bullae & pustule
-
-
 vesicle - 작은 물집, 안에 물이 들어있음
 bullae - 큰 물집 (5mm이상)
 → 표피층에 물이 차있음
-
-
 pustule – 농포
 → 표피층에 물 대신 농이 차면 농포
 대게는 vesicle들이 시간이 지나면서 염증반응에 의해 pustule로 바뀜
 Secondary lesion
-
-
 Scale – 각질이 두껍게 모여 있음.
 왼쪽 사진은 건선
-
-
 Excoration - 긁은 자리에 생긴 것
-
-
 Fissure - 손발 갈라진 것. 노화된 피부
 ex) 발뒤꿈치
-
-
 crust - 딱지
-
-
 Erosion
 벗겨지는 것
 epidermis만 패인 것 – 피가 안 남
 몸의 어느 부위던지 흉터 안 남는다
-
-
 Ulcer
 erosion보다 더 벗겨지는 것
 epidermis 아래층까지 패인 것
 dermis까지 떨어져 피가 남
 흉터가 남을 수 있다
-
-
 Lichenification (태선화)
 가렵거나 해서 계속 만지고 자극하면
 피부가 증식되어 두꺼워진 것
 (피부 보호 위한 몸의 compensation)
 (나무껍질 같음)
-
 scar – 흉터
-
-
-
 Furuncle (작은 종기)
 Carbuncle (큰 종기)
-노랗게 생기면 abscess 생겼다! ->염증이 생김
-
+노랗게 생기면 abscess 생겼
+다! ->염증이 생김
 cf. ecchymosis - 반상출혈, 작은거
 왼쪽(purpura) - 자색반, ecchymosis보다 큼
 혈관 피들이 새어나와서 자주색을 띄는 반점
 누른다고 해서 그 색깔이 하얗게 변하지 않는다 [홍반과 자반을 구별하는 방법] 21ま
 오른쪽 위(telangiectasia), 오른쪽 아래(infarct-썩음)
-홍반과 자색반을 구별하는 압시경 검사입니다.
 압시경 검사를 통해 피부병변을 눌렀을 때 하얗게 변하면 홍반, 하얗게 변하지 않으면 자반입니다.
 4. color(색깔) ← erythema와 purpura 구분이 중요 17,18,20,21Pま
 ① Flesh - 정상적인 색깔
@@ -1160,7 +1056,6 @@ cf. ecchymosis - 반상출혈, 작은거
 ③ Erythema(홍반) : 혈관이 확장돼서 생긴 것. 빨간 것. diascopy test시 압력을 가하면 하얗게 변함.
 ④ Purpura(자반), petechia : 혈관 밖으로 혈액이 빠져나와서 생기는 것(extravasation)
 압력을 가해도 색깔이 그대로임. 검붉음
-
 ※ 홍반과 자색반을 구별하는 방법 22,23Pま21,22ま
 diascopy로 erythema와 purpura 구분! (피부병변을 눌러보는 것)
 erythema는 검사 시, 하얗게 될 수 있음
@@ -1179,7 +1074,6 @@ erythema는 검사 시, 하얗게 될 수 있음
 22년도 – 23년도와 문제,선지 같습니다
 21
 다음의 모식도 중 항원제시세포로 작용하는 것은?
-
 ① (가)
 ② (나)
 ③ (다)
@@ -1188,7 +1082,6 @@ erythema는 검사 시, 하얗게 될 수 있음
 답:③
 epidermis의 항원제시세포는 (다)Langerhans cell입니다.
 (가)Merkel cell (나)Melanocyte (라)Keratinocyte (마)Dead keratinocyte
-
 위 오른쪽 그림의 네 층을 간단히 언급하고 가셨습니다. (뒤쪽에서 다시 언급됩니다.)
 Kertinocyte – 각질형성세포, 90%이상을 차지함
 Melanocyte – 세포 색깔을 만드는 역할, 파괴되면 백반증
@@ -1197,8 +1090,6 @@ Merkel cell – 넷 중 가장 적게 분포, touch 감각에 관여
 - Langerhans cell, melanocyte를 dendritic cell 이라고도 함. Melanocyte는 여러 세포에 색소 전달을 위해, langerhans cell은 면역기능 수행을 위해 가지를 많이 뻗음.
 - Melanocyte, Merkel cell은 basal layer에 있고, Langerhans cell은 외부 병원체를 빠르게 잡아먹기 위해 basal layer보다 위에 있음.
 3) Langerhans cell - APC
-
-
 - 골수에서 생산되어 혈관을 통해 피부로 들어와서 가시층(spinosum)에 주로 분포한다.
 → 외부 물질들을 빨리 만나기 위해 basale보다 위층인 spinosum에 존재한다. basal layer에 없다!
 - Basal layer보다 위쪽에 분포하여 외부에서 침입하는 물질들을 보다 빠르게 감지한다. 22Pま
@@ -1213,10 +1104,7 @@ ex) herpes simplex virus : 악화인자 중 하나가 UV
 *Tyndall effect로 인해 파장이 긴 적외선은 반사되지 않고, 파장이 짧은 자외선은 반사됨.
 (바다가 푸르게 보이는 이유도 Tyndall effect 때문, 깊이 있는 병변일수록 더 푸르스름해짐)
 Langerhans cell → 피부는 가장 넓은 면역계입니다. 간이식, 신장이식보다 피부이식이 훨씬 나중에 성공했습니다.
-교수님께서 수업시간중 ‘액취증’을 열백번 말씀하셨는데 시험에 출제하셨습니다. 신봉석 교수님은 수업 중 피마를 굉장히 많이 반복하시니 꼭 챙겨주세요!
-(가)는 apocrine gland로 가장 호발하는 병은 액취증으로 자체의 문제가 아닌 분비되는 액이 세균감염되었을 때 발생합니다.
 1. Eccrine & apocrine sweat gland unit 이전Pま 17ま
-
 단두분비 (lumen으로 일부 성분들이 튀어나와 있음)
 ⓵ apocrine gland
 - 털에 개구하여 털에 분비하는 방식. 털이 있는 부위에만 존재. (이론적으로는 그러나 가끔 없는 부위도 있음)
@@ -1227,54 +1115,38 @@ Apocrine gland에서 제일 많이 생기는 병: 액취증 22Pま
 -> 암내 나는 것. Apocirne gland 자체의 문제가 아닌 여기서 분비되는 액에 세균 감염이 됐을 때 발생.
 보통 가족력이 원인.
 -> 정말 심한 사람은 유방에서조차 냄새가 나기도 함.
-흔히 두드러기라고 불리는 팽진(wheal)입니다. 아래 관련이론 표를 확실하게 암기해주세요.
+답: ④
 Primary lesion
 papule & plaque
-
-
 papule(구진)
 크기 5mm이하 1cm 미만
 (의미 없다. 작으면 papule!)
 튀어 올라나온 병변
 대강 크기가 크냐, 작냐 정도로 구분
-
-
 plaque(판)
 papule 보다 큰거
 튀어 올라나온 병변
 대강 크기가 크냐, 작냐 정도로 구분
 macule & patch
-
-
 macule(반점)
 크기 작음
 튀어 올라나오지 않고 색깔만 변함, 평평
 -> 크기가 커지면 ‘patch(반)’ (0.5-1cm이상)
 nodule & cyst
-
-
 nodule(dermis 안 쪽에 뭔가 만져짐)
 <->papule(위로 튀어나오긴 했는데 안에는 뭔가 없음)
 튀어나오고 밑에 뭔가 만져짐(exophytic)
 튀어나오진X, 근데 밑에 뭔가 만져짐(endophytic)
-
 cyst 낭종
 nodule의 일종, 안에 물이 차서 말랑말랑
-
-
-
 wheal(팽진) - 피부가 붓는 것 (Transient swelling)
 모기 물린 모습으로 두드러기 (100%)의
 전형적 특징 wheal and flare
 발적을 동반한 채로 부어 올라와 있음
 vesicle & bullae & pustule
-
-
 vesicle - 작은 물집
 bullae - 큰 물집(5mm이상)
 ->표피층에 물이 차있음
-
-
 pustule – 농포
 ->표피층에 물 대신 농이 차면 농포
 대게는 vesicle들이 시간이 지나면서 염증반응에 의해 pustule로 바뀜
@@ -1285,7 +1157,6 @@ pustule – 농포
 ③ Erythema(홍반) - 혈관이 확장돼서 생긴 것. 빨간 것. diascopy test시 압력을 가하면 하얗게 변함.
 ④ Purpura(자반), petechia – 혈관 밖으로 혈액이 빠져나와서 생기는 것(extravasation).
 압력을 가해도 색깔이 그대로임. 검붉음
-
 ※ 홍반과 자색반을 구별하는 방법 21ま22Pま
 diascopy로 erythema와 purpura 구분! (피부병변을 눌러보는 것)
 erythema는 검사 시, 하얗게 될 수 있음
@@ -1338,15 +1209,12 @@ Cell types
 cf) 백반증- 국소부위에 melanocyte가 존재하지 않아서 그 부위가 하얗게 보이는 질환
 - 분포: 표피, 점막상피, 모낭, 내이, 포도막, 연수막
 (피부뿐만 아니라 점막을 비롯해 분포한 모든 부위에 melanoma 생길 수 있다. ex) 귀나 눈, 뇌
-
 17Pま
 - melanocyte:basal cell이 1: 4-10의 분포로 존재.
 - Epidermo-melanin unit: 멜라닌세포 1개당 각질형성세포(keratinocyte) 36개의 비율로 담당
 melanocyte가 melanin pigmentation을 공급해서 keratinocyte의 핵을 UV로부터 보호한다.
 핵 위쪽에서 마치 양산처럼 자외선을 가려주고 있음.
 3) Langerhans cell
-
-
 - 골수에서 생산되어 혈관을 통해 피부로 들어와서 가시층(spinosum)에 주로 분포한다.
 → 외부 물질들을 빨리 만나기 위해 basale보다 위층인 spinosum에 존재한다. basal layer에 없다!
 - 표피층의 중간이나 위쪽에 분포하고 외부에서 침입하는 물질들을 보다 빠르게 감지한다.
@@ -1369,6 +1237,7 @@ Langerhans cell → 피부는 가장 넓은 면역계입니다.
 정상세포라면 염증세포가 존재하지 않는다!
 세포(neutrophil 와 같은 염증세포)가 있으면 비정상 상태!
 <20-1Q 기출>
+<2019>
 35
 다음의 표피 구성 세포 중 항원제시세포로 작용하는 것은?
 ① 각질형성세포
@@ -1376,7 +1245,6 @@ Langerhans cell → 피부는 가장 넓은 면역계입니다.
 ③ 랑게르한스세포
 ④ 림프구
 ⑤ 머켈세포
-<2019>
 03
 정상 표피에서 가장 수가 적은 세포는?
 ① 각질형성세포
@@ -1414,7 +1282,6 @@ Langerhans cell → 피부는 가장 넓은 면역계입니다.
 손바닥, 발바닥은 피지선 (sebaceous gland)가 없습니다.
 hair 없이 sebaceous gland가 있는 부위와 sebaceous gland가 없는 부위가 존재합니다.
 3. Sebaceous gland
-
 - 보통 털 주위에 분포하여 털에 개구하지만,
 예외적으로 입점막, 입술의 경계부 (Fordyce’s spot),
 여성의 유륜부 (Montgomery’s tubercle), 포피의 안쪽면 (Tyson’s gland), 소음순, 눈꺼풀
@@ -1439,20 +1306,6 @@ hair 없이 sebaceous gland가 있는 부위와 sebaceous gland가 없는 부위
 - 최근 현장학습등으로 어린아이가 동물과 접촉할 기회가 늘어나 이런 병변이 증가하는 추세다.
 [동물들에게 존재하는 곰팡이가 사람에게 오면 증상이 심하게 나타난다.]
 <20-1Q 기출>
-36
-피지선이 존재하는 부위 중 모낭과 연결되는 부위는?
-① 입술점막
-② 여성의 유륜부
-③ 소음순
-④ 눈꺼풀
-⑤ 손등
-33
-붉은색 피부병변을 슬라이드 글라스로 눌러도 변화가 없었다.
-① 구진
-② 반점
-③ 소수포
-④ 태선화
-⑤ 자반
 <문제 해설>
 Diascopy test (압시경검사)를 통해서 홍반과 자반을 구분할 수 있습니다.
 ▶ 홍반(Erythema) : 혈관이 확장돼서 생긴 것
@@ -1465,7 +1318,6 @@ Diascopy test (압시경검사)를 통해서 홍반과 자반을 구분할 수 �
 ③ Erythema(홍반) - 혈관이 확장돼서 생긴 것. diascopy test시 압력을 가하면 하얗게 변함. 붉음
 ④ Purpura(자반), petechia – 혈관 밖으로 혈액이 빠져나와서 생기는 것(extravasation).
 압력을 가해도 색깔이 그대로임. 검붉음
-
 ※ 홍반과 자색반을 구별하는 방법
 diascopy로 erythema와 purpura 구분! (피부병변을 눌러보는 것)
 erythema는 검사 시, 하얗게 될 수 있음
@@ -1473,6 +1325,7 @@ erythema는 검사 시, 하얗게 될 수 있음
 그러나 purpura는 검사 시, 하얗게 되는 것을 관찰할 수 없음
 (erythrocyte가 extravasation 된 것이므로)
 -> 자반을 확인하는 방법 : diascopy test
+<2018> <2016> 기출문제 동일
 <문제 해설>
 반복적으로 출제되는 문제입니다. “챙크펴바른검사“로 출제된 적이 있으니 함께 알아두시길 바랍니다.
 Tzank 검사는 어떤 수포성 병변이 virus 병변인지 알아보는 검사입니다. 이는 병변을 긁어서 Giemsa stain했을 때 multi-nucleated giant cell 관찰된다면 이 병변은 virus 감염에 의한 병변입니다. 대표적으로는 herpes simplex virus, varicella zoaster virus 가 있습니다.
@@ -1488,14 +1341,12 @@ but 피부관련은 자외선 B이다.
 옛날엔 자외선B (SPF) 만 막는 썬크림을 썻는데 요즘 썬크림은 UV A block (PA)이 중요
 왜? 피부관련은 자외선B인데 A를 조심? A가 B에 비해 양이 많아서 가랑비에 옷 젖듯이...
 3. 압시경검사 (diascopy) - 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
-
 4. KOH wet mount – 곰팡이를 볼 때, 가장 정확하고 빠르게 볼 수 있는 검사 중 하나
 KOH를 떨어뜨리면 각질은 녹이고,
 각질을 먹고 사는 곰팡이들은 세포막 등에 의해 녹이지 못함 : 곰팡이만 보임 17Pま
 -> 중요한 진단법. 주위는 다 녹고 여기서 hyphae가 보인다면 백프로 곰팡이 질환!
 실습에서 많이 보게 될 검사라고 합니다.
 곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다
-
 KOH 검사
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
@@ -1509,7 +1360,6 @@ multi-nucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알
 둘 중 어떤 바이러스인지 구별은 불가능. viral vesicle이라는 것만 알 수 있다!
 -> 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
 : 간단해서 바로 시행 가능!
-
 Giemsa stain
 물집
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병, 전염성임 (군 생활, 요양병원)
@@ -1517,7 +1367,6 @@ Giemsa stain
 -> 잘 긁어서 -> 오일을 떨어뜨려서 현미경으로관찰 [oil mount 검사] 19ま
 cf. KOH하면 녹아버림
 노르웨이 옴 = 딱지 옴 [일반적인 옴보다 지독하다. 옆을 지나가기만 해도 옮겨 붙는다.]
-
 ㄴ 그림 기출된 적 있습니다.
 ※ 옴은 감염이 되더라도 바로 증상을 일으키는 것이 아니라 증상이 나타나는데 보통 6주정도 시간이 걸리므로 그 사이 기간동안 전파가 될 가능성이 높음, atypical 해서 놓치기도 ㅜ
 7. 암시야검사 (darkfield examination) - 매독볼 때
@@ -1527,10 +1376,6 @@ cf. KOH하면 녹아버림
 - incisional biopsy(일부분만 도려내어 감사)
 - shave bipsy(칼날로 표면 부위만 떠서 검사)
 <2017>
-3
-다음의 진단보조기구 중 헤르페스감염을 진단하는 데 도움이 되는 검사법은?
-① 확대경검사 ② 우드등검사 ③ 압시경검사 ④ KOH검사 ⑤ 챙크펴바른검사
-답: ⑤ 챙크펴바른검사(Tzank smear test)
 <2015>
 2. 다음의 진단보조기구 중 수두대상포진 바이러스와 단순보진 바이러스는 감별할 수 없지만 바이러스의 감
 염임을 확인할 수 있는 방법은?
@@ -1550,15 +1395,14 @@ cf. KOH하면 녹아버림
 ⑤ 머켈세포
 표피를 구성하는 세포에는 Keratinocyte, Melanocyte, Langerhans cell, Merkel cell이 있으며, 그 중 항원제시세포로 작용하는 것은 랑게르한스세포입니다. 보기 중 유일하게 표피에 존재하지 않는 세포는 림프구입니다.
 II. Epidermis
-
 1. Cell types
 - 표피에 존재하는 4가지 cell : keratinocyte, melanocyte, Langerhans cell, Merkel cell
 - 다른 세포(lymphocyte와 같은 염증세포)가 있으면 비정상 상태! 18ま 20Pま
 1) Keratinocyte(각질형성세포) 이전Pま
 - 표피의 90%를 구성. 1st m/c
 - keratin 성분을 가지며 외부로부터 장벽, 보습역할을 담당한다.
-면역기능 20Pま
 - 각종 cytokines를 생성 -> 피부염증 및 면역 반응에 역할
+면역기능 20Pま
 - 선천 면역체계로 작용
 - 향균펩티드 (antimicrobial peptide) 생성
 Langerhans cell만 면역기능을 하는 건 아님
@@ -1585,14 +1429,12 @@ Langerhans cell만 면역기능을 하는 건 아님
 cf) 백반증- 국소부위에 melanocyte가 존재하지 않아서 그 부위가 하얗게 보이는 질환
 - 분포: 표피, 점막상피, 모낭, 내이, 포도막, 연수막
 (따라서 피부뿐만 아니라 분포한 모든 부위에 melanoma 생길 수 있다. ex) 귀나 눈, 뇌
-
 17Pま
 - melanocyte:basal cell이 1:4-10의 분포로 존재.
 - Epidermo-melanin unit: 멜라닌세포 1개당 각질형성세포(keratinocyte) 36개의 비율로 담당
 melanocyte가 melanin pigmentation을 공급해서 keratinocyte의 핵을 UV로부터 보호한다.
 핵 위쪽에서 마치 양산처럼 자외선을 가려주고 있음.
 3) Langerhans cell
-
 - 골수에서 생산되어 혈관을 통해 피부로 들어와서 가시층(spinosum)에 주로 분포한다.
 → 외부 물질들을 빨리 만나기 위해 basale보다 위층인 spinosum에 존재한다. basal layer에 없다!
 - 표피층의 중간이나 위쪽에 분포하고 외부에서 침입하는 물질들을 보다 빠르게 감지한다.
@@ -1647,7 +1489,6 @@ Langerhans cell → 피부는 가장 넓은 면역계입니다.
 ⑤ 손등
 Sebaceous gland는 보통 털 주위에 분포하여 개구하지만, 예외적으로 입점막, 입술의 경계부(Fordyce’s spot), 여성의 유륜부(Montgomery’s tubercle), 포피의 안쪽면(Tyson’s gland), 소음순, 눈꺼풀(Meibomian gland)은 모낭과 연결 없이 개구합니다. 교수님께서 수업 시간 강조하셨던 내용으로 pま를 잘 챙기셨다면 쉽게 풀 수 있는 문제였습니다.
 3. Sebaceous gland
-
 - 보통 털 주위에 분포하여 털에 개구하지만, 20Pま예외적으로 입점막, 입술의 경계부 (Fordyce’s spot),
 여성의 유륜부 (Montgomery’s tubercle), 포피의 안쪽면 (Tyson’s gland), 소음순, 눈꺼풀
 (Meibomian gland)은 모낭과 연결 없이 개구한다.
@@ -1678,12 +1519,8 @@ Sebaceous gland는 보통 털 주위에 분포하여 개구하지만, 예외적�
 4. 혈관
 5. 신경
 6. 세포 – 섬유모세포(아교섬유나 탄력섬유를 만들어 내는 세포), 대식세포, 비만세포, 림프구, 형질세포, 염증세포, 기타 백혈구
-
-
-
 나이를 먹으면 collagen fiber[빨간색]와 elastin이 끊어지고 줄어들며 papilla도 없어진다
 -> 빛에 의한 손상이 더해지면 더 많이 끊어지고 깨진다. -> deep wrirkies
-
 나이가 들면서 dermis에 있는 혈관을 주위에서 보호해주는 collagen fiber나 elastin fiber가 줄어들게 되며는 혈관들이 상대적으로 외부 자극에 쉽게 노출되게 된다. 이때, 바깥에서 손을 한 대 툭 치는 등의 약한 자극에도 혈관이 톡 하고 터쳐버릴 수 있게 되는데 이것을 senile purpura라고 한다.
 또한, 피부가 얇아지고 울퉁불퉁한 것들이 점점 평평해지고 하면서 어르신들이 목욕탕에서 때를 민다고 한다? -> 피부가 쫙쫙 벗겨지게 됨
 <2018>
@@ -1716,12 +1553,6 @@ Sebaceous gland는 보통 털 주위에 분포하여 개구하지만, 예외적�
 3. 투베르쿨린검사 (Tbuerculin test) - TB 감염 위양성 가능성 높다.
 4. 즉시형 피내검사 (immediate intradermal test), 단자검사 (prick test), 긁어냄검사 (scratch test)
 5. 혈액을 이용한 알레르기검사
-
-
-
-
-
-
 1
 2
 3
@@ -1734,7 +1565,6 @@ Sebaceous gland는 보통 털 주위에 분포하여 개구하지만, 예외적�
 <2019>
 30
 요양병원에 입원했던 환자가 가려움증으로 내원하였다. 손가락사이에서 검사한 결과이다. 다음과 같은 검사는?
-
 ① 암시야검사
 ② KOH 용액
 ③ 압시경검사
@@ -1754,12 +1584,10 @@ but 피부관련은 자외선 B이다.
 요즘 썬크림은 UV A block (PA) 이 중요
 왜? 피부관련은 자외선B인데 A를 조심? A가 B에 비해 양이 많아서 가랑비에 옷 젖듯이...
 3. 압시경검사 (diascopy)- 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
-
 4. KOH wet mount- KOH를 떨어뜨리면 각질은 녹이고,
 각질을 먹고 사는 곰팡이들은 세포막 등에 의해 녹이지 못함 : 곰팡이만 보임 17Pま
 -> 중요한 진단법. 주위는 다 녹고 여기서 hyphae가 보인다면 백프로 곰팡이 질환!
 곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다 )
-
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
 -> cover glass를 덮으면
@@ -1772,7 +1600,6 @@ multi-nucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알
 둘 중 어떤 바이러스인지 구별은 불가능. viral vesicle이라는 것만 알 수 있다!
 -> 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
 : 간단해서 바로 시행 가능!
-
 Giemsa stain
 물집
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병 ( 군 생활, 요양병원 )
@@ -1780,7 +1607,6 @@ Giemsa stain
 -> 잘 긁어서 -> 오일을 떨어뜨려서 관찰 [oil mount 검사] cf. KOH하면 녹아버림
 : 증상이 atypical 해서 놓치기도 ㅜ
 노르웨이 옴 = 딱지 옴 [ 일반적인 옴보다 지독하다. 옆을 지나가기만 해도 옮겨 붙는다. ]
-
 7. 암시야검사 (darkfield examination) - 매독볼때
 8. 배양검사 (culture) - 세균이나 곰팡이
 9. 피부생검 (biopsy)
@@ -1837,12 +1663,10 @@ Diascopy test (압시경검사)를 통해서 홍반과 자반을 구분할 수 �
 ④ 기저층에서 세포가 증식, 분화하여 완전히 탈락하는데 2주가 소요된다.
 ⑤ 자외선 노출에 랑게르한스세포는 주위의 림프절로 이동한다.
 답 : ⑤
-[출처] (17.11.07) 3번 학습부 피부과 총론, 3~6p / 신봉석 교수님 / 복원자: 권혜진 ()
 [풀이]
 ① 감각과 관련된 세포는 머켈 세포이다. (Merkel cell)
 -Merkell cell : 기저층(basal)에 분포. light touch를 감지하는 역할을 한다. 표피의 세포 중 가장 적게 분포.
 ② 표피의 과립층에서 lamellar granule 내부의 지질을 분비한다.
-
 18Pま
 - lamellar granule 17ま
 : lipid포함. cell들이 위로 올라가면서 corneal layer와 만나면 지방을 내보내서 각질층을 둘 러쌈.
@@ -1865,7 +1689,6 @@ Diascopy test (압시경검사)를 통해서 홍반과 자반을 구분할 수 �
 ④ 머켈세포
 ⑤ 섬유모세포
 [정답] : ➃
-[출처] 11월 15일 6번 16학번 학습부/ 신봉석 교수님 / 복원자 : 이효준 ()
 [풀이]
 4. Merkel cell- 기저층(basal)에 분포. light touch를 감지하는 역할을 함.
 07
@@ -1883,7 +1706,6 @@ IV. 피부부속기(adnexa) 17Pま
 3. sebaceous gland
 4. 손발톱
 1. Eccrine & apocrine sweat gland unit 18Pま 17ま
-
 ⓵ apocrine gland:
 - 털에 개구하여 털에 분비하는 방식. 주로 겨드랑이, 외이도, 눈꺼풀, 유방에 분포한다.
 - 단두분비(decapitation secretion)17ま18Pま : lumen으로 자기조직 일부를 떼어서 땀과 같이 분비한다.
@@ -1910,7 +1732,6 @@ IV. 피부부속기(adnexa) 17Pま
 ⑤ 각질층
 답 : ⓶
 keratohyaline body가 profilaggrin을 방출하여 각질 상태와 형태를 유지하며, lamellar granule의 lipid 성분이 각질층을 둘러싼다. 이들은 stratum granulosum에 위치한다.
-
 1) Keratinocyte(각질형성세포) 17Pま 18Pま
 - 표피의 90%를 구성. 1st m/c
 - keratin 성분을 가지며 외부로부터 장벽, 보습역할을 담당한다.
@@ -1926,7 +1747,6 @@ keratohyaline body가 profilaggrin을 방출하여 각질 상태와 형태를 �
 2)과립층: keratohyalin granule 가져서 피부를 보호하는데 가장 중요한 역할을 함.
 3)기저층: 한층의 stem cell로 이루어짐.
 2. 5 layers of epidermis
-
 Epidermis의 분류
 - 바깥층부터 stratum corneum(각질층), stratum lucidum(투명층), stratum granulosum(과립층), stratum spinosum(가시층), stratum basale(기저층)로 구성된다.
 “교수님께서 lucidum을 제외하고 4개층으로 생각하세요.” 라고 하셨습니다.
@@ -1940,17 +1760,14 @@ Epidermis의 분류
 - Keratohyalin granule이 가지고 있던 단백질을 방출하여 죽은 세포를 둘러싸고, 그 주위를 lamellar body에서 나온 기름이 둘러싼다. (아래그림 참고)
 - lamellar bodies에서 나온 기름 성분들 : cholesterol, ceramides, free fatty acids
 >> 방어 역할 및 보습 (때를 밀지 말아야하는 이유)
-
 18Pま
 - lamellar granule 17ま
 : lipid포함. cell들이 위로 올라가면서 corneal layer와 만나면 지방을 내보내서 각질층을 둘 러쌈.
 - keratohyaline granule
 : profilaggrin을 방출. flaggrin으로 바뀌어서 keratin들이 모여있을 수 있도록 하는 역할.
 각질 상태, 형태를 유지시킴
-
 lamellar body가 지방을 가지고 있고 지방을 방출
 cornified envelope가 corneocyte들을 둘러싸서 형태를 유지
-
 < Brick and mortar model 17Pま >
 'Brick and mortar model' 17Pま,18Pま
 벽돌 사이사이로 회반죽을 바르는 것과 같이 단단히 그 사이사이를 고정하는 구조와 같다
@@ -1959,7 +1776,6 @@ cornified envelope가 corneocyte들을 둘러싸서 형태를 유지
 3. 세균 등의 생물학적 공격 방어
 19왕피마였습니다. 눈으로 확인할 수 있는 nail matrix는 lunula!!
 4. 손발톱
-
 손톱과 머리털은 친구이다. 머리털에 문제가 있으면 손톱도 항상 문제가 있다.
 - lunula : 눈으로 확인할 수 있는 손톱뿌리 [nail matrix] 부분. 19pま
 - 손톱(nail plate)은 2-3겹으로 형성 된다 17ま
@@ -1972,8 +1788,6 @@ cornified envelope가 corneocyte들을 둘러싸서 형태를 유지
 ④ nummular - nummular eczema, plaque psorisasis, discoid lupus
 ⑤ targetoid - 과녁모양, Erythema multiforme의 특징적인 소견
 2)Shape(형태) 진단 시 중요한 단서
-
-
 ->whorled lesion: 파도치는듯한병변
 가운데 부분은 정상이고, 경계만 둥글게 문제가 있음 (≠ round)
 위 그림 잘봐주세요! 병변이랑 병명 매치 17ま
@@ -1999,7 +1813,6 @@ cornified envelope가 corneocyte들을 둘러싸서 형태를 유지
 ③ Targetoid - nummular eczema ④ Serpiginous - urticaria
 ⑤ Annular - cutis marmorata
 답:①
-[출처] 5-1번 2017/11/08 김효진 학습부 / 신봉석 교수님 / 김사라 ()
 [풀이] 새로운 유형의 문제이지만, P마 였네요! 피부병변의 형태와 관련된 질환을 외워주시면 됩니다.
 풀이는 질환에 해당하는 피부병변의 형태로 수정했습니다. 다른 병변도 숙지해주시면 좋을 것 같습니다.
 ① Arcuate - subacute lupus erythematosus ② annular - Tinea corporis
@@ -2007,7 +1820,6 @@ cornified envelope가 corneocyte들을 둘러싸서 형태를 유지
 ⑤ reticular - cutis marmorata
 30
 요양병원에 입원했던 환자가 가려움증으로 내원하였다. 손가락사이에서 검사한 결과이다. 다음과 같은 검사는?
-
 ① 암시야검사
 ② KOH 용액
 ③ 압시경검사
@@ -2027,12 +1839,10 @@ but 피부관련은 자외선 B이다.
 요즘 썬크림은 UV A block (PA) 이 중요
 왜? 피부관련은 자외선B인데 A를 조심? A가 B에 비해 양이 많아서 가랑비에 옷 젖듯이...
 3. 압시경검사 (diascopy)- 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
-
 4. KOH wet mount- KOH를 떨어뜨리면 각질은 녹이고,
 각질을 먹고 사는 곰팡이들은 세포막 등에 의해 녹이지 못함 : 곰팡이만 보임 17Pま
 -> 중요한 진단법. 주위는 다 녹고 여기서 hyphae가 보인다면 백프로 곰팡이 질환!
 곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다 )
-
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
 -> cover glass를 덮으면
@@ -2045,7 +1855,6 @@ multi-nucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알
 둘 중 어떤 바이러스인지 구별은 불가능. viral vesicle이라는 것만 알 수 있다!
 -> 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
 : 간단해서 바로 시행 가능!
-
 Giemsa stain
 물집
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병 ( 군 생활, 요양병원 )
@@ -2054,7 +1863,6 @@ Giemsa stain
 cf. KOH하면 녹아버림
 : 증상이 atypical 해서 놓치기도 ㅜ
 노르웨이 옴 = 딱지 옴 [ 일반적인 옴보다 지독하다. 옆을 지나가기만 해도 옮겨 붙는다. ]
-
 7. 암시야검사 (darkfield examination) - 매독볼때
 8. 배양검사 (culture) - 세균이나 곰팡이
 9. 피부생검 (biopsy)
@@ -2165,7 +1973,6 @@ Diascopy test (압시경검사)를 통해서 홍반과 자반을 구분할 수 �
 ->기미 검사
 자외선 A가 uv중에서도 투과력이 제일 좋고 파장이 길다. 유리창을 유일하게 투과하여 우리가 교실에 있을 때 쬐는 uv가 자외선A. 옛날엔 자외선B만 막는 썬크림을 썻는데 요즘 썬크림은 uvA block이 중요
 3. 압시경검사 (diascopy)- 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
-
 붉게 보이는 이유
 압시경검사 (눌러본다!)
 (diascopic test)
@@ -2178,17 +1985,15 @@ Purpura
 색변화 없음 (돌아오지 않음)
 4. KOH wet mount- 곰팡이 검사시에 각질을 녹여서 검사하는 방법. 17Pま
 -> 중요한 진단법. 여기서 hyphae가 보인다면 백프로 곰팡이 질환!
-
+곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다 )
 margin 부위의 각질을 핀셋으로 긁어서
 -> KOH를 떨어뜨리고
 -> cover glass를 덮으면
 -> 각질이 녹음.
-곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다 )
 5. Tzank smear test 18Pま, 17Pま, 17ま, 15ま기출에서 “챙크펴바른검사“로 출제되었습니다.
 -> 어떤 수포성 병변이 virus 병변인지 알아보는 검사. 병변을 긁어서 Giemsa stain했을 때 multinucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알 수 있다.
 대표적으로 herpes simplex virus, varicella zoaster virus가 있음.
 둘 중 어떤 바이러스인지 구별은 불가능.
-
 Giemsa stain
 물집
 -> 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
@@ -2196,7 +2001,6 @@ Giemsa stain
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병(군생활, 요양병원)
 ->피부 겹치는 부위에 (web, 샅굴부위)
 ->얼마나 잘 긁냐가 문제 (KOH test는 얼마나 잘 찾느냐가 문제)
-
 7. 암시야검사 (darkfield examination)
 8. 배양검사 (culture)
 9. 피부생검 (biopsy)- excisional biopsy(모든부위를 떼어내서 검사)
@@ -2266,7 +2070,6 @@ wood’ light는 UVA 파장을 이용합니다.
 옴! 나왔으니까 보고 넘어가요! 김민성p. 수업 후에는 더 잘 풀 수 있을겁니다!!
 3. 진드기류에 의한 질환 : Scabies (옴) 14, 15, 16ま
 요양병원∙어린이집 초감염의 경우 잠복기가 2주-1달정도이지만, 재감염의 경우 1주일정도로 빨라진다.
-
 1) 병인
 - Sarcoptes scabiei
 - sensitization about 2-4 weeks after onset of infection
@@ -2294,7 +2097,6 @@ external genital area in men, periumbilical area
 - 가려움증은 tick bite(진드기에 물림)의 가려움증과 유사함.
 남아있는 옴의 사체나 알이 이물반응을 일으켜서 염증 유도해 가려움증 유발하고 피부증상이 나타남.
 → 최소한 2주 이상의 대증치료가 필요하다!!
-
 3) 진단 밤에 가렵고, 옴진드기굴 발견, 가족력, 현미경하 옴진드기 확진
 - Nocturnal itching
 - Burrow, Family history, Distribution of the lesions
@@ -2313,7 +2115,6 @@ external genital area in men, periumbilical area
 cell 관찰시 이 병변이 virus에 의한 것인지 알 수 있다.
 대표적으로 herpes simplex virus, varicella zoaster virus가 있음.
 둘 중 어떤 바이러스인지 구별은 불가능.
-
 Giemsa stain
 물집
 -> 물집을 긁어 Giemsa stain 했을 때, multinuclear giant cell이 보이면 바이러스 감염이다.
@@ -2325,17 +2126,14 @@ Giemsa stain
 ->자외선A : 파장이 김. 투과력 높음. 피부안 병변 확인에 용이
 ->기미 검사
 3. 압시경검사 (diascopy)- 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
-
 4. KOH wet mount- 곰팡이 검사시에 각질을 녹여서 검사하는 방법. 17Pま
 -> 중요한 진단법.
 곰팡이냐 아니냐에 따라 치료법이 달라지기 때문( 곰팡이면 치료가 굉장이 간단해진다 )
-
 margin 부위의 각질을 핀셋으로 긁어서
 ->KOH를 떨어뜨리고
 ->coverglass를 덮으면
 ->각질이 녹음.
 6. 옴진드기 검사(scabies) : 단체생활로 요즘 문제가 많다. 집단발병( 군생활, 요양병원)
-
 7. 암시야검사 (darkfield examination)
 8. 배양검사 (culture)
 9. 피부생검 (biopsy)- excisional biopsy(모든부위를 떼어내서 검사)
@@ -2351,7 +2149,6 @@ margin 부위의 각질을 핀셋으로 긁어서
 다음 중 진피가 가장 두꺼운 부위는?
 ① 눈꺼풀 ② 등 ③ 귀 ④ 엉덩이 ⑤ 팔
 답: ② 등
-[출처] (17.11.07) 3번 학습부 피부과 총론, 1p / 신봉석 교수님 / 복원자: 권혜진 ()
 [풀이]
 -표피와 진피는 위치마다 두꼐가 다르다.
 표피 : 가장 얇은 층 (눈꺼풀) / 가장 두꺼운 층 (손바닥)
@@ -2364,7 +2161,6 @@ margin 부위의 각질을 핀셋으로 긁어서
 ④ 피지선의 피지는 항균작용이 있다.
 ⑤ 손톱판(nail plate)은 1개의 층으로 이루어져 있다.
 답: ④
-[출처] (17.11.07) 3번 학습부 피부과 총론, 9~12p / 신봉석 교수님 / 복원자: 권혜진 ()
 [풀이]
 ① 에크린 땀샘의 땀관은 털과 무관하게 피부에 직접 분비한다.
 - 모낭(털)에 개구하는 것은 아포크린 땀샘
@@ -2379,9 +2175,9 @@ margin 부위의 각질을 핀셋으로 긁어서
 [관련내용]
 **Phase of the growth cycle of a hair 17Pま
 털은 자연적으로 모낭에서 계속 생성되고 빠지는 cycle을 약 20번 반복하며 노인이 되면 모낭이 점점 죽어서 그 부위는 머리털이 나지 않으므로 머리털이 점점 감소하게 된다.
-
 anagen(성장기) : 90-93% 차지 3년. 머리털이 성장하는 기간. 잘 안뽑히는 머리를 억지로 당겨서 뽑으면 anagen hair가 뽑히며 빠진털주위에 여러 물질들이 덕지덕지 붙어있는 형태를 띈다.
-catagen(퇴행기) : <1% 차지 3주. 빠질려고 준비하는 기간
+catagen(퇴행기) : <1% 차지 3주
+. 빠질려고 준비하는 기간
 telogen(휴지기) : 6-9% 차지 3개월. 살짝 잡아당겼을 때 빠지는 머리털. 끝부위가 곤봉모양으로 생김(club hair)
 cf) exogen: 실제로 머리털이 빠지는 단계
 - Hair 하나 하나의 주기는 각기 다르다 (동물들처럼 털갈이를 하지 않는다)
@@ -2404,7 +2200,6 @@ cf) 심한 스트레스 시: telogen stage 에 있던 많은 hair 들이 exogen�
 진피의 성분중 여러 세포, 섬유성분의 사이를 채우는 무정형의 물질은?
 ① 아교섬유 ② 탄력섬유 ③ 기질 ④ 혈관 ⑤ 신경
 답 : ③ 기질
-[출처] (17.11.07) 3번 학습부 피부과 총론, 11p / 신봉석 교수님 / 복원자: 권혜진 ()
 [풀이]
 진피(dermis)
 1. 아교섬유 (collagen fiber) - 진피의 주성분, 피부 건조 중량의 75%, 피부의 장력 (tensile strength)
@@ -2422,7 +2217,6 @@ cf) 심한 스트레스 시: telogen stage 에 있던 많은 hair 들이 exogen�
 ④ 기질이 증가한다.
 ⑤ 표피 두께가 증가한다.
 답: ②
-[출처] (17.11.07) 3번 학습부 피부과 총론, 7p,12p / 신봉석 교수님 / 복원자: 권혜진 ()
 [풀이]
 ① 아교섬유밀도가 감소한다.
 ② 자반증이 증가한다.
@@ -2435,14 +2229,12 @@ cf) 심한 스트레스 시: telogen stage 에 있던 많은 hair 들이 exogen�
 ③ Targetoid - nummular eczema ④ Serpiginous - urticaria
 ⑤ Annular - cutis marmorata
 답:①
-[출처] 5-1번 2017/11/08 김효진 학습부 / 신봉석 교수님 / 김사라 ()
 [풀이] 새로운 유형의 문제이지만, P마 였네요! 피부병변의 형태와 관련된 질환을 외워주시면 됩니다. 풀이는 질환에 해당하는 피부병변의 형태로 수정했습니다. 다른 병변도 숙지해주시면 좋을 것 같습니다.
 ① Arcuate - subacute lupus erythematosus ② annular - Tinea corporis
 ③ nummular - nummular eczema ④ arcuate - urticaria
 ⑤ reticular - cutis marmorata
 [관련내용]
 피부병변의 Shape(형태)
-
 1. annular: 동그란 병변인데 경계부위에만 문제가 있음.
 1) 피부 가운데는 정상(healing이 되어서 정상이 됨), margin 쪽이 부어올라 있음.
 2) 질환 : Grannuloma annulare, tinea corporis, erythema annulare centrifugum(EAC)
@@ -2454,4 +2246,490 @@ cf) 심한 스트레스 시: telogen stage 에 있던 많은 hair 들이 exogen�
 1) 그물모양, 추위에 노출시 허벅지 부위에 나타남.
 2) 질환 : Livedo reticularis, cutis marmorata
 4. serpiginous
-1) 뱀이 기어다니는듯한 구불구불한 모양, 기생충
+1) 뱀이 기어다니는듯한 구불구불한 모양, 기생충이 파고들어서 기어 다님.
+2) 질환 : cutaneous larva, migrans
+5. targetoid
+1) 과녁모양, Erythema multiforme의 특징적인 소견
+2) 질환 : Erythema multiforme
+6. arcuate
+1) 아래쪽에만 있는 끊어진 형태
+2) 질환 : urticaria, subacute Lupus Erythematosus
+13
+다음 중 피부조직병리학적 소견 중 각질층에 핵이 있는 소견을 무엇이라고 하는가?
+① 과다각화증(Hyperkeratosis) ② 유사각화증(parakeratosis) ③ 가시세포증(acanthosis)
+④ 해면화(spongiosis) ⑤ 이상각화증(dyskeratosis)
+답: ②
+[풀이] 세포가 기저층부터 각질층으로 올라올 때 정상적 기간(4주)보다 훨씬 빨리 올라와서 핵이 있는 세포가 각질층에 존재하는 병리학적 소견은 parakeratosis입니다.
+[관련내용]
+피부조직병리학- 표피변화
+1. 과다각화증 (hyperkeratosis)- 표피층의 각질층이 두꺼워져 있는 것.
+유사각화증 (parakeratosis)- 정상적으로는 기저층부터 각질층까지 올라오는 데 4주가 소요되나 그보다 훨씬 빨리 올라와서 핵이 있는 세포가 각질층에 존재하는 것.
+hyperkeratosis
+parakeratosis
+2. 고과립증 (hypergranulosis)- 정상적인 3층 정도인 granular layer가 과다 증식한 것.
+과립층감소 (hypogranulosis)- 세포들이 위쪽으로 너무 빨리 올라가서 granular layer가 얇아진 것.
+hypergranulosis
+hyporgranulosis
+3. 표피위축 (epidermal atrophy)-피부가 얇아진 것
+가시세포증 (acanthosis)-피부가 두꺼워진 것
+acanthosis
+epidermal atrophy
+4. 해면화 (spongiosis)- keratinocyte들끼리 조금 벌어져있으나 desmosome이 남아있어서 완전히 분리되지는 않은 것.
+가시세포해리 (acantholysis)- keratinocyte가 완전히 분리되어서 공간이 형성. 물집이 생김.
+spongiosis
+acantholysis
+5. 이상각화증 (dyskeratosis)- 세포들이 비정상적으로 각화되어 각질층으로 올라오기도 전에 핵이 없어진 것. 피부암과 관련.
+표피의 풍선변성 (ballooning degeneration)- 바이러스 감염과 관련.
+balloning degeneration
+16년도 기출
+1
+표피에 있는 세포 중 감각과 관련된 세포는?
+① 랑게르한스세포
+② 각질형성세포
+③ 멜라닌세포
+④ 머켈세포
+⑤ 섬유모세포
+[정답] : ➃
+[풀이]
+<표피를 구성하는 세포>
+1. Keratinocyte(각질형성세포) - 표피의 90%를 구성. keratin 성분을 가지며 외부로부터 장벽, 보습역할
+각층에 따라 생김새, 포함하는 물질이 다르다. 기저층의 미성숙세포에서 각질층으로 올라가게 될수록 세포모양이 납작해진다.
+1) 각질층: 죽은세포로 구성되며 정상적으로 핵이 없다.
+2) 과립층: keratohyalin granule 가져서 피부를 보호하는데 가장 중요한 역할을 함.
+3) 기저층: 한층의 stem cell로 이루어짐.
+16Pま 비율 암기해 주세요^^
+2. Melanocyte (멜라닌세포) - 표피의 8%를 구성. 기저층에 melanocyte : basal cell이 1:4-10의 분포로 존재. 수지상돌기를 통하여 keratinocyte들에 멜라닌소체(melanosome)를 이동시킨다.
+Epidermo-melanin unit : 멜라닌세포 1개당 각질형성세포(keratinocyte) 36개의 비율로 담당하고 있음.
+※ 멜라닌소체(melanosome) : 멜라닌을 함유하고 있는 세포소기관.
+기능: UV에 대해 피부를 보호해주는 기능을 한다.
+분포: 표피, 점막상피, 모낭, 내이, 포도막, 연수막 (피부뿐만 아니라 이러한 부위에 분포하므로 이 부위들 모두에 melanoma 생길 수 있다. 귀나 눈, 뇌에도 melanoma가 생기는 이유)
+밀도 : 생식기, 얼굴에 특히 많이 분포하여 쉽게 까맣게 변한다.
+인종과 피부색에 관계없이 수와 밀도는 일정하며 인체색에 차이가 나는 이유는 멜라닌세포의 멜라닌합성의 활성도와 멜라닌소체의 비율, 멜라닌소체의 이동과 분포에 차이가 나기 때문
+밝은 피부색 –멜라닌소체는 작고, 각질형성세포에서 무리 (한곳에 뭉쳐있음)
+어두운 피부색 –멜라닌소체는 크고 어두우며, 개별적으로 산재
+cf) 백반증- 국소부위에 melanocyte가 존재하지 않아서 그 부위가 하얗게 보이는 질환
+3. Langerhans cell (랑게르한스 세포) - 골수에서 생산되어 혈관을 통해 피부로 들어와서 가시층(spinosum)에 주로 분포. 피부의 면역세포로 돌기로 항원을 잡아서 림프관으로 이동하여 naive T cell에 전달하는 antigen presenting cell(APC)이다. T cell이 항원을 전달받은후 증식, 활성화단계를 거쳐 다시 피부로 와서 기능하게 된다.
+※ 피부의 수지상세포: melanocyte, Langerhans cell
+4. Merkel cell- 기저층(basal)에 분포. light touch를 감지하는 역할을 함.
+Epidermis의 분류
+- 바깥층부터 stratum corneum(각질층), stratum lucidum(투명층), stratum granulosum(과립층),
+stratum spinosum(가시층), stratum basale(기저층)로 구성된다.
+※ 재생되는데 걸리는 시간: 기저층->과립층 (2주소요) 16Pま
+과립층->각질층되어 떨어져 나가는데 걸리는 시간 (2주소요)
+기저층세포가 밖으로 떨어져 나가는데 걸리는 시간(총 4주소요)
+2
+홍반(erythema)와 자반(purpura)를 구분하는 검사는? (보기는 임의복원)
+① 압시경검사 (diascopy)
+② 확대경검사 (dermoscopy)
+③ 우드등검사 (Wood's lighy examination)
+④ KOH wet mount
+⑤ Tzank smear test
+[정답] : ➀
+[풀이]
+16Pま Erythema (홍반) - 혈관이 확장되서 생긴 것(dilatation). diascopy test시 압력을 가하면 하얗게 변함
+16Pま Purpura, petechia - 혈관 밖으로 혈액이 빠져나와서 생기는 것(extravasation). diascopy test시 압력을 가해도 색깔이 그대로임
+피부과적 검사 17Pま, ま
+1. 확대경검사 (dermoscopy)
+2. 우드등검사 (Wood's light examination)- 360nm의 자외선A를 가하여 검사
+->자외선A : 파장이 김. 투과력 높음. 피부안 병변 확인에 용이
+->기미 검사
+3. 압시경검사 (diascopy)- 슬라이드 글라스로 눌러서 erythema, purpura 구분하는 것. 16ま
+4. KOH wet mount - 곰팡이 검사 시에 각질을 녹여서 검사하는 방법.
+5. Tzank smear test - 어떤 수포성 병변이 virus 병변인지 알아보는 검사. 병변을 긁어서 Giemsa stain했을 때 multinucleated giant cell 관찰시 이 병변이 virus에 의한 것인지 알수 있다. 대표적으로 herpes simplex virus, varicella zoster virus가 있음. 둘중 어떤 바이러스인지 구별은 불가능 16Pま
+6. 옴진드기 검사(scabies)
+7. 암시야검사 (darkfield examination)
+8. 배양검사 (culture)
+9. 피부생검 (biopsy) - excisional biopsy (모든 부위를 떼어내서 검사)
+- incisional biopsy (일부분만 떼어내서 감사)
+- shave bipsy (칼날로 표면 부위만 떠서 검사)
+3
+신체에서 표피가 가장 얇은 부위는?
+① 눈꺼풀
+② 등
+③ 얼굴
+④ 손바닥
+⑤ 엉덩이
+[정답] : ① 눈꺼풀
+[풀이] 강조하신 부분은 아닌데 문제로 나왔습니다. 문제 난이도 자체는 어렵지 않네요.
+1. 표피(epidermis)
+각질층(stratum corneum)- 표피의 가장 바깥층으로 목욕탕에서 벗기는 ‘때‘와 동일. 예전에는 필요없는 조직으로 생각했으나 보습기능과 외부로부터의 장벽역할을 해주는 중요한 부분이다.
+때를 심하게 벗기면 피부에 pinpoint bleeding이 관찰되는데, 이는 epidermis 전체가 벗겨지고 혈관이 존재하는 papillary dermis가 노출되어 나타난다.
+epidermis는 제거되도 재생이 되어 일반적으로 흉터 잘 안 남는다. papillary dermis도 재생잘되며 그 아래 reticular dermis가 제거되면 재생이 잘 안된다.
+표피와 진피는 위치마다 두께가 다르다.
+표피- 가장얇은 층: 눈꺼풀 가장 두꺼운 층: 손바닥
+진피- 가장얇은 층: 음낭 가장 두꺼운 층: 등
+15년도 기출 (15년도까지 최규철 교수님께서 수업하셨습니다.)
+21) 15년도 기출부터는 신봉석교수님 수업 내용으로 풀 수 있는 문제는 파란색으로 표시했습니다.
+1
+1. 다음 중 표피에 있는 세포나 구조물은?
+랑게르한스 세포
+섬유모세포
+기질
+신경
+혈관
+[정답] :
+[풀이]
+(1) Basic cells ; 표피를 구성하는 세포들
+① Keratinocyte
+② Melanocyte
+③ Langerhans cell
+④ Indeterminate cell(부정형 세포) : melanocyte와 Langerhans cell의 전구 세포(이들은 dendritic cell들임)
+⑤ Merkel cell : 압력 수용체
+(2) Dermis (진피)
+Collagen Fiber (아교질섬유)
+Elastic Fiber (탄력섬유)
+Dermal Matrix (기질)
+Blood Vessel
+superficial, deep plexus, communicating blood vessels 존재, epidermis에는 없다.
+Nerve
+2
+2. 다음의 진단보조기구 중 수두대상포진 바이러스와 단순포진 바이러스는 감별할 수 없지만 바이러스의 감염임을 확인할 수 있는 방법은?
+확대경검사
+우드등검사
+압시경검사
+KOH검사
+챙크펴바른검사
+[정답] :
+[풀이]: Herpes zoster (대상포진)
+まmultinuclear giant cell
+Tzank smear인데 이 방법으로는 herpes인 것 까지만 알 수 있다고 합니다. HZ과 VZ는 구별하지 못해요.
+3
+3. 표피전체와 진피일부가 가죽처럼 딱딱해지는 것은?
+태선화
+굵은 상처
+딱지
+흉터
+비늘
+[정답] :
+[풀이] Lichenification (태선화)
+피부를 자꾸 긁게 되면 피부의 정상 선이 십자 모양 형태로 변하여 표면이 납작하면서 광택이 있고 사각형의 모양을 보이게 되는데 이를 태선화라고 한다.
+< Lichen simplex chronicus (만성 단순 태선) >
+- 피부를 지속적으로 반복하여 비비거나 긁어서 가죽같이 두꺼워지게 되는 질환 (코끼리 같은 피부)
+- 유발인자 : 아토피 피부염, 알레르기 접촉 피부염, 곤충자상 등의 피부질환, 정신적 스트레스
+- 병변 지속 시 피부 두께의 증가와 과색소 침착이 나타남
+- 두 질환은 여자에서 주로 더 많이 발생, 스트레스해소 방법에 문제, 예민한 사람, 재발이 잘 된다.
+- 30-50대에서 호발
+14년도
+29. 다음중 진피에 있는 세포나 구조물은?
+① 랑게르한스세포
+② 머켈세포
+③ 멜라닌세포
+④ 각질형성세포
+⑤ 혈관
+해설 > Dermis (진피)
+(1) Collagen Fiber (아교질섬유)
+(2) Elastic Fiber (탄력섬유)
+(3) Dermal Matrix (기질)
+(4) Blood Vessel
+(5) Nerve
+1) Somatic sensory nerve
+a) Meissner corpuscle
+b) Pacini corpuscle
+c) Mucocutaneous end-organs
+d) Free nerve end-organ
+2) Autonomic motor nerve
+답 > ⑤
+30. 다음의 진단보조기구중 홍반과 자색반을 구별하는데 이용되는 방법은?
+① 확대경검사
+② 우드등검사
+③ 압시경검사
+④ KOH검사
+⑤ 챙크펴바른검사
+Erythema(홍반) VS Purpura(자색반)
+붉게 보이는 이유
+압시경검사 (눌러본다!)
+(diascopic test)
+Erythema
+혈관이 확장되어서
+하얗게 변화했다가 돌아옴
+Purpura
+혈관 밖으로 혈액이
+새어 나와서...(멍)
+색변화 없음 (돌아오지 않음)
+답 > ③
+31. 속발진에 해당하는 것은?
+① 결절
+② 판
+③ 물집
+④ 두드러기
+⑤ 비늘
+★Secondary lesion (속발진)
+-Scale,Exfoliation (비늘, 인설)
+-Excoriation(찰과상,굵은 상처)
+-Fissure(열창)
+-Crust,Scrab(딱지, 가피)
+-Erosion(까짐)
+-Ulcer(궤양)
+-Scar(흉터)
+답 > ⑤
+13년도 기출
+16. 에크린 샘 단위의 설명으로 옳은 것은?
+1. 털집에 개구
+2. 피부로 배출된 땀은 저장액이다.
+3. 표피 내 관은 직선
+4. 스트레스 시 콜린성
+5. 답이 없다.
+정답 : 2
+1. 에크린 샘 단위는 표피에 바로 개구
+2. isotonic하게 생성->저장액으로 배출
+4. 스트레스시 adrenergic
+17. 진피의 상층에 위치하며 통증 및 소양감을 전달하는 것은?
+① pacini
+② meissner
+③ adrenergic fibers
+④ free nerve endings
+⑤ mucocutaneous end organs
+정답 : 4
+통증 및 소양감은 somatic sensory 중 free nerve ending 입니다.
+7p nerve 관련 내용 참고해주세요
+18. melanocyte의 특징으로 옳은 것은?
+① 과립세포층에 존재
+③ 태생 3세 경
+⑤ melanocyte의 수 차이가 인종간의 피부색의 차이
+정답 : 복원된 내용으론 없음
+1. melanocyte는 basal layer에 존재
+3. 복원 불확실
+5. melanocyte 수의 차이가 아닌 melanosome의 차이
+19. 아포크린 한선에 대한 설명으로 옳은 것은?
+① 콜린성 물질에 자극받는다
+② 표피에 개구한다
+③ 무색, 유취의 땀을 분비한다
+④ 액와부에 가장 많이 분포한다
+⑤ 옳은 것이 없다
+정답 : 4
+아포크린 한선은 adrenergic과 부신수질의 catecholamine에 영향 받음
+에크린이 표피에 바로 개구이고, 아포크린은 infundibulum에 개구
+Milky and odorless 분비
+11년도 기출
+(11) 1. 표피중에서 과립층이 존재하지 않는 부위는?
+1. 손바닥 2. 안검 3. 점막 4. 두피 5. 목
+정답 : 3
+epidermis의 5 layer 중 granular layer(과립층)은 점막에는 존재하지 않습니다.
+(11) 4. 피부의 구성성분 중 가장 깊은 층에 있는 것은?
+투명판(lamina lucida)
+접합체(desmosome)
+기저세포의 원형질막
+기저판(basal lamina)
+고정원섬유(anchoring fibril)
+정답 : 5
+- Basement membrane zone의 4 components
+① plasma membrane of basal cell(기저세포의 원형질막)
+② lamina lucida(투명판)
+③ basal lamina (기저판, lamina densa)
+④ fibrous component including anchoring fibrils(고정 원섬유)
+2. desmosome은 표피에 존재하는 구조이고
+위의 4 component 중 가장 깊은 층은 고정원섬유입니다.
+(11) 5. 더울 때 땀을 분비하는데 관련하는 신경은?
+1. pacini 소체
+2. meissner 소체
+3. adrenergic fibers
+4. free nerve endings
+5. cholinergic fibers
+정답 : 5
+10년도 이전 기출문제
+(07) 1) 피부중 표피가 가장 엷은 부위는?
+1. 안검(eyelid) 2. 두피 3. 등(back)
+4. 손등 5. 궁둥이(buttock)
+(05) 7,(06) 1) 피부중 진피가 가장 두꺼운 부위는?
+1. 발바닥 2. 두피 3. 등(back)
+4. 손등 5. 궁둥이(buttock)
+(04)14) 피부중 진피가 가장 엷은 부위는?
+1. 복부 2. 두피 3. 겨드랑이 4. 안검 5. 고환
+(09) 1) 표피의 기저층에서 각질세포가 각질화 현상에 의해서 각질이 형성되는 기간에 알맞은 것은?
+1. 약 5일 2. 약 10일 3. 약 3주
+4. 약 1개월 5. 약 2 개월
+(09)3) 멜라닌세포의 설명에 맞는 것은?
+1. 가시층(plickle layer)에 분포.
+2. 태령 약 3개월에 나타난다.
+3. 수지상의 세포이다.
+4. 피부의 부위에 따라 멜라닌세포의 수가 각질세포의 수보다 많을 수 있다.
+5. 멜라닌세포의 수의 차이에 의해서 인종간의 색깔에 차이가 난다.
+(05)2),(07)11),(08)3) 인종간의 색깔이 차이가 나는 이유가 아닌 것은?
+1. 멜라닌 소체의 퇴화 속도
+2. 멜라닌 소체의 각질세포내 분포 양상
+3. 멜라닌 소체의 크기
+4. 멜라닌의 합성 속도
+5. 멜라닌 세포의 수 ,(11년도)가시광선
+6. 자외선(11년도 기출 보기)
+정답 : 1. 안검
+정답 : 3. 등
+정답 : 4. 안검
+정답 : 4. 약 1개월(4주) 본 학습부 9페이지
+정답 : 3
+1. basal layer에 있음
+2. (3개월->8주)
+4. 항상 각질세포수가 많음
+5. melanocyte수의 차이는 없다. melanosome의 차이 이다.
+정답: 5
+melanocyte 수의 차이는 없다.
+(07,05) 다음 예에서 옳은 것을 선택하라(17-28번, 하나 또는 둘 이상이 정답임).
+1. 각질형성 세포 2. 멜라닌세포
+3. Langerhans 세포 4. 부정형세포
+17) 표피뿐만 아니라 진피에도 위치하는 세포는?
+18) 수지상(dendrite) 형태를 취하는 세포는?
+19) 세포면역반응에 관여하는 세포?
+23) S-100단백질에 염색되는 세포?
+(06) 다음 예에서 옳은 것을 선택하라(23-25번, 하나 또는 둘 이상이 정답임).
+1. 섬유세포 2. 멜라닌세포
+3. Langerhans 세포 4. 각질형성 세포
+24) 세포질 내에 테니스라켓 모양의 과립을 지닌 세포는?
+25) S-100단백질에 염색되는 세포는?
+(09)6) 에크린샘단위의 설명에 옳은 것은?
+1. 표피내 관은 고리모양이다.
+2. 피부로 배출된 땀은 등장액(isotonic)이다.
+3. 털집에 개구한다
+4. 땀은 더울 시 콜린성 신경의 지배를 받는다.
+5. 옳은 답이 없다
+(09)11)아포크린 한선 단위의 설명에 맞는 것은?
+1. 손, 발바닥 등에 가장 많이 분포한다..
+2. 표피에 직접 개구한다.
+3. 무취, 무색색의 땀을 분비한다.
+4. 아드레날린성 물질에 의해 자극받을 수 있다.
+5. 옳은 답이 없다
+(08)6) 아포크린땀샘단위의 설명에 옳은 것은?
+1. 털집에 개구한다
+2. 분비액에서 냄새가 난다
+3. 콜린성 신경지배를 받는다
+4. 무색이다
+5. 옳은 답이 없다
+17) 정답 : 3, 4
+3. Langerhans 세포는 확실히 정답
+4. 부정형세포(indeterminate cell)도 맞습니다.
+18) 정답 : 2,3,4
+< Dendritic cell >
+① melanocyte
+② Langerhans cell
+③ indeterminate cell
+19) 정답 : 3
+23) 정답 : 2, 3
+24) 정답 : 3
+25) 정답 : 2, 3
+정답 : 4
+1.표피->진피 2.저장액 배출 3. 털집->표피
+4. 더울 때 콜린성, 스트레스 시 아드레날성
+정답 : 4
+1. axillae, anogenital area에 많이 분포
+2. 털집깔대기에 개구
+3. milky
+정답 : 1
+2. 분비당시는 냄새가 없으나 세균에 분해 후 냄새남
+3. 아드레날린성
+4. milky
+(04)다음 예에서 옳은 것을 선택하라(1-3번, 하나 또는 둘 이상이 정답임).
+a. 각질형성 세포 b. 멜라닌세포
+c. Langerhans 세포 d. 부정형세포
+1) 표피를 구성하는 주세포는?
+2) 수지상(dendrite) 형태를 취하는 세포는?
+3) 세포질 내에 테니스라켓 모양의 과립을 지닌 세포는?
+(08)7) 피지선의 설명에 옳은 것은?
+1. 표피층에 직접 개구한다
+2. 분비액에서 냄새가 난다
+3. 가슴에 가장 많이 분포한다
+4. 피지의 성분에 vit D precursor가 있다
+5. 옳은 답이 없다
+(05,04)10,(06)7,11) 에크린 한선 단위의 설명에 맞는 것은?
+a. 손, 발바닥 등에 가장 많이 분포한다..
+b. 표피에 직접 개구한다.
+c. 무취, 무백색의 땀을 분비한다.
+d. 아드레날린성 물질에 의해 자극받을 수 있다.
+(07)15) 아포크린 한선 단위의 설명에 맞는 것은?
+a. 아드레날린성 물질에 의해 자극받을 수 있다.
+b. 표피에 직접 개구한다.
+c. 무취, 밀크색의 땀을 분비한다.
+d. 손, 발바닥 등에 가장 많이 분포한다.
+(04)12,(09)5) 다음 중 기저막대의 구성 성분중 고정원섬유(anchoring fibril)가 부착되는 부위는?
+1. 투명판(lamina lucida)
+2. 기저판(basal lamina)
+3. 기저세포의 원형질막
+4. 접합체(desmosome)
+5. 핵막
+그 외 보기 반교소체(hemi-desmosome), 막간공(lamina lucida), 교원섬유(collagen fiber)
+1) 정답 : a. 각질형성 세포
+2) 정답 : b, c, d
+3) c
+정답 : ⓸
+1. hair follicle의 sebaceous duct에 개구
+2. 냄새 나지 않음
+3. 얼굴, 두피에 많이 분포
+4. sebum의 4가지 기능중 하나
+정답 : a, b, c, d
+정답 : a, c
+b : 털집깔대기와 연결
+d : axillae, anogenital area, eyelid에 많음
+정답 : ⓶
+(10)1) 진피의 하부 (09)2) 진피의 상층에 위치하며 압박감(pressure)을 전달하는 것은?
+1. adrenergic fiber
+2. Mucocutaneous end organs
+3. Pacini 소체
+4. free nerve endings
+5. Meissner 소체
+(04)11, (08) 2) 진피의 상층에 위치하며 통증,(온도)을 전달하는 것은?
+1. free nerve endings
+2. Meissner 소체
+3. adrenergic fibers
+4. Pacini 소체
+5. mucocutaneous end organs
+(07)2) 진피 유두층에 위치하며 촉각 전달하는 것은?
+1. Pacini 소체
+2. Meissner 소체
+3. adrenergic fibers
+4. free nerve endings
+5. mucocutaneous end organs
+(08) 9) 비정상적인 각질현상으로 층판형의 각질덩어리가 된 것은?
+1. 가피(crust) 2. 농포(pustule)
+3. 가피(crust) 4. 종양(tumor)
+5. 인설(scale)
+(08)다음 예중에서 옳은 것을 선택하라.(15, 16)
+a. 비늘(scale) b. 구진(papule)
+c. 딱지(crust) d. 종양(tumor)
+e. 팽진(wheal) h. 결절(nodule)
+I. 열창(fissure) g. 고름물질(pustule)
+15) 속발진(secondary lesion)에 속하는 것은?
+(10)기말. 객관식 R-type으로 secondary lesion 모두 고르시오
+정답 : 3
+압력은 파치니 소체
+정답 : ⓵
+온도와 통증은 free nerve ending
+정답: ⓶
+촉각 전달은 Meissner
+정답: ⓹
+(a, c, l )
+Scale, Excoriation, Fissure, Crust, Scrab, Erosion, Ulcer, Scar
+※ 주관식 기출문제
+; 최근 4년간은 주관식 기출 없습니다.
+따로 해설 달지 않고 문제는 남겨두겠습니다.
+(07)주관식 1. 과각화증(hyperkeratosis): 2. 이상각화증(parakeratosis)
+(06)주관식 1. 가시세포증(acanthosis): 2. 이상각화증(parakeratosis)
+(05) 1. 기구상(풍선)변성 (ballooning degeneration) : 세포간 연결 소실, 세포가 종창된 것 (헤르페스와 같은 바이러스성 물집때)
+2. 해면증(spongiosis):
+(04) 1. 극세포증(acanthosis):
+(07) 2) 다음을 정의하라.
+1. 결절(nodule)
+2. 가피(crust)
+(06) 2) 다음을 정의하라.
+1. 결절(nodule) :
+2. 인설(scale):
+(05) 3) 다음을 정의하라.
+1. 결절(nodule) :
+2. 판(plaque) :
+(07,06,05,04) 주관식
+7) 피부의 소양증을 일으키는 내과적 질환이나 상태를 기술하라
+답 : Diabetes mellitus
+Biliary obstructive disease
+Iron deficiency anemia
+Internal cancer (Hodgkin's disease, leukemia, lymphoma)
+Severe renal insufficiency
+Thyroid dysfunction
+Menstruation or menopause
+주관식 (09) 1) 표피를 구성하는 세포들의 종류는(5개)?
+답 : Keratinocyte
+Melanocyte
+Langerhans cell
+Indeterminate cell
+Merkel cell
+(주관식)(06)8) 인종간의 피부 색깔이 다른 이유를 열거하라.
+주관식 (09)2) 피지(sebum)의 기능은(4개)?
+(07)4) 표피의 각질화(keratinization)에 따른 각질형성세포의 병리학적 변화를 기술하라
+각질형성세포는 기저층에서 형성되어 가시층에서 세포내 지질입자들이 생성되고 과립층에서
+세포내 Keratohyaline이라는 과립물질들이 나타나면서 케라틴이라는 죽은 각질이 되고 핵이 사라져 각질층에 도달하게 된다.
+(문서 끝. 총 3부)
