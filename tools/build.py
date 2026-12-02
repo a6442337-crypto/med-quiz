@@ -76,6 +76,55 @@ def pdf_name(meta):
     return f"{meta['name']}_기출문제집.pdf"
 
 
+def merge_summary_pdfs(slug, meta, summary):
+    """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로.
+    PDF마다 책갈피(교수님 › 표 제목)를 단다. 원본 PDF가 그대로면 다시 만들지 않는다(커밋마다 바이트가 바뀌지 않게
+    data/<slug>/summary_merged.json에 원본 해시를 적어 둔다). 반환: {'all': 경로}"""
+    from pypdf import PdfReader, PdfWriter
+    order = list(dict.fromkeys(c['prof'] for c in meta['ch']))
+    byp = {p['prof']: [i for i in p.get('items', []) if i.get('pdf') and (R / slug / i['pdf']).exists()] for p in summary.get('profs', [])}
+    groups = [(p, byp[p]) for p in order if byp.get(p)]
+    total = [i for i in summary.get('total', []) if i.get('pdf') and (R / slug / i['pdf']).exists()]
+    out = {'all': None}
+    if not groups and not total:
+        return out
+    targets = {}
+    targets['summary/all.pdf'] = groups + ([('총정리', total)] if total else [])
+    if sum(len(its) for _, its in targets['summary/all.pdf']) < 2:
+        del targets['summary/all.pdf']
+    else:
+        out['all'] = 'summary/all.pdf'
+    mf = R / 'data' / slug / 'summary_merged.json'
+    old = json.loads(mf.read_text()) if mf.exists() else {}
+    new = {}
+    for dst, gs in targets.items():
+        key = hashlib.sha1(json.dumps([(p, [(i['title'], i['pdf'], hashlib.sha1((R / slug / i['pdf']).read_bytes()).hexdigest()) for i in its]) for p, its in gs],
+                                      ensure_ascii=False).encode()).hexdigest()
+        new[dst] = key
+        if old.get(dst) == key and (R / slug / dst).exists():
+            continue
+        w = PdfWriter()
+        for p, its in gs:
+            top = None
+            for i in its:
+                start = len(w.pages)
+                for pg in PdfReader(str(R / slug / i['pdf'])).pages:
+                    w.add_page(pg)
+                if top is None:
+                    top = w.add_outline_item(p if p == '총정리' else f'{p} 교수님', start)
+                w.add_outline_item(i['title'], start, parent=top)
+        w.add_metadata({'/Title': f"{meta['name']} 요약자료" + ('' if dst.endswith('all.pdf') else f' — {gs[0][0]} 교수님'), '/Producer': '홍렌의 서재'})
+        w.compress_identical_objects()  # 표들이 같이 쓰는 글꼴 등 중복 제거
+        w._ID = None
+        with open(R / slug / dst, 'wb') as f:
+            w.write(f)
+    for dst in set(old) - set(new):  # 쓰지 않게 된 합본은 지운다
+        (R / slug / dst).unlink(missing_ok=True)
+    if new != old:
+        mf.write_text(json.dumps(new, ensure_ascii=False, indent=1) + '\n')
+    return out
+
+
 def build_subject(slug):
     meta, qs = load_subject(slug)
     past = [x for x in qs if not x.get('v')]
@@ -121,6 +170,7 @@ def build_subject(slug):
         for it in [i for pr in summary.get('profs', []) for i in pr.get('items', [])] + summary.get('total', []):
             if it.get('html'):
                 it['body'] = (R / 'data' / slug / it['html']).read_text()
+        summary['merged'] = merge_summary_pdfs(slug, meta, summary)  # 표 PDF 합본(전체·교수님별) 받기 버튼
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary},
                            ensure_ascii=False).replace('</', '<\\/')
         sp.write_text((R / 'src/summary.html').read_text()

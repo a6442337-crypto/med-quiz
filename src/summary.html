@@ -21,6 +21,7 @@ main{max-width:1140px;margin:0 auto;padding:20px 16px 48px}
 .sm details{border-top:1px solid var(--line);padding:12px 0}.sm summary{cursor:pointer;font-weight:700;font-size:15px}
 .sm summary small{color:var(--mute);font-weight:400}
 figure{margin:12px 0 18px}figure h3{font-size:14px;margin:0 0 6px}
+.alldl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}.alldl a{font-size:13.5px;font-weight:700;color:#fff;background:var(--pri);border-radius:9px;padding:7px 14px;text-decoration:none}.alldl small{color:var(--mute);font-size:12px}
 figure .dl{display:flex;gap:6px;margin:0 0 8px}figure .dl a{font-size:12.5px;font-weight:600;color:#1748B8;background:#EEF3FF;border-radius:8px;padding:4px 10px;text-decoration:none}
 .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
 /* 좁은 화면: 표를 원래 너비로 그린 뒤 화면 너비에 맞게 통째로 줄인다(zoom). 글자라서 확대해도 선명하다 */
@@ -76,7 +77,11 @@ const fig=x=>{const dl=[x.pdf&&`<a href="${esc(x.pdf)}" download>PDF 받기</a>`
  const main=x.body?`<div class="sheet"><div class="inner">${x.body}</div></div><div class="fithint">표 전체를 화면에 맞춰 줄였습니다 · <b>눌러서 크게 보기</b>(두 손가락으로 확대)</div>`:`<a href="${esc(x.img)}" target="_blank" rel="noopener"><img src="${esc(x.img)}" alt="${esc(x.title)}" loading="lazy"></a>`;
  return `<figure><h3>${esc(x.title)}</h3>${dl?`<div class="dl">${dl}</div>`:''}${main}${x.src?`<figcaption>${esc(x.src)}</figcaption>`:''}</figure>`};
 const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
-document.getElementById('app').innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>
+/* 표 PDF 합본(build.py가 만듦): 교수님별 표 전체를 한 파일로 */
+const MG=S.merged||{},nAll=profs.reduce((a,p)=>a+byP[p].items.filter(x=>x.pdf).length,0)+(S.total||[]).filter(x=>x.pdf).length;
+const fn=s=>`${M.name} 요약자료${s?' - '+s:''}.pdf`;
+const allDl=MG.all?`<div class="alldl"><a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a><small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small></div>`:'';
+document.getElementById('app').innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
 ${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
 +((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>
