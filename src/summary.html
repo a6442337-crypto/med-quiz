@@ -21,6 +21,7 @@ main{max-width:1140px;margin:0 auto;padding:20px 16px 48px}
 .sm details{border-top:1px solid var(--line);padding:12px 0}.sm summary{cursor:pointer;font-weight:700;font-size:15px}
 .sm summary small{color:var(--mute);font-weight:400}
 figure{margin:12px 0 18px}figure h3{font-size:14px;margin:0 0 6px}
+.pdl{margin:8px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pdl a{font-size:12.5px;font-weight:700;color:#fff;background:#3B6FE0;border-radius:8px;padding:5px 11px;text-decoration:none}.pdl small{color:var(--mute);font-size:12px}
 .alldl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}.alldl a{font-size:13.5px;font-weight:700;color:#fff;background:var(--pri);border-radius:9px;padding:7px 14px;text-decoration:none}.alldl small{color:var(--mute);font-size:12px}
 figure .dl{display:flex;gap:6px;margin:0 0 8px}figure .dl a{font-size:12.5px;font-weight:600;color:#1748B8;background:#EEF3FF;border-radius:8px;padding:4px 10px;text-decoration:none}
 .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
@@ -77,13 +78,14 @@ const fig=x=>{const dl=[x.pdf&&`<a href="${esc(x.pdf)}" download>PDF 받기</a>`
  const main=x.body?`<div class="sheet"><div class="inner">${x.body}</div></div><div class="fithint">표 전체를 화면에 맞춰 줄였습니다 · <b>눌러서 크게 보기</b>(두 손가락으로 확대)</div>`:`<a href="${esc(x.img)}" target="_blank" rel="noopener"><img src="${esc(x.img)}" alt="${esc(x.title)}" loading="lazy"></a>`;
  return `<figure><h3>${esc(x.title)}</h3>${dl?`<div class="dl">${dl}</div>`:''}${main}${x.src?`<figcaption>${esc(x.src)}</figcaption>`:''}</figure>`};
 const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
-/* 표 PDF 합본(build.py가 만듦): 교수님별 표 전체를 한 파일로 */
+/* 표 PDF 합본(build.py가 만듦): 과목 전체 한 파일 + 교수님별 한 파일 */
 const MG=S.merged||{},nAll=profs.reduce((a,p)=>a+byP[p].items.filter(x=>x.pdf).length,0)+(S.total||[]).filter(x=>x.pdf).length;
 const fn=s=>`${M.name} 요약자료${s?' - '+s:''}.pdf`;
 const allDl=MG.all?`<div class="alldl"><a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a><small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small></div>`:'';
+const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length;return f?`<div class="pdl"><a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a><small>정리표 ${n}개${n>1?' · 한 파일':''}</small></div>`:''};
 document.getElementById('app').innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
-${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
+${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
 +((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>
 ${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'');
 /* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ── */

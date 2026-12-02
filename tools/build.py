@@ -77,18 +77,21 @@ def pdf_name(meta):
 
 
 def merge_summary_pdfs(slug, meta, summary):
-    """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로.
+    """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로,
+    교수님마다(표가 2개 이상일 때) <slug>/summary/prof-NN.pdf (NN: 파트 순서). 표가 1개면 그 표 PDF를 그대로 쓴다.
     PDF마다 책갈피(교수님 › 표 제목)를 단다. 원본 PDF가 그대로면 다시 만들지 않는다(커밋마다 바이트가 바뀌지 않게
-    data/<slug>/summary_merged.json에 원본 해시를 적어 둔다). 반환: {'all': 경로}"""
+    data/<slug>/summary_merged.json에 원본 해시를 적어 둔다). 반환: {'all': 경로, 'profs': {교수: 경로}}"""
     from pypdf import PdfReader, PdfWriter
     order = list(dict.fromkeys(c['prof'] for c in meta['ch']))
     byp = {p['prof']: [i for i in p.get('items', []) if i.get('pdf') and (R / slug / i['pdf']).exists()] for p in summary.get('profs', [])}
     groups = [(p, byp[p]) for p in order if byp.get(p)]
     total = [i for i in summary.get('total', []) if i.get('pdf') and (R / slug / i['pdf']).exists()]
-    out = {'all': None}
+    out = {'all': None, 'profs': {}}
     if not groups and not total:
         return out
-    targets = {}
+    targets = {f'summary/prof-{n + 1:02d}.pdf': [(p, its)] for n, (p, its) in enumerate(groups) if len(its) > 1}
+    for n, (p, its) in enumerate(groups):
+        out['profs'][p] = f'summary/prof-{n + 1:02d}.pdf' if len(its) > 1 else its[0]['pdf']
     targets['summary/all.pdf'] = groups + ([('총정리', total)] if total else [])
     if sum(len(its) for _, its in targets['summary/all.pdf']) < 2:
         del targets['summary/all.pdf']
