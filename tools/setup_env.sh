@@ -2,7 +2,7 @@
 # 실행 환경 준비 + 검사. 매 실행(AUTOMATION.md 0단계) 처음에 한 번 돌린다.
 #   bash tools/setup_env.sh        → 마지막 줄이 "환경 OK"면 통과, 아니면 exit 1 (무엇이 안 되는지 출력)
 # 하는 일
-#  1) 파이썬 패키지(weasyprint 70, Pillow, pyyaml, openpyxl): 가져오기·기능 검사 → 실패하면 --break-system-packages로 설치,
+#  1) 파이썬 패키지(weasyprint 70, Pillow, pyyaml, openpyxl, pypdf): 가져오기·기능 검사 → 실패하면 --break-system-packages로 설치,
 #     그래도 실패하면 강제 재설치. (이 컨테이너는 PEP 668 때문에 플래그 없는 pip가 조용히 실패한다)
 #  2) weasyprint가 쓰는 pango 라이브러리 확인 → 없으면 apt로 설치
 #  3) 한글 글꼴 "Noto Sans CJK KR": 없으면 apt(fonts-noto-cjk) → 그래도 없으면 저장소의 tools/fonts 부분 글꼴을 설치
@@ -15,6 +15,7 @@ log(){ echo "[setup] $*"; }
 
 py_ok(){ $PY - <<'PYEOF' 2>/tmp/setup_py.err
 import yaml, openpyxl
+import pypdf  # build.py 요약자료 PDF 합본(merge_summary_pdfs)
 import PIL
 from PIL import Image, ImageDraw, ImageFont, features
 for f in ('freetype2', 'jpg', 'zlib'):
@@ -34,7 +35,7 @@ apt_get(){ # apt 설치. 목록이 없으면 update 후 재시도
 # 1) 파이썬 패키지
 if ! py_ok; then
   log "파이썬 패키지 문제: $(tail -1 /tmp/setup_py.err) → 설치"
-  $PIP weasyprint==70.0 pyyaml openpyxl pillow >/tmp/setup_pip.log 2>&1
+  $PIP weasyprint==70.0 pyyaml openpyxl pillow pypdf >/tmp/setup_pip.log 2>&1
   if ! py_ok; then
     log "아직 실패: $(tail -1 /tmp/setup_py.err) → Pillow·weasyprint 강제 재설치"
     $PIP --force-reinstall --no-cache-dir pillow weasyprint==70.0 >>/tmp/setup_pip.log 2>&1
