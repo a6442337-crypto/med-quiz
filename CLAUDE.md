@@ -15,3 +15,4 @@
 - 주관식: past.json의 t:'s' 문항(o:[], a:-1, A=모범답, acc=자동 채점 인정 답). assemble.py 뒤에 tools/short.py로 넣는다(AUTOMATION.md 3-3b). 사용자가 요청한 예상 주관식은 variants.json에 pred:true로(AUTOMATION.md 3-3b 끝), 추가 PDF는 meta `extra_pdfs`·`<slug>/extra/`.
 - 그림을 읽어오지 못한 문항은 '그림 누락' 표시를 남기고 근거(B)에 학습부/강의 번호를 채운다 → 빌드가 퀴즈 페이지 맨 아래에 '학습부 NN번 사진 누락'을 자동으로 적는다.
 - 모의시험: meta.json `mock`{total, per_hour} → tools/mock.py가 시간표 수업 시간으로 교수님별 문항·주관식 수·변형 비율을 계산(build가 페이지에 넣음). 시험 문항 수가 확정되면 total만 바꾸고 build → smoke.
+- 교수님 세부 태그(야마·선지 변형·발문 변형·탈마): tools/style.py가 build 때 past.json으로 계산해 mode 옆에 표시. 수동 고정은 meta.json ch[].tag·tag_why(docs/variation-rules.md §2-1).

@@ -11,6 +11,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R, load_config, jload
 import mock as mockplan
 import ask_index
+import style as ptag
 
 GEN_STUB = '/* 이 과목은 자동 생성 문항이 없습니다 */'
 
@@ -131,6 +132,7 @@ def merge_summary_pdfs(slug, meta, summary):
 def build_subject(slug):
     meta, qs = load_subject(slug)
     past = [x for x in qs if not x.get('v')]
+    ptag.apply(meta, past)  # 교수님별 세부 태그(야마·선지 변형·발문 변형·탈마) → meta.ch[].tag·tcnt·twhy
     var = [x for x in qs if x.get('v')]
     years = sorted(meta.get('years', []))
     yr = f"{years[0]}–{years[-1]}" if years else ''
