@@ -11,6 +11,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  const walk=a=>{for(const r of a){if(r.cssRules&&!r.selectorText)walk(r.cssRules);if(r.selectorText)for(const x of r.selectorText.split(',')){const m=x.trim().match(/^\.([\w-]+)$/);if(m)solo.add(m[1])}}};walk(rs)}
  const bad=new Set();for(const el of document.querySelectorAll('[class]')){const c=[...el.classList].filter(x=>solo.has(x));if(c.length>1&&!ok.includes(c.join(' ')))bad.add(el.tagName.toLowerCase()+'.'+[...el.classList].join('.'))}return [...bad]},[...CLS_OK]);
 (async()=>{const port=srv.address().port;const b=await chromium.launch();const pg=await b.newPage();const errs=[];
+ /* 방문 통계(GoatCounter)는 외부 스크립트라 검사에서는 빈 응답으로 대신한다 */
+ await pg.route(/gc\.zgo\.at|goatcounter\.com/,r=>r.fulfill({status:200,contentType:'text/javascript',body:''}));
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
  if(!(await pg.$('#loginbtn:not([hidden])')))errs.push('홈 로그인 버튼 없음');
