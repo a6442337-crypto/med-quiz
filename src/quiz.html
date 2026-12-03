@@ -36,7 +36,7 @@ main{max-width:1200px;margin:0 auto;padding:20px 24px 64px}@media(max-width:600p
 .chip{border:1px solid var(--line2);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;color:var(--sub);line-height:1.4}
 .chip.on{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:600}
 .chip.dk.on{background:var(--ink);border-color:var(--ink)}
-.md{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:4px;background:#EEF0F4;color:var(--mute);font-weight:600}.md.vary{color:var(--var);background:var(--varbg)}.chip.on .md{background:rgba(255,255,255,.22);color:#fff}
+.tg{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:3px;font-weight:600;border:1px solid currentColor;background:transparent}.tg.Y{color:#5B6474}.tg.S{color:#2F7D5B}.tg.B{color:#B4691F}.tg.T{color:#C2413B}.md{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:4px;background:#EEF0F4;color:var(--mute);font-weight:600}.md.vary{color:var(--var);background:var(--varbg)}.chip.on .md{background:rgba(255,255,255,.22);color:#fff}
 .warn{border-radius:12px;padding:12px 16px;font-size:13.5px;margin-bottom:12px;background:var(--warnbg);color:#6B4100}.warn.k1{background:var(--pri-bg);color:var(--pri-ink)}
 /* 검색·오늘의 문제 */
 .search{position:relative;margin-bottom:28px}
@@ -199,6 +199,9 @@ const MODE=Object.fromEntries(M.ch.map(c=>[c.id,c.mode]));
 const MODEL={repeat:'반복',minor:'소폭 변형',major:'대폭 변형'};
 const LVL={minor:'소폭 변형',major:'대폭 변형'};
 const isVary=m=>m==='minor'||m==='major';
+const TGK={'야마':'Y','선지 변형':'S','발문 변형':'B','탈마':'T'};
+const tagOf=p=>M.ch.find(c=>c.prof===p&&c.tag)||null;
+const TAGH=c=>c&&c.tag?`<span class="tg ${TGK[c.tag]||''}" title="${esc(c.twhy||'')}">${esc(c.tag)}</span>`:'';
 const byId=Object.fromEntries(D.q.map(x=>[x.id,x]));
 const PROF=Object.fromEntries(M.ch.map(c=>[c.id,c.prof]));
 const SUMM=!!document.querySelector('a.pdf[href="summary.html"]');
@@ -269,7 +272,7 @@ function study(){
  ${unv?`<div class="warn"><b>미검증</b> 문항 ${unv}개: 2026년 강의 자료가 아직 없어 복원 해설의 답을 그대로 실었습니다. 강의 자료가 올라오면 다시 검증합니다.</div>`:''}${dr?`<div class="warn k1"><b>초안으로 검증됨</b> 문항 ${dr}개: 검안본이 올라오면 다시 확인합니다.</div>`:''}
  <section class="sec"><div class="sh"><h2>문제 풀기 설정</h2><span class="small">· 설정을 고르고 아래 시작 버튼을 누르세요</span></div>
  <div class="form">
- ${frow('교수님 · 파트',`${st.chs.size}/${M.ch.length} 선택`,`<div class="pc" id="chs"><button class="chip all ${allC?'on':''}" data-all>전체 선택</button>${M.ch.map(c=>`<button class="chip ${st.chs.has(c.id)&&!allC?'on':''}" data-c="${c.id}" title="${esc(c.why||'')}"><b>${esc(c.prof)} <span class="md ${isVary(c.mode)?'vary':''}">${MODEL[c.mode]||c.mode}</span></b><small>${esc(c.title.replace(/^[^.]+\.\s*/,''))}</small></button>`).join('')}</div>`)}
+ ${frow('교수님 · 파트',`${st.chs.size}/${M.ch.length} 선택`,`<div class="pc" id="chs"><button class="chip all ${allC?'on':''}" data-all>전체 선택</button>${M.ch.map(c=>`<button class="chip ${st.chs.has(c.id)&&!allC?'on':''}" data-c="${c.id}" title="${esc(c.why||'')}"><b>${esc(c.prof)} <span class="md ${isVary(c.mode)?'vary':''}">${MODEL[c.mode]||c.mode}</span>${TAGH(c)}</b><small>${esc(c.title.replace(/^[^.]+\.\s*/,''))}</small></button>`).join('')}</div>`)}
  ${YEARS.length>1?frow('출제 연도','',YEARS.map(y=>`<button class="chip ${st.yrs.has(y)?'on':''}" data-y="${y}">${y}</button>`).join('')):''}
  ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
  ${nS?frow('문제 형식','',[['all','전체'],['mc','객관식만'],['s',`주관식만 ${nS}`]].map(([k,t])=>`<button class="chip ${st.fmt===k?'on':''}" data-f="${k}">${t}</button>`).join('')):''}
@@ -278,7 +281,7 @@ function study(){
  ${frow('시험 모드','',`<button class="sw ${st.exam?'on':''}" id="exsw" role="switch" aria-checked="${st.exam}" aria-label="시험 모드"><i></i></button><span class="small">${st.exam?'켜짐 · 다 풀고 제출해야 채점과 해설이 열려요':'꺼짐 · 문제마다 바로 정답과 해설을 확인해요'}</span>${st.exam?`<span style="width:10px"></span><span class="small">제한 시간</span><span class="step"><button id="tmd" aria-label="시간 줄이기">−</button><b>${st.lim?st.lim+'분':'무제한'}</b><button id="tmu" aria-label="시간 늘리기">+</button></span>`:''}`)}
  </div>
  <div class="startbar"><span class="small">선택된 고정 문항 ${p.length}개${genOn()?' + 매번 새로 만드는 변형 문항':''}</span><button class="btn pri lg" id="start" ${p.length?'':'disabled'}>${nTake}문항 ${st.exam?'시험 시작':'풀기 시작'}</button></div></section>
- <details class="box info"><summary>반복 · 소폭 변형 · 대폭 변형 표시 안내</summary><p>${rep.length?`<b>반복</b> 표시 교수님(${esc([...new Set(rep)].join('·'))})은 해마다 같은 문항을 거의 그대로 내셔서 기출만 나옵니다. `:''}<b>소폭 변형</b> 표시 교수님은 보기·수치·발문만 바꿔 내시고, <b>대폭 변형</b> 표시 교수님은 같은 개념을 다른 증례나 형식으로 내셔서, 그 수준에 맞춘 예상 변형 문항을 함께 실었습니다.</p><p>기출 문항의 연도 태그는 같은 선지·정답으로 출제된 해를 모두 표시합니다. 보라색 <b style="color:var(--var)">변형</b> 문항은 기출을 바탕으로 만든 예상 문제이고, 원본 문항 번호를 함께 표시합니다. 틀린 문제·북마크·메모는 마이노트에 저장됩니다(${SAVEDTXT()}).</p></details>`;
+ <details class="box info"><summary>반복 · 소폭 변형 · 대폭 변형 · 세부 태그 안내</summary><p>${rep.length?`<b>반복</b> 표시 교수님(${esc([...new Set(rep)].join('·'))})은 해마다 같은 문항을 거의 그대로 내셔서 기출만 나옵니다. `:''}<b>소폭 변형</b> 표시 교수님은 보기·수치·발문만 바꿔 내시고, <b>대폭 변형</b> 표시 교수님은 같은 개념을 다른 증례나 형식으로 내셔서, 그 수준에 맞춘 예상 변형 문항을 함께 실었습니다.</p><p>옆의 세부 태그는 이전 연도 기출과 비교해 그 교수님이 가장 자주 내시는 방식입니다. <b class="tg Y">야마</b> 기출을 그대로(선지 순서만 바꿔) 내심 · <b class="tg S">선지 변형</b> 발문은 거의 같고 선지를 바꾸심 · <b class="tg B">발문 변형</b> 같은 개념을 발문·증례까지 바꿔 내심 · <b class="tg T">탈마</b> 기출에 없던 새 개념에서 내심. 태그에 마우스를 올리면(길게 누르면) 비교 건수가 보입니다.</p><p>기출 문항의 연도 태그는 같은 선지·정답으로 출제된 해를 모두 표시합니다. 보라색 <b style="color:var(--var)">변형</b> 문항은 기출을 바탕으로 만든 예상 문제이고, 원본 문항 번호를 함께 표시합니다. 틀린 문제·북마크·메모는 마이노트에 저장됩니다(${SAVEDTXT()}).</p></details>`;
  app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=+b.dataset.c;if(st.chs.size===M.ch.length){st.chs=new Set([c])}else{st.chs.has(c)?st.chs.delete(c):st.chs.add(c);if(!st.chs.size)st.chs=new Set(M.ch.map(c=>c.id))}study()});
  app.querySelector('[data-all]').onclick=()=>{st.chs=new Set(M.ch.map(c=>c.id));study()};
  app.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{const y=+b.dataset.y;if(st.yrs.size===YEARS.length){st.yrs=new Set([y])}else{st.yrs.has(y)?st.yrs.delete(y):st.yrs.add(y);if(!st.yrs.size)st.yrs=new Set(YEARS)}study()});
@@ -412,7 +415,7 @@ function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',nu
  const ex=P.profs.filter(r=>r.extra).map(r=>r.prof);
  return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. 기본은 시간당 ${P.per_hour}문항${P.total!==P.hours*P.per_hour?`이고, 남는 ${P.total-P.hours*P.per_hour}문항은 수업이 많은 교수님(${esc(ex.join('·'))})께 1문항씩 더했습니다`:'입니다'}. 객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
  <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
- ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span> ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table>
+ ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table>
  <div class="small">변형 %는 목표치입니다. 그 교수님의 변형 문항이 모자라면 기출로 채웁니다(특히 객관식 변형은 아직 적습니다). 시간표: ${esc(P.timetable||'')}</div></details>
  <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
 function wireMock(){if(!D.mock)return;$('#mock').onclick=mockStart;
@@ -514,11 +517,11 @@ function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=i
 function trendsHtml(){const T=D.trends;if(!T)return'';
  const byP=Object.fromEntries((T.profs||[]).map(p=>[p.prof,p]));
  const profs=[...new Set(M.ch.map(c=>c.prof))].filter(p=>byP[p]);
- const cmp=p=>M.ch.filter(c=>c.prof===p).map(c=>`${MODEL[c.mode]||c.mode} — ${c.why||''}`)[0]||'';
+ const cmp=p=>M.ch.filter(c=>c.prof===p).map(c=>`${MODEL[c.mode]||c.mode} — ${c.why||''}`+(c.tag?` / 세부 태그 ${c.tag} — ${c.twhy||''}`:''))[0]||'';
  return `<div class="box tr"><div class="sh"><h2>과목·교수님별 경향 분석</h2></div><div class="src">${esc(T.sources||'')}${T.updated?` (${esc(T.updated)} 정리)`:''}</div>
  <ul>${(T.summary||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
  ${(T.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${T.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}
- ${profs.map(p=>{const x=byP[p];const md=M.ch.find(c=>c.prof===p);return `<details><summary>${esc(p)} 교수님 <small>${esc(x.lectures||'')} · <span class="md ${isVary(md.mode)?'vary':''}">${MODEL[md.mode]||md.mode}</span></small></summary>
+ ${profs.map(p=>{const x=byP[p];const md=M.ch.find(c=>c.prof===p);return `<details><summary>${esc(p)} 교수님 <small>${esc(x.lectures||'')} · <span class="md ${isVary(md.mode)?'vary':''}">${MODEL[md.mode]||md.mode}</span>${TAGH(tagOf(p))}</small></summary>
  <ul>${(x.points||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(x.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${x.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}<div class="cmp">연도 비교: ${esc(cmp(p))}</div></details>`}).join('')}</div>`}
 function trendView(){app.innerHTML=trendsHtml()||'<div class="empty">이 과목은 아직 경향 분석이 없어요.</div>'}
 

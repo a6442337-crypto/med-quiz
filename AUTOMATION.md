@@ -145,7 +145,7 @@ python3 tools/timetable.py lectures <slug>
 python3 tools/compare_years.py $W --profs "$(python3 -c "import json;print(','.join(c['prof'] for c in json.load(open('data/<slug>/chapters.json'))))")"
 python3 tools/assemble.py <slug> $W            # → data/<slug>/past.json, meta.json(ch·years)
 ```
-- `docs/variation-rules.md` §2에 따라 compare_years의 1차 판정을 확인한다. 교수님마다 `modes.json`의 pairs 중 3쌍 이상을 원문(all.json)에서 직접 비교한다. 판정을 바꾸면 chapters.json에 `"mode"`, `"why"`를 넣고 assemble을 다시 돌린다.
+- `docs/variation-rules.md` §2에 따라 compare_years의 1차 판정을 확인한다. 교수님마다 `modes.json`의 pairs 중 3쌍 이상을 원문(all.json)에서 직접 비교한다. 판정을 바꾸면 chapters.json에 `"mode"`, `"why"`를 넣고 assemble을 다시 돌린다. 세부 태그(야마·선지 변형·발문 변형·탈마)는 build가 자동으로 붙인다 — `python3 tools/style.py <slug> --pairs`로 확인하고, 학습부 코멘트와 다르면 meta.json `ch[].tag`·`tag_why`로 고정(variation-rules §2-1).
 - assemble 출력의 교수님별 문항 수가 3-3에서 센 수와 크게 다르면 원인(합치기·제외)을 확인한다. `$W/dropped.json`에 빠진 문항(그림 선지 등)이 남는다.
 
 ### 3-6. 2026년 강의 자료로 정답 검증

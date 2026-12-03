@@ -28,6 +28,7 @@ def check(slug):
     chs = {c['id']: c for c in meta.get('ch', [])}
     for c in chs.values():
         if c.get('mode') not in MODES: errs.append(f"ch {c['id']} mode={c.get('mode')}")
+        if c.get('tag') not in (None, '', '야마', '선지 변형', '발문 변형', '탈마'): errs.append(f"ch {c['id']} tag={c.get('tag')}")
         for k in ('title', 'prof', 'why'):
             if not c.get(k): errs.append(f"ch {c['id']} {k} 없음")
     ids = set()
