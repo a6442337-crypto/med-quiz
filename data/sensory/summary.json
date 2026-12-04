@@ -13,6 +13,18 @@
           "src": "26 학습부 01번(검안) · 피부진균증, 미코박테리움질환 (사진은 2025·2023·2022 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "신봉석",
+      "items": [
+        {
+          "title": "피부 구조·기능·진단 — 표피 세포·DEJ·부속기·모발 주기·피부 징후·진단 검사",
+          "html": "summary/shin-skin-structure.html",
+          "img": "summary/shin-skin-structure.jpg",
+          "pdf": "summary/shin-skin-structure.pdf",
+          "src": "26 학습부 02번(검안) · 피부 구조와 기능, 증상·증후와 진단 (사진은 2023·2022 기출 그림)"
+        }
+      ]
     }
   ]
 }
