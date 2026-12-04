@@ -196,6 +196,13 @@
           "img": "summary/ko-cataract.jpg",
           "pdf": "summary/ko-cataract.pdf",
           "src": "25 학습부 10번(검안) · 백내장"
+        },
+        {
+          "title": "각결막공막 질환 — 결막 방어기전, 유행성각결막염·알레르기 결막염, 각막 특성·건성안, 세균·진균·바이러스 각막염, 노인환",
+          "html": "summary/ko-cornea-conjunctiva.html",
+          "img": "summary/ko-cornea-conjunctiva.jpg",
+          "pdf": "summary/ko-cornea-conjunctiva.pdf",
+          "src": "25 학습부 12번(검안) · 각결막공막질환"
         }
       ]
     },
