@@ -57,7 +57,7 @@ const save = (s, h) => { try { sessionStorage.setItem(KEY(s), JSON.stringify(h.s
 try { for (const k of Object.keys(localStorage)) if (k.startsWith('ask-hist-')) localStorage.removeItem(k); } catch { }  // 예전(영구 저장) 기록 정리
 
 const CSS = `
-#askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
+#askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(380px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
 #askp[hidden]{display:none}
 @media(max-width:600px){#askp{left:0;right:0;bottom:0;width:auto;max-height:86vh;border-radius:14px 14px 0 0}}
 .hrai header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
