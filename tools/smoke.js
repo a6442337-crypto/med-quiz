@@ -55,6 +55,7 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    await pg.waitForFunction(()=>[...document.querySelectorAll('#app details[open] img')].every(i=>i.complete),null,{timeout:15000});
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
    const tb=await pg.$$eval('#app .sheet table',t=>t.length);console.log(s,'요약자료',n,'명 · 표',tb,'개',bad.length?'그림 깨짐':'OK');if(!n)errs.push(s+' 요약자료 비어 있음');if(bad.length)errs.push(s+' 요약자료 그림 깨짐 '+bad);
+   const zvd=await pg.evaluate(()=>{const z=document.getElementById('zv');return z?getComputedStyle(z).display:'none'});if(zvd!=='none')errs.push(s+' 요약자료 확대 보기 막대가 닫힌 상태에서 보임');
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');}
   if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 홍렌AI: Worker 없이도 구절 검색 결과가 나오는지 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
