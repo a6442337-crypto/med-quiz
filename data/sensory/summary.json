@@ -113,6 +113,18 @@
           "src": "26 학습부 11번(초안) · 부비동 질환 및 외상 (사진은 2025·2021 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "도남용",
+      "items": [
+        {
+          "title": "구강·인두·식도 질환 — 혀 신경지배, 구강 전암병변·혀암, 편도주위농양·전염성 단핵구증·비인두암, 식도 협착·역류",
+          "html": "summary/do-oral-pharynx-esophagus.html",
+          "img": "summary/do-oral-pharynx-esophagus.jpg",
+          "pdf": "summary/do-oral-pharynx-esophagus.pdf",
+          "src": "26 학습부 12번(초안) · 구강 및 인두 질환, 식도"
+        }
+      ]
     }
   ]
 }
