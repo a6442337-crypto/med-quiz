@@ -51,7 +51,7 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
 
 `data/<slug>/variants.json` (변형): [docs/variation-rules.md](docs/variation-rules.md) §4
 
-`data/<slug>/summary.json` (선택, 요약자료): 있으면 과목 페이지 맨 위 「문제집 PDF」 옆에 「요약자료」 버튼이 생기고, `<slug>/summary.html`에 교수님별로 접었다 펴는 정리표를 보여 줍니다(교수님 순서는 파트 순서).
+`data/<slug>/summary.json` (선택, 요약자료): 있으면 과목 페이지 맨 위 「문제집 PDF」 옆에 「요약자료」 버튼이 생기고, 과목 페이지 「요약자료」 탭(`<slug>/#summary`, 열 때만 `summary-data.json`을 불러옴)에 교수님별로 접었다 펴는 정리표를 보여 줍니다(교수님 순서는 파트 순서).
 ```json
 {"updated":"2026-11-23","note":"페이지 상단 안내문",
  "profs":[{"prof":"안지예","items":[{"title":"소아 경련성 질환 — 발생시기·임상양상·EEG·치료",

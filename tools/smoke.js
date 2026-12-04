@@ -50,7 +50,7 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
   await pg.click('[data-v="study"]');
   const mf=JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).missing_figs||{};
   if(Object.keys(mf).length&&!(await pg.$('footer.miss')))errs.push(s+' 그림 누락 안내 없음');
-  const sm=await pg.$('a.pdf[href="summary.html"]');if(sm){await sm.click();await pg.waitForSelector('#app details');
+  const sm=await pg.$('.tabs [data-v="summary"]');if(sm){await sm.click();await pg.waitForSelector('#app details');
    const n=await pg.$$eval('#app details',d=>d.length);await pg.$$eval('#app details',d=>d.forEach(x=>x.open=true));await pg.$$eval('#app img',a=>a.forEach(i=>i.loading='eager'));
    await pg.waitForFunction(()=>[...document.querySelectorAll('#app details[open] img')].every(i=>i.complete),null,{timeout:15000});
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
