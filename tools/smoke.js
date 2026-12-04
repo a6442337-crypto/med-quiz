@@ -73,6 +73,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    /* 선지 글자 드래그 → 'AI에게 묻기' 버튼, 선지는 골라지지 않음 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{D.ask.worker='https://w.test'});await pg.click('[data-k="all"]');if(await pg.$('[data-f="mc"]'))await pg.click('[data-f="mc"]');await pg.click('#start');
    {/* 선지 글자를 선택(범위 지정) → 버튼 표시, 그 상태의 클릭은 선지 고르기로 치지 않음 */
+    /* 선지가 한 글자뿐인 문항(예: '가·나·다' 조합 문항)은 두 글자 이상만 질문 대상이라 다음 문항으로 넘긴다 */
+    for(let k=0;k<20&&!(await pg.evaluate(()=>[...document.querySelectorAll('.opt > span:not(.orig)')].some(e=>e.textContent.trim().length>=2)));k++){if(!(await pg.$('#nx:not([disabled])')))break;await pg.click('#nx')}
     await pg.evaluate(()=>{const e=[...document.querySelectorAll('.opt > span:not(.orig)')].sort((x,y)=>y.textContent.length-x.textContent.length)[0];
      const r=document.createRange();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r);window.__optSel=e.closest('.opt')});
     const ob=await pg.waitForSelector('#asksel:not([hidden])',{timeout:5000}).catch(()=>null);
