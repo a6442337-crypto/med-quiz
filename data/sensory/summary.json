@@ -151,6 +151,18 @@
           "src": "25 학습부 14번(검안) · 중이염, 측두골외상, 이경화증 (사진은 2025 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "고재웅",
+      "items": [
+        {
+          "title": "백내장 — 원인·증상·선천 백내장·수정체 유발 녹내장, 초음파유화술 순서, 후발 백내장",
+          "html": "summary/ko-cataract.html",
+          "img": "summary/ko-cataract.jpg",
+          "pdf": "summary/ko-cataract.pdf",
+          "src": "25 학습부 10번(검안) · 백내장"
+        }
+      ]
     }
   ]
 }
