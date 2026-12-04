@@ -18,13 +18,13 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #smv figure .dl{display:flex;gap:6px;margin:0 0 8px}
 #smv figure .dl a{font-size:12.5px;font-weight:600;color:#1748B8;background:#EEF3FF;border-radius:8px;padding:4px 10px;text-decoration:none}
 #smv .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
-#smv /* 좁은 화면: 표를 원래 너비로 그린 뒤 화면 너비에 맞게 통째로 줄인다(zoom). 글자라서 확대해도 선명하다 */
-.sheet.fit{cursor:zoom-in}
+/* 좁은 화면: 표를 원래 너비로 그린 뒤 화면 너비에 맞게 통째로 줄인다(zoom). 글자라서 확대해도 선명하다 */
+#smv .sheet.fit{cursor:zoom-in}
 #smv .sheet.fit .inner{transform-origin:0 0}
 #smv .fithint{display:none;font-size:12px;color:var(--mute);margin:4px 0 0}
 #smv .fithint b{color:var(--pri);font-weight:500}
 #smv .sheet.fit+.fithint{display:block}
-#smv /* 크게 보기: 전체 화면에서 두 손가락 확대·끌어서 이동 */
+/* 크게 보기: 전체 화면에서 두 손가락 확대·끌어서 이동 */
 #zv{position:fixed;inset:0;z-index:50;background:#fff;display:none;flex-direction:column}
 #zv.on{display:flex}
 #zv .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#1B2133;color:#fff;font-size:13px}
