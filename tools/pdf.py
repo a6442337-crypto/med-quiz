@@ -33,7 +33,7 @@ def q_html(n, x, by_id):
     if x.get('ok') is False:
         tags += '<span class="tag u">미검증</span>'
     elif x.get('vb'):
-        tags += f'<span class="tag {"k1" if x["vb"] == "초안" else "k2"}">{x["vb"]} 검증</span>'
+        tags += f'<span class="tag {"k1" if x["vb"] in ("초안", "25학습부") else "k2"}">{"25 학습부" if x["vb"] == "25학습부" else x["vb"]} 검증</span>'
     imgs = ''.join(f'<div class="img"><img src="{(R / x["_slug"] / s).as_uri()}"></div>' for s in x.get('img', []))
     if x.get('t') == 's':  # 주관식: 선지 대신 답 쓰는 칸
         tags += '<span class="tag s">주관식</span>'
@@ -51,6 +51,8 @@ def q_html(n, x, by_id):
         extra += '<div class="note">※ 미검증: 2026년 강의 자료가 아직 없어 복원 해설의 답을 실었습니다.</div>'
     elif x.get('vb') == '초안':
         extra += '<div class="src">초안으로 검증됨 · 검안본이 올라오면 다시 확인합니다.</div>'
+    elif x.get('vb') == '25학습부':
+        extra += '<div class="src">올해(26) 학습부가 없어 2025 학습부 기준으로 검증함</div>'
     elif x.get('vb') == '교과서':
         extra += '<div class="src">강의 자료에 근거가 없어 교과서·진료지침으로 확인함</div>'
     elif x.get('vb'):
@@ -89,6 +91,7 @@ def render(slug):
     if label != '미검증':
         lv = {'검안 검증': ' 모든 문항을 <b>검안</b>으로 검증했습니다.' + (f" 다만 강의 자료에 근거가 없는 {vc['교과서']}문항은 교과서·진료지침으로 확인했습니다(문항마다 표시)." if vc.get('교과서') else ''),
               '초안 검증': f" <b>초안으로 검증됨</b>(초안 {vc['초안']} · 검안 {vc['검안']}문항) — 검안본이 올라오면 다시 확인해 새 판을 올립니다.",
+              '25 학습부 검증': f" 올해(26) 학습부가 없는 강의는 <b>2025년 학습부</b> 기준으로 검증했습니다(26 검안 {vc['검안']} · 25 학습부 {vc['25학습부']}문항, 문항마다 표시).",
               '일부 검증': f" <b>일부 검증</b> — 검안 {vc['검안']} · 초안 {vc['초안']} · 미검증 {vc['미검증']}문항(문항마다 표시). 강의 자료가 올라오는 대로 새 판을 올립니다.",
               '검증': ''}[label]
         out.append('<div class="principle"><b>정답 표기 원칙</b>: 복원 해설의 답을 그대로 따르지 않고, 2026년 강의 내용으로 다시 풀어 정답을 정했습니다. 복원 해설의 답과 다른 문항은 <span class="red">빨간 ※</span>로 표시했습니다.' + lv + '</div>')

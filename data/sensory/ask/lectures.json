@@ -68,5 +68,124 @@
   "prof": "남기성",
   "ver": "초안",
   "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "부비동 질환 및 외상",
+  "prof": "최지윤",
+  "ver": "초안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "구강 및 인두질환",
+  "prof": "도남용",
+  "ver": "초안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "안외상, 전신질환과 눈",
+  "prof": "양성원",
+  "ver": "초안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "피부부속기 질환 / 피부 질환의 치료",
+  "prof": "최훈",
+  "ver": "25검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "중이염, 난청",
+  "prof": "조성일",
+  "ver": "25검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "백내장",
+  "prof": "고재웅",
+  "ver": "25검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "비강 질환 및 비부비동 종양",
+  "prof": "최지윤",
+  "ver": "25검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "망막",
+  "prof": "김성택",
+  "ver": "25검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "타액선 및 후두질환",
+  "prof": "도남용",
+  "ver": "25검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "외안근과사시",
+  "prof": "김대현",
+  "ver": "25검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "내이 및 안면 신경 질환",
+  "prof": "조성일",
+  "ver": "25검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "피부면역학, 구진인설성 질환",
+  "prof": "신봉석",
+  "ver": "25검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "각결막질환",
+  "prof": "고재웅",
+  "ver": "25검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "신경안과학",
+  "prof": "김대현",
+  "ver": "25검안",
+  "file": "lec24.txt"
+ },
+ {
+  "lec": 25,
+  "title": "경부질환",
+  "prof": "도남용",
+  "ver": "25검안",
+  "file": "lec25.txt"
+ },
+ {
+  "lec": 26,
+  "title": "색소이상증, 결합조직병, 피부혈관질환",
+  "prof": "신봉석",
+  "ver": "25검안",
+  "file": "lec26.txt"
+ },
+ {
+  "lec": 27,
+  "title": "표피종양, 진피 및 피하지방종양",
+  "prof": "김민성",
+  "ver": "25검안",
+  "file": "lec27.txt"
  }
 ]
