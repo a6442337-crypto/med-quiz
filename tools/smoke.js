@@ -25,8 +25,11 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 북마크 → 마이노트에 카드가 생기는지 */
+  /* 다른 탭에 다녀와도 풀던 문제 유지 */
+  {const before=await pg.$eval('.sbar .pg b',e=>e.textContent);await pg.click('[data-v="trend"]').catch(()=>{});await pg.click('[data-v="note"]');const bar=await pg.$('.backq');await pg.click('[data-v="study"]');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);
+   console.log(s,'탭 이동 후 이어 풀기',bar&&after===before?'OK':'실패');if(!(bar&&after===before))errs.push(s+' 탭 이동 후 문제 유지 실패')}
   await pg.click('#bmk');await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const nc=await pg.$('.ncard');{const c=await clsClash(pg);if(c.length)errs.push(s+' 클래스 충돌 '+c)}console.log(s,'마이노트',nc?'OK':'실패');if(!nc)errs.push(s+' 마이노트 북마크 없음');
-  await pg.click('[data-v="study"]');await pg.click('[data-k="all"]');
+  await pg.click('[data-v="study"]');if(await pg.$('.sbar #home'))await pg.click('#home');await pg.click('[data-k="all"]');
   if(hasS){/* 주관식: 답 입력 → 답 확인 → 정답·채점 버튼 → '맞음'으로 바꾸기 */
    await pg.click('[data-f="s"]');await pg.click('#start');await pg.fill('#sa','테스트 답');await pg.click('#chk');
    const sx=await pg.$('.ex .ans');await pg.click('[data-g="1"]');const on=await pg.$('[data-g="1"].on');
@@ -56,6 +59,9 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
   if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 홍렌AI: Worker 없이도 구절 검색 결과가 나오는지 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');
    const ok=await pg.waitForSelector('#askp .askp',{timeout:10000,state:'attached'}).catch(()=>null);console.log(s,'홍렌AI 패널',ok?'OK':'실패');if(!ok)errs.push(s+' 학습부에 묻기 검색 실패');
+   /* 크게 보기: 페이지를 떠나지 않고 큰 창으로 펼쳤다가 배경을 누르면 작아짐 */
+   await pg.click('#askp .full');const bigOk=await pg.$eval('#askp',e=>e.classList.contains('big'));await pg.click('#askbd',{position:{x:5,y:300}});const smallOk=!(await pg.$eval('#askp',e=>e.classList.contains('big')));
+   console.log(s,'홍렌AI 크게 보기',bigOk&&smallOk?'OK':'실패');if(!(bigOk&&smallOk))errs.push(s+' 크게 보기 실패');
    await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'홍렌AI 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
    /* 드래그 선택 → 'AI에게 묻기' → 선택 구절·문항 맥락이 Worker 요청에 실리는지(가짜 Worker) */
    let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'**핵심**\n- 항목 [1]\n| a | b |\n|---|---|\n| 1<br>줄 | 2 【1†L3】 |',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
