@@ -74,3 +74,7 @@
 - 남은 25 학습부: 07 이준형(기침02) · 08 한순미(기침09) · 10 최지윤(기침03) · 11 김진화(저혈압02) · 12 최석(저혈압04) · 13·21 문성표(저혈압07·10) · 14 김윤신(저혈압05) · 15 안영준(저혈압06) · 17·19 선경훈(저혈압09) · 20 김비오(저혈압03)
 - 다시 돌리는 순서: python3 scripts/extra_cp2.py → (all.json은 x*.json에 교수 매핑 MAP 적용해 합침) → assemble → short.py → scripts/fix_cp2.py
 - 그다음: ask_index add(--ver 25검안), 요약표 21개, variants, meta/trends/report, validate·build·smoke, PR·머지
+
+## 2026-12-05 02:xx 진행 상황 (브랜치 wip/cp2-20261205b)
+- 남은 25 학습부 11개(07·08·10·11·12·13·14·15·17·19·20·21) 모두 읽고 112문항 전부 25 학습부 검증(verify_cp2.json). 21-19는 ⑤→④(22검 LPRD), 23-04는 순환생리 그룹으로 이동.
+- 노트 work/notes/lec01~21 완성(09는 05와 같은 PBL이라 lec05에 포함). 다음: ask_index, 요약표, variants, meta/trends/report, build·PR.
