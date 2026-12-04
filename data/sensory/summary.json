@@ -238,6 +238,18 @@
           "src": "25 학습부 27번(검안) · 신경안과학 (사진은 2025 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "김민성",
+      "items": [
+        {
+          "title": "표피·진피·피하지방 종양 — 양성 종양·유아 혈관종, 암전구 병변, 기저·편평·머켈세포암, 모즈수술 적응증, 흑색종 유형, 신경섬유종증",
+          "html": "summary/kimms-skin-tumors.html",
+          "img": "summary/kimms-skin-tumors.jpg",
+          "pdf": "summary/kimms-skin-tumors.pdf",
+          "src": "25 학습부 18-2번(김민성 교수님 기출 모음, 검안) · 작년엔 이 강의 학습부 없음"
+        }
+      ]
     }
   ]
 }
