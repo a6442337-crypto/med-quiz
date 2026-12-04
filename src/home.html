@@ -57,7 +57,7 @@ const LS=(slug,k,d)=>{try{return JSON.parse(localStorage.getItem(slug+'_'+k))??d
 Promise.all(D.subjects.map(s=>fetch(`${s.slug}/card.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(cs=>{
  const cards=cs.map((c,i)=>c&&Object.assign({exam:D.subjects[i].exam},c)).filter(Boolean)
   .sort((a,b)=>ended(a.exam)-ended(b.exam)||String(a.exam).localeCompare(String(b.exam)));
- const vb=c=>{const l=c.vlabel||(c.verified?'검증':'미검증');return l==='검증'?'':`<span class="b ${l==='검안 검증'?'k2':(l==='초안 검증'?'k1':'u')}">${l}${l==='일부 검증'&&c.vcount?` ${c.past+c.var-c.vcount['미검증']}/${c.past+c.var}`:''}</span>`};
+ const vb=c=>{const l=c.vlabel||(c.verified?'검증':'미검증');return l==='검증'?'':`<span class="b ${l==='검안 검증'?'k2':(l==='초안 검증'||l==='25 학습부 검증'?'k1':'u')}">${l}${l==='일부 검증'&&c.vcount?` ${c.past+c.var-c.vcount['미검증']}/${c.past+c.var}`:''}</span>`};
  const dcls=c=>{const d=dn(c.exam);return d===null?'':d<0?'end':d>7?'far':''};
  document.getElementById('cards').innerHTML=cards.length?`<div class="tbl"><table><tr><th>과목</th><th>시험일</th><th>기출 · 변형 · 주관식</th><th>출제 연도</th><th>검증</th><th style="text-align:right">바로가기</th></tr>${cards.map(c=>`<tr>
 <td><a class="subj" href="${c.slug}/">${esc(c.name)}</a>${c.updated?`<div class="small">${md(c.updated)} 갱신</div>`:''}</td>
