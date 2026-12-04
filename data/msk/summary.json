@@ -1,0 +1,168 @@
+{
+ "updated": "2026-12-04",
+ "note": "2025년 학습부(작년 검안본 16개)를 바탕으로 학습부마다 하나씩 정리한 표입니다. 올해 26 학습부가 아직 없어 작년 교수님 강조(25Pま)와 2020~2025 기출 위주로 만들었고, 표 안 사진은 기출 사진입니다. 26 학습부가 올라오면 고칩니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김동휘",
+   "items": [
+    {
+     "title": "슬관절 인대 손상 — 기전·검사·치료",
+     "html": "summary/kim-knee-ligament.html",
+     "img": "summary/kim-knee-ligament.jpg",
+     "pdf": "summary/kim-knee-ligament.pdf",
+     "src": "25 학습부 15번(검안) · 슬관절의 질환 및 외상1 — 2026 강의 01"
+    },
+    {
+     "title": "반월연골판·슬관절 변형·슬개골 질환",
+     "html": "summary/kim-knee-meniscus.html",
+     "img": "summary/kim-knee-meniscus.jpg",
+     "pdf": "summary/kim-knee-meniscus.pdf",
+     "src": "25 학습부 16번(검안) · 슬관절의 질환 및 외상2 — 2026 강의 02"
+    }
+   ]
+  },
+  {
+   "prof": "조용진",
+   "items": [
+    {
+     "title": "골다공증 — 진단·약물 기전·골절",
+     "html": "summary/cho-osteoporosis.html",
+     "img": "summary/cho-osteoporosis.jpg",
+     "pdf": "summary/cho-osteoporosis.pdf",
+     "src": "25 학습부 07번(검안) · 정형외과학 서론 및 골질환 — 2026 강의 03·09"
+    },
+    {
+     "title": "소아 정형외과 — 선천성 질환·소아 골절",
+     "html": "summary/cho-peds-congenital.html",
+     "img": "summary/cho-peds-congenital.jpg",
+     "pdf": "summary/cho-peds-congenital.pdf",
+     "src": "25 학습부 11번(검안) · 소아정형외과학 — 2026 강의 08·17·18"
+    },
+    {
+     "title": "근골격계 종양 — 영상·병리·감별",
+     "html": "summary/cho-tumor.html",
+     "img": "summary/cho-tumor.jpg",
+     "pdf": "summary/cho-tumor.pdf",
+     "src": "25 학습부 12번(검안) · 근골격계 종양 — 2026 강의 21·22"
+    }
+   ]
+  },
+  {
+   "prof": "천지선",
+   "items": [
+    {
+     "title": "안면부 기형 — 조기유합증·증후군·안면열",
+     "html": "summary/chun-craniofacial.html",
+     "img": "summary/chun-craniofacial.jpg",
+     "pdf": "summary/chun-craniofacial.pdf",
+     "src": "25 학습부 03번(검안) · 안면부기형 — 2026 강의 04"
+    }
+   ]
+  },
+  {
+   "prof": "정아리",
+   "items": [
+    {
+     "title": "근골격계 핵의학 — 뼈스캔",
+     "html": "summary/jung-bone-scan.html",
+     "img": "summary/jung-bone-scan.jpg",
+     "pdf": "summary/jung-bone-scan.pdf",
+     "src": "25 학습부 04번(검안) · 근골격계 핵의학 — 2026 강의 05"
+    }
+   ]
+  },
+  {
+   "prof": "이광철",
+   "items": [
+    {
+     "title": "근골격계 외상 개론·치료 원칙",
+     "html": "summary/lee-trauma-basics.html",
+     "img": "summary/lee-trauma-basics.jpg",
+     "pdf": "summary/lee-trauma-basics.pdf",
+     "src": "25 학습부 14번(검안) · 외상개론·치료원칙 — 2026 강의 06·16·23·24"
+    }
+   ]
+  },
+  {
+   "prof": "최우영",
+   "items": [
+    {
+     "title": "구개구순열 — 해부·수유·점막하 구개열",
+     "html": "summary/choi-cleft-palate.html",
+     "img": "summary/choi-cleft-palate.jpg",
+     "pdf": "summary/choi-cleft-palate.pdf",
+     "src": "25 학습부 05번(검안) · 구개구순열 — 2026 강의 07"
+    }
+   ]
+  },
+  {
+   "prof": "조승환",
+   "items": [
+    {
+     "title": "고관절 병변 — 무혈성 괴사·활액막염·Perthes·골절",
+     "html": "summary/cho-hip.html",
+     "img": "summary/cho-hip.jpg",
+     "pdf": "summary/cho-hip.pdf",
+     "src": "25 학습부 08번(검안) · 고관절병변1 — 2026 강의 10"
+    },
+    {
+     "title": "골관절 감염·만성관절염·골다공증",
+     "html": "summary/cho-infection-arthritis.html",
+     "img": "summary/cho-infection-arthritis.jpg",
+     "pdf": "summary/cho-infection-arthritis.pdf",
+     "src": "25 학습부 13번(검안) · 골관절의 감염 및 만성관절염 — 2026 강의 15"
+    }
+   ]
+  },
+  {
+   "prof": "손홍문",
+   "items": [
+    {
+     "title": "척추 병변 및 골절",
+     "html": "summary/son-spine.html",
+     "img": "summary/son-spine.jpg",
+     "pdf": "summary/son-spine.pdf",
+     "src": "25 학습부 09번(검안) · 척추의 병변 및 골절 — 2026 강의 12"
+    },
+    {
+     "title": "신경·근육 및 혈관 질환 — 고유 영역·구획증후군·DVT",
+     "html": "summary/son-nerve-vascular.html",
+     "img": "summary/son-nerve-vascular.jpg",
+     "pdf": "summary/son-nerve-vascular.pdf",
+     "src": "25 학습부 10번(검안) · 신경·근육 및 혈관질환 — 2026 강의 11"
+    }
+   ]
+  },
+  {
+   "prof": "박형석",
+   "items": [
+    {
+     "title": "상지의 외상·질환",
+     "html": "summary/park-upper-limb.html",
+     "img": "summary/park-upper-limb.jpg",
+     "pdf": "summary/park-upper-limb.pdf",
+     "src": "25 학습부 06번(검안) · 상지의 질환, 상지의 외상 — 2026 강의 13·14"
+    }
+   ]
+  },
+  {
+   "prof": "이준영",
+   "items": [
+    {
+     "title": "하지의 외상 — 필론·발목·거골·종골·리스프랑",
+     "html": "summary/lee-lower-limb.html",
+     "img": "summary/lee-lower-limb.jpg",
+     "pdf": "summary/lee-lower-limb.pdf",
+     "src": "25 학습부 01번(검안) · 하지의 외상 — 2026 강의 19"
+    },
+    {
+     "title": "스포츠 의학 — 손상·검사·원인 근육 짝",
+     "html": "summary/lee-sports.html",
+     "img": "summary/lee-sports.jpg",
+     "pdf": "summary/lee-sports.pdf",
+     "src": "25 학습부 02번(검안) · 스포츠 의학 — 2026 강의 20"
+    }
+   ]
+  }
+ ]
+}
