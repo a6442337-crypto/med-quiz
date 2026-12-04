@@ -63,6 +63,18 @@
           "src": "26 학습부 06번(검안) · 포도막, 유리체, 녹내장 (사진은 2023 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "남기성",
+      "items": [
+        {
+          "title": "청각·전정기관의 구조와 기능 — 중이 임피던스 정합, 와우 이온환경·변환, 청력검사, 반고리관·전정안반사",
+          "html": "summary/nam-auditory-vestibular.html",
+          "img": "summary/nam-auditory-vestibular.jpg",
+          "pdf": "summary/nam-auditory-vestibular.pdf",
+          "src": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능 (사진은 2025·2023·2022·2021 기출 그림)"
+        }
+      ]
     }
   ]
 }
