@@ -82,6 +82,18 @@
           "src": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능 (사진은 2025·2023·2022·2021 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "최훈",
+      "items": [
+        {
+          "title": "세균·바이러스 피부감염 — 농가진·4S·연조직염·녹농균, 단순포진·수두·대상포진, 물사마귀·사마귀",
+          "html": "summary/choi-bacterial-viral.html",
+          "img": "summary/choi-bacterial-viral.jpg",
+          "pdf": "summary/choi-bacterial-viral.pdf",
+          "src": "26 학습부 09번(검안) · 세균감염, 바이러스질환 (사진은 2025·2022 기출 그림)"
+        }
+      ]
     }
   ]
 }
