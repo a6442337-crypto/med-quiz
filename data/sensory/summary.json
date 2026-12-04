@@ -139,6 +139,18 @@
           "src": "26 학습부 12번(초안) · 구강 및 인두 질환, 식도"
         }
       ]
+    },
+    {
+      "prof": "조성일",
+      "items": [
+        {
+          "title": "중이염·측두골 외상·이경화증 — 급성·삼출성 중이염, 이관기능부전, 진주종·합병증, 종·횡골절, 유전성 난청",
+          "html": "summary/cho-otitis-media.html",
+          "img": "summary/cho-otitis-media.jpg",
+          "pdf": "summary/cho-otitis-media.pdf",
+          "src": "25 학습부 14번(검안) · 중이염, 측두골외상, 이경화증 (사진은 2025 기출 그림)"
+        }
+      ]
     }
   ]
 }
