@@ -56,6 +56,10 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
    const tb=await pg.$$eval('#app .sheet table',t=>t.length);console.log(s,'요약자료',n,'명 · 표',tb,'개',bad.length?'그림 깨짐':'OK');if(!n)errs.push(s+' 요약자료 비어 있음');if(bad.length)errs.push(s+' 요약자료 그림 깨짐 '+bad);
    const zvd=await pg.evaluate(()=>{const z=document.getElementById('zv');return z?getComputedStyle(z).display:'none'});if(zvd!=='none')errs.push(s+' 요약자료 확대 보기 막대가 닫힌 상태에서 보임');
+   {const vs=pg.viewportSize();await pg.setViewportSize({width:390,height:800});await pg.evaluate(()=>{const d=document.querySelector('#app .sheet')?.closest('details');if(d)d.open=true});await pg.waitForTimeout(300);const sh=await pg.$('#app .sheet.fit');if(!sh)errs.push(s+' 요약자료 좁은 화면 맞춤 표 없음');if(sh){await sh.click();await pg.waitForTimeout(300);
+    const zs=await pg.evaluate(()=>{const z=document.getElementById('zv');const t=z&&z.querySelector('table');return z&&z.classList.contains('on')&&t?getComputedStyle(t).borderCollapse:'닫힘'});
+    if(zs!=='collapse')errs.push(s+' 요약자료 확대 보기 표 서식 깨짐('+zs+')');else console.log(s,'요약자료 확대 보기 표 OK');
+    await pg.evaluate(()=>{const b=document.querySelector('#zv [data-z=close]');if(b)b.click()});await pg.waitForTimeout(200)}await pg.setViewportSize(vs)}
    await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');}
   if(JSON.parse(fs.readFileSync(path.join(root,s,'card.json'))).ask){/* 홍렌AI: Worker 없이도 구절 검색 결과가 나오는지 */
    await pg.goto(`http://localhost:${port}/${s}`);await pg.evaluate(()=>{if(D.ask)D.ask.worker=''});await pg.click('#askbtn');await pg.fill('#askp textarea','교수님이 강조한 내용');await pg.click('#askp form button');

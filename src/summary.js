@@ -33,43 +33,45 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #zv .vp{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;background:#eef0f4;overscroll-behavior:contain}
 #zv .pg{background:#fff;margin:0;transform-origin:0 0}
 #zv .sheet{border:0;border-radius:0;overflow:visible}
-#zv .sheet th,#smv .sheet.fit th{position:static}
+
 body.zv-open{overflow:hidden}
-#smv .sheet table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:13px;line-height:1.45}
-#smv .sheet table.w5{min-width:900px}
-#smv .sheet table.w4{min-width:640px}
-#smv .sheet th,#smv .sheet td{border:1px solid #c9ced8;padding:5px 7px;vertical-align:top;text-align:left}
-#smv .sheet th{background:#2f4a6d;color:#fff;font-weight:700;position:sticky;top:0}
-#smv .sheet tr:nth-child(even) td{background:#f6f7f9}
-#smv .sheet td.name{font-weight:700}
-#smv .sheet td.name small{display:block;font-weight:400;color:var(--mute)}
-#smv .sheet b{color:#b3261e}
-#smv .sheet span.src{font-size:11px;color:var(--mute)}
-#smv .sheet figure{margin:4px 0 0}
-#smv .sheet figure img{border-radius:3px;max-height:none}
-#smv .sheet table.wide{min-width:900px}
-#smv .sheet td.loc{background:#eef2f8;font-weight:700}
-#smv .sheet td.loc small{display:block;font-weight:400;color:var(--mute)}
-#smv .sheet td.muted{color:var(--mute);vertical-align:middle}
-#smv .sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px}
-#smv .sheet figure.fr figcaption{font-size:11px;margin-top:2px}
-#smv .sheet .note{padding:8px 10px;font-size:13.5px}
-#smv .sheet .note b{color:var(--ink)}
-#smv .sheet .note ul{margin:4px 0 0;padding-left:20px}
-#smv .sheet table.w6{min-width:1200px}
-#smv .sheet table.total b{color:inherit}
-#smv .sheet .wang{color:#c4161c;font-weight:800}
-#smv .sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:#c4161c;border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
-#smv .sheet table.total tr.grp td{background:#e3e9f3;color:#2f4a6d;font-weight:800;font-size:13.5px}
-#smv .sheet table.total td.pt{background:#fff8ec}
-#smv .sheet table.total td figure{margin:6px 0 0}
-#smv .sheet table.total td figure img{max-height:110px;width:auto;max-width:100%}
-#smv .sheet table.total tr{break-inside:avoid}
-#smv .sheet table.total td figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
+:is(#smv,#zv) .sheet table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:13px;line-height:1.45}
+:is(#smv,#zv) .sheet table.w5{min-width:900px}
+:is(#smv,#zv) .sheet table.w4{min-width:640px}
+:is(#smv,#zv) .sheet th,:is(#smv,#zv) .sheet td{border:1px solid #c9ced8;padding:5px 7px;vertical-align:top;text-align:left}
+:is(#smv,#zv) .sheet th{background:#2f4a6d;color:#fff;font-weight:700;position:sticky;top:0}
+:is(#smv,#zv) .sheet tr:nth-child(even) td{background:#f6f7f9}
+:is(#smv,#zv) .sheet td.name{font-weight:700}
+:is(#smv,#zv) .sheet td.name small{display:block;font-weight:400;color:var(--mute)}
+:is(#smv,#zv) .sheet b{color:#b3261e}
+:is(#smv,#zv) .sheet span.src{font-size:11px;color:var(--mute)}
+:is(#smv,#zv) .sheet figure{margin:4px 0 0}
+:is(#smv,#zv) .sheet figure img{border-radius:3px;max-height:none}
+:is(#smv,#zv) .sheet table.wide{min-width:900px}
+:is(#smv,#zv) .sheet td.loc{background:#eef2f8;font-weight:700}
+:is(#smv,#zv) .sheet td.loc small{display:block;font-weight:400;color:var(--mute)}
+:is(#smv,#zv) .sheet td.muted{color:var(--mute);vertical-align:middle}
+:is(#smv,#zv) .sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px}
+:is(#smv,#zv) .sheet figure.fr figcaption{font-size:11px;margin-top:2px}
+:is(#smv,#zv) .sheet .note{padding:8px 10px;font-size:13.5px}
+:is(#smv,#zv) .sheet .note b{color:var(--ink)}
+:is(#smv,#zv) .sheet .note ul{margin:4px 0 0;padding-left:20px}
+:is(#smv,#zv) .sheet table.w6{min-width:1200px}
+:is(#smv,#zv) .sheet table.total b{color:inherit}
+:is(#smv,#zv) .sheet .wang{color:#c4161c;font-weight:800}
+:is(#smv,#zv) .sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:#c4161c;border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
+:is(#smv,#zv) .sheet table.total tr.grp td{background:#e3e9f3;color:#2f4a6d;font-weight:800;font-size:13.5px}
+:is(#smv,#zv) .sheet table.total td.pt{background:#fff8ec}
+:is(#smv,#zv) .sheet table.total td figure{margin:6px 0 0}
+:is(#smv,#zv) .sheet table.total td figure img{max-height:110px;width:auto;max-width:100%}
+:is(#smv,#zv) .sheet table.total tr{break-inside:avoid}
+:is(#smv,#zv) .sheet table.total td figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
 #smv .sm+.sm{margin-top:14px}
-#smv figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
-#smv figcaption{font-size:12px;color:var(--mute);margin-top:4px}
-#smv .empty{color:var(--mute);font-size:13.5px}`;
+#smv figure img,#zv figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+#smv figcaption,#zv figcaption{font-size:12px;color:var(--mute);margin-top:4px}
+#smv .empty{color:var(--mute);font-size:13.5px}
+/* 확대 보기·맞춤 표는 머리글 고정 없이 */
+#zv .sheet th,#smv .sheet.fit th{position:static}`;
 let zvBox = null;
 function zvEl() {
   if (zvBox) return zvBox;
