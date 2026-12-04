@@ -1,0 +1,12 @@
+[2025 학습부 저혈압 08번(검안) · 패혈성 쇼크 — 2026 강의 16 패혈성 쇼크]
+작년 출제 예고: 패혈성 쇼크 초기 처치 2문제 — 1-hour bundle의 수액은 crystalloid, 수액에 반응하지 않을 때 승압제 순서 norepinephrine(1순위) → vasopressin(2순위). "norepinephrine에도 호전되지 않을 때 2순위 승압제는?" 형태로 냈다고 함.
+패혈증: 감염에 대한 조절되지 않은 숙주 반응으로 생명을 위협하는 장기부전. 진단은 감염 의심 + SOFA 2점 이상 상승. 패혈성 쇼크: 적절한 수액에도 MAP 65 mmHg 유지에 승압제가 필요하고 lactate 2 mmol/L 이상.
+원인: 폐렴, 복강 내 감염(간농양·복막염), 요로감염. 그람음성균(E. coli, Klebsiella, Pseudomonas, Acinetobacter)이 흔하고 LPS가 TLR에 결합해 염증 반응을 일으킨다. 그람양성균 S. aureus, S. pneumoniae.
+병태생리: cytokine → 내피 손상·혈관 투과성 증가 → 부종·혈관 내 용적 감소, NO 과다 → 전신 혈관 확장·저혈압 → 조직 산소 전달 감소 → 젖산 증가·대사성 산증 → 장기부전.
+qSOFA(23·25Pま): 의식 변화(GCS ≤ 13), SBP ≤ 100 mmHg, RR ≥ 22/min. 2개 이상이면 패혈증 의심(진단 기준 자체는 아님). SOFA는 PaO2/FiO2, 혈소판, bilirubin, MAP, GCS, creatinine·소변량.
+장기부전: ARDS·폐부종, 저혈압, 급성신손상(50% 이상, 지속적 신대체요법 CRRT).
+1-hour bundle(23·25王Pま): lactate 측정, 항생제 전 혈액배양, 광범위 항생제(1시간 이내), 저혈압 또는 lactate ≥ 4면 crystalloid 30 mL/kg 빠르게, 수액에도 저혈압이면 승압제로 MAP ≥ 65.
+수액은 crystalloid(생리식염수·balanced crystalloid), colloid·hydroxyethyl starch는 쓰지 않음(25王Pま). 승압제는 norepinephrine 1순위, vasopressin(최대 0.03 U/min) 2순위, epinephrine. dopamine은 부정맥 때문에 쓰지 않음.
+source control(25Pま): 농양 배농, 괴사조직 제거, 결석에 의한 폐쇄성 요로감염은 PCN·DJ stent — 항생제가 도달하지 못하므로 먼저 해결.
+스테로이드: 수액·승압제에도 목표 혈압이 안 되면 hydrocortisone 200 mg/일 고려, 생존율 개선 근거는 없음("반드시 사용한다"는 틀림). 면역글로불린·antithrombin은 쓰지 않음. 수혈은 Hb < 7 g/dL. 스트레스 궤양 예방 PPI/H2 차단제. 혈당은 180 미만 목표.
+항생제: 그람음성균을 덮는 광범위 베타락탐/베타락타마제 억제제, 내성 위험이면 carbapenem, MRSA 병력이면 vancomycin. 균이 나오면 de-escalation. procalcitonin은 항생제 중단 시점 판단에 참고(23ま).
