@@ -51,7 +51,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet td.loc{background:#eef2f8;font-weight:700}
 :is(#smv,#zv) .sheet td.loc small{display:block;font-weight:400;color:var(--mute)}
 :is(#smv,#zv) .sheet td.muted{color:var(--mute);vertical-align:middle}
-:is(#smv,#zv) .sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px}
+:is(#smv,#zv) .sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px;display:block;padding:0;border-top:0;gap:0}
 :is(#smv,#zv) .sheet figure.fr figcaption{font-size:11px;margin-top:2px}
 :is(#smv,#zv) .sheet .note{padding:8px 10px;font-size:13.5px}
 :is(#smv,#zv) .sheet .note b{color:var(--ink)}

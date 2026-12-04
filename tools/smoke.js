@@ -55,6 +55,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    await pg.waitForFunction(()=>[...document.querySelectorAll('#app details[open] img')].every(i=>i.complete),null,{timeout:15000});
    const bad=await pg.$$eval('#app details[open] img',a=>a.filter(i=>!i.naturalWidth).map(i=>i.getAttribute('src')));
    const tb=await pg.$$eval('#app .sheet table',t=>t.length);console.log(s,'요약자료',n,'명 · 표',tb,'개',bad.length?'그림 깨짐':'OK');if(!n)errs.push(s+' 요약자료 비어 있음');if(bad.length)errs.push(s+' 요약자료 그림 깨짐 '+bad);
+   /* 표 안 사진(figure.fr)이 퀴즈 페이지의 .fr(가로 줄) 스타일을 받아 안쪽 여백 때문에 작아지지 않았는지 */
+   {const fr=await pg.$$eval('#app .sheet figure.fr',a=>a.filter(f=>{const i=f.querySelector('img');return i&&i.getBoundingClientRect().width<f.getBoundingClientRect().width-4}).length);if(fr)errs.push(s+' 요약자료 표 안 사진이 칸보다 작게 그려짐('+fr+'개)')}
    const zvd=await pg.evaluate(()=>{const z=document.getElementById('zv');return z?getComputedStyle(z).display:'none'});if(zvd!=='none')errs.push(s+' 요약자료 확대 보기 막대가 닫힌 상태에서 보임');
    {const vs=pg.viewportSize();await pg.setViewportSize({width:390,height:800});await pg.evaluate(()=>{const d=document.querySelector('#app .sheet')?.closest('details');if(d)d.open=true});await pg.waitForTimeout(300);const sh=await pg.$('#app .sheet.fit');if(!sh)errs.push(s+' 요약자료 좁은 화면 맞춤 표 없음');if(sh){await sh.click();await pg.waitForTimeout(300);
     const zs=await pg.evaluate(()=>{const z=document.getElementById('zv');const t=z&&z.querySelector('table');return z&&z.classList.contains('on')&&t?getComputedStyle(t).borderCollapse:'닫힘'});
