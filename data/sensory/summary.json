@@ -32,6 +32,18 @@
           "src": "26 학습부 02번(검안) · 피부 구조와 기능, 증상·증후와 진단 (사진은 2023·2022 기출 그림)"
         }
       ]
+    },
+    {
+      "prof": "양성원",
+      "items": [
+        {
+          "title": "눈의 구조와 기능·안과검사 — 각막·포도막·망막 층, 안와·눈꺼풀·눈물기관, 세극등·안저·시력",
+          "html": "summary/yang-eye-structure-exam.html",
+          "img": "summary/yang-eye-structure-exam.jpg",
+          "pdf": "summary/yang-eye-structure-exam.pdf",
+          "src": "26 학습부 04번 · 눈의 구조와 기능, 안과검사"
+        }
+      ]
     }
   ]
 }
