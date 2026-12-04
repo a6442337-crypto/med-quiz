@@ -1,0 +1,17 @@
+{
+ "status": "done",
+ "verified": true,
+ "level": null,
+ "years": [
+  2025,
+  2023,
+  2022,
+  2021,
+  2020
+ ],
+ "missing_years": [
+  2024
+ ],
+ "updated": "2026-12-05",
+ "note": "25 학습부 기준 112문항 검증(26 학습부 오면 재검증)"
+}

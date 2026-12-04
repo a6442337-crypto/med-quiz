@@ -1,0 +1,228 @@
+{
+ "updated": "2026-12-05",
+ "note": "2025년 학습부(작년 검안본 기침 10개·저혈압 10개)를 바탕으로 2026년 강의마다 하나씩 정리한 표입니다. 올해 26 학습부가 아직 없어 작년 교수님 강조(⭐, 25Pま)와 2021~2025 기출 위주로 만들었고, 교수님이 바뀐 강의는 같은 주제의 작년 학습부로 정리했습니다. 26 학습부가 올라오면 고칩니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "정윤영",
+   "items": [
+    {
+     "title": "기침의 해부 — 호흡근·인두·후두 근육과 신경",
+     "html": "summary/jung-cough-anatomy.html",
+     "img": "summary/jung-cough-anatomy.jpg",
+     "pdf": "summary/jung-cough-anatomy.pdf",
+     "src": "25 학습부 기침 05번(검안) · 상기도의 해부학적 구조 — 2026 강의 01"
+    }
+   ]
+  },
+  {
+   "prof": "최석",
+   "items": [
+    {
+     "title": "기침의 생리 — 기침 반사와 분류",
+     "html": "summary/choi-cough-physiology.html",
+     "img": "summary/choi-cough-physiology.jpg",
+     "pdf": "summary/choi-cough-physiology.pdf",
+     "src": "25 학습부 기침 06번(검안) · 기침의 생리 — 2026 강의 02"
+    },
+    {
+     "title": "임상적 측면에서 중요한 순환생리",
+     "html": "summary/choi-circulation.html",
+     "img": "summary/choi-circulation.jpg",
+     "pdf": "summary/choi-circulation.pdf",
+     "src": "25 학습부 저혈압 04번(검안) · 임상적 측면에서 중요한 순환생리 — 2026 강의 12"
+    }
+   ]
+  },
+  {
+   "prof": "윤성호",
+   "items": [
+    {
+     "title": "기침의 신체진찰 — 시진·촉진·타진·청진 소견",
+     "html": "summary/yoon-chest-exam.html",
+     "img": "summary/yoon-chest-exam.jpg",
+     "pdf": "summary/yoon-chest-exam.pdf",
+     "src": "25 학습부 기침 01번(검안) · 기침의 신체진찰 — 2026 강의 03"
+    }
+   ]
+  },
+  {
+   "prof": "서준원",
+   "items": [
+    {
+     "title": "기침의 원인: 감염성 질환 — 인두염·COVID-19·IRPs",
+     "html": "summary/seo-infectious-cough.html",
+     "img": "summary/seo-infectious-cough.jpg",
+     "pdf": "summary/seo-infectious-cough.pdf",
+     "src": "25 학습부 기침 08번(검안) · 감염성 질환과 신종 감염병 — 2026 강의 04"
+    },
+    {
+     "title": "패혈성 쇼크 — 정의·1시간 묶음 치료·승압제",
+     "html": "summary/seo-septic-shock.html",
+     "img": "summary/seo-septic-shock.jpg",
+     "pdf": "summary/seo-septic-shock.pdf",
+     "src": "25 학습부 저혈압 08번(검안) · 패혈성 쇼크 — 2026 강의 16"
+    }
+   ]
+  },
+  {
+   "prof": "문도식",
+   "items": [
+    {
+     "title": "기침의 원인: 호흡기계 질환 — 흉부 X선 정상인 기침",
+     "html": "summary/mun-respiratory-cough.html",
+     "img": "summary/mun-respiratory-cough.jpg",
+     "pdf": "summary/mun-respiratory-cough.pdf",
+     "src": "25 학습부 기침 07번(검안) · 기침의 원인-호흡기계 질환 — 2026 강의 05"
+    },
+    {
+     "title": "기침환자 진료의 실제(PBL) — 기간별 진단 흐름",
+     "html": "summary/mun-cough-pbl.html",
+     "img": "summary/mun-cough-pbl.jpg",
+     "pdf": "summary/mun-cough-pbl.pdf",
+     "src": "25 학습부 기침 10번(검안) · 기침환자 진료의 실제 PBL — 2026 강의 09"
+    }
+   ]
+  },
+  {
+   "prof": "기영재",
+   "items": [
+    {
+     "title": "기침의 원인: 심혈관계 질환 — 심부전·폐부종·ACE 억제제",
+     "html": "summary/ki-cv-cough.html",
+     "img": "summary/ki-cv-cough.jpg",
+     "pdf": "summary/ki-cv-cough.pdf",
+     "src": "25 학습부 기침 04번(검안) · 기침의 원인-심혈관계 질환 — 2026 강의 06"
+    },
+    {
+     "title": "심장성 쇼크 — 원인·혈역학·치료",
+     "html": "summary/ki-cardiogenic-shock.html",
+     "img": "summary/ki-cardiogenic-shock.jpg",
+     "pdf": "summary/ki-cardiogenic-shock.pdf",
+     "src": "25 학습부 저혈압 01번(검안) · 심장성 쇼크 — 2026 강의 18"
+    }
+   ]
+  },
+  {
+   "prof": "이준형",
+   "items": [
+    {
+     "title": "기침의 원인: 소화기계 질환 — 위식도역류와 기침",
+     "html": "summary/lee-gerd-cough.html",
+     "img": "summary/lee-gerd-cough.jpg",
+     "pdf": "summary/lee-gerd-cough.pdf",
+     "src": "25 학습부 기침 02번(검안) · 기침의 원인-소화기계 질환 — 2026 강의 07"
+    }
+   ]
+  },
+  {
+   "prof": "한순미",
+   "items": [
+    {
+     "title": "감염병 대유행과 인간사회 — 한센병·새빛·팬데믹",
+     "html": "summary/han-hansen.html",
+     "img": "summary/han-hansen.jpg",
+     "pdf": "summary/han-hansen.pdf",
+     "src": "25 학습부 기침 09번(검안) · 감염병의 대유행과 인간사회의 변화 — 2026 강의 08"
+    }
+   ]
+  },
+  {
+   "prof": "최지윤",
+   "items": [
+    {
+     "title": "기침의 원인: 상기도 질환 — LPRD·상기도기침증후군",
+     "html": "summary/choi-upper-airway.html",
+     "img": "summary/choi-upper-airway.jpg",
+     "pdf": "summary/choi-upper-airway.pdf",
+     "src": "25 학습부 기침 03번(검안) · 기침의 원인-상기도질환 — 2026 강의 10"
+    }
+   ]
+  },
+  {
+   "prof": "김진화",
+   "items": [
+    {
+     "title": "부신성 쇼크 — 부신기능저하·의인성 쿠싱",
+     "html": "summary/kim-adrenal-shock.html",
+     "img": "summary/kim-adrenal-shock.jpg",
+     "pdf": "summary/kim-adrenal-shock.pdf",
+     "src": "25 학습부 저혈압 02번(검안) · 부신성 쇼크 — 2026 강의 11"
+    }
+   ]
+  },
+  {
+   "prof": "문성표",
+   "items": [
+    {
+     "title": "쇼크의 분류와 병태생리 — 피부·목정맥·영상·치료",
+     "html": "summary/mun-shock-classification.html",
+     "img": "summary/mun-shock-classification.jpg",
+     "pdf": "summary/mun-shock-classification.pdf",
+     "src": "25 학습부 저혈압 07번(검안) · 쇼크의 분류 및 병태생리 — 2026 강의 13"
+    },
+    {
+     "title": "심맨 시뮬레이션 실습 — 쇼크 감별 증례",
+     "html": "summary/mun-simman.html",
+     "img": "summary/mun-simman.jpg",
+     "pdf": "summary/mun-simman.pdf",
+     "src": "25 학습부 저혈압 10번(검안2) · 심맨 시뮬레이션 실습 — 2026 강의 21"
+    }
+   ]
+  },
+  {
+   "prof": "김윤신",
+   "items": [
+    {
+     "title": "혈압의 인문학 — 지식·권력·활력징후·의사-환자 관계",
+     "html": "summary/kim-bp-humanities.html",
+     "img": "summary/kim-bp-humanities.jpg",
+     "pdf": "summary/kim-bp-humanities.pdf",
+     "src": "25 학습부 저혈압 05번(검안) · 혈압의 인문학 — 2026 강의 14"
+    }
+   ]
+  },
+  {
+   "prof": "안영준",
+   "items": [
+    {
+     "title": "쇼크 환자 진료에 필요한 프로페셔널리즘",
+     "html": "summary/ahn-professionalism.html",
+     "img": "summary/ahn-professionalism.jpg",
+     "pdf": "summary/ahn-professionalism.pdf",
+     "src": "25 학습부 저혈압 06번(검안) · 저혈압환자를 진료하는데 필요한 프로페셔널리즘 — 2026 강의 15"
+    }
+   ]
+  },
+  {
+   "prof": "선경훈",
+   "items": [
+    {
+     "title": "저혈량성·폐쇄성 쇼크 — 혈역학·수액 반응성·소생 목표",
+     "html": "summary/sun-hypovolemic-obstructive.html",
+     "img": "summary/sun-hypovolemic-obstructive.jpg",
+     "pdf": "summary/sun-hypovolemic-obstructive.pdf",
+     "src": "25 학습부 저혈압 09번(검안) · 저혈량성·과민반응성·폐쇄성 쇼크 — 2026 강의 17"
+    },
+    {
+     "title": "과민반응(아나필락시스)성 쇼크 — 기전·치료 순서",
+     "html": "summary/sun-anaphylaxis.html",
+     "img": "summary/sun-anaphylaxis.jpg",
+     "pdf": "summary/sun-anaphylaxis.pdf",
+     "src": "25 학습부 저혈압 09번(검안) · 저혈량성·과민반응성·폐쇄성 쇼크 — 2026 강의 19"
+    }
+   ]
+  },
+  {
+   "prof": "김비오",
+   "items": [
+    {
+     "title": "신경성 쇼크 — 교감신경 해부·기전·증례",
+     "html": "summary/kim-neurogenic-shock.html",
+     "img": "summary/kim-neurogenic-shock.jpg",
+     "pdf": "summary/kim-neurogenic-shock.pdf",
+     "src": "25 학습부 저혈압 03번(검안) · 신경성 쇼크 — 2026 강의 20"
+    }
+   ]
+  }
+ ]
+}
