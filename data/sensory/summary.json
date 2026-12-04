@@ -184,6 +184,18 @@
           "src": "25 학습부 10번(검안) · 백내장"
         }
       ]
+    },
+    {
+      "prof": "김대현",
+      "items": [
+        {
+          "title": "외안근과 사시 — 외안근 해부·작용·동향근, 사시·사위 검사, 내사시·외사시 유형별 치료, 마비사시·머리 기울임, 약시",
+          "html": "summary/kimdh-eom-strabismus.html",
+          "img": "summary/kimdh-eom-strabismus.jpg",
+          "pdf": "summary/kimdh-eom-strabismus.pdf",
+          "src": "25 학습부 07번(검안) · 외안근과 사시"
+        }
+      ]
     }
   ]
 }
