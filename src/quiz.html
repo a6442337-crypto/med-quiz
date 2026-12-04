@@ -172,6 +172,7 @@ footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5
 .qv .stem,.qv [role=radiogroup],.qv .ex,.qv .sa,.qv .img{zoom:var(--qz,1)}
 /* 학습 모드 문제 화면: 상단 바·진행 바·문항을 900px 한 기둥으로 가운데 정렬(시험 모드의 문항+번호표 배치는 그대로) */
 #app:has(>.qv)>.sbar,#app:has(>.qv)>.prog,#app>.qv{max-width:900px;margin-left:auto;margin-right:auto}
+.backq{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border:1px solid var(--pri-line);background:var(--pri-bg);color:var(--pri-ink);border-radius:999px;font-size:13.5px;font-weight:700}.backq b{font-weight:800}
 #asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style><script data-goatcounter="https://chase785.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -259,13 +260,19 @@ const top0=()=>scrollTo(0,0);
 
 /* ── 화면 전환: 상단 탭(#study #exam #note #trend) ── */
 function setTabs(){document.querySelectorAll('.tabs [data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===view))}
-function render(){setTabs();document.body.classList.toggle('onai',view==='ai');({study,exam:examView,note:noteView,trend:trendView,ai:aiView}[view]||study)()}
+/* 다른 탭으로 가도 풀던 학습 모드 문제는 보관(paused) → 「문제 풀기」로 돌아오면 이어서. 시험 모드는 예전대로 */
+let paused=null;
+function leave(v){if(v===view){run=null;paused=null;return}if(run&&!run.exam)paused=run;run=null}
+function render(){setTabs();document.body.classList.toggle('onai',view==='ai');
+ if(view==='study'&&!run&&paused){run=paused;paused=null;return show()}
+ ({study,exam:examView,note:noteView,trend:trendView,ai:aiView}[view]||study)();
+ if(paused&&view!=='study')app.insertAdjacentHTML('afterbegin',`<a class="backq" href="#study">← 풀던 문제로 돌아가기 <b>${paused.i+1} / ${paused.q.length}</b></a>`)}
 /* 홍렌AI 탭: 큰 화면 대화 (assets/ask.js의 page) */
 function aiView(){if(!D.ask){view='study';return render()}app.innerHTML='<section id="aipage" aria-label="홍렌AI"><div class="small" style="padding:20px">불러오는 중…</div></section>';import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>{const el=$('#aipage');if(el)m.page(D,el)}).catch(e=>{app.innerHTML='<p class="small">불러오기 실패: '+esc(e.message)+'</p>'})}
-function home(){run=null;render()}
-function go(v){view=v;run=null;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();top0()}
-document.querySelectorAll('.tabs [data-v]').forEach(t=>t.onclick=e=>{e.preventDefault();const v=t.dataset.v;if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);view=v;run=null;render();top0()});
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai'].includes(v)){view=v;run=null;render();top0()}});
+function home(){run=null;paused=null;render()}
+function go(v){leave(v);view=v;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();top0()}
+document.querySelectorAll('.tabs [data-v]').forEach(t=>t.onclick=e=>{e.preventDefault();const v=t.dataset.v;if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);leave(v);view=v;render();top0()});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai'].includes(v)&&v!==view){leave(v);view=v;render();top0()}});
 function startRun(q,opt={}){run={q,i:0,ans:{},sel:{},strk:{},...opt};if(run.exam){run.perm=run.perm||{};run.flags={};run.t0=Date.now();examShow()}else show();top0()}
 
 /* ── 문제 풀기 (설정) ── */

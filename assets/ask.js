@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=a63d80e5';
+import { search } from './ask-core.js?v=9263981b';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -59,6 +59,9 @@ try { for (const k of Object.keys(localStorage)) if (k.startsWith('ask-hist-')) 
 const CSS = `
 #askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(380px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
 #askp[hidden]{display:none}
+#askp.big{left:50%;top:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:min(900px,calc(100vw - 32px));height:min(85vh,900px);max-height:none;z-index:62;border-radius:16px}
+#askbd{position:fixed;inset:0;z-index:61;background:rgba(23,23,25,.35)}#askbd[hidden]{display:none}
+@media(max-width:600px){#askp.big{width:100vw;height:92vh;top:auto;bottom:0;left:0;transform:none;border-radius:14px 14px 0 0}}
 @media(max-width:600px){#askp{left:0;right:0;bottom:0;width:auto;max-height:86vh;border-radius:14px 14px 0 0}}
 .hrai header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
 .hrai header small{font-weight:500;color:var(--mute,#5A5D66)}.hrai header .askx{min-width:40px;min-height:40px;margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
@@ -77,7 +80,7 @@ const CSS = `
 .hrai .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
 .hrai .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
 .hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
-.hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}.hrai header .full{margin-left:auto;font-size:13px;font-weight:600;color:var(--pri,#1E5EEB)}.hrai header .full+.askx{margin-left:0}
+.hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}.hrai header .full{border:0;background:none;padding:4px 2px;cursor:pointer;font:inherit;margin-left:auto;font-size:13px;font-weight:600;color:var(--pri,#1E5EEB)}.hrai header .full+.askx{margin-left:0}
 .hrai .log{position:relative;overscroll-behavior:contain;min-height:0}.hrai .hello{color:var(--mute,#5A5D66);font-size:14px;background:var(--soft,#F7F8FA);border-radius:10px;padding:10px 12px}
 .hrpage{display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:420px;max-width:860px;margin:16px auto 24px;border:1px solid var(--line2,#E1E4EA);border-radius:14px;background:#fff}
 .hrpage header{flex-wrap:wrap}.hrpage header .tip{flex-basis:100%;font-size:12.5px;font-weight:400;color:var(--mute,#5A5D66)}
@@ -214,12 +217,22 @@ export function open(D, ctx = {}) {
   if (!p) {
     p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '홍렌AI');
     document.body.appendChild(p);
-    build(D, p, `<b>홍렌AI</b> ${sub(D)}<a class="full" href="#ai" title="큰 화면으로">크게 보기</a><button type="button" class="askx" aria-label="닫기">×</button>`);
-    p.querySelector('.askx').onclick = () => { p.hidden = true; };
-    p.querySelector('.full').onclick = () => { p.hidden = true; };
-    p.addEventListener('keydown', e => { if (e.key === 'Escape') p.hidden = true; });
+    build(D, p, `<b>홍렌AI</b> ${sub(D)}<button type="button" class="full" aria-pressed="false">크게 보기</button><button type="button" class="askx" aria-label="닫기">×</button>`);
+    // 「크게 보기」: 페이지를 떠나지 않고 같은 창을 화면 가운데 큰 창으로 펼친다(풀던 문제는 뒤에 그대로)
+    const bd = document.createElement('div'); bd.id = 'askbd'; bd.hidden = true; document.body.appendChild(bd);
+    const big = on => {
+      p.classList.toggle('big', on); bd.hidden = !on || p.hidden;
+      const f = p.querySelector('.full'); f.textContent = on ? '작게 보기' : '크게 보기'; f.setAttribute('aria-pressed', on);
+      const log = p.querySelector('.log'); log.scrollTop = log.scrollHeight;
+    };
+    p._big = big;
+    p.querySelector('.full').onclick = () => big(!p.classList.contains('big'));
+    bd.onclick = () => big(false);
+    p.querySelector('.askx').onclick = () => { big(false); p.hidden = true; };
+    p.addEventListener('keydown', e => { if (e.key === 'Escape') { if (p.classList.contains('big')) big(false); else p.hidden = true; } });
   }
   p.hidden = false;
+  if (p._big && p.classList.contains('big')) p._big(true);
   fill(D, p);
   setCtx(p, ctx);
   return p;
