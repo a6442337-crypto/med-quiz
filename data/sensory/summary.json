@@ -51,6 +51,18 @@
           "src": "26 학습부 05번(검안) · 눈꺼풀 및 안와 질환"
         }
       ]
+    },
+    {
+      "prof": "김성택",
+      "items": [
+        {
+          "title": "포도막·유리체·녹내장 — 포도막염 분류·치료, 유리체·망막박리, 개방각·폐쇄각녹내장",
+          "html": "summary/kimst-uvea-vitreous-glaucoma.html",
+          "img": "summary/kimst-uvea-vitreous-glaucoma.jpg",
+          "pdf": "summary/kimst-uvea-vitreous-glaucoma.pdf",
+          "src": "26 학습부 06번(검안) · 포도막, 유리체, 녹내장 (사진은 2023 기출 그림)"
+        }
+      ]
     }
   ]
 }
