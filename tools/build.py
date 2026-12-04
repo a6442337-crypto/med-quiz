@@ -148,10 +148,10 @@ def build_subject(slug):
             '검증': ' · 정답·해설은 2026년 강의 기준'}[label]
     pdf = R / slug / pdf_name(meta)
     pdf_link = f'<a class="pdf" href="{html.escape(pdf.name)}" download>문제집 PDF</a>' if pdf.exists() else ''
-    sm = R / 'data' / slug / 'summary.json'  # 교수님별 요약자료 (선택, 별도 페이지 <slug>/summary.html)
+    sm = R / 'data' / slug / 'summary.json'  # 교수님별 요약자료 (선택, 과목 페이지 「요약자료」 탭 #summary)
     summary = json.loads(sm.read_text()) if sm.exists() else None
     if summary and (any(p.get('items') for p in summary.get('profs', [])) or summary.get('total')):
-        pdf_link = '<a class="pdf" href="summary.html">요약자료</a>' + pdf_link  # 요약자료 버튼을 맨 앞에
+        pdf_link = '<a href="#summary" data-v="summary">요약자료</a>' + pdf_link  # 요약자료 탭(#summary, 열 때 summary-data.json을 불러옴)
     for ex in meta.get('extra_pdfs', []):  # 추가 PDF(예: 주관식 예상 문제집) — <slug>/extra/ 에 둔다(pdf.py가 <slug>/*.pdf를 지우므로)
         if (R / slug / ex['file']).exists():
             pdf_link += f'<a class="pdf" href="{html.escape(ex["file"])}" download>{html.escape(ex["label"])}</a>'
@@ -162,7 +162,7 @@ def build_subject(slug):
     mock = mockplan.plan(slug, meta, qs)  # meta.mock이 있으면 모의시험 출제 계획(tools/mock.py)
     na = ask_index.build(slug)  # 학습부 Q&A 색인(data/<slug>/ask/ → <slug>/ask/), 없으면 None
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes()).hexdigest()[:8] if summary else None, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
@@ -176,13 +176,15 @@ def build_subject(slug):
             if it.get('html'):
                 it['body'] = (R / 'data' / slug / it['html']).read_text()
         summary['merged'] = merge_summary_pdfs(slug, meta, summary)  # 표 PDF 합본(전체·교수님별) 받기 버튼
-        sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary},
-                           ensure_ascii=False).replace('</', '<\\/')
-        sp.write_text((R / 'src/summary.html').read_text()
-                      .replace('__NAME__', html.escape(meta['name'])).replace('__DATA__', sdata)
-                      .replace('__PDF__', pdf_link.replace('class="pdf" href="summary.html"', 'class="pdf on" href="summary.html"', 1)))
-    elif sp.exists():
-        sp.unlink()
+        sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary}, ensure_ascii=False)
+        (R / slug / 'summary-data.json').write_text(sdata)
+        # 예전 주소(<slug>/summary.html)는 과목 페이지의 요약자료 탭으로 보낸다
+        sp.write_text('<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./#summary">'
+                      '<title>요약자료</title><script>location.replace("./#summary")</script></head><body><a href="./#summary">요약자료로 이동</a></body></html>\n')
+    else:
+        for f in (sp, R / slug / 'summary-data.json'):
+            if f.exists():
+                f.unlink()
     # 홈 「마이노트」(note.html)에서 과목을 넘나들며 볼 때 쓰는 문항 묶음 (그림 경로는 사이트 루트 기준)
     prof = {c['id']: c['prof'] for c in meta['ch']}
     qbank = [{'id': x['id'], 'k': (x.get('keys') or [None])[0], 'y': x.get('y'), 'v': bool(x.get('v')), 't': x.get('t'),
@@ -193,7 +195,7 @@ def build_subject(slug):
             'verified': bool(meta.get('verified')), 'vlabel': label, 'vcount': vc, 'exam': meta.get('exam'), 'updated': meta.get('updated'),
             'pdf': f'{slug}/{pdf.name}' if pdf.exists() else None,
             'short': ns, 'missing_figs': {n: len(v) for n, v in missing_figs(past).items()},
-            'summary': f'{slug}/summary.html' if summary else None, 'mock': mock['total'] if mock else None, 'ask': na,
+            'summary': f'{slug}/#summary' if summary else None, 'mock': mock['total'] if mock else None, 'ask': na,
             'modes': {m: sum(1 for c in meta['ch'] if c['mode'] == m) for m in ('repeat', 'minor', 'major')}}
     # 홈 화면은 과목별 card.json을 읽는다 → 과목 PR끼리 index.html을 두고 충돌하지 않음
     (R / slug / 'card.json').write_text(json.dumps(card, ensure_ascii=False) + '\n')
@@ -233,6 +235,7 @@ def build_ask_assets():
     (R / 'assets/ask-core.js').write_text(core)
     (R / 'assets/sync.js').write_text((R / 'src/sync.js').read_text())
     (R / 'assets/note.js').write_text((R / 'src/note.js').read_text())
+    (R / 'assets/summary.js').write_text((R / 'src/summary.js').read_text())
     (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text().replace("from './ask-core.js'", f"from './ask-core.js?v={ask_ver()}'"))
     w = (R / 'cloudflare/ask-worker.js').read_text()
     w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')

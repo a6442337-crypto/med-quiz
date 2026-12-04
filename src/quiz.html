@@ -215,7 +215,7 @@ const tagOf=p=>M.ch.find(c=>c.prof===p&&c.tag)||null;
 const TAGH=c=>c&&c.tag?`<span class="tg ${TGK[c.tag]||''}" title="${esc(c.twhy||'')}">${esc(c.tag)}</span>`:'';
 const byId=Object.fromEntries(D.q.map(x=>[x.id,x]));
 const PROF=Object.fromEntries(M.ch.map(c=>[c.id,c.prof]));
-const SUMM=!!document.querySelector('a.pdf[href="summary.html"]');
+const SUMM=!!D.summary;
 const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const IC={
 ai:'<svg width="14" height="15" viewBox="5.3 2.8 15.9 17.4" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Zm6 11l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9L18 14Z" fill="currentColor"/></svg>',
@@ -265,14 +265,20 @@ let paused=null;
 function leave(v){if(v===view){run=null;paused=null;return}if(run&&!run.exam)paused=run;run=null}
 function render(){setTabs();document.body.classList.toggle('onai',view==='ai');
  if(view==='study'&&!run&&paused){run=paused;paused=null;return show()}
- ({study,exam:examView,note:noteView,trend:trendView,ai:aiView}[view]||study)();
+ ({study,exam:examView,note:noteView,trend:trendView,ai:aiView,summary:summaryView}[view]||study)();
  if(paused&&view!=='study')app.insertAdjacentHTML('afterbegin',`<a class="backq" href="#study">← 풀던 문제로 돌아가기 <b>${paused.i+1} / ${paused.q.length}</b></a>`)}
+/* 요약자료 탭(#summary): 열 때만 정리표 데이터(summary-data.json)와 화면 코드(assets/summary.js)를 불러온다 */
+function summaryView(){if(!D.summary){view='study';return render()}app.innerHTML='<section id="smv"><div class="small" style="padding:20px">요약자료 불러오는 중…</div></section>';
+ Promise.all([import('../assets/summary.js?v='+D.summary),fetch('summary-data.json?v='+D.summary).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})])
+  .then(([m,dd])=>{const el=$('#smv');if(!el||view!=='summary')return;m.render(dd,el);
+   /* 문항의 '교수님 정리표 보기'로 왔으면 그 교수님 칸을 펼쳐 보여 준다 */
+   const p=window.__smOpen;window.__smOpen=null;if(p){const d=[...el.querySelectorAll('details')].find(d=>d.querySelector('summary').textContent.trim().startsWith(p));if(d){d.open=true;d.scrollIntoView({block:'start'})}}}).catch(e=>{const el=$('#smv');if(el)el.innerHTML='<p class="small">요약자료를 불러오지 못했어요: '+esc(e.message)+'</p>'})}
 /* 홍렌AI 탭: 큰 화면 대화 (assets/ask.js의 page) */
 function aiView(){if(!D.ask){view='study';return render()}app.innerHTML='<section id="aipage" aria-label="홍렌AI"><div class="small" style="padding:20px">불러오는 중…</div></section>';import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>{const el=$('#aipage');if(el)m.page(D,el)}).catch(e=>{app.innerHTML='<p class="small">불러오기 실패: '+esc(e.message)+'</p>'})}
 function home(){run=null;paused=null;render()}
 function go(v){leave(v);view=v;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();top0()}
 document.querySelectorAll('.tabs [data-v]').forEach(t=>t.onclick=e=>{e.preventDefault();const v=t.dataset.v;if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);leave(v);view=v;render();top0()});
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai'].includes(v)&&v!==view){leave(v);view=v;render();top0()}});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai','summary'].includes(v)&&v!==view){leave(v);view=v;render();top0()}});
 function startRun(q,opt={}){run={q,i:0,ans:{},sel:{},strk:{},...opt};if(run.exam){run.perm=run.perm||{};run.flags={};run.t0=Date.now();examShow()}else show();top0()}
 
 /* ── 문제 풀기 (설정) ── */
@@ -349,7 +355,7 @@ function wireNav(){$('#home').onclick=()=>{if(run&&run.exam&&!run.mock&&Object.k
  const p=$('#pv'),n=$('#nx');if(p)p.onclick=()=>navTo(run.i-1);if(n)n.onclick=()=>navTo(run.i+1)}
 function exFoot(x){return `${x.N&&!x.v&&!(x.pred&&x.N.startsWith('주관식 예상'))?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.v&&!x.dyn&&x.N&&!x.pred?`<div class="lv">${esc(x.N)}</div>`:''}${x.pred&&x.N&&!x.N.startsWith('주관식 예상')?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.ok===false?(x.pred?'<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>':(M.answer_basis==='교과서'?'<div class="note">※ 미검증: 복원 답을 그대로 싣지 않고 교과서·일반 의학 지식으로 다시 푼 답입니다. 26 학습부와는 아직 대조하지 않았습니다.</div>':'<div class="note">※ 미검증: 복원 해설 기준 답입니다.</div>')):''}${x.B?`<div class="src">근거: ${esc(x.B)}</div>`:''}`}
 function rel(x){const vs=x.v?[]:D.q.filter(v=>v.v&&v.base===x.id);
- return (vs.length||SUMM)?`<div class="rel">${SUMM?`<a href="summary.html">${esc(PROF[x.ch])} 교수님 정리표 보기 →</a>`:''}${vs.length?`<button id="vgo">이 문항의 변형문제 ${vs.length}개 풀기 →</button>`:''}</div>`:''}
+ return (vs.length||SUMM)?`<div class="rel">${SUMM?`<a href="#summary" onclick="window.__smOpen=${esc(JSON.stringify(PROF[x.ch]))}">${esc(PROF[x.ch])} 교수님 정리표 보기 →</a>`:''}${vs.length?`<button id="vgo">이 문항의 변형문제 ${vs.length}개 풀기 →</button>`:''}</div>`:''}
 function wireRel(x){const b=$('#vgo');if(b)b.onclick=()=>startRun(D.q.filter(v=>v.v&&v.base===x.id),{title:'변형문제'})}
 function stat(x){const h=H(x);return `<div class="stat"><span>내 풀이 기록 <b>${h[0]}회 중 ${h[1]}회 정답</b></span>${run.sec!=null&&run.secId===x.id?`<span>이번 풀이 시간 <b>${run.sec}초</b></span>`:''}<span>${esc(VL(x))}</span></div>`}
 const nOk=()=>Object.entries(run.ans).filter(([id,v])=>right(run.q.find(q=>q.id===id),v)).length;
@@ -543,7 +549,7 @@ function trendsHtml(){const T=D.trends;if(!T)return'';
  <ul>${(x.points||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(x.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${x.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}<div class="cmp">연도 비교: ${esc(cmp(p))}</div></details>`}).join('')}</div>`}
 function trendView(){app.innerHTML=trendsHtml()||'<div class="empty">이 과목은 아직 경향 분석이 없어요.</div>'}
 
-view=(['study','exam','note','trend','ai'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
+view=(['study','exam','note','trend','ai','summary'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
 render();
 /* 홍렌AI: 색인이 있는 과목만 버튼 표시, 누를 때 ../assets/ask.js를 불러온다 */
 if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;

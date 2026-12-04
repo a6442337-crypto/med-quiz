@@ -78,7 +78,7 @@ def check(slug):
         for p in tprofs - {c['prof'] for c in chs.values()}:
             warns.append(f'{slug}: trends.json의 교수 {p}는 파트에 없음(표시 안 됨)')
     summary = json.loads((d / 'summary.json').read_text()) if (d / 'summary.json').exists() else None
-    if summary is not None:  # 교수님별 요약자료 → <slug>/summary.html
+    if summary is not None:  # 교수님별 요약자료 → 과목 페이지 요약자료 탭(<slug>/#summary, 데이터 <slug>/summary-data.json)
         sprofs = [p.get('prof') for p in summary.get('profs', [])]
         if len(set(sprofs)) != len(sprofs): errs.append(f'{slug}: summary.json에 같은 교수가 두 번 있음')
         for p in set(sprofs) - {c['prof'] for c in chs.values()}:
@@ -122,7 +122,7 @@ def main():
         for x in w: print('경고:', x)
         allerr += e
     gen = R / 'data'
-    for p in list(gen.glob('*/gen.js')) + [R / 'src/quiz.html', R / 'src/home.html', R / 'src/summary.html']:
+    for p in list(gen.glob('*/gen.js')) + [R / 'src/quiz.html', R / 'src/home.html', R / 'src/summary.js', R / 'src/note.html', R / 'src/guide.html']:
         if p.exists() and any(rx.search(p.read_text()) for rx, _ in FORBIDDEN_RE): allerr.append(f'{p.relative_to(R)}: 개인정보 포함')
     for x in allerr: print('오류:', x)
     print(f'검사 {len(slugs)}과목 · 오류 {len(allerr)}개')
