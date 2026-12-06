@@ -6,7 +6,7 @@
      status: done(PR까지 올림) | skipped(만들지 않음)
      verified: true(모든 문항을 올해 강의 자료로 검증) | false(미검증 문항이 있음)
      level: 검안(모든 문항을 검안으로 검증) | 초안(초안으로 검증한 문항이 있음) | null
-     → verified가 false이거나 level이 초안이면 시험일까지 매일 재검증 후보(검안본·새 강의 자료 확인)
+     → verified가 false이거나 level이 초안이거나 25학습부 검증 문항이 남아 있으면 시험일까지 매일 재검증 후보(검안본·새 강의 자료 확인)
   state/sources/<slug>.json   {file_id: {name, account, kind, year, read}}
      kind: past(기출 복원) | guide(26 학습부) | other
 
@@ -50,6 +50,16 @@ def open_pr_heads():
     return set(r.stdout.split())
 
 
+def pending_25(slug):
+    """25 학습부로 검증한 문항이 남아 있으면 True (26 학습부가 올라오면 재검증, AUTOMATION 3-13)."""
+    for f in ('past.json', 'variants.json'):
+        d = jload(f'data/{slug}/{f}', [])
+        L = d if isinstance(d, list) else d.get('q', [])
+        if any(q.get('vb') == '25학습부' for q in L if isinstance(q, dict)):
+            return True
+    return False
+
+
 def busy_for(heads, slug, verify=False):
     pre = f'auto/{slug}-verify' if verify else f'auto/{slug}'
     return any(h == pre or (h.startswith(pre + '-') and (verify or '-verify' not in h)) for h in heads)
@@ -91,7 +101,7 @@ def due(today, forced=None):
     # 새 과목이 없으면 미검증 과목 중 하나(시험이 안 지난 것 우선)를 재검증 후보로
     rv = []
     for slug, v in st.items():
-        if v.get('status') == 'done' and (not v.get('verified') or v.get('level') == '초안') \
+        if v.get('status') == 'done' and (not v.get('verified') or v.get('level') == '초안' or pending_25(slug)) \
                 and not busy_for(heads, slug) and not busy_for(heads, slug, True):
             i = info.get(slug) or {}
             if i.get('exam') and i['exam'] < today:
