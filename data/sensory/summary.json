@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 26Pま(올해 교수님 강조)와 2020~2025 기출에 나온 내용 위주이며, 표 안 사진은 기출 사진입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
   "profs": [
     {
@@ -20,11 +20,11 @@
           "src": "26 학습부 03번(검안) · 습진, 약진, 홍반, 두드러기 (사진은 2023 기출 그림)"
         },
         {
-          "title": "피부부속기·점막·내분비 질환 — 원형탈모·남성형탈모, 손발톱, 베체트병, 갑상샘·흑색가시세포증·황색종",
+          "title": "피부부속기·점막·내분비 질환 — 원형탈모·남성형탈모, 손발톱, 베체트병, 갑상샘·흑색가시세포증·황색종·아밀로이드증",
           "html": "summary/na-hair-nail-systemic.html",
           "img": "summary/na-hair-nail-systemic.jpg",
           "pdf": "summary/na-hair-nail-systemic.pdf",
-          "src": "26 학습부 08번(초안) · 피부부속기 질환 (사진은 2025·2023 기출 그림)"
+          "src": "26 학습부 08번(검안) · 피부부속기 질환, 점막과 내분비질환 (사진은 2025·2023 기출 그림)"
         }
       ]
     },
@@ -76,7 +76,7 @@
           "html": "summary/yang-trauma-systemic.html",
           "img": "summary/yang-trauma-systemic.jpg",
           "pdf": "summary/yang-trauma-systemic.pdf",
-          "src": "26 학습부 13번(초안) · 안외상, 전신질환과 눈"
+          "src": "26 학습부 13번(검안) · 안외상, 전신질환과 눈"
         }
       ]
     },
@@ -110,11 +110,11 @@
           "src": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능 (사진은 2025·2023·2022·2021 기출 그림)"
         },
         {
-          "title": "전정 질환·외이 질환 — BPPV 반고리관별 진단·치료, 전정신경염 vs 소뇌경색, 메니에르병, 이개혈종·외이도염",
+          "title": "전정 질환·외이 질환 — BPPV 반고리관별 진단·치료, 전정신경염 vs 소뇌경색(HINTS), 메니에르병, 전정편두통·PPPD, 이개혈종·악성 외이도염",
           "html": "summary/nam-vestibular-external-ear.html",
           "img": "summary/nam-vestibular-external-ear.jpg",
           "pdf": "summary/nam-vestibular-external-ear.pdf",
-          "src": "26 학습부 10번(초안) · 외이질환, 전정질환 (사진은 2025·2021 기출 그림)"
+          "src": "26 학습부 10번(검안) · 외이질환, 전정질환 (사진은 2025·2021 기출 그림)"
         }
       ]
     },
@@ -129,11 +129,11 @@
           "src": "26 학습부 09번(검안) · 세균감염, 바이러스질환 (사진은 2025·2022 기출 그림)"
         },
         {
-          "title": "피부부속기 질환·피부 질환의 치료 — 여드름·주사·화농한선염, 국소·전신 약제, 냉동치료·레이저",
+          "title": "피부부속기 질환·피부 질환의 치료 — 여드름·그람음성 모낭염·주사·화농한선염, 국소·전신 약제, 냉동치료·레이저",
           "html": "summary/choi-adnexa-treatment.html",
           "img": "summary/choi-adnexa-treatment.jpg",
           "pdf": "summary/choi-adnexa-treatment.pdf",
-          "src": "25 학습부 25번(검안) · 피부 부속기 질환, 피부 질환 치료 (사진은 2025 기출 그림)"
+          "src": "26 학습부 14번(검안) · 피부 부속기 질환, 피부 질환 치료 (사진은 2025 기출 그림)"
         }
       ]
     },
@@ -141,11 +141,11 @@
       "prof": "최지윤",
       "items": [
         {
-          "title": "부비동 질환·수면무호흡 — 부비동 해부, 급성·만성 부비동염, 진균성 부비동염 4형, 점액낭종, 코골이·OSA",
+          "title": "부비동 질환·수면무호흡 — 부비동 해부, 급성·만성 부비동염, 진균성 부비동염 4형(알레르기성 = 수술 + biologics), 점액낭종, 코골이·OSA",
           "html": "summary/choijy-sinus-sleep.html",
           "img": "summary/choijy-sinus-sleep.jpg",
           "pdf": "summary/choijy-sinus-sleep.pdf",
-          "src": "26 학습부 11번(초안) · 부비동 질환 및 외상 (사진은 2025·2021 기출 그림)"
+          "src": "26 학습부 11번(검안) · 부비동 질환 및 외상 (사진은 2025·2021 기출 그림)"
         },
         {
           "title": "비강 질환·비성형술·알레르기 비염 — 진단·약제 선택, 비알레르기 비염, 비밸브·비중격, 혈관섬유종",
@@ -164,7 +164,7 @@
           "html": "summary/do-oral-pharynx-esophagus.html",
           "img": "summary/do-oral-pharynx-esophagus.jpg",
           "pdf": "summary/do-oral-pharynx-esophagus.pdf",
-          "src": "26 학습부 12번(초안) · 구강 및 인두 질환, 식도"
+          "src": "26 학습부 12번(검안) · 구강 및 인두 질환, 식도"
         },
         {
           "title": "타액선·후두 질환 — 타석증·Warthin 종양, 후두 해부·Reinke 공간, 후두연화증·급성 후두개염, 성대결절·후두 유두종·후두암",
