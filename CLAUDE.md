@@ -13,6 +13,7 @@
 - 머지 뒤 배포 확인은 `gh api repos/<o>/<r>/actions/runs?per_page=1`(pages build and deployment 결과)·`deployments?per_page=1`로 한다. `pages`·`pages/builds` API와 GraphQL(`gh pr create` 등)은 이 환경의 프록시가 막아 403이 나니 호출하지 않는다(PR 생성은 REST `pulls`).
 - 이 환경에서는 원격 브랜치를 지울 수 없다. 브랜치 이름에 날짜·버전을 붙여 재사용하지 않고, 진행 여부는 열린 PR로 판단한다(tools/state.py).
 - 요약자료(교수님별 정리표): 사용자가 정리표를 만든 뒤 "사이트에 반영"을 요청하면 → 표는 HTML 조각으로(`data/<slug>/summary/<이름>.html`, 표 안 그림은 `<slug>/summary/`의 JPEG를 참조), 받기용 JPEG·PDF는 `<slug>/summary/`에 영문 파일명으로 넣고 `data/<slug>/summary.json`의 해당 교수 `items`에 {title, html, img, pdf, src}를 추가(교수가 없으면 새 항목) → build → smoke → PR. 형식은 README '요약자료' 참고. 과목 페이지의 「요약자료」 탭(`<slug>/#summary`): 탭을 열 때 `<slug>/summary-data.json`과 `assets/summary.js`(src/summary.js)를 불러와 그린다. `<slug>/summary.html`은 이 탭으로 보내는 옛 주소용 페이지. 표 PDF를 넣거나 고치면 build가 전체 합본 `<slug>/summary/all.pdf`·교수님별 합본 `prof-NN.pdf`(+`data/<slug>/summary_merged.json`)를 다시 만드니 함께 커밋한다.
+- 요약표 갱신: 재검증(AUTOMATION.md 5단계)으로 강의 자료가 25 학습부→26 학습부, 초안→검안으로 바뀌면 그 강의 요약표도 새 학습부 기준으로 다시 만든다(4c, `src`만 고치지 않음, 사용자 요청 2026-12-07).
 - 주관식: past.json의 t:'s' 문항(o:[], a:-1, A=모범답, acc=자동 채점 인정 답). assemble.py 뒤에 tools/short.py로 넣는다(AUTOMATION.md 3-3b). 사용자가 요청한 예상 주관식은 variants.json에 pred:true로(AUTOMATION.md 3-3b 끝), 추가 PDF는 meta `extra_pdfs`·`<slug>/extra/`.
 - 그림을 읽어오지 못한 문항은 '그림 누락' 표시를 남기고 근거(B)에 학습부/강의 번호를 채운다 → 빌드가 퀴즈 페이지 맨 아래에 '학습부 NN번 사진 누락'을 자동으로 적는다.
 - 모의시험: meta.json `mock`{total, per_hour} → tools/mock.py가 시간표 수업 시간으로 교수님별 문항·주관식 수·변형 비율을 계산(build가 페이지에 넣음). 시험 문항 수가 확정되면 total만 바꾸고 build → smoke.
