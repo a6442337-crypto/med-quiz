@@ -33,7 +33,7 @@ ${css}
     await pg.waitForTimeout(150);
     const h = await pg.evaluate(() => document.querySelector('.wrap').getBoundingClientRect().height);
     const outd = path.join(R, slug, 'summary'); fs.mkdirSync(outd, {recursive: true});
-    await pg.screenshot({path: path.join(outd, n + '.jpg'), type: 'jpeg', quality: 82, clip: {x: 0, y: 0, width: 1272, height: Math.ceil(h) + 4}});
+    await pg.screenshot({path: path.join(outd, n + '.jpg'), type: 'jpeg', quality: 82, fullPage: true, clip: {x: 0, y: 0, width: 1272, height: Math.ceil(h) + 4}});
     // PDF: A4 가로(297×210mm = 1123×794px), 폭에 맞춰 줄이고 길면 여러 장
     const scale = Math.min(1, 1123 / 1272);
     await pg.pdf({path: path.join(outd, n + '.pdf'), width: '297mm', height: '210mm', scale, printBackground: true, margin: {top: '0', bottom: '0', left: '0', right: '0'}});
