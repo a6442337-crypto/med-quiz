@@ -65,7 +65,7 @@ def check(slug):
             if sorted({2000 + int(k[:2]) for k in x.get('keys', [])}) != x.get('y'): errs.append(f'{tag} y가 keys와 다름')
     pids = {x['id'] for x in past}
     for x in var:
-        if x.get('pred') and x.get('t') == 's' and x.get('base') is None: pass
+        if x.get('pred') and x.get('base') is None: pass  # 사용자 요청 예상 문항(주관식·객관식)은 원본 없이 가능
         elif x.get('base') not in pids: errs.append(f"{slug}:{x['id']} 원본 {x.get('base')} 없음")
         if x.get('lv') not in ('minor', 'major'): errs.append(f"{slug}:{x['id']} lv={x.get('lv')}")
         if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred'): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
