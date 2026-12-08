@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<title>이용 통계 · 홍렌의 서재</title>
+<!-- 제작자 전용 페이지: 어디에도 링크하지 않고, 방문 통계(GoatCounter)도 넣지 않는다(제작자 방문이 섞이지 않게). -->
+<style>
+:root{--pri:#1E5EEB;--pri-ink:#1748B8;--pri-bg:#EEF3FF;--ink:#171719;--sub:#3D4150;--mute:#5A5D66;--line:#E6E8EE;--line2:#E1E4EA;--soft:#F7F8FA;--warnbg:#FFF1E0;--dark:#1B2133;--var:#6D28D9}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:Pretendard,'Pretendard Variable','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;font-size:15px;line-height:1.6;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}@media(max-width:600px){.w{padding:0 14px}}
+.gh{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.gh .r1{height:56px;display:flex;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--pri)}
+.tabs{display:flex;gap:26px;font-size:15px}.tabs a{height:46px;display:flex;align-items:center;border-bottom:2px solid transparent;color:#4A4D55;font-weight:500}.tabs a.on{border-color:var(--pri);color:var(--pri);font-weight:700}
+main{max-width:1200px;margin:0 auto;padding:28px 24px 64px;display:flex;flex-direction:column;gap:32px}@media(max-width:600px){main{padding:18px 14px 48px}}
+.sh{display:flex;align-items:baseline;gap:8px;margin-bottom:12px;flex-wrap:wrap}.sh h2{margin:0;font-size:20px;font-weight:800}
+.small{font-size:12.5px;color:var(--mute)}
+.hero{background:var(--dark);color:#fff;border-radius:18px;padding:28px 32px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero>div{flex:1 1 420px}
+.hero .bd{display:inline-block;background:var(--pri);font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:8px}.hero strong{font-size:22px;line-height:1.45;display:block}
+.hero .acts{display:flex;gap:8px;flex-wrap:wrap}.hero .acts a{height:46px;padding:0 22px;border-radius:999px;display:flex;align-items:center;font-weight:700;font-size:15px;background:#fff;color:var(--ink)}.hero .acts a.g{background:#2A3149;color:#fff}
+.tbl{border:1px solid var(--line);border-radius:16px;overflow-x:auto}
+table{width:100%;min-width:880px;border-collapse:collapse;font-size:14px}th{background:var(--soft);color:var(--mute);font-weight:600;padding:12px;text-align:left;white-space:nowrap}th:first-child,td:first-child{padding-left:20px}th:last-child,td:last-child{padding-right:20px}
+td{border-top:1px solid #EEF0F4;padding:14px 12px;vertical-align:middle}
+a.subj{font-weight:800;font-size:16px}a.subj:hover{color:var(--pri)}
+.b{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:3px 8px;white-space:nowrap}.b.d{background:var(--warnbg);color:#9A4A00}.b.d.far{background:var(--pri-bg);color:var(--pri-ink)}.b.d.end{background:#F0F2F6;color:var(--mute)}
+.b.u{background:var(--warnbg);color:#8A5300}.b.k1{background:var(--pri-bg);color:var(--pri-ink)}.b.k2{background:#E8F5EE;color:#1F6B43}
+.go{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}.go a{padding:7px 12px;border-radius:8px;border:1px solid var(--line2);font-weight:600;font-size:13.5px;white-space:nowrap}.go a.p{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:700}.go a:hover{border-color:#C9CDD6}
+.two{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.card2{border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}.card2:hover{border-color:#BFD0F7}
+.card2 .top{display:flex;justify-content:space-between;gap:8px}.card2 strong{font-size:16px}.card2 .more{font-size:13px;color:var(--pri);font-weight:700}
+.prog{height:6px;background:#EEF0F4;border-radius:99px}.prog i{display:block;height:6px;background:var(--pri);border-radius:99px}
+.up{border:1px dashed var(--line2);border-radius:12px;padding:12px 16px;font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:10px;margin-bottom:8px}
+details.how{border:1px solid var(--line);border-radius:16px;padding:16px 22px;font-size:14px;color:var(--sub)}details.how summary{cursor:pointer;font-weight:800;font-size:16px;color:var(--ink)}
+.how h3{font-size:14.5px;color:var(--ink);margin:16px 0 4px}.how ul{margin:6px 0 2px;padding-left:20px}.how p{margin:14px 0 0}.how li{margin:6px 0;line-height:1.65}.how .b{font-size:11.5px;padding:1px 6px}
+.gh .acct{font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:13px;font-weight:600;color:var(--sub);border:1px solid var(--line2);border-radius:8px;padding:6px 12px;background:#fff;white-space:nowrap;cursor:pointer}.gh .acct[hidden]{display:none}.gh .acct.on{color:var(--pri);border-color:#BFD0F7;background:var(--pri-bg)}
+@media(max-width:600px){.gh .acct span{display:none}.gh .acct{padding:5px 8px}}
+
+.st{max-width:1100px}.st h1{font-size:22px;margin:0 0 2px;color:var(--ink)}.st h2{font-size:16px;margin:0 0 10px;color:var(--ink)}
+#out{display:flex;flex-direction:column;gap:16px}
+.st .note{font-size:12.5px;color:var(--mute);margin:4px 0 0;line-height:1.6}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}.kpi b{display:block;font-size:26px;color:var(--ink);font-variant-numeric:tabular-nums}.kpi span{font-size:12.5px;color:var(--mute)}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.hb{display:grid;grid-template-columns:120px 1fr 92px;gap:6px 10px;align-items:center;font-size:13px}.hb .lab{color:var(--sub)}.hb .val{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.hb .tr{height:14px;background:var(--soft);border-radius:4px;position:relative}.hb .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--pri);border-radius:4px}
+.vb{display:flex;align-items:flex-end;gap:2px;height:120px;border-bottom:1px solid var(--line2);position:relative}
+.vb .c{flex:1;height:100%;display:flex;align-items:flex-end;cursor:default}.vb .c i{display:block;width:100%;background:var(--pri);border-radius:4px 4px 0 0;min-height:0}.vb .c:hover i{background:var(--pri-ink)}
+.vb .c.z i{background:var(--line2);height:2px!important;border-radius:0}
+.ax{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:4px}
+.mx{font-size:11px;color:var(--mute);margin-bottom:4px}
+table.t{width:100%;border-collapse:collapse;font-size:13px}table.t th,table.t td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}table.t th:first-child,table.t td:first-child{text-align:left}
+table.t th{color:var(--mute);font-weight:600;font-size:12px}.tw{overflow-x:auto}
+#tip{position:fixed;pointer-events:none;background:var(--dark);color:#fff;font-size:12px;padding:5px 8px;border-radius:6px;display:none;z-index:9;white-space:nowrap}
+#keyf{display:flex;gap:8px;max-width:420px}#keyf input{flex:1;padding:9px 10px;border:1px solid var(--line2);border-radius:8px;font:inherit}#keyf button{padding:9px 14px;border:0;border-radius:8px;background:var(--pri);color:#fff;font:inherit;cursor:pointer}
+.err{color:#B42318;font-size:13px}.muted{color:var(--mute);font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}.top a,.top button{font-size:12.5px;color:var(--pri);background:none;border:0;cursor:pointer;padding:0;text-decoration:underline}
+</style></head><body>
+<main class="st">
+<div class="top"><div><h1>이용 통계</h1><p class="note" id="sub">제작자 전용 · 이 링크는 공유하지 마세요</p></div>
+<div><button id="re" hidden>새로고침</button> · <button id="lo" hidden>이 기기에서 키 지우기</button></div></div>
+<section id="gate" hidden><p class="muted">통계 키를 넣어 주세요(Cloudflare Worker의 비밀값 STATS_KEY와 같은 값). 이 브라우저에만 기억해요.</p>
+<form id="keyf"><input id="key" type="password" autocomplete="off" placeholder="통계 키"><button>열기</button></form><p class="err" id="gerr"></p></section>
+<div id="out"></div>
+</main><div id="tip"></div>
+<script>
+const D={"subjects": [{"slug": "hemonc", "name": "혈액종양학", "start": "2026-08-31", "exam": "2026-09-14", "auto": false}, {"slug": "forensic", "name": "법의학", "start": "2026-09-02", "exam": "2027-01-04", "auto": false}, {"slug": "cardio", "name": "순환기학", "start": "2026-09-14", "exam": "2026-10-06", "auto": false}, {"slug": "resp", "name": "호흡기학", "start": "2026-10-06", "exam": "2026-10-19", "auto": false}, {"slug": "repro", "name": "생식의학", "start": "2026-10-20", "exam": "2026-11-02", "auto": false}, {"slug": "rheum", "name": "알레르기-류마티스학", "start": "2026-11-02", "exam": "2026-11-09", "auto": false}, {"slug": "endo", "name": "내분비학", "start": "2026-11-09", "exam": "2026-11-16", "auto": false}, {"slug": "neuro", "name": "신경계학", "start": "2026-11-16", "exam": "2026-11-30", "auto": true}, {"slug": "medinfo", "name": "의료정보학", "start": "2026-11-20", "exam": "2026-12-24", "auto": true}, {"slug": "sensory", "name": "감각계학", "start": "2026-11-30", "exam": "2026-12-14", "auto": true}, {"slug": "fever", "name": "발열", "start": "2026-12-01", "exam": "2027-01-05", "auto": true}, {"slug": "msk", "name": "근골격학", "start": "2026-12-14", "exam": "2026-12-23", "auto": true}, {"slug": "cp2", "name": "임상표현2", "start": "2026-12-28", "exam": "2027-01-04", "auto": true}], "sync": {"worker": "https://med-quiz-ask.drive-mcp.workers.dev"}};
+const W=(D.sync&&D.sync.worker||'').replace(/\/$/,'');
+const NAME=Object.fromEntries((D.subjects||[]).map(s=>[s.slug,s.name]));
+const K='mq_stats_key';
+const ls={get(){try{return localStorage.getItem(K)}catch(e){return null}},set(v){try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(e){}}};
+{const m=location.hash.match(/[#&]k=([^&]+)/);if(m){ls.set(decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname)}}
+const $=s=>document.querySelector(s),out=$('#out');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>(+n||0).toLocaleString('ko-KR');
+const kday=t=>new Date(t+9*36e5).toISOString().slice(0,10);
+function days(today,n){const a=[],t=Date.parse(today+'T00:00:00Z');for(let i=n-1;i>=0;i--)a.push(new Date(t-i*864e5).toISOString().slice(0,10));return a}
+/* 막대(가로): 기능별·과목별 */
+function hbars(rows,max){max=max||Math.max(1,...rows.map(r=>r.v));
+ return `<div class="hb">${rows.map(r=>`<div class="lab">${esc(r.l)}</div><div class="tr" data-tip="${esc(r.tip||r.l+' '+fmt(r.v))}"><i style="width:${r.v?Math.max(r.v/max*100,1.5):0}%"></i></div><div class="val">${esc(r.txt??fmt(r.v))}</div>`).join('')}</div>`}
+/* 막대(세로): 날짜별 한 계열 — 축 하나, 범례 없음(제목이 계열 이름) */
+function vbars(ds,map,unit){const v=ds.map(d=>map[d]||0),max=Math.max(1,...v);
+ return `<div class="mx">${v.some(Boolean)?'최대 '+fmt(max)+unit:'최근 30일 기록 없음'}</div><div class="vb">${ds.map((d,i)=>`<div class="c${v[i]?'':' z'}" data-tip="${d.slice(5).replace('-','/')} · ${fmt(v[i])}${unit}"><i style="height:${v[i]/max*100}%"></i></div>`).join('')}</div>
+ <div class="ax"><span>${ds[0].slice(5).replace('-','/')}</span><span>오늘</span></div>`}
+const tip=$('#tip');
+document.addEventListener('mousemove',e=>{const el=e.target.closest('[data-tip]');if(!el){tip.style.display='none';return}tip.textContent=el.dataset.tip;tip.style.display='block';
+ const x=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+
+async function load(){
+ const key=ls.get();$('#gate').hidden=!!key;$('#re').hidden=$('#lo').hidden=!key;if(!key){out.innerHTML='';return}
+ if(!W){out.innerHTML='<p class="err">Worker 주소(config/ask.json)가 비어 있어요.</p>';return}
+ out.innerHTML='<p class="muted">불러오는 중…</p>';
+ let r,j;try{r=await fetch(W+'/stats',{headers:{authorization:'Bearer '+key}});j=await r.json()}catch(e){out.innerHTML='<p class="err">Worker에 연결하지 못했어요. 잠시 뒤 새로고침해 주세요.</p>';return}
+ if(r.status===401){ls.set(null);$('#gerr').textContent=j.error||'키가 맞지 않아요.';load();return}
+ if(!r.ok){out.innerHTML=`<p class="err">${esc(j.error||('오류 '+r.status))}</p>`;return}
+ render(j)}
+
+function render(j){
+ const ds=days(j.today,30),F=j.features||{},N=F.users||0;
+ const sign={};for(const t of j.signups)sign[kday(t)]=(sign[kday(t)]||0)+1;
+ const act=Object.fromEntries(j.daily.map(x=>[x.day,x.n]));
+ const ev=k=>Object.fromEntries(j.eventsDaily.filter(x=>x.kind===k).map(x=>[x.day,x.n]));
+ const evT=(k,f='total')=>j.events.filter(x=>x.kind===k).reduce((a,x)=>a+(x[f]||0),0);
+ const S=j.subjects.slice().sort((a,b)=>b.solved-a.solved);
+ const tot=k=>S.reduce((a,x)=>a+(x[k]||0),0);
+ const V=j.visits||{};
+ const pct=n=>N?Math.round(n/N*100)+'%':'-';
+ const feat=[['문제 풀이','u_solved','solved','회 풀이'],['오답노트','u_wrong','wrong','문항'],['북마크','u_bm','bm','개'],['메모','u_memo','memo','개'],['셀프 시험','u_self','self','회'],['모의시험','u_mock','mock','회']];
+ /* 계정별 풀이량 분포(계정을 구분하는 값은 받지 않음) */
+ const B=[['0회',0,0],['1–49',1,49],['50–199',50,199],['200–499',200,499],['500+',500,1e12]];
+ const dist=B.map(([l,a,b])=>({l,v:j.perUser.filter(u=>u.s>=a&&u.s<=b).length})).map(x=>({...x,txt:fmt(x.v)+'명'}));
+ dist[0].v+=Math.max(0,j.signups.length-j.perUser.length);dist[0].txt=fmt(dist[0].v)+'명';
+ const askBy=Object.entries(j.events.filter(x=>x.kind==='ask').reduce((o,x)=>(o[x.slug]=(o[x.slug]||0)+x.total,o),{})).sort((a,b)=>b[1]-a[1]);
+ const visitPaths=(V.paths||[]).map(p=>{const m=p.path.match(/^\/(?:med-quiz\/)?([a-z0-9]+)\/?/);const nm=p.path.replace(/^\/med-quiz/,'')||'/';
+   return {l:(m&&NAME[m[1]])?NAME[m[1]]:(nm==='/'||nm==='/index.html'?'홈':nm==='/note.html'?'마이노트 모아보기':nm==='/guide.html'?'사이트 안내':nm),v:p.n}})
+   .reduce((a,x)=>{const y=a.find(z=>z.l===x.l);y?y.v+=x.v:a.push({...x});return a},[]).sort((a,b)=>b.v-a.v).slice(0,12).map(x=>({...x,txt:fmt(x.v)+'회'}));
+ $('#sub').textContent=`제작자 전용 · ${new Date(j.at).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})} 기준 · 이 링크는 공유하지 마세요`;
+ out.innerHTML=`
+<section class="kpis">
+ <div class="kpi"><b>${fmt(j.signups.length)}</b><span>가입한 계정</span></div>
+ <div class="kpi"><b>${fmt(j.active.d1)}</b><span>오늘 쓴 계정</span></div>
+ <div class="kpi"><b>${fmt(j.active.d7)}</b><span>최근 7일 쓴 계정</span></div>
+ <div class="kpi"><b>${fmt(j.active.d30)}</b><span>최근 30일 쓴 계정</span></div>
+ <div class="kpi"><b>${fmt(tot('solved'))}</b><span>누적 문제 풀이(로그인 계정)</span></div>
+ <div class="kpi"><b>${fmt(evT('ask','d7'))}</b><span>홍렌AI 질문 · 최근 7일</span></div>
+ ${V.error?'':`<div class="kpi"><b>${fmt(V.total)}</b><span>방문(페이지 조회) · 30일</span></div>`}
+</section>
+${j.pending?`<p class="note">예전 기록 ${fmt(j.pending)}건을 아직 집계하는 중이에요. 새로고침할 때마다 조금씩 채워져요.</p>`:''}
+<section class="grid2">
+ <div class="card"><h2>기능별 사용 계정</h2>${hbars(feat.map(([l,u,c,unit])=>({l,v:F[u]||0,txt:`${fmt(F[u])}명 · ${pct(F[u])}`,tip:`${l}: ${fmt(F[u])}명 · 합계 ${fmt(tot(c))}${unit}`})),N||1)}
+  <p class="note">마이노트를 동기화한 계정 ${fmt(N)}명 기준. 로그인하지 않고 쓰는 사람은 여기 안 잡혀요(아래 방문 수에는 잡힘).</p></div>
+ <div class="card"><h2>홍렌AI 질문 · 과목별(누적)</h2>${askBy.length?hbars(askBy.map(([s,n])=>({l:NAME[s]||s,v:n,txt:fmt(n)+'회'}))):'<p class="muted">아직 집계된 질문이 없어요(이번 배포 이후부터 세요).</p>'}
+  <p class="note">로그인 여부와 관계없이 모든 질문을 세요. 누적 ${fmt(evT('ask'))}회.</p></div>
+</section>
+<section class="grid2">
+ <div class="card"><h2>날마다 쓴 계정</h2>${vbars(ds,act,'명')}<p class="note">로그인 상태로 사이트를 연 계정 수(이번 배포 이후부터 기록).</p></div>
+ <div class="card"><h2>날마다 홍렌AI 질문</h2>${vbars(ds,ev('ask'),'회')}</div>
+ <div class="card"><h2>날마다 새 계정</h2>${vbars(ds,sign,'명')}</div>
+ ${V.error?`<div class="card"><h2>날마다 방문</h2><p class="muted">${esc(V.error)}</p><p class="note">GoatCounter API 키를 Worker 비밀값 GC_TOKEN에 넣으면 여기 보여요. 그 전에는 <a href="https://chase785.goatcounter.com/" target="_blank" rel="noopener">GoatCounter 대시보드</a>에서 볼 수 있어요.</p></div>`
+  :`<div class="card"><h2>날마다 방문(페이지 조회)</h2>${vbars(ds,Object.fromEntries((V.days||[]).map(x=>[x.day,x.n])),'회')}<p class="note">GoatCounter 기준 · 로그인하지 않은 사람 포함.</p></div>`}
+</section>
+<section class="card"><h2>과목별</h2><div class="tw"><table class="t"><thead><tr><th>과목</th><th>계정</th><th>푼 횟수</th><th>푼 문항</th><th>정답률</th><th>오답노트</th><th>북마크</th><th>메모</th><th>셀프 시험</th><th>모의시험</th><th>AI 질문</th></tr></thead><tbody>
+${S.map(x=>`<tr><td>${esc(NAME[x.slug]||x.slug)}</td><td>${fmt(x.users)}</td><td>${fmt(x.solved)}</td><td>${fmt(x.uniq)}</td><td>${x.solved?Math.round(x.correct/x.solved*100)+'%':'-'}</td><td>${fmt(x.wrong)}</td><td>${fmt(x.bm)}</td><td>${fmt(x.memo)}</td><td>${fmt(x.self)} <span class="muted">(${fmt(x.u_self)}명)</span></td><td>${fmt(x.mock)} <span class="muted">(${fmt(x.u_mock)}명)</span></td><td>${fmt((askBy.find(a=>a[0]===x.slug)||[])[1])}</td></tr>`).join('')||'<tr><td colspan="11" class="muted">아직 동기화된 기록이 없어요.</td></tr>'}
+</tbody></table></div><p class="note">셀프 시험·모의시험은 계정마다 최근 기록만 남아 있어서 실제보다 적게 잡힐 수 있어요.</p></section>
+<section class="grid2">
+ <div class="card"><h2>계정별 누적 풀이량 분포</h2>${hbars(dist)}<p class="note">계정을 구분하는 값은 받지 않고 몇 명이 어느 구간인지만 보여요.</p></div>
+ ${V.error?'':`<div class="card"><h2>많이 본 페이지 · 30일</h2>${visitPaths.length?hbars(visitPaths):'<p class="muted">기록 없음</p>'}
+  ${(V.sizes||[]).length?`<p class="note">화면 크기: ${(V.sizes||[]).map(x=>esc(x.name||'알 수 없음')+' '+fmt(x.n)).join(' · ')}</p>`:''}</div>`}
+</section>`}
+$('#keyf').onsubmit=e=>{e.preventDefault();const v=$('#key').value.trim();if(!v)return;$('#gerr').textContent='';ls.set(v);$('#key').value='';load()};
+$('#re').onclick=load;$('#lo').onclick=()=>{ls.set(null);load()};
+load();
+</script>
+</body></html>

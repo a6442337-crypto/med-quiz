@@ -101,6 +101,7 @@ async function search(get, q, { k = 6, lecs = [], span = 0, extra = '' } = {}) {
 //   PUT  /notes  {slug, data}         → {updated}
 //   POST /logout                      → {ok}
 //   POST /pin    {pin, newPin}        → {ok}
+//   GET  /stats                       → 제작자용 이용 통계 (Authorization: Bearer <STATS_KEY>, 비밀값). 계정을 구분하는 값은 내보내지 않음
 // 저장: 학번은 SHA-256 해시(원문 저장 안 함), PIN은 사용자별 salt + PBKDF2, 토큰은 해시만 저장. PIN 실패 잠금은 두지 않음(사용자 결정, 2026-12-02).
 // 표는 처음 요청 때 자동으로 만든다(콘솔 작업 불필요).
 
@@ -108,6 +109,10 @@ const SCHEMA = [
   'CREATE TABLE IF NOT EXISTS users (sid TEXT PRIMARY KEY, salt TEXT NOT NULL, pin TEXT NOT NULL, created INTEGER, fails INTEGER DEFAULT 0, lock_until INTEGER DEFAULT 0)',
   'CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, sid TEXT NOT NULL, created INTEGER, last INTEGER)',
   'CREATE TABLE IF NOT EXISTS notes (sid TEXT NOT NULL, slug TEXT NOT NULL, data TEXT NOT NULL, updated INTEGER, PRIMARY KEY (sid, slug))',
+  // 통계용: 과목별 기록 요약(동기화 때 갱신), 날짜별 활동 계정, 날짜별 기능 사용 횟수
+  'CREATE TABLE IF NOT EXISTS nsum (sid TEXT NOT NULL, slug TEXT NOT NULL, solved INTEGER, uniq INTEGER, correct INTEGER, wrong INTEGER, bm INTEGER, memo INTEGER, self INTEGER, mock INTEGER, updated INTEGER, PRIMARY KEY (sid, slug))',
+  'CREATE TABLE IF NOT EXISTS daily (day TEXT NOT NULL, sid TEXT NOT NULL, PRIMARY KEY (day, sid))',
+  'CREATE TABLE IF NOT EXISTS events (day TEXT NOT NULL, kind TEXT NOT NULL, slug TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, kind, slug))',
 ];
 let ready = false;
 const TTL = 180 * 864e5;            // 로그인 유지 180일
@@ -122,6 +127,95 @@ async function pinHash(pin, salt) {
   return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode(salt), iterations: 5000 }, k, 256));
 }
 
+const kday = (t = Date.now()) => new Date(t + 9 * 36e5).toISOString().slice(0, 10);  // 한국 날짜
+
+// 마이노트 JSON → 숫자 요약 (hist: {문항: [푼 횟수, 맞힌 횟수]}, exam_hist: [{t:'실전 모의시험'|'셀프 시험'}])
+function summarize(d) {
+  const o = x => (x && typeof x === 'object' ? x : {});
+  const h = Object.values(o(d.hist)).filter(Array.isArray);
+  const ex = Array.isArray(d.exam_hist) ? d.exam_hist : [];
+  const mock = ex.filter(x => x && x.t === '실전 모의시험').length;
+  return {
+    solved: h.reduce((a, v) => a + (+v[0] || 0), 0), uniq: h.filter(v => +v[0] > 0).length, correct: h.reduce((a, v) => a + (+v[1] || 0), 0),
+    wrong: (Array.isArray(d.wrong) ? d.wrong.length : 0) + Object.keys(o(d.wrong_dyn)).length,
+    bm: Array.isArray(d.bm) ? d.bm.length : 0, memo: Object.values(o(d.memo)).filter(v => String(v || '').trim()).length,
+    self: ex.length - mock, mock,
+  };
+}
+function putSum(db, sid, slug, d, t) {
+  const m = summarize(d);
+  return db.prepare('INSERT OR REPLACE INTO nsum (sid, slug, solved, uniq, correct, wrong, bm, memo, self, mock, updated) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(sid, slug, m.solved, m.uniq, m.correct, m.wrong, m.bm, m.memo, m.self, m.mock, t);
+}
+
+// 기능 사용 횟수 세기(ask·login·signup·sync). 실패해도 본 기능에는 영향 없음
+async function track(env, kind, slug = '') {
+  if (!env.DB) return;
+  try {
+    await init(env.DB);
+    await env.DB.prepare('INSERT INTO events (day, kind, slug, n) VALUES (?, ?, ?, 1) ON CONFLICT(day, kind, slug) DO UPDATE SET n = n + 1').bind(kday(), kind, slug).run();
+  } catch { /* 통계는 최선 노력 */ }
+}
+
+// GoatCounter(방문 통계) — 토큰은 Worker 비밀값 GC_TOKEN에만. 5분 캐시
+let gcCache = null;
+async function goat(env) {
+  if (!env.GC_TOKEN) return { error: 'GC_TOKEN 비밀값이 없어 방문 통계를 건너뜀' };
+  if (gcCache && Date.now() - gcCache.t < 3e5) return gcCache.v;
+  const base = (env.GC_SITE || 'https://chase785.goatcounter.com').replace(/\/$/, '') + '/api/v0';
+  const start = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), q = `start=${start}`;
+  const get = async u => {
+    const r = await fetch(base + u, { headers: { authorization: 'Bearer ' + env.GC_TOKEN, 'content-type': 'application/json' } });
+    if (!r.ok) throw new Error(`GoatCounter ${u.split('?')[0]} ${r.status}`);
+    return r.json();
+  };
+  try {
+    const [tot, hits, sizes] = await Promise.all([get(`/stats/total?${q}`), get(`/stats/hits?${q}&limit=40`), get(`/stats/sizes?${q}&limit=10`)]);
+    const v = {
+      total: tot.total || 0, days: (tot.stats || []).map(x => ({ day: x.day, n: x.daily || 0 })),
+      paths: (hits.hits || []).map(x => ({ path: x.path, title: x.title || '', n: x.count || 0 })),
+      sizes: (sizes.stats || []).map(x => ({ name: x.name, n: x.count || 0 })),
+    };
+    gcCache = { t: Date.now(), v };
+    return v;
+  } catch (e) { return { error: String(e.message || e) }; }
+}
+
+async function stats(req, env, out) {
+  const key = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '').trim();
+  if (!env.STATS_KEY) return out({ error: 'Worker에 STATS_KEY 비밀값이 아직 없어요.' }, 503);
+  if (!key || await sha('st:' + key) !== await sha('st:' + env.STATS_KEY)) return out({ error: '통계 키가 맞지 않아요.' }, 401);
+  const db = env.DB;
+  // 예전 기록(요약 표가 생기기 전 동기화분)을 조금씩 채운다 — 무료 플랜 CPU 한도 때문에 한 번에 8개
+  const todo = (await db.prepare('SELECT n.sid, n.slug, n.data, n.updated FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL LIMIT 8').all()).results;
+  if (todo.length) await db.batch(todo.map(r => { let d = {}; try { d = JSON.parse(r.data); } catch {} return putSum(db, r.sid, r.slug, d, r.updated); }));
+  const now = Date.now(), t = d => now - d * 864e5, day = d => kday(t(d));
+  const act = d => db.prepare('SELECT COUNT(*) n FROM (SELECT sid FROM sessions WHERE last >= ?1 UNION SELECT sid FROM notes WHERE updated >= ?1 UNION SELECT sid FROM daily WHERE day >= ?2)').bind(t(d), day(d - 1));
+  const r = await db.batch([
+    db.prepare('SELECT created FROM users'),
+    act(1), act(7), act(30),
+    db.prepare('SELECT day, COUNT(*) n FROM daily WHERE day >= ? GROUP BY day').bind(day(29)),
+    db.prepare(`SELECT slug, COUNT(*) users, SUM(solved) solved, SUM(uniq) uniq, SUM(correct) correct, SUM(wrong) wrong, SUM(bm) bm, SUM(memo) memo, SUM(self) self, SUM(mock) mock,
+      SUM(solved > 0) u_solved, SUM(wrong > 0) u_wrong, SUM(bm > 0) u_bm, SUM(memo > 0) u_memo, SUM(self > 0) u_self, SUM(mock > 0) u_mock FROM nsum GROUP BY slug`),
+    db.prepare(`SELECT COUNT(DISTINCT sid) users, COUNT(DISTINCT CASE WHEN solved > 0 THEN sid END) u_solved, COUNT(DISTINCT CASE WHEN wrong > 0 THEN sid END) u_wrong,
+      COUNT(DISTINCT CASE WHEN bm > 0 THEN sid END) u_bm, COUNT(DISTINCT CASE WHEN memo > 0 THEN sid END) u_memo, COUNT(DISTINCT CASE WHEN self > 0 THEN sid END) u_self,
+      COUNT(DISTINCT CASE WHEN mock > 0 THEN sid END) u_mock FROM nsum`),
+    db.prepare('SELECT SUM(solved) s, COUNT(*) subj FROM nsum GROUP BY sid'),
+    db.prepare('SELECT kind, slug, SUM(n) total, SUM(CASE WHEN day >= ? THEN n ELSE 0 END) d7 FROM events GROUP BY kind, slug').bind(day(6)),
+    db.prepare('SELECT day, kind, SUM(n) n FROM events WHERE day >= ? GROUP BY day, kind').bind(day(29)),
+    db.prepare('SELECT COUNT(*) n FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL'),
+  ]);
+  const rows = i => r[i].results, one = i => (r[i].results[0] || {});
+  return out({
+    at: now, today: kday(now),
+    signups: rows(0).map(x => x.created).filter(Boolean).sort(),
+    active: { d1: one(1).n || 0, d7: one(2).n || 0, d30: one(3).n || 0 },
+    daily: rows(4), subjects: rows(5), features: one(6), perUser: rows(7).map(x => ({ s: x.s || 0, subj: x.subj })),
+    events: rows(8), eventsDaily: rows(9), pending: one(10).n || 0,
+    visits: await goat(env),
+  });
+}
+
 async function init(db) {
   if (ready) return;
   await db.batch(SCHEMA.map(s => db.prepare(s)));
@@ -134,6 +228,7 @@ async function who(req, env) {
   const th = await sha('tok:' + t);
   const r = await env.DB.prepare('SELECT sid, last FROM sessions WHERE token = ?').bind(th).first();
   if (!r || Date.now() - r.last > TTL) return null;
+  await env.DB.prepare('INSERT OR IGNORE INTO daily (day, sid) VALUES (?, ?)').bind(kday(), r.sid).run();
   if (Date.now() - r.last > 864e5) await env.DB.prepare('UPDATE sessions SET last = ? WHERE token = ?').bind(Date.now(), th).run();
   return { sid: r.sid, th };
 }
@@ -141,9 +236,10 @@ async function who(req, env) {
 // 반환값이 null이면 이 모듈이 다루지 않는 경로
 async function notes(req, env, out) {
   const url = new URL(req.url), p = url.pathname;
-  if (!['/auth', '/notes', '/logout', '/pin'].includes(p)) return null;
+  if (!['/auth', '/notes', '/logout', '/pin', '/stats'].includes(p)) return null;
   if (!env.DB) return out({ error: '계정 동기화 준비 중이에요(서버에 저장소가 아직 연결되지 않음).' }, 503);
   await init(env.DB);
+  if (p === '/stats') return req.method === 'GET' ? stats(req, env, out) : out({ error: 'GET만 받아요' }, 405);
   const body = async () => { try { return await req.json(); } catch { return {}; } };
 
   if (p === '/auth' && req.method === 'POST') {
@@ -164,7 +260,11 @@ async function notes(req, env, out) {
       if (await pinHash(pin, u.salt) !== u.pin) return out({ error: 'PIN이 맞지 않아요.' }, 401);
     }
     const tok = hex(crypto.getRandomValues(new Uint8Array(32)));
-    await env.DB.prepare('INSERT INTO sessions (token, sid, created, last) VALUES (?, ?, ?, ?)').bind(await sha('tok:' + tok), sh, now, now).run();
+    await env.DB.batch([
+      env.DB.prepare('INSERT INTO sessions (token, sid, created, last) VALUES (?, ?, ?, ?)').bind(await sha('tok:' + tok), sh, now, now),
+      env.DB.prepare('INSERT OR IGNORE INTO daily (day, sid) VALUES (?, ?)').bind(kday(now), sh),
+    ]);
+    await track(env, created ? 'signup' : 'login');
     return out({ token: tok, created });
   }
 
@@ -184,8 +284,11 @@ async function notes(req, env, out) {
     const s = JSON.stringify(b.data);
     if (s.length > MAX) return out({ error: '기록이 너무 커요.' }, 413);
     const now = Date.now();
-    await env.DB.prepare('INSERT INTO notes (sid, slug, data, updated) VALUES (?, ?, ?, ?) ON CONFLICT(sid, slug) DO UPDATE SET data = excluded.data, updated = excluded.updated')
-      .bind(me.sid, slug, s, now).run();
+    await env.DB.batch([
+      env.DB.prepare('INSERT INTO notes (sid, slug, data, updated) VALUES (?, ?, ?, ?) ON CONFLICT(sid, slug) DO UPDATE SET data = excluded.data, updated = excluded.updated').bind(me.sid, slug, s, now),
+      putSum(env.DB, me.sid, slug, b.data, now),
+    ]);
+    await track(env, 'sync', slug);
     return out({ updated: now });
   }
   if (p === '/logout' && req.method === 'POST') {
@@ -355,7 +458,7 @@ const PROVIDERS = [
 ];
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ec) {
     const origin = req.headers.get('origin') || '';
     const allow = (env.ALLOW_ORIGIN || '').split(',').map(s => s.trim()).filter(Boolean);
     const ok = !allow.length || allow.includes(origin);
@@ -387,6 +490,7 @@ export default {
     let hits, meta;
     try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1, extra })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
+    if (ec && ec.waitUntil) ec.waitUntil(track(env, 'ask', slug));  // 홍렌AI 질문 수(통계 페이지)
     const name = b.name ? String(b.name).slice(0, 20) : slug;
     if (!hits.length) return out({ answer: '학습부에서 관련 구절을 찾지 못했어요. 다른 낱말로 물어봐 주세요.', provider: null, hits: [] });
     const sys = SYS(name);
