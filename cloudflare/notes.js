@@ -107,6 +107,11 @@ async function stats(req, env, out) {
     db.prepare('SELECT kind, slug, SUM(n) total, SUM(CASE WHEN day >= ? THEN n ELSE 0 END) d7 FROM events GROUP BY kind, slug').bind(day(6)),
     db.prepare('SELECT day, kind, SUM(n) n FROM events WHERE day >= ? GROUP BY day, kind').bind(day(29)),
     db.prepare('SELECT COUNT(*) n FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL'),
+    // 계정 리스트(가입 순). 해시는 내보내지 않고 순번만 붙인다
+    db.prepare(`SELECT u.created, (SELECT MAX(last) FROM sessions s WHERE s.sid = u.sid) last, (SELECT MAX(day) FROM daily d WHERE d.sid = u.sid) lday,
+      (SELECT COUNT(*) FROM daily d WHERE d.sid = u.sid AND d.day >= ?) d30, (SELECT MAX(updated) FROM notes n WHERE n.sid = u.sid) nupd,
+      group_concat(m.slug) slugs, SUM(m.solved) solved, SUM(m.uniq) uniq, SUM(m.correct) correct, SUM(m.wrong) wrong, SUM(m.bm) bm, SUM(m.memo) memo, SUM(m.self) self, SUM(m.mock) mock
+      FROM users u LEFT JOIN nsum m ON m.sid = u.sid GROUP BY u.sid ORDER BY u.created`).bind(day(29)),
   ]);
   const rows = i => r[i].results, one = i => (r[i].results[0] || {});
   return out({
@@ -115,6 +120,9 @@ async function stats(req, env, out) {
     active: { d1: one(1).n || 0, d7: one(2).n || 0, d30: one(3).n || 0 },
     daily: rows(4), subjects: rows(5), features: one(6), perUser: rows(7).map(x => ({ s: x.s || 0, subj: x.subj })),
     events: rows(8), eventsDaily: rows(9), pending: one(10).n || 0,
+    accounts: rows(11).map((x, i) => ({ no: i + 1, created: x.created || 0, last: Math.max(x.last || 0, x.nupd || 0, x.lday ? Date.parse(x.lday + 'T00:00:00+09:00') : 0),
+      d30: x.d30 || 0, slugs: x.slugs ? x.slugs.split(',') : [], solved: x.solved || 0, uniq: x.uniq || 0, correct: x.correct || 0,
+      wrong: x.wrong || 0, bm: x.bm || 0, memo: x.memo || 0, self: x.self || 0, mock: x.mock || 0 })),
     visits: await goat(env),
   });
 }

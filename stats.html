@@ -53,6 +53,9 @@ details.how{border:1px solid var(--line);border-radius:16px;padding:16px 22px;fo
 table.t{width:100%;border-collapse:collapse;font-size:13px}table.t th,table.t td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}table.t th:first-child,table.t td:first-child{text-align:left}
 table.t th{color:var(--mute);font-weight:600;font-size:12px}.tw{overflow-x:auto}
 #tip{position:fixed;pointer-events:none;background:var(--dark);color:#fff;font-size:12px;padding:5px 8px;border-radius:6px;display:none;z-index:9;white-space:nowrap}
+.acc summary{cursor:pointer;font-size:16px;font-weight:700;color:var(--ink);list-style-position:outside}.acc summary span{font-weight:400;font-size:13px;color:var(--mute);margin-left:6px}.acc[open] summary{margin-bottom:10px}
+.acc .ctl{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mute);margin-bottom:8px;flex-wrap:wrap}.acc select{font:inherit;padding:4px 6px;border:1px solid var(--line2);border-radius:6px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--line2);margin-right:6px;vertical-align:1px}.dot.on{background:var(--pri)}
 #keyf{display:flex;gap:8px;max-width:420px}#keyf input{flex:1;padding:9px 10px;border:1px solid var(--line2);border-radius:8px;font:inherit}#keyf button{padding:9px 14px;border:0;border-radius:8px;background:var(--pri);color:#fff;font:inherit;cursor:pointer}
 .err{color:#B42318;font-size:13px}.muted{color:var(--mute);font-size:13px}
 .top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}.top a,.top button{font-size:12.5px;color:var(--pri);background:none;border:0;cursor:pointer;padding:0;text-decoration:underline}
@@ -147,7 +150,24 @@ ${S.map(x=>`<tr><td>${esc(NAME[x.slug]||x.slug)}</td><td>${fmt(x.users)}</td><td
  <div class="card"><h2>계정별 누적 풀이량 분포</h2>${hbars(dist)}<p class="note">계정을 구분하는 값은 받지 않고 몇 명이 어느 구간인지만 보여요.</p></div>
  ${V.error?'':`<div class="card"><h2>많이 본 페이지 · 30일</h2>${visitPaths.length?hbars(visitPaths):'<p class="muted">기록 없음</p>'}
   ${(V.sizes||[]).length?`<p class="note">화면 크기: ${(V.sizes||[]).map(x=>esc(x.name||'알 수 없음')+' '+fmt(x.n)).join(' · ')}</p>`:''}</div>`}
-</section>`}
+</section>
+<details class="card acc" id="acc"><summary>계정 리스트 <span>${fmt(j.accounts?.length||0)}개 · 가입 순 번호</span></summary>
+ <div class="ctl">정렬 <select id="accsort"><option value="last">최근 사용 순</option><option value="no">가입 순</option><option value="solved">풀이 많은 순</option><option value="d30">30일 사용일 순</option></select>
+  <span><i class="dot on"></i>최근 7일 안에 사용</span></div>
+ <div class="tw" id="acct"></div>
+ <p class="note">학번은 서버에 원문이 없어 번호로만 보여요. 번호는 가입 순서라 새 계정이 생겨도 바뀌지 않아요. 최근 사용은 로그인·동기화 기준이에요.</p>
+</details>`;
+ accTable(j)}
+function accTable(j){const A=(j.accounts||[]).slice(),k=$('#accsort')?.value||'last';
+ A.sort((a,b)=>k==='no'?a.no-b.no:(b[k]||0)-(a[k]||0)||a.no-b.no);
+ const d=t=>t?new Date(t).toLocaleDateString('ko-KR',{year:'2-digit',month:'numeric',day:'numeric'}):'-';
+ const ago=t=>{if(!t)return '-';const n=Math.floor((j.at-t)/864e5);return n<=0?'오늘':n===1?'어제':n+'일 전'};
+ $('#acct').innerHTML=`<table class="t"><thead><tr><th>계정</th><th>가입</th><th>최근 사용</th><th>30일 사용일</th><th>과목</th><th>푼 횟수</th><th>정답률</th><th>오답</th><th>북마크</th><th>메모</th><th>시험</th></tr></thead><tbody>
+ ${A.map(a=>`<tr><td><i class="dot${a.last&&j.at-a.last<7*864e5?' on':''}"></i>계정 ${a.no}</td><td>${d(a.created)}</td><td>${ago(a.last)}</td><td>${fmt(a.d30)}일</td>
+  <td style="text-align:left;white-space:normal">${a.slugs.map(s=>esc(NAME[s]||s)).join(', ')||'<span class="muted">기록 없음</span>'}</td><td>${fmt(a.solved)}</td><td>${a.solved?Math.round(a.correct/a.solved*100)+'%':'-'}</td>
+  <td>${fmt(a.wrong)}</td><td>${fmt(a.bm)}</td><td>${fmt(a.memo)}</td><td>${fmt(a.self+a.mock)}${a.mock?` <span class="muted">(모의 ${fmt(a.mock)})</span>`:''}</td></tr>`).join('')||'<tr><td colspan="11" class="muted">계정이 없어요.</td></tr>'}
+ </tbody></table>`;
+ $('#accsort').onchange=()=>accTable(j)}
 $('#keyf').onsubmit=e=>{e.preventDefault();const v=$('#key').value.trim();if(!v)return;$('#gerr').textContent='';ls.set(v);$('#key').value='';load()};
 $('#re').onclick=load;$('#lo').onclick=()=>{ls.set(null);load()};
 load();
