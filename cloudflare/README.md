@@ -52,3 +52,9 @@ npx wrangler deploy
 - 준비: Cloudflare → Storage & Databases → D1 → Create (이름 `med-quiz-notes`) → Database ID를 `wrangler.toml`의 `[[d1_databases]]`에 적어 main에 올리면 자동 배포. 표는 첫 요청 때 자동 생성.
 - 저장 내용: 학번 SHA-256 해시, PIN PBKDF2 해시(사용자별 salt), 로그인 토큰 해시, 과목별 마이노트 JSON.
 - PIN 초기화: D1 콘솔에서 해당 사용자 행 삭제(학번 해시는 `SHA-256("mq-sid:" + 학번 + ":")`).
+
+## 제작자 이용 통계 (stats.html)
+- 주소: `https://a6442337-crypto.github.io/med-quiz/stats.html#k=<STATS_KEY>` — 한 번 열면 그 브라우저가 키를 기억하고 주소에서 키를 지운다. 어디에도 링크하지 않는다.
+- Worker 비밀값 `STATS_KEY`: 아무도 못 맞힐 긴 무작위 문자열(Settings → Variables and Secrets → Add → Secret).
+- 방문 수(선택): GoatCounter(chase785) → Settings → API → New token, 권한은 통계 읽기만 → Worker 비밀값 `GC_TOKEN`. `GC_SITE`는 wrangler.toml에 있음. 없으면 그 칸만 빠지고 나머지는 보인다.
+- D1 표 `nsum`·`daily`·`events`는 첫 요청 때 자동 생성. 기능 횟수·날짜별 활동은 이 기능을 배포한 뒤부터 쌓이고, 과목별 기록 요약은 예전 동기화분도 통계 페이지를 열 때마다 조금씩 채워진다.

@@ -4,7 +4,7 @@
 // 비밀값(wrangler secret put): GEMINI_KEY (필수), GROQ_KEY · OPENROUTER_KEY (선택, 예비)
 // 배포 방법은 cloudflare/README.md
 import { search } from '../src/ask-core.js';
-import { notes } from './notes.js';
+import { notes, track } from './notes.js';
 
 const LIMIT = { win: 10 * 60e3, n: 15, day: 80 };   // IP당 10분 15회 · 하루 80회 (Worker 인스턴스별, 최선 노력)
 const seen = new Map();
@@ -156,7 +156,7 @@ const PROVIDERS = [
 ];
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ec) {
     const origin = req.headers.get('origin') || '';
     const allow = (env.ALLOW_ORIGIN || '').split(',').map(s => s.trim()).filter(Boolean);
     const ok = !allow.length || allow.includes(origin);
@@ -188,6 +188,7 @@ export default {
     let hits, meta;
     try { ({ hits, meta } = await search(await getter(env, slug), sq, { k: 10, lecs, span: 1, extra })); }
     catch (e) { return out({ error: String(e.message || e) }, 502); }
+    if (ec && ec.waitUntil) ec.waitUntil(track(env, 'ask', slug));  // 홍렌AI 질문 수(통계 페이지)
     const name = b.name ? String(b.name).slice(0, 20) : slug;
     if (!hits.length) return out({ answer: '학습부에서 관련 구절을 찾지 못했어요. 다른 낱말로 물어봐 주세요.', provider: null, hits: [] });
     const sys = SYS(name);

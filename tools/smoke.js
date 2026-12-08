@@ -21,6 +21,14 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  {const q=JSON.parse(fs.readFileSync(path.join(root,slugs[0],'qbank.json')));await pg.evaluate(([s,id])=>{localStorage.setItem(s+'_bm',JSON.stringify([id]))},[slugs[0].replace(/\/$/,''),q[0].id]);
   await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');{const c=await clsClash(pg);if(c.length)errs.push('note.html 클래스 충돌 '+c)}
   await pg.goto(`http://localhost:${port}/guide.html`);if(!(await pg.$('article.how h3')))errs.push('사이트 안내 페이지 없음');
+ /* 제작자 통계 페이지: 가짜 Worker 응답으로 그려지는지(키는 주소 #k=로 받아 저장 후 주소에서 지움) */
+  {const fake={at:Date.now(),today:new Date(Date.now()+9*36e5).toISOString().slice(0,10),signups:[1,Date.now()],active:{d1:1,d7:2,d30:2},daily:[],subjects:[{slug:slugs[0].replace(/\/$/,''),users:1,solved:4,uniq:2,correct:2,wrong:1,bm:1,memo:1,self:1,mock:0,u_solved:1,u_wrong:1,u_bm:1,u_memo:1,u_self:1,u_mock:0}],
+    features:{users:1,u_solved:1,u_wrong:1,u_bm:1,u_memo:1,u_self:1,u_mock:0},perUser:[{s:4,subj:1}],events:[{kind:'ask',slug:slugs[0].replace(/\/$/,''),total:3,d7:3}],eventsDaily:[],pending:0,visits:{total:9,days:[],paths:[{path:'/med-quiz/',n:9}],sizes:[]}};
+   let auth=null;await pg.route(/\/stats$/,r=>{auth=r.request().headers().authorization;r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify(fake)})});
+   await pg.goto(`http://localhost:${port}/stats.html#k=smoke`);const ok=await pg.waitForSelector('.kpi',{timeout:8000}).catch(()=>null);
+   const clean=!(await pg.evaluate(()=>location.hash));console.log('통계 페이지',ok&&auth==='Bearer smoke'&&clean?'OK':'실패');if(!(ok&&auth==='Bearer smoke'&&clean))errs.push('통계 페이지 실패');
+   await pg.unroute(/\/stats$/);await pg.evaluate(()=>localStorage.clear())}
+
   await pg.evaluate(()=>localStorage.clear());await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj')}
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');

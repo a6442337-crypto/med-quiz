@@ -5,10 +5,12 @@ compatibility_date = "2025-06-01"
 [vars]
 SITE = "https://a6442337-crypto.github.io/med-quiz"
 ALLOW_ORIGIN = "https://a6442337-crypto.github.io"
+GC_SITE = "https://chase785.goatcounter.com"  # 통계 페이지의 방문 수(GoatCounter API, 토큰은 비밀값 GC_TOKEN)
 # 모델은 비워 두면 Worker가 고른다(기본 이름이 없어졌으면 제공사 모델 목록에서 자동 선택).
 # 특정 모델로 고정하고 싶을 때만 적는다: GEMINI_MODEL · GROQ_MODEL · OPENROUTER_MODEL
 
 # 비밀값은 여기 적지 말고: npx wrangler secret put GEMINI_KEY  (GROQ_KEY · OPENROUTER_KEY 도 같은 방법, 선택)
+# 제작자 통계 페이지(stats.html): STATS_KEY(통계 링크 키), GC_TOKEN(GoatCounter API 키, 선택)
 
 # 마이노트 계정 동기화 저장소 (cloudflare/notes.js). 표는 첫 요청 때 자동 생성.
 [[d1_databases]]

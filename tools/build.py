@@ -223,6 +223,8 @@ def build_home():
         h = header.replace(f'<a href="{href}">', f'<a href="{href}" class="on">')
         (R / name).write_text((R / 'src' / name).read_text().replace('__STYLE__', style).replace('__HEADER__', h)
                               .replace('__DATA__', data).replace('__SYNCV__', sv))
+    # 제작자 전용 이용 통계(어디에도 링크하지 않음, Worker /stats + 비밀 키)
+    (R / 'stats.html').write_text((R / 'src/stats.html').read_text().replace('__STYLE__', style).replace('__DATA__', data))
 
 
 def ask_ver():
@@ -241,7 +243,7 @@ def build_ask_assets():
     (R / 'assets/ask.js').write_text((R / 'src/ask.js').read_text().replace("from './ask-core.js'", f"from './ask-core.js?v={ask_ver()}'"))
     w = (R / 'cloudflare/ask-worker.js').read_text()
     w = w.replace("import { search } from '../src/ask-core.js';", '// ── src/ask-core.js (build.py가 붙여 넣음) ──\n' + core.replace('export ', '') + '// ── 끝 ──')
-    w = w.replace("import { notes } from './notes.js';", '// ── cloudflare/notes.js (build.py가 붙여 넣음) ──\n' + (R / 'cloudflare/notes.js').read_text().replace('export async function', 'async function') + '// ── 끝 ──')
+    w = w.replace("import { notes, track } from './notes.js';", '// ── cloudflare/notes.js (build.py가 붙여 넣음) ──\n' + (R / 'cloudflare/notes.js').read_text().replace('export async function', 'async function') + '// ── 끝 ──')
     (R / 'cloudflare/ask-worker.bundle.js').write_text('// 자동 생성(tools/build.py) — 대시보드에 붙여 넣는 한 파일 버전. 고칠 때는 ask-worker.js·src/ask-core.js를 고친다.\n' + w)
 
 
