@@ -148,7 +148,9 @@
         go.disabled = false;
         if (r.status === 404 && r.j.need_create) {
           nw.hidden = false; go.textContent = '계정 만들기';
-          err.textContent = '처음 로그인하는 학번이에요. PIN을 한 번 더 입력하면 이 PIN으로 계정을 만들어요.';
+          if (r.j.reset) go.textContent = '새 PIN으로 바꾸기';
+          err.textContent = r.j.reset ? 'PIN이 초기화된 계정이에요. 방금 넣은 PIN을 한 번 더 입력하면 새 PIN이 돼요(기록은 그대로예요).'
+            : '처음 로그인하는 학번이에요. PIN을 한 번 더 입력하면 이 PIN으로 계정을 만들어요.';
           m.querySelector('#ac-pin2').focus(); return;
         }
         if (!r.ok) { err.textContent = r.j.error || '로그인하지 못했어요.'; return; }
