@@ -101,6 +101,7 @@ async function search(get, q, { k = 6, lecs = [], span = 0, extra = '' } = {}) {
 //   PUT  /notes  {slug, data}         → {updated}
 //   POST /logout                      → {ok}
 //   POST /pin    {pin, newPin}        → {ok}
+//   POST /admin/reset {h}             → 제작자용 PIN 초기화(같은 STATS_KEY). 기록은 남기고 PIN·로그인만 지움
 //   GET  /stats                       → 제작자용 이용 통계 (Authorization: Bearer <STATS_KEY>, 비밀값). 계정을 구분하는 값은 내보내지 않음
 // 저장: 학번은 SHA-256 해시(원문 저장 안 함), PIN은 사용자별 salt + PBKDF2, 토큰은 해시만 저장. PIN 실패 잠금은 두지 않음(사용자 결정, 2026-12-02).
 // 표는 처음 요청 때 자동으로 만든다(콘솔 작업 불필요).
@@ -181,10 +182,15 @@ async function goat(env) {
   } catch (e) { return { error: String(e.message || e) }; }
 }
 
-async function stats(req, env, out) {
+async function ownerCheck(req, env, out) {
   const key = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '').trim();
   if (!env.STATS_KEY) return out({ error: 'Worker에 STATS_KEY 비밀값이 아직 없어요.' }, 503);
   if (!key || await sha('st:' + key) !== await sha('st:' + env.STATS_KEY)) return out({ error: '통계 키가 맞지 않아요.' }, 401);
+  return null;
+}
+
+async function stats(req, env, out) {
+  const bad = await ownerCheck(req, env, out); if (bad) return bad;
   const db = env.DB;
   // 예전 기록(요약 표가 생기기 전 동기화분)을 조금씩 채운다 — 무료 플랜 CPU 한도 때문에 한 번에 8개
   const todo = (await db.prepare('SELECT n.sid, n.slug, n.data, n.updated FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL LIMIT 8').all()).results;
@@ -205,7 +211,7 @@ async function stats(req, env, out) {
     db.prepare('SELECT day, kind, SUM(n) n FROM events WHERE day >= ? GROUP BY day, kind').bind(day(29)),
     db.prepare('SELECT COUNT(*) n FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL'),
     // 계정 리스트(가입 순). 해시는 내보내지 않고 순번만 붙인다
-    db.prepare(`SELECT u.created, (SELECT MAX(last) FROM sessions s WHERE s.sid = u.sid) last, (SELECT MAX(day) FROM daily d WHERE d.sid = u.sid) lday,
+    db.prepare(`SELECT u.sid h, (u.pin = '') reset, u.created, (SELECT MAX(last) FROM sessions s WHERE s.sid = u.sid) last, (SELECT MAX(day) FROM daily d WHERE d.sid = u.sid) lday,
       (SELECT COUNT(*) FROM daily d WHERE d.sid = u.sid AND d.day >= ?) d30, (SELECT MAX(updated) FROM notes n WHERE n.sid = u.sid) nupd,
       group_concat(m.slug) slugs, SUM(m.solved) solved, SUM(m.uniq) uniq, SUM(m.correct) correct, SUM(m.wrong) wrong, SUM(m.bm) bm, SUM(m.memo) memo, SUM(m.self) self, SUM(m.mock) mock
       FROM users u LEFT JOIN nsum m ON m.sid = u.sid GROUP BY u.sid ORDER BY u.created`).bind(day(29)),
@@ -217,7 +223,8 @@ async function stats(req, env, out) {
     active: { d1: one(1).n || 0, d7: one(2).n || 0, d30: one(3).n || 0 },
     daily: rows(4), subjects: rows(5), features: one(6), perUser: rows(7).map(x => ({ s: x.s || 0, subj: x.subj })),
     events: rows(8), eventsDaily: rows(9), pending: one(10).n || 0,
-    accounts: rows(11).map((x, i) => ({ no: i + 1, created: x.created || 0, last: Math.max(x.last || 0, x.nupd || 0, x.lday ? Date.parse(x.lday + 'T00:00:00+09:00') : 0),
+    pepper: !!env.SID_PEPPER,
+    accounts: rows(11).map((x, i) => ({ no: i + 1, h: x.h, reset: !!x.reset, created: x.created || 0, last: Math.max(x.last || 0, x.nupd || 0, x.lday ? Date.parse(x.lday + 'T00:00:00+09:00') : 0),
       d30: x.d30 || 0, slugs: x.slugs ? x.slugs.split(',') : [], solved: x.solved || 0, uniq: x.uniq || 0, correct: x.correct || 0,
       wrong: x.wrong || 0, bm: x.bm || 0, memo: x.memo || 0, self: x.self || 0, mock: x.mock || 0 })),
     visits: await goat(env),
@@ -244,11 +251,23 @@ async function who(req, env) {
 // 반환값이 null이면 이 모듈이 다루지 않는 경로
 async function notes(req, env, out) {
   const url = new URL(req.url), p = url.pathname;
-  if (!['/auth', '/notes', '/logout', '/pin', '/stats'].includes(p)) return null;
+  if (!['/auth', '/notes', '/logout', '/pin', '/stats', '/admin/reset'].includes(p)) return null;
   if (!env.DB) return out({ error: '계정 동기화 준비 중이에요(서버에 저장소가 아직 연결되지 않음).' }, 503);
   await init(env.DB);
   if (p === '/stats') return req.method === 'GET' ? stats(req, env, out) : out({ error: 'GET만 받아요' }, 405);
   const body = async () => { try { return await req.json(); } catch { return {}; } };
+  if (p === '/admin/reset') {
+    if (req.method !== 'POST') return out({ error: 'POST만 받아요' }, 405);
+    const bad = await ownerCheck(req, env, out); if (bad) return bad;
+    const h = String((await body()).h || '');
+    if (!/^[0-9a-f]{64}$/.test(h)) return out({ error: '잘못된 계정' }, 400);
+    const r = await env.DB.batch([
+      env.DB.prepare("UPDATE users SET pin = '', salt = '' WHERE sid = ?").bind(h),
+      env.DB.prepare('DELETE FROM sessions WHERE sid = ?').bind(h),
+    ]);
+    if (!r[0].meta || !r[0].meta.changes) return out({ error: '그 학번으로 만든 계정이 없어요.' }, 404);
+    return out({ ok: true });
+  }
 
   if (p === '/auth' && req.method === 'POST') {
     const b = await body();
@@ -264,6 +283,10 @@ async function notes(req, env, out) {
       const salt = hex(crypto.getRandomValues(new Uint8Array(16)));
       await env.DB.prepare('INSERT INTO users (sid, salt, pin, created) VALUES (?, ?, ?, ?)').bind(sh, salt, await pinHash(pin, salt), now).run();
       created = true;
+    } else if (!u.pin) {  // 제작자가 PIN을 초기화한 계정: 새 PIN을 정하면 기록은 그대로 이어짐
+      if (!b.create) return out({ need_create: true, reset: true }, 404);
+      const salt = hex(crypto.getRandomValues(new Uint8Array(16)));
+      await env.DB.prepare('UPDATE users SET salt = ?, pin = ? WHERE sid = ?').bind(salt, await pinHash(pin, salt), sh).run();
     } else {
       if (await pinHash(pin, u.salt) !== u.pin) return out({ error: 'PIN이 맞지 않아요.' }, 401);
     }
