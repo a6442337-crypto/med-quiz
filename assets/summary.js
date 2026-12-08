@@ -11,6 +11,8 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #smv figure h3{font-size:14px;margin:0 0 6px}
 #smv .pdl{margin:8px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 #smv .pdl a{font-size:12.5px;font-weight:700;color:#fff;background:#3B6FE0;border-radius:8px;padding:5px 11px;text-decoration:none}
+#smv .pdl a.ext{background:#0f1719;color:#fff}
+#smv .pdl a.ext::after{content:" ↗"}
 #smv .pdl small{color:var(--mute);font-size:12px}
 #smv .alldl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
 #smv .alldl a{font-size:13.5px;font-weight:700;color:#fff;background:var(--pri);border-radius:9px;padding:7px 14px;text-decoration:none}
@@ -137,7 +139,9 @@ const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
 const MG=S.merged||{},nAll=profs.reduce((a,p)=>a+byP[p].items.filter(x=>x.pdf).length,0)+(S.total||[]).filter(x=>x.pdf).length;
 const fn=s=>`${M.name} 요약자료${s?' - '+s:''}.pdf`;
 const allDl=MG.all?`<div class="alldl"><a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a><small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small></div>`:'';
-const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length;return f?`<div class="pdl"><a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a><small>정리표 ${n}개${n>1?' · 한 파일':''}</small></div>`:''};
+/* 교수님별 바깥 링크(summary.json profs[].links: [{label,url}]) — PDF 받기 버튼 바로 오른쪽, 새 탭 */
+const profLinks=p=>(byP[p].links||[]).filter(l=>/^https:\/\//.test(l.url||'')).map(l=>`<a class="ext" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||'열기')}</a>`).join('');
+const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length,lk=profLinks(p);return f||lk?`<div class="pdl">${f?`<a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a>`:''}${lk}${f?`<small>정리표 ${n}개${n>1?' · 한 파일':''}</small>`:''}</div>`:''};
 root.innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
 ${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
