@@ -3,6 +3,7 @@
 // 여러 개: node tools/summary_render.js <slug> name1 name2 …
 const {chromium} = require('playwright');
 const fs = require('fs'), path = require('path');
+const {execFileSync} = require('child_process');
 const R = path.resolve(__dirname, '..');
 const css = fs.readFileSync(path.join(R, 'src/summary.js'), 'utf8')
   .split('\n').filter(l => l.startsWith(':is(#smv,#zv)')).map(l => l.replace(/:is\(#smv,#zv\) /g, '')).join('\n');
@@ -30,10 +31,28 @@ ${css}
     fs.writeFileSync(tmp, html);
     await pg.setViewportSize({width: 1272, height: 900});
     await pg.goto('file://' + tmp, {waitUntil: 'load'});
+    // loading="lazy" 그림은 화면 밖이면 안 불러오므로 모두 즉시 불러오고 다 뜰 때까지 기다린다
+    await pg.evaluate(() => Promise.all([...document.images].map(i => { i.loading = 'eager'; return i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }); })));
     await pg.waitForTimeout(150);
     const h = await pg.evaluate(() => document.querySelector('.wrap').getBoundingClientRect().height);
     const outd = path.join(R, slug, 'summary'); fs.mkdirSync(outd, {recursive: true});
-    await pg.screenshot({path: path.join(outd, n + '.jpg'), type: 'jpeg', quality: 82, fullPage: true, clip: {x: 0, y: 0, width: 1272, height: Math.ceil(h) + 4}});
+    // JPEG: 크롬은 아주 긴 화면을 한 번에 찍으면 아래가 비므로(타일 한도) 높이 SEG씩 나눠 찍고 Pillow로 잇는다
+    const H = Math.ceil(h) + 4, SEG = 1500, parts = [];
+    for (let y = 0; y < H; y += SEG) {
+      const f = path.join('/tmp', `sm-${slug}-${n}-${parts.length}.png`);
+      await pg.screenshot({path: f, type: 'png', fullPage: true, clip: {x: 0, y, width: 1272, height: Math.min(SEG, H - y)}});
+      parts.push(f);
+    }
+    execFileSync('python3', ['-c', `import sys
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+ims = [Image.open(f).convert('RGB') for f in sys.argv[2:]]
+out = Image.new('RGB', (ims[0].width, sum(i.height for i in ims)), 'white')
+y = 0
+for i in ims:
+    out.paste(i, (0, y)); y += i.height
+out.save(sys.argv[1], 'JPEG', quality=82)`, path.join(outd, n + '.jpg'), ...parts]);
+    parts.forEach(f => fs.unlinkSync(f));
     // PDF: A4 가로(297×210mm = 1123×794px), 폭에 맞춰 줄이고 길면 여러 장
     const scale = Math.min(1, 1123 / 1272);
     await pg.pdf({path: path.join(outd, n + '.pdf'), width: '297mm', height: '210mm', scale, printBackground: true, margin: {top: '0', bottom: '0', left: '0', right: '0'}});
