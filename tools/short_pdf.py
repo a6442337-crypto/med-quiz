@@ -49,7 +49,7 @@ def render(slug):
     cfg = json.loads((R / 'data' / slug / 'extra_short.json').read_text())
     meta, qs = load_subject(slug)
     by_id = {x['id']: x for x in qs}
-    items = [x for x in qs if (not x.get('v') and x.get('t') == 's') or x.get('pred')]
+    items = [x for x in qs if (not x.get('v') and x.get('t') == 's') or (x.get('pred') and x.get('t') == 's')]
     sec_of = {i: s for s, i in cfg['order']}
     order = [i for _, i in cfg['order'] if i in by_id]
     for x in items:  # 순서 목록에 없는 새 문항

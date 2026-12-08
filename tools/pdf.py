@@ -25,7 +25,7 @@ def q_html(n, x, by_id):
     tags = ''
     if x.get('v'):
         b = by_id.get(x.get('base'))
-        tags += '<span class="tag v">예상 주관식</span>' if x.get('pred') else f'<span class="tag v">변형 · {LV.get(x.get("lv"), "")}</span>'
+        tags += f'<span class="tag v">{"예상 주관식" if x.get("t") == "s" else "예상 문제"}</span>' if x.get('pred') else f'<span class="tag v">변형 · {LV.get(x.get("lv"), "")}</span>'
         if b:
             tags += '<span class="tag o">원본 ' + ', '.join(f'20{k[:2]} #{k[3:].replace("-1", "")}' for k in b['keys']) + '</span>'
     else:
@@ -57,7 +57,7 @@ def q_html(n, x, by_id):
         extra += '<div class="src">강의 자료에 근거가 없어 교과서·진료지침으로 확인함</div>'
     elif x.get('vb'):
         extra += '<div class="src">검안으로 검증됨</div>'
-    if x.get('N') and (not x.get('v') or (x.get('pred') and not x['N'].startswith('주관식 예상'))):
+    if x.get('N') and (not x.get('v') or (x.get('pred') and not x['N'].startswith(('주관식 예상', '예상 ·')))):
         extra += f'<div class="note">※ {e(x["N"])}</div>'
     if x.get('v') and x.get('vn'):
         extra += f'<div class="lv">변형 내용: {e(x["vn"])}</div>'
