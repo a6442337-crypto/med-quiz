@@ -11,6 +11,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R, load_config, jload
 import mock as mockplan
 import ask_index
+import concepts as cpt
 import style as ptag
 
 GEN_STUB = '/* 이 과목은 자동 생성 문항이 없습니다 */'
@@ -163,8 +164,11 @@ def build_subject(slug):
     trends = json.loads(tr.read_text()) if tr.exists() else None
     mock = mockplan.plan(slug, meta, qs)  # meta.mock이 있으면 모의시험 출제 계획(tools/mock.py)
     na = ask_index.build(slug)  # 학습부 Q&A 색인(data/<slug>/ask/ → <slug>/ask/), 없으면 None
+    cver = cpt.build(slug)  # 문항별 관련 개념(data/<slug>/concepts.json → <slug>/concepts.json), 없으면 None
+    if not cver and (R / slug / 'concepts.json').exists():
+        (R / slug / 'concepts.json').unlink()
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes()).hexdigest()[:8] if summary else None, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes()).hexdigest()[:8] if summary else None, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))

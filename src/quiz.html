@@ -100,6 +100,24 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .stat{display:flex;gap:10px 26px;flex-wrap:wrap;background:var(--soft);border-left:3px solid var(--pri);border-radius:6px;padding:12px 16px;font-size:13.5px;color:var(--sub)}.ex.wrong .stat{border-color:var(--bad)}
 .ex h3{margin:4px 0 0;font-size:15px;font-weight:800}.ex .et{font-size:15px;line-height:1.8;color:var(--ink2)}
 .ex .src{font-size:12.5px;color:var(--mute)}.ex .note{font-size:13px;color:var(--bad-ink)}.ex .lv{font-size:12.5px;color:var(--var)}
+/* 관련 개념(해설 아래): 요약표 행 발췌 + 보충 정리 — <slug>/concepts.json을 해설을 열 때 불러옴 */
+.cpt{border:1px solid var(--line);border-radius:12px;background:var(--soft);overflow:hidden}
+.cpt>summary{cursor:pointer;list-style:none;padding:11px 14px;font-size:14.5px;font-weight:800;display:flex;align-items:center;gap:8px;color:var(--ink)}
+.cpt>summary::-webkit-details-marker{display:none}.cpt>summary small{font-weight:500;color:var(--mute);font-size:12px}
+.cpt>summary::after{content:'';margin-left:auto;width:7px;height:7px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .15s;flex:none}
+.cpt[open]>summary::after{transform:rotate(-135deg)}
+.cpt .cr{background:#fff;border-top:1px solid var(--line);padding:12px 14px}
+.cpt .cm{font-size:12px;color:var(--mute);margin-bottom:3px}.cpt .ck{font-size:15px;font-weight:800;color:var(--ink)}.cpt .ck small{font-weight:500;color:var(--mute);font-size:12px;margin-left:6px}
+.cpt dl{display:grid;grid-template-columns:minmax(64px,max-content) minmax(0,1fr);gap:7px 12px;margin:9px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink2)}
+.cpt dt{color:var(--mute);font-weight:700;font-size:12.5px;padding-top:1px}.cpt dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.cpt dd small{color:var(--mute);font-size:12px}.cpt dd{display:flow-root}
+.cpt dd figure{float:right;display:block;width:34%;max-width:200px;margin:2px 0 6px 12px;padding:0;border:0;gap:0}.cpt dd figure img{display:block;width:100%;height:auto;max-height:none;border-radius:6px;margin:0;border:1px solid var(--line)}.cpt dd figcaption{font-size:11px;color:var(--mute);margin-top:2px;line-height:1.4}
+.cpt .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:#c4161c;border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
+.cpt .nt ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.7;color:var(--ink2)}.cpt .nt li{margin:2px 0}
+.cpt .ft{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 14px;border-top:1px solid var(--line);background:#fff}
+.cpt .ft button{font-size:13px;font-weight:600;color:var(--pri);background:var(--pri-bg);border:0;border-radius:8px;padding:7px 12px}
+.cpt .ld{padding:12px 14px;font-size:13px;color:var(--mute);background:#fff;border-top:1px solid var(--line)}
+@media(max-width:600px){.cpt dl{grid-template-columns:minmax(0,1fr);gap:2px}.cpt dt{padding-top:6px}.cpt dd figure{width:42%}}
 .rel{display:flex;gap:8px;flex-wrap:wrap}.rel a,.rel button{font-size:13.5px;font-weight:600;color:var(--pri);background:var(--pri-bg);border:0;border-radius:8px;padding:7px 12px}
 .ans{font-weight:800;color:var(--pri)}
 .sa textarea{width:100%;min-height:72px;font:inherit;font-size:15px;padding:12px;border:1px solid var(--line2);border-radius:12px}.sa textarea:focus{outline:2px solid var(--pri-line)}
@@ -355,9 +373,32 @@ function navTo(j){run.i=j;(run.exam?examShow:show)();top0()}
 function wireNav(){$('#home').onclick=()=>{if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;home()};
  const p=$('#pv'),n=$('#nx');if(p)p.onclick=()=>navTo(run.i-1);if(n)n.onclick=()=>navTo(run.i+1)}
 function exFoot(x){return `${x.N&&!x.v&&!(x.pred&&/^(주관식 예상|예상 ·)/.test(x.N))?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.v&&!x.dyn&&x.N&&!x.pred?`<div class="lv">${esc(x.N)}</div>`:''}${x.pred&&x.N&&!/^(주관식 예상|예상 ·)/.test(x.N)?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.ok===false?(x.pred?'<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>':(M.answer_basis==='교과서'?'<div class="note">※ 미검증: 복원 답을 그대로 싣지 않고 교과서·일반 의학 지식으로 다시 푼 답입니다. 26 학습부와는 아직 대조하지 않았습니다.</div>':'<div class="note">※ 미검증: 복원 해설 기준 답입니다.</div>')):''}${x.B?`<div class="src">근거: ${esc(x.B)}</div>`:''}`}
+/* 관련 개념: 요약표에서 이 문항과 같은 개념의 행 + 표에 없는 개념 보충 정리 + 같은 개념 다른 문항 */
+let cptP=null,cptIdx=null;
+const cptLoad=()=>cptP||(cptP=fetch('concepts.json?v='+D.concepts).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(C=>{cptIdx={};for(const[id,e]of Object.entries(C.q))for(const r of e.r||[])(cptIdx[r]=cptIdx[r]||[]).push(id);return C}).catch(()=>{cptP=null;return null}));
+const cptTxt=h=>{const d=document.createElement('div');d.innerHTML=h;d.querySelectorAll('small,.wtag').forEach(n=>n.remove());return d.textContent.replace(/\s+/g,' ').trim()};
+const cptSub=h=>{const d=document.createElement('div');d.innerHTML=h;const m=d.querySelector('small');return m?m.textContent.trim():''};
+function cptBox(x){return D.concepts?`<details class="cpt" id="cpt" data-id="${esc(x.id)}" ${LS.get('cptc',false)?'':'open'}><summary>관련 개념<small id="cpts"></small></summary><div class="ld">불러오는 중…</div></details>`:''}
+function cptSame(C,x){const e=C.q[x.id];if(!e)return[];const s=new Set();for(const r of e.r||[])for(const id of cptIdx[r]||[])if(id!==x.id&&byId[id]&&!byId[id].dyn)s.add(id);return[...s].map(id=>byId[id])}
+function cptBody(C,x){const e=C.q[x.id];if(!e)return null;
+ const rows=(e.r||[]).map(r=>C.rows[r]).filter(Boolean);
+ const rh=rows.map(w=>{const grp=w.c.slice(0,w.i).map(cptTxt).filter(Boolean).join(' · ');const sub=cptSub(w.c[w.i]);
+  return `<div class="cr"><div class="cm">${esc(w.p)} 교수님 정리표 · ${esc(grp||w.t.split(' — ')[0])}</div><div class="ck">${esc(w.k)}${sub?`<small>${esc(sub)}</small>`:''}</div>
+  <dl>${w.c.map((c,j)=>j>w.i&&String(c).trim()?`<dt>${esc(w.h[j]||'')}</dt><dd>${c}</dd>`:'').join('')}</dl></div>`}).join('');
+ const nl=String(e.n||'').split('\n').map(t=>t.replace(/^\s*-\s*/,'').trim()).filter(Boolean);
+ const nh=nl.length?`<div class="cr nt"><div class="cm">${rows.length?'표에 없는 내용 보충':'개념 정리'}${e.nb?` · 근거: ${esc(e.nb)}`:''}</div><ul>${nl.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:'';
+ const same=cptSame(C,x);
+ return {html:rh+nh+(same.length?`<div class="ft"><button id="cpgo">같은 개념 문제 ${same.length}개 풀기 →</button></div>`:''),n:rows.length,note:!!nl.length,same}}
+function wireCpt(x){const box=$('#cpt');if(!box)return;
+ box.ontoggle=()=>LS.set('cptc',!box.open);
+ cptLoad().then(C=>{const b=$('#cpt');if(!b||b.dataset.id!==x.id)return;
+  const r=C&&cptBody(C,x);if(!r){b.remove();return}
+  b.querySelector('.ld').outerHTML=r.html;
+  $('#cpts').textContent=[r.n?`요약자료 발췌 ${r.n}`:'',r.note?'보충 정리':'',r.same.length?`같은 개념 ${r.same.length}문항`:''].filter(Boolean).join(' · ');
+  const g=$('#cpgo');if(g)g.onclick=()=>startRun(r.same,{title:'같은 개념 문제'})})}
 function rel(x){const vs=x.v?[]:D.q.filter(v=>v.v&&v.base===x.id);
  return (vs.length||SUMM)?`<div class="rel">${SUMM?`<a href="#summary" onclick="window.__smOpen=${esc(JSON.stringify(PROF[x.ch]))}">${esc(PROF[x.ch])} 교수님 정리표 보기 →</a>`:''}${vs.length?`<button id="vgo">이 문항의 변형문제 ${vs.length}개 풀기 →</button>`:''}</div>`:''}
-function wireRel(x){const b=$('#vgo');if(b)b.onclick=()=>startRun(D.q.filter(v=>v.v&&v.base===x.id),{title:'변형문제'})}
+function wireRel(x){wireCpt(x);const b=$('#vgo');if(b)b.onclick=()=>startRun(D.q.filter(v=>v.v&&v.base===x.id),{title:'변형문제'})}
 function stat(x){const h=H(x);return `<div class="stat"><span>내 풀이 기록 <b>${h[0]}회 중 ${h[1]}회 정답</b></span>${run.sec!=null&&run.secId===x.id?`<span>이번 풀이 시간 <b>${run.sec}초</b></span>`:''}<span>${esc(VL(x))}</span></div>`}
 const nOk=()=>Object.entries(run.ans).filter(([id,v])=>right(run.q.find(q=>q.id===id),v)).length;
 const lastQ=()=>run.i+1>=run.q.length;
@@ -372,7 +413,7 @@ function show(){if(run.exam)return examShow();
  const P=run.perm[x.id],moved=P.some((v,i)=>v!==i);const sel=done?a:run.sel[x.id];const sk=run.strk[x.id]||{};const ok=a===x.a;
  app.innerHTML=`${sbar()}<article class="qv">${qhead(x)}${body(x)}
  <div role="radiogroup" aria-label="선지">${P.map((i,pos)=>{const c=done?(i===x.a?'ok':(i===a?'bad':'')):(sel===i?'sel':'');return `<div class="ch"><button class="opt ${c} ${sk[i]&&!done?'struck':''}" data-i="${i}" role="radio" aria-checked="${sel===i}" ${done?'disabled':''}><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span>${done&&moved?`<span class="orig">원래 ${CIR[i]}</span>`:''}</button><span class="ctag ${done&&i===a&&!ok?'b':''}">${done?(i===x.a?'정답':(i===a?'내 답':'')):''}</span>${done?'':`<button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 소거">소거</button>`}</div>`}).join('')}</div>
- ${done?`<div class="ex ${ok?'':'wrong'}"><div class="vd">${ok?'정답입니다.':(a===-1?'답하지 않은 문항이에요.':'오답입니다.')}<span>정답 ${CIR[P.indexOf(x.a)]}${moved?` <span class="origh">(원래 번호 ${x.v?CIR[x.a]:esc(x.A)} · 해설의 선지 번호는 원래 순서 기준)</span>`:(x.v?'':(x.A&&x.A.length>1?` <span class="origh">${esc(x.A)}</span>`:''))}</span></div>${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${rel(x)}</div>`:''}
+ ${done?`<div class="ex ${ok?'':'wrong'}"><div class="vd">${ok?'정답입니다.':(a===-1?'답하지 않은 문항이에요.':'오답입니다.')}<span>정답 ${CIR[P.indexOf(x.a)]}${moved?` <span class="origh">(원래 번호 ${x.v?CIR[x.a]:esc(x.A)} · 해설의 선지 번호는 원래 순서 기준)</span>`:(x.v?'':(x.A&&x.A.length>1?` <span class="origh">${esc(x.A)}</span>`:''))}</span></div>${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${cptBox(x)}${rel(x)}</div>`:''}
  <div class="nav"><button class="btn" id="prev" ${run.i?'':'disabled'}>이전</button><span>${done?`<button class="btn pri" id="next">${lastQ()?'결과 보기':'다음 문제'}</button>`:`<button class="btn" id="skipm">모르겠음</button><button class="btn pri" id="chk" ${sel===undefined?'disabled':''}>정답 확인</button>`}</span></div>
  <div class="khint">키보드: 1~${x.o.length} 선지 고르기 · Enter 정답 확인/다음</div></article>`;
  const commit=i=>{run.ans[x.id]=i;mark(x,i===x.a);rec(x,i===x.a);run.sec=Math.round((Date.now()-run.ts)/1000);run.secId=x.id;show()};
@@ -387,7 +428,7 @@ function showS(x,a){const done=a!==undefined;
  ${done?`<div class="ex ${a.ok?'':'wrong'}"><div class="vd">정답: <span class="ans">${esc(x.A)}</span></div>
  <div class="grade"><span class="small">${a.auto===null?'여러 항목을 쓰는 문항이라 직접 채점해 주세요.':(a.auto?'자동 채점: 인정 답과 일치':'자동 채점: 인정 답과 다름 (철자·표현 차이면 맞음으로 바꾸세요)')}</span>
  <button class="chip ${a.ok?'on':''}" data-g="1">맞음</button><button class="chip ${a.ok?'':'on'}" data-g="0">틀림</button></div>
- ${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${rel(x)}</div>`:''}
+ ${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${cptBox(x)}${rel(x)}</div>`:''}
  <div class="nav"><button class="btn" id="prev" ${run.i?'':'disabled'}>이전</button><span>${done?`<button class="btn pri" id="next">${lastQ()?'결과 보기':'다음 문제'}</button>`:`<button class="btn" id="skip">모르겠음</button><button class="btn pri" id="chk">답 확인</button>`}</span></div></article>`;
  const sub=t=>{const au=autoGrade(x,t);run.ans[x.id]={txt:t,auto:au,ok:au===true};mark(x,au===true);rec(x,au===true);run.sec=Math.round((Date.now()-run.ts)/1000);run.secId=x.id;show()};
  if(!done){const ta=$('#sa');ta.focus();$('#chk').onclick=()=>sub(ta.value.trim());$('#skip').onclick=()=>sub('');

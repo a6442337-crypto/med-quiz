@@ -185,6 +185,9 @@ assemble이 `ch`와 `years`를 채운다. 나머지는 직접 채운다(neuro �
 - `exam`은 `state/timetable.json`의 `subjects.<slug>.exam`에서 가져온다.
 - `notes`는 PDF 첫 장의 "일러두기"에 들어간다. 다음 내용을 쓴다: 미검증 여부, 수록 범위(제외한 교수님, 객관식·주관식 수), 연도별 출처와 빠진 연도, 묶는 기준, 그림 상태, 해설 근거.
 
+### 3-8b. 문항별 관련 개념 `data/<slug>/concepts.json`
+요약표를 만든 과목은 문항마다 관련 요약표 행(1~3개)을 이어 둔다: `python3 tools/concepts.py suggest <slug>` → `data/<slug>/work/concepts_suggest.json`의 후보를 문항 해설과 맞춰 검수해 `concepts.json`의 `q.<id>.r`에 넣는다(자동 추천은 다른 교수님 표나 옆 행을 고르기도 하니 그대로 쓰지 않는다). 표가 다루지 않는 개념이면 `n`(학습부 기준 2~4줄)·`nb`(근거)를 쓴다. 형식은 README '관련 개념'.
+
 ### 3-9. 빌드와 확인
 ```bash
 python3 tools/validate.py <slug>          # 오류 0개여야 함 (금지어·정답 인덱스·선지 중복·원본 id 확인)
@@ -290,6 +293,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
    - `summary.json` 해당 항목의 `src`를 `26 학습부 NN번(검안|초안) · <강의명> (사진은 … 기출 그림)`으로, 필요하면 `title`도 고친다. 교수님이 작년과 달라 작년 교수님 이름을 적어 둔 경우 그 표기를 지운다.
    - `node tools/summary_render.js <slug> <이름>`으로 받기용 JPEG·PDF를 다시 만들고, build가 다시 만든 합본(`<slug>/summary/all.pdf`·`prof-NN.pdf`·`data/<slug>/summary_merged.json`)을 함께 커밋한다.
    - 초안으로 만든 표는 그 강의 검안본이 오면 다시 4c를 한다(`src`의 `(초안)`이 그 표시다). 리포트 재검증 절에 갱신한 표 목록을 적는다.
+   - 그 과목에 `data/<slug>/concepts.json`(문항별 관련 개념)이 있으면 표를 다시 쓴 뒤 `python3 tools/concepts.py check <slug>`로 행 참조가 살아 있는지 보고, 바뀐 행 이름에 맞춰 참조를 고친다. 정답을 바꾼 문항·새로 넣은 문항은 `concepts.py suggest <slug>`로 후보를 받아 검수해 넣는다(README '관련 개념').
 5. 커밋하고 PR을 만든 뒤 3-12대로 머지한다(제목 `<과목명> 정답 재검증 (강의 자료 반영)`, 검안본만 반영했으면 `<과목명> 검안본 반영`). PR 본문에 검안·초안·미검증 문항 수를 적는다.
 
 ## 6. 마지막 보고 (세션 끝 메시지)
