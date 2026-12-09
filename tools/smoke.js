@@ -33,7 +33,13 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 관련 개념(해설 아래 요약표 발췌): concepts.json이 있는 과목만 */
-  if(await pg.evaluate(()=>!!D.concepts)){const c=await pg.waitForSelector('#cpt .cr',{timeout:8000}).catch(()=>null);const n=c?await pg.$$eval('#cpt dl dd',d=>d.length):0;console.log(s,'관련 개념',c&&n?'OK':'실패',n);if(!(c&&n))errs.push(s+' 관련 개념 표시 실패')}
+  if(await pg.evaluate(()=>!!D.concepts)){const c=await pg.waitForSelector('#cpt .cr',{timeout:8000}).catch(()=>null);const n=c?await pg.$$eval('#cpt dl dd',d=>d.length):0;console.log(s,'관련 개념',c&&n?'OK':'실패',n);if(!(c&&n))errs.push(s+' 관련 개념 표시 실패')
+   /* 같은 개념 문제로 갔다가 원래 문제로 돌아오기(문제 화면 링크 → 다시 들어가 결과 화면 버튼) */
+   if(await pg.$('#cpgo')){const q0=await pg.$eval('#cpt',e=>e.dataset.id);await pg.click('#cpgo');const bk=await pg.waitForSelector('#backo',{timeout:5000}).catch(()=>null);
+    if(bk)await bk.click();const q1=await pg.waitForSelector('#cpt',{timeout:5000}).then(e=>e.getAttribute('data-id')).catch(()=>null);
+    await pg.click('#cpgo');await pg.evaluate(()=>{for(const x of run.q)run.ans[x.id]=-1;run.i=run.q.length-1;result()});const br=await pg.$('#backr');if(br)await br.click();
+    const q2=await pg.waitForSelector('#cpt',{timeout:5000}).then(e=>e.getAttribute('data-id')).catch(()=>null);
+    const ok=bk&&q1===q0&&br&&q2===q0;console.log(s,'같은 개념 → 원래 문제',ok?'OK':'실패');if(!ok)errs.push(s+' 같은 개념 문제에서 원래 문제로 돌아가기 실패')}}
   /* 북마크 → 마이노트에 카드가 생기는지 */
   /* 다른 탭에 다녀와도 풀던 문제 유지 */
   {const before=await pg.$eval('.sbar .pg b',e=>e.textContent);await pg.click('[data-v="trend"]').catch(()=>{});await pg.click('[data-v="note"]');const bar=await pg.$('.backq');await pg.click('[data-v="study"]');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);

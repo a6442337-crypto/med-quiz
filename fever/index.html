@@ -190,7 +190,7 @@ footer.miss{max-width:1152px;margin:0 auto 28px;padding:12px 16px;font-size:12.5
 .qv .stem,.qv [role=radiogroup],.qv .ex,.qv .sa,.qv .img{zoom:var(--qz,1)}
 /* 학습 모드 문제 화면: 상단 바·진행 바·문항을 900px 한 기둥으로 가운데 정렬(시험 모드의 문항+번호표 배치는 그대로) */
 #app:has(>.qv)>.sbar,#app:has(>.qv)>.prog,#app>.qv{max-width:900px;margin-left:auto;margin-right:auto}
-.backq{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border:1px solid var(--pri-line);background:var(--pri-bg);color:var(--pri-ink);border-radius:999px;font-size:13.5px;font-weight:700}.backq b{font-weight:800}
+.backq{font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border:1px solid var(--pri-line);background:var(--pri-bg);color:var(--pri-ink);border-radius:999px;font-size:13.5px;font-weight:700}.backq b{font-weight:800}
 #asksel{position:fixed;z-index:55;border:0;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}#asksel[hidden]{display:none}
 </style><script data-goatcounter="https://chase785.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -355,7 +355,10 @@ function tags(x){const u=`<span class="${x.ok===false?'u':(x.vb==='초안'||x.vb
 const H=x=>hist[x.id]||[0,0];
 function rec(x,ok){const h=H(x);hist[x.id]=[h[0]+1,h[1]+(ok?1:0)];LS.set('hist',hist)}
 function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('wrong_dyn',wdyn)}else{if(ok)wrong.delete(x.id);else wrong.add(x.id);LS.set('wrong',[...wrong])}}
-function sbar(){const N=run.q.length;return `<div class="sbar"><b style="font-size:15px">${run.exam?'시험 모드':'학습 모드'}</b><span class="small">${esc(run.title||M.name+' · '+N+'문항')}${run.exam?'':` · 맞힌 문제 ${nOk()}`}</span>
+/* 같은 개념·변형 문제로 들어갔으면(run.back) 원래 풀던 문제로 돌아가는 링크 */
+const backLink=()=>run&&run.back&&!run.exam?`<button class="backq" id="backo">← 원래 풀던 문제로 돌아가기 <b>${run.back.i+1} / ${run.back.q.length}</b></button>`:'';
+function goBack(){if(!run||!run.back)return;run=run.back;show();top0()}
+function sbar(){const N=run.q.length;return `${backLink()}<div class="sbar"><b style="font-size:15px">${run.exam?'시험 모드':'학습 모드'}</b><span class="small">${esc(run.title||M.name+' · '+N+'문항')}${run.exam?'':` · 맞힌 문제 ${nOk()}`}</span>
  <div class="pg"><button class="btn sm" id="home">나가기</button><button class="ib nb" id="pv" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b>${run.i+1} / ${N}</b><button class="ib nb" id="nx" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div><div class="prog"><i style="width:${(run.i+1)/N*100}%"></i></div>`}
 function qhead(x){const h=H(x);return `<div class="qh"><b>${run.i+1}번</b><span class="tags">${tags(x)}</span><span class="small">${esc(PROF[x.ch])} 교수님</span>${h[0]?`<span class="seen">${IC.eye}${h[0]}회 풀이</span>`:''}
  <div class="tools"><span class="fzb" role="group" aria-label="글자 크기"><button class="ib fz" data-fz="-1" aria-label="글자 작게" title="글자 작게">가<small>−</small></button><button class="ib fz" data-fz="1" aria-label="글자 크게" title="글자 크게">가<small>+</small></button></span><button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${SUMM&&!run.exam?`<button class="ib" id="smgo" aria-label="요약자료(교수님 정리표)" title="요약자료 — 이 문항 교수님 정리표">${IC.book}</button>`:''}${D.ask&&!run.exam?`<button class="ib aib" id="aiexp" aria-label="홍렌AI 해설" title="홍렌AI에게 이 문항 해설 듣기">${IC.ai}<span>AI 해설</span></button>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
@@ -370,7 +373,7 @@ function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm
  const s=$('#smode');if(s)s.onclick=()=>{run.sm=!run.sm;again()};
  const f=$('#flag');if(f)f.onclick=()=>{run.flags[x.id]=!run.flags[x.id];saveMock();again()}}
 function navTo(j){run.i=j;(run.exam?examShow:show)();top0()}
-function wireNav(){$('#home').onclick=()=>{if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;home()};
+function wireNav(){const bo=$('#backo');if(bo)bo.onclick=goBack;$('#home').onclick=()=>{if(run&&run.exam&&!run.mock&&Object.keys(run.ans).length&&!confirm('시험을 그만두고 나갈까요? (셀프 시험은 저장되지 않아요)'))return;home()};
  const p=$('#pv'),n=$('#nx');if(p)p.onclick=()=>navTo(run.i-1);if(n)n.onclick=()=>navTo(run.i+1)}
 function exFoot(x){return `${x.N&&!x.v&&!(x.pred&&/^(주관식 예상|예상 ·)/.test(x.N))?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.v&&!x.dyn&&x.N&&!x.pred?`<div class="lv">${esc(x.N)}</div>`:''}${x.pred&&x.N&&!/^(주관식 예상|예상 ·)/.test(x.N)?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.ok===false?(x.pred?'<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>':(M.answer_basis==='교과서'?'<div class="note">※ 미검증: 복원 답을 그대로 싣지 않고 교과서·일반 의학 지식으로 다시 푼 답입니다. 26 학습부와는 아직 대조하지 않았습니다.</div>':'<div class="note">※ 미검증: 복원 해설 기준 답입니다.</div>')):''}${x.B?`<div class="src">근거: ${esc(x.B)}</div>`:''}`}
 /* 관련 개념: 요약표에서 이 문항과 같은 개념의 행 + 표에 없는 개념 보충 정리 + 같은 개념 다른 문항 */
@@ -395,10 +398,10 @@ function wireCpt(x){const box=$('#cpt');if(!box)return;
   const r=C&&cptBody(C,x);if(!r){b.remove();return}
   b.querySelector('.ld').outerHTML=r.html;
   $('#cpts').textContent=[r.n?`요약자료 발췌 ${r.n}`:'',r.note?'보충 정리':'',r.same.length?`같은 개념 ${r.same.length}문항`:''].filter(Boolean).join(' · ');
-  const g=$('#cpgo');if(g)g.onclick=()=>startRun(r.same,{title:'같은 개념 문제'})})}
+  const g=$('#cpgo');if(g)g.onclick=()=>startRun(r.same,{title:'같은 개념 문제',back:run})})}
 function rel(x){const vs=x.v?[]:D.q.filter(v=>v.v&&v.base===x.id);
  return (vs.length||SUMM)?`<div class="rel">${SUMM?`<a href="#summary" onclick="window.__smOpen=${esc(JSON.stringify(PROF[x.ch]))}">${esc(PROF[x.ch])} 교수님 정리표 보기 →</a>`:''}${vs.length?`<button id="vgo">이 문항의 변형문제 ${vs.length}개 풀기 →</button>`:''}</div>`:''}
-function wireRel(x){wireCpt(x);const b=$('#vgo');if(b)b.onclick=()=>startRun(D.q.filter(v=>v.v&&v.base===x.id),{title:'변형문제'})}
+function wireRel(x){wireCpt(x);const b=$('#vgo');if(b)b.onclick=()=>startRun(D.q.filter(v=>v.v&&v.base===x.id),{title:'변형문제',back:run})}
 function stat(x){const h=H(x);return `<div class="stat"><span>내 풀이 기록 <b>${h[0]}회 중 ${h[1]}회 정답</b></span>${run.sec!=null&&run.secId===x.id?`<span>이번 풀이 시간 <b>${run.sec}초</b></span>`:''}<span>${esc(VL(x))}</span></div>`}
 const nOk=()=>Object.entries(run.ans).filter(([id,v])=>right(run.q.find(q=>q.id===id),v)).length;
 const lastQ=()=>run.i+1>=run.q.length;
@@ -444,12 +447,12 @@ addEventListener('keydown',e=>{if(!run||run.exam||/INPUT|TEXTAREA|SELECT/.test(e
 
 function result(){
  const ok=run.q.filter(x=>right(x,run.ans[x.id]));const bad=run.q.filter(x=>!right(x,run.ans[x.id]));const N=run.q.length;
- app.innerHTML=`<div class="rh"><h1>풀이 결과</h1><button class="btn sm" id="home">처음으로</button><button class="btn sm" id="again">같은 설정으로 새로 풀기</button>${bad.length?'<button class="btn sm pri" id="retry">틀린 문제만 다시</button>':''}</div>
+ app.innerHTML=`<div class="rh"><h1>풀이 결과</h1>${run.back?`<button class="btn sm pri" id="backr">원래 풀던 문제로 돌아가기 (${run.back.i+1} / ${run.back.q.length})</button>`:''}<button class="btn sm" id="home">처음으로</button><button class="btn sm" id="again">같은 설정으로 새로 풀기</button>${bad.length?`<button class="btn sm ${run.back?'':'pri'}" id="retry">틀린 문제만 다시</button>`:''}</div>
  <div class="sum"><div><span>푼 문제</span><b>${esc(run.title||M.name)}</b></div><div><span>맞힌 문제</span><b class="score">${ok.length} / ${N}</b></div><div><span>정답률</span><b>${Math.round(ok.length/N*100)}%</b></div><div><span>마이노트</span><b>오답 ${wrong.size+Object.keys(wdyn).length} · 북마크 ${bm.size}</b></div></div>
  <div class="small" style="margin-bottom:16px">틀린 문제는 마이노트의 오답에 저장되었습니다.</div>
  ${bad.length?`<div class="sh"><h2 style="font-size:17px">틀린 문제</h2><span class="small">· 눌러서 해설 다시 보기</span></div><div class="wl">${bad.map(x=>`<button data-id="${esc(x.id)}">${x.v?'[변형] ':''}${isS(x)?'[주관식] ':''}${esc(plain(x.stem).slice(0,90))}…</button>`).join('')}</div>`:''}`;
- $('#home').onclick=home;$('#again').onclick=()=>startRun(build());
- if(bad.length){$('#retry').onclick=()=>startRun(shuffle(bad),{title:'틀린 문제 다시'});
+ $('#home').onclick=home;$('#again').onclick=()=>startRun(build());{const br=$('#backr');if(br)br.onclick=goBack}
+ if(bad.length){$('#retry').onclick=()=>startRun(shuffle(bad),{title:'틀린 문제 다시',back:run.back});
  app.querySelectorAll('.wl [data-id]').forEach(d=>d.onclick=()=>{run.i=run.q.findIndex(q=>q.id===d.dataset.id);show();top0()})}
 }
 
