@@ -733,7 +733,7 @@
   },
   "22-2Q-03": {
    "r": [
-    "kimst-retina#미숙아 망막병증"
+    "kimst-retina#황반부종 · 미숙아 망막병증"
    ]
   },
   "22-2Q-04": {
@@ -1302,7 +1302,7 @@
   },
   "20-2Q-16": {
    "r": [
-    "do-salivary-larynx#성대결절"
+    "do-salivary-larynx#성대결절 · 폴립"
    ]
   },
   "20-2Q-19": {
@@ -1338,12 +1338,12 @@
   },
   "25-06": {
    "r": [
-    "cho-inner-ear-facial#장액성 vs 화농성"
+    "cho-inner-ear-facial#미로염 장액성 vs 화농성"
    ]
   },
   "25-07": {
    "r": [
-    "cho-inner-ear-facial#평가 · 검사",
+    "cho-inner-ear-facial#평가 · 전기검사",
     "cho-otitis-media#외상성 안면마비"
    ]
   },
@@ -1354,7 +1354,7 @@
   },
   "23-2Q-02": {
    "r": [
-    "cho-inner-ear-facial#장액성 vs 화농성",
+    "cho-inner-ear-facial#미로염 장액성 vs 화농성",
     "cho-otitis-media#합병증"
    ]
   },
@@ -1395,13 +1395,13 @@
   },
   "22-2Q-46": {
    "r": [
-    "cho-inner-ear-facial#평가 · 검사",
+    "cho-inner-ear-facial#평가 · 전기검사",
     "cho-otitis-media#외상성 안면마비"
    ]
   },
   "22-2Q-47": {
    "r": [
-    "cho-inner-ear-facial#장액성 vs 화농성"
+    "cho-inner-ear-facial#미로염 장액성 vs 화농성"
    ]
   },
   "21-2Q-01": {
@@ -1417,7 +1417,7 @@
   "21-2Q-05": {
    "r": [
     "cho-otitis-media#외상성 안면마비",
-    "cho-inner-ear-facial#평가 · 검사"
+    "cho-inner-ear-facial#평가 · 전기검사"
    ]
   },
   "21-2Q-06": {
@@ -1498,7 +1498,7 @@
   },
   "22-2Q-42": {
    "r": [
-    "cho-inner-ear-facial#이독성 약물"
+    "cho-inner-ear-facial#이독성 · 소음성 · 면역성 · 외림프누공"
    ]
   },
   "22-2Q-48": {
@@ -1565,7 +1565,7 @@
   },
   "20-2Q-02": {
    "r": [
-    "cho-inner-ear-facial#이독성 약물"
+    "cho-inner-ear-facial#이독성 · 소음성 · 면역성 · 외림프누공"
    ]
   },
   "20-2Q-07": {
@@ -2350,13 +2350,13 @@
   },
   "V20": {
    "r": [
-    "cho-inner-ear-facial#장액성 vs 화농성"
+    "cho-inner-ear-facial#미로염 장액성 vs 화농성"
    ]
   },
   "V21": {
    "r": [
     "cho-otitis-media#외상성 안면마비",
-    "cho-inner-ear-facial#평가 · 검사"
+    "cho-inner-ear-facial#평가 · 전기검사"
    ]
   },
   "V22": {
