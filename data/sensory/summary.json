@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 26Pま(올해 교수님 강조)와 2020~2025 기출에 나온 내용 위주이며, 표 안 사진은 기출 사진입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
   "profs": [
     {
@@ -101,7 +101,7 @@
           "html": "summary/kimst-retina.html",
           "img": "summary/kimst-retina.jpg",
           "pdf": "summary/kimst-retina.pdf",
-          "src": "25 학습부 15번(검안) · 망막 (작년 유준영 교수님 강의, 사진은 2023 기출 그림)"
+          "src": "26 학습부 18번(초안) · 망막 (사진은 2023 기출 그림)"
         }
       ]
     },
@@ -158,7 +158,7 @@
           "html": "summary/choijy-nasal-rhinitis.html",
           "img": "summary/choijy-nasal-rhinitis.jpg",
           "pdf": "summary/choijy-nasal-rhinitis.pdf",
-          "src": "26 학습부 17번(초안) · 알레르기비염, 비성형술 (사진은 2025 기출 그림)"
+          "src": "26 학습부 17번(검안) · 알레르기비염, 비성형술 (사진은 2025 기출 그림)"
         }
       ]
     },
@@ -177,7 +177,7 @@
           "html": "summary/do-salivary-larynx.html",
           "img": "summary/do-salivary-larynx.jpg",
           "pdf": "summary/do-salivary-larynx.pdf",
-          "src": "25 학습부 26번(검안) · 타액선 및 후두질환 (작년 오정현 교수님 강의)"
+          "src": "26 학습부 19번(초안) · 타액선 및 후두질환"
         },
         {
           "title": "경부 질환 — 경부 삼각·림프절 level, 경부 종물 진단 순서, 새열 기형·갑상설관 낭종, 결핵성 림프절염, 경부청소술, 심경부 감염",
@@ -203,7 +203,7 @@
           "html": "summary/cho-inner-ear-facial.html",
           "img": "summary/cho-inner-ear-facial.jpg",
           "pdf": "summary/cho-inner-ear-facial.pdf",
-          "src": "25 학습부 24번(검안) · 내이 및 안면신경질환"
+          "src": "26 학습부 21번(초안) · 내이 및 안면신경 질환"
         }
       ]
     },
@@ -215,7 +215,7 @@
           "html": "summary/ko-cataract.html",
           "img": "summary/ko-cataract.jpg",
           "pdf": "summary/ko-cataract.pdf",
-          "src": "26 학습부 16번(초안) · 백내장"
+          "src": "26 학습부 16번(검안) · 백내장"
         },
         {
           "title": "각결막공막 질환 — 결막 방어기전, 유행성각결막염·알레르기 결막염, 각막 특성·건성안, 세균·진균·바이러스 각막염, 노인환",
@@ -234,7 +234,7 @@
           "html": "summary/kimdh-eom-strabismus.html",
           "img": "summary/kimdh-eom-strabismus.jpg",
           "pdf": "summary/kimdh-eom-strabismus.pdf",
-          "src": "25 학습부 07번(검안) · 외안근과 사시"
+          "src": "26 학습부 20번(초안) · 외안근과 사시"
         },
         {
           "title": "신경안과학 — 시신경염·허혈·독성 시신경병증, 유두부종, 동공 이상(긴장동공·호르너·Ⅲ 동맥류), PPRF·MLF, 시야결손 위치",
