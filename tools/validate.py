@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""데이터 검사: 정답 인덱스, 선지 중복, 필수 필드, 그림 파일, 변형 원본, 요약자료, 금지어.
+"""데이터 검사: 정답 인덱스, 선지 중복, 필수 필드, 그림 파일, 변형 원본, 요약자료, 관련 개념, 금지어.
 
   python3 tools/validate.py [slug …]     문제가 있으면 exit 1
 """
@@ -104,6 +104,15 @@ def check(slug):
         for rx, what in FORBIDDEN_RE + [(re.compile(r'https?://|youtu'), '링크')]:
             m = rx.search(t)
             if m: errs.append(f"{slug}: ask/{f.name}에 {what} 포함 ({m.group(0)})")
+    # 문항별 관련 개념(data/<slug>/concepts.json): 없는 표 행·없는 문항을 가리키면 오류, 개념이 빠진 문항은 경고
+    if (d / 'concepts.json').exists():
+        import concepts
+        for m in concepts.check(slug):
+            (warns if m.endswith('관련 개념 없음') else errs).append(f'{slug}: {m}')
+        t = unicodedata.normalize('NFC', (d / 'concepts.json').read_text())
+        for rx, what in FORBIDDEN_RE:
+            m = rx.search(t)
+            if m: errs.append(f'{slug}: concepts.json에 {what} 포함 ({m.group(0)})')
     # 복원 파일에서 온 글자는 자모가 분리된(NFD) 경우가 있어 합쳐서(NFC) 검사한다
     blob = unicodedata.normalize('NFC', json.dumps([meta, past, var, trends, summary], ensure_ascii=False))
     for rx, what in FORBIDDEN_RE:

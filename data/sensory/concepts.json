@@ -1,0 +1,2426 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "25-65": {
+   "r": [
+    "na-mycosis-ntm#몸백선"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "na-mycosis-ntm#발백선"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "na-mycosis-ntm#수족관·수영장 육아종",
+    "na-mycosis-ntm#스포로트릭스증"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "na-eczema-drug-urticaria#동전모양습진"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "na-mycosis-ntm#두부백선",
+    "na-mycosis-ntm#손발톱백선"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "na-mycosis-ntm#수족관·수영장 육아종"
+   ]
+  },
+  "22-29": {
+   "r": [
+    "na-eczema-drug-urticaria#동전모양습진"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "na-mycosis-ntm#발백선",
+    "na-mycosis-ntm#손발톱백선",
+    "na-mycosis-ntm#칸디다 간찰진"
+   ]
+  },
+  "22-32": {
+   "r": [
+    "na-mycosis-ntm#스포로트릭스증"
+   ]
+  },
+  "22-33": {
+   "r": [
+    "na-mycosis-ntm#수족관·수영장 육아종"
+   ]
+  },
+  "20-30": {
+   "r": [
+    "na-mycosis-ntm#수족관·수영장 육아종"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "na-mycosis-ntm#수족관·수영장 육아종"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "na-mycosis-ntm#잠행백선"
+   ]
+  },
+  "20-22": {
+   "r": [
+    "na-mycosis-ntm#두부백선",
+    "na-mycosis-ntm#칸디다 간찰진"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "na-eczema-drug-urticaria#SJS · TEN",
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "na-eczema-drug-urticaria#SJS · TEN",
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "22-27": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "na-hair-nail-systemic#베체트병"
+   ]
+  },
+  "21-21": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "na-eczema-drug-urticaria#SJS · TEN",
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "21-29": {
+   "r": [
+    "na-hair-nail-systemic#갑상샘 피부병증"
+   ]
+  },
+  "21-30": {
+   "r": [
+    "na-eczema-drug-urticaria#만성 두드러기 · 혈관부종",
+    "na-eczema-drug-urticaria#두드러기"
+   ]
+  },
+  "20-21": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
+   ]
+  },
+  "20-23": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "20-24": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "20-28": {
+   "r": [
+    "na-eczema-drug-urticaria#만성 두드러기 · 혈관부종",
+    "na-eczema-drug-urticaria#두드러기"
+   ]
+  },
+  "20-29": {
+   "r": [
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "na-hair-nail-systemic#원형탈모"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "na-hair-nail-systemic#베체트병"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "na-hair-nail-systemic#원형탈모",
+    "na-hair-nail-systemic#발모벽"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "na-hair-nail-systemic#원형탈모"
+   ]
+  },
+  "21-25": {
+   "r": [
+    "na-hair-nail-systemic#베체트병"
+   ]
+  },
+  "20-26": {
+   "r": [
+    "na-hair-nail-systemic#베체트병"
+   ]
+  },
+  "20-27": {
+   "r": [
+    "choi-adnexa-treatment#보통 여드름"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "na-hair-nail-systemic#편평황색종",
+    "na-hair-nail-systemic#결절황색종",
+    "na-hair-nail-systemic#발진황색종"
+   ]
+  },
+  "25-70": {
+   "r": [
+    "na-hair-nail-systemic#흑색가시세포증"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "na-hair-nail-systemic#편평황색종",
+    "na-hair-nail-systemic#건황색종",
+    "na-hair-nail-systemic#결절황색종"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "na-hair-nail-systemic#흑색가시세포증"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "na-hair-nail-systemic#흑색가시세포증"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "na-eczema-drug-urticaria#다형홍반"
+   ]
+  },
+  "20-25": {
+   "r": [
+    "na-hair-nail-systemic#흑색가시세포증"
+   ]
+  },
+  "25-83": {
+   "r": [
+    "shin-immunology-papulosquamous#T 세포 분화"
+   ]
+  },
+  "25-84": {
+   "r": [
+    "shin-immunology-papulosquamous#임상 · 특징 소견"
+   ]
+  },
+  "25-85": {
+   "r": [
+    "shin-immunology-papulosquamous#전신 · 생물학 제제"
+   ]
+  },
+  "25-86": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
+   ]
+  },
+  "23-2Q-19": {
+   "r": [
+    "shin-immunology-papulosquamous#T 세포 분화"
+   ]
+  },
+  "23-2Q-21": {
+   "r": [
+    "shin-immunology-papulosquamous#임상 · 특징 소견"
+   ]
+  },
+  "23-2Q-22": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
+   ]
+  },
+  "20-2Q-28": {
+   "r": [
+    "shin-immunology-papulosquamous#장미색잔비늘증"
+   ]
+  },
+  "21-2Q-25": {
+   "r": [
+    "shin-immunology-papulosquamous#국소 · 광선 치료",
+    "shin-immunology-papulosquamous#임상 · 특징 소견"
+   ]
+  },
+  "21-2Q-26": {
+   "r": [
+    "shin-immunology-papulosquamous#전신 · 생물학 제제"
+   ]
+  },
+  "21-2Q-27": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "shin-pigment-vascular#백반증"
+   ]
+  },
+  "20-2Q-25": {
+   "r": [
+    "shin-immunology-papulosquamous#임상 · 특징 소견"
+   ]
+  },
+  "20-2Q-27": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
+   ]
+  },
+  "25-87": {
+   "r": [
+    "shin-pigment-vascular#피부 소혈관염"
+   ]
+  },
+  "25-88": {
+   "r": [
+    "shin-pigment-vascular#백반증"
+   ]
+  },
+  "23-2Q-17": {
+   "r": [
+    "shin-pigment-vascular#부분백색증"
+   ]
+  },
+  "23-2Q-18": {
+   "r": [
+    "shin-pigment-vascular#괴저고름피부증"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "shin-pigment-vascular#괴저고름피부증"
+   ]
+  },
+  "21-31": {
+   "r": [
+    "shin-skin-structure#각질형성세포",
+    "shin-skin-structure#머켈세포",
+    "shin-skin-structure#랑게르한스세포"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "shin-pigment-vascular#특발 물방울모양 멜라닌저하증"
+   ]
+  },
+  "20-35": {
+   "r": [
+    "shin-skin-structure#랑게르한스세포",
+    "shin-skin-structure#머켈세포",
+    "shin-skin-structure#멜라닌세포"
+   ]
+  },
+  "20-39": {
+   "r": [
+    "shin-pigment-vascular#부분백색증",
+    "shin-pigment-vascular#백반증"
+   ]
+  },
+  "20-40": {
+   "r": [
+    "shin-pigment-vascular#괴저고름피부증"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "shin-skin-structure#4층 구조"
+   ]
+  },
+  "25-80": {
+   "r": [
+    "shin-skin-structure#손발톱"
+   ]
+  },
+  "25-81": {
+   "r": [
+    "shin-skin-structure#원발진 · 형태"
+   ]
+  },
+  "25-82": {
+   "r": [
+    "shin-skin-structure#옴 · 매독 · 피부검사"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "shin-skin-structure#랑게르한스세포",
+    "shin-skin-structure#각질형성세포",
+    "shin-skin-structure#머켈세포"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "shin-skin-structure#에크린 · 아포크린 땀샘"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "shin-skin-structure#원발진 · 형태"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "shin-skin-structure#압시경 검사"
+   ]
+  },
+  "21-32": {
+   "r": [
+    "shin-skin-structure#피지샘"
+   ]
+  },
+  "21-33": {
+   "r": [
+    "shin-skin-structure#압시경 검사"
+   ]
+  },
+  "21-34": {
+   "r": [
+    "shin-skin-structure#Tzanck · PCR"
+   ]
+  },
+  "20-2Q-26": {
+   "r": [
+    "shin-immunology-papulosquamous#국소 · 광선 치료"
+   ],
+   "n": "- 1 FTU(finger tip unit) = 성인 검지 끝 한 마디만큼 짠 연고 약 0.5 g → 손바닥 2개 넓이에 바름\n- 로션은 지름 약 2 cm(1엔 동전) 크기가 같은 0.5 g\n- 병변이 넓으면 그만큼 더 짜서 바르도록 설명 — 효과가 없을 때 흔한 원인은 바르는 양·횟수 부족(순응도)",
+   "nb": "26 학습부 14번(검안) · 피부 부속기 질환, 피부질환의 치료"
+  },
+  "20-36": {
+   "r": [
+    "shin-skin-structure#피지샘"
+   ]
+  },
+  "20-37": {
+   "r": [
+    "shin-skin-structure#진피 구성"
+   ]
+  },
+  "20-38": {
+   "r": [
+    "shin-skin-structure#옴 · 매독 · 피부검사"
+   ]
+  },
+  "22-2Q-21": {
+   "r": [
+    "yang-trauma-systemic#눈꺼풀 열상",
+    "yang-trauma-systemic#각막 이물 · 찰과상"
+   ]
+  },
+  "25-100": {
+   "r": [
+    "yang-eyelid-orbit#본태눈꺼풀연축"
+   ]
+  },
+  "25-101": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "25-102": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사"
+   ]
+  },
+  "25-108": {
+   "r": [
+    "yang-trauma-systemic#안와골절"
+   ]
+  },
+  "25-97": {
+   "r": [
+    "yang-eye-structure-exam#눈꺼풀 근육"
+   ],
+   "n": "- 아래눈꺼풀당김근: 하직근(IR) 근막인 capsulopalpebral head가 두 층으로 나뉘어 하사근(IO)을 감싸고 다시 합쳐진 것\n- 아래층 = capsulopalpebral fascia(얇은 섬유막, Lockwood 인대 형성에 기여) · 위층 = 아래눈꺼풀판근(inferior tarsal muscle, 민무늬근)\n- 위눈꺼풀 쪽 짝: 눈꺼풀올림근(CN Ⅲ) + 뮐러근(교감) — Whitnall 인대는 올림근을 고정하고 방향을 바꿔 줌",
+   "nb": "26 학습부 04번 · 눈의 구조와 기능, 안과검사"
+  },
+  "25-98": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "25-99": {
+   "r": [
+    "yang-eyelid-orbit#피지샘암",
+    "yang-eyelid-orbit#콩다래끼"
+   ]
+  },
+  "23-2Q-31": {
+   "r": [
+    "yang-eye-structure-exam#눈꺼풀 근육",
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ],
+   "n": "- 아래눈꺼풀당김근 = 하직근 근막(capsulopalpebral head)이 하사근을 감싸며 두 층으로 나뉨: 아래층 capsulopalpebral fascia, 위층 아래눈꺼풀판근(민무늬근)\n- Whitnall 인대: 위눈꺼풀올림근을 고정하고 방향을 바꿔 주는 구조 — 아래눈꺼풀과는 무관\n- 눈꺼풀판(tarsus)은 양쪽 눈구석인대에 잡혀 있고, 아래 눈꺼풀판은 거의 움직이지 않는 지지 구조",
+   "nb": "26 학습부 04번 · 눈의 구조와 기능, 안과검사"
+  },
+  "23-2Q-32": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "23-2Q-33": {
+   "r": [
+    "yang-eyelid-orbit#바닥세포암",
+    "yang-eyelid-orbit#피지샘암"
+   ]
+  },
+  "23-2Q-34": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "23-2Q-35": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사"
+   ]
+  },
+  "23-2Q-36": {
+   "r": [
+    "yang-trauma-systemic#초기 검진 · 영상"
+   ]
+  },
+  "23-2Q-37": {
+   "r": [
+    "yang-trauma-systemic#안와골절"
+   ]
+  },
+  "22-2Q-22": {
+   "r": [
+    "yang-trauma-systemic#안와골절"
+   ]
+  },
+  "22-2Q-23": {
+   "r": [
+    "yang-trauma-systemic#초기 검진 · 영상"
+   ]
+  },
+  "22-2Q-24": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사",
+    "yang-trauma-systemic#선천 코눈물관폐쇄 · 염증"
+   ]
+  },
+  "22-45": {
+   "r": [
+    "yang-eye-structure-exam#눈꺼풀 근육",
+    "yang-eye-structure-exam#안와 꼭대기 3구멍"
+   ],
+   "n": "- 위눈꺼풀 안와지방: 2칸 — 안쪽 지방과 더 크고 넓은 중앙 지방, 둘 사이를 위빗근(SO)이 나눔\n- 아래눈꺼풀 안와지방: 3칸(안쪽·중앙·가쪽) — 안쪽과 중앙은 아래빗근(IO)이, 가쪽과 중앙은 아래쪽 띠(raphe)가 나눔\n- 나이 들어 사이막이 늘어지면 지방이 밀려 나옴 → 과도하게 빼면 위쪽은 도르래, 아래쪽은 아래빗근 손상 주의",
+   "nb": "26 학습부 04번 · 눈의 구조와 기능, 안과검사"
+  },
+  "22-46": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "22-47": {
+   "r": [
+    "yang-eyelid-orbit#피지샘암"
+   ]
+  },
+  "22-48": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "21-2Q-49": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사"
+   ]
+  },
+  "21-2Q-50": {
+   "r": [
+    "yang-trauma-systemic#안와골절"
+   ]
+  },
+  "21-2Q-53": {
+   "r": [
+    "yang-trauma-systemic#대표 연관",
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "21-53": {
+   "r": [
+    "yang-eye-structure-exam#눈꺼풀 근육"
+   ]
+  },
+  "21-54": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "21-56": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "20-2Q-53": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사"
+   ]
+  },
+  "20-2Q-54": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "20-2Q-55": {
+   "r": [
+    "yang-trauma-systemic#화학손상"
+   ]
+  },
+  "20-50": {
+   "r": [
+    "yang-eyelid-orbit#다래끼"
+   ]
+  },
+  "20-51": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀속말림",
+    "yang-eyelid-orbit#눈꺼풀겉말림 · 덧눈꺼풀"
+   ]
+  },
+  "20-52": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "23-2Q-38": {
+   "r": [
+    "yang-trauma-systemic#눈꺼풀 열상",
+    "yang-trauma-systemic#화학손상"
+   ]
+  },
+  "20-2Q-56": {
+   "r": [
+    "yang-trauma-systemic#대표 연관"
+   ]
+  },
+  "21-2Q-51": {
+   "r": [
+    "yang-trauma-systemic#화학손상"
+   ]
+  },
+  "21-55": {
+   "r": [
+    "yang-eyelid-orbit#바닥세포암"
+   ]
+  },
+  "20-49": {
+   "r": [
+    "yang-eye-structure-exam#안와 꼭대기 3구멍"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "kimst-retina#노년성 황반변성",
+    "kimst-uvea-vitreous-glaucoma#감별: 황반변성 · 동맥폐쇄"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "kimst-retina#망막동맥폐쇄",
+    "kimst-uvea-vitreous-glaucoma#감별: 황반변성 · 동맥폐쇄",
+    "kimst-retina#망막정맥폐쇄"
+   ]
+  },
+  "23-47": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#치료 순서"
+   ]
+  },
+  "23-48": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#열공성 망막박리"
+   ]
+  },
+  "23-49": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단"
+   ]
+  },
+  "23-50": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#급성 폐쇄각녹내장"
+   ]
+  },
+  "22-2Q-01": {
+   "r": [
+    "kimst-retina#망막동맥폐쇄",
+    "kimst-retina#망막정맥폐쇄",
+    "kimst-uvea-vitreous-glaucoma#감별: 황반변성 · 동맥폐쇄"
+   ]
+  },
+  "21-2Q-41": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#급성 폐쇄각녹내장"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "22-2Q-02": {
+   "r": [
+    "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "22-2Q-03": {
+   "r": [
+    "kimst-retina#미숙아 망막병증"
+   ]
+  },
+  "22-2Q-04": {
+   "r": [
+    "kimst-retina#기타 황반 질환",
+    "kimst-retina#망막색소변성"
+   ]
+  },
+  "21-2Q-38": {
+   "r": [
+    "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "nam-auditory-vestibular#반고리관 · 이석기관",
+    "nam-auditory-vestibular#전정안반사 · 검사"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "nam-vestibular-external-ear#수평반고리관 BPPV"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "nam-vestibular-external-ear#메니에르병"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "nam-vestibular-external-ear#소뇌경색 (중추성)",
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "nam-vestibular-external-ear#이개혈종"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "nam-vestibular-external-ear#메니에르병"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "nam-vestibular-external-ear#소뇌경색 (중추성)",
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "nam-vestibular-external-ear#이개혈종"
+   ]
+  },
+  "23-06": {
+   "r": [
+    "nam-auditory-vestibular#전정안반사 · 검사",
+    "nam-auditory-vestibular#Push-pull · Ewald",
+    "nam-auditory-vestibular#반고리관 · 이석기관"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "nam-vestibular-external-ear#후반고리관 BPPV"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "nam-vestibular-external-ear#수평반고리관 BPPV"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "nam-vestibular-external-ear#메니에르병"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "nam-vestibular-external-ear#메니에르병"
+   ]
+  },
+  "21-04": {
+   "r": [
+    "nam-vestibular-external-ear#후반고리관 BPPV"
+   ]
+  },
+  "21-05": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "21-06": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염",
+    "nam-vestibular-external-ear#소뇌경색 (중추성)"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "nam-auditory-vestibular#임피던스 정합"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "nam-auditory-vestibular#이온환경",
+    "nam-auditory-vestibular#전기적 변환",
+    "nam-auditory-vestibular#이내근 · 이관"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "nam-auditory-vestibular#고막 구조"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "nam-auditory-vestibular#고막 구조"
+   ]
+  },
+  "23-08": {
+   "r": [
+    "nam-auditory-vestibular#임피던스 정합"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "nam-auditory-vestibular#외이도 · 이구"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "nam-auditory-vestibular#전기적 변환"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "nam-vestibular-external-ear#이성대상포진 · 이진균증 · 기타",
+    "nam-auditory-vestibular#외이도 · 이구"
+   ]
+  },
+  "21-01": {
+   "r": [
+    "nam-auditory-vestibular#반고리관 · 이석기관"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "nam-vestibular-external-ear#이성대상포진 · 이진균증 · 기타",
+    "nam-auditory-vestibular#외이도 · 이구"
+   ]
+  },
+  "21-07": {
+   "r": [
+    "nam-auditory-vestibular#전정안반사 · 검사",
+    "nam-auditory-vestibular#Push-pull · Ewald"
+   ]
+  },
+  "21-08": {
+   "r": [
+    "nam-auditory-vestibular#Tonotopy · 청각 경로"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "choi-bacterial-viral#대상포진"
+   ]
+  },
+  "25-90": {
+   "r": [
+    "choi-bacterial-viral#수두"
+   ]
+  },
+  "25-91": {
+   "r": [
+    "choi-bacterial-viral#포도알균화상피부증후군"
+   ]
+  },
+  "25-94": {
+   "r": [
+    "choi-adnexa-treatment#화농한선염"
+   ]
+  },
+  "25-95": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "choi-bacterial-viral#대상포진"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "choi-bacterial-viral#수두"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "choi-adnexa-treatment#화농한선염"
+   ]
+  },
+  "22-2Q-25": {
+   "r": [
+    "choi-adnexa-treatment#화농한선염"
+   ]
+  },
+  "22-2Q-28": {
+   "r": [
+    "choi-adnexa-treatment#Isotretinoin · 변형 여드름"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "choi-bacterial-viral#수두"
+   ]
+  },
+  "20-2Q-23": {
+   "r": [
+    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드",
+    "choi-adnexa-treatment#국소제 원리"
+   ]
+  },
+  "21-2Q-22": {
+   "r": [
+    "choi-bacterial-viral#수두"
+   ]
+  },
+  "21-2Q-24": {
+   "r": [
+    "choi-bacterial-viral#녹농균 감염"
+   ]
+  },
+  "20-17": {
+   "r": [
+    "choi-bacterial-viral#대상포진"
+   ]
+  },
+  "20-18": {
+   "r": [
+    "choi-bacterial-viral#수두"
+   ]
+  },
+  "20-20": {
+   "r": [
+    "choi-bacterial-viral#단순포진"
+   ]
+  },
+  "25-93": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "25-96": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "choi-bacterial-viral#포도알균화상피부증후군"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "choi-bacterial-viral#단독 · 연조직염"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장"
+   ]
+  },
+  "22-2Q-26": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "22-2Q-27": {
+   "r": [
+    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "choi-bacterial-viral#포도알균화상피부증후군"
+   ]
+  },
+  "20-19": {
+   "r": [
+    "choi-bacterial-viral#단독 · 연조직염"
+   ]
+  },
+  "20-2Q-21": {
+   "r": [
+    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드"
+   ]
+  },
+  "20-2Q-22": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장"
+   ]
+  },
+  "20-2Q-24": {
+   "r": [
+    "choi-adnexa-treatment#냉동치료"
+   ]
+  },
+  "21-2Q-21": {
+   "r": [
+    "choi-adnexa-treatment#보통 여드름"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "choijy-sinus-sleep#점액낭종 · 술후성 협부낭종"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "choijy-sinus-sleep#급성 부비동염"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "choijy-sinus-sleep#각 부비동"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "choijy-sinus-sleep#각 부비동",
+    "choijy-sinus-sleep#급성 부비동염"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "choijy-sinus-sleep#합병증 · 만성",
+    "choijy-sinus-sleep#급성 부비동염"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "choijy-sinus-sleep#진균구"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "choijy-sinus-sleep#급성 부비동염"
+   ]
+  },
+  "21-2Q-11": {
+   "r": [
+    "choijy-nasal-rhinitis#만곡 · 혈종 · 농양",
+    "choijy-sinus-sleep#외비 · 비중격"
+   ]
+  },
+  "20-09": {
+   "r": [
+    "choijy-sinus-sleep#점액낭종 · 술후성 협부낭종"
+   ]
+  },
+  "20-10": {
+   "r": [
+    "choijy-sinus-sleep#알레르기성"
+   ]
+  },
+  "20-11": {
+   "r": [
+    "choijy-sinus-sleep#합병증 · 만성"
+   ]
+  },
+  "20-2Q-11": {
+   "r": [],
+   "n": "- 외상 환자는 원인과 관계없이 1차 평가(ABC: 기도 확보·호흡·순환/출혈 조절)를 가장 먼저 함\n- 하악·안면 골절: 혀가 뒤로 처지거나 출혈·분비물로 기도가 막힐 수 있어 기도 확보가 최우선\n- 영상 검사(CT)와 골절 정복·고정은 생명 징후가 안정된 뒤에 시행",
+   "nb": "강의 자료에 없음 — 외상 1차 평가 원칙(ATLS)·교과서"
+  },
+  "25-17": {
+   "r": [
+    "choijy-nasal-rhinitis#비밸브 평가"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "choijy-nasal-rhinitis#만곡 · 혈종 · 농양"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "choijy-nasal-rhinitis#만곡 · 혈종 · 농양"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "choijy-nasal-rhinitis#우연 발견 · 안와 침범"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "choijy-nasal-rhinitis#박리면"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "choijy-nasal-rhinitis#Alar base"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "choijy-nasal-rhinitis#비밸브 평가"
+   ]
+  },
+  "23-2Q-09": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "23-2Q-10": {
+   "r": [
+    "choijy-nasal-rhinitis#진단"
+   ]
+  },
+  "23-2Q-11": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염",
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "23-2Q-12": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "choijy-nasal-rhinitis#Hump · 코끝"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "choijy-nasal-rhinitis#우연 발견 · 안와 침범"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "choijy-nasal-rhinitis#비인두 혈관섬유종"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "choijy-nasal-rhinitis#술식"
+   ]
+  },
+  "22-2Q-49": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염"
+   ]
+  },
+  "22-2Q-50": {
+   "r": [
+    "choijy-nasal-rhinitis#환경요법"
+   ]
+  },
+  "22-2Q-51": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "22-2Q-52": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염"
+   ]
+  },
+  "21-09": {
+   "r": [
+    "choijy-sinus-sleep#급성 부비동염"
+   ]
+  },
+  "21-12": {
+   "r": [
+    "choijy-nasal-rhinitis#Hump · 코끝"
+   ]
+  },
+  "21-2Q-09": {
+   "r": [
+    "choijy-sinus-sleep#코골이 · 폐쇄성 수면무호흡"
+   ]
+  },
+  "21-2Q-10": {
+   "r": [
+    "choijy-sinus-sleep#코골이 · 폐쇄성 수면무호흡"
+   ]
+  },
+  "21-2Q-12": {
+   "r": [
+    "choijy-nasal-rhinitis#진단",
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "20-12": {
+   "r": [
+    "choijy-nasal-rhinitis#만곡 · 혈종 · 농양"
+   ]
+  },
+  "20-2Q-10": {
+   "r": [
+    "choijy-nasal-rhinitis#진단"
+   ]
+  },
+  "20-2Q-12": {
+   "r": [
+    "choijy-nasal-rhinitis#비인두 혈관섬유종"
+   ]
+  },
+  "20-13": {
+   "r": [
+    "do-oral-pharynx-esophagus#혀의 신경지배"
+   ]
+  },
+  "20-14": {
+   "r": [
+    "do-oral-pharynx-esophagus#편도주위농양"
+   ]
+  },
+  "20-15": {
+   "r": [
+    "do-oral-pharynx-esophagus#혀의 신경지배",
+    "do-oral-pharynx-esophagus#급성 편도염 · 편도절제"
+   ]
+  },
+  "20-16": {
+   "r": [
+    "do-oral-pharynx-esophagus#비인두암"
+   ]
+  },
+  "20-2Q-13": {
+   "r": [
+    "do-salivary-larynx#타석증"
+   ]
+  },
+  "20-2Q-14": {
+   "r": [
+    "do-salivary-larynx#후두 유두종"
+   ]
+  },
+  "20-2Q-15": {
+   "r": [
+    "do-salivary-larynx#후두연화증"
+   ]
+  },
+  "20-2Q-16": {
+   "r": [
+    "do-salivary-larynx#성대결절"
+   ]
+  },
+  "20-2Q-19": {
+   "r": [
+    "do-salivary-larynx#역류성 후두염"
+   ]
+  },
+  "20-2Q-20": {
+   "r": [
+    "do-salivary-larynx#양성 종양"
+   ]
+  },
+  "20-2Q-17": {
+   "r": [
+    "do-neck#갑상설관 낭종"
+   ]
+  },
+  "20-2Q-18": {
+   "r": [
+    "do-neck#결핵성 림프절염"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "cho-otitis-media#종골절 vs 횡골절"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "cho-otitis-media#만성 중이염 · 후천 진주종",
+    "cho-otitis-media#선천 진주종"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "cho-inner-ear-facial#장액성 vs 화농성"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "cho-inner-ear-facial#평가 · 검사",
+    "cho-otitis-media#외상성 안면마비"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "23-2Q-02": {
+   "r": [
+    "cho-inner-ear-facial#장액성 vs 화농성",
+    "cho-otitis-media#합병증"
+   ]
+  },
+  "23-2Q-05": {
+   "r": [
+    "cho-otitis-media#종골절 vs 횡골절"
+   ]
+  },
+  "23-2Q-06": {
+   "r": [
+    "cho-otitis-media#이경화증"
+   ]
+  },
+  "23-2Q-07": {
+   "r": [
+    "cho-inner-ear-facial#보청기 · 인공와우"
+   ]
+  },
+  "23-2Q-08": {
+   "r": [
+    "cho-inner-ear-facial#신생아 청력 1-3-6"
+   ]
+  },
+  "22-2Q-43": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "22-2Q-44": {
+   "r": [
+    "cho-otitis-media#만성 중이염 · 후천 진주종"
+   ]
+  },
+  "22-2Q-45": {
+   "r": [
+    "cho-otitis-media#합병증"
+   ]
+  },
+  "22-2Q-46": {
+   "r": [
+    "cho-inner-ear-facial#평가 · 검사",
+    "cho-otitis-media#외상성 안면마비"
+   ]
+  },
+  "22-2Q-47": {
+   "r": [
+    "cho-inner-ear-facial#장액성 vs 화농성"
+   ]
+  },
+  "21-2Q-01": {
+   "r": [
+    "cho-otitis-media#선천 진주종"
+   ]
+  },
+  "21-2Q-02": {
+   "r": [
+    "cho-otitis-media#만성 중이염 · 후천 진주종"
+   ]
+  },
+  "21-2Q-05": {
+   "r": [
+    "cho-otitis-media#외상성 안면마비",
+    "cho-inner-ear-facial#평가 · 검사"
+   ]
+  },
+  "21-2Q-06": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "21-2Q-08": {
+   "r": [
+    "cho-inner-ear-facial#신생아 청력 1-3-6"
+   ]
+  },
+  "20-01": {
+   "r": [],
+   "n": "- 귀의 감각신경: 삼차신경(V3 이개측두신경) · 안면신경(Ⅶ) · 설인신경(Ⅸ, Jacobson 신경) · 미주신경(Ⅹ, Arnold 신경) · 경신경 C2·C3\n- 이 신경이 분포하는 다른 부위(치아·턱관절·인두·편도·후두·경추)의 병변이 귀 통증으로 느껴지는 것이 연관이통\n- 설하신경(Ⅻ)은 혀의 운동신경으로 귀에 분포하지 않음 — 설인신경(Ⅸ)과 헷갈리게 내는 선지",
+   "nb": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능 (연관 부위 예시는 교과서)"
+  },
+  "20-04": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "20-2Q-03": {
+   "r": [
+    "cho-inner-ear-facial#보청기 · 인공와우"
+   ]
+  },
+  "20-2Q-04": {
+   "r": [
+    "cho-otitis-media#만성 중이염 · 후천 진주종",
+    "cho-otitis-media#선천 진주종"
+   ]
+  },
+  "20-2Q-05": {
+   "r": [
+    "cho-otitis-media#합병증"
+   ]
+  },
+  "20-2Q-06": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "cho-otitis-media#급성 중이염"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "cho-otitis-media#이관 기능부전"
+   ]
+  },
+  "23-2Q-01": {
+   "r": [
+    "cho-otitis-media#급성 중이염"
+   ]
+  },
+  "23-2Q-03": {
+   "r": [
+    "cho-otitis-media#이관 기능부전"
+   ]
+  },
+  "23-2Q-04": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "22-2Q-41": {
+   "r": [
+    "cho-otitis-media#합병증"
+   ]
+  },
+  "22-2Q-42": {
+   "r": [
+    "cho-inner-ear-facial#이독성 약물"
+   ]
+  },
+  "22-2Q-48": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "21-2Q-03": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염",
+    "cho-otitis-media#급성 중이염"
+   ]
+  },
+  "21-2Q-04": {
+   "r": [
+    "cho-otitis-media#이관 기능부전"
+   ]
+  },
+  "21-2Q-07": {
+   "r": [
+    "cho-inner-ear-facial#보청기 · 인공와우"
+   ]
+  },
+  "20-02": {
+   "r": [
+    "nam-auditory-vestibular#임피던스 정합"
+   ]
+  },
+  "20-03": {
+   "r": [
+    "cho-otitis-media#외이도염 · 이성 대상포진"
+   ]
+  },
+  "20-05": {
+   "r": [
+    "nam-auditory-vestibular#이내근 · 이관"
+   ],
+   "n": "- 음향반사(등골근반사) 경로: 8번 뇌신경(구심) → 뇌간(와우핵·상올리브핵) → 7번 뇌신경(원심) → 등골근 수축\n- 이내근: 등골근 = 안면신경, 고막장근 = 삼차신경(V3) — 큰 소리에 반사적으로 수축해 이소골 증폭을 줄임\n- 구개범장근은 이관을 직접 여는 근육(구개범거근은 보조)이라 음향반사와 무관",
+   "nb": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능"
+  },
+  "20-06": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염"
+   ],
+   "n": "- 전정보상: 한쪽 전정 기능이 떨어진 뒤 중추(소뇌·뇌간)가 좌우 불균형을 다시 맞추는 과정\n- 보상을 늦추는 것: 전정억제제 — barbiturate, 알코올, diazepam 등 benzodiazepine, 항히스타민제 (급성기 짧게만 쓰기)\n- 보상을 촉진하는 것: 카페인, ACTH, amphetamine 같은 흥분성 약물 + 조기 전정재활운동",
+   "nb": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능"
+  },
+  "20-07": {
+   "r": [
+    "nam-vestibular-external-ear#진단 흐름 · 반고리관별 요약"
+   ],
+   "n": "- 말초성 어지럼: 회전성, 체위·머리 위치에 따라 변동, 오심·구토 같은 자율신경 증상이 어지럼 강도와 비례, 난청·이명 동반 가능, 시간이 지나면 보상되어 좋아짐\n- 중추성 어지럼: 비회전성(불안정감)이 많고 지속적, 잘 보상되지 않음, 의식장애·신경학적 결손 동반 가능, 어지럼에 비해 오심·구토가 약하거나 불균형\n- 반복 기출 — 선지를 말초/중추 특징으로 하나씩 나눠 보면 풀림",
+   "nb": "26 학습부 07번(검안) · 청각기관 및 전정계의 구조와 기능"
+  },
+  "20-08": {
+   "r": [
+    "cho-inner-ear-facial#신생아 청력 1-3-6"
+   ]
+  },
+  "20-2Q-01": {
+   "r": [
+    "cho-otitis-media#선천 진주종"
+   ]
+  },
+  "20-2Q-02": {
+   "r": [
+    "cho-inner-ear-facial#이독성 약물"
+   ]
+  },
+  "20-2Q-07": {
+   "r": [
+    "cho-inner-ear-facial#Bell 마비 · Ramsay Hunt",
+    "cho-otitis-media#외이도염 · 이성 대상포진"
+   ]
+  },
+  "22-2Q-12": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술",
+    "ko-cataract#수술 후 · 후발 백내장",
+    "ko-cataract#선천 백내장"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "ko-cataract#기전 · 원인"
+   ]
+  },
+  "23-2Q-43": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술"
+   ]
+  },
+  "23-2Q-44": {
+   "r": [
+    "ko-cataract#수술 후 · 후발 백내장",
+    "ko-cataract#치료 · 초음파유화술"
+   ]
+  },
+  "23-2Q-45": {
+   "r": [
+    "ko-cataract#증상"
+   ]
+  },
+  "23-2Q-46": {
+   "r": [
+    "ko-cataract#기전 · 원인"
+   ]
+  },
+  "22-2Q-09": {
+   "r": [
+    "ko-cataract#기전 · 원인",
+    "ko-cataract#수정체 유발 녹내장"
+   ]
+  },
+  "22-2Q-11": {
+   "r": [
+    "ko-cataract#수술 후 · 후발 백내장"
+   ]
+  },
+  "20-2Q-39": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술",
+    "ko-cataract#수술 후 · 후발 백내장"
+   ]
+  },
+  "21-49": {
+   "r": [
+    "ko-cataract#해부 · 투명 구조물"
+   ]
+  },
+  "21-50": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술"
+   ]
+  },
+  "21-52": {
+   "r": [
+    "ko-cataract#증상"
+   ]
+  },
+  "20-2Q-37": {
+   "r": [
+    "ko-cataract#증상"
+   ]
+  },
+  "20-2Q-38": {
+   "r": [
+    "ko-cataract#수정체 유발 녹내장",
+    "ko-cataract#수술 후 · 후발 백내장",
+    "ko-cataract#기전 · 원인"
+   ]
+  },
+  "20-41": {
+   "r": [
+    "ko-cataract#해부 · 투명 구조물"
+   ]
+  },
+  "21-2Q-42": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단"
+   ]
+  },
+  "21-2Q-43": {
+   "r": [
+    "yang-eye-structure-exam#유리체 · 방수",
+    "kimst-uvea-vitreous-glaucoma#개방각녹내장"
+   ]
+  },
+  "23-2Q-48": {
+   "r": [
+    "ko-cornea-conjunctiva#노인환 · 기타"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "ko-cornea-conjunctiva#세균 각막궤양"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "ko-cornea-conjunctiva#알레르기 결막염"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "ko-cornea-conjunctiva#자연 방어기전"
+   ]
+  },
+  "23-2Q-47": {
+   "r": [
+    "ko-cornea-conjunctiva#세균 각막궤양"
+   ]
+  },
+  "23-2Q-49": {
+   "r": [
+    "ko-cornea-conjunctiva#정상 각막"
+   ]
+  },
+  "23-2Q-50": {
+   "r": [
+    "ko-cornea-conjunctiva#알레르기 결막염"
+   ]
+  },
+  "22-2Q-05": {
+   "r": [
+    "ko-cornea-conjunctiva#정상 각막"
+   ]
+  },
+  "22-2Q-06": {
+   "r": [
+    "ko-cornea-conjunctiva#자연 방어기전"
+   ]
+  },
+  "22-2Q-07": {
+   "r": [
+    "ko-cornea-conjunctiva#알레르기 결막염",
+    "ko-cornea-conjunctiva#세균 결막염"
+   ]
+  },
+  "21-2Q-44": {
+   "r": [
+    "ko-cornea-conjunctiva#세균 각막궤양"
+   ]
+  },
+  "21-2Q-45": {
+   "r": [
+    "ko-cornea-conjunctiva#가시아메바 · 바이러스"
+   ]
+  },
+  "21-2Q-46": {
+   "r": [
+    "ko-cornea-conjunctiva#정상 각막"
+   ]
+  },
+  "21-2Q-47": {
+   "r": [
+    "ko-cornea-conjunctiva#진균 각막염"
+   ]
+  },
+  "21-2Q-48": {
+   "r": [
+    "ko-cornea-conjunctiva#유행성각결막염"
+   ]
+  },
+  "20-2Q-33": {
+   "r": [
+    "ko-cornea-conjunctiva#유행성각결막염"
+   ]
+  },
+  "20-2Q-34": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단"
+   ]
+  },
+  "20-2Q-35": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#급성 폐쇄각녹내장"
+   ]
+  },
+  "20-2Q-36": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단",
+    "kimst-uvea-vitreous-glaucoma#개방각녹내장"
+   ]
+  },
+  "20-2Q-40": {
+   "r": [
+    "ko-cornea-conjunctiva#안구건조증"
+   ]
+  },
+  "20-42": {
+   "r": [
+    "ko-cornea-conjunctiva#정상 각막"
+   ]
+  },
+  "20-43": {
+   "r": [
+    "ko-cornea-conjunctiva#정상 각막",
+    "ko-cornea-conjunctiva#노인환 · 기타"
+   ]
+  },
+  "20-44": {
+   "r": [
+    "ko-cornea-conjunctiva#가시아메바 · 바이러스"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "kimdh-eom-strabismus#주기능 · 보조기능"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "kimdh-eom-strabismus#사시 검사"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "kimdh-eom-strabismus#이상 머리 위치"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "kimdh-neuro-ophthalmology#PPRF · MLF"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
+   ]
+  },
+  "23-57": {
+   "r": [
+    "kimdh-eom-strabismus#사시 검사"
+   ]
+  },
+  "23-58": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "22-2Q-13": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "22-2Q-14": {
+   "r": [
+    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
+   ]
+  },
+  "22-2Q-15": {
+   "r": [
+    "kimdh-eom-strabismus#사시 검사"
+   ]
+  },
+  "22-2Q-16": {
+   "r": [
+    "kimdh-eom-strabismus#간헐 외사시"
+   ]
+  },
+  "22-2Q-20": {
+   "r": [
+    "kimdh-neuro-ophthalmology#뇌신경 마비"
+   ]
+  },
+  "21-2Q-29": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "21-2Q-30": {
+   "r": [
+    "kimdh-eom-strabismus#주기능 · 보조기능"
+   ]
+  },
+  "21-2Q-31": {
+   "r": [
+    "kimdh-eom-strabismus#사시 검사"
+   ]
+  },
+  "21-2Q-32": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "21-2Q-35": {
+   "r": [
+    "kimdh-eom-strabismus#마비 사시"
+   ]
+  },
+  "20-2Q-43": {
+   "r": [
+    "kimdh-eom-strabismus#영아 내사시",
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "kimdh-neuro-ophthalmology#해부 · 외상"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "23-2Q-39": {
+   "r": [
+    "kimdh-neuro-ophthalmology#허혈시신경병증"
+   ]
+  },
+  "23-2Q-40": {
+   "r": [
+    "kimdh-neuro-ophthalmology#호르너 · Ⅲ 동맥류"
+   ]
+  },
+  "23-2Q-41": {
+   "r": [
+    "kimdh-neuro-ophthalmology#뇌신경 마비"
+   ]
+  },
+  "23-2Q-42": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경",
+    "kimdh-neuro-ophthalmology#호르너 · Ⅲ 동맥류"
+   ]
+  },
+  "22-2Q-17": {
+   "r": [
+    "kimdh-neuro-ophthalmology#해부 · 외상"
+   ]
+  },
+  "22-2Q-18": {
+   "r": [
+    "kimdh-neuro-ophthalmology#독성 · 유전 · 영양"
+   ]
+  },
+  "22-2Q-19": {
+   "r": [
+    "kimdh-neuro-ophthalmology#호르너 · Ⅲ 동맥류"
+   ]
+  },
+  "22-50": {
+   "r": [
+    "yang-eye-structure-exam#홍채 · 섬모체",
+    "yang-eye-structure-exam#유리체 · 방수"
+   ]
+  },
+  "21-2Q-33": {
+   "r": [
+    "kimdh-neuro-ophthalmology#시신경염"
+   ]
+  },
+  "21-2Q-34": {
+   "r": [
+    "kimdh-neuro-ophthalmology#긴장동공 · Argyll-Robertson"
+   ]
+  },
+  "21-2Q-36": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "20-2Q-44": {
+   "r": [
+    "kimdh-neuro-ophthalmology#뇌신경 마비",
+    "kimdh-eom-strabismus#이상 머리 위치"
+   ]
+  },
+  "20-2Q-45": {
+   "r": [
+    "kimdh-neuro-ophthalmology#시신경염"
+   ]
+  },
+  "20-2Q-46": {
+   "r": [
+    "kimdh-neuro-ophthalmology#호르너 · Ⅲ 동맥류"
+   ]
+  },
+  "20-2Q-48": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "yang-eye-structure-exam#공막 · 사상판"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#위치 분류"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#감염성"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "yang-eye-structure-exam#각막"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "yang-eye-structure-exam#세극등현미경",
+    "yang-eye-structure-exam#안저 · 영상"
+   ]
+  },
+  "25-50": {
+   "r": [
+    "kimdh-neuro-ophthalmology#시신경염"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "yang-eye-structure-exam#눈물기관",
+    "ko-cornea-conjunctiva#안구건조증"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "yang-eye-structure-exam#망막 10층"
+   ]
+  },
+  "23-52": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#후유리체박리"
+   ]
+  },
+  "23-54": {
+   "r": [
+    "yang-eye-structure-exam#안저 · 영상"
+   ]
+  },
+  "22-49": {
+   "r": [
+    "yang-eye-structure-exam#맥락막"
+   ]
+  },
+  "22-51": {
+   "r": [
+    "yang-eye-structure-exam#세극등현미경"
+   ]
+  },
+  "22-52": {
+   "r": [
+    "yang-eye-structure-exam#안저 · 영상"
+   ]
+  },
+  "20-2Q-41": {
+   "r": [
+    "kimdh-eom-strabismus#주기능 · 보조기능"
+   ]
+  },
+  "20-2Q-47": {
+   "r": [
+    "kimdh-neuro-ophthalmology#PPRF · MLF",
+    "kimdh-neuro-ophthalmology#뇌신경 마비"
+   ]
+  },
+  "22-2Q-36": {
+   "r": [
+    "kimms-skin-tumors#4가지 유형 · ABCDE"
+   ]
+  },
+  "23-2Q-24": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#신경섬유종증",
+    "kimms-skin-tumors#NF1"
+   ]
+  },
+  "23-2Q-28": {
+   "r": [
+    "kimms-skin-tumors#적응증 · 과정",
+    "kimms-skin-tumors#기저세포암"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "kimms-skin-tumors#광선각화증",
+    "kimms-skin-tumors#보웬병"
+   ]
+  },
+  "23-2Q-30": {
+   "r": [
+    "kimms-skin-tumors#편평세포암 · 머켈세포암"
+   ]
+  },
+  "22-2Q-30": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#신경섬유종증",
+    "kimms-skin-tumors#NF1"
+   ]
+  },
+  "22-2Q-34": {
+   "r": [
+    "kimms-skin-tumors#적응증 · 과정",
+    "kimms-skin-tumors#기저세포암"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "kimms-skin-tumors#보웬병",
+    "kimms-skin-tumors#광선각화증"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "kimms-skin-tumors#적응증 · 과정"
+   ]
+  },
+  "20-2Q-30": {
+   "r": [
+    "kimms-skin-tumors#보웬병",
+    "kimms-skin-tumors#광선각화증"
+   ]
+  },
+  "20-2Q-31": {
+   "r": [
+    "kimms-skin-tumors#기저세포암",
+    "kimms-skin-tumors#적응증 · 과정"
+   ]
+  },
+  "22-2Q-35": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#남성형 · 여성형 탈모"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "kimms-skin-tumors#자외선"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#보통천포창"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#옴"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "na-hair-nail-systemic#베체트병"
+   ]
+  },
+  "23-2Q-23": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#가려움증 분류"
+   ]
+  },
+  "23-2Q-25": {
+   "r": [
+    "kimms-skin-tumors#자외선"
+   ]
+  },
+  "23-2Q-26": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#굳은살 · 티눈"
+   ]
+  },
+  "23-2Q-27": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#옴"
+   ]
+  },
+  "23-2Q-29": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#남성형 · 여성형 탈모"
+   ]
+  },
+  "22-2Q-31": {
+   "r": [
+    "kimms-skin-tumors#자외선"
+   ]
+  },
+  "22-2Q-32": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#굳은살 · 티눈"
+   ]
+  },
+  "22-2Q-33": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#옴"
+   ]
+  },
+  "20-2Q-29": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#옴"
+   ]
+  },
+  "20-2Q-32": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#남성형 · 여성형 탈모"
+   ]
+  },
+  "20-32": {
+   "r": [
+    "kimms-skin-tumors#자외선"
+   ]
+  },
+  "20-33": {
+   "r": [
+    "kimms-skin-tumors#모반 · 흑자"
+   ]
+  },
+  "21-37": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#신경섬유종증",
+    "kimms-skin-tumors#NF1"
+   ]
+  },
+  "21-40": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#보통천포창"
+   ]
+  },
+  "20-31": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#신경섬유종증",
+    "kimms-skin-tumors#NF1"
+   ]
+  },
+  "20-34": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#보통천포창"
+   ]
+  },
+  "V01": {
+   "r": [
+    "na-mycosis-ntm#스포로트릭스증"
+   ]
+  },
+  "V02": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "V03": {
+   "r": [
+    "na-eczema-drug-urticaria#다형홍반",
+    "na-eczema-drug-urticaria#SJS · TEN"
+   ]
+  },
+  "V04": {
+   "r": [
+    "shin-immunology-papulosquamous#T 세포 분화"
+   ]
+  },
+  "V05": {
+   "r": [
+    "shin-immunology-papulosquamous#장미색잔비늘증"
+   ]
+  },
+  "V06": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "V07": {
+   "r": [
+    "yang-eyelid-orbit#피지샘암",
+    "yang-eyelid-orbit#콩다래끼"
+   ]
+  },
+  "V08": {
+   "r": [
+    "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "V09": {
+   "r": [
+    "kimst-retina#망막동맥폐쇄"
+   ]
+  },
+  "V10": {
+   "r": [
+    "nam-vestibular-external-ear#후반고리관 BPPV",
+    "nam-vestibular-external-ear#수평반고리관 BPPV"
+   ]
+  },
+  "V11": {
+   "r": [
+    "nam-vestibular-external-ear#소뇌경색 (중추성)",
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "V12": {
+   "r": [
+    "nam-vestibular-external-ear#이개혈종"
+   ]
+  },
+  "V13": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장"
+   ]
+  },
+  "V14": {
+   "r": [
+    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드",
+    "choi-adnexa-treatment#국소제 원리"
+   ]
+  },
+  "V15": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "V16": {
+   "r": [
+    "choijy-nasal-rhinitis#술식",
+    "choijy-nasal-rhinitis#비밸브 평가"
+   ]
+  },
+  "V17": {
+   "r": [
+    "do-oral-pharynx-esophagus#편도주위농양"
+   ]
+  },
+  "V18": {
+   "r": [
+    "do-oral-pharynx-esophagus#비인두암"
+   ]
+  },
+  "V19": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "V20": {
+   "r": [
+    "cho-inner-ear-facial#장액성 vs 화농성"
+   ]
+  },
+  "V21": {
+   "r": [
+    "cho-otitis-media#외상성 안면마비",
+    "cho-inner-ear-facial#평가 · 검사"
+   ]
+  },
+  "V22": {
+   "r": [
+    "ko-cornea-conjunctiva#노인환 · 기타"
+   ]
+  },
+  "V23": {
+   "r": [
+    "ko-cataract#수술 후 · 후발 백내장"
+   ]
+  },
+  "V24": {
+   "r": [
+    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
+   ]
+  },
+  "V25": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "V26": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "V27": {
+   "r": [
+    "kimms-skin-tumors#NF1",
+    "kimms-pruritus-genetic-bullous#신경섬유종증"
+   ]
+  },
+  "V28": {
+   "r": [
+    "kimms-skin-tumors#절제연 · 감시림프절",
+    "kimms-skin-tumors#4가지 유형 · ABCDE"
+   ]
+  },
+  "P001": {
+   "r": [
+    "yang-eye-structure-exam#각막"
+   ]
+  },
+  "P002": {
+   "r": [
+    "yang-eye-structure-exam#망막 10층"
+   ]
+  },
+  "P003": {
+   "r": [
+    "yang-eye-structure-exam#유리체 · 방수"
+   ]
+  },
+  "P004": {
+   "r": [
+    "yang-eye-structure-exam#황반 · 시신경유두",
+    "yang-eye-structure-exam#맥락막"
+   ]
+  },
+  "P005": {
+   "r": [
+    "yang-eye-structure-exam#각막"
+   ]
+  }
+ }
+}
