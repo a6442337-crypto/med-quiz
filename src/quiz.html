@@ -89,6 +89,8 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .opt b{font-weight:600;color:var(--sub)}.opt>span:not(.orig){flex:1}
 .opt.sel{background:#F3F6FE;color:var(--pri);font-weight:700}.opt.sel .dot{border:5px solid var(--pri)}.opt.sel b{color:var(--pri)}
 .opt.ok{background:#F3F6FE;color:var(--pri);font-weight:700}.opt.ok .dot{border:5px solid var(--pri)}.opt.ok b{color:var(--pri)}
+.opt.multi .dot{border-radius:4px}.opt.multi.sel .dot,.opt.multi.ok .dot,.opt.multi.bad .dot{border-width:9px}
+.mhint{font-size:13px;font-weight:700;color:var(--pri);margin:4px 0 8px}
 .opt.bad{background:var(--badbg);color:var(--bad-ink);font-weight:700}.opt.bad .dot{border:5px solid var(--bad)}.opt.bad b{color:var(--bad-ink)}
 .opt.struck>span:not(.orig){color:#A3A7B0;text-decoration:line-through}.opt.struck b{color:#A3A7B0}
 .orig{font-size:12px;color:var(--mute);font-weight:400;white-space:nowrap}
@@ -249,9 +251,17 @@ ai:'<svg width="14" height="15" viewBox="5.3 2.8 15.9 17.4" aria-hidden="true"><
  flt:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'};
 /* 주관식(t='s'): 답 = {txt, auto, ok}. auto는 acc(인정 답) 중 하나가 입력에 들어 있으면 true, acc가 비어 있으면(여러 항목을 써야 하는 문항) null → 스스로 채점 */
 const isS=x=>x.t==='s';
+/* 복수 정답(t:'m'): a는 정답 선지 번호 배열, 답도 배열로 저장. 모두 맞게 골라야 정답 */
+const isM=x=>x.t==='m';
+const isA=(x,i)=>isM(x)?x.a.includes(i):i===x.a;
+const eqA=(x,a)=>isM(x)?(Array.isArray(a)&&a.length===x.a.length&&a.every(i=>x.a.includes(i))):a===x.a;
+const mine=(a,i)=>Array.isArray(a)?a.includes(i):a===i;
+const cirOf=(x,P,v)=>{const L=v===undefined?(isM(x)?x.a:[x.a]):(Array.isArray(v)?v:[v]);return L.map(i=>P?P.indexOf(i):i).sort((p,q)=>p-q).map(i=>CIR[i]).join('')};
+const togA=(a,i)=>{const s=Array.isArray(a)?a.slice():[];const k=s.indexOf(i);if(k<0)s.push(i);else s.splice(k,1);s.sort((p,q)=>p-q);return s.length?s:undefined};
+const KIND=x=>x.fa?'형성평가':(x.v?(x.pred?'예상 문제':'변형'):'');
 const NRM=t=>String(t).toLowerCase().normalize('NFC').replace(/[\s\-–·.,'’"()\/_~:;]/g,'');
 const autoGrade=(x,t)=>{if(!(x.acc||[]).length)return null;const n=NRM(t);return !!n&&x.acc.some(a=>{const m=NRM(a);return m&&n.includes(m)})};
-const right=(x,a)=>isS(x)?!!(a&&a.ok):a===x.a;
+const right=(x,a)=>isS(x)?!!(a&&a.ok):eqA(x,a);
 const nS=D.q.filter(isS).length;
 /* 시험일 D-day */
 (()=>{if(!M.exam)return;const t=new Date();t.setHours(0,0,0,0);const d=Math.round((new Date(M.exam+'T00:00:00')-t)/864e5);const e=$('#dd');e.textContent=d>0?`D-${d}`:d===0?'D-day':'시험 끝';if(d<0)e.classList.add('past')})();
@@ -261,7 +271,7 @@ const yrsOf=x=>x.v?((byId[x.base]||{}).y||[]):(x.y||[]);
 function pool(){let q=D.q.filter(x=>st.chs.has(x.ch));
  if(st.yrs.size<YEARS.length)q=q.filter(x=>yrsOf(x).some(y=>st.yrs.has(y)));
  if(st.fmt==='mc')q=q.filter(x=>!isS(x));if(st.fmt==='s')q=q.filter(isS);
- if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v);
+ if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);
  if(st.kind==='bm')q=q.filter(x=>bm.has(x.id));
  if(st.kind==='wrong')q=q.filter(x=>wrong.has(x.id)).concat(Object.values(wdyn).filter(x=>st.chs.has(x.ch)));return q}
 const varyChs=()=>new Set([...st.chs].filter(c=>isVary(MODE[c])));
@@ -315,7 +325,7 @@ function study(){
  <div class="form">
  ${frow('교수님 · 파트',`${st.chs.size}/${M.ch.length} 선택`,`<div class="pc" id="chs"><button class="chip all ${allC?'on':''}" data-all>전체 선택</button>${M.ch.map(c=>`<button class="chip ${st.chs.has(c.id)&&!allC?'on':''}" data-c="${c.id}" title="${esc(c.why||'')}"><b>${esc(c.prof)} <span class="md ${isVary(c.mode)?'vary':''}">${MODEL[c.mode]||c.mode}</span>${TAGH(c)}</b><small>${esc(c.title.replace(/^[^.]+\.\s*/,''))}</small></button>`).join('')}</div>`)}
  ${YEARS.length>1?frow('출제 연도','',YEARS.map(y=>`<button class="chip ${st.yrs.has(y)?'on':''}" data-y="${y}">${y}</button>`).join('')):''}
- ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
+ ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),...(D.q.some(x=>x.fa)?[['fa',`형성평가 ${D.q.filter(x=>x.fa).length}`]]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
  ${nS?frow('문제 형식','',[['all','전체'],['mc','객관식만'],['s',`주관식만 ${nS}`]].map(([k,t])=>`<button class="chip ${st.fmt===k?'on':''}" data-f="${k}">${t}</button>`).join('')):''}
  ${frow('순서 · 문항 수','',[['shuffle','무작위'],['seq','문제집 순서']].map(([k,t])=>`<button class="chip ${st.order===k?'on':''}" data-o="${k}">${t}</button>`).join('')+'<span style="width:10px"></span>'+[10,20,50,0].map(n=>`<button class="chip ${st.n===n?'on':''}" data-n="${n}">${n||'전부'}</button>`).join(''))}
  ${frow('선지 순서','',[[true,'섞기'],[false,'원래 순서']].map(([k,t])=>`<button class="chip ${st.mix===k?'on':''}" data-m="${k}">${t}</button>`).join(''))}
@@ -338,7 +348,7 @@ function study(){
  const qi=$('#q'),qr=$('#qres');
  qi.oninput=()=>{const t=NRM(qi.value);if(t.length<2){qr.classList.remove('on');return}
   const hit=D.q.filter(x=>!x.dyn&&NRM(plain(x.stem)+' '+(x.o||[]).join(' ')+' '+(x.g||'')+' '+(x.E||'')+' '+(x.A||'')).includes(t));
-  qr.innerHTML=hit.length?`<button class="all" data-qa>검색된 ${hit.length}문항 모두 풀기 →</button>`+hit.slice(0,8).map(x=>`<button data-qid="${esc(x.id)}"><div>${esc(plain(x.stem).slice(0,80))}…</div><div class="m">${esc(PROF[x.ch])} 교수님 · ${x.v?'변형':esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</div></button>`).join(''):'<div class="small" style="padding:10px 12px">찾는 문항이 없어요. 다른 낱말로 찾아보세요.</div>';
+  qr.innerHTML=hit.length?`<button class="all" data-qa>검색된 ${hit.length}문항 모두 풀기 →</button>`+hit.slice(0,8).map(x=>`<button data-qid="${esc(x.id)}"><div>${esc(plain(x.stem).slice(0,80))}…</div><div class="m">${esc(PROF[x.ch])} 교수님 · ${x.v?KIND(x):esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</div></button>`).join(''):'<div class="small" style="padding:10px 12px">찾는 문항이 없어요. 다른 낱말로 찾아보세요.</div>';
   qr.classList.add('on');
   qr.querySelectorAll('[data-qid]').forEach(b=>b.onclick=()=>{const i=hit.findIndex(x=>x.id===b.dataset.qid);startRun(hit);run.i=i;show()});
   const qa=qr.querySelector('[data-qa]');if(qa)qa.onclick=()=>startRun(hit,{title:'검색: '+qi.value})};
@@ -350,8 +360,8 @@ function baseTag(x){const b=byId[x.base];return b?`원본 ${b.keys.map(k=>`20${k
 /* 검증 표시: ok=false → 미검증, vb='초안'|'검안' → 그 자료로 검증, vb='교과서' → 강의 근거 없어 교과서·진료지침으로 확인, vb 없음(옛 데이터) → 검증 */
 const VL=x=>x.ok===false?'미검증':(x.vb==='교과서'?'교과서로 확인함':(x.vb==='25학습부'?'2025 학습부로 검증됨':(x.vb?x.vb+'으로 검증됨':'검증됨')));
 function tags(x){const u=`<span class="${x.ok===false?'u':(x.vb==='초안'||x.vb==='25학습부'?'k1':'k2')}">${x.ok===false?'미검증':(x.vb==='교과서'?'교과서 확인':(x.vb==='25학습부'?'25 학습부 검증':(x.vb?x.vb+' 검증':'검증')))}</span>`;
- if(x.v)return `<span class="v">${x.pred?(isS(x)?'예상 주관식':'예상 문제'):'변형'+(x.lv?' · '+(LVL[x.lv]||x.lv):'')}</span>${u}<span class="g">${esc(x.dyn?x.N:baseTag(x))}</span>`;
- return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace('-1','')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+u+`<span class="g">${esc(x.g)}</span>`}
+ if(x.v)return `<span class="v">${x.fa?'형성평가':x.pred?(isS(x)?'예상 주관식':'예상 문제'):'변형'+(x.lv?' · '+(LVL[x.lv]||x.lv):'')}</span>${u}<span class="g">${esc(x.dyn?x.N:baseTag(x))}</span>`;
+ return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace('-1','')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+(isM(x)?'<span class="s">복수 정답</span>':'')+u+`<span class="g">${esc(x.g)}</span>`}
 const H=x=>hist[x.id]||[0,0];
 function rec(x,ok){const h=H(x);hist[x.id]=[h[0]+1,h[1]+(ok?1:0)];LS.set('hist',hist)}
 function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('wrong_dyn',wdyn)}else{if(ok)wrong.delete(x.id);else wrong.add(x.id);LS.set('wrong',[...wrong])}}
@@ -413,15 +423,15 @@ function show(){if(run.exam)return examShow();
  if(run.tid!==x.id){run.tid=x.id;run.ts=Date.now()}
  if(isS(x))return showS(x,a);
  if(!run.perm)run.perm={};if(!run.perm[x.id])run.perm[x.id]=st.mix?shuffle(x.o.map((_,i)=>i)):x.o.map((_,i)=>i);
- const P=run.perm[x.id],moved=P.some((v,i)=>v!==i);const sel=done?a:run.sel[x.id];const sk=run.strk[x.id]||{};const ok=a===x.a;
+ const P=run.perm[x.id],moved=P.some((v,i)=>v!==i);const sel=done?a:run.sel[x.id];const sk=run.strk[x.id]||{};const ok=eqA(x,a);const M2=isM(x);
  app.innerHTML=`${sbar()}<article class="qv">${qhead(x)}${body(x)}
- <div role="radiogroup" aria-label="선지">${P.map((i,pos)=>{const c=done?(i===x.a?'ok':(i===a?'bad':'')):(sel===i?'sel':'');return `<div class="ch"><button class="opt ${c} ${sk[i]&&!done?'struck':''}" data-i="${i}" role="radio" aria-checked="${sel===i}" ${done?'disabled':''}><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span>${done&&moved?`<span class="orig">원래 ${CIR[i]}</span>`:''}</button><span class="ctag ${done&&i===a&&!ok?'b':''}">${done?(i===x.a?'정답':(i===a?'내 답':'')):''}</span>${done?'':`<button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 소거">소거</button>`}</div>`}).join('')}</div>
- ${done?`<div class="ex ${ok?'':'wrong'}"><div class="vd">${ok?'정답입니다.':(a===-1?'답하지 않은 문항이에요.':'오답입니다.')}<span>정답 ${CIR[P.indexOf(x.a)]}${moved?` <span class="origh">(원래 번호 ${x.v?CIR[x.a]:esc(x.A)} · 해설의 선지 번호는 원래 순서 기준)</span>`:(x.v?'':(x.A&&x.A.length>1?` <span class="origh">${esc(x.A)}</span>`:''))}</span></div>${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${cptBox(x)}${rel(x)}</div>`:''}
+ ${M2?'<div class="mhint">정답을 모두 고르세요 (복수 정답 · 모두 맞게 골라야 정답)</div>':''}<div role="${M2?'group':'radiogroup'}" aria-label="선지">${P.map((i,pos)=>{const c=done?(isA(x,i)?'ok':(mine(a,i)?'bad':'')):(mine(sel,i)?'sel':'');return `<div class="ch"><button class="opt ${M2?'multi':''} ${c} ${sk[i]&&!done?'struck':''}" data-i="${i}" role="${M2?'checkbox':'radio'}" aria-checked="${mine(sel,i)}" ${done?'disabled':''}><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span>${done&&moved?`<span class="orig">원래 ${CIR[i]}</span>`:''}</button><span class="ctag ${done&&mine(a,i)&&!isA(x,i)?'b':''}">${done?(isA(x,i)?'정답':(mine(a,i)?'내 답':'')):''}</span>${done?'':`<button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 소거">소거</button>`}</div>`}).join('')}</div>
+ ${done?`<div class="ex ${ok?'':'wrong'}"><div class="vd">${ok?'정답입니다.':(a===-1?'답하지 않은 문항이에요.':'오답입니다.')}<span>정답 ${cirOf(x,P)}${moved?` <span class="origh">(원래 번호 ${x.v?cirOf(x):esc(x.A)} · 해설의 선지 번호는 원래 순서 기준)</span>`:(x.v||isM(x)?'':(x.A&&x.A.length>1?` <span class="origh">${esc(x.A)}</span>`:''))}</span></div>${stat(x)}<h3>해설</h3><div class="et">${esc(x.E)}</div>${exFoot(x)}${cptBox(x)}${rel(x)}</div>`:''}
  <div class="nav"><button class="btn" id="prev" ${run.i?'':'disabled'}>이전</button><span>${done?`<button class="btn pri" id="next">${lastQ()?'결과 보기':'다음 문제'}</button>`:`<button class="btn" id="skipm">모르겠음</button><button class="btn pri" id="chk" ${sel===undefined?'disabled':''}>정답 확인</button>`}</span></div>
  <div class="khint">키보드: 1~${x.o.length} 선지 고르기 · Enter 정답 확인/다음</div></article>`;
- const commit=i=>{run.ans[x.id]=i;mark(x,i===x.a);rec(x,i===x.a);run.sec=Math.round((Date.now()-run.ts)/1000);run.secId=x.id;show()};
- app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(run.sm){run.strk[x.id]={...sk,[i]:!sk[i]}}else run.sel[x.id]=i;show()});
- app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const i=+b.dataset.s;run.strk[x.id]={...sk,[i]:!sk[i]};if(run.sel[x.id]===i&&!sk[i])delete run.sel[x.id];show()});
+ const commit=i=>{run.ans[x.id]=i;mark(x,eqA(x,i));rec(x,eqA(x,i));run.sec=Math.round((Date.now()-run.ts)/1000);run.secId=x.id;show()};
+ app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(run.sm){run.strk[x.id]={...sk,[i]:!sk[i]}}else run.sel[x.id]=M2?togA(run.sel[x.id],i):i;show()});
+ app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const i=+b.dataset.s;run.strk[x.id]={...sk,[i]:!sk[i]};if(mine(run.sel[x.id],i)&&!sk[i])run.sel[x.id]=M2?togA(run.sel[x.id],i):undefined;if(run.sel[x.id]===undefined)delete run.sel[x.id];show()});
  wireHead(x,show);wireNav();wireRel(x);
  $('#prev').onclick=()=>navTo(run.i-1);
  if(done)$('#next').onclick=after;else{$('#chk').onclick=()=>commit(run.sel[x.id]);$('#skipm').onclick=()=>commit(-1)}}
@@ -442,7 +452,7 @@ function showS(x,a){const done=a!==undefined;
 addEventListener('keydown',e=>{if(!run||run.exam||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
  const x=run.q[run.i];if(!x)return;const done=run.ans[x.id]!==undefined;
  if(e.key==='Enter'){const b=$(done?'#next':'#chk');if(b&&!b.disabled){e.preventDefault();b.click()}}
- else if(!done&&!isS(x)&&/^[1-7]$/.test(e.key)){const P=run.perm[x.id];const i=P[+e.key-1];if(i!==undefined){run.sel[x.id]=i;show()}}
+ else if(!done&&!isS(x)&&/^[1-7]$/.test(e.key)){const P=run.perm[x.id];const i=P[+e.key-1];if(i!==undefined){run.sel[x.id]=isM(x)?togA(run.sel[x.id],i):i;show()}}
  else if(e.key==='ArrowRight'&&run.i+1<run.q.length)navTo(run.i+1);else if(e.key==='ArrowLeft'&&run.i)navTo(run.i-1)});
 
 function result(){
@@ -450,7 +460,7 @@ function result(){
  app.innerHTML=`<div class="rh"><h1>풀이 결과</h1>${run.back?`<button class="btn sm pri" id="backr">원래 풀던 문제로 돌아가기 (${run.back.i+1} / ${run.back.q.length})</button>`:''}<button class="btn sm" id="home">처음으로</button><button class="btn sm" id="again">같은 설정으로 새로 풀기</button>${bad.length?`<button class="btn sm ${run.back?'':'pri'}" id="retry">틀린 문제만 다시</button>`:''}</div>
  <div class="sum"><div><span>푼 문제</span><b>${esc(run.title||M.name)}</b></div><div><span>맞힌 문제</span><b class="score">${ok.length} / ${N}</b></div><div><span>정답률</span><b>${Math.round(ok.length/N*100)}%</b></div><div><span>마이노트</span><b>오답 ${wrong.size+Object.keys(wdyn).length} · 북마크 ${bm.size}</b></div></div>
  <div class="small" style="margin-bottom:16px">틀린 문제는 마이노트의 오답에 저장되었습니다.</div>
- ${bad.length?`<div class="sh"><h2 style="font-size:17px">틀린 문제</h2><span class="small">· 눌러서 해설 다시 보기</span></div><div class="wl">${bad.map(x=>`<button data-id="${esc(x.id)}">${x.v?'[변형] ':''}${isS(x)?'[주관식] ':''}${esc(plain(x.stem).slice(0,90))}…</button>`).join('')}</div>`:''}`;
+ ${bad.length?`<div class="sh"><h2 style="font-size:17px">틀린 문제</h2><span class="small">· 눌러서 해설 다시 보기</span></div><div class="wl">${bad.map(x=>`<button data-id="${esc(x.id)}">${x.v?'['+KIND(x)+'] ':''}${isS(x)?'[주관식] ':''}${esc(plain(x.stem).slice(0,90))}…</button>`).join('')}</div>`:''}`;
  $('#home').onclick=home;$('#again').onclick=()=>startRun(build());{const br=$('#backr');if(br)br.onclick=goBack}
  if(bad.length){$('#retry').onclick=()=>startRun(shuffle(bad),{title:'틀린 문제 다시',back:run.back});
  app.querySelectorAll('.wl [data-id]').forEach(d=>d.onclick=()=>{run.i=run.q.findIndex(q=>q.id===d.dataset.id);show();top0()})}
@@ -507,13 +517,13 @@ function examShow(){const x=run.q[run.i],a=run.ans[x.id],N=run.q.length;saveMock
  <div class="pg" style="margin-left:auto;display:flex;align-items:center;gap:6px"><button class="btn sm" id="home">${run.mock?'나가기 (저장됨)':'나가기'}</button><button class="btn sm pri" id="sub">제출하기</button><button class="ib nb" id="prev" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b style="min-width:64px;text-align:center;font-size:14px">${run.i+1} / ${N}</b><button class="ib nb" id="next" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div>
  <div class="ex-wrap"><article class="qv">${qhead(x)}${body(x)}
  ${isS(x)?`<div class="sa"><label for="sa" class="small">답 쓰기 (한글·영어 모두 가능)</label><textarea id="sa" placeholder="답을 적으세요">${esc((a&&a.txt)||'')}</textarea></div>`
- :`<div role="radiogroup" aria-label="선지">${P.map((i,pos)=>`<div class="ch"><button class="opt ${a===i?'sel':''} ${sk[i]?'struck':''}" data-i="${i}" role="radio" aria-checked="${a===i}"><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span></button><button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 오답 표시">오답</button></div>`).join('')}</div><div class="khint">‘오답’을 누르면 확실히 아닌 선지에 줄을 그어 둘 수 있어요. 채점에는 영향이 없어요.</div>`}
+ :`${isM(x)?'<div class="mhint">정답을 모두 고르세요 (복수 정답)</div>':''}<div role="${isM(x)?'group':'radiogroup'}" aria-label="선지">${P.map((i,pos)=>`<div class="ch"><button class="opt ${isM(x)?'multi':''} ${mine(a,i)?'sel':''} ${sk[i]?'struck':''}" data-i="${i}" role="${isM(x)?'checkbox':'radio'}" aria-checked="${mine(a,i)}"><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span></button><button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 오답 표시">오답</button></div>`).join('')}</div><div class="khint">‘오답’을 누르면 확실히 아닌 선지에 줄을 그어 둘 수 있어요. 채점에는 영향이 없어요.</div>`}
  <div class="nav"><button class="btn" id="prev2" ${run.i?'':'disabled'}>이전</button><span>${run.i+1<N?'<button class="btn pri" id="next2">다음</button>':'<button class="btn pri" id="sub2">제출하기</button>'}</span></div></article>
  <aside class="sheetbox" id="gd"><div style="display:flex;justify-content:space-between;align-items:center"><b>답안 번호표</b><span class="small">${nA} / ${N} 표기</span></div>
  <div class="legend"><span><i style="background:var(--pri)"></i>표기함</span><span><i style="background:var(--flag)"></i>다시 보기</span><span><i style="border:2px solid var(--ink);box-sizing:border-box"></i>현재</span></div>
  <div class="grid">${run.q.map((q,j)=>`<button class="${run.flags[q.id]?'flg':(answered(q,run.ans[q.id])?'a':'')} ${j===run.i?'cur':''}" data-j="${j}" title="${esc(PROF[q.ch])}" aria-label="${j+1}번">${j+1}</button>`).join('')}</div></aside></div>
  <div id="cf"></div>`;
- app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{run.ans[x.id]=+b.dataset.i;examShow()});
+ app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(isM(x)){run.ans[x.id]=togA(a,i);if(run.ans[x.id]===undefined)delete run.ans[x.id]}else run.ans[x.id]=i;examShow()});
  app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const i=+b.dataset.s;run.strk[x.id]={...sk,[i]:!sk[i]};examShow()});
  const ta=$('#sa');if(ta)ta.oninput=()=>{run.ans[x.id]={txt:ta.value};saveMock()};
  app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>navTo(+b.dataset.j));
@@ -532,7 +542,7 @@ function submitMock(){run.t1=Date.now();
  for(const x of run.q){const a=run.ans[x.id];
   /* 오답노트에는 답한 문항만 반영(안 푼 문항까지 넣으면 중간에 그만둔 시험이 오답노트를 채운다) */
   if(isS(x)){const t=((a&&a.txt)||'').trim(),au=autoGrade(x,t);run.ans[x.id]={txt:t,auto:au,ok:au===true};if(t){mark(x,au===true);rec(x,au===true)}}
-  else if(a===undefined)run.ans[x.id]=-1;else{mark(x,a===x.a);rec(x,a===x.a)}}
+  else if(a===undefined)run.ans[x.id]=-1;else{mark(x,eqA(x,a));rec(x,eqA(x,a))}}
  run.exam=false;if(run.mock){try{localStorage.removeItem(K('mock_run'))}catch(e){}}
  const ok=run.q.filter(x=>right(x,run.ans[x.id])).length;const hs=LS.get('exam_hist',[]);
  hs.unshift({d:run.t1,t:run.mock?'실전 모의시험':'셀프 시험',ok,n:run.q.length,ms:run.t1-run.t0});LS.set('exam_hist',hs.slice(0,50));
@@ -543,7 +553,7 @@ function mockResult(){const R=run.q.map((x,j)=>({x,j,ok:right(x,run.ans[x.id])})
  const ms=R.filter(r=>!isS(r.x)),ss=R.filter(r=>isS(r.x)),sAuto=ss.filter(r=>run.ans[r.x.id].auto===null).length,nv=R.filter(r=>r.x.v).length;
  const G=profGroups().map(p=>{const qs=R.filter(r=>p.ch.includes(r.x.ch));return {...p,n:qs.length,ok:qs.filter(r=>r.ok).length}}).filter(p=>p.n).sort((a,b)=>a.ok/a.n-b.ok/b.n);
  const rows=(run.rw?R.filter(r=>!r.ok):R);
- const myA=r=>{const a=run.ans[r.x.id];if(isS(r.x))return esc((a&&a.txt)||'(빈칸)').slice(0,40);const P=run.perm&&run.perm[r.x.id]||r.x.o.map((_,i)=>i);return `${a===-1?'—':CIR[P.indexOf(a)]} / ${CIR[P.indexOf(r.x.a)]}`};
+ const myA=r=>{const a=run.ans[r.x.id];if(isS(r.x))return esc((a&&a.txt)||'(빈칸)').slice(0,40);const P=run.perm&&run.perm[r.x.id]||r.x.o.map((_,i)=>i);return `${a===-1||a===undefined?'—':cirOf(r.x,P,a)} / ${cirOf(r.x,P)}`};
  app.innerHTML=`<div class="mock"><div class="rh"><h1>시험 결과</h1><button class="btn sm" id="home">처음으로</button>${N>ok?'<button class="btn sm soft" id="retry">틀린 문제 다시 풀기</button>':''}<button class="btn sm soft" id="rv">1번부터 해설 보기</button><button class="btn sm pri" id="again">${run.mock?'새 모의시험':'같은 설정으로 새 시험'}</button></div>
  <div class="sum"><div><span>시험</span><b>${esc(run.title||M.name+' 셀프 시험')}</b></div><div><span>내 점수</span><b class="score">${ok} / ${N} <span class="small">(${Math.round(ok/N*100)}점 환산)</span></b></div><div><span>객관식 · 주관식</span><b>${ms.filter(r=>r.ok).length}/${ms.length}${ss.length?` · ${ss.filter(r=>r.ok).length}/${ss.length}`:''}</b></div><div><span>걸린 시간</span><b>${fmtT((run.t1||Date.now())-run.t0)}${run.lim?` / ${run.lim}분`:''}</b></div></div>
  <div class="small">변형 문항 ${nv}개 포함${ss.length?` · 주관식은 자동 채점이라 철자·표현 차이로 틀림 처리될 수 있습니다${sAuto?` (여러 항목을 쓰는 ${sAuto}문항은 직접 채점해 주세요)`:''}. 번호를 눌러 해설을 보고 맞음/틀림을 바꾸면 점수에 반영됩니다`:''}.</div>
@@ -551,7 +561,7 @@ function mockResult(){const R=run.q.map((x,j)=>({x,j,ok:right(x,run.ans[x.id])})
  ${run.rt?`<div class="box"><div class="small" style="margin-bottom:12px">정답률 낮은 순${run.mock?' · 문항 수는 수업 시간 기준':''}</div><div class="bars">${G.map(p=>{const pc=Math.round(p.ok/p.n*100);return `<div class="bar2 ${pc<70?'low':''}"><b>${esc(p.prof)}</b><div class="t"><i style="width:${pc}%"></i></div><span class="v">${p.ok}/${p.n} · ${pc}%</span></div>`}).join('')}</div>${SUMM?'<div class="rel" style="margin-top:16px"><a href="summary.html">교수님별 정리표 보러 가기 →</a></div>':''}</div>`
  :`<div class="row" style="margin-bottom:10px"><button class="chip dk ${run.rw?'':'on'}" data-rw="0">전체 ${N}</button><button class="chip dk ${run.rw?'on':''}" data-rw="1">틀린 문제 ${N-ok}</button></div>
  <div class="grid" style="margin-bottom:14px">${R.map(r=>`<button class="${r.ok?'ok':'bad'}" data-j="${r.j}" title="${esc(PROF[r.x.ch])}" aria-label="${r.j+1}번 ${r.ok?'맞음':'틀림'}">${r.j+1}</button>`).join('')}</div>
- <div class="tbl"><table><tr><th>해설</th><th>번호</th><th>결과</th><th>내 답 / 정답</th><th>형식</th><th class="l">교수님</th><th class="l">단원</th></tr>${rows.map(r=>`<tr><td><button class="qbtn" data-j="${r.j}" aria-label="${r.j+1}번 해설">?</button></td><td>${r.j+1}</td><td><span class="mk ${r.ok?'':'x'}">${r.ok?'✓':'✕'}</span></td><td style="color:${r.ok?'inherit':'var(--bad-ink)'}">${myA(r)}</td><td>${isS(r.x)?'주관식':'객관식'}${r.x.v?' · 변형':''}</td><td class="l">${esc(PROF[r.x.ch])}</td><td class="l small">${esc(r.x.g||'')}</td></tr>`).join('')}</table></div>`}</div>`;
+ <div class="tbl"><table><tr><th>해설</th><th>번호</th><th>결과</th><th>내 답 / 정답</th><th>형식</th><th class="l">교수님</th><th class="l">단원</th></tr>${rows.map(r=>`<tr><td><button class="qbtn" data-j="${r.j}" aria-label="${r.j+1}번 해설">?</button></td><td>${r.j+1}</td><td><span class="mk ${r.ok?'':'x'}">${r.ok?'✓':'✕'}</span></td><td style="color:${r.ok?'inherit':'var(--bad-ink)'}">${myA(r)}</td><td>${isS(r.x)?'주관식':(isM(r.x)?'복수 정답':'객관식')}${r.x.v?' · '+KIND(r.x):''}</td><td class="l">${esc(PROF[r.x.ch])}</td><td class="l small">${esc(r.x.g||'')}</td></tr>`).join('')}</table></div>`}</div>`;
  app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{run.i=+b.dataset.j;show();top0()});
  app.querySelectorAll('[data-rt]').forEach(b=>b.onclick=()=>{run.rt=+b.dataset.rt;mockResult()});
  app.querySelectorAll('[data-rw]').forEach(b=>b.onclick=()=>{run.rw=b.dataset.rw==='1';mockResult()});
@@ -570,7 +580,7 @@ function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=i
  app.innerHTML=`<div class="sh"><h2>마이노트</h2><span class="small">· 틀린 문제·북마크·메모가 모여요 · ${SAVEDTXT()}</span></div>
  <div class="row" style="margin-bottom:16px">${[['all','전체'],['wrong','오답'],['bm','북마크'],['memo','메모']].map(([k,t])=>`<button class="chip dk ${nst.k===k?'on':''}" data-nk="${k}">${t} ${cnt[k]}</button>`).join('')}
  <span style="margin-left:auto"></span><button class="btn sm" id="nf">${IC.flt}${nst.profs.size?`필터 · 교수님 ${nst.profs.size}`:'필터'}</button><button class="btn sm pri" id="nrun" ${list.length?'':'disabled'}>이 ${list.length}문항 풀기</button></div>
- ${list.length?`<div class="ngrid">${list.map((x,i)=>`<button class="ncard" data-ni="${i}"><p>${esc(plain(x.stem))}</p><div class="ft"><span>${esc(PROF[x.ch])} · ${x.v?'변형':esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</span><span style="margin-left:auto"></span>${W.has(x.id)?'<span class="bdg bw">오답</span>':''}${bm.has(x.id)?'<span class="bdg bb">북마크</span>':''}${memo[x.id]?'<span class="bdg bm">메모</span>':''}</div></button>`).join('')}</div>`
+ ${list.length?`<div class="ngrid">${list.map((x,i)=>`<button class="ncard" data-ni="${i}"><p>${esc(plain(x.stem))}</p><div class="ft"><span>${esc(PROF[x.ch])} · ${x.v?KIND(x):esc(yrsOf(x).join('·'))+' 기출'}${isS(x)?' · 주관식':''}</span><span style="margin-left:auto"></span>${W.has(x.id)?'<span class="bdg bw">오답</span>':''}${bm.has(x.id)?'<span class="bdg bb">북마크</span>':''}${memo[x.id]?'<span class="bdg bm">메모</span>':''}</div></button>`).join('')}</div>`
  :`<div class="empty">${ids.length?'조건에 맞는 문항이 없어요.':'아직 모인 문항이 없어요. 문제를 풀다가 틀리거나, 북마크·메모를 남기면 여기에 모여요.'}</div>`}
  ${nst.modal?`<div class="ov"><div class="dlg" role="dialog" aria-label="교수님 선택"><div style="display:flex;justify-content:space-between;align-items:center"><strong>교수님 선택 (${nst.profs.size})</strong><button class="ib nb" id="nfx" aria-label="닫기">${IC.x}</button></div>
  <div class="plist">${profs.map(p=>`<label><input type="checkbox" data-np="${esc(p)}" ${nst.profs.has(p)?'checked':''}>${esc(p)}</label>`).join('')}</div>
@@ -603,7 +613,7 @@ if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
  const askCtx=()=>{if(!run||run.exam||!document.querySelector('#app .qv'))return{};const x=run.q[run.i];if(!x)return{};
   const t=s=>{const d=document.createElement('div');d.innerHTML=s||'';return d.textContent.replace(/\s+/g,' ').trim()};
   let c=`${PROF[x.ch]} 교수님 문항: ${t(x.stem)}`;if(x.o&&x.o.length)c+=' / 선지: '+x.o.map((o,i)=>CIR[i]+' '+o).join(' ');
-  if(run.ans[x.id]!==undefined)c+=` / 정답 ${x.A||CIR[x.a]} / 해설: ${(x.E||'').slice(0,250)}`;
+  if(run.ans[x.id]!==undefined)c+=` / 정답 ${x.A||cirOf(x)} / 해설: ${(x.E||'').slice(0,250)}`;
   const sq=(t(x.stem)+' '+(x.o||[]).join(' ')).slice(0,400);
   return{sq,ctx:c.slice(0,780),lecs:[...new Set([...(x.B||'').matchAll(/(?:학습부|강의) ?(\d+)/g)].map(m=>+m[1]))],label:`${M.name} ${run.i+1}번 문항`}};
  ab.onclick=()=>askOpen(askCtx());

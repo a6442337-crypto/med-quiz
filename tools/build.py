@@ -194,7 +194,7 @@ def build_subject(slug):
                 f.unlink()
     # 홈 「마이노트」(note.html)에서 과목을 넘나들며 볼 때 쓰는 문항 묶음 (그림 경로는 사이트 루트 기준)
     prof = {c['id']: c['prof'] for c in meta['ch']}
-    qbank = [{'id': x['id'], 'k': (x.get('keys') or [None])[0], 'y': x.get('y'), 'v': bool(x.get('v')), 't': x.get('t'),
+    qbank = [{'id': x['id'], 'k': (x.get('keys') or [None])[0], 'y': x.get('y'), 'v': bool(x.get('v')), 'fa': bool(x.get('fa')), 't': x.get('t'),
               'p': prof.get(x.get('ch'), ''), 'g': x.get('g', ''), 'stem': x['stem'], 'o': x.get('o', []), 'a': x.get('a'), 'A': x.get('A', ''),
               'E': x.get('E', ''), 'img': [f'{slug}/{i}' for i in x.get('img', [])]} for x in qs]
     (R / slug / 'qbank.json').write_text(json.dumps(qbank, ensure_ascii=False, separators=(',', ':')))

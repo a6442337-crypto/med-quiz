@@ -3,6 +3,7 @@
 
   python3 tools/validate.py [slug …]     문제가 있으면 exit 1
 """
+CIR = "①②③④⑤⑥⑦"
 import json, pathlib, re, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R
@@ -34,7 +35,7 @@ def check(slug):
     ids = set()
     for x in past + var:
         tag = f"{slug}:{x.get('id')}"
-        req = REQ_VAR if x.get('v') else REQ_PAST
+        req = ([k for k in REQ_VAR if k != 'lv'] if x.get('fa') else REQ_VAR) if x.get('v') else REQ_PAST
         for k in req:
             if k not in x: errs.append(f'{tag} {k} 없음')
         if x.get('id') in ids: errs.append(f'{tag} id 중복')
@@ -45,13 +46,17 @@ def check(slug):
             if o or x.get('a') != -1: errs.append(f'{tag} 주관식인데 o/a가 있음')
             if not str(x.get('A', '')).strip(): errs.append(f'{tag} 주관식 답(A) 비어 있음')
             if not isinstance(x.get('acc'), list): errs.append(f'{tag} 주관식 acc 없음')
-        elif x.get('t') is not None: errs.append(f"{tag} t={x.get('t')} (s만 가능)")
+        elif x.get('t') == 'm':  # 복수 정답: a=정답 선지 번호 목록(2개 이상, 오름차순), A=①③ 꼴
+            a = x.get('a')
+            if not (isinstance(a, list) and len(a) >= 2 and a == sorted(set(a)) and all(isinstance(i, int) and 0 <= i < len(o) for i in a)): errs.append(f'{tag} 복수 정답 a={a}')
+            elif x.get('A') and x['A'] != ''.join(CIR[i] for i in a): errs.append(f"{tag} 복수 정답 A={x['A']}가 a와 다름")
+        elif x.get('t') is not None: errs.append(f"{tag} t={x.get('t')} (s·m만 가능)")
         if x.get('t') == 's': pass
         elif not (2 <= len(o) <= 7): errs.append(f'{tag} 선지 수 {len(o)}')
         if len(set(map(str.strip, o))) != len(o):
             # 기출은 복원 원문 그대로 둘 수 있음(경고), 변형 문항은 오류
             (errs if x.get('v') else warns).append(f'{tag} 선지 중복')
-        if x.get('t') != 's' and (not isinstance(x.get('a'), int) or not (0 <= x['a'] < len(o))): errs.append(f'{tag} 정답 인덱스 {x.get("a")}')
+        if x.get('t') not in ('s', 'm') and (not isinstance(x.get('a'), int) or not (0 <= x['a'] < len(o))): errs.append(f'{tag} 정답 인덱스 {x.get("a")}')
         if x.get('ch') not in chs: errs.append(f'{tag} ch {x.get("ch")} 없음')
         if not str(x.get('E', '')).strip(): errs.append(f'{tag} 해설 비어 있음')
         if x.get('vb') not in (None, '초안', '검안', '교과서', '25학습부'): errs.append(f"{tag} vb={x.get('vb')} (초안|검안|교과서|25학습부만 가능)")
@@ -65,9 +70,9 @@ def check(slug):
             if sorted({2000 + int(k[:2]) for k in x.get('keys', [])}) != x.get('y'): errs.append(f'{tag} y가 keys와 다름')
     pids = {x['id'] for x in past}
     for x in var:
-        if x.get('pred') and x.get('base') is None: pass  # 사용자 요청 예상 문항(주관식·객관식)은 원본 없이 가능
+        if (x.get('pred') or x.get('fa')) and x.get('base') is None: pass  # 사용자 요청 예상 문항·형성평가 문항은 원본 없이 가능
         elif x.get('base') not in pids: errs.append(f"{slug}:{x['id']} 원본 {x.get('base')} 없음")
-        if x.get('lv') not in ('minor', 'major'): errs.append(f"{slug}:{x['id']} lv={x.get('lv')}")
+        if not x.get('fa') and x.get('lv') not in ('minor', 'major'): errs.append(f"{slug}:{x['id']} lv={x.get('lv')}")
         if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred'): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
     if var:  # 정답 위치 쏠림 경고 (변형 규칙: 고르게)
         cnt = [sum(1 for x in var if x['a'] == i) for i in range(5)]

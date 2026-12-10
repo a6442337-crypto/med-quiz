@@ -47,15 +47,27 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    console.log(s,'탭 이동 후 이어 풀기',bar&&after===before?'OK':'실패');if(!(bar&&after===before))errs.push(s+' 탭 이동 후 문제 유지 실패')}
   if(await pg.$('#smgo')){const before=await pg.$eval('.sbar .pg b',e=>e.textContent);
    const ord=await pg.$eval('#smgo',e=>e.nextElementSibling&&e.nextElementSibling.id);if(ord!=='aiexp'&&await pg.$('#aiexp'))errs.push(s+' 요약자료 버튼이 AI 해설 바로 왼쪽이 아님');
-   await pg.click('#smgo');await pg.waitForSelector('#smv details');const op=await pg.$$eval('#smv details[open]',x=>x.length);
+   const pf=await pg.evaluate(()=>PROF[run.q[run.i].ch]);await pg.click('#smgo');await pg.waitForSelector('#smv details');const op=await pg.$$eval('#smv details[open]',x=>x.length);
+   /* 정리표가 없는 교수님 문항이면 펼칠 표가 없는 것이 정상 */const hasT=await pg.$$eval('#smv details summary',(x,p)=>x.some(e=>e.textContent.trim().startsWith(p)),pf);
    await pg.click('.backq');await pg.waitForSelector('.sbar .pg b');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);
-   const ok=after===before&&op>0;console.log(s,'요약자료 버튼 → 돌아가기',ok?'OK':'실패',before,after,'펼친 교수',op);if(!ok)errs.push(s+' 요약자료 버튼 후 문제 복귀 실패')}
+   const ok=after===before&&(op>0||!hasT);console.log(s,'요약자료 버튼 → 돌아가기',ok?'OK':'실패',before,after,'펼친 교수',op);if(!ok)errs.push(s+' 요약자료 버튼 후 문제 복귀 실패')}
   await pg.click('#bmk');await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const nc=await pg.$('.ncard');{const c=await clsClash(pg);if(c.length)errs.push(s+' 클래스 충돌 '+c)}console.log(s,'마이노트',nc?'OK':'실패');if(!nc)errs.push(s+' 마이노트 북마크 없음');
   await pg.click('[data-v="study"]');if(await pg.$('.sbar #home'))await pg.click('#home');await pg.click('[data-k="all"]');
   if(hasS){/* 주관식: 답 입력 → 답 확인 → 정답·채점 버튼 → '맞음'으로 바꾸기 */
    await pg.click('[data-f="s"]');await pg.click('#start');await pg.fill('#sa','테스트 답');await pg.click('#chk');
    const sx=await pg.$('.ex .ans');await pg.click('[data-g="1"]');const on=await pg.$('[data-g="1"].on');
    console.log(s,'주관식',sx&&on?'OK':'실패');if(!(sx&&on))errs.push(s+' 주관식 채점 실패');await pg.click('#home');await pg.click('[data-f="all"]')}
+  /* 복수 정답(t:'m'): 정답 선지를 모두 골라 확인 → 정답, 하나만 고르면 오답. 시험 모드에서도 배열 답으로 채점 */
+  if(await pg.evaluate(()=>D.q.some(x=>x.t==='m'))){
+   const id=await pg.evaluate(()=>{const x=D.q.find(q=>q.t==='m');st.mix=false;startRun([x],{title:'smoke'});return x.id});
+   const ans=await pg.evaluate(id=>D.q.find(q=>q.id===id).a,id);
+   for(const i of ans)await pg.click(`.opt[data-i="${i}"]`);await pg.click('#chk');const vd1=await pg.$eval('.ex .vd',e=>e.textContent).catch(()=>'');
+   const r2=await pg.evaluate(id=>{const x=D.q.find(q=>q.id===id);startRun([x],{title:'smoke'});return true},id);
+   await pg.click(`.opt[data-i="${ans[0]}"]`);await pg.click('#chk');const vd2=await pg.$eval('.ex .vd',e=>e.textContent).catch(()=>'');
+   const ex=await pg.evaluate(id=>{const x=D.q.find(q=>q.id===id);startRun([x],{exam:true,self:true,title:'smoke'});return true},id);
+   for(const i of ans)await pg.click(`.opt[data-i="${i}"]`);await pg.evaluate(()=>submitMock());const sc=await pg.$eval('.score',e=>e.textContent).catch(()=>'');
+   const ok=vd1.startsWith('정답입니다')&&vd2.startsWith('오답')&&/^1 \/ 1/.test(sc.trim());console.log(s,'복수 정답',ok?'OK':'실패',vd1.slice(0,8),vd2.slice(0,6),sc.trim().slice(0,6));if(!ok)errs.push(s+' 복수 정답 채점 실패');
+   await pg.evaluate(()=>{run=null;render()})}
   /* 셀프 시험: 시험 모드 켜기 → 시작 → 제출 → 결과 */
   await pg.click('#exsw');await pg.click('[data-n="10"]');await pg.click('#start');const et=await pg.$('.etop');if(await pg.$('.ex'))errs.push(s+' 셀프 시험 중 해설 노출');if(await pg.$('#cpt'))errs.push(s+' 셀프 시험 중 관련 개념 노출');
   await pg.click('#sub');await pg.click('#cfok');const ssc=await pg.$('.mock .score');console.log(s,'셀프 시험',et&&ssc?'OK':'실패');if(!(et&&ssc))errs.push(s+' 셀프 시험 실패');
