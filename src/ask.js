@@ -57,7 +57,7 @@ const save = (s, h) => { try { sessionStorage.setItem(KEY(s), JSON.stringify(h.s
 try { for (const k of Object.keys(localStorage)) if (k.startsWith('ask-hist-')) localStorage.removeItem(k); } catch { }  // 예전(영구 저장) 기록 정리
 
 const CSS = `
-#askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(380px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
+#askp{position:fixed;z-index:60;right:16px;bottom:16px;width:min(380px,calc(100vw - 32px));max-height:min(78vh,720px);display:flex;flex-direction:column;background:var(--cFFFFFF,#fff);border:1px solid var(--line2,#E1E4EA);border-radius:14px;box-shadow:0 12px 40px rgba(20,30,60,.18)}
 #askp[hidden]{display:none}
 #askp.big{left:50%;top:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:min(900px,calc(100vw - 32px));height:min(85vh,900px);max-height:none;z-index:62;border-radius:16px}
 #askbd{position:fixed;inset:0;z-index:61;background:rgba(23,23,25,.35)}#askbd[hidden]{display:none}
@@ -67,7 +67,7 @@ const CSS = `
 .hrai header{display:flex;align-items:center;gap:8px;padding:10px 12px 10px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
 .hrai header .ttl{display:flex;flex-direction:column;line-height:1.3;min-width:0}.hrai header small{font-weight:500;font-size:12px;color:var(--mute,#5A5D66);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hrai header .tools{display:flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
-.hrai .hb{height:32px;min-width:34px;padding:0 10px;border:1px solid var(--line2,#E1E4EA);border-radius:8px;background:#fff;color:var(--sub,#3D4150);font:inherit;font-size:13px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap}.hrai .hb:hover:not(:disabled){background:var(--soft,#F7F8FA)}.hrai .hb:disabled{opacity:.4;cursor:default}
+.hrai .hb{height:32px;min-width:34px;padding:0 10px;border:1px solid var(--line2,#E1E4EA);border-radius:8px;background:var(--cFFFFFF,#fff);color:var(--sub,#3D4150);font:inherit;font-size:13px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap}.hrai .hb:hover:not(:disabled){background:var(--soft,#F7F8FA)}.hrai .hb:disabled{opacity:.4;cursor:default}
 .hrai .zg{display:inline-flex}.hrai .zg .hb{padding:0 8px}.hrai .zg .hb:first-child{border-radius:8px 0 0 8px}.hrai .zg .hb:last-child{border-radius:0 8px 8px 0;margin-left:-1px}.hrai .zg .hb b{font-size:15px}.hrai .zg .hb:first-child b{font-size:12px}
 .hrai header .full[aria-pressed=true]{background:var(--pri-bg,#EEF3FF);border-color:var(--pri-line,#BFD0F7);color:var(--pri-ink,#1748B8)}
 .hrai header .askx{min-width:36px;min-height:36px;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
@@ -78,7 +78,7 @@ const CSS = `
 .hrai .note{font-size:.867em;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
 .hrai .note .why{margin-top:6px;border-color:var(--warnline,#F2D3A8);background:transparent;font-size:.95em}.hrai .note .why summary{color:inherit}.hrai .note .why div{padding:4px 0;border-top:1px dashed var(--warnline,#F2D3A8);word-break:break-all}.hrai .note .why div:first-of-type{border-top:0}
 .hrai details{font-size:.9em;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}.hrai summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
-.hrai .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}.hrai .askp:first-of-type{border-top:0}.hrai .askp b{color:var(--pri-ink,#1748B8)}.hrai .askp.hl{background:#FFFBE6}
+.hrai .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}.hrai .askp:first-of-type{border-top:0}.hrai .askp b{color:var(--pri-ink,#1748B8)}.hrai .askp.hl{background:var(--cFFFBE6,#FFFBE6)}
 .hrai form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
 .hrai textarea{flex:1;resize:none;font:inherit;font-size:var(--hrf);border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
 .hrai form button{border:0;border-radius:10px;background:var(--pri,#1E5EEB);color:#fff;font-weight:700;padding:0 16px}
@@ -86,10 +86,10 @@ const CSS = `
 .hrai .ctxbar{padding:8px 12px 0;font-size:calc(13px*var(--hrz,1));position:relative}.hrai .ctxbar[hidden]{display:none}.hrai .ctxbar .lb{font-size:.923em;color:var(--mute,#5A5D66)}
 .hrai .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
 .hrai .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
-.hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:1em;font-weight:600}
+.hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:var(--cFFFFFF,#fff);color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:1em;font-weight:600}
 .hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}
 .hrai .log{position:relative;overscroll-behavior:contain;min-height:0}.hrai .hello{color:var(--mute,#5A5D66);font-size:.933em;background:var(--soft,#F7F8FA);border-radius:10px;padding:10px 12px}
-.hrpage{display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:420px;max-width:860px;margin:16px auto 24px;border:1px solid var(--line2,#E1E4EA);border-radius:14px;background:#fff}
+.hrpage{display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:420px;max-width:860px;margin:16px auto 24px;border:1px solid var(--line2,#E1E4EA);border-radius:14px;background:var(--cFFFFFF,#fff)}
 .hrpage header{flex-wrap:wrap}.hrpage header .tip{flex-basis:100%;order:3;font-size:12.5px;font-weight:400;color:var(--mute,#5A5D66)}
 .hrpage .log{padding:16px 20px}.hrpage .me{max-width:75%}
 @media(max-width:600px){.hrpage{height:calc(100dvh - 190px);margin:8px 0 0;border-radius:12px}.hrpage .log{padding:12px}}

@@ -10,15 +10,15 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #smv figure{margin:12px 0 18px}
 #smv figure h3{font-size:14px;margin:0 0 6px}
 #smv .pdl{margin:8px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-#smv .pdl a{font-size:12.5px;font-weight:700;color:#fff;background:#3B6FE0;border-radius:8px;padding:5px 11px;text-decoration:none}
-#smv .pdl a.ext{background:#0f1719;color:#fff}
+#smv .pdl a{font-size:12.5px;font-weight:700;color:#fff;background:var(--c3B6FE0,#3B6FE0);border-radius:8px;padding:5px 11px;text-decoration:none}
+#smv .pdl a.ext{background:var(--c0F1719,#0f1719);color:#fff}
 #smv .pdl a.ext::after{content:" ↗"}
 #smv .pdl small{color:var(--mute);font-size:12px}
 #smv .alldl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
 #smv .alldl a{font-size:13.5px;font-weight:700;color:#fff;background:var(--pri);border-radius:9px;padding:7px 14px;text-decoration:none}
 #smv .alldl small{color:var(--mute);font-size:12px}
 #smv figure .dl{display:flex;gap:6px;margin:0 0 8px}
-#smv figure .dl a{font-size:12.5px;font-weight:600;color:#1748B8;background:#EEF3FF;border-radius:8px;padding:4px 10px;text-decoration:none}
+#smv figure .dl a{font-size:12.5px;font-weight:600;color:var(--c1748B8,#1748B8);background:var(--cEEF3FF,#EEF3FF);border-radius:8px;padding:4px 10px;text-decoration:none}
 #smv .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
 /* 좁은 화면: 표를 원래 너비로 그린 뒤 화면 너비에 맞게 통째로 줄인다(zoom). 글자라서 확대해도 선명하다 */
 #smv .sheet.fit{cursor:zoom-in}
@@ -27,30 +27,30 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #smv .fithint b{color:var(--pri);font-weight:500}
 #smv .sheet.fit+.fithint{display:block}
 /* 크게 보기: 전체 화면에서 두 손가락 확대·끌어서 이동 */
-#zv{position:fixed;inset:0;z-index:50;background:#fff;display:none;flex-direction:column}
+#zv{position:fixed;inset:0;z-index:50;background:var(--cFFFFFF,#fff);display:none;flex-direction:column}
 #zv.on{display:flex}
-#zv .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#1B2133;color:#fff;font-size:13px}
+#zv .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:var(--c1B2133,#1B2133);color:#fff;font-size:13px}
 #zv .bar .t{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #zv .bar button{font:inherit;font-size:13px;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:6px;padding:5px 10px;min-width:36px}
-#zv .vp{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;background:#eef0f4;overscroll-behavior:contain}
-#zv .pg{background:#fff;margin:0;transform-origin:0 0}
+#zv .vp{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;background:var(--cEEF0F4,#eef0f4);overscroll-behavior:contain}
+#zv .pg{background:var(--cFFFFFF,#fff);margin:0;transform-origin:0 0}
 #zv .sheet{border:0;border-radius:0;overflow:visible}
 
 body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:13px;line-height:1.45}
 :is(#smv,#zv) .sheet table.w5{min-width:900px}
 :is(#smv,#zv) .sheet table.w4{min-width:640px}
-:is(#smv,#zv) .sheet th,:is(#smv,#zv) .sheet td{border:1px solid #c9ced8;padding:5px 7px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
-:is(#smv,#zv) .sheet th{background:#2f4a6d;color:#fff;font-weight:700;position:sticky;top:0}
-:is(#smv,#zv) .sheet tr:nth-child(even) td{background:#f6f7f9}
+:is(#smv,#zv) .sheet th,:is(#smv,#zv) .sheet td{border:1px solid var(--cC9CED8,#c9ced8);padding:5px 7px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+:is(#smv,#zv) .sheet th{background:var(--c2F4A6D,#2f4a6d);color:#fff;font-weight:700;position:sticky;top:0}
+:is(#smv,#zv) .sheet tr:nth-child(even) td{background:var(--cF6F7F9,#f6f7f9)}
 :is(#smv,#zv) .sheet td.name{font-weight:700}
 :is(#smv,#zv) .sheet td.name small{display:block;font-weight:400;color:var(--mute)}
-:is(#smv,#zv) .sheet b{color:#b3261e}
+:is(#smv,#zv) .sheet b{color:var(--cB3261E,#b3261e)}
 :is(#smv,#zv) .sheet span.src{font-size:11px;color:var(--mute)}
 :is(#smv,#zv) .sheet figure{margin:4px 0 0}
 :is(#smv,#zv) .sheet figure img{border-radius:3px;max-height:none}
 :is(#smv,#zv) .sheet table.wide{min-width:900px}
-:is(#smv,#zv) .sheet td.loc{background:#eef2f8;font-weight:700}
+:is(#smv,#zv) .sheet td.loc{background:var(--cEEF2F8,#eef2f8);font-weight:700}
 :is(#smv,#zv) .sheet td.loc small{display:block;font-weight:400;color:var(--mute)}
 :is(#smv,#zv) .sheet td.muted{color:var(--mute);vertical-align:middle}
 :is(#smv,#zv) .sheet figure.fr{float:right;width:30%;max-width:220px;margin:2px 0 4px 10px;display:block;padding:0;border-top:0;gap:0}
@@ -60,16 +60,16 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet .note ul{margin:4px 0 0;padding-left:20px}
 :is(#smv,#zv) .sheet table.w6{min-width:1200px}
 :is(#smv,#zv) .sheet table.total b{color:inherit}
-:is(#smv,#zv) .sheet .wang{color:#c4161c;font-weight:800}
-:is(#smv,#zv) .sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:#c4161c;border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
-:is(#smv,#zv) .sheet table.total tr.grp td{background:#e3e9f3;color:#2f4a6d;font-weight:800;font-size:13.5px}
-:is(#smv,#zv) .sheet table.total td.pt{background:#fff8ec}
+:is(#smv,#zv) .sheet .wang{color:var(--cC4161C,#c4161c);font-weight:800}
+:is(#smv,#zv) .sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:var(--cC4161C,#c4161c);border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
+:is(#smv,#zv) .sheet table.total tr.grp td{background:var(--cE3E9F3,#e3e9f3);color:var(--c2F4A6D,#2f4a6d);font-weight:800;font-size:13.5px}
+:is(#smv,#zv) .sheet table.total td.pt{background:var(--cFFF8EC,#fff8ec)}
 :is(#smv,#zv) .sheet table.total td figure{margin:6px 0 0}
 :is(#smv,#zv) .sheet table.total td figure img{max-height:110px;width:auto;max-width:100%}
 :is(#smv,#zv) .sheet table.total tr{break-inside:avoid}
 :is(#smv,#zv) .sheet table.total td figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
 #smv .sm+.sm{margin-top:14px}
-#smv figure img,#zv figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+#smv figure img,#zv figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:var(--cFFFFFF,#fff)}
 #smv figcaption,#zv figcaption{font-size:12px;color:var(--mute);margin-top:4px}
 #smv .empty{color:var(--mute);font-size:13.5px}
 /* 확대 보기·맞춤 표는 머리글 고정 없이 */

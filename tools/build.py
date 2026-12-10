@@ -181,7 +181,7 @@ def build_subject(slug):
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
             .replace('__SYNCV__', hashlib.sha1((R / 'src/sync.js').read_bytes()).hexdigest()[:8]).replace('__GEN__', gen.read_text() if gen.exists() else GEN_STUB).replace('__DATA__', data))
     (R / slug).mkdir(exist_ok=True)
-    (R / slug / 'index.html').write_text(page)
+    (R / slug / 'index.html').write_text(theme(page))
     sp = R / slug / 'summary.html'
     if summary:
         # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다 (교수님별 items + 총정리 total)
@@ -217,6 +217,16 @@ def build_subject(slug):
     return card
 
 
+def theme(page):
+    """다크 모드: src/theme.css + 깜빡임 없이 먼저 적용하는 스크립트를 <head>에, 머리글 오른쪽 끝에 전환 버튼"""
+    css = (R / 'src/theme.css').read_text()
+    js = (R / 'src/theme.js').read_text().strip()
+    btn = ('<button type="button" id="themebtn" aria-pressed="false" title="다크 모드로" aria-label="다크 모드로">'
+           '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+           '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>')
+    return page.replace('<!--THEME-->', f'<style id="theme">{css}</style><script>{js}</script>').replace('<!--THEMEBTN-->', btn)
+
+
 def build_home():
     """홈은 설정·시간표에만 의존한다(과목이 추가돼도 index.html은 바뀌지 않음).
     과목 카드는 브라우저가 <slug>/card.json을 읽어 그리고, 없으면 '준비 중'으로 보여준다."""
@@ -228,7 +238,7 @@ def build_home():
     data = json.dumps({'subjects': subs, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}}, ensure_ascii=False).replace('</', '<\\/')
     sv = hashlib.sha1((R / 'src/sync.js').read_bytes() + (R / 'src/note.js').read_bytes()).hexdigest()[:8]
     home = (R / 'src/home.html').read_text()
-    (R / 'index.html').write_text(home.replace('__DATA__', data).replace('__SYNCV__', sv))
+    (R / 'index.html').write_text(theme(home.replace('__DATA__', data).replace('__SYNCV__', sv)))
     # 마이노트 모아보기·사이트 안내: 홈과 같은 스타일·머리글을 쓰는 별도 페이지
     style = re.search(r'<style>(.*?)</style>', home, re.S).group(1)
     header = re.search(r'<header class="gh">.*?</header>', home, re.S).group(0).replace(' class="on"', '')
@@ -236,10 +246,10 @@ def build_home():
     (R / 'timetable.json').write_text(json.dumps(lecture_status.export_timetable(), ensure_ascii=False, separators=(',', ':')) + '\n')
     for name, href in (('note.html', 'note.html'), ('guide.html', 'guide.html'), ('timetable.html', 'timetable.html')):
         h = header.replace(f'<a href="{href}">', f'<a href="{href}" class="on">')
-        (R / name).write_text((R / 'src' / name).read_text().replace('__STYLE__', style).replace('__HEADER__', h)
-                              .replace('__DATA__', data).replace('__SYNCV__', sv))
+        (R / name).write_text(theme((R / 'src' / name).read_text().replace('__STYLE__', style).replace('__HEADER__', h)
+                                    .replace('__DATA__', data).replace('__SYNCV__', sv)))
     # 제작자 전용 이용 통계(어디에도 링크하지 않음, Worker /stats + 비밀 키)
-    (R / 'stats.html').write_text((R / 'src/stats.html').read_text().replace('__STYLE__', style).replace('__DATA__', data))
+    (R / 'stats.html').write_text(theme((R / 'src/stats.html').read_text().replace('__STYLE__', style).replace('__DATA__', data)))
 
 
 def ask_ver():
