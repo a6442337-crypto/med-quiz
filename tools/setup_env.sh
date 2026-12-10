@@ -7,6 +7,9 @@
 #  2) weasyprint가 쓰는 pango 라이브러리 확인 → 없으면 apt로 설치
 #  3) 한글 글꼴 "Noto Sans CJK KR": 없으면 apt(fonts-noto-cjk) → 그래도 없으면 저장소의 tools/fonts 부분 글꼴을 설치
 #  4) 한글 한 줄을 실제 PDF로 만들어 글꼴이 박혔는지 확인
+#  5) HWP 도구(hwp-edit-pdf 스킬의 rhwp 엔진): ~/hwp-tool 에 @rhwp/core·@napi-rs/canvas(버전 고정, --ignore-scripts) 설치,
+#     hwp_tool.mjs 복사(스킬 SKILL.md에 있으면 그 판, 없으면 저장소 tools/hwp_tool.mjs), rsvg-convert 확인, 실제로 불러와 본다.
+#     실패해도 '환경 OK'는 막지 않는다(드라이브 읽기는 drive-mcp로 됨) — 'HWP 도구 실패'를 보고에 적는다. (사용자 요청 2026-12-10)
 set -u
 cd "$(dirname "$0")/.."
 PY=python3
@@ -74,4 +77,24 @@ if not any(b'Noto-Sans-CJK-KR' in f for f in fonts):
     raise SystemExit(f'[setup] 실패: PDF에 한글 글꼴이 들어가지 않음 (들어간 글꼴: {sorted(fonts)})')
 PYEOF
 fi
+# 5) HWP 도구 (실패해도 환경 OK는 막지 않음)
+HT=~/hwp-tool
+hwp_ok(){ [ -f $HT/hwp_tool.mjs ] && (cd $HT && timeout 60 node -e "import('./node_modules/@rhwp/core/rhwp.js').then(()=>process.exit(0),()=>process.exit(1))") >/dev/null 2>&1; }
+mkdir -p $HT
+SK=$(ls ~/.claude/skills/*/*/hwp-edit-pdf/SKILL.md ~/.claude/skills/*/hwp-edit-pdf/SKILL.md 2>/dev/null | head -1)
+if [ -n "$SK" ]; then
+  $PY - "$SK" "$HT/hwp_tool.mjs" <<'PYEOF' || cp tools/hwp_tool.mjs $HT/hwp_tool.mjs
+import re, sys
+s = open(sys.argv[1]).read(); i = s.index('## hwp_tool.mjs')
+m = re.search(r'```javascript\n(.*?)\n```', s[i:], re.S)
+open(sys.argv[2], 'w').write(m.group(1) + '\n')
+PYEOF
+else cp tools/hwp_tool.mjs $HT/hwp_tool.mjs; fi
+if [ ! -d $HT/node_modules/@rhwp/core ] || [ ! -d $HT/node_modules/@napi-rs/canvas ]; then
+  log "HWP 도구 설치 (~/hwp-tool)"
+  (cd $HT && { [ -f package.json ] || npm init -y >/dev/null 2>&1; } && npm install --ignore-scripts --no-audit --no-fund @rhwp/core@0.9.1 @napi-rs/canvas@1.1.1 >/tmp/setup_npm.log 2>&1)
+fi
+command -v rsvg-convert >/dev/null || apt_get librsvg2-bin
+if hwp_ok; then log "HWP 도구 OK (node ~/hwp-tool/hwp_tool.mjs …)"; else echo "[setup] HWP 도구 실패 — .hwp/.hwpx 편집·변환 불가 (기록: /tmp/setup_npm.log). 읽기는 drive-mcp로 계속"; fi
+
 if [ $fail = 0 ]; then echo "환경 OK"; else echo "환경 실패 — PDF를 만들지 말고 위 내용을 보고에 적을 것"; exit 1; fi

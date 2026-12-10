@@ -65,7 +65,7 @@ def busy_for(heads, slug, verify=False):
     return any(h == pre or (h.startswith(pre + '-') and (verify or '-verify' not in h)) for h in heads)
 
 
-def due(today, forced=None):
+def _due(today, forced=None):
     cfg = load_config()
     tt = jload('state/timetable.json', None)
     if not tt:
@@ -98,22 +98,43 @@ def due(today, forced=None):
         _, _, s, i = cands[0]
         return {'action': 'new', 'slug': s['slug'], 'name': s['name'], **i,
                 'waiting': [c[2]['slug'] for c in cands[1:]]}
-    # 새 과목이 없으면 미검증 과목 중 하나(시험이 안 지난 것 우선)를 재검증 후보로
-    rv = []
-    for slug, v in st.items():
-        if v.get('status') == 'done' and (not v.get('verified') or v.get('level') == '초안' or pending_25(slug)) \
-                and not busy_for(heads, slug) and not busy_for(heads, slug, True):
-            i = info.get(slug) or {}
-            if i.get('exam') and i['exam'] < today:
-                continue  # 시험이 지난 과목은 재검증하지 않음
-            rv.append((i.get('exam') or '9999', slug, i))
-    rv.sort()
-    if rv:
-        _, slug, i = rv[0]
-        s = subject(cfg, slug)
-        return {'action': 'reverify-check', 'slug': slug, 'name': s['name'], **i,
-                'others': [x[1] for x in rv[1:]]}
+    # 새 과목이 없으면 매일 점검(due()가 daily_list로 채움)
     return {'action': 'none', 'reason': '오늘 시작하는 과목도, 재검증할 과목도 없습니다.'}
+
+
+def daily_list(today):
+    """매일 점검 대상: 이미 시작했고(시작일 ≤ 오늘) 아직 시험을 안 본(오늘 ≤ 시험일) done 과목 전부, 시험일 순.
+    config의 daily: false(법의학)는 뺀다. 열린 재검증 PR이 있는 과목도 뺀다(사용자 요청 2026-12-10)."""
+    cfg = load_config()
+    tt = jload('state/timetable.json', {}) or {}
+    info = tt.get('subjects', {})
+    st = load_states()
+    heads = open_pr_heads()
+    out = []
+    for s in cfg['subjects']:
+        i = info.get(s['slug']) or {}
+        if s.get('daily') is False or not i.get('start') or not i.get('exam'):
+            continue
+        if not (i['start'] <= today <= i['exam']):
+            continue
+        if st.get(s['slug'], {}).get('status') != 'done':
+            continue
+        if busy_for(heads, s['slug'], True):
+            continue
+        out.append((i['exam'], s['slug']))
+    return [x[1] for x in sorted(out)]
+
+
+def due(today, forced=None):
+    r = _due(today, forced)
+    if forced:
+        return r
+    d = daily_list(today)
+    if r.get('action') == 'none' and d:
+        s = d[0]
+        r = {'action': 'reverify-check', 'slug': s, 'name': subject(load_config(), s)['name'], **((jload('state/timetable.json', {}) or {}).get('subjects', {}).get(s) or {})}
+    r['daily'] = d  # 매일 점검: 이 목록의 과목을 모두 5단계로 확인한다(새 과목 처리 뒤에도)
+    return r
 
 
 def main():
