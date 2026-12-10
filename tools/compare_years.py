@@ -31,7 +31,7 @@ def oov(a, b):
 
 def ans_text(q):
     a = q.get('a')
-    return n(q['opts'][a]) if a is not None and 0 <= a < len(q['opts']) else None
+    return n(q['opts'][a]) if isinstance(a, int) and 0 <= a < len(q['opts']) else None
 
 
 def main():

@@ -605,7 +605,7 @@
   ],
   "ch": 0,
   "g": "불명열(FUO)·병원성 불명열",
-  "stem": "<div>11세 여자가 6일 전부터 황달과 복통, 어지러움과 함께 발열이 지속되어 내원하였다. 공막은 노랗고, 간은 3횡지 촉진된다. 혈액검사 결과는 다음과 같았으며, 골수 흡인 검사는 사진과 같았다. 치료는?<br>ANC 850/mm³, BUN 5.1 mg/dL, Cr 0.35 mg/dL<br>Total bil 11.9 mg/dL, Direct bil 10.9 mg/dL, AST 2125 U/L, ALT 1594 U/L, Triglyceride 307 mg/dL<br>PT 12.4초, aPTT 33.2초, Fibrinogen 148 mg/dL<br>Ferritin 2500 ng/mL, NK cell activity 감소, Soluble IL-2 receptor &gt;7500 U/mL</div><div class=\"small\" style=\"color:#b07a12\">[그림 누락: 학습부 PDF의 사진을 아직 넣지 못했습니다]</div>",
+  "stem": "<div>11세 여자가 6일 전부터 황달과 복통, 어지러움과 함께 발열이 지속되어 내원하였다. 공막은 노랗고, 간은 3횡지 촉진된다. 혈액검사 결과는 다음과 같았으며, 골수 흡인 검사는 사진과 같았다. 치료는?<br>ANC 850/mm³, BUN 5.1 mg/dL, Cr 0.35 mg/dL<br>Total bil 11.9 mg/dL, Direct bil 10.9 mg/dL, AST 2125 U/L, ALT 1594 U/L, Triglyceride 307 mg/dL<br>PT 12.4초, aPTT 33.2초, Fibrinogen 148 mg/dL<br>Ferritin 2500 ng/mL, NK cell activity 감소, Soluble IL-2 receptor &gt;7500 U/mL</div>",
   "o": [
    "Rituximab",
    "Plasmapheresis",
@@ -619,7 +619,9 @@
   "E": "설명되지 않는 발열 지속, 간비대·황달, 혈구감소, 고중성지방·저섬유소원, ferritin 상승(500 이상, HLH에서 가장 특이한 소견), NK 활성 감소, soluble IL-2 receptor 상승은 혈구탐식림프조직구증(HLH) 진단 기준에 맞는다. HLH는 대식세포가 과활성되어 혈구를 잡아먹고 사이토카인 폭풍으로 빠르게 사망할 수 있어, HLH-2004 프로토콜에 따라 dexamethasone과 etoposide(VP-16)(±cyclosporine A)로 바로 치료하고(⑤), 가족성·불응성·재발성은 동종 조혈모세포이식을 한다. 강의 01에서 종양열 감별(HLH)로 다뤘고, 설명되지 않는 발열에 혈구감소·간기능 이상이 있으면 의심해 ferritin을 검사하라고 강조했다.",
   "B": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열 (관련 기출: 혈액종양학)",
   "N": "원 출처: 혈액종양학 2026년 16번 (고영권 교수님) · 2025년 75번·2023년 12번과 같은 문항(선지 순서만 다름, 2025년 답 ④). 26 학습부 01번 검안의 추가 기출 목록에는 '26년도 #14'로 적혀 있음",
-  "img": [],
+  "img": [
+   "figs/26-16.jpg"
+  ],
   "v": false,
   "ok": true,
   "vb": "검안"
@@ -634,7 +636,7 @@
   ],
   "ch": 0,
   "g": "발열 기전·해열제",
-  "stem": "<div>57세 여성이 급성 골수성 백혈병으로 관해유도 항암화학요법(induction chemotherapy) 시행 후, 절대호중구수(ANC)가 80/mm³인 상태로 38.3℃ 이상의 발열 및 혈압 88/54 mmHg, 맥박 122회/분, 호흡수 24회/분 소견으로 응급실에 내원하였다. Hickman catheter 삽입 부위에서 아래와 같은 소견이 확인되었다. 다음 중 가장 적절한 초기 경험적 항생제(empirical antibiotics)는?</div><div class=\"small\" style=\"color:#b07a12\">[그림 누락: 학습부 PDF의 사진을 아직 넣지 못했습니다]</div>",
+  "stem": "<div>57세 여성이 급성 골수성 백혈병으로 관해유도 항암화학요법(induction chemotherapy) 시행 후, 절대호중구수(ANC)가 80/mm³인 상태로 38.3℃ 이상의 발열 및 혈압 88/54 mmHg, 맥박 122회/분, 호흡수 24회/분 소견으로 응급실에 내원하였다. Hickman catheter 삽입 부위에서 아래와 같은 소견이 확인되었다. 다음 중 가장 적절한 초기 경험적 항생제(empirical antibiotics)는?</div>",
   "o": [
    "Vancomycin",
    "Piperacillin/tazobactam",
@@ -648,7 +650,9 @@
   "E": "ANC 80의 호중구감소성 발열에 저혈압까지 있어 고위험군이므로 항녹농균 정주 항생제(cefepime, piperacillin/tazobactam, carbapenem) 단독요법이 기본이다. 여기에 카테터 삽입부 고름(중심정맥관 관련 혈류감염, CLA-BSI 의심)과 패혈성 쇼크가 있어 glycopeptide(vancomycin) 추가 적응증에 해당한다 → vancomycin + cefepime(③). 저위험군이라면 경구 ciprofloxacin + amoxicillin/clavulanate를 쓸 수 있다(④). vancomycin 단독(①)은 그람음성균을 덮지 못한다.",
   "B": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열 (관련 기출: 감염학)",
   "N": "원 출처: 감염학 2026년 5번 (서준원 교수님) · 정답률 56%. 사진은 카테터 삽입부 주위 고름",
-  "img": [],
+  "img": [
+   "figs/26-05.jpg"
+  ],
   "v": false,
   "ok": true,
   "vb": "검안"
@@ -663,7 +667,7 @@
   ],
   "ch": 0,
   "g": "발열 기전·해열제",
-  "stem": "<div>49세 여자 환자가 AML로 항암치료 후 호중구감소성 발열로 항생제 투여 중이다. 발열이 지속되고 우측 흉막 통증이 발생하였다. CT에 이상소견이 관찰되어 조직검사를 시행했다. 적절한 치료는?</div><div class=\"small\" style=\"color:#b07a12\">[그림 누락: 학습부 PDF의 사진을 아직 넣지 못했습니다]</div>",
+  "stem": "<div>49세 여자 환자가 AML로 항암치료 후 호중구감소성 발열로 항생제 투여 중이다. 발열이 지속되고 우측 흉막 통증이 발생하였다. CT에 이상소견이 관찰되어 조직검사를 시행했다. 적절한 치료는?</div>",
   "o": [
    "Voriconazole",
    "경과 관찰",
@@ -677,7 +681,9 @@
   "E": "경험적 항생제에도 발열이 지속되는 호중구감소 환자에서 흉막통과 CT 결절(halo sign), 조직에서 격벽 있는 균사의 조직 침범이 보이면 침습성 폐 아스페르길루스증이다. 치료 1차 약은 voriconazole(①)이며 최소 6~12주 길게 쓴다. 정상 면역의 진균공(fungus ball)은 증상(대량 객혈)이 있을 때 수술로 제거하고, fluconazole은 Aspergillus에 효과가 없다. 비교: 털곰팡이증(mucormycosis)은 당뇨 환자에 많고 amphotericin B로 치료한다.",
   "B": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열 (관련 기출: 감염학)",
   "N": "원 출처: 감염학 2026년 42번 (윤나라 교수님) · 강의안 증례가 그대로 출제됨. 원래 문항의 CT·조직 사진은 싣지 못함",
-  "img": [],
+  "img": [
+   "figs/26-42.jpg"
+  ],
   "v": false,
   "ok": true,
   "vb": "검안"
@@ -692,7 +698,7 @@
   ],
   "ch": 0,
   "g": "발열 기전·해열제",
-  "stem": "<div>57세 여성이 급성 골수성 백혈병으로 관해유도 항암화학요법(induction chemotherapy)을 시행한 지 10일째이다. 내원 당시부터 절대호중구수(ANC)는 지속적으로 0/mm³였으며, 38.3℃ 이상의 발열로 경험적 항균제로 cefepime을 투여받았다. 항균제 투여 3일째에도 발열이 지속되었고, 전신 상태는 비교적 안정적이었으며, 중심정맥관 부위에서 아래와 같은 소견이 확인되었다. 다음 중 가장 적절한 치료 계획은?</div><div class=\"small\" style=\"color:#b07a12\">[그림 누락: 학습부 PDF의 사진을 아직 넣지 못했습니다]</div>",
+  "stem": "<div>57세 여성이 급성 골수성 백혈병으로 관해유도 항암화학요법(induction chemotherapy)을 시행한 지 10일째이다. 내원 당시부터 절대호중구수(ANC)는 지속적으로 0/mm³였으며, 38.3℃ 이상의 발열로 경험적 항균제로 cefepime을 투여받았다. 항균제 투여 3일째에도 발열이 지속되었고, 전신 상태는 비교적 안정적이었으며, 중심정맥관 부위에서 아래와 같은 소견이 확인되었다. 다음 중 가장 적절한 치료 계획은?</div>",
   "o": [
    "항균제 실패로 판단하여 Carbapenem 계열로 변경한다.",
    "Meropenem + Vancomycin 병용 투여로 변경한다.",
@@ -706,7 +712,9 @@
   "E": "중심정맥관 삽입부 국소 감염과 발열이 있는 호중구감소 환자로 중심정맥관 관련 혈류감염(CLA-BSI)을 의심한다. 이는 glycopeptide 추가 적응증이므로 cefepime은 유지하고 vancomycin을 추가한다(④). 상태가 안정적이면 발열이 지속된다는 이유만으로 carbapenem으로 바꿀 필요는 없다(①·②). vancomycin을 처음부터 모든 호중구감소성 발열 환자에 일괄 병용하지는 않으며, 그람양성균 균혈증·CLA-BSI·MRSA 병력·패혈성 쇼크·피부연조직 감염일 때만 붙인다.",
   "B": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열 (관련 기출: 감염학)",
   "N": "원 출처: 감염학 2025년 65번 (서준원 교수님)",
-  "img": [],
+  "img": [
+   "figs/25-65.jpg"
+  ],
   "v": false,
   "ok": true,
   "vb": "검안"

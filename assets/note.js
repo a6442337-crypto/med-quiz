@@ -68,14 +68,15 @@
     $('fs').querySelectorAll('button').forEach(b => b.onclick = () => { fs = b.dataset.s; shown = 30; draw(); });
     const m = $('more'); if (m) m.onclick = () => { shown += 30; draw(); };
   };
+  const okA = (q, i) => Array.isArray(q.a) ? q.a.includes(i) : i === q.a;
   const card = x => {
     const q = x.q, isS = q.t === 's' || !(q.o && q.o.length);
     const key = q.k ? `20${q.k.slice(0, 2)} #${q.k.slice(3)}` : (q.dyn ? '자동 생성 문항' : '');
-    return `<article class="nq"><div class="hd"><span class="tag ts">${esc(x.r.c.name)}</span>${q.v || q.dyn ? '<span class="tag tv">변형</span>' : ''}${x.w ? '<span class="tag tw">오답</span>' : ''}${x.bm ? '<span class="tag tb">북마크</span>' : ''}${x.memo ? '<span class="tag tm">메모</span>' : ''}
+    return `<article class="nq"><div class="hd"><span class="tag ts">${esc(x.r.c.name)}</span>${q.v || q.dyn ? `<span class="tag tv">${q.fa ? '형성평가' : '변형'}</span>` : ''}${Array.isArray(q.a) ? '<span class="tag tv">복수 정답</span>' : ''}${x.w ? '<span class="tag tw">오답</span>' : ''}${x.bm ? '<span class="tag tb">북마크</span>' : ''}${x.memo ? '<span class="tag tm">메모</span>' : ''}
 <span>${esc(key)}${q.p ? ' · ' + esc(q.p) + ' 교수님' : ''}${q.g ? ' · ' + esc(q.g) : ''}</span></div>
 <div class="stem">${q.stem || ''}</div>${(q.img || []).map(s => `<a class="im" href="${esc(s)}" target="_blank" rel="noopener" title="누르면 원래 크기로 보기"><img src="${esc(s)}" alt="문항 그림" loading="lazy"></a>`).join('')}
 ${isS ? '' : `<ol>${q.o.map((o, i) => `<li>${CIR[i]} ${esc(o)}</li>`).join('')}</ol>`}
-<details><summary>정답·해설 보기</summary>${isS ? `<div class="ex"><b>모범답</b> ${esc(q.A)}</div>` : `<ol class="ans">${q.o.map((o, i) => `<li class="${i === q.a ? 'ok' : ''}">${CIR[i]} ${esc(o)}${i === q.a ? ' ✓' : ''}</li>`).join('')}</ol>`}
+<details><summary>정답·해설 보기</summary>${isS ? `<div class="ex"><b>모범답</b> ${esc(q.A)}</div>` : `<ol class="ans">${q.o.map((o, i) => `<li class="${okA(q, i) ? 'ok' : ''}">${CIR[i]} ${esc(o)}${okA(q, i) ? ' ✓' : ''}</li>`).join('')}</ol>`}
 ${q.E ? `<div class="ex">${esc(q.E)}</div>` : ''}</details>
 ${x.memo ? `<div class="memo">${esc(x.memo)}</div>` : ''}
 <div class="lnk"><a href="${x.r.c.slug}/#note">${esc(x.r.c.name)} 마이노트에서 풀기 →</a></div></article>`;

@@ -23,7 +23,7 @@ for prof,xs in by.items():
         best=max(prev,key=lambda r:sim(st,n(r['stem'])+''.join(r['o'])) ,default=None)
         s=sim(st,n(best['stem'])) if best else 0
         tag='동일' if len(x['y'])>1 else ('유사' if s>0.45 else '신규')
-        ans=(x['o'][x['a']] if x.get('t')!='s' and x['o'] else x.get('A',''))[:18]
+        ans=(x['o'][x['a']] if x.get('t') not in ('s','m') and x['o'] else x.get('A',''))[:18]
         print(f" {x['id']:10}{tag} {s:.2f} | {re.sub(r'<[^>]+>',' ',x['stem'])[:46].strip()} → {ans}" + (f"  ≈ {best['id']}" if best and tag!='신규' else ''))
 """
 slug=sys.argv[1]
