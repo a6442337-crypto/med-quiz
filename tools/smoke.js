@@ -20,6 +20,7 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  /* 마이노트 모아 보기·사이트 안내 페이지 */
  {const q=JSON.parse(fs.readFileSync(path.join(root,slugs[0],'qbank.json')));await pg.evaluate(([s,id])=>{localStorage.setItem(s+'_bm',JSON.stringify([id]))},[slugs[0].replace(/\/$/,''),q[0].id]);
   await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');{const c=await clsClash(pg);if(c.length)errs.push('note.html 클래스 충돌 '+c)}
+  await pg.goto(`http://localhost:${port}/timetable.html`);{const c=await pg.waitForSelector('#tt .grid',{timeout:8000}).catch(()=>null);console.log('시간표',c?'OK':'실패');if(!c)errs.push('시간표 탭 실패');const cc=await clsClash(pg);if(cc.length)errs.push('timetable.html 클래스 충돌 '+cc)}
   await pg.goto(`http://localhost:${port}/guide.html`);if(!(await pg.$('article.how h3')))errs.push('사이트 안내 페이지 없음');
  /* 제작자 통계 페이지: 가짜 Worker 응답으로 그려지는지(키는 주소 #k=로 받아 저장 후 주소에서 지움) */
   {const fake={at:Date.now(),today:new Date(Date.now()+9*36e5).toISOString().slice(0,10),signups:[1,Date.now()],active:{d1:1,d7:2,d30:2},daily:[],subjects:[{slug:slugs[0].replace(/\/$/,''),users:1,solved:4,uniq:2,correct:2,wrong:1,bm:1,memo:1,self:1,mock:0,u_solved:1,u_wrong:1,u_bm:1,u_memo:1,u_self:1,u_mock:0}],

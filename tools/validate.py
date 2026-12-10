@@ -131,7 +131,7 @@ def main():
         for x in w: print('경고:', x)
         allerr += e
     gen = R / 'data'
-    for p in list(gen.glob('*/gen.js')) + [R / 'src/quiz.html', R / 'src/home.html', R / 'src/summary.js', R / 'src/note.html', R / 'src/guide.html']:
+    for p in list(gen.glob('*/gen.js')) + [R / 'src/quiz.html', R / 'src/home.html', R / 'src/summary.js', R / 'src/note.html', R / 'src/guide.html', R / 'src/timetable.html']:
         if p.exists() and any(rx.search(p.read_text()) for rx, _ in FORBIDDEN_RE): allerr.append(f'{p.relative_to(R)}: 개인정보 포함')
     for x in allerr: print('오류:', x)
     print(f'검사 {len(slugs)}과목 · 오류 {len(allerr)}개')
