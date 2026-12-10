@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=634e82d9';
+import { search } from './ask-core.js?v=fc217af3';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -76,6 +76,7 @@ const CSS = `
 .hrai .me q{display:block;font-size:.867em;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
 .hrai .ai{line-height:1.7}.hrai .ai p{margin:0 0 8px}.hrai .ai h4{margin:10px 0 4px;font-size:1em}.hrai .ai ul,.hrai .ai ol{margin:0 0 8px;padding-left:20px}.hrai .ai li.sub{margin-left:16px;list-style:circle}.hrai .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:.9em;display:block;overflow-x:auto}.hrai .ai th,.hrai .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}.hrai .ai th{background:var(--soft,#F7F8FA)}.hrai .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}.hrai .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}.hrai .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
 .hrai .note{font-size:.867em;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
+.hrai .note .why{margin-top:6px;border-color:var(--warnline,#F2D3A8);background:transparent;font-size:.95em}.hrai .note .why summary{color:inherit}.hrai .note .why div{padding:4px 0;border-top:1px dashed var(--warnline,#F2D3A8);word-break:break-all}.hrai .note .why div:first-of-type{border-top:0}
 .hrai details{font-size:.9em;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}.hrai summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
 .hrai .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}.hrai .askp:first-of-type{border-top:0}.hrai .askp b{color:var(--pri-ink,#1748B8)}.hrai .askp.hl{background:#FFFBE6}
 .hrai form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
@@ -96,9 +97,17 @@ const CSS = `
 
 function passages(hits, open) {
   if (!hits.length) return '';
-  return `<details${open ? ' open' : ''}><summary>학습부 구절 ${hits.length}개</summary>` + hits.map((h, i) =>
+  return `<details class="askd"${open ? ' open' : ''}><summary>학습부 구절 ${hits.length}개</summary>` + hits.map((h, i) =>
     `<div class="askp" data-i="${i + 1}"><b>[${i + 1}] 강의 ${String(h.lec).padStart(2, '0')} ${esc(h.title || '')}</b> · ${esc(h.prof || '')} · ${esc(h.ver || '')}` +
     (h.h ? `<div><i>${esc(h.h)}</i></div>` : '') + `<div>${esc(h.text)}</div></div>`).join('') + '</details>';
+}
+
+// 안내문 뒤 ' [원인: …]'(제공사별 오류, ' · '로 구분)는 길어서 접어 둔다 — 예전에 저장된 기록도 같은 방식으로 보인다
+function note(t) {
+  const i = t.indexOf(' [원인: ');
+  if (i < 0) return `<div class="note">${esc(t)}</div>`;
+  const j = t.lastIndexOf(']'), why = t.slice(i + 6, j > i ? j : t.length).trim().split(' · ').filter(Boolean), rest = j > i ? t.slice(j + 1) : '';
+  return `<div class="note">${esc(t.slice(0, i) + rest)}<details class="why"><summary>원인 ${why.length}개</summary>${why.map(w => `<div>${esc(w)}</div>`).join('')}</details></div>`;
 }
 
 function render(el, D, x) {
@@ -107,12 +116,12 @@ function render(el, D, x) {
   if (x.pending) a = '<div class="ai dots">학습부를 찾아보는 중</div>';
   else {
     if (x.answer) a += `<div class="ai">${md(x.answer)}</div>`;
-    if (x.note) a += `<div class="note">${esc(x.note)}</div>`;
+    if (x.note) a += note(x.note);
     a += passages(x.hits || [], false);
   }
   el.innerHTML = me + a;
   el.querySelectorAll('sup[data-i]').forEach(s => s.onclick = () => {
-    const d = el.querySelector('details'); if (d) d.open = true;
+    const d = el.querySelector('details.askd'); if (d) d.open = true;
     const p = el.querySelector(`.askp[data-i="${s.dataset.i}"]`); if (p) { p.classList.add('hl'); p.scrollIntoView({ block: 'nearest' }); }
   });
 }
