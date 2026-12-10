@@ -1,10 +1,19 @@
-발열 (2026/12/09)
+열이 나는 환자에 대한 진단과 치료(2026/12/09)
 올해 처음 신설된 보너스 강의로, 원래 2시간 분량을 1시간 안에 압축해 진행하셨습니다. 이미 한 번씩 다 배운 내용이라 공부하실 때 가볍게 읽어보시면 될 것 같습니다. 3년 치 기출도 함께 첨부했는데, 국시 포인트 총정리 느낌의 강의라 해당 문제가 꽤 많아진 점 양해 부탁드립니다.
 올해도 거의 끝나가네요. 감기 조심하시고 좋은 하루 보내세요!
+<수정사항>
+내용추가: p.8, p.10, p.11, p.14, p.15, p.16, p.27, p.31
+26검 추가: p.9
+내용 수정: p.1, p.7, p.10, p.15, p.29, p.31
+내용 삭제: p.4, p.15, p.22, p.26
+26Pま 추가: p.25, p.29, p.33
+간단한 오타 수정
+23년도 20번 삭제
+기출 문제 부분 가독성 개선
 I. 발열 환자에 대한 접근
 1. 강의 개요
-2. 진료 장면
-3. 발열 환자에 대한 접근 순서
+2. 진료
+3. 발열 환자에 대한 접근
 II. 가을철 열성질환 (야외활동 관련 감염병)
 1. 개요
 2. Scrub typhus (쯔쯔가무시병)
@@ -36,7 +45,7 @@ VIII. 정리
 2. 마무리
 I. 발열 환자에 대한 접근
 1. 강의 개요
-<열이 나는 환자를 만나는 세가지 경우>
+<열이 나는 환자를 만나는 세 가지 경우>
 ① 감염내과 외래 방문
 ② 응급실 방문
 ③ 입원 중 발생한 발열 – 협의진료
@@ -51,7 +60,7 @@ I. 발열 환자에 대한 접근
 - 과거와 현재의 차이:
 · 예전에는 간농양(Liver abscess)이 있어도 CT를 안 찍어 봐서 밖으로 볼 땐 아무 문제가 없어 보이니 원인을 몰라 불명열이 큰 문제였음
 · 진단 기술이 발전한 지금은 검사하면 거의 다 나오기 때문에 진짜 불명열은 별로 없으나, 1차 의료기관 의사가 "큰 병원 가 보세요"라고 하니 환자들이 다 겁먹고 내원함
-3. 발열 환자에 대한 접근 순서 26Pま
+3. 발열 환자에 대한 접근 26Pま
 ① 활력 징후 확인
 ② 병력 청취 : 발열 양상, 동반 증상, 약물 복용력, 여행력, 동물접촉력, 기저질환(면역저하 여부)
 - Onset, Pattern, Associated Sx., Travel, Animal, Drug, Occupation
@@ -63,7 +72,6 @@ I. 발열 환자에 대한 접근
 ※ 5단계 임상적 접근:
 1) 활력 징후(Vital signs) 확인
 2) 병력 청취 ("오빠타도" — OPATADO):
-· 발열 양상, 동반 증상, 약물 복용력, 여행력, 동물 접촉력, 기저질환(면역저하 여부) 문진
 · OPATADO: Onset(발병 시점), Pattern(발열 양상), Associated Sx.(동반 증상), Travel(여행력), Animal(동물 접촉력), Drug(약물 복용력), Occupation(직업)
 → 외우기 쉽게 "오빠타도"로 반드시 암기할 것
 3) 신체 진찰:
@@ -127,7 +135,7 @@ Azithromycin (임산부, 소아)
 • Atrial fibrillation, Sick sinus syndrome , Relative bradycardia
 • Splenic infarction
 • Acute cholecystitis
-※ 전신 합병증 (혈관염 양상으로 전신을 침범해 여기저기 합병증 발생):
+※ 전신 합병증 (혈관염(vasculitis)처럼 전신을 침범해 여기저기에 합병증 발생):
 - 위장관: 위/십이지장 궤양(갑자기 출혈로 내원), 급성 위점막 병변(AGML), 비장경색, 급성 담낭염
 - 간/신장: 간염(간효소 상승), 급성신손상(AKI)
 - 호흡기: ARDS 및 폐 침범
@@ -140,9 +148,9 @@ Azithromycin (임산부, 소아)
 물이 있는 바닥에서 넘어져 몸이 흠뻑 젖은 적이 있으며 (시험 문제에서 핵심 단서)
 수일 후 headache, dizziness 가 발생하였고
 febrile sensation, myalgia 심해지고 dyspnea 발생하여 내원하였다.
-신체검진: Hyperemia conjunctiva
+신체검진: Hyperemia conjunctiva (눈이 충혈되어있음)
 • Dyspnea 악화, hemoptysis 발생
-• 진단은?
+• 진단은? Leptospirosis
 나. 개요·진단·임상 양상
 1) 원인균과 감염 경로
 • 원인균: L. interrogans
@@ -150,8 +158,7 @@ febrile sensation, myalgia 심해지고 dyspnea 발생하여 내원하였다.
 2) 잠복기·진단·임상 양상
 • 잠복기 : 1-2주
 • 진단 : MAT(microscopic agglutination test), PCR
-• 임상 양상
-: : fever, headache, myalgia
+• 임상 양상: fever, headache, myalgia
 • Pulmonary involvement : cough, hemoptysis, dyspnea
 • P/Ex: muscle tenderness, conjunctival suffusion
 26) 위 전부 읽으셨습니다
@@ -165,26 +172,28 @@ febrile sensation, myalgia 심해지고 dyspnea 발생하여 내원하였다.
 - Doxycycline(100 mg IV twice daily),
 - Ceftriaxone (1 to 2 g IV once daily) or Cefotaxime (1 g IV every six hours)
 • Supportive care
+26검) 아래 내용은 교수님께서 주신 강의안 ppt의 슬라이드 노트 부분에 적혀있던 내용입니다.
 강의안 발표자 노트: 대부분의 사람들이 leptospirosis에서 자연적으로 회복하지만 몇몇 사람들은 antibiotics apply가 필요합니다. Mild disease에서는 독시/아지를 사용하고, severe한 경우에는 penicillin, doxy, ceftriaxone을 함께 사용합니다. 증상 발현 후 3일 이내에 적절한antibiotics를 사용하는 것이 risk factor로서 적절한 antibiotics apply가 중요하겠습니다. 또한 Suppottive care도 mortality 및 hospital coarse에 중요한 영향을 미치는데, AKI나 DAH같은 경우 투석이나 ventilator apply등을 예로 들 수 있습니다.
 ※ 치료:
 - 경증: Doxycycline (또는 Azithromycin)
 - 중증: Penicillin IV, Doxycycline IV, Ceftriaxone
 - 무엇보다 보존적 치료(supportive care)가 중요함
-4. HFRS (신증후군 출혈열)
+4. HFRS (Hemorrhagic fever with renal syndrome, 신증후군 출혈열)
 가. 증례 3
 1) 병력과 검사
 67세 농부가 6일 전부터 열이 나고 어제부터 숨이 차서 왔다.
 결막 충혈과 함께 물렁입천장(soft palate)과 겨드랑이에 점출혈이 있었다.
 폐기저부에서 거품소리가 들렸고 양쪽 갈비척추각에 압통이 있었다.
 검사 결과는 다음과 같다.
-※ 진단 단서: 출혈 + 혈소판 감소 + 신장 침범(Cr 상승, 단백뇨)
-→ HFRS를 생각해야 함 (이름 그대로 '출혈열 + 신증후군'이라 친절한 진단명임) 26Pま
+• 검사 소견: 백혈구 증가, 혈소판 감소, 혈액 요소질소 상승, 크레아티닌 증가, pH/ PaO2 감소, HCO3- 감소, 단백뇨 소견
+• 진단 단서: 출혈 + 혈소판 감소 + 신장 침범(Cr 상승, 단백뇨) + 농부(호흡기를 통해 바이러스에 노출될 수 있는 직업)
+→ HFRS를 생각해야 함 (이름 그대로 '출혈열(Hemorrhagic fever) + 신증후군(renal syndrome)'이라 친절한 진단명임) 26Pま
 2) 검사 사진
 나. 개요 · 임상경과 · 치료
 1) 원인·전파경로·증상
 • 원인: Hanta virus
 • 전파경로 : 등줄쥐의 배설물이 건조되어 주로 호흡기 통해 감염, 상처 접촉은 없다
-(쓰쯔가무시병, 렙토스피라증과 감염 경로가 다름)
+(쯔쯔가무시병, 렙토스피라증과 감염 경로가 다름)
 • 잠복기 : 2-3주
 • 주요증상: 발열, 출혈, 신부전
 2) 임상경과와 치료
@@ -196,7 +205,7 @@ febrile sensation, myalgia 심해지고 dyspnea 발생하여 내원하였다.
 ribavirin 도 투여 가능
 ※ 교수님 임상 경험:
 - 처음 며칠 열이 나다 동네 병원에 갔는데 혈압이 떨어지고 소변이 안 나와 놀라서 대학병원으로 전원됨- 대학병원에서 볼 때쯤에는 소변이 거의 안 나오는 상태(핍뇨기)임
-- 투석하면 대부분 좋아지는데, 회복될 때(이뇨기) 소변을 하루 수 L씩 너무 많이 봐서 집에 못 갈 정도
+- 투석하면 대부분 좋아지는데, 회복될 때(이뇨기) 소변을 하루 약 10000cc 정도로 너무 많이 봐서 집에 못 갈 정도
 → 교과서 경과 그대로 진행되어 신기함
 5. 진드기 매개 질환
 가. 증례 4
@@ -209,7 +218,7 @@ ribavirin 도 투여 가능
 환자가 배에 붙은 벌레를 찍은 사진이다.
 26) 환자가 찍어 온 벌레 사진이 핵심이며, 이 증례 자체가 의사국시에 출제됨
 - 매개체 특징: SFTS는 눈에 보이는 진드기(tick)에 물려 생김
-- 시험 출제 포인트: 모든 환자가 진드기를 가져오는 건 아니지만, 시험 문제에서 진드기 사진이 제시되면 SFTS를 가리킴 26Pま
+- 시험 출제 포인트: 모든 환자가 진드기를 가져오는 건 아니지만, 시험 문제에서 눈에 보이는 진드기 사진이 제시되면 SFTS를 가리킴 26Pま
 3) 진단 질문
 진단은?
 ① Scrub typhus
@@ -217,6 +226,7 @@ ribavirin 도 투여 가능
 ③ Anaplasmosis
 ④ Hemorrhagic fever with renal syndrome
 ⑤ Severe fever with thrombocytopenia syndrome
+- 정답 5번
 나. 진드기 감별과 제거
 1) 진드기 매개 질환 질문
 다음과 같은 진드기에 물려 발생할 수 있는 질환은?
@@ -229,16 +239,16 @@ ribavirin 도 투여 가능
 ① 쯔쯔가무시병: mite 매개로 눈에 안 보여서 환자가 들고 올 수 없음
 ② 렙토스피라증: 진드기가 아니라 오염된 물에 노출되어 감염됨
 ③ 아나플라즈마증: 눈에 보이는 tick 매개이며, SFTS보다 증상이 약하게 옴
-⑤ HFRS: 호흡기 전파, 한타바이러스 원인
+④ HFRS: 호흡기 전파, 한타바이러스 원인
 - 정답: 3번(아나플라즈마증), 5번(SFTS)
 2) Mite vs Tick
 ※ Mite vs Tick 및 진드기 매개 역학
 - Mite vs Tick 감별: mite는 현미경으로 봐야 보이고, tick은 맨눈에 보임
 3) 작은소참진드기
 ※ SFTS 매개체 및 역학:
-- 매개체는 작은소참진드기임 (김동민 교수님이 진드기를 잡으러 다니며 지역별 개체 수와 SFTS 바이러스 보유율을 연구하심)
+- 매개체는 작은소참진드기임 pf)김동민 교수님이 진드기를 잡으러 다니며 지역별 개체 수와 SFTS 바이러스 보유율을 연구하심
 - 모기에 물린다고 다 말라리아에 걸리는 것이 아니듯, 진드기에 물린다고 다 병에 걸리는 것은 아님 (SFTS 바이러스를 보유한 진드기가 문제임)
-- 진드기는 피를 빨면 크기가 커지므로(흡혈, 처음엔 몰랐다가 커진 뒤 발견하고 내원하게 됨
+- 진드기는 피를 빨면 크기가 커지므로 처음엔 몰랐다가 커진 뒤 발견하고 내원하게 됨
 4) 진드기 매개질환
 26) 의대생 수준에서는 Scrub typhus, SFTS, Anaplasmosis만 알면 됨
 5) 진드기 처치 질문
@@ -250,26 +260,27 @@ ribavirin 도 투여 가능
 ⑤ 포셉으로 피부가까이에서 집어 90도 각도로 떼어낸다.
 ※ 진드기 교상 환자 대처법 26Pま
 - 문제: 진드기에 물려 온 환자에게 적절한 처치는? (진드기를 몸에 달고 오기도 하고, 화장지에 고이 싸서 오기도 함)
-- 정답: 5번, 포셉(forceps)으로 피부 가까이에서 집어 90도(수직)로 떼어낸다
+- 정답: 5번, 포셉으로 피부 가까이에서 집어 90도 각도로 떼어낸다
 - 오답 선지 해설:
 ① X: 물렸다고 다 병에 걸리는 것이 아니므로 예방적 doxycycline 처방 불필요
 (증상이나 검사 이상이 있으면 별개)
 ② X: 살인진드기라며 겁먹고 대학병원에 오지만, 정말 SFTS인 환자는 걸어서 못 옴
 (환자를 안심시키고 검사로 확인)
 ③ X: 바셀린(예전엔 된장)을 발라 죽이는 방법은 안 됨
-④ X: 손으로 돌려 빼면 진드기 체액에 노출될 수 있고, 피부에 박힌 부분(구기)이 남을 수 있음
+④ X: 손으로 돌려 빼면 진드기 체액 안의 SFTS 바이러스에 노출될 수 있고, 피부에 박힌 부분(구기)이 남을 수 있음
 6) 진드기 제거법 (1)
-→ 손으로 돌려 빼면 진드기 체액에 노출될 수 있고, 피부에 박힌 부분(구기)이 남을 수 있음(X)
+→ 손으로 돌려 빼면 진드기 체액 안의 SFTS 바이러스에 노출될 수 있고, 피부에 박힌 부분(구기)이 남을 수 있음(X)
 7) 진드기 제거법 (2)
-→ 포셉(forceps)으로 피부 가까이에서 집어 90도(수직)로 떼어낸다(O)
+→ 포셉으로 피부 가까이에서 집어 90도(수직)로 떼어낸다(O)
 다. SFTS (중증 열성 혈소판 감소증)
 • 매개체: 참진드기
 • 원인 바이러스 : Bunyaviridae, SFTS virus
 • 5월-10월, 7-8월 호발
-• 발열, 복통,근육통,설사 애매한(비특이적) 증상
+• 발열, 복통,근육통,설사
+애매한(비특이적) 증상이고 사람마다 가벼운 경우도 있지만 아주 심한 경우도 있음
 • 치료: 투석, 수혈등의 보존적 치료, doxycycline? ribavirin?
 (치료제를 계속 연구 중이지만 확립된 좋은 치료는 아직 없음)
-라. Anaplasmosis (HGA)
+라. Human granulocytotropic anaplasmosis (HGA)
 1) 병력
 81세 남자가 내원 5일전부터 fever, headache, vomiting 증상이 있었는데 점점 악화되어 내원하였다.
 진드기가 목에 붙어있어서 떼어냈다.
@@ -277,23 +288,19 @@ ribavirin 도 투여 가능
 혈액검사에서 WBC 9200, Plt 57000, AST 70, ALT 92, Cr 1.1
 PB smear
 진단은?
-26)
 - 말초혈액도말(PB smear)에서 과립구 안 morula 관찰
 - 감별 포인트: 혈소판이 떨어지고 간수치가 약간 높은데 환자 컨디션이 생각보다 괜찮음
-→ 아나플라즈마증 (국시 출제 가능성은 낮으므로 알고만 넘어가도 됨)
+→ 아나플라즈마증 (알고 넘어가도 됨)
 3) HGA 개요
 ①Causative organism : A. phagocytophilum
 ② 과립구성 백혈구에 주로 증식
-③ 인수공통감염병,
-A.phagocytophilum에 감염된 tick에 의해 전파
+③ 인수공통감염병, A.phagocytophilum에 감염된 tick에 의해 전파
 ④ 잠복기 : 4-8일
-4) HGA 검사·합병증·치료
-⑤Lab findings: leukopenia, thrombocytopenia,
-elevated plasma levels of aminotransferases
+⑤ Lab findings: leukopenia, thrombocytopenia, elevated plasma levels of aminotransferases
 ⑥ Complication : serious and even fatal opportunistic infections
  herpes simplex esophagitis, invasive aspergillosis, and candidiasis
 ⑦ Treatment : Doxycycline , Rifampin 7-14일
-※ 검사 / 치료
+바이러스가 아닌 A. phagocytophilum에 감염된 tick에 의해 전파
 - 검사 이상: 백혈구 감소(Leukopenia), 혈소판 감소(Thrombocytopenia), 아미노전이효소(AST/ALT) 상승
 - 치료: Doxycycline (대체제: rifampin), 7~14일 투여
 26) 나머지는 읽지 않고 넘어가셨습니다
@@ -305,8 +312,8 @@ elevated plasma levels of aminotransferases
 → 환자 체액으로 의료진에게 전파되므로 중증 SFTS 환자를 볼 때 의료진은 장갑, 마스크 등 보호구를 착용해야 함 26Pま
 - SFTS의 혈액검사 소견 → 백혈구 감소 + 혈소판이 정말 심하게 감소
 • 진드기 언급 없이 가피, 발진 → 쯔쯔가무시병
-• 물에 흠뻑 젖음 → 렙토스피라증
-• 호흡기 전파, Cr이 확 튐 → HFRS (바이러스인데 백혈구가 증가[3만~5만까지도]하고 혈소판 감소)
+• 물에 흠뻑 젖고 폐병변 확인됨 → 렙토스피라증
+• 호흡기 전파, Cr이 확 튐 → HFRS (바이러스인데 백혈구가 증가(3만~5만까지도)하고 혈소판 감소)
 • 치료제 구분 → 바이러스(HFRS, SFTS)를 뺀 나머지 3개(쯔쯔가무시병, 렙토스피라증, 아나플라즈마증)는 doxycycline으로 치료
 III. 피부·연조직 감염
 26) 제게 배웠으니 간단히 넘어갈게요~
@@ -321,7 +328,7 @@ III. 피부·연조직 감염
 - Mupirocin ointment
 - oral 1st cephalosporin
 - penicillin
-- macrolide (for PC allegic patients)
+- macrolide (for PC allergic patients)
 26) 언급 없이 넘어가셨습니다. 강의안 빨간색 + 볼드 처리 반영했습니다.
 3. 봉와직염 (Cellulitis)과 단독 (Erysipelas)
 1) 사진 - 단독 (Erysipelas)
@@ -361,7 +368,7 @@ Amoxicillin/clavulanate
 Age/sex : 61/F
 BP : 80/40mmHg
 C/C : Painful swelling on Lt. foot
-Underlying d's: Diabets mellitus
+Underlying d's: Diabetes mellitus
 ※ 괴사성 근막염: 중증 감염으로 주로 응급실로 내원함
 2) 증례 — 55/M (농어회)
 Age/Sex: 55/ M
@@ -388,7 +395,7 @@ DM
 Peripheral artery d’s
 Healthy
 DM
-Liver diseae
+Liver disease
 Alcoholic
 Healthy
 Hepatobiliary d’s
@@ -508,9 +515,8 @@ Y. enterocolitica
 - 경험적 항생제 및 검사:
 - C. difficile 하나만 빼고 나머지는 ceftriaxone 또는 ciprofloxacin을 사용하면 됨
 - 내성균도 꽤 있으므로 대변 배양 및 항생제 감수성 검사가 필요함
-(요즘은 대변 멀티플렉스 PCR도 많이 시행해 진단에 도움이 됨)
 마. Stool 선별검사
-(요즘은 대변 멀티플렉스 PCR도 많이 시행해 진단에 도움이 됨)
+요즘은 대변 멀티플렉스 PCR도 많이 시행해 진단에 도움이 됨
 1) Stool 선별검사 (1)
 2) Stool 선별검사 (2)
 2. 장티푸스 (Typhoid fever)
@@ -559,7 +565,7 @@ Y. enterocolitica
 [교수님 코멘트 (pf)]
 - 대학병원에서 여행 전 예방접종을 권하면 약장수 취급을 받기도 함
 - 60~70대 부부가 며느리 출산을 앞두고 "백일해 안 맞으면 애기를 안 보여 준대서" 내원한 적이 있는데, 백일해 백신(Tdap)은 파상풍과 같이 들어 있고 파상풍은 10년마다 맞으라 해도 잘 안 맞으니 이번 기회에 맞으시라고 권함
-3. C. difficile 감염 王ま
+3. C. difficile 감염 王ま 26Pま
 가. 증례
 78/F, 폐렴으로 piperacillin/tazobactam 투여 중인 환자입니다.
 폐렴은 호전 소견을 보이는데 WBC 가 25000으로 증가되고 38도 이상의 발열이 있습니다.
@@ -591,7 +597,7 @@ Y. enterocolitica
 - 예방 및 감염 관리: 26Pま
 - 손위생: 일반적으로는 알코올 손소독제로 충분하지만, CDI는 아포(spore)가 알코올로 제거되지 않아 반드시 물과 비누로 손을 씻으라고 권고함
 - 격리 및 소독: 접촉주의(장갑, 가운 착용), 포자 살균 환경소독 시행
-- 치료: 경구(PO) vancomycin, metronidazole, fidaxomicin, 대변미생물이식(FMT)
+- 치료: 경구(PO) vancomycin
 V. 급성 인후염
 1. 증례
 1) 증례 1
@@ -631,8 +637,8 @@ CASE 2 | 65세 남성
 신체검진
 양측 편도 종대 (+), 삼출 (−)
 경부 림프절 종대 (−), 압통성 종대 없음
-- 증례 1 (20세 여성 - 세균성/A군 연쇄알균): 2일 전부터 연하통, 점점 악화, 38.2도, 압통 있는 경부 림프절 종대, 구토/복통, 기침/가래/콧물 없음, 편도 종대 및 삼출 → 세균성 인두염
-- 증례 2 (65세 남성 - 호흡기 바이러스): 3일 전부터 연하통, 오한, 근육통, 38.2도, 기침/가래/콧물 있음, 삼출 없음, 림프절 종대 없음 → 바이러스성 인두염
+- 증례 1 (20세 여성 - 세균성/A군 연쇄알균): 2일 전부터 연하통, 점점 악화, 38.2도, 압통 있는 경부 림프절 종대, 구토/복통, 기침/가래/콧물 없음, 편도 종대 및 삼출 → 세균성 인두염(항생제 써야 됨)
+- 증례 2 (65세 남성 - 호흡기 바이러스): 3일 전부터 연하통, 오한, 근육통, 38.2도, 기침/가래/콧물 있음, 삼출 없음, 림프절 종대 없음 → 바이러스성 인두염(항생제 필요없음)
 2. 원인별 감별
 ※ 감별 기준 및 항생제 투여 원칙: 26Pま
 - 나이가 중요: 인후염은 대부분 바이러스이고 성인은 거의 다 바이러스임
@@ -647,20 +653,18 @@ CASE 2 | 65세 남성
 • 소아의 exudate pharyngitis의 20-40%, 성인의 10%
 • Person to person transmission by droplet
 • Complication
-: suppurative – peritonsilar abscess, acute otitis media
-meningitis, sinusitis
-Delayed nonsuppurative – Acute rheumatic fever
-Acute glomerulonephritis
+: suppurative – peritonsillar abscess, acute otitis media, meningitis, sinusitis
+Delayed nonsuppurative – Acute rheumatic fever, Acute glomerulonephritis
 • Diagnosis
 : RADT(rapid Ag detection test), throat culture
 • Treatment
 : penicillin, amoxicillin
-※ 항생제 치료 목적 (합병증 예방) / 진단 / 주의사항
-- 항생제를 쓰는 이유 (합병증 예방):
+※ 항생제 치료 목적 (합병증 예방) / 진단 / 주의사항 26Pま
+- 항생제를 쓰는 이유 (합병증 예방): 26Pま
 - 국소 화농성 합병증: 치료를 안 하면 편도주위농양(peritonsillar abscess)처럼 악화
 (심하면 이비인후과에서 절개배농[I&D] 시행)
 - 인접 장기 전파: 중이염, 부비동염 등으로 퍼짐
-- 지연 비화농성 합병증: 급성 사구체신염(APSGN - 콜라색 소변), 류마티스열(Rheumatic fever)
+- 지연 비화농성 합병증: 급성 사구체신염(Acute glomerulonephritis- 콜라색 소변), 급성 류마티스열(Acute rheumatic fever)
 - 진단 및 치료:
 - 진단: 신속항원검사(RADT), 인후 배양(Throat culture)
 - 치료: Penicillin, Amoxicillin
@@ -693,7 +697,7 @@ IMP> Liver abscess
 ⑤ metronidazole
 ※ 간농양 경험적 항생제 선택지 분석:
 - 선택지별 해설:
-- vancomycin: "절대 쓰지 마" (그람양성균 커버용이므로 부적절)
+- vancomycin: 서준원 교수님께서 "절대 쓰지 마"라고 하셨음 (그람양성균 커버용이므로 부적절)
 - ceftriaxone / ciprofloxacin (정답: 3번, 4번 모두 가능)
 - 지역사회 간농양의 가장 흔한 원인균은 Klebsiella pneumoniae임
 - 지역사회 균주는 대부분 ESBL 생성균이 아니므로 3세대 세팔로스포린(ceftriaxone)도, quinolone(ciprofloxacin)도 모두 쓸 수 있음 (굳이 meropenem까지 쓸 필요 없음)
@@ -703,9 +707,10 @@ IMP> Liver abscess
 1) 과거 복강 내 수술로 해부학적 구조가 바뀐 경우
 2) 심한 AIDS 등 면역저하 환자
 3) 외국에 다녀온 뒤 생긴 아메바성 간농양(amoebic liver abscess) 가능성이 있는 경우
-5) 특이적 항생제 선정
+5) 이후의 항생제 선정- 특이적 항생제
 • Blood culture : Klebsiella pneumoniae
 • Abscess culture : Klebsiella pneumoniae
+검사 결과 쓰던 항생제가 susceptible하면 그대로 사용해도 되고 Klebsiella pneumoniae가 확진된 후 쓰는 것이므로 특이적 항생제임
 2. 해부학적 진단과 경험적 항생제
 1) 해부학적 위치에 따른 상재균
 해부학적 위치에 따른 상재균
@@ -770,7 +775,7 @@ WBC 8000  15000, CRP 7.0  13
 이틀전부터 38도 이상의 발열이 발생하고
 WBC 13000, CRP 는 15 로 증가 소견을 보입니다.
  해야할 일?
-2. 입원 중 발열의 원인
+2. 입원 중 발열의 원인 26Pま
 Infectious causes
 Noninfectious cause
 Nosocomial pneumonia
@@ -794,7 +799,7 @@ Acute pancreatitis
 - 의심 시 반드시 혈액배양(Blood culture)을 시행해야 함
 - 수술 부위 감염 (Surgical site infection):
 - 수술을 받은 환자에게 열이 나면 수술 부위에 감염이 생겼는지 꼭 확인해야 함
-- 도뇨관 관련 요로감염 (CAUTI):
+- 도뇨관 관련 요로감염:
 - 유치도뇨관(Foley catheter)을 거치하고 있는 환자에서 UTI가 생길 수 있으나, 실제로는 아주 많지는 않음
 - 폴리를 유지하고 있으면 소변배양(Urine culture)에서 균이 자랄 수 있지만, 대부분은 실제 UTI라기보다 무증상 세균뇨(Asymptomatic bacteriuria)임 (그럼에도 실제 UTI가 발생할 수 있으므로 염두에 두어야 함)
 - C. difficile 감염 (CDI):
@@ -803,8 +808,7 @@ Acute pancreatitis
 - 비위관(Levin tube, L-tube)을 오래 거치하고 있는 환자에서 드물게 발생할 수 있음
 ※ 비감염성 원인 (Non-infectious causes)
 - 수혈 반응 (Transfusion reaction): 수혈 시 발열이 발생할 수 있음
-- 약열 (Drug fever):
-- 환자의 전신 상태가 멀쩡한데 열만 나는 경우, 투여 중인 약물을 모두 중단해 보면 열이 떨어지는 경우가 아주 많음
+- 약열 (Drug fever): 환자의 전신 상태가 멀쩡한데 열만 나는 경우, 투여 중인 약물을 모두 중단해 보면 열이 떨어지는 경우가 아주 많음
 - 혈전색전증 (Thrombosis / Embolism): 심부정맥혈전증(DVT), 폐색전증(PTE) 등도 발열을 유발함
 - 악성 종양 (Cancer): 암 자체로 인해서도 열이 날 수 있음
 VIII. 정리
@@ -1021,17 +1025,17 @@ on Lt. anterior tibia area
 -Underlying d's : No
 Q) 진단은? Cellulitis
 대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
-심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S. aureus, Streptococcus 침입, 감염.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
 normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
 ⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
 ※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분! 21ま22ま23ま25Pま
 cf) cellulitis에서 bacteremia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
 또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
 26pf) cellulitis는 경계가 불명확하다! erysipelas는 경계가 명확!
-- erysipelas : S. pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
 원인균이 대부분 S. pyogenes라 항생제 감수성 검사 할 필요 없이 penicillin쓰면 잘 들음
 - cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
-원인균 모르면 Streptococcus와 S. aureus에 모두 효과적인
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
 cefazolin이나 Amoxicillin-clavulanate 또는 Nafcillin 사용 21ま22ま23ま
 ① S. aureus는 페니실린 내성 있는 경우가 많아 1st cephalosporin인 Cefazolin(IV), Nafcillin, oxacillin 사용
 ② Amoxicillin-clavulanate는 penicillin+beta lactamase inhibitor. 대부분의 G(+), 일부 G(-), anaerobe 까지 커버할 수 있는 광범위 항생제.
@@ -1105,17 +1109,17 @@ on Lt. anterior tibia area
 -Underlying d's : No
 Q) 진단은? Cellulitis
 대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
-심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S. aureus, Streptococcus 침입, 감염.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
 normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
 ⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
 ※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분! 21ま22ま23ま25Pま
 cf) cellulitis에서 bacteremia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
 또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
 26pf) cellulitis는 경계가 불명확하다! erysipelas는 경계가 명확!
-- erysipelas : S. pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
 원인균이 대부분 S. pyogenes라 항생제 감수성 검사 할 필요 없이 penicillin쓰면 잘 들음
 - cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
-원인균 모르면 Streptococcus와 S. aureus에 모두 효과적인
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
 cefazolin이나 Amoxicillin-clavulanate 또는 Nafcillin 사용 21ま22ま23ま
 ① S. aureus는 페니실린 내성 있는 경우가 많아 1st cephalosporin인 Cefazolin(IV), Nafcillin, oxacillin 사용
 ② Amoxicillin-clavulanate는 penicillin+beta lactamase inhibitor. 대부분의 G(+), 일부 G(-), anaerobe 까지 커버할 수 있는 광범위 항생제.
@@ -1230,7 +1234,8 @@ inguinal LN 절제-> 다리에 cellulitis 호발/ breast cancer시 axillary LN �
 2. 개인위생 5. 장관운동
 3. 위산 6. 장관상재균
 숙주 요인에 따라 증상의 정도가 다르게 나타남
-(2) (남자 환자) toxin or invasion?
+(2) (남자 환자) toxin or
+invasion?
 → 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin (S. aureus나 B.cereus)가 원인
 표2 toxin시 -잠복기17ま19ま21ま23ま25ま26Pま(균에 따른 잠복기 시간)
 (위 남자 환자 증례가 시험 문제에 나올 시 S.aureus나 B.cereus 고르기)
@@ -2248,7 +2253,8 @@ pf) 대부분의 한타바이러스는 사람 간 전파가 거의 없으며, �
 - small peak : 5~6월
 - peak : 10~12월 (가을철)
 3. 병리
-: 전신 미세혈관 침범(Vasculitis) → vascular fragility가 증가 (혈관 투과성 증가, 혈관 확장) → 혈장 누출(특징적) → 혈압 감소, 심박출량 감소 (Hct는 증가; 혈장 누출로 혈액이 농축됨, 초기 환자 CBC검사시 혈소판과 Hct가 증가되어 있다) 19Pま, 20Pま26Pま
+: 전신 미세혈관 침범(Vasculitis) → vascular fragility가 증가 (혈관 투과성 증가, 혈관 확장) → 혈장 누출(특징적)
+→ 혈압 감소, 심박출량 감소 (Hct는 증가; 혈장 누출로 혈액이 농축됨, 초기 환자 CBC검사시 혈소판과 Hct가 증가되어 있다) 19Pま, 20Pま26Pま
 pf) old age에서 Hct 올라간다면 -> HFRS를 반드시 의심!
 hemorrhage in renal medulla
 Rt. atrial hemorrhage
@@ -2782,16 +2788,7 @@ Vibrio vulnificus
 (이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
 ceftriaxone + doxycycline라고 하셨습니다.)
 또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
-<22 기출>
 <2021 기출>
-58
-55세 남성이 아래와 같은 사진 소견으로 병원에 왔다. 이 남성은 chronic alcohol drinker이고 몇 일전 농어회를 먹었다고 한다. 이 병의 병원체로 적절한 것은?
-① Aeromonas hydrophilia
-② Streptococcus pyogenes
-③ Pasturella multocida
-④ Vibrio vulnificus
-⑤ Staphylococcus aureus
-답: ④
 62
 간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?
 ① vancomycin + ertapenem
@@ -3024,34 +3021,6 @@ C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투
 이때 vancomycin은 경구로 투여해야 한다. (IV 아님) =pure vancomycin
 vancomycin: G(+)에만 작용하고 G(-), anaerobe엔 효과 없는 제한적 항생제. MRSA 치료에 사용됨.
 vancomycin은 경구 흡수율이 0. -> 경구투여용 vancomycin은 전적으로 C. difficile 치료를 위해 만들어짐. MRSA 감염인데 oral로 주면 효과 없음. MRSA 감염일 때는 IV로 줘야함.
-<22 기출>
-60
-72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
-혈액검사: 백혈구 24,000/㎣, 혈색소 10.0g/dL, 혈소판, 80,000/㎣, 크레아티닌 2.5mg/dl
-① 정주 Vancomycin
-② Gancyclovir
-③ 경구 Vancomycin
-④ Loperamide
-⑤ Ciprofloxacin
-답: ③
-69
-85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
-① IV metronidazole
-② IV vancomycin
-③ IV nafcillin
-④ IV ciprofloxacin
-⑤ IV ceftriaxone
-답 : ①
-51
-기저질환이 없는 55세 남자가 5일 전부터 시작된 발열, 화농성 객담, 발열로 내원하였다. 흉부 방사선 검사에서 우하엽의 분절성 경화 소견이 보였다. 가장 흔한 원인균은?
-① Klebsiella pneumoniae
-② Streptococcus pneumoniae
-③ Staphyloccocus aureus
-④ Haemophilus influenzae
-⑤ Moraxella catarrhalis
-답:②
-환자의 정보, 발열, 화농성 객담등의 증상, 분절성 경화를 보이는 영상소견을 통해 지역사회 폐렴임을 알 수 있습니다. s.pneumoniae가 가장 흔한 원인균입니다.
-25 감염 학습부 18번
 5. Streptococcus pneumoniae ( α-hemolysis ) 19ま17ま(정말 강조!!) 21,23,25Pま
 ⇒성인에서 ①community acquired pneumonia, ②community acquired meningitis, ③otitis media의 가장 흔한 원인균이 Streptococcus pneumoniae!! 23pま
 1) Respiratory tract infection
@@ -3285,7 +3254,8 @@ Salmonella typhi,
 Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
 ⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
 v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
-25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+25pf) invasion/penetrating 감별은 중요하지 않고 pathoge
+n은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
 Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
 <23 기출>
 14
@@ -3808,33 +3778,6 @@ v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory di
 양성시, 균 확인(Culture) 및 항생제 결정.
 C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21ま22ま
 C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま
-<22 기출>
-60
-72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
-혈액검사: 백혈구 24,000/㎣, 혈색소 10.0g/dL, 혈소판, 80,000/㎣, 크레아티닌 2.5mg/dl
-① 정주 Vancomycin
-② Gancyclovir
-③ 경구 Vancomycin
-④ Loperamide
-⑤ Ciprofloxacin
-답: ③
-69
-85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
-① IV metronidazole
-② IV vancomycin
-③ IV nafcillin
-④ IV ciprofloxacin
-⑤ IV ceftriaxone
-답 : ①
-13-2
-75세 남자, 설사로 병원 방문했다. 중이염으로 항생제 복용중이었다. 설사는 코처럼 끈적하고 줄줄 흘러나왔다. 치료제는?
-① IV Vancomycin
-② PO Vancomycin
-③ IV Ciprofloxacin
-④ PO Ciprofloxacin
-⑤ IV Ceftriaxone
-답 : ②
-13-1은 물 같은 설사인데 이 복원에서는 코처럼 끈적한 설사라고 해서 혼란이 있습니다.
 C. difficile의 경우 수양성 설사가 대부분이나, 선지 구성을 보았을 때 IV냐 PO냐를 따지는 것이 중요해 보이므로 해당 내용은 C. difficile인 것 같습니다.
 세균성 이질의 경우 수양성 설사로 시작해서 점액, 농 및 혈액성으로 변하기는 하나 가능한 항생제를 사용하지 않으므로 세균성 이질은 해당하지 않는 것 같습니다.
 C. difficile 관련 내용은 13-1을 참고해주세요.
@@ -4184,15 +4127,15 @@ on Lt. anterior tibia area
 -Underlying d's : No
 Q) 진단은? Cellulitis
 대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
-심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S. aureus, Streptococcus 침입, 감염.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
 normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
 ⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
 ※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분! 21ま22ま23Pま
 cf) cellulitis에서 bactermia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
 또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
-- erysipelas : S. pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
 - cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
-원인균 모르면 Streptococcus와 S. aureus에 모두 효과적인
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
 cefazolin이나 Amoxicillin-clavulanate 또는 Nafcillin 사용 21ま22ま
 (21년, 시험은 cefazoline 고르라고 하셨습니다)
 cellulitis는 tissue를 떼어 culture 하기에는 너무 invasive 해서 원인균 동정이 힘들고,
@@ -4202,721 +4145,78 @@ blood culture를 했을 때 bacteremia가 동반이 된 경우도 있지만 아�
 complication 있는지 고려
 ex) Breast cancer로 LN절제한 환자는 Lymphatic drainage⇓ → 팔에 edema
 → Subcutaneous tissue 부풀어 균 침범 → cellulitis 쉽게 생김
-15. 52세 남자가 2일 전부터 왼쪽 다리가 아파서 병원에 왔다. 체온은 섭씨 38.5도였고 다리 병터와 샅굴(inguinal) 림프절에 압통이 있었다. 넓적다리 사진이다. 치료는?
-(실제 시험과 가장 유사한 사진)
-① centirizine
-② nafcillin
-③ acyclovir
-④ doxycycline
-⑤ ciplofloxacin
-해설 : S. aureus 감염에 의한 cellulitis입니다. Cellulitis 치료법→ Nafcillin
-답: ①
-답:②
-20
-감염병 진단의 3요소 중 해부학적 진단, 숙주인자를 제외한 나머지 하나는?
-답 : 미생물학적 진단
-관련기출 없습니다.
-28
-27세 남자가 급성충수돌기염 및 충수 천공 진단 하에 응급 수술을 받았다. 수술 5일 째 3세대 세팔로스포린 투여 중 38.5도씨의 발열과 우하복부 압통이 발생하였다. 복부 전산화 단층촬영 결과는 다음과 같다. 고름집에 대하여 고름을 흡인하였고 계란이 썩는 듯한 악취가 났다. 그람염색 결과로 그람음성막대균이 관찰되었으나 배양 검사에서 동정된 균주는 없었다. 다음 중 가장 가능성이 높은 원인균은?
-① Bacteroides fragilis
-② Clostridium difficile
-③ Clostridium perfringens
-④ Enterococcus faecium
-⑤ Escherichia coli
-답: ①
-gas, 악취, difficult to culture는 anaerobe의 대표적인 특징입니다.
-또한 그람음성막대균이라고 했으니 이를 통해 원인 병원체를 찾을 수 있습니다.
-① Bacteroides fragilis : G(-) rods, Aerotolerant anaerobes
-②③ Clostridium difficile, perfringens : G(+) rods, anaerobe
-④ Enterococcus faecium : G(+) cocci
-⑤ escherichia coli : G(-) rods, facultative anaerobe
-1번이랑 5번이 헷갈릴 수도 있겠지만 bacteroides가 anaerobe감염 중에서 가장 흔하며, 특히 복강 내에서 감염을 일으킨다는 점에서 1번이 확실한 답입니다. 또한 아래 그림에서 감염증을 일으키는 대부분의 혐기성 세균이 Bacteroides fragilis임을 강조하셨습니다.
 26) B. fragilis는 편성 혐기성균(obligate anaerobe)입니다. 다른 혐기균보다 산소에 비교적 잘 견디는 편이지만 'aerotolerant anaerobe'로 분류하지는 않습니다. 정답(①)에는 영향이 없습니다.
 1. Anaerobes
 1) 정의
 23) 여러개가 있는데 빨간색 표시된 부분이 일반적 혐기성균이라며 지식적으로 알고 있으라 하심
-표시된 균 예시 빼고 다 언급하셨습니다
-– Obligatory anaerobes (편성 혐기성균)
-• 산소를 죽도록 싫어한다. (산소분압 < 0.5% 에서 가장 잘 자람)
-• 대부분 Normal flora, 대개 감염증을 일으키지 못함
-– Aerotolerant anaerobes (산소 내성 혐기성균)
-• 산소가 싫지만 살아야지 (산소분압 < 0.3% 에서 가장 잘 자람)
-• 산소가 있는 조건에서 72시간까지 생존 가능 (2~3일)
-• 감염증을 일으키는 대부분의 혐기성 세균 (ex. Bacteroides fragilis)
-– Microaerophils (약호기성균)
-• 있는 듯 없는 듯 조금만 (미량의 산소를 좋아함, 산소가 많으면 증식 감소)
-• Campylobacter fetus, Clostridium spp., Actinomycetes
-– Facultative anaerobes (통성 혐기성균)
-• 있거나 말거나 나는 내 갈길 간다. (산소가 있으면 잘 자라고, 없어도 잘 자란다)
-• 임상적으로 호기성 세균 (Salmonella, S.aureus, E.coli 등)
-– Obligatory aerobes (편성 호기성균)
-• 산소가 없으면 못산다.
-• Mycobacterium, Bordetella pertussis, Diphtheria
-22 : 4번학습부 장숙진 교수님 표 한 번 더 같이 봐보시라고 첨부했습니다.
+– Obligatory anaerobes (편성 혐기성균): 산소를 죽도록 싫어한다. (산소분압 < 0.5% 에서 가장 잘 자람). 대부분 Normal flora, 대개 감염증을 일으키지 못함
+– Aerotolerant anaerobes (산소 내성 혐기성균): 산소가 싫지만 살아야지 (산소분압 < 0.3% 에서 가장 잘 자람). 산소가 있는 조건에서 72시간까지 생존 가능 (2~3일). 감염증을 일으키는 대부분의 혐기성 세균 (ex. Bacteroides fragilis)
+– Microaerophils (약호기성균): 미량의 산소를 좋아함, 산소가 많으면 증식 감소. Campylobacter fetus, Clostridium spp., Actinomycetes
+– Facultative anaerobes (통성 혐기성균): 산소가 있으면 잘 자라고, 없어도 잘 자란다. 임상적으로 호기성 세균 (Salmonella, S.aureus, E.coli 등)
+– Obligatory aerobes (편성 호기성균): 산소가 없으면 못산다. Mycobacterium, Bordetella pertussis, Diphtheria
 blood culture할 때 피를 뽑아서 혐기성균 bottle에 먼저 넣는다. 산소에 접촉한 시간이 길어질수록 동정이 잘 안되기 때문.
-2) 대부분 정상 세균총 (Normal flora)
-배양 가능한 정상 세균총의 99-99.9%를 차지
-Major constituent in oral cavity, GIT, Urinary tract, Skin, genital tract(Vagina)
-평소에는 문제를 일으키지 않지만 barrier가 깨졌을 때 문제 발생
+2) 대부분 정상 세균총 (Normal flora): 배양 가능한 정상 세균총의 99-99.9%를 차지. Major constituent in oral cavity, GIT, Urinary tract, Skin, genital tract(Vagina). 평소에는 문제를 일으키지 않지만 barrier가 깨졌을 때 문제 발생
 2. Infections due to Mixed Anaerobic Organism
-1) Etiology
-→ 가장 비율이 높은 B. fragilis 21ま22ま23Pま만 언급하셨습니다.
-2) Epidemiology
-→ 우리 몸 어디든 infection 일으킬 수 있다.
-23) Head and neck, Abomen, Soft tissue 언급
+1) Etiology → 가장 비율이 높은 B. fragilis 21ま22ま23Pま만 언급하셨습니다.
+2) Epidemiology → 우리 몸 어디든 infection 일으킬 수 있다. 23) Head and neck, Abdomen, Soft tissue 언급
 3) Pathogenesis
-– 면역 장벽이 깨질 때, 면역 기능이 떨어질 때 (기회감염과 비슷)
-• 혐기성 세균이 침범한 부위의 산화환원 전위가 감소되어야 발생
-– Mixed Infection이 흔함
-• Synergistic effect
-• 호기성 세균은 혐기성 세균 감염의 동반자
-호기성 세균이 산소를 소모하면 혐기성 세균이 살기 좋음.
-• 감염을 시작하게 하고, 조직 괴사를 일으키며, abscess를 형성하며, 산소를 소모하여 혐기성 세균이 증식하기 쉬운 조건 형성
-→ 다시 말해 호기성세균이 분열 시 산소를 소모하는데, 이에 따라 조직에 내재된 산소가 줄면서 혐기성 세균이 증식하여 문제를 일으키기 때문에 이 둘의 combination이 발생한다고 설명하셨습니다.
+– 면역 장벽이 깨질 때, 면역 기능이 떨어질 때 (기회감염과 비슷). 혐기성 세균이 침범한 부위의 산화환원 전위가 감소되어야 발생
+– Mixed Infection이 흔함: Synergistic effect. 호기성 세균은 혐기성 세균 감염의 동반자. 호기성 세균이 산소를 소모하면 혐기성 세균이 살기 좋음. 감염을 시작하게 하고, 조직 괴사를 일으키며, abscess를 형성하며, 산소를 소모하여 혐기성 세균이 증식하기 쉬운 조건 형성
 4) Approach to the patient with infection d/t anaerobic bacteria
 – 점막부위에 집락화하는 혐기성 세균의 대부분은 공생균(normal flora) 21Pま
 – 정상 점막의 장벽이 깨져야 감염이 가능
-– 혐기성 세균의 전파를 돕는 조건, 산소공급 여부, 산화-환원 전위의 저하가 필요
-: 산소농도가 떨어지는 상황 → 호기성균에 의한 감염이 동반되는 경우
-– Deep tissue의 혐기성 균에 의한 감염 시 Gas가 관찰됨-> gas gangrene 21ま22ま
+– Deep tissue의 혐기성 균에 의한 감염 시 Gas가 관찰됨 → gas gangrene 21ま22ま
 – 복합 원인균 (occasionally with > 10 different species)
-– 감염 부위나 분비물에서 putrid-smelling (생선냄새)확인 (only 30-50%) 21ま22ま
-– Abscess cavities or necrotic tissue에서 혐기성 세균이 발견되는 경향
-: abscess는 주변이 necrosis되어 있기 때문에 혈관이 많이 없어서
-blood, O2 supply 부족, 항생제가 도달하기 어렵다. (source control 필요)
-– Antibiotics + Debridement and drainage 21ま22ま : 대부분 항생제만으로는 해결X, 죽은조직 수술적 제거 필요. 죽은 조직을 항생제가 통과하지 못하기 때문임. angiogenesis가 일어나서 혈관이 생겨야 항생제가 작용할 수 있다.
-강조합니다 시험문제 나옵니다. 21ま22ま23Pま
-– DIC, severe sepsis으로의 발현은 unusual (severe할 경우 수술적 처치가 필요함)
+– 감염 부위나 분비물에서 putrid-smelling 확인 (only 30-50%) 21ま22ま
+– Abscess cavities or necrotic tissue에서 혐기성 세균이 발견되는 경향: abscess는 주변이 necrosis되어 있기 때문에 혈관이 많이 없어서 blood, O2 supply 부족, 항생제가 도달하기 어렵다. (source control 필요)
+– Antibiotics + Debridement and drainage 21ま22ま : 대부분 항생제만으로는 해결X, 죽은조직 수술적 제거 필요. 죽은 조직을 항생제가 통과하지 못하기 때문임. 강조합니다 시험문제 나옵니다. 21ま22ま23Pま
+– DIC, severe sepsis으로의 발현은 unusual
 5) Clinical manifestations
-22년 그냥 이런게 있어요~ 하시며 거의 다 넘어 가셨습니다. 입안에도 혐기성 세균이 있다 정도 언급하셨긴 한데 다 넘어간거나 마찬가지 수준으로 설명하셨습니다.
-anaerobes는 어디든 존재하고 infection을 일으킬 수 있다.
-(1) Anaerobic infections of the mouth, head, and neck
-• Mainly Prevotella spp.
-Fusobacterium spp.
-Peptosptreptococci
-microaerophilic streptococci
-<이 부분부터 교수님이 하시는 말씀을 거의 받아 적었습니다.>
-→ 해부학적 진단을 deep neck infection으로 잡았을 때 경험적 항생제를 투여하는데, head and neck infection이라 생각하고 구강내균이 넘어갔을 것이라 예상
-→ Gram(+) + Anaerobes cover 가능한 항생제 생각
-→ first choice : Augmentin, Ampicillin/Sulbactem 사용한다.
-* 그런데 ENT에서는 대부분의 경우 이런 해부학적 진단 생각 안하고 항상 metronidazole을 함께 사용한다.
-- Ampicillin/Sulbactem + metronidazole
-- Augmentin + metronidazole
-- Ceftriaxone + metronidazole
-→ 틀린 것은 아니지만 항생제 사용의 기본 원칙이 narrow spectrum이고, monotherapy를 쓰는 것이기 때문에 바람직하지는 않다. (환자에게 항생제 노출을 최소화시켜서 내성 발현의 문제가 일어나지 않도록)
-Anaerobes 중 B. fragilis가 가장 흔하다고 앞서 말했는데, 이 때 주로 많이 쓰는 것이 metronidazole이라 그렇게 사용하는 경우가 많다고 한다. (B. fragilis 하면 바로 metronidazole 생각하는 경향)
-liver abscess 환자의 경우에도 대부분 경험적 항생제로 ceftriaxone + metronidazole 또는 Piperacillin/Tazobactam + metronidazole 사용. 이와 같이 ceftriaxone은 장내세균을 cover하고, metronidazole은 B. fragilis를 cover하기 위해 사용하기 때문에 틀린 것은 아니지만,
-시험문제에서 ceftriaxone + metronidazole 과 Piperacillin/Tazobactam 이 있다면 후자를 골라야 한다. 이유는 Piperacillin/Tazobactam은 monotherapy로 gram(-)와 혐기성균을 모두 cover 가능하기 때문이다.
-* 참고 monotherapy가 원칙이라고 하셔서 앞부분 내용을 약간 가지고 왔습니다.
-<Monotherapy : Anti-pseudomonal beta lactam antibiotics>
-• Piperacillin/Tazobactam
-• Cefepime (Ceftazidime – Gram positive bacteria에 대한 항균력이 약함)
-→ 경험적으로 많이 사용
-• Imipenem/Cilastatin
-• Meropene
-(2) CNS infection
-• Brain abscess, Epidural abscess, and Subdural empyema
-Brain abscess
-- portal of entry에 따라 치료가 달라진다.
-- 치과치료 이후 brain abscess : 혐기성균을 생각 → amphicillin/sulbactam 사용
-- post-surgical brain abscess : 혐기성균보다는 내성균들인 MRSA, pseudomonas
-→ vancomycin, piperacillin/tazobactam, vancomycin/cefepime 사용
-(3) Pleuropulmonary infection
-• Aspiration pneumonia
-• Lung abscess(구강에서 넘어간 혐기성 균들이 문제를 일으킬 때 발생 가능)
-• Emphysema
-→ 마찬가지로 abscess라고 무조건 metronidazole 쓰는 것이 아니라 원인균을 생각해서, 내가 생각하는 원인균을 모두 cover할 수 있는 가장 narrow spectrum & monotherapy의 항생제를 써야 한다.
-(4) Intraabdominal and Pelvic Infections 21ま22ま
-• Peritonitis, Intraabdominal abscess, Liver abscess
-• TOA, Septic abortion
-Metronidazole을 쓰는 이유는 대부분 B. fragilis 21ま22ま때문인데, B. fragilis는 장내에만 존재하는 균이기 때문에 복강 이외의 감염일 때는 혐기성균을 cover하기 위해 metronidazole을 사용하는 경우가 드물다. (cf. CDAD가 동반된 경우는 metronidazole 사용)
-(5) Skin and Soft tissue infections
-• Gas gangrene (Crepitus cellulitis), Progressive bacterial synergistic gangrene (Meleney gangrene), 21ま22ま
-→ 혐기성균을 cover할 수 있는 항생제를 선택해야 한다.
-• Necrotizing fasciitis : 원인균에 따라 type이 달라지지만, 임상소견을 접했을 때 원인균이 나오기 전까지는 혐기성 균이 원인이 될 수 있음을 알고 있어야 한다.
-(6) Bone and Joint Infections 면역저하자들에게 많이 생긴다.
-• Mainly Actinomyces species ; Actinomycotic bone involvement → Jaw (m/c), vertebra
-• Anaerobic arthritis (uncommon)
-(7) Bacteremia (흔치않음)
-• Bacteroides fragilis (m/c) 21ま22ま23Pま→ 혈액에서 발견되면 portal of entry를 찾아야함
-: abdomen CT, colonoscopy 고려
-• Source of bacteremia is most often an abscess in the abdomen, female genital tract, or soft tissue
-• Underlying infection 이 있을 것을 예상
-• 치료하지 않으면 Mortality 60%
-• 사망률 증가 요인
-– Older age
-– Many species
-– Uncontrolled infection source
-김동민 교수님 증례와 동일하게 나왔습니다.
-참진드기는 tick이므로 tick-borne은 라임병, 중증혈소판감소증후군(SFTS), 에를리키아증, 바베시아증이며, 쯔쯔가무시병은 mite-borne입니다.
-*Mite-borne infection: 쯔쯔가무시증 (Scrub typhus), 리켓치아폭스 (Richettsialpox)
-● Tick vs Mite
-<생활사> 알 → 유충 ; larva, chigger → 약충 ; nymph → 성충
-Mite (털진드기, 좀진드기)
-Tick (참진드기)
-Mite는 larva stage만 사람을 물고, 흡혈은 아니다.
-→ Tissue fluid 먹고 larva에서 nymph로 변함
-cf) nymph와 adult는 토양에서 작은 곤충이나 톡톡이(작은 곤충)의 알을 먹고 자란다.
-보통 수 천개의 알을 낳는다.
-다리 : 유충(3쌍) → 약충(4쌍)
-각 단계를 거칠 때마다 흡혈이 필요하다.
-cf) 곤충 vs tick
-다리 3쌍 / 4쌍
-더듬이 有 / 無 (거미과)
-* Mite는 눈에 안보이고 Tick은 눈에 보인다.
-23P曰) 환자가 진드기에 물렸다며 눈에
-보이는 진드기를 가지고 왔다면? Tick
-파란색만 mite-borne 그 외 tick-borne infection 21ま22ま
-김동민 교수님 증례와 동일하게 나왔습니다.
-1 (X) : 진드기는 다양한 tick-borne infectious agent가 있기 때문에 손으로 잡으면 안됩니다.
-2 (X) : 몸통을 잡고 돌리면 mouth part가 피부에 남을 수 있습니다.
-3 (X) : 부식성 물질은 진드기를 죽일 수는 있지만 제거를 어렵게 합니다.
-4 (X) : 예방을 위해 퍼메쓰린이나 DEET를 사용합니다.
-5 (O) : 진드기의 장에 있던 B. burgodorferi가 장에서 침샘으로 가는데 48시간 정도 필요합니다.
-* 진드기에 물려 왔을 때 어떻게 해야할까요? 21Pま 22Pま
-진드기에는 다양한 tick-borne infectious agent가 있기 때문에 손으로 잡으면 안 된다.
-틀림. 진드기에는 다양한 tick-borne infectious agent가 있기 때문에 손으로 잡으면 안 된다.
-틀림. 몸통을 잡고 돌리면 mouth part가 피부에 남을 수 있다.
-틀림. 부식성 물질은 진드기를 죽일 수는 있지만 제거를 어렵게 한다.
-틀림. 예방을 위해 퍼메쓰린이나 DEET를 사용한다.
-맞음. 진드기의 장에 있던 B.burgdorferi가 장에서 침샘으로 가는 데 48시간 정도 필요하다.
-돌려서 빼면 mouth part가 피부에 남는다.
-진드기 제거할 때 돌리지 말고 피부에 가장 가까운 부위를 잡고 90도 각도로 천천히 힘껏 위로 올린다.
-소리가 나면서 떼어진다.
-영상) 실제 환자에서 진드기를 제거하는 영상을 보여주셨으며 진드기가 잘 떨어지지 않았고
-천천히 힘을 주면서 위로 잡아당겨 톡 소리와 함께 진드기가 떨어지는 것을 확인할 수 있었습니다.
+(1) Anaerobic infections of the mouth, head, and neck: Mainly Prevotella spp., Fusobacterium spp., Peptostreptococci, microaerophilic streptococci
+→ 해부학적 진단을 deep neck infection으로 잡았을 때 경험적 항생제를 투여하는데, 구강내균이 넘어갔을 것이라 예상 → Gram(+) + Anaerobes cover 가능한 항생제 → first choice : Augmentin, Ampicillin/Sulbactam
+* ENT에서는 항상 metronidazole을 함께 사용(Ampicillin/Sulbactam + metronidazole 등) → 틀린 것은 아니지만 항생제 사용의 기본 원칙이 narrow spectrum이고 monotherapy이기 때문에 바람직하지는 않다.
+liver abscess 환자의 경우에도 대부분 경험적 항생제로 ceftriaxone + metronidazole 또는 Piperacillin/Tazobactam + metronidazole 사용. 시험문제에서 ceftriaxone + metronidazole 과 Piperacillin/Tazobactam 이 있다면 후자를 골라야 한다. 이유는 Piperacillin/Tazobactam은 monotherapy로 gram(-)와 혐기성균을 모두 cover 가능하기 때문이다.
+Monotherapy : Anti-pseudomonal beta lactam antibiotics - Piperacillin/Tazobactam, Cefepime (Ceftazidime – Gram positive bacteria에 대한 항균력이 약함), Imipenem/Cilastatin, Meropenem
+(2) CNS infection: Brain abscess, Epidural abscess, Subdural empyema. portal of entry에 따라 치료가 달라진다. 치과치료 이후 brain abscess : 혐기성균 → ampicillin/sulbactam. post-surgical brain abscess : MRSA, pseudomonas → vancomycin, piperacillin/tazobactam, vancomycin/cefepime
+(3) Pleuropulmonary infection: Aspiration pneumonia, Lung abscess, Empyema → abscess라고 무조건 metronidazole 쓰는 것이 아니라 원인균을 모두 cover할 수 있는 가장 narrow spectrum & monotherapy
+(4) Intraabdominal and Pelvic Infections 21ま22ま: Peritonitis, Intraabdominal abscess, Liver abscess, TOA, Septic abortion. Metronidazole을 쓰는 이유는 대부분 B. fragilis 때문인데, B. fragilis는 장내에만 존재하는 균이기 때문에 복강 이외의 감염일 때는 metronidazole을 사용하는 경우가 드물다. (cf. CDAD가 동반된 경우는 metronidazole 사용)
+(5) Skin and Soft tissue infections: Gas gangrene (Crepitus cellulitis), Meleney gangrene 21ま22ま → 혐기성균 cover. Necrotizing fasciitis : 원인균이 나오기 전까지는 혐기성 균이 원인이 될 수 있음을 알고 있어야 한다.
+(6) Bone and Joint Infections: Mainly Actinomyces species; Jaw (m/c), vertebra
+(7) Bacteremia (흔치않음): Bacteroides fragilis (m/c) 21ま22ま23Pま → 혈액에서 발견되면 portal of entry를 찾아야함 : abdomen CT, colonoscopy 고려. 치료하지 않으면 Mortality 60%
+Tick vs Mite: 생활사 알 → 유충(larva, chigger) → 약충(nymph) → 성충. Mite(털진드기, 좀진드기)는 larva stage만 사람을 물고, 흡혈은 아니다 → Tissue fluid 먹고 larva에서 nymph로 변함. Tick(참진드기)은 각 단계를 거칠 때마다 흡혈이 필요하다. Mite는 눈에 안보이고 Tick은 눈에 보인다. 환자가 진드기에 물렸다며 눈에 보이는 진드기를 가지고 왔다면? Tick. 쯔쯔가무시증·리케치아두는 mite-borne, 그 외(라임병, SFTS, 에를리키아증, 바베시아증, 일본홍반열)는 tick-borne infection 21ま22ま
+진드기에 물려 왔을 때 21Pま 22Pま: 진드기에는 다양한 tick-borne infectious agent가 있기 때문에 손으로 잡으면 안 된다. 몸통을 잡고 돌리면 mouth part가 피부에 남을 수 있다. 부식성 물질은 진드기를 죽일 수는 있지만 제거를 어렵게 한다. 예방을 위해 퍼메쓰린이나 DEET를 사용한다. 진드기의 장에 있던 B. burgdorferi가 침샘으로 가는 데 48시간 정도 필요하다(36시간 이내 제거 시 라임병 예방). 진드기 제거할 때 돌리지 말고 피부에 가장 가까운 부위를 잡고 90도 각도로 천천히 힘껏 위로 올린다.
 2. 사슬알균 감염(Streptococcal infection) 21Pま,22ま
-1) A군 사슬알균 (연구균) 21ま ⇒ 가장 흔함
-- 대표 질환 : Bacterial pharyngitis
-- Main complication : 류마티스 열, 급성 토리 콩팥염
-- 감염양상
-: 고름딱지증(Impetigo, 농가진), 단독(erysipelas), 세균성 급성 인후염, 성홍열(Scarlet fever)
-- 연구균 피부감염은 6세 이하, 인후염은 5~15세에 흔하다.
-2) 독소(toxin)
-- Pyrogenic(erythrogenic) toxin : 성홍열 발진, TSS-like illness ⇒ 발진을 초래
-- 용혈소(hemolysin) : Streptolysin O, Streptolysin S
-- 효소(Enzyme) : Streptokinase(fibrynolysin), Hyaluronidase
-※ Streptozyme test
-: Streptolysin O, DNase B, hyaluronidase, NADase, Streptokinase에 대한 항체
-임상적으로는 ASO(anti-streptolysin O)가 가장 많이 사용 유용하게 흔히 측정된다.
-3) 성홍열 (Scarlet fever) 21ま22Pま ⇒ 꼭 알아야 할 질환, 사진도 잘 나온다고 매년Pま/20Pま21Pま!!
-⇒ 배 아프고, 열나고, 토하고, 목 아프고, 밤하늘에 은하수 같이 좁쌀 같은 발진이 생긴 것.
-성홍열은 S. Pyogens 사슬알균의 exotoxin에 의한 것. Penicillin 효과 짱!
-(1) 원인 : A군 β 용혈성 사슬알균(S. Pyogens)의 pyrogenic 외독소 19ま21ま
-(2) 임상 경과
-➀ 잠복기 : 1~7일 (평균 3일) 19Pま,23Pま
-➁ Triad(발열, 인후통, 21Pま구토), 복통, 오한, 인후염으로 시작 21ま
-➂ 발열은 갑자기 시작하며 1주일이면 저절로 좋아지고 penicilliln 투여하면 하루 내에 열이 내림 (세균성 질환이므로) (고열: 39~40℃까지 올라감) 치료하지 않으면 5~7일간 지속
-- 세균성 질환인 경우 항생제를 투여 하면 열이 떨어진다. 그런데 바이러스성 질환은 항생제에 반응하지 않고 열이 서서히 떨어지게 된다. (검사시 WBC증가하지 않고, CRP(-)라면 바이러스성으로 생각할 수 있다)
-21ま➃ 편도선, 인두 후부에 점액 농성의 삼출액(시간이 지나면서), 전경부 림프선 종대, 목젖 및 연구개에 출혈성 반점 - 입안을 볼 때 아이들(보통 10세)의 편도선은 성인의 두 배정도 크기때문에 주위에 비해서 더 붉은 색인지 궤양이 있는지, exudate가 차있는지 보는 것이 중요합니다.
-열이 3일 정도 오르고 7일 정도 지속면서 발진과 인후통이 나타남
-→ 성홍열(scarlet fever)
-→ tonsil이 커져있고 빨갛다.
-<열나는 아이에게서 진찰하는 필수검사 항목 3가지>
-1. 목 안 들여다보기 2. 귀(중이염) 3. 소변검사
-결국 i)congestion과 ii)반점 후 가장 마지막으로 진찰하는 부위는 소아에서 목이다.
-➄ 혀 19Pま,20Pま,21Pま,23Pま 21ま
-: 처음엔 회백색으로 덮이고 유두가 현저(hypertrophy) (흰 딸기모양, white strawberry
-→ (시간이 가면) 붉은 고기 색깔을 띠고 유두가 붓는다 (붉은 딸기 red strawberry ま)
-20Pま21Pま ⇒ Red strawberry tongue 보이는 대표적 질환 : 성홍열, 가와사키병, 고열
-➅ 발진 21ま, 23Pま
-⇒ 사포같이 발진, 약간의 가려움증, 좁쌀모양, 벗겨짐
-- 발열, 인후통, 구토의 주 증상이 있은 후 1~2일에 목, 겨드랑이, 사타구니에서 발진 생기기
-시작하여 24시간 내 전신을 덮고 3~7일 내에 사라짐
-- 미만성, 선홍색의 작은 구진(5mm이하의 약간 올라오는 발진), 손가락으로 누르면 퇴색
-(손가락 떼면 다시 나타남)ま21ま
-⇒ rash(발진) - 누르면 없어짐
-petechia(점상 출혈) - 눌러도 없어지지 않음 (감별 중요)
-- (더 지나면) 햇빛 탄 피부에 소름이 끼친 것 같이 보임 (goose flesh on a sunburn
-= sand paper 양상) ⇒ 오리털, 닭털을 뽑은 것 같은 모양
-- 입 주위 창백 : 입 주위에는 rash가 안 생기기 때문 (circumoral pallor)
-- Pastia sign : 사타구니, 팔꿈치 내측(접히는 부위)의 충혈선이 있어서 눌러도 퇴색 안 됨
-- Rumpel-Leede sign : tourniquet(지혈대) 감았다 풀면 그 아래 부위에 출혈 반점
-= tourniquet sign 23Pま
-⇒ 혈관투과성이 증가되는 질환 vasculitis, thrombocytopenia 등에서 양성
-- 발진 후에는 desquamation(박리)됨. (얼굴에서 시작하여 몸통→손, 발로 진행)
-가와사키병은 손 끝에, 홍역은 몸통에, 성홍열은 손바닥에 생김
-- 낙설의 정도와 지속기간은 발진의 심한 정도와 비례
-cellulitIs(경계가 명확)
-goose flesh on a sunburn = sand paper
-그림 : pastia sign
-- 사타구니, 팔꿈치 내측(겹치는 부위)의 충혈선
-- 눌러도 퇴색 안 됨
-- 발진 후에는 박리됨
-(얼굴에서 시작하여 몸통
-⇒ 손, 발로 진행)
-cf) pastia
-: 눌러도 퇴색 안되고,
-없어지지 않음
-rash
-: 누르면 사라짐
-Tourniquet Test 23Pま
-: systolic pressure와 diastolic pressure의 중간지점까지 blood pressure를 5분동안 팽창시킨다
-→ 압력이 올라가서 점상출혈 같이 보인다.
-(3) 진단
-① (특징적인) 임상증상 및 병력
-② 회복기 ASO titer 증가 (80% 그러나 항생제 사용 시 약화)
-③ 인후 배양 검사 : 가장 좋은 진단법
-④ 항원 검출법 : 배양검사보다 예민도가 낮다.
-(4) 합병증 19Pま21Pま ⇒ 비화농성 합병증이 중요!
-① 화농성 (감염 후 1주 이내)
-: 중이염, 경부림프절염, 부비동염, 국소적인 농양이나 기관지 폐렴.
-➁ 비화농성 (감염 후 2~3주후) 17, 18Pま20Pま22Pま, 23Pま
-: 급성 토리콩팥염[19ま21ま](=사구체 신염;Ab가 신장침범,PSGN), 류마티스열(;Ab가 심장침범)
-⇒ 이런 합병증 때문에 치료 잘해야 함
-: 피부감염은 류마티스 열을 합병하지 않는다.
-Scarlet fever, pharyngitis는 토리콩팥염, 류마티스 열과 같이 온다.
-(5) 치료와 예방 23Pま : Penicillin (가장 좋다. 회복여부 관계없이 최소 10일 복용)
-(6) A군 연쇄사슬알균 감염 예방
-: 치료 시작 후 하루면 전염력 없어짐, 류마티스성 열 이외에는 예방요법의 적응증이 되지 못한다.
-* 류마티스성 열 및 류머티즘 심질환의 병력을 가진 환자는 장기간 항생제 예방법
-(1) 1차 예방(A군 연쇄사슬알균 감염 후 Rheumatic fever 초발 방지)
-① benzathine penicillin : 60만~120만 단위 1회 근주
-② penicillin G 또는 V (경구용) : 1일 2회, 10일간 복용
-4) B형 연쇄사슬알균 감염 (Group B streptococcus 휸) : penicillin G 가장 좋다
-・신생아 패혈증 초기치료 : Ampicillin과 aminoglycoside(또는 cefotaxime) 병합 예방 요법
-① 투여 적응 : 고위험 산모 (조기진통, PROM, 발열 등)
-② 방법 : 산모에게 비경구로 ampicillin을 투여
-▶ B형 연쇄사슬알균 감염이 유행할 때에도 신생아에게 예방 항균요법은 적응이 안된다.
-문경래 교수님의 왕마는 경부 림프절 비대와 간 비종대= Ebstein-Barr virus입니다.
-8. Epstein-Barr 바이러스 감염 (Infectious Mononucleosis) (교과서p 505)
-22,21,20,18ま,王pま,23,22,21,20,19pま“시험에 잘 나온다!”
-1) 원인: EBV (Epstein-Barr virus)
-- 말초혈액에서 monocyte 모양의 백혈구가 많이 증가
-- 처음에 핵이 enveloped이고 cytoplasm이 많고 monocyte가 많아 전염성 홍반이라는 뜻의
-infectious mononucleosis라고 했으나 알고 보니 lymphocyte(T cell)이었음
-2) 감염경로
-- 키스, 분비물과의 밀접한 접촉/ 호발연령(17~25세) / B-cell에 주로 감염
-- 3세까지 대부분의 소아가 항체(+) 대부분 자기도 모르게 걸림
-- 소아의 초회감염은 증상이 가볍다.
-- 17세 이후에 감염이 되면 증상이 나타난다.
-- B cell이 infection되지만 atypical cell(atypical lymphocyte)모양은 T cell에서 나타남
-3) 임상증상 20ま, 18, 23pま (증상보고 EBV감염인걸 알아야함)
-- 긴 잠복기가 특징! (30-50일) 19pま 22pま (대상포진은 2주)
-- self-limiting disease *시간이 지나면 자연스럽게 좋아짐
-- ま전신 림프절 비대(90%) : 주로 경부 림프절 침범
-- 지라(비장)비대(50~60%)
-- 인두염 : 발병 첫주에 나타남, ま회백색 막을 동반(하얗게 염증), 인두부 부종과 편도부 비대, 입천장 점상출혈
-- 피부발진(3~15%) 22pま23pま
-: 연한 홍역양 발진 (24~48시간 지속 후 소멸) : ampicillin 투여 받은 환자 80%에서 발생
-감기 증상환자가 항생제 투여 후 발진-> 전염성 홍반(전신질환)
-: ampicillin에 대한 특이 항체가 생겨 피부 세동맥 내에 면역 복합체를 생성한 후 침착되어 나타남
-- 발병초기 안와주위 부종(periorbital edema) : 눈 주위가 붓는다
-- 비정상 간기능- ま간장비대(10-15%), ま간효소치의 상승(AST/ALT 증가), 빌리루빈 수치 상승
--ま백혈구 증가, 호중구 감소, 혈소판 감소 *심하면 용혈성 변이
-: 다양한 증상
-▸ Epstein-Barr 바이러스 감염과 관련있는 질환 23pま
-- Burkitt 림프종, 전염성 단핵구증, 비인두암, 위림프상피종, 이식후 림프증식질환 (PTLD)
-- post transplantation lymphoproliferative disorder: 간이식 환자에서 전신 림프절이 붓는다.
-간이식 전 어렸을 때는 별 증상 없지만 바이러스가 잠복해 있다가 면역 저하 시 발병
-(간이식 후에 면역억제제를 복용하기 때문에). 심하면 치료하기 어려워짐. 사망률 30%
-면역억제제 농도를 5-20의 정상범위 내에서 5에 가깝게 최대한 낮춰서 줘야됨.
-어차피 간이식은 거부반응이 적다.
-4) 진단
-(1) 비정형림프구(atypical lymphocyte)-가장 중요한 검사. 혈액검사에 해당 22ま, 23Pま
-정상 백혈구의 종류
-L1: 적혈구크기, 안의 핵이 거의 대부분을 차지
-L2: 핵이 적고, cytoplasm이 많음
-L3: 핵 안에 구멍이 뽕뽕 나있음
-: 정상 lymphocyte는 핵이 동글, cytoplasm 적고 round한 모양
-▸ atypical lymphocytosis를 보이는 경우
--가장 중요한 검사, 발병 초 2주간 백혈구 증가 (50% 림프구, 약 20%는 비정상 모양 림프구)
--정상림프구보다 크고 액포성 세포질과 길쭉하고 함입된 핵에 굵은 염색질이 나타남
--비정형림프구가 보인다고 무조건 EBV가 아님!!(하지만 EBV가 m/c) (20pま)
--atypical lymphocytosis가 나타나는 질환 : CMV, toxoplasmosis, hepatitis A, Tbc, typhoid fever, malaria, mycoplasma, rubella, roseola
-(cbt로 시험을 보니까 지금까지의 야마처럼 증상을 설명할 필요 없이 사진만 주면 되니까 편하다고 하셨습니다. 공부하실 때 사진을 잘 보시는게 좋을 것 같습니다)
-→ lymph node 보임 :cervical lymphadenitis
-경부 림프절 비대 21ま
-→ Hepatosplenomegaly 21ま
-사진이 21ま인게 아니라 간비종대와 경부 림프절 비대가 21ま입니다.
-(2) 이종항체반응(heterophil antibody test) - 지금은 거의 하지 않는다.
-옛날에는 양(sheep)의 적혈구와 환자의 혈청을 응집시켜 heterophil antibody를 관찰했다고 함
-양성이면 감염
-(3) EBV 특이 항원에 대한 항체검사 19,20,23pま
-급성 감염에서는 IgG와 IgM이 같이 나타남 17ま,19,22pま
-과거의 감염에서는 IgG와 anti EBNA가 나타남 23pま
-i) viral capsid Ag(VCA)에 대한 IgG- 초기에 나와서 평생지속,
-ii) viral capsid Ag(VCA)에 대한 IgM- 급성기에 등장 최근 감염, 진단적 가치, 몇 개월 지속
-iii) Early Ag complex(EA)- 바이러스 증식과 관련, 감염 초기 나타나서 6개월~ 수년 후 사라짐
-iv) EB nuclear Ag(EBNA)- 잠복감염에 대한 Ag, 가장 늦게 나타나며 영구히 지속
-각각 위에서 어떤 그래프인지 알기!
--> EBV 감염시 anti-VCA-IgG와 anti-VCA-IgM이 같이 나타나는데 H.pylori 감염시도 이러한 양상을 보인다.
-요약하자면! (예전 정리)
--처음에 IgG, IgM 같이 -> IgM 사라지면서 early Ag -> 18pま회복기엔 Nuclear Ag하고 IgG만 관찰됨.
--그니까 항체반응이 시기별로 다르다는 게 point
--그리고 표에 보면 급성 감염, 과거 감염 항체 발현 양상이 다른 게 보임. 그거 check!
-(5) 합병증 23) 하나하나 언급하시더니... “(여러가지 합병증이) 다 온다!”
-- 비장 파열(너무 커져서 파열됨. 가장 위험)
-- 혈액학적 합병증: 용혈성 빈혈, 혈소판 감소성 자반증, 재생불량성 빈혈, 호중구 감소증
-- 수막염, 뇌염, Guillian-Barre 증후군, 심근염, 간질성 폐렴
-- 인두부, 기도 폐쇄
-- 지속적 중증, 치명적 감염
-- 췌장염, 이하선염, 고환염, Reye 증후군
-혈구 탐식성 림프 조직구증( hemophagocytic lymphohistiocytosis : HLH) :PTLD와 비슷, 면역력이 떨어진 이식환자에게 나타날 수 있는 심각한 합병증. 사망가능
-(6) 치료 21ま, 22,23pま
-- ま대증요법 이 주로 이용 = 충분한 영양공급, 해열제
-- corticosteroid 적응증 (객ま) 21ま20,18ま19,18,17pま
-⇒ 합병증(기도 폐쇄, 혈소판 감소증, 용혈성 빈혈, 경련, 지속적인 발열, severe한 비장비대) 있을 때 사용
-항염증 작용 ( 바이러스에는 스테로이드는 금기 but 염증이 심한 경우에는 사용할 수 있다. )
-- 고용량 acyclovir : 증상은 완화 할 수 있으나 궁극적인 치료는 아니다.
-EBV가 어떤 특징이 있고 주 치료약은 무엇인지를 꼭 기억하라고 하셨습니다. 22pま
-설사는 없었고~=노로바이러스 라고 봐도 무방할 정도로 무한 반복되고 있습니다.
+1) A군 사슬알균 ⇒ 가장 흔함. 대표 질환 : Bacterial pharyngitis. Main complication : 류마티스 열, 급성 토리 콩팥염. 감염양상: 고름딱지증(Impetigo), 단독(erysipelas), 세균성 급성 인후염, 성홍열(Scarlet fever). 피부감염은 6세 이하, 인후염은 5~15세에 흔하다.
+2) 독소(toxin): Pyrogenic(erythrogenic) toxin : 성홍열 발진, TSS-like illness. 용혈소 : Streptolysin O, S. 효소 : Streptokinase, Hyaluronidase. 임상적으로는 ASO(anti-streptolysin O)가 가장 많이 측정된다.
+3) 성홍열 (Scarlet fever) 21ま22Pま ⇒ 꼭 알아야 할 질환, 사진도 잘 나온다
+(1) 원인 : A군 β 용혈성 사슬알균(S. pyogenes)의 pyrogenic 외독소 19ま21ま
+(2) 잠복기 : 1~7일 (평균 3일). Triad(발열, 인후통, 구토), 복통, 오한. penicillin 투여하면 하루 내에 열이 내림. 편도선, 인두 후부에 점액 농성의 삼출액, 전경부 림프선 종대, 목젖 및 연구개에 출혈성 반점
+혀: 처음엔 흰 딸기모양(white strawberry) → 붉은 딸기(red strawberry). Red strawberry tongue 보이는 대표적 질환 : 성홍열, 가와사키병
+발진: 발열, 인후통, 구토 후 1~2일에 목, 겨드랑이, 사타구니에서 시작하여 24시간 내 전신, 손가락으로 누르면 퇴색(rash), petechia는 눌러도 없어지지 않음. goose flesh on a sunburn = sand paper 양상. 입 주위 창백(circumoral pallor). Pastia sign : 접히는 부위의 충혈선, 눌러도 퇴색 안 됨. Rumpel-Leede sign(tourniquet sign). 발진 후 desquamation.
+(3) 진단: 회복기 ASO titer 증가, 인후 배양 검사 : 가장 좋은 진단법, 항원 검출법은 배양검사보다 예민도가 낮다.
+(4) 합병증 ⇒ 비화농성 합병증이 중요! 화농성(1주 이내) : 중이염, 경부림프절염, 부비동염. 비화농성(2~3주후) : 급성 토리콩팥염, 류마티스열. 피부감염은 류마티스 열을 합병하지 않는다.
+(5) 치료 : Penicillin (최소 10일 복용). 류마티스열 1차 예방: benzathine penicillin 1회 근주, penicillin G/V 경구 10일.
+4) B군 연쇄사슬알균: penicillin G. 신생아 패혈증 초기치료 : Ampicillin과 aminoglycoside(또는 cefotaxime). 고위험 산모에게 ampicillin 예방.
+8. Epstein-Barr 바이러스 감염 (Infectious Mononucleosis) "시험에 잘 나온다!"
+1) 원인: EBV. 말초혈액에서 비정형 림프구(T cell) 증가
+2) 감염경로: 키스, 분비물과의 밀접한 접촉. 호발연령 17~25세. B-cell에 주로 감염. 소아의 초회감염은 증상이 가볍다.
+3) 임상증상: 긴 잠복기(30-50일). self-limiting. 전신 림프절 비대(90%, 주로 경부), 비장비대(50~60%), 인두염(회백색 막), 피부발진: ampicillin 투여 받은 환자 80%에서 발생. 안와주위 부종, 간비대, 간효소 상승, 혈소판 감소, 용혈.
+EBV 관련 질환: Burkitt 림프종, 전염성 단핵구증, 비인두암, 이식후 림프증식질환(PTLD)
+4) 진단: 비정형림프구(atypical lymphocyte)-가장 중요한 검사. 정상림프구보다 크고 액포성 세포질과 길쭉하고 함입된 핵. atypical lymphocytosis가 나타나는 질환 : CMV, toxoplasmosis, hepatitis A, Tbc, typhoid fever, malaria, mycoplasma, rubella, roseola. 이종항체반응(heterophil antibody test)은 지금은 거의 하지 않는다. EBV 특이 항체: 급성 감염에서는 VCA IgG와 IgM이 같이, 과거 감염에서는 IgG와 anti-EBNA.
+5) 합병증: 비장 파열(가장 위험), 용혈성 빈혈, 혈소판 감소, 수막염, 뇌염, GBS, 기도 폐쇄, HLH
+6) 치료: 대증요법. corticosteroid 적응증 : 합병증(기도 폐쇄, 혈소판 감소증, 용혈성 빈혈, 경련, 심한 비장비대) 있을 때. 고용량 acyclovir는 궁극적인 치료는 아니다.
 1. 포도알균 감염(Staphylococcal infection)
-1) 원인 및 병인론
-(1) 외독소(exotoxin) : Hemolysin αβγδ, Leukocidin
-Exfoliative toxin (SSSS, scarletiniform rash) *피부 탈락
-Enterotoxin - food poisoning
-TSST-1 (toxic shock syndrome toxin-1) *피부 벗겨짐
-(2) 효소(enzyme) : Coagulase, Penicillinase 또는 β-lactamase, Protease
-포도알균
-황색 포도 알균 (S. aureus) 감염 20Pま
-1) 감염 형태
-ⅰ. 피부 및 연조직 : 종기(furuncle), 종창(carbuncle) 종기가 커진 것이 종창
-ⅱ. 폐렴 : 진행속도가 빠르고 기루(pneumatocele), 기흉, 농흉을 유발
-ⅲ. 패혈증 : 비인후 집락에서부터 균 침투 - 심내막염, 폐렴, 골 및 관절 감염
-2) 치료
-감염된 이물질(Catheter), 농을 제거
-methicillin, nafcillin, cloxacillin, amoxicillin + clavulanate
-또는 2세대 cephalaosporin(3세대는 안됨)
-MRSA - vancomycin, teicoplanin, clindamycin 도 효과적일 수 있다.
-3) 독소 매개형 증후군 22Pま,22ま, 23Pま
-① 식중독 20Pま21Pま
-: 독소 섭취 후 2-7시간 내에 갑작스런(잠복기 짧음) 구토, 설사 동반, 발열 없으며 12-24시간
-내에 증상 소실, 드물게 쇼크 사망 (대부분 24시간 내에 빠르게 회복)
-ex) 단체로 김밥을 먹고 6시간 후 구토와 설사, 열은 없음
-→ Staphylococcal food poisoning 17ま,19Pま
-잠복기 2~3일 열이 심하고 토사곽란 → Salmonella food poisoning 잠복기가 중요
-겨울철 식중독 (심한 구토, 열은 거의 없고 설사는 하루, 이틀만에 좋아짐) → Norovirus
-통조림 등을 섭취 후 식중독 → botulinum toxin
-② 포도알균 화상피부 증후군(Staphylococcal Scald Skin Syndrome:4S)
-: exfoliative toxin이 유발하는 질환, 신생아 증상이 매우 심함, 동통을 동반하는 발적된 피부
-소견과 Nikolsky 징후 양성반응
-Nikolsky sign : 피부를 문지르면 피부가 벗겨진다.
-Staphylococcal Scald Skin Syndrome : 4S S. pneumonia
-⇒ burn과 동일 처치
-오른쪽 그림 : mediastinum이 왼쪽으로 밀림. 오른쪽에 pneumatocele
-원인은 Sarcosuchus, 치료는 meticillin, nafcillin, 저항성이 있으면 vancomycin
-폐염인데 안 좋아지면 응급이라 8시간마다 X-ray찍어야 한다.
-③ 독성 쇼크 중후군 (Toxic Shock Syndrome) TSS. 대부분 언급
-⒈ 원인
-- 15-25세의 월경을 하고 있는 여성에서 오며(95%), 탐폰 사용과 관련
-- S. aureus에서 분비되는 toxic shock syndrome toxin-1에 의함
-- TSST-1가 IL-1, TNF를 활성화하여 shock을 유발
-⒉ 임상 및 검사소견 --- Major criteria : 급성 발열, 발진, 저혈압
-⒊ 예방과 치료
-- 여성에서 생리대 탐폰을 사용 금한다.
-- 적극적인 수액요법 19Pま
-- β-lactamase 내성 penicillin 사용
-- 질 배액 감염부위의 배농, 질내 이물제거
-4) Coagulase 음성 포도알포균 감염 (CONS)
-균혈증, 심내막염, 카테터 감염, 요로감염
-S. epdermidis, 몸 안에 삽입하는 장치와 관련하여 감염을 일으킴.
-- 치료 : Vancomycin, teicoplanin
-주로 중요한 건 coagulase 양성. CONS는 심하지 않다.
-<17년도 기출문제>
-55. 10세 남아가 친구들과 김밥을 사먹고 6시간 후부터 배가 아프고 토하고, 수양성 설사를 하여 병원에 열은 없었다. 수액치료를 받고 호전되어 2일 후에 퇴원하였다. 친구들도 같은 증상이 있었다. 진단은?
-① 로타 바이러스
-② 살모넬라 식중독
-③ 보툴리누스 중독
-④ 포도알균 식중독
-⑤ 위막성 장염
-답 : ④
-54
-5세 여아가 4일 동안 고열이 나서 병원에 왔다. 인후는 충혈되어있고, 편도는 삼출액에 덮여있었다. 혀는 딸기모양이었으며 목, 몸통에 소름이 끼친 듯한 발진이 있었다. 결막충혈은 없었고, 간과 비장은 정상 크기였다. 다음 중 발현 유무를 주의하여 관찰해야 할 합병증은?
-① 간염
-② 다형성 홍반
-③ 독성쇼크증후군
-④ 급성 토리콩팥염
-⑤ 소아 류마티스관절염
-답:④
-사슬알균은 증상과 사진을 보여주시며 원인균과 동반 질환을 묻는 문제만 출제되었습니다. 거의 항상 토씨도
-틀리지 않고 나오니 나오는 것만 암기해주셔도 괜찮습니다. 사슬알균의 동반 질환은 급성 토리콩팥염과 류마
-티스 열입니다.
-2. 사슬알균 감염(Streptococcal infection) 21Pま,22ま
-1) A군 사슬알균 (연구균) 21ま ⇒ 가장 흔함
-- 대표 질환 : Bacterial pharyngitis
-- Main complication : 류마티스 열, 급성 토리 콩팥염
-- 감염양상
-: 고름딱지증(Impetigo, 농가진), 단독(erysipelas), 세균성 급성 인후염, 성홍열(Scarlet fever)
-- 연구균 피부감염은 6세 이하, 인후염은 5~15세에 흔하다.
-2) 독소(toxin)
-- Pyrogenic(erythrogenic) toxin : 성홍열 발진, TSS-like illness ⇒ 발진을 초래
-- 용혈소(hemolysin) : Streptolysin O, Streptolysin S
-- 효소(Enzyme) : Streptokinase(fibrynolysin), Hyaluronidase
-※ Streptozyme test
-: Streptolysin O, DNase B, hyaluronidase, NADase, Streptokinase에 대한 항체
-임상적으로는 ASO(anti-streptolysin O)가 가장 많이 사용 유용하게 흔히 측정된다.
-3) 성홍열 (Scarlet fever) 21ま22Pま ⇒ 꼭 알아야 할 질환, 사진도 잘 나온다고 매년Pま/20Pま21Pま!!
-⇒ 배 아프고, 열나고, 토하고, 목 아프고, 밤하늘에 은하수 같이 좁쌀 같은 발진이 생긴 것.
-성홍열은 S. Pyogens 사슬알균의 exotoxin에 의한 것. Penicillin 효과 짱!
-(1) 원인 : A군 β 용혈성 사슬알균(S. Pyogens)의 pyrogenic 외독소 19ま21ま
-(2) 임상 경과
-➀ 잠복기 : 1~7일 (평균 3일) 19Pま,23Pま
-➁ Triad(발열, 인후통, 21Pま구토), 복통, 오한, 인후염으로 시작 21ま
-➂ 발열은 갑자기 시작하며 1주일이면 저절로 좋아지고 penicilliln 투여하면 하루 내에 열이 내림 (세균성 질환이므로) (고열: 39~40℃까지 올라감) 치료하지 않으면 5~7일간 지속
-- 세균성 질환인 경우 항생제를 투여 하면 열이 떨어진다. 그런데 바이러스성 질환은 항생제에 반응하지 않고 열이 서서히 떨어지게 된다. (검사시 WBC증가하지 않고, CRP(-)라면 바이러스성으로 생각할 수 있다)
-열이 3일 정도 오르고 7일 정도 지속면서 발진과 인후통이 나타남
-→ 성홍열(scarlet fever)
-21ま➃ 편도선, 인두 후부에 점액 농성의 삼출액(시간이 지나면서), 전경부 림프선 종대, 목젖 및 연구개에 출혈성 반점 - 입안을 볼 때 아이들(보통 10세)의 편도선은 성인의 두 배정도 크기때문에 주위에 비해서 더 붉은 색인지 궤양이 있는지, exudate가 차있는지 보는 것이 중요합니다.
-→ tonsil이 커져있고 빨갛다.
-<열나는 아이에게서 진찰하는 필수검사 항목 3가지>
-1. 목 안 들여다보기 2. 귀(중이염) 3. 소변검사
-결국 i)congestion과 ii)반점 후 가장 마지막으로 진찰하는 부위는 소아에서 목이다.
-➄ 혀 19Pま,20Pま,21Pま,23Pま 21ま
-: 처음엔 회백색으로 덮이고 유두가 현저(hypertrophy) (흰 딸기모양, white strawberry
-→ (시간이 가면) 붉은 고기 색깔을 띠고 유두가 붓는다 (붉은 딸기 red strawberry ま)
-20Pま21Pま ⇒ Red strawberry tongue 보이는 대표적 질환 : 성홍열, 가와사키병, 고열
-➅ 발진 21ま, 23Pま
-⇒ 사포같이 발진, 약간의 가려움증, 좁쌀모양, 벗겨짐
-- 발열, 인후통, 구토의 주 증상이 있은 후 1~2일에 목, 겨드랑이, 사타구니에서 발진 생기기
-시작하여 24시간 내 전신을 덮고 3~7일 내에 사라짐
-- 미만성, 선홍색의 작은 구진(5mm이하의 약간 올라오는 발진), 손가락으로 누르면 퇴색
-(손가락 떼면 다시 나타남)ま21ま
-⇒ rash(발진) - 누르면 없어짐
-petechia(점상 출혈) - 눌러도 없어지지 않음 (감별 중요)
-- (더 지나면) 햇빛 탄 피부에 소름이 끼친 것 같이 보임 (goose flesh on a sunburn
-= sand paper 양상) ⇒ 오리털, 닭털을 뽑은 것 같은 모양
-- 입 주위 창백 : 입 주위에는 rash가 안 생기기 때문 (circumoral pallor)
-- Pastia sign : 사타구니, 팔꿈치 내측(접히는 부위)의 충혈선이 있어서 눌러도 퇴색 안 됨
-- Rumpel-Leede sign : tourniquet(지혈대) 감았다 풀면 그 아래 부위에 출혈 반점
-= tourniquet sign 23Pま
-⇒ 혈관투과성이 증가되는 질환 vasculitis, thrombocytopenia 등에서 양성
-- 발진 후에는 desquamation(박리)됨. (얼굴에서 시작하여 몸통→손, 발로 진행)
-가와사키병은 손 끝에, 홍역은 몸통에, 성홍열은 손바닥에 생김
-- 낙설의 정도와 지속기간은 발진의 심한 정도와 비례
-cellulitIs(경계가 명확)
-goose flesh on a sunburn = sand paper
-그림 : pastia sign
-- 사타구니, 팔꿈치 내측(겹치는 부위)의 충혈선
-- 눌러도 퇴색 안 됨
-- 발진 후에는 박리됨
-(얼굴에서 시작하여 몸통
-⇒ 손, 발로 진행)
-cf) pastia
-: 눌러도 퇴색 안되고,
-없어지지 않음
-rash
-: 누르면 사라짐
-Tourniquet Test 23Pま
-: systolic pressure와 diastolic pressure의 중간지점까지 blood pressure를 5분동안 팽창시킨다
-→ 압력이 올라가서 점상출혈 같이 보인다.
-(3) 진단
-① (특징적인) 임상증상 및 병력
-② 회복기 ASO titer 증가 (80% 그러나 항생제 사용 시 약화)
-③ 인후 배양 검사 : 가장 좋은 진단법
-④ 항원 검출법 : 배양검사보다 예민도가 낮다.
-(4) 합병증 19Pま21Pま ⇒ 비화농성 합병증이 중요!
-① 화농성 (감염 후 1주 이내)
-: 중이염, 경부림프절염, 부비동염, 국소적인 농양이나 기관지 폐렴.
-➁ 비화농성 (감염 후 2~3주후) 17, 18Pま20Pま22Pま, 23Pま
-: 급성 토리콩팥염[19ま21ま](=사구체 신염;Ab가 신장침범,PSGN), 류마티스열(;Ab가 심장침범)
-⇒ 이런 합병증 때문에 치료 잘해야 함
-: 피부감염은 류마티스 열을 합병하지 않는다.
-Scarlet fever, pharyngitis는 토리콩팥염, 류마티스 열과 같이 온다.
-(5) 치료와 예방 23Pま : Penicillin (가장 좋다. 회복여부 관계없이 최소 10일 복용)
-(6) A군 연쇄사슬알균 감염 예방
-: 치료 시작 후 하루면 전염력 없어짐, 류마티스성 열 이외에는 예방요법의 적응증이 되지 못한다.
-* 류마티스성 열 및 류머티즘 심질환의 병력을 가진 환자는 장기간 항생제 예방법
-(1) 1차 예방(A군 연쇄사슬알균 감염 후 Rheumatic fever 초발 방지)
-① benzathine penicillin : 60만~120만 단위 1회 근주
-② penicillin G 또는 V (경구용) : 1일 2회, 10일간 복용
-4) B형 연쇄사슬알균 감염 (Group B streptococcus 휸) : penicillin G 가장 좋다
-・신생아 패혈증 초기치료 : Ampicillin과 aminoglycoside(또는 cefotaxime) 병합 예방 요법
-① 투여 적응 : 고위험 산모 (조기진통, PROM, 발열 등)
-② 방법 : 산모에게 비경구로 ampicillin을 투여
-▶ B형 연쇄사슬알균 감염이 유행할 때에도 신생아에게 예방 항균요법은 적응이 안된다.
-1) 주로 사람에게 감염을 일으킨다. (시험에는 대부분 생후 1년된 영아)
-2) 온대지방에서는 겨울철 (1, 2월에 호발), 3개월 ~ 2세 미만에 호발 : 백신은 2-6개월에
-12월부터 증가하기 시작하여 2-3월 가장 높은 검출율을 나타내고 5월까지 유행 (습도와 관계가 있다고 함)
-3) 48시간의 잠복기, 중등도의 열, 구토로 증상이 시작하여 이어서 수양성 설사
-(예전에는 pseudocholera 라고 불림)
-4) 설사는 5-7일 지속한다. *설사가 주 증상
-5) 소장의 융모 끝의 세포를 감염시켜 파괴시킨다(villous atrophy). 소장 내 수분의 흡수에 장애를 받으며,
-↳=microvilli를 감염시킨다. lactose 같은 복합 탄수화물의 흡수에 장애를 받는다. -> ∴ 설사가 생김
-큰 소아 및 성인에 호발, 겨울철 식중독(초겨울), 설사보다 구토가 심하다. (하루이틀 뒤 좋아진다.)
-생굴, 오염된 야채, 식수
-백신이 없다. 겨울철 식중독 주의보가 나오면 거의 노로바이러스 (전염성 강함)
-로타바이러스보다 한달 정도 빠른 11월경부터 증가하기 시작하여 12-1월 가장 높은 검출율을 나타낸다
-*질병 관리청에서 rotavirus, adenovirus, norovirus, astrovirus에 대한 검사를 한다.
-**VP4, VP7 언급하심
-*로타바이러스
-분변 경구 감염, 잠복기 1-3일, fever, vomiting, diarrhea가 나타난다.
-아래는 교수님이 직접 보여주신 표는 아니지만 참고하여 공부하면 도움이 될 것 같습니다.
-로타바이러스와 노로바이러스 차이점을 아는 것이 중요!! 16,17,18,19pま
-Rotavirus
-Norovirus
-나이
-영, 유아에 발생 (어린애들)
-유아, 아동, 성인 모두
-발열
-흔함
-가끔 있음
-계절
-초겨울 (감기로 증상 시작)
-겨울철 식중독이라 불림
-설사 vs 구토
-구토로 시작해서 설사가 심함
-설사도 있으나 구토가 심함
-잠복기
-1-3일
-12-48시간
-발병
-1주일(5-7일)
-1-3일
-예방접종
-함 (어린나이에 해야 함)
-안 함
-(그동안의 야마에서는 노로바이러스의 잠복기가 1~3일이라고 되어있었지만, 교수님께서 노로바이러스의 잠복기는 12시간 정도라고 언급하셨습니다.)
-그 외에 내용은..
-Rotavirus는 공기, 전파 감염이고, 바이러스 모양이 중심에 core가 있는 바퀴모양이고...
-증상이 fever, vomitting, diarrhea 라는 것 정도만 알아두시면 될 듯 하네요.
-관련 이론 학습부에서는 주로 vibrio vulnificus에 대한 내용이기 때문에 parahaemolyticus에 관한 검색 내용을 첨부하겠습니다.
-2. 일부 세균들의 특징들
-1) Vibrio 균종
-1) Vibrio cholera의 serogroup (혈청형) 23‘)중요하지 않은 것 같다고 빠르게 넘어가셨습니다.
-: Cell wall composition (somatic O Ag)의 차이에 의해 분류, 항혈청과 응집반응 시켜서 검사
-① Serogroup O 1 : 거의 모든 cholera를 일으키는 전 세계적 strain(균주)
-② Serogroup O 139 : (toxigenic V. cholera 0139 Bengal)
-: 1992년 이후 인도 Bengal만 연안에 유행한 cholera like illness의 혈청형
-이 두 가지가 임상적으로 cholera 일으키는 혈청형19Pま
-③ Non-O 1 and Non-0139 (Serogroups O2~O138) : 대개 cholera toxin을 안 만듦.
-2) Vibrio vulnificus의 흔한 감염형태 23Pま
-(1) Wound infection
-(2) Sepsis (Primary septicemia)
-: 50%의 mortality in patient with underlying disease
-(간이 안 좋은 사람들은 mortality 높으니까 여름철에 먹지 않는 게 좋겠죠~)
-주로 hepatic or immunocompromised disease있는 환자에게 감염되나 건강인에서도 감염됨
-Raw shellfish, 특히 oyster(굴)을 생식한지 24~48hr 내에 발병
-23’) 국내에서는 oyster에 norovirus 검출보고도 많다.
-- 임상의는 세균 배양을 의뢰할 때 환자 history (여행 or 식사) 상 V. cholerae나 Vibrios가 의심된다는 정보를 검사실에 알려주어 적당한 특수배지(Salt 적당히 포함된 배지)에 접종되도록 해야 함.
-① 대변 (Gastroenteritis or diarrheal disease)에서 주로 분리되는 균
-: V. Cholerae, V. parahaemolyticus
-② Blood or Wound culture에서 분리되는 균
-: V. vulnificus, V. cholerae, V. parahaemolyticus
-※ V. vulnificus는 blood, 인두 culture에서 발견된다. 배지에 salt를 넣어 주면 잘 자란다.
-흔하지 않지만, 그나마 V. vulnificus가 보고되곤 한다.
-23‘) 아래 표 언급 안 하셨습니다.
-Table 26-2 Vibrio Species Most Commonly Associated with Human Disease 21Pま 18Pま
-Species
-Source of Infection
-Clinical Disease
-V. cholerae
-Water, food
-Gastroenteritis, bacteremia
-V. parahaemolyticus
-Shellfish, seawater
-Gastroenteritis, wound infection,
-bacteremia
-V. vulnificus
-Shellfish, seawater
-Bacteremia, wound infection
-18Pま vulnificus는 gastroenteritis를 유발하지 않음.
-cholerae는 wound infection을 유발하지 않음, bacteremia는 모두 포함!
-3) 사슬알균(Streptococcus) 23Pま
-< 사슬 알균의 분류>
-(1) 세포벽 탄수화물(C항원)에 의한 분류: Lancefield 그룹 A, B, C, F, G 등
-(2) 용혈양상에 따른 분류: α-용혈: 부분용혈
-β-용혈: 완전 용혈 18Pま
-γ-용혈: 용혈이 없는 것
-23’) 윤나라 prof. 수업 내용과 겹칩니다.
-[# Group A Steptococci (A군 사슬알균, S. pyogenes)] 23Pま
-- β-용혈성 사슬알균
-세균성 인두염의 m/c cause
-사구체신염과 류마티스열 등의 후유증을 일으킬 수 있음
-반드시 항균제 사용 전에 인두배양을 시행해야 하며, 편도 부위를 잘 문질러 검체를 채취해야 함
-신속항원검사를 이용하여 10~20분만에 세균성 인두염을 진단하기도 하나 민감도가 낮을 수 있으므로, 음성으로 나온 경우 반드시 세균 배양을 실시해야 함.
-[Streptococcus Pyogenes]
-<위 그림> 21Pま
-- pleural fluid Gram staining
-- Gram (+) cocci가 chain 형태 이룸
-- chain 형태의 그람 양성 구균
-<아래 그림 (blood agar)>
-투명해짐 → 완전히 hemolysis
-→ β- hemolysis 22P,21P,20Pま
-: Streptococcus Pyogenes
-cf) α-용혈: 부분용혈(불완전용혈)
-→ 마지막 사진의 녹색부분 확인
-ex) Streptococcus pneumoniae
-γ-용혈: 용혈 X
-- β-용혈성 사슬알균 중 병을 잘 일으키는 그룹을 보기 위해, 그룹이 붙어있는 latex 시약 사용
-- 균액을 푼 후 각 group에 대한
-Ab를 넣음
-- Ag-Ab 반응(agglutination)
-위 그림 : A-응집O B-응집X
-→ Lancefield group A
-아래 그림 : A-응집X B-응집O
-→ Lancefield group B
-가피는 Rickettsia 질환의 공통 증상이나 쯔쯔가무시의 특징적인 소견입니다.
+외독소: Hemolysin, Leukocidin, Exfoliative toxin (SSSS), Enterotoxin - food poisoning, TSST-1. 효소 : Coagulase, β-lactamase
+황색 포도알균 감염 형태: 피부 및 연조직(종기, 종창), 폐렴(pneumatocele, 기흉, 농흉), 패혈증. 치료 : 감염된 이물질 제거, methicillin, nafcillin, cloxacillin, amoxicillin/clavulanate 또는 2세대 cephalosporin. MRSA - vancomycin, teicoplanin.
+식중독: 독소 섭취 후 2-7시간 내에 갑작스런 구토, 설사, 발열 없으며 12-24시간 내에 증상 소실. 단체로 김밥을 먹고 6시간 후 구토와 설사, 열은 없음 → Staphylococcal food poisoning. 잠복기 2~3일 열이 심하고 토사곽란 → Salmonella. 겨울철 식중독(심한 구토, 열은 거의 없고 하루이틀만에 좋아짐) → Norovirus. 통조림 → botulinum toxin.
+SSSS: exfoliative toxin, Nikolsky 징후 양성. TSS: 월경 중 탐폰 사용, TSST-1, 급성 발열·발진·저혈압, 적극적인 수액요법과 β-lactamase 내성 penicillin, 이물 제거. CoNS: S. epidermidis, 카테터·삽입장치 감염, Vancomycin.
+로타바이러스: 감기, 발열, 구토로 시작해서 수양성 설사(5-7일). 겨울철(1, 2월), 3개월~2세 미만 호발. 48시간 잠복기. 소장 융모 파괴. 예방접종 함.
+노로바이러스: 큰 소아 및 성인, 겨울철 식중독(초겨울, 11월부터 증가, 12-1월 최고), 설사보다 구토가 심하다, 하루이틀 뒤 좋아진다. 생굴, 오염된 야채, 식수. 백신이 없다. 잠복기 12-48시간(교수님은 12시간 정도라고 언급). 로타바이러스와 노로바이러스 차이점을 아는 것이 중요.
+Vibrio: V. cholerae O1, O139가 임상적으로 cholera를 일으키는 혈청형. V. vulnificus의 흔한 감염형태: Wound infection, Primary septicemia(간질환 환자에서 50% mortality, 굴 생식 후 24~48hr). V. parahaemolyticus: Shellfish, seawater - Gastroenteritis, wound infection, bacteremia. vulnificus는 gastroenteritis를 유발하지 않음. cholerae는 wound infection을 유발하지 않음. 비브리오 의심 시 검사실에 알려 salt 포함 특수배지에 접종.
+사슬알균 분류: Lancefield 그룹(C항원), 용혈양상: α-부분용혈(S. pneumoniae), β-완전 용혈(S. pyogenes), γ-용혈 없음. Group A Streptococci : 세균성 인두염의 m/c cause, 사구체신염과 류마티스열 후유증, 항균제 사용 전에 인두배양. 신속항원검사는 민감도가 낮아 음성이면 배양. Gram (+) cocci chain, blood agar β-hemolysis, Latex agglutination test로 Lancefield group 판정.
 26) 가피는 모든 리케치아 질환의 공통 소견은 아닙니다. 쯔쯔가무시증과 일부 홍반열군 리케치아증(리케치아두, 지중해홍반열 등)에서 보이고, 발진티푸스나 록키산홍반열에서는 보통 보이지 않습니다.
-감염학 학습부 22번 김동민 교수님
 1. Scrub typhus (Tsutsugamushi disease) 쯔쯔가무시병 10~11월 흔히 발생
-( tsutsuga : 재난, mushi : 벌레 → 재난을 일으키는 벌레 )
-1) 병인
-(1) Etiology 17ま Orientia tsutsugamushi : strain에 따라 antigenicity가 달라 재감염 가능
-23P曰) 우리나라는 보령 serotype이 m/c, 보령 serotype에 걸려도 연천 serotype에는 재감염 가능
-(2) Vector : 17ま mite (Leptotrombidium) 털진드기
-(3) Transmission ; 알(egg) → 유충(chigger) → 번데기(약충, lymph) → 성충(adult) 19Pま 20Pま
-a. 감염된 유충 (Chigger : 일본 이름으로 Tsutsugamushi)이 약충으로 변할 때 동물의 조직액이
-필요하며, 숙주에 feeding 시 감염
-( 털 진드기의 유충이 쥐, 사람, 포유류의 조직액을 흡입해서 약충이 된다. 유충 시기에만 조직액을 먹고, 약충, 성충은 흙에 떨어져 다른 벌레의 알을 먹는다.)
-b. 감염된 유충은 성충이 되어 산란 시 egg로 균 전파 가능 (transovarian transmission)
-(4) Mite가 알을 낳는 9-10월에 흔하게 발생
-(5) 좀진드기가 들쥐에 기생하나 우연히 사람에 전파 ( bite : 흡혈 - tissue fluid를 먹는 것 )
-주로 쥐의 tissue fluid를 많이 먹음 그 뒤로 우연히 사람의 tisuue fluid를 먹으면 감염
-(6) 사람 대 사람으로 전파는 없다. ( ∴ 격리 필요 없다. ) 진드기에 물려야 전파
-가을철 열성질환 중 m/c
-(가을철 열성질환 발생빈도 : 쯔쯔가무시병 > HFRS(신증후군출혈열) > Leptospirosis)
-2) 임상양상 17ま
-(1) 잠복기 : 6-21일 (8-10일) 보통 1~2주 정도. 길면 3주
-(2) 증상 : abrupt onset of chills, severe headache, fever, myalgia, conjunctival injection,
-cough, GI Sx.
-(3) Fever : 초기에 high fever, febrile sensation (1주일간 점점 심해짐) - 2주간 고열이 지속된 후 해열
-relative bradycardia 동반 *relative bradycardia : fever는 높은데 pulse rate는 비교적 정상
-=> fever 없으면 쯔쯔가무시 아니다
-→ typical organism이 아닌 bacterial infection 때 relative bradycardia가 많이 나타남.
-drug fever 때도 relative bradycardia가 잘 나타난다.
-- atypical organism (Q fever, tsutsugamushi, Leptospirosis), intracellular organism (TB, Typhoid fever), rickettsia와 같은 비정형적인 균도 relative bradycardia를 일으킨다.
-- 특징적인 finding은 아님, 즉 이 소견이 보인다 해서 Scrub typhus인 것은 아니라는 이야기
-(4) Scrub typhus의 특징적인 소견 18Pま 20Pま
-a. eschar (가피) 22Pま : chigger의 feeding site, 직경 5~20mm의 까만 딱지, 빨간 링
-bite : papule → enlarge & central necrosis eschar mature 될 때 증상 → crust(eschar)
-(직경5-20mm. 까만 딱지. 주위에 발진)
-mite가 물면 가장 먼저 그 자리에 papule이 생김 → 점점 enlarge 되고 central necrosis가 일어남
-→ 까만 딱지가 생기고 그 주위로 erythematous ring(빨간 링)이 형성됨 (scale이 동반될 수 있다.)
-pf) macule? 반점인데 elevation없고 편평한 rash / papule? 1cm이하면서 elevation 동반 / pustule? pus있음
-b. lymph node enlargement : 특히 mite 물린 자리 주위의 LN englargement
-- lymph node는 보통 enlargement 되어 있고, 눌러보면 통증이 동반되는 경우가 많기 때문에
-옷을 벗기고 LN를 만져봐야한다 ; 부어있고 통증이 있다면 eschar위치 파악 가능
-→ 목의 Lymphadenopathy : 머리, 얼굴에 eschar 있는지 확인
-→ Axilla Lymphadenopathy : 손, 팔, breast(여성) 확인
-→ Inguinal region Lymphadenopathy : 다리, ext. genitalia
-Eschar은 대게 통증이 없어 환자 본인이 찾기 어렵고 응급실에 온 후에야 의료진에 의해 발견 되는 경우가 많다. LN에 대체로 tenderness가 있다.
-가을철에 응급실에 scrub typhus가 의심되는 사람이 오면 옷을 벗겨서 확인이 필요하다!
-c. Maculopapular rash : 질환 발생 4-6일 째 발생, (초기에는 열만 있는 경우가 많음)
-centrifugal pattern (몸통에서 점차 사지로 퍼지는 양상)
-⇒ 가을철, 10-11월에 열이 나면서 rash가 있는 환자들은 일단 scrub typhus를 의심해야 한다.
-✔ Eschar 18Pま 23Pま
-a : 가피 아님. 그냥 다친 거.
-b : 전형적인 가피 사진
-(검은 딱지, erythematous ring, 주위에 scale)
-c : 머리에 가피가 생김
-d : 눈 주위에 가피가 생김
-전형적인 eschar inguinal area, axillary area, genital area에서의 eschar
-<18기출>
-18
-30세 여자가 2일전부터 시작된 고열, 두통을 주 소견으로 내원하였다. 2주전 시골에 성묘하러 다녀왔다. 신체검사상 피부에 가피와 홍반성 구진과 발진이 발견되었다. 경부 림프절에 압통이 느껴졌다. 흉부X선 사진으로 양축성 미만성 침윤이 발견되었다. 원인균이 침범하는 기본 병변은?
-① 적혈구
-② 백혈구
-③ 림프절
-④ 간
-⑤ 혈관내피세포
-답 :⑤
-19
-70세 할머니가 왼쪽 가슴 통증으로 응급실을 방문하였다. 왼쪽 등부위에 검붉은색의 반점이 있었지만 검사 상 특별한 이상 소견이 없어 퇴원하였다. 그 후에도 통증으로 인해 잠을 잘 수 없었다고 하였다.
-다시 병원을 방문하였을 때는 검은 딱지의 수가 늘어나 있었고, 생겼다가 떨어지고 있었다. 환자에게 해줄 수 있는 치료는?
-① 수액투여
-② 진통제 및 경과관찰
-③ 항바이러스제 경구투여 및 국소도포
-④ 항균제 경구투여
-⑤ 스테로이드 국소도포
-답 :③
+(1) Etiology: Orientia tsutsugamushi : strain에 따라 antigenicity가 달라 재감염 가능. 우리나라는 보령 serotype이 m/c
+(2) Vector : mite (Leptotrombidium) 털진드기. 감염된 유충(chigger)이 숙주에 feeding 시 감염. transovarian transmission. 사람 대 사람으로 전파는 없다(격리 필요 없다).
+가을철 열성질환 발생빈도 : 쯔쯔가무시병 > HFRS > Leptospirosis
+2) 임상양상: 잠복기 6-21일(보통 1~2주). abrupt onset of chills, severe headache, fever, myalgia, conjunctival injection. relative bradycardia 동반(atypical organism, intracellular organism, drug fever에서도). 특징적인 소견: eschar(가피) - chigger의 feeding site, 직경 5~20mm의 까만 딱지, 빨간 링, 통증 없음. 물린 자리 주위의 lymph node enlargement(압통) - 목이면 머리·얼굴, 겨드랑이면 손·팔·유방, 사타구니면 다리·외음부의 가피 확인. Maculopapular rash : 4-6일째, centrifugal pattern. 가을철에 열이 나면서 rash가 있는 환자들은 일단 scrub typhus를 의심, 옷을 벗겨서 가피 확인. 치료: doxycycline(임신부는 azithromycin).
