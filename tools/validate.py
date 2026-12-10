@@ -137,7 +137,9 @@ def main():
         allerr += e
     gen = R / 'data'
     for p in list(gen.glob('*/gen.js')) + [R / 'src/quiz.html', R / 'src/home.html', R / 'src/summary.js', R / 'src/note.html', R / 'src/guide.html', R / 'src/timetable.html']:
-        if p.exists() and any(rx.search(p.read_text()) for rx, _ in FORBIDDEN_RE): allerr.append(f'{p.relative_to(R)}: 개인정보 포함')
+        # 예외: 시간표 탭 맨 아래 데이터 제공자 표기(<p class="credit">…</p>, 사용자 요청 2026-12-10)
+        txt = re.sub(r'<p class="credit">.*?</p>', '', p.read_text(), flags=re.S) if p.exists() else ''
+        if p.exists() and any(rx.search(txt) for rx, _ in FORBIDDEN_RE): allerr.append(f'{p.relative_to(R)}: 개인정보 포함')
     for x in allerr: print('오류:', x)
     print(f'검사 {len(slugs)}과목 · 오류 {len(allerr)}개')
     sys.exit(1 if allerr else 0)
