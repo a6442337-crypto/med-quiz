@@ -103,6 +103,15 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    /* 크게 보기: 페이지를 떠나지 않고 큰 창으로 펼쳤다가 배경을 누르면 작아짐 */
    await pg.click('#askp .full');const bigOk=await pg.$eval('#askp',e=>e.classList.contains('big'));await pg.click('#askbd',{position:{x:5,y:300}});const smallOk=!(await pg.$eval('#askp',e=>e.classList.contains('big')));
    console.log(s,'홍렌AI 크게 보기',bigOk&&smallOk?'OK':'실패');if(!(bigOk&&smallOk))errs.push(s+' 크게 보기 실패');
+   /* 글씨 크기: 가+ 두 번 → 배율·대화 글씨가 커지고 새로고침 뒤에도 유지, 좁은 화면에서 머리줄이 넘치지 않음 */
+   {const f0=await pg.$eval('#askp .log',e=>parseFloat(getComputedStyle(e).fontSize));await pg.click('#askp .zm[data-d="1"]');await pg.click('#askp .zm[data-d="1"]');
+    const z=await pg.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--hrz').trim());const f1=await pg.$eval('#askp .log',e=>parseFloat(getComputedStyle(e).fontSize));
+    await pg.reload();await pg.click('#askbtn');await pg.waitForSelector('#askp .log');const f2=await pg.$eval('#askp .log',e=>parseFloat(getComputedStyle(e).fontSize));
+    const vs=pg.viewportSize();await pg.setViewportSize({width:360,height:740});await pg.waitForTimeout(150);
+    const fit=await pg.$eval('#askp header',h=>h.scrollWidth<=h.clientWidth+1&&[...h.querySelectorAll('button')].every(b=>{const r=b.getBoundingClientRect(),q=h.getBoundingClientRect();return r.right<=q.right+1&&r.height>=28}));
+    await pg.setViewportSize(vs);await pg.click('#askp .zm[data-d="-1"]');await pg.click('#askp .zm[data-d="-1"]');
+    const back=await pg.$eval('#askp .log',e=>parseFloat(getComputedStyle(e).fontSize));
+    const zok=z==='1.3'&&f1>f0*1.25&&Math.abs(f2-f1)<.1&&fit&&Math.abs(back-f0)<.1;console.log(s,'홍렌AI 글씨 크기',zok?'OK':'실패',f0,f1,f2,back,fit);if(!zok)errs.push(s+' 홍렌AI 글씨 크기 실패')}
    await pg.click('#askp .askx');const shut=await pg.$eval('#askp',e=>getComputedStyle(e).display==='none');console.log(s,'홍렌AI 닫기',shut?'OK':'실패');if(!shut)errs.push(s+' 학습부에 묻기 닫기 실패');
    /* 드래그 선택 → 'AI에게 묻기' → 선택 구절·문항 맥락이 Worker 요청에 실리는지(가짜 Worker) */
    let sent=null;await pg.route('https://w.test/ask',r=>{sent=JSON.parse(r.request().postData());r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify({answer:'**핵심**\n- 항목 [1]\n| a | b |\n|---|---|\n| 1<br>줄 | 2 【1†L3】 |',provider:'test',hits:[{lec:1,h:'',text:'구절',title:'t',prof:'p',ver:'검안'}]})})});
