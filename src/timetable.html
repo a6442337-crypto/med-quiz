@@ -31,8 +31,8 @@
 a.c:hover{background:#F7FAFF!important}
 .dtabs{display:none;gap:6px;margin-bottom:10px;overflow-x:auto}.dtabs button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line2);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--sub);white-space:nowrap}.dtabs button.on{background:var(--pri);border-color:var(--pri);color:#fff}
 @media(max-width:700px){.dtabs{display:flex}.c .t{font-size:14px}.c{font-size:13px}}
-.c{overflow:hidden}.c .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-height:2.75em;flex:none}.c .m,.c .ps{flex:none}.c .m{display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;min-width:0}.c .mt{overflow:hidden;text-overflow:ellipsis;min-width:0}.c .ps{margin-top:0}.c .ps{flex-wrap:nowrap}
-@media(min-width:701px){.c{padding:5px 7px;gap:2px;font-size:12px}.c .t{font-size:12.5px;line-height:1.35}.c .m{font-size:11px}.pd{padding:2px}.pd b{font-size:12px}.hd{padding:6px 4px}.pill{font-size:10.5px;padding:0 5px}.c.brk{padding:3px 7px}.c.brk .t{font-size:11px;font-weight:600}main{padding-top:16px;gap:16px}.sh{margin-bottom:6px}.ttbar{margin-bottom:8px}.legend{margin-bottom:8px}}
+.c{overflow:hidden}.c .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-height:2.75em;flex:none}.c .m,.c .ps{flex:none}.c .m{display:flex;white-space:nowrap;overflow:hidden;min-width:0}.c .mt{overflow:hidden;text-overflow:ellipsis;min-width:0}.c .ps{margin-top:0}.c .ps{flex-wrap:nowrap}
+@media(min-width:701px){.c{padding:5px 7px;gap:2px;font-size:12px}.c .t{font-size:12.5px;line-height:1.35}.c .m{font-size:11px}.pd{padding:2px}.pd b{font-size:12px}.hd{padding:6px 4px}.pill{font-size:10.5px;padding:0 5px}.c.brk{padding:3px 7px}.c.short .t{-webkit-line-clamp:1;max-height:1.4em}.c.lunch{justify-content:center;align-items:center;text-align:center}.c.lunch .t{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.c.brk .t{font-size:11px;font-weight:600}main{padding-top:16px;gap:16px}.sh{margin-bottom:6px}.ttbar{margin-bottom:8px}.legend{margin-bottom:8px}}
 .empty{border:1px dashed var(--line2);border-radius:12px;padding:20px;text-align:center;color:var(--mute);font-size:14px}
 </style><script data-goatcounter="https://chase785.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -40,7 +40,7 @@ a.c:hover{background:#F7FAFF!important}
 __HEADER__
 <main><section><div class="sh"><h2>시간표</h2><span class="small" id="ver"></span><span class="small">· 강의마다 사이트에 반영된 학습부 단계</span></div>
 <div class="ttbar"><button id="prev" aria-label="이전 주">◀</button><span class="wk" id="wk"></span><button id="next" aria-label="다음 주">▶</button><button id="now">이번 주</button><span class="sp"></span><label><input type="checkbox" id="only"> 반영이 필요한 강의만 강조</label></div>
-<div class="legend"><span><i class="pill ok2">검안</i>26 검안 반영</span><span><i class="pill ok1">초안</i>26 초안 반영(검안 대기)</span><span><i class="pill y25">25</i>올해 학습부가 없어 25 학습부로 대체</span><span><i class="pill no">미반영</i>수업은 했는데 사이트에 없음</span><span><i class="pill wait">수업 전</i></span></div>
+<div class="legend"><span><i class="pill ok2">검안</i>26 검안 반영</span><span><i class="pill ok1">초안</i>26 초안 반영(검안 대기)</span><span><i class="pill y25">25</i>올해 학습부가 없어 25 학습부로 대체</span><span><i class="pill no">미반영</i>수업은 했는데 사이트에 없음</span><span><i class="pill wait">수업 전</i>아직 수업하지 않은 강의</span></div>
 <div class="dtabs" id="dtabs"></div>
 <div id="tt"><div class="empty">불러오는 중…</div></div>
 <div id="sum" style="margin-top:16px"></div>
@@ -112,19 +112,27 @@ function render(){
   cols.forEach((d,ci)=>{const wd=(new Date(d+'T00:00:00Z').getUTCDay()+6)%7,hol=T.holidays.includes(d)||wd===6;
     h+=`<div class="hd ${d===TODAY?'today':''} ${hol?'hol':wd===5?'sat':''}" style="grid-row:1;grid-column:${ci+2}">${DOW[wd]}<small>${md(d)}${d===TODAY?' · 오늘':''}</small></div>`});
   rows.forEach((pi,ri)=>{const b=P[pi][0].length>1;h+=`<div class="pd ${b?'brk':''}" style="grid-row:${ri+2};grid-column:1"><b>${b?P[pi][0]:P[pi][0]+'교시'}</b>${P[pi][1]}</div>`});
-  const used=new Set();
+  const used=new Set(),LR=rows.indexOf(PI['점심']),lunch={};
   cols.forEach((d,ci)=>{
     ls.filter(l=>l.d===d).forEach(l=>{
+      if(LR>=0&&l.p.length===1&&l.p[0]==='점심'){(lunch[ci]=lunch[ci]||[]).push(l);return}  /* 점심 안내는 아래에서 한 줄로 합침 */
       const r0=rows.indexOf(PI[l.p[0]]),span=l.p.filter(p=>rows.includes(PI[p])).length;if(r0<0)return;
       for(let r=r0;r<r0+span;r++)used.add(ci+':'+r);
       const st=stat(l),brk=l.p.every(p=>p.length>1);
       const dim=only&&!(st&&(st.cls==='sno'||st.cls==='s1'||st.cls==='s25'));
       const tag=st&&st.cls?'a':'div',href=tag==='a'?` href="${st.k.s}/"`:'';
-      h+=`<${tag}${href} class="c ${st&&st.cls?st.cls:''} ${l.red?'red':''} ${brk?'brk':''} ${d===TODAY?'today':''}" title="${esc(l.t+(l.x?' '+l.x:'')+(l.pf?' · '+l.pf+(l.dp?' ('+l.dp+')':''):''))}" style="grid-row:${r0+2}/span ${span};grid-column:${ci+2};${dim?'opacity:.35':''}">
-<span class="t">${esc(l.t)}${l.x?` ${esc(l.x)}`:''}</span>${st||l.pf?`<span class="m">${pills(st)}<span class="mt">${st?`<b class="kk">${esc(st.k.k)}</b>`:''}${st&&l.pf?' · ':''}${esc(l.pf||'')}${l.dp&&mob()?` · ${esc(l.dp)}`:''}</span></span>`:''}</${tag}>`;
+      h+=`<${tag}${href} class="c ${st&&st.cls?st.cls:''} ${l.red?'red':''} ${brk?'brk':''} ${span===1&&!brk?'short':''} ${d===TODAY?'today':''}" title="${esc(l.t+(l.x?' '+l.x:'')+(l.pf?' · '+l.pf+(l.dp?' ('+l.dp+')':''):''))}" style="grid-row:${r0+2}/span ${span};grid-column:${ci+2};${dim?'opacity:.35':''}">
+<span class="t">${esc(l.t)}${l.x?` ${esc(l.x)}`:''}</span>${st||l.pf?`${pills(st)}<span class="m"><span class="mt">${st?`<b class="kk">${esc(st.k.k)}</b>`:''}${st&&l.pf?' · ':''}${esc(l.pf||'')}${l.dp&&mob()?` · ${esc(l.dp)}`:''}</span></span>`:''}</${tag}>`;
     });
-    rows.forEach((pi,ri)=>{if(!used.has(ci+':'+ri))h+=`<div class="${P[pi][0].length>1?'c brk':'c'} ${d===TODAY?'today':''}" style="grid-row:${ri+2};grid-column:${ci+2}"></div>`});
+    rows.forEach((pi,ri)=>{if(ri!==LR&&!used.has(ci+':'+ri))h+=`<div class="${P[pi][0].length>1?'c brk':'c'} ${d===TODAY?'today':''}" style="grid-row:${ri+2};grid-column:${ci+2}"></div>`});
   });
+  /* 점심 행: 비어 있는 요일들을 이어 한 칸으로, 내용은 가운데 한 줄 */
+  if(LR>=0){let ci=0;while(ci<cols.length){if(used.has(ci+':'+LR)){ci++;continue}
+    let e=ci;while(e+1<cols.length&&!used.has((e+1)+':'+LR))e++;
+    const items=[];for(let c=ci;c<=e;c++)(lunch[c]||[]).forEach(l=>items.push({c,t:l.t+(l.x?' '+l.x:'')}));
+    const uniq=[...new Set(items.map(x=>x.t))],multi=new Set(items.map(x=>x.c)).size>1&&uniq.length>1;
+    const txt=multi?items.map(x=>`${DOW[(new Date(cols[x.c]+'T00:00:00Z').getUTCDay()+6)%7]} ${x.t}`).join(' · '):uniq.join(' · ');
+    h+=`<div class="c brk lunch" title="${esc(txt)}" style="grid-row:${LR+2};grid-column:${ci+2}/span ${e-ci+1}"><span class="t">${esc(txt)}</span></div>`;ci=e+1}}
   document.getElementById('tt').innerHTML=h+'</div></div>';fitHeight();
 }
 
