@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 26Pま(올해 교수님 강조)와 2020~2025 기출에 나온 내용 위주이며, 표 안 사진은 기출 사진입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
   "profs": [
     {
@@ -39,18 +39,18 @@
           "src": "26 학습부 02번(검안) · 피부 구조와 기능, 증상·증후와 진단 (사진은 2023·2022 기출 그림)"
         },
         {
-          "title": "피부면역학·구진인설성 질환 — Th17, 건선 특징·형태·치료, 장미색잔비늘증, 편평태선",
+          "title": "피부면역학·구진인설성 질환 — Th17·JAK, 건선 특징·형태·치료(생물학 제제·TYK2), 장미색잔비늘증, 편평태선",
           "html": "summary/shin-immunology-papulosquamous.html",
           "img": "summary/shin-immunology-papulosquamous.jpg",
           "pdf": "summary/shin-immunology-papulosquamous.pdf",
-          "src": "25 학습부 06번(검안) · 피부면역학, 구진인설성질환"
+          "src": "26 학습부 22번(검안) · 피부면역학, 구진인설성 질환"
         },
         {
-          "title": "색소이상증·피부혈관질환 — 백색증·부분백색증·백반증 감별과 치료, 기미, 백혈구파괴혈관염·HSP, 괴저고름피부증",
+          "title": "색소이상증·피부혈관질환 — 백색증·부분백색증·백반증(active·수술 적응) 감별과 치료, 빈혈모반·Bier spot, 기미, 백혈구파괴혈관염·HSP, 괴저고름피부증",
           "html": "summary/shin-pigment-vascular.html",
           "img": "summary/shin-pigment-vascular.jpg",
           "pdf": "summary/shin-pigment-vascular.pdf",
-          "src": "25 학습부 20번(검안) · 색소이상증, 피부혈관질환 (사진은 2023 기출 그림)"
+          "src": "26 학습부 26번(초안) · 색소이상증, 결합조직병, 피부혈관질환 (사진은 2023 기출 그림)"
         }
       ]
     },
@@ -101,7 +101,7 @@
           "html": "summary/kimst-retina.html",
           "img": "summary/kimst-retina.jpg",
           "pdf": "summary/kimst-retina.pdf",
-          "src": "26 학습부 18번(초안) · 망막 (사진은 2023 기출 그림)"
+          "src": "26 학습부 18번(검안) · 망막 (사진은 2023 기출 그림)"
         }
       ]
     },
@@ -177,7 +177,7 @@
           "html": "summary/do-salivary-larynx.html",
           "img": "summary/do-salivary-larynx.jpg",
           "pdf": "summary/do-salivary-larynx.pdf",
-          "src": "26 학습부 19번(초안) · 타액선 및 후두질환"
+          "src": "26 학습부 19번(검안) · 타액선 및 후두질환"
         },
         {
           "title": "경부 질환 — 경부 삼각·림프절 level, 경부 종물 진단 순서, 새열 기형·갑상설관 낭종, 결핵성 림프절염, 경부청소술, 심경부 감염",
@@ -199,11 +199,11 @@
           "src": "26 학습부 15번(검안) · 중이염, 진주종, 유양돌기염 (사진은 2025·2020 기출 그림)"
         },
         {
-          "title": "내이 및 안면신경 질환 — 미로염 안진, 이독성 약물, 돌발성 난청 치료·예후, 신생아 청력·인공와우, 안면신경 검사·마비",
+          "title": "내이 및 안면신경 질환 — 외상성 고막천공·측두골 골절, 미로염 안진, 이독성 약물, 돌발성 난청 치료·예후, 신생아 청력·인공와우, 안면신경 검사·마비",
           "html": "summary/cho-inner-ear-facial.html",
           "img": "summary/cho-inner-ear-facial.jpg",
           "pdf": "summary/cho-inner-ear-facial.pdf",
-          "src": "26 학습부 21번(초안) · 내이 및 안면신경 질환"
+          "src": "26 학습부 21번(검안) · 내이 및 안면신경 질환"
         }
       ]
     },
@@ -234,7 +234,7 @@
           "html": "summary/kimdh-eom-strabismus.html",
           "img": "summary/kimdh-eom-strabismus.jpg",
           "pdf": "summary/kimdh-eom-strabismus.pdf",
-          "src": "26 학습부 20번(초안) · 외안근과 사시"
+          "src": "26 학습부 20번(검안) · 외안근과 사시"
         },
         {
           "title": "신경안과학 — 시신경염·허혈·독성 시신경병증, 유두부종, 동공 이상(긴장동공·호르너·Ⅲ 동맥류), PPRF·MLF, 시야결손 위치",
