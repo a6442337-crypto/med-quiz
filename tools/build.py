@@ -13,6 +13,7 @@ import mock as mockplan
 import ask_index
 import concepts as cpt
 import style as ptag
+import lecture_status
 
 GEN_STUB = '/* 이 과목은 자동 생성 문항이 없습니다 */'
 
@@ -205,6 +206,8 @@ def build_subject(slug):
             'modes': {m: sum(1 for c in meta['ch'] if c['mode'] == m) for m in ('repeat', 'minor', 'major')}}
     # 홈 화면은 과목별 card.json을 읽는다 → 과목 PR끼리 index.html을 두고 충돌하지 않음
     (R / slug / 'card.json').write_text(json.dumps(card, ensure_ascii=False) + '\n')
+    # 시간표 탭: 시간표 강의마다 이 사이트에 반영된 학습부 단계(검안/초안/25) — 과목 PR끼리 충돌하지 않게 과목 폴더에 둔다
+    (R / slug / 'lectures.json').write_text(json.dumps(lecture_status.payload(slug), ensure_ascii=False) + '\n')
     return card
 
 
@@ -223,7 +226,9 @@ def build_home():
     # 마이노트 모아보기·사이트 안내: 홈과 같은 스타일·머리글을 쓰는 별도 페이지
     style = re.search(r'<style>(.*?)</style>', home, re.S).group(1)
     header = re.search(r'<header class="gh">.*?</header>', home, re.S).group(0).replace(' class="on"', '')
-    for name, href in (('note.html', 'note.html'), ('guide.html', 'guide.html')):
+    # 시간표 탭: 이름 없는 시간표(timetable.json)는 시간표 PR에서만 바뀜, 반영 상태는 <slug>/lectures.json
+    (R / 'timetable.json').write_text(json.dumps(lecture_status.export_timetable(), ensure_ascii=False, separators=(',', ':')) + '\n')
+    for name, href in (('note.html', 'note.html'), ('guide.html', 'guide.html'), ('timetable.html', 'timetable.html')):
         h = header.replace(f'<a href="{href}">', f'<a href="{href}" class="on">')
         (R / name).write_text((R / 'src' / name).read_text().replace('__STYLE__', style).replace('__HEADER__', h)
                               .replace('__DATA__', data).replace('__SYNCV__', sv))

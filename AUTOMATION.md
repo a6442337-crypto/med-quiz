@@ -48,10 +48,10 @@ mkdir -p /tmp/work
    git checkout -B auto/timetable-<vNNN> origin/main     # <vNNN>: title 앞의 버전 (예: v263). 위 목록에 같은 이름이 있으면 이 단계 전체를 건너뛴다
    python3 tools/timetable.py parse /tmp/work/timetable.xlsx --title "<1에서 받은 title>"
    ```
-   - 출력이 `버전 변경 기록:`이면 `python3 tools/build.py`로 홈을 다시 만든 뒤 `state/timetable.json logs/timetable.log index.html`만 커밋·푸시한다. 3-11과 같은 REST 방식으로 PR을 만든다(제목 `시간표 버전 기록 (vNNN)`, 본문에 logs 마지막 줄).
+   - 출력이 `버전 변경 기록:`이면 `python3 tools/build.py`로 홈을 다시 만든 뒤 `state/timetable.json logs/timetable.log index.html timetable.json`만 커밋·푸시한다. 3-11과 같은 REST 방식으로 PR을 만든다(제목 `시간표 버전 기록 (vNNN)`, 본문에 logs 마지막 줄).
    - `버전 그대로:`이면 커밋하지 않는다.
    - `⚠ config/subjects.yaml에 없는 접두어`가 나오면, 그 접두어가 새 과목이면 6단계 보고에 적는다(설정을 마음대로 추가하지 않는다).
-4. `git checkout main && git pull` 후 같은 parse 명령을 한 번 더 실행해 작업 트리에 최신 `state/timetable.json`을 둔다. 이 파일과 `logs/timetable.log`, `index.html`은 과목 PR에 넣지 않는다(커밋 전에 `git checkout -- state/timetable.json logs/timetable.log index.html`).
+4. `git checkout main && git pull` 후 같은 parse 명령을 한 번 더 실행해 작업 트리에 최신 `state/timetable.json`을 둔다. 이 파일과 `logs/timetable.log`, `index.html`, `timetable.json`은 과목 PR에 넣지 않는다(커밋 전에 `git checkout -- state/timetable.json logs/timetable.log index.html timetable.json`).
 
 ## 2. 오늘 할 일 정하기
 
@@ -229,7 +229,7 @@ grep -rlE "01[0-9]-?[0-9]{3,4}-?[0-9]{4}|[가-힣]{2,4} *학우" data/<slug> <sl
 ```bash
 python3 tools/state.py set <slug> --status done --verified <true|false> --level <검안|초안|none> --years 2025,2023,… --missing 2024
 # --level: 모든 문항이 검안 검증이면 검안, 초안 검증 문항이 하나라도 있으면 초안, 검증된 문항이 없으면 none
-git checkout -- state/timetable.json logs/timetable.log index.html 2>/dev/null
+git checkout -- state/timetable.json logs/timetable.log index.html timetable.json 2>/dev/null
 git add data/<slug> <slug> reports/<slug>.md state/subjects/<slug>.json state/sources/<slug>.json
 git status --short          # 위 경로 말고 다른 파일이 들어가지 않았는지 확인
 git commit -m "<과목명> 기출 퀴즈 추가 (기출 N·변형 M, 검증|미검증)"
