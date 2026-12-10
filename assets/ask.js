@@ -1,7 +1,7 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=9263981b';
+import { search } from './ask-core.js?v=634e82d9';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
@@ -63,27 +63,33 @@ const CSS = `
 #askbd{position:fixed;inset:0;z-index:61;background:rgba(23,23,25,.35)}#askbd[hidden]{display:none}
 @media(max-width:600px){#askp.big{width:100vw;height:92vh;top:auto;bottom:0;left:0;transform:none;border-radius:14px 14px 0 0}}
 @media(max-width:600px){#askp{left:0;right:0;bottom:0;width:auto;max-height:86vh;border-radius:14px 14px 0 0}}
-.hrai header{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
-.hrai header small{font-weight:500;color:var(--mute,#5A5D66)}.hrai header .askx{min-width:40px;min-height:40px;margin-left:auto;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
-.hrai .log{overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
+.hrai{--hrf:calc(15px*var(--hrz,1))}
+.hrai header{display:flex;align-items:center;gap:8px;padding:10px 12px 10px 14px;border-bottom:1px solid var(--line,#E6E8EE);font-weight:700}
+.hrai header .ttl{display:flex;flex-direction:column;line-height:1.3;min-width:0}.hrai header small{font-weight:500;font-size:12px;color:var(--mute,#5A5D66);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hrai header .tools{display:flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
+.hrai .hb{height:32px;min-width:34px;padding:0 10px;border:1px solid var(--line2,#E1E4EA);border-radius:8px;background:#fff;color:var(--sub,#3D4150);font:inherit;font-size:13px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap}.hrai .hb:hover:not(:disabled){background:var(--soft,#F7F8FA)}.hrai .hb:disabled{opacity:.4;cursor:default}
+.hrai .zg{display:inline-flex}.hrai .zg .hb{padding:0 8px}.hrai .zg .hb:first-child{border-radius:8px 0 0 8px}.hrai .zg .hb:last-child{border-radius:0 8px 8px 0;margin-left:-1px}.hrai .zg .hb b{font-size:15px}.hrai .zg .hb:first-child b{font-size:12px}
+.hrai header .full[aria-pressed=true]{background:var(--pri-bg,#EEF3FF);border-color:var(--pri-line,#BFD0F7);color:var(--pri-ink,#1748B8)}
+.hrai header .askx{min-width:36px;min-height:36px;border:0;background:none;font-size:20px;line-height:1;padding:2px 6px}
+.hrai .log{font-size:var(--hrf);overflow:auto;padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:12px}
 .hrai .me{align-self:flex-end;background:var(--pri-bg,#EEF3FF);border-radius:12px;padding:8px 12px;max-width:90%;white-space:pre-wrap}
-.hrai .me q{display:block;font-size:13px;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
-.hrai .ai{line-height:1.7}.hrai .ai p{margin:0 0 8px}.hrai .ai h4{margin:10px 0 4px;font-size:15px}.hrai .ai ul,.hrai .ai ol{margin:0 0 8px;padding-left:20px}.hrai .ai li.sub{margin-left:16px;list-style:circle}.hrai .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:13.5px;display:block;overflow-x:auto}.hrai .ai th,.hrai .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}.hrai .ai th{background:var(--soft,#F7F8FA)}.hrai .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}.hrai .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}.hrai .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
-.hrai .note{font-size:13px;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
-.hrai details{font-size:13.5px;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}.hrai summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
+.hrai .me q{display:block;font-size:.867em;color:var(--sub,#3D4150);border-left:3px solid var(--pri-line,#BFD0F7);padding-left:8px;margin-bottom:4px;quotes:none}
+.hrai .ai{line-height:1.7}.hrai .ai p{margin:0 0 8px}.hrai .ai h4{margin:10px 0 4px;font-size:1em}.hrai .ai ul,.hrai .ai ol{margin:0 0 8px;padding-left:20px}.hrai .ai li.sub{margin-left:16px;list-style:circle}.hrai .ai table{border-collapse:collapse;margin:4px 0 10px;font-size:.9em;display:block;overflow-x:auto}.hrai .ai th,.hrai .ai td{border:1px solid var(--line2,#E1E4EA);padding:4px 8px;text-align:left;vertical-align:top}.hrai .ai th{background:var(--soft,#F7F8FA)}.hrai .ai code{background:var(--soft,#F7F8FA);border-radius:4px;padding:0 4px}.hrai .ai blockquote{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--line2,#E1E4EA);color:var(--sub,#3D4150)}.hrai .ai sup{color:var(--pri,#1E5EEB);font-weight:700;cursor:pointer}
+.hrai .note{font-size:.867em;color:var(--warn,#8A5300);background:var(--warnbg,#FFF1E0);border-radius:8px;padding:6px 10px}
+.hrai details{font-size:.9em;border:1px solid var(--line,#E6E8EE);border-radius:10px;padding:6px 10px}.hrai summary{cursor:pointer;color:var(--sub,#3D4150);font-weight:600}
 .hrai .askp{border-top:1px dashed var(--line2,#E1E4EA);padding:8px 0}.hrai .askp:first-of-type{border-top:0}.hrai .askp b{color:var(--pri-ink,#1748B8)}.hrai .askp.hl{background:#FFFBE6}
 .hrai form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line,#E6E8EE)}
-.hrai textarea{flex:1;resize:none;font:inherit;font-size:15px;border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
+.hrai textarea{flex:1;resize:none;font:inherit;font-size:var(--hrf);border:1px solid var(--line2,#E1E4EA);border-radius:10px;padding:8px 10px;min-height:42px;max-height:120px}
 .hrai form button{border:0;border-radius:10px;background:var(--pri,#1E5EEB);color:#fff;font-weight:700;padding:0 16px}
-.hrai .qlb{display:block;font-size:12px;color:var(--mute,#5A5D66)}
-.hrai .ctxbar{padding:8px 12px 0;font-size:13px;position:relative}.hrai .ctxbar[hidden]{display:none}.hrai .ctxbar .lb{font-size:12px;color:var(--mute,#5A5D66)}
+.hrai .qlb{display:block;font-size:.8em;color:var(--mute,#5A5D66)}
+.hrai .ctxbar{padding:8px 12px 0;font-size:calc(13px*var(--hrz,1));position:relative}.hrai .ctxbar[hidden]{display:none}.hrai .ctxbar .lb{font-size:.923em;color:var(--mute,#5A5D66)}
 .hrai .ctxbar q{display:block;border-left:3px solid var(--pri,#1E5EEB);background:var(--pri-bg,#EEF3FF);padding:4px 30px 4px 8px;margin-top:4px;quotes:none;border-radius:0 6px 6px 0}
 .hrai .ctxbar .selx{position:absolute;right:14px;top:30px;border:0;background:none;font-size:16px;min-width:28px;min-height:28px}
-.hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
-.hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}.hrai header .full{border:0;background:none;padding:4px 2px;cursor:pointer;font:inherit;margin-left:auto;font-size:13px;font-weight:600;color:var(--pri,#1E5EEB)}.hrai header .full+.askx{margin-left:0}
-.hrai .log{position:relative;overscroll-behavior:contain;min-height:0}.hrai .hello{color:var(--mute,#5A5D66);font-size:14px;background:var(--soft,#F7F8FA);border-radius:10px;padding:10px 12px}
+.hrai .quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.hrai .quick button{border:1px solid var(--pri-line,#BFD0F7);background:#fff;color:var(--pri-ink,#1748B8);border-radius:999px;padding:4px 10px;font-size:1em;font-weight:600}
+.hrai .dots::after{content:'…';animation:askd 1s steps(3) infinite}@keyframes askd{0%{content:'.'}50%{content:'..'}100%{content:'...'}}.hrai header b{font-size:16px}
+.hrai .log{position:relative;overscroll-behavior:contain;min-height:0}.hrai .hello{color:var(--mute,#5A5D66);font-size:.933em;background:var(--soft,#F7F8FA);border-radius:10px;padding:10px 12px}
 .hrpage{display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:420px;max-width:860px;margin:16px auto 24px;border:1px solid var(--line2,#E1E4EA);border-radius:14px;background:#fff}
-.hrpage header{flex-wrap:wrap}.hrpage header .tip{flex-basis:100%;font-size:12.5px;font-weight:400;color:var(--mute,#5A5D66)}
+.hrpage header{flex-wrap:wrap}.hrpage header .tip{flex-basis:100%;order:3;font-size:12.5px;font-weight:400;color:var(--mute,#5A5D66)}
 .hrpage .log{padding:16px 20px}.hrpage .me{max-width:75%}
 @media(max-width:600px){.hrpage{height:calc(100dvh - 190px);margin:8px 0 0;border-radius:12px}.hrpage .log{padding:12px}}
 `;
@@ -158,7 +164,7 @@ function build(D, root, head) {
   root.classList.add('hrai');
   root.innerHTML = `<header>${head}</header><div class="log"></div><div class="ctxbar" hidden></div>
 <form><textarea rows="1" placeholder="예) 베이즈 이론의 요지는?" maxlength="500"></textarea><button>묻기</button></form>`;
-  root._ctx = {}; root._sel = ''; root._turns = [];
+  root._ctx = {}; root._sel = ''; root._turns = []; zoomUI(root);
   const log = root.querySelector('.log'), ta = root.querySelector('textarea');
   ta.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); root.querySelector('form').requestSubmit(); } };
   ta.oninput = () => { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight, 140) + 'px'; };
@@ -204,10 +210,41 @@ function setCtx(root, ctx) {
   if (!matchMedia('(pointer:coarse)').matches || !root._sel) ta.focus({ preventScroll: true });
 }
 
-const sub = D => `<small>26 학습부 ${D.ask.n}구절${D.ask.worker ? '' : ' · 구절 검색만'}</small>`;
+const sub = D => { const t = `26 학습부 ${D.ask.n}구절${D.ask.worker ? '' : ' · 구절 검색만'}`; return `<small title="${t}">${t}</small>`; };
+const title = D => `<span class="ttl"><b>홍렌AI</b>${sub(D)}</span>`;
+const zoomBtns = '<span class="zg" role="group" aria-label="글씨 크기"><button type="button" class="hb zm" data-d="-1"><b>가</b>−</button><button type="button" class="hb zm" data-d="1"><b>가</b>+</button></span>';
+
+// 글씨 크기: 대화 내용·입력줄만 배율(--hrz)로 키운다. 기기(브라우저)마다 따로 기억, 패널·탭이 같은 값을 쓴다
+const ZS = [0.9, 1, 1.15, 1.3, 1.5], ZK = 'hrai-zoom';
+const getZ = () => { let z = 1; try { z = +localStorage.getItem(ZK) || 1; } catch { } return ZS.includes(z) ? z : 1; };
+function setZ(z, keep = true) {
+  // 바꾸기 전 화면 맨 위에 보이던 대화를 기억했다가 그 자리로 다시 맞춘다(줄바꿈이 바뀌어 스크롤이 튀지 않게)
+  const marks = [...document.querySelectorAll('.hrai .log')].map(log => {
+    const el = [...log.children].find(c => c.offsetTop + c.offsetHeight > log.scrollTop);
+    return el && { log, el, r: (log.scrollTop - el.offsetTop) / Math.max(1, el.offsetHeight) };
+  }).filter(Boolean);
+  document.documentElement.style.setProperty('--hrz', z);
+  for (const m of marks) m.log.scrollTop = m.el.offsetTop + m.r * m.el.offsetHeight;
+  if (keep) try { localStorage.setItem(ZK, z); } catch { }
+  const pc = Math.round(z * 100) + '%';
+  document.querySelectorAll('.hrai .zm').forEach(b => {
+    const dn = b.dataset.d < 0;
+    b.disabled = dn ? z <= ZS[0] : z >= ZS[ZS.length - 1];
+    b.title = `글씨 ${dn ? '작게' : '크게'} (지금 ${pc})`; b.setAttribute('aria-label', b.title);
+  });
+}
+function zoomUI(root) {
+  root.querySelectorAll('.zm').forEach(b => b.onclick = () => {
+    const i = ZS.indexOf(getZ()) + (+b.dataset.d);
+    setZ(ZS[Math.max(0, Math.min(ZS.length - 1, i))]);
+  });
+  setZ(getZ(), false);
+}
 function style() {
   if (document.getElementById('hrai-css')) return;
   const st = document.createElement('style'); st.id = 'hrai-css'; st.textContent = CSS; document.head.appendChild(st);
+  setZ(getZ(), false);
+  addEventListener('storage', e => { if (e.key === ZK) setZ(getZ(), false); });  // 다른 탭에서 바꾼 크기도 맞춘다
 }
 
 // 오른쪽 아래 떠 있는 패널
@@ -217,7 +254,7 @@ export function open(D, ctx = {}) {
   if (!p) {
     p = document.createElement('section'); p.id = 'askp'; p.setAttribute('aria-label', '홍렌AI');
     document.body.appendChild(p);
-    build(D, p, `<b>홍렌AI</b> ${sub(D)}<button type="button" class="full" aria-pressed="false">크게 보기</button><button type="button" class="askx" aria-label="닫기">×</button>`);
+    build(D, p, `${title(D)}<span class="tools">${zoomBtns}<button type="button" class="hb full" aria-pressed="false">크게 보기</button></span><button type="button" class="askx" aria-label="닫기">×</button>`);
     // 「크게 보기」: 페이지를 떠나지 않고 같은 창을 화면 가운데 큰 창으로 펼친다(풀던 문제는 뒤에 그대로)
     const bd = document.createElement('div'); bd.id = 'askbd'; bd.hidden = true; document.body.appendChild(bd);
     const big = on => {
@@ -243,7 +280,7 @@ export function page(D, host, ctx = {}) {
   style();
   const p = document.getElementById('askp'); if (p) p.hidden = true;
   host.classList.add('hrpage');
-  build(D, host, `<b>홍렌AI</b> ${sub(D)}<span class="tip">학습부 근거는 [번호]를 누르면 보여요 · 학습부에 없는 내용은 '학습부 외 보충'으로 표시</span>`);
+  build(D, host, `${title(D)}<span class="tools">${zoomBtns}</span><span class="tip">학습부 근거는 [번호]를 누르면 보여요 · 학습부에 없는 내용은 '학습부 외 보충'으로 표시</span>`);
   setCtx(host, ctx);
   return host;
 }
