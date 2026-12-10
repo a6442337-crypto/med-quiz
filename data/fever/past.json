@@ -1153,5 +1153,1007 @@
   "v": false,
   "ok": true,
   "vb": "초안"
+ },
+ {
+  "id": "25-17",
+  "keys": [
+   "25-17",
+   "23-24"
+  ],
+  "y": [
+   2023,
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Flagellin을 인식하는 PRR은? (2개)</div>",
+  "o": [
+   "TLR4",
+   "TLR5",
+   "NOD5",
+   "NLRP1",
+   "NLRC4"
+  ],
+  "a": [
+   1,
+   4
+  ],
+  "A": "②⑤",
+  "ra": "②⑤",
+  "E": "Flagellin(세균 편모 단백)은 세포막에서는 TLR5가, 세포질에서는 NAIP5(NAIP)가 인식해 NLRC4 염증소체를 만든다(②⑤). ① TLR4는 LPS, ③ NOD5라는 수용체는 없고(NOD1·NOD2), ④ NLRP1은 탄저균 lethal toxin 등에 반응한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 17번 (임용 교수님) · 2023년 24번과 같은 문항",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-30",
+  "keys": [
+   "23-30"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Flagella를 인식하는 PRR은? (2개)</div>",
+  "o": [
+   "TLR4",
+   "TLR5",
+   "NOD2",
+   "NLRP1",
+   "NLRC4"
+  ],
+  "a": [
+   1,
+   4
+  ],
+  "A": "②⑤",
+  "ra": "②⑤",
+  "E": "세포 밖 flagellin은 TLR5, 세포질로 들어온 flagellin은 NAIP–NLRC4 염증소체가 인식한다(②⑤). ③ NOD2는 펩티도글리칸 조각(MDP)을 인식한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 2023 본과 2학년 1학기 기출 30번(학습부 표기) · 2025년 17번과 선지 ③만 다름",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "18-30",
+  "keys": [
+   "18-30"
+  ],
+  "y": [
+   2018
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>MyD88-independent signal pathway가 사용되는 TLR은? (2개)</div>",
+  "o": [
+   "TLR1/2",
+   "TLR3",
+   "TLR4",
+   "TLR7",
+   "TLR9"
+  ],
+  "a": [
+   1,
+   2
+  ],
+  "A": "②③",
+  "ra": "②③",
+  "E": "TLR3는 MyD88을 쓰지 않고 TRIF만 쓰는 유일한 TLR이고, TLR4는 MyD88 경로와 함께 엔도솜에서 TRIF(TRAM) 경로도 쓴다(②③). TLR1/2·TLR7·TLR9는 MyD88에 의존한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2018년 30번 (학습부 표기 \"18년 30번\")",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "20-15",
+  "keys": [
+   "20-15"
+  ],
+  "y": [
+   2020
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Death effector domain을 가지는 것은? (2개)</div>",
+  "o": [
+   "FADD",
+   "FAS",
+   "Caspase 8",
+   "IRAK4",
+   "TRIF"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "A": "①③",
+  "ra": "①③",
+  "E": "Death effector domain(DED)은 FADD와 procaspase-8(·10)이 서로 붙는 도메인이다(①③). FAS는 death domain을 가진 수용체이고, IRAK4는 death domain을 가진 kinase, TRIF는 TIR 도메인 어댑터다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2020년 15번 (학습부 표기 \"2020\")",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "19-19",
+  "keys": [
+   "19-19"
+  ],
+  "y": [
+   2019
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>MyD88 adaptor에 존재하는 domain은? (2개)</div>",
+  "o": [
+   "TIR",
+   "CARD",
+   "Pyrin",
+   "Death domain",
+   "Death effector domain"
+  ],
+  "a": [
+   0,
+   3
+  ],
+  "A": "①④",
+  "ra": "①④",
+  "E": "MyD88은 TLR의 TIR 도메인과 결합하는 TIR 도메인과, IRAK4·IRAK1을 끌어오는 death domain을 가진다(①④). CARD·pyrin은 NLR·ASC 쪽 도메인이고, DED는 FADD·caspase-8에 있다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2019년 1Q 19번 (학습부 표기)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "18-28",
+  "keys": [
+   "18-28"
+  ],
+  "y": [
+   2018
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>CARD(caspase recruitment domain)와 pyrin domain이 동시에 존재하는 signal component는? (2개)</div>",
+  "o": [
+   "AIM2",
+   "ASC",
+   "NLRP1",
+   "NLRP3",
+   "IFI16"
+  ],
+  "a": [
+   1,
+   2
+  ],
+  "A": "②③",
+  "ra": "②③",
+  "E": "ASC는 PYD와 CARD를 모두 가진 어댑터이고, NLRP1은 N말단 PYD와 C말단 CARD를 함께 가진다(②③). NLRP3·AIM2·IFI16은 PYD만 있고 CARD가 없어 ASC가 필요하다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2018년 28번 (학습부 표기 \"# 18\")",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-18",
+  "keys": [
+   "25-18"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Apoptosis, necroptosis가 아닌 pyroptosis만의 특징인 것은? (2개)</div>",
+  "o": [
+   "RIP1, RIP3 activation",
+   "caspase-1 activation",
+   "cell swelling",
+   "Gasdermin D",
+   "Immune silence"
+  ],
+  "a": [
+   1,
+   3
+  ],
+  "A": "②④",
+  "ra": "②④",
+  "E": "Pyroptosis는 염증소체가 caspase-1을 활성화하고, caspase-1이 gasdermin D를 잘라 세포막에 구멍을 내 IL-1β·IL-18을 내보내며 세포가 터지는 염증성 세포사다(②④). ① RIP1·RIP3는 necroptosis, ③ 세포 팽창은 necrosis·necroptosis에도 있고, ⑤ 면역학적으로 조용한 것은 apoptosis다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 18번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-19",
+  "keys": [
+   "25-19"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "염증 매개체·보체·NSAID",
+  "t": "m",
+  "stem": "<div>C5a, C3a에 의해 활성화 혹은 발현이 항진되는 요소는? (3개)</div>",
+  "o": [
+   "NADPH oxidase",
+   "Factor H",
+   "ICAM-1",
+   "Histamine",
+   "Membrane attack complex"
+  ],
+  "a": [
+   0,
+   2,
+   3
+  ],
+  "A": "①③④",
+  "ra": "①③④",
+  "E": "C3a·C5a(anaphylatoxin)는 호중구·대식세포의 NADPH oxidase를 활성화해 호흡폭발을 일으키고, 혈관 내피의 ICAM-1 등 부착분자 발현을 늘리며, 비만세포·호염구에서 histamine을 분비시킨다(①③④). ② Factor H는 대체경로 억제 조절단백이고, ⑤ MAC(C5b-9)는 C5b에서 시작하며 C3a·C5a와 관계없다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 19번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-24",
+  "keys": [
+   "25-24"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Inflammasome signaling 시 ASC가 반드시 필요한 cytosolic receptor는? (2개)</div>",
+  "o": [
+   "NOD2",
+   "NLRP1",
+   "NLRP3",
+   "AIM2",
+   "NLRC4"
+  ],
+  "a": [
+   2,
+   3
+  ],
+  "A": "③④",
+  "ra": "③④",
+  "E": "Caspase-1은 CARD로만 결합한다. NLRP3와 AIM2는 PYD만 있고 CARD가 없어 PYD–CARD를 함께 가진 ASC가 다리 역할을 해야 한다(③④). NLRP1·NLRC4는 자체 CARD가 있어 이론상 ASC 없이도 caspase-1과 결합한다(실제로는 ASC가 증폭에 참여). NOD2는 염증소체가 아니라 RIPK2–NF-κB 경로를 쓴다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 24번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-26",
+  "keys": [
+   "25-26"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Cytoplasm 내 DNA를 인식하는 pattern recognition receptor는? (2개)</div>",
+  "o": [
+   "RIG-I",
+   "MDA-5",
+   "cGAS",
+   "Pyrin",
+   "IFI16"
+  ],
+  "a": [
+   2,
+   4
+  ],
+  "A": "③⑤",
+  "ra": "③⑤",
+  "E": "세포질 DNA 센서는 cGAS(→cGAMP→STING→IFN)와 PYHIN 계열의 IFI16이다(③⑤). RIG-I·MDA-5는 세포질 RNA 센서(RLR)이고, pyrin은 세균 독소에 의한 Rho GTPase 변형을 감지한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 26번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-31",
+  "keys": [
+   "25-31",
+   "23-22"
+  ],
+  "y": [
+   2023,
+   2025
+  ],
+  "ch": 1,
+  "g": "식세포작용·호흡폭발",
+  "t": "m",
+  "stem": "<div>Phagolysosome 내의 respiratory burst에 관여하는 효소로 oxygen radical과 hydrogen peroxide를 생성하는 효소는? (2개)</div>",
+  "o": [
+   "NADPH oxidase",
+   "Nitric oxide synthetase",
+   "Myeloperoxidase",
+   "Catalase",
+   "Superoxide dismutase"
+  ],
+  "a": [
+   0,
+   4
+  ],
+  "A": "①⑤",
+  "ra": "①⑤",
+  "E": "호흡폭발은 NADPH oxidase가 산소로 superoxide(O₂•⁻)를 만들고, SOD가 이를 H₂O₂로 바꾸면서 시작된다(①⑤). ③ MPO는 이미 만들어진 H₂O₂로 HOCl 등을 만드는 효소(매력적 오답), ② NOS는 NO 생성, ④ catalase는 H₂O₂ 분해 효소다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 31번 (임용 교수님) · 2023년 22번과 같은 문항(2023년은 ③이 오타 \"Pyeloperoxidase\"였고 답 미복원)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-32",
+  "keys": [
+   "25-32"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Leucine-rich repeat(LRR) region이 존재하는 pattern recognition receptor는? (2개)</div>",
+  "o": [
+   "NOD2",
+   "AIM2",
+   "TLR9",
+   "RIG-I",
+   "STING"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "A": "①③",
+  "ra": "①③",
+  "E": "LRR은 TLR과 NLR(NOD1·NOD2·NLRP 등)에서 리간드 인식을 맡는 도메인이다(①③). ② AIM2는 PYHIN 계열로 LRR 대신 HIN 도메인, ④ RIG-I는 helicase 도메인을 가지고, ⑤ STING은 수용체가 아닌 어댑터다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 32번 (임용 교수님) · 2023년 29번(LRR이 없는 것)의 선지를 바꾼 문항",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-42",
+  "keys": [
+   "25-42"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "급성기 단백질·영양 면역",
+  "t": "m",
+  "stem": "<div>Liver에서 나오는 pentraxin인데, opsonization과 complement pathway를 유발하는 인자는? (2개)</div>",
+  "o": [
+   "C-reactive protein",
+   "Mannose binding lectin",
+   "Ficolin",
+   "Serum amyloid A",
+   "Surfactant protein A"
+  ],
+  "a": [
+   0,
+   3
+  ],
+  "A": "①④",
+  "ra": "①④",
+  "E": "간에서 나오는 pentraxin 계열 급성기 단백은 CRP와 SAA(serum amyloid)로, 병원체에 붙어 opsonin으로 작용하고 CRP는 C1q에 붙어 고전경로도 활성화한다(①④). MBL은 간 유래이지만 collectin, ficolin은 lectin 계열, SP-A는 폐 유래 collectin이다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 42번 (임용 교수님) · 원 선지 ④ \"Serum amyloid α\"",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-43",
+  "keys": [
+   "25-43"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>NLRP3 inflammasome이 activation되는 것은? (2개)</div>",
+  "o": [
+   "monosodium urate",
+   "K⁺ influx in cytoplasm",
+   "ROS in cytoplasm",
+   "amyloid beta",
+   "Ca²⁺ efflux in cytoplasm"
+  ],
+  "a": [
+   0,
+   3
+  ],
+  "A": "①④",
+  "ra": "①④",
+  "E": "NLRP3는 주로 세포 손상 신호(DAMP)로 활성화된다. 요산(MSU) 결정과 amyloid β는 탐식된 뒤 리소좀을 터뜨려 NLRP3를 활성화한다(①④). 핵심 이온 변화는 K⁺ 유입이 아니라 유출(efflux)이고, ROS는 보조 역할로 본다(학습부 해설).",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 43번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-44",
+  "keys": [
+   "25-44"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "급성기 단백질·영양 면역",
+  "t": "m",
+  "stem": "<div>Pneumococci가 우리 몸에 들어올 때 초기에 대응하는 soluble factor는? (2개)</div>",
+  "o": [
+   "Natural antibody",
+   "Surfactant protein A",
+   "Mannose binding lectin",
+   "M-ficolin",
+   "C-reactive protein"
+  ],
+  "a": [
+   1,
+   4
+  ],
+  "A": "②⑤",
+  "ra": "②⑤",
+  "E": "폐로 들어온 폐렴구균에는 폐포의 surfactant protein A가 붙어 opsonization·식균을 돕고, CRP가 세균의 phosphocholine에 붙어 고전경로를 활성화한다(②⑤). 학습부도 나머지 선지가 조금 애매하지만 이 두 개가 가장 확실하다고 정리했다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 44번 (임용 교수님) · 학습부: 다소 애매하나 ②⑤가 확실",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "25-111",
+  "keys": [
+   "25-111"
+  ],
+  "y": [
+   2025
+  ],
+  "ch": 1,
+  "g": "초항원·사이토카인 폭풍",
+  "t": "m",
+  "stem": "<div>Superantigen 결합 부위로 알맞은 것은? (2개)</div>",
+  "o": [
+   "Outside MHC class I",
+   "Outside MHC class II",
+   "Vα region of TCR",
+   "Vβ region of TCR",
+   "Entire TCR surface"
+  ],
+  "a": [
+   1,
+   3
+  ],
+  "A": "②④",
+  "ra": "②④",
+  "E": "초항원은 항원결합 groove에 들어가지 않고 MHC class II 바깥쪽 면과 TCR Vβ 부위 바깥쪽을 직접 이어 붙여 많은 T세포를 비특이적으로 활성화한다(②④). TCR 전체 표면이나 Vα가 아니라 Vβ라는 점이 반복 출제 포인트다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2025년 111번 (신성희 교수님) · 이전에도 출제된 문항",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-16",
+  "keys": [
+   "23-16"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "염증 매개체·보체·NSAID",
+  "t": "m",
+  "stem": "<div>C5에 의해 촉진되는 면역반응은? (3개)</div>",
+  "o": [
+   "Macropinocytosis",
+   "B cell activation",
+   "Mast cell activation",
+   "Bactericidal activity",
+   "Vascular permeability"
+  ],
+  "a": [
+   2,
+   3,
+   4
+  ],
+  "A": "③④⑤",
+  "ra": "③④⑤",
+  "E": "C5에서 나온 C5a는 비만세포를 활성화하고, 호중구·대식세포의 살균 능력(NADPH oxidase)을 높이며, 혈관 투과성을 높인다 — 모두 염증 반응이다(③④⑤). 예전에는 \"C5a에 의해 촉진되는 면역반응\"으로 나왔고 이번에는 C5로 바뀌어 답이 3개였다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 16번 (신성희 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-18",
+  "keys": [
+   "23-18"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>RLRs(RIG-I-like receptors)가 아닌, NLRs(NOD-like receptors)에만 해당되는 요소는? (2개)</div>",
+  "o": [
+   "IL-1β",
+   "Caspase-1",
+   "Pyroptosis",
+   "Capping of mRNA",
+   "Type 1 IFN"
+  ],
+  "a": [
+   1,
+   2
+  ],
+  "A": "②③",
+  "ra": "②③",
+  "E": "NLR이 RLR과 다른 점은 염증소체를 만든다는 것이다. 염증소체의 구성 요소인 caspase-1과, 염증소체가 일으키는 pyroptosis가 NLR에만 해당한다(②③). RLR은 주로 type I IFN을 만들지만 IL-1 생산도 보고되어 ①은 NLR만의 특징이 아니다(학습부 12~14번).",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 18번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-20",
+  "keys": [
+   "23-20"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Cytosol 내의 C. difficile toxin을 인지하는 PRR과, cellular stress로 인한 ATP 상승을 인지하는 PRR은? (3개)</div>",
+  "o": [
+   "NOD2",
+   "Pyrin",
+   "NLRC4",
+   "NLRP1",
+   "NLRP3"
+  ],
+  "a": [
+   1,
+   2,
+   4
+  ],
+  "A": "②③⑤",
+  "ra": "",
+  "E": "C. difficile 독소는 RhoA를 불활성화하고, 이를 pyrin이 감지해 염증소체를 만든다(②). 세포 스트레스로 늘어난 ATP(DAMP)는 NLRP3가 인지한다(⑤). 답이 3개로 출제되었는데, C. difficile flagellin이 NLRC4를 활성화한다는 보고가 있어 학습부는 ③까지 답으로 보았다. NLRP1은 탄저균 lethal toxin에 반응한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 20번 (임용 교수님) · 복원 답 없음 — 학습부 판단 ②③⑤(③은 논란 가능)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "19-23",
+  "keys": [
+   "19-23"
+  ],
+  "y": [
+   2019
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>NLRP3에 관련된 설명 중 맞는 항은? (2개)</div>",
+  "o": [
+   "P2X7이 활성화되며 NF-κB signal pathway를 통해 cytokine을 생산한다.",
+   "K⁺ efflux로 인해 HSP90과 결합한 후 inflammasome이 형성된다.",
+   "Gout 환자의 lysosome에서 유리된 cathepsin B에 의해 활성화된다.",
+   "당뇨 환자 islet β cell의 유리된 TRX는 NLRP3를 활성화한다.",
+   "Active caspase-1은 pyroptosis를 유도하고, IL-1β, IL-18을 활성화한다."
+  ],
+  "a": [
+   2,
+   4
+  ],
+  "A": "③⑤",
+  "ra": "③⑤",
+  "E": "요산 결정을 삼킨 대식세포의 리소좀이 터져 나온 cathepsin B가 NLRP3를 활성화하고(③), 활성 caspase-1은 pro-IL-1β·pro-IL-18을 잘라 활성화하며 gasdermin D로 pyroptosis를 일으킨다(⑤). ATP–P2X7은 K⁺ 유출로 NLRP3를 활성화하는 것이고, 당뇨에서는 TRX가 아니라 TXNIP이 NLRP3에 결합한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2019년 1Q 23번 (학습부 표기)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "18-06",
+  "keys": [
+   "18-06"
+  ],
+  "y": [
+   2018
+  ],
+  "ch": 1,
+  "g": "식세포작용·호흡폭발",
+  "t": "m",
+  "stem": "<div>Chronic granulomatous disease와 X-linked hypohidrotic ectodermal dysplasia and immunodeficiency와 관련이 있는 molecule은? (2개)</div>",
+  "o": [
+   "NOD2",
+   "IKKγ",
+   "JAK3",
+   "NADPH oxidase",
+   "γc"
+  ],
+  "a": [
+   1,
+   3
+  ],
+  "A": "②④",
+  "ra": "②④",
+  "E": "만성 육아종병(CGD)은 NADPH oxidase 결손으로 호흡폭발이 안 되는 병이고(④), X-연관 무한성 외배엽 이형성증+면역결핍은 NF-κB 활성에 필요한 IKKγ(NEMO) 돌연변이다(②). JAK3·γc 결손은 SCID를 일으킨다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2018년 1Q 6번 (학습부 표기)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-26",
+  "keys": [
+   "23-26"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>NLRP3 overactivation이 질환의 증상과 관련 있는 질환은? (2개)</div>",
+  "o": [
+   "Cryopyrin-associated periodic syndrome",
+   "Crohn's disease",
+   "Aicardi-Goutières syndrome",
+   "Gout",
+   "Singleton-Merten syndrome"
+  ],
+  "a": [
+   0,
+   3
+  ],
+  "A": "①④",
+  "ra": "①④",
+  "E": "NLRP3(cryopyrin) 돌연변이로 IL-1이 계속 만들어지는 CAPS(발진·발열·관절통 등)와, 요산 결정이 NLRP3 염증소체를 활성화하는 통풍이 NLRP3 과활성 질환이다(①④). Crohn병은 NOD2 기능 상실, Aicardi-Goutières·Singleton-Merten 증후군은 RIG-I·MDA-5 계열 이상과 관련된다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 26번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-25",
+  "keys": [
+   "23-25"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Aicardi-Goutières syndrome과 Crohn's disease와 관련된 인자는? (2개)</div>",
+  "o": [
+   "TLR",
+   "NOD2",
+   "STING",
+   "cGAS",
+   "NLRP3"
+  ],
+  "a": [
+   1,
+   3
+  ],
+  "A": "②④",
+  "ra": "②④",
+  "E": "Crohn병은 NOD2 기능 상실 돌연변이와 관련된다(②). Aicardi-Goutières 증후군은 세포질에 쌓인 핵산이 cGAS–STING 경로를 계속 자극해 type I IFN이 과다해지는 질환으로 복원 답은 cGAS(④)였다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 2023 본과 2학년 1학기 기출 25번(학습부 표기) · 2023년 26번 해설은 AGS를 RIG-I·MDA-5와도 연결 — STING(③)도 논란 가능",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-27",
+  "keys": [
+   "23-27"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>세포 내 DNA 혹은 cyclic di-nucleotide를 인지하여 inflammasome 형성에 관여하는 signaling molecule 혹은 PRR은? (2개)</div>",
+  "o": [
+   "Pyrin",
+   "TLR9",
+   "STING",
+   "RIG-I",
+   "AIM2"
+  ],
+  "a": [
+   2,
+   4
+  ],
+  "A": "③⑤",
+  "ra": "③⑤",
+  "E": "STING은 cGAS가 만든 cGAMP나 세균의 cyclic di-nucleotide에 결합해 활성화되고 NLRP3를 불러 염증소체 형성을 돕는다(③). AIM2는 세포질 DNA를 HIN 도메인으로 인식해 ASC를 매개로 염증소체를 만든다(⑤). Pyrin은 DNA가 아니라 독소에 의한 Rho 변형을 인식한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 27번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-23",
+  "keys": [
+   "23-23"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>세포 내 DNA를 인지하여 STING pathway를 통하지 않고 inflammasome을 형성하여 IL-1β, IL-18 생산을 유도하는 PRR은? (2개)</div>",
+  "o": [
+   "Pyrin",
+   "TLR9",
+   "cGAS",
+   "RIG-I",
+   "AIM2"
+  ],
+  "a": [
+   0,
+   4
+  ],
+  "A": "①⑤",
+  "ra": "①⑤",
+  "E": "AIM2는 세포질 DNA를 직접 인식해 STING 없이 ASC–caspase-1 염증소체를 만든다(⑤). 복원 답은 Pyrin(①)도 포함했는데, pyrin은 DNA가 아니라 Rho 변형을 인식하지만 STING과 무관하게 염증소체를 만드는 PRR이라 함께 답으로 처리된 것으로 보인다. cGAS는 STING 경로를 쓴다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 2023 본과 2학년 1학기 기출 23번(학습부 표기) · ① Pyrin은 \"DNA 인지\"와 맞지 않아 논란 가능",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-29",
+  "keys": [
+   "23-29"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Leucine-rich repeat(LRR) domain이 없는 signal molecule은? (2개)</div>",
+  "o": [
+   "TLR",
+   "NLRP3",
+   "NOD",
+   "AIM2",
+   "MDA-5"
+  ],
+  "a": [
+   3,
+   4
+  ],
+  "A": "④⑤",
+  "ra": "④⑤",
+  "E": "AIM2는 LRR 없이 PYD와 HIN 도메인만 있고, MDA-5는 CARD와 helicase 도메인을 가진다(④⑤). TLR·NLRP3·NOD는 모두 LRR로 리간드를 인식한다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 29번 (임용 교수님) · 2025년 32번(LRR이 있는 것)과 짝",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-37",
+  "keys": [
+   "23-37",
+   "20-25"
+  ],
+  "y": [
+   2020,
+   2023
+  ],
+  "ch": 1,
+  "g": "발열 기전·내인성 발열원",
+  "t": "m",
+  "stem": "<div>Inflammation 시 macrophage가 생산하는 pro-inflammatory cytokine으로 PGE₂ 생산을 유도하고 hypothalamus에 작용하여 fever를 유발하는 endogenous pyrogen은? (2개)</div>",
+  "o": [
+   "IL-1β",
+   "C5a",
+   "CXCL6",
+   "Histamine",
+   "TNF-α"
+  ],
+  "a": [
+   0,
+   4
+  ],
+  "A": "①⑤",
+  "ra": "①⑤",
+  "E": "대식세포가 만드는 내인성 발열원은 TNF-α, IL-1β, IL-6이다. 이들이 COX-2를 유도해 PGE₂를 만들고, PGE₂가 시상하부에 작용해 갈색지방 분해로 열을 만들고 혈관 수축으로 열을 보존한다(①⑤). C5a·histamine은 혈관 투과성, CXCL6는 호중구 화학주성 인자다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 37번 (임용 교수님) · 2020년 1Q 25번과 같은 문항",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "18-13",
+  "keys": [
+   "18-13",
+   "17-57"
+  ],
+  "y": [
+   2017,
+   2018
+  ],
+  "ch": 1,
+  "g": "염증 매개체·보체·NSAID",
+  "t": "m",
+  "stem": "<div>Inflammation 시 감염 장소의 혈관 투과성을 높이는 요소는? (3개)</div>",
+  "o": [
+   "CXCL8",
+   "C5a",
+   "IL-6",
+   "Histamine",
+   "TNF-α"
+  ],
+  "a": [
+   1,
+   3,
+   4
+  ],
+  "A": "②④⑤",
+  "ra": "②④⑤",
+  "E": "C5a(anaphylatoxin), histamine, TNF-α는 혈관 내피에 작용해 투과성을 높인다(②④⑤). CXCL8은 호중구 화학주성, IL-6는 급성기 반응·발열의 전신 매개체다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2018년 1Q 13번 · 2017년 57번과 선지 순서만 다르고 같은 문항(학습부 표기)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-38",
+  "keys": [
+   "23-38"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "선천면역 센서(PRR)·염증소체",
+  "t": "m",
+  "stem": "<div>Apoptosis가 아닌, pyroptosis와 관련된 요소는? (2개)</div>",
+  "o": [
+   "cell shrinkage",
+   "ASC adaptor",
+   "caspase-1 activation",
+   "death domain of signal molecules",
+   "cytochrome c release"
+  ],
+  "a": [
+   1,
+   2
+  ],
+  "A": "②③",
+  "ra": "②③",
+  "E": "Pyroptosis는 ASC를 매개로 염증소체가 caspase-1을 활성화해 일어난다(②③). 세포 수축, death domain 신호(Fas·TNFR), cytochrome c 방출은 apoptosis의 특징이다.",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 38번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
+ },
+ {
+  "id": "23-45",
+  "keys": [
+   "23-45"
+  ],
+  "y": [
+   2023
+  ],
+  "ch": 1,
+  "g": "급성기 단백질·영양 면역",
+  "t": "m",
+  "stem": "<div>감염 후 liver에서 가장 많이 생산되는 acute phase protein은? (2개)</div>",
+  "o": [
+   "Mannose binding lectin",
+   "Surfactant A",
+   "Properdin",
+   "C-reactive protein",
+   "Serum amyloid protein"
+  ],
+  "a": [
+   0,
+   3
+  ],
+  "A": "①④",
+  "ra": "①④",
+  "E": "TNF-α·IL-1β·IL-6 자극으로 간에서 많이 만들어지는 급성기 단백은 CRP와 MBL이다(①④). Surfactant A는 주로 폐 상피에서, properdin은 호중구에서 나와 C3bBb를 안정화하며, serum amyloid P는 사람이 아니라 쥐에서 주된 급성기 단백이다(학습부 해설).",
+  "B": "26 학습부 02번(초안) · 미생물과 발열 (관련 기출: 면역학)",
+  "N": "원 출처: 면역학 2023년 45번 (임용 교수님)",
+  "img": [],
+  "v": false,
+  "ok": true,
+  "vb": "초안"
  }
 ]

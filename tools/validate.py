@@ -35,7 +35,7 @@ def check(slug):
     ids = set()
     for x in past + var:
         tag = f"{slug}:{x.get('id')}"
-        req = REQ_VAR if x.get('v') else REQ_PAST
+        req = ([k for k in REQ_VAR if k != 'lv'] if x.get('fa') else REQ_VAR) if x.get('v') else REQ_PAST
         for k in req:
             if k not in x: errs.append(f'{tag} {k} 없음')
         if x.get('id') in ids: errs.append(f'{tag} id 중복')

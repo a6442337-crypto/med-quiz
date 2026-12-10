@@ -56,6 +56,17 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    await pg.click('[data-f="s"]');await pg.click('#start');await pg.fill('#sa','테스트 답');await pg.click('#chk');
    const sx=await pg.$('.ex .ans');await pg.click('[data-g="1"]');const on=await pg.$('[data-g="1"].on');
    console.log(s,'주관식',sx&&on?'OK':'실패');if(!(sx&&on))errs.push(s+' 주관식 채점 실패');await pg.click('#home');await pg.click('[data-f="all"]')}
+  /* 복수 정답(t:'m'): 정답 선지를 모두 골라 확인 → 정답, 하나만 고르면 오답. 시험 모드에서도 배열 답으로 채점 */
+  if(await pg.evaluate(()=>D.q.some(x=>x.t==='m'))){
+   const id=await pg.evaluate(()=>{const x=D.q.find(q=>q.t==='m');st.mix=false;startRun([x],{title:'smoke'});return x.id});
+   const ans=await pg.evaluate(id=>D.q.find(q=>q.id===id).a,id);
+   for(const i of ans)await pg.click(`.opt[data-i="${i}"]`);await pg.click('#chk');const vd1=await pg.$eval('.ex .vd',e=>e.textContent).catch(()=>'');
+   const r2=await pg.evaluate(id=>{const x=D.q.find(q=>q.id===id);startRun([x],{title:'smoke'});return true},id);
+   await pg.click(`.opt[data-i="${ans[0]}"]`);await pg.click('#chk');const vd2=await pg.$eval('.ex .vd',e=>e.textContent).catch(()=>'');
+   const ex=await pg.evaluate(id=>{const x=D.q.find(q=>q.id===id);startRun([x],{exam:true,self:true,title:'smoke'});return true},id);
+   for(const i of ans)await pg.click(`.opt[data-i="${i}"]`);await pg.evaluate(()=>submitMock());const sc=await pg.$eval('.score',e=>e.textContent).catch(()=>'');
+   const ok=vd1.startsWith('정답입니다')&&vd2.startsWith('오답')&&/^1 \/ 1/.test(sc.trim());console.log(s,'복수 정답',ok?'OK':'실패',vd1.slice(0,8),vd2.slice(0,6),sc.trim().slice(0,6));if(!ok)errs.push(s+' 복수 정답 채점 실패');
+   await pg.evaluate(()=>{run=null;render()})}
   /* 셀프 시험: 시험 모드 켜기 → 시작 → 제출 → 결과 */
   await pg.click('#exsw');await pg.click('[data-n="10"]');await pg.click('#start');const et=await pg.$('.etop');if(await pg.$('.ex'))errs.push(s+' 셀프 시험 중 해설 노출');if(await pg.$('#cpt'))errs.push(s+' 셀프 시험 중 관련 개념 노출');
   await pg.click('#sub');await pg.click('#cfok');const ssc=await pg.$('.mock .score');console.log(s,'셀프 시험',et&&ssc?'OK':'실패');if(!(et&&ssc))errs.push(s+' 셀프 시험 실패');
