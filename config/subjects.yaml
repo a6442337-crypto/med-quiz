@@ -9,6 +9,7 @@
 #   drive_names   드라이브 파일명에 쓰이는 과목 표기 (기출 복원 파일·학습부 파일 검색어)
 #   exam_names    시간표 빨간 글씨 시험 셀에서 이 과목을 알아보는 문자열
 #   auto          true면 시작일에 자동 처리. false면 수동 실행만.
+#   daily         false면 매일 점검(시작~시험 사이 재검증·새 학습부 반영)에서 뺀다 (기본 true, 사용자 요청 2026-12-10: 법의학 제외)
 #
 # 자동 처리는 go_live 이후에 시작하는 과목만 대상으로 한다
 # (그 전에 시작한 과목은 이미 시험을 봤거나 진행 중이라 만들지 않음 → 수동 실행은 가능).
@@ -18,7 +19,7 @@ current_year: 2026                            # 학습부 기준 연도 ("26 학
 
 subjects:
   - {slug: hemonc,   name: 혈액종양학,          term: 2, prefix: 혈종,       drive_names: [혈액종양학, 혈종],         exam_names: [혈액종양학],          auto: false}
-  - {slug: forensic, name: 법의학,              term: 2, prefix: 법의학,     drive_names: [법의학],                    exam_names: [법의학],              auto: false}
+  - {slug: forensic, name: 법의학,              term: 2, prefix: 법의학,     drive_names: [법의학],                    exam_names: [법의학],              auto: false, daily: false}
   - {slug: cardio,   name: 순환기학,            term: 2, prefix: 순환,       drive_names: [순환기학, 순환기],         exam_names: [순환기학],            auto: false}
   - {slug: resp,     name: 호흡기학,            term: 2, prefix: 호흡,       drive_names: [호흡기학, 호흡기],         exam_names: [호흡기학],            auto: false}
   - {slug: repro,    name: 생식의학,            term: 2, prefix: 생식,       drive_names: [생식의학, 생식],           exam_names: [생식의학],            auto: false}
