@@ -17,6 +17,13 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');const slugs=await pg.$$eval('a.subj',a=>a.map(x=>x.getAttribute('href')));
  if(!(await pg.$('#loginbtn:not([hidden])')))errs.push('홈 로그인 버튼 없음');
  {const c=await clsClash(pg);if(c.length)errs.push('홈 클래스 충돌 '+c)}
+ /* 다크 모드: 머리글 맨 오른쪽(로그인 오른쪽) 버튼 → html[data-theme=dark], 새로고침·과목 페이지에서도 유지, 다시 누르면 라이트 */
+ {const r=await pg.evaluate(()=>{const t=document.getElementById('themebtn'),l=document.getElementById('loginbtn');return t&&l&&t.getBoundingClientRect().left>l.getBoundingClientRect().right&&document.documentElement.dataset.theme==='light'});
+  await pg.click('#themebtn');const d1=await pg.evaluate(()=>document.documentElement.dataset.theme);const bg=await pg.evaluate(()=>getComputedStyle(document.body).backgroundColor);
+  await pg.goto(`http://localhost:${port}/${slugs[0]}`);const d2=await pg.evaluate(()=>document.documentElement.dataset.theme);
+  const r2=await pg.evaluate(()=>{const t=document.getElementById('themebtn'),h=document.querySelector('.gh .home');return t&&h&&t.getBoundingClientRect().left>h.getBoundingClientRect().right});
+  await pg.click('#themebtn');const d3=await pg.evaluate(()=>document.documentElement.dataset.theme);await pg.goto(`http://localhost:${port}/`);await pg.waitForSelector('a.subj');
+  const ok=r&&r2&&d1==='dark'&&bg!=='rgb(255, 255, 255)'&&d2==='dark'&&d3==='light';console.log('다크 모드',ok?'OK':'실패',d1,bg,d2,d3);if(!ok)errs.push('다크 모드 전환 실패')}
  /* 마이노트 모아 보기·사이트 안내 페이지 */
  {const q=JSON.parse(fs.readFileSync(path.join(root,slugs[0],'qbank.json')));await pg.evaluate(([s,id])=>{localStorage.setItem(s+'_bm',JSON.stringify([id]))},[slugs[0].replace(/\/$/,''),q[0].id]);
   await pg.goto(`http://localhost:${port}/note.html`);const nq=await pg.waitForSelector('.nq',{timeout:8000}).catch(()=>null);console.log('마이노트 모아 보기',nq?'OK':'실패');if(!nq)errs.push('마이노트 모아 보기 실패');{const c=await clsClash(pg);if(c.length)errs.push('note.html 클래스 충돌 '+c)}

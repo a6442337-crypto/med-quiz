@@ -1,0 +1,13 @@
+/* 다크 모드(tools/build.py가 모든 페이지 <head>에 넣음). 라이트는 원래 값 그대로, 다크는 html[data-theme=dark]에서만 바꾼다.
+   src의 고정 색은 var(--cRRGGBB,#원래색)으로 적혀 있고, 다크에서만 아래 --cRRGGBB가 정의된다. 새 고정 색을 쓰면 같은 방식으로 적고 여기 값을 더한다. */
+html[data-theme=dark]{color-scheme:dark;--pri:#4D7FF5;--pri-ink:#9DBBFF;--pri-bg:#18233D;--pri-line:#34466E;--ink:#E6E8ED;--ink2:#D3D6DD;--sub:#B3B8C3;--mute:#8F95A1;--line:#2A2E37;--line2:#353A45;--soft:#1D2027;--bad:#FF8A5B;--bad-ink:#FF9C73;--badbg:#36211A;--warn:#F2B661;--warnbg:#33280F;--flag:#F5B544;--var:#B794F6;--varbg:#272036;--dark:#202740;--c0F1719:#2A3036;--c0F6B61:#7AEBDF;--c1748B8:#789CED;--c1953D4:#3D6FE6;--c1B2133:#232A3D;--c1E5EEB:#749BF1;--c1F6B43:#87DEB0;--c2A3149:#2C3550;--c2E9B63:#3BAF77;--c2F4A6D:#9DB6DA;--c2F7D5B:#8DD8B7;--c3B6FE0:#4170E0;--c4A4D55:#D0D2D6;--c5A7A66:#BCCEC2;--c5B6474:#BFC4CD;--c6B4100:#FBC26A;--c7A5B00:#FBD66A;--c8A5300:#FBC16A;--c8A8D96:#B4B6BB;--c9A4A00:#FBB06A;--cA3A7B0:#7E838D;--cB3261E:#E9827C;--cB42318:#EC8179;--cB43F00:#FB9D6A;--cB4691F:#E8B27D;--cB8BFD3:#858DA3;--cBFD0F7:#34466E;--cC2410C:#F49771;--cC2413B:#DD8C88;--cC4161C:#D23B40;--cC9CDD6:#4A4E57;--cC9CED8:#4A4D53;--cD3D7E0:#45484E;--cD92D20:#EA827B;--cE0A100:#D6A11F;--cE3E9F3:#1F2735;--cE6F4F1:#1F2D2A;--cE8590C:#E36A2C;--cE8F5EE:#1E2B24;--cEEF0F4:#2A2D34;--cEEF2F8:#1A1F27;--cEEF3FF:#111829;--cF08A55:#E8875A;--cF0F2F6:#22252B;--cF2C3B0:#62463B;--cF3E2A6:#675D3C;--cF3EEFF:#181129;--cF3F4F7:#1C1D21;--cF3F6FE:#111726;--cF5C451:#D6AA45;--cF5C8AE:#644939;--cF6F7F9:#1C1E23;--cF7FAFF:#0F1724;--cFAFCFF:#0E1622;--cFBFBFC:#1A1C21;--cFFF3EC:#2A1B12;--cFFF4DC:#352B16;--cFFF7DB:#352E17;--cFFF7E0:#322B15;--cFFF7E6:#2E2614;--cFFF8EC:#2A2112;--cFFFBE6:#2E2A14;--cFFFBEA:#2C2713;--cFFFFFF:#16181D}
+html[data-theme=dark] body{background:#16181D}
+html[data-theme=dark] img:not(.keep){filter:brightness(.92)}
+html[data-theme=dark] .sheet [style*="color:#1d1d1f"]{color:inherit!important}
+html[data-theme=dark] ::selection{background:#34507F}
+#themebtn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:34px;padding:0;border:1px solid var(--line2);border-radius:8px;background:var(--cFFFFFF,#fff);color:var(--sub);cursor:pointer;flex:none}
+#themebtn:hover{background:var(--soft)}#themebtn svg{width:17px;height:17px}#themebtn .sun{display:none}html[data-theme=dark] #themebtn .sun{display:block}html[data-theme=dark] #themebtn .moon{display:none}
+@media(max-width:600px){#themebtn{width:32px;height:30px}}
+.gh #themebtn{margin-left:8px}.gh .acct[hidden]+#themebtn{margin-left:auto}
+html[data-theme=dark] .hero .acts a:not(.g){background:#E6E8ED;color:#16181D}
+:where(html[data-theme=dark]) :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select){background-color:#1D2027;color:var(--ink)}

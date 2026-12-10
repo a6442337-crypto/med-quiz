@@ -1,0 +1,4 @@
+(function(){var d=document.documentElement,k='theme',m=matchMedia('(prefers-color-scheme: dark)');function g(){try{return localStorage.getItem(k)}catch(e){}}
+function a(t){t=t||g();d.dataset.theme=t==='dark'||t==='light'?t:(m.matches?'dark':'light');var b=document.getElementById('themebtn');if(b){var on=d.dataset.theme==='dark';b.setAttribute('aria-pressed',on);b.title=on?'라이트 모드로':'다크 모드로';b.setAttribute('aria-label',b.title)}}
+a();if(m.addEventListener)m.addEventListener('change',function(){a()});addEventListener('storage',function(e){if(e.key===k)a()});document.addEventListener('DOMContentLoaded',function(){a()});
+document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('#themebtn'))return;var t=d.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(k,t)}catch(x){}a(t)})})();
