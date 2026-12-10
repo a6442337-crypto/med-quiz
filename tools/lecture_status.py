@@ -40,6 +40,16 @@ def generic(title):
     return norm(title) in {norm(s['name']) for s in load_config()['subjects']}
 
 
+def title_fix():
+    """config/timetable_titles.json: 학습부 키(예: 의료정보학1) → 시간표 탭에 보일 강의명(사용자 요청 2026-12-10)"""
+    return {k: v for k, v in jload('config/timetable_titles.json', {}).items() if k != '_'}
+
+
+def tt_title(l):
+    fx = title_fix()
+    return next((fx[f"{k['prefix']}{k['num']}"] for k in l['keys'] if f"{k['prefix']}{k['num']}" in fx), l['title'])
+
+
 def tt_lectures(slug):
     """시간표에서 그 과목 강의: {번호: {title, prof, dates}} (같은 번호가 여러 칸이면 날짜를 모음)"""
     cfg = load_config(); s = subject(cfg, slug)
@@ -50,7 +60,7 @@ def tt_lectures(slug):
             continue
         for k in l['keys']:
             if k['prefix'] == s['prefix']:
-                e = out.setdefault(k['num'], {'title': l['title'], 'prof': l['prof'], 'dates': []})
+                e = out.setdefault(k['num'], {'title': tt_title(l), 'prof': l['prof'], 'dates': []})
                 e['dates'].append(l['date'])
     return out
 
@@ -151,7 +161,7 @@ def export_timetable():
     out = []
     for l in data.get('lectures', []):
         m = re.search(r'\(([^()]*?),\s*([A-Za-z][A-Za-z &/]*)\)', l.get('raw') or '')
-        e = {'d': l['date'], 'p': l['periods'], 't': l['title']}
+        e = {'d': l['date'], 'p': l['periods'], 't': tt_title(l)}
         if l.get('prof'): e['pf'] = l['prof']
         if m: e['dp'] = m.group(2).strip()
         if l['red']:
