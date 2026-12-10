@@ -7,6 +7,8 @@ const {execFileSync} = require('child_process');
 const R = path.resolve(__dirname, '..');
 const css = fs.readFileSync(path.join(R, 'src/summary.js'), 'utf8')
   .split('\n').filter(l => l.startsWith(':is(#smv,#zv)')).map(l => l.replace(/:is\(#smv,#zv\) /g, '')).join('\n');
+// 글자 사이 가운뎃점 뒤에 <wbr> (tools/build.py wrap_dots와 같은 규칙, 태그 안은 그대로)
+const wrapDots = f => f.split(/(<[^>]*>)/).map(p => p.startsWith('<') ? p : p.replace(/(?<=\S)·(?=\S)/g, '·<wbr>')).join('');
 (async () => {
   const [slug, ...names] = process.argv.slice(2);
   const sm = JSON.parse(fs.readFileSync(path.join(R, 'data', slug, 'summary.json'), 'utf8'));
@@ -15,7 +17,7 @@ const css = fs.readFileSync(path.join(R, 'src/summary.js'), 'utf8')
   const pg = await b.newPage({deviceScaleFactor: 3});
   for (const n of names) {
     const it = items.find(i => i.html === `summary/${n}.html`) || {title: n, src: ''};
-    const frag = fs.readFileSync(path.join(R, 'data', slug, 'summary', n + '.html'), 'utf8');
+    const frag = wrapDots(fs.readFileSync(path.join(R, 'data', slug, 'summary', n + '.html'), 'utf8'));
     const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${path.join(R, slug)}/"><style>
 :root{--mute:#667085;--ink:#1d2433;--line:#d8dce4}
 body{margin:0;font-family:'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',sans-serif;color:#1d2433;background:#fff}

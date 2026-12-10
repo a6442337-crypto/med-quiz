@@ -80,6 +80,12 @@ def pdf_name(meta):
     return f"{meta['name']}_기출문제집.pdf"
 
 
+def wrap_dots(frag):
+    """요약표 조각: 글자 사이 가운뎃점(약 이름 나열 등) 뒤에 <wbr>을 넣어 긴 영문 나열도 칸 안에서 줄바꿈되게 한다(태그 안은 건드리지 않음).
+    tools/summary_render.js의 wrapDots와 같은 규칙."""
+    return ''.join(p if p.startswith('<') else re.sub(r'(?<=\S)·(?=\S)', '·<wbr>', p) for p in re.split(r'(<[^>]*>)', frag))
+
+
 def merge_summary_pdfs(slug, meta, summary):
     """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로,
     교수님마다(표가 2개 이상일 때) <slug>/summary/prof-NN.pdf (NN: 파트 순서). 표가 1개면 그 표 PDF를 그대로 쓴다.
@@ -181,7 +187,7 @@ def build_subject(slug):
         # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다 (교수님별 items + 총정리 total)
         for it in [i for pr in summary.get('profs', []) for i in pr.get('items', [])] + summary.get('total', []):
             if it.get('html'):
-                it['body'] = (R / 'data' / slug / it['html']).read_text()
+                it['body'] = wrap_dots((R / 'data' / slug / it['html']).read_text())
         summary['merged'] = merge_summary_pdfs(slug, meta, summary)  # 표 PDF 합본(전체·교수님별) 받기 버튼
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary}, ensure_ascii=False)
         (R / slug / 'summary-data.json').write_text(sdata)

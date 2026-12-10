@@ -40,7 +40,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:13px;line-height:1.45}
 :is(#smv,#zv) .sheet table.w5{min-width:900px}
 :is(#smv,#zv) .sheet table.w4{min-width:640px}
-:is(#smv,#zv) .sheet th,:is(#smv,#zv) .sheet td{border:1px solid #c9ced8;padding:5px 7px;vertical-align:top;text-align:left}
+:is(#smv,#zv) .sheet th,:is(#smv,#zv) .sheet td{border:1px solid #c9ced8;padding:5px 7px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
 :is(#smv,#zv) .sheet th{background:#2f4a6d;color:#fff;font-weight:700;position:sticky;top:0}
 :is(#smv,#zv) .sheet tr:nth-child(even) td{background:#f6f7f9}
 :is(#smv,#zv) .sheet td.name{font-weight:700}
