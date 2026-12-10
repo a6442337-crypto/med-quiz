@@ -1,6 +1,13 @@
 발열 – 신성희 교수님 02번
 미생물과 발열 (2026/12/09)
 교수님 첨언은 pf)와 파란색 수업에서 언급하지 않거나 강의안에 표시하며 이러이러한게 있다고 넘어간 곳은 회색, 강조하시거나 여러 번 반복하신 부분은 26Pま로 표시하였습니다. 영어 강의안을 설명하며 읽으셨기 때문에, 조금이라도 언급한 부분은 검정색, 아예 언급하지 않은 부분은 회색 처리 했습니다. 또한 강의안에 파란색과 빨간색 강조 표시가 있었지만, 첨언과 색이 곂쳐 파란색 강조는 제외하고 빨간색 강조만 빨간색으로 표시하였습니다. 시험은 기종평, 국가고시 형태의 문제로 나온다고 하셨습니다. 교수님께서 형성평가용 객관식 10문제 정도를 사이버캠퍼스에 올려두셨고, 시험 문제는 그것을 변형해서 내신다 마지못해 말씀 하셨습니다. 하지만 신뢰 여부는 직접 결정하시는게 좋을 것 같습니다.
+<수정사항>
+전체적인 오탈자 수정 및 가독성 개선
+전체적인 내용 색 수정
+목차 전반적인 수정 (범주화)
+p.5 6 9 23 29 32 39 41 42 26P형성 추가
+p.20 38 26검안 추가
+p.36 Eicosanoid·prostaglandin 포함관계 수정
 기출문제 순서
 1. 신성희P 형성평가
 2. 2026 1Q 면역학 수합본
@@ -46,32 +53,32 @@ Part 5. Endogenous Pyrogens
 수업 전 멘트
 발열이 생기는 원인은 감염이 가장 많음 → 감염 위주로 우리 몸이 어떻게 반응해서 열을 나게 하는지, 임상보다는 기초학적인 측면을 강조해서 진행
 26초안) 발열이 나는 면역학적 기전을 중심으로 강의하셨고, 슬라이드가 꽤 많은데 다 배우지는 않고 요약해서 간단하게 진행하신다고 하셨습니다.
-Part. 0 Introduction
+Part. 0. Introduction
 1. Fever is a sophisticated defense mechanism
 - Fever is not passive overheating
 Fever는 단순한 passive한 overheating이 아님. 흔히 overheating 돼서 생기는 문제는 hyperthermia
 ex) 아주 더운 날씨에 노출, 그런 환경에서 운동을 많이 함 → 몸에서 열이 생김 → 그걸 발산시키지 못해서 생기는 문제가 hyperthermia
 - It is a regulated upward reset of the hypothalamic thermoregulatory set-point
-미생물에 감염됐을 때 그 감염을 억제하기 위한 목적으로 보일러(난방 시스템)로 얘기하면 설정 온도를 올려놓는 것 → 거기에 맞춰서 일련의 반응이 일어나는 것이 바로 Fever..
-Hypothalamus가 체온 조절의 중추. 평소에는 열이 안 나도록 억제되어 있는 상태
-외부 감염원 침입 -> cytokine, 여러 inflammatory mediator 생산 → 억제되어 있는 hypothalamus의 신경을 풀어버림 → 열 발생
+미생물에 감염됐을 때 그 감염을 억제하기 위한 목적으로 보일러 (난방 시스템)로 얘기하면 설정 온도를 올려놓는 것 → 거기에 맞춰서 일련의 반응이 일어나는 것이 바로 Fever
+Hypothalamus가 체온 조절의 중추. 평소에는 열이 안 나도록 억제되어 있는 상태.
+외부 감염원 침입 → cytokine, 여러 inflammatory mediator 생산 → 억제되어 있는 hypothalamus의 신경을 풀어버림 → 열 발생
 - D/Dx with hyperthermia (normal set-point)
 Why your body heats up
 - Inhibiting microbial growth 1차적인 목적: 미생물의 증식을 억제하기 위해서. 면역 반응의 일종
 - Boosting immunity 열을 약간 올림으로써 오히려 면역 반응이 더 좋아질 수 있음
-- Nutrient sequestration (Ex, Hepcidin)
+- Nutrient sequestration (Ex. Hepcidin)
 pf) 열(inflammation)이 생기면서 세균이 이용해야 하는 필수 영양분들을 세포 내에 가둬버리는 방법으로 미생물을 억제하는 메커니즘. 대표적인 예가 hepcidin
-26초안) 다음 장에 자세하게 설명되어있습니다.
-2. Regulation of Iron Traffic by Hepcidin: Nutritional Immunity (Sequestration)
+26초안) 다음 장에 자세하게 설명되어 있습니다.
+2. Regulation of Iron Traffic by Hepcidin: Nutritional Immunity (Sequestration) 26P형성
 Distribution and recycling of iron in the adult human body
 - Circulating iron is bound to transferrin (holo-Tf) and delivered to tissues (black arrows). Holo-Tf is primarily replenished by iron recycled from tissue macrophages (thick red arrow), but also by dietary iron absorbed by duodenal enterocytes (thin red arrow). Under conditions of iron deficiency, iron stored in hepatocytes can also be mobilized (thin red arrow)
 세포는 철을 필요로 한다. 대부분의 철은 RBC 내에 있고, 그다음 많이 저장된 장소가 간 RBC가 수명을 다하면 macrophage에 잡아먹힘 → RBC 내 철이 macrophage로 → macrophage가 철을 세포 밖으로 분비 → transferrin에 결합된 형태로 필요한 세포로 이동
 Inflammation (via IL-6) stimulates hepcidin production from the liver
-염증이 발생하면, cytokine이 형성된다. 대표적인 pro-inflammatory cytokine인 IL-6가 간에 작용 -> acute phase protein을 많이 만들어냄 (CRP 등..). 그중 하나가 hepcidin.
+염증이 발생하면, cytokine이 형성된다. 대표적인 pro-inflammatory cytokine인 IL-6가 간에 작용 -> acute phase protein을 많이 만들어냄 (CRP 등). 그 중 하나가 hepcidin.
 Hepcidin (liver-derived peptide hormone) inhibits iron efflux to the bloodstream by binding to the iron exporter ferroportin (FPN) on enterocytes, hepatocytes and splenic macrophages, and promoting its degradation (after internalization)
 염증이 있으면 간에서 hepcidin이 만들어진다.
-- 간에서 철이 세포 바깥으로 나오는 것(export)을 막음
-- 장세포에서 흡수된 철이 다시 아래쪽(혈액 쪽)으로 export되는 것도 막음
+- 간에서 철이 세포 바깥으로 나오는 것(export)을 막음.
+- 장세포에서 흡수된 철이 다시 아래쪽(혈액 쪽)으로 export 되는 것도 막음.
 - macrophage에서 철이 세포 외부로 분비되는 것도 막음
 - 결국 혈액 내 transferrin에 결합된 철이 부족한 상태
 결국 철이 부족하기 때문에 세균이 잘 자라지 못함.
@@ -80,7 +87,7 @@ pf) 세균이 필요한 영양분을 고갈시켜 증식을 막는 것 = nutriti
 세포 안에 철을 가둬버리는 형태라 sequestration이라고도 한다.
 hepcidin이 nutritional immunity의 가장 좋은 예
 * Chronic inflammation → Anemia
-3. Fever & Hyperthermia 26Pま
+3. Fever & Hyperthermia 26Pま26P형성
 26Pま Fever와 Hyperthermia 구별해야 됨. (앞에 내용 반복해서 강조하셨습니다.)
 - Fever: hypothalamus에서 set point가 올라가는 것.
 hypothalamus에 온도계나 숫자가 달려 있어서 그 숫자를 올린다는 뜻이 아니라, 세포 내 여러 물질들의 변화를 통해 set point를 높인다. Set point를 높여 놓으면 본인이 춥다고 느낌 → 일련의 반응이 나타나는 것이 Fever.
@@ -92,14 +99,14 @@ ex) 마라톤 경기 → 엄청난 양의 열 발생 → 제대로 발산시키�
 식혀주는 것이 중요
 4. How Hypothalamus Controls Heat vs. Cold
 The biological ‘Thermostat (자동온도조절기)’
-결론부터 말하지면, hypothalamus가 체온 조절 중추이고, 몸에서 biological thermostat 역할을 한다.
+결론부터 말하자면, hypothalamus가 체온 조절 중추이고, 몸에서 biological thermostat 역할을 한다.
 - Exogenous pyrogens
 세균 감염, 곰팡이 감염, 바이러스 감염
 몸에서 비정상적인 상황 발생 → 이것도 exogenous pyrogen
 - Signal to the brain via cytokines (endogenous pyrogens)
 Exogenous pyrogen이 들어오면 면역계가 반응. 가장 중요한 것이 cytokine을 만드는 것
 (중요한 cytokine, 부가적인 역할을 하는 cytokine도 있음)
-이러한 cytokine이 endogenous pyrogen이다. 외부 자극에 의해 우리 몸에서 만들어지는 물질이기 때문
+이러한 cytokine이 endogenous pyrogen이다. 외부 자극에 의해 우리 몸에서 만들어지는 물질이기 때문.
 Cytokine이 blood를 타고 뇌 쪽으로 간다. Cytokine은 커다란 단백이라 직접 BBB를 통과하지 못해, 다른 물질로 변환된다.
 - Prostaglandin E2 (PGE2) from endothelium in brain 26Pま
 뇌의 혈관 내피 세포를 자극해서 PGE2가 만들어지게 한다.
@@ -133,7 +140,8 @@ FUO: Infections (20~40%), AIDs (20~30%), Malignancies (15~25%), Others (10~20%)
 Fever는 면역 반응의 일종 → 외부에서 이물질이 들어왔을 때 1차적으로 외부 물질인지 자기 몸의 일부인지 구별하는 것이 첫 번째로 이루어지는 현상. 면역학에서 가장 기본이 되는 개념
 Pattern-recognition receptors (PRRs) recognize
 PRRs: self와 nonself를 discrimination 하는 수용체.
-T cell receptor, B cell receptor 같은 면역 세포 수용체와는 전혀 다름 외부 물질의 패턴(분자 구조)을 봐서 유사한 물질들을 한꺼번에 인식할 수 있음.
+T cell receptor, B cell receptor 같은 면역 세포 수용체와는 전혀 다름 .
+외부 물질의 패턴(분자 구조)을 봐서 유사한 물질들을 한꺼번에 인식할 수 있음.
 -Pathogen-associated molecular patterns (PAMPs or MAMPs: exogenous microbial molecules)
 PRR에 의해 인식되는 분자 구조 = PAMPs. Pathogen이 아니어도 몸에 들어올 수 있어 microbial을 써서 MAMPs라고도 한다.
 -Damage-associated molecular patterns (DAMPs: Alarmins: Danger signals: self-molecules from damaged host cells)
@@ -150,11 +158,11 @@ Serum 내에 돌아다니는 receptor (대부분 단백질)
 -Cytoplasmic signaling receptors, such as NOD, NLRs
 바이러스는 cytoplasm 내로 들어와서 핵산을 내보내 문제를 일으킴 → 그래서 cytoplasm에도 receptor가 있다.
 7. Superantigens
-1) Exceptions: Superantigens
+1) Exceptions: Superantigens 26P형성
 - 대부분은 PRRs를 통해 인식돼서 열이 나는데, 예외가 있음. exogenous pyrogen 중에 superantigen 같은 물질
 - 원래는 APC가 균을 잡아먹어서 잘게 쪼갠 다음 MHC에 얹어서 T cell한테 항원을 전달해야 한다.
 - Superantigen은 TCR과 MHC 분자의 바깥쪽에 교차 결합해버림.
-(MHC에 어떤 항원이 얹혀져 있든 상관X; 바깥쪽에 결합했기 때문에)
+(MHC에 어떤 항원이 얹혀져 있든 상관 X; 바깥쪽에 결합했기 때문에)
 - 항원이 잘게 쪼개지지도 않음 → Ag processing 과정을 거치지 않고 intact한 상태로 바로 작용
 - Nonspecific하게, 특정 T cell만이 아니라 massive한 T cell activation → T cell의 거의 5~25%가량을 동시에 활성화 (정상 상황이라면 특정 T cell만 활성화)
 T cell 활성화 → cytokine storm
@@ -170,18 +178,19 @@ Part 1: Innate Sensor Cells
 innate 항원이 들어온 후 반응해서 나타나는 게 아니라 몸이 원래 갖고 있는 세포. 그 세포가 외부에서 들어온 이물질들을 self-nonself discrimination에서 구별한다. 이에 관여하는 세포들을 쭉 볼 것
 1. Professional myeloid sentinel cells: mainly resident phagocytic cells
 Fever 관점에서 보면 26Pま macrophage가 가장 중요. Dendritic cell, mast cell, neutrophil도 있다.
-- Macrophage: 이미 조직 속에 쫙 퍼져 있음 (MPS;온 몸에 퍼져있다.) → 최전선에서 외부 물질을 인식하고 염증을 초래하는 세포.
+- Macrophage: 이미 조직 속에 쫙 퍼져 있음. (온몸에 퍼져있다)
+→ 최전선에서 외부 물질을 인식하고 염증을 초래하는 세포.
 - Dendritic cell: macrophage와 비슷하지만 항원 전달 기능이 아주 뛰어난 세포.
 - Mast cell: 마찬가지로 피부 등의 submucosal tissue에 쫙 퍼져 있음.
 - Neutrophil: 염증 반응이 진행돼서 macrophage가 activation 되면 나중에 neutrophil을 불러옴.
 2. Innate lymphoid sensor cells
-- Innate lymphoid cell (ILC): 1, 2, 3으로 나누는데 기능이 ILC1은 Th1, ILC2는 Th2, ILC3는 Th17 세포를 닮음. pf) Th1, 2, 17이 무슨 역할을 하는지는 따로 공부해보세요
+- Innate lymphoid cell (ILC): 1, 2, 3으로 나누는데 기능이 ILC1은 Th1, ILC2는 Th2, ILC3는 Th17 세포를 닮음. pf) Th1, 2, 17이 무슨 역할을 하는지는 따로 공부해봐라.
 - NK cell: 기능이 cytotoxic T cell과 유사(서로 counterpart).
 cf) CTL은 adaptive immunity에 의해 활성화되는 세포, NK cell은 innate immunity에 주로 관여
 - 이런 세포들도 조직 속에 이미 분포되어 있고, 외부 물질을 foreign으로 인식해서 반응.
 3. Barrier & structural sensor cells
-- 장 상피 세포, 피부 세포, 혈관 내피 세포, stromal cell 같은 세포들도 외부 이물질이 들어왔을 때 아무 역할을 안 하는 건 아님 → 면역 반응을 시작하게 만드는 여러 물질들을 내고(IL-33, TSLP, CXCL3 밑줄만 치셨습니다.) innate receptor도 갖고 있음 (조금 있다가 배움)
-- 이런 다양한 세포가 있어서 외부 미생물이 들어왔을 때 non-self로 인식해서 면역 반응을 일으키게 됨
+- 장 상피 세포, 피부 세포, 혈관 내피 세포, stromal cell 같은 세포들도 외부 이물질이 들어왔을 때 아무 역할을 안 하는 건 아님 → 면역 반응을 시작하게 만드는 여러 물질들을 내고(IL-33, TSLP, CXCL8), innate receptor도 갖고 있음.
+- 이런 다양한 세포가 있어서 외부 미생물이 들어왔을 때 non-self로 인식해서 면역 반응을 일으키게 됨.
 4. Macrophages & APCs
 * “Macrophages” in the submucosal tissues are the first cells to encounter most pathogens, but they are soon reinforced by the recruitment of large number of neutrophils to sites of infection
 그중 fever 관점에서 가장 중요한 것이 macrophage 26Pま이다. 이미 온몸에 퍼져 있음 = resident macrophage (신체 곳곳에 박혀 있어서 최전선에서 가장 먼저 pathogen을 만나는 세포)
@@ -198,7 +207,7 @@ Intracellular infections, Ag-processing, Ag-presentation to CD8 T cells via MHC 
 5. Integrated Three Effector Mechanisms
 TSLP (Thymic stromal lymphopoietin: alarmin: IL-7 like): Produced by epithelial cells (skin, lung, gut)
 - 면역 반응은 innate immunity와 adaptive immunity가 합쳐져서 나타난다.
-pf) 배울 때는 따로 나눠서 배우지만 실제 몸 안에서는 integration 돼서 세 가지 반응으로 흔히 나눔
+pf) 배울 때는 따로 나눠서 배우지만 실제 몸 안에서는 integration 돼서 세 가지 반응으로 흔히 나눔.
 - Type 1: macrophage가 주로 effector 세포 → 균을 제거
 - Type 2: 알러지를 일으키거나 기생충 감염이 있을 때 주로 활성화되는 모듈
 Mast cell, basophil, eosinophil이 effector
@@ -207,11 +216,11 @@ Part 2: Phagocytosis and Intracellular Killing (Respiratory Burst)
 26초안) 지금부터는 macrophage로 한정해서 생각하라고 하셨습니다.
 1. Phagocytosis
 Receptor-mediated phagocytosis:
-- Macrophage가 균을 만나면 잡아먹고 세포 내에서 죽임. 죽이는 과정 중에 respiratory burst라는 현상이 있음
-- Phagocytosis는 대부분 receptor-mediated phagocytosis → macrophage가 균을 잡아먹을 때는 수용체(phagocytic receptor)를 통해서 잡아먹음
+- Macrophage가 균을 만나면 잡아먹고 세포 내에서 죽임. 죽이는 과정 중에 respiratory burst라는 현상이 있음.
+- Phagocytosis는 대부분 receptor-mediated phagocytosis → macrophage가 균을 잡아먹을 때는 수용체(phagocytic receptor)를 통해서 잡아먹음.
 “Phagocytic receptors” interact with microbial surface
 : Phagosomes → Phagolysosomes → Acidification
-Phagocytic receptor를 통해 균을 잡아먹으면 phagosome이 돼서 안으로 들어가고 lysosome과 결합. 그다음 이 phagolysosome은 반드시 acidification이 돼야 함 -> 그래야 균을 죽이고 활성화된 enzyme에 의해 균의 산물들을 잘게 쪼갬
+Phagocytic receptor를 통해 균을 잡아먹으면 phagosome이 돼서 안으로 들어가고 lysosome과 결합. 그다음 이 phagolysosome은 반드시 acidification이 돼야 함 -> 그래야 균을 죽이고 활성화된 enzyme에 의해 균의 산물들을 잘게 쪼갬.
 : Killing mechanisms
 Antimicrobial peptides and enzymes
 Highly reactive superoxide and nitric oxide radicals
@@ -228,13 +237,12 @@ DC는 균을 잡아먹는 phagocyte이기도 하지만, acidification이 덜 돼
 Phagocytosis는 receptor-mediated endocytosis와는 좀 다르다.
 - Phagocytosis: actin rearrangement를 통해 membrane을 바깥쪽으로 만들어냄 → pathogen을 끌고 들어온다. pseudopod가 형성되는 것이 특징
 - Receptor-mediated endocytosis: 반대로 세포막이 안쪽으로 말려 들어간다. pinocytosis나 receptor-mediated endocytosis는 세포가 필요한 영양분을 흡수하기 위한 목적 (외부 물질도 같이 들어갈 수는 있음)
-- Phagocytosis: phagocytic receptor를 통해 들어가서 phagolysosome 형성. 반드시 acidification 되어야함.
-오른쪽 그림 참고
+- Phagocytosis: phagocytic receptor를 통해 들어가서 phagolysosome 형성. 반드시 acidification되어야함. (오른쪽 그림 참고)
 - Phagolysosome이 만들어지면 기본적으로 충족돼야 하는 것이 26Pまacidification. pH가 3.5~4.0 정도 되면 대부분의 미생물들은 못 자란다.
 - 그것만으로도 못 자라지만, 못 자란 상태로 가만히 두면 안 되고 세균을 분해시켜야 함(깨뜨려야 함) → 이런 물질들을 낸다 (표 노란색 부분 동그라미만 치셨습니다.)
 26초안) 표의 물질들을 배우려고 하는 건 아니라고 하셨습니다.
 2. Phagocytic Receptors
-Fever가 면역 반응의 일종이기 때문에 면역 반응을 입체적으로 이해하면서 Fever가 나는 쪽으로 좁혀 갈 것
+Fever가 면역 반응의 일종이기 때문에 면역 반응을 입체적으로 이해하면서 Fever가 나는 쪽으로 좁혀 갈 것.
 “Phagocytic Receptors”
 C-type lectin-like family
 Dectin-1 recognizes glucans
@@ -250,7 +258,7 @@ Complement receptors (CRs) and Fc receptors (FcRs): opsonization
 Macrophage가 가진 대표적인 phagocytic receptor: Complement receptor와 immunoglobulin의 Fc에 binding할 수 있는 receptor. 가장 잘 알려진 phagocytic receptor
 Complement 특히 C3b, IgG가 대표적인 opsonin으로 작용 → phagocytosis 촉진
 가장 잘 알려진 Phagocytic receptor.
-- Opsonin 정리. 대표적인 것은 antibody(IgG), complement에 의한 opsonization
+- Opsonin 정리. 대표적인 것은 antibody(IgG), complement에 의한 opsonization.
 - Acute phase protein 중 CRP도 역시 opsonin이 될 수 있음. CRP 잊어버리면 안 된다. 중요 26Pま
 → 이런 opsonin들이 만들어진다는 것은 결국 phagocytosis를 더 쉽게 도와주기 위한 목적
 3. G Protein-coupled Receptors (GPCRs)
@@ -259,21 +267,22 @@ as well as phagocytic receptors (fMLF receptor)
 → Stimulates antimicrobial killing
 G protein이 coupled된 receptor(GPCR): phagocytosis를 촉진하는 재미있는 receptor →
 GPCR은 몸에서 주로 chemokine의 수용체로 작용. membrane을 특이하게 일곱 바퀴 돔. 세포 안쪽에 G protein이 달려 있음
-G protein이 세포 내부로 시그널을 전달. Gi가 있을 수도, Gs가 있을 수도, 둘 다 가지고 있는 것도 있음
+G protein이 세포 내부로 signal을 전달. Gi 또는 Gs가 있을 수도, 둘 다 가지고 있는 것도 있음.
 Ex) “fMet-Leu-Phe (fMLF) receptors”
 -Expressed on neutrophils, monocytes and macrophages
 -fMet is present in prokaryotes or mitochondria, but not in eukaryotes
 -Act as PAMPs or DAMPs
 -Strong affinity for fMet-Leu-Phe peptides (Formyl peptides)
 GPCR은 chemokine receptor일 뿐만 아니라 미생물의 fMet-Leu-Phe도 인식.
-cf) 세균이 단백을 만들 때 첫 번째 아미노산이 f-methionine사람은 그냥 methionine
+cf) 세균이 단백을 만들 때 첫 번째 아미노산이 f-methionine 사람은 그냥 methionine.
 fMet은 prokaryote에 존재하는 게 일반적이다. 즉, 사람 단백과 다르다는 얘기
-→ 세균이 만든 단백을 인식하는 phagocytic receptor이기도 한다.
+→ 세균이 만든 단백을 인식하는 phagocytic receptor이기도 하다.
 Mitochondria DNA에서 단백질이 만들어질 때도 fMet이 앞에 달림
 -> 세포가 손상을 입어서 mitochondria가 깨지면 fMet이 cytoplasm이나 세포 바깥으로 나와서 이 ㄱreceptor에 결합해 phagocytosis 촉진 가능
-pf) 백혈구가 활성화되려면 chemokine이 백혈구를 불러와야 한다. 반면에 세균성 물질들도 동일한 receptor에 결합해서 phagocytosis를 촉진 → GPCR이 두 가지 역할을 다 하고 있음
+pf) 백혈구가 활성화되려면 chemokine이 백혈구를 불러와야 한다. 반면에 세균성 물질들도 동일한 receptor에 결합해서 phagocytosis를 촉진 → GPCR이 두 가지 역할을 다 하고 있음.
 4. Respiratory Burst by NADPH Oxidase
-일단 phagocytic receptor를 통해 잡아먹으면 그것들을 잘게 쪼개야 함: respiratory burst. 여러 효소도 작용하지만 ROS(활성산소)가 그런 물질들을 깨뜨리는 역할을 많이 한다.
+일단 phagocytic receptor를 통해 잡아먹으면 그것들을 잘게 쪼개야 함: respiratory burst.
+여러 효소도 작용하지만 ROS (활성산소)가 그런 물질들을 깨뜨리는 역할을 많이 한다.
 Localized in the plasma membrane of resting phagocytes
 -Inactive form because it is not fully assembled
 (membrane components: Cytochrome b558 complex: GP91 and P22)
@@ -294,7 +303,7 @@ Respiratory burst를 초래하는 첫 번째 효소가 NADPH oxidase. 26Pま
 세포 membrane에 있는 NADPH oxidase는 2개 subunit으로만 돼 있음 → inactive form
 phagolysosome에 있는 NADPH oxidase는 5~6개 subunit → 이렇게 돼야만 비로소 활성형. cytoplasm 내에 있던 subunit들이 와서 달라붙음.
 * MPO (myeloperoxidase) is present only in neutrophils 26Pま
-- 네모박스: gp91, p22(membrane form)과 cytoplasmic form(RAC, p67 ....)이 결합해서 NADPH oxidase가 된다. NADPH oxidase니까 이름 그대로 NADPH를 NADP+로 바꾸면서 전자 하나를 phagosome 안으로 집어넣는 것이 이 효소의 역할
+- 네모박스: gp91, p22(membrane form)과 cytoplasmic form(RAC, p67 ....)이 결합해서 NADPH oxidase가 된다. NADPH oxidase니까 이름 그대로 NADPH를 NADP+로 바꾸면서 전자 하나를 phagosome 안으로 집어넣는 것이 이 효소의 역할.
 - phagolysosome 안에 있던 산소가 전자를 받으면 superoxide anion. NADPH oxidase에서 superoxide anion이 만들어짐
 - superoxide anion도 toxic → SOD(superoxide dismutase)에서 과산화수소(H2O2)로 바뀜. 이것도 활성산소, 역시 toxic
 - 백혈구에서는 H2O2가 catalase에서 물과 O2로 바뀌어버리는 게 아니라 MPO(myeloperoxidase)에 의해 Cl-를 데려와서 hypochlorite(OCl-)를 만듦
@@ -303,6 +312,12 @@ cf) hypochlorite = 염소 소독에 쓰이는 차아염소산나트륨. 실생�
 >>> 그림에서 빨갛게 된 것들은 다 독성이 있는 활성산소
 - 효소 세 가지 알아야 함: NADPH oxidase에서 시작 → SOD → MPO 26Pま이건 알아야겠죠
 cf) neutrophil이 macrophage보다 훨씬 뛰어난 제거 능력을 갖는 이유: MPO 같은 효소는 중성 백혈구에만 있다. macrophage에는 없다.
+26검안) 효소 3가지 요약 정리 26P형성
+1. NADPH oxidase: NADPH → NADP+로 바꾸면서 전자를 phagosome 내 산소로 넘김 → superoxide anion(O2-).
+2. SOD: superoxide anion → 과산화수소(H2O2).
+3. MPO: H2O2에 Cl-를 붙임 → hypochlorite(OCl-). 호중구에만 있고 macrophage에는 없음.
+cf) 곁가지: H2O2 + 철 → hydroxyl radical(·OH).
+cf) 백혈구에서는 H2O2가 catalase로 물 + O2가 되는 쪽이 아니라 MPO 쪽으로 감.
 Part 3: Innate Sensors: PRRs
 Four groups
 -Free receptors in the serum, such as MBL, CRP, ficolins and histatins
@@ -312,7 +327,7 @@ Four groups
 -Cytoplasmic signaling receptors, such as NOD, NLRs
 잡아먹어서 잘게 부숨. 세균 몸통을 그대로 인식할 수는 없으니까 peptidoglycan도 분해하고 lipid도 분해하고 DNA도 잘게 쪼개 놔야 그다음 innate sensor가 인식 (바이러스도 마찬가지)
 이 센서가 PRRs. 앞에서 이미 배웠음
-26초안) 앞에서 배운 내용이 Membrane-bound phagocytic receptors, such as CRs and FcRs
+26초안) 앞에서 배운 내용이 Membrane-bound phagocytic receptors, such as CRs and FcRs 내용이라 넘어가셨습니다.
 1. Free PRRs in the Serum
 * GlcNAc (N-acetylglucosamine): Peptidoglycans, teichoic acids, LPS cores, chitins (fungus and helminths)
 - Serum 속에 돌아다니면서 외부 pathogen을 인식해 면역계를 활성화시키는 물질의 대표가 MBL (mannose binding lectin)
@@ -322,10 +337,10 @@ CRP, MBL 두 가지가 하는 일은 결국 complement activation (보체 활성
 보체 활성화 경로에서 중요한 것: C5a, C3b. 이 두 가지는 잊어버리면 안 된다. 26Pま
 - C3b: 대표적인 opsonin으로 작용
 - C5a: 그 자체가 chemokine → 백혈구를 불러온다. GPCR에 결합
-Free receptor는 MBL, CRP 두 종류만 기억. 나머지는 MBL과 비슷
+Free receptor는 MBL, CRP 두 종류만 기억. 나머지는 MBL과 비슷 26Pま
 26초안) 나머지는 다 넘어가셨습니다.
 2. Membrane & Endosomal Sensors: TLRs
-Toll-like Receptors (TLRs)
+1) Toll-like Receptors (TLRs)
 -Sensors for microbes
 -Relatively limited specificity compared with Ag receptors (BCRs or TCRs)
 -Multiple “leucine-rich repeats (LRRs)’ in extracellular region
@@ -343,26 +358,28 @@ pf) 중요한 그림. 그림 외워버리세요 26Pま
 → TLR5: flagellin
 → TLR4: LPS (가장 유명)
 → endosome 내 TLR3, 7, 8, 9: 전부 RNA 또는 CpG DNA
-센서가 이렇게 다양해야 하는 이유 → 몸 안에 들어오는 미생물이 그만큼 다양하니까 다양한 센서가 있어야 걸러낼 수 있음
-Activation of TLR-4 by Bacterial LPS
+센서가 이렇게 다양해야 하는 이유 → 몸 안에 들어오는 미생물이 그만큼 다양하니까 다양한 센서가 있어야 걸러낼 수 있음.
+2) Activation of TLR-4 by Bacterial LPS 26P형성
 LPS-binding proteins
 →CD14 (a phagocytic receptor and an accessory receptor for TLR-4)
 → MD-2 and TLR-4 complex
 가장 유명한 TLR4가 어떻게 작용하는지에 관한 그림.
-- LPS가 세균 몸에서 떨어져 나와서 blood 내를 돌아다님 → LPS binding protein이 가서 결합 → CD14로 LPS 전달 → CD14가 다시 TLR4 쪽으로 전달
-→ 세포 안쪽으로 시그널 → 어떤 경우는 cytokine을 만드는 쪽, 어떤 경우는 interferon을 만드는 쪽
+- LPS가 세균 몸에서 떨어져 나와서 blood 내를 돌아다님 → LPS binding protein이 가서 결합
+→ CD14로 LPS 전달 → CD14가 다시 TLR4 쪽으로 전달 → 세포 안쪽으로 시그널
+→ 어떤 경우는 cytokine을 만드는 쪽, 어떤 경우는 interferon을 만드는 쪽
 - macrophage가 LPS를 통해 이런 cytokine들을 만들기 때문에 오늘 배우는 fever가 나타나는 것.
 interferon도 역시 fever를 일으키는 pyrogen.
-TLR Signaling
+3) TLR Signaling
 * Signal transduction:
 Receptors (sensors: TIR domains) → Adaptors → Enzymes → Transcription factors
 - ligand가 결합. TLR은 말발굽 모양으로 꼭 dimer가 돼야 한다.
 - 세포 안쪽에 TIR이라는 domain → TIR domain을 통해 adaptor molecule들을 불러옴 → 각종 효소들이 연결됨 → 그 enzyme에 의해 transcription factor가 activation
 - Adaptor molecule은 대부분 MyD88을 씀. receptor에 따라 adaptor가 좀 다양하다.
-오른쪽 표: Adaptor molecule 표시. 대부분 MyD88 사용. (TLR-4의 Adaptor에 동그라미 표시 하셨습니다.)
+오른쪽 표: Adaptor molecule 표시. 대부분 MyD88 사용.
+(TLR-4의 Adaptor에 동그라미 표시 하셨습니다.)
 NF-κB도 원래는 inactive form으로 존재 → 효소에 의해 IκB 부분이 깨지면 비로소 activation → 핵 내로 이동 → 유전자 발현 → cytokine 생산
 26초안) 자세한 시그널링은 지금은 면역학이 아니라 소용없다고 하셨습니다.
-TLRs activation induce the expression of inflammatory cytokines and type I interferons
+4) TLRs activation induce the expression of inflammatory cytokines and type I interferons
 NF-kB (Nuclear Factor kappa-light-chain-enhancer of activated B cells)
 IκB (Inhibitor of NF-κB)
 AP-1 (activator protein 1)
@@ -370,20 +387,19 @@ AP-1 (activator protein 1)
 IRF (Interferon regulatory factor)
 -IRF3 and IRF7 are particularly important for inducing type I IFNs
 TLR이 activation 되면 이런 transcription factor들이 activation. NF-κB, AP-1은 cytokine을 만드는 유전자를 발현시키는 transcription factor, IRF는 이름에서 알 수 있듯 interferon을 1차적으로 만드는 transcription factor
-Key Cytokines and Mediators Induced by NF-κB
+5) Key Cytokines and Mediators Induced by NF-κB
 NF-κB가 activation 되면 대표적인 pro-inflammatory cytokine이 만들어진다.
 TNF-α, IL-1β, IL-6 26Pま이 세 가지는 잊어버리면 안 됨. macrophage가 생산하는 대표적인 cytokine이고 pro-inflammatory cytokine 26Pま
 순서대로 외우기: TNF-α가 제일 먼저 작용 -> IL-1β → IL-6 26Pま
-다른 chemokine도 만들어내서 백혈구도 불러오고 다른 세포들도 불러옴
-Key Cytokines and Mediators Induced by AP-1
-pf) AP-1도 마찬가지로 중요한 cytokine들을 만들어냄
-Key Cytokines and Mediators Induced by IRFs
+다른 chemokine도 만들어내서 백혈구도 불러오고 다른 세포들도 불러옴.
+6) Key Cytokines and Mediators Induced by AP-1
+pf) AP-1도 마찬가지로 중요한 cytokine들을 만들어 냄.
+7) Key Cytokines and Mediators Induced by IRFs
 pf) IRF는 1차적인 목적이 interferon을 만드는 transcription factor. interferon 중에서는 IFN-β가 주요 역할을 하고 α는 도와주는 역할. IFN-γ는 전혀 다른 역할을 하는 cytokine
 26초안) 나머지는 다 넘어가셨습니다.
 3. Cytosolic Bacterial & Damage Sensors: NLRs, Inflammasome
+1) Cytosolic Bacterial & Damage Sensors (1): NOD-like Receptors (NLRs)
 pf) 지금까지는 cell membrane이나 endosomal membrane에 있는 TLR. 센서는 이것만 있는 게 아니라 cytoplasm에 있는 센서도 있다.
-Cytosolic Bacterial & Damage Sensors (1)
-NOD-like Receptors (NLRs)
 -Intracellular sensors of bacterial infection and cellular damage, esp. in epithelial cells
 * LRR (leucine-rich repeat): ligand-binding
 * IE-DAP (γ-glutamyl diaminopimelic acid): a breakdown product of PG of G (-) bacteria
@@ -395,10 +411,9 @@ CARD (caspase recruitment domain): structurally related to the TIR death domain 
 말발굽 모양으로 생긴 것이 ligand와 결합하는 부위. 밑쪽은 다른 protein들을 불러오는 domain
 cytoplasm 내 NLR이 인식하는 것: iE-DAP(peptidoglycan이 깨지면 나오는 펩타이드) → 인식해서 일련의 과정 -> NF-κB activation
 26초안) CARD domain 등 분자 구조는 생략하셨습니다.
-Cytokines and Mediators Induced by NLRs
+2) Cytokines and Mediators Induced by NLRs
 NLR을 통해 만들어지는 cytokine도 inflammatory cytokine, chemokine 등 비슷한 것들이 나온다.
-Cytosolic Bacterial & Damage Sensors (2)
-NLRP3 (A NLR)
+3) Cytosolic Bacterial & Damage Sensors (2): NLRP3 (A NLR)
 -React to infection or cellular damage through an inflammasome
 cytoplasm 내 두 번째. NLR 중 하나로 분류되기도 함. NLRP3가 가장 잘 알려져 있다.
 유명한 이유 → inflammasome(염증소체)을 만들어서 염증 반응을 촉진하기 때문.
@@ -419,7 +434,7 @@ inflammasome 잊어버리면 안 된다. 26Pま
 -Production of proinflammatory cytokines
 - leads to cell death (pyroptosis)
 * P2X7: purinergic receptor
-Inflammasome
+4) Inflammasome
 “염증소체”
 -Sensor: NLRP3
 -Adaptor: ASC (PYCARD)
@@ -435,24 +450,26 @@ Inflammasome
 : Central adaptor in the assembly of inflammasome
 -Pyrin domain
 -CARD domain
-왼쪽위: 실제 전자현미경 사진. NLRP라는 protein이 있고 중간에 adaptor molecule, adaptor molecule 끝에 caspase-1이 붙어 있음 -> 사진 처럼 거대한 단백이 세포 안에서 만들어짐
+왼쪽 위: 실제 전자현미경 사진. NLRP라는 protein이 있고 중간에 adaptor molecule, adaptor molecule 끝에 caspase-1이 붙어 있음 -> 사진처럼 거대한 단백이 세포 안에서 만들어짐.
 cf) apoptosis를 유발하는 caspase는 주로 caspase-3. caspase-1은 inflammatory caspase
-NLRP3 Inflammasome (2-Signal Activation)
-- LPS가 들어와서 NF-κB -> NLRP3 protein, IL-1 전구체, IL-18 전구체가 만들어짐(벽돌을 만들어 놓는 것.)
+5) NLRP3 Inflammasome (2-Signal Activation) 26P형성
+- LPS가 들어와서 NF-κB -> NLRP3 protein, IL-1β 전구체, IL-18 전구체가 만들어짐
+(벽돌을 만들어 놓는 것.)
 → 그다음 2차 시그널이 들어오면 (대표적인 것이 K+이 빠져나가는 것, 또는 lysosome 손상, mitochondria 손상; 그림 초록색) -> 벽돌(그림 파란색)들이 뭉쳐서 inflammasome(그림 빨간색)
 → caspase-1에 의해 cytokine들이 만들어져서 나온다.
-- 두 번째로 gasdermin D라는 단백이 분해 → 분해 산물에 의해 세포에 구멍이 뚫림 -> 결국 세포가 죽음 = 염증성 세포 죽음
-Cell Death
-- Apoptosis: 염증을 일으키지 않는 상태로 세포만 조용히 죽음
-- Pyroptosis: inflammasome이 만들어져서 gasdermin을 통해 세포에 구멍이 뚫려서 죽음
+- 두 번째로 gasdermin D라는 단백이 분해 → 분해 산물에 의해 세포에 구멍이 뚫림 -> 결국 세포가 죽음 = 염증성 세포 죽음.
+6) Cell Death
+- Apoptosis: 염증을 일으키지 않는 상태로 세포만 조용히 죽음.
+- Pyroptosis: inflammasome이 만들어져서 gasdermin을 통해 세포에 구멍이 뚫려서 죽음.
 - 세 번째 타입은 necrosis(아래 초록색)
-pyroptosis, necrosis 두 가지는 염증성 세포 죽음: 그냥 죽는 게 아니라 폭발적으로 염증을 유발하면서 죽는다는 말
-=> cytokine 생산 + 죽으면서 세포 내부 물질(DNA, 핵 내 단백질 등)이 다 빠져나옴 → 그것이 DAMP 시그널이 돼서 또 염증 유발 = inflammatory cell death
-Cytokines and Mediators Induced by NLRP3 (Inflammasome)
+pyroptosis, necrosis 두 가지는 염증성 세포 죽음: 그냥 죽는 게 아니라 폭발적으로 염증을 유발하면서 죽는다는 말.
+=> cytokine 생산 + 죽으면서 세포 내부 물질(DNA, 핵 내 단백질 등)이 다 빠져 나옴.
+→ 그것이 DAMP 시그널이 돼서 또 염증 유발 = inflammatory cell death
+7) Cytokines and Mediators Induced by NLRP3 (Inflammasome)
 - NLRP3에 의해 inflammasome이 만들어져서 형성되는 대표적인 cytokine은 IL-1β와 IL-18. 잊지 마세요. pf) 특이하게 18.. 26Pま
-- Gasdermin D가 세포막에 구멍을 뚫어서 pyroptosis를 유발하는 것이 특징
+- Gasdermin D가 세포막에 구멍을 뚫어서 pyroptosis를 유발하는 것이 특징.
 4. Cytosolic Viral & Nucleic Acid Sensors: RLRs, cGAS-STING
-Cytosolic Viral & Nucleic Acid Sensors (1)
+1) Cytosolic Viral & Nucleic Acid Sensors (1): RLRs
 RIG-1-like receptors (RLRs)
 * RLR family
 -RIG-1 (retinoic acid inducible gene) senses cytoplasmic viral ssRNA
@@ -477,17 +494,18 @@ pf) TLR3, 7, 9는 endosome 내에 있는 TLR. 바이러스 핵산을 인식하�
 Sensor: RIG-1 or MDA-5
 Adaptor: MAVS (mitochondrial antiviral signaling protein) with the CARD domain
 RIG나 MDA가 바이러스 RNA(2번째 사진 분홍색)와 결합 → 일련의 과정(3번째 그림)에 의해 NF-κB가 activation 되는 pathway를 가지고 있다.
-Cytokines and Mediators Induced by RLRs
-- 바이러스가 주로 인식 대상이니까 interferon을 만드는 것이 첫 번째 역할(파란 박스).
+2) Cytokines and Mediators Induced by RLRs
+- 바이러스가 주로 인식 대상이니까 interferon을 만드는 것이 첫 번째 역할 (파란 박스).
 - 그런데 세균 DNA도 있을 수 있으니 이런(빨간 박스) cytokine도 만든다.
 - 세균 중에는 cytoplasm을 돌아다니는 세균들이 있음
 대부분은 phagosome 안에서 깨지지만 Shigella 같은 균들은 cytoplasm 내를 돌아다님
-Cytosolic Viral & Nucleic Acid Sensors (2)
-cGAS-STING
-* cGAS (cyclic GAMP synthase): First sensor in cytosolcytosol에서 바이러스나 핵산을 인식하는 또 다른 receptor: cGAS-STING; 두 receptor를 합쳐놓은 것
-cGAS = cyclic GAMP synthase. 첫 번째 receptor로 작용해서 바이러스의 double strand DNA를 인식 (DNA 바이러스도 있으니까)
+3) Cytosolic Viral & Nucleic Acid Sensors (2): cGAS-STING
+cGAS-STING 26P형성
+* cGAS (cyclic GAMP synthase): First sensor in cytosol
+- cytosol에서 바이러스나 핵산을 인식하는 또 다른 receptor: cGAS-STING; 두 receptor를 합쳐놓은 것.
+- cGAS= cyclic GAMP synthase. 첫 번째 receptor로 작용해서 바이러스의 double strand DNA를 인식. (DNA 바이러스도 있으니까)
 → 인식하면 이 효소가 작용해서 cyclic GMP-AMP를 만듦 (다이핵산 2개가 붙어 있는데 cyclic한 형태)
--> 이것을 ER membrane에 있는 STING이 인식
+-> 이것을 ER membrane에 있는 STING이 인식.
 -Senses and binds directly to cytosolic viral dsDNA
 → Stimulates its enzymatic activity
 → Produces cyclic GMP-AMP
@@ -501,7 +519,7 @@ cGAS = cyclic GAMP synthase. 첫 번째 receptor로 작용해서 바이러스의
 -Cyclic deadenylate monophosphate (c-di-AMP)
 * These molecules are bacterial second messengers
 바이러스가 들어와서 double strand DNA가 나옴 → cGAS 활성화 -> ATP와 GTP를 연결시켜 cyclic GAMP를 만듦(첫 번째 그림) → ER membrane에 있는 STING에 결합(두 번째 그림) → IRF3 같은 transcription factor를 activation(세 번째 그림) -> interferon을 만든다.
-Cytokines and Mediators Induced by cGAS-STING
+4) Cytokines and Mediators Induced by cGAS-STING
 pf) interferon이 기본이고, pro-inflammatory cytokine도 역시 만들어낸다. (동그라미 표시만 하고 넘어감)
 정리: 세균이 들어와서 면역계에 이물질로 인식되는 분자들의 패턴과 그것을 인식하는 PRR
 => membrane에 있는 TLR / cytoplasm 내에 있는 NLR / 마지막으로 cGAS-STING pathway를 통해 인식하는 receptor들. 다양한 이유는 미생물 유래의 다양한 물질들을 인식하기 위함이다.
@@ -521,18 +539,18 @@ Accumulation of plasma proteins such as complements and MBL
 혈관의 permeability도 증가 → 혈액 속에 있던 complement, 항체 등이 다 빠져나가기 쉬워짐
 -Clotting in microvessels (physical containment)
 마지막으로 염증이 있는 부위의 vessel을 coagulation 시켜버림 → 균이 더 이상 퍼지지 않도록 혈액을 막아버린다.
-위에 그림
-- macrophage가 cytokine이나 chemokine을 분비하면 혈관 내피 세포가 활성화 -> cell adhesion molecule(두 번째 그림 빨간 박스)들이 백혈구를 불러와서 바깥으로 내보냄. 혈관은 막혀버림; 균들이 퍼져나가지 않도록 localization 하기 위한 것
+위 그림
+- macrophage가 cytokine이나 chemokine을 분비하면 혈관 내피 세포가 활성화 -> cell adhesion molecule(두 번째 그림 빨간 박스)들이 백혈구를 불러와서 바깥으로 내보냄. 혈관은 막혀버림; 균들이 퍼져나가지 않도록 localization 하기 위한 것.
 아래 그림
 처음에는 adhesion molecule에 느슨하게 붙어서 굴러가는 rolling -> adhesion molecule들이 많이 발현되면 단단한 결합으로 바뀜 → chemokine 영향 → diapedesis 과정을 거쳐 백혈구들이 염증 부위로 빠져나옴 -> 염증 세포들이 몰려듦
 2. Inflammatory Mediators
 - 염증을 매개하는 물질: cytokine, nitric oxide, complement (방금 배움). 그 외에도 histamine과 serotonin이 염증에 관여
-- histamine, serotonin: histamine은 mast cell과 basophil이 생산하는 대표적인 세포. 알러지 반응(type 2 response)에 중요하지만, 거기서만 중요한 게 아니라 보통 염증에서도 histamine이 나올 수 있다.
+- histamine, serotonin: mast cell과 basophil이 histamine을 생산하는 대표적인 세포. 알러지 반응(type 2 response)에 중요하지만, 거기서만 중요한 게 아니라 보통 염증에서도 histamine이 나올 수 있다.
 - Bradykinin: kinin system에 의해 만들어짐 (조금 후에 배움)
 - Prostaglandin, leukotriene → 이런 것들이 염증성 매개체
 3. Eicosanoids & Prostaglandins
-Three Eicosanoid Subtypes
-- Eicosanoid로부터 prostaglandin이 만들어진다.
+1) Three Eicosanoid Subtypes
+- Arachidonic acid로부터 eicosanoid가 만들어지고, prostaglandin은 그 eicosanoid의 한 종류
 세포막의 phospholipid → 세포막이 염증성 자극을 받으면 phospholipase라는 enzyme이 활성화돼서 arachidonic acid를 만듦 → 이런 효소(보라색 박스)에 의해 세 가지 경로로 산물을 만듦
 1. Cyt P450 쪽은 아직까지 잘 모르니까 생략
 2. COX-1, 2에 의해 prostaglandin, prostacyclin(PGI2), thromboxane
@@ -542,19 +560,19 @@ Steroid를 먹으면 annexin이라는 물질을 분비해서 phospholipase를 �
 - COX-1, 2를 억제해서 prostaglandin 형성을 막는 약이 aspirin과 NSAID (먹는 해열·소염·진통제)
 - COX-2는 염증이 있을 때만 유도되는 효소
 - COX-1은 정상 상태에서도 발현 >> 몸의 physiology를 잘 유지해 주는 역할
-Prostaglandins
+2) Prostaglandins
 - Arachidonic acid가 만들어지면 조직에는 조직에 specific한 효소들이 있어서 조직 내에서 조금씩 다르게 만들어짐 (다 똑같이 만들어지는 게 아님)
 - PGI2는 혈관, thromboxane A2는 platelet, 26Pま PGE2는 brain에서 만들어짐(열이 나게 하는 물질)
 PGF2A는 생략
-pf) 빨같게 표시해 놓은 이유를 알겠지요?
-Signaling via Chemokine Receptors
+pf) 빨갛게 표시해 놓은 이유를 알겠지요?
+3) Signaling via Chemokine Receptors
 - Prostaglandin이 만들어지면 chemokine receptor(아까 일곱바퀴 도는 놈; GPCR)에 결합해서 action을 나타냄
 - PGI2와 thromboxane A2는 서로 반대 작용
 >> TXA2: 주로 platelet에서 만들어짐. 혈액을 응고시키는 역할
 >> PGI2: 반대. platelet aggregation을 막는 역할
 - 이 두 가지 pathway가 적절하게 밸런스가 잘 맞춰져 있어야 건강한 상태.
-- NSAID 중 어떤 약을 쓰면 thromboxane pathway만 강력하게 억제시켜버리는 경우가 있음 → platelet이 aggregation을 안 함 >> 출혈 경향
-→ 그래서 소염진통제 먹고 생기는 부작용 중 위장관 부작용이 제일 많음 (위장관이 문드러지는 것) → 위장관 출혈 발생 가능
+- NSAID 중 어떤 약을 쓰면 thromboxane pathway만 강력하게 억제시켜버리는 경우가 있음 → platelet이 aggregation을 안 함 → 출혈 경향.
+- 소염진통제 부작용 중에는 위장관 부작용이 제일 많음 (위장관이 문드러지는 것) → 위장관 출혈 발생 가능.
 - 반대로 PGI2 pathway를 강력하게 억제시켜버린 경우: thrombosis(혈전)만 생겨버림.
 특히 COX-2를 강력하게 억제하면 오히려 TXA2 쪽이 많아져서 thrombosis -> 뇌경색, MI(myocardial infarction) 같은 부작용이 생길 수 있다.
 해열진통제라고 쉽게 생각하면 안 된다. 심각한 부작용이 있다.
@@ -562,13 +580,16 @@ pf) 두 경로의 밸런스가 중요하다. 26Pま
 - Aspirin을 아주 저용량으로 먹음 (baby tablet) >> thrombosis를 막기 위함.
 저용량으로 쓰면 이 pathway가 강화돼서 thrombosis가 잘 안 생김
 cf) 대신 부작용 → 수술하기 전에는 aspirin을 반드시 끊어야 한다. 일주일 전에는 끊으라고 함 (출혈성 경향 때문)
-Main Mechanisms in Inflammation
+26검안) 위장관 궤양/출혈과 출혈 경향은 기전이 다릅니다.
+- 위장관 궤양/출혈: COX-1의 PGE2·PGI2 감소 → 위 점막 보호 소실.
+- 출혈 경향: 혈소판 TXA2 억제 → platelet aggregation 안 됨.
+4) Main Mechanisms in Inflammation
 pf) 다른 거 볼 필요 없이 CNS 이것만 보기
 - CNS에서는 PGE2가 중요한 역할 → fever 때문.
 fever는 염증이 있을 때 나타나는 COX-2 enzyme 때문에 PGE2가 많이 만들어져서 열이 나게 한다.
 - Lipoxygenase에서 만들어지는 leukotriene은 주로 폐에서 천식이 있을 때 문제가 됨
 천식을 악화시키는 대표적인 염증성 물질.
-4. PGs and NSAID Side Effects 26Pま
+4. PGs and NSAID Side Effects 26Pま26P형성
 방금 얘기한 것들을 요약해 놓은 것.
 NSAID는 부작용들이 있음. 부작용이 없을 정도의 양을 쓰고 적절히 관리하면서 쓰겠지만, 이런 것들(PGE2, PGI2)이 억제되면 이런 현상(Gastritis, peptic ulcers, GI bleeding)이 나타난다.
 대표적인 부작용 두 가지 보면 됨:
@@ -587,8 +608,8 @@ pf)　bradykinin이 굉장히 중요함. bradykinin 잊지 마세요 26Pま
 histamine처럼 아주 급속하게 나와서 빠른 반응을 초래 → 혈관 부종 → 심하면 목이 부어서 숨을 못 쉬고 죽는 경우도 있다.
 - Bradykinin 형성을 억제시켜주는 효소 = ACE (angiotensin converting enzyme). 주로 폐에 있음
 - ACE는 가장 대표적인 고혈압 약의 타겟. 고혈압 약을 먹으면 bradykinin이 증가돼버릴 수 있다.
-VI. Endogenous Pyrogens
-pf) 여기서부터 좁혀 옴. 염증 mediator까지 전부 크게 훑어봤음
+Part 5: Endogenous Pyrogens
+pf) 여기서부터 좁혀 옴. 염증 mediator까지 전부 크게 훑어봤음.
 1. Major Endogenous Pyrogens
 - 결국 macrophage가 PRR을 통해 활성화돼서 생산하는 cytokine = 파란색 박스가 endogenous pyrogen. interferon도 포함
 - Interferon은 치료제로 쓰는 cytokine (C형간염 등). interferon을 쓰면 그 환자는 꼭 열이 남
@@ -596,7 +617,7 @@ pf) 여기서부터 좁혀 옴. 염증 mediator까지 전부 크게 훑어봤음
 - endogenous pyrogen의 대표를 고르라 하면 많은 사람들이 IL-1β를 골랐을 것 → prototype으로 알려져 있다. 그러나 거기에 대해서는 조금 문제가 있다.
 26초안) 찾아보니, IL-1β가 없어도 발열이 발생할 수 있다고 합니다.
 - TNF-α, IL-1β, IL-6 이 세 개를 순서대로 기억하면 된다. 26Pま 계속 반복되는 내용입니다.
-2. TNF-α vs. IL-1β vs. IL-6 in Fever 26Pま
+2. TNF-α vs. IL-1β vs. IL-6 in Fever 26Pま26P형성
 순서: TNF-α가 맨 먼저 작용 → TNF-α가 작용하면 IL-1β나 IL-6가 촉진. 두 번째 IL-1β, 세 번째 IL-6 (표에서 Kinetic wave 항목 3개 동그라미만 치셨습니다.)
 빨간색 박스. 이것만 보세요. IL-6 유전자를 돌연변이시켜서 IL-6가 안 만들어지게 하면 fever가 아예 생기지 않음 -> IL-6가 중심이라고 해도 잘못된 말은 아님.
 TNF-α 유전자를 mutation → IL-1β가 많이 만들어져서 열이 난다.
@@ -605,15 +626,15 @@ IL-6를 mutation -> 열이 안 남
 => 역할이 조금씩 다름: TNF-α는 처음에 반응, IL-1β는 중간쯤 반응, IL-6는 오랫동안 반응을 유지시켜 주는 역할이라고 여겨진다.
 26Pま세 가지를 순서대로 기억하면 좋겠음 계속 반복하셨습니다.
 3. How Endogenous Pyrogens Cause Fever
-1. Peripheral PRR activation and cytokine release
+1) Peripheral PRR activation and cytokine release
 -Macrophages and DCs detect exogenous pyrogens (PAMPs) or DAMPs via TLRs, NLRs, RLRs, or cGAS–STING
 -Secret IL-1β, TNF-α, and IL-6 into the circulation (endocrine action)
-2. Binding to brain endothelium and circumventricular organs
+2) Binding to brain endothelium and circumventricular organs
 -Circulating endogenous pyrogens bind to their specific receptors (e.g., IL-1R1, TNFR1, IL-6R/gp130) on specialized fenestrated capillaries in the OVLT (organum vasculosum of the lamina terminalis) and brain microvascular endothelial cells lining the preoptic area of the anterior hypothalamus (POAH)
-3. COX-2 induction and PGE2 synthesis
+3) COX-2 induction and PGE2 synthesis
 Receptor signaling inside these endothelial and perivascular microglial cells activates phospholipase A2 (releasing arachidonic acid) and induces the enzyme cyclooxygenase-2 (COX-2) and mPGES-1, converting arachidonic acid into Prostaglandin E2 (PGE2)
 PRR을 통해 cytokine이 분비됨 -> brain의 endothelium에 작용. endothelium에는 이런 receptor들(IL-1R1, TNFR1, IL-6R/gp130)이 있어서 cytokine이 결합 → COX-2가 induction 되고 PGE2가 만들어짐 (혈관에서)
-4. Resetting the hypothalamic thermostat
+4) Resetting the hypothalamic thermostat
 -Small, lipid-soluble PGE2 easily diffuses across BBB into POAH, binding to EP3 receptors on thermoregulatory neurons
 EP3 receptor coupled to inhibitory G proteins (Gi)
 만들어진 PGE2는 BBB를 잘 통과하는 물질. Cytokine은 BBB를 통과하지 못해 PGE2한테 넘긴 것.
@@ -621,28 +642,28 @@ PGE2는 EP3 receptor를 통해 작용한다.
 EP3는 Gi protein이 coupled 된 inhibitory GPCR
 -This drops intracellular cAMP, which disinhibits downstream GABAnergic sympathetic pathways (Brake OFF), shifting the hypothalamic temperature set point upward (Ex, 37℃ to 39℃) 26Pま
 PGE2가 EP3에 binding하면 cAMP가 감소해(inhibitory이기 때문) Gabanergic neuron이 신호를 전달하지 못하게 된다. 이 GABAnergic neuron이 원래 브레이크 역할을 하므로, Brake OFF상태가 돼 setpoint를 37-39도씨로 올린 상태가 된다.
-5. Heat conservation and heat generation
+5) Heat conservation and heat generation
 -Perceives the body's normal 37oC blood as "too cold" relative to the new 39oC set point
 -Hypothalamus triggers:
 -Sympathetic vasoconstriction in the skin (causing cold hands/feet and pale skin to minimize heat loss)
 -Shivering in skeletal muscles (rapid muscle contractions generating metabolic heat)
 -Heat generation via non-shivering thermogenesis (brown adipose cells)
 -Behavioral responses (seeking warmth, putting on blankets)
-브레이크가 풀린 상태가 되어, sympathetic neuron이 활성화됨
+브레이크가 풀린 상태가 되어, sympathetic neuron이 활성화 됨.
 1. 피부의 혈관을 constriction시켜 열 발산을 막고
 2. 근육을 떨게 해 열을 생산하고
 3. 갈색지방을 태워 열을 만든다.
-cf) 피하지방은 주로 백색지방. 갈색지방은 목, 등 주위에 존재한다. sympathetic neuron들이 innvervation.
+cf) 피하지방은 주로 백색지방. 갈색지방은 목, 등 주위에 존재한다. sympathetic neuron들이 innervation.
 4. 열이 나면 사람의 행동도 변한다.
 pf) GABAnergic neuron에 의해 이러한 현상이 발생한다는 것을 기억하시길 바랍니다. 26Pま
-PGE2 Decreases Intracellular cAMP in Specific Temperature-regulating GABAnergic Neurons
+4. PGE2 Decreases Intracellular cAMP in Specific Temperature-regulating GABAnergic Neurons
 - PGE2가 증가 -> Hypothalamus의 preoptic area에서 cAMP를 낮춤 -> Brake off; inhibitory neuron(브레이크)를 억제 -> 결국 말초에서 sympathetic activation.
-배가 고프면 짜증나고 신경질적으로 바뀌는 것도 똑같은 system에 의해 작동
-지방을 빨리 태워 부족한 에너지를 보충하기 위해.
-A Model for Neuronal Interactions with EP Receptors in the Fever Response
+배가 고프면 짜증나고 신경질적으로 바뀌는 것도 똑같은 system에 의해 작동함.
+(지방을 빨리 태워 부족한 에너지를 보충하기 위해)
+5. A Model for Neuronal Interactions with EP Receptors in the Fever Response
 Preoptic area에서 뇌 뒤쪽을 통해 말초로 신호가 전달된다. 중간의 GABAnergic neuron이 EP3 receptor를 가지고 있다. 즉 열을 내야할때는 cAMP를 낮추면 GABAnergic(brake)가 풀려 sympathetic neuron이 활성화된다. -＞ 우리 몸이 열을 내려는 쪽으로 전환.
 pf) 왼쪽 검정색 구조물: hypothalamus의 preoptic area. 오른쪽 초록색 선들: sympathetic n.
-4. Three Immune-To-Brain Communication Pathway
+6. Three Immune-To-Brain Communication Pathway
 Immune-To-Brain Communication. Gut-Brain-Axis라고도 한다. 위장관의 microbiome 때문에 신경계가 영향을 받는다. fever의 경우도 마찬가지.
 ① Neural route
 Peripheral cytokines directly activate afferent fibers of the vagus nerve, rapidly transmitting electrical signals to the brainstem and hypothalamus
@@ -657,15 +678,11 @@ Peripheral monocytes roll along and adhere to the vascular endothelium via adhes
 Monocyte를 비롯한 leukocyte들이 뇌의 BBB를 통과해 들어감.
 >> ① Neural route, ② Humoral route, ③ Cell-mediated route가 작용해 Brain에서 inflammation이 확대돼, neurotransmission이 바뀌어 사람의 행동까지 바뀐다고 보는 것이 요즘 이론.
 형성평가 문제
-1. 발열(Fever)과 고체온증(Hyperthermia)을 감별하는 가장 핵심적인
-병태생리학적 차이는 무엇인가?
+1. 발열(Fever)과 고체온증(Hyperthermia)을 감별하는 가장 핵심적인 병태생리학적 차이는 무엇인가?
 ① 발열은 땀샘의 기능 저하로 발생하며, 고체온증은 사이토카인 분비 증가로 발생한다.
-② 발열은 시상하부의 체온 기준점(Set-point)이 상향 조정되어 발생하지만,
-고체온증은 기준점이 정상으로 유지된다.
-③ 발열 초기에는 열 발산을 위해 말초 혈관이 확장되지만,
-고체온증에서는 오한과 혈관 수축이 나타난다.
-④ 고체온증은 아세트아미노펜이나 이부프로펜 같은 해열제에 즉각적으로 반응하여
-체온이 하강한다.
+② 발열은 시상하부의 체온 기준점(Set-point)이 상향 조정되어 발생하지만, 고체온증은 기준점이 정상으로 유지된다.
+③ 발열 초기에는 열발산을 위해 말초 혈관이 확장되지만, 고체온증에서는 오한과 혈관 수축이 나타난다.
+④ 고체온증은 아세트아미노펜이나 이부프로펜 같은 해열제에 즉각적으로 반응하여 체온이 하강한다.
 정답: ②
 해설: 발열(Fever)은 사이토카인과 PGE₂의 작용으로 시상하부의 체온 기준점
 (Set-point)이 상향 조정되어 신체가 스스로 열을 생산·보존하는 상태인 반면,
@@ -675,9 +692,7 @@ Monocyte를 비롯한 leukocyte들이 뇌의 BBB를 통과해 들어감.
 ③ 발열 초기에는 오한과 말초 혈관 수축 발생
 ④ 고체온증은 PGE₂ 매개가 아니므로 해열제에 반응하지 않음
 ────────────────────────────────────────────
-2. 감염 및 염증 반응 시 간에서 생성되어 대식세포와 장상피세포의
-페로포르틴(Ferroportin)을 분해함으로써 혈중 철분 농도를 낮추고
-세균 증식을 억제하는 물질은?
+2. 감염 및 염증 반응 시 간에서 생성되어 대식세포와 장상피세포의 페로포르틴(Ferroportin)을 분해함으로써 혈중 철분 농도를 낮추고 세균 증식을 억제하는 물질은?
 ① 트랜스페린 (Transferrin)
 ② 락토페린 (Lactoferrin)
 ③ 헵시딘 (Hepcidin)
@@ -691,12 +706,9 @@ Monocyte를 비롯한 leukocyte들이 뇌의 BBB를 통과해 들어감.
 ② 점막 분비액 내 철분 격리
 ④ 세포 내 철분 저장
 ────────────────────────────────────────────
-3. 세균의 초항원(Superantigens, 예: TSST-1, SPEs)이 일반 항원과 달리
-'사이토카인 폭풍(Cytokine storm)'을 유발하는 기전으로 옳은 것은?
-① 항원제시세포(APC) 내부에서 펩타이드로 분해된 후 MHC Class I에 결합하여
-CD8+ T세포를 활성화한다.
-② 항원 처리(Processing) 과정 없이 MHC Class II와 T세포 수용체(TCR)의 Vβ 부위
-바깥쪽을 직접 교차결합시켜 전체 T세포의 5~25%를 비특이적으로 활성화한다.
+3. 세균의 초항원(Superantigens, 예: TSST-1, SPEs)이 일반 항원과 달리 '사이토카인 폭풍(Cytokine storm)'을 유발하는 기전으로 옳은 것은?
+① 항원제시세포(APC) 내부에서 펩타이드로 분해된 후 MHC ClassI에 결합하여 CD8+T세포를 활성화한다.
+② 항원 처리(Processing) 과정 없이 MHC Class II와 T세포 수용체(TCR)의 Vβ 부위 바깥쪽을 직접 교차결합시켜 전체 T세포의 5~25%를 비특이적으로 활성화한다.
 ③ B세포의 Toll-like receptor(TLR)에만 결합하여 대량의 IgE 항체 분비를 유도한다.
 ④ 대식세포의 식작용을 억제하여 세균이 혈류 내에서 무한 증식하도록 만든다.
 정답: ②
@@ -704,9 +716,7 @@ CD8+ T세포를 활성화한다.
 바깥쪽과 TCR의 Vβ 영역을 직접 교차결합시켜, 항원 특이성과 무관하게 전체 T세포의
 5~25%를 한꺼번에 활성화함으로써 대량의 사이토카인 폭풍을 유발합니다.
 ────────────────────────────────────────────
-4. 호중구(Neutrophil)의 호흡폭발(Respiratory burst) 과정에서 과산화수소(H₂O₂)와
-염소 이온(Cl⁻)을 반응시켜 강력한 살균 물질인 차아염소산(OCl⁻)을 생성하는
-효소는 무엇인가?
+4. 호중구(Neutrophil)의 호흡폭발(Respiratory burst) 과정에서 과산화수소(H₂O₂)와 염소 이온(Cl⁻)을 반응시켜 강력한 살균 물질인 차아염소산(OCl⁻)을 생성하는 효소는 무엇인가?
 ① 슈퍼옥사이드 디스뮤타아제 (SOD)
 ② 골수세포형과산화효소 (Myeloperoxidase, MPO)
 ③ 유도성 산화질소 합성효소 (iNOS2)
@@ -719,8 +729,7 @@ CD8+ T세포를 활성화한다.
 ③ NO 생성
 ④ H₂O₂ 분해
 ────────────────────────────────────────────
-5. 그람음성균의 지질다당류(LPS)가 대식세포를 활성화할 때, 혈청 내 LBP 및
-보조 수용체 CD14와 협력하여 신호를 전달하는 막 수용체 복합체는?
+5. 그람음성균의 지질다당류(LPS)가 대식세포를 활성화할 때, 혈청 내 LBP 및 보조 수용체 CD14와 협력하여 신호를 전달하는 막 수용체 복합체는?
 ① TLR2 / TLR6
 ② TLR3 / TRIF
 ③ TLR4 / MD-2
@@ -732,9 +741,7 @@ CD8+ T세포를 활성화한다.
 ② 바이러스 dsRNA 인식
 ④ 비메틸화 CpG DNA 인식
 ────────────────────────────────────────────
-6. 세포질 내 NLRP3 염증소체(Inflammasome)가 조립되어 Caspase-1을 활성화하고
-성숙한 IL-1β와 IL-18을 분비하도록 유도하는 주요 2차 활성화 신호
-(Activation signal)는?
+6. 세포질 내 NLRP3 염증소체(Inflammasome)가 조립되어 Caspase-1을 활성화하고 성숙한 IL-1β와 IL-18을 분비하도록 유도하는 주요 2차 활성화 신호 (Activation signal)는?
 ① 세포 내 칼륨 이온(K⁺)의 세포 외 유출 (Efflux)
 ② 세포 내 칼슘 이온(Ca²⁺) 농도의 급격한 감소
 ③ 세포막 인지질의 과메틸화
@@ -746,9 +753,7 @@ CD8+ T세포를 활성화한다.
 ② Ca²⁺ 유입·증가
 ④ 리소좀 막 파열 및 카텝신 B 방출이 활성화 신호로 작용
 ────────────────────────────────────────────
-7. 세포질 내에 유입된 바이러스 유래 이중가닥 DNA(dsDNA)를 직접 감지하여
-2차 전달자인 cGAMP를 합성하고, 소포체(ER) 막의 단백질을 통해
-제1형 인터페론(Type I IFNs) 생성을 유도하는 경로는?
+7. 세포질 내에 유입된 바이러스 유래 이중가닥 DNA(dsDNA)를 직접 감지하여 2차 전달자인 cGAMP를 합성하고, 소포체(ER) 막의 단백질을 통해 제1형 인터페론(Type I IFNs) 생성을 유도하는 경로는?
 ① RIG-I – MAVS 경로
 ② NOD1 – RIPK2 경로
 ③ cGAS – STING 경로
@@ -761,8 +766,7 @@ CD8+ T세포를 활성화한다.
 ② 세균 펩티도글리칸 인식
 ④ 진균 β-글루칸 인식
 ────────────────────────────────────────────
-8. 다음 중 NSAIDs(비스테로이드성 소염진통제)가 COX-1과 COX-2를 억제할 때
-나타나는 부작용과 그 기전의 연결이 옳지 않은 것은?
+8. 다음 중 NSAIDs(비스테로이드성 소염진통제)가 COX-1과 COX-2를 억제할 때 나타나는 부작용과 그 기전의 연결이 옳지 않은 것은?
 ① 위장관 출혈 및 궤양: 위 점막을 보호하는 PGE₂ 및 PGI₂ 합성 감소
 ② 급성 신손상(AKI): 수입세동맥(Afferent arteriole)을 확장시키는 PGE₂, PGI₂
 감소로 사구체여과율(GFR) 저하
@@ -775,9 +779,7 @@ CD8+ T세포를 활성화한다.
 급증하여 발생합니다. 증가한 류코트리엔은 기관지 평활근을 강력하게 수축시키고
 점액 분비를 늘려 천식을 악화시킵니다.
 ────────────────────────────────────────────
-9. 3대 내인성 발열원(Endogenous pyrogens: TNF-α, IL-1β, IL-6) 중,
-혈류 내에서 가장 오랫동안 상승된 상태를 유지하며 혈액-뇌 장벽(BBB)을 통해
-시상하부의 PGE₂ 생성을 지속적으로 유지하는 필수적인 전신 매개체는?
+9. 3대 내인성 발열원(Endogenous pyrogens: TNF-α, IL-1β, IL-6) 중, 혈류 내에서 가장 오랫동안 상승된 상태를 유지하며 혈액-뇌 장벽(BBB)을 통해 시상하부의 PGE₂ 생성을 지속적으로 유지하는 필수적인 전신 매개체는?
 ① TNF-α
 ② IL-1α
 ③ IL-1β
@@ -788,9 +790,7 @@ CD8+ T세포를 활성화한다.
 오랫동안 고농도로 유지되며 뇌혈관 내피세포에 작용해 시상하부의 PGE₂ 합성을
 지속시키는 핵심 전신 매개체입니다.
 ────────────────────────────────────────────
-10. 내인성 발열원의 자극으로 뇌혈관 내피세포(OVLT 등)에서 생성된
-프로스타글란딘(PGE₂)가 시상하부 전방(POAH)의 체온 기준점을 올리는
-신경생리학적 기전은?
+10. 내인성 발열원의 자극으로 뇌혈관 내피세포(OVLT 등)에서 생성된 프로스타글란딘(PGE₂)가 시상하부 전방(POAH)의 체온 기준점을 올리는 신경생리학적 기전은?
 ① 체온조절 신경원의 EP3 수용체(Gi 단백 결합)에 결합하여 세포 내 cAMP를
 감소시키고, 이로 인해 억제성 GABA성 신경 경로가 차단(Brake OFF)된다.
 ② 체온조절 신경원의 EP1 수용체에 결합하여 세포 내 cAMP를 급증시키고,
@@ -866,7 +866,8 @@ GABA성 신경 신호가 차단(Brake OFF)되면서 교감신경계와 체성운
 24
 한 환자가 칼에 베이는 외상을 입은 후, 상처 부위에 극심한 통증과 함께 혈전이 형성되어 출혈이 멎는 것을 경험하였다. 이 현상은 외래 생물학적 표면이나 손상된 단백질 등이 인체 접촉 계통(Human Contact System)과 반응하여 두 가지 단백질 분해 효소 폭포(Proteolytic cascade)를 동시에 유도했기 때문이다. 이 기전에 대한 설명으로 옳은 것은?
 ① Hageman factor (FXIIa)의 활성화는 Kallikrein-Kinin system을 통해 통증을 유도하는 Bradykinin을 생성한다
-② Kallikrein-Kinin system은 내인성 응고 경로(Intrinsic coagulation system)를 시작하여 물리적 장벽 (Physical barrier)을 구축한다
+② Kallikrein-Kinin system은 내인성 응고 경로(Intrinsic coagulation system)를 시작하여 물리적
+장벽 (Physical barrier)을 구축한다
 ③ 통증을 직접 유도하는 물질은 Arachidonic acid pathway에서 유래한 Leukotrienes이다
 ④ 외상 시 혈관 내피세포 손상은 박테리아 캡슐(Capsule)의 형성을 자극한다
 ⑤ Hageman factor는 Type I IFNs 유전자의 전사를 직접 유도한다
@@ -913,8 +914,7 @@ DNA 바이러스에 감염된 세포 내부에서 면역계가 작동하여 1형
 답:
 35
 급성 세균 감염으로 대식세포가 활성화되어 39.5°C의 고열이 발생하는 환자가 내원하였다. 이 환자의 체온 조절 중추(시상하부)에서 열 생성을 유도하는 과정에 대한 설명으로 옳은 것을 모두 고른 것은?
-가. 외인성 열성 물질인 LPS가 내인
-성 열성 물질인 TNF-alpha, IL-1beta, IL-6의 분비를 자극한다
+가. 외인성 열성 물질인 LPS가 내인성 열성 물질인 TNF-alpha, IL-1beta, IL-6의 분비를 자극한다
 나. 내인성 열성 물질들은 시상하부 세포에서 주로 COX-1을 선택적으로 유도한다
 다. Arachidonic acid로부터 유도된 Prostaglandin E2 (PGE2)가 시상하부에 작용한다
 라. 시상하부의 자극 결과, 갈색 지방의 동화 작용과 혈관 확장으로 열을 발산한다
@@ -1438,6 +1438,7 @@ Superantigen 결합 부위로 알맞은 것은? (2)
 T 세포를 비정상적으로 과다 활성화시킨다.
 슈퍼항원은 MHC class II 분자의 바깥쪽 면에 결합하며, TCR의 Vβ region의 바깥쪽에 결합한다.
 전체 표면이 아니라 Vβ region에 결합한다는 것을 기억해두자.
+<25년도
 6-14. Many T cells(2~20%) respond to superantigens 18,19,21,22,23ま 21,22pま
 Superantigens bind to the Vβ region (CDR2, 1, and HV4 loop) 21,23ま of many TCRs and the outside surface of MHC class II molecules. 21,23ま (antigen presention 없이 T cell을 불러온다)
 Nonspecific하게 T cell을 activation한다.(=아무 T cell이나 활성화 시킬 수 있다)
@@ -1454,7 +1455,6 @@ superantigen이 presentation되기 보다는 processing 안된 상태로 옆에 
 대표적인 Superantigen이
 Staphylococcus enterotoxin
 (구토를 엄청함)
-예전에는 C5a에 의해 촉진되는 면역반응은? 이라고 출제됐는데 이번에는 C5로 바뀌어서 출제되었고 답도 3개로 바뀌었습니다. (작년이 잘못 복원된 듯...) C5a는 mast cell activation, bactericidal activity, vascular permeability에 관여합니다. 전부 inflammation에 관여되어 있습니다.
 <Complement의 Major Function>
 Opsonization
 B cell activation
@@ -1465,21 +1465,18 @@ Chemotaxin
 - Anaphylaxin은 Anaphylaxis를 일으킨다.
 - Chemotaxin은 Chmotaxis를 일으킨다.
 <강의안 2-14. The small fragments of some complement proteins initiate a local inflammatory response. >
-(1) The small complement fragments C3a and C5a act on specific receptors on endothelial cells and mast cells
-to produce local inflammatory responses (Fig. 2.30).
+(1) The small complement fragments C3a and C5a act on specific receptors on endothelial cells and mast cells to produce local inflammatory responses (Fig. 2.30).
 1) When produced in large amounts or injected systemically, C3a and C5a induce a generalized circulatory collapse, producing a shock like syndrome similar to that seen in a systemic allergic reaction involving antibodies of the IgE class.
 2) Such a reaction is termed anaphylactic shock and these small fragments are often referred to as anaphylatoxins.
 3) C5a has the highest biological activity, but both C3a and C5a induce the contraction of smooth muscle and increase vascular permeability and act on the endothelial cells lining blood vessels to induce the synthesis of adhesion molecules.
 4) In addition, C3a and C5a can activate the mast cells that populate submucosal tissues to release inflammatory molecules such as histamine and the cytokine TNF-α, which cause similar effect.
 5) C4a is inactive at C3a and C5a receptors and instead, C4a acts at two other GPCRs, PAR1 (protease-activated receptor 1) and PAR4, which is endothelial cells and platelets and are also activated by thrombin.
 6) C4a activates signaling in these cells to increase endothelial-cell permeability and by actions on platelets may link complement activation with the clotting cascade.
-RLRs과 다른 NLRs의 특징은 inflammasome을 형성한다는 것입니다. caspase 1은 inflammasome의 구성 요소이므로 2번은 정답입니다. 또한 inflammasome은 pyroptosis를 일으키므로 3번도 정답입니다. RLRs가 주로 Type 1 IFN을 생산하기 때문에 1번이 답인지 아닌지 헷갈리실 수 있는데 14번 학습부에 RLRs가 IL-1를 생산한다고 나와있습니다.
 관련이론은 너무 방대하기 때문에 교수님이 언급하신 RLRs과 NLRs 차이만 첨부하겠습니다. 학습부 12~14번에 걸쳐 나오는 RLRs과 NLRs의 특징은 완전히 숙지하셔야 합니다.
 RLR과 NLR의 차이점 23*Pま
 ① 구조: leucin-rich domain(LRR)은 NLR만이 가집니다. 그림1에서도 확인할 수 있습니다
 ② Ligand: RLR은 cytoplasmic viral RNA를 인지합니다
 ③ 결과: RLR은 type I interferon과 pro-inflammatory cytokines(IL1,IL6,IL12,TNF-α,IL18,CXCL8)를 생산합니다.
-C. difficile이 생산한 toxin은 RhoA를 inactivation시키고 RhoA가 inactivation됨에 따라 pyrin은 active state가 됩니다. C. difficile 뿐만 아니라 C. botulinum, V. parahaemolyticus도 pyrin을 activation시킵니다. 또한 cellular stress로 인한 ATP 상승(DAMPs)를 인지하는 것은 NLRP3입니다.
 이러면 답이 2개가 나오는데... 복원 실수는 아니고 실제로 3개로 나왔습니다. 일단, NLRP1은 B. anthracis의 lethal toxin에 반응하기 때문에 답이 아닙니다. 그러면 1번과 3번이 문제인데 찾아보니 C. difficile의 flagellin이 NLRC4를 activation시킨다는 논문이 있습니다. 따라서 답은 2, 3, 5입니다. 더 좋은 의견 있으시면 학습부 제보방에 제보 부탁드립니다. (ㅠㅠ)
 ②PYHIN family는 pyrin domain은 가지지만 LRR domain은 가지지 않습니다. 대신 HIN domain을 가지며 이 부위가 pathogen의 DNA(=cytosolic DNA)를 인식하는데 관여합니다. cytosolic DNA를 인식하여 활성화되면 Pyrin domain을 통해 ASC를 매개하여 inflammasome을 형성하고 caspase 1을 활성화시킵니다.
 이전 학습부 3-9에서 cytosolic DNA를 인식하는 또 다른 sensor인 cGAS를 배웠었는데요, cGAS는 cGAMP라는 second messanger를 만들어 STING을 활성화, kinase를 통해 IRF3를 phosphorylate시켜 typeI I IFN을 생산했었습니다. 이와 달리 PYHIN family는 STING independent하다는 점이 특징입니다.
@@ -1499,7 +1496,6 @@ Caspase 4, 5, 11a: Caspase 4, 5는 human, 11은 mouse에서 non-caninical inflam
 ② cleaves gasdermin D → gasdermin D의 N terminus가 pore 형성 → pyroptosis
 -TLR, RLR, NLR은 공통적으로 pyroptosis와 inflammation의 결과를 초래합니다
 -NOD1, NOD2는 bacterial componant들을 인지합니다. iE-DAP는 G- bacteria에만 존재하는 물질이며 MDP 또한 알고 있어야 합니다.
-phagolysosome 내의 효소에서 oxygen radical과 hydrogen peroxide를 생성하는 효소를 물어봤습니다. 이는 약리 – 유호진 교수님 수업에서도 활성산소에 관해 나올 때, 병리에서도 관련 내용이 나올 때 자주 나왔던 내용입니다.
 hydrogen peroxide (H2O2)를 생성하는 효소는 SOD(superoxide dismutase)이며,
 oxygen radical이 정확하게 무엇을 지칭하는지는 모르겠으나
 phagolysosome에서 병원균을 죽일 수 있는 radical을 만들 때 가장 중요한 첫 번째로 쓰이는 효소는 NADPH oxidase입니다. 그리고 그 이후에 재빨리 이를 과산화수소로 바꾸는 SOD를 강조하셨습니다.
@@ -1544,7 +1540,6 @@ Neutrophil은 수명이 짧습니다. 아래 표 참고, 표시한 내용과 lan
 23 검안) selectin, integrin, Ig family 모두 외우라 하시고 과정을 설명하시면서 이 그림이
 inflammation의 주된 그림이라고 하셨습니다. 23Pま
 The primary granules are the main storage site of the most toxic mediators, including elastase, myeloperoxidase, cathepsins, and defensins. The secondary and tertiary granules contain lactoferrin and matrix metalloprotease 9 (also known as gelatinase B), respectively, among other substances.)
-23년도 본과 2-1 기출 그대로입니다.
 - 외부에 존재하는 flagella : TLR5번에 인지
 - 내부에 존재하는 flagella : NAIP6에 binding > NLRC4 activation
 3) 3-5-(3)
@@ -1573,24 +1568,6 @@ NLRP1: pyrin domain이 amino terminus에 존재, c-terminus에는 CARD가 존재
 1) When NOD1 or NOD2 is activated, it recruites the CARD-containing serine/threonine RIP2 (also known as RICK and
 RIPK2) to induce signaling (Fig. 3.19).
 <2023 본과 2-1학년 기출>
-30
-Flagella 를 인식하는 PRR은?
-① TLR4
-② TLR5
-③ NOD2
-④ NLRP1
-⑤ NLRC4
-답: 2,5
-완전 유사한 문제가 없어 TLR관련 문제 첨부합니다.
-68
-TLR signaling 차단 약제로 MyD88을 선택적으로 삭제하는 약제를 개발했을 때, 이론상으로 신호전달에 문제가 없는 PAMPs는?
-① viral ssRNA
-② viral dsRNA
-③ unmethylated CpG of bacteria
-④ cytoplasmic DNA
-⑤ lipopolysaccharides
-답: ②, ⑤?
-3-5 / Fig. 3.10 / Fig. 3.14
 TLR중 유일하게 MyD88과 관련 없는 것은 TLR-3이며 이는 double-stranded RNA(virus), poly I:C와 관련있습니다.
 그러나 TLR-4도 MyD88이 필요없는 pathway가 존재하고, TLR-4의 ligand는 LPS(gram-negative bacteria)와 lipoteichoic acids(gram-positive bacteria)입니다.
 답표시가 없는 문제는 답이 2개라고 생각되는데 만약 답이 하나라면 ②만 고르면 되겠습니다.
@@ -1714,63 +1691,6 @@ reduced intracellular potassium이라고 제시하지 않고 staphylococcus의 p
 ⇒ Autoimmune disease와 연관이 많다.
 -NLRP3는 CARD가 아닌 pyrin domain을 가지기 때문에 이 pyrin에 ASC 1개 결합하고 바로 caspase1이 올 수 있습니다.
 <2023 1학기 본2 기출>
-25
-Aicardi-goutieres syndrome과 crohn's disease와 관련된 인자는? (2)
-① TLR
-② NOD2
-③ STING
-④ cGAS
-⑤ NLRP3
-답:②,④
-80
-Crohn's disease, Gout와 관련 있는 receptor는? (답2개)
-① NOD1
-② NOD2
-③ NLRC3
-④ NLRP3
-⑤ NLRP4
-답: ②, ④
-14
-NLRP3에 관련된 설명 중 맞는 항은? (2)
-① P2X7 활성화되며 NFκB signal pathway 통해 cytokine을 생산한다.
-② K+ efflux로 인해 HSP90와 결합 후, inflammasome이 형성된다.
-③ Gout 환자의 lysosome에서 유리된 Cathepsin B에 의해 활성화된다.
-④ 당뇨환자 Islet β cell의 유리된 TRX는 NLRP3을 활성화한다.
-⑤ Active Caspase 1은 pyroptosis 유도하고, IL-1β, IL-18 활성화한다.
-답 : ③ ⑤
-17
-NLRP3에 관련된 설명 중, 맞는 항은? (2)
-① P2X7 활성화되며 NFκB signal pathway 통해 cytokine을 생산한다.
-② K+ efflux로 인해 HSP90와 결합 후, inflammasome이 형성된다.
-③ Gout 환지의 lysosome에서 유리된 Cathepsin B에 의해 활성화된다.
-④ 당뇨환자 Islet β cell의 유리된 TRX는 NLRP3을 활성화한다.
-⑤ Active Caspase 1은 pyroptosis 유도하고, IL-1β, IL-18 활성화한다.
-답 : 3, 5
-23
-NLRP3에 관련된 설명 중, 맞는 항은? (2)
-① P2X7 활성화되며 NFkB signal pathway 통해 cytokine을 생산한다.
-② K+ eﬄux 로 인해 HSP90 와 결합 후, inﬂammasome 이 형성된다.
-③ Gout 환자의 lysosome 에서 유리된 cathepsin B에 의해 활성화된다.
-④ 당뇨환자 Islet β cell의 유리된 TRX 는 NLRP3 을 활성화한다.
-⑤ Active caspase 1 은 pyroptosis 유도하고, IL-1β, IL-18 활성화한다.
-답 : ③, ⑤
-31
-NLRP3에 관련된 설명 중 맞는 항은? (3)
-① Cell damage 후 ATP유출로 P2X7활성화로 pyroptosis 유도한다.
-② K+ efflux로 인해 HSP90와 결합 후 inflammasome이 형성된다.
-③ Serum amyloid β로 유리된 cathepsin B가 IL-1β를 생산하게 된다.
-④ 당뇨환자 Islet β cell의 유리된 TRX는 caspase 1을 활성화한다.
-⑤ TLR와 ligand 결합으로 세포질 내 pro-IL-1β, NLRP3가 생산된다.
-답 : ①, ③, ⑤
-27
-세포 내 DNA 혹은 cyclic di-nucleotide를 인지하여 inflammasome을 형성에 관여하는 signaling molecule 혹은 PRRS는? (2)
-① Pyrin
-② TLR-9
-③ STING
-④ RIG-I
-⑤ AIM2
-답 : 3,5
-cGAS는 cytosolic DNA의 main sensor이며, STING의 ligand로 작용합니다. STING이 활성화되면 NLRP3를 불러들여 inflammasome 형성을 촉진하고, 이를 활성화합니다.
 AIM2는 PYHIN family 중 하나로 pathgen의 cytosolic DNA를 인식하는 HIN domain을 가집니다. HIN domain이 활성화되면 Pyrin domain을 통해 ASC를 매개하여 inflammasome을 형성하고 caspase 1을 활성화합니다.
 Pyrin은 pyrin domain을 가지고 AIM2와 마찬가지로 ASC를 활성화하여 inflammasome을 형성합니다. 하지만 DNA가 아닌 toxin을 인식합니다.
 이쯤에서 전체적인 흐름을 한번 잡아드리겠습니다. NLRs는 cytoplasmic intracellular sensor이며 여러 subfamily가 있습니다. 이 subfamily에 따라 무엇을 인식하는지와 그 결과에 차이가 있는데요, 교과서에서는 크게 세개의 덩어리로 설명합니다.
@@ -1841,14 +1761,6 @@ AIM2(Absent In Melanoma 2)는 ② PYHIN 중 하나입니다. ① NRL과 달리 �
 23*Pま AIM2, pyrin의 ligand:
 AIM2는 cytosolic dsDNA를 인지하고 pyrin은 cytosolic toxin을 인지합니다.
 <20기출>
-21
-Leucine rich-repeats (LRR) domain을 갖는 signal은? (2) (3)개인것 같습니다.
-① TLR
-② NLRP3
-③ NOD
-④ AIM2
-⑤ IFI16
-답 : 1, 2, 3
 <18기출>
 28
 CARD (Caspase recruitment domain)와 pyrin domain이 동시에 존재하는 signal components은? (2)
@@ -1894,35 +1806,7 @@ Exogenous pyrogen은 endogenous pyrogen을 promoting 시키기도 하지만 dire
 Endogenous, Exogenous pyrogens 언급
 cell membrane arachidonic acid에서 여러 가지 PGE2가 만들어지고 hypothalamus로 가서 작용. 약리학에서도 나옴.
 <20-1Q 기출>
-25
-Inflammation 시 macrophage에서 생산되는 pro-inflammatory cytokine 중 PGE2 생산을 유도, hypothalamus에 작용, fever를 유발하는 endogenous pyrogen은?
-① IL-1β
-② C5a
-③ CXCL6
-④ Histamine
-⑤ TNF-α
-답 : 1, 5
-38
-inflammation 시 macrophage이 생산하는 pro-inflammatory cytokine으로 PGE2 생산을 유도, hypothalamus에 작용, fever를 유발하는 endogenous pyrogen은?(2)
-① IL-1𝛃
-② C5a
-③ CXCL6
-④ Histamine
-⑤ TNF-𝛂
-답 : 1, 5
 [18년1Q 13] [17년 57]과 선지 순서만 다르고 동일
-Inflammation 시 감염 장소의 혈관 투과성을 높이는 요소는? (3)
-① CXCL8 ② C5a ③ IL-6 ④ Histamine ⑤ TNF-α
-답) 2, 4, 5
-38
-apoptosis 아닌, pyroptosis와 관련된 요소는? (2)
-① cell shrinkage
-② Asc adaptor
-③ caspase-1 activation
-④ death domain of signal molecules
-⑤ cytochrome C release
-답 : 2, 3
-①: apoptosis
 ②, ③: necrosis
 ④: apoptosis
 ⑤: apoptosis
@@ -1960,56 +1844,6 @@ NAIP5나 NLRC4가 특별히 cytosol에 있을 때 작동하는 것으로 normal 
 - AIM2 : DNA를 인지하는 것으로, STING과 관련없는 작업이다. inflammasome을 형성한다.
 ex) inflammasome은 STING을 통해서만 형성이 된다. (x) AIM2를 통해서도 형성된다. (o)
 <23-1학기 기출>
-42
-apoptosis가 아닌 pyroptosis의 특징 (3)
-① cytochrome c
-② inflammasome
-③ gasdermin d
-④ caspase 1
-⑤ cell shrinkage
-답:2,3,4
-79
-apoptosis와 necrosis가 아닌, pyroptosis만의 성질은?
-① cell shirinkage
-② TRADD
-③ caspase 1 activation
-④ Gasdermin D를 분해
-⑤ inflammation
-답: ③, ④
-49
-Apoptosis만의 특이적인 성질은? (2)
-① Cell shrinkage
-② TRADD
-③ Caspase-1 activation
-④ Pore formation
-⑤ Cytochrome C release
-답 : ①,⑤
-09
-necrosis, apoptosis아닌 pyroptosis만의 특징은? (2)
-① cytochrome c
-② cell lysis
-③ caspase-1 activation
-④ pore formation
-⑤ IL-18 production
-답 : 3, 5
-44
-Pyroptosis, Necrosis가 아닌, Apoptosis에서만 관찰되는 특징은?(2)
-① Cytochrome C release
-② Cell lysis
-③ Caspase 3 activation
-④ Pore formation
-⑤ DNA fragmentation
-답 :①, ③
-45
-감염 후, liver에서 가장 많이 생산되는 acute phase protein은? (2)
-① Mannose binding lectin
-② Surfactant A
-③ Properdin
-④ C-reactive protein
-⑤ Serum amyloid protein
-답 : ①, ④
-acute phase protein은 cytokine TNF-α, IL-1β, 그리고 IL-6에 의해 생성이 촉진되어 acute phase response를 진행시키는 단백질들을 일컫습니다. Antibody와 비슷하게 opsonin 역할을 수행하나, borad specificity를 보입니다.
-교과서 그림 3.32와 3.33에 acute phase protein에 관한 설명이 나와 있습니다. <관련 이론>에서 참고하시기 바랍니다.
 Acute phase protein에는 serum amyloid protein(SAP), C-reactive protein, fibrinogen(CRP), mannose-binding lectin(MBL), surfactant protein A(SP-A), surfactant protein D(SP-D)가 대표적입니다.
 이 중 가장 사람의 간에서 많이 생성되는 것은 CRP, MBL입니다.
 ② Surfactant A는 간에서도 생성되지만, 대부분은 epithelia에서 생성됩니다. 특히 폐에서 만들어지는 것이 중요합니다.
@@ -2052,7 +1886,8 @@ SAP(세번째 그림)는 serum amyloid protein의 약자로 pentraxin gene이다
 책에서 언급하신 문장: SAP and CRP are homologous in structure forming; both are pentraxins five-membered discs. SAP both acts as an opsonin in its own right and activates the classical complement pathway
 acute phase protein은 C-reactive protein이 굉장히 대표적. 감염이 되면 혈중에 많다. C-reactive protein은 pentraxin1, SAP는 pentraxin2이다. collectin도 만들어진다. 간에서 만들어져 MBL classical pathway 작동시킨다. Ficolin 또한 capsule forming material로 특이적으로 반응한다.
 2) Phosphocholine is found in mammalian cell-membrane phospholipids, but is cannot be bound by C-reactive protein.
-3) When C-reactive protein binds to a bacterium, it not only is able to opsonize the bacterium but can also activate the complement cascade by binding to C1q, the first component of the classical pathway of complement activation.
+3) When C-reactive protein binds to a bacterium
+, it not only is able to opsonize the bacterium but can also activate the complement cascade by binding to C1q, the first component of the classical pathway of complement activation.
 4) Serum amyloid protein (SAP), also acts as an opsonin and activates the classical complement pathway (Fig. 3.33)
 (4) Mannose-binding lectin (MBL) is another acute-phase protein; it serves as an innate recognition molecule that can activate the lectin pathway of complement.
 1) MBL, a member of collectin family, is present at low levels in the blood of healthy individuals, but it is produced in increased amounts during the acute-phase response.
@@ -2069,7 +1904,6 @@ Thus, within a day or two: 굉장히 빨리 나오는 것. 감염되었으면 �
 1) The neutrophils come from two sources: bone marrow, from which mature leukocytes are released in increased numbers (G-CSF) ; and sites in blood vessels, where they are attached loosely to endothelial cells.
 The neutrophils come from two sources: 혈액에 들어오기도 하지만 bone marrow에서 만들어지기도함.
 2) Thus, the effects of these cytokines contribute to the control of infection while the adaptive immune response is being developed.
-<JJ마>
 <2015년 이전 기출문제>
 2. (2013년) innate immunity로 IL-6에 의해서 간에서 생산되어 opsonin으로 작용하는 것은?
 ① α, β defensin
@@ -2079,5 +1913,5 @@ The neutrophils come from two sources: 혈액에 들어오기도 하지만 bone 
 ⑤ mannose binding lectin
 정답 : 4, 23)5
 해설
-Cytokines/Chemokines produced
-by Activated Phagocytes ま
+Cytokines/Chemokines produced by Activated Phagocytes ま
+(문서 끝. 총 4부)
