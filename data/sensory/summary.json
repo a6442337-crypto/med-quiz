@@ -50,7 +50,7 @@
           "html": "summary/shin-pigment-vascular.html",
           "img": "summary/shin-pigment-vascular.jpg",
           "pdf": "summary/shin-pigment-vascular.pdf",
-          "src": "26 학습부 26번(초안) · 색소이상증, 결합조직병, 피부혈관질환 (사진은 2023 기출 그림)"
+          "src": "26 학습부 26번(검안) · 색소이상증, 결합조직병, 피부혈관질환 (사진은 2023 기출 그림)"
         }
       ]
     },
@@ -180,11 +180,11 @@
           "src": "26 학습부 19번(검안) · 타액선 및 후두질환"
         },
         {
-          "title": "경부 질환 — 경부 삼각·림프절 level, 경부 종물 진단 순서, 새열 기형·갑상설관 낭종, 결핵성 림프절염, 경부청소술, 심경부 감염",
+          "title": "경부 질환 — 경부 삼각·림프절 level, 경부 종물 진단 순서, 새열 기형·갑상설관 낭종, 결핵성 림프절염, 경부 양성·악성 종양, 경부청소술, 심경부 감염, 기관절개술",
           "html": "summary/do-neck.html",
           "img": "summary/do-neck.jpg",
           "pdf": "summary/do-neck.pdf",
-          "src": "25 학습부 23번(검안) · 경부질환 (작년 오정현 교수님 강의)"
+          "src": "26 학습부 25번(검안) · 경부질환"
         }
       ]
     },
@@ -218,11 +218,11 @@
           "src": "26 학습부 16번(검안) · 백내장"
         },
         {
-          "title": "각결막공막 질환 — 결막 방어기전, 유행성각결막염·알레르기 결막염, 각막 특성·건성안, 세균·진균·바이러스 각막염, 노인환",
+          "title": "각결막공막 질환 — 결막 방어기전·결막염 감별(세균·바이러스·알레르기), 유행성각결막염, 각막 특성·건성안(MGD), 세균·진균·가시아메바·바이러스 각막염, 노인환·원추각막·각막이식",
           "html": "summary/ko-cornea-conjunctiva.html",
           "img": "summary/ko-cornea-conjunctiva.jpg",
           "pdf": "summary/ko-cornea-conjunctiva.pdf",
-          "src": "25 학습부 12번(검안) · 각결막공막질환"
+          "src": "26 학습부 23번(검안) · 각결막공막질환"
         }
       ]
     },
@@ -237,11 +237,11 @@
           "src": "26 학습부 20번(검안) · 외안근과 사시"
         },
         {
-          "title": "신경안과학 — 시신경염·허혈·독성 시신경병증, 유두부종, 동공 이상(긴장동공·호르너·Ⅲ 동맥류), PPRF·MLF, 시야결손 위치",
+          "title": "신경안과학 — 시신경염(AQP4·MOG)·허혈·독성 시신경병증, 유두부종, 동공 이상(긴장동공·호르너·Ⅲ 동맥류), PPRF·MLF, 시야결손 위치",
           "html": "summary/kimdh-neuro-ophthalmology.html",
           "img": "summary/kimdh-neuro-ophthalmology.jpg",
           "pdf": "summary/kimdh-neuro-ophthalmology.pdf",
-          "src": "25 학습부 27번(검안) · 신경안과학 (사진은 2025 기출 그림)"
+          "src": "26 학습부 24번(초안) · 신경안과학 (사진은 2025 기출 그림)"
         }
       ]
     },
@@ -253,14 +253,14 @@
           "html": "summary/kimms-skin-tumors.html",
           "img": "summary/kimms-skin-tumors.jpg",
           "pdf": "summary/kimms-skin-tumors.pdf",
-          "src": "25 학습부 18-1번(검안, 내용은 모반·종양·광의학·흑색종·모즈수술) · 18-2번 기출 모음"
+          "src": "26 학습부 27번(초안) · 가려움증, 피부질환, 피부부속기, 탈모, 표피 및 부속기의 모반과 종양, 광의학 (종양·광의학 부분)"
         },
         {
           "title": "가려움증·유전·물리·물집 질환·성매개감염 — 결절양진·발모벽, 결절경화증·신경섬유종증, 굳은살·티눈, 천포창, 매독, 옴, 탈모",
           "html": "summary/kimms-pruritus-genetic-bullous.html",
           "img": "summary/kimms-pruritus-genetic-bullous.jpg",
           "pdf": "summary/kimms-pruritus-genetic-bullous.pdf",
-          "src": "25 학습부 17번(검안) · 가려움증, 피부질환, 피부 부속기, 탈모 · 18-2번 기출 모음"
+          "src": "26 학습부 27번(초안) · 가려움증, 피부질환, 피부부속기, 탈모 (여러 가지 피부질환 부분)"
         }
       ]
     }
