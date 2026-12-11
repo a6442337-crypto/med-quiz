@@ -26,5 +26,12 @@
   "prof": "정중화",
   "ver": "검안",
   "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "컴퓨터 기반 의학교육",
+  "prof": "박건",
+  "ver": "초안",
+  "file": "lec05.txt"
  }
 ]
