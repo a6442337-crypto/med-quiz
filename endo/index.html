@@ -52,7 +52,7 @@ main{max-width:1200px;margin:0 auto;padding:20px 24px 64px}@media(max-width:600p
 .chip{border:1px solid var(--line2);background:var(--cFFFFFF,#fff);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;color:var(--sub);line-height:1.4}
 .chip.on{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:600}
 .chip.dk.on{background:var(--ink);border-color:var(--ink)}
-.tg{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:3px;font-weight:600;border:1px solid currentColor;background:transparent}.tg.Y{color:var(--c5B6474,#5B6474)}.tg.S{color:var(--c2F7D5B,#2F7D5B)}.tg.B{color:var(--cB4691F,#B4691F)}.tg.T{color:var(--cC2413B,#C2413B)}.md{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:4px;background:var(--cEEF0F4,#EEF0F4);color:var(--mute);font-weight:600}.md.vary{color:var(--var);background:var(--varbg)}.chip.on .md{background:rgba(255,255,255,.22);color:#fff}
+.tg{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:3px;font-weight:600;border:1px solid currentColor;background:transparent}.tg.Y{color:var(--c5B6474,#5B6474)}.tg.S{color:var(--c2F7D5B,#2F7D5B)}.tg.B{color:var(--cB4691F,#B4691F)}.tg.T{color:var(--cC2413B,#C2413B)}.tg.D{color:var(--pri-ink);background:var(--pri-bg);border-color:var(--pri-line)}.md{font-size:11px;border-radius:5px;padding:1px 5px;margin-left:4px;background:var(--cEEF0F4,#EEF0F4);color:var(--mute);font-weight:600}.md.vary{color:var(--var);background:var(--varbg)}.chip.on .md{background:rgba(255,255,255,.22);color:#fff}
 .warn{border-radius:12px;padding:12px 16px;font-size:13.5px;margin-bottom:12px;background:var(--warnbg);color:var(--c6B4100,#6B4100)}.warn.k1{background:var(--pri-bg);color:var(--pri-ink)}
 /* 검색·오늘의 문제 */
 .search{position:relative;margin-bottom:28px}
@@ -381,6 +381,8 @@ const isVary=m=>m==='minor'||m==='major';
 const TGK={'야마':'Y','선지 변형':'S','발문 변형':'B','탈마':'T'};
 const tagOf=p=>M.ch.find(c=>c.prof===p&&c.tag)||null;
 const TAGH=c=>c&&c.tag?`<span class="tg ${TGK[c.tag]||''}" title="${esc(c.twhy||'')}">${esc(c.tag)}</span>`:'';
+const DAP=Object.fromEntries((M.dapchi||[]).map(d=>[d.prof,d.why]));/* 답치기 PDF 대상 교수님(data/<slug>/extra_dapchi.json) */
+const DAPH=p=>p in DAP?`<span class="tg D" title="${esc('답치기 PDF 대상. '+(DAP[p]||''))}">답치기</span>`:'';
 const byId=Object.fromEntries(D.q.map(x=>[x.id,x]));
 const PROF=Object.fromEntries(M.ch.map(c=>[c.id,c.prof]));
 const SUMM=!!D.summary;
@@ -747,9 +749,10 @@ function trendsHtml(){const T=D.trends;if(!T)return'';
  const cmp=p=>M.ch.filter(c=>c.prof===p).map(c=>`${MODEL[c.mode]||c.mode} — ${c.why||''}`+(c.tag?` / 세부 태그 ${c.tag} — ${c.twhy||''}`:''))[0]||'';
  return `<div class="box tr"><div class="sh"><h2>과목·교수님별 경향 분석</h2></div><div class="src">${esc(T.sources||'')}${T.updated?` (${esc(T.updated)} 정리)`:''}</div>
  <ul>${(T.summary||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+ ${M.dapchi&&M.dapchi.length?`<div class="small">${DAPH(M.dapchi[0].prof).replace(/ title="[^"]*"/,'')} 기출 답이 그대로 통한 비율이 높아 답치기 PDF에 실은 교수님 ${M.dapchi.length}분입니다.</div>`:''}
  ${(T.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${T.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}
- ${profs.map(p=>{const x=byP[p];const md=M.ch.find(c=>c.prof===p);return `<details><summary>${esc(p)} 교수님 <small>${esc(x.lectures||'')} · <span class="md ${isVary(md.mode)?'vary':''}">${MODEL[md.mode]||md.mode}</span>${TAGH(tagOf(p))}</small></summary>
- <ul>${(x.points||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(x.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${x.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}<div class="cmp">연도 비교: ${esc(cmp(p))}</div></details>`}).join('')}</div>`}
+ ${profs.map(p=>{const x=byP[p];const md=M.ch.find(c=>c.prof===p);return `<details><summary>${esc(p)} 교수님 <small>${esc(x.lectures||'')} · <span class="md ${isVary(md.mode)?'vary':''}">${MODEL[md.mode]||md.mode}</span>${TAGH(tagOf(p))}${DAPH(p)}</small></summary>
+ <ul>${(x.points||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(x.analysis||[]).length?`<div class="an"><b>기출 비교로 본 판단</b><ul>${x.analysis.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}<div class="cmp">연도 비교: ${esc(cmp(p))}</div>${DAP[p]?`<div class="cmp">답치기: ${esc(DAP[p])}</div>`:''}</details>`}).join('')}</div>`}
 function trendView(){app.innerHTML=trendsHtml()||'<div class="empty">이 과목은 아직 경향 분석이 없어요.</div>'}
 
 view=(['study','exam','note','trend','ai','summary'].includes(location.hash.slice(1))&&location.hash.slice(1))||'study';
