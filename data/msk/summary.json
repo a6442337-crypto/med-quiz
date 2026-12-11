@@ -29,21 +29,21 @@
      "html": "summary/cho-osteoporosis.html",
      "img": "summary/cho-osteoporosis.jpg",
      "pdf": "summary/cho-osteoporosis.pdf",
-     "src": "25 학습부 07번(검안) · 정형외과학 서론 및 골질환 — 2026 강의 03·09"
+     "src": "25 학습부 07번(검안) · 정형외과학 서론 및 골질환 — 2026 강의 03"
     },
     {
      "title": "소아 정형외과 — 선천성 질환·소아 골절",
      "html": "summary/cho-peds-congenital.html",
      "img": "summary/cho-peds-congenital.jpg",
      "pdf": "summary/cho-peds-congenital.pdf",
-     "src": "25 학습부 11번(검안) · 소아정형외과학 — 2026 강의 08·17·18"
+     "src": "25 학습부 11번(검안) · 소아정형외과학 — 2026 강의 17"
     },
     {
      "title": "근골격계 종양 — 영상·병리·감별",
      "html": "summary/cho-tumor.html",
      "img": "summary/cho-tumor.jpg",
      "pdf": "summary/cho-tumor.pdf",
-     "src": "25 학습부 12번(검안) · 근골격계 종양 — 2026 강의 21·22"
+     "src": "25 학습부 12번(검안) · 근골격계 종양 — 2026 근골격계 종양학"
     }
    ]
   },
@@ -79,7 +79,7 @@
      "html": "summary/lee-trauma-basics.html",
      "img": "summary/lee-trauma-basics.jpg",
      "pdf": "summary/lee-trauma-basics.pdf",
-     "src": "25 학습부 14번(검안) · 외상개론·치료원칙 — 2026 강의 06·16·23·24"
+     "src": "25 학습부 14번(검안) · 외상개론·치료원칙 — 2026 강의 06·14·18·19"
     }
    ]
   },
@@ -103,14 +103,14 @@
      "html": "summary/cho-hip.html",
      "img": "summary/cho-hip.jpg",
      "pdf": "summary/cho-hip.pdf",
-     "src": "25 학습부 08번(검안) · 고관절병변1 — 2026 강의 10"
+     "src": "25 학습부 08번(검안) · 고관절병변1 — 2026 강의 08"
     },
     {
      "title": "골관절 감염·만성관절염·골다공증",
      "html": "summary/cho-infection-arthritis.html",
      "img": "summary/cho-infection-arthritis.jpg",
      "pdf": "summary/cho-infection-arthritis.pdf",
-     "src": "25 학습부 13번(검안) · 골관절의 감염 및 만성관절염 — 2026 강의 15"
+     "src": "25 학습부 13번(검안) · 골관절의 감염 및 만성관절염 — 2026 강의 13"
     }
    ]
   },
@@ -122,14 +122,14 @@
      "html": "summary/son-spine.html",
      "img": "summary/son-spine.jpg",
      "pdf": "summary/son-spine.pdf",
-     "src": "25 학습부 09번(검안) · 척추의 병변 및 골절 — 2026 강의 12"
+     "src": "25 학습부 09번(검안) · 척추의 병변 및 골절 — 2026 강의 10"
     },
     {
      "title": "신경·근육 및 혈관 질환 — 고유 영역·구획증후군·DVT",
      "html": "summary/son-nerve-vascular.html",
      "img": "summary/son-nerve-vascular.jpg",
      "pdf": "summary/son-nerve-vascular.pdf",
-     "src": "25 학습부 10번(검안) · 신경·근육 및 혈관질환 — 2026 강의 11"
+     "src": "25 학습부 10번(검안) · 신경·근육 및 혈관질환 — 2026 강의 09"
     }
    ]
   },
@@ -141,7 +141,7 @@
      "html": "summary/park-upper-limb.html",
      "img": "summary/park-upper-limb.jpg",
      "pdf": "summary/park-upper-limb.pdf",
-     "src": "25 학습부 06번(검안) · 상지의 질환, 상지의 외상 — 2026 강의 13·14"
+     "src": "25 학습부 06번(검안) · 상지의 질환, 상지의 외상 — 2026 강의 11·12"
     }
    ]
   },
@@ -153,14 +153,14 @@
      "html": "summary/lee-lower-limb.html",
      "img": "summary/lee-lower-limb.jpg",
      "pdf": "summary/lee-lower-limb.pdf",
-     "src": "25 학습부 01번(검안) · 하지의 외상 — 2026 강의 19"
+     "src": "25 학습부 01번(검안) · 하지의 외상 — 2026 강의 15"
     },
     {
      "title": "스포츠 의학 — 손상·검사·원인 근육 짝",
      "html": "summary/lee-sports.html",
      "img": "summary/lee-sports.jpg",
      "pdf": "summary/lee-sports.pdf",
-     "src": "25 학습부 02번(검안) · 스포츠 의학 — 2026 강의 20"
+     "src": "25 학습부 02번(검안) · 스포츠 의학 — 2026 강의 16"
     }
    ]
   }

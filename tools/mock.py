@@ -40,6 +40,18 @@ def lecture_hours(slug):
     for n in sorted(per):
         o = out.setdefault(prof[n], {'hours': 0, 'lectures': []})
         o['hours'] += len(per[n]); o['lectures'].append(n)
+    # 학습부 번호가 없는 같은 과목 수업(보강, "5근골격계 종양학(조용진) 13:30~15:30" 같은 칸)도 그 교수님 시간에 더한다
+    # (2026-12-11 근골격학 v281). 조건: 과목 강의 기간 안 · 이 과목 강의가 있는 교수 · 강의명에 과목 표기(drive_names)가 있음.
+    days = [l['date'] for l in tt.get('lectures', []) if l['term'] == s['term'] and not l['red']
+            and any(k['prefix'] == s['prefix'] for k in l['keys'])]
+    for l in tt.get('lectures', []):
+        if l['term'] != s['term'] or l['red'] or l['keys'] or not days or not (min(days) <= l['date'] <= max(days)):
+            continue
+        p = l['prof'] or (re.search(r'\(([가-힣]{2,4})\)', l['title']) or [None, None])[1]
+        if p not in out or not any(d in l['title'] for d in s['drive_names']):
+            continue
+        label = '보강' if '보강' in l['title'] else re.sub(r'^\d+|\(.*$', '', l['title']).strip()
+        out[p]['hours'] += len([x for x in l['periods'] if x != '점심']); out[p]['lectures'].append(label)
     return out, tt.get('title') or tt.get('version')
 
 

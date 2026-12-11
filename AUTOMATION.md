@@ -49,7 +49,13 @@ mkdir -p /tmp/work
    git checkout -B auto/timetable-<vNNN> origin/main     # <vNNN>: title 앞의 버전 (예: v263). 위 목록에 같은 이름이 있으면 이 단계 전체를 건너뛴다
    python3 tools/timetable.py parse /tmp/work/timetable.xlsx --title "<1에서 받은 title>"
    ```
-   - 출력이 `버전 변경 기록:`이면 `python3 tools/build.py`로 홈을 다시 만든 뒤 `state/timetable.json logs/timetable.log index.html timetable.json`만 커밋·푸시한다. 3-11과 같은 REST 방식으로 PR을 만든다(제목 `시간표 버전 기록 (vNNN)`, 본문에 logs 마지막 줄).
+   - 출력이 `버전 변경 기록:`이면 `python3 tools/build.py`로 홈과 과목 페이지를 다시 만든 뒤 `state/timetable.json logs/timetable.log index.html timetable.json`과 **build가 바꾼 `*/index.html`·`*/lectures.json`**(과목 페이지의 모의시험 수업 시간·시간표 탭 반영 단계가 시간표에서 나온다)만 커밋·푸시한다(`git add state/timetable.json logs/timetable.log index.html timetable.json $(git diff --name-only -- '*/index.html' '*/lectures.json')`). 3-11과 같은 REST 방식으로 PR을 만든다(제목 `시간표 버전 기록 (vNNN)`, 본문에 logs 마지막 줄).
+     2026-12-11 v281에서 이 두 가지를 빼고 커밋해, 근골격학 페이지가 옛 시간표(강의 24개)의 모의시험 배분으로 남았다.
+   - `⚠ 강의 목록 변경: <과목> …`이 나오면(강의 번호마다 강의명·교수가 달라짐) 그 과목이 done이고 시험 전이면 **시간표 PR을 머지한 뒤** 그 과목의 강의 번호를 새 시간표로 옮긴다. 옮기지 않으면 문항 근거(B)·요약표·홍렌AI 색인의 강의 번호가 다른 강의를 가리키고, 5단계 재검증이 새 학습부(새 번호)를 엉뚱한 문항에 맞춘다.
+     1. `git checkout -B auto/<slug>-renumber-$D origin/main` 후 옛 번호 → 새 번호 대응을 강의명·교수로 정한다(경고 줄에 바뀐 번호가 모두 나온다). 강의가 합쳐지거나 이름이 바뀌면 같은 교수님의 가장 가까운 주제로 옮기고, 학습부 번호가 없어진 강의는 이름으로 적는다(`21:근골격계 종양학`).
+     2. `python3 tools/renumber_lectures.py <slug> --map "8:17,9:3,…" --dry`로 확인한 뒤 `--dry` 없이 실행한다(B·chapters·summary src·홍렌AI 색인 번호와 파일·trends 강의 번호를 바꾼다).
+     3. meta.json `notes`와 trends.json 문장 중 강의 수·강의 번호를 말하는 곳을 손으로 고치고 `updated`를 오늘로, build → validate → smoke → PR(제목 `<과목명> 강의 번호를 시간표 vNNN에 맞춤`, 본문에 대응표) → 3-12 머지. 리포트에 "강의 번호 변경 (날짜)" 절을 더한다. 예: 2026-12-11 근골격학(v281).
+     4. 6단계 보고에 경고 줄과 대응을 적는다.
    - `버전 그대로:`이면 커밋하지 않는다.
    - `⚠ config/subjects.yaml에 없는 접두어`가 나오면, 그 접두어가 새 과목이면 6단계 보고에 적는다(설정을 마음대로 추가하지 않는다).
 4. `git checkout main && git pull` 후 같은 parse 명령을 한 번 더 실행해 작업 트리에 최신 `state/timetable.json`을 둔다. 이 파일과 `logs/timetable.log`, `index.html`, `timetable.json`은 과목 PR에 넣지 않는다(커밋 전에 `git checkout -- state/timetable.json logs/timetable.log index.html timetable.json`).
@@ -303,7 +309,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
 ## 6. 마지막 보고 (세션 끝 메시지)
 
 짧게 쓴다.
-- 시간표 버전(바뀌었으면 이전 → 새 버전)
+- 시간표 버전(바뀌었으면 이전 → 새 버전). `⚠ 강의 목록 변경`이 나왔으면 그 과목과 옮긴 강의 번호
 - 오늘 처리한 과목과 PR 링크, 머지 여부(머지 못 했으면 이유). 없으면 "처리할 과목 없음"
 - 매일 점검(`daily`) 과목마다 결과: 반영한 강의·PR 링크 또는 "아직 없음"
 - 내일로 넘긴 과목
@@ -323,7 +329,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
 | `src/ask.js · ask-core.js` → `assets/` · `cloudflare/` · `config/ask.json` | 「홍렌AI」 패널 · AI 답변 Worker(배포는 cloudflare/README.md) · Worker 주소 |
 | `reports/<slug>.md` | 수집·판단 리포트 |
 | `docs/variation-rules.md` | 변형 규칙 |
-| `tools/` | timetable.py · state.py · extract_haeseol.py · compare_years.py · assemble.py · validate.py · build.py · pdf.py · smoke.js |
+| `tools/` | timetable.py · renumber_lectures.py(시간표 강의 번호 변경 반영, 1단계) · state.py · extract_haeseol.py · compare_years.py · assemble.py · validate.py · build.py · pdf.py · smoke.js |
 
 ## 부록 B. 이번 구조를 만들 때 확인한 사실 (2026-11-16)
 
