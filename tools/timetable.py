@@ -196,6 +196,19 @@ def main():
                     o = prev.get('subjects', {}).get(k)
                     if o and (o['start'], o['exam']) != (v['start'], v['exam']):
                         changes.append(f"{v['name']} 시작 {o['start']}→{v['start']} 시험 {o['exam']}→{v['exam']}")
+            # 강의 목록(번호 → 강의명·교수)이 바뀐 과목: 사이트 데이터의 강의 번호를 옮겨야 할 수 있다(2026-12-11 근골격학 v281)
+            relist = []
+            if prev:
+                for sc in cfg['subjects']:
+                    o = {l['num']: (l['title'], l['prof']) for l in lectures_of(prev, cfg, sc['slug'])}
+                    n = {l['num']: (l['title'], l['prof']) for l in lectures_of(data, cfg, sc['slug'])}
+                    if o and o != n:
+                        diff = [f"{k:02d} {o.get(k, ('없음',))[0]}→{n.get(k, ('없음',))[0]}"
+                                for k in sorted(set(o) | set(n)) if o.get(k) != n.get(k)]
+                        relist.append(sc['name'])
+                        print(f"⚠ 강의 목록 변경: {sc['name']} ({sc['slug']}) 강의 {len(o)}→{len(n)}개 · " + ', '.join(diff))
+                if relist:
+                    changes.append('강의 목록 변경 ' + '·'.join(relist))
             line = f"{data['fetched']}  {prev['title'] if prev else '(처음)'} → {data['title']}"
             if changes:
                 line += '  | ' + '; '.join(changes)
