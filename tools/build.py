@@ -142,6 +142,10 @@ def build_subject(slug):
     meta, qs = load_subject(slug)
     past = [x for x in qs if not x.get('v')]
     ptag.apply(meta, past)  # 교수님별 세부 태그(야마·선지 변형·발문 변형·탈마) → meta.ch[].tag·tcnt·twhy
+    dp = R / 'data' / slug / 'extra_dapchi.json'  # 답치기 PDF 대상 교수님 → 경향 분석 탭에 「답치기」 태그
+    if dp.exists():
+        cfg, prof = json.loads(dp.read_text()), {c['id']: c['prof'] for c in meta['ch']}
+        meta['dapchi'] = [{'prof': prof[p['ch']], 'why': p.get('trend', '')} for p in cfg.get('profs', []) if p.get('ch') in prof]
     var = [x for x in qs if x.get('v')]
     years = sorted(meta.get('years', []))
     yr = f"{years[0]}–{years[-1]}" if years else ''
