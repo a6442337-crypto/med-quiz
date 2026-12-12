@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 26Pま(올해 교수님 강조)와 2020~2025 기출에 나온 내용 위주이며, 표 안 사진은 기출 사진입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
   "profs": [
     {
@@ -241,7 +241,7 @@
           "html": "summary/kimdh-neuro-ophthalmology.html",
           "img": "summary/kimdh-neuro-ophthalmology.jpg",
           "pdf": "summary/kimdh-neuro-ophthalmology.pdf",
-          "src": "26 학습부 24번(초안) · 신경안과학 (사진은 2025 기출 그림)"
+          "src": "26 학습부 24번(검안) · 신경안과학 (사진은 2025 기출 그림)"
         }
       ]
     },
@@ -253,14 +253,14 @@
           "html": "summary/kimms-skin-tumors.html",
           "img": "summary/kimms-skin-tumors.jpg",
           "pdf": "summary/kimms-skin-tumors.pdf",
-          "src": "26 학습부 27번(초안) · 가려움증, 피부질환, 피부부속기, 탈모, 표피 및 부속기의 모반과 종양, 광의학 (종양·광의학 부분)"
+          "src": "26 학습부 27번(검안) · 가려움증, 피부질환, 피부부속기, 탈모, 표피 및 부속기의 모반과 종양, 광의학 (종양·광의학 부분)"
         },
         {
           "title": "가려움증·유전·물리·물집 질환·성매개감염 — 결절양진·발모벽, 결절경화증·신경섬유종증, 굳은살·티눈, 천포창, 매독, 옴, 탈모",
           "html": "summary/kimms-pruritus-genetic-bullous.html",
           "img": "summary/kimms-pruritus-genetic-bullous.jpg",
           "pdf": "summary/kimms-pruritus-genetic-bullous.pdf",
-          "src": "26 학습부 27번(초안) · 가려움증, 피부질환, 피부부속기, 탈모 (여러 가지 피부질환 부분)"
+          "src": "26 학습부 27번(검안) · 가려움증, 피부질환, 피부부속기, 탈모 (여러 가지 피부질환 부분)"
         }
       ]
     }
