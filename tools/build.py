@@ -89,8 +89,9 @@ def wrap_dots(frag):
 def merge_summary_pdfs(slug, meta, summary):
     """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로,
     교수님마다(표가 2개 이상일 때) <slug>/summary/prof-NN.pdf (NN: 파트 순서). 표가 1개면 그 표 PDF를 그대로 쓴다.
+    총정리표가 2개 이상이면 그것만 모은 <slug>/summary/total.pdf도 만든다.
     PDF마다 책갈피(교수님 › 표 제목)를 단다. 원본 PDF가 그대로면 다시 만들지 않는다(커밋마다 바이트가 바뀌지 않게
-    data/<slug>/summary_merged.json에 원본 해시를 적어 둔다). 반환: {'all': 경로, 'profs': {교수: 경로}}"""
+    data/<slug>/summary_merged.json에 원본 해시를 적어 둔다). 반환: {'all': 경로, 'profs': {교수: 경로}, 'total': 경로(있을 때)}"""
     from pypdf import PdfReader, PdfWriter
     order = list(dict.fromkeys(c['prof'] for c in meta['ch']))
     byp = {p['prof']: [i for i in p.get('items', []) if i.get('pdf') and (R / slug / i['pdf']).exists()] for p in summary.get('profs', [])}
@@ -102,6 +103,9 @@ def merge_summary_pdfs(slug, meta, summary):
     targets = {f'summary/prof-{n + 1:02d}.pdf': [(p, its)] for n, (p, its) in enumerate(groups) if len(its) > 1}
     for n, (p, its) in enumerate(groups):
         out['profs'][p] = f'summary/prof-{n + 1:02d}.pdf' if len(its) > 1 else its[0]['pdf']
+    if len(total) > 1:  # 총정리표만 모은 한 파일 (총정리 요약자료의 한 번에 받기 버튼)
+        targets['summary/total.pdf'] = [('총정리', total)]
+        out['total'] = 'summary/total.pdf'
     targets['summary/all.pdf'] = groups + ([('총정리', total)] if total else [])
     if sum(len(its) for _, its in targets['summary/all.pdf']) < 2:
         del targets['summary/all.pdf']
@@ -126,7 +130,8 @@ def merge_summary_pdfs(slug, meta, summary):
                 if top is None:
                     top = w.add_outline_item(p if p == '총정리' else f'{p} 교수님', start)
                 w.add_outline_item(i['title'], start, parent=top)
-        w.add_metadata({'/Title': f"{meta['name']} 요약자료" + ('' if dst.endswith('all.pdf') else f' — {gs[0][0]} 교수님'), '/Producer': '홍렌의 서재'})
+        sub = '' if dst.endswith('all.pdf') else ' — 총정리' if dst.endswith('total.pdf') else f' — {gs[0][0]} 교수님'
+        w.add_metadata({'/Title': f"{meta['name']} 요약자료{sub}", '/Producer': '홍렌의 서재'})
         w.compress_identical_objects()  # 표들이 같이 쓰는 글꼴 등 중복 제거
         w._ID = None
         with open(R / slug / dst, 'wb') as f:
