@@ -139,13 +139,16 @@ const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
 const MG=S.merged||{},nAll=profs.reduce((a,p)=>a+byP[p].items.filter(x=>x.pdf).length,0)+(S.total||[]).filter(x=>x.pdf).length;
 const fn=s=>`${M.name} 요약자료${s?' - '+s:''}.pdf`;
 const allDl=MG.all?`<div class="alldl"><a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a><small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small></div>`:'';
+/* 총정리표 합본(총정리표 2개 이상일 때): 총정리 요약자료 위쪽 한 번에 받기 */
+const nTot=(S.total||[]).filter(x=>x.pdf).length;
+const totDl=MG.total?`<div class="alldl"><a href="${esc(MG.total)}" download="${esc(fn('총정리'))}">총정리표 PDF 한 번에 받기</a><small>총정리표 ${nTot}개를 한 파일로 · 책갈피로 표 이동</small></div>`:'';
 /* 교수님별 바깥 링크(summary.json profs[].links: [{label,url}]) — PDF 받기 버튼 바로 오른쪽, 새 탭 */
 const profLinks=p=>(byP[p].links||[]).filter(l=>/^https:\/\//.test(l.url||'')).map(l=>`<a class="ext" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||'열기')}</a>`).join('');
 const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length,lk=profLinks(p);return f||lk?`<div class="pdl">${f?`<a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a>`:''}${lk}${f?`<small>정리표 ${n}개${n>1?' · 한 파일':''}</small>`:''}</div>`:''};
 root.innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
 ${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
-+((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>
++((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>${totDl}
 ${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'');
 /* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ── */
 const designW=t=>{const m=parseFloat(getComputedStyle(t).minWidth);return m>0?m:900};
