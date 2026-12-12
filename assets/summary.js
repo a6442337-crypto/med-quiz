@@ -17,6 +17,8 @@ const CSS = `#smv .panel h1{font-size:22px;margin:4px 0 2px}
 #smv .alldl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
 #smv .alldl a{font-size:13.5px;font-weight:700;color:#fff;background:var(--pri);border-radius:9px;padding:7px 14px;text-decoration:none}
 #smv .alldl small{color:var(--mute);font-size:12px}
+#smv .alldl a.ext{background:var(--c0F1719,#0f1719);color:#fff}
+#smv .alldl a.ext::after{content:" ↗"}
 #smv figure .dl{display:flex;gap:6px;margin:0 0 8px}
 #smv figure .dl a{font-size:12.5px;font-weight:600;color:var(--c1748B8,#1748B8);background:var(--cEEF3FF,#EEF3FF);border-radius:8px;padding:4px 10px;text-decoration:none}
 #smv .sheet{overflow:hidden;border:1px solid var(--line);border-radius:6px;position:relative}
@@ -138,12 +140,15 @@ const lec=p=>M.ch.filter(c=>c.prof===p).map(c=>c.title).join(' · ');
 /* 표 PDF 합본(build.py가 만듦): 과목 전체 한 파일 + 교수님별 한 파일 */
 const MG=S.merged||{},nAll=profs.reduce((a,p)=>a+byP[p].items.filter(x=>x.pdf).length,0)+(S.total||[]).filter(x=>x.pdf).length;
 const fn=s=>`${M.name} 요약자료${s?' - '+s:''}.pdf`;
-const allDl=MG.all?`<div class="alldl"><a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a><small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small></div>`:'';
+/* 과목 공통 바깥 링크(summary.json links: [{label,url}]) — 「전체 표 PDF 한 번에 받기」 바로 오른쪽, 새 탭 */
+const extA=ls=>(ls||[]).filter(l=>/^https:\/\//.test(l.url||'')).map(l=>`<a class="ext" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||'열기')}</a>`).join('');
+const topLk=extA(S.links);
+const allDl=MG.all||topLk?`<div class="alldl">${MG.all?`<a href="${esc(MG.all)}" download="${esc(fn(''))}">전체 표 PDF 한 번에 받기</a>`:''}${topLk}${MG.all?`<small>교수님 순서대로 정리표 ${nAll}개를 한 파일로 · 책갈피로 교수님·표 이동</small>`:''}</div>`:'';
 /* 총정리표 합본(총정리표 2개 이상일 때): 총정리 요약자료 위쪽 한 번에 받기 */
 const nTot=(S.total||[]).filter(x=>x.pdf).length;
 const totDl=MG.total?`<div class="alldl"><a href="${esc(MG.total)}" download="${esc(fn('총정리'))}">총정리표 PDF 한 번에 받기</a><small>총정리표 ${nTot}개를 한 파일로 · 책갈피로 표 이동</small></div>`:'';
 /* 교수님별 바깥 링크(summary.json profs[].links: [{label,url}]) — PDF 받기 버튼 바로 오른쪽, 새 탭 */
-const profLinks=p=>(byP[p].links||[]).filter(l=>/^https:\/\//.test(l.url||'')).map(l=>`<a class="ext" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||'열기')}</a>`).join('');
+const profLinks=p=>extA(byP[p].links);
 const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length,lk=profLinks(p);return f||lk?`<div class="pdl">${f?`<a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a>`:''}${lk}${f?`<small>정리표 ${n}개${n>1?' · 한 파일':''}</small>`:''}</div>`:''};
 root.innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
