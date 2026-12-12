@@ -5,6 +5,8 @@
       drive-mcp read_drive_file로 받은 학습부 본문(1부, 2부 … 순서대로)을 정리해
       data/<slug>/ask/lecNN.txt 로 저장하고 data/<slug>/ask/lectures.json 에 등록한다.
       같은 강의를 다시 add 하면 덮어쓴다(초안 → 검안 교체).
+  python3 tools/ask_index.py scrub <slug …>
+      이미 저장된 lecNN.txt에서 학생 이름(names_in)을 다시 찾아 지운다.
   python3 tools/ask_index.py build <slug>
       data/<slug>/ask/ → <slug>/ask/ (meta.json, t/NN.json 역색인, c/NN.json 조각). build.py가 자동으로 부른다.
 
@@ -32,6 +34,9 @@ SKIP_START = re.compile(r'^(관련 기출|\d{4}\s*기출문제)')
 SKIP_END = re.compile(r'^(문제 해설|관련 이론)')
 
 
+NOT_NAMES = {'학번', '이전', '작년', '올해', '전년', '신경계', '감각계', '내분비', '근골격', '순환기', '호흡기', '소화기', '작년도', '올해의', '이번년'}
+
+
 def names_in(text):
     """학생 이름 후보: 파일 제목 '261120 박건P 김태민', '검안자 안성민', '맡은 나민서입니다', '검안을 맡은 박지영입니다'"""
     ns = set(re.findall(r'\d{6}\s*[가-힣]{2,4}\s*[Pp]\s+([가-힣]{3})(?![가-힣])', text))
@@ -39,6 +44,26 @@ def names_in(text):
     ns |= set(re.findall(r'맡은\s*([가-힣]{3})입니다', text))
     ns |= set(re.findall(r'교수님\s*\d{1,2}번\s*([가-힣]{3})', text))  # 쪽 머리글(뒤 글자와 붙어 나올 수 있음)
     ns |= set(re.findall(r'([가-힣]{3})\s*학우', text))
+    ns |= source_names(text)
+    return {n for n in ns if not n.endswith('께서') and n not in NOT_NAMES}
+
+
+def source_names(text):
+    """기출 복원 '[출처] … 15학번 ○○○ 학습부 / 복원자: ○○○ (전화)' 줄의 학생 이름"""
+    ns = set()
+    for l in text.split('\n'):
+        if '[출처]' in l or '복원자' in l:
+            for p in (r'복원자\s*:?\s*([가-힣]{3})(?![가-힣])', r'학번\s*([가-힣]{3})\s*학습부',
+                      r'(?<![가-힣])([가-힣]{3})\s*\(\s*\)'):
+                ns |= {n for n in re.findall(p, l) if not n.endswith('께서') and n not in NOT_NAMES}
+    # '… 김효진학습부', '32번 김 면 학습부': 학습부 앞 낱말은 강의 제목일 수도 있어(중이염 학습부) 본문에 안 나오는 것만
+    lines = text.split('\n')
+    body = ''.join(l for l in lines if '[출처]' not in l and '복원자' not in l).replace(' ', '')
+    for l in lines:
+        if '[출처]' in l:
+            for n in re.findall(r'(?<![가-힣])([가-힣]{3}|[가-힣] ?[가-힣])\s?학습부', l):
+                if n not in NOT_NAMES and n.replace(' ', '') not in body:
+                    ns.add(n)
     return ns  # 성+이름 세 글자만(두 글자로 지우면 본문 단어가 지워짐)
 
 
@@ -185,9 +210,18 @@ def main():
     p.add_argument('--title', required=True); p.add_argument('--prof', required=True)
     p.add_argument('--ver', choices=['초안', '검안', '25검안'], required=True); p.add_argument('files', nargs='+')
     p = sp.add_parser('build'); p.add_argument('slug')
+    p = sp.add_parser('scrub'); p.add_argument('slugs', nargs='+')
     a = ap.parse_args()
     if a.cmd == 'add':
         cmd_add(a)
+    elif a.cmd == 'scrub':
+        for slug in a.slugs:
+            for f in sorted((R / 'data' / slug / 'ask').glob('lec*.txt')):
+                t = f.read_text(); ns = source_names(t)
+                for n in sorted(ns, key=len, reverse=True):
+                    t = t.replace(n, '')
+                if ns:
+                    f.write_text(t); print(f'{slug}/{f.name}: 이름 {len(ns)}개 지움')
     else:
         n = build(a.slug)
         size = sum(f.stat().st_size for f in (R / a.slug / 'ask').rglob('*.json')) if n else 0
