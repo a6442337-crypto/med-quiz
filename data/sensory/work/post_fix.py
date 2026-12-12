@@ -22,7 +22,8 @@ for q in D:
     for k in q.get('keys', []):
         if k in NOTE and NOTE[k] not in q.get('N', ''):
             q['N'] = (q['N'] + ' · ' if q.get('N') else '') + NOTE[k]
-    if '20-2Q-17' in q.get('keys', []) and '그림 누락' not in q['stem']:
+    # 2026-12-12: 26 학습부 25번(검안)의 같은 증례 CT로 그림을 채움 → img가 있으면 누락 표시를 붙이지 않는다
+    if '20-2Q-17' in q.get('keys', []) and not q.get('img') and '그림 누락' not in q['stem']:
         q['stem'] += MISS
 P.write_text(json.dumps(D, ensure_ascii=False, indent=0))
 print('post_fix ok')
