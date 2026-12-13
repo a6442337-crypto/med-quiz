@@ -64,6 +64,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table.total b{color:inherit}
 :is(#smv,#zv) .sheet .wang{color:var(--cC4161C,#c4161c);font-weight:800}
 :is(#smv,#zv) .sheet .wtag{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:700;color:#fff;background:var(--cC4161C,#c4161c);border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px}
+:is(#smv,#zv) .sheet .yg{display:inline-block;margin-right:3px;font-size:10.5px;font-weight:800;color:#fff;background:var(--cE8590C,#e8590c);border-radius:4px;padding:0 5px;line-height:1.5;vertical-align:1px;white-space:nowrap}
 :is(#smv,#zv) .sheet table.total tr.grp td{background:var(--cE3E9F3,#e3e9f3);color:var(--c2F4A6D,#2f4a6d);font-weight:800;font-size:13.5px}
 :is(#smv,#zv) .sheet table.total td.pt{background:var(--cFFF8EC,#fff8ec)}
 :is(#smv,#zv) .sheet table.total td figure{margin:6px 0 0}
