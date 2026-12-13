@@ -7,10 +7,10 @@
   {title, file(<slug>/ 아래 경로), notes[], profs:[{ch, years[], lectures, trend, ref?{ids[], who}}]}
 문항·답·해설은 data/<slug>/past.json(사이트와 같은 26 학습부 기준 답)에서 가져온다.
 같은 문항(연도 태그가 여러 개)은 한 번만 싣고, 지문이 비슷한데 선지가 바뀐 짝은 ≈ 표시로 적는다.
-PDF는 headless Chrome(google-chrome)으로 만든다(신경계학 답치기 PDF와 같은 방식).
+PDF는 headless Chrome(google-chrome)으로 만든다(신경계학 답치기 PDF와 같은 방식). Chrome이 없으면 weasyprint로 만든다.
 meta.json extra_pdfs에 {label:'답치기 PDF', file}을 넣으면 build가 과목 페이지 탭에 링크를 단다.
 """
-import argparse, difflib, html, json, pathlib, re, subprocess, sys, tempfile
+import argparse, difflib, html, json, pathlib, re, shutil, subprocess, sys, tempfile
 
 R = pathlib.Path(__file__).resolve().parent.parent
 CIR = '①②③④⑤⑥⑦'
@@ -182,6 +182,12 @@ def main():
         pathlib.Path(a.html).write_text(page)
     out = R / a.slug / cfg['file']
     out.parent.mkdir(parents=True, exist_ok=True)
+    if not shutil.which('google-chrome'):
+        # Chrome이 없는 환경(클라우드 세션 등): weasyprint로 만든다(tools/setup_env.sh가 준비)
+        from weasyprint import HTML
+        HTML(string=page, base_url=str(R / a.slug) + '/').write_pdf(str(out))
+        print(f'{out.relative_to(R)} · {total}문항 (weasyprint)')
+        return
     with tempfile.TemporaryDirectory() as td:
         h = pathlib.Path(td) / 'book.html'
         h.write_text(page)
