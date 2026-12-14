@@ -32,7 +32,8 @@
   },
   "25-42": {
    "r": [
-    "kim-ey-adolescence#월경전증후군"
+    "kim-ey-adolescence#월경전증후군",
+    "kim-ey-adolescence#월경 곤란"
    ]
   },
   "25-56": {
@@ -148,8 +149,8 @@
   },
   "25-60": {
    "r": [
-    "kim-ey-growth#장기별 성장 유형",
-    "kim-ey-growth#신체 비례"
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#장기별 성장 유형"
    ]
   },
   "25-70": {
@@ -215,6 +216,7 @@
   },
   "21-05": {
    "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
     "kim-ey-growth#장기별 성장 유형"
    ]
   },
@@ -240,8 +242,8 @@
   },
   "26-21": {
    "r": [
-    "kim-ey-growth#체중",
-    "kim-ey-growth#두위·숫구멍·치아"
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#체중"
    ]
   },
   "26-35": {
@@ -271,8 +273,7 @@
   },
   "26-49": {
    "r": [
-    "ahn-development#소근육 운동",
-    "ahn-development#대근육 운동"
+    "ahn-development#소근육 운동"
    ]
   },
   "26-53": {
@@ -331,8 +332,8 @@
   },
   "22-09": {
    "r": [
-    "ahn-development#대근육 운동",
-    "ahn-development#소근육 운동"
+    "ahn-development#소근육 운동",
+    "ahn-development#대근육 운동"
    ]
   },
   "22-10": {
@@ -1819,6 +1820,111 @@
    "r": [
     "yang-psych-disorders#야뇨증 정의",
     "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "V01": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "V02": {
+   "r": [
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "V03": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "V04": {
+   "r": [
+    "kim-ey-adolescence#무월경"
+   ]
+  },
+  "V05": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "V06": {
+   "r": [
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "V07": {
+   "r": [
+    "ahn-development#발달 지연 원인 검사"
+   ]
+  },
+  "V08": {
+   "r": [
+    "ahn-development#대근육 운동",
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "V09": {
+   "r": [
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "V10": {
+   "r": [
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "V11": {
+   "r": [
+    "choi-gi-jaundice#모유 관련 황달",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "V12": {
+   "r": [
+    "choi-anomaly-infection#신생아 저칼슘혈증"
+   ]
+  },
+  "V13": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "V14": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "V15": {
+   "r": [
+    "joo-malnutrition-tpn#재섭취증후군"
+   ]
+  },
+  "V16": {
+   "r": [
+    "joo-nutrition#초유"
+   ]
+  },
+  "V17": {
+   "r": [
+    "yang-psychosomatic#섭식장애"
+   ]
+  },
+  "V18": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "V19": {
+   "r": [
+    "yang-psych-disorders#야뇨증 정의",
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "V20": {
+   "r": [
+    "yang-psych-disorders#야경증 vs 악몽",
+    "yang-psych-disorders#수면장애"
    ]
   }
  }
