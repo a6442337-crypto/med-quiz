@@ -1,0 +1,3463 @@
+Ⅰ. History
+Ⅱ. Introduction
+1. Anatomy
+2. Control of ventilation
+3. Basic procedure in chest trauma
+4. Different approach in chest trauma
+5. Approaches to the management of chest trauma
+6. Primary aim in the management of chest injuries
+7. Basic difference between chest injuries and other body trauma
+8. Chest physiotherapy
+9. acute circulatory failure
+10. Potentially acutely lethal injuries of the chest & their management
+11. Procedure of thoracic trauma
+12. Mechanism of development of cardiorespiratory failure
+13. Immediate treatment of life-threatening situations
+14. Thoracotomy
+15. Diagnostic test
+Ⅲ. Chest Trauma – 각론
+1. Rib Fracture
+2. Flail Chest
+3. Sternal Fracture
+4. Traumatic Pneumothorax
+5. Traumatic Hemothorax
+6. Traumatic Asphyxia
+7. Pulmonary Injury
+8. Laryngeal Injury
+9. Tracheobronchial Injury
+10. Great Vessel Injury
+11. Cardiac Injury
+12. Diaphragm Injury
+13. Esophageal Injury
+## 수업 전 퀴즈
+둔상에 의한 대동맥 등 대혈관 파열이 발생하는 가장 흔한 물리적 기전
+1) 지속적인 양압 환기 2) 심폐소생술 중 흉부 압박 3) 급격한 속도 변화로 인한 감속 손상(Deceleration injury) 4) 전면 부위의 얕은 자상(관통상) 5) 극심한 기침으로 인한 자발성 파열
+늑골 골절 환자에서 골다공증 및 노쇠 등의 이유로 인해 유병률과 사망률이 최대 5배까지 급증하는 고위험 기준 연령은
+1) 45세 이상 2) 50세 이상 3) 55세 이상 4) 60세 이상 5) 65세 이상
+둔상으로 인한 연가양 흉곽(Flail chest)의 정의로 가장 정확한 것은
+1) 1개의 늑골이 3군데 이상 부러진 상태 2) 2개의 늑골이 단일 부위에서 부러진 상태 3) 4개 이상의 늑골이 2군데 이상 부위에서 골절된 상태 4) 흉골이 세로로 완전히 파열된 상태 5) 하부 늑골 2개가 척추와 분리된 상태
+흉부 외상(chest trauma)에 의한 인류 역사상 가장 오래된 의학적 기록이 담긴 기원전 3000년경 이집트 문헌은?
+1) 히포크라테스 선서 2) 에드윈 스미스 외과 파피루스(Edwin Smith Surgical Papyrus) 3)갈레노스 외과술 4) 에베르스 파피루스 5) 아비센나의 의학 정전
+외상성 질식(Traumatic Asphyxia) 환자의 전형적인 임상 징후에 해당하지 않는 것
+1) 결막하 출혈 (Subconjunctival hemorrhage) 2) 안면경부 청색증(Cervicofacial cyanosis) 3)안면 부종 (Facial edema) 4) 흉부 방사선 사진(Chest X-ray) 상의 심각한 다발성 폐 음영 및 기흉 5) 두부 혈관의 울혈 및 점막 점상 출혈
+정답 : 3 5 3 2 4
+26pf) 지금 의료에서 가장 심각한 문제는 필수 의료 인력이 부족한 것이고, 다른 하나는 의료비를 줄이기 위해서 재택의료 혹은 통합 돌봄 서비스 같은 것이 생겨나는 것이다. 이 때문에 요양병원이 많이 없어지고 요양원이 생기고 있다. 이 둘은 의사보유 여부가 다르다. 노인의 정의는 65세 이상인 사람이다. 어떻게 환자를 이송할 것인지가 큰 문제이다. 외상의 가장 큰 문제는 출혈이다. 출혈로 인한 hypovolemic shock에서 가장 이상적인 수액은 plasma solution(plasmalyte)이다. 이상적인 수액은 수액이 intracellular space로 가장 많이 가는 것이고, plasma solution, Hartmann’s solution, normal saline의 농도나 이들 간의 차이점은 알아야한다. 외상에서 가장 중요한 것은 hypovolemic shock을 막기 위해서 가슴에서 피가 날 때 묶고 압박하는 것이다. 그 다음 피해에 대응해야한다. 크로스매칭없이 그냥 줄 수 있는 universal blood type은 O형이다.
+Ⅰ. History
+1. The earliest recorded reference to thoracic trauma
+- Edwin Smith Surgical Papyrus 3000 B.C : Trauma에 대한 가장 오래된 기록
+2. Thoracic trauma
+- 흉부외과에서 외상은 1, 2차 세계대전 등 전쟁을 통해 많이 발전됨
+① 1/4 of on-battlefield deaths
+② up to 20% of all battlefield injuries(전쟁의 20% 이상에서 외상이 사망의 원인이 됨)
+-제1, 2차 세계대전을 통해 다양한 기술이 발전하였고, 이로 인해 외상 치료도 발전하였다.
+-수액과 수혈의 발전, 투석기 등에 따라 외상환자의 사망률을 크게 낮춤
+25) 우리나라는 총상보다는 군상(blunt trauma)과 산업재해(추락사, 관통상)나 교통사고(둔상) 위주로 치료
+외상에서 가장 중요한 것은 출혈. -> 수혈의 발전
+26) Stretcher Car는 의료 현장에서 환자를 눕혀서 이동시키는 카트 형태의 의료 기기
+이 Stretch의 어원은 과거 전쟁 때 사람을 옮기던 나무와 큰 천으로 이루어진 부목으로부터 왔다.
+과거에는 말로 환자를 이동시켰다. 요즘에는 각 지역 15개의 외상센터에 모두 있는 닥터헬기뿐만 아니라 이제는 72인승 비행기를 이용해서 환자를 이송하려고 준비 중이다.
+Ⅱ. Introduction
+1. Anatomy : 해부학적인 구조를 정확히 이해해야 손상에 의한 정확한 위치를 이해할 수 있다
+1) Landmarks of body
+Thoracic level
+Anatomical structure
+T 2
+Suprasternal notch
+T 4 (Nipple 존재) 26Pま
+Tracheal bifurcation / Aortic arch
+T 6
+Pulmonary artery
+T 8
+Vena caval foramen in diaphragm
+T 10
+Esophageal hiatus in diaphragm, sternum의 끝
+T 12
+Aortic hiatus in diaphragm
+-Heart: T3 level에서 분지되어 심장은 왼쪽에 2/3 위치함
+-Diaphragm: 돔 모양을 보았을 때, 제일 높은 위치가 T7까지 올라가고 호흡에 따라서 내려오므로 흉부삽관을 시행할 때는 너무 아래에 넣으면 안된다. (적어도 T5-6에는 삽입해야 위치는 정확히 알아놔야 흉부삽관시 복강으로 들어가는 실수가 없다.)
+25) 제일 중요한 것이 있는 T2와 T4 level. T1~T12가 diaphragm 통해서 올라가있으며, 이를 통해 복부와 서로 경계되어있다.
+26) T4, T5 등 T3 이상에서 injury가 있으면 하반신마비가 온다. T4에서는 tracheal bifurcation이 일어나고 Nipple이 있기 때문에 중요하다.
+2) Surface anatomy
+Anterior View
+Posterior view
+a. Midsternal Line
+b. Parasternal Line
+c. Midclavicular Line
+a. Spinal Line
+b. Paravertebral Line
+c. Midscapular Line
+26) 복부는 4부분으로 나뉘는데, 흉부는 특징적인 구조들에 의해 나뉘어진다.
+긴장성 기흉이 생겼을 때 천자 위치는 Midclavicular line과 2nd ICS가 만나는 위치이다. (그 중에서도 혈관이나 신경 손상을 막기 위해서 3번째 갈비뼈 바로 윗부분을 해야합니다.)
+rib count는 위에서 아래로, 아래에서 위로 2가지 방법이 있다. 1st rib은 잘 안 만져지고 2nd부터 만져지는데, 비만인 사람은 만지기 힘들다. 11th, 12th rib은 뒤에서 쉽게 만져지는데, 10th rib부터는 앞에서도 만져진다. 이 방법 통해서 recount를 해보면 손상부위를 정확히 알 수 있다
+※ Lateral View : axillary line - 이런 line은 의무기록이나 환자의 이학적 소견 손상부위를 적는데 도움
+- 점선 : 왼쪽 → 오른쪽 순서대로
+┏ post. axillary line
+┣ mid. axillary line
+┗ ant. axillary line
+26초) 안읽으셔도 됩니다
+26pf) 교수님 개인적 생각에 실습은 1차진료를 볼 수 있게 되는 것이고, 1차진료를 볼 수 있다는 것은 이 환자를 내가 볼 수 있는 환자인지 판단하는 것이다. 치료까지 하는 것은 1차진료가 아니다. 대부분 본3 때 가장 인상깊은 것은 응급실에서 EKG를 찍는 것이라고들 말한다. 피부환자가 오면 피부에 대한 이학적인 검사를 해야하는데 다 CT찍는다. 물론 CT가 더 정확하니까 다들 찍겠지만, 1차진료를 하는데 있어서 피지컬이 중요하다. 실습 뛸 때 진단이나 의무기록에 대해서 어떻게 기록할지 고민을 좀 해야한다. 아무도 고민 안하고 꼼꼼히 적지도 않고 의료소송 증거가 되지 않기 위해서 간단하게 적는게 좋다고 배운다. 근데 시대가 변해서 인계를 해야하는데 예전처럼 계속 꼼꼼히 적지 않으니까 당직이 바뀔 때 환자 파악이 되지 않는다. 요즘 사람들이랑 나랑 생각이 좀 다르다. 진단의학 책도 없고 경과기록지를 어떻게 적는지도 아무리 찾아도 없다.
+rib은 12개지만 diaphragm이 많이 올라옴
+호흡할 때는 T6까지 올라올 수도
+복부비만 많으면 diaphragm 많이 올라와서 thoracocentesis나 초음파 할 때 위치를 잘 아는게 필요
+25) 흉부는 복부와 상관관계가 있어 오른쪽이 왼쪽보다 높게 되어 있다. 오른쪽에 liver가 있기 때문이다.
+좌측 우측은 post. axillary line, mid. axillary line, ant. axillary line으로 나눌 수 있다.
+복부는 쉽게 4개로 나누지만 흉부는 여러 가지 라인이 있어 거기에 따라서 나눈다.
+chest의 low lobe는 가려져 보이지 않을 수 있으므로 정확한 병변 유무를 알기 위해서 chest ap, rt/lt lateral view를 꼭 같이 찍어봐야 함
+-여러 종류의 line을 활용하여 surface anatomy의 위도/경도를 표현할 수 있음
+26) thoracic cavity는 lung을 제외하면 텅 빈 공간이어서 단순하다. 하지만 출혈이 생기면 복부보다 위험하다.
+- thoracic cavity는 크게 두 가지로 나뉜다 : lung과 양쪽 lung 사이의 mediastinum
+- mediatinum은 양쪽 lung 사이 공간으로 loose하게 연결되어 있어 infection 생기면 쭉 따라서 감염시 치명적이고 sepsis 확률 높아짐
+- anterior mediastinum, thoracic cavity, posterior mediastinum으로 구분되고 diaphragm은 liver
+때문에 오른쪽이 더 위로 올라와있음
+- 따라서, diaphragm 손상은 왼쪽이 더 흔함
+- 심장이 왼쪽에 치우쳐져 있어 lt. thoracic cavity가 rt. cavity보다 더 작음
+- aorta 손상: Ligamentum arteriosum 부분에서 제일 흔하다
+25)
+- pleura effusion 시 흉강에서 1000cc 이상 배액하면 pulmonary congestion, pulmonary edema 오기 때문에 그 이상 배액하면 안된다. 혈흉이 있을 때 initial로 1000cc 이상 나오면 지속적인 출혈이 있는 것이기 때문에 응급 개흉술을 해야한다는 기준이 된다. 25Pま 25Pま (26 언급 X, 퀴즈출제)
+- lung은 단순한 cavity이지만, 중간 mediastinum쪽은 aorta, esophagus 등 중요 장기가 있기 때문에 외상이 잘 발생하지 않는다. 하지만 injury가 발생한다면 아주 심한 trauma가 있을 수 있다.
+- ISS를 통해 중증도를 따져서 기준 6, 12점 이상이면 중증 외상으로 분류함. 현장에서는 기준에 따른 환자분류(살릴 수 있는 사람과 아닌 사람)를 가장 먼저 해야함.
+25참고) ISS (Injury Severity Score) :외상 중증도 점수
+1 ~ 8 : 경미 외상
+9 ~ 15 : 중등도 외상
+16 이상 : 중증 외상 (Severe trauma)
+75 : 최대치
+※ Root of neck
+: 여러 가지 great vessel이 지나가고 있음
+: 1st rib이 가장 중요하다.
+(first rib 포함 여부에 따라 질병 분류 코드가 달라질 만큼 first rib fracture는 합병증이 많다.)
+: 1st rib은 다른 11개의 rib과는 달리 딱딱하고 넓어
+여기에 fracture가 오면 중요 장기가 눌려 손상위험이 크다.
+→ Thoracic outlet syndrome
+: first rib fracture 시 vessel과 nerve가 compression, 특히 brachial plexus 손상되서 palsy
+26) Thoracic outlet syndrome은 호흡기 때 다시 자세히 설명
+cf) thoracic inlet = outlet (clinically)
+25)
+sternum manubrium과 body가 있고 옆에 cartilage가 있다. cartilage는 골절이 있으면 개인병원에서는 CT를 찍기 어려우므로 초음파로 진단한다. 또한 CT는 cartilage 골절을 놓치는 경우가 많기 때문에 그런 경우에는 bone scan(동위원소검사)을 통해서 측정한다. 즉, cartilage injury는 진단이 어렵기 때문에 이학적 검사로 의심하고 확진은 bone scan으로 한다.
+※ Lower rib fracture
+: diaphragm의 위치에 대한 주의가 필요
+: 복부 오른쪽 손상 시 간, 왼쪽 손상 시 비장 손상 가능성
+: 뒤쪽 손상 시 간, 비장, 신장이 손상 가능성
+25) 요즘엔 trauma series라고 해서 머리부터 발끝까지 CT르를 다 찍어서 fracture 놓치는 경우가 드물다.
+※ Diaphragm rupture
+diaphragm은 muscle portion과 membrane portion이 나눠져 있기 때문에 완전히 훅 찢어지지 않는 이상, CT 상에서 발견이 어렵다.
+Diaphragm injury -> 복부 hernia(Lt.는 쉽게 발견될 수 있지만, Rt.는 liver가 있으므로 delayed hernia 생기는 경우도 간혹 있다.) -> low rib fracture에서는 hernia 확인해봐야한다.
+- diaphragm의 위치가 올라가는 경우
+: 복부 비만(복압상승)
+: 나이(diaphragm의 약화)
+: blunt trauma
+여러분이 알아둬야 할 것! 이라고 말씀하셨습니다 25pま
+cartilage fracture가 있는 경우에는 발견하기가 어렵다.
+rib의 low portion에 fracture 있는 경우에는, liver나 spleen injury를 꼭 확인해봐야한다.
+복부 trauma가 있으면 diaphragm rupture도 꼭 확인해야한다.
+2. Control of ventilation 25,26)trauma에서는 hemorrhage control이 가장 중요
+1) 흉부 외상환자에게 가장 중요한 것은 Ventilation이다.
+ventilation은 muscle과 diaphragm의 움직임에 따라서 할 수 있다는 걸 알고 있어야 한다.
+25검) ‘환기는 기본적으로 호흡근과 횡경막의 움직임으로 이뤄진다’는 의미입니다.
+폐는 Ventilation과 Perfusion 두 가지 역할을 한다.
+- Ventilation : 기도를 통해서 공기를 배출하고 흡입
+- Perfusion : pulmonary artery와 vein을 통해 gas exchange
+폐의 상부는 Ventilation이 Perfusion보다 활발히 이루어지며
+하부는 반대로 Perfusion이 더욱 활발하고
+가운데 부분에서 ventilation과 perfusion이 균형을 이룬다.
+-> 이때 균형을 이루지 못하면 missmatch shunt가 일어났다고 한다.
+2) 실제 외상환자의 첫 번째 치료는 조직 손상, Vascular 손상에
+따른 Hemothorax, Blood control이다.
+즉, 혈압 유지, 출혈 처치, Damage control이다.
+3) C3~C4에 ventilation이나 respiration과 관련된 n. 들
+(ex : intercostal n.)이 지나가기 때문에 이 부위에 spine
+injury를 받으면 호흡 기능의 억제가 발생하여 자발호흡이
+약화된다. 이로 인해 폐에 secretion이 차게 되어 pneumonia
+발생하고, 사망할 수 있다. (특히 나이 많은 노인들)
+-> 그러므로 교통사고가 났을 때 가장 중요한 것은 Neck collar(목 고정대)이다.
+25) 경추 외상에서 가장 위험한 게 C6 이상으로 injury 받는 것. 이렇게 되면 ventilation에 문제가 생겨 평생 와상 상태로 ventilator 달고 지내다가 pneumonia로 사망한다.
+26) 외상환자에서 hypoventilation이 가장 문제인데, COPD나 해결되지 않는 lung 기능저하 등이 오기 때문이다.
+hypercapnia도 문제다.
+3. The basic procedure in chest trauma
+➤ 그림 : 흉부외상으로 인한 응급상황에서 시행하는 기본 처치들, 수술 전 처치
+왼쪽 위부터 차례대로
+Pharyngeal airway / Hands to flail chest
+Thoracocentesis / Covering open wound
+Tube thoracostomy / pericardiocentesis
+- hemothorax의 경우 고인 피 제거를 위해
+pericardium에 피,액체가 고인 경우
+Nasotracheal suction / Blood transfusion
+Tracheostomy / Intercostal nerve block
+→ 23,25년도 : chest trauma 환자들에서 중요한 것은 ventilation을 위한 airway 확보와 그 후에 circulation 유지이다.
+25) basic procedure in chest trauma
+1. airway 유지
+2. open pneumothorax가 생겼을 땐 three bandage(일단 막는다.)
+open pneumothorax는 lung collapse 돼서 안 펴지기 때문에 위험하다. 양압이 걸려 폐가 펴질 수 없으니, 일시적으로라도 막아주어 음압을 만들어준다.
+26)
+airway 유지
+rib 등의 fracture 때문에 생기는 traumatic pneumothorax, hemothorax
+heart 손상으로 인한 hemopericardium
+*chest open injury
+1. 막는다.
+2. 칼에 찔려 있을 때는 바로 빼지 않고, 수술실에서 조심스럽게 뺀다.
+3. hemopericardium, 즉 cardiac tamponade 생겼을 때 drainage 해준다.
+4. 출혈이 있으니 수액으로 보충해준다. (이때 모든 혈관이 collapse 되어 line 확보가 어려움)
+※3면 밀폐 드레싱(=three-way bandage) 22ま
+-흉부에 생긴 상처로 인해 구멍이 생겼을 때, 음압인 흉부로 인해 호흡 시 공기가 내부로 들어가 긴장성 기흉이 생길 수 있음
+-3면 밀폐 드레싱을 통해 공기가 들어가는 것은 막고, 밖으로 나오게만 함
+- 하지만, 최대한 빨리 tube 삽입을 진행해야 함
+- open thorax(양압)를 closed thorax(음압)로 만들어주는게 중요
+26) chest wall에 destruction이 생겨서 공기가 통하게 되는 것이 open thorax
+4. Different approach in chest trauma
+(1) Physiologic approach (by 위치) - First method of attack
+① Defects affecting outer region
+② Defects affecting inner region(lung이나 thoracic cavity)
+③ Defects affecting innermost region(심장이나 trachea)
+(2) Etiologic approach (by 원인) - Second method of attack
+① Nonpenetrating wounds : Blunt trauma (둔기 외상, 일반적으로 경험)
+② Penetrating wounds : Stab wound (자창, 산업 재해시 경험)
+③ Perforating wounds : 총상
+(3) Anatomic approach (by 해부학적 구조) - Third method of attack
+① Injuries of upper thorax
+② Injuries of midthorax
+③ Injuries of lower thorax
+25검) anatomic approach에 대한 예시 : epigastric pain이 오면 heart, GI, lung, pleura와 같은 해당 anatomy를 전부 의심하면 된다.
+26)골절 -> anatomic approach, 호르몬 이상 -> physiologic approach 환자가 왔을 때 이런 식으로 분류해라
+5. Approaches to the management of chest trauma 20Pま,22ま
+1) Physiologic approach
+(1) Group I : Chest wall에 관련된 outer region
+① subcutaneous emphysema 피하기종 (오른쪽 사진) 사진22ま
+: 폐의 손상으로 인해 공기가 주변 조직의 피하조직 내로 나온 상태
+- airway나 trachea에 문제가 생겼다는 증거!
+② Paradoxical respiration(Stove-in chest) 역행성 호흡 ま
+: 흉곽이 흡기시 축소 / 호기시 확장
+: 정상 흉벽운동과 정반대, 흉벽이 숨 쉬는 것에 따라 움직임
+(multiple rib fracture 시 숨쉬는 것에 따라 함께 움직임)
+: Flail chest 동요흉(동요가슴) ま 25Pま 시험에 냈어요
+- rib이 3개 이상 부러져서 chest wall의 structure가 무너져 흉벽이 버티지 못함.
+- 불안정한 흉벽으로 인해 역행성 호흡운동을 나타냄
+③ Open pneumothorax 개방성 기흉 22ま 23Pま
+: chest wall이 구멍이 뚫려 lung에 걸려있는 음압이 없어지면서 collapse 됨. 응급상황,
+특히 stab wound 시 발생(발생 시 수단과 방법을 가리지 않고 즉시 개방창을 막는다)
+- 3 bandage method
+※ Tension pneumothorax ま
+- 긴장성 기흉은 Circulatory system에 문제를 줌
+- 심장을 눌러서 Venous return을 막기 때문
+※ Flail chest 19Pま
+- Multiple rib fracture로 인해 발생
+- ① Ant. 에서 3~4개의 rib fracture
+- ② Ant. 와 Post. 에서 Rib fracture가 일어나 Segmental fracture가 된 경우
+- 흉강이 팽창되지 않는다
+(2) Group II : Pleura와 lung에 관련된 inner region (원인에 따른 분류)
+① Closed pneumothorax 폐쇄성 기흉
+② Hemothorax 혈흉 : rib fracture가 가장 큰 원인이다. 23Pま
+③ Secretional obstruction of lower airways (wet lung, contused lung, aspiration pneumonitis)
+(3) Group III : Mediastinum과 diaphragm에 관련된 innermost region (해부학적 구조에 따른 분류)
+① Mediastinal(=pneumomediastinal) emphysema 종격기종
+: trachea가 찢어져서 mediastinum 쪽에 공기가 차는 것 (12‘학습부)
+② Cardiac tamponade 심장압전 (응급상황)
+: heart의 pericardium에 공기가 차는 것. heart도 lung과 마찬가지로 pericardium에 의해
+싸여 있는데 이 공간에 피가 차면 collapse되고 tachycardia등의 증상이 생김 (12‘학습부)
+③ Compression atelectasis (diaphragmatic hernia)
+26) physiologic approach는 chest wall을 기준으로 위치에 따라 나눌 수 있다. 이런 것은 시험에 나오지 않는다. (Group1의 emphysema, paradoxical respiration, open pneumothorax만 언급하셨고, chest wall을 기준으로 한 위치에 따른 분류는 시험에 내지 않으신다고 하신 것 같습니다)
+2) Etiologic approach(원인에 의한 것)
+① Nonpenetrating wounds(둔상) - Blunt trauma m/c
+② Penetrating wounds(관통상) - 우리나라는 총상이 적기에 관통상은 흔하지 않다
+③ Perforating wounds(자상)
+3) Anatomic approach
+① Injuries in the upper thoracic region
+② Injuries in the midthoracic region
+③ Injuries in the lower thoracic region
+위치마다 있는 organ이 다르기 때문에 분류해야한다.
+6. Primary aim in the management of chest injuries 20Pま
+① Restoration of normal cardiopulmonary function - BP 위주로 해줘야함 26) 가장 중요
+: 적당한 혈압을 유지(너무 높으면 출혈 과다, 너무 낮으면 Vital organ의 Perfusion이 힘듬)
+: volume change test해서 hypovolemic shock인지 의심해 볼 수 있음
+(보통 1000에 fluid loading 걸고 반응을 보이는 경우)
+26) xABCDE에서 A가 airway이고 pulmonary function을 유지하는게 가장 중요하다
+② Control of hemorrhage - 출혈 control
+: 지혈 약물이 1번
+: thrombocytopenia같은 문제가 발생할 수 있으므로 성분 투여
+: 수술적 치료(damage surgery ; 가슴, 복부의 과다 출혈시 열어서 손으로 compression 후 거즈 packing함, 보통 24~48시간 이내에 출혈이 어느 정도 해결되면 다시 열어서 수술)
+③ Prevention of infection : 감염방지(pneumonia 예방이 중요) -> wound 관리해주는 것
+’이 3가지 상황을 해결하지 못하면 Trauma 환자의 사망률은 높아진다‘
+25) 중환자 관리의 기본
+1. fluid 조절
+2. infection 관리
+3. 합병증 예방
+위 세가지를 완벽하게 할 수 있으면 great doctor~
+7. Basic difference between chest injuries and other body trauma
+① Complete Pneumothorax
+: Chest trauma 시 다른 장기와는 다르게 안쪽 에 음압이 걸린다. 음압이 걸린 공기가 안쪽에
+남아있어서 Heart, Lung을 압박하여
+Cardiopulmonary collapse가 발생한다.
+Cardiopulmonary collapse는 Cardiac arrest를
+발생시킬 수 있다.
+② Tension pneumothorax 긴장성 기흉 ま
+: 심장쪽으로 deviation되어 심장을
+압박하여 circulating arrest 초래
+③ Massive hemothorax
+: Cardiovascular collapse가 발생한다.
+26) pleura는 lung과 chest wall 사이
+pleural space에 pneumothorax, hemothorax 가능
+① Localized peumothorax
+: 결핵(TB)으로 염증이 반복되면서 pleural adhesion(흉막유착)이 일어남, less arrest
+(adhesion되는게 trauma관점에선 좋을수도 있지만 숨을 못쉬게 되는거 자체가 hypercapnia나 PaCO2가 높아진다거나 O2가 부족하는 등 나중엔 결국 문제가 됨)
+25) TB에 의한 visceral pleura와 parietal pleura의 adhesion에 의해서 TB 환자들은 collapse가 잘 안 생긴다. 하지만 TB 환자들은 lung이 이미 망가진 상태여서 emphysematous change하기 때문에 조금이라도 lung collapse되면 숨을 엄청 가빠한다.
+26) COPD, 진폐증, 폐결핵을 앓았던 환자들에게서 유착이 생겨서 trauma를 받아도 심하지 않은 경우 존재할 수 있다. 유착 때문에 처치는 힘들다
+① Subcutaneous emphysema
+Lung의 adhesion이 없을 경우에는
+Subcutaneous emphysema가 더 심하게 발생한다.
+(Adhesion은 노인의 경우 심하다)
+26 퀴즈
+② Flail chest(연가양 흉곽, 동요흉벽)는 rib이 고정성이 없어 폐가 unstable한 상태로 정상과 반대로 흉막이 흡기 시 들어가고 호기 시 튀어나와서 숨쉬기가 힘들어지고 ventilation이 잘 되지 않는다.
+정의 : 4개 이상의 늑골이 2군데 이상 부위에서 골절된 상태
+③ Open pneumothorax
+흡기시에는 폐가 collapse되고
+호기시에는 폐가 full로 펴지지 않는다.
+이런 것 때문에
+lung, heart compression collapse되어
+위험한 순간이 발생할 수 있다.
+Airway resistance가 중요한 이유
+: Thoracic trauma시 air way (Ventilation) 유지는
+매우 중요
+25) 2,3번째 사진: pulmonary contusion
+- 폐가 멍이 들어서 객혈(Hemoptysis) 발생
+- pulmonary edema에 준하는 치료를 해야 함.
+- 치료는 지혈제, 가장 중요한 건 airway 확보해서 obstrution 안 생기게 suction 해주고 ventilator 달아주는 것.
+- 산소포화도가 안 나올 때 rib fracture에 의한 것일 수도 있지만, 심한 손상일때는 lung contusion에 의한 것일 수도 있다고 생각해야 한다.
+-옆에 그림은 Kinked tube 달았는데 너무 세서 alveoli 파괴되어서 문제 발생
+: 폐포가 심한 충격을 받거나 ventilated trauma 로 인해 hyperexpension 되면 air way resistance가 변화하여 pul. edema 발생 가능하다.
+: 무기폐가 변화의 가장 큰 원인
+26) airway problem이 endotrachea에 있는 경우, alveoli에 있는 경우, pulmonary edema가 생기는 경우
+Alveoli에 의해서 Hypoventilation가 생기는 원인
+25) hypoventilation이 오면
+1. 산소포화도가 떨어진다. -> 산소 주면 해결
+2. CO₂ retention(더 큰 문제) -> intubation의 적응증
+① airway obstruction (m/c)
+: facial쪽 fracture, hematoma
+② Inadequate Lung expansion
+: pneumothorax, hemothorax, diaphragmatic hernia, fibrothorax
+③ Pul. compliance가 떨어지는 경우
+: congestion, pulmonary edema, atelectasis, pneumonia
+④ Depression of respiratory center
+(C-spine, brain문제)
+: hypoxia, hypercapnia, pH change, trauma
+⑤ Diaphragm 움직임의 원인(C3이상의 injury)
+ex)낙상사고 : airway 확인하고, 경추 보호해야함
+⑥ inadequate chess wall expansion
+ex)트라우마 때문에 아파서 숨을 잘 못 쉴 때
+-오히려 high O2를 주입함으로써, 환자가 숨을 쉬려는 노력을 하지 않고 악화될 수 있음
+26) hypoxia, cyanosis의 정의는 PaO2가 60 미만인 것이다.
+동맥혈 가스분석 ABGA는 artery의 saturation을 보기 위해서 하는 것이 아니다. pH, Bicarbonate, PCO2를 보기 위한 것으로 이들은 알아낼 수 있는 기계가 없지만, saturation은 손가락에 꼽는 비침습적이 방법이 있다.
+Cough Reflex(Cough가 발생하는 mechanism)
+(중요한 목의 방어기전) 22Pま26Pま
+: 숨을 깊게 들이마심(inspiration) →
+Diaphragm 상승 및 가슴근육 수축(compression) →
+기침, 가래(expulsion)
+3가지 과정 중 한 가지라도 안되면 O2 saturation이 안되고 CO2 retention이 발생하고 호흡성 산증이 발생
++) 가래 x -> pneumothorax
+26)흉부외과에서 다 기침해보라고 한다. 그만큼 기침이 정말 중요하다. 호흡운동을 도와주는 기구인 Incentive spirometer를 써서 숨을 들이마시고 숨을 내쉬고 결국은 가래를 잘 뱉어낼 수 있도록 한다.
+pain이 존재하거나 담배를 피우게 되면
+ciliary movement가 떨어져서 가래를 뱉기 힘듦.
+-> Pneumonia가 생기는 원인
+.25Pま 이 슬라이드에서 알고 있어야 하는것!
+- rib fracture에서 가장 중요한 것: complication 최소화
+- rib fracture의 m/c complication : atelectasis 무기폐
+- atelectasis 예방을 위해서는 coughing을 잘 해야한다.
+- coughing을 잘 하기 위해서는 통증조절을 잘 해야한다.
+<통증 조절법>
+NSAIDs
+마약성 진통제
+intercostal n. 차단
+rib fixation(3번까지 했는데 통증조절 안될때)
+collateral ventilation: 오른쪽 아래 그림에서와 같이 한쪽이 막혀도 상호작용을 통해 극복 가능함
+8. Chest Physiotherapy 흉부 물리요법 16ま18Pま20Pま23Pま25Pま
+① Coughing 기침(계속 강조하는 부분) : 가래를 제거하여 airway를 유지하는 방법 19Pま25Pま
+환자가 얼마만큼 coughing을 잘하게 만드냐에 따라 예후가 좌우된다.
+② Percussion(타진법) : cupping(사진-손을 컵모양으로 만들어서 등을 치는것), clapping, and tapotement
+③ Vibration(진동법) : 진동으로 가래를 벽면에서 떨어지게 한다.
+④ Postural drainage 체위 배액 : 체위변동을 하여 drainage하는 것
+- 어떤 lobe에 secretion이 있는지에 따라 체위 변경
+⑤ Forced expiratory technique(FET)
+9. Acute circulatory failure
+- hemothorax
+: trauma 환자들에서 가장 기본적인 pneumothorax로, 가장 큰 원인은 rib fracture이다. 23Pま
+25) 피하기종
+- 심해지면 venous return이 안 된다는 것이 가장 큰 문제. 피부가 말랑하면 괜찮지만, 단단하게 피부가 팽창된 경우는 fasciotomy해줘야된다.
+- 따라서 피하기종 생기면 피부를 관찰해서 단단하면 응급이지만, 그렇지 않다면 환자 숨 잘 쉬게 해주고 수시로 환자 확인하고 관찰하면 좋아진다.
+- 가장 중요한 건 venous return이 안 될 정도로 피부가 탱탱하거나 swelling이 심한지를 체크해주는 것.
+10. Potentially acutely lethal injuries of the chest and their management
+금방 넘어가셨지만 기출에서 언제 thoracostomy(흉관삽입)가 필요한지에 대해 알아야 풀 수 있는 문제가 있어 추가하였습니다.
+11. Procedure of thoracic trauma
+1) Thoracentesis : post. 봤을 때 9th ICS에서 midaxillary line의 약간 뒤에서 위로 비스듬히
+26) 지금은 거의 안하고 흉관삽입술을 한다.
+청진과 X-ray를 이용해서 주사기로 피를 뽑고 있음
+이제는 볼까말까한 시술(가끔 내과에서 하는 의사도 있음)
+사진의 주사기 주입 방식은 잘못된 것 -> rib 위로 놔야한다
+Supine position에서 유리로 만든 실린지를 사용해서
+피를 제거한다. (요즘은 경피적 배액관을 사용)
+25) Rt. 5th ant. axillary line이 가장 안전하다.
+하지만 잘 안돼서 대부분 back 쪽에서 한다.
+2) Closed Thoracostomy : 국소 마취 후 구멍을 내어서 배액, 공기, 혈액을 빼는 것
+26) closed는 흉관을 물에 담가놓는 것으로 water seal한 것이고 open은 물에 담기지 않은 것
+Trocar method (32 French 썼었음)
+: 지금은 사용하지 않음
+Hemostat method(요즘 사용하는 방법)
+: Kelly를 이용하여 박리한 후 관을 집어넣어서 시행
+(수술기구 잘 모르는 경우 많아서 검색해보면 나중에 도움이 된다)
+실 굵기 얘기 하셨는데 숫자가 클수록 얇은 실입니다.
+1 French : 약 3.3mm, 요즘 쓰는 카데터가 28 French(약 9cm)
+자기 신체부위 길이(손가락 마디 등)을 외워놓으면 나중에 수술할 때 도움이 된다.
+closed; 아래 bottle를 통해 밀봉
+-
+영상 내용은 수술 도구와 수술 방법을 설명하는 영상이었고, 수술도구는 위 사진을 참고하시면 될 것 같습니다. 수술방법은 landmarks를 활용하여 tube 삽관 위치와 과정을 설명하는 내용입니다.
+3) Chest tube insertion 흉관삽입술 16ま 18Pま19Pま20Pま21Pま 22ま25ま 26Pま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법 25ま
+= Closed thoracostomy (폐쇄성 흉강삽관술)
+26 추가 슬라이드 7장
+tube thoracostomy 준비
+: 팔을 들어올려서 늑간 사이 공간을 넓게 만든다
+tube 크기는 French라는 단위를 사용 보통 16-24 사용 (26이상은 잘 안쓴다)
+tube thoracostomy 삽입장소
+: 사진 속 사각형 안 근육이 빈 공간이 있다. 이곳에 삽입하는 것이 근육손상도 적고 제일 좋다.
+Tube thoracostomy 위치
+: mid clavicular line의 2,3번째 rib부근(lung의 injury timing이 적은 곳) 또는 ant. axillary line의 4,5,6번째 rib부근
+아래 사진 속 A,B,C 중 A에 놓는 것이 실패할 확률이 가장 적다.
+Tube thoracostomy 방법
+: rib의 upper margin으로
+rib의 lower margin에는 vessel과 nerve가 있어서 injury 위험성이 있다
+사진은 tubing 전에 마취약을 주는 경우인데 사진처럼 넣으면 안되고 pleura를 뚫기 전에 넣어야 마취가 잘 된다.
+A : incision을 넣고
+B : Kelly로 disection을 하고
+C : Kelly로 들어가서 구멍을 낸 다음
+D : 손가락 넣어서 확인 (환자가 아파한다)
+E,F : tube를 넣는다
+tube가 빠지지 않도록 타이로 고정하고
+밑에서 설날 복주머니 같은 U shape의 Purse-string 봉합법을 이용하면 tube를 뺄 때 용이하다
+tube는 expiration 말기에 빼야한다. inspiration 때 tube를 빼다가 숨을 들이마실 위험이 있다.
+tube를 고정시킬 때 오른쪽 사진의 방향으로 taping해야한다. 저 방향으로 하지 않으면 나중에 다 풀어진다
+26초) tube와 수직해야 tube를 잘 잡아주고 늑간과 평행하게 붙여야 숨 쉴 때 피부가 당겨지면서 떨어질 위험이 줄어듭니다
+(1) 흉관의 삽입
+⓵ 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법 (Trocar technique) - 최근에는 사용X
+⓶ 삽입 장소 22ま
+┏ 기흉: 전액와선(ant. axillary line)의 제 4늑간근
+┗ 혈흉 or 흉수: 후액와선의 제 5늑간근이나 제 6늑간근
+(2) 수봉식 배액법 (underwater seal drainage) 16ま17ま18Pま19Pま20Pま22ま23Pま23ま25Pま
+: 빼냈던 액체가 다시 환자 몸 안으로 들어가지 못하게 한다는 의미
+① 흉관을 삽입한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+③ 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것 25Pま26Pま
+(물에 안잠기면 tube통해서 open thorax가 되어 공기가 들어가서 tension pneumothorax 초래)
+- One-bottle system : 거의 안쓴다
+26) 어떻게 쓰는지 반드시 확인 – water seal의 원리를 이해하라고 하신 것 같습니다
+- Two-bottle system : 물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나, 공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다. 배액양 또는 피가 많이 나올 때 사용한다.
+(물에 잠기는 튜브 깊이 2~3cm 정도)
+- Three-bottle system : pneumorectomy 후 빈공간으로 인해 mediastinum이 고정이 되지 않으면 heart가 한쪽으로 쏠릴 수 있으므로 이를 방지하기 위해 양쪽 폐에 균형을 맟출 때 이용하며, 가운데 Balance bottle을 이용해 suction을 조절한다. 26) 거의 안쓰니까 잊어버려라.
+Thoracic bottle system
+one way check valve
+(한쪽 방향으로만 간다)
+26)
+-각 방법마다 가장 왼쪽 병이 환자와 연결된 병
+-2,3 bottle인 경우 가장 오른쪽 관을 이용해서 공기를 suction해서 음압을 만들어 공기과 혈액이 계속 잘 나올 수 있도록 만든다.
+-공기가 안나오고 물기둥만 2-3cm 왔다갔다하는 경우가 정상적인 상황
+-5cm이상 왔다갔다하면 아직 폐에 안펴진 공간이 있다는 뜻
+-거품이 나오면 기흉이 생기는 등의 병적상황
+-환자가 bottle 떨어뜨려 깨졌을때 가장 먼저 해야할 일은 clamp를 잠그는 것.
+참고)
+1-bottle: 배액 + water seal
+2-bottle: 배액 + water seal
+3-bottle: 배액 + water seal + suction
+26초) 위의 system에서 교수님께서 기침을 할 때 거품이 나오면 정상적인 경우라고 하셨다가 나중에는 기흉이 터지는 등의 병적 상황이라고 상반되는 말씀을 하셨습니다. 조사해본 결과, 기침할 때 거품이 나오는 경우는 막 흉관을 삽입한 직후라면 처음 폐와 흉벽 사이의 공기가 기침할 때의 압력으로 인해 나오는 것이므로 정상적이고, 흉관을 삽입하고 시간이 흐른 경우 거품이 나오면 폐에서 공기가 지속적으로 새고 있는 것으로 기흉이 생긴 것으로 판단할 수 있다고 합니다. 가장 이상적인 상황은 물기둥만 2-3cm 왔다갔다하는 상황입니다.
+④ 주의사항:
+• 선이 꼬이면 안 된다.
+• 중력차에 의한 drainage이므로 선이 중력을 거스르지 않게 한다.
+• 물에 잠기는지 확인한다.
+• 공기가 잘나오는지 확인한다.
+• 역류되지 않게 한다.
+• Do not clamp.
+25 추가 슬라이드 23ま
+25,26) bottle을 통해서 밀봉. 교수님이 쓰는 것은 A,C type bottle.
+- 가장 중요한 것은 물로 밀봉하는 것(Water-seal drainage)
+- 밀봉하지 않으면 open pneumothorax가 생겨 tension이 걸린다. 따라서 반드시 환자 몸에서 나온 것은 물에 잠겨야 한다. bottle이 많이 차 있으면 공기가 안 나오니, 2~3cm 잠길 정도의 물로 채워야한다.
+- A,C type은 구식(3천원), 아래(oasis,synapi)은 air leakage 양 측정, air 흡입되는 양 조절 할 수 있는 비싼 디지털 기기(13-15만원) + 비싼 것이 조용하다
+25Pま) 다시 강조 : 환자 몸에서 나온 것은 물에 잠겨야한다.
+(3) one/two/three bottle system : 흉관배액(chest tube drainage) 원리
+25,26년도에는 보여주시지 않았습니다.
+19년도 강조
+- 교수님이 기출과 비슷하게 시험문제를 내셨다고 해주셨는데, 작년 기출에 수봉배액법은 1개 보기에만 출제되었습니다. 올해 Two-bottle system을 설명하시며 튜브를 물 속에 넣어야 한다는 것을 매우 강조하신 것으로 보아.. 이 내용을 보기로 출제하시지 않을까 하는 생각입니다.
+18년도 강조
+- 교수님 曰 : pleural space가 4-5cmH2O이기 때문에 Pressure 압력을 더 걸어줘야 한다. 방금 한게 워터 sealing, 즉 밀봉한다. 체스트로 거꾸로 돌아가는 걸 air leakage라고 하는데 이걸 방지한다. two bottle system이 하나로 이어져 만들어져있다. 병원에 가면 실제로 바른즈 버틀에 하나 더 담는다. 음압을 걸어야 하는데 압조절이 안되니까 옆에다가 1000cc, 약 15cm 정도 되는 바틀을 하나 더 단다는 것. 파워 조절 시 물을 많이 채우면 파워 더 커진다. 양쪽에서 같이 흡입하는데 물을 적게 채우면 파워 떨어진다. 튜브의 에어 타이트니스 주의.
+물 조절 튜브는 잘 움직여야 한다. 보통 3~4cm 움직이는게 좋다. 그 이유는 pleural space가 4-5cmH2O이기 때문에 이 정도가 이상적이다. natural하게 drain 되기 때문에 bottle은 가슴 밑으로 해야 한다. 이렇게 하지 않으면 오염된 물이 들어가서 infection, empyema 농흉이 된다.
++ 시험에 내실 것 같진 않지만 토막 상식으로..
+병원에서 수액을 줄때 거트 라는 단위를 사용합니다
+1거트는 시간당 4cc입니다. 보통 수액을 줄때 10거트로 주는 경우가 많으며 이는 대략 하루동안 1000cc를 주입하는 것입니다
+4) Pericardiocentesis
+Pericardiocentesis는 Cardiac injury가 있을 때
+(cardiac tamponade) -> 응급환자만
+초음파로 내부를 보고나서 찌르지만, 잘못하면 LA 찔러 바로 사망할 수 있기 때문에 잘 안함
+26) 잘 안쓰고, 영상의학과 선생님들께 콜한다
+12. Mechanism of development of cardiorespiratory failure in ventilatory insufficiency incident to secretional obstruction of lower airways
+airway obstruction 걸리면 alveolar
+hypoventilation되서 myocardial function이 depressed되고 cardiorespiratory
+failure가와서 결국엔 사망한다.
+26) alveolar hypoxia의 원인이 local한지 systemic한지에 따라 처치를 다르게 한다
+※ Atelectasis 23Pま 25Pま
+가운데 위 사진)흰선을 기준으로
+Subsegmental ateletasis를 확인할 수 있다.
+가운데 아래 사진)segmental ateletasis (잘안보임)
+가장 왼쪽 사진)빨간색 화살표 부분에서 atelectasis
+bronchus에서 문제가 생겨서 발생한
+subsegmental ateletasis보다
+큰 범위의 segmental ateletasis를 확인할 수 있다.
+가장 오른쪽 그림에서 atelectasis가 발생해 trachea가 오른쪽으로 밀려있음
+- ventilation과 perfusion 중에서 ventilation이 안되는 경우로 rib fracture의 가장 흔한 합병증이다.
+- atelectasis의 주요 원인 중 하나는 rib fracture로 인한 통증 때문에 기침을 못하는 경우이다. 기침을 못하면 가래가 축적이 되어 atelectasis가 발생한다.
+23Pま) Atelectasis의 x-ray 사진은 시험에 자주 출제!
+※ Tension Pneumothorax
+26 추가 슬라이드
+-vascular marking이
+안보이는 것이 특징
+-trachea가 오른쪽으로 밀렸다
+-치료를 위해midclavicular line 그리고 rib의 위쪽에 medicut을 꽂아넣는다
+13. Immediate Treatment of life-threatening situations
+26) 흉부외과에서 하는 것 – 아까 설명했다고 하시면서 넘어가셨습니다
+옆 사진은 넘기셨습니다.
+※ 생명을 위협하므로 즉각적인 처치가 필요한 상황들
+(15년 수업 때 시험봤다고 합니다.)
+-Respiratory obstruction
+-Flail chest
+-Open pneumothorax
+-Tension pneumothorax
+-Massive pneumothorax
+-Cardiac tamponade
+Acute circulation failure가 발생하는 상황은 Alveola의 Hypoxia가 발생하는 상황과 비슷하다.
+환자가 심한 출혈 없이 Cardiac arrest가 왔을시 Tension pnemothorax를 의심해야 한다.
+14. Thoracotomy : Operative repair
+1) Emergency Thoracotomy for immediate temporary control of exsanguinating intrathoracic hemorrhage 23ま 25Pま 25형성평가
+26) 다 이미 알 것이라고 하시면서 넘어가셨습니다.
+① Myocardial hemorrhage
+② Aortic hemorrhage
+③ Pulmonary hilar and secondary hilar hemorrhage
+25,26) thoracotomy: 가슴을 여는 응급개흉술 / thoracostomy: local한 구멍 내서 drainage
+2) Prinicples of procedure for patients requiring open thoracotomy
+(1) Preoperative management 수술 전 처치
+① Systemic Review : 정확한 진단 m/i
+② The Full stomach
+: stomach에 대해 full evaluation(stomach이 팽창하면 diaphragm 올리므로 drainage 해줘야됨)
+③ Importance of a large blood pressure
+: 혈압유지(Epi, NE, dopamine, dobutamine 등이 이용됨)
+(2) Operative treatment : Operative positions and incisions
+① Rt. Lateral decubitus position
+: 수술시 수술부위가 위쪽으로 올라와야한다. left lung 수술시 right lateral position이어야 한다. lung을 수술할 때, 한쪽 lung이 Collapse되야 수술이 쉽다
+② Supine position (heart 수술할 때)
+③ Prone position
+① Posterolateral thoracotomy : m/c
+lat. decubitus position이나 한 손을 들고 있는 상태
+② Anterior and anterolateral thoracotomy
++ Clamshell incision : heart와 lung을 같이 보는 방법
+25Pま) 응급 개흉(Emergency open thoracotomy) 시 가장 흔히 사용하는 절개 방법
+: Left anterolateral thoracotomy (왼쪽으로 열어야 heart, aorta가 보이므로)
+좌측 4–5번째 늑간 25ま
+※Preoperative Skin Preparation
+Preb : 수술 전에 전처치로 소독제를 이용해서 멸균, 넓게 해야 한다
+※Emergency Thoracotomy
+pf) 정말 환자가 가망이 없는 경우를 제외하고는 특별한 금기증은 없다
+- 감당할 수 없을 정도의 great vessel, heart injury가 있어서 출혈이 있을 경우
+: Thoracotomy를 통해 손가락이나 클램프로 출혈을 잡아야 한다.
+즉, bleeding의 1번 처치는 compression
+아래 그림은 위험 부위(사진은 lung hilum)을 clamp 하는 것
+(3) Postoperative care
+① Maintenance of effective alveolar ventilation (ventilation을 효율적으로 유지)
+② Maintenance of Clear airway (기도 유지)
+③ Maintenance of full expansion of the lungs
+④ Oxygen therapy (산소공급)
+⑤ A highly humid atmosphere : airway가 마르지 않도록
+⑥ Prevention and treatment of cardiac arrhythmia
+⑦ Adequate hydration
+⑧ Antibiotics therapy
+⑨ Physical remedial exercise
+⑩ Passive and active leg exercise
+: 누워서 다리를 들고 앞뒤로 흔들어 주는 운동.
+: deep vein thrombus, thromboembolism를 예방. 장운동도 함께됨
+-thoracotomy에 포함되는 muscle: psoas major, latissimus dorsi, serratus ant.
+26) PPT보시면서 “injury없이 하자”고만 하고 넘어가셨습니다
+3) Indications and Contraindications for Emergency Room Thoracotomy 21Pま
+(1) Accepted Indications
+- Unresponsive hypotension (systolic blood pressure [SBP] < 60 mm Hg)
+- Rapid exsanguination from indwelling chest tube (>1500 mL 또는 시간당 200cc이상)
+->어딘가 계속 출혈이 있다 (Thoracic cavity는 3000~4000cc) / 교수님은 1000cc 이상으로 하심
+- Traumatic arrest with previously witnessed cardiac activity (before or after hospital admission)
+after penetrating thoracic injuries
+- Persistent hypotension (SBP < 60 mm Hg) with diagnosed cardiac tamponade, air embolism
+26) 성공률이 낮다 이런 경우에 한다
+(2) Relative Indications
+- Traumatic arrest with previously witnessed cardiac activity (before or after hospital admission)
+after blunt trauma
+25) Pectoralis major m. & Latissimus dorsi m. injury 최소화할 수 있게 시행
+- Traumatic arrest without previously witnessed cardiac activity
+(before or after hospital admission) after penetrating chest injuries
+- Prehospital cardiopulmonary resuscitation: <10 minutes in intubated pt., <5 minutes in nonintubated pt.
+(3) Contraindications : 뭐든 해보자는 식으로 많이 없어짐, 중증외상의학 발달로 감소
+(목포에서 항공기 추락했던 사건과 아덴만 사건에서 총상 환자 볼 곳이 없던 것을 인지한 후 적극 투자)
+- Blunt thoracic injuries with no previously witnessed cardiac activity
+- Multiple blunt trauma
+- Severe head injury
+26) 너무 심한 경우는 안한다 의미가 없다
+- postural drainage along with percussion and vibration (PDPV)
+(환자 위치에 따라서 분비물이 잘 나오게 해준다)
+- percussion – cupping, clapping and tapotement
+- vibration
+- coughing 26Pま
+- forced expiratory technique(FET)
+15. Diagnostic test 26)다른 곳에서 다 배웠을 거다
+① Chest Radiography : Simple Chest X-ray
+② Computerized tomography (CT) : 현재 가장 많이 의존
+③ Ultrasonography(그림): 외상환자 sonographic evaluation
+┏ 1. Subxiphoid
+┣ 2. Right upper quadrant
+┣ 3. Left upper quadrant
+┣ 4. Pelvis
+┗ * 표시 → pneumothorax, hemothorax를 찾을 수 있음 ④ Echocardiography : heart의 hemoperiocardium을 찾을 수 있다.
+⑤ Angiography
+Ⅲ. CHEST TRAUMA – 각론
+* Trauma의 종류
+: Blunt trauma(가슴이 운전대 휠이나 에어백에 부딪히는 자동차 충돌), Penetrating trauma, Perforating trauma
+1. Rib fracture 늑골골절 15ま16ま19Pま22ま25ま
+26) chest x-ray 26 추가 슬라이드 ----> 화살표 쪽에 Rib fracture 관찰가능 AP인지 PA인지 구분할 때는 scapula를 보기 oblique한 view도 있다
+(1) 발생빈도
+: about 40% (USA) in major trauma center ; 많은 빈도
+(2) 골절된 늑골의 개수 Number of fractured ribs
+골절된 늑골의 수가 늘어날수록, 나이가 많이 들면 들수록
+┏ Mortality & morbidity 증가
+┗ Hemothorax 혈흉 & pneumothorax기흉 발생빈도 증가
+(3) 골절 부위에 따른 장기 손상 Site of fractured ribs
+① 1st : injuries of subcalvian artery or brachial plexus
+: 1st rib은 thoracic inlet에 있는 구조들이 손상될 수 있기 때문에 분류를 따로 해주고
+꼭 입원시켜서 관찰해야 한다
+② 4 ~ 9th : injuries of lung, bronchus, pleura & heart
+③ Below 9th : injuries of spleen, liver & Kidney
+: 초음파, 복부CT 등으로 복부의 장기손상이 있는지 follow up 필요 21Pま22Pま23Pま
+(4) 증상
+: pain, exquisite tenderness (격렬한 압통), and possibly crepitus (염발음)
+(5) Diagnosis rib의 continuity가 끊어져 있는 것으로 진단. 문진과 이학적 검사 중요
+: Chest X-ray / Ultrasonogram / CT / Bone scan(x ray,CT에서 발견 못한 미세골절 bone scan에서 발견 가능)
+** 65세 이상 환자 : 65세 이하 발생보다 5배 높은 mortality & morbidity
+(6) 치료 15ま18Pま19Pま25Pま25ま26Pま
+① relief of pain 통증치료 25ま26Pま ; swelling이 심해지면서 통증도 3~4일째에 가장 심하다.
+진통제 / intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통) 25Pま
+: 통증이 줄어들면서 환자들이 움직이면 상태가 더 나빠질 수 있기 때문에 교수님은 진통제를 줄 이려고 하신다. 23Pま
+binders, cumbersome rib belts, & chest strapping(흉곽첩포) 26) 모두 recommendation되는 치료가 아니다 25ま26Pま
+: binder는 pain을 줄일 수는 있지만 이로 인해 hemothorax가 더 잘 생길 수 있고 호흡운동 방 해 등 부작용으로 가급적 사용하지 않는 게 좋다. (기침이 안되고 가래가 더 많이 생김) 23Pま
+② prevention of atelectasis and pneumonia & pulmonary toilet
+: 무기폐, 폐렴 등의 폐합병증 예방을 위해 pulmonary toilet에 기침을 잘 시켜야함
+③ Surgical treatment 수술적 치료
+: rib fx.가 심한 flail chest이거나 기타 다른 질환 가능성이 있는 경우에 시행.
+* rib fracture 시 흉대로 bind-up하여 고정하기도 하지만 권유하지 않는다. 아주 초창기에는 쓸 수 있으나 흉대를 계속하면 흉벽 운동을 제한하기 때문에 효과적인 Chest physiotherapy에 방해됨.
+수술 후 1-2주 이내에 많은 complication 발생 가능
+26)complication이 안생기게 하는 것이 가장 중요하다. 가장 심한 complication은 pneumothorax, hemothorax가 아니라 pneumonia이다. 연세드신 분들이 pneumonia가 생기면 사망률이 확 오른다
+25ま 25Pま 26Pま
+통증 조절 -> coughing 원활 -> 객담배출 증가 -> 합병증 예방
+(7) Rib fracture : direct effect
+1) Rip fracture로 인한 pleura나 lung 손상으로 pneumothorax가 발생 가능
+25) 통증조절: intercostal n. block을 통해 parietal pleura의 pain을 조절
+25검) rib fx시 통증 느끼는 정도 : cortical portion of bone < parietal pleura
+2) Lung의 adhesion이 심한 경우 fracture가 있더라도 pneumothorax가 발생하지 않을 수 있다.
+* 다만, adhesion이 있는 경우엔 없는 경우보다 lung laceration(찢어짐) 발생이 쉽다.
+3) 충격을 받은 위치(화살표)와 동일 부위에 direct하게 fracture 발생한 경우
+4) 충격을 받은 위치(화살표)와 떨어진 부위에 indirect하게 fracture 발생한 경우
+(8) Chest trauma에 의해 발생할 수 있는 질환들 (복습) 20Pま
+1) Respiratory obstruction
+2) Flail chest
+3) Open pneumothorax
+4) Tension pneumothorax
+5) Massive hemothorax
+6) Cardiac tamponade
+* 이러한 합병증들이 Rib fracture에 따라 함께 생길 수 있다
+(9) Multiple Rib fracture (Types of Rib fracture) 반복25Pま
+- rib fracture가 3개 이상은 flail chest(요동벽) -> paradoxical movement (시계축움직임)
+nipple 안쪽의 카트리 포션(아마 cartilage portion을 말하는 것 같습니다)이 다 어긋나 있음을 볼 수 있다.
+* Rib Fracture 타입별 치료
+:
+First rib fracture에 생길 수 있는거, Multiple rib fracture 4개 이상있을 때 이 2가지 언급하심
+25Pま
+1. rib fracture 치료
+2. rib fracture complication과 치료
+3. chest에서 rib fracture 볼 수 있어야 한다.
+* Chest Strapping (Taping)
+thoracic bandage 절대 하면 안된다! 25ま25Pま 26Pま (흉부외과에서는 안하는 것이 원칙) 선지ま
+why? 가슴에 restriction 있기 때문!
+단기적으로 환자의 통증을 줄여줄 수 있으나 장기적으로는 폐 운동성을 방해하여 좋지 않다.
+* Rib fracture의 수술적 치료
+예전에는 incision 후 wiring 하였다. wire로 인해 rib에 강력한 힘이 작용하여 틀어지거나 깨질수 있다. 통증 완화 효과도 크지 않다. 최근에는 wire 대신 plate를 이용한 rib fixation을 시행한다.
+25,26) 모든 rib frature를 다 수술하는 것은 아니다.
+수술의 absolute indication은 딱 1개 25Pま
+: flail chest - 4개 이상 fracture가 있고 각 늑골마다 2군데 이상 fracture된 segment fracture인 경우
+chest wall이 계속 움직여서 ventilator weaning이 안 될 때
+환자가 pain 너무 심할 때나 non-union(시간이 지나도 골유합이 안 일어남)일 때 수술할 수도 있다.
+25검) rib은 움직이는 기관이므로 통증이 있다. 하지만 통증은 2주 정도 지나면 살만해지고, 4주 지나면 혼자 걸을 수 있고, 3개월 지나면 편하게 잘 수도 있다.
+* Rib fracture의 구분
+-numbers of ribs broken
+-unilateral or bilateral injuries
+-position on the rib : anterior, lateral, or posterior
+-displaced or undisplaced : segment
+-the presence or absence of a flail segment(can be determined both radiologically and clinically)
+25) flail chest있는지 없는지 눈으로 가서 확인해야 한다 (문진과 이학적 검사)
+* Rib fracture의 진단
+1. 문진
+2. 이학적 검사 (coughing할 때 통증의 유무 확인) : 가장 좋은 방법이다.
+3. chest 영상(다양한 질환 확인)
+4. trauma CT
+5. bone scan(핵동위원소검사) : 최소 7일-14일 이후 검사를 진행해야함 23Pま25Pま
+: fracture의 발생 부위에서 vascularization이 발생하여 Bone scan상에서 관찰되기까지 보통 일주일 걸림
+25) bone scan은 fracture 흔적이 6개월 이상 갈 수 있다.
+26) cartilage portion에 fracture가 생긴 경우 bone scan을 이용해야 한다.
+* Rib fracture score, ER에서의 Rib fracture
+* Pain management algorithm
+- pain control하는 과정에서 가장 먼저 NSAIDS, 그 다음으로 마약진통제, 그래도 심할 경우 PCI(Pain control infusion), 마지막으로 intercostal/epidural block
+25) 요즘은 좋은 약이 많아 모르핀 잘 안 쓴다.
+- 위 과정을 통해 Rib fracture가 발생하였을 때 수술을 해야 할지 말아야 할지를 정한다.
+- hypoxia보다 PaCO2가 더 중요하다 ; hypoxia의 경우 고농도 산소를 줄 수 있는 기기가 있기 때문에 intubation까지 할 필요는 없지만 PaCO2가 높은 경우 반드시 intubation을 해야 하기 때문이다.
+25) 결론: ventilator weaning이 안 되면 수술 해야한다!
+26) Flail chest가 있는지 없는지가 수술여부 결정
+* Rib fracture in the elderly
+- Osteoporosis – the increased frequency of fractures at low forces
+- Frailty(노쇠) and reduced muscle mass (sarcopenia) – advanced age. 23Pま
+: 침상에 누워있으면 muscle이 훨씬 더 잘 빠지기 때문에 가능하면 조기 ambulation해야한다
+- Both morbidity and mortality are doubled > 65yrs
+- Cognitive deficits – pain assessment
+: 나중에 섬망, 치매로 발전할 수 있다
+- Changes in pain perception and altered pharmacokinetics and dynamics
+* Rib fracture score
+-PIC score을 활용하여 pain, inspiration, cough의 점수를 매겨 환자의 치료방향을 결정한다.
+2. Flail Chest 동요흉 (=unstable chest wall) 王ま16ま18ま19Pま23Pま23ま 25Pま25시험출제! 25ま26Pま
+26) 흉부외과 책에 자세히 나와있을 것 같아서 설명안한다
+(1) 정의
+: Fracture of four or more ribs at two sites (unilateral or bilateral)
+연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절
+① Instability chest wall with paradoxical motion 25ま: 흡기 시에는 흉벽이 함몰, 호기 시에는 팽만
+② pendelluft : 시계추 movement
+=> 흉벽의 다른 부위와는 독립된 양상을 보임
+(양쪽 가슴이 서로 반대양상으로 움직이는 영상) - paradoxical motion. intubation 해야함
+(2) 증상
+: Hypoventilation, Poor pulmonary drainage, Atelectasis, Pulmonary contusion (폐기능 장애) 25ま
+* 객담배출이 어려워 나중에 pneumonia로 발전 가능
+25) 가장 큰 원인은 refracture가 아니라 lung contusion으로 인해 산소를 못 받아들이는 것이다.
+lung contusion은 pulmonary edema에 준하여 치료해야되고, 결국 산소 떨어져 intubation 해야한다. 25ま
+(3) 치료 25ま
+① Endotracheal intubation (>2/3)
+- 40 breaths per minute, or a PO2 less than 60 mm Hg despite 60% face mask oxygen
+- shallow respirations, depressed consciousness, preexisting COPD, or the presence of associated injuries.
+② Mechanical stabilization : External fixation
+: 흉곽외부에서 견인장치로 흉곽을 안정화시킴, 요즘은 사용안함
+③ Rib fixation
+: internal fixation, 환기장애 지속 시 기관 내 삽관 후 인공호흡기 보조, 72시간 정도로 충분
+④ 통증치료
+⑤ 물리요법 : 객담 배출
+(4) 형태
+: 3가지 type – Lateral type / Anterior type / Posterior type 14ま
+반복 25Pまflail chest는 rib fracture가 3개 이상, 폐가 덜렁덜렁 -> 수술적 고정이 필요
+- 수술적 치료가 가장 필요하고 예후가 좋지 않은 type? Anterior, anterolateral type
+: 연결부위가 모두 Cartilage portion이라 단단하지 못함. 연결 이후 고정이 안되고 많이 흔들림
+- Posterior type은 안쪽이 muscle이기 때문에 자연적으로 잘 붙어서 누워있으면 되니 수술적 치료가 많이 필요하지는 않고 예후도 좋다.
+External compression으로 인해 발생한 문제를 원상복귀하는 과정
+Mechanical ventilation, External traction, Surgical fixation이 그 방법들임
+3. Sternal fracture 흉골골절 ま
+25) 안전벨트 착용으로 인해 의외로 diaphragm rupture가 느는 추세 (한국인 비만)
+(1) ま발생빈도
+┏ Isolated sternal fracture : 3% in auto accidents (핸들에 박아서 tibia와 함께)
+┗ 늑골골절에 비해 훨씬 드묾
+(2) 병리해부소견
+┏ま manubrium와 sternum의 결합부위(m/c) or 흉골중간 골절
+┣ 횡(가로방향)으로 골절됨
+┗ 흉골골절이 일어나려면 보통 상당한 충격이 필요
+: myocardial & pulmonary contusions, injuries of great vessels, vertebral fractures,
+bronchial tear가 동반되는 경우가 흔하고 이 경우 사망률 증가 (25 ~ 45% of mortality rate)
+(3) 증상 및 진단소견
+① symptom : 전흉벽 손상 받은 환자가 흉골에 국한된 통증을 호소하는 경우
+② sign : Crepitus (염발음), pain, tenderness, bruising, and swelling over the fracture site
+③ 확진 : まLateral chest X-ray (흉부X-선 측면사진) : 아래 좌측 사진
+(맨 왼쪽) 툭 끊어진 부분이 fracture가 일어난 부분이다. margin이 날카롭지 않고 뭉툭한 것으로 보아 healing 중인 fracture이므로 이 경우는 수술하지 않는 것이 더 좋다.
+25검) 엄청난 통증 호소. 2주 후 통증이 완화되는 이유는 가골 형성에 2주가 소요되기 때문.
+(왼쪽) bone scan 검은 부분이 uptake 증가되어 있는 곳이므로 fracture가 있음을 알 수 있다.
+(오른쪽) 수술장 모습 벌어진 부분에 plate만 대어줘도 드라마틱하게 좋아져서 바로 걸어다닐 수 있다.
+* treatment of flail chest
+현재는 교과에도 실리지 않음. 예전에 시행하던 방법
+요즘엔 Flail chest 시에도 이러한 방식은 시행하지 않음
+25,26) 잔인한 방법: sternum 밑으로 절개를 넣고 와이어 껴서 2주 동안 잡아 당겼다.
+callus(가골) 형성이 2주정도가 걸리기 때문이다.
+4. Traumatic Pneumothorax
+Simple pneumothorax
+: 단순히 pleural line이 collapse되는 pneumothorax. Vital이 stable하다.
+Tension pneumothorax
+: 공기 양이 많아서 heart를 압박하는 상태. 응급상황이 초래될 수 있다.
+* Pneumothorax : X-ray and CT
+1) 심장이 약간 밀린 형태를 확인할 수 있다. - Tension pneumothorax (간혹 증상 없는 경우 존재)
+2) 우측폐가 찌그러진 모습 확인 가능 (화살표)
+3) 우측 폐가 collapse 된 모습을 CT상으로 확인할 수 있다. (화살표)
+- lateral 쪽의 collapse가 아닌 경우 pneumothorax가 발견되지 않는 경우도 존재한다.
+영상 내 설명이 부족하여 작년 학습부 내용 남깁니다.
+1. Blunt Trauma : Simple Pneumothorax 단순기흉 19ま, 王ま
+: 자연기흉과 유사, partial pneumothorax(부분기흉)라고도 함
+: 즉각적인 흉관삽관이 치료원칙 19ま
+: 그 외 흡인법, 고농도 산소요법 등을 사용
+2. Blunt Trauma : Tension Pneumothorax 긴장기흉 王ま19ま22ま
+(1) 정의
+: 어떤 병적 원인에 의해 흡기시에는 흉막강내로 공기가 지속적으로 유입되지만 호기시에는
+배출되지 못해서 흉막강내 양압이 형성되는 상태 (심장이 압박됨)-circulatory system에 문제, hypoxia 초래
+(2) 병태생리 및 임상양상
+① 흉막강 내에는 작은양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 15ま 병변측 흉곽의 호흡음 소실
+④ 타진상 Hyperresonace(공명과도)
+⑤ 15ま cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음
+(3) 치료 19ま
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 흉관삽입
+③ 필요에 따라 개흉술
+5. Traumatic hemothorax 외상성 혈흉 20Pま 25ま
+: Chest trauma 시 pneumothorax와 더불어 가장 많이 경험할 수 있는 질환
+(1) Traumatic hemothorax의 분류 25Pま 시험문제!
+① Minimal hemothorax : 100 ~ 350ml – intercostal a. 출혈(m/c) – AP로 찍으면 찾기 쉬움
+② Moderate hemothorax : 350 ~ 1,500ml
+③ Massive hemothorax : 1,500 ~ 3,000ml
+26) 위의 오른쪽 사진을 보면 아래 노란선보다 아래쪽에 피가 차 있는 것을 확인할 수 있다.
+아래 사진에서는 A쪽에서 hemothorax가 확인이 가능하다
+가운데 사진에서는 hemothorax인지 알기 어렵다. 다양한 방향에서 사진을 찍을 필요가 있다.
+AP를 찍던가 PA를 찍을거면 lateral view도 같이 찍어야 한다.
+(2) 진단상의 어려움
+① 누워있는 자세인 경우 1000ml이하라면 찾기 힘듬
+② 양쪽에 모두 존재하는 경우 영상학적으로 정상인 쪽과 아닌쪽을 양측 비교하기 어려워서
+진단이 늦어진다.
+(3) Open thoracotomy(개흉술)의 적응증 王ま19ま20Pま21Pま23ま25ま26Pま26시험
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상 22Pま
+- Initial drainage > 1000ml at closed thoracostomy under water sealing drainage
+- 심장, 대동맥 같은 큰 혈관과 intrathoracic하게 위치한 aa.의 손상의 경우 치명적이다.
+② 시간당 100mL 이상의 출혈이 4시간 이상 계속될 때 (출혈이 계속된다는 뜻)
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을 때 (fibrothorax 예방)
+24~72h이 지나도 고여있는 혈액이 있을 때
+26초) 작년 야마에 의하면 CPR 시간이 짧고 signs of life가 있는 경우에 적응증이 됩니다.
+또한 anterolateral thoracostomy가 가장 흔하게 사용되고, 심장 압전 해소 및 대동맥 차단을 통한 즉각적인 순환 회복이 일차 목적입니다.
+6. Traumatic Asphyxia 짐과 짐 사이에 낑겨서.. 혈관이 다 터져서 온다.
+: 양쪽에 끼어 압력을 받는 경우 (ex: 차와 벽 사이, 공장)
+숨을 제대로 쉬지 못하기 때문에 venous return이 안되면서 머리쪽 부위가 터져 출혈
+(1) 빈도
+: Uncommon, 경운기나 차에 눌려서 숨을 못 쉬는 경우 발생
+(2) 증상 –목을 매달아 자살한 사람에서 나타남
+① subconjunctival hemorrhage
+② cervicofacial cyanosis
+③ facial edema / mucosal petechiae
+④ vascular enlargement of the head
+⑤ multiple ecchymotic hemorrhages of the face, neck, and upper chest
+(3) 진단
+① history & P/E : 병력청취와 이학적 검사로 진단가능
+② Chest radiographs : normal (대부분 Chest X-ray 소견은 정상)
+(4) 치료
+: Prompt establishment of the ABCs of trauma management. 1-2주 내에 흡수되어 자가치유
+hypoxia만 안 오면 큰 문제 없다. 치료방법이 없다
+7. Pulmonary contusion 17ま, 사진23Pま25Pま26Pま
+: Blunt trauma에 의해 Lung 전체에 Damage 입은 경우
+치료가 Pulmonary edema랑 똑같은데 대신 피가 차있는거(pulmonary hemorrhage 위주로 검사하기)
+25검) pulmonary contusion -> pulmonary hemorrhage -> 산소포화도 낮춤
+26) alveoli가 다 터졌다
+23,26) 사진 강조하셨습니다. 26) 한번보고 잊어버리지마라
+1) 특징
+① Concomitant thoracic cage damage and other visceral injuries ; 대부분 다른 흉부손상과 동반
+② Isolated and without evidence of rib fracture
+③ Hemorrhage into adjacent alveolar spaces rather than injury to the alveolar capillary wall itself ; Hemothorax 등에 의해 alveolar space가 채워져버림 (capillary wall의 문제 X)
+2) 증상
+: dyspnea, tachypnea, hemoptysis, cyanosis, and hypotension
+3) 이학적 검사 소견
+: inspiratory rales, and decreased breath sounds on the affected side (pneumonia와 동일함)
+4) 진단 – CT
+5) High risk
+(2번 항목 설명 도중 음성이 넘어갔습니다)
+① patient age
+② resuscitation volume
+③ severity of the pulmonary parenchymal injury
+: ratio of PaO2 to fraction of inspire oxgen (FiO2) at 24 and 48 hours after the injury
+6) 치료
+: ARDS에 준하여 치료한다. 26) 3~4일되면 좋아지는데 pneumonia가 안생기게 조심
+① 흉부물리요법 / 필요한 경우 인공호흡기
+② 폐부종 예방하기 위해 수분의 과잉 공급 삼가
+③ 혈장 교질삼투압 유지목적으로 알부민을 투여하기도 함
+* Traumatic Lung Pseudocyst
+작은 Slitlike tear(좌측)가 동그랗게 커짐 (Pneumatocele)
+8. Blunt trauma: Laryngeal injury
+(1) Rare : mortality rate 40%↑(매우 위험) -> 고개가 뒤로 확 제껴지는 경우에 많이 나타남
+① Asphyxia from laryngospasm
+② Hemorrhage from an associated major vascular laceration
+③ Laryngeal concussion
+(2) 진단
+① Asymptomatic at early stage of injury ; 초기 증상이 없음. 이후 dyspnea시 발견하면 이미 위험
+② CT : laryngoscopy / bronchoscopy
+(3) 치료
+① Securing a patient & stable airway
+② Operation ; 대부분의 경우 수술적 치료를 요함.
+9. Tracheobronchial Injuries 기관기관지 손상 王ま,16ま,18ま
+18Pま19Pま22Pま22ま23Pま
+(1) 병리해부소견
+: carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c 22ま
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽내 기관 손상은 주로 membranous portion에 손상 22ま
+(2) 원인 자동차 사고시 acceleration과 deceleration 반복되면서 찢어짐
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속 -급하게 감속하며 목이 꺾여서
+(3) P/E 이학적 검사 소견
+: 기관 & 기관지 rupture시 나타나는 sign 4가지 18Pま18ま
+① subcutaneous emphysema 피하기종(35% to 85%)(사진) 18ま
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
++) ①②③을 세가지 특징이라고 하셨습니다.
+26) emphysema가 심각한 경우는 skin의 vein이 collapse된 경우 진짜 땅땅하다
+(4) 진단 : bronchoscopy로 확진검사 ま
+(5) Partial injury와 complete injury 19ま
+: 기관지손상이 조기발견되지 못한경우 부분열상이 있는 경우와 기관지가 완전 분리된 경우로 임상과정이 나뉨
+① Partial injury : 기관지의 부분열상 (부분열상에서 예후가 훨씬 안좋음) 21pま22pま
+┏ 자연치유과정에서 19ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음 -> 예후 complete가 더 좋다
+┗ 폐실질조직은 손상을 입지 않음(intact)
+26) tubing을 했는데 공기 유출이 계속되거나 emphysema가 엄청 심한 특징이 있다
+partial하게 rupture가 된 경우는 total로 딱 끊어졌을 때보다 infection에도 취약하고 secretion이 계속되기 때문에 더욱 살리기 힘들다
+1) Subcutaneous Emphysema(화살표, 피하기종), Lung도 잘 펴지지 않는 모습
+2) Lung의 total collapse. 무기폐(화살표)
+위와 같은 경우 Tracheobronchial injury 의심 가능
+(6) 치료 ; pericardial patch
+10. blunt trauma: Great vessel Injury
+(1) 원인 – Deceleration injury
+: 대부분 교통사고 시 급속한 감속손상
+(2) 위치
+① Aortic isthmus 대동맥협부 M/C
+= Medial descending aorta at the ligamentum arteriosum
+25) ligamentum arteriosum : PDA의 흔적
+19Pま22Pま23Pま23ま
+② Ascending aorta 상행대동맥
+③ Aortic arch 대동맥궁
+(3) 진단
+- Chest X-ray (CT로 찍으면 돼서 굳이 알 필요 없고 시험에 안나옴)
+: 대동맥파열 후 당장 심한 출혈이 없는 경우 특별한 증상이 없음
+① a widened mediastinum (>10 cm)
+: 흉부x-ray사진에서 종격동 확대 → 즉시 Conventional biplane contrast aortography(대동맥조영술)
+② loss of aortic knob contour
+③ shift of the endotracheal tube and the trachea to the right
+④ elevation of the left main-stem bronchus
+⑤ depression of the right main-stem bronchus
+⑥ shift of the nasogastric tube to the left
+⑦ apical capping
+⑧ first rib fracture
+⑨ acute left-sided hemothorax
+⑩ a retrocardiac density
+Angio CT
+: 가장 정확(요즘은 다 찍어버려서 이걸로 진단)
+Conventional biplane contrast aortography
+(4) 치료
+① Urgent management
+② Invasive monitoring
+③ Intravenous beta-blockade & nitroprusside
+④ A thorough neurologic examination
+⑥ Other life-threatening injuries
+⑦ Operation (응급상황시 즉시수술)
+⑧ Endovascular stenting (손상된 aorta에 stent삽입) 요즘에는 stent 삽입으로 해결
+; vital이 안정한 경우, subacute/subchronic/chronic한 경우
+11. Cardiac injury 심장손상 ま
+1) 원인
+: 대부분 교통사고시 운전대에 심하게 부딪히면서 심장이 흉골과 척추사이 압박을 받아 손상
+-> Myocardiac contussion이 가장 먼저 증상으로 나타남
+26) sternum fracture가 있을 때
+2) 위치
+: 호발부위는 RV(심장전면), 그 다음은 LV 20Pま21Pま23Pま
+* 관상동맥의 주된 손상부 : LAD, 1st diagonal branch
+pf) heart가 외부 충격으로 인해 다칠 땐 제일 앞에 있는 RV가 먼저 다친다. 개흉하면 RV 앞에 피떡이 엄청나게 차 있다. 피가 날 땐 일단 무조건 compression한다.
+3) 임상양상 : 다양
+┏ 특별한 증상이 없음
+┣ 심한 출혈
+┣ 심장탐폰 (cardiac tamponade 심장압전)
+┣ 부정맥이 없던 환자에서 흉부외상 후 심실성 부정맥이 나타남 (강력히 의심)
+┗ 전흉벽의 외상이나 양측성 늑골골적과 동반되는 경우가 많음
+4) 진단 ま
+① 혈액내 효소검사 (Cardiac enzyme) : troponin–T 증가 / CK-MB
+② EKG 심전도 ST elevation
+③ Echocardiogram : 혈심낭 확진 – 가장 정확, 손상여부 확인이 쉽다
+④ Raionucleotide imaging
+5) 치료
+① Observation ; emergency 아닌 경우 26) cardiac rupture가 아니면 시간가면 다 좋아진다
+② Operation (Sternotomy) : 5 – 10% (mortality는 5%이하로 낮다) 수술은 tamponade가 있을때
+12. Diaphragm Injury 횡격막 파열 16ま18ま21ま22ま23ま, 사진23Pま, 사진25Pま25사진 잘 기억해주세요. 비슷한 사진이 제공 25ま 26Pま
+(1) 정의
+┏ 외상성 횡격막 탈장 : 흉복부의 관통상이나 둔상으로 인해 횡격막 파열이 일어남으로써
+┃ 복부장기의 흉곽 내 탈장이 일어나는 상태
+┗ 외상성 횡격막 파열 : 횡격막 파열만 있고 장기의 탈장은 없는 경우
+(2) 발생빈도 및 원인
+① 전체적으로 드문 병변
+② 0.8 ~ 8% : rapid deceleration 교통사고가 가장 흔함
+③ 그 외 낙상, 압박상, 둔상, 자상이나 총상등의 관통상
+왼쪽 오른쪽 구분하는거 내신다니 일단 R표시를 보고 오른쪽인걸 아시면 될 것 같습니다
+(3) Lateral impact >>> frontal impact
+(4) 파열부위 : Left side 좌측 : 95% / Both: 3% ; 좌측이 우측보다 훨씬 많다ま 25ま
+① 우측은 간이 위치하여 완충작용
+② 횡격막 중 좌측 후측방이 비교적 약함 ま
+③ 자상의 경우 사람들이 대부분 오른손잡이, 심장을 겨냥하려는 의도에서 좌측 손상 확률↑
+(5) 파열양상 25ま
+: 대부분 횡격막 중앙건(central tendon)에서 방사상(radial)으로 생김 ま
+(6) 탈장장기
+: 위 > 비장 > 대장 > 소장 >간 22ま
+: 드물게 탈장장기가 심막강 안으로 들어가는 심막강 내 횡격막 탈장이 생길수도 있음
+(7) 임상양상
+: 호흡곤란과 흉통이 주증상, 다른 장기의 동반 손상이 있는 경우 많아 증상이 겹침
+: Phase는 Acute/Latent or interval/Obstructive phase로 나뉨
+(8) 진단 : Chest X-ray
+① 75% -none : rupture되어 diaphragm이 서서히 올라가기 때문에 진단이 잘 안됨.
+(횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정 :기출참고)
+② 횡격막 음영이 잘 보이지 않거나 올라가 있음
+③ 아래쪽 폐야에 기포를 함유하고 있는 이상음영
+④ 종격동의 이동
+(9) 치료 : Surgical repair 25ま 26초) 작년에 나왔지만 회색 글씨에도 없는 내용이 있습니다
+- 비흡수성 봉합사(Non-absorbable suture)로 직접 봉합한다. ま, 20Pま22Pま22ま25ま
+- 만성인 경우 올라간 복부 장기의 손상이 있음 = 어디서 수술할지 논란이 된다. 22ま
+: 보통(교수님의 견해) 왼쪽은 흉부외과가 하며 개흉수술을 하면 빠르게 보임
+오른쪽에는 간이 존재해 일반외과에서 개복수술을 진행함
+- diaphragm injury는 수술하는 수밖에 없음
+13. Esophageal Injury 22ま 내시경하다가 많이 터짐. 두번째로는 생선가시, 가장 예후가 안좋은 것은 떡이랑 라면먹고 터진 경우, golden time 48h이내 suture를 해줘야함.
+1) Rare : 경부식도에 호발
+① Boerhaave-like rupture injury
+: 알콜섭취 등의 이유로 심한 구토시 intraluminal pressure↑(식도내압증가)로 자연천공됨
+② 식도천공의 가장 흔한 원인으로 내시경검사, bougienage, balloon dilatation 등의 합병증
+-보통 underlying disease(당뇨)를 같이 가지고 있는 경우가 많음. 교수님이 겪은
+사례로는 국수먹다가/ 노래 열창하다가 등등..
+25) 식도는 오른쪽에서 시작해서 왼쪽으로 가기 때문에 위쪽 rupture 시 오른쪽에 Empyema 생기고 아래쪽 rupture 시 왼쪽에 Empyema 생김
+Upper esophagus → Right empyema
+Lower esophagus → Left empyema
+2) 증상 : ① subcutaneous air ② Pneumomediastinum ③ Aspiration (from fistula formation) ④ Hypotension ⑤ Tachycardia ⑥ Sepsis(경부식도에 천공이 일어나서 sepsis가 일어나면 죽을 수도 있다)
+3) 치료 : Operation (but, 대부분은 수술 없이 좋아짐); acute는 수술이 원칙!
+수술 : layer by layer로 suture 시행, 가급적 빨리
+26) 48시간 내에 오면 primary suture가 가능한데, 그 이후에 오면 infection이 되어버려서 불가능하다. esophageal injury는 CT를 찍으면 알 수 있긴 하지만 진단하기 힘들다. 바륨이 아닌 수용성인 가스트로그라핀을 이용해서 식도조영술을 해야 진단이 가능하기 때문에 48시간이 넘는 경우가 많다. 그래서 요즘은 stent를 넣는다.
+- esophageal injury가 의심될 때에는 endoscopy를 하면 안된다 22ま
+- 조영술 시 수용성 contrast를 써야 injury 최소화(가스트로그라핀으로 조영술을 한다.) 22ま
+* 식도가 잘 터지는 이유 (2020) 20Pま21Pま22ま
+: 얇다. 음식물 섭취를 위해 잘 늘어나야 하기 때문에 한 층이 없음.
+얇기 때문에 잘 터지고 mediastinum까지 영향, 골든타임이 6시간
++22) serosa층이 없어 더 잘터짐
+Q. 그 없는 층이 뭘까요?? 여러분들이 찾아보세요!
+A. 다른 GI tract와는 달리 식도에는 Serosa 층이 없습니다.
+How to count rib on chest X ray in 5 min
+2. Counting ribs
+Ⅳ. 강의 마지막 ppt 사진 23,25,26년도에는 수업하지 않으셨습니다.
+몸이 기울어 있어서 잘못된 사진이지만, 왼쪽이 lung이 안보임(left lung total atelectasis)
+주황색 화살표를 보면 pneumothorax line이 보임
+-mediastinum이 환자의 오른쪽으로 밀려있고, 다수의 rib fracture가 보인다.
+-mediastinum이 밀려있다는 것에서 Tension pneumothorax 의심 가능
+-flail chest의 x-ray와 3D modelling
+-3D 사진에서 rib들이 주저앉아있다.
+-이러한 경계선은 pneumothorax임을 보여주는 증거
+-Hemothorax
+-뿌옇게 보이는것이 특징
+-화살표 있는 곳을 잘 보면,
+대동맥 박리가 일어난 것을 확인할 수 있다.
+(원래 혈관벽이여야 하는 곳에 혈액이 보임)
+Chest AP와 PA 구분하는 방법은 나중에 배운다
+(AP는 앞에서 뒤로, PA는 뒤에서 앞으로 찍은 사진입니다.)
+-왼쪽이 하얗다, 가장 먼저 의심되는건 hemothorax, rib fracture도 보임
+-bone scan에서 reuptake 증가되어 까만색으로
+보이는 부분은 혈류량의 증가를 의미
+-골절인 상황에서도 혈류량은 증가하지만,
+충격으로 인한 염증 반응에도
+혈류량은 증가해 검은색으로 나타날 수 있다
+골절된건 7번째 rib
+3개의 사진들은 보여주셨지만 별다른 설명 없이 짧게 넘어간 사진들입니다. 눈에라도 익으라고 넣어놨습니다.
+lung contusion이 심한 경우 다 파괴됨
+lung cyst는 infection만 안생긴다면 나중에 시간이 지나면 좋아짐
+1
+occult pneumothorax는 CT상에서 크게 잘 보임
+의심스러우면 X-ray판을 옆으로 대서 찍어봄
+18. 수업 후 퀴즈
+1. 흉부외상으로 발생할 수 있는 진단명은?
+- Blunt trauma : Rib fracture, Flail chest, sternal fracture, Simple Pneumothorax, Tension Pneumothorax, Traumatic hemothorax, Traumatic Asphyxia, Pulmonary contusion, Laryngeal injuries, Tracheobronchial Injuries, Great vessels, Cardiac injuries, Diaphragm rupture, Esophagus
+- Penetrating trauma : Cardiac injuries
+2. 개흉술의 방법은?
+(KMLE) 가슴벽의 외과적 절개
+(교재 p.17) ① 후측방 절개술 ② 측방 절개술 ③ 전측방 절개술
+④ 후방 절개술 ⑤ 액와 절개술 ⑥ 경흉골 양측성 개흉술
+3. 늑골 골절에 대한 치료는?
+① relief of pain 통증치료 : 통증 → 얕은 호흡 → 기도분비물축적 방지. 늑골골절치료 중 가장 중요
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통)
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: 호흡운동 방해 등 부작용으로 현재 사용 안함(가래가 더 많이 생김)
+② Physiotherapy 물리요법 : prevention of atelectasis & pulmonary toilet(폐렴이나 무기폐예방)
+③ 외과적 치료법 : 인근장기 손상 가능성이 있는 경우 수술로 정복 (rib plating surgery)
+4. 혈흉에서 개흉술을 하는 기준은?
+※ Open thoracotomy(개흉술)의 적응증
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상
+② 시간당 100mL 이상의 출혈이 4시간이상 계속될 때
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을때 (fibrothorax예방)
+5. 식도 파열에 대한 치료는?
+- 보존요법 / Operation (but, 대부분은 수술 없이 좋아짐)
+6. 기관지 손상이 의심되는 소견은?
+※ P/E 이학적 검사 소견 : 기관 & 기관지 rupture시 나타나는 sign 4가지
+① subcutaneous emphysema 피하기종(35% to 85%)
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기페
+7. 심장 손상 시 시행하는 수술 방법은? (교재 p.44)
+- 응급수술
+8. 횡격막 손상 시 치료 방법은?
+- Surgical repair (비흡수성 봉합사로 직접 봉합한다.)
+9. thoracostomy?
+※ Chest tube insertion 흉관삽입술
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+10. Tension pneumothorax 치료는?
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 흉관삽입
+③ 필요에 따라 개흉술
+15년도 Q. 흉부질환의 응급질환에 대하여 기술하시오.
+① Respiratory obstruction
+② Tension pneumothorax
+③ Open pneumothorax, sucking chest wound
+④ Flail chest
+⑤ Cardiac tamponade ⑥ Massive hemothorax
+Ⅳ. 사이버 캠퍼스 문제
+1. The basic procedure in chest trauma에 대하여 기술하시오 (p6)
+: 최대한 말이 되게 서술형 풀이로 써보려고 했는데 교수님께서 어떻게 쓰는 걸 원하실지 모르겠어서 둘다 가져와 봤습니다. 밑에는 학습부에 있던 자료를 참고용으로 글씨만 붙여놓은 것입니다.
+흉부외상환자에게 가장 중요한 것은 ventilation이기 때문에 airway를 먼저 확보한다 이후
+혈압을 유지하고 출혈에 대한 처치를 하며 damage control을 시행해야한다.
+- 시행하는 것들
+: airway, Hands to flail chest / Thoracocentesis, Covering open wound / Tube thoracostomy,
+pericardiocentesis / Nasotracheal suction , Blood transfusion / Tracheostomy,
+Intercostal nerve block
+2. Approaches to the management of chest trauma에 대하여 기술하시오 (p7 4.번)
+defect의 위치가 outer, inner, innermost region인지에 따라서 physiologic approach를 진행하여
+어느 위치에 문제가 생긴 것인지를 확인합니다. 이후 상처의 원인에 따라 etiologic approach,
+thorax의 어느 구획에 문제가 있는지를 확인해 anatomical approach를 각 순서대로 진행합니다.
+ventilatory failure -> mechanism -> cardiorespiratory failure에 대하여 기술하시오
+chest는 다른 장기들과는 다르게 안쪽에 음압이 걸린 상태로써 chest trauma가 발생하면
+안쪽에 남아있는 음압이 걸린 공기로 인해 공기가 안쪽으로 들어오는 현상이 발생합니다.
+따라서 폐의 안쪽으로 공기에 의한 압력이 생기면서 심장과 호흡기, 혈관등을 누르며
+cardiorespiratory failure가 발생할 수 있습니다.
+three bottle system에 대하여 기술하시오
+첫 번째 병이 collection bottle의 역할을 하여 흉강 내부에 차있던 혈장이나 피 등을 모으는
+역할을 하고 water-seal과 suction control 역할을 하는 두 개의 병을 추가로 이용하여 내부의
+공기나 액체가 압력차를 타고 빠져 나오게끔 만들어준다.
+(이부분은 어떻게 설명을 써야할지 모르겠네요 좀 더 연구해서 나중에 수정하도록 하겠습니다.)
+rib fracture에 대해여 진단 및 치료방법에 대하여 기술하시오
+기침을 시켜서 흉통이 존재하거나 각종 영상학적 검사를 시행하여 진단합니다. 이후 수술을
+통해 부러진 뼈를 고정하고 통증치료와 pulmonary toilet을 통해 가래를 뱉는 등 ventilation을
+회복하는데 중점을 두고 치료합니다.
+traumatic hemothorax에서 emergency thoracotomy 기준을 기술하시오
+흉관 삽입 직후 배약되는 혈약의 양이 1000ml이상이거나 시간당 100ml 이상 출혈이 4시간 이상
+지속되거나 흉관 삽입하여도 조기 배액 되지 않는 응고된 혈흉이 있을 경우 개흉술을 최대한
+빠르게 시행해야한다.
+Ⅳ. 강의 마지막 ppt 사진
+25Pま 시험문제 5문제 1번 제외 나머지 답변은 GPT 참고하여 작성하였습니다.
+1. open thoracotomy의 indication 23ま 25형성평가
+① Myocardial hemorrhage
+② Aortic hemorrhage
+③ Pulmonary hilar and secondary hilar hemorrhage
+2. 심정지가 발생하여 현장에서 CPR하며 내원한 경우, open thoracotomy 적응증에 해당하는가?
+무조건 open thoracotomy 적응증은 아니다.
+외상성 심정지 환자에서, 특히 관통상이며, 도착 전 CPR 시간이 짧고 signs of life가 있는 경우
+응급 개흉술(open thoracotomy)의 적응증이 된다.
+3. emergency open thoracotomy의 둔상환자의 사망률이 관통상 환자보다 높다 낮다
+emergency open thoracotomy의 둔상환자의 사망률이 관상동맥 환자보다 높다 낮다
+간상이라고 말씀하셨는데,, 뭘 뜻하는 건진 모르겠지만,
+사망률: 관상동맥환자>둔상환자>관통상 환자 순이라고 합니다.
+25검) 아마 둔상과 관통상의 사망률에 대해 말씀하신 것 같습니다.
+- 관통상: 손상 범위가 국소적이므로 출혈 원인을 직접 해결 가능->응급 개흉술의 목적에 부합
+- 둔상: 손상이 광범위하며 이미 비가역적 손상인 경우가 많음->응급 개흉술은 제한적으로만 고려
+즉, 응급 개흉술은 관통상보다 둔상에서 사망률이 더 높다.
+4. 응급 개흉 시에 가장 흔히 사용되는 절개 방법은?
+Lt. anterolateral thoracotomy
+5. 응급 개흉술의 일차적 목표는?
+심장 압전 해소 및 대동맥 차단을 통한 즉각적인 순환 회복
+- expectant / Deceased (흑색): 사망 또는 생존 가능성 극히 낮음
+- immediate (적색): 즉각 치료 필요 / 기도 폐쇄, 호흡부전, 대량 출혈, 쇼크
+- Delayed (황색): 치료 지연 가능 / 안정된 골절, 복부 손상 의심
+- Minor (녹색): 경상, 보행 가능 / 찰과상, 타박상
+25검) 수업 마지막에 교수님이 뭔가를 보면서 말씀해주신 키워드입니다. 아마 출제하신 문제 보고 말씀해주신 것 같으니 이 부분에 중점을 두고 공부하시고, 위에 5가지 문제도 확인해주시면 좋을 것 같습니다.
+Emergency thoracotomy
+Rib fracture
+Flail chest
+혈흉의 수술 적응증
+Ⅳ. 26 사이버 캠퍼스 문제
+1. 외상성 횡격막 파열(Traumatic Diaphragm Rupture)의 주요 원인 기전과 발생 위치, 질환의 진행 3단계를 설명하시오
+2. 흉골 골절(sternal fracture) 진단 시 반드시 염두에 두어야 하는 심각한 동반 손상과, 환자의 전형적인 임상 증상은 무엇인가?
+3. 둔상 흉부 외상 시 대동맥 파열 및 대혈관 손상이 흔하게 발생하는 물리적인 원인 기전(Mechanism)은 무엇인가?
+4. 외상성 혈흉(Traumatic hemothorax)을 출혈량에 따라 분류할 때, ‘대량 혈흉(Massive hemothorax)’으로 진단할 수 있는 출혈량 기준은 얼마인가?
+5. 둔상으로 인한 늑골 골절 환자 내원 시, 골절된 늑골의 해부학적 위치에 따라 의심해야 할 동반 손상 장기를 각각 설명하시오
+6. 연가양 흉곽(Flail chest)의 진단 기준과 이로 인해 발생하는 호흡 부전의 핵심적인 병태생리적 변화를 설명하시오
+7. 외상성 질식(Traumatic Asphyxia) 환자의 전형적인 신체 진찰 징후와 방사선학적 특징을 기술하시오.
+8. 흉부 외상 환자에서 응급실 개흉술(Emergency Room Thoracotomy)이 지시되는 구체적인 적응증(Accepted Indications)을 2가지 이상 나열하시오.
+9. 다발성 늑골 골절 환자의 통증 관리 알고리즘에서 가장 중증인 4단계(Step4) 조절되지 않는 통증 치료법을 설명하시오.
+10. 둔상에 의한 대동맥 등 대혈관 손상(Great vessels injury) 시, 흉부 방사선 사진(Chest X-ray)에서 관찰할 수 있는 전형적인 소견을 3가지 이상 서술하시오.
+11. 폐좌상(Pulmonary contusion)의 병태생리적 기전과 이를 중증으로 분류하는 고위험군 판별 기준은 무엇인가?
+12. 다발성 늑골 골절 환자의 예후에 큰 영향을 미치는 요인 중 하나로, 유병률 및 사망률이 젊은 환자군에 비해 크게 증가하는 위험 기준 연령은 몇 세 이상인가?
+13. 기관기관지 손상(Tracheobronchial injuries)이 호발하는 부위와 이 손상 시 신체 진찰에서 나타나는 3가지 주요 임상 양상은 무엇인가?
+14. 둔상으로 인해 연가양 흉곽(Flail chest)이 발생한 환자에서, 기계적 환기(기관내 삽관)가 반드시 필요한 산소분압(PO2) 기준 수치는?
+Ⅳ. 26 사이버 캠퍼스 문제 해설
+1. 외상성 횡격막 파열(Traumatic Diaphragm Rupture)
+원인 기전: 둔상 시 복부 압력이 급격히 상승하면서 상대적으로 약한 횡격막 부위가 터지는 기전이나 관통상(자상 등)에 의해 발생합니다.
+발생 위치: 좌측 후하방(95%)에서 가장 흔합니다. 우측은 간이 있어 완충 작용을 하기 때문에 발생률이 낮습니다.
+진행 3단계:
+Acute phase (급성기): 손상 직후 복강 내 장기가 흉강으로 이동하여 호흡/순환 장애 발생.
+Latent phase (잠복기): 증상이 뚜렷하지 않으나 장기 탈장이 서서히 진행됨.
+Obstructive phase (폐쇄기): 흉강으로 탈장된 장기가 교합(strangulation)되어 괴사나 장폐색 발생.
+2. 흉골 골절(Sternal fracture)
+심각한 동반 손상: 심장 좌상(Myocardial contusion)을 반드시 염두에 두어야 합니다. 또한 폐좌상이나 대동맥 손상이 동반될 수 있습니다.
+전형적 임상 증상: 흉골 부위의 극심한 통증, 압통, 가슴의 변형이나 가동성(mobility) 관찰, 호흡 곤란 등이 나타납니다.
+3. 대동맥 및 대혈관 손상의 물리적 기전
+원인 기전: 주로 급격한 감속(Deceleration)에 의한 전단력(Shear force) 때문입니다. 대동맥궁의 고정된 부위(Ligamentum arteriosum)와 가동성이 있는 부위 사이의 속도 차이로 인해 찢어지게 됩니다.
+4. 대량 혈흉(Massive hemothorax) 기준
+기준: 흉관 삽입 직후 1,500mL 이상의 출혈이 있거나, 이후 시간당 200mL씩 2~4시간 이상 지속되는 경우입니다.
+5. 늑골 골절 위치별 동반 손상
+제1~3늑골: 쇄골하 혈관(Subclavian vessels), 상완신경총, 기관/기관지 손상.
+제4~9늑골: 폐 손상(기흉, 혈흉, 폐좌상).
+제10~12늑골: 복강 내 장기 손상 (우측: 간, 좌측: 비장, 신장).
+6. 연가양 흉곽(Flail chest)
+진단 기준: 4개 이상의 인접한 늑골이 각각 2군데 이상 골절된 상태.
+병태생리적 변화: 역행성 호흡(Paradoxical respiration)이 발생하며, 실제 호흡 부전의 핵심은 동반된 폐좌상(Pulmonary contusion)에 의한 가스 교환 장애와 통증에 의한 환기 저하입니다.
+7. 외상성 질식(Traumatic Asphyxia)
+신체 진찰 징후: 안면 및 목 부위의 자색 청색증(Cyanosis), 안구 결막 하 출혈, 얼굴의 부종.
+방사선학적 특징: 흉부 X-ray상 폐부종 소견이 나타날 수 있으나, 외상성 질식 자체의 특이적인 골격 변화보다는 연부조직 부종 등이 관찰됩니다.
+8. 응급실 개흉술(Emergency Room Thoracotomy) 적응증 26 출제
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상
+- Initial drainage > 1000ml at closed thoracostomy under water sealing drainage
+- 심장, 대동맥 같은 큰 혈관과 intrathoracic하게 위치한 aa.의 손상의 경우 치명적이다.
+② 시간당 100mL 이상의 출혈이 4시간 이상 계속될 때
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을 때
+26초) 작년 야마에 의하면 CPR 시간이 짧고 signs of life가 있는 경우에 적응증이 됩니다.
+또한 anterolateral thoracostomy가 가장 흔하게 사용되고, 심장 압전 해소 및 대동맥 차단을 통한 즉각적인 순환 회복이 일차 목적입니다.
+9. 통증 관리 알고리즘 4단계(Step 4)
+치료법: 조절되지 않는 극심한 통증 시 흉곽외 마취(Extra-pleural anesthesia) 또는 경막외 마취(Epidural anesthesia/Analgesia)를 시행합니다. 이는 환자가 통증 없이 기침과 호흡 재활을 할 수 있게 돕습니다.
+10. 대혈관 손상 시 Chest X-ray 소견
+종격동 확장 (Widened mediastinum > 8cm)
+대동맥궁 음영 소실 (Obscured aortic knob)
+좌측 주기관지의 하방 압박 (Depression of left main bronchus)
+기관의 우측 편위 (Tracheal deviation to the right)
+11. 폐좌상(Pulmonary contusion)
+병태생리: 폐 실질의 출혈과 부종으로 인해 폐포 내 가스 교환이 방해받는 현상입니다.
+중증 고위험군 기준: 골절된 늑골이 많거나, 흉부 X-ray상 손상 부위가 넓은 경우, 특히 노인 환자나 기저 폐질환이 있는 경우 고위험군으로 분류합니다.
+12. 예후 위험 기준 연령
+기준: 유병률과 사망률이 급격히 증가하는 기준은 65세 이상입니다.
+13. 기관기관지 손상(Tracheobronchial injuries)
+호발 부위: 용골(Carina)에서 2cm 이내 부위.
+3가지 임상 양상:
+대량의 피하 기종 (Subcutaneous emphysema)
+흉관 삽입 후에도 지속되는 대량 공기 누출 (Persistent air leak)
+폐가 완전히 펴지지 않는 지속적 폐 허탈 (Persistent lung collapse)
+14. 연가양 흉곽 환자의 기계적 환기(PO2) 기준
+기준: 동맥혈 산소분압(PO2)이 60mmHg 이하이거나, 산소포화도가 급격히 떨어지는 경우 즉각적인 기관내 삽관과 기계적 환기가 필요합니다. (자료 내 중증 호흡부전 기준 적용)
+V. 기출문제
+2025년도 기출문제
+21
+20대 남자가 여러 명에게 집단폭행을 당했다. 의식은 명료하였고 혈압 120/70 mmHg, 맥박 95회/분, 호흡수는 18회/분이다. 산소포화도는 97%, 글래스고혼수척도(GCS)는 15점이다. 신체검진 시 오른쪽 가슴의 다발갈비골절을 보인다. 이송 중 적절한 처치는?
+① 환자 상태를 관찰하며, 통증을 조절한다.
+② 척추 손상 의심 시 앉은 자세로 이송한다.
+③ 백벨브 마스크로 6초마다 양압환기를 준다.
+④ 가슴의 손상 부위에 모래주머니를 고정한다.
+⑤ 손상쪽과 반대쪽 갈비뼈를 테이프로 고정한다.
+답: ①
+출제 번호를 보면 김성중 교수님이 출제하신 것 같은데, 김성중 교수님 강의안에서는 해당 내용을 찾아볼 수 없습니다... 다만 이석기 교수님 파트에서 배운 내용으로 어렵지 않게 풀 수 있는 문제였습니다. 관련 이론도 이석기 교수님 이론 첨부하였으니 참고해주세요.
+① 늑골 골절은 통증이 매우 심한데, 통증을 조절하여 기침을 유도하면 객담배출이 증가하여 합병증을 예방하는데 도움이 될 수 있으므로, 통증 조절이 필요합니다. 또한, 현재는 환자 상태가 안정적이지만 다발성 골절으로 인해 상태가 악화될 수 있으므로 환자 상태를 잘 감시해야 합니다.
+② 앉은 자세는 척추 손상을 악화시킬 수 있습니다.
+③ 환자 호흡수와 산소포화도가 정상이므로 양압환기를 줄 필요가 없습니다.
+④, ⑤ 늑골 골절 시 흉부를 고정하면 흉벽 운동이 제한되므로 권장되지 않습니다.
+1. Rib fracture 늑골골절 15ま16ま19Pま22ま
+(6) 치료 15ま18Pま19Pま25Pま
+: 수술 후 1-2주 이내에 많은 complication 발생 가능
+① relief of pain 통증치료 ; swelling이 심해지면서 통증도 3~4일째에 가장 심하다.
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통) 25Pま
+: 통증이 줄어들면서 환자들이 움직이면 상태가 더 나빠질 수 있기 때문에 교수님은 진통제를 줄 이려고 하신다. 23Pま
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: binder는 pain을 줄일 수는 있지만 이로 인해 hemothorax가 더 잘 생길 수 있고 호흡운동 방 해 등 부작용으로 가급적 사용하지 않는 게 좋다.(가래가 더 많이 생김) 23Pま
+② prevention of atelectasis and pneumonia & pulmonary toilet
+: 무기폐, 폐렴 등의 폐합병증 예방을 위해 pulmonary toilet에 기침을 잘 시켜야함
+③ Surgical treatment 수술적 치료
+: rib fx.가 심한 flail chest이거나 기타 다른 질환 가능성이 있는 경우에 시행.
+* rib fracture 시 흉대로 bind-up하여 고정하기도 하지만 권유하지 않는다. 아주 초창기에는 쓸 수 있으나 흉대를 계속하면 흉벽 운동을 제한하기 때문에 효과적인 Chest physiotherapy에 방해됨.
+25Pま 통증 조절 -> coughing 원활 -> 객담배출 증가 -> 합병증 예방
+다발갈비골절의 이송 중 처치에 관한 문제는 처음 출제되었습니다.
+1. 우측 3,4,5번에서 늑골 골절을 확인할 수 있습니다. 옳은 보기입니다.
+2. 흉부 압박 붕대 고정은 호흡 운동 방해 등 부작용이 있어 사용하지 않는 것이 좋습니다. 옳지 않습니다.
+3. 3,4,5번이 골절되었기 때문에 flail chest로 역설적 호흡은 관찰될 수 있지만 늑골 골절 시 폐 좌상(contussion)은 흔하게 동반됩니다. 옳지 않습니다.
+4. 늑골골절, 특히 flail chest에서 심호흡과 기침을 유도하여 합병증을 예방하는 것이 중요하며 이를 위해 통증 조절이 필요합니다. 출제한다고 말씀하셨던 부분입니다. 옳지 않습니다.
+5. 폐렴이 아니라 늑골골절, 늑골 골절로 인한 기흉을 검사해야 합니다. 옳지 않습니다.
+복원장) 조심스럽게 ④번을 제시합니다,,, 문제와 X-ray 소견은 확실하게 flail chest를 제시하고 있는 것 같습니다. 선지 해석에 따라 인과관계를 어떻게 두느냐(심호흡 유도하기 위해서 폐 합병증 예방으로 볼 것이냐, 폐 합병증 예방을 위해 심호흡 유도를 하는 것이냐)/심호흡 보단 기침 유도를 해야 폐 합병증 예방에 필요하지 않나? 이런 식으로 생각하여 갈릴 수 있을 것 같습니다. ④번 선지의 내용이 교수님 피마시기도 했고, 주변 동기들에게도 물어본 결과 ④번 찍은 분들이 많아 남겨봅니다!
+#2025 응급 7번 학습부
+1. Rib fracture 늑골골절 15ま16ま19Pま22ま
+(1) 발생빈도
+: about 40% (USA) in major trauma center ; 많은 빈도
+(2) 골절된 늑골의 개수 Number of fractured ribs
+골절된 늑골의 수가 늘어날수록, 나이가 많이 들면 들수록
+┏ Mortality & morbidity 증가
+┗ Hemothorax 혈흉 & pneumothorax기흉 발생빈도 증가
+(3) 골절 부위에 따른 장기 손상 Site of fractured ribs
+① 1st
+: injuries of subcalvian artery or brachial plexus
+: 1st rib은 thoracic inlet에 있는 구조들이 손상될 수 있기 때문에 분류를 따로 해주고
+꼭 입원시켜서 관찰해야 한다
+② 4 ~ 9th : injuries of lung, bronchus, pleura & heart
+③ Below 9th : injuries of spleen, liver & Kidney
+: 초음파, 복부CT 등으로 복부의 장기손상이 있는지 follow up 필요 21Pま22Pま23Pま
+(4) 증상
+: pain, exquisite tenderness (격렬한 압통), and possibly crepitus (염발음)
+(5) Diagnosis rib의 continuity가 끊어져 있는 것으로 진단. 문진과 이학적 검사 중요
+: Chest X-ray / Ultrasonogram / CT / Bone scan(x ray에서 발견 못한 미세골절 bone scan에서 발견 가능)
+** 65세 이상 환자 : 65세 이하 발생보다 5배 높은 mortality & morbidity
+(6) 치료 15ま18Pま19Pま25Pま
+: 수술 후 1-2주 이내에 많은 complication 발생 가능
+① relief of pain 통증치료 ; swelling이 심해지면서 통증도 3~4일째에 가장 심하다.
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통) 25Pま
+: 통증이 줄어들면서 환자들이 움직이면 상태가 더 나빠질 수 있기 때문에 교수님은 진통제를 줄 이려고 하신다. 23Pま
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: binder는 pain을 줄일 수는 있지만 이로 인해 hemothorax가 더 잘 생길 수 있고 호흡운동 방 해 등 부작용으로 가급적 사용하지 않는 게 좋다.(가래가 더 많이 생김) 23Pま
+② prevention of atelectasis and pneumonia & pulmonary toilet
+: 무기폐, 폐렴 등의 폐합병증 예방을 위해 pulmonary toilet에 기침을 잘 시켜야함
+③ Surgical treatment 수술적 치료
+: rib fx.가 심한 flail chest이거나 기타 다른 질환 가능성이 있는 경우에 시행.
+* rib fracture 시 흉대로 bind-up하여 고정하기도 하지만 권유하지 않는다. 아주 초창기에는 쓸 수 있으나 흉대를 계속하면 흉벽 운동을 제한하기 때문에 효과적인 Chest physiotherapy에 방해됨.
+25Pま 통증 조절 -> coughing 원활 -> 객담배출 증가 -> 합병증 예방
+(7) Rib fracture : direct effect
+1) Rip fracture로 인한 pleura나 lung 손상으로 pneumothorax가 발생 가능
+25) 통증조절: intercostal n. block을 통해 parietal pleura의 pain을 조절
+25검) rib fx시 통증 느끼는 정도 : cortical portion of bone < parietal pleura
+2) Lung의 adhesion이 심한 경우 fracture가 있더라도 pneumothorax가 발생하지 않을 수 있다.
+* 다만, adhesion이 있는 경우엔 없는 경우보다 lung laceration(찢어짐) 발생이 쉽다.
+3) 충격을 받은 위치(화살표)와 동일 부위에 direct하게 fracture 발생한 경우
+4) 충격을 받은 위치(화살표)와 떨어진 부위에 indirect하게 fracture 발생한 경우
+(8) Chest trauma에 의해 발생할 수 있는 질환들 (복습) 20Pま
+1) Respiratory obstruction
+2) Flail chest
+3) Open pneumothorax
+4) Tension pneumothorax
+5) Massive hemothorax
+6) Cardiac tamponade
+* 이러한 합병증들이 Rib fracture에 따라 함께 생길 수 있다
+(9) Multiple Rib fracture (Types of Rib fracture) 반복25Pま
+- rib fracture가 3개 이상은 flail chest(요동벽) -> paradoxical movement (시계축움직임)
+nipple 안쪽의 카트리 포션(아마 cartilage portion을 말하는 것 같습니다)이 다 어긋나 있음을 볼 수 있다.
+* Rib Fracture 타입별 치료
+:
+First rib fracture에 생길 수 있는거, Multiple rib fracture 4개 이상있을 때 이 2가지 언급하심
+25Pま
+1. rib fracture 치료
+2. rib fracture complication과 치료
+3. chest에서 rib fracture 볼 수 있어야 한다.
+* Chest Strapping (Taping) ; 요즘에 거의 안함
+thoracic bandage 절대 하면 안된다! 25Pま (흉부외과에서는 안하는 것이 원칙) 선지ま
+why? 가슴에 restriction 있기 때문!
+단기적으로 환자의 통증을 줄여줄 수 있으나 장기적으로는 폐 운동성을 방해하여 좋지 않다.
+위 환자는 외상에 의한 횡격막 파열입니다.
+1. 이전 야마는 전부 흉부 절개술로 출제되었고 좌측 파열은 흉부라고 말씀하셔서 헷갈렸지만 교과서에서 출제하셨습니다. 교과서에 따르면 급성기 둔상에 따른 횡격막 파열은 복부 장기의 동반 손상이 많기 때문에 개복술에 의한 봉합이 추천된다고 합니다. 따라서 흉부 절개술이 아니라 복부 절개술로, 옳지 않은 선지입니다.
+2. 외상에 의한 병변은 좌측입니다.
+3. 횡격막 병변은 중심부에서 방사상으로 생깁니다.
+4. 옳은 선지입니다.
+5. 횡격막 파열 수술 시에는 비흡수성 봉합사를 사용해야 합니다.
+12. Diaphragm Injury 횡격막 파열 16ま18ま21ま22ま23ま, 사진23Pま, 사진25Pま사진 잘 기억해주세요. 비슷한 사진이 제공
+(1) 정의
+┏ 외상성 횡격막 탈장 : 흉복부의 관통상이나 둔상으로 인해 횡격막 파열이 일어남으로써
+┃ 복부장기의 흉곽 내 탈장이 일어나는 상태
+┗ 외상성 횡격막 파열 : 횡격막 파열만 있고 장기의 탈장은 없는 경우
+(2) 발생빈도 및 원인
+① 전체적으로 드문 병변
+② 0.8 ~ 8% : rapid deceleration 교통사고가 가장 흔함
+③ 그 외 낙상, 압박상, 둔상, 자상이나 총상등의 관통상
+왼쪽 오른쪽 구분하는거 내신다니 일단 R표시를 보고 오른쪽인걸 아시면 될 것 같습니다
+(3) Lateral impact >>> frontal impact
+(4) 파열부위 : Left side 좌측 : 95% / Both: 3% ; 좌측이 우측보다 훨씬 많다ま
+① 우측은 간이 위치하여 완충작용
+② 횡격막 중 좌측 후측방이 비교적 약함 ま
+③ 자상의 경우 사람들이 대부분 오른손잡이, 심장을 겨냥하려는 의도에서 좌측 손상 확률↑
+(5) 파열양상
+: 대부분 횡격막 중앙건(central tendon)에서 방사상(radial)으로 생김 ま
+(6) 탈장장기
+: 위 > 비장 > 대장 > 소장 >간 22ま
+: 드물게 탈장장기가 심막강 안으로 들어가는 심막강 내 횡격막 탈장이 생길수도 있음
+(7) 임상양상
+: 호흡곤란과 흉통이 주증상, 다른 장기의 동반 손상이 있는 경우 많아 증상이 겹침
+: Phase는 Acute/Latent or interval/Obstructive phase로 나뉨
+(8) 진단 : Chest X-ray
+① 75% -none : rupture되어 diaphragm이 서서히 올라가기 때문에 진단이 잘 안됨.
+(횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정 :기출참고)
+② 횡격막 음영이 잘 보이지 않거나 올라가 있음
+③ 아래쪽 폐야에 기포를 함유하고 있는 이상음영
+④ 종격동의 이동
+(9) 치료 : Surgical repair
+- 비흡수성 봉합사(Non-absorbable suture)로 직접 봉합한다. ま, 20Pま22Pま22ま
+- 만성인 경우 올라간 복부 장기의 손상이 있음 = 어디서 수술할지 논란이 된다. 22ま
+: 보통(교수님의 견해) 왼쪽은 흉부외과가 하며 개흉수술을 하면 빠르게 보임
+오른쪽에는 간이 존재해 일반외과에서 개복수술을 진행함
+- diaphragm injury는 수술하는 수밖에 없음
+흉부의 역행성 운동과 진자 공기운동을 보이므로 flail chest입니다.
+1. 흉부의 운동보다 진자공기운동과 폐 좌상이 가스 교환 장애를 유발하는 주된 요인입니다. 옳은 선지입니다.
+2. 통증 조절을 위해 진통제, intercostal n.block, epidural analgesia를 할 수 있습니다.
+3. flail chest에서 대부분 기도 삽관을 하지만 진단 즉시 ‘예방적’ 기도 삽관을 해야 하는 것은 아니며, 산소 공급을 했음에도 호흡 부전이 있을 때 시행한다고 합니다.
+4. 과도한 수액 공급은 출혈을 늘리고, 폐부종을 악화하므로 수액 공급을 최대한 늘려서는 안되고, 적당량을 유지해야 한다고 합니다.
+5. flail chest에서 흉벽의 수술적 고정은 잘 하지 않습니다.
+2. Flail Chest 동요흉 (=unstable chest wall) 王ま16ま18ま19Pま23Pま23ま 25Pま시험출제!
+(1) 정의
+: Fracture of four or more ribs at two sites (unilateral or bilateral)
+연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절
+① Instability chest wall with paradoxical motion : 흡기 시에는 흉벽이 함몰, 호기 시에는 팽만
+② pendelluft : 시계추 movement
+=> 흉벽의 다른 부위와는 독립된 양상을 보임
+(양쪽 가슴이 서로 반대양상으로 움직이는 영상) - paradoxical motion. intubation 해야함
+(2) 증상
+: Hypoventilation, Poor pulmonary drainage, Atelectasis, Pulmonary contusion (폐기능 장애)
+* 객담배출이 어려워 나중에 pneumonia로 발전 가능
+25) 가장 큰 원인은 refracture가 아니라 lung contusion으로 인해 산소를 못 받아들이는 것이다.
+lung contusion은 pulmonary edema에 준하여 치료해야되고, 결국 산소 떨어져 intubation 해야한다.
+(3) 치료
+① Endotracheal intubation (>2/3)
+- 40 breaths per minute, or a PO2 less than 60 mm Hg despite 60% face mask oxygen
+- shallow respirations, depressed consciousness, preexisting COPD, or the presence of associated injuries.
+② Mechanical stabilization : External fixation
+: 흉곽외부에서 견인장치로 흉곽을 안정화시킴, 요즘은 사용안함
+③ Rib fixation
+: internal fixation, 환기장애 지속 시 기관 내 삽관 후 인공호흡기 보조, 72시간 정도로 충분
+④ 통증치료
+⑤ 물리요법 : 객담 배출
+(4) 형태
+: 3가지 type – Lateral type / Anterior type / Posterior type 14ま
+반복 25Pまflail chest는 rib fracture가 3개 이상, 폐가 덜렁덜렁 -> 수술적 고정이 필요
+- 수술적 치료가 가장 필요하고 예후가 좋지 않은 type? Anterior, anterolateral type
+: 연결부위가 모두 Cartilage portion이라 단단하지 못함. 연결 이후 고정이 안되고 많이 흔들림
+- Posterior type은 안쪽이 muscle이기 때문에 자연적으로 잘 붙어서 누워있으면 되니 수술적 치료가 많이 필요하지는 않고 예후도 좋다.
+External compression으로 인해 발생한 문제를 원상복귀하는 과정
+Mechanical ventilation, External traction, Surgical fixation이 그 방법들임
+44. 23세 남자로 내원 당일 30분전에 발생한 오토바이 사고(음식 배달)로 좌측 흉통 & 심한 호흡곤란을 주소로 내원하였다. 내원시 160/110mg 130회/분 호흡 30회/분 산소포화도 75%이었다. 이학적 소견상 환측 흉부에 역행성(PARADOXICAL MOVEMENT) & 진자 공기(PENDELLUFT) 운동을 보였다. 이에 대한 설명으로 맞은 것은?
+1. 환자의 폐기능 장애는 흉벽의 기계적인 운동 이상에 의하여 발생한다
+2. 환자는 과환기 (hyperventilation) 소견은 늑골 골절에 대한 통증으로 발생한다
+3. 환자의 안정적인 흉벽 고정을 위하여 흉대 착용한다
+4. 기관내 삽관과 인공호흡기 보조는 72시간 시행하면 호전된다.
+5. 응급수술인 우측 늑골 고정술을 시행한다.
+67
+응급실에서 생명이 위급한 환자를 살리기 위해 최후의 수단으로 시행하는 초응급 수술입니다. 응급 개흉술에 대한 설명으로 옳은 것은?
+① 응급개흉술 시 가장 흔하게 사용되는 절개법은 정중 흉골 접근법(median sternotomy)이다.
+② 응급개흉술의 일차 목적은 공기색전증(air embolism)을 예방하기 위한 폐 문부 차단이다
+③ 응급 개흉슬의 적응증은 현장에서 심정지가 발생하여 CPR을 하며 내원한 경우이다
+④ 응급 개흉술 도중 하행 흉부 대동맥(desending thoracic aorta) 차단(clamping)시 손상을 주의해야 할 신경은 되돌이후두신경(recurrent laryngeal nerve)이다.
+⑤ 둔상(blunt trauma) 환자가 관통상 환자보다 생존율이 높다.
+답:④
+① 응급개흉술 시 가장 흔하게 사용되는 절개법은 정중 흉골 접근법(median sternotomy)이다.: lt anterolateral thoracostomy가 가장 흔하게 사용됩니다.(x)
+② 응급개흉술의 일차 목적은 공기색전증(air embolism)을 예방하기 위한 폐 문부 차단이다: 일차적인 목표는 심장 압전 해소 및 대동맥 차단을 통한 즉각적인 순환 회복입니다. (X)
+③ 응급 개흉슬의 적응증은 현장에서 심정지가 발생하여 CPR을 하며 내원한 경우이다: 응급 개흉술의 적응증은 Myocardial hemorrhage, Aortic hemorrhage, Pulmonary hilar and secondary hilar hemorrhage (X) 무조건 적응증이 되지는 않고 CPR 시간이 짧고 signs of life가 있는 경우를 적응증이 된다.
+④ 응급 개흉술 도중 하행 흉부 대동맥(desending thoracic aorta) 차단(clamping)시 손상을 주의해야 할 신경은 되돌이후두신경(recurrent laryngeal nerve)이다. (옮은 선지)
+⑤ 둔상(blunt trauma) 환자가 관통상 환자보다 생존율이 높다. (저는 개인적으로 복원이 관통상 환자가 둔상 환자보다 사망률이 더 높다로 기억합니다): 사망률은 관상동맥환자> 둔상환자> 관통상 환자 순입니다. (X)
+cf) 교수님께서 다 찝어주신 부분에서 나왔으나 답 선지는 따로 언급하지 않으셨으나 충분히 고를 수 있었던 것 같습니다.
+25Pま 시험문제 5문제 1번 제외 나머지 답변은 GPT 참고하여 작성하였습니다.
+1. open thoracotomy의 indication 23ま 25형성평가
+① Myocardial hemorrhage
+② Aortic hemorrhage
+③ Pulmonary hilar and secondary hilar hemorrhage
+2. 심정지가 발생하여 현장에서 CPR하며 내원한 경우, open thoracotomy 적응증에 해당하는가?
+무조건 open thoracotomy 적응증은 아니다.
+외상성 심정지 환자에서, 특히 관통상이며, 도착 전 CPR 시간이 짧고 signs of life가 있는 경우
+응급 개흉술(open thoracotomy)의 적응증이 된다.
+3. emergency open thoracotomy의 둔상환자의 사망률이 관통상 환자보다 높다 낮다
+emergency open thoracotomy의 둔상환자의 사망률이 관상동맥 환자보다 높다 낮다
+간상이라고 말씀하셨는데,, 뭘 뜻하는 건진 모르겠지만,
+사망률: 관상동맥환자>둔상환자>관통상 환자 순이라고 합니다.
+25검) 아마 둔상과 관통상의 사망률에 대해 말씀하신 것 같습니다.
+- 관통상: 손상 범위가 국소적이므로 출혈 원인을 직접 해결 가능->응급 개흉술의 목적에 부합
+- 둔상: 손상이 광범위하며 이미 비가역적 손상인 경우가 많음->응급 개흉술은 제한적으로만 고려
+즉, 응급 개흉술은 관통상보다 둔상에서 사망률이 더 높다.
+4. 응급 개흉 시에 가장 흔히 사용되는 절개 방법은?
+Lt. anterolateral thoracotomy
+5. 응급 개흉술의 일차적 목표는?
+심장 압전 해소 및 대동맥 차단을 통한 즉각적인 순환 회복
+- expectant / Deceased (흑색): 사망 또는 생존 가능성 극히 낮음
+- immediate (적색): 즉각 치료 필요 / 기도 폐쇄, 호흡부전, 대량 출혈, 쇼크
+- Delayed (황색): 치료 지연 가능 / 안정된 골절, 복부 손상 의심
+- Minor (녹색): 경상, 보행 가능 / 찰과상, 타박상
+새로운 문항입니다.
+흉관삽입술 또한 이석기 교수님께서 수업 시간에 강조하신 내용입니다.
+① 흉관삽강술을 시행하는 주된 목적은 늑간 동맥의 출혈을 직접 압박지혈하기 위함이다.: 압박지혈이 아니라 흉부외상으로 인한 기흉 또는 혈흉등으로 인해 폐허탈이 있을 떄 재팽창 시키기 위한 방법입니다.
+② ATLS 가이드라인에 따라 응급 개흉술(emergency thoracotomy)을 흉관삽강술 시 초기 배액량이 700ml일 때 시행한다.: 초기 배액량이 1000ml 이상 일 때 시행합니다.
+③ 대량 혈흉(Massive hemothorax)시 저혈량성 쇼크가 유발되어 목정맥 확장(distended neck veins) 소견이 발생할 수 있다.: 대량 혈흉이 발생하면 심장성 쇼크와 저혈량 쇼크가 둘다 발생할 수 있으나 목정맥 확장 소견은 심장성 쇼크의 소견입니다.
+④ ATLS 가이드라인에 따라 즉각적인 응급 개흉술(emergency thoracotomy)을 흉관삽강술 후 시간당 배액량이 100ml로 3시간 유지되는 경우에 시행한다.: 4시간 이상 계속 될 때 시행 해야합니다.
+⑤ 잔류 혈흉(retained hemothorax)이 있을 때 흉관 삽관 후 48-72시간이 지나도 혈종이 배출되지 않는다면 흉강경(VATS)를 이용해 응고된 혈액을 제거해야 한다.: 구체적인 시간은 24시간 ~72시간이라고 학습부에 언급이 되어 있으나 ATLS와 EAST와 같은 외과 가이드라인에 72시간 이후에도 배출되지 않는다면 시행하라고 권고가 되어 있어 옳은 선지입니다.
+3) Chest tube insertion 흉관삽입술 16ま, 18Pま, 19Pま, 20Pま, 21Pま, 22ま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입
+⓵ 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법 (Trocar technique) - 최근에는 사용X
+⓶ 삽입 장소 22ま
+┏ 기흉: 전액와선(ant. axillary line)의 제 4늑간근
+┗ 혈흉 or 흉수: 후액와선의 제 5늑간근이나 제 6늑간근
+(2) 수봉식 배액법 (underwater seal drainage) 16ま17ま18Pま19Pま20Pま22ま23Pま23ま25Pま
+: 빼냈던 액체가 다시 환자 몸 안으로 들어가지 못하게 한다는 의미
+① 흉관을 삽입한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+③ 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것 25Pま
+(물에 안잠기면 tube통한 open 으로 인하여 tension pneumothorax 초래)
+- One-bottle system : 잘 안씀
+- Two-bottle system : 물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나, 공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다. 배액양 또는 피가 많이 나올 때 사용한다.
+(물에 잠기는 튜브 깊이 2~3cm 정도)
+- Three-bottle system : pneumorectomy 후 빈공간으로 인해 mediastinum이 고정이 되지 않으면 heart가 한쪽으로 쏠릴 수 있으므로 이를 방지하기 위해 양쪽 폐에 균형을 맟출 때 이용하며, 가운데 Balance bottle을 이용해 suction을 조절한다.
+- 역할 : one way check valve
+- 환자가 bottle 떨어뜨려 깨졌을때 가장 먼저 해야할 일은 clamp를 잠그는 것.
+25참고)
+1-bottle: 배액 + water seal
+2-bottle: 배액 + water seal
+3-bottle: 배액 + water seal + suction
+④ 주의사항:
+• 선이 꼬이면 안 된다.
+• 중력차에 의한 drainage이므로 선이 중력을 거스르지 않게 한다.
+• 물에 잠기는지 확인한다.
+• 공기가 잘나오는지 확인한다.
+• 역류되지 않게 한다.
+• Do not clamp.
+25 추가 슬라이드 23ま
+25) bottle을 통해서 밀봉. 교수님이 쓰는 것은 A,C type bottle.
+- 가장 중요한 것은 물로 밀봉하는 것(Water-seal drainage)
+- 밀봉하지 않으면 open pneumothorax가 생겨 tension이 걸린다. 따라서 반드시 환자 몸에서 나온 것은 물에 잠겨야 한다. bottle이 많이 차 있으면 공기가 안 나오니, 2~3cm 잠길 정도의 물로 채워야한다.
+- A,C type은 구식(3천원), 아래(oasis,synapi)은 air leakage 양 측정, air 흡입되는 양 조절 할 수 있는 비싼 디지털 기기(13-15만원)
+25Pま) 다시 강조 : 환자 몸에서 나온 것은 물에 잠겨야한다.
+5. Traumatic hemothorax 외상성 혈흉 20Pま
+: Chest trauma 시 pneumothorax와 더불어 가장 많이 경험할 수 있는 질환
+(1) Traumatic hemothorax의 분류 25Pま 시험문제!
+① Minimal hemothorax : 100 ~ 350ml – intercostal a. 출혈(m/c) – AP로 찍으면 찾기 쉬움
+② Moderate hemothorax : 350 ~ 1,500ml
+③ Massive hemothorax : 1,500 ~ 3,000ml
+(2) 진단상의 어려움
+① 누워있는 자세인 경우 1000ml이하라면 찾기 힘듬
+② 양쪽에 모두 존재하는 경우 영상학적으로 정상인 쪽과 아닌쪽을 양측 비교하기 어려워서
+진단이 늦어진다.
+(3) Open thoracotomy(개흉술)의 적응증 王ま19ま20Pま21Pま23ま25Pま시험!
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상 22Pま
+- Initial drainage > 1000ml at closed thoracostomy under water sealing drainage
+- 심장, 대동맥 같은 큰 혈관과 intrathoracic하게 위치한 aa.의 손상의 경우 치명적이다.
+② 시간당 100mL 이상의 출혈이 4시간 이상 계속될 때 (출혈이 계속된다는 뜻)
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을 때 (fibrothorax 예방)
+24~72h이 지나도 고여있는 혈액이 있을 때
+1. 흉강삽관술을 시행하여 초기 배액량이 500ml 이상일 때 응급 개흥술을 시행한다.
+2. 흉강삽관술을 시행하여 배액량이 시간당 50ml 이상: & 4시간 일 때 응급 개흉술을 시행한다.
+3. 흉강삽관술 후 영상의학적 검사상 기흉이 존재할 때 응급 개흉술을 시행한다.
+4. 흉강삽관술 후 영상의학적 검사상 저류된 혈종이 있을 때 응급 개흉술을 시행한다.
+5. 시술 전에 흉부 영상의학적 검사(단순 흉부 영상)에서 기관이 좌측으로 편위되어 있다.
+36
+Mental confusion이 있고 혈압은 150/70, 좌측 흉부에 심한 통증을 호소하고 있다. crepitus가 있으며 좌측 호흡음 소실이 있다. 다음 중 옳은 것은?
+① 좌측 기흉이 40% 이상 나타나 있다.
+② 압박고정을 해서 분비물을 줄여 폐렴의 위험성을 줄여야 한다.
+③ 우측 하부 늑골에 골절이 있어 진통제를 투여해야 한다.
+④ flail chest로 수술로 고정해야 한다.
+⑤ 즉시 흉관 삽관해야 한다.
+답: 없음
+36
+mental confusion이 있고 혈압은 150/70, 좌측 흉부에 심한 통증을 호소하고 있다. creptius가 있으며 좌측 호흡음 소실이 있다. 다음 중 옳은 것은?
+① 좌측 기흉이 40% 이상 나타나있다.
+② 압박고정을 해서 분비물을 줄여 폐렴의 위험성을 줄여야 한다.
+③ 우측 하부 늑골에 골절이 있어 진통제를 투여해야 한다.
+④ flail chest로 수술로 고정해야 한다.
+⑤ 즉시 흉관 삽관해야 한다.
+답:
+16 객20 / 12 객7
+35세 남자가 오토바이 사고로 가로등에 왼쪽 가슴을 부딪쳐서 left chest pain and dyspnea로 내원하였다.
+Physical examination 상에서 subcutaneous emphysema and crepitus on the anterior chest due toleft
+multiple and segmental ribs fracture 소견이 있었다. 이 환자에 관한 것 중 틀린 것은?
+① His respiratory pattern is the chest movement which is depressed on chest wall at expiratory
+and expanded at inspiratory phase. It is called as the flail chest
+② The pendelluft phenomena is developed the dead space ventilation in his lung
+③ Its treatment is to control his severe pain with analgesic, intercostal neuralgia and epidura
+analgesia
+④ The most common complications are the atelectasis, hypoxia and pneumonia
+⑤ Their treatments are the internal pneumatic stabilization and surgical fixation
+답 : ①
+15 객69
+39세 남자로 내원 당일 건설 현장 작업 중 3층에서 추락하면서 발생한 좌측 흉부 통증 및 심한 호흡곤란 & 청색증으로 응급실로 왔다. 내원 시 심한 호흡곤란으로 흡기 시 함몰하고 호기 시 팽창하는 역행성 운동과 좌측 전방 연늑골 부위에 Crepitation 있었다. 이에 대한 설명 중 맞는 것은?
+① 흡기 시 함몰하고 호기 시 흉벽이 팽창하는 현상이 penedelluft (진자공기) 현상보다 저환기를 발생하
+는 중요한 원인이다.
+② 반드시 흉골 골절을 동반하고 연속된 4개 이상의 늑골 또는 늑연골 들이 양쪽으로 골절되어
+흉벽의 다른 부위와 독립된 운동양상을 보이는 경우를 동요흉이라 한다.
+③ 동요흉이 안정화 될 때까지 충분한 기관 내 삽관과 인공호흡기 보조가 필요하다.
+④ 흉부 외부에서 견인장치로 흉곽을 고정시키는 외부 고정법을 시행하면 환자 입원기간을 단축시킬 수 있다.
+⑤ 분절 늑골 골절의 동요흉은 전신 마취 하에 늑골 고정술 및 흉벽 재건술을 시행해야 한다.
+답 : ⑤
+12 객8
+45세 남자가 자전거 타고 가다가 넘어지면서 발생한 좌측 통증과 호흡 곤란을 주소로 응급실로 내원하였다. 내원 당시 환자는 confuse mental state, cyanosis, tachycardia, decreased breathing sound on left chest 소견이었다. 이 환자에서 가장 먼저 하여야 할 것은?
+① Echocardiogram
+② Pericardiocentesis
+③ Ventilator after intubation
+④ Closed thoracostomy under water sealing drainage
+⑤ Transfusion
+답 : ③
+2023년도 기출문제
+43
+54세 남자로 운전 중 발생한 교통사고로 호흡곤란과 좌측 흉통으로 응급실로 119로 전원되었다. 내원시 90/60mmHg, 120회/분, 호흡 25회/분, 산소포화도 85% in room air이였으며, 호흡음은 좌측 폐야에서 감소되 었다. 응급수술의 적응증은?
+1. 흉강삽관술을 시행하여 초기 배액량이 500ml 이상일 때 응급 개흥술을 시행한다.
+2. 흉강삽관술을 시행하여 배액량이 시간당 50ml 이상: & 4시간 일 때 응급 개흉술을 시행한다.
+3. 흉강삽관술 후 영상의학적 검사상 기흉이 존재할 때 응급 개흉술을 시행한다.
+4. 흉강삽관술 후 영상의학적 검사상 저류된 혈종이 있을 때 응급 개흉술을 시행한다.
+5. 시술 전에 흉부 영상의학적 검사(단순 흉부 영상)에서 기관이 좌측으로 편위되어 있다.
+혈흉에서 개흉술을 하는 기준
+1. 흉관삽입 직후 배액되는 혈액의 양이 1000ml이상
+2. 시간당 100ml 이상의 출혈이 4시간 이상이 계속될 때
+3. 흉관삽입해도 조기배액되지 않는 응고된 혈종이 있을 때
+44. 23세 남자로 내원 당일 30분전에 발생한 오토바이 사고(음식 배달)로 좌측 흉통 & 심한 호흡곤란을 주소로 내원하였다. 내원시 160/110mg 130회/분 호흡 30회/분 산소포화도 75%이었다. 이학적 소견상 환측 흉부에 역행성(PARADOXICAL MOVEMENT) & 진자 공기(PENDELLUFT) 운동을 보였다. 이에 대한 설명으로 맞은 것은?
+1. 환자의 폐기능 장애는 흉벽의 기계적인 운동 이상에 의하여 발생한다
+2. 환자는 과환기 (hyperventilation) 소견은 늑골 골절에 대한 통증으로 발생한다
+3. 환자의 안정적인 흉벽 고정을 위하여 흉대 착용한다
+4. 기관내 삽관과 인공호흡기 보조는 72시간 시행하면 호전된다.
+5. 응급수술인 우측 늑골 고정술을 시행한다.
+Flail chest는 연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절되어 양쪽 가슴이 반대쪽으로 움직이는 역행성의 양상을 보입니다.
+1. 늑골의 골절에 기인합니다
+2. 과환기 소견은 나타나지 않습니다 hypoventilation 증상이 주로 나타납니다
+3. rib fracture시 흉대 착용하면 흉벽운동을 제한하기 때문에 효과적인 chest physiotherapy에 방해됩니다.
+4. 기관내 삽관과 인공호흡기 보조는 72시간 정도로 충분합니다
+5. 즉각적인 기관내 삽관이 먼저 필요하고, 이후 좌측 늑골을 흉곽 외부에서 고정합니다.
+1. 95%가 좌측, 3%가 양측에서 발생
+2. 횡경막의 중앙건에서 radial pattern으로 생깁니다.
+3. 탈장 잘 되는 순서 위>비장>대장>소장>간
+4. 유착이 심한 만성 횡경막 파열에서는 개흉술을 시행하는 것이 좋습니다.
+5. 비흡수성 봉합사를 사용합니다.
+피드백 시간에 해설해주신 바에 따르면 답은 ⑤입니다
+1. 동반된 폐좌상에 더 주로 기인합니다.
+2. 흉부외상에 동반되는 것은 주로 hypoventilation입니다.
+3. 교과서 내용에 따르면 무기폐 증상의 호전과의 연관에 대한 언급은 없습니다.
+4. 좌측의 사진은 C type입니다.
+5. 외상성 기흉 환자에게 수봉식 배액법을 적용할 수 있습니다.
+-
+대동맥 손상이 잘 일어나는 순서
+1. Aortic isthmus 대동맥협부
+2. Ascending aorta 상행대동맥
+3. Aortic arch 대동맥궁
+호흡음의 소실이 있어서 기흉이 있을수도 있지만, 사진상 관찰되지 않습니다. 좌측 흉통과 호흡음 소실을 호소하지만 환자의 우측에 피하기종 소견이 있는 것도 이상하네요.... 여러모로 판단하기 애매한 문제입니다.
+① X 폐강에 공기가 차서 특히 어둡게 보이는 부분은 관찰되지 않습니다.
+② X 늑골 골절 시 압박고정은 부작용이 많아 현재는 거의 사용하지 않고 무기폐, 폐렴 등을 예방하기 위해 진통제를 사용하는 통증치료가 가장 중요합니다. 수업 중에 절대 꽁꽁 싸매지 말라고 말씀하셨습니다.
+③ X 좌측 늑골의 골절이 있어 진통제를 투여해야 합니다.
+④ X flail chest의 치료는 적절한 통증의 치료와 물리요법을 통한 객담의 배출입니다.
+⑤ X 흉관 삽관은 기흉이나 혈흉 등으로 폐 허탈이 있을 때 재팽창 시키기위한 방법입니다.
+복원의 완전함과 상관없이 무조건 틀린 선지는 2,4입니다!
+늑골골절과 flail chest(동요흉)에 관한 내용 교과서 내용을 관련 이론 마지막에 첨부하겠습니다.
+23검) 교과서를 찾아본 결과 sternal fracture는 rib fracture와는 다르게 훨씬 큰 손상정도가 필요하여 폐손상이 동반되는 경우가 많아 subcutaneous emphysema가 올 수 있다고 합니다. 또한 작년 해설 내용도
+1. Rib fracture 늑골골절 15ま,16ま, 19Pま
+(1) 발생빈도
+: about 40% (USA) in major trauma center ; 많은 빈도
+(2) 골절된 늑골의 개수 Number of fractured ribs
+골절된 늑골의 수가 늘어날 수록
+┏ Mortality & morbidity 증가
+┗ Hemothorax 혈흉 & pneumothorax기흉 발생빈도 증가
+(3) 골절 부위에 따른 장기 손상 Site of fractured ribs
+① 1st : injuries of subcalvian artery or brachial plexus
+② 4 ~ 9th : injuries of lung, bronchus, pleura & heart
+③ Below 9th : injuries of spleen, liver & Kidney : 초음파, 복부CT 등으로 follow up 필요
+22Pま,21Pま
+(4) 증상
+: pain, exquisite tenderness (격렬한 압통), and possibly crepitus (염발음)
+(5) Diagnosis
+: Chest X-ray / Ultrasonogram / CT / Bone scan(x ray에서 발견 못한 미세골절 bone scan에서 발견 가능)
+** 65세 이상 환자 : 65세 이하 발생보다 5배 높은 mortality & morbidity
+(6) 치료 15ま18pま19Pま
+: 수술 후 1-2주 이내에 많은 complication 발생 가능
+① relief of pain 통증치료
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통)
+: 교수님은 진통제 줄이려고 하신다
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: 호흡운동 방해 등 부작용으로 현재 사용 안함(가래가 더 많이 생김)
+② prevention of atelectasis and pneumonia & pulmonary toilet
+: 무기폐, 폐렴 등의 폐합병증 예방을 위해 pulmonary toilet에 기침을 잘 시켜야함
+③ Surgical treatment 수술적 치료
+: rib fx.가 심한 flail chest이거나 기타 다른 질환 가능성이 있는 경우에 시행.
+* rib fracture 시 흉대로 bind-up하여 고정하기도 하지만 권유하지 않는다. 아주 초창기에는 쓸 수 있으나 흉대를 계속하면 흉벽 운동을 제한하기 때문에 효과적인 Chest physiotherapy에 방해됨.
+(7) Rib fracture : direct effect
+1) Rip fracture로 인한 pleura나 lung 손상으로 pneumothorax가 발생 가능
+2) Lung의 adhesion이 심한 경우 fracture가 있더라도 pneumothorax가 발생하지 않을 수 있다.
+* 다만, adhesion이 있는 경우엔 없는 경우보다 lung laceration(찢어짐) 발생이 쉽다.
+3) 충격을 받은 위치(화살표)와 동일 부위에 direct하게 fracture 발생한 경우
+4) 충격을 받은 위치(화살표)와 떨어진 부위에 indirect하게 fracture 발생한 경우
+(8) Chest trauma에 의해 발생할 수 있는 질환들 (복습) 20Pま
+1) Respiratory obstruction
+2) Flail chest
+3) Open pneumothorax
+4) Tension pneumothorax
+5) Massive hemothorax
+6) Cardiac tamponade
+* 이러한 합병증들이 Rib fracture에 따라 함께 생길 수 있다
+(9) Multiple Rib fracture (Types of Rib fracture)
+부러진 뼈 4개 이상
+* Rib Fracture 타입별 치료
+:
+First rib fracture에 생길 수 있는거, Multiple rib fracture 4개 이상있을 때 이 2가지 언급하심
+* Chest Strapping (Taping) ; 요즘에 거의 안함
+꽁꽁 묶는 것은 절대로 하면 안된다! (흉부외과에서는 안하는 것이 원칙)
+why? 단기적으로 환자의 통증을 줄여줄 수 있으나 장기적으로는 폐 운동성을 방해하여 좋지 않다.
+* Rib fracture의 수술적 치료
+예전에는 incision 후 wiring 하였다.
+wire로 인해 rib에 강력한 힘이 작용하여 틀어지거나 깨질수 있다. 통증 완화효과도 크지 않다. 최근에는 wire 대신 plate를 이용한 처치를 시행.
+-operation of rib fracture의 절대적 적용 : Flail chest, 만성 통증
+-이외의 경우에는 초반에는 최대한 수술하지 않는다
+* Rib fracture의 구분
+-numbers of ribs broken
+-unilateral or bilateral injuries
+-position on the rib : anterior, lateral, or posterior
+-displaced or undisplaced : segment
+-the presence or absence of a flail segment(can be determined both radiologically and clinically)
+* Rib fracture의 진단
+1. 문진
+2. 이학적 검사(coughing유무 확인)
+3. chest 영상(다양한 질환 확인)
+4. trauma CT
+5. bone scan(핵동위원소검사) ; 최소 5일-10일 후 검사를 진행해야 함
+(MRI는 의미없음)
+* Rib fracture score, ER에서의 Rib fracture
+* Pain management algorithm
+-pain control하는 과정에서 가장 먼저 NSAIDS, 그 다음으로 마약진통제 사용, 그래도 심할 경우 PCI(Pain control infusion) 마지막으로 intercostal/epidural block
+-위 과정을 통해 Rib fracture가 발생하였을 때 수술을 해야할지 말아야할지를 정한다.
+* Rib fracture in the elderly
+-Osteoporosis – the increased frequency of fractures at low forces
+-Frailty and reduced muscle mass – advanced age.
+-Both morbidity and mortality are doubled > 65yrs
+-Cognitive deficits – pain assessment
+-Changes in pain perception and altered pharmacokinetics and dynamics
+* Rib fracture score
+-PIC score을 활용하여 pain, inspiration, cough의 점수를 매겨 환자의 치료방향을 결정한다.
+교과서 33~34p
+16 객20 / 12 객7
+① 가장 흔한 손상은 기관 분기부에서 1-2cm 이내의 주기관지 손상입니다.
+② 흉부 기관의 손상으로 공기유출이 심한 기흉, 심한 종격기동 그리고 잘 치유되지 않는 무기폐가 있는 경우에 의심할 수 있습니다. 경부비관은 목 부분을 뜻합니다.
+③ 흉곽 내 기관손상은 membranous portion에서 주로 일어납니다.
+④ 맞는 보기입니다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상 부위를 우측 개흉술로 열상 부위 봉합, 절단 부위 연결 및 기관성형술을 해준다.
+* 우측개흉술 시행에 대한 내용을 학습부에서 찾을 수 없어 교과서 내용을 관련이론 마지막에 첨부하였습니다. (흉부외과학 p.41)
+9. Tracheobronchial Injuries 기관기관지 손상 王ま,16ま,18ま
+20년도: 올해는 별다른 언급x.. (※자주 출제하는 부분이라고 했습니다) 18Pま19Pま22Pま
+(1) 병리해부소견
+: carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c ま
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽내 기관 손상은 주로 membranous portion에 손상 ま
+(2) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속 -급하게 감속하며 목이 꺾여서
+(3) P/E 이학적 검사 소견
+: 기관 & 기관지 rupture시 나타나는 sign 4가지 18ま,18Pま
+① subcutaneous emphysema 피하기종(35% to 85%)(사진) 18ま
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
++) ①②③을 세가지 특징이라고 하셨습니다.
+(4) 진단 : bronchoscopy로 확진검사 ま
+(5) Partial injury와 complete injury 19ま
+: 기관지손상이 조기발견되지 못한경우 부분열상이 있는 경우와 기관지가 완전 분리된 경우로 임상과정이 나뉨
+① Partial injury : 기관지의 부분열상 (부분열상에서 예후가 훨씬 안좋음) 21pま22pま
+┏ 자연치유과정에서 19ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음 -> 예후 complete가 더 좋다
+┗ 폐실질조직은 손상을 입지 않음(intact)
+1) Subcutaneous Emphysema(
+화살표, 피하기종), Lung도 잘 펴지지 않는 모습
+2) Lung의 total collapse. 무기폐(화살표)
+위와 같은 경우 Tracheobronchial injury 의심 가능
+(6) 치료 ; pericardial patch
+* 우측개흉술
+1. 개방성 기흉의 진단이 내려지면 즉시 개방창을 막아 폐쇄성 기흉 상태로 만들고 흉관을 삽입하여 허탈된 폐를 재팽창 시켜주어야 합니다.
+2. 긴장성 기흉은 즉시 응급조치를 취해야 하며, 흉강에 주사바늘을 삽입하여 흉막 내 양압을 해소시킨 뒤 흉관을 삽입하고, 이후 개흉술의 필요여부를 결정합니다. 3면밀폐 드레싱은 개방성 기흉에서의 조치입니다.
+3. tocar technique은 lung injury를 초래할 수 있어서 잘 사용하지 않습니다.
+4. 맞는 보기입니다. 교과서 37p. 내용.
+흉관삽관시 삽입 장소는기흉이 있는 경우에는 전액와선(anterior axillary line)의 제 4늑간을 주로 사용하고 혈흉이나흉수가 있는 경우에는 후액와선의 제 5늑간이나 제 6늑간을 주로 사용한다
+5.흉관 삽입 후 흉강내 물질의 배출과 폐의 재팽창을 위해서 수봉식 배액법을 시행하고, 양쪽 폐 균형을 맞추기 위해서는 suction을 조절하는 balance bottle이 필요하므로 3-bottle-system을 이용해야 합니다.
+4. Traumatic Pneumothorax
+: 각 항목에 대하여 앞에서 설명한 것으로 충분하다면서 설명의 대부분을 하지 않으시고 넘어가셨습니다. 혹시 다시 보고 싶으시다면 이 학습부 7~10페이지 까지를 확인하시면 됩니다.
+Simple pneumothorax
+: 단순히 pleural line이 collapse되는 pneumothorax. Vital이 stable하다.
+Tension pneumothorax
+: 공기 양이 많아서 heart를 압박하는 상태. 응급상황이 초래될 수 있다.
+* Pneumothorax : X-ray and CT
+1) 심장이 약간 밀린 형태를 확인할 수 있다. - Tension pneumothorax (간혹 증상 없는 경우 존재)
+2) 우측폐가 찌그러진 모습 확인 가능 (화살표)
+3) 우측 폐가 collapse 된 모습을 CT상으로 확인할 수 있다. (화살표)
+- lateral 쪽의 collapse가 아닌 경우 pneumothorax가 발견되지 않는 경우도 존재한다.
+영상 내 설명이 부족하여 작년 학습부 내용 남깁니다.
+1. Blunt Trauma : Simple Pneumothorax 단순기흉 19ま, 王ま
+: 자연기흉과 유사, partial pneumothorax(부분기흉)라고도 함
+: 즉각적인 흉관삽관이 치료원칙 19ま
+: 그 외 흡인법, 고농도 산소요법 등을 사용
+2. Blunt Trauma : Tension Pneumothorax 긴장기흉 19ま, 王ま
+(1) 정의
+: 어떤 병적 원인에 의해 흡기시에는 흉막강내로 공기가 지속적으로 유입되지만 호기시에는
+배출되지 못해서 흉막강내 양압이 형성되는 상태 (심장이 압박됨)-circulatory system에 문제, hypoxia 초래
+(2) 병태생리 및 임상양상
+① 흉막강 내에는 작은양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 15ま 병변측 흉곽의 호흡음 소실
+④ 타진상 Hyperresonace(공명과도)
+⑤ 15ま cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음
+(3) 치료 19ま
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 흉관삽입
+③ 필요에 따라 개흉술
+(2) 수봉식 배액법 (underwater seal drainage) 16ま,17ま, 18Pま, 19Pま 20Pま 그림★★★
+22년도: 작년과 같이 자세하게 설명하시진 않으셨지만, 많이 기출된 부분이므로 한 번 보시면 좋을 것 같습니다!
+: 빼냈던 액체가 다시 환자 몸 안으로 들어가지 못하게 한다는 의미
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+③ Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록
+할 것
+(물에 안잠기면 tube통한 open 으로 인하여 tension pneumothorax 초래)
+┏ One-bottle system : 잘 안씀
+┣ Pま Two-bottle system : 물마개(water seal)의 원리를
+흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개
+로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나,
+공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한
+다. (물에 잠기는 튜브 깊이 2~3cm 정도), 배액양이 많을 때
+사용한다. +) 피가 많이 나오는 경우
+┗ PまThree-bottle system : 양쪽 폐에 균형을 맟출 때 이용하며, 가운데 Balance bottle을 이용해
+Suction을 조절한다.
+<18년도 기출>
+① 95%가 좌측, 3%가 양측에서 발생합니다.
+② 탈장이 잘 되는 순서 위>비장>대장>소장>간입니다.
+③ 맞는 선지입니다.
+④ 유착이 심한 만성 횡격막 파열에서는 개흉술을 통해 수술히는 것이 좋습니다.
+⑤ 비흡수성 봉합사를 사용합니다.
+12. Diaphragm Injury 횡격막 파열 16ま18ま21ま
+(1) 정의
+┏ 외상성 횡격막 탈장 : 흉복부의 관통상이나 둔상으로 인해 횡격막 파열이 일어남으로써
+┃ 복부장기의 흉곽 내 탈장이 일어나는 상태
+┗ 외상성 횡격막 파열 : 횡격막 파열만 있고 장기의 탈장은 없는 경우
+(2) 발생빈도 및 원인
+① 전체적으로 드문 병변
+② 0.8 ~ 8% : rapid deceleration 교통사고가 가장 흔함
+③ 그 외 낙상, 압박상, 둔상, 자상이나 총상등의 관통상
+(3) Lateral impact >>> frontal impact
+(4) 파열부위 : Left side 좌측 : 95% / Both: 3% ; 좌측이 우측보다 훨씬 많다ま
+① 우측은 간이 위치하여 완충작용
+② 횡격막 중 좌측 후측방이 비교적 약함 ま
+③ 자상의 경우 사람들이 대부분 오른손잡이, 심장을 겨냥하려는 의도에서 좌측 손상 확률↑
+(5) 파열양상
+: 대부분 횡격막 중앙건(central tendon)에서 방사상(radial)으로 생김 ま
+(6) 탈장장기
+: ま 위 > 비장 > 대장 > 소장 >간
+: 드물게 탈장장기가 심막강 안으로 들어가는 심막강 내 횡격막 탈장이 생길수도 있음
+(7) 임상양상
+: 호흡곤란과 흉통이 주증상, 다른 장기의 동반 손상이 있는 경우 많아 증상이 겹침
+: Phase는 Acute/Latent or interval/Obstructive phase로 나뉨
+(8) 진단 : Chest X-ray
+① 75% -none : rupture되어 diaphragm이 서서히 올라가기 때문에 진단이 잘 안됨.
+(횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정 :기출참고)
+② 횡격막 음영이 잘 보이지 않거나 올라가 있음
+③ 아래쪽 폐야에 기포를 함유하고 있는 이상음영
+④ 종격동의 이동
+(9) 치료 : Surgical repair
+- 비흡수성 봉합사(Non-absorbable suture)로 직접 봉합한다. ま, 20Pま22Pま
+- 만성인 경우 올라간 복부 장기의 손상이 있음 = 어디서 수술할지 논란이 된다.
+: 보통(교수님의 견해) 왼쪽은 흉부외과가 하며 개흉수술을 하면 빠르게 보임
+오른쪽에는 간이 존재해 일반외과에서 개복수술을 진행함
+- diaphragm injury는 수술하는 수밖에 없음
+<19-3Q 기출>
+12 객3
+4. 관통성 흉부손상에 대한 다음의 설명 중 옳은 것은?
+가. 흔한 원인은 칼에 의한 자상과 총기사고 이다.
+나. 심장 손상 시는 우심실의 파열이 잘 생긴다.
+다. 횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정할 수 있다.
+라. 식도손상은 드물지만 경부식도에 호발 한다.
+① 가, 나, 다 ② 가, 다 ③ 나, 라 ④ 라 ⑤ 가, 나, 다, 라
+답) ⑤
+40
+44세 여자가 항당뇨약 복용 중 내원 당일 국수 먹다 체하여 심한 구역질과 수차례 구토를 한 후, 흉부 불편감 후에 좌측 흉통 발열 빈맥을 주소로 내원하였다.
+① 식도는 장막이 얇아서 작은 손상에도 천공이 잘 생긴다.
+② 경부식도 천공이 전신적 증상을 흉부식도보다 잘 일으킨다.
+③ 식도 천공 의심 될 때 식도 내시경 시행하여 천공 부위를 쉽게 발견할 수 있으므로 시행해야한다.
+④ 식도 조영술 시에는 바륨 등의 불수용성 조영술을 사용해야 손상 부위를 진단할 수 있다.
+⑤ 천공 24시간 이전이고 염증이 심하지 않으면 일차봉합 해야 한다.
+답: ⑤
+구토 후 흉부 불편감과 좌측 흉통, 발열, 빈맥 등을 주소로 내원한 것으로 보아 식도천공이라고 유추할 수 있습니다.
+① 식도는 장막이 없고, 벽이 얇아 쉽게 손상됩니다.
+② 경부식도 천공은 흉부식도보다 증상이 심하지 않은 경우가 많고 주로 국소적 증상이 나타납니다.
+③ 식도 천공 의심될 때에는 식도내시경 검사를 시행하지 않는 것이 원칙입니다.
+④ 식도 조영술 시에는 가스트로그라핀으로 식도조영술을 하는 것이 원칙입니다.
+⑤ 천공부위의 염증이 심하지 않으면 일차봉합을 시행하므로 옳은 선지입니다.
+13. Esophageal Injury
+1) Rare : 경부식도에 호발
+① Boerhaave-like rupture injury
+: 알콜섭취 등의 이유로 심한 구토시 intraluminal pressure↑(식도내압증가)로 자연천공됨
+② 식도천공의 가장 흔한 원인으로 내시경검사, bougienage, balloon dilatation 등의 합병증
+-보통 underlying disease(당뇨)를 같이 가지고 있는 경우가 많음. 교수님이 겪은 사례로는 국수먹다가/ 노래 열창하다가 등등..
+2) 증상 : ① subcutaneous air ② Pneumomediastinum ③ Aspiration (from fistula formation) ④ Hypotension ⑤ Tachycardia ⑥ Sepsis
+3) 치료 : Operation (but, 대부분은 수술 없이 좋아짐); acute는 수술이 원칙!
+수술 : layer by layer로 suture 시행, 가급적 빨리
+- esophageal injury가 의심될 때에는 endoscopy를 하면 안된다
+- 조영술 시 수용성 contrast를 써야 injury 최소화
+* 식도가 잘 터지는 이유 (2020) 20Pま21Pま
+: 얇다. 음식물 섭취를 위해 잘 늘어나야 하기 때문에 한 층이 없음.
+얇기 때문에 잘 터지고 mediastinum까지 영향, 골든타임이 6시간
++22) serosa층이 없어 더 잘터짐
+Q. 그 없는 층이 뭘까요?? 여러분들이 찾아보세요!
+A. 다른 GI tract와는 달리 식도에는 Serosa 층이 없습니다.
+(3) Group III : Mediastinum과 diaphragm에 관련된 innermost region
+① Mediastinal(=pneumomediastinal) emphysema 종격기종
+: trachea가 찢어져서 mediastinum 쪽에 공기가 차는 것 (12‘학습부)
+② Cardiac tamponade 심장압전 (응급상황)
+: heart의 pericardium에 공기가 차는 것. heart도 lung과 마찬가지로 pericardium에 의해
+싸여 있는데 이 공간에 피가 차면 collapse되고 tachycardia등의 증상이 생김 (12‘학습부)
+③ Compression atelectasis (diaphragmatic hernia)
+4) Pericardiocentesis
+<2012 기출>
+Pericardiocentesis는 Cardiac injury가 있을 때
+(cardiac tamponade) -> 응급환자만
+초음파로 내부를 본다음에 찌르지만, 재수없으면 LA 찔러 바로 사망할 수 있기 때문에 잘 안함
+1. 28세 남자로 운전 중 졸음으로 가로수와 정면충돌하여 발생한 교통사고로 내원하였다.
+내원 당시 confuse mental state, 혈압 60/40 mmHg, 맥박수 140회/분이다.
+호흡음은 양쪽이 같게 잘 들리며 심장음은 잘 들리지 않으며, no anemic conjunctiva,
+enlargement of jugular vein이었으며, 수상 당시 의식이 명료하였고 가슴통증을 호소하였다고 한다. 이 환자에게 의심되는 손상에 대한 적절한 치료는?
+① Needle aspiration to pleural space
+② Pericardiocentesis
+③ Ventilator after intubation
+④ Closed thoracostomy under water sealing drainage
+⑤ Transfusion
+해설) 심장탐폰(심장압전)같음... 호흡음이 잘 들렸으므로 긴장성 기흉은 아닌 듯
+심장압전 증상 : distant heart sound, distended neck veins, hypotension,
+elevated CVP(≥ 15 cm H2O) associated with hypotension & tachycardia
+답) ②
+60
+36세 여자가 운전자 교통사고로 안전 밸트를 맨 상태로 고속도로에서 가드레인을 받는 사고로 심한 호흡곤란, 우측 상부 복통 및 골반통으로 내원하였다. 응급실 내원 당시 90/60mmHg, 110 beat/min, 호흡수 25회/min, saturation 88% in room air, conscious and oriented, alert mental state, decreased BS with right lower chest with multiple tenderness & crepitus. Abdomen은 obese, generalized tenderness(especially RUQ). decreased bowel sound. severe tenderness on the right pelvic area 였다. 내원 당시 시행한 CHEST X-ray이다. 이 환자의 설명에 대하여 맞는 것은?
+① 통상적으로 이 손상은 90% 이상 우측에 많이 발생한다
+② 이 손상 시 비장 손상이 가장 많다
+③ 부위는 횡격막 중앙건에서 radial pattern으로 생긴다
+④ 복부 장기 손상이나 이동 없으면 응급 수술이 해당되지 않는다
+⑤ 수술시 손상 부위 봉합은 흡수성 봉합사를 사용하여 한다.
+우측 횡격막 파열로 인한 복부 장기의 흉곽 내 탈장이 관찰됩니다.
+1. 95%가 좌측, 3%가 양측에서 발생
+2. 탈장이 잘 되는 순서 위>비장>대장>소장 > 간
+3. 대부분 횡격막 central tendon에서 radial pattern 으로 생김.
+4. 즉시 수술해야합니다.
+5. 비흡수성 봉합사를 사용합니다.
+12. Diaphragm Injury 횡격막 파열 16ま18ま
+(1) 정의
+┏ 외상성 횡격막 탈장 : 흉복부의 관통상이나 둔상으로 인해 횡격막 파열이 일어남으로써
+┃ 복부장기의 흉곽 내 탈장이 일어나는 상태
+┗ 외상성 횡격막 파열 : 횡격막 파열만 있고 장기의 탈장은 없는 경우
+(2) 발생빈도 및 원인
+① 전체적으로 드문 병변
+② 0.8 ~ 8% : rapid deceleration 교통사고가 가장 흔함
+③ 그 외 낙상, 압박상, 둔상, 자상이나 총상등의 관통상
+(3) Lateral impact >>> frontal impact
+(4) 파열부위 : Left side 좌측 : 95% / Both: 3% ; 좌측이 우측보다 훨씬 많다ま
+① 우측은 간이 위치하여 완충작용
+② 횡격막 중 좌측 후측방이 비교적 약함 ま
+③ 자상의 경우 사람들이 대부분 오른손잡이, 심장을 겨냥하려는 의도에서 좌측 손상 확률↑
+(5) 파열양상
+: 대부분 횡격막 중앙건(central tendon)에서 방사상(radial)으로 생김 ま
+(6) 탈장장기
+: ま 위 > 비장 > 대장 > 소장 >간
+: 드물게 탈장장기가 심막강 안으로 들어가는 심막강 내 횡격막 탈장이 생길수도 있음
+(7) 임상양상
+: 호흡곤란과 흉통이 주증상, 다른 장기의 동반 손상이 있는 경우 많아 증상이 겹침
+: Phase는 Acute/Latent or interval/Obstructive phase로 나뉨
+(8) 진단 : Chest X-ray
+① 75% -none : rupture되어 diaphragm이 서서히 올라가기 때문에 진단이 잘 안됨.
+(횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정 :기출참고)
+② 횡격막 음영이 잘 보이지 않거나 올라가 있음
+③ 아래쪽 폐야에 기포를 함유하고 있는 이상음영
+④ 종격동의 이동
+(9) 치료 : Surgical repair
+- 비흡수성 봉합사(Non-absorbable suture)로 직접 봉합한다. ま, 20Pま
+- 만성인 경우 올라간 복부 장기의 손상이 있음 = 어디서 수술할지 논란이 된다.
+: 보통(교수님의 견해) 왼쪽은 흉부외과가 하며 개흉수술을 하면 빠르게 보임
+오른쪽에는 간이 존재해 일반외과에서 개복수술을 진행함
+<19-3Q 기출>
+우측 횡격막 파열로 인한 복부 장기의 흉곽 내 탈장을 관찰할 수 있습니다.
+① 파열은 95%가 좌측, 3%가 양측
+② 탈장이 잘 되는 장기는 ‘위> 비장> 대장> 소장> 간’ 순서
+③ 대부분 횡격막 central tendon에서 radial pattern으로 발생합니다.
+④ 횡격막 손상은 즉시 수술합니다.
+⑤ 비흡수성 봉합사를 사용해야 합니다.
+12 객3
+다음 횡격막의 위치 중에서 외상에 의한 횡격막 파열이 가장 흔한 부위는?
+① 우측 전상방 ② 우측 후하방 ③ 좌측 전상방 ④ 좌측 후하방 ⑤ 우측 후하방
+답 : ④
+2012 기출
+4. 관통성 흉부손상에 대한 다음의 설명 중 옳은 것은?
+가. 흔한 원인은 칼에 의한 자상과 총기사고 이다.
+나. 심장 손상 시는 우심실의 파열이 잘 생긴다.
+다. 횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상위치에 따라 추정할 수 있다.
+라. 식도손상은 드물지만 경부식도에 호발 한다.
+① 가, 나, 다 ② 가, 다 ③ 나, 라 ④ 라 ⑤ 가, 나, 다, 라
+답) ⑤
+61
+65세 남자가 내원 당일 운전대에 가슴을 부딪히는 사고로 호흡곤란 및 얼굴을 포함한 상반신 피하기종으로 타병원에서 양측 폐쇄성 흉관삽관술 후 응급실로 이송되었다. 내원시 alert mentation, BP 140/110mmHg, heart rate 120 beat/min, respiratory rate 35/min & saturation 70% in room air였다. 지속적인 공기 누출이 양측 공관으로 있었다. 설명 중에 맞는 것은?
+① 가장 흔하게 손상은 기관분기부에서 2cm 이상 떨어진 부위이다
+② 흉부내 기관 손상은 연골부에서 많이 발생한다.
+③ 흉부 기관의 손상으로 공기유출이 심한 기흉, 심한 종격기동 그리고 잘 치유되지 않는 무기폐가 있는 경우에 의심할 수 있다.
+④ 기관지 부분 열상이 있는 경우는 협착증으로 감염이 발생하지 않아서 폐실질 손상이 발생하지 않는다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상 부위를 좌측 개흉술로 열상 부위 봉합, 절단 부위 연결 및 기관성형술을 해 준다.
+20마 55번 문제와 같은 비슷한 문제였습니다.
+지속적인 공기누출을 보아 기관지 손상으로 유추할 수 있습니다.
+22검안) subcutaneous emphysema(피하기종)은 기관/기관지 rupture시 나타나는 sign의 가장 특징적인 증상입니다
+1. 가장 흔한 손상은 기관 분기부에서 1-2cm 이내의 주기관지 손상입니다.
+2. 흉부 내 기관손상은 membranous portion에서 주로 일어납니다.
+3. 맞는 보기입니다.
+4. 기관지 부분열상이 있는 경우에는 협착증으로 폐실질 손상이 발생합니다.
+5. 좌측 개흉술이 아니라 우측 개흉술을 시행합니다.
++22검안) 우측개흉술 시행에 대한 내용을 학습부에서 찾을 수 없어 교과서 내용을 관련이론에 첨부하였으니 참고바랍니다.(흉부외과학 p.41)
+9. Tracheobronchial Injuries 기관기관지 손상 王ま,16ま,18ま
+20년도: 올해는 별다른 언급x.. (※자주 출제하는 부분이라고 했습니다) 18Pま19Pま
+(1) 병리해부소견
+: carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c ま
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽내 기관 손상은 주로 membranous portion에 손상 ま
+(2) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속 -급하게 감속하며 목이 꺾여서
+(3) P/E 이학적 검사 소견
+: 기관 & 기관지 rupture시 나타나는 sign 4가지 18ま,18Pま
+① subcutaneous emphysema 피하기종(35% to 85%)(사진) 18ま
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
++) ①②③을 세가지 특징이라고 하셨습니다.
+(4) 진단 : bronchoscopy로 확진검사 ま
+(5) Partial injury와 complete injury 19ま
+: 기관지손상이 조기발견되지 못한경우 부분열상이 있는 경우와 기관지가 완전 분리된 경우로 임상과정이 나뉨
+① Partial injury : 기관지의 부분열상 (부분열상에서 예후가 훨씬 안좋음) 21pま
+┏ 자연치유과정에서 19ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음 -> 예후 complete가 더 좋다
+┗ 폐실질조직은 손상을 입지 않음(intact)
+1) Subcutaneous Emphysema(화살표, 피하기종), Lung도 잘 펴지지 않는 모습
+2) Lung의 total collapse. 무기폐(화살표)
+위와 같은 경우 Tracheobronchial injury 의심 가능
+(6) 치료
+<19-3Q 기출>
+19년도 61번과 거의 동일한 문제입니다.
+1. 가장 흔한 손상은 기관분기부에서 1~2cm 이내의 주기관지 손상입니다.
+2. 맞는 보기입니다. (책 40p. 참고)
+3. 흉부 내 기관 손상은 membranous portion에서 주로 일어납니다.
+4. 기관지 부분 열상이 있는 경우에는 협착증으로 폐실질 손상이 발생합니다.
+5. 19년도 해설에는 ‘진단 즉시’라는 말이 틀렸다고 되어있는데, 책 41p.를 보면
+‘(1) 진단과 함께 바로 수술을 한다. (2) 우측 개흉술을 통해 손상부위를 노출시킨 후 열상 부위의 봉합 이나 절단부위의 연결을 시행한다.’라고 되어있습니다.
+진단 즉시 개흉술을 해야 하지만 좌측이 아닌 우측으로 접근해야 합니다.
+<연도 미상>
+61
+65세 남자가 내원 당일 운전대에 가슴을 부딪히는 사고로 호흡곤란 및 얼굴을 포함한
+상반신 피하기종으로 타병원에서 양측 폐쇄성 흉관삽강술 후 응급실로 이송되었다.
+내원시 Alert mentation, BP 140/110 beat/min, Respiratory rate 35/min ＆ Saturation
+70% in room air 였다. 지속적인 공기 누출이 양측 흉관으로 있었다. 맞는 것은?
+① 가장 흔한 손상은 기관분기부에서 1cm 이상 떨어진 부위이다.
+② 경부 기관의 손상은 공기유출이 심한 기흉, 심한 종격기종 그리고 잘 치유되지 않는
+무기폐가 있는 경우에 의심할 수 있다.
+③ 흉곽내 기관 손상은 연골부에서 많이 발생한다.
+④ 기관지 부분 열상이 있는 경우는 협착증으로 폐실질 손상이 온다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상부위를 좌측 개흉술로 열상 부위 봉합,
+절단 부위 연결 및 기관성형술을 해준다.
+88번(사진 동일). 65세 남자가 내원 당일 운전에 가슴을 부딪히는 사고로 호흡곤란 및 얼굴을 포함한 상반신 피하기종으로 타병원에서 양측 폐쇄성 흉관삽강술 후 응급실로 이송되었다. 내원시 Alert mentation, BP 140/110 beat/min, Respiratory rate 35/min ＆ Saturation 70% in room air 였다. 지속적인 공기 누출이 양측 흉관으로 있었다. 맞는 것은?
+① 가장 흔한 손상은 기관분기부에서 1cm 이상 떨어진 부위이다.
+② 경부 기관의 손상은 공기유출이 심한 기흉, 심한 종격기종 그리고 잘 치유되지 않는 무기폐가
+있는 경우에 의심할 수 있다.
+③ 흉곽내 기관 손상은 연골부에서 많이 발생한다.
+④ 기관지 부분 열상이 있는 경우는 협착증으로 폐실질 손상이 온다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상부위를 좌측 개흉술로 열상 부위 봉합,
+절단 부위 연결 및 기관성형술을 해준다.
+답 : ④
+<16년도 기출>
+52세 여자가 운전 중 발생한 사고로 흉부 통증을 주소로 내원하였다. 내원 후 시행한 이학적 검사 및 영상 의학적 검사상에서 mediastinal emphysema, persistent pneumothorax & atelectasis even proper chest tube's position on both thoracic cavity 가 있는 경우에 틀린 것은?
+① Intrathoracic tracheal injury 로 membranous portion에서 가장 많이 발생한다.
+② 가장 많이 발생하는 부위는 carina 에서 1cm 이내 main bronchus 이다.
+③ Partial injury in bronchus 경우엔 폐실질 손상이 없다.
+④ 기관지가 완전히 분리된 경우에는 절단 부위에서 granulation tissue가 자라면서 막힌다.
+⑤ 확진 검사는 bronchoscopy 이다.
+답 : ③
+62
+39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다. 응급실 내원시 Cyanosis, tachycardia와 respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진상 공명과도(hyperresonance) 소견으로 내원하였다. 설명 중 맞는 것은?
+① 개방성 기흥(open pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데, glottis opening 단면적보다 작으면 관찰하여도 된다.
+② 긴장성 기흉(Tension pneumothorax)는 흡기시 흉막강 내로 지속적인 유입은 되나, 호기시 배출되지 않아서 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술(Open thoracostomy)를 시행해 준다.
+③ 흉관 삽관시술시 요즘에 성인에서 많이 사용하는 것은 투관침(trocar echnique)을 이용하여 시행한다.
+④ 외상에 의하여 흉막강내 15~20cmH20 양압으로 심장의 정류환류 장애가 발생하여 발생한다
+⑤ 흉강삽관술 후 chest tube은 아래와 그림처럼 연결을 해야한다
+1. 개방성 기흉의 진단이 내려지면 어떤 방법으로던 즉시 개방창을 막아야합니다.
+2. 개방성 흉강삽관술이 아니라 폐쇄성 흉강삽관술을 시행한다.
+3. tocar technique은 lung injury를 초래할 수 있어서 잘 사용하지 않는다.
+4. 맞는 보기입니다.
+5. 3-bottle system을 이용한다고 합니다..
++22검안) cyanosis, tachycardia, respiratory difficulty, 호흡음 감소 및 타진상 공명과도는 긴장성기흉(tension pneumothorax)의 특징적인 증상입니다. 4번 선지에 대한 내용을 학습부에서 찾을 수 없어 내용과 관련된 교과서 부분을 이론에 첨부하였으니 참고바랍니다.(흉부외과학 p.35)
+<응급 및 외상의학 2번 이석기P 학흡부>
+③ Open pneumothorax 개방성 기흉 ま
+: chest wall이 구멍이 뚫려 lung에 걸려있는 음압이 없어지면서 collapse 됨. 응급상황,
+특히 stab wonund 시 발생(발생 시 수단과 방법을 가리지 않고 즉시 개방창을 막는다)
+- 3 bandage method
+※ Tension pneumothorax ま
+- 긴장성 기흉은 Circulatory system에 문제를 줌
+- 심장을 눌러서 Venous return을 막기 때문
+※ Flail chest 19pま
+- Multiple rib fracture로 인해 발생
+- ① Ant. 에서 3~4개의 rib fracture
+- ② Ant. 와 Post. 에서 Rib fracture 가 일어나 Segmental fracture가 된 경우
+- 흉강이 팽창되지 않는다
+2) Thoracostomy : 국소 마취 후 구멍을 내어서 배액, 공기, 혈액을 빼는 것
+Trocar method (32 French 썼었음)
+: 지금은 사용하지 않음
+Hemostat method(요즘 사용하는 방법)
+: Kelly를 이용하여 박리한 후 관을 집어넣어서 시행
+(수술기구 잘 모르는 경우 많아서 검색해보면 나중에 도움이 된다)
+실 굵기 얘기 하셨는데 숫자가 클수록 얇은 실입니다.
+1 French : 약 3.3mm, 요즘 쓰는 카데터가 28 French(약 9cm)
+자기 신체부위 길이(손가락 마디 등)을 외워놓으면 나중에 수술할 때 도움이 된다.
+3) Chest tube insertion 흉관삽입술 16ま, 18Pま, 19Pま, 20Pま, 21Pま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입
+⓵ 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법 (Trocar technique)
+⓶ 삽입 장소
+┏ 기흉: 전액와선(ant. axillary line)의 제 4늑간근
+┗ 혈흉 or 흉수: 후액와선의 제 5늑간근이나 제 6늑간근
+(2) 수봉식 배액법 (underwater seal drainage) 16ま,17ま, 18Pま, 19Pま 20Pま 그림★★★
+: 빼냈던 액체가 다시 환자 몸 안으로 들어가지 못하게 한다는 의미
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+③ Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록
+할 것
+(물에 안잠기면 tube통한 open 으로 인하여 tension pneumothorax 초래)
+┏ One-bottle system : 잘 안씀
+┣ Pま Two-bottle system : 물마개(water seal)의 원리를
+흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개
+로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나,
+공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한
+다. (물에 잠기는 튜브 깊이 2~3cm 정도), 배액양이 많을 때
+사용한다. +) 피가 많이 나오는 경우
+┗ PまThree-bottle system : 양쪽 폐에 균형을 맟출 때 이용하며, 가운데 Balance bottle을 이용해
+Suction을 조절한다.
+④ 주의사항:
+• 선이 꼬이면 안 된다.
+• 중력차에 의한 drainage이므로 선이
+중력을 거스르지 않게 한다.
+• 물에 잠기는지 확인한다.
+• 공기가 잘나오는지 확인한다.
+• 역류되지 않게 한다.
+• Do not clamp.
+1. 선지 자체는 옳습니다. 사진 소견이 긴장성 기흉이 아니라 혈흉이라 틀린 보기 같네요...
+2. Trocar method는 뾰족하기 때문에 lung injury가 발생할 수 있어 현재 사용하지 않습니다.
+3. 양쪽 폐 균형을 맞추기 위해서는 suction을 조절하는 balance bottle이 필요하므로 3-bottle-system
+수봉식 배액법을 이용해야 합니다.
+4. 맞습니다.
+5. 배액 되지 않는 응고 혈흉이 있는 경우 역시 응급 수술의 적응증입니다.
+64
+39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다. 응급실 내원시 Cyanosis, Tachycardia와 Respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진상 공명과도(Hyperresonance) 소견으로 내원하였다. 이 환자에 대한 설명 중 맞은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가
+발생하여 발생한다.
+② 개방성 기흉 (Open Pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데,
+Glottis opening 단면적 보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉 (Tension Pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기 시
+배출되지 않아 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술
+(Open thoracostomy)를 시행해 준다.
+④ 흉관 삽관 시술시 요즘에 성인에서 많이 사용하는 것은 투관침 (Tocar Technique)을
+이용하여 시행한다.
+⑤ 흉관삽관술 후 Chest tube는 아래의 그림처럼 연결을 해야 한다. (2 bottle)
+답 : ①
+① 긴장성 기흉은 흡기 시에는 흉막강 내로 공기가 지속적으로 유입되지만 호기 시에는 배출되지 못해서
+흉막강 내 양압이 형성되는 상태를 말합니다. 기존 해설에서는 외상이 아닌 병적인 원인으로 일어난다고
+해서 틀린 선지로 해설 하였지만 찾아보니 외상이나 기계적 호흡에 의해서도 발생한다고 합니다. 맞는 선
+지입니다.
+② 개방성 기흉은 Chest Wall에 구멍이 뚫려 폐의 음압이 사라지면 Collapse하는 응급상황입니다.
+개방창의 크기에 상관없이 즉각적인 처치를 필요로 합니다.
+③ 긴장성 기흉의 정의는 맞으나 이후 처치 부분이 틀렸습니다. 긴장성 기흉 환자는 병변측 흉곽에 신속히
+Needle Aspiration을 통해 양압을 해소 후 흉관을 삽입합니다. 흉관삽입술 (Chest tube intubation)은 흉부
+외상으로 인한 기흉 또는 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법으로,
+Closed thoracostomy(폐쇄성 흉강삽관술)라고도 불립니다. 기존 해설에서는 흉관삽입이 아닌
+Needle Aspiration을 하기 때문에 틀린 선지로 해설하였는데, 흉관삽입술을 시행하는 것은 맞지만,
+그 이름이 Open Thoracostomy가 아닌 Closed Thoracostomy여서 틀린 선지라고 생각합니다.
+④ 수업시간에 가르쳐주신 바가 없어 구글에서 찾아본 결과 성인에서의 흉관삽입술에 있어
+Trocar Technique는 Malposition of Tube 등의 부작용 등이 심해 잘 사용하지 않는다는 논문이 있습니다.
+⑤ 교수님께서 수업시간에 수봉식 배액법 중 2-Bottle system을 설명하시며 실제 병원에서는 하나의 Bottle을 더 달아둔다고 언급하신 게 있는데 아마 3-Bottle System을 말씀하신 것 같습니다.
+선지에는 B의 2-Bottle System이 제시되었는데 맞는 답이 되려면 C의 3-Bottle System이 되어야합니다.
+<18년도 기출>
+90번. 39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다.
+응급실 내원시 Cyanosis, Tachycardia와 Respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진 상 공명과도(Hyperresonance) 소견으로 내원하였다. 이 환자에 한 설명 중 맞은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가 발생하여 발생한다.
+② 개방성 기흉 (Open Pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데, Glottis opening
+단면적 보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉 (Tension Pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기 시 배출되
+지 않아 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술 (Open thoracostomy)
+를 시행해 준다.
+④ 흉관 삽관 시술시 요즘에 성인에서 많이 사용하는 것은 투관침 (Tocar Technique)을 이용하여 시행한다.
+⑤ 흉관삽관술 후 Chest tube는 아래의 그림처럼 연결을 해야 한다. (그림 동일)
+63
+44세 여자로 항당뇨 약을 복용 중으로 내원 당일 점심에 급하게 국수를 먹다가 체하여 심한 구역질 수차례 구토를 한 후 흉부 불편감 후에 좌측 흉통, 발열, 빈백을 주소로 내원하였다
+① 영상의학적 소견으로 상부 식도 손상으로 진단할 수 있다
+② 식도 천공 의심 될 때는 식도 내시경을 시행하여 천공 부위를 쉽게 발견할 수 있으므로 시행해야 한다.
+③ 식도조영술 시에는 BARIUM 등의 불수용성 조영술을 사용해야 손상 부위를 진단할 수 있다
+④ 식도 천공 24시간 이전이고 염증이 심하지 않으면 일자봉합을 시행하다.
+⑤ 식도 천공 손상 부위는 일자봉합술 후 천공부위 배액과 함께 강력한 항생제 염증 조절을 시행한다.
+식도의 자연천공은 심한 구역질이나 구토시 식도내압의 증가로 인해 발생합니다. 식도 천공시 위 내용물이 종격동으로 누출되어 심각한 종격염이 생기게 되면 이로 인해 발열, 빈맥, 쇽, 심한 흉통 등 전신 독정 증상을 보이고 종종 치명적인 결과를 초래합니다.
+위문제에서 구토 후 흉부 불편감과 좌측 흉통, 발열, 빈맥 등을 주소로 내원한 것으로 보아 식도천공이라고 유추할 수 있습니다.
+아래쪽이라 상부 식도가 아닌 것 같습니다.
+2. 식도천공의 의심될 때에는 식도내시경 검사는 일반적으로 시행하지 않는 것이 원칙입니다. 식도내시경은 작은 천공을 발견하지 못할 수 있고 내시경을 시행하면서 천공부위에 더욱 손상을 줄 수 있습니다.
+3. 식도 천공이 의심될 때에는 가스트로그라핀으로 식도조영술을 하는 것이 원칙입니다.
+4. 천공부위의 염증이 심하지 않으면 일차봉합을 시행하므로 옳은 선지입니다.
+5. 손상이 광범위하거나 심한 경우에는 일차봉합을 시행할 수 없습니다. 이때 천공부위 상하부를 천공부위와 분리시키고 천공부위의 배액과 함께 강력한 항생제 치료로 염증을 조절합니다. 선지에는 일차봉합술 후 라고 되어있어서 틀린 선지입니다.
+13. Esophageal Injury
+1) Rare : 경부식도에 호발
+① Boerhaave-like rupture injury
+: 알콜섭취 등의 이유로 심한 구토시 intraluminal pressure↑(식도내압증가)로 자연천공됨
+② 식도천공의 가장 흔한 원인으로 내시경검사, bougienage, balloon dilatation 등의 합병증
+-보통 underlying disease(당뇨)를 같이 가지고 있는 경우가 많음. 교수님이 겪은 사례로는 국수먹다가/ 노래 열창하다가 등등..
+2) 증상 : ① subcutaneous air ② Pneumomediastinum ③ Aspiration (from fistula formation) ④ Hypotension ⑤ Tachycardia ⑥ Sepsis
+3) 치료 : Operation (but, 대부분은 수술 없이 좋아짐)
+수술 : layer by layer로 suture 시행
+* 식도가 잘 터지는 이유 (2020) 20Pま21Pま
+: 얇다. 음식물 섭취를 위해 잘 늘어나야 하기 때문에 한 층이 없음.
+얇기 때문에 잘 터지고 mediastinum까지 영향, 골든타임이 6시간
+Q. 그 없는 층이 뭘까요?? 여러분들이 찾아보세요!
+A. 다른 GI tract와는 달리 식도에는 Serosa 층이 없습니다.
+교수님께서 자세히 설명을 안해주신 것 같아서 교과서 사진 첨부합니다.
+<해설>
+2. pneumothorax는 chest injury의 가장 주요 injury이다.
+3. 맞다.
+4. 식도 손상은 드물게 나타난다.
+5. hemothorax는 chest injury의 가장 주요 injury이다.
+2020년도 기출문제
+53
+85세 여자로 1톤 트럭에서 내리다가 넘어져서 발생한 호흡 곤란 및 흉통으로 내원하여 시행한 단순 흉부 영상학적 검사이다. 이에 맞는 것은?
+① 좌측 하위 늑골 골절로 복부 장기인 비장에 대한 평가가 필요하다.
+② 늑골 골절 수는 3개 이하이다.
+③ 적절한 혈압 유지를 위하여 수액을 과잉 공급하여 탈수 및 저혈압을 방지한다.
+④ 정확한 골절 개수를 확인하기 위해서 즉시 핵동위원소 검사 (Bone scan)을 시행해야 한다.
+⑤ 늑골의 분절 골절 등의 불안정 흉벽으로 인한 동요흉이 발생한다.
+X-ray 사진이 명확하진 않아서 2, 5번 골절 개수 판단에 조금 어려움이 있습니다.
+20년도 9번 학습부 22p.에 있는 사진이 문제와 똑같아서 해당 사진 기준으로 해설하였습니다. 깨끗한 사진은 바로 다음 장에 첨부하였습니다!!
+환자는 넘어지면서 호흡 곤란/흉통이 발생하였다고 하니 rib fracture을 가장 의심해 볼 수 있겠습니다. 사진에서 오른쪽 폐가 뿌옇게 되어있는 것으로 보아 오른쪽 rib에 손상이 가서 혈흉이 생긴 것을 알 수 있습니다.
+1. 오른쪽 폐에 혈흉이 차 있으니 오른쪽 늑골 골절입니다. 왼쪽은 사진 상 문제없어 보입니다.
+2. 수업 때 보여주신 사진으로는 5번~9번 늑골의 다발성 골절입니다.
+3. 수액을 과잉 공급하면 출혈이 늘어나기 때문에 소변이 나올 수 있는 최저 용량으로 fluid restriction 해야 합니다.
+4. 골절 개수 확인은 simple chest X-ray로도 충분히 할 수 있습니다. Bone scan은 미세 골절을 발견하기 위해 실행하는 검사입니다.
+5. 3~4개 이상의 늑골 골절 시 동요흉이 발생할 수 있습니다.
+5번~9번 rib fracture가 보인다. 10번은 보이지 않음
+* Trauma의 종류
+: Blunt trauma, Penetrating trauma, Perforating trauma
+1. Rib fracture 늑골골절 15ま,16ま, 19Pま
+(1) 발생빈도
+: about 40% (USA) in major trauma center ; 많은 빈도
+(2) 골절된 늑골의 개수 Number of fractured ribs
+골절된 늑골의 수가 늘어날 수록
+┏ Mortality & morbidity 증가
+┗ Hemothorax 혈흉 & pneumothorax기흉 발생빈도 증가
+(3) 골절 부위에 따른 장기 손상 Site of fractured ribs
+① 1st : injuries of subcalvian artery or brachial plexus
+② 4 ~ 9th : injuries of lung, bronchus, pleura & heart
+③ Below 9th : injuries of spleen, liver & Kidney ; 초음파, 복부CT 등으로 follow up 필요
+(4) 증상
+: pain, exquisite tenderness (격렬한 압통), and possibly crepitus (염발음)
+(5) Diagnosis (coughing 시켰을 때 아프면 rib fracture로 physical적으로 진단)
+: Chest X-ray / Ultrasonogram / CT / Bone scan(X-ray, CT에서 발견 못한 미세골절 발견가능)
+** 65세 이상 환자 : 65세 이하 발생보다 5배 높은 mortality & morbidity
+(6) 치료 15ま18pま19Pま
+: 수술 후 1-2주 이내에 많은 complication 발생 가능
+① relief of pain 통증치료
+: 통증 → 얕은 호흡 → 기도분비물축적 방지. 늑골골절치료 중 가장 중요
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통)
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: 호흡운동 방해 등 부작용으로 현재 사용 안함(가래가 더 많이 생김)
+② prevention of atelectasis and pneumonia & pulmonary toilet
+: 무기폐, 폐렴 등의 폐합병증 예방을 위해 pulmonary toilet에 기침을 잘 시켜야함
+③ Surgical treatment 수술적 치료
+: rib fx.가 심한 flail chest이거나 기타 다른 질환 가능성이 있는 경우에 시행.
+* rib fracture 시 흉대로 bind-up하여 고정하기도 하지만 권유하지 않는다. 아주 초창기에는 쓸 수 있으나 흉대를 계속하면 흉벽 운동을 제한하기 때문에 효과적인 Chest physiotherapy에 방해됨.
+6. Primary aim in the management of chest injuries 20pま
+① Restoration of normal cardiopulmonary function - Heart와 Lung 기능을 최대한 빨리 정상화
+: 적당한 혈압을 유지(너무 높으면 출혈 과다, 너무 낮으면 Vital organ의 Perfusion이 힘듬)
+→ Trauma 환자의 적당한 혈압은 소변이 나올 수 있는 최저값
+: Trauma 환자에게 어떤 fluid를 사용하는가도 중요(인공혈액은 아직 보편화X)
+→ Normal celline에서 plasma solution로 바뀌어감
+→ 너무 많은 fluid 들어가면 Coagulopathy
+② Control of hemorrhage - 출혈 control
+: 지혈제(but 한계 존재)
+: Damage control(가슴, 복부의 출혈시 열어서 거즈 packing함, 피가 멈추면 그 이후 재수술)
+: 기타 기구
+※ REBOA(Resuscitative Endovascular Balloon Occlusion of the Aorta)
+Aorta를 통해 넣는다. 하지 쪽에 심한 출혈이 있을 시 수술 중간에 피가 하지로 가지
+않도록 하고, 상부쪽은 충분히 가도록 한다.
+③ Prevention of infection : 감염방지(pneumonia 예방이 중요)
+’이 3가지 상황을 해결하지 못하면 Trauma 환자의 사망률은 높아진다‘
+2. Flail Chest 동요흉 王ま,16ま,18ま,19Pま(=unstable chest wall)
+(1) 정의
+: Fracture of four or more ribs at two sites (unilateral or bilateral)
+연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절
+- Instability chest wall with paradoxical motion / pendelluft
+흉벽의 다른 부위와는 독립된 양상을 보임
+(양쪽 가슴이 서로 반대양상으로 움직이는 영상) - paradoxical motion. intubation 해야함
+(2) 증상
+: Hypoventilation, Poor pulmonary drainage, Atelectasis, Pulmonary contusion (폐기능 장애)
+* 객담배출이 어려워 나중에 pneumonia로 발전 가능
+(3) 치료
+① Endotracheal intubation ( > 2/3)
+- 40 breaths per minute, or a PO2 less than 60 mm Hg despite 60% face mask oxygen
+- shallow respirations, depressed consciousness, preexisting COPD, or the presence of associated injuries.
+② Mechanical stabilization : External fixation
+: 흉곽외부에서 견인장치로 흉곽을 안정화시킴, 요즘은 사용안함
+③ Rib fixation
+: internal fixation, 환기장애 지속 시 기관 내 삽관 후 인공호흡기 보조, 72시간 정도로 충분
+④ 통증치료
+⑤ 물리요법 : 객담 배출
+기출에도 없고 학습부에도 없는 내용이라 많이 당황스러웠던 문제입니다. ‘의대생을 위한 흉부외과학’ 책을 참고하여 해설 작성하였습니다. 참고한 책 페이지 39p.는 관련이론에 실었습니다.
+1. 폐 좌상은 감속 손상 (deceleration injury)이나 압궤상에서 심하게 나타납니다. (책 39p.)
+2. 폐가 collapse 된 모습이 아니라 기흉은 해당되지 않습니다.
+3. 가성낭은 사진 상 관찰되지 않습니다. (20년도 9번 학습부 36p. 사진 비교)
+4. 폐좌상이 있는 경우 폐출혈과 간질성 부종으로 폐포가 폐쇄되고, 폐조직의 경화가 일어나며 심한 경우에는 폐동정맥단락으로 환기장애가 생기게 됩니다. (책 39p.)
+5. 폐내혈종은 특별한 처치 없이도 대개 2~4주 후에 흡수됩니다. 합병증이 생기지 않는 경우에는 보통 4~6일 안에 chest X-ray 상의 resolution으로 인한 호전이 보입니다. (책 39p.)
+* Traumatic Lung Pseudocyst
+작은 Slitlike tear(좌측)가 동그랗게 커짐 (Pneumatocele)
+19년도 61번과 거의 동일한 문제입니다.
+1. 가장 흔한 손상은 기관분기부에서 1~2cm 이내의 주기관지 손상입니다.
+2. 맞는 보기입니다. (책 40p. 참고)
+3. 흉부 내 기관 손상은 membranous portion에서 주로 일어납니다.
+4. 기관지 부분 열상이 있는 경우에는 협착증으로 폐실질 손상이 발생합니다.
+5. 19년도 해설에는 ‘진단 즉시’라는 말이 틀렸다고 되어있는데, 책 41p.를 보면
+‘(1) 진단과 함께 바로 수술을 한다. (2) 우측 개흉술을 통해 손상부위를 노출시킨 후 열상 부위의 봉합 이나 절단부위의 연결을 시행한다.’라고 되어있습니다.
+진단 즉시 개흉술을 해야 하지만 좌측이 아닌 우측으로 접근해야 합니다.
+9. Tracheobronchial Injuries 기관기관지 손상 王ま,16ま,18ま
+20년도: 올해는 별다른 언급x.. (※자주 출제하는 부분이라고 했습니다) 18Pま19Pま
+(1) 병리해부소견
+: carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c ま
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽내 기관 손상은 주로 membranous portion에 손상 ま
+(2) 원인 설명 도중 음성 끊겼습니다-
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속 -급하게 감속하며 목이 꺾여서
+(3) P/E 이학적 검사 소견
+: 기관 & 기관지 rupture시 나타나는 sign 4가지 18ま,18Pま
+① subcutaneous emphysema 피하기종(35% to 85%)(사진) 18ま
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
+(4) 진단 : bronchoscopy로 확진검사 ま
+(5) Partial injury와 complete injury 19ま(bronchus가 완전히 잘리면 오히려 예후 좋음)-강조하셨습니다
+20년도 : Partial injury와 complete injury에 대한 별다른 설명 없으시고 아래 X-ray 사진 설명만 하셨습니다.
+편집 과정에서 음성이 잘린 것일지도 모르겠습니다. 작년 학습부 내용 남겨놓겠습니다!
+: 기관지손상이 조기발견되지 못한경우 부분열상이 있는 경우와 기관지가 완전 분리된 경우로 임상과정이 나뉨
+① Partial injury : 기관지의 부분열상
+┏ 자연치유과정에서 19ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음
+┗ 폐실질조직은 손상을 입지 않음(intact)
+1) Subcutaneous Emphysema(화살표, 피하기종), Lung도 잘 펴지지 않는 모습
+2) Lung의 total collapse. 무기폐(화살표)
+위와 같은 경우 Tracheobronchial injury 의심 가능
+<연도 미상>
+<16년도 기출>
+52세 여자가 운전 중 발생한 사고로 흉부 통증을 주소로 내원하였다. 내원 후 시행한 이학적 검사 및 영상 의학적 검사상에서 mediastinal emphysema, persistent pneumothorax & atelectasis even proper chest tube's position on both thoracic cavity 가 있는 경우에 틀린 것은?
+① Intrathoracic tracheal injury 로 membranous portion에서 가장 많이 발생한다.
+② 가장 많이 발생하는 부위는 carina 에서 1cm 이내 main bronchus 이다.
+③ Partial injury in bronchus 경우엔 폐실질 손상이 없다.
+④ 기관지가 완전히 분리된 경우에는 절단 부위에서 granulation tissue가 자라면서 막힌다.
+⑤ 확진 검사는 bronchoscopy 이다.
+답 : ③
+56
+36세 여자로 산악 중 추락하는 사고로 좌측 흉통을 주소로 내원하였다. 내원 직후 혈압 80/40mmHg, heart rate 120 beat/min, respiratory rate 25 /min, saturation : 80% in Mask 10L/min : 이학적 검사상 anemic conjunctiva 소견이었다. 맞는 것은?
+① 긴장성 기흉 소견으로 흉막강내 15~20cmH2O 양압으로 심장의 정맥환류 장애로 발생할 수 있다.
+② 흉관삽관술 시 성인에서 많이 사용되는 투관침(trocar technique)을 이용하여 시행한다.
+③ 흉관 삽관술 후 흉관 및 배액통의 연결은 아래 그림처럼 연결해야한다.
+④ 응급수술 적응증은 흉관삽관 직후 배액되는 혈액 양이 1,000ml 이상이다.
+⑤ 배액이 되지 않고 남은 응고된 혈흉은 농흉 혹은 섬유흉 없이 좋아지기 때문에 관찰한다.
+1. 선지 자체는 옳습니다. 사진 소견이 긴장성 기흉이 아니라 혈흉이라 틀린 보기 같네요...
+2. Trocar method는 뾰족하기 때문에 lung injury가 발생할 수 있어 현재 사용하지 않습니다.
+3. 양쪽 폐 균형을 맞추기 위해서는 suction을 조절하는 balance bottle이 필요하므로 3-bottle-system
+수봉식 배액법을 이용해야 합니다.
+4. 맞습니다.
+5. 배액 되지 않는 응고 혈흉이 있는 경우 역시 응급 수술의 적응증입니다.
+2) Thoracostomy : 국소 마취 후 구멍을 내어서 배액, 공기, 혈액을 빼는 것
+Trocar method
+: 지금은 사용하지 않음
+: Trocar의 뾰족한 침에 의해 Lung에 Injury가 발생할 수 있음
+Hemostat method(요즘 사용하는 방법)
+: Mosquito, Kelly를 이용하여 박리한 후 관을 집어넣어서 시행
+이후 Chest tube thoracostomy관련 동영상을 시청하였는데 필요한 Equipment가 나오고
+술기법은 간단히 나왔습니다. - 구멍의 위치 : ant. axillary line + nipple = 4th intercostal space
+3) Chest tube insertion 흉관삽입술 16ま, 18Pま, 19Pま, 20Pま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입
+⓵ 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법 (Trocar technique)
+⓶ 삽입 장소
+┏ 기흉: 전액와선(ant. axillary line)의 제 4늑간근
+┗ 혈흉 or 흉수: 후액와선의 제 5늑간근이나 제 6늑간근
+(2) 수봉식 배액법 (underwater seal drainage) 16ま,17ま, 18Pま, 19Pま 20Pま 그림★★★
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+(lower margin에는 a., v., n.가 지나감)
+③ Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록
+할 것
+(물에 안잠기면 tube통한 open 으로 인하여 tension pneumothorax 초래)
+┏ One-bottle system : 잘 안 씀
+┣ Pま Two-bottle system : 원리-물마개(water seal)의 원리를
+흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개
+로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나,
+공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한
+다. (물에 잠기는 튜브 깊이 2~3cm 정도), 배액양이 많을 때
+사용한다.
+┗ PまThree-bottle system : 양쪽 폐에 균형을 맟출 때 이용하며, 가운데 Balance bottle을 이용해
+Suction을 조절한다.
+5. Traumatic hemothorax 외상성 혈흉 20Pま
+(1) Traumatic hemothorax의 분류
+① Minimal hemothorax : 100 ~ 350ml – intercostal a. 출혈(m/c) – AP로 찍으면 찾기 쉬움
+② Moderate hemothorax : 350 ~ 1,500ml
+③ Massive hemothorax : 1,500 ~ 3,000ml
+(2) 진단상의 어려움
+① 누워있는 자세인 경우 1000ml이하라면 찾기 힘듬
+② 양쪽에 모두 존재하는 경우 영상학적으로 정상인 쪽과 아닌쪽을 양측 비교하기 어려워서
+진단이 늦어진다.
+(3) Open thoracotomy(개흉술)의 적응증 20Pま, 19ま, 王ま
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상
+- Initial drainage > 1000ml at closed thoracostomy under water sealing drainage
+- 심장, 대동맥 같은 큰 혈관과 intrathoracic하게 위치한 aa.의 손상의 경우 치명적이다.
+② 시간당 100mL 이상의 출혈이 4시간이상 계속될 때
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을때 (fibrothorax 예방)
+- 가능한 open thoracotomy를 빨리 시행해야 한다.
+cyanosis, dyspnea, decreased breath sounds on the affected side로 보아 tension pneumothorax으로 생각됩니다. 기출문제에 답이 3번 혹은 4번으로 되어있지만 tension pneumothorax의 증상에 환자의 불안정한 상태와 빈맥이 있는 것으로 보아 답은 4번으로 적어두겠습니다.
+5) Blunt Trauma : Tension Pneumothorax 15 ,16 ,18 ままま ,19Pま
+(1) 정의
+어떤 병적 원인에 의해 흡기시에는 흉막강내로 공기가 지속적으로 유입되지만 호기시에는 배출되지 못해서 흉막강내 양압이 형성되는 상태 (심장이 압박됨) –circulatory system , hypoxia에 문제 초래
+(2) 병태생리 및 임상양상
+① 흉막강 내에는 작은양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 15ま환자는 불안정한 상태 심한 호흡곤란 청색증 빈맥 등을 보임
+③ 병변측 흉곽의 호흡음 소실
+④ 타진상 공명과도 Hyperresonace
+⑤ 15ま cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음
+(3) 15ま 치료
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부 X선사진 기다리지 말 것)
+② 응급처치 :병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 흉관삽입
+③ 필요에 따라 개흉술
+8) Blunt Trauma : Pulmonary contusion 17ま
+(1) 특징
+① Concomitant thoracic cage damage and other visceral injuries (대부분 다른 흉부손상과 동반됨)
+② Isolated and without evidence of rib fracture
+③ Hemorrhage into adjacent alveolar spaces rather than injury to the alveolar capillary wall itself
+(2) 증상 : dyspnea, tachypnea, hemoptysis, cyanosis, and hypotension (
+(3) 이학적 검사 소견 : inspiratory rales, and decreased breath sounds on the affected side
+(4) 진단 – CT
+(5) 고위험군 High risk
+① patient age
+② resuscitation volume
+③ severity of the pulmonary parenchymal injury
+: ratio of Pao2 to fraction of inspired oxygen (Fio2) at 24 and 48 hours after the injury
+(6) 치료
+① 흉부물리요법 /필요한 경우 인공호흡기
+② 폐부종 예방하기 위해 수분의 과잉 공급 삼가
+③ 혈장 교질삼투압 유지목적으로 알부민을 투여하기도 함
+<12년도 기출>
+객8. 45세 남자가 자전거 타고 가다가 넘어지면서 발생한 좌측 통증과 호흡 곤란을 주소로 응급실로
+내원하였다. 내원 당시 환자는 confuse mental state, cyanosis, tachycardia, decreased breathing sound
+on left chest 소견이었다. 이 환자에서 가장 먼저 하여야 할 것은?
+① Echocardiogram
+② Pericardiocentesis
+③ Ventilator after intubation
+④ Closed thoracostomy under water sealing drainage
+⑤ Transfusion
+답 : ③
+61
+65세 남자가 내원 당일 운전대에 가슴을 부딪히는 사고로 호흡곤란 및 얼굴을 포함한
+상반신 피하기종으로 타병원에서 양측 폐쇄성 흉관삽강술 후 응급실로 이송되었다.
+내원시 Alert mentation, BP 140/110 beat/min, Respiratory rate 35/min ＆ Saturation
+70% in room air 였다. 지속적인 공기 누출이 양측 흉관으로 있었다. 맞는 것은?
+① 가장 흔한 손상은 기관분기부에서 1cm 이상 떨어진 부위이다.
+② 경부 기관의 손상은 공기유출이 심한 기흉, 심한 종격기종 그리고 잘 치유되지 않는
+무기폐가 있는 경우에 의심할 수 있다.
+③ 흉곽내 기관 손상은 연골부에서 많이 발생한다.
+④ 기관지 부분 열상이 있는 경우는 협착증으로 폐실질 손상이 온다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상부위를 좌측 개흉술로 열상 부위 봉합,
+절단 부위 연결 및 기관성형술을 해준다.
+저희 때 선지가 약간 바뀌어서 나와서 헷갈리는 선지가 두 개 정도 있었던 거 같은데 복원이 정확하게 되지 않은 것 같습니다.
+이석기 교수님 피마인 Blunt Trauma : Tracheobronchial injuries에서 출제된 문제입니다.
+교통사고 시 운전에 갑자기 부딪힐 때 드물게 발생할 수 있는 질환입니다.
+① 기관분기부에서 1~2cm 이내의 주기관지 손상이 m/c입니다.
+② 기흉, emphysema, 무기폐 그리고 객혈은 기관&기관지 Rupture시 나타나는 4가지 Sign들입니다.
+이들은 선지의 경부기관 (Cervical Trachea) 부위를 특정하는게 아닌 전반적인 기관과 기관지의 손상을 암시하는 Sign이므로 틀린 선지라고 생각합니다.
+③ 흉관 내 기관손상은 주로 Membranous Portion에서 일어납니다.
+④ 기관지의 부분열상은 자연 치유과정에서 협착증이 생기고 결국 폐실질에 손상이 오는 반면, 완전열상은 폐실질 손상을 입지 않습니다. Bronchus가 완전히 잘리면 오히려 예후가 좋다는 점 기억해주세요.
+⑤ 교수님께서 Bronchoscopy로 확진 검사를 한다는 것만 가르쳐 주셔서 찾아보니 기관지손상 환자의 치료 는 Endotracheal Intubation을 통한 Bypass를 우선하고, 이후 Severe한 Injury의 경우 병변의 크기에 따라 Thoracotomy, Reconstruction of Airway, Lobectomy, Pneumonectomy 등을 고려한다고 합니다.
+얼핏 보면 맞는 선지 같지만, 병변의 크기를 고려한다는 말없이 ‘진단 즉시’라는 점에서 Indication과 다 릅니다.
+Blunt trauma : Tracheobronchial In
+juries 기관기관지 손상 18Pま 王ま
+(1) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속
+(2) 병리해부소견 : ま carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c,
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: ま 흉곽 내 기관 손상은 주로 membranous portion에 손상
+(3) P/E 이학적 검사 소견 : 기관 & 기관지 rupture시 나타나는 sign 4가지 18Pま
+① subcutaneous emphysema 피하기종(35% to 85%) : 피하로 공기가 새어나와 금복주처럼 부어오름
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
+(4) 진단 : bronchoscopy로 확진검사
+(5) Partial injury와 complete injury 15ま (bronchus가 완전히 잘리면 오히려 예후 좋음)
+: 기관지손상이 조기 발견되지 못한 경우, 부분열상이 있는 경우, 기관지가 완전 분리된 경우
+① Partial injury : 기관지의 부분열상
+┏ 자연치유과정에서 15ま협착증 (bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액 축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음
+┗ 폐실질조직은 손상을 입지 않음 (intact)
+<연도 미상>
+88번(사진 동일). 65세 남자가 내원 당일 운전에 가슴을 부딪히는 사고로 호흡곤란 및 얼굴을 포함한 상반신 피하기종으로 타병원에서 양측 폐쇄성 흉관삽강술 후 응급실로 이송되었다. 내원시 Alert mentation, BP 140/110 beat/min, Respiratory rate 35/min ＆ Saturation 70% in room air 였다. 지속적인 공기 누출이 양측 흉관으로 있었다. 맞는 것은?
+① 가장 흔한 손상은 기관분기부에서 1cm 이상 떨어진 부위이다.
+② 경부 기관의 손상은 공기유출이 심한 기흉, 심한 종격기종 그리고 잘 치유되지 않는 무기폐가
+있는 경우에 의심할 수 있다.
+③ 흉곽내 기관 손상은 연골부에서 많이 발생한다.
+④ 기관지 부분 열상이 있는 경우는 협착증으로 폐실질 손상이 온다.
+⑤ 수술은 기관지경검사를 통하여 진단 즉시 손상부위를 좌측 개흉술로 열상 부위 봉합,
+절단 부위 연결 및 기관성형술을 해준다.
+답 : ④
+<16년도 기출>
+52세 여자가 운전 중 발생한 사고로 흉부 통증을 주소로 내원하였다. 내원 후 시행한 이학적 검사 및 영상 의학적 검사상에서 mediastinal emphysema, persistent pneumothorax & atelectasis even proper chest tube's position on both thoracic cavity 가 있는 경우에 틀린 것은?
+① Intrathoracic tracheal injury 로 membranous portion에서 가장 많이 발생한다.
+② 가장 많이 발생하는 부위는 carina 에서 1cm 이내 main bronchus 이다.
+③ Partial injury in bronchus 경우엔 폐실질 손상이 없다.
+④ 기관지가 완전히 분리된 경우에는 절단 부위에서 granulation tissue가 자라면서 막힌다.
+⑤ 확진 검사는 bronchoscopy 이다.
+답 : ③
+62
+36세 여자로 산악 중 추락하는 사고로 우측 흉통을 주소로 내원하였다. 내원 직후 혈압 80/40mmHg, heart rate 120 beat/min, respiratory rate 25/min 이었으며, 이학적 검사 상 anemic conjunctiva and decreased breathing sound on the right chest 였으며, Radiologic finding 상 increased haziness and multiple ribs fracture on the right chest 였다. 이 경우 emergency thoracotomy를 시행하는 a minimal initial drainage amount at right closed thoracostomy under water sealing drainage?
+① 500 ml
+② 1,000 ml
+③ 2,000 ml
+④ 3,000 ml
+⑤ 4,000 ml
+횽관삽입 시 배액되는 혈액량이 1000cc 이상이면 응급개흉술을 시행한다고 합니다.
+Open thoracotomy(개흉술)의 적응증은 다음과 같습니다.
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상
+② 시간당 100mL 이상의 출혈이 4시간이상 계속될 때
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을때 (fibrothorax예방)
+6. Chest tube insertion
+1) Chest tube insertion 흉관삽입술 16ま, 18Pま,19Pま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입 18年: 동영상 보여주셨습니다
+1) 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법(trocar technique)
+2) 삽입장소
+┏ 기흉: 전액와선(ant. axillary line)의 제 4늑간근
+┗ 혈흉 or 흉수: 후액와선의 제5늑간근 이나 제6늑간근
+(2) 수봉식 배양법(underwater seal drainage) 16 ,17 , 18 まま P , ま 19Pま
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+(lower margin에는 a., v., n.가 지나감)
+③ Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것
+(물에 안잠기면 pneumothorax초래)
+┏ One-bottle system :잘 안씀
+┣ Pま Two-bottle system
+: 원리 - 물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되
+있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나,
+공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다.
+(물에 잠기는 튜브 깊이 2~3cm 정도)
+┗ Three-bottle system : 양쪽 폐에 균형을 맟출 때 이용
+④ 주의사항:
+• 선이 꼬이면 안 된다.
+• 중력차에 의한 drainage이므로 선이 중력을 거스르지 않게 한다.
+• 물에 잠기는지 확인한다.
+• 공기가 잘나오는지 확인한다.
+• 역류되지 않게 한다.
+• Do not clamp. Pま
+-교수님이 기출과 비슷하게 시험문제를 내셨다고 해주셨는데, 작년 기출에 수봉배액법은 1개 보기에만 출제되었습니다
+올해 Two-bottle system을 설명하시며 튜브를 물 속에 넣어야 한다는 것을 매우 강조하신 것으로 보아.. 이 내용을 보기로 출제하시지 않을까 하는 생각입니다.
+18년도 강조
+교수님 曰 : pleural space가 4-5cmH2O이기 때문에 Pressure 압력을 더 걸어줘야 한다. 방금 한게 워터 sealing, 즉 밀봉한다. 체스트로 거꾸로 돌아가는 걸 air leakage라고 하는데 이걸 방지한다. two bottle system이 하나로 이어져 만들어져있다.
+병원에 가면 실제로 바른즈 버틀에 하나 더 담는다. 음압을 걸어야 하는데 압조절이 안되니까
+옆에다가 1000cc, 약 15cm 정도 되는 바틀을 하나 더 단다는 것. 파워 조절 시 물을 많이 채우면 파워 더 커진다. 양쪽에서 같이 흡입하는데 물을 적게 채우면 파워 떨어진다.
+튜브의 에어 타이트니스 주의.
+물 조절 튜브는 잘 움직여야 한다. 보통 3~4cm 움직이는게 좋다. 그 이유는 pleural space가 4-5cmH2O이기 때문에 이 정도가 이상적이다. natural하게 drain 되기 때문에 bottle은 가슴 밑으로 해야 한다. 이렇게 하지 않으면 오염된 물이 들어가서 infection, empyema 농흉이 된다.
++ 시험에 내실 것 같진 않지만 토막 상식으로..
+병원에서 수액을 줄때 거트 라는 단위를 사용합니다
+1거트는 시간당 4cc입니다. 보통 수액을 줄때 10거트로 주는 경우가 많으며 이는 대략 하루동안 1000cc를 주입하는 것입니다
+<12년도 기출>
+9. 36세 여자로 산악 중 추락하는 사고로 우측 흉통을 주소로 내원하였다. 내원 직후 혈압 80/40 mmHg, heart rate 120 beat/min, respiratory rate 25/min 이었으며, 이학적 검사 상 anemic conjunctiva and decreased breathing sound on the right chest 였으며, Radiologic finding 상 increased haziness and multiple ribs fracture on the right chest 였다. 이 경우 emergency thoracotomy 를 시행하는 a minimal initial drainage amount at right closed thoracostomy under water sealing drainage?
+① 500 ml
+② 1,000 ml
+③ 2,000 ml
+④ 3,000 ml
+⑤ 4,000 ml
+답) ②
+해설) Indication for Open thoracotomy in hemothorax
+- Initial drainage > 1,000 ml at closed thoracostomy under water sealing drainage
+- > 100 ml per an hour more than 4 hours
+- Remained clotted hemothorax
+63
+대동맥 외상 가장 잘 일어나는 곳 사진에서 고르기 (사진 없음)
+보기 미복원
+답 :
+관련 이론 참고
+※ 요즘에 늘어나는 추세-가장 많이 찢어지는 곳: Ligament arteriosum 19pま
+11) Blunt trauma: Great vessels
+(1) 원인
+대부분 교통사고시 급속한 감속손상 : (Deceleration injury)
+(2) 위치
+① 대동맥협부 Aortic isthmus =Medial descending aorta at the ligamentum arteriosum
+: m/c Pま 이부분 출제하셨다고 다시 한 번 말하셨습니다!
+대동맥 파열이 가장 잘 일어나는 곳 꼭꼭 기억하세요
+② 상행대동맥Ascending aorta
+③ 대동맥궁Aortic arch
+(3) 진단 : Chest X-ray
+대동맥파열 후 당장 심한 출혈이 없는 경우 특별한 증상이 없음
+① a widened mediastinum (>10 cm) 흉부 사진에서 종격동 확대 즉시 대동맥조영술: x-ray Conventional biplane contrast aortography( ) →
+② loss of aortic knob contour
+③ shift of the endotracheal tube and the trachea to the right
+④ elevation of the left main-stem bronchus
+⑤ depression of the right main-stem bronchus
+⑥ shift of the nasogastric tube to the left
+⑦ apical capping
+⑧ first rib fracture
+⑨ acute left-sided hemothorax
+⑩ a retrocardiac density
+(4) 치료
+크지 않은 손상이면 비수술적인 치료인 stent를 최근에 많이 시행함
+① Urgent management
+② Invasive monitoring
+③ Intravenous beta-blockade & nitroprusside
+④ A thorough neurologic examination
+⑤ Other life-threatening injuries
+⑥ Operation (진단즉시수술 )
+⑦ Endovascular stenting ( 손상된 aorta에 stent 삽입)
+64
+39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다. 응급실 내원시 Cyanosis, Tachycardia와 Respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진상 공명과도(Hyperresonance) 소견으로 내원하였다. 이 환자에 대한 설명 중 맞은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가
+발생하여 발생한다.
+② 개방성 기흉 (Open Pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데,
+Glottis opening 단면적 보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉 (Tension Pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기 시
+배출되지 않아 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술
+(Open thoracostomy)를 시행해 준다.
+④ 흉관 삽관 시술시 요즘에 성인에서 많이 사용하는 것은 투관침 (Tocar Technique)을
+이용하여 시행한다.
+⑤ 흉관삽관술 후 Chest tube는 아래의 그림처럼 연결을 해야 한다. (2 bottle)
+답 : ①
+① 긴장성 기흉은 흡기 시에는 흉막강 내로 공기가 지속적으로 유입되지만 호기 시에는 배출되지 못해서
+흉막강 내 양압이 형성되는 상태를 말합니다. 기존 해설에서는 외상이 아닌 병적인 원인으로 일어난다고
+해서 틀린 선지로 해설 하였지만 찾아보니 외상이나 기계적 호흡에 의해서도 발생한다고 합니다. 맞는 선
+지입니다.
+② 개방성 기흉은 Chest Wall에 구멍이 뚫려 폐의 음압이 사라지면 Collapse하는 응급상황입니다.
+개방창의 크기에 상관없이 즉각적인 처치를 필요로 합니다.
+③ 긴장성 기흉의 정의는 맞으나 이후 처치 부분이 틀렸습니다. 긴장성 기흉 환자는 병변측 흉곽에 신속히
+Needle Aspiration을 통해 양압을 해소 후 흉관을 삽입합니다. 흉관삽입술 (Chest tube intubation)은 흉부
+외상으로 인한 기흉 또는 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법으로,
+Closed thoracostomy(폐쇄성 흉강삽관술)라고도 불립니다. 기존 해설에서는 흉관삽입이 아닌
+Needle Aspiration을 하기 때문에 틀린 선지로 해설하였는데, 흉관삽입술을 시행하는 것은 맞지만,
+그 이름이 Open Thoracostomy가 아닌 Closed Thoracostomy여서 틀린 선지라고 생각합니다.
+④ 수업시간에 가르쳐주신 바가 없어 구글에서 찾아본 결과 성인에서의 흉관삽입술에 있어
+Trocar Technique는 Malposition of Tube 등의 부작용 등이 심해 잘 사용하지 않는다는 논문이 있습니다.
+⑤ 교수님께서 수업시간에 수봉식 배액법 중 2-Bottle system을 설명하시며 실제 병원에서는 하나의 Bottle을 더 달아둔다고 언급하신 게 있는데 아마 3-Bottle System을 말씀하신 것 같습니다.
+선지에는 B의 2-Bottle System이 제시되었는데 맞는 답이 되려면 C의 3-Bottle System이 되어야합니다.
+Physiologic approach (Group 1, 2, 3으로 갈수록 더 severe해짐)
+1) Group I : Chest wall에 관련된 outer region
+① subcutaneous emphysema 피하기종
+: 폐의 손상으로 인해 공기가 주변 조직의 피하조직내로 나온 상태
+(chest wall 관련 시 → lung, trachea 손상 의심)
+② Paradoxical respiration 역행성호흡 (stove-in chest)
+: 흉곽이 흡기 시 축소 / 호기 시 확장
+: 정상 흉벽 운동과 정반, 흉벽이 숨 쉬는 것에 따라 움직임
+(multiple rib fracture 시 숨 쉬는 것에 따라 함께 움직임)
+: Flail chest (동요흉)일 때 불안정한 흉벽으로 인해 역행성 호흡운동을 나타냄
+③ Open pneumothorax 개방성기흉
+: chest wall이 구멍이 뚫려 lung에 걸려있는 음압이 없어지면서 collapse 됨. 응급상황
+(발생 시 수단과 방법을 가리지 않고 즉시 개방창을 막는다.)
+<18년도 기출>
+90번. 39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다.
+응급실 내원시 Cyanosis, Tachycardia와 Respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진 상 공명과도(Hyperresonance) 소견으로 내원하였다. 이 환자에 한 설명 중 맞은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가 발생하여 발생한다.
+② 개방성 기흉 (Open Pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데, Glottis opening
+단면적 보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉 (Tension Pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기 시 배출되
+지 않아 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술 (Open thoracostomy)
+를 시행해 준다.
+④ 흉관 삽관 시술시 요즘에 성인에서 많이 사용하는 것은 투관침 (Tocar Technique)을 이용하여 시행한다.
+⑤ 흉관삽관술 후 Chest tube는 아래의 그림처럼 연결을 해야 한다. (그림 동일)
+2018년도 기출문제
+38
+18세 환자가 흉부 손상으로 내원하였다. X-ray에서 피하기종, 기흉이 있어 흉부 삽관을 시행하였다. 수 시간 후 흉관으로 공기 누출이 많아지고 피하기종이 증가하였다. 어떤 손상을 의심해야 하는가?
+① 폐열상
+② 후두골절
+③ 식도기관루
+④ 기흉과 혈흉
+⑤ 기관기관지 손상
+답 : ⑤
+피하기종이 증가한 것으로 보아 기관기관지 손상입니다.
+18 응급 및 외상의학 학습부 10번 p.32~33
+Blunt trauma : Tracheobronchial Injuries 기관기관지 손상 14ま 王Pま
+1) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration (급한 감속)
+2) 병리해부소견
+: carina (기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽 내 기관 손상은 주로 membranous portion에 손상
+3) P/E 이학적 검사 소견 : 기관 & 기관지 rupture시 나타나는 sign 4가지
+① subcutaneous emphysema 피하기종 (35% to 85%)
+: 피하로 공기가 새어나와 금복주처럼 부어오름 (책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
+4) 진단 : bronchoscopy로 확진검사
+5) Partial injury와 complete injury (bronchus가 완전히 잘리면 오히려 예후 좋음)
+: 기관지 손상이 조기 발견되지 못한 경우, 부분열상이 있는 경우, 기관지가 완전 분리된 경우
+① Partial injury : 기관지의 부분열상
+┏ 자연치유과정에서 15ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 폐실질 조직에 손상이 옴
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, 막힌 아래쪽 기관지는 점액 축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음
+┗ 폐실질 조직은 손상을 입지 않음 (intact)
+39
+17세 남자 환자가 오토바이 타고 가던 중 가로수에 충돌하여 앞가슴에 타박상을 입었다.
+심근 타박상이 가장 호발하는 부위는?
+① 우심방
+② 우심실
+③ 좌심방
+④ 좌심실
+⑤ 심실중격
+답 : ②
+관통상, 타박상 모두 우심실이 가장 호발하는 부위입니다.
+18 응급 및 외상의학 학습부 10번 p.17
+Blunt trauma: Cardiac injuries 심장손상 ま
+1) 원인
+: 대부분 교통사고 시 운전대에 심하게 부딪히면서 심장이 흉골과 척추사이 압박을 받아 손상
+2) 위치
+: 호발부위는 RV (심장 전면 대부분 위치함)
+이석기 교수님 피마인 Blunt Trauma : Tracheobronchial injuries에서 출제된 문제입니다.
+교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 수 있는 질환입니다.
+① 기관분기부에서 1~2cm 이내의 주기관지 손상이 m/c입니다.
+② 기흉, emphysema, 무기폐 그리고 객혈은 기관&기관지 Rupture시 나타나는 4가지 Sign들입니다.
+이들은 선지의 경부기관 (Cervical Trachea) 부위를 특정하는게 아닌 전반적인 기관과 기관지의 손상을
+암시하는 Sign이므로 틀린 선지라고 생각합니다.
+③ 흉관 내 기관손상은 주로 Membranous Portion에서 일어납니다.
+④ 기관지의 부분열상은 자연 치유과정에서 협착증이 생기고 결국 폐실질에 손상이 오는 반면, 완전열상은
+폐실질 손상을 입지 않습니다. Bronchus가 완전히 잘리면 오히려 예후가 좋다는 점 기억해주세요.
+⑤ 교수님께서 Bronchoscopy로 확진 검사를 한다는 것만 가르쳐 주셔서 찾아보니 기관지손상 환자의 치료는 Endotracheal Intubation을 통한 Bypass를 우선하고, 이후 Severe한 Injury의 경우 병변의 크기에 따라
+Thoracotomy, Reconstruction of Airway, Lobectomy, Pneumonectomy 등을 고려한다고 합니다.
+얼핏 보면 맞는 선지인 것 같지만, 병변의 크기를 고려한다는 말없이 ‘진단 즉시’라는 점에서 Indication과
+다릅니다.
+18 응급 및 외상의학 학습부 10번 p.15~16
+Blunt trauma : Tracheobronchial Injuries 기관기관지 손상 18Pま 王ま
+1) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고 시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속
+2) 병리해부소견
+: ま carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c,
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: ま 흉곽 내 기관 손상은 주로 membranous portion에 손상
+3) P/E 이학적 검사 소견 : 기관 & 기관지 rupture시 나타나는 sign 4가지 18Pま
+① subcutaneous emphysema 피하기종(35% to 85%) : 피하로 공기가 새어나와 금복주처럼 부어오름
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기폐
+4) 진단 : bronchoscopy로 확진검사
+5) Partial injury와 complete injury 15ま (bronchus가 완전히 잘리면 오히려 예후 좋음)
+: 기관지손상이 조기 발견되지 못한 경우, 부분열상이 있는 경우, 기관지가 완전 분리된 경우
+① Partial injury : 기관지의 부분열상
+┏ 자연치유과정에서 15ま협착증 (bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 15ま폐실질 조직에 손상이 옴 (total atelectasis 유발)
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, ま 막힌 아래쪽 기관지는 점액 축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음
+┗ 폐실질조직은 손상을 입지 않음 (intact)
+16, 12년도 기출과 동일하게 출제하셨습니다.
+흉부외상 환자의의 초기치료는 저산소증과 대사성 산증의 교정을 목표로 합니다.
+16복원의 경우 해설의 방향이 조금 다르게 되어있지만.. 아래 관련 이론으로 공부하는 게 맞다고 생각합니다!
+18 응급 및 외상의학 학습부 10번 p.11
+흉부외상 환자의 관리 ま, Pま
+: 흉부외상 환자의 초기치료 목적 → Hypoxia (저산소증)와 metabolic acidosis (대사성 산증)의 교정
+(흉부외상의 응급환자에서 airway유지가 가장 중요하다.)
+① 기도 및 호흡유지
+② 출혈의 치료 : 출혈부위를 외과적으로 막아줌
+③ 수액공급 : 적절한 양의 수액을 보충
+④ 허탈된 폐의 재팽창 : 흉관삽입을 통해 신속히 폐를 재팽창하여 lung cx. 최소화
+⑤ 손상된 장기 평가 (Evaluation of injured organ)
+90
+39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다. 응급실 내원시 Cyanosis, Tachycardia와 Respiratory difficulty 그리고 병변측 호흡음이 감소 및 타진상 공명과도(Hyperresonance) 소견으로 내원하였다. 이 환자에 대한 설명 중 맞은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가 발생하여
+발생한다.
+② 개방성 기흉 (Open Pneumothorax)는 개방창 크기에 의하여 예후가 결정되는데,
+Glottis opening 단면적 보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉 (Tension Pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기 시
+배출되지 않아 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술
+(Open thoracostomy)를 시행해 준다.
+④ 흉관 삽관 시술시 요즘에 성인에서 많이 사용하는 것은 투관침 (Tocar Technique)을 이용하여
+시행한다.
+⑤ 흉관삽관술 후 Chest tube는 아래의 그림처럼 연결을 해야 한다.
+답 : ①
+기존 복원 해설이 ⑤번으로 되어있고 또 그게 맞다고 생각했는데 올해 피드백 시간에 ①번이 답으로 밝혀져 적잖은 충격을 주었던 문제입니다 ㅜㅡㅜ
+본 환자는 호흡음 감소, 타진상 공명과도의 소견을 띄는 것을 보아 긴장성 기흉 환자로 보입니다.
+① 긴장성 기흉은 흡기 시에는 흉막강 내로 공기가 지속적으로 유입되지만 호기 시에는 배출되지 못해서
+흉막강 내 양압이 형성되는 상태를 말합니다. 기존 해설에서는 외상이 아닌 병적인 원인으로 일어난다고
+해서 틀린 선지로 해설 하였지만 찾아보니 외상이나 기계적 호흡에 의해서도 발생한다고 합니다.
+맞는 선지입니다.
+② 개방성 기흉은 Chest Wall에 구멍이 뚫려 폐의 음압이 사라지면 Collapse하는 응급상황입니다.
+개방창의 크기에 상관없이 즉각적인 처치를 필요로 합니다.
+③ 긴장성 기흉의 정의는 맞으나 이후 처치 부분이 틀렸습니다. 긴장성 기흉환자는 병변측 흉곽에 신속히
+Needle Aspiration을 통해 양압을 해소 후 흉관을 삽입합니다. 흉관삽입술 (Chest tube intubation)은
+흉부외상으로 인한 기흉 또는 혈흉 등으로 폐허탈이 있을 때 재팽창 시키기 위한 방법으로,
+Closed thoracostomy (폐쇄성 흉강삽관술)라고도 불립니다. 기존 해설에서는 흉관삽입이 아닌
+Needle Aspiration을 하기 때문에 틀린 선지로 해설하였는데, 흉관삽입술을 시행하는 것은 맞지만, 그 이름이 Open Thoracostomy가 아닌 Closed Thoracostomy여서 틀린 선지라고 생각합니다.
+④ 수업시간에 가르쳐주신 바가 없어 구글에서 찾아본 결과 성인에서의 흉관삽입술에 있어
+Trocar Technique는 Malposition of Tube 등의 부작용 등이 심해 잘 사용하지 않는다는 논문이 있습니다.
+⑤ 교수님께서 수업시간에 수봉식 배액법 중 2-Bottle system을 설명하시며 실제 병원에서는 하나의 Bottle을
+더 달아둔다고 언급하신 게 있는데 아마 3-Bottle System을 말씀하신 것 같습니다.
+선지에는 B의 2-Bottle System이 제시되었는데 맞는 답이 되려면 C의 3-Bottle System이 되어야합니다.
+본 문제의 해설이 정확하지 않을수 있습니다 ㅜㅡㅜ
+해설과 상관없이 피드백 시간에서 교수님께서 답은 ①번이라고
+확정 지어주셨기 때문에 애매하신 분들은 동일 문제가 재출제
+되었을 경우 ①번으로 써주시면 될 것 같습니다.
+18 응급 및 외상의학 학습부 10번 p.5, 10, 13
+Blunt Trauma : Tension Pneumothorax 긴장기흉 16ま15ま
+1) 정의
+: 어떤 병적 원인에 의해 흡기 시에는 흉막강 내로 공기가 지속적으로 유입되지만
+호기 시에는 배출되지 못해서 흉막강 내 양압이 형성되는 상태 (심장이 압박됨)
+2) 병태생리 및 임상양상
+① 흉막강 내에는 작은양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 병변측 흉곽의 호흡음 소실 15ま
+④ 타진상 Hyperresonace(공명과도)
+⑤ cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음 15ま
+3) 치료 15ま
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 흉관삽입
+③ 필요에 따라 개흉술
+Physiologic approach (Group 1, 2, 3으로 갈수록 더 severe해짐)
+1) Group I : Chest wall에 관련된 outer region
+① subcutaneous emphysema 피하기종
+: 폐의 손상으로 인해 공기가 주변 조직의 피하조직내로 나온 상태
+(chest wall 관련 시 → lung, trachea 손상 의심)
+② Paradoxical respiration 역행성호흡 (stove-in chest)
+: 흉곽이 흡기 시 축소 / 호기 시 확장
+: 정상 흉벽 운동과 정반대, 흉벽이 숨 쉬는 것에 따라 움직임
+( multiple rib fracture 시 숨쉬는 것에 따라 함께 움직임 )
+: Flail chest (동요흉)일 때 불안정한 흉벽으로 인해 역행성 호흡운동을 나타냄
+③ Open pneumothorax 개방성기흉
+: chest wall이 구멍이 뚫려 lung에 걸려있는 음압이 없어지면서 collapse 됨. 응급상황
+(발생 시 수단과 방법을 가리지 않고 즉시 개방창을 막는다.)
+Chest tube insertion 흉관삽입술 18Pま16ま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입
+1) 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법(trocar technique)
+2) 삽입장소
+┏ 기흉 : 전액와선 (ant. axillary line)의 제 4 늑간근
+┗ 혈흉 or 흉수 : 후액와선의 제 5 늑간근 이나 제 6 늑간근
+수봉식 배액법 (underwater seal drainage) 18王Pま17ま16ま 그림★★★
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage (lower margin에는 a., v., n.가 지나감)
+③ 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것 (물에 안 잠기면 pneumothorax 초래)
+- One-bottle system : m/c
+- Two-bottle system : 원리-물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되어
+있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나,
+공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다.
+(잠기는 튜브는 2~3cm 정도)
+- Three-bottle system : 양쪽 폐에 균형을 맞출 때 이용
+④ 주의사항 :
+- 선이 꼬이면 안 된다.
+- 중력차에 의한 drainage이므로 선이 중력을 거스르지 않게 한다.
+- 물에 잠기는지 확인한다.
+- 공기가 잘나오는지 확인한다.
+- 역류되지 않게 한다.
+- Do not clamp.
+18王Pま pleural space가 4-5cm H2O이기 때문에 Pressure 압력을 더 걸어줘야 한다.
+방금 한 게 water sealing, 즉 밀봉한다. chest로 거꾸로 돌아가는 air leakage를 방지한다.
+two bottle system이 하나로 이어져있다.병원에 가면 실제로 바른즈 bottle에 하나 더 담는다.
+음압을 걸어야 하는데 압조절이 안 되니까 옆에 1000cc, 약 15cm 정도 되는 bottle을 하나 더 단다.
+파워는 물을 많이 채우면 더 커진다. 양쪽에서 같이 흡입하는데 물을 적게 채우면 파워 떨어진다.
+튜브의 air tightness 주의. 물 조절 튜브는 잘 움직여야 한다 (보통 3~4cm 움직이는 게 좋다.)
+pleural space가 4-5cm H2O이기 때문에 이 정도가 이상적이다. natural하게 drain 되기 때문에 bottle은
+가슴 밑으로 해야 한다. 이렇게 하지 않으면 오염된 물이 들어가서 infection, empyema 유발한다.
+91
+39세 남자로 내원 당일 건설 현장 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상 호흡 곤란으로 내원하였다. 응급실 내원 시 심한 호흡곤란으로 흡기 시 함몰하고 호기 시 팽창하는 역행성 운동과 우측 전방 다발성 늑골에 의한 crepitus가 있었다. 이에 대한 설명 중 맞는 것은?
+① 저환기가 발생하는 기전은 pedelluft (진자공기) 현상에 의한 dead space ventilation 감소이다.
+② 폐기능 장애는 늑골 골절에 의한 것으로 폐좌상과는 무관하다.
+③ 형태는 전면형과 후방면형으로 나누어진다.
+④ 가래 등 기도 배출물을 잘 배출하기 위하여 통증 치료 및 chest strapping을 시행한다.
+⑤ 기관 내 삽관과 인공호흡기 보조를 흉벽 안정과 무관하게 72시간 정도만 해 준다.
+답 : ⑤
+흡기 시 함몰하고 호기 시 팽창하는 역행성 운동 → Flail chest (동요흉)
+① 동요흉의 병태 생리 중 진자공기 현상, 폐 내 공기가 배출되지 않아 dead space ventilation 증가
+② 동요흉의 폐기능 장애는 폐좌상 (pulmonary contusion)에 주로 기인
+③ 3가지 형태 : 전면형, 후방형, 측면형
+④ chest strapping → 외부 고정법의 하나, 흉곽 외부에서 견인장치로 흉곽을 안정화시키는 것으로써
+요즘 거의 사용하지 않는다. 합병증으로 무기폐와 폐렴이 흔하기 때문에 오히려 움직여 줘야 한다.
+⑤ 내부 공기 안정법에 해당하는 내용, 기관 내 삽관과 인공호흡기 보조는 대개 72시간 정도면 충분!
+(동요흉이 완전히 안정될 때까지 인공호흡기를 보조할 필요 없다.)
+18 응급 및 외상의학 학습부 10번 p.5, p.12
+Paradoxical respiration (역행성 호흡) (stove-in chest)
+- 흉곽이 흡기 시 축소, 호기 시 확장
+- 정상 흉벽 운동과 정반대, 흉벽이 숨 쉬는 것에 따라 움직임 (multiple rib fracture)
+- Flail chest (동요흉)일 때 불안정한 흉벽으로 인해 역행성 호흡 운동을 나타냄
+Flail chest (동요흉) 18Pま王ま
+1) 정의 : Fracture of four or more ribs at two sites (unilateral or bilateral)
+(연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절되어 흉벽의 다른 부위와 독립된 양상을 보일 때)
+2) 형태 : ① anterior ② posterior ③ lateral 14ま
+3) 병태생리
+① 정상 흉벽과 달리 흡기 시에 함몰하고 호기 시에 팽창하는 역행성 운동 (paradoxical movement)
+② Penedelluft phenomena (진자공기현상) 16ま15ま14ま
+: 역행성 운동이 있으면 폐 내 공기가 밖으로 배출되지 않고 진자처럼 양쪽 폐를 왔다 갔다 함으로써
+폐의 dead space ventilation (사강환기)을 증가시켜 저환기가 초래된다는 이론
+③ 동요흉 시 폐기능 장애는 폐좌상(pulmonary contusion)에서 주로 기인 14ま
+4) 증상 : Hypoventilation, decreased pulmonary drainage, atelectasis
+5) 합병증 : atelectasis, hypoxia and pneumonia
+6) 치료
+① surgical treatment : rib fixation & chest wall reconstruction
+② internal pneumoatic stabilization (내부공기안정법) 14ま
+: internal fixation, 환기장애 지속 시 기관 내 삽관 후 인공호흡기 보조, 72시간 정도로 충분
+③ external fixation (mechanil stabilization) 15ま14ま
+: 흉곽외부에서 견인장치로 흉곽을 안정화, 요즘은 사용 안 함
+④ 통증치료 : 통증 → 얕은 호흡 → 기도 분비물 축적 (진통제, intercostal n. block, epidural analgesia)
+⑤ 물리요법 : 객담 배출
+15년도 기출 문제로 tension pneumothorax, 답은 ⑤번으로 알려졌었는데, 상황을 모르면 일단 흉관 삽입이라는 피드백만 주시고 ②번이 정답이라고 하셨습니다. 한의원에서 침을 맞다가 흉막이 뚫린 iatrogenic etiology로써 단순 기흉, 긴장성 기흉 모두 가능하지만 구글링 결과 위 영상은 simple pneumothorax에 해당하고 흉관 삽관이 치료 원칙이라고 합니다. (tension pneumothorax는 경부 기관과 심첨부가 반대로 밀린 모습이 더 뚜렷해야 확진 가능한 것 같습니다. 감별이 어려운 영상이 있기도 하지만 ㅜㅡㅜ)
+18 응급 및 외상의학 학습부 10번 p.13
+Simple pneumothorax (단순 기흉) 15ま
+- 자연 기흉과 유사, partial pneumothorax (부분 기흉)라고도 함
+- 흉관 삽관이 치료 원칙
+- 그 외 흡인법, 고농도 산소 요법 등
+Tension Pneumothorax (긴장성 기흉) 16ま
+1) 정의
+어떤 병적 원인에 의해 흡기 시에는 흉막강 내로 공기가 지속적으로 유입되지만
+호기 시에는 배출되지 못해서 흉막강 내 양압이 형성되는 상태 (심장 압박)
+2) 병태생리 및 임상양상
+① 흉막강 내에는 작은 양의 압력만 생겨도 정맥 환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 병변 측 흉곽의 호흡음 소실 15ま
+④ 타진 상 Hyper-resonace (공명 과도)
+⑤ 경부 기관과 심첨부가 반대쪽으로 밀려나 있음 15ま
+3) 치료
+① 임상 증상과 이학적 소견으로 진단 즉시 응급 처치 (흉부X-선 사진 기다리지 말 것)
+② 응급처치 : 병변 측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소 후 흉관 삽입
+③ 필요에 따라 개흉술 (clamshell thoracotomy, resuscitation thoracotomy)
+♡ clamshell thoracotomy - providing almost complete exposure to both thoracic cavities
+93
+36세 남자가 운전자 교통사고로 안전 벨트를 맨 상태로 고속도로에서 가드레인을 받는 사고로 심한 호흡곤란, 우측 상부 복통 및 골반통으로 내원하였다. 응급실 내원 당시 90/60 110beat/min 25min ; saturation 88% in room air ; conscious and oriented ; alert mental state ; decreased BS with right lower chest with multiple tenderness & crepitus ; abdomen - obese, generalized tenderness (especially RUQ), decreased Bound sound, severe tenderness on the right pelvic area였다. 내원 당시 시행한 CHEST X-ray이다. 옳은 것은?
+① 90% 이상 우측에 많이 발생한다.
+② 가장 많이 발생하는 장기는 비장이다.
+③ 부위는 횡격막 중앙건에서 radial pattern으로 생긴다.
+④ 복부 장기 손상이나 이동 없으면 응급 수술이 해당되지 않는다.
+⑤ 수술 시 손상 부위 봉합은 흡수성 봉합사를 사용하여 한다.
+답 : ③
+우측 횡격막 파열로 인한 복부 장기의 흉곽 내 탈장을 관찰할 수 있습니다.
+① 파열은 95%가 좌측, 3%가 양측
+② 탈장이 잘 되는 장기는 ‘위> 비장> 대장> 소장> 간’ 순서
+③ 대부분 횡격막 central tendon에서 radial pattern으로 발생합니다.
+④ 횡격막 손상은 즉시 수술합니다.
+⑤ 비흡수성 봉합사를 사용해야 합니다.
+18 응급 및 외상의학 학습부 10번 p.17~18
+Diaphragm rupture (횡격막 파열) 16ま14ま
+1) 정의
+외상성 횡격막 탈장 : 흉복부의 관통상이나 둔상으로 횡격막 파열이 일어남으로써 복부장기의 흉곽 내 탈장
+외상성 횡격막 파열 : 횡격막 파열만 있고 장기의 탈장은 없는 경우
+2) 발생빈도 및 원인
+① 전체적으로 드문 병변
+② 0.8 ~ 8% : rapid deceleration 교통사고가 가장 흔함
+③ 그 외 낙상, 압박상, 둔상, 자상이나 총상 등의 관통상
+3) Lateral impact>>>frontal impact
+4) 파열부위 : Left side 좌측 : 95% / Both : 3% ま
+① 우측은 간이 위치하여 완충작용
+② 횡격막 중 좌측 후측방이 비교적 약함
+③ 자상의 경우 사람들이 대부분 오른손잡이, 심장을 겨냥하려는 의도에서 좌측 손상 확률↑
+5) 파열양상
+: 대부분 횡격막 중앙건 (central tendon)에서 방사상 (radial)으로 생김 ま
+6) 탈장 장기
+: 위 > 비장 > 대장 > 소장 >간 ま
+: 드물게 탈장 장기가 심막강 안으로 들어가는 심막강 내 횡격막 탈장이 생길 수도 있음
+7) 임상양상
+: 호흡 곤란과 흉통이 주증상, 다른 장기의 동반 손상이 있는 경우 많아 증상이 겹침
+: Phase는 Acute/Latent or interval/Obstructive phase로 나뉨
+8) 진단 : Chest X-ray
+① 75%는 diaphragm이 서서히 올라가기 때문에 진단이 잘 안 됨
+(횡격막 손상은 방사선 촬영이나 CT의 진단율이 낮아 손상 위치에 따라 추정)
+② 횡격막 음영이 잘 보이지 않거나 올라가 있음
+③ 아래쪽 폐야에 기포를 함유하고 있는 이상 음영
+④ 종격동의 이동
+9) 치료 : Surgical repair (비흡수성 봉합사로 직접 봉합) ま
+< 2017 년도 >
+작년 문제 복원 풀이 중 18년도 추가적인 제 설명은 18 : 파란색 표시할게요!
+67
+응급실에서 흉부외상을 진단하는 방법 중 맞는 것은?
+⓵ 시진상 정상적인 호흡 양상인 흡기시 흉부가 수축되고 호기시 가슴이 부풀어 오른 지를 확인한다.
+⓶ 외상 후 분당 호흡 수가 10회 이상인 경우는 비정상적인 소견이다.
+⓷ 사지의 체온이 감소하는 것은 shock 등 순환 장애가 있다고 판단할 수 있다.
+⓸ 응급 상황에서 시행한 Chest AP 검사는 occult pneumothorax를 조기 진단할 수 있다.
+⓹ 청진상 호흡음이 감소되어 있고 타진상 둔탁하면 기흉 소견이다.
+답 : ??
+<해설>
+18 추가풀이 :
+⓵ 시진상 정상적인 호흡 양상인 흡기시 흉부가 수축되고 호기시 가슴이 부풀어 오른 지를 확인한다.
+-> 정상인에서는 흡기 시 가슴이 부풀어 오르고 호기 시 수축되는 양상을 나타내지만 동요가슴에서는 흡기 시 가슴이 함몰되고 호기 시 가슴이 팽만 되는 양상을 보일 수 있다.
+작년엔 옳은 선지라 되어있었는데, 선지는 flail chest에서 나타나는 비정상적 소견으로 틀린 선지 같습니다.
+⓶ 외상 후 분당 호흡 수가 10회 이상인 경우는 비정상적인 소견이다.
+-> 올해 수업 땐 따로 언급하시지 않은 내용입니다. 아래 작년 해설에선 아래 보시면, 분당 호흡수가 20회 이상이면 흉부손상 가능성이 있다고 했습니다.
+정상인의 호흡수가 분당 15-20회인걸 생각하면 10회 이상인 경우 비정상이라는 선지는 아무래도 틀릴 것 같아요.
+⓷ 사지의 체온이 감소하는 것은 shock 등 순환 장애가 있다고 판단할 수 있다.
+-> 작년 해설에선
+‘ 3. shock가 와서 치료로서 수액을 투여할 때 저체온증이 나타나는 것이다.’ 라고 하셨는데요. 수액의 온도 때문에 저체온증이 나타날 수 있을 것 같습니다.
+그런데 저 선지 자체로 봤을 때, shock 순환장애로 사지 체온이 감소한다는 표현도 어느 정도 맞는 표현이지 않을까 싶어요. 위키피디아에서 hypovolemic shock을 검색해 보았습니다. shock 종류에 물론 체온이 증가하는 septic shock도 있지만 흉부외과니깐 trauma로 인한 hypovolemic shock을 대표적으로 예시로 생각해 보았어요.
+Hypovolemic
+Hypovolemia is a direct loss of effective circulating blood volume leading to:
+A rapid, weak, thready pulse due to decreased blood flow combined with tachycardia
+Cool, clammy skin due to vasoconstriction and stimulation of vasoconstriction
+Rapid and shallow breathing due to sympathetic nervous system stimulation and acidosis
+Hypothermia due to decreased perfusion and evaporation of sweat
+Thirst and dry mouth, due to fluid depletion
+Cold and mottled skin (Livedo reticularis), especially extremities, due to insufficient perfusion of the skin
+⓸ 응급 상황에서 시행한 Chest AP 검사는 occult pneumothorax를 조기 진단할 수 있다.
+-> The term occult pneumothorax (OP) describes a pneumothorax that is not suspected on the basis of either clinical examination or initial chest radiography, but is subsequently detected on computed tomography (CT) scan.
+-> Chest AP 검사에서는 발견되지 않지만 CT상 발견되는 기흉을 occult pneumothorax라 부르는 것 같습니다. 틀린 선지 같네요.
+⓹ 청진상 호흡음이 감소되어 있고 타진상 둔탁하면 기흉 소견이다.
+-> 청진상 호흡음이 감소되어 있으면 타진을 시행하여 공명적인지, 둔탁한지를 검사한다. 청진상 호흡음이 감소되어 있고 타진상 둔탁하면 혈흉의 가능성이 많으며 호흡음이 감소되어 있으면서 타진상 공명음이 들리면 기흉일 가능성이 높다.
+타진상 둔탁하므로 혈흉 소견이므로 틀린 선지 같습니다.
+⓵,⓸,⓹는 구글링 하다가 의학 저널에서, ⓶의 정상 호흡수는 위키피디아 출처입니다.
+정확한 답은 모르겠습니다. ⓷번이지 않을까 생각합니다.
+<작년 해설>
+맞다
+2. 20회 이상
+2)호흡기능 유지
+기도가 확보된 후 산소의 전달과 이산화탄소의 배출이 이루어지는지 확인해야 한다.
+: ventilatory exchange가 적절한지 평가
+(ⅰ)산소투여: FiO2 가 0.85 이상
+(ⅱ)안면 포켓마스트: 분당 12L 이상
+(ⅲ)reservoir bag mask: 분당 10~12L 이상
+(ⅳ)기관삽관과 인공호흡기
+: 분당 호흡수가 20회 이상이면 흉부손상 가능성을 확인해야 한다.
+3. shock가 와서 치료로서 수액을 투여할 때 저체온증이 나타나는 것이다.
+王ま(3)classification of hemorrhagic shock (암기!!)
+모두 중요하지만 중점적으로 blood loss와 mentality, management를 보세요~
+Class Ⅰ
+Class Ⅱ
+Class Ⅲ irreversible
+Class Ⅳ
+Blood loss
+<15%
+15-30%
+30-40%
+>40%
+Mentality
+normal
+anxiety
+confusion
+coma
+Sys. B.P.
+normal
+Tilt test +
+>90mmHg
+>60mmHg
+H.R.
+normal
+>100
+>120
+>140
+Urine(hour)
+>30mL
+20-30mL
+5-15mL
+none
+Management
+fluid
+fluid
+fluid + blood
+fluid + blood
+ⅰ)Hemorrhagic shock class I, II의 응급처치
+1. 출혈성 쇼크의 1, 2기: 수액처치와 함께 초기부터 수혈을 준비
+2. 쇼크 시 투여되는 수액의 2/3는 interstitial space로 유입
+: 쇼크 1, 2기 경우, 출혈량의 3배에 해당하는 수액을 투여(3 for 1 rule)
+cell의 hypoxia를 일으키기 때문에 colloid를 1주고 crystalloid를 3을 주는 비율로 섞어서 투여권장
+3. 쇼크 시 혈당치가 높으므로, 포도당을 투여하면 osmotic diuresis를 유발
+: serum glucose level은 140mg/dL 정도가 적절
+4. 초기 수액은 20ml/kg을 투여하고, 30ml/kg 이상 투여하여도 쇼크 시 수혈
+:단, 수액을 투여 시 저체온증을 방지하기 위하여 수액을 39°C 로 유지
+* class II에서 BP가 흔들리면 class III 준비 (Blood) 1.번 항목이랑 같은 이야기입니다.
+ⅱ)Hemorrhagic shock class III, IV의 응급처치> (여기부터 irreversible)
+ま1. 쇼크 3, 4기 : 수액과 수혈을 동시에 시행
+1) 수혈 시는 whole blood 보다 pack RBC를 이용하는 것이 권장됨.
+2) 쇼크 3기에는 우선 1-2 unit의 수혈을 시행
+3) 쇼크 4기에는 혈압이 유지될 때까지 계속 수혈
+ま2. 다음의 경우에는 FFP(fresh frozen plasma)도 투여하는 것이 바람직함.
+1) 대량 수혈 시 : 수혈량이 70 ml/kg 이상 시
+2) Prothrombin time이 정상의 1.5배를 초과 시
+3) 응고장애 환자 : 간질환, 항응고제 복용자, anti-inflammatory drug 복용자 등
+3. 대량 수혈 시에는 혈액 5-10 units마다 FFP 1 unit와 platelet packs 6 units를 수혈
+4. 관련문제를 넣습니다!
+[47. 외상 환자에서 가장 중요한 3가지의 x-ray 촬영 종류를 쓰고 각각의 의미와 확인해야 되는 내용에 대하여 기술하시오. (03, 05, 06, 07년)]
+정답:
+1. Lateral C-spine
+2. Chest Ap
+3. Pelvis Ap
+이유: 척수손상, 심폐, 복강내 장기능, 생명과 관련된 장기의 손상 위험성을 조기평가하기 위함.
+ATLS에서 1차 평가와 2차 평가 중간단계에서 시행.
+5. 타진시 과다공명된다.
+*Tension pneumothorax* (긴장성 기흉)
+1) 정의: 어떤 병적 원인에 의해 흡기시에는 흉막
+강 내로 공기가 지속적으로 유입되지만 호기에는 배출되지 못해서
+흉막강 내 양압이 형성되는 상태 (심장이 압박됨)
+2) 병태생리 및 임상양상
+① 흉막강 내에는 작은 양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 병변측 흉곽의 호흡음 소실
+④ 타진상 Hyperresonace(공명과도)
+⑤ cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음
+3) 치료
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변 측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소 후 흉관삽입
+③ 필요에 따라 개흉술
+68
+pま
+45세 남자로 공사 중 작업 중에 공사 자재에 다쳐서 흉벽 천공이 발생하였다. 이에 대한 설명 중 맞은 것은?
+① 흉벽 결손 부위가 기관(trachea)의 직경 1/3 이상일 경우는 흡기시 많은 양의 공기가 외부로부터 흉강내로 유입되어서 폐를 허탈시켜서 호흡 장애를 일으킨다.
+② 응급실 도착 시간과 관계 없이 흉벽 결손 부위는 긴장성 기흉 발생하더라도 폐쇄해야 한다.
+③ 흉관을 삽입할 때는 신속하게 하기 위하여 흉벽 결손 부위에 직접 삽관한다.
+④ 흉벽 결손 부위를 폐쇄할 경우는 'Sterile occlusive dressing'을 시행하는데 거즈의 4면을 모두 밀폐시켜서 긴장성 기흉을 방지할 수 있다.
+⑤ 흉벽 결손이 심하여 천공 부위가 막히지 않는 경우는 'sucking chest wound'가 된다.
+답 : ⑤
+<해설> 정답률 20%
+[9번 문혜원 학습부 참고]
+긴장성 기흉의 경우 병변측 흉강에 신속히 needle aspiration(thoracentesis)에 의해 양압을 해소한 후 흉관을 삽입해야 합니다.
+(설명 안해주신 내용도 많은데, 출제된 문제라 많이 당황스럽네요. 이석기 교수님 파트 학습부원 후배님께서 더 좋은 해설 달아주시길 바랍니다. 죄송합니다ㅠㅠ)
+18 추가풀이 :　마찬가지로 18년도 수업으론 설명 하지 않으셨던 선지가 많아서 문제 풀기가 어렵네요ㅠㅠ
+⑤ sucking chest wound 관련해서 위키피디아 검색결과입니다..
+A traumatic pneumothorax may result from either blunt trauma or penetrating injury to the chest wall.[12] The most common mechanism is due to the penetration of sharp bony points at a new rib fracture, which damages lung tissue.[16] Traumatic pneumothorax may also be observed in those exposed to blasts, even though there is no apparent injury to the chest.[8]
+They may be classified as "open" or "closed". In an open pneumothorax there is a passage from the external environment into the pleural space through the chest wall. When air is drawn into the pleural space through this passageway it is known as a sucking chest wound.
+(아래는 선지 관련해서 구글 검색했더니 나온 자료입니다.)
+①,⑤ 개방성 기흉(Open pneumothorax)
+흉부 외상이나 자상으로 인하여 흉벽 천궁이 생기는 경우에 대부분은 근육수축에 의하여 천공 부위가 막히게 된다. 그러나 흉벽 결손이 심한 경우에는 천공된 부위가 막히지 않고 계속 남아서‘sucking chest wound’로 된다. 흉벽의 조직결손이 심하여 결손부위가 기관(trachea) 직경의 2/3를 초과하는 경우에는 흡기 시 많은 양의 공기가 외부로부터 흉강내로 유입되므로, 결국 폐를 허탈 시켜서 호흡장애를 일으킨다. 그러므로 개방성 기흉시 신속히 창상 부위를 폐쇄시켜야 한다.
+③, ④
+창상부위의 폐쇄는 ‘sterile occlusive dressing’을 시행하는데, 드레싱 부위를 완전히 밀폐시키는 경우는 개방성 기흉이 긴장성 기흉으로 진행될 가능성이 있다. 그러므로 창상부위를 폐쇄시키면서 바로 흉관 삽입술을 시행할 수 있는 경우에는 창상부위를 완전히 밀폐시켜도 되지만, 만약 흉관 삽입술을 시행하지 않고 환자를 후송해야 하는 경우에는 다음의 방법을 이용해야 한다. ‘sterile occlusive dressing’을 시행 후 반창고를 접착시키는 과정에서 거즈의 4면 중 3면만 밀폐시키고 한쪽면은 반창고를 붙이지 않는다. 흡기 시에는 흡입력에 의하여 드레싱이 창상부위를 밀폐시키고, 호기 시에는 반창고가 부착되지 않은 면으로 공기가 유출되어 긴장성 기흉으로 전환되는 것을 방지할 수 있다. 흉관 삽입술은 창상부위에서 비교적 먼위치에 시행하며, 흉관 삽입술 후에는 창상 부위를 봉합한다. 즉 창상 부위로 튜브를 삽입해서는 안된다.
+69
+pま
+45세 남자가 자전거를 타고 가다가 넘어지면서 발생한 좌측 통증과 호흡 곤란을 주소로 응급실로 내원하였다. 내원 당시 환자는 confuse mental state, cyanosis, tachycardia, decreased breathing sound on left chest on auscultation 소견이었다. 이 환자에서 가장 먼저 해야 할 것은?
+① Echocardiogram
+② Pericardiocentesis
+③ Ventilator after intubation
+④ Closed thoracostomy under water sealing drainage
+⑤ Transfusion
+답 : ④
+<해설> 정답률 27%
+2번 문제와 같은 상황으로, 의사로서 해야 할 조치를 고르면 됩니다. intubation보다도 기흉에 대한 조치를 먼저 해야 합니다.
+18 추가풀이：위키피디아 검색하고 학습부 내용 추가했습니다.
+복원 풀이 관련해서 문제를 먼저 접근했습니다.
+pneumothorax assessment부터 볼게요.
+inspection: unequal chest expansion. If large, tachypnea, cyanosis, apprehension, and bulging interspaces
+palpation: tactile fremitus decreased or absent. Tracheal shift to opposite side (unaffected side). Chest expansion decreased on affected side. Tachycardia, decreased BP.
+percussion: hyperresonant. Decreased diagphragmatic excursion.
+auscultation: breath sounds decreased or absent. Voice sounds decreased or absent.
+adventitious sounds: none
+다음으로 ④ Closed thoracostomy under water sealing drainage 관련 설명입니다.
+A chest tube (chest drain, thoracic catheter, tube thoracostomy, or intercostal drain) is a flexible plastic tube that is inserted through the chest wall and into the pleural space or mediastinum. It is used to remove air, (pneumothorax[1]) fluid (pleural effusion, blood, chyle), or pus (empyema) from the intrathoracic space. It is also known as a Bülau drain or an intercostal catheter.
+자전거를 타다 넘어졌다 해서 선지 관련해서 가능성이 있을 질환들을 아래 몇 개 꼽아보았는데요.
+다) 혈흉(hemothorax)
+흉부외상으로 인한 늑간 혈관, 폐 손상으로 흉강내로 출혈이 있으면 혈흉이 발생한다. 과다한 출혈은 출혈 그 자체로 허혈성 쇽에 빠질 수 있으며, 정상적인 폐확장이 방해를 받아 호흡곤란에 빠질 수도 있다. chest X-ray상 한쪽 hemithorax의 total opacification이 있으면 흉막 천자(thoracentesis)로 확진할 수 있다. IV line을 확보하고, 보조호흡, 산소공급과 혈액형 검사 및 수혈용 혈액을 준비하여야 하고, 허혈성 쇽에 빠진 경우 수액요법을 실시해야 한다.
+라) 심장 압전(Cardiac tamponade)
+여러 원인으로 인해 심낭 내에 출혈이나 삼출액이 많이 있으면 단단한 심낭이 늘어나지 못하므로 심장을 압박하게 된다. 이 경우에 나타날 수 있는 증상은 심음이 미약하고, 맥박이 약해지며, 경부정맥의 울혈성 확장이 나타나고 혈압이 점차 낮아지게 된다. 심장 압전은 위급한 상황이므로 적극적으로 보조호흡과 산소호흡을 하게하고 필요하면 심낭첨자(pericardiocentesis)을 시행한다.
+마) 동요흉(Flail chest)
+다발성 늑골 골절이 있으면 흡기시 골절이 있는 흉벽이 함몰하고 호기시 돌출하는 기이운동(paradoxical movement)을 보인다. 이 경우 효과적인 호흡이 되지 못하므로 심한 호흡곤란과 청색증을 보인다. 우선 환자가 저산소 혈증 등을 보이면 산소를 공급해주고 적절한 치료에도 계속 증상이 심하면 기관내 삽관을 하고 인공 호흡기 보조(positive end expiratory pressure(호기말양압) therapy)를 시행한다.
+바) Blunt Trauma : Pulmonary contusion 폐좌상 (학습부)
+1) 특징
+① Concomitant thoracic cage damage and other visceral injuries(대부분 다른 흉부손상과 동반됨)
+② Isolated and without evidence of rib fracture
+③ Hemorrhage into adjacent alveolar spaces rather than injury to the alveolar capillary wall itself
+2) 증상
+: dyspnea, tachypnea, hemoptysis, cyanosis, and hypotension
+3) 이학적 검사 소견
+: inspiratory rales, and decreased breath sounds on the affected side
+4) 진단 – CT
+5) High risk 고위험군
+① patient age
+② resuscitation volume
+③ severity of the pulmonary parenchymal injury
+: ratio of Pao2 to fraction of inspired oxygen (Fio2) at 24 and 48 hours after the injury
+6) 치료
+① 흉부물리요법 / 필요한 경우 인공호흡기
+② 폐부종 예방하기 위해 수분의 과잉 공급 삼가
+③ 혈장 교질삼투압 유지목적으로 알부민을 투여하기도 함
+답이 ③번일 수도 있겠단 생각이 드네요..
+70
+흉부 외상환자에서 1차 평가와 소생술에서 발견하기 어려운 것은?
+⓵ 심장 압전
+⓶ 긴장성 기흉 & 개방성 기흉
+⓷ 유동 흉벽 (Flail chest)
+⓸ 식도 손상
+⓹ 대량의 혈증
+답 : ④
+<해설>
+1.cardiac injuries의 임상양상으로 cardiac tamponade(심장 압전)이 나타난다.
+2. pneumothorax는 chest injury의 가장 주요 injury이다.
+3. 맞다.
+4. 식도 손상은 드물게 나타난다.
+5. hemothorax는 chest injury의 가장 주요 injury이다.
+< 16년도 유사문제 >
+19. 흉부외상 환자 초기 치료에 해당하지 않는 것은?
+① Remained the patient's collapsed lung state without any procedure
+② Keep the airway and maintain respiratory
+③ Proper fluid therapy
+④ Correction of metabolic acidosis
+⑤ None of above
+정답 : ① 번.
+2012년에 출제된 문제와 완벽하게 같은 문제입니다.
+● 그 외의 chest injuries ( hemothorax, pneumothorax가 가장 주요 injury )
+① Complete Pneumothorax Pま : 전체적으로 lung이 collapse됨
+→ Immediate Treatment of life-threatening situations Pま
+- 생명을 위협하므로 즉각적인 처치를 필요로 하는 상황들
+① Respiratory obstruction
+② Flail chest
+③ Open pneumothorax -open pneumothorax일 때 밴드로 일단 막아야 된다.
+④ Tension pneumothorax
+⑤ Massive hemothorax
+71
+pま
+35세 남자가 오토바이 사고로 가로등에 왼쪽 가슴을 부딪혀서 left chest pain and dyspnea로 내원하였다. 맞은 소견은?
+① 영상의학적 검사상 발견된 소량의 기흉은 다른 신체 부위 손상으로 전신마취할 경우는 경과 관찰한다.
+② 혈흉은 폐손상, 늑간동맥, internal mammary vesselaic 및 폐혈관 손상으로 발생하며 정확한 배액을 위하여 흉관 삽입은 6번째 늑간의 전방 혹은 액와선에 해야 한다.
+③ 폐좌상(Pulmonary contusion)은 호흡부전증으로 발생하므로 Ventilator 치료가 필요하다.
+④ 흉골골절 시에는 심근 손상(좌상)에 대한 평가를 심전도변화가 50% 이상 발생할 수 있다.
+⑤ 대동맥 손상은 aortic isthmus에서 가장 많이 발생하며, 생체징후 무관하게 수술적 치료를 해야 한다.
+답 : ③
+<해설> 정답률 35%
+[9번 문혜원 학습부 참고]
+* Blunt Trauma : Pulmonary contusion 폐좌상
+1) 특징
+① Concomitant thoracic cage damage and other visceral injuries(대부분 다른 흉부손상과 동반됨)
+② Isolated and without evidence of rib fracture
+③ Hemorrhage into adjacent alveolar spaces rather than injury to the alveolar capillary wall itself
+2) 증상
+: dyspnea, tachypnea, hemoptysis, cyanosis, and hypotension
+3) 이학적 검사 소견
+: inspiratory rales, and decreased breath sounds on the affected side
+4) 진단 – CT
+5) High risk 고위험군
+① patient age
+② resuscitation volume
+③ severity of the pulmonary parenchymal injury
+: ratio of Pao2 to fraction of inspired oxygen (Fio2) at 24 and 48 hours after the injury
+6) 치료
+① 흉부물리요법 / 필요한 경우 인공호흡기
+② 폐부종 예방하기 위해 수분의 과잉 공급 삼가
+③ 혈장 교질삼투압 유지목적으로 알부민을 투여하기도 함
+72
+정확한 흉관 배액관 연결 중 바른 것은?
+[A: 환자 흉관과 연결된 tube B: 흡입기와 연결된 tube]
+답 : ①
+<해설>
+(2) 수봉식 배액법 (underwater seal drainage) 16ま, 王Pま 그림★★★
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+(lower margin에는 a., v., n.가 지나감)
+③Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것 (물에 안잠기면 pneumothorax초래)
+┏ One-bottle system : m/c
+┣ Pま Two-bottle system : 원리-물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나, 공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다.(물에 잠기는 튜브 깊이 2~3cm 정도)
+┗ Three-bottle system : 양쪽 폐에 균형을 맟출 때 이용
+④ 주의사항:
+• 선이 꼬이면 안 된다.
+• 중력차에 의한 drainage이므로 선이 중력을 거스르지 않게 한다.
+• 물에 잠기는지 확인한다.
+• 공기가 잘나오는지 확인한다.
+• 역류되지 않게 한다.
+• Do not clamp. Pま
+< 2016 년도 >
+19. 흉부외상 환자 초기 치료에 해당하지 않는 것은?
+① Remained the patient's collapsed lung state without any procedure
+② Keep the airway and maintain respiratory
+③ Proper fluid therapy
+④ Correction of metabolic acidosis
+⑤ None of above
+정답 : ① 번.
+2012년에 출제된 문제와 완벽하게 같은 문제입니다.
+● 그 외의 chest injuries ( hemothorax, pneumothorax가 가장 주요 injury )
+① Complete Pneumothorax Pま : 전체적으로 lung이 collapse됨
+→ Immediate Treatment of life-threatening situations Pま
+- 생명을 위협하므로 즉각적인 처치를 필요로 하는 상황들
+① Respiratory obstruction
+② Flail chest
+③ Open pneumothorax -open pneumothorax일 때 밴드로 일단 막아야 된다.
+④ Tension pneumothorax
+⑤ Massive hemothorax
+20. 35세 남자가 오토바이 사고로 가로등에 왼쪽 가슴을 부딪쳐서 left chest pain and dyspnea로 내원하였다. Physical examination 상에서 subcutaneous emphysema and crepitus on the anterior chest due to left multiple and segmental ribs fracture 소견이 있었다. 이 환자에 관한 것 중 틀린 것은?
+① His respiratory pattern is the chest movement which is depressed on chest wall at expiratory and expanded at inspiratory phase. It is called as the flail chest
+② The pendulant phenomena is developed the dead space ventilation in his lung
+③ Its treatment is mainly controlled his severe pain with analgesic, intercostal neuralgia and epidural analgesia
+④ The most common complications are the atelectasis, hypoxia and pneumonia.
+⑤ Their treatments are the internal pneumatic stabilization and surgical fixation
+정답 : ①번.
+2012년에 출제된 문제와 완벽하게 같은 문제입니다.
+신체검사상 multiple rib fracture에 의한 crepitus 소견이 있었기 때문에 Flail chest로 진단. Flail chest는 빈출이니 잘 알아두세요!
+해설 - ① His respiratory pattern is the chest movement which is “expanded on chest wall at expiratory and depressed at inspiratory phase” 이어야 Flail chest의 특징적인 paradoxical movement라고 할수 있다.
+● Blunt trauma : Flail chest 동요흉 (=unstable chest wall)
+1) 정의
+: Fracture of four or more ribs at two sites (unilateral or bilateral)
+: 연속된 4개 이상의 늑골 또는 늑연골들이 양측으로 골절 되어 흉벽의 다른 부위와는 독립된 양상을 보일 때
+3) 병태생리
+① 정상 흉벽과 달리 흡기시에 함몰하고 호기시에 팽창하는 역행성 운동(paradoxical movement)
+※ Paradoxical respiration 역행성호흡 (stove-in chest)
+: 흉곽이 흡기시 축소 / 호기시 확장
+: 정상 흉벽운동과 정반대, 흉벽이 숨 쉬는 것에 따라 움직임( multiple rib fracture 시 숨쉬는 것에 따라 함께 움직임 )
+② Pendulant phenomena (진자공기현상)
+: 역행성 운동이 있으면 폐내 공기가 밖으로 배출되지 않고 진자처럼 양쪽 폐를 왔다갔다 함으로써 폐의 dead space ventilation(사강환기)를 증가시켜 저환기가 초래된다는 이론.
+③ 동요흉시 폐기능장애는 폐좌상(pulmonary contusion)에서 주로 기인
+4) 증상
+: Hypoventilation, pulmonary drainage↓,atelectasis
+5) 합병증
+: atelectasis, hypoxia and pneumonia
+6) 치료
+① surgical treatment : rib fixation & chest wall reconstruction
+② internal pneumoatic stabilization 내부공기안정법 : internal fixation, 환기장애 지속 시 기관 내 삽관 후 인공호흡기 보조, 72시간 정도로 충분
+③ external fixation : mechanil stabilization 흉곽외부에서 견인장치로 흉곽을 안정화시킴, 요즘은 사용안함
+④ 통증치료
+※ Blunt trauma : Rib fracture 치료
+relief of pain 통증치료 : 통증 → 얕은 호흡 → 기도분비물축적’방지. 늑골골절치료 중 가장 중요
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통)
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: 호흡운동 방해 등 부작용으로 현재 사용 안함(가래가 더 많이 생김)
+21. 52세 여자가 운전 중 발생한 사고로 흉부 통증을 주소로 내원하였다. 내원 후 시행한 이학적 검사 및 영상의학적 검사상에서 mediastinal emphysema, persistent pneumothorax & atelectasis even proper chest tube's position on both thoracic cavity 가 있는 경우에 틀린 것은?
+① Intrathoracic tracheal injury 로 membranous portion에서 가장 많이 발생한다.
+② 가장 많이 발생하는 부위는 carina 에서 1cm 이내 main bronchus 이다.
+③ Partial injury in bronchus 경우엔 폐실질 손상이 없다.
+④ 기관지가 완전히 분리된 경우에는 절단 부위에서 granulation tissue가 자라면서 막힌다.
+⑤ 확진 검사는 bronchoscopy 이다.
+정답 : ③번.
+2012년에 출제된 문제와 완벽하게 같은 문제입니다.
+운전 중 발생한 사고, mediastinal emphysema, pnemothorax, atelectasis 증상을 근거로 Tracheobronchial injury로 진단.
+③ partial injury의 경우 폐실질 손상이 있으며, complete injury의 경우 폐실질 손상이 없습니다.
+● Blunt trauma : Tracheobronchial Injuries 기관기관지 손상 14ま, 王Pま
+1) 원인
+① Forceful anteroposterior compression of the thoracic cage
+: 교통사고시 운전대에 갑자기 부딪힐 때 드물게 발생할 있음
+② Consequence of high airway pressures
+③ Rapid deceleration 급한 감속
+2) 병리해부소견
+: carina(기관분기부)에서 1~2cm이내의 주기관지 손상이 m/c,
+① 76% < 2 cm of the main carina
+② 43% < 2 cm of the right main bronchus
+: 흉곽내 기관 손상은 주로 membranous portion에 손상
+3)P/E 이학적 검사 소견 : 기관 & 기관지 rupture시 나타나는 sign 4가지
+① subcutaneous emphysema 피하기종(35% to 85%)
+: 피하로 공기가 새어나와 금복주처럼 부어오름
+(책에는 mediastinal emphysema 종격기종)
+② pneumothorax 기흉 (20% to 50%) : 적절한 배액에도 불구하고 계속되는 기흉
+③ hemoptysis 객혈 (14% to 25%)
+④ atelectasis 무기폐 : 잘 치료되지 않는 무기페
+4) 진단 : bronchoscopy로 확진검사
+5) Partial injury와 complete injury (bronchus가 완전히 잘리면 오히려 예후 좋음)
+: 기관지손상이 조기 발견되지 못한 경우 부분열상이 있는 경우와 기관지가 완전 분리된 경우로 임상과정이 나뉨
+① Partial injury : 기관지의 부분열상
+┏ 자연치유과정에서 15ま협착증(bronchial stenosis)이 생김
+┣ 이차적 합병증: recurrent pneumonia, 기관지확장증(bronchiectasis), 감염, 무기폐 등
+┗ 결국 폐실질 조직에 손상이 옴
+② Complete injury : 기관지의 완전 분리
+┏ 절단된 기관지의 양 끝에 육아조직이 자라면서 막힘, 막힌 아래쪽 기관지는 점액축적
+┣ 폐는 완전히 공기가 없는 상태로 감염은 일어나지 않음
+┗ 폐실질조직은 손상을 입지 않음(intact)
+22. 39세 남자로 건설 현장에서 작업 중 3층 높이에서 떨어지면서 발생한 흉부 손상으로 내원하였다. 응급시 내원시 Cyanosis, tachycardia와 respiratory difficulty 그리고 병변측 호흡음 감소 및 타진상 공명과도(hyperresonance) 소견으로 내원하였다. 옳은 것은?
+① 상기 증상은 외상에 의하여 흉막강내 15~20cmH2O 양압으로 심장의 정류환류 장애가 발생한다.
+② 개방성 기흉(Open pneumothorax)은 개방창 크기에 의하여 예후가 결정되는데, glottis opening 단면적보다 작으면 관찰하여도 된다.
+③ 긴장성 기흉(Tension pneumothorax)은 흡기 시 흉막강 내로 지속적인 유입은 되나, 호기시 배출되지 않아서 흉막강 내에 양압이 발생하는 초응급상황으로 개방성 흉강삽관술(Open thoracostomy)를 시행해 준다.
+④ 흉관 삽관시술시 요즘에 성인에서 많이 사용하는 것은 투관침(trocar technique)을 이용하여 시행한다.
+⑤ 흉강삽관술 후 chest tube은 아래의 그림처럼 연결을 해야 한다.
+정답 : ⑤번.
+해설 – 수업하지 않으신 부분에서 출제된 문제입니다.
+환자가 tachycardia, cyanosis, respiratory difficulty와 hyperresonance 소견을 보이기 때문에 Tension pneumothorax라 진단. 치료는 신속하게 needle aspiration으로 흉막강내의 양압을 해소해 준 후, 이후 흉관삽입(thoracostomy)
+오답풀이
+① Tension pneumothorax는 외상이 아닌 병적이 원인에 의해 발병.
+② open pneumothorax는 chest wall에 구멍이 뚫려 lung에 걸려있는 음압이 없어지면서 collapse되는 것으로, 응급상황이다. open pnumothorax는 생명을 위협하므로 즉각적인 처치를 필요로 합니다.
+③ Tension pneumothorax의 경우 치료는 신속하게 needle aspiration(thoracentesis)으로 흉막강내의 양압을 해소해 준 후, 흉관삽입 하는 것이 first-line of treatment!
+⑤ Chest tube insertion시 two bottle system을 주로 사용하는데, 위의 보기에서 제시하고 있는 사진이 two bottle system입니다.
+● Blunt Trauma : Tension Pneumothorax 긴장기흉
+1) 정의
+: 어떤 병적 원인에 의해 흡기시에는 흉막강내로 공기가 지속적으로 유입되지만 호기시에는
+배출되지 못해서 흉막강내 양압이 형성되는 상태 (심장이 압박됨)
+2) 병태생리 및 임상양상
+① 흉막강 내에는 작은양의 압력만 생겨도 정맥환류에 장애를 주어 심박출량 감소
+② 환자는 불안정한 상태, 심한 호흡곤란, 청색증, 빈맥 등을 보임
+③ 병변측 흉곽의 호흡음 소실
+④ 타진상 Hyperresonace(공명과도)
+⑤ cervical trachea(경부기관)과 심첨부가 반대쪽으로 밀려나 있음
+3) 치료
+① 임상증상과 이학적 소견으로 진단 즉시 응급처치 (흉부X-선사진 기다리지 말것)
+② 응급처치 : 병변측 흉강에 신속히 needle aspiration (thoracentesis) → 양압 해소후 이후 thoracostomy(흉관삽입술)
+③ 필요에 따라 개흉술(thoracotomy)
+● Chest tube insertion 흉관삽입술 Pま
+: 흉부외상으로 인한 기흉 or 혈흉 등으로 폐허탈이 있을 때 재팽창시키기 위한 방법
+: Closed thoracostomy (폐쇄성 흉강삽관술) 이라고도 부름
+(1) 흉관의 삽입
+1) 삽입 방법
+┏ 감자를 사용하는 방법 (Hemostat technique)
+┗ 투관침을 사용하는 방법(trocar technique)
+(2) 수봉식 배액법 (underwater seal drainage)
+① 흉관을 삽입 한 후에 흉강 내 물질 배출, 폐의 재팽창을 위해 시행
+② Rib의 upper margin에 꽂아 drainage
+(lower margin에는 a., v., n.가 지나감)
+③Pま 환자 몸에서 오는 drainage는 반드시 물에 잠기도록 할 것 (물에 안잠기면 pneumothorax초래)
+┏ One-bottle system : m/c
+┣ Pま Two-bottle system : 원리-물마개(water seal)의 원리를 흔히 사용하는데 흉부관은 병에 부착되어 있으며 물은 마개로서 작용을 하여 공기와 체액이 흉부로부터 배액이 되나, 공기가 물에 잠긴 튜브의 끝으로 다시 들어갈 수 없게 한다.
+┗ Three-bottle system : 양쪽 폐에 균형을 맟출때 이용
+참고 ● Blunt Trauma : Traumatic hemothorax 외상성 혈흉
+2) Open thoracotomy(개흉술)의 적응증 19ま, Pま
+① 흉관삽입 직후 배액되는 혈액의 양이 1000mL이상
+② 시간당 100mL 이상의 출혈이 4시간이상 계속될 때
+③ 흉관삽입해도 조기배액되지 않는 응고된 혈흉이 있을때 (fibrothorax예방)
+23. 53세 여자로 보행 중 발생한 버스와 부딪히는 사고로 좌측 하측 흉통으로 내원하였다. 내원 당시 Alert mentation ; BP 80/40 mmHg, PR 130회/min, 호흡수 25회/분 그리고 Saturation 95%였다. 옳은 것은?
+① 하부 늑골은 floating rib로서 쉽게 골절이 된다.
+② 간손상이 발생할 수 있으므로 이에 대한 관심을 가지고 관찰을 해야한다.
+③ 늑골에 대한 통증이 심하게 발생할 수 있으므로, 흉관첨포(chest strapping)을 우선으로 시행해야한다.
+④ 무기폐, 폐렴등의 합병증을 예방하기 위해여 적절한 통증 치료가 필요하다.
+⑤ 흉부물리적요법(Chest physiotherapy)는 늑골 골절을 악화시킬수 있으므로 급성기 후에 시행한다.
+정답 : ④번
+환자는 교통사고로 이후 좌측 하측 흉통의 증상을 가지고 있기 때문에 rib fracture를 의심.
+vital sign이 BP 80/40으로 SBP가 60보다 낮은 응급상황이기 때문에 pain이 존재하는 상황에서 가장 먼저 시행해야 하 것은 통증치료가 맞는 답입니다. thoracotomy를 시행한 후, 합병증 예방을 위해 Chest physiotherapy를 시행해 주는게 좋지 않을까... 판단하였습니다. 흉부 물리적 요법은 물리적인 자극이 가해지기 때문에 골절을 악화시킬수 있으며, 합병증 예방을 위해 사용하는 치료법이기 때문에 급성기 후에 시행해야 한다고 생각합니다.
+오답풀이
+① 11,12번 rib은 floating rib으로, 유동성이 있기 때문에 다른 rib들에 비해 쉽게 파열되지 않습니다.
+② 좌측 하측 흉통이기 때문에 좌측이 파열되었다고 판단하며, 간은 우측에 위치하기 때문에 간손상에는 관심을 가지고 관찰할 필요가 적습니다.
+③ chest strapping은 부작용에 의해 현재 사용을 잘 안한다고 하셨기 때문에 우선으로 시행하지 않습니다.
+⑤ 합병증 예방을 위해서는 physiotherapy! 시행을 하기 위해서 통증치료가 선행되어야 합니다.
+● (3) Blunt trauma : Rib fracture 늑골골절
+6) 치료
+① relief of pain 통증치료 : 통증 → 얕은 호흡 → 기도분비물축적’방지. 늑골골절치료 중 가장 중요
+┏ 진통제/ intercostal n. block (늑간신경차단), epidural analgesia(경막외 진통)
+┗ binders, cumbersome rib belts, & chest strapping(흉곽첩포)
+: 호흡운동 방해 등 부작용으로 현재 사용 안함(가래가 더 많이 생김)
+② Physiotherapy 물리요법 : prevention of atelectasis & pulmonary toilet(폐렴이나 무기폐예방)
+③ 외과적 치료법 : 인근장기 손상 가능성이 있는 경우 수술로 정복 (rib plating surgery)
+● Chest Physiother
+(26 학습부 05번 초안 5부 요약 — 원문 대신 정리. 흉부외상 · 이석기, 과거 기출 해설 부분)
+[흉부 물리요법] 기침, 체위배액, 타진법(cupped hand), 진동법 — 늑골골절 후 무기폐·폐렴 예방에 적극 시행. chest strapping·bandage는 호흡 방해로 쓰지 않음. 모든 늑골골절을 수술하지 않음. 1번 늑골 골절은 드물지만 혈관 손상 동반 잘 됨. 늑골골절의 가장 흔한 합병증은 기흉.
+[동요흉] 연속된 4개 이상(또는 3개 이상) 늑골이 두 곳 이상 골절돼 역행성 운동(흡기 시 함몰, 호기 시 팽창). 흉골 골절 동반 필수 아님. 저환기는 진자공기(pendelluft) 현상 → 사강환기 증가. 폐기능 장애는 주로 폐좌상에서 기인. 형태: 전면형·후방형·측면형. 내부 공기 안정법(기관삽관·인공호흡기)은 흉벽 안정과 무관하게 약 72시간이면 충분. 외부 고정법은 합병증으로 잘 안 씀. 분절 늑골골절 동요흉은 전신마취하 늑골 고정술·흉벽 재건술.
+[긴장성 기흉] 병측 호흡음 소실, 경부기관과 심첨부가 반대측으로 밀림. X선 기다리지 않고 바늘 감압 후 흉관 삽입. 침 시술 후 기흉 등 의인성도 같음.
+[기관·기관지 손상] carina 1~2cm 이내 주기관지 손상이 가장 흔함, 흉곽 내 기관 손상은 막성부(membranous portion)에 길이 방향. 징후: 피하기종, 지속되는 기흉(적절한 배액에도), 객혈, 잘 치유되지 않는 무기폐. 확진 bronchoscopy. 부분 열상 → 협착 → 반복 감염·기관지확장증 → 폐실질 손상. 완전 분리 → 양 끝 육아조직으로 막혀 폐 실질은 보존(점액 축적, 감염 없음). 수술은 우측 개흉술로 봉합·연결, 늦게 발견돼 협착 시 기관성형술. 경부기관 손상(빨랫줄 손상): 기도 확보가 가장 중요.
+[개흉술 적응증] 흉관 삽입 직후 1,000mL 이상 배액, 시간당 100mL 이상(일부 해설 150mL) 4시간 이상 지속, 배액되지 않는 응고된 혈흉, 지속적 대량 공기 누출, 흉강 내 이물 등.
+[흉골 골절] 늑골 골절보다 드묾, 흉골 체부·병합부에 흔함. 동반 심근좌상은 우심실이 가장 흔하고, 관상동맥은 좌전하행지가 가장 손상되기 쉬움. 심근좌상은 심근경색에 준해 관찰.
+[심장 손상] 관통상: 우심실 > 좌심실 > 우심방. 둔상 심장 손상 중 가장 흔한 것: 심근좌상. 심장압전: Beck 3징(저혈압, 경정맥 팽대·정맥압 상승, 심음 약화) → 심낭천자, 응급 수술(정중흉골절개).
+[횡격막 파열] 95% 좌측(좌측 후측방이 약하고 우측은 간이 완충), 중앙건에서 방사상으로 찢어짐. 탈장 장기: 위 > 비장 > 대장 > 소장 > 간. 치료는 즉시 수술, 비흡수성 봉합사.
+[초기 처치] 기도·호흡 유지(SaO2 85% 등 심한 저산소증은 즉시 기관삽관), 적절한 수액(0.9% NS·하트만, 5% DW 아님), 대사성 산증 교정, 허탈된 폐는 흉관 삽입으로 재팽창. 15~30% 실혈(70kg)은 750~1,500mL.
+[기타] 흉부 손상 가장 흔한 원인 교통사고. 소아는 늑골골절 없이 흉강 내 장기 손상 잘 생김. 기흉 확진은 흉부 X선(CT 필수 아님). 외상성 질식은 병력·신체검사로 진단.
