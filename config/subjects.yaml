@@ -18,6 +18,11 @@ years: [2025, 2024, 2023, 2022, 2021, 2020]   # 수집할 기출 연도 (최근 
 current_year: 2026                            # 학습부 기준 연도 ("26 학습부")
 
 subjects:
+  # 1학기 지난 과목 (사용자 요청 2026-12-15: 본2 1년 과목 추가, 2020~2026 기출·26 학습부 기준, 수동 실행)
+  - {slug: emerg,    name: 응급및외상의학,      term: 1, prefix: 응급,       drive_names: [응급및외상의학, 응급 및 외상의학], exam_names: [응급 및 외상의학, 응급및외상의학], auto: false, daily: false}
+  - {slug: infect,   name: 감염학,              term: 1, prefix: 감염,       drive_names: [감염학],                    exam_names: [감염학],              auto: false, daily: false}
+  - {slug: psych,    name: 정신의학,            term: 1, prefix: 정신,       drive_names: [정신의학],                  exam_names: [정신의학],            auto: false, daily: false}
+  - {slug: growth,   name: 성장과발달,          term: 1, prefix: 성장,       drive_names: [성장과발달, 성장과 발달],  exam_names: [성장과발달, 성장과 발달], auto: false, daily: false}
   - {slug: hemonc,   name: 혈액종양학,          term: 2, prefix: 혈종,       drive_names: [혈액종양학, 혈종],         exam_names: [혈액종양학],          auto: false}
   - {slug: forensic, name: 법의학,              term: 2, prefix: 법의학,     drive_names: [법의학],                    exam_names: [법의학],              auto: false, daily: false}
   - {slug: cardio,   name: 순환기학,            term: 2, prefix: 순환,       drive_names: [순환기학, 순환기],         exam_names: [순환기학],            auto: false}
