@@ -1251,6 +1251,89 @@
 "23-15": {
 "n": "- 혈압이 조절되지 않는 환자의 우울증에는 혈압을 올릴 수 있는 SNRI(벤라팍신)·삼환계보다 SSRI를 먼저 쓴다.\n- 노인·심혈관 질환 동반 우울증도 SSRI가 1차 약물이다.",
 "nb": "26 학습부 12-2번(검안) · 정신과적 응급·약물 및 물리적 치료2"
+},
+"V01": {
+"r": [
+"chu-antipsychotic#클로자핀"
+]
+},
+"V02": {
+"r": [
+"chu-geriatric#섬망"
+]
+},
+"V03": {
+"r": [
+"chu-antipsychotic#결절누두(tuberoinfundibular)"
+]
+},
+"V04": {
+"r": [
+"chu-interview#ICD-10 F코드"
+]
+},
+"V05": {
+"r": [
+"kim-sj-sleep#기면증"
+]
+},
+"V06": {
+"r": [
+"kim-sj-sleep#지연성 수면위상"
+]
+},
+"V07": {
+"r": [
+"kim-sj-psychosis#Capgras",
+"kim-sj-psychosis#Fregoli"
+]
+},
+"V08": {
+"r": [
+"kim-sj-eating#신경성 폭식증"
+]
+},
+"V09": {
+"r": [
+"yoon-anxiety#범불안장애"
+]
+},
+"V10": {
+"r": [
+"yoon-ocd-trauma#강박장애"
+]
+},
+"V11": {
+"r": [
+"yoon-depression#월경전 불쾌감 장애"
+]
+},
+"V12": {
+"r": [
+"yoon-somatic#신체증상장애",
+"yoon-somatic#질병불안장애"
+]
+},
+"V13": {
+"r": [
+"baek-psychopathology#사고 과정 — 목표",
+"baek-psychopathology#사고 내용"
+]
+},
+"V14": {
+"r": [
+"baek-psychotherapy#해석"
+]
+},
+"V15": {
+"r": [
+"baek-cpx#퀴블러-로스 5단계"
+]
+},
+"V16": {
+"r": [
+"baek-psychotherapy#전이 / 역전이"
+]
 }
 }
 }
