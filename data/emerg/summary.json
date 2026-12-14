@@ -1,0 +1,173 @@
+{
+ "updated": "2026-12-15",
+ "note": "26 학습부(05번 흉부외상은 초안, 나머지 검안)의 교수님 강조 부분과 기출 포인트를 강의마다 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "조수형",
+   "items": [
+    {
+     "title": "기본인명구조술 — 생존사슬·가슴압박·익수·기도폐쇄",
+     "html": "summary/cho-bls.html",
+     "img": "summary/cho-bls.jpg",
+     "pdf": "summary/cho-bls.pdf",
+     "src": "26 학습부 01번(검안) · 기본인명구조술"
+    },
+    {
+     "title": "전문심장소생술 — 리듬별 치료·약물·제세동",
+     "html": "summary/cho-acls.html",
+     "img": "summary/cho-acls.jpg",
+     "pdf": "summary/cho-acls.pdf",
+     "src": "26 학습부 14번(검안) · 전문심장소생술"
+    }
+   ]
+  },
+  {
+   "prof": "선경훈",
+   "items": [
+    {
+     "title": "중독학 1 — 해독제·독성증후군·제독",
+     "html": "summary/sun-tox1.html",
+     "img": "summary/sun-tox1.jpg",
+     "pdf": "summary/sun-tox1.pdf",
+     "src": "26 학습부 02번(검안) · 중독학1"
+    },
+    {
+     "title": "중독학 2 — 일산화탄소·뱀 물림",
+     "html": "summary/sun-tox2.html",
+     "img": "summary/sun-tox2.jpg",
+     "pdf": "summary/sun-tox2.pdf",
+     "src": "26 학습부 10번(검안) · 중독학2"
+    },
+    {
+     "title": "소아응급의학 — 소아 심폐소생술·약물 용량·기도",
+     "html": "summary/sun-peds.html",
+     "img": "summary/sun-peds.jpg",
+     "pdf": "summary/sun-peds.pdf",
+     "src": "26 학습부 16번(검안) · 소아응급의학"
+    }
+   ]
+  },
+  {
+   "prof": "문성표",
+   "items": [
+    {
+     "title": "외상총론·복부외상 — 치료 결정·장기별 처치·교상",
+     "html": "summary/moon-trauma.html",
+     "img": "summary/moon-trauma.jpg",
+     "pdf": "summary/moon-trauma.pdf",
+     "src": "26 학습부 03번(검안) · 외상총론 및 복부외상"
+    }
+   ]
+  },
+  {
+   "prof": "김성중",
+   "items": [
+    {
+     "title": "전문외상처치술 — 사망 3봉우리·일차평가·소생술",
+     "html": "summary/kim-sj-atls.html",
+     "img": "summary/kim-sj-atls.jpg",
+     "pdf": "summary/kim-sj-atls.pdf",
+     "src": "26 학습부 04번(검안) · 전문외상처치술 총론"
+    },
+    {
+     "title": "외상 초기 처치 — 산소화 지표·출혈 평가",
+     "html": "summary/kim-sj-social.html",
+     "img": "summary/kim-sj-social.jpg",
+     "pdf": "summary/kim-sj-social.pdf",
+     "src": "26 학습부 13번(검안) · 사회응급의학"
+    }
+   ]
+  },
+  {
+   "prof": "이석기",
+   "items": [
+    {
+     "title": "흉부외상 — 흉관·혈흉·동요가슴·대동맥",
+     "html": "summary/lee-chest.html",
+     "img": "summary/lee-chest.jpg",
+     "pdf": "summary/lee-chest.pdf",
+     "src": "26 학습부 05번(초안) · 흉부외상"
+    }
+   ]
+  },
+  {
+   "prof": "안태훈",
+   "items": [
+    {
+     "title": "기도관리 — 기도유지·산소 투여·인공호흡기",
+     "html": "summary/ahn-airway.html",
+     "img": "summary/ahn-airway.jpg",
+     "pdf": "summary/ahn-airway.pdf",
+     "src": "26 학습부 06번(검안) · 기도관리"
+    }
+   ]
+  },
+  {
+   "prof": "김선표",
+   "items": [
+    {
+     "title": "환경응급의학 — 저체온·열질환·익수·전기손상",
+     "html": "summary/kim-sp-env.html",
+     "img": "summary/kim-sp-env.jpg",
+     "pdf": "summary/kim-sp-env.pdf",
+     "src": "26 학습부 07번(검안) · 환경응급의학"
+    },
+    {
+     "title": "응급의료체계·재난의학 — 응급구조사·KTAS·중증도 분류",
+     "html": "summary/kim-sp-disaster.html",
+     "img": "summary/kim-sp-disaster.jpg",
+     "pdf": "summary/kim-sp-disaster.pdf",
+     "src": "26 학습부 12번(검안) · 응급의학총론과 재난의학"
+    }
+   ]
+  },
+  {
+   "prof": "김학성",
+   "items": [
+    {
+     "title": "두부외상 — 뇌압·뇌부종·수술 적응증",
+     "html": "summary/kim-hs-head.html",
+     "img": "summary/kim-hs-head.jpg",
+     "pdf": "summary/kim-hs-head.pdf",
+     "src": "26 학습부 08번(검안) · 두부외상과 신경손상"
+    }
+   ]
+  },
+  {
+   "prof": "천지선",
+   "items": [
+    {
+     "title": "연부조직손상·안면골골절",
+     "html": "summary/chun-face.html",
+     "img": "summary/chun-face.jpg",
+     "pdf": "summary/chun-face.pdf",
+     "src": "26 학습부 09번(검안) · 연부조직손상 및 안면골골절"
+    }
+   ]
+  },
+  {
+   "prof": "이광철",
+   "items": [
+    {
+     "title": "정형외과 외상 — 다발성 외상·구획증후군·염좌·교상",
+     "html": "summary/lee-ortho.html",
+     "img": "summary/lee-ortho.jpg",
+     "pdf": "summary/lee-ortho.pdf",
+     "src": "26 학습부 11번(검안) · 정형외과 외상"
+    }
+   ]
+  },
+  {
+   "prof": "최우영",
+   "items": [
+    {
+     "title": "수부외상 — 절단지 보관·인대·골절",
+     "html": "summary/choi-hand.html",
+     "img": "summary/choi-hand.jpg",
+     "pdf": "summary/choi-hand.pdf",
+     "src": "26 학습부 15번(검안) · 수부외상"
+    }
+   ]
+  }
+ ]
+}
