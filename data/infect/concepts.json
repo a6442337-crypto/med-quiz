@@ -2082,6 +2082,18 @@
 "r": [
 "kimmj-parasite#촌충"
 ]
+},
+"21-64": {
+"r": [
+"seo-antibiotics#선택 원칙"
+],
+"n": "- Enterococcus faecalis의 첫 선택약은 ampicillin이다(cephalosporin·quinolone에는 선천 내성).\n- ampicillin 내성이면 vancomycin, vancomycin에도 내성(VRE)이면 linezolid를 쓴다.",
+"nb": "26 학습부 04번(검안) · 포도알균·사슬알균·피부연조직감염"
+},
+"23-10": {
+"r": [
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+]
 }
 }
 }

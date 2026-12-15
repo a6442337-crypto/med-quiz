@@ -801,6 +801,35 @@
 "vb": "검안"
 },
 {
+"id": "21-64",
+"keys": [
+"21-64"
+],
+"ch": 0,
+"g": "포도알균·사슬알균",
+"stem": "<div>50세 남자가 이틀 전부터 열이 난다. 위절제술을 받은 뒤 중심정맥관을 통해 3주 동안 완전 비경구 영양을 받고 있었다. 혈액배양검사에서 다음과 같은 균이 동정되었다. 적절한 항생제는?</div><div>균종: E. faecalis</div><div>감수성: ampicillin, vancomycin, linezolid, teicoplanin</div><div>내성: ciprofloxacin, cefazolin, ceftriaxone</div>",
+"o": [
+"ampicillin",
+"vancomycin",
+"linezolid",
+"teicoplanin",
+"ceftriaxone"
+],
+"a": 0,
+"A": "①",
+"E": "Enterococcus faecalis의 첫 선택약(DOC)은 ampicillin이다. ampicillin에 감수성이면 ampicillin을 쓰고, 내성이면 vancomycin, vancomycin에도 내성(VRE)이면 linezolid를 쓴다. Enterococcus는 cephalosporin에 선천적으로 내성이라 ceftriaxone은 쓰지 않는다.",
+"B": "26 학습부 04번(검안) · 포도알균·사슬알균·피부연조직감염",
+"N": "복원 해설에는 답 칸이 비어 있으나 해설에 ampicillin이 정답이라고 적혀 있고, 26 학습부 04번에도 같은 문항이 답 ①로 실려 있다.",
+"img": [],
+"v": false,
+"y": [
+2021
+],
+"ok": true,
+"ra": "①",
+"vb": "검안"
+},
+{
 "id": "25-46",
 "keys": [
 "25-46"
@@ -2656,6 +2685,35 @@
 ],
 "ok": true,
 "ra": "⑤",
+"vb": "검안"
+},
+{
+"id": "23-10",
+"keys": [
+"23-10"
+],
+"ch": 1,
+"g": "HIV 감염·AIDS",
+"stem": "<div>53세 여자가 우연히 check 한 검사상 HIV ELISA 양성을 보여, Western blot 검사를 시행하였고, HIV 감염이 확인되었다. 본 환자를 AIDS로 진단할 수 있는 condition이 아닌 것은?</div>",
+"o": [
+"식도 캔디다증",
+"Cryptococcal meningitis",
+"Lymphoma",
+"거대세포바이러스 질환",
+"노카르디아증"
+],
+"a": 4,
+"A": "⑤",
+"E": "식도 칸디다증, 크립토코쿠스 수막염, 림프종(원발성 뇌 림프종 등), 거대세포바이러스 질환은 AIDS 정의 질환이다. 노카르디아증은 면역저하자의 기회감염이지만 AIDS 정의 질환 목록에는 들어 있지 않다.",
+"B": "26 학습부 05번(검안) · 매독·후천성면역결핍증",
+"N": "복원 해설은 '모든 선지가 AIDS 정의 질환에 해당해 복원이 불완전하다'며 답을 비워 두었다. 26 학습부 05번의 AIDS 정의 질환(칸디다증·크립토코쿠스병·카포시 육종·원발성 뇌 림프종·폐포자충 폐렴·CMV 질환·결핵)과 CDC 기준에 노카르디아증이 없어 ⑤로 두었다. 2021 #71과 같은 꼴의 문항이다.",
+"img": [],
+"v": false,
+"y": [
+2023
+],
+"ok": true,
+"ra": "답 없음",
 "vb": "검안"
 },
 {
