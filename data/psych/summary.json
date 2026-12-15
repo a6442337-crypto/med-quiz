@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "26 학습부 검안본의 교수님 강조 부분과 기출 포인트를 교수님별로 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
   "profs": [
     {
@@ -11,6 +11,13 @@
           "img": "summary/kim-sg-development.jpg",
           "pdf": "summary/kim-sg-development.pdf",
           "src": "26 학습부 01-1번(검안) · 인간정신발달"
+        },
+        {
+          "title": "신경발달장애1 — 지적장애·자폐스펙트럼장애",
+          "html": "summary/kim-sg-autism.html",
+          "img": "summary/kim-sg-autism.jpg",
+          "pdf": "summary/kim-sg-autism.pdf",
+          "src": "26 학습부 02번(검안) · 신경발달장애1"
         },
         {
           "title": "신경발달장애 — ADHD·틱/뚜렛·자폐·애착장애",
@@ -32,6 +39,13 @@
           "img": "summary/kim-sg-substance.jpg",
           "pdf": "summary/kim-sg-substance.pdf",
           "src": "26 학습부 17번(검안) · 물질 관련 및 중독성 장애"
+        },
+        {
+          "title": "CPX — 음주·금연상담·약물 오남용",
+          "html": "summary/kim-sg-cpx.html",
+          "img": "summary/kim-sg-cpx.jpg",
+          "pdf": "summary/kim-sg-cpx.pdf",
+          "src": "26 학습부 23번(검안) · CPX 음주·금연상담·약물 오남용"
         }
       ]
     },
@@ -50,7 +64,14 @@
           "html": "summary/chu-geriatric.html",
           "img": "summary/chu-geriatric.jpg",
           "pdf": "summary/chu-geriatric.pdf",
-          "src": "26 학습부 06번(검안) · 노인정신의학·신경인지장애 · 13번 CPX 기억력 저하"
+          "src": "26 학습부 06번(검안) · 노인정신의학·신경인지장애"
+        },
+        {
+          "title": "CPX — 기억력 저하",
+          "html": "summary/chu-cpx-memory.html",
+          "img": "summary/chu-cpx-memory.jpg",
+          "pdf": "summary/chu-cpx-memory.pdf",
+          "src": "26 학습부 13번(검안) · CPX 기억력 저하"
         },
         {
           "title": "조현병 스펙트럼 — 역학·예후·기간",
@@ -131,6 +152,13 @@
           "img": "summary/yoon-somatic.jpg",
           "pdf": "summary/yoon-somatic.pdf",
           "src": "26 학습부 21번(검안) · 신체증상 및 관련 장애·정신신체의학"
+        },
+        {
+          "title": "CPX — 기분저하·불안",
+          "html": "summary/yoon-cpx.html",
+          "img": "summary/yoon-cpx.jpg",
+          "pdf": "summary/yoon-cpx.pdf",
+          "src": "26 학습부 24번(검안) · CPX 기분저하·불안"
         }
       ]
     },
@@ -152,11 +180,18 @@
           "src": "26 학습부 22-1번(검안) · 정신병리"
         },
         {
-          "title": "CPX — 나쁜 소식 전하기·자살",
+          "title": "CPX — 나쁜 소식 전하기",
           "html": "summary/baek-cpx.html",
           "img": "summary/baek-cpx.jpg",
           "pdf": "summary/baek-cpx.pdf",
-          "src": "26 학습부 22-2번(검안) · CPX 나쁜 소식 전하기 · 16번 CPX 자살"
+          "src": "26 학습부 22-2번(검안) · CPX 나쁜 소식 전하기"
+        },
+        {
+          "title": "CPX — 자살·가정폭력·성폭력",
+          "html": "summary/baek-cpx-violence.html",
+          "img": "summary/baek-cpx-violence.jpg",
+          "pdf": "summary/baek-cpx-violence.pdf",
+          "src": "26 학습부 16번(검안) · CPX 자살·가정폭력·성폭력"
         }
       ]
     }

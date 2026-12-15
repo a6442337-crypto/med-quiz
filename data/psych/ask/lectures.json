@@ -7,6 +7,13 @@
   "file": "lec01.txt"
  },
  {
+  "lec": 2,
+  "title": "신경발달장애1",
+  "prof": "김승곤",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
   "lec": 3,
   "title": "정신과적 면담·임상검사·정신장애진단",
   "prof": "추일한",
@@ -77,6 +84,13 @@
   "file": "lec12.txt"
  },
  {
+  "lec": 13,
+  "title": "CPX 기억력 저하",
+  "prof": "추일한",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
   "lec": 14,
   "title": "신경발달장애2·배설장애·파괴적 품행장애",
   "prof": "김승곤",
@@ -89,6 +103,13 @@
   "prof": "김승곤",
   "ver": "검안",
   "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "CPX 자살·가정폭력·성폭력",
+  "prof": "백선화",
+  "ver": "검안",
+  "file": "lec16.txt"
  },
  {
   "lec": 17,
@@ -131,5 +152,19 @@
   "prof": "백선화",
   "ver": "검안",
   "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "CPX 음주·금연상담·약물 오남용",
+  "prof": "김승곤",
+  "ver": "검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "CPX 기분저하·불안",
+  "prof": "윤형준",
+  "ver": "검안",
+  "file": "lec24.txt"
  }
 ]
