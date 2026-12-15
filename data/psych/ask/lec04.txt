@@ -1,0 +1,1052 @@
+정신의학 - 김성재 교수님 04-1번
+CPX 수면장애 (2026/06/08)
+교수님께서 강조하신 내용은 26Pま, 첨언 및 판서 내용은 26pf) 및 파란 글씨로 표시하였습니다. 작년도 기준 25p)로 표시된 내용 중 올해도 언급된 부분은 교수님의 추가 설명을 반영하여 26pf)로 새롭게 표시하였고, 별도의 언급이 없었던 내용은 회색으로 처리하였습니다.
+<검안사항> 3p. 26검) 추가/4p. 수면 정의 수정, 26검안) 추가/8p. 26검) 추가, brain activity 수정/
+9p. 26검) 추가/ 10p. 26검) 추가/11p. 25ま추가
+목 차
+Ⅰ. NORMAL SLEEP
+1. 수면의 기능 (Sleep Function)
+2. 수면 구조 (Sleep Architecture)
+3. 수면 · 각성의 조절 (Sleep-Wake Regulation)
+Ⅱ. SLEEP-WAKE DISORDERS
+Insomnia Disorder
+기출문제
+Ⅰ. NORMAL SLEEP 정상 수면
+1. 수면의 기능 (Sleep Function) 26Pま
+에너지 보존 대사속도 ↓
+휴식과 회복
+학습능력 향상 및 기억강화
+26pf) ‘휴식과 회복’이 수면의 가장 중요한 기능이라고 언급하셨습니다.
+(1) 수면시간과 사망 위험성
+26pf) 수면시간에 따른 stroke 위험성과 stroke mortality를 보여주는 그래프
+U shape: 약 7시간을 적정 수면시간으로 잡으며, 적정시간보다 적게 자거나, 많이 자면 위험성이 높아진다.
+① 수면시간 부족: 회복 시간 부족
+② 수면시간 과다: 수면의 질이 떨어지기 때문에 수면시간이 길어지는 것
+우리가 목표로 잡아야 하는 건 ‘(질적으로) 좋은 잠’
+수면의 질이 떨어지면, 불면 증상(야간)과 졸음(주간)이 나타난다.
+(2) Sleep & Memory
+1) 부호화(encoding) :
+새로운 정보가 들어와 뉴런 구조가 바뀌어 Hippocampus에 일시적으로 저장된다.
+새로운 정보가 들어오면 장기기억으로 남지 않고 시간이 지나면 사라진다.
+점선은 장기기억에 아직 저장이 안 되었다는 뜻이고 진한 선은 시냅스가 흥분(활성화)된 상태
+25p) 실선은 굳어진 상태. 이게 딱 내 지식으로 포함이 돼 있는 상태이다. 새로운 지식들은 이렇게 코드화시키고 이 안에 이렇게 놓여 있는 상태이다.
+2) 공고화(consolidation) :
+잠을 자는 과정에서 무너진 뉴런의 구조가 재정립된다.
+Hippocampus에 저장되었던 정보가 Downscaling을 통해 장기기억으로 저장이 됨 → Reactivation
+Downscaling이란 흥분된 synapse의 규모가 줄어드는 과정 → 뇌의 휴식
+강화(consolidation)과정은 시간이 좀 필요하다 (당일치기로는 X; 점선이 실선이 됨)
+3) 인출(retrieval) : 공고화된 기억을 인출하는 것. recall과는 다른 개념
+26pf)
+1) 부호화(encoding)
+- 학습 시 관련 피질(cortex) 영역 활성화되며, 활성화된 정보가 해마(hippocampus)에 임시 저장됨.
+cf) 비유: 마트에서 필요한 물건을 카트에 담는 것
+2) 공고화(consolidation)
+- 수면 중 해마에 저장된 정보가 각 피질 영역으로 재분배됨.
+- 수면의 역할: ① 기억 강화
+② 개념 정리 및 개념화 – 자다가 이해되는 경우
+cf) 비유: 집에 와서 마트에서 사온 짐을 냉장고 등 필요한 곳에 정리하는 것
+3) 인출(retrieval)
+- 다음 날 떠올리거나 이해가 잘 됨(인출 O) → 공고화 성공
+- 가물가물하고 생각이 안 남(인출 X) → 수면 부족으로 공고화 실패
+최종적으로 ‘공부→해마에 저장→수면 중 피질로 분배/강화→인출 가능’의 흐름을 강조하셨습니다.
+26검) 실제로 정보가 해마에 저장되기 전에 대뇌피질과 내후각 피질을 경유합니다만,
+부호화 과정에서 해마에 정보가 임시 저장된다는 점이 중요합니다.
+2. 수면 구조 (Sleep Architecture) 23, 26Pま
+26pf) 수면(잠)의 정의
+ 현상학적 정의: 눈을 감고 의식이 떨어진 상태
+ 과학적(정량적) 정의: 뇌파(EEG)의 활성도가 낮아진 상태
+- 각성 시: 뇌파 활성도 높음
+- 수면 시: 뇌파 활성도 낮아짐
+- 활성도는 헤르츠(Hz)=초당 뇌파 출현 횟수로 측정함.
+26pf) 뇌파 종류 – 위 사진과 매칭해서 이해하시면 됩니다.
+뇌파
+주파수
+상태 및 특징
+감마파
+베타파보다 높음
+명상 / 고집중 상태, 최근 관심 증가
+베타파
+~12Hz 이상
+각성(alert) 상태, fast wave
+알파파
+8Hz 이상
+졸릴 때 / 잠들기 직전, 알파파까지는 아직 각성 상태
+세타파
+4~8Hz
+수면의 기본 파형
+델타파
+2~3Hz
+깊은 숙면, 진폭 크고 주파수 낮음.
+수면 = 세타파 26Pま
+파형 진폭이 클수록, 주파수가 낮을수록 → 더 깊은 수면/차분한 상태임을 반영
+알파파가 나타나는 상태는 집중력이 가장 높고 신체가 이완된 상태로, 공부하기에 가장 적합하다고 언급하셨습니다. 다만 잠들기 직전의 상태라는 점이 문제점으로 제시되었습니다.
+◀ 교수님 판서 내용입니다.
+26검안) 수면은 뇌파로정의하며, 수면 상태를 대표하는 뇌파의 형태는 세타파다. 까지 암기하면 충분하 다고 언급하셨습니다.
+26pf) 수면의 단계
+수면은 각성 → Non-REM (stage 1~3) → REM 단계로 접어든다.
+1) awake and alert: 베타파
+2) awake but drowsy: 알파파; 각성에서 수면으로 넘어가는 단계
+수면은 크게 두 가지(NREM, REM)로 나뉜다.
+● NREM(non-rapid eye movement) Sleep
+3) stage 1: 세타파 + 알파파
+- 입면 직후, 가장 얕은 수면
+4) stage 2: 세타파(theta wave) 22, 26Pま
+- 여기에 추가로 ① sleep spindle: 빠른 파형(fast wave, 12~14Hz), 방추형
+② K-complex: 진폭이 매우 큼(델타파를 닮아 파형이 큼, k를 닮음)
+5) stage 3: 세타파 + 델타파
+깊은 숙면 단계
+진폭 크고 주파수 낮음 → 가장 차분한 뇌 상태
+cf) 과거에는 stage 3, 4로 나뉘었으나 현재는 stage 3으로 통합
+● REM(rapid eye movement) Sleep
+6) REM sleep
+파형은 세타파와 유사한 형태 (세타파라고 하지는 않음.)
+꿈을 꾸는 단계
+뇌파 상으로는 얕아 보이지만, 신체는 근육 이완 상태
+ NREM sleep
+- stage 1 (N1): 5% (잠에 입문하기 전 과정; 현관문)
+- stage 2 (N2): 45%
+- stage 3 (N3, deep sleep): 25%
+ REM sleep: 25%
+N3는 깊은 수면이므로 N3가 많을수록 수면의 질이 좋고, N1이 많을수록 수면의 질이 나쁘다.
+26pf) 수면 관련 주요 용어 – 위 그래프에 표시된 내용을 확인해주세요.
+sleep onset: 불을 끄고 실제로 잠드는 시점까지의 시간
+1st REM latency: sleep onset 이후 첫 REM 수면까지 걸리는 시간; 보통 약 90분 내외
+- 지나가시는 말씀으로 “시험에서 이렇게 자세히 묻지는 않겠지만 polysonography에서 기본적인 단계를 구별하게 할 수 있다”고 하셨습니다. 23Pま
+26pf) Non-REM vs. REM 출현 패턴
+뒤에서 자세히 나오는 내용입니다. 여기선 간단히 읽어보시고 넘어가셔도 됩니다.
+ Non-REM (stage1~3): 수면 항상성(sleep homeostasis)와 연관
+- 오래 깨어있을수록 Non-REM 욕구 증가
+- 잠을 자면서 항상성이 충족될수록 Non-REM 비율 감소
+- 수면 전반부에 많이 나타남.
+ REM
+- Non-REM 욕구가 줄어들면서 상대적으로 증가
+- 수면 후반부로 갈수록 많아짐.
+- 일주기 리듬(circadian rhythm)의 마커로도 활용됨.
+cf) 배고플 때 많이 먹다가 배부르면 덜 먹게 되는 것처럼, non-REM 욕구가 채워지면 REM이 나타남.
+(1) Sleep Ontology : 나이에 따른 수면시간의 변화
+- 태어났을 때 적정 수면시간은 16시간 (=24시간 중 2/3; REM 수면이 50%)
+- 노인의 적정 수면시간은 약 6시간 (REM 수면이 25% 이내)
+⇒ 즉, 나이가 들수록 수면시간과 렘 수면시간이 전체 수면시간 대비 차지하는 비율이 줄어든다.
+26pf) 신생아 16h, 초등학교 전후 10h, 중고등학교 8~9h, 성인 7~7.5h, 노인 6h 언급하셨습니다.
+- 정상 수면이라는 것은 보통 19~30세 수면시간을 기준으로 한다.
+어린이~청소년기: 성인보다는 조금 더 자야 한다.
+- 수면시간의 정상 기준은 나이에 따라 다르며, 이는 불면증 치료에서 중요한 개념이다.
+26pf) 나이가 들수록 수면시간은 줄어들지만, 누워 있는 시간은 오히려 늘어나면서 수면의 질이 떨어지고, stroke 위험성이 높아진다.
+(2) Sleep fragmentation in the elderly : 노인에서 수면의 쪼개짐
+- 그래프의 검은 띠는 렘 수면, 렘 수면보다 윗 부분은 깨는 것.
+어린아이에서는 가장 아래까지 내려가 있는 깊은 수면이 많은 반면, 노인에서는 거의 찾기 어렵다.
+나이가 많을수록 Awake(각성)가 많고, Deep sleep이 줄어든다.
+= 수면 분절이 많아진다. (계단 모양이 많이 관찰된다)
+= 수면의 질이 떨어진다.
+◀ hypnogram: 전체 수면 구조를 시각화한 그래프
+(3) NREM vs. REM Sleep 그림-26Pま
++: wake, -: sleep
+26pf) 올해는 2) non-REM와 3) REM만 판서로 설명하셨습니다.
+신체는 모두 자고 있는 상태
+ NREM sleep
+- 생리학적(뇌) 활동 감소, metabolic rate 감소
+- eye movement가 없는 것은 아니다.
+- 1) & 2): 머리가 잠이 든 것, 몸은 플러스든 마이너스든 잠을 자는 것(=NREM)
+ REM(rapid eye movement) sleep = paradoxical sleep
+- 꿈을 꾸는 시기
+- 생리학적(뇌) 활동 증가, metabolic rate 증가; muscle atonia(무긴장증) 22Pま
+- 3): 몸은 자지만 머리는 깨어있는 상태(=REM)
+4) 깨어있음
+(4) Physiological Changes During NREM and REM sleep
+26pf) REM 수면 세부 특징을 설명하셨습니다.
+Brain activity : 전반적으로 증가
+- 전두엽 기능 차단 + 내부 회로 활성화( → 내부에 저장된 정보들이 다시 활성화) = 꿈
+Heart rate : 교감신경계 활성에 따라 증가
+Blood pressure : 교감신경계 활성에 따라 증가
+Sympathetic nerve activity : Mentally activity가 증가 → 교감신경계 activity 증가
+- 교감신경 활성화로 HR, BP 불안정하게 증가
+Muscle tone : absent
+- 정상: 근긴장 소실(muscle atonia) → 몸이 움직이지 않음.
+- REM sleep behavior disorder: atonia가 소실되어 꿈 내용대로 몸이 움직이는 병
+26검) 몽유병과는 다릅니다. 몽유병은 꿈을 꾸지 않는 NREM상태에서 몸이 움직이는 상태입니다. 뒤쪽에 설명 있습니다.
+Respiration : 불규칙
+Airway resistance : 수면 중에 호흡이 잘 안 된다 – muscle atonia 때문 22Pま
+Body temperature : REM 수면 상태에서는 변온. 체온이 바뀜.
+Sexual arousal : 수면 중에 발기. Impotence(발기부전) 원인평가로 NPT 측정.
+(성기능 장애가 심리적 요인인지, 기질적 요인인지 구분)
+- REM 수면 중 생리적으로 발생
+- 과거에는 심리적 원인 감별에 사용되었으나, 최근에는 구분하지 않음.
+3. 수면-각성의 조절 (Sleep-wake Regulation) 잠이 어떻게 오는가 26Pま
+- 수면-각성의 조절은 수면항상성(Sleep homeostasis)과 일주기성에 의해 이루어진다.
+- 위 그림의 맨 윗부분에 있는 것이 수면압(sleep load)25ま으로, 깨어있는 시간동안 수면압이 증가하다가 잠에 드는 순간부터 감소한다. 즉, 자기 직전에 가장 높고, 잠에서 깬 직후에 가장 낮다.
+ex) 이틀 밤샌 아이, 하루 밤샌 아이 중에 수면압이 높은 것은 전자다.
+- 일주기성은 생체시계가 조절한다. 일주기성 신호가 오면 잠이 오는데, 이 신호는 일반적으로 새벽 4시가 가장 세다
+.26검) 익숙한 하루 일과에 빗대어, 우리 몸이 수면에 적합한 상태로 주기적인 변화를 겪는 현상이
+일주기임을 설명하셨습니다. 이에 더해 빛에 의한 영향도 12p.에 설명 있습니다.
+- 수면 중 수면압이 감소함에 따라 잠이 깰 수 있지만, 일주기성 신호에 의해 각성신호가 낮게 유지되고 있으므로 수면이 유지된다.
+- 밤에 잠이 드는 것은 수면항상성에 의한 것이고, 수면이 유지되는 것은 일주기성에 의한다.
+수면 교란: 생체시계와 사회가 요구하는 적절한 수면시각이 일치하지 않는 경우 ex) 시차, 교대근무
+→ 잠들기 어렵고, 수면 유지도 어렵다.
+(1) 수면 항상성 : ARAS & VLPO 22ま GABA만 외우면 된다!
+<각성 wake>
+ARAS(Ascending reticular activating system, 상향그물활성계) 두 가지 track이 있다
+┌ LDT(laterodorsal tegmental) → Thalamus Dopamine이 이 과정에 관여
+└ LDT(laterodorsal tegmental) → BF(basal forebrain) → Cerebral cortex
+LDT는 pons에 위치한다
+- Ach, Dopamine, NE, 5HT : 각성작용
+- Histamine : 감기약, 상추(anti-histamine) 먹으면 졸림. 반대로 Histamine은 각성작용
+<수면 sleep>
+VLPO((Ventrolateral Preoptic area) 22ま26Pま
+- GABA 22ま23, 26Pま
+: 이것만 수면작용, 나머지(Ach, histamine, dopamine 등등)는 모두 각성 작용이다.
+- GABAergic VLPO and MnPO: ARAS가 활성화되면 깨어있게 되고,
+VLPO(preoptic area)의 GABAergic neuron이 ARAS를 억제하면 잠이 오게 된다.
+- ↑NREM sleep, while ↓wakefulness 수면 시엔 활성↑ 깨어있을 땐 활성↓
+반대로 VLPO는 시상 아래에 위치하며, GABA와 galanin을 분비해 ARAS에서 각성유도 물질을 분비했던 청반, 솔기핵, 뇌교 피개(뇌교 피개의 경우 NREM에서 REM으로 전환될 때 다시 활성화됩니다)를 억제합니다.
+(2) 수면 항상성 : Adenosine & Orexin 25ま
+Adenosine(피로물질)은 신호를 보내 수면을 유발(VLPO를 활성화)하고 Caffeine은 이것을 억제해 잠을 쫓는다. 잠을 자지 않을수록 adenosine은 축적된다.
+Orexin(식욕·각성 증가시키는 물질)은 각성을 유발한다. arousal neuron을 활성화하거나 VLPO를 억제한다
+(3) 일주기성 : SCN(suprachiasmatic nu.) & Melatonin 22ま. 26Pま
+항상성은 duration 개념, 일주기성은 timing 개념
+자이게버(시간(Zeit)을 주는 자(Geber)): 일주기성을 갖게 하는 외부 자극; 빛, 체온, 음식 등
+빛이 가장 강력하다.
+수면은 외부자극 차단, 뇌파 개념, metabolic rate 관점 등 여러 관점에서 정의할 수 있다.
+26pf) 일주기성은 빛에 의해 조절되고, 우리 몸의 생체시계인 SCN에서 감지된다.
+: 빛 입력 → 눈 → 시신경 tr. → SCN → pineal gland → melatonin 분비 조절
+빛 자극을 받으면(낮) 시상하부의 SCN이 이를 감지하여, 교감신경을 통해 pineal gland로 가서 melatonin 분비를 억제한다. 반대로, 빛이 차단되면(밤) pineal gland에서 melatonin이 분비된다.
+melatonin은 metabolic rate를 낮춰 잠이 오게 된다.
+melatonin은 새벽 4시경 가장 많이 분비되고, 따라서 체온은 그때 제일 낮다.
+체온은 약 34-35도로 1-2도 가량 떨어지는데, 그 차이가 대사량을 낮추게 한다.
+25, 26pま) 23ま) 수업시간에 직접 풀어주셨습니다.
+문제) sleep promoting effect? 3.5.6
+①ACH ②NE ③GABA ④OREXIN ⑤Adenosine ⑥Galanin
+26pf) 강의 중 여러 페이지를 오가며 설명하셔서 내용이 일부 혼재되어 있었기에, 이를 정리하기 위해
+별도 페이지를 추가하였습니다. 복습 시 참고용으로 활용하시길 바랍니다.
+추가로 본 페이지의 내용은 모두 교수님의 첨언을 바탕으로 작성하였으나, 가독성을 높이기 위해
+검정 글씨로 표시하였습니다. 참고 부탁드립니다.
+1. 잠이 오는 2가지 생리적 원인
+(1) 수면 항상성(sleep homeostasis) = 수면압(sleep pressure) = 수면욕(sleep drive)
+ 원리: 깨어있는 시간이 길수록 수면 욕구가 축적됨.
+ 수면압이 가장 높은 시점은 잠들기 직전으로, 잠을 자면서 수면 압력이 점차 해소됨.
+ 핵심 물질: adenosine 25ま
+- 깨어있는 동안 지속적으로 축적되는 피로 물질
+- 아데노신 증가 → VLPO 자극 → 수면 유도
+- 카페인: 아데노신 수용체를 차단 → 수면 압력 억제 → 각성 유지
+(2) 일주기 리듬(circadian rhythm)
+ 원리: 빛(환경)에 의해 최적화된 생체 스케줄
+ 각성 신호의 일주기성: 낮에 최고, 새벽 4시경 최저
+ 수면 신호의 일주기성: 각성과 반대 → 새벽 4시경 최대
+ 일주기 리듬의 매커니즘: 빛 O → SCN → pineal gland에서 melatonin 분비 억제
+빛 X → SCN → pineal gland에서 melatonin 분비(새벽 4시 최대)
+26pf) 이걸 주관식으로 내지는 않겠지만, 알아둘 필요가 있다고 언급하셨습니다.
+2. 수면-각성 스위치 시스템 – 수면 항상성 관련 26Pま
+thalamus 아래 brainstem에 wake / sleep / wake&REM 스위치가 존재한다.
+ wake(3): LC(locus coeruleus, 청색반) > NE
+RN(raphe nucleus, 솔기핵) > 5-HT(세로토닌)
+TMN(tuberomammillary nucleus, 결절유두핵) > histamine
+- 이 스위치들을 켜는 물질은 orexin으로, orexin이 부족하면 기면병(nacrolepsy)이 나타난다.
+- 도파민도 각성에 관여하나, 주된 3개는 NE, 5-HT, histamine이다.
+ sleep(1): VLPO > GABA / galanin
+- 수면제, 알코올은 GABA 수용체에 작용하여 VLPO 효과를 증폭시켜 수면을 유도한다.
+ wake&REM: LDT/PPT > ACh
+- ACh은 각성 시에도 분비되나, 수면 중에는 REM 전환 역할을 한다.
+- 알츠하이머 치료제로서 AChE inhibitor 복용 시, 꿈이 증가하는 현상이 나타났다.
+3. 수면 유도 전체 흐름 요약 26Pま
+ 깨어있는 시간 증가 → 피로감(현상학적) = adenosine 축적(생리적)
+→ 수면 스위치(VLPO) 자극 → GABA / Galanin 분비
+ 충분히 잠을 잠 (수면 항상성 충족) → orexin 분비
+→ 각성 스위치(LC/Raphe/TMN) 자극 → NE/5-HT/histamine 분비
+Ⅱ. 수면장애 SLEEP-WAKE DISORDERS
+- Insomnia
+------------------------------------------------ (본 ) -------------------------------------------
+- Sleep Breathing Disorder
+- PLMS/RLS
+- Narcolepy
+- Circadian Sleep-Wake Disorders
+- Parasomnia
+Insomnia Disorder
+25p) Descriptive Basis: 정신 질환은 피 검사나 엑스레이처럼 눈에 보이는 명확한 병리(pathology)가 없는 경우가 많다. 그래서 환자가 호소하는 증상을 잘 관찰하고 기술(describe)한 것을 바탕으로 진단 내린다.
+- DSM(Diagnostic and Statistical Manual of Mental Disorder): 후향적 접근. 겉으로 드러난 증상 통계를 바탕으로 ‘이런 증상들이 모여 있으면 이 병이라고 하자’라고 거꾸로 정의해 들어가는 방식. 통계편람.
+- sleep disturbance(수면장애/수면 문제)는 진단명이라기보다 수면과 관련된 불편을 포괄하는 표현이다.
+- sleep disorder: 진단명 / dyssomnia: 방해의 개념
+- 불면증(insomnia): 과다수면(hypersomnia)의 반대개념. Poor sleep quality를 의미하는 건 아니다.
+- 실제 수면의 어떤 질 자체가 좋으냐 안 좋으냐랑 내가 만족하느냐 안 하느냐에는 차이가 있다.
+25검) 만족을 못하는 것이 insomnia = 자고싶은데 못잔다
+ex1) 10시간 자고 싶은데 8시간 잤다 = insomnia / 그렇지만 8시간은 충분한 quality를 제공한다.
+ex2) 6시간 자고 싶은데 8시간 잤다 = hypersomnia
+insomnia가 수면품질이 나쁜 것과 동일한 것은 아니다. 수면품질이 나쁘지 않아도 불면증이 될 수 있다. 하지만 경향적으로 수면품질이 나쁠수 있다고 이해해야한다.
+(0) Sleep Onset 수면 개시 시간
+ 불을 끄고 잠드는 데 걸리는 시간: 정상 약 20분
+ 20분이 넘으면 불면증 증상으로 간주
+ 수면 습관의 규칙성이 매우 중요함.
+- 취침 시간이 들쑥날쑥하면 불면증 유발
+- 10~15분은 크게 문제 없으나, 30분 이상 차이 나면 문제.
+(1) Insomnia Subtypes 22ま 단독보다는 여러 가지 subtype이 겹쳐있을 수 있다
+1) Difficulty Initiating Sleep (DIS) 입면불면증 = Sleep-Onset insomnia
+- 잠에 들기 어렵다.
+- 잠에 들기까지 시간이 오래 걸린다.
+→ 주로 조건화된 불면증
+2) Difficulty Maintaining Sleep (DMS) 유지불면증 = Sleep-Maintenance Insomnia
+- 잠을 자긴 하지만 중간에 자주 깼다 다시 잠.
+→ 실제 원인이 있는 불면증
+3) Early Morning Awakening (EMA) 조기각성 = Sleep-Offset Insomnia
+- 잠을 자긴 하지만 일찍 깬다 (깼다가 못 잔다)
+→ 실제 원인이 있는 불면증
++) Non-Restorative Sleep (NRS) – 26pf) 현재는 진단기준에서 제외됨.
+- 잠을 잤는데도 회복이 안 되고, 머리가 멍함.
+(2) DSM 5 : Insomnia Disorder 22ま
+Insomnia DSM-5 진단 기준 : 일주일 3회, 3개월 이상 22, 23ま 26Pま
+cf) 3.3법칙: 3주를 하면 바뀌고 3개월 하면 내 것이 된다 - 3개월 이상이면 만성화가 되었다.
+▲ 교수님 수업용 강의안에만 있던 페이지입니다.
+26pf) 왜 7회/주는 없는가?
+- 수면 항상성에 의해 수면 압력이 너무 높아지면 하루 정도는 푹 자게 됨.
+즉, 매일 불면이 지속되는 경우는 드물기 때문에 주 3회를 기준으로 함.
+26pf) 왜 3개월인가?
+- 단순히 오래되었다는 의미가 아님.
+- 원인(스트레스, 환경)이 사라져도 불면증이 독립적으로 지속되는 시점 = 만성화의 기준
+원인 제거만으로는 해결되지 않고, 별도의 치료가 필요함.
+26pf) 과거 vs. 현재 진단 기준 변화
+과거: 우울증 같은 기저 질환이 있으면 불면장애 진단 불가 (원인이 설명되므로)
+현재(DSM-5): 다른 질환이 있더라도 불면 증상이 충분히 설명되지 않으면 불면장애 진단 가능
+→ 불면증이 독립적인 질환으로 인정됨.
+(3) Etiology: Insomnia의 원인
+신체 질환·약물, 심리적 문제, 환경·생활 습관이 원인일 때: 검사 필요 X
+Primary Insomnia는 원인을 특정할 수 없을 때를 말한다.
+26pf)
+과거: 원인의 유무로 불면증을 secondary / primary insomnia로 구분
+현재: 불면증은 원인이 해결되어도 독립적으로 만성화된다는 것이 밝혀져 primary 개념이 사라짐.
+DSM-5에서는 원인과 무관하게 insomnia disorder 하나로 통합하여 진단하게 됨.
+23Pま “다른 원인들 보다는 (우울장애도 나올 수 있지만) 이런 것들이 나올 가능성이 높죠”
+26pf) 만성기에 돌입하기 전, 개선 가능한 원인을 찾아 제거하는 것이 치료의 첫 단계
+불면증이 왜 어떤 사람에게는 생기고, 어떤 사람에게는 생기지 않는가를 설명하는 모형
+- Predisposing factor(소인적 요인) : 환자의 기저 ex) 예민하고 불안한 사람
+- Precipitating factor(유발 요인) : 촉발 요인
+- Perpetuating factor(지속/영속 요인) : 계속 수면이 안 좋아지게 만드는 요인
+26, 25pま) Perpetuating factor가 어떤 불면증을 만성화시킨다는 것이 제일 중요하다.
+: 연속적인 것이 가미가 돼버리면 원인이 제거됐다 하더라도 불면증이 계속 나타난다.
+- 굉장히 오래된 가설. 예전에는 이러한 요인들로 불면증을 설명했다 정도로만 이해하시면 됩니다
+소인적 요인과 유발 요인으로 인해 잠자리에서 긴장감 증가로 잠드는 데 실패한 경험이 많아지면 점차 잠자리에서 잠들지 못하는 습관이 생긴다. 이것은 Sleep – Onset insomnia를 일으키게 되고 나중에는 촉발 요인이 없어져도 잠에 들지 못하게 된다.
+#CASE 이러한 case를 보고 위 오른쪽 그림처럼 정리를 할 수 있어야 합니다.
+M/46/기술직/장남
+평소 예민한 성격으로 작은 소음에도 쉽게 잠에서 깸
+아버지가 뇌졸중으로 쓰러진 후, 불면증 발생.
+- 잦은 수면 중 각성(DMS)과 재 입면 곤란(EMA)을 주로 호소
+- 기상 시 비회복감과 함께 주간에 피로감
+- 잠자리 취침 시 각성 증가(DIS)
+자는 것에 대한 고통 증가
+- 다음날 업무에 대한 걱정과 함께 잠자는 것에 집착
+- 잠이 안 오거나 주말에는 인터넷 게임에 몰두
+- OTC 약물이나 음주사용 빈도 증가
+23ま) perpetuating factor:걱정과 함께 잠자는 것에 집착, 인터넷 게임, OTC 약물이나 음주사용
+26pf) 이 perpetuating factor가 chronic insomnia를 유도한다는 것이 중요
+- 처음에는 아버지의 뇌졸중이라는 stress로 인한 불면증일 수 있으나, 이런 perpetuating factor로 인해 아버지가 회복되었다고 하더라도 chronic insomnia로 남을 수 있는 것임.
+1P, 2P는 본인 탓이 아닐 수 있음.
+3P가 만성화를 일으키는 핵심 → 치료 타겟
+#Insomnia related to Drugs 불면증을 유발하는 약들
+26pf) 각성을 유발하는 약물; 언급하신 내용입니다.
+세로토닌 관련 약물: SSRI 등 항우울제
+도파민 관련 약물
+노르에피네프린 관련 약물: 심장 관련 약물, 베타차단제
+히스타민 관련 약물
+각성제
+호흡기/심장 계열 약물
+25초) 뇌신경에 영향을 미치는 약, 즉 BBB를 통과해서 부작용을 일으키는 약
+: β-blockers, Calcium blockers, α-Methyldopa, bronchodilators 언급하셨습니다.
+(4) Assessment
+Circumstances Surrounding Onset
+- Age of onset
+- Precipitating event(s)
+- Sudden or gradual onset
+- Duration
+Daytime Consequences
+- Fatigue
+- Sleepiness
+- Napping
+- Cognition, performance, and mood
+Assessment Tools
+- Sleep diary (치료 효과 추적에 활용)
+- PSG(수면다원검사) or actigraphy : routine recommend(-)
+위 case와 같은 primary insomnia 환자는 PSG를 할 필요가 없다 – 다른 sleep disorder가 존재할 가능성이 있을 때 시행
+불면증은 객관적으로 수면시간을 측정하는 것보다 환자가 주관적으로 느끼는 것이 더 중요하다.
+ex) 환자들이 사실 잠을 잘 자는데, 수면 이후에 물어보면 한숨도 못 잤다고 호소한다.
+(5) Treatment 22, 25ま
+25p) 3P 모델을 알아야 하는 이유: 단순히 진단하기 위해서가 아니라, 어디를 고쳐야 치료가 되는지 알기 위해서. Maladaptive behaviors의 교정이 중요하다.
+1) 인지행동치료 –.22, 26Pま22ま 약물치료보다 선행되어야 한다.
+26pf) 약물보다 우선시되는 이유
+- 수면제를 복용하면 수면 항상성이 줄어듦,
+> 자연스러운 수면 압력 없이 억지로 재우는 것 = 배부른 상태에서 억지로 먹이는 것과 같음.
+> 오히려 자연 수면 능력 저하, 악순환 유발
+- 불면증 환자들의 perpetuating factor를 교정해줌으로써 만성화를 막는다
+26pf) 아래 수면위생의 3번째 박스-수면습관 요인 관련 문제가 출제되었습니다.
+사진 내용도 한 번 정도 읽어보시길 추천드립니다. 25ま
+25검) 위 내용과 같이 봐주세요. 전부 다 읽으셨습니다.
+환경적 요인 – 청각, 시각, 촉각, 후각과 같은 감각과 연관됨. 사람마다 지각 능력이 달라 수면 시 개인차가 발생할 수 있음. 이것을 단순히 한 개인의 예민함으로 생각해서는 안 됨.
+1-2) 낮에 햇빛을 쪼여야 하는 이유 (중요한 건 아니고 상식적으로 알아두라고 하심)
+빛 = 일주기
+아침빛 – 리듬을 앞으로
+주간빛
+야간빛 – 리듬을 뒤로
+주간빛에 많이 노출되면 저녁빛에 대한 개인의 민감도가 떨어져 밤에 분비되어야 하는 melatonin이 증가해 수면의 질이 증가할 수 있다.
+2. 행동 요인
+2-4) 과격한 운동을 하게 되면 체온이 증가해 멜라토닌 분비에 방해가 된다.
+3. 수면 습관 요인 (수면위생과 더불어 가장 중요!)
+이 중 가장 중요한 것은 규칙적인 시간을 지키는 것이다.
+취침 시간 결정
+- ‘이 사람 6시간이 필요하다 → 6시에 일어난다면? → 12시에 자야 한다.’
+- 환자의 실제 필요 수면시간을 파악한 뒤, 고정된 기상 시간에서 역산하여 취침 시간을 정한다.
+- 주의점: 9시, 10시에 자려고 하면 안 된다.
+- 불면증 환자는 수면 효율이 떨어져 있으므로, 침대에 누워 있는 시간을 줄여서(압축해서) 잠을 깊게 자도록 유도해야 한다. sleep의 항상성 때문에 불면증 환자들은 낮에 깨어있기 위해 노력을 해야 한다.
+25pま) 수면 습관, 수면위생 이게 가장 중요하다.
+1. 매일 같은 시간에 일어나라. 22Pま
+2. 침대에 누워 있는 시간을 수면장애 전의 수준으로 제한하라. 22Pま
+3. 중추신경계 작용 약물(카페인, 니코틴, 알코올, 흥분제)을 중단하라.
+4. 낮잠을 피하라.
+(수면 일지에서 낮잠이 야간 수면을 좀 더 유도하는 것으로 나타나는 경우는 제외)
+5. 하루의 이른 시간에 점차적인 격렬한 운동 프로그램으로 신체를 단련시켜라.
+6. 초저녁 흥분을 피하라. 텔레비전 대신 라디오나 편안한 독서로 바꿔라.
+7. 잠자리에 들기 전에 체온을 올릴 수 있도록 매우 뜨겁게 20분 정도 목욕하라.
+8. 매일 일정한 시간에 먹고, 잠자기 전에 많은 음식을 먹는 것은 피하라.
+9. 점차적인 근이완 또는 명상과 같은 초저녁 이완 요법을 실시하라.
+10. 편안한 수면 상태를 유지하라.
+ 수면위생 교육(sleep hygiene): 건강하지 않은 수면 습관을 올바른 방법으로 교정하는 것
+수면위생은 일반적인 지침으로, 개인화된 치료 지침은 아님. (≒ 템플스테이)
+- 수면 구조를 안정화시키는 것. 각성 시간을 정하는 것만으로도 50%는 치료됨.
+크게 3가지 영역으로 구분
+1) 환경적 요인: 소음, 빛, 온도 등 수면 환경 개선
+2) 행동학적 요인: 카페인, 알코올, 운동 시간 조절 등
+3) 수면 습관 요인: 규칙적인 수면 – 기상 시간 유지 등
+① 수면 제한 (sleep restriction) : 필요한 시간만 자게끔 ★가장 중요
+불면증 환자는 잠을 못 자니까 더 오래 누워 있으려는 경향
+오히려 수면시간을 줄이는 것이 핵심 전략 – 나이별 적정 수면 시간을 아는 것이 중요함.
+ex) 적정 수면 7시간인 환자 → 5~6시간으로 제한
+수면이 조각조각 분산되어 있던 것을 압축시켜 깊고 연속적인 수면을 유도함.
+환자는 힘들어하지만, 효과적인 전략
+② 자극 조절 (stimulus control) : 수면 장소에서 잠 이외의 다른 자극들(밥, 영화)을 제거해주는 것
+원리: 잠자리 = 잠만 자는 공간으로 조건화
+문제: 현재 잠자리에서 유튜브, 과자, 게임 등 다양한 활동 → 잠자리가 각성 공간으로 학습됨.
+잠자리에서 각성한 시간이 길수록, 학습 효과가 증가함.
+방법: 잠자리에 들어서 20분이 지나도 잠이 오지 않으면 침대 밖으로 나옴.
+침대 밖에서 기다리다가 잠이 올 때 다시 들어감.
+잠이 오는 타이밍과 침대를 페어링하도록 함.
+또 잠이 오지 않으면 다시 나오기를 반복
+20분은 시계 없이도 머릿속으로 감지할 수 있음.
+③ 인지 치료 (cognitive therapy) : 환자의 강박적인 생각(잠을 자야 한다)을 바꿔주는 것
+④ 이완 훈련 (relaxation training) : 환자의 긴장도(예민)를 낮춰주는 것
+2) 약물치료
+① 처방 의약품(approval)
+- 대규모 임상시험을 통해 불면증으로 정식 승인된 약물
+- 독세핀(Doxepin): 원래 TCA 항우울제 → 최근 불면증으로 승인
+② 오프라벨(off-label)
+- 약은 처방 가능하나, 불면증 적응증으로 승인되지 않은 약물
+- 효과가 없는 것이 아니라 임상시험을 통한 공식 승인이 없을 뿐임.
+- 임상에서는 오히려 더 많이 사용되기도 함.
+- 트라조돈(Trazodone): 항우울제이지만, 항히스타민 작용 + 깊은 수면 유도 효과
+실제 임상에서 수면제보다 더 많이 처방됨.
+③ OTC(일반의약품/약국 구매)
+- 대부분 항히스타민 계열
+- 멜라토닌 보충제: 해외에서 식품으로 분류되어 함량이 표시와 다를 수 있음.
+잘못 복용하면 일주기 리듬 교란 가능
+cf) 항우울제와 수면의 관계
+트라조돈(trazodone), 멀타자핀(mirtazapine) 등: 깊은 수면 유도, 수면의 질 향상
+SSRI, SNRI 등: 수면 방해 효과 있음.
+25초) 언급하신 약물
+- benzodiazepine계 약물
+- anxiolytics
+- 소량의 항우울제(trazodone, mirtazapine)
+- 항히스타민제
+벤조 계열은 잠을 들게끔 하는 효과는 크다. (입면 유도)
+하지만 깊은 수면으로 가는 수면량은 줄어버리고
+리바운드(반동) 현상으로, 약으로 ‘억지로 눌러둔’ 각성/불면이 약을 줄이거나 끊을 때 더 강하게 튀어 오를 수 있다. 한 달 지나면 효과가 없어져 오히려 베타파가 확 증가한다.
+benzodizepine계 약물보다는 항우울제를 더 많이 쓴다.
+항우울제가 Slow wave sleep, 즉, Deep sleep을 증가시키기 때문이다.
+기출문제
+51
+깨어있는 시간이 길수록 증가하여 수면을 유도하는 생리적 압력을 무엇이라 하는가?
+답: 수면압
+25년 새로 추가하신 내용에서 탈마문제를 출제하셨습니다. 피마는 안달려있었지만 개인적으로 상당히 강조하신 부분이라고 생각한 부분이었습니다.
+해당 그림에서 윗부분(잠이 오게하는 부분)이 sleep load(수면압)입니다.
+저는 sleep load라고 답을 썼습니다.
+3. 수면각성의 조절 (Sleep-wake Regulation) 잠이 어떻게 오는가
+- 수면각성의 조절은 수면항상성(Sleep homeostasis)과 일주기성에 의해 이루어진다.
+- 위 그림의 맨 윗부분에 있는 것이 수면압으로, 깨어있는 시간동안 수면압이 증가하다가 잠에 드는 순간부터 감소한다. 즉, 자기 직전에 가장 높고, 잠에서 깬 직후에 가장 낮다.
+ex) 이틀 밤샌 아이, 하루 밤샌 아이 중에 수면압이 높은 것은 전자다.
+- 일주기성은 생체시계가 조절한다. 일주기성 신호가 오면 잠이 오는데, 이 신호는 일반적으로 새벽 4시가 가장 세다.
+- 수면 중 수면압이 감소함에 따라 잠이 깰 수 있지만, 일주기성 신호에 의해 각성신호가 낮게 유지되고 있으므로 수면이 유지된다.
+- 밤에 잠이 드는 것은 수면항상성에 의한 것이고, 수면이 유지되는 것은 일주기성에 의한다.
+수면 교란: 생체시계와 사회가 요구하는 적절한 수면시각이 일치하지 않는 경우 ex) 시차, 교대근무
+→ 잠들기 어렵고, 수면 유지도 어렵다.
+관련기출없음
+수면 촉진: GABA, Galanin, Adenosine
+수면 억제: Acetylcholine, NE, Orexin
+(1) 수면 항상성 : ARAS & VLPO 22ま GABA만 외우면 된다!
+ARAS(Ascending reticular activating system, 상향그물활성계) 두 가지 track이 있다
+┌ LDT(laterodorsal tegmental) → Thalamus Dopamine이 이 과정에 관여
+└ LDT(laterodorsal tegmental) → BF(basal forebrain) → Cerebral cortex
+LDT는 pons에 위치한다
+- Ach, Dopamine, NE, 5HT : 각성작용
+- Histamine : 감기약, 상추(anti-histamine) 먹으면 졸림. 반대로 Histamine은 각성작용
+VLPO(**VLPO(Ventrolateral Preoptic area) 22ま
+25p) hypothalamus에 있음. 그림에서 분홍색 동그라미로 표시된 곳
+- 스위치가 작동되면 GABA와 같은 억제성 신경전달물질을 분비하여 뇌를 깨어있게 만드는 '각성 센터' LDT/PPT LC/PB스위치를 꺼버림.
+(LDT/PPT는 Ach 분비시킴. LC/PB는 monoamine(세로토닌, 도파민, 히스타민) 분비시킴). 반대로 wake 상태에서는 orexin이 분비되어 LDT/PPT, LC/PB 같은 것들의 작동을 유도해 각성을 시킨다.
+- 누가 스위치를 눌러주느냐: 항상성(Homeostasis) , 즉 피곤한 상황에서 스위치가 눌린다. 피곤한 상황은 adenosine 이 쌓이는 상황이다.
+- GABA 22ま23Pま
+: 이것만 수면작용, 나머지(Ach, histamine, dopamine 등등)는 모두 각성 작용이다.
+- GABAergic VLPO and MnPO: ARAS가 활성화되면 깨어있게 되고,
+VLPO(preoptic area)의 GABAergic neuron이 ARAS를 억제하면 잠이 오게 된다
+- ↑NREM sleep, while ↓wakefulness 수면 시엔 활성↑ 깨어있을 땐 활성↓
+(2) 수면 항상성 : Adenosine & Orexin
+Adenosine(피로물질)은 신호를 보내 수면을 유발(VLPO를 활성화)하고 Caffeine은 이것을 억제해 잠을 쫓는다. 아데노신은 쌓인다
+Orexin(식욕·각성 증가시키는 물질) neuron은 각성을 유발한다. arousal neuron을 활성화시키거나 VLPO를 억제한다
+(3) 일주기성 : SCN & Melatonin 22ま
+- 항상성은 duration 개념, 일주기성은 timing 개념
+- 자이게버(시간(Zeit)을 주는 자(Geber)): 일주기성을 갖게 하는 외부자극. 빛, 체온, 음식 모두 가능. 빛이 가장 강력하다.
+- 일주기성은 빛에 의해 조절되고, 우리 몸의 생체 시계인 suprachiasmatic nucleus에서 감지된다.
+- 빛의 자극(Day time cue)을 받으면 빛 신호'를 시상하부의 SCN(시교차상핵)이 가장 먼저 감지. 교감신경통해 pineal gland로 가서 melatonin 분비를 억제한다. 빛차단되면 SCN biologival clock이 멈춘다. Pineal gland가 멜라토닌 분비 시작.
+- Melatonin은 metabolic rate를 낮춘다 → 잠이 오게 된다.
+- 수면은 외부자극차단, 뇌파개념, metabolic rate 관점 등 여러 가지 관점에서 정의할 수 있다.
+- 멜라토닌은 4am에 가장 높고, 따라서 체온은 그때 제일 낮다.
+- 체온은 약 34-5도로 1-2도 가량 떨어지는데 그 차이가 대사량을 낮추게 된다.
+25pま) 23ま)
+문제) sleep promoting effect? 3.5.6
+①ACH ②NE ③GABA ④OREXIN ⑤Adenosine ⑥Galanin
+25p) 이런 문제는 내가 별로 안 좋아해요. 그러다가 내버리면 이제 억울하겠지
+25p) 3P 모델을 알아야 하는 이유: 단순히 진단하기 위해서가 아니라, 어디를 고쳐야 치료가 되는지 알기 위해서. Maladaptive behaviors의 교정이 중요하다.
+1) 인지행동치료 –.22Pま22ま 약물치료보다 선행되어야한다.
+불면증 환자들의 perpetuating factor를 교정해줌으로써 만성화를 막는다
+perputating factor: 환자는 잠을 잘 수 있을 것이라 생각해서 하는 행동이지만 실제로는 잠을 못 자게 만드는 요인
+- 수면위생 교육 : 건강하지 않은 요인들을 찾아서 건강하게 만들어준다.
+수면 구조를 안정화시키는 것. 각성 시간을 정하는 것만으로도 50%는 치료됨
+- 자극 조절 (stimulus control) : 수면 장소에서 잠 이외의 다른 자극들(밥, 영화)을 제거해주는 것
+- 수면 제한 (sleep restriction) : 필요한 시간만 자게끔
+- 인지 치료 (cognitive therapy) : 환자의 강박적인 생각(잠을 자야한다)을 바꿔주는 것
+- 이완 훈련 (relaxation training) : 환자의 긴장도(예민)를 낮춰주는 것
+2) 약물치료
+- benzodiazepine계 약물
+- anxiolytics
+- 소량의 항우울제(trazodone, mirtazapine)
+- 항히스타민제
+1. 매일 같은 시간에 일어나라. 22Pま
+2. 침대에 누워 있는 시간을 수면장애 전의 수준으로 제한하라. 22Pま
+3. 중추신경계 작용 약물(카페인, 니코틴, 알코올, 흥분제)을 중단하라.
+4. 낮잠을 피하라.
+(수면 일지에서 낮잠이 야간 수면을 좀 더 유도하는 것으로 나타나는 경우는 제외)
+5. 하루의 이른 시간에 점차적인 격렬한 운동 프로그램으로 신체를 단련시켜라.
+6. 초저녁 흥분을 피하라. 텔레비전 대신 라디오나 편안한 독서로 바꿔라.
+7. 잠자리에 들기 전에 체온을 올릴 수 있도록 매우 뜨겁게 20분 정도 목욕하라.
+8. 매일 일정한 시간에 먹고, 잠자기 전에 많은 음식을 먹는 것은 피하라.
+9. 점차적인 근이완 또는 명상과 같은 초저녁 이완 요법을 실시하라.
+10. 편안한 수면상태를 유지하라.
+A. 수면위생 (25추가)
+25검) 위 내용과 같이 봐주세요. 전부 다 읽으셨습니다.
+환경적 요인 – 청각,시각,촉각,후각과 같은 감각과 연관됨. 사람마다 지각능력이 달라 수면시 개인차가 발생할 수 있음. 이것을 단순히 한 개인의 예민함으로 생각해서는 안됨.
+1-2) 낮에 햇빛을 쪼여야 하는 이유 (중요한 건 아니고 상식적으로 알아두라고 하심)
+빛 = 일주기
+아침빛 – 리듬을 앞으로
+주간빛
+야간빛 – 리듬을 뒤로
+주간빛에 많이 노출되면 저녁빛에 대한 개인의 민감도가 떨어져 밤에 분비되어야 하는 melatonin이 증가해 수면의 질이 증가 할 수 있다.
+2. 행동요인
+2-4) 과격한 운동을 하게되면 체온이 증가해 멜라토닌 분비에 방해가 된다.
+3. 수면습관 요인 (수면 위생과 더불어 가장 중요!)
+이중 가장 중요한 것은 규칙적인 시간을 지키는 것이다.
+취침 시간 결정
+- ‘이 사람 6시간이 필요하다 → 6시에 일어난다면? → 12시에 자야 한다’
+- 환자의 실제 필요 수면 시간을 파악한 뒤, 고정된 기상 시간에서 역산하여 취침 시간을 정한다.
+- 주의점: 9시, 10시에 자려고 하면 안 된다.
+- 불면증 환자는 수면 효율이 떨어져 있으므로, 침대에 누워 있는 시간을 줄여서(압축해서) 잠을 깊게 자도록 유도해야 한다. sleep의 항상성 때문에 불면증 환자들은 낮에 깨어있기 위해 노력을 해야 된다
+25pま) 수면 습관, 수면 위생 이게 가장 중요하다.
+1. 환자가 겪고 있는 인지오류를 적으시오(2가지)
+2. a 불면증을 유발하는 수면 습관을 적고(2가지)
+b 불면증에 효과적인 인지행동치료를 적으시오(2가지)
+23 ) 이번 내용만으로 풀기는 어렵습니다! 실망하지 마세요!
+답: 해설참조
+3. 수면각성의 조절 (Sleep-wake Regulation) 잠이 어떻게 오는가
+- 수면각성의 조절은 수면항상성(Sleep homeostasis)과 일주기성에 의해 이루어진다.
+- 위 그림의 맨 윗부분에 있는 것이 수면압으로, 깨어있는 시간동안 수면압이 증가하다가 잠에 드는 순간부터 감소한다. 즉, 자기 직전에 가장 높고, 잠에서 깬 직후에 가장 낮다.
+ex) 이틀 밤샌 아이, 하루 밤샌 아이 중에 수면압이 높은 것은 전자다.
+- 일주기성은 생체시계가 조절한다. 일주기성 신호가 오면 잠이 오는데, 이 신호는 일반적으로 새벽 4시가 가장 세다.
+- 수면 중 수면압이 감소함에 따라 잠이 깰 수 있지만, 일주기성 신호에 의해 각성신호가 낮게 유지되고 있으므로 수면이 유지된다.
+- 밤에 잠이 드는 것은 수면항상성에 의한 것이고, 수면이 유지되는 것은 일주기성에 의한다.
+수면 교란: 생체시계와 사회가 요구하는 적절한 수면시각이 일치하지 않는 경우 ex) 시차, 교대근무
+→ 잠들기 어렵고, 수면 유지도 어렵다.
+(1) 수면 항상성 : ARAS & VLPO 22ま GABA만 외우면 된다!
+ARAS(Ascending reticular activating system, 상향그물활성계) 두 가지 track이 있다
+┌ LDT(laterodorsal tegmental) → Thalamus Dopamine이 이 과정에 관여
+└ LDT(laterodorsal tegmental) → BF(basal forebrain) → Cerebral cortex
+LDT는 pons에 위치한다
+- Ach, Dopamine, NE, 5HT : 각성작용
+- Histamine : 감기약, 상추(anti-histamine) 먹으면 졸림. 반대로 Histamine은 각성작용
+VLPO(preoptic area) 22ま
+- GABA 22ま23Pま
+: 이것만 수면작용, 나머지(Ach, histamine, dopamine 등등)는 모두 각성 작용이다.
+- GABAergic VLPO and MnPO: ARAS가 활성화되면 깨어있게 되고,
+VLPO(preoptic area)의 GABAergic neuron이 ARAS를 억제하면 잠이 오게 된다
+- ↑NREM sleep, while ↓wakefulness 수면 시엔 활성↑ 깨어있을 땐 활성↓
+- Lesions to the VLPO in cats dramatically reduce sleep VLPO 손상된 고양이들은 잠을 못 잠
+(2) 수면 항상성 : Adenosine & Orexin
+Adenosine(피로물질)은 신호를 보내 수면을 유발(VLPO를 활성화)하고 Caffeine은 이것을 억제해 잠을 쫓는다.
+Orexin(식욕·각성 증가시키는 물질) neuron은 각성을 유발한다. arousal neuron을 활성화시키거나 VLPO를 억제한다
+(3) 일주기성 : SCN & Melatonin 22ま
+- 우리 생활의 대부분은 일주기성(24시간)에 의해 지배된다 → 대부분 사람들의 생활패턴이 비슷
+- 일주기성은 빛에 의해 조절되고, 우리 몸의 생체 시계인 Suprachiasmatic nucleus에서 감지된다.
+- 빛의 자극(Day time cue)을 받으면
+SCN(suprachiasmatic nucleus)가 pineal gland에서의 melatonin 분비를 억제한다
+반대로 빛의 자극이 없으면 melatonin 분비가 증가한다
+- Melatonin은 metabolic rate를 낮춘다 → 잠이 오게 된다.
+(체온이 떨어지는 것을 보고 알 수 있다.)
+멜라토닌은 4am에 가장 높고, 따라서 체온은 그때 제일 낮다.
+체온은 약 34-5도로 1-2도 가량 떨어지는데 그 차이가 대사량을 낮추게 된다.
+64
+시상하부에 있는 수면의 조절중추인 신경핵은? 여기서 분비되는 신경전달물질은?
+답: VLPO(preoptic area), GABAergic neuron
+DSM-5 진단 기준에 의해 수면장애를 진단하는 불면증의 주당 횟수와 기간은 각 3번이상 3개월입니다.
+교수님께서 3.3 법칙으로 설명하신 부분이고 2년연속기출된 내용이니 기억하세요.
+(1) DSM 5 : Insomnia Disorder 22ま
+Insomnia DSM-5 진단 기준 : 일주일 3회, 3개월 이상 22ま
+이전엔 1달에 한 번이 기준이었다가 DSM-5에서 위 기준으로 바뀌었다
+기간 자체가 크게 중요하진 않지만 알아는 두세요
+cf) 3.3법칙: 3주를 하면 바뀌고 3개월 하면 내 것이 된다 - 3개월 이상이면 만성화가 되었다.
+perpetuating factor는 지속요인, 즉, 계속 수면이 안 좋아지게 하는 요인으로 위의 case에서는 다음날 업무에 대한 걱정과 함께 잠자는 것에 집착, 잠이 안 오거나 주말에는 인터넷 게임에 몰두, OTC약물 사용빈도 증가가 있습니다.
+- Predisposing factor(소인적 요인) : 환자의 기저 ex) 예민하고 불안한 사람
+- Precipitating factor(유발 요인) : 촉발요인
+- Perpetuating factor(지속 요인) : 계속 수면이 안 좋아지게 만드는 요인
+소인적 요인과 유발 요인으로 인해 잠자리에서 긴장감 증가로 잠 드는 데 실패한 경험이 많아지면 점차 잠자리에서 잠들지 못하는 습관이 생긴다. 이것은 Sleep – Onset insomnia를 일으키게 되고 나중에는 촉발요인이 없어져도 잠에 들지 못하게 된다.
+#CASE 이러한 case를 보고 아래그림처럼 정리를 할 수 있어야한다고 하셨습니다
+M/46/기술직/장남
+평소 예민한 성격으로 작은 소음에도 쉽게 잠에서 깸
+아버지가 뇌졸중으로 쓰러진 후, 불면증 발생.
+- 잦은 수면 중 각성과 재 입면 곤란을 주로 호소
+- 기상 시 비회복감과 함께 주간에 피로감
+- 잠자리 취침 시 각성 증가
+자는 것에 대한 고통 증가
+- 다음날 업무에 대한 걱정과 함께 잠자는 것에 집착
+- 잠이 안 오거나 주말에는 인터넷 게임에 몰두
+- OTC 약물이나 음주사용 빈도 증가
+23년도에는 걱정과 함께 잠자는 것에 집착, 인터넷 게임, OTC 약물이나 음주사용 정도를 perpetuating factor로 볼 수 있다고 말씀하셨습니다. Q2
+.
+67
+임산부가 불면증 문제로 내원하였다. 환자는 불면증이 건강에 해가 되지 않을까, 일에 지장이 가지 않을까 걱정하였다. 검사 해본 결과 환자의 수면 패턴은 매우 불규칙하였다. 환자는 펑균적으로 오후 9시에 잠에 들어 오전 8시에 일어났다. 다음 물음에 답하시오.
+1. 환자가 겪고 있는 인지오류를 적으시오(2가지)
+2. a 불면증을 유발하는 수면 습관을 적고(2가지)
+b 불면증에 효과적인 인지행동치료를 적으시오(2가지)
+23 ) 이번 내용만으로 풀기는 어렵습니다! 실망하지 마세요!
+답: 해설참조
+06
+운수업에 종사 중인 50세 남성이 최근 심각한 주간졸음으로 병원에 왔다. 잠에는 쉽게 들지만 배뇨감으로 수면 유지에 어려움을 겪고 있다. 배우자에 따르면 코골이가 심하고 수면 중 숨멈춤이 자주 관찰된다고 한다. 체질량 지수는 30이고 고지혈증, 고혈압 약제를 복용 중이다. 검사는?
+① 활동기록기검사
+② 수면다원검사
+③ 수면잠복기반복검사
+④ 지질검사
+⑤ 멜라토닌리듬검사
+문제에 등장하는 남성은 주간졸음, 수면 유지에 어려움, 코골이가 심하며 수면 중 숨멈춤이 관찰되는 임상증상으로 보아 수면무호흡증이 의심되며, 체질량 지수 25 이상, 남자 등 수면무호흡증의 위험요인을 가지고 있습니다. 수면 무호흡증은 야간수면다원검사를 통해 진단해야합니다.
+김성재 교수님 3번
+2. Sleep Related Breathing Disorders (SRBD) 수면 무호흡증
+(1) 임상특징
+-상기도에서 혀가 기도를 막음 -> 산소 공급 x -> PCO2 증가 -> Brain stem 자극해서 깨어남.
+- 심혈관 질환: control 안되던 BP가 수면 무호흡증 개선으로 인해 control 되는 경우가 있다.
+- 환자들이 주로 호소하는 것은 불면증이 아니라 주간 졸음이다. 자꾸 깨니까(수면유지 장애)
+수면 양이 줄어들기 때문이다.
+#Sleep Apnea 영상
+수면 중에 무호흡증이 일어나는 과정에 대한 영상을 보여주셨습니다
+위 사진처럼 혀 근육이 중력에 의해 airway를 막으며 상기도의 압력이 높아집니다.
+코골이 수술을 하면, uvula를 잘라내는데 이것이 코고는 소리는 줄일 수 있어도 수면 무호흡증을 개선할 수는 없다고 하셨습니다.
+- 수면 무호흡증을 호소하는 환자가 찾아오면 비만도, 배 둘레, 목둘레, 입의 입구가 얼마나 막혔는지(Mallampati Score)를 확인해봐야한다.
+가수 임성훈(거북이)의 사망이 수면무호흡증과 관련이 있을 거라는 이야기를 하시고 넘어가셨습니다
+(3) Assessment : 위험요인
+남자 : >3~10배
+비만도 : BMI >25, 뱃살, 목둘레 뱃살이 많으면 음압이 걸려서 상기도가 잘 막힌다
+고령 근육의 탄력성이 감소
+해부학적 요인 구강 morphology
+뇌졸중, 치매, PD
+흡연, 술 술과 수면제는 GABA receptor를 자극하며 respiratory suppression 효과가 있다
+유전적 요인
+SRBD 환자들은 대부분 Class Ⅲ, Class Ⅳ에 해당한다
+10점 이상이면 주간졸음이 있다고 생각할 수 있다
+(4) Diagnosis : 야간수면다원검사
+야간수면다원검사를 통해 Apnea, Hypopnea를 확인한다고 간단히 설명하셨습니다
+그래프에 대한 구체적인 언급은 없었습니다
+오른쪽은 수면다원검사실 모습입니다
+이렇게 생겼다고 설명하시고 빠르게
+넘어갔습니다
+분홍색 음영 표시된 부분이 무호흡 구간이며, 여기서는 산소 포화도가 떨어진다고 설명하셨습니다.
+Apnea obstructive → Desaturation → Wake 순서
+이 내용은 CPX 수업에서 자세히 설명하셔서 관련 이론에 추가해두었습니다.
+김성재 교수님 3번
+5. Circadian Rhythm Sleep-Wake Disorders 일주기 리듬장애 22ま
+(1) Classification of CRSWD by ICSD-3
+Delayed Sleep-Wake Phase Disorder (DSWPD): 늦게 자고 늦게 일어난다.
+Advanced Sleep-Wake Phase Disorder (ASWPD): 일찍 자고 일찍 일어난다.
+Irregular Sleep-Wake Rhythm Disorder
+Non-24-Hour Sleep-Wake Rhythm Disorder
+Shift Work Disorder
+Jet Lag Disorder
+(2) Schematic diagram for CRSWD
+정상적인 수면시간(음영)보다 늦으면(Delayed sleep phase), 빠르면(Advanced sleep phase)
+아침에 깨기 어렵다는 것은 본인 의지로 기상하는 것이 힘들다는 것을 의미 → pathologic
+(3) Assessment 읽어보라고 하셨습니다.
+병력 (평일, 주말)
+아침형-저녁형 설문 이런 게 있다
+수면일기 (평일, 주말, 최소 7일)
+활동기록계 (actigraphy, 최소 7일)
+(왼쪽 그림)활동기록계를 통해서 (오른쪽 그림)결과가 나온다
+음영된 부분이 수면 시간으로 오전 3시에 자고 오후 12시가 넘어서야 일어나는 것으로 해석
+→ 지연성 수면 각성장애로 진단가능
+생리적 리듬 (멜라토닌, 심부체온)측정
+(4) 치료
+수면 위상 지연은 밤 9시를 낮으로 인식하고 있기 때문에 9시에 멜라토닌을 투여하고 아침에 빛을 주어 수면시각을 앞당긴다.
+수면 위상 전진은 너무 이른 시간을 밤으로 인식하고 있기 때문에 저녁 7시에 빛을 비춰 수면시각을 뒤로 미룬다.
+김성재 교수님 22번
+4. 일주기리듬장애
+-아침형 : 일찍 자고 일찍 깸
+wake maintenance zone이 앞당겨져 있는 만큼 wake up zone도 앞당겨진다 (EMA)
+-저녁형23pま : 늦게 자고 늦게 깸
+wake maintenance zone이 늦어지는 만큼 쉽게 잠들 수 없다 (DIS)
+Case: 17/M(고2) 청소년기에 다발; 고등학생-20대 남자
+(저녁형 점수가 점점 증가해 20대에 정점 찍고 다시 감소)
+C/C
+- 밤에 잠들기 어렵고 아침에 일어나기 힘들다
+(onset : 2 yr ago)
+P/I
+새벽 2시 이전에는 아무리 애를 써도 잠들기 어려웠고, 등교를 위해 부모가 깨워야 겨우 일어남
+주말에는 평소보다 더 늦게 자고 더 늦게 일어나는 양상을 보였으며, 다음날 오후 4시까지 수면상태가 지속된 적도 있었음
+임상특징
+가족력(+) : A군의 아버지 역시 고등학교 시절 비슷한 증상
+수업시간에 집중의 어려움으로 잦은 지적
+우울감; d/t 수면부족으로 인한 피로 누적, 일주기리듬장애로 인한 호르몬 변화 (코티솔 증가 등)
+CBT(Core Body Temperature)으로 rhythm 측정; 실제로는 잠들었을 때 34-35°C까지 감소
+판서 내용-고등학생(청소년) 시기에는 저녁형 경향이 높다,
+금,토빼고는 다음날 아침에 학교 가는 날
+20대 정상 수면시간 : 약 8시간; 환자의 평일 수면시간 : 약 4.5시간
+다음날 일정이 없는 경우 약 10시간 잠
+치료
+- 수면제로 치료 불가
+리듬을 제자리로 돌려놓는 치료가 필요
+∴ 광치료/멜라토닌 치료를 통해 제자리로
+광치료> 기상 시, 멜라토닌 치료 > 자기 전
+22P) 기면증 내용이 빠졌다고 이전 수업 강의안을 참고하라고 하셨습니다.
+3. 수면각성의 조절 (Sleep-wake Regulation) 잠이 어떻게 오는가
+- 수면각성의 조절은 수면항상성(Sleep homeostasis)와 일주기성에 의해 이루어진다.
+- 잠에서 깬 직후에는 수면압(Sleep pressure)이 가장 낮다.
+- 깨어있는 시간동안 수면압이 증가하다가 잠에 드는 순간부터 감소한다.
+- 일주기성을 조절하는 것은 생체시계다.
+- 수면 중 수면압이 감소함에 따라 잠이 깰 수 있지만, 각성신호가 낮게 유지되고 있으므로 수면이 유지된다.
+- 밤에 잠이 드는 것은 수면항상성에 의한 것이고, 수면이 유지되는 것은 일주기성에 의한다.
+(1) 수면 항상성 : ARAS & VLPO 외울 필요는 없다
+ARAS(Ascending reticular activating system, 상향그물활성계) 두 가지 track이 있다
+┌ LDT(laterodorsal tegmental) → Thalamus Dopamine이 이 과정에 관여
+└ LDT(laterodorsal tegmental) → BF(basal forebrain) → Cerebral cortex
+LDT는 pons에 위치한다
+- Ach, Dopamine, NE, 5HT : 각성작용
+- Histamine : 감기약(anti-histamine) 먹으면 졸림. 반대로 Histamine은 각성작용
+VLPO(preoptic area)
+- GABAergic VLPO and MnPO
+ARAS가 활성화되면 깨어있게 되고,
+VLPO(preoptic area)의 GABAergic neuron이 ARAS를 억제하면 잠이 오게 된다
+- ↑NREM sleep, while ↓wakefulness 수면 시엔 활성↑ 깨어있을 땐 활성↓
+- Lesions to the VLPO in cats dramatically reduce sleep VLPO 손상된 고양이들은 잠을 못 잠
+(2) 수면 항상성 : Adenosine & Orexin
+Caffeine(커피)은 VLPO를 활성화시키는 Adenosine(피로물질)을 억제한다.
+Orexin(식욕·각성 증가시키는 물질) neuron은 arousal neuron을 활성화시키거나 VLPO를 억제한다
+Orexin에서 “Orex-”는 Anorexia nervosa(신경성 식욕부진)에서 “orex”와 같은 뜻
+(3) 일주기성 : SCN & Melatonin
+- 우리 생활의 대부분은 일주기성(24시간)에 의해 지배된다 → 대부분 사람들의 생활패턴이 비슷
+- 일주기성은 빛(해와 달)에 의해 조절된다
+- 빛의 자극(Day time cue)을 받으면
+SCN(suprachiasmatic nucleus)가 pineal gland에서의 melatonin 분비를 억제한다
+반대로 빛의 자극이 없으면 melatonin 분비가 증가한다
+- Melatonin은 metabolic rate를 낮춘다 → 잠이 오게 된다
+이러한 일주기성과 생체시계에 대해선 다음 슬라이드의 영상을 보고 더 공부하라고 하셨습니다
+(4) 생체시계 과제에 필요한 동영상입니다. 각각 영상 길이는 다음과 같습니다.
+생체시계의 비밀 – 이경진 교수 (24분 19초)
+몸안의 자명종, 생체시계 (42분 01초)
+빛의 자극(Day time cue)을 받으면 SCN(suprachiasmatic nucleus)가 pineal gland에서의 melatonin 분비를 억제한다
+반대로 빛의 자극이 없으면 melatonin 분비가 증가한다
+(3) 일주기성 : SCN & Melatonin
+- 우리 생활의 대부분은 일주기성(24시간)에 의해 지배된다 → 대부분 사람들의 생활패턴이 비슷
+- 일주기성은 빛(해와 달)에 의해 조절된다
+- 빛의 자극(Day time cue)을 받으면
+SCN(suprachiasmatic nucleus)가 pineal gland에서의 melatonin 분비를 억제한다
+반대로 빛의 자극이 없으면 melatonin 분비가 증가한다
+- Melatonin은 metabolic rate를 낮춘다 → 잠이 오게 된다
+이러한 일주기성과 생체시계에 대해선 다음 슬라이드의 영상을 보고 더 공부하라고 하셨습니다
+(4) 생체시계 과제에 필요한 동영상입니다. 각각 영상 길이는 다음과 같습니다.
+생체시계의 비밀 – 이경진 교수 (24분 19초)
+몸안의 자명종, 생체시계 (42분 01초)
+Sleep-Onset insomnia(입면불면증), Sleep-Maintenance Insomnia(유지불면증), Sleep-Offset Insomnia(조기각성)이 있습니다.
+Insomnia Disorder
+(1) DSM 5 : Insomnia Disorder
+Insomnia DSM-5 진단 기준 : 일주일 3회, 3개월 이상
+이전엔 1달에 한 번이 기준이었다가 DSM-5에서 위 기준으로 바뀌었다
+기간 자체가 크게 중요하진 않지만 알아는 두세요
+(2) Insomnia Subtypes 여러 가지 subtype이 겹쳐있을 수 있다
+1) Sleep-Onset insomnia
+- 잠에 들기 어렵다
+- 잠에 들기까지 시간이 오래 걸린다
+2) Sleep-Maintenance Insomnia
+- 잠을 자긴 하지만 중간에 자주 깬다
+3) Sleep-Offset Insomnia
+- 잠을 자긴 하지만 일찍 깬다
+#Nonrestorative Sleep
+- Persistent sleepiness despite adequate sleep duration (Excluded from DSM-5)
+Sleep quality가 안 좋아지면 daytime에 영향을 끼치는데,
+예전엔 이 경우도 Insomnia에 포함되었으나 현재는 빠져있다
+Ⅰ. 수면-각성 장애
+1. 불면장애
+DSM-5
+Insomnia disorder
+3 nights per week
+at least 3 months
+Not due to
+physiological effects of substance
+Insomnia Subtypes 기본으로 알아둬야 할 insomnia subtype 4가지 22pま
+Difficulty in initiating sleep(DIS) : 입면불면증 잠 잘 때 어려움
+Difficulty in maintaining sleep(DMS) : 유지불면증
+중간에 깨긴 하지만 다시 잠드는 데 큰 어려움이 없음
+Early morning awakening(EMA) : 조기각성 중간에 깨면 다시 잠들기 어렵다
+Difficulty in restorative sleep(DRS) : 비회복감
+잠을 자도 피곤한 느낌으로, DSM-5에는 없지만 불면증으로 인한 증상 중 하나
+1. 환자가 겪고 있는 인지오류를 적으시오(2가지)
+2. a 불면증을 유발하는 수면 습관을 적고(2가지)
+b 불면증에 효과적인 인지행동치료를 적으시오(2가지)
+23 ) 이번 내용만으로 풀기는 어렵습니다! 실망하지 마세요!
+답: 해설참조
+복원된 해설보다 훨씬 긴 2단락의 글이었습니다. 최대한 기억을 더듬어 해설을 해봤습니다...
+1.환자가 겪고 있는 인지오류 (2가지)
+환자는 불면증으로 인해 건강에 해가 되지 않을까. 일에 지장이 가지 않을까 하는 인지오류를 가지고 있습니다.
+2.a 불면증을 유발하는 수면 습관(2가지)
+환자는 잠이 오지 않아도 자기 위해 일찍 잠자리에 누워있어 있습니다.
+주말과 같은 여유가 있는 날이면 규칙적인 각성시간을 지키지않고 지속적으로 잠을 청하려고 일어나지 않습니다.
+(대체적으로 수면위생이 지켜지고 있지않습니다.)
+b 불면증에 효과적인 인지행동치료를 적으시오(2가지)
+수면위생교육, 자극조절, 수면제한, 인지치료, 이완훈련 이 중 2가지를 작성하시면 됩니다.
+(3) Etiology : Insomnia의 원인
+신체 질환·약물, 심리적 문제, 환경·생활습관이 원인일 땐 검사 필요 X
+Primary Insomnia는 원인을 특정할 수 없을 때를 말한다 선천적(congenital)이라는 것은 아님
+- Perpetuating factor(지속 요인)
+- Precipitating factor(유발 요인)
+- Predisposing factor(소인적 요인)
+굉장히 오래된 가설. 예전에는 이러한 요인들로 불면증을 설명했다 정도로만 이해하시면 됩니다
+#CASE 이러한 case를 보고 아래그림처럼 정리를 할 수 있어야한다고 하셨습니다
+M/46/기술직/장남
+평소 예민한 성격으로 작은 소음에도 쉽게 잠에서 깸
+아버지가 뇌졸중으로 쓰러진 후, 불면증 발생.
+- 잦은 수면 중 각성과 재 입면 곤란을 주로 호소
+- 기상 시 비회복감과 함께 주간에 피로감
+- 잠자리 취침 시 각성 증가
+자는 것에 대한 고통 증가
+- 다음날 업무에 대한 걱정과 함께 잠자는 것에 집착
+- 잠이 안 오거나 주말에는 인터넷 게임에 몰두
+- OTC 약물이나 음주사용 빈도 증가
+(4) Assessment
+Circumstances Surrounding Onset
+- Age of onset
+- Precipitating event(s)
+- Sudden or gradual onset
+- Duration
+Daytime Consequences
+- Fatigue
+- Sleepiness
+- Napping
+- Cognition, performance, and mood
+Assessment Tools
+- Sleep diary (치료 효과 추적에 활용)
+- PSG(수면다원검사) or actigraphy : routine recommend(-)
+위 case와 같은 primary insomnia 환자는 PSG를 할 필요가 없다 – 다른 sleep disorder가 존재할 가능성이 있을 때 시행
+불면증은 객관적으로 수면시간을 측정하는 것보다 환자가 주관적으로 느끼는 것이 더 중요하다
+ex)환자들이 사실 잠을 잘 자는데, 수면 이후에 물어보면 한숨도 못 잤다고 호소한다
+#Insomnia related to Drugs 불면증을 유발하는 약들 외울필요는 없어요
+β-Blockers, Corticosteroids, Stimulants, Bronchodilators만 언급하시고 빠르게 넘어가셨습니다
+(5) Treatment
+1) 약물치료 이런 것들을 쓴다 정도만
+- benzodiazepine계 약물
+- anxiolytics
+- 소량의 항우울제(trazodone, mirtazapine)
+- 항히스타민제
+2) 인지행동치료 22Pま 시험에 나와요
+불면증 환자들의 maladaptive behavior를 교정해줌으로써 만성화를 막는다
+- 수면위생 교육 : 수면 구조를 안정화시키는 것. 각성 시간을 정하는 것만으로도 50%는 치료됨
+- 자극 조절 (stimulus control) : 수면 장소에서 잠 이외의 다른 자극들(밥, 영화)을 제거해주는 것
+- 수면 제한 (sleep restriction) : 필요한 시간만 자게끔
+- 인지 치료 (cognitive therapy) : 환자의 강박적인 생각(잠을 자야한다)을 바꿔주는 것
+- 이완 훈련 (relaxation training) : 환자의 긴장도(예민)를 낮춰주는 것
+1. 매일 같은 시간에 일어나라. 22Pま
+2. 침대에 누워 있는 시간을 수면장애 전의 수준으로 제한하라. 22Pま
+3. 중추신경계 작용 약물(카페인, 니코틴, 알코올, 흥분제)을 중단하라.
+4. 낮잠을 피하라.
+(수면 일지에서 낮잠이 야간 수면을 좀 더 유도하는 것으로 나타나는 경우는 제외)
+5. 하루의 이른 시간에 점차적인 격렬한 운동 프로그램으로 신체를 단련시켜라.
+6. 초저녁 흥분을 피하라. 텔레비전 대신 라디오나 편안한 독서로 바꿔라.
+7. 잠자리에 들기 전에 체온을 올릴 수 있도록 매우 뜨겁게 20분 정도 목욕하라.
+8. 매일 일정한 시간에 먹고, 잠자기 전에 많은 음식을 먹는 것은 피하라.
+9. 점차적인 근이완 또는 명상과 같은 초저녁 이완 요법을 실시하라.
+10. 편안한 수면상태를 유지하라.
+DSM-5
+Insomnia disorder
+3 nights per week
+at least 3 months
+Not due to
+physiological effects of substance
+Insomnia Subtypes 기본으로 알아둬야 할 insomnia subtype 4가지 22pま
+Difficulty in initiating sleep(DIS) : 입면불면증 잠 잘 때 어려움
+Difficulty in maintaining sleep(DMS) : 유지불면증
+중간에 깨긴 하지만 다시 잠드는 데 큰 어려움이 없음
+Early morning awakening(EMA) : 조기각성 중간에 깨면 다시 잠들기 어렵다
+Difficulty in restorative sleep(DRS) : 비회복감
+잠을 자도 피곤한 느낌으로, DSM-5에는 없지만 불면증으로 인한 증상 중 하나
+Clinical Features 성향 파악하기
+잠에 대한 과도한 집착과 불안 → 오히려 불면증을 악화시키는 지속요인으로 작용
+잠을 자려고 누워있는 시간이 길어짐
+→ 결과적으로 수면효율↓
+가성비에 비유: 누워있는 시간에 비해 잠을 자는 시간이 적으니 수면 효율이 나쁨
+수면 효율(sleep efficiency)을 높이기 위해 누워있는 시간 자체를 줄인다
+수면 효율을 80%까지는 올리는 것이 목표
+지속요인(perpetuating factor)에 따른 만성화
+cf) 불면증의 원인 3P model
+- Precipitating factor(유발 요인)
+- Predisposing factor(소인적 요인)
+- Perpetuating factor(지속 요인) 만성화 시킴
+Case: F/34 주부
+P/I
+- 10년 전 첫 임신
+분만 예정일이 가까워지면서 출산에 대한 걱정과 함께 불면증이 시작
+불면증 유발 요인 : 출산에 대한 스트레스
+주로 입면곤란과 자주 깨는 증상 경험
+2년 전 불면증상이 재발되었고 최근 5개월 가량 개인의원에서 수면제를 처방 받았으나 호전이 없자, 수면클리닉을 방문
+PMHx : unremarkable
+Alcohol/Smoking : (-/-)
+P/Ex : unremarkable
+MSE
+depressive mood (-)
+매일 잠드는 것에 대한 스트레스로 의욕저하 → 지속 요인
+불면증이 건강을 해치지 않을까 하는 걱정 → 지속 요인
+(강박적 사고로 인해 오히려 불면증이 악화)
+수면습관
+easy to awake at little noise → 예민함; 소인적 요인
+difficulty of daytime nap → 밤에 잠을 못 잔다고 해서 낮에 잘 자는 것은 아님
+irregular waking time d/t tendency to spend more time in bed
+→ ★나쁜 습관★
+⦁인지행동치료(수면습관을 개선하고 수면 효율을 높여줌)에서 각성시간의 규칙성 22pま이 지켜지고 있지 않음
+⦁각성시간=집의 뼈대(기둥, 가장 중요)/수면=집
+: 기둥(각성시간)이 자꾸 바뀌면 집(수면)이 무너진다고 표현하심
+⦁(Sleep Ontology) 나이가 들수록 수면시간이 줄어듦에 대해 다시 언급하셨고
+각성시간을 정해두고 환자 개개인에 따라 적절한 수면시간을 고려해 잠자리에 들고,
+정해진 각성시간에 일어나게 하는 것을 적어도 2주간 지키는 것이 치료라고 하심
+⇒ ➀일어날 시간 정하기(각성이 가장 중요하니까) ➁몇 시간 잘지 정하기
+➂ 1,2에 맞춰 잘 시간 정하기 ➃ 2주간 지켜 수면습관 안정화
+total sleep time : 3-4hr
+sleep induction time : 1-2hr
+No. of awakenings : 5차례 이상
+→ DIS, DMS, 각성 습관에 모두 문제 有
+snoring (-) (수면무호흡증 rule out)
+chocking sense during sleep (-) (수면무호흡증 rule out)
+RLS/Parasomia sx (-/-) (RLS rule out)
+BMI : 19(수면무호흡증 rule out)/ ESS : 11(주간졸음정도 측정 설문)
+대부분의 환자들이 주간졸음정도와 피로감의 구별을 어려워하기 때문에 불면증환자에서는 ESS가 높을수도 낮을수도 있다.
+해당 Case 환자의 불면증
+출산 스트레스가 유발
+예민함 (소인적 요인)
+치료 가능한 것: 인지적오류/수면습관 개선 (과도한 집착)
+22pま 따라서 이 환자는 인지적 오류를 어떻게 개선할 것인지, 수면습관을 어떻게 개선할 것인지를 중점에 두고 치료해야 합니다.
+23검안) 작년과 강의안이 달라진 건지 EDS가 빠진 대신 Sleep attack(졸도 발작)이 추가되었습니다.
+교수님이 Sleep attack과 EDS를 잘 구분하라고 하셨으니 EDS가 아닌 Sleep attack이 답이 될 것 같습니다.
+2. Narcolepsy 기면병
+(1) Clinical Features 22Pま
+· EDS(과다주간졸음) : sleep attack 자면 안 되는 상황에서 자는 것 ex)수술 중, 시험 중, 결혼식 중
+· Cataplexy (탈력발작) : 수초, 수분 지속
+seizure처럼 갑자기 쓰러져서 잠에 드는 것. 깨어있을 때 갑자기 REM 수면이 끼어든다
+→ REM pathology disorder
+- 감정 변화 시 (laughter, anger, surprise) total or partial muscle tone loss 강렬한 감정 변화
+· Sleep paralysis (수면마비 : 가위눌림)
+· Hypnagogic hallucination (입면 환각)
+· Disturbed night sleep 수면의 질↓
+(5) Treatment
+1) CPAP(양압기)
+이게 양압기다 하고 넘어가셨습니다
+- UPPP (성공율 : 초기 70%, 장기적 40~50%) 아주 심한 경우에 수술을 한다
+cf) severe OSA : CPAP is offered first
+조직을 잘라내도 나중에 다시 커진다. 수술 자체도 risky한 편
+- LAUP (laser assited UPPP) : not recommended
+- RFA (radiofrequency ablation) option
+- MMA (maxillomandibular advancement) : severe OSA
+2) 생활습관 개선
+- 체중감량 (BMI 22) 정상 BMI를 23로 보는데, 22까지 확실하게 줄인다
+- 술/수면제 제한
+- 수면자세 교정 옆으로 눕기
+- 일찍 수면에 들기
+- 기타 위험요인제거 (i.e. 치아부정교합)
+- 밤에 식사하지 않기 : 음압 증가 방지
+4. Restless Legs Syndrome (RLS), Periodic Limb Movement Disorder(PLMS)
+(1) 하지불안증후군 (RLS)
+가만히 있거나 취침 시 다리가 불편하고 이상한 느낌이
+들고 움직이고 싶은 충동이 느껴지는 증상
+언제? 자려고 할 때
+(2) Diagnosis : 임상증상
+· 4 essential criteria
+- 하지 불쾌감과 안절부절(감각증상) 환자들이 정확히 표현을 못하기도 함
+- 가령 눕거나 쉴 때 악화
+- 움직임에 의해 부분 또는 완전 회복
+- 야간에 악화
+이 네 가지를 만족시켜야 RLS라고 할 수 있다
+· Supportive features
+- 도파민 제재에 반응
+- 가족력
+- 수면 중 주기적 사지운동증 (jerking of the arms or legs)
+- 입면 또는 수면 유지 곤란을 일으킴
+위 표를 그리시거나 서술하면 될 것 같습니다. 둘의 공통점인 기저병리(도파민 이상)을 제외한 네 가지를 쓰시면 됩니다.
+4. Restless Legs Syndrome (RLS), Periodic Limb Movement Disorder(PLMS)
+(1) 하지불안증후군 (RLS)
+가만히 있거나 취침 시 다리가 불편하고 이상한 느낌이
+들고 움직이고 싶은 충동이 느껴지는 증상
+언제? 자려고 할 때
+(2) Diagnosis : 임상증상
+· 4 essential criteria
+- 하지 불쾌감과 안절부절(감각증상) 환자들이 정확히 표현을 못하기도 함
+- 가령 눕거나 쉴 때 악화
+- 움직임에 의해 부분 또는 완전 회복
+- 야간에 악화
+이 네 가지를 만족시켜야 RLS라고 할 수 있다
+· Supportive features
+- 도파민 제재에 반응
+- 가족력
+- 수면 중 주기적 사지운동증 (jerking of the arms or legs)
+- 입면 또는 수면 유지 곤란을 일으킴
+주기적으로 사지가 움직이는 영상을 보여주셨습니다
+(3) RLS vs PLMS
+두 질환의 차이를 위 표를 쭉 읽으시며 설명하셨습니다
+두 질환을 감별하는 이유는, 두 질환이 동반되는 경우가 많기 때문이다
+(4) RLS and PLMS
+RLS를 가진 환자들의 80~90%정도가 PLMS를 동반한다
+Dopaminergic agent가 RLS와 PLMD 치료에 가장 좋은 약제다
+Lower ferritin correlated significantly to greater RLS severity and more PLMS with arousal
+이 장애는 개인의 내인성 일주기 리듬이 환경의 낮밤의 리듬과 불일치하여 발생하는 것이다. 빛은 망막 시상하부 경로를 따라 정보가 전달되어 우리 몸의 일주기 리듬을 조절하는 SCN에 작용하게 된다. 이에 따라 pineal gland로부터 멜라토닌의 분비를 억제시킨다. 멜라토닌은 수면 조절에 중요한 역할을 하며 심야에 더욱 많은 양을 분비하는데 대사를 낮추고 체온을 떨어트려 잠에 들게 한다. 지연된 수면 각성 위상 장애는 위와 같은 일련의 과정에 문제가 생긴 것으로 특히 현대의 인공조명으로 인해 밤에도 멜라토닌 분비량이 적어져 어려움을 겪는 예가 있다.
+입니다. 영상을 보고 개인의 의견을 미리 적어두는 것도 좋을 것 같습니다.
+(4) 생체시계 과제에 필요한 동영상입니다. 각각 영상 길이는 다음과 같습니다.
+생체시계의 비밀 – 이경진 교수 (24분 19초)
+몸안의 자명종, 생체시계 (42분 01초)
+5. Circadian Rhythm Sleep-Wake Disorders “과제로 내준 영상보고 공부하세요“
+(1) Classification of CRSWD by ICSD-3
+Delayed Sleep-Wake Phase Disorder (DSWPD)
+Advanced Sleep-Wake Phase Disorder (ASWPD)
+Irregular Sleep-Wake Rhythm Disorder
+Non-24-Hour Sleep-Wake Rhythm Disorder
+Shift Work Disorder
+Jet Lag Disorder
+(2) Schematic diagram for CRSWD
+정상적인 수면시간(음영)보다 늦으면(Delayed sleep phase), 빠르면(Advanced sleep phase)
+아침에 깨기 어렵다는 것은 본인 의지로 기상하는 것이 힘들다는 것을 의미 → pathologic
+(3) Assessment
+병력 (평일, 주말)
+아침형-저녁형 설문 이런 게 있다
+수면일기 (평일, 주말, 최소 7일)
+활동기록계 (actigraphy, 최소 7일)
+(왼쪽 그림)활동기록계를 통해서 (오른쪽그림)결과가 나온다
+오전 6시에 자고 오후 12시가 넘어서야 일어나는 것으로 해석
+생리적 리듬 (멜라토닌, 심부체온)측정
+(4) Treatment : Chrono-Biological Approach
+이러한 것들을 Chrono-Biological이라고 하는데 나중에 설명할게요 하고 10초 만에 넘어가셨습니다
+① 체온이 변동적입니다.
+② 비렘수면에서는 근전도가 감소되고 렘수면에서는 소실됩니다. 헷갈리지 마세요!
+③ 대뇌 산소소비가 증가합니다.
+④ 자주 발생합니다.
+⑤ REM은 rapid eye movement의 약자로 빠른 안구 운동이 특징입니다.
+7) 비렘수면과 렘수면의 비교 20ま 20Pま중요,
+REM 수면에서 안구운동은 활발하게 일어나지만 행동은 억제됨, 그리고 체온 변동성이 있다.
+올해는 위 내용만 언급하셨습니다. 밑에는 작년 내용입니다.
+일부만 언급하셨지만, 기출을 보니 다 알아야 할 것 같습니다.
+* 아래 항목이 중요(특히 병리는 구분해서 암기!) 19

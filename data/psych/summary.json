@@ -1,0 +1,164 @@
+{
+  "updated": "2026-12-14",
+  "note": "26 학습부 검안본의 교수님 강조 부분과 기출 포인트를 교수님별로 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+  "profs": [
+    {
+      "prof": "김승곤",
+      "items": [
+        {
+          "title": "인간 발달 단계 — 프로이트·에릭슨·피아제",
+          "html": "summary/kim-sg-development.html",
+          "img": "summary/kim-sg-development.jpg",
+          "pdf": "summary/kim-sg-development.pdf",
+          "src": "26 학습부 01-1번(검안) · 인간정신발달"
+        },
+        {
+          "title": "신경발달장애 — ADHD·틱/뚜렛·자폐·애착장애",
+          "html": "summary/kim-sg-neurodev.html",
+          "img": "summary/kim-sg-neurodev.jpg",
+          "pdf": "summary/kim-sg-neurodev.pdf",
+          "src": "26 학습부 14번(검안) · 신경발달장애2 · 01-2번 소아청소년정신의학"
+        },
+        {
+          "title": "양극성 관련 장애 — 진단과 약물",
+          "html": "summary/kim-sg-bipolar.html",
+          "img": "summary/kim-sg-bipolar.jpg",
+          "pdf": "summary/kim-sg-bipolar.pdf",
+          "src": "26 학습부 15번(검안) · 양극성 관련 장애"
+        },
+        {
+          "title": "물질 관련 및 중독성 장애 — 중독·금단·치료",
+          "html": "summary/kim-sg-substance.html",
+          "img": "summary/kim-sg-substance.jpg",
+          "pdf": "summary/kim-sg-substance.pdf",
+          "src": "26 학습부 17번(검안) · 물질 관련 및 중독성 장애"
+        }
+      ]
+    },
+    {
+      "prof": "추일한",
+      "items": [
+        {
+          "title": "정신과적 면담·임상검사·진단분류",
+          "html": "summary/chu-interview.html",
+          "img": "summary/chu-interview.jpg",
+          "pdf": "summary/chu-interview.pdf",
+          "src": "26 학습부 03번(검안) · 정신과적 면담·임상검사·정신장애진단"
+        },
+        {
+          "title": "노인정신의학 — 치매 유형과 섬망",
+          "html": "summary/chu-geriatric.html",
+          "img": "summary/chu-geriatric.jpg",
+          "pdf": "summary/chu-geriatric.pdf",
+          "src": "26 학습부 06번(검안) · 노인정신의학·신경인지장애 · 13번 CPX 기억력 저하"
+        },
+        {
+          "title": "조현병 스펙트럼 — 역학·예후·기간",
+          "html": "summary/chu-schizophrenia.html",
+          "img": "summary/chu-schizophrenia.jpg",
+          "pdf": "summary/chu-schizophrenia.pdf",
+          "src": "26 학습부 09번(검안) · 조현병스펙트럼장애 · 07-2번 기타정신병적장애"
+        },
+        {
+          "title": "항정신병 약물 — 도파민 경로와 부작용",
+          "html": "summary/chu-antipsychotic.html",
+          "img": "summary/chu-antipsychotic.jpg",
+          "pdf": "summary/chu-antipsychotic.pdf",
+          "src": "26 학습부 10번(검안) · 약물치료 및 물리적 치료법1"
+        }
+      ]
+    },
+    {
+      "prof": "김성재",
+      "items": [
+        {
+          "title": "수면각성장애 — 질환별 기전·진단·치료",
+          "html": "summary/kim-sj-sleep.html",
+          "img": "summary/kim-sj-sleep.jpg",
+          "pdf": "summary/kim-sj-sleep.pdf",
+          "src": "26 학습부 04번·05-1번(검안) · 수면각성장애1·2"
+        },
+        {
+          "title": "섭식장애·성 관련 장애",
+          "html": "summary/kim-sj-eating.html",
+          "img": "summary/kim-sj-eating.jpg",
+          "pdf": "summary/kim-sj-eating.pdf",
+          "src": "26 학습부 07-1번(검안) · 섭식장애·성장애"
+        },
+        {
+          "title": "기타 정신병적 장애 — 오인 증후군",
+          "html": "summary/kim-sj-psychosis.html",
+          "img": "summary/kim-sj-psychosis.jpg",
+          "pdf": "summary/kim-sj-psychosis.pdf",
+          "src": "26 학습부 07-2번(검안) · 기타정신병적장애"
+        },
+        {
+          "title": "성격장애·방어기제·정신과적 응급",
+          "html": "summary/kim-sj-personality.html",
+          "img": "summary/kim-sj-personality.jpg",
+          "pdf": "summary/kim-sj-personality.pdf",
+          "src": "26 학습부 12-1번·12-2번(검안) · 성격장애 · 정신과적 응급"
+        }
+      ]
+    },
+    {
+      "prof": "윤형준",
+      "items": [
+        {
+          "title": "불안장애 — 질환별 진단과 치료",
+          "html": "summary/yoon-anxiety.html",
+          "img": "summary/yoon-anxiety.jpg",
+          "pdf": "summary/yoon-anxiety.pdf",
+          "src": "26 학습부 08번(검안) · 불안장애"
+        },
+        {
+          "title": "강박·외상 및 스트레스·해리 장애",
+          "html": "summary/yoon-ocd-trauma.html",
+          "img": "summary/yoon-ocd-trauma.jpg",
+          "pdf": "summary/yoon-ocd-trauma.pdf",
+          "src": "26 학습부 11번(검안) · 강박장애·외상 및 스트레스·해리장애"
+        },
+        {
+          "title": "우울장애 — 하위 유형과 생물학",
+          "html": "summary/yoon-depression.html",
+          "img": "summary/yoon-depression.jpg",
+          "pdf": "summary/yoon-depression.pdf",
+          "src": "26 학습부 18번(검안) · 우울장애"
+        },
+        {
+          "title": "신체증상 및 관련 장애·정신신체의학",
+          "html": "summary/yoon-somatic.html",
+          "img": "summary/yoon-somatic.jpg",
+          "pdf": "summary/yoon-somatic.pdf",
+          "src": "26 학습부 21번(검안) · 신체증상 및 관련 장애·정신신체의학"
+        }
+      ]
+    },
+    {
+      "prof": "백선화",
+      "items": [
+        {
+          "title": "정신사회적 치료 — 정신분석·지지적·인지행동",
+          "html": "summary/baek-psychotherapy.html",
+          "img": "summary/baek-psychotherapy.jpg",
+          "pdf": "summary/baek-psychotherapy.pdf",
+          "src": "26 학습부 19번·20번(검안) · 정신사회적 치료1·2"
+        },
+        {
+          "title": "정신병리 — 사고·지각·의식·병식",
+          "html": "summary/baek-psychopathology.html",
+          "img": "summary/baek-psychopathology.jpg",
+          "pdf": "summary/baek-psychopathology.pdf",
+          "src": "26 학습부 22-1번(검안) · 정신병리"
+        },
+        {
+          "title": "CPX — 나쁜 소식 전하기·자살",
+          "html": "summary/baek-cpx.html",
+          "img": "summary/baek-cpx.jpg",
+          "pdf": "summary/baek-cpx.pdf",
+          "src": "26 학습부 22-2번(검안) · CPX 나쁜 소식 전하기 · 16번 CPX 자살"
+        }
+      ]
+    }
+  ]
+}
