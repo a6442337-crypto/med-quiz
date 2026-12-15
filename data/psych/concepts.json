@@ -23,6 +23,7 @@
 },
 "25-43": {
 "r": [
+"kim-sg-autism#ASD 핵심 2영역",
 "kim-sg-neurodev#자폐스펙트럼장애"
 ]
 },
@@ -45,6 +46,7 @@
 },
 "23-39": {
 "r": [
+"kim-sg-autism#ASD 핵심 2영역",
 "kim-sg-neurodev#자폐스펙트럼장애"
 ]
 },
@@ -327,7 +329,8 @@
 },
 "21-19": {
 "r": [
-"chu-geriatric#루이소체 치매"
+"chu-geriatric#루이소체 치매",
+"kim-sj-sleep#렘수면 행동장애"
 ]
 },
 "21-47": {
@@ -790,7 +793,7 @@
 },
 "25-62": {
 "r": [
-"kim-sj-personality#폭력 환자"
+"baek-cpx-violence#아동학대"
 ]
 },
 "23-10": {
@@ -817,7 +820,7 @@
 },
 "23-51": {
 "r": [
-"kim-sj-personality#폭력 환자"
+"kim-sg-bipolar#리튬"
 ]
 },
 "23-66": {
@@ -1095,8 +1098,8 @@
 },
 "25-08": {
 "r": [
-"yoon-depression#치료",
-"yoon-depression#지속성 우울장애"
+"yoon-cpx#우울 진단계획",
+"yoon-cpx#우울 치료계획"
 ]
 },
 "25-09": {
