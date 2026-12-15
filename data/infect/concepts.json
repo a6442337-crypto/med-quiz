@@ -2028,6 +2028,50 @@
 "r": [
 "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
 ]
+},
+"25-64": {
+"r": [
+"seo-antibiotics#선택 원칙",
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+],
+"n": "- ampicillin 감수성 E. faecalis라도 고위험 환자(만성 신질환·당뇨·시술 후)는 그람음성균·혐기균까지 덮는 piperacillin/tazobactam을 쓸 수 있다.\n- ceftriaxone 등 cephalosporin은 enterococcus에 듣지 않고, carbapenem 중 E. faecalis에 듣는 것은 imipenem뿐이다.",
+"nb": "26 학습부 03번(검안) · 항생제"
+},
+"25-66": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"25-98": {
+"r": [
+"jang-ast-mech#MIC 판독"
+]
+},
+"25-100": {
+"r": [
+"jang-serology#HIV 검사"
+]
+},
+"25-102": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병",
+"kimdm-autumn-fever#기타 리케차·Q열"
+]
+},
+"25-103": {
+"r": [
+"jang-serology#매독 혈청 검사"
+]
+},
+"25-106": {
+"r": [
+"jang-serology#HBV 표지자"
+]
+},
+"25-107": {
+"r": [
+"jang-serology#HBV 표지자"
+]
 }
 }
 }
