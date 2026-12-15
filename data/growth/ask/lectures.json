@@ -1,0 +1,114 @@
+[
+ {
+  "lec": 1,
+  "title": "성장과 발달의 개념",
+  "prof": "김은영",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "정상 성장과 발달 Ⅱ",
+  "prof": "안지예",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "신생아 진찰 및 저체중출생아",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "유전, 유전대사질환",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "소아 및 영유아 영양",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "특수분유·이유식·비타민",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "고위험신생아, 신경질환",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "소아치료의 원칙 · 수분 및 전해질 평형장애",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "신생아 호흡기 질환",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "신생아 소화기, 황달, 혈액 질환",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "청소년기 발달의 이상",
+  "prof": "김은영",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "소아 사고와 중독",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "선천기형 · 신생아 감염, 대사장애",
+  "prof": "최민선",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "영양장애 및 총정맥영양",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "소아정신신체질환",
+  "prof": "양은석",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "소아심리적 장애질환",
+  "prof": "양은석",
+  "ver": "검안",
+  "file": "lec16.txt"
+ }
+]

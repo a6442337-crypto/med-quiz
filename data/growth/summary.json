@@ -1,0 +1,148 @@
+{
+ "updated": "2026-12-15",
+ "note": "26 학습부 검안본의 교수님 강조 부분과 기출 포인트를 강의(학습부)마다 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김은영",
+   "items": [
+    {
+     "title": "성장과 발달의 개념 — 성장 유형·표준 수치·저신장 감별",
+     "html": "summary/kim-ey-growth.html",
+     "img": "summary/kim-ey-growth.jpg",
+     "pdf": "summary/kim-ey-growth.pdf",
+     "src": "26 학습부 01번(검안) · 성장과 발달의 개념"
+    },
+    {
+     "title": "청소년기 발달의 이상 — 사춘기 생리·월경 장애·여성형 유방",
+     "html": "summary/kim-ey-adolescence.html",
+     "img": "summary/kim-ey-adolescence.jpg",
+     "pdf": "summary/kim-ey-adolescence.pdf",
+     "src": "26 학습부 11번(검안) · 청소년기 발달의 이상"
+    }
+   ]
+  },
+  {
+   "prof": "안지예",
+   "items": [
+    {
+     "title": "정상 성장과 발달 Ⅱ — 발달 이정표·발달 평가",
+     "html": "summary/ahn-development.html",
+     "img": "summary/ahn-development.jpg",
+     "pdf": "summary/ahn-development.pdf",
+     "src": "26 학습부 02번(검안) · 정상 성장과 발달 Ⅱ"
+    }
+   ]
+  },
+  {
+   "prof": "최민선",
+   "items": [
+    {
+     "title": "신생아 진찰 및 저체중출생아 — 진찰·Apgar·Ballard·미숙아",
+     "html": "summary/choi-newborn.html",
+     "img": "summary/choi-newborn.jpg",
+     "pdf": "summary/choi-newborn.pdf",
+     "src": "26 학습부 03번(검안) · 신생아 진찰 및 저체중출생아"
+    },
+    {
+     "title": "유전·유전대사질환 — 염색체 이상·유전 양식·선천대사이상",
+     "html": "summary/choi-genetics.html",
+     "img": "summary/choi-genetics.jpg",
+     "pdf": "summary/choi-genetics.pdf",
+     "src": "26 학습부 04번(검안) · 유전, 유전대사질환"
+    },
+    {
+     "title": "고위험신생아·신경질환 — 신생아 소생술·저혈당·분만 손상",
+     "html": "summary/choi-high-risk.html",
+     "img": "summary/choi-high-risk.jpg",
+     "pdf": "summary/choi-high-risk.pdf",
+     "src": "26 학습부 07번(검안) · 고위험신생아, 신경질환"
+    },
+    {
+     "title": "신생아 호흡기 질환 — RDS·TTN·MAS·PPHN·BPD",
+     "html": "summary/choi-respiratory.html",
+     "img": "summary/choi-respiratory.jpg",
+     "pdf": "summary/choi-respiratory.pdf",
+     "src": "26 학습부 09번(검안) · 신생아 호흡기 질환"
+    },
+    {
+     "title": "신생아 소화기·황달·혈액 — NEC·황달·출혈",
+     "html": "summary/choi-gi-jaundice.html",
+     "img": "summary/choi-gi-jaundice.jpg",
+     "pdf": "summary/choi-gi-jaundice.pdf",
+     "src": "26 학습부 10번(검안) · 신생아 소화기, 황달, 혈액 질환"
+    },
+    {
+     "title": "선천기형·신생아 감염·대사장애",
+     "html": "summary/choi-anomaly-infection.html",
+     "img": "summary/choi-anomaly-infection.jpg",
+     "pdf": "summary/choi-anomaly-infection.pdf",
+     "src": "26 학습부 13번(검안) · 선천기형 · 신생아 감염, 대사장애"
+    }
+   ]
+  },
+  {
+   "prof": "주정연",
+   "items": [
+    {
+     "title": "소아 및 영유아 영양 — 모유·열량 요구량",
+     "html": "summary/joo-nutrition.html",
+     "img": "summary/joo-nutrition.jpg",
+     "pdf": "summary/joo-nutrition.pdf",
+     "src": "26 학습부 05번(검안) · 소아 및 영유아 영양"
+    },
+    {
+     "title": "특수분유·이유식·비타민",
+     "html": "summary/joo-weaning-vitamin.html",
+     "img": "summary/joo-weaning-vitamin.jpg",
+     "pdf": "summary/joo-weaning-vitamin.pdf",
+     "src": "26 학습부 06번(검안) · 특수분유·이유식·비타민"
+    },
+    {
+     "title": "영양장애 및 총정맥영양",
+     "html": "summary/joo-malnutrition-tpn.html",
+     "img": "summary/joo-malnutrition-tpn.jpg",
+     "pdf": "summary/joo-malnutrition-tpn.pdf",
+     "src": "26 학습부 14번(검안) · 영양장애 및 총정맥영양"
+    }
+   ]
+  },
+  {
+   "prof": "고영권",
+   "items": [
+    {
+     "title": "소아치료의 원칙 · 수분 및 전해질 평형장애",
+     "html": "summary/ko-treatment-fluid.html",
+     "img": "summary/ko-treatment-fluid.jpg",
+     "pdf": "summary/ko-treatment-fluid.pdf",
+     "src": "26 학습부 08-1·08-2번(검안) · 소아치료의 원칙 · 수분 및 전해질 평형장애"
+    },
+    {
+     "title": "소아 사고와 중독 — 손상 역학·SIDS·익수·이물·아동학대",
+     "html": "summary/ko-injury.html",
+     "img": "summary/ko-injury.jpg",
+     "pdf": "summary/ko-injury.pdf",
+     "src": "26 학습부 12번(검안) · 소아 사고와 중독"
+    }
+   ]
+  },
+  {
+   "prof": "양은석",
+   "items": [
+    {
+     "title": "소아정신신체질환 — 정신생리·전환장애·자폐·ADHD·틱",
+     "html": "summary/yang-psychosomatic.html",
+     "img": "summary/yang-psychosomatic.jpg",
+     "pdf": "summary/yang-psychosomatic.pdf",
+     "src": "26 학습부 15번(검안) · 소아정신신체질환"
+    },
+    {
+     "title": "소아심리적 장애질환 — 야뇨증·수면장애·아동학대",
+     "html": "summary/yang-psych-disorders.html",
+     "img": "summary/yang-psych-disorders.jpg",
+     "pdf": "summary/yang-psych-disorders.pdf",
+     "src": "26 학습부 16번(검안) · 소아심리적 장애질환"
+    }
+   ]
+  }
+ ]
+}
