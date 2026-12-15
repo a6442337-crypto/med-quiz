@@ -95,11 +95,6 @@
     "kim-ey-adolescence#월경 곤란"
    ]
   },
-  "20-02": {
-   "r": [
-    "kim-ey-growth#장기별 성장 유형"
-   ]
-  },
   "25-20": {
    "r": [
     "kim-ey-growth#두위·숫구멍·치아"
@@ -235,11 +230,6 @@
     "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
    ]
   },
-  "20-01": {
-   "r": [
-    "kim-ey-growth#장기별 성장 유형"
-   ]
-  },
   "26-21": {
    "r": [
     "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
@@ -349,27 +339,6 @@
   "22-12": {
    "r": [
     "ahn-development#발달 선별검사"
-   ]
-  },
-  "20-05": {
-   "r": [
-    "ahn-development#소근육 운동"
-   ]
-  },
-  "20-08": {
-   "r": [
-    "ahn-development#대근육 운동"
-   ]
-  },
-  "20-09": {
-   "r": [
-    "ahn-development#소근육 운동",
-    "ahn-development#언어·사회성"
-   ]
-  },
-  "20-10": {
-   "r": [
-    "ahn-development#소근육 운동"
    ]
   },
   "26-43": {
@@ -498,31 +467,6 @@
    "r": [
     "choi-genetics#멘델 유전",
     "choi-genetics#대사질환 치료"
-   ]
-  },
-  "20-51": {
-   "r": [
-    "choi-genetics#대사질환 치료"
-   ]
-  },
-  "20-64": {
-   "r": [
-    "choi-genetics#염색체 이상"
-   ]
-  },
-  "20-65": {
-   "r": [
-    "choi-genetics#대사질환 치료"
-   ]
-  },
-  "20-66": {
-   "r": [
-    "choi-newborn#모체 질환과 신생아"
-   ]
-  },
-  "20-67": {
-   "r": [
-    "choi-genetics#유전체 각인·UPD"
    ]
   },
   "26-67": {
@@ -733,27 +677,6 @@
     "choi-respiratory#기관지폐형성이상(BPD)"
    ]
   },
-  "20-30": {
-   "r": [
-    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
-   ]
-  },
-  "20-48": {
-   "r": [
-    "choi-gi-jaundice#괴사성 장염(NEC)"
-   ]
-  },
-  "20-49": {
-   "r": [
-    "choi-respiratory#호흡곤란 증후군(RDS)",
-    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
-   ]
-  },
-  "20-53": {
-   "r": [
-    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
-   ]
-  },
   "26-23": {
    "r": [
     "choi-gi-jaundice#생리적 vs 병적 황달",
@@ -872,40 +795,6 @@
     "choi-newborn#신생아 관리"
    ]
   },
-  "20-43": {
-   "r": [
-    "choi-newborn#미숙아 문제"
-   ]
-  },
-  "20-45": {
-   "r": [
-    "choi-gi-jaundice#생리적 vs 병적 황달",
-    "choi-gi-jaundice#모유 관련 황달"
-   ]
-  },
-  "20-50": {
-   "r": [
-    "choi-gi-jaundice#생리적 vs 병적 황달",
-    "choi-gi-jaundice#용혈성 황달"
-   ]
-  },
-  "20-55": {
-   "r": [
-    "choi-high-risk#신생아 저혈당",
-    "choi-high-risk#분만 손상"
-   ]
-  },
-  "20-56": {
-   "r": [
-    "choi-gi-jaundice#괴사성 장염(NEC)"
-   ]
-  },
-  "20-58": {
-   "r": [
-    "choi-high-risk#신생아 저혈당",
-    "choi-high-risk#신생아 소생술 초기 처치"
-   ]
-  },
   "25-33": {
    "r": [
     "choi-gi-jaundice#모유 관련 황달",
@@ -1017,11 +906,6 @@
     "choi-newborn#신생아 진찰 소견"
    ]
   },
-  "20-61": {
-   "r": [
-    "choi-anomaly-infection#조기 신생아 패혈증"
-   ]
-  },
   "26-15": {
    "r": [
     "choi-newborn#Apgar 점수"
@@ -1113,11 +997,6 @@
    "r": [
     "choi-high-risk#신생아 저혈당",
     "choi-high-risk#신생아 소생술 초기 처치"
-   ]
-  },
-  "20-54": {
-   "r": [
-    "choi-newborn#Apgar 점수"
    ]
   },
   "26-26": {
@@ -1250,23 +1129,6 @@
   "21-60": {
    "r": [
     "choi-high-risk#분만 손상"
-   ]
-  },
-  "20-29": {
-   "r": [
-    "choi-high-risk#분만 손상"
-   ]
-  },
-  "20-46": {
-   "r": [
-    "choi-high-risk#분만 손상",
-    "choi-high-risk#신생아 저혈당"
-   ]
-  },
-  "20-57": {
-   "r": [
-    "choi-high-risk#분만 손상",
-    "choi-high-risk#신생아 저혈당"
    ]
   },
   "26-48": {
@@ -1420,11 +1282,6 @@
     "joo-nutrition#수유 방법"
    ]
   },
-  "20-25": {
-   "r": [
-    "joo-nutrition#수유 방법"
-   ]
-  },
   "26-45": {
    "r": [
     "joo-weaning-vitamin#특수 분유"
@@ -1481,16 +1338,6 @@
     "joo-nutrition#열량 요구량"
    ]
   },
-  "20-22": {
-   "r": [
-    "joo-nutrition#열량 요구량"
-   ]
-  },
-  "20-27": {
-   "r": [
-    "joo-nutrition#열량 요구량"
-   ]
-  },
   "26-03": {
    "r": [
     "ko-treatment-fluid#유지 수액량"
@@ -1533,11 +1380,6 @@
    ]
   },
   "25-51": {
-   "r": [
-    "ko-treatment-fluid#탈수 수액 요법"
-   ]
-  },
-  "20-19": {
    "r": [
     "ko-treatment-fluid#탈수 수액 요법"
    ]
@@ -1625,12 +1467,6 @@
    ]
   },
   "21-40": {
-   "r": [
-    "yang-psychosomatic#정신생리장애",
-    "yang-psychosomatic#전환장애"
-   ]
-  },
-  "20-34": {
    "r": [
     "yang-psychosomatic#정신생리장애",
     "yang-psychosomatic#전환장애"
@@ -1765,21 +1601,6 @@
    ]
   },
   "21-39": {
-   "r": [
-    "yang-psych-disorders#신체적 학대"
-   ]
-  },
-  "20-35": {
-   "r": [
-    "yang-psychosomatic#ADHD"
-   ]
-  },
-  "20-38": {
-   "r": [
-    "yang-psychosomatic#틱 장애"
-   ]
-  },
-  "20-40": {
    "r": [
     "yang-psych-disorders#신체적 학대"
    ]
