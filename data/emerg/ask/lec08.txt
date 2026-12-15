@@ -1,0 +1,2534 @@
+<두부외상과 신경손상>
+1. 두부 외상의 기전
+2. 두부 외상의 병태생리
+3. 두부 손상의 종류와 기전
+4. 두부 외상의 영상학적 진단
+5. 두부 외상의 수술적 치료
+6. 수술 영상
+7. 기출문제
+1. 두부 외상의 기전
+1) Primary vs. Secondary Injury
+Traumatic Brain Injury는 크게 primary와 secondary로 나뉜다.
+Traumatic Brain Injury
+primary
+- 다친 직후, 즉 머리를 부딪힌 순간에 직접적으로 발생하는 조직 손상
+secondary
+- primary injury 이후 수초에서 2주까지 시간 경과에 따라 brain edema가 발생, 이는 secondary injury를 유발함
+→ primary injury는 사고 순간에 결정된 것으로 환자가 병원에 도착한 시점에서는 이를 되돌리거나 직접 개입하기 어려움. 따라서 임상적으로 우리가 이해하고 적극적으로 관리해야 할 대상은 secondary injury
+26) secondary injury를 최소화하기 위해 실제적으로 수술을 하고 케어를 하지만 그럼에도 secondary injury를 ０으로 만들 수는 없다
+pf) brain edema가 main이고, 그외는 외울 필요 없다.
+이차적 뇌손상의 주요 원인
+전신적 요인
+두개강내 요인
+저산소혈증
+저혈압 (Shock)
+고탄산증
+저탄산증
+고체온증
+저혈당
+고혈당
+전해질 이상
+두개강 내압 항진
+뇌부종
+뇌충혈
+뇌허니아
+지연성두개강내 혈종
+두개강내 감염
+수두증 (1~2달 후 발생가능)
+- 저산소혈증, 저혈압, CO2 증가, 산염기 이상, 체온 이상, 혈당 이상 등은 모두 전신적 상태로, secondary injury를 악화시킴
+- 신경외과적으로 가장 중요한 인자는 ICP (intracarnial pressure)
+- ICP가 낮아지면 뇌 혈류가 감소하여 허혈성 손상 발생함/ 반대로 ICP가 상승하면 뇌부종이 심해지면서 secondary injury 악화됨 (표에서 ‘두개강 내압 항진’ 아래에 나열된 두개강내 요인은 모두 ICP 상승을 유발함) → ICP 조절이 치료의 핵심 목표 26Pま
+26) 표의 ‘두개강내 요인’에서 두개강 내압 항진을 제외하고는 읽으시지 않으셨습니다.
+2) 두부 외상의 기전
+(1) 생체역학: 일차손상 (primary injury) / 이차손상(secondary injury)
+(2) 손상 기전의 유형
+26) 올해는 읽어보라고 하시며 넘어가셨습니다.
+정적인 힘
+(Static force)
+- 작용 시간이 200ms(0.2초) 이상 국소적
+- 두부 전반에 걸친 분산 효과는 거의 없음
+동적인 힘
+(dynamic force)
+- 작용사건이 200ms(0.2초) 이하 국소 효과, 분산효과 있음
+충동 (impulse)
+= 관성손상 (insertial injury)
+: 직접적인 충격없이 관성의 힘에 의한 손상
+ex. 교통사고 시 뒷목을 잡고 내림 → 하지만 실제로 교통사고 시 direct로 injury를 받는 경우는 거의 없음. 즉, 머리가 허공에서 왔다갔다 (관성효과)
+충돌 (impact)
+접촉현상 (contact phenomenon) + 관성효과 (insertial effect)
+ex. 자동차 사고, 낙상, 스포츠 충돌
+나머지는 중요하지 않지만, ‘충동(impulse) vs. 충돌(impact)’ 25Pま 둘의 구분은 알아두어야 한다!
+관성효과가 발생하는 이유: 사람의 머리가 spine에 의해 몸에 고정되어 있기 때문
+3) 두부외상의 동역학
+26) 접촉 현상과 관성에 의한 손상은 단독으로 발생하기보다 대부분 복합적으로 발생하며, 빨간색으로 표시된 부분 26Pま만 암기하라 말씀하시고 넘어가셨습니다.
+(1) 접촉현상에 의한 손상
+① 국소접촉효과
+: 선상 골절, 함몰 골절, 두개저 골절, 경막외 출혈, 충좌상 (coup contusions)
+② 원격접촉효과
+: 충격파(stress wave)나 두개골 뒤틀림 (distorsion) → 접촉 부위와 멀리 떨어진 부위에 손상 (contre-coup)
+(2) 관성에 의한 손상
+① 두부 가속의 형태
+각 가속은 전위 및 회전 가속이 결합될 때 발생하고, 가장 흔한 가속 형태
+뇌진탕(concussion) 및 미만성 축삭 손상 (diffuse axonal injury, DAI) 25P, 26Pま
+두부의 가속 형태
+Translational acceleration
+(전위성 가속)
+Rotational acceleration
+(회전성 가속)
+Angular acceleration
+(각 가속)
+angular type이 가장 일반적, Translational과 Rotational이 합쳐져서 Angular acceleration이 일어나면서 손상들이 일어남.
+② 가속의 결정 인자
+가속도의 크기와 유형, 지속 시간과 여러 다른 요인에 의해 결정
+연결 정맥 (bridging vein) 및 연질막 혈관 (pial vessels)의 구조적 손상은 높은 가속, 짧은 지속 시간의 조건에서 발생, 뇌 조직의 손상은 높은 가속도로 긴 시간 지속될 때 발생 25P, 26Pま
+(3) 천공 및 관통 손상
+- 총기 사고 등, 우리나라에 많지 않아 이번 강의에서는 다루지 않음.
+2. 두부 외상의 병태생리 – 두부손상의 뇌혈류 및 뇌대사
+1) 두부수상의 뇌혈류 및 뇌대사
+(1) 전신 상태에 따른 이차적 뇌손상 25P, 26Pま
+열
+hemorrhage 환자는 대부분 열이 남. (infection 없어도 CRP, ESR, WBC 상승 → 열 발생 → brain damage)
+체온 조절을 필수적으로 해주어야 함.
+저혈당/고혈당
+-고혈당 → DKA 유발함
+저산소증
+hypoxic damage가 있으면 뇌에 손상을 주기 때문에 PaO2를 최소 90% 이상으로 해주어야 함.
+저혈압
+(수축기 90mmHg 이하)
+혈압은 환자 상태에 따라서 조절함.
+최소 90mmHg 이상으로 유지 → CPP 유지 가능
+- 세로축(y축): brain damage
+- 표의 [저혈압]: 머리에서 중요한 것은 CPP (cerebral perfusion pressure; 머리에 피를 가져다 줄 수 있는 압력)
+↳ if ischemic event가 있었다면?) 일부러 승압제 등을 사용하여 혈압을 과하게 높이기도 함
+25Pま 우리 몸 전체의 압력에서 우리 두개강 내의 압력을 빼줌
+CPP 구하는 법: CPP = MAP – ICP
+머리에서 중요한 것은 산소와 glucose 딱 2개 (다른 기관과의 차이점)
+(2) PaCO2
+Carbon dioxide(CO2) = Vasodilator : 우리 몸에서 가장 강력한 vasodilator 25P, 26Pま
+① Hypercapnia: 뇌혈관을 확장 → 두개강 내압의 상승 & 종괴효과를 악화 (Metabolic Acidosis)
+CO2 level 과도한 상승 → 뇌혈관 확장 → 뇌압의 상승
+② Hypocapnia: PaCO2 30mmHg 이하로 내려간 경우
+- 혈관수축에 의한 뇌혈용적과 뇌혈류의 감소를 초래 → 허혈성 뇌손상을 유발
+모야모야병 환자 (특히 소아환자) 과호흡 발생하면 CO2 level 감소 → 혈관이 수축 → 머리로 가는 혈류 감소, 허혈성 손상 발생함
+26) 모야모야병(Moyamoya disease)은 뇌로 가는 주요 혈관 중 하나인 내경동맥의 끝부분이 특별한 이유 없이 점차 좁아지거나 막히면서 발생하는 희귀 혈관 질환입니다.
+③ normal PaCO2: 35~45mmHg 25P, 26Pま
+2) Brain Edema 26Pま
+-외상, 출혈 등 다양한 원인으로 뇌에 손상이 가해지면, Brain edema가 발생함 → ICP 상승함 → 뇌관류 저하로 환자 상태 악화
+(1) Cytotoxic edema 25신경계ま, 26Pま
+-이온펌프(Na⁺/K⁺-ATPase) 기능 저하 → Na⁺가 세포 내로 유입 → 물이 삼투압에 의해 세포 내로 따라 들어옴 (intracellular accumulation, ICF volume 증가/ECF volume 감소)
+-gray and white matter
+-trauma, infarction 환자에서 주로 생김
+-steroids 반응 없음
+(2) Vasogenic edema 26Pま
+-BBB(Blood-brain barrier) 손상 → 혈관 투과성 증가 → 단백질 및 수분이 혈관 밖으로 유출 → 세포 외 공간에 축적 (extracelullar accumulation, ECF volume 증가)
+-주로 white matter
+-brain tumor 환자에서 주로 생김
+-steroids 반응 좋음
+26) cytotoxic/vasogenic edema의 원인, ICF volume/ECF volume이 어떤 것이 증가하는지, 치료로steroid 효과가 있는지를 알고 있으라고 짚어주셨습니다
+26) 신경계학 강의안에서 언급하신 내용을 흐름상 여기에 적었습니다. 그래도 강의안 첨부할테니 뒤에서 다시 한번 확인해주세요.
+(0) General physiology of CSF
+-Intracanial space에서 brain은 87%, CSF는 9%, blood는 4%를 차지
+-CSF volume이 150mL(cc), ventricular volume이 30mL(cc)이므로 하루에 4-5번 정도 turn-over
+(1) Intracarnial pressure (ICP) 26Pま
+-Normal ICP : 7~15mmHg (10-20 cmH2O) 26Pま 26) 수치 암기하라고 하셨습니다
+-ICP는 atomophere pressure, hydrostatic pressure, filling pressure에 의해 결정되는데, 실질적으로 조절 가능한 것은 CSF (filling pressure)
+<Extraventricular drainage (EVD)>
+ventricle에 catheter를 삽입해 CSF를 배액
+주로 소아 수두증이나 ICP 상승 환자에서 사용함
+귀의 tragus level을 0으로 맞추고, tragus level에서 CSF 기둥이 올라오는 높이로 ICP를 간접적으로 확인함
+- 전자식 ICP 모니터도 있지만, EVD는 직관적으로 상태 파악이 가능하므로 신경외과 중환자실에서 흔히 사용함
+(2) Monro-Kellie doctrine 25신경계ま, 26王Pま주관식 출제!
+-Intracranial space는 일정, 성인에서 그 용적은 변하지 않음
+-앞서 언급했듯, intracranial space는 크게 brain + CSF + blood로 구성됨.
+26) brain은 크기가 일정하기 때문에 CSF, blood의 양이 변하는 것이고 그 과정에서 손상이 발생한다
+Intracranial space 내 ICH, CDH, tumor 등(other)이 발생하면 공간을 차지하게 되면서 CSF, blood 양이 감소함. 이 과정에서 ICP가 상승하고, 뇌관류 저하 및 의식 저하로 이어짐
+<ICP 조절 방법> 25신경계ま, 26Pま
+-CSF, blood, brain의 volume을 조절해 ICP를 낮춤
+V_CSF
+-acetazolamide : 수두증 치료 약물, 최근에 사용하지 않음
+-furosemide : 이뇨제 26) Lasix(상품명)
+-External drainage : EVD (Extraventricular drainage)
+V_blood
+-hyperventilation : 과호흡 시 CO₂ 감소 → 뇌혈관 수축 → 뇌혈관 혈류량 감소 → ICP 감소
+-head elevation (30도) : venous return 증가로 뇌혈류량 감소 → ICP 감소
+-Barbiturates : sedation 유지
+V_brain
+-CPP (cerbral perfusion pressure) : 뇌관류 유지
+(3) ICP control algorithm 25신경계ま,26Pま
+ICP control은 단계적으로 시행하는 치료 전략 (1단계부터, 한 단계에서 조절 안되면 다음 단계로 진행함)
+1단계 Intubation, ventilation(CO2 정상 level<35~40mm Hg> 유지를 위함), propofol, analgesia(fentanyl -> 이는 pain control을 하여 icp를 컨트롤 하는 것)
+2단계 Head up 30도
+3단계 Ventriculostomy – ventricular drainage : EVD
+4단계 Mannitol (osmotic diuretic)
+5단계 Mild/moderate hypothermia : 저체온 치료
+6단계 Surgical decompression : 두개골을 15cm 이상 열어 intracranial space 확보
+7단계 Barbiturate comma : 최근에 barbiturate보다 propofol 등 다른 sedation drug 사용함, 수면 상태 유지해 ICP 감소 유도 (뇌 대사 감소 → 혈류 감소 → ICP 감소)
+(4) Vasogenic edema 26Pま
+(5) Cytotoxic edema 26Pま
+(6) Difference in image findings (MRI)
+-Vasogenic edema : brain tumor, 주로 white matter에서 관찰됨
+-Cytotoxic edema : gray matter, white matter 전반에서 관찰됨
+세포독성 부종
+(Cytotoxic edema)
+초반에는 뇌외상 or 뇌종양일 때
+혈관인성 부종
+(Vasogenic edema)
+steroid는 vasogenic에서만 효과가 有
+처음에는 cytotoxic edema가 발생하다가 1-2주 정도 지나면 vasogenic edema가 동반됨.
+∴ 외상 후기에는 vasogenic steroid 써주면 효과 좋음!
+3) Herniation
+-Herniation (뇌탈출) : 뇌에 손상을 받으면 brain edema 발생 → 뇌 조직이 부어오르면 뇌가 원래의 위치를 벗어나 다른 공간으로 밀리게 됨
+-Herniation의 원인 : brain edema, 공간을 차지하는 병변 (ICH, SDH 등)
+26) 발생 위치에 따라서 herniation 종류를 구분하며, 이름 정도만 알아두면 된다고 말씀하셨습니다.
+대상 탈출증 (cingulate herniation)
+: m/c, ACA territory infarction → 다리 힘이 빠짐
+ACA territory가 다리쪽 근력을 담당
+팔의 motor는 괜찮은데, 하지 motor가 떨어지게 됨
+cingulate gyrus가 위치
+2. 구상회 탈출증 (uncal herniation) 25Pま
+PCA territory infarction → vision 기능 상실
+temporal lobe 아래쪽에 uncus 위치
+occipital lobe이 visual cortex니까
+Kernohan’s notch phenomenon 25P,26Pま
+↳ 아래 설명 꼭 읽기
+3. 중앙탈출증 (central herniation) 25Pま
+: duret hemorrhage (brain stem 쪽에 생기는 hemorrhage. 처음에는 생기지 않았다가 생김)
+가운데 stem 쪽을 누름 → stem injury를 받으면 회복이 잘 안 됨
+4. 편도 탈출증 (tonsillar herniation)
+: 상부 경추 및 하부 뇌간의 압박
+cerebellum에서 herniation이 생기며 사망하는 경우가 多
+5. 상향 탈출증 (upward herniation)
+보통은 위에서 아래로 herniation이 많이 이루어지는데, upward로 일어나는 경우도 있음! 뒤쪽에 hemorrhage가 있으면, 함부로 EVD를 하면 안됨! (압력이 갑자기 빠지면서, 치고 올라올 수 있음)
+ICP 오른다고 아무 생각 없이 ventricle에 catheter를 꽂아버리는 실수가 多
+6. 경두개관 탈출증 (transcalvarain herniation)
+open fracture가 있을 때 (매우 드문 case)
+brain에는 각자 자신만의 구역이 정해져있음. 가운데에는 falx tentorium → 좌뇌, 우뇌 구분
+위를 supratentorium(천막 상부), 아래를 infratentorium(천막 하부)가 분리되어 있음
+* Kernohan’s notch Phenomenon 25P,26Pま
+-corticospinal tract가 medulla에서 교차하므로 뇌 병변이 발생하면 대부분 증상은 반대측 (ex. 오른쪽 출혈 → 왼쪽 운동 마비)
+-Kernohan’s notch Phenomenon: 드물게 동측 증상이 나타나는 경우
+한쪽 병변이 커지면서 뇌가 밀려 반대측 cerebral peduncle을 압박해 반대측 신경 경로가 손상됨 즉, 병변과 동측 마비가 나타남
+-uncal herniation 시 많이 생김
+-동측 마비 + 동측 동공 변화 등 비전형적인 소견이 있으면 Kernohan’s notch Phenomenon 의심
+- 이 정도로 심하게 deviation이 있고, midline shifting이 있으면 → 반대편 corticospinal tract이 눌리면서 ipsilateral (동측) motor에 이상
+4) increased ICP
+(1) Monro-Kellie Doctrine
+26) 언급하신 부분만 검정표시했습니다 (앞서 설명한 내용 반복)
+- 우리 머리 안에는 blood, brain, CSF가 함께 총 용량은 바뀌지 않은 채 존재함.
+- compensated status(두 번째): 그런데 그 안에서 mass(hematoma)가 생기면 CSF가 밖으로 배출이 되어서 ICP를 조절 (그래서 ventricle이 커졌다 작아졌다 하는 것), venous return이 늘어서 compensation하는 것.(웬만해서 artery는 변하지 않음)
+uncompensated status(세 번째): 하지만 한계가 있기 때문에, 그 이후부터는 ICP가 오르기 시작하고 brain damage
+A, B까지는 잘 보상을 해주고 있다가 어느 순간 ICP가 조절이 안 되고 올라가기 시작하는 순간이 有 → 이 지점을 찾기가 어려움
+A 초반까지는 ICP가 잘 유지되고 있음. (수술 불필요) 하지만 B에서 risk가 오르기 직전 지점에서 수술을 들어가면 좋겠지만, 이를 찾는 게 쉽지 않음
+(2) Staircase ICP Control Algorithm
+ICP control을 위한 protocol: 2, 4단계, 5단계 읽으셨습니다.
+2단계: head-up posture (30°) 를 하는 이유는 venous return을 위에서 아래로 흐르게끔 → ICP 조절에 도움이 됨
+1단계: CO2는 35 정도로 유지
+오른쪽 하얀색 BOX) CPP는 최소 70 정도로 유지 (CPP 구하는 방법 다시 강조하셨습니다. CPP=MAP-ICP) → 머리에 필요한 혈류가 정상적으로 공급이 될 수 있음
+5) Neurotransmitters
+Neurotransmitter가 우리 머리 안에 여러 가지가 존재함. 이 중에서 traumatic brain injury에서 가장 중요한 것은 glutamate 25Pま (다른 것들은 몰라도 됨. 보기에 glutamate가 있다 → 그거 찍으면 돼요.)
+Glutamate가 오면 → NMDA receptor와 결합하고 Ca2+이 분리되는데 → Ca2+ channel에서 방해가 되고 → free radical이 방출이 되면서 DNA level에서 fail, death (기전까지는 몰라도 될 것 같다고 하셨습니다.)
+Glutamate가 다른 카테콜아민을 분비를 촉진 → brain injury (그래서 brain injury에서 사용하는 약들은 모두 glutamate와 관련된 약들)
+3. 두부 손상의 종류와 기전
+1) 두부 손상의 종류
+(1) 두개골 골절
+① 선상 골절 (linear fracture): 머리에 금이 가는 것
+② 함몰 골절: 머리에 2~3mm 이상으로 함몰되었을 때
+③ 이개 골절 (diastatic fracture)
+: 소아 환자들에서 많음, suture line(coronary suture, sagittal suture 등)에 걸쳐서 생기는 골절
+소아들은 원래 벌어져 있기 때문에 → 골절인지 모르는 경우도 많음
+④ 두개저 골절(skull base fracture): 바닥에 있기 때문에 직접적인 손상이 가기 어려움 → 원격 접촉 손상 (Raccoon eyes, Battle’s sign이 보일 수 있음)
+-코나 귀에서 맑은 물이 나올 때 CSF leakage 의심, infection 가능성 높음
+- 아래 왼쪽) 함몰골절
+아래 오른쪽) Raccoon eyes, Battle’s sign
+pf) 소아과에서 다시 나올테니 읽어보세요
+A) linear fracture
+B) diastatic fracture: suture line 자체가 벌어져 있는 것인데, 이 공간이 다시 벌어짐
+X-ray 상에서도 관찰할 수 있음.
+(사실 X-ray는 골절 외에 관찰할 수 있는 것이 거의 없음)
+(2) 국소 뇌손상 26Pま
+① 경막외출혈 (EDH)
+② 충좌상 (coup)
+③ 반충좌상 (contre-coup)
+④ 간충좌상 (intermediate coup)
+⑤ 미세출혈
+⑥ 경막하 혈종 (SDH)
+⑦ 외상성 지주막하 출혈 (traumatic SAH)
+⑧ 외상성 뇌실질내 출혈 (traumatic ICH)
+⑦, ⑧ 보통 EDH와 SDH는 거의 trauma로 인해 발생하지만, ICH와 SAH는 spontaneous도 多 그래서 trauma로 인한 것과 aneurysm으로 인한 것을 구분해주기 위해 앞에 traumatic 이라는 말을 붙여줌 (D/D가 어려움 → 보험 상의 논쟁이 많음)
+A) EDH
+볼록렌즈 모양
+B) ICH
+C) SDH
+초승달 모양
+2-1) 경막외 출혈 (epidural hematoma; EDH)
+뇌에는 3층의 막이 존재, 가장 바깥쪽부터 epidura(질긴 막), arachnoid membrane(투명하게 얇은 막), pia mater (눈으로 확인 안됨)
+-골절 발생 → 충격이 가해진 부위(coup)의 경막 박리 (skull과 dura가 벌어져 그 사이에 혈액이 참)
+-중간뇌막동맥(MMA, middle meningeal artery) 손상
+-측두부 > 두정부 > 전두부
+-노인은 두개골과 경막 사이 유착이 심하고, 신생아에서는 두개골이 유연 → 발생율이 낮음
+-동맥출혈로 급성기 증상 (급격히 나빠지지만, 수술로 빠르게 제거하면 예후 좋은 경우 많음)
+-70cc 이상이면 의식 소실, 100cc 이상은 사망 가능성 (사진은 약 50cc 정도로 추정됨)
+-EDH는 가운데 midline을 넘나들 수 있음.
+2-2) 경막하 출혈 (subdural hematoma, SDH)
+-C: acute SDH / A,B: chronic SDH
+26) acute SDH는 큰 외상 후 급성으로 발생하는 정맥성 출혈이고, chronic SDH는 경미한 외상 후 시간이 지나며 서서히 커지는 반복 출혈입니다.
+-시상 주위 교정맥(parasagittal bridging vein) 파열
+26) bridging vein: brain의 cortex와 dura를 연결해주는 혈관
+: 접촉력이 아닌 관성력(뇌의 움직임, coutrecoup)으로 주로 발생
+-만성 경막하 출혈은 노인과 신생아에서 호발 (신생아 거의 없음) 25Pま
+중독 환자, 간질 환자, 항응고제 복용 환자, 뇌 외축이 심한 환자, 잦은 두부 외상력 있는 환자 25Pま
+26) 항응고제로 와파린 언급하셨습니다
+-만성 경막하 출혈은 주로 두부 수상 후 3주 이후 발생
+: 경막하 혈종이 생기고 이를 감싸는 혈관성 막(membrane)이 형성되고, 그 혈종은 녹는 것
+-EDH 보다 다양하고 광범위, 경우에 따라 예후 나쁠 수 있음
+SDH는 가운데 falx가 막아주고 있기 때문에 midline을 넘나들 수 없음. 그래서 hematoma가 가운데에 걸쳐있다면 바로 EDH로 판단 가능
+거의 치매와 비슷한 증상이 나타남
+보행장애
+2-3) 뇌실질내 출혈 (intracerebral hematoma)
+- traumatic ICH는 이런 게 있다 정도만 알아둬도 됨. (중요하지 않음)
+-대부분 뇌좌상을 동반하지만, 다량의 외상성 뇌내혈종은 흔하지 않다.
+-발생 기전은 뇌좌상과 유사
+광범위한 뇌 피질의 좌상과 관련
+크고 깊은 혈관의 파열이 특징
+-뇌좌상과는 무관한 소량의 단일 뇌내 혈종은 충돌로 인해 충력파의 응집 또는 뇌의 깊은 곳에서 가속에 의한 조직 변형으로 발생
+26) ICH는 EDH, SDH와 달리 뇌 실질의 손상이므로 예후가 더 좋지 않다 정도 언급하고 넘어가셨습니다.
+2-4) 충좌상(coup)과 반충좌상(contrecoup) - contusion
+반충좌상 (contrecoup)
+공동효과(cavitation effect)와 관성 효과로 발생
+충격이 발생하면 뇌는 충격 부위로 이동을 하게 되고, 그 부위의 반대편 지점에 음압이 발생, 추가 손상이 발생
+-대부분 EDH는 coup에 의한 손상, SDH는 contrecoup에 의한 손상
+-보통 뒤로 넘어지면서 후두부를 먼저 충격받고 (coup) → 뇌가 관성에 의해 앞쪽으로 이동해 전두부(frontal)에 다발성 contusion (contrecoup) 발생, 이 경우 재출혈 가능성 높고, 후유증 많이 남음
+-출혈이 없는 초기의 뇌좌상은 CT 상 국소적인 저음영의 병소로 나타나고, 그 안에 출혈에 의한 점상의 고음영이 소금 후추가루 모양 (salt and pepper appearance)으로 보이기도 한다.
+26) EDH와 SDH는 1) 병변의 위치 coup/coutrecoup, 2) hematoma 모양 렌즈 모양, 초승달 모양, 그리고 올해는 언급 없으셨지만 3) midline 넘어갈 수 있음/없음으로 구분할 수 있습니다.
+(3) 미만성 손상
+; 각 가속(angular acceleration)에 의해 발생
+① 뇌진탕 (concussion)
+② 미만성 축삭 손상 (diffuse axonal injury)
+3-1) 뇌진탕 (concussion)
+- 관성효과에 의해 발생하며, 일시적이고 가역적인 신경학적 장애
+- 의식 소실은 뇌간의 이동에 의한 상행 망상활성계 (ascending reticular activating system)의 기능 소실에 기인한다.
+- 전형적인 CT, MRI 소견은 없음 (negative finding)
+- 경도 두부 손상 (GCS 13~15)
+<Concussion vs. Contussion> 26Pま
+Concussion
+친구머리를 한 대 때렸다. 친구의 진단명: concussion (뇌진탕)
+Contusion
+coup, contre-coup이 해당
+→ 이게 ICH로 변화하는 것 (brain 자체에 damage → 예후 안 좋음)
+(2) 미만성 축삭 손상 (diffuse axonal injury, DAI)
+-종괴 효과(mass effect; hemorrhage) 없이도 무의식 상태와 지속적인 혼수 상태(coma, semi-coma)를 유발
+-corpus callosum 손상 시 발생함
+-중증 두부 외상의 경우 약 50%에서 발생하며, 심각한 미만성 축삭 손상을 보이는 환자의 90% 이상이 의식 회복이 어려움
+-육안적인 손상보다는 현미경적인 손상(micro 단위)이며, CT로 감지가 어려움
+-MRI, SWI 영상에서 뇌량 및 대뇌 피질의 미세출혈로 유추 (multiple microbleeding)
+- SWI: micro 단위의 bleeding을 보는 MRI
+배제 진단에 해당: 확실하게 trauma는 있었고, 신경학적 증상은 있지만, 이렇다고 진단할 병이 없다. 다른 소견들에서 이상 없음 → DAI로 진단 내림
+※ 미만성 축삭 손상의 신경병리학적 분류표
+등급
+병변의 분포
+I
+대뇌 반구의 전반적인 축삭 손상
+(국소적인 뇌손상 無)
+II
+I등급 + 뇌량의 국소 손상
+III
+II등급 + 뇌간의 국소 손상
+- 위 사진에서 점상 출혈을 관찰할 수 있음
+25검) 사진의 점상출혈만 언급하고, 넘어가셨습니다.
+4. 두부 외상의 영상학적 진단
+1) CT 촬영이 반드시 필요한 경우 26Pま
+① GCS 8점 이하 (stupor)
+② 1cm 이상의 함몰 골절
+③ 양측 동공의 크기가 1mm 이상 차이가 날 때
+④ 3점 이상 GCS 점수가 떨어지는 경우
+⑤ 의식수준이 악화되는 경우
+⑥ 두부 관통 손상
+⑦ 지속적으로 신경학적 이상을 보이는 경우
+⑧ 출혈성 경향이 있거나, 항혈전제 치료를 받고 있는 환자 (warfarin, anti-platelet)
+⑨ 두부 외상으로 수술을 받은 모든 환자에서는 수술 후 가급적 빠른 시간 내에 CT 검사를 반복적으로 검사해야 한다.
+2) Brain CT: initial imaging modality of choice
+무조건 first choice는 MRI가 아니라 CT 25P, 26Pま
+① 영상을 얻는 시간이 상대적으로 짧은 CT가 MRI보다 유용
+CT는 5분, MRI는 1시간 정도
+② 심한 손상을 받은 환자에서는 생명유지장치나 감시장비를 부착하고 있는 경우가 많고, 이러한 환자들은 MRI 검사를 시행하기에는 부적당
+③ 즉각적으로 수술적 처치가 필요한 크기의 공간점유병소(space occupying lesion)는 CT나 MRI 모두에서 발견이 가능하며, 자주 동반되는 두개골 병변, 특히 심한 분쇄함몰골절이나 측두골의 손상을 평가하는데는 CT가 유리하다.
+④ 급성 지주막하출혈을 진단하는 데는 CT가 MRI보다 우세하다.
+⑤ CT가 MRI 기기보다 훨씬 보급률이 높아 검사 받기가 용이하다.
+⑥ MRI 검사는 CT에 비하여 검사비가 고가이다.
+Subgaleal Hematoma
+:두피에 피가 참.
+그냥 두면 사라지기도 하지만, necrosis가 오거나 통증도 심하다보니 aspiration으로 빼줌
+fracture는 無
+25검) 주로 아이들에게 생깁니다.
+Pneumocephalus
+- pneumocephalus가 있다는 것은 어딘가에 fracture가 있다는 뜻!
+우리 머리는 밀봉되어있기 때문에 절대로 air가 들어가서는 안 됨
+심한 경우는 아래에 있는 A, B 같은 상태로 내원한다. 이런 경우는 skull base 쪽에 fracture가 심하게 온 상태를 의미.
+SDH → SDH 수술 후 반대측에 EDH 발생
+-왼쪽) SDH (contrecoup)
+-오른쪽) EDH (coup) SDH decompression 후, 반대편에 EDH를 발견할 수 있음
+26) 왼쪽 사진의 오른편에서도 살짝 SDH가 있는 것을 확인할 수 있다 <사진상 오른편 윗부분의 얇은 밝은회색부분을 말하는 것 같습니다> decompression 후에 (반대쪽으로 밀어주던 압력이 낮아지면서) EDH가 생긴 것
+25검) Coup, Contrecoup 양상이 잘 보이는 케이스입니다. 강조를 많이 하신 부분이라 알아두세요!
+SDH (acute SDH)
+tentorial SDH
+tentorium 위에 얇게 펼쳐져 있음
+coronary view나 sagittal view로 보면 얇게 hemorrhage가 올라가 있는 것을 볼 수 있음
+SDH
+-falx를 따라감
+SAH
+-A) sylvian fissure를 따라 SAH가 관찰됨
+SAH
+-SAH aneurysm rupture로 인함, subarachonid space에 따라 별모양
+-77) traumatic SAH인지, spontaneous SAH인지 구분이 어려움
+→ 혈관 평가가 필요
+ex. 교통사고 후 SAH로 coil을 해보았는데, aneurysm 발견 → 교통사고로 인해서 SAH가 생겼는가, 아니면 원래 있던 aneurysm이 터지면서 교통사고가 생긴 것인냐 (알 수 없음)
+-78) 전형적인 traumatic SAH
+SAH와 SDH가 잘 보임 → 이런 경우라면 trauma로 판단
+Contussion: ICH
+-88) skull fracture → contussion
+(1) 헤마토크리트 효과 (hematocrit effect): 재출혈
+- chronic SDH, 시간이 지나며 여러 번 출혈과 흡수가 반복되어 다양한 혈액의 stage가 섞임
+→ mixed densitiy (얼룩덜룩, hypodense + isodense + hyperdense가 섞여 보임)
+(acute SDH 는 균일하고 하얗게 보임 (hyperdense)
+25검) 뒤에 나올 수술의 적응증에 해당합니다!
+소아에서 이런 영상이 보이면 학대(abuse) 같은 것도 의심해봐야 함
+5. 두부 외상의 수술적 치료
+1) 임상적 상태에 따른 수술 적응증
+① 명령을 따르지 못할 정도로 의식 장애가 심한 경우
+② 뇌간 징후 (brain stem) 있는 경우
+③ 두개강내압 감시상 뇌압이 25mmHg 이상시 26) Normal ICP: 7~15mmHg (10-20 cmH2O)
+④ 추적 CT 검사에서 혈종 증가 소견이 보일 때
+⑤ 동공 산대, 광반사 소실, 혈압 상승, 서맥 등
+⑥ 영상 검사상 정중 편위(midline shifting), spot sign, swirl sign 25P, 26Pま
+-spot sign, swril sign 이 있을 때 대부분 rebleeding, 1-2 시간 이내에 follow up 하고, 수술 준비함
+Midline Shifting
+가운데가 밀렸다
+Spot sign
+조영제를 이용한 뇌혈관촬영에서 출혈 부위에 contrast filling이 보이는 경우 (수술을 빨리 해야한다) 25검) 비정상으로 밝은 점!
+Swirl sign
+EDH or SDH 환자에서 비조영제 CT 검사상 출혈 부위에 저음영이 보이는 경우 (수술을 빨리 해야한다) 25검) Hematoma에 저음영이 섞여있음!
+Spot sign: 첫 번째 사진처럼 하얗게 high density로 보이는 경우: 지금 active bleeding을 하고 있다는 뜻
+Swirl sign: 가운데 사진. 여러 가지 음영이 섞여있다면 rebleeding 가능성이 매우 높다.
+26) EDH op. indication과 SDH op. indication이 조금씩 다르지만 이 차이를 물어보지 않는다고 하셨습니다.
+2) EDH op. indication 25Pま
+① vol. 30cc 이상시에는 환자의 GCS와 상관 없이 수술을 진행
+② vol. 30cc 미만, 두께 < 15mm, 정중 편위 < 5mm 이면서 신경 결손이 없는 GCS 8 이상시는 수술하지 말고 지속적인 CT와 중환자실 집중 관찰 시행
+③ 비대칭 동공 (ansiocoria): 뇌탈출 임박을 나타내는 증상으로 빠른 수술 시행
+3) SDH op. indication 25Pま
+① 두께 > 10mm or 정중 이동 > 5mm 환자는 GCS와 상관 없이 수술을 진행
+② 모든 경막하출혈을 가진 혼수 환자(GCS < 9)에서 뇌압 감시 장치를 시행
+③ 혼수 환자이고 두께 < 10mm, 정중 이동 < 5mm 시
+↳ GCS 2점 이상 감소 or 비대칭 동공 or 뇌압 20mmHg 이상 시
+4) ICH op. indication
+① 뇌에 종괴 병소가 있고, 이와 연관된 신경학적 악화 있는 경우
+② GCS 6~8점, 전두엽 또는 측두엽에 뇌좌상이 20cc 이상 있거나, 정중 이동 5mm 이상
+③ 부위에 상관없이 50cc 이상 시 수술적 치료
+④ 후두와 출혈: 4 뇌실의 압박이나, 바닥 수조의 소실이 보일 때, 폐쇄성 수두증 발생시
+-30cc이상인 EDH, SDH와 달리 ICH는 20cc 이상이면 수술을 고려하고 50cc 이상에서는 수술을 시행함. 반면 100cc 이상으로 출혈량이 매우 많은 경우에는 생존 가능성이 낮기 때문에 수술을 시행하지 않음
+5) Craniotomy/Craniectomy
+-Craniotomy : 두개골을 열었다가 수술 후 다시 닫는 것 (bone flap 다시 붙임)
+-Craniectomy : 개골을 열고 닫지 않고 제거한 상태로 둠 (bone flap 제거)
+대개는 [C]와 같은 모양(reverse question)으로 많이 함.
+STA를 살리고 귀 옆으로 incision을 들어감.
+한 번에 뚫을 수 없기 때문에 쏘우(saw)라는 도구 → 원형의 구멍을 여러 개 내어 접근한다.
+열면 dura가 나오고, dura를 열면 brain이 나옴
+6. 수술 영상
+학습부에 담기에 부적합하여, 따로 녹화한 영상 드라이브 참고 바랍니다!
+7. 기출문제
+김학성 교수님께서 25년도부터 ‘응급및외상의학’을 맡으셨지만 김학성 교수님께서 출제하신 기출문제는 없습니다. 따라서 ‘두부외상과 신경손상’과 관련있는 25년도 신경계학 문제를 첨부하였습니다. (25년도 이전은 다른 교수님께서 출제하셨습니다)
+<2025년도: 신경계학>
+100
+두개강 내 내용물의 양은 일정하며, 세가지(Blood, CSF, Brain) 중 하나가 증가하면 나머지 요소들의 부피가 감소함으로써, 압력을 일정하게 유지하려고 한다. 이처럼 두개강 내압이 이들 세 요소의 부피에 비례한다는 것을 뜻하는 것은 무엇인가?
+답: Monro-Kellie doctrine 혹은 Monro Kellie doctrine
+하상우 교수님이 수업하셨던 두개내압항진과 수두증 파트를 올해 김학성 교수님이 수업하셨는데 감사하게도 모두 야마를 타주셨습니다. 세 요소의 부피의 합이 일정하다는 법칙은 Monro-Kellie doctrine입니다.
+(1) Intracranial pressure (ICP) 25Pま23Pま(10~20cm 외우세요) 이 정도는 기억해 주세요
+Normal ICP: 7~15mmHg (10~20cm)
+응급실에서 mmHg로 재기는 어려움 → ‘ cm ’ (단위 틀리면 안됩니다)
+ICP = CSF pressure
+: defined as the pressure against a needle introduced into the CSF space
+CSF로 needle이 들어갈 때의 압력
+: depends on several parameters
+- Atmosphere pressure – ignored, 통제 불가
+Skull이 싸고 있어서 어떤 원인 때문에 cranium을 떼어낸 환자들은 아침에는 머리가 빵빵해져 있다가 활동하다 보면 대기압에 따라 다시 쑥 들어가 있는 케이스를 볼 수 있다. 하지만 일반적인 상황에서는 영향 x
+- Hydrostatic pressure – weight of fluid and tissue above the point of measurement (position 차이) 높은 곳과 낮은 곳 차이, ignored, 통제 불가
+- Filling pressure - defined by volume of the intracranial contents & elastance of
+the enclosing structures 이게 중요 25Pま23Pま
+<External ventricular drainage>
+ICP 조절하기 위해서 함
+ventricle에 catheter를 꽂아서 CSF를 drainage하는데, hydro state pressure에 의해서 drain될 수 있음
+-> INC(inside needle catheter)에서 꼭대기까지 높이와 비교하여 icp 가늠이 가능한 술기
+ex) icp가 10cm H2O보다 높으면 높이를 10cm로 올려놓았을 때 drain이 됨
+25) EVD : 귀의 tragus level을 0이라고 했을 때, ant. horn에 카테터를 꽂고 CSF가 어디까지 올라가는지 확인 → ICP 간접적으로 측정 가능 (full term 외울 필요는 X)
+25Pま(이게 가장 중요)22Pま21王Pま20ま주관식 출제! 철자 주의하세요
+Vcsf + Vblood + Vbrain으로 구성되어 있는데 Vother이 들어와서 Volume이 한정되어 있으니까 brain이 빠져나가게 되면서(herniation) medulla 등을 누르면 사망하게 됨. ex) Vother : intracranial hemorrhage
+(2) Monro-Kellie doctrine 주관식 출제! 王ま 23ま22ま
+VCSF + VBLOOD + VBRAIN + VOTHER = VINTRACRANIAL SPACE
+= 일정하다!!
+<2023년도>
+여기로 밀려 들어와서 herniation이 발생하게 되고 여러 증상이 나타나게 됩니다. 원래 있던 brain stem이 눌리게 되면 사망할 수도 있다.
+머리뼈가 늘어나지 않는 한 intracranial space는 무조건 일정하다. 그 안에 들어있는 CSF, blood, brain 중에서 하나가 늘면 하나가 줄어들 수밖에 없는 구조이다.
+여기에 other가 끼어들게 되면 공간을 뺏기게 되고 가장 먼저 CSF가 밖으로 빠져나가 ICP를 조절한다.
+CSF만으로 조절이 안 되는 지경에 이르면 brain herniation
+마지막으로 stem이 눌리게 되면 arrest
+<20 기출>
+주3
+두개강 내 내용물의 양은 일정하며, 세가지(blood, CSF, brain) 중 하나가 증가하면 나머지 요소들의 부피가 감소함으로써 압력을 일정하게 유지하려고 한다. 이처럼 두개강 내압이 이들 세 요소의 부피에 비례하는 것을 말하는 법칙을 무엇인가?
+답 : Monro–Kellie doctrine
+<19 기출>
+14
+두 개강내 내용물의 양은 일정하며, 세가지(brain, CSF, blood) 중 하나가 중가하면 나머지 요소들의 부피가 감소함으로써, 압력을 일정하게 유지하려고 한다. 이처럼 두 개강내압이 이들 세 요소의 부피에 비례하는 것을 말하는 법칙은 무엇인가?
+답 : monro kellie doctrine
+17,18년도에는 객관식 동일문제, 16,19년도에는 주관식으로 출제되었습니다.
+<18-1Q><17-1Q>
+두개강내 내용물의 양은 일정하며, 세가지(brain, CSF, blood) 중 하나가 중가하면 나머지 요소들의 부피가 감소함으로써, 압력을 일정하게 유지하려고 한다. 이처럼 두 개강내압이 이들 세 요소의 부피에 비례하는 것을 말하는 법칙은 무엇인가?
+① Snow plow effect
+② Bermoulli’s principle
+③ Raynaud’s phenomenon
+④ Monro-kellie doctrine
+⑤ Petzler-martin grade
+답: ④ Monro-kellie doctrine
+101
+두개강 내압 상승으로 인하여 두통, 의식저하, 유두부종 등의 증상이 나타나는 환자에서 두개강 내압 조절을 위해 시행할 수 있는 방법이 아닌것은?
+① hypothermia
+② Head elevation
+③ Hypoventilation
+④ Mannitol
+⑤ Ventriculostomy (EVD)
+답: ③
+ICP를 떨어뜨리기 위해서는 hypoventilation이 아니라 hyperventilation을 통해 vasodilator로 작용하는 CO2를 감소시켜야하고, 따라서 답은 3번입니다. 나머지 mild/moderate hypothermia를 통해 신진대사를 떨어뜨리기, head elevation을 통해 venous return 증가시키기, mannitol을 통한 osmotic effect, Ventriculostomy를 통한 ventricle내 CSF drainage는 모두 ICP를 떨어뜨리는 방법들로 옳은 것들입니다.
+(3) ICP control algorithm 23ま22ま 25Pま22Pま21Pま20Pま
+1단계 PAO2 → PACO2로 수정해야 합니다.
+Levels of Therapy
+7
+“Barbiturate coma“ comatose(혼수상태)로 만들어 ICP control
+6
+Surgical decompression 뼈 빼서 밖으로 부을 수 있게 decompression
+5
+Mild/moderate hypothermia (32-34˚C)
+저체온으로 대사 줄여서 icp 조절, sedation 동반
+4
+Mannitol hyper osmolar treatment -> 물 빼기
+3
+Ventriculostomy; ventricular drainage 앞에서 본 EVD에서 말한 cs부피
+150cc의 CSF중에서 30cc정도 ventricle에 있는 부분을 빼준다. (구멍 내기)
+2
+Moderate head-up posture (30˚)
+머리를 올려서 jugular에서 가는 venous return을 촉진시켜 ICP를 줄여준다
+1
+Intubation, normocarbic ventilation (PACO₂ 32-36 mmHg)
+CO2를 normal에서 살짝 낮게 유지 (약간의 hyperventilation)
+adequate sedation(e.g. propofol);
+brain metabolism 감소
+adequate analgesia(e.g. sufentanil); if necessary neuromuscular paralysis (e.g. vecuronium)
+25) 1, 2, 3, 4 단계의 처치는 중환자실에서 모든 환자에 적용 중
+=> 22Pま 객관식 시험 문제로 출제할 수 있다! 王ま
+<2023년도> -하상우P
+<22 기출>
+50
+두개강 내압 상승으로 인하여 두통, 의식저하, 유두부종 등의 증상이 나타나는 환자에서 두개강 내압 조절을 위해 시행할 수 있는 방법이 아닌 것은?
+① hypothermia
+② head elevation
+③ ventriculostomy (EVD)
+④ mannitol
+⑤ hypoventilation
+답: ⑤
+33
+두개강 내압 상승으로 인하여 두통, 의식저하, 유두부종 등의 증상이 나타나는
+환자에서 두개강 내압 조절을 위해 시행할 수 있는 방법이 아닌 것은?
+① hypothermia
+② head elevation
+③ ventriculostomy (EVD)
+④ mannitol
+⑤ hydration
+답: ⑤
+<2021 기출>
+<20 기출>
+8
+두개강 내압 상승으로 인하여 두통, 의식저하, 유두부종 등의 증상이 나타나는 환자에서 두개강 내압 조절을 위해 시행할 수 있는 방법이 아닌 것은?
+① hypothermia
+② head elevation
+③ ventriculostomy (EVD)
+④ mannitol
+⑤hypoventilation
+<19 기출>
+16, 17년도에도 동일하게 기출 되었습니다.
+10
+두개강 내압 상승으로 인하여 두통, 의식저하, 유두부종 등의 증상이 나타나는 환자에서 두개강 내압 조절을 위해 시행할 수 있는 방법이 아닌 것은?
+① hypothermia
+② head elevation
+③ hypoventilation
+④ mannitol
+⑤ ventriculostomy(EVD)
+12
+두 개강 내압 상승으로 인하여 두통, 의식 저하, 유두부종 등의 증상이 나타나는 환자에서 두 개강 내압 조절을 위해 시행할 수 있는 방법이 아닌 것은?
+① Hypothermia
+② Head elevation
+③ Mannitol injection
+④ Ventriculostomy (EVD)
+⑤ Hypoventilation
+답 : ⑤
+102
+Cytotoxic edema에 대한 설명이다. 옳지 않은 것을 고르시오
+① MR image상 white matter만 involve하며, gray matter는 spare 된다.
+② Steroid에는 effect가 없다.
+③ DKA, Anoxia, Hypothermia, Infarction, Trauma등에 의해서 발생할 수 있다.
+④ ECF volume은 감소한다.
+⑤ Na+, K+-ATPase pump의 metabolic failure에서 기인한다.
+답: ①
+Cytotoxic edema는 말그대로 세포 손상으로 intracellular volume이 증가하는 기전으로 신경세포의 세포체가 위치한 gray matter와 그 exon인 white matter를 모두 involve합니다. 나머지 2-5번 선지는 모두 옳은 선지입니다.
+(4) Principal types of Brain edema 25Pま세번째로 중요
+cytotoxic edema와 vasogenic edema의 구분
+25) 실질적으로 ICP를 올리는 가장 주요한 원인은 brain edema!
+뇌출혈 → 뇌 손상 시 edema → ICP 상승 → ... → brainstem 눌리고 arrest (계속 반복되는 내용)
+25 추가
+Vasogenic edema ( ECF↑)
+- cell 자체는 괜찮음
+BBB가 깨지면서 brain 혈관에서 밖으로 수분이 나옴
+Cytotoxic edema ( ICF↑)
+- BBB는 괜찮음
+- cell의 Na-K pump의 문제: cell 안에 sodium 증가, 삼투압 증가, 물 증가 → cell 자체가 커지고 붓는다.
+infarction, trauma는 주로 cytotoxic edema, tumor인 경우 vasogenic이라 생각하면 된다. 25Pま22Pま
+빨간 박스 내용만 기억해두면 좋겠다 하셨습니다.
+1) Vasogenic edema 22(주)ま 王ま25Pま22Pま21Pま23Pま 주로 tumor가 원인
+⦁Increased vascular permeability at the level of the blood brain barrier, with
+extracellular fluid accumulation
+⦁Composition of edema: ultrafiltrate of plasma
+⦁Location of edema: White matter cell이 커지는 것이 아니기 때문에
+⦁ECF volume: ⇧(extracellular edema)
+⦁Etology: Brain tumors, Abscess, encephalitis, Infarction (late stage), Lead toxicity,
+Trauma
+⦁Response to Tx.
+: Corticosteroid; Yes! 예외: CNS lympoma infarction이나 hemorrhage도 subacute stage에는 이런 경우가 있어서 steroid 효과가 있음, tumor에도 효과 있음
+: Diuretics : Minimally or not effective
+2) Cytotoxic edema 23ま22ま 王ま25Pま22Pま21Pま20Pま
+⦁Osmotic gradient because of metabolic failure of the Na⁺, K⁺-ATPase pump, with
+cellular swelling of all elements
+⦁Composition of edema: Net intracellular accumulation of water&sodium
+⦁Location of edema: Gray & White matter
+⦁ECF volume: ⇩ (intracellular edema)
+⦁Etiology: Anoxia, DKA, Hepatic encephalopathy, Hypothermia, Infarction or Ischemia, infection, meningitis, Trauma, etc.
+⦁Response to Tx.
+: Corticosteroid; Not effective, 전혀 효과없다 ICP가 올라간다고 무조건 주면 안된다.
+: Diuretics : transiently effective 22검) 사실 이뇨제도 큰 효과는 보지 못한다.
+osmotic gradient 발생 -> 모든 게 다 깨지면서 붙음 -> intracellular accumulation 생김, gray & white matter까지 전부 망가짐
+25초) 같은 내용입니다. 정리하시면서 한번 읽어보세요.
+(5) Difference in Image findings 22Pま 상식선에서 알아놓으면 좋겠다
+White matter 에만 존재
+White matter뿐 아니라 subcortex까지 침범
+Vasogenic edema – white matter만
+Cytotoxic edema – white & gray matter (infarction 때 많이 이렇게 옴)
+<25 추가 사진들>
+왼쪽사진: cytotoxic edema, 왼쪽 MCA territory에 infarct 와서 grey/white matter 구분안됨
+오른쪽사진: vasogenic edema, 겉(grey matter)은 괜찮음, 안쪽(white matter)에만 edema
+cytotoxic edema: 오른쪽 MCA territory infarct → steroid 말고 mannitol or 이뇨제 써야한다.
+vasogenic edema: 겉은 괜찮고 안쪽(white matter)만 edema → steroid!
+마찬가지로 white matter에만 edema → vasogenic edema
+<2023년도>
+<22 기출>
+34
+Cytotoxic edema에 대한 설명이다. 옳지 않은 것을 고르시오.
+① MR image 상 white matter만 involve 하며, gray matter는 spare 된다.
+② steroid는 effect가 없다.
+③ DKA, Anoxia, Hypothermia, Infarction, Trauma 등에 의해서 발생할 수 있다.
+④ ECF volume은 감소한다.
+⑤ Na+,K+ATPase pump의 metabolic failure에서 기인한다.
+답: ①
+<21 기출>
+7
+Cytotoxic edema에 대한 설명이다. 옳지 않은 것을 고르시오.
+① MR image 상 white matter만 involve하며, gray matter는 spare 된다.
+② Steroid에는 effect가 없다.
+③ DKA, Anoxia, Hypothermia, Infarction, Trauma 등에 의해서 발생할 수 있다.
+④ ECF volume은 감소한다.
+답 : ①
+<20 기출>
+09
+cytotoxic edema에 대한 설명이다. 옳지 않은 것을 고르시오.
+① MR image 상 white matter만 involve하여 gray matter는 spare된다.
+② steroid에는 effect가 없다.
+③ DKA, anoxia, hypothermia, infarction, trauma 등에 의해서 발생할 수 있다.
+④ ECF volume은 감소한다.
+⑤ Na-K ATPase pump의 metabolic failure에서 기인한다.
+답 : ①
+<19 기출>
+13
+Cytotoxic edema에 대한 설명이다. 옳지 않은 것을 고르시오.
+① DKA, Anoxia, Hypothermia, Infarction, Trauma 등에 의해서 발생할 수 있다.
+② Steroid에는 effect가 없다.
+③ MRI image 상 white matter만 involve 하며, gray matter는 spare 된다.
+④ ECF volume은 감소한다.
+⑤ Na+, K+ - ATPase pump의 metabolic failure에서 기인한다.
+답 : ③
+<18 기말 기출>
+45
+Blood brain barrier level에서 extracellular fluid accumulation 동반되면서 vascular permeability가 증가되는 뇌부종은?
+답 : vasogenic edema
+<17 기출>
+49
+Na+/K+-ATPase pump의 metabolic failure에 기인해 DKA, anoxia, hypothermia, infarction, trauma 등에 의해 발생하며 스테로이드 치료에 효과가 없고 MRI 상 gray, white matter를 모두 침범할 수 있는 edema는?
+정답: cytotoxic edema
+<2023년도>
+25초) ~2023년까지 모두 김종규 교수님 기출입니다. (강의내용이 많이 바뀌어 도움이 될 것 같지 않습니다Σ(°ロ°) 하지만 누락 방지를 위해 남겨두겠습니다!)
+21
+GCS에서 통증자극에 대한 이상굴절 반응은 몇 점인가?
+① 5
+② 4
+③ 3
+④ 2
+⑤ 1
+답: ③
+통증 자극에 이상 굴절 반응을 보이는 것은 GCS에서 3점입니다.
+두부외상
+1) Glasgow coma scale (GCS) 大王ま 23Pま18~22ま 중요하다고 강조
+; 응급실에 환자가 왔을 때, GCS가 몇 점인지 알면, 대강 환자가 어느 정도겠구나라고 짐작할 수 있다. 의식 혼미한 환자들에 대한 중요한 임상적 평가지표이므로 꼭 숙지해야함.
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다. (spontaneously)
+ex) 혼자 알아서 뜬다
+4
+명령에 따라 눈을 뜬다. (To command)
+ex) 눈 뜨세요 했을 때 뜬다
+3
+통증 자극에 의해서 눈을 뜬다. (To pain)
+ex) 꼬집으면 뜬다
+2
+전혀 눈을 뜨지 않는다. (No response)
+1
+최량의 언어 반응
+(best verbal response)
+적절하고 지남력이 있다.
+(Oriented to time, place, person)
+5
+지남력이 없고 혼돈된 말을 한다. (Confused)
+ex) 헛소리로 대답, 밥 먹고 졸릴때
+4
+부적절하고 혼돈된 말을 한다.(inappropriate words)
+ex) 간단하고 부적절한 단어 구사하며 대화, 술
+3
+이해할 수 없는 소리를 낸다.
+(incomprehensive sound, No Word)
+ex) 알아듣지 못하는 말을 한다
+2
+소리를 내지 못한다. (No Sound)
+1
+최상의 운동 반응
+(best motor response)
+명령에 따른다. (obeys commands)
+6
+통증 자극에 국재성 반응이 있다. 22ま
+(moves to localized pain)
+ex) 꼬집은 부위로 손이 정확히 올라온다.
+(예전에는 nipple을 꼬집었으나, 문제가 될 수 있어 어깨를 꼬집는다.)
+5
+통증 자극에 도피성 반응이 있다.
+(flexion/withdrawal from pain)
+ex) 꼬집은 쪽으로 손이 ‘가까이’ 옴. 정확히는
+올라오지 못한다.
+4
+통증 자극에 이상 굴절 반응을 보인다.
+(abnormal flexion(decorticate))
+3
+통증 자극에 이상 신전 반응을 보인다.
+(abnormal extension(decerebrate))
+2
+운동 반응이 없다.(No response)
+1
+(예시를 주고 GCS 몇 점에 해당하는지를 출제하시겠다는 정보를 흘려주셨습니다)
+1. 중요도가 클수록 많은 점수가 배분되어 있다. (운동>언어>눈)
+2. 두부손상환자들은 글라스고우 혼수계수의 점수에 따라 나뉨
+┏ GCS 3~8 : 중증 (Severe)
+┣ GCS 9~12 : 중등도 (Moderate)
+┗ GCS 13~15 : 경증 (Mild)
+3점 : coma 상태 (1+1+1은 모든 항목이 최하점 -> 반응이 아예 없음) / 15점 : 만점
+GCS는 동공반사, 뇌간 반사(brain stem response)의 정보는 알 수 없고, 기관 삽관시 verbal response가 전혀 기록되지 않아 정확한 평가가 어렵다.
+→ 그래도 환자의 상태를 이미지화 할 수 있기 때문에 응급실 외상환자에서 가장 많이 쓰는 방법이다.
+43. Glasgow coma scale(GCS)에 대하여 적으시오. (03년)
+43. 정답:
+두부 손상 환자의 의식상태를 평가하는 것으로
+주로 뇌혈관 질환이나 두부 손상환자의 의식상태를 평가하는 기준으로 이용된다.
+환자의 안구 개폐, 음성에 대한 반응, 운동반응을
+평가하여 점수를 합산한 것으로 각 반응의 합은
+3~15점이다.
+정상인 : 15점 (의식이 나쁠수록 감소)
+GCS 8점 이하는 중증으로 정의
+44. 사고 후 환자가 통증에 눈을 뜨며, 자극에 신음소리만 내고통증에 비정상적 굴전을 보인다면 GCS는 얼마인가?
+① 4 ② 5 ③ 6 ④ 7 ⑤ 8
+44. 정답: ④
+통증에 눈 뜬다 : 2점
+자극에 신음소리 낸다 : 2점
+통증에 비정상적 굴전을 보인다 : 3점
+2+2+3 = 7점
+45. Glasgow Coma Scale (GCS) 설명 중 틀린 것은? (05년)
+① GCS를 이용하여 의식 상태는 정확히 평가한다.
+② 동공 반응 검사, 동공 크기를 본다.
+③ 감각기능과 운동기능에 대한 신경학적 검사를
+시행한다.
+④ 노혈관 질환이나 두부 손상 환자의 의식상태를
+평가하는 기준으로 이용되고 있다.
+⑤ 혈압, 호흡수, 의식 상태를 관찰한다.
+45. 정답: ⑤ 혈압, 호흡수, 의식 상태를 관찰하는 것은 Reversed Trauma Score입니다.
+22
+미만성 축삭 손상(DAI) 2등급에 해당하는 것은?
+① 뇌량에 국한된 손상
+② 대뇌 반구 백색질에 국한된 손상
+③ 뇌간부에 국한된 손상
+④ 1등급에 더하여 뇌량에 국소적 출혈
+⑤ 전두엽에 국소적 출혈
+답: ④
+DAI의 분류는 1등급, 2등급, 3등급으로 분류되며, 2023년에 교수님이 새로 가르치신 내용입니다.
+⦁1등급 : 뇌량(corpus callosum), 대뇌반구의 백질부, 뇌간부에 국한된 손상
+⦁2등급 : 1등급에 더해 뇌량(corpus callosum)에 국소성 출혈이 동반
+⦁3등급 : 2등급에 더해 뇌간(brain stem) 상부에 국소성 출혈이 동반
+→ 학생 수준에서 구별할 필요는 없다고 하셨으나 출제하셨습니다. 교수님의 말을 함부로 믿지마세요..
+3) Diffuse axonal injuries, DAI (이 term이 매우 중요)　21~23pま16ま19ま,20ま
+(미만성 축삭손상- axon에 문제 생겨 의식장애 나타남, 신경외과에서 흔히 쓰는 용어)
+(1) 정의 : ① 뇌 CT소견에서 혼수의 원인이 되는 병소가 없으면서
+② 임상적으로 혼수 상태(coma)가 6시간 이상 지속되는 경우
+CT를 찍었을 때 원인이 안보임 → 왜 ?
+: 원래 CT는 출혈이 잘 보이나, 작은 출혈에서는 CT보다 MRI가 더 잘 보이기 때문
+(2) 특징적 MRI 소견 : 뇌량, 대뇌 기저핵, 뇌실 주위 및 상소뇌각 등의 작은 출혈
+∴ CT에서는 못찾고 MRI에서는 찾고, 위의 focal brain injury에 해당사항이 없지만 의식이 없는 상태.
+(MRI가 흔치 않을 땐 임상적 진단명에 가까웠지만, 요즘은 MRI를 잘 찍기 때문에 쉽게 진단 가능)
+(교과서에 CT 소견이라고 잘못 나와있음. MRI 소견이 맞다.)
+첫 번째 그림과 두 번째 그림에서 오른쪽 하단부에 검은 sign이 나타남.
+네 번째 그림에서 lat. ventricle 주변에 검은 sign들이 보임.
+(23년도에는 그림이 없었습니다. 참고로만 보시면 될 듯합니다.)
+(3) DAI의 분류 23‘)올해 강의안 추가하셨다고 하심 (학생 수준에서 구별할 필요는 없다고 하셨습니다.)
+⦁1등급 : 뇌량(corpus callosum), 대뇌반구의 백질부, 뇌간부에 국한된 손상
+⦁2등급 : 1등급에 더해 뇌량(corpus callosum)에 국소성 출혈이 동반
+⦁3등급 : 2등급에 더해 뇌간(brain stem) 상부에 국소성 출혈이 동반
+→ 임상의사들이 주로 쓰는 분류법은 아니며, 영상의학과에서 환자의 severity를 평가하기 위해 사용
+처음 출제된 내용입니다.
+② 동측의 동공 산대(산동)이 발생합니다.
+③ 초승달 모양의 고음영이 관찰되는 것은 급성경막하출혈입니다. 급성경막외출혈에서는 볼록렌즈 모양의 고음영이 관찰됩니다.
+④ Lucid interval이 있는데 증상이 없다고 경과 관찰? 이게 맞나.. 싶으신 분들도 계실텐데요. lucid interval은 정신을 다시 찾았다고 하더라도 다시 의식을 잃게 되므로 증상이 없다고 해석할 수 없습니다. 따라서 증상이 없으면 경과 관찰은 맞는 선지입니다.
+⑤ Craniotomy를 했는데도 출혈이 잘 안잡힐 경우에는 mid. meningeal a.가 나오는 foramen spinosum 부분을 지져 출혈을 잡습니다. foramen ovale와는 관련이 없습니다.
+5) 경막 외 출혈 (Epidural hematoma) 18,22,23pま16,21,22ま
+(1) 정의 : 두개골(skull)의 내면과 경막(dura mater)사이에 혈종 형성
+(2) 손상 혈관 : middle meningeal vessel 중 특히 a. (m/c) ← common carotid artery
+diploic vein(판간층 정맥, skull에 존재), venous sinus
+middle meningeal vessel은 foramen spinosum 타고 들어옴
+그림 설명
+위 스컬 그림에서 ant. br. of mid. meningeal a.에서 출혈 시, 경막외혈종 발생.
+좌측 그림에서, dura mater와 scalp 사이에서 혈종이 나타남 (dura에 의해 보호받긴 함).
+(skull 바깥쪽에도 혈액이 고인 것처럼 묘사됐지만, 실제로는 skull 안으로 hemorrhage가 일어나는 것이 흔함)
+3. Craniotomy를 했는데 출혈이 잘 안잡힐 때, foramen spinosum 부분을 지져 출혈을 잡는다. 22ま
+(3) 임상증상 : 두통, 구토, 오심, 의식의 변화, 편마비, 동공산동
+- 그래도 임상 의사가 보는 관점에선 착한 질환이다.
+→ dura는 brain에 대한 강력한 protection effect가 있어 epidural hematoma가 발생해도 빨리 수술해주면 손상이 심하지 않아 예후가 좋다. 23Pま
+※ 고전적 세 징후(classic triad) 22ま 23Pま
+: lucid interval(청명기), contralateral hemiparesis(반대측 편마비), mydriasis(동측 동공산대)
+(23년도에 교수님은 반대측 동공산대라고 하셨으나, 작년까지 동측 동공산대로 수업하셨고, 찾아보니 동측 동공산대가 맞습니다.)
+◉ Kernohan’s notch 22ま (학생 수준에서는 이것까지 알 필요는 없음)
+: 외상에 의해 측두엽의 hernia가 발생한 경우 반대측 대뇌각이 압박당하여 동측의 편마비가 나타남
+→ cortical spinal tract는 한번 교차가 일어나므로 epidural hematoma가 발생하면 반대쪽에 편마비가 나타나야 하는데 동측 편마비가 나타남. 이유는 반대측 대뇌각이 압박되기 때문!
+(4) 특징 : 청명기(lucid interval)이 없으면 예후 불량
+Posterior EDH: post. fossa 쪽은 연수의 압박으로 급사 가능 (소뇌, 뇌교, 연수 영향)
+- Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기
+: 외상 후 정신을 잃음 → 의식을 다시 찾음 → 혈종이 늘어나면 다시 의식을 잃음
+dura와 skull 사이 hemorrhage라서 뇌를 누를 뿐, 뇌에 손상이 없어 예후가 좋은 편.
+(5) 진단 : 볼록렌즈 모양의 high density한 음영이 있으면 진단
+: 좌측두정부에 볼록렌즈모양의 고밀도혈종 관찰됨,
+(6) 치료 : 응급수술 및 보존치료 → 경우에 따라 수술을 하기도 하고, 안하기도 한다.
+① 보존치료를 하는 경우
+: CT상엔 나타나지만 증상은 없거나, 경미한 신경학적 결손 보일 경우
+= 혈종 양<40cc, 약간 drowsy 상태 22ま
+ 이럴 때엔 수술보단 보존적 치료가 우선된다.
+② 수술을 하는 경우 22ま
+: 혼수상태이거나 국소적 신경학적 결손 보일 경우, 출혈이 심한 경우
+= 혈종 양>40cc or 정중선의 변위 심할 경우, 반대측 마비나 동공산대 등의 증상이 보일 때
+(7) 임상 케이스 23Pま
+① 35세 남자, 의식저하, 술 먹고 목욕탕에서 넘어져서 의식 저하로 입원
+선지같이 고체에
+가까운 딱딱한 피
+왼쪽 사진에서 파란선으로 쳐진 부분은 tentorium cerebelli로, 대뇌와 소뇌를 구분
+: 윗부분은 supratentorium, 아랫부분은 infratentorium이다.
+tentorium cerebelli 부근에 있는 transverse sinus와 sigmoid sinus 등의 정맥이 혈종에 의해 눌림.
+이 환자는 예후가 좋았지만 보통 수술을 안하면 죽고 수술을 하면 장애가 남아 어떻게 할지 고민중이지만 일단은 당연히 수술 해야함.
+bone의 연속성이 끊어진 것을 볼 수 있음.
+epidural hematoma 관찰됨(빨강) shadow를 다 없앤 bone setting CT
+subarchnoid hemorrhage 관찰됨(연두) linear한 skull fracture(금이 감) 관찰됨.
+ 의식도 나쁘고 혈종도 많이 있으므로, 응급수술 시행함.
+: 수술 몇 개월 후, 혈종이 많이 사라진 상태; cerebellum이 심하게 눌렸었기 때문에 injury가 남긴 함.
+그래서 여전히 어지럼증 호소. → epidural hemorrhage는 그래도 극적으로 좋아질 수 있다.
+王ま
+2. 교통 사고로 뇌손상을 입은 CT 소견이다 가장 적절한 진단명은?
+1) 뇌 좌상
+2) 경막하 출혈
+3) 경막외 출혈
+4) 뇌실질 내 출혈
+5) 거미막하 출혈
+(이렇게 시험 내면 아무도 틀릴 수가 없다고 하셨습니다)
+<16 기출>
+33. 급성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다
+② 예후가 좋지 못해서 대부분의 사망률이 50% 이상이다.
+③ 혈종의 양이 적고 두 개강 내압 상승 징후 없을때는 경과 관찰 한다.
+④ 혈종의 양이 많고 신경학적 상태가 불량하면 즉시 수술한다.
+⑤ MRI가 CT보다 급성 두부 손상 환자에서 기본적 영상 촬영 방법이다.
+=> <급성 경막 하 출혈>
+- subdural hematoma : 뇌경막과 지주막 사이에 혈종이 형성되었을 때를 말함.
+- 예후가 매우 좋지 못하고, 사망률은 60% 이상이고 생존한 경우라도 심한 후유 장애
+: brain과 dura 사이에서 혈종이 생기고 뇌를 압박하니 뇌손상 심하고 후유증도 심함
+- 외상성 충격 : bridging vein 손상(이 vein이 손상되면 sagital sinus로 들어가는 blood가 전부 congestion되어버려 brain 자체가 망가져버린다고 합니당.)
+- 임상 증상 : 두부 외상 후 급성 의식 소실
+- 진단 : 초승달 모양 고밀도 음영(하얗게 보임), mass effect
+- 치료 : 응급 개두술 및 보존적 치료 (뇌가 땡땡 붓기 때문에 그래서 뼈를 빼면 또 축구공만큼 부어서 수술 시 scalp가 안 덮이기도 함)
+만약, CT상 초승달모양의 고밀도 음영이 보이나 mass effect가 심하게 보이지 않고, 의식이 명료하다면 수술보다 경과 관찰을 한다.
+<14 기출>
+90. 68세 할머니가 화장실에서 넘어진 이후 의식 소실을 주소로 내원하여 시행한 CT 소견이다. 옳은 설명은?
+1. 사망률은 30% 미만이다.
+2. 경막외 출혈이 가장 가까운 진단명이다.
+3. 의식이 나빠지면 수술을 고려 할 수 있다.
+4. 원인 혈관은 middle meningeal artery 가능성이 가장 많다.
+5. 청명기가 환자에게 관찰 되는 경우가 많다.
+=> 3번: (교수님께서 수업시간에 CT사진을 보여주시면서 설명해주신 부분입니다.)
+64세 할머니, 아스피린복용 중이었고, 의식명료합니다. 저 정도면 mass effect있다고 보지 않고, 아스피린이 수술방해하기 때문에 바로 수술하지 않고 지켜봅니다. 하지만 몇 시간 후 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야 합니다. 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야합니다.
+24
+교통사고 이후 의식저하 주소로 응급실에 내원한 환자의 CT 소견이다. 가장 적절한 진단명은?
+① 경막외 출혈
+② 뇌내 출혈
+③ 뇌 좌상 (급성 경막하 출혈로 복원된 선지도 있음)
+④ 거미막하 출혈
+⑤ 미만성 축삭 손상
+답: ②
+교수님이 수업시간에 보여주신 사진입니다. 진단명은 Traumatic intracerebral hematoma입니다.
+따라서 답은 ② 뇌내 출혈입니다.
+볼록렌즈 모양도, 초승달 모양도 보이지 않아 ①, ②를 제외하였고 교통사고 이후 응급실에 내원, 회백색 저밀도 음영도 아니므로 5도 제외하면 뇌실질내 출혈과 외상성 거미막하 출혈이 남습니다. 수업하신 내용이 아니라 고민 중이었는데 피드백 시간에 교수님께서 ④ 외상성 거미막하 출혈이 답이라고 말씀해 주셨습니다.
+단 두 명만이 맞춘 내용이라고 하네요. 사진 눈에 익히고 들어가세요.
+39
+교통사고 이후 의식저하 주소로 응급실에 내원한 환자의 CT 소견이다. 가장 적절한 진단명은?
+① 경막외 출혈
+② 뇌 좌상
+③ 뇌내 출혈
+④ 거미막하 출혈
+⑤ 미만성 축삭 손상
+25
+두통을 호소하는 55세 남자 환자의 CT이다. 해당 질환에 대한 설명으로 옳은 것은?
+① 알콜 중독자와 간질 환자에게서 호발
+② 급성보다 예후가 안 좋다
+③ 젊은 연령 호발
+④ 동맥 손상으로 인한 현상
+⑤ 개두술이 권장된다
+답: ①
+좌측 전두-두정엽 쪽에 등밀도 음영의 만성경막하혈종이 관찰됩니다. 만성경막하혈종은 고령, 뇌 위축 환자에게서 호발하며 major하지 않고 minor한 trauma를 자주 받는 환자에게서 호발합니다. 출혈 발생 시기로부터 3주 이상 지나 증상이 서서히 발생하면서 자각하여 진단됩니다.
+① 알콜 중독자와 간질 환자는 몸을 제대로 가눌 수 없으므로 minor한 외상을 입을 확률이 높아 만성경막하출혈이 발생할 확률이 높습니다.
+② 급성경막하출혈이 훨씬 예후가 좋지 않습니다.
+④ 동맥이 아닌, bridging vein이 손상되어 혈종의 크기가 서서히 증가합니다
+⑤ 개두술이 아닌, 천공 배액술을 시행합니다.
+7) 만성 경막하 출혈 (Chronic subdural hematoma) 18,21~23Pま16ま19ま22ま
+(1) 정의 : 경막 아래에 출혈이 발생한 질환으로, 출혈 발생 시기부터 3주 이상 지난 출혈을 말함
+(2) 특징 : 급성보다 예후가 좋다.
+고령, 영유아(영유아는 좀 아닌 것 같다고 하심), 뇌 위축 환자에게서 호발
+↳ 노인 환자의 뇌는 atrophy가 되어 있어 뼈와 뇌 사이에 공간이 있고 서서히 피가 차게 됨. 수주에 걸쳐 서서히 진행.
+ex) 교통사고 발생 후 바로 CT 찍었을 땐 멀쩡함. 3개월 후 서서히 두통이 오거나 한쪽 힘이 떨어지는 것 같다 → 전형적인 chronic subdural hematoma
+(3) 임상특징 : 두통 및 의식 장애 호소, 약간의 근력저하.
+① 초기증상 : 두통, 구토, 현기증, 편마비, 언어장애 등이 나타날 수 있으며
+특히 노인은 정신착란, 기억장애 등이 주 증상으로 나타날 수 있다.
+② 두통, grade 4 정도의 편마비, 언어장애, 과거의 경한 뇌손상병력이 있을 때에 CT 촬영 후, 만성 경막하출혈로 진단될 확률이 높다.
+→ 신경외과에서 CT나 MRI를 찍어봐야함. 찍어보면 특이하게 고밀도가 아닌, 저밀도 음영이 나타남.
+고밀도든 저밀도든 출혈이 뇌를 누르는건 같으므로 midline shifting이 일어남.
+모든 환자에서 그러듯이 출혈이 적고 종괴가 없으면 보존적 치료. 출혈이 많고 뇌를 누르고 있으 면 scalp를 열어 치료. 그러나 여기선 절개하는 개념이 아닌, 구멍을 뚫어주는 개념.
+⇒ 만성경막하출혈에서는 급성과 달리 피가 단단히 굳지 않아 흐르는 액체 상태로 존재하므로 절개하여 제거할 필요 없이(뚜껑을 열지 말고), 구멍을 뚫어 뇌의 pulsation에 의해 자연스럽게 흘러나오게끔 치료한다.
+(4) 기전 : minor head injury → Bridging vein 손상 → 이차적 혈종 크기 서서히 증가
+(5) 진단 : 외상 이후 3주 이후에 CT검사 상 저밀도 음영 나타남, 중앙선 이동 23Pま
+(A):　ventricle 안에 있는 CSF가 검은색으로 나타나는데 좌측에는 ventricle이 눌려서 안보임. brain cortex에 등밀도 음영의 만성 경막하혈종이 나타남. (색이 비슷)
+만약, 고밀도 음영으로 나타났다면, 급성 경막하혈종으로 판단!
+: 좌측 전두-두정엽 쪽에 등밀도 음영의 만성 경막하혈종이 관찰되면, 이로 인한 심한 통증, 뇌실 압박 및 정중선 편위가 나타난다.
+(5) 치료 : 혈종이 작고 종괴효과 없으면, 경과 계속 관찰.
+종괴효과 있으면 천공 배액술 시행. 23Pま
+(천공 배액술:　간단히 skull에 구멍을 뚫어서 dura mater를 찢고 혈종을 배액)
+(6) 임상 케이스
+① 55세 남자, 우측근력 저하 22ま
+(강의안에는 좌측근력저하라고 나와 있었으나 교수님은 강의 중 우측근력저하로 설명하셨고, 여쭤본 결과 우측근력저하가 맞습니다.
+아마 몇주전에 머리 외상이 있었을 것이고, 2~3일 정도 전부터 근력이 저하됐을 것.
+- CT 결과, brain의 색과 비슷한 옅은 회백색의 음영이 관찰 → Chronic subdural hematoma
+- brain 색은 회색, CSF 색은 검정색
+: 하얗게 조금씩 있는 부분은 focal하게 hematoma가 존재하는 것이고, brain과 색이 유사한 부분은 fluid가 차 있는 것
+mid line이 shifting 되어있음 = asymmetric
+→ brain image는 symmetric한가 asymmetric한가를 보는게 중요하다. 23Pま
+아주 드물게 symmetric한 이미지가 있는데, 그런 것을 제외하고는 무언가 pathology가 있겠구나 생각하고 협진해야 함.
+- mass effect에 의해서 한쪽이 눌려 Lt. ventricle (CSF가 차있는 검정색 부분)이 사라짐
+: 왼쪽의 동그라미부분에서, 피를 drain시킬 때 뚫었던 구멍이 보인다.
+구멍 뚫어서 chronic SDH을 drain함에 따라, 서서히 펴지고 뇌 압박이 감소하게 된다.
+따라서 오른쪽에선, 수술 시행 후 ventricle이 다시 보이게 됨 → 우측 근력도 다시 돌아올 것
+4. 65세 남자가 2일 전 부터 두통, 의식 혼탁, 우측 반신 운동 부전으로 내원 하였다.
+신경학적 검사 상 babinski 징후, papilledema 가 있었으며, 이 환자는 6주 전 술 마신 뒤
+머리를 다쳐서 두피 봉합 수술을 한 적이 있었다. 가장 적절한 진단은?
+1) 급성 뇌경색 2) 급성 뇌경막외 출혈 3) 만성 경막하 출혈
+4) 외상성 뇌동정맥 교통 5) 급성 뇌경동맥 폐쇄
+=>두부 외상 후 3주 이상 경과되어 두통, 편마비, 착란, 의식장애를 일으키는 것은 만성 경막하 출혈
+history만 보고도 어떤 진단이 내려질지 가늠할 수 있다.
+③ 63세 남자, 좌측 편마비 상태. 2021, 2022, 2023년에는 수업하지 않으셨습니다.
+- 고밀도 음영이 관찰 → Acute subdural hematoma
+- 의식이 명료한 상태여서 지켜보기로 함
+- 며칠 뒤 hematoma 늘어나고 의식 수준이 안 좋아져서 수술 결정
+: 구멍 뚫어 배액을 실시하여, 일시적으로 mass effect가 사라졌음.
+: 수술 6일 째에, 매우 상태가 나빠지며 intracranial hemorrhage이 생기며
+뇌팽창으로 인한 뇌출혈이 발생 ( 일반적인case는 아님 )
+④ 63세 남자, 의식 저하
+: 뇌 실질 안에 focal한 혈종 나타남.
+→ Traumatic Intracerebral Hematoma (T-ICH)
+: 심하지 않아 수술하진 않고 진단명만 붙여주고 보존적 치료함.
+⑤ 17세 남자, 교통사고로 인해 coma상태로 입원.
+- subdural hematoma가 관찰됨, 의식이 나쁘면 뇌압이 굉장히 높다.
+예후가 매우 안 좋아보이지만 17살이라 젊어서 수술을 안 할 수도 없어 굉장히 난감한 상황이었다고 하심.
+- 수술 대상은 아니었지만 이미 coma상태였고, 보호자가 적극적으로 환자의 뇌압 조절을 원했음
+따라서 높은 ICP를 낮추고자 양쪽 머리뼈를 잘라주는 수술 시행.
+수술 후 4일째에, 뇌가 점점 부어올라서 검은색으로 변하고 (black brain) 뇌가 죽어 사망.
+수술해도 예후가 안좋고 수술안하면 더 좋지 않다. 결국 사망.
+scalp를 local로 incision한 후 skull에 구멍을 뚫는다. chronic subdural은 액체이기 때문에 뚜껑을 안열어도 된다. dura에 구멍을 내면 dura 밑에 있는 fluid가 나오게 된다. 대부분의 병원에서는 구멍을 하나 뚫고 관을 삽입하여 뇌의 pulsation을 이용해 hematoma를 빼게 된다.
+위 사진에서는 구멍을 2개 뚫고 위에서 fluid를 흘려보내면 hematoma가 밑에 있는 구멍으로 흘려져 나온다.
+<해설> 정답률 40%
+<Case #3>
+55세 남자 좌측 근력저하
+brain 색은 회색, CSF 색은 검정색
+좌반구에 brain 색보다 옅은 회백색의 음영이 관찰
+(만일 명확하게 밝았으면 blood clot!!)
+회백색의 음영 → fluid 형태의 bleeding
+∴ 만성 경막 하 출혈로 진단!
+<수술 후>
+좌반구에 안보이던 뇌실이 다시 정상적으로 보이면서
+약간의 만성 경막 하 출혈이 남아있지만 거의 완전히 회복됨
+13년도
+2. 65세 남자가 2일전 시작된 두통으로 내원하였다. 병력청취상 6주전 자전거를 타고 가다가 넘어져서 두피를 다쳤다고 한다. 내원하여 시행한 두부 전신화 소견이다. 다음 중 가장 적절한 진단명은?
+1) 급성 뇌경색
+2) 급성 경막외 출혈
+3) 만성 경막하 출혈
+4) 외상성 뇌동정맥 교통
+5) 급성 경막하 출혈
+(13년기출: 사진 비슷한 걸로 넣음)
+44
+경미한 두부교상의 영역이 확인되나 반수에서 특별한 지남력문제 없고 주로 노령환자에서 관찰되는 병명은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성경막하출혈
+답 : ⑤
+78
+만성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다.
+② 급성 경막하 출혈에 비해 예후가 좋다.
+③ 주로 고령에 발생한다.
+④ mass effect가 있으면 수술적 처치를 시행한다.
+⑤ 영상 사진에서 초승달 모양의 고밀도 음영으로 나타난다.
+답 : ⑤
+81
+65세 남자가 2일전부터 두통 및 우측 반신 운동부전으로 내원하였다. 이 환자는 6주전
+술 마신 뒤 머리를 다쳐서 두피 봉합 수술을 한 적이 있었다. 가장 가능성 있는 진단명은?
+① 경막외 출혈
+② 경막하 출혈
+③ 뇌실질내 출혈
+④ 외상성 거미막하 출혈
+⑤ 만성 경막하 출혈
+답 : ⑤
+65세 남자가 2일 전 부터 두통, 의식 혼탁, 우측 반신 운동 부전으로 내원 하였다. 신경학적 검사 상 babinski 징후, papilledema 가 있었으며 이환자는 6주 전 술 마신 뒤 머리를 다쳐서 두피 봉합 수술을 한 적이 있었다. 가장 적절한 진단은?
+① 급성 뇌경색 ② 급성 뇌경막외 출혈 ③ 만성 경막하 출혈
+④ 외상성 뇌동정맥 교통 ⑤ 급성 뇌경동맥 폐쇄
+답 : ③
+=> <해설> 두부 외상 후 3주 이상 경과되어 두통, 편마비, 착란, 의식장애 :→ 만성 경막하 혈종
+<2022 기출>
+26
+GCS motor response에서 localized 반응은 몇 점인가?
+① 6
+② 5
+③ 4
+④ 3
+⑤ 2
+답: ②
+move to localized pain은 GCS motor response에서 5점입니다.
+1) Glasgow coma scale (GCS) 22ま,21ま,20ま,19ま,18ま, 중요하다고 강조
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다. (spontaneously)
+ex) 혼자 알아서 뜬다
+4
+명령에 따라 눈을 뜬다. (To command)
+ex) 눈뜨세요 했을 때 뜬다
+3
+통증 자극에 의해서 눈을 뜬다. (To pain)
+ex) 꼬집으면 뜬다
+2
+전혀 눈을 뜨지 않는다. (No response)
+1
+최량의 언어 반응
+(best verbal response)
+적절하고 지남력이 있다.
+(Oriented to time, place, person)
+5
+지남력이 없고 혼돈된 말을 한다. (Confused)
+ex) 헛소리로 대답
+4
+부적절하고 혼돈된 말을 한다.(inappropriate words)
+ex) 간단하고 부적절한 단어 구사하며 대화
+3
+이해할 수 없는 소리를 낸다.
+(incomprehensive sound, No Word)
+ex) 알아듣지 못하는 말을 한다
+2
+소리를 내지 못한다. (No Sound)
+1
+최상의 운동 반응
+(best motor response)
+명령에 따른다. (obeys commands)
+6
+통증 자극에 국재성 반응이 있다.
+(moves to localized pain)
+ex) 손이 꼬집은 쪽으로 정확히 옴
+5
+통증 자극에 도피성 반응이 있다.
+(flexion/withdrawal from pain)
+ex) 꼬집은 쪽으로 손이 ‘가까이’ 옴
+4
+통증 자극에 이상 굴절 반응을 보인다.
+(abnormal flexion(decorticate))
+3
+통증 자극에 이상 신전 반응을 보인다.
+(abnormal extension(decerebrate))
+2
+운동 반응이 없다.(No response)
+1
+1. 중요도가 클수록 많은 점수가 배분되어 있다. (운동>언어>눈)
+2. 두부손상환자들은 글라스고우 혼수계수의 점수에 따라 나뉨
+┏ GCS 3~8 : 중증 (Severe)
+┣ GCS 9~12 : 중등도 (Moderate)
+┗ GCS 13~15 : 경증 (Mild)
+3점 : coma 상태 (1+1+1은 모든 항목이 최하점 -> 반응이 아예 없음) / 15점 : 만점
+GCS는 동공 대광 반사, 뇌간 반사의 정보는 없고, 기관 삽관 시 정확한 평가가 어렵다.
+21년도
+자극을 주어야 눈을 뜸 = 2점
+혼돈된 답을 함 = 4점
+명령에 따라 운동 반응이 가능 = 6점
+따라서 12점이 답입니다.
+41
+명령에 눈을 뜨고 혼돈된 말을 하며 명령에 따르는 경우 GCS 점수는?
+① 15
+② 13
+③ 11
+④ 9
+⑤ 8
+답 : ②
+GCS는 매년 출제되고 있으며 올해는 16년도 기출문제와 동일하게! 나왔습니다.
+명령에 따라 눈을 뜬다 → 3점
+혼돈된 말 → 3점, 4점 모두 혼돈된 말이지만 선지에 12가 없으므로 4점입니다!
+명령에 따른 운동 반응 → 6점
+03-05년에 출제된 적이 있네요!
+43. Glasgow coma scale(GCS)에 대하여 적으시오. (03년)
+43. 정답:
+두부 손상 환자의 의식상태를 평가하는 것으로
+주로 뇌혈관 질환이나 두부 손상환자의 의식상태를 평가하는 기준으로 이용된다.
+환자의 안구 개폐, 음성에 대한 반응, 운동반응을
+평가하여 점수를 합산한 것으로 각 반응의 합은
+3~15점이다.
+정상인 : 15점 (의식이 나쁠수록 감소)
+GCS 8점 이하는 중증으로 정의
+44. 사고 후 환자가 통증에 눈을 뜨며, 자극에 신음소리만 내고통증에 비정상적 굴전을 보인다면 GCS는 얼마인가?
+① 4 ② 5 ③ 6 ④ 7 ⑤ 8
+44. 정답: ④
+통증에 눈 뜬다 : 2점
+자극에 신음소리 낸다 : 2점
+통증에 비정상적 굴전을 보인다 : 3점
+2+2+3 = 7점
+45. Glasgow Coma Scale (GCS) 설명 중 틀린 것은? (05년)
+① GCS를 이용하여 의식 상태는 정확히 평가한다.
+② 동공 반응 검사, 동공 크기를 본다.
+③ 감각기능과 운동기능에 대한 신경학적 검사를
+시행한다.
+④ 노혈관 질환이나 두부 손상 환자의 의식상태를
+평가하는 기준으로 이용되고 있다.
+⑤ 혈압, 호흡수, 의식 상태를 관찰한다.
+45. 정답: ⑤ 혈압, 호흡수, 의식 상태를 관찰하는 것은 Reversed Trauma Score입니다.
+27
+의식 수준의 분류(Dejong)에서 외부 자극에 눈을 뜨거나 간단한 반응을 보이는 경우는?
+① Alert
+② Drowsy
+③ Stupor
+④ Semicoma
+⑤ Coma
+답: ④ ③
+21년도에 완전히 동일한 문제가 출제되었습니다.
+외부 자극에 눈을 뜨거나 간단한 반응을 보이는 상태는 semicoma입니다.
+4) 의식 수준의 분류 (Dejong 분류) 22pま21ま,20pま,19pま,18pま,17ま
+Alert(청명)
+의식이 깨끗하고 정상적 상태
+Drowsy(기면)
+소리를 지르면 눈을 떴다가 가만히 있으면 잠드는 상태, 의사소통 가능
+; 술 먹은 상태와 비슷함, 말귀를 알아먹음
+Stupor(혼미)
+외부 자극에 눈을 뜨거나, 간단한 행동을 보이는 상태,
+말귀를 못알아먹는 상태, 꼬집었을 때 정확히 localization을 함.
+Semicoma(반혼수)
+강한 자극에 최소한의 반응만 보이는 상태,
+flexor, extensor response가 나타남
+Coma(혼수)
+외부 자극에 반응이 없는 상태
+1. Obey command (지시사항 따름) : drowsy까지 가능
+2. Alert, Drowsy 제외하고 나머지를 coma로 통칭하는 경우도 있는데, 위의 표처럼 더 세분화해서 구분하길 바람.
+21년도는 완전히 동일해서 수록 안 함.
+① kernohan’s notch는 외상에 의해 반대측 대뇌각이 압박당하여 동측의 편마비가 나타나는 경우이다.
+② 주로 반대쪽 마비가 발생한다.
+③ 동측 동공 산대가 일어난다.
+④ 출혈량이 40ml 미만이면 보존적 치료를 한다.
+⑤ 경막외 혈종은 mid. meningeal vessel 손상으로 생긴다. mid. meningeal vessel은 foramen spinosum 타고 들어온다.
+5) 경막 외 혈종 (Epidural hematoma) 22pま21ま, 19ま, 18pま, 16ま
+(1) 정의 : 두개골(skull)의 내면과 경막(dura mater)사이에 혈종 형성
+(2) 손상 혈관 : middle meningeal vessel 중 특히 a. (m/c) ← common carotid artery
+diploic vein(판간층 정맥, skull안에 존재), venous sinus
+middle meningeal vessel은 foramen spinosum타고 들어옴
+그림 설명
+위 스컬 그림에서 ant. br. of mid. meningeal a.에서 출혈 시, 경막외혈종 발생.
+좌측 그림에서, dura mater와 scalp 사이에서 혈종이 나타남 (dura에 의해 보호받긴 함).
+(skull 바깥쪽에도 혈액이 고인 것처럼 묘사됐지만, 실제로는 skull 안으로 hemorrhage가 일어나는 것이 흔함)
+(3) 임상증상 : 두통, 구토, 오심, 의식의 변화, 편마비, 동공산동
+※ 고전적 세 징후(classic triad)
+: lucid interval(청명기), contralateral hemiparesis(반대측 편마비), mydriasis(동층 동공산대)
+참고) Kernohan’s notch : 외상에 의해 반대측 대뇌각이 압박당하여 동측의 편마비가 나타나는 경우
+(4) 특징 : 청명기(lucid interval)이 없으면 예후 불량
+Posterior EDH: 연수의 압박으로 급사 가능 (소뇌, 뇌교, 연수 영향)
+- Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기
+:외상 후 정신을 잃음 → 의식을 다시 찾음 → 혈종이 늘어나면 다시 잃어버림
+dura와 skull 사이 hemorrhage라서 뇌를 누를 뿐, 뇌에 손상이 없어 예후가 좋은 편.
+(5) 진단 : 볼록렌즈 모양의 high density한 음영이 있으면 진단
+: 좌측두정부에 볼록렌즈모양의 고밀도혈종 관찰됨,
+(6) 치료 : 응급수술 및 보존치료 → 경우에 따라 수술을 하기도 하고, 안하기도 한다.
+① 보존치료를 하는 경우
+: CT상엔 나타나지만 증상은 없거나, 경미한 신경학적 결손 보일 경우
+= 혈종 양<40cc, 약간 drowsy상태
+ 이럴 때엔 수술보단 보존적 치료가 우선된다.
+② 수술을 하는 경우
+: 혼수상태이거나 국소적 신경학적 결손 보일 경우, 출혈이 심한 경우
+= 혈종 양>40cc or 정중선의 변위 심할 경우, 반대측 마비나 동공산대 등의 증상이 보일 때
+(7) 임상 케이스
+① 35세 남자, 의식저하, 술 먹고 목욕탕에서 넘어져서 의식 저하로 입원
+선지같이 고체에
+가까운 딱딱한 피
+bone의 연속성이 끊어진 것을 볼 수 있음.
+epidural hematoma 관찰됨(빨강) linear한 skull fracture 관찰됨.
+subarchnoid hemorrhage 관찰됨(연두)
+ 의식도 나쁘고 혈종도 많이 있으므로, 응급수술 시행함.
+: 수술 후, 혈종이 많이 사라진 상태; cerebellum이 심하게 눌렸기 때문에 injury가 남긴 함.
+그래서 여전히 어지럼증 호소.
+王ま
+2. 교통 사고로 뇌손상을 입은 CT 소견이다 가장 적절한 진단명은?
+1) 뇌 좌상
+2) 경막하 출혈
+3) 경막외 출혈
+4) 뇌실질 내 출혈
+5) 거미막하 출혈
+교수님께서 epidural hematoma 수술 영상 보여주셨습니다.
+=> 어떻게 머리를 다쳐서 의식을 잃어 수술한 사람이 그다음 날에 바로 퇴원할 수 있냐면서... 과장 같다고 하셨습니다.
+=> 볼록렌즈 모양인 것을 볼 수 있습니다.
+=> skull에 금이 갔을 순 있지만, 아까 그림에서 말한 대로
+hematoma는 skull 밖으로 누출이 잘되지 않습니다.
+=> 선지같이 굳어 있는 피를 볼 수 있습니다. (피떡)
+① 일반적으로 lucid interval이 존재한다 (x) ; 경막 외 출혈에 대한 설명입니다.
+② 수술시 의식이 양호하면 예후가 좋다
+③ 임상 증상은 의식이 명료부터 혼수까지 다양하다
+④ 나이가 젊으면 예후에 좋은 영향을 미친다
+⑤ 사망률이 50% 이상이라고 보고된다
+<19 기출>
+45
+84세 여성이 목욕탕에서 넘어져 응급실에 내원하였다. CT사진은 다음과 같다. 가장 가까운 진단명은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성경막하출혈
+답 : ②
+초승달 모양(오목렌즈 모양)이면서 고밀도로 보입니다. 경막하 출혈이네요!
+<16 기출>
+33. 급성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다
+② 예후가 좋지 못해서 대부분의 사망률이 50% 이상이다.
+③ 혈종의 양이 적고 두 개강 내압 상승 징후 없을때는 경과 관찰 한다.
+④ 혈종의 양이 많고 신경학적 상태가 불량하면 즉시 수술한다.
+⑤ MRI가 CT보다 급성 두부 손상 환자에서 기본적 영상 촬영 방법이다.
+=> <급성 경막 하 출혈>
+- subdural hematoma : 뇌경막과 지주막 사이에 혈종이 형성되었을 때를 말함.
+- 예후가 매우 좋지 못하고, 사망률은 60% 이상이고 생존한 경우라도 심한 후유 장애
+: brain과 dura 사이에서 혈종이 생기고 뇌를 압박하니 뇌손상 심하고 후유증도 심함
+- 외상성 충격 : bridging vein 손상(이 vein이 손상되면 sagital sinus로 들어가는 blood가 전부 congestion되어버려 brain 자체가 망가져버린다고 합니당.)
+- 임상 증상 : 두부 외상 후 급성 의식 소실
+- 진단 : 초승달 모양 고밀도 음영(하얗게 보임), mass effect
+- 치료 : 응급 개두술 및 보존적 치료 (뇌가 땡땡 붓기 때문에 그래서 뼈를 빼면 또 축구공만큼 부어서 수술 시 scalp가 안 덮이기도 함)
+만약, CT상 초승달모양의 고밀도 음영이 보이나 mass effect가 심하게 보이지 않고, 의식이 명료하다면 수술보다 경과 관찰을 한다.
+<14 기출>
+90. 68세 할머니가 화장실에서 넘어진 이후 의식 소실을 주소로 내원하여 시행한 CT 소견이다. 옳은 설명은?
+1. 사망률은 30% 미만이다.
+2. 경막외 출혈이 가장 가까운 진단명이다.
+3. 의식이 나빠지면 수술을 고려 할 수 있다.
+4. 원인 혈관은 middle meningeal artery 가능성이 가장 많다.
+5. 청명기가 환자에게 관찰 되는 경우가 많다.
+=> 3번: (교수님께서 수업시간에 CT사진을 보여주시면서 설명해주신 부분입니다.)
+64세 할머니, 아스피린복용 중이었고, 의식명료합니다. 저 정도면 mass effect있다고 보지 않고, 아스피린이 수술방해하기 때문에 바로 수술하지 않고 지켜봅니다. 하지만 몇 시간 후 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야 합니다. 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야합니다.
+29
+교통사고로 인해 외상이 발생한 환자의 CT 사진이다. 병변의 이름은?
+① 경막 외 출혈
+② 뇌 좌상
+③ 뇌내 출혈
+④ 거미막하 출혈
+⑤ 미만성 축삭 손상
+답: ④
+20년도와 완전히 동일한 문제입니다. 그 당시에도, 올해도 수업하지 않으신 내용입니다.
+김종규 교수님의 탈마 문제입니다. 학습부나 강의안 어디에도 그림을 찾을 수 없습니다.
+1. 경막외 출혈 볼록렌즈 모양이 관찰되지 않기 때문에 X
+2. 뇌 좌상 : 뇌실질내에 출혈을 일으키고, 뇌조직에 괴사를 일으키며 뇌부종이 발생하고 두개강내압이 상승해 의식소실이 수분 이상 지속되고 때로는 수시간, 수일간 혼수상태에 빠지는 중증도, 중증의 뇌손상으로 불가역성이다. 구토가 주소로 의식소실이 관찰되지 않기 때문에 X
+3. 뇌내 출혈 : CT에서 뇌 실질 내에 동그랗거나 침범된 소견이 있어야 하나 X
+4. 거미막하 출혈 : subarachnoid space사이로 blood의 pooling이 관찰됩니다
+교수님께서 그림안에 동그라미를 해둔 것을 보니 안에 불가사리 모양의 SAH 소견을 관찰하라는 뜻인 것 같습니다. 원래는 불가사리 모양이 더 뚜렷해야 하나, 제일 가능성 있다 할 수 있습니다.
+(김종규 교수님은 아니나 신경과 교수님과 영상의학과 교수님께 여쭤보니 같은 의견이셨습니다! )
+5. 미만성 축삭손상 : 교통사고 이후 응급실에 내원, 회백색 저밀도 음영 아님 X
+#강의안, 학습부 관련기출이 없어 구글링하였습니다.
+cerebral concussion 뇌 좌상
+subarachnoid hemorrhage 거미막하출혈
+볼록렌즈 모양도, 초승달 모양도 보이지 않아 ①, ②를 제외하였고 교통사고 이후 응급실에 내원, 회백색 저밀도 음영도 아니므로 5도 제외하면 뇌실질내 출혈과 외상성 거미막하 출혈이 남습니다. 수업하신 내용이 아니라 고민 중이었는데 피드백 시간에 교수님께서 ④ 외상성 거미막하 출혈이 답이라고 말씀해 주셨습니다.
+단 두 명만이 맞춘 내용이라고 하네요. 사진 눈에 익히고 들어가세요.
+30
+55세 남자, 두통을 호소하는 환자의 CT이다. 해당 질환에 대한 설명으로 옳은 것은?
+① 알콜 중독자에게서 호발
+② 사고 후 1~2주 후 발현
+③ 젊은 연령 호발
+④ 동맥 손상으로 인함
+⑤ 개두술이 권장됨
+답: ①
+만성 경막하 출혈의 영상소견입니다.
+외상 3주 뒤 발현되고, 고령에서 호발하고, 정맥 손상에 의한 것입니다. 경과관찰하거나 천공 배액술을 시행합니다.
+7) 만성 경막하 출혈 (Chronic subdural hematoma) 22pま21pま19ま,18pま,16ま
+(1) 정의 : 경막 아래에 출혈이 발생한 질환으로, 출혈 발생 시기부터 3주 이상 지난 출혈을 말함
+(2) 특징 : 급성보다 예후가 좋다.
+고령, 영유아, 뇌 위축 환자에게서 호발
+↳ 노인 환자의 뇌는 atrophy가 되어 있어 뼈와 뇌 사이에 공간이 있고 피가 차게 됨
+수주에 걸쳐 서서히 진행.
+(3) 임상특징 : 두통 및 의식 장애 호소, 약간의 근력저하.
+① 초기증상 : 두통, 구토, 현기증, 편마비, 언어장애 등이 나타날 수 있으며
+특히 노인은 정신착란, 기억장애 등이 주 증상으로 나타날 수 있다.
+② 두통, grade 4 정도의 편마비, 언어장애, 과거의 경한 뇌손상병력이 있을 때엔
+CT 촬영 후, 만성 경막하출혈로 진단될 확률이 높다.
+(4) 기전 : minor head injury → Bridging vein 손상 → 이차적 혈종 크기 증가
+(5) 진단 : 외상 이후 3주 이후에 CT검사 상 저밀도 음영 나타남, 중앙선 이동
+: 좌측 전두-두정엽 쪽에 등밀도 음영의 만성 경막하혈종이 관찰되면, 이로 인한 심한 통증, 뇌실 압박 및 정중선 편위가 나타난다.
+(A):　ventricle 안에 있는 CSF가 검은색으로 나타나는데 좌측에는 ventricle이 눌려서 안보임
+brain cortex에 등밀도 음영의 만성 경막하혈종이 나타남.
+만약, 고밀도 음영으로 나타났다면, 급성 경막하혈종으로 판단!
+(5) 치료 : 혈종이 작고 종괴효과 없으면, 경과 계속 관찰.
+종괴효과 있으면 천공 배액술 시행.
+(천공 배액술:　간단히 skull에 구멍을 뚫어서 dura mater를 찢고 혈종을 배액)
+(6) 임상 케이스
+① 55세 남자, 우측근력 저하
+- CT결과, brain의 색과 비슷한 옅은 회백색의 음영이 관찰 : Chronic subdural hematoma
+- brain 색은 회색, CSF색은 검정색
+mid line이 shifting 되어있음
+- mass effect에 의해서 한쪽이 눌려서, Lt. ventricle (CSF가 차있는 검정색 부분)이 사라짐
+: 왼쪽의 동그라미부분에서, 피를 drain시킬 때 뚫었던 구멍이 보인다.
+구멍 뚫어서 chronic SDH을 drain함에 따라, 뇌 압박이 감소하게 된다.
+따라서 오른쪽에선, 수술 시행 후 ventricle이 다시 보이게 됨
+4. 65세 남자가 2일 전 부터 두통, 의식 혼탁, 우측 반신 운동 부전으로 내원 하였다.
+신경학적 검사 상 babinski 징후, papilledema 가 있었으며, 이 환자는 6주 전 술 마신 뒤
+머리를 다쳐서 두피 봉합 수술을 한 적이 있었다. 가장 적절한 진단은?
+1) 급성 뇌경색 2) 급성 뇌경막외 출혈 3) 만성 경막하 출혈
+4) 외상성 뇌동정맥 교통 5) 급성 뇌경동맥 폐쇄
+=>두부 외상 후 3주 이상 경과되어 두통, 편마비, 착란, 의식장애를 일으키는 것은 만성 경막하 출혈
+history만 보고도 어떤 진단이 내려질지 가늠할 수 있다.
+③ 63세 남자, 좌측 편마비 상태. 2021, 2022년에는 수업하지 않으셨습니다.
+- 고밀도 음영이 관찰 → Acute subdural hematoma
+- 의식이 명료한 상태여서 지켜보기로 함
+- 며칠 뒤 hematoma 늘어나고 의식 수준이 안 좋아져서 수술 결정
+: 구멍 뚫어 배액을 실시하여, 일시적으로 mass effect가 사라졌음.
+: 수술 6일 째에, 매우 상태가 나빠지며 intracranial hemorrhage이 생기며
+뇌팽창으로 인한 뇌출혈이 발생 ( 일반적인case는 아님 )
+④ 63세 남자, 의식 저하
+: 뇌 실질 안에 focal한 혈종 나타남.
+→ Traumatic Intracerebral Hematoma (ICH)
+⑤ 17세 남자, 교통사고로 인해 coma상태로 입원.
+- subdural hematoma가 관찰됨, 의식이 나쁘면 뇌압이 굉장히 높다.
+- 수술 대상은 아니었지만 이미 coma상태였고, 보호자가 적극적으로 환자의 뇌압 조절을 원했음
+따라서 높은 ICP를 낮추고자 양쪽 머리뼈를 잘라주는 수술 시행.
+수술 후 4일째에, 뇌가 점점 부어올라서 검은색으로 변하고 (black brain) 뇌가 죽어 사망.
+수술해도 예후가 안 좋고 수술 안 하면 더 좋지 않다. 결국 사망.
+(2분 밖에 안 되니까 한번 봐주세요)
+scalp를 local로 incision한 후 skull에 구멍을 뚫는다. chronic subdural은 액체이기 때문에 뚜껑을 안열어도 된다. dura에 구멍을 내면 dura 밑에 있는 fluid가 나오게 된다. 대부분의 병원에서는 구멍을 하나 뚫고 관을 삽입하여 뇌의 pulsation을 이용해 hematoma를 빼게 된다.
+<Case #3>
+55세 남자 좌측 근력저하
+brain 색은 회색, CSF 색은 검정색
+좌반구에 brain 색보다 옅은 회백색의 음영이 관찰
+(만일 명확하게 밝았으면 blood clot!!)
+회백색의 음영 → fluid 형태의 bleeding
+∴ 만성 경막 하 출혈로 진단!
+<수술 후>
+좌반구에 안보이던 뇌실이 다시 정상적으로 보이면서
+약간의 만성 경막 하 출혈이 남아있지만 거의 완전히 회복됨
+13년도
+2. 65세 남자가 2일전 시작된 두통으로 내원하였다. 병력청취상 6주전 자전거를 타고 가다가 넘어져서 두피를 다쳤다고 한다. 내원하여 시행한 두부 전신화 소견이다. 다음 중 가장 적절한 진단명은?
+1) 급성 뇌경색
+2) 급성 경막외 출혈
+3) 만성 경막하 출혈
+4) 외상성 뇌동정맥 교통
+5) 급성 경막하 출혈
+(13년기출: 사진 비슷한 걸로 넣음)
+<2021 기출>
+45
+두부 외상 이후 내원하여 자극을 주었을 때 눈을 뜨고 응급실을 집이라고 말하며 주먹을 쥐어보라고 하니 할 수 있는 경우에 Glasgow coma scale의 점수는?
+① 12
+② 10
+③ 8
+④ 6
+⑤ 4
+답 : ①
+마취 및 외과 블록부터 계속 출제되는 GCS 계산 문제입니다!
+자극을 주어야 눈을 뜸 = 2점
+혼돈된 답을 함 = 4점
+명령에 따라 운동 반응이 가능 = 6점
+따라서 12점이 답입니다.
+(iii) 간단한 신경학적 검사
+- A: Alert / V: responds to Verbal order / P: responds to Painful stimuli / U: Unresponsive
+- 지금은 GCS(글로스고우 혼수 척도)를 이용한다.
+43. Glasgow coma scale(GCS)에 대하여 적으시오. (03년)
+43. 정답:
+두부 손상 환자의 의식상태를 평가하는 것으로
+주로 뇌혈관 질환이나 두부 손상환자의 의식상태를 평가하는 기준으로 이용된다.
+환자의 안구 개폐, 음성에 대한 반응, 운동반응을
+평가하여 점수를 합산한 것으로 각 반응의 합은
+3~15점이다.
+정상인 : 15점 (의식이 나쁠수록 감소)
+GCS 8점 이하는 중증으로 정의
+44. 사고 후 환자가 통증에 눈을 뜨며, 자극에 신음소리만 내고통증에 비정상적 굴전을 보인다면 GCS는 얼마인가?
+① 4 ② 5 ③ 6 ④ 7 ⑤ 8
+44. 정답: ④
+통증에 눈 뜬다 : 2점
+자극에 신음소리 낸다 : 2점
+통증에 비정상적 굴전을 보인다 : 3점
+2+2+3 = 7점
+45. Glasgow Coma Scale (GCS) 설명 중 틀린 것은? (05년)
+① GCS를 이용하여 의식 상태는 정확히 평가한다.
+② 동공 반응 검사, 동공 크기를 본다.
+③ 감각기능과 운동기능에 대한 신경학적 검사를
+시행한다.
+④ 노혈관 질환이나 두부 손상 환자의 의식상태를
+평가하는 기준으로 이용되고 있다.
+⑤ 혈압, 호흡수, 의식 상태를 관찰한다.
+45. 정답: ⑤ 혈압, 호흡수, 의식 상태를 관찰하는 것은 Reversed Trauma Score입니다.
+46
+의식 수준의 분류(Dejong)에서 강한 자극에 최소한의 반응이 보이는 상태는?
+① alert
+② drowsy
+③ stupor
+④ semicoma
+⑤ coma
+답 : ⓸
+Alert(청명)
+의식이 깨끗하고 정상적 상태
+Drowsy(기면)
+소리를 지르면 눈을 떴다가 가만히 있으면 잠드는 상태, 의사소통 가능
+; 술 먹은 상태와 비슷함, 말귀를 알아먹음
+Stupor(혼미)
+외부 자극에 눈을 뜨거나, 간단한 행동을 보이는 상태,
+말귀를 못알아먹는 상태, 꼬집었을 때 정확히 localization을 함.
+Semicoma(반혼수)
+강한 자극에 최소한의 반응만 보이는 상태,
+flexor, extensor response가 나타남
+Coma(혼수)
+외부 자극에 반응이 없는 상태
+4) 의식 수준의 분류 (Dejong 분류) 21pま,20pま,19pま,18pま,17ま
+Alert(청명)
+의식이 깨끗하고 정상적 상태
+Drowsy(기면)
+소리를 지르면 눈을 떴다가 가만히 있으면 잠드는 상태, 의사소통 가능
+; 술 먹은 상태와 비슷함, 말귀를 알아먹음
+Stupor(혼미)
+외부 자극에 눈을 뜨거나, 간단한 행동을 보이는 상태,
+말귀를 못알아먹는 상태, 꼬집었을 때 정확히 localization을 함.
+Semicoma(반혼수)
+강한 자극에 최소한의 반응만 보이는 상태,
+flexor, extensor response가 나타남
+Coma(혼수)
+외부 자극에 반응이 없는 상태
+1. Obey command (지시사항 따름) : drowsy까지 가능
+2. Alert제외하고 나머지를 coma로 통칭하는 경우도 있는데,
+위의 표처럼 더 세분화해서 구분하길 바람.
+<17 기출>
+<해설> 정답률 44%
+① 일반적으로 lucid interval이 존재한다 (x) ; 경막 외 출혈에 대한 설명입니다.
+② 수술시 의식이 양호하면 예후가 좋다
+③ 임상 증상은 의식이 명료부터 혼수까지 다양하다
+④ 나이가 젊으면 예후에 좋은 영향을 미친다
+⑤ 사망률이 50% 이상이라고 보고된다
+6) 급성 경막하 출혈 (Acute Subdural hematoma) 21pま19pま, 18pま, 16ま
+(1) 정의 : 뇌경막과 지주막 사이에 혈종 생성
+(2) 임상증상 : 의식명료 ~ 혼수까지 (대부분 혼수)
+(3) 원인 : 외상성 충격으로 인한 Bridging vein의 손상
+(경막과 지주막 사이에 존재하여 손상시 subdural space에 출혈)
+Sagitital sinus로 들어가는 blood가 막혀서 brain 전체가 망가짐
+bridging v. 찢어져서 출혈이 생겨, 뇌 손상이 동반됨.
+(4) 진단 : CT상에서의 초승달 모양의 고밀도 음영, mass effect
+dura 안에 있어서 피가 퍼지기 어려움
+: CT 소견 상, 좌측 전두-두정부에 초승달 모양의 고밀도 음영 관찰됨.
+동측 뇌실의 심한 합박 소견 및 정중선 편위가 존재(midline shifting)
+(5) 치료 : 응급 개두술 및 보존적 치료 → 혈종 양이나 상황 따라 선택해야 함
+(6) 예후 : Brain 자체의 손상을 동반하기 때문에 예후가 나쁨
+대부분의 경우 사망률은 50%이상.
+생존하여도 심각한 후유장애 남김.
+나이가 젊을수록, 수술 시 의식이 양호할수록 예후가 좋은 편
+동반된 뇌 손상의 정도도 예후에 관여함
+사망률도 높고, 수술 후 생존을 해도 후유장애가 심각하게 남을 수 있기 때문에 수술에 대해 보호자에게 충분히 설명해야 함.
+생존 자체가 목적이면 수술을 하겠지만, 이후 삶의 질을 고려하면 수술하지 않는 것도 생각해 봐야 함.
+(7) 임상 케이스
+① 73세 남자, 교통사고 후 두통 증세. 의식은 alert 상태
+수업 후 질문)
+임상적으로 midline을 칼같이 지키지는 않는다.
+5mm 이상 밀려있으면 shifting이 있다고 하고,
+약간만 밀려 있으면 shifting이 없다고 함
+- 초승달 모양의 고밀도 음영이 있지만 매우 적고 심하지 않아서 alert한 상태
+- midline shifting이 없다.
+- 수술하지 않고, 약물치료 시행.
+3. 73세 여자가 head injury로 응급실에 내원하였다. 의식은 명료 상태였다. 옳은 설명은?
+1) Lucid interval이며 이는 모든 환자에서 볼 수 있다.
+2) 경막과 지주막 사이의 출혈이다
+3) 흔히 파괴되는 혈관은 middle meningeal artery이다.
+4) 수술 당시 의식이 있으면 수술 후 예후가 좋다.
+답 : 2번, 4번
+: CT사진을 보면 우반구에 초승달 모양의 음영이 관찰됨
+∴ 급성경막하혈종(SDH) 라고 판단!
+1) lucid interval은 EDH
+3) bridging vein이 파괴된다. middle meningeal artery는 EDH입니다.
+③ 84세 여성, 평소에 항응고제(아스피린) 복용중, subdural hematoma 나타남.
+현재 의식이 drowsy한 상태.
+내과의사 입장에선 아스피린은 심장에도 좋고 암 예방에도 좋아서 잘 처방함.
+외과의사 입장에선 치명적임. 머리에 피가 차면 손을 쓰기가 어려움.
+이 환자의 경우 특별한 질환이 없는데도 아스피린을 처방받아 복용하였고, 지혈이 되지 않아 결국 사망함.
+<수술 전>
+<첫 수술 직후> <첫 수술 2시간 후> <재수술 후>
+: 처음에 경과를 지켜봤는데, 출혈이 계속되어 midline shifting과 ventricle이 밀리는 것이 보임.
+: 첫 수술 직후, 고밀도의 음영이 보이던 곳의 피가 사라지고 검정색(air로 차있음)으로 보여 상태가 양호해보임.
+: 2시간 후, 환자가 평소 아스피린(항응고제)을 복용했기에 다시 혈종이 차기 시작.
+: 재수술 후, 혈종이 어느 정도 제거가 되었으나 이미 뇌가 많이 손상을 입었고 예후가 안 좋아 결국 사망
+(Subdural hematoma는 사망률이 50%가 넘음)
+<19 기출>
+초승달 모양(오목렌즈 모양)이면서 고밀도로 보입니다. 경막하 출혈이네요!
+<16 기출>
+33. 급성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다
+② 예후가 좋지 못해서 대부분의 사망률이 50% 이상이다.
+③ 혈종의 양이 적고 두 개강 내압 상승 징후 없을때는 경과 관찰 한다.
+④ 혈종의 양이 많고 신경학적 상태가 불량하면 즉시 수술한다.
+⑤ MRI가 CT보다 급성 두부 손상 환자에서 기본적 영상 촬영 방법이다.
+=> <급성 경막 하 출혈>
+- subdural hematoma : 뇌경막과 지주막 사이에 혈종이 형성되었을 때를 말함.
+- 예후가 매우 좋지 못하고, 사망률은 60% 이상이고 생존한 경우라도 심한 후유 장애
+: brain과 dura 사이에서 혈종이 생기고 뇌를 압박하니 뇌손상 심하고 후유증도 심함
+- 외상성 충격 : bridging vein 손상(이 vein이 손상되면 sagital sinus로 들어가는 blood가 전부 congestion되어버려 brain 자체가 망가져버린다고 합니당.)
+- 임상 증상 : 두부 외상 후 급성 의식 소실
+- 진단 : 초승달 모양 고밀도 음영(하얗게 보임), mass effect
+- 치료 : 응급 개두술 및 보존적 치료 (뇌가 땡땡 붓기 때문에 그래서 뼈를 빼면 또 축구공만큼 부어서 수술 시 scalp가 안 덮이기도 함)
+만약, CT상 초승달모양의 고밀도 음영이 보이나 mass effect가 심하게 보이지 않고, 의식이 명료하다면 수술보다 경과 관찰을 한다.
+<14 기출>
+90. 68세 할머니가 화장실에서 넘어진 이후 의식 소실을 주소로 내원하여 시행한 CT 소견이다. 옳은 설명은?
+1. 사망률은 30% 미만이다.
+2. 경막외 출혈이 가장 가까운 진단명이다.
+3. 의식이 나빠지면 수술을 고려 할 수 있다.
+4. 원인 혈관은 middle meningeal artery 가능성이 가장 많다.
+5. 청명기가 환자에게 관찰 되는 경우가 많다.
+=> 3번: (교수님께서 수업시간에 CT사진을 보여주시면서 설명해주신 부분입니다.)
+64세 할머니, 아스피린복용 중이었고, 의식명료합니다. 저 정도면 mass effect있다고 보지 않고, 아스피린이 수술방해하기 때문에 바로 수술하지 않고 지켜봅니다. 하지만 몇 시간 후 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야 합니다. 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야합니다.
+48
+교통사고 이후 두통으로 응급실에 내원한 환자의 CT 소견이다. 가장 적절한 진단명은?
+① 경막 외 출혈
+② 뇌 좌상
+③ 뇌내 출혈
+④ 거미막하 출혈
+⑤ 미만성 축삭 손상
+답 : ⓵
+광범위한 볼록렌즈 모양의 high density한 음영이 있으면 경막 외 출혈로 진단합니다.
+5) 경막 외 혈종 (Epidural hematoma) 21pま, 19ま, 18pま, 16ま
+(1) 정의 : 두개골(skull)의 내면과 경막(dura mater)사이에 혈종 형성
+(2) 손상 혈관 : middle meningeal vessel 중 특히 a. (m/c) ← common carotid artery diploic vein(판간층 정맥, skull안에 존재), venous sinus
+그림 설명
+위 스컬 그림에서 ant. br. of mid. meningeal a.에서 출혈 시, 경막외혈종 발생.
+좌측 그림에서, dura mater와 scalp 사이에서 혈종이 나타남 (dura에 의해 보호받긴 함).
+(skull 바깥쪽에도 혈액이 고인 것처럼 묘사됐지만, 실제로는 skull 안으로 hemorrhage가 일어나는 것이 흔함)
+(3) 임상증상 : 두통, 구토, 오심, 의식의 변화, 편마비, 동공산동
+※ 고전적 세 징후(classic triad)
+: lucid interval(청명기), contralateral hemiparesis(반대측 편마비), mydriasis(동층 동공산대)
+(4) 특징 : 청명기(lucid interval)이 없으면 예후 불량
+Posterior EDH: 연수의 압박으로 급사 가능 (소뇌, 뇌교, 연수 영향)
+- Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기
+:외상 후 정신을 잃음 → 의식을 다시 찾음 → 혈종이 늘어나면 다시 잃어버림
+dura와 skull 사이 hemorrhage라서 뇌를 누를 뿐, 뇌에 손상이 없어 예후가 좋은 편.
+(5) 진단 : 볼록렌즈 모양의 high density한 음영이 있으면 진단
+: 좌측두정부에 볼록렌즈모양의 고밀도혈종 관찰됨,
+(6) 치료 : 응급수술 및 보존치료 → 경우에 따라 수술을 하기도 하고, 안하기도 한다.
+① 보존치료를 하는 경우
+: CT상엔 나타나지만 증상은 없거나, 경미한 신경학적 결손 보일 경우
+= 혈종 양<40cc, 약간 drowsy상태
+ 이럴 때엔 수술보단 보존적 치료가 우선된다.
+② 수술을 하는 경우
+: 혼수상태이거나 국소적 신경학적 결손 보일 경우, 출혈이 심한 경우
+= 혈종 양>40cc or 정중선의 변위 심할 경우, 반대측 마비나 동공산대 등의 증상이 보일 때
+(7) 임상 케이스
+① 35세 남자, 의식저하, 목욕탕에서 넘어져서 의식 저하로 입원
+bone의 연속성이 끊어진 것을 볼 수 있음.
+epidural hematoma 관찰됨(빨강) linear한 skull fracture 관찰됨.
+subarchnoid hemorrhage 관찰됨(연두)
+ 의식도 나쁘고 혈종도 많이 있으므로, 응급수술 시행함.
+: 수술 후, 혈종이 많이 사라진 상태; cerebellum이 심하게 눌렸기 때문에 injury가 남긴 함.
+그래서 여전히 어지럼증 호소.
+王ま
+2. 교통 사고로 뇌손상을 입은 CT 소견이다 가장 적절한 진단명은?
+1) 뇌 좌상
+2) 경막하 출혈
+3) 경막외 출혈
+4) 뇌실질 내 출혈
+5) 거미막하 출혈
+#18,15 동일 기출
+<18 기출>
+37
+30세 남자가 사다리에서 떨어지면서 머리를 땅에 부딪친 후 잠깐 동안 의식을 잃은 후 깨어나 정상적인 의식수준을 회복하였다. 수 시간 후 의식이 소실되면서 동공이 산대되었다. 이 환자에게 가장 가능성 있는 손상을 예측한다면?
+① 정상적인 상태이므로 수 시간 후 다시 의식을 회복할 것이다.
+② 경막외 출혈
+③ 경막하 출혈
+④ 뇌 실질 내 출혈
+⑤ 지주막하 출혈
+답 : ②
+의식을 잃은 후 깨어나 정상적인 의식수준을 회복한 것은 lucid interval입니다. lucid interval은
+수 분에서 수 시간 지속됩니다. 이는 경막외 출혈에서 특징적인 소견입니다.
+18 응급 및 외상의학 학습부 5번 p.4
+경막 외 출혈 (Epidural hematoma) 18pま16ま王ま
+※ Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기 17ま
+외상 후 정신을 잃음 → 의식을 다시 찾고 → 다시 잃어버림
+<17년도>
+Lucid interval이 20~50% 환자에서 볼 수 있는 질환은?
+① 경막외출혈 ② 경막하출혈 ③ 뇌실질내출혈 ④ 거미막하출혈 ⑤ 만성 경막하출혈
+답 : ①
+77
+경막외 출혈에 대한 설명으로 틀린 것은?
+① bridging vein이 손상의 원인이다.
+② 볼록렌즈 고밀도 음영이 관찰된다.
+③ 후두와 경막외 출혈은 연수 압박으로 급사가 가능하다.
+④ 증상이 경미하면 보존적 치료를 한다.
+⑤ mass effect가 있으면 개두술이 원칙이다.
+답 : ①
+bridging vein 손상은 subdural hematoma입니다.
+나머지 선지는 epidural hematoma의 옳은 보기들이니 숙지해 주세요
+<20년도 기출문제>
+#왕마문제입니다! 지금까지 계산문제를 내셨으나, 이번엔 기본개념을 출제하셨습니다.
+37
+Glasgow coma scale 설명으로 틀린 것은?
+① eye opening 평가의 최대치는 4점이다
+② motor response 평가의 최대치는 6점이다
+③ GCS 13점은 경증에 해당한다
+④ GCS 9점은 중증에 해당한다
+⑤ 뇌간반사 정보는 해당하지 않는다
+1. eye opening 평가 최대치 4점
+2. motor response 평가 최대치 6점
+3-4. 두부손상환자들은 글라스고우 혼수계수의 점수에 따라 나뉨
+┏ GCS 3~8 : 중증 (Severe)
+┣ GCS 9~12 : 중등도 (Moderate)
+┗ GCS 13~15 : 경증 (Mild)
+3점 : coma 상태 (1+1+1은 모든 항목이 최하점 -> 반응이 아예 없음) / 15점 : 만점
+따라서 13점은 경증, 9점은 중증도로 4번보기가 틀림
+5. 뇌간반사 정보는 해당하지 않는다.
+#11번 응급및외상의학 김종규p 김우성 학습부 p2
+(편집상 여백)
+1) Glasgow coma scale (GCS) 20pま,19ま,18ま,17ま 중요하다고 강조
+; 응급실에 환자가 왔을 때, GCS가 몇 점인지 알면, 대강 환자가 어느 정도겠구나 라고 짐작하실 수 있다. 의식 혼미한 환자들에 대한 중요한 평가지표이므로 꼭 숙지해야함. 20pま
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다. (spontaneously)
+ex) 혼자 알아서 뜬다
+4
+명령에 따라 눈을 뜬다. (To command)
+ex) 눈뜨세요 했을 때 뜬다
+3
+통증 자극에 의해서 눈을 뜬다. (To pain)
+ex) 꼬집으면 뜬다
+2
+전혀 눈을 뜨지 않는다. (No response)
+1
+최량의 언어 반응
+(best verbal response)
+적절하고 지남력이 있다.
+(Oriented to time, place, person)
+5
+지남력이 없고 혼돈된 말을 한다. (Confused)
+ex) 헛소리로 대답
+4
+부적절하고 혼돈된 말을 한다.(inappropriate words)
+ex) 간단하고 부적절한 단어 구사하며 대화
+3
+이해할 수 없는 소리를 낸다.
+(incomprehensive sound, No Word)
+ex) 알아듣지 못하는 말을 한다
+2
+소리를 내지 못한다. (No Sound)
+1
+최상의 운동 반응
+(best motor response)
+명령에 따른다. (obeys commands)
+6
+통증 자극에 국재성 반응이 있다.
+(moves to localized pain)
+ex) 손이 꼬집은 쪽으로 정확히 옴
+5
+통증 자극에 도피성 반응이 있다.
+(flexion/withdrawal from pain)
+ex) 꼬집은 쪽으로 손이 ‘가까이’ 옴
+4
+통증 자극에 이상 굴절 반응을 보인다.
+(abnormal flexion(decorticate))
+3
+통증 자극에 이상 신전 반응을 보인다.
+(abnormal extension(decerebrate))
+2
+운동 반응이 없다.(No response)
+1
+1. 중요도가 클수록 많은 점수가 배분되어 있다. (운동>언어>눈)
+2. 두부손상환자들은 글라스고우 혼수계수의 점수에 따라 나뉨
+┏ GCS 3~8 : 중증 (Severe)
+┣ GCS 9~12 : 중등도 (Moderate)
+┗ GCS 13~15 : 경증 (Mild)
+3점 : coma 상태 (1+1+1은 모든 항목이 최하점 -> 반응이 아예 없음) / 15점 : 만점
+#왕마문제이나, 답선지의 근거를 강의안, 학습부 어디에서도 찾을수 없습니다.
+김종규 교수님은 수업시간의 외의 지문들을 자주 쓰시기 때문에, 답근거도 찾기 어렵고 까다롭습니다. 기출된 문제지문을 확실하게 암기하시길 부탁드립니다!
+1. 의식명료기는 경막외혈종의 특징적인 소견으로, DAI에선 나타나지 않습니다.
+2. 임상적으로 혼수상태가 6시간 지속됩니다.
+3. 미만성 축삭 손상은 CT에서 이상소견이 없고 MRI에서 뇌량, 뇌실 주위의 작은 출혈이 관찰된다.
+4. 일반적으로 CT에서 발견하기 어렵기 때문에 생존시 심한 장애를 남깁니다.
+5. 중증도는 뇌간손상징후 없이 24시간 이상 혼수가 지속된다.
+경도의 경우 혼수가 6시간에서 24시간 이내인 경우이다.
+#14번 응급및외상의학 김종규p 김우성 학습부 p3
+3) Diffuse axonal injuries, DAI (이 term이 매우 중요하다) 20pま19ま,16ま
+(미만성 축삭손상- axon에 문제생겨 의식장애 나타남)
+(1) 정의 : ① 뇌 CT소견에서 혼수의 원인이 되는 병소가 없으면서
+② 임상적으로 혼수 상태가 6시간 이상 지속되는 경우
+(2) 특징적 MRI 소견 : 뇌량, 대뇌 기저핵, 뇌실 주위 및 상소뇌각 등의 작은 출혈
+∴ CT에서는 못찾고 MRI에서는 찾고, 위의 focal brain injury에 해당사항이 없지만 의식이 없는 상태.
+(교과서에 CT소견이라고 잘못나와있음. MRI소견이 맞다.)
+첫 번째 그림과 두 번째 그림에서 오른쪽 하단부에 검은sign이 나타남.
+네 번째 그림에서 lat. ventricle 주변에 검은sign들이 보임.
+=> 뇌실질내에 출혈양상이 보임 : 뇌내출혈
+#14번 응급및외상의학 김종규p 김우성 학습부
+5) 경막 외 혈종 (Epidural hematoma) 20pま, 19ま, 18pま, 16ま
+(1) 정의 : 두개골의 내면과 경막(dura mater)사이에 혈종 형성
+(2) 손상 혈관 : middle meningeal artery (m/c) ← common carotid artery
+diploic vein(판간층 정맥), venous sinus
+(3) 임상증상 : 두통, 구토, 오심, 의식의 변화, 편마비, 동공산동
+※ 고전적 세 징후(classic triad)
+: 의식명료, 반대측 편마비(contralateral hemiparesis), 동측 동공산대(mydriasis) 20pま
+(4) 특징 : 청명기(lucid interval)이 없으면 예후 불량
+Posterior EDH: 연수의 압박으로 급사 가능 (소뇌, 뇌교, 연수 영향)
+- Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기
+:외상 후 정신을 잃음 → 의식을 다시 찾음 → 혈종이 늘어나면 다시 잃어버림
+(5) 진단 : 볼록렌즈 모양의 high density한 음영이 있으면 진단
+: 좌측두정부에 볼록렌즈모양의 고밀도혈종 관찰됨,
+6) 급성 경막하 출혈 (Acute Subdural hematoma)19pま, 18pま, 16ま
+(1) 정의 : 뇌경막과 지주막 사이에 혈종 생성
+(2) 임상증상 : 의식명료 ~ 혼수까지 (대부분 혼수)
+(3) 원인 : 외상성 충격으로 인한 Bridging vein의 손상
+(4) 진단 : CT상에서의 초승달 모양(오목렌즈 모양)의 고밀도 음영, mass effect
+: CT 소견 상, 좌측 전두-두정부에 초승달 모양의 고밀도 음영 관찰됨.
+동측 뇌실의 심한 합박 소견 및 정중선 편위가 존재(midline shifting)
+(5) 치료 : 응급 개두술 및 보존적 치료 → 혈종 양이나 상황 따라 선택해야함
+(6) 예후 : 대부분의 경우 사망률은 50%이상.
+생존하여도 심각한 후유장애 남김.
+의식이 있는 환자는 예후가 좋은 편
+7) 만성 경막하 출혈 (Chronic subdural hematoma) 20pま19ま,18pま,16ま
+(1) 정의 : 경막 아래에 출혈이 발생한 질환으로, 출혈 발생 시기부터 3주 이상 지난 출혈을 말함
+(2) 특징 : 급성보다 예후가 좋다.
+고령, 영유아, 뇌 위축 환자에게서 호발
+↳ 노인 환자의 뇌는 atrophy가 되어 있어 뼈와 뇌 사이에 공간이 있고 피가 차게 됨
+수주에 걸쳐 서서히 진행.
+(3) 임상특징 : 두통 및 의식 장애 호소.
+① 초기증상 : 두통, 구토, 현기증, 편마비, 언어장애 등이 나타날 수 있으며
+특히 노인은 정신착란, 기억장애 등이 주 증상으로 나타날 수 있다.
+② 두통, grade 4 정도의 편마비, 언어장애, 과거의 경한 뇌손상병력이 있을 때엔
+CT 촬영 후, 만성 경막하출혈로 진단될 확률이 높다.
+(4) 기전 : minor head injury → Bridging vein 손상 → 이차적 혈종 크기 증가
+(5) 진단 : 외상 이후 3주 이후에 CT검사 상 저밀도 음영 나타남
+: 좌측 전두-두정엽 쪽에 등밀도 음영의 만성 경막하혈종이 관찰되면, 이로 인한 심한 통증, 뇌실 압박 및 정중선 편위가 나타난다.
+(A):　ventricle 안에 있는 CSF가 검은색으로 나타나는데 좌측에는 ventricle이 눌려서 안보임
+brain cortex에 등밀도 음영의 만성 경막하혈종이 나타남.
+만약, 고밀도 음영으로 나타났다면, 급성 경막하혈종으로 판단!
+(5) 치료 : 혈종이 작고 종괴효과 없으면, 경과 계속 관찰.
+종괴효과 있으면 천공 배액술 시행.
+(천공 배액술:　간단히 skull에 구멍을 뚫어서 dura mater를 찢고 혈종을 배액)
+1. 경막외 출혈 볼록렌즈 모양이 관찰되지 않기 때문에 X
+40
+7세 여아가 놀이터에 넘어져 구토를 주소로 응급실 내원한 CT검사 소견에서 가장 적절한 진단명은?
+① 경막외 출혈
+② 뇌 좌상
+③ 뇌내 출혈
+④ 거미막하 출혈
+⑤ 미만성 축삭 손상
+2. 뇌 좌상 : 뇌실질내에 출혈을 일으키고, 뇌조직에 괴사를 일으키며 뇌부종이 발생하고 두개강내압이 상승해 의식소실이 수분 이상 지속되고 때로는 수시간, 수일간 혼수상태에 빠지는 중증도, 중증의 뇌손상으로 불가역성이다. 구토가 주소로 의식소실이 관찰되지 않기 때문에 X
+3. 뇌내 출혈 : CT에서 뇌 실질 내에 동그랗거나 침범된 소견이 있어야 하나 X
+4. 거미막하 출혈 : subarachnoid space사이로 blood의 pooling이 관찰됩니다
+교수님께서 그림안에 동그라미를 해둔 것을 보니 안에 불가사리 모양의 SAH 소견을 관찰하라는 뜻인 것 같습니다. 원래는 불가사리 모양이 더 뚜렷해야 하나, 제일 가능성 있다 할 수 있습니다.
+(김종규 교수님은 아니나 신경과 교수님과 영상의학과 교수님께 여쭤보니 같은 의견이셨습니다! )
+5. 미만성 축삭손상 : 교통사고 이후 응급실에 내원, 회백색 저밀도 음영 아님 X
+#강의안, 학습부 관련기출이 없어 구글링하였습니다.
+cerebral concussion 뇌 좌상
+subarachnoid hemorrhage 거미막하출혈
+<19년도 기출문제>
+41
+명령에 눈을 뜨고 혼돈된 말을 하며 명령에 따르는 경우 GCS 점수는?
+① 15
+② 13
+③ 11
+④ 9
+⑤ 8
+답 : ②
+GCS는 매년 출제되고 있으며 올해는 16년도 기출문제와 동일하게! 나왔습니다.
+명령에 따라 눈을 뜬다 → 3점
+혼돈된 말 → 3점, 4점 모두 혼돈된 말이지만 선지에 12가 없으므로 4점입니다!
+명령에 따른 운동 반응 → 6점
+2. 글라스고우 혼수계수 (Glasgow co`ma scale(GCS)) 19pま, 18pま, 17ま 계산문제 출제!
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다.
+4
+명령에 따라 눈을 뜬다.ま
+ex) 눈뜨세요 했을 때 뜬다.
+3
+통증 자극에 의해서 눈을 뜬다.ま
+ex) 꼬집으면 뜬다.
+2
+전혀 눈을 뜨지 않는다.
+1
+최량의 언어 반응
+(best verbal response)
+적절하고 지남력이 있다.
+5
+지남력이 없고 혼돈된 말을 한다.
+ex) 여기 몇 층이에요? 1층이요 (2층인데)
+4
+부적절하고 혼돈된 말을 한다.
+ex) 여기 몇 층이에요? 김종규입니다.
+3
+이해할 수 없는 소리를 낸다.ま
+ex) 단어가 아닌 소리
+2
+소리를 내지 못한다.
+1
+최상의 운동 반응
+(best notor response)
+명령에 따른다.
+6
+통증 자극에 국재성 반응이 있다.
+ex) 머리를 꼬집었을 때 손이 머리로 옴
+5
+통증 자극에 도피성 반응이 있다.ま
+ex) 머리를 꼬집었을 때 손이 가까이 옴
+4
+통증 자극에 이상 굴절 반응을 보인다.
+3
+통증 자극에 이상 신선 반응을 보인다.
+2
+운동 반응이 없다.
+1
+42
+미만성 축삭 손상에 대한 설명으로 틀린 것은?
+① 뇌 CT소견에서 혼수의 원인이 되는 병소가 없는 경우이다.
+② 임상적으로 혼수상태라 6시간 이상 되는 경우이다.
+③ MRI에서 원인이 관찰되지 않는다.
+④ 경도는 24시간 이후 반응하기도 한다.
+⑤ 중등도는 뇌간손상징후없이 24시간 이상 혼수가 지속된다.
+답 : ③
+정답이 명확한 문제입니다.
+미만성 축삭 손상(DAI)는 CT에서는 이상소견이 없고 MRI로 발견 가능합니다.
+DAI의 경도와 중등도에 대한 내용은 강의안에도, 학습부에도 없는 새로 나온 선지입니다!
+4. Diffuse axonal injuries, DAI 19pま, 16ま 문제 출제하셨다고 합니다!!
+1. 정의 :  뇌 CT소견에서 혼수의 원인이 되는 병소가 없으면서
+ 임상적으로 혼수 상태가 6시간 이상 지속되는 경우 (stupor, semicoma, coma)
+2. 특징적 MRI소견 : 뇌량, 대뇌 기저핵, 뇌실 주위 및 상소뇌각 등의 작은 출혈
+∴ CT에서는 못찾고 MRI에서는 찾고! 위의 focal brain injury에 해당사항이 없는데 의식이 없는 상태.
+<16년도 기출>
+32. 미만성 축삭 손상에 대한 설명으로 틀린 것은?
+① 뇌 CT 소견에서 혼수의 원인이 되는 병소가 없는 경우이다
+② 뇌 MRI에서 뇌량, 대뇌 기저핵, 뇌실 주위 등에 작은 출혈이 보인다.
+③ 임상적으로 혼수 상태가 6시간 이상 되는 경우이다.
+④ 뇌의 국소 손상(focal brain injury)에 해당한다.
+⑤ 경도의 경우 혼수가 6시간에서 24시간 이내인 경우이다.
+=> <diffuse axonal injuries>
+-정의: 뇌 CT소견에서 혼수의 원인이 되는 병소가 없으면서 임상적으로 혼수 상태가 6시간 이상 지속되는 경우
+-특징적 MRI소견: 뇌량, 대뇌 기저핵, 뇌실 주위 및 상소뇌각 등의 작은 출혈
+43
+교통사고 이후 의식저하주소로 응급실에 내원한 환자 CT이다 진단명은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성경막하출혈
+답 : ①
+강의안에 있는 연습문제와 동일한 문제입니다.
+오른쪽에 보이는 볼록렌즈 모양의 high density 보시면 경막외출혈임을 알 수 있습니다.
+5. 경막 외 출혈 (Epidural hematoma) 19pま, 18pま, 16ま, ま, 王ま
+1. 정의 : 두개골의 내면과 경막(dura mater) 사이에 혈종 형성
+2. 손상 혈관 : 중경막 동맥(middle meningeal artery)19pまm/c ← common carotid artery
+판간층 정맥(diploic vein), 정맥동(venous sinus) 이 손상되어 나타나기도 함
+3. 임상증상 : 두통, 구토, 오심, 의식의 변화, 편마비, 동공산동
+4. 특징 : 예후가 매우 좋다.
+청명기(lucid interval)이 없으면 예후 불량
+Posterior EDH는 연수의 압박으로 급사 가능 (소뇌, 뇌교, 연수 영향)
+5. Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기 17ま
+외상 후 정신을 잃음 → 의식을 다시 찾고 → 다시 잃어버림
+(lucid interval : 의식명료기)
+6. 진단 : 볼록렌즈 모양의 high density 19pま, 18pま, ま
+7. 치료 : 응급수술 및 보존치료 -> 수술을 하기도 하고 안하기도 한다고 합니다.
+<그림 설명>
+해부학적 구조 많이 하셨지만 전공의 시험문제라고 하십니다.
+Blood can accumulate between dura mater and scalp -> 경막 외 출혈의 정의입니다.
+-> 경막외 출혈을 진단하는 가장 중요한 특징19pま, 18pま, ま
+: CT 사진에서 볼록렌즈 모양의 High density(하얀색)
+<18 기출>
+다음의 답가지에서 고르시오 (79~81)
+① 경막외 출혈
+② 경막하 출혈
+③ 뇌실질내 출혈
+④ 외상성 거미막하 출혈
+⑤ 만성 경막하 출혈
+80
+교통 사고로 뇌손상을 입은 CT소견이다. 가장 적절한 진단명은?
+답 : ①
+44
+경미한 두부교상의 영역이 확인되나 반수에서 특별한 지남력문제 없고 주로 노령환자에서 관찰되는 병명은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성경막하출혈
+답 : ⑤
+생소한 문제였습니다. 하지만 김종규 교수님 두부외상 파트에서 ‘노령환자에게 호발’이라는 특징이
+관찰되는 병명은 만성경막하출혈 뿐입니다.
+7. 만성 경막하 출혈 (Chronic subdural hematoma) 19pま,18pま,16ま,王ま
+정의 : 외상 3주 이상18pま 후에 발생.
+특징 : 급성보다 예후가 좋다. (급격히 나빠지는 것보다 예후 좋음)
+고령, chronic alcoholism patient에게서 잘 걸림
+↳ 노인 환자의 뇌는 atrophy가 되어 있어 뼈와 뇌 사이에 공간이 있고 피가 차게 됨
+두통 및 의식 장애, 편마비 호소
+3. 기전 : minor head injury -> Bridging veinま 손상 -> blood clot -> hemolysis
+4. 진단 : 외상 이후 3주 이후에 저밀도 음영ま (피와 물의 중간 정도의 밀도; 피와 물이 섞인
+정도의 밀도 )
+5. 치료 : Surgical drain (Dura mater 열고 구멍 뚫고 카데터 넣으면 구멍을 통해 fluid들이 빠짐)
++. 만성 경막하 출혈을 진단하는 가장 큰 특징 19pま
+: CT 사진에서 brain 색보다 옅은 회백색의 음영
+<18년도 기출>
+78
+만성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다.
+② 급성 경막하 출혈에 비해 예후가 좋다.
+③ 주로 고령에 발생한다.
+④ mass effect가 있으면 수술적 처치를 시행한다.
+⑤ 영상 사진에서 초승달 모양의 고밀도 음영으로 나타난다.
+답 : ⑤
+만성 경막하 출혈은 영상사진에서 저밀도 음영을 보입니다.
+45
+84세 여성이 목욕탕에서 넘어져 응급실에 내원하였다. CT사진은 다음과 같다. 가장 가까운 진단명은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성경막하출혈
+답 : ②
+초승달 모양(오목렌즈 모양)이면서 고밀도로 보입니다. 경막하 출혈이네요!
+6. 급성 경막하 출혈 (Acute Subdural hematoma)19pま, 18pま, 16ま, ま, 王ま
+정의 : 뇌경막과 지주막 사이에 혈종 생성
+임상증상 : 의식명료 ~ 혼수까지 (대부분 혼수), 두부 외상 후 급성 의식 소실
+원인 : Bridging vein의 손상 (경막과 지주막 사이에 존재하여 손상시 subdural space에 출혈)
+Sagtital sinus로 들어가는 blood가 막혀서 brain 전체가 망가짐
+특징 : 예후가 매우 좋지 않음 (사망률 60%이상)
+Brain과 Dura mater사이에 혈종이 생겨 뇌를 압박 -> 뇌손상이 심하고, 회복되어도 후유증 심함
+5. 진단 : 초승달 모양(오목렌즈 모양)의 고밀도 음영, mass effect
+6. 치료 : 응급 및 개두술 및 보존적 치료 -> 상황에 따라 선택해야함 (최대한 수술 안하는 쪽으로)
+-> 급성 경막하 출혈을 진단하는 가장 큰 특징19pま : CT 사진에서 초승달 모양의 고밀도 음영
+<18년도 기출문제>
+37
+30세 남자가 사다리에서 떨어지면서 머리를 땅에 부딪친 후 잠깐 동안 의식을 잃은 후 깨어나 정상적인 의식수준을 회복하였다. 수 시간 후 의식이 소실되면서 동공이 산대되었다. 이 환자에게 가장 가능성 있는 손상을 예측한다면?
+① 정상적인 상태이므로 수 시간 후 다시 의식을 회복할 것이다.
+② 경막외 출혈
+③ 경막하 출혈
+④ 뇌 실질 내 출혈
+⑤ 지주막하 출혈
+답 : ②
+의식을 잃은 후 깨어나 정상적인 의식수준을 회복한 것은 lucid interval입니다. lucid interval은
+수 분에서 수 시간 지속됩니다. 이는 경막외 출혈에서 특징적인 소견입니다.
+18 응급 및 외상의학 학습부 5번 p.4
+경막 외 출혈 (Epidural hematoma) 18pま16ま王ま
+※ Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기 17ま
+외상 후 정신을 잃음 → 의식을 다시 찾고 → 다시 잃어버림
+<17년도>
+Lucid interval이 20~50% 환자에서 볼 수 있는 질환은?
+① 경막외출혈 ② 경막하출혈 ③ 뇌실질내출혈 ④ 거미막하출혈 ⑤ 만성 경막하출혈
+답 : ①
+계산하는 문제가 나올 줄 알았는데 그렇게 어렵게 출제하지는 않으셨네요.
+76
+Glasgow coma scale의 명령에 따른 최상 운동 반응(best motor response) 점수는 얼마인가?
+① 6
+② 5
+③ 4
+④ 3
+⑤ 1
+답 : ①
+최상 운동 반응은 표에도 나와 있듯이 6점입니다 ^^
+18 응급 및 외상의학 학습부 5번 p.2
+글라스고우 혼수계수 (Glasgow coma scale(GCS)) 18pま, 17ま 점수 암기, 계산!
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다.
+4
+ま명령에 따라 눈을 뜬다.
+3
+ま통증 자극에 의해서 눈을 뜬다.
+2
+전혀 눈을 뜨지 않는다.
+1
+최량의 언어반응
+(best verbal response)
+적절하고 지남력이 있다.
+5
+지남력이 없고 혼돈된 말을 한다.
+4
+부적절하고 혼돈된 말을 한다.
+3
+ま이해할 수 없는 소리를 낸다.
+2
+소리를 내지 못한다.
+1
+최상의 운동반응
+(best motor response)
+명령에 따른다.
+6
+통증자극에 국재성 반응이 있다.
+5
+ま통증자극에 도피성 반응을 보인다.
+4
+통증자극에 이상굴절 반응을 보인다.
+3
+통증 자극에 이상 신전 반응을 보인다.
+2
+운동 반응이 없다.
+1
+<연도 미상>
+통증에 눈 뜨고 이해할 수 없는 소리 내고, 통증에 굴절반응 일으킬 때 Glasgow coma scale?
+답 : 7 (2+2+3)
+77
+경막외 출혈에 대한 설명으로 틀린 것은?
+① bridging vein이 손상의 원인이다.
+② 볼록렌즈 고밀도 음영이 관찰된다.
+③ 후두와 경막외 출혈은 연수 압박으로 급사가 가능하다.
+④ 증상이 경미하면 보존적 치료를 한다.
+⑤ mass effect가 있으면 개두술이 원칙이다.
+답 : ①
+bridging vein 손상은 subdural hematoma입니다.
+나머지 선지는 epidural hematoma의 옳은 보기들이니 숙지해 주세요
+18 응급 및 외상의학 학습부 5번 p.3
+Epidural hematoma : 혈종이 두개골의 내면과 경막(dura mater) 사이에 형성되는 경우로 예후 좋다.
+(단, deep brain injury 있는 경우 제외) 18pま16ま王ま
+- 손상 혈관 : 중경막 동맥(middle meningeal artery) m/c ← common carotid artery 18pま
+판간층 정맥(diploic vein), 정맥동(venous sinus) 등
+- 임상 증상 : 두통, 구토, 오심 의식의 변화, 편마비, 동공 산동 등
+청명기(lucid interval) 없으면 예후 불량
+posterior EDH → 연수 압박으로 급사가능
+※ Lucid Interval (의식명료기) : 외상 후 의식이 명료한 시기 17ま
+외상 후 정신을 잃음 → 의식을 다시 찾고 → 다시 잃어버림
+- 진단 : 볼록렌즈 모양의 high density 18pま
+- 치료 : 응급수술 및 보존 치료
+78
+만성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다.
+② 급성 경막하 출혈에 비해 예후가 좋다.
+③ 주로 고령에 발생한다.
+④ mass effect가 있으면 수술적 처치를 시행한다.
+⑤ 영상 사진에서 초승달 모양의 고밀도 음영으로 나타난다.
+답 : ⑤
+만성 경막하 출혈은 영상사진에서 저밀도 음영을 보입니다.
+18 응급 및 외상의학 학습부 5번 p.8
+★ 만성 경막 하 출혈 (Chronic Subdural hematoma) ま
+- 외상 이후 3주 이상 후 발생. 서서히 생기는 병!!!!! 18pま
+- minor head injury → bridging vein 손상ま → blood clot → hemolysis
+교통사고가 오늘 났음
+↓
+CT찍었는데 오늘은 괜찮다?
+↓
+3주(보통 1달 정도)지나서 심한 두통, 한쪽 마비
+↓
+다시 CT를 찍어보니 저밀도음영 관찰
+- 임상 특징
+: 고령, chronic alcoholic patient ま
+(노인분들의 뇌는 atrophy 되어 있어 뼈와 뇌사이 공간이 넓고 피가 차면 공간이 계속 늘어남)
+: 두통 및 의식 장애 호소
+- 진단 : 외상 3주 이후 저밀도 음영 ま (시간이 지나면서 피와 물이 섞여 밀도가 낮아짐)
+cf. 고밀도 음영 급성 경막하 출혈
+- 치료 : surgical drain ま (dura 열고 구멍 뚫고 카데터 넣으면 구멍을 통해 fluid들이 drainage됨)
+- 급성 경막하 출혈에 비해 비교적 예후가 좋다.
+볼록렌즈 모양도, 초승달 모양도 보이지 않아 ①, ②를 제외하였고 교통사고 이후 응급실에 내원, 회백색 저밀도 음영도 아니므로 5도 제외하면 뇌실질내 출혈과 외상성 거미막하 출혈이 남습니다. 수업하신 내용이 아니라 고민 중이었는데 피드백 시간에 교수님께서 ④ 외상성 거미막하 출혈이 답이라고 말씀해 주셨습니다.
+단 두 명만이 맞춘 내용이라고 하네요. 사진 눈에 익히들어가세요.
+80
+교통 사고로 뇌손상을 입은 CT소견이다. 가장 적절한 진단명은?
+답 : ①
+대왕마 사진, 몇 년간 항상 반복되는 사진이네요! 볼록렌즈 모양의 고밀도 음영이니까 경막외 출혈
+15, 14년도 동일 기출 문제입니다.
+노인에게 잘 발견된다 하였고, 노인은 뇌 atrophy가 일어나 뇌 사이 공간이 넓어져 피가 차오르기 쉽다고 하셨습니다. 만성 경막하 출혈 는 외상 3주 이후 저밀도음영이 나타나는 것이 특징입니다.
+18 응급 및 외상의학 학습부 5번 p.8
+만성 경막 하 출혈 (Chronic Subdural hematoma) ま
+- 외상 이후 3주 이상 후 발생. 서서히 생기는 병!!!!! 18pま
+- minor head injury → bridging vein 손상ま → blood clot → hemolysis
+교통사고가 오늘 났음
+↓
+CT찍었는데 오늘은 괜찮다?
+↓
+3주(보통 1달 정도)지나서 심한 두통, 한쪽 마비
+↓
+다시 CT를 찍어보니 저밀도음영 관찰
+- 임상 특징
+: 고령, chronic alcoholic patientま 에게서 잘 걸린다. (노인 분들의 뇌는 atrophy 되어 있어서
+뼈와 뇌사이 공간이 넓어져 있고 피가 차면서 그 사이 공간이 계속 늘어난다.)
+두통 및 의식 장애 호소
+- 진단 : 외상이후 3주 이후 저밀도 음영ま(시간이 지나면서 피와 물이 섞여 밀도가 낮아짐)
+cf. 고밀도 음영 급성 경막 하 출혈
+- 치료 : surgical drainま
+(dura 열고 구멍 뚫고 카데터를 넣으면 구멍을 통해 fluid들이 알아서
+drainage됨)
+<17년도 기출문제>
+<해설>
+85
+통증에 눈 뜨고 이해할 수 없는 소리 내고, 통증에 굴절반응 일으킬 때,
+glasgow coma scale 은?
+① 11 ② 9 ③ 7 ④ 5 ⑤ 3
+답 : ③
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다.
+4
+ま명령에 따라 눈을 뜬다.
+3
+통증 자극에 의해서 눈을 뜬다.
+2
+전혀 눈을 뜨지 않는다.
+1
+최량의 언어반응
+(best verbal response)
+적절하고 지남력이 있다.
+5
+ま지남력이 없고 혼돈된 말을 한다.
+4
+부적절하고 혼돈된 말을 한다.
+3
+이해할 수 없는 소리를 낸다.
+2
+소리를 내지 못한다.
+1
+최상의 운동반응
+(best motor response)
+ま명령에 따른다.
+6
+통증자극에 국재성 반응이 있다.
+5
+통증자극에 도피성 반응을 보인다.
+4
+통증자극에 이상굴절 반응을 보인다.
+3
+통증 자극에 이상 신전 반응을 보인다.
+2
+운동 반응이 없다.
+1
+표에따르면 2+2+3=7점입니다.
+86
+의식 수준의 분류(Dejong) 중 외부 자극에 눈을 감거나 간단한 행동을 보인 경우는?
+① alert
+② drowsy
+③ stupor
+④ semicoma
+⑤ coma
+답 : ③
+<해설> 정답률 44%
+[6번 조민연 학습부 참고]
+* 의식 수준의 분류 (Dejong 분류) 17pま
+운동반응(의식확인에서 가장중요한 관찰반응임)에서 아래와 같이 나눌 수 있습니다.
+-> 18 변경 사항과 문제 선지가 동일합니다.
+아래 표의 용어 설명을 익숙하게 알아두시면 좋을 것 같아요.
+87
+아주머니가 목욕탕에서 넘어지셨다. CT검사결과를 보고 알맞은 질환은?
+① 경막외출혈
+② 경막하출혈
+③ 뇌실질내출혈
+④ 거미막하출혈
+⑤ 만성 경막하출혈
+답 : ①
+<해설>
+볼록렌즈 모양 (EDH)
+88
+Lucid interval이 20~50% 환자에서 볼 수 있는 질환은?
+① 경막외출혈 ② 경막하출혈 ③ 뇌실질내출혈 ④ 거미막하출혈 ⑤ 만성 경막하출혈
+답 : ①
+<해설>
+Lucid interval(의식 명료기)은 머리 외상을 입은 환자에서 의식 소실이 오기전에,
+일시적으로 환자의 상태가 개선되는 것을 말한다.
+epidural hemorrhage는 증상이 없는, lucid interval 뒤에 의식이 소실된다.
+20~50%의 환자에서 lucid interval이 나타날 수 있으며, lucid interval이 있을 경우에는 EDH를 고려
+89
+89세 남자가 우측 근력이 떨어져 응급실에 내원 후 검사한 CT 검사 소견이다.
+가장 가까운 진단명은?
+보기는 복원이 안됐습니다.
+답 : ⑤ 만성 경막하 출혈
+<해설> 정답률 40%
+[6번 조민연 학습부 참고]
+<Case #3>
+55세 남자 좌측 근력저하
+brain 색은 회색, CSF 색은 검정색
+좌반구에 brain 색보다 옅은 회백색의 음영이 관찰
+(만일 명확하게 밝았으면 blood clot!!)
+회백색의 음영 → fluid 형태의 bleeding
+∴ 만성 경막 하 출혈로 진단!
+<수술 후>
+좌반구에 안보이던 뇌실이 다시 정상적으로 보이면서
+약간의 만성 경막 하 출혈이 남아있지만 거의 완전히 회복됨
+16년도 기출문제
+31. 명령에 따라 눈을 뜨고 혼돈된 말을 하고 명령에 따르는 운동 반응의 경우 Glasgow coma
+scale의 점수는?
+① 15 ② 13 ③ 11 ④ 9 ⑤ 8
+답 : ②
+=> 글라스고우 혼수계수 (Glasgow coma scale(GCS)) 각 상황별 점수를 계산할 줄 알기!
+관찰 반응
+반응
+점수
+눈 뜨기
+(eye opening)
+자발적으로 눈을 뜬다.
+4
+ま명령에 따라 눈을 뜬다.
+3
+통증 자극에 의해서 눈을 뜬다.
+2
+전혀 눈을 뜨지 않는다.
+1
+최량의 언어반응
+(best verbal response)
+적절하고 지남력이 있다.
+5
+ま지남력이 없고 혼돈된 말을 한다.
+4
+부적절하고 혼돈된 말을 한다.
+3
+이해할 수 없는 소리를 낸다.
+2
+소리를 내지 못한다.
+1
+최상의 운동반응
+(best motor response)
+ま명령에 따른다.
+6
+통증자극에 국재성 반응이 있다.
+5
+통증자극에 도피성 반응을 보인다.
+4
+통증자극에 이상굴절 반응을 보인다.
+3
+통증 자극에 이상 신전 반응을 보인다.
+2
+운동 반응이 없다.
+1
+표에 따르면 ま표시된 항목 3+4+6=13 점입니다.
+언어 반응에서 3점짜리와 4점짜리 문항 모두 혼돈된 말을 하는 것인데 3점짜리 문항을 선택하면
+총점이 12점이되어 답이 없으므로 4점짜리 문항으로 선택했습니다.
+-----------------------------------------------------------------------------------------------------------------
+32. 미만성 축삭 손상에 대한 설명으로 틀린 것은?
+① 뇌 CT 소견에서 혼수의 원인이 되는 병소가 없는 경우이다
+② 뇌 MRI에서 뇌량, 대뇌 기저핵, 뇌실 주위 등에 작은 출혈이 보인다.
+③ 임상적으로 혼수 상태가 6시간 이상 되는 경우이다.
+④ 뇌의 국소 손상(focal brain injury)에 해당한다.
+⑤경도의 경우 혼수가 6시간에서 24시간 이내인 경우이다.
+=> <diffuse axonal injuries>
+-정의 : 뇌 CT소견에서 혼수의 원인이 되는 병 소가 없으면서 임상적으로 혼수 상태가 6시간 이상 지속되는 경우
+-특징적 MRI소견: 뇌량, 대뇌 기저핵, 뇌실 주위 및 상소뇌각 등의 작은 출혈
+33. 급성 경막하 출혈에 대한 틀린 설명은?
+① bridging vein이 손상의 원인이다
+② 예후가 좋지 못해서 대부분의 사망률이 50% 이상이다.
+③ 혈종의 양이 적고 두 개강 내압 상승 징후 없을때는 경과 관찰 한다.
+④ 혈종의 양이 많고 신경학적 상태가 불량하면 즉시 수술한다.
+⑤ MRI가 CT보다 급성 두부 손상 환자에서 기본적 영상 촬영 방법이다.
+=> <급성 경막 하 출혈>
+- subdural hematoma : 뇌경막과 지주막 사이에 혈종이 형성되었을 때를 말함.
+- 예후가 매우 좋지 못하고, 사망률은 60% 이상이고 생존한 경우라도 심한 후유 장애
+: brain과 dura 사이에서 혈종이 생기고 뇌를 압박하니 뇌손상 심하고 후유증도 심함
+- 외상성 충격 : bridging vein 손상(이 vein이 손상되면 sagital sinus로 들어가는 blood가 전부 congestion되어버려 brain 자체가 망가져버린다고 합니당.)
+- 임상 증상 : 두부 외상 후 급성 의식 소실
+- 진단 : 초승달 모양 고밀도 음영(하얗게 보임), mass effect
+- 치료 : 응급 개두술 및 보존적 치료 (뇌가 땡땡 붓기 때문에 그래서 뼈를 빼면 또 축구공만큼 부어서 수술 시 scalp가 안 덮이기도 함)
+만약, CT상 초승달모양의 고밀도 음영이 보이나 mass effect가 심하게 보이지 않고, 의식이 명료하다면 수술보다 경과 관찰을 한다.
+------------------------------------------------------------------------------------------------------------------
+34-36. 다음 답가지에서 고르시오
+① 경막외 출혈 ② 경막하 출혈 ③ 뇌실질내 출혈 ④ 거미막하 출혈 ⑤ 만성 경막하 출혈
+34. 교통사고로 의식 저하 주소로 내원한 환자의 CT소견이다. 가장 적절한 진단명은?
+답: ⓵
+=> 볼록렌즈 모양은 EDH
+35. 63세 남자가 교통사고후 의식 저하로 내원하여 검사를 시행 받았다. 가장 가능성 있는 진단명은?
+답: ③
+=> 뇌실질내에 출혈양상이 보임
+36. 73세 여자가 목욕탕에서 넘어져 응급실에 내원하였다. 가장 가까운 진단명은?
+답 : ⓶
+=> 초승달 모양은 경막하 출혈
+<15년도 기출문제>
+82. 교통사고로 뇌손상을 입은 CT소견이다. 가장 적절한 진단명은?
+① 경막외 출혈
+② 경막하 출혈
+③ 뇌실질내 출혈
+④ 거미막하 출혈
+⑤ 만성 경막하 출혈
+답 : ①
+=> 볼록렌즈모양보이면 경막 외 출혈입니다.
+------------------------------------------------------------------------------------------------------------------
+83. 65세 남자가 2일전부터 두통 및 우측 반신 운동 부전으로 내원하였다. 이 환자는 6주전 술 마신뒤 머리를 다쳐서 두피 봉합 수술을 한 적이 있었다. 가장 가능성 있는 진단명?
+① 경막외 출혈
+② 경막하 출혈
+③ 뇌실질내 출혈
+④ 거미막하 출혈
+⑤ 만성 경막하 출혈
+답 : ⑤
+=> 노인에게 잘 발견된다 하였고, 노인은 뇌가 atrophy가 일어나 뇌 사이 공간이 넓어져 피가 차오르기 쉽다고 하셨습니다. 만성 경막하 출혈은 외상 3주 이후 저밀도음영이 나타나는 것이 특징입니다.
+------------------------------------------------------------------------------------------------------------------
+84. 73세 여자가 목욕탕에서 넘어져 응급실에 내원하였다. 가장 가까운 진단명은?
+① 경막외 출혈
+② 경막하 출혈
+③ 뇌실질내 출혈
+④ 거미막하 출혈
+⑤ 만성 경막하 출혈
+답 : ②
+=> 고밀도 음영으로 초승달이 보이면 경막하 출혈입니다.
+<14년도 기출문제>
+85. 65세 남자가 2일전 시작된 두통으로 내원하였다. 병력청취상 6주전 자전거를 타고 가다가 넘어져서 두피를 다쳤다고 한다. 내원하여 시행한 두부 전신화 소견이다. 다음 중 가장 적절한 진단명은?
+1. 급성 경막하 출혈
+2. 경박하 농양
+3. 만성 경막하 출혈
+4. 경막외 출혈
+5. 자발성 뇌출혈
+-------------------------------------------------------------------------------------------------------------------------------
+86. 63세 남자 환자가 계단에서 넘어져 응급실로 의식이 기면상태로 내원 하여 시행한 두부전신화 소견이다. 적절할 진단명에 대한 설명으로 틀린 것은?
+1. 의식 명료기가 다른 두부 외상 보다 흔하다.
+2. 경막외 출혈로 가장 가까운 진단명이다.
+3. 소량의 출혈이 관찰 되면 보존적 치료를 시행한다.
+4. 원인 혈관은 bridging vein 손상이 가장 많다.
+5. 후두부 경우 급상 가능성이 있다.
+=> <경막 외 출혈>
+- 혈종이 두개골의 내면과 경막(dura mater) 사이에 형성되는 경우를 말하며 예후가 매우 좋다
+- 손상 혈관 : 중경막 동맥(middle meningeal artery)이 전체의 절반 이상을 차지하며,
+- 임상 증상 : 두통, 구토, 오심 의식의 변화, 편마비, 동공 산동 등
+posterior EDH → 연수 압박으로 급사가능, 청명기(lucid interval)이 없으면 예후불량
+※ Lucid Interval (의식명료기) : 의식이 다시 없어지기 전에 명료했을 때
+외상 후 정신을 잃음 → 의식을 다시 찾고 (lucid interval : 의식명료기) → 다시 잃어버림
+- 진단 : 볼록렌즈 모양의 high density
+- 치료 : 응급수술 및 보존 치료
+------------------------------------------------------------------------------------------------------------------
+87. 외상 환자의 두 개강 내압 상승의 내과적 치료에 대한 설명으로 틀린 부분은?
+1. 두부를 30-45도 정도 올린다.
+2. 저호흡을 유발한다.
+3. 바비튜 레이트 치료를 시행한다.
+4. 스테로이드는 효과가 없는 것으로 되어 있다.
+5. 삼투성 제제를 사용한다. 답: 2번
+=> <두개강내압 상승의 내과적 치료>
+┏ 일반적지지요법: ABR / 두부거상(30~45°)
+┣ 과호흡
+┣ 삼투성 제제와 이뇨제: 만니톨
+┣ 바비튜레이트
+┣ 스테로이드 → 효과없어 사용안함
+┣ 저체온 요법
+┗ 뇌척수액 배액법
+올해 이 내용에 대해서 배우지 않았지만 예전 기출 중에 비슷한 문제가 있었고 올해에도 보기만 살짝 바꿔서 출제 되었습니다.
+88. 응급실에 있는 두부 외상으로 내원한 30세 남자 환자에게 눈을 떠보라고 말을 하면 눈을 뜨고 주먹을 쥐라고 하니 주먹을 쥐며 간단한 단어를 구사 하였다. GCS는 몇 점인가?
+6
+8
+10
+12
+15
+=> <글라스고우 혼수계수 (Glasgow coma scale(GCS)>
+눈을 떠보라고 말하면 눈을 뜬다: 3점
+주먹을 쥐라고 하니 주먹을 쥔다.: 6점
+간단한 언어를 구사한다.: 3점
+(언어능력부분에서 헷갈렸었지만, 눈과 운동에서 합이 9점이라 전체 합이 15점이 되려면 언어능력이 6점이 되어야 하는데, 언어능력은 5점까지 이므로 전체 합은 15점은 될 수 없습니다. 그래서 언어 능력 3점으로 해서 12점이라고 결론을 내렸습니다.)
+------------------------------------------------------------------------------------------------------------------
+89. 25세 남자가 교통사고로 현자에서 의식 불명 상태로 응급실에 이송 되었다. 혈압 90/60. 맥박 100. 호흡수 40. 체온 37.3 이었다 . 호흡은 약하고 불규칙 하였다. 가장 먼저 시행할 처치는?
+1. 기관내 삽관
+2. 비위관 삽관
+3. 배피관 삽관
+4. 중심정맥 확보
+5. CXR
+=> 응급처치 (A(airway), B(Breathing), C(Circulation), D(Defibrilation) 순서를 떠올려야 합니다. 가장 먼저 airway 확보해야 한다고 합니다.
+------------------------------------------------------------------------------------------------------------------
+90. 68세 할머니가 화장실에서 넘어진 이후 의식 소실을 주소로 내원하여 시행한 CT 소견이다. 옳은 설명은?
+1. 사망률은 30% 미만이다.
+2. 경막외 출혈이 가장 가까운 진단명이다.
+3. 의식이 나빠지면 수술을 고려 할 수 있다.
+4. 원인 혈관은 middle meningeal artery 가능성이 가장 많다.
+5. 청명기가 환자에게 관찰 되는 경우가 많다.
+=> 3번: (교수님께서 수업시간에 CT사진을 보여주시면서 설명해주신 부분입니다.)
+64세 할머니, 아스피린복용 중이었고, 의식명료합니다. 저 정도면 mass effect있다고 보지 않고, 아스피린이 수술방해하기 때문에 바로 수술하지 않고 지켜봅니다. 하지만 몇 시간 후 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야 합니다. 의식저하와 출혈이 더 심해지면 그 때는 수술을 해야합니다.
+<급성 경막하출혈>
+- subdural hematoma : 뇌경막과 지주막 사이에 혈종이 형성되었을 때를 말함.
+- 예후가 매우 좋지 못하고, 사망률은 50% 이상이고 생존한 경우라도 심한 후유 장애
+- 외상성 충격 : bridging vein 손
+- 진단 : 초승달 모양 고밀도 음영, mass effect
+- 치료 : 응급 개두술 및 보존적 치료
+5번 청명기는 경막외출혈에서 관찰된다
+<기타 문제>
+신경외과 관련 응급 및 외상 파트는 아래 주제에서 총 6문제가 나왔습니다.
+올해의 특징은 13년도 피마였던 미만성 축삭 손상 관련 문제가 나왔습니다.
+(15년도 안배웠지만 16년도 배움!!!!!) 안 배웠더라도.. 야마는 다챙기십시다~~!
+GCS score 구하기 // 미만성 축삭 손상(15년도 안배웠지만 16년도 배움!!!!!) //
+두개강 내압 상승의 내과적 치료.(15년도,16년도 안배움) // 경막외 혈종//만성 경막하 혈종//
+> 두 개강 내압 상승의 내과적 치료 방법
+<13년도 78번 복원>
+Q. 두 개 내압을 상승에 대한 처치 방법이 아닌 것은? (16년도 수업안하셨지만 읽어 보세요)
+1) Barbiturate
+2) Steroid
+3) 두부를 30-45도 정도 올린다.
+4) 과호흡
+5) 미복원
+답: 2번 스테로이드는 사용안합니다.
+=> 해설: 두개강내압 상승의 내과적 치료
+┏ 일반적 지지요법: ABR / 항경련제 / 두부거상(30~45°)
+┣ 과호흡
+┣ 삼투성 제제와 이뇨제: 만니톨
+┣ 바비튜레이트 → 선택적으로 사용한다.
+┣ 스테로이드 → 효과 없어 사용안함
+┗ 저체온 요법
+> GCS score 구하기
+<13년도 79번 복원>
+Q. 두부외상으로 내원한 25세 남자환자, 꼬집어야(?) 눈을 뜨고, 통증 자극에 도피성 반응을 보이고,
+이해할수 없는 소리를 낸다. GCS 값은? (보기는 복원 안됨)
+답: 8점
+=> 두부 외상의 메인 파트 격 이었던, 경막외혈종, 경막하혈종 부분은 모두 복원이 되지 X
+기존의 야마와 비슷한 문제들이었고, 경막하 혈종 부분은 급성과 만성이 다른 양상을 보인다는 걸
+유념하시면 될 것 같습니다.(14년도 학습부 내용 참조하여 특징들만 보고 가시면 되겠습니다.)
+<13년도 복원>
+1. 38세 여자가 갑작스런 오른쪽 안구의 박동성 눈돌출(pulsatile exophthalumos), 결막부종, 오른쪽으로 바라볼 때 복시가 발생하는 증상으로 내원하였다. 평소 건강 하였으나 내원 2일 전 계단에서 넘어지면서 심하게 부딪혔다. 가장 의심되는 진단은?
+① 외상성 뇌내 출혈
+② 급성 뇌경막외 출혈
+③ 급성 경막하 출혈
+④ 급성 지주막하 출혈
+⑤ 목동맥 해면 정맥류
+=> 해설: <외상성 경동맥-해면정맥동루 CCF>
+① 해면정맥동내를 주행하는 동안신경, 활차신경, 삼차신경, 외전신경 등의 뇌신경장애 초래
+② 안구로부터 정맥환류장애를 일으켜 안와잡음, 안구박동, 안구돌출, 결막부종, 시력감퇴, 복시, 두통등의 증상을 보임
+③ 시력소실은 시신경에 대한 초기손상, 각막궤양, 안구내압의 항진이나 안구동맥혈류감소로 인한 혈중산소 감소에서 기인한 것으로 추정
+-------------------------------------------------------------------------------------------------------------------------------
+2. 65세 남자가 2일전 시작된 두통으로 내원하였다. 병력청취상 6주전 자전거를 타고 가다가 넘어져서 두피를 다쳤다고 한다. 내원하여 시행한 두부 전신화 소견이다. 다음 중 가장 적절한 진단명은?
+1) 급성 뇌경색
+2) 급성 경막외 출혈
+3) 만성 경막하 출혈
+4) 외상성 뇌동정맥 교통
+5) 급성 경막하 출혈
+(13년기출: 사진 비슷한 걸로 넣음)
+-------------------------------------------------------------------------------------------------------------------------------
+3. 만성 경막하 출혈에 대한 설명으로 틀린 부분은?
+1) 외상 이후 3주 이상 경과하여 발생 한다.
+2) 젊은 환자에서 호발 한다.
+3) 만성 음주자에서 호발한다.
+4) bridging vein 손상이 원인이다.
+5) 수술적 처치가 원칙이다.
+=> 해설: 경과관찰과 조기수술 모두 치료법으로 말씀하셨음
+-------------------------------------------------------------------------------------------------------------------------------
+1. 25세 남자가 교통사고로 현자에서 의식 불명 상태로 응급실에 이송 되었다. 혈압 90/60. 맥박 100. 호흡수 40. 체온 37.3 이었다 . 호흡은 약하고 불규칙 하였다. 가장 먼저 시행할 처치는?
+1) 기관내 삽관 2) 비위관 삽관 3) 배피관 삽관 4) 중심정맥 확보 5) CXR
+=> 해설: 수업시간에 풀어준 문제입니다. 반복되니 꼭 봐주세요.
+응급 및 외상의학 – 김학성 교수님 11번
+두부외상과 신경손상 (2025/12/24)
+1. 중환자실에 있는 10세 남자 아이에게 통증을 주었을 때 눈을 뜨고 비정상 적인 굴곡반응 및 이해할 수 없는 소리를 내었다. GCS는 몇 점인가?
+1) 3
+2) 5
+3) 7
+4) 9
+5) 10
+=> 해설: 통증자극에 눈뜸 : 2점
++ 통증자극에 이상 굴절 반응 : 3점
++ 이해할 수 없는 소리 : 2점
+= 7점
+-------------------------------------------------------------------------------------------------------------------------------
+2. 중환자실에 있는 25세 남자 환자에게 이름을 부르면 눈을 뜨고 통증에 대한 국소화가 가능하였고 부적절한 단어를 구사하였다. GCS는 몇점인가?
+1) 7
+2) 9
+3) 11
+4) 13
+5) 15
+=> 해설: 명령(이름부름)에 따라 눈을 뜸 : 3점
++ 통증자극에 국재성 반응 : 5점
++ 부적절하고 혼돈된 말 : 3점
+= 11점
+-------------------------------------------------------------------------------------------------------------------------------
+1. 두개강내압 상승의 내과적 치료에 대한 설명 중 틀린 것은?
+① 두부를 30도 정도 올린다.
+② 저호흡을 유도한다.
+③ 뇌실외 뇌척수액 배액술을 실시한다.
+④ osmotic agent를 사용한다.
+⑤ 스테로이드 제제는 효과가 없는 것으로
+알려졌다.
+=> 해설: <두개강내압 상승의 내과적 치료>
+┏ 일반적지지요법: ABR / 두부거상(30~45°)
+┣ 과호흡
+┣ 삼투성 제제와 이뇨제: 만니톨
+┣ 바비튜레이트
+┣ 스테로이드 → 효과없어 사용안함
+┣ 저체온 요법
+┗ 뇌척수액 배액법 (올해 안배움 11‘학습부)
+(extraventicular cerebrospinal fluid drainage) : 과호흡만으로 효과가 없을 때에는
+뇌실외 뇌척수액 배액법을 병용
+1. 교통사고로 뇌손상을 입은 CT 소견이다. 가장 적절한 진단명은?
+1) 뇌 좌상
+2) 경막하 출혈
+3) 경막외 출혈
+4) 뇌실질 내 출혈
+5) 거미막하 출혈
+=> 해설: 좌측에 볼록렌즈 모양의 고밀도 음영(high density)의 병소
+-------------------------------------------------------------------------------------------------------------------------------
+2. 교통사고로 손상을 입은 환자의 뇌 전산화 단층 촬영 소견이다. 가장 적절한 것은?
+① 뇌좌상(cerebral contusion)
+② 경막하 출혈(subdural hemorrhage)
+③ 경막외 출혈(epidural hemorrhage)
+④ 뇌실 내 출혈(intraventricular hemorrhage)
+⑤ 거미막하 출혈(subarachnoid hemorrhage)
+-------------------------------------------------------------------------------------------------------------------------------
+3. 29세 남자 환자가 교통사고로 머리를 부딪친 후 반 혼수상태의 의식저하를 주소로 내원하여 체크한 Brain CT 사진이다. 가장 적절한 진단명은?
+① 급성 경막출혈
+② 만성 경막하 출혈
+③ 급성 경막외 출혈
+④ 외상성 지주막하 출혈
+⑤ 뇌실질 내 출혈
+-------------------------------------------------------------------------------------------------------------------------------
+4. 63세 남자 환자가 계단에서 넘어져 응급실로 의식이 기면상태로 내원 하여 시행한 두부전신화 소견이다. 적절한 진단명은?
+1) 뇌좌상
+2) 경막외 출혈
+3) 만성 경막하 출혈
+4) 뇌실내 출혈
+5) 거미막하 출혈
+(선배님 해설: 작년 문제 인데 CT사진 못 구해서 비슷한거 첨부했음)
+5. 경막외 출혈에 대한 걸명으로 틀린부분은?
+1) middle meningeal artery 손상이 가장 흔다.
+2) venous sinus 손상에 의해 초래될 수 있다.
+3) 후두부 경막외 출혈은 연수 압박에 의한 급사가능성이 있다.
+4) 응급수술 및 보존적 치료를 한다.
+5) 청명기가 있으면 예후가 불량하다.
+=> 해설
+1. 중경막 동맥(middle meningeal artery)”이 손상혈관 전체의 절반 이상을 차지
+2. 나머지는 중경막 정맥,
+(26 학습부 08번 3부 요약 — 원문 대신 정리. 2011~2012년 옛 기출 해설)
+경막외 혈종: 중간뇌막동맥(가장 흔함)·판간층 정맥·정맥동 손상, 청명기(모든 환자에서 보이지는 않음), 반대측 편마비, 동측 동공산대, 후두와 경막외 혈종은 연수 압박으로 급사 가능, 청명기가 없으면 예후 불량.
+급성 경막하 혈종: 경막과 지주막 사이, 전체 두부외상의 5~29%, 교정맥(bridging vein) 파열이 가장 흔함(반충·관성 손상), 고유증상 없음, 약 50%가 수상 초기부터 혼수(제뇌강직·양측 산동 — 예후 불량), 사망률 약 50%, 생존해도 심각한 후유증, 젊을수록·수술 시 의식이 좋을수록 예후 좋음. 수술로 혈종 제거가 원칙, 혈종이 적고 두개내압 상승 징후가 없으면 주기적 CT로 경과관찰, 혈종이 많고 신경학적 상태가 나쁘면 즉시 수술. 동반 뇌손상이 흔함.
+만성 경막하 혈종: 수상 후 3주 이상 경과, 고령·영유아·뇌위축·만성 알코올중독·간질환·응고장애·항응고제에서 호발, 교정맥 파열, 고유증상이 없어 뇌졸중·치매로 오진, 두통·구토·경도 편마비·언어장애, 노인은 정신착란·기억장애. 치료는 경과관찰과 조기수술.
+외상성 경동맥-해면정맥동루: 박동성 안구돌출, 결막부종, 안와잡음, 복시(동안·활차·삼차·외전신경 장애), 시력감퇴.
+의식 저하·약하고 불규칙한 호흡의 외상 환자는 ABCD 순서로 먼저 기관내삽관.
