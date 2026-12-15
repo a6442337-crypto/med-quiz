@@ -3662,6 +3662,35 @@
 "vb": "검안"
 },
 {
+"id": "25-66",
+"keys": [
+"25-66"
+],
+"ch": 2,
+"g": "성인 예방접종",
+"stem": "<div>B형 간염 항원 양성인 환자를 채혈한 바늘에 찔린 청소원에게 가장 먼저 시행해야 할 조치는? 청소원의 B형 간염 예방접종력은 모르고, Anti-HBs antibody는 음성이다.</div>",
+"o": [
+"경과관찰",
+"항바이러스제 투여",
+"HBe antigen 및 Anti-HBe antibody 측정",
+"HBV vaccine 접종 + hepatitis B immunoglobulin(HBIG) 주사",
+"HBs antigen 측정"
+],
+"a": 3,
+"A": "④",
+"E": "예방접종력을 모르고 Anti-HBs가 음성이면 B형 간염에 대한 면역이 없다고 보고, HBsAg 양성 혈액에 노출되었으므로 HBIG를 주고 백신 접종을 시작한다. 이후 1개월 뒤 항체 검사로 추가 접종 여부를 정한다.",
+"B": "26 학습부 10번(검안) · 인플루엔자·성인 예방접종",
+"N": "",
+"img": [],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "④",
+"vb": "검안"
+},
+{
 "id": "23-30",
 "keys": [
 "23-30"
@@ -4226,6 +4255,35 @@
 ],
 "ok": true,
 "ra": "⑤",
+"vb": "검안"
+},
+{
+"id": "25-64",
+"keys": [
+"25-64"
+],
+"ch": 2,
+"g": "항생제",
+"stem": "<div>72세 남자가 당뇨병과 만성 신질환(CKD stage 3) 병력이 있으며 발열과 배뇨통으로 왔다. 1개월 전 수신증으로 경피적 신루술(percutaneous nephrostomy)을 받았다. 혈액 배양은 진행 중이고, 소변 배양에서 Enterococcus faecalis가 자랐다. 이 환자의 초기 치료 항균제로 가장 적절한 것은?</div><div>감수성: Ampicillin S, Benzylpenicillin S, Vancomycin S, Teicoplanin S, Linezolid S, Tigecycline S, Streptomycin S, Ciprofloxacin R, Levofloxacin R, Gentamicin R, Nitrofurantoin R</div>",
+"o": [
+"linezolid",
+"vancomycin",
+"piperacillin/tazobactam",
+"meropenem",
+"ceftriaxone"
+],
+"a": 2,
+"A": "③",
+"E": "신루술을 받은 만성 신질환·당뇨 환자는 고위험군이라 enterococcus뿐 아니라 그람음성균과 혐기균까지 함께 덮어야 한다. Piperacillin/tazobactam은 ampicillin 감수성 E. faecalis와 그람음성균·혐기균을 모두 덮는다. Linezolid·vancomycin은 그람음성균에 효과가 없고, meropenem은 E. faecalis에 항균력이 약하며(carbapenem 중 imipenem만 듦), ceftriaxone은 enterococcus에 효과가 없다.",
+"B": "26 학습부 03번(검안) · 항생제",
+"N": "2021 #64(같은 E. faecalis 요로감염, 답 ampicillin)와 달리 선지에 ampicillin이 없고 고위험 환자라 그람음성균·혐기균까지 덮는 piperacillin/tazobactam이 답이다(26 학습부 03번 해설).",
+"img": [],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "③",
 "vb": "검안"
 },
 {
@@ -6430,6 +6488,41 @@
 "vb": "검안"
 },
 {
+"id": "25-98",
+"keys": [
+"25-98"
+],
+"ch": 5,
+"g": "항균제 감수성검사",
+"stem": "<div>다음 그림은 1~10의 10가지 항생제에 대해 농도 A~H로 MIC를 측정한 결과다(broth microdilution). 10가지 항생제 모두 같은 농도 범위로 검사했고, A~H의 농도는 오른쪽에 적혀 있다. MIC가 &gt;512 μg/mL인 항생제를 모두 고르시오.</div>",
+"o": [
+"항생제1",
+"항생제2",
+"항생제3",
+"항생제4",
+"항생제5"
+],
+"a": [
+0,
+4
+],
+"A": "①⑤",
+"E": "Broth microdilution에서 웰 바닥에 흰 점(균 덩어리)이 보이면 그 농도에서 균이 자란 것이다. 가장 높은 농도 A(512 μg/mL)에서도 균이 자란 항생제 1과 5는 MIC가 512 μg/mL보다 크다.",
+"B": "26 학습부 17번(검안) · 항균제 감수성 기전·감수성검사",
+"N": "",
+"img": [
+"figs/25-98.jpg"
+],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "①⑤",
+"vb": "검안",
+"t": "m"
+},
+{
 "id": "25-88",
 "keys": [
 "25-88"
@@ -7434,6 +7527,35 @@
 "vb": "검안"
 },
 {
+"id": "25-102",
+"keys": [
+"25-102"
+],
+"ch": 5,
+"g": "바이러스·기타 미생물 검사",
+"stem": "<div>우리나라 가을철 농촌에서 호발하는 출혈성 열성질환 중 하나로, 발열·가피(eschar)·발진과 eschar 근처 림프절이 커지는 특징을 보이는 질환에 대해 매개 절지동물(arthropod)·균 이름·질환이 바르게 짝지어진 것은?</div>",
+"o": [
+"Tick · Rickettsia rickettsii · Rocky Mountain spotted fever",
+"Flea · Rickettsia typhi · Murine typhus",
+"Lice · Bartonella quintana · Trench fever",
+"Lice · Borrelia recurrentis · Epidemic relapsing fever",
+"Mite · Orientia tsutsugamushi · Scrub typhus"
+],
+"a": 4,
+"A": "⑤",
+"E": "가을철 농촌의 발열·가피·발진·국소 림프절 비대는 쯔쯔가무시병(scrub typhus)이다. 원인균은 Orientia tsutsugamushi이고 털진드기(mite, chigger)가 옮긴다. 나머지 짝도 모두 맞는 조합이지만 이 질환에 해당하지 않는다.",
+"B": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사",
+"N": "복원본은 선지를 표로 실었고, 여기서는 표의 각 행을 선지로 옮겼다. 과거 기출과 같은 문항이다.",
+"img": [],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "⑤",
+"vb": "검안"
+},
+{
 "id": "22-30",
 "keys": [
 "22-30"
@@ -7515,6 +7637,37 @@
 "v": false,
 "y": [
 2022
+],
+"ok": true,
+"ra": "③",
+"vb": "검안"
+},
+{
+"id": "25-100",
+"keys": [
+"25-100"
+],
+"ch": 5,
+"g": "혈청학적 검사",
+"stem": "<div>AIDS가 의심되는 환자에게 효소면역법으로 항체를 검사해 양성이 나와 HIV-1 항체 확인 검사로 Western blot을 시행한 결과다. 맨 왼쪽에 HIV-1 항원 단백의 위치를 표시했고 1~6의 검체를 검사했다. 4번 검체의 결과에 대한 적절한 진술은?</div>",
+"o": [
+"HIV-1 양성으로 보고한다.",
+"HIV-1 음성으로 보고한다.",
+"HIV-1 indeterminate(미결정)로 보고한다.",
+"곧바로 chemiluminescence assay(CLIA)로 확인한다.",
+"virus 배양 검사로 확인한다."
+],
+"a": 2,
+"A": "③",
+"E": "CDC 기준으로 p24, gp41, gp120/160 가운데 2개 이상에 띠가 나오면 양성이다. 4번 검체는 p24 띠 하나만 보여 indeterminate(미결정)로 보고한다. 띠가 하나도 없으면 음성이다.",
+"B": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사",
+"N": "",
+"img": [
+"figs/25-100.jpg"
+],
+"v": false,
+"y": [
+2025
 ],
 "ok": true,
 "ra": "③",
@@ -7820,6 +7973,95 @@
 ],
 "ok": true,
 "ra": "③",
+"vb": "검안"
+},
+{
+"id": "25-103",
+"keys": [
+"25-103"
+],
+"ch": 5,
+"g": "혈청학적 검사",
+"stem": "<div>환자 혈청에 anti-Treponema pallidum antibody의 유무와 항체 역가를 알기 위해 No.1부터 No.8까지 8개 혈청 검체를 검사해 아래 결과를 얻었다. 항체량이 가장 많다고 여겨지는 혈청 검체는?</div>",
+"o": [
+"No.2",
+"No.3",
+"No.4",
+"No.5",
+"No.6"
+],
+"a": 1,
+"A": "②",
+"E": "응집 양성을 보이는 가장 높은 희석 배수가 역가(titer)이고, 역가가 높을수록 혈청 안의 항체가 많다. 가장 높은 희석(1:2560)까지 응집 양성인 No.3이 항체량이 가장 많다.",
+"B": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사",
+"N": "2021 #27과 같은 그림·같은 정답 내용이고 선지 번호만 다르다(2021은 No.1~5).",
+"img": [
+"figs/25-103.jpg"
+],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "②",
+"vb": "검안"
+},
+{
+"id": "25-106",
+"keys": [
+"25-106"
+],
+"ch": 5,
+"g": "혈청학적 검사",
+"stem": "<div>급성간염이 의심되는 환자의 검사 결과가 다음과 같을 때 가장 합당한 것은?</div><table class=\"dt\"><tr><th>HBsAg</th><th>IgM Anti-HAV</th><th>IgM Anti-HBc</th><th>Anti-HCV</th></tr><tr><td>+</td><td>+</td><td>−</td><td>−</td></tr></table>",
+"o": [
+"Acute hepatitis A",
+"Chronic hepatitis B",
+"Acute hepatitis A superimposed on chronic B",
+"Acute hepatitis A and B",
+"Acute hepatitis A and B (HBsAg below detection threshold)"
+],
+"a": 2,
+"A": "③",
+"E": "IgM Anti-HAV 양성은 급성 A형 간염이다. HBsAg 양성이면서 IgM Anti-HBc가 음성이면 급성이 아닌 만성 B형 간염이다. 따라서 만성 B형 간염 위에 급성 A형 간염이 겹친 상태다.",
+"B": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사",
+"N": "",
+"img": [],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "③",
+"vb": "검안"
+},
+{
+"id": "25-107",
+"keys": [
+"25-107"
+],
+"ch": 5,
+"g": "혈청학적 검사",
+"stem": "<div>B형 간염이 의심되어 시행한 HBV marker 검사 결과가 다음과 같았다. 이에 해당하는 상태는?</div><table class=\"dt\"><tr><th>HBV DNA</th><th>HBsAg</th><th>Anti-HBs</th><th>Anti-HBc IgM</th><th>Anti-HBc total</th><th>HBeAg</th><th>Anti-HBe</th></tr><tr><td>+</td><td>+</td><td>−</td><td>−</td><td>+</td><td>−</td><td>+</td></tr></table>",
+"o": [
+"Acute HBV infection",
+"Acute HBV infection in core window",
+"Active chronic HBV infection",
+"Chronic HBV carrier state",
+"Resolved HBV infection"
+],
+"a": 3,
+"A": "④",
+"E": "HBsAg와 total Anti-HBc가 양성이고 IgM Anti-HBc가 음성이면 만성 감염이다. HBeAg 음성·Anti-HBe 양성이므로 바이러스 증식이 활발하지 않은 만성 보유자(chronic HBV carrier state)다. Active chronic은 HBeAg 양성이다.",
+"B": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사",
+"N": "",
+"img": [],
+"v": false,
+"y": [
+2025
+],
+"ok": true,
+"ra": "④",
 "vb": "검안"
 },
 {
