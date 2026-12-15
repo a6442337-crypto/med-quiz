@@ -1,0 +1,228 @@
+{
+ "updated": "2026-12-15",
+ "note": "26 학습부 검안본의 교수님 강조 부분(26Pま)과 기출 포인트를 강의(학습부)마다 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "윤나라",
+   "items": [
+    {
+     "title": "감염학 서론·세균성 설사 — 감염 3인자·잠복기·설사 원인균별 치료",
+     "html": "summary/yoon-intro-diarrhea.html",
+     "img": "summary/yoon-intro-diarrhea.jpg",
+     "pdf": "summary/yoon-intro-diarrhea.pdf",
+     "src": "26 학습부 01번(검안) · 감염학 서론·세균성 설사"
+    },
+    {
+     "title": "포도알균·사슬알균·피부연조직감염 — 독소 질환·침습 감염·항생제 선택",
+     "html": "summary/yoon-staph-strep-sti.html",
+     "img": "summary/yoon-staph-strep-sti.jpg",
+     "pdf": "summary/yoon-staph-strep-sti.pdf",
+     "src": "26 학습부 04번(검안) · 포도알균·사슬알균(04-1)·피부연조직감염(04-2)"
+    },
+    {
+     "title": "뇌수막염·심내막염·요로감염·진균감염 — CSF 해석·경험적 치료·칸디다",
+     "html": "summary/yoon-meningitis-ie-uti-fungal.html",
+     "img": "summary/yoon-meningitis-ie-uti-fungal.jpg",
+     "pdf": "summary/yoon-meningitis-ie-uti-fungal.pdf",
+     "src": "26 학습부 24번(검안) · 뇌수막염·심내막염·요로감염·진균감염"
+    }
+   ]
+  },
+  {
+   "prof": "김다영",
+   "items": [
+    {
+     "title": "방어기전·발열·불명열·패혈증 — 해열제 적응·약열·FUO·1시간 bundle",
+     "html": "summary/kimdy-fever-sepsis.html",
+     "img": "summary/kimdy-fever-sepsis.jpg",
+     "pdf": "summary/kimdy-fever-sepsis.pdf",
+     "src": "26 학습부 02번(검안) · 방어기전·발열기전·불명열·패혈증"
+    },
+    {
+     "title": "매독·HIV — 병기·검사·치료·노출 후 처치·에이즈 정의질환",
+     "html": "summary/kimdy-syphilis-hiv.html",
+     "img": "summary/kimdy-syphilis-hiv.jpg",
+     "pdf": "summary/kimdy-syphilis-hiv.pdf",
+     "src": "26 학습부 05번(검안) · 매독·후천성면역결핍증"
+    },
+    {
+     "title": "폐렴(2026 새 강의) — 원인균·중증도·경험적 항생제·스테로이드",
+     "html": "summary/kimdy-pneumonia.html",
+     "img": "summary/kimdy-pneumonia.jpg",
+     "pdf": "summary/kimdy-pneumonia.pdf",
+     "src": "26 학습부 11번(검안) · 폐렴"
+    }
+   ]
+  },
+  {
+   "prof": "서준원",
+   "items": [
+    {
+     "title": "항생제 — 선택 원칙·감염 부위별 선택·S. aureus 치료·계열별 특징",
+     "html": "summary/seo-antibiotics.html",
+     "img": "summary/seo-antibiotics.jpg",
+     "pdf": "summary/seo-antibiotics.pdf",
+     "src": "26 학습부 03번(검안) · 항생제"
+    },
+    {
+     "title": "인플루엔자·성인 예방접종·면역저하자·혐기성 감염",
+     "html": "summary/seo-flu-vaccine-immunocomp.html",
+     "img": "summary/seo-flu-vaccine-immunocomp.jpg",
+     "pdf": "summary/seo-flu-vaccine-immunocomp.pdf",
+     "src": "26 학습부 10번(검안) · 인플루엔자·성인 예방접종(10-1)·면역저하 환자의 감염·혐기성 감염(10-2)"
+    }
+   ]
+  },
+  {
+   "prof": "임용",
+   "items": [
+    {
+     "title": "백신제작 1 — 생백신과 사백신·백신 10가지 분류·인플루엔자 백신",
+     "html": "summary/lim-vaccine-1.html",
+     "img": "summary/lim-vaccine-1.jpg",
+     "pdf": "summary/lim-vaccine-1.pdf",
+     "src": "26 학습부 06번(검안) · 백신제작 1"
+    },
+    {
+     "title": "백신제작 2 — 생백신 환원·original antigenic sin·Dengvaxia·능동/수동 면역",
+     "html": "summary/lim-vaccine-2.html",
+     "img": "summary/lim-vaccine-2.jpg",
+     "pdf": "summary/lim-vaccine-2.pdf",
+     "src": "26 학습부 16번(검안) · 백신제작 2"
+    },
+    {
+     "title": "백신제작 3 — 바이러스 백신 플랫폼·접합백신·VLP·reassortant",
+     "html": "summary/lim-vaccine-3.html",
+     "img": "summary/lim-vaccine-3.jpg",
+     "pdf": "summary/lim-vaccine-3.pdf",
+     "src": "26 학습부 26번(검안) · 백신제작 3"
+    }
+   ]
+  },
+  {
+   "prof": "김가희",
+   "items": [
+    {
+     "title": "소아감염병 1 — 신생아 발열·골관절 감염·수막염·사슬알균 질환",
+     "html": "summary/kimgh-peds-1.html",
+     "img": "summary/kimgh-peds-1.jpg",
+     "pdf": "summary/kimgh-peds-1.pdf",
+     "src": "26 학습부 07번(검안) · 소아감염병 1"
+    },
+    {
+     "title": "소아감염병 2 — 소아 결핵·백일해·마이코플라스마·신생아 감염",
+     "html": "summary/kimgh-peds-2.html",
+     "img": "summary/kimgh-peds-2.jpg",
+     "pdf": "summary/kimgh-peds-2.pdf",
+     "src": "26 학습부 13번(검안) · 소아감염병 2"
+    },
+    {
+     "title": "소아감염병 3 — 면역결핍·발진성 질환·격리 기간·RSV",
+     "html": "summary/kimgh-peds-3.html",
+     "img": "summary/kimgh-peds-3.jpg",
+     "pdf": "summary/kimgh-peds-3.pdf",
+     "src": "26 학습부 14번(검안) · 소아감염병 3"
+    },
+    {
+     "title": "소아 예방접종 — 일정·접종 방법·동시 접종·특수 상황",
+     "html": "summary/kimgh-peds-vaccine.html",
+     "img": "summary/kimgh-peds-vaccine.jpg",
+     "pdf": "summary/kimgh-peds-vaccine.pdf",
+     "src": "26 학습부 18번(검안) · 소아 예방접종"
+    }
+   ]
+  },
+  {
+   "prof": "장숙진",
+   "items": [
+    {
+     "title": "일반세균검사 1 — 검체 채취·운송·보관",
+     "html": "summary/jang-culture-1.html",
+     "img": "summary/jang-culture-1.jpg",
+     "pdf": "summary/jang-culture-1.pdf",
+     "src": "26 학습부 08번(검안) · 일반세균검사 1"
+    },
+    {
+     "title": "일반세균검사 2 — 그람염색·검체 질 평가·산소 조건·요 정량배양",
+     "html": "summary/jang-culture-2.html",
+     "img": "summary/jang-culture-2.jpg",
+     "pdf": "summary/jang-culture-2.pdf",
+     "src": "26 학습부 12번(검안) · 일반세균검사 2"
+    },
+    {
+     "title": "항균제 감수성검사·의료관련감염 — CLSI 보고 단계·HAI 정의·감염 예방",
+     "html": "summary/jang-ast-hai.html",
+     "img": "summary/jang-ast-hai.jpg",
+     "pdf": "summary/jang-ast-hai.pdf",
+     "src": "26 학습부 15번(검안) · 항균제 감수성검사"
+    },
+    {
+     "title": "항균제 내성 기전·MIC 판독·대표 항균제 결과 적용",
+     "html": "summary/jang-ast-mech.html",
+     "img": "summary/jang-ast-mech.jpg",
+     "pdf": "summary/jang-ast-mech.pdf",
+     "src": "26 학습부 17번(검안) · 항균제 감수성 기전·감수성검사"
+    },
+    {
+     "title": "마이코박테리아·진균·바이러스 검사 — Xpert·IGRA·칸디다 해석·EBV 혈청",
+     "html": "summary/jang-myco-fungal-virus.html",
+     "img": "summary/jang-myco-fungal-virus.jpg",
+     "pdf": "summary/jang-myco-fungal-virus.pdf",
+     "src": "26 학습부 23번(검안) · 마이코박테리아·진균·바이러스 검사"
+    },
+    {
+     "title": "기타 미생물·혈청학적 검사 — 삼중항체·HIV·간염 표지자·매독·클라미디아",
+     "html": "summary/jang-serology.html",
+     "img": "summary/jang-serology.jpg",
+     "pdf": "summary/jang-serology.pdf",
+     "src": "26 학습부 25번(검안) · 기타 미생물·감염질환의 혈청학적 검사"
+    }
+   ]
+  },
+  {
+   "prof": "김동민",
+   "items": [
+    {
+     "title": "가을철 열성질환 — 쯔쯔가무시·렙토스피라·신증후군출혈열·SFTS·Q열",
+     "html": "summary/kimdm-autumn-fever.html",
+     "img": "summary/kimdm-autumn-fever.jpg",
+     "pdf": "summary/kimdm-autumn-fever.pdf",
+     "src": "26 학습부 09번(검안) · 가을철 열성질환"
+    },
+    {
+     "title": "적절한 항생제 사용·일본뇌염 — PK/PD·부작용·용량 조절·세포 내 병원체",
+     "html": "summary/kimdm-antibiotic-use.html",
+     "img": "summary/kimdm-antibiotic-use.jpg",
+     "pdf": "summary/kimdm-antibiotic-use.pdf",
+     "src": "26 학습부 19번(검안) · 적절한 항생제 사용·일본뇌염"
+    },
+    {
+     "title": "바이러스 감염증 — 헤르페스군·대상포진·공수병·전파 경로",
+     "html": "summary/kimdm-viral.html",
+     "img": "summary/kimdm-viral.jpg",
+     "pdf": "summary/kimdm-viral.pdf",
+     "src": "26 학습부 20번(검안) · 바이러스 감염증"
+    }
+   ]
+  },
+  {
+   "prof": "김민재",
+   "items": [
+    {
+     "title": "임상 양상에 따른 기생충 감염 — 감염원·특징·치료",
+     "html": "summary/kimmj-parasite.html",
+     "img": "summary/kimmj-parasite.jpg",
+     "pdf": "summary/kimmj-parasite.pdf",
+     "src": "26 학습부 21번(검안) · 임상 양상에 따른 기생충 감염"
+    },
+    {
+     "title": "말라리아 — 생활사·종별 특징·재발 예방·여행자 예방",
+     "html": "summary/kimmj-malaria.html",
+     "img": "summary/kimmj-malaria.jpg",
+     "pdf": "summary/kimmj-malaria.pdf",
+     "src": "26 학습부 22번(검안) · 말라리아"
+    }
+   ]
+  }
+ ]
+}

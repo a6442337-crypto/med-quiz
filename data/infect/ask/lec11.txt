@@ -1,0 +1,14 @@
+11 폐렴(김다영, 2026 신설, 기출 없음) 핵심:
+- CAP: 입원 안 했거나 입원 48시간 이내 발생 하기도 급성 감염(★48h).
+- 진단: 임상증상(발열>38/저체온<35, 기침·화농성 객담, 흉막성 흉통, 호흡곤란 RR≥25, 수포음) + 영상(CXR 새 침윤, CT, 폐초음파 LUS=2025 ATS 조건부 권고 CXR 대안; B line=폐부종, consolidation=폐렴).
+- 2025 ATS: 입원 CAP 30-40% 호흡기 바이러스 양성, 25-30% 세균-바이러스 동시검출.
+- 국내 객담 m/c 2015년 이후 K. pneumoniae, 혈액 m/c 여전히 S. pneumoniae(중증·침습). 비ICU 객담 K.pneumoniae, ICU 객담 S.aureus.
+- 중증도: CURB-65(Confusion, Urea, RR, BP, Age≥65 각 1점), PSI/PORT(Step1 모두 충족시 Class I 외래; Step2 점수; 여자 나이-10).
+- 중증 CAP: major(침습적 기계환기, 패혈성 쇼크) 1개 또는 minor(RR≥30, 다엽성 침윤, BUN≥20, PLT<100,000, PaO2/FiO2<250, confusion, WBC<4,000, 체온<36, 저혈압) 3개 이상.
+- 2025 ATS(IDSA 불참): 기저질환 없음+바이러스 양성 항생제 보류 고려, 임상 안정시 3-5일 단축, 중증에 스테로이드 조건부.
+- 외래: 건강 성인 amoxicillin 1g TID 5일(국내 내성↑) 대안 doxycycline 또는 macrolide(내성<25%); 기저질환 amoxicillin/clavulanate+macrolide, 3세대 cephalosporin+macrolide, 또는 respiratory FQ(levo 750 QD, moxi 400 QD); MRSA 위험 vancomycin/linezolid 추가.
+- ★입원 비중증: β-lactam+macrolide(ceftriaxone 1-2g QD+azithromycin 500 QD; ampicillin/sulbactam+macrolide) 또는 respiratory FQ 단독. 중증: β-lactam+macrolide 또는 β-lactam+respiratory FQ. MRSA +vanco/linezolid, Pseudomonas +cefepime/pip-tazo/meropenem. 내원 4시간 이내 항생제.
+- 국내 S.pneumoniae macrolide 내성 80%, FQ 5-10%, 원내 MRSA 60-70%.
+- 임상 안정: 무열, HR<100, RR<24, SpO2≥90, sBP≥90, 의식 정상 → 비중증·typical·합병증 없으면 3-5일 단축. 면역저하·균혈증·공동·농흉·Pseudomonas/MRSA는 단축 불가.
+- ★스테로이드: 중증 CAP IV hydrocortisone 200mg/day 중증 기준 충족 24h 내(CAPE COD NEJM 2023 28일 사망 6.2 vs 11.9%); 비중증 권고 X; 인플루엔자 CAP 금지.
+- ★예방: PCV20 단독(2025 대한감염학회), 65세 이상·고위험; 인플루엔자 매년(65세 이상 고용량/보조제 백신); 금연, 구강위생, COVID-19·RSV 백신.

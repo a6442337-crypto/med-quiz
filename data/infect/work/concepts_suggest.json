@@ -1,0 +1,8443 @@
+{
+ "26-39": {
+  "g": "세균성 설사·식중독",
+  "q": "잔칫집에 다녀온 사람들에게서 식중독으로 의심되는 환자가 12명 발생하여 역학조사를 하였다. 환자들은 심한 구토와 설사를 하였고 고열이나 발진은 없었으며 음식 섭취 4시간 후부터 증상이 나타났다. 의심되는 원인은?",
+  "E": "고열·발진이 없는 비염증성 설사이고 섭취 후 4시간 만에 구토가 두드러지므로 미리 만들어진 독소에 의한 식중독이다. 잠복기 1~6시간에 구토가 심한 원인은 황색포도알균(장독소)이다. 살모넬라·장염 비브리오는 균이 증식·침입해야 하므로 잠복기가 더 길다.",
+  "cand": [
+   [
+    39.2,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    13.81,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    12.43,
+    "kimgh-peds-1#식중독·세균성 장염"
+   ],
+   [
+    11.55,
+    "yoon-staph-strep-sti#S. aureus 독소 질환"
+   ]
+  ]
+ },
+ "26-40": {
+  "g": "세균성 설사·식중독",
+  "q": "37세 남자가 3일전부터 물설사를 하였고 2일전부터 열이 났다. 체온은 39도였다. 왼쪽 아랫배에 압통이 있었다. 대변펴바른표본검사에서 백혈구가 다수 관찰되었다. 적절한 치료는?",
+  "E": "발열·왼쪽 아랫배 압통·대변 백혈구 다수는 침습성 세균에 의한 염증성 설사다. C. difficile을 뺀 침습성 세균(Shigella, Salmonella, Campylobacter 등)의 경험적 치료는 ciprofloxacin(또는 ceftriaxone)이다.",
+  "cand": [
+   [
+    40.34,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    15.82,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    14.29,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    12.54,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ]
+  ]
+ },
+ "25-44": {
+  "g": "세균성 설사·식중독",
+  "q": "18세 남자가 수련회에서 도시락을 먹은 후 5시간 뒤 복통과 설사가 발생했다. 함께 먹은 친구들도 같은 증상이 발생했다. 가장 가능성 있는 원인균은?",
+  "E": "단체로 도시락을 먹고 5시간 뒤 생긴 설사는 독소형 식중독이다. 보기 중 독소로 비염증성 설사를 일으키는 것은 Bacillus cereus(잠복기 1~7시간)뿐이고, 나머지는 침습·관통으로 염증성 설사를 일으키며 잠복기가 길다.",
+  "cand": [
+   [
+    38.08,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    18.65,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    15.29,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    11.55,
+    "yoon-staph-strep-sti#S. aureus 독소 질환"
+   ]
+  ]
+ },
+ "25-49": {
+  "g": "세균성 설사·식중독",
+  "q": "85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원 치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되고 의식이 쳐져서 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰",
+  "E": "폐렴으로 입원해 항생제를 쓴 뒤 생긴 발열·설사에 대변 백혈구·잠혈 양성이면 C. difficile 감염이다. 보기 중 치료제는 IV metronidazole이다(경구 vancomycin도 치료제이나 IV vancomycin은 장으로 분비되지 않아 쓰지 않는다).",
+  "cand": [
+   [
+    18.57,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    15.24,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    12.64,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    9.05,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "25-53": {
+  "g": "세균성 설사·식중독",
+  "q": "복통과 설사를 호소하는 환자 중 항생제를 쓰는 경우와 쓰지 않는 경우가 있다. 다음 중 항생제를 사용하는 경우는?",
+  "E": "장티푸스(S. Typhi)는 장점막을 뚫고 혈류로 퍼지는 전신 감염이라 항생제가 반드시 필요하다. Norovirus·rotavirus·V. cholerae는 비염증성 설사로 수액이 중심이고, V. parahaemolyticus는 대개 항생제 없이 낫는다.",
+  "cand": [
+   [
+    27.34,
+    "yoon-intro-diarrhea#장티푸스(S. Typhi)"
+   ],
+   [
+    17.76,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    15.23,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    10.73,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ]
+  ]
+ },
+ "25-54": {
+  "g": "세균성 설사·식중독",
+  "q": "25세 여자가 제주도 여행 후 하루 10회 이상의 설사를 주소로 내원하였다. 심한 탈수와 미열이 있었고, 대변에서 백혈구는 관찰되지 않았다. 가장 가능성 있는 원인균은?",
+  "E": "하루 10회 이상의 물설사와 심한 탈수, 대변 백혈구 음성은 비염증성(분비성) 설사로 콜레라(V. cholerae)가 가장 가깝다. Campylobacter·Shigella·S. Typhi는 염증성 설사, C. difficile은 항생제 사용력이 있어야 한다.",
+  "cand": [
+   [
+    30.74,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    27.85,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    18.18,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    10.4,
+    "yoon-intro-diarrhea#장티푸스(S. Typhi)"
+   ]
+  ]
+ },
+ "23-13": {
+  "g": "세균성 설사·식중독",
+  "q": "72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1°C였다. 대장내시경검사 사진이",
+  "E": "폐렴으로 항생제를 쓰던 중 생긴 물설사에 위막성 대장염 내시경 소견, 백혈구 24,000·크레아티닌 상승이 있어 중증 C. difficile 감염이다. 치료는 경구 vancomycin이다(IV vancomycin은 장관에 도달하지 않는다).",
+  "cand": [
+   [
+    14.72,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    13.69,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    9.25,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    8.26,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ]
+  ]
+ },
+ "23-1302": {
+  "g": "세균성 설사·식중독",
+  "q": "75세 남자, 설사로 병원 방문했다. 중이염으로 항생제 복용중이었다. 설사는 코처럼 끈적하고 줄줄 흘러나왔다. 치료제는?",
+  "E": "항생제 복용 중 생긴 설사이므로 C. difficile 감염을 먼저 생각한다. 보기에서 IV와 경구를 구분하는 것이 핵심이며 치료는 경구 vancomycin이다.",
+  "cand": [
+   [
+    14.94,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    9.21,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    8.4,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    8.18,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ]
+  ]
+ },
+ "23-16": {
+  "g": "세균성 설사·식중독",
+  "q": "37세 남자가 3일 전부터 물설사를 하였고 2일 전 부터 열이났다. 혈압 120/80 mm/Hg, 맥박 110회/분, 호흡 18회/분, 체온 38.1C였다. 왼쪽 아랫배에 압통이 있었다. 대변펴바른 표본검사에서 (백",
+  "E": "발열·국소 복부 압통·대변 백혈구 다수는 침습성 세균에 의한 염증성 설사다. 경험적 항생제는 ciprofloxacin이다.",
+  "cand": [
+   [
+    31.61,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    15.14,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    13.25,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    13.13,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "22-60": {
+  "g": "세균성 설사·식중독",
+  "q": "72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사",
+  "E": "항생제 사용 중 생긴 물설사와 위막 소견, 백혈구 증가·신기능 저하가 있는 중증 C. difficile 감염이다. 경구 vancomycin으로 치료하고 지사제(loperamide)는 쓰지 않는다.",
+  "cand": [
+   [
+    17.32,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    12.4,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    10.08,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    8.26,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ]
+  ]
+ },
+ "21-60": {
+  "g": "세균성 설사·식중독",
+  "q": "25세 여자가 2일 전부터 설사, 발열이 발생하여 병원에 왔다. 인도, 태국 여행 후 3일 전에 귀국했다고 한다. 대변펴바른검사에서 백혈구가 관찰되었다. 치료는?",
+  "E": "인도·태국 여행 후 발열과 염증성 설사(대변 백혈구 양성)는 침습성 세균에 의한 여행자 설사로 보고 ciprofloxacin을 경험적으로 쓴다.",
+  "cand": [
+   [
+    31.84,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    20.25,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    12.54,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    12.01,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "21-61": {
+  "g": "세균성 설사·식중독",
+  "q": "35세 남자가 설사, 복통, 구토를 호소하며 병원에 왔다. 점심으로 김밥을 먹었고 4시경부터 발생하였다고 한다. 혀가 말라보였다. 동료들도 비슷한 증상을 보인다고 하였다. 치료는?",
+  "E": "김밥을 먹고 수 시간 만에 집단으로 생긴 구토·설사는 황색포도알균 등 독소형 식중독이다. 항생제는 필요 없고 탈수(혀가 마름)를 수액(생리식염수)으로 교정한다.",
+  "cand": [
+   [
+    26.2,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ],
+   [
+    9.43,
+    "yoon-staph-strep-sti#S. aureus 독소 질환"
+   ],
+   [
+    8.98,
+    "kimgh-peds-1#식중독·세균성 장염"
+   ],
+   [
+    7.33,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ]
+  ]
+ },
+ "21-63": {
+  "g": "세균성 설사·식중독",
+  "q": "20세 여성이 인도를 여행하고 귀국한 뒤에 고열과 설사증상이 있었다. 처방약제로 적절한 것은?",
+  "E": "인도 여행 후 고열과 설사는 장티푸스를 의심한다. 남아시아에서는 fluoroquinolone 내성이 흔해 ceftriaxone을 경험적으로 쓴다.",
+  "cand": [
+   [
+    20.94,
+    "yoon-intro-diarrhea#장티푸스(S. Typhi)"
+   ],
+   [
+    10.73,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.73,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    7.59,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ]
+  ]
+ },
+ "21-69": {
+  "g": "세균성 설사·식중독",
+  "q": "85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 ",
+  "E": "입원·항생제 사용 후 생긴 발열·설사에 대변 백혈구·잠혈 양성이면 C. difficile 감염이다. 보기 중 치료제는 IV metronidazole이다.",
+  "cand": [
+   [
+    16.41,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    15.24,
+    "yoon-intro-diarrhea#염증성(침습성) 설사"
+   ],
+   [
+    12.64,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ],
+   [
+    8.38,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "26-29": {
+  "g": "포도알균·사슬알균",
+  "q": "25세 남자 환자가 내원 2주 전부터 발생한 발열, 어지러움, 구토를 호소하며 병원에 왔다. 다른 동반 증상은 없고, 기저 질환도 없다고 하였다. CSF tapping을 시행하였고 결과는 다음과 같다. ICP 250",
+  "E": "뇌척수액 백혈구가 수백 이하로 림프구 우세이고 포도당이 정상, 단백은 약간 높은 것은 바이러스 수막염 양상이다. 기저질환 없는 젊은 성인의 바이러스 수막염은 enterovirus가 가장 흔하다. 세균성(폐렴구균·수막구균)은 중성구 우세·포도당 감소, Cryptococcus는 면역저하자에",
+  "cand": [
+   [
+    31.44,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    14.46,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    12.28,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    9.41,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ]
+  ]
+ },
+ "26-32": {
+  "g": "포도알균·사슬알균",
+  "q": "감염성 심내막염은 심장의 내막, 특히 심장 판막에 미생물이 감염되어 발생하는 질환이다. 다음 중 감염성 심내막염에 대한 설명으로 옳은 것은?",
+  "E": "혈액배양에서 S. aureus가 나오면 증상이 뚜렷하지 않아도 감염성 심내막염 가능성이 높으므로 심초음파로 확인한다. 호발 판막은 승모판(우심 쪽 삼첨판은 주사약물 사용자), 예방적 항생제는 고위험군의 고위험 시술에만 쓰고, 색전증·심부전 합병증이 흔하며, 경험적 치료는 vancomyc",
+  "cand": [
+   [
+    42.52,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    22.48,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    15.43,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.93,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ]
+  ]
+ },
+ "26-37": {
+  "g": "포도알균·사슬알균",
+  "q": "55세 남자가 3일 전부터 얼굴이 붓고 아파서 병원에 왔다. 증상이 나타나기 수 시간 전부터 전신 불쾌감이 있었고 오한과 근육통을 느꼈다고 했다. 얼굴을 만져보니 열감과 압통이 있었다. 가장 의심되는 진단은?",
+  "E": "수 시간 전 전신 불쾌감·오한 뒤 얼굴이 경계가 뚜렷하게 붓고 열감·압통이 있는 것은 단독(erysipelas), 곧 얕은 연조직염이다. 주로 A군 사슬알균이 원인이다.",
+  "cand": [
+   [
+    34.01,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    15.08,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    4.8,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    4.78,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ]
+  ]
+ },
+ "25-42": {
+  "g": "포도알균·사슬알균",
+  "q": "Staphylococcus aureus는 우리 몸에 다양한 감염증을 일으킨다. 다음 중 Staphylococcus aureus가 감염을 일으킨 원인균일 가능성이 가장 높은 환자는?",
+  "E": "S. aureus의 침습 감염은 카테터 감염, 심내막염, 근골격계 감염(화농성 관절염·골수염), 중추신경계 감염 등이다. 화농성 관절염의 가장 흔한 원인균이 S. aureus이다. 요로감염·전립선염은 대장균, 인두염은 A군 사슬알균, 간농양은 Klebsiella·대장균이 흔하다.",
+  "cand": [
+   [
+    22.3,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    19.32,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    13.34,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.71,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ]
+  ]
+ },
+ "25-43": {
+  "g": "포도알균·사슬알균",
+  "q": "인플루엔자 바이러스 감염 후 합병증으로 세균성 폐렴이 발생할 수 있다. 원인균으로 가장 흔한 것은?",
+  "E": "지역사회획득 폐렴의 가장 흔한 원인균은 S. pneumoniae이고, 인플루엔자 뒤 세균성 폐렴도 S. pneumoniae가 가장 흔하다. 강의에서는 인플루엔자 뒤에는 평소 드문 S. aureus 폐렴이 생길 수 있다는 점을 강조했으나 보기에 S. aureus가 없으므로 ①이다.",
+  "cand": [
+   [
+    14.18,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    10.7,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.55,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    7.05,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ]
+  ]
+ },
+ "25-48": {
+  "g": "포도알균·사슬알균",
+  "q": "23세 남자가 2일 전부터 목이 아프고 열이 나서 병원에 왔다. 기침·콧물은 없었고 인두에 삼출물이 보였다. 인두액 고름사슬알균 항원검사(Streptococcus pyogenes Ag test)가 양성이었다. 적절한",
+  "E": "기침·콧물 없는 발열성 인두염에 삼출물과 신속 항원검사 양성이면 A군 사슬알균 인두염이다. S. pyogenes는 penicillin 내성이 거의 없으므로 amoxicillin(또는 penicillin)이 1차 치료다.",
+  "cand": [
+   [
+    38.05,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    9.75,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    6.21,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    4.8,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ]
+  ]
+ },
+ "25-63": {
+  "g": "포도알균·사슬알균",
+  "q": "65세 남자가 갑작스러운 발열, 심한 두통, 의식 저하로 응급실에 왔다. 뇌척수액에서 중성구 우세 백혈구 증가, 단백 증가, 포도당 감소가 보여 지역사회획득 세균성 뇌수막염으로 경험적 항생제 치료를 하려 한다. va",
+  "E": "중추신경계 감염에서는 폐렴구균의 β-lactam 감수성 판정 기준(MIC)이 비중추신경계보다 낮게(엄격하게) 잡혀, 같은 균도 뇌수막염에서는 내성으로 판정될 수 있다. 그래서 ceftriaxone 내성 폐렴구균을 대비해 vancomycin을 함께 쓴다.",
+  "cand": [
+   [
+    20.65,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    15.18,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    10.51,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    9.99,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ]
+  ]
+ },
+ "25-86": {
+  "g": "포도알균·사슬알균",
+  "q": "Staphylococcus aureus는 인체 여러 곳에 감염을 일으킨다. 다음 환자 중 S. aureus가 원인균일 가능성이 가장 높은 경우는?",
+  "E": "25-42와 같은 개념이다. 피부의 S. aureus가 침습 시술 등으로 관절에 들어가 화농성 관절염을 잘 일으킨다. 요로감염·전립선염은 대장균, 인두염은 A군 사슬알균, 간농양은 Klebsiella가 흔하다.",
+  "cand": [
+   [
+    19.32,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    16.03,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    10.2,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ],
+   [
+    9.95,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ]
+  ]
+ },
+ "23-12": {
+  "g": "포도알균·사슬알균",
+  "q": "63세 남성이 오른쪽 다리가 부어서 내원. 혈압 70/40. Streptococcus pyogenes 동정되었다. 적절한 치료제는?",
+  "E": "저혈압(쇼크)과 다리 부종에 S. pyogenes가 동정되었으므로 연쇄알균 독성쇼크증후군을 동반한 괴사성 근막염이다. Penicillin G에 독소 생성을 억제하는 clindamycin을 더하고 IVIG를 쓴다(수술적 괴사조직 제거도 필요).",
+  "cand": [
+   [
+    32.28,
+    "yoon-staph-strep-sti#괴사성 근막염·STSS"
+   ],
+   [
+    11.39,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    9.67,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    5.97,
+    "yoon-staph-strep-sti#S. aureus 독소 질환"
+   ]
+  ]
+ },
+ "23-15": {
+  "g": "포도알균·사슬알균",
+  "q": "75세 남자가 폐렴으로 중환자실 입원 중 열이 났다. 손목정맥 중심정맥관 삽입부위에 발적과 부종이 있었다. 중심정맥관과 말초혈관에서 시행한 혈액배양 검사에서 Staphylococcus aureus가 동정되었고 met",
+  "E": "중심정맥관 관련 MRSA 균혈증이다. Vancomycin을 투여하고, S. aureus 균혈증에서는 카테터를 반드시 제거한다. Nafcillin은 MRSA에 듣지 않고, 카테터를 둔 채 잠금치료하는 것은 S. aureus에서 권하지 않는다.",
+  "cand": [
+   [
+    15.33,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    11.92,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    9.23,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    7.56,
+    "yoon-staph-strep-sti#항생제 선택"
+   ]
+  ]
+ },
+ "23-18": {
+  "g": "포도알균·사슬알균",
+  "q": "17세 남자가 2일 전부터 목이 아프고 열이 나서 병원에 왔다. 콧물은 나지 않으며 인두 삼출물이 있었고 streptococcus pyogens Ag test 양성이 나왔다. 맞는 처치는?",
+  "E": "A군 사슬알균 인두염(신속 항원검사 양성)이므로 amoxicillin을 쓴다. Acyclovir·oseltamivir는 바이러스, rifampin은 보균 제거 등 특수한 경우에만 쓴다.",
+  "cand": [
+   [
+    27.23,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    8.76,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    5.88,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    4.45,
+    "yoon-intro-diarrhea#비염증성 수양성 설사"
+   ]
+  ]
+ },
+ "22-58": {
+  "g": "포도알균·사슬알균",
+  "q": "55세 남성이 아래와 같은 사진 소견으로 병원에 왔다. 이 남성은 chronic alcohol drinker이고 몇 일전 농어회를 먹었다고 한다. 이 병의 병원체로 적절한 것은?",
+  "E": "만성 음주자가 어패류 날것을 먹은 뒤 하지에 출혈성 수포가 생기는 것은 Vibrio vulnificus 패혈증·괴사성 연조직 감염이다.",
+  "cand": [
+   [
+    30.0,
+    "yoon-staph-strep-sti#Vibrio vulnificus"
+   ],
+   [
+    13.2,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    8.71,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    8.69,
+    "yoon-staph-strep-sti#괴사성 근막염·STSS"
+   ]
+  ]
+ },
+ "22-59": {
+  "g": "포도알균·사슬알균",
+  "q": "54세 남자가 hydrocephalus로 VP shunt 수술을 받았다. 이후 발열소견 있어서 척수천자를 시행했고, CSF 검사결과가 다음과 같았다. 적절한 항생제는?원인균 : Staphylococcus aureus",
+  "E": "VP shunt 감염에서 S. aureus가 oxacillin 감수성(MSSA)이므로 항포도알균 penicillin인 nafcillin을 쓴다. Cefazolin은 뇌척수액 투과가 나빠 중추신경계 감염에 쓰지 않고, vancomycin은 MRSA일 때 쓴다.",
+  "cand": [
+   [
+    21.92,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    11.28,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    10.21,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    6.89,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ]
+  ]
+ },
+ "25-46": {
+  "g": "피부연조직감염",
+  "q": "50세 남자가 내원 2일 전부터 발생한 발영, 하지의 출혈성 수포와 궤양을 주소로 내원하였다. 환자는 평소 매일 소주 두 병 이상의 음주를 하였고, 내원 3일 전 전어회를 먹었다고 한다, 내원 당시 혈압 80/40m",
+  "E": "만성 음주자가 전어회를 먹고 출혈성 수포·궤양과 쇼크가 생긴 것은 Vibrio vulnificus 감염이다. 간경화·만성 알코올 섭취(철 과부하)가 위험인자이고 피부병변은 대부분의 환자에서 나타난다. 사망률은 약 50%이며 치료는 ceftriaxone+doxycycline과 수술적 처치",
+  "cand": [
+   [
+    40.59,
+    "yoon-staph-strep-sti#Vibrio vulnificus"
+   ],
+   [
+    6.81,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    4.14,
+    "yoon-intro-diarrhea#감염병 성립·진단의 3요소"
+   ],
+   [
+    3.3,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "23-17": {
+  "g": "피부연조직감염",
+  "q": "간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열 복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?",
+  "E": "간경화 환자가 전어회를 먹고 출혈성 수포가 생겼으므로 Vibrio vulnificus 감염이다. 경험적 항생제는 3세대 cephalosporin(ceftriaxone)+doxycycline이다.",
+  "cand": [
+   [
+    35.1,
+    "yoon-staph-strep-sti#Vibrio vulnificus"
+   ],
+   [
+    10.71,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    7.68,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    6.33,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ]
+  ]
+ },
+ "21-62": {
+  "g": "피부연조직감염",
+  "q": "간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?",
+  "E": "간경화 환자의 어패류 날것 섭취 후 출혈성 수포는 Vibrio vulnificus 감염이다. 경험적 항생제는 ceftriaxone+doxycycline이다.",
+  "cand": [
+   [
+    32.07,
+    "yoon-staph-strep-sti#Vibrio vulnificus"
+   ],
+   [
+    10.71,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    7.68,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    6.33,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ]
+  ]
+ },
+ "26-30": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "70세 남자 환자가 발열, 의식 혼미를 주소로 응급실에 내원하였고, 뇌척수액 검사 결과 세균성 뇌수막염이 의심된다. 기저질환은 없다고 한다. 다음 중 경험적 항생제로 가장 적절한 것은?",
+  "E": "기저질환 없는 성인의 지역사회획득 세균성 뇌수막염은 폐렴구균·수막구균이 주원인이다. 내성 폐렴구균까지 덮기 위해 vancomycin+3세대 cephalosporin(ceftriaxone)을 경험적으로 쓴다. Listeria를 고려해야 하는 50세 이상·면역저하자에서는 ampicillin",
+  "cand": [
+   [
+    38.09,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    15.45,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    13.69,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    9.48,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ]
+  ]
+ },
+ "26-31": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "55세 남자 환자가 5년 전 Mitral valve replacement 수술을 받았다. 치과 치료 후 발열과 호흡곤란이 발생하여 응급실로 내원하였다. 다음의 미생물 중에서 이 환자의 질환을 유발할 가능성이 가장 높",
+  "E": "인공판막 환자가 치과 치료 뒤 발열·호흡곤란이 생겼으므로 감염성 심내막염이다. 심내막염의 3대 원인균은 사슬알균, 포도알균, 장알균(Enterococcus faecalis)이며 보기 중 가장 가능성이 높은 것은 E. faecalis다.",
+  "cand": [
+   [
+    29.46,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    14.2,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    10.92,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    10.18,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ]
+  ]
+ },
+ "26-33": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "75세 남자가 하지마비로 5년간 요로카테터 유치 중이다. 늑골척추각 압통과 발열은 없다. 검사 결과는 다음과 같다. WBC 6,500/mL, PLT 150,000/mL U/A: WBC 10-19/HPF, Urine ",
+  "E": "요로카테터 환자의 증상 없는 칸디다뇨(무증상 칸디다뇨)는 치료하지 않고 경과 관찰한다(카테터 교체·제거를 고려). 치료가 필요한 경우는 호중구감소증, 저체중 신생아, 점막 출혈이 예상되는 비뇨기 시술 예정자다.",
+  "cand": [
+   [
+    27.06,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    19.17,
+    "yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+   ],
+   [
+    11.72,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.54,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ]
+  ]
+ },
+ "26-34": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "55세 여자 환자가 급성 신우신염 진단 하에 시행한 요배양검사에서 E.coli가 동정되었고 ceftriaxone을 10일 투여받은 후 증상과 검사 결과가 호전되어 퇴원예정이다. 퇴원 전 시행한 요배양 검사에서 다음과",
+  "E": "신우신염 치료 후 증상이 없어진 환자의 추적 요배양에서 나온 Enterococcus는 무증상 세균뇨다. 무증상 세균뇨는 임산부·점막 출혈이 예상되는 비뇨기 시술 예정자만 치료하므로 항생제를 중단한다.",
+  "cand": [
+   [
+    26.19,
+    "yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+   ],
+   [
+    21.22,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ],
+   [
+    16.68,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    16.3,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "26-35": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "다음의 사람들에게서 요배양검사에서 E. coli가 동정되었다. 배뇨통 등의 요로감염 증상이나 발열등의 전신 증상은 없다. 항생제 투여가 필요한 사람은?",
+  "E": "무증상 세균뇨는 대부분 치료하지 않지만 임신부와 점막 출혈이 예상되는 비뇨기 시술 예정자는 치료한다. 요로카테터, 당뇨, 신이식 환자, 자가도뇨 환자는 증상이 없으면 치료하지 않는다.",
+  "cand": [
+   [
+    31.77,
+    "yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+   ],
+   [
+    12.77,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    11.44,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    10.04,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "26-36": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "75세 남자가 전립선 비대증으로 전립선절제술 전 시행한 소변 배양 검사에서 Candida albicans가 동정되었다. 요로감염의 증상은 호소하지 않았다. 적절한 조치는?",
+  "E": "증상이 없는 칸디다뇨이지만 전립선절제술처럼 점막 출혈이 예상되는 비뇨기 시술을 앞두고 있으므로 치료한다. 경구 fluconazole을 쓴다.",
+  "cand": [
+   [
+    18.5,
+    "yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+   ],
+   [
+    13.12,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    11.22,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ],
+   [
+    11.05,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ]
+  ]
+ },
+ "26-42": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "49세 여자 환자가 AML로 항암치료 후 호중구 감소성 발열로 항생제 투여 중이다. 발열이 지속되고 우측 흉막 통증이 발생하였다. CT에 이상소견이 관찰되어 조직검사를 시행했다. 적절한 치료는?",
+  "E": "호중구감소성 발열이 지속되는 혈액암 환자에서 흉막성 흉통과 CT 이상(결절·halo sign)이 생기면 침습성 아스페르길루스증을 생각한다. 조직에서 예각으로 분지하는 격벽 균사가 보이며 치료제는 voriconazole이다. 둔각 분지·무격벽 균사는 털곰팡이증(mucormycosis)으로",
+  "cand": [
+   [
+    12.07,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.68,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    11.19,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    10.88,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "26-44": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "72세 남자 환자가 전립선암 의심하에 조직검사를 시행한 후 발열, 혈압 저하가 발생하여 감염내과에 입원하였다. Urine culture와 blood culture에서 다음과 같은 균이 자랐다.동정된 균: Entero",
+  "E": "전립선 조직검사 뒤 생긴 Enterococcus 요로·혈류감염이다. Penicillin·ampicillin에 감수성이면 ampicillin이 1차 약제이고, 내성일 때 vancomycin·teicoplanin, VRE이면 linezolid를 쓴다. 장알균은 cephalosporin에 내",
+  "cand": [
+   [
+    17.42,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ],
+   [
+    15.18,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.41,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.24,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "25-45": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "65세 여자가 2주 동안 발열이 있어 병원에 왔는데 심잡음이 들렸다. 혈액 배양 검사에서 Enterococcus faecalis가 배양되었다. 적절한 항생제는?",
+  "E": "2주간의 발열과 심잡음, E. faecalis 균혈증은 감염성 심내막염이다. 장알균 심내막염의 1차 약은 ampicillin(+gentamicin 또는 ceftriaxone 병용)이지만 보기에 없으므로 vancomycin을 고른다. 장알균은 cefazolin 등 cephalosporin",
+  "cand": [
+   [
+    24.18,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.4,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    11.29,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    8.78,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "22-52": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "47세 여자 당뇨 인슐린치료 중 7일전부터 우측 안와통, 부종, 발적 두통으로 내원하였다.  다음 사진은 안면부 MRI와 상악동 자연공으로 조직검사를 한 결과이다. 원인 미생물로 가장 적합한 것은?",
+  "E": "조절 안 되는 당뇨 환자의 안와 주위 통증·부종이 부비동에서 안와·뇌로 퍼지고 조직에서 둔각으로 분지하는 넓은 균사가 보이면 털곰팡이증(mucormycosis)이다.",
+  "cand": [
+   [
+    10.34,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    9.98,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.46,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    8.69,
+    "yoon-meningitis-ie-uti-fungal#진균 분류·항진균제"
+   ]
+  ]
+ },
+ "22-61": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "20세 여자가 침을 삼킬 때 목이 아파서 왔다. 목에서 압통을 동반한 림파선 비대가 있었다. 혈압 130/70mmHg, 체온 38.2도, 호흡수18회/분이었다. 기침, 가래, 콧물은 없었고 목안의 사진은 다음과 같다",
+  "E": "기침·콧물 없는 발열, 압통 있는 경부 림프절 비대, 편도 삼출물은 A군 사슬알균 인두염 소견(Centor 점수 높음)이므로 경구 amoxicillin을 쓴다.",
+  "cand": [
+   [
+    33.0,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    11.81,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    10.9,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    7.87,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "22-63": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "50대 여성, colon cancer 진단받고, 14일 전 항암치료 위해 중심정맥관을 삽입하였다. 5일 전부터 발열이 있었고, 혈액배양 검사 상 Candida albicans (+)였다. 항진균제의 치료 기간은?",
+  "E": "칸디다혈증의 항진균제 치료 기간은 다른 병소가 없으면 혈액배양이 처음 음성으로 바뀐 날(마지막 양성 뒤 첫 음성)부터 14일이다. 중심정맥관은 제거한다.",
+  "cand": [
+   [
+    17.01,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    16.56,
+    "yoon-meningitis-ie-uti-fungal#진균 분류·항진균제"
+   ],
+   [
+    16.46,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.04,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "21-57": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "1월 5일 시행한 blood culture에서 Candida albicans가 동정되어 1월 8일부터 fluconazole을 투여하였다. 1월 8일, 1월 11일에는 균이 동정이 되었고, 1월 14일, 1월 17일에",
+  "E": "칸디다혈증은 혈액배양이 음성으로 바뀐 날부터 14일간 치료한다. 1월 14일에 처음 음성이므로 1월 28일까지 투여한다.",
+  "cand": [
+   [
+    18.7,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    13.53,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    11.65,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    8.93,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ]
+  ]
+ },
+ "26-38": {
+  "g": "피부연조직감염",
+  "q": "62세 여자가 오른쪽 다리가 붓고 아파서 병원에 왔다. 2년 전 외음부암으로 광범위국소절제술(wide local excision)과 오른쪽 샅고랑림프절절제술을 받았다. 6개월 전부터 오른쪽 허벅지가 굵어졌으며, 5일",
+  "E": "샅고랑 림프절 절제 후 림프부종이 있는 다리에 발적·압통·열감이 생긴 것은 연조직염(봉와직염)이다. 림프부종은 연조직염의 위험인자이며 치료는 항생제다.",
+  "cand": [
+   [
+    26.67,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    5.59,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    5.28,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    4.68,
+    "yoon-staph-strep-sti#항생제 선택"
+   ]
+  ]
+ },
+ "26-41": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "58세 여자가 1주일 전부터 목이 아파서 왔다. 10년 전부터 고혈압, 당뇨병으로 약물을 복용하고 있었고, 2년 전부터 천식으로 흡입제를 사용 중이다. 음식을 삼키기 힘들고 아프다고 하였다. 혈압 150/80 mmH",
+  "E": "흡입 스테로이드를 쓰는 당뇨 환자의 연하통과 구강 내 흰 반점은 구강 칸디다증(아구창)이다. 1차 치료는 nystatin 양치질(또는 clotrimazole)이고 심하면 경구 fluconazole을 쓴다.",
+  "cand": [
+   [
+    36.83,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    11.4,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.71,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    9.48,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ]
+  ]
+ },
+ "26-43": {
+  "g": "포도알균·사슬알균",
+  "q": "65세 여자 환자가 폐렴으로 중환자실 입원 치료 중 새로운 발열이 발생하여 혈액배양검사를 시행하였다. 혈액배양검사에서 G(+) cocci 가 자라고 있다고 중간 결과가 나왔다. 적절한 경험적 항생제는?",
+  "E": "중환자실 입원 중 새로 생긴 발열에 혈액배양에서 그람양성알균이 자라면 병원획득 MRSA(또는 CoNS) 균혈증을 생각해 vancomycin을 경험적으로 쓴다.",
+  "cand": [
+   [
+    10.24,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.99,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    9.83,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    7.45,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ]
+  ]
+ },
+ "23-19": {
+  "g": "피부연조직감염",
+  "q": "72세 여자가 다리 통증으로 내원했다. 3년전 외음부암 치료한 경력이 있고 다리에 압통과 부종이 관찰된다. 치료는?",
+  "E": "외음부암 치료 후 림프부종이 있는 다리의 압통·부종은 연조직염이다. 주원인인 사슬알균·포도알균을 덮는 cefazolin을 쓴다.",
+  "cand": [
+   [
+    30.07,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    12.4,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    3.76,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    3.64,
+    "yoon-staph-strep-sti#항생제 선택"
+   ]
+  ]
+ },
+ "23-21": {
+  "g": "포도알균·사슬알균",
+  "q": "다음 환자가 무릎통증으로 병원을 찾았다. 인공관절치환술을 하고 난 후 체온이 38도, 무릎 부위에 압통과 열이 있었다. 다음은 이 환자의 동정 소견이다. 세균-S.aureus항생제내성 : penicillin R / ",
+  "E": "인공관절 치환술 뒤 생긴 감염에서 S. aureus가 methicillin 내성(MRSA)이므로 vancomycin을 쓴다.",
+  "cand": [
+   [
+    9.92,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    9.3,
+    "yoon-staph-strep-sti#침습성 S. aureus 감염"
+   ],
+   [
+    7.78,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    5.96,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ]
+  ]
+ },
+ "22-53": {
+  "g": "피부연조직감염",
+  "q": "55세 남자가 3일 전부터 얼굴이 붓고 아파서 병원에 왔다. 증상이 나타나기 수 시간 전부터 전신 불쾌감이 있었고 오한과 근육통을 느꼈다고 했다. 혈압 110/80mmHg, 맥박 96회/분, 체온 38.7도 였다. ",
+  "E": "전신 불쾌감·오한 뒤 얼굴에 경계가 뚜렷하고 솟아오른 홍반·부종·열감이 생긴 것은 단독(erysipelas), 곧 얕은 연조직염이다.",
+  "cand": [
+   [
+    26.65,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    2.85,
+    "yoon-staph-strep-sti#S. aureus 독소 질환"
+   ],
+   [
+    1.94,
+    "kimgh-peds-1#SSSS"
+   ],
+   [
+    1.47,
+    "yoon-staph-strep-sti#괴사성 근막염·STSS"
+   ]
+  ]
+ },
+ "22-54": {
+  "g": "피부연조직감염",
+  "q": "62세 여자가 오른쪽 다리가 붓고 아파서 병원에 왔다. 2년 전 외음부암으로 광범위국소절제술과 오른쪽 샅고랑림프절절제술을 받았다. 6개월 전부터 오른쪽 허벅지가 굵어졌으며, 5일 전부터 정강이와 발등에 발적과 압통 ",
+  "E": "림프절 절제 후 림프부종이 생긴 다리에 발적·압통·열감이 생기면 연조직염이므로 항생제로 치료한다.",
+  "cand": [
+   [
+    23.5,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    5.59,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    5.28,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    4.68,
+    "yoon-staph-strep-sti#항생제 선택"
+   ]
+  ]
+ },
+ "22-55": {
+  "g": "피부연조직감염",
+  "q": "52세 남자가 2일 전부터 왼쪽 다리가 아파서 병원에 왔다. 체온은 38.3도였고 다리 병터와 샅굴(inguinal) 림프절에 압통이 있었다. 넓적다리 사진이다. 치료는?",
+  "E": "발열과 다리 병터, 압통 있는 샅굴 림프절은 연조직염 소견이다. 포도알균·사슬알균을 덮는 nafcillin(또는 cefazolin)을 쓴다.",
+  "cand": [
+   [
+    23.41,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    14.58,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    7.45,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    3.84,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ]
+  ]
+ },
+ "22-64": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "58세 여자가 1주일 전부터 목이 아파서 왔다. 10년 전부터 고혈압, 당뇨병으로 약물을 복용하고 있었고 2년 전부터 천식으로 흡입제를 사용 중이다. 음식을 삼키기 힘들고 아프다고 하였다. 혈압 150/80mmHg,",
+  "E": "흡입 스테로이드 사용자의 연하통과 구강 백반은 구강 칸디다증이다. 치료는 nystatin 양치질이다.",
+  "cand": [
+   [
+    31.86,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    11.4,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.71,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    9.18,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "21-59": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "68세 여자가 5일 전부터 목이 아파서 왔다. 천식으로 흡입제를 사용 중이라고 한다. 입안 사진이다. 치료는?",
+  "E": "천식 흡입제(스테로이드) 사용자의 인후통과 구강 백반은 구강 칸디다증이므로 nystatin 가글로 치료한다.",
+  "cand": [
+   [
+    25.65,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    9.89,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.71,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    8.78,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ]
+  ]
+ },
+ "21-65": {
+  "g": "감염학 서론",
+  "q": "항생제 투여에 대한 설명이다. 적절하지 않은 내용에 대한 지적과 이에 대한 올바른 항생제 투여로 옳은 설명은? 45세 남자가 위암 수술을 받기 위해 입원하였다. 수술 당일 아침부터 예방적으로 cefotaxime과 a",
+  "E": "수술 예방 항생제는 피부 절개 직전(60분 이내)에 투여하는 것이 원칙이다. 위 수술의 예방 항생제는 cefazolin 단독으로 충분하고, 수술 후 24시간 이상 쓰지 않는다.",
+  "cand": [
+   [
+    8.2,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    8.19,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    7.5,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    6.36,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ]
+  ]
+ },
+ "21-66": {
+  "g": "감염학 서론",
+  "q": "다음 중 골반내 감염 등의 복합증에 투여할 약제는?",
+  "E": "골반 내 감염은 장내 그람음성균과 혐기균(B. fragilis)이 섞인 혼합감염이므로 혐기균까지 덮는 2세대 cephamycin인 cefotetan을 쓴다.",
+  "cand": [
+   [
+    5.07,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    4.25,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    3.79,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    2.97,
+    "jang-culture-2#그람염색 모양"
+   ]
+  ]
+ },
+ "23-11": {
+  "g": "감염학 서론",
+  "q": "감염병이 성립하는데는 세가지 인자가 있습니다. 미생물, 숙주 그리고 나머지 하나는?",
+  "E": "감염병이 성립하려면 미생물(병원체)·숙주·환경의 세 인자가 필요하다. 감염병 진단의 3요소(미생물학적 진단·해부학적 진단·숙주인자)와 헷갈리지 않도록 한다.",
+  "cand": [
+   [
+    43.46,
+    "yoon-intro-diarrhea#감염병 성립·진단의 3요소"
+   ],
+   [
+    5.26,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    2.32,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    2.03,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ]
+  ]
+ },
+ "23-20": {
+  "g": "감염학 서론",
+  "q": "감염병 진단의 3요소 중 해부학적 진단, 숙주인자를 제외한 나머지 하나는?",
+  "E": "감염병 진단의 3요소는 미생물학적 진단, 해부학적 진단, 숙주인자다. 감염병 성립의 3인자(미생물·숙주·환경)와 구분한다.",
+  "cand": [
+   [
+    45.83,
+    "yoon-intro-diarrhea#감염병 성립·진단의 3요소"
+   ],
+   [
+    6.02,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    1.78,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    1.51,
+    "jang-ast-hai#감염 예방"
+   ]
+  ]
+ },
+ "21-68": {
+  "g": "뇌수막염·심내막염·요로감염·진균감염",
+  "q": "58세 남자가 발열 두통으로 병원에 왔다. 10년전 HIV virus 에 감염된 것을 알았으나 병원을 다니지 않았다. 뇌척수액 검사상 압력이 30cmH2O 백혈구 350/mm3(호중구 27%, 단핵구 73%) 단백질",
+  "E": "치료받지 않은 HIV 환자의 두통·발열에 뇌척수액 압력 상승, 단핵구 우세, 포도당 감소가 있으면 크립토코쿠스 수막염이다. 유도 치료는 amphotericin B(+flucytosine)이다.",
+  "cand": [
+   [
+    19.6,
+    "yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+   ],
+   [
+    10.28,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    9.71,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    6.93,
+    "yoon-meningitis-ie-uti-fungal#진균 분류·항진균제"
+   ]
+  ]
+ },
+ "21-70": {
+  "g": "피부연조직감염",
+  "q": "60세 남자가 2일전부터 정강이가 아파 병원에 왔다. 발열감, 오한, 무좀, 혈압 110/80, 맥박 98회, 체온 38.2도, 호흡 19회/분, 오른쪽 정강이 열감과 압통이 있다 사용해야할 항생제는?",
+  "E": "무좀(피부 장벽 손상)이 있는 환자의 정강이 열감·압통·발열은 연조직염이다. 주원인인 사슬알균·포도알균을 덮는 cefazolin을 쓴다.",
+  "cand": [
+   [
+    20.74,
+    "yoon-staph-strep-sti#연조직염·단독"
+   ],
+   [
+    12.1,
+    "yoon-staph-strep-sti#A군 사슬알균 인두염"
+   ],
+   [
+    4.22,
+    "yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+   ],
+   [
+    3.99,
+    "yoon-staph-strep-sti#항생제 선택"
+   ]
+  ]
+ },
+ "26-18": {
+  "g": "패혈증",
+  "q": "8세 여성이 패혈성 쇼크로 중환자실에 입원 중이다. 광범위 항생제를 투여받고 있으며, 입원 7일째부터 항생제와 무관하게 38.3℃ 이상의 발열이 지속되고 있다. 활력징후는 혈압 110/70 mmHg, 맥박수 72/m",
+  "E": "Drug fever는 β-lactam 같은 항생제가 대표 원인이며 발열에 비해 맥박이 느린 상대적 서맥이 특징이고 환자가 비교적 멀쩡해 보인다. 빈맥과 급격한 저혈압을 대부분 동반한다는 설명이 틀렸다. 체온은 일주기 변동이 있고 체온 조절 중추는 시상하부이며 발열은 설정점 상승으로 생긴",
+  "cand": [
+   [
+    31.54,
+    "kimdy-fever-sepsis#약열(Drug fever)"
+   ],
+   [
+    25.87,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    9.3,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    8.93,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ]
+  ]
+ },
+ "26-20": {
+  "g": "패혈증",
+  "q": "55세 남성이 폐렴 의심 하에 응급실에 내원하였다. 활력징후는 혈압 82/54 mmHg, 맥박수 124/min, 호흡수 32/min, 체온 39.2°C이다. 혈액 검사에서 WBC 21,000mm³, Lactate 4",
+  "E": "Sepsis 1-hour bundle은 젖산 측정, 항생제 투여 전 혈액배양, 광범위 항생제 투여, 저혈압·젖산 ≥4이면 crystalloid 30 mL/kg, 수액에도 MAP 65 미만이면 승압제다. Hydrocortisone 투여는 bundle에 들어가지 않는다.",
+  "cand": [
+   [
+    38.83,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    12.04,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    10.06,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    7.18,
+    "kimdy-fever-sepsis#약열(Drug fever)"
+   ]
+  ]
+ },
+ "26-28": {
+  "g": "폐렴",
+  "q": "72세 여성이 5일 전부터 시작된 발열, 기침, 호흡곤란으로 응급실에 내원하였다. 당뇨(HbA1c 7.8%)와 만성 심부전(EF 40%)이 있으며, 인플루엔자 신속항원검사는 음성이었으며, 활력징후, 혈액검사 및 영상",
+  "E": "중증 지역사회획득 폐렴(ICU 입실)에서는 β-lactam+macrolide와 함께 전신 스테로이드(hydrocortisone)를 조건부로 권고한다(2025 ATS). 인플루엔자·아스페르길루스 폐렴에서는 스테로이드를 쓰지 않으므로 인플루엔자 음성 확인이 투여 근거가 된다.",
+  "cand": [
+   [
+    40.48,
+    "kimdy-pneumonia#스테로이드·예방"
+   ],
+   [
+    16.76,
+    "kimdy-pneumonia#입원 치료"
+   ],
+   [
+    14.7,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    12.57,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "25-80": {
+  "g": "패혈증",
+  "q": "Sepsis management의 1 hour bundle에 포함되는 처치가 아닌 것은?",
+  "E": "1-hour bundle은 젖산 측정, 항생제 전 혈액배양, 광범위 항생제, 저혈압 시 crystalloid 30 mL/kg, 필요시 승압제다. 수액에도 목표혈압이 안 될 때 hydrocortisone 200 mg을 주는 것은 bundle에 포함되지 않는다.",
+  "cand": [
+   [
+    31.9,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    8.17,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    4.68,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    4.54,
+    "kimdy-pneumonia#중증도"
+   ]
+  ]
+ },
+ "23-02": {
+  "g": "패혈증",
+  "q": "SOFA score에 포함되지 않는 것은?",
+  "E": "SOFA는 호흡(PaO2/FiO2), 응고(혈소판), 간(bilirubin), 심혈관(MAP·승압제), 중추신경(GCS), 신장(creatinine·소변량) 6개 장기 점수다. 응고 항목은 prothrombin time이 아니라 혈소판 수다.",
+  "cand": [
+   [
+    28.16,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    8.89,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    5.16,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    4.32,
+    "kimdy-syphilis-hiv#매독 병기"
+   ]
+  ]
+ },
+ "23-03": {
+  "g": "패혈증",
+  "q": "75세 여자가 의식저하를 주소로 응급실에 내원했다. 활력징후와 혈액검사 결과가 다음과 같을 때 qSOFA 점수는? 호흡수 30회/분혈압 80/60mmhg 맥박수 120회 체온 38도 hb 10.2g/dl wbc175",
+  "E": "qSOFA는 호흡수 ≥22회/분, 수축기혈압 ≤100 mmHg, 의식 변화(GCS <15) 세 항목이다. 이 환자는 호흡수 30, 혈압 80/60, GCS 6으로 세 항목 모두 해당해 3점이다.",
+  "cand": [
+   [
+    23.84,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    11.83,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    2.24,
+    "kimdy-pneumonia#입원 치료"
+   ],
+   [
+    2.19,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "23-04": {
+  "g": "패혈증",
+  "q": "sepsis 1hour bundle이 아닌것은?",
+  "E": "1-hour bundle은 젖산 측정, 항생제 전 배양, 광범위 항생제, crystalloid 30 mL/kg, 필요시 승압제다. Hydrocortisone은 포함되지 않는다.",
+  "cand": [
+   [
+    24.45,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    8.28,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    3.37,
+    "kimdy-pneumonia#스테로이드·예방"
+   ],
+   [
+    2.59,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ]
+  ]
+ },
+ "22-40": {
+  "g": "패혈증",
+  "q": "qSOFA 조건으로 옳은 것?",
+  "E": "qSOFA는 수축기혈압 ≤100 mmHg, 호흡수 ≥22회/분, 의식 변화(GCS 저하) 세 항목으로, 2개 이상이면 패혈증 가능성이 높다.",
+  "cand": [
+   [
+    25.51,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    11.06,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    4.23,
+    "kimdy-fever-sepsis#약열(Drug fever)"
+   ],
+   [
+    2.83,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "22-41": {
+  "g": "패혈증",
+  "q": "68세 남자 환자가 열, 기침, 가래, 호흡곤란을 주소로 내원하였다. 환자상태 :체온 38.5도, 혈압 80/40, 맥박 110회, 호흡 24회 WBC 19500, Platelet 10500, lactate 6mmo",
+  "E": "폐렴 환자의 저혈압(80/40), 빈호흡, 혈소판 감소, 젖산 6 mmol/L은 패혈성 쇼크다. 수액 후에도 저혈압이면 1차 승압제는 norepinephrine이다. Hydroxyethyl starch, 저용량 dopamine, antithrombin은 권고하지 않는다.",
+  "cand": [
+   [
+    12.64,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    12.47,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    10.0,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    5.73,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "22-42": {
+  "g": "패혈증",
+  "q": "68세 남자 환자가 이틀 전부터 시작된 열감, 기침, 누런 가래, 호흡곤란을 주소로 내원하였다. 기저질환으로 당뇨, 고혈압이 있었고 내원당시 활력징후 안정적이었고 의식 명료하였으나 내원 4시 간 후 의식이 처지고 불",
+  "E": "폐렴 환자의 의식 저하와 활력징후 악화는 패혈증을 시사하므로 1시간 bundle을 시작한다. 보기 중 bundle에 들어가는 것은 젖산 측정이다. CVP·ScvO2 목표 치료나 colloid는 권고하지 않는다.",
+  "cand": [
+   [
+    16.05,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    11.65,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    10.4,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    6.94,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "21-05": {
+  "g": "패혈증",
+  "q": "68세 남자 환자가 열, 기침, 가래, 호흡곤란을 주소로 내원하였다.-환자상태 : 체온 38.5도, 혈압 80/40, 맥박 110회, 호흡 24회 WBC 19500, Platelet 10500, lactate 6mm",
+  "E": "패혈성 쇼크(저혈압, 젖산 6 mmol/L)에서 수액에 반응하지 않는 저혈압의 1차 승압제는 norepinephrine이다.",
+  "cand": [
+   [
+    10.18,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    10.02,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    9.78,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    5.0,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "21-06": {
+  "g": "패혈증",
+  "q": "68세 남자 환자가 이틀 전부터 시작된 열감, 기침, 누런가래, 호흡곤란을 주소로 내원하였다. 기저질환으로 당뇨, 고혈압이 있었고 내원당시 활력징후 안정적이었고 의식 명료하였으나 내원 4시간 후 의식이 처지고 불안정",
+  "E": "폐렴 환자가 의식 저하와 활력징후 악화를 보여 패혈증이 의심되므로 1시간 bundle의 하나인 젖산 측정을 한다. Colloid는 권고하지 않고 crystalloid를 쓴다.",
+  "cand": [
+   [
+    13.46,
+    "kimdy-fever-sepsis#1시간 bundle"
+   ],
+   [
+    11.65,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ],
+   [
+    10.4,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    6.94,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "26-21": {
+  "g": "매독",
+  "q": "43세 남자 환자가 2주 전부터 시작된 열감 및 오한이 발생하였고 이에 동반하여 몸통과 상지, 손바닥에 피부병변이 발생하여 내원하였다. 약 3개월 전에 직업 윤락여성과 성관계를 가졌었다고 하며, 이후 성기에 궤양성 ",
+  "E": "무통성 성기 궤양과 서혜부 림프절 종대(1기)에 이어 몸통·손바닥 발진과 발열(2기)이 나타났으므로 2기 매독이다. 조기 매독(1·2기, 조기 잠복)은 benzathine penicillin G 240만 IU 근육주사 1회로 치료한다.",
+  "cand": [
+   [
+    20.66,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    16.83,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    5.8,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    4.11,
+    "kimgh-peds-3#발진성 질환"
+   ]
+  ]
+ },
+ "26-22": {
+  "g": "매독",
+  "q": "55세 남자가 위암을 진단받고 위전절제술을 시행 예정이다. 수술전 검사에서 아래와 같은 이상소견을 보여 내과에 의뢰되었다. 특이증상은 없었고 신체검진에서 이상소견도 없었다. 환자는 이전에 매독을 치료한 적이 없었고 ",
+  "E": "FTA-ABS IgM 음성·IgG 양성, TPHA 고역가이고 증상이 없으며 최근 4년간 성접촉이 없으므로 후기 잠복 매독(또는 기간 미상)이다. 신경학적 증상이 없으면 benzathine penicillin G 240만 IU를 매주 1회씩 3회 근육주사한다.",
+  "cand": [
+   [
+    20.78,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    12.79,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    10.5,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    4.8,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ]
+  ]
+ },
+ "26-23": {
+  "g": "매독",
+  "q": "30세 남성이 2주 전부터 귀두에 통증 없는 병변이 생겨 내원하였다. 배뇨통이나 빈뇨는 없으며, 발열·오한 등 전신 증상도 없다. 활력징후는 혈압 118/74 mmHg, 맥박수 76/min, 호흡수 14/min, 체",
+  "E": "경계가 뚜렷한 무통성 귀두 궤양과 무통성 서혜부 림프절 종대는 1기 매독(경성하감)이다. T. pallidum은 배양되지 않으므로 비트레포네마 검사(RPR)와 트레포네마 검사(TPHA)로 진단한다.",
+  "cand": [
+   [
+    31.87,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    23.17,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    5.93,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    5.36,
+    "jang-serology#매독 혈청 검사"
+   ]
+  ]
+ },
+ "25-81": {
+  "g": "매독",
+  "q": "43세 남자 환자가 2주 전부터 시작된 열감 및 오한이 발생하였고 이에 동반하여 몸통과 상지, 손바닥에 피부병변이 발생하여 내원하였다. 약 3개월 전에 직업 윤락여성과 성관계를 가졌었다고 하며, 이후 성기에 궤양성 ",
+  "E": "무통성 궤양이 저절로 사라진 뒤 발열과 손바닥을 포함한 발진이 생긴 2기 매독이다. 치료는 benzathine penicillin G 240만 IU 근육주사 1회다.",
+  "cand": [
+   [
+    14.93,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    11.62,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    5.8,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    3.41,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "25-82": {
+  "g": "매독",
+  "q": "45세 남자가 위암 절제술을 앞두고 시행한 검사에서 이상이 있어 내과에 의뢰되었다. 매독 치료 과거력은 없고 4년간 성적 접촉이 없었다. VDRL 1:4, TPHA 1:1280",
+  "E": "VDRL 저역가·TPHA 고역가이고 치료력이 없으며 4년간 성접촉이 없으므로 후기 잠복 매독이다. 신경 증상이 없으면 뇌척수액 검사 없이 benzathine penicillin G 240만 IU를 매주 1회, 3회 투여한다.",
+  "cand": [
+   [
+    20.56,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    13.6,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    10.5,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    2.91,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ]
+  ]
+ },
+ "25-83": {
+  "g": "매독",
+  "q": "30세 남자가 우연히 발견한 귀두 병변으로 내원하였다. 병변에 통증은 없었고 배뇨통·빈뇨나 다른 전신 증상은 없었다. 가장 필요한 검사는?",
+  "E": "통증 없는 귀두 병변은 1기 매독의 경성하감을 먼저 생각한다. 매독균은 배양이 안 되므로 RPR(선별)과 TPHA(확진)를 함께 한다.",
+  "cand": [
+   [
+    21.01,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    9.67,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    6.97,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    2.93,
+    "jang-serology#매독 혈청 검사"
+   ]
+  ]
+ },
+ "23-05": {
+  "g": "매독",
+  "q": "43세 남자 환자가 2주전부터 시작된 열감 및 오한이 발생하였고 이에 동반하여 몸통과 상지, 손바닥 에 피부병변이 발생하여 내원하였다. 약 3개월 전에 직업 윤락여성과 성관계를 가졌었다고 하며, 이 후 성기에 궤양성",
+  "E": "1기 무통성 궤양 뒤 발열·몸통과 손바닥 발진이 생긴 2기 매독으로, benzathine penicillin G 240만 IU 근육주사 1회로 치료한다.",
+  "cand": [
+   [
+    14.93,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    11.62,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    5.8,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    3.71,
+    "kimgh-peds-3#발진성 질환"
+   ]
+  ]
+ },
+ "23-06": {
+  "g": "매독",
+  "q": "45세 남자 환자가 위암절제수술을 앞두고 검사 결과에 이상이 있어 내과에 의뢰가 들어왔다. 매독으로 치료받은 과거력이 없었고 4년간 성적 접촉은 없었다. VDRL 1:4 TPHA 1:1280",
+  "E": "후기 잠복 매독(치료력 없음, 4년간 성접촉 없음, TPHA 고역가)이므로 benzathine penicillin G 240만 IU를 매주 1회, 3회 투여한다.",
+  "cand": [
+   [
+    18.44,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    9.32,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    9.18,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    2.84,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ]
+  ]
+ },
+ "23-07": {
+  "g": "매독",
+  "q": "30세 남성이 우연히 발견한 귀두의 병변으로 내원하였다. 병변은 중증이 없었고 배뇨증이나 빈뇨 증상 없었으며 다른 전신 증상도 호소하지 않았다. 가장 필요한 검사는 무엇인가?",
+  "E": "통증 없는 귀두 궤양은 1기 매독을 의심하므로 RPR과 TPHA로 혈청학적 진단을 한다.",
+  "cand": [
+   [
+    17.58,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    7.4,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    6.97,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    4.43,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "21-76": {
+  "g": "매독",
+  "q": "43세 남자환자가 건강검진에서 발견된 혈청 VDRL 양성 (1:64)로 내원하였다. 이어 시행한 확진검사에서 FTA-ABS는 양성이었다. 환자는 2년 전 병에 걸린 것으로 추정되나 치료 받은 적은 없었다. 다음 시행",
+  "E": "치료받지 않은 매독이 1년 넘게 지났고 VDRL 역가가 높으므로(1:32 이상) 신경매독을 배제하기 위해 뇌척수액 검사를 먼저 한다는 것이 강의 기준이다.",
+  "cand": [
+   [
+    14.96,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    14.24,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    6.82,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    2.97,
+    "jang-serology#매독 혈청 검사"
+   ]
+  ]
+ },
+ "21-88": {
+  "g": "매독",
+  "q": "28세 남자가 성기 주위에 딱딱한 궤양이 생긴 이후, 현재는 궤양은 호전되었으나 지난주부터 몸에 발진이 전신에 발생하였다. 특히 손바닥에 인설이 동반된 발진이 확인되어 진단을 위해 항체검사를 시행했으나 음성이었다. ",
+  "E": "손바닥 인설성 발진은 2기 매독 소견이다. 2기 매독은 항체가 매우 많아 전대 현상(prozone)으로 VDRL·RPR이 위음성으로 나올 수 있으므로, 혈청을 희석해 다시 검사한다.",
+  "cand": [
+   [
+    11.43,
+    "kimdy-syphilis-hiv#매독 병기"
+   ],
+   [
+    7.88,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    5.93,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    3.59,
+    "jang-serology#매독 혈청 검사"
+   ]
+  ]
+ },
+ "26-24": {
+  "g": "HIV 감염·AIDS",
+  "q": "21세 남성 전공의가 HIV 감염 환자의 채혈을 시행하던 중 needle stick injury가 발생하였다. 즉시 해당 부위를 물과 비누로 세척하고 응급실을 방문하였다. 전공의의 활력징후는 혈압 118/74 mmH",
+  "E": "HIV 노출(주사침 자상) 뒤에는 노출자의 기저 상태를 확인하기 위해 HIV Ag/Ab 검사를 하고, 가능한 한 빨리(72시간 이내) 3제 노출 후 예방요법을 4주간 시작한다. Western blot은 선별 검사가 아니고, 1제 요법은 쓰지 않는다.",
+  "cand": [
+   [
+    31.64,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    9.04,
+    "kimdy-pneumonia#외래 치료"
+   ],
+   [
+    5.72,
+    "kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+   ],
+   [
+    5.72,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-25": {
+  "g": "HIV 감염·AIDS",
+  "q": "HIV 감염인에서 항바이러스 치료를 시작하는 시점으로 가장 적절한 것은?",
+  "E": "현재 지침은 HIV 감염이 진단되면 CD4+ T 세포 수와 관계없이 항레트로바이러스 치료를 시작한다.",
+  "cand": [
+   [
+    36.44,
+    "kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    4.64,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    3.6,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "26-26": {
+  "g": "HIV 감염·AIDS",
+  "q": "다음 중 바르게 설명한 것은?",
+  "E": "식도 칸디다증과 카포시 육종은 AIDS 정의 질환이다. HIV 감염과 AIDS는 같은 말이 아니고(CD4 <200 또는 정의 질환), 치료로 조절은 되지만 완치는 안 된다. 노출 후에는 Western blot이 아니라 Ag/Ab 검사와 예방요법을 한다.",
+  "cand": [
+   [
+    24.67,
+    "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+   ],
+   [
+    16.4,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    6.86,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    6.41,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "25-31": {
+  "g": "HIV 감염·AIDS",
+  "q": "다음 중 바르게 설명한 것은?",
+  "E": "식도 칸디다증과 카포시 육종은 AIDS 정의 질환이다. HIV 감염이 곧 AIDS는 아니며, 치료로 완치되지 않는다.",
+  "cand": [
+   [
+    24.67,
+    "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+   ],
+   [
+    8.65,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    6.6,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    6.41,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "25-84": {
+  "g": "HIV 감염·AIDS",
+  "q": "인턴이 AIDS 환자의 혈액을 채취하다 needle stick injury를 입었다. 환자의 CD4+ T cell은 15/μL, HIV RNA는 126,000 copies/mL이었다. 적절한 처치는?",
+  "E": "HIV 환자 혈액에 찔렸으면 HIV Ag/Ab 검사로 노출자의 기저 상태를 확인하고 즉시 3제 노출 후 예방요법을 시작한다.",
+  "cand": [
+   [
+    23.38,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    8.59,
+    "kimdy-pneumonia#외래 치료"
+   ],
+   [
+    4.26,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    3.26,
+    "kimgh-peds-3#노출 후 처치"
+   ]
+  ]
+ },
+ "25-85": {
+  "g": "HIV 감염·AIDS",
+  "q": "HIV 감염인에서 항레트로바이러스 치료를 시작하는 시점으로 가장 적절한 것은?",
+  "E": "HIV 감염인은 CD4+ T 세포 수와 관계없이 진단되면 바로 항레트로바이러스 치료를 시작한다.",
+  "cand": [
+   [
+    45.43,
+    "kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    5.55,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    3.6,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "23-08": {
+  "g": "HIV 감염·AIDS",
+  "q": "인턴이 AIDS 환자의 혈액을 채취하던 중 주사 바늘에 찔렸다. 적절한 처치는 무엇인가?",
+  "E": "HIV 노출 사고 시 HIV Ag/Ab 검사를 하고 즉시 3제 예방요법을 시작한다. Western blot은 확진 검사이고 노출 직후 대처가 아니다.",
+  "cand": [
+   [
+    20.56,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    7.03,
+    "kimdy-pneumonia#외래 치료"
+   ],
+   [
+    4.79,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    3.06,
+    "kimgh-peds-3#노출 후 처치"
+   ]
+  ]
+ },
+ "23-09": {
+  "g": "HIV 감염·AIDS",
+  "q": "HIV 감염자에서 세균배양을 하는 기준은 무엇인가?",
+  "E": "복원본에는 '세균배양 기준'으로 남았으나 HIV 치료 시작 기준을 묻는 문항으로 보인다. HIV 치료는 CD4+ 세포 수와 관계없이 시작한다.",
+  "cand": [
+   [
+    10.52,
+    "kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    3.73,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    2.02,
+    "kimdy-syphilis-hiv#매독 치료"
+   ]
+  ]
+ },
+ "23-86": {
+  "g": "HIV 감염·AIDS",
+  "q": "50대 남성 환자가 고열이 있었고 발진, 임파선 비대 등이 있어 HIV 감염으로 생각하고 검사를 진행하였다. 아래는 관련 검사를 시행한 결과이다. 이러한 결과가 나왔을 때 다음으로 시행해야 하는 것은?ELISA: P",
+  "E": "선별검사(ELISA) 양성인데 Western blot이 미결정이면 HIV RNA 증폭 검사(RT-PCR)로 확인한다. 초기 감염·신생아 수직감염 진단에도 RNA 검사를 쓴다.",
+  "cand": [
+   [
+    7.0,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    3.34,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    3.01,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ]
+  ]
+ },
+ "22-05": {
+  "g": "HIV 감염·AIDS",
+  "q": "HIV 감염자와 지속적으로 성관계를 갖는데도 감염되지 않는 것과 관련 있는 유전자는?",
+  "E": "강의 기준으로 HIV에 반복 노출되어도 감염되지 않는 사람과 관련된 유전자로 Nef를 고른다(Nef 결손 HIV 감염자는 진행이 매우 느리다). 실제 저항성의 대표 숙주 요인은 CCR5 Δ32 결손이다.",
+  "cand": [
+   [
+    8.97,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    2.83,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    2.57,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    2.33,
+    "seo-antibiotics#선택 원칙"
+   ]
+  ]
+ },
+ "22-06": {
+  "g": "HIV 감염·AIDS",
+  "q": "53세 여자가 HIV 진단을 받았으나 특이 치료를 받지 않고 지내오다 갑자기 시력이 떨어져 내원하였다. 안과 검사 상 다음과 같았을 때 진단은?",
+  "E": "치료받지 않은 HIV 환자의 시력 저하와 망막의 출혈·삼출(피자 모양) 소견은 거대세포바이러스(CMV) 망막염이다. CD4 <50에서 흔하다.",
+  "cand": [
+   [
+    9.44,
+    "kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+   ],
+   [
+    6.79,
+    "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    5.39,
+    "kimdy-pneumonia#정의·진단"
+   ]
+  ]
+ },
+ "22-51": {
+  "g": "HIV 감염·AIDS",
+  "q": "42세 남자가 호흡곤란으로 내원하였다. 4년 전 HIV 감염 진단받았고 치료력은 없었다. 혈압 140/82mmHg 호흡수 32회/분 체온 38.5도ABGA : pH 7.37 PaO2 62mmHg PaCO2 32mmH",
+  "E": "치료받지 않은 HIV 환자의 발열·호흡곤란·저산소증과 CT의 양측 간유리음영, BAL 염색에서 낭포가 보이면 폐포자충 폐렴(PCP)이다.",
+  "cand": [
+   [
+    9.42,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ],
+   [
+    4.02,
+    "kimdy-pneumonia#중증도"
+   ],
+   [
+    4.0,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "21-71": {
+  "g": "HIV 감염·AIDS",
+  "q": "53세 여자가 우연히 check 한 검사상 HIV ELISA 양성을 보여, Western blot 검사를 시행하였고, HIV 감염이 확인되었다. 본 환자를 AIDS로 진단할 수 있는 condition이 아닌 것은?",
+  "E": "식도 칸디다증, 크립토코쿠스 수막염, 림프종, CMV 감염(망막염 등)은 AIDS 정의 질환이다. 단순 대상포진은 정의 질환이 아니다.",
+  "cand": [
+   [
+    21.43,
+    "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+   ],
+   [
+    7.19,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    6.46,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ],
+   [
+    5.81,
+    "kimdy-syphilis-hiv#HIV 노출 후 처치"
+   ]
+  ]
+ },
+ "25-51": {
+  "g": "폐렴",
+  "q": "기저질환이 없는 55세 남자가 5일 전부터 시작된 발열, 화농성 객담, 기침으로 내원하였다. 흉부 X선에서 우하엽에 분절성 경화가 보였다. 가장 흔한 원인균은?",
+  "E": "기저질환 없는 성인의 발열·화농성 객담과 대엽성(분절성) 경화는 지역사회획득 폐렴이다. 가장 흔한 원인균은 S. pneumoniae다(국내 객담에서는 최근 K. pneumoniae도 많지만 혈액·중증에서는 여전히 폐렴구균이 1위).",
+  "cand": [
+   [
+    38.32,
+    "kimdy-pneumonia#원인균"
+   ],
+   [
+    7.8,
+    "kimdy-pneumonia#외래 치료"
+   ],
+   [
+    7.42,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    3.9,
+    "kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+   ]
+  ]
+ },
+ "26-17": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음 중 발열이 있을 때 적극적 해열제 사용이 반드시 필요한 경우는?",
+  "E": "해열제를 적극적으로 써야 하는 경우는 5세 이하 소아(열성경련), 임산부, 41℃ 이상 고열, 심폐질환이나 경련성 질환 같은 중추신경계 기저질환이 있는 성인이다. 원인 진단이 필요한 백혈병·불명열 환자는 열 양상을 관찰해야 하므로 해당하지 않는다.",
+  "cand": [
+   [
+    41.78,
+    "kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+   ],
+   [
+    15.47,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    8.8,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    7.38,
+    "kimdy-pneumonia#원인균"
+   ]
+  ]
+ },
+ "26-19": {
+  "g": "방어기전·발열·불명열",
+  "q": "72세 남성이 뇌경색으로 입원하여 재활 치료 중이다. 입원 5일째부터 38.5°C의 발열이 발생하였다. 입원 전에는 발열이 없었으며, 활력징후는 혈압 138/82 mmHg, 맥박수 88회/min, 호흡수 18회/mi",
+  "E": "병원성 불명열은 입원 당시 없던 38.3℃ 이상의 발열이 입원 48~72시간 뒤 생기고 3일 이상 검사에도 원인이 밝혀지지 않는 경우다. 원인으로 부비동염(코위관 등), C. difficile 장염, 약열, 폐색전증 등이 있으므로 부비동염이 원인이 아니라는 설명이 틀렸다.",
+  "cand": [
+   [
+    36.71,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    10.09,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    6.17,
+    "kimdy-pneumonia#입원 치료"
+   ],
+   [
+    5.88,
+    "kimdy-fever-sepsis#발열 기전"
+   ]
+  ]
+ },
+ "26-27": {
+  "g": "폐렴",
+  "q": "67세 남성이 3일전부터 발생한 고열, 기침, 화농성객담, 호흡곤란을 주소로 응급실에 내원하였다. 흡연력은 30갑년이며, 당뇨와 고혈압으로 경구약 복용중이다. 환자의 활력징후, 신체진찰, 혈액검사, 영상검사는 다음과",
+  "E": "고령·당뇨에 호흡곤란이 있는 중증 지역사회획득 폐렴(ICU 입원)이다. 입원 중증 CAP의 경험적 치료는 β-lactam(ceftriaxone 2 g)+macrolide 병용이다. 외래용 amoxicillin-clavulanate나 단독 ceftriaxone은 부족하고, vancomyc",
+  "cand": [
+   [
+    29.93,
+    "kimdy-pneumonia#입원 치료"
+   ],
+   [
+    17.5,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    16.45,
+    "kimdy-pneumonia#외래 치료"
+   ],
+   [
+    10.93,
+    "kimdy-pneumonia#중증도"
+   ]
+  ]
+ },
+ "25-77": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음 중 발열이 있을 때 적극적 해열제 사용이 반드시 필요한 경우는?",
+  "E": "경련성 질환 같은 중추신경계 기저질환이 있는 성인은 발열로 경련이 유발될 수 있어 적극적으로 해열제를 쓴다. 백혈병 환자의 발열이나 불명열은 원인 감별이 우선이다.",
+  "cand": [
+   [
+    35.52,
+    "kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+   ],
+   [
+    13.78,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    8.8,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    7.38,
+    "kimdy-pneumonia#원인균"
+   ]
+  ]
+ },
+ "25-78": {
+  "g": "방어기전·발열·불명열",
+  "q": "fever와 fever pattern에 대한 설명으로 옳지 않은 것은?",
+  "E": "Drug fever는 상대적 서맥이 특징이고 환자가 비교적 안정적이다. 빈맥과 급격한 저혈압을 대부분 동반한다는 설명이 틀렸다.",
+  "cand": [
+   [
+    30.51,
+    "kimdy-fever-sepsis#약열(Drug fever)"
+   ],
+   [
+    15.71,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    9.78,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    4.78,
+    "kimdy-pneumonia#중증도"
+   ]
+  ]
+ },
+ "25-79": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음 중 병원성 불명열(Nosocomial FUO)의 정의에 대한 설명으로 옳지 않은 것은?",
+  "E": "병원성 불명열의 원인에는 부비동염, C. difficile 장염, 약열 등이 있다. 부비동염이 원인이 아니라는 설명이 틀렸다. 정의는 입원 48~72시간 뒤 생긴 38.3℃ 이상 발열이 3일 이상 검사에도 원인 불명인 경우다.",
+  "cand": [
+   [
+    33.12,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    11.25,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    5.37,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    5.08,
+    "kimdy-fever-sepsis#패혈증 정의·점수"
+   ]
+  ]
+ },
+ "23-01": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음 중 발열이 있을 때 적극적 해열제 사용이 필요한 경우는?",
+  "E": "경련성 질환이 있는 환자의 39℃ 발열은 경련을 유발할 수 있어 해열제를 적극적으로 쓴다. 백혈병·불명열·골수염 환자의 발열은 원인 감별을 위해 열 양상을 관찰한다.",
+  "cand": [
+   [
+    34.49,
+    "kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+   ],
+   [
+    14.98,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    8.8,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    4.61,
+    "kimdy-pneumonia#원인균"
+   ]
+  ]
+ },
+ "22-37": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음은 전세계적인 판데믹을 일으킨 SARS COVID-19 Virus를 나타낸 그림이다. A와 B에 알맞은 조합을 고르시오 A B",
+  "E": "SARS-CoV-2 그림에서 A는 표면의 spike(S) 단백질이고, B는 이것이 결합하는 숙주 수용체 ACE2(angiotensin converting enzyme 2)다.",
+  "cand": [
+   [
+    7.23,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    4.59,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    2.09,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    1.68,
+    "jang-ast-mech#MIC 판독"
+   ]
+  ]
+ },
+ "22-38": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음 발열 기전 중 A, B에 관여하는 해열제는?",
+  "E": "발열 경로에서 A(사이토카인 생성 단계)는 스테로이드(dexamethasone)가, B(시상하부의 PGE2 합성 단계, COX)는 acetaminophen 같은 해열제가 억제한다.",
+  "cand": [
+   [
+    34.49,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    12.06,
+    "kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+   ],
+   [
+    9.83,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    8.53,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "22-39": {
+  "g": "방어기전·발열·불명열",
+  "q": "기저질환 없는 63세 남성이 38.5도 이상의 고열로 내원했다. 기존에 다니던 개인 병원에서 타이레놀을 처방받아 복용했으나 호전되지 않았다. 입원 중 실행한 혈액배양검사, 복부초음파검사, CT 모두 이상 소견은 없었",
+  "E": "기저질환 없는 환자에서 기본 검사(혈액배양, 초음파, CT)로 원인을 못 찾은 불명열은 다음 단계로 PET-CT가 진단에 가장 도움이 된다. 측두동맥·간·골수 생검은 특정 단서가 있을 때 한다.",
+  "cand": [
+   [
+    15.44,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    10.35,
+    "kimdy-pneumonia#원인균"
+   ],
+   [
+    7.86,
+    "kimdy-pneumonia#정의·진단"
+   ],
+   [
+    6.43,
+    "kimdy-fever-sepsis#발열 기전"
+   ]
+  ]
+ },
+ "21-01": {
+  "g": "방어기전·발열·불명열",
+  "q": "다음은 전세계적인 판데믹을 일으킨 SARS COVID-19 Virus를 나타낸 그림이다. A와 B에 알맞은 조합을 고르시오",
+  "E": "SARS-CoV-2의 spike 단백질(A)이 숙주세포의 ACE2 수용체(B)에 결합해 침입한다.",
+  "cand": [
+   [
+    7.23,
+    "kimdy-fever-sepsis#불명열(FUO)"
+   ],
+   [
+    4.59,
+    "kimdy-fever-sepsis#발열 기전"
+   ],
+   [
+    2.09,
+    "kimdy-syphilis-hiv#매독 치료"
+   ],
+   [
+    1.58,
+    "jang-ast-mech#내성 기전"
+   ]
+  ]
+ },
+ "26-14": {
+  "g": "인플루엔자",
+  "q": "2025년 겨울 지역사회에서 influenza B가 집단발생이 보고되었다. 조사 결과 백신 접종률은 높았으나 상당수 환자에서 예방 실패가 확인되었다. Influenza B 유행의 주요 원인으로 가장 적절한 것은?",
+  "E": "B형 인플루엔자는 사람만 감염시켜 다른 종과 유전자 재편성(대변이)이 일어나지 않고, 점 돌연변이에 의한 소변이(antigenic drift)가 유행과 백신 예방 실패의 주된 원인이다.",
+  "cand": [
+   [
+    33.77,
+    "seo-flu-vaccine-immunocomp#항원 변이"
+   ],
+   [
+    20.62,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    17.42,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    8.25,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ]
+  ]
+ },
+ "26-15": {
+  "g": "인플루엔자",
+  "q": "68세 당뇨병 환자가 외래 방문하였다. 최근 지역사회 인플루엔자 유행이 시작되었으며, 이전 접종 후 중대한 이상반응은 없었다. 가장 적절한 예방 전략은?",
+  "E": "65세 이상 고령자와 당뇨병 같은 만성질환자는 인플루엔자 합병증 고위험군으로 백신 우선 접종 대상이다. 유행이 시작되었어도 이상반응이 없었다면 바로 인플루엔자 백신을 접종한다.",
+  "cand": [
+   [
+    36.85,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    17.03,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    12.1,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    6.41,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "25-55": {
+  "g": "인플루엔자",
+  "q": "2024-2025 절기 인플루엔자 예방접종 지침에 대한 설명으로 옳은 것은?",
+  "E": "Yamagata 계통이 유행하지 않아 2025~2026절기부터 국내는 A형 2종+B형(Victoria) 1종의 3가 백신으로 바뀌었다. 65세 이상에서는 고면역원성(고용량 또는 MF59 면역증강) 백신 접종을 권고한다. 임산부에게 생백신은 금기다.",
+  "cand": [
+   [
+    24.71,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    16.17,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    13.95,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    6.09,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "25-56": {
+  "g": "인플루엔자",
+  "q": "Influenza A virus와 달리 influenza B virus는 전 세계적 범유행(pandemic)을 일으키지 않는다. 그 이유는?",
+  "E": "B형 인플루엔자는 사람만 숙주로 하므로 다른 종의 바이러스와 유전자 재편성(대변이)이 일어나지 않아 범유행을 일으키지 않는다. 소변이는 일어난다.",
+  "cand": [
+   [
+    34.83,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    26.67,
+    "seo-flu-vaccine-immunocomp#항원 변이"
+   ],
+   [
+    17.93,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    5.6,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ]
+  ]
+ },
+ "23-25": {
+  "g": "인플루엔자",
+  "q": "인플루엔자가 유행할 때 백신 맞는 것이 좋은 사람은?",
+  "E": "의료기관 종사자, 임신부, 면역저하자를 돌보는 가족·간병인, 65세 이상 고령자는 모두 인플루엔자 백신 우선 접종 대상이다. 페니실린 알레르기는 금기가 아니다.",
+  "cand": [
+   [
+    27.59,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    14.38,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    9.35,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    8.81,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ]
+  ]
+ },
+ "23-26": {
+  "g": "인플루엔자",
+  "q": "다음중 67세 노인에게 추천되지 않는 병원체는?",
+  "E": "수두 백신은 면역의 증거가 없는 사람에게 접종하는데, 국내 1970년 이전 출생자(고령자)는 대부분 면역이 있어 권장하지 않는다. 인플루엔자(매년), 폐렴구균(65세 이상), Td(10년마다), 항체 없는 경우 HBV 백신은 권장된다.",
+  "cand": [
+   [
+    19.85,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    14.85,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    13.2,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    5.39,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ]
+  ]
+ },
+ "23-29": {
+  "g": "인플루엔자",
+  "q": "Influenza A에 비해 Influenza B가 세계적인 대유행을 일으키지 못하는 이유?",
+  "E": "범유행은 유전자 재조합(재편성)에 의한 대변이로 생기며 A형에서만 일어난다. B형은 변이가 적어 소변이 위주이고, 교수님은 피드백 시간에 '유전자 재조합을 하지 않아서'(⑤)를 정답으로 하셨다.",
+  "cand": [
+   [
+    21.82,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    18.76,
+    "seo-flu-vaccine-immunocomp#항원 변이"
+   ],
+   [
+    11.83,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    5.08,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ]
+  ]
+ },
+ "22-48": {
+  "g": "인플루엔자",
+  "q": "다음 중 다른 종에서 병을 일으키는 아형(subtype)으로부터 유전자의 일부를 받아 새로운 병원균을 생성하여 인체에서 새로운 유행을 유발하는 기전을 가진 병원체는?",
+  "E": "다른 종의 아형에서 유전자 분절을 받아 새로운 아형을 만드는 대변이(antigenic shift, 유전자 재편성)는 분절 유전체를 가진 인플루엔자 A 바이러스의 특징이다.",
+  "cand": [
+   [
+    23.07,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    17.25,
+    "seo-flu-vaccine-immunocomp#항원 변이"
+   ],
+   [
+    14.69,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    5.22,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ]
+  ]
+ },
+ "22-49": {
+  "g": "인플루엔자",
+  "q": "다음중 67세 노인에게 추천되지 않는 병원체는?",
+  "E": "수두 백신은 면역 증거가 없는 1970년 이후 출생자에게 권장하며 67세 노인에게는 권장하지 않는다. 인플루엔자, 폐렴구균, Td, 항체 음성 시 HBV 백신은 권장된다.",
+  "cand": [
+   [
+    17.22,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    13.08,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    11.99,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    5.13,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "22-50": {
+  "g": "인플루엔자",
+  "q": "같은 날 동시접종 하면 안되는 백신조합은?",
+  "E": "대부분의 백신은 같은 날 동시 접종할 수 있다. 같은 날 동시 접종하면 안 되는 조합은 주사용 콜레라 백신과 황열 백신이다.",
+  "cand": [
+   [
+    20.66,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    17.48,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    13.08,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    5.27,
+    "lim-vaccine-1#인플루엔자 백신 5종"
+   ]
+  ]
+ },
+ "21-14": {
+  "g": "인플루엔자",
+  "q": "같은 날 동시접종이 불가능한 백신 조합은?",
+  "E": "같은 날 동시 접종이 금기인 조합은 주사용 콜레라 백신과 황열 백신뿐이다. 이 복원본에서는 ④의 '파상풍/디프테리아'가 '주사용 콜레라'를 잘못 복원한 것으로 보여 ④를 답으로 둔다.",
+  "cand": [
+   [
+    22.09,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    17.89,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    13.86,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ],
+   [
+    5.27,
+    "lim-vaccine-1#인플루엔자 백신 5종"
+   ]
+  ]
+ },
+ "26-13": {
+  "g": "성인 예방접종",
+  "q": "21세 남성 의대생이 수두 환자와 밀접 접촉 후 외래에 방문하였다. 수두 과거력이 없고, 현재 증상은 없으며, 혈청 검사 결과는 아래와 같다. 가장 적절한 조치는? Serum varicella-zoster virus",
+  "E": "수두 과거력이 없고 VZV IgG 음성인 젊은 성인은 수두 생백신을 4~8주 간격으로 2회 접종한다(노출 후 3~5일 이내 접종도 예방 효과가 있다). 대상포진 백신(Shingrix, Zostavax)은 이미 감염된 사람의 재활성화를 막는 백신이다.",
+  "cand": [
+   [
+    26.96,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    5.81,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    5.06,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    3.93,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ]
+  ]
+ },
+ "26-16": {
+  "g": "성인 예방접종",
+  "q": "24세 여성인 간호사가 B형 간염 항원 양성인 환자를 채혈하다가 주사침 자상을 입었다. 이 간호사의 B형 간염 예방 접종력과 항체 보유 여부는 다음과 같다.B형 간염 예방접종력: 모름 Anti-HBs Antibody",
+  "E": "접종력을 모르고 anti-HBs 음성인 사람이 HBsAg 양성 혈액에 노출되면 HBIG를 투여하고 HBV 백신 접종을 시작한다.",
+  "cand": [
+   [
+    24.28,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    6.39,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    5.12,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    4.27,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ]
+  ]
+ },
+ "25-52": {
+  "g": "성인 예방접종",
+  "q": "폐렴 구균 예방접종이 필수 예방접종으로 권장되는 사람들이 있다. 다음 중 적응증이 되는 사람은?",
+  "E": "비장절제(무비증) 환자는 피막 세균(폐렴구균 등) 중증 감염 위험이 높아 연령과 관계없이 폐렴구균 백신 접종 대상이다. 기저질환 없는 55세나 의료인, 여행자는 해당하지 않는다.",
+  "cand": [
+   [
+    13.9,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    11.41,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    4.47,
+    "kimgh-peds-vaccine#무비증·겸상적혈구병"
+   ],
+   [
+    3.98,
+    "kimmj-malaria#여행자 예방"
+   ]
+  ]
+ },
+ "25-57": {
+  "g": "성인 예방접종",
+  "q": "21세 남성이 예방접종 상담을 위해 내원하였다. 과거력상 수두를 앓은 기억이 없고, 혈청 검사 결과는 아래와 같다. 이 환자에게 가장 적절한 예방접종 전략은? Serum varicella-zoster virus(VZ",
+  "E": "수두를 앓은 적 없고 VZV IgG 음성인 21세는 수두 생백신(약독화)을 2회 접종한다. 대상포진 백신은 50세 이상의 재활성화 예방용이다.",
+  "cand": [
+   [
+    22.0,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    6.14,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    3.75,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    3.74,
+    "lim-vaccine-3#CD8+ T세포 활성화"
+   ]
+  ]
+ },
+ "23-30": {
+  "g": "성인 예방접종",
+  "q": "청소부가 HBV로 오염된 바늘에 찔려 감염이 의심된다. 이 환자는 백신을 접종한 적은 있으나 HBsAb 형성여부는 모른다. 다음 중 취해야 할 행동은?",
+  "E": "건강한 성인에게 접종 후 일률적인 항체 검사는 권장하지 않지만, 접종해도 항체가 다 생기지는 않으므로 HBV 노출이 의심되면 먼저 anti-HBs 항체 검사를 해서 이후 조치(HBIG·추가 접종)를 정한다. 교수님이 피드백 시간에 ③을 정답으로 설명하셨다.",
+  "cand": [
+   [
+    18.94,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    4.46,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    3.65,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    3.05,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ]
+  ]
+ },
+ "26-08": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "29세 남자가 충수 천공으로 응급 충수절제술을 받았다. 수술 후 6일째부터 38.6℃의 발열과 복부 통증이 지속되었고, 복부 CT에서 국소적인 복강 내 농양이 확인되었다. 배농된 고름은 탁하고 고약한 냄새를 동반하였",
+  "E": "수술 후 악취 나는 농양은 혐기성균을 포함한 복합감염을 강하게 시사한다. 혐기성균은 배양이 어렵고 결과가 늦으므로 배양 결과와 관계없이 혐기성균을 포함하는 항균제를 쓰고 배농한다.",
+  "cand": [
+   [
+    36.7,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    14.92,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    7.98,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    7.15,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "26-09": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "20년 전에 당뇨병을 진단받은 60세 남자가 우측 하지의 통증과 종창을 주소로 내원하였다. 내원 당시 38.5℃ 이상의 발열과 함께 우측 발에서 고약한 악취가 나는 분비물이 관찰되었고, 증상은 수일 전부터 점차 악화",
+  "E": "당뇨병 환자의 악취 나는 분비물과 연부조직 내 가스(crepitus)는 혐기성 세균에 의한 연부조직 감염이다. 배농·괴사조직 제거와 혐기성균을 포함한 항균제 치료가 필요하다.",
+  "cand": [
+   [
+    33.29,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    12.8,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    7.15,
+    "seo-flu-vaccine-immunocomp#인플루엔자 백신"
+   ],
+   [
+    6.76,
+    "seo-antibiotics#예방적 항균요법"
+   ]
+  ]
+ },
+ "26-10": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "58세 남성이 신장이식 후 tacrolimus와 steroid를 복용 중이다. 2일 전부터 발열과 호흡곤란이 발생하였으며 흉부 CT에서 양측 간유리음영이 관찰되었다. 다음 중 면역저하 환자 감염의 특징으로 가장 적절",
+  "E": "면역저하자는 염증 반응이 약해 증상이 비전형적이고 늦게 나타나지만 감염은 빠르게 진행해 패혈증으로 이행하기 쉽다. 원인균 범위가 넓어 광범위 경험적 항생제를 쓰고, T세포·대식세포 기능 저하에서는 세포내 기생균 기회감염이 늘며, 영상 소견을 근거로 바로 치료한다.",
+  "cand": [
+   [
+    38.09,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    11.44,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    11.11,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    7.61,
+    "seo-antibiotics#계열별 특징"
+   ]
+  ]
+ },
+ "25-60": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "다음 중 면역 정상인과 면역저하자에서 감염병을 평하는 방식의 차이에 대한 설명으로 가장 옳은 것은?",
+  "E": "면역저하자는 병원체에 대한 반응이 늦어 증상 발현은 느리지만 균 부하가 높은 상태에서 진단되어 악화 속도는 빠르다. 흔한 병원균에 더해 기회감염균까지 고려해야 하고, 중증 감염 가능성이 더 높으며, 원인균 규명이 치료의 핵심이다.",
+  "cand": [
+   [
+    21.97,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    8.45,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    8.14,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ],
+   [
+    7.33,
+    "seo-antibiotics#선택 원칙"
+   ]
+  ]
+ },
+ "25-61": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "20년 전에 당뇨병을 진단받은 60세 남자가 우측하지의 통증과 종창을 주소로 내원하였다. 내원 당시 38.5℃ 이상의 발열과 함께 우측 발에서 고약한 악취가 나는 분비물이 관찰되었고, 증상은 수일 전부터 점차 악화되",
+  "E": "악취 나는 분비물과 crepitus는 혐기성균에 의한 연부조직 감염이다. 배농·괴사조직 제거와 혐기성균을 포함하는 항균제가 필요하다.",
+  "cand": [
+   [
+    29.03,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    12.8,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    6.76,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    6.24,
+    "seo-antibiotics#계열별 특징"
+   ]
+  ]
+ },
+ "25-62": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "29세 남자가 충수 천공으로 응급 충수절제술을 받았다. 수술 후 6일째부터 38.6℃ 발열과 복통이 지속되었고, 복부 CT에서 국소 복부 농양이 확인되었다. 배농된 고름은 탁하고 고약한 악취가 났으며, 그람염색에서 ",
+  "E": "충수 천공 후 악취 나는 농양에서 E. coli만 배양되어도 혐기성균이 함께 있는 복합감염으로 본다. 배양 결과와 관계없이 혐기성균을 포함하는 항균제를 쓴다.",
+  "cand": [
+   [
+    32.98,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    14.43,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    7.51,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    7.15,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "23-28": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "27세 남자가 급성충수돌기염 및 충수 천공 진단 하에 응급 수술을 받았다. 수술 5일 째 3세대 세팔로스포린 투여 중 38.5도씨의 발열과 우하복부 압통이 발생하였다. 복부 전산화 단층촬영 결과는 다음과 같다. 고름",
+  "E": "충수 천공 후 농양에서 썩은 냄새, 그람음성 막대균이 보이지만 배양되지 않는 것은 혐기성균의 특징이다. 복강 내 혐기성 그람음성 막대균의 대표는 Bacteroides fragilis다.",
+  "cand": [
+   [
+    25.88,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    11.41,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    9.73,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    5.63,
+    "jang-culture-2#그람염색 모양"
+   ]
+  ]
+ },
+ "22-45": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "당뇨 남성 우측하지 통증이 있었고 crepitus와 발적이 관찰되었다. 균은 배양검사에서는 확인되지 않았다. 환자에서 의심되는 균과 올바른 처치는?",
+  "E": "당뇨 환자 하지의 crepitus와 배양 음성은 혐기성균인 Clostridium perfringens에 의한 가스괴저를 시사한다. 수술적 제거와 함께 혐기성균에 효과적인 광범위 항생제(meropenem 등)를 쓴다.",
+  "cand": [
+   [
+    31.9,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    12.28,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    5.86,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    5.06,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "21-09": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "당뇨 남성 우측하지 통증이 있었고 crepitus와 발적이 관찰되었다. 균은 배양검사에서는 확인되지 않았다. 환자에서 의심되는 균과 올바른 처치는?",
+  "E": "crepitus와 배양 음성은 혐기성균 감염을 시사하고, 가스를 만드는 혐기성 막대균인 C. perfringens(가스괴저)가 원인이다. 수술적 처치와 혐기성균을 덮는 항생제를 쓴다.",
+  "cand": [
+   [
+    33.29,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    11.29,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    5.86,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    5.06,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "26-05": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "57세 여성이 급성 골수성 백혈병으로 관해유도 항암화학요법(induction chemotherapy)시행 후, 절대호중구수(ANC)가 80/mm3인 상태로, 38.3°C 이상의 발열 및 혈압 88/54mmHg, 맥박",
+  "E": "ANC 80/mm³의 고위험 호중구감소성 발열에 저혈압이 있고 중심정맥관 삽입부에 고름이 보여 카테터 관련 혈류감염이 의심된다. 혈역학적 불안정과 카테터 감염은 glycopeptide 적응증이므로 항녹농균 β-lactam(cefepime)에 vancomycin을 더한다.",
+  "cand": [
+   [
+    32.72,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    8.91,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    4.67,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    4.63,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "26-06": {
+  "g": "항생제",
+  "q": "72세 남자가 3일 전부터 발생한 발열과 배뇨통으로 내원하였다. 당뇨병과 만성 신질환(CKID stage 3) 병력이 있으며, 최근 1개월 전, 수신증으로 비뇨의학과에서 경피적 신루술(Percutaneous Neph",
+  "E": "E. faecalis는 모든 cephalosporin에 내성이고 ampicillin이 1차 약제다. Ampicillin 감수성이므로 가장 좁은 범위의 ampicillin을 쓴다. Ampicillin 내성이면 vancomycin, 그것도 내성이면 linezolid를 쓴다.",
+  "cand": [
+   [
+    10.17,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    7.41,
+    "seo-antibiotics#내성 기전·약동학"
+   ],
+   [
+    6.06,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    5.43,
+    "seo-antibiotics#감염 부위별 선택"
+   ]
+  ]
+ },
+ "26-07": {
+  "g": "항생제",
+  "q": "65세 남자가 갑작스러운 발열, 심한 두통, 의식 저하로 응급실에 내원하였다. 뇌척수액 검사에서 호중구 우세의 백혈구 증가, 단백 증가, 포도당 감소가 관찰되어 세균성 뇌수막염이 의심되었다. 지역사회획득 세균성 뇌수",
+  "E": "S. pneumoniae의 penicillin MIC 감수성 기준은 CNS 감염과 비-CNS 감염에서 다르며 CNS에서 훨씬 엄격하다. 내성균이면 ceftriaxone만으로는 뇌척수액에서 충분한 살균 농도에 이르지 못할 수 있어 배양 결과 전까지 vancomycin을 병용한다.",
+  "cand": [
+   [
+    13.17,
+    "seo-antibiotics#내성 기전·약동학"
+   ],
+   [
+    12.4,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    10.16,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    9.33,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "26-11": {
+  "g": "항생제",
+  "q": "74세 여성이 2일 전부터 발열과 옆구리 통증으로 내원하였다. 체온 39.0℃, 혈압 92/58 mmHg이다. 신체검진 소견 및 검사실 소견은 아래와 같다. 치료를 위한 적절한 항생제는? Right costovere",
+  "E": "장내세균은 먼저 3세대 cephalosporin(cefotaxime) 감수성을 보고, 내성이면 aztreonam 내성으로 ESBL을 의심한다. ESBL 생성 E. coli에 의한 중증 신우신염(저혈압)이므로 carbapenem 감수성을 확인하고 carbapenem 계열(ertapenem",
+  "cand": [
+   [
+    22.68,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    8.56,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    8.27,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    7.14,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ]
+  ]
+ },
+ "26-12": {
+  "g": "항생제",
+  "q": "70세 남자가 오른쪽 무릎이 붓고 아파서 병원에 왔다. 2주 전에 오른쪽 무릎에 인공관절 치환술을 받은 후 퇴원하였고 이후 통증 지속되었다. 내원 시 활력징후는 혈압 130/80 mmHg, 맥박 92회/분, 호흡 1",
+  "E": "인공관절 수술 후 감염에서 S. aureus가 나오면 먼저 oxacillin 감수성을 본다. Oxacillin 감수성(MSSA)이면 vancomycin보다 효과가 좋은 항포도알균 penicillin인 nafcillin을 쓴다.",
+  "cand": [
+   [
+    24.8,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ],
+   [
+    8.19,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    6.82,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    5.13,
+    "seo-antibiotics#예방적 항균요법"
+   ]
+  ]
+ },
+ "25-47": {
+  "g": "항생제",
+  "q": "임신 12주의 산모가 39도의 발열과 우측 옆구리 통증을 주소로 내원하였다. 우측 늑갈비각 압통이 있었으며, 소변검사상 WBC(+++)Nitrate(+) 이었다. 소변 배양검사결과가 아래와 같았다.소변배양검사 : E",
+  "E": "임신부의 급성 신우신염에서 E. coli가 ceftriaxone에 감수성이므로 3세대 cephalosporin(ceftriaxone)을 쓴다. 임신 중에는 doxycycline, aminoglycoside를 피한다.",
+  "cand": [
+   [
+    18.21,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    7.44,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    4.92,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ],
+   [
+    3.66,
+    "jang-ast-hai#감수성 판정"
+   ]
+  ]
+ },
+ "25-50": {
+  "g": "항생제",
+  "q": "67세 남자가 발열과 의식저하를 주소로 응급실에 내원하였다. 청진을 해 보니 심잡음이 확인되었다. 심장음파 검사에서 승모판의 vegetation이 관찰되었고 혈액배양검사에서 staphylococcus aureus가 ",
+  "E": "Penicillin 내성·oxacillin 감수성인 S. aureus(MSSA) 심내막염이므로 1세대 cephalosporin인 cefazolin(또는 nafcillin)을 쓴다. MSSA에서 vancomycin은 β-lactam보다 효과가 떨어진다.",
+  "cand": [
+   [
+    18.08,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ],
+   [
+    8.41,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    7.85,
+    "seo-antibiotics#내성 기전·약동학"
+   ],
+   [
+    7.34,
+    "seo-antibiotics#선택 원칙"
+   ]
+  ]
+ },
+ "25-58": {
+  "g": "항생제",
+  "q": "70세 남자가 오른쪽 무릎이 붓고 아파서 병원에 왔다. 2주 전에 오른쪽 무릎에 인공관절치환술을 받은 후 퇴원하였고 이후 통증 지속되었다. 체온은 38.7도였고 수술 부위가 빨갛게 붓고 압통과 열감이 있었다. 오른쪽",
+  "E": "인공관절 감염에서 oxacillin 감수성 S. aureus(MSSA)가 나왔으므로 nafcillin을 쓴다.",
+  "cand": [
+   [
+    23.02,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ],
+   [
+    5.58,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    5.32,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    3.42,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ]
+  ]
+ },
+ "25-59": {
+  "g": "항생제",
+  "q": "74세 여자가 39도의 발열과 우측 옆구리 통증을 주소로 내원하였다. 신체검진 소견 및 검사실 소견은 아래와 같다. 치료를 위한 적절한 항생제는? Right costo verebral angle tenderness(",
+  "E": "Cefotaxime·ceftazidime·aztreonam 내성이고 cefoxitin 감수성인 E. coli는 ESBL 생성균이다. 중증 감염에서는 carbapenem 계열(imipenem)을 쓴다.",
+  "cand": [
+   [
+    10.01,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    7.7,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    5.87,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    5.04,
+    "seo-antibiotics#내성 기전·약동학"
+   ]
+  ]
+ },
+ "25-65": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "57세 여자가 급성 골수성 백혈병으로 항암치료를 시작한 지 10일째부터 38.3℃ 발열이 있어 경험적으로 cefepime을 투여하였다. 절대호중구수(ANC)는 계속 0/mm³이다. 3일 뒤에도 발열은 지속되었으나 임",
+  "E": "호중구감소성 발열에서 cefepime 투여 중 임상 상태는 안정적이지만 중심정맥관 삽입부 감염이 보이면 카테터 관련 감염으로 vancomycin 적응증이 된다. 기존 cefepime을 유지하고 vancomycin을 추가한다.",
+  "cand": [
+   [
+    28.59,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    8.45,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    7.27,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    5.01,
+    "seo-antibiotics#계열별 특징"
+   ]
+  ]
+ },
+ "25-69": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 중 postantibiotic effect가 큰 항생제는?",
+  "E": "Aminoglycoside(gentamicin 등)는 농도 의존적 살균과 함께 혈중 농도가 MIC 아래로 떨어진 뒤에도 세균 증식 억제가 지속되는 postantibiotic effect가 커서 1일 1회 투여한다.",
+  "cand": [
+   [
+    25.26,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    6.8,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    4.31,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    3.88,
+    "jang-ast-mech#MIC 판독"
+   ]
+  ]
+ },
+ "23-22": {
+  "g": "항생제",
+  "q": "78세 여자가 39도의 발열과 우측 옆구리 통증으로 내원. 늑골척추각 압통. 소변에서 WBC와 Nitrate 양성. 소변배양검사에서 E.coli 동정됨. 치료제는?&lt;항생제감수성결과&gt; Amikacin, Pi",
+  "E": "Cefotaxime·aztreonam 내성 E. coli는 ESBL 생성균이므로 carbapenem 감수성을 확인하고 carbapenem 계열인 ertapenem을 쓴다.",
+  "cand": [
+   [
+    7.65,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    7.14,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    5.8,
+    "seo-antibiotics#내성 기전·약동학"
+   ],
+   [
+    5.73,
+    "seo-antibiotics#감염 부위별 선택"
+   ]
+  ]
+ },
+ "23-23": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "46세 여자가 5일 전 발생한 좌측 전흉부의 통증을 주소로 내원하였다. 3일 전부터 다음 사진과 같은 양상이 있었고, 전신쇠약감과 경미한 발열이 동반되었다. 문진시 1년 전 다른 부위(우측허벅지)에서 동일한 병변이 ",
+  "E": "피부분절을 따라 생긴 수포성 발진은 대상포진이다. 1년 전 다른 부위에도 재발했다면 면역저하를 의심해 악성종양 동반 가능성을 생각한다(강의 기준). 원인은 VZV, 면역억제자에서는 더 심하고, 예방은 zoster 백신이며, 재발할 수 있다.",
+  "cand": [
+   [
+    14.61,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    9.24,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    7.81,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ],
+   [
+    7.66,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ]
+  ]
+ },
+ "23-27": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "57세 여성이 급성 골수성 백혈병으로 관해유도 항암요법(Induction chemotherapy, AID induction)을 시행한 지 10일째부터 발열이 발생하여 경험적으로 cefepime 투여를 시작하였고, 절",
+  "E": "ANC 0이 지속되는 고위험 호중구감소성 발열에서 혈액배양으로 그람양성 알균(cluster)이 나오면 glycopeptide 적응증이므로 vancomycin을 써야 한다. 26 학습부에 실린 교수님 설명은 카테터 관련 포도알균으로 보고 cefepime을 끊고 vancomycin을 투여하",
+  "cand": [
+   [
+    27.04,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    12.96,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    5.7,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    4.91,
+    "seo-antibiotics#선택 원칙"
+   ]
+  ]
+ },
+ "23-31": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "45세 남자가 마른 기침과 호흡곤란으로 병원에 왔다. 1년 전에 폐결핵으로 치료 받은 적이 있었고, 4개월 전에는 대상포진 과거력이 있었으며 최근 15kg의 체중감소가 있었다. 구강에 백태가 있었고, 가슴청진에서는 ",
+  "E": "결핵·대상포진 과거력, 체중 감소, 구강 칸디다증이 있는 젊은 남성의 마른기침·호흡곤란은 HIV 감염에 동반된 폐포자충 폐렴(PCP)을 시사한다. 치료는 trimethoprim-sulfamethoxazole이다.",
+  "cand": [
+   [
+    15.13,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    10.04,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    8.61,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    6.65,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ]
+  ]
+ },
+ "23-32": {
+  "g": "항생제",
+  "q": "57세 여성이 갑작스런 두통과 의식저하로 입원했다. 2일 전부터 우상복부 통증과 발열이 있었다고 한다. 신체검사 소견은 다음과 같았다.CSF : streptococcus pneumoniae",
+  "E": "S. pneumoniae 뇌수막염에는 뇌척수액 투과가 좋고 폐렴구균에 가장 강력한 3세대 cephalosporin인 ceftriaxone(또는 cefotaxime)을 쓴다. 1세대 cefazolin은 뇌척수액에 들어가지 못한다.",
+  "cand": [
+   [
+    9.6,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    4.14,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ],
+   [
+    3.73,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ],
+   [
+    2.93,
+    "seo-antibiotics#내성 기전·약동학"
+   ]
+  ]
+ },
+ "22-44": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "57세 여성이 급성 골수성 백혈병으로 관해유도 항암요법(Induction chemotherphy, AID induction)을 시행한 지 10일째부터 발열이 발생하여 경험적으로 cefepime 투여를 시작하였고, 절",
+  "E": "고위험 호중구감소성 발열에서 그람양성 알균 균혈증이 확인되면 vancomycin을 추가해야 한다. 2022년 정리에서는 cefepime 투여 중에도 발열이 지속되어 cefepime 실패로 보고 meropenem으로 바꾸고 vancomycin을 더하는 것을 답으로 했다.",
+  "cand": [
+   [
+    25.25,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    9.46,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    5.07,
+    "yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+   ],
+   [
+    4.63,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "22-56": {
+  "g": "항생제",
+  "q": "간경화를 앓고 있는 54세 남자환자가 발열과 복수를 동반한 복통을 주소로 응급실에 내원하였고 복수 천자 검사에서 자발성 복막염이 진단되었다. 복수 배양 검사에서 다음과 같은 균이 동정 되었을 때 적절한 항생제는?동정",
+  "E": "간경화 환자의 자발성 세균성 복막염에서 동정된 균의 감수성 결과(ESBL 생성 장내세균)에 따라 carbapenem인 meropenem을 쓴다.",
+  "cand": [
+   [
+    10.27,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    8.85,
+    "seo-antibiotics#선택 원칙"
+   ],
+   [
+    4.65,
+    "seo-antibiotics#내성 기전·약동학"
+   ],
+   [
+    3.83,
+    "yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+   ]
+  ]
+ },
+ "22-57": {
+  "g": "항생제",
+  "q": "Mycoplasma pneumoniae는 세포벽을 가지고 있지 않다. 마이코플라즈마 폐 렴의 치료제로 사용할 수 있는 항균제는?",
+  "E": "Mycoplasma는 세포벽이 없어 세포벽 합성 억제제(β-lactam, glycopeptide)가 듣지 않는다. 단백 합성 억제제인 macrolide(erythromycin), tetracycline, quinolone을 쓴다.",
+  "cand": [
+   [
+    9.36,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    4.51,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    3.0,
+    "kimgh-peds-2#마이코플라스마 폐렴"
+   ],
+   [
+    2.04,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ]
+  ]
+ },
+ "22-62": {
+  "g": "항생제",
+  "q": "Cefatoxime 투여 시 심한 약발진 일어남. 가장 안전한 베타락탐항균제는?",
+  "E": "Aztreonam(monobactam)은 다른 β-lactam과 교차 과민반응이 거의 없어 cephalosporin에 심한 약발진이 있었던 환자에게 가장 안전한 β-lactam이다. 단 ceftazidime과는 곁사슬이 같아 교차반응이 있을 수 있다.",
+  "cand": [
+   [
+    7.28,
+    "seo-antibiotics#계열별 특징"
+   ],
+   [
+    4.74,
+    "seo-antibiotics#예방적 항균요법"
+   ],
+   [
+    2.59,
+    "seo-antibiotics#감염 부위별 선택"
+   ],
+   [
+    2.09,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ]
+  ]
+ },
+ "21-07": {
+  "g": "면역저하자 감염·혐기성 감염",
+  "q": "41세 남자가 5일 전 발생한 좌측 옆구리 통증을 주소로 내원하였다. 3일 전부터 아래와 같은 발진이 동반되었고, 전신 쇠약감과 경미한 발열이 동반되었다. 문진 시 1년 전 다른 부위(우측 허벅지)에서 동일한 병변이",
+  "E": "피부분절을 따라 생긴 띠 모양 발진은 대상포진(VZV 재활성화)이다. 다른 부위 재발은 면역저하를 시사해 악성종양 동반 가능성을 생각한다. 예방은 acyclovir가 아니라 대상포진 백신이다.",
+  "cand": [
+   [
+    14.61,
+    "seo-flu-vaccine-immunocomp#면역저하자 감염"
+   ],
+   [
+    9.24,
+    "seo-flu-vaccine-immunocomp#혐기성 감염"
+   ],
+   [
+    9.09,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ],
+   [
+    8.16,
+    "kimdm-viral#대상포진"
+   ]
+  ]
+ },
+ "26-01": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "달걀 알러지가 있는 백신투여 희망자(Vaccine)에게 투여가 가능한 백신은? (정답 2개)",
+  "E": "Flucelvax는 개 신장세포(MDCK)에서, 광견병 백신(HDCV)은 사람 이배체 세포에서 배양해 달걀 성분이 없어 달걀 알레르기가 있어도 접종할 수 있다. Measles·mumps는 닭배아세포, 황열·FluMist는 유정란에서 키운다(유정란 백신: Influenza 일부, Meas",
+  "cand": [
+   [
+    19.75,
+    "lim-vaccine-1#인플루엔자 백신 5종"
+   ],
+   [
+    12.53,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ],
+   [
+    10.04,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ],
+   [
+    8.08,
+    "lim-vaccine-1#백신 10가지 분류"
+   ]
+  ]
+ },
+ "26-02": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "다음 중 Recombinant viral vector vaccine은? (정답 2개)",
+  "E": "재조합 바이러스 벡터 백신은 무해한 다른 바이러스(벡터)에 표적 항원 유전자를 넣은 백신이다. Janssen(아데노바이러스, 비증식형)과 Dengvaxia(황열 바이러스 골격, 증식형)가 해당한다. Pfizer는 mRNA, Gardasil·Recombivax는 효모 VLP 백신이다.",
+  "cand": [
+   [
+    35.08,
+    "lim-vaccine-3#재조합 바이러스 벡터"
+   ],
+   [
+    24.51,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    21.24,
+    "lim-vaccine-2#Dengvaxia"
+   ],
+   [
+    18.09,
+    "lim-vaccine-3#VLP 백신"
+   ]
+  ]
+ },
+ "26-03": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "다음중 백신 투여 후, cytotoxic T cell을 활성화시키는 효율이 상대적으로 높은 백신 상위 2개는? (정답 2개)",
+  "E": "CD8+ T세포 활성화에는 항원이 세포질에서 만들어져 MHC-I으로 제시되어야 하므로 생백신과 핵산 백신(Moderna mRNA)이 유리하다. Novavax는 재조합 단백 백신이지만 adjuvant(Matrix-M)가 교차제시를 일으켜 예외적으로 CD8+ T세포를 활성화한다. Shing",
+  "cand": [
+   [
+    46.24,
+    "lim-vaccine-3#CD8+ T세포 활성화"
+   ],
+   [
+    21.66,
+    "lim-vaccine-1#항원 위치와 T세포"
+   ],
+   [
+    18.51,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    13.16,
+    "lim-vaccine-3#재조합 바이러스 벡터"
+   ]
+  ]
+ },
+ "26-04": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "Haemophilus influenzae serotype b, 혹은 Meningococcal vaccine은 Carrier protein과 함께 제조한 소위 Conjugate vaccine을 접종한다. 이때 Vacc",
+  "E": "Hib·수막알균·폐렴구균의 다당 협막은 T세포 비의존성 항원이라 2세 미만에서 항체와 면역기억을 잘 만들지 못한다. 그래서 T세포를 강하게 자극하는 운반단백(tetanus toxoid, diphtheria toxoid, CRM197, OMPC)에 결합한 접합백신을 쓴다.",
+  "cand": [
+   [
+    40.95,
+    "lim-vaccine-3#접합백신"
+   ],
+   [
+    9.82,
+    "lim-vaccine-1#생백신 vs 사백신"
+   ],
+   [
+    8.57,
+    "lim-vaccine-1#항원 위치와 T세포"
+   ],
+   [
+    8.21,
+    "lim-vaccine-3#CD8+ T세포 활성화"
+   ]
+  ]
+ },
+ "25-32": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "다음 백신 중 백신 투여 전 백신접종자의 혈액 검사를 통해 해당 병원체의 항체가 존재하는 경우에만 투여하는 백신은? (답 2개)",
+  "E": "Dengvaxia는 뎅기 감염 이력이 없는 사람에게 접종하면 항체의존증강으로 중증 뎅기가 늘어 혈청검사로 과거 감염(항체)을 확인한 뒤 접종한다. 강의안에서 rVSV-ZEBOV도 같은 조건의 백신으로 정리되었다.",
+  "cand": [
+   [
+    22.49,
+    "lim-vaccine-2#Dengvaxia"
+   ],
+   [
+    21.98,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ],
+   [
+    9.37,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ],
+   [
+    8.08,
+    "lim-vaccine-3#재조합 바이러스 벡터"
+   ]
+  ]
+ },
+ "25-34": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "남성 간 성관계를 갖는 경우, 두 사람 다 모두 접종을 권장하는 백신은? (정답 1개)",
+  "E": "A형 간염 백신(HAVRIX)은 개발도상국 여행자, 2~18세 소아, 남성 간 성관계자(MSM)에게 권장된다. MSM은 두 사람 모두 접종을 권장한다.",
+  "cand": [
+   [
+    25.12,
+    "lim-vaccine-2#대상별 백신"
+   ],
+   [
+    7.33,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    6.79,
+    "lim-vaccine-2#Dengvaxia"
+   ],
+   [
+    5.97,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ]
+  ]
+ },
+ "25-35": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "Live adenovirus 백신을 접종하여 군인들의 호흡기 감염을 예방 시, 서로 다른 capsule에 넣어 삼키도록 하는 adenovirus serotype은? (정답 2개)",
+  "E": "Adenovirus serotype 4와 7은 군인 호흡기 질환의 원인이다. 생백신을 장용 캡슐에 각각 넣어 삼키면 호흡기를 거치지 않고 소장에서 방출되어 무증상 장 감염으로 면역을 만든다.",
+  "cand": [
+   [
+    24.87,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ],
+   [
+    7.13,
+    "lim-vaccine-3#재조합 바이러스 벡터"
+   ],
+   [
+    6.57,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    5.35,
+    "lim-vaccine-1#백신 10가지 분류"
+   ]
+  ]
+ },
+ "25-36": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "다음 중 virus의 치환(reassortment)을 통하여 제작하는 reassortant 백신은? (정답 2개)",
+  "E": "재편성(reassortant) 백신은 분절 유전체를 가진 바이러스의 유전자 분절을 바꿔 만든다. 강의안의 예는 RotaTeq·Rotarix(로타바이러스)와 FluMist(인플루엔자)다.",
+  "cand": [
+   [
+    26.65,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ],
+   [
+    11.66,
+    "lim-vaccine-1#인플루엔자 백신 5종"
+   ],
+   [
+    11.62,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    8.65,
+    "lim-vaccine-2#Dengvaxia"
+   ]
+  ]
+ },
+ "25-37": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "다음 중 virus capsid 혹은 envelope protein을 발현하는 유전자를 yeast genome에 cloning 후 배양액 상층액(supernatant)으로 농축하여 virus-like particle",
+  "E": "VLP 백신은 바이러스 캡시드·외피 단백 유전자를 효모 유전체에 넣어 배양하고 상층액에서 농축해 만든다. HBV 백신(Recombivax)과 HPV 백신(Cervarix, Gardasil)이 해당한다.",
+  "cand": [
+   [
+    33.38,
+    "lim-vaccine-3#VLP 백신"
+   ],
+   [
+    13.28,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ],
+   [
+    12.16,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    8.64,
+    "lim-vaccine-2#Dengvaxia"
+   ]
+  ]
+ },
+ "25-38": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "Gardasil 9 백신에 포함되는 HPV serotype은?(정답 2개)",
+  "E": "Gardasil 9는 HPV 6, 11, 16, 18, 31, 33, 45, 52, 58의 9가 백신이다. 보기 중 16과 18이 포함된다.",
+  "cand": [
+   [
+    8.06,
+    "lim-vaccine-3#VLP 백신"
+   ],
+   [
+    5.95,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ],
+   [
+    5.19,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    4.53,
+    "lim-vaccine-2#대상별 백신"
+   ]
+  ]
+ },
+ "25-39": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "달걀에 allergy가 있는 사람에게 접종이 가능한 influenza 백신은? (정답 2개)",
+  "E": "Fluzone, Fluvirin, FluMist는 유정란에서 배양한다. 세포배양 백신 Flucelvax와 재조합 단백 백신 Flublok은 달걀 알레르기가 있어도 접종할 수 있다.",
+  "cand": [
+   [
+    23.13,
+    "lim-vaccine-1#인플루엔자 백신 5종"
+   ],
+   [
+    16.83,
+    "lim-vaccine-3#Reassortant·인플루엔자 백신"
+   ],
+   [
+    16.52,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    10.81,
+    "lim-vaccine-3#재조합 바이러스 벡터"
+   ]
+  ]
+ },
+ "25-40": {
+  "g": "바이러스 백신 플랫폼",
+  "q": "신생아의 경우 생후 엄마에게서 passive transfer된 IgG 항체가 6개월 이상 존재한다. 이러한 maternal IgG가 백신을 중화하여 백신의 효력이 떨어지는 것을 막기 위해서 maternal IgG 소",
+  "E": "MMR 같은 생백신은 엄마에게서 받은 IgG가 백신 바이러스를 중화해 효과가 떨어지므로 모체 항체가 사라진 생후 12~15개월에 접종한다. 사백신(폐렴구균, DTaP, Hib)과 경구 로타 백신은 생후 2개월부터 접종한다.",
+  "cand": [
+   [
+    17.76,
+    "lim-vaccine-2#능동·수동 면역"
+   ],
+   [
+    11.13,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ],
+   [
+    9.4,
+    "lim-vaccine-1#생백신 vs 사백신"
+   ],
+   [
+    8.95,
+    "kimgh-peds-vaccine#모체 항체와 생백신"
+   ]
+  ]
+ },
+ "25-33": {
+  "g": "백신의 원리·접합백신",
+  "q": "live vaccine 접종이 아닌 killed vaccine 접종 시에만 관련되는 서술은? (정답 1개)",
+  "E": "사백신은 병원체가 증식하지 않아 독력 환원이나 수직감염 위험이 없고 실온에서 안정적으로 보관할 수 있다. 점막 IgA와 세포매개면역 유도는 생백신의 장점이다. 26 학습부 06번에 이 2025 기출이 실려 있고, 정답은 ② 실온 안정 보관이다.",
+  "cand": [
+   [
+    34.76,
+    "lim-vaccine-1#생백신 vs 사백신"
+   ],
+   [
+    18.36,
+    "lim-vaccine-2#생백신 환원과 폴리오"
+   ],
+   [
+    14.28,
+    "lim-vaccine-3#접합백신"
+   ],
+   [
+    11.36,
+    "lim-vaccine-3#접종 전 확인 3가지"
+   ]
+  ]
+ },
+ "25-41": {
+  "g": "백신의 원리·접합백신",
+  "q": "Capsule-forming bacteria 감염증을 예방하기 위해 conjugated vaccine을 만들 때, carrier protein(운반단백질)으로써 conjugation하는 단백질은? (정답 2개)",
+  "E": "협막 세균 다당에 결합하는 운반단백으로는 diphtheria toxoid(CRM197 포함)와 tetanus toxoid를 쓴다.",
+  "cand": [
+   [
+    26.71,
+    "lim-vaccine-3#접합백신"
+   ],
+   [
+    3.31,
+    "lim-vaccine-1#톡소이드·수동면역"
+   ],
+   [
+    3.22,
+    "lim-vaccine-1#백신 10가지 분류"
+   ],
+   [
+    3.18,
+    "lim-vaccine-3#VLP 백신"
+   ]
+  ]
+ },
+ "26-45": {
+  "g": "발진성·바이러스 질환",
+  "q": "13세 남자가 열이 나고 오른쪽 뺨과 귀 주변으로 동통과 압통이 있으면서 부어올라 병원에 왔다. 혈청 amylase가 상승된 이외의 혈액 검사에서 별다른 이상소견이 없었다. MMR 접종을 받지 않았다고 한다. 가장 ",
+  "E": "MMR 미접종 소아의 귀밑 침샘 종창·압통과 혈청 amylase 상승은 볼거리(mumps)다. 볼거리 전체 환자에서 가장 흔한 합병증은 (무균성) 뇌수막염이다. 고환염은 사춘기 이후 남성에서 흔하다.",
+  "cand": [
+   [
+    26.17,
+    "kimgh-peds-3#볼거리·EBV"
+   ],
+   [
+    10.04,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    8.37,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    7.23,
+    "kimgh-peds-3#격리 기간"
+   ]
+  ]
+ },
+ "26-46": {
+  "g": "발진성·바이러스 질환",
+  "q": "3세 된 소아가 발진 하루 전부터 시작된 귀 뒤, 목 뒤의 림프절 종창과 함께 발진이 나타나 병원에 왔다. 발진의 양상은 홍반성 구진으로 나타났는데, 융합되지 않았고, 급속히 전신으로 퍼졌다고 한다. MMR 접종을 ",
+  "E": "발진 전부터 귀 뒤·목 뒤 림프절이 붓고, 융합되지 않는 홍반성 구진이 빠르게 전신으로 퍼지며 전신 증상이 경미하면 풍진이다. 홍역은 고열·3C·Koplik 반점 뒤 융합성 발진이 나타난다.",
+  "cand": [
+   [
+    30.52,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    9.58,
+    "kimgh-peds-3#격리 기간"
+   ],
+   [
+    7.26,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    6.47,
+    "kimgh-peds-3#볼거리·EBV"
+   ]
+  ]
+ },
+ "26-50": {
+  "g": "소아 결핵",
+  "q": "활동성 폐결핵으로 진단받은 할아버지 집에 1주일 동안 머물러 있었던 2세 남아가 결핵 접촉자 검진 위해 병원에 왔다. 전신상태 양호하며, 증상 없고, 신체진찰에서 특이소견 보이지 않았다. 검사 결과는 다음과 같다. ",
+  "E": "활동성 결핵 접촉 후 증상이 없고 흉부 X선 정상인데 TST 경결 10 mm 이상이면 잠복결핵감염이다. 소아청소년 잠복결핵은 모두 치료하며 isoniazid+rifampin 3개월(3HR) 또는 isoniazid 9개월 요법을 쓴다.",
+  "cand": [
+   [
+    38.92,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ],
+   [
+    17.38,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    8.38,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    8.3,
+    "kimgh-peds-2#백일해"
+   ]
+  ]
+ },
+ "26-56": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "겨울철(RSV 유행기)에 앞서서, 만삭으로 출생한 생후 2개월 건강한 영아의 보호자가 RSV(호흡기세포융합바이러스) 세기관지염의 예방 방법을 문의하였다. 가장 적절한 것은?",
+  "E": "RSV는 백신이 아니라 단클론항체로 수동면역을 준다. Palivizumab과 지속형 nirsevimab이 있으며 nirsevimab은 건강한 만삭아에게도 RSV 유행기 전에 1회 투여할 수 있다.",
+  "cand": [
+   [
+    33.62,
+    "kimgh-peds-3#RSV 예방"
+   ],
+   [
+    9.07,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    8.5,
+    "kimgh-peds-vaccine#접종 방법"
+   ],
+   [
+    7.95,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "26-57": {
+  "g": "소아 예방접종",
+  "q": "다음 그림과 같은 방법으로 접종하는 예방접종은?",
+  "E": "그림은 근육주사다. 대부분의 백신(폐렴구균, DTaP, B형 간염, 인플루엔자 등)은 근육주사이고, 피하주사는 MMR·수두·일본뇌염(생·사백신), 피내주사는 BCG다.",
+  "cand": [
+   [
+    33.98,
+    "kimgh-peds-vaccine#접종 방법"
+   ],
+   [
+    16.42,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    11.24,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ],
+   [
+    7.91,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "26-58": {
+  "g": "소아 예방접종",
+  "q": "생후 13개월 된 소아가 수두 백신을 접종받은 후, 2주 뒤에 MMR(홍역-볼거리-풍진) 백신을 접종받았다. 이후 처치로 가장 적절한 것은?",
+  "E": "수두와 MMR은 모두 생백신이므로 동시에 접종하지 않았다면 4주 이상 간격이 필요하다. 4주 안에 맞은 나중 생백신(MMR)은 무효이고, 무효 백신을 기준으로 최소 4주 뒤에 다시 접종한다.",
+  "cand": [
+   [
+    26.32,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ],
+   [
+    14.93,
+    "kimgh-peds-vaccine#모체 항체와 생백신"
+   ],
+   [
+    10.93,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    9.34,
+    "kimgh-peds-3#노출 후 처치"
+   ]
+  ]
+ },
+ "26-59": {
+  "g": "소아 예방접종",
+  "q": "생후 6개월 된 남아가 예방접종을 위해 내원하였다. 출생 후 현재까지 일정에 맞춰 접종을 받았다. 다음 중 이번 6개월 시기에 접종해야 할 백신은?",
+  "E": "생후 6개월에는 DTaP 3차(2·4·6개월), B형 간염 3차, 폴리오, Hib·폐렴구균 3차를 접종한다. 수두·MMR·A형 간염·일본뇌염은 12개월 이후 시작한다.",
+  "cand": [
+   [
+    22.85,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    17.53,
+    "kimgh-peds-vaccine#접종 방법"
+   ],
+   [
+    9.91,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    8.75,
+    "kimgh-peds-2#파상풍 예방"
+   ]
+  ]
+ },
+ "25-08": {
+  "g": "발진성·바이러스 질환",
+  "q": "3세 소아가 발진 하루 전부터 시작된 귀 뒤, 목 뒤의 림프절 종창과 함께 발진이 나타나 병원에 왔다. 발진은 융합되지 않는 홍반성 구진으로 급속히 전신으로 퍼졌다. MMR 접종을 받지 않았다. 환자 엄마는 임신 2",
+  "E": "아이는 풍진이다. 임신 초기 산모가 노출되면 선천풍진증후군 위험이 있으므로 먼저 산모의 풍진 항체 검사로 감염·면역 여부를 확인한다. 임신 중 생백신(MMR) 접종은 금기다.",
+  "cand": [
+   [
+    19.34,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    15.07,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    11.28,
+    "kimgh-peds-vaccine#모체 항체와 생백신"
+   ],
+   [
+    9.37,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "25-16": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "생후 1개월 남아가 발열, 전신 발적, 보챔을 주소로 내원하였다. 2일 전 입 주위와 눈 주변에서 발적이 시작되어 빠르게 전신으로 퍼졌다. 피부를 살짝 문지르자 표피가 쉽게 벗겨졌고, 발진 외의 특이 소견은 없었다.",
+  "E": "신생아의 입·눈 주위에서 시작해 전신으로 퍼지는 발적과 Nikolsky 징후(문지르면 표피가 벗겨짐)는 S. aureus 박탈독소에 의한 포도알균 열상 피부 증후군(SSSS)이다.",
+  "cand": [
+   [
+    32.4,
+    "kimgh-peds-1#SSSS"
+   ],
+   [
+    12.15,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    10.61,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    10.23,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ]
+  ]
+ },
+ "25-18": {
+  "g": "소아 결핵",
+  "q": "활동성 폐결핵으로 진단받은 할아버지 집에 1주일동안 머물러 있었던 4세 남아가 결핵 접촉자 검진 위해 병원을 왔다. 전신상태는 양호하며, 증상 없고, 신체진찰에서 특이소견 보이지 않았다. 검사결과는 다음과 같다. 가",
+  "E": "증상 없는 4세 접촉자는 1차 검진에서 잠복결핵이 확인되지 않으면 저위험군으로 보고, 마지막 접촉 8주 후 2차 검진을 하며 그 사이 예방적 투약은 하지 않는다. 2차 검진 결과에 따라 치료를 정한다.",
+  "cand": [
+   [
+    23.53,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ],
+   [
+    10.27,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    9.65,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    7.27,
+    "kimgh-peds-2#파상풍 예방"
+   ]
+  ]
+ },
+ "25-21": {
+  "g": "소아 예방접종",
+  "q": "생후 4개월 남아가 겸상적혈구병(sickle cell disease)으로 진단되었으며, 기능적 무비증(functional asplenia)이 확인되었다. 다음 중 기능적 무비증에 의해 위험이 증가하는 감염에 대한 처",
+  "E": "무비증 소아는 폐렴구균, 수막구균, Hib 백신을 접종하고 경구 amoxicillin을 예방적으로 복용한다. 백일해 백신은 무비증 때문에 추가로 필요한 처치가 아니다.",
+  "cand": [
+   [
+    32.39,
+    "kimgh-peds-vaccine#무비증·겸상적혈구병"
+   ],
+   [
+    14.62,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    11.93,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    8.79,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "25-22": {
+  "g": "소아 예방접종",
+  "q": "다음 사진과 같은 방법(피하주사)으로 접종하는 예방접종은?",
+  "E": "그림은 피하주사다. 피하주사는 MMR·수두·일본뇌염, 피내주사는 BCG, 나머지 대부분은 근육주사다.",
+  "cand": [
+   [
+    26.89,
+    "kimgh-peds-vaccine#접종 방법"
+   ],
+   [
+    13.22,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    7.04,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ],
+   [
+    4.95,
+    "seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+   ]
+  ]
+ },
+ "25-23": {
+  "g": "소아 예방접종",
+  "q": "7세 남아가 자전거를 타다가 넘어져 다리에 3 cm 정도의 열상이 생겼다. 상처는 비교적 깨끗했다. 소아에서 시행하는 필수예방접종은 모두 계획대로 접종을 완료하였다고 한다. 다음 중 파상풍 예방을 위해 필요한 조치로",
+  "E": "필수 접종을 마친 7세는 파상풍 톡소이드를 3회 이상 맞았으므로 깨끗한 상처는 마지막 접종이 10년 이내라 백신·TIG 모두 필요 없고 상처 소독만 한다.",
+  "cand": [
+   [
+    38.74,
+    "kimgh-peds-2#파상풍 예방"
+   ],
+   [
+    15.06,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    4.98,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ],
+   [
+    4.76,
+    "lim-vaccine-1#톡소이드·수동면역"
+   ]
+  ]
+ },
+ "25-26": {
+  "g": "소아 예방접종",
+  "q": "다음 중 면역저하 환자에서 접종 가능한 백신은?",
+  "E": "면역저하 환자는 생백신이 금기다. BCG, 홍역, 수두, 경구 폴리오는 생백신이고 백일해(DTaP)는 사백신이라 접종할 수 있다.",
+  "cand": [
+   [
+    30.09,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ],
+   [
+    11.57,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    10.58,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    10.02,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ]
+  ]
+ },
+ "25-27": {
+  "g": "소아 예방접종",
+  "q": "두 종류 백신의 동시 접종에 대한 기술로 옳지 않은 것은?",
+  "E": "동시 접종은 종류와 관계없이 가능하다. 따로 맞을 때 생백신끼리만 4주 이상 간격이 필요하고, 생백신과 사백신 사이에는 간격 제한이 없으므로 ⑤가 틀렸다.",
+  "cand": [
+   [
+    26.25,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ],
+   [
+    9.32,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ],
+   [
+    8.96,
+    "kimgh-peds-vaccine#모체 항체와 생백신"
+   ],
+   [
+    8.58,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ]
+  ]
+ },
+ "25-28": {
+  "g": "소아 예방접종",
+  "q": "12개월 여아가 폐렴구균 백신 접종을 위해 내원하였다. 이 소아는 연령에 따른 국가필수 예방접종을 모두 완료한 상태이다. 내원 당일 예정된 접종을 제외하고 이제까지 접종 받은 폐렴구균 결합백신(PCV)의 횟수는 몇 ",
+  "E": "PCV는 2·4·6개월에 3회 기초 접종하고 12~15개월에 추가 접종하므로 12개월 추가 접종 전까지 3회를 맞았다.",
+  "cand": [
+   [
+    22.23,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    6.6,
+    "kimgh-peds-vaccine#모체 항체와 생백신"
+   ],
+   [
+    6.27,
+    "kimgh-peds-vaccine#접종 방법"
+   ],
+   [
+    5.97,
+    "kimgh-peds-2#파상풍 예방"
+   ]
+  ]
+ },
+ "25-30": {
+  "g": "발진성·바이러스 질환",
+  "q": "12개월 남아가 응급실에 내원하였다. 함께 생활하는 형이 홍역에 걸린 지 2일이 지났다. 환아는 12개월 전까지의 국가필수예방접종을 모두 마쳤고, 발열이나 발진은 없다. 이 환아에게 해야 할 조치는?",
+  "E": "홍역 노출 후 72시간 이내이고 생후 6개월 이상이면 MMR을 접종해 발병을 막는다(잠복기가 7일 이상). 72시간이 지났거나 생백신 금기이면 6일 이내 면역글로불린을 준다.",
+  "cand": [
+   [
+    27.84,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    12.43,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    12.04,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    10.07,
+    "kimgh-peds-vaccine#면역저하자 접종"
+   ]
+  ]
+ },
+ "25-24": {
+  "g": "소아 결핵",
+  "q": "2세 남아의 엄마가 1주 전 활동성 폐결핵으로 진단받아 상담을 위해 내원하였다. 환아의 호흡기 증상은 없었다. 아이의 결핵 잠복감염을 확인하기 위한 가장 적절한 조치는?",
+  "E": "접촉자 잠복결핵 검진은 5세 미만에서는 투베르쿨린 피부반응검사(TST)를, 5~18세는 TST 또는 IGRA를 한다.",
+  "cand": [
+   [
+    37.27,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ],
+   [
+    13.86,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    6.16,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    5.06,
+    "jang-myco-fungal-virus#IGRA"
+   ]
+  ]
+ },
+ "25-29": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "2세 남아가 IgG, IgA, IgM이 모두 감소하여 X-linked agammaglobulinemia로 진단되었다. 이 환아에서 감염 위험이 증가하지 않는 병원체는?",
+  "E": "X-연관 무감마글로불린혈증은 B세포·항체 결핍으로 피막 세균(Hib, 폐렴구균, 수막알균)과 enterovirus 감염에 취약하다. 결핵균 같은 세포내 균은 T세포 면역이 막으므로 위험이 늘지 않는다.",
+  "cand": [
+   [
+    27.38,
+    "kimgh-peds-3#선천 면역결핍"
+   ],
+   [
+    10.44,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    9.33,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.85,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "26-47": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "생후 18일 된 신생아가 2일 전부터 열이 나서 항생제를 사용하며 경과 관찰하였으나 열이 지속되고, 경련이 발생하였다. 신체 진찰시 왼쪽 겨드랑이에 좁쌀 크기의 수포가 여러 개 군집되어 있었다. 뇌척수액 검사결과와 ",
+  "E": "생후 18일 신생아의 발열·경련, 피부 군집 수포는 신생아 단순포진바이러스(HSV) 감염(뇌염)을 시사한다. 뇌척수액은 백혈구·단백 증가에 당은 정상에 가깝다.",
+  "cand": [
+   [
+    26.0,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    15.4,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    12.18,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.3,
+    "kimgh-peds-3#선천 면역결핍"
+   ]
+  ]
+ },
+ "26-53": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "7세 여아가 3일 전부터의 고열과 인후통으로 내원하였다. 진찰상 인두와 편도가 충혈·종대되어 있고 삼출물이 관찰되었으며, 혀는 붉고 돌기가 두드러진 딸기혀 소견을 보였다. 압통이 있는 전경부 림프절 비대가 동반되었고",
+  "E": "소아의 고열·삼출성 편도염, 딸기혀, 압통 있는 경부 림프절, 사포 같은 발진은 성홍열이며 원인은 Streptococcus pyogenes(A군 사슬알균)다.",
+  "cand": [
+   [
+    27.71,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    12.5,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    9.15,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    8.65,
+    "kimgh-peds-2#마이코플라스마 폐렴"
+   ]
+  ]
+ },
+ "26-54": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "11세 여아가 1주 전부터의 기침으로 내원하였다. 기침이 지속되며 기침 발작 후 구토와 흉통을 동반하였다. 발열은 경미하였고, 청진상 폐음은 깨끗하였다. 가슴 엑스레이 사진은 정상이었다. 검사소견은 다음과 같다. 치",
+  "E": "발작적 기침, 기침 후 구토·흉통이 있고 열이 경미하며 흉부 X선이 정상이면 백일해다. 치료는 azithromycin이며 항생제 시작 후 5일까지 격리한다.",
+  "cand": [
+   [
+    33.03,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    11.01,
+    "kimgh-peds-3#격리 기간"
+   ],
+   [
+    8.07,
+    "kimgh-peds-2#마이코플라스마 폐렴"
+   ],
+   [
+    7.21,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ]
+  ]
+ },
+ "25-09": {
+  "g": "발진성·바이러스 질환",
+  "q": "5세 남자가 5일 전 열이 심하게 나고 목 안이 아파 병원에 왔다. 편도에 회백색의 막이 끼어 있었다. 경부 림프절 비대와 간비종대가 있었다. 검사 소견은 다음과 같다. 혈색소 12.5 g/dL, 백혈구 12,000",
+  "E": "고열, 편도의 회백색 막, 경부 림프절 비대, 간비종대와 림프구 증가(비정형 림프구)는 전염성 단핵구증이며 원인은 Epstein-Barr virus다.",
+  "cand": [
+   [
+    17.77,
+    "kimgh-peds-3#볼거리·EBV"
+   ],
+   [
+    11.62,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    4.58,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    3.18,
+    "kimdm-viral#헤르페스 바이러스"
+   ]
+  ]
+ },
+ "25-11": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "출생 후 18일 된 신생아가 2일 전부터 발열이 있어 항생제 치료를 받았으나 호전되지 않았고, 이후 지속적인 경련이 발생하였다. 신체 진찰에서 겨드랑이에 좁쌀 크기의 수포들이 다수 관찰되었다. MRI 소견과 CSF ",
+  "E": "항생제에 반응하지 않는 신생아 발열과 경련, 겨드랑이의 군집 수포는 신생아 HSV 감염이다.",
+  "cand": [
+   [
+    25.77,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    13.43,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    12.6,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    6.45,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ]
+  ]
+ },
+ "25-15": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "5세 여아가 4일 동안 고열이 나서 병원에 왔다. 인후는 충혈되어있고, 편도는 삼출액에 덮여있었다. 혀는 딸기모양이었으며 목, 몸통에 소름이 끼친 듯한 발진이 있었다. 결막충혈은 없었고, 간과 비장은 정상 크기였다.",
+  "E": "딸기혀, 삼출성 편도염, 소름 같은 발진은 성홍열(A군 사슬알균)이다. 감염 후 합병증으로 급성 류마티스열과 급성 사구체신염이 생긴다.",
+  "cand": [
+   [
+    44.26,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    8.49,
+    "kimgh-peds-3#볼거리·EBV"
+   ],
+   [
+    7.1,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    6.49,
+    "kimgh-peds-3#격리 기간"
+   ]
+  ]
+ },
+ "25-17": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "생후2개월 남아가 4일 전부터 시작된 발작적 기침을 주소로 내원하였다. 기침 후 구토가 반복되었고, 청색증이 동반되었다. 비인두 PCR 검사에서 Bordetella pertussis 양성이 확인되었다. 가장 적절한 ",
+  "E": "영아의 발작적 기침, 기침 후 구토·청색증과 PCR 양성은 백일해다. 1차 치료는 azithromycin이다(신생아에서 erythromycin은 비후성 유문협착 위험).",
+  "cand": [
+   [
+    26.54,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    9.71,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    6.33,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    6.03,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "25-19": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "9세 여자아이가 7일간 지속되는 발열과 기침으로 내원하였다. 3일 전부터 Azithromycin을 사용하였으나 발열과 기침이 지속되었다. 다음은 흉부 엑스선 검사이다. 비인두 PCR 검사상 Mycoplasma pne",
+  "E": "Mycoplasma 폐렴에 macrolide(azithromycin)를 써도 반응이 없으면 macrolide 내성을 생각해 doxycycline(또는 quinolone)으로 바꾼다.",
+  "cand": [
+   [
+    13.11,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    12.46,
+    "kimgh-peds-2#마이코플라스마 폐렴"
+   ],
+   [
+    5.82,
+    "kimgh-peds-2#소아 결핵 접촉자"
+   ],
+   [
+    3.88,
+    "kimdy-pneumonia#입원 치료"
+   ]
+  ]
+ },
+ "21-38": {
+  "g": "소아 호흡기 감염·백일해",
+  "q": "6세 남아가 4일동안 고열이 나서 병원에 왔다. 열이 나고 복통, 구토, 오한 증세가 동반되었다. 인후는 충혈되어 있고 편도에 삼출액으로 덮여 있었다. 혀는 딸기모양이었으며 목과 몸통에 소름이 끼친 것 같은 발진이 ",
+  "E": "딸기혀, 삼출성 편도염, 목·몸통의 소름 같은 발진은 성홍열이며 원인은 A군 사슬알균이다.",
+  "cand": [
+   [
+    20.08,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    9.37,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    7.68,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    6.49,
+    "kimgh-peds-3#격리 기간"
+   ]
+  ]
+ },
+ "20-28": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "2세 남아가 4일 전부터 고열이 나고 오른쪽 무릎 부위가 붓고 아파서 병원에 왔다. 검사소견은 다음과 같다. 원인균은? 혈색소 13 g/dL, 백혈구 27,500/mm3(중성구 85%) 적혈구 침강속도 80 mm/시",
+  "E": "고열과 무릎 부종, 백혈구·ESR·CRP 상승은 급성 화농성 관절염·골수염이다. 소아에서 가장 흔한 원인균은 황색포도알균이다.",
+  "cand": [
+   [
+    38.25,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    8.86,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    8.75,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    6.61,
+    "kimgh-peds-1#수막 자극 징후"
+   ]
+  ]
+ },
+ "20-53": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "2세 아이가 4일 전부터 고열이 나고 오른쪽 무릎이 붓고 아파서 병원에 갔다. 검사소견은. 다음과 같다.혈색소 : 13g/dLWBC : 27500/mm3(중성구 85%)적혈구 침강계수 : 80mm/시간 C-반응 단백",
+  "E": "소아 급성 골관절 감염(화농성 관절염·골수염)의 가장 흔한 원인균은 황색포도알균이다.",
+  "cand": [
+   [
+    35.29,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    8.86,
+    "kimgh-peds-1#A군 사슬알균 질환"
+   ],
+   [
+    8.75,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    6.64,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "26-49": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "생후 1개월 남아가 발열과 함께 전신 발적과 보챔을 주소로 내원하였다. 2일 전부터 눈 주위와 입 주변에 발적이 시작되었고, 몸통으로 빠르게 퍼졌다. 진찰시 피부를 살짝 문지르자 표피가 쉽게 벗겨지는 소견이 관찰되었",
+  "E": "신생아의 입·눈 주위에서 시작한 발적과 Nikolsky 징후는 포도알균 열상 피부 증후군(SSSS)이다. 원인은 S. aureus 박탈독소이므로 항포도알균 penicillin인 nafcillin을 정주한다.",
+  "cand": [
+   [
+    27.54,
+    "kimgh-peds-1#SSSS"
+   ],
+   [
+    17.09,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    13.4,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    10.61,
+    "kimgh-peds-1#신생아·영아 발열"
+   ]
+  ]
+ },
+ "26-52": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "생후 21일 된 여아가 2시간 전 38.1°C 발열로 응급실에 내원하였다. 재태연령 39주, 정상 질식 분만으로 출생하였고 주산기 문제는 없었다. 다른 동반증상은 없고, 수유량은 비교적 양호하며, 아파 보이지 않는다",
+  "E": "생후 28일 이하 신생아의 발열은 상태와 관계없이 혈액·소변·뇌척수액 검사를 모두 하고 경험적 정주 항생제를 쓴다. GBS, E. coli, Listeria를 덮도록 ampicillin+3세대 cephalosporin(cefotaxime)을 쓴다. 수포·산모 HSV 병력이 없고 뇌척수액",
+  "cand": [
+   [
+    31.5,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    19.21,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    18.17,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    7.67,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ]
+  ]
+ },
+ "26-60": {
+  "g": "발진성·바이러스 질환",
+  "q": "5세 남아가 1일 전 발열과 함께 몸통에서 시작된 가려운 발진이 발생하여 내원하였다. 발진은 반점에서 구진, 수포, 딱지에 이르기까지 여러 단계의 병변이 동시에 섞여 나타났다. 이 환아의 격리 기간으로 옳은 것은?",
+  "E": "반점·구진·수포·딱지가 섞여 있는 가려운 발진은 수두다. 수두는 발진 후 최소 5일이 지나고 모든 수포가 딱지가 될 때까지 격리한다(홍역은 발진 후 4일, 백일해는 항생제 시작 후 5일).",
+  "cand": [
+   [
+    32.39,
+    "kimgh-peds-3#격리 기간"
+   ],
+   [
+    21.46,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    16.25,
+    "kimgh-peds-2#백일해"
+   ],
+   [
+    4.4,
+    "kimgh-peds-vaccine#동시 접종 원칙"
+   ]
+  ]
+ },
+ "25-20": {
+  "g": "발진성·바이러스 질환",
+  "q": "산모는 임신 중 매독 치료를 받은 과거력이 없으며, 분만 직적 산모의 혈청 RPR(Rapid plasma reagin)검사 결과는 1:64이었다. 이 산모에서 태어난 신생아에서 비출혈, 전신 발진이 관찰되었다. 신생",
+  "E": "치료받지 않은 매독 산모(RPR 1:64)에서 태어나 비출혈·발진이 있는 신생아는 조기 선천 매독이다. 확진 또는 가능성이 높으면 aqueous penicillin G를 정주한다.",
+  "cand": [
+   [
+    28.38,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    9.93,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    9.79,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    8.8,
+    "kimgh-peds-1#신생아·영아 발열"
+   ]
+  ]
+ },
+ "25-25": {
+  "g": "발진성·바이러스 질환",
+  "q": "13개월 남아가 4일 전 39.8℃ 발열이 생겼다. 해열제를 먹어도 열이 잡히지 않았고 기침·콧물은 없었다. 열이 내리면서 몸통에서부터 반구진 발진이 생겼고 가렵지 않았다. 진단은?",
+  "E": "영아의 3~4일 고열 뒤 열이 내리면서 몸통에서 시작하는 가렵지 않은 반구진 발진은 돌발진(HHV-6)이다.",
+  "cand": [
+   [
+    27.94,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    5.93,
+    "kimgh-peds-3#격리 기간"
+   ],
+   [
+    4.49,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    3.96,
+    "kimgh-peds-3#노출 후 처치"
+   ]
+  ]
+ },
+ "26-48": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "10세 남아가 7일 전부터 고열이 나고 오른쪽 무릎 부위가 부어 병원에 왔다. 혈액 검사 결과와 무릎 MRI 사진은 다음과 같다. 최소 치료 기간은? 혈색소 13g/dl, 백혈구 28,500/mm3(중성구 85%) ",
+  "E": "고열, 무릎 부종, 염증 수치 상승과 MRI에서 경골 근위부 신호 변화는 급성 골수염이다. 항생제는 적어도 3~4주 쓰고 MRSA 등에서는 2개월 가까이 쓰기도 한다.",
+  "cand": [
+   [
+    14.63,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    8.9,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.57,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    7.25,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "26-51": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "16개월 남아가 이틀 전부터 발열이 있고 오른쪽 다리를 디디지 않으려 하여 내원하였다. 혈액검사 결과는 다음과 같다. 이 환아에서 가장 의심되는 질환을 평가하기 위해 적절하지 않은 신체검진은? 백혈구 18,200/μ",
+  "E": "발열, 다리를 디디지 않음, CRP·ESR 상승은 고관절 화농성 관절염을 의심한다. 고관절 회전 검사, 안정 시 자세 관찰, FABERE(Patrick) 검사로 평가한다. 고관절을 90° 굽힌 뒤 무릎을 펴는 것은 수막자극을 보는 Kernig 검사라 적절하지 않다.",
+  "cand": [
+   [
+    25.61,
+    "kimgh-peds-1#수막 자극 징후"
+   ],
+   [
+    23.33,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    11.55,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    11.03,
+    "kimgh-peds-1#신생아·영아 발열"
+   ]
+  ]
+ },
+ "26-55": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "8세 남아가 Neisseria meningitidis(수막알균)에 의한 침습 감염을 2회 이상 반복하였다. 그 외 성장, 발달은 정상이며 다른 감염은 드물다. 가장 가능성 높은 면역결핍 질환은?",
+  "E": "수막알균 침습 감염의 반복은 말단 보체(C5~C9, 막공격복합체) 결핍을 시사한다. 만성 육아종성 질환은 카탈라아제 양성균·진균, 무감마글로불린혈증은 피막 세균 감염이 반복된다.",
+  "cand": [
+   [
+    47.72,
+    "kimgh-peds-3#선천 면역결핍"
+   ],
+   [
+    9.62,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    8.4,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    7.0,
+    "kimgh-peds-3#노출 후 처치"
+   ]
+  ]
+ },
+ "25-10": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "유치원생 아이들이 단체로 김밥을 먹고 6시간 후에 갑자기 배가 아프고 토하고 설사를 심하게 하여 입원을 했다. 열은 없었다. 증세가 호전되어 하루 후에 대부분 귀가하였다. 원인 병원체는?",
+  "E": "김밥 같은 음식을 먹고 6시간 안에 구토·복통·설사가 생기고 열이 없으며 하루 만에 회복되면 미리 만들어진 장독소에 의한 황색포도알균 식중독이다.",
+  "cand": [
+   [
+    24.15,
+    "kimgh-peds-1#식중독·세균성 장염"
+   ],
+   [
+    11.12,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    8.75,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.95,
+    "yoon-intro-diarrhea#독소형 식중독(비염증성)"
+   ]
+  ]
+ },
+ "25-12": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "3세 소아가 5일 전부터 고열이 나고 오른쪽 무릎 부위가 붓고 아파서 병원에 왔다. 검사 소견은 다음과 같다. 치료는? 혈색소 13 g/dL, 백혈구 24,500/mm³(중성구 80%), 적혈구침강속도 70 mm/시",
+  "E": "소아의 고열과 무릎 부종, 염증 수치 상승은 화농성 관절염(골수염)이며 가장 흔한 원인은 황색포도알균이므로 항포도알균 penicillin인 nafcillin으로 치료한다.",
+  "cand": [
+   [
+    37.42,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    11.21,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.18,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    6.71,
+    "kimgh-peds-1#SSSS"
+   ]
+  ]
+ },
+ "25-13": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "생후 21일 된 여아가 2시간 전부터 발생한 38.1℃ 발열로 응급실에 왔다. 재태연령 39주, 정상 질식분만이었고 주산기 문제는 없었다. 수유량은 비교적 양호하고 아파 보이지 않는다. 신체진찰은 정상이고 혈액검사 ",
+  "E": "생후 28일 이하 신생아의 발열은 상태가 좋아 보여도 혈액배양, 소변배양, 뇌척수액 검사를 모두 하고 입원해 경험적 정주 항생제를 쓴다.",
+  "cand": [
+   [
+    26.0,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    14.41,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    12.63,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ],
+   [
+    6.82,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ]
+  ]
+ },
+ "25-14": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "4세 여아가 1~2일 전부터 발생한 발열, 복통, 설사를 주소로 내원하였다. 설사에는 점액과 혈액이 섞여 있다. 검사 결과는 다음과 같다. 가장 적절한 초기 처치는?혈액검사: WBC 25,000/mm³(neutrop",
+  "E": "혈변·점액변을 동반한 급성 세균성 장염이 의심되어도 초기 처치의 핵심은 탈수 교정이며 경구 수분보충용액(ORS)을 먼저 준다. 장운동억제제는 쓰지 않는다.",
+  "cand": [
+   [
+    18.75,
+    "kimgh-peds-1#식중독·세균성 장염"
+   ],
+   [
+    9.96,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    9.91,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    6.45,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ]
+  ]
+ },
+ "20-54": {
+  "g": "신생아·선천 감염과 소아감염 총론",
+  "q": "6세 여아가 5일전부터 고열이나고 왼쪽 무릎부위가 붓고 아파서 병원에 갔다. 검사소견은 다음과 같다. [혈색소 13g/dL 백혈구 24500/mm3(중성구 80%)적혈구침강속도 70mm/시간 c-반응단백질 80mg/",
+  "E": "소아 화농성 관절염의 가장 흔한 원인은 황색포도알균이므로 nafcillin으로 치료한다.",
+  "cand": [
+   [
+    24.68,
+    "kimgh-peds-1#골수염·화농성 관절염"
+   ],
+   [
+    9.19,
+    "kimgh-peds-2#신생아 GBS·선천 매독"
+   ],
+   [
+    7.18,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    6.39,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "26-85": {
+  "g": "항균제 감수성검사",
+  "q": "다음 그림은 1~10의 10가지 항생제에 대해 항생제 농도 A~H까지의 농도로 MIC를 측정한 결과를 보여주는 그림이다. 모두 동일한 농도 범위로 검사하였다. A~H의 해당농도는 우측에 명시되어 있다. 다음 보기에서",
+  "E": "Broth microdilution에서는 배양액이 맑게 유지되는(균이 자라지 않은) 농도 중 가장 낮은 농도가 MIC다. 그림에서 항생제 1과 5는 가장 높은 농도(512)에서도 자라 MIC가 512 초과, 2는 128, 3은 32, 4는 512 μg/mL이다.",
+  "cand": [
+   [
+    18.01,
+    "jang-ast-mech#MIC 판독"
+   ],
+   [
+    9.23,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    6.97,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    6.9,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "26-86": {
+  "g": "항균제 감수성검사",
+  "q": "균배양 결과 E.coli가 분리되었고 cephalothin에 감수성이 있었으나 병원 약국에 비치되어 있지 않았다. caphalothin과 감수성 pattern이 비슷하여 서로 준용할 수 있는 항생제를 대신 쓰려고 한",
+  "E": "대표 항균제는 같은 계열의 감수성 결과를 대신 보고할 수 있는 약제다. 장내세균에서 cephalothin과 cefazolin은 서로 준용할 수 있으며 cephalothin은 cephapirin, cephradine, cephalexin, cefaclor, cefadroxil의 결과도 대",
+  "cand": [
+   [
+    31.55,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    10.45,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    8.09,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    5.39,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-87": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "결핵균의 핵산증폭검사에 대한 다음 진술 중 옳은 것은?",
+  "E": "결핵균 핵산증폭검사는 폐결핵이 의심되는 모든 환자에게 시행하는 것이 권장된다(도말로는 결핵균과 NTM을 구분할 수 없다). Xpert MTB/RIF는 결핵균 존재와 rifampin 내성(rpoB 변이)을 함께 확인하는 신속 검사로, 도말양성 임상검체와 배양 균주 모두에 쓸 수 있고 소요",
+  "cand": [
+   [
+    60.24,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    14.27,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    12.36,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-88": {
+  "g": "항균제 감수성검사",
+  "q": "CLSI M100에서 균종별로 보고해야 하는 항균제의 단계(Tier) 중 &#x27;일상적인 1차 검사에 적합하지만 각 기관에서 설정한 단계적 보고 규칙에 따라 보고될 수 있는 항균제&#x27;에 해당하는 단계(Ti",
+  "E": "CLSI M100의 Tier 1은 일상적인 1차 검사·보고 항균제, Tier 2는 1차 검사에 적합하지만 기관이 정한 단계적(cascade) 보고 규칙에 따라 보고하는 항균제, Tier 3은 고위험 환자 등에서 선택적으로 검사하는 항균제, Tier 4는 추가 검사 항균제다.",
+  "cand": [
+   [
+    41.48,
+    "jang-ast-hai#CLSI 보고 단계(Tier)"
+   ],
+   [
+    11.37,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    9.07,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    8.31,
+    "jang-culture-1#가장 중요한 단계"
+   ]
+  ]
+ },
+ "26-90": {
+  "g": "일반세균배양검사",
+  "q": "leukocytosis가 있고 열이 있는 20세 남자환자의 창상배양 검사에 Staphylococcus aureus가 자랐다. 1주일 후에 창상배양을 다시 했을 때도 Staphylococcus aureus 가 자랐다.",
+  "E": "창상은 원래 무균이지만 채취 때 상재균 부위를 지나는 간접 검체다. S. aureus는 수술 후 창상 감염의 대표 원인균이며, 백혈구증가·발열이 있고 1주 간격으로 반복해서 같은 균이 자랐으므로 감염을 일으킨 실제 원인균으로 본다. 정상 상재균으로 흔히 보는 것은 S. epidermid",
+  "cand": [
+   [
+    22.22,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    14.6,
+    "jang-culture-1#가장 중요한 단계"
+   ],
+   [
+    11.37,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    10.46,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ]
+  ]
+ },
+ "26-98": {
+  "g": "일반세균배양검사",
+  "q": "아래 그림은 무산소성 배양이 의뢰된 4개의 검체를 48시간 동안 무산소성 배양한 후에 자란 colony에 대해 aerotolerance test (ATT)를 실시한 결과이다. 한 배지를 4등분하여 각 구획마다 4개의",
+  "E": "Aerotolerance test에서 무산소성 배양에서만 자라고 산소가 있는 배양(candle jar 등)에서 자라지 않는 균은 절대무산소성균이다.",
+  "cand": [
+   [
+    23.29,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    19.59,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    9.31,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    5.4,
+    "jang-culture-1#혈액배양"
+   ]
+  ]
+ },
+ "25-108": {
+  "g": "항균제 감수성검사",
+  "q": "β-lactam 항균제에 대한 친화성이 낮은 새 PBP가 생기면 세균은 그 항균제에 내성을 나타낸다. 이 내성 기전은?",
+  "E": "β-lactam의 표적인 PBP가 변해 항균제 친화성이 낮은 새 PBP(예: MRSA의 PBP2a)가 생기는 것은 표적 단백 변이에 의한 내성이다.",
+  "cand": [
+   [
+    34.12,
+    "jang-ast-mech#내성 기전"
+   ],
+   [
+    12.77,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    8.39,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    3.16,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "25-88": {
+  "g": "일반세균배양검사",
+  "q": "세균배양검사에서 배양된 세균을 다양한 공기조건하에서 배양하였다. 각 배양조건별로 그 세균이 배지표면에서 증식된 정도를 단계적으로 아래와 같이 표기하였다. (증식정도: 4+, 양호; 3+ 또는 2+, 중등도; +,불량",
+  "E": "공기 중이나 무산소 조건보다 산소가 적고 CO₂가 적당한 조건(5% O₂ + 10% CO₂)에서 가장 잘 자라는 미산소성(microaerophilic) 세균이며, 대표 균이 Campylobacter jejuni다. Micrococcus luteus는 절대산소성, E. coli는 조건무산",
+  "cand": [
+   [
+    25.86,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    15.7,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    7.2,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    5.72,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "25-95": {
+  "g": "의료관련감염",
+  "q": "병원감염 예방에 대한 진술로 옳은 것은?",
+  "E": "손위생은 가장 비용-효과적인 의료관련감염 예방법이다. 표준주의는 모든 환자에게 적용하고, MRSA·VRE·CRE 같은 다제내성균은 접촉주의, 결핵·홍역·수두는 공기주의를 한다.",
+  "cand": [
+   [
+    41.84,
+    "jang-ast-hai#감염 예방"
+   ],
+   [
+    22.6,
+    "jang-ast-hai#의료관련감염(HAI) 정의"
+   ],
+   [
+    7.15,
+    "jang-ast-hai#CLSI 보고 단계(Tier)"
+   ],
+   [
+    4.97,
+    "jang-ast-mech#내성 기전"
+   ]
+  ]
+ },
+ "25-99": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "결핵균의 핵산증폭검사에 대한 진술로 옳은 것은?",
+  "E": "Xpert MTB/RIF는 결핵균의 존재와 rpoB 변이에 의한 rifampicin 내성을 약 2시간 만에 동시에 확인한다. 핵산증폭검사는 모든 폐결핵 의심 환자에게 권장되고, 죽은 균도 검출되어 치료 추적에는 맞지 않으며, 도말음성·배양양성 검체에서 민감도는 70~80%로 배양보다 낮",
+  "cand": [
+   [
+    61.01,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    12.02,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    10.8,
+    "jang-ast-mech#내성 기전"
+   ]
+  ]
+ },
+ "22-22": {
+  "g": "일반세균배양검사",
+  "q": "일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.",
+  "E": "무산소 조건에서만 자라고 공기·CO₂·미산소 조건에서는 자라지 않으므로 절대무산소성 세균이며, 대표 균은 Bacteroides fragilis다. Micrococcus luteus는 절대산소성, Campylobacter jejuni는 미산소성, E. coli는 조건무산소성, Clostr",
+  "cand": [
+   [
+    26.14,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    15.13,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    9.02,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    5.77,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ]
+  ]
+ },
+ "22-25": {
+  "g": "항균제 감수성검사",
+  "q": "다음은 시험 균주에 대해 서로 다른 1~10번 항생제를 대상으로 MIC 검사를 시행한 결과이다. A부터 H는 항생제의 농도를 나타내고 그 수치는 표와 같다. 각 항생제에 대해 동일한 항생제 농도 범위에 대해 검사했을",
+  "E": "Broth microdilution에서 위에서부터 내려오며 균이 자라지 않은 가장 낮은 농도가 MIC다. 1번과 5번은 가장 높은 농도(A, 512)에서도 균이 자라 MIC가 512보다 크다.",
+  "cand": [
+   [
+    15.04,
+    "jang-ast-mech#MIC 판독"
+   ],
+   [
+    9.23,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    6.97,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    5.85,
+    "jang-culture-1#가장 중요한 단계"
+   ]
+  ]
+ },
+ "22-26": {
+  "g": "항균제 감수성검사",
+  "q": "무슨 균종에 대해 clindamycin(대표항균제)에 대한 감수성 결과를 같이 적용할 수 있는 것은?",
+  "E": "대표 항균제 표에서 clindamycin의 감수성 결과는 lincomycin에 그대로 적용(준용)할 수 있다. Azithromycin·clarithromycin·roxithromycin은 erythromycin이 대표하는 macrolide 계열이고, vancomycin은 따로 검사한다.",
+  "cand": [
+   [
+    26.68,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    10.45,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    5.23,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    3.27,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ]
+  ]
+ },
+ "22-27": {
+  "g": "항균제 감수성검사",
+  "q": "CLSI(The Clinical&amp;Laboratory Standards Institute)의 감수성 결과 보고 범주 중 하나로 특정 약물 및 세균 조합에 대한 범주에 대한 설명이다. 무엇에 대한 설명인가? 임상",
+  "E": "감수성이 투약 요법에 따라 달라져, 최대 용량 등 더 높은 약물 노출을 얻는 요법으로 치료할 때 성공 가능성이 높아지는 범주는 SDD(susceptible dose-dependent, 용량 의존 감수성)다. CLSI 보고 범주는 감수성(S)·SDD·중간(I)·내성(R)이며, 'susce",
+  "cand": [
+   [
+    25.58,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    12.9,
+    "jang-ast-hai#CLSI 보고 단계(Tier)"
+   ],
+   [
+    10.31,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    7.01,
+    "jang-culture-1#혈액배양"
+   ]
+  ]
+ },
+ "22-28": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "결핵균 핵산증폭검사 및 항결핵제 감수성검사 신속내성검사에 대한 설명 중 옳은 것은?",
+  "E": "Xpert MTB/RIF는 결핵균의 존재와 rifampin 내성(rpoB 유전자 변이) 여부를 동시에 빠르게 확인한다. 핵산증폭검사는 폐결핵이 의심되는 모든 환자에게 권장되며, 죽은 균으로도 양성이 나와 치료 반응 추적검사에는 적합하지 않다. 도말음성/배양양성 검체에서 민감도는 70~8",
+  "cand": [
+   [
+    62.32,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    13.88,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    12.13,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "21-18": {
+  "g": "일반세균배양검사",
+  "q": "Leukocytosis가 있고 열 있는 남자 환자의 창상배양검사에서 S. aureus가 자랐고, 일주일 후에 검사했을 때도 똑같이 자랐다. 이 환자에서 자란 S. aureus의 의미는?",
+  "E": "환자에게 감염소견이 있고(감염증상, leukocytosis, CRP 양성), 단일 균종이 반복적으로 같은 병소에서 분리 될 때 배양된 균은 병원균일 가능성이 높습니다.",
+  "cand": [
+   [
+    14.97,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    10.99,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    10.34,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    8.71,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "21-20": {
+  "g": "항균제 감수성검사",
+  "q": "아래 사진에서 균의 MIC은?",
+  "E": "MIC(최소억제농도)는 18~24시간 배양 뒤 육안으로 보았을 때 균의 성장을 억제한 가장 낮은 항균제 농도다. 그림에서 해당 항균제의 성장이 억제된 가장 낮은 농도는 E다. MIC가 클수록 그 항균제에 내성이 크다.",
+  "cand": [
+   [
+    24.27,
+    "jang-ast-mech#MIC 판독"
+   ],
+   [
+    12.57,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    7.91,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    7.08,
+    "jang-culture-2#산소 조건별 성장"
+   ]
+  ]
+ },
+ "21-22": {
+  "g": "항균제 감수성검사",
+  "q": "Oxacillin의 결과가 같이 적용되는 항균제의 종류들로 옳은 것은?",
+  "E": "S. aureus 등 포도알균에서 oxacillin 결과는 모든 penicillin계와 모든 β-lactam계(β-lactamase 억제제 복합제, cephalosporin, carbapenem 포함) 항균제에 같이 적용된다. Oxacillin 내성(MRSA)이면 모든 β-lactam에",
+  "cand": [
+   [
+    33.98,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    8.39,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    7.16,
+    "jang-ast-mech#내성 기전"
+   ],
+   [
+    6.91,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "21-23": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "결핵균 핵산증폭검사 및 항결핵제 감수성검사 신속내성검사에 대한 설명 중 옳은 것은?",
+  "E": "핵산증폭검사는 죽은 균의 DNA도 검출하므로 치료 반응을 보는 추적 검사로 적합하지 않다(추적은 배양). 모든 폐결핵 의심 환자에게 권장되고, 도말음성·배양양성 검체의 민감도는 70~80%이며, Xpert MTB/RIF는 결핵균과 RIF 내성을 동시에 확인하고 내성 여부와 검사 시간은 ",
+  "cand": [
+   [
+    56.2,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    14.27,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    11.39,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "21-28": {
+  "g": "혈청학적 검사",
+  "q": "매독의 혈청학적 검사를 하기 위한 1차 Screening test로 올바른 것은?",
+  "E": "강의 기준으로 매독 혈청검사의 1차 선별검사는 자동화된 트레포네마 검사인 효소면역법(EIA)이다(역순 알고리즘). 선별 양성이면 RPR 같은 비트레포네마 검사로 활동성을 확인한다.",
+  "cand": [
+   [
+    35.43,
+    "jang-serology#매독 혈청 검사"
+   ],
+   [
+    12.77,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    11.83,
+    "kimdy-syphilis-hiv#매독 검사"
+   ],
+   [
+    6.72,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "20-05": {
+  "g": "항균제 감수성검사",
+  "q": "Enterobacteriaceae에 속해 있는 균에 대해 항균제 감수성 검사를 시행할 때 cephapirine, cephradine, cephalexn, cefaclor, cefadroxil에 대한 반응을 대변해줄 ",
+  "E": "장내세균에서 cephalothin은 cephapirin, cephradine, cephalexin, cefaclor, cefadroxil의 감수성 결과를 대변하는 대표 항균제다.",
+  "cand": [
+   [
+    30.71,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    10.45,
+    "jang-ast-hai#감수성 판정"
+   ],
+   [
+    4.02,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    3.99,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "20-10": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "결핵균 핵산증폭검사 및 항결핵제 감수성검사 신속내성검사에 대한 다음 설명 중 옳은 것은?",
+  "E": "Rifampicin 내성균의 대부분(약 95%)에서 rpoB 유전자 변이가 발견되어 신속내성검사(Xpert MTB/RIF)의 근거가 된다. 핵산증폭검사는 모든 폐결핵 의심 환자에게 권장되고, 도말음성·배양양성 검체 민감도는 70~80%이며, 치료 추적에는 맞지 않는다.",
+  "cand": [
+   [
+    49.36,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    13.31,
+    "jang-ast-mech#내성 기전"
+   ],
+   [
+    8.36,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "26-97": {
+  "g": "의료관련감염",
+  "q": "다음 중 의료관련감염 (healthcare-associated infections, HAI)에 해당되거나 그에 합당한 진술을 있는대로 고르시오. (2개)",
+  "E": "의료관련감염은 병원 이외의 의료시설에서 생긴 감염과 의료종사자가 업무 중 얻은 감염도 포함한다. 입원 48시간 초과 후 발생해야 하고, 의료환경에서 다른 질병으로 치료받던 환자의 감염도 해당하며, 수술 후 감염은 퇴원 30일까지(삽입물이 있으면 더 길게) 본다.",
+  "cand": [
+   [
+    56.55,
+    "jang-ast-hai#의료관련감염(HAI) 정의"
+   ],
+   [
+    5.0,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    3.63,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    3.47,
+    "jang-culture-2#요 정량배양"
+   ]
+  ]
+ },
+ "25-94": {
+  "g": "의료관련감염",
+  "q": "의료관련감염(HAI)에 대한 설명으로 옳은 것은?",
+  "E": "의료관련감염(HAI)은 병원뿐 아니라 요양시설 등 의료환경 전반에서 다른 질병으로 치료받던 환자에게 생긴 감염이며, 의료종사자가 업무 중 얻은 감염도 포함한다. 세균감염은 입원 48시간 이후 발생한 것, 수술 후 감염은 퇴원 후 30일(인공삽입물은 더 길게)까지 발생한 것을 본다.",
+  "cand": [
+   [
+    56.08,
+    "jang-ast-hai#의료관련감염(HAI) 정의"
+   ],
+   [
+    4.61,
+    "jang-ast-hai#감염 예방"
+   ],
+   [
+    3.63,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    3.43,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ]
+  ]
+ },
+ "22-24": {
+  "g": "의료관련감염",
+  "q": "의료관련감염(HAI)에 해당되는 것은? (3가지)",
+  "E": "의료관련감염은 병원뿐 아니라 병원 이외의 의료시설에서 생긴 감염과 의료종사자가 업무 중 얻은 감염을 포함한다. 신생아가 산도를 통과하며 얻은 감염도 퇴원 뒤 발병했더라도 포함된다. 수술 후 감염은 퇴원 후 30일까지, 세균 감염은 입원 48시간 이후 발생한 것을 의료관련감염으로 본다.",
+  "cand": [
+   [
+    51.56,
+    "jang-ast-hai#의료관련감염(HAI) 정의"
+   ],
+   [
+    5.56,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    3.56,
+    "kimgh-peds-1#신생아·영아 발열"
+   ],
+   [
+    3.22,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "20-06": {
+  "g": "의료관련감염",
+  "q": "다음 중 의료관련감염 (healthcare-associated infections, HAI; nosocomial infection)의 정의에 합당한 것은?",
+  "E": "의료관련감염은 국가적인 예방과 관리가 필요한 감염병에 포함된다. 의료종사자의 업무 중 감염, 병원에서 얻어 퇴원 후 발병한 감염, 병원 이외 의료시설의 감염도 포함하며, 입원 48시간 초과 후 발생한 감염이어야 한다.",
+  "cand": [
+   [
+    39.82,
+    "jang-ast-hai#의료관련감염(HAI) 정의"
+   ],
+   [
+    19.73,
+    "jang-ast-hai#감염 예방"
+   ],
+   [
+    8.45,
+    "jang-culture-1#가장 중요한 단계"
+   ],
+   [
+    4.91,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ]
+  ]
+ },
+ "26-78": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "발병률과 치사율이 높으므로 진단과 치료가 매우 중요한 진균감염증으로서 이에 포함되는 진균증으로 칸디다증(candidasis), 크립토곡쿠스증(Cryptococcosis), 아스페르길 루스증(asperfillosis)",
+  "E": "면역이 약해진 환자에서 병원성이 약한 진균이 일으키는 국소·전신 감염이 기회감염 진균증이다. 칸디다증, 크립토콕쿠스증, 아스페르길루스증, 접합균증(뮤코르진균증), 갈색 진균증, 초자양 진균증, 폐포자충증이 여기에 속한다.",
+  "cand": [
+   [
+    24.0,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    21.64,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    7.72,
+    "kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+   ],
+   [
+    6.11,
+    "yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+   ]
+  ]
+ },
+ "26-82": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "다음 진균감염에 대한 진술 중 적절한 기술은?",
+  "E": "호흡기·요 검체처럼 상재균이 섞일 수 있는 검체에서 칸디다가 나오면 조직 소견과 임상 소견을 함께 보고 감염을 판단한다. 숙주인자·임상징후·미생물학적 기준 세 가지가 모두 있으면 '거의 확실한(probable)' 진균질환, 조직병리로 확인되거나 감염 병소(오염 배제)에서 배양되면 '증명",
+  "cand": [
+   [
+    35.59,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    14.27,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    13.41,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-99": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "인터페론 감마 측정법(Interferon-γ release assay, IGRA) 즉 IGRA test에 대해 옳은 진술을 있는 대로 고르시오. (3개)",
+  "E": "IGRA는 결핵균 특이 항원(ESAT-6, CFP-10)으로 감작 T림프구를 자극해 분비되는 interferon-γ를 측정하므로 BCG 접종자에서 TST보다 특이도가 높고, 잠복결핵 검진에 점점 많이 쓰인다. 위양성·위음성이 있을 수 있고 잠복결핵과 활동성 결핵을 감별하지 못한다.",
+  "cand": [
+   [
+    47.26,
+    "jang-myco-fungal-virus#IGRA"
+   ],
+   [
+    21.64,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    10.58,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    9.68,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "25-96": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "진균 감염에 대한 다음 진술 중 옳은 것은?",
+  "E": "호흡기·요 검체에서 칸디다가 분리되면 조직학적·임상적 소견을 함께 고려해 감염을 판단한다. 효모양 진균은 상재균일 수 있어 분리만으로 병원균이라 보지 않는다. 세 기준(숙주·임상·미생물)이 모두 있으면 '거의 확실한' 진균질환, 조직병리 확인이나 병소 배양은 '증명된' 감염이며, 검경·",
+  "cand": [
+   [
+    39.26,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    15.38,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    12.06,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "22-29": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "진균 감염에 대한 다음 진술 중 가장 적합한 것은?",
+  "E": "정상적으로 무균인 검체에서 효모양 진균이 분리되면 대개 병원균으로 본다. 요처럼 오염될 수 있는 검체에서 칸디다가 나오면 조직·임상 소견을 함께 본다. 조직병리 확인·병소 배양은 '증명된' 감염, 세 기준이 모두 있으면 '거의 확실한' 감염이며, 검경·배양·항원 양성은 미생물학적 기준이",
+  "cand": [
+   [
+    34.51,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    24.48,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    21.44,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    13.14,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "21-24": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "진균 감염에 대한 다음 진술 중 가장 적합한 것은?",
+  "E": "객담·소변처럼 상재균 오염이 가능한 검체에서 칸디다가 나오면 조직 소견과 임상 소견을 함께 보고 감염을 판단한다. 조직병리로 증명되거나 무균 병소에서 배양되면 '증명된', 숙주인자·임상징후·미생물학적 기준이 모두 있으면 '거의 확실한' 진균 감염이다.",
+  "cand": [
+   [
+    35.19,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    27.52,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    14.51,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    13.74,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "26-100": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "다음 중 Respiratory Tract에서 흔히 분리되는 Pathogenic Viruses를 있는 대로 고르시오. (2개)",
+  "E": "호흡기에서 흔히 분리되는 병원 바이러스는 influenza virus와 coronavirus(그 외 RSV, adenovirus, parainfluenza 등)다. Rotavirus와 Norwalk virus는 위장관염, rabies는 신경계 감염을 일으킨다.",
+  "cand": [
+   [
+    28.15,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    6.01,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ],
+   [
+    5.85,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    4.79,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ]
+  ]
+ },
+ "26-79": {
+  "g": "혈청학적 검사",
+  "q": "우리나라에서 흔한 유행성 출혈열에 대한 삼중항체검사 (Triple antibody test)에 관련된 내용에 대한 다음 진술 중 적절한 것은?",
+  "E": "삼중항체검사는 가을철(일부 봄철) 열성질환을 일으키는 Orientia tsutsugamushi(쯔쯔가무시증), Leptospira interrogans(렙토스피라증), Hantaan virus(신증후출혈열)의 항원을 혈구나 입자에 붙인 시약과 환자 혈청을 반응시켜 각 항체를 검사한다. ",
+  "cand": [
+   [
+    65.54,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    11.02,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    9.25,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    8.61,
+    "kimdm-autumn-fever#렙토스피라증"
+   ]
+  ]
+ },
+ "26-81": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "다음 그림은 AIDS(Acquired Immune Deficiency Syndrome)가 의심되는 환자에게 효소면역법으로 항체를 검사한 후 HIV-1(Human immunodeficiency virus-1)에 대한 ",
+  "E": "HIV-1 Western blot은 p24, gp41, gp120/160 중 2개 이상 band가 나오면 양성, 1개면 미결정, 없으면 음성이다. 검체 2와 3은 세 band가 모두 나와 양성이다.",
+  "cand": [
+   [
+    20.18,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    7.92,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    5.67,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    5.27,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ]
+  ]
+ },
+ "26-91": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "Epstein-Barr virus (EBV) 감염의 혈청학적 검사 결과가 아래와 같았다. 다음중 이에 합당한 상태는?",
+  "E": "Heterophile 항체와 VCA-IgM이 음성이라 급성 일차 감염은 아니다. VCA-IgG와 EA가 양성이고 EBNA가 음성이면 해소되지 않고 지속되는 감염, 즉 chronic primary infection에 합당하다.",
+  "cand": [
+   [
+    10.42,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    7.07,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    6.63,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    5.31,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-92": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "다음에 열거된 바이러스 감염에 대한 진단법 중 수 시간~수 주가 소요되고 면역상태를 측정 하며 교차반응이 가능하고, 중복검체가 필요한 검사법은?",
+  "E": "바이러스 혈청학은 결과까지 수 시간~수 주가 걸리고, 환자의 면역 상태(항체)를 측정하며, 다른 바이러스와 교차반응이 있을 수 있고, 급성기·회복기의 짝 혈청(중복 검체)이 필요하다. 바이러스 유전체 검출은 빠르고 특이도가 높으며, 배양은 오래 걸리지만 살아 있는 바이러스를 확인한다.",
+  "cand": [
+   [
+    33.3,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    9.82,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    7.43,
+    "jang-myco-fungal-virus#IGRA"
+   ],
+   [
+    6.96,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ]
+  ]
+ },
+ "26-93": {
+  "g": "혈청학적 검사",
+  "q": "C형 간염 바이러스(HCV)성 간염이 의심되는 환자가 HCV 표지자 검사를 하였더니 Anti-HCV 검사에 음성이고 Recombinant immunoassay (RIBA)에 음성이며 HCA RNA 검사에 양성 소견을",
+  "E": "Anti-HCV와 RIBA가 아직 음성이어도 HCV RNA가 양성이면 바이러스가 증식 중인 급성 HCV 감염이다(항체는 감염 시기에 따라 아직 생기지 않았을 수 있다). 세 검사 모두 음성이면 감염 없음 또는 아주 최근 감염이다.",
+  "cand": [
+   [
+    23.9,
+    "jang-serology#HCV 표지자"
+   ],
+   [
+    11.48,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    9.73,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    8.41,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "26-94": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "vaginal discharge를 염색한 결과 아래와 같이 나왔다. 이런 소견이 나왔을 때 다음 중 가장 가능성이 높은 것은?",
+  "E": "질 분비물 염색에서 상피세포 표면에 작은 세균이 빽빽하게 붙어 경계가 흐린 clue cell은 Gardnerella vaginalis 등에 의한 세균성 질염(bacterial vaginosis)의 특징이다.",
+  "cand": [
+   [
+    14.98,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    9.65,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    6.4,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    3.9,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "26-96": {
+  "g": "혈청학적 검사",
+  "q": "HBV 표지자 검사 결과가 아래와 같았을 때 이에 합당한 해석을 보기에서 고르시오.",
+  "E": "HBsAg·HBV DNA·HBeAg 양성, IgM anti-HBc 음성 → 급성이 아닌, 증식이 활발한 만성 B형간염(active chronic).",
+  "cand": [
+   [
+    25.13,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    8.68,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    7.67,
+    "jang-serology#HCV 표지자"
+   ],
+   [
+    3.9,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "25-101": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "바이러스 감염 진단법 중 소요시간이 수 시간~하루이고, 민감도·특이도가 우수하며 신속 보고와 정량이 가능하지만 오염 가능성이 단점인 검사는?",
+  "E": "바이러스 유전체 검출(PCR 등)은 수 시간~하루 걸리고 민감도·특이도가 높으며 신속 보고와 정량이 가능하지만 오염(위양성) 가능성이 단점이다.",
+  "cand": [
+   [
+    32.26,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    14.14,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    10.88,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    9.82,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "25-104": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "McCoy cell monolayer에 검체를 접종해 원심분리한 뒤 배양된 세포를 Giemsa 염색하였더니 세포 안에 아래와 같은 모양이 관찰되었다. 이 검체에서 배양된 균으로 합당한 것은?",
+  "E": "McCoy 세포에 접종해 배양한 뒤 Giemsa(또는 요오드) 염색에서 세포 안 봉입체가 보이면 절대 세포내 기생균인 Chlamydia trachomatis다.",
+  "cand": [
+   [
+    11.32,
+    "jang-serology#클라미디아"
+   ],
+   [
+    9.67,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    7.83,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    7.42,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "25-105": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "Epstein-Barr virus(EBV)에 관련된 항체 검사에 아래와 같은 반응을 보였다. 다음 중 이에 합당한 상태는?",
+  "E": "Heterophile Ab, VCA-IgM, VCA-IgG가 모두 양성이고 EBNA가 음성이므로 급성 일차 감염(acute primary infection)이다. EBV 혈청학 표는 거의 매년 나온다.",
+  "cand": [
+   [
+    13.27,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    8.57,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    8.05,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    4.8,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "22-30": {
+  "g": "혈청학적 검사",
+  "q": "우리나라에서 흔한 유행열에 대한 삼중항원검사와 관련된 내용으로 적절한 것은?",
+  "E": "삼중항체검사는 쯔쯔가무시증(O. tsutsugamushi)·렙토스피라증(L. interrogans)·신증후출혈열(Hantaan virus)의 항원을 혈구나 입자에 붙인 시약과 환자 혈청을 반응시켜 각 항체 유무를 본다. 계절은 봄·가을이고, 판정은 응집 반응이며, 한탄바이러스·렙토스피라",
+  "cand": [
+   [
+    61.26,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    9.57,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    9.25,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    8.61,
+    "kimdm-autumn-fever#렙토스피라증"
+   ]
+  ]
+ },
+ "22-31": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "비임균성 요도염의 원인균으로 가장 흔한 것은?",
+  "E": "비임균성 요도염(NGU)의 가장 흔한 원인균은 Chlamydia trachomatis다. M. genitalium, U. urealyticum, T. vaginalis, HSV도 원인이 되지만 빈도가 낮다.",
+  "cand": [
+   [
+    15.42,
+    "jang-serology#클라미디아"
+   ],
+   [
+    8.2,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    3.9,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    3.09,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "22-33": {
+  "g": "혈청학적 검사",
+  "q": "다음 중 만성감염의 진단 목적으로 사용되는 것은?",
+  "E": "HIV, HCV, HTLV 같은 만성 감염은 IgG 항체로 진단한다. anti-HAV IgM과 EBV VCA IgM은 급성 감염, anti-HBs와 anti-rubella IgG는 면역(과거 감염·예방접종)을 뜻한다.",
+  "cand": [
+   [
+    25.27,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    13.93,
+    "jang-serology#HCV 표지자"
+   ],
+   [
+    13.77,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    7.05,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "22-34": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "Ebstein-Barr virus(EBV)에 대한 혈청학적 검사 결과가 아래와 같을 때 다음 중 현재 상태에 대한 가장 합당한 것은?",
+  "E": "VCA IgG와 EBNA가 양성이고 VCA IgM과 EA는 음성이다. EBNA 항체는 감염 후 수주~수개월 뒤 생겨 평생 남고, EA가 없어 활동성 감염이 아니므로 과거 감염(past infection)이다. 급성 1차 감염은 VCA IgM 양성·EBNA 음성이다.",
+  "cand": [
+   [
+    25.89,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    8.26,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    7.07,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    6.63,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "22-36": {
+  "g": "혈청학적 검사",
+  "q": "다음 표에 해당하는 사항은?",
+  "E": "IgM anti-HBc가 음성이므로 급성 감염이 아니다. Total anti-HBc·HBsAg·HBeAg이 양성이므로 바이러스 증식이 활발한 만성 B형 간염(active chronic HBV infection)이다.",
+  "cand": [
+   [
+    21.19,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    8.17,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    7.78,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    6.85,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "21-25": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "바이러스 감염 진단법 중 검사 소요시간이 수 시간-수 일 정도 걸리고 면역상태를 측정 가능하며 교차반응이 나올 수 있는 검사를 다음 중에서 고르시오.",
+  "E": "바이러스 혈청학은 수 시간~수 일이 걸리고 면역 상태를 측정할 수 있으나 교차반응이 있을 수 있고 급성기·회복기 짝지은 검체가 필요하다.",
+  "cand": [
+   [
+    26.9,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    10.74,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    7.21,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    5.15,
+    "jang-serology#매독 혈청 검사"
+   ]
+  ]
+ },
+ "21-26": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "우리나라에서 흔한 유행성 출혈열에 대한 삼중항원검사(Triple antibody test)와 관련된 내용 중 적절한 것은?",
+  "E": "삼중항체검사는 가을철 열성질환을 일으키는 Hantaan virus, Leptospira interrogans, Orientia tsutsugamushi의 항원을 혈구나 입자에 붙인 시약과 환자 혈청을 반응시켜 응집 여부로 항체를 확인하는 검사다.",
+  "cand": [
+   [
+    49.4,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    7.6,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    7.37,
+    "jang-serology#매독 혈청 검사"
+   ],
+   [
+    7.15,
+    "jang-culture-1#가장 중요한 단계"
+   ]
+  ]
+ },
+ "21-29": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "Epstein-Barr virus(EBV)에 관련된 항체 검사에 아래와 같은 반응을 보였다. 다음 중 이에 합당한 상태는? Patient’s clinical Status Heterophile Antibodies EB",
+  "E": "Heterophile 항체·VCA-IgM·EA가 음성이고 VCA-IgG와 EBNA가 양성이면 과거 감염(past infection)이다. VCA-IgG와 EBNA는 회복 후 평생 남는다.",
+  "cand": [
+   [
+    9.33,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    6.85,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    5.82,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    5.76,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "21-30": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "다음 그림은 AIDS(Acquired Immune Deficiency Syndrome)가 의심되는 환자에게 효소면역법으로 항체를 검사하여 양성으로 나온 후, HIV-1(Human Immunodeficiency Vir",
+  "E": "효소면역법 양성 후 HIV-1 Western blot에서 p24, gp41, gp120/160 중 2개 이상 band가 나오면 양성으로 보고한다.",
+  "cand": [
+   [
+    20.14,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    7.12,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    6.47,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ],
+   [
+    6.4,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "21-33": {
+  "g": "발진성·바이러스 질환",
+  "q": "8세 남자가 홍역으로 진단을 받고 치료 중이다. 생후 9개월 된 동생이 있다. 동생에 대한 조치로 옳은 것은?",
+  "E": "홍역 노출 후 72시간 이내이고 생후 6개월 이상이면 MMR(홍역 백신)을 접종해 발병을 막는다. 72시간이 지났거나 접종할 수 없으면 6일 이내 면역글로불린을 준다. 생후 9개월 동생은 6개월 이상이므로 강의 기준으로 홍역 예방접종을 한다.",
+  "cand": [
+   [
+    27.39,
+    "kimgh-peds-3#노출 후 처치"
+   ],
+   [
+    11.54,
+    "kimgh-peds-vaccine#국가 필수 예방접종 일정"
+   ],
+   [
+    10.5,
+    "kimgh-peds-3#발진성 질환"
+   ],
+   [
+    7.92,
+    "kimgh-peds-2#파상풍 예방"
+   ]
+  ]
+ },
+ "20-12": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "Epstein-Barr Virus(EBV) 감염에 대한 혈청학적 검사로 아래와 같은 결과가 나왔다면 다음 중 어떤 상태에 합당한 결과인가?",
+  "E": "Heterophile Ab(+), VCA-IgM(+), VCA-IgG(+), EA(±), EBNA(−)는 급성 일차 감염이다. IgM이 있으면 급성, EBNA는 회복기에만 나온다.",
+  "cand": [
+   [
+    13.72,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    8.49,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    7.07,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    5.17,
+    "jang-serology#HBV 표지자"
+   ]
+  ]
+ },
+ "20-13": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "우리나라에서 흔한 유행성 출혈열에 대한 삼중항원검사 (Triple antibody test)에 관련된 내용에 대한 다음 진술 중 적절한 것은?",
+  "E": "삼중항체검사는 Hantaan virus(신증후군출혈열), Leptospira(렙토스피라증), Orientia tsutsugamushi(쯔쯔가무시병)에 대한 항체를 함께 본다. 세 질환 모두 가을철에 많고 원인과 임상 양상이 비슷해 감별이 필요하다.",
+  "cand": [
+   [
+    48.79,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    11.38,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    8.99,
+    "kimdm-autumn-fever#렙토스피라증"
+   ],
+   [
+    8.8,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "20-16": {
+  "g": "바이러스·기타 미생물 검사",
+  "q": "바이러스 감염에 의한 임상증후군 중 하기도 감염에 흔히 연루되는 바이러스는?",
+  "E": "하기도 감염은 RSV, adenovirus, parainfluenza, influenza A·B이다. ①은 중추신경계, ③은 장염, ⑤는 선천성 감염과 발진 관련 바이러스이다.",
+  "cand": [
+   [
+    26.46,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    5.85,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    4.04,
+    "lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+   ],
+   [
+    3.4,
+    "kimdm-viral#헤르페스 바이러스"
+   ]
+  ]
+ },
+ "26-80": {
+  "g": "혈청학적 검사",
+  "q": "간염으로 보이는 환자의 아래 혈청학적 검사 결과를 보고 해당되는 질환명을 고르시오.",
+  "E": "HBsAg 양성, IgM anti-HAV 양성, IgM anti-HBc 음성, anti-HCV 음성이다. A형 간염은 IgM 항체가 있어 최근(급성) 감염이고, B형 간염은 표면항원이 있으나 IgM anti-HBc가 없어 오래된(만성) 감염이다. 따라서 만성 B형 간염에 겹친 급성 A형",
+  "cand": [
+   [
+    21.21,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    12.51,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    8.76,
+    "jang-serology#HCV 표지자"
+   ],
+   [
+    6.35,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "22-32": {
+  "g": "혈청학적 검사",
+  "q": "다음 표를 보고 No.2 antibody titer로 옳은 것은?",
+  "E": "항체 역가는 혈청을 단계 희석했을 때 응집이 관찰되는 가장 높은 희석 배수로 정한다. 표에서 No.2는 1:640까지 응집(trace 포함)이 관찰되므로 역가는 1:640이다.",
+  "cand": [
+   [
+    11.32,
+    "jang-serology#매독 혈청 검사"
+   ],
+   [
+    5.73,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    5.16,
+    "jang-ast-hai#CLSI 보고 단계(Tier)"
+   ],
+   [
+    5.03,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ]
+  ]
+ },
+ "21-27": {
+  "g": "혈청학적 검사",
+  "q": "환자 혈청에 anti-Treponema pallidium antibody (Treponema pallidium에 대한 항체)의 유무와 항체 역가를 알기 위해 NO.1부터 NO.8까지의 8개 혈청 검체를 검사한 결과,",
+  "E": "혈청을 2배씩 희석해 응집(반응)이 나타나는 가장 높은 희석 배수가 항체 역가다. 그림에서 해당 기준에 맞는 검체는 No.3이다.",
+  "cand": [
+   [
+    11.32,
+    "jang-serology#매독 혈청 검사"
+   ],
+   [
+    7.55,
+    "jang-ast-mech#MIC 판독"
+   ],
+   [
+    7.28,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    5.73,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ]
+  ]
+ },
+ "26-77": {
+  "g": "일반세균배양검사",
+  "q": "감염질환을 일으키는 병원균을 찾기 위해 세균배양검사를 하는데 있어 가장 중요한 단계를 보기에서 고르시오.",
+  "E": "원인균 확진에서 가장 중요한 단계는 검체를 적절히 채취하는 것이고, 그다음이 빨리 운송하는 것이다. 잘못 채취한 검체는 이후 단계를 아무리 잘해도 올바른 결과를 줄 수 없다.",
+  "cand": [
+   [
+    39.25,
+    "jang-culture-1#가장 중요한 단계"
+   ],
+   [
+    14.8,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    10.11,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    6.98,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "26-83": {
+  "g": "일반세균배양검사",
+  "q": "다음 상황 중 검체가 좋다고 생각되는 소견을 고르시오.",
+  "E": "그람염색에서 호중구(PMNL)가 많으면 염증 부위에서 제대로 채취한 좋은 검체다. 무균 검체에서 여러 종류의 균이 함께 보이거나 객담에 편평상피세포가 많으면 오염을, 대변 배양의 빈약한 성장은 부적절한 검체를 시사한다.",
+  "cand": [
+   [
+    28.26,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    25.65,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    12.24,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    11.79,
+    "jang-culture-2#요 정량배양"
+   ]
+  ]
+ },
+ "26-84": {
+  "g": "일반세균배양검사",
+  "q": "검체 채취 후 즉시 검사실에 운반, 접종해야 하는 다음 검체 중, 부득이 지연 시 냉장 보관해야 할 검체는?",
+  "E": "요는 영양분이 많아 실온에 두면 세균이 증식해 균수가 부풀려지므로, 운송이 늦어지면 냉장 보관한다. CSF·심낭액 등 무균 체액과 저온·건조에 약한 수막알균·임균이 나올 수 있는 요도·자궁경부 분비물은 냉장하지 않고 즉시 운반한다.",
+  "cand": [
+   [
+    29.36,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    10.59,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    7.91,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    5.98,
+    "jang-ast-mech#마이코박테리아 검체"
+   ]
+  ]
+ },
+ "26-89": {
+  "g": "일반세균배양검사",
+  "q": "다음 그림과 같이 붉은색으로 염색된 세포 안에 들어 있는 붉은 색 균에 합당한 균명을 보기에서 고르시오.",
+  "E": "호중구(PMNL) 안에 붉게(그람음성) 염색된 쌍알균이 보이므로 Neisseria gonorrhoeae다. S. pneumoniae는 쌍알균이지만 그람양성이고, P. aeruginosa·K. pneumoniae는 그람음성간균, E. faecalis는 그람양성알균이다.",
+  "cand": [
+   [
+    26.94,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    12.51,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    5.99,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    5.86,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "26-95": {
+  "g": "일반세균배양검사",
+  "q": "요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것을 있는대로 고르시오. (3개)",
+  "E": "중간뇨에서 요로감염 남자 환자는 10³ CFU/mL 초과, 방광염 여자 환자는 10² CFU/mL 초과이고 leukocyte esterase 양성이면 감염균일 가능성이 있다. 호중구 속에 병원균이 들어 있으면 감염균을 시사한다. 병원균이 오염균보다 적거나 LE 양성을 감염균 부정의 근거",
+  "cand": [
+   [
+    42.71,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    17.71,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    8.74,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    7.94,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "25-109": {
+  "g": "마이코박테리아·진균 검사",
+  "q": "마이코박테리아 배양 검사를 위한 검체 채취·보관법에 대한 진술로 옳은 것은?",
+  "E": "결핵균 배양용 객담은 아침 첫 객담이 가장 좋다. 채취 즉시 검사실로 보내고(지연 시 냉장), 여러 번 받은 검체를 모으지 않으며, 조직은 포르말린에 고정하지 않고, 소변도 아침 첫 소변을 쓴다.",
+  "cand": [
+   [
+    48.14,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    23.69,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    8.95,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    8.79,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ]
+  ]
+ },
+ "25-87": {
+  "g": "일반세균배양검사",
+  "q": "감염질환을 일으키는 병원균을 확진하는 데 있어 가장 중요한 단계는?",
+  "E": "원인균 확진에서 가장 중요한 단계는 검체를 적절히 채취하는 것이고, 그다음이 빨리 운송하는 것이다.",
+  "cand": [
+   [
+    40.24,
+    "jang-culture-1#가장 중요한 단계"
+   ],
+   [
+    13.24,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    6.72,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    6.1,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "25-89": {
+  "g": "일반세균배양검사",
+  "q": "다음 중 세균 배양할 장소와 그 장소에 적합한 세균 배양 검체가 올바로 짝지어진 것을 고르시오",
+  "E": "깊은 농양은 주사기로 고름을 흡인해 배양하는 것이 적합하다. 하기도는 구인두 분비물이 아니라 새로 뱉은 객담 등을, 요로는 소변백(collection bag)의 요가 아니라 중간뇨나 카테터에서 직접 채취한 요를 쓴다. 장관은 대변, 혈액은 응고되지 않게 배양병에 바로 접종한 혈액이 적합",
+  "cand": [
+   [
+    18.11,
+    "jang-culture-1#부위별 적합한 검체"
+   ],
+   [
+    17.68,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    8.87,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    6.71,
+    "jang-culture-1#혈액배양"
+   ]
+  ]
+ },
+ "25-90": {
+  "g": "일반세균배양검사",
+  "q": "혈액 배양에서 흔히 분리되는 다음 세균들 중 오염균일 가능성이 가장 큰 세균을 열거한다며?",
+  "E": "S. epidermidis 같은 응고효소음성 포도알균은 피부 상재균이라 혈액 배양에서 오염균일 가능성이 가장 크다. E. coli, P. aeruginosa, B. fragilis, 장알균은 혈액에서 분리되면 대개 원인균으로 본다.",
+  "cand": [
+   [
+    25.55,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    13.28,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    10.88,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    9.51,
+    "jang-myco-fungal-virus#진균 검사 해석"
+   ]
+  ]
+ },
+ "25-91": {
+  "g": "일반세균배양검사",
+  "q": "그람 염색상 아래와 같은 모양을 보이는 붉은색 세균으로 장내세균목 (Enterobacterales)에 속하는 균은?",
+  "E": "붉은색으로 염색된 간균이므로 그람음성간균이다. 이 가운데 장내세균목(Enterobacterales)은 Klebsiella pneumoniae이고, P. aeruginosa, A. baumannii, S. maltophilia, B. cepacia complex는 포도당 비발효 그람음성간",
+  "cand": [
+   [
+    36.74,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    6.38,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    4.61,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    4.6,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "25-92": {
+  "g": "일반세균배양검사",
+  "q": "다음 중 무산소성 세균 배양에 적합하지 않은 검체는?",
+  "E": "기관지폐포세척액(BAL)은 구강·상기도 상재 혐기균에 오염되므로 무산소성 배양에 적합하지 않다(보호솔·경기관 흡인처럼 오염을 피한 검체는 적합). 흉수 같은 무균 체액, 깊은 농양 삼출물, 경기관 흡인물, 조직 생검은 적합한 검체다.",
+  "cand": [
+   [
+    40.17,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    14.91,
+    "jang-culture-1#부위별 적합한 검체"
+   ],
+   [
+    10.31,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    7.62,
+    "jang-culture-2#배양 결과 해석"
+   ]
+  ]
+ },
+ "25-93": {
+  "g": "일반세균배양검사",
+  "q": "배양 검사결과를 보았을 때 배양에 적합한 좋은 검체로 배양했다고 생각할 수 있는 결과를 답가지에서 고르시오.",
+  "E": "CSF처럼 정상적으로 무균인 검체에서 단일 균종이 자라면 좋은 검체에서 원인균을 얻은 것으로 본다. 여러 균이 섞여 자라거나, 대변 배양에서 균이 빈약하거나, 요 도말에서 편평상피세포가 많거나, 3종 이상의 균이 보이면서 호중구가 거의 없으면 나쁜(오염된) 검체를 시사한다.",
+  "cand": [
+   [
+    24.4,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    17.14,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    13.72,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    13.36,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "25-97": {
+  "g": "일반세균배양검사",
+  "q": "신우신염이 의심되는 여자 환자의 중간뇨로 요배양을 의뢰하였다. 다음 중 감염균일 가능성이 없는 조건은?",
+  "E": "병원균일 가능성이 있는 세균 수가 오염균일 가능성이 있는 세균 수보다 적으면 감염균일 가능성이 없다. 신우신염 여자 환자 중간뇨에서 10⁵ CFU/mL 초과, 호중구 속 병원균, leukocyte esterase 양성은 감염균을 시사한다.",
+  "cand": [
+   [
+    34.47,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    18.03,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    8.66,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    6.89,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "22-19": {
+  "g": "일반세균배양검사",
+  "q": "Throat culture를 하기 위해 swab으로 검체를 채취하는 과정이다 옳은 것은?(3)",
+  "E": "인후 배양은 설압자로 혀를 눌러 공간을 확보하고, 구개수 뒤와 편도 주위·후인두벽의 염증 부위를 문지르며, 다른 정상 상재균(혀·볼 점막)에 닿지 않게 채취한다.",
+  "cand": [
+   [
+    25.8,
+    "jang-culture-1#부위별 적합한 검체"
+   ],
+   [
+    8.77,
+    "jang-culture-1#가장 중요한 단계"
+   ],
+   [
+    6.95,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    5.11,
+    "jang-culture-1#운송·보관"
+   ]
+  ]
+ },
+ "22-20": {
+  "g": "일반세균배양검사",
+  "q": "요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?",
+  "E": "방광염 증상이 있는 여성에서는 낮은 균수(10²~10³ CFU/mL 수준)라도 백혈구 에스테라아제 양성 등 농뇨가 동반되면 원인균일 가능성이 높다. 병원균 가능성 세균이 오염균보다 적으면 의미가 낮고, 백혈구 에스테라아제 음성이면 감염 가능성이 낮으며, 증상 없는 유치도뇨관 환자의 소량",
+  "cand": [
+   [
+    38.57,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    17.71,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    10.93,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    10.07,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "22-21": {
+  "g": "일반세균배양검사",
+  "q": "다음 검체 중 검체 운송 지연 시 절대 냉장보관해서는 안되는 검체는?",
+  "E": "CSF는 운송이 늦어져도 절대 냉장 보관하지 않는다. 수막염 원인균인 N. meningitidis, H. influenzae는 저온에 약해 쉽게 죽기 때문이다. 대변·객담·요는 지연 시 냉장 보관할 수 있다.",
+  "cand": [
+   [
+    31.88,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    7.49,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    7.44,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    6.3,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "22-23": {
+  "g": "일반세균배양검사",
+  "q": "그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 enterobacterale에 속하는 균은?",
+  "E": "분홍색으로 염색된 간균은 그람음성간균이며, 이 가운데 장내세균목(Enterobacterales)은 Serratia다. Acinetobacter·Pseudomonas는 포도당 비발효 그람음성간균, Bordetella·Streptobacillus는 특별한 성장 조건이 필요한 까다로운 그람음",
+  "cand": [
+   [
+    36.16,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    7.41,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    5.55,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    4.6,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "22-35": {
+  "g": "혈청학적 검사",
+  "q": "급성간염이 의심되는 환자의 결과가 다음과 같을 때 가장 합당한 것은? Hbs Ag(+) Anti Ig M HAV(+) Anti Ig M Hbc(+) Anti HCV (-)",
+  "E": "IgM anti-HAV 양성은 급성 A형 간염을 뜻한다. HBsAg과 IgM anti-HBc가 모두 양성이면 급성 B형 간염이다(IgM anti-HBc는 급성기·회복 초기·core window에 나오며, 이 가운데 HBsAg이 함께 양성인 것은 급성기). 따라서 급성 A형·B형 간염이 ",
+  "cand": [
+   [
+    16.3,
+    "jang-serology#HBV 표지자"
+   ],
+   [
+    8.74,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ],
+   [
+    6.53,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    5.67,
+    "jang-serology#HIV 검사"
+   ]
+  ]
+ },
+ "21-15": {
+  "g": "일반세균배양검사",
+  "q": "요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?",
+  "E": "방광염 여자 환자는 10² CFU/mL 초과와 LE 양성, 호중구 속 병원균, LE 양성은 감염균을 시사한다. 증상 없는 유치 카테터 환자의 정기 배양은 의미가 없고, 신우신염 여자 환자는 10⁵ CFU/mL 초과여야 한다.",
+  "cand": [
+   [
+    30.09,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    15.09,
+    "jang-culture-1#혈액배양"
+   ],
+   [
+    8.41,
+    "jang-serology#HIV 검사"
+   ],
+   [
+    6.94,
+    "yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+   ]
+  ]
+ },
+ "21-16": {
+  "g": "일반세균배양검사",
+  "q": "부득이한 경우에 냉장보관이 가능한 검체는?",
+  "E": "부득이하게 운송이 늦어지면 소변은 세균이 증식하지 않도록 냉장 보관한다. CSF, 심낭액, 요도·자궁경부 분비물(임균 등 냉장에 약한 균)은 절대 냉장하지 않는다.",
+  "cand": [
+   [
+    27.29,
+    "jang-culture-1#운송·보관"
+   ],
+   [
+    6.9,
+    "jang-ast-mech#마이코박테리아 검체"
+   ],
+   [
+    5.34,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    4.99,
+    "jang-culture-1#무산소 배양 검체"
+   ]
+  ]
+ },
+ "21-17": {
+  "g": "일반세균배양검사",
+  "q": "아래와 같은 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가? 배양 조건별 배지 표면에서의 증식정도 공기환경 양초단지나 5~10% CO2 5% O2 + 10% CO2 + 85% N2 무산소성 4++ 2++ ",
+  "E": "공기 중에서 가장 잘 자라고(4+) 산소가 줄수록 덜 자라며 무산소 조건에서는 자라지 않으므로 절대산소성 세균이다. 미산소성은 5% O₂에서 가장 잘 자라고, 조건무산소성은 모든 조건에서 자라며, 절대무산소성은 무산소에서만 자란다.",
+  "cand": [
+   [
+    25.09,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    15.13,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    8.42,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    5.95,
+    "jang-culture-2#요 정량배양"
+   ]
+  ]
+ },
+ "21-19": {
+  "g": "일반세균배양검사",
+  "q": "아래 그림의 구모양 균은?",
+  "E": "분홍색으로 염색된 콩팥 모양의 쌍알균(그람음성 쌍구균)이므로 Neisseria gonorrhoeae(임균)다. S. aureus는 그람양성 포도송이 모양 구균이고, E. coli·K. pneumoniae는 그람음성간균, A. baumannii는 그람음성 구간균이다.",
+  "cand": [
+   [
+    31.19,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    5.7,
+    "jang-culture-2#요 정량배양"
+   ],
+   [
+    4.01,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    3.83,
+    "jang-culture-2#검체 질 평가"
+   ]
+  ]
+ },
+ "21-32": {
+  "g": "혈청학적 검사",
+  "q": "Anti-HCV(-), RIBA(-), HCV RNA(+)",
+  "E": "Anti-HCV(-), RIBA(-), HCV RNA(+)는 항체가 생기기 전 바이러스가 증식 중인 급성 HCV 감염이다.",
+  "cand": [
+   [
+    20.81,
+    "jang-serology#HCV 표지자"
+   ],
+   [
+    7.78,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ],
+   [
+    6.85,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    4.67,
+    "jang-myco-fungal-virus#EBV 혈청 해석"
+   ]
+  ]
+ },
+ "20-02": {
+  "g": "일반세균배양검사",
+  "q": "무산소성 분리주(anaerobe isolates) 4균주(A, B, C, D)로 Aerotolerance testing을 하였다. 2개의 배지를 각각 4등분하여 각 균주를 각 Quadrant(사분면)에 각각 접종하였",
+  "E": "Aerotolerance test에서 산소가 있는 배양에서만 자라고 무산소 배양에서 자라지 않는 균은 절대산소성균이다.",
+  "cand": [
+   [
+    29.15,
+    "jang-culture-2#산소 조건별 성장"
+   ],
+   [
+    18.02,
+    "jang-culture-1#무산소 배양 검체"
+   ],
+   [
+    12.35,
+    "jang-culture-2#배양 결과 해석"
+   ],
+   [
+    4.2,
+    "jang-culture-2#요 정량배양"
+   ]
+  ]
+ },
+ "20-04": {
+  "g": "일반세균배양검사",
+  "q": "그람 염색상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 포도당 비발효 그람음성 간균(Nonfermentative Gram-Negative Rods)에 속하는 균은?",
+  "E": "포도당 비발효 그람음성 막대균에는 Acinetobacter baumannii, Pseudomonas, Stenotrophomonas, Burkholderia 등이 있다. Citrobacter, Enterobacter, E. coli, Klebsiella는 장내세균목(포도당 발효)이다.",
+  "cand": [
+   [
+    32.87,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    3.93,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    3.83,
+    "jang-culture-2#검체 질 평가"
+   ],
+   [
+    3.01,
+    "jang-myco-fungal-virus#결핵 핵산증폭검사"
+   ]
+  ]
+ },
+ "26-61": {
+  "g": "가을철 열성질환",
+  "q": "45세 농부가 입원 3일 전부터 지속된 고열과 두통을 주소로 내원하였다. 전신에 발진이 있었고, 겨드랑이에 약 1cm 정도의 까만 딱지가 덮여 있었다. 다음 설명으로 옳은 것은?가. 자연 숙주에서의 감염은 경란감염으",
+  "E": "발열·발진과 겨드랑이의 검은 가피(eschar)는 쯔쯔가무시병이다. 감염된 털진드기 유충은 알을 통해 다음 세대로 균을 넘기는 경란감염으로 자연계에서 유지되고(가), O. tsutsugamushi는 혈청형이 다양해 다른 혈청형으로 재감염될 수 있다(나). 치료는 doxycycline(임",
+  "cand": [
+   [
+    35.46,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    12.07,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    11.55,
+    "kimdm-autumn-fever#예방"
+   ],
+   [
+    11.46,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "26-69": {
+  "g": "가을철 열성질환",
+  "q": "다음 중 설치류가 주된 병원소 역할을 하는 질환을 모두 고르시오.가. Scrub typhus나. Leptospirosis다. HFRS라. Q fever",
+  "E": "리케치아 질환은 설치류가 병원소인 경우가 가장 많고 진드기·벼룩·이가 매개한다(쯔쯔가무시병). 렙토스피라증과 신증후출혈열(HFRS)도 쥐가 주된 병원소다. Q열(C. burnetii)은 고양이·토끼·개 등 동물의 분만 때 오염된 토양에서 에어로졸로 호흡기 전파되며 설치류가 병원소가 아니",
+  "cand": [
+   [
+    25.99,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    17.87,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    17.76,
+    "kimdm-autumn-fever#렙토스피라증"
+   ],
+   [
+    14.28,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "25-74": {
+  "g": "가을철 열성질환",
+  "q": "임신 3개월인 32세 여자 환자가 추석 때 밤따기를 다녀온 후 10일경부터 고열과 두통 및 피부 발진을 주소로 내원하였다. 피부소견상 다음과 같았다. 적절한 치료약제는?",
+  "E": "가을 밤따기 뒤 발열·두통·발진과 사진의 가피는 쯔쯔가무시병이다. 치료제는 doxycycline이지만 임신부와 소아에서는 azithromycin을 쓴다.",
+  "cand": [
+   [
+    34.52,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    4.99,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    4.19,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ],
+   [
+    4.07,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ]
+  ]
+ },
+ "23-36": {
+  "g": "가을철 열성질환",
+  "q": "진드기에 물린 후 발열이 동반된 환자에서 참진드기임이 확인되었다. 감별해야 할 질환이 아닌 것은?",
+  "E": "참진드기(tick)가 매개하는 질환은 라임병, 중증열성혈소판감소증후군(SFTS), 에를리키아증·아나플라스마증, 바베시아증 등이다. 쯔쯔가무시병은 털진드기(mite) 유충이 매개하므로 참진드기에 물린 뒤 감별 대상이 아니다.",
+  "cand": [
+   [
+    40.05,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    28.55,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    16.94,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    15.89,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "23-38": {
+  "g": "가을철 열성질환",
+  "q": "환자가 진드기에 물려 왔을 때의 조치로 적절한 것을 고르시오",
+  "E": "진드기는 맨손으로 만지지 말고 핀셋으로 피부에 가까운 머리 부분을 잡아 비틀지 말고 천천히 똑바로 당겨 뺀다(몸통을 잡고 돌리면 입 부분이 남는다). 바셀린 등으로 질식시키는 방법은 제거를 어렵게 하고, 예방적 1세대 세팔로스포린은 쓰지 않는다. 보렐리아가 진드기 장에서 침샘으로 옮겨 ",
+  "cand": [
+   [
+    28.96,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    15.39,
+    "kimdm-autumn-fever#예방"
+   ],
+   [
+    10.68,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    6.61,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "23-88": {
+  "g": "가을철 열성질환",
+  "q": "60세 남성이 추석에 성묘를 갔다가 3일 전부터 두통과 고열을 호소했다. 신체검진에서 전신 홍반과 가슴에 가피가 형성되어 있었다. 원인은?",
+  "E": "가을 성묘 뒤 발열·두통·전신 홍반과 가피(eschar)는 쯔쯔가무시병의 특징이며 원인은 Orientia tsutsugamushi다.",
+  "cand": [
+   [
+    26.94,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    5.06,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    4.19,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ],
+   [
+    3.67,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ]
+  ]
+ },
+ "22-07": {
+  "g": "가을철 열성질환",
+  "q": "다음 중 리케치아 질환으로 털진드기(mite)에 의해 전파되는 질환은?",
+  "E": "리케치아 질환 가운데 털진드기(mite)가 매개하는 것은 쯔쯔가무시병과 리케차두(rickettsialpox)다. Q열은 주로 호흡기로, 라임병·SFTS·일본홍반열은 참진드기(tick)로 전파된다.",
+  "cand": [
+   [
+    34.59,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    33.32,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ],
+   [
+    20.33,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    10.92,
+    "kimdm-viral#혈액 매개 전파"
+   ]
+  ]
+ },
+ "22-08": {
+  "g": "가을철 열성질환",
+  "q": "60세 농장을 운영하는 남성이 고열 증상을 보인다. 간기능 검사를 했더니 간수치가 높게 나왔고 조직에서는 사진과 같은 소견을 보였다. 질병은?",
+  "E": "가축과 접촉하는 농장 운영자의 발열·간수치 상승과 조직의 도넛 모양 육아종(fibrin ring granuloma)은 Q열(C. burnetii)의 전형적 소견이다. Q열은 다른 리케치아 질환과 달리 주로 호흡기로 전파되고 발진이 없다.",
+  "cand": [
+   [
+    20.01,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ],
+   [
+    9.95,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    7.76,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    6.32,
+    "kimdm-viral#혈액 매개 전파"
+   ]
+  ]
+ },
+ "22-10": {
+  "g": "가을철 열성질환",
+  "q": "77세 여성이 무안 해안에서 물미나리를 캐서 머리에 이고 온 적이 있고, 그당시에는 매우 적었으나 최근 2~3일 동안 점점 커졌다. 떼려고 했으나 통증 때문에 떼지 못했다. 발열, 설사, 구토 등을 주소로 내원하였으",
+  "E": "야외 활동 중 붙은 진드기(참진드기)가 커지면서 떼어지지 않고, 발열·구토·설사와 백혈구감소·혈소판감소(17,000/mm³)를 보이므로 중증열성혈소판감소증후군(SFTS) 바이러스 감염을 의심한다.",
+  "cand": [
+   [
+    21.28,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    10.15,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    6.93,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    6.42,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "22-11": {
+  "g": "가을철 열성질환",
+  "q": "야외활동 중 진드기에 물리지 않기 위한 예방법은?",
+  "E": "진드기 기피제는 DEET를 피부에 바르는 것이 가장 효과적이다(20~30% 농도). 퍼메트린은 옷·모기장에 뿌리는 약이고 피부에 바르지 않으며, DEET 팔찌는 효과가 매우 짧아 권하지 않는다. 밝은 색 옷을 입어야 진드기가 잘 보인다.",
+  "cand": [
+   [
+    18.52,
+    "kimdm-autumn-fever#예방"
+   ],
+   [
+    7.63,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    7.56,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    6.05,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "21-72": {
+  "g": "가을철 열성질환",
+  "q": "리케치아, 털진드기에 의해 전파되는 질환은?",
+  "E": "털진드기(mite)가 매개하는 리케치아 질환은 쯔쯔가무시병과 리케차두(rickettsialpox)다. Q열은 호흡기 전파, 렙토스피라증은 쥐 소변에 오염된 물, SFTS·일본홍반열은 참진드기로 전파된다.",
+  "cand": [
+   [
+    29.58,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ],
+   [
+    21.2,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    20.33,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    18.29,
+    "kimdm-autumn-fever#렙토스피라증"
+   ]
+  ]
+ },
+ "21-77": {
+  "g": "가을철 열성질환",
+  "q": "야외 활동 중 진드기에 물리지 않기 위한 예방법은?",
+  "E": "피부에는 20~30% DEET를 바른다. 퍼메트린은 피부가 아니라 옷에 뿌리고, DEET 팔찌는 효과가 거의 없으며, 진드기가 잘 보이도록 밝은 색 옷을 입는다. Carbamate는 피부 기피제가 아니다.",
+  "cand": [
+   [
+    23.51,
+    "kimdm-autumn-fever#예방"
+   ],
+   [
+    7.56,
+    "kimdm-autumn-fever#SFTS·라임병"
+   ],
+   [
+    6.93,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ],
+   [
+    6.05,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "26-63": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 혈액을 통해 전염이 가능한 병원체가 아닌 것은?",
+  "E": "헤르페스바이러스 가운데 CMV와 EBV는 수혈 등 혈액으로 전파될 수 있지만, VZV는 호흡기 비말·에어로졸과 수포 접촉으로 전파되고 혈액으로는 전파되지 않는다. HBV와 HIV는 대표적인 혈액 매개 바이러스다.",
+  "cand": [
+   [
+    35.29,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    25.87,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    7.07,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    5.75,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "26-64": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 거대세포 바이러스 감염증에 대한 설명으로 옳은 것은?",
+  "E": "CMV는 헤르페스바이러스과에 속한다. 바이러스 분리는 소변에서 가장 잘 된다. 스테로이드·cyclosporin 같은 면역억제제는 오히려 CMV 증식을 부추기며, 치료는 ganciclovir다. VCA 항체 검사로 진단하는 것은 EBV다.",
+  "cand": [
+   [
+    24.84,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    6.28,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    4.72,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    4.56,
+    "kimdm-viral#대상포진"
+   ]
+  ]
+ },
+ "26-65": {
+  "g": "바이러스 감염증",
+  "q": "길을 걷던 도중 개에 얼굴을 물려 응급실에 내원하였다. 다음 중 옳은 것은?가. 심한 경우 amoxicillin/clavulanate 등의 항생제를 투여할 수 있다.나. 개를 관찰하여 10일정도 지나도 특별한 증상이",
+  "E": "개에게 물린 상처가 심하거나 얼굴·손을 물렸으면 amoxicillin/clavulanate 등 항생제를 줄 수 있다(가). 문 개를 10일간 관찰해 이상이 없으면 광견병이 아니므로 추가 예방 치료가 필요 없다(나). 광견병이 의심되면 수동면역으로 사람 광견병 면역글로불린(HRIG)을, ",
+  "cand": [
+   [
+    16.06,
+    "kimdm-viral#공수병(광견병)"
+   ],
+   [
+    9.7,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    8.75,
+    "lim-vaccine-2#능동·수동 면역"
+   ],
+   [
+    5.79,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ]
+  ]
+ },
+ "26-68": {
+  "g": "바이러스 감염증",
+  "q": "70세 할머니가 왼쪽 가슴 통증으로 응급실을 방문하였다. 왼쪽 등부위에 검붉은색의 반점이 있었지만 검사상 특별한 이상 소견이 없어 퇴원하였다. 그 후에도 통증으로 인해 잠을 잘 수 없다고 하였다. 다시 병원을 방문하",
+  "E": "고령자의 한쪽 가슴 통증 뒤 피부절을 따라 생긴 반점이 딱지로 변하는 경과는 대상포진이다. 26 학습부는 같은 지문의 18·21년 문항을 항바이러스제(acyclovir·famciclovir 등) 치료로 답을 고쳐 적었다. 스테로이드는 통증 완화용 보조 치료일 뿐이고, 항균제·수액은 맞지",
+  "cand": [
+   [
+    36.51,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    6.81,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    6.6,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    4.56,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "25-70": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 rabies를 일으키지 않는 동물은?",
+  "E": "광견병은 포유류의 질환으로 개, 고양이, 너구리, 여우, 박쥐 등이 전파한다. 도마뱀은 파충류라 광견병을 일으키지 않는다.",
+  "cand": [
+   [
+    25.75,
+    "kimdm-viral#공수병(광견병)"
+   ],
+   [
+    6.76,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    4.64,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.2,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ]
+  ]
+ },
+ "25-71": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 CMV(거대세포바이러스) 감염증에 대한 설명으로 옳은 것은?",
+  "E": "조직에서 핵내 봉입체인 owl's eye 소견이 보이면 CMV 질환(조직 침범)을 뜻한다. 분리는 혈액보다 소변에서 잘 되고, 스테로이드·cyclosporin 같은 면역억제제는 CMV 증식을 부추긴다. IgM 항체는 위양성·위음성이 있어 확진에 쓰지 않는다.",
+  "cand": [
+   [
+    18.9,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    7.91,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    6.28,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    5.3,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ]
+  ]
+ },
+ "23-33": {
+  "g": "바이러스 감염증",
+  "q": "52세 남자가 의식저하로 이웃의 신고를 통해 내원했다. 다음은 이 환자의 뇌 MRI 사진과 뇌척수액 검사결과이다. 이 환자에게 의심되는 질병은? WBC 22/mm3 (단핵구 67%) , protein 56mh/dL,",
+  "E": "의식 저하와 CSF 단핵구 우세 백혈구 증가·단백 증가·정상 포도당은 바이러스성 뇌염을 시사한다. MRI에서 양측 시상(thalamus)에 고신호가 보이면 일본뇌염을 의심한다(단순포진뇌염은 측두엽 침범).",
+  "cand": [
+   [
+    23.81,
+    "kimdm-antibiotic-use#일본뇌염"
+   ],
+   [
+    16.28,
+    "kimdm-viral#HSV 뇌염"
+   ],
+   [
+    9.97,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    8.32,
+    "kimdm-viral#대상포진"
+   ]
+  ]
+ },
+ "23-40": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 혈액으로 전파될 수 있는 병원체가 아닌 것은?",
+  "E": "VZV는 호흡기 비말·에어로졸과 수포 밀접 접촉, 주산기로 전파되며 혈액으로는 전파되지 않는다. HBV, CMV, HIV, EBV는 혈액으로 전파될 수 있다.",
+  "cand": [
+   [
+    33.52,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    15.03,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    5.55,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    4.72,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ]
+  ]
+ },
+ "23-42": {
+  "g": "바이러스 감염증",
+  "q": "환자가 열이 나서 내원하였지만, 치료제(ampicillin)를 연일 사용해도 증상이 호전되지 않았다. 오히려 환부에 Rash와 Elevation이 관측되었다. (외에 다른 설명이 있었지만, 기존 야마의 EBV 감염 ",
+  "E": "말초혈액 도말의 비정형 림프구(atypical lymphocyte)와, 발열 환자에게 ampicillin을 썼을 때 생긴 발진은 EBV에 의한 전염단핵구증의 특징이다.",
+  "cand": [
+   [
+    15.39,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    5.93,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    5.13,
+    "kimgh-peds-3#볼거리·EBV"
+   ],
+   [
+    3.95,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ]
+  ]
+ },
+ "22-02": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 공수병에 관한 설명으로 알맞은 것은?",
+  "E": "광견병 의심 동물(개)은 10일 안에 증상을 보이고 죽으므로, 10일 동안 살아 있으면 광견병이 아니다. 국내에서는 DMZ 인근 지역에서 의심하며, 잠복기는 평균 1~2개월이고, 대뇌 증상 뒤 뇌간 증상·공수병 증상이 나타난다. 증상이 나타난 뒤에는 HRIG·백신으로 치료할 수 없어 노",
+  "cand": [
+   [
+    26.25,
+    "kimdm-viral#공수병(광견병)"
+   ],
+   [
+    4.64,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.45,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    3.04,
+    "kimdm-viral#대상포진"
+   ]
+  ]
+ },
+ "22-03": {
+  "g": "바이러스 감염증",
+  "q": "이들 중 특성이 하나 다른 것은?",
+  "E": "단순포진바이러스, 대상포진(VZV), 거대세포바이러스(CMV), EB 바이러스는 모두 헤르페스바이러스과다. A형 간염 바이러스는 피코르나바이러스과(RNA)로 성격이 다르다.",
+  "cand": [
+   [
+    21.57,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    19.45,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    5.87,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    3.94,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "22-04": {
+  "g": "바이러스 감염증",
+  "q": "이 환자의 감염병의 원인은?",
+  "E": "입술 주위의 군집 수포는 구순포진(herpes labialis)이며, 원인은 단순포진바이러스(주로 HSV-1)의 재활성화다.",
+  "cand": [
+   [
+    15.79,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    9.23,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.6,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    3.45,
+    "lim-vaccine-3#CD8+ T세포 활성화"
+   ]
+  ]
+ },
+ "22-12": {
+  "g": "바이러스 감염증",
+  "q": "35세 환자가 고열, 의식 혼탁과 행동이상을 주소로 내원하였다. 뇌척수액 검사소견상 wbc 50, 포도당 60, 압력 180, 단백질 80, 혈청포도당 110이었다. 환자의 MRI 소견은 다음과 같다. 질환 중 옳은",
+  "E": "고열·의식 혼탁·행동 이상과 CSF 백혈구·단백 증가(포도당 정상), MRI에서 측두엽 고신호는 단순포진뇌염(바이러스 뇌염 중 가장 흔함)의 소견이다. 일본뇌염은 시상을 침범한다.",
+  "cand": [
+   [
+    25.25,
+    "kimdm-viral#HSV 뇌염"
+   ],
+   [
+    20.91,
+    "kimdm-antibiotic-use#일본뇌염"
+   ],
+   [
+    8.32,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    8.24,
+    "kimdm-viral#헤르페스 바이러스"
+   ]
+  ]
+ },
+ "26-62": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 중 세포 내 감염 병원체가 아닌 것은?",
+  "E": "세포 내 감염 병원체는 Listeria(그람양성간균), Salmonella·Legionella·Brucella(그람음성간균), Mycobacterium(항산균)이다. Streptococcus는 세포 밖 병원체다. 세포 내 병원체에는 세포 안으로 잘 들어가는 항생제를 골라야 한다.",
+  "cand": [
+   [
+    24.45,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    4.53,
+    "jang-culture-2#그람염색 모양"
+   ],
+   [
+    4.32,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    2.49,
+    "kimdm-autumn-fever#예방"
+   ]
+  ]
+ },
+ "26-66": {
+  "g": "적절한 항생제 사용",
+  "q": "다음은 항균제에 대한 설명이다. 다음 중 옳은 것을 모두 고르시오.가. 아미노글리코사이드는 농도 의존형 항생제이다.나. penicillin에 내성은 베타락탐 분해효소 때문이다.다. beta lactam 항균제는 th",
+  "E": "아미노글리코사이드는 농도 의존형 항생제다(가). 페니실린 내성의 주된 기전은 세균의 β-lactamase가 β-lactam 고리를 깨는 것이다(나). β-lactam 항균제는 치료지수(therapeutic index)가 넓어 안전하다(다). 페니실린은 시간 의존형이라 농도를 높여도 살균",
+  "cand": [
+   [
+    28.95,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    4.49,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    4.31,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    3.58,
+    "jang-ast-mech#내성 기전"
+   ]
+  ]
+ },
+ "26-67": {
+  "g": "가을철 열성질환",
+  "q": "33세 남자가 내원 2주 전 농촌 봉사활동 다녀온 후 내원 4일 전부터 두통, 발열, 근육통, 기침이 발생하여 내원하였다. 환자는 봉사활동 중 하지에 약간의 상처가 있는 상태에서 모내기를 도왔다고 한다. 심한 장단지",
+  "E": "상처가 있는 다리로 논일(모내기)을 한 뒤 발열·두통·근육통, 심한 장딴지 압통, 폐 침범, 경도의 간수치 상승은 렙토스피라증이다. 사람은 우연 숙주로 사람 간 전파는 매우 드물고(가), 쥐 등 설치류의 소변으로 오염된 물이 상처로 들어가 감염되며(나), 혈청검사(MAT 등)로 진단한다",
+  "cand": [
+   [
+    36.35,
+    "kimdm-autumn-fever#렙토스피라증"
+   ],
+   [
+    10.39,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    6.09,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    4.92,
+    "kimdm-autumn-fever#기타 리케차·Q열"
+   ]
+  ]
+ },
+ "25-67": {
+  "g": "적절한 항생제 사용",
+  "q": "35세 남자 환자가 6일 전부터 발생한 39도의 고열과 두통을 주소로 내원하였다. 혈액배양검사에서 S. Typhi가 동정되었다. 동정된 균의 항생제 감수성 결과는 다음과 같다. 다음 중 가장 적절한 항생제는?Cefa",
+  "E": "S. Typhi는 단핵구 안에 사는 세포 내 병원체라 세포 안으로 잘 들어가는 3세대 세팔로스포린, 퀴놀론, 마크로라이드 등을 쓴다. 퀴놀론에 내성(R)이므로 ceftriaxone이 맞다. Cefazolin(1세대)·cefuroxime(2세대) 세팔로스포린과 아미노글리코사이드는 감수성이",
+  "cand": [
+   [
+    14.57,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    7.19,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    5.28,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    5.09,
+    "yoon-intro-diarrhea#장티푸스(S. Typhi)"
+   ]
+  ]
+ },
+ "25-68": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 중 cefotaxime 항생제 투여에 있어서 중요한 parameter는?",
+  "E": "Cefotaxime 같은 β-lactam은 시간 의존형 항생제라 MIC 이상으로 유지되는 시간(T>MIC)이 효과를 결정한다. Cmax/MIC·AUC/MIC는 아미노글리코사이드·퀴놀론 같은 농도 의존형의 지표다.",
+  "cand": [
+   [
+    27.62,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    5.73,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    4.31,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    3.52,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ]
+  ]
+ },
+ "25-72": {
+  "g": "바이러스 감염증",
+  "q": "다음 중 혈액을 통해서 전염이 가능한 병원체가 아닌 것은?",
+  "E": "VZV는 호흡기 비말·에어로졸과 수포 접촉으로 전파되고 혈액으로는 전파되지 않는다. CMV와 EBV는 수혈로 전파될 수 있고, HBV·HIV는 대표적인 혈액 매개 바이러스다.",
+  "cand": [
+   [
+    33.78,
+    "kimdm-viral#혈액 매개 전파"
+   ],
+   [
+    13.73,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    7.07,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    5.75,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "25-73": {
+  "g": "바이러스 감염증",
+  "q": "63세 남자가 고열, 진행하는 의식 저하와 경련으로 내원하였다. MRI T2WI에서 양측 thalamus에 고신호가 보였다. 뇌척수액 검사는 WBC 70/mm³, 단백 70 mg/dL, 포도당 50 mg/dL이었다.",
+  "E": "양측 시상의 고신호는 일본뇌염을 시사한다(단순포진뇌염은 측두엽). 일본뇌염 확진에 가장 민감하고 비침습적인 표준 검사는 CSF의 JEV 특이 IgM 항체 검출이다. 단순포진뇌염이었다면 CSF HSV DNA PCR이 표준이다.",
+  "cand": [
+   [
+    32.94,
+    "kimdm-antibiotic-use#일본뇌염"
+   ],
+   [
+    23.03,
+    "kimdm-viral#HSV 뇌염"
+   ],
+   [
+    8.68,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    5.19,
+    "kimgh-peds-1#신생아 HSV 수막뇌염"
+   ]
+  ]
+ },
+ "25-75": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 항생제 중 소아에게 장기간 쓰면 연골 손상을 일으킬 수 있는 것은?",
+  "E": "퀴놀론(ciprofloxacin 등)은 소아에게 오래 쓰면 연골 손상을 일으킬 수 있다. Tetracycline 계열(doxycycline)은 8세 미만에서 뼈·치아 착색을 일으킨다.",
+  "cand": [
+   [
+    11.05,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    4.83,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    2.36,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    2.3,
+    "kimdm-autumn-fever#쯔쯔가무시병"
+   ]
+  ]
+ },
+ "25-76": {
+  "g": "적절한 항생제 사용",
+  "q": "55세 여자가 골수이식으로 상대정맥 카테터를 유치하던 중 고열이 생겨 시행한 혈액배양에서 S. aureus가 동정되었다. 고열과 심한 두통이 있고 신체검사에서 neck stiffness가 있었다. 항생제 감수성 결과",
+  "E": "oxacillin 감수성 S. aureus(MSSA)에는 penicillinase 저항 페니실린(oxacillin·nafcillin)이 첫 선택이다. 목 경직과 두통으로 수막염이 동반된 것으로 보이므로 BBB를 통과하지 못하는 cefazolin은 맞지 않고, vancomycin은 MSS",
+  "cand": [
+   [
+    12.36,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    8.5,
+    "yoon-staph-strep-sti#항생제 선택"
+   ],
+   [
+    5.64,
+    "seo-antibiotics#S. aureus 프로토콜"
+   ],
+   [
+    4.38,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ]
+  ]
+ },
+ "23-35": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 항생제 중 소아에게 장기간 사용시 연골 손상을 일으킬 수 있는 항생제는?",
+  "E": "퀴놀론(ciprofloxacin, ofloxacin)은 소아에게 장기간 쓰면 연골 손상을 일으킬 수 있다.",
+  "cand": [
+   [
+    12.45,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    4.83,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    2.44,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ],
+   [
+    2.44,
+    "kimgh-peds-3#격리 기간"
+   ]
+  ]
+ },
+ "23-37": {
+  "g": "적절한 항생제 사용",
+  "q": "다음중 신기능 장애시 용량조절이 필요한 항생제가 아닌 것은?",
+  "E": "Ceftriaxone은 간(담즙)으로도 배설되어 신기능 장애 때 용량 조절이 필요 없다(nafcillin, erythromycin, doxycycline, clindamycin, metronidazole 등도 같음). Tobramycin 같은 아미노글리코사이드, cefazolin, va",
+  "cand": [
+   [
+    36.78,
+    "kimdm-antibiotic-use#신기능 용량 조절"
+   ],
+   [
+    8.91,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    7.24,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    5.1,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ]
+  ]
+ },
+ "23-41": {
+  "g": "바이러스 감염증",
+  "q": "다음 그림의 상황에서 적절한 치료제는?",
+  "E": "사진은 단순포진바이러스 재발 감염 가운데 가장 흔한 구순포진이며, 치료제는 acyclovir다.",
+  "cand": [
+   [
+    11.71,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    6.96,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    4.02,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    3.02,
+    "seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+   ]
+  ]
+ },
+ "22-09": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 그림과 관련 있는 항생제는?",
+  "E": "그래프는 농도를 올려도 살균 속도가 늘지 않고 노출 시간에 따라 효과가 정해지는 시간 의존형 항생제의 특징을 보인다. 시간 의존형은 β-lactam(ceftriaxone 등), vancomycin, clindamycin이고, ciprofloxacin·gentamicin은 농도 의존형이다",
+  "cand": [
+   [
+    20.8,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    10.31,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    5.51,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    2.41,
+    "kimdy-pneumonia#입원 치료"
+   ]
+  ]
+ },
+ "21-73": {
+  "g": "가을철 열성질환",
+  "q": "73세 농부 내원, 10일전 다리에 상처있는 상태에서 논일 후 발열과 오한/금일은 객혈. 장단지부위에 압종이 심하고 환자의 눈은 충혈(그림), 이 환자를 진단하기 위한 가장 적절한 진단법은?",
+  "E": "다리에 상처가 있는 상태로 논일을 한 뒤 발열·오한, 객혈, 장딴지 압통, 결막 충혈을 보이면 렙토스피라증이다. 진단의 표준(golden) 혈청검사는 현미경 응집검사(MAT)다.",
+  "cand": [
+   [
+    40.57,
+    "kimdm-autumn-fever#렙토스피라증"
+   ],
+   [
+    4.55,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    3.51,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    3.15,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "21-74": {
+  "g": "적절한 항생제 사용",
+  "q": "다음 항생제중 Cmax가 치료에 중요한 항생제는?",
+  "E": "농도 의존형 항생제(아미노글리코사이드·퀴놀론)는 최고 혈중농도(Cmax)/MIC가 높을수록 살균이 빨라진다. Gentamicin이 해당하고, penicillin·ceftriaxone·vancomycin·clindamycin은 시간 의존형이다.",
+  "cand": [
+   [
+    29.85,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    6.33,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    5.51,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    4.05,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ]
+  ]
+ },
+ "21-78": {
+  "g": "바이러스 감염증",
+  "q": "70세 할머니가 왼쪽 가슴통증으로 응급실을 방문하였다. 왼쪽 등 부위에 검 붉은색 반점이 있었지만 검사 상 특별한 이상소견이 없어 퇴원하였다. 그 후에도 통증으로 인해 잠을 잘 수 없었다. 다시 병원을 방문하였을 때",
+  "E": "고령자의 한쪽 가슴 통증과 피부절을 따라 생긴 반점·딱지는 대상포진이다. 치료는 항바이러스제(acyclovir, valacyclovir, famciclovir)다. 스테로이드는 통증 완화용 보조 치료이고, ribavirin·oseltamivir·ganciclovir는 대상포진 치료제가 ",
+  "cand": [
+   [
+    37.68,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    6.81,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.52,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ],
+   [
+    3.07,
+    "kimdy-pneumonia#스테로이드·예방"
+   ]
+  ]
+ },
+ "23-34": {
+  "g": "바이러스 감염증",
+  "q": "56세 남자가 의식이 혼미했다가 명료해지는 증상을 보이며 내원 하였다. 혼미해지는 주기가 점점 짧아지고, 침을 삼키지 못해 입안이 거품으로 가득 차 있었다. 환자는 5달 전 아마존 여행을 갔다가 박쥐에게 물렸었다. ",
+  "E": "박쥐에 물린 뒤 의식 변동과 삼킴 곤란(공수 증상)은 광견병이다. 신경세포 체부 안의 호산성 봉입체인 Negri body를 뇌 조직에서 확인하면 광견병으로 확진한다.",
+  "cand": [
+   [
+    20.84,
+    "kimdm-viral#공수병(광견병)"
+   ],
+   [
+    9.29,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.04,
+    "kimdm-viral#대상포진"
+   ],
+   [
+    2.4,
+    "jang-myco-fungal-virus#호흡기 바이러스"
+   ]
+  ]
+ },
+ "21-89": {
+  "g": "바이러스 감염증",
+  "q": "Infectious mononucleosis를 일으키는 원인 병원체를 2가지 써라.",
+  "E": "전염단핵구증의 대표 원인은 EBV이고, CMV도 heterophile 항체 음성인 단핵구증 양상(CMV mononucleosis)을 일으킨다.",
+  "cand": [
+   [
+    18.63,
+    "kimdm-viral#헤르페스 바이러스"
+   ],
+   [
+    3.5,
+    "kimgh-peds-3#볼거리·EBV"
+   ],
+   [
+    3.41,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    3.08,
+    "kimdm-viral#혈액 매개 전파"
+   ]
+  ]
+ },
+ "20-71": {
+  "g": "가을철 열성질환",
+  "q": "73세 농부로 내원 10일 전 다리에 상처가 있는 상태에서 논일하고 난 후 발열과 오한이 난 후, 금일 객혈이 발생하여 내원하였다. 신체검사상 장딴지 부위에 압통이 심하였다. 이 환자의 눈이 충혈되어 있었다. 이 환",
+  "E": "상처 난 다리로 논일을 한 뒤 발열·오한, 객혈, 장딴지 압통, 결막 충혈을 보이면 렙토스피라증이다. 진단의 표준(golden) 혈청검사는 현미경 응집검사(MAT)다.",
+  "cand": [
+   [
+    41.86,
+    "kimdm-autumn-fever#렙토스피라증"
+   ],
+   [
+    4.55,
+    "kimdm-autumn-fever#신증후군출혈열"
+   ],
+   [
+    4.11,
+    "jang-serology#유행성 출혈열 삼중항체검사"
+   ],
+   [
+    2.6,
+    "jang-myco-fungal-virus#바이러스 진단법 비교"
+   ]
+  ]
+ },
+ "20-85": {
+  "g": "적절한 항생제 사용",
+  "q": "다음은 항균제에 대한 설명이다. 다음 중 옳지 않은 것은?",
+  "E": "페니실린은 시간 의존형 항생제라 농도를 높여도 살균 속도가 빨라지지 않는다(틀린 설명). 아미노글리코사이드는 농도 의존형이고, 페니실린 내성은 주로 β-lactamase 때문이며, β-lactam은 치료지수가 넓고, 세팔로스포린도 시간 의존형이다.",
+  "cand": [
+   [
+    29.28,
+    "kimdm-antibiotic-use#PK/PD"
+   ],
+   [
+    4.31,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    3.16,
+    "jang-ast-mech#대표 항균제(class) 결과"
+   ],
+   [
+    2.78,
+    "jang-ast-mech#내성 기전"
+   ]
+  ]
+ },
+ "22-65": {
+  "g": "적절한 항생제 사용",
+  "q": "병원체가 GI tract내에 존재하여, 이를 치료하기 위해 경구로 투여해야하는 경구로 투여 시 bioavailability 가 매우 낮아 경구로만 투여해야하는 항생제는?(모두 소문자로 쓸 것)",
+  "E": "Aminoglycoside와 vancomycin은 경구 생체이용률이 매우 낮아 경구로 주면 흡수되지 않고 장관 안에서만 작용한다. 그래서 장관 안의 병원체(예: C. difficile 장염의 경구 vancomycin)를 치료할 때 경구로 쓴다.",
+  "cand": [
+   [
+    23.93,
+    "kimdm-antibiotic-use#경구 투여가 필요한 경우"
+   ],
+   [
+    14.08,
+    "kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+   ],
+   [
+    7.17,
+    "kimdm-antibiotic-use#특징적 부작용"
+   ],
+   [
+    4.8,
+    "yoon-intro-diarrhea#C. difficile 감염"
+   ]
+  ]
+ },
+ "26-71": {
+  "g": "말라리아",
+  "q": "다음은 2023년 1월부터 6월까지 군인 병사 중 말라리아 발생 현황이다. 이러한 분포와 연관된 삼일열 원충의 stage는?병장: 12명상병: 10명일병: 1명이병: 0명",
+  "E": "국내 삼일열 말라리아가 일병·이병보다 상병·병장에서 훨씬 많은 것은, 그해 모기에 물려 바로 발병하는 경우 외에 전년도에 감염된 뒤 간 안에 잠복해 있다가 다음 해에 발병하는 경우가 있기 때문이다. 그림에서 간세포 안에 잠복하는 휴면형(hypnozoite)이 ②다.",
+  "cand": [
+   [
+    14.22,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    8.87,
+    "kimmj-malaria#사일열(P. malariae)"
+   ],
+   [
+    7.89,
+    "kimmj-malaria#생활사"
+   ],
+   [
+    6.62,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "26-72": {
+  "g": "말라리아",
+  "q": "한국의 삼일일 말라리아에서 재발(relapse)을 막기 위해 사용하는 약제는?",
+  "E": "삼일열 말라리아(P. vivax)는 간세포 안에 휴면형(hypnozoite)으로 잠복했다가 다시 활성화되어 재발한다. Chloroquine은 혈액 단계 원충을 없애 급성기를 치료하고, 간 휴면형을 없애 재발을 막는 약은 primaquine이다.",
+  "cand": [
+   [
+    25.57,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    9.83,
+    "kimmj-malaria#생활사"
+   ],
+   [
+    8.13,
+    "kimmj-malaria#여행자 예방"
+   ],
+   [
+    6.62,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "25-01": {
+  "g": "말라리아",
+  "q": "얼룩날개모기가 사람을 흡혈할 때 모기의 침샘에 있던 열원충(Plasmodium species)의 포자소체(sporozoite)들이 인체 내로 들어오게 된다. 이런 포자소체(sporozoite)들이 제일 먼저 감염시키",
+  "E": "모기가 흡혈할 때 들어온 포자소체(sporozoite)는 먼저 간으로 가서 간세포(hepatocyte)를 감염시킨다. 간세포 안에서 증상 없이 분열한 뒤 분열소체(merozoite)로 혈중에 나와 적혈구를 감염시키면서 증상이 나타난다.",
+  "cand": [
+   [
+    27.56,
+    "kimmj-malaria#생활사"
+   ],
+   [
+    4.42,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    1.67,
+    "lim-vaccine-3#CD8+ T세포 활성화"
+   ],
+   [
+    1.65,
+    "kimgh-peds-vaccine#무비증·겸상적혈구병"
+   ]
+  ]
+ },
+ "25-02": {
+  "g": "말라리아",
+  "q": "아래의 표는 이스라엘에서 해외여행 후 발병한 말라리아 환자의 발병시기와 예방적 약제를 복용하였는지 보여주는 표이다. 여행 2개월 이후 발병한 사람들을 보면 열대열 말라리아 환자는 없으나 삼일열 및 난형열 말라리아 환",
+  "E": "삼일열·난형열 말라리아는 간세포 안 휴면형(hypnozoite)이 남아 있다가 수주~수개월 뒤 발병(재발)할 수 있어, 귀국 2개월 이후의 발병은 혈액 단계 예방약으로 막지 못한다. Mefloquine, chloroquine, atovaquone/proguanil은 혈액 단계에만 작용하",
+  "cand": [
+   [
+    31.04,
+    "kimmj-malaria#여행자 예방"
+   ],
+   [
+    21.32,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    13.07,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    8.87,
+    "kimmj-malaria#사일열(P. malariae)"
+   ]
+  ]
+ },
+ "23-89": {
+  "g": "말라리아",
+  "q": "P. vivax와 P. ovale에 감염된 환자의 경우에는 RBC 안에 있는 원충을 치료하더라도, 일부 원충이 간세포 내에 남아있어서 추후 재발(relapse)을 일으키는 원인이 되기도 한다. 간에 잠복해 있는 원충",
+  "E": "P. vivax와 P. ovale는 간세포 안에 휴면형(hypnozoite)이 남아 재발을 일으킨다. 간 잠복 원충을 없애 재발을 막는 약제는 primaquine이다. Quinine, chloroquine, mefloquine, artesunate는 혈액 단계 원충을 치료한다.",
+  "cand": [
+   [
+    15.32,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    14.63,
+    "kimmj-malaria#생활사"
+   ],
+   [
+    9.23,
+    "kimmj-malaria#여행자 예방"
+   ],
+   [
+    6.17,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "23-90": {
+  "g": "말라리아",
+  "q": "52세 남자가 태국지역으로 출장을 갔다 돌아와서 5일전부터 발열과 오한을 주소로 내원하였다. 말라리아 양성을 보였다. 예방약으로 Atovaquone/proguanil을 복용하였다. 출장지역의 말라리아 발병 분포는 다",
+  "E": "Atovaquone/proguanil은 열대열 말라리아(P. falciparum, chloroquine 내성 지역 포함) 예방에 쓰는 약이다. 이 약을 복용했으므로 걸렸을 가능성이 가장 낮은 것은 열대열 말라리아다.",
+  "cand": [
+   [
+    29.41,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    13.34,
+    "kimmj-malaria#여행자 예방"
+   ],
+   [
+    4.19,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    3.35,
+    "kimmj-malaria#사일열(P. malariae)"
+   ]
+  ]
+ },
+ "22-14": {
+  "g": "말라리아",
+  "q": "다음 표는 미국에서 해외여행 이후 말라리아 발병에 대해 나타낸 표이다. 해외여행 2달 후 열대열말라리아 환자는 없었고 난황열, 사일열말라리아 환자는 있었다. 난황열말라리아 환자의 80%, 사일열말라리아 환자의 100",
+  "E": "여행 2개월 뒤 열대열 말라리아는 한 명도 없었으므로 열대열을 확실히 막는 넓은 범위의 예방약(atovaquone/proguanil)을 복용한 것이다. 이 약은 혈액 단계에만 작용해 간 휴면형이 있는 삼일열·난형열의 늦은 발병은 막지 못한다.",
+  "cand": [
+   [
+    25.68,
+    "kimmj-malaria#여행자 예방"
+   ],
+   [
+    20.99,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    14.22,
+    "kimmj-malaria#사일열(P. malariae)"
+   ],
+   [
+    11.87,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ]
+  ]
+ },
+ "21-82": {
+  "g": "말라리아",
+  "q": "10일 전 아프리카에 다녀온 남자가 고열을 호소하며 병원에 내원하였다. 이 환자는 10일 전, 7일 전, 4일 전, 1일 전에 발열 증세가 있었다고 한다. 다음 중 원인으로 추측되는 말라리아 종류는?",
+  "E": "72시간(3일)마다 열이 나므로 사일열 말라리아(P. malariae)다. 삼일열(P. vivax)·난형열(P. ovale)은 48시간마다 열이 나고, 열대열은 주기가 불규칙하다.",
+  "cand": [
+   [
+    26.84,
+    "kimmj-malaria#사일열(P. malariae)"
+   ],
+   [
+    19.9,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    14.85,
+    "kimmj-malaria#한국 삼일열(P. vivax)"
+   ],
+   [
+    3.77,
+    "kimmj-malaria#생활사"
+   ]
+  ]
+ },
+ "26-73": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "아래 포스터에서 제시된 음식을 먹었을 때 걸릴 수 있는 기생충은?",
+  "E": "포스터는 '소독한 촌충(sanitized tapeworm)'을 먹어 살을 뺀다는 옛 다이어트 광고다. 이 광고의 촌충은 소고기를 통해 감염되는 무구조충(Taenia saginata)으로 알려져 있다. 강의에서는 사람이 감염되려면 생활사의 특정 단계(고기 속 낭미충)를 먹어야 하고, 성충",
+  "cand": [
+   [
+    46.96,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    8.94,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    8.58,
+    "kimmj-malaria#생활사"
+   ],
+   [
+    5.59,
+    "kimmj-parasite#회충·주혈흡충"
+   ]
+  ]
+ },
+ "26-74": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "다음 중 albendazole이나 praziquantel로 치료가 되지 않는 기생충을 고르시오.",
+  "E": "간질(Fasciola hepatica)은 국내 기생충 가운데 거의 유일하게 albendazole·praziquantel로 치료되지 않아 triclabendazole을 써야 한다. 회충·편충은 albendazole, 무구조충·폐흡충은 praziquantel로 치료한다.",
+  "cand": [
+   [
+    22.2,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    14.03,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    12.67,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    4.29,
+    "kimmj-parasite#요충(Enterobius)"
+   ]
+  ]
+ },
+ "26-75": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "32세 여자가 대변에서 아래와 같은 생명체가 확인되어 내원하였다. 감염원으로 의심되는 음식은?",
+  "E": "대변에서 나온 납작하고 긴 편절 모양 기생충은 조충이다. 무구조충(T. saginata)은 소고기 육회, 유구조충은 덜 익힌 돼지고기, 광절열두조충은 연어·송어 회로 감염된다. 간장게장은 폐흡충, 미나리·소 간은 간질과 관련된다.",
+  "cand": [
+   [
+    32.22,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    12.81,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    8.58,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    4.68,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "26-76": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "자가 감염이 가능하기 때문에 수 주 간격으로 반복적인 치료가 필요한 기생충은?",
+  "E": "요충은 충란이 짧은 시간에 감염형이 되어 선충이면서도 자가감염(autoinfection)이 된다. Albendazole은 충란·유충에는 효과가 떨어지므로 2~3주 간격으로 2~3회 반복 투여해 성충이 된 뒤 없애 자가감염 고리를 끊는다.",
+  "cand": [
+   [
+    22.83,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    10.13,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    7.92,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    3.51,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "25-03": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "23세 여자가 탄자니아에서 3년간 근무를 마치고 귀국하였다. 대변에서 아래와 같은 기생충이 발견되었다. 치료제는 무엇인가?",
+  "E": "대변에서 나온 납작하고 긴 기생충은 조충이며, 치료제는 praziquantel이다. Albendazole은 선충(회충 등), ivermectin은 분선충, triclabendazole은 간질에 쓴다.",
+  "cand": [
+   [
+    15.43,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    14.48,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    10.1,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    9.19,
+    "kimmj-parasite#촌충"
+   ]
+  ]
+ },
+ "25-04": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "52세 남자가 말초혈액 호산구증(eosinophilia)과 간농양(liver abscess)으로 내원하였다. ERCP(endoscopic retrograde cholangiopancreatography)에서 아래와 ",
+  "E": "말초혈액 호산구증과 간농양, ERCP에서 담관 안의 납작한 흡충은 간질(Fasciola hepatica)이다. 간질은 수생식물에 붙은 피낭유충(metacercaria)을 먹어 감염되며 대표 감염원은 미나리다.",
+  "cand": [
+   [
+    40.15,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    4.6,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    4.0,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    3.53,
+    "kimmj-parasite#촌충"
+   ]
+  ]
+ },
+ "25-05": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "자가 감염(autoinfection)이 가능하기 때문에 수 주 간격으로 반복적으로 치료가 필요한 기생충은?",
+  "E": "요충(Enterobius vermicularis)은 충란이 빨리 감염형이 되어 자가감염이 가능하다. Albendazole이 충란·유충에 효과가 적어 2~3주 간격으로 반복 투여해 자가감염 고리를 끊는다.",
+  "cand": [
+   [
+    31.16,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    11.54,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    6.95,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    5.55,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ]
+  ]
+ },
+ "25-06": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "50세 남자가 복통과 혈변으로 내원하였다. 폐섬유화증으로 장기간 스테로이드를 복용 중이다. 대장내시경 소견과 대변 검사 소견을 참조할 때 원인이 되는 기생충은?",
+  "E": "장기간 스테로이드를 복용한 면역저하 환자에서 복통·혈변과 함께 대장 점막·대변에서 유충이 보이면 분선충(Strongyloides stercoralis)이다. 분선충은 면역이 떨어지면 자가감염으로 충체 수가 급격히 늘어 과다감염(hyperinfection)을 일으킨다.",
+  "cand": [
+   [
+    42.86,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    7.67,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    6.87,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    4.54,
+    "kimmj-parasite#촌충"
+   ]
+  ]
+ },
+ "23-91": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "63세 남성의 말초혈액에서 호산구증이 나타나고 간농양이 생겨 내원하였다. ERCP와 동정된 성충을 고려할 때 예상되는 감염경로는 무엇인가?",
+  "E": "호산구증, 간농양, ERCP에서 담관 안의 납작한 흡충은 간질(Fasciola hepatica)이다. 물가에서 자라는 미나리를 익히지 않고 먹어 피낭유충이 들어오면 감염된다.",
+  "cand": [
+   [
+    36.94,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    6.32,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.33,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    2.34,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "23-92": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "3년동안 탄자니아에서 근무한 40세 여성이 대변에서 그림과 같은 기생충을 발견하여 가지고 내원하였다. 적절한 치료제를 고르시오.",
+  "E": "대변에서 나온 크고 둥글고 긴 선충은 회충(Ascaris lumbricoides)이며 치료제는 albendazole이다.",
+  "cand": [
+   [
+    14.83,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    6.51,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    5.57,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.29,
+    "kimmj-parasite#요충(Enterobius)"
+   ]
+  ]
+ },
+ "23-93": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "55세 남자가 내원 3주 전부터 시작된 설사를 주소로 내원하였다. 환자는 3개월 전 췌장암으로 진단되어 항암치료를 받았으며 복부 불편감과 설사가 점점 심해져서 병원에 내원하였다. 환자의 복부 CT(A)와 직장내시경 ",
+  "E": "항암치료로 면역이 떨어진 환자의 진행하는 설사와 영상·내시경 소견은 분선충(Strongyloides stercoralis) 과다감염이다. 정상 면역에서는 낮은 수준으로 유지되다가 면역저하 때 자가감염으로 충체 수가 급증한다. 치료는 ivermectin이다.",
+  "cand": [
+   [
+    26.67,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    8.66,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    5.05,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.42,
+    "kimmj-parasite#회충·주혈흡충"
+   ]
+  ]
+ },
+ "23-94": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "60대 남성의 대장 내시경 사진이다. 무슨 기생충인가?",
+  "E": "대장내시경에서 보이는 납작하고 편절이 있는 기생충은 장 조충이며, 편절이 가로보다 세로가 긴 모양은 Taenia(유구조충·무구조충)다. 보기 가운데 Taenia solium이 해당한다. 광절열두조충은 편절이 가로로 넓다.",
+  "cand": [
+   [
+    17.72,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.68,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    2.96,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    1.39,
+    "jang-culture-2#그람염색 모양"
+   ]
+  ]
+ },
+ "22-15": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "두통과 걸음걸이 이상으로 내원. brain CT와 흉부방사선 소견이 이러할 때 예상되는 기생충의 감염경로는?",
+  "E": "두통·보행 이상과 뇌 CT·흉부 사진의 석회화 결절은 낭미충증(cysticercosis)이다. 유구조충(Taenia solium)의 충란이 몸에 들어와 생기며, 강의 증례에서는 덜 익힌 돼지고기(유구조충 감염)와 관련된 것으로 설명했다.",
+  "cand": [
+   [
+    36.71,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    3.51,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ],
+   [
+    2.15,
+    "kimgh-peds-2#결핵 감염과 질병"
+   ],
+   [
+    1.86,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ]
+  ]
+ },
+ "22-16": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "45세 남자가 말초혈액 호산구증(eosinophilia)과 간농양(liver abscess)로 내원하였다. ERCP와 동정된 성충을 고려할 때 가장 적절한 치료제는 무엇인가?",
+  "E": "호산구증과 간농양, ERCP의 성충은 간질(Fasciola hepatica)이다. 간질은 albendazole·praziquantel로 치료되지 않아 triclabendazole을 쓴다.",
+  "cand": [
+   [
+    36.36,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    4.93,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    4.77,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    3.28,
+    "kimmj-parasite#회충·주혈흡충"
+   ]
+  ]
+ },
+ "22-17": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "40세 여성이 탄자니아에서 3년간 근무한 후 귀국하였다. 대변에서 아래와 같은 기생충이 발견되었다. 이 기생충은 무엇인가?",
+  "E": "대변에서 나온 크고 둥글고 긴 선충은 회충(Ascaris lumbricoides)이다. 기생충은 학명으로 묻는 경우가 많다.",
+  "cand": [
+   [
+    13.9,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    8.11,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    5.04,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    3.51,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "22-18": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "50대 남성이 복통과 혈변으로 내원하였다. 몇 개월째 폐 섬유화 치료를 위한 스테로이드를 복용 중이었다. 사진과 같은 기생충이 발견되었는데, 치료법은?",
+  "E": "장기간 스테로이드를 복용한 환자의 복통·혈변과 조직의 유충은 분선충 감염이며, 치료는 ivermectin이다.",
+  "cand": [
+   [
+    26.38,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    5.06,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.48,
+    "kimdy-pneumonia#스테로이드·예방"
+   ],
+   [
+    3.51,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "21-84": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "남성 말초혈액에서 호산구증이 보이며, 간농양이 관찰되고, MRCP, ERCP 검사결과와 성충사진을 고려했을 때 감염경로는?",
+  "E": "호산구증, 간농양, MRCP·ERCP에서 담관 안의 납작한 흡충은 간질(Fasciola hepatica)이다. 수생식물에 붙은 피낭유충을 먹어 감염되므로 미나리가 대표적인 감염원이다.",
+  "cand": [
+   [
+    38.02,
+    "kimmj-parasite#간질(Fasciola hepatica)"
+   ],
+   [
+    5.64,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.33,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    3.51,
+    "kimmj-malaria#열대열(P. falciparum)"
+   ]
+  ]
+ },
+ "21-85": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "40세 여성, 탄자니아에서 업무 수행 후 귀국. 대변에서 발견된 기생충을 들고 내원. 치료는?",
+  "E": "대변에서 나온 크고 둥글고 긴 선충은 회충이므로 albendazole로 치료한다.",
+  "cand": [
+   [
+    12.66,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    6.51,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    4.77,
+    "kimmj-parasite#촌충"
+   ],
+   [
+    4.29,
+    "kimmj-parasite#요충(Enterobius)"
+   ]
+  ]
+ },
+ "21-86": {
+  "g": "임상 양상에 따른 기생충 감염",
+  "q": "복통과 혈변으로 내원한 환자. 폐섬유화증으로 장기간 스테로이드 복용 중. 대장 내시경 소견과 대변검사소견을 참조할 때 원인이 되는 기생충은?",
+  "E": "장기 스테로이드 복용 중인 면역저하 환자에서 자가감염으로 과다감염(hyperinfection)을 일으켜 대변·객담에서 크기가 다양한 많은 유충과 성충이 보이는 것은 분선충(Strongyloides stercoralis)이다.",
+  "cand": [
+   [
+    35.95,
+    "kimmj-parasite#분선충(Strongyloides)"
+   ],
+   [
+    6.24,
+    "kimmj-parasite#요충(Enterobius)"
+   ],
+   [
+    4.79,
+    "kimmj-parasite#회충·주혈흡충"
+   ],
+   [
+    4.54,
+    "kimmj-parasite#촌충"
+   ]
+  ]
+ }
+}

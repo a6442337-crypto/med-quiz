@@ -1,0 +1,4606 @@
+감염학 – 장숙진 교수님 08번
+제1장 일반 세균배양 검사 (2026/05/14)
+검안사항)4p.교수님 말씀 추가 / 5p. 26pま 및 내용 수정 / 11p. 오타수정 / 12p. 오타수정, 내용수정 / 18p. 26pま추가 / 20p. 표수정, 교수님 강조점 수정 / 과거 야마 밀림 수정
+Ⅰ 세균 배양의 기초와 검체 채취 및 운송
+1. 감염병의 진단방법
+2. 세균 감염이 의심되어 세균 배양시 기본적으로 내야 할 order
+3. 배양검사 의뢰 시 order 입력
+4. 의사소통의 중요성
+5. 감염질환을 일으키는 병원균을 확진하는데 있어 가장 중요한 단계
+6. 원인균 진단에 실패하는 가장 흔한 원인
+7. 검체가 부적절히 채취되었을 때 그 결과
+8. 임상검체의 적절성 여부를 평가 시 고려사항
+9. 적절한 검체 채취 요령
+10. 검체 채취 방법
+11. Wound culture 검체 채취법
+12. 세균검사 위한 요 채취법
+13. 객담의 정도관리(질 판정)를 하는 이유
+14. 객담의 정도관리(질 판정)를 하는 방법
+15. 객담에서 결핵균을 배양하고자 할 때, 객담을 어떻게 채취하여 몇 번 검사실에 보내겠는가?
+16. 뇌척수액 검사를 위한 검사방법은?-Spinal tap technique
+17. 척수액의 세균배양 의뢰 시 검체 수송의 주의점
+18. 혈액 배양에서 높은 양성율을 얻기 위한 고려 조건
+19. Venipucture technique for blood culture : 혈액 배양을 위해 멸균된 바늘과 주사기를 이용한 정맥 천자
+20. 채취 혈액을 혈액 배양용 배지에 접종하는 방법
+21. 적절한 검체 운송방법
+22. 운반배지(=수송배지,transport medium) 종류, 사용목적
+Ⅰ 세균 배양의 기초와 검체 채취 및 운송
+1. 감염병의 진단방법
+pf)옛날엔 증상보고 세균을 유추했지만, 이제는 기술이 좋아졌다
+(1) Direct examination: microscopy
+- 특징 : culture 하지 않고 바로 채취해서 직접 보는 것,
+- 과정 : smear(도말표본 만들기) → stains(염색)을 해서 보거나 histopathology(조직병리검사실) 또는 immunofluorescence(조직진단검사실)에서 검체 검사해서 현미경으로 보는 것
+∘ smear : 도말 표본, 넓게 펴서 다시 바르는 것
+∘ staining의 종류 : Gram staining, AFB(Acid Fast Bacillus) staining
+pf) direct란 키워보지 않고 바로 염색하여 현미경, 육안으로 관찰한다는 의미
+immunofluorescence는 면역형광염색을 한것
+(2) Cultures pf) 미생물을 ‘키워서’ 관찰
+- 특징 : 가장 흔하게 사용하는 방법
+- 과정 : 병원균을 in vitro isolation & identification(동정) (시험관 내에서 균을 키우는 것)
+- 가장 흔한 방법
+pf) 배양과 gram stain, AFB culture과 AFB stain처럼 짝으로 많이 시행 (AF는 항산균)
+pf) 검사실에서 직접 키우는 것이기에 in vivo가 아니라 in vitro
+pf) 동정: 병원체가 어느 균이랑 제일 가까운 지 맞추는 과정 → 동정과정을 거치고 배양을 의뢰
+- 검체에서 병원균이라고 생각되는 것을 분리, 동정하는 것
+∘ 영양분이 있는 배지에서 균을 키워 균의 특성, 항생제에 민감한지 등을 보는 것
+Direct examination과 cultures를 임상미생물검사실에서 많이 사용하고 있다.
+(3) antibody detection
+- 감염에 대한 반응으로 host에 면역반응으로 생긴 항체 검출
+- 특정균에 대한 현증(IgM) or 과거 감염 (IgG) 인지 구분 가능
+pf)Antigen을 시약으로 쓸 수도 있음
+(4) antigen detection
+- body liquid(혈청, 호흡기 검체) 등에서 감염균이 특이하게 가진 항원을 직접 검출
+- pf) 특이항원을 혈액이나 body fluid (nasopharyngeal swab, throat swab)으로 직접 항원 검출
+pf) 바이러스는 기본적으로 antigen, antibody만 검출해도 진단 할 수 있다.
+pf) 항원, 항체는 주로 혈액 검체로 하지만 호흡기계 검체(ex. Covid virus)로도 항원검사 할 수 있다.
+(5) molecular method (분자유전학적 검사)
+- 병원성 미생물의 검출과 동정을 위해 미생물의 DNA나 RNA(핵산)를 분자생물학적 방법으로 검사
+- 방법 : 주로 PCR 방법을 사용함
+- specific한 primer가 있는 경우 진단적 동정을 할 수 있음
+∘눈에 보일 수 있는 방법으로 시약 등을 구성 : 균의 모양을 관찰
+∘특정균의 Specific한 DNA나 RNA가 있는지 PCR로 증폭한 후 DNA probe를 제작하여 hybridization
+: 균의 존재 여부를 확인
+[문제] PCR은 5가진의 진단 방법 중 어떤 진단방법에 속하는가? molecular method
+26)이제부터 아래에 표가 나옵니다. 교수님 강의안의 내용을 정리한 표로, 아예 언급되지 않은 표는 회색글씨로 처리하겠습니다. 정리하는 느낌에선 표가 좋아보여 사용하겠습니다
+2. 세균 감염이 의심되어 세균 배양 시 기본적으로 내야 할 order
+Gram stain, 세균배양검사(culture), 항생제 감수성 검사 -> 이 세트로 검사하는 것이 기본
+1) 주요 원인균 파악 방법 중 임상미생물 검사실에서 주로 쓰는 방법
+Microscopic examination
+Culture
+검사 결과가
+나오는 시간
+빨리 나옴
+느리게 나옴 (균을 배양해 동정하는 방법)
+몇 시간
+보통 3~7일 (더 오래 걸림)
+기타
+Gram stain(일반 세균 의심), AFB stain(결핵 의심)
+검체에서 배양하여 분리된(자란)
+균종을 동정(identification)
+• microscopic examination : 결과가 신속하게 나오는 게 가장 큰 특징이며 효용성이 좋음
+- gram stain: 세균 유무, 모양(구균 또는 막대균), 그람 양성 또는 음성 등 대분류를 할 수 있음.
+- AFB stain: 결핵이 의심되는 경우 결핵균은 배양이 오래 걸리기 때문에 AFB stain을 하여 결핵균이 보이는지 확인하는 용도로 활용함
+• culture: 기본적으로 3일, 혈액병 5일, 결핵균 2주~6주, fungus 일주일 정도로 pathogen에 따라 자라 는 속도가 다양하고 길지만 비교적 정확한 결과를 내 줄 수 있다.
+⇒ stain과 culture는 서로 상보적인 관계
+: stain을 통해 빠른 확인을 할 수 있고, culture를 통해 그 균의 이름, 사용할 항생제를 알아낼 수 있고 필요시에는 serologic studies(필요하다면 혈청학적 검사)를 함.
+검체를 배양하여 분리된(자란) 균종을 identification(동정), susceptibility test(감수성 검사),
+serologic studies (혈청학적 검사)를 함.
+- 만약 그람염색한 검체에서 배양해서 자란 균과 같은 결과를 보인다 -> 이 균이 의미가 있음.
+[예시] Microscopic examination(stain)과 culture를 실행해서 S. aureus 동정하기 19Pま
+① stain을 통해 그람 양성임을 알게됨
+② culture를 통해 병원균을 알아냄
+③ ①,②의 결과과 동일함을 확인하면, 검체의 채취와 진단이 잘 됐다고 확인할 수 있다.
+3. 배양검사 의뢰 시 order 입력
+(1) 인적사항 기록 충실 – 환자 match가 중요
+- Chart No., 이름, 성별, 나이, 과, 병동
+- 요즘엔 바코드로 자동으로 사용-그러니 라벨링을 할 때 잘 할 것
+pf)전산화가 좋아진 만큼, 처음 작성할 때 정확하게 적는 것이 매우 중요
+(2) 검체 채취 부위 기록 철저 23Pま26Pま
+- blood, sputum, CSF 등을 잘 확인
+- 주의사항
+∘ multiple wound에서 특히 검체를 어디서 채취했는지 표시하는 것이 기본적, 중요함.
+pf) Rt. arm 인지 Lt. leg 인지 정확하게 check
+균이 pathogen인지, 오염인 건지 판단하기 위해서는 정확한 기록이 중요
+(3) 특별한 경우에는 배양 의도나 의심되는 균을 적어주는 것이 바람직
+pf) 비결핵 항산균이 의심되면 일반배양을 의뢰하면서 동시에 특별배양을 의뢰하면 배양 양성률 높임
+ex) 소금이 있어야 잘 자라는 균(비브리오)을 배양할 때는 배지에 소금을 넣어서 더 잘 자라도록 함.
+- 의심되는 균의 특성에 따라 배양조건을 맞춰주도록 요청할 수 있다.
+(4) AFB culture나 혐기성 배양(무산소성 배양), 진균 배양 시 check를 정확히
+- 세균에 따라 다른 배지, 다른 배양기간이 필요하기 때문에
+∘ 일반 세균, 진균, 혐기성 등 균마다 다른 배지를 씀
+pf) 예로, 결핵균의 경우 일반 잡균은 억제하고 결핵균이 자라게 하는 배지에 배양해야함. 일반배양 시켜버리면 잘못된 판단으로 치료시기가 늦어질 수 있음.
+비브리오 같은 경우도 배양 조건을 달리해야 검출 가능함.
+4. 의사소통의 중요성
+- 의사소통 : 질환 진단에 필수적
+- 검사실과 임상의의 의사소통 내용
+검사실
+임상의
+알아야 할 사항
+의심되는 질환명, 원인균명
+균의 병원적 특성(pathogenetic property)
+위 사항을
+알아야 하는 이유
+특별한 상황에 맞춰
+적절한 조치를 취할 수 있음
+ex) vibrio : salt가 첨가된 배지 사용
+검사 결과를 바르게 해석할 수 있음
+특수한 환경의 조성이 필요한 경우 미리 알고 있으면 혼선을 막을 수 있음
+pf) ‘낮은 온도에서 키워야한다, 무산소성환경에서 키워야한다’ 같은 특수한 환경
+Coagulase negative staphylococcus 는 대표적인 오염균이고, Stapylococcus aureus는 대표적은 병원균. 이런 병원적 특성을 알고 있는 것이 중요
+- 검체에서 균이 검출되거나, 특정 미생물에 대한 면역반응이 나타나는 것만으로는 그 균이 병의 원 인균이라고 항상 확정할 수가 없음
+한 번 열이 났을 때 채취했던 검체로 최대한 많은 것을 한 번에 하는 것이 좋음. 다 낫고 채취했을 때는 양성률이 떨어지기 때문에 초기 접근이 중요함
+-> contamination이 됐는지 확인, 이 균이 contamination이 잘 되는 균인지의 여부, 환자의 임상양상이나 방사선학적 소견, 과거 감염 여부 등을 종합적으로 보고 판단
+[예시] 한 가지 검사만으로 판단하면 안되고 다른 검사와 종합해서 판단해야 함
+- coagulase(-) S. aureus가 Cx(culture) 3번 중 1번 나왔을 경우 : normal flora의 가능성 큼
+- s. epidermidis가 Cx(culture) 3번 중 3번 모두 나오고 환자가 면역력이 있고 catheterization한 경우
+: 병원균일 가능성이 있음
+26)이때부터 질문을 시작하셨는데, 질문을 중요하게 여기시는 것 같아 질문하신 파트엔 질문표시를 달아놓았습니다.
+5. 감염질환을 일으키는 병원균을 확진하는데 있어 가장 중요한 단계 25ま25Pま26Pま
+(1) 검체를 적절히 채취하는 것 : 가장 중요한 단계 23Pま26질문
+- 정확한 위치에서, 정확한 시간에 맞춰 오염되지 않도록 채취
+- 검사 전 단계에서는 다양한 의료진들이 참여하기 때문에 간호사, 의사들의 교육이 중요함
+- 혈액 배양 양성률을 높이기 위해 배양하는 양을 높이자는 운동을 하기도 하고, 수업이나 실습에서도 강조하는 내용임
+(2) 빨리 운송하는 것 : 1번 다음으로 중요한 단계
+pf) 오래 놔두게 되면 오염된 잡균이 자라는 등 구성이 바뀌어버릴 수 있음
+- 병원균이 원래 병소에서의 상태로 잘 자라서 결과를 잘 얻을 수 있음
+6. 원인균 진단에 실패하는 가장 흔한 원인
+① 검체를 부적절히 채취 (가장 많은 경우)
+② 필요한 주의를 가하지 않은 채 부적절히 운반 (온도 조건이 지켜지지 않은 경우)
+7. 검체가 부적절히 채취되었을 때 그 결과
+① 병원균을 찾아내는 데 실패
+② 부적절하거나 misleading (잘못 인도하는) results가 나올 수 있다.
+pf)우수하게 자란 균을 주로 pathogen으로 보니, 잡균이 안나오도록 하는 것이 중요하다
+부정확하거나 오히려 해로운 치료가 초래됨
+- 정상 상재균이 없을 때 오히려 원인균이 더 증식하기 쉬운 환경이 된다.
+-> 정상 상재균이 있으면 영양분 등을 경쟁해야 하지만 잘못된 치료로 정상균을 죽이면 병원균에게 좋고 host에게 안 좋음.
+- 적절히 채취하지 않은 경우 양성률이 현저히 떨어지며, 이 결과는 환자에게 critical한 영향을 준다.
+- pf) 혈액배양의 경우 10ml x 2병을 1-2세트하여 총 40-60ml를 뽑아야하는데 대충 조금씩만 넣어버 리면 양성률이 현저히 떨어진다. 항상 이것을 생각하여 검체 채취를 해야 함
+- 검체의 부적절한 채취 후 배양으로 자란 정상 상재균이나 오염균에 대한 치료를 하게 되면 필요 없 는 치료를 한 것.
+- pf) 피부 소독이 잘 안되어 오염균이 자라 다른 균이 neglect됨
+8. 임상검체의 적절성 여부를 평가 시 고려사항
+① 검체의 gross appearance
+하부기도 감염이 의심되면 상부/하부기도 검체를 구별하는 스코어링 시스템도 있음
+- 하기도 검사 시, gross appearance를 보고 객담인지 침인지 판단, 하얗다면 침일 가능성
+누렇다면 감염된 객담일수도, 까맣다면 담배를 피우는 환자일지도
+기관지 aspiration
+객담
+침
+검체 순위
+ideally best
+relatively bad
+bad
+gross appearance
+mucoid, thick, yellowish
+white, clear
+객담이 하얀것과 누런 것을 구별하는 것처럼 육안 소견이 도움이 된다
+② Stained smear에서 관찰되는 세포들의 종류와 수 (세포 염색 후 관찰)
+- 백혈구가 나오는지, squamous epithelial cell이 나오는지 평가
+- 백혈구 관찰시 감염장소에서 채취된 것, 그 주위 점막같은 곳에서 관찰되는 세포가 보이면 오염된 것이 아닌가
+③ 분리된 서로 다른 종류의 균들에 대해 qualitative & quantitative estimate (정성적, 정략적 평가)
+병변부에서 잘 채취된 경우
+오염 가능성이 있는 경우
+estimate
+한 종류의 균만 predominant하게 나옴
+여러 종류의 균이 mixed하게 나옴
+여러종류인지, 한종류인지, 양은 또 어떤지 평가
+[검] : 슬라이드에 나온 위 내용을 아래와 같이 나눠서 이해하시면 편할 것 같습니다.
+교수님께서 설명하신 내용이고, 제가 좀 더 나눠서 구분해 봤습니다.
+- 항생제 감수성 검사를 해서 원하는 균(A)이 아닌 다른 균(B)을 동정하게 됨
+→ B를 죽이는 항생제 치료를 해버리게 됨 : 부정확한 치료를 하게됨
+- normal flora를 동정해 버릴 수 있음
+→ normal flora를 죽이는 항생제 치료를 해버리게 됨 : 해로운 치료를 하게됨
+9. 적절한 검체 채취 요령 02ま_20/ 여러 문제 포함되어 나옴!
+(1) 적절한 검체 채취 요령
+① 실제 감염 장소에서 채취 23Pま ex) sputum
+pf) 호흡기계 감염 시 nasopharyngeal swab, throat swab 등 적절한 site를 고르는 게 중요
+② 주변 조직, 기관, 분비물 등으로부터 오염된 것을 최소화하여 채취해야 함 20ま
+pf) virgina, urine, skin에서의 contaminiation을 최소화 해야 함
+③ 충분량 채취해야 하고, 검체량 많을수록 병원균 분리율 높아짐 20ま25ま26Pま
+ex) rectal swab보다 feces가 더 좋은 검체 : feces가 양이 더 많으니까26질문(무엇이 좋은 검체?)
+swab한 것보다 주사기로 흡인(aspiration)한 pus or serous exudate가 더 좋은 검체
+swab은 면봉으로 닦아내는 방법으로 뒤에 가서 더 자세하게 배웁니다.
+여기서는 다른 검체 채취 방법에 비해, 검체량을 많이 얻지 못한다 정도로 아시면 됩니다.
+26)다시 정리하자면, 좋은 검체의 핵심은 ‘1. 충분량을 2. 오염되지 않게 3. 감염이 발생한 그 장소’에서 검출하는 것입니다
+(2) 검체 채취 시기, 용기, 의뢰서 기록
+① 검체 채취 시기 고려
+- 항생제 투여 전 & 병의 시기에 따라 적절한 검체 채취
+pf) 항생제를 투여해 버리면 균이 안자라기 때문에 항생제 투여 전에 채취한다
+- 발생 시기에 따라 병원체의 위치가 달라짐
+ex) Typhoid fever의 검체 채취 시기에 따른 채취 방법 20ま
+발병 1주
+발병 2~3주
+blood culture
+urine & stool culture
+② 검체 채취 용기 : 새지 않고 완전히 닫히는 멸균 용기 pf)당연하죠?
+- SARS-CoV-2나 MERS 때 검체 채취한 튜브를 비닐에 넣고, 비닐을 상자에 넣는 3중 포장을 하는 룰이 생김. 운반하는 사람이 사고가 나는 경우에 병원체 누출을 방지하기 위함
+③ 의뢰서 기록
+- 검체표지(label)와 slip을 잘 쓸 것
+- 환자에게 맞는 label matching 이 중요
+- 기록 내용 : age, sex, chart No. 검체 채취 장소, 날짜, 진단명(의심균), 주치의名 등
+- 특이한 병원균 감염 시 균을 꼭 알아야 한다. 중요하면 전화로도 알려야 한다.
+10. 검체 채취 방법
+검체 채취 방법 비교
+Best 검체 채취 방법
+Worst 검체 채취 방법
+infected liquid 또는 tissue를 5~10ml 이상 채취
+dried out(마른) swab
+주사기로 흡인(aspiration) : 그 site에서 직접 받기
+-
+- swab 자체가 좋지 않은데 마르기까지 하면 균이 자라기 어려움
+: 면봉을 transport media에 적셔서 가지고 온 경우 (그나마 괜찮) > 그냥 말라버린 swab (최악)
+- 요즘은 돌기 있는 폴리에스터 재질의 swab을 사용하는데, 재질을 선택하는 것도 중요하다.
+pf) 마른 면봉으로 대충 swab하면 핵산 증폭도 안 되고 배양도 안 되므로 saline을 묻혀서 swab
+하는 sterile swab을 하거나 바로 infected liquid를 운송배지에 넣어 보내야함
+1) Swab
+swab가 검체 채취 방법으로 좋지 않지만 쓸 수밖에 없을 때
+(1) Sterile swab 26Pま
+- 방법 : 배양할 곳 표면이 건조한 경우에 swab를 먼저 nutrient broth or 보존제가 안 들어간 0.9% NaCl에
+적신 후 사용함
+pf) 보존제 : 세균 성장 억제 -> 세균 배양할 때는 좋지 않음.
+- swab의 재질 : Polyester or Calcium alginate wool로 된 것이 좋음
+※ Nasopharynx 비인두 검체
+면봉(편리)보단 비인두 흡인, 세척(더나음)으로 체취
+주로 바이러스 감염 진단: 배양을 위해서는 운반배지에 넣고 즉시 운송, 냉장보관
+Chlamydia trachomatis (polyester), C. pneumoniae 폐렴: 운반배지에 즉시 운송
+백일해(bordetella pertussis): 침상 옆 배지접종, 멸균 casamino 액체배지 즉시 운송
+PCR은 Dacron 면봉 이용 (alginate, aluminum 억제됨)
+디프테리아(Corynebacterium diphtheriae)
+Nasal swab : 주로 MRSA(Methicillin-resistent S. aureus) 보균자 검출 (polyester 면봉)
+(2) Throat swab 22ま
+- 목적 :　streptococcal infection이 의심될 때(Screening)
+- 방법
+∘ throat 안의 normal flora에 오염되지 않고 streptococcus를 채취해야 함
+: oropharynx의 다른 점막이나 혀에 닿지 않게 해야 함
+∘ throat의/ 입 안의 peritonsilar fossa에서 swab를 넣음
+∘ 혀 등에 닿지 않도록 함
+환자에게 입을 크게 열고 ‘아’ 소리를 내라고 함
+혀를 설압자로 부드럽게 누르고 면봉을 혀 뒤의 뒤쪽 인두(pharynx)쪽으로 넣음
+목젖 뒤의 점막과 tonsillar pillars(편도선 기둥) 사이를 부드럽게 쓸어주는 동작으로 면봉 채취함
+pf)교수님은 이러한 방법을 배우지 못해 실수했었다, 그래서 가르치는 것
+2) Sputum or lower respiratory specimens　(하기도 검체)
+폐렴의 원인균을 검출하기 위해
+- 방법
+∘검체 채취시, oropharyngeal secretion으로 오염화되는 것을 최소화해야 함
+: 객담 검출 직전에 칫솔질, 구강 물 헹굼 후 기침을 세게 하여 객담을 5~10ml 얻음
+pf)　최대한 깨끗하게 구강 내 상재균을 없애기 위함
+: 깊은 기침을 유도하여 하기도에서 나오도록 함
+: 기침이 어려운 경우 induced sputum(유도객담)-15% 식염수, 10% glycerin 비말 흡인 후 채취
+→ Mycobacteria, 진균, Pneumocystis jirovecii 의심될 때
+: 검체는 바로 운반, 지연 시 냉장보관 (냉장보관 금지인 것도 있음)
+cf) 가글액은 사용하면 안됨 : 항균제가 들어있음
+: 환자들은 객담의 개념에 대해 모르는 경우가 많으므로 환자에게 객담 배출법 잘 알려줘야함.
+: 객담 자체가 좋은 검체는 아니지만 받기 편리해서 흔히 의뢰됨.
+3) Translaryngeal(transtracheal) aspiration techniques: 경후두(기관 경유 흡인, 경기관 흡인) 채취법
+(A) 정면 (B) 측면 그림 : 14-gauge 바늘로 경피적으로 윤상 갑상막 (cricothyroid membrane)을 뚫음. 바늘을 통해 polyethylene catheter를 기관까지 넣음. 주사기를 catheter에 연결하고 내용물을 흡인함.
+오염 안되도록
+Invasive하지만, 필요하다면 결국 사용해야할 방법
+- 경피적으로 바늘을 넣어 기관까지 삽입한 다음에 하기도 검체를 채취한다. bronchoscopy를 하지 않고 채취할 수 있어서 활용한다. 의식이 없는 환자는 객담을 뱉을 수 없기 때문에 이런 환자에서 주로 사용한다.
+4) 요 王ま 25ま
+Clean-catch midstream urine sample 채취시 periurethral tissue와 perineum의 cleaning을 철저히 함
+② catch midstream urine 단계
+: 소변을 받을 때 중간에 나오는 중간뇨를 받음, 첫 소변은 나오면서 주위 피부에 묻어 오염될 수 있으므로 버림.
+- 검체 채취를 위해서 카테터 사용 : urethra의 Normal Flora가 안쪽으로 들어가 ascending infecteion을 일으킬 수 있음. -> 나쁜 방법 ま
+왼쪽 사진 : Mistream clean-catch urine collection 청결채취중간뇨
+: 음순을 손가락으로 벌려서 오염이 되지 않도록 하고 green soap로 적신 4*4 인치 거즈로 닦음.
+→ 그 후 소번줄기의 중간부분(중간뇨)를 무균상태의 소변 채취통에 모음
+pf) 소변의 첫부분은 오염되었을 수 있어 버림
+오른쪽 사진 : suprapubic urinary bladder aspiration 치골상부 방광천자
+: 치골결합(symphysis pubis)(빨간 표시) 바로 상부의 위치에서 바늘을 찔러 피부를 통해 방광으로 넣음
+: 주사기를 통해 소변을 채취. 무산소성(혐기성) 배양용 요검체 채취
+pf) 치골결합 상부에 bladder가 위치. 여기에 주사를 찔러야 함
+26)이후부턴 무산소성은 혐기성과 동일하다고 읽으셔도 무방합니다.
+suprapubic aspiration 사진 25ま
+- 폴리카테터를 삽입한 환자에서 소변 검체를 체취하는 사진
+사진처럼 clamp로 잠시 잠가두고 주사로 채취함
+pf)카테터에서 기존 소변을 받은 Bag에서 체취하는 것이 아닌, 카테터를 ‘혈관’처럼 생각(소독도 하고)
+5) endometrial sample
+vaginal secretion으로 오염되는 것을 피할것
+- 방법
+※ Endometiral culture technique
+[검] : 이해하시는 도움이 될만한 설명에 ‘가까운’ 사진을 첨부합니다. (오른쪽 사진)
+- endometrial culture technique
+강의안 사진
+∘ speculum을 통해서 catheter를 cervical os까지 삽입함.
+∘ 그리고 면봉(flexible)을 catheter를 통하여 자궁 내막에 넣음.
+∘ 이 방법은 면봉이 질벽이나 cervical os에 의해 오염되는 것을 막아줌
+pf)Cervix는 normal flora와 오염이 많다
+6) deep abscess 25ま
+- aspirating needles 또는 cannulas로 채취하지 않으면 misleading result 잘 나옴.
+∘ aspirating needle을 소독하고, syrings(주사기)로 채취하는 것이 가장 좋음 25ま
+초음파를 활용하여 찌르는 부위를 잘 확인하고 시행해야 함
+11. Wound culture 검체 채취법
+(1) 가장 바람직한 채취방법
+① 검체채취 : pustular, vesicular wounds와 abscesses로부터 loculated(고여있는) fluid, pus를 sterile needle, syring로 aspiration 하는 것
+② 소독 : wounds culture할 부위를 surgical soap와 70% ethyl alcohol로 먼저 decontamination(소독) 후 syringe aspirate 해서 채취함 (주변 피부오염을 피할 것)
+(2) swab 검체 syring aspirate를 하기 어려울 때 대체
+① 왼손 엄지, 검지로 wound margin 벌리기
+wound가 너무 작아서 벌려지지 않거나, closed abscess 시
+: scalpel blade(mes)로 작은 구멍을 만들어서 깊이 넣어 채취
+② 오른손으로 lesion 부위에 swab을 깊이 넣어 채취
+- 주변의 skin margin에 닿지 않도록 주의해야 함.
+pf)하지만 blade를 사용할 정도면 그냥 aspiration을 하는게 낫다
+12. 세균검사 위한 요 채취법 16ま_79/ 15ま_71/ 13ま_22/ 10ま_19/ 08ま_5/ 05ま_2, 재시 25,26Pま
+① clean-voided midstream specimen
+② 아침 첫 소변이 바람직함 : 균이 농축되어 있음
+③ catheterization은 바람직하지 않음 : 카테터를 통해 normal flora의 ascending infection이 발생 가능
+④ 혐기성(무산소성) 세균에 의한 감염이 의심스러울 때는 suprapubic aspiration을 할 수도 있음 (드물다. 특정 과에서 사용)
+⑤ 세균배양검사는 즉시 시행하며, 여의치 않을 때는 냉장보관
+냉장보관 하는 이유 : 요는 세균에게 있어 영양분이 많은 장소로 상온에서 이를 배지로 삼아 증식할 수 있기 때문에, 냉장보관하여 증식을 막아야 함 웬만하면 바로 하는 것이 좋다
+CSF는 냉장보관 하지 않는다.
+13. 객담의 정도관리(질 판정)를 하는 이유
+- 객담의 검체 채취가 부적절하여 saliva를 채취해서 오는 경우가 많음
+but, saliva는 하기도 감염과 번지수가 달라서 진단할 수 없음.
+환자가 saliva가 아닌 객담을 제대로 받도록 채취 방법을 교육하는 것이 필요
+∴ 검체의 질을 평가하여 그 객담 전체가 감염장소를 잘 대표해주는 검체(하기도 객담)인지
+여부를 확인하는 것이 필요함
+14. 객담의 정도관리(질 판정)를 하는 방법 25ま
+1) 좋은 객담 vs 나쁜 객담
+좋은 객담
+나쁜 객담
+gram stain
+관찰되는 세포
+PMNL/백혈구26Pま
+squamous epithelium26Pま
+하기도 감염시 관찰됨
+cf) 감염 장소의 백혈구
+- 구강(침)의 상피세포
+- 검체 채취 시, 상기도 오염이 된 경우
+기타
+바닥에 노란 mucus 관찰
+cf) 하기도에서 mucus 관찰
+백혈구가 많으면 염증 site에서 잘 채취했다는 증거!
+- 백혈구가 많이 보여야 하고 상피세포 (sqaumous cell)은 잘 안 보여야 한다.
+(상부기도에서 묻어나온 검체이기 때문에)
+구강에는 squamous epithelial cell, 하기도에는 columnar epithelial cell이 lining하고 있다.
+상기도 세포가 보인다면 오염된것!
+2) Composite Q score를 통해 객담의 질 판정 26질문
+squamous cells
+Cells per filed
+0
+1~9
+10~24
+>25
+report
+none
+few
+moderate
+many
+Q value
+0
+-1
+-2
+-3
+중성
+구
+0
+none
+0
+0
+-1
+-2
+-3
+1~9
+few
++1
++1
+0
+-1
+-2
+10~24
+moderate
++2
++2
++1
+0
+-1
+>25
+many
++3
++3
++2
++1
+0
+Composite Q score
+(1) 방법 순서
+① 객담을 direct smear하여 Gram 염색한 후 현미경(100배)으로 검경
+② squamous epithelial cells와 segmented neutrophil의 상대적인 수에 근거를 두어 평가함
+③ composite Q score 매기기 : neutrophil 점수와 squamous cell의 점수를 합산하기
+- 검체에 segmented neutrophil가 많음 : 좋은 객담→ filed 당 보이는 neutrophil 수에 따라 (+) 점수
+- 검체에 squamous cells(상기도)가 많음 : 나쁜 객담→ filed당 보이는 squamous cell 수에 따라 (-) 점수
+pf) WBC가 많고 squamous cell이 없는 3점이 최상, WBC가 없고 squamous cell만 있는 –3점이 최하
+pf) 0점 이하: inflammation이 없거나 Saliva로 오염된 것 / 1점 이상: 의미가 있어 culture 시도.
+[적용해보기] 검체를 관찰하여 Q score 구해보기
+23) 수업 시간에 직접 설명하신 내용은 아니지만 참고하면 좋을 것 같아 남겨둡니다.
+26) 따로 하진 않았으나, 정확한 이해를 위해 남겨놓겠습니다
+squamous cells
+Cells per filed
+0
+1~9
+10~24
+>25
+report
+none
+few
+moderate
+many
+Q value
+0
+-1
+-2
+-3
+중
+성
+구
+0
+none
+0
+0
+-1
+-2
+-3
+1~9
+few
++1
++1
+0
+-1
+-2
+10~24
+moderate
++2
++2
++1
+0
+-1
+>25
+many
++3
++3
++2
++1
+0
+Composite Q score
+검체 1.
+PMNL이 많이 보이고, squamous cell이 보이지 않음
+Q score 구하기 = +3점 + 0점 = +3점
+∘ PMNL이 25개/filed이상 : +3점
+∘ squamous cell이 0개/filed : 0점
+검체 2.
+squamous cell은 보이고, PMNL은 보이지 않음
+Q score 구하기= 0점 + -2점 = -2점
+∘ PMNL이 0개/filed : 0점
+∘ squamous cell이 10~24개 정도/filed : -2점
+[검체 관찰] Columnar epithelial cell, PMNL이 보이면 좋다.
+(2) Q score 값에 대한 해석과 조치
+Q score가 0 이하=‘의미가 없다‘
+Q score가 1 이상
+해석
+active inflammation이 없음 : neutrophil이 없어서
+salivary contamination된 것 : sqaumous cell이 있어서
+-
+조치
+검체를 버리고 repeat sputum specimens을 요구
+배양에 들어감
+객담 검체에서 면봉으로
+검체를 취한 후
+smear를 만들어서
+gram 염색 후 관찰
+- squamous cell이 관찰됨
+- 나쁜 객담으로 reject
+(-)
+- PMNL이 관찰됨
+- 좋은 객담이므로 배양함.
+(+3)
+- columnar cell이 관찰됨
+- 하기도에서 나온 좋은 객담
+위상차 현미경으로 관찰
+- columnar cell 관찰됨
+- 핵이 segmented된 PMNL 보임.
+- alveolar macrophage가 보임.
+15. 객담에서 결핵균을 배양하고자 할 때, 객담을 어떻게 채취하여 몇 번 검사실에
+보내겠는가? 07ま_1 25ま
+(1) 신환 vs 외래 환자 vs 결핵 진단받은 환자의 재진
+신환
+외래 환자
+결핵 진단 받은 환자의 재진
+검사 횟수
+3~5일간 연속
+객담이 항상 일정하지 않기 때문
+3번
+3일간 연속 X
+이미 진단 되었으므로 필요한 만큼만
+검사 시기
+아침 첫 객담을
+검사실로 보내
+즉시 검사함이 원칙25ま
+객담 검체 3개를
+냉장보관 후
+다 모인 후 검사해도 됨
+-
+(2) 주의사항
+- 실온에 오래 방치하면 구강 내 상재균이 증식하므로 좋지 않음 -> 즉시 이송 및 검사
+- 객담은 양치 후 깊은 기침을 하여 받음 23Pま
+26) 외래 환자의 경우에는 냉장고에 보관 후 제출-상재균 번식 억제 가능
+16. 뇌척수액 검사를 위한 검사방법은? : CSF 채취 26Pま
+(1) CSF 검사 방법 26Pま
+- 방법 : L3-L4 or L4-L5에서 나온 fluid를 3 serial tubes로 차례대로 받음
+- 결과 ま
+검사 항목 26질문
+1st Tube
+protein, glucose, cryptococcal antigen, bacterial antigen
+2nd Tube
+그람 염색, 세균 배양
+3rd Tube
+cell count, differential count 25Pま
+∘1st tube는 영향 잘 안 받는 chemistry, antigen 을 검사할 때 이용
+∘1st에서는 오염된 검체가 채취될 수 있음으로 2nd tube에서 세균 배양, 그람 염색
+∘skin의 blood가 함께 채취될 수 있기 때문에 skin인지 CSF의 blood인지 구분하기 위함
+- 1st , 2nd tube는 skin 찌르면서 피가 묻어나오기 쉬움.
+(2) 요추 천자 방법
+① 환자는 옆(lateral decubitus)으로 누워서 무릎을 구부려 허리를 아치 모양으로 만들어서 요추 사이의 간격을 넓힘
+② 환자는 멸균된 천으로 덮어주고 요추 부위를 소독함
+③ L3~L4/ L4~L5 사이의 공간을 멸균된 장갑을 낀 집게손가락으로 만져봄
+④ 천자 바늘을 조심스럽게 spinous process 사이로 찔러서
+intraspinous ligament를 지나 spinal canal로 넣음
+⑤ needle을 통해 spinal fluid가 빠져나옴
+17 척수액의 세균배양 의뢰 시 검체 수송의 주의점 ま 26Pま
+- 척수액 채취 즉시 검사실에 운반하여 접종해야 하며 검체를 냉장 보관하면 안됨 23Pま26Pま
+- 척수액을 냉장보관하면 안되는 이유
+∘척수액은 meningitidis가 의심될 때 검체로 사용되어 배양됨
+∘meningitidis의 원인균인 H. influenzae와 N. meningitidis는 운반 지연 또는 온도 변화에 쉽게 죽음
+→ 냉장보관 또는 상온보관 둘 다 좋지 않기 때문에 검사실로 빨리 운반해서 접종하는 게 가장 좋음
+질문) 운반이 지연되면 냉장보관해야 하는 것 : urine 배양
+– clean-catch midstream urine은 normal flora가 있는 urethra를 거쳐서 나옴
+-> urine은 병균 입장에서 영양분 많은 환경이라 균이 잘 증식하여 colonic count 변하는데
+count가 높으면 pathogen으로 생각할 수 있음
+-> 즉시 검사하거나 냉장보관해야 과도증식을 막을 수 있음.
+(옛날 야마라고 하시며 CSF와 urine 구분하라고 하셨음)
+26)위의 질문)부터 회색글씨 전부 언급은 없습니다만, 교수님이 고대야마를 자주 사용하셔서 남겨놓겠습니다.
+18. 혈액 배양에서 높은 양성율을 얻기 위한 고려 조건 03ま_주3 25Pま(항목 질문하심)
+① 배양횟수 : 3번 (최소 2번 이상)
+- 오염균인지 pathogen인지 감별하는데 사용함
+② 채혈시기 : 발열 직전 (환자가 ‘춥다’고 할 때)
+- 발열 직전이 혈액 내에 세균이 가장 많은 시기
+- 세균이 세포를 깨고 나올 때 열이 남 ex) 말라리아
+③ 채혈량/1회 : 검체량이 많을수록 검출률이 높음
+어른
+소아
+채혈량/1회
+20~30ml/ 최소 10ml
+1~5ml
+-
+- 혈중 세균수가 어른보다 많아 조금만 채혈해도 됨
+소아의 혈액량이 적기 때문에 많이 뽑기 조심스러움
+성인 : 20cc 뽑아서 aerobic, anaerobic 배지에 각각 10cc 씩 넣고, 5분 뒤에 다른 곳에서 채취하여 다시 시행함. 바로 항생제를 써야하는 응급 상황에서는 2군데의 부위에서 동시에 의뢰하기도 함. (국시에 출제되는 내용)
+소아 : 채혈량이 1%를 넘으면 안되기 때문에 kg당 몇 cc를 뽑을지 정해져 있어 비교적 적은 양을 가지고 의뢰한다.
+④ 배지
+- 혈액 : 배지 = 1 : 10
+- 혐기성(무산소성) & 호기성 액체배지 –쌍으로 각각, 다른 곳에서 채혈하여 3번을 보냄
+- 항응혈제 사용 : SPS (sodium polyanethol sulfonate)
+- 1:5~1:10 이라고 나와있는 내용은 교과서적인 얘기이고 요즘은 10cc를 정확히 채워넣기만 하면 됨.
+- 아래 내용은 교수님 설명과 관련은 없지만 이해를 위해 남겨두겠습니다.
+[검] ‘혈액 : 배지 = 1 : 10‘의 의미 이해하기
+교수님께서 예시로 들어주신 수치와 인터넷에서 참고한 내용을 바탕으로 정리했습니다.
+[수업]에서 언급한 1 : 10과 [인터넷에서 참고한 내용]의 1 : 9의 차이를 이해하면 됩니다.
+[수업]
+- 배지는 2가지 존재함 : ’혈액이 배양될 배지’와 ‘혈액을 배양하는 배지’
+- 혈액 : 배지 = 혈액 : 혈액을 배양하는 배지
+[출처 : 삼광의료재단 – 미생물 검사 – 혈액배양]
+- 혈액 배지와 혈액의 비율은 약 9:1을 유지하여 채혈하여 주십시오.
+ex) 45mL의 배지는 혈액 5mL을 주입하시면 됩니다.
+∘ 어떤 균이 나와도 잘 자랄 수 있게 2개를 set로 사용
+\
+⑤ 배양 기간 : 2주 (최소한 5일간)
+- 배양이 까다로운 세균이 의심되는 경우 연장배양을 의뢰한다.
+pf)요즘은 자동배양실이 있어 5일이면 충분하긴 하다
+19. Venipucture technique for blood culture : 혈액 배양을 위해 멸균된 바늘과 주사기를 이용한 정맥 천자
+- tourniquet을 정맥 천자 부위 위쪽에 묶어서 자쪽(ulnar) (antecubital) 피부 정맥이 부풀게 함.
+- Iodine tincture와 alcohol로 천자 부위를 소독함.
+- 바늘과 주사기를 이용하여 혈액을 뽑아서 적절한 혈액 배양 용기에 주사해 넣음.
+- 시술하는 동안 반드시 고무장갑을 착용해야 함.
+소독하고 나서 혈관을 찾기 위해 막 만지면 국시에서 감점 사항이므로 정확한 위치를 기억하는 것이 중요하다.
+왼쪽 팔로 지지를 하고 needle이 빠지지 않게 고정한 상태로 당겨서 20cc를 최대한 채우는 것이 중요하다. 그리고 needle이 빠지기 전에 토니켓을 먼저 풀어야 한다. 묶인 채로 빼면 피가 나온다.
+(라포 형성에 좋지 않고 부적절한 행위이기 때문에 중요한 내용이다.)
+25) 고무장갑 끼고 소독 후 tourniquet을 묶어 syringe aspiration
+20. 채취 혈액을 혈액 배양용 배지에 접종하는 방법
+(1) 소독 및 혈액 채취
+- 소독 및 혈액 채취 순서
+① 채혈하려는 혈관주위 피부를 70% isopropyl alcohol 또는 ethanol로 잘 닦음
+② 다시 10% povidone iodine(포타딘) 또는 2% iodine tincture로 닦음
+③ 1분간(균을 죽이는 시간) 요오드액이 마르기를 기다린 후 채혈 소독액 작용시간이 필요하다!23Pま26Pま
+- 소독 시 주의사항
+∘ 피부 상재균에 오염되지 않도록 피부소독을 잘해야 함
+25) blood culture 시 m/c 오염되는 균인 cogulase-negative Staphylococcus가 피부상재균
+pf)사담-개업의는 서비스직이다...기다리는 1분간 스몰토크를 해보는 건 어떨까?
+(2) 호기성 배양과 무산소성(혐기성) 배양
+- 배양 배지 종류
+호기성 배지
+혐기성 배지
+trypticase soy broth, brain heart infusion broth
+thioglycollate broth
+- 배양 방법
+성인
+소아 환자
+채혈량
+10ml/회
+5~6ml
+`
+호기성 배지
+혐기성 배지
+호기성 배지
+혐기성 배지
+배지에 접종한 혈액량
+5ml
+5ml
+2~3ml
+2~3ml
+- 1회에 10ml를 채혈하여 호기성 배양용 배지와 혐기성 배양용 배지에 각각 5ml씩 접종
+- anaerobic 배지에 넣은 다음 aerobic 배지에 접종한다. (순서 중요) 23Pま
+- 이유 : anaerobic은 공기에 노출되면 안 좋기 때문에 공기 노출을 최소화하기 위해
+∘혈액 : 배지의 비율 = 1 : 10
+∘소아 환자의 경우에는 채혈량을 줄일 수 있음(5-6ml 채혈하여 2-3ml씩 주입하는 것)
+pf) 소아는 혈액에 돌아다니는 세균의 수가 많아서 채혈량을 줄여도 가능
+(3) 배양병 주의 사항
+(4) 채혈 시기, 횟수, 위치 23ま 26Pま
+① 냉장보관 중이던 brain heart infusion broth 병의 온도가 실온으로 완전히 올라간 다음 혈액을 주입해야 하므로 채혈 전에 미리 brain heart infusion broth를 실온에 꺼내 둠.
+- 균은 실온화 된 온도에서 잘자람
+② 배양병 뚜껑을 알코올 솜으로 닦은 후 채혈 주사기로 혈액 접종 23Pま
+③ 무산소 배양병에 혈액을 가만히 넣은 후 액체배지와 혈액을 섞을 때,
+상부의 공기층이 들어가지 않도록 병을 위아래로 섞지 않고 가만히 돌려줌
+- 상층의 공기가 들어가지 않도록
+채혈 시기
+채혈 횟수
+채혈 위치
+오한이나 발열이 있을 때
+15~30분 이내에 5분 간격
+3번
+다른 장소에서
+① 15분 이내에 5분 간격으로 채혈하는 이유 26Pま
+- 발열 직전 → 균이 혈액으로 가장 많이 나오는 시기
+→ 혈액에 나온 균은 reticuloendothelial cell이 균을 제거하는데 15~30분이 걸림
+→ 따라서, 오한, 발열 15~30분 이내에 5분 간격으로 채혈해야 검출율이 높아짐.
+- 발열이 처음 있을 때의 세균 양과 5분 뒤 채취한 혈액의 세균 양이 달라질 수 있기 때문에 term 을 두고 채혈하는 것이므로 한 번에 여러 번 연속을 채혈하지 않는다. 23Pま 26Pま
+② 3번 채혈하는 이유 : 채혈 양성률이 증가함
+1st 채혈 양성률
+1st+2nd 채혈 양성률
+1st+2nd+3rd 채혈 양성률
+80%
+90%
+99%
+③ 다른 장소에서 채혈해야 하는 이유
+∘ ‘한 군데에서 채혈하는 것’은 ‘한 번 채혈하는 것’과 같은 것임
+∘ 한 번에 15ml를 채혈하여 3개 병에 5ml씩 주입하면 안됨
+∘ 카테터가 있는 환자에서 카테터 관련 감염이 의심될 때 카테터 주변에서 한 번 뽑고,
+또 다른 부위에서 뽑아서 카테터 관련 감염 유무를 판단함
+pf) 카테타 주변에서 먼저 균이 자라면 카테터 관련 균이고 팔에서 균이 먼저 자라면 전신감염
+∘ 채혈 시 오염 가능성이 있지만 소독을 잘하면 모든 장소에서 오염되지는 않기 때문에
+다양한 장소에서 채혈함으로써 오염 가능성을 배재할 수 있음
+ex) 오른쪽 팔을 소독하지 않고 채혈해서 상재균이 검출,
+but 왼쪽 팔은 소독하고 채혈해서 상재균이 검출되지 않은 경우
+-> 오염균 때문이라고 판별 가능
+∘ 다른 장소에서 각각 채혈하여 혈액배양하면 자란 균의 의미를 파악하는데 유용함 23Pま
+1번만 자랄 때
+3번 모두 자랄 때
+오염균
+pathogen
+ex) coagulase-negative staphylococcus(피부의 normal flora)의 혈액 배양 시 발견될 때 의미
+- 1번 발견될 때 : 오염된 균이라고 생각 (위 세균이 흔히 잘 오염되기 때문에)
+- 3번 모두 발견될 때 : pathogens 가능성이 높음 (원인균임) / 오염된 것으로 보지 않음
+21. 적절한 검체 운송방법 11ま_91 / 10ま_19 / 09ま_1 / 07ま_14 / 02ま_2
+① 시간 : 채취 즉시 빨리 보내어 바로 접종되도록 해야 함. (생존력이 약한 균의 사멸을 방지하고 저장중의 과도 증식 방지 위해)
+② transport media(운반배지, 수송배지) or anaerobic containment에 넣어 운반
+바이러스는 분자유전학적 방법이 보편화되어서 일반 미생물 검사처럼 시행하지는 않는다.
+- anaerobic culture는 주로 심부 abscess에서 원인균을 알아볼 때 시행한다.
+- anaerobic 같은 경우는 산소 노출이 중요하기 때문에 주사기에서 needle만 빼고 주사기 채로 뚜껑을 잘 닫아 운반을 하기도 한다.
+- 코나 vagina 같은 부위는 aerobic이 원인인 경우가 많다.
+시간
+운송 방법
+가능한 한 빨리, 2시간 내에 검사실 도착
+- transport media에 swab을 넣어 가져옴.
+(말라져 있는 상태로 두지 않고 운반배지에 넣기)
+- 냉장 보관 : 부득이하게 지연된 urine 운반시
+∘ 절대 냉장보관 하면 안되는 검체 주의
+25) 표 확인
+① 채취 즉시 빠르게(2시간 내에) 검사실로 보내서 접종되어야 하는 이유
+- 생존력이 약한 균의 사멸을 방지
+- 검체 저장 중 다른 오염균의 과도한 증식을 방지
+-> 균량도 중요한 검사기준, 오염균이 병원균 행세를 하는 것을 방지
+② 냉장 보관 22ま 21ま 25Pま 26Pま
+‘부득이한 경우에는’
+냉장보관이 가능한 것
+절대 냉장보관 하면 안되는 것 23Pま 22ま
+= 반드시 채취 즉시 검사실로 운반, 접종
+검체의 종류
+urine
+(2시간 이상 지연 시)
+-
+- bacterial meningitis 환자의 CSF
+synovial, pericardial fluid 검체
+urethral, cervical discharge
+New born eye discharge
+meningococci, gonococci가 나올 수 있는 검체
+: 저온 건조에 약한 검체
+25) 표 확인
+22Pま ‘다음 중 냉장보관 하면 안되는 검체는?‘ 과 같은 문제가 옛날에 많이 나왔다고 하셨습니다
+운반배지(Transport medium)에 Swab을 넣어 가져옴
+③ 검체 운반 및 처리 지연시 결과
+- 자라기 까다로운 균은 죽고, 잘 자라는 균은 증식하여 결과가 달라지게 됨.
+ex) 자라기 까다로운 균 : N.gonorrhoeae 잘 자라는 균 : enteric gram-negative bacilli
+22. 운반배지(=수송배지,transport medium) 종류, 사용목적 08ま_4/07ま_3/06ま_44/(세균vsVirus 다르다)
+(1) 사용 목적 : 운반 중 별다른 세균 증식 없이 세균의 생존력을 유지 (상재균을 덜 자라게 하는 역할)
+pf)즉, 균수의 비율이 유지되도록 하기 위함임
+(2) 종류 (가장 흔히 사용되는 수송 배지)
+세균 배양용 수송배지
+Stuart, Amies, Cary-Blair transport media
+virus 배양용 수송배지
+virl transport system
+ex) herpes virus : sucrose-phosphate-glutamate (SPG)가 들어있는 수송배지
+멀리 떨어진 검사실에서
+mycobacteria 의뢰시
+Sodium borate solution
+Chlamydia 배양용 수송배지
+2SP(0.2M sucrose-0.02M phosphate), SPG(sucrose-phosphate-glutamate)
+- viral transport medium : 바이러스 사멸 방지, 세균을 자라지 않게 함. 감염력을 최소화 시켜 antigen 은 존재하지만 infectivity가 떨어져 노출 시에 전파가 되지 않게 하는 역할도 있음.
+Q. chlamydia 배양용 수송 배지로 stuart 사용이 가능한가요? X
+26) 교수님 마지막 강조점
+- 채취법(어떻게 해서 병소에서 샘플링 할 것 인가)의 중요성
+- 좋은 검체의 조건이란? -syringe aspiration 언급
+- 우회로는 어떻게? - catheter를 통해 면봉 넣기 언급
+- 객담 평가는 어떻게?
+25기출
+87
+감염질환을 일으키는 병원균을 확진하는 데 있어 가장 중요한 단계는?
+① 검체를 적절히 채취하는 단계
+② 검체를 빨리 운송하는 단계
+③ 검체한 배지에 적절히 접종하는 단계
+④ 배양된균의 균종을 정확히 동정하는 단계
+⑤ 배양검사결과를 정확히 기록하여 제출하는 단계
+답: ①
+원래도 야마를 잘 타주시는 교수님인데 올해도 대부분 야마에서 출제되었습니다.
+관련이론을 전부 첨부하기엔 너무 길어져서 핵심만 넣었으니 병원균을 확진하는 데 있어 가장 중요한 단계는 ‘검체를 적절히 채취하는 것’이고 그 다음으로 중요한게 ‘빨리 운송하는 것’이라는 점만 알아두면 될 것 같습니다.
+나머지는 이론을 참고해주세요.
+5. 감염질환을 일으키는 병원균을 확진하는데 있어 가장 중요한 단계 25Pま
+(1) 검체를 적절히 채취하는 것 : 가장 중요한 단계 23Pま
+- 정확한 위치에서, 정확한 시간에 맞춰 오염되지 않도록 채취
+- 검사 전 단계에서는 다양한 의료진들이 참여하기 때문에 간호사, 의사들의 교육이 중요함
+- 혈액 배양 양성률을 높이기 위해 배양하는 양을 높이자는 운동을 하기도 하고, 수업이나 실습에서도 강조하는 내용임
+(2) 빨리 운송하는 것 : 1번 다음으로 중요한 단계
+pf) 오래 놔두게 되면 오염된 잡균이 자라는 등 구성이 바뀌어버릴 수 있음
+- 병원균이 원래 병소에서의 상태로 잘 자라서 결과를 잘 얻을 수 있음
+② Deep abscess – syringe aspiration of pus
+③ Urinary tract - urine from foley catheter collection bag도 오염된 결과를 줍니다. midstream urine, urine collected by ‘straight catheterization’ 또는 suprapubic aspiration으로 채취합니다. 또한, 관련 이론을 보면 collection bag을 통하는게 아니라 카테터에 직접 주사를 꽂아 채취하는 것으로 보입니다.
+④ Gastrointestinal tract - rectal swab은 채취되는 양이 적기 때문에 일반적으로 부적절하고 대신에 freshly passed stool, washes of feces collected during endoscopy를 써야 합니다.
+⑤ Venous blood - clotted blood도 배양에 적합하지 않고 ‘2 or 3 blood specimens collected from separate vein punctures before initiation of antibiotics’가 적절합니다.
+25년도 이론으로는 부족해서 예전 에 잘 정리된 표를 같이 첨부했습니다.
+10. 검체 채취 방법
+검체 채취 방법 비교
+Best 검체 채취 방법
+Worst 검체 채취 방법
+infected liquid 또는 tissue를 5~10ml 이상 채취
+dried out(마른) swab
+주사기로 흡인(aspiration) : 그 site에서 직접 받기
+-
+- swab 자체가 좋지 않은데 마르기까지 하면 균이 자라기 어려움
+: 면봉을 transport media에 적셔서 가지고 온 경우 (그나마 괜찮) > 그냥 말라버린 swab (최악)
+- 요즘은 돌기 있는 폴리에스터 재질의 swab을 사용하는데, 재질을 선택하는 것도 중요하다.
+pf) 마른 면봉으로 대충 swab하면 핵산 증폭도 안 되고 배양도 안 되므로 saline을 묻혀서 swab
+하는 sterile swab을 하거나 바로 infected liquid를 운송배지에 넣어 보내야함
+1) Swab
+swab가 검체 채취 방법으로 좋지 않지만 쓸 수밖에 없을 때
+(1) Sterile swab
+- 방법 : 배양할 곳 표면이 건조한 경우에 swab를 먼저 nutrient broth or 보존제가 안 들어간 0.9% NaCl에
+적신 후 사용함
+pf) 보존제 : 세균 성장 억제 -> 세균 배양할 때는 좋지 않음.
+- swab의 재질 : Polyester or Calcium alginate wool로 된 것이 좋음
+※ Nasopharynx 비인두 검체 25 추가
+비인두 흡인, 세척(더나음)/ 면봉(편리) 으로 채취
+주로 바이러스 감염 진단: 배양을 위해서는 운반배지에 넣고 즉시 운송, 냉장보관
+Chlamydia trachomatis (polyester), C. pneumoniae 폐렴: 운반배지에 즉시 운송
+백일해(bordetella pertussis): 침상 옆 배지접종, 멸균 casamino 액체배지 즉시 운송
+PCR은 Dacron 면봉 이용 (alginate, aluminum 억제됨)
+디프테리아(Corynebacterium diphtheriae)
+Nasal swab : 주로 MRSA(Methicillin-resistent S. aureus) 보균자 검출 (polyester 면봉)
+(2) Throat swab 22ま
+- 목적 :　streptococcal infection이 의심될 때
+- 방법 [21검] : 사진은 이해를 위해 첨부했습니다
+∘ throat 안의 normal flora에 오염되지 않고 streptococcus를 채취해야 함
+: oropharynx의 다른 점막이나 혀에 닿지 않게 해야 함
+∘ throat의/ 입 안의 peritonsilar fossa에서 swab를 넣음
+∘ 혀 등에 닿지 않도록 함
+환자에게 입을 크게 열고 ‘아’ 소리를 내라고 함
+혀를 설압자로 부드럽게 누르고 면봉을 혀 뒤의 뒤쪽 인두(pharynx)쪽으로 넣음
+목젖 뒤의 점막과 tonsillar pillars(편도선 기둥) 사이를 부드럽게 쓸어주는 동작으로 면봉 채취함
+2) Sputum or lower respiratory specimens　(하기도 검체)
+폐렴의 원인균을 검출하기 위해
+- 방법
+∘검체 채취시, oropharyngeal secretion으로 오염화되는 것을 최소화해야 함
+: 객담 검출 직전에 칫솔질, 구강 물 헹굼 후 기침을 세게 하여 객담을 5~10ml 얻음
+pf)　최대한 깨끗하게 구강 내 상재균을 없애기 위함
+: 깊은 기침을 유도하여 하기도에서 나오도록 함
+: 기침이 어려운 경우 induced sputum(유도객담) - 15% 식염수, 10% glycerin 비말 흡인 후 채취
+→ Mycobacteria, 진균, Pneumocystis jirovecii 의심될 때
+: 검체는 바로 운반, 지연 시 냉장보관 (냉장보관 금지인 것도 있음)
+cf) 가글액은 사용하면 안됨 : 항균제가 들어있음
+: 환자들은 객담의 개념에 대해 모르는 경우가 많으므로 환자에게 객담 배출법 잘 알려줘야함.
+: 객담 자체가 좋은 검체는 아니지만 받기 편리해서 흔히 의뢰됨.
+3) Translaryngeal(transtracheal) aspiration techniques: 경후두(기관 경유 흡인, 경기관 흡인) 채취법
+(A) 정면 (B) 측면 그림 : 14-gauge 바늘로 경피적으로 윤상 갑상막 (cricothyroid membrane)을 뚫음. 바늘을 통해 polyethylene catheter를 기관까지 넣음. 주사기를 catheter에 연결하고 내용물을 흡인함.
+오염 안되도록
+- 경피적으로 바늘을 넣어 기관까지 삽입한 다음에 하기도 검체를 채취한다. bronchoscopy를 하지 않고 채취할 수 있어서 활용한다. 의식이 없는 환자는 객담을 뱉을 수 없기 때문에 이런 환자에서 주로 사용한다.
+4) 요 王ま
+Clean-catch midstream urine sample 채취시 periurethral tissue와 perineum의 cleaning을 철저히 함
+② catch midstream urine 단계
+: 소변을 받을 때 중간에 나오는 중간뇨를 받음, 첫 소변은 나오면서 주위 피부에 묻어 오염될 수 있으므로 버림.
+- 검체 채취를 위해서 카테터 사용 : urethra의 Normal Flora가 안쪽으로 들어가 ascending infecteion을 일으킬 수 있음. -> 나쁜 방법 ま
+[21검] suprapubic aspiration 사진 첨부합니다.
+왼쪽 사진 : Mistream clean-catch urine collection 청결채취중간뇨
+: 음순을 손가락으로 벌려서 오염이 되지 않도록 하고 green soap로 적신 4*4 인치 거즈로 닦음.
+→ 그 후 소번줄기의 중간부분(중간뇨)를 무균상태의 소변 채취통에 모음
+pf) 소변의 첫부분은 오염되었을 수 있어 버림
+오른쪽 사진 : suprapubic urinary bladder aspiration 치골상부 방광천자
+: 치골결합(symphysis pubis) 바로 상부의 위치에서 바늘을 찔러 피부를 통해 방광으로 넣음
+: 주사기를 통해 소변을 채취. 무산소성 배양용 요검체 채취
+pf) 치골결합 상부에 bladder가 위치. 여기에 주사를 찔러야 함
+suprapubic aspiration 사진
+- 폴리카테터를 삽입한 환자에서 소변 검체를 체취하는 사진
+사진처럼 clamp로 잠시 잠가두고 주사로 채취함
+5) endometrial sample
+vaginal secretion으로 오염되는 것을 피할것
+- 방법
+※ Endometiral culture technique
+[검] : 이해하시는 도움이 될만한 설명에 ‘가까운’ 사진을 첨부합니다. (오른쪽 사진)
+- endometrial culture technique
+강의안 사진
+∘ speculum을 통해서 catheter를 cervical os까지 삽입함.
+∘ 그리고 면봉을 catheter를 통하여 자궁 내막에 넣음.
+∘ 이 방법은 면봉이 질벽이나 cervical os에 의해 오염되는 것을 막아줌
+6) deep abscess
+- aspirationg needles 또는 cannulas로 채취하지 않으면 misleading result 잘 나옴.
+∘ aspirating needle을 소독하고, syringes(주사기)로 채취하는 것이 가장 좋음
+초음파를 활용하여 찌르는 부위를 잘 확인하고 시행해야 함
+2019 감염학 03번 (장숙진 교수님)
+Anatomic site
+Clinical specimen
+Appropriate ⇒ 감염부위에 바로!
+Inappropriate ⇒ 부적절한 위치, 오염
+Lower respiratory tract
+-Freshly expectorated mucus
+-inflammatory cells (pus, PMNL)
+-sputum (좋지는 않지만 편하니까)
+-Saliva
+-oropharyngeal secretion
+-sinus drainage from nasopharynx
+Sinus
+-Secretions direct sinus aspiration, washes
+(curettage and biopsy during endoscopy)
+-Nasal or nasopharyngeal swab
+-nasopharyngeal secretions, sputum ,saliva
+(sinus에서는 sputum이 안좋은 예입니다)
+Urinary tract
+-Midstream urine (중간뇨)
+-urine collected by "straight" catheterization
+(권장하지 않는다. asc. infection 위험)
+-urine collected by suprapubic aspiration.
+(무산소성 세균 채취할 때 공기 접촉 없도록 +방광에서 채취)
+-urine collected during cystoscopy or other surgical procedure
+-Urine from Foley catheter collection bag
+Superficial wound
+-Aspirations of pus
+-local irrigation (nonbacteriostatic saline) + 나름 강조?
+(박테리아 자랄 수 있도록)
+-swab of purulence beneath the dermis
+-Swab of surface material or specimen contaminated with surface material irrigation fluid with saline containing preservative
+Deep Wound
+-Purulence, necrosis, or tissue from deep subcutaneous site
+-Specimen contaminated with surface material
+Gastrointestinal tract
+-Freshly passed stool
+-washes of feces collected during endoscopy
+-Rectal swab (일반적으로 swab은 부적절, + 양이 많아야 하는데 rectal swab은 채취되는 양이 적음)
+-specimen for bacterial culture
+(if diarrhea developed after patient was in hospital for > 3days)
+Venous blood
+-2 or 3 blood specimens collected from separate veinpunctures before initiation of antibiotics (2, 3번 해서 모두 검출되면 병원균일 확률 ↑)
+-each containing approximately 20ml of blood for patient > 90 Ib(=41kg)
+(antisepsis with iodine containing compound)
+(소독 잘못할시 contamination)
+-Clotted blood
+(one or more than three blood specimens collected within a 24h period; vol of blood, <20ml per culture (i.e.,per venipuncture) ;
+antisepsis with alcohol only (adults) )
+(알코올로만 소독시, + 소독효과 충분 x)
+<19 기출>
+<18 기출>
+82
+장소별 배양 검체로 적합한 검체는?
+①Lower respiraory tr. - oropharyngeal secretions
+②superficial wound - aspiration of pus
+③urinary tract - urine from foley catheter collection bag
+④GI tract - rectal swab
+⑤venous blood - clotted blood
+답 : ②
+93
+배양 검사결과를 보았을 때 배양에 적합한 좋은 검체로 배양했다고 생각할 수 있는 결과를 답가지에서 고르시오.
+① 뇌척수액 배양에서 단일 균종이 자랐을 때
+② 여러 종류의 세균이 섞여서 많이 자랐을 때
+③ Stool culture에서 균성장이 빈약할 때
+④ Urine 검체를 direct smear해서 검경시 squamous epithelial cell이 다수 있을 때
+⑤ Urine 검체를 direct smear해서 검경시 3종균 이상 관찰되면서 PMNL이 거의 없을 때
+답: ①
+① 정상적으로 무균인 장소에는 여러 종류의 세균이 섞여서 자라면 안됩니다. CSF는 무균이 정상이므로 감염균은 보통 1~2개만 자랍니다. 3종류 이상 나오면 나쁜 검체로 볼 수 있습니다. (정답)
+② 상재균이나 주변 환경으로부터 오염되었을 가능성이 큽니다.
+③ stool은 원래도 엄청난 양의 상재균이 존재하기 때문에 균성장이 빈약하면 나쁜 검체입니다.
+④ urine을 채취할 때 주변 상피세포가 많이 묻어나왔다는 의미로 나쁜 검체입니다.
+⑤ 3종 이상의 균은 오염을 시사하고 보통 감염 site에 PMNL이 많기 때문에 거의 없다면 나쁜 검체입니다.
+7) 배양 검사에 부적합한 나쁜 검체의 소견 23Pま 18,17,16,15,14ま
+(1) 검체의 부적합함을 의심해야 할 경우
+; 즉, Normal flora를 가진 장소의 검체 배양에서 균 성장이 빈약할 때
+; 정상적인 상황이라면 정상균들이 자라야 함. 정상균이 없다면 이상이 있는 것이다.
+e.g.) Stool culture, sputum culture, random urine 등은 Normal flora 많은 곳인데, 배양 시 안 자라면 이상 있음.
+(2) 정상적으로 무균인 장소의 검체 배양할 때, 여러 종류의 세균이 섞여서 많이 자라면 안 됨.
+그러면 검체가 나쁜 것
+무균=>no growth, 감염=>감염균 1개만 자람 이것이 정상이다.
+e.g.) CSF culture, blood, pleural fluid, ascites fluid
+(CSF는 무균 장소이고, 감염되어봤자 1~2종류, 3종류 이상 세균이 나오면 나쁜 검체).
+e.g.) 호흡기 바이러스 Real time PCR : multiplex로 18종의 바이러스 검사 보고
+→ 바이러스가 5-6개 나오면 검체 채취에 문제가 있었다고 추정
+(3) Urine 검체를 direct smear해서 검경 시 검체가 오염되었다고 생각되는 조건 23Pま
+① squamous epithelial cell이 다수 있을 때 (안: transitional ep., 피부 쪽: squamous ep.)
+ex) urine 채취할 때 외음부를 거쳐서 나오므로 주변 상피세포가 많이 묻어있으면 오염됐을 가능성 O
+② 3균종 이상 분리되면서 PMNL이 거의 없을 때
+ex) PMNL(WBC)이 있으면 감염 site에서 나온 것.
+③ External urethra나 vagina에 흔한 종류의 bacteria가 혼합되어 나타날 때
+8) 검체별로 배양된 세균의 의미 10ま
+(1) Direct tissue or biologic fluid – sterile tissue & fluids (lung or blood)
+: 정상 상재균이 없는 장소이므로, 양성 & 음성결과가 다 유의미함
+(검체 채취과정 중 오염이 없다는 전제 하에) 양성 결과 : 이 균에 감염되었다.
+음성 결과 : 박테리아 감염에 의한 것이 아님
+(2) Indirect specimens – voided urine, expectorated sputum
+: 건강인에서 무균이지만, 채취과정 중 정상 상재균을 지닌 영역을 통과한 검체이기 때문에
+그런 검체에서 분리된 균의 원인균 여부를 판단하려면 normal flora와 potential pathogens
+에 대한 지식이 필수적이다. (예로 창상, Blood culture 등 각각 어떤 균이 흔히 오염균으로 나오는지 임상적으로 중요! 시험에 자주 나오는 이유)
+(3) Normal microbial flora가 있는 장소의 검체 – oropharynx & intestines
+그 장소에서 병원균으로 알려진 균의 유무만을 검사, normal flora는 나와도 무시
+23‘) 나오는 균을 다 동정하는 것이 아니라, 알려진 병원균만을 동정한다. 선택 배지 사용!
+e.g. feces : salmonella, shigella spp. pf) gastroenteritis를 일으킬 수 있는 균만을 검사
+throat : Group A, ß-hemolytic streptococciま
+(주로 salmonella, shigella, campylobacter가 infection을 많이 일으키며 campylobacter 같은 경우 campy pouch를 이용한다. 하지만 우리나라의 경우 보험수가가 높지 않아 일상적으로 사용이 어렵기에 salmonella, shigella의 유무만을 검사하고 있다.)
+19Pま) 즉, stool은 normal flora는 안하고, 내가 찾는 pathogen일 가능성 있는 것만 단계적으로 검사한다
+Q. 기출
+10) 20. 배양검사 및 세균의 의미에 대한 다음 진술 중 합당한 것은?
+① Voided urine에서 균이 나오면 일단 병원균으로 생각한다.
+② Stool culture에서 자란 균은 모두 동정해 준다.
+③ Throat culture에서는 Group A ß-hemohytic streptococci 유무를 검사한다.
+④ Pleural fluid culture에서 자란 균은 오염균일 가능성이 높다.
+⑤ CSF culture에서 균이 안 자라면 균배양을 잘못하여 균이 안 자랐을 가능성이 높다. 답 : ③
+05, 08) 12. 다음 상황 중 검체가 좋다고 생각되는 소견은?
+① Pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Stool에서 세균성장이 빈약하였다.
+③ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 검체의 그람염색상 squamous epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 다수 관찰되었다. 답 : ⑤
+05, 05재시, 06)
+다음 상황 중 검체가 좋다고 생각되는 소견은?
+① CSF에서 그람 음성간균이 관찰되었다.
+② Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+③ Stool에서 세균성장이 빈약하였다.
+④ 검체의 그람염색상 squamous epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 거의 관찰되지 않았다. 답 : ①
+※ 나쁜 검체
+- 균이 3종 이상 나오면 나쁜 검체
+- 그람 염색 상 squamous epithelial cell이 다수 관찰되면 오염된 나쁜 검체
+- stool이나 sputum에서 세균성장 빈약 시 나쁜 검체
+- 검체의 그람 염색상 PMNL이 거의 관찰되지 않을 때
+<18 기출>
+83
+다음 중 검체가 좋다고 생각되는 소견은?
+① pleural fluid에서 그람음성간균과 구균, 그람양성구균이 함께 관찰되었다.
+② 검체의 그람염색상 PMNL이 다수 관찰되었다
+③ urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 객담 검체에서 squamous epithelium cell이 다수 관찰되었다
+⑤ stool에서 세균성장이 빈약하였다
+답 : ②
+<17 기출>
+73. 다음 중 배양 검사에 적합한 좋은 검체의 소견에 해당하는 것을 고르시오.
+① 뇌척수액 배양에서 단일 균종이 자랐을 때
+② 여러 종류의 세균이 섞여서 많이 자랐을 때
+③ stool culture 에서 균성장이 빈약할 때
+④ Urine 검체를 direct smear 해서 검경 시 squamous epithelial cell이 다수 있을 때
+⑤ Urine 검체를 direct smear 해서 검경 시 3균종 이상 관찰되면서 PMNL이 거의 없을 때
+답 : ①
+<16 기출>
+75. 다음 중 검체가 좋다고 생각되는 소견은?
+① Pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Stool에서 세균성장이 빈약하였다.
+③ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 검체의 그람염색상 Squamous epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 다수 관찰되었다.
+답 : ⑤
+<14 기출>
+64. 다음 상황 중 검체가 좋다고 생각되는 소견은?
+⓵ pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+⓶ 검체의 그람염색상 polymorphonuclear leukocyte(PMNL)이 다수 관찰되었다.
+⓷ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+⓸ 검체의 그람염색상 squamous epithelial cell이 다수 관찰되었다.
+⓹ Stool에서 세균성장이 빈약하였다.
+정답 ②
+<10 기출>
+20. 배양검사 및 세균의 의미에 대한 다음 진술 중 합당한 것은?
+① Voided urine에서 균이 나오면 일단 병원균으로 생각한다.
+② Stool culture에서 자란 균은 모두 동정한다.
+③ Throat culture에서는 Group A ß-hemolytic streptococci 유무를 검사한다.
+④ Pleural fluid culture에서 자란 균은 오염균일 가능성이 높다.
+⑤ CSF culture에서 균이 안 자라면 균배양을 잘못하여 균이 안 자랐을 가능성이 높다.
+109
+마이코박테리아 배양 검사를 위한 검체 채취 및 보관법에 대한 다음 진술중 옳은 것은?
+① 3일간 연속채취한 객담검체를 검사할 때, 집에서 실온보관하며 3일간 연속채취한 후 바로 가져와 검사실에 검사의뢰한다
+② 여러 번 받아서 모음 검체(pooled sputum)는 양성률을 높이는데 효과적이다
+③ 객담은 아침 첫 객담이 가장 좋다
+④ 조직이나 농검체는 포르말린에 고정해서 가져와야 한다
+⑤ 소변은 24시간 소변이 적절하다
+답: ③
+올해 기준으로 풀 수 없지만 변형된 야마로 쉽게 답을 고를 수 있었습니다.
+① 객담은 채취 후 즉시 검사실로 보내는 것이 원칙입니다. 만약 즉시 보낼 수 없다면 실온이 아니라 냉장 보관해야 합니다.
+② 여러 번 받아서 모은 검체(pooled sputum)은 권장되지 않습니다.
+③ 밤새 기관지 내에 농축된 아침 첫 객담이 균의 농도가 가장 높기 때문에 진단 효율이 가장 좋습니다.
+④ 배양 검사용 조직이나 농 검체에 포르말린(고정액)을 넣으면 균이 죽어버립니다.
+⑤ 24시간 모은 소변은 오염 위험이 너무 커서 부적절합니다.
+과거 야마에 수록된 관련 이론 첨부합니다.
+▶ 학습목표 : Mycobacterium 속에 속한 중요한 병원균을 기술한다.
+3. 마이코박테리아의 검사실 진단법
+1) 마이코박테리아 검사를 위한 검체 채취 및 보관법
+• 검사를 위해 검체 전처리(NaOH처리)가 필요
+• 검체용기 → 50mL conical tube
+• 혈액, 뇌척수액, 골수검체 → 실온보관 (무균검체이기 때문에 가능)
+• 그 외 검체는 4℃에서 냉장 보관 → 객담과 normal flora가 섞여 있을 때 실온보관하면 normal flora가 과도하게 증식하여 결핵균을 가릴 수 있으므로 꼭 4℃ 냉장보관
+(1) 객담
+• 아침 첫 객담이 가장 좋다 → 농축되어 더 많이 나올 수 있음
+• 최소 2개 이상의 검체를 채취 (양성률을 높이기 위해) ⇢ 오늘 받았으면 내일 받는 식
+• 검체량 많을수록 양성률이 높아지지만
+여러번 받아서 모은 검체는 오염률을 높일 수 있어 부적절
+→그래서 입원 환자의 경우 그날 그날 받아서 배양하고 외래환자의 경우 각각 받아 냉장보관 후 검사
+• 검체의 성상이 농성이면서 점액성 검체 → 양성률 높다
+침이나 콧물의 경우 → 양성률이 낮다
+⇨ 양성률이 높은 검체 : 아침 첫 객담, 검체량이 많을수록(최소 2개 이상),
+성상이 농성이면서 점액성 검체
+• 소아의 경우 객담을 뱉지 못하여 위액을 흡인하여 검사 → 위산이 존재하므로 가능한 빨리 시행
+• 소아의 검체 처리가 지연될 경우 탄산나트륨 100mg 첨가하여 중화
+→ 위액에는 산이 있으므로 균을 죽이므로 처리가 지연될 경우 이를 중화시켜야한다.
+(2) 소변
+• 아침 첫 중간뇨가 가장 좋으며 최소한 40mL가 필요
+• 2개 이상의 검체로 검사, 24시간 소변은 부적절
+(3) 체액
+• 일반적으로 체액의 결핵균 농도가 낮아 가능한 많은 양의 검체 채취하는 것이 중요
+• 혈액이 포함된 체액 검체 → 항응고제 첨가
+• 조직이나 농검체 → 결핵균보다는 NTM이 분리될 가능성 높아 30℃ 배양 추가
+→ 포르말린에 고정하면 Ⅹ
+(⇢결핵균을 배양할 것이라면 포르말린이 아닌 배양액에 넣어 보냄)
+→ 운송시 2~3mL 생리식염수 첨가
+79. 마이코박테리아 검사를 위한 채취 및 보관법에 대한 다음 진술 중 옳은 것은?
+① 혈액, 뇌척수액, 골수검체는 냉장보관 해야 한다.
+② 여러 번 받아서 모은 검체(pooled sputum)는 양성률을 높이는데 효과적이다.
+③ 객담은 아침 첫 객담이 가장 좋다.
+④ 조직이나 농 검체에서는 포르말린에 고정해서 가져와야 한다.
+⑤ 소변은 24시간 소변이 적절하다.
+<해설> 답 ③
+<23 기출> 23년도만 고영진 교수님이 문제 내셨습니다. 22년부터 장숙진교수님입니다.
+67
+69세 여자가 아침에 자리에서 일어나지 않고 헛소리를 하며 가족들을 알아보지 못해 응급실에 실려 왔다. 3일 전부터 소변을 평소보다 자주 보았으며 전날에는 오한을 호소했다. 의식은 혼미하였고 혈압 80/60 mmHg, 맥박 140회/분, 호흡 28회/분, 체온 38.9도였다. 혈액배양검사 후 즉시 항생제를 투여하려 한다. 가장 적합한 채혈 방법은?
+① 정맥에서 1회 총 20mL 채혈하여 혈액배양병 1쌍에 주입
+② 동맥에서 1시간 간격으로 2회 각 20mL씩 채혈하여 혈액배양병 2쌍에 주입
+③ 정맥에서 3시간 간격으로 2회 각각 20mL씩 채혈하여 혈액배양병 2쌍에 주입
+④ 서로 다른 정맥에서 5분 간격으로 2회 각 20mL씩 채혈하여 혈액배양병 2쌍에 주입
+⑤ 동맥에서 1회 총 20mL 채혈하여 혈액배양병 1쌍에 주입
+답: ④
+가장 좋은 채혈 시기는 발열 직전, 환자가 오한을 느끼는 시기입니다. 그러나 응급 상황이므로 즉시 채혈해야 합니다. 환자는 69세로 성인이므로 다른 위치에서 5분 간격으로 총 1회에 20ml씩 총 3회 채혈합니다. 그러나 문제에서는 2회로 나와있는데, 교수님께서 수업시간에 “최소 2번”이라고 언급하신 적이 있으므로 정답을 고르기에는 문제가 없습니다.
+18. 혈액 배양에서 높은 양성율을 얻기 위한 고려 조건 03ま_주3
+① 배양횟수 : 3번 (최소 2번 이상)
+- 오염균인지 pathogen인지 감별하는데 사용함
+② 채혈시기 : 발열 직전 (환자가 ‘춥다’고 할 때)
+- 발열 직전이 혈액 내에 세균이 가장 많은 시기
+- 세균이 세포를 깨고 나올 때 열이 남 ex) 말라리아
+③ 채혈량/1회 : 검체량이 많을수록 검출률이 높음
+어른
+소아
+채혈량/1회
+20~30ml/ 최소 10ml
+1~5ml
+-
+- 혈중 세균수가 어른보다 많아 조금만 채혈해도 됨
+소아의 혈액량이 적기 때문에 많이 뽑기 조심스러움
+성인 : 20cc 뽑아서 aerobic, anaerobic 배지에 각각 10cc 씩 넣고, 5분 뒤에 다른 곳에서 채취하여 다시 시행함. 바로 항생제를 써야하는 응급 상황에서는 2군데의 부위에서 동시에 의뢰하기도 함. (국시에 출제되는 내용)
+소아 : 채혈량이 1%를 넘으면 안되기 때문에 kg당 몇 cc를 뽑을지 정해져 있어 비교적 적은 양을 가지고 의뢰한다.
+④ 배지
+- 혈액 : 배지 = 1 : 10
+- 1:5~1:10 이라고 나와있는 내용은 교과서적인 얘기이고 요즘은 10cc를 정확히 채워넣기만 하면 됨.
+- 아래 내용은 교수님 설명과 관련은 없지만 이해를 위해 남겨두겠습니다.
+[검] ‘혈액 : 배지 = 1 : 10‘의 의미 이해하기
+교수님께서 예시로 들어주신 수치와 인터넷에서 참고한 내용을 바탕으로 정리했습니다.
+[수업]에서 언급한 1 : 10과 [인터넷에서 참고한 내용]의 1 : 9의 차이를 이해하면 됩니다.
+[수업]
+- 배지는 2가지 존재함 : ’혈액이 배양될 배지’와 ‘혈액을 배양하는 배지’
+- 혈액 : 배지 = 혈액 : 혈액을 배양하는 배지
+[출처 : 삼광의료재단 – 미생물 검사 – 혈액배양]
+- 혈액 배지와 혈액의 비율은 약 9:1을 유지하여 채혈하여 주십시오.
+ex) 45mL의 배지는 혈액 5mL을 주입하시면 됩니다.
+- 혐기성(무산소성) & 호기성 액체배지
+∘ 어떤 균이 나와도 잘 자랄 수 있게 2개를 set로 사용
+- 항응혈제 사용 : SPS (sodium polyanethol sulfonate)
+⑤ 배양 기간 : 2주 (최소한 5일간)
+- 배양이 까다로운 세균이 의심되는 경우 연장배양을 의뢰한다.
+19. Venipucture technique for blood culture : 혈액 배양을 위해 멸균된 바늘과 주사기를 이용한 정맥 천자
+- tourniquet을 정맥 천자 부위 위쪽에 묶어서 자쪽(ulnar) (antecubital) 피부 정맥이 부풀게 함.
+- Iodine tincture와 alcohol로 천자 부위를 소독함.
+- 바늘과 주사기를 이용하여 혈액을 뽑아서 적절한 혈액 배양 용기에 주사해 넣음.
+- 시술하는 동안 반드시 고무장갑을 착용해야 함.
+소독하고 나서 혈관을 찾기 위해 막 만지면 국시에서 감점 사항이므로 정확한 위치를 기억하는 것이 중요하다.
+왼쪽 팔로 지지를 하고 needle이 빠지지 않게 고정한 상태로 당겨서 20cc를 최대한 채우는 것이 중요하다. 그리고 needle이 빠지기 전에 토니켓을 먼저 풀어야 한다. 묶인 채로 빼면 피가 나온다.
+(라포 형성에 좋지 않고 부적절한 행위이기 때문에 중요한 내용이다.)
+20. 채취 혈액을 혈액 배양용 배지에 접종하는 방법
+(1) 소독 및 혈액 채취
+- 소독 및 혈액 채취 순서
+① 채혈하려는 혈관주위 피부를 70% isopropyl alcohol 또는 ethanol로 잘 닦음
+② 다시 10% povidone iodine(포타딘) 또는 2% iodine tincture로 닦음
+③ 1분간(균을 죽이는 시간) 요오드액이 마르기를 기다린 후 채혈 23Pま
+- 소독 시 주의사항
+∘ 피부 상재균에 오염되지 않도록 피부소독을 잘해야 함
+(2) 호기성 배양과 무산소성 배양
+- 배양 배지 종류
+호기성 배지
+혐기성 배지
+trypticase soy broth, brain heart infusion broth
+thioglycollate broth
+- 배양 방법
+성인
+소아 환자
+채혈량
+20ml/회
+5~6ml
+`
+호기성 배지
+혐기성 배지
+호기성 배지
+혐기성 배지
+배지에 접종한 혈액량
+10ml
+10ml
+2~3ml
+2~3ml
+- 1회에 20ml를 채혈하여 호기성 배양용 배지와 혐기성 배양용 배지에 각각 10ml씩 접종
+- 23) 강의안과 작년 에 10ml 채혈, 배지에 각각 5ml씩 접종한다고 되어있는데 교수님께서 강 의 시간에 수정하겠다고 하셔서 수정하였습니다.
+- anaerobic 배지에 넣은 다음 aerobic 배지에 접종한다. (순서 중요) 23Pま
+- 이유 : anaerobic은 공기에 노출되면 안 좋기 때문에 공기 노출을 최소화하기 위해
+∘혈액 : 배지의 비율 = 1 : 10
+∘소아 환자의 경우에는 채혈량을 줄일 수 있음
+23) kg에 따라서 다르다고만 언급, 채혈량은 알려주시지 않으셨습니다.
+(3) 배양병 주의 사항
+(4) 채혈 시기, 횟수, 위치
+① 냉장보관 중이던 brain heart infusion broth 병의 온도가 실온으로 완전히 올라간 다음 혈액을 주입해야 하므로 채혈 전에 미리 brain heart infusion broth를 실온에 꺼내 둠.
+② 배양병 뚜껑을 알코올 솜으로 닦은 후 채혈 주사기로 혈액 접종 23Pま
+③ 무산소 배양병에 혈액을 가만히 넣은 후 액체배지와 혈액을 섞을 때,
+상부의 공기층이 들어가지 않도록 병을 위아래로 섞지 않고 가만히 돌려줌
+무산소성 균이 산소와 접촉시 죽을 수 있기 때문
+채혈 시기
+채혈 횟수
+채혈 위치
+오한이나 발열이 있을 때
+15~30분 이내에 5분 간격
+3번
+다른 장소에서
+① 15분 이내에 5분 간격으로 채혈하는 이유
+∘혈액으로 균이 나와 열이 날 때, reticuloendothelial cell이 균을 제거하기 위해 혈액으로 나옴
+→ reticuloendothelial cell이 균을 제거하는데 15~30분이 걸림
+→ 따라서, 15~30분 이내에 채혈해야 검출율이 높아짐.
+- 발열이 처음 있을 때의 세균 양과 5분 뒤 채취한 혈액의 세균 양이 달라질 수 있기 때문에 term 을 두고 채혈하는 것이므로 한 번에 여러 번 연속을 채혈하지 않는다. 23Pま
+② 3번 채혈하는 이유 : 채혈 양성률이 증가함
+1st 채혈 양성률
+1st+2nd 채혈 양성률
+1st+2nd+3rd 채혈 양성률
+80%
+90%
+99%
+③ 다른 장소에서 채혈해야 하는 이유
+∘ ‘한 군데에서 채혈하는 것’은 ‘한 번 채혈하는 것’과 같은 것임
+∘ 한 번에 15ml를 채혈하여 3개 병에 5ml씩 주입하면 안됨
+∘ 카테터가 있는 환자에서 카테터 관련 감염이 의심될 때 카테터 주변에서 한 번 뽑고,
+또 다른 부위에서 뽑아서 카테터 관련 감염 유무를 판단함
+pf) 카테타 주변에서 먼저 균이 자라면 카테터 관련 균이고 팔에서 균이 먼저 자라면 전신감염
+∘ 채혈 시 오염 가능성이 있지만 소독을 잘하면 모든 장소에서 오염되지는 않기 때문에
+다양한 장소에서 채혈함으로써 오염 가능성을 배재할 수 있음
+ex) 오른쪽 팔을 소독하지 않고 채혈해서 상재균이 검출,
+but 왼쪽 팔은 소독하고 채혈해서 상재균이 검출되지 않은 경우
+-> 오염균 때문이라고 판별 가능
+∘ 다른 장소에서 각각 채혈하여 혈액배양하면 자란 균의 의미를 파악하는데 유용함 23Pま
+1번만 자랄 때
+3번 모두 자랄 때
+오염균
+pathogen
+ex) coagulase-negative staphylococcus(피부의 normal flora)의 혈액 배양 시 발견될 때 의미
+- 1번 발견될 때 : 오염된 균이라고 생각 (위 세균이 흔히 잘 오염되기 때문에)
+- 3번 모두 발견될 때 : pathogens 가능성이 높음 (원인균임) / 오염된 것으로 보지 않음
+69. 적절한 검체 채취요령에 대한 다음 설명 중 옳은 것은?
+② (x) urine 시험지봉 검사에서 림프구가 존재하면 감염균일 가능성이 높습니다.
+③ (x) 균이 호중구 안에서 발견되면 감염균일 가능성이 있습니다.
+④ (x) 요로감염이 있는 남자 환자의 경우 colony count의 기준이 10³이기 때문에, 200이면 감염균일 가능성이 낮습니다.
+⑤ (o) 방광염이 있는 여자 환자의 경우 colony count의 기준이 10²이며, 9000이면 그 이상이기 때문에 감염균일 가능성이 높습니다.
+3. 요 배양을 정량적으로 하는 이유와 그 해석기준 16ま_62/12ま_65/11ま_92/17ま
+(1) 이유 : clean-voided midstream urine 검체를 받을 때 urethra의 normal flora로 contamination이
+되기 때문에 오염균과 병원균을 감별하기 위해 colony count
+(2) 요배양 해석기준 (정량배양상 colony count 의의) 22ま 21ま 20ま 빈출, 표 꼭 암기해주세요!
+- low count & 여러 균 섞여있음 : 오염균 (urethra의 normal flora)
+vs high count : 병원균 ( ≥105 CFU/ml) 22pま 질문하심 어느 균일 때 low&high인지
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10² (좀 낮음)
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 :
+백혈구가 병원균으로 판단했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+(남자는 여자보다
+구조 simple)
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³
+(여러 균종이
+분리될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+23) 언급하신 부분은 굵은 글씨 처리하였습니다.
+cf) PP : potential pathogen (감염가능 균종) - ex) E. coli : UTI에서 가장 흔한 원인균
+PC : potential contaminant(오염 가능 균종)
+LE : 요분석 leukocyte esterase 시험 (감염 등의 이유로 leukocyte에서 만들어짐, 오줌에서 검사)
+CFU : colony forming unit, Straight 카테터 : 짧은 기간 유지하는 도뇨관
+유치 카테터(foley catheter) : 장기간 유지하는 도뇨관
+※ 요 배양 해석 기준 설명(23 : 이전 원이 쓴 내용인데 올해 수업 기준으로 수정)
+- 요검체와 환자의 상황에 따라 세균 수 기준이 다름
+- 방광염 있고 sexually active한 여성 환자에서는 colony count가 좀 낮을 수 있으며
+PP가 10² 이상이면 감염균일 가능성 있음
+- 신우신염 여자는 PP가 10⁵ 이상이면 감염균일 가능성 있음
+- UTI의 가장 흔한 원인균은 E.coli인데(PP)
+E.coli가 신우신염 여자의 중간뇨에서 10⁵ 이상 나왔으면 감염균일 가능성 있음.
+- 무증상 균뇨증은 증상이 없는데 pp가 10⁵ 이상인 경우 감염균일 가능성 있음.
+- 남자 요로감염의 경우 구조가 simple해서 pp가 10³ 이상이면 감염균 가능성 있음.
+- straight 카테터는 sampling을 위해서 일시적으로 집어넣었다가 빼는 것.
+PP가 10² 이상이면 감염균 가능성 있음.
+- 유치 카테터는 10³ 이상이면 감염균 가능성 있음.
+계속 카테터를 설치하고 있는 환자들은 균이 자라기 쉽고 여러 균종들이 나올 수 있음.
+- 세균이
+호중구(PMNL) 속에 들어있다는 것은 몸에서 병원균으로 파악했다는 것.
+-> 호중구 속에 들어있는 세균은 PP로 볼 수 있음.
+- LE에 양성이면 감염균이 있을 가능성이 있음.
+but, 무증상 균뇨증은 LE가 대개 음성으로 나올 수 있음.
+- 유치 카테터는 LE 증세 유무가 중요.
+증세가 있으면 의미를 두고(=배양) 증세가 없으면 배양할 가치가 없다고 판단.
+- PP가 PC보다 적을 때 감염균일 가능성이 없다고 봄.
+- 무증상 균뇨증일 경우, PP가 PC보다 적으면서 PP<10⁵일 때 감염균일 가능성이 없다고 봄
+<22기출>
+<21기출>
+15
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 유치 카테터를 한 환자는 증세가 없더라도 매주 1번씩 배양을 해줘야 한다.
+② 방광염이 있는 여자 환자의 colony count가 20000 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 있다.
+③ 호중구 속에 병원균일 가능성이 있는 세균이 들어있으면 감염균일 가능성이 있다.
+④ 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 900 CFU/ml 이상이면 감염균일 가능성이 있다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 있다.
+답 : ②,③,⑤
+<20기출>
+03
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 유치 카테터를 한 환자는 증세가 없더라도 매주 1번씩 배양을 해줘야 한다.
+② 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 100,000 이상 CFU/ml 이면 감염균일 가능성이 있다.
+③ 호중구 속에 병원균일 가능성이 있는 세균이 들어있으면 감염균일 가능성이 없다.
+④ 방광염이 있는 여자 환자의 colony count가 500 CFU/ml 이고 요분석 leukocyte esterase 시험에 음성이면 감염균일 가능성이 있다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 없다.
+답 : ②
+<19기출>
+74
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 병원균일 가능성이 있는 세균 수가 오염균일 가능성이 있는 세균 수보다 적으면 감염균일 가능성이 없다.
+② 요로감염이 있는 남자환자의 colony count가 20,000 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 없다.
+③ 호중구 속에 병원균일 가능성이 잇는 세균이 들어있으면 감염균일 가능성이 없다.
+④ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 없다.
+⑤ 방광염이 있는 여자 환자의 colony count 가 900 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 없다.
+답 : ①
+69
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+<배양조건별 배지표면에서의 증식정도>
+공기환경 -
+양초단지나5~10%CO2 +~ 2+
+5%O2+10%CO2+85%N2 4+
+무산소성 -
+① Clostridium tertium
+② E.coli
+③ Campylobacter jejuni
+④ Micrococcus luteus
+⑤ Bacteroides fragilis
+답: ③
+주어진 조건에 따르면 이 균은 미산소성 세균에 해당하며 이에 해당하는 대표적인 균으로는 Campylobacter jejuni가 있습니다.
+해당 내용은 계속해서 기출되는 내용이니 관련이론 표 자체를 외우는 것이 좋을 것 같습니다.
+5. 배양조건에 따른 세균 분류
+(1) 배양조건에 따른 세균 분류
+obligate
+aerobes
+facultative
+anaerobes
+anaerobe
+microaerophiles
+obligate
+anaerobes
+aerotolerant
+anaerobes
+이름
+절대 산소성,
+호기성
+조건무산소성,
+통형혐기성
+절대무산소성,
+절대혐기성
+산소허용세균
+미산소성,
+미호기성세균
+산소
+조건
+공기 쪽에 밀집
+-> 산소가 있어야
+잘 자람
+산소 상관없이
+잘 자람
+산소가 없어야
+잘 자람
+산소 상관없이
+자람
+-> 산소 있어도
+견딜 수 있음
+- 산소가 필요하지만,
+호기성 배양기내
+고체 배지 표면에서는
+자라지 못함
+(=20% 산소는 너무 많고,
+낮은 농도의 산소 필요)
+무산소성 조건에서는
+성장이 빈약함
+산소 쪽에서
+더 잘 자람
+공기와 접하는
+부분은 못 자람
+산소 없는 쪽에서
+더 잘 자람
+증식
+모습
+- facultative anaerobes : 산소 상관없이 잘 자란다.
+- obligate anaerobes : 꼭 혐기성배양을 해주어야 한다. 23Pま
+- 한글 용어로 기억을 해둬야 한다.
+cf) 옛날에는 공기가 싫어한다고 해서 혐기성 세균이라고 불렀는데 사실 산소가 중요한 것이므로 무산소성이라고 명칭을 바꿨다. / 시험관 표면이 공기가 많음을 의미.
+(2) 세균 증식에 대한 산소의 영향 표 하나하나 다 읽으셨습니다!
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식정도
+공기환경
+(호기조건)
+양초단지나
+5~10% CO2
+(공기 + CO2)
+5%O2+10%CO2+85% N2
+(미산소성 조건)
+(산소가 더 적어진 곳)
+무산소성
+(혐기조건)
+절대산소성
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성
+Campylobacter jejuni
+-
+(CO2없어서)
++ ~ 2+
+4+
+-
+조건무산소성
+Escherichia coli 23Pま
+4+
+4+
+4+
+3+
+산소허용
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성
+Bacteroides Fragilis 23Pま 22ま
+-
+-
+-
+4+
+증식 정도 : 4+ 양호, 3+ 또는 2+ 중증도, 1+ 불량, +/- (애매) 극히 불량, - 증식 안됨
+일반적으로 5% CO2 인큐베이터를 사용하기 때문에 대부분의 세균을 키울 수 있지만 절대무산소성 세균은 키울 수 없다. 23Pま
+pf) aerobic culture하는 경우는 거의 없지만 절대 산소성의 양이 적을 때 의뢰 할 수 있음
+<22기출>
+<21기출>
+22
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Clostridium tetium
+⑤ Bacteroides fragilis
+답: ⑤
+<20기출>
+17
+아래와 같은 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가?
+배양 조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나 5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+4++
+2++
++/-
+-
+① 절대산소성
+② 미산소성
+③ 조건무산소성
+④ 산소허용
+⑤ 절대무산소성
+답 : ①
+<19기출>
+02
+무산소성 분리주(anaerobe isolates) 4균주(A, B, C, D)로 Aerotolerance testing을 하였다. 2개의 배지를 각각 4등분하여 각 균주를 각 Quadrant(사분면)에 각각 접종하였다. 좌측 배지는 무산소성 단지에서 18~24시간동안 배양하고 오른쪽 배지는 candle jar에서 산소성 배양하였다.
+D 균주에 대해 더 정확히 알기 위해 배양조건별 배지 표변에서의 증식 정도를 검사한 결과 아래와 같이 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가?
+배양 조건별 배지 표면에서의 증식정도
+공기 환경
+영초단지나
+5~10% CO2
+5% O2 + 10% CO2
++ 85% N2
+무산소성
+4++
+2++
++/-
+-
+① 절대산소성
+② 미산소성
+③ 조건무산소성
+④ 산소허용
+⑤ 절대무산소성
+답 : ①
+72
+아래의 양상을 보이는 세균을 다음 중 어디에 속해있는지 아래에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나 5~10%
+5% +10% + 85%
+무산소성
+-
++ ~ 2+
+4+
+-
+① Obligate aerobe (절대 산소성, 호기성)
+② Obligate anaerobe (절대 무산소성, 절대혐기성)
+③ Aerotoloerant anaerobe (산소허용 세균)
+④ Facultative anaerobe (조건무산소성 세균, 통성혐기성 세균)
+⑤ Microaerophile (미산소성, 미호기성 세균)
+답 : ⑤
+<18기출>
+84
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+답 : ⑤
+<17기출>
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 : ②
+<15기출>
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균
+답 : 3)
+<22기출> 여기서부터 장숙진 교수님 문제입니다.
+19
+Throat culture를 하기 위해 swab으로 검체를 채취하는 과정이다 옳은 것은?(3)
+① 입을 크게 벌리고 e(이) 소리를 내게 한다.
+② 혀에 설압자를 대는 것은 공간을 넓게 확보하기 위함이다.
+③ 다른 구조물들이 많으므로 uvula에 닿는 것은 어쩔 수 없는 현실로 받아들인다.
+④ Uvula뒤와 peritonsilar pillar 사이 점막에 swab를 넣는다.
+⑤ 다른 normal flora에 오염되지 않게 streptococcus를 채취한다.
+답: ➁, ➃, ➄
+➀ 입을 크게 벌리고 ‘아’ 소리를 내게 해야 하므로 틀린 선지입니다.
+➁ 설압자를 사용해 혀를 눌러 혀에 닿지 않도록 하므로 맞는 선지입니다.
+➂ oropharynx의 다른 점막이나 혀에 닿지 않게 해야 하므로 틀린 선지입니다.
+➃ peritonsilar fossa에 swab를 넣어야 하므로 맞는 선지입니다.
+➄ throat 안의 normal flora에 오염되지 않고 streptococcus를 채취해야 하므로 맞는 선지입니다.
+10. 검체 채취 방법 19Pま
+∘ throat 안의 normal flora에 오염되지 않고 streptococcus를 채취해야 함
+: oropharynx의 다른 점막이나 혀에 닿지 않게 해야 함
+∘ throat의/ 입 안의 peritonsilar fossa에서 swab를 넣음
+∘ 혀 등에 닿지 않도록 함
+← 입을 크게 벌리고 ‘아’ 소리를 내게 한 후 설압자 이용(혀를 눌러 혀에 닿지 않도록)
+2번 호중구 속에 병원균일 가능성이 있는 세균이 들어있으면 감염균일 가능성이 없다.
+3번 무증상 균뇨증이 있는 당뇨병 환자에서 700CFU/ml이상이면 감염균일 가능성이 있다.
+참고하실 분들은 보시길 바랍니다.
+➀ potential pathogen이 potential contaminant보다 적으면 의미가 없으므로 틀린 선지입니다.
+➁ 요로감염이 있는 남자 환자의 경우, colony count가 1000CFU/ml 이상이고 요분석 leukocyte esterase 양성이면 감염균일 가능성이 있으므로 틀린 선지입니다.
+➂ 유치 카테터 환자의 경우 1000CFU/ml 이상이고 별다른 감염 징후가 없으면 감염균일 가능성이 없으므로 틀린 선지입니다.
+➃ urine 시험지봉 검사에서 leukocyte esterase 검사에서 양성이면 감염균일 가능성이 있으므로 틀린 선지입니다.
+➄ 방광염이 있는 여자 환자의 경우, colony count가 100CFU/ml 이상이고 요분석 leukocyte esterase가 양성이면 감염균일 가능성이 있으므로 맞는 선지입니다.
+3. 요 배양을 정량적으로 하는 이유와 그 해석기준 22pま21pま16ま_62/12ま_65/11ま_92/17ま
+(1) 이유 : clean-voided midstream urine 검체를 받을 때 urethra의 normal flora로 contamination이
+되기 때문에 오염균과 병원균을 감별하기 위해 colony count
+(2) 요배양 해석기준 (정량배양상 colony count 의의) 22pま21ま20ま 빈출, 표 꼭 암기해주세요!
+- low count&여러 균 섞여있음 : 오염균 (urethra의 normal flora)
+vs high count : 병원균 ( ≥105 CFU/ml) 22pま 질문하심 어느 균일 때 low&high인지
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10² (좀 낮음)
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 :
+백혈구가 병원균으로 판단했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+(남자는 여자보다
+구조 simple)
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³
+(여러 균종이
+분리될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+cf) PP : potential pathogen (감염가능 균종) - ex) E. coli : UTI에서 가장 흔한 원인균
+PC : potential contaminant(오염 가능 균종)
+LE : 요분석 leukocyte esterase 시험 (감염 등의 이유로 leukocyte에서 만들어짐, 오줌에서 검사)
+CFU : colony forming unit, Straight 카테터 : 짧은 기간 유지하는 도뇨관
+유치 카테터(foley catheter) : 장기간 유지하는 도뇨관
+※ 요 배양 해석 기준 설명(22 : 이전 원이 쓴 내용인데 잘 정리되어 남겨 두었습니다.)
+(표에 잘 정리되어 있지만 이해를 위해 교수님께서 설명해주신 내용을 풀어서 정리했습니다.)
+- 요검체와 환자의 상황에 따라 세균 수 기준이 다름
+- 방광염 있고 sexually active한 여성 환자에서는 colony count가 좀 낮을 수 있으며
+PP가 10² 이상이면 감염균일 가능성 있음
+- 신우신염 여자는 PP가 10⁵ 이상이면 감염균일 가능성 있음
+- UTI의 가장 흔한 원인균은 E.coli인데(PP)
+E.coli가 신우신염 여자의 중간뇨에서 10⁵ 이상 나왔으면 감염균일 가능성 있음.
+- 남자의 경우 구조가 simple해서 pp가 10³ 이상이면 감염균 가능성 있음.
+- straight 카테터는 sampling을 위해서 일시적으로 집어넣었다가 빼는 것.
+PP가 10² 이상이면 감염균 가능성 있음.
+- 유치 카테터는 10³ 이상이면 감염균 가능성 있음.
+계속 카테터를 설치하고 있는 환자들은 균이 자라기 쉽고 여러 균종들이 나올 수 있음.
+- LE에 양성이면 감염균이 있을 가능성이 있음.
+but, 무증상 균뇨증은 LE가 대개 음성으로 나올 수 있음.
+- 유치 카테터는 LE 증세 유무가 중요.
+증세가 있으면 의미를 두고(=배양) 증세가 없으면 배양할 가치가 없다고 판단.
+- PP가 PC보다 적을 때 감염균일 가능성이 없다고 봄.
+- 무증상 균뇨증일 경우, PP가 PC보다 적으면서 PP<10⁵일 때 감염균일 가능성이 없다고 봄
+- 세균이 호중구(PMNL) 속에 들어있다는 것은 몸에서 병원균으로 파악했다는 것.
+-> 호중구 속에 들어있는 세균은 PP로 볼 수 있음.
+교수님께서 굉장히 여러 번 강조하셨던 쉬운 문제였습니다.
+CSF는 절대 냉장 보관해서는 안 됩니다. 그 이유는 meningitis가 의심될 때 CSF가 검체로 사용되어 배양되는데 meningitis의 원인균인 H. influenza와 N. meningitidis는 운반 지연 또는 온도 변화 시 쉽게 죽기 때문입니다. meningococci, gonococci가 나올 수 있는 검체는 저온 건조에 약하므로 냉장 보관하면 안된다고 생각하시면 됩니다.
+냉장 보관이 가능한 검체와 불가한 검체는 교수님께서 계속 강조해오셨기 때문에 아래 표를 통해 구분해서 외워두시기 바랍니다.
+17 척수액의 세균배양 의뢰 시 검체 수송의 주의점 ま
+‘부득이한 경우에는’
+냉장보관이 가능한 것
+절대 냉장보관 하면 안되는 것 20Pま19Pま
+= 반드시 채취 즉시 검사실로 운반, 접종
+검체의 종류
+urine
+(2시간 이상 지연시)
+- bacterial meningitis 환자의 CSF
+synovial, pericardial fluid 검체
+urethral, cervical discharge
+new born eye discharge
+-
+meningococci, gonococci가 나올 수 있는 검체
+: 저온 건조에 약한 검체
+- 척수액 채취 즉시 검사실에 운반하여 접종해야 하며 검체를 냉장 보관하면 안됨. 20Pま
+- 척수액을 냉장보관하면 안되는 이유
+∘척수액은 meningitidis가 의심될 때 검체로 사용되어 배양됨
+∘meningitidis의 원인균인 H. influenza와 N. meningitidis는 운반 지연 또는 온도 변화 시 쉽게 죽음
+→ 냉장보관 또는 상온보관 둘 다 좋지 않기 때문에 검사실로 빨리 운반해서 접종하는 게 가장 좋음
+질문) 운반이 지연되면 냉장보관해야 하는 것 : urine 배양 21Pま 22Pま
+22 : 10페이지 요 채취 내용과 비교하며 공부해보시길 바랍니다.
+– clean-catch midstream urine은 normal flora가 있는 urethra를 거쳐서 나옴
+-> urine은 병균 입장에서 영양분 많은 환경이라 균이 잘 증식하여 colonic count 변하는데
+count가 높으면 pathogen으로 생각할 수 있음
+-> 즉시 검사하거나 냉장보관해야 과도증식을 막을 수 있음.
+(옛날 야마라고 하시며 CSF와 urine 구분하라고 하셨음)
+20. 적절한 검체 운송방법 20,19,21P 22Pま 11ま_91 / 10ま_19 / 09ま_1 / 07ま_14 / 02ま_2
+핵심을 정리한 표입니다. 아래 추가 내용도 꼭 읽어주세요
+시간
+운송 방법
+가능한 한 빨리, 2시간 내에 검사실 도착
+- transport media : swab 넣기
+- anaerobic containment : 무산소 배양시 사용
+- 냉장 보관 : 부득이하게 지연된 urine 운반시
+∘ 절대 냉장보관 하면 안되는 검체 주의
+① 채취 즉시 빠르게(2시간 내에) 검사실로 보내서 접종되어야 하는 이유
+- 생존력이 약한 균의 사멸을 방지
+- 검체 저장 중 다른 오염균의 과도한 증식을 방지
+-> 균량도 중요한 검사기준, 오염균이 병원균 행세를 하는 것을 방지
+② 냉장 보관 22Pま21ま
+‘부득이한 경우에는’
+냉장보관이 가능한 것
+절대 냉장보관 하면 안되는 것 20Pま19Pま
+= 반드시 채취 즉시 검사실로 운반, 접종
+검체의 종류
+urine
+(2시간 이상 지연시)
+- bacterial meningitis 환자의 CSF
+synovial, pericardial fluid 검체
+urethral, cervical discharge
+new born eye discharge
+-
+meningococci, gonococci가 나올 수 있는 검체
+: 저온 건조에 약한 검체
+22Pま ‘다음 중 냉장보관 하면 안되는 검체는?‘ 과 같은 문제가 옛날에 많이 나왔다고 하셨습니다
+③ 검체 운반 및 처리 지연시 결과
+- 자라기 까다로운 균은 죽고, 잘 자라는 균은 증식하여 결과가 달라지게 됨.
+ex) 자라기 까다로운 균 : N.gonorrhoeae
+잘 자라는 균 : enteric gram-negative bacilli
+<21 기출>
+<15기출>
+71. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+1)혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다.
+2)아침 첫소변이 바람직하다.
+3)24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다.
+4)요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterication이 바람직하다.
+5)요검체를 채취한 지 2시간 내에 배지에 접종하며 이것이 여의치 않을 때는 incubator에 보관한다.
+1) clean-voided midstream specimen
+2) 아침 첫 소변이 바람직함 (균이 농축되어 있으므로)
+3) catheterization은 바람직하지 않으며 (Ascending Infection될 수 있으므로)
+혐기성 세균에 의한 감염이 의심되면 suprapubic aspiration을 할 수 있음
+4) 세균배양검사는 즉시 시행하며, 여의치 않을 때는 냉장보관
+정답 : 2)번
+해설 : 세균검사를 위한 요 채취법 ( 7p)
+<13기출>
+22. 세균 검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ 아침 첫소변이 바람직하다
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기 위해 catheterization이 바람직하다
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 incubator에 보관한다.
+22. 정답 ③ <주제 10 7p>
+① : 혐기성 세균 의심시는 suprapubic aspiration
+② : 농축은 아침 첫소변
+④ : catheterization이 오염의 주범
+⑤ : 여의치 않을때는 냉장보관 실시
+정답 3번
+11ま_91. 세균배양 검체의 검체운송 방법에 대한 다음 설명 중 바른 것은?
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+11ま_91. 답① <주제 12. 8P >
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+⇒ 검사실에 도착! 같은 뜻으로 해석해도 될듯해요.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+⇒ meningococci, gonococci가 나올수 있는 검체는 냉장하면 절~~~~대!!!!! 안되요.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+⇒ 운반배지에 넣어서 이동한답니다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⇒ 요를 배지로 균이 성장하므로 냉장보관!!!!
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+⇒ 요건 바이러스용이랍니다. (^^)
+22
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Clostridium tetium
+⑤ Bacteroides fragilis
+답: ⑤
+#장숙진P-세균 증식에 대한 산소의 영향(일반세균배양검사)
+18 기출과 완전히 동일한 문제였습니다. 해당 표에 따르면 균이 혐기 조건에서만 자라고 나머지 다른 환경에서 자라지 않으므로 절대무산소성 세균에 해당하며 이에 해당하는 대표적 균으로 Bacteroides fragilis가 있습니다.
+21,20,19,18,17,15년에 계속해서 출제되어온 장숙진 교수님의 대표적인 왕마 문제입니다. 아래 관련 이론 표의 조건을 보고 어떤 세균인지와 대표적인 세균 예 숙지해 주셔야 합니다.
+(2) 세균 증식에 대한 산소의 영향 22Pま21Pま20Pま19Pま
+P : 시험문제 내기 좋게 생겼죠? // 표 하나하나 다 읽으셨습니다!
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식정도
+공기환경
+(호기조건)
+양초단지나
+5~10% CO2
+(공기 + CO2)
+5%O2+10%CO2+85% N2
+(미산소성 조건)
+(산소가 더 적어진 곳)
+무산소성
+(혐기조건)
+절대산소성
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성
+Campylobacter jejuni
+-
+(CO2없어서)
++ ~ 2+
+4+
+-
+조건무산소성
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성
+Bacteroides Fragilis
+-
+-
+-
+4+
+증식 정도 : 4+ 양호, 3+ 또는 2+ 중증도, 1+ 불량, +/- (애매) 극히 불량, - 증식 안됨
+<21기출>
+<20기출>
+02
+무산소성 분리주(anaerobe isolates) 4균주(A, B, C, D)로 Aerotolerance testing을 하였다. 2개의 배지를 각각 4등분하여 각 균주를 각 Quadrant(사분면)에 각각 접종하였다. 좌측 배지는 무산소성 단지에서 18~24시간동안 배양하고 오른쪽 배지는 candle jar에서 산소성 배양하였다.
+D 균주에 대해 더 정확히 알기 위해 배양조건별 배지 표변에서의 증식 정도를 검사한 결과 아래와 같이 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가?
+배양 조건별 배지 표면에서의 증식정도
+공기 환경
+영초단지나
+5~10% CO2
+5% O2 + 10% CO2
++ 85% N2
+무산소성
+4++
+2++
++/-
+-
+① 절대산소성
+② 미산소성
+③ 조건무산소성
+④ 산소허용
+⑤ 절대무산소성
+답 : ①
+<19기출>
+72
+아래의 양상을 보이는 세균을 다음 중 어디에 속해있는지 아래에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나 5~10%
+5% +10% + 85%
+무산소성
+-
++ ~ 2+
+4+
+-
+① Obligate aerobe (절대 산소성, 호기성)
+② Obligate anaerobe (절대 무산소성, 절대혐기성)
+③ Aerotoloerant anaerobe (산소허용 세균)
+④ Facultative anaerobe (조건무산소성 세균, 통성혐기성 세균)
+⑤ Microaerophile (미산소성, 미호기성 세균)
+답 : ⑤
+<18기출>
+84
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+답 : ⑤
+<17기출>
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 : ②
+<15기출>
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균
+답 : 3)
+23
+그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 enterobacterale에 속하는 균은?
+① Bordetella
+② Serratia
+③ Acinetobacter
+④ Pseudomonas
+⑤ Streptobacillus
+답: ②
+#장숙진P-Gram stain에 의한 간단한 세균 분류(일반세균배양검사)
+역시 18년도에 같은 문제가 보기만 다르게 출제된 적 있습니다.
+1번부터 5번 모두 그람음성간균이며, 이중 enterobacterale에 해당하는 것은 ②입니다.
+①,⑤-특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균
+③,④-포도당 비발효 그람음성간균
+그람음성간균 구분하는 것은 자주 빈출되는 문제입니다. 포도당 비발효 그람음성간균을 묻는 문제도 자주 출제되었습니다. 아래 관련 이론의 표는 꼭 숙지해주시고 표 외에 강의안에 따로 적혀있는 있는 균종들도 보기로 출제된 적이 있으니 표 밑의 개념의 주요 균종들도 외워주시는 것이 안전할 것 같습니다.
+4) Gram Stain에 의한 간단한 세균 분류 22pま staphylococci, neisseria가 각각 어디에 속하는지 질문하심
+22 이 분류가 가장 간단히 분류할 수 있는 기준이어서 가끔 시험에 나왔어요 참고하세요
+21王pま 20王pま 王ま, 19Pま17ま_88/15ま_73 / 14ま_68 / 12ま_71 / 09ま_2 / 08ま_11, 22 / 06ま_2 / 05ま_20
+분류
+균종
+Gram 양성 구균
+(Gram positive cocci)
+Staphylococci / Streptococci / Enterococci / Micrococcus /
+기타 그람 양성 구균(Leuconostoc, Pediococcus, Stomatococcus)
+Gram 양성 간균
+(Gram positive bacilli)
+(prof. comment : rod라고도 한다고 하심)
+Bacillus spp. / Corynebacterium / Lactobacillus / Listeria /
+Erysipelothrix / Nocardia
+Gram 음성 구균
+(Gram negative cocci)
+Neisseria / Moraxella catarrhalis
+Gram 음성 간균
+(Gram negative bacilli)
+-Enterobacterale (common한 균) 20王pま
+(Enterobacteriaceae가 Enterobacterale로 바뀌었다고 말씀하심)
+E.coli / Klebsiella / Serratia / Salmonella / Shigella / Yersinia /
+Citrobacter / Enterobacter / Proteus / Providencia / Morganella
+-Nonfermenter (glucose nonfermenting gram negative bacilli) = NFB
+Pseudomonas 15ま / Acinetobacter 17ま
+-Enterobacteriaceae & Nonfermenter 둘 다 속하지 않는 균
+Vibrio / Aeromonas / Plesiomonas / Pasteurella
+-특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균 王ま
+Brucella / Bordetella / Haemophilus / Gardnerella / Eikenella /
+Actinobacillus actinomycetemcomitans / Calymmatobacterium /
+Streptobacillus moniliformis / Francisella / Legionella
+22 가끔 시험문제로 나왔다고 하심
+21ま 위에 있는 표로 보셔도 될 것 같습니다.
+5) Enterobacterale의 주요 균종 Enterobacteriaceae가 Enterobacterale로 이름이 바뀜
+Citrobacter freundii, Citrobacter koseri
+Enterobacter aerogenes, Enterobacter cloacae
+Escherichia coli
+Klebsiella pneumoniae, Klebsiella oxytoca
+Morganella morganii
+Proteus mirabilis
+Salmonella seotype Typhi, Salmonella nontyphoidal seotypes
+Serratia marcescens
+Shigella sonnei, Shigella flexneri
+Yersinia pestis, Yersinia enterocolitica, Yersinia pseudotuberculosis 모든 균을 읽어주심
+6) 포도당 비발효 그람음성 간균의 주요 균종 22검) 모두 선지에 나온 적 있습니다.
+Pseudomonas aeruginosa
+Burkholderia cepacia complex
+Stenotrophomonas maltophilia
+Acinetobacter species
+Moraxella catarrhalis – 22검) 교수님 강의안엔 간균인데, 구균이 맞는 것 같습니다.
+- 특히, Pseudomonas aeruginosa 와 Acinetobacter baumannii는 흔히 발견되는 균
+<20기출>
+<18기출>
+87
+그람 염색상 분홍색으로 염색되는 세균중 enterobacteriaceae에 속하는 세균은?
+① Citrobacter
+② Stenotrophomonas
+③ Acinetobacter
+④ Burkholderia
+⑤ Pseudomonas
+답 : ①
+<17기출>
+88. 그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 Glucose nonfermenter (포도당 비발효균)에 속하는 균은?
+① Citrobacter
+② Listeria
+③ Enterobacter
+④ Acinetobacter
+⑤ Neisseria
+정답 : ④ Acinetobacter
+05) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Salmonella와 Enterobacter X, X
+② Pseudomonas와 Acinetobacter O, O
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Stenotrophomonas와 E.Coli O, X 답 : ②
+08) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Acinetobacter와 Stenotrophomonas O, O
+② Salmonella와 Enterobacter X, X
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Listeria와 E.Coli X, X
+☞ Lactobacillus는 글루코오스를 발효하여 락트산을 생성하는 세균 & 그람양성
+답 : ①
+작년 7번에 해당하는 기출문제
+04
+그람 염색상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 포도당 비발효 그람음성 간균(Nonfermentative Gram-Negative Rods)에 속하는 균은?
+① Citrobacter freundii
+② Enterobacter cloacae
+③ Acinetobacter baumannii
+④ Escherichia coli
+⑤ Klebsiella pneumoniae
+답 : ③
+18년도에는 그람음성간균 중 enterobacteriaceae에 해당하는 것을, 17년도에는 올해 기출처럼 그람음성간균 중 포도당 비발효균에 해당하는 것을 출제하셨습니다. 이렇듯 그람음성간균에 대한 부분은 자주 빈출되는 부분이니 관련이론에 실어둔 표는 꼭 외워주세요.
+22검) 3번 제외 나머지는 Enterobacterale
+2. 그람염색과 세균 배양
+1) Gram stain : 세균의 염색상과 모양, 수효 등을 관찰할 때 가장 흔히 사용.
+Gram(+)균 : crystal violet dye를 탈색 후에도 보유 – violet으로 염색됨
+Gram(-)균 : 탈색 후 crystal violet dye를 보유 X– 대조염색제인 safranin에 의해 red/pink로 염색됨
+2) Gram stain에 의한 간단한 세균 분류
+: Gram 양성 구균, Gram 양성 간균, Gram 음성 구균, Gram 음성 간균
+3) 임상검체에서 흔히 분리되는 세균들의 Gram 염색 소견 ま
+(C) 포도구균(staphylococcus): cluster를 이룸
+(A) 연쇄구균(streptococcus): 사슬 모양
+(E) 페렴구균(streptococcus pnemoniae): 쌍구균(diplococci) 18Q. UTI m/c : E. coli
+(F) 그람음성간균(Gram negative bacilli): 분홍색으로 염색! E.coli 18Pま 그림 주며 균을 물어봄
+4) Gram Stain에 의한 간단한 세균 분류 20王pま 반드시 외워주세요!(교수님 曰)
+王ま, 19Pま17ま_88/15ま_73 / 14ま_68 / 12ま_71 / 09ま_2 / 08ま_11, 22 / 06ま_2 / 05ま_20
+분류
+균종
+Gram 양성 구균
+(Gram positive cocci)
+Staphylococci / Streptococci / Enterococci / Micrococcus /
+기타 그람 양성 구균(Leuconostoc, Pediococcus, Stomatococcus)
+Gram 양성 간균
+(Gram positive bacilli)
+Bacillus spp. / Corynebacterium / Lactobacillus / Listeria /
+Erysipelothrix / Nocardia
+Gram 음성 구균
+(Gram negative cocci)
+Neisseria / Moraxella catarrhalis
+Gram 음성 간균
+(Gram negative bacilli)
+-Enterobacteriaceae 王ま 20王pま
+E.coli / Klebsiella / Serratia / Salmonella / Shigella / Yersinia /
+Citrobacter / Enterobacter / Proteus / Providencia / Morganella
+-Nonfermenter (glucose nonfermenting gram negative bacilli) = NFB
+Pseudomonas 15ま / Acinetobacter 17ま
+-Vibrio / Aeromonas / Plesiomonas / Pasteurella 등
+-특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균 王ま
+Brucella / Bordetella / Haemophilus / Gardnerella / Eikenella /
+Actinobacillus actinomycetemcomitans / Calymmatobacterium /
+Streptobacillus moniliformis / Francisella / Legionella
+5) Enterobacteriaceae의 균종 – 위의 왕마표로만 알아두시면 될 것 같아요! 아래는 참고용입니다.(강의안에 있음)
+Citrobacter freundii, Citrobacter koseri
+Enterobacter aerogenes, Enterobacter cloacae
+Escherichia coli
+Klebsiella pneumoniae, Klebsiella oxytoca
+Morganella morganii
+Proteus mirabilis
+Salmonella seotype Typhi, Salmonella nontyphoidal seotypes
+Serratia marcescens
+Shigella sonnei, Shigella flexneri
+Yersinia pestis, Yersinia enterocolitica, Yersinia pseudotuberculosis
+6) 포도당 비발효 그람음성 간균의 주요 균종 – 왕마표 보세요! 아래는 참고용입니다.(강의안에 있음)
+Pseudomonas aeruginosa
+Burkholderia cepacia complex
+Stenotrophomonas maltophilia
+Acinetobacter species
+Moraxella catarrhalis
+88. 그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 Glucose nonfermenter (포도당 비발효균)에 속하는 균은?
+① Citrobacter
+② Listeria
+③ Enterobacter
+④ Acinetobacter
+⑤ Neisseria
+정답 : ④ Acinetobacter
+05) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Salmonella와 Enterobacter X, X
+② Pseudomonas와 Acinetobacter O, O
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Stenotrophomonas와 E.Coli O, X 답 : ②
+08) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Acinetobacter와 Stenotrophomonas O, O
+② Salmonella와 Enterobacter X, X
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Listeria와 E.Coli X, X
+☞ Lactobacillus는 글루코오스를 발효하여 락트산을 생성하는 세균 & 그람양성
+답 : ①
+<21년도 기출문제>
+15
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 유치 카테터를 한 환자는 증세가 없더라도 매주 1번씩 배양을 해줘야 한다.
+② 방광염이 있는 여자 환자의 colony count가 20000 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 있다.
+③ 호중구 속에 병원균일 가능성이 있는 세균이 들어있으면 감염균일 가능성이 있다.
+④ 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 900 CFU/ml 이상이면 감염균일 가능성이 있다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 있다.
+답 : ②,③,⑤
+① 유치 카테터를 한 환자는 증세가 없으면 배양할 가치가 없습니다.
+② 방광염이 있는 여자의 경우, colony count >10² 이고 LE 양성이면 감염균일 가능성이 있습니다.
+③ 호중구 속에 있다는 것은 병원균으로 인식했다는 것입니다. 22검) 옳은 선지
+④ 신우신염이 있는 여자의 경우 colony count >10⁵ 이상이면 감염균일 가능성이 있습니다.
+⑤ 무증상 균뇨증의 경우 LE 검사 음성이여야 감염균일 가능성이 있습니다.
+22검) 옳은 선지. 무증상 균뇨증의 경우 음성이여도 감염균일 가능성이 있으나, 표 전반적으로 봐도 그렇고 과거 기출을 봐도 옳은 선지라고 봐야 할 것 같습니다.
+3. 요 배양을 정량적으로 하는 이유와 그 해석기준 21pま 16ま_62/12ま_65/11ま_92/17ま_70
+(1) 이유 : clean-voided midstream urine 검체를 받을 때 urethra의 normal flora로 contamination이
+되기 때문에 오염균과 병원균을 감별하기 위해 colony count
+(2) 요배양 해석기준 (정량배양상 colony count 의의) 21Pま20ま19Pま 시험 문제 내기 좋다고 하심
+- low count&여러 균 섞여있음 : 오염균 (urethra의 normal flora)
+vs high count : 병원균 ( ≥105 CFU/ml)
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10² (좀 낮음)
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 :
+백혈구가 병원균으로 판단했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+(남자는 여자보다
+구조 simple)
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³
+(여러 균종이
+분리될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+cf) PP : potential pathogen (감염가능 균종) - ex) E. coli : UTI에서 가장 흔한 원인균
+PC : potential contaminant(오염 가능 균종)
+LE : 요분석 leukocyte esterase 시험 (감염 등의 이유로 leukocyte에서 만들어짐, 오줌에서 검사)
+CFU : colony forming unit, Straight 카테터 : 짧은 기간 유지하는 도뇨관
+유치 카테터(foley catheter) : 장기간 유지하는 도뇨관
+※ 요 배양 해석 기준 설명
+(표에 잘 정리되어 있지만 이해를 위해 교수님께서 설명해주신 내용을 풀어서 정리했습니다.)
+- 요검체와 환자의 상황에 따라 세균 수 기준이 다름
+- 방광염 있고 sexually active한 여성 환자에서는 colony count가 좀 낮을 수 있으며
+PP가 10² 이상이면 감염균일 가능성 있음
+- 신우신염 여자는 PP가 10⁵ 이상이면 감염균일 가능성 있음
+- UTI의 가장 흔한 원인균은 E.coli인데(PP)
+E.coli가 신우신염 여자의 중간뇨에서 10⁵ 이상 나왔으면 감염균일 가능성 있음.
+- 남자의 경우 구조가 simple해서 pp가 10³ 이상이면 감염균 가능성 있음.
+- straight 카테터는 sampling을 위해서 일시적으로 집어넣었다가 빼는 것.
+PP가 10² 이상이면 감염균 가능성 있음.
+- 유치 카테터는 10³ 이상이면 감염균 가능성 있음.
+계속 카테터를 설치하고 있는 환자들은 균이 자라기 쉽고 여러 균종들이 나올 수 있음.
+- LE에 양성이면 감염균이 있을 가능성이 있음.
+but, 무증상 균뇨증은 LE가 대개 음성으로 나올 수 있음.
+- 유치 카테터는 LE 증세 유무가 중요.
+증세가 있으면 의미를 두고(=배양) 증세가 없으면 배양할 가치가 없다고 판단.
+- PP가 PC보다 적을 때 감염균일 가능성이 없다고 봄.
+- 무증상 균뇨증일 경우, PP가 PC보다 적으면서 PP<10⁵일 때 감염균일 가능성이 없다고 봄
+- 세균이 호중구(PMNL) 속에 들어있다는 것은 몸에서 병원균으로 파악했다는 것.
+-> 호중구 속에 들어있는 세균은 PP로 볼 수 있음.
+<20 기출>
+장숙진 교수님이 매년 내시는 문제 유형입니다. 선지를 똑같이 내시지 않고 해마다 조금씩 바꾸어
+출제하시니 관련 이론에 있는 표는 꼭 외워주시기 바랍니다.
+① 유치 카테터를 한 환자는 증세가 없으면 배양을 할 필요가 없습니다.
+② 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 100,000 이상 CFU/ml 이면 감염균일 가능성이 있다. (정답)
+③ 호중구 속에 있다는 것은 병원균으로 인식했다는 것입니다.
+④ 방광염이 있는 여자의 경우, colony count >10² 이고 LE 양성이면 감염균일 가능성이 있습니다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 있습니다.
+3. 요 배양을 정량적으로 하는 이유와 그 해석기준 19Pま 16ま_62/12ま_65/11ま_92/17ま_70
+(1) 이유 : clean-voided midstream urine 검체를 받을 때 urethra의 normal flora로 contamination이
+되기 때문에 오염균과 병원균을 감별하기 위해 colony count
+(2) 요배양 해석기준 (정량배양상 colony count 의의) 20Pま19Pま 표 다 읽으셨습니다
+- low count : 오염균 (urethra의 normal flora) vs high count : 병원균 ( ≥105 CFU/ml)
+[검] 기출을 보니, 진한 선으로 표시된 부분은 확실하게 알아두셔야 합니다.
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10²
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 :
+병원균으로 인식 했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³
+(여러 균종이
+분리될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+cf) PP : potential pathogen (감염가능 균종), PC : potential contaminant( 오염 가능 균종)
+LE : leukocyte esterase 시험 (감염 등의 이유로 leukocyte에서 만들어짐, 오줌에서 검사)
+CFU : colony forming unit, Straight 카테터 : 짧은 기간 유지하는 도뇨관
+유치 카테터(foley catheter) : 장기간 유지하는 도뇨관
+<17기출>
+70. 요배양을 했을 때 보이는 다음 소견 중 감염균일 가능성이 별로 없다고 보이는 것은?
+① 방광염 있는 여자 환자에서 자란 균의 집락수가 500 CFU/ml일 때
+② 요로감염 있는 남자 환자에서 자란 균의 집락수가 2000 CFU/ml일 때
+③ 신우신염 있는 여자 환자에서 자란 균의 집락수가 100,000 CFU/ml일 때
+④ straight 카테터로 채취한 요배양에서 감염가능 균종이 5 CFU/ml 자라고
+요분석 leukocyte esterase 시험에 음성일때
+⑤ 무증상 균뇨증 있는 환자에서 자란 균의 집락수가 100,000 CFU/ml 이상일 때
+<16기출>
+62. 감염균 가능성 없는 것은?
+① 방광염 걸린 여자가 집락균 수 100 이상
+② 카테터 유치 환자가 증상이 없을 때
+③ 신우신염 여자가 100,000 이상
+④ 요로감염 남자가 1,000 이상
+⑤ 무증상 균뇨증 100,000 이상
+16
+부득이한 경우에 냉장보관이 가능한 검체는?
+① CSF
+② Pericardial fluid
+③ Urethral discharge
+④ Cervical discharge
+⑤ Urine
+답 : ⑤
+Urine은 세균배양검사를 즉시 시행하지만 여의치 않을 때는 냉장보관합니다.
+22검) 이 표가 간략하게 정리된 것 같아서 첨부합니다.
+‘부득이한 경우에는’
+냉장보관이 가능한 것
+절대 냉장보관 하면 안되는 것 20Pま19Pま
+= 반드시 채취 즉시 검사실로 운반, 접종
+검체의 종류
+urine
+(2시간 이상 지연시)
+- bacterial meningitis 환자의 CSF
+synovial, pericardial fluid 검체
+urethral, cervical discharge
+new born eye discharge
+-
+meningococci, gonococci가 나올 수 있는 검체
+: 저온 건조에 약한 검체
+10. 세균검사 위한 요 채취법 21Pま 16ま_79/ 15ま_71/ 13ま_22/ 10ま_19/ 08ま_5/ 05ま_2, 재시
+[검] 기출에 계속 나옵니다. 꼭 외워주세요!
+[검] suprapubic aspiration 사진 첨부합니다.
+① clean-voided midstream specimen
+② 아침 첫 소변이 바람직함 : 균이 농축되어 있음 Pま
+③ catheterization은 바람직하지 않음 : normal flora의 ascending infection이 발생 가능
+④ 혐기성(무산소성) 세균에 의한 감염이 의심스러울 때는 suprapubic aspiration을 할 수도 있음
+⑤ 세균배양검사는 즉시 시행하며, 여의치 않을 때는 냉장보관
+냉장보관 하는 이유 : 요는 세균에게 있어 영양분이 많은 장소로 상온에서 이를 배지로 삼아 증식할수 있기 때문에, 냉장보관하여 증식을 막아야 함
+<15기출>
+71. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+1)혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다.
+2)아침 첫소변이 바람직하다.
+3)24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다.
+4)요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterication이 바람직하다.
+5)요검체를 채취한 지 2시간 내에 배지에 접종하며 이것이 여의치 않을 때는 incubator에 보관한다.
+1) clean-voided midstream specimen
+2) 아침 첫 소변이 바람직함 (균이 농축되어 있으므로)
+3) catheterization은 바람직하지 않으며 (Ascending Infection될 수 있으므로)
+혐기성 세균에 의한 감염이 의심되면 suprapubic aspiration을 할 수 있음
+4) 세균배양검사는 즉시 시행하며, 여의치 않을 때는 냉장보관
+정답 : 2)번
+해설 : 세균검사를 위한 요 채취법 ( 7p)
+<13기출>
+22. 세균 검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ 아침 첫소변이 바람직하다
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기 위해 catheterization이 바람직하다
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 incubator에 보관한다.
+22. 정답 ③ <주제 10 7p>
+① : 혐기성 세균 의심시는 suprapubic aspiration
+② : 농축은 아침 첫소변
+④ : catheterization이 오염의 주범
+⑤ : 여의치 않을때는 냉장보관 실시
+정답 3번
+11ま_91. 세균배양 검체의 검체운송 방법에 대한 다음 설명 중 바른 것은?
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+11ま_91. 답① <주제 12. 8P >
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+⇒ 검사실에 도착! 같은 뜻으로 해석해도 될듯해요.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+⇒ meningococci, gonococci가 나올수 있는 검체는 냉장하면 절~~~~대!!!!! 안되요.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+⇒ 운반배지에 넣어서 이동한답니다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⇒ 요를 배지로 균이 성장하므로 냉장보관!!!!
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+⇒ 요건 바이러스용이랍니다. (^^)
+22검) 아래 표 참고하시면 될 것 같습니다.
+시간
+운송 방법
+가능한 한 빨리, 2시간 내에 검사실 도착
+- transport media : swab 넣기
+- anaerobic containment : 무산소 배양시 사용
+- 냉장 보관 : 부득이하게 지연된 urine 운반시
+∘ 절대 냉장보관 하면 안되는 검체 주의
+21. 운반배지(=수송배지,transport medium) 종류, 사용목적 08ま_4/07ま_3/06ま_44/(세균vsVirus 다르다)
+(1) 사용 목적 : 운반 중 별다른 세균 증식 없이 세균의 생존력을 유지
+(2) 종류 (가장 흔히 사용되는 수송 배지)
+세균 배양용 수송배지
+Stuart, Amies, Cary-Blair transport media
+virus 배양용 수송배지
+virl transport system
+ex) herpes virus : sucrose-phosphate-glutamate (SPG)가 들어있는 수송배지
+멀리 떨어진 검사실에서
+mycobacteria 의뢰시
+Sodium borate solution
+Chlamydia 배양용 수송배지
+2SP(0.2M sucrose-0.02M phosphate), SPG(sucrose-phosphate-glutamate)
+17
+아래와 같은 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가?
+배양 조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나 5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+4++
+2++
++/-
+-
+① 절대산소성
+② 미산소성
+③ 조건무산소성
+④ 산소허용
+⑤ 절대무산소성
+답 : ①
+밑의 표에서 산소의 영향 또는 세균의 예를 물어보는 문제입니다. 21,20,19,18,17,15년에 계속해서 출제되어온 장숙진 교수님의 대표적인 왕마 문제입니다. 반드시 숙지해주세요.
+(2) 세균 증식에 대한 산소의 영향 21Pま20Pま19Pま
+P : 시험문제 내기 좋게 생겼죠? // 표 하나하나 다 읽으셨습니다!
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식정도
+공기환경
+(호기조건)
+양초단지나
+5~10% CO2
+(공기 + CO2)
+5%O2+10%CO2+85% N2
+(미산소성 조건)
+(산소가 더 적어진 곳)
+무산소성
+(혐기조건)
+절대산소성
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성
+Campylobacter jejuni
+-
+(CO2없어서)
++ ~ 2+
+4+
+-
+조건무산소성
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성
+Bacteroides Fragilis
+-
+-
+-
+4+
+증식 정도 : 4+ 양호, 3+ 또는 2+ 중증도, 1+ 불량, +/- (애매) 극히 불량, - 증식 안됨
+<20 기출>
+밑의 표에서 산소의 영향 또는 세균의 예를 물어보는 문제입니다. 20,19,18,17,15년에 계속해서 출제되어온 장숙진 교수님의 대표적인 왕마 문제입니다. 반드시 숙지해주세요.
+5. 배양조건에 따른 세균 분류
+(2) 세균 증식에 대한 산소의 영향 20Pま19Pま
+P : 이런 조건인데 무슨 종류의 세균인가 묻는 문제 나왔었죠?!!!!
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식정도
+공기환경
+(호기조건)
+양초단지나
+5~10% CO2
+(공기 + CO2)
+5%O2+10%CO2+85% N2
+(microaerophile 조건)
+(산소가 더 적어진 곳)
+무산소성
+(혐기조건)
+절대산소성
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성
+Campylobacter jejuni
+-
+(CO2없어서)
++ ~ 2+
+4+
+-
+조건무산소성
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성
+Bacteroides Fragilis
+-
+-
+-
+4+
+증식 정도 : 4+ 양호, 3+ 또는 2+ 중증도, 1+ 불량, +/- (애매) 극히 불량, - 증식 안됨
+<18기출>
+84. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+<17기출>
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 : ②
+<15기출>
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균
+답 : 3)
+19
+아래 그림의 구모양 균은?
+① Staphylococcus aureus
+② Escherichia coli
+③ Neisseria Gonorrhea
+④ Klebsiella pneumoniae
+⑤ Acinetobacter baumannii
+답 : ③
+Neisseria Gonorrhea(임균)은 분홍색으로 염색되고 모양이 diplococci인 것이 특징입니다.
+7) 임균의 그람염색 형태 및 해석 ま그림
+- 그람염색시 WBC의 핵 –> 분홍색으로 염색됨
+그러나 smear가 두껍게 됐다면 염색이 진하게 되어서 보라색으로도 보일 수 있기에 그런 부분은 제외하고 핵이 분홍색으로 보이는 field에서 관찰.
+색이 좋지 못한 사진. 분홍색이라 생각하세요!
+염색 – pink / 모양 – diplococci
+PMNL이 잡아먹은 상태인 것 확인 – intracellular
+Gram(-) intracellular diplococci
+-> urethral discharge이면
+➀ 男 : Neisseria Gonorrhea(임균) 확실!!
+➁ 女 : 추가검사 필요
+- 남성 : urethral exudate 그람염색 시 intracelluar(PMNL 내) gram(-) diplococci가 보이면
+gonorrheae 감염으로 진단 O (gonorrheae 진단에 sensitive, specific 함) 19Pま
+- 여성 : vaginal or cervical smear를 gram stain으로 gonorrheae를 R/O하는 것은 절대 추천 안함.
+(sensitivity와 specificity 없음) 즉, gram stain 결과로 진단 안됨! 21Pま
+올해 처음 출제된 사진입니다.
+<20년도 기출문제>
+01
+배양검사를 위한 적절한 검체 채취요령에 대한 다음 진술 중 옳은 것은?
+① 검체량은 병원균 분리율과 별 관련성이 없다.
+② 주위의 조직이나 기관, 분비물 등으로 오염되는 것을 최소화하여 채취해야 한다.
+③ swab 검체는 검체질이 좋아 널리 사용된다.
+④ Typhoid fever 의심 시 발병 1주에 stool culture를 하는 것이 좋다.
+⑤ 창상배양 시 주사기로 검체를 흡인하는 것은 -
+답 : ②
+장숙진P – 적절한 검체 채취요령 (일반 세균배양 검사)
+이 파트에서의 최근 기출 경향은 장소별 배양 검체로 적절한 것을 고르는 것이었지만 올해는 적절한 검체 채취요령을 출제하셨습니다. 17년도 기출에 비슷한 문제가 있으니 같이 풀어보시고 공부하시면 좋을 듯 합니다.
+① 검체량은 많을수록 병원균 분리율이 높아집니다.
+② 주위의 조직이나 기관, 분비물 등으로 오염되는 것을 최소화하여 채취해야 한다. (정답)
+③ swab 검체는 다른 검체 채취 방법에 비해, 검체량을 많이 얻지 못합니다.
+④ Typhoid fever 의심 시 발병 1주에는 blood culture, 2주에 urine & stool culture를 하는 것이 좋습니다.
+22검) ⑤ 창상배양시 주사기로 흡인하는 것이 swab보다 좋습니다. 부득이하게 swab을 할 경우 소독을 하고 깊이 넣어서 채취해야합니다.
+7. 적절한 검체 채취 요령 02ま_20/ 여러 문제 포함되어 나옴!
+(1) 채취시 요령
+① 실제 감염 장소에서 채취 ex) sputum
+② 주변 조직, 기관, 분비물 등으로부터 오염된 것을 최소화하여 채취해야 함
+③ 충분량 채취해야 하고, 검체량 많을수록 병원균 분리율 높아짐
+ex) rectal swab보다 feces가 더 좋은 검체
+swab한 것보다 주사기로 흡인(aspiration)한 pus, exudat가 더 좋은 검체
+[검] : swab은 면봉으로 닦아내는 방법으로 뒤에 가서 더 자세하게 배웁니다.
+여기서는 다른 검체 채취 방법에 비해, 검체량을 많이 얻지 못한다 정도로 아시면 됩니다.
+④ 검체 채취 시기 고려
+- 항생제 투여 전 & 병의 시기에 따라 적절한 검체 채취 19Pま
+- 발생 시기에 따라 병원체의 위치가 달라짐
+ex) Typhoid fever의 검체 채취 시기에 따른 채취 방법
+발병 1주
+발병 2~3주
+blood culture
+urine & stool culture
+⑤ 검체 채취 용기 : 새지 않고 완전히 닫히는 멸균 용기
+(2) 기록
+- 검체표지(label)와 slip을 잘 쓸 것
+- 기록 내용 : age, sex, chart No. 검체 채취 장소, 날짜, 진단명(의심균), 주치의名 등
+- 특이한 병원균 감염시 균을 꼭 알아야 한다. 중요하면 전화로도 알려야 한다.
+#17년 69번
+69. 적절한 검체 채취요령에 대한 다음 설명 중 옳은 것은?
+① 하기도 감염시 sputum이나 saliva 검체로 배양하는 것이 좋다.
+② 실제 감염 장소에서 채취되어야 한다.
+③ 검체 채취 중 주위의 분비물 등으로 오염되는 것은 별 문제가 되지 않는다.
+④ swab 검체가 주사기에 직접 흡인한 serous exudate나 검체의 질은 비슷하다.
+⑤ rectal swab이 feces보다 좋다.
+답 : ②
+02
+무산소성 분리주(anaerobe isolates) 4균주(A, B, C, D)로 Aerotolerance testing을 하였다. 2개의 배지를 각각 4등분하여 각 균주를 각 Quadrant(사분면)에 각각 접종하였다. 좌측 배지는 무산소성 단지에서 18~24시간동안 배양하고 오른쪽 배지는 candle jar에서 산소성 배양하였다.
+D 균주에 대해 더 정확히 알기 위해 배양조건별 배지 표변에서의 증식 정도를 검사한 결과 아래와 같이 결과가 나왔다면 이 균은 아래 보기 중 어디에 해당하는가?
+배양 조건별 배지 표면에서의 증식정도
+공기 환경
+영초단지나
+5~10% CO2
+5% O2 + 10% CO2
++ 85% N2
+무산소성
+4++
+2++
++/-
+-
+① 절대산소성
+② 미산소성
+③ 조건무산소성
+④ 산소허용
+⑤ 절대무산소성
+답 : ①
+밑의 표에서 산소의 영향 또는 세균의 예를 물어보는 문제입니다. 20,19,18,17,15년에 계속해서 출제되어온 장숙진 교수님의 대표적인 왕마 문제입니다. 반드시 숙지해주세요.
+5. 배양조건에 따른 세균 분류
+(2) 세균 증식에 대한 산소의 영향 20Pま19Pま
+P : 이런 조건인데 무슨 종류의 세균인가 묻는 문제 나왔었죠?!!!!
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식정도
+공기환경
+(호기조건)
+양초단지나
+5~10% CO2
+(공기 + CO2)
+5%O2+10%CO2+85% N2
+(microaerophile 조건)
+(산소가 더 적어진 곳)
+무산소성
+(혐기조건)
+절대산소성
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성
+Campylobacter jejuni
+-
+(CO2없어서)
++ ~ 2+
+4+
+-
+조건무산소성
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성
+Bacteroides Fragilis
+-
+-
+-
+4+
+증식 정도 : 4+ 양호, 3+ 또는 2+ 중증도, 1+ 불량, +/- (애매) 극히 불량, - 증식 안됨
+<18기출>
+84. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+<17기출>
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 : ②
+<15기출>
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균
+답 : 3)
+03
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 유치 카테터를 한 환자는 증세가 없더라도 매주 1번씩 배양을 해줘야 한다.
+② 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 100,000 이상 CFU/ml 이면 감염균일 가능성이 있다.
+③ 호중구 속에 병원균일 가능성이 있는 세균이 들어있으면 감염균일 가능성이 없다.
+④ 방광염이 있는 여자 환자의 colony count가 500 CFU/ml 이고 요분석 leukocyte esterase 시험에 음성이면 감염균일 가능성이 있다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 없다.
+답 : ②
+장숙진 교수님이 매년 내시는 문제 유형입니다. 선지를 똑같이 내시지 않고 해마다 조금씩 바꾸어
+출제하시니 관련 이론에 있는 표는 꼭 외워주시기 바랍니다.
+① 유치 카테터를 한 환자는 증세가 없으면 배양을 할 필요가 없습니다.
+② 신우신염이 있는 여자환자의 요배양에서 자란 균의 colony count가 100,000 이상 CFU/ml 이면 감염균일 가능성이 있다. (정답)
+③ 호중구 속에 있다는 것은 병원균으로 인식했다는 것입니다.
+④ 방광염이 있는 여자의 경우, colony count >10² 이고 LE 양성이면 감염균일 가능성이 있습니다.
+⑤ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 있습니다.
+3. 요 배양을 정량적으로 하는 이유와 그 해석기준 19Pま 16ま_62/12ま_65/11ま_92/17ま_70
+(1) 이유 : clean-voided midstream urine 검체를 받을 때 urethra의 normal flora로 contamination이
+되기 때문에 오염균과 병원균을 감별하기 위해 colony count
+(2) 요배양 해석기준 (정량배양상 colony count 의의) 20Pま19Pま 표 다 읽으셨습니다
+- low count : 오염균 (urethra의 normal flora) vs high count : 병원균 ( ≥105 CFU/ml)
+[검] 기출을 보니, 진한 선으로 표시된 부분은 확실하게 알아두셔야 합니다.
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10²
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 :
+병원균으로 인식 했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³
+(여러 균종이
+분리될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+cf) PP : potential pathogen (감염가능 균종), PC : potential contaminant( 오염 가능 균종)
+LE : leukocyte esterase 시험 (감염 등의 이유로 leukocyte에서 만들어짐, 오줌에서 검사)
+CFU : colony forming unit, Straight 카테터 : 짧은 기간 유지하는 도뇨관
+유치 카테터(foley catheter) : 장기간 유지하는 도뇨관
+<17기출>
+70. 요배양을 했을 때 보이는 다음 소견 중 감염균일 가능성이 별로 없다고 보이는 것은?
+① 방광염 있는 여자 환자에서 자란 균의 집락수가 500 CFU/ml일 때
+② 요로감염 있는 남자 환자에서 자란 균의 집락수가 2000 CFU/ml일 때
+③ 신우신염 있는 여자 환자에서 자란 균의 집락수가 100,000 CFU/ml일 때
+④ straight 카테터로 채취한 요배양에서 감염가능 균종이 5 CFU/ml 자라고
+요분석 leukocyte esterase 시험에 음성일때
+⑤ 무증상 균뇨증 있는 환자에서 자란 균의 집락수가 100,000 CFU/ml 이상일 때
+<16기출>
+62. 감염균 가능성 없는 것은?
+① 방광염 걸린 여자가 집락균 수 100 이상
+② 카테터 유치 환자가 증상이 없을 때
+③ 신우신염 여자가 100,000 이상
+④ 요로감염 남자가 1,000 이상
+⑤ 무증상 균뇨증 100,000 이상
+<19년>
+70
+감염질환을 일으키는 병원균을 확진하는데 있어 가장 중요한 단계는?
+① 검체를 적절히 채취하는 단계
+② 검체를 빨리 운송하는 단계
+③ 검체를 배지에 적절히 접종하는 단계
+④ 배양된 균의 균종을 정확히 동정하는 단계
+⑤ 배양된 균의 항생제감수성 검사를 정확히 하는 단계
+답 : ①
+병원균을 확진하는데 있어 가장 중요한 단계는 검체를 적절히 채취하는 단계입니다.
+6-1. 감염질환을 일으키는 병원균을 확진하는데 있어 가장 중요한 단계 19Pま
+1) 검체를 적절히 채취하는 것이 가장 중요한 단계 19Pま
+① 정확한 위치 : eg) 가래대신 침으로 채취를 하면 하부 호흡기관의 결과를 얻을 수 없다.
+② 항생제 치료가 이미 이뤄지고 있다면 충분한 양이 나오지 않는다. (위음성)
+③ 폐렴인 경우 환자에게 충분히 설명을 한 후, 깊은 기침을 유도해서 하기도에서 채취해야 한다.
+2) 빨리 운송하는 것이 그 다음으로 중요
+- 시간이 지체 되면 균의 분포가 바뀔 수 있다.
+71
+다음의 각 장소별 배양 검체로 적합한 검체를 고르시오
+Anatomic site
+Specimen
+①
+Lower respiratory tract
+sinus drainage from nasophrynx
+②
+Superficial wound
+Swab of surface material
+③
+Urinary tract
+Urine from Foley catheter collection bag
+④
+Venous blood
+alcohol로만 소독한 검체
+⑤
+Sinus
+direct sinus aspiration
+답 : ⑤
+장숙진 교수님 파트의 왕마 중 하나입니다. 밑의 표 내용을 모두 확인해주세요.
+2019 감염학 03번 (장숙진 교수님)
+Anatomic site
+Clinical specimen
+Appropriate ⇒ 감염부위에 바로!
+Inappropriate ⇒ 부적절한 위치, 오염
+Lower respiratory tract
+-Freshly expectorated mucus
+-inflammatory cells (pus, PMNL)
+-sputum (좋지는 않지만 편하니까)
+-Saliva
+-oropharyngeal secretion
+-sinus drainage from nasopharynx
+Sinus
+-Secretions direct sinus aspiration, washes
+(curettage and biopsy during endoscopy)
+-Nasal or nasopharyngeal swab
+-nasopharyngeal secretions, sputum ,saliva
+(sinus에서는 sputum이 안좋은 예입니다)
+Urinary tract
+-Midstream urine (중간뇨)
+-urine collected by "straight" catheterization
+(권장하지 않는다. asc. infection 위험)
+-urine collected by suprapubic aspiration.
+(무산소성 세균 채취할 때 공기 접촉 없도록 +방광에서 채취)
+-urine collected during cystoscopy or other surgical procedure
+-Urine from Foley catheter collection bag
+Superficial wound
+-Aspirations of pus
+-local irrigation (nonbacteriostatic saline) + 나름 강조?
+(박테리아 자랄 수 있도록)
+-swab of purulence beneath the dermis
+-Swab of surface material or specimen contaminated with surface material irrigation fluid with saline containing preservative
+Deep Wound
+-Purulence, necrosis, or tissue from deep subcutaneous site
+-Specimen contaminated with surface material
+Gastrointestinal tract
+-Freshly passed stool
+-washes of feces collected during endoscopy
+-Rectal swab (일반적으로 swab은 부적절, + 양이 많아야 하는데 rectal swab은 채취되는 양이 적음)
+-specimen for bacterial culture
+(if diarrhea developed after patient was in hospital for > 3days)
+Venous blood
+-2 or 3 blood specimens collected from separate veinpunctures before initiation of antibiotics (2, 3번 해서 모두 검출되면
+병원균일 확률 ↑)
+-each containing approximately 20ml of blood for patient > 90 Ib(=41kg)
+(antisepsis with iodine containing compound)
+(소독 잘못할시 contamination)
+-Clotted blood
+(one or more than three blood specimens collected within a 24h period; vol of blood, <20ml per culture (i.e.,per venipuncture) ;
+antisepsis with alcohol only (adults) )
+(알코올로만 소독시, + 소독효과 충분 x)
+<18기출>
+82. 장소별 배양 검체로 적합한 검체는?
+①Lower respiraory tr. - oropharyngeal secretions
+②superficial wound - aspiration of pus
+③urinary tract - urine from foley catheter collection bag
+④GI tract - rectal swab
+⑤venous blood - clotted blood
+72
+아래의 양상을 보이는 세균을 다음 중 어디에 속해있는지 아래에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나 5~10%
+5% +10% + 85%
+무산소성
+-
++ ~ 2+
+4+
+-
+① Obligate aerobe (절대 산소성, 호기성)
+② Obligate anaerobe (절대 무산소성, 절대혐기성)
+③ Aerotoloerant anaerobe (산소허용 세균)
+④ Facultative anaerobe (조건무산소성 세균, 통성혐기성 세균)
+⑤ Microaerophile (미산소성, 미호기성 세균)
+답 : ⑤
+밑의 표에서 산소의 영향 또는 세균의 예를 물어보는 문제가 출제됩니다.
+2019 감염학 03번 (장숙진 교수님)
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+(호기조건)
+양초단지나 5~10% CO2
+5%O2+10% CO2+85% N2
+(microaerophile조건)
+무산소성
+(혐기조건)
+절대산소성obligate aerobe
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성Microaerobe
+Campylobacter jejuni 17ま
+-
+(CO2 없어서)
++ ~ 2+
+4+
+-
+조건무산소성Facultative anerobe
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용Aerotolerant
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성Obligate Anaerobe
+Bacteroides Fragilis
+-
+-
+-
+4+
+⇒ 호기조건 / 혐기조건 Box만 보시고 O ,X 로 하시면, Aerotolerance test 와 동일하게 해석하시면 됩니다.
+⇒ 절대산소성 / 미산소성 감별 : 미산소성은 일반 공기환경에서는 잘 못자라고 특정 공기환경에서 잘 자라고
+절대산소성은 일반 공기환경에서 잘 자람. 19Pま
+<18기출>
+84. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다.
+이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+74
+요 정량배양을 한 결과에 대한 다음 진술 중 옳은 것은?
+① 병원균일 가능성이 있는 세균 수가 오염균일 가능성이 있는 세균 수보다 적으면 감염균일 가능성이 없다.
+② 요로감염이 있는 남자환자의 colony count가 20,000 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 없다.
+③ 호중구 속에 병원균일 가능성이 잇는 세균이 들어있으면 감염균일 가능성이 없다.
+④ urine 시험지봉 검사에서 leukocyte esterase 검사에 양성이면 감염균일 가능성이 없다.
+⑤ 방광염이 있는 여자 환자의 colony count 가 900 CFU/ml 이고 요분석 leukocyte esterase 시험에 양성이면 감염균일 가능성이 없다.
+답 : ①
+① potential pathogen < potential contaminant 인 경우 의미 없습니다.
+② 요로감염이 있는 남자의 경우, colony count >10³ 이고 LE 양성이면 감염균일 가능성이 있습니다.
+③ 호중구 속에 있다는 것은 병원균으로 인식했다는 것입니다.
+④ LE 양성이면 감염균일 가능성이 있습니다.
+⑤ 방광염이 있는 여자의 경우, colony count >10² 이고 LE 양성이면 감염균일 가능성이 있습니다.
+2019 감염학 03번 (장숙진 교수님)
+43. 요 배양을 정량적으로 하는 이유와 그 해석기준 19Pま19Pま19Pま19Pま
+16ま_62 / 12ま_65 / 11ま_92 / 17ま_70 시험 내기 좋다!
+1) 이유 ⇒ 오염균과 병원균 감별위해 colony count 한다.
+- Low count : 오염균 (urethra의 normal flora)
+- high count : 병원균
++ Q. 요 배양시 colony count가 low count면 오염균인가 병원균인가??
+2) 방법 ⇒ 1/1000 urine loop를 urine에 적시면 mL 정도 묻음
+⇒ 배지에 전체적으로 펴 바름 ⇒ 하루 이틀 배양 ⇒ colony 수를 센다.
+3) 요배양 해석기준 (정량배양상 colony count 의의) 19Pま19Pま19Pま19Pま 표 다 읽으셨습니다.
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10²
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+(PMNL 속 균 - 병원균으로 인식 했다)
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터*
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³(여러균종이 분리 될 수 있음)
+증세 있음
+증세없음. (증상이 중요함)
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+*straight 카테터, 채뇨를 위해 삽입한 도뇨관
+PP, potential pathogen (감염가능 균종); PC, potential contaminant(오염 가능 균종); LE, 요분석 leukocyte esterase 시험
+Ref. : 진단검사의학, 제 5판, 대한진단검사의학회 편.
+① 일반적으로 요배양상 1 or 2 종류의 세균이 CFU/mL 이상의 집락수(=CFU)이면 UTI를 나타낸다.
+② 환자 Category 에 따라 1 or 2 균종이 CFU/mL 이하로 자랐어도 infection일수 있다.
+⇒ 남자
+- 한 균종이 midstream urine에서 CFU/mL 이상 자라면 유의함.
+- 균종동정은 해주나 항생제 감수성 검사는 임상의가 따로 요구시 해준다.
+⇒ Acute dysuric syndrome이 있는 young, sexually active women
+- 1 or 2 균종이 ~CFU/mL로 나와도 임상적으로 유의할 수 있다.
+- 진단 : 대개 culture보다 임상소견과 pyuria 존재에 의해 진단 됨.
+- 호발균 : E.coli(m/c), Klebsiella, Proteus, Staphylococcus
+③ 비합병증 외래 환자에서 혼합배양일 때는 오염의 가능성이 크다.
+④ 피부나 요로상재균인 경우는 일반적으로 오염으로 간주하지만
+Salmonella인 경우는 CFU/mL이상 정도라도 임상적 의의를 갖는다.
+⑤ 요로감염의 증상이나 배뇨곤란이 있을 때는 중간요에서 집락수가 CFU/mL 이하라도 의미가 있을 수 있다.
+⇒ 요배양 해석 시, 기본적으로는 colony count가 중요하지만 균종이나 환자에 따라 약간의 차이를 감안.
+⑥ potential pathogen < potential contaminant 인 경우 의미 없음.
+<18기출>
+82
+장소별 배양 검체로 적합한 검체는?
+①Lower respiraory tr. - oropharyngeal secretions
+②superficial wound - aspiration of pus
+③urinary tract - urine from foley catheter collection bag
+④GI tract - rectal swab
+⑤venous blood - clotted blood
+답 : ②
+관련 이론에 표를 참고하시면 2번이 답인 것을 확인하실 수 있습니다. 아래 표에 밑줄 친 굳은 글씨는 15년도 밑줄인데 이번 시험 보기에 전부 포함된 것으로 보아 밑줄 친 글씨 위주로 보시고 시간이 되시면 나머지들도 확인하면 좋을 것 같습니다
+배양 검체로 적합한 검체와 부적합한 검체들을 열거 (강의안 4P)
+06ま_32 /16Pま, 17ま, 18Pま(15년 밑줄 남겨놓았습니다. 17년도에는 Venous blood제외하고 거의 다 읽으셨습니다, 18년도에는 모든 부분 거의 다 읽으셨습니다.) 항상 어떻게 하면 contaminate되지 않을지 그 느낌을 기억해 주세요!!
+Anatomic site
+Clinical specimen
+Appropriate ⇒ 감염부위에 바로!
+Inappropriate ⇒ 부적절한 위치, 오염
+Lower respiratory tract
+-Freshly expectorated mucus
+-inflammatory cells (pus, PMNL)
+-sputum (좋지는 않지만 편하니까)
+-Saliva
+-oropharyngeal secretion
+-sinus drainage from nasopharynx
+Sinus
+-Secretions direct sinus aspiration, washes
+(curettage and biopsy during endoscopy)
+-Nasal or nasopharyngeal swab
+-nasopharyngeal secretions, sputum ,saliva
+Urinary tract
+-Midstream urine (중간뇨)
+-urine collected by "straight" catheterization,
+-urine collected by suprapubic aspiration.
+-urine collected during cystoscopy or other surgical procedure
+-Urine from Foley catheter collection bag
+Superficial wound
+-Aspirations of pus
+-local irrigation (nonbacteriostatic saline)
+-swab of purulence beneath the dermis
+-Swab of surface material or specimen contaminated with surface material irrigation fluid with saline containing preservative
+Deep Wound
+-Purulence, necrosis, or tissue from deep subcutaneous site
+-Specimen contaminated with surface material
+Gastrointestinal tract
+-Freshly passed stool
+-washes of feces collected during endoscopy
+-Rectal swab (일반적으로 swab은 부적절)
+-specimen for bacterial culture
+(if diarrhea developed after patient was in hospital for > 3days)
+Venous blood
+-2 or 3 blood specimens collected from separate veinpunctures before initiation of antibiotics
+-each containing approximately 20ml of blood for patient > 90 Ib(=41kg)
+(antisepsis with iodine containing compound)
+-Clotted blood
+(one or more than three blood specimens collected within a 24h period; vol of blood, <20ml per culture (i.e.,per venipuncture) ; antisepsis with alcohol only (adults) )
+83
+다음 중 검체가 좋다고 생각되는 소견은?
+①pleural fluid에서 그람음성간균과 구균, 그람양성구균이 함께 관찰되었다.
+②검체의 그람염색상 PMNL이 다수 관찰되었다
+③urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④객담 검체에서 squamous epithelium cell이 다수 관찰되었다
+⑤stool에서 세균성장이 빈약하였다
+답 : ②
+매년 기출 되는 문제입니다. 관련 이론 보시면 2번을 제외한 나머지 보기들은 전부 좋지 않은 검체라는 것을 확인할 수 있습니다.
+35. 배양 검사에 부적합한 나쁜 검체의 소견을 열거하시오. 15ま,14ま
+1) Urine 검체를 direct smear해서 검경 시 검체가 오염되었다고 생각되는 조건
+①squamous epithelial cell이 다수 있을 때
+②3균종 이상 분리되면서 PMNL이 거의 없을 때
+③External urethra나 vagina에 흔한 종류의 bacteria가 혼합되어 나타날 때
+2) 검체의 부적합함을 의심해야 할 경우
+(예) Stool culture, sputum culture 등은 Normal flora많은 곳인데, 배양 시 안자란다...이상!!!
+즉, Normal flora를 가진 장소의 검체 배양에서 균 성장이 빈약할 때
+3) 정상적으로 무균인 장소의 검체 배양 (예) CSF culture, pleural fluid, ascites fluid
+여러 종류의 세균이 섞여서 많이 자라면 안 됨. 그러면 검체가 나쁜 것
+(CSF는 무균 장소이고, 감염되어봤자 1~2종류, 3종류 이상 세균이 나오면 나쁜 검체).
+73. 다음 중 배양 검사에 적합한 좋은 검체의 소견에 해당하는 것을 고르시오.
+① 뇌척수액 배양에서 단일 균종이 자랐을 때
+② 여러 종류의 세균이 섞여서 많이 자랐을 때
+③ stool culture 에서 균성장이 빈약할 때
+④ Urine 검체를 direct smear 해서 검경 시 squamous epithelial cell이 다수 있을 때
+⑤ Urine 검체를 direct smear해서 검경 시 3균종 이상 관찰되면서 PMNL이 거의 없을 때
+답 : ①
+84
+일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
+-
+-
+4+
+①Micrococcus luteus
+②Campylobacter jejuni
+③Escherichia coli
+④Clostridium tertium
+⑤Bacteroides fragilis
+답 : ⑤
+관련 이론 표에서 산소의 영향을 물어보거나 세균의 예를 물어보는 문제가 출제됩니다. 답은 5번입니다.
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+(호기조건)
+양초단지나 5~10% CO2
+5%O2+10% CO2+85% N2
+(microaerophile조건)
+무산소성
+(혐기조건)
+절대산소성obligate aerobe
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성Microaerobe
+Campylobacter jejuni 17ま
+-
++ ~ 2+
+4+
+-
+조건무산소성Facultative anerobe
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용Aerotolerant
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성Obligate Anaerobe
+Bacteroides Fragilis
+-
+-
+-
+4+
+17년도
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 같은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus ② Campylobacter jejuni ③ Escherichia coli
+④ Bacteroides fragilis ⑤ Clostridium tertium 답 : ②
+15년도
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균 답 : 3)
+86
+혈액 배양에서 흔히 분리되는 다음 세균들 중 오염균일 가능성이 가장 큰 세균은?
+① S. epidermidis
+② E. coli
+③ P. aeruginosa
+④ B. fragilis
+⑤ Enterococci
+답 : ①
+정말 반복 기출문제네요! 아래 첨부할 표에 없는 균은 선지로도 안내시니까 한 카테고리라도 제대로 외우면 문제 풀수있습니당 그렇지만..익숙하고 이름 쉬운 균들이니까 다 외워두면 좋을 것 같아유
+병원성 세균
+오염균
+① E. Coli
+② Staphylococcus aureus
+③ Streptococcus pneumoniae
+④ Klebsiella pnemoniae
+⑤ Pseudomonas aeruginosa
+⑥ Bacteroides fragilis
+⑦ Enterococci
+① Propionibacterium acnes
+② Corynebacterium species
+③ Staphylococcus epidermidis
+(Coagulase negative staphylococcus 중 하나)
+④ Bacillus species
+09) 4. 혈액배양에서 흔히 분리되는 병원성 세균은? (6가지)
+① Klebsiella pneumoniae ② Pseudomonas aeruginosa ③ Bacteroides fragilis ④ Bacillus species
+⑤ E-coli ⑥ Staphylococcus epidermidis ⑦ Propinibacterium acenes
+⑧ Staphylococcus aureus ⑨ Streptococcus pneumoniae ⑩ Corynebacterium sp
+답 : ①②③⑤⑧⑨
+87
+그람 염색상 분홍색으로 염색되는 세균중 enterobacteriaceae에 속하는 세균은?
+① Citrobacter
+② Stenotrophomonas
+③ Acinetobacter
+④ Burkholderia
+⑤ Pseudomonas
+답 : ①
+생각보다 빈출인 거 같아요! 일단 카테고리별로 몇 개씩 외우고 더해가기로..(사실 나오는 것만 나오는 듯..)
+Gram 양성
+Gram 음성
+구균
+Staphylococci
+Streptococci
+Enterococci
+Micrococcus
+<기타 >
+- Leuconostoc,
+- Pediococcus,
+- Stomatococcus
+Neisseria spp.
+Moraxella catarrhalis
+간균
+Bacillus spp.
+Actinomyces spp,
+Corynebacterium
+Listeria
+Lactobacillus
+Clostridium
+Erysipelothrix
+Nocardia
+<Enterobacteriaceae>
+E.coli
+Klebsiella
+Serratia
+Salmonella
+Shigella
+Yersinia
+Citrobacter
+Enterobacter
+Proteus
+Providencia
+Morganella 등
+<까다로운 녀석들>
+-특별한성장 factor나
+조건이 필요한 그람음성간균
+Brucella
+Bordetella
+Haemophilus
+Gardnerella
+Eikenella
+Actinobacillus
+Calymmatobacterium
+Streptobacillus
+Francisella
+Legionella
+그 외
+Vibrio / Aeromonas
+Plesiomonas / Pasteurella 등
+<glucose nonfermentor >
+Pseudomonas
+Acinetobacter
+stenotrophomonas
+Burkholderia 등
+05) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Salmonella와 Enterobacter X, X
+② Pseudomonas와 Acinetobacter O, O
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Stenotrophomonas와 E.Coli O, X 답 : ②
+08) 7. 다음 중 포도당 비발효 그람음성 간균에 속하는 균종들로 바르게 짝지어진 것은?
+① Acinetobacter와 Stenotrophomonas O, O
+② Salmonella와 Enterobacter X, X
+③ Klebsiella와 Serratia X, X
+④ Burkholderia와 Lactobacillus O, X
+⑤ Listeria와 E.Coli ?, X
+☞ Lactobacillus는 글루코오스를 발효하여 락트산을 생성하는 세균 & 그람양성
+답 : ①
+88
+그람양성알균 균종에 대해 azithromycin, clarithromycin, dirithromycin, roxithromycin을 대표하는 항상제를 다음 중에서 고르시오.
+① oxacillin
+② erythromycin
+③ clindamycin
+④ sulfisoxazole
+⑤ tetracycline
+(보기 임의복원)
+답 : ②
+반복기출됩니다~ 몇 가지 안 되고 보기에도 익숙해요! 한번만 읽어보세요~
+10) 23. 균배양 결과 E.coli가 분리되었고 ticarcilin에 감수성이 있었으나 병원 약국에 비치되어 있지 않았다.
+ticarcilin과 감수성 pattern이 비슷하여 서로 준용할 수 있는 항생제를 대신 쓰려고 한다. 다음 중 준용 가능한 약제를 고른다면?
+① azithromycin ② cefazolin ③ piperacillin ④ imipenem ⑤ ciprofloxacin
+답 : ③
+11, 08) 88, 10. 균배양 결과 E.coli가 분리되었고 cephalothin에 감수성이 있었으나 병원약국에 비치되어 있지 않았다. cephalothin과 감수성 pattern이 비슷하여 서로 준용할 수 있는 항생제를 대신 쓰려고 한다. 다음 중 준용 가능한 약제를 고른다면?
+① azithromycin ② cefazolin ③ piperacillin ④ imipenem ⑤ ciprofloxacin
+답 : ②
+07) 2. 감염 환자의 검체 배양 결과 Pseudomonas aeruginosark 자랐는데 항생제 감수성 검사상 piperacillin에 감수성으로 나왔다. 다음 중 이 항생제 결과를 준용하여 감수성으로 판단할 수 있는 항생제는?
+① cefazidime ② ticarcillin ③ gentamicin ④ ticacillin/clavulanic acid ⑤ aztreonam
+답 : ②
+06) 41. 균배양 결과 Pseudomonas aeruginosa가 분리되었고 ticarcillin에 감수성이 있었으나 병원약국에 비치되어 있지 않았다. Ticarcillin과 감수성 pattern이 비슷하여 서로 준용할 수 있는 항생제를 대신 쓰려고 한다. 다음 중 준용가능한 약제를 고른다면?
+① gentamicin ② cefoperazone ③ imipenem ④ piperacillin ⑤ ciprofloxacin
+답 : ④
+17년 복원부터 거슬러 올라가는 문제들은 작년 기준 3, 5번 의 복원을 세트로 이어 붙인것이니 참고해주시기 바랍니다.
+3번 --- <17기출>
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 가은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 ②
+<해설>
+학습목표 : 27. 산소와 세균 성장 간의 관계에 따라 세균 분류
+▶ 세균 증식에 대한 산소의 영향
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+(호기조건)
+양초단지나 5~10% CO2
+5%O2
++10% CO2
++85% N2
+(microaerophile조건)
+무산소성
+(혐기조건)
+절대산소성
+obligate aerobe
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성 Microaerobe
+Campylobacter jejuni
+-
++ ~ 2+
+4+
+-
+조건무산소성Facultative aerobe
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용 Aerotolerant
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성Obligate Anaerobe
+Bacteroides Fragilis
+-
+-
+-
+4+
+(추가이론)
+⇒ 호기조건 / 혐기조건 Box만 보시고 O ,X 로 하시면, Aerotolerance test 와 동일하게 해석하시면 됩니다.
+⇒ 절대산소성 / 미산소성 감별 : 미산소성은 일반 공기환경에서는 잘 못자라고 특정 공기환경에서 잘 자라고 절대산소성은 일반 공기환경에서 잘 자람.
+72. 다음 중 무산소성 균 배양에 적합하지 않은 검체를 고르시오.
+① pleural fluid
+② deep abscesse의 exudates
+③ Bronchoalveolar lavage washing
+④ transtracheal aspirates
+⑤ tissue biopsy specimens
+답 ③
+<해설>
+표를 통해 부적합한 검체는 Bronchoalveolar lavage washing 인 것을 알 수 있습니다.
+다 외우지는 못해도 좀 생각해보시면 얼추 구분할 수는 있는데
+-Aspiration, tissue 등은 직접 검체이니 좋은 것
+-같은 secretion 이라도 secretion을 꺼내면서 다른 부분에 닿을 수 있는 것은 부적합 검체
+-어디에 고여 있는 것을 채취하는 것은 다 안 좋음 (urine bag)
+이 정도만 생각한다면 같은 secretion도 good/bad를 구분할 수 있습니다.
+학습목표 : 22. 무산소성 세균 배양에 적합하거나 부적합한 검체의 종류
+적합 검체(채취 방법)
+부적합 검체(채취방법)
+-Aspirate(by needle and syringe)
+-Bartholin's gland inflammation
+of secretion
+-Blood(venipuncture)
+-Bronchoscopic secretion (protected specimen brush)
+-Culdocentesis fluid(aspirate)
+-Fallopian tube fluid or tissue (aspirate/biopsy)
+-IUD for Actinomyces spp.
+-Nasal sinus(aspirate)
+-Placenta tissue(via cesarean delivery)
+-Stool for Clostridium difficile
+-Surgery (aspirate, tissue)
+-Transtracheal aspirate
+-Urine (suprapubic aspirate)
+(주로 피부나 점막의 정상상재균 포함)
+-Bronchoalveolar lavage washing
+-Cervical secretions
+-Endotracheal secretion(aspirate)
+-Lochial(a discharge from the uterus
+and vagina following delivery) secretions
+-Nasopharyngeal swab
+-Perineal swab
+-Prostatic or seminal fluid
+-Sputum(expectorated or induced)
+-Stool or rectal swabs samples
+-Tracheostomy secretions
+-Urethral secretions
+-Urine(voided of from catheter)
+-Vaginal or
+vulvar secretions(swab)
+69. 적절한 검체 채취요령에 대한 다음 설명 중 옳은 것은?
+① 하기도 감염시 sputum이나 saliva 검체로 배양하는 것이 좋다.
+② 실제 감염 장소에서 채취되어야 한다.
+③ 검체 채취 중 주위의 분비물 등으로 오염되는 것은 별 문제가 되지 않는다.
+④ swab 검체가 주사기에 직접 흡인한 serous exudate나 검체의 질은 비슷하다.
+⑤ rectal swab이 feces보다 좋다.
+답 : ②
+<해설>
+1. (x)
+2. (o) 3. (x) 4. (x) 5. (x)
+1) 검체
+① 실제 감염 장소에서 채취
+② 오염을 최소화(주변 조직, 기관, 분비물)
+③ 충분량 채취, 검체량 많을수록 병원균 분리율 높아짐
+ex)- feces가 rectal swab보다 좋음 - 주사기(오염 가능성이 낮다)에 직접 흡인한 pus, exudate가 swab보다 좋다
+⇒ 검체량은 많을수록 좋은데 Swab은 면봉으로 검체 채취해 아주 소량 채취된다.
+④ 검체 채취 시기 : 항생제 투여 전 & 병의 시기에 따라 적절한 검체 채취
+ex) Typhoid fever (장P 두 번째 시간에 더 자세히 나옴) - 발병 1주 : blood culture - 발병 2~3주 : urine & stool culture
+⑤ 검체 채취 용기 : 새지 않고 완전히 닫히는 멸균 용기
+70. 요배양을 했을 때 보이는 다음 소견 중 감염균일 가능성이 별로 없다고 보이는 것은?
+① 방광염 있는 여자 환자에서 자란 균의 집락수가 500 CFU/ml일 때
+② 요로감염 있는 남자 환자에서 자란 균의 집락수가 2000 CFU/ml일 때
+③ 신우신염 있는 여자 환자에서 자란 균의 집락수가 100,000 CFU/ml일 때
+④ straight 카테터로 채취한 요배양에서 감염가능 균종이 5 CFU/ml 자라고 요분석 leukocyte esterase 시험에 음성일때
+⑤ 무증상 균뇨증 있는 환자에서 자란 균의 집락수가 100,000 CFU/ml 이상일 때
+<해설> 답 : ④
+학습목표 : 43. 요 배양을 정량적으로 하는 이유와 그 해석기준
+▶ 요배양 해석기준 (정량배양상 colony count 의의)
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP (CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10²
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터*
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³(여러균종이 분리 될 수 있음)
+증세 있음
+증세없음.
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+위 표에 의거하여 ①, ②, ③, ⑤는 오답임을 알 수 있습니다.
+① 일반적으로 요배양상 1 or 2 종류의 세균이 CFU/mL 이상의 집락수(=CFU)이면 UTI를 나타냄.
+② 환자 Category에 따라 1 or 2 균종이 CFU/mL 이하로 자랐어도 infection일수 있다.
+⇒ 남자
+- 한 균종이 midstream urine에서 CFU/mL 이상 자라면 유의함.
+- 균종동정은 해주나 항생제 감수성 검사는 임상의가 따로 요구시 해준다.
+⇒ Acute dysuric syndrome이 있는 young, sexually active women
+- 1 or 2 균종이 ~CFU/mL로 나와도 임상적으로 유의할 수 있다.
+- 진단 : 대개 culture보다 임상소견과 pyuria 존재에 의해 진단 됨.
+- 호발균 : E.coli(m/c), Klebsiella, Proteus, Staphylococcus
+③ 비합병증 외래 환자에서 혼합배양일 때는 오염의 가능성이 크다.
+④ 피부나 요로상재균인 경우는 일반적으로 오염으로 간주하지만
+Salmonella인 경우는 CFU/mL이상 정도라도 임상적 의의를 갖는다.
+⑤ 요로감염의 증상이나 배뇨곤란이 있을 때는 중간요에서 집락수가 CFU/mL 이하라도 의미가 있을 수 있다.
+⇒ 요배양 해석 시, 기본적으로 colony count가 중요하나 균종이나 환자에 따라 약간의 차이를 감안.
+⑥ potential pathogen < potential contaminant 인 경우 의미 없음.
+<16기출>
+62. 감염균 가능성 없는 것은?
+① 방광염 걸린 여자가 집락균 수 100 이상
+② 카테터 유치 환자가 증상이 없을 때
+③ 신우신염 여자가 100,000 이상
+④ 요로감염 남자가 1,000 이상
+⑤ 무증상 균뇨증 100,000 이상
+답 : ② 카테터 유치 환자가 증상이 없을 때
+해설 : 2016/04/29 p.11
+3) 요배양 해석기준 (정량배양상 colony count 의의) ま12ま 11ま
+요검체
+환자
+감염균일 가능성 있음
+감염균일 가능성 없음
+세균의 수(CFU/ml) 등
+PP를 추정하는 결과 등
+PP(CFU/ml)
+LE
+중간뇨
+방광염, 여자
+>10²
++
+PP가 PC보다 적음
+신우신염, 여자
+>10⁵
++
+PP가 PC보다 적음
+호중구 속에 PP있음
+무증상 균뇨증
+>10⁵
+대개 -
+PP<10⁵이고 PC보다 적음
+필요하면
+새 검체로 재검함
+요로감염, 남자
+>10³
++
+PP<10³이고 PC보다 적음
+호중구 속에 PP있음
+straight 카테터*
+모든 환자
+>10²
++
+PP<10²이고 LE음성
+호중구 속에 PP있음
+유치
+카테터
+모든 환자
+>10³(여러균종이 분리 될 수 있음)
+증세 있음
+증세없음.
+LE양성이거나 음성
+증세가 없으면
+배양할 가치 없음
+*straight 카테터, 채뇨를 위해 삽입한 도뇨관
+PP, potential pathogen (감염가능 균종); PC, potential contaminant(오염 가능 균종); LE, 요분석 leukocyte esterase 시험
+Ref. : 진단검사의학, 제 5판, 대한진단검사의학회 편.
+75. 다음 중 검체가 좋다고 생각되는 소견은?
+① Pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Stool에서 세균성장이 빈약하였다.
+③ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 검체의 그람염색상 Squamous epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 다수 관찰되었다.
+<해설>
+① 정상적으로 무균인 장소의 검체배양(ex. CSF, pleural fluid, ascites fluid)에서 여러 종류의 균이 섞여서 자라면 나쁜 검체입니다.
+② 정상적으로 균이 다수 관찰되어야 할 장소에서 균이 관찰되지 않는 것은 부적합한 검체입니다.
+③ Urine에서 3종류 이상의 균이 검출되면 오염일 가능성이 높습니다.
+④ squamous epithelial cell이 다수 관찰되는 것은 오염에 의한 것일 가능성이 높습니다.
+⑤ 좋은 검체입니다!
+답 : ⑤
+76. 산소 조건 배양 표를 주고 해당되는 “균”을 알아맞추기(미복원)
+<해설>
+역시 역대 왕마 문제이므로 관련내용을 첨부하겠습니다. 특히 조건무산소성 / 미산소성을 구분하는 것을 주의하세요! 이번 시험문제는 미산소성 표를 주었던 것 같습니다. 참고로 미산소성의 대표적인 균은 Campylobacter jejuni(C. jejuni)입니다. - 이번 시험보기로 나왔고 답이었습니다.
+79. 세균 검사를 위한 요의 채취 방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다.
+② 아침 첫 소변이 바람직하다.
+③ 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다.
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기 위해 catheterization이 바람직하다.
+⑤ 요검체를 채취한지 24시간 내에 배지에 접종하며 이것이 여의치 않을 때는 incubation에 보관한다.
+<해설> 주제 10 세균검사 위한 요 채취법
+① 혐기성 세균일 경우엔, clean-voided midstream specimen가 아니고 ⇒ suprapubic aspiration
+② 아침 첫소변이 바람직(균이 농축되어 있으므로)
+③ 농축은 아침 첫소변이 바람직하다.
+④ catheterization ⇒ 오염의 주범!
+⑤ 여의치 않을때는 냉장보관 실시
+답 : ②
+<15기출>
+71. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+1)혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다.
+2)아침 첫소변이 바람직하다.
+3)24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다.
+4)요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterication이 바람직하다.
+5)요검체를 채취한 지 2시간 내에 배지에 접종하며 이것이 여의치 않을 때는 incubator에 보관한다.
+1) clean-voided midstream specimen
+2) 아침 첫 소변이 바람직함 (균이 농축되어 있으므로)
+3) catheterization은 바람직하지 않으며 (Ascending Infection될 수 있으므로)
+혐기성 세균에 의한 감염이 의심되면 suprapubic aspiration을 할 수 있음
+4) 세균배양검사는 즉시 시행하며, 여의치 않을 때는 냉장보관
+정답 : 2)번
+해설 : 세균검사를 위한 요 채취법 ( 7p)
+72. 세균배양하여 자란 균주를 다음과 같은 여러 가지 공기 조건하에 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다. (증식정도 :4+, 양호:3+또는 2+,중등도:+,불량“+/-, 극히불량 : -, 증식 안됨) 아래 표와 같은 양상을 보인 균주는 다음 중 어디에 해당할까?
+배양조건별 배지 표면에서의 증식정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2+10%CO2+85% N2
+무산소성
+4+
+4+
+4+
+3+
+1)절대산소성세균
+2)미산소성세균
+3)조건무산소성세균
+4)절대무산소성세균
+5)산소허용세균
+정답 : 3) 조건무산소성세균
+해설 : 세균 증식에 대한 산소의 영향 (Table 52-1) 참고 ( 13p)
+산소의 영향
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+(호기조건)
+양초단지나 5~10% CO2
+5%O2+10% CO2+85% N2
+(microaerophile조건)
+무산소성
+(혐기조건)
+절대산소성(obligate aerobe)
+4+
+2+
++/-
+-
+미산소성(Microaerobe)
+-
++ ~ 2+
+4+
+-
+조건무산소성(Facultative aerobe)
+4+
+4+
+4+
+3+
+산소허용(Aerotolerant)
+2+
++ ~ 2+
+3+
+4+
+절대무산소성(Obligate Anaerobe)
+-
+-
+-
+4+
+73.그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 glucose nonfermenter(포도당 비발효균)에 속하는 균은? 실제 기출된 사진은 아니지만 가장 가까운 사진)
+1)Klebsiella
+2)Samonella
+3)Pseudomonas
+4)Serratia
+5)Proteus
+정답 : 3)번
+해설 : 그람염색 시 분홍색으로 염색된다.--> gram(-)균 임을 의미
+위의 보기에 제시된 균들은 모두 그람음성균에 해당합니다.
+그람음성균에는 크게 구균(cocci)와 간균(bacilli)나누어 볼 수 있습니다.
+-그람음성구균에는 Neisseria spp, Moraxella가 있습니다.
+-그람음성간균에는 크게 enterobacter spp, glucose nonfermentor로 나눠볼 수 있습니다.
+위의 보기에서 3)번을 제외하고는 모두 그람음성간균 enterobacter spp.에 속하는 녀석들입니다.
+enterobacter spp, : Klebsiella ,Samonella, Serratia, Proteus
+glucose nonfermentor : Pseudomonas
+<참고표> - 매해 두문제 정도가 출제되는 곳
+- 각각의 염색상을 나타내는 사진 주어지고 거기에 조건붙여서(ex)non-fermentor골라라) 출제
+Gram 양성
+Gram 음성
+구균
+Staphylococci
+Streptococci
+Enterococci
+Micrococcus
+<기타 >
+- Leuconostoc,
+- Pediococcus,
+- Stomatococcus
+Neisseria spp.
+Moraxella catarrhalis
+간균
+Bacillus spp.
+Actinomyces spp,
+Corynebacterium
+Listeria
+Lactobacillus
+Clostridium
+Erysipelothrix
+Nocardia
+<Enterobacteriaceae>
+E.coli
+Klebsiella
+Serratia
+Salmonella
+Shigella
+Yersinia
+Citrobacter
+Enterobacter
+Proteus
+Providencia
+Morganella 등
+<까다로운 녀석들>
+-특별한성장 factor나
+조건이 필요한 그람음성간균
+Brucella
+Bordetella
+Haemophilus
+Gardnerella
+Eikenella
+Actinobacillus
+Calymmatobacterium
+Streptobacillus
+Francisella
+Legionella
+그 외
+Vibrio / Aeromonas
+Plesiomonas / Pasteurella 등
+<glucose nonfermentor >
+Pseudomonas
+Acinetobacter
+stenotrophomonas
+Burkholderia 등
+78.다음 중 배양검사에 적합한 좋은 검체라고 생각되는 소견은?
+1)창상배양에서 polymorphonuclear leukocyte(PML)이 다수 관찰될 때
+2)Sputum검체를 direct smear해서 검경 시 squamous epithelial cell이 다수 있을 때
+3)Urine검체를 direct smear해서 검경 시 external urethra나 vagina에 흔한 종류의 bacteria가 혼합되어
+나타날 때
+4)sputum검체 배양에서 균 성장이 빈약할 때
+5)CSF검체를 direct smear해서 검경 시 3균종 이상의 세균모양이 관찰될 때
+정답 : 1)번
+일반적으로 어떤 검체에 PML이 다수 존재한다는 것은 균이 증식하여
+염증반응이 활발히 일어나고 있다는 의미이므로 좋은 검체로 볼 수 있습니다.
+해설 : <배양검사에서 부적합한 나쁜 검체>
+1) Urine 검체의 경우 (direct smear시)
+- squamous epithelial cell이 다수 있을 때
+- 3균종 이상 분리되면서 PMNL이 거의 없을 때
+- External urethra나 vagina에 흔한 종류의 bacteria가 혼합되어 나타날 때
+2) sputum검체의 경우 (direct smear시)
+- squamous epithelial cell이 다수 있을 때
+- PMNL이 거의 없을 때
+3) 정상적으로 무균인 장소의 검체(direct smear시) (예) CSF검체배양
+- 원래 세균이 없는 곳인데 3종류이상의 세균이 섞여서 보인다면 오염이란 증거
+(CSF는 무균 장소이고, 감염되어봤자 1~2종류밖에 안된다.).
+4) 검체의 부적합함을 의심해야 할 경우
+-Normal flora를 가진 장소의 검체 배양에서 균 성장이 빈약할 때
+(ex) Stool culture, sputum culture 등은 Normal flora많은 곳인데, 균이 하나도 안자랐다면 배양과정 중의
+잘못으로 균이 잘 못자란 것)
+<14기출>
+64. 다음 상황중 검체가 좋다고 생각되는 소견은?
+⓵ pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+⓶ 검체의 그람염색상 polymorphonuclear leukocyte(PMNL)이 다수 관찰되었다
+⓷ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+⓸ 검체의 그람염색상 squamous epithelial cell이 다수 관찰되었다.
+⓹ Stool에서 세균성장이 빈약하였다.
+64번 정답 ②
+*배양 검사에 부적합한 나쁜 검체의 소견을 열거하시오.
+1) Urine 검체를 direct smear해서 검경 시 검체가 오염되었다고 생각되는 조건
+- squamous epithelial cell이 다수 있을 때
+- 3균종 이상 분리되면서 PMNL이 거의 없을 때
+- External urethra나 vagina에 흔한 종류의 bacteria가 혼합되어 나타날 때
+2) 검체의 부적합함을 의심해야 할 경우
+(예) Stool culture, sputum culture 등은 Normal flora많은 곳인데, 배양시 안자란다...이상!!!
+즉, Normal flora를 가진 장소의 검체 배양에서 균 성장이 빈약할 때
+3) 정상적으로 무균인 장소의 검체 배양 (예) CSF culture
+여러 종류의 세균이 섞여서 많이 자라면 안 됨. 그러면 검체가 나쁜 것
+(CSF는 무균 장소이고, 감염되어봤자 1~2종류, 3종류 이상 세균이 나오면 나쁜 검체)..예로 설명하심!!
+① 정상적으로는 무균상태, 3가지 이상 균이 mix되었기 때문에 나쁜 검체라고 볼 수 있다.
+③ Urine은 본래 무균이 정상이고 3가지 이상 균이 mix되면 나쁜 검체이다.
+④ 검체가 오염되었다.
+⑤ Stool은 normal flora가 많다. 세균성장이 빈약하다면 dry된 검체일 가능성이 크다.
+65. 세균배양하여 자른 균주를 다음과 같은 여러 가지 공기조건하에서 계대배양하여 균성장 정도를 괄호와 같이 대략 표현하였다.(증식정도: 4+, 양호:3+, 또는 중증도: +, 불량: +/-, 극히불량: -, 증식안됨). 아래 표와 같은 양상을 보인 균주는 다음중 어디에 해당할까?
+⓵ 절대산소성 세균
+⓶ 미산소성 세균
+⓷ 조건무산소성 세균
+⓸ 절대무산소성 세균
+⓹ 산소허용 세균
+66. Gram stain결과 아래 그림과 같이 보라색으로 보이는 세균은?
+⓵ Moraxella catarrhalis
+⓶ Staphylococcus aureus
+⓷ Streptococcus pneumoniae
+⓸ Enterococcus faecalis
+⓹ Neisseria gonorrhoeae
+68. 그람 염색상 분홍색의 아래와 같은 모습을 보이면서 Enterobacteriaecae에 속하는 균은?
+⓵ Acinetobacter baumannii
+⓶ Burkholderia mallei
+⓷ Stenotrophomonas maltophilia
+⓸ Klebsiella pneumoniae
+⓹ Pseudomonas aeruginosa
+------------------------------------------------------------------------------------------------------------------------------------
+65. 정답 : ④ <주제 27. 12p>
+- 다른 조건에서는 자라지 못하고 무산소성 조건에서만 성장하기 때문에 절대무산소성 세균입니다.
+66. 정답 : ③ <주제 25. 17p>
+- 빈출 되는 사진입니다. 보라색으로 염색 되었고, 쌍으로 붙은 모양으로 보아서 그람 양성 쌍구균이라는 것을 알 수 있습니다.
+오른쪽 두 사진이 streptococcus pneumoniae인데, 거의 매년 기출 되는 사진이니 외워 두세요.
+68. 정답 : ④ <주제 26. 19p>
+- 분홍생 염색 -> gram(-),
+그람음성 간균 중 Enterobacteriaecae에 속하는 균을 알고 있으면 풀 수 있는 문제입니다.
+④번을 제외하고 모두 포도당비발효 그람 음성 간균입니다.
+<13기출>
+22. 세균 검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ 아침 첫소변이 바람직하다
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기 위해 catheterization이 바람직하다
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 incubator에 보관한다.
+24. Chlamydia trachomatis에 의한 요도염이 의심되는 남자 환자에서 원인균을 검출하기 위해 시행할 검사법으로 다음 중 가장 적절한 것은?
+① 직접 현미경 관찰하여 운동성 확인
+② 그람 염색하여 “clue cells" 관찰
+③ Blood agar plate (혈액 한천배지)에 배양 검사
+④ McConkey agar plate (멕콩키 한천배지)에 배양 검사
+⑤ 세포 배양 (Shell via culture)
+35. 그람염색 상 아래 그림과 같이 보라색 균이 관찰되었다. 다음중 이에 합당한 균은?
+1) Staphylococcus aureus
+2) Streptococcus pyogens
+3) Streptococcus pneumoniae
+4) Enterococcus faecalis
+5) Neisseria gonorrhoeae
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+22. 정답 ③ <주제 10 7p>
+① : 혐기성 세균 의심시는 suprapubic aspiration
+② : 농축은 아침 첫소변
+④ : catheterization이 오염의 주범
+⑤ : 여의치 않을때는 냉장보관 실시
+정답 3번
+24. 정답 ⑤ <주제 22 16p>
+① Trichomonas vaginalis에 해당하는 내용
+② clue cell검사법은 Gardnerella vaginalis
+③ N. gonorrhoeae에 관한 설명입니다. TM 배지(chocolated blood agar)에서 배양합니다
+④ Gram-negative bacteria의 배지
+⑤ C.trachomatis는 cell에서 사니까...세포배양
+35. 정답 ③ <주제 25 17p>
+3)  Streptococcus pneumoniae 그람양성쌍구균
+[그람염색]
+세균의 색깔과 모양을 먼저 봅니다.
+색깔 : 보라색 - 그람양성균
+빨간색 - 그람음성균
+모양 : 동그란 구균(coccus)이므로
+4) ✖ Enterococcus faecalis 간균 (Rod)
+5) ✖ Neisseria gonorrhoeae 그람음성균
+1) 포도알균, 2) 사슬알균, 3) 쌍구균은 시험 때 제시된 이 사진만으로는 이들을 구분하기가 약간 힘듭니다만,
+사슬알균은 사슬처럼 일자로 죽 붙어 나와야하고, 포도알균은 덩어리져 풍성한 포도송이같이 나옵니다.
+Staphylococcus aureus
+(포도알균)
+Streptococcus yogens
+(사슬알균)
+인터넷에서 찾은 streptococcus peumoniae 염색사진
+그람양성쌍구균의 모습
+< 12 기출 >
+12ま_64. 다음 중 무산소성 배양에 부적합한 검체는?
+① Aspirate (by needle and syringe)
+② Surgery (aspirate, tissue)
+③ Transtracheal aspirate
+④ Culdocentesis fluid (aspirate)
+⑤ Bronchoalveolar lavage washing
+12ま_65. 다음의 요배양 검사 결과 소견중 UTI에 합당한 의의 있는 결과는?
+① 3종류의 균종이 자랐다.
+② 남자환자에서 E-coli가 5 x CFU/ml로 자랐다.
+③ Gram 염색상 squamous epithelial cell이 다수 나왔다.
+④ polymorphonuclear leukocyte(PMNL)가 거의 보이지 않는다.
+⑤ coagulase-negative Staphylococci와 Diphtheroid로 보이는 균들이 함께 관찰된다.
+12ま_71. 다음 중 특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균은?
+① Shigella
+② Bacillus spp.
+③ Serratia
+④ Haemophilus
+⑤ Citrobacter
+12ま_76. 무산소성 배양을 한 결과 자란 균들인 A, B, C, D균 각각을 2개의 배지에 그림과 같이 칸을 나누어 계대 배양한 후 무산소성 배양(왼쪽 배지)과 호기성 배양(오른쪽 배지)조건에서 각각 배양한 후 공기 조건별로 균성장 여부를 관찰하였다. B 균은 다음 중 어떤 것에 해당할까?
+① obligate aerobe
+② obligate anaerobe
+③ facultative anaerobe
+④ microaerobe
+⑤ none of above
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+12ま_64. 답⑤ <주제 22. 14P >
+12ま_65. 답② <주제 43. 10P >
+똑같이 나왔던 기출이네요. 남자의 경우 이상이면 유의합니다. 따라서 ②번은 의의가 있습니다.
+①번의 경우 1,2종류 자라야 의의가 있습니다. 편평상피가 다수 나오거나, PMNL이 거의 보이지 않으면 유의하지 않습니다. ⑤의 균들은 상재균들이므로 함께 관찰되면 안되겠죠.
+12ま_71. 답④ <주제 26. 19P >
+특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람 음성 간균은 Brucella, Bordetella, Haemophilus, Gardnerella, Eikenella, Actinobacillus actinomycetemcomitans, Calymmatobacterium,Streptobacillus moniliformis, Francisella, Legionella입니다. 근데 나오는 거는 정해져있어요.
+12ま_76. 답③ <주제 27. 12P > Aerotolerance test(ATT)
+A&C : Obligate anaerobe (혐기O / 호기X) 08ま 06ま 05ま
+B : Facultative anaerobe (혐기O / 호기O) 12ま 11ま
+D : Microaerophile or Obligate aerobe (혐기X / 호기O)
+< 11 기출 >
+11ま_85. 다음 그람 염색소견에 합당한 세균을 고르시오. 세균은 보라색으로 염색되었다.
+① Staphylococcus aureus
+② Streptococcus pneumoniae
+③ Enterococcus faecalis
+④ Listeria monocytogens
+⑤ Neisseria gonorrhoeae
+11ま_89. 다음중 Chlamydia trachomatis에 대한 검사방법은?
+① Niacin test
+② Heterophil Ab test
+③ Swab을 direct immunofluorescence assay (IFA)
+④ Cold agglutinin test
+⑤ Lactophenol cotton blue preparation
+11ま_90. 다음중 임상에서 가장 흔히 분리되는 혐기성 세균은?
+① Bacteroides fragillis group
+② Peptostreptococcus
+③ Prevotella species
+④ Fusobacterium species
+⑤ Porphyromonas
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+11ま_85. 답② <주제 25. 17P > 왼쪽은 Enterococcus 오른쪽이 정답으로 생각되는 Streptoccous Pneumoniae
+11ま_89. 답③ <주제 22(A). 16P >
+1) 직접면역형광검사 (direct IFA) / 2) shell vial culture - 왕마랍니다. (^^)
+11ま_90. 답① <주제 24.(A) (신설) 16P >
+Bacteroides fragillis group - m/c
+11ま_91. 세균배양 검체의 검체운송 방법에 대한 다음 설명 중 바른 것은?
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+11ま_92. 다음의 요배양 검사 결과 소견중 UTI에 합당한 의의 있는 결과는?
+① 3종류의 균이 자랐다.
+② 남자환자에서 E-Coli가 5☓104 CFU/ml 로 자랐다.
+③ Gram 염색상 squamous epithelial cell이 다수 나왔다.
+④ PMNL이 거의 보이지 않는다.
+⑤ coagulase-negative Staphylococci와 Diphtheroid로 보이는 균들이 함께 관찰된다.
+11ま_93. 무산소성 배양을 한 결과 자란 균들인 A, B, C, D균 각각을 2개의 배지에 그림과 같이 칸을 나누어 계대 배양한 후 무산소성 배양(왼쪽 배지)과 호기성 배양(오른쪽 배지)조건에서 각각 배양한 후 공기 조건별로 균성장 여부를 관찰하였다. B 균은 다음 중 어떤 것에 해당할까?
+① obligate aerobe
+② obligate anaerobe
+③ facultative anaerobe
+④ microaerobe
+⑤ none of above
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+11ま_91. 답① <주제 12. 8P >
+① 채취후 2시간 이내에 배지에 접종될 수 있도록 주의한다.
+⇒ 검사실에 도착! 같은 뜻으로 해석해도 될듯해요.
+② 운반이 부득이 지연시 urethral exudate는 냉장보관 해야 한다.
+⇒ meningococci, gonococci가 나올수 있는 검체는 냉장하면 절~~~~대!!!!! 안되요.
+③ Swab은 멸균된 빈 tube에 넣어 마개를 잘 닫아 가져온다.
+⇒ 운반배지에 넣어서 이동한답니다.
+④ 운반이 부득이 지연시 urine은 실온보관 하는 것이 좋다.
+⇒ 요를 배지로 균이 성장하므로 냉장보관!!!!
+⑤ 수송배지로는 sucrose phosphate glutamate (SPG) medium이 좋다.
+⇒ 요건 바이러스용이랍니다. (^^)
+11ま_92 답② <주제 43. 10P >
+① 3종류의 균이 자랐다. ⇒ 3개이상 여러개는 오염됬음을 의미함.
+② 남자환자에서 E-Coli가 5☓104 CFU/ml 로 자랐다. ⇒ 남자는 103 CFU/ml 이상이며 유의미!
+③ Gram 염색상 squamous epithelial cell이 다수 나왔다. ⇒ ㅉㅉ..피부표면만 훑고 왔군요.
+④ PMNL이 거의 보이지 않는다. ⇒ 염증 Site에서는 많이 보여야 해요.
+⑤ coagulase-negative Staphylococci와 Diphtheroid로 보이는 균들이 함께 관찰된다. ⇒ 상재균들입니다. ^^;;
+11ま_93. 답③ <주제 27. 12P >
+< 10 기출 >
+10ま_19. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ Foley catheter를 장착한 환자는 urine collecting bag에 모인 소변을 뽑아 배양을 의뢰한다.
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterization이 바람직하다.
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 냉장보관한다.
+10ま_22. 아래 gram 염색에서 보이는 보라색 균에 해당하는 균명은?
+① Acinetobacter baumannii
+② Staphylococcus aureus
+③ Neisseria gonorrhoeae
+④ Streptococcus pneumoniae
+⑤ Moraxella catarrhalis
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+10ま_19. 답⑤ <주제 10. 7P >
+① clean-voided midstream specimen ⇒ suprapubic aspiration
+② 24시간 뇨 ⇒ 아침 첫소변이 바람직
+③ urine collecting bag에 모인 소변 ⇒ 부적절한 검체
+④ catheterization ⇒ 오염의 주범!
+10ま_22. 답④ <주제 25. 15P >
+아래 사진은 올해 강의 후에 보여주신 PPT의 streptococcus pnemoniae 사진입니다.
+< 09 기출 >
+09ま_1. 채취즉시 검사실에 운반, 접종해야 하며 절대로 냉장하면 안되는 검체들은? (6가지)
+① urine ② blood ③ CSF ④ stool ⑤ synovial fluid ⑥ urethral discharge
+⑦ sputum ⑧ pericardial fluid ⑨ cervical discharge ⑩ new born eye discharge
+09ま_2. Gram 음성 간균 중 Enterobacteriaceae에 속해 있는 세균을 고르시오 (4가지)
+ vibrio  E.coli  Pseudomonas
+ Salmonella  Bacteroides  Acinetobacter
+ Serratia  Haemophilus  Enterobacter
+ Brucella
+09ま_5. 검사를 위해 CSF를 3개의 tube에 받았다. 각 tube당 적절한 검사법을 바르게 짝지으시오.
+① 1st tube ㅇ ㅇ Ⓐ 세균검사
+② 2nd tube ㅇ ㅇ Ⓑ 세포수 산정 및 감별 계산
+③ 3rd tube ㅇ ㅇ Ⓒ 생화학적 검사
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+09ま_1. 답 3,5,6,8,9,10 <주제 12. 8P >
+① urine ② blood ③ CSF ④ stool ⑤ synovial fluid ⑥ urethral discharge
+⑦ sputum ⑧ pericardial fluid ⑨ cervical discharge ⑩ new born eye discharge
+09ま_2. 답 2,4,7,9 <주제 26. 19P >
+ vibrio  E.coli  Pseudomonas
+ Salmonella  Bacteroides  Acinetobacter
+ Serratia  Haemophilus  Enterobacter
+ Brucella
+E.coli / Klebsiella / Serratia / Salmonella / Shigella / Yersinia /
+Citrobacter / Enterobacter / Proteus / Providencia /
+Morganella 등
+09ま_5. 답 ①-Ⓒ, ②-Ⓐ, ③-Ⓑ <주제 18. 11P >
+< 08 기출 >
+08ま_2. chlamydia trachomatis에 의한 요도염이 의심되는 남자 환자에서 원인균을 검출하기 위해 시행할 검사법으로 다음 중 가장 적절한 것은?
+ 직접 현미경 관찰하여 운동성 확인
+ 그람 염색하여 clue cell 관찰
+ blood agar plate(혈액한천배지)에 배양검사
+ McConkey agar plate에 배양검사
+ 세포배양(Shell viral culture)
+08ま_4. 다음 중 virus 배양용 수송배지를 고르시오.
+① Stuart transport media
+② Cary-Blair transport media
+③ Sucrose phosphate glutamate(SPG) medium
+④ Amies transport media
+⑤ Sodium borate solution
+08ま_5. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ 아침 첫소변이 바람직하다
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterization이 바람직하다.
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 incubator에 보관한다.
+08ま_6. 무산소성 배양을 한 결과 자란 균들인 A, B, C, D균 각각을 2개의 배지에 그림과 같이 칸을 나누어 계대 배양한 후 무산소성 배양(왼쪽 배지)과 호기성 배양(오른쪽 배지)조건에서 각각 배양한 후 공기 조건별로 균성장 여부를 관찰하였다. A 균은 다음 중 어떤 것에 해당할까?
+① obligate aerobe
+② obligate anaerobe
+③ facultative anaerobe
+④ microaerobe
+⑤ none of above
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+08ま_2. 답⑤ <주제 22. 16P >
+ Trichomonas vaginalis는 운동성이 있어서 현미경관찰!
+ clue cell검사법은 Gardnerella vaginalis
+ N. gonorrhoeae에 관한 설명입니다. TM 배지(chocolated blood agar)에서 배양합니다
+ Gram-negative bacteria의 배지
+ C.trachomatis는 cell에서 사니까...세포배양
+chlamydia trachomatis 검사법 ⇒ 1) 직접면역형광검사 (direct IFA) / 2) shell vial culture !!!!
+08ま_4. 답③ <주제 13. 8P >
+08ま_5. 답③ <주제 10. 7P >
+① clean-voided midstream specimen ⇒ suprapubic aspiration
+② 24시간 뇨 ⇒ 아침 첫 소변(농축되어 있음)
+④ catheterization ⇒ 부적절한 검체
+⑤ incubator ⇒ 냉장보관
+08ま_6. 답② <주제 27. 12P >
+A&C : Obligate anaerobe (혐기O / 호기X) 08ま 06ま 05ま
+B : Facultative anaerobe (혐기O / 호기O) 12ま 11ま
+D : Microaerophile or Obligate aerobe (혐기X / 호기O)
+08ま_7. 다음 중 혐기성균 배양에 적합한 검체는?
+① Sputum
+② bronchoalveolar lavage washing
+③ voided urine
+④ cervical swabs
+⑤ aspirate(by needle and syringe)
+08ま_11. 다음 중 특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균은?
+ E. coli  Citorbacter  Haemophilus
+ Acinetobacter  Enterobacter
+08ま_12. 다음 상황중 검체가 좋다고 생각되는 소견은?
+① pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Stool에서 세균성장이 빈약하였다.
+③ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 검체의 그람염색상 squamous-epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 다수 관찰되었다.
+08ま_22. Gram 염색상 보이는 형태가 다른 하나를 고르세요.
+① E.coli
+② Pseudomonas aeruginosa
+③ Listeria Monocytogens
+④ Enterobacter cloaoae
+⑤ Klebsiella pneumoniae
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+08ま_7. 답⑤ aspirate(by needle and syringe) <주제 22. 14P >
+08ま_11. 답③ Haemophilus <주제 26. 19P >
+08ま_12. 답⑤ <주제 6-2. 5P >
+⇒ ①,③ 한 종류의 균만 몽땅 ⇨ pathogen
+여러 종류의 균이 섞여서 많이 나옴 ⇨ contamination (오염)
+⇒ ② Stool에는 normal flora가 많이 있어야 함.
+⇒ ⑤ PNML은 염증 Site에 많으므로 검체 채취 잘한것!
+08ま_22. 답③ <주제 26. 19P >
+① E.coli ⇒ Gram(-) rod
+② Pseudomonas aeruginosa ⇒ Gram(-) rod
+③ Listeria Monocytogens ⇒ Gram(+) rod
+④ Enterobacter cloaoae ⇒ Gram(-) rod
+⑤ Klebsiella pneumoniae ⇒ Gram(-) rod
+< 07 기출 >
+07ま_주5. 검사를 위해 CSF를 3개의 tube에 받았다. 각 tube당 적절한 검사법을 바르게 짝지으시오.
+① 1st tube ㅇ ㅇ Ⓐ 세균검사
+② 2nd tube ㅇ ㅇ Ⓑ 세포수 산정 및 감별 계산
+③ 3rd tube ㅇ ㅇ Ⓒ 생화학적 검사
+07ま_1. 객담에서 결핵균을 검사하려고 한다. 다음 사항 중 합당한 것은?
+① 결핵으로 진단받은 환자를 재진할 경우 3일간 연속하여 객담검사를 한다.
+② 외래 환자의 경우 객담 검체 3개를 실온보관하여 다 모은 후 검사실로 보내도 괜찮다.
+③ 아침 첫 객담을 검사실로 보낸다.
+④ 객담은 양성률을 높이기 위해 24시간 동안 나온 객담을 모아 검사한다.
+⑤ 결핵균 염색을 위해 Lactophenol cotton blue preparation을 의뢰한다.
+07ま_3. 다음 중 virus 배양용 수송배지를 고르시오.
+① Sodium borate solution
+② Sucrose phosphate glutamate(SPG) medium
+③ Stuart transport media
+④ Amies transport media
+⑤ Cary-Blair transport media
+07ま_4. 객담 배양이 의뢰된 검체를 direct smear하여 gram 염색한 결과 위의 사진과 같은 소견을 보였다. 다음중 합당한 것은?
+ Q score가 0 이하이다
+ Saliva로 contamination된 것이다
+ repeat sputum specimens을 받는 것이 더 낫다
+ active inflammation이 있다
+ 바로 배양에 들어가기에는 안좋은 검체이다
+07ま_5. 다음 중 혐기성균 배양에 적합한 검체는?
+① bronchoalveolar lavage washing
+② culdocentesis fluid aspirate
+③ stool or rectal swabs samples
+④ Sputum(expectorated or induced)
+⑤ nasopharyngeal swab
+07ま_14. 다음중 검체 운반이 지연시 냉장보관해야 할 검체는?
+① 뇌척수액 ② 생식기검체 ③ 요검체
+④ 눈검체 ⑤ 내이검체
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+07ま_주5. 답 ①-Ⓒ, ②-Ⓐ, ③-Ⓑ <주제 18. 11P >
+07ま_1. 답 ③ <주제 11. 7P >
+① 3일간 연속은 “신환”에 대한 설명, 재진은 주1회 / ② 냉장보관 / ④ 24시간 모을 필요 X / ⑤ AFB 의뢰.
+07ま_3. 답 ② <주제 13. 8P >
+07ま_4. 답 ④ <주제 24. 14P >
+Q score가 1이상의 active inflammation 검체로 바로 배양들어가면 됩니다!
+자세한 풀이는 해당파트 예제 문제 확인해 주세요.
+07ま_5. 답 ② <주제 22. 14P >
+07ま_14. 답 ③ 요검체 <주제 12. 8P >
+< 06 기출 >
+06ま_2. Gram 염색상 보이는 형태가 다른 하나를 고르세요.
+① Closridium perfringens
+② Bacillus antracis
+③ Listeria Monocytogens
+④ Corynebacter cloacae
+⑤ Enterobacter cloaoae
+06ま_31. 다음 상황중 검체가 좋다고 생각되는 소견은?
+① CSF에서 그람음성간균이 관찰되었다.
+② Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+③ Stool에서 세균성장이 빈약하였다.
+④ 검체의 그람염색상 squamous-epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 거의 관찰되지 않았다.
+06ま_34. 다음 중 그람 음성구균은?
+ Bacillus species
+ Klebsiella
+ Enterococcus
+ Neisseria
+ Corynebacterium
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+06ま_2. 답 ⑤ <주제 26. 19P >
+① Closridium perfringens ⇒ Gram(+) rod
+② Bacillus antracis ⇒ Gram(+) rod
+③ Listeria Monocytogens ⇒ Gram(+) rod
+④ Corynebacter cloacae ⇒ Gram(+) rod
+⑤ Enterobacter cloaoae ⇒ Gram(-) rod
+06ま_31. 답 ① <주제 6-2. 5P >
+⇒ ①무균상태여야 하는 CSF에서 균이 발견되었다는 것은 감염이 있다는 증거!
+⇒ 08ま_12. 풀이 참고.
+06ま_34. 답 ④ <주제 26. 19P >
+ Bacillus species ⇒ Gram(+) rod
+ Klebsiella ⇒ Gram(-) rod
+ Enterococcus ⇒ Gram(+) cocci
+ Neisseria ⇒ Gram(-) cocci
+ Corynebacterium ⇒ Gram(+) rod
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+06ま_35. 무산소성 배양을 한 결과 자란 균들인 A, B, C, D균 각각을 2개의 배지에 그림과 같이 칸을 나누어 계대 배양한 후 무산소성 배양(왼쪽 배지)과 호기성 배양(오른쪽 배지)조건에서 각각 배양한 후 공기 조건별로 균성장 여부를 관찰하였다. C 균은 다음 중 어떤 것에 해당할까?
+① obligate aerobe
+② obligate anaerobe
+③ facultative anaerobe
+④ microaerobe
+⑤ none of above
+06ま_36. 다음 중 혐기성균 배양에 적합한 검체는?
+① transtracheal aspirates
+② bronchoalveolar lavage washing
+③ endotracheal secretions
+④ tracheostomy secretions
+⑤ Sputum
+06ま_43. 다음 중 특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람음성간균은?
+① Serratia
+② Brucella
+③ Moraxella catarrhalis
+④ Acinetobacter
+⑤ Neisseria
+06ま_44. 다음 중 virus 배양용 수송배지를 고르시오.
+① Stuart transport media
+② Cary-Blair transport media
+③ Sucrose phosphate glutamate(SPG) medium
+④ Amies transport media
+⑤ Sodium borate solution
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+06ま_35. 답 ②
+06ま_36. 답 ① <주제 22. 14P >
+06ま_43. 답 ② Brucella <주제 26. 19P >
+06ま_44. 답 ③ SPG <주제 13. 8P >
+< 05기출 >
+05ま_2. 세균검사를 위한 요의 채취방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다
+② 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다
+③ 아침 첫소변이 바람직하다
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기위해 catheterization이 바람직하다.
+⑤ 요검체를 채취한지 2시간내에 배지에 접종해야 하며 이것이 여의치 않을 때는 incubator에 보관한다.
+05ま_3. 무산소성 배양을 한 결과 자란 균들인 A, B, C, D균 각각을 2개의 배지에 그림과 같이 칸을 나누어 계대 배양한 후 무산소성 배양(왼쪽 배지)과 호기성 배양(오른쪽 배지)조건에서 각각 배양한 후 공기 조건별로 균성장 여부를 관찰하였다. B 균은 다음 중 어떤 것에 해당할까?
+① obligate aerobe
+② obligate anaerobe
+③ facultative anaerobe
+④ microaerobe
+⑤ none of above
+05ま_5. 그람 염색상 다음 그림과 같은 모양의 균이 분홍색으로 염색되었다면 다음 중 해당하는 균명은?
+ Stereptococcus pneumoniae
+ Enterococcus faecalis
+ Bacillus species
+ Neisseria gonorrhoeae
+ Escherichia coli 믿기 어려우시겠지만..막대모양이예요..
+05ま_19. 다음 상황중 검체가 좋다고 생각되는 소견은?
+① pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+③ Stool에서 세균성장이 빈약하였다.
+④ 검체의 그람염색상 PMNL이 다수 관찰되었다.
+⑤ 검체의 그람염색상 squamous-epithelial cell이 다수 관찰되었다.
+05ま_20. 다음 중 특별한 성장 factor나 조건이 필요한 자라기 까다로운 그람 음성간균은?
+ Haemophilus
+ Bacillus spp
+ Serratia
+ Shigella
+ Citrobacter
+--------------------------------------------------------------------------------------------------------------------------------------------------------- 05ま_3. 답 ③ <주제 10. 7P >
+⇒ 08ま_5. 풀이 참고.
+05ま_3. 답 ③facultative anaerobe <주제 27. 12P >
+05ま_5. 답 ⑤ <주제 25. 15P >
+⇒ Gram(-) 간균을 고르는 문제입니다. (^^)
+05ま_19. 답 ④ <주제 6-2. 5P >
+⇒ 08ま_12. 풀이 참고.
+05ま_20. 답 ①Haemophilus <주제 26. 19P >< 12 기출 >
+5번 - - - 17 기출문제
+88. 그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 Glucose nonfermenter (포도당 비발효균)에 속하는 균은?
+① Citrobacter
+② Listeria
+③ Enterobacter
+④ Acinetobacter
+⑤ Neisseria
+정답 : ④ Acinetobacter
+<해설>
+Enterobacteriaecae
+Glucose nonfermenting Gram negative bacilli
+Salmonella
+Shigella
+Yersinia pestis
+E. coli
+Klebsiella pneumoniae
+Citrobacter
+Serratia
+Proteus
+Providencia
+Morganella
+Pseudomonas aeruginosa
+Acinetobacter baumannii
+Burkholderia cepacia
+Burkholderia mallei
+Burkholderia pseudomallei
+Stenotrophomonas maltophilia
+Alcaligenes
+Flavobacterium
+Shewanella
+Comamonas
+Agrobacterium
+Sphingobacterium
+Weeksella
+Eikenella
+→ 그람 (-)이면서 간균, 포도당 비발효균을 찾아야 하는 문제
+① Citrobacter : 그람 (-), 간균, enterobacteriaceae
+② Listeria : 그람 (+), 간균
+③ Enterobacter : 그람 (-), 간균, enterobacteriaceae
+④ Acinetobacter : 그람 (-), 간균, 포도당 비발효균
+⑤ Neisseria : 그람 (-), 구균
+71. 일차배지에서 자란 균을 아래와 같은 여러 조건에서 배양한 결과 아래와 가은 양상을 보였다. 이러한 균에 합당한 균을 다음의 보기에서 고르시오.
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+양초단지나
+5~10% CO2
+5% O2 + 10% CO2 + 85% N2
+무산소성
+-
++~ 2+
+4+
+-
+① Micrococcus luteus
+② Campylobacter jejuni
+③ Escherichia coli
+④ Bacteroides fragilis
+⑤ Clostridium tertium
+답 ②
+<해설>
+학습목표 : 27. 산소와 세균 성장 간의 관계에 따라 세균 분류
+▶ 세균 증식에 대한 산소의 영향
+산소의 영향
+세균의 예
+배양조건별 배지 표면에서의 증식 정도
+공기환경
+(호기조건)
+양초단지나 5~10% CO2
+5%O2
++10% CO2
++85% N2
+(microaerophile조건)
+무산소성
+(혐기조건)
+절대산소성
+obligate aerobe
+Micrococcus luteus
+4+
+2+
++/-
+-
+미산소성 Microaerobe
+Campylobacter jejuni
+-
++ ~ 2+
+4+
+-
+조건무산소성Facultative aerobe
+Escherichia coli
+4+
+4+
+4+
+3+
+산소허용 Aerotolerant
+Clostridium tertium
+2+
++ ~ 2+
+3+
+4+
+절대무산소성Obligate Anaerobe
+Bacteroides Fragilis
+-
+-
+-
+4+
+(추가이론)
+⇒ 호기조건 / 혐기조건 Box만 보시고 O ,X 로 하시면, Aerotolerance test 와 동일하게 해석하시면 됩니다.
+⇒ 절대산소성 / 미산소성 감별 : 미산소성은 일반 공기환경에서는 잘 못자라고 특정 공기환경에서 잘 자라고 절대산소성은 일반 공기환경에서 잘 자람.
+72. 다음 중 무산소성 균 배양에 적합하지 않은 검체를 고르시오.
+① pleural fluid
+② deep abscesse의 exudates
+③ Bronchoalveolar lavage washing
+④ transtracheal aspirates
+⑤ tissue biopsy specimens
+답 ③
+<해설>
+표를 통해 부적합한 검체는 Bronchoalveolar lavage washing 인 것을 알 수 있습니다.
+다 외우지는 못해도 좀 생각해보시면 얼추 구분할 수는 있는데
+-Aspiration, tissue 등은 직접 검체이니 좋은 것
+-같은 secretion 이라도 secretion을 꺼내면서 다른 부분에 닿을 수 있는 것은 부적합 검체
+-어디에 고여 있는 것을 채취하는 것은 다 안 좋음 (urine bag)
+이 정도만 생각한다면 같은 secretion도 good/bad를 구분할 수 있습니다.
+학습목표 : 22. 무산소성 세균 배양에 적합하거나 부적합한 검체의 종류
+적합 검체(채취 방법)
+부적합 검체(채취방법)
+-Aspirate(by needle and syringe)
+-Bartholin's gland inflammation
+of secretion
+-Blood(venipuncture)
+-Bronchoscopic secretion (protected specimen brush)
+-Culdocentesis fluid(aspirate)
+-Fallopian tube fluid or tissue (aspirate/biopsy)
+-IUD for Actinomyces spp.
+-Nasal sinus(aspirate)
+-Placenta tissue(via cesarean delivery)
+-Stool for Clostridium difficile
+-Surgery (aspirate, tissue)
+-Transtracheal aspirate
+-Urine (suprapubic aspirate)
+(주로 피부나 점막의 정상상재균 포함)
+-Bronchoalveolar lavage washing
+-Cervical secretions
+-Endotracheal secretion(aspirate)
+-Lochial(a discharge from the uterus
+and vagina following delivery) secretions
+-Nasopharyngeal swab
+-Perineal swab
+-Prostatic or seminal fluid
+-Sputum(expectorated or induced)
+-Stool or rectal swabs samples
+-Tracheostomy secretions
+-Urethral secretions
+-Urine(voided of from catheter)
+-Vaginal or
+vulvar secretions(swab)
+16 기출
+75. 다음 중 검체가 좋다고 생각되는 소견은?
+① Pleural fluid에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+② Stool에서 세균성장이 빈약하였다.
+③ Urine에서 그람음성간균과 구균, 그람양성간균이 함께 관찰되었다.
+④ 검체의 그람염색상 Squamous epithelial cell이 다수 관찰되었다.
+⑤ 검체의 그람염색상 PMNL이 다수 관찰되었다.
+<해설>
+① 정상적으로 무균인 장소의 검체배양(ex. CSF, pleural fluid, ascites fluid)에서 여러 종류의 균이 섞여서 자라면 나쁜 검체입니다.
+② 정상적으로 균이 다수 관찰되어야 할 장소에서 균이 관찰되지 않는 것은 부적합한 검체입니다.
+③ Urine에서 3종류 이상의 균이 검출되면 오염일 가능성이 높습니다.
+④ squamous epithelial cell이 다수 관찰되는 것은 오염에 의한 것일 가능성이 높습니다.
+⑤ 좋은 검체입니다!
+답 : ⑤
+79. 세균 검사를 위한 요의 채취 방법으로 적합한 것은?
+① 혐기성 세균에 의한 감염이 의심스러울 때는 clean-voided midstream specimen이 좋다.
+② 아침 첫 소변이 바람직하다.
+③ 24시간 뇨는 균이 농축되기 때문에 미량의 세균뇨 검출에 좋다.
+④ 요도구 주변 피부나 점막의 상재균 오염을 막기 위해 catheterization이 바람직하다.
+⑤ 요검체를 채취한지 24시간 내에 배지에 접종하며 이것이 여의치 않을 때는 incubation에 보관한다.
+<해설> 주제 10 세균검사 위한 요 채취법
+① 혐기성 세균일 경우엔, clean-voided midstream specimen가 아니고 ⇒ suprapubic aspiration
+② 아침 첫소변이 바람직(균이 농축되어 있으므로)
+③ 농축은 아침 첫소변이 바람직하다.
+④ catheterization ⇒ 오염의 주범!
+⑤ 여의치 않을때는 냉장보관 실시
+63. (그림에서) 이 균이 무엇인가?
+① S. pneumoniae
+② K. pneumoniae
+③
+④
+⑤
+해설 : ......... 배지그림이 나왔습니다.
+정확히 어느 파트인지는 모르겠지만 그림을 주고 어느 균인지 알아야 한다고 강조하셨습니다
+15 기출
+73.그람 염색 상 아래와 같은 모습을 보이면서 분홍색으로 염색되는 세균 중 glucose nonfermenter(포도당 비발효균)에 속하는 균은? (실제 기출된 사진은 아니지만 가장 가까운 사진)
+1)Klebsiella
+2)Samonella
+3)Pseudomonas
+4)Serratia
+5)Proteus
+정답 : 3)번
+해설 : 그람염색 시 분홍색으로 염색된다.--> gram(-)균 임을 의미
+위의 보기에 제시된 균들은 모두 그람음성균에 해당합니다.
+그람음성균에는 크게 구균(cocci)와 간균(bacilli)나누어 볼 수 있습니다.
+-그람음성구균에는 Neisseria spp, Moraxella가 있습니다.
+-그람음성간균에는 크게 enterobacter spp, glucose nonfermentor로 나눠볼 수 있습니다.
+위의 보기에서 3)번을 제외하고는 모두 그람음성간균 enterobacter spp.에 속하는 녀석들입니다.
+enterobacter spp, : Klebsiella ,Samonella, Serratia, Proteus
+glucose nonfermentor : Pseudomonas
+<참고표> - 매해 두문제 정도가 출제되는 곳
+Gram 양성
+Gram 음성
+구균
+Staphylococci
+Streptococci
+Enterococci
+Micrococcus
+<기타 >
+- Leuconostoc,
+- Pediococcus,
+- Stomatococcus
+Neisseria spp.
+Moraxella catarrhalis
+간균
+Bacillus spp.
+Actinomyces spp,
+Corynebacterium
+Listeria
+Lactobacillus
+Clostridium
+Erysipelothrix
+Nocardia
+<Enterobacteriaceae>
+E.coli
+Klebsiella
+Serratia
+Salmonella
+Shigella
+Yersinia
+Citrobacter
+Enterobacter
+Proteus
+Providencia
+Morganella 등
+<까다로운 녀석들>
+-특별한성장 factor나
+조건이 필요한 그람음성간균
+Brucella
+Bordetella
+Haemophilus
+Gardnerella
+Eikenella
+Actinobacillus
+Calymmatobacterium
+Streptobacillus
+Francisella
+Legionella
+그 외
+Vibrio / Aeromonas
+Plesiomonas / Pasteurella 등
+<glucose
+nonfermentor >
+Pseudomonas
+Acinetobacter
+stenotrophomonas
+Burkholderia 등
+74.혈액배양에서 흔히 분리되는 다음

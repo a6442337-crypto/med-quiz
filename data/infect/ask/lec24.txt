@@ -1,0 +1,1093 @@
+뇌수막염, 심내막염, 요로감염, 진균감염 (2026/05/22)
+<검안사항>
+4p. bacterial meningitis CSF interpretation 26Pま추가, 5p. 26검안) 추가, 7p. viral meningitis case 설명 추가, 10p. Diagnosis 순서 재배치, Duke Criteria 26Pま추가, 26검안) 추가, 14p. 26검안) 추가, 17p. 강의안 회색글씨 추가, 18p. 강의안 회색글씨 추가, 24p. neutropenia 환자, non-neutropenia 환자로 구분 26Pま추가, 26p .26검안) 추가,강의안 첨부, 28p. 26Pま추가, 31p. 발병 기전과 임상 증상 회색글씨 > 검정글씨, 26Pま추가, 35p. 순서 재배치, 36p. 강의안 내용 추가, 41p. 26검안) 추가
+<검안사항2>
+1) 진균 기출문제 중 누락된 문제들(2017~2021년도 기출)이 있어서 추가했습니다.
+본 학습부 p.42~76에 수록되어있습니다.
+2) 기존 학습부 p.30에 있던 Case4 박스를 ‘5. 아스페루길루스증’ 아래로 위치 변경했습니다.
+(본 학습부 p.31)
+3) 기존 학습부 p.35 중복내용 삭제 (본 학습부 p.36)
+<목차>
+I. 뇌수막염
+1. Meningitis의 임상적 특징
+2. Bacterial vs Viral vs Fungal Meningitis
+3. Key Take-Home Messages
+II. 감염성 심내막염
+1. 감염성 심내막염이란?
+2. Pathogenesis & Risk factors
+3. Clinical Features
+4. Diagnosis
+5. Treatment
+6. Blood culture negative IE
+7. Take Home Messages
+III. 요로감염
+1. 요로감염증(Urinary Tract Infection, UTI)의 Introduction
+2. 요로감염증의 분류
+3. 요로감염증의 발병기전
+4. 요로감염 항생제 사용지침
+5. Take Home Messages
+Ⅳ. 진균 감염증
+1. 진균의 분류
+2. 항진균제의 분류
+3. 칸디다증
+4. 크립토콕쿠스증
+5. 아스페루길루스증
+6. 뮤코르진균증
+7. 주폐포자충 폐렴
+Ⅴ. 기출문제
+Ⅰ. 뇌수막염 CNS Infection: Meningitis
+<Meningitis의 중요사항>
+- 얼마나 치료를 빨리 하느냐에 따라서 환자 예후가 달라질 수 있다. (빨리 파악해, 빨리 진단하고, 빨리 치료하자)
+- 머리가 아프고 열이 나는 것은 생명을 위협할 수도 있으므로, meningitis를 생각해야 한다.
+pf) 인플루엔자 등과 감별할 수 있어야 한다.
+- 항생제 치료가 늦어지면 안 된다!
+1. Meningitis의 임상적 특징
+pf) 이런 증상이 있으면 meningitis 가능성을 염두하고 접근하자. (다른 감염에서도 나타날 수 있지만)
+- 발열, 두통, neck stiffness : 비특이적 증상
+pf) meningitis의 neck stiffness는 정말 딱딱해 고개를 잘 못 든다.
+- mental status가 변하고, seizure가 일어남
+pf) meningitis를 넘어서 encephalitis까지 있는 경우 많다.
+1) Meningitis vs Encephalitis (encephalitis는 신경과에서 자세히)
+- meningitis: 수막 자극이 주된 증상
+- encephalitis: 뇌 실질 침범 -> 정신 상태 변화 및 발작은 encephalitis일 가능성 있음
+- HSV encephalitis는 응급 의료 상황이지만, 흔하진 않음
+2. Bacterial vs Viral vs Fungal Meningitis
+1) CSF interpretation
+: CSF tapping (뇌척수액 천자)을 하고, 해석한 결과
+- Bacterial: 치료 늦어지면 환자 심각해질 수 있다. pf) bacterial을 감별하는 것이 가장 중요 26Pま
+PMN↑, protein↑↑, glucose↓, WBC↑(>1000) pf) 수치가 절대적이진 않다.
+pf) PMN은 neutrophil을 지칭한다. Neutrophil은 세균이 우리 몸에 침입했을 때 가장 먼저
+반응하는 백혈구이므로, 세균성 감염 시 PMN 수치가 높아진다.
+정상 CSF에는 neutrophil이 거의 없다. (<5)
+- Viral: m/c, 자연치료
+lymphocyte↑, glucose normal, WBC <100
+- Fungal/TB: 치명적, bacterial보다 적음
+lymphocyte↑, glucose↓, WBC <100
+- Pattern recognition is essential
+(위 표에서 언급하신 부분 표시해두었습니다. Bacterial, viral, fungal meningitis를 비교하며 특성 알아두시길 바랍니다.)
+Opening pressure는 CSF tapping을 할 때, 바늘을 꽂은 직후 가장 먼저 측정하는 뇌척수액의 압력을 말한다. Fungal meningitis는 이 수치가 매우 높다. 26Pま
+26 검안) Fungal meningitis에서는 fungal organism과 염증세포, 단백질 증가 등으로 CSF가 끈적해지고 흐름이 방해됩니다. 이로 인해 arachnoid villi를 통한 CSF 흡수가 저하되고, 일부에서는 CSF outflow도 막히면서 intracranial pressure가 증가합니다. 따라서 lumbar puncture 시 opening pressure가 높게 측정됩니다.
+2) 요추천자(LP) 전에 CT가 필요한 경우
+다음의 경우는 encephalitis 또는 뇌에 구조적 이상이 있을 수 있으므로 CT가 필수적이다.
+- Focal neurologic deficit 국소 신경학적 결손
+- Papilledema 유두부종
+- Severe altered mentality 심한 정신 상태 변화
+- New-onset seizure 신규 발작
+- Immunocompromised patient 면역 저하 환자
+하지만 CT를 찍는다고 해서 항생제 투여를 지연하면 안된다.
+pf) 사실 대부분 tapping하기 전에 CT를 찍긴 한다.
+3) Bacterial Meningitis 26Pま
+(1) 원인균
+- 신생아: GBS(Group B Streptococcus = S. agalactiae), E. coli, Listeria
+- 젊은 성인: Neisseria meningitidis 흔함 (노인은 거의 안걸림) pf) Streptococcus pneumoniae도 흔함
+- 고령자: Streptococcus pneumoniae m/c, Listeria monocytogenes
+pf) Listeria monocytogenes
+: 임산부가 risk factor이긴 하지만, meningitis까지 가는 건 흔치 않음 (주로 GI 감염, fetal death)
+: 면역 저하자와 아주 고령의 사람들에게 흔한 원인균
+(2) 경험적 항생제
+- Meningitis는 경험적 항생제를 즉시 써야한다. 균이 동정될 때까지 기다리면 안된다.
+- m/c인 Streptococcus pneumoniae를 커버하기 위해 Vancomycin + ceftriaxone 사용 26Pま
+pf) Bacterial meningitis를 의심할 만한 소견을 주고 경험적 항생제를 고르라고 문제 내겠다고 하심! 답은 Vancomycin + ceftriaxone 26Pま
+- ceftriaxone만으로는 치료 불가능하다. Meningitis인지 pneumonia인지에 따라 MIC 기준이 다르다.
+같은 Streptococcus pneumoniae더라도 Pneumonia일 때는 ceftriaxone에 susceptible한 균주들이 대부분인데, meningitis일 때는 MIC 값이 높아져 ceftriaxone과 vancomycin을 함께 사용해야 한다.
+26) MIC: 세균이 더 이상 자라지 못하게 억제할 수 있는 항생제의 '가장 낮은 농도'
+- Listeria monocytogenes가 호발하는 면역저하자, 고령자는 ampicillin도 추가적으로 쓴다.
+pf) Listeria는 ampicillin과 vancomycin 모두에 susceptible해서, 사실 ampicillin을 추가로 안줘도 괜찮다. 다만, ampicillin을 추가하라는 뜻은 Listeria일 가능성이 높다는 것이다.
+- 항생제 치료 전에 blood culture을 할 수 있으면 한다. (CSF culture는 필수)
+(3) Meningococcal disease - N. meningitidis
+- 흔하지 않지만, 치명적 pf) 교수님도 15년 넘게 한 번도 못 보셨다고 합니다.
+- Petechial rash(점상 발진), Purpura fulminans(급격하게 나타나는 광범위한 출혈성 병변)
+- Rapid septic shock
+- 즉각적인 치료 및 격리 필요
+- Close contact 후 chemoprophylaxis 필요함: Rifampin(PO), Ciprofloxacin(PO), Ceftriaxone(IV,IM)
+- 백신: MenACWY, MenB
+4) Viral meningitis & Encephalitis
+- Enterovirus m/c -> 자연치료, symptom control만 한다.
+- HSV -> 보통 encephalitis를 동반하여 상태 심각하므로, 의심이 되는 경우 acyclovir 즉시 사용한다.
+(1) Viral meningitis case
+- 코로나였다면 3주라는 기간에 이미 좋아졌어야 한다.
+- 발열, 어지러움, 구토, (+neck stiffness)로 Meningitis 의심된다.
+- ICP: 조금 상승, protein: 조금 상승, glucose: 조금 감소, WBC: 조금 상승 (lympho dominant)
+- 소견을 종합했을 때, viral meningitis를 시사한다.
+pf.) 교수님께서는 bacterial meningitis가 아닐 것이라는 걸 알면서도 Vancomycin + ceftriaxone을 쓰셨다. 이전 병원에서 ceftriaxone을 써서 WBC 수치가 떨어진 것일 수도 있기 때문에, bacterial은 놓치면 심각해지므로 CSF culture에서 균이 자라지 않는 것을 확인할 때까지 경험적 항생제를 쓰신 것이다.
+- CSF culture에서 아무것도 안나왔고, symptom control을 하자 환자 상태 좋아져서 항생제 끊었다.
+- Viral meningitis의 원인에 대해서 PCR 검사를 해볼 수 있는데, CSF culture에서 아무것도 안나와서 enterovirus겠거니 하고 넘어갔다.
+(2) HSV Encephalitis (나중에 신경과에서 배움)
+- Fever + altered mentality + seizure
+- MRI: temporal lobe lesion
+- 진단: CSF 추출해 PCR을 하는 것이 가장 중요한 진단법
+- HSV 의심 시, 즉시 acyclovir 사용
+5) Fungal Meningitis (뒤에 ‘진균 감염’에서 자세히)
+- Cryptococcal meningitis m/c : 면역저하자(AIDS 환자, 이식 환자, 면역 억제제 오래 투여한 환자 등)에게서 기회감염
+- Subacute headache & ICP 상승 : 서서히 안좋아짐 (아급성~ 만성)
+- Opening pressure 매우 높음 26Pま
+3. Key Take-Home Messages
+- 항생제 투여를 지연하지 말 것
+- 뇌척수액(CSF) 검사 결과로 원인 추측 가능하다.
+- HSV encephalitis는 드물지만 놓치지 말 것 (의심 시 acyclovir 투여)
+- 면역 저하자는 원인 병원체가 다양하다.
+- 빠르게 생각하고, 빠르게 치료할 것
+II. 감염성 심내막염 Infective Endocarditis
+- 생각보다 꽤 발병한다.
+- 다학제 접근 필요 (감염내과, 순환기내과, 신경과, 흉부외과 등)
+1. 감염성 심내막염이란?
+(1) Infective Endocarditis (IE)
+- 심장의 내막(endocardium), 특히 심장판막(valves)에 미생물(주로 세균, 드물게 진균)이 감염되어 발생하는 질환이다.
+- 혈류를 타고 들어온 균이 판막이나 심내막에 부착하여 vegetation을 형성한다.
+- vegetation으로 인해 전신 색전증 및 심부전 등의 합병증이 발생할 수 있다.
+(2) Vegetation 구성
+: bacteria/fungi, Platelet, Fibrin, Inflammatory cells가 뭉쳐서 만들어진다.
+(3) 대표 호발 부위
+- Mitral valve, Aortic valve 두 판만이 m/c
+- Prosthetic valve 인공판막: 어디 valve이건 상관없이 호발
+- Device leads: 심장 내부에 부착된 기구에서도 호발
+2. Pathogenesis & Risk factors
+: Transient bacteremia (ex-치과치료) → Vegetation formation → Persistent bacteremia → Septic embolization → brain, lung, kidney 등
+- 정상 판막에는 균이 잘 붙지 않지만, 위험요소가 있는 사람들은 균이 잘 부착되어 IE 발생한다.
+ex) 손상된 판막, 인공 판막, 선천성 심질환, 혈류의 난류(turbulence), 정맥주사 약물 사용(ex-마약), 혈액 투석, Central line (혈관 내 카테터)
+- 판막에 문제가 없더라도 균의 성격에 따라 판막에 잘 부착될 수 있다.
+• Staphylococcus aureus : 가장 흔하고, 급성으로 악화
+• Viridans streptococci : 치과 치료와 연관
+• Enterococcus species : 고령, 비뇨기과 시술 관련 (생각보다 흔함)
+pf) 요로생식계통에 enterococcus가 있던 사람이 비뇨기과 시술을 받으면서 bacteremia가 생길 수 있다. 제때 치료가 안되어 오랫동안 bacteremia 상태가 유지되면 심장에 가서 붙어 IE 일으킬 수 있다.
+• Coagulase-negative staphylococci : 인공판막에 붙음
+• Fungi (Candida spp.): 면역저하자, 장기간 catheter 사용
+pf) Enterococcus species, Candida spp. bacteremia 지속 시 심초음파 해봐야 함
+3. Clinical Features
+- Fever
+- Heart murmur
+- Embolic phenomena : stroke, splenic infarc, septic emboli
+- immunologic response
+• Osler node: painful fingertip nodule
+• Roth spots: retinal hemorrhage with pale center
+- embolic response
+• Janeway lesion: painless lesion on palm/sole, septic emboli
+pf) Osler node, Roth spots, Janeway lesion을 감별하라는 문제는 안나온다. 뒤에 Duke criteria에서 나오니 이름만 알아두자.
+pf) Osler node, Roth spots, Janeway lesion은 진단 자체를 확정 짓는 핵심 지표는 아니지만, 감염성 심내막염을 의심하게 하는 힌트가 된다. (Duke criteria의 minor criteria 해당)
+4. Diagnosis
+(1) Duke Criteria 26Pま
+- Major Criteria: 확진 가능
+• blood culture 양성
+• echo를 통해 심장판막에 vegetation 확인
+- Minor Criteria: major criteria에서 결과가 애매할 때 확진에 도움
+• fever
+• vascular phenomena: Janeway lesion과 같이 혈관 관련 합병증이 나타나는 경우
+• predisposition
+• immunologic phenomena: Osler node, Roth spots와 같이 면역반응 관련 증상이 나타나는 경우
+pf) 항생제를 많이 써서, blood culture에서는 균이 안나오고 echo에서는 vegetation 보일 때 사용
+- Major criteria: Blood cultures에서 균이 나오고, Echocardiography에서 vegetation 확인으로 확진
+- Minor criteria: Osler node, Roth spots, Janeway lesion 등
+26검안) Duke criteria Infective endocarditis 확진 조건
+① major criteria 2개, ② major 1개 + minor 3개, ③ minor 5개 (+강의안에 없지만, major 기준을 만족하지 못하는 미생물학적 증거) 중 하나를 만족할 때입니다. 교수님께서 1, 2번 확진 조건을 지나가듯 언급하셔서, 혹시 몰라 함께 정리해 두었습니다.
+(2) Major criteria - Blood Culture
+- 항생제 쓰기 전에 blood culture 한다. 26Pま pf) Meningitis는 항생제부터 쓴다.
+- 서로 다른 곳에서 pucture해서 blood culture 한다.
+Blood는 sterile site(무균 부위)이고, contamination되지 않았는데 균이 나오면 무조건 pathogen이다. 따라서 혈액 배양 결과가 실제 감염인지 아니면 채혈 과정에서 섞여 들어간 오염인지를 구분하기 위해 서로 다른 곳에서 blood culture 한다. 그래도 충분한 양을 contamination이 안되게 blood culture하는 것이 중요하다.
+- 혈액배양 결과는 매우 중요하다.
+• 원인균 동정
+• 항생제 선정
+• 치료기간 결정
+(3) Major criteria -Echocardiography
+• TTE (Transthoracic Echocardiography): 선별검사로 사용되고, 비침습적이다.
+• TEE (Transesophageal Echocardiography): 식도를 통해 초음파 탐침자를 넣어 심장을 관찰하는 검사로, TTE보다 민감도(sensitivity)가 더 높다. 따라서 TTE에서는 vegetation 안보여도 IE 의심되면 꼭 TEE도 해야 한다.
+- Echocardiography로 확인하는 사항들
+• 심내막염의 특징적인 소견인 vegetation과 합병증인 abscess를 확인한다.
+• Valve dysfunction 26Pま: 감염으로 인해 판막이 정상적으로 작동하지 않는지 평가한다.
+판막의 기능 이상이 생기면 vegetation만 제거하는 것이 아니라 valve repair 수술을 해야 한다.
+• 역류(Regurgitation): 판막 기능 이상으로 인해 혈액이 거꾸로 흐르는 현상을 확인한다.
+이 때에도 수술적 처치가 필요한 regurgitation이 꽤 있다.
+26) 즉, 심장 초음파는 감염성 심내막염 진단 시 vegetation의 유무와 그에 따른 심장 손상 정도를 파악하기 위해 매우 중요한 진단 도구이다.
+5. Treatment
+- culture 결과 나오면 원인균에 맞춰서 장기간 IV antibiotics (보통 4-6주)
+• culture 결과 나오기 전까진 경험적 항생제를 쓴다.
+m/c인 S. aureus 의심 → MRSA 가능성 있으면 vancomycin, 없으면 nafcillin or cefazolin
+치과치료로 인한 Viridans Streptococcus 의심 → ceftriaxone
+Enterococcus 의심 → ampicillin
+∴ blood culture 중요
+- 합병증 생기면 그에 맞게 치료
+• Stroke, Heart failure, Abscess, Septic emboli
+- Surgery
+• Heart failure
+• Uncontrolled infection: 항생제를 아무리 써도 bacteremia가 해결되지 않는 경우
+• Large vegetation: 균 덩어리는 제거해주지 않으면 치료할 수 없다.
+• Prosthetic valve dysfunction cf) 인공판막을 제거 후 새로 넣어줘야 하므로 다학제적 논의 필요
+• Recurrent emboli
+6. Blood culture negative IE
+- 이미 항생제를 사용해서 균이 안나오는 경우
+- Fastidious organisms pf) fastidious: 까다로운, 도도한
+: Coxiella, Bartonella, HACEK(Haemophilus spp., Aggregatibacter spp., Cardiobacterium hominis,
+Eikenella corrodens, Kingella spp.) pf) HACEK 균 이름 시험에 안낸다.
+pf) Coxiella는 만성 Q열을 일으키는데, 이때 IE 생길 수 있다.
+- Fungal infection
+7. Take Home Messages
+- fever + murmur + persistent bacteremia → infective endocarditis 꼭 생각해야 한다.
+- 항생제 쓰기 전에 blood culture 한다.
+- Blood culture 아주 중요하고, 오염되지 않게 충분한 양으로 해야한다.
+- S. aureus bacteremia는 위험하므로 IE 의심하고 적절한 검사와 치료를 해야한다.
+Ⅲ. 요로감염 Urinary tract infection
+1. 요로감염증(Urinary Tract Infection, UTI)의 Introduction
+<Case 1>
+-65/F, No underlying d`s
+-내원 2일전부터 소변이 자주 마렵고, 배뇨통 발생하여 내원함
+-발열 없음
+-U/A에서 WBC 50-99/HPF
+Q.진단은?
+정답: 단순 방광염 (cystitis)
+열 안나고 기저질환 없이 여자 환자에게 쉽게 생길 수 있음
+<Case 2>
+-55/M, 3년전에 신장 결석이 있다고 들음
+-내원 3일전부터 dysuria, frequency, febrile sensation 발생
+-P/E : Rt. costovertebral angle tenderness
+-U/A : WBC many
+kidney 검사하는 그림
+Q.진단은?
+정답: acute pyelonephritis
+- kidney까지 침범
+<Case 3>
+A1: 무증상 세균뇨 (asymptomatic bacteriuria)
+증상 없지만, 소변에서 세균이 나오는 상태
+A2: ampicillin, 3세대 cephalosporin
+- 보통 무증상 세균뇨는 치료가 불필요하지만, 임산부는 치료함!
+-31, pregnant woman
+-산전 검사로 urinalysis 시행함
+-U/A : WBC 20-29/HPF
+-Urine culture : E. coli 동정됨
+Q1.진단은?
+Q2.치료는?
+위 세 가지 case가 가장 흔하게 보는 요로감염의 종류이다.
+2. 요로감염증의 분류
+(1) UTI 시 흔히 접하는 임상양상
+① (case 1) 단순방광염(cystitis) : 여성의 해부학적 구조상 발생 쉬움
+② (case 2) 급성 신우신염(acute pyelonephritis) : asc. infection에 의해 systemic한 증상까지 유발
+③ (case 3) 무증상 세균뇨(asymptomatic bacteriuria) : m/c, 원칙적으로 치료가 필요X
+pf) 소변은 혈액과 다르게 non-sterile 검체이므로 균 나온다고 다 pathogen 아니다.
+(2) Acute cystitis → 하부요로감염(lower UTI)
+① 배뇨통, 빈뇨, 긴박뇨, 아랫배 불쾌감
+② 소변이 탁해지거나 약 ⅓에서 혈뇨 관찰됨
+pf) cystitis 치료하면 gross hematuria(육안적 혈뇨)도 좋아짐
+③ 위와 같은 증상이 있을 때 그대로 방치하면, 수일 후 발열, 오한, 측복부 통증과 같은 증상
+→ acute pyelonephritis(상부요로감염)를 시사
+(3) Acute pyelonephritis (APN) → 상부요로감염(upper UTI)
+① 발열, 오한, 구토, 복통 등의 systemic한 증상 pf) cystitis에서 나타나는 증상도 나타날 수 있다.
+② 신체 검진에서 뚜렷한 늑골척추각(측복부) 압통(CVA tenderness) 26) CVA: costovertebral angle
+③ 항생제 시작 후 48-72시간 후에 반응을 평가 (보통은 3일 이내에 좋아짐)
+④ 항생제 치료 72시간 후(3일후)에도 고열 및 증상이 지속된다면 방사선학적 검사(CT)를 고려
+(renal abscess가 있는지 다른 complication 있는지 등을 확인하기 위해서)
+(4) Asymptomatic bacteriuria
+① 흔하다 (특히 임산부에게)
+② 요로감염 증상이나 징후 없이 소변에 세균이 의미있는 정도로 존재하는 것
+③ 해부학적 혹은 기능적 요로계 장애가 있는 사람에서 빈도가 높으나 정상인도 종종 발견
+④ 병이 아니므로 치료가 필요 없다. (치료가 필요한 경우 2가지(임산부, 점막출혈 예상되는 비뇨기과수술)가 중요한데, 뒤에 나온다.)
+(5) 요로 감염증의 분류
+① 증상 유무에 따른 분류 : 증상(symptomatic) / 무증상(asymptomatic) → 무증상이 case 3)에 해당
+② 해부학적 위치에 따른 분류
+- 상부요로감염: acute pyelonephritis (kidney까지 감) → case 2)에 해당
+- 하부요로감염: cystitis (kidney까지 안가고 방광에 머무름) → case 1)에 해당, prostitis
+26검안) bladder을 기준으로 상부요로감염/하부요로감염을 구분합니다.
+③ 기저질환 유무, 해부학적 또는 기능적 이상여부
+- 단순요로감염 (uncomplicated) : 특별한 기저질환[underlying d's] 없이 요로감염증 발병
+• case 1)에 해당: 대부분 여성 (해부학적 구조상 특별한 문제가 없더라도 감염 생길 수 있는 구조)
+pf) 여자는 요도와 항문이 가까워 Enterobacteriaceae (E. coli, Klebsiella 등)가 요도를 타고 올라가 생길 수 있다.
+- 복합요로감염 (complicated) : 기저질환이 있고 complication으로 요로감염증 발병
+• case 2)에 해당: 대부분 남성 (foley catheter 사용 시, renal stone 있을시, stricture 등등)
+• 남성의 해부학적 구조상으로는 생길 수 없다.
+pf) 여자는 문제가 있을 수도, 없을 수도 있는 반면, 남자는 무조건 문제가 있는 것이다.
+3. 요로감염증의 발병기전
+(1) 발병기전
+① 병원균은 요도를 통해 방광으로 이동
+- 대부분 ascending infection: 항문 → 요도 → cystitis → APN
+② 정상적인 방어 기전:
+- 방광 내의 세균은 voiding(배뇨)에 의해 제거
+- 소변 내의 높은 urea 농도와 삼투압으로 항균작용
+③ 발병: 방광까지 이동한 세균의 병원성, 병원균의 양, 숙주의 방어기전에 의해 결정
+- 방광 면역 떨어진 사람 : 방광염 자주 재발
+- 소변 많이 참는 사람 : 균이 오랫동안 방광 내에 있어 감염 확률 높아짐
+- 균 수가 많은 경우
+(2) 혈행성 전파 : ascending infection이 아님
+① 만성적 질환 또는 면역 저하 환자에게서 주로 발생
+② 균혈증이 발생한 후 metastatic infection으로 kidney를 침범, 주로 S.aureus 또는 Candida spp.
+4. 요로감염 항생제 사용지침
+(1) 무증상 세균뇨 26Pま
+① 증상 X → 치료 X : 소변검사에서 WBC 나오고 균 동정 돼도 증상 없으면 치료 X 26Pま
+ex) foley catheter 있는 환자 소변에서 WBC 나오고 균 나와도 증상 없으면 치료 X
+② 무증상 세균뇨에 대한 불필요한 항생제 투여로 항생제 내성 유발, 약제 부작용 유발
+③ 대개의 경우 부차적인 영향이 없음
+④ 항생제 치료는 이득이 밝혀진 사람으로 제한 26Pま
+- (임신 초기의) 임산부 → case 3)
+• 치료 안하면 임산부도 아프고 아기도 안좋음 pf) controversy가 있긴 하다.
+• 임신 후기는 초기보다는 낫지만, 그래도 어쨌든 임산부이면 항생제 치료한다.
+• 단!! ciprofloxacin 쓰면 안된다! 임산부에게 금기인 약물 말고, 임산부에게 안전한 cefalosporin 이나 augmentin 같은 베타락탐계열 항생제를 쓴다.
+- 점막출혈이 예상되는 비뇨기과 시술을 받을 예정인 사람
+• 시술 전에 무증상 세균뇨 나오면 항생제 치료 해야함
+• 비뇨기과 시술(biopsy 등 uroepithelial cell이 damage를 받는 시술)은 치과 치료처럼 시술을 할 때 blood가 나오면서 bacteremia가 되는 경우가 있다.
+pf) invasive하지 않은 수술은 상관없음 (치료X)
+• 따라서, 시술 전에는 증상이 없더라도 urine culture하고, 균이 나오면 항생제 치료 후 시술을 진행한다.
+무증상 세균뇨에서 임산부는 항생제 치료하는 예외에 해당한다.
+점막 출혈이 예상되는 비뇨기과 시술을 받기 전에 urine culture에서 균이 나오면, 환자가 증상이 없어도 항생제 치료 해야한다. 이 문제에선 무증상 캔디다뇨이므로 항진균제(flucanozole)를 사용한다.
+(2) 단순 방광염
+① 주요 원인균 : E.coli, 70-83%
+② 경험적 치료 : E.coli 내성 양상에 따라 pf) 그런데 E.coli의 내성을 잘모르니까 다음과 같이 처방
+③ 항생제와 치료 기간 (용량과 치료 기간은 읽지 않고 넘어가셨습니다.)
+- nitrofurantoin 100mg bid for 5 days
+- fosfomycin 3g 단회 사용
+- pivmecillinam 400mg tid for 3 days
+- fluoroquinolone for 3 days
+- 경구 세팔로스포린 for 5 days
+- 감수성 확인 후 TMP/SMX 3일, Amox/clav 7일
+즉, nitrofurantoin이나 fosfomycin을 써보고, 내성이 있으면 fluoroquinolone이나 경구 세팔로스포린, 만약 감수성이 있다면 TMP/SMX도 써볼 수 있다.
+pf) 교수님은 fosfomycin, fluoroquinolone을 많이 쓰신다.
+(3) 단순 급성 신우신염 - 단순요로감염 (uncomplicated)
+① E.coli(56-85%), K.pneumoniae, P.mirabilis, Enterococcus faecalis
+② 항생제 투여 전 소변배양검사 필수 (급성 신우신염은 urine culture와 치료 중요!)
+pf) 필요하면 blood culture도 한다.
+③ 초기 경험적 항균제 투여 후 원인미생물의 항생제 감수성 결과에 따라 조절이 필수
+(광범위 → narrow)
+④ 경험적 항생제
+pf) 모든 항생제 이름을 외울 필요는 없다. 경험적 항생제로 ceftriaxone, quinolone 등을 쓸 수 있다고 생각하면 된다.
+- 입원이 필요하지 않은 경우 : ceftriaxone IV or amikacin or ciprofloxacin IV 투여 후 배양결과
+확인될 때까지 PO quinolone (quinolone 내성이었을 수도 있으니, 배양검사 결과 꼭 확인하기)
+- 입원이 필요한 경우 : floroquinolone, 광범위 cephalosproin, aminoglycoside, +-ampicillin, b-lactam/b-lactamase inhibitor +- ampicillin, carbapenem
+- 중증 패혈증이나 패혈 쇼크 등으로 중환자실 입원 : piperacillin/tazobactam 또는 carbapenem
+• 환자 상태 너무 안좋을 때, ceftriaxone이나 quinolone이 내성일까 불안하면 광범위한 항생제
+쓰면 된다. → piperacillin/tazobactam 또는 carbapenem
+• 단, culture에서 ESBL negative이면 ceftriaxone으로 바꿔준다. 26Pま
+⑤ 특이적 항생제
+- 보통은 입원하고 항생제 시작 후 3일 이내에 좋아짐 → 경구 항생제로 바꾸고 퇴원 가능
+- 배양 검사 결과 감수성을 보이는 경우 경구 항생제로 fluoroquinolone, TMP-SMX, B-lactam
+- 항생제 투여 기간, 다양, 정해진 바 없다. 그래도 보통 10일~2주 정도 쓴다.
+(간단하게 읽고 넘어가셨습니다. 아래 투여 기간을 외울필요는 없을 것 같습니다.)
+• ciprofloxacin 7일-14일
+• levofloxacin 5일
+• TMP/SMX 14일
+• 경구용 cephalosporin 10-14일
+⑥ ESBL 생성 균주에 의한 단순 급성신우신염의 치료: carbapenem계열 (ertapenem, imipenem,
+meropenem, doripenem)
+(4) 요로 폐쇄 관련 복잡성 신우신염 - 복합요로감염 (complicated)
+① 요로폐쇄를 유발하는 주요 질환
+- 전립선 비대증 m/c pf) 55세 이상 남성은 무조건 전립선 비대증 생긴다.
+- 신경인성 방광 pf) 방광 자체의 기능이 떨어져서 성별 상관없이 신경인성 방광 생길 수 있다.
+26) 신경인성 방광이란 방광과 요도를 조절하는 신경계에 이상이 생겨, 소변을 저장하거나 배출
+하는 기능이 정상적으로 이루어지지 않는 상태를 의미한다.
+- 요로결석 pf) 젊은 사람도 생길 수 있다.
+- 전립선암 및 복강 내 종양
+- 골반강 내 장기를 침범하는 질환(방광류, 직장류, 자궁탈출, 후굴자궁, 골반강 내 종양)
+pf) 소변이 kidney → ureter → bladder → urethra로 나가는 과정 중에 어떤 부위를 눌러서 폐색
+생길 수 있고, 감염이 동반될 수 있다. 따라서 항생제 치료도 중요하지만, 요로폐색을 해결하는
+것이 중요하다.
+② 원인균
+- E.coli m/c, Klebsiella도 흔하다. 그러나 cystitis나 APN에서는 문제되지 않았던 균도 원인균이 될 수 있다. (간단하게 읽고 넘어가셨습니다. 강의안에는 있으나 읽지 않으신 부분 회색처리했습니다.)
+- 수신증 : E.coli, P.aeruginosa
+- 신경인성 방광: E.coli, P.aeruginosa, E.faecalis
+- 감염성 요로결석, 사슴뿔 결석
+: 요소분해효소-양성균 요로감염이 선행
+: P.mirabilis, Morganella spp., Providencia spp.,
+K.pneumoniae
+③ 진단 (간단하게 읽고 넘어가셨습니다. 강의안에는 있으나 읽지 않으신 부분 회색처리했습니다.)
+- KUB±IVP,초음파
+- 배뇨일지, cytology, PSA
+- 소변배양검사
+④ 치료
+- 항생제와 함께 감압을 위한 시술이 가능한 빨리 필요
+- 요관결석, 수신증 : 경피적 신루 설치술 또는 요관스텐트 삽입
+- BPH(전립선비대증) : 소변을 잘 보도록 도뇨관 삽입
+⑤ 경험적 항생제 (간단하게 읽고 넘어가셨습니다. 강의안에는 있으나 읽지 않으신 부분 회색처리했습니다.)
+- quinolone, ceftriaxone pf) 다른 질환과 비슷하다.
+- 패혈증을 동반 또는 잦은 재발성 감염, 내성 균주가 의심되는 경우
+: pip/taz, 3rd cephalosporin, 4th cephalosporin, carbapenem, ± amikacin
+(5) 기종성 신우신염 Emphysematous pyelonephritis
+pf) kidney CT 찍어보면 썩어있는 것처럼 보일 만큼 환자 상태가 좋지 않다. Septic shock으로도 온다
+① 당뇨병 환자에게서 많이 생김
+② E.coli, K.pneumoniae
+③ 가스형성이 신우에 국한되고 신장 실질의 침범이 없는 경우 : 항생제만 투여
+④ 신장 실질 침범, abscess, 가스형성 많음 : 경피적 배농술, 심하면 신장 절제술
+(6) Perinephric and renal abscess
+① APN 치료 지연된 경우 꼭 확인
+② Ascending infection: E.coli, K.pneumoniae
+③ Hematogenous(혈행성 전파): S.aureus, Candida spp.
+④ Tx: Percutaneous drainage + antibiotics
+(7) 급성 세균성 전립선염
+① 중증 급성 전신질환
+② 배뇨통, 빈뇨, 회음부 통증, 성기 통증, 발열, 오한, 근육통
+③ 요배양검사, 혈액배양검사
+④ PSA : 항생제 치료 후 감소 pf) PSA는 전립선암 표지자, but 전립선염, 전립선 고름에서도 증가
+→ 치료 시 감소 ∴급성전립선염에서 PSA 높다고 암 시사X
+⑤ 경험적 항생제
+- quinolone, ceftriaxone, 3세대 cephalosporin pf) 원인균이 비슷하니까 다른 질환과 비슷하다.
+- 전립선에 penetration 잘되는 항생제 선호 ∴3세대 cephalosporin보다는 quinolone 선호 26Pま
+(8) 퀴즈
+ceftriaxone이 susceptible하므로 ceftriaxone으로 바꿔준다.
+[(3) 단순 급성 신우신염_④ 경험적 항생제]에서 ‘culture에서 ESBL negative이면 ceftriaxone으로 바꿔준다’ 참고
+WBC, CRP, PSA 약간 상승했고, 소변검사에서 백혈구 검출되었으므로 급성 세균성 전립선염 의심할 수 있다. 따라서 quinolone 계열인 ciprofloxacin 사용할 수 있다.
+[(7) 급성 세균성 전립선염_④ 경험적 항생제]에서 ‘전립선에 penetration 잘되는 항생제 선호 ∴3세대 cephalosporin보다는 quinolone 선호’ 참고
+★아래 Question 5는 교수님께서 시험에 출제하겠다고 하셨습니다!!! 26Pま
+E.coli가 원인균인 단순 급성 신우신염으로 진단되었으나, 항생제(ceftriaxone) 투여 후 E.coli를 치료해 증상 없어졌다. 요배양검사에서 아직 Enterococcus 균이 검출된다. 즉, 무증상 세균뇨가 된 것이다. (단순 급성 신우신염 → 무증상 세균뇨로 바뀜)
+임산부도 아니고, 점막출혈이 예상되는 비뇨기과 수술을 앞둔 것도 아니므로 치료를 할 필요가 없다.
+[(1) 무증상 세균뇨]에서 ‘① 증상 X → 치료 X : 소변검사에서 WBC 나오고 균 동정 돼도 증상 없으면 치료 X’ 참고
+pf) Enterococcus(장구균)는 이렇게 여성의 urine culture에 나오는 경우가 많다.
+pf) Enterococcus는 ceftriaxone과 quinolone에 내성이 있다. 따라서 문제에서 E.coli를 치료하기 위해 ceftriaxone을 썼을 때 enterococcus는 죽지 않고 살아남은 것이다.
+요배양검사에서 C. albicans가 나왔지만, 증상 없으므로 무증상 캔디다뇨이다. 임산부도 아니고, 점막출혈이 예상되는 비뇨기과 수술을 앞둔 것도 아니므로 치료를 할 필요가 없다.
+[(1) 무증상 세균뇨]에서 ‘① 증상 X → 치료 X : 소변검사에서 WBC 나오고 균 동정 돼도 증상 없으면 치료 X’ 참고
+5. Take Home Messages
+① Asymptomatic bacteriuria 무증상 세균뇨
+: 임산부, 출혈이 예상되는 비뇨기과 시술 전에만 선별과 치료가 필요, 그 외의 경우는 X
+② 요로감염의 항생제 선정
+: 경험적 항생제(quinolone, ceftriaxone 등) → 원인균 동정 후 특이적 항생제 변경 (광범위 → narrow)
+• Cystitis: nitrofurantoin, fosfomycin, ciprofloxacin
+• APN: ceftriaxone, ciprofloxacin, pip/taz
+• Severe sepsis: carbapenems, pip/taz 투여 가능
+→ 원인균 동정 후 step down,
+TMP/SMX, amox/clav 등도 감수성 확인 후 경구투여 가능 (경구흡수율↑)
+③ 요로카테터 거치 환자는 pyuria, bacteriuria 흔함.
+하지만 진짜 UTI 가능성은 높지 않으므로(=무증상 세균뇨) 대부분 항생제 투여X
+Ⅳ. 진균 감염증
+1. 진균의 모양에 따른 분류 26Pま 모양 보고 균 알아야 한다! 중요!!
+(1) 효모균 (Yeast)
+- Unicellular fungi, budding으로 생식 효모균 ☞
+- 중요 효모균 : Candida spp. (m/c), Cryptococcus spp.
+(2) 사상균 (mold)
+- 균사(hyphae)라 불리는 직경 2-15um 긴 튜브 모양
+- 격자(Septae)에 의해 여러 개의 세포로 나뉨.
+- Myelia : 균사가 뒤엉켜서 생긴 덩어리
+- 중요 사상균 : Aspergillus, Mucor, Rhizopus spp. 사상균 ☞
+(3) Dimorphic fungi : 우리나라에 거의 없음 (yeast+mold)
+pf) 몰라도 된다.
+- 온도에 따라 효모균 및 사상균 모두 자랄 수 있는 진균
+① 환경여건 좋을 때 (37°C, 체내) : 효모균(Yeast) 형태 m/c
+② 환경여건 나쁠 때 (실온 or 저온) : 사상균(mold) 형태 (포자 형성) m/c
+- 중요 Dimorphic fungi : Histoplasma capsulatum, Blastomyces dermatidis, Coccidioides immitis
+Candida, Cryptococcus가 효모균(Yeast)이고, Aspergillus, Mucor가 사상균(mold)임을 알아야 함! 26Pま
+2. 항진균제의 분류 Anti-fungal agent 26Pま
+26) 사진 속 내용을 다 읽으셨지만, 무엇을 저해하는지는 몰라도 된다고 하셨습니다. 다만, 각 계열에 어떤 항진균제가 속하는지는 알아야 합니다.
+(1) Polyene
+① nystatin
+② amphotericin B pf) 요즘은 부작용 때문에 amphotericin은 거의 사용하지 않는다.
+③ liposomal amphotericin
+(2) Azole
+① fluconazole
+② itraconazole
+③ posaconazole
+④ voriconazole
+(3) Echinocandins
+① caspofungin
+② micafungin
+③ anindulafungin
+(4) Flucytosine
+위의 항진균제들은 계열별로 다 알아야 한다!!
+3. 칸디다증 Candidiasis
+1) 원인균 pf) albicans vs non-albicans로 나누어진다고 생각
+- Candida albicans (m/c) : 흔하고 중하다. 정상인의 구강, 장관, 질, 피부에 상주
+- C. tropicalis : 과립구 감소증 환자
+- C. parapsilosis : 심내막염
+- 그 외 C. krusei, C. glabrata, C. lusitaniae
+albicans는 내성이 그리 많지 않은데 glabrata, krusei같은 경우는 fluconazol에 내성인 경우가 꽤 있다.
+2) 임상 증상 : Mucocutaneous Candidiasis, Candidemia, Acute disseminated candidiasis (3가지)
+(1) 피부 점막 칸디다증 Mucocutaneous Candidiasis : 생명위협은 안하는데, 걸린 사람은 괴로움
+- 정상인 사람에서도 가능, 항균제 투여 받는 중에 더 잘 생김
+① 식도/위장관 : esophageal candidiasis m/c ▶ 음식 먹으면 통증 일으킴(odynophagia)
+② 아구창 : Oral candidiasis(Oral thrush) : 혀에 백태 같은 것이 심하게 끼는(흡입제로도 잘 생김)
+③ 남/녀 생식기(여성이 더 多-폐경기 호르몬 문제) : 외음부 질염, 방광염(요로 카테터 가진 환자)
+④ 피부 : Intertrigo[피부스침증, 간찰진], Balanitis[귀두염]
+Esophageal candidiasis
+Oran candidiasis
+외음부 질염
+생식기 칸디다증
+Tx : 항진균제 성분이 들어있는 연고(성기주변), nystatin이 섞여져 있는 가글(아구창),
+심할 경우 oral fluconazole (esophageal candidiasis는 가글해서 넘길 수가 없으므로 약 먹어야함)
+(2) 칸디다 혈증 Candidemia : 혈액에서 Candida가 나오는 것 pf) Candidemia는 흔하진X but 중함
+① 숙주인자 : Neutropenia 환자와 Non-neutropenia 환자로 구분 26Pま
+Neutropenia (호중구 감소)
+Non-Neutropenia(정상면역)
+카테터 통한 감염도 흔하지만,
+굳이 카테터 통하지 않더라도 감염 잘 됨
+대부분 카테터 통한 혈행 감염 26Pま
+(Catheter related blood stream infection)
+- Neutropenia
+: 암환자의 Chemotherpy → Neutropenic Fever 발생(FUO분류표 참고) → WBC 수치⇊ →
+광범위 항생제 투여 → GIT의 normal flora 사멸 → Candida의 overgrowth → GIT의 mucosal barrier가 깨짐 → Candida의 혈행 전파 → Candidemia
+☞ 즉 암 환자들은 chemoTx 이후에 어쩔 수 없는 항생제 처방만으로 candidemia 호발
+∴ 항생제 처방이후 열이 지속되면, 진균 감염 확인 안되어도 anti-fungal agents 사용!
+neutropenia 환자의 경우 호중구 감소 뿐만 아니라 카테터를 통해서도 감염되겠죠? 보통 이런 환자들은 카테터 달고 있으니까요.....
+- Non-neutropenia
+• 원인
+: 대부분 Candida가 카테터를 타고 들어가서 생김 26Pま
+: 아주 심각한 복강 내 감염인 경우도 감염 가능 (드문 경우)
+• 오래 지속 시, 심내막염(Endocarditis), 안내염(Endophthalmitis) 유발 가능
+∴항진균제 썼는데도 Candidemia 나아지지 않으면 endocarditis, endophthalmitis 생길 수도
+있으니까 심초음파, 안과검사 해봐야 한다.
+☞기회감염에 관한 설명: HIV환자가 면역력이 떨어지는 상태(AIDS)가 되어 건강한 사람들은 걸리지 않는 감염에 걸려 죽음에 이를 수 있음. 따라서 HIV의 치료 목표는 AIDS상태가 되지 않는 것. influenza virus, pneumoniae, UTI같은 경우 일반 사람들도 걸릴 수 있고 면역이 떨어지는 사람들은 더 심하게 걸리는 것이므로 기회감염이라고 부르지 않는다.
+ex) Neutropenia인 환자가 감염 시 기회감염, Non-Neutropenia인 환자가 감염 시 기회감염X
+② 치료 : 즉시 카테터 제거 후, 항진균제 사용
+- 항진균제를 균 음전(혈액배양 음성)이 확인된 후, 14일 동안 투여 26Pま
+보통 2~3일 간격으로 혈액배양하면서 candida가 남아있는지 확인 후, 없어졌다고 확인되면 (혈액 배양 음성), 그 날로부터 14일 동안 항진균제 투여 26Pま
+★교수님께서 매년 내시는 시험 문제 26Pま
+Q1) 항진균제의 치료 기간은?
+① 총 14일 투약
+② 마지막 혈액배양 양성에서 14일간
+③ 마지막 혈액배양 음성에서 14일간
+④ 중심정맥관 제거 후 14일간
+정답 ③
+Q2) 5월 20일에 blood culture시, 결과가 양성이 나왔다. 5월 23일에 다시 blood culture를 시행했을 때, 결과가 음성이 나왔다. 언제까지 항진균제 치료를 해야 하는가?
+정답: 6월 6일
+해설: 마지막 혈액배양검사에서 음성으로 나온 날짜인 5월 23일로부터 14일간 치료해야한다.
+③ Candidemia 관련 case
+26) 올해는 강의안에 없는 사진입니다.
+Case1
+50/F, colon cancer 환자, 14일 전 항암치료 위해 중심정맥관 삽입
+5일 전부터 발열. 혈액배양 검사 상 Candida albicans (+),
+카테터 삽입부위에 erythema, swelling, pus
+Q1) 진단은?
+A1) Candidemia (Non-neutropenia, 카테터로 인한 칸디다 혈증)
+26 검안) Non-neutropenia로 판단한 이유
+1)Catheter 삽입 부위에 erythema, swelling, pus 등의 염증 소견이 언급되어 있는데, Neutropenia 환자에서는 WBC 자체가 부족하여 이러한 염증 반응이 뚜렷하지 않은 경우가 많습니다.
+2)또한 colon cancer 환자라는 점은 언급되어 있으나, “현재 nadir 상태(혈구 수치가 낮아진 시점)이다”와 같은 항암치료 관련 언급은 없어, 단순히 항암치료를 위해 line을 유지하던 중 발생한 상황(Non-neutropenia)로 판단할 수 있습니다.
+Q2) 취해야할 조치는?
+A2) 즉시 카테터를 제거해주어야 함
+(neutropenia상태인지 아닌지 확인, 카테터 때문인지도 확인)
+이 환자는 카테터 삽입부위에 증상이 있어(neutropenia때문이 아니구나!) 땡큐지만
+증상이 없는 환자들도 있다고 합니다.(증상이 없다면 blood culture가 필요)
+(3) 항진균제 선정
+① candida는 보통 fluconazole에 잘 듣는다. 다만, C. glabrata와 C. krusei는 예외적으로 fluconazole에 안 듣는 경우가 있다. (표 빨간박스)
+② 그래서 예전에는 amphotercin B 썼지만, 지금은 echinocandin 계열(caspofungin, micafungin) 사용한다.
+① Neutropenia 환자는 처음부터 Echinocandin 26Pま
+② Non-neutropenia 환자는 처음엔 Fluconazole 쓰다가 안되면 Echinocandin으로 넘어간다. 26Pま
+☞ Non-neutropenia 환자는 먼저 -azole을 사용한 뒤, 치료가 안 되었을 때 약을 바꿀 시간이 있음
+하지만 Neutropenia 환자는 만약 -azole을 썼는데, 치료가 안 되면 더 나빠지고 위급해지게 됨
+그러므로 Neutropenia 환자는 좀 더 broad spectrum한 caspofungin 등을 먼저 사용
+물론 Non-neutropenia환자도 Echinocandin 쓸 수 있는데 균 동정 시 그 균이 fluconazole에 감수성이 있다고 밝혀지면 fluconazole을 사용.
+→ amphotericin은 부작용이 매우 커서 대체 약들이 많이 개발
+amphotericin의 부작용 : 신독성(급성신부전), 주사 맞자마자 fever, vomiting, chill, nausea 등
+amphotericin 적용시 전처치, 후처치 필요 : 수액을 많이 맞기, Tyrenol, anti-emetics, steroid 사용
+※ 여기서 neutropenia와 non-neutropenia를 나누는 건 칸디다 혈증(candidemia)에서 입니다!
+일반적인 피부점막 칸디다 증(Mucocutaneous Candidiasis)의 치료 항균제는 Fluconazole을 씁니다.
+Neutropenia
+Non-Neutropenia
+암환자 등에서 chemotherapy 이후에 흔함
+대부분 카테터 통한 혈행 감염
+(Catheter related blood stream infection)
+Echinocandin
+fluconazole
+(4) 급성 전신성 칸디다증 Acute disseminated candidiasis
+: candidemia 상태에서 더 진행, 전염된 경우(여러장기 침범)
+pf) 아주 드물다
+Case2 (간에 candida가 생긴 CT 사진)
+21/F, AML(백혈병)로 Bone marrow transplantation 시행함
+입원 21일째에 발열. CT상 liver에 multiple한 병소 관찰
+(liver, spleen, kidney에 꽃이 피었네요.)
+CT 소견: Candida infection.
+몇 달간 항균제 치료를 요함. (caspofungin 선호)
+골수 이식으로 neutropenia 오래 지속,
+항생제 계속 사용으로 심각한 Candida 감염 발생 (기회감염)
+정말 면역이 떨어진 상태 (ex. bone marrow transplantation)
+- WBC가 0개인 과립구 감소증이 있는 백혈병 환자에게 candidiasis가 발병하면 치명적
+- 혈관 통해 간, 망막, 폐, 심내막, 수막, 관절, 피부 등에 감염. (예후 안 좋음)
+4. 크립토콕쿠스증 Cryptococcosis
+Case3-1
+▶32세 남자환자가 10일 전부터 발생한 두통 및 발열을 주소로 내원하였다.
+▶2개월 전 HIV감염을 진단받았고, lamivudine, zidovudine, efavirenz로 항바이러스 치료를 시작한 환자로 진단 당시 CD4세포수는 16/㎕였고, HIV RNA 150,000 copies/mL였다.
+▶내원 10일 전부터 두통 및 발열이 발생하여 서서히 악화되는 양상 보였으며, 전신쇠약감, 구역감 및 섭취량 감소가 동반되었다. 증상 점점 심화되는 양상 보여 본원 내원하였다.
+pf) HIV → CD4⇓ : 16/㎕이면 아주 적은 수치임 (advanced AIDS), <200/㎕을 AIDS라고 정의
+두통 및 발열 -> meninigitis 의심
+▶CSF exam 결과
+- Opening Presure 32㎝H2O : 매우 증가 ( 정상수치 : 18~20cmH2O )
+→ opening pressure 높으면 fungal meningitis 생각하기 26Pま
+- RBC 27, WBC 63 (poly 17, lymph 21, others 25), protein 59, glucose 51
+: 정상인은 CSF에서 RBC 검출 X, WBC 5개 미만으로 검출
+: protein, glucose는 정상 범위
+: WBC 약간 증가 (bacterial meningitis라면 WBC 천 개 이상 증가)
+∴ viral meningitis, TB meningitis, 혹은 fungal meningitis 의심 가능
+AIDS환자임을 감안하면 fungal meningitis일 가능성 높아짐. 그렇다면 그 원인 진균이 무엇인가?
+- Brain MRI & CSF 염색 결과 : yeast 모양 ( 두꺼운 막에 둘러싸인 눈사람 모양의 균사체 관찰 )
+26) 왼쪽의 MRI사진은 강의안에 X ↳ 따라서 Candida 또는 Cryptococcus로 추정
+진단은 Cryptococcal meningitis이다.
+Case3-2
+▶45/M, 마른기침이 지속되어 내원. 만성신부전으로 2개월 전 신장이식수술 받음
+당류코르티코이드, 면역억제제 복용, 신체검사에서는 특별한 이상 소견 없음
+▶흉부CT상 아래 그림(그림1)과 같은 소견 관찰되어 폐조직검사(그림2) 시행
+치료방향 결정위해 요추천자 실시, CSF에서 동정된 균주를 mucicarmine한 결과(그림3)
+→ 흉부 CT : 눈꽃송이 모양의 폐 침습 소견 (Pneumonia)
+→ 폐 조직생검, CSF 검사: yeast 모양 (Candida 또는 Cryptococcus로 추정)
+진단은 cryptococcal meningitis + cyrptococcal pneumonia이다.
+그림 1
+그림 2
+폐 조직 병변
+폐에 눈꽃 모양의 병변
+폐 조직생검 소견
+그림 3
+CSF 검사 소견
+(1) 원인
+: Cryptococcus neoformans 라는 yeast-like fungus
+(2) 역학
+① 정상인도 발병할 수 있지만 드물다. 주로 면역저하자에서 발병한다.
+② 공기 중에 떠다님 → 정상인에겐 괜찮지만 면역저하자에게는 문제를 일으킴
+: 호흡기 통해 침입 → 폐 감염(일차 감염부위, 증상 없을수도) → 혈류를 타고 중추신경계로 →
+pneumonia or meningitis (기회감염)
+제일 먼저 침투하는 곳은 호흡기입니다!!! 그러니까 meningitis 있으면 폐도 확인해야.
+1) 조류(특히 비둘기)의 분비물 - 공기 중 전파
+(3) 임상 증상 : pneumonia, meningitis, 그 외 skin & soft tissue infection도 가능
+1) 폐 - 무증상이 많고, 열, 기침, 흉통, 흉부 사진 상 눈꽃송이 모양의 폐 침습 소견
+2) 수막염 [Meningoencephalitis] (m/c)
+- 아급성 또는 만성 경과
+- 두통, 오심, 시각 이상, 혼수, 유두부종, 뇌신경 장애 등
+- 경부 강직과 열은 없을 수도 있음
+3) 피부와 연부조직 감염은 주로 정상인에서 나타남
+(3) 진단
+① India ink smear : 두꺼운 막에 싸인 눈사람 모양의 균사체 증명 (민감도↓, 확진 X)
+② Cryptococcal Ag 검사 : 확진방법. Agglutination test (CSF : 90% 이상 양성, 혈액 : 75% 이상 양성)→거의 양성!!
+CSF, 혈액 이용하여 응집여부 검사, 민감도 및 특이도가 높다. (but, 면역이 너무 떨어진 AIDS Pt는 위음성 가능성 있음)
+(cf) 우리나라 만성 수막염의 m/c 원인 : TB, cryptococcus
+→ 결핵성 수막염 의심되는 모든 환자 반드시 Cryptococcal Ag test 시행
+3) CSF profile : WBC 상승(20-600, 대개 림프구), glucose 감소, 단백 증가 ☞ 김동민 교수님 ま
+(4) 치료
+① Amphotericin B + Flucytosine pf) flucytosine은 희귀의약품센터에 요청해서 써야한다.
+(Induction therapy) 두 약제를 병합요법으로 2주간 사용 후
+② 유지 요법 : Fluconazole ( 재발 방지 ) 위해 6개월 간 유지요법으로 사용 (Not voriconazole)
+ex) india ink smear 그림 보여주고 치료는? 이런 식으로 응용
+5. 아스페루길루스증 Aspergillosis
+Case4
+▶49/F, ALL(백혈병)로 관해유도 화학요법 시행
+▶항암제 투여 9일째 호중구 감소성 발열로 경험적 항생제 투여 시작
+▶항암제 투여 14일째까지 발열 지속되고 우측 흉막 통증 발생 ☞ 기침하면서 아프고 결리다고 함
+▶CT 시행(그림1)
+▶기관지 내시경 검사를 통한 폐조직 병리 소견(그림2) : 길쭉길쭉한 hyphae
+☞ Dx : 면역이 떨어진 환자에게 발생한 invasive pulmonary aspergillosis
+그림1 ☞ 진균공 (fungus ball)
+그림2 ☞ 조직침범 일으킨 균사 (hyphae)
+(1) 원인
+: Aspergillus fumigatus (m/c), A. flavus pf) 건초더미에 흔히 존재
+(2) 역학
+1) 낙엽, 저장해 둔 곡식, 건초더미에 흔히 존재
+2) 공기 중에 포자(spore)로 떠다니며 흡입 통해 감염. 그러나 질병 일으키는 경우는 드묾.
+(2) 임상 증상
+: 다양함, lung에 감염 일으키는 것이 흔하고, invasive sinusitis도 일으킬 수 있다, Brain
+(2) 발병 기전과 임상 증상
+: 정상숙주와 면역저하자에서 발병 기전이 다르고, 그에 따라 치료법도 달라짐. 26Pま
+- 정상숙주 : invasion X
+① 정상 숙주 : 가래에서 분리되나 대개 질병은 일으키지 않음, 병을 일으키기도 함 - 2)의 경우
+② 폐질환(TB m/c) 있으나 정상 면역능인 사람 : 폐가 손상되어 있는 조직에 aspergillus 덩어리가 정착하여 진균 공(fungus ball) 형성, m/c
+→ 문제를 일으키지 않으면 그냥 둬도 된다.
+→ 치료는 대량 객혈같이 증상 있을 때 수술적으로 fungus ball 제거한다.
+③ 알레르기가 있는 숙주 : Allergic Bronchopulmonary Aspergillosis
+- 면역 저하자 : invasion O
+① lung을 침범 : invasive Aspergillosis → 이 경우가 더 흔함
+② 안면부를 침범 : invasive sinusitis → 심하면 brain도 침범
+└ 침습형(침습이 중요)으로 혈관에 침입하여 균사가 혈전을 만들며 괴사, 출혈, 경색, hemorrhagic necrosis
+(3) 진단
+① 진균분리 → culture로 확진
+② Image: halo sign → 확진이 아니고 도움만 주는 것
+③ Galactomannan Test (+) : 혈액검사 → 확진이 아니고 도움만 주는 것
+(→ 뒤에 나올 mucormycosis와 감별점이 되는 검사소견이니 암기!)
+(ex) 진균 분리가 안 되는 상황이더라도, Galactomannan (+), 해당 증상이 있고, 영상검사 상 의심소견이 있으면 치료를 시작해 볼 수 있다.
+1) 진균 분리 / 생검 통해 균사[hyphae] 증명 : 격자[septae]가 있는 균사[hyphae]
+2) 진균 공(fungus ball) : 흉부 사진 상 air-meniscus sign, halo sign ☞ 확진은 아니다. 정말 확진은 culture!
+halo sign (달무리 모양)
+air crescent sign
+nodule 주위에 ground glass appearance
+옅은 음영이 뿌옇게 드리운 모양
+시간이 지나면 nodule에서 조직들은 아래쪽에 뭉치고
+위쪽에 공기가 차있는 위의 모습이 관찰
+12학번 선배님 학습부 자료입니다. 참고만 하세요.
+(4) 치료 26Pま
+① 진균 공(Fungus ball) → 객혈(출혈)이 심할 때 수술적 제거 (항진균제 필요없음)
+증상이 없다면 치료 안함
+② Invasive Aspergillosis → Voriconazole (drug of choice)26Pま, Amphotericin B
+pf) voriconazole은 IV와 PO가 있는데, 보통 입원 중에는 IV, 퇴원하면 PO (경구흡수율↑)
+부작용 hallucination → 빨간색 파란색 옷입은 난쟁이들이 돌아다닌다고 합니다, hypernatremia로 사망하기도
+pf) 위의 표는 그냥 미국 가이드라인과 유럽 가이드라인 모두 voriconazole을 DOC로 쓴다는 것만 알아두기
+- 치료기간 : 정해진 것 없음 but 길게.(미국 가이드라인 - 너네가 알아서 해라)
+- minimum duration : 6주 ~ 12주 (미국 가이드라인 - 근데 최소 6-12주는 해라)
+- 고려해야 할 사항 : 감염부위, 기저질환, 면역억제 기간, 치료반응 정도, 감염에 의한 증상 및 호전
+정상 숙주
+allergy 있는 숙주
+면역저하 환자(neutropenia 등)
+발병기전
+fungus ball 형성
+allergy 반응
+혈관 침범, hemorrhagic necrosis
+증 상
+객혈
+ABPA
+invasive aspergillosis
+치 료
+수술적 제거
+voriconazole
+분 류
+호흡기 내과
+알레르기 내과
+감염 내과
+6. 뮤코르 진균증 Mucormycosis
+Case5-1
+▶65/M
+▶MDS(백혈병과 비슷하나 증상이 덜한 병) 진단 하에 Bone marrow Transplantation 시행
+▶High dose Steroid를 비롯한 면역억제제 복용 → Serum glucose 500mg/dL (스테로이드 써서 혈당상승) ☞ 매우 높은 수치 , steroid의 부작용 중 하나가 glucose control이 안 된다는 것, Uncontrolled DM 소견
+▶Fever, Chest tightness 를 주소로 내원
+Initial Chest PA Findings
+gross appearance
+26) 강의안에 없는 사진
+수술로 제거한 폐 조직
+조직 소견
+☞ hyphae가 관찰, mold 형태를 보이는 fungus에 의한 감염으로 보임
+☞ aspergillosis와는 다른 형태임을 확인, 각도가 더 좁고, 길고 날씬하다고 합니다. (병리학자들 曰)
+confirm은 culture로!!
+Case5-2
+▶47/F, 당뇨로 인슐린 치료 중, 7일 전부터 우측 안와 주위의 통증과 부종, 발열과 두통
+(교수님 曰: 당뇨로 인슐린 치료중인 우측 안와 주위 통증이면 무조건 이 병이라고 하셨습니다)
+안면부 MRI
+작년 학습부에는 오른쪽에 동그라미가 있었는데, 환자의 우측 안와 주위에 병변이 있다고 했으니, MRI 사진에서 왼쪽이 병변이 아닌가 싶습니다.
+정면 MRI 사진입니다. 우측 안와 주위에 병변 비스무리한게 보이는 것 같습니다.
+상악동 자연공을 통한 조직검사 ☞ hyphae 관찰
+hyphae가 보이는 두 질환 : aspergillus, mucormycosis
+시험에서 둘을 어떻게 구분하는가? Mucormycosis는 “당뇨”소견이 주어질 것임! 26Pま
+pf) Zygomycetes class(강), Mucorales oder(목), Entomophthorales(목)
+⇒Zygomycosis&Mucormycosis 혼용!!
+(1) 원인
+: Rhizopus, Lichteimia, Mucor
+(2) 발병기전
+: 특히 serum glucose 조절이 잘 안되는 당뇨환자 26Pま
+1) 당뇨병, 케토산증 환자 → 코, 중추신경
+: 안면부, 안와, 수막, 대뇌 전두엽 침범 (부비동 주위가 아프고, 코가 막히다가 의식 혼탁)
+2) 백혈병이나 면역억제치료 받는 환자 → 폐, 전신
+: 기관지, 세기관지를 거쳐 전신으로 혈행 전파 (Lung Aspergillosis 와 비슷)
+hematology malignancy 환자나 신장이식 환자: candidiasis가 m/c, aspergillosis, mucormycosis
+당뇨환자: mucormycosis가 m/c 26Pま
+(3) 증상
+: aspergillosis처럼 폐렴, 부비동염 일으킬 수 있음
+1) 비뇌 뮤코르증 (Rhinocerebral mucormycosis) : 대부분 케토산증 있는 당뇨병 환자
+2) 폐 뮤코르증 (Pulmonary mucormycosis) : 공동 형성, 폐의 다른 부위로 혈행 전파, 진행성의 심한 폐렴, 고열 동반
+(4) 진단
+① angioinvasion으로 necrosis, infaction으로 진행
+→ 빠른 진단을 통해 혈관침범 및 진행하는 것을 막는 것이 중요
+② Aspergillosis와 D/Dx 방법 : 치료 방법이 다르기 때문에 감별할 필요가 있음
+- Galactomannan Test (+) → Aspergillosis
+- Galactomannan Test (-) → Mucormycosis
+26Pま
+③ No diagnostic gold standard
+-기저질환: DM, hematologic cancer
+-임상양상: maxillary, facial, sino-orbital tissue에 necrotic eschar, necrotic cutaneous tissue
+-radiology
+-laboratory
+→ 종합적으로 판단
+④ Laboratory test
+-biopsy와 wet mount 검사로 특징적인 균사를 관찰
+pf. hyphae가 보이는 병리소견 잘 기억해야 한다. 26Pま
+-more than 90도 dischotomous branching hyphe
+-검체: sputum, sinus seretions, BAL fluid < FNA & biopsy, thransbronchial biopsy
+-Culture: 37도에서 배양
+-Histology: PAS (periodic acid-Schiff), Gomori-methenamine silver
+(5) 치료 26Pま
+- 선행 질환의 개선 : 면역 억제제 감량, 당뇨 조절
+- 필요 시 수술적 처치 : bleeding이 많을 때 (광범위한 절제)
+- Amphotericin B (IV로) or Liposomal amphotericin B (신독성이 적다.) 26Pま
+Voriconazole은 효과 없음!!
+pf. Aspergillosis라면 둘다 써도 상관 없지만, mucormycosis라면 Voriconazole은 효과가 없다.
+Aspergillosis로 진단되었다?
+☞ Voriconazole
+Mucormycosis로 진단되었다?
+☞ Amphotericin
+감별이 잘안된다?
+☞ Amphotericin
+따라서 Aspergillosis인지 mucormycosis인지 감별진단이 안되면 Amphotericin B를 쓰는 게 맞다
+7. 주폐포자충 폐렴 Pneumocystis pneumonia (PCP)
+Case6
+▶42/M, 4년 전 HIV 감염 진단, 치료력 없음
+▶호흡곤란
+▶혈압 140/82 mmHg, 호흡수 32회/분, 체온 38.5℃ ☞ 호흡수 >20회 : 빈호흡
+ABGA : pH 7.37, PaO2 62 mmHg, PaCO2 32 mmHg
+흉부 CT
+BAL 염색
+Bilateral한 병변이 관찰됨.
+조직검사 소견
+BAL(bronchoalveolar lavage) : 기관지 내시경 시 기관지 세척액
+(1) 원인
+: Pneumocystis jirovecii, ☞ [지로베씨] 아니고 [이로베치]
+pf) 2009년 이후로 바뀐 이름이다. 예전엔 P. carinii 였음. 여담으로, PCP가 PJP가 아니라 PCP인 이유가 PCP의 C가 carinii의 C가 아니라 pneumoCystis의 C이기 때문에 PCP라고 하는 것이다.
+- yeast like fungus
+(2) 발병기전 및 진단
+1) 면역 기능 저하된 환자에게 발생 : 기회감염
+- 특히, T 림프구의 기능 저하 환자 (악성림프종, Steroid 투여환자)
+- AIDS 환자 26Pま, 면역억제제 복용 중인 환자 등
+- 항암치료로 인한 neutropenia 환자
+2) 전파
+- 공기(음식이나 물로는 전파되지 않음): 호흡기로 들어와 pneumonia를 일으킬 수 있다.
+- 사람 사이 전파 가능: 면역저하환자끼리 모여있는 병동에서는 격리가 필요하다.
+3) 진단
+bronchoscopy해서 얻은 BAL(bronchoalveolar lavage) 검체로 PCR 돌려 동정한다.
+- 유도객담, BAL[bronchoalveolar lavage] : Methanol-Giemsa, methenamine silver stain
+→ P. jirovecii 의 Cyst or 영양형 검출
+- PCP PCR : sensitivity가 낮아 진단에 도움을 주는 정도만...
+- PCP DFA[direct fluorescent Ab] : 객담, BAL 검체를 이용한 면역학적 방법, Gold standard
+(올해에는 ‘DFA는 많이 되지는 않고 보통 PCR과 methanol-Giemsa염색’을 많이 한다고 하셨습니다.)
+(3) 검사 소견
+(참고) Chest X-ray : 양측 폐의 폐문과 기저부에서 시작된 침윤
+(4) 임상 증상
+: PCP환자들의 main chief complain은 호흡곤란
+: 급성 또는 아급성 진행, 숨이 차다(Dyspnea). 마른기침(가래없는), 심한 저산소혈증(hypoxemia), 빈맥, 발열
+(3) 치료
+- yeast like fungus여서 항진균제를 쓸 것 같지만, 신기하게 항생제를 사용해서 치료함
+- DOC : Trimethoprim+Sulfamethoxazole(TMP/SMX)BactrimⓇ, Pentamidine(Bactrim내성시)
+☞ 시험 볼 때 bactrim이라고 쓰면 안 됨!!
+- Steroid 투여 적응증 : PaO2 < 70mmHg 또는, AaDO2 > 35mmHg ☞ 김동민 교수님 주王ま(올해안함)
+- Steroid는 균이 갑자기 죽으면서 염증반응을 악화시켜 호흡곤란이 심해질 수 있기 때문에 염증반응 억제해 숨쉬기 편하게 해주기 위해서 사용
+8. 진균 감염증 정리
+1) 진균 감염증 총정리
+Candida infection : candidemia (neutropenia or non-neutropenia), mucocutaneous candidiasis, (면역저하자) acute disseminated candidiasis로 여러 가지 형태가 있을 수 있다.
+candidemia에서 neutropenia환자는 echinocandin으로 치료, non-neutropenia환자는
+fluconazole 먼저 써보고 안되며 echinocandin으로 치료
+Cryptococcosis: 폐로 들어가서 폐렴, brain으로 들어가서 meningitis 일으킬 수 있다. Amphotericin B + Flucytosine으로 치료하고, 그 이후에 유지요법으로 fluconazole 쓴다.
+Aspergillosis: Rhinocerebral aspergillosis와 pulmonary aspergillosis를 일으킬 수 있다.
+면역저하자에게서는 invasive aspergillosis를 일으키고, 이는 voriconazole로 치료한다. 정상인 사람
+은 invasive하지 않으므로 치료가 필요 없다.
+Mucormycosis: 면역저하자 또는 당 조절 잘 안되는 당뇨병 환자에게 잘 발병하고, 치료는 amphotericin으로 한다.
+5. Pneumocystis pneumonia: 보통 시험문제에 AIDS환자에서 생길 수 있는 기회 감염으로 나온다. 26Pま 치료는 Trimethoprim+Sulfamethoxazole(TMP/SMX)로 한다.
+2) Treatment 정리
+• L-AMB (liphosomal amphotericin) : 암포테리신이 너무 독성이 강해서 liposome을 넣어 독성을 약화시킨 것. ∴암포테리신을 써야되는 경우에 L-AMB로 많이 대체 pf) 너무 비싸다.
+9. 국시 문제
+30. 58세 여자가 1주일 전부터 목이 아파서 왔다. 10년 전부터 고혈압, 당뇨병으로 약물을 복용하고 있었고, 2년 전부터 천식으로 흡입제를 사용 중이다. 음식을 삼키기 힘들고 아프다고 하였다. 혈압 150/80 mmHg, 맥박 85회/분, 호흡 14회/분, 체온 36.5도이었다. 식도내시경검사는 정상이었다. 입안 사진(사진 13)이다. 치료는?
+1) 0.9% 식염수 양치질
+2) 아목시실린(amoxicillin) 경구투여
+3) 니스타틴(nystatin) 양치질
+4) 암포테리신(amphotericin) B 정맥주사
+5) 클로르헥시딘(chlorhexidime) 양치질
+사진은 Mucocutaneous candidiasis 중에 oral candidiasis이다. 그러므로 nystatin 양치질이 답이다. 식도 내시경 검사는 정상이라고 했으므로 esophageal candidiasis는 아니다. Esophageal candidiasis까지 있으면 nystatin으로 안되고, fluconazole을 써야한다.
+이 문제에서도 만약 선지에 nystatin이 없고 fluconazole이 있다면, fluconazole을 고르면 된다.
+oral candidiasis가 잘 발생하는 risk factor중에는 steroid 흡입제가 있다. steroid 흡입제를 사용하는 환자는 oral candidiasis가 있는지 반드시 확인해야한다.
+pf) pharyngitis와 헷갈리면 안된다. pharyngitis는 인두쪽에 하얗게 병변이 생기고, candidiasis는 위 사진처럼 입안도 병변이 보인다.
+< 시험 공지 >
+모든 교수님 각 파트마다 2문제씩 문제 나온다고 합니다.
+주관식은 나올지 안나올지 모르나, 윤나라P는 안내실 것 같다고 하셨습니다.
+17 학습부에 있던 표
+☞ 이것만 외우지 마시고, 각각의 질병의 Case study와 Image study도 참고하시면서 공부하시면 도움이 되실 겁니다. 기출문제에 조직사진과 영상소견도 나오니 꼭 챙겨 가시기 바랍니다.
+원인균
+임상증상
+치료제
+비고
+Candidiasis
+Candida Albicans (m/c)
+피부점막 칸디다증
+Fluconazole
+항진균제를 혈액배양이 음성이 확인 된 후 14일 동안 투여해야 함.
+칸디다 혈증
+Neutro- : Caspofungin
+Non- : Fluconazole
+급성 전신성 칸디다증
+Fluconazole
+Cryptococcosis
+Cryptococcus neoformans
+Pneumonia, meningitis
+1) Amphotericin B
++ Flucytosine → 2주
+2) Fluconazole 6개월간 유지요법
+진단:
+1) india ink smear
+2) Cryptococcal Ag
+Aspergillosis
+Aspergillus fumigatus (m/c)
+Lung (m/c),
+invasive sinusitis
+Voriconazole (DOC),
+amphotericin B
+진단:
+Galactomannan test +
+Mucormycosis
+Mucor, Rhizopus, Absidia
+다른 증상 없이 당뇨환자가 인슐린 치료 중이라고 나오면 바로 이 병
+1) 선행 질환의 개선
+2) 필요시 수술적 절제
+3) Amphotericin B
+(Voriconazole은 안됨)
+진단:
+Galactomannan test -
+PCP
+Pneumocystis jirovecii
+주소가 호흡곤란
+(면역기능 저하된 환자에서 발생)
+TMP+SMX (bactrim)
+(면역억제 환자의 경우 steroid를 어쩔 수 없이 사용)
+진단:
+1) BAL 유도객담 +
+2) PCP DFA: gold standard
+Ⅴ. 기출문제
+1) 요로감염 기출문제
+기출문제 수록을 위해 기존 18년도 11번 학습부 pdf 파일을 한글파일로 변환하려고 보니 양식이 깨져 거의 알아볼 수가 없었습니다. 요로감염 기출문제는 18년도 11번 학습부 p.50부터 봐주시면 감사하겠습니다.
+26 검안) 18년도 요로감염 기출만 따로 24-2 (pdf) 로 정리했습니다.
+2) 진균 감염증 기출문제 – 2017~2021년도 기출 추가했습니다.
+(학습부 p. 42~76)
+57
+1월 5일 시행한 blood culture에서 Candida albicans가 동정되어 1월 8일부터 fluconazole을 투여하였다. 1월 8일, 1월 11일에는 균이 동정이 되었고, 1월 14일, 1월 17일에는 균이 동정되지 않았다. 다른 감염병소는 관찰되지 않았다. fluconazole은 언제까지 투여해야 할까?
+① 1월 18일
+② 1월 25일
+③ 1월 28일
+④ 2월 4일
+⑤ 2월 8일
+답 : ⓷
+19년도 43번 문제와 완전히 동일합니다. 음전이 확인된 후로부터 14일까지 항생제를 투여해야 하므로 14일부터 28일까지 투여하시면 됩니다. 21pま였고 윤나라 교수님 왕마입니다!
+21Pま 날짜 계산으로 나온다고 하셨습니다.
+② 치료 / 약제 : 즉시 카테터 제거 후, 항진균제 사용
+- Blood culture해서 candida 확인 후 항진균제 사용. 항진균제를 사용하며 blood culture를 계속 하는데 균 음전(혈액배양 음성)이 확인되면, 그 날을 기준으로 14일 더 투여
+21출제예고 20ま 20Pま19ま
+☞ 보통 이틀 간격으로 혈액배양 하면서 candida가 남아있는지 확인 후, 드디어 없어졌다고 확인 되면(음전이 되면), 그 날로부터 14일 동안 항진균제 투여
+※수업시간, 교수님께서 들어주신 예시
+: 4/23일 culture결과가 C. albicans로 나옴 >> fluconazole 투여 시작
+4/25일 에도 C. albicans 나옴
+4/28일, 4/30일 C. albicans 안 나옴
+=> 처음 균이 나오지 않은 날 (4/28일) 을 기준으로 14일 동안 항진균제인 fluconazole을 써야 한다.
+CASE1
+50/F, colon cancer 환자, 14일 전 항암치료 위해 중심정맥관 삽입
+5일 전부터 발열. 혈액배양 검사 상 Candida albicans (+),
+카테터 삽입부위에 erythema, swelling, pus
+-------------------------------------------------------------------------------
+Q1) 취해야할 조치는?
+Fluconazole(candida에 잘 듣는다.) 21Pま
+즉시 카테터를 제거해주어야 함(올 해 언급하지 않으셨지만 상식적인 내용 같아 회색처리 하지 않았습니다.)
+이환자는 삽입부위에 증상이 있다
+blood culture 통해 candida 나와도 즉시 제거
+(neutropenia상태인지 아닌지 확인, 카테터 때문인지도 확인)
+19まQ2) 항진균제의 치료 기간은? 날짜 물어보는 문제 맨날 내신다고 합니다.
+① 총 14일 투약
+② 마지막 혈액배양 양성에서 14일간
+③ 마지막 혈액배양 음성에서 14일간
+④ 중심정맥관 제거 후 14일간
+정답 ③
+Q. 6월 3일에 blood culture시, 결과가 양성이 나왔음. 6월 5일에 다시 blood culture를 시행했을 때, 결과가 음성이 나왔음. 언제까지 항진균제 치료를 해야 하나요?
+정답: 6월 19일
+해설: 마지막 혈액배양검사에서 음성으로 나온 날짜로부터
+14일간 치료해야 합니다.
+손등에 올록볼록 튀어나온 것을 이용해서 30일 31인지 알아내는 꿀팁을 알려주셨습니다.
+<20 기출>
+<17 기출>
+29
+2월 5일에 시행한 혈액배양 검사에서 Candida albicans 가 동정되어 2월7일 부터 fluconazole을 투여하였다. 2월 9일, 2월 11일에는 C. albicans가 동정되었고 2월 14일, 2월 16일에는 동정되지 않았다. catheter related blood stream infection으로 생각하고 중심정맥관을 제거하였고 다른 부위의 감염은 관찰되지 않았다. fluconazole은 언제까지 투여해야 하는가
+① 2월 25일
+② 2월 28일
+③ 3월 2일
+④ 3월 5일
+⑤ 3월 8일
+답 : ②
+2. 1월 5일 시행한 blood culture에서 Candida albicans가 동정되어 1월 9일부터 fluconazole을 투여하였다. 1월 9일, 1월 11일에는 균이 동정이 되었고 1월 16일, 1월 18일에는 균이 동정되지 않았다. 다른 감염병소는 관찰되지 않았다. fluconazole은 언제까지 투여해야할까?
+① 1월 16일
+② 1월 18일
+③ 1월 29일
+④ 1월 31일
+⑤ 2월 8일
+정답 : ③
+<16년도 기출>
+21. 심근경색으로 입원 중인 65세 여자 환자가 발열이 발생하여 혈액배양 검사를 하였는데 Candida parapsilosis가 동정되어 6월 3일부터 fluconazole을 투여하였다. 6월 1일 5일에는 혈액배양에서 검사 양성이었고 8일에는 더 이상 자라지 않았다. 입원 시 삽입한 central line에 의한 감염으로 생각하여 제거하였고 다른 감염 병소는 관찰되지 않았다. 이 환자에게 fluconazole은 언제까지 투여해야 하는가?
+① 6월 8일
+② 6월 13일
+③ 6월 17일
+④ 6월 22일
+⑤ 6월 25일
+정답: ④
+59
+68세 여자가 5일 전부터 목이 아파서 왔다. 천식으로 흡입제를 사용 중이라고 한다. 입안 사진이다. 치료는?
+① acetaminophen
+② acyclovir
+③ amphotericin
+④ amoxicillin
+⑤ nystatin gargle
+답 : ⓹
+20년도 46번과 완전히 동일합니다. 매년 나오는 왕마 문제입니다. 칸디다가 아구창에 감염된 경우는 nystatin gargle로 치료합니다. 심할 경우 oral fluconazole을 사용합니다.
+Ⅲ. 칸디다증[Candidiasis]
+(1) 원 인 : albicans(많고 더 심각함) vs non-albicans(C. tropicalis, parapsilosis, krusei, glabrata, lusitaniae)
+- Candida albicans (m/c) : 정상인의 구강, 장관, 질, 피부에 상주 19Pま
+- C. tropicalis : 과립구 감소증 환자
+- C. parapsilosis : 심내막염
+- 그 외 C. krusei, C. glabrata, C. lusitaniae
+albicans는 거의 대부분 fluconazol에 잘 듣고, 내성이 그리 많지 않은데 glabrata, krusei같이 fluconazol에 내성인 애들은 알아놓아야 한다.
+(2) 임상 증상 : 19PまMucocutaneous Candidiasis, Candidemia, Acute disseminated candidiasis (3가지)
+시간이 없어서 간단하게 넘어가셨지만 문제를 푸시려면 사진과 각 증상 알아두시면 좋을 것 같습니다.
+1) 피부 점막 칸디다증 [Mucocutaneous Candidiasis] :
+캔디다가 mucocutaneous에 침범한 것. 별로 심각하지 않다
+- 정상인 사람에서도 가능, 항균제 투여 받는 중에 더 잘 생김, 온 몸에 침범 가능
+① 피부 : Intertrigo[피부스침증, 간찰진], Balanitis[귀두염]
+② 아구창 : Oral candidiasis(Oral thrush) 20ま → 혀에 백태 같은 것이 심하게 끼는(흡입제로도 잘 생김)
+③ 식도/위장관 : esophageal candidiasis
+▶ 음식 먹으면 통증 일으킴(odynophagia)
+④ 남/녀 생식기(여성이 더 多-폐경기 호르몬 문제) : 외음부 질염, 방광염(요로 카테터 가진 환자)
+Esophageal candidiasis
+Oral candidiasis
+외음부 질염
+생식기 칸디다증
+19Pま Tx : 성기주변 - antifungal agent 크림 바르거나 경구투여
+아구창 - nystatin이 섞여져 있는 가글(아구창) 20ま, 심할 경우 oral fluconazole17ま
+esophageal candidiasis - 경구투여
+2) 칸디다 혈증 [Candidemia] 19Pま심각한 병
+중심정맥관, 카테터 등 통해 감염 혈액 내에 candida가 들어가는 것.
+① 발생 기전 - host 기준으로 neutropenia / non-neutropenia 로 나눔
+neutropenia - chemotherapy 검사시 호중구 숫자가 떨어져 있는 사람
+non-neutropenia - 숙주자체가 다른질병으로 고생하고 있는 사람(호중구 감소는 없는사람)
+Neutropenia (호중구 감소)
+Non-Neutropenia(정상면역)
+카테터 통한 감염도 흔하지만,
+굳이 카테터 통하지 않더라도 감염 잘 됨
+대부분 카테터 통한 혈행 감염
+(Catheter related blood stream infection)
+- Neutropenia의 ex : 암환자(AML 등)의 Chemotherpy 종료 → Neutropenic Fever 발생(FUO분류표 참고) → Broad spectrum Antibiotics 투여 → GIT의 normal flora 사멸 → 방어해줄 백혈구 부족→ Candida의 overgrowth → GIT의 mucosal barrier가 깨짐 → Candida의 혈행 전파
+☞ 즉 암 환자들은 chemoTx 이후에 어쩔 수 없는 항생제 처방만으로 candidemia 호발
+∴ 항생제 처방이후 열이 지속되면, 진균 감염 확인 안되어도 anti-fungal agents 사용!
+neutropenia 환자의 경우 호중구 감소뿐만 아니라 카테터를 통해서도 감염되겠죠? 보통 이런 환자들은 카테터 달고 있으니까요.
+- Non-neutropenia의 ex : 중환자실에서 카테터를 통한 candida의 유입(catheter related blood stream infection)
+증상 - 심내막염[Endocarditis], 안내염[Endophthalmitis] 등 유발 가능
+(심초음파 검사, 안저검사 필요)
++ 아주 심각한 복부 감염(perforation)인 경우도 감염 가능 (드문 경우)
+<20 기출>
+Ⅳ. 크립토콕쿠스증 [Cryptococcosis 효모균증] HIV 20ま
+Case3-1
+▶32세 남자환자가 10일 전부터 발생한 두통 및 발열을 주소로 내원하였다.
+▶2개월 전 HIV감염을 진단받았고, lamivudine, zidovudine, efavirenz로 항바이러스 치료를 시작한 환자로 진단 당시 CD4세포수는 16/㎕였고, HIV RNA 150,000 copies/mL였다.
+▶내원 10일 전 경부터 두통 및 발열이 발생하여 서서히 악화되는 양상 보였으며, 전신쇠약감, 구역감 및 섭취량 감소가 동반되었다. 증상 점점 심화되는 양상 보여 본원 내원하였다.
+→ HIV → CD4⇓ : 16/㎕이면 아주 적은 수치임, <200/㎕을 AIDS라고 정의
+두통 및 발열 -> meninigitis 의심
+▶CSF exam 결과
+- Opening Presure 32㎝H2O : 매우 증가 ( 정상수치 : 15cmH2O ) 문제의 근거가 됩니다.
+뇌압이 매우 높다는 특징이 있는 수막염
+- RBC 27, WBC 63 (poly 17, lymph 21, others 25), protein 59, glucose 51
+: 정상인에서는 CSF에서 RBC, WBC 검출 X
+세균성 수막염일 때는 WBC가 높아짐. 정상은 0
+: protein이 약간 높고, glucose는 정상 수치.
+: WBC 증가소견에서 bacterial meningitis라면 WBC 천 개 까지 증가,
+그러면 viral meningitis, TB meningitis, 혹은 Cryptococcal meningitis겠구나.
+이 사람은 기회감염이 걸릴 수 있는 데? -> Cryptococcal meningitis일 가능성 높아짐.
+- Brain MRI & CSF 염색 결과 : 두꺼운 막에 둘러싸인 눈사람 모양의 균사체 관찰
+Case3-2
+▶45/M, 마른기침이 지속되어 내원. 만성신부전으로 2개월 전 신장이식수술 받음
+당류코르티코이드, 면역억제제 복용, 신체검사에서는 특별한 이상 소견 없음
+▶흉부CT상 아래 그림(그림1)과 같은 소견 관찰되어 폐조직검사(그림2) 시행
+치료방향 결정위해 요추천자 실시, CSF에서 동정된 균주를 mucicarmine한 결과(그림3)
+→ 흉부 CT : 눈꽃송이 모양의 폐 침습 소견 (Pneumonia)
+그림 1
+그림 2
+폐 조직 병변
+폐에 눈꽃 모양의 병변
+폐 조직생검 소견
+그림 3
+CSF 검사 소견
+동글동글 -> yeast like form이므로 cryptococcus (lung biopsy도 그렇고, CSF도 그렇고)
+case3-1 Dx : Cryptococcal meningitis
+case3-2 Dx : Cryptococcal meningitis + Cryptococcal pneumonia
+(1) 원 인 : Cryptococcus neoformans 라는 yeast-like fungus
+(2) 역 학 : 정상인보다는 주로 면역이 떨어진 사람, 흔히 공기에 떠다님
+(정상인에서는 피부에 문제)
+1) 조류(특히 비둘기)의 분비물 - 공기 중 전파
+2) Normal host, compromised host 모두 발병 가능
+3) 면역저하 된 환자(특히 세포 매개 면역)에서 호발 19Pま
+: 림프종, AIDS, Steroid, 면역억제제 복용 중인 환자
+4) 호흡기 통해 침입 → 폐 감염(일차 감염부위, 증상 없기도...) → 혈류타고 전신으로 → 중추신경계 (수막염)
+제일 먼저 침투하는 곳은 호흡기입니다!!!
+그러니까 meningitis 있으면 폐도 확인해야함.
+(3) 임상 증상 : pneumonia, meningitis, 그 외 skin & soft tissue infection도 가능
+1) 폐 - 무증상이 많고, 열, 기침, 흉통, 흉부 사진 상 눈꽃송이 모양의 폐 침습 소견
+2) 수막염 [Meningoencephalitis] (m/c)
+- 아급성 또는 만성 경과
+- 두통, 오심, 시각 이상, 혼수, 유두부종, 뇌신경 장애 등
+- 경부 강직과 열은 없을 수도 있음
+3) 피부와 연부조직 감염은 주로 정상인에서 나타남
+(4) 진 단
+1) India ink smear : 두꺼운 막(Capsule)에 싸인 눈사람 모양의 균사체 증명 (민감도↓)
+2) Cryptococcal Ag 검사 : Agglutination test (CSF : 90% 이상 양성, 혈액 : 75% 이상 양성)→거의 양성!!
+CSF, 혈액 이용하여 응집여부 검사, 민감도 및 특이도가 높다.
+(but, 면역이 너무 떨어진 AIDS Pt는 위음성 가능성 있음)
+(cf) 우리나라 만성 수막염의 m/c 원인 : TB, cryptococcus
+→ 결핵성 수막염 의심되는 모든 환자 반드시 Cryptococcal Ag test 시행
+3) CSF profile : WBC 상승(20-600, 대개 림프구), glucose 감소, 단백 증가 ☞ 김동민 교수님 ま
+(5) 치 료 19Pま알아두시라고 하셨습니다
+- 초

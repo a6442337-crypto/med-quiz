@@ -1,0 +1,2087 @@
+{
+"q": {
+"26-39": {
+"r": [
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"26-40": {
+"r": [
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"25-44": {
+"r": [
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"25-49": {
+"r": [
+"yoon-intro-diarrhea#C. difficile 감염",
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"25-53": {
+"r": [
+"yoon-intro-diarrhea#장티푸스(S. Typhi)",
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"25-54": {
+"r": [
+"yoon-intro-diarrhea#비염증성 수양성 설사",
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"23-13": {
+"r": [
+"yoon-intro-diarrhea#C. difficile 감염",
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"23-1302": {
+"r": [
+"yoon-intro-diarrhea#C. difficile 감염"
+]
+},
+"23-16": {
+"r": [
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"22-60": {
+"r": [
+"yoon-intro-diarrhea#C. difficile 감염",
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"21-60": {
+"r": [
+"yoon-intro-diarrhea#염증성(침습성) 설사",
+"yoon-intro-diarrhea#비염증성 수양성 설사"
+]
+},
+"21-61": {
+"r": [
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"21-63": {
+"r": [
+"yoon-intro-diarrhea#장티푸스(S. Typhi)"
+]
+},
+"21-69": {
+"r": [
+"yoon-intro-diarrhea#C. difficile 감염",
+"yoon-intro-diarrhea#염증성(침습성) 설사"
+]
+},
+"26-29": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+]
+},
+"26-32": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"26-37": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"25-42": {
+"r": [
+"yoon-staph-strep-sti#침습성 S. aureus 감염",
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"25-43": {
+"r": [
+"yoon-staph-strep-sti#침습성 S. aureus 감염",
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"25-48": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"25-63": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료",
+"yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+]
+},
+"25-86": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염",
+"yoon-staph-strep-sti#침습성 S. aureus 감염"
+]
+},
+"23-12": {
+"r": [
+"yoon-staph-strep-sti#괴사성 근막염·STSS"
+]
+},
+"23-15": {
+"r": [
+"yoon-staph-strep-sti#침습성 S. aureus 감염",
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"23-18": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"22-58": {
+"r": [
+"yoon-staph-strep-sti#Vibrio vulnificus"
+]
+},
+"22-59": {
+"r": [
+"yoon-staph-strep-sti#항생제 선택"
+]
+},
+"25-46": {
+"r": [
+"yoon-staph-strep-sti#Vibrio vulnificus"
+]
+},
+"23-17": {
+"r": [
+"yoon-staph-strep-sti#Vibrio vulnificus"
+]
+},
+"21-62": {
+"r": [
+"yoon-staph-strep-sti#Vibrio vulnificus"
+]
+},
+"26-30": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+]
+},
+"26-31": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"26-33": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨",
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+]
+},
+"26-34": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨",
+"yoon-meningitis-ie-uti-fungal#신우신염·전립선염"
+]
+},
+"26-35": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+]
+},
+"26-36": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨",
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨"
+]
+},
+"26-42": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염",
+"yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+]
+},
+"26-44": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#신우신염·전립선염",
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"25-45": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"22-52": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염",
+"yoon-meningitis-ie-uti-fungal#세균성 뇌수막염 경험적 치료"
+]
+},
+"22-61": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"22-63": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨",
+"yoon-meningitis-ie-uti-fungal#진균 분류·항진균제"
+]
+},
+"21-57": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨",
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"26-38": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"26-41": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+]
+},
+"26-43": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염",
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"23-19": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"23-21": {
+"r": [
+"yoon-staph-strep-sti#A군 사슬알균 인두염",
+"yoon-staph-strep-sti#침습성 S. aureus 감염"
+]
+},
+"22-53": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"22-54": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"22-55": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독",
+"yoon-staph-strep-sti#A군 사슬알균 인두염"
+]
+},
+"22-64": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+]
+},
+"21-59": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#구강 칸디다증"
+]
+},
+"21-65": {
+"r": [
+"seo-antibiotics#예방적 항균요법"
+]
+},
+"21-66": {
+"r": [
+"seo-antibiotics#계열별 특징"
+]
+},
+"23-11": {
+"r": [
+"yoon-intro-diarrhea#감염병 성립·진단의 3요소"
+]
+},
+"23-20": {
+"r": [
+"yoon-intro-diarrhea#감염병 성립·진단의 3요소"
+]
+},
+"21-68": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+]
+},
+"21-70": {
+"r": [
+"yoon-staph-strep-sti#연조직염·단독"
+]
+},
+"26-18": {
+"r": [
+"kimdy-fever-sepsis#약열(Drug fever)",
+"kimdy-fever-sepsis#발열 기전"
+]
+},
+"26-20": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"26-28": {
+"r": [
+"kimdy-pneumonia#스테로이드·예방"
+]
+},
+"25-80": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"23-02": {
+"r": [
+"kimdy-fever-sepsis#패혈증 정의·점수"
+]
+},
+"23-03": {
+"r": [
+"kimdy-fever-sepsis#패혈증 정의·점수"
+]
+},
+"23-04": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"22-40": {
+"r": [
+"kimdy-fever-sepsis#패혈증 정의·점수"
+]
+},
+"22-41": {
+"r": [
+"kimdy-fever-sepsis#패혈증 정의·점수",
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"22-42": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle",
+"kimdy-fever-sepsis#패혈증 정의·점수"
+]
+},
+"21-05": {
+"r": [
+"kimdy-fever-sepsis#패혈증 정의·점수",
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"21-06": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle",
+"kimdy-fever-sepsis#패혈증 정의·점수"
+]
+},
+"26-21": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"26-22": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 검사"
+]
+},
+"26-23": {
+"r": [
+"kimdy-syphilis-hiv#매독 검사",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"25-81": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"25-82": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 검사"
+]
+},
+"25-83": {
+"r": [
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"23-05": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"23-06": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료"
+]
+},
+"23-07": {
+"r": [
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"21-76": {
+"r": [
+"kimdy-syphilis-hiv#매독 검사",
+"kimdy-syphilis-hiv#매독 치료"
+]
+},
+"21-88": {
+"r": [
+"kimdy-syphilis-hiv#매독 병기",
+"kimdy-syphilis-hiv#매독 검사"
+]
+},
+"26-24": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"26-25": {
+"r": [
+"kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+]
+},
+"26-26": {
+"r": [
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염",
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"25-31": {
+"r": [
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+]
+},
+"25-84": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"25-85": {
+"r": [
+"kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+]
+},
+"23-08": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"23-09": {
+"r": [
+"kimdy-syphilis-hiv#항레트로바이러스 치료 시작"
+]
+},
+"23-86": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+],
+"n": "- HIV 진단: 선별검사(4세대 ELISA, Ag/Ab) 양성이면 확인검사(Western blot)를 한다.\n- Western blot이 미결정(indeterminate)이면 HIV RNA 증폭검사(RT-PCR)로 확인한다(초기 감염·신생아 수직감염 진단에도 사용).",
+"nb": "26 학습부 05번(검안) · 매독·후천성면역결핍증"
+},
+"22-05": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"22-06": {
+"r": [
+"kimdy-syphilis-hiv#항레트로바이러스 치료 시작",
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+]
+},
+"22-51": {
+"r": [
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+]
+},
+"21-71": {
+"r": [
+"kimdy-syphilis-hiv#에이즈 정의질환·기회감염"
+]
+},
+"25-51": {
+"r": [
+"kimdy-pneumonia#원인균"
+]
+},
+"26-17": {
+"r": [
+"kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+]
+},
+"26-19": {
+"r": [
+"kimdy-fever-sepsis#불명열(FUO)"
+]
+},
+"26-27": {
+"r": [
+"kimdy-pneumonia#입원 치료"
+]
+},
+"25-77": {
+"r": [
+"kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+]
+},
+"25-78": {
+"r": [
+"kimdy-fever-sepsis#약열(Drug fever)"
+]
+},
+"25-79": {
+"r": [
+"kimdy-fever-sepsis#불명열(FUO)"
+]
+},
+"23-01": {
+"r": [
+"kimdy-fever-sepsis#해열제를 적극 쓰는 경우"
+]
+},
+"22-37": {
+"r": [],
+"n": "- SARS-CoV-2 표면의 spike(S) 단백질이 숙주세포 수용체 ACE2(angiotensin converting enzyme 2)에 결합해 들어간다(TMPRSS2가 S 단백질을 잘라 막 융합을 돕는다).\n- 인플루엔자의 hemagglutinin은 sialic acid에, EBV는 CD21에 결합한다.",
+"nb": "26 학습부 02번(검안) · 방어기전·발열기전·불명열·패혈증"
+},
+"22-38": {
+"r": [
+"kimdy-fever-sepsis#발열 기전"
+]
+},
+"22-39": {
+"r": [
+"kimdy-fever-sepsis#불명열(FUO)"
+]
+},
+"21-01": {
+"r": [],
+"n": "- SARS-CoV-2 표면의 spike(S) 단백질이 숙주세포 수용체 ACE2(angiotensin converting enzyme 2)에 결합해 들어간다(TMPRSS2가 S 단백질을 잘라 막 융합을 돕는다).\n- 인플루엔자의 hemagglutinin은 sialic acid에, EBV는 CD21에 결합한다.",
+"nb": "26 학습부 02번(검안) · 방어기전·발열기전·불명열·패혈증"
+},
+"26-14": {
+"r": [
+"seo-flu-vaccine-immunocomp#항원 변이",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"26-15": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"25-55": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 백신",
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+]
+},
+"25-56": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스",
+"seo-flu-vaccine-immunocomp#항원 변이"
+]
+},
+"23-25": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"23-26": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 백신",
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+]
+},
+"23-29": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스",
+"seo-flu-vaccine-immunocomp#항원 변이"
+]
+},
+"22-48": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스",
+"seo-flu-vaccine-immunocomp#항원 변이"
+]
+},
+"22-49": {
+"r": [
+"seo-flu-vaccine-immunocomp#인플루엔자 백신",
+"seo-flu-vaccine-immunocomp#인플루엔자 바이러스"
+]
+},
+"22-50": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"21-14": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"26-13": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"26-16": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"25-52": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"25-57": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"23-30": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"26-08": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"26-09": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"26-10": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"25-60": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"25-61": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"25-62": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"23-28": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"22-45": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"21-09": {
+"r": [
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"26-05": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"26-06": {
+"r": [
+"seo-antibiotics#선택 원칙",
+"seo-antibiotics#내성 기전·약동학"
+]
+},
+"26-07": {
+"r": [
+"seo-antibiotics#내성 기전·약동학",
+"seo-antibiotics#선택 원칙"
+]
+},
+"26-11": {
+"r": [
+"seo-antibiotics#감염 부위별 선택"
+]
+},
+"26-12": {
+"r": [
+"seo-antibiotics#S. aureus 프로토콜"
+]
+},
+"25-47": {
+"r": [
+"seo-antibiotics#감염 부위별 선택"
+]
+},
+"25-50": {
+"r": [
+"seo-antibiotics#S. aureus 프로토콜"
+]
+},
+"25-58": {
+"r": [
+"seo-antibiotics#S. aureus 프로토콜"
+]
+},
+"25-59": {
+"r": [
+"seo-antibiotics#계열별 특징",
+"seo-antibiotics#선택 원칙"
+]
+},
+"25-65": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"25-69": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"23-22": {
+"r": [
+"seo-antibiotics#감염 부위별 선택"
+]
+},
+"23-23": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염",
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"23-27": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"23-31": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염",
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"23-32": {
+"r": [
+"seo-antibiotics#감염 부위별 선택"
+]
+},
+"22-44": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염"
+]
+},
+"22-56": {
+"r": [
+"seo-antibiotics#감염 부위별 선택",
+"seo-antibiotics#선택 원칙"
+]
+},
+"22-57": {
+"r": [
+"seo-antibiotics#계열별 특징"
+]
+},
+"22-62": {
+"r": [
+"seo-antibiotics#계열별 특징",
+"seo-antibiotics#예방적 항균요법"
+]
+},
+"21-07": {
+"r": [
+"seo-flu-vaccine-immunocomp#면역저하자 감염",
+"seo-flu-vaccine-immunocomp#혐기성 감염"
+]
+},
+"26-01": {
+"r": [
+"lim-vaccine-3#Reassortant·인플루엔자 백신",
+"lim-vaccine-3#접종 전 확인 3가지"
+]
+},
+"26-02": {
+"r": [
+"lim-vaccine-3#재조합 바이러스 벡터"
+]
+},
+"26-03": {
+"r": [
+"lim-vaccine-3#CD8+ T세포 활성화"
+]
+},
+"26-04": {
+"r": [
+"lim-vaccine-3#접합백신"
+]
+},
+"25-32": {
+"r": [
+"lim-vaccine-3#접종 전 확인 3가지"
+]
+},
+"25-34": {
+"r": [
+"lim-vaccine-2#대상별 백신"
+]
+},
+"25-35": {
+"r": [
+"lim-vaccine-2#외피 없는 바이러스·adenovirus 백신"
+]
+},
+"25-36": {
+"r": [
+"lim-vaccine-3#Reassortant·인플루엔자 백신"
+]
+},
+"25-37": {
+"r": [
+"lim-vaccine-3#VLP 백신"
+]
+},
+"25-38": {
+"r": [
+"lim-vaccine-3#VLP 백신"
+]
+},
+"25-39": {
+"r": [
+"lim-vaccine-3#Reassortant·인플루엔자 백신",
+"lim-vaccine-3#재조합 바이러스 벡터"
+]
+},
+"25-40": {
+"r": [
+"lim-vaccine-2#능동·수동 면역"
+]
+},
+"25-33": {
+"r": [
+"lim-vaccine-1#생백신 vs 사백신"
+]
+},
+"25-41": {
+"r": [
+"lim-vaccine-3#접합백신"
+]
+},
+"26-45": {
+"r": [
+"kimgh-peds-3#볼거리·EBV"
+]
+},
+"26-46": {
+"r": [
+"kimgh-peds-3#발진성 질환"
+]
+},
+"26-50": {
+"r": [
+"kimgh-peds-2#소아 결핵 접촉자"
+]
+},
+"26-56": {
+"r": [
+"kimgh-peds-3#RSV 예방"
+]
+},
+"26-57": {
+"r": [
+"kimgh-peds-vaccine#접종 방법"
+]
+},
+"26-58": {
+"r": [
+"kimgh-peds-vaccine#동시 접종 원칙"
+]
+},
+"26-59": {
+"r": [
+"kimgh-peds-vaccine#국가 필수 예방접종 일정",
+"kimgh-peds-vaccine#접종 방법"
+]
+},
+"25-08": {
+"r": [
+"kimgh-peds-3#노출 후 처치",
+"kimgh-peds-3#발진성 질환"
+]
+},
+"25-16": {
+"r": [
+"kimgh-peds-1#SSSS"
+]
+},
+"25-18": {
+"r": [
+"kimgh-peds-2#소아 결핵 접촉자"
+]
+},
+"25-21": {
+"r": [
+"kimgh-peds-vaccine#무비증·겸상적혈구병"
+]
+},
+"25-22": {
+"r": [
+"kimgh-peds-vaccine#접종 방법"
+]
+},
+"25-23": {
+"r": [
+"kimgh-peds-vaccine#국가 필수 예방접종 일정"
+]
+},
+"25-26": {
+"r": [
+"kimgh-peds-vaccine#면역저하자 접종"
+]
+},
+"25-27": {
+"r": [
+"kimgh-peds-vaccine#동시 접종 원칙"
+]
+},
+"25-28": {
+"r": [
+"kimgh-peds-vaccine#국가 필수 예방접종 일정"
+]
+},
+"25-30": {
+"r": [
+"kimgh-peds-3#노출 후 처치"
+]
+},
+"25-24": {
+"r": [
+"kimgh-peds-2#소아 결핵 접촉자"
+]
+},
+"25-29": {
+"r": [
+"kimgh-peds-3#선천 면역결핍"
+]
+},
+"26-47": {
+"r": [
+"kimgh-peds-1#신생아 HSV 수막뇌염"
+]
+},
+"26-53": {
+"r": [
+"kimgh-peds-1#A군 사슬알균 질환"
+]
+},
+"26-54": {
+"r": [
+"kimgh-peds-2#백일해"
+]
+},
+"25-09": {
+"r": [
+"kimgh-peds-3#볼거리·EBV",
+"kimgh-peds-3#발진성 질환"
+]
+},
+"25-11": {
+"r": [
+"kimgh-peds-1#신생아 HSV 수막뇌염"
+]
+},
+"25-15": {
+"r": [
+"kimgh-peds-1#A군 사슬알균 질환"
+]
+},
+"25-17": {
+"r": [
+"kimgh-peds-2#백일해"
+]
+},
+"25-19": {
+"r": [
+"kimgh-peds-2#백일해",
+"kimgh-peds-2#마이코플라스마 폐렴"
+]
+},
+"21-38": {
+"r": [
+"kimgh-peds-1#A군 사슬알균 질환"
+]
+},
+"20-28": {
+"r": [
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"20-53": {
+"r": [
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"26-49": {
+"r": [
+"kimgh-peds-1#SSSS"
+]
+},
+"26-52": {
+"r": [
+"kimgh-peds-1#신생아·영아 발열"
+]
+},
+"26-60": {
+"r": [
+"kimgh-peds-3#격리 기간",
+"kimgh-peds-3#발진성 질환"
+]
+},
+"25-20": {
+"r": [
+"kimgh-peds-2#신생아 GBS·선천 매독"
+]
+},
+"25-25": {
+"r": [
+"kimgh-peds-3#발진성 질환"
+]
+},
+"26-48": {
+"r": [
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"26-51": {
+"r": [
+"kimgh-peds-1#수막 자극 징후",
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"26-55": {
+"r": [
+"kimgh-peds-3#선천 면역결핍"
+]
+},
+"25-10": {
+"r": [
+"kimgh-peds-1#식중독·세균성 장염"
+]
+},
+"25-12": {
+"r": [
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"25-13": {
+"r": [
+"kimgh-peds-1#신생아·영아 발열"
+]
+},
+"25-14": {
+"r": [
+"kimgh-peds-1#식중독·세균성 장염"
+]
+},
+"20-54": {
+"r": [
+"kimgh-peds-1#골수염·화농성 관절염"
+]
+},
+"26-85": {
+"r": [
+"jang-ast-mech#MIC 판독"
+]
+},
+"26-86": {
+"r": [
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"26-87": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"26-88": {
+"r": [
+"jang-ast-hai#CLSI 보고 단계(Tier)"
+]
+},
+"26-90": {
+"r": [
+"jang-culture-2#배양 결과 해석"
+]
+},
+"26-98": {
+"r": [
+"jang-culture-2#산소 조건별 성장"
+]
+},
+"25-108": {
+"r": [
+"jang-ast-mech#내성 기전"
+]
+},
+"25-88": {
+"r": [
+"jang-culture-2#산소 조건별 성장"
+]
+},
+"25-95": {
+"r": [
+"jang-ast-hai#감염 예방"
+]
+},
+"25-99": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"22-22": {
+"r": [
+"jang-culture-2#산소 조건별 성장"
+]
+},
+"22-25": {
+"r": [
+"jang-ast-mech#MIC 판독",
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"22-26": {
+"r": [
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"22-27": {
+"r": [
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"22-28": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"21-18": {
+"r": [
+"jang-culture-2#배양 결과 해석",
+"jang-culture-2#요 정량배양"
+]
+},
+"21-20": {
+"r": [
+"jang-ast-mech#MIC 판독"
+]
+},
+"21-22": {
+"r": [
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"21-23": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"21-28": {
+"r": [
+"jang-serology#매독 혈청 검사"
+]
+},
+"20-05": {
+"r": [
+"jang-ast-mech#대표 항균제(class) 결과"
+]
+},
+"20-10": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"26-97": {
+"r": [
+"jang-ast-hai#의료관련감염(HAI) 정의"
+]
+},
+"25-94": {
+"r": [
+"jang-ast-hai#의료관련감염(HAI) 정의"
+]
+},
+"22-24": {
+"r": [
+"jang-ast-hai#의료관련감염(HAI) 정의"
+]
+},
+"20-06": {
+"r": [
+"jang-ast-hai#의료관련감염(HAI) 정의"
+]
+},
+"26-78": {
+"r": [
+"jang-myco-fungal-virus#진균 검사 해석"
+]
+},
+"26-82": {
+"r": [
+"jang-myco-fungal-virus#진균 검사 해석"
+]
+},
+"26-99": {
+"r": [
+"jang-myco-fungal-virus#IGRA"
+]
+},
+"25-96": {
+"r": [
+"jang-myco-fungal-virus#진균 검사 해석"
+]
+},
+"22-29": {
+"r": [
+"jang-myco-fungal-virus#진균 검사 해석"
+]
+},
+"21-24": {
+"r": [
+"jang-myco-fungal-virus#진균 검사 해석"
+]
+},
+"26-100": {
+"r": [
+"jang-myco-fungal-virus#호흡기 바이러스"
+]
+},
+"26-79": {
+"r": [
+"jang-serology#유행성 출혈열 삼중항체검사"
+]
+},
+"26-81": {
+"r": [
+"jang-serology#HIV 검사"
+]
+},
+"26-91": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#호흡기 바이러스"
+]
+},
+"26-92": {
+"r": [
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"26-93": {
+"r": [
+"jang-serology#HCV 표지자"
+]
+},
+"26-94": {
+"r": [
+"jang-culture-2#그람염색 모양",
+"jang-culture-2#검체 질 평가"
+]
+},
+"26-96": {
+"r": [
+"jang-serology#HBV 표지자"
+]
+},
+"25-101": {
+"r": [
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"25-104": {
+"r": [
+"jang-serology#클라미디아"
+]
+},
+"25-105": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"22-30": {
+"r": [
+"jang-serology#유행성 출혈열 삼중항체검사"
+]
+},
+"22-31": {
+"r": [
+"jang-serology#클라미디아"
+]
+},
+"22-33": {
+"r": [
+"jang-serology#HCV 표지자",
+"jang-serology#HBV 표지자"
+]
+},
+"22-34": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석"
+]
+},
+"22-36": {
+"r": [
+"jang-serology#HBV 표지자"
+]
+},
+"21-25": {
+"r": [
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"21-26": {
+"r": [
+"jang-serology#유행성 출혈열 삼중항체검사"
+]
+},
+"21-29": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#호흡기 바이러스"
+]
+},
+"21-30": {
+"r": [
+"jang-serology#HIV 검사"
+]
+},
+"21-33": {
+"r": [
+"kimgh-peds-3#노출 후 처치"
+]
+},
+"20-12": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"20-13": {
+"r": [
+"jang-serology#유행성 출혈열 삼중항체검사"
+]
+},
+"20-16": {
+"r": [
+"jang-myco-fungal-virus#호흡기 바이러스"
+]
+},
+"26-80": {
+"r": [
+"jang-serology#HBV 표지자"
+]
+},
+"22-32": {
+"r": [
+"jang-serology#매독 혈청 검사"
+]
+},
+"21-27": {
+"r": [
+"jang-serology#매독 혈청 검사",
+"jang-serology#유행성 출혈열 삼중항체검사"
+]
+},
+"26-77": {
+"r": [
+"jang-culture-1#가장 중요한 단계"
+]
+},
+"26-83": {
+"r": [
+"jang-culture-2#그람염색 모양",
+"jang-culture-2#검체 질 평가"
+]
+},
+"26-84": {
+"r": [
+"jang-culture-1#운송·보관"
+]
+},
+"26-89": {
+"r": [
+"jang-culture-2#그람염색 모양"
+]
+},
+"26-95": {
+"r": [
+"jang-culture-2#요 정량배양"
+]
+},
+"25-109": {
+"r": [
+"jang-ast-mech#마이코박테리아 검체"
+]
+},
+"25-87": {
+"r": [
+"jang-culture-1#가장 중요한 단계"
+]
+},
+"25-89": {
+"r": [
+"jang-culture-1#부위별 적합한 검체",
+"jang-culture-1#무산소 배양 검체"
+]
+},
+"25-90": {
+"r": [
+"jang-culture-2#배양 결과 해석",
+"jang-culture-2#요 정량배양"
+]
+},
+"25-91": {
+"r": [
+"jang-culture-2#그람염색 모양"
+]
+},
+"25-92": {
+"r": [
+"jang-culture-2#산소 조건별 성장",
+"jang-culture-2#배양 결과 해석"
+]
+},
+"25-93": {
+"r": [
+"jang-culture-2#검체 질 평가",
+"jang-culture-2#배양 결과 해석"
+]
+},
+"25-97": {
+"r": [
+"jang-culture-2#요 정량배양"
+]
+},
+"22-19": {
+"r": [
+"jang-culture-1#부위별 적합한 검체"
+]
+},
+"22-20": {
+"r": [
+"jang-culture-2#요 정량배양"
+]
+},
+"22-21": {
+"r": [
+"jang-culture-1#운송·보관"
+]
+},
+"22-23": {
+"r": [
+"jang-culture-2#그람염색 모양"
+]
+},
+"22-35": {
+"r": [
+"jang-serology#HBV 표지자"
+]
+},
+"21-15": {
+"r": [
+"jang-culture-2#요 정량배양"
+]
+},
+"21-16": {
+"r": [
+"jang-culture-1#운송·보관"
+]
+},
+"21-17": {
+"r": [
+"jang-culture-2#산소 조건별 성장"
+]
+},
+"21-19": {
+"r": [
+"jang-culture-2#그람염색 모양"
+]
+},
+"21-32": {
+"r": [
+"jang-serology#HCV 표지자"
+]
+},
+"20-02": {
+"r": [
+"jang-culture-2#산소 조건별 성장"
+]
+},
+"20-04": {
+"r": [
+"jang-culture-2#그람염색 모양"
+]
+},
+"26-61": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"26-69": {
+"r": [
+"kimdm-autumn-fever#신증후군출혈열",
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"25-74": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"23-36": {
+"r": [
+"kimdm-autumn-fever#SFTS·라임병",
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"23-38": {
+"r": [
+"kimdm-autumn-fever#SFTS·라임병"
+]
+},
+"23-88": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"22-07": {
+"r": [
+"kimdm-autumn-fever#SFTS·라임병",
+"kimdm-autumn-fever#기타 리케차·Q열"
+]
+},
+"22-08": {
+"r": [
+"kimdm-autumn-fever#기타 리케차·Q열"
+]
+},
+"22-10": {
+"r": [
+"kimdm-autumn-fever#SFTS·라임병"
+]
+},
+"22-11": {
+"r": [
+"kimdm-autumn-fever#예방"
+]
+},
+"21-72": {
+"r": [
+"kimdm-autumn-fever#기타 리케차·Q열",
+"kimdm-autumn-fever#SFTS·라임병"
+]
+},
+"21-77": {
+"r": [
+"kimdm-autumn-fever#예방"
+]
+},
+"26-63": {
+"r": [
+"kimdm-viral#혈액 매개 전파",
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"26-64": {
+"r": [
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"26-65": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"26-68": {
+"r": [
+"kimdm-viral#대상포진"
+]
+},
+"25-70": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"25-71": {
+"r": [
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"23-33": {
+"r": [
+"kimdm-viral#HSV 뇌염",
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"23-40": {
+"r": [
+"kimdm-viral#혈액 매개 전파"
+]
+},
+"23-42": {
+"r": [
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"22-02": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"22-03": {
+"r": [
+"kimdm-viral#헤르페스 바이러스",
+"kimdm-viral#대상포진"
+]
+},
+"22-04": {
+"r": [
+"kimdm-viral#대상포진"
+]
+},
+"22-12": {
+"r": [
+"kimdm-viral#HSV 뇌염"
+]
+},
+"26-62": {
+"r": [
+"kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+]
+},
+"26-66": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"26-67": {
+"r": [
+"kimdm-autumn-fever#렙토스피라증"
+]
+},
+"25-67": {
+"r": [
+"kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+]
+},
+"25-68": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"25-72": {
+"r": [
+"kimdm-viral#혈액 매개 전파"
+]
+},
+"25-73": {
+"r": [
+"kimdm-antibiotic-use#일본뇌염"
+]
+},
+"25-75": {
+"r": [
+"kimdm-antibiotic-use#특징적 부작용"
+]
+},
+"25-76": {
+"r": [
+"kimdm-antibiotic-use#세포 내 병원체·항생제 선택"
+]
+},
+"23-35": {
+"r": [
+"kimdm-antibiotic-use#특징적 부작용"
+]
+},
+"23-37": {
+"r": [
+"kimdm-antibiotic-use#신기능 용량 조절"
+]
+},
+"23-41": {
+"r": [
+"kimdm-viral#대상포진"
+]
+},
+"22-09": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"21-73": {
+"r": [
+"kimdm-autumn-fever#렙토스피라증"
+]
+},
+"21-74": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"21-78": {
+"r": [
+"kimdm-viral#대상포진"
+]
+},
+"23-34": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"21-89": {
+"r": [
+"kimdm-viral#헤르페스 바이러스"
+]
+},
+"20-71": {
+"r": [
+"kimdm-autumn-fever#렙토스피라증"
+]
+},
+"20-85": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"22-65": {
+"r": [
+"kimdm-antibiotic-use#경구 투여가 필요한 경우"
+]
+},
+"26-71": {
+"r": [
+"kimmj-malaria#한국 삼일열(P. vivax)",
+"kimmj-malaria#사일열(P. malariae)"
+]
+},
+"26-72": {
+"r": [
+"kimmj-malaria#한국 삼일열(P. vivax)"
+]
+},
+"25-01": {
+"r": [
+"kimmj-malaria#생활사"
+]
+},
+"25-02": {
+"r": [
+"kimmj-malaria#여행자 예방",
+"kimmj-malaria#한국 삼일열(P. vivax)"
+]
+},
+"23-89": {
+"r": [
+"kimmj-malaria#한국 삼일열(P. vivax)",
+"kimmj-malaria#생활사"
+]
+},
+"23-90": {
+"r": [
+"kimmj-malaria#열대열(P. falciparum)"
+]
+},
+"22-14": {
+"r": [
+"kimmj-malaria#여행자 예방",
+"kimmj-malaria#열대열(P. falciparum)"
+]
+},
+"21-82": {
+"r": [
+"kimmj-malaria#사일열(P. malariae)",
+"kimmj-malaria#열대열(P. falciparum)"
+]
+},
+"26-73": {
+"r": [
+"kimmj-parasite#촌충"
+]
+},
+"26-74": {
+"r": [
+"kimmj-parasite#간질(Fasciola hepatica)",
+"kimmj-parasite#촌충"
+]
+},
+"26-75": {
+"r": [
+"kimmj-parasite#촌충"
+]
+},
+"26-76": {
+"r": [
+"kimmj-parasite#요충(Enterobius)"
+]
+},
+"25-03": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)",
+"kimmj-parasite#회충·주혈흡충"
+]
+},
+"25-04": {
+"r": [
+"kimmj-parasite#간질(Fasciola hepatica)"
+]
+},
+"25-05": {
+"r": [
+"kimmj-parasite#요충(Enterobius)"
+]
+},
+"25-06": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"23-91": {
+"r": [
+"kimmj-parasite#간질(Fasciola hepatica)"
+]
+},
+"23-92": {
+"r": [
+"kimmj-parasite#회충·주혈흡충"
+]
+},
+"23-93": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"23-94": {
+"r": [
+"kimmj-parasite#촌충"
+]
+},
+"22-15": {
+"r": [
+"kimmj-parasite#촌충"
+]
+},
+"22-16": {
+"r": [
+"kimmj-parasite#간질(Fasciola hepatica)"
+]
+},
+"22-17": {
+"r": [
+"kimmj-parasite#회충·주혈흡충"
+]
+},
+"22-18": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"21-84": {
+"r": [
+"kimmj-parasite#간질(Fasciola hepatica)"
+]
+},
+"21-85": {
+"r": [
+"kimmj-parasite#회충·주혈흡충"
+]
+},
+"21-86": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"V01": {
+"r": [
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"V02": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+]
+},
+"V03": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+]
+},
+"V04": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨",
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"V05": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"V06": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"V07": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"V08": {
+"r": [
+"kimdy-fever-sepsis#약열(Drug fever)"
+]
+},
+"V09": {
+"r": [
+"seo-antibiotics#S. aureus 프로토콜"
+]
+},
+"V10": {
+"r": [
+"seo-antibiotics#감염 부위별 선택",
+"seo-antibiotics#선택 원칙"
+]
+},
+"V11": {
+"r": [
+"seo-flu-vaccine-immunocomp#항원 변이",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"V12": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"V13": {
+"r": [
+"lim-vaccine-3#Reassortant·인플루엔자 백신",
+"lim-vaccine-1#인플루엔자 백신 5종"
+]
+},
+"V14": {
+"r": [
+"lim-vaccine-3#재조합 바이러스 벡터",
+"lim-vaccine-2#Dengvaxia"
+]
+},
+"V15": {
+"r": [
+"kimgh-peds-2#백일해"
+]
+},
+"V16": {
+"r": [
+"kimgh-peds-3#발진성 질환"
+]
+},
+"V17": {
+"r": [
+"kimgh-peds-vaccine#동시 접종 원칙"
+]
+},
+"V18": {
+"r": [
+"kimgh-peds-3#선천 면역결핍"
+]
+},
+"V19": {
+"r": [
+"jang-culture-1#무산소 배양 검체"
+]
+},
+"V20": {
+"r": [
+"jang-culture-1#혈액배양",
+"jang-culture-2#배양 결과 해석"
+]
+},
+"V21": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"V22": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"V23": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"V24": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"V25": {
+"r": [
+"kimdm-viral#헤르페스 바이러스",
+"jang-ast-hai#감염 예방"
+]
+},
+"V26": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"V27": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"V28": {
+"r": [
+"kimmj-malaria#한국 삼일열(P. vivax)"
+]
+},
+"V29": {
+"r": [
+"kimmj-parasite#촌충"
+]
+}
+}
+}
