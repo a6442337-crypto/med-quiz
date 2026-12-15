@@ -1,0 +1,1931 @@
+{
+ "q": {
+  "26-22": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "26-31": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "26-51": {
+   "r": [
+    "kim-ey-adolescence#급성장(PHV)"
+   ]
+  },
+  "26-59": {
+   "r": [
+    "kim-ey-adolescence#무월경"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "kim-ey-adolescence#월경전증후군",
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "kim-ey-growth#신체 비례"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "kim-ey-adolescence#여성형 유방"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "kim-ey-adolescence#무월경"
+   ]
+  },
+  "23-57": {
+   "r": [
+    "kim-ey-adolescence#급성장(PHV)",
+    "kim-ey-adolescence#사춘기 시작"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "kim-ey-adolescence#여성형 유방",
+    "kim-ey-adolescence#급성장(PHV)"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "kim-ey-adolescence#월경전증후군",
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "21-06": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "21-12": {
+   "r": [
+    "kim-ey-adolescence#월경전증후군",
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "20-02": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "21-71": {
+   "r": [
+    "kim-ey-growth#키",
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "kim-ey-growth#신체 비례",
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "25-60": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "25-70": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "kim-ey-growth#신체 비례"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "23-50": {
+   "r": [
+    "kim-ey-growth#두위·숫구멍·치아"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "23-71": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "21-01": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "21-04": {
+   "r": [
+    "kim-ey-growth#키"
+   ]
+  },
+  "21-05": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "21-07": {
+   "r": [
+    "ahn-development#발달 선별검사"
+   ]
+  },
+  "21-09": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "20-01": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장",
+    "kim-ey-growth#체중"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "22-71": {
+   "r": [
+    "kim-ey-growth#키"
+   ]
+  },
+  "22-72": {
+   "r": [
+    "kim-ey-growth#신체 비례"
+   ]
+  },
+  "21-72": {
+   "r": [
+    "kim-ey-growth#신체 비례"
+   ]
+  },
+  "26-49": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "ahn-development#발달 지연 원인 검사"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "ahn-development#발달 선별검사",
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "ahn-development#발달 선별검사"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#대근육 운동"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "ahn-development#발달 선별검사"
+   ]
+  },
+  "23-72": {
+   "r": [
+    "ahn-development#발달 선별검사",
+    "ahn-development#발달 지연 원인 검사"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "ahn-development#대근육 운동",
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#대근육 운동"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "ahn-development#발달 선별검사"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "ahn-development#발달 선별검사"
+   ]
+  },
+  "20-05": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "20-08": {
+   "r": [
+    "ahn-development#대근육 운동"
+   ]
+  },
+  "20-09": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "20-10": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#대근육 운동"
+   ]
+  },
+  "26-74": {
+   "r": [
+    "ahn-development#뇌 발달"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "23-79": {
+   "r": [
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "choi-genetics#Fragile X"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "choi-genetics#선천성 갑상샘 저하증"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "choi-newborn#신생아 관리",
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "choi-gi-jaundice#용혈성 황달",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "choi-genetics#대사질환 치료",
+    "choi-genetics#선천성 갑상샘 저하증"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "22-47": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "22-48": {
+   "r": [
+    "choi-genetics#멘델 유전",
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "22-57": {
+   "r": [
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "22-58": {
+   "r": [
+    "choi-genetics#대사질환 치료",
+    "choi-genetics#유전체 각인·UPD"
+   ]
+  },
+  "22-68": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "21-53": {
+   "r": [
+    "choi-genetics#멘델 유전",
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "21-54": {
+   "r": [
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "21-59": {
+   "r": [
+    "choi-newborn#모체 질환과 신생아"
+   ]
+  },
+  "21-63": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "21-64": {
+   "r": [
+    "choi-genetics#멘델 유전",
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "20-51": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "20-64": {
+   "r": [
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "20-65": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "20-66": {
+   "r": [
+    "choi-newborn#모체 질환과 신생아"
+   ]
+  },
+  "20-67": {
+   "r": [
+    "choi-genetics#유전체 각인·UPD"
+   ]
+  },
+  "26-67": {
+   "r": [
+    "choi-genetics#유전체 각인·UPD"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "choi-genetics#멘델 유전"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "choi-genetics#선천성 갑상샘 저하증"
+   ]
+  },
+  "21-80": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "26-44": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)",
+    "choi-respiratory#기관지폐형성이상(BPD)"
+   ]
+  },
+  "26-47": {
+   "r": [
+    "choi-anomaly-infection#후기·병원 감염"
+   ]
+  },
+  "26-50": {
+   "r": [
+    "choi-respiratory#공기누출·동맥관 열림증",
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "choi-respiratory#공기누출·동맥관 열림증",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "choi-anomaly-infection#신생아 저칼슘혈증"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "choi-anomaly-infection#후기·병원 감염"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)",
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "25-50": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)",
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "choi-respiratory#공기누출·동맥관 열림증",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "choi-respiratory#기관지폐형성이상(BPD)",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "23-58": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "23-65": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "23-80": {
+   "r": [
+    "choi-high-risk#저산소성 허혈성 뇌병증",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "22-41": {
+   "r": [
+    "choi-respiratory#태변흡인 증후군(MAS)",
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "22-43": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "22-45": {
+   "r": [
+    "choi-high-risk#가슴압박·약물",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "22-46": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "22-54": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "22-56": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "22-66": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "21-55": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "21-65": {
+   "r": [
+    "choi-respiratory#공기누출·동맥관 열림증",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "21-66": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "21-70": {
+   "r": [
+    "choi-respiratory#기관지폐형성이상(BPD)"
+   ]
+  },
+  "20-30": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "20-48": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "20-49": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)",
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "20-53": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "choi-gi-jaundice#모유 관련 황달",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#저산소성 허혈성 뇌병증"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#모유 관련 황달"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "choi-gi-jaundice#모유 관련 황달",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "choi-gi-jaundice#신생아 출혈",
+    "choi-gi-jaundice#담즙정체"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "22-50": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "22-51": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#모유 관련 황달"
+   ]
+  },
+  "22-53": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "22-55": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "22-65": {
+   "r": [
+    "choi-anomaly-infection#신생아 저칼슘혈증"
+   ]
+  },
+  "22-67": {
+   "r": [
+    "choi-gi-jaundice#담즙정체",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "21-45": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#모유 관련 황달"
+   ]
+  },
+  "21-52": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "21-57": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "21-58": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "21-69": {
+   "r": [
+    "choi-newborn#모체 질환과 신생아",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "20-43": {
+   "r": [
+    "choi-newborn#미숙아 문제"
+   ]
+  },
+  "20-45": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#모유 관련 황달"
+   ]
+  },
+  "20-50": {
+   "r": [
+    "choi-gi-jaundice#생리적 vs 병적 황달",
+    "choi-gi-jaundice#용혈성 황달"
+   ]
+  },
+  "20-55": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "20-56": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "20-58": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "choi-gi-jaundice#모유 관련 황달",
+    "choi-gi-jaundice#신생아 출혈"
+   ]
+  },
+  "22-80": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "choi-newborn#모체 질환과 신생아"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "choi-anomaly-infection#신생아 저칼슘혈증"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "choi-newborn#미숙아 문제"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "choi-anomaly-infection#신생아 저혈당"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "choi-newborn#미숙아 문제",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증",
+    "choi-anomaly-infection#후기·병원 감염"
+   ]
+  },
+  "23-47": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "23-62": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "22-49": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "22-60": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "22-61": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "22-64": {
+   "r": [
+    "choi-respiratory#호흡곤란 증후군(RDS)",
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)"
+   ]
+  },
+  "21-46": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "21-50": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "21-62": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "21-67": {
+   "r": [
+    "choi-anomaly-infection#후기·병원 감염",
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "21-68": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "20-61": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "choi-newborn#Apgar 점수"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "choi-respiratory#기관지폐형성이상(BPD)"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치",
+    "choi-high-risk#가슴압박·약물"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#NRP 9판 개정"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "choi-high-risk#저산소성 허혈성 뇌병증"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "23-70": {
+   "r": [
+    "choi-newborn#Apgar 점수"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "choi-newborn#Apgar 점수"
+   ]
+  },
+  "22-62": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)",
+    "choi-respiratory#기관지폐형성이상(BPD)"
+   ]
+  },
+  "22-63": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "22-70": {
+   "r": [
+    "choi-gi-jaundice#괴사성 장염(NEC)"
+   ]
+  },
+  "21-44": {
+   "r": [
+    "choi-newborn#미숙아 문제",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "21-51": {
+   "r": [
+    "choi-respiratory#신생아 일과성 빈호흡(TTN)",
+    "choi-respiratory#호흡곤란 증후군(RDS)"
+   ]
+  },
+  "21-56": {
+   "r": [
+    "choi-newborn#Apgar 점수",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "21-61": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "20-54": {
+   "r": [
+    "choi-newborn#Apgar 점수"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "choi-high-risk#NRP 9판 개정"
+   ]
+  },
+  "26-75": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "choi-high-risk#가슴압박·약물",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "choi-high-risk#가슴압박·약물"
+   ]
+  },
+  "22-79": {
+   "r": [
+    "choi-newborn#New Ballard score"
+   ]
+  },
+  "21-79": {
+   "r": [
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "choi-high-risk#저산소성 허혈성 뇌병증"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "choi-high-risk#신생아 저혈당",
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "choi-genetics#대사질환 치료"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "choi-newborn#New Ballard score"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "choi-gi-jaundice#담즙정체",
+    "choi-gi-jaundice#모유 관련 황달"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "23-52": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치",
+    "choi-high-risk#가슴압박·약물"
+   ]
+  },
+  "23-63": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치",
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "22-59": {
+   "r": [
+    "choi-anomaly-infection#조기 신생아 패혈증"
+   ]
+  },
+  "21-41": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "choi-newborn#Apgar 점수",
+    "choi-newborn#신생아 관리"
+   ]
+  },
+  "21-47": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "21-48": {
+   "r": [
+    "choi-high-risk#신생아 소생술 초기 처치"
+   ]
+  },
+  "21-60": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "20-29": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "20-46": {
+   "r": [
+    "choi-high-risk#분만 손상",
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "20-57": {
+   "r": [
+    "choi-high-risk#분만 손상",
+    "choi-high-risk#신생아 저혈당"
+   ]
+  },
+  "26-48": {
+   "r": [
+    "choi-newborn#New Ballard score"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "choi-respiratory#공기누출·동맥관 열림증"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "choi-newborn#신생아 진찰 소견"
+   ]
+  },
+  "23-64": {
+   "r": [
+    "choi-high-risk#분만 손상"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "joo-malnutrition-tpn#총정맥영양 적응증",
+    "joo-malnutrition-tpn#총정맥영양 합병증"
+   ]
+  },
+  "26-54": {
+   "r": [
+    "joo-malnutrition-tpn#비만"
+   ]
+  },
+  "26-55": {
+   "r": [
+    "joo-malnutrition-tpn#재섭취증후군",
+    "joo-malnutrition-tpn#총정맥영양 적응증"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "joo-malnutrition-tpn#총정맥영양 적응증"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "joo-malnutrition-tpn#영양 평가",
+    "joo-malnutrition-tpn#총정맥영양 적응증"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "joo-weaning-vitamin#철 결핍성 빈혈",
+    "joo-weaning-vitamin#특수 분유"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "joo-malnutrition-tpn#재섭취증후군"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "joo-malnutrition-tpn#비만"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "joo-malnutrition-tpn#영양 평가"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "joo-malnutrition-tpn#비만"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "joo-malnutrition-tpn#영양 평가"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "joo-malnutrition-tpn#총정맥영양 적응증"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "joo-malnutrition-tpn#총정맥영양 적응증",
+    "joo-malnutrition-tpn#총정맥영양 합병증"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "joo-malnutrition-tpn#재섭취증후군"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "26-58": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "joo-nutrition#수유 방법"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "choi-gi-jaundice#신생아 출혈",
+    "choi-gi-jaundice#담즙정체"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "joo-nutrition#초유"
+   ]
+  },
+  "25-62": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "23-75": {
+   "r": [
+    "joo-nutrition#수유 방법"
+   ]
+  },
+  "20-25": {
+   "r": [
+    "joo-nutrition#수유 방법"
+   ]
+  },
+  "26-45": {
+   "r": [
+    "joo-weaning-vitamin#특수 분유"
+   ]
+  },
+  "26-76": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "joo-nutrition#초유"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "joo-nutrition#초유"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "joo-nutrition#모유 수유 금기"
+   ]
+  },
+  "25-61": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "joo-malnutrition-tpn#총정맥영양 합병증",
+    "joo-malnutrition-tpn#총정맥영양 적응증"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "joo-weaning-vitamin#이유식 원칙"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "20-22": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "20-27": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "26-03": {
+   "r": [
+    "ko-treatment-fluid#유지 수액량"
+   ]
+  },
+  "26-05": {
+   "r": [
+    "ko-injury#영아 급사 증후군"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "ko-injury#손상 역학"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "ko-injury#익수"
+   ]
+  },
+  "21-20": {
+   "r": [
+    "ko-injury#영아 급사 증후군"
+   ]
+  },
+  "26-04": {
+   "r": [
+    "ko-treatment-fluid#탈수 수액 요법",
+    "ko-treatment-fluid#저나트륨혈증"
+   ]
+  },
+  "26-06": {
+   "r": [
+    "ko-treatment-fluid#신생아 약동학"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "ko-treatment-fluid#저나트륨혈증"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "ko-treatment-fluid#탈수 수액 요법"
+   ]
+  },
+  "20-19": {
+   "r": [
+    "ko-treatment-fluid#탈수 수액 요법"
+   ]
+  },
+  "26-07": {
+   "r": [
+    "ko-treatment-fluid#유지 수액량",
+    "ko-treatment-fluid#탈수 수액 요법"
+   ]
+  },
+  "26-01": {
+   "r": [
+    "ko-treatment-fluid#투약 경로·용량"
+   ]
+  },
+  "26-02": {
+   "r": [
+    "ko-treatment-fluid#스테로이드"
+   ]
+  },
+  "26-09": {
+   "r": [
+    "ko-treatment-fluid#소아 심폐소생술"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "ko-treatment-fluid#투약 경로·용량"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "ko-injury#아동학대 신고"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "ko-treatment-fluid#스테로이드"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "ko-treatment-fluid#투약 경로·용량"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "ko-injury#이물 삼킴"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "ko-treatment-fluid#소아 심폐소생술"
+   ]
+  },
+  "26-32": {
+   "r": [
+    "yang-psychosomatic#섭식장애"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "yang-psychosomatic#자폐 스펙트럼 장애"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "yang-psychosomatic#정신생리장애",
+    "yang-psychosomatic#전환장애"
+   ]
+  },
+  "23-74": {
+   "r": [
+    "yang-psychosomatic#자폐 스펙트럼 장애"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "yang-psychosomatic#섭식장애"
+   ]
+  },
+  "21-37": {
+   "r": [
+    "yang-psychosomatic#섭식장애"
+   ]
+  },
+  "21-40": {
+   "r": [
+    "yang-psychosomatic#정신생리장애",
+    "yang-psychosomatic#전환장애"
+   ]
+  },
+  "20-34": {
+   "r": [
+    "yang-psychosomatic#정신생리장애",
+    "yang-psychosomatic#전환장애"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "yang-psychosomatic#전환장애"
+   ]
+  },
+  "22-73": {
+   "r": [
+    "yang-psychosomatic#전환장애"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "yang-psychosomatic#ADHD"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "yang-psych-disorders#신체적 학대"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "yang-psychosomatic#자폐 스펙트럼 장애"
+   ]
+  },
+  "26-60": {
+   "r": [
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "26-64": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "26-73": {
+   "r": [
+    "yang-psych-disorders#수면장애"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "yang-psych-disorders#신고"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "yang-psychosomatic#ADHD"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "yang-psych-disorders#수면장애"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "yang-psychosomatic#분노발작·호흡 정지 발작"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "25-75": {
+   "r": [
+    "yang-psychosomatic#지적장애·언어 지연"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "yang-psych-disorders#야뇨증 경과",
+    "yang-psych-disorders#야뇨증 정의"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "yang-psych-disorders#신체적 학대"
+   ]
+  },
+  "23-48": {
+   "r": [
+    "yang-psych-disorders#야경증 vs 악몽",
+    "yang-psych-disorders#수면장애"
+   ]
+  },
+  "23-77": {
+   "r": [
+    "yang-psych-disorders#신고"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "yang-psychosomatic#자폐 스펙트럼 장애"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "yang-psychosomatic#ADHD"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "yang-psych-disorders#야뇨증 경과",
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "yang-psych-disorders#야경증 vs 악몽"
+   ]
+  },
+  "21-34": {
+   "r": [
+    "yang-psychosomatic#자폐 스펙트럼 장애"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "yang-psychosomatic#ADHD"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "21-39": {
+   "r": [
+    "yang-psych-disorders#신체적 학대"
+   ]
+  },
+  "20-35": {
+   "r": [
+    "yang-psychosomatic#ADHD"
+   ]
+  },
+  "20-38": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "20-40": {
+   "r": [
+    "yang-psych-disorders#신체적 학대"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "yang-psychosomatic#분노발작·호흡 정지 발작"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "yang-psych-disorders#야뇨증 정의",
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "yang-psychosomatic#지적장애·언어 지연"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "yang-psychosomatic#분노발작·호흡 정지 발작"
+   ]
+  },
+  "22-74": {
+   "r": [
+    "yang-psych-disorders#신체적 학대"
+   ]
+  },
+  "21-77": {
+   "r": [
+    "yang-psych-disorders#야경증 vs 악몽",
+    "yang-psych-disorders#수면장애"
+   ]
+  },
+  "21-78": {
+   "r": [
+    "yang-psych-disorders#야뇨증 정의",
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "V01": {
+   "r": [
+    "kim-ey-growth#체질성 성장지연 vs 가족성 저신장"
+   ]
+  },
+  "V02": {
+   "r": [
+    "kim-ey-adolescence#월경 곤란"
+   ]
+  },
+  "V03": {
+   "r": [
+    "kim-ey-growth#장기별 성장 유형"
+   ]
+  },
+  "V04": {
+   "r": [
+    "kim-ey-adolescence#무월경"
+   ]
+  },
+  "V05": {
+   "r": [
+    "ahn-development#소근육 운동",
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "V06": {
+   "r": [
+    "ahn-development#언어·사회성"
+   ]
+  },
+  "V07": {
+   "r": [
+    "ahn-development#발달 지연 원인 검사"
+   ]
+  },
+  "V08": {
+   "r": [
+    "ahn-development#대근육 운동",
+    "ahn-development#소근육 운동"
+   ]
+  },
+  "V09": {
+   "r": [
+    "choi-genetics#염색체 이상"
+   ]
+  },
+  "V10": {
+   "r": [
+    "choi-respiratory#폐고혈압 지속증(PPHN)"
+   ]
+  },
+  "V11": {
+   "r": [
+    "choi-gi-jaundice#모유 관련 황달",
+    "choi-gi-jaundice#생리적 vs 병적 황달"
+   ]
+  },
+  "V12": {
+   "r": [
+    "choi-anomaly-infection#신생아 저칼슘혈증"
+   ]
+  },
+  "V13": {
+   "r": [
+    "joo-nutrition#열량 요구량"
+   ]
+  },
+  "V14": {
+   "r": [
+    "joo-weaning-vitamin#지용성 비타민"
+   ]
+  },
+  "V15": {
+   "r": [
+    "joo-malnutrition-tpn#재섭취증후군"
+   ]
+  },
+  "V16": {
+   "r": [
+    "joo-nutrition#초유"
+   ]
+  },
+  "V17": {
+   "r": [
+    "yang-psychosomatic#섭식장애"
+   ]
+  },
+  "V18": {
+   "r": [
+    "yang-psychosomatic#틱 장애"
+   ]
+  },
+  "V19": {
+   "r": [
+    "yang-psych-disorders#야뇨증 정의",
+    "yang-psych-disorders#야뇨증 치료"
+   ]
+  },
+  "V20": {
+   "r": [
+    "yang-psych-disorders#야경증 vs 악몽",
+    "yang-psych-disorders#수면장애"
+   ]
+  }
+ }
+}
