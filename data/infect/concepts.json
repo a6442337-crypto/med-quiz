@@ -1928,6 +1928,160 @@
 "r": [
 "kimmj-parasite#분선충(Strongyloides)"
 ]
+},
+"V01": {
+"r": [
+"yoon-intro-diarrhea#독소형 식중독(비염증성)"
+]
+},
+"V02": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#뇌수막염 CSF 해석"
+]
+},
+"V03": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#무증상 세균뇨"
+]
+},
+"V04": {
+"r": [
+"yoon-meningitis-ie-uti-fungal#칸디다혈증·칸디다뇨",
+"yoon-meningitis-ie-uti-fungal#감염성 심내막염"
+]
+},
+"V05": {
+"r": [
+"kimdy-fever-sepsis#1시간 bundle"
+]
+},
+"V06": {
+"r": [
+"kimdy-syphilis-hiv#HIV 노출 후 처치"
+]
+},
+"V07": {
+"r": [
+"kimdy-syphilis-hiv#매독 치료",
+"kimdy-syphilis-hiv#매독 병기"
+]
+},
+"V08": {
+"r": [
+"kimdy-fever-sepsis#약열(Drug fever)"
+]
+},
+"V09": {
+"r": [
+"seo-antibiotics#S. aureus 프로토콜"
+]
+},
+"V10": {
+"r": [
+"seo-antibiotics#감염 부위별 선택",
+"seo-antibiotics#선택 원칙"
+]
+},
+"V11": {
+"r": [
+"seo-flu-vaccine-immunocomp#항원 변이",
+"seo-flu-vaccine-immunocomp#인플루엔자 백신"
+]
+},
+"V12": {
+"r": [
+"seo-flu-vaccine-immunocomp#성인 예방접종·노출 후 처치"
+]
+},
+"V13": {
+"r": [
+"lim-vaccine-3#Reassortant·인플루엔자 백신",
+"lim-vaccine-1#인플루엔자 백신 5종"
+]
+},
+"V14": {
+"r": [
+"lim-vaccine-3#재조합 바이러스 벡터",
+"lim-vaccine-2#Dengvaxia"
+]
+},
+"V15": {
+"r": [
+"kimgh-peds-2#백일해"
+]
+},
+"V16": {
+"r": [
+"kimgh-peds-3#발진성 질환"
+]
+},
+"V17": {
+"r": [
+"kimgh-peds-vaccine#동시 접종 원칙"
+]
+},
+"V18": {
+"r": [
+"kimgh-peds-3#선천 면역결핍"
+]
+},
+"V19": {
+"r": [
+"jang-culture-1#무산소 배양 검체"
+]
+},
+"V20": {
+"r": [
+"jang-culture-1#혈액배양",
+"jang-culture-2#배양 결과 해석"
+]
+},
+"V21": {
+"r": [
+"jang-myco-fungal-virus#결핵 핵산증폭검사"
+]
+},
+"V22": {
+"r": [
+"jang-myco-fungal-virus#EBV 혈청 해석",
+"jang-myco-fungal-virus#바이러스 진단법 비교"
+]
+},
+"V23": {
+"r": [
+"kimdm-autumn-fever#쯔쯔가무시병"
+]
+},
+"V24": {
+"r": [
+"kimdm-antibiotic-use#PK/PD"
+]
+},
+"V25": {
+"r": [
+"kimdm-viral#헤르페스 바이러스",
+"jang-ast-hai#감염 예방"
+]
+},
+"V26": {
+"r": [
+"kimdm-viral#공수병(광견병)"
+]
+},
+"V27": {
+"r": [
+"kimmj-parasite#분선충(Strongyloides)"
+]
+},
+"V28": {
+"r": [
+"kimmj-malaria#한국 삼일열(P. vivax)"
+]
+},
+"V29": {
+"r": [
+"kimmj-parasite#촌충"
+]
 }
 }
 }
