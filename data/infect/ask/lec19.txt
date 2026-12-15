@@ -1,0 +1,2047 @@
+감염학 – 김동민 교수님 19번
+적절한 항생제 사용 & 일본뇌염 (2026/05/20)
+<검안사항>
+- 단순오타 : 3p 5p 9p 13p 21p 27p
+26검) pf 추가 : 3p 5p 6p 10p 12p 13p 14p 16p 17p 19p 21p
+변경된 강의안 내용으로 수정 : 5p
+7p 추가된 강의안 첨부
+9p 변경된 강의안 내용 추가
+14p Levofloxacin 추가
+21p 강의안에 맞게 문장 수정
+25p 강의안과 다른 소제목 수정
+30p 강의안 업데이트 된 사진 교체
+- 26Pま추가 : 8p
+5. 적절한 항생제 사용
+적절한 항균제의 선택
+감수성 검사 결과의 해석
+Ⅰ. 숙주 측 요인 (환자 측 인자) 고려
+감염부위 (site of infection)
+연령
+신 장애
+간 장애
+Ⅱ. 항균제 측 인자
+병합요법의 적응증
+병합요법의 단점
+항균제의 약물 동태학 (Pharmacokinetics)
+약력학 (Pharmacodynamics)
+Ⅲ. 항균제의 사용
+Beta lactam 계 항균제
+아미노글리코사이드계 항균제
+Ⅰ. 바이러스 감염증 (일본뇌염, 공수병)
+1. Japanese B encephalitis
+기출문제
+5. 적절한 항균제의 선택
+1. 적절한 항균제의 선택
+1) 원인 병원체의 확인 (혹은 추정)
+(1) 그람염색, 배양검사 ⇒ 항균제의 감수성
+ex) 환자 knee jt.에 swelling, tenderness, fever 있을 때
+→ septic arthritis 의심, 원인균 동정을 위한 배양은 3-4일 정도의 시간이 걸리므로 우선
+경험적 항생제 가급적 빨리 투여.
+knee joint aspiration하고 gram stain 해서 결과 확인
+(gram stain은 5분 정도면 결과 확인 가능 – 26검) 올해에는 10분으로 설명함)
+→ 어떤 항생제를 사용할지 guide를 제공
+┎ Gram (+)라면? 1세대 Cephalosporin or Vancomycin or 페니실린 등 투여
+┖ Gram (-)라면? 3, 4세대 Cephalosporin or Quinolone or aminoglycoside 등 투여
+26pf) 세균의 genus name(속명)에 cocci가 들어가면 그람 양성균이다 : staphylococcus, streptococcus, enterococcus, peptostreptococcus, micrococcus
+그렇다면 meningococcus는? genus name이 N. meningitidis이므로 G(-) , 추가로 moraxella도 그람 음성균, 기본적으로 그람 음성인지 양성인지, 막대균인지 쌍구균인지 정도는 알아야한다.
+26검) G(+) Rod: spore 형성하는 Clostridium , Bacillus
+* 원인 병원체의 감수성 검사
+√ 감수성 검사가 필요 없는 세균? 23Pま
+- Group A streptococcus (Streptococcus pyogenes 등) Gram(+) : -cocci → violet color로 보임
+: penicillin에 100% susceptible
+- 혐기성 세균 : Culture을 해야 해서 시간도 많이 소요되고, 대개 susceptibility를 다 알아서
+검사가 필요 없음.
+26검) 혐기성 세균은 Muller Hinton Agar에 culture 할 수 없다
+√ 감수성 검사가 필요한 세균?
+: Staphylococcus aureus, Enterococcus, 호기성 그람 음성 간균
+cf> Disk diffusion 법 : 항생제 감수성 검사 (MHA 배지를 이용하여 측정)
+병원체를 plate에 스티리킹 후 각각의 항생제를 disk 위에 떨어뜨림.
+→ Overnight culture (18h ~ 24h) 시키고 zone diameter를 측정함
+→ Zone diameter가 있으면 Susceptible, 없으면 Resistant
+* Disk diffusion 법 : 천천히 자라는 세균, 혐기성 세균에 대해서는 이용되지 않는다.
+E test
+25) 제미나이 질문 결과 첨부
+항생제 주위의 diameter의 크기가 클수록 susceptible하다.
+* E-test : MIC를 측정하기 위한 것으로 타원형의 경계 아래 선이 만나는 지점의 눈금 값을 읽는다.
+23‘) 사진 설명: 순서대로 agar plate에 균을 접종하고 disk를 올리고 overnight culture를 한다.
+(2) 면역학적 진단법
+- 항체 검사
+(3) 분자유전학적 검사법
+- PCR
+2) 항생제의 약력학적(PK), 약동학적(PD) 특성 이해
+3) 환자자신의 특성 (면역기능, 나이, 감염부위, 이물질 여부)
+2. 감수성 검사 결과의 해석
+ 가급적 S 항생제 사용, 없으면 I, R은 가급적이면 사용하지 않음. 그렇지만 S, I를 사용해도 실패할 때가 많다.
+→ in vitro 와 in vivo가 다르기 때문 23Pま
+* 환자의 체내 환경이 시험관 내 조건과 다른 점 20,21,23,25,26Pま
+1) 치료하려는 세균이 약물 침투가 어려운 장기 (CNS, 눈의 전방, prostate 등)
+또는 세포 내에 존재하는 경우
+2) 세균의 수가 다르다
+3) 배양 시간이 다르다
+4) 환경이 다르다
+1) 치료하려는 세균이 약물 침투가 어려운 장기 또는 세포 내에 존재하는 경우
+: CNS(Blood-brain barrier (특히)) 23Pま, 눈의 전방(Blood-retina barrier), 전립선 등
+-> usual dosage는 치료가 안 될 수 있으므로 고용량 투여해야
+* 대표적으로 세포 내로 잘 침투하는 항생제 : Quinolone, Bactrim
+26검) Infection focus가 CNS인 경우 BBB를 통과하지 않는 항생제를 쓰면 치료 못함
+(1) 혈액-장기 사이의 장벽 : 약물학적 성역에는 항균제가 잘 침투하지 못한다.
+예) 환자가 열이나 응급실 내원 culture 시 S. aureus 분리되고, 초음파에서 vegetation 보이는 감염성 심내막염(infective endocarditis) 의심 환자
+Susceptible 한 항생제 : cefazolin, cefuroxime, ceftazidime, oxacillin, vancomycin
+∴ 적절한 항생제는? cefazolin, 페니실린 분해 효소 내성 페니실린 (oxacillin, nafcillin)
+vancomycin도 사용가능은 하지만...
+Killing activity : Penicillin > Nafcillin, Cefazolin > Vancomycin
+→ S.aureus에 Vancomycin의 효과가 가장 낮다. MRSA와 같은 경우에 어쩔 수 없이 사용한다.
+26pf) S.aureus라고 Vancomycin부터 쓰는 것은 절대 적절한 선택이 아닐 수 있다. 25,26Pま
+Q) 위 환자가 vomiting, headache가 심한 상황, neck stiffness tapping을 해봤더니 CSF에 wbc가 1000개 검출되어 뇌에 항생제를 투여하여야 하려고 하는데 어떤 항생제를 사용하여야 할까?
+26검) CNS infection으로 의심되는 상황
+A) 1st , 2nd cephalosporin은 BBB 통과를 못하므로 nafcillin, oxacillin을 사용해야 한다.
+vancomycin의 경우 위의 그래프에서 본 바와 같이 nafcillin에 비해 효과가 떨어지므로 제외
+위 증례 경우, 배양 검사 결과를 보면 penicillin, oxacillin 내성 -> MRSA임을 알 수 있다
+26검) MRSA -> vancomycin 사용
+-beta-lactam 항생제 작용기전 : NAM과 NAG를 cross-linking 하는 penicillin binding protein에 비가역적
+결합 --> 세포벽 합성 억제 -> 세포 사멸
+26pf) 베타 락탐 링이 그냥 있으면 monobactam, 오각형이 붙어있으면 penicillin 계열, 육각형이 붙어있으면 cephalosporin 계열, 오각형에 이중 결합있으면 carbapenem 계열임을 말씀하셨습니다.
+-MRSA의 기전 : PBP2a의 생성(구조가 달라 베타 락탐 항생제에 잘 붙지 않음)
+--> 항생제 선택에서 cefotaxime, nafcillin, imipenem와 같은 베타 락탐계는 듣지 않아 vancomycin 선택
+(2) 세포내 감염 → atypical organism이 감염
+세포내 감염 병원체 : Legionella, Listeria(Gram(+) rod), Brucella, Salmonella, Mycobacteria 23ま
+예) fever가 있고 Roth spots가 있는 환자 blood culture 실시
+→ Salmonella Typhi 균이 검출 되었다.
+Susceptible 한 항생제 : cefazolin, Cefotaxime, Cefuroxime, Ciprofloxacin, Gentamicin
+√ 어떤 항생제가 적절할까? 20ま25ま26Pま
+뮐러 아가에 균 스트리킹을 해서 항생제 disc를 놓고 반응을 보는 모습*
+→ Salmonella typhi는 monocyte 내에 주로 존재하므로 Susceptible한 항생제 중에서
+세포 내로 잘 들어가는 항생제를 사용해야함
+→ 3, 4세대 cephalosporin(cefotaxime), macrolide, quinolone, chloramphenicol, rifampin
+(1, 2세대 cephalosporin, aminoglycoside는 세포 내로 들어가지 않음)
+* in vitro에서 항생제 올려놓으면 직접적인 영향(=직접 항생제와 접촉하여)을 받기 때문에 감수성이 있는 것으로 나온다. 그러나 in vivo에서 S. typhi는 monocyte 안에 감염되기 때문에 항생제들이 효과가 없을 수 있다. 따라서 세포 내로 잘 들어가는 항생제를 사용해야 한다. in vitro(아가)에서는 항생제가 세포 내에 침투할 수 있는지 파악 불가
+2) 세균의 수가 다르다 - in vitro 와 in vivo의 다른 이유 ②
+- 탁도계를 이용하여 일정한 양의 균을 inoculation
+- 감수성 검사 때 plate에 심는 균 수는 대개 106 정도
+- 어떤 균주의 내성 발현율이 1/106 미만인 경우, 감수성 검사에서는 감수성으로 나오더라도
+항생제 섭취 시 해당균에 대한 내성을 보이는 경우가 있다.
+- 실제 균의 수가 108 이상 이라면 내성 발현율이 1/106이어도 내성균이 꽤 생성될 것이다. 21Pま
+→ 균의 양이 많으면 치료를 하는 도중 내성 발현 가능성 높아짐
+ex) P. aeruginosa로 인한 pneumonia의 경우 inoculum size가 108 이상이므로 in vivo와 in vitro의 감수성 결과가 다르게 나옴 → 내성 발현 억제하기 위해 piperacillin에 aminoglycoside를 combination함. 추적검사 필요. 균 동정되면 치료 중 다시 감수성 검사 의뢰
+26검) 수업시간에 강조하신 부분 볼드체 처리했습니다
+25) 1/106이 내성 발현율, 1/108이 균 수라면, 살아남는 내성균 수 : 108/106= 100
+100마리가 숨어 감수성 균들이 다 죽고 나면 100 마리가 살아남아 다시 증식을 하게 되어
+내성 발현이 일어날 수 있습니다. 해당 발현에는 시간이 걸리기에 다시 감수성 검사 의뢰가 필요
+3) 배양시간이 다르다 - in vitro 와 in vivo의 다른 이유 
+√ 감수성 검사는 하룻밤(overnight) 배양. (보통 12시간)
+√ inducible resistance 가능 (in vivo에서는 장기간 생존하므로)
+→ 우리 몸에서는 in vitro와는 달리 균이 며칠이고 생존할 수 있다.
+(이물질이 있을 경우 더 오래 생존한다.)
+→ 따라서 in vitro에선 감수성이라도, in vivo에서 치료 시, 치료 기간이 길어질수록 처음에는 susceptible 했던 항균제도 점점 resistance를 획득하는 균이 많아져 치료에 실패할 수도 있다.
+→ 이러한 대표적인 균이 Pseudomonas, Serratia, Shewanella, Enterobacter, Acinetobacter
+→균 동정되면 치료중 다시 c/s 의뢰 (follow up 해서 변화가 있는지를 꼭 확인 할 것!) 21Pま 내성이 생겼다면 약을 바꿔야 한다.
+26검) 수업시간에 강조하신 부분 볼드체 처리했습니다
+4) 환경이 다르다 - in vitro 와 in vivo의 다른 이유 ④
+감염부위는 pH가 낮고, 혐기성인 경우가 있다. 이런 환경에서 아미노글리코사이드 항균제는 작용하지 못한다.
+Hidden core cabrbuncle이 있어서 균이 많이 있고 이 중에 고름이 있으며 폐야가 낮아지고 혐기성인 환경이 형성된다.
+√ In vitro(실험실) 는 세균이 잘 자랄 수 있는 환경
+abscess 있으면 pH 낮고 혐기성이기 때문에 항생제가 잘 작용하지 못함.
+ex) Aminoglycoside(AG)은 porin channel과 산소의존성 pump를 통해 능동적으로 세포질로
+들어가 30S ribosome 다가갈 수 있음. 따라서 AG는 O2가 있어야 target site에 접근 가능.
+그러나 O2가 낮은 환경에서는 Aminoglycoside가 activation ↓
++) vancomycin은 Pus가 있어도 어느정도 Activity 유지한다.
+Ⅰ. 숙주측 요인(환자측 인자) 고려 – 부위, 나이, organ 장애
+1. 감염 부위 (Site of infection)
+1) 중추신경계 감염 17ま
+√ BBB 잘 통과 : 일반적으로 고용량 투여 21,25Pま
+ Chloramphenicol, Rifampin
+ 3세대 cephalosporin (Cefotaxime, Ceftriaxone, Ceftazidime), 4세대도 가능
+ Ampicillin
+(통과는 할 수 있는데 신통치는 않다. Listeria 감염에 의한 meningitis 시 ampicillin이 Listeria에 대해 susceptible 하므로 어쩔 수 없이 사용함)
+√ BBB 잘 통과하지 못하는 항생제 18,23Pま
+Aminoglycoside (1,2 세대) * lipid solubility가 떨어짐
+→ CNS infection 치료 시, AG는 BBB를 통과하지 못하기 때문에 IV로 투여하면 효과가 없다.
+그러나 척추강이나 뇌실내로 직접 투여 (intrathecal) 하게 되면 어느정도 효과가 있다.
+2) 담관염
+√ 간-담도를 통해 배설되는 항생제 : Doxycycline, Ceftriaxone
+간을 통해 배설되는 약물 : Macrolide, Clindamycin, HIV 치료제인 Protease inhibitor 등
+신장을 통해 배설되는 약물 : 대부분의 β-lactam계, Vancomycin, Aminoglycoside 등
+3) 화농성 병변
+√ Aminoglycoside, Polymyxin : 화농성 물질에 결합, 불활성화 됨 → 효과 없음, 치료 실패
+√ Aminoglycoside(AG) : 저산소, 낮은 pH인 국소에서 균체내부로 침투하지 못한다.
+√ Penicillin : 농양 속 Hb와 결합, Beta lactamase에 의해 불활성화
+cf) vancomycin의 경우 pus 내에서도 비교적 효과적으로 작용
+* pus가 있으면 반드시 I&D (Incision and drainage)해서 pus drain 시키고 나머지를
+항생제로 치료 21,23,25,26Pま
+4) 이물질
+→ 세균의 부착을 용이하게 함 (biofilm 형성 시 항생제 접근이 어려워져 균을 제거 불가)
+26pf) 제거를 해주는 것이 상당히 중요!
+26검) Blood supply 잘 되지 않고 세균들이 달라붙기 쉬워 제거해 줘야한다
+2. 연령 21Pま
+1) 노인
+(1) 혈청 Creatinine의 의미 20,21,22,23,25,26Pま (수치보단 박스 내용)
+Creatinine clearance
+25세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 90ml/min
+85세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 40ml/min
+25세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 100ml/min
+85세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 50ml/min
+Creatinine : 근육에서 일정량 생성된 후 사구체에서 여과(filtration) 되고 세뇨관에서 재흡수(reabsorption)가 안 되므로 Creatinine 수치는 GFR을 대변한다고 할 수 있다. 젊은 사람에 비해서 노인은 근육 mass↓ ⇨ 크레아티닌 생성↓ 따라서 하루에 일정하게 생성되는 Cr의 양이 25세 여성보다 적음에도 불구하고 양이 같다는 건 혈청 Creatinine이 소변으로 배출이 잘 안되고 있다는 걸 유추할 수 있고, 이는 노인의 renal function (=GFR)이 떨어져 있다는
+것을 알 수 있다.
+pf) 노인의 GFR이 약 2배 이상 낮을 수 있다. 19,20,21,22,23,25,26Pま
+→ 즉 다시 말해서, 성인 혈청 Creatinine 1.4 mg/dL 까지는 대체로 정상이지만 노인은 근육량이
+적어 유리되는 Creatinine도 적기에 노인환자의 경우 혈청 creatinine이 1.4mg/dL 인 경우 신장에 이상이 있는 것이다. 이를 정상으로 판단해 약물 용량 그대로 투여하면 side effect가 발생할 수
+있다. 따라서 몸무게와 나이를 고려해야한다!
+(2) 흔한 부작용 * 노인들에게 흔함
+이독성, 신독성 : Aminoglycoside, Vancomycin (신장 기능 떨어진 환자나 노인의 경우 투여 주의)
+항생제 관련 장염 : Clindamycin, Lincomycin, beta lactam
+중추신경계 독성 : 간질 발작 등 (Penicillin, Quinolone, Imipenem) 요런것들도 있고요~
+Na+ 저류 : Fosfomycin, Carbenicillin
+⇒ drug interaction 고려, 독성이 나타나는지 잘 평가해야 함
+26검) 볼드체 한 부분만 빠르게 읽고 넘어가셨습니다
+2) 소아
+Quinolone (ciprofloxacin, ofloxacin) : (어린 아이에서) 연골손상 가능 (동물실험 결과) 23ま25ま
+성인에서 관절 통증 호소하는 경우도 있음
+Tetracycline : bone, teeth 착색 (8세 미만 소아에서 금기)
+→ 뼈나 이에 친화력이 크다.
+Doxycycline (Rickettsia의 DOC) : 부작용이 없는 편이어서 일주일 이내 짧게 사용 가능
+3) 임산부 19ま19,20,21,22,23,25,26Pま
+√ 대부분의 항생제가 placenta를 통과한다. ( O )
+→ IgG도 통과 가능, IgM은 커서 잘 통과하지 못함. + 백신도 Blood 타고 들어감.
+√ 따라서 임산부는 되도록 병에 걸렸더라도 항생제를 사용하지 않는 것이 좋다. ( X )
+→ 대부분의 항생제가 placenta를 통과하기 때문에 태아에게 영향을 미칠까봐 항생제를
+사용하지 않는 것이 좋다고 생각하여 실제 처방을 잘하고 있지 않은데
+infection 있는 경우 약물치료를 적극적으로 해야 한다.
+→ 임신 1st trimester 중에도 신중하게 판단하여 항생제나 백신투여 한다.
+→ 임신 3rd trimester 에는 태아로 인해 횡격막이 상승하고 폐기능이 저하되어 있어, 폐렴에서
+사망률이 높다. 그러므로 반드시 항생제를 사용하여 치료한다.
+√ 태아에 미칠 영향을 고려해서 항생제를 최소량 사용한다. ( X )
+→ high dose 사용 : 용량 줄이면 안 됨. 혈장량이 많아지고 신장으로 혈류가 늘어나기 때문에 high dose로 사용. 26pf) 용량을 줄이면 치료 용량에 도달하지 못함
+cf) influenza의 고위험군 : 임신부, 노인, 소아, 호흡기 및 심혈관계 질환자
+→ 백신 접종 권장 : 산모 뿐 아니라 태아에게도 항체가 전달되어 면역력 증가됨
+(1) 임신 시 투여용량 19,20Pま
+혈장량의 증가
+→ 임신부들이 3rd trimester로 갈수록 plasma volume이 50% 정도 증가하고,pf) 그래서 부어있는 경우가 많음
+태아가 점점 자라나면서 uterus가 커지기 때문에 복압이 증가하며,
+이로 인해 횡격막이 올라가고 상대적으로 호흡이 힘들어지며,
+respiratory, cardiac function이 감소하게 된다.
+→ 임신부에 있어서 peripheral vascular resistance는 감소한다.
+그래야 utero-placental perfusion 잘 됨 → 태아에게 blood supply 잘 됨
+26pf) eclampsia, pre-eclampsia(임신 중독증) : peripheral resistance 올라가는 질환
+→ kidney로도 blood supply가 증가 26검) → placenta로도 blood flow가 잘 간다
+: 그래서 보통 일반인의 소변에서는 거의 안 빠져나오거나 많이 안 빠져나오는 것들이
+임신부의 소변에서는 잘 빠져나온다. (소변 내 glucose, uric acid, creatinine, BUN 多)
+근육의 mass의 변화는 크지 않아 Cr의 생성량은 유지되나, GFR↑ ⇨ 배출↑, 정상 Cr↓
+소변에서 검출되는 물질
+일반인(정상수치)
+임신부
+glucose
+X
+O
+uric acid
+O
+O
+creatinine
+0.7~1.3mg/dL (serum농도)
+0.5mg/dL (serum 농도)
+upper normal limit
+BUN
+8~20mg/dL (serum 농도)
+10mg/dL (serum 농도)
+→ 임산부의 혈중 creatinine, BUN, Uric acid 농도는 정상 수치보다 낮아야 정상이다.
+(소변으로 많이 빠져나오니까)
+26pf) 임신부여도 단백질 나오면 정상X (요독증 가능성)
+25) 증감 반대 보기 및 단백뇨 정상/비정상 관련 선지 가능할 것 같습니다.
+※정리하자면!
+√ 신장 혈류량의 증가 (creatinine clearance)
+→ 항생제 투여 시, renal blood flow도 많이 가기 때문에 많이 빠져나감
+creatinine 정상치는 약 1이지만, 임신 3rd trimester에서 1은 정상이 아닌 높은 수치임
+√ 간대사율의 증가 (progesterone 영향 때문에)
+→ Progesterone 농도가 높아져서, hepatic clearance도 증가 (항생제 농도↓)
+√ 혈장량의 증가
+→ 3rd trimester 때는 50%까지 증가!
+혈장량 증가로 plasma volume은 증가하고, peripheral resistance는 감소하여 신장으로 가는 혈류랑이 증가한다. GFR의 증가 그에 따라 소변량도 증가하여 항생제 배출도 잘하게 되어 일반적인 용량을 처방하면 치료 효과가 감소할 수 있다. → 임산부라고 용량을 줄이면 안 된다! High dose 사용!
+임산부의 소변에서 정상인 경우에도 glucose, uric acid가 배출될 수 있지만 단백질은 빠져나오면
+비정상 → eclampsia or preeclampsia 의심, kidney에 문제 있을 가능성, 당뇨 의심 23,26Pま
+√ 일반인 or 당뇨 환자의 무증상 세균뇨를 항생제로 치료 한다 ( X ) 20ま26Pま
+→ 간단히 설명하자면 실험 결과 치료를 하든, 안 하든 40% 정도는 symptomatic UTI로 진행되며,
+치료를 한 경우에는 오히려 항생제 내성률이 높아서 진짜 치료가 필요한 symptomatic UTI
+발생 시 사용할 수 있는 약물에 제한이 생기기 때문에 치료하지 않는 것이 바람직함.
+26pf) 일반적으로 당뇨 환자의 경우 세균뇨 있으면 UTI로 이어질 확률 5배 높다.
+√ 임산부의 무증상 세균뇨 시 반드시 항생제로 치료 한다. ( O ) 19,17ま21,23,25,26Pま
+→ 태아가 점점 자라나면서 uterus가 커지기 때문에 복강은 올라가고 자궁이 Dextrorotation (우선회)하게 되어 눕는 경향을 보인다. 그에 따라 ureter를 압박하는 경우가 생긴다.
+이에 따라 urinary stasis 많이 생기고 오른쪽 pyelonephritis 호발. Urine culture 했을 경우 균이 관찰되면 반드시 항생제를 사용해야 한다. 만약 항생제를 사용하지 않을 경우 유산을
+하거나 환자(산모) 및 태아가 위험해질 수 있다. 따라서 적극적으로 항생제를 사용하여야 한 다.
+26검) 임산부의 경우에는 쓰지 않으면 symptomatic UTI로 갈 확률이 매우 높기에, 주기적으로 무증상 세균뇨에 대한 검사를 진행하고 있을 시 항생제를 적극적으로 사용해야 한다. 정도 로 설명하셨습니다
+또한 요로감염, Chorioamnionitis(융모양막염)나 폐렴의 경우에도 항생제를 당연히 사용한다.
+→ cefotaxime으로 치료
+√ 인플루엔자 백신을 임산부가 맞아도 된다. ( O )
+→ 과거에는 임산부가 1st trimester에 백신을 접종받는 것을 권장하지 않았지만 지금은 백신 접 종해줘야 한다. 훨씬 관리가 수월하였으며 항체가 placenta를 통과하여 신생아에도 6개월간 I influenza에 대한 항체 보유 26pf) 임신부는 인플루엔자에 굉장히 고위험군
+임신부들의 경우 3rd trimester에 가까워질수록 호흡이 가빠진다. plasma V↑ Abdominal P↑
+이에 따라 횡경막이 올라가게 되는 상황에 독감 or 폐렴 걸릴 시 폐용적↓하여 위험하다.
+(2) 임신 중 비교적 안전한 약제 (B) : Penicillin (Ticarcillin은 예외)
+Cephalosporin
+Erythromycin
+Azithromycin
+(3) 피해야할 항생제 : Metronidazole - 최기성 (Teratogenicity : 태아에 기형 유발 가능)
+18ま Ticarcillin - 최기성
+Tetracycline (D) - fetus의 bone, teeth 착색
+산모 급성지방괴사, 췌장염, 신 손상
+Aminoglycoside - 태아의 제 8 뇌신경 손상
+특히 SM, Netilmicin(D), Gentamicin, Amikacin (C)
+25) GM, Amikacin도 시도는 가능, 적절한 A, B가 없을 시
+※ FDA classification : FDA에서 약제를 임산부에 대한 위험도로 나눈 것
+A : no risk in human study (실제로는 없다)
+B : no risk in animal study (가급적이면 B에 해당하는 항생제를 사용) - 대부분의 약제
+C : toxicity in animal study
+D : evidence of human risk (산모가 응급상황이 아니면 써서는 안 되는 약)
+X : 영구적 손상이 매우 높은 약, 태아 특성 확인 (절대 써서는 안 되는 약)
+→ 가능한 A or B 그룹에 속하는 약을 쓰는 게 좋다. 불가피하다면 C,D 그룹도 사용 가능
+(임신 중 비교적 안전한 약제 옆에 (B), Tetracycline옆에 (D) 라고 쓰여 있는데 FDA에서 나눈 위험도 분류에 해당.)
+참고) 어떤 환자가 cervical motion tenderness가 있고, abdominal pain이 있는 걸로 보아 PID가 의심이
+되어서 Levofloxacin, Doxycycline, metronidazole을 처방받아 썼는데 나중에 알고 보니
+임신 중일 때?
+┎임신 2주째 : 태아 회복 or 사망 all or none
+┖임신 3주 ~ 8주 : (organogenesis가 발생) → teratogenicity 가능성 있음, 상당히 위험
+⇒ Doxycycline, tetracycline, quinolone, metronidazole 등
+26pf) 3~8주는 critical한 시기이기 때문에 항생제 주의해서 피해줘야 함
+cf) PID(pelvic inflammatory disease)
+: STD (ex. Neisseria, Chlamydia 감염)로 pelvic organs에 inflammation 생긴 경우
+→ Tx) Cephalosporins+Doxycycline(Tetracycline 계열)+Metronidazole
+3. 신 장애 23,25,26Pま
+1) 신기능 장애 시 항생제 투여 22,23,25Pま
+→ 이 공식은 만성 신부전에 적용 (콩팥의 기능평가 지표)
+19,20,23,26Pま<만성 신부전 시> : 당뇨, glomerulonephritis 때문에 천천히 콩팥 기능이 안 좋아짐
+√ 혈청 creatinine 검사하고 Ccr(Creatinine clearance) 구하고 이에 따라 약 용량을 결정
+→ maintenance dose만 신경쓰는건 환자에서 안 좋음, 초기에 얼마나 빨리 잘 투약하는지가 관건
+ex) 만성 신부전 환자에게 Imipenem 적용 시 (환자가 정상인 경우와 동일한 loading dose 투약)
+➀ Ccr > 50 (거의 정상) : 500mg qid * qid : 하루에 4번
+➁ Ccr 10~50 : 250mg qid
+➂ Ccr < 10 (신부전 심각) : 250mg bid * bid : 하루에 2번
+(qd : 하루에 한 번, bid : 하루에 2번, tid : 하루에 3번, qid : 하루에 4번)
+→ ➁, ➂의 경우에 해당하는 환자여도 초기 투여 시는
+➀과 같이 500mg (loading dose)를 투여해야 한다. (정상인의 Ld가 500mg이므로)
+그 후 250mg (maintenance dose)로 투여 (CCr에 따라 qid, bid 선택)
+ex) Ccr = 20, 첫날 4번 중(qid) 첫번째 500mg / 나머지 세 번은 250mg
+Ccr = 5, 첫날 2번 중(bid) 첫번째 500mg / 나머지 한 번은 250mg
+(infection 등으로 상태가 안 좋은 환자의 경우에도 초기에 loading dose를 투여) 26Pま
+(편집상 여백)
+19,22,23,26Pま<급성 신부전 시> 한약, rhabdomyolysis 뱀독 등 신기능이 갑자기 안 좋아짐
+√ Renal function : On or Off (신장기능은 작동을 하거나, 안 하거나 둘 중 하나다)
+√ 신기능이 제대로 작동되는지 반영하는 지표는? Urine output
+→ Oliguria 나 serum creatinine 급상승시 Ccr < 10ml/min 로 가정
+→ Urine 나오면 Normal renal function에 준해 용량 투여
+√ 급성신부전시 (예: 한약, 독사에 물렸을 때 등 며칠 사이에 kidney 기능이 안 좋아짐)18,20Pま
+8
+1.5
+소변량
+on : 소변이 나옴, off : 소변이 안 나옴 * oliguria
+creatinine 수치는 천천히 올라갔다 떨어지는 특징이 있다 - 근육에서 항상 일정량 생성되기 때문
+➀번 상태 : 소변이 나오지 않으면서 creatinine이 1.5으로 정상범위이지만
+renal function이 off인 상태=shut down이기 때문에, 소변으로 배출 불가
+(26검) -> kidney function이 없다고 생각해야한다)
+creatinine 수치가 지속적으로 상승하게 되므로 신기능 저하된 Ccr < 10으로 가정
+처음엔 loading dose, 다음 maintenance dose (250mg bid)를 투여 21,23Pま
+(모든 환자에서 똑같이) 25) 동일 인물의 경우 ➀ & ➁의 loading dose 동일
+➁번 상태 : creatinine이 8로 높지만 renal function이 on인 상태이기 때문에
+급성신부전에서 회복되어 소변이 정상적으로 나오는 상황이므로
+Normal renal function에 준해 loading dose (500mg) 투여 후, 500mg qid
+26pf) 패혈증 환자같이 위급한 상황에서 얼마나 빨리 적절한 농도와 종류의 항생제가
+투여되는지에 따라 치료 결과 달라짐. door-to-needle time이 중요!!
+26검)콩팥 기능이 안좋은 사람도 처음에는 Loading dose로 시작해야 한다. 그리고 다음 날 부터는 Ccr에 맞춰 투여한다
+2) 신 장애 시 항생제 용량 조절이 필요 없는 항생제 20,23ま → 주로 liver로 대사분비
+→ Erythromycin, Clindamycin, Doxycycline, Ceftriaxone, Cefaclor, Nafcillin, Amphotericin B,
+Rifampin, Metronidazole
+3) 신 기능 장애 시 용량 조절이 반드시 필요 → kidney로 배설되는 약
+→ Streptomycin, Kanamycin, Gentamicin, Amikacin, Tobramycin, Netilmicin, Polymyxin B,
+cefazolin, Imipenem, Vancomycin, Ofloxacin, Colistin (앞의 7개 aminoglycoside계열)
+4) 신부전시 금기 항생제 : 16ま
+→ Tetracycline (except Doxycycline, Minocycline), PAS, Nitrofurantoin
+4. 간 장애
+1) 간 기능 장애 시 항생제 투여
+→ 간에서 주로 대사 배설되는 항생제의 용량 조절
+→ 급성용량 간염 : 정상 용량의 1/2 ~ 2/3
+→ 간경화 : 1/2
+2) 간에서 주로 대사 배설이 일어나는 항생제
+Erythromycin, Chloramphenicol, Lincomycin, Clindamycin, Ketokonazole, Fluconazole, Itraconazole, Fusidic acid, Pyrazinamide(PZA), Sulfonamide
+√ 간에서 주로 대사되는 MLS 계열 (Macrolide, Lincosamides, Streptogramins) 항생제와 Chloramphenicol은 target 부위가 50S ribosome로 동일하므로 병용해서 사용하지 않는다.
+→ 표적단백과의 결합을 경쟁적으로 억제
+26검) 50S ribosome target – MLS 계열 (Macrolide, Lincosamides, Streptogramins) 만 언급하셨습니다
+Ⅱ. 항균제측 인자
+1. 병합요법의 적응증 14,15,17ま 하나의 항생제만 쓰면 되는 경우가 대부분
+1) 혼합감염 19,20ま (mixed infection 일 경우 Gram(+)/(-), 혐기균까지도 커버해야 할 수 있음)
+복강 내 감염증, 골반 내 감염증은 그람 음성균 및 혐기성 세균에 대한 항생제 필요
+→ Aminoglycoside (AG) G(-) + Metronidazole 혐기성균
+→ cefotetan(2세대 cephalosporin 중에 혐기균을 커버하는 항생제) 18,19,21ま
+→ beta lactam + beta lactamase inhibitor : gram(-) + Anaerobes까지 커버 가능
+상품명 Augmentin(Amoxicillin+clavulanic acid) 18ま
+상품명 Unasyn (ampicillin+sulbactam) 19,20ま
+→ carbapenem
+(AG 제외한 밑의 세 가지는 혐기균을 잘 커버해서 metronidazole 같이 안 써도 된다
+단독으로 사용 가능).
+2) 중증 감염의 초기 치료
+→ 원인 균이 밝혀지지 않은 치료 초기 : 가능한 원인 균을 모두 cover
+= broad spectrum 항생제를 사용 → 균 동정되면 그에 맞춰 step down
+(항균제를 잘못 선택 시 상태가 2-3일 내에 급격히 나빠질 가능성이 높은 환자)
+→ 패혈증 환자, 열이 나는 호중구 감소증 환자, 중추신경계 감염증
+└ (Neutropenic fever : 첫 번째 의심 target → Pseudomonas)
+∵ Pseudomonas는 상당히 rapidly progressive 하게 진행되기 때문
+3) 내성 출현의 방지
+: 결핵, 녹농균, HIV 감염 ex) pseudomonas → Ag와 조합, 결핵 - HERZ
+4) 상승효과
+→ in vitro에서 상승효과 보고된 예는 많지만 아래에 언급한 3가지 이외에는 임상시험으로 병합 요법의
+상승효과가 확인된 예는 드물다.
+(1) Enterococcus에 의한 endocarditis, meningitis 21ま
+cephalosporin에 내성이어서 penicillin계를 써야하지만 내성이 강한 균이라 병합 치료
+→ Penicillin + Aminoglycoside (페니실린: 세포막 변화) 14ま
+: Enterococcus 심내막염 치료 시 Aminoglycoside에 대한 고도 내성 검사 필요
+Aminoglycoside (Gentamicin, Streptomycin)에 대해서 저도내성 있음
+(또한 모든 Cephalosporin 계열에도 내성) → 단일 항생제는 Bacteriostatic (정균 작용)만
+따라서 고도내성 검사를 하여 내성이 아닌 경우에 combination하여 사용
+Vancomycin 내성 검사 필요
+(2) 녹농균 → Beta-lactam + Aminoglycoside 혹은 Beta lactam + Quinolone
+(3) 진균치료 → Amphotericin B + 5-flucytosine
+2. 병합 요법의 단점
+1) 길항 작용
+(1) Bacteriocidal(살균제) + Bacteriostatic(정균제) 의 경우
+√ penicillin + Tetracycline (1951, Lepper and Dowling에 의해 보고됨, mortality 21% -> 79%)
+→ streptococcus meningitis 치료 시 penicillin만 쓸 경우 사망률이 21%였으나
+tetracycline을 같이 투여했더니 사망률이 79%로 증가 (길항작용)
+→ combination하지 않는다.
+→ Ampicillin + Streptomycin(SM) + Clindamycin((CM)
+→ Clindamycin(CM) + beta lactam
+(2) Cefoxitin, Imipenem + Beta lactam 항생제
+→ 녹농균, enterobacter, Serratia가 베타락탐 분해 효소를 생산하도록 유도
+= β-lactamase induction
+(3) 투여경로나 준비 과정 문제
+√ Penicillin 계 항생제 + Aminoglycoside(AG)를 한 용기에 혼합하여 투여 시
+→ AG 항균력 소실
+√ chloramphenicol 과 erythromycin 같은 수액에 섞으면 침전
+->불필요하게 combination 하지 말아야 한다
+cf) 폐렴치료: penicillin or cephalosporin(bacteriocidal) + erythromycin(bacteriostatic)? 23Pま
+- 실제 임상에서는 많이 쓰임 : penicillin + macrolide
+community acquired pneumonia 초기에 S. pneumoniae (typical organism)인지 Mycoplasma, Legionella (atypical organism)이 원인인지를 모르는 경우
+- typical organism : penicillin + cephalosporin 항생제가 커버
+- atypical organism : macrolide, Tetracycline 계열(doxycycline) 항생제가 커버
+∴ 균 동정 후 하나만
+- quinolone : 둘 다 커버 가능
+26검) 원인균을 동정하지 못한 경우, 둘 다 커버할 수 있는 항생제를 쓴다.
+2) 경제적 독성 : 2개 쓰면 비용이 더 많이 든다.
+3) 신체 독성 부작용도 2배로 늘어날 수 있다.
+∴ 결론 : 원인균이 확인되면 가장 적절한 한 가지 항생제를 사용!
+Table 6-a. 적절한 항균 요법의 치료 기간 21Pま
+→ 항생제 사용기간이 보통 2주를 넘어가지 않는다. 20ま
+단, infective endocarditis, osteomyelitis(OM)의 경우 치료기간이 최소 2주 이상 되어야 함! 26Pま
+진단
+치료기간 (days)
+Bacteremia
+Cellulitis
+Cystitis
+Pyelonephritis
+Endocarditis
+Meningitis
+Pharyngitis
+Osteomyelitis
+Otitis media
+Acute sinusitis
+Typhoid fever
+Pneumonia
+10-14
+10
+3
+14
+14-28: S.viridans , S.aureus
+14
+10
+42
+10
+10-14
+7
+5: S. pneumoniae
+21: S. aureus
+21-42: Enterobacteriaceae
+3. 항균제의 약물 동태학 (Pharmacokinetics)
+→ 흡수-분포-대사-배설의 결과 혈중 농도가 시간이 지남에 따라 어떻게 변하는가
+: 조직과 체액에 나타나는 항균제의 농도는 시간에 따라서 어떻게 변하는지 연구
+1) 흡수
+(1) 위장관 흡수 21ま21,22Pま(Oral로 투여했을 때 얼마나 흡수되는지를 고려해서 투여해야 한다)
+√ bioavailability : 투여한 약물 중 온전한 형태로 흡수된 분율(%) (IV로 투여 시 100%)
+① 환자 측 요인 : shock , 흡수장애 증후군, short bowel syndrome 같은 흡수가 잘 안되는
+질환이나 sepsis의 경우 oral로 투여하면 안 된다. IV로 high dosage 투여
+(shock에서 BP 낮을 경우 GI tract로 blood flow가 안가기 때문에 흡수율이 낮아지게 된다.)
+② 약물측 요인 :
+- bioavailability 높은 항균제 : quinolone, rifampin, cotrimoxazole, metronidazole,
+clindamycin, fluconazole (Oral medication으로 흔히 사용)
+- bioavailability 낮은 항균제 : aminoglycoside, vancomycin 21,22ま
+(대체로 oral로 효과x, IV제제로 사용) aztreonam, amphotericin, polymyxin B
+cf) aminoglycoside를 oral로 섭취 하는 경우, 장내 균을 죽일 순 있으나, 흡수가 되지 않아
+혈액 내 균에는 의미 없음 23Pま
+→ 수술 전 GI tract preparation 사용
+cf) vancomycin을 oral로 처방 했을 때 흡수 되지 않아 spondylitis 같은 경우에 도움 안 됨
+23Pま(반드시 기억)
+∵ bioavailability 낮은 항균제는 oral로 투여 시 GI tract에서 흡수 안 되어 감염부위에 도달 X
+따라서 oral vancomycin으로 infective endocarditis나 bacteremia를 치료하려고 해선 안 됨.
+(대신 이러한 성질로 인해 oral로 투여하여 장내 균 (ex. CDAD)을 없애는데 사용될 수 있음)
+(2) 경구 생체 이용률에 영향을 미치는 요인
+√ 위의 산도 : ketoconazole이나 itraconazole은 흡수에 위산의 도움이 필요
+cf) esophageal candidiasis 치료 시 Antacid를 같이 써버리면 약의 효과가 떨어짐
+→ 위 환자의 치료 시 위산에 영향을 덜 주는 Sucralfate 등으로 바꿔주어야 함
+cf) anti fungal agent인 fluconazole도 위산에 영향을 미치지 않는다고 함
+√ 약물 상호 작용 21,23,25,26Pま
+→ tetracycline or doxycyclin
+: 이온성 띠는 물질들(칼슘, 철, 마그네슘 등)과 킬레이션을 일으킴 → 흡수↓
+제산제와 함께 사용 시 bioavailability 감소 (우유, 제산제, aluminium)
+cf) 쯔쯔가무시(scrub typhus)는 Orientia tsutsugamushi에 의해 발생하는데 우리가 알고 있는 것처럼 검은 가피(eschar)를 일으킬 뿐만 아니라 위궤양을 유발하기도 한다. 쯔쯔가무시의 drug of choice는 doxycycline인데, 이 약 자체가 일으키는 부작용 중 GI tract trouble이 많아 환자가 nausea & vomiting을 호소하는데, 이때 의사가 제산제, 철분제 등을 처방해, doxycyclin과 제산제가 약물 상호작용을 일으켜 전혀 흡수되지 않게 돼서 쯔쯔가무시가 치료되지 않고 계속 병이 진행되어 meningitis까지 생기게 되는 경우가 종종 발생한다.
+* Quinolone계 항생제 : 제산제, sucralfate 함께 투여 시 흡수 감소 ∴ H2 blocker 대신 사용
+(3) 먹는 항균제 사용
+: 약을 먹을 수 있고, 위장관 흡수에 문제가 없으며, 생체 이용률이 높은 항균제라면 항균제를
+먹거나 주사하거나 그 치료 효과는 서로 같다.
+a. 처음부터 먹는 항균제로 치료
+: 환자 상태가 안정되면 oral로 쓸 수 있다.
+체온이 높더라도 vital sign ;의식, 혈압, 맥박, 호흡수 안정 유지 시 먹는 항균제로 치료 가능
+b. 주사 치료 후 먹는 항균제로 바꾸는 경우
+가. 중증도 or 중증 감염증 치료의 초기 2 ~ 5일에는 항균제를 주사(IV)한다. 이후 환자가 안정된
+다음 먹는 항균제를 투여 (step down therapy)
+나. 먹는 약으로 바꿀 때는 주사하던 항균제와 같은 계열의 먹는 약을 선택, 같은 계열에 속하는
+약이 없으면 항균범위가 같은 다른 계열의 먹는 항균제를 고른다.
+ex) Skin infection cefazolin ---- cephalexin, cephradine (1세대 경구)
+Lung infection cefurozime ---- cefuroxime, macrolide
+UTI ciprofloxacin --- ciprofloxacin
+(4) 항균제를 주사해야할 경우 : 흡수문제, 높은 용량 항균제 필요, 치료가 급할시
+a. 흡수 문제
+√ 위장관내 흡수되지 않는 항생제 : Aminoglycoside, Vancomycin 25Pま, Amphotericin B
+(치료하려는 병원체가 위장관에 있으면 약물로 복용 가능, 전신 감염증 치료 시 주사)
+√ Mechanical Bowel Preparation - 수술 전 aminoglycoside를 oral로 투여해서 장관 깨끗이 함
+→ neomycin 같은 약제는 위장관에서 흡수 안되므로 GI tract에 있는 균주를 suppression한다
+26검) “장을 decontamination 할 때 oral로 aminoglycoside 사용하기도 한다”
+√ 위장관 흡수 문제 있는 환자 : 구토, 저혈압, 위절제술후, Short bowel syndrome
+b. 치료가 시급 : 치료가 시급한 응급의 상황 high dose 써야할 때 (2 ~ 3시간이 중요)
+패혈증, 열이나는 호중구 감소증, 급성 중추신경계 감염증 환자의 경우
+반드시 정맥 투여
+c. 높은 농도(high dose) 항균제가 필요 18Pま
+√ 심내막염(infective endocarditis), 중추신경계 감염증, 안구감염증
+(혈액-장기, BBB, Blood-Retina Barrier 등 barrier존재)
+√ prosthesis(인공기관) - related infections (이물질로 인해 혈류공급 감소 및 biofilm 형성)
+ex) TKR, THR(고관절, 슬관절 치환술)을 하면 biofilm 형성해서 근처 혈관으로 항생제 잘 안감.
+2) 분포
+(1) 혈관 내에서 조직으로
+√ 항생제가 BBB 등을 잘 통과하는지 여부
+√ 19pまCNS (수막염) infection : 뇌척수액에 잘 침투하는 3세대 cephalosporin를 써야 한다.
+(cefotaxime, ceftriaxone, ceftazidime, ampicillin, penicillin,
+chloramphenicol 우선 고려)
+√ 고용량을 사용, 수막염 시 CSF > 10-30 x MIC (혈액농도 기준으로 10~30배) 21,22Pま
+→ CSF는 WBC가 거의 존재하지 않을 뿐만 아니라, CSF를 둘러싸고 있는 BBB로 인해 약물의
+침투가 어렵기 때문에 뇌수막염 같은 CSF 내의 감염을 치료하려면 혈액 내의 약물 농도가
+MIC의 10배 이상 유지되도록 한다.
+저의 이번학기 마지막 검안입니다!
+Minimal Inhibitory Concentration (MIC) = 0.5 (균은 억제됐지만 plate에 발라보면 살아 있음)
+Minimum Bactericidal Concentration (MBC) = 2 (균이 완전히 죽음)
+→ MIC가 높을수록 내성이 있으므로=MIC 낮을수록 항생제가 잘 듣는다 20ま21,22,23,25,26Pま
+CNS infection일 경우 항생제를 10-30배 이상으로 유지해주면 치료에 좋다.
+√ 21,23PまStreptococcus pneumoniae에 의한 pneumonia or bacteremia시 penicillin에 대한 MIC가 내성 범주에 속하더라도 사용 가능하다. (Streptococcus pneumoniae = Pneumococci) 그러나 CNS infection이면 치료가 어렵다 ; 농도를 높여야 한다
+→ Pneumococcal pneumonia or bacteremia의 치료를 위해 페니실린 등의 항생제를 사용 시 감수성 검사 상으로 MIC가 대부분 2-4㎍/㎖ 정도이다. 그래서 실제 치료 시, 항생제 용량을 High dose 쓰면 치료될 수 있다 (체내 항생제가 MIC 이상으로 유지될 수 있음)
+→ MIC, MBC는 보통 혈액 농도 기준!
+(Macrolide에 내성인 균의 MIC가 대개 128-256㎍/㎖ 정도로 매우 높아서 도달하기가 어렵기 때문에 아무리 농도 높게 투여해도 잘 치료되지 않는다. 우리가 폐렴을 치료할 때 macrolide를 함께 combination하여 사용하는 경우가 있는데, 이 때 macrolide를 사용하는 이유는 Sterptococcus pneumoniae를 잡겠다고 쓰는 게 아니라 atypical organism (Legionella, mycoplasma, chlamydia 등)을 커버하기 위해 사용하는 것이다.)
+그러나 pneumococcal meningitis일 때는(CNS 감염 시) 페니실린의 감수성 검사 결과가 susceptible하지 않으면 치료가 안 됨
+(이 경우 대부분 페니실린은 혈액에서는 농도 유지를 하였더라도, CSF내에서의 농도가
+상대적으로 낮고, CSF에는 complement, Ig도 없기 때문에 치료가 되지 않는 경우 多
+3세대 세팔로스포린을 필요에 따라 vancomycin과 병용투여 한다고 합니다)
+→ I+R 값 : 내성 비율 , 위 그래프에서 penicillin의 경우 거의 30%, erythromycin의 경우
+90% 정도로 내성이 있는 것을 알 수 있다!
+→ MIC50의 값을 보면 penicillin이나 ceftriaxone의 경우 0.12, 0.5로 극복 가능한 수준 =>
+농도만 잘 투여하면 DOC로 사용된다. erythromycin의 경우 MIC50이 256 이상 =>
+아무리 높게 줘도 무리이다.
+(2) 조직에서 감염 부위로
+가. 농양 : 농양 중심부에는 항균제가 제대로 침투하지 못한다
+나. 카테터 : biofilm 주위에 막을 침으로써 자신을 보호 (biofilm에 효과적인? Rifampin)
+다. 돌 (요로 결석, 담석)
+→ 작아도 제거해주어야 함 작은것도 세균에게는 큰 장소.
+제거하지 않으면 계속해서 세균의 서식지가 되어 재발
+26검) Incision & drainage를 적절하게 해 줘야한다
+(3) 조직에서 세포로 : 세포질로 잘 투과하는 항균제가 필요
+a. 세포내 기생 미생물의 경우 : Virus, Rickettsia, Chlamydia, Mycoplasma
+세포내 기생세균 : Legionella, Mycobacteria, Salmonella 등
+b. 세포질의 항균제 농도가 세포 외액 보다 더 높은 항균제
+: Quinolone, Macrolide, Tetracycline, Rifampin, Chloramphenico
+26검) Virus 제외 전부 언급하셨습니다
+3) 배설
+(1) 신장으로 배설되는 항균제 (ex : 3세대 세팔로스포린, bactrim)
+→ 신장으로 배설되는 항균제의 경우 혈중 농도보다 소변의 항생제 농도가 수십 배에서
+수백 배 농축된다. 19Pま(요로감염증의 치료성패는 소변의 항균제 농도가 좌우한다)
+→ 다시 말해서, ampicillin 내성 대장균에 의한 방광염 시 대장균이 ampicillin에 대한
+내성이 있다하더라도 방광에 위치하기 때문에 ampicillin으로 치료 가능하다.
+(균혈증 시는 혈중 항균제의 농도가 더 중요)
+√ Ampicillin의 혈중 농도 4mg/L & E. coli에 대한 MIC가 16mg/L 일 때
+: Urinary tract infection (ex. cystitis)을 Ampicillin으로 치료 가능
+→ MIC가 높아서 혈액에 있는 균은 치료가 어렵지만 urinary tract(kidney, ureter, bladder)에서 고농도로 농축 (많게는 100배까지)되기 때문에 이 경우 저항성일 때도 치료될 수도 있다. (반은 치료가 되고 반은 치료가 안 된다. 즉 50%의 확률) 감수성 검사에서 내성인 약물이라 하더라도 신장으로 배설된다면 사용해 볼 수 있다.
+하지만 bacteremia 일 때는 치료 불가
+(2) 위장관으로 배설되는 항균제
+→ 위장관 감염증을 일으키는 세균들 중 non-invasive 형
+(Vibrio cholerae, Non-typhoidal Salmonella, Clostridium difficile)은 위장관내 농도가 치료의
+성패를 좌우)
+√ C. difficile associated colitis 치료 약제? 21ま18,19,21ま(윤p)21,22Pま26Pま
+→ 환자의 상태에 따라서 mild → metronidazole
+severe → vancomycin
+→ Vancomycin은 IV로 투여하면 GI tract으로 분비가 안 되기 때문에 소용없다.
+CDAD를 치료하기 위해서는 oral로 vancomycin을 투여한다. (농도 높게 유지됨)
+(Vancomycin의 bioavailability는 0)
+cf) MRSA spondylitis 환자에서 vancomycin (IV) 쓰다가 퇴원할 때 oral로 처방
+⇒ 잘못된 치료-spine으로 항생제 전혀 가지 않음
+위 두 경우를 구분! 치료 목적이 다르다.
+Metronidazole은 일반적으로 oral로 투여하나, IV로 투여해도 enterocyte로 분비가 되기
+때문에 환자가 ileus가 있거나 vomiting이 있는 경우에는 metronidazole을 IV로 투여
+가능하다.
+- vancomycin : 흡수가 안 되어 장내에서 농도 잘 유지되어 증상이 severe한 경우에 사용
+- metronidazole : 농도유지가 잘 안되어 증상이 mild한 경우에 사용(상대적으로 재발률↑)
+(3) 간담도계의 감염증 치료시 담도로 배설되어 담즙내의 농도가 높은 항균제를 사용하는 것이 유리
+√ biliary sepsis : biliary tract 으로 잘 분비되는 항생제가 유리
+(ceftriaxone - 50% biliary, 50% kidney)
+√ Salmonellosis : 1세대, 2세대 cephalosporin은 세포 내 잘 penetration 안 된다
+Ampicillin이나 3세대 cephalosporin 사용 (cefotaxime, ceftriaxone)
+→ 장티푸스 보균자(chronic carrier)의 치료
+: 균이 gall bladder에 있음. GB로 잘 나오는 약 투여
+Quinolone(Ciprofloxacin)은 biliary excretion이 10배 이상 distribution되는 약이므로 적절
+(4) Respiratory tract : bronchial tree로 잘 분비되어야
+→ Aminoglycoside - bronchial tree로 분비 잘 안되므로 pneumonia 치료 시 단독 사용 못함.
+(Combination은 가능)
+* 항균요법의 효과 판정 : 열의 변화는 매우 예민하고 믿을만한 지표이다. 3~5일 지나도 열이
+떨어지지 않는 경우에는 진단이나 항균제 선택을 잘못한 경우 이외에
+도 Superinfection, Drug fever, 재발, 합병증 등이 원인
+26검) 열이 잘 떨어지는지 확인하는게 중요
+4. Pharmacodynamics (약력학) 12,18,19,20ま25ま26Pま
+: 약물의 농도와 효과의 상관관계 규명
+1) 살균력 20ま22Pま
+(1) 농도 의존형(concentration dependent) 항생제 21ま19Pま25,26Pま
+→ 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제
+ex) Aminoglycoside (Gentamicin 등), Quinolone 21ま
+* 하루에 3번 투여하는 것보다 한번에 3번 합친 용량 투여하는 것이 효과가 더 좋다.
+(단, 부작용 때문에 나눠서 투여하기도 함)
+<Concentration dependent antibiotics>
+Cmax 가 중요 ; 얼마나 높게 올라가는지
+Cmax/MIC ratio, AUC/MIC ratio가 높게 유지되고 PAE 있을 때 효과가 좋다.
+* PAE (Post-antibiotic effect) 25ま26Pま: 세균이 항균제에 노출된 다음 항균제를 제거하여도 한동안 증식하지 못하는 효과, MIC 이상 유지되지 않았음에도 항균효과가 지속
+(2) 시간 의존형(time dependent) 항생제 19,20,21,25,26Pま22ま25ま26Pま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pneumoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 parameter
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+- Time above MIC : MIC보다 높게 농도가 유지된 기간 26Pま
+· 전체 기간을 100%로 설정했을 때, 시간의존형 A와 B를 비교하면 Time above MIC가 A(60%)가 B(40%)보다 더 크다. (40%가 이상적인 기준)
+→ A drug가 B drug보다 효과가 좋음.
+농도가 더 높게 올라가기 때문이 아니고, 오래 지속 되기 때문.
+· Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+26pf) pneumonia 치료에서 penicillin과 ceftriaxone 이런 약재를 적절히 쓰면 T>-MIC를 높게 유지할 수 있다.
+· 즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다
+continuous infusion(ex. 하루에 3번 쓰는 cefa를 1000cc saline에 3ample을 mix, 24시간 이상 계속 들어가게 투여) 혹은 prolonged infusion (ex. 하루에 3번 쓰는 cefa를 1회 투여시마다 100cc정도의 saline에 희석되게 섞어서 3-4 간 동안 천천히 투여)해서 여러번 나누는 게 더 좋다.
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect 26Pま
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+Ⅲ. 항균제의 사용 20,19,18ま
+1. β-lactam 계 항균제 25Pま
+- Time dependent : 얼마나 오랫동안 MIC보다 높은 농도를 유지하느냐에 따라 좌우
+- Therapeutic index가 넓음
+- 약물이 잘 침투하지 못하는 조직의 감염증, 조직관류가 잘 안되는 패혈성 쇼크를 치료하는 경우 제외하면 cephalosporin계 항균제는 필요 이상의 양을 투여하더라도 이점이 없음.
+→ 차라리 continuous infusion 하여 MIC 이상으로 길게 유지시키는게 좋음
+2. 아미노글리코사이드계 항균제
+- 부작용 : 신독성, 귀에 독성 (회복되는 일이 드물며, 단 한 번의 주사로도 발생)
+- 혈중농도 측정 필요 (TDM;therapeutic drug monitoring - 치료약물농도감시)
+- 아미노글리코사이드를 감염증의 치료 첫 2-3일 동안만 쓰고 끊는 것이 바람직
+- (토브라마이신, 젠타아이신, 아미카신)
+지역사회 획득감염증에는 토브라마이신 대신 젠타마이신을 선택한다.
+- PD 측면에선 AG 1일 1회 요법이 효과적 ← ① Concentration dependent(농도 의존형 항생제)
+② PAE(Post-antibiotic effect)↑
+③ 신독성↓
+④ 내성발현↓ 하지만...
+* Quinolone과 Aminoglycoside 병용요법
+- 농도가 높을수록 살균력이 증가되는 농도 의존형 // PAE도 높다
+- 간헐 주사 요법에 의하여 단번에 고용량을 주는 것이 효과적
+- 그러나 임상에선 β-lactam 과 AG를 병용하여 여러번에 나눠 투여하는 경우도 있음
+ex) UTI
+- PD 측면에선 AG 1일 1회 요법이 효과적 하지만...
+- 임상에선 synergy 효과를 위해 β-lactam계 항생제와 AG를 combination하여 여러 번
+나눠 투여하기도 함
+- 신독성은 아니지만 약물의 부작용이 나타나는 경우 나눠서 투여하기도 함
+Ⅰ. 바이러스 감염증 (일본뇌염, 공수병)
+1. Japanese B encephalitis
+1) 원인
+(1) Arbovirus (arthropod-borne virus) B 군의 JBE virus
+(2) Vector (매개 충) : 빨간 집모기 (Culex tritaeniorhynchus)
+(모기가 앉았을 때 꼬리가 지면과 수평이고(↔ 일반 모기는 꼬리를 쳐들고 앉음) 입에 노란 띠가 보이는 특징)
+(3) 감염자의 95%는 subclinical infection (무증상) (5%만이 증상을 나타냄)
+(4) 뇌염발생시 후유증의 빈도가 높다 (일부는 뇌염을 발생시킴)
+2) 전파 양상
+- natural reservoir : 철새
+- virus가 가축(돼지, 닭 : 중간 숙주)의 체내에서 번식 (특히 돼지)
+- virus가 중간 숙주에서 번식이 활발하여 중간 숙주 내에서는 virus의 농도가 상당히 높음
+➔ 이를 흡혈한 Culex tritaeniorhynchus가 사람을 물어서 발생 (8-9월에 많이 발생)
+3) 잠복기 : 1-2주
+※ 모기 비교 26Pま
+Anopheles, Culex, Aedes의 차이
+Anopheles(얼룩날개모기) - 45도 위로 기울어진 자세
+Culex(집모기) - 완전 수평 자세(주요 일본뇌염 매개)
+Aedes(숲모기) - 뚜렷한 검은/ 흰 줄무늬 다리
+(뎅기/지카/치쿤구냐 매개)
+Anopheles
+Culex
+Aedes
+앉는 자세
+45도
+수평
+수평
+외형 포인트
+긴 Palp
+특별한 무늬 없음
+흰 줄무늬 다리
+주요 질환
+말라리아
+일본뇌염, 웨스트나일
+뎅기, 지카, 치쿤구냐
+활동 시간
+야간
+야간
+주간
+※ 일본뇌염에 걸린 사람은 격리할까? 26Pま
+일본뇌염의 첫 번째 숙주는 대부분 철새, 중간숙주로 돼지, 닭 등의 가축이 해당한다. 이때 질병 전파의 주된 원인은 중간 숙주로 높은 바이러스 역가를 가지고 있고, 이 상태에서 모기가 물면 모기에게 바이러스가 이동해 다른 개체를 흡혈했을 경우 전염이 가능하다.
+그러나 사람은 중간 숙주와 다르게 내부에 virus 농도가 낮아 초기에만 viremia를 일으키고 전염력을 상실한다. 바이러스 배양을 해봐도 검출되지 않으며, 이는 모기가 감염된 사람을 문 후 다른 사람을 물어도 전염되지 않음을 의미한다. 감염된 사람을 격리할 필요가 없다. PCR도 항상 음성
+4) 임상 양상
+Sx. triad : Fever, Convulsion, Paralysis of face & extremities
+(1) 급성으로 진행
+: fever, headache, vomiting, dizziness, 무욕상태, 흥분 상태
+➔ 의식장애, 사지마비, 경련(10-24%에서 대발작), 혼수
+➔ 사망
+(2) 임상 경과는 대개 1주 이내에 결정
+: 경과가 좋으면 1주 전후해서 회복이 시작된다.
+급성기가 지난 후 신경 장애의 증상이 지속되어 연축성 마비, 소모, 중추신경계 이상(혼수) 등의 증상
+회복기에는 허약, 기면, tremor, incoordination 등이 오래 지속
+5) Lab – CSF finding 22,25,26Pま
+(1) Color : clear or 약간 cloudy (WBC 증가)
+(2) 압력 : 정상 혹은 약간 상승
+(3) Cell : 100-1000개 (대개 lymphocyte dominant) (정상 세포수는 <5개)
+(4) Protein : 약간 상승
+(5) Glucose : 정상 (Bacteria일때는 Glucose가 떨어짐)
+* (3) + (4) + (5) > Viral encephalitis infection의 특징
+※ 참고그림 [18학습부 : Lab finding으로 알아보는 감염원 유추방법]
+※ 참고 [ Normal CSF value / other infection CSF value in adults ]
+정상 수치도 참고하시면 좋을 것 같아 첨부합니다.
+26검) 강의안에 없는 사진입니다
+6) 진단
+(1) 임상 진단
+유행지역, 계절(8-9월), 나이(50대, 60대가 M/C), 고열 및 의식장애등 임상소견 + CSF tapping 소견으로 추정
+(2) 확진 23Pま
+① virus isolation : CSF (1/3), blood는 uncommon (사실상 어려움)
+26pf) CSF에선 PCR 양성 나오는 경우들도 있다
+② serologic test 25Pま : 많이 이용 - 급성기와 회복기에 항체가의 4배 이상 증가로 진단 (항체가 올라가는지를 확인)
+① 1 wk ┌ HI(Hemagglutination inhibition) test : 가장 빨리 나타나고 sensitive함
+└ Neutralization test
+② 2 wks : Complement fixation test
++ 추가로 CSF Tapping에서 항체 검사를 해서 IgM 항체가 나오는지, 항체 역가가 올라가는지 확인도 함 25ま
+※ 항체 역가가 올라갔다는 말을 할 때 왜 2배가 아니라 4배로 할까?
+: 실험적으로 경험하면 알 수 있음. 항체가를 측정할 때 2 fold dilution을 진행한다. 2배, 4배, 8배, 16배로 혈액에 saline을 동량씩 섞어주는 희석을 실시한다.
+IFA와 같이 현미경으로 관찰하게 되면, 측정자의 숙련도에 따라서 차이가 꽤 난다. 똑같은 검체라 하더라도 어떤 사람은 항체 역가를 1:4로 읽기도 하고, 1:8에서 읽기도 한다. 이러한 차이를 감안하여, “분명하게 항체역가가 올라갔다”고 하려면 그래도 4배는 되어야 차이가 있다고 하는 것이다. IgG, IgM 어느 항체든지 4배 이상 올라가면 진단한다.
+-진단에 있어 CT finding이 도움이 됨
+a의 네모 부분 thalamus 양측에 fogging, low(hypo) density 23ま25ま 한 소견이 초기에 나타남.
+-> 이러한 소견이 보이면 일본뇌염 의심! (일본뇌염의 전형적 침범부위)
+10일 후의 b, 3달 후의 c에서는 해당 소견이 없어짐 (“fogging effect”라고 부른다.)
+7) 예후
+(1) 사망률 : 24-92% (상당히 높은 편)
+(2) 후유증 : 5-70% : 정신 황폐, 불안, 이상운동, 언어장애, 성격장애
+(3) 예후가 나쁜 경우
+① CSF에서 virus or interferon이 존재 시
+② Serum 및 CSF의 Ig G, IgM이 낮을 때
+③ 입원당시 감각이상이 있을 때
+8) 치료 : supportive Tx (특별한 치료 없음. 보조적인 치료 뿐)
+(1) Brain edema tx
+(2) convulsion Tx : phenobarbital, valium
+(3) fever control
+(4) airway 유지
+(5) fluid-electrolyte 유지
+9) 예방
+⇢ 물리지 않는 게 중요하다. 일몰 후부터 일출 전까지 모기들이 활동 많아지므로 (주의, 특히 새벽에 많음)
+이 시기에 외출 삼가
+⇢ 사람 피부에 DEET(Diethyl toluamide) 바르기 (작용시간은 4시간 정도 : 시간 지나면 또 발라야 함)
+⇢ 모기매트 켜고, 모기장이나 의류에 기피제(Permethrin) 뿌리기
+⇢ 아프리카 등 외국에 갈 때는 모기장(Net)을 준비한다.
+(1) 모기에 물리지 않도록 주의, 모기 유충 번식 방지
+(2) 예방접종
+① 원칙은 3세 이상에서 하고, 유행지역에서는 6개월 이상에서도 한다.
+② 나이에 따라 0.5ml(3세 이하) - 1ml(3세 이상)를 SC
+③ 1-2주 간격으로 2회 접종하고 다음해에 추가 접종 : 3번이 초기 면역 이후 2년마다 1회씩 접종
+④ 환자가 발생하기 1달전(6월말)까지 적어도 첫 회 접종을 해야 한다.
+10) 증례 22,23ま
+Name: 강ㅇㅇ
+Age/Sex: 52/M
+Chief Complaint: Drowsy & confused mentation
+(O: 알수없음)
+이웃에 의해 의식 저하된 상태로 발견되어 응급실 내원
+검사
+결과
+Unit
+Max
+min
+AST
+405.1▲
+U/L
+40
+5
+ALT
+102.4▲
+U/L
+40
+5
+CK
+23564 ▲
+U/L
+215
+55
+CK-MB
+133.100▲
+ng/mL
+6.22
+0
+Troponin-T
+0.026▲
+ng/mL
+0.014
+0
+Total bilirubin
+2.54▲
+mg/dL
+1.2
+0.2
+Myoglobin
+3000▲
+ng/mL
+72
+28
+BUN
+58.1▲
+U/L
+20
+8.0
+Creatinine
+3.29▲
+U/L
+1.3
+0.5
+CSF tapping
+검사
+결과
+Unit
+Max
+min
+ICP
+100
+mmH₂O
+180
+50
+Color
+Colorless
+WBC
+21 (mono 67%)
+/㎣
+5
+0
+Ptn
+56.7
+mg/dL
+Glc
+94
+mg/dL
+23ま
+① Lab test 검사 항목이 대부분 증가해 있는 것으로 보아 multi organ failure 형태
+② CSF tapping 해보니 뇌압은 비교적 정상, wbc 증가(정상 5 이하), mono(lympho) dominant, 단백질 약간 올라감 (45까지 정상), glucose 정상.
+③ mental status의 변화가 거의 semicoma까지 온 환자였기 때문에, encephalitis를 의심
+④ MRI 상에서 thalamic region에 Bilateral, high signal(T1 weighted signal)
+-> CT 상에서는 low density를 보였음.
+∴ 이러한 소견이 있으면 반드시 일본뇌염을 의심하여 검사해야 함. 25ま
+26검) 일본뇌염의 확진을 위한 검사는 뇌척수액 내의 (JEV 특이 IgM )항체가 4배 이상 증가되는 것으로 진단
+Ⅳ 기출문제
+2025 기출
+67
+35세 남자 환자가 6일 전부터 발생한 39도의 고열과 두통을 주소로 내원하였다. 혈액배양검사에서 S. Typhi가 동정되었다. 동정된 균의 항생제 감수성 결과는 다음과 같다. 다음 중 가장 적절한 항생제는?
+Cefazolin: S, Ciprofloxacin: R, Gentamicin: S, Ceftriaxone: S, Cefuraxime: S
+① ciprofloxacin
+② cefazolin
+③ gentamicin
+④ ceftriaxone
+⑤ cefuraxime
+Salmonella Typhi는 monocyte 내에 주로 존재하므로 세포 내로 잘 들어갈 수 있는 항생제를 선택해야합니다. 따라서 3,4세대 cephalosporin 또는 quinolone, macrolide, chloramphenicol, rifampin 정도를 사용해 볼 수 있습니다. cefazoliin/cefuraxime은 1세대 cephalosporin이며, ceftriaxone은 3세대 약물입니다.
+(2) 세포내 감염
+세포내 감염 병원체 : Legionella, Listeria(Gram(+) rod), Brucella, Salmonella, Mycobacteria
+예) 외국여행 다녀온 환자, HR 80, T 39℃로 relative bradycardia
+→ 장티푸스 환자에서 분리된 Salmonella Typhi 균으로 감수성 검사 결과는 다음과 같음. cefazolin, Cefotaxime, Cefuroxime, Ciprofloxacin, Gentamicin에 감수성
+√ 어떤 항생제가 적절할까? 20ま
+→Salmonella typhi는 monocyte 내에 주로 존재하므로 감수성인 항생제 중에서
+intracellular로 잘 들어가는 항생제를 사용해야함
+→ 3, 4세대 cephalosporin(cefotaxime), quinolone, macrolide, chloramphenicol, rifampin
+(1, 2세대 cephalosporin, aminoglycoside는 세포내로 들어가지 않음 )
+*in vitro에서는 항생제 올려놓으면 직접적인 영향(=직접 항생제와 접촉하는 경우)을 받기 때문에 감수성이 있는 것으로 나온다. 그러나 in vivo에서 S. typhi는 monocyte 안에 감염되기 때문에 항생제들이 효과가 없을 수 있다. 따라서 세포내로 잘 들어가는 항생제를 사용해야 한다.
+30. 30세 남자 환자가 내원 1주일 전부터 시작된 고열과 두통을 주소로 내원하였다. 혈액배양 검사상 S. typhi가 자란다고 보고 받았다. 감수성 검사 결과는 cefazolin 감수성, cefuroxime 감수성, ceftriaxone 감수성, gentamicin 감수성이었다. 다음중 항균제 선택이 적절치 못한 것은?
+가. cefazolin
+나. cefuroxime
+다. gentamicin
+라. ceftriaxone
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+정답 ①
+해설: 이 문제에서는 S. typhi가 intracellular 감염 병원체임을 알아 내는게 핵심 포인트!
+ⓐ 원인 병원체의 확인
+※ 세포내(intracellular) 감염 병원체 : Legionella, Listeria, Brucella, Salmonella, Mycobacteria
+ⓑ 항생제의 특성/분류 이해
+cefazolin
+1st cephalosporin
+cefuroxime
+2nd cephalosporin
+gentamicin
+aminoglycoside
+ceftriaxone
+3rd cephalosporin
+ⓒ 적용
+세포내로 잘 들어가는
+잘 들어가지 않는
+3rd cephalosporin,
+quinolone, macrolide,
+chloramphenicol, rifampin
+1st & 2nd cephalosporin,
+aminoglycoside
+∴ 적절치 못한 항생제는 라.를 제외한 가.나.다.
+68
+다음 중 cefotaxime 항생제 투여에 있어서 중요한 parameter는?
+① T>MIC
+② Cmax
+③ MIC
+④ AUC/MIC
+⑤ Cmax/MIC
+cefotaxime은 beta-lactam계열 항생제로, MIC보다 높은 농도로 노출된 기간이 얼마나 되는지에 따라 효과가 결정됩니다.
+4. Pharmacodynamics (약력학) 12,18,19,20ま25Pま
+: 약물의 농도와 효과의 상관관계 규명
+1) 살균력 20ま22Pま
+(1) 농도 의존형(concentration dependent) 항생제 21ま19Pま25Pま
+→ 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제
+ex) Aminoglycoside (Gentamicin 등), Quinolone 21ま
+* 하루에 3번 투여하는 것보다 한번에 3번 합친 용량 투여하는 것이 효과가 더 좋다.
+(단, 부작용 때문에 나눠서 투여하기도 함)
+<Concentration dependent antibiotics>
+Cmax 가 중요 ; 얼마나 높게 올라가는지
+Cmax/MIC ratio, AUC/MIC ratio가 높게 유지되고 PAE 있을 때 효과가 좋다.
+* PAE (Post-antibiotic effect): 세균이 항균제에 노출된 다음 항균제를 제거하여도 한동안 증식하지 못하는 효과, MIC 이상 유지되지 않았음에도 항균효과가 지속
+(2) 시간 의존형(time dependent) 항생제 19,20,21,25Pま22ま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pnemoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 parameter
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+- Time above MIC : MIC보다 높게 농도가 유지된 기간 25Pま
+· 전체 기간을 100%로 설정했을 때, 시간의존형 A와 B를 비교하면 Time above MIC가 A(60%)가 B(40%)보다 더 크다. (40%가 이상적인 기준)
+→ A drug가 B drug보다 효과가 좋음.
+농도가 더 높게 올라가기 때문이 아니고, 오래 지속 되기 때문.
+· Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+· 즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다
+continuous infusion(ex. 하루에 3번 쓰는 cefa를 1000cc saline에 3ample을 mix, 24시간 이상 계속 들어가게 투여) 혹은 prolonged infusion (ex. 하루에 3번 쓰는 cefa를 1회 투여시마다 100cc정도의 saline에 희석되게 섞어서 2 ~3시간 동안 천천히 투여)해서 여러번 나누는 게 더 좋다.
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+<20 기출>
+85
+다음은 항균제에 대한 설명이다. 다음 중 옳지 않은 것은?
+① 아미노글리코사이드는 농도의존형 항생제이다.
+② penicillin에 내성은 베타락탐 분해효소 때문이다.
+③ beta lactam 항균제는 therapeutic index가 넓다.
+④ 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+⑤ 세팔로스포린 항생제는 시간의존형 항생제이다.
+<19 기출>
+25
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 : ㄱ,ㄴ,ㄷ
+<18 기출>
+32
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 :ㄱㄴㄷ
+[2012년 객관식]
+48. 다음은 항균제에 대한 설명이다. 다음 중 옳은 것을 모두 고르시오.
+가. 아미노글리코사이드는 농도 의존형 항생제이다.
+나. penicillin에 내성은 베타락탐 분해효소 때문이다.
+다. beta lactam 항균제는 therapeutic index가 넓다.
+라. 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+➀ 가, 나, 다 ➁ 가, 다
+➂ 나, 라 ➃ 라
+➄ 가, 나, 다, 라
+정답: ①
+[2013년 주관식]
+16. 농도 의존형 항생제를 두 가지 쓰시오.
+답: Aminoglycoside, Quinolone
+69
+다음 중 postantibiotic effect이 좋은 항생제는?
+① gentamicin
+② cefazolin
+③ erythromycin
+④ vancomycin
+⑤ nitrofurantoin
+지속효과(post-antibiotic effect)가 좋은 항생제는 Aminoglycoside계열 항생제로, 적은 용량 투여로도 세균 증식을 억제하는 효과를 보이게 됩니다. Aminoglycoside 계열 항생제에는 Gentamycin, Amikacin, Tobramycin, Streptomycin, Neomycin이 있습니다.
+4. Pharmacodynamics (약력학) 12,18,19,20ま25Pま
+: 약물의 농도와 효과의 상관관계 규명
+1) 살균력 20ま22Pま
+(1) 농도 의존형(concentration dependent) 항생제 21ま19Pま25Pま
+→ 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제
+ex) Aminoglycoside (Gentamicin 등), Quinolone 21ま
+* 하루에 3번 투여하는 것보다 한번에 3번 합친 용량 투여하는 것이 효과가 더 좋다.
+(단, 부작용 때문에 나눠서 투여하기도 함)
+<Concentration dependent antibiotics>
+Cmax 가 중요 ; 얼마나 높게 올라가는지
+Cmax/MIC ratio, AUC/MIC ratio가 높게 유지되고 PAE 있을 때 효과가 좋다.
+* PAE (Post-antibiotic effect): 세균이 항균제에 노출된 다음 항균제를 제거하여도 한동안 증식하지 못하는 효과, MIC 이상 유지되지 않았음에도 항균효과가 지속
+(2) 시간 의존형(time dependent) 항생제 19,20,21,25Pま22ま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pnemoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 parameter
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+- Time above MIC : MIC보다 높게 농도가 유지된 기간 25Pま
+· 전체 기간을 100%로 설정했을 때, 시간의존형 A와 B를 비교하면 Time above MIC가 A(60%)가 B(40%)보다 더 크다. (40%가 이상적인 기준)
+→ A drug가 B drug보다 효과가 좋음.
+농도가 더 높게 올라가기 때문이 아니고, 오래 지속 되기 때문.
+· Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+· 즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다
+continuous infusion(ex. 하루에 3번 쓰는 cefa를 1000cc saline에 3ample을 mix, 24시간 이상 계속 들어가게 투여) 혹은 prolonged infusion (ex. 하루에 3번 쓰는 cefa를 1회 투여시마다 100cc정도의 saline에 희석되게 섞어서 2 ~3시간 동안 천천히 투여)해서 여러번 나누는 게 더 좋다.
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+지속효과 관련문제는 처음출제되었습니다.
+일본뇌염바이러스는 양측 시상을 침범하고 단순포진뇌염(HSV encephalatis)은 주로 측두엽을 침범한다는 것만 잘 암기하시면 쉽게 풀 수 있던 문제였습니다.
+일본뇌염의 확진을 위해 가장 민감하고 표준이 되는 비침습적 검사는 뇌척수액 내의 JEV 특이 IgM 항체가 4배 이상 증가되는 것으로 진단한다는 것까지 챙겨가 주시면 좋을 것 같습니다.
+6) 진단
+(1) 임상 진단
+유행지역, 계절(8-9월), 나이(50대가 M/C), 고열 및 의식장애등 임상소견 + CSF tapping 소견으로 추정
+(2) 확진 23Pま
+① virus isolation : CSF (1/3), blood는 uncommon (사실상 어려움)
+② serologic test 25Pま : 많이 이용 - 급성기와 회복기에 항체가의 4배 이상 증가로 진단 (항체가 올라가는지를 확인)
+① 1 wk ┌ HI(Hemagglutination inhibition) test : 가장 빨리 나타나고 sensitive함
+└ Neutralization test
+② 2 wks : Complement fixation test
++ 추가로 CSF Tapping에서 항체 검사를 해서 IgM 항체가 나오는지, 항체 역가가 올라가는지 확인도 함
+※ 항체 역가가 올라갔다는 말을 할 때 왜 2배가 아니라 4배로 할까?
+: 실험적으로 경험하면 알 수 있음. 항체가를 측정할 때 2 fold dilution을 진행한다. 2배, 4배, 8배, 16배로 혈액에 saline을 동량씩 섞어주는 희석을 실시한다.
+IFA와 같이 현미경으로 관찰하게 되면, 측정자의 숙련도에 따라서 차이가 꽤 난다. 똑같은 검체라 하더라도 어떤 사람은 항체 역가를 1:4로 읽기도 하고, 1:8에서 읽기도 한다. 이러한 차이를 감안하여, “분명하게 항체역가가 올라갔다”고 하려면 그래도 4배는 되어야 차이가 있다고 하는 것이다. IgG, IgM 어느 항체든지 4배 이상 올라가면 진단한다.
+-진단에 있어 CT finding이 도움이 됨
+a의 네모 부분 thalamus 쪽에 fogging, low(hypo) density 23ま 한 소견이 초기에 나타남.
+-> 이러한 소견이 보이면 일본뇌염 의심!
+10일 후의 b, 3달 후의 c에서는 해당 소견이 없어짐 (“fogging effect”라고 부른다.)
+<2023, 2022 기출>
+tetracycline은 bone, teeth 착색시켜서 8세
+미만 소아에서 금기입니다.
+2. 연령 21Pま
+1) 노인
+1) 면역기능 저하로 감염이 잘 발생할 뿐만 아니라
+2) 신장 기능도 감소되어 있는 경우가 많아서 항생제 부작용이 위험하며, ex) NSAIDS
+3) 기저질환 치료위해 기본적으로 두세 가지씩 약을 복용하고 있는 경우가 많아서
+4) drug interaction, side effect도 고려해야 함
+(1) 혈청 Creatinine의 의미 20,21,22,23,25Pま (수치보단 박스 내용)
+Creatinine clearance
+25세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 90ml/min
+85세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 40ml/min
+25세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 100ml/min
+85세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 50ml/min
+Creatinine : 근육에서 일정량 생성된 후 사구체에서 여과(filtration) 되고 세뇨관에서 재흡수(reabsorption)가 안 되므로 Creatinine 수치는 GFR을 대변한다고 할 수 있다. 젊은 사람에 비해서 노인은 근육 mass↓ ⇨ 크레아티닌 생성↓ 따라서 하루에 일정하게 생성되는 Cr의 양이 25세 여성보다 적음에도 불구하고 양이 같다는 건 혈청 Creatinine이 소변으로 배출이 잘 안되고 있다는 걸 유추할 수 있고, 이는 노인의 renal function (=GFR)이 떨어져 있다는
+것을 알 수 있다.
+pf) 노인의 GFR이 약 2배 이상 낮을 수 있다. 19,20,21,22,23,25Pま
+25) Cr = 근육 활동 후 생성된 노폐물, 영양소와 다르게 필요 없어 재흡수 과정x
+크레아틴 정상치 1.2이하로 언급. 특히 노인은 관절염 등 만성통증으로 인해 NSAID등의 여러 약을 복용하는 경우가 많아 신기능이 저하되어 있을 가능성 높음. 정상치에 가까워도 주의깊게 관찰필요.
+→ 즉 다시 말해서, 성인 혈청 Creatinine 1.4 mg/dL 까지는 대체로 정상이지만 노인은 근육량이
+적어 유리되는 Creatinine도 적기에 노인환자의 경우 혈청 creatinine이 1.4mg/dL 인 경우 신장에 이상이 있는 것이다. 이를 정상으로 판단해 약물 용량 그대로 투여하면 side effect가 발생할 수
+있다. 따라서 몸무게와 나이를 고려해야한다!
+(2) 흔한 부작용 * 노인들에게 흔함
+이독성, 신독성 : Aminoglycoside, Vancomycin (신장 기능 떨어진 환자나 노인의 경우 투여 주의)
+항생제 관련 장염 : Clindamycin, Lincomycin, beta lactam
+중추신경계 독성 : 간질 발작 등 (Penicillin, Quinolone, Imipenem) 요런것들도 있고요~
+Na+ 저류 : Fosfomycin, Carbenicillin
+⇒ drug interaction 고려, 독성이 나타나는지 잘 평가해야 함
+2) 소아
+Quinolone (ciprofloxacin, ofloxacin) : (어린 아이에서) 연골손상 가능 (동물실험 결과) 23ま
+성인에서 관절 통증 호소하는 경우도 있음
+Tetracycline : bone, teeth 착색 (8세 미만 소아에서 금기)
+→ 뼈나 이에 친화력이 크다.
+Doxycycline (Rickettsia의 DOC) : 부작용이 없는 편이어서 일주일 이내 짧게 사용 가능
+2023 기출
+Quinolone (Ciprofloxacin, Ofloxacin)은 소아에게 연골손상을 일으킬 수 있습니다.
+2. 연령 21Pま
+1) 노인
+1) 면역기능 저하로 감염이 잘 발생할 뿐만 아니라
+2) 신장 기능도 감소되어 있는 경우가 많아서 항생제 부작용이 위험하며,
+3) 기저질환 치료위해 기본적으로 두세 가지씩 약을 복용하고 있는 경우가 많아서
+4) drug interaction, side effect도 고려해야 함
+(1) 혈청 Creatinine의 의미 20,21,22,23Pま (수치보단 박스 내용)
+Creatinine clearance
+25세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 90ml/min
+85세 50kg 여자 혈청 Creatinine : 1.1 mg/dL 40ml/min
+25세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 100ml/min
+85세 70kg 남자 혈청 Creatinine : 1.1 mg/dL 50ml/min
+Creatinine : 근육에서 일정량 유리된 후 사구체에서 여과(filtration) 되고 세뇨관에서 재흡수(reabsorption)가 안 되므로 Creatinine 수치는 GFR을 대변한다고 할 수 있다. 젊은 사람에 비해서 노인은 근육량이 적기 때문에 Creatinine이 근육으로부터 덜 유리되며, 따라서 25세, 85세 여자 혈청 Creatinine 농도가 1.1 mg/dL 로 같아도 Creatinine clearance가 다르기 때문에, 노인에서의 혈청 Creatinine 수치가 1.1 mg/dL라는 것은 혈청 Creatinine이 소변으로 배출이 잘 안되고 있다고 유추할 수 있고, 궁극적으로는 renal function이 떨어져 있다는 것을 알 수 있다. 19,20,21,22,23Pま
+→ 즉 다시 말해서, 성인 혈청 Creatinine 1.4 mg/dL 까지는 대체로 정상이지만 노인은 근육량이 적어 유리되는 Creatinine도 적기에 노인환자의 경우 혈청 creatinine이 1.4mg/dL 인 경우 신장에 이상이 있는 것이다. 이를 정상으로 판단해 약물 용량 그대로 투여하면 side effect가 발생할 수 있다. 따라서 몸무게와 나이를 고려해야한다!
+(2) 흔한 부작용 * 노인들에게 흔함
+이독성, 신독성 : Aminoglycoside, Vancomycin (신장 기능 떨어진 환자나 노인의 경우 투여 주의)
+항생제 관련 장염 : Clindamycin, Lincomycin, beta lactam
+중추신경계 독성 : 간질 발작 등 (Penicillin, Quinolone, Imipenem)
+Na+ 저류 : Fosfomycin, Carbenicillin
+⇒ drug interaction 고려, 독성이 나타나는지 잘 평가해야 함
+2) 소아
+Quinolone (ciprofloxacin, ofloxacin) : (어린 아이에서) 연골손상 가능 (동물실험 결과)
+성인에서 관절 통증 호소하는 경우도 있음
+Tetracycline : bone, teeth 착색 (8세 미만 소아에서 금기)
+발육기 치아형성 부전
+Doxycycline (Rickettsia의 DOC) : 부작용이 없는 편이어서 짧게 사용 가능
+간으로 배설되어 신 기능 장애시 용량 조절이 필요 없는 항생제는 대표적으로 Ceftriaxone과 Nafciillin이 있습니다.
+3. 신 장애 23Pま 만성시/급성시 구분 할 줄 알아야 함!
+1) 신기능 장애 시 항생제 투여 22,23Pま
+→ 이 공식은 만성 신부전에 적용
+19,20,23Pま<만성 신부전 시> : 당뇨, 혈압 때문에 천천히 콩팥 기능이 안 좋아짐
+√ 혈청 creatinine 검사하고 이 공식에 대입해서 Ccr(Creatinine clearance) 구하고 이에 따라 약 용량을 결정 (혈청 creatinine 정상치 : 0.5~1.5 mg/dL, Ccr 정상치 : 85~135ml/min)
+ex) 만성 신부전 환자에게 Imipenem 적용 시
+➀ Ccr > 50 (거의 정상) : 500mg qid
+➁ Ccr 10~50 : 250mg qid
+➂ Ccr < 10 (신부전 심각) : 250mg bid
+(qd : 하루에 한 번, bid : 하루에 2번, tid : 하루에 3번, qid : 하루에 4번)
+19,20,23Pま → ➁, ➂의 경우에 해당하는 환자여도 초기 투여 시는
+➀과 같이 500mg (loading dose)를 투여해야 한다. 23Pま
+그 후 250mg (maintenance dose)로 투여
+(infection 등으로 상태가 안 좋은 환자의 경우에도 초기에 loading dose를 투여!!)
+19,22,23Pま<급성신부전 시> 교통사고, 약 또는 뱀독 때문에 갑자기 안 좋아짐
+√ Renal function : On or Off (신장기능은 작동을 하거나, 안 하거나 둘 중 하나다)
+√ 신기능이 제대로 작동되는지 반영하는 지표는? Urine output
+→ Oliguria 나 serum creatinine 급상승시 Ccr < 10ml/min 로 가정
+→ Urine 나오면 Normal renal function에 준해 용량 투여
+√ 급성신부전시 (예: sepsis, 독사에 물렸을 때 등 며칠 사이에 kidney 기능이 안 좋아짐)18,20Pま
+8
+1.5
+소변량
+on : 소변이 나옴, off : 소변이 안 나옴 * oliguria
+creatinine 수치는 천천히 올라갔다 떨어지는 특징이 있다-근육에서 항상 일정량 생성되기 때문
+➀번 상태 : 소변이 나오지 않으면서 creatinine이 1.5으로 정상범위이지만
+renal function이 off인 상태=shut down이기 때문에
+creatinine 수치가 지속적으로 상승하게 되므로 신기능 저하된 Ccr < 10으로 가정
+하고 처음엔 loading dose, 그다음 maintenance dose (250mg)를 투여21,23Pま
+(모든 환자에서 똑같이)
+➁번 상태 : creatinine이 8로 높지만 renal function이 on인 상태이기 때문에
+급성신부전에서 회복되어 소변이 정상적으로 나오는 상황이므로
+Normal renal function에 준해 loading dose (500mg) 투여
+패혈증 환자같이 위급한 상황에서 얼마나 빨리 적절한 농도와 종류의 항생제가
+투여되는지에 따라 치료 결과 달라짐
+2) 신 장애 시 항생제 용량 조절이 필요 없는 항생제 20ま → liver로 배설되는 약
+→ Erythromycin, Clindamycin, Doxycycline, Ceftriaxone, Cefaclor, Nafcillin, Amphotericin B,
+Rifampin, Metronidazole
+3) 신 기능 장애 시 용량 조절이 반드시 필요 → kidney로 배설되는 약
+→ Streptomycin, Kanamycin, Gentamicin, Amikacin, Tobramycin, Netilmicin, Polymyxin B,
+cefazolin, Imipenem, Vancomycin, Ofloxacin, Colistin (앞의 7개 aminoglycoside계열)
+4) 신부전시 금기 항생제 : 16ま
+→ Tetracycline (except Doxycycline, Minocycline), PAS, Nitrofurantoin
+32. 다음 중 신부전환자에서 감량하지 않고 사용할 수 있는 항생제는?
+① nafcillin ② cefazolin
+③ gentamicin ④ vancomycin
+⑤ nitrofurantoin
+정답: ①
+해설: 신기능 장애 시 용량조절이 필요한 항생제는,
+aminoglycoside 계열 항생제와
+cefazolin, imipenem, vancomycin, ofloxacin, colistin 등이 있다.
+39
+다음 중 세포 내 감염 병원체가 아닌 것은?
+① Listeria
+② Brucella
+③ Salmonella
+④ Mycobacterium
+⑤ Streptococcus
+세포 내 감염 병원체에는 Legionella, Listeria(Gram (+) rod), Brucella, Salmonella, Mycobacteria가 있습니다.
+2. 감수성 검사 결과의 해석
+S : Susceptible, R : Resistance (사용X), I : Intermediate (농도를 높여주면 치료될 수 있음)
+I의 의미 - 가급적 S를 쓰는 게 맞고, 없으면 I를 쓴다. 이 때, 용량을 반드시 고려해야 한다.
+감수성 검사 시 S면 100% 치료에 성공하고 R이면 100% 실패할 것 같지만 꼭 그렇지는 않음
+→ in vitro와 in vivo 가 다르기 때문 (즉, 체내와 체외의 환경이 다르기 때문이다) 23Pま
+* 환자의 체내 환경이 시험관내 조건과 다른 점 20,21,23Pま
+1) 치료하려는 세균이 약물 침투가 어려운 장기 (CNS, 눈의 전방, prostate 등)
+또는 세포 내에 존재하는 경우
+2) 세균의 수가 다르다
+3) 배양 시간이 다르다
+4) 환경이 다르다
+1) 치료하려는 세균이 약물 침투가 어려운 장기 또는 세포 내에 존재하는 경우
+: Blood-brain barrier (특히) 23Pま, Blood-retina barrier, Prostate 등
+-> usual dosage는 치료가 안 될 수 있으므로 고용량 투여해야
+대표적으로 세포 내로 잘 침투하는 항생제 : Quinolone, Bactrim
+(1) 혈액-장기 사이의 장벽 : 약물학적 성역에는 항균제가 잘 침투하지 못한다.
+예) fever, murmur 있어 혈액 배양한 결과에서 S. aureus 분리되고, 초음파에서 vegetation 보이는 감염성 심내막염 (infective endocarditis) 의심 환자
+cefazolin, cefuroxime, ceftazidime, oxacillin, vancomycin 감수성일 때 (→모두 사용은 가능하지만 가장 효과적인 항생제를 찾아야함)
+- 적절한 항생제는? cefazolin,(1세대), 페니실린 분해 효소 내성 페니실린 (oxacillin, nafcillin)
+√ 여기서 추가로 vomiting, nausea, headache 열이 지속됨 + 신체 검진에서 neck stiffness + mental confusion
+→ endocarditis만이 아닌 S. aureus가 CNS까지 involve 한 meningitis도 의심
+→ physical examination, CSF tapping 해서 brain invasion인지 확인
+1. susceptible, 2. BBB 통과 여부 고려
+⇒ BBB 통과하는 3, 4세대 cephalosporin 혹은 nafcillin, oxacillin (MSSA균에 대해) 투여
+(cefazolin은 BBB투과 x → 사용 X)
+(1,2세대 cephalosporin은 BBB투과 X)
+(vancomycin은 BBB투과 o → 그래도 사용 X)
+; vancomycin은 균이 죽는 데 오랜 시간이 걸림. Bacteriostatic effect가 있음
+→치료가 늦어지고 실패할 가능성 있음
+→ 아래 그래프에서 penicillin의 killing effect가 가장 높으나(균수가 가장 단시간에 감소하므로), 대부분의 S. aureus는 penicillin에 내성을 갖게 되었음. *내성 생기 는 기전 : penicillinase를 낸다. 19,20ま
+따라서 그 다음으로 killing effect가 높은 nafcillin, cefazolin 등이 적합하다. (vancomycin의 경우는 killing effect가 가장 낮아서 적절치 않음. 어쩔 수 없을 때 사용)
+MRSA : 모든 Beta lactam계에 내성이 있으므로
+(Penicillin binding protein, PBP 변화가 원인)
+이 경우는 어쩔 수 없이 Vancomycin 사용하지만
+MSSA에는 activity 낮아서 사용하면 안 된다.
+(killing effect 낮고 mortality 높으므로)
+MSSA : Cephazolin 이나 Nafcillin을 사용
+√ MRSA infection의 경우엔 어떤 항생제를 써야 할까?
+(MRSA : Methicillin-resistant Staphylococcus aureus)
+- MRSA에 경우 vancomycin을 쓰는 게 맞다. MRSA의 내성 기전은 PBP(penicillin binding protein)의 site가 변형이 생긴 PBP(PBP’)을 만들기 시작하면서 beta-lactam계 항생제의 항균작용을 회피할 수 있다. 따라서 PBP에 변형이 생기면 모든 beta-lactam계 항생제에 대한 내성이 생기기 때문에, MRSA의 경우 penicillin 뿐만 아니라 oxacillin, methicillin 등 모든 beta-lactam계 항생제에 대해 내성이 생기기 때문에 어쩔 수 없이 vancomycin을 사용해야 한다.
+√ 그렇다면 infective endocarditis의 경우, drug of choice는?
+→ vancomycin이다. 하지만 같은 계열인 teicoplanin은 사용할 수 없다. vegetation penetration이 떨어지기 때문이다. (BBB를 통과할 수 없어서 CNS infection에도 사용 못함)
+<S.aureus에 대한 Killing effect 그래프>17,20ま바로 vancomycin을 쓰지 않는 이유 20Pま
+* 올해(23‘)는 위 그림으로 설명하셨고 아래 그림들은 참고용으로 남겨두겠습니다.
+(2) 세포내 감염
+세포내 감염 병원체 : Legionella, Listeria(Gram(+) rod), Brucella, Salmonella, Mycobacteria
+예) 외국여행 다녀온 환자, HR 80, T 39℃로 relative bradycardia
+→ 장티푸스 환자에서 분리된 Salmonella Typhi 균으로 감수성 검사 결과는 다음과 같음. cefazolin, Cefotaxime, Cefuroxime, Ciprofloxacin, Gentamicin에 감수성
+√ 어떤 항생제가 적절할까? 20ま
+→Salmonella typhi는 monocyte 내에 주로 존재하므로 감수성인 항생제 중에서
+intracellular로 잘 들어가는 항생제를 사용해야함
+→ 3, 4세대 cephalosporin(cefotaxime), quinolone, macrolide, chloramphenicol, rifampin
+(1, 2세대 cephalosporin, aminoglycoside는 세포내로 들어가지 않음 )
+*in vitro에서는 항생제 올려놓으면 직접적인 영향(=직접 항생제와 접촉하는 경우)을 받기 때문에 감수성이 있는 것으로 나온다. 그러나 in vivo에서 S. typhi는 monocyte 안에 감염되기 때문에 항생제들이 효과가 없을 수 있다. 따라서 세포내로 잘 들어가는 항생제를 사용해야 한다.
+2) 세균의 수가 다르다
+- 탁도계를 이용하여 일정한 양의 균을 inoculation
+- 감수성 검사 때 plate에 심는 균 수는 대개 106 정도
+- 어떤 균주의 내성 발현율이 1/108(1/106 미만)인 경우, 감수성 검사에서는 감수성으로 나오더라도 실제로는 내성을 보이는 경우가 있다.
+- 21Pま균의 수가 109이라면 내성 발현율이 1/108이어도 내성균이 꽤 생성될 것이다.
+→ 균의 양이 많으면 내성 발현 가능성 높아짐
+ex) P. aeruginosa로 인한 pneumonia의 경우 inoculum size가 109 이상이므로 in vivo와 in vitro의 감수성 결과가 다르게 나옴 → 내성 발현 억제하기 위해 aminoglycoside를 combination함. 추적검사 필요. 균 동정되면 치료 중 다시 C/S 의뢰
+∴ inoculum size(접종한 균의 양)를 고려해서 판단해야 함.
+교수님曰 “균의 양이 많으면 감수성이어도 치료에 실패할 수 있다.”
+3) 배양시간이 다르다
+√ 감수성 검사는 하룻밤(overnight) 배양. (보통 12시간)
+√ inducible resistance 가능 (in vivo에서는 장기간 생존하므로)
+→ 우리 몸에서는 in vitro와는 달리 균의 생존이 1주일이 넘는 경우가 대부분.
+(이물질이 있을 경우 더 오래 생존한다.)
+→ 따라서 in vitro에선 감수성이라도, in vivo에서 치료 시, 치료 기간이 길어질수록 처음에는 susceptible했던 항균제도 점점 resistance를 획득하는 균이 많아져 치료에 실패할 수도 있다.
+→ 이러한 대표적인 균이 Pseudomonas, Serratia, Eneterobacter, Acinetobacter
+→ follow up 해서 변화가 있는지를 꼭 확인 할 것! 21Pま 내성이 생겼다면 약을 바꿔야 한다.
+√ OM(Osteomyelitis)은 blood supply가 잘 안돼서 만성으로 가는 경우가 많다.
+→ OM이 있는데, 원인균을 확인해보니 P. aeruginosa. 항균제 치료를 시작했고, 처음에는 항균제에 대해 susceptible이었다. 그런데 OM은 blood supply가 잘 안 되는 부위이므로 항균제가 불충분하게 공급되어, 결국 inducible resistance가 발생하게 된다.
+→ 따라서 이를 방지하기 위해서는 P. aeruginosa가 blood culture나 sputum에서 검출되면 항균제 치료할 때 반드시 follow up culture를 주기적으로 시행해서 susceptible이 유지되고 있는지 확인해야 한다. 이러한 내성 발현을 막기 위해서 combination therapy가 사용되기도 한다.
+Ⓟ Pseudomonas aeruginosa 에 의한 폐렴 시 잘 듣는 항생제
+: quinolone, piperacillin, tazobactam, ceftazidime, cefepime
+- inoculum size가 크면 단독 치료시 내성이 induction 될 수 있으므로 처음부터
+combination therapy를 한다 (piperacillin+quinolone or aminoglycoside)
+4) 환경이 다르다
+감염부위는 pH가 낮고 혐기성(고름)인 경우가 있다. 이런 환경에서 아미노글리코사이드 항균제는 작용하지 못한다.
+√ In vitro(실험실) 는 세균이 잘 자랄 수 있는 환경
+abscess 있으면 pH 낮고 혐기성이기 때문에 항생제가 잘 작용하지 못함.
+ex) Aminoglycoside(AG)는 Gram(-) 세균의 porin channel과 O2 dependent pump를 통해 target
+site인 30S ribosome 다가갈 수 있음. 따라서 AG는 O2가 있어야 target site에 접근가능.
+그러나 고름 부위 등에선 O2가 낮기 때문에 AG가 제대로 작용하지 못한다.
++)vancomycin은 Pus가 있어도 어느정도 Activity 유지한다.
+30. 30세 남자 환자가 내원 1주일 전부터 시작된 고열과 두통을 주소로 내원하였다. 혈액배양 검사상 S. typhi가 자란다고 보고 받았다. 감수성 검사 결과는 cefazolin 감수성, cefuroxime 감수성, ceftriaxone 감수성, gentamicin 감수성이었다. 다음중 항균제 선택이 적절치 못한 것은?
+가. cefazolin
+나. cefuroxime
+다. gentamicin
+라. ceftriaxone
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+정답 ①
+해설: 이 문제에서는 S. typhi가 intracellular 감염 병원체임을 알아 내는게 핵심 포인트!
+ⓐ 원인 병원체의 확인
+※ 세포내(intracellular) 감염 병원체 : Legionella, Listeria, Brucella, Salmonella, Mycobacteria
+ⓑ 항생제의 특성/분류 이해
+cefazolin
+1st cephalosporin
+cefuroxime
+2nd cephalosporin
+gentamicin
+aminoglycoside
+ceftriaxone
+3rd cephalosporin
+ⓒ 적용
+세포내로 잘 들어가는
+잘 들어가지 않는
+3rd cephalosporin,
+quinolone, macrolide,
+chloramphenicol, rifampin
+1st & 2nd cephalosporin,
+aminoglycoside
+∴ 적절치 못한 항생제는 라.를 제외한 가.나.다.
+2022년도 기출문제
+09
+다음 그림과 관련 있는 항생제는?
+① Ciprofloxacin
+② Ceftriaxone
+③ Bactrim
+④ Azithromycin
+⑤ Gentamicin
+위 그래프는 시간 의존형 항생제를 설명하는 그래프로, 시간 의존형 항생제의 예시로는 Beta lactam, Vancomycin, Clindamycin 등이 있습니다. 따라서 3세대 Cephalosporin 약제인 Ceftriaxone이 답입니다.
+(2) 시간 의존형(time dependent) 항생제 20,19pま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pnemoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 중요!
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+22pま21,20,19pま
+Time above MIC : MIC보다 높게 농도가 유지된 기간. 전체 기간을 100%로 설정했을 때,
+시간의존형 A와 B를 비교했을때 Time above MIC가 A(60%)가 B(40%)보다 더 크다.
+→A drug가 B drug보다 효과가 좋음. 농도가 더 높게 올라가기 때문 아님
+Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다 continuous infusion(24시간 이상 계속) 혹은
+prolonged infusion((3-4시간 달아놓고, fluid mix)하는 게 더 좋다.
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+<21 기출>
+74
+다음 항생제중 Cmax가 치료에 중요한 항생제는?
+① penicillin
+② ceftriaxone
+③ vancomycin
+④ clindamycin
+⑤ gentamicin
+<20 기출>
+85
+다음은 항균제에 대한 설명이다. 다음 중 옳지 않은 것은?
+① 아미노글리코사이드는 농도의존형 항생제이다.
+② penicillin에 내성은 베타락탐 분해효소 때문이다.
+③ beta lactam 항균제는 therapeutic index가 넓다.
+④ 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+⑤ 세팔로스포린 항생제는 시간의존형 항생제이다.
+<19 기출>
+25
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 : ㄱ,ㄴ,ㄷ
+<18 기출>
+32
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 :ㄱㄴㄷ
+[2012년 객관식]
+48. 다음은 항균제에 대한 설명이다. 다음 중 옳은 것을 모두 고르시오.
+가. 아미노글리코사이드는 농도 의존형 항생제이다.
+나. penicillin에 내성은 베타락탐 분해효소 때문이다.
+다. beta lactam 항균제는 therapeutic index가 넓다.
+라. 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+➀ 가, 나, 다 ➁ 가, 다
+➂ 나, 라 ➃ 라
+➄ 가, 나, 다, 라
+정답: ①
+[2013년 주관식]
+16. 농도 의존형 항생제를 두 가지 쓰시오.
+답: Aminoglycoside, Quinolone
+65
+병원체가 GI tract내에 존재하여, 이를 치료하기 위해 경구로 투여해야하는 경구로 투여 시 bioavailability 가 매우 낮아 경구로만 투여해야하는 항생제는?(모두 소문자로 쓸 것)
+답: aminoglycoside (vancomycin)
+작년과 동일한 주관식 문제입니다. 문제에서 설명하고 있는 항생제는 aminoglycoside로, oral로 섭취하는 경우, 장내 균을 죽일 순 있으나 흡수가 되지 않아 혈액 내 균에는 의미가 없습니다.
+3. 항균제의 약물 동태학 (Pharmacokinetics)
+→ 흡수-분포-대사-배설의 결과 혈중 농도가 시간이 지남에 따라 어떻게 변하는가, 조직과 체액에 나타나는 항균제의 농도는 시간에 따라서 어떻게 변하는지 연구
+1) 흡수
+(1) 위장관 흡수 21ま22pま21pま(Oral로 투여했을 때 얼마나 흡수되는지를 고려해서 투여해야 한다)
+√ bioavailability : 투여한 약물 중 온전한 형태로 흡수된 분율(%) (IV로 투여 시 100%)
+① 환자측 요인 : shock , 흡수장애 증후군, short bowel syndrome 같은 흡수가 잘 안되는 질환이나 sepsis의 경우 oral로 투여하면 안 된다. IV로 high dosage 투여
+(shock에서 BP 낮을 경우 GI tract보다 central organ으로의 혈류 증가 → bioavailability↓ → Oral투여 X)
+② 약물측 요인 :
+- bioavailability 높은 항균제 : quinolone, rifampin, cotrimoxazole, metronidazole,
+clindamycin, fluconazole (Oral medication으로 흔히 사용)
+- bioavailability 낮은 항균제 : aminoglycoside, vancomycin21ま, aztreonam, amphotericin,
+polymyxin B (대체로 oral로 사용안함. 효과가 없음. IV제제로 사용)
+cf) aminoglycoside를 oral로 섭취 하는 경우, 장내 균을 죽일 순 있으나, 흡수가 되지 않아
+혈액 내 균에는 의미 없음 → 수술 전 GI tract preparation 사용
+cf) vancomycin을 oral로 처방 했을 때 흡수 되지 않아 spondylitis 같은 경우에 도움 안 됨
+∵ bioavailability 낮은 항균제는 oral로 투여 시 GI tract에서 흡수 안 되어 감염부위에 도달 X
+따라서 oral vancomycin으로 infective endocarditis나 bacteremia를 치료하려고 해선 안 됨.
+(대신 이러한 성질로 인해 oral로 투여하여 장내 균(ex. CDAD)을 없애는데 사용될 수 있음)
+25) 본 학습부 15p에 관련 개념이 있습니다.
+5) 항생제 병용의 적응증 17ま 20Pま
+➀ 여러 균의 감염
+- 복강 내 감염, 골반 감염의 경우 (G(+), G(-), 혐기균 모두 cover해야 하는 상황)
+그렇다면 Cefazolin(G(+))+ Aminoglycoside (G(-)) + Metronidazole(혐기균) Triple?! NO!! (그럴 필요 없음)
+→ Cefoxitin(2세대 Cepha-) 또는 Ampicillin/Sulbactam (하나만 투여) (할 수야 있지만 안하는게..)
+(↑ β-lactam + β-lactamase inhibitor)
+<19년도 기출>
+17ま
+2nd Generation
+G(+)↑ G(-)↑
+[ 종류 ]
+Cefuroxime
+Cefaclor(oral)
+Cephamycin
+(Cefoxitin/ Cefotetan)
+Cefotiam,
+Cefmetazole
+Cefbuperazone
+: 1세대에 비해 G(+)에 대해서 효과 약함.
+- 1세대에 비해 G(-)에 좀 더 강함.
+: H. influenza도 cover 가능
+- 3세대에 비해 G(-)에 대한 항균력이 약함.
+- Cefoxitin과 Cefotetan(Cephamycin)
+: 혐기성균(anaerobe)을 cover, 가장 많이 사용
+∴ G(+), G(-), 혐기성 세균 모두에 효과
+- 혼합감염(Mixed infection)의 DOC로 사용
+: 부비동염, 골반내감염, 복강내감염 등에 1가지
+항생제로 해결
+∴ 혐기성 감염을 고려하는 수술의 예방적 사용
+- Cephalosporin 중 2세대
+: 유일하게 Anaerobe에 대한 감수성을 가짐
+① 중이염, 부비동염
+(혐기성 감염)
+② 지역사회 발생 폐렴
+(폐구균, 헤모필루스)
+③ 복강내감염, 골반내감염,
+혼합감염
+< Cephamycin >
+- 종류 : Cefoxitin, Cefotetan
+- G(-)균, 혐기성균의
+β-lactamase에 안정적
+- 적응증
+: 복강 및 골반내감염,
+혼합감염
+작년에는 복강 내 감염이었는데 이번에는 골반 내 감염이 문제로 나왔네요!
+골반 내 감염도 복강 내 감염과 마찬가지로 G(+), G(-), 혐기균 모두 잡아야 하므로 2세대 cepha-나 ampicillin/sulbactam을 투여해야 합니다.
+위의 보기에서는 2세대 cepha-로 cefotetan이 되겠네요!
+<18년도 기출 - 15년도 동일 기출>
+52
+복강내감염과 같은 복합균에 의한 감염에 효과적으로 투여해 볼수 있는 약제는?
+① cefotetan
+② metronidazole
+③ gentamycin
+④ penicillin
+⑤ vancomycin
+답 : ①
+69
+85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+매년 동일한 문제가 출제되었습니다. 왕마문제입니다!!! 2주 전부터 폐렴으로 입원치료를 하였으므로 항생제를 사용하였을 것이고, 설사와 발열증상이 있으므로 C.difficile 감염으로 인한 감염성 설사입니다. 치료는 mild한 경우 metronidazole(IV or oral)이고 severe한 경우 vancomycin(oral)을 항생제로 사용합니다.
+25) 항생제 사용 뒤 설사 → C.difficile : P.O Vanco~ 본 학습부 21p
+2) Glycopeptide
+※ Oral Vancomycin 18Pま 19Pま 반드시 구분하기! 21Pま
+- CDAD(C. difficile associated diarrhea) 치료에 쓸 수 있다. CDAD 치료에는 무조건 oral vancomycin을 쓰는게 중요.
+- Oral vancomycin은 먹었을 때 혈중으로 전혀 흡수가 안된다. → 장내 감염을 cover
+- MRSA에 대해 쓰일 때는 무조건 IV로 줘야 한다.
+- Vancomycin에 비해 신독성은 적다.
+- 추가설명
+: Pseudomembranous colitis는 C. difficile에 감염되었을 때 나타날 수 있는 현상
+(감염이 된다고 해서 무조건 Pseudomembranous colitis 발생하는 것 아님 ⇒ CDAD ⊃ Pseudomembranous colitis)
+: CDAD 치료 원칙으로 Metronidazole을 사용하는데, 재발 또는 중증의 경우 Oral Vancomycin을 사용
+: 경구 항생제는 경구 투여 → 소장이나 대장에서 흡수 → 혈액 (혈중농도가 어느 정도 높아지면) → 조직으로 이동)
+⇒ 흡수율, 흡수되어서 혈액으로 가는 비율 등이 높아야 효과 있음
+⇒ Oral vancomycin은 장내에만 머물기 때문에 장내 C. difficile 치료에 사용 가능하고, 다른 기관의 MRSA에는 영향을 주지 않음.
+: IV Vancomycin은 장으로 가지 않기 때문에 사용하지 않음 (→ MRSA 감염 시 사용)
+(편집상 여백)
+Glycopeptide 계열
+Vancomycin
+Teicoplanin
+투 여 방 법
+IV
+IV , IM도 가능
+단백결합률
+10~55%
+90% (loading 필요)
+반 감 기
+3~13시간
+33~48시간 (더 길다.)
+투 약 횟 수
+하루 2번 투여 (입원치료 필요)
+하루 1번 투여 (외래치료 가능)
+중추신경계
+18Pま
+1~37% 통과 (BBB통과 O)
+거의 0% (BBB 통과 x)
+Q. MRSA에 의한 meningitis(brain abscess)시 사용 가능 한 glycopeptide 항생제는?
+답 : BBB통과 가능한 Vancomycin (CNS 감염 – Vancomycin)
+Q. Infective arthritis시 사용 가능 한 glycopeptide 항생제는?
+답 : Vancomycin, Teicoplanin 둘 다 가능 (CNS 감염이 아니므로)
+부 작 용
+Red man syndrome
+: IV로 빠르게 투여 시 발생
+투여되는 곳을 기점으로 피부에 빨갛게 rash가 생기는 증상 (알러지 반응은 아님)
+: 1~2시간에 걸쳐 천천히 투여 시 발생하지 않는다. 물에 희석해 1시간 이상 (2시간 정도) 걸쳐서 투입 필요
+Redman syndrome 없음
+(신독성이 아예 없는 것은 아니지만)
+Vancomycin에 비해 거의 없는 편
+신독성 (급성신부전 주의) 19Pま
+→ 득과 실을 따졌을 때 실이 많을 수 있는 항생제니 꼭 필요한 경우에만 사용해야
+비 용
+58,904(2g)/d
+90,784(400mg)/d
+적 응 증
+* MRSA , **PRSP(penicillin-resistant streptococcus pneumoniae)
+* C. difficile – associated diarrhea/infection 19Pま
+- 항생제를 쓰다 보니 장 속에 있는 normal flora들이 죽어버리고 C. difficile만 왕성해지다가 toxin으로 인해 생기는 질병
+- DOC 첫 번째는 metronidazole, 두 번째가 vancomycin
+- 그런데 IV vancomycin은 전혀 효과 없고, oral vancomycin으로 치료
+- Oral vancomycin은 장내 흡수율이 0 → 장 안에만 영향을 주기 때문에 C. difficile에 효과가 있다.
+- 그러나 귀의 고름에서 MRSA 균이 나온 경우는 oral vancomycin이 혈중으로 가지 않기 때문에 무조건 IV vancomycin을 써야 한다. → MRSA는 IV vancomycin
+* 어느 상황에서 IV vancomycin을 쓰고, oral vancomycin을 쓰는지 꼭 구별하자! 21Pま
+* β-lactam에 내성이 있는 G(+)에 쓴다고 생각, G(-)와 Anaerobe에는 전혀 효과 없음
+- G(+)라고 무조건 쓰는 것이 아니라 β-lactam에 내성인 G(+)에 쓴다는 것 주의!
+* C. difficile에 대한 치료는 Oral Vancomycin이다. (= CDAD의 치료에만 사용, 장 내 흡수가 0%) 19ま
+<20~18년도 기출>
+21. 85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원 치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+74
+다음 항생제중 Cmax가 치료에 중요한 항생제는?
+① penicillin
+② ceftriaxone
+③ vancomycin
+④ clindamycin
+⑤ gentamicin
+Cmax는 약물이 체내에 들어간 후 도달하는 최대 혈청 농도를 의미합니다. 농도 의존형 항생제는 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제이므로 Cmax에 의존함을 유추할 수 있습니다. 또한 수업 시간에도 Cmax/MIC ratio, AUC/MIC ratio가 높게 유지될 때 농도 의존형 항생제의 효과가 좋다고 가르쳐 주셨습니다.
+농도 의존형 항생제에는 aminoglycoside, quinolone이 있으므로 aminoglycoside에 속하는 gentamicin이 답이 됩니다.
+나머지 선지들은 모두 시간 의존형 항생제에 속합니다.
+25) 본 학습부 23, 24p 참고바랍니다.
+4. Pharmacodynamics (약력학) 19ま,20ま : 약물의 농도와 효과의 상관관계 규명
+1) 살균력 20ま
+(1) 농도 의존형(concentration dependent) 항생제 19pま
+→ 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제
+ex) Aminoglycoside (AG), Quinolone
+하루에 3번 투여하는 것보다 한번에 3번 합친 용량 투여하는 것이 효과가 더 좋다.
+(단, 부작용 때문에 나눠서 투여하기도 함)
+<Concentration dependent antibiotics>
+Cmax/MIC ratio, AUC/MIC ratio가 높게 유지되고 PAE 있을 때 효과가 좋다.
+* PAE (Post-antibiotic effect): 세균이 항균제에 노출된 다음 항균제를 제거하여도 한동안 증식하지 못하는 효과
+(2) 시간 의존형(time dependent) 항생제 19pま, 20pま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pnemoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 중요!
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+19pま, 20pま21pま 시간의존형 A와 B를 비교했을때 Time above MIC가 A(60%)가 B(40%)보다 더 크다.
+Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다 continuous infusion 혹은
+prolonged infusion 하는 게 더 좋다. (3-4시간 달아놓고, fluid mix)
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+<20 기출>
+매년 출제되는 문제입니다!
+1. AG, 퀴놀론은 농도의존형 항균제입니다.
+2. 세균의 베타락탐 분해효소가 페니실린의 베타락탐을 깨버려서 내성이 생깁니다.
+3. 가장 안전한 약이라는 별명을 갖을 정도로 TI가 넓습니다.
+4. 페니실린은 시간 의존형 항생제입니다. 농도가 높을수록 살균속도가 빨라진다는 것은 오답.
+5. 세팔로스포린은 베타락탐계 향균제이므로 시간 의존형 향균제입니다.
+<19 기출>
+<18 기출>
+25
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 : ㄱ,ㄴ,ㄷ
+32
+다음 중, 항균제에 대한 설명으로 옳은 것은?
+ㄱ. AG는 농도의존형이다.
+ㄴ. 페니실린 내성은 베타락탐 분해효소 때문이다.
+ㄷ. 베타 락탐 항균제는 therapeutic index가 넓다.
+ㄹ. 페니실린은 농도가 높을수록 효과 속도가 빠르다.
+답 :ㄱㄴㄷ
+[2012년 객관식]
+48. 다음은 항균제에 대한 설명이다. 다음 중 옳은 것을 모두 고르시오.
+가. 아미노글리코사이드는 농도 의존형 항생제이다.
+나. penicillin에 내성은 베타락탐 분해효소 때문이다.
+다. beta lactam 항균제는 therapeutic index가 넓다.
+라. 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+➀ 가, 나, 다 ➁ 가, 다
+➂ 나, 라 ➃ 라
+➄ 가, 나, 다, 라
+정답: ①
+[2013년 주관식]
+16. 농도 의존형 항생제를 두 가지 쓰시오.
+답: Aminoglycoside, Quinolone
+87
+Enterococcal infective endocarditis에서 병합요법 약제로 사용가능한 약제는?
+답 : Aminoglycoside
+#윤나라 교수님 학습부 8번
+항생제 병용의 적응증 중 상승 작용이 있다. Infective Endocarditis, meningitis는 심각한 감염이면서 치료가 잘 안되기 때문에 시너지 효과를 위해 같이 쓰는 경우도 있다.
+Enterococcal endocarditis는 원인균의 DOC인 Penicillin 또는 Ampicillin에 Aminoglycoside를 병합해서 사용합니다. 25) 본 학습부 15p 참고바랍니다.
+5) 항생제 병용의 적응증 17ま 20Pま
+➀ 여러 균의 감염
+- 복강 내 감염, 골반 감염의 경우 (G(+), G(-), 혐기균 모두 cover해야 하는 상황)
+그렇다면 Cefazolin(G(+)) + Aminoglycoside (G(-)) + Metronidazole(혐기균) Triple?! NO !! (그럴 필요 없음)
+→ Cefoxitin(2세대 Cepha-) 또는 Ampicillin/Sulbactam (하나만 투여) (할 수야 있지만 안하는게..)
+(↑ β-lactam + β-lactamase inhibitor)
+▶ 그러나, 항생제 하나로 커버가 되지 않는 여러 균인 경우
+Infection이 심한 경우 MRSA와 Pseudomonas가 모두 나왔을 때 두 균을 하나의 항생제로 커버할 수 없다.
+→ Vancomycin과 Piperacillin을 병용하여 사용한다.
+➁ 중증 감염의 초기 치료
+- Septic shock
+: 환자가 패혈증으로 인해 vital sign이 너무 안 좋고 생명이 위협받는 상황일 때, 아직 원인균을 모른다면
+여러 가지 항생제를 함께 사용 → 이후 culture해서 동정균 확인
+- 초기부터 효과가 확실한 항생제
+- Neutropenia 환자에서 fever (Piperacillin + Amikacin)
+→ 요즘은 이것도 잘 쓰지 않는다. (단일 제제로 교체)
+- 항생제 오남용의 가장 큰 원인
+- 미생물 결과가 나오기 전까지만 잠정적으로, 경험적 항생제로서 적용 17ま
+- 경과가 괜찮아지면 동정 결과에 따라 특이적 항생제 투여하여 STEP DOWN
+➂ 내성 출현의 방지 17ま
+- 결핵 (처음 2개월 : 4제요법 Rifampin에 대한 내성 방지 → 그 이후 2개월 동안 2제법으로 교체)
+결핵은 Rifampin 한 가지만 투여 시 균이 내성을 획득한다. 최소한 4개 항생제를 병용해야 내성 출현하지 않음.
+* 4제요법 = Isoniazid, Rifampin, Pyrazinamide, Ethambutol
+* 2제요법 = Isoniazid, Rifampin
+- prosthesis(인공관절) 감염
+(예 : S. aureus에 의한 인공관절 감염 → nafcillin, cefazolin, vancomycin + rifampin)
+인구가 고령화되면서 prosthesis를 knee, hip joint에 많이 넣게 됨
+prosthesis에 infection → 가장 흔한 균이 S. aureus → nafcillin, cefazolin, vancomycin
+prosthesis는 biofilm 형성해서 항생제가 잘 안들을 수 있다.
+→ biofilm 까지 해결해 주는 rifampin과 함께 병용 투여한다.
+- Pseudomonas에 의한 감염
+: 아직 논란의 여지가 있다. → 워낙 독해서 항생제를 2개 써라 vs 괜히 부작용만 더 생긴다.
+penicillin+Aminoglycoside 투여에 부작용 때문에 논란의 여지가 있음 → 각자의 경험적 판단!
+- AIDS 치료제 : HIV의 경우도 한가지만 쓰면 내성이 생기기 때문에 2~3가지 이상의 약제를 씀
+➃ 상승 작용 - 시너지 효과 17ま
+(같이 썼을 때 훨씬 효과가 좋더라 효과에 대해서는 논란이 좀 있고 아직 study 중이다.)
+- Infective Endocarditis, meningitis는 심각한 감염이면서 치료가 잘 안되기 때문에 시너지 효과를 위해 같이
+쓰는 경우도 있다.
+: 원인균에 따른 각각의 DOC + Aminoglycoside (요새는 aminoglycoside에 의한 부작용이 더 심하다는 의견도 있어 논란)
+- Enterococcal endocarditis → Penicillin or Ampicillin+ Aminoglycoside
+- Strep. Viridans endocarditis → Penicillin ま+ Streptomycin
+- S. aureus endocarditis → Nafcillin + Aminoglycoside, Vancomycin + Aminoglycoside
+- Pseudomonas aeruginosa → Piperacillin + Aminoglycoside
+- Amphotericin B + 5-fluorocytosine
+➄ 독성의 감소 (이런 경우는 거의 X) 17ま
+- 독성이 강한 1가지 약 < 독성이 약한 2가지 약
+45. 항생제 병용 요법의 목적에 적합한 것은?
+가. 내성균 발현 억제
+나. 약제 상호간의 상승 효과
+다. Toxic potential이 있는 약제 농도를 적게 하여 부작용을 감소
+라. 원인 모를 패혈증 환자에서 광범위하게 균을 cover하기 위해
+1) 가, 나, 다
+2) 가, 다
+3) 나, 라
+4) 라
+5) 가, 나, 다, 라
+답 : ⑤
+㉯ 25. 다음 중 항균제의 병합 치료가 필요한 경우의 조합은?
+가. 15세의 남자 환자에게 생긴 인후염
+나. 급성 백혈병 환자의 2주간 지속되는 30도의 고열
+다. 26세 건강하던 여자 환자에게 생긴 신우신염
+라. 폐혈증 증세를 보이는 62세의 여자 환자
+① 가, 나, 다 ② 가, 다
+③ 나, 라 ④ 라
+⑤ 가, 나, 다, 라
+정답 : ③
+90
+병원체가 GI tract내에 존재하여 이를 치료하기 위해 경구로 투여해야하는, 경구로 투여시 bioavailability가 매우 낮아 경구로만 투여해야 하는 경구 항생제는?
+답 : Aminoglycoside (vancomycin)
+#김동민- 17번 학습부 적절한 항생제 사용
+aminoglycoside를 oral로 섭취 하는 경우, 장내 균을 죽일 순 있으나, 흡수가 되지 않아
+혈액 내 균에는 의미 없음
+→ 수술 전 GI tract preparation 사용
+3. 항균제의 약물 동태학 (Pharmacokinetics)
+→ 흡수-분포-대사-배설의 결과 혈중 농도가 시간이 지남에 따라 어떻게 변하는가, 조직과 체액에 나타나는 항균제의 농도는 시간에 따라서 어떻게 변하는지 연구
+1) 흡수
+(1) 위장관 흡수 21pま (Oral로 투여했을 때 얼마나 흡수되는지를 고려해서 투여해야 한다)
+√ bioavailability : 투여한 약물 중 온전한 형태로 흡수된 분율(%) (IV로 투여 시 100%)
+① 환자측 요인 : shock , 흡수장애 증후군, short bowel syndrome 같은 흡수가 잘 안 되는 질환이나 sepsis의 경우 oral로 투여하면 안 된다. IV 투여
+(shock에서 BP 낮을 경우 GI tract보다 central organ으로의 혈류 증가 → bioavailability↓ → Oral투여 X)
+② 약물측 요인 :
+- bioavailability 높은 항균제 : quinolone, rifampin, cotrimoxazole, metronidazole,
+clindamycin, fluconazole (Oral medication으로 흔히 사용)
+- bioavailability 낮은 항균제 : aminoglycoside, vancomycin, aztreonam, amphotericin,
+polymyxin B (대체로 oral로 사용안함. 효과가 없음)
+cf) aminoglycoside를 oral로 섭취 하는 경우, 장내 균을 죽일 순 있으나, 흡수가 되지 않아
+혈액 내 균에는 의미 없음
+→ 수술 전 GI tract preparation 사용
+cf) vancomycin을 oral로 처방 했을 때 흡수 되지 않아 spondylitis 같은 경우에 도움 안 됨
+∵ bioavailability 낮은 항균제는 oral로 투여 시 GI tract에서 흡수 안 되어 감염부위에 도달 X
+따라서 oral vancomycin으로 infective endocarditis나 bacteremia를 치료하려고 해선 안 됨.
+(대신 이러한 성질로 인해 oral로 투여하여 장내 균(ex. CDAD)을 없애는데 사용될 수 있음)
+[2020]
+70
+30세 당뇨병 환자가, 소변 검사상 백혈구가 관찰되었으며, 소변 배양검사상 E. coli가 동정되었다. 다음 중 이 환자에 대한 조치로 적당한 것은?
+① 증상이 없으므로 추적 관찰한다.
+② 당뇨가 없는 환자보다 증상 발생 가능성이 높으므로 해열제를 투여한다.
+③ ciprofloxacin을 투여한다.
+④ cefotaxime을 투여한다.
+⑤ penicillin을 투여한다.
+이 문제도 작년 문제에서 살짝 변형하신 것 같습니다.
+작년의 point는 임산부는 무증상 세균뇨라도 반드시 치료한다 였는데, 올해는 당뇨병 환자가 주어졌으므로 치료하지 않는 것이 정답입니다.
+25) 일반 환자, 당뇨 환자 vs 임산부 / 항생제 사용x vs 항생제 사용o
+√ 대부분의 항생제가 placenta를 통과한다. ( O )
+√ 따라서 임산부는 되도록 병에 걸렸더라도 항생제를 사용하지 않는 것이 좋다. ( X )
+→ 대부분의 항생제가 placenta를 통과하기 때문에 태아에가 영향을 미칠까봐 가능한 항생제를
+사용하지 않는 것이 좋다고 잘못 알고 있는 경우가 있는데, 그럴 경우에는 오히려
+약물치료를 적극적으로 해야 한다.
+→ 임신 1st trimester 중에도 신중하게 판단하여 항생제나 백신투여 한다.
+→ 임신 3rd trimester 에는 태아로 인해 횡격막이 상승하고 폐기능이 저하되어 있어, 폐렴에서
+사망률이 높다. 그러므로 반드시 항생제를 사용하여 치료한다.
+√ 태아에 미칠 영향을 고려해서 항생제를 최소량 사용한다. ( X )
+→ high dose 사용. 용량 줄이면 안 됨. 혈장량이 많아지고 신장으로 혈류가 느어나기 때문에 high dose로 사용.
+cf) influenza의 고위험군 : 임신부, 노인, 소아, 호흡기 및 심혈관계 질환자
+→ 백신 접종 권장: 산모 뿐 아니라 태아에게도 항체가 전달되어 면역력 증가됨
+√ 일반인 or 당뇨 환자의 무증상 세균뇨를 항생제로 치료 한다 ( X )
+→ 간단히 설명하자면 실험 결과 치료를 하든 안하든 40% 정도는 symptomatic UTI로 진행
+되며, 치료를 한 경우에는 오히려 항생제 내성률이 높아서 진짜 치료가 필요한
+symptomatic UTI 발생 시 사용할 수 있는 약물에 제한이 생기기 때문에 치료하지 않는
+것이 바람직함.
+√ 임산부의 무증상 세균뇨 시 반드시 항생제로 치료 한다. ( O ) 17ま
+→ 태아가 점점 자라나면서 uterus가 커지기 때문에 자궁이 오른쪽으로 돌아가면서 오른쪽
+ureter를 누르게 되고, 임신 시 progesterone이 증가하여 urinary peristalsis tone이 떨어짐.
+이에 따라 urinary stasis 많이 생기고 오른쪽 pyelonephritis 호발. 치료하지 않을 경우 40%
+가 symptomatic urinary tract infection(UTI)가 발생하며, 산모와 fetus의 mortality가 증가.
+따라서 Pneumonia, UTI, corioamnionitis에서는 항생제를 잘 써야 한다.
+√인플루엔자 백신을 임산부가 맞아도 된다. ( O )(19년 추가)
+→과거에는 임산부가 1st trimester에 백신을 접종받는 것이 권장되지 않았지만 현재 WHO에 따르면 임신시기와 무관하게 백신을 맞는 것이 권고된다.
+1. 일반적인 항생제 사용 기간은 2주를 넘기지 않습니다. → enterocarditis, osteomyelitis(6주)가 예외
+2. samanella typhi는 intracellular organism이기 때문에 세포내로 잘 침투하는 3,4세대 cephalosphorin을 사용해야 합니다. cefazoline은 사용할 수 없습니多
+3, 4. MIC이 높으면 내성가능성이 높아 좋은 항생제로 생각하기 어렵습니다. 그렇다고 MIC이 가장 낮다고 해서 좋은 것이 아니고 약물마다 조직의 확산, 위장관이나 담즙배설, 뇌척수나 농양등의 감염장소에서 활성이 다르기 때문에 그러한 상황에 맞는 약물을 적절하게 잘 선택해야 합니다.
+5. 정답.
+25) 본 학습부 6p를 참고해주세요
+1) 치료하려는 세균이 약물 침투가 어려운 장기 또는 세포 내에 존재하는 경우
+: Blood-brain barrier, Blood-retina barrier, Prostate 등 ->고용량 투여해야
+(1) 혈액-장기 사이의 장벽 : 약물학적 성역에는 항균제가 잘 침투하지 못한다.
+예) 혈액 배양에서 S. aureus 분리된 심내막염 (endocarditis)
+cefazolin, cefuroxime, ceftazidime, oxacillin, vancomycin 감수성일때 (→모두 사용은 가능)
+- 적절한 항생제는? cefazolin,(1세대), 페니실린 분해 효소 내성 페니실린 (oxacillin, nafcillin)
+√ 여기서 추가로 nausea, headache, neck stiffness, spinal tapping CSF에서 WBC 1000개 이상 까지 있다면?
+→ endocarditis만이 아닌 S. aureus 가 CNS까지 involve 한 meningitis도 의심
+: BBB 통과하는 3, 4세대 cephalosporin 혹은 nafcillin, oxacillin투여
+(cefazolin은 BBB투과x->사용 X)
+√ MRSA infection의 경우엔 어떤 항생제를 써야 할까?
+(MRSA : Methicillin-resistant Staphylococcus aureus)
+- MRSA에 경우 vancomycin을 쓰는 게 맞다. MRSA의 내성 기전은 PBP(penicillin binding protein)의 site가 변형이 생긴 PBP(PBP’)을 만들기 시작하면서 beta-lactam계 항생제의 항균작용을 회피할 수 있다. 따라서 PBP에 변형이 생기면 모든 beta-lactam계 항생제에 대한 내성이 생기기 때문에, MRSA의 경우 penicillin 뿐만 아니라 oxacillin, methicillin 등 모든 beta-lactam계 항생제에 대해 내성이 생기기 때문에 어쩔 수 없이 vancomycin을 사용해야 한다.
+√ 그렇다면 infective endocarditis의 경우, drug of choice는?
+→ vancomycin이다. 하지만 같은 계열인 teicoplanin은 사용할 수 없다. vegetation penetration이 떨어지기 때문이다. (BBB를 통과할 수 없어서 CNS infection에도 사용 못함)
+17ま, 18pま, 19pま,20pま<S.aureus에 대한 Killing effect 그래프>
+→ 그래프에서 penicillin의 killing effect가 가장 높으나(균수가 가장 단시간에 감소하므로), 대부분의 S. aureus는 penicillin에 내성을 갖게 되었음. *내성 생기는 기전 : penicillinase를 낸다.
+따라서 그 다음으로 killing effect가 높은 nafcillin, cefazolin 등이 적합하다. (vancomycin의 경우는 killing effect가 상대적으로 떨어져서 적절치 않음. 어쩔 수 없을 때 사용)
+MRSA : 모든 Beta lactam계에 내성이 있으므로
+(Penicillin binding protein, PBP 변화가 원인)
+이 경우는 어쩔 수 없이 Vancomycin 사용하지만
+MSSA에는 activity 낮아서 사용하면 안 된다.
+(killing effect 낮고 mortality 높으므로)
+MSSA : Cephazolin 이나 Nafcillin을 사용!
+(2) 세포내 감염
+세포내 감염 병원체 : Legionella, Listeria, Brucella, Salmonella, Mycobacteria
+예) diarrhea, fever 로 내원하였다.
+→ blood culture에서 S. Typhi 동정. 동정된 S. Typhi 균으로 감수성 검사 결과는 다음과 같음. cefazolin, Cefotaxime, Cefuroxime, Ciprofloxacin, Gentamicin에 감수성
+√ 어떤 항생제가 적절할까?
+→Salmonella typhi는 monocyte 내에 주로 존재하므로 감수성인 항생제 중에서
+intracellular로 잘 들어가는 항생제를 사용해야함
+→ 3, 4세대 cephalosporin(cefotaxime), quinolone, macrolide, chloramphenicol, rifampin
+(1, 2세대 cephalosporin, aminoglycoside는 세포내로 들어가지 않음 )
+*in vitro에서는 항생제 올려놓으면 직접적인 영향을 받기 때문에 감수성이 있는 것으로 나온다. 그러나 in vivo에서 S. typhi가 세포 안에 감염되기 때문에 항생제들이 효과가 없을 수 있다. 따라서 세포내로 잘 들어가는 항생제를 사용해야 한다.
+Table 6-a. 적절한 항균 요법의 치료 기간
+→ 항생제사용기간이 보통 2주를 넘어가진 않지만 infective endocarditis, osteomyelitis(OM)의 경우 치료기간이 최소 2주 이상 되어야 함!
+진단
+치료기간 (days)
+Bacteremia
+Cellulitis
+Cystitis
+Pyelonephritis
+Endocarditis
+Meningitis
+Pharyngitis
+Osteomyelitis
+Otitis media
+Acute sinusitis
+Typhoid fever
+Pneumonia
+10-14
+10
+3
+14
+14-28: S.viridans , S.aureus
+14
+10
+42
+10
+10-14
+7
+5: S. pneumoniae
+21: S. aureus
+21-42: Enterobacteriaceae
+* 대부분 기간이 짧다.(2주 이상 사용하는 것들 보기)
+19pま Endocarditis, Osteomyelitis에서 오래 사용한다.
+76. 다음 그림에서 MIC값(μg/ml)을 맞게 판독한 것은?
+1) 0
+2) 2
+3) 4
+4) 8
+5) 16
+답 : 4)번
+해설 : Broth macrodilution method에서 MIC는 각 항생제 농도에서 이틀째 배양했을 때 균이 자라지 않은 최소항생제 농도를 의미합니다.
+30. 30세 남자 환자가 내원 1주일 전부터 시작된 고열과 두통을 주소로 내원하였다. 혈액배양 검사상 S. typhi가 자란다고 보고 받았다. 감수성 검사 결과는 cefazolin 감수성, cefuroxime 감수성, ceftriaxone 감수성, gentamicin 감수성이었다. 다음중 항균제 선택이 적절치 못한 것은?
+가. cefazolin
+나. cefuroxime
+다. gentamicin
+라. ceftriaxone
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+정답 ①
+해설: 이 문제에서는 S. typhi가 intracellular 감염 병원체임을 알아 내는게 핵심 포인트!
+ⓐ 원인 병원체의 확인
+※ 세포내(intracellular) 감염 병원체 : Legionella, Listeria, Brucella, Salmonella, Mycobacteria
+ⓑ 항생제의 특성/분류 이해
+cefazolin
+1st cephalosporin
+cefuroxime
+2nd cephalosporin
+gentamicin
+aminoglycoside
+ceftriaxone
+3rd cephalosporin
+ⓒ 적용
+세포내로 잘 들어가는
+잘 들어가지 않는
+3rd cephalosporin,
+quinolone, macrolide,
+chloramphenicol, rifampin
+1st & 2nd cephalosporin,
+aminoglycoside
+∴ 적절치 못한 항생제는 라.를 제외한 가.나.다.
+93. 감염 심내막염으로 진단받은 승모판 폐쇄부전 환자의 혈액배양검사 3쌍에서 viridans streptococcus 가 배양되었다. 향균제 감수성 결과는 다음과 같았다. 으뜸 치료제는?
+Cefotaxime, S ; Imipenem, S ; Levofloxacin, S ; penicillin, S ; Vancomycin, S;
+해설 : 항생제 파트 문제입니다. 윤나라 김동민 교수님 두 분 다 강조하시는 것은 나중에 개발된 약이 최고가 아니고, 이들은 잘 듣는 균의 종류가 다르거나, 내성 가진 균을 죽이기 위해 효율이 떨어지지만 죽일 수 있기에 사용되는 것이라고 하셨습니다. 아래 표는 S. aureus 의 killing effect입니다. 효율은 페니실린이 가장 좋습니다. 이렇듯 감수성 결과를 보고 항생제를 택할 때에는 가장 기본적인 약이 효율이 좋으니, 감수성 있을 경우 기본 항생제를 골라서 쓰시면 됩니다. 문제에서 penicillin이 감수성 있으므로 바로 답.
+정답 : penicillin
+[2013년 객관식]
+7. 다음 중 중추신경계 감염 시 사용가능한 항생제는?
+① gentamycin
+② teicoplanin
+③ cefazoline
+④ clindamycin
+⑤ metronidazole
+정답 ⑤
+해설: BBB 통과 항생제 정리!
+염증시 penicillin
+3rd, 4th Cephalosphorin
+Vancomycin
+Metronidazole
+BactrimⓇ
+(Sulfanamide&Trimesthoprim)
+Chloramphenicol
+Rifampin
+81
+28세 남자가 우하복부 동통을 주소로 내원하였다. 충수돌기염으로 인한 복막염으로 진단되어 충수돌기절제술을 받았다. 수술 후 3일 째부터 배농관을 통하여 농배출이 많아지면서 농에서 악취가 났다. Gram 염색상 막대균과 알균 등 다양한 균이 관찰되었으나, 배양검사에서는 균은 자라지 않았다. 이 환자에서 투여해야 할 항생제는?
+① Ampicillin/sulbactam
+② Ciprofloxacin
+③ Gentamicin
+④ Metronidazole
+⑤ Tetracycline
+작년과 동일한 기출문제입니다.
+복강 내 염증에서 악취가 나고 균이 자라지 않은 것으로 보아 혐기성 세균에 감염된 것으로 보입니다! 혼합 감염을 의심하여 Ampicillin/sulbactam을 투여해야 합니다.
+25) 혐기성 세균은 gas 및 악취 생성 (9번 학습부 38p) ①은 ‘beta lactam + beta lactamase inhibitor‘
+1. 병합요법의 적응증 (항생제를 2가지 이상 사용) 17ま15ま14ま
+1) 혼합감염19ま (mixed infection 일 경우 Gram(+)/(-), 혐기균까지도 커버해야 할 수 있음)
+복강 내 감염증, 골반 내 감염증은 그람 음성균 및 혐기성 세균에 의해서 발생
+→ Aminoglycoside (AG) G(-) + Metronidazole 혐기성균
+→ cefotetan (2세대 cephamycin계열(cefoxitin)의 경우 단독으로도 사용가능하긴 함)
+→ beta lactam + beta lactamase inhibitor
+→ carbapenem
+(AG 제외한 밑의 세 가지는 혐기균을 잘 커버해서 metronidazole 같이 안 써도 된다).
+2) 중증 감염의 초기 치료
+→ 원인 균이 밝혀지지 않은 치료 초기 : 가능한 원인 균을 모두 cover
+(항균제를 잘못 선택 시 상태가 2-3일 내에 급격히 나빠질 가능성이 높은 환자)
+→ 패혈증 환자, 열이 나는 호중구 감소증 환자, 중추신경계 감염증
+└ (Neutropenic fever: 첫 번째 의심 target → Pseudomonas)
+∵ Pseudomonas는 상당히 rapidly progressive 하게 진행되기 때문
+3) 내성 출현의 방지
+결핵, 녹농균, HIV 감염 (Combination therapy 필요)
+4) 상승효과
+→ in vitro에서 상승효과 보고된 예는 많지만 아래에 언급한 3가지 이외에는 임상시험으로 병합
+요법의 상승효과가 확인된 예는 드물다.
+(1) Enterococcus에 의한 심내막염, 수막염
+cephalosporin에 내성이어서 penicillin계를 써야하지만 내성이 강한 균이라 병합 치료
+→ Penicillin + Aminoglycoside (페니실린: 세포막 변화) 14ま
+: Enterococcus 심내막염 치료 시 Aminoglycoside에 대한 고도 내성 검사 필요
+Aminoglycoside (Gentamicin, Streptomycin)에 대해서 어느 정도 내성(저도내성)있음
+(또한 모든 Cephalosporin 계열에도 내성)
+따라서 고도내성 검사를 하여 내성이 아닌 경우에 combination하여 사용
+√ 만약 ampicillin을 사용했는데, 내성일 경우 다음 선택해야 할 항생제는?
+→ Vancomycin (enterococcus균에서도 차이가 있지만 대게는 targetsite의 변화로 내성이 생김)
+(Ampicillin은 beta-lactam계 항생제이다. 대게 내성이 생기는 기전이 target site의 변화로 생기기
+때문에 내성이 생기는 기전이 MRSA의 내성 기전과 동일하다고 할 수 있다. 다시 말해, ampicillin
+내성이 생겼다는 말은 PBP이 생성되었다는 의미로 ampicillin 뿐만 아니라 beta-lactam계의 모든 항생제에 내성이 생겼다는 말이므로 다른 기전으로 항균효과를 나타내는 항생제를 사용해야 한다)
+√ Vancomycin도 내성이다. 그 다음에 선택해야 할 항생제는?
+→ Linezolid (나중에 자세히 배운다)
+(2) 녹농균 → Beta-lactam + Aminoglycoside 혹은 Beta lactam + Quinolone
+(3) 진균치료 → Amphotericin B + 5-flucytosine
+앞뒤로 김동민 교수님 문제가 있는 것으로 보아 아마 이문제도 김동민 교수님 문제인 것 같은데, 이 문제와 관련된 명확한 이론을 찾기 힘들었습니다.
+충수돌기절제술을 받았다는 것으로 복강 내 감염임을 예측할 수 있고 Gram 염색상 다양한 균이 관찰되었다고 나와있습니다. 복강 내 감염과 다양한 균이 관찰된 점으로 보아 혼합감염으로 생각해 볼 수 있습니다.
+혼합감염의 치료법에는 Aminoglycoside (AG) + Metronidazole / cefotetan /beta lactam + beta lactamase inhibitor/ carbapenem
+(AG 제외한 밑의 세 가지는 혐기균을 잘 커버해서 metronidazole과 같이 안 써도 된다)
+이렇게 4가지가 있습니다.
+1번 선지의 ampicillin/sulbactam은 beta lactam + beta lactamase inhibitor에 해당하므로 답을 1번으로 했습니다.
+5번의 gentamicin은 Aminoglycoside계열인데 이것은 2번의 metronidazole과 같이 사용해야 합니다.
+(위에 보시면 치료법 4가지 중 첫 번째 Aminoglycoside (AG) + Metronidazole 이므로 )
+그러나 둘이 서로 따로 2번 5번으로 나뉘어 있기 때문에 오답
+3번의 ciprofloxacin은 Quinolone 2세대인데 G(-)를 커버하지만 G(+)에는 거의 효과 없으므로 X
+* 답을 1번으로 하긴 했지만 문제 마지막에 배양검사에서는 균은 자라지 않았다 라는 문장이 무슨 뜻인지 잘 모르겠어서 답에 대한 100% 확신이 없습니다. 항생제 관련 학습부 또는 KMLE 문제를 보시면 비슷한 문제가 있지 않을까 싶네요
+<18년도 52번> - (윤나라P 문제)
+52. 복강내감염과 같은 복합균에 의한 감염에 효과적으로 투여해 볼수 있는 약제는?
+① cefotetan
+② metronidazole
+③ gentamycin
+④ penicillin
+⑤ vancomycin
+답 : ①
+45. 항생제 병용 요법의 목적에 적합한 것은?
+가. 내성균 발현 억제
+나. 약제 상호간의 상승 효과
+다. Toxic potential이 있는 약제 농도를 적게 하여 부작용을 감소
+라. 원인 모를 패혈증 환자에서 광범위하게 균을 cover하기 위해
+1) 가, 나, 다
+2) 가, 다
+3) 나, 라
+4) 라
+5) 가, 나, 다, 라
+답 : ⑤
+<해설> 2005년 재시 동일
+* 2017/05/11  학습부 참고
+82
+다음 중 신부전 환자에서 감량하지 않고 사용할 수 있는 항생제는?
+① nafcillin
+② cefazolin
+③ gentamicin
+④ vancomycin
+⑤ nitrofurantoin
+간으로 배설되어 신 장애 시 별도의 항생제 용량조절이 필요 없는 항생제는 nafcillin입니다!
+ceftriaxone과 nafcillin 두 가지를 기억하면 될 것 같습니다.
+2) 신 장애 시 항생제 용량 조절이 필요 없는 항생제 → liver로 배설되는 약
+→Erythromycin, Clindamycin, Doxycycline, Ceftriaxone, Cefaclor, Nafcillin, Amphotericin B,
+Rifampin, Metronidazole
+3) 신 기능 장애 시 용량 조절이 반드시 필요 → kidney로 배설되는 약
+→Streptomycin, Kanamycin, Gentamicin, Amikacin, Tobramycin, Netilmicin, Polymyxin B,
+cefazolin, Imipenem, Vancomycin, Ofloxacin, Colistin (앞의 7개 aminoglycoside계열)
+4) 신부전시 금기 항생제 :
+→Tetracycline (except Doxycycline, Minocycline), PAS, Nitrofurantoin
+4. 간 장애
+1) 간 기능 장애 시 항생제 투여
+→간에서 주로 대사 배설되는 항생제의 용량 조절
+→급성용량 간염 : 정상 용량의 1/2 - 2/3,
+→간경화 : 1/2
+2) 간에서 주로 대사 배설이 일어나는 항생제
+Erythromycin, Chloramphenicol, Lincomycin, Clindamycin, Ketokonazole, Fluconazole, Itraconazole, Fusidic acid, Pyrazinamide(PZA), Sulfonamide
+√ 간에서 주로 대사되는 MLS 계열 (Macrolide, Lincosamides, Streptogramins) 항생제와 Chloramphenicol은 target 부위가 50S ribosome 로 동일하므로 병용해서 사용하지 않는다.
+→ 표적단백과의 결합을 경쟁적으로 억제
+32. 다음 중 신부전환자에서 감량하지 않고 사용할 수 있는 항생제는?
+① nafcillin ② cefazolin
+③ gentamicin ④ vancomycin
+⑤ nitrofurantoin
+정답: ①
+해설: 신기능 장애 시 용량조절이 필요한 항생제는,
+aminoglycoside 계열 항생제와
+cefazolin, imipenem, vancomycin, ofloxacin, colistin 등이 있다.
+35. 다음 중 중추신경계 감염 시 사용가능한 항생제는?
+① gentamicin ② teicoplanin
+③ cefazolin ④ clindamycin
+⑤ metronidazole
+정답: ⑤
+해설: 중추신경계 감염 시 사용 가능한 항생제는
+BBB를 통과할 수 있어야 한다.
+BBB를 잘 통과하는 항생제는 chloramphenicol, rifampin,
+3세대 cephalosporin, ampicillin, metronidazole 등이 있다.
+14. 다음 약물 중 세균성 수막염이나 농양의 치료에 Blood brain barrier를 통과하여 사용가능한 항생제 는?
+가. ceftriaxone 나. metronidazole 다. vancomycin 라. clindamycin
+① 가나다 ② 가다
+③ 나라 ④ 라
+⑤ 가나다라
+1. 23세 임산부가 열과 오한, 빈뇨를 호소하였다. 우선적으로 투여를 고려할 수 있는 항생제는?
+가. tobramycin 나. cefotaxime 다. doxycycline 라. ampicillin
+① 가나다 ② 가다
+③ 나라 ④ 라
+⑤ 가나다라
+85
+다음은 항균제에 대한 설명이다. 다음 중 옳지 않은 것은?
+① 아미노글리코사이드는 농도의존형 항생제이다.
+② penicillin에 내성은 베타락탐 분해효소 때문이다.
+③ beta lactam 항균제는 therapeutic index가 넓다.
+④ 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+⑤ 세팔로스포린 항생제는 시간의존형 항생제이다.
+매년 출제되는 문제입니다!
+1. AG, 퀴놀론은 농도의존형 항균제입니다.
+2. 세균의 베타락탐 분해효소가 페니실린의 베타락탐을 깨버려서 내성이 생깁니다.
+3. 가장 안전한 약이라는 별명을 갖을 정도로 TI가 넓습니다.
+4. 페니실린은 시간 의존형 항생제입니다. 농도가 높을수록 살균속도가 빨라진다는 것은 오답.
+5. 세팔로스포린은 베타락탐계 향균제이므로 시간 의존형 향균제입니다.
+4. Pharmacodynamics (약력학) 19ま : 약물의 농도와 효과의 상관관계 규명
+1) 살균력
+(1) 농도 의존형(concentration dependent) 항생제 19pま
+→ 항균제 농도가 높을수록 살균 속도가 그만큼 빨라지는 항균제
+ex) Aminoglycoside(AG), Quinolone
+하루에 3번 투여하는 것보다 한번에 3번 합친 용량 투여하는 것이 효과가 더 좋다.
+(단, 부작용 때문에 나눠서 투여하기도 함)
+(2) 시간 의존형(time dependent) 항생제 19pま, 20pま
+→ 항균제의 살균력은 항균제에 노출된 시간이 얼마나 긴가에 따라서 결정
+ex) Beta lactam (Penicillin, Ceftazidime), Vancomycin, Clindamycin
+S. pnemoniae 에 의한 감염시 → Beta lactam 항생제의 효과는 time above MIC가 중요!
+(MIC 이상의 농도로 유지되는 시간이 어느 정도인지가 중요)
+A (60%)
+B (40%)
+18pま,19pま, 20pま시간의존형 A와 B를 비교했을때 Time above MIC가 A(60%)가 B(40%)보다 더 크다.
+Time above MIC (T>MIC)가 보통 전체시간의 40% 이상 되어야 Killing effect가 있음!
+즉, Beta lactam 항생제는 한 번에 다 투여하는 것보다 continuous infusion 혹은
+prolonged infusion 하는 게 더 좋다. (3-4시간 달아놓고, fluid mix)
+(Time above MIC는 시간의존형 항생제에 중요한 개념입니다. MIC 이상의 농도에서 지속시간이 길수록 효과가 더욱 좋고 여기에 해당하는 항생제는 Beta lactam 항생제입니다. 이런 항생제는 지속적으로 투여하여 Time above MIC를 길게 유지하는 것이 즁요합니다.)
+시간 의존형 약물에서 concentration dependent 그래프처럼 농도가 아무리 높아도 수치가 빨리 떨어진다면 의미 없다
+Time above MIC 가 중요한데,
+(= MIC 이상의 농도가 유지되는 시간)
+“ 기준 - T > MIC 40% “
+A : MIC 이상 유지기간이 50% 이상
+B : MIC 이상 유지기간이 15%
+그러므로 A 의 효과가 B보다 좋다.
+(40% 이상 유지했으므로)
+2) 지속 효과
+√ 세균이 항균제에 노출된 다음에는 항균제를 제거하여도 한동안 증식하지 못한다.
+→ Post-antibiotic effect
+√ 항균제의 농도가 0으로 떨어진 다음에도 계속해서 세균 증식을 억제하는 효과
+대표적인 약이 Aminoglycoside. 하루에 한번 투여하는 게 적절할 수 있다.
+48. 다음은 항균제에 대한 설명이다. 다음 중 옳은 것을 모두 고르시오.
+가. 아미노글리코사이드는 농도 의존형 항생제이다.
+나. penicillin에 내성은 베타락탐 분해효소 때문이다.
+다. beta lactam 항균제는 therapeutic index가 넓다.
+라. 페니실린은 항생제 농도가 높을수록 살균 속도가 그만큼 빨라진다.
+➀ 가, 나, 다 ➁ 가, 다
+➂ 나, 라 ➃ 라
+➄ 가, 나, 다, 라
+정답: ①
+[2013년 주관식]
+16. 농도 의존형 항생제를 두 가지 쓰시오.
+답: Aminoglycoside, Quinolone
+86
+55세 여자 환자가 장 절제술 후 상대정맥 카테터 유치 도중 고열이 발생하여 시행한 혈액배양검사상 그람양성균이 자랐다. 이 균의 항생제 감수성 양상을 보고 적절한 항생제를 선택하시오
+Ampicillin R, Oxacillin R, Ciprofloxacin S, Ceftriaxone S
+① ciprofloxacin
+② ceftriaxone
+③ oxacillin
+④ vancomycin
+⑤ clindamycin
+카테터 감염 관련된 그람 양성균은 S.aurues라고 생각됩니다.
+S.aurues가 oxacillin에 내성을 보이면 vancomycin을 사용합니다!
+25) 중심정맥관 관련 감염 : Vancomycin 적응증 (9번 학습부 27p), 관련 균 (18번 학습부 8p)
+S. aureus – gram(+) : 본 학습부 3p, 11번 학습부 7p
+17ま, 18pま, 19pま,20pま<S.aureus에 대한 Killing effect 그래프>
+→ 그래프에서 penicillin의 killing effect가 가장 높으나(균수가 가장 단시간에 감소하므로), 대부분의 S. aureus는 penicillin에 내성을 갖게 되었음. *내성 생기는 기전 : penicillinase를 낸다.
+따라서 그 다음으로 killing effect가 높은 nafcillin, cefazolin 등이 적합하다. (vancomycin의 경우는 killing effect가 상대적으로 떨어져서 적절치 않음. 어쩔 수 없을 때 사용)
+MRSA : 모든 Beta lactam계에 내성이 있으므로
+(Penicillin binding protein, PBP 변화가 원인)
+이 경우는 어쩔 수 없이 Vancomycin 사용하지만
+MSSA에는 activity 낮아서 사용하면 안 된다.
+(killing effect 낮고 mortality 높으므로)
+MSSA : Cephazolin 이나 Nafcillin을 사용!
+[2017년]
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이

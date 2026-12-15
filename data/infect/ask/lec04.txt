@@ -1,0 +1,3896 @@
+감염학 - 윤나라 교수님 4-1번
+포도알균, 사슬알균 (2026/05/13)
+(+25년 44번 문항 오류에 대한 추가해설 작성했습니다. 또한 42번, 86번은 거의 비슷한 문제로 복원되었는데 이 또한 복원 오류인 듯 합니다.)
+텍스트 위주로 구성된 내용 중에서 Staph aureus 병변 분류(표면/독소/침습)나 MSSA/MRSA 항생제 선택, Streptococci 그룹별 특징 같은 부분은 표로 따로 정리해두면 암기에 도움이 될 것 같습니다
+Staphylococcal Infection 포도알균 감염
+[ 목 차 ]
+Ⅰ. Gram(+) Bacteria의 분류
+Ⅱ. Staphylococcal Disease
+Introduction
+2. Toxin mediated disease
+1) Staphylococcal scaled skin syndrome ( SSSS , 4S )
+2) Staphylococcal food poisoning
+3) Toxic shock syndrome ( TSS )
+3. Superficial infection
+4. Invasive staphylococcal infection
+1) 치료 및 항생제
+2) case 문제
+Streptococcal Infection 사슬알균 감염
+[ 목 차 ]
+Ⅰ. Streptococcus의 분류
+Introduction
+Ⅱ. Streptococcal Disease
+1. Gram(+) positive cocci
+2. Streptococcus 분류
+3. Group A β-hemolysis Streptococcus
+1) Streptococcal pharyngitis
+2) Impetigo
+3) Erysipelas
+4) Necrotizing fascitis
+5) Streptococcal Toxic Shock Syndrome ( STSS ) 王19pま
+2. Streptococcus Group B
+1) Streptococcus agalactiae
+3. Streptococcus Group C, G
+4. Viridans Group of Streptococcus
+5. Streptococcus pneumoniae 王19pま
+- Antibiotics against Streptococcus
+6. Enterococcus species
+Staphylococcal Infection 포도알균 감염
+Staphylococcal infection은 매우 중요. 아주 흔하고 중요한 감염이다. 감염은 흔하고 치사율이 높지 않은 경우, 치사율이 높지만 흔하게 발생하지 않는 경우가 있음. 후자의 대표적인 예는 Neisseria meningitidis임. Staphylococcus는 매우 흔하고, 치사율이 높은 경우와 아닌 경우 다양하게 존재.
+Ⅰ. Gram(+) Bacteria의 분류
+Gram positive = Gram 염색 시 보라색
+Cocci는 동그란 모양
+G(+) 균은 대부분 cocci, G(+)가 임상에서 문제가 많다. Staphylococcus와 Streptococci가 대표적.
+G(+) rods도 임상적으로 나오긴 하나 드물다. (위 6가지) 이름은 알고 있어야 한다(시험엔 잘 안 나옴)
+Clostridium difficile(앞 시간에 배움), Listeria(뇌수막염 원인균, 임산부에서 감염 위험 높고 태아에게 치명적), Corynebacterium(wound culture에서 동정 흔함)
+26pf) 임산부 Listeria 감염 case 언급하시며, 임상적으로 G(+)인데 Rods면 떠올려야할 것들은 알고 있으라고 하셨습니다.
+-> 횡성 한우(날고기) 먹고 남편은 멀쩡했으나 임산부는 감염 후 fetal death한 case.
+G(+) cocci는 catalase 시험에 반응 여부로 분류: H2O2 뿌렸을 때 거품 올라오면 catalase (+) 안 올라오면 (-)
+catalase (+) : Staphylococci (cluster, 포도송이모양)
+- coagulase (+) : S. aureus 21, 23, 26Pま 응집반응을 보임, 심각하고 흔하게 감염을 일으킴.
+→ 정말 잘 알아야 하는 중요한 균, 매우 흔하고 증상이 경한 것부터 중한 경우까지 다양하기 때문에 감염내과에서 가장 중요한 균이다. (mbti로 치면 ENTJ 같이 막강한 균.. 26)ESTJ? ESTP?)
+- coagulase (-) : S. epidermidis, S. capitis, S. hominis, (CNS**; 약한 균)
+→ 피부 상재균, s. aureus가 일으키는 질환과 같은 질환 일으키지만 병독성이 약한 편; 아주 큰 문제를 일으키지는 않지만 빈번 ex. catheter, op site infection
+**CNS : Coagulase Negative Staphylococci
+catalase(-) : Streptococci, enterococci (pair, chain 모양)
+1. Introduction
+S. aureus는 미생물학자, 감염내과에서 아주 중요한 연구 주제. 코를 판 손을 화상 환자의 점막이 노출된 상처 부위에 갖다 대는 것은 생명을 위협할 정도로 위험한 짓이다. 그만큼 S. aureus는 우리 몸에서 매우 흔한 상재균이지만 화상 환자에게 S. aureus는 아주 위협적인 존재.
+- frequent colonizer of the skin & mocosa ( nares[m/c], vagina, axilla, perineum ... )
+: nares에 가장 많이 산다. 23Pま 우리 몸 전신에 normal flora로 서식하다 장벽이 깨지면 침범을 한다. 그래서 면역 체계에 문제가 있을 시 몸 곳곳에서 다양한 문제를 일으킨다.
+복강 내에는 복강 내 세균인 enterobacteriaceae가 더 main이지만 s.aureus도 존재
+이외에 divice related infection을 일으킬 수도 있다.
+- one of the most common bacterial pathogens in hospital acquired and community acquired infections
+: S. aureus는 우리 몸에 colonization되어 있으므로 지역사회 감염과 병원 내 감염에서 모두 흔한 원인균이 되지만 각각에서 항생제 내성 정도가 다를 수 있다. 주로 지역사회 감염에서는 MSSA(methicillin-susceptible S. aureus), 병원 내 감염에서는 MRSA(methicillin-resistant S. aureus)가 흔한 원인균이다.
+26pf) S.aureus 치료 시 항생제 선택 순서 (뒤에서도 반복해서 나옵니다)
+penicillin 가장 먼저 고려(하지만 현존하는 S.aureus는 대부분 penicilllin에 내성을 가짐)
+→ methicillin/oxacillin/nafcillin 사용(임상 사용은 nafcilin)
+→ 위의 약에 내성을 가질 경우(MRSA), vancomycin을 3순위로 고려
+23‘) 병원 내 감염의 예시- femur neck fracture로 수술을 받았는데 입원 중에 pneumonia 발생
+skin colonization이기 때문에 그 자체로 특별히 해가 되지 않을 수 있으나 이것이 pathogen으로서 역할을 한다면 병원 내 감염이나 community acquired infection도 일으킬 수 있는 균주로 알려져 있다. 임상에서 많이 접할 수 있다.
+S. aureus infection은 크게 세 가지로 분류:
+1) superficial infection
+2) toxin infection
+3) invasive infection(가장 심각)
+Ⅱ. Staphylococcal Disease
+1. Superficial infection → skin, soft tissue에 문제, 심각하지 않음. 제일 흔하다.
+2. Toxin mediated staphylococcal infection → 균 자체가 아니라 이미 만들어진 Toxin에 의함, 항생제 치료를 요하지는 않는다.
+3. Invasive staphylococcal infection → 심각함, 여러 군데에 invasive하게 감염
+⇒ 1,3 : 균 자체가 동정됨 // 2 : 균보다 toxin에 의한 문제 (ex. food poisoning, diarrhea)
+26초) 4-2 학습부에서 피부연조직 감염에 대해 다룹니다. 함께 학습해주세요.
+1. Superficial infection local infection
+- 경한 상태로 입원이나 항생제 사용을 요하지 않을 수도 있다.
+- S. aureus는 피부나 코, Lower GI tract, Vagina등에 살고 있기 때문에 이러한 감염을 일으킬 수 있다.
+→ 농가진이나 모낭염을 일으킬 수 있음.
+follicle 내 S. aureus가 colonization되면서 농을 만듦 밑의 종기나 옹은 더 심각한 피부 감염의 경우
+Impetigo(농가진) 21pま
+원인균: S. aureus , S.pyogens
+Folliculitis (모낭염)
+항생제 쓰지 않아도 호전
+Tx. mupirocine 연고
+밑의 사진처럼 cellulitis의 형태로도 발현될 수 있다. 한 쪽 다리가 빨갛고 부어있음.
+Furuncle (종기)
+Tx. Pus Incision and drainage, 항생제
+Carbuncle (옹)
+Tx. Pus Incision and drainage, 항생제
+Cellulitis (봉와직염)
+Tx. 항생제
+⇒ Impetigo, Foliculitis의 경우 국소적으로 있기 때문에 짜주고 연고 바르면 된다. 아래 사진들 같은 경우, 경험적 항생제 사용: Cefazolin, Nafcillin
+⇒ Furuncle, carbuncle은 IND(Incision & drainage)가 필요(수술적 처치)
+⇒ Cellulitis 는 tissue를 떼어내지 않는 이상 균 동정하기 힘듦. 경험적으로 피부 상재균이면서 병원성이 강한 S.aureus를 의심하고 항생제를 사용한다.
+cellulitis 사진을 보면 발가락 상처(portal of entry)를 통해 infecton된 것을 알 수 있다. heat, tenderness, swelling 나타남.
+2. Toxin mediated disease 각 질환별 toxin이름 주관식 있다면 낼만큼 21pま
+Staphylococcal scaled skin syndrome, Staphylococcal gastroenteritis, Toxic shock syndrome
+1) Staphylococcal scaled skin syndrome ( SSSS, 4S ) 22, 25, 26Pま
+: 요즘에는 보기 힘든 병 (선진국에서 보기 힘들고 개발도상국에서 흔함; 위생상 어려움 있을 때 생김), 정상 면역에서는 잘 발생하지 않는다(주로 어린아이나 고령자, 면역저하자에서 발생).
+skin barrier인 피부가 벗겨짐으로써 생기는 2차 감염이 문제가 됨.
+(1) 원인 : S.aureus의 Exfoliatin toxin A&B 25Pま에 의해 피부가 벗겨짐 (Burn에 준하여 치료함)
+(Exfoliatin의 ’Ex-‘를 보고 피부임을 생각해야 한다. 2가지 종류의 toxin 이름 알고 있어야 함.)
+(2) 특징 : 전신적으로 피부가 벗겨지는 양상의 dermatitis를 일으킴
+신생아, 어린이(주로 5세 미만의 아이들), 고령의 면역력이 저하된 사람
+젊은 건강한(면역 정상인) 성인은 잘 생기지 않으나 생기면 예후가 좋지 않음
+피부가 벗겨져 수분소실이 많고 전해질 imbalance (2차 세균 감염 가능) 10일 이내 resolve되는 경과
+(3) mortality: sepsis, hypovolemia가 주 원인 → 피부가 벗겨지면서 2차 세균 감염 발생이 원인
+(4) 치료: 피부가 벗겨져 수분소실이 많고 전해질 imbalance (2차 세균 감염 가능)
+10일 이내 resolve되는 경과, 기본적으로 보존적 치료, 2차 세균 감염 있을 시 필요한 경우에만 항생제 투여
+skin barrier 깨짐 화상치료와 동일, 2차 감염 방지를 위한 항균치료
+(toxin에 대해서 항생제를 쓰는 것이 아니라 벗겨진 피부를 통해 세균 감염되는 것에 대한 항생제 치료)
+2) Staphylococcal gastroenteritis (=Food Poisoning ) 23,25,26Pま 21Pま(무조건 국시출제)
+- 원인 : S.aureus or Bacillus cereus 의 enterotoxin 25Pま (heat stable) in the food vector
+- 증상 : Non-inflammatory diarrhea (미리 만들어진 toxin이 문제가 되는 것)
+전신적 fever 없거나 미열, rash 없음
+- 치료 : No antibiotics (toxin이 문제니까 항생제 사용할 필요 없음) 22,23Pま
+Hydration, nausea 등 증상에 대한 치료(symptom control) (지사제, 복통 완화 등)
+- 잠복기 : 2-6hr의 짧은 잠복기 22,23Pま
+<Case> 25pf) 항상 출제되고 다 맞으라고 내는 문제, toxin 이름 중요(장이니까 enterotoxin!)
+▪ 25/F
+▪ Abdominal pain, vomiting, diarrhea
+▪ 내원 4시간 전에 샌드위치를 먹음 (세균이 문제가 아니라 enterotoxin이 문제를 일으킴)
+▪ 샌드위치를 먹은 다른 사람들도 증상이 생김 → 4시간 전(잠복기)이 굉장히 중요한 포인트! 23Pま
+3) Toxic shock syndrome( TSS ) 23Pま (주관식이면 출제) 25pf) 알고 있어라
+TSS가 유명해지게 된 계기는 탐폰 사용 후 fever, multiorgan failure 생긴 여성들이 많아짐. 과거에 장기간 탐폰 사용하고 교체하지 않아 TSS가 발생한 케이스가 있었으나 현재는 거의 없음.
+→ syndrome은 disease와 다르게 여러 가지 임상 증상을 묶어서 이야기하는 것
+뒤에 Streptococcus에서 다시 나온다.
+(1) 원인 : TSST-1 (Toxic Shock Syndrome Toxin-1) 26Pま 21Pま Superantigen**
+** Superantigen : 대식세포 등의 APC에서의 처리과정 없이 직접 APC와 T-lymphocyte를 반응시켜 염증반응을 유도 → 환자가 급속도로 악화된다.
+- 탐폰을 장기간 교체하지 않는 여성에서 나타남
+- 생리기간 중 mucous memb.이 약해진 vagina에 급증한 S. aureus(normal flora)가 내놓는 toxin에 의한 전신 반응
+- 개인 위생을 철저히 하면 문제가 되지 않는다. (요즘에는 TSS가 거의 없음)
+- Primary site of infection이 benign이라고 할지라도 단지 toxigenic strain의 colonization만 있어도 충분히 발생(굉장히 severe한 코스로 진행 가능!)
+- syndrome은 일단 임상적 기준으로만 진단하기 때문에 명확한 ‘확진’이랄 건 없음!
+26초) 다음 페이지 26pf)에서 부가 설명합니다.
+탐폰 사진
+(2) 증상 22Pま
+→ Staphylococcus가 항상 발견되는 것은 아니지만, 이런 증상을 나타내는 경우 TSS라 한다.
+① Fever : 38.9도 이상의 고열
+② Hypotension 저혈압
+③ 전신적인 Diffuse macular rash(sunburn rash) 첫 2일
+→1-2주 후 subsequent desquamation(including the palms and soles)
+- 손바닥, 발바닥이 붉고(sunburn like rash)
+- 1~2주후 껍질이 벗겨짐 (desquamation)
+- TSS 가 호전되면서 나타나는 증상
+④ Multisystem involvement : hepatic (liver enzyme 증가)→failure!
+hematologic (WBC, platelet 수 감소)
+renal (Creatine 상승)→failure!
+mucous membranes (점막 허물어짐)
+gastrointestinal (nausea, vomiting, diarrhea )→GI symptom!
+muscular ( myalgia 근육통 )
+CNS ( mental 변화, 어지럼증 )
+→위의 증상들이 shock과 함께 동반
+* S. aureus에 의한 TSS는 이제 임상적으로 흔하지 않다. Streptococcal TSS는 좀 더 흔하다.
+26pf) 예전에는 진단 기술이 발달되지 않아서 위와 같은 유사 증상을 보이면 일단 TSS라고 생각했었는데, 요새는 유사 질환들을 세세히 감별할 수 있게 되면서 TSS로 진단되는 경우가 거의 없어졌다. 아래 ⑤에 해당하는 질환들도 같은 임상 증상을 공유하는데, 아래의 것들이 모두 아닌 것으로 확정(배제 진단)된 경우에 TSS로 진단하는 것.
+→ 증상이 모두 나타나는 것으로 진단을 하는 것이 아니고 몇 가지의 증상이 나타날 수 있는데, 기본적으로 Fever와 Hypotension이 무조건 있다. 23Pま 균이 아니고 toxin에 의한 것이기 때문에 검사학적으로 증명이 어렵다. 그래서 이런 증상 중 다른 물질에 의한 감염이 아닌 것으로 확인이 되면 TSS로 진단할 수 있다.
+⑤ Rickettsia, Leptospira, measle – 음성 25Pま
+: 위의 증상이 나타나는데 Rickettsia, Leptospira, measle과 같은 다른 감염 배제 시 TSS 생각해 볼 수 있다.
+** Streptococcal toxic shock syndrome (STSS) 뒤에나옴
+- 반드시 Streptococcus 균이 발견 되어야 함 (만약 균이 발견 안되면 그냥 TSS!)
+- 원인이 Superantigen이란 점은 동일
+- STT와 진단기준 자체가 아예 다름
+23pf) ①과 ②증상은 기본적으로 있어야함
+(3) 치료
+- shock인 상태에서 fluid 보충 적극적으로 해줌, 대증치료, 보존적 치료
+- 필요한 경우 inotropics 적용
+- 특별히 항생제 치료가 필요하지는 않다.
+3. Invasive staphylococcal infection 17,21,25ま 26Pま (m/c , 치명적)
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 23ま20ま19Pま18ま
+중심정맥관 등 long term catheter로 chemotherapy하는 환자들에서 주로 발생. 혈액으로 바로 연결되므로 균주가 들어가기 쉬움(ex. 환자의 피부나 의료진의 손) ⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자 피부나 의료진 손의 S.aureus가 Catheter 통해 침입
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염 원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis 도 흔하다
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길 수도 있고 삽입 부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!! 23ま
+26pf) 전신 증상 control과 함께 portal of entry부터 제거해야함. (균이 득실득실..)
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+2) Infective Endocarditis (Heart valve vegetation) 23Pま 19, 20Pま
+- acute endocarditis의 원인 중 1위는 S. aureus
+- blood culture에서 S.aureus가 나오면 1/4은 endocarditis를 동반한다-가이드라인
+(한국보단 외국에서 더)
+- 심장 valve안에 균이 서식; vegetation을 만든다. → 위험하다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+→ 특히 CNS에서 brain infarction을 일으키며 Heart failure를 일으킬 수 있다.
+- 혈액에서 S. aureus가 발견되면(bacteremia), 반드시!! 꼭!! transesophageal echocardiogram(심초음파) 25Pま, 23Pま, 17ま실시 (trans-thoracic echocardiogram로는 안나올 수 있다)
+→ 그만큼 endocarditis를 잘 일으킨다.
+3) Musculoskeletal infections
+- arthritis(관절염), osteomyelitis(골수염), pyomyositis(화농성근육염), cellulitis..(어디까지 침범하는가에 따라)
+26pf) inflammatory arthritis와 infectious arthritis 중 후자의 경우임. 피부 상재균이 inoculation 된 셈.
+무릎 치료로 주사 맞거나 허리에 침 맞다가 피부에 있던 S. aureus가 따라 들어가 arthritis 생기기도 함(m/c) 25ま 26초) 해당 감염 경로가 문제로 출제되었으니 익혀두시기 바랍니다.
+- 가장 흔한 원인균 S. aureus
+4) CNS infection *지역사회 감염(community acquired infection): 우리의 생활 환경 내에서 일어나는 감염 *병원 내 감염(nosocomial infection): 병원 내에서 일어난 감염
+26pf) 요새는 요양원 등 의료 시설의 범주가 확대되며 nosocomial infection에서 ‘health care-associated infection’으로 의미가 확장됨
+- meningitis, brain abscess -> 병원 내 감염(nosocomial infection); health care-associated infection
+- meningitis: community acquired는 흔하지 않음, 주로 병원 내에서 수술 후 감염
+meningitis가 아닌 CNS 감염에서 metastatic infarction을 일으켜 septic emboli를 만드는 경우는 community acquired도 가능하다.
+- CNS infection에서는 MSSA의 경우 BBB를 통과할 수 없는 cefazolin대신 nafcillin을 써야하고, MRSA의 경우 teicoplanin 대신 vancomycin을 사용해야 한다. (해부학적 진단의 중요성) 23Pま
+26초) 본 학습부 11~12p.에서 설명
+수술 후 발생하는 경우 MRSA가 문제가 됨 21Pま, 만약 community acquired로 생겼으면 가장 흔한 원인균은 S, aureus가 아닌 streptococcus pneumoniae (뒤에나옴)
+- 머리 수술(뇌출혈 등) 후 / Hematoma drainage 과정에서 감염된 경우 또는 metastatic infection인 경우가 많다.
+5) Pneumonia, Empyema
+- Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA가 많다 ) 25ま
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 25ま 17ま21Pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+6) Urinary tract infection
+- UTI가 있을 수 있으나 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없다. → poly catheter, 혹은 Bacteremia의 합병증으로 kidney를 침범한 UTI일 경우(2차 감염)에만 해당
+- S. aureus가 통상적인 ascending UTI 일으키는 경우는 흔하지 않다. 차라리 항문 근처의 E. coli 와 같은 장내세균에 의해서 발생하는 경우가 많음.
+- S. aureus가 urine culture에 나오면? Nosocomial infection(비뇨기과적 시술 이후)일 가능성 높음!
+→ 통상적 UTI(asc. infection) 경로와 다름. asc, infection은 장내세균에 의한 UTI에서 흔한 경로.
+: 혈행성 감염; secondary infection (S. aureus가 urinary tract이 아닌 다른 portal of entry로 들어와 bacteremia상태로 있으면서 metastatic infection을 일으켜서 kidney를 침범해 secondary로 UTI가 되는 경우) 또는 Foley Catheter 사용 시 오염되었을 확률이 높다. 23Pま25Pま
+∴ 전신 어디에나 어느 장기에나 감염을 일으킬 수 있다. 또한, S. aureus bacteremia 심해지면 septic emboli를 만들어서 Infarction을 일으킬 수도 있음.
+26pf) 병동 입원 환자가 septic embolism 때문에 전조 증상 없이 갑자기 죽기도..(막을 방법이 없다. 보호자에게 사전 설명 필요함). 특히 endocarditis가 생기면 더 확률이 높음!! 초기에 endocarditis를 확인하는 게 중요한 이유.
+7) 치료 23ま20ま18ま
+- Portal of enrty부터 찾고 원인 병소 제거 19,22,23,25Pま ( ex. IV devices, prosthetic devices)
+ex1. histroy taking으로 감염 경로가 무릎 관절 주사 때문임을 확인
+ex2. Catheter, devices(인공 관절, 인공 심장 판막 등) 관련 감염이라면 무조건 제거하는 것이 원칙 (biofilm 형성)
+ex3. abcess 있으면 제거해야함 (균이 드글드글..)
+- Infective endocarditis 여부 확인 (심초음파 필수)
+Metastatic infection 여부 확인
+26pf) 뇌로 갔는지 등을 확인해야하는데, 24시간 계속 관찰하고 있을 수는 없다. 환자 상태 모니터링하고 있다가 meta 발생하면 빠르게 인지하고 처치해주는 게 최선
+- culture를 통해 균이 죽었는지 follow up →bacteremia 동반 시 2-3일에 한번 정도는 blood culture follow up, 그 외 joint fluid, CSF 등 follow
+- MSSA인지 MRSA인지 확인 후 치료할 것. (밑에 항생제 부분과 같은 내용)
+ex)
+endocarditis → valve의 vegetation 제거
+prosthetic joint → prosthesis 제거
+Abcess → 제거
+Catheter related infection → Catheter 제거 등등
+→혈액에 S. aureus 존재 시 전신에 metastatic infection 여부 반드시 확인! 22Pま
+ex)endocarditis-심장 echo통해 확인
+골감염- bone scan 시행
+Endophthalmitis-안과 검진
+8) 항생제
+(1) antibiotics treatment 23ま20ま18ま22,23,25Pま
+- choice : MSSA인지 MRSA인지 -> 옥사실린, 메티실린 감수성 확인
+- MSSA (methicillin susceptible S.aureus) : nafcillin, cefazolin (1세대 cephalosporin)
+- MRSA (methicillin resistant S.aureus) : vancomycin, teicoplanin
+⇒ 이것들도 안되면 linezolid
+(cefazolin, teicoplanin; BBB통과 X)
+26pf) cephalosporin은 1세대가 2세대보다 좋고, 2세대가 3세대보다 좋은 것 아니다. 적용 spectrum이 다른 것일 뿐.
+25, 23pf) MSSA의 임상적 drug of choice는 nafcillin과 cephalosorin으로 알아두자!
+cephalosporin은 세대별로 적응증이 다르다. 1세대 cephalosporin(ex. cefazolin)이 s. aureus의 drug of choice. 3세대는 오히려 능력이 떨어진다.
+(2) 항생제 쓰는 기간
+- simple bacteremia : 14 days metastatic infection이 없고 follow up culture에서 균이 안정되었을 경우 원인병소 제거와 항생제 투여가 신속하게 이루어져 S. aureus가 더 이상 blood에서 발견 되지 않는 경우
+- complicated bacteremia : (m/c) 4-8 weeks osteomyelitis, infective endocarditis, cns infection등 치료 힘든 경우
+→ 같은 미생물학적 원인균에 의한 bacteremia더라도, 해부학적 진단에 따라 기간이 달라진다. 관절이나 심장으로 항생제를 넣어야 하는 경우 충분한 양과 충분한 기간이 필요하다.
+※ Nafcillin vs Vancomycin 19ま23, 25Pま
+- MSSA infection에서는 nafcillin이 전반적으로 훨씬 효과적, 부작용도 덜하다!!
+- Vancomycin은 부작용만 조장, 대표적으로 신독성이 심하다.
+→‘Vancomycin이 더 우월하다‘는 잘못된 생각! 각각 적응증이 다르므로 정말 필요할 때만 써야 한다.
+25, 23pf) vancomycin은 내성 균주에만 쓰는 제한 항생제이다.
+※ Nafcillin vs Cefazolin 25Pま ⇒ CNS involvement 여부가 중요하다 (BBB 통과해야 하는가?) 21pま
+- 페니실린 계열에서 MSSA의 DOC는 nafcillin, Cephalosporin 계열에서의 DOC는 cefazolin
+- Nafcillin과 cefazolin은 비슷한 살균력, Cefazolin은 nafcillin보다 값싸고 적게 맞아도 되는 장점
+- CNS penetration : Cefazolin은 BBB통과 불가능
+→ CNS infection(meningitis, brain abscess)에는 무조건 Nafcillin 사용! 23, 25Pま
+cf) CNS infection에서는 vancomycin과 teicoplanin 중 vancomycin을 사용한다. Teicoplanin은 vancomycin에 비해 BBB통과 어려움.
+- inoculum effect : 균주가 많아지면 nafcillin이 훨씬 더 우수하다는 것이 증명 됨.
+⇒ severe infection에서는 nafcillin 선호
+⇒ 그러나 중증환자 외의 수많은 S.aureus infection에서 cefazolin 쓰는 것이 전혀 나쁘지 않다.
+→위 2가지의 차이가 있다. Nafcillin이 Vancomycin보다 더 우수하다.
+26pf) 임상에서는 inoculum effect로 항생제를 선택한다기보다는 BBB 통과 여부에 따라 선택한다.
+<Case>
+▪ Age/Sex : 79/F
+▪ Chief complaint :
+drowsy mental status(O : 내원 1일 전)
+▪ Present illness :
+8년 전 pontine infarction으로 Lt. side에 Grade IV의 motor weakness 발생
+4일 전 Lt. motor weakness 악화 gait disturbance 동반
+1일 전 febrile sensation과 함께 drowsy mentation으로 의식변화 보여 응급실 내원
+▪ MRI : brain에서 rt. mca와 aca territory에 multifocal infarction by septic emboli 소견
+▪ abdomen CT : rt. psoas m. abscess, L 2,3 level에서 discitis 소견
+▪ TT(transthoracic) echo: 정상
+▪ TE(transesophagus) echo : heart valve vegetation
+▪ blood culture : S.aureus
+▪ urine culture : S.aureus ⇒ S. aureus bacteremia로 secondary로 kidney involve
+→단독 X, bacteremia 합병증으로 인한 2차 감염
+▪ spondylitis, psoas m. abscess 에 대한 biopsy 결과: S.aureus
+S. aureus 동정되었으므로 Oxacillin에 대한 감수성 보기! 25Pま
+19ま
+⇒ MSSA임을 알 수 있다. 환자의 경우 CNS infection이므로 Cefazolin은 사용 불가! → Nafcillin 사용! 21,23Pま
+⇒ community acquired는 대부분 MSSA,
+hospital acquired는 대부분 MRSA
+현재는 community acquired도 MRSA가 많아지고 있다.
+균명 :　Staphylococcus aureus
+균량 : Many
+항생제
+결과
+μg/nl
+Habekacin
+S
+<=1
+Telithromycin
+S
+<=0.25
+Cefoxitin screen
+-
+Neg
+Clindamycin
+S
+<=0.25
+Gentamycin
+S
+<=0.5
+Oxacillin
+S
+0.5
+Ripamfin
+S
+<=0.5
+Tetracycline
+S
+<=1
+Vancomycin
+S
+1
+Quinopristin/Dalfopristin
+S
+<=0.25
+<Final Diagnosis>
+* complicated Methicillin susceptible S. aureus bacteremia (미생물학적 진단)
+- multiple cerebral infarction d/t septic emboli (해부학적 진단; 아래 5개 모두)
+- infective endocarditis
+- Rt. psoas muscle abscess
+- perispinal abscess, Discitis in L2-3
+- bacteriuria
+- Tx. : nafcillin 8주 쓰니 좋아짐
+⇒ Nafcillin or cefazolin 투여해야 하는데 CNS infection에 감염성 심내막염까지 있는 상황인데 cefazolin은 B.B.B.를 통과하지 못하므로
+26pf) 위 케이스에서는 환자가 좋아졌긴 하지만 원래는 Mortality 굉장히 높다.
+23’pf) 항생제 오남용하지 말자!!!
+Septic emboli
+우측 뇌에 광범위 infarction
+spondylitis, discitis (disc 내 검은 부분)
+Rt. psoas m. 내 abscess(근육 내 검게 보이는 부분)
+심장초음파에서 Heart vegetation
+Infective endocarditis
+위 환자는 허리 아파서 침 맞은 history -> spondylitis -> psoas m. 침범 -> bacteremia ->　brain infaction까지 간 케이스.
+위에 나오는 MIC 숫자 중요하지 않음(상대적 수치). 가장 중요한 건 Oxacillin에 susceptible한지 확인하는 것!! Oxacillin 감수성 확인! 25Pま
+위 case는 oxacillin에 susceptible하므로 MSSA 균주 -> 항생제 치료는 nafcillin(brain 침범했으므로 cefazolin 말고 nafcillin 사용!-BBB 통과가능한 약 선택할 것)
+cf) 퇴원 후 경구항생제로 교체할 경우에는 어떤 항생제 사용?
+->　susceptable 하고 경구 흡수율이 좋은 amoxicillin, trimethroprim/sulfamethoxazole 사용 가능.
+WBC many -> 백혈구가 많다는 것은 좋은 검체라는 뜻
+Blood culture, Urine culture, Bone biopsy 모두 S. aureus 검출
+CNS 감염은 거의 다 catheter related infection. 치료는 MSSA인 경우 cefazolin or nafcillin, MRSA의 경우 vancomycin or teicoplanin. 병원 내 감염(catheter related, wound infection 등)은 MRSA인 경우가 대부분. 따라서 CNS 감염 시 치료는 vancomycin이나 teicoplanin 사용하는 경우가 많음.
+Streptococcal Infection 사슬알균 감염
+Gram(+)Cocci 균 중에 Catalase(-)인 Streptococcus의 Infection에 대한 내용입니다.
+23‘pf) staphylococcus보다 순한데 균주 자체가 다양
+→교과서에서 가져온 표(25 강의안에 없습니다), Streptococcus는 그룹을 나눌 때 이렇게 hemolytic pattern과 Lancefield group, 2가지 방법으로 grouping을 할 수 있다. 예를 들어 그룹 a,b,c,g는 β에 속하고 그룹 d는 enterococcus가 속해있고 그룹 a,β면 Streptococcus pyogenes이다. 그냥 이런 게 있다고만 알고있자.
+강의안에 첨부된 그림입니다. 붉은 박스 안의 균종에 대해 배웁니다.
+Ⅰ. Streptococcus의 분류
+1) Classification by hemolysis pattern (알고는 있어야 함-암기법!)
+① α-hemolytic (partial hemolysis) : S. pneumoniae, Viridans streptococci ⇒ ( 알파! )
+② β-hemolytic (complete hemolysis) : S. pyogens , S. agalactiae, S. equisimilis ⇒ ( 베컴! )
+③ γ-hemolytic (non hemolysis) : Enterococcus, Peptostreptococcus
+※ 위의 hemolysis pattern으로의 분류보다 lancefield classification을 더 많이 사용한다.
+2) Classification by antigen difference of cell wall (Lancefield classification)
+* group A,B,C,G : β-hemolytic streptococcus
+* group D : Enterococci (다른 streptococcus와는 다른 양상을 보인다.)
+① group A : S. pyogens
+② group B : S. agalactiae
+③ group C : S. equisimilis
+④ group D : Enterococci, S.bovis
+⑤ group G : S. canis
+⑥ no group : S. pneumoniae, Viridans streptococci
+26pf) 이런 분류는 감염내과 시험에는 내지 않을 거에요. 그냥 이렇게 분류를 한다~ 미생물학에서는 나올 수 있겠죠? (학생들이 문구점 알파와 베컴을 알고 있어 행복하신 윤나라P)
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus 19ま
+*시험문제는 이그룹에 속한균이 무슨균인가 물어보는게 아니라 이 균이 어떤 문제를 일으키는가 하는 방식으로 낸다.
+- 대표균 Streptococcus pyogens(꼭 알아야 돼요..) 19pま20ま 21,22,23,25Pま
+<- chain 모양
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일 전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 (+) (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침(-), 가래(-), 수양성 콧물(-): 감기증상(-), 과거력(-)
+▪ 신체검진
+양측 편도 종대(+), 삼출(+),
+경부 림프절 종대 (+)
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま) 사진 23ま
+⇒ 양측 편도 커져 있고 삼출물(+)
+D/Dx. Virus, Streptococcus 감별 19ま21,23Pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+대부분 성인들의 인후염은 viral infection / bacterial pharyngitis는 아기나 젊은 성인들에게 잘 생김.
+위 case에서 Viral infection이 아니라 Streptococcal pharyngitis라 진단할 수 있는 감별점은
+① 젊은 나이 ② 기침, 가래, 콧물 증상 없음 ③ 삼출물
+26pf) 소아에게서 호발하는 scarlet fever(성홍열)의 원인균이 바로 streptococcus pyogenes! 소아나 젊은 성인은 항생제 치료 고려하고, 성인의 경우 인후염에 항생제 치료가 불필요하다(viral infection임).
+EBV도 젊은 사람들에게 생기는 exudate를 만드는 phayrngitis를 유발하긴 하지만, 이건 항생제 불필요.
+1) Streptococcal pharyngitis 19Pま20,25ま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(사람 대 사람으로 콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 성홍열은 격리가 필요)
+항생제 사용 안하면 complication 생긴다!
+- Cx. ⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess(제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever (요즘 보기 힘듦)12ま, Acute glomerulonephritis (콜라색 소변)
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 대학병원에는 X. 인후염에 항생제 써야하는지 판별하는 가장 쉽고 빠른 방법. 1차 병원에서 유용할 것.
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx. 23ま
+⇒ penicillin (DOC) 항생제 투여 꼭 필요!! 사슬알균은 항생제 내성 거의 없음
+penicillin이 시중에 많이 없어서(돈이 안돼서 제약회사에서 생산을 잘 하지 않음) 조금 더 광범위한 항생제인 augmentin, ceftriaxone, amoxicillin 23Pま을 어쩔 수 없이 사용
+26pf) penicilin을 사용할 수 있다는 말은 왠만한 penicillin, cephalosporin 계열 항생제를 사용할 수 있다는 말!
+*Viral infection vs GAS(Group A β-hemolytic Streptococcus) 구별
+→ Viral이면 항생제 필요 없이 보존적 치료 / 세균감염에 의한 것이라면 항생제 필요
+GAS 시사: modified Centor’s criteria
+-tonsillar exudate
+-fever
+-cervical lymphadenopathy(통증을 수반한)
+-abscence of cough
+→ 이 중 3개 이상 조건 만족 시 Streptococcus에 의한 감염 가능성이 있다고 판단해 항생제 투여!
+→ Viral infection의 경우 기침, 콧물 동반하고 결막 충혈이 있거나 구강, 편도 주변 ulcer가 있을 수 있다.
+2) Impetigo 22Pま19Pま- Impetigo는 원인균이 2개!
+- Most superficial pustular skin infection
+- 원인균 : Staphylococcus aureus, Streptococcus pyogenes →둘 다 가능!
+- Tx. ⇒ (배농 후) Mupirocin ointment (전신 항생제를 쓰지 않는다.) → 이걸로 해결이 되지않으면
+1st cephalosporin(PO)이나 penicillin(주사-IM,IV)을 사용한다.
+oral 1st Cephalosporin (원인균이 Staphylococcus aureus 일 때)
+Penicillin (S.pyrogen이 원인균이면 페니실린을 쓰면 충분하다.)
+Macrolide (for PC allergic patients)
+26초) 교수님께서 cephalosporindms 경구로, penicillin은 주사한다고 말씀하셨는데, 찾아보니 penicillin 계열도 일반적으로는 amoxacillin-clavulanate처럼 경구 투여를 한다고 합니다. 하지만 아주 특수한 경우(중증 합병증 위험, 환자가 약을 챙겨먹지 못하는 경우)에서는 IV나 IM으로도 사용한다고 하네요.
+<Case-2>
+⇒ 질환명은? Impetigo
+=> 원인균 : Staphylococcus aureus,
+Streptococcus pyogenes
+Tx. Mupirocin ointment,
+oral 1st cephalosporin, penicillin(amoxacillin), macrolide(페니실린 allergic patients)
+<Case-2>
+⇒ 질환명은? Erysipelas(얕은 연조직염) 26Pま
+⇒ 원인균은?
+Streptococcus pyogenes 만!!!
+S.aureus는 안 함!
+→pyrogen이니까 penicillin
+→단독으로 나타났을 경우 penicillin 1회 투약으로 dramatic한 치료효과, cellulitis와 구별
+<Case-3>
+23,25,26Pま 시험문제 출제
+- Age/Sex : 61/F
+- C/C : pain swelling on Lt. foot
+- Underlying d's : DM
+오자마자 BP가 너무 떨어졌었음, lab finding 안좋음
+⇒ necrotizing fasciitis인데
+비브리오나 에어로모나스가 아님
+⇒ streptococcus로 간주
+⇒ 이때 환자 상태도 안 좋음
+=> Streptococcal toxic shock syndrome 동반!
+(13년) Erysipelas의 특징? (Cellulitis와 감별)
+- S.pyogenes에 의해서만 발생(S.aureus는 없다)
+- margin이 뚜렷, 불난 것 같은 얼굴 발진
+- deep dermis 아닌 superficial까지 침범
+26pf) Necrotizing fasciitis의 가장 큰 특징은 혈압 감소. vital unstable하다는 것! 환부는 국소적일지라도 증상은 굉장히 위험함. → Toxin이 함께 나오기 때문이다.
+S. aureus의 TSS의 경우, toxin에 의해서만 증상 유발된 것(탐폰 사례, 균 동정 X). 하지만 S. pyogenes에 의한 병변에서는 균 자체가 동정될 뿐만 아니라, 독소도 발견된다. (Bacteria+toxin mediated 임: 균 감염+toxic shock syndrome이 동반)
+3) Streptococcal Toxic Shock Syndrome ( STSS ) 18,19,23,25,26王Pま (시험에 반드시 낸다! 특히 치료 중요!!) (매년 시험에 내는 주제!!) 23ま
+- 1차 진료 기관에서 봐야 하는 질병이기 때문에 모두가 알아야 한다.
+- 임상에서 SSSS 보다 훨씬 많다.
+⇒ S. aureus와 다르게 Streptococcus pyogenes가 증명 되어야 한다.
+⇒ 이 경우 간 효소 수치 오르고 BP 떨어진다.
+Staphylococcal toxic shock syndrome과 다르게 pyogenes 감염과 toxic shock이 동반된다.
+- Superantigen : pyrogenic exotoxin A,B,C(Superantigen) 21Pま
+갑자기 염증반응 일으켜 Shock
+- Sx. : 독소 생성 균에 의해 초기 shock 발생
+피부에 sunburn rash ⇒ S. aureus는 손, 발바닥 벗겨짐
+multiple organ dysfunction
+- Tx. 19,21,23,25Pま 23ま Q) 환자가 이러이러한 증상으로 내원, STSS 관한 설명 주고, 치료는?
+① IVIG (Intravenous Immunoglobulin) ⇒ penicillin외 추가적으로 초기에 고용량
+② penicillin(DOC) or ceftriaxone(penicillin 없는경우) + clindamycin 25,26Pま (혐기성균 항생제지만 균을 죽이려는 목적이 아닌 toxin 중화 위해서 투여함)
+Q) bp떨어지고 lab finding이 안 좋고 S. pyogenes가 동정됐다, 치료는?
+A) IVIG, penicillin+clindamycin
+26pf) “내가 약속할게요. 이거 시험에 낼게요. 모두 맞으라구!” STSS 치료는 무조건 보시기 바랍니다!!!
+Q) S. pyogenes 동정, lab finding 문제 없고 발만 문제
+A) penicillin만
+I. Isolation of group A streptococci (Streptococcus pyogenes)
+⇒ 반드시 균이 동정되어야 함!!! 균이 발견 안되면 그냥 TSS
+IA. from a sterile site ( 상재균이 없는 곳 : blood, CSF, joint, pleural/pericardial effusion - 균 나오면 무조건 pathogen → IA로진단)
+IB. from a nonsterile site ( 상재균이 있는 곳 : Urine, sputum, wound culture → 균 나온다고 무조건 pathogen은 아님 → IB로 진단)
+→ 문제에서 pyrogen이 동정됐고 혈압이 감소, 다른 장기 침범 소견이 있으면 STSS라고 진단
+II. Clinical signs of severity 22Pま
+A. Hypotension 19Pま( B.P 떨어짐 ) → 무조건 있어야 함!!
+B. ≧2 of the following signs ( multiorgan involve 3개 이상 )
+1. renal impairment Cr 상승 여부
+2. coagulopathy
+3. liver function impairment AST/ALT 상승 여부
+4. ARDS
+5. generalized erythematous rash
+6. soft tissue necrosis (necrotizing fascitis or myositis)
+-> 위 증상으로 TSS인지 아닌지 판단
+→강의안에는 2개 초과일 시 severe할 수 있다고 나와있으나 교수님께서 2개 이상이라고 강의하셨고 제가 찾아본 내용에도 2개 이상이라고 되어있어 학습부에는 2개 이상으로 작성하겠습니다.
+⇒ IA,IIA,IIB : definite case ( 확실히 STSS ) : IA에 BP가 떨어졌다면 다른 것 볼 필요없이 STSS로 보고 IVIG, penicillin 사용
+⇒ IB,IIA,IIB : probable case ( STSS 가능성이 있는 상태 )
+26pf) 올해 수업에선 2개나 3개와 같은 정확한 개수 언급 없이, necrotizing fasciitis와 clinical signs 중 ‘몇 개’가 동반되면 TSS가 왔구나 판단하고 ‘penicillin/ceftriaxone+clindamycin+IVIG’를 투여한다는 것을 알고 있으면 된다고 하셨습니다. 증상이 몇 개가 동반되어야하는지 보다, 치료법에 대해 중점을 두시고 강의하셨습니다.
+2. Streptococcus Group B ( β-hemolysis )
+- 대표균: Streptococcus agalactiae (aga → 아가, 아가에서 중요, group B → Baby)
+- Neonatal infection (m/c) 19,23Pま
+신생아에서 중요. 조산 가능성이 있는 산모의 산도 주변에 normal flora로 S. agalactiae 있는지 미리 검사해서 없애는 게 효과가 있는지에 대한 논쟁이 있다. 정확히 밝혀진 건 없지만 이 균종이 neonate에게 중요한 균임을 알아두자.
+- Adult 성인에서는 정형외과적 문제 발생시킴. 피부 상재균이라 연조직 감염도 일으킨다.
+: soft tissue infection 20Pま (cellulitis), osteomyelitis, arthritis
+meningitis, endocarditis(드물게 있다.)
+예시: 얼마 전 교수님께 척추의 C-spine 감염으로 온 입원환자가 있음. osteomyelitis이고 주변에 soft tissue infection이 있었음. blood culture에서 S.agalactiae가 동정됨. 초음파를 해봤더니 valve에 vegetation 있는 endocarditis → 이 환자는 원래 valve에 문제가 있던 환자였다.
+3. Streptococcus Group C, G ( β-hemolysis ) →23pf) 참고로만, 문제된 걸 본적이 없다
+- 대표균: S. equi, S. equisimilis(흔하지 않다.) 피부, 구강 상재균
+- 감염증 : Pharyngitis
+Skin and soft tissue infection
+Endocarditis
+osteomyelitis
+4. Viridans Group of Streptococcus ( α-hemolysis ) 21,23,25Pま(너무 중요)
+- 성인에서 infective Endocarditis 일으키는 가장 흔한 균 ! 26Pま
+1) 분류 → 여러 곳에 살지만, 특히나 구강 내에서 더 많은 문제를 일으키는 아이들// 치과 치료할 때, 혐기균도 같이 문제가 될 수 있어서 치과에서 Augmentin을 많이 사용
+- Mitis group : S. mitis, S. gordonii, S. oralis
+- Anginosus group : S. anginosus , S. intermedius
+cf) S. anginosus는 abscess를 잘 형성; 몸 어딘가에 abscess가 있을 것이라고 예상하고 찾아봐야 함
+- Salivarius group : S. salivarius, S. vestibularis
+- Bovis group : S. bovis
+- Mutans group : S. mutans (충치원인균), S. rattus
+→ 임상에서 종종 볼 수 있다.
+2) 질환
+- Normal residence : oropharynx, GI tract, dental plaque →주로 구강 상재균
+- Infection : Endocarditis, Meningitis, Dental carries
+⇒ endocarditis 일으키는 가장 흔한 원인 균 이라는 것이 중요! 21,23,25Pま
+⇒ invasive한 치과 치료 -> 구강 상재균이 bacteremia 일으킴 -> Endocarditis 발생 가능성
+- 이전 치료 지침: 심장판막에 문제가 있는 Risk factor가 큰 환자에게는 치과 시술 30분~1시간 전에 구강 내 상재균을 억제하기 위한 예방적 항생제 Amoxicillin or Ampicillin을 한 번 투여한다.
+(치과쪽 가이드라인. 예방적 항생제가 꼭 필요하지는 않다 라는 연구결과가 있다고 하셨습니다.)
+26pf) 현재는 예방적 항생제 복용이 필요하지 않다고 결론남. 가이드라인이 바뀌었다고 하셨습니다. 당연히 high risk 환자라면 먹는 게 나을 수 있지만 그렇지 않다면 굳이 그럴 필요 없다는 말!
+S. bovis : 소에 많다. 사람에게서 문제를 일으킬 때는 장의 polyp 제거 시 간혹 bacteremia를 유발하는 경우가 있음.
+- S. anginosus 22Pま : 임상적으로 은근 보임. polymicrobial infection(복합균감염), abscess를 형성
+S. anginosus가 혈액 배양에서 동정이 됐다면 abscess가 어딘가에 있을 가능성을 가지고 찾아야 함
+(13년) abscess에서 발견 될 경우 다른 곳에도 감염 있을 수 있으므로 CT찍어서 찾아봐야
+S. mutans : 치석에 많음. (한효주 뮤탄스~! 자일리톨껌 광고)
+5. Streptococcus pneumoniae ( α-hemolysis )17,19,25ま(정말 강조!!) 21,23,25,26Pま
+⇒ 성인에서 ① community acquired pneumonia, ② community acquired meningitis, ③ otitis media의 가장 흔한 원인균이 Streptococcus pneumoniae!!
+1) Respiratory tract infection
+- 대표균: S. pneumoniae - community acquired pneumonia 의 주 원인균
+( hospital acquired pneumonia의 경우 병원내성균이 주 원인균 )
+- 감염증 : Otitis media(중이염), Sinusitis(부비동염, 축농증)
+- Tx : Ceftriaxone (Penicillin에 내성이기 때문)
+2) CNS infection
+- 대표균 : S. pneumoniae (성인에서 가장 흔한 원인균)
+- 감염증 : Meningitis - Tx. : Vancomycin (다른 항생제에 내성이 많아 경험적 항생제로 사용)
+⇒ 보통은 한 균에서 항생제 susceptable한 기준이 하나인데, Streptococcus pneumoniae는 호흡기와 CNS 감염 시 MIC의 기준이 다르다. 그래서 같은 균이지만 항생제 사용도 달라진다.
+3) Less common
+- 감염증 : peritonitis, endocarditis, osteomyelitis, soft tissue infection →거의 없다.
+4) Prevention 19,20,21Pま →(세균인데 특이하게 예방접종이 있음)
+- pneumococcal vaccination (PREVENA™) 폐렴구균백신: 소아 필수예방접종
+건강한 성인은 따로 맞을 필요는 없다. 백신 시간에 자세히 다룰 것.
+소아용 13가, 성인용 23가 백신이 있다. 소아는 13가만, 성인은 둘 다 맞음
+- 적응증 : 65세 이상 고령 (평생1번)
+65세 미만 만성질환자, COPD, AIDS, Splenectomy 수술환자 (5년에 1번)
+(13년) Pneumonia는 위험군에서 치명적일 수 있습니다. 그래서 예방접종!
+⇒ 어린이 예방접종과는 종류가 다릅니다.
+어린이는 Otitis media, Sinusitis, pneumoniae vaccine을 하고, 성인은 meningitis 에 관련된 vaccine 접종
+- Antibiotics against Streptococcus
+① β-lactams : penicillins, cephalosporin(3rd ceftriaxone DOC) 1차적으로는 β-lactam계 항생제
+→ 원칙적으로는 penicillin, 임상적으로는 ceftriaxone 많이 사용
+(penicillin의 생산 문제, 투여의 번거로움: penicillin은 혈중 농도 유지가 중요, 4h에 1회씩 투여. ceftriaxone은 하루에 1회)
+② Glycopeptide : vancomycin, teicoplanin G(+)에만 사용, G(-)에는 효과 X. .
+(β-lactams에 내성일 때) vancomycin은 제한적으로 꼭 필요한 경우에만 사용해야 한다 다시 한번 강조!
+→ 실제로는 penicillin에도 잘 반응해서 쓸 일은 거의 X
+③ Quinolone(경구흡수율 좋다) : levofloxacin은 Streptococcus에 잘 듣고 ciprofloxacin은 잘 안 들음
+levofloxacin(별명: respiratory quinolone)은 외래 환자에서 경구항생제 쓸 때 사용 가능.
+26pf) S. pneumoniae의 특이점! (Meningitis 파트에서 다시 할 것)
+폐렴을 일으킬 때와, 뇌막염을 일으킬 때의 내성의 기준이 다르다. 폐렴을 일으킬 때의 MIC 기준보다 뇌막염을 일으킬 때(CSF에서 S. pneumoniae 검출되었을 때)의 MIC가 훨씬 낮다(=엄격하다. 더 낮은 농도로 줄여놔야 치료가 가능).
+그래서 meningitis일 때는 glycopeptide(vancomycin)를 사용하게 됨. (ceftriaxone으로는 뇌막염을 치료할 수준만큼 충분히 MIC를 낮추지 못해서) → ‘해부학적 진단에 따라 내성’이 달라진다.
+26초) ‘내성’이 달라진다는 표현이 맞는지는 잘 모르지만 교수님의 강의는 위와 같았습니다.
+6. Enterococcus species, Group D ( γ-hemolysis ) 20ま 23,25Pま
+- 예전에는 Group D였으나 항생제 반응이 달라서 Enterococcus 19, 20Pま로 따로 분류됨.
+- 대표균: Enterococcus faecalis: 장구균 (인체에 문제 일으킴), E. faecium, (주로 이 2개가 문제)
+E. gallinarum, E.avium
+- 감염증 : urinary tract infection
+biliary tract infection (장에 서식하므로)
+Intra-abdominal infection (복강 내 감염)
+Endocarditis → blood culture에서 enterococcus 나오면 심초음파 꼭 실시!
+(위의 네가지 감염을 많이 일으킨다.)
+Osteomyelitis
+- Tx. : 태생적으로 내성균임(cephalosporin x, quinolone x, carbapenem x) 17,20ま 18,23Pま
+(보통의 streptococcus는 항생제 사용이 자유로움. penicillin도 듣고~quinolone도 듣고~)
+- Enterococcus는 penicillin에 S이면 무조건 ampicillin, penicillin 사용 (나머지는 거의 다 R) / penicillin에 R이면 다른 거 볼 필요 없이 Vancomycin 사용 (나머지는 거의 다 R)
+- DOC 25ま: ampicillin or penicillin ⇒ enterococcus 위한 항생제라고 할 정도
+내성이면 vancomycin, teicoplanin 투여 → 이것도 내성(VRE)이면 linezolid 사용
+Ampicillin이나 Vancomycin만 듣는다! (16추가)
+가장 먼저 ampicillin 볼 것
+- E. faecium에 대한 DOC = Ampicillin, Amoxicillin
+(하나라도 R이면 사용X)
+- Ampicillin S라고 주어졌으므로 Ampicillin사용
+* DOC는 Ampicillin이지만 Natural penicillin 내성이 아니라면 쓸 수도 있다고 하셨어요.
+답 : Ampicillin 21Pま or Natural penicillin
+- E. faecium 에 대한 DOC = Ampicillin, Amoxicillin
+→ Ampicillin or Vancomycin 등만이 항균력 지님
+→ Ampicillin R인 경우 DOC는 무조건 Vancomycin
+(3rd Cephlaosporin, Quinolone, Carbapenem 안됨)
+답 : Vancomycin 21Pま or Teicoplanin
+- Vancomycin R인 E. faecium = VRE
+※ VRE = Vancomycin-resistant Enterococci
+→ VRE의 DOC = Linezolid 25Pま
+답 : Linezolid 21Pま
+(미국에서는 Synercid도 쓰는데, 우리나라에는 없어서 Linezolid)
+VRE는 환자 격리 필요(다른 환자 감염 방지), vancomycin 내성 균주
+우리나라에 VRSA는 아직 없으나, VRE는 이미 많이 생김.
+But, VRE는 colonization만 되어 있고 실제로 infection을 일으키진 않아서 꼭 치료를 해야 하는 경우가 많진 않음.
+VRE가 문제가 되어서 치료를 해야 하는 경우에는 Linezolid 사용.
+Vancomycin에 내성인 경우(VRSA)에도 Linezolid 사용. Linezolid는 G(+)에만 효과, G(-)에는 효과 없음.
+----------------------------------------------------------------------------------------------------------------------------------
+즉, E. faecium이 나오면 Ampicillin을 먼저 보면 된다. 19,22,23Pま
+Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+- Ampicillin (DOC) → (내성) → Vancomycin → (내성 : VRE) → Linezolid 17ま21,22,23,25Pま
+----------------------------------------------------------------------------------------------------------------------------------
+23pf) E.coli에 ceftriaxone을 사용 -> 증상 좋아져서 퇴원가능한데 urine culture에 enterococcus가 자란다
+=> 다른 균주가 죽고 얘만 살아서 overgrowth 된 것, 임상적으로 좋다면 무시해도 된다!
+기출문제
+<2025년>
+42
+Staphylococcus aureus는 우리 몸에 다양한 감염증을 일으킨다.
+다음 중 Staphylococcus aureus가 감염을 일으킨 원인균일 가능성이 가장 높은 환자는?
+① 57세 여성의 acute pyelonephritis
+② 75세 남성 왼쪽 무릎 septic arthritis
+③ 76세 남성의 liver abscess
+④ 23세 여성의 acute pharyngitis
+⑤ 79세 남성의 acute prostitis
+invasive staphylococcal infection으로는 catheter-related infection, infective endocarditis, musculoskeletal infections(arthritis, osteomyelitis), CNS infection, pneumonia, UTI 등이 있다고 강의안에 나와있습니다. 그렇다면 선지는 1, 2번으로 좁혀지는데요. septic arthritis를 일으키는 가장 흔한 원인균은 S. aureus지만 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없습니다(UTI를 일으키는 가장 흔한 원인균은 E. coli). 따라서 가능성이 가장 높은 것은 75세 남성 왼쪽 무릎 septic arthritis입니다.
+3. Invasive staphylococcal infection 17,21ま (m/c , 치명적)
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 23ま20ま19pま18ま
+중심정맥관 등 long term catheter로 chemotherapy하는 환자들에서 발생. 혈액으로 바로 연결되므로 균주가 들어가기 쉬운 환경 ⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자 피부나 의료진 손의 S.aureus가 Catheter 통해 침입
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염 원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길 수도 있고 삽입 부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!! 23ま
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+2) Infective Endocarditis (Heart valve vegetation)23pま20pま19pま
+- acute endocarditis의 원인 중 1위는 S. aureus
+- 지역사회 감염의 경우 S.aureus 감염의 1/4에서 발생할 정도로 흔하다.(한국보단 외국에서 더)
+- 심장 valve안에 균이 서식; vegetation을 만든다. → 위험하다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+→ 특히 CNS에서 brain infarction을 일으키며 Heart failure를 일으킬 수 있다.
+- 혈액에서 S. aureus가 발견되면(bacteremia), 반드시!! 꼭!! transesophageal echocardiogram(심초음파) 25Pま, 23Pま, 17ま실시(trans-thoracic echocardiogram이 아니다.)
+→ 그만큼 자세하게 봐야 한다.
+같은 S.aureus라도 해부학적 위치에 따라 차이가 있기 때문에 Infective endocarditis 유무가 매우 중요!
+3) Musculoskeletal infections
+- arthritis(관절염), osteomyelitis(골수염), pyomyositis(화농성근육염), cellulitis...
+무릎 치료로 주사 맞거나 허리에 침 맞다가 피부에 있던 S. aureus가 따라 들어가 arthritis 생기기도 함(m/c)
+- 가장 흔한 원인균 S. aureus
+4) CNS infection
+- meningitis, brain abscess -> 병원 내 감염(nosocomial infection)
+- meningitis: community acquired는 흔하지 않음, 주로 병원 내에서 수술 후 감염
+meningitis가 아닌 CNS 감염에서 metastatic infarction을 일으켜 septic emboli를 만드는 경우는 community acquired도 가능하다.
+CNS infection에서는 MSSA의 경우 BBB를 통과할 수 없는 cefazolin대신 nafcillin을 써야하고, MRSA의 경우 teicoplanin 대신 vancomycin을 사용해야 한다.(해부학적 위치의 중요성) 23pま
+수술 후 발생하는 경우 MRSA가 문제가 됨21pま, 만약 community acquired로 생겼으면 가장 흔한 원인균은 S, aureus가 아닌 streptococcus pneumoniae (뒤에나옴)
+- 머리 수술(뇌출혈 등) 후 / Hematoma drainage 과정에서 감염된 경우 또는 metastatic infection인 경우가 많다.
+5) Pneumonia, Empyema
+-Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま21pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+6) Urinary tract infection
+- UTI가 있을 수 있으나 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없다고 볼 수 있다. → poly catheter, 혹은 Bacteremia의 합병증으로 인한 2차 감염으로 kidney를 침범한 UTI일 경우에만 해당
+- S. aureus가 통상적인 ascending UTI 일으키는 경우는 흔하지 않다.
+*ascending infection은 항문 주위 장내 세균(E. coli)이 요도를 타고 올라가서 감염되는 경우
+- S. aureus가 urine culture에 나오면? 통상적 UTI(asc. infection) 경로와 다름
+: 혈행성 감염(S. aureus가 urinary tract이 아닌 다른 portal of entry로 들어와 bacteremia상태로 있으면서 metastatic infection을 일으켜서 kidney를 침범해 secondary로 UTI가 되는 경우) 또는 Foley Catheter 사용 시 오염되었을 확률이 높다. 23Pま25Pま
+∴ 전신 어디에나 어느 장기에나 감염을 일으킬 수 있다.
+인플루엔자 바이러스 감염 후 합병증으로 생길 수 있는 것은 S. aureus에 의한 폐렴입니다. 원래 지역사회획득폐렴에서는 S. aureus가 흔하지 않은데 인플루엔자 바이러스 감염 후에는 생길 수 있다고 합니다. 관련 이론 첨부하겠습니다.
+26초) 수업 내용 상 가장 합리적인 정답은 S. aureus인 것 같습니다. 복원이 잘못되었다고 생각합니다만.. 그래도 지역사회감염으로 유발되는 폐렴의 mc 원인균은 S. pneumoniae이기 때문에 시험장에서 저렇게 출제되더라도 그나마 1번을 찍는 것이 맞을 것 같습니다.
+5) Pneumonia, Empyema
+-Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま21pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+또, 나머지 선지가 다 틀렸기 때문에 답이 1번이다... 라고 하셨는데
+2, 5번은 enterococcus가 태생적으로 cephalosporin에 내성이기 때문에 답이 될 수 없고, 찾아보니 nafcillin과 rifampin도 쓰기가 어렵다고 합니다.
+결론: enterococcus에는 ampicillin을 사용하지만 심내막염의 경우에는 penetration이 잘 되는 vancomycin을 사용한다 라고 이해해주시면 되겠습니다.
+6. Enterococcus species, Group D ( γ-hemolysis ) 20ま 23, 25Pま
+- 예전에는 Group D였으나 항생제 반응이 달라서 Enterococcus 19, 20pま로 따로 분류됨.
+- 대표균: Enterococcus faecalis: 장구균 (인체에 문제 일으킴), E. faecium,
+E. gallinarum, E.avium
+- 감염증 : urinary tract infection
+biliary tract infection (장에 서식하므로)
+Intra-abdominal infection (복강 내 감염)
+Endocarditis -> blood culture에서 enterococcus 나오면 심초음파 꼭 실시!
+(위의 네가지 감염을 많이 일으킨다.)
+Osteomyelitis
+- Tx. : 태생적으로 내성균임(cephalosporin x, quinolone x, carbapenem x)17ま20ま18,23pま
+DOC : ampicillin or penicillin ⇒ enterococcus 위한 항생제라고 할 정도
+내성이면 vancomycin, teidoplanin 투여 → 이것도 내성(VRE)이면 linezolid 사용
+Ampicillin이나 Vancomycin만 듣는다! (16추가)
+가장 먼저 ampicillin 볼 것
+- E. faecium에 대한 DOC = Ampicillin, Amoxicillin
+(하나라도 R이면 사용X)
+- Ampicillin S라고 주어졌으므로 Ampicillin사용
+* DOC는 Ampicillin이지만 Natural penicillin 내성이 아니라면 쓸 수도 있다고 하셨어요.
+답 : Ampicillin21pま or Natural penicillin
+- E. faecium 에 대한 DOC = Ampicillin, Amoxicillin
+→ Ampicillin or Vancomycin 등만이 항균력 지님
+→ Ampicillin R인 경우 DOC는 무조건 Vancomycin
+(3rd Cephlaosporin, Quinolone, Carbapenem 안됨)
+답 : Vancomycin21pま or Teicoplanin
+- Vancomycin R인 E. faecium = VRE
+※ VRE = Vancomycin-resistant Enterococci
+→ VRE의 DOC = Linezolid 25Pま
+답 : Linezolid 21pま
+(미국에서는 Synercid도 쓰는데, 우리나라에는 없어서 Linezolid)
+VRE는 환자 격리 필요, vancomycin 내성 균주
+우리나라에 VRSA는 아직 없으나, VRE는 이미 많이 생김.
+But, VRE는 colonization만 되어 있고 실제로 infection을 일으키진 않아서 꼭 치료를 해야 하는 경우가 많진 않음.
+VRE가 문제가 되어서 치료를 해야 하는 경우에는 Linezolid 사용.
+Vancomycin에 내성인 경우(VRSA)에도 Linezolid 사용. Linezolid는 G(+)에만 효과, G(-)에는 효과 없음.
+----------------------------------------------------------------------------------------------------------------------------------------
+즉, E. faecium이 나오면 Ampicillin을 먼저 보면 된다. 19,22,23pま
+Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+- Ampicillin (DOC) → (내성) → Vancomycin → (내성 : VRE) → Linezolid 17ま21,22,23,25Pま
+----------------------------------------------------------------------------------------------------------------------------------------
+23pf) E.coli에 ceftriaxone을 사용 -> 증상 좋아져서 퇴원가능한데 urine culture에 enterococcus가 자란다
+=> 다른 균주가 죽고 얘만 살아서 overgrowth 된 것, 임상적으로 좋다면 무시해도 된다!
+<20~17년도 동일 기출>
+53
+80세 남자가 이틀 전부터 열이 났다. 위절제술을 받은 후 중심정맥관을 통해 3주 동안 완전비경구영양을 받고 있었다. 혈액 배양 검사에서 다음과 같은 균이 동정되었다. 적절한 항생제는?
+균종 : Enterococcus faecalis
+감수성 : ampicillin, vancomycin, linezolid, telcoplanin
+내성 : ceftriaxone, ciprofloxacin, cefazolin
+① Ampicillin
+② Vancomycin
+③ Linezolid
+④ Teicoplanin
+⑤ Ceftriaxone
+답 : ①
+<2015>
+1. 59세 여자 환자로 uterine prolapse로 인해 foley catheter를 가지고 있었는데 3일전부터 발열과 우측 옆구리 통증을 호소하였다. 소변 배양 검사상 E.faecium이 105/ml 이상 관찰되었다. 감수성 검사 결과는 다음과 같았다. 적절한 항생제는?
+ampicillin R, cefotaxime S ,amikacin S
+ciprofloxacin S ,vancomycin S
+① nafciliin ② cefotaxime + amikacin ③ amikacin ④ ciprofloxacin ⑤ vancomycin
+정답 : ⑤
+<관련 기출>
+뇌경색으로 중환자실에 입원 중인 75세 여자 환자가 열이 났다. 중심정맥관 주변으로 발적이 관찰되었고 혈액배양검사에서 다음과 같은 결과가 나왔다. 적절한 항균제는?
+동정된 균: Enterococcus faecium
+감수성 검사: penicillin R, ampicillin R, vancomycin R, teicoplanin R, gentamicin R,
+Streptomycin R, ciprofloxacin R, tetracycline S
+1) vancomycin
+2) tetracycline
+3) ampicillin/sulbactam
+4) linezolid
+5) penicillin
+정답: ④
+관련기출 해설) penicillin, ampicillin, vancomycin에 내성이므로 linezolid를 사용한다.
+48
+23세 남자가 2일전부터 목이 아프고 열이 나서 병원에 왔다. 기침 콧물 증상은 없었다. 인두에 삼출물이 보였다. 인두액 고름사슬알균 항원검사 (Streptococcus pyogenes Ag test)는 양성이었다. 적절한 처치는?
+① Rifampin
+② Acyclovir
+③ Ibuprofen
+④ Amoxicillin
+⑤ Oseltamivir
+답:④
+streptococcus pyogenes은 penicillin에 대한 내성이 거의 보고 되지 않았으므로 1차 치료제는 Amoxicillin입니다.
+25 감염 학습부 18번
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus 19ま
+*시험문제는 이그룹에 속한균이 무슨균인가 물어보는게 아니라 이 균이 어떤 문제를 일으키는가 하는 방식으로 낸다.
+- 대표균 Streptococcus pyogens(꼭 알아야 돼요..) 19pま20ま 21,22,23, 25Pま
+<- chain 모양
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일 전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 (+) (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침(-), 가래(-), 수양성 콧물(-), 과거력(-)
+▪ 신체검진
+양측 편도 종대(+), 삼출(+),
+경부 림프절 종대 (+)
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま) 사진 23ま
+⇒ 양측 편도 커져 있고 삼출물(+)
+D/Dx. Virus, Streptococcus 감별 19ま21,23pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+대부분 성인들의 인후염은 viral infection
+위 case에서 Viral infection이 아니라 Streptococcal pharyngitis라 진단할 수 있는 감별점은
+① 젊은 나이 ② 기침, 가래, 콧물 증상 없음 ③ 삼출물
+1) Streptococcal pharyngitis 19pま20ま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(사람 대 사람으로 콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 성홍열은 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess(제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever (요즘 보기 힘든 질환)12ま, Acute glomerulonephritis (꽤 생김)
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx. 23ま
+⇒ penicillin (DOC) 항생제 투여 꼭 필요!! 사슬알균은 항생제 내성 거의 없음
+penicillin이 시중에 많이 없어서 조금 더 광범위한 항생제인 augmentin, amoxicillin 23pま을 어쩔 수 없이 사용
+16. 20세 여자가 인후통을 주소로 내원하여 신체검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+① 항생제는 vancomycin을 투여한다.
+② throat culture를 시행하여 원인균을 확인한다.
+③ 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다
+④ 원인균은 그람음성막대균이다.
+⑤ 항생제는 투여하지 않는 것이 좋다.
+정답 ②
+24. 20세 여자가 인후통을 주소로 내원하여 신체 검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+1) 항생제는 vancomycin을 투여한다.
+2) throat culture를 시행하여 원인균을 확인한다.
+3) 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다.
+4) 원인균은 그람음성막대균이다.
+5) 항생제는 투여하지 않는 것이 좋다.
+정답②○ Streptococcal pharyngitis로 진단법은
+throat culture - 가장 sentitive (gold standard)
+(김다영 교수님(2014.5.28)학습부 15,16쪽)
+①× penicillin(DOC)
+③× Acute rheumatic fever가 합병증인것은 맞으나
+20세 여성에선 흔하지 않다.
+(참고)Acute rheumatic fever commonly appears in children between the ages of 6 and 15, with only 20% of first-time attacks occurring in adults.
+: 6~15세에서 보통 나타나고 성인에선 첫 번째 감염의 20%만 나타남.[위키피디아]
+④× 원인균 : Streptococcus pyogenes
+(그람양성-𝛃용혈성 연쇄상구균)
+⑤× penicillin이 DOC
+51
+기저질환이 없는 55세 남자가 5일 전부터 시작된 발열, 화농성 객담, 발열로 내원하였다. 흉부 방사선 검사에서 우하엽의 분절성 경화 소견이 보였다. 가장 흔한 원인균은?
+① Klebsiella pneumoniae
+② Streptococcus pneumoniae
+③ Staphyloccocus aureus
+④ Haemophilus influenzae
+⑤ Moraxella catarrhalis
+답:②
+환자의 정보, 발열, 화농성 객담등의 증상, 분절성 경화를 보이는 영상소견을 통해 지역사회 폐렴임을 알 수 있습니다. s.pneumoniae가 가장 흔한 원인균입니다.
+25 감염 학습부 18번
+5. Streptococcus pneumoniae ( α-hemolysis ) 19ま17ま(정말 강조!!) 21,23,25Pま
+⇒성인에서 ①community acquired pneumonia, ②community acquired meningitis, ③otitis media의 가장 흔한 원인균이 Streptococcus pneumoniae!! 23pま
+1) Respiratory tract infection
+- 대표균: S. pneumoniae - community acquired pneumonia 의 주 원인균
+( hospital acquired pneumonia의 경우 병원내성균이 주 원인균 )
+- 감염증 : Otitis media(중이염), Sinusitis(부비동염, 축농증)
+- Tx : Ceftriaxone (Penicillin에 내성이기 때문)
+2) CNS infection
+- 대표균 : S. pneumoniae
+(성인에서 가장 흔한 원인균)
+- 감염증 : Meningitis - Tx. : Vancomycin (다른 항생제에 내성이 많아 경험적 항생제로 사용)
+⇒ 보통은 한 균에서 항생제 susceptable한 기준이 하나인데, Streptococcus pneumoniae는 호흡기와 CNS 감염 시 MIC의 기준이 다르다. 그래서 같은 균이지만 항생제 사용도 달라진다.
+3) Less common
+- 감염증 : peritonitis, endocarditis, osteomyelitis, soft tissue infection →거의 없다.
+4) Prevention 21pま20pま19pま →(세균인데 특이하게 예방접종이 있음)
+- pneumococcal vaccination (PREVENA™)
+소아용 13가, 성인용 23가 백신이 있다. 소아는 13가만, 성인은 둘 다 맞음
+- 적응증 : 65세 이상 고령 (평생1번)
+65세 미만 만성질환자, COPD, AIDS, Splenectomy 수술환자 (5년에 1번)
+(13년) Pneumonia는 위험군에서 치명적일 수 있습니다. 그래서 예방접종!
+⇒ 어린이 예방접종과는 종류가 다릅니다.
+어린이는 Otitis media, Sinusitis, pneumoniae vaccine을 하고, 성인은 meningitis 에 관련된 vaccine을 합니다.
+- Antibiotics against Streptococcus
+1) β-lactams : penicillins, cephalosporin(3rd ceftriaxone DOC) 1차적으로는 β-lactam계 항생제
+-> 원칙적으로는 penicillin, 임상적으로는 ceftriaxone 많이 사용
+2) Glycopeptide : vancomycin, teicoplanin G(+)에만 사용 가능, G(-)에는 효과 없다.
+(β-lactams에 내성일 때) vancomycin은 제한적으로 꼭 필요한 경우에만 사용해야 한다 다시 한번 강조!
+3) Quinolone(경구흡수율 좋다) : levofloxaxin은 Streptococcus에 잘 듣고 ciprofloxacin은 잘 안 들음
+levofloxacin(별명: respiratory quinolone)은 외래 환자에서 경구항생제 쓸 때 사용 가능.
+②는 S. pyogenes (GAS) 감염이 더 흔합니다.
+③은 Klebsiella pneumoniae 또는 E. coli 감염이 흔하다고 합니다.
+④는 피부에 존재하는 S. aureus가 침습적 행위를 통해 감염된 것으로 추정됩니다. (m/c) (정답)
+3. Invasive staphylococcal infection 17,21ま (m/c , 치명적)
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 23ま20ま19pま18ま
+중심정맥관 등 long term catheter로 chemotherapy하는 환자들에서 발생. 혈액으로 바로 연결되므로 균주가 들어가기 쉬운 환경 ⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자 피부나 의료진 손의 S.aureus가 Catheter 통해 침입
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염 원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길 수도 있고 삽입 부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!! 23ま
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+2) Infective Endocarditis (Heart valve vegetation)23pま20pま19pま
+- acute endocarditis의 원인 중 1위는 S. aureus
+- 지역사회 감염의 경우 S.aureus 감염의 1/4에서 발생할 정도로 흔하다.(한국보단 외국에서 더)
+- 심장 valve안에 균이 서식; vegetation을 만든다. → 위험하다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+→ 특히 CNS에서 brain infarction을 일으키며 Heart failure를 일으킬 수 있다.
+- 혈액에서 S. aureus가 발견되면(bacteremia), 반드시!! 꼭!! transesophageal echocardiogram(심초음파) 25Pま, 23Pま, 17ま실시(trans-thoracic echocardiogram이 아니다.)
+→ 그만큼 자세하게 봐야 한다.
+같은 S.aureus라도 해부학적 위치에 따라 차이가 있기 때문에 Infective endocarditis 유무가 매우 중요!
+3) Musculoskeletal infections
+- arthritis(관절염), osteomyelitis(골수염), pyomyositis(화농성근육염), cellulitis...
+무릎 치료로 주사 맞거나 허리에 침 맞다가 피부에 있던 S. aureus가 따라 들어가 arthritis 생기기도 함(m/c)
+- 가장 흔한 원인균 S. aureus
+4) CNS infection
+- meningitis, brain abscess -> 병원 내 감염(nosocomial infection)
+- meningitis: community acquired는 흔하지 않음, 주로 병원 내에서 수술 후 감염
+meningitis가 아닌 CNS 감염에서 metastatic infarction을 일으켜 septic emboli를 만드는 경우는 community acquired도 가능하다.
+CNS infection에서는 MSSA의 경우 BBB를 통과할 수 없는 cefazolin대신 nafcillin을 써야하고, MRSA의 경우 teicoplanin 대신 vancomycin을 사용해야 한다.(해부학적 위치의 중요성) 23pま
+수술 후 발생하는 경우 MRSA가 문제가 됨21pま, 만약 community acquired로 생겼으면 가장 흔한 원인균은 S, aureus가 아닌 streptococcus pneumoniae (뒤에나옴)
+- 머리 수술(뇌출혈 등) 후 / Hematoma drainage 과정에서 감염된 경우 또는 metastatic infection인 경우가 많다.
+5) Pneumonia, Empyema
+-Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま21pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+6) Urinary tract infection
+- UTI가 있을 수 있으나 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없다고 볼 수 있다. → poly catheter, 혹은 Bacteremia의 합병증으로 인한 2차 감염으로 kidney를 침범한 UTI일 경우에만 해당
+- S. aureus가 통상적인 ascending UTI 일으키는 경우는 흔하지 않다.
+*ascending infection은 항문 주위 장내 세균(E. coli)이 요도를 타고 올라가서 감염되는 경우
+- S. aureus가 urine culture에 나오면? 통상적 UTI(asc. infection) 경로와 다름
+: 혈행성 감염(S. aureus가 urinary tract이 아닌 다른 portal of entry로 들어와 bacteremia상태로 있으면서 metastatic infection을 일으켜서 kidney를 침범해 secondary로 UTI가 되는 경우) 또는 Foley Catheter 사용 시 오염되었을 확률이 높다. 23Pま25Pま
+∴ 전신 어디에나 어느 장기에나 감염을 일으킬 수 있다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+<2023년도>
+12-1
+63세 남성이 오른쪽 다리가 부어서 내원. 혈압 70/40. Streptococcus pyogenes 동정되었다. 적절한 치료제는?
+① Meropenem + IVIG
+② Imipenem+clindamycin
+③ Vancomycin
+④ Ceftriaxone+Doxycycline
+⑤ PenicillinG+clindamycin+IVIG
+답 : ⑤
+혈압이 많이 낮아져 있으므로 shock 상태임을 알 수 있고 streptococcus pyogenes가 동정되었으므로 STSS이 동반된 necrotizing fasciitis로 진단할 수 있습니다.
+STSS 치료 방법에는 IVIG, penicillin or ceftriaxone (penicillin이 없는 경우) + clindamycin (혐기성균 항생제지만 toxin 중화 위해서 투여)가 있습니다.
+3) Streptococcal Toxic Shock Syndrome ( STSS ) 23王pま(시험에 반드시 낸다!) 18pま19pま(정말 강조!!)21pま
+- 임상에서 SSSS 보다 훨씬 많다.
+⇒ S. aureus와 다르게 Streptococcus pyogenes가 증명 되어야 한다.
+⇒ 이 경우 간 효소 수치 오르고 BP 떨어진다.
+Staphylococcal toxic shock syndrome과 다르게 pyogenes 감염과 toxic shock이 동반된다.
+- Superantigen : pyrogenic exotoxin A,B,C 21pま // 갑자기 염증반응 일으켜 Shock
+- Sx. : 독소 생성 균에 의해 초기 shock 발생
+피부에 sunburn rash ⇒ S. aureus는 손, 발바닥 벗겨짐
+multiple organ dysfunction
+- Tx. 19pま21pま23pま Q) 환자가 이러이러한 증상으로 내원, STSS 관한 설명 주고, 치료는?
+① IVIG (Intravenous Immunoglobulin) ⇒ penicillin외 추가적으로 초기에 고용량
+② penicillin(DOC) or ceftriaxone(penicillin 없는경우) + clindamycin (혐기성균 항생제지만 toxin 중화 위해서 투여)
+Q) bp떨어지고 lab finding이 안좋고 pyogenes가 동정됐다, 치료는?
+A) IVIG, penicillin+clindamycin
+Q) pyogenes 동정, lab finding 문제없고 발만 문제
+A) penicillin만
+I. Isolation of group A streptococci
+⇒ 반드시 균이 동정되어야 함!!! 균이 발견 안되면 그냥 TSS
+IA. from a sterile site ( 상재균이 없는 곳 : blood, CSF, joint - 균 나오면 무조건 pathogen→IA로진단)
+IB. from a nonsterile site ( 상재균이 있는 곳 : Urine, sputum, wound culture → 무조건 pathogen은 아님, IB로 진단)
+→ 문제에서 pyrogen이 동정됐고 혈압이 감소, 다른 장기 침범 소견이 있으면 STSS라고 진단
+II. Clinical signs of severity 22pま
+A. Hypotension 19pま( B.P 떨어짐 ) → 무조건 있어야 함!!
+B. ≧2 of the following signs ( multiorgan involve 3개 이상 )
+1. renal impairment
+2. coagulopathy
+3. liver function impairment
+4. ARDS
+5. generalized erythematous rash
+6. soft tissue necrosis (necrotizing fascitis or myositis)
+→강의안에는 2개 초과일 시 severe할 수 있다고 나와있으나 교수님께서 2개 이상이라고 강의하셨고 제가 찾아본 내용에도 2개 이상이라고 되어있어 학습부에는 2개 이상으로 작성하겠습니다.
+⇒ IA,IIA,IIB : definite case ( 확실히 STSS ) : IA에 BP가 떨어졌다면 다른 것 볼 필요없이 STSS로 보고 IVIG, penicillin 사용
+⇒ IB,IIA,IIB : probable case ( STSS 가능성이 있는 상태 )
+Ⅳ. Necrotizing fasciitis [궤사성 근막염] : cellulitis와 감별 중요!
+- 20Pま초기에 생체징후를 안정적으로 유지해야하며 적적할 항생제를 즉시 사용하고, 적절하게 수술적 처치를 하는 것이 중요! (cellulitis는 수술적 처치 없이 항생제만으로도 좋아질 수 있음)
+- necrotizing fasciitis를 포함해 fascia 아래 감염 질환은 항생제 치료와 함께
+- fasciotomy, debridement, irrigation 해야 함.
+- fascia 침범하므로 매우 빨리 파급, 그래서 생명이 위태로울 수 있음
+cf) cellulitis는 항생제 주면서 기다리면 좋아지는 질환
+- 다리같은 곳에 swelling이 있는데 vital도 안 좋으면(BP떨어지면) necrotizing fasciitis 의심해야한다!
+- 검사는 어디까지 침범했는지 보기 위해 보통 MRI로 함,
+※ 원인균에 따른 Necrotizing fasciitis 17ま,19Pま,21ま,22ま
+Streptococcus
+(M/C)
+21 출제예고
+√ 대부분 S.pyogenes임 (M/C) & S. agalactiae, S. disagalactiae, S. aginosus 도 감염을 일으킬 수 있다.
+Streptococcal toxic shock SD 일으킴 (BP떨어짐, Multiple Organ Failure)
+√ underlying d's : DM환자뿐만 아니라 건강한 사람도 가능
+√ 치료 : penicillin은 S.pyogenes 때문에 사용. 원래 혐기성균에 쓰이는 clindamycin이지만, 여기서는 toxin을 중화시켜 shock예방 위해 사용
+여기에 IV로 Ig(immunoglobulin)까지도 추가로 써준다.
+-> penicillin + clindamycin + IV로 Ig 21ま
+necrotizing fasciitis 임상소견 23Pま
+(오른쪽 x-ray사진에서 보이는 검정 부분이 gas)
+ 보이는 병변에 비해 통증이나 전신 발열이 심한 경우
+- BP 저하 시 의심
+ 검붉은색의 피부병변, 괴사조직 보임
+ 출혈 동반한 수포 (hemorrhagic bullae) 보임
+ nerve 손상 시 감각, 통증 없음 (cellulitis는 누르면 통증 있음)
+ 가스가 동반된 경우: crepitus
+15 기출
+59. Necrotizing fasciitis 진단 하에 수술을 진행한 45세 남자 환자의 혈액배양검사에서 Streptococcus pyogenes가 동정되었다. 내원 당시 혈압은 80/40mmHg였고, 온몸에 erythromatous rash가 관찰되었다. 소변은 시간당 50cc미만으로 감소하였고 의식은 혼미하였다. 이 환자에 대한 옳은 설명은 ?
+1)streptococcal toxic shock syndrome으로 정의하기 위해서는 간수치와 혈소판 수치의 확인이 더 필요하다.
+2)으뜸 치료 항생제는 penicillin G + clindamycin이다.
+3)혈액 배양에서 동정된 균은 partial hemolysis를 보일 것이다.
+4)면역이 저하된 환자에서만 발생하는 질환이므로 기저질환에 대한 추가적인 검사가 필요하다.
+5)혈액배양에서 동정된 균은 native valve infective endocarditis의 가장 흔한 원인균이다.
+해설:
+1) 혈액배양검사에서 Streptococcus pyogenes 검출되었고, BP가 떨어져 있으므로 다른 추가 검사 필요없이 definite case of STSS로 볼 수 있다.
+→학습부 p22 # Case definition for STSS
+2) penicillin이 DOC이고 clindamycin을 추가하여 toxin을 중화
+3) Streptococcal A group : β-hemolysis=complete hemolysis에 해당
+4) 건강한 사람, DM환자 모두 가능 ; 면역저하 환자에게만 발생하는 것이 아님
+5) native valve infective endocarditis=infective endocarditis 의 가장 흔한 원인균은 Viridans streptococci
+정답②
+중심정맥관 삽입 부위에 S. aureus가 감염되었을 때 감염원을 제거하는 것이 중요합니다.
+methicillin에 내성이므로 MRSA인데 이때는 vancomycin을 투여합니다.
+3. Invasive staphylococcal infection 17,21ま (m/c , 치명적)
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 20ま19pま18ま⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자 피부나 의료진 손의 S.aureus가 Catheter 통해 침입
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길수도 있고 삽입부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!!
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+2) Infective Endocarditis (Heart valve vegetation)23pま20pま19pま
+- 지역사회 감염의 경우 S.aureus 감염의 1/4에서 발생할 정도로 흔하다.(한국보단 외국에서 더)
+- acute endocarditis의 원인 중 1위는 S. aureus
+- 심장 valve안에 균이 서식; vegetation을 만든다. → 위험하다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+→ 특히 CNS에서 brain infarction을 일으키며 Heart failure를 일으킬 수 있다.
+- 혈액에서 S. aureus가 발견되면(bacteremia), 반드시!! 꼭!! transesophageal echocardiogram(심초음파)23pま, 17ま으로 진단(trans-thoracic echocardiogram이 아니다.)
+→ 그만큼 자세하게 봐야 한다.
+같은 S.aureus라도 해부학적 위치에 따라 차이가 있기 때문에 Infective endocarditis 유무가 매우 중요!
+3) Musculoskeletal infections
+- arthritis(관절염), osteomyelitis(골수염), pyomyositis(화농성근육염), cellulitis...
+무릎 치료로 주사 맞다가 피부에 있던 S. aureus가 따라 들어가 arthritis 생기기도 함(m/c)
+- 가장 흔한 원인균 S. aureus
+4) CNS infection
+- meningitis, brain abscess
+- meningitis: community acquired는 흔하지 않음, 주로 병원 내에서 수술 후 감염
+meningitis가 아닌 CNS 감염에서 metastatic infarction을 일으켜 septic emboli를 만드는 경우는 community acquired도 가능하다.
+CNS infection에서는 MSSA의 경우 BBB를 통과할 수 없는 cefazolin대신 nafcillin을 써야하고, MRSA의 경우 teicoplanin 대신 vancomycin을 사용해야 한다.(해부학적 위치의 중요성) 23pま
+수술 후 발생하는 경우 MRSA가 문제가 됨21pま, 만약 community acquired로 생겼으면 가장 흔한 원인균은 S, aureus가 아닌 streptococcus pneumoniae (뒤에나옴)
+- 머리 수술(뇌출혈 등) 후 / Hematoma drainage 과정에서 감염된 경우 또는 metastatic infection인 경우가 많다.
+5) Pneumonia, Empyema
+-Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま21pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+6) Urinary tract infection
+- UTI가 있을 수 있으나 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없다고 볼 수 있다. → poly catheter, 혹은 Bacteremia의 합병증으로 인한 2차 감염으로 kidney를 침범한 UTI일 경우에만 해당
+- S. aureus가 통상적인 ascending UTI 일으키는 경우는 흔하지 않다.
+- S. aureus가 urine culture에 나오면?
+: 혈행성 감염(S. aureus가 urinary tract이 아닌 다른 portal of entry로 들어와 bacteremia상태로 있으면서 metastatic infection을 일으켜서 kidney를 침범해 secondary로 UTI가 되는 경우) 또는 Foley Catheter 사용 시 오염되었을 확률이 높다. 23pま
+∴ 전신 어디에나 어느 장기에나 감염을 일으킬 수 있다.
+7) 치료 20ま18ま⇒ portal of entry를 고민해, 원인 병소를 제거하는 것이 가장 중요
+- 원인 병소의 제거가 중요 19,22,23pま ( IV devices, prosthetic devices) (항생제만으로 치료 힘듬)→Catheter, devices 관련 감염이라면 무조건 제거!
+- culture를 통해 균이 죽었는지 follow up→bacteremia 동반 시 2-3일에 한번 정도는 blood culture follow up, 그 외 joint fluid, CSF 등 follow
+- MSSA인지 MRSA인지 확인 후 치료할 것.(밑에 항생제 부분과 같은 내용)
+- antibiotics (cefazoline, nafcillin) (VRSA일 때 linezolid로 치료)
+- determination of the source and extent of infection -> portal of entry가 어디인가, 병이 어디 어디에 퍼져 있는지를 모두 확인
+ex) endocarditis → valve의 vegetation 제거
+prosthetic joint → prosthesis 제거
+Abcess → 제거
+Catheter related infection → Catheter 제거 등등
+→혈액에 S. aureus 존재 시 전신에 metastatic infection 여부 반드시 확인!22pま
+ex)endocarditis-심장 echo통해 확인
+골감염- bone scan 시행
+Endophthalmitis-안과 검진
+8) 항생제
+(1) antibiotics treatment 20ま18ま22,23pま
+- choice : MSSA인지 MRSA인지 -> 옥사실린, 메티실린 감수성 확인
+- MSSA (methicillin susceptible S.aureus) : nafcillin, cefazolin(BBB통과 X)
+- MRSA (methicillin resistant S.aureus) : vancomycin, teicoplanin(BBB통과 X)
+⇒ 이것들도 안되면 linezolid
+23‘pf) MSSA의 임상적 drug of choice는 nafcillin과 cephalosorin으로 알아두자!
+cephalosporin은 세대별로 적응증이 다르다. 1세대 cephalosporin이 s. aureus의 drug of choice. 3세대는 오히려 능력이 떨어진다.
+(2) 항생제 쓰는 기간
+- simple bacteremia : 14 days metastatic infection이 없고 follow up culture에서 균이 안정되었을 경우원인병소 제거와 항생제 투여가 신속하게 이루어져 S. aureus가 더 이상 blood에서 발견 되지 않는 경우
+- complicated bacteremia : (m/c) 4-8 weeks osteomyelitis, infective endocarditis, cns infection등 치료 힘든 경우 → 해부학적 병소에 따라 기간이 달라진다. 관절이나 심장으로 항생제를 넣어야 하는 경우 충분한 양과 충분한 기간이 필요하다.
+※ Nafcillin vs Vancomycin 19ま23pま
+- MSSA infection에서는 nafcillin이 전반적으로 훨씬 효과적. vancomycin은 부작용만 조장, 대표적으로 신독성이 심하다.
+→‘Vancomycin이 더 우월하다‘는 잘못된 생각!, 정말 필요할 때만 써야한다.
+23‘pf) vancomycin은 내성균주에만 쓰는 제한 항생제이다.
+※ Nafcillin vs Cefazolin ⇒ CNS involvement 여부가 중요하다 21pま
+- 페니실린 계열에서 MSSA의 DOC는 nafcillin, Cephalosporin 계열에서의 DOC는 cefazolin
+- 비슷한 살균력, Cefazolin은 nafcillin보다 값싸고 적게 맞아도 되는 장점
+- CNS penetration : Cefazolin은 BBB통과 불가능 → CNS infection(meningitis, brain abscess) 에는 Nafcillin! 23pま
+- inoculum effect : 균주가 많아지면 nafcillin이 훨씬 더 우수하다는 것이 증명 됨.
+⇒ severe infection에서는 nafcillin 선호
+⇒ 그러나 중증환자 외의 수많은 S.aureus infection에서 cefazolin 쓰는 것이 전혀 나쁘지 않다.
+→위 2가지의 차이가 있다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+18
+17세 남자가 2일 전부터 목이 아프고 열이 나서 병원에 왔다. 콧물은 나지 않으며 인두 삼출물이 있었고 streptococcus pyogens Ag test 양성이 나왔다. 맞는 처치는?
+① Rifampin
+② Amoxicillin
+③ acyclovir
+④ ibuprofen
+⑤ oseltamivir
+답 : ②
+윤나라 교수님 학습부에 있는 사진이 출제되었으나 문경래 교수님 파트와 겹치는 부분이 있으므로 관련 이론에 두 교수님 학습부 내용 첨부해놓겠습니다.
+streptococcal pharyngitis 치료는 penicillin, amoxicillin을 사용합니다.
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus 19ま
+*시험문제는 이그룹에 속한균이 무슨균인가 물어보는게 아니라 이 균이 어떤 문제를 일으키는가 하는 방식으로 낸다.
+- 대표균 Streptococcus pyogens(꼭 알아야 돼요..) 19pま20ま 21,22,23pま
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 (+) (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침(-), 가래(-), 수양성 콧물(-), 과거력(-)
+▪ 신체검진
+양측 편도 종대(+), 삼출(+),
+경부 림프절 종대 (+)
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま)
+⇒ 붓고 하얀고름도 보이네요~~
+D/Dx. Virus, Streptococcus 감별 19ま21,23pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+1) Streptococcal pharyngitis 19pま20ま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess(제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever (요즘 보기 힘든 질환)12ま, Acute glomerulonephritis (꽤 생김)
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+penicillin이 시중에 많이 없어서 조금 더 광범위한 항생제인 augmentin, amoxicillin 23pま을 어쩔 수 없이 사용
+*Viral infection vs GAS(Group A β-hemolytic Streptococcus) 구별
+→Viral이면 항생제 필요없이 보존적 치료만 해주면 되지만 세균감염에 의한 것이라면 항생제 필요
+GAS 시사: modified Centor’s criteria
+-tonsillar exudate
+-fever
+-cervical lymphadenopathy(통증을 수반한)
+-abscence of cough
+→이 중 3개 이상 조건 만족 시 Streptococcus에 의한 감염 가능성이 있다고 판단해 항생제 투여!
+→Viral infection의 경우 기침, 콧물 동반하고 결막 충혈이 있거나 구강, 편도 주변 ulcer가 있을 수 있다.
+2. 사슬알균 감염(Streptococcal infection) 21Pま,22ま
+1) A군 사슬알균 (연구균) 21ま ⇒ 가장 흔함
+- 대표 질환 : Bacterial pharyngitis
+- Main complication : 류마티스 열, 급성 토리 콩팥염
+- 감염양상
+: 고름딱지증(Impetigo, 농가진), 단독(erysipelas), 세균성 급성 인후염, 성홍열(Scarlet fever)
+- 연구균 피부감염은 6세 이하, 인후염은 5~15세에 흔하다.
+2) 독소(toxin)
+- Pyrogenic(erythrogenic) toxin : 성홍열 발진, TSS-like illness ⇒ 발진을 초래
+- 용혈소(hemolysin) : Streptolysin O, Streptolysin S
+- 효소(Enzyme) : Streptokinase(fibrynolysin), Hyaluronidase
+※ Streptozyme test
+: Streptolysin O, DNase B, hyaluronidase, NADase, Streptokinase에 대한 항체
+임상적으로는 ASO(anti-streptolysin O)가 가장 많이 사용 유용하게 흔히 측정된다.
+열이 3일 정도 오르고 7일 정도 지속면서 발진과 인후통이 나타남
+→ 성홍열(scarlet fever)
+3) 성홍열 (Scarlet fever) 21ま22Pま ⇒ 꼭 알아야 할 질환, 사진도 잘 나온다고 매년Pま/20Pま21Pま!!
+⇒ 배 아프고, 열나고, 토하고, 목 아프고, 밤하늘에 은하수 같이 좁쌀 같은 발진이 생긴 것.
+성홍열은 S. Pyogens 사슬알균의 exotoxin에 의한 것. Penicillin 효과 짱!
+(1) 원인 : A군 β 용혈성 사슬알균(S. Pyogens)의 pyrogenic 외독소 19ま21ま
+(2) 임상 경과
+➀ 잠복기 : 1~7일 (평균 3일) 19Pま,23Pま
+➁ Triad(발열, 인후통, 21Pま구토), 복통, 오한, 인후염으로 시작 21ま
+➂ 발열은 갑자기 시작하며 1주일이면 저절로 좋아지고 penicilliln 투여하면 하루 내에 열이 내림 (세균성 질환이므로) (고열: 39~40℃까지 올라감) 치료하지 않으면 5~7일간 지속
+- 세균성 질환인 경우 항생제를 투여 하면 열이 떨어진다. 그런데 바이러스성 질환은 항생제에 반응하지 않고 열이 서서히 떨어지게 된다. (검사시 WBC증가하지 않고, CRP(-)라면 바이러스성으로 생각할 수 있다)
+21ま➃ 편도선, 인두 후부에 점액 농성의 삼출액(시간이 지나면서), 전경부 림프선 종대, 목젖 및 연구개에 출혈성 반점 - 입안을 볼 때 아이들(보통 10세)의 편도선은 성인의 두 배정도 크기때문에 주위에 비해서 더 붉은 색인지 궤양이 있는지, exudate가 차있는지 보는 것이 중요합니다.
+→ tonsil이 커져있고 빨갛다.
+<열나는 아이에게서 진찰하는 필수검사 항목 3가지>
+1. 목 안 들여다보기 2. 귀(중이염) 3. 소변검사
+결국 i)congestion과 ii)반점 후 가장 마지막으로 진찰하는 부위는 소아에서 목이다.
+➄ 혀 19Pま,20Pま,21Pま,23Pま 21ま
+: 처음엔 회백색으로 덮이고 유두가 현저(hypertrophy) (흰 딸기모양, white strawberry
+→ (시간이 가면) 붉은 고기 색깔을 띠고 유두가 붓는다 (붉은 딸기 red strawberry ま)
+20Pま21Pま ⇒ Red strawberry tongue 보이는 대표적 질환 : 성홍열, 가와사키병, 고열
+➅ 발진 21ま, 23Pま
+⇒ 사포같이 발진, 약간의 가려움증, 좁쌀모양, 벗겨짐
+- 발열, 인후통, 구토의 주 증상이 있은 후 1~2일에 목, 겨드랑이, 사타구니에서 발진 생기기
+시작하여 24시간 내 전신을 덮고 3~7일 내에 사라짐
+- 미만성, 선홍색의 작은 구진(5mm이하의 약간 올라오는 발진), 손가락으로 누르면 퇴색
+(손가락 떼면 다시 나타남)ま21ま
+⇒ rash(발진) - 누르면 없어짐
+petechia(점상 출혈) - 눌러도 없어지지 않음 (감별 중요)
+- (더 지나면) 햇빛 탄 피부에 소름이 끼친 것 같이 보임 (goose flesh on a sunburn
+= sand paper 양상) ⇒ 오리털, 닭털을 뽑은 것 같은 모양
+- 입 주위 창백 : 입 주위에는 rash가 안 생기기 때문 (circumoral pallor)
+- Pastia sign : 사타구니, 팔꿈치 내측(접히는 부위)의 충혈선이 있어서 눌러도 퇴색 안 됨
+- Rumpel-Leede sign : tourniquet(지혈대) 감았다 풀면 그 아래 부위에 출혈 반점
+= tourniquet sign 23Pま
+⇒ 혈관투과성이 증가되는 질환 vasculitis, thrombocytopenia 등에서 양성
+- 발진 후에는 desquamation(박리)됨. (얼굴에서 시작하여 몸통→손, 발로 진행)
+가와사키병은 손 끝에, 홍역은 몸통에, 성홍열은 손바닥에 생김
+- 낙설의 정도와 지속기간은 발진의 심한 정도와 비례
+cellulitIs(경계가 명확)
+goose flesh on a sunburn = sand paper
+그림 : pastia sign
+- 사타구니, 팔꿈치 내측(겹치는 부위)의 충혈선
+- 눌러도 퇴색 안 됨
+- 발진 후에는 박리됨
+(얼굴에서 시작하여 몸통
+⇒ 손, 발로 진행)
+cf) pastia
+: 눌러도 퇴색 안되고,
+없어지지 않음
+rash
+: 누르면 사라짐
+Tourniquet Test 23Pま
+: systolic pressure와 diastolic pressure의 중간지점까지 blood pressure를 5분동안 팽창시킨다
+→ 압력이 올라가서 점상출혈 같이 보인다.
+(3) 진단
+① (특징적인) 임상증상 및 병력
+② 회복기 ASO titer 증가 (80% 그러나 항생제 사용 시 약화)
+③ 인후 배양 검사 : 가장 좋은 진단법
+④ 항원 검출법 : 배양검사보다 예민도가 낮다.
+(4) 합병증 19Pま21Pま ⇒ 비화농성 합병증이 중요!
+① 화농성 (감염 후 1주 이내)
+: 중이염, 경부림프절염, 부비동염, 국소적인 농양이나 기관지 폐렴.
+➁ 비화농성 (감염 후 2~3주후) 17, 18Pま20Pま22Pま, 23Pま
+: 급성 토리콩팥염[19ま21ま](=사구체 신염;Ab가 신장침범,PSGN), 류마티스열(;Ab가 심장침범)
+⇒ 이런 합병증 때문에 치료 잘해야 함
+: 피부감염은 류마티스 열을 합병하지 않는다.
+Scarlet fever, pharyngitis는 토리콩팥염, 류마티스 열과 같이 온다.
+(5) 치료와 예방 23Pま : Penicillin (가장 좋다. 회복여부 관계없이 최소 10일 복용)
+(6) A군 연쇄사슬알균 감염 예방
+: 치료 시작 후 하루면 전염력 없어짐, 류마티스성 열 이외에는 예방요법의 적응증이 되지 못한다.
+* 류마티스성 열 및 류머티즘 심질환의 병력을 가진 환자는 장기간 항생제 예방법
+(1) 1차 예방(A군 연쇄사슬알균 감염 후 Rheumatic fever 초발 방지)
+① benzathine penicillin : 60만~120만 단위 1회 근주
+② penicillin G 또는 V (경구용) : 1일 2회, 10일간 복용
+16. 20세 여자가 인후통을 주소로 내원하여 신체검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+① 항생제는 vancomycin을 투여한다.
+② throat culture를 시행하여 원인균을 확인한다.
+③ 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다
+④ 원인균은 그람음성막대균이다.
+⑤ 항생제는 투여하지 않는 것이 좋다.
+정답 ②
+24. 20세 여자가 인후통을 주소로 내원하여 신체 검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+1) 항생제는 vancomycin을 투여한다.
+2) throat culture를 시행하여 원인균을 확인한다.
+3) 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다.
+4) 원인균은 그람음성막대균이다.
+5) 항생제는 투여하지 않는 것이 좋다.
+정답②○ Streptococcal pharyngitis로 진단법은
+throat culture - 가장 sentitive (gold standard)
+(김다영 교수님(2014.5.28)학습부 15,16쪽)
+①× penicillin(DOC)
+③× Acute rheumatic fever가 합병증인것은 맞으나
+20세 여성에선 흔하지 않다.
+(참고)Acute rheumatic fever commonly appears in children between the ages of 6 and 15, with only 20% of first-time attacks occurring in adults.
+: 6~15세에서 보통 나타나고 성인에선 첫 번째 감염의 20%만 나타남.[위키피디아]
+④× 원인균 : Streptococcus pyogenes
+(그람양성-𝛃용혈성 연쇄상구균)
+⑤× penicillin이 DOC
+21
+다음 환자가 무릎통증으로 병원을 찾았다. 인공관절치환술을 하고 난 후 체온이 38도, 무릎 부위에 압통과 열이 있었다. 다음은 이 환자의 동정 소견이다.
+세균-S.aureus
+항생제내성 : penicillin R / methicillin R / vancomycin S / erythromycin S / clindamycin S / ciprofloxacin S
+① Nafcillin
+② Vancomycin
+③ Erythromycin
+④ Clindamycin
+⑤ Allofthem
+답: ②
+인공관절치환술 중 피부에 있던 S. aureus가 따라 들어가 감염된 경우인 것으로 보입니다. methicillin에 내성이 있는 MRSA이므로 감수성이 있는 Vancomycin을 사용합니다.
+3. Invasive staphylococcal infection 17,21ま (m/c , 치명적)
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 20ま19pま18ま⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자 피부나 의료진 손의 S.aureus가 Catheter 통해 침입
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길수도 있고 삽입부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!!
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+2) Infective Endocarditis (Heart valve vegetation)23pま20pま19pま
+- 지역사회 감염의 경우 S.aureus 감염의 1/4에서 발생할 정도로 흔하다.(한국보단 외국에서 더)
+- acute endocarditis의 원인 중 1위는 S. aureus
+- 심장 valve안에 균이 서식; vegetation을 만든다. → 위험하다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+→ 특히 CNS에서 brain infarction을 일으키며 Heart failure를 일으킬 수 있다.
+- 혈액에서 S. aureus가 발견되면(bacteremia), 반드시!! 꼭!! transesophageal echocardiogram(심초음파)23pま, 17ま으로 진단(trans-thoracic echocardiogram이 아니다.)
+→ 그만큼 자세하게 봐야 한다.
+같은 S.aureus라도 해부학적 위치에 따라 차이가 있기 때문에 Infective endocarditis 유무가 매우 중요!
+3) Musculoskeletal infections
+- arthritis(관절염), osteomyelitis(골수염), pyomyositis(화농성근육염), cellulitis...
+무릎 치료로 주사 맞다가 피부에 있던 S. aureus가 따라 들어가 arthritis 생기기도 함(m/c)
+- 가장 흔한 원인균 S. aureus
+4) CNS infection
+- meningitis, brain abscess
+- meningitis: community acquired는 흔하지 않음, 주로 병원 내에서 수술 후 감염
+meningitis가 아닌 CNS 감염에서 metastatic infarction을 일으켜 septic emboli를 만드는 경우는 community acquired도 가능하다.
+CNS infection에서는 MSSA의 경우 BBB를 통과할 수 없는 cefazolin대신 nafcillin을 써야하고, MRSA의 경우 teicoplanin 대신 vancomycin을 사용해야 한다.(해부학적 위치의 중요성) 23pま
+수술 후 발생하는 경우 MRSA가 문제가 됨21pま, 만약 community acquired로 생겼으면 가장 흔한 원인균은 S, aureus가 아닌 streptococcus pneumoniae (뒤에나옴)
+- 머리 수술(뇌출혈 등) 후 / Hematoma drainage 과정에서 감염된 경우 또는 metastatic infection인 경우가 많다.
+5) Pneumonia, Empyema
+-Pneumonia가 발생해 empyema가 동반
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま21pま
+→ 지역사회획득 폐렴에서는 S. aureus가 흔하지 않다. 이미 S.aureus bactremia가 생겼거나(septic pneumonia), influenza감염으로 post-influenza secondary pneumonia가 생긴 경우가 S.aureus에 의한 폐렴이다. (influenza pneumonia생긴 후에 secondary로 bacterial pneumonia가 생기는 경우가 있는데 이 경우는 평소에는 community acquired pneumonia를 잘 일으키지 않던 S. aureus가 influenza 걸린 환자에겐 잘 생김)
+S. aureus가 pneumonia를 일으키고 주변 조직까지 침범하면 empyema로 이어질 수 있다.
+6) Urinary tract infection
+- UTI가 있을 수 있으나 단독으로 UTI만 있을 때 staphylococcus가 pathogen이 되는 경우는 거의 없다고 볼 수 있다. → poly catheter, 혹은 Bacteremia의 합병증으로 인한 2차 감염으로 kidney를 침범한 UTI일 경우에만 해당
+- S. aureus가 통상적인 ascending UTI 일으키는 경우는 흔하지 않다.
+- S. aureus가 urine culture에 나오면?
+: 혈행성 감염(S. aureus가 urinary tract이 아닌 다른 portal of entry로 들어와 bacteremia상태로 있으면서 metastatic infection을 일으켜서 kidney를 침범해 secondary로 UTI가 되는 경우) 또는 Foley Catheter 사용 시 오염되었을 확률이 높다. 23pま
+∴ 전신 어디에나 어느 장기에나 감염을 일으킬 수 있다.
+7) 치료 20ま18ま⇒ portal of entry를 고민해, 원인 병소를 제거하는 것이 가장 중요
+- 원인 병소의 제거가 중요 19,22,23pま ( IV devices, prosthetic devices) (항생제만으로 치료 힘듬)→Catheter, devices 관련 감염이라면 무조건 제거!
+- culture를 통해 균이 죽었는지 follow up→bacteremia 동반 시 2-3일에 한번 정도는 blood culture follow up, 그 외 joint fluid, CSF 등 follow
+- MSSA인지 MRSA인지 확인 후 치료할 것.(밑에 항생제 부분과 같은 내용)
+- antibiotics (cefazoline, nafcillin) (VRSA일 때 linezolid로 치료)
+- determination of the source and extent of infection -> portal of entry가 어디인가, 병이 어디 어디에 퍼져 있는지를 모두 확인
+ex) endocarditis → valve의 vegetation 제거
+prosthetic joint → prosthesis 제거
+Abcess → 제거
+Catheter related infection → Catheter 제거 등등
+→혈액에 S. aureus 존재 시 전신에 metastatic infection 여부 반드시 확인!22pま
+ex)endocarditis-심장 echo통해 확인
+골감염- bone scan 시행
+Endophthalmitis-안과 검진
+8) 항생제
+(1) antibiotics treatment 20ま18ま22,23pま
+- choice : MSSA인지 MRSA인지 -> 옥사실린, 메티실린 감수성 확인
+- MSSA (methicillin susceptible S.aureus) : nafcillin, cefazolin(BBB통과 X)
+- MRSA (methicillin resistant S.aureus) : vancomycin, teicoplanin(BBB통과 X)
+⇒ 이것들도 안되면 linezolid
+23‘pf) MSSA의 임상적 drug of choice는 nafcillin과 cephalosorin으로 알아두자!
+cephalosporin은 세대별로 적응증이 다르다. 1세대 cephalosporin이 s. aureus의 drug of choice. 3세대는 오히려 능력이 떨어진다.
+(2) 항생제 쓰는 기간
+- simple bacteremia : 14 days metastatic infection이 없고 follow up culture에서 균이 안정되었을 경우원인병소 제거와 항생제 투여가 신속하게 이루어져 S. aureus가 더 이상 blood에서 발견 되지 않는 경우
+- complicated bacteremia : (m/c) 4-8 weeks osteomyelitis, infective endocarditis, cns infection등 치료 힘든 경우 → 해부학적 병소에 따라 기간이 달라진다. 관절이나 심장으로 항생제를 넣어야 하는 경우 충분한 양과 충분한 기간이 필요하다.
+※ Nafcillin vs Vancomycin 19ま23pま
+- MSSA infection에서는 nafcillin이 전반적으로 훨씬 효과적. vancomycin은 부작용만 조장, 대표적으로 신독성이 심하다.
+→‘Vancomycin이 더 우월하다‘는 잘못된 생각!, 정말 필요할 때만 써야한다.
+23‘pf) vancomycin은 내성균주에만 쓰는 제한 항생제이다.
+※ Nafcillin vs Cefazolin ⇒ CNS involvement 여부가 중요하다 21pま
+- 페니실린 계열에서 MSSA의 DOC는 nafcillin, Cephalosporin 계열에서의 DOC는 cefazolin
+- 비슷한 살균력, Cefazolin은 nafcillin보다 값싸고 적게 맞아도 되는 장점
+- CNS penetration : Cefazolin은 BBB통과 불가능 → CNS infection(meningitis, brain abscess) 에는 Nafcillin! 23pま
+- inoculum effect : 균주가 많아지면 nafcillin이 훨씬 더 우수하다는 것이 증명 됨.
+⇒ severe infection에서는 nafcillin 선호
+⇒ 그러나 중증환자 외의 수많은 S.aureus infection에서 cefazolin 쓰는 것이 전혀 나쁘지 않다.
+→위 2가지의 차이가 있다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+<2022> 2022년도에는 김다영p께서 수업하셨습니다.
+59
+54세 남자가 hydrocephalus로 VP shunt 수술을 받았다. 이후 발열소견 있어서 척수천자를 시행했고, CSF 검사결과가 다음과 같았다. 적절한 항생제는?
+원인균 : Staphylococcus aureus
+항생제 : Penicillin R Oxacillin S Erythromycin R
+Gentamicin S Ciprofloxacin S Vancomycin S
+① Vancomycin
+② Meropenem
+③ Cefazolin
+④ Nafcillin
+⑤ Rifampin
+답: ④
+김다영P-항생제, 포도알균
+환자의 CSF 검사결과 S. aureus가 검출되었습니다. S. aureus의 DOC는 penicillin에서는 nafcillin(methicillin, oxacillin), cephalosporin에서는 cefazolin입니다. 환자는 oxacillin에 감수성을 보이므로 MSSA입니다. 따라서 선지 중에서 nafcillin이 답입니다.
+----------------------------------------------------------------------------------------------------------------------
+(22년 설명)
+동정된 균이 S. aureus
+→ oxacillin에 감수성이 있는지 내성이 있는지 확인
+→ oxacillin을 methicillin과 비슷한 것으로 생각해서 oxacillin에 감수성이 있으면 methicillin에도 감수성이 있는 것으로 생각
+→ MSSA(methacillin sensitive S. aureus) 확인
+⇒항균제로 Oxacillin, Nafcillin, Cefazolin 투여할 수 있음
+- S. aureus의 DOC 21Pま
+= Penicillin에서는 nafcillin (Methicillin, Oxacillin)
+Cephalosporin에서는 cefazolin
+(PRBL, Peinicillinase-resistant β-lactam 계열은 모두 가능)
+- MSSA라는 전제에서 Nafcillin과 Cefazoline을 이용한다. → oxcaillin/methicillin/nafcillin에 대해 S인지 R인지 확인한다.
+- Oxacillin S라고 주어졌으므로 Oxacillin을 쓴다.
+(혹은 같은 계열)
+만약 oxacillin R이라면 → vancomycin, teicoplanin
+답 : Oxacillin, Nafcillin
+(22년 설명)
+동정된 균이 S. aureus
+→ oxacillin에 내성이 있음
+→ MRSA(methacillin resistant S. aureus) 확인
+⇒ 항균제로 Vancomycin, Teicoplanin, Linezolid
+- S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+- Oxacillin R라고 주어졌으므로 S. aureus (MRSA)
+- MRSA의 DOC = Vancomycin (Glycopeptide 계열)
+답 : Vancomycin or Teicoplanin
+즉, S. aureus가 나오면 Oxacillin (or Nafcillin or Methicillin) 을 먼저 보면 된다.
+Sensitive하다면 oxacillin, nafcillin 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+Penicillin → (내성 : PRSA) → Nafcillin (DOC) → (내성 : MRSA) → Vancomycin → (내성 : VRSA) → Linezolid
+-------------------------------------------------------------------------------------------
+8) 항생제
+(1) antibiotics treatment 22pま20ま18ま
+- choice : MSSA인지 MRSA인지
+- MSSA (methicillin susceptible S.aureus) : nafcillin, cefazolin
+- MRSA (methicillin resistant S.aureus) : vancomycin, teicoplanin(BBB통과 X)
+⇒ 이것들도 안되면 linezolid
+(2) 항생제 쓰는 기간
+- simple bacteremia : 14 days metastatic infection이 없고 follow up culture에서 균이 안정되었을 경우원인병소 제거와 항생제 투여가 신속하게 이루어져 S. aureus가 더 이상 blood에서 발견 되지 않는 경우
+- complicated bacteremia : (m/c) 4-8 weeks osteomyelitis, infective endocarditis, cns infection등 치료 힘든 경우 → 해부학적 병소에 따라 기간이 달라진다. 관절이나 심장으로 항생제를 넣어야 하는 경우 충분한 양과 충분한 기간이 필요하다.
+※ Nafcillin vs Vancomycin 19ま
+- MSSA infection에서는 nafcillin이 전반적으로 훨씬 효과적. vancomycin은 부작용만 조장
+→‘Vancomycin이 더 우월하다‘는 잘못된 생각!
+※ Nafcillin vs Cefazolin ⇒ CNS involvement 여부가 중요하다 21pま
+- 페니실린 계열에서 MSSA의 DOC는 nafcillin, Cephalosporin 계열에서의 DOC는 cefazolin
+- 비슷한 살균력
+- cefazolin은 BBB통과 불가능 → CNS infection(meningitis, brain abscess) 에는 Nafcillin!
+-CNS penetration
+- inoculum effect : 균주가 많아지면 nafcillin이 훨씬 더 우수하다는 것이 증명 됨.
+⇒ severe infection에서는 nafcillin 선호
+⇒ 중증환자에서 nafcillin 쓰는 경향이 많음
+→위 2가지의 차이가 있다.
+<2021 기출>
+58
+75세 남자가 폐렴으로 중환자실 입원 중 열이 났다. 손목정맥 중심정맥관 삽입부위에 발적과 부종이 있었다. 중심정맥관과 말초혈관에서 시행한 혈액배양 검사에서 Staphylococcus aureus가 동정되었고 methicillin에 내성이었다. 이후 적절한 처치는?
+① vancomycin을 투여하고 중심정맥관을 제거한다.
+② nafcillin을 투여하고 중심정맥관을 제거한다.
+③ 중심정맥관을 제거하지 않고 중심정맥관을 통해 vancomycin을 투여한다.
+④ nafcillin과 하드로코티손을 함께 투여한다.
+⑤ vancomycin 잠금 치료를 한다.
+답 : ⓵
+20년 45번과 완전히 동일합니다. 감염 시 감염원을 제거하는 것이 가장 중요합니다. S. aureus에는 penicillin 계열 항생제를 사용합니다. 이 문제의 경우는 MRSA이므로 vancomycin을 투여하여야 합니다.
+3. Invasive staphylococcal infection (m/c , 치명적) 17ま
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 20ま19pま18ま⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자자신이나 의료인을 통해
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길수도 있고 삽입부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!!
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+분 류
+종 류
+적 응 증
+(Natural) Penicillin
+(천연 페니실린)
+여전히 매독 등의 치료에 필요하지만 제약회사에서 돈이 안 되니까 약을 잘 안 만들어서 구하기 어려운 경우도 있다.
+Penicillin G (IV 주사)
+19, 20Pま
+: 플레밍이 발견한 항생제
+- 매독, 연쇄 구균 감염증
+(감염성 심내막염)
+- Penicillin G : 신경매독 등 심각한 매독일 때 10~14일 동안 주사제로 사용
+- Benzathine penicillin G
+: 매독 DOC(drug of choice)
+1) 반감기가 아주 긴 항생제
+2) 일주일에 1번 IM 투여
+3) 투여 시 통증 심함
+Penicillin V
+Benzathine penicillin G
+(IM 근육주사) 19Pま20Pま
+Penicillinase-resistant Penicillins
+; PRSA (Penicillin resistant S. aureus)처럼
+penicillinase를 가져 천연 페니실린
+저항성 보이는 균주에 사용
+; 3가지 중 1가지에 내성이 있다면
+나머지 2가지에도 내성이 있다.
+Methicillin (우리나라 無)
+① MSSA (Methicillin susceptible S.aureus)의 감염 → Nafcillin ま (우리나라)
+② MRSA (Methicillin resistant S.aureus)의 감염 → Glycopeptide 계열 (Vancomycin)
+Oxacillin ま (우리나라 無)
+Nafcillin (우리나라) 20Pま
+(S. aureus에 가장 많이 쓴다)
+Aminopenicillins
+Ampicillin
+- 리스테리아 감염 시
+- 장구균(enterococci) drug of choice
+Amoxicillin
+Carboxypenicillin
+많이 쓰지 않는다
+Carbenicillin
+Ticarcillin
+- Pseudomonas에 대한 effect 있다.
+Ureidopenicillin
+Piperacillin
+19Pま 20Pま 21Pま
+- 호중구 감소증 환자
+(Chemotherapy받은 후 생김)
+- Antipseudomonal effect
+1) 항균범위가 넓음
+2) 녹농균 (Pseudomonas aeruginosa)에 대해 DOC Penicillin에서 거의 유일
+S. aureus나 Pseudomonas 등 중요한 세균에 대해서는 drug of choice를 꼭 알아둬야 한다.
+페니실린 중 MSSA를 커버하는건 Nafcillin. Pseudomonas를 커버하는 것은 Piperacillin 21Pま
+※ Penicillin에 Allergy = 다른 β-lactam계열 항생제에도 allergic reaction을 보일 수 있으므로 주의해야 한다.
+<20년도 21년도와 동일>
+<2019 기출>
+45
+검사결과가 다음과 같을 때 써야하는 약제?
+① piperacillin/tazobactam
+② nafcillin
+③ linezolid
+④ vancomycin
+⑤ ceftriaxone
+답 : ②
+환자는 S. aureus에 감염되었네요!
+S. aureus는 95%에서 penicillinase를 갖기 때문에 Drug Of Choice으로 methicillin/ oxacillin/ nafcillin입니다!
+그래서 S.aureus를 MSSA(methicillin sensitive S. aureus)라고도 합니다!
+여기서는 oxacillin에 sensitive 하므로 그냥 oxacillin을 사용하면 되지만 내성을 가질 경우에는 vancomycin을 투여해야 하겠죠!
+<2018>
+54
+72세 여자가 뇌수술 후 중환자실 입원 중이다. subclavian vein에 중심정막관이 삽입되어있는데 그 부위에 발적과 부종이 관찰 되었다. 혈액 배양시 staphylococcus epidermis가 자랐다. Vancomycin을 3일을 투여 했는데도 혈액배양에서 균이 동정되고 열이 지속된다. 처치는?
+① 항생제를 nafcilin으로 변경한다,
+② 중심정맥관 제거한다.
+③ steroid를 투여한다.
+④ gentamicin을 함께 투여한다.
+⑤ vancomycin lock theraphy를 한다.
+답 : ②
+vancomycin투여를 했는데도 균이 계속 살아있고 열이 지속되는 것은 항생제 때문이 아니라 중심정맥관이 감염이 되어서 계속 지속되는것이기 때문에 중심정맥관을 제거해야 합니다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+항생제
+용량과 최대혈중농도
+혈중 반감기
+CSF농도 /혈중 농도(%)
+cefazolin
+1g PO-10ug/mL
+1g IV-70ug/mL
+2hr
+1%
+nafcillin
+1g PO-10ug/mL
+1g IV-40ug/mL
+1hr
+20%
+vancomycin
+1g PO-2.5ug/mL
+1g IV-25ug/mL
+5hr
+10%
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+- 2014년과 동일한 문제였습니다.
+- S.aureus에 의한 심내막염이 있고 MSSA(Meticillin sensitive S. aureus)라고
+했으므로 methicillin계열(methicillin, nafcillin)과 1세대 cephalosporin(cefazolin)
+을 생각해볼 수 있습니다. (이중MSSA의 DOC는 nafcillin)
+- 감염부위에 따른 항생제의 선택"을 참고해보면 1,2세대 cepha-(cefazolin)는
+BBB를 잘 통과하지 못하므로 CNS감염이 의심되는 경우에는 nafcillin을
+써야합니다.
+- 심내막염 및 뇌실질에 전이성 감염이 의심된다는 뜻은 경구투여로는 쉽게
+흡수 될 수 없다는 점을 시사합니다. 그렇기에 IV를 골라주시면 됩니다.
+61
+20세 여자가 침을 삼킬 때 목이 아파서 왔다. 목에서 압통을 동반한 림파선 비대가 있었다. 혈압 130/70mmHg, 체온 38.2도, 호흡수18회/분이었다. 기침, 가래, 콧물은 없었고 목안의 사진은 다음과 같다. 적절한 조치는?
+① acetaminophen 투약
+② amoxicillin 경구 투약
+③ Nystatin 가글
+④ Osetamivir 투약
+⑤ Fluconazole 경구 투약
+답: ②
+윤나라교수님의 해외연수로 윤나라교수님의 모든 강의를 올해부터 김다영교수님께서 새로 맡으셨습니다. 수업내용이 너무 많아 걱정했지만, 교수님께서 마지막시간에 강의안의 증례 위주로 출제해주신다고 하셨고 대부분 강의안 증례 그대로 출제되었습니다!
+위 문제는 사슬알균 강의안에 있던 증례입니다. 사진은 streptococcal pharyngitis로, 치료는 penicillin입니다. 첨부된 관련 이론(파란색)을 보면 penicillin이 시중에 많이 없어 augmentin과 amoxicillin을 사용한다고 하니, 답은 ‘② amoxicillin 경구 투약’입니다.
+관련기출은 김다영교수님 기출이 아닌 윤나라교수님 기출이니 참고하시길 바랍니다.
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus19ま
+*시험문제는 이그룹에 속한균이 무슨균인가 물어보는게 아니라 이 균이 어떤 문제를 일으키는가 하는 방식으로 낸다.
+- 대표균 Streptococcus pyogens(꼭 알아야 돼요..) 19pま20ま 21pま22pま
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 (+) (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침(-), 가래(-), 수양성 콧물(-), 과거력(-)
+▪ 신체검진
+양측 편도 종대(+), 삼출(+),
+경부 림프절 종대 (+)
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま) ⇒ 붓고 하얀고름도 보이네요~~
+D/Dx. Virus, Streptococcus 감별 19ま21pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+1) Streptococcal pharyngitis 19pま20ま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess (제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever (요즘 보기 힘든 질환)12ま, Acute glomerulonephritis (꽤 생김)
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+penicillin이 시중에 많이 없어서 조금 더 광범위한 항생제인 augmentin, amoxicillin을 어쩔 수 없이 사용
+16. 20세 여자가 인후통을 주소로 내원하여 신체검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+① 항생제는 vancomycin을 투여한다.
+② throat culture를 시행하여 원인균을 확인한다.
+③ 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다
+④ 원인균은 그람음성막대균이다.
+⑤ 항생제는 투여하지 않는 것이 좋다.
+정답 ②
+24. 20세 여자가 인후통을 주소로 내원하여 신체 검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+1) 항생제는 vancomycin을 투여한다.
+2) throat culture를 시행하여 원인균을 확인한다.
+3) 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다.
+4) 원인균은 그람음성막대균이다.
+5) 항생제는 투여하지 않는 것이 좋다.
+정답②○ Streptococcal pharyngitis로 진단법은
+throat culture - 가장 sentitive (gold standard)
+(김다영 교수님(2014.5.28)학습부 15,16쪽)
+①× penicillin(DOC)
+③× Acute rheumatic fever가 합병증인것은 맞으나
+20세 여성에선 흔하지 않다.
+(참고)Acute rheumatic fever commonly appears in children between the ages of 6 and 15, with only 20% of first-time attacks occurring in adults.
+: 6~15세에서 보통 나타나고 성인에선 첫 번째 감염의 20%만 나타남.[위키피디아]
+④× 원인균 : Streptococcus pyogenes
+(그람양성-𝛃용혈성 연쇄상구균)
+⑤× penicillin이 DOC
+<2021년>
+58
+75세 남자가 폐렴으로 중환자실 입원 중 열이 났다. 손목정맥 중심정맥관 삽입부위에 발적과 부종이 있었다. 중심정맥관과 말초혈관에서 시행한 혈액배양 검사에서 Staphylococcus aureus가 동정되었고 methicillin에 내성이었다. 이후 적절한 처치는?
+① vancomycin을 투여하고 중심정맥관을 제거한다.
+② nafcillin을 투여하고 중심정맥관을 제거한다.
+③ 중심정맥관을 제거하지 않고 중심정맥관을 통해 vancomycin을 투여한다.
+④ nafcillin과 하드로코티손을 함께 투여한다.
+⑤ vancomycin 잠금 치료를 한다.
+답 : ⓵
+20년 45번과 완전히 동일합니다. 감염 시 감염원을 제거하는 것이 가장 중요합니다. S. aureus에는 penicillin 계열 항생제를 사용합니다. 이 문제의 경우는 MRSA이므로 vancomycin을 투여하여야 합니다.
+3. Invasive staphylococcal infection (m/c , 치명적) 17ま
+→ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+1) Catheter related infection 20ま19pま18ま⇒ 아주 흔함(피부 상재균주가 가장 흔함), Nosocomial infection
+- CVP 측정, 응급 시 Fluid, blood 주입을 위해 중심정맥(Subclavian v.)등에 삽입하는 관
+- 감염경로 : 혈관 내 삽입 시, 삽입 후 주사제 투여 시,
+소독과정에 환자자신이나 의료인을 통해
+균이 혈관 내 침범해 catheter related bacteremia
+Catheter 관 주변에 감염 abscess, swelling
+- Catheter 감염원인균 : S.aureus (피부상재균으로 m/c), CNS인 S. epidermidis
+Staphylococccal species는 모두 가능 (Coagulase Negative Staphylococcus)
+catheter 삽입부위에 redness, pus 생길수도 있고 삽입부위는 깨끗한데 관을 통해 균이 들어가는 경우도 존재
+→ CNS의 경우 카테터 감염이 가장 흔하지만 S.aureus는 다른 감염도 많이 일으킴
+- Catheter 감염치료 : 항생제 치료
+- 병원이니까 MRSA가 흔히 발생하므로 주의가 필요하다.
+(13년) S.aureus - 심각한 감염증을 유발하므로 무조건 Catheter 제거!!
+S. epidermidis - 독성이 약하므로 백혈병 등 Catheter가 반드시 필요한 중증환자는 제거 안 해도 된다.
+분 류
+종 류
+적 응 증
+(Natural) Penicillin
+(천연 페니실린)
+여전히 매독 등의 치료에 필요하지만 제약회사에서 돈이 안 되니까 약을 잘 안 만들어서 구하기 어려운 경우도 있다.
+Penicillin G (IV 주사)
+19, 20Pま
+: 플레밍이 발견한 항생제
+- 매독, 연쇄 구균 감염증
+(감염성 심내막염)
+- Penicillin G : 신경매독 등 심각한 매독일 때 10~14일 동안 주사제로 사용
+- Benzathine penicillin G
+: 매독 DOC(drug of choice)
+1) 반감기가
+아주 긴 항생제
+2) 일주일에 1번 IM 투여
+3) 투여 시 통증 심함
+Penicillin V
+Benzathine penicillin G
+(IM 근육주사) 19Pま20Pま
+Penicillinase-resistant Penicillins
+; PRSA (Penicillin resistant S. aureus)처럼
+penicillinase를 가져 천연 페니실린
+저항성 보이는 균주에 사용
+; 3가지 중 1가지에 내성이 있다면
+나머지 2가지에도 내성이 있다.
+Methicillin (우리나라 無)
+① MSSA (Methicillin susceptible S.aureus)의 감염 → Nafcillin ま (우리나라)
+② MRSA (Methicillin resistant S.aureus)의 감염 → Glycopeptide 계열 (Vancomycin)
+Oxacillin ま (우리나라 無)
+Nafcillin (우리나라) 20Pま
+(S. aureus에 가장 많이 쓴다)
+Aminopenicillins
+Ampicillin
+- 리스테리아 감염 시
+- 장구균(enterococci) drug of choice
+Amoxicillin
+Carboxypenicillin
+많이 쓰지 않는다
+Carbenicillin
+Ticarcillin
+- Pseudomonas에 대한 effect 있다.
+Ureidopenicillin
+Piperacillin
+19Pま 20Pま 21Pま
+- 호중구 감소증 환자
+(Chemotherapy받은 후 생김)
+- Antipseudomonal effect
+1) 항균범위가 넓음
+2) 녹농균 (Pseudomonas aeruginosa)에 대해 DOC Penicillin에서 거의 유일
+S. aureus나 Pseudomonas 등 중요한 세균에 대해서는 drug of choice를 꼭 알아둬야 한다.
+페니실린 중 MSSA를 커버하는건 Nafcillin. Pseudomonas를 커버하는 것은 Piperacillin 21Pま
+※ Penicillin에 Allergy = 다른 β-lactam계열 항생제에도 allergic reaction을 보일 수 있으므로 주의해야 한다.
+5. 적절한 항균제의 선택
+☆ 예제문제 ☆ 17ま 19ま 20ま
+- 혈액에는 균이 없는 것이 정상, 균이 나오면 균혈증
+가래나 urine에서는, 이 균이 colonization인지 pathogen인지 구별해야 한다. → 항생제 사용할지 결정
+그러나, 혈액이나 CSF에서 균이 나온 경우는 100% pathogen → 혈액배양을 통한 균 동정 중요
+- 혈액배양검사는 적절한 용량을 aseptic하게 뽑아서 배양 하는 것이 중요하다. 21Pま
+- 너무 작은 용량이면 균이 안자랄 수 있다. 하는 과정에서 외부에 있던 균이 들어가 오염돼 true pathogen이 동정되지 않을 수도 있다.
+- S. aureus의 DOC 21Pま
+= Penicillin에서는 nafcillin (Methicillin, Oxacillin)
+Cephalosporin에서는 cefazolin
+(PRBL, Peinicillinase-resistant β-lactam 계열은 모두 가능)
+- MSSA라는 전제에서 Nafcillin과 Cefazoline을 이용한다. → oxcaillin/methicillin/nafcillin에 대해 S인지 R인지 확인한다.
+- Oxacillin S라고 주어졌으므로 Oxacillin을 쓴다.
+(혹은 같은 계열)
+만약 oxacillin R이라면 → vancomycin, teicoplanin
+답 : Oxacillin, Nafcillin
+- S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+- Oxacillin R라고 주어졌으므로 S. aureus (MRSA)
+- MRSA의 DOC = Vancomycin (Glycopeptide 계열)
+답 : Vancomycin or Teicoplanin
+-----------------------------------------------------------------------------------------------------------------------
+즉, S. aureus가 나오면 Oxacillin (or Nafcillin or Methicillin) 을 먼저 보면 된다.
+Sensitive하다면 oxacillin, nafcillin 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+Penicillin → (내성 : PRSA) → Nafcillin (DOC) → (내성 : MRSA) → Vancomycin → (내성 : VRSA) → Linezolid
+<20 기출>
+중심정맥관을 통해 균 감염 시 바로 중심정맥관을 제거하고 항생제를 투여합니다. S. aureus 감염 시 penicillin에 대부분 내성이기 때문에 보통 PRP(penicillinase-resistant penicillin)인 Nafcillin/Methicillin/Oxacillin을 투여합니다. 이 환자의 경우 methicillin에 내성인 MRSA이므로 Vancomycin을 투여하면 됩니다.
+45
+검사결과가 다음과 같을 때 써야하는 약제?
+① piperacillin/tazobactam
+② nafcillin
+③ linezolid
+④ vancomycin
+⑤ ceftriaxone
+답 : ②
+환자는 S. aureus에 감염되었네요!
+S. aureus는 95%에서 penicillinase를 갖기 때문에 Drug Of Choice으로 methicillin/ oxacillin/ nafcillin입니다!
+그래서 S.aureus를 MSSA(methicillin sensitive S. aureus)라고도 합니다!
+여기서는 oxacillin에 sensitive 하므로 그냥 oxacillin을 사용하면 되지만 내성을 가질 경우에는 vancomycin을 투여해야 하겠죠!
+<2018>
+54
+72세 여자가 뇌수술 후 중환자실 입원 중이다. subclavian vein에 중심정막관이 삽입되어있는데 그 부위에 발적과 부종이 관찰 되었다. 혈액 배양시 staphylococcus epidermis가 자랐다. Vancomycin을 3일을 투여 했는데도 혈액배양에서 균이 동정되고 열이 지속된다. 처치는?
+① 항생제를 nafcilin으로 변경한다,
+② 중심정맥관 제거한다.
+③ steroid를 투여한다.
+④ gentamicin을 함께 투여한다.
+⑤ vancomycin lock theraphy를 한다.
+답 : ②
+vancomycin투여를 했는데도 균이 계속 살아있고 열이 지속되는 것은 항생제 때문이 아니라 중심정맥관이 감염이 되어서 계속 지속되는것이기 때문에 중심정맥관을 제거해야 합니다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+항생제
+용량과 최대혈중농도
+혈중 반감기
+CSF농도 /혈중 농도(%)
+cefazolin
+1g PO-10ug/mL
+1g IV-70ug/mL
+2hr
+1%
+nafcillin
+1g PO-10ug/mL
+1g IV-40ug/mL
+1hr
+20%
+vancomycin
+1g PO-2.5ug/mL
+1g IV-25ug/mL
+5hr
+10%
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+- 2014년과 동일한 문제였습니다.
+- S.aureus에 의한 심내막염이 있고 MSSA(Meticillin sensitive S. aureus)라고
+했으므로 methicillin계열(methicillin, nafcillin)과 1세대 cephalosporin(cefazolin)
+을 생각해볼 수 있습니다. (이중MSSA의 DOC는 nafcillin)
+- 감염부위에 따른 항생제의 선택"을 참고해보면 1,2세대 cepha-(cefazolin)는
+BBB를 잘 통과하지 못하므로 CNS감염이 의심되는 경우에는 nafcillin을
+써야합니다.
+- 심내막염 및 뇌실질에 전이성 감염이 의심된다는 뜻은 경구투여로는 쉽게
+흡수 될 수 없다는 점을 시사합니다. 그렇기에 IV를 골라주시면 됩니다.
+64
+50세 남자가 이틀 전부터 열, 위절제술 받은 후 중심정맥관 통해 3주 동안 완전 비경구 영양을 받고 있었다. 혈액배양검사에서 다음과 같은 균 동정
+균종: E. faecalis
+감수성: ampicillin, vancomycin, linezolid, teicoplanin
+내성: ciprofloxacin, cefazolin, ceftraxone
+① ampicillin
+② vancomycin
+③ linezolid
+④ teicoplanin
+⑤ ceftriaxone
+답 :①
+윤나라 교수님께서 매년 동일하게 내시는 왕마문제입니다!!! 동정된 균은 Enterococcus faecalis이고, ampicillin에 감수성(S)을 가지므로 DOC는 Ampicillin입니다. 아래 학습부에 수록되어있는 예제문제에서 자주 내시니 꼭 공부하시기 바랍니다.
+Ⅲ. Antibiotics against Streptococcus
+1) β-lactams : penicillins, cephalosporin
+2) Glycopeptide : vancomycin, teicoplanin
+(β-lactams에 내성일 때)
+3) Quinolone : levofloxaxin은 잘 듣고 ciprofloxacin은 잘 안들음
+6. Enterococcus species, Group D ( γ-hemolysis ) 20ま
+- 예전에는 Group D였으나 항생제 반응이 달라서 Enterococcus 20pま19pま로 따로 분류됨.
+- 대표균: Enterococcus faecalis: 장구균 (인체에 문제 일으킴), E. faecium,
+E. gallinarum, E.avium
+- 감염증 : urinary tract infection
+biliary tract infection (장에 서식하므로)
+Intra-abdominal infection (복강 내 감염)
+Endocarditis
+(위의 네가지 감염을 많이 일으킨다.)
+Osteomyelitis
+- Tx. : 태생적으로 내성균임 (cephalosporin x, quinolone x, carbapenem x)18pま 17ま 20ま
+DOC : ampicillin ⇒ enterococcus 위한 항생제라고 할 정도 (penicillin, amoxicillin)
+penicillin 사용 → 내성(VRE)이면 vancomycin 투여 → 이것도 내성이면 linezolid 사용
+Ampicillin이나 Vancomycin만 듣는다! (16추가)
+- E. faecium에 대한 DOC = Ampicillin, Amoxicillin
+(하나라도 R이면 사용X)
+- Ampicillin S라고 주어졌으므로 Ampicillin사용
+* DOC는 Ampicillin이지만 Natural penicillin 내성이 아니라면 쓸 수도 있다고 하셨어요.
+답 : Ampicillin21pま or Natural penicillin
+- E. faecium 에 대한 DOC = Ampicillin, Amoxicillin
+→ Ampicillin or Vancomycin 등만이 항균력 지님
+→ Ampicillin R인 경우 DOC는 무조건 Vancomycin
+(3rd Cephlaosporin, Quinolone, Carbapenem 안됨)
+답 : Vancomycin21pま or Teicoplanin
+- Vancomycin R인 E. faecium = VRE
+※ VRE = Vancomycin-resistant Enterococci
+→ VRE의 DOC = Linezolid
+답 : Linezolid21pま
+(미국에서는 Synercid도 쓰는데, 우리나라에는 없어서 Linezolid)
+----------------------------------------------------------------------------------------------------------------------------------------
+즉, E. faecium이 나오면 Ampicillin을 먼저 보면 된다. 19Pま
+Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+- Ampicillin (DOC) → (내성) → Vancomycin → (내성 : VRE) → Linezolid 17ま21pま
+----------------------------------------------------------------------------------------------------------------------------------------
+<20~17년도 동일 기출>
+<2015>
+53
+80세 남자가 이틀 전부터 열이 났다. 위절제술을 받은 후 중심정맥관을 통해 3주 동안 완전비경구영양을 받고 있었다. 혈액 배양 검사에서 다음과 같은 균이 동정되었다. 적절한 항생제는?
+균종 : Enterococcus faecalis
+감수성 : ampicillin, vancomycin, linezolid, telcoplanin
+내성 : ceftriaxone, ciprofloxacin, cefazolin
+① Ampicillin
+② Vancomycin
+③ Linezolid
+④ Teicoplanin
+⑤ Ceftriaxone
+답 : ①
+1. 59세 여자 환자로 uterine prolapse로 인해 foley catheter를 가지고 있었는데 3일전부터 발열과 우측 옆구리 통증을 호소하였다. 소변 배양 검사상 E.faecium이 105/ml 이상 관찰되었다. 감수성 검사 결과는 다음과 같았다. 적절한 항생제는?
+ampicillin R, cefotaxime S ,amikacin S
+ciprofloxacin S ,vancomycin S
+① nafciliin ② cefotaxime + amikacin ③ amikacin ④ ciprofloxacin ⑤ vancomycin
+정답 : ⑤
+<관련 기출>
+뇌경색으로 중환자실에 입원 중인 75세 여자 환자가 열이 났다. 중심정맥관 주변으로 발적이 관찰되었고 혈액배양검사에서 다음과 같은 결과가 나왔다. 적절한 항균제는?
+동정된 균: Enterococcus faecium
+감수성 검사: penicillin R, ampicillin R, vancomycin R, teicoplanin R, gentamicin R,
+Streptomycin R, ciprofloxacin R, tetracycline S
+1) vancomycin
+2) tetracycline
+3) ampicillin/sulbactam
+4) linezolid
+5) penicillin
+정답: ④
+관련기출 해설) penicillin, ampicillin, vancomycin에 내성이므로 linezolid를 사용한다.
+67
+20세 남자가 2일 전부터 목이 아프고 열이 나서 병원을 왔다. 기침 콧물 증상은 없었고 인두에 삼출물이 있었다. 인두액 고름 사슬알균 항원검사(streptococcus pyogenes Ag test) 는 양성이었다. 이때 처치는?
+① rifampin
+② amoxicillin
+③ acyclovir
+④ ibuprofen
+⑤ oseltamivir
+답 : ②
+목의 통증과 발열, 그리고 인두의 삼출물, Streptococcus pyogens Ab(+)로 보아 Streptococcal pharyngitis입을 알 수 있습니다. Penicillin이 DOC이지만 시중에 많이 없어서 좀 더 광범위한 항생제인 augmentin, amoxicillin을 어쩔 수 없이 사용한다고 합니다.
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus19ま
+*시험문제는 이그룹에 속한균이 무슨균인가 물어보는게 아니라 이 균이 어떤 문제를 일으키는가 하는 방식으로 낸다.
+- 대표균 Streptococcus pyogens(꼭 알아야 돼요..) 19pま20ま 21pま
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 (+) (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침(-), 가래(-), 수양성 콧물(-), 과거력(-)
+▪ 신체검진
+양측 편도 종대(+), 삼출(+),
+경부 림프절 종대 (+)
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま)
+⇒ 붓고 하얀고름도 보이네요~~
+D/Dx. Virus, Streptococcus 감별 19ま21pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+1) Streptococcal pharyngitis 19pま20ま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess (제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever (요즘 보기 힘든 질환)12ま, Acute glomerulonephritis (꽤 생김)
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+penicillin이 시중에 많이 없어서 조금 더 광범위한 항생제인 augmentin, amoxicillin을 어쩔 수 없이 사용
+<20년도 기출문제>
+<19년도 기출문제>
+28
+20세 남자가 3일전부터 목이 아파서 왔다. 기침, 콧물 등의 증상은 없고 체온은 38.4도 였다. 양쪽 목에 압통이 있는 림프절이 만져졌다. 치료는?
+① oseltamivir
+② doxycycline
+③ fluconazole
+④ penicillin
+⑤ ciprofloxacin
+답 : ④
+<2020년>
+45
+75세 남자가 폐렴으로 중환자실 입원 중 열이 났다. 손목정맥 중심정맥관 삽입부위에 발적과 부종이 있었다. 중심정맥관과 말초혈관에서 시행한 혈액배양 검사에서 Staphylococcus aureus가 동정되었고 methicillin에 내성이었다. 이후 적절한 처치는?
+① vancomycin을 투여하고 중심정맥관을 제거한다.
+② nafcillin을 투여하고 중심정맥관을 제거한다.
+③ 중심정맥관을 제거하지 않고 중심정맥관을 통해 vancomycin을 투여한다.
+④ nafcillin과 하드로코티손을 함께 투여한다.
+⑤ vancomycin 잠금 치료를 한다.
+답 : ①
+중심정맥관을 통해 균 감염 시 바로 중심정맥관을 제거하고 항생제를 투여합니다. S. aureus 감염 시 penicillin에 대부분 내성이기 때문에 보통 PRP(penicillinase-resistant penicillin)인 Nafcillin/Methicillin/Oxacillin을 투여합니다. 이 환자의 경우 methicillin에 내성인 MRSA이므로 Vancomycin을 투여하면 됩니다.
+21년 완전 동일문제이고 아래 관련기출또한 같습니다.
+학습부 양을 줄이기 위해 삭제합니다. 22p에 있는 21년도 58번 이론을 참고해주세요
+<2019>
+45
+검사결과가 다음과 같을 때 써야하는 약제?
+① piperacillin/tazobactam
+② nafcillin
+③ linezolid
+④ vancomycin
+⑤ ceftriaxone
+답 : ②
+환자는 S. aureus에 감염되었네요!
+S. aureus는 95%에서 penicillinase를 갖기 때문에 Drug Of Choice으로 methicillin/ oxacillin/ nafcillin입니다!
+그래서 S.aureus를 MSSA(methicillin sensitive S. aureus)라고도 합니다!
+여기서는 oxacillin에 sensitive 하므로 그냥 oxacillin을 사용하면 되지만 내성을 가질 경우에는 vancomycin을 투여해야 하겠죠!
+<2018>
+54
+72세 여자가 뇌수술 후 중환자실 입원 중이다. subclavian vein에 중심정막관이 삽입되어있는데 그 부위에 발적과 부종이 관찰 되었다. 혈액 배양시 staphylococcus epidermis가 자랐다. Vancomycin을 3일을 투여 했는데도 혈액배양에서 균이 동정되고 열이 지속된다. 처치는?
+① 항생제를 nafcilin으로 변경한다,
+② 중심정맥관 제거한다.
+③ steroid를 투여한다.
+④ gentamicin을 함께 투여한다.
+⑤ vancomycin lock theraphy를 한다.
+답 : ②
+vancomycin투여를 했는데도 균이 계속 살아있고 열이 지속되는 것은 항생제 때문이 아니라 중심정맥관이 감염이 되어서 계속 지속되는것이기 때문에 중심정맥관을 제거해야 합니다.
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+항생제
+용량과 최대혈중농도
+혈중 반감기
+CSF농도 /혈중 농도(%)
+cefazolin
+1g PO-10ug/mL
+1g IV-70ug/mL
+2hr
+1%
+nafcillin
+1g PO-10ug/mL
+1g IV-40ug/mL
+1hr
+20%
+vancomycin
+1g PO-2.5ug/mL
+1g IV-25ug/mL
+5hr
+10%
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+- 2014년과 동일한 문제였습니다.
+- S.aureus에 의한 심내막염이 있고 MSSA(Meticillin sensitive S. aureus)라고
+했으므로 methicillin계열(methicillin, nafcillin)과 1세대 cephalosporin(cefazolin)
+을 생각해볼 수 있습니다. (이중MSSA의 DOC는 nafcillin)
+- 감염부위에 따른 항생제의 선택"을 참고해보면 1,2세대 cepha-(cefazolin)는
+BBB를 잘 통과하지 못하므로 CNS감염이 의심되는 경우에는 nafcillin을
+써야합니다.
+- 심내막염 및 뇌실질에 전이성 감염이 의심된다는 뜻은 경구투여로는 쉽게
+흡수 될 수 없다는 점을 시사합니다. 그렇기에 IV를 골라주시면 됩니다.
+53
+80세 남자가 이틀 전부터 열이 났다. 위절제술을 받은 후 중심정맥관을 통해 3주 동안 완전비경구영양을 받고 있었다. 혈액 배양 검사에서 다음과 같은 균이 동정되었다. 적절한 항생제는?
+균종 : Enterococcus faecalis
+감수성 : ampicillin, vancomycin, linezolid, telcoplanin
+내성 : ceftriaxone, ciprofloxacin, cefazolin
+① Ampicillin
+② Vancomycin
+③ Linezolid
+④ Teicoplanin
+⑤ Ceftriaxone
+답 : ①
+Enterococcus faecalis의 DOC는 ampicillin으로, ampicillin에 내성일 경우 vancomycin을 사용하고, vancomycin에도 내성인 VRE인 경우는 Linezolid를 사용합니다. 위 경우는 ampicillin에 감수성을 갖기 때문에 ampicillin을 사용하면 됩니다.
+#감염학 06번 학습부 김다영P 항생제 20p
+☆ 예제문제 ☆
+Ampicillin이나 Vancomycin만 듣는다! (16추가)
+- E. faecium에 대한 DOC = Ampicillin, Amoxicillin
+(하나라도 R이면 사용X)
+- Ampicillin S라고 주어졌으므로 Ampicillin사용
+* DOC는 Ampicillin이지만 Natural penicillin 내성이 아니라면 쓸 수도 있다고 하셨어요.
+답 : Ampicillin or Natural penicillin
+- E. faecium 에 대한 DOC = Ampicillin, Amoxicillin
+→ Ampicillin or Vancomycin 등만이 항균력 지님
+→ Ampicillin R인 경우 DOC는 무조건 Vancomycin
+(3rd Cephlaosporin, Quinolone, Carbapenem 안됨)
+답 : Vancomycin or Teicoplanin
+- Vancomycin R인 E. faecium = VRE
+※ VRE = Vancomycin-resistant Enterococci
+→ VRE의 DOC = Linezolid
+답 : Linezolid
+(미국에서는 Synercid도 쓰는데, 우리나라에는 없어서 Linezolid)
+----------------------------------------------------------------------------------------------------------------------------------------
+즉, E. faecium이 나오면 Ampicillin을 먼저 보면 된다. 19Pま
+Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+- Ampicillin (DOC) → (내성) → Vancomycin → (내성 : VRE) → Linezolid 17ま
+----------------------------------------------------------------------------------------------------------------------------------------
+< 17, 18, 19년도 기출 문제 동일 >
+<2015>
+1. 59세 여자 환자로 uterine prolapse로 인해 foley catheter를 가지고 있었는데 3일전부터 발열과 우측 옆구리 통증을 호소하였다. 소변 배양 검사상 E.faecium이 105/ml 이상 관찰되었다. 감수성 검사 결과는 다음과 같았다. 적절한 항생제는?
+ampicillin R, cefotaxime S ,amikacin S
+ciprofloxacin S ,vancomycin S
+① nafciliin ② cefotaxime + amikacin ③ amikacin ④ ciprofloxacin ⑤ vancomycin
+정답 : ⑤
+<관련 기출>
+뇌경색으로 중환자실에 입원 중인 75세 여자 환자가 열이 났다. 중심정맥관 주변으로 발적이 관찰되었고 혈액배양검사에서 다음과 같은 결과가 나왔다. 적절한 항균제는?
+동정된 균: Enterococcus faecium
+감수성 검사: penicillin R, ampicillin R, vancomycin R, teicoplanin R, gentamicin R,
+Streptomycin R, ciprofloxacin R, tetracycline S
+1) vancomycin
+2) tetracycline
+3) ampicillin/sulbactam
+4) linezolid
+5) penicillin
+정답: ④
+관련기출 해설) penicillin, ampicillin, vancomycin에 내성이므로 linezolid를 사용한다.
+57
+17세 남자가 2일 전부터 목이 아프고 열이 나서 병원에 왔다. 기침, 콧물 증상은 없었다. 인두에 삼출물이 보였다. 인두액 고름사슬알균 항원검사 (Streptococcus pyogens Ag test)는 양성이었다. 처치는?
+① rifampin
+② amoxicillin
+③ acyclovir
+④ ibuprofen
+⑤ oseltamivir
+답 : ②
+증상을 봤을 때 Streptococcal pharyngitis로 생각됩니다. 올해 인터넷 강의에서 그냥 넘어가셨어서 수업을 안 하신 부분인 줄 알았는데 업로드 오류로 이 부분이 잘려나간 것 같네요.. DOC 잘 알아두시면 될 것 같습니다.
+림프절 압통을 통해 감염된 상태고, 염증반응이 일어나고 있는 것을 알 수 있습니다.
+수업시간에 streptococcus와 virus감염의 감별 포인트가 virus는 기침하고 가래 있고 열이 동반되는 것이라고 했습니다. streptococcus감염인 것을 알 수 있습니다. streptococcus의 DOC는 penicillin으로, 답은 amoxicillin이 되겠습니다.
+1) Streptococcal pharyngitis 19pま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess (제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever 12ま, Acute glomerulonephritis
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+※ 20년도: 위의 내용은 안하신건지 잘린건지 강의에 없습니다.
+<2019>
+28
+20세 남자가 3일전부터 목이 아파서 왔다. 기침, 콧물 등의 증상은 없고 체온은 38.4도 였다. 양쪽 목에 압통이 있는 림프절이 만져졌다. 치료는?
+① oseltamivir
+② doxycycline
+③ fluconazole
+④ penicillin
+⑤ ciprofloxacin
+답 : ④
+이 문제 역시 탈마 문제입니다. paper시험의 특징 상, 김다영 교수님 문제인 것 같습니다.
+림프절 압통을 통해 감염된 상태고, 염증반응이 일어나고 있는 것을 알 수 있습니다.
+수업시간에 streptococcus와 virus감염의 감별 포인트가 virus는 기침하고 가래 있고 열이 동반되는 것이라고 했습니다. streptococcus감염인 것을 알 수 있습니다. streptococcus의 DOC는 penicillin입니다.
+Ⅱ. Streptococcal Disease
+1. Group A, β-hemolysis Streptococcus
+- 대표균 Streptococcus pyogens 19pま
+1) Streptococcal pharyngitis 19pま
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess (제대로 치료 안 되서 옆으로 퍼진 경우), acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever 12ま, Acute glomerulonephritis
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 + (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침 -, 가래 -, 수양성 콧물-
+과거력 -
+▪ 신체검진
+양측 편도 종대 +, 삼출 +
+경부 림프절 종대 +
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま)
+⇒ 붓고 하얀고름도 보이네요~~
+D/Dx. Virus, Streptococcus 감별 18pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+<관련기출 없습니다.>
+41
+다음 중 지역사회 폐렴 감염을 일으키는 균 중 예방 접종으로 예방이 가능한 균은?
+① K.pneumonia
+② M.pneumonia
+③ S.pneumonia
+④ S.pyogen
+⑤ S.aureus
+답 : ③
+community acquired pneumonia의 m/c 균은 streptococcus pneumoniae입니다!
+자주 기출된 내용이니 꼭 암기하세요!!
+또, streptococcus pneumoniae는 세균이지만 예방접중이 있습니다! (pneumococcal vaccination)
+5. Streptococcus pneumoniae ( α-hemolysis ) 18pま 17ま 19pま(정말 강조!!)
+⇒①community acquired pneumonia, ②community acquired meningitis, ③otitis media의 1등
+원인균이라는 것 기억하세요!
+4) Prevention 19pま →(세균인데 예방접종 있어요.)
+- pneumococcal vaccination
+- 적응증 : 65세 이상 고령 (평생1번)
+65세 미만 만성질환자, COPD, AIDS, Splenectomy 수술환자 (5년에 1번)
+cf. 4) Pneumonia, Empyema
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま
+4) Pneumonia, Empyema ⇒ Nosocomial infection 16년도에는 제목만 읽고 넘어가셨어요
+병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま 두 가지 비교하셔서 알아두세요.
+45
+검사결과가 다음과 같을 때 써야하는 약제?
+① piperacillin/tazobactam
+② nafcillin
+③ linezolid
+④ vancomycin
+⑤ ceftriaxone
+답 : ②
+환자는 S. aureus에 감염되었네요!
+S. aureus는 95%에서 penicillinase를 갖기 때문에 Drug Of Choice으로 methicillin/ oxacillin/ nafcillin입니다!
+그래서 S.aureus를 MSSA(methicillin sensitive S. aureus)라고도 합니다!
+여기서는 oxacillin에 sensitive 하므로 그냥 oxacillin을 사용하면 되지만 내성을 가질 경우에는 vancomycin을 투여해야 하겠죠!
+☆ 예제문제 ☆ 17ま
+Tip!! S. aureus가 나오면 Oxacillin (or Nafcillin or Methicillin) 을 먼저 보면 된다.
+Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+Penicillin → (내성 : PRSA) → Nafcillin (DOC) → (내성 : MRSA) → Vancomycin → (내성 : VRSA) → Linezolid
+- S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam 계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin을 쓴다.
+(혹은 같은 계열)
+Q. Cephalosporin 계열을 쓴다면?
+더 싸고 같은 효과를 내는 1st인 Cefazoline
+but, BBB를 통과하지 못한다는 단점 있음
+답 : Oxacillin, Nafcillin
+- S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin R라고 주어졌으므로 S. aureus (MRSA)
+- MRSA의 DOC = Vancomycin (Glycopeptide 계열)
+∴ Vancomycin or Teicoplanin
+답 : Vancomycin or Teicoplanin
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+* 17년도 6번  학습부 p.30 참고
+▶ S. aureus DOC
+S. aureus가 나오면 oxacillin (or nafcillin or methicillin) 을 먼저 보면 된다.
+sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+Penicillin→(내성:PRSA)→Nafcillin(DOC)→(내성:MRSA)→Vancomycin→(내성:VRSA)→linezolid
+4 .이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+항생제
+용량과 최대혈중농도
+혈중 반감기
+CSF농도 /혈중 농도(%)
+cefazolin
+1g PO-10ug/mL
+1g IV-70ug/mL
+2hr
+1%
+nafcillin
+1g PO-10ug/mL
+1g IV-40ug/mL
+1hr
+20%
+vancomycin
+1g PO-2.5ug/mL
+1g IV-25ug/mL
+5hr
+10%
+1)cefazolin 2g IV of 8hr
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+정답 : 3)번
+- 2014년과 동일한 문제였습니다.
+<2018년도>
+38
+38. 50세 남자가 이틀전부터 열. 위 절제술 받은 후 중심정맥관 통해 3주동안 완전비경구영양을 받고 있었다. 혈액배양검사에서 다음과 같은 균 동정.
+균종 : E. faecalis
+감수성 : ampicillin, vancomycin, linezolid, teicoplanin
+내성 : ciprofloxacin, cefazolin, ceftriaxone
+①ampicillin
+②vancomycin
+③linezolid
+④teicoplanin
+⑤ceftriaxone
+답 : ①
+E. faecium이 나오면 Ampicillin이나 Vancomycin만 보시면됩니다.
+Ampicillin Sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가시면 됩니다.
+Ampicillin (DOC) → (내성) → Vancomycin → (내성 : VRE) → Linezolid
+위 문제의 경우 Ampicllin과 Vancomycin 모두 감수성을 띄고 있기 때문에 쉽게 Ampicillin 가시면 되겠습니다.
+1. 59세 여자 환자로 uterine prolapse로 인해 foley catheter를 가지고 있었는데 3일전부터 발열과 우측 옆구리 통증을 호소하였다. 소변 배양 검사상 E.faecium이 105/ml 이상 관찰되었다. 감수성 검사 결과는 다음과 같았다. 적절한 항생제는?
+ampicillin R, cefotaxime S ,amikacin S
+ciprofloxacin S ,vancomycin S
+① nafciliin ② cefotaxime + amikacin ③ amikacin ④ ciprofloxacin ⑤ vancomycin
+정답 : ⑤
+39
+70세 여자가 얼굴의 발적과 화끈거림이 생겨 병원에 왔다. 얼굴을 누르면 아프다고 한다. 치료는?
+①penicillin G
+②vancomycin
+③teicoplanin
+④metronidazole
+⑤imipenem
+답 : ①
+유명한 할머니 사진입니다. 할머니 사진 뜨면
+바로 Erysipelas 생각하시고 치료약제 Penicillin까지 한번에 떠올리시면 당신은 이미 연부조직감염 마스터!
+Erysipelas의 또 다른 이름들도 알아두세요
+Erysipelas = 단독 = 얕은연조직염
+(supf. dermis에 발생하는 질환이니 우리나라말이 더 쉽죠?)
+추가로 Cellulitis 사진, 치료약제 까지 알아두시면 됩니다.
+15년도 기출
+52. Erysipelas 에 대한 옳은 설명은?
+1) Dermis와 subcutaneous를 침범한다.
+2) 경험적 항생제로 penicillin이 적절하다.
+3) 흔한 원인균은 피부 상재균인 S.epidermidis
+4) 병변과 정상 치부간의 구별이 어렵다.
+5) 치료를 받지 않으면 shock 이 발생할 수 있으므로 초기의 적정한 항생제 투여가 중요하다.
+정답: 2번
+40
+심초음파검사를 꼭 시행해야하는 감염질환은?
+① E.coli bacteremia
+② K.neumoniae bacteremia
+③ S.aureus bacteremia
+④ B.fragilis bacteremia
+⑤ E.cloaca bacteremia
+답 :③
+2) Infective Endocarditis
+- acute endocarditis의 원인 중 1위는 S. aureus ⇒ 감염시 20~25%에서 동반된다
+- 심장 valve안에 균이 서식; vegetation을 만든다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+- 혈액에서 S. aures가 발견되면(bacteremia), trans-esophagus echocardiogram(심초음파)으로 진단 18pま
+아랫 문제도 폐렴입니다. 왕마입니다. 지역사회, 병원 내 감염 비교해서 꼭 알아두시길 바랍니다.
+12. 심초음파검사를 꼭 시행해야하는 감염질환은?
+① E.coli bacteremia
+② K.pneumoniae bacteremia
+③ S.aureus bacteremia
+④ B.fragilis bacteremia
+⑤ E.cloacae bacteremia
+답 : ③
+<해설> *17년도 감염학 11번  p.31 참고
+▶ Invasive staphylococcal infection (m/c , 치명적)
+⇒ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+(1) Infective Endocarditis
+- acute endocarditis의 원인 중 1위는 S. aureus ⇒ 감염 시 20~25%에서 동반된다.
+- 심장 valve안에 균이 서식; vegetation을 만든다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+- 혈액에서 S. aures가 발견되면(bacteremia), 반드시!! 꼭!! trans-esophagus echocardiogram
+(심초음파) 으로 진단 ま, 16
+41
+다음 중 성인에서 지역사회에서 발생하는 폐렴의 원인균으로 가장 흔한 것은?
+①K.pneumoniae
+②M.pneumoniae
+③S.pneumoniae
+④S.pyogen
+⑤S.aureus
+답 : ③
+4) Pneumonia, Empyema ⇒ Nosocomial infection 16년도에는 제목만 읽고 넘어가셨어요
+병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+지역사회획득폐렴 주원인균은 Streptococcus pneumoniae (MSSA가 많다) 17ま
+두 가지 비교하셔서 알아두세요.
+46
+50세 남자 환자가 하루 전부터 시작된 오른쪽 다리 통증으로 왔다. 혈압은
+100/70mmHg, 맥박 90회/분, 호흡 22회/분, 체온 39.2도였다. 오른쪽 다리를 만지면 아프
+다고 하고 빨갛고 부어있다. 진단은?
+① cellulitis
+② scarlet fever
+③ pyoderma gangrenosum
+④ impetigo
+⑤ staphylococcal toxic shock syndrome
+답 : ①
+똑같이 출제된 왕마입니다. 빨갛게 부어있고, 만지면 아프다 -> 바로 Cellulitis 진단 내리시면 되겠습니다.
+16년도 기출
+15. 52세 남자가 2일 전부터 왼쪽 다리가 아파서 병원에 왔다. 체온은 섭씨 38.5도였고 다리 병터와 샅굴(inguinal) 림프절에 압통이 있었다. 넓적다리 사진이다. 치료는?
+(실제 시험과 가장 유사한 사진)
+① centirizine
+② nafcillin
+③ acyclovir
+④ doxycycline
+⑤ ciplofloxacin
+정답 : ② 해설 : S. aureus 감염에 의한 cellulitis입니다. Cellulitis 치료법→ Nafcillin
+54
+72세 여자가 뇌수술 후 중환자실 입원 중이다. subclavian vein에 중심정막관이 삽입되어있는데 그 부위에 발적과 부종이 관찰 되었다. 혈액 배양시 staphylococcus epidermis가 자랐다. Vancomycin을 3일을 투여 했는데도 혈액배양에서 균이 동정되고 열이 지속된다. 처치는?
+① 항생제를 nafcilin으로 변경한다,
+② 중심정맥관 제거한다.
+③ steroid를 투여한다.
+④ gentamicin을 함께 투여한다.
+⑤ vancomycin lock theraphy를 한다.
+답 : ②
+vancomycin투여를 했는데도 균이 계속 살아있고 열이 지속되는 것은 항생제 때문이 아니라 중심정맥관이 감염이 되어서 계속 지속되는것이기 때문에 중심정맥관을 제거해야 합니다.
+#18 감염학 14번 김다영 학습부 p.7-8
+Ⅶ. 카테터 관련 균혈증 18pま
+② 카테터 통해 오염되는 경로
+- 카테터 삽입 시 주변 피부에 있던 균주나 주변 환경에 있던 균주
+- 의료진의 손에 있던 균주
+- 주사제 연결부위나 주사제 자체에 들어있던 균주 (cf. 이대목동병원 사건의 원인)
+- 카테터 잡기 전/후, 드레싱, 카테터 제거 시에도 손 씻는 것이 가장 중요!!!
+- 중심정맥관 더 이상 필요하지 않으면 즉시 제거
+- 카테터 제거 후 quantative culture를 위해 카테터를 자를 때 5cm 정도로 길게 잘라야 한다.
+③ bundle approach
+중심정맥관 잡을 때에도 수술방 들어가는 것과 똑같이 시행! → 최대방어주의(MBP) 이행
+- 손위생
+- 카테터 삽입시 온 몸에 멸균가운, 모자, 마스크, 장갑 등 착용
+- 환자의 전신을 덮는 멸균 대방포 사용
+- 피부소독 (헥시타놀 사용)
+- 적절한 부위에 카테터 삽입
+- 카테터 후 발적 등의 유무를 보기 위해 투명한 비닐로 된 드레싱을 한다. (Tegaderm)
+④ 카테터 팁 배양검사 (작년 학습부에는 없던 내용입니다.) 18pま
+카테터를 연결한 환자가 열이나는 경우, 혈액배양검사를 통해 균이 자라는지를 확인해야 한다.균이 자란 경우 중심정맥관이 원인인지 확인하기 위한 가장 확실한 방법은 카테터를 빼고 그 카테터의 culture에서 균이 많이 자라는지 확인하는 것이다. 그런데 카테터는 life line으로 환자에게 매우 중요하므로, 카테터가 감염병소라면 빼는 것이 좋지만 다른 원인이 있다면 유지하고 치료를 해야한다.
+이를 판단하기 위해 카테터를 통한 중심혈액과 말초혈액을 동시에, 동일한 양을 채취해 배양하여 어느 배지에서 먼저 균이 자라는지를 확인한다. 카테터를 통해 채취한 혈액에서 먼저 자란다면 카테터가 원인임을 알 수 있다. 동일한 양의 혈액에서 콜로니가 많이 자란 쪽을 원인으로 추정하기도 한다.
+- 카테터를 감염병소로 추정하여 카테터를 뺀 경우 넉넉히 5cm 이상의 길이로 자른다.
+- 자른 카테터 팁을 멸균 튜브에 옮겨 담는 과정에서의 오염을 주의해야한다.
+- 카테터 팁을 통해 한 플레이트에 15 colony 이상 있는 경우 카테터에 의한 감염일 수 있다.
+<2015>
+47. Internal jugular vein에 위치한 non-tunneled catheter를 가지고 있는 환자에서 감염병소가 뚜렷하지 않은 S. epidermidis 균혈증이 생겼다. 항균제 감수성 결과는 다음과 같다. Cefazolin 투여하였으나 72시간 후에 반복한 혈액배양검사에서 여전히 S. epidermidis가 자라고 있다. 필요한 조치는?
+Stapylococcus epidermidis
+Penicillin R
+Oxacillin S
+Vancomycin S
+Ciprofloxacin S
+Gentamicin S
+1) 항균제를 vancomycin으로 변경한다. 2) gentamicin을 추가한다. 3) Non-tunneld catheter를 제거한다.
+4) 흉부 CT를 시행하여 혈전여부를 관찰한다. 5) 카테터 삽관부위에 대해 debridement을 시행한다.
+정답: 3번
+55
+17세 남자가 2일 전부터 목이 아프고 열이 나서 병원에 왔다. 콧물은 나지 않으며 인두 삼출물이 있었고 streptococcus pyogens Ag test 양성이 나왔다.맞는 처치는?
+① Rifampin
+② Amoxicillin
+③ acyclovir
+④ ibuprofen
+⑤ oseltamivir
+답 :②
+콧물은 없고 인두 삼출물만 있고 streptococcus pyogens Ag test 양성인 것으로 보아 A군 연쇄구균 인후염으로 생각됩니다. 이때 DOC는 penicillin이기 때문에 penicillin계열인 amocicillin이 답이 됩니다.
+#18 감염학 18번 학습부 p.9
+1. Group A, β-hemolysis Streptococcus
+- 대표균 Streptococcus pyogens
+<Case-1>
+▪ 20세 여성 ⇒ 감염병에서는 나이가 중요!!!
+▪ 주소: 2일전부터 침 삼킬 때 목의 통증,
+갑자기 더 악화
+발열 + (38.2도)
+압통을 동반한 림파선 비대
+구토, 복통
+기침 -, 가래 -, 수양성 콧물-
+과거력 -
+▪ 신체검진
+양측 편도 종대 +, 삼출 +
+경부 림프절 종대 +
+⇒ 진단명?
+A군 연쇄구균 인후염 (사진16ま)
+⇒ 붓고 하얀고름도 보이네요~~
+D/Dx. Virus, Streptococcus 감별 18pま
+throat pain시 Virus, Streptococcus 감별을 해서 Streptococcus 감염 시에만 항생제를 사용!
+⇒ Virus:기침(+), 가래(+), fever(+)
+Streptococcus:기침(-), 가래(-), fever(+) ; 기침, 감기 증상 없이 pharyngitis를 보이는 게 특징!
+⇒ 목 아픈 것은 대부분 바이러스이지만 바이러스는 삼출을 보이지 않는다.
+droplet으로 전파해서 격리가 필요하다.
+1) Streptococcal pharyngitis
+- 소아의 exudate pharyngitis의 20~40% / 성인의 10% → 대부분이 소아 혹은 청소년, 젊은 성인
+- Person to Person transmission by droplet
+(콧물, 침, 기침 등 통해 공기감염, 비말감염 되므로 마스크 등 격리가 필요)
+- Cx.
+⇒ suppurative (즉시 생기는 화농성)
+: peritonsilar abscess, acute otitis media, meningitis, sinusitis
+⇒ Delayed nonsuppurative (전신적 문제)
+: Acute rheumatic fever 12ま, Acute glomerulonephritis
+- Diagnosis
+⇒ RADT(rapid antigen detection test) → 가장 쉽고 빠른 방법
+⇒ throat culture (13년) 확실한 진단검사, Gold Standard
+- Tx.
+⇒ penicillin (DOC)
+<2016>
+16. 20세 여자가 인후통을 주소로 내원하여 신체검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+① 항생제는 vancomycin을 투여한다.
+② throat culture를 시행하여 원인균을 확인한다.
+③ 합병증으로 acute rheumatic fever가 발생할 수 있고, 매우 흔하다
+④ 원인균은 그람음성막대균이다.
+⑤ 항생제는 투여하지 않는 것이 좋다.
+정답 ②
+포도알균 감염증
+<2017년도>
+12. 심초음파검사를 꼭 시행해야하는 감염질환은?
+① E.coli bacteremia
+② K.pneumoniae bacteremia
+③ S.aureus bacteremia
+④ B.fragilis bacteremia
+⑤ E.cloacae bacteremia
+답 : ③
+<해설> *17년도 감염학 11번  p.31 참고
+▶ Invasive staphylococcal infection (m/c , 치명적)
+⇒ 균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+(1) Infective Endocarditis
+- acute endocarditis의 원인 중 1위는 S. aureus ⇒ 감염 시 20~25%에서 동반된다.
+- 심장 valve안에 균이 서식; vegetation을 만든다.
+- 심장 자체도 위험하지만 metastatic infection 일으킬 수 있다.
+- 혈액에서 S. aures가 발견되면(bacteremia), 반드시!! 꼭!! trans-esophagus echocardiogram
+(심초음파) 으로 진단 ま, 16
+19. 다음 중 성인에서 지역사회에서 발생하는 폐렴의 원인균으로 가장 흔한 것은?
+① K. pneumoniae
+② M. pneumonia
+③ S. pneumoniae
+④ S. pyogenes
+⑤ S. aureus
+정답 : ③
+<해설> * (김다영 교수님) 11번 학습부  p.32 참고
+S. pneumoniae는 community acquired pneumonia, community acquired meningitis, otitis media 1등입니다! 치료는 ceftriaxone으로 한다는 것도 알아두셔야 합니다.
+▶ Invasive staphylococcal infection (m/c , 치명적)
+⇒균이 직접 invasion해서 생기는 감염으로 가장 흔한 감염이고 치명적. → Bacteremia
+4) Pneumonia, Empyema ⇒ Nosocomial infection 16년도에는 제목만 읽고 넘어가셨어요
+- 병원내획득폐렴(nosocomail infection) 주원인균은 S. aureus ( 내성균인 MRSA 가 많다 )
+- 지역사회획득페렴 주원인균은 Streptococcus pneumoniae
+41. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양 검사상 S.aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+ampicillin R oxacillin S ciprofloxacin S
+ceftriaxone S cefazoline S erythromycin S
+① penicillin ② erythromycin ③ Nafcillin ④ erythromycin ⑤ vancomycin
+정답 : ③
+<해설>
+S. aureus의 DOC = Nafcillin (Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin 계열을 쓴다. ( Oxacillin, Nafcillin )
+* 17년도 6번  학습부 p.30 참고
+▶ S. aureus DOC
+S. aureus가 나오면 oxacillin (or nafcillin or methicillin) 을 먼저 보면 된다.
+sensitive 하다면 쓰면 되고 내성이라면 아래 나온 순서대로 따라가면 된다.
+Penicillin→(내성:PRSA)→Nafcillin(DOC)→(내성:MRSA)→Vancomycin→(내성:VRSA)→linezolid
+관련 예제)
+S. aureus의 DOC = Nafcillin
+(Methicillin, Oxacillin)
+(PRBL, Peinicillinase-resistant β-lactam계열은 모두 가능)
+- Oxacillin S라고 주어졌으므로 Oxacillin을 쓴다.
+(혹은 같은 계열)
+Q. Cephalosporin계열을 쓴다면?
+더 싸고 같은 효과를 내는 1st인 Cefazoline
+but BBB를 통과하지 못한다는 단점 있음 )
+답 : Oxacillin, Nafcillin
+<2016년도>
+19. 30세 남성이 2시간 전부터 발생한 구토와 설사로 왔다. 설사는 물처럼 나오고 피가 섞이지는 않았다. 혈압 120/80 mmHg, 맥박수 분당 85회, 호흡수 18회, 체온 섭씨 36.6도였으며 복부에 압통은 없었다. 증상 발생 4시간 전 야유회에서 도시락을 같이 나눠 먹은 친구도 비슷한 증상이 있다고 하였다. 설사의 원인균으로 가장 가능성이 높은 것은?
+① Bacteroides fragilis
+② Campylobacter jejuni
+③ Salmonella typhi
+④ Shigella flexneri
+⑤ Staphylococcus aureus
+정답 : ⑤
+해설:
+혈압 정상, 맥박수 약간 빠름, 호흡수 거의 정상, 체온 거의 정상(발열 없음), 4시간 전 야유회에서 도시락을 나눠 먹고 2시간 전부터 구토와 설사가 발생했으므로 2시간 만에 증상이 나타난 것으로 추측할 수 있습니다. 게다가 같이 나눠 먹은 친구도 비슷한 증상이므로, S. aureus에 의해 이미 만들어진(preformed) toxin에 의한 것으로 유추해 볼 수 있습니다.
+• 2시간 미만 : heavy metals, chemicals, mushrooms
+• 1~7시간 : S. aureus, B. cereus, Anisakis
+• 8~14시간 : Anisakis, C. perfringens, B. cereus
+• 14 시간 이상 : Norwalk agent, ETE
+2015 기출
+37. 뇌실배안지름술 (VP shunt)을 시행한 환자에서 뇌수막염이 발생하였고, 다음과 같은 균이 동정되었다. 적합한 약물은?
+1) 페니실린 (Peniciilin)
+2) 독시사이클린 (Doxycycline)
+3) 세포탁심 (Cefotaxime)
+4) 반코마이신 (Vancomycin)
+5) 나프실린 (Nafcillin)
+해설:
+S.aures 균주의 DOC는 Nafcillin (Oxacillin)이라는 것을 염두 해두고 표를 보면 마침 Oxacilliin에 감수성이 있네요. 그렇다면 보기 중 Nafcillin을 찍으시면 됩니다.
+페니실린은 페니실린 G에 내성이 있어서 답이 되지 못하고, BBB 통과하는 3세대 Cephalosporin인 Cefotaxime은 S.aures의 drug of choice가 아니라서 제외하였고, Oxacillin에 감수성이 있는데 굳이 Vancimycin은 안써도 되겠죠?
+정답: ⑤
+6. Internal jugular vein에 위치한 non-tunneled catheter를 가지고 있는 환자에서 감염병소가 뚜렷하지 않은 S. epidermidis 균혈증이 생겼다. 항균제 감수성 결과는 다음과 같다. Cefazolin 투여하였으나 72시간 후에 반복한 혈액배양검사에서 여전히 S. epidermidis가 자라고 있다. 필요한 조치는?
+Stapylococcus epidermidis
+Penicillin R
+Oxacillin S
+Vancomycin S
+Ciprofloxacin S
+Gentamicin S
+1) 항균제를 vancomycin으로 변경한다.
+2) gentamicin을 추가한다.
+3) Non-tunneld catheter를 제거한다.
+4) 흉부 CT를 시행하여 혈전여부를 관찰한다.
+5) 카테터 삽관부위에 대해 debridement을 시행한다.
+① 여기서 항생제를 병용투여 한다는 것 자체도 오답이지만, oxacillin에 감수성을 보이는데 vancomycin을 투여할 필요는 더더욱 없습니다. 따라서 오답.
+② gentamicin 역시 감수성을 보이기는 하나, cefazolin 투여 후 72시간이 지났는데도 여전히 균이 배양되고 있기 때문에 추가 항생제 투여보다 균이 서식하고 있는 카테터를 제거해주어야 합니다. 따라서 오답.
+③ 원인병소 제거가 정답입니다.
+④ 균혈증과 흉부 CT는 관계가 없으므로 불필요한 조치
+⑤ 카테터 삽관 부위는 균혈증이 생기면 redness & swelling이 발생하나, 조직괴사가 곧 바로 진행되는 것은 아니기 때문에 debridement를 시행하는 것은 불필요한 조치입니다.
+정답: ③
+55. 요로감염에 대한 옳은 설명은?
+1) 해부학적 위치에 따라 단순요로감염과 복합요로감염으로 분류된다.
+2) 경험적 항생제로 Amoxicillin/Clavulanic acid 가 가장 적절하다
+3) 요배양 검사에서 S. aureus 가 동정된다면 혈행성 전파를 고려하여 혈액배양검사를 해봐야 한다.
+4) 남성은 신체구조상 단순방광염이 발생하기 쉽다
+5) 증상이 없더라도 요에서 세균이 여러 종류가 동정된다면 항생제 투여를 하여 감염이 악화되는 것을 막아야 한다.
+해설:
+1) 해부학적 위치에 따라 상부요로감염, 하부요로감염으로 분류된다.
+2) 경험적 항생제로 퀴놀론(ex)ciprofloxacin)이 가장 적절하다.
+3) 요배양 검사에서 S. aureus 가 동정된다면 혈행성 전파를 고려하여 혈액배양검사를 해봐야 한다.(옳은보기)
+4) 여성은 신체구조상 단순방광염이 발생하기 쉽다
+5) 증상이 없더라도 요에서 세균이 여러 종류가 동정된다면 항생제 투여를 하여 감염이 악화되는 것을 막아야 한다. →무증상 세균뇨는 치료하지 않는 것이 원칙!
+▶혈행성 신우신염(혈행성 감염)
+① 만성적 질환 또는 면역 저하 환자에게서 주로 발생
+② 전이성 감염 병소(뼈, 피부, 혈관)로부터 균혈증 발생→ 전이성 staphylococcal, candidal infection 등 발생(콩팥)
+eg) S.aureus는 ascending UTI으로 감염을 일으키는 균이 아닌데, urine culture에서 검출되었다면,
+S.aurues bacteremia나 metastatic infection 가능성
+정답: ③
+60. 혈액배양검사에서 Staphylococcus aureus가 동정되었을 때 올바른 처치는?
+1)oxacillin에 감수성이 있다면 nafcillin을 투여하고, 내성을 보인다면 linezolid를 투여한다.
+2)피부상재균으로 혈액배양검사 시행 시 오염이 되었을 가능성이 있으므로 다시 혈액 배양검사를 시행한 후 결과가 나올 때까지 항생제 투여를 보류한다.
+3)감염성 심내막염이 발생할 수 있으나 모든 환자에서 발생하는 것은 아니므로 심장청진 시 심잡음이 들리는 환자에서만 심장 초음파 검사를 시행한다.
+4)혈행성 안내염이 발생하였는지 안과적 검사를 시행한다.
+5)혈액배양검사에서 음전이 확인되고 14일 후까지 항생제를 투여한다.
+①× methicillin(or nafcillin, oxacilliin)에 내성을 보인다면 vancomycin or teicoplanin을 사용해줍니다. vancomycin에도 내성을 보이는 VRE 균주의 경우 linezolid를 사용해 볼 수 있습니다
+③× s.aureus 동정되면 심장초음파 무조건 시행
+④ candidemia에 관한 설명
+⑤ candidemia 설명
+Invasive staphylococcal infection시 항생제 쓰는 기간에
+- simple bacteremia : 14 days
+- complicated bacteremia : 4-8weeks
+이렇게 나와있어서 헷갈릴 수 있지만 이 설명은 혈액배양 검사에서 균이 simple bactermia로 나오고 나서 설명이기 때문에 ‘음전이 확인되고 14일 후까지’의 내용과는 좀 다른 것 같습니다
+*⑤의 내용은 전형적인 candidemia 설명 내용입니다!
+정답: 2번
+61. 이전에 건강하던 30세 남성이 지역사회에서 methicillin감수성 S.aureus(MSSA)에 의해 심내막염이 발생하였다. 항생제별 약동학적 특징을 다음과 같이 가정할 때, 이환자에게 가장 적절한 항생제 용법은?
+1)cefazolin 2g IV of 8hr
+항생제
+용량과 최대혈중농도
+혈중 반감기
+CSF농도 /혈중 농도(%)
+cefazolin
+1g PO-10ug/mL
+1g IV-70ug/mL
+2hr
+1%
+nafcillin
+1g PO-10ug/mL
+1g IV-40ug/mL
+1hr
+20%
+vancomycin
+1g PO-2.5ug/mL
+1g IV-25ug/mL
+5hr
+10%
+2)nafcillin 2g PO of 6hr
+3)nafcillin 2g IV of 4hr
+4)vancomycin 1g PO of 8hr
+5)vancomycin 1g IV o0f 12hr
+해설:
+- S.aureus에 의한 심내막염이 있고 MSSA(Meticillin sensitive S. aureus)라고 했으므로 methicillin계열(methicillin, nafcillin)과 1세대 cephalosporin(cefazolin)을 생각해볼 수 있습니다. (이중MSSA의 DOC는 nafcillin)
+- 감염부위에 따른 항생제의 선택"을 참고해보면 1,2세대 cepha-(cefazolin)는 BBB를 잘 통과하지 못하므로 CNS감염이 의심되는 경우에는 nafcillin을 써야합니다.
+- 심내막염 및 뇌실질에 전이성 감염이 의심된다는 뜻은 경구투여로는 쉽게 흡수 될 수 없다는 점을 시사합니다. 그렇기에 IV를 골라주시면 됩니다.
+정답: ③
+2014 기출
+5. 30세 남성이 2시간 전부터 발생한 구토와 설사로 왔다. 설사는 물처럼 나오고 피가 섞이지는 않았다. 혈압 120/80 mmHg, 맥박수 분당 85회, 호흡수 18회, 체온 섭씨 36.6도였으며 복부에 압통은 없었다. 증상 발생 4시간 전 야유회에서 도시락을 같이 나눠 먹은 친구도 비슷한 증상이 있다고 하였다. 설사의 원인균으로 가장 가능성이 높은 것은?
+1) Bacteroides fragilis
+2) Campylobacter jejuni
+3) Salmonella typhi
+4) Shigella flexneri
+5) Staphylococcus aureus
+해설:
+혈압 정상, 맥박수 약간 빠름, 호흡수 거의 정상, 체온 거의 정상(발열 없음), 4시간 전 야유회에서 도시락을 나눠 먹고 2시간 전부터 구토와 설사가 발생했으므로 2시간 만에 증상이 나타난 것으로 추측할 수 있습니다. 게다가 같이 나눠 먹은 친구도 비슷한 증상이므로, S. aureus에 의해 이미 만들어진(preformed) toxin에 의한 것으로 유추해 볼 수 있습니다.
+•2시간 미만 : heavy metals, chemicals, mushrooms
+•1~7시간 : S.aureus, B.cereus, Anisakis
+•8~14시간 : Anisakis, C.perfringens, B.cereus
+•14 시간 이상 : Norwalk agent, ETE
+정답: ⑤
+47. Internal jugular vein에 위치한 non-tunneled catheter를 가지고 있는 환자에서 감염병소가 뚜렷하지 않은 S. epidermidis 균혈증이 생겼다. 항균제 감수성 결과는 다음과 같다. Cefazolin 투여하였으나 72시간 후에 반복한 혈액배양검사에서 여전히 S. epidermidis가 자라고 있다. 필요한 조치는?
+Stapylococcus epidermidis
+Penicillin R
+Oxacillin S
+Vancomycin S
+Ciprofloxacin S
+Gentamicin S
+1) 항균제를 vancomycin으로 변경한다.
+2) gentamicin을 추가한다.
+3) Non-tunneld catheter를 제거한다.
+4) 흉부 CT를 시행하여 혈전여부를 관찰한다.
+5) 카테터 삽관부위에 대해 debridement을 시행한다.
+① 여기서 항생제를 병용투여 한다는 것 자체도 오답이지만, oxacillin에 감수성을 보이는데 vancomycin을 투여할 필요는 더더욱 없습니다. 따라서 오답.
+② gentamicin 역시 감수성을 보이기는 하나, cefazolin 투여 후 72시간이 지났는데도 여전히 균이 배양되고 있기 때문에 추가 항생제 투여보다 균이 서식하고 있는 카테터를 제거해주어야 합니다. 따라서 오답.
+③ 정답입니다.
+④ 균혈증과 흉부 CT는 관계가 없으므로 불필요한 조치
+⑤ 카테터 삽관 부위는 균혈증이 생기면 redness & swelling이 발생하나, 조직괴사가 곧 바로 진행되는 것은 아니기 때문에 debridement를 시행하는 것은 불필요한 조치입니다.
+정답: ③
+2013 기출
+4. 77세 남자 환자가 일주일간의 발열, 오한, 근육통으로 입원하였다. 체온 39.5℃, 맥박 120회/분, 호흡 23회/분, 혈액검사상 백혈구 15,600/㎣, 혈액검사상 황색 포도알균이 동정되었다. 이 환자에서 옳지 않은 것은?
+1) 전신성 염증 증후군이다
+2) 심초음파를 시행한다
+3) 패혈증이다
+4) ESR이 낮으면 경도의 균혈증이다
+5) 항생제는 nafcillin이나 vancomycin을 투여한다
+12년도 기출문제와 같음
+①○ 전신성 염증 증후군(SIRS) : 다음 중 2개 이상
+ⅰ.맥이 빠르다(>90회/분) : 해당(120회)
+ⅱ.호흡 가쁘다(>20회/분) : 해당(23회)
+ⅲ.체온 높or낮(>38.5℃or<35℃) : 해당(39.5℃)
+ⅳ.백혈구 수(>12,000 or <4,000) : 해당(15,600)
+②○ infective endocarditis 배제를 위해 routine 사용
+③○ SIRS 중 S.aureus 감염이므로 맞다
+④× 균혈증이면 ESR 상승과 관련이 있을 듯 하네요
+⑤○ MSSA는 ⇨ nafcillin oxacillin methicillin 투여
+MRSA는 ⇨ vancomycin teicoplanin 투여
+정답 ④
+71. 카테터 관련 감염증에서 가장 흔한 원인 미생물은?
+1) coagulase - negative staphylococci
+2) Pseudomonas aeruginosa
+3) Enterococcus faecium
+4) Pseudomonas aeruginosa
+5) Candida albicans
+정답 ①
+85. 혈액배양검사에서 Staphylococcus aureus 가 동정되었을 때 올바른 처치는?
+1) oxacillin에 감수성이 있다면 nafcillin을 투여하고, 내성을 보인다면 linezolid를 투여한다
+2) 피부상재균으로 혈액배양검사 시행 시 오염이 되었을 가능성이 있으므로 다시 혈액배양검사를 시행한 후 결과가 나올 때까지 항생제 투여를 보류한다
+3) 감염성 심내막염이 발생할 수 있으나 모든 환자에서 발생하는 것은 아니므로 심음 청진 시 심잡음이 들리는 환자에서만 심장초음파 검사를 시행한다
+4) 혈행성 안내염이 발생하였는지 안과적 검사를 시행한다
+5) 혈액배양검사에서 음전이 확인되고 14일 후까지 항생제를 투여 한다
+①× methicillin(or nafcillin, oxacilliin)에 내성을 보인다면 vancomycin or teicoplanin을 사용해줍니다. vancomycin에도 내성을 보이는 VRE 균주의 경우 linezolid를 사용해 볼 수 있습니다
+③× echocardiogram은 infective endocarditis를 rule-out 시키기 위해 routine으로 시행합니다
+④ candidemia에 관한 설명
+⑤ 전형적인 candidemia 설명
+김다영 교수님께 여쭤본 결과 staphylococcus의 simple bacteremia 는 검사 후 총 14일을 쓴다고 하셨습니다. ( 예를 들어, 항생제를 쓰기 시작한지 3일이 지나고 나서 다시 검사를 하였을 때 음전이 확인 되어도 항생제를 쓰기 시작한 날부터 14일 동안 쓰는 것 입니다 )
+정답 2
+2012 기출
+25. 시골 잔치집에 다녀온 사람 5명중 3명이 설사와 구토를 호소하였다. 잔치집에 다녀온 후 4시간 후 증상이 나타났으며, 음식은 모두 익힌 음식을 먹었다한다. 이병에 대한 설명으로 옳은 것은?
+가. 대변에서 백혈구가 관찰된다
+나. 항생제 치료가 매우 도움이 된다.
+다. 발열을 동반하는 경우가 많다
+라. 주로 구토가 주된 증상이다.
+➀ 가, 나, 다 ➁ 가, 다 ➂ 나, 라
+➃ 라 ➄ 가, 나, 다, 라
+4시간 후라는 것과 익힌 음식(heat-stable)!
+Staphylococcal food poisoning입니다.
+- Incubation period : 2-6hr
+- enterotoxin (heat stable) in the food
+- 균의 증식과는 무관, 특별한 치료 없이 좋아진다.
+-> 수액요법
+- stool test에서 WBC(-)ま no fever ,
+diarrhea(non-inflammatory), vomiting
+12ま_25. 답➃
+41. 항암치료를 위해 내원한 19세 남자환자의 혈액배양에서 coagulase negative Staphylococcus가 동정되었다. 이 환자에 대한 설명으로 맞는 것은?
+➀ 혈액 배양에서 이균이 동정되었으면 true
+bacteremia 일 가능성이 높다.
+➁ 대개 community acquired infection이다.
+➂ 피부 상재균이므로 대부분의 항생제에 잘 듣는다.
+➃ Nosocomial bacteremia의 가장 흔한 원인균이다
+➄ Catheter를 가지고 있는 경우 반드시 catheter를
+제거 해야한다.
+⇒ coagulase negative Staphylococcus이므로
+S. epidermidis 입니다.
+➀ x 피부상재균이므로 혈액 배양에서 이균이 동정되었으면 채취 시 오염되었을 가능성이 큽니다.
+➁ x 대개 Nosocomial infection이다.
+➂ S. epidermidis는 독성이 약한 피부 상재균입니다. 대부분의 항생제에 잘 듣는다는 표현은 애매한 것 같습니다. 하지만 다른 보기가 틀리기 때문에 하나를 굳이 고른다면 ..
+④ x Nosocomial bacteremia의 가장 흔한 원인균은 S. aureus입니다. * 하지만 김다영교수님 강의안에는 Coagulase negative Staphylococcus : nosocomial pathogen 이렇게 나와있습니다. 복원이 제대로 되어있다면.. ‘가장’ 흔한 원인균은 아닙니다. 하지만 nosocomial pathogen은 맞습니다.
+➄ x S.epidermidis의 경우 독성 약하므로 catheter가 필요한 중증환자에게서 반드시 제거하지 않아도 된다. S. aureus는 반드시 제거!!
+12ま_41. 답➂(?)
+2011 기출
+48. 30세 남성이 2시간 전부터 발생한 구토와 설사로 왔다. 설사는 물처럼 나오고 피가 섞이지는 않았다. 혈압 120/80mmHg, 맥박수는 분당 85회, 호흡수 18회, 체온 섭씨 36.6도였으며 복부에 압통은 없었다. 증상 발생 5시간 전 야유회에서 도시락을 같이 나눠 먹은 친구도 비슷한 증상이 있었다고 한다. 설사의 원인균으로 가장 가능성이 높은 것은?
+➀ Bacteroides fragilis
+➁ Campylobacter jejuni
+➂ Salmonella typhi
+➃ Shigella flexneri
+➄ Staphylococcus aureus
+⇒ Staphylococcus aureus
+5시간 전, 수양성 설사, 건강한 사람, 도시락(익힌음식)
+11ま_48. 답➄
+2010 기출
+57. 체육대회 행사후 구토와 설사가 집단적으로 발생하였다. 역학 조사 상 잠복기가 4시간이었고, 모두 익힌 음식을 먹었다고 한다. 이 환자에 대한 설명으로 맞는 것은?
+가. 수액 및 전해질 교정이 필요하다
+나. 열이 심하나 대부분 저절로 호전된다.
+다. 독소는 heat stable toxin이다.
+라. 항생제를 투여하면 회복에 도움이 된다.
+➀ 가, 나, 다 ➁ 가, 다 ➂ 나, 라
+➃ 라 ➄ 가, 나, 다, 라
+4시간 후라는 것과 익힌 음식(heat-stable)
+Staphylococcal food poisoning입니다.
+구토, 설사 등 증상에 대한 보존적 치료만 하고 균에 의한 것이 아니라서 항생제 치료는 효과가 없습니다.
+fever, rash 없고 non-inflammatory의 수양성 설사가 특징입니다.
+10ま_57. 답➁
+주9. 아래의 내용에 항생제가 부적절하게 투여되었다면 그 이유를 설명하고 적절한 항생제를 고르시오.
+56세 여자가 뇌졸중으로 입원중에 갑자기 발열이 생겼다. 환자의 말초 정맥 카테터 주위에 발적과 압통, 농이 있어서 카테터를 제거하고 혈액 배양 검사 후 경험적으로 vancomycin를 투여하였다. 4일 후 S.aureus가 동정되었고 감수성 결과는 다음과 같았다. 임상적으로 vancomycin에 반응이 있어서 총 2주간 지속하고 치료를 종료하였다.
+penicillin R / oxacillin S / cephalothin S
+vacomycin S / teicoplanin S / clindamycin R
+10ま_주9. oxacillin (= nafcillin = methicillin )
+vancomycin은 주로 내성균에 사용하고, 신독성이 있다. oxacillin 감수성이 있는 경우 oxacillin이 vancomycin보다 효과가 더 좋다.
+07 기출
+07ま_26. 55세 여자 환자가 장 절제술 후 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양검사상 황색포도알균이 확인되었다. 이 환자의 적절한 항생제는?
+Ampicillin R, Oxacillin R, Ciprofloxacin S, Cefriaxone S
+답: Vancomycin ( Oxacillin R 이므로 )
+07ま_28. 시골 잔칫집에 다녀온 사람 5명 중 3명이 설사와 구토를 호소하였다. 잔칫집에 다녀온 후 4시간 후 증상이 나타났으며, 음식은 모두 익힌 음식을 먹었다 한다. 가장 흔한 원인균은?
+답: S. aureus
+06 기출
+06ま_10. 77세 남자 환자가 일주일간의 발열, 오한, 근육통으로 입원하였다. 체온은 39.5℃, 맥박 120회/분, 호흡 23회/분, 혈액검사상 백혈구 15,600/mm3, 혈액 검사상 황색 포도알균이 동정되었다. 이 환자에서 옳지 않은 것은?
+1) 전신성 염증 증후군이다.
+2) 심초음파를 시행한다.
+3) 패혈증이다.
+4) ESR이 낮으면 경도의 균혈증이다.
+5) 항생제는 nafcillin이나 vancomycin을 투여한다.
+12년도 기출문제와 같음
+①○ 전신성 염증 증후군(SIRS) : 다음 중 2개 이상
+ⅰ.맥이 빠르다(>90회/분) : 해당(120회)
+ⅱ.호흡 가쁘다(>20회/분) : 해당(23회)
+ⅲ.체온 높or낮(>38.5℃or<35℃) : 해당(39.5℃)
+ⅳ.백혈구 수(>12,000 or <4,000) : 해당(15,600)
+②○ infective endocarditis 배제를 위해 routine 사용
+③○ SIRS 중 S.aureus 감염이므로 맞다
+④× 균혈증이면 ESR 상승과 관련이 있을 듯 하네요
+⑤○ MSSA는 ⇨ nafcillin oxacillin methicillin 투여
+MRSA는 ⇨ vancomycin teicoplanin 투여
+정답 ④
+06ま_17. 상가에 다녀온 사람들이 단체로 구토, 설사 증상을 호소하였다. 잠복기는 3-7시간이었고, 모두 익힌 음식을 섭취하였다고 한다. 이 환자들에서 예상되는 것은?
+가) 열이 심하고 대부분 3-4일내면 회복된다.
+나) 음식을 통해 전파된다.
+다) 항생제 투여시 회복이 더 빠르다.
+라) 수액 및 전해질의 조절이 구토를 조절하여 준다.
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+가.x 열이 없고 24시간 내에 호전
+다.x 구토, 설사 등 증상에 대한 보존적 치료만 하고 균에 의한 것이 아니라서 항생제 치료는 효과가 없다.
+06ま_18. 59세 여자 환자로 자궁암으로 인해 Foley catheter를 가지고 있었는데 3일 전부터 발열과 우측 옆구리 통증을 호소하였다. 혈액 배양 검사상 E. faecium이 관찰되었다. 감수성 검사 결과는 다음과 같았다. 적절한 항생제는?
+Ampicillin R, Cefotaxime S, Amikacin S, Ciprofloxacin S, Vancomycin R
+1) Nafcillin
+2) Linezolid
+3) Amikacin
+4) Ciprofloxacin
+5) Vancomycin
+답: 2번 ( Vancomycin R 이므로 )
+04ま_66. 뇌실복강단발을 시행한 환자에서 S. aureus에 의한 뇌수막염이 발생하였다. 항생제 감수성 결과는 다음과 같다. 적합한 항생제는?
+Penicillin: R Cefazolin: S Oxacillin: S Ceftriaxone: S Ampicillin: R Vancomycin: S
+1) Ampicillin
+2) Nafcillin
+3) Cefazolin
+4) Vancomycin
+5) Cefriaxone
+답: 2번 (Oxacillin: S 이므로)
+05 기출
+05ま_재26. 체육 대회 행사 후 구토와 설사가 집단적으로 발생하였다. 역학 조사 상 잠복기는 4시간이었고, 모두 익힌 음식을 먹었다고 한다. 이 환자에서 대한 설명으로 맞는 것은?
+가. 수액 및 전해질 교정이 필요하다.
+나. 열이 심하나 대부분 저절로 호전된다.
+다. 독소는 heat stable toxin이다.
+라. 항생제를 투여하면 회복에 도움이 된다.
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+나.x 열이 없고 24시간 내에 호전
+라.x 구토, 설사 등 증상에 대한 보존적 치료만 하고 균에 의한 것이 아니라서 항생제 치료는 효과가 없다.
+05ま_기43. 55세 여자 환자가 골수이식으로 상대정맥 카테터 유치도중 고열이 발생하여 시행한 혈액배양검사상 S. aureus가 동정되었다. 이 균의 항생제 감수성 양상이 다음과 같을 때 가장 적절한 항생제는?
+Ampicillin R, Oxacillin R, Ciprofloxacin S, Cefriazone S, Cefazoline S, Erythromycin S
+답: Vancomycin ( Oxacillin R이므로 )
+35세 남자가 1주일간의 발열, 오한과 근육통으로 내원하였다. 혈압 90/70mmHg, 체온 39℃, 맥박 110회/분, 호흡 23회/분 이었다. 혈액 검사상 백혈구는 13,000/mm3이었으며 ESR은 36mm/hr이었다. 혈액 배양 검사상 3쌍에서 S. aureus가 동정되었다.
+05ま_26. 위 환자에서 SIRS의 정의에 해당하는 것은?
+가. 체온 나. 혈압 다. 백혈구수 라. ESR
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+전신성 염증 증후군(SIRS) : 다음 중 2개 이상
+ⅰ.맥이 빠르다(>90회/분) : 해당(120회)
+ⅱ.호흡 가쁘다(>20회/분) : 해당(23회)
+ⅲ.체온 높or낮(>38.5℃or<35℃) : 해당(39.5℃)
+ⅳ.백혈구 수(>12,000 or <4,000) : 해당(15,600)
+(31-32) 16세 여자 환자로 3일전부터 발생한 고열을 주소로 내원하였다. 환자의 체온은 39℃, 전신에 일광욕 후 화상을 입은 것 같은 양상의 피부 발진이 있었다. 혈압은 80/40mmHg 였고, AST/ALT 200/300 IU/L, CK 2000U/L, Cr 2.1mg/mL이었다.
+05ま_31. 이 질환의 가장 가능성 있는 진단은?
+1) Pseudomonas infection
+2) Ecthyma gangrenosum
+3) Septic shock
+4) Toxic shock syndrome
+5) Staphylococcal scaled skin syndrome
+05ま_32. 위 질환에 대한 설명으로 옳은 것은?
+가) 단백질 합성 차단제인 clindamycin이 베타락탐항생제보다 유용하다는 보고가 있다.
+나) 환자의 임상 경과가 위중한 경우 면역글로불린과 스테로이드가 도움이 된다.
+다) 주된 독소는 TSST-1, enterotoxin B 등이다.
+라) 진단에 배양 검사 양성이 필요하다.
+1) 가, 나, 다 2) 가, 다 3) 나, 라
+4) 라 5) 가, 나, 다, 라
+사슬알균 감염증
+<2017년도>
+6. 80세 남자가 이틀 전부터 열이 났다. 위절제술을 받은 후 중심정맥관을 통해 3주 동안 완전비경구영양을 받고 있었다. 혈액 배양 검사에서 다음과 같은 균이 동정되었다. 적절한 항생제는?
+균종 : Enterococcus faecalis
+감수성 : ampicillin, vancomycin, linezolid, teicoplanin
+내성 : ceftriaxone, ciprofloxacin, cefazolin
+① Ampicillin
+② Vancomycin
+③ Linezolid
+④ Teicoplanin
+⑤ Ceftriaxone
+답 : ①
+DOC인 ampicillin에 감수성을 가지고 있으므로 ampicillin을 그대로 사용하면 된다.
+Enterococcus는 Penicilin → Vancomycin → Linezolid (PVL) 순서로 사용한다고 외우시면 편해요.
+<해설>
+*17년도 감염학 15번  p.7 참고
+▶ Enterococcus species, Group D ( γ-hemolysis )
+- 항생제 반응이 달라서 Streptococcus Group D에서 Enterococcus로 따로 분류됨.
+- 대표균 : Enterococcus faecalis: 장구균 (인체에 문제 일으킴)
+E. faecium, E. gallinarum, E.avium (중독성 낮음)
+⇒ 무섭진 않지만 여기저기 문제를 일으키고 끈질겨요
+- 감염증 : urinary tract infection (장에 서식하므로)
+biliary tract infection (복강 내 감염)
+Intra-abdominal infection
+Endocarditis
+Osteomyelitis
+- Tx. : 태생적으로 내성균임 (cephalosporin x, quinolone x, carbapenem x)
+DOC : ampicillin ⇒ enterococcus 위한 항생제라고 할 정도 (penicillin, amoxicillin)
+penicillin 사용 → 내성(VRE)이면 vancomycin 투여 → 이것도 내성이면 linezolid 사용
+관련기출)
+뇌경색으로 중환자실에 입원중인 75세 여자 환자가 열이 났다. 중심정맥관 주변으로 발적이 관찰되었고 혈액배양검사에서 다음과 같은 결과가 나왔다. 적절한 항균제는?
+동정된 균: Enterococcus faecium
+감수성 검사: penicillin R, ampicillin R, vancomycin R, teicoplanin R, gentamicin R,
+Streptomycin R, ciprofloxacin R, tetracycline S
+1) vancomycin
+2) tetracycline
+3) ampicillin/sulbactam
+4) linezolid
+5) penicillin
+관련기출 해설) penicillin, ampicillin, vancomycin에 내성이므로 linezolid를 사용한다. 정답: ④
+<2016 기출>
+16. 20세 여자가 인후통을 주소로 내원하여 신체검진을 하였더니 다음과 같은 소견을 보였다. 이 질환에 대한 옳은 설명은?
+① 항생제는 vancomycin을 투여한다.
+② throat culture를 시행하여 원인균을 확인한다.
+③ 합병증으로 acute rheumatic fever가 발생할 수
+감염학 - 윤나라 교수님 4-2번
+피부연조직 감염 (2026/05/13)
+강의안에 이미 잘 정리된 표(Erysipelas vs Cellulitis 비교, SSTI depth별 분류, NF 3대 원인균 비교 등)를 위주로 보시면 암기에 훨씬 도움될 것 같습니다. 표 위주로 보시는 걸 추천드립니다.
+<목차>
+피부연조직감염
+O. 정상 Anatomy
+Ⅰ. Impetigo
+Ⅱ. Erysipelas & Ⅲ. Cellulitis
+Ⅳ. Necrotizing fasciitis
+Ⅴ. Infectious myositis
+Ⅵ. Infections following animal bite & human bite
+기출문제
+O. 정상 Anatomy
+(1),(2),(3): 항생제로 치료
+<침범 깊이에 따라 질환이 다름>
+(1) crust, vesicle, eschar, bullae
+: skin의 여러가지 문제(infectionX)
+(교수님께서 감염이 아니라고 말씀하셨지만, 감염이 아닐 때도 나타날 수 있는 피부증상이라고 해석하시면 될 것 같습니다. 대표적으로 다음페이지에 나오는 impetigo 같은 경우는 세균 감염에 의한 표피 bullae 형성입니다)
+(2) erysipelas[단독,얕은연조직염]
+: dermal papillae infection
+(3) cellulitis[봉와직염] 17ま
+: deep dermis +
+subcutaneous tissue infection, 피부연조직 감염 중 가장 흔함
+(4) necrotizing fasciitis[궤사성 근막염]
+: deep fascia infection
+(5) myositis[근염]
+: muscle infection
+(6) osteomyelitis[골수염]
+: bone infection
+(골수염은 정형외과에서 배울거라고 하셨습니다.)
+서론) 감염 질환의 진단엔 해부학적 진단과 미생물학적 진단이 있다. 오늘 배울 것은 해부학적 진단
+√크게 구분해보면,
+•피부[skin] : 표피[epidermis] + 진피[dermis]
+•피하지방[subcutaneous tissue]
+•근막[fascia] : 주변에 artery, vein, nerve가 지나가므로 감염시 파급이 빨라 위험해 질 수 있음.
+감각저하 생길 수 있음(괴사성 근막염(necrotizing fasciitis)시)
+: 응급수술 필요할 수 있음
+•근육, 뼈, 관절 : 이곳까지 감염되려면, 위의 층을 다 거쳐야 하며,
+여기까지 침범되는 경우는 systemic 문제 발생(生or死를 결정)
+: 근육만 침범하는 경우도 간혹 있음
+*cellulitis와 necrotizing fasciitis의 감별이 어려운데, 중요하다. ∵치료방법이 달라지므로
+fasciitis에서 알파벳 I 두개이다
+(4),(5),(6): 수술적 처치가 필요함
+Ⅰ. Impetigo[농가진]
+: systemic이 아닌, local infection → 전신반응(ex.열)이 無
+(1) most superficial pustular skin infection : 대부분 superficial(표피에), pustular(농이 있는)
+invasion 없이 skin barrier 위에 infection
+(2) 원인균 : 원인균은 피부에 살고 있는 균
+① Staphylococcus aureus ② Streptococcus pyogenes
+(3) 치료 : local infection이니까 systemic한 항생제를 꼭 사용하지 않아도 됨
+① 연고 : mupirocin ointment(연고) (상품명 BactrobanⓇ) (이걸로 해결이 안될 시 경구 항생제)
+② 경구 : oral 1st cephalosporin, penicillin, macrolide(for Penicillin allergic patients)
+① 1st cephalosporin은 G(+)에 효과적. S. aureus, S. pyogenes 둘 다 G(+) cocci로 oral 1st cephalosporin에 효과적이고 IV로는 1st cephalosporin인 Cefazolin을 쓰기도 하나 경구투여가 더 선호됨
+② penicillin엔 내성이 많이 생겼을 가능성이 있으나, 농가진은 증상이 경한 감염이라 페니실린으로 치료 가능
+③ 페니실린에 알러지 있는 사람은 같은 베타락탐 계열에도 알러지가 있을 가능성이 커서 다른 계열을
+써줘야 함 → 이때 대체제로 macrolide 써볼 수 있음
+<Impetigo(농가진)>
+: 증상으로 systemic하게 열이 난다거나 몸에
+문제가 나타나는 질환은 아님,
+systemic infection이 아닌 local infection이므로
+병변에 대해서만 치료하면 됨
+피부층에 농이 생긴 감염
+연고 바르다가 치료가 안되면 경구 항생제 처방
+Ⅱ. Erysipelas[단독,얕은연조직염] 18, 22ま
+& Ⅲ. Cellulitis[봉와직염] 17, 21, 22, 23ま
+<Erysipelas> - superficial dermis에만 생김
+23,26Pま(사진 강조)
+해리슨 내과학 교과서에 나오는 할머니 사진.
+불이 난 듯한 얼굴, 누르면 아픔, margin이 뚜렷.
+환자가 매우 드물다. 원인균: S. pyogenes
+애매하지만 margin이 뚜렷하기 때문에
+Cellulitis보다는 Erysipelas에 좀 더 가깝다.
+25, 26)삭제된 사진
+<Cellulitis>
+-dermis + subcutaneous tissue까지침범
+<Case 1>
+-Age/Sex : 55/M
+-C/C : painful swelling
+on Lt. anterior tibia area
+-Underlying d's : No
+Q) 진단은? Cellulitis
+대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
+normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
+⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
+※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분! 21ま22ま23ま25Pま
+cf) cellulitis에서 bacteremia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
+또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
+26pf) cellulitis는 경계가 불명확하다! erysipelas는 경계가 명확!
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+원인균이 대부분 S. pyogenes라 항생제 감수성 검사 할 필요 없이 penicillin쓰면 잘 들음
+- cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
+cefazolin이나 Amoxicillin-clavulanate 또는 Nafcillin 사용 21ま22ま23ま
+① S. aureus는 페니실린 내성 있는 경우가 많아 1st cephalosporin인 Cefazolin(IV), Nafcillin, oxacillin 사용
+② Amoxicillin-clavulanate는 penicillin+beta lactamase inhibitor. 대부분의 G(+), 일부 G(-), anaerobe 까지 커버할 수 있는 광범위 항생제.
+③ 그밖에 사용할 수 있는 penicillin+beta lactamase inhibitor에는 ampicillin-sulbactam, piperacilin-tazobactam이 있다.
+(21년, 시험은 cefazoline 고르라고 하셨습니다)
+cellulitis는 tissue를 떼어 culture 하기에는 너무 invasive 해서 원인균 동정이 힘들고,
+blood culture를 했을 때 bacteremia가 동반이 된 경우도 있지만 아닌 경우도 많으므로
+원인균을 추측해서 경험적 항생제 사용, 대부분은 5일정도 쓰면 좋아짐.
+호전되지 않으면 원인균이 다른 특별한 것이 있는지, 침범한 층이 더 깊은지,
+complication 있는지 고려
+ex) Breast cancer로 LN절제한 환자는 Lymphatic drainage⇓ → 팔에 edema
+→ Subcutaneous tissue 부풀어 균 침범 → cellulitis 쉽게 생김
+<23년도 추가 국시 문제>
+63세 여자
+2일전 시작한 발열과 우측 하지 발적, 통증으로 방문
+120/80 mmHg – 82회/분 – 18회/분 – 37.3도
+2년 전 cervicel ca. 로 자궁적출술과 림프절절제술의 과거력
+→ BP 정상
+진단: cellulitis 치료: nafcillin
+s. aureus라는 보장이 없는데 nafcillin이 답이어서
+26pf) “Nafcillin도 쓸 수는 있다!” 하지만 S. aureus 라고 명확히 동정된 것이 아니라면 임상에서는 nafcillin을 잘 사용하지는 않음.
+<Case 1> 18추가
+-Age/Sex : 63/W
+-C/C : 2일전에 시작한 발열
+우측 하지 발적, 통증
+혈압 정상 ,맥박, 호흡수 정상, mild fever
+- 과거력 : 2년전 cervical cancer로 자궁적출술, inguinal lymph node 떼어냄
+Q) 진단? cellulitis
+history가 중요 : 림프절 절제술
+순환이 안돼서 림프부종이 생길 수 있고 피부에 사는 균주들이 invasion해서 infection 일으킴
+재발하기 쉬움
+다리를 붓지 않게 해주는게 중요
+<Case 2>
+-Age/Sex : 61/F
+-C/C : painful swelling on Lt. foot
+-Underlying d's : Diabetes mellitus
+-ER 내원 당시
+BP가 60/40mmHg,
+mentation 떨어져 있었음
+Q)진단? necrotizing fasciitis
+underlying d's가 DM
+Polymicrobial과 Streptococcus 생각해 볼 수 있음,
+(후에 Streptococcus pyogenes 균동정)
+23,26Pま:＂necrotizing fasciitis을 출제하기 위해서 vital sign이 좋지 않은 것이 근거로 제시＂
+=vital이 unstable 하다!(강의안엔 없지만 HR 120회, 고열이라고 언급하셨습니다)
+*cellulitis는 BP정상
+23검) BP가 낮다 = cellulitis를 넘어 necrotizing fasciitis까지 갔다.
+cellulitis는 경험적 항생제만 사용하면 되지만, necrotizing fasciitis는 수술적 처치 필요
+수술적 처치(fasciotomy) 후 항생제+보존적 치료
+<Case 3>22ま25,26Pま
+-Age/Sex : 55/M
+-C/C : bullous erythematous swelling on Lt. tibial area
+-Underlying d's : chronic alcohol drinker
+-BP: 60/40mmHg
+-여름, 내원 3일전 농어회 먹음
+18PまQ) 진단? necrotizing fasciitis
+항생제? ceftriaxone + doxycycline
+underlying d's가 chronic alcohol drinker이고
+농어회를 먹은 history로
+V.vulnificus ( 바다에만 존재 )
+liver dz.와 술을 먹는 사람은 회 섭취 줄여야함
+21년 B형감염 보균자도 걸리기 쉽다.
+>> 즉, 간이 좋지 않은 사람이 걸리기 쉬움, 숙주 인자에 따른 일종의 기회감염
+<Case 4>
+-Age/Sex : 32/M
+-C/C : painful swelling
+on Rt. leg
+-Underlying d's : No
+-BP: 60/40mmHg
+-내원 3일전 논에 빠짐
+Q) 진단? necrotizing fasciitis
+항생제? ceftriaxone
+underlying d's가 없고
+논에 빠진 history로 A.hydrophila
+Ⅳ. Necrotizing fasciitis [궤사성 근막염] : cellulitis와 감별 중요!
+- 20Pま초기에 생체징후를 안정적으로 유지해야하며 적절한 항생제를 즉시 사용하고, 적절하게 수술적 처치를 하는 것이 중요! (cellulitis는 수술적 처치 없이 항생제만으로도 좋아질 수 있음)
+- necrotizing fasciitis를 포함해 fascia 아래 감염 질환은 항생제 치료와 함께
+- fasciotomy, debridement, irrigation 해야 함.
+- fascia 침범하므로 매우 빨리 파급, 그래서 생명이 위태로울 수 있음
+cf) cellulitis는 항생제 주면서 기다리면 좋아지는 질환
+- 다리같은 곳에 swelling이 있는데 vital도 안 좋으면(BP떨어지면) necrotizing fasciitis 의심해야한다!
+- 검사는 어디까지 침범했는지 보기 위해 보통 MRI로 함,
+※ 원인균에 따른 Necrotizing fasciitis 17ま,19Pま,21ま,22ま23ま
+Polymicrobial
+√ Staphylococcus, Streptococcus(m/c) 등 여러 가지 균주가 함께 원인
+√ underlying d's : 결국 혈액순환에 문제가 있는 경우임
+DM foot/ 당뇨 환자처럼 peripheral artery d's 있는 경우
+√ 치료 : 여러 균주 중 anaerobe도 커버하기 위해 broad-spectrum 항생제 사용
+eg) ampicillin-sulbactam, amoxicillin-clavulanic acid
+원인균에 따라 항생제가 달라진다
+Streptococcus
+(M/C)
+21 출제예고
+√ 대부분 S.pyogenes임 (M/C) & S. agalactiae, S. dysgalactiae, S. anginosus 도 감염을 일으킬 수 있다.
+Streptococcal toxic shock SD 일으킴 (BP떨어짐, Multiple Organ Failure)
+√ underlying d's : DM환자뿐만 아니라 건강한 사람도 가능
+√ 치료 : penicillin은 S.pyogenes 때문에 사용. 원래 혐기성균에 쓰이는 clindamycin이지만, 여기서는 toxin을 중화시켜 shock 예방 위해 사용
+여기에 IV로 Ig(immunoglobulin)까지도 추가로 써준다.
+-> penicillin + clindamycin + IV로 Ig 21ま23ま, 26Pま
+Vibrio vulnificus
+19,
+25,26Pま,
+19,20,21,22,23,25ま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+25)올해는 20도라고 말씀하셨는데 찾아보니 18~20도 사이에서 잘 번식한다고 합니다.
+그래서 겨울엔 발병 없음.
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (전어회 먹고 걸리는 경우가 많다, 9월 초까지도 나타남)
+26pf) 비브리오 패혈증은 대학병원에 오기 전에 죽는 환자가 꽤 많을 것. 1차 진료 기관에서 반드시 알아먹어야 하는 질환이라 국시에 매년 나온다.
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 V. vulnificus에 잘 걸리며 예후도 훨씬 안좋다.
+가장 예후가 안좋은 경우: 알코올 또는 B형 간염으로 인한 간경화 환자
+조리기구에 비브리오 묻어 있으면
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+< 감염경로(Portal of entry)는 두 가지> 25Pま
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리로 가서 necrotizing fasciitis를 발생 : 시간소요
+하지에 압도적으로 많음, necrotizing fascitis가 bacteremia에 인해 secondary로 발생.
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+-기저질환(간질환) 없는 사람들은 ①번 경로를 통해 감염되어 GI 증상이 나타나더라도 bacteremia까지는 잘 발생하지 않는다.
+-①번에 bacteremia에서 균이 다리나 팔로 가서 necrotizing fasciitis 일으키는 것을 metastatic infection이라고 함.
+-환자는 팔다리에 괴사성근막염 생기기 전에 위장관 증상을 호소함
+-바다에 있는 비브리오 균에 노출돼서 감염되는 경우는 정상 면역자들도 감염될 수 있음.
+☞ ①의 경우 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.)
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19,26Pま, 국시王ま치료 : 수술(IND, irrigation)과 항생제 치료
+항생제는 ceftriaxone + doxycycline(drug of choice), 19ま21ま23ま25Pま
+23王Pま) V. vulnificus의 치료 항생제는 무조건 출제!
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+Aeromonas
+hydrophila
+√ 감염경로가 V.vulnificus와 비슷하다. 먹어서 전파되거나 피부의 상처를 통해 전파됨.
+√ 증상 또한 V.vulnificus와 비슷, shock을 동반하기도 함.
+차이는 해수가 아닌 민물!이라는 것, 온도에 상관없음. (여름에만 생기는 것 아님)
+√ V.vulnificus에 비해 흔하지 않은 균, 국시에는 거의 출제X
+√ underlying d's가 없을 수도 있음, 건강한 사람도 감염 가능.
+√ hepatobiliary disease 있는 환자는 감염위험이 더 높다.
+면역이 떨어진 환자 잘 걸리겠지만 정상면역인 사람도 가능
+√ 30세 남성이 논에 빠지고 오랜 시간이 흐른 뒤 구조된 사례
+→ 바닷물이 아닌 민물
+√ 냇가에 들어가 뜰채로 낚시하고 감염된 사례
+√ 꽃게 손질을 하는 남성이 손질시 꽃게에 찔려 손의 상처부위를 타고 감염된 사례
+√ 치료 : ceftriaxone, ciprofloxacin 투여 가능 (항생제 잘 듣는다!)
+26pf) 결국 3가지 균이 necrotizing fasciitis의 주요 원인균이다.
+S. pyogenes, V. vulnificus, A. hydrophila.
++) 윤나라 P 서울대병원 펠로우 때 A. hydrophila로 인한 necrotizing fasciitis 환자의 arm amputation case.
+V. vulnificus로 인한 비브리오 패혈증이라고 생각해서 절단한 것이었는데, 동정 결과 A. hydrophila였음. (당시 5월. 보성(바닷가)에서 온 환자지만 바다에 들어간 적 X. 꽃게 손질하는 일을 하다가 생긴 상처를 통해 감염. 바닷물과 어패류의 비브리오 균이 원인이 아니라 손질하는 환경에 있던 A. hydrophila 감염이었음. 당시 수온 15도로 비브리오 rule out 했어야 함)
+Necrotizing fasciitis 임상소견 23ま
+25) 삭제된 사진
+(오른쪽 x-ray사진에서 보이는 검정 부분이 gas)
+ 보이는 병변에 비해 통증이나 전신 발열이 심한 경우
+- BP 저하 시 의심
+ 검붉은색의 피부병변, 괴사조직 보임
+ 출혈 동반한 수포 (hemorrhagic bullae) 보임
+ nerve 손상 시 감각, 통증 없음 (cellulitis는 누르면 통증 있음)
+ 가스가 동반된 경우: crepitus
+Ⅴ. Infectious myositis
+√ Non-pyogenic vs pyogenic 두 가지로 구별 19Pま
+① Non-pyogenic myositis (viral)
+: 몸살과 같은 것으로 바이러스가 근육을 침범해서 전신 근육통(myalgia)이 생기며 특별한 처치 없이 좋아짐 (ex. Influenza virus) → symptom control 만으로도 충분(진통소염제)
+② Pyomyositis (bacterial) : S.aureus, S.pyogenes (m/c) : 주로, 피부 상재균이 감염하는 경우
+ex)오염된 주사기
+③ Myonecrosis
+: myositis가 심해져서 myonecrosis(근육 괴사 되는 것)로 진행
+→ ②,③은 수술적 처치와 함께 항생제 치료가 필요함
+Ⅵ. Infections following animal bite & human bite 17ま18Pま19ま20ま
+→ 피부연조직 감염에서는 피부에 상재하는 균주들이 문제가 되는데 동물이나 사람에게 물리면 동물이나 사람의 입에 있는 균이 물린 자국을 통해서 피부로 들어가 감염을 일으킬 수 있음.
+Q. 사람한테 물려서 오는 경우, 동물한테 물려 오는 경우 뭐가 더 많을까? A. 사람
+그래서 구강 내 상재균까지 cover를 해야 함
+→ 개나 고양이에서 가장 중요한 균이 P. multocida(동물 입안 균)이므로 이 균에 대한 cover가 꼭 필요하고, 25Pま
+이와 함께 S. aureus, Bacteriodes, Fusobacterium에 대한 cover도 필요함. 19Pま
+-고양이한테 물렸는데 gentamycin (aminoglycoside계열 항생제)만 쓰다 더 악화된 환자의 사례
+추가적으로 tetanus vaccine 마지막 접종일과 그 지역이 광견병 위험 지역이라면 rabies vaccine이 꼭 필요함. (광주, 전남 지역은 안해도 되고 일부 강원, 경기지역은 해야한다.)
+→ 사람에게 물리게 되면 Peptostreptoccccus, Fusobacterium, Streptococci, S. aureus와 같은 피부 상재균들과 구강내 혐기성균들까지 모두 cover할 수 있는 항생제가 필요함.
+∴ ampicillin/ sulbactam 또는 amoxicillin/ clavulanate 21Pま25pま를 환자의 피부 상태에 따라 IV나 PO로 줄 수 있음. (심각: IV, 덜 심각 :PO)
+-상품명: ampicillin/ sulbactam (Augmentin), amoxicillin/ clavulanate (Unasyn)
+→ 사람은 tetanus, rabies vaccine 불필요
+23검) sulbactam은 베타락탐 inhibitor
+ampicillin + sulbactam으로 그람 양성균, 음성균, 혐기성균까지 cover 가능
+→ 사람에게 물렸을 때와 개에게 물렸을 때 무슨 차이?
+-치료 항생제는 같아도, 원인균이 약간 다르다.
+의사고시 시험문제를 풀어주셨습니다.
+37. 63세 남자가 하루 전부터 시작된 오른쪽 다리 통증으로 왔다. 혈압 100/70mmHg, 맥박 90회/분,
+호흡 22회/분, 체온 39.2℃이었다. 오른쪽 다리를 만지면 아프다고 하였다. 다리 사진(사진 19)이다. 진단은?
+1) 연조직염(cellulitis)
+2) 성홍열(scarlet fever)
+3) 독성쇼크증후군(toxic shock syndrome)
+4) 괴저고름피부증(pyodermagangrenosum)
+5) 포도알균성열상피부증후군(staphylococcal scalded skin syndrome)
+37번 정답 ①
+진단 : cellulitis (다리 통증, 열, redness가 있으면서 BP가 정상인 경우는 necrotizing fasciitis가 아니다.)
+2 : 성홍열은 애기만 생긴다.(S. pyogenes가 원인균)
+3 : 혈압이 떨어져야 한다. (streptococcus감염으로 necrotizing fascitis가 있을 때 toxic shock SD)
+4 : 피부과에서 배우는 질환, 괴저고름피부증(pyoderma gangrenosum)은 균이 발견되지 않고
+염증 증상만 나타난다. 일종의 immune response.
+5 : exfoliative toxin으로 피부가 벗겨지는 증후군이다. 4S.
+@ 치료는 cefazolin(DOC) or nafcillin, amoxicillin-clavulanate
+28번 정답 ①
+진단 : cellulitis
+백혈구의 숫자가 높고, CRP가 비정상이며 압통 및 열감을 관찰 가능! >> infection marker!
+이러한 것들로 cellulitis를 추정할 수 있다.
+추가적으로 D 이량체가 정산인 것을 검사해 봄으로써 D 이량체가 비정상적으로 증가하는
+Deep vein thrombosis와 감별진단한다.
+cellulitis는 cervical cancer나 외음부암으로 인한 절제술로 lymph node circulation이 잘 안 되는 경우 잘 생긴다. 이러한 이유로 인해, 외음부암의 경우 다리가 부어 피부에 있던 피부 상재균이 invasion 하여 infection 일으킨다.
+또는 발에 무좀이 있는 경우, 여기에 균이 타고 들어가서 정강이 같은 부위에 감염이 되기도 한다.
+(4번 근막 절개술 : 진단이 Necrotizing fasciitis라면 답이 됨.)
+<cellulitis 잘 생기는 환자>
+1. 무좀 (m/c)- skin barrier가 깨짐
+2. 림프절 절제술 받고 lymph edema가 있는 사람
+inguinal LN 절제-> 다리에 cellulitis 호발/ breast cancer시 axillary LN 절제-> 팔에 cellulitis 호발
+22ま
+38번 정답 ② nafcillin
+진단: cellulitis
+치료: cefazolin(처음에 고려할 약), nafcillin
+amoxicillin-clavulanic acid, ampicillin-sulbactam
+(보기에 cefazolin이 없어서 별로 안 좋은 문제 같다고 하심.)
+nafcillin : Methicillin-sensitive S.aureus(MSSA)에 대한 drug of choice
+1) 세티리진 : 항생제 아님. 알레르기 질환에 사용하는 약제
+3) 아시클로버 : anti-viral. Herpes simplex virus나 zoster virus치료.
+4) 독시사이클린 : V.Vulnificus치료시 3세대 cephalosporin과 combination
+5) 시프로플록사신: G(+)엔 거의 효과 없음.
+26pf) 전남대병원 감염내과 교수님 출제.
+윤나라P 였다면 cefazolin이나 amoxicillin-clavulanate로 냈을 것
+22ま
+55번 정답 ④
+진단 : erysipelas (얕은연조직염) 맥박, 체온 조금 올라 있음. 얼굴이 붉고 경계가 뚜렷하다.
+추가적으로 치료는? 으로 물을 수 있다. => penicillin G or ceftriaxone
+penicillin(처음에 고려할 약), cephazolin
+한 가지 TIP) cellulitis는 시험에 주로 다리가 나오고 얕은연조직염은 주로 얼굴이 나온다.
+기출문제
+<2025년>
+46
+50세 남자가 내원 2일 전부터 발생한 발영, 하지의 출혈성 수포와 궤양을 주소로 내원하였다. 환자는 평소 매일 소주 두 병 이상의 음주를 하였고, 내원 3일 전 전어회를 먹었다고 한다, 내원 당시 혈압 80/40mmHg, 맥박 120회/분, 호흡수 20회/분, 체온 38도였다. 이 환자의 질환에 대한 설명으로 옳은 것은?
+① Mortality가 90%에 이른다.
+② 사인은 secondary wound infection이다.
+③ 피부병변은 반 이하의 환자에서 나타난다.
+④ 면역글로불린, 스테로이드 치료가 필요하다.
+⑤ 간경화, 만성 알코올 섭취가 위험인자가 될 수 있다.
+답:⑤
+매일 소주 두 병 이상의 음주, 내원 3일 전 전어회 섭취, 하지의 출열성 수포와 궤양으로 보아 vibrio vulnificus로 인한 necrotizing fascitis 임을 알 수 있습니다. 간경화, 만성 알코올 섭취가 위험인자가 될 수 있습니다.
+25 감염 학습부 14번
+Vibrio vulnificus
+19Pま,
+19ま,20ま
+21ま22ま
+23ま
+25pま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+25)올해는 20도라고 말씀하셨는데 찾아보니 18~20도 사이에서 잘 번식한다고 합니다.
+그래서 겨울엔 발병 없음.
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (전어회 먹고 걸리는 경우가 많다, 9월 초까지도 나타남)
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 V. vulnificus에 잘 걸리며 예후도 훨씬 안좋다.
+가장 예후가 안좋은 경우: 알코올 또는 B형 간염으로 인한 간경화 환자
+조리기구에 비브리오 묻어 있으면
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+< 감염경로(Portal of entry)는 두 가지> 25pま
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리로 가서 necrotizing fasciitis를 발생 : 시간소요
+하지에 압도적으로 많음 necrotizing fascitis가 bacteremia에 인해 secondary로 발생.
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+-기저질환(간질환) 없는 사람들은 ①번 경로를 통해 감염되어 GI 증상이 나타나더라도 bacteremia까지는 잘 발생하지 않는다.
+-①번에 bacteremia에서 균이 다리나 팔로 가서 necrotizing fasciitis 일으키는 것을 metastatic infection이라고 함.
+-환자는 팔다리에 괴사성근막염 생기기 전에 위장관 증상을 호소함
+-바다에 있는 비브리오 균에 노출돼서 감염되는 경우는 정상 면역자들도 감염될 수 있음.
+☞ ①의 경우 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.)
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+항생제는 ceftriaxone + doxycycline(drug of choice), 19ま21ま23ま25pま
+23王Pま) V. vulnificus의 치료 항생제는 무조건 출제!
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+<22 기출>
+<2021 기출>
+58
+55세 남성이 아래와 같은 사진 소견으로 병원에 왔다. 이 남성은 chronic alcohol drinker이고 몇 일전 농어회를 먹었다고 한다. 이 병의 병원체로 적절한 것은?
+① Aeromonas hydrophilia
+② Streptococcus pyogenes
+③ Pasturella multocida
+④ Vibrio vulnificus
+⑤ Staphylococcus aureus
+답: ④
+62
+간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?
+① vancomycin + ertapenem
+② imipenem + gentamycin
+③ piperacillin/tazobactam
+④ ceftriaxone + doxycycline
+⑤ penicillin G + clindamycin
+답 : ④
+20, 19, 18, 17 동일 문제 출제
+<2023년>
+12-1
+63세 남성이 오른쪽 다리가 부어서 내원. 혈압 70/40. Streptococcus pyogenes 동정되었다. 적절한 치료제는?
+① Meropenem + IVIG
+② Imipenem+clindamycin
+③ Vancomycin
+④ Ceftriaxone+Doxycycline
+⑤ PenicillinG+clindamycin+IVIG
+답 : ⑤
+혈압이 많이 낮아져 있으므로 shock 상태임을 알 수 있고 streptococcus pyogenes가 동정되었으므로 STSS이 동반된 necrotizing fasciitis로 진단할 수 있습니다.
+STSS 치료 방법에는 IVIG, penicillin or ceftriaxone (penicillin이 없는 경우) + clindamycin (혐기성균 항생제지만 toxin 중화 위해서 투여)가 있습니다.
+3) Streptococcal Toxic Shock Syndrome ( STSS ) 23王pま(시험에 반드시 낸다!) 18pま19pま(정말 강조!!)21pま
+- 임상에서 SSSS 보다 훨씬 많다.
+⇒ S. aureus와 다르게 Streptococcus pyogenes가 증명 되어야 한다.
+⇒ 이 경우 간 효소 수치 오르고 BP 떨어진다.
+Staphylococcal toxic shock syndrome과 다르게 pyogenes 감염과 toxic shock이 동반된다.
+- Superantigen : pyrogenic exotoxin A,B,C 21pま // 갑자기 염증반응 일으켜 Shock
+- Sx. : 독소 생성 균에 의해 초기 shock 발생
+피부에 sunburn rash ⇒ S. aureus는 손, 발바닥 벗겨짐
+multiple organ dysfunction
+- Tx. 19pま21pま23pま Q) 환자가 이러이러한 증상으로 내원, STSS 관한 설명 주고, 치료는?
+① IVIG (Intravenous Immunoglobulin) ⇒ penicillin외 추가적으로 초기에 고용량
+② penicillin(DOC) or ceftriaxone(penicillin 없는경우) + clindamycin (혐기성균 항생제지만 toxin 중화 위해서 투여)
+Q) bp떨어지고 lab finding이 안좋고 pyogenes가 동정됐다, 치료는?
+A) IVIG, penicillin+clindamycin
+Q) pyogenes 동정, lab finding 문제없고 발만 문제
+A) penicillin만
+I. Isolation of group A streptococci
+⇒ 반드시 균이 동정되어야 함!!! 균이 발견 안되면 그냥 TSS
+IA. from a sterile site ( 상재균이 없는 곳 : blood, CSF, joint - 균 나오면 무조건 pathogen→IA로진단)
+IB. from a nonsterile site ( 상재균이 있는 곳 : Urine, sputum, wound culture → 무조건 pathogen은 아님, IB로 진단)
+→ 문제에서 pyrogen이 동정됐고 혈압이 감소, 다른 장기 침범 소견이 있으면 STSS라고 진단
+II. Clinical signs of severity 22pま
+A. Hypotension 19pま( B.P 떨어짐 ) → 무조건 있어야 함!!
+B. ≧2 of the following signs ( multiorgan involve 3개 이상 )
+1. renal impairment
+2. coagulopathy
+3. liver function impairment
+4. ARDS
+5. generalized erythematous rash
+6. soft tissue necrosis (necrotizing fascitis or myositis)
+→강의안에는 2개 초과일 시 severe할 수 있다고 나와있으나 교수님께서 2개 이상이라고 강의하셨고 제가 찾아본 내용에도 2개 이상이라고 되어있어 학습부에는 2개 이상으로 작성하겠습니다.
+⇒ IA,IIA,IIB : definite case ( 확실히 STSS ) : IA에 BP가 떨어졌다면 다른 것 볼 필요없이 STSS로 보고 IVIG, penicillin 사용
+⇒ IB,IIA,IIB : probable case ( STSS 가능성이 있는 상태 )
+Ⅳ. Necrotizing fasciitis [궤사성 근막염] : cellulitis와 감별 중요!
+- 20Pま초기에 생체징후를 안정적으로 유지해야하며 적적할 항생제를 즉시 사용하고, 적절하게 수술적 처치를 하는 것이 중요! (cellulitis는 수술적 처치 없이 항생제만으로도 좋아질 수 있음)
+- necrotizing fasciitis를 포함해 fascia 아래 감염 질환은 항생제 치료와 함께
+- fasciotomy, debridement, irrigation 해야 함.
+- fascia 침범하므로 매우 빨리 파급, 그래서 생명이 위태로울 수 있음
+cf) cellulitis는 항생제 주면서 기다리면 좋아지는 질환
+- 다리같은 곳에 swelling이 있는데 vital도 안 좋으면(BP떨어지면) necrotizing fasciitis 의심해야한다!
+- 검사는 어디까지 침범했는지 보기 위해 보통 MRI로 함,
+※ 원인균에 따른 Necrotizing fasciitis 17ま,19Pま,21ま,22ま
+Streptococcus
+(M/C)
+21 출제예고
+√ 대부분 S.pyogenes임 (M/C) & S. agalactiae, S. disagalactiae, S. aginosus 도 감염을 일으킬 수 있다.
+Streptococcal toxic shock SD 일으킴 (BP떨어짐, Multiple Organ Failure)
+√ underlying d's : DM환자뿐만 아니라 건강한 사람도 가능
+√ 치료 : penicillin은 S.pyogenes 때문에 사용. 원래 혐기성균에 쓰이는 clindamycin이지만, 여기서는 toxin을 중화시켜 shock예방 위해 사용
+여기에 IV로 Ig(immunoglobulin)까지도 추가로 써준다.
+-> penicillin + clindamycin + IV로 Ig 21ま
+necrotizing fasciitis 임상소견 23Pま
+(오른쪽 x-ray사진에서 보이는 검정 부분이 gas)
+ 보이는 병변에 비해 통증이나 전신 발열이 심한 경우
+- BP 저하 시 의심
+ 검붉은색의 피부병변, 괴사조직 보임
+ 출혈 동반한 수포 (hemorrhagic bullae) 보임
+ nerve 손상 시 감각, 통증 없음 (cellulitis는 누르면 통증 있음)
+ 가스가 동반된 경우: crepitus
+15 기출
+59. Necrotizing fasciitis 진단 하에 수술을 진행한 45세 남자 환자의 혈액배양검사에서 Streptococcus pyogenes가 동정되었다. 내원 당시 혈압은 80/40mmHg였고, 온몸에 erythromatous rash가 관찰되었다. 소변은 시간당 50cc미만으로 감소하였고 의식은 혼미하였다. 이 환자에 대한 옳은 설명은 ?
+1)streptococcal toxic shock syndrome으로 정의하기 위해서는 간수치와 혈소판 수치의 확인이 더 필요하다.
+2)으뜸 치료 항생제는 penicillin G + clindamycin이다.
+3)혈액 배양에서 동정된 균은 partial hemolysis를 보일 것이다.
+4)면역이 저하된 환자에서만 발생하는 질환이므로 기저질환에 대한 추가적인 검사가 필요하다.
+5)혈액배양에서 동정된 균은 native valve infective endocarditis의 가장 흔한 원인균이다.
+해설:
+1) 혈액배양검사에서 Streptococcus pyogenes 검출되었고, BP가 떨어져 있으므로 다른 추가 검사 필요없이 definite case of STSS로 볼 수 있다.
+→학습부 p22 # Case definition for STSS
+2) penicillin이 DOC이고 clindamycin을 추가하여 toxin을 중화
+3) Streptococcal A group : β-hemolysis=complete hemolysis에 해당
+4) 건강한 사람, DM환자 모두 가능 ; 면역저하 환자에게만 발생하는 것이 아님
+5) native valve infective endocarditis=infective endocarditis 의 가장 흔한 원인균은 Viridans streptococci
+정답②
+기저질환으로 간경화를 앓고 있고 전어회를 먹고 증상이 나타났으므로 Vibrio vulnificus 감염을 의심할 수 있습니다. 치료로 ceftriaxone + doxycycline를 사용합니다.
+※ 원인균에 따른 Necrotizing fasciitis 17ま,19Pま,21ま,22ま
+Vibrio vulnificus
+19Pま,
+19ま,20ま
+21ま22ま
+23Pま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (전어회 먹고 걸리는 경우가 많다, 9월 초까지도 나타남)
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 V. vulnificus에 잘 걸리며 예후도 훨씬 안좋다.
+조리기구에 비브리오 묻어 있으면
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+< 감염경로(Portal of entry)는 두 가지>
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리로 가서 necrotizing fasciitis를 발생 : 시간소요
+하지에 압도적으로 많음
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+23검) 바다에 있는 비브리오 균에 노출돼서 감염되는 경우는 정상 면역자들도 감염될 수 있음.
+☞ ①의 경우 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.)
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+항생제는 ceftriaxone + doxycycline(drug of choice), 19ま21ま23Pま
+23王Pま) V. vulnificus의 치료 항생제는 무조건 출제!
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+<22 기출>
+<2021 기출>
+58
+55세 남성이 아래와 같은 사진 소견으로 병원에 왔다. 이 남성은 chronic alcohol drinker이고 몇 일전 농어회를 먹었다고 한다. 이 병의 병원체로 적절한 것은?
+① Aeromonas hydrophilia
+② Streptococcus pyogenes
+③ Pasturella multocida
+④ Vibrio vulnificus
+⑤ Staphylococcus aureus
+답: ④
+62
+간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?
+① vancomycin + ertapenem
+② imipenem + gentamycin
+③ piperacillin/tazobactam
+④ ceftriaxone + doxycycline
+⑤ penicillin G + clindamycin
+답 : ④
+20, 19, 18, 17 동일 문제 출제
+17
+간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열 복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?
+① vancomycin + ertapenem
+② imipenem+gentamycin
+③ piperacillin/tazobactam
+④ ceftriaxone+doxycycline
+⑤ penicillin+clindamycin
+답 : ④
+기저질환으로 간경화를 앓고 있고 전어회를 먹고 증상이 나타났으므로 Vibrio vulnificus 감염을 의심할 수 있습니다. 치료로 ceftriaxone + doxycycline를 사용합니다.
+※ 원인균에 따른 Necrotizing fasciitis 17ま,19Pま,21ま,22ま
+Vibrio vulnificus
+19Pま,
+19ま,20ま
+21ま22ま
+23Pま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (전어회 먹고 걸리는 경우가 많다, 9월 초까지도 나타남)
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 V. vulnificus에 잘 걸리며 예후도 훨씬 안좋다.
+조리기구에 비브리오 묻어 있으면
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+< 감염경로(Portal of entry)는 두 가지>
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리로 가서 necrotizing fasciitis를 발생 : 시간소요
+하지에 압도적으로 많음
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+23검) 바다에 있는 비브리오 균에 노출돼서 감염되는 경우는 정상 면역자들도 감염될 수 있음.
+☞ ①의 경우 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.)
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+항생제는 ceftriaxone + doxycycline(drug of choice), 19ま21ま23Pま
+23王Pま) V. vulnificus의 치료 항생제는 무조건 출제!
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+<22 기출>
+<2021 기출>
+치료는 cefazolin, amoxicillin-clavulanate, nafcillin+penicillin으로 합니다.
+Ⅱ. Erysipelas[단독,얕은연조직염] 18ま & Ⅲ. Cellulitis[봉와직염] 17ま21ま
+22ま 22ま
+<Erysipelas> - superficial dermis에만 생김
+23Pま(사진 강조)
+해리슨 내과학 교과서에 나오는 할머니 사진.
+불이 난 듯한 얼굴, 누르면 아픔, margin이 뚜렷.
+환자가 매우 드물다.
+애매하지만 margin이 뚜렷하기 때문에
+Cellulitis보다는 Erysipelas에 좀 더 가깝다.
+<Cellulitis>
+-dermis + subcutaneus tissue까지침범
+<Case 1>
+-Age/Sex : 55/M
+-C/C : painful swelling
+on Lt. anterior tibia area
+-Underlying d's : No
+Q) 진단은? Cellulitis
+대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
+normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
+⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
+※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분! 21ま22ま23Pま
+cf) cellulitis에서 bactermia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
+또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+- cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
+cefazolin이나 Amoxicillin-clavulanate 또는 Nafcillin 사용 21ま22ま
+(21년, 시험은 cefazoline 고르라고 하셨습니다)
+cellulitis는 tissue를 떼어 culture 하기에는 너무 invasive 해서 원인균 동정이 힘들고,
+blood culture를 했을 때 bacteremia가 동반이 된 경우도 있지만 아닌 경우도 많으므로
+원인균을 추측해서 경험적 항생제 사용, 대부분은 5일정도 쓰면 좋아짐.
+호전되지 않으면 원인균이 다른 특별한 것이 있는지, 침범한 층이 더 깊은지,
+complication 있는지 고려
+ex) Breast cancer로 LN절제한 환자는 Lymphatic drainage⇓ → 팔에 edema
+→ Subcutaneous tissue 부풀어 균 침범 → cellulitis 쉽게 생김
+15. 52세 남자가 2일 전부터 왼쪽 다리가 아파서 병원에 왔다. 체온은 섭씨 38.5도였고 다리 병터와 샅굴(inguinal) 림프절에 압통이 있었다. 넓적다리 사진이다. 치료는?
+(실제 시험과 가장 유사한 사진)
+① centirizine
+② nafcillin
+③ acyclovir
+④ doxycycline
+⑤ ciplofloxacin
+해설 : S. aureus 감염에 의한 cellulitis입니다. Cellulitis 치료법→ Nafcillin
+답: ①
+답:②
+Ⅱ 기출문제
+<2022> 2022년도에는 김다영교수님께서 출제하셨습니다.
+53
+55세 남자가 3일 전부터 얼굴이 붓고 아파서 병원에 왔다. 증상이 나타나기 수 시간 전부터 전신 불쾌감이 있었고 오한과 근육통을 느꼈다고 했다. 혈압 110/80mmHg, 맥박 96회/분, 체온 38.7도 였다. 병터는 사진과 같았고, 열감과 압통이 있었다. 진단은?
+① 혈관종
+② 결절홍반
+③ 급성코곁굴염
+④ 얕은 연조직염
+⑤ 혈관신경부종
+답:④
+얼굴이 경계가 지어지며 elevation되어있는 형태, 진단 : erysipelas (얕은연조직염)
+2022 감염학 21번 학습부
+Ⅱ. Erysipelas[단독,얕은연조직염] 18ま & Ⅲ. Cellulitis[봉와직염] 17ま
+<Erysipelas> - superficial dermis에만 생김
+해리슨 내과학 교과서에 나오는 할머니 사진.
+불이 난 듯한 얼굴, 누르면 아픔, margin이 뚜렷, Elevation 된 양상.
+애매하지만 <Erysipelas에 좀 더 가까움>
+답:④
+<Cellulitis>
+-dermis + subcutaneus tissue까지침범
+<Case 1>
+-Age/Sex : 55/M
+-C/C : painful swelling
+on Lt. anterior tibia area
+-Underlying d's : No
+Q) 진단은? Cellulitis
+대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
+normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
+⇦ margin이 불명확하고 솟아있지 않은 것을 볼 수 있음
+백혈구 상승, CRP의 상승 – cellulitis 의심, 항생제 치료가 가장 먼저.
+진단 : cellulitis
+2022 감염학 21번 학습부
+※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분!
+22Pま 단독과 봉와직염의 차이 : 경계/elevation의 유무
+임상특징에 의한 cellulitis 원인
+Lymphatic stasis : streptococcus A, G, C
+(lymphedema, saphenous vein graftsite infection)
+Primary focus(boil, wound)와 연관 : staphylococcus (무좀 등이 있으면 균열을 타고 staphylococcus가 다리로 올라가서 cellulitis가 생김, 무좀 장소를 swab해서 배양을 통한 균 확인, 무좀 치료도 같이 하는게 좋다.)
+Dog bite : capnocytophaga
+Cat bite : pasteurella multocida
+Seawater exposure : vibrio vulnificus
+Freshwater exposure : aeromonas hydrophila
+진단: cellulitis
+치료: cefazolin(처음에 고려할 약), penicllin 계열 - nafcillin
+54번 관련이론 참고
+강의안 case에서 출제하셨습니다. 우선 사진 소견상 necrotizing fascitis로 보입니다. 환자는 chronic alcohol drinker이며 농어회를 먹은 history가 있으므로 Vibrio vulnificus로 인한 necrotizing fascitis입니다.
+< Case 3 >
+-Age/Sex : 55/M
+-C/C : bullous erythematous swelling on Lt. tibial area
+-Underlying d's : chronic alcohol drinker
+-여름, 내원 3일전 농어회 먹음
+18pまQ) 진단? necrotizing fasciitis
+항생제? ceftriaxone + doxycycline
+underlying d's가 chronic alcohol drinker이고
+농어회를 먹은 history로
+V.vulnificus ( 바다에만 존재 )
+liver dz.와 술을 먹는 사람은 회 섭취 줄여야함
+21년 B형감염 보균자도 걸리기 쉽다.
+>> 즉, 간이 좋지 않은 사람이 걸리기 쉬움, 숙주 인자에 따른 일종의 기회감염
+Ⅳ. Necrotizing fasciitis [괴사성 근막염] : cellulitis와 감별 중요!
+Necrotizing fascitis원인
+Polymicrobial (aerobe + anaerobe, blood supply 잘 안되는 경우) - type 1
+Streptococcus pyogenes – type 2
+Vibrio vulnificus
+Aeromonas hydrophila
+Pseudomonas
+- 20Pま초기에 생체징후를 안정적으로 유지해야하며 적적할 항생제를 즉시 사용하고, 적절하게 수술적 처치를 하는 것이 중요! (cellulitis는 수술적 처치 없이 항생제만으로도 좋아질 수 있음)
+- necrotizing fasciitis를 포함해 fascia 아래 감염 질환은 항생제 치료와 함께
+- fasciotomy, debridement, irrigation 해야 함.
+- fascia 침범하므로 매우 빨리 파급, 그래서 생명이 위태로울 수 있음
+cf) cellulitis는 항생제 주면서 기다리면 좋아지는 질환
+- 다리같은 곳에 swelling이 있는데 vital도 안 좋으면(BP떨어지면) necrotizing fasciitis 의심해야!
+- 검사는 어디까지 침범했는지 보기 위해 보통 MRI로 함,
+necrotizing fasciitis 임상소견
+(오른쪽 x-ray사진에서 보이는 검정 부분이 gas)
+ 보이는 병변에 비해 통증이나 전신 발열이 심한 경우
+- BP 저하 시 의심
+ 검붉은색의 피부병변, 괴사조직 보임
+ 출혈 동반한 수포 (hemorrhagic bullae) 보임
+ nerve 손상 시 감각, 통증 없음 (cellulitis는 누르면 통증 있음)
+ gas가 동반 된 경우 의심 : crepitus(abnormal sound) gas로 인해 비정상적인 소리가 들릴 수 있음
+x-ray상 검정색으로 찬 가스 확인됨
+※ 원인균에 따른 Necrotizing fasciitis 21ま19Pま,17ま
+→ V. vulnificus가 Liver disease 와 Alcoholic 환자에게서 더 잘 발병. 혈중 철 농도가 높아서 그런 것으로 보임.
+A. hydrophila는 담수노출력으로 인해 정상에서도 발병가능.
+Polymicrobial
+√ Staphylococcus, Streptococcus 등 여러 가지 균주가 함께 원인
+√ underlying d's : 결국 혈액순환에 문제가 있는 경우임
+√ 치료 : 여러 균주 중 anaerobe도 커버하기 위해 broad-spectrum 항생제 사용
+eg) ampicillin/ sulbactam, amoxicillin, clavulanic acid
+Streptococcus
+(M/C)
+21 출제예고
+√ 대부분 S.pyogenes임 (M/C) & S. agalactiae, S. disagalactiae, S. aginosus 도 감염을 일으킬 수 있다.
+Streptococcal toxic shock SD 일으킴 (BP떨어짐, MOF)
+√ underlying d's : DM환자뿐만 아니라 건강한 사람도 가능
+√ 치료 : penicillin은 S.pyogenes 때문에 사용. 원래 혐기성균에 쓰이는 clindamycin이지만, 여기서는 toxin을 중화시켜 shock예방 위해 사용
+여기에 IV로 Ig(immunoglobulin)을 추가 하는 것도 추가로 말씀하셨습니다.
+-> penicillin + clindamycin + IV로 Ig 21ま
+Vibrio vulnificus
+19Pま,19ま,20ま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (보성에 전어회에 많다, 9월 초까지도 나타남)
+√ 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.), 남서해안 발생
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 비브리오 걸림.
+조리기구에 비브리오 묻어 있으면
+< 감염경로(Portal of entry)는 두 가지>
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리 증상 : 시간소요
+하지에 압도적으로 많음
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+19ま 항생제는 ceftriaxone + doxycycline(drug of choice), 21Pま
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+Aeromonas
+hydrophila
+√ 증상은 V.vulnificus와 비슷, shock을 동반하기도 함.
+차이는 해수가 아닌 민물!이라는 것, 온도에 상관없음.(여름에만 생기는 것 아님)
+√ underlying d's가 없을 수도 있음,
+면역이 떨어진 환자 잘 걸리겠지만 정상면역인 사람도 가능
+√ 30세 남성이 논에 빠지고 오랜 시간이 흐른뒤 구조된 사례
+→ 바닷물이 아닌 민물
+√ 냇가에 들어가 뜰채로 낚시하고 감염된 사례
+√ 꽃게 손질을 하는 남성이 손질시 꽃게에 찔려 손의 상처부위를 타고 감염된 사례
+√ 치료 : ceftriaxone, ciprofloxacin 투여 가능
+<2021 기출>
+20, 19, 18, 17 동일 문제 출제
+<2021> 기출문제
+62
+간경화를 앓고 있던 70세 남자 환자가 전어회를 먹은 후 발열복통, 3일만에 hemorrhagic bullae 발생하여 내원하였다. 경험적 항생제로 올바른 것은?
+① vancomycin + ertapenem
+② imipenem + gentamycin
+③ piperacillin/tazobactam
+④ ceftriaxone + doxycycline
+⑤ penicillin G + clindamycin
+답 : ④
+윤나라 교수님께서 매년 출제하시는 왕마문제입니다! 환자는 전어회를 먹은 후, 발열, 복통, hemorrhagic bullae가 발생하였으므로 V. vulnifivus에 의한 necrotizing fascilitis를 의심할 수 있습니다. 치료를 위한 항생제는 ceftriaxone + doxycycline입니다.
+Ⅳ. Necrotizing fasciitis [궤사성 근막염] : cellulitis와 감별 중요!
+- 20Pま초기에 생체징후를 안정적으로 유지해야하며 적적할 항생제를 즉시 사용하고, 적절하게 수술적 처치를 하는 것이 중요! (cellulitis는 수술적 처치 없이 항생제만으로도 좋아질 수 있음)
+- necrotizing fasciitis를 포함해 fascia 아래 감염 질환은 항생제 치료와 함께
+- fasciotomy, debridement, irrigation 해야 함.
+- fascia 침범하므로 매우 빨리 파급, 그래서 생명이 위태로울 수 있음
+cf) cellulitis는 항생제 주면서 기다리면 좋아지는 질환
+- 다리같은 곳에 swelling이 있는데 vital도 안 좋으면(BP떨어지면) necrotizing fasciitis 의심해야!
+- 검사는 어디까지 침범했는지 보기 위해 보통 MRI로 함,
+necrotizing fasciitis 임상소견
+(오른쪽 x-ray사진에서 보이는 검정 부분이 gas)
+ 보이는 병변에 비해 통증이나 전신 발열이 심한 경우
+- BP 저하 시 의심
+ 검붉은색의 피부병변, 괴사조직 보임
+ 출혈 동반한 수포 (hemorrhagic bullae) 보임
+ nerve 손상 시 감각, 통증 없음 (cellulitis는 누르면 통증 있음)
+ gas가 동반 된 경우 의심 : crepitus(abnormal sound) gas로 인해 비정상적인 소리가 들릴 수 있음
+x-ray상 검정색으로 찬 가스 확인됨
+※ 원인균에 따른 Necrotizing fasciitis 21ま19Pま,17ま
+→ V. vulnificus보다는 낮은 치사율 이지만 Necrotizing fasciitis이라는 이유만으로 위험한 질환을 유발할 수 있음
+Polymicrobial
+√ Staphylococcus, Streptococcus 등 여러 가지 균주가 함께 원인
+√ underlying d's : 결국 혈액순환에 문제가 있는 경우임
+√ 치료 : 여러 균주 중 anaerobe도 커버하기 위해 broad-spectrum 항생제 사용
+eg) ampicillin/ sulbactam, amoxicillin, clavulanic acid
+Streptococcus
+(M/C)
+21 출제예고
+√ 대부분 S.pyogenes임 (M/C) & S. agalactiae, S. disagalactiae, S. aginosus 도 감염을 일으킬 수 있다.
+Streptococcal toxic shock SD 일으킴 (BP떨어짐, MOF)
+√ underlying d's : DM환자뿐만 아니라 건강한 사람도 가능
+√ 치료 : penicillin은 S.pyogenes 때문에 사용. 원래 혐기성균에 쓰이는 clindamycin이지만, 여기서는 toxin을 중화시켜 shock예방 위해 사용
+여기에 IV로 Ig(immunoglobulin)을 추가 하는 것도 추가로 말씀하셨습니다.
+-> penicillin + clindamycin + IV로 Ig 21ま
+Vibrio vulnificus
+19Pま,19ま,20ま
+21 출제예고
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+염분 농도 3%이상, 너무 높거나 너무 낮으면 안 됨 (주로 남, 서해)
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (보성에 전어회에 많다, 9월 초까지도 나타남)
+√ 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.), 남서해안 발생
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 비브리오 걸림.
+조리기구에 비브리오 묻어 있으면
+< 감염경로(Portal of entry)는 두 가지> (21년 다시 수업하셨습니다)
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수 : 더 심한 증상
+→ bacteremia → 균이 팔, 다리 증상 : 시간소요
+하지에 압도적으로 많음
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+19ま 항생제는 ceftriaxone + doxycycline(drug of choice), 21Pま
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+Aeromonas
+hydrophila
+√ 증상은 V.vulnificus와 비슷, shock을 동반하기도 함.
+차이는 해수가 아닌 민물!이라는 것, 온도에 상관없음.(여름에만 생기는 것 아님)
+√ underlying d's가 없을 수도 있음,
+면역이 떨어진 환자 잘 걸리겠지만 정상면역인 사람도 가능
+√ 30세 남성이 논에 빠지고 오랜 시간이 흐른뒤 구조된 사례
+→ 바닷물이 아닌 민물
+√ 냇가에 들어가 뜰채로 낚시하고 감염된 사례
+√ 꽃게 손질을 하는 남성이 손질시 꽃게에 찔려 손의 상처부위를 타고 감염된 사례
+√ 치료 : ceftriaxone, ciprofloxacin 투여 가능
+<20, 19, 18, 17년도 기출 동일하여 수록하지 않았습니다.>
+Ⅱ. Erysipelas[단독,얕은연조직염] 18ま & Ⅲ. Cellulitis[봉와직염] 17ま
+21ま
+<Erysipelas> - superficial dermis에만 생김
+해리슨 내과학 교과서에 나오는 할머니 사진.
+불이 난 듯한 얼굴, 누르면 아픔, margin이 뚜렷.
+환자가 매우 드물다.
+애매하지만 <Erysipelas에 좀 더 가까움>
+※ Erysipelas[단독] & Cellulitis[봉와직염] 비교표 구분!
+<Cellulitis>
+-dermis + subcutaneus tissue까지침범
+<Case 1>
+-Age/Sex : 55/M
+-C/C : painful swelling
+on Lt. anterior tibia area
+-Underlying d's : No
+Q) 진단은? Cellulitis
+대부분 다리에 많이 생김, 특별한 trauma 없으면, 흔하게는 발가락에 무좀이 있는 경우 많이 생기게 됨.
+심한 무좀 시 발가락 사이에 skin barrier가 깨지고, 피부에 살고 있는 S.aureus, Streptococcus 침입,감염.
+normal flora가 pathogen으로 감염을 일으키는 경우, 다리에 edema 생기면 균주가 침입 가능
+⇦ 앞에서 본 Erysipelas 보다 redness있지만, margin이 불명확한 것을 볼 수 있음
+21ま
+cf) cellulitis에서 bactermia는 동반하지 않기 때문에 원인균 동정하기 힘듦.
+또 abscess 없어서 culture하기 힘들어서 경험적 항생제를 쓴다. -> cefazolin, nafcillin 등
+- erysipelas : S.pyogenes에 잘 듣는 penicillin으로 충분(내성균이 아직 없음)
+- cellulitis : 정상 skin의 barrier가 깨져서 or trauma 등으로 정상 상재균 침입하여 생김. 흔한예) 무좀.
+원인균 모르면 Streptococcus와 S.aureus에 모두 효과적인
+cefazolin이나 Amoxicillin-clavulanate 사용(21년, 시험은 cefazoline 고르라고 하셨습니다)
+cellulitis는 tissue를 떼어 culture 하기에는 너무 invasive 해서 원인균 동정이 힘들고,
+blood culture를 했을 때 bacteremia가 동반이 된 경우도 있지만 아닌 경우도 많으므로
+원인균을 추측해서 경험적 항생제 사용, 대부분은 5일정도 쓰면 좋아짐.
+호전되지 않으면 원인균이 다른 특별한 것이 있는지, 침범한 층이 더 깊은지,
+complication 있는지 고려
+ex) Breast cancer로 LN절제한 환자는 Lymphatic drainage⇓ → 팔에 edema
+→ Subcutaneous tissue 부풀어 균 침범 → cellulitis 쉽게 생김
+<19년도 추가 국시 문제>
+63세 여자
+2일전 시작한 발열과 우측 하지 발적, 통증으로 방문
+120/80 mmHg – 82회/분 – 18회/분 – 37.3도
+2년 전 cervicel ca. 로 자궁적출술과 림프절절제술의 과거력
+→ BP 정상
+진단: cellulitis 치료: nafcillin
+s. aureus라는 보장이 없는데 nafcillin이 답이어서
+<18년도 기출>
+15. 52세 남자가 2일 전부터 왼쪽 다리가 아파서 병원에 왔다. 체온은 섭씨 38.5도였고 다리 병터와 샅굴(inguinal) 림프절에 압통이 있었다. 넓적다리 사진이다. 치료는?
+(실제 시험과 가장 유사한 사진)
+① centirizine
+② nafcillin
+③ acyclovir
+④ doxycycline
+⑤ ciplofloxacin
+해설 : S. aureus 감염에 의한 cellulitis입니다. Cellulitis 치료법→ Nafcillin
+<2020> 기출문제
+49
+간경화를 앓고 있는 70세 남자환자가 전어회를 먹은 후 복통, 발열을 호소하다 3일만에 양 하지의 hemorrhagic bullae가 발생하여 내원하였다. 경험적 항생제로 가장 적절한 것은?
+① vancomycin + ertapenem
+② imipenem + gentamicin
+③ piperacillin/taxobactam
+④ ceftriaxone + doxycycline
+⑤ levofloxacin + amikacin
+답 : ④
+윤나라 교수님 왕마 문제로 17, 18, 19년도 기출 문제와 동일합니다.
+전어회를 먹은 후 복통, 발열, 3일만에 hemorragic bullae가 발생하였으므로 V. vulnificus를 의심할 수 있습니다. 치료를 위한 항생제는 ceftriaxone + doxycycline (DOC)입니다.
+#감염학 24번 학습부 윤나라P 항생제 & 피부연조직 감염 7p
+※ 원인균에 따른 Necrotizing fasciitis 19Pま,17ま
+→ V. vulnificus보다는 낮은 치사율이지만 Necrotizing fasciitis이라는 이유만으로 위험한 질환을 유발할 수 있음
+Vibrio vulnificus
+19Pま,19ま
+√ 바닷물의 접촉이나 생선과 같은 해산물을 섭취했을 때 발생
+√ Case에서 간질환, alcoholic환자 / 농어회, 광어회 / 전어/ 바닷가 / 여름. 비브리오 패혈증.
+√ 비브리오는 해수온도 18도 이상일 때 잘 번식,
+염분 농도 너무 높거나 너무 낮으면 안 됨.
+√ 강&바다 만나는 지역에 많음, 전라도 쪽에 환자 많은데 온도도 따뜻하고 염분도 적당하기 때문 (보성에 전어회에 많다, 9월 초까지도 나타남)
+√ 치사율은 50% 이상(acidosis에 의해 사망. 34명 중에 16명이 죽고 18명이 살았다. pH가 7.335 미만이면 죽는다.라고 교수님께서 말씀하셨습니다.), 남서해안 발생
+※기저질환[underlying disease]으로 Cirrhosis, hemochromatosis[혈색소침착증], hematopoietic disorder, hemolytic anemia(iron overload state) 면역억제제투여환자, CRF[chronic renal failure,만성신부전], alcoholism가 있습니다. ☞ 문제에서 제시됨
+→ 비브리오 확인 위해 underlying d's인 chronic alcohol d's, liver cirrhosis 등 간질환을 확인.
+→ 비브리오가 철을 좋아해서 몸에 철이 축적된 질환가진 사람들에
+걸린다는 보고도 있음.
+→ 면역 저하된 사람이 잘 걸린다는 보고 있음. 간질환 있는 사람이 잘 걸림. 회를 함께 먹어도 건강한 사람은 정상 방어기전으로 괜찮지만, 간이 안 좋은 사람은 방어기전 약화로 비브리오 걸림.
+조리기구에 비브리오 묻어 있으면
+< 감염경로(Portal of entry)는 두 가지>
+① 오염된 해산물, 회, 어패류 섭취, GI tract 흡수
+→ bacteremia → 균이 팔, 다리 증상 : 시간소요
+하지에 압도적으로 많음
+② 원래 있던 다리 상처(soft tissue)가
+→ 오염된 해수에 노출 → 감염 : bacteremia가 없기도 함.
+☞ 정상면역人은 ①의 경우 rare. 예후는 ②가 좋다
+☞ ①은 primary sepsis, ②는 primary wound infection라고 합니다.
+19Pま, 국시王ま치료 : 수술과 항생제 치료
+19ま 항생제는 ceftriaxone + doxycycline(drug of choice),
+(이 외에 ciprofloxacin등 을 사용 할 수 있지만 시험문제로 나온다면 답은
+ceftriaxone + doxycycline라고 하셨습니다.)
+또는 3세대 cephalosporin + quinolone(ciprofloxacin) 씀
+동물이나 사람에게 물리면 동물이나 사람의 입에 있는 균이 물린 자국을 통해 피부로 들어가 감염을 일으킬 수 있기 때문에 항생제를 사용해야 합니다. 주로 Ampicillin/sulbactam을 IV로 주거나, Amoxicillin/clavulanate를 경구투여합니다. 광주 지역이니 광견병 백신은 필요하지 않고, 고등학생 이후로 예방접종을 하지 않았으므로 파상풍 백신을 주면 됩니다.
+#감염학 24번 학습부 윤나라P 항생제 & 피부연조직 감염 9p
+Ⅵ. Infections following animal bite & human bite 19pま18pま17ま19ま
+→ 피부연조직 감염에서는 피부에 상재하는 균주들이 문제가 되는데 동물이나 사람에게 물리면 동물이나 사람의 입에 있는 균이 물린 자국을 통해서 피부로 들어가 감염을 일으킬 수 있음.
+그래서 구강내 상재균까지 cover를 해야 함
+→ 개나 고양이에서 가장 중요한 균이 P. multocida이므로 이 균에 대한 cover가 꼭 필요하고,
+이와 함께 S. aureus, Bacteriodes, Fusobacterium에 대한 cover도 필요함. 19pま
+추가적으로 tetanus vaccine과 그 지역이 광견병 위험 지역이라면 rabies vaccine이 꼭 필요함.
+(광주, 전남 지역은 안해도 되고 일부 강원, 경기지역은 해야한다.)
+→ 사람에게 물리게 되면 Peptostreptocuccus, Fusobacterium, Streptococci, S. aureus와 같은 피부 상재균을 다 cover할 수 있는 항생제가 필요함
+ampicilllin/ sulbactam 또는 amoxicillin/ clavulanate를 환자의 피부 상태에 따라 IV나 PO로

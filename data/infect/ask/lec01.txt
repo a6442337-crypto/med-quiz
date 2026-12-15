@@ -1,0 +1,2639 @@
+감염학 서론 (2026/05/12)
+<수정사항>
+단순 오타: 4p, 7p, 10p, 14p, 15p, 16p, 18p, 25p, 30p, 31p
+가독성 수정: 3p, 7p, 27p
+pf) 추가: 4p 인플루엔자 내용 추가/ 8p 사스 코로나 바이러스 내용 추가/ 9p 국내 확진 사례 추가/ 10p 권역감염병 전문병원 내용 추가/ 15p colonization 내용 추가/ 26p 노로 바이러스 내용 추가/ 29p 백신 내용 추가
+기출문제 49번 추가
+<목차>
+I. 감염학 서론
+1. 인류역사에서의 감염병
+2. 감염
+1) 감염학이란
+2) 감염이란
+3) 감염의 종류
+4) 미생물과의 접촉
+5) Normal(Indigenous) flora
+6) 감염병 성립의 3인자
+7) 감염병 진단의 3요소
+8) 감염내과 의사가 하는 일
+II. 세균성 설사
+1. 감염성 설사
+2. 노로바이러스 감염
+3. 장티푸스
+4. 설사유발대장균
+5. 국시예제
+III. 기출문제
+Ⅰ. 감염학 서론
+1. 인류역사에서의 감염병: 유전질환과는 달리 사회적으로 영향미침
+1) 흑사병(Yersinia Pestis)
+- 14c 유럽, 전염력과 치사율이 높아 유럽 인구의 ⅓사망
+⇒ 흑사병이 중세시대에서 르네상스 시대로의 전환점
+2) 천연두(Smallpox, ‘마마’媽媽, Variola Virus)
+- 백신의 보급으로 박멸된 첫번째 전염병 (에드워드 제너의 종두법, 우리나라에는 지석영)
+- 지금은 지구에 현존하지 않으므로 더 이상 백신을 맞지 않는다.
+- 백신의 필요가 없어져 현인류는 천연두에 대한 항체가 없기 때문에 이를 이용해 바이오테러를 준비하는 사람들이 있어 이를 경계하기 위한 연구 목적으로 백신 기술을 확보해 놓았다.
+pf) 우리나라 또한 백신을 만들어 놓음
+(정복됐지만 우리가 천연두에 관심을 가져야 하는 이유)
+3) 신종플루
+- 1918 influenza A, H1N1 (스페인독감) - 젊은 사람도 많이(수천명) 사망했던 lethal virus
+- Influenza가 새로운 대변이(antigenic shift)를 일으킬 때는 젊은 사람이건 건강한 사람이건 위험해질 수 있음.
+- 2009 influenza A, 멕시코에서 강한 돌연변이를 가진 virus가 만들어짐; 신종플루
+- 2009년에 1918년 스페인 독감을 떠올리며 걱정을 많이 했지만, 그 사이에 의료기술이 많이 발전하면서 스페인 독감만큼의 사망률은 아니었다. 그치만 예년의 인플루엔자 사망률보다는 높았다.
+- 고령이나 면역 저하 환자들은 인플루엔자 때문에 심한 폐렴이 생겨 사망하는 예가 꽤 있다.
+고령, 어린아이들, 기저질환이 있는 사람들에게는 매 겨울마다 위험한 질환임.
+- ① 원래 병독성이 1918년의 그것에 비해 약했거나
+② 역학 조사를 통한 충분한 선제 조치를 통해서 극복
+cf) 하지만 influenza는 여전히 가장 사망자를 많이 내는 질환
+→ 사람들이 감염내과의 존재에 대해서 알게 되는 계기가 됨.
+pf) 이전에는 고령 or 면역 저하 환자들이 인플루엔자에 의해 사망하는 일들이 많았지만, 2009년 새로운 변이가 생겨 건강한 젊은 사람들 또한 사망에 이르는 경우가 생김
+5) 에볼라 : 2014년 에볼라 outbreak.
+- 아프리카 지역에만 유행. 이런 감염병들은 환경에 영향을 많이 받음.
+26pf) 아직 우리나라 국민중에는 걸린 사람 없지만, 아프리카 많이들 가기 때문에 언제든 걸려올 수 있다.
+호흡기를 통해서 전파되지 않고, 접촉을 통해서 전파된다. 치사율이 매우 높다.
+- 인플루엔자나 코로나 바이러스처럼 기후나 환경에 상관없이 유행할 수 있는 것이 있고, 에볼라처럼 아프리카 지역에서만 유행할 수도 있는데 여행자들이 있으니 유입될 수 있으나 다행히 아직까지는 문제없음.
+6) MERS : 2015년 중동호흡기증후군(Middle East Respiratory syndrome), 2012년에 처음 발견.
+- 2015년 : 감염자 186명, 사망자 38명, 치사율 20.4%, 격리 16,693명
+말 그대로 중동에서만 유행하던 병이었지만, 한 명 유입된 이후로 계속 퍼짐.
+26pf) 중동을 다녀온 어느 사업가가 원인 미상 폐렴이 있었는데, 진단이 늦어지는 바람에 머물렀던 병원마다 전파가 되어서 총 186명이 감염되었다.
+pf) 중동에서는 치사율이 40-50%까지 이른다
+우리나라 의료 기술이 중동보다 발전하여 비교적 잘 막았지만, 문제점들이 발견됨.
+26pf) 전국적으로 감염내과 교수님들끼리 환자 상태를 같이 보면서 의견 공유했었는데, 기저 질환 없는 건강한 사람 폐가 갑자기 하얘지고 환자 컨디션이 급속도로 안좋아지는 걸 보면서 되게 심각했다. 그 당시에는 감염질환에 대해 우리나라가 준비가 덜 되어 있어서 음압 격리 시설이 있는 병원 자체가 많지 않았다.
+아직까지도 우리나라가 메르스 2등이다. 사우디아라비아가 1등.
+26pf) 메르스 이후로 감염 질환에 대한 관심이 조금 높아졌고, 감염내과에 대해 사람들이 관심을 갖기 시작했다.
+ex) 정부 차원의 대응 미흡, 의료시설 셋업, 의료인-행정 의사소통 문제 등
+우리나라의 감염병 대처를 바꾼 감염병
+우리나라에서 특수하게 병원 내에서 많이 전염됨. 병원 내 감염에 대한 경각심을 일깨워줌.
+2018년에 환자 한 명 발생하였지만 한 명으로 끝남.
+7) 지카바이러스 : 2016년에 브라질에서 소두증을 가진 아기가 태어나면서 발견,
+26pf) 까놓고 보니까 생각보다 심하지는 않았다.
+그치만 전세계적으로 새로운 바이러스들이 이렇게 유행하는 것 자체가 문제다.
+- 우리나라에 꽤 있음.17ま 사람 대 사람으로 전파가 안 되고, 모기에 물려서 전파됨.
+우리나라는 지카바이러스를 매개하는 모기가 많이 없어서 국내에서 생길 가능성 낮음.
+열대성 기후의 나라에서 흔하게 생김.
+걸려도 증상이 심하지는 않지만 임산부가 감염될 경우 태아의 hydrocephalus가 무섭다.
+8) 조류인플루엔자 인체감염 : 제일 걱정된다고 말씀하셨음
+- 조류사이에서만 감염되는 조류 인플루엔자가 변이를 일으켜서 사람에게 전파 가능하게 되는 경우
+- 우리나라에는 아직 없지만 중국과 베트남에는 사례가 있고 많은 사망자 발생.
+- 언젠가는 발생할 수 있으므로 예의주시 중
+하지만 방역을 잘해서 그런지 조류인플루엔자 자체가 감소하는 추세를 보임.
+9) COVID 19 (신종 코로나바이러스)
+(1) COVID-19?
+- 2020년 2월 11일 WHO ‘Corona Virus Disease 2019’로 명명; COVID-19
+26pf) 2020년에 명명했지만, 시작을 19년도 말로 보기 때문에 COVID-19라고 부름
+- KCDC, 코로나바이러스 감염증-19; 코로나 19
+- Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+26pf) 바이러스가 SARS-CoV와 비슷한데 조금 다른 형태라 SARS-CoV-2라고 이름을 붙였다.
+(2) CORONA virus
+- “Corona” 어원: 위에서 본 왕관의 모양
+26pf) 원래 코로나바이러스는 일반적인 감기를 일으키는 바이러스인데, 그 중 심한 감염을 일으키는 것이 사스, 메르스, 코로나19
+- 여러 동물에서 질병을 일으킴
+-> 조류, 고양이, 개, 돼지, 쥐, 말, 고래, 사람 등
+- 주로 가을부터 겨울까지 유행
+- α-coronavirus: HCoV-229E, NL63
+- β-coronavirus: OC43, HKU1,
+- SARS-CoV, MERS-CoV, SARS-CoV-2
+26pf) 이렇게 감염을 일으키는 아형들이 존재한다
+pf) SARS-CoV-2는 전염력이 세고 치사율이 높은 특징을 지님
+(3) First case report of COVID-19 in the world
+- 2019년 12월 27일, 중국 우한 병원에 입원한 급격히 악화되는 심한 폐렴 환자 3명
+급속도로 악화되지만 아무것도 검출되지 않는 환자 발생.
+(4) Time Line
+- 19/12/12: 원인 불명의 첫 폐렴 환자확인
+- 19/12/31: 27명의 바이러스 폐렴 공식 확인(WHO)
+- 20/01/07: 원인 바이러스(new type beta-corona virus) 규명
+26pf) 교수님 어린시절 HIV가 유행했는데 환자들이 이상한 폐렴에 걸렸다. 공통점이 있었는데 동성애자들이였고 이유를 파헤쳐보니 HIV에 감염되어 AIDS라는 면역결핍상태에서 PCP(pneumocystis pneumonia)에 감염된 것임을 밝혀냈던 것처럼 우한에서도 1월 7일에 원인 바이러스가 새로운 모양의 코로나 바이러스임을 밝혀냈다.
+- 20/01/10 바이러스 핵산 염기 서열 분석완료
+(5) 국내 확진 사례
+- 당시 1월 22일 설연휴 우한에서 입국한 사람 검역-> 발열체크로 발견->인천의료원 격리, 국내 첫 확진.
+- 광주 첫 확진은 태국 여행자. 당시 사회적 낙인이 너무 강해서 퇴원 후 정신과적 치료
+26pf) 광주 첫 확진환자의 가족이 조선대병원의 국가지정입원치료병상에 입원을 했었다. 환자가 젊어 증상은 경미했는데, CT를 찍어보니 폐렴이 특이하게 바깥부터 생겼다.
+pf) 광주에서의 첫 환자는 중국이 아닌, 태국을 다녀온 사람이었음. 당시 질병청에서는 중국이 아니면 검사를 하지 않았는데, 이 환자는 과거 메르스 경험이 있어 검사를 진행했고 확진 결과가 나옴
+- 대구 신천지 사태
+26pf) 겉으로 보기에는 멀쩡한데 산소포화도가 82%밖에 안되는 환자가 왔다. 원래 그 정도면 환자가 호흡곤란을 호소해야하는데 환자 본인도 호흡이 힘들다는 걸 인지하지 못한다. 그게 코로나의 특징이다.
+pf) 대구 신천지 사태로 대구 경북 지역에 엄청 많은 환자가 생김. 환자들이 포화상태가 돼서 더 이상 받지를 못하자 광주 쪽으로 환자들이 넘어오게됨
+(6) 조선대병원 국가지정 음압격리병상
+환자에서 나오는 바이러스가 나가지 않도록 음압격리.
+면역이 떨어진 환자의 경우 바이러스가 들어오면 X -> 양압격리.
+- 조선대병원 국가지정 음압격리병상: 5병상(추가로 5개 더 만드는중) → 2021년 현재 10개
+- 음압치료병상 전용출입구&전용 승강기를 통한 환자 이동
+, 병실 내 인터폰&cctv로 환자와 소통 & 관리중
+- 과거 코로나 시기 대구 경북 환자 치료
+(7) 권역감염병 전문병원 조선대 병원에서 우리나라 최초로 완공예정
+- 메르스 이후로 새로운 감염 질환을 대비하기 위해 필요성을 느끼고 설립
+- 2027년 초 완공 예정
+경기권은 분당서울대, 충청권은 순천향대, 경북권은 경북대, 경남권은 부산대, 그리고 국립중앙의료원
+- 위기 시에만 쓰는 게 아니라 평상시에도 쓸 예정
+- 다른 병원과의 연계 없이도 해당 병원안에서 모든게 해결될 수 있도록 하는 것이 목표
+나라에서 음압격리병상 30개와 중환자 병상 6개를 지원했고 조선대병원이 더 투자해서 총 98베드를 지었다.
+pf) 2017년에 전국적으로 권역감염병 전문병원을 하나 뽑는 공고가 올라왔고, 충남대와 우리 학교가 3차까지 발표를 진행하면서 경쟁하다가 조선대학교 병원이 선정되었음. 조선대학교 병원 김동민 교수님이 발표를 진행하여 우리나라 최초의 권역 감염병 전문병원을 조선대가 진행하게 되었으나, 코로나 사태로 인해 딜레이 되었음. 내년에 완공 예정
+(8) 감염병 전문병원 층별 설계도 26) 그냥 넘어가셨습니다.
+2. 감염[感染]
+- <국어사전> 1)나쁜 버릇이나 풍습, 사상 따위에 영향을 받아 물이 듦 2)미생물이 동물이나 식물의 몸 안에 들어가 증식하는 일
+- <감염학책> ★미생물이 숙주와 접촉한 후 둘 사이에서 상호작용을 일으킨 상태, 불현감염과 증상감염으로 나뉨
+(증상이 나타나거나 안 나타나거나)
+1) 감염학이란
+Chat GPT에게 물어보자!!
+pf) 감염의 양상은 사람들 사이에서 어떤 방식으로 전파를 하는지에 따라 달라질 수 있으며,
+백신으로 예방과 적절한 항생제 투여를 하는 것이 중요하다는 게 핵심
+- 감염이란 microorganism의 침입이나 증식을 일으켜서 문제가 되는 질환
+microorganism에는 세균, 바이러스, 진균, 기생충이 있다.
+- 개개인의 면역상태에 따라 경증에서 중증까지 질환의 정도가 달라질 수 있다.
+- 비말이나 공기 등 전파방식이 다양하다 .
+위생수칙을 잘 지키고 제대로 질환을 진단해 적절한 항미생물체를 쓰는게 중요하다.
+감염질환인지 아닌지 / 감염질환이라면 원인 미생물이 무엇인지 / 숙주의 면역상태는 어떤지 / 이 모든 것을 고려해봤을 때 적절한 치료가 무엇인지 / 어떤 항생제가 좋고 어떤 항바이러스제가 좋은지를 고민하고 적절한 치료를 하는 학문이 감염학이다. 26) 핵심임을 강조
+2) 감염이란
+Inflammation(상위개념) vs Infection(하위개념)
+- Inflammation(염증반응): 몸에 염증반응을 일으키는 원인 & 요소는 여러 가지가 있음
+(ex. OA, RA, burn, toxin, drug, trauma, bacteria 등)
+항생제가 필요하지 않음
+- Infection(감염): Inflammation을 일으키는 원인이 미생물(bacteria, fungus, virus 등)인 것
+: 미생물이 숙주와 접촉한 후에 둘 사이에 상호작용을 일으킨 상태를 말하며,
+불현감염과 증상감염으로 나눈다. - ref. 감염학, 대한감염학회
+항생제 필요
+inflammation은 진통소염제, steroid를 사용하지만, infection의 경우는 항생제, 항바이러스제 등 필요
+ex) 류마티스 관절염은 염증이지만 항생제가 도움이 안 된다. 침투한 microorganism이 없기 때문.
+3) 감염의 종류: 불현감염[불현성감염, inapparent infection] vs 증상감염[현성감염, overt infection]
+- 불현감염: 미생물의 침입과 증식이 있어 감염은 성립되었으나 임상 증상이 없는 경우,
+타인에게 전파 가능.
+; 증상이 없어서 인지 못하고 치료도 안함. 하지만 전파 가능. 드문 경우지만 체크.
+- 증상감염: 미생물에 대한 항체가 생기고 임상 증상이 나타나는 경우.
+4) 미생물과의 접촉: Contamination[오염] vs Colonization[정착] ←개념중요
+- Contamination : 미생물이 인체내외에서 증식하지 못하고 일시적으로 생명을 유지하는 현상
+ex) 손등에 묻은 Pseudomonas는 그냥 두면 죽음.
+ex) 수술방에서 포비돈으로 닦아내는 균주
+- Colonization: 미생물이 인체 내에서 자리를 잡고 살고 있는 현상
+ex) 손등의 S. aureus는 손을 씻어도 살고 있음. -> normal flora
+26pf) normal flora는 하와이의 꽃이라는 의미
+→ 균만 있고, 내 몸에 해로운 영향은 아직 없음. 즉 균이 있다고 무조건 감염은 아니다!
+ex) S. aureus가 subcutaneous invasion해 고름, 통증 등을 유발하기 시작하면 그 때부터는 infection.
+5) Normal(Indigenous) flora 22Pま
+(1) 정의
+- 우리 몸의 각 기관에는 특정한 균이 정상적으로 존재
+- Non-Pathogenic or Less-Pathogenic
+- Host defense 감소 시 spread 하여 infection을 조장
+- 항체(-), Symptom(-), Pathologic change(-)
+- 우리 인체 곳곳에 존재. 대부분 혐기균.
+피부 : S. aureus, Streptococcus, S. epidermidis ...
+복강내, 장내: E. coli, Klebsiella, Enterococcus ...
+(2) Normal Flora (정상균무리)의 기능 23,25Pま 25) 주관식으로 낼 거 없을 때 이거 냅니다
+① 인체에 영양을 공급
+② 병원균의 침입을 억제 (N. Flora 억제되면 다른 세균들이 증식)
+③ 장관의 정상구조 유지에 기여
+④ 각종 질환을 유발 <- Normal Flora에 뭔가 문제가 생겼을 때
+- Superinfection(Candida in antibiotics use)
+pf) ①~③의 장점 때문에 normal flora를 없애버리면 안 된다.
+-> 항생제 오남용을 막아야 하는 이유.
+ex) Candida overgrow, C. difficile toxin 활성화.
+④: 평소에 정상 (colonization) -> 해부학적, 면역학적 문제(barrier 깨짐 등) -> 문제
+ex) 발의 무좀으로 인한 skin break -> infection -> dermis침범 -> cellulitis 봉와직염
+간경변 환자에게 복수가 차면 복강내에 살던 균이 복수로 나가 감염 -> 기회감염균이 된다
+pf) 평소에는 인체에 영양을 공급하고 병원균의 침입을 억제하고 장관의 정상 구조 유지에 기여를 하지만, 인체에 문제가 생기면 우리 몸을 공격하기 시작한다 – ex) 평소에 S.aureus 는 피부에 아무 문제없이 살고 있지만, 무좀이 생겨 발가락 사이가 벌어지면 이 틈새를 타고 몸 안쪽으로 들어와 cellulitis를 일으킴
+pf) 병원 내에서는 normal flora 외의 균들이 colonization 되는 경우도 있다.
+대부분은 infection의 true pathogen인지 감별 후 항생제.
+하지만 병원의 환자들은 균들이 공격할 수 있음. -> 이런 것들을 막자
+* Important Normal flora(기출 많이 된다고 합니다) 20,21,23,25,26년에 수업 안하셨습니다.
+-blood에 균이 나오면 무조건 pathogen인 것
+Site
+Common or medically important organism
+Less common but notable organism
+まBlood, CSF Internal
+Should not be detected
+Skin
+S.epidermidis 표피 포도상구균
+S. aureus.
+Corynebactreia
+Streptococcus,
+Anaerobes (peptostreptococcus)
+Yeasts (Candida)
+Nose
+S.aureus 황색 포도상구균
+S.aureus,
+Corynebacteria
+Streptococcus
+Oropharynx
+Viridans streptococci 녹색연쇄구균
+(including S.mutans)
+Streptococcus,
+Nonpathogenic Neisseria
+Nontypeable H.influenza
+Gingival crevices(틈)
+Anaerobe : (Prevotella, Fusobacterium)
+Streptococcus
+Actinomyces
+Stomach
+None
+Colon
+(Microaerophilic/Anaerobic)
+·Babies (breast fed only) : Bifidobacterium
+·Adult : Bacteroides
+E.coli,
+Bifidobacterium
+Lactobacillus, Streptococci
+Eubacterium, Fusobacterium
+Lactobacillus, Streptococci
+Gram(-) anaerobic rods
+Vagina
+Lactobacillus
+Streptococcus
+Gram(-) rods
+Diphtheroids, Yeast
+6) 감염병 성립의 3인자 23ま 20,21,23,26Pま
+1. 미생물
+2. 숙주
+3. 환경
+미생물
+숙주 23Pま
+환경 23Pま23ま
+Viruses, Bacteria, Fungi, Parasites, Bacterial Toxin
+① 인체의 해부학적 방어능력에 따라서 감염병 성립 유무 결정
+· Skin - Fatty acid, Mechanical barrier 등
+· Respiratory tract - Epiglottal reflex, Respiratory mucosa, Alveolar macrophage
+· GIT - Gastric Acid (pH 2~3), Ig A, 장내상재세균
+· Urogenital tract - 질 내의 low pH (Lactobacilli → lactic acid)
+② Immune response
+-기회감염: immune response에 문제가 있는 사람만 걸림
+· Humoral response : Ag&Ab reaction(Bcell),
+Complement
+· Cell mediated immunity
+↔ immune response가 정상인 사람들도 병원체에 노출되면 질병에 걸리는 influenza, corona virus
+생물학적, 지역적, 계절적, 사회적 요인
+Influenza: 주로 겨울, 초봄에 유행
+Vibrio 패혈증: 수온 18도 이상, 염분1%(21년 3%라고 하셨습니다)이상이어야 하므로 주로 여름에 발생.
+MERS : 중동지역에 가서 감염된 사람이 우리나라로 와서 전파됨.
+- 숙주 : 정상 면역자 vs 면역이 떨어진 사람
+면역이 떨어지는 것도 HIV 환자, neutropenia 등에 따라 다름.
+-> 숙주가 너무 중요함.
+- 환경 : 너무 중요
+ex) 비브리오 패혈증(vibrio sepsis) : 추운데서는 살지 못해서 겨울에는 의심을 하지 않는다.
+influenza : 주로 가을, 겨울에 유행
+쯔쯔가무시 : 주로 가을
+해수온도 18~20℃, 염분이 3% 정도인 바다. alcoholism, 간이 안 좋은 사람.
+-> 숙주, 환경 요인이 중요.
+- influenza: 누구나 걸릴 수 있음, 물론 면역이 약한 사람이 더 걸릴 수 있고 위험하긴 함
+- PCP: HIV감염 된 AIDS환자에게 기회감염으로, 호흡기 들어가면 pneumonia, 아무나 걸리지 않음
+7) 감염병 진단의 3요소 (주관식)19,21,22,23,26Pま 23ま
+1. 미생물학적 진단 23ま
+2. 해부학적 진단
+3. 숙주인자
+pf) 적절한 진단, 적절한 항생제, 치료를 위해... (순서는 중요하지 않음)
+미생물학적 진단 (Microbiologic Diagnosis)
+Etiologic diagnosis
+- 원인 미생물이 무엇인가?
+단순히 간농양이라고 하는 것은 해부학적 진단임.
+원인균에 따라 항생제가 다름.
+Pneumocystis jirovecii /Klebsiella pneumoniae /
+Streptococcus Pneumoniae
+해부학적 진단 / 임상증후군
+(Anatomical Diagnosis)
+Site of Infection
+- 감염부위가 어디어디인가?
+; 질환이 미생물이 무엇인가에 따라 달라진다
+- S. aureus bacteremia
+-> arthritis만 있을 수도 / infective endocarditis
+-> 같은 균이라도 해부학적 위치에 따라 다름.
+- Methicillin-resistant Staphylococcus aureus의 경우 nafcillin, cefazolin 두 가지 가능.
+하지만 머리 쪽은 nafcillin만. cefazolin은 BBB 통과 못함.
+숙주인자
+(Host Factor) 22Pま
+숙주의 특성
+- 왜 이런 감염병이 생겼는가
+; 숙주상태가 어떤지에 따라 달라진다
+pregnancy, 면역력, 소아 등등
+원래 건강하던 사람인지
+담도 수술을 받았는지
+정맥주사 약물 사용자인지
+면역저하자인지
+AIDS 환자, COPD 환자, 임신 여부, 성인/소아, 몸무게, 면역상태, 뼈/인공관절 등
+∴ 같은 균이라도 해부학적으로 어느 부위 감염인지 진단해야 함. 반대로 같은 폐렴, 같은 뇌수막염 같은 질환이더라도 환자들끼리 치료가 동일하지 않다. 원인균에 따라서 달라진다.
+따라서 술을 조금 즐기는 건강한 환자였는데 liver abscess이라면, 가장 흔한 원인균인 Klebsiella pneumoniae일 가능성이 크다. 또한 병원 생활을 많이 안하던 분이니 내성은 별로 없겠구나 라고 판단해, 경험적 항생제로 적절한 약물인 Ceftriaxone을 사용한다. 추후에 나온 배양 검사 결과에서 예상과 같이 나온다면 그대로 Ceftriaxone을 사용한다. 혹시 모를 내성균 가능성을 배제하지 못해, Ceftriaxone이 아닌 Carbapenem을 사용했었는데 검사 결과 내성이 아니였다면 항생제 함량 낮추기를 시작 한다. 이는 항생제 시간에 배울 것이다.
+pf) 항생제를 쓴다는 것이 중요한 것이 아니라, 적절한 항생제를 골라 써야 한다는 것이 중요하다.
+pf) 감염병을 진단하는 데 있어서의 3요소를 항상 생각하고 진단명을 붙인 뒤,
+이에 대한 적절한 항생제를 고를 수 있어야 함
+예시
+1) 진단 – 폐렴 (해부학적 진단); Chest X-ray상 폐가 뿌옇게 됨, 열, 객담, 흉통 등
+→ 원인균을 알아내기에는 2~3일 걸림.
+→ 경험적 항생제 사용해야 함.
+2) 원인균; 숙주 인자, 폐렴 패턴, 임상 증상 등 고려하여 추측, 투여
+→ 왼쪽: 4일전부터 열; acute한 악화, Right lobe에 국한된 폐 음영 증가
+: S. pneumoniae 추측
+→ 오른쪽: 에이즈(면역 약화), 3주전 열(subacute), 양측 폐 음영:
+남들이 걸리는 균 + 기회감염까지 가능 : S. pneumoniae에 추가적으로 고려; PCP(폐포자충 폐렴)
+왼쪽 환자
+오른쪽 환자
+원인균 추정
+기저질환이 없으니 지역사회 획득 폐렴에서 가장 흔한 폐렴구균, Streptococcus pneumoniae를 먼저 고려한다
+에이즈 상태인 환자는 남들은 안걸리는 기회감염까지 고려해야 한다. 천천히 시작된 호흡곤란과 마른기침이라면 PCP(pneumocystis pneumonia)까지 커버해 주어야한다.
+∴ 숙주인자에 따라서 미생물학적 의심 원인균이 달라지고 치료가 달라진다.
+원인균이 어디서 문제를 일으키는지도 치료 방법에 영향을 미친다.
+26pf) 혈액배양에서 S. aureus가 나왔다면 이 균이 감염성 심내막염을 일으켰는지 화농성 관절염을 일으켰는지에 따라 치료방법이 완전히 달라진다.
+pf) 똑같이 폐렴이라는 해부학적 진단을 가졌지만, 숙주인자가 다르고 원인 미생물이 다르니 치료가 달라진다.
+8) 감염내과 의사가 하는 일
+1) 입원 : 다양한 감염질환 환자 진료
+26pf) 전신의 감염을 다 본다.
+2) 외래 : HIV 환자, 예방접종, 다양한 감염질환 환자 진료
+26pf) 유일하게 평생 follow up 하는 환자는 HIV 환자이다.
+3) 협의진료 : 발열에 대한 평가, 항생제 선정, 투여에 대한 타과 환자 진료
+4) 병원 내 감염 관리
+5) 새로운 감염병 유행 시..
+9) 감염학 강의 교수님 소개
+감염내과 : 김동민, 윤나라, 서준원, 김다영
+소아청소년과 : 감염분과 : 김가희
+진단검사의학과 : 미생물 분야 : 장숙진
+초청 교수님 : 아산병원 감염내과 김민재
+10) 시험 언급
+감염학에서 유급된 적은 거의 없지만 유급을 안시키는 건 아니고 재시 있다.
+<Acute infectious diarrheal disease>
+1. [감염성 설사] Infectious diarrhea
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임 (탈수소견)
+대변에서 백혈구 관찰 안 됨
+= 환자의 숙주요인을 고려해야한다
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+= 항생제 치료가 필요한 감염이다
+26pf) 설사환자가 오면 대변 검사를 한다. Stool WBC(대변 백혈구)의 관찰됨 유무가 정말 중요하다.
+대변에 백혈구가 보이는 것으로 보아 감염성 설사이다.
+⟶여자 환자의 대변
+(발열, 복통, tenesmus일 경우 감염성 설사 의심)
+1. 누구를 먼저 진료? 여자 환자 26pf) 두 환자 중 어떤 환자를 우선 진료할 지를 배우는 것이 오늘 핵심
+→ 대변에서 백혈구 관찰됨 = Inflammatory diarrhea (여자환자)
+관찰 안될시 non-inflammatory diarrhea (남자환자)
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+(1) (남자 환자) 추가로 질문해야할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+숙주 요인에 따라 증상의 정도가 다르게 나타남
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin (S. aureus나 B.cereus)가 원인
+표2 toxin시 -잠복기17ま19ま21ま23ま25ま26Pま(균에 따른 잠복기 시간)
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus나 B.cereus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간26Pま
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus 25ま
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lamblia
+-2시간 미만: 증상이 즉시 나타나 응급의학과에서 보게 된다
+-1~7시간: toxin이라 빠르고 경한 증상, hydration이 중요
+-8~16시간: B. cereus는 1~7, 8~16 둘 다 해당하지만 1~7시간 이내가 더 많다.
+-16시간 이상: norovirus - 생굴 먹고 하루 이틀 후 증상이 나타난다.
+26pf) S. aureus는 exotoxin이 만든 toxin이다.
+S. aureus와 B. cereus는 상부위장관을 침범하기 때문에 주 증상이 오심과 구토이다.
+뭘 먹자마자하는 설사는 감염을 일으켜서가 아닌 장을 자극해서이다.
+감염으로 인한 설사는 최소 5시간 이상 걸림 26Pま
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간 26Pま
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+26Pま
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae 25ま
+G. lamblia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 설사를 많이 했으니까 수액(normal saline) 필수 20ま,21ま
+Antidiarrheals 지사제나 Antiemetics 항구토제 (선택적, 환자 증상 완화해줄 때 사용)
+항생제는 아무런 도움이 안되기 때문에 사용하지 않는다.
+S. aureus 균이 침범해서 생긴 것이 아니라 preformed toxin에 의해 장이 자극받은게 원인이라
+항생제는 도움이 되지 않음
+(1) (여자환자) 추가로 질문해야 할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea (=infectious diarrhea) 25ま
+Mechanism
+Pathogens 20Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella, 25ま
+Campylobacter, E.coli (EHEC, EIEC),
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23ま26Pま
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+26pf) 위 표 미생물 중, 성격이 하나 다른 미생물 : clostridium difficile (타 항생제에 의해 normal flora가 죽은 상태에서 감염되는 질환이다. 이를 clostridium difficile infection, CDAD라고 한다) 다른 미생물들과 개념이 다른 미생물임을 확실하게 인지할 것. 26Pま
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
+26Pまclostridium difficile은 invasion에 속하는 다른 pathogens과 성격이 아예 다름 (clostridium difficile은 다른 이유로 항생제를 썼던 환자의 장내에서 normal flora의 균형이 깨지면서 clostridium difficile toxin만 왕성해져서 diarrhea를 일으키는 경우이다. 즉, 먹는 것을 매개로 들어와서 장내에 infectious diarrhea를 일으키는 질환들과 감염경로에서 차이가 있다.
+아메바도 우리나라에서는 고민할 필요 없다. 아예 없다고 할 수는 없지만 거의 없다. 동남아나 아프리카에 가서 걸려올 수는 있다. 이를 Amoebic dysentery (아메바 이질), Amoebic liver abscess (아메바 간농양)이라고 한다.
+-시험문제 예시는 ‘폐렴으로 일주일 간 항생제 투여를 받은 적이 있다’ ⟶ clostridium difficile
+- C. difficile toxin을 통해 환자 간 전파가 일어날 수 있어 격리 조치가 필요하다.
+- C. difficile 감염 환자 모두가 pseudomembranous colitis가 있는 건 아니다. C. difficile infection이 더 큰 범위이다. 진단 자체를 pseudomembranous colitis로 국한하면 안 된다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성 시, Non-inflammatory diarrhea
+잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성 시, Inflammatory diarrhea 또는 Infectious diarrhea
+원인균 동정(blood culture, urine culture, stool culture, PCR) 후, 항생제 선택
+환자의 항생제 투여 경력 확인 (C. difficile인지 감별 위해)
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21,22,23,25 ま26pま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま23ま26pま
+이때 vancomycin은 경구로 투여해야 한다. (IV 아님) =pure vancomycin
+vancomycin: G(+)에만 작용하고 G(-), anaerobe엔 효과 없는 제한적 항생제. MRSA 치료에 사용됨.
+vancomycin은 경구 흡수율이 0. -> 경구투여용 vancomycin은 전적으로 C. difficile 치료를 위해 만들어짐. MRSA 감염인데 oral로 주면 효과 없음. MRSA 감염일 때는 IV로 줘야함.
+26pf) 설사와 고열을 동반한 환자의 혈액검사 결과, 백혈구 수치 상승, creatinine수치도 상승, 탈수 심하고 BP 떨어지고 그러면 제일먼저 확인해야하는게 항생제 투여력이다. 항생제 투여력이 있다면 CDAD를 생각해야한다.
+비염증성 설사와 달리 염증성 설사에는 지사제를 쓰는게 좋지는 않다. 장 안에 계속 균이 있는데 못 나오게 막는다면?장안에서 문제가 될 수 있어서 그냥 배출시켜버리는게 낫다. 아예 쓰면 안된다는건 아니니까 상황에 맞춰서 조절을 해줘야한다.
+pf) 폐렴으로 항생제 치료를 받았던 80세 할머니가 열이 많이 나고 설사를 해서 왔다 -> CDAD 문제를 생각할 수 있다.
+cf) 우리나라에 흔한 식품매개 질환 (단위 : 건수)
+구분
+법정전염병
+‘05
+‘06
+‘07
+‘08
+‘09
+‘10
+수인성/
+식품매개
+전염병
+콜레라
+16
+5
+7
+5
+0
+8
+장티푸스
+190
+200
+223
+188
+168
+133
+파라티푸스
+31
+50
+45
+44
+36
+55
+세균성이질
+317
+389
+131
+209
+180
+228
+장출혈성대장균감염증 (EHEC)
+43
+37
+41
+58
+62
+56
+26) 올해 강의안엔 없는 표
+예전에는 우리나라에 위와 같은 수인성/식품매개 전염병이 많았지만 선진국이 되면서 많이 줄었다.
++A형 간염 : 설사를 하는 질환은 아니지만 식품매개 질환으로서 가장 문제가 되는 질환,
+예방접종으로 충분히 예방 가능(백신을 꼭 맞아야 한다고 교수님께서 강조 하셨습니다!)
+2. [노로바이러스 장염] Noro viral infection - 우리나라 설사 m/c
+1. 원인 병원체
+1) RNA 바이러스, Caliciviridae 속에 속함
+2) 5가지 G 소분류 : GII가 유행의 70% 차지
+3) 20개 이하로도 감염가능 (바이러스 수가 적어도 감염된다.) 26pま
+26pf) 최소 16시간 전에 먹은 음식에 의해 노로바이러스에 걸린다 생각하면 된다. (보통 24시간 전)
+바이러스 수가 적어도 감염되기에 정말 깨끗이 세척해야한다.
+2. 임상적 특성 19ま 선진국에서 많이 생김
+1) 잠복기 : 1~2일 (감염자의 30%는 무증상)
+2) 임상증상 (로타와 비교)
+(1) 대상이 소아 + 성인 (로타는 주로 소아, 성인은 시험에서 무조건 노로) 26pま
+(2) 주 증상
+- 성인은 설사
+- 소아에서 구토 (로타는 소아에서 설사), 발열은 적음(미열) 23검) 보통 38℃ 이하, 근육통
+- 평균 2~4일 (12시간~60시간) 후 증상 호전
+- 증상 시작 후 2일부터 회복 후 2주가량 대변에서 바이러스 배출
+(fecal to oral 하지 않도록 주의)
+26pf) 노로바이러스와 influenza의 임상증상
+노로바이러스 증상으로 근육통도 있고 발열도 있기 때문에 비슷한 증상인 influenza와 헷갈릴 수 있음.
+중요한 건 호흡기 증상이 더 메인인지 (influenza), GI symptom이 더 메인인지 (노로)
+3. 역학적 특성
+1) 일명 겨울철 구토병 (winter vomiting disease, stomach flu)
+(1) 유행시기 : 주로 1~2월 (겨울에 유행, 생굴 – 수돗물을 씻어도 죽지 않음!)
+(2) 선진국은 유행성 장염의 70~80% 차지
+(3) 국내는 최근 증가 추세
+pf) 과거에는 겨울철 선진국에서 많이 걸리는 병이었고, 이제는 겨울철 제일 흔한 장염으로 생각하면 된다
+2) 감염원 : 무증상 감염자
+(1) 분변 > 오염된 식수와 식품 : 유행때 식품취급자 점검
+(2) 식수 염소 농도 10ppm 이하에서 생존 - 생존력 뛰어남
+(노로바이러스는 수돗물의 염소에 의해서도 제거되지 않을 수 있어 익혀먹지 않은 음식에서 감염 가능)
+(3) 60°C에서 30분간 배양시킨 후에도 감염력 유지 (겨울에 생굴 먹을 때 주로 발생)
+3) 보건학적 문제 : 보육 / 학교 / 병원시설 집단감염 발생
+4. 진단 및 치료
+1) 진단
+(1) 대변 채취법 : 증상 발생 후 48시간 이내의 것, 5gm 이상, 운송시 4°C 유지
+(2) RT-PCR 후 염기서열 분석(실험실용)
+보통의 경우에는 이렇게까지 하지 않고 임상적 증상을 토대로 진단하는 경우가 대부분
+바로 직전의 식사가 아니라 전전전전식사가 문제!
+26pf) 사실 진단이 별 의미 없다. 진단해서 검사 보내고 결과 나오는 사이에 상태가 좋아지기 때문이다. 그리고 딱히 특별한 치료가 없기 때문에.
+2) 치료 (항생제 사용X, 항바이러스제도 사용X(없음), 대증요법O) 19pま
+(1) 설사로 인한 탈수예방 수액요법
+(2) 개인 위생과 음식물 관리가 중요
+Q. 지사제를 써도 되나?
+A. non-inflammatory diarhea에선 지사제가 치료제로 쓰이는데, 원칙상 inflammatory diarrhea에는 지사제를 쓰지 않는다. toxin을 배출해야 좋아질 것이기 때문. 하지만 환자 상태에 따라 의사의 재량으로 필요하면 쓰기도 한다.
+3) 예방 : 개인 위생과 음식물 관리가 중요
+(1) 과일, 채소 깨끗이 씻기
+(2) 굴 등의 해산물 익혀 먹기
+5. 환자 관리 및 예방 23) 시험에 낼만한 내용은 X
+1) 환자 관리
+(1) 장관 배설물 격리, 오염 물품은 소독
+(2) 환자 접촉 전 후 손씻기 교육
+(3) 음식물 취급자에 대한 (위생장갑) 교육
+(4) 회복 후 최소 3일 이후에 조리 26pf) 직업적으로 요리를 하는 사람에 해당하는 내용
+2) 백신 : 없음 (개발중)
+(로타바이러스는 백신있음)
+3. [장티푸스] Typhoid fever 20ま21ま26pま
+26pf) 최근 국시에는 일차진료기관에서 볼 수 있는 흔한 질환들이 주로 나온다. 보기 힘든 질환은 잘 나오지 않는다.
+예를 들어, 에이즈 치료에 어려운 것은 나오지 않지만 에이즈 환자 구별법이나 에이즈 환자에게 노출시 대처방법에 대해선 나온다.
+1. 원인 및 역학
+1) Salmonella typhi (장티푸스) Gram-negative rod
+- 여러 살모넬라 중 다른 종류 : S. paratyphi A, B : 파라티푸스
+2) 1종 전염병 : 즉시 신고 및 격리
+3) fecal to oral transmission
+4) 사람만이 유일한 숙주(사람 간 전파!)
+5) 1~4%는 장기보균자 (담낭)
+2. 임상양상
+1) 잠복기 ：1~3주
+보통 설사를 해서 환자들이 병원에 오면 최근에 먹은 음식을 생각하지만, 장티푸스같은 경우는 수일전 먹었던 음식도 고려해야 한다. 잠복기가 길어 어디서 걸렸는지 알기 어렵다.
+26pf) 장티푸스는 우리나라에서 거의 사라진 질환이었는데 작년부터 갑자기 다시 전국적으로 유행하고 있음. 이유는 아직 모른다.
+2) 발열과 고열 (설사는 1/3에서만 나타남) 26pf) 설사가 주요 증상은 아님
+3) 상대적 서맥(relative bradycardia) 20pま21Pま26Pま 26pf) 중요한 장티푸스 임상증상 특징
+: 열이 올라도 HR이 오르지 않음 – 쯔쯔가무시병(Scrub Typhus)도 이를 특징으로 갖는다.
+- 체온이 오르는 것에 비해 맥박이 많이 오르지 않음 ⟶ 장티푸스, 쯔쯔가무시병
+26pf) 예를 들어, 원래는 정상 체온에서 1도가 오르면 맥박은 10회 이상 올라감
+39도에서도 맥박수 80회 / 원래 100회여야함
+[relative bradycardia] 26Pま
+4) 장미진(rose spot) : 1주 말 (2~3일 후 소실)
+26pf) 장티푸스 환자에게 장미진이 일어나긴 하지만 specific한 특징은 아니므로, 장미진이 있다고 해서 장티푸스라고 확신할 수는 없다.
+장미진(rose spot)
+5) 전신성 혈관내 응고증(DIC), 중추신경계 장애
+6) 합병증 : 급성 담낭염, 장출혈/천공 (가장 흔한 complication)
+탈수가 심하면 콩팥 수치 높아지고->급성 신부전
+3. 진단
+1) Widal test : 민감도/특이도 낮음 (신뢰도가 낮기에 장티푸스 검사에 더 이상 사용되지 않는다)시험⨉
+pf) 신뢰도가 낮기에 조대병원에서는 아얘 사용되지 않으나, 로컬 병원들에서는 아직까지 사용되기도 함
+(혹시라도 나중에 병원 가서 사용하고 있으면 절대로 하지 말고 다 없애라..)
+2) 배양검사(확진) 20ま21Pま23Pま : blood culture, stool culture 중요, 장티푸스가 의심되는데 여기서 균이 자라지 않으면 urine culture나 bone marrow culture을 할 수도 있다.
+균이 organism이여서 bacteremia를 많이 일으켜 blood culture에서 진단되는 경우가 대다수
+26pf) urine culture 할 순 있지만 배양이 잘 안돼서 진단에 잘 사용하진 않는다.
+bone marrow culture을 할 수는 있지만 장티푸스 환자 때문에 bone marrow culture를 하지는 않는다.
+배양검사 결과 Salmonella균이 동정되면 확진.
+5. 치료 및 예방
+1) 수액요법 25Pま 경구 투여하든 IV하든 일단 수액이 중요
+2) 항생제 치료 19ま20ま21ま26Pま
+- ciprofloxacin 또는 ceftriaxone(경험적 항생제)
+과거에 장티푸스 치료를 ciprofloxacin으로 했기 때문에 내성이 생기는 경우가 꽤 있어서 요즘은 장티푸스가 의심되면 ceftriaxone으로 초기 치료를 시행한다.
+26pf) ciprofloxacin과 ceftriaxone 중 하나를 골라야 하는 문제는 내지 않는다.
+우리나라에서 발생하는 장티푸스는 두가지 항생제 다 치료가 성공적이지만 외국에서 발생한 장티푸스는 항생제에 내성이 생긴 경우가 많다. culture해서 항생제 감수성검사 필수로 해야한다.
+3) 장내 배설물 격리 ⇒ 가족끼리도 화장실 따로 써야!!
+- 치료 종료 48시간 후부터 24시간 간격으로 3회 배양검사 음성일 때까지
+4) 백신
+- 비경구용(주사) 아단위백신 (Vi capsular polysaccharide vaccine)
+- 경구용 약독화 생백신 (Ty21a)
+우리나라에 살고 있는 경우에는 장티푸스 백신이 필요하지 않지만 동남아시아(발리)나 아프리카 여행시 예방 접종이 권유된다. 백신 맞아도 걸릴 확률 50%. 대신 걸려도 더 경미하게 걸린다.)
+pf) 최근에 젊은 신혼부부들이 예방접종을 하러 많이 온다. 해서 나쁠 것은 없지만 비용 대비 효과를 생각했을 때 장티푸스 예방접종을 그렇게 추천하지는 않는다.
+필수 예방접종을 정할 때 고려하는 것
+안정성 2. 효과 3. cost effectiveness
+26pf) A형 간염 백신은 필수적으로 접종해야 한다.
+4. [설사유발대장균]
+- ETEC : Enterotoxigenic E. coli
+- EHEC : Enterohemorrhagic E. coli
+- EPEC, EIEC, EAEC
+- EHEC : E. coli O157:H7, shiga toxin
+출혈성 대장염, hemolytic uremic syndrome
+23) - EHEC가 가장 중요하다. E. coli O157:H7가 EHEC에 속하며 shiga toxin을 분비하여 장염을 일으킴.
+- hemolytic uremic syndrome은 흔히 햄버거병으로도 불리며 이는 덜 익힌 육류에 존재하는
+E. coli O157:H7와 shiga toxin의 섭취로 인해 발생하며 출혈성 대장염을 일으킨다.
+- 맨 처음 내원하여 원인 균을 모를 때는 경험적 항생제를 쓸 수 있으나 hemolytic uremic
+syndrome으로 확진되면 toxin이 주 원인이기 때문에 항생제를 쓰지 않는 것이 더 좋다.
+5. 국시예제 26Pま
+48. 잔칫집에 다녀온 사람들에게서 식중독으로 의심되는 환자가 12명 발생하여 역학조사를 하였다. 환자들은 심한 구토와 설사를 하였고 고열이나 발진은 없었으며 음식 섭취 4시간 후부터 증상이 나타났다. 의심되는 원인은?
+1) 보툴리누스
+2) 살모넬라
+3) 장염 비브리오
+4) 클로스트리듐
+5) 황색포도알균
+고열이나 발진이 없기 때문에 non-inflammatory.
+원인균은 S.aureus, 4시간이 키워드임.
+정답 : 5번
+16. 34세 남자가 아침부터 물설사를 하여 병원에 왔다. 2일 전에 회사 송년회에 참석했던 동료들 중에도 설사하는 사람이 있다고 하였다. 혈압 110/70 mmHg, 호흡 18회/분, 체온 37.8℃였다. 대변검사 결과는 다음과 같았다. 원인 미생물은?
+-백혈구 : 음성 -잠혈 : 음성
+1) 노로바이러스
+2) 로타바이러스
+3) 손네이이질균
+4) 황색포도알균
+5) 살모넬라엔테리티디스
+백혈구가 음성이기 때문에 non-inflammatory.
+따라서 Shigella, Salmonella 제외
+키워드는 잠복기 2일
+⇒ 노로바이러스!!!
+치료는 hydration, symptomatic treatment
+가장 먼저 감별해야 할 건 infectious/ noninfectious
+->손네이이질균, 살모넬라 제외
+(이질이나 살모넬라는 Inflammatory, 고열)
+(손네이이질균: Shigella)
+(로타는 성인보다는 소아에서)
+(황색포도알균은 잠복기가 짧음)
+정답 : 1번
+35. 37세 남자가 3일 전부터 물설사를 하였고 2일 전부터 열이났다. 혈압 120/80 mmHg, 맥박 110회/분, 호흡 18회/분, 체온 38.1℃였다. 왼쪽 아랫배에 압통이 있었다. 대변펴바른 표본검사에서 백혈구가 다수 관찰되었다. 치료는?
+1) 아목시실린(amoxicillin)
+2) 독시사이클린(doxycycline)
+3) 메트로니다졸(metronidazole)
+4) 시프로플록사신(ciprofloxacin)
+5) 트리메토프림-술파메톡사졸
+(trimethoprim-sulfamethoxazole)
+대변펴바른 표본검사에서 백혈구가 다수 관찰⇒ Inflammatory이므로 항생제 필요.
+항생제 투여한 기왕력이 없음, Pathogen이 정확히 뭔지 모르니까 infectious diarrhea의 경험적 항생제인 ciprofloxacin 투여!!
+(시험문제에 ciprofloxacin이 없고 ceftriaxone이 있으면 ceftriaxone이 정답)
+정답 : 4번
+47. 72세 여자가 5일 전부터 물설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 110회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
+23ま문제 그대로 출제됨
+백혈구 24,000/mm3, 혈색소 10.0 g/dL,
+혈소판 80,000/mm3, 크레아티닌 2.5mg/dL
+1) 비스무트(bismuth)
+2) 간시클로버(gancyclovir)
+3) 반코마이신(vancomycin)
+4) 로페라마이드(loperamide)
+5) 시프로플록사신(ciprofloxacin)
+10일 전부터 항생제 복용 중 ⇒ C.difficile !!!
+사진은 pseudomembranous colitis로써 C.difficile associated diarrhea(CDAD)를 일으킨다.
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 25ま
+(IV vancomycin은 틀림 PO vancomycin (oral만)!!)
+문제에선 체온도 높고 백혈구 수치도 높고 크레아티닌 수치도 높기에 severe한 상황이므로 반코마이신을 투여한다.
+선지에 반코마이신이 없으면 메트로니다졸도 사용가능하다. 메트로니다졸은 IV와 경구 모두 가능하다.
+예전에 항생제를 사용한 이력이 있고, CBC에서 백혈구가 증가되어 있으면, 바로 항생제 투여
+모든 환자에게 sigmoidoscopy 하지 않는다.
+cf) 로페라마이드(loperamide)는 지사제이다.
+정답 : 3번
+항생제 사용 여부에 따른 원인균 분류
+26) 항생제 사용에 따른 원인균 분류하는 문제를 25년도에 두문제나 출제하셔서 따로 정리했습니다.
+Non-inflammatory diarrhea
+Inflammatory diarrhea
+항생제 X
+항생제 O
+Staphylococcus aureus
+Bacillus cereus
+Anisakis
+Clostridium perfringens
+Escherichia coli 중 ETEC
+Norovirus
+Rotavirus
+Vibrio cholerae
+Giardia lamblia
+Shigella
+Salmonella typhi
+Clostridium difficile
+Campylobacter
+Escherichia coli 중 EHEC, EIEC
+Yersinia enterocolitica
+Vibrio parahaemolyticus (선택적 사용)
+Entamoeba histolytica (아메바)
+<기출문제>
+2025년도
+44
+18세 남자가 수련회에서 도시락을 먹은 후 5시간 뒤 복통과 설사가 발생했다. 함께 먹은 친구들도 같은 증상이 발생했다.
+가장 가능성 있는 원인균은?
+① Salmonella typhi
+② Salmonella enteritidis
+③ Vibrio parahaemolyticus
+④ Bacillus cereus
+⑤ Enteroinvasive E. coli
+윤나라 교수님의 탈마문제입니다. 보통 음식 섭취 후 5시간 뒤에 복통과 설사를 일으키는 원인균으로 S. aureus가 자주 출제되었는데요. Bacillus cereus도 잠복기가 1~7시간에 해당합니다.
+또한, 5가지 선지 중에 B. cereus만 toxin을 매개로 한 비감염성 설사를 일으키고 다른 네 가지 선지는 invasion이나 penetration을 일으키는 선지라는 것으로 구분해볼 수도 있겠습니다.
+<Acute infectious diarrheal disease>
+1. [감염성 설사] Infectious diarrhea
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임
+대변에서 백혈구 관찰 안 됨
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+대변에 백혈구가 보이는 것으로 보아 감염성 설사이다.
+⟶여자 환자의 대변
+(발열, 복통, tenesmus일 경우 감염성 설사 의심)
+1. 누구를 먼저 진료? 여자 환자
+→ 대변에서 백혈구 관찰됨 = Inflammatory diarrhea (여자환자)
+관찰 안될시 non-inflammatory diarrhea (남자환자)
+(1) (남자 환자) 추가로 질문해야할 사항은?
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+숙주 요인에 따라 증상의 정도가 다르게 나타남
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 17ま19ま21ま23ま(잠복기 시간에 맞춰 알기)
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+-2시간 미만: 증상이 즉시 나타나 응급의학과에서 보게 된다
+-1~7시간: toxin이라 빠르고 경한 증상, hydration이 중요
+-8~16시간: B. cereus는 1~7, 8~16 둘 다 해당하지만 1~7시간 이내가 더 많다.
+-16시간 이상: norovirus - 생굴 먹고 하루 이틀 후 증상이 나타난다.
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 수액(normal saline, 필수) 20ま,21ま
+지사제(선택적, 환자 증상 완화해줄 때 사용)
+항생제X (Toxin에 의한 것은 항생제 투여 X)
+nausea가 심할 땐 항구토제(anti-emetics)
+(1) (여자환자) 추가로 질문해야 할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea (=infectious diarrhea)
+Mechanism
+Pathogens 20Pま25Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella,
+Campylobacter, EHEC, EIEC,
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23ま25Pま
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
+26검) 학습부 내용상 C. difficile 치료는 (Oral or IV) metronidazole, PO vancomycin입니다
+25 감염 학습부 14번
+<Acute infectious diarrheal disease>
+1. [감염성 설사] Infectious diarrhea
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임
+대변에서 백혈구 관찰 안 됨
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+대변에 백혈구가 보이는 것으로 보아 감염성 설사이다.
+⟶여자 환자의 대변
+(발열, 복통, tenesmus일 경우 감염성 설사 의심)
+1. 누구를 먼저 진료? 여자 환자
+→ 대변에서 백혈구 관찰됨 = Inflammatory diarrhea (여자환자)
+관찰 안될시 non-inflammatory diarrhea (남자환자)
+(1) (남자 환자) 추가로 질문해야할 사항은?
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+숙주 요인에 따라 증상의 정도가 다르게 나타남
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 17ま19ま21ま23ま(잠복기 시간에 맞춰 알기)
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+-2시간 미만: 증상이 즉시 나타나 응급의학과에서 보게 된다
+-1~7시간: toxin이라 빠르고 경한 증상, hydration이 중요
+-8~16시간: B. cereus는 1~7, 8~16 둘 다 해당하지만 1~7시간 이내가 더 많다.
+-16시간 이상: norovirus - 생굴 먹고 하루 이틀 후 증상이 나타난다.
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 수액(normal saline, 필수) 20ま,21ま
+지사제(선택적, 환자 증상 완화해줄 때 사용)
+항생제X (Toxin에 의한 것은 항생제 투여 X)
+nausea가 심할 땐 항구토제(anti-emetics)
+(1) (여자환자) 추가로 질문해야 할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea (=infectious diarrhea)
+Mechanism
+Pathogens 20Pま25Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella,
+Campylobacter, EHEC, EIEC,
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23ま25Pま
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
+21Pまclostridium difficile은 invasion에 속하는 다른 pathogens과 성격이 아예 다름 (clostridium difficile은 다른 이유로 항생제를 썼던 환자의 장내에서 normal flora의 균형이 깨지면서 clostridium difficile toxin만 왕성해져서 diarrhea를 일으키는 경우이다. 즉, 먹는 것을 매개로 들어와서 장내에 infectious diarrhea를 일으키는 질환들과 감염경로에서 차이가 있다.
+-시험문제 예시는 ‘폐렴으로 일주일 간 항생제 투여를 받은 적이 있다’ ⟶ clostridium difficile
+- C. difficile toxin을 통해 환자 간 전파가 일어날 수 있어 격리 조치가 필요하다.
+- C. difficile 감염 환자 모두가 pseudomembranous colitis가 있는 건 아니다. C. difficile infection이 더 큰 범위이다. 진단 자체를 pseudomembranous colitis로 국한하면 안 된다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성 시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성 시, 균 확인(Culture) 및 항생제 결정.
+환자의 항생제 투여 경력 확인 (C. difficile인지 감별 위해)
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21,22,23ま25pま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま23ま25pま
+이때 vancomycin은 경구로 투여해야 한다. (IV 아님) =pure vancomycin
+vancomycin: G(+)에만 작용하고 G(-), anaerobe엔 효과 없는 제한적 항생제. MRSA 치료에 사용됨.
+vancomycin은 경구 흡수율이 0. -> 경구투여용 vancomycin은 전적으로 C. difficile 치료를 위해 만들어짐. MRSA 감염인데 oral로 주면 효과 없음. MRSA 감염일 때는 IV로 줘야함.
+<22 기출>
+60
+72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
+혈액검사: 백혈구 24,000/㎣, 혈색소 10.0g/dL, 혈소판, 80,000/㎣, 크레아티닌 2.5mg/dl
+① 정주 Vancomycin
+② Gancyclovir
+③ 경구 Vancomycin
+④ Loperamide
+⑤ Ciprofloxacin
+답: ③
+69
+85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+53
+복통과 설사를 호소하는 환자들에서 항생제 투여가 필요한 경우와 항생제 투여가 필요하지 않은 경우가 있다. 다음 중 항생제를 사용하는 경우는?
+① Vibrio Parahaemolyticus 감염
+② Norovirus 감염
+③ Salmonella Typhi 감염
+④ Vibrio Cholera 감염
+⑤ Rotavirus 감염
+답:③
+항생제가 필요한 경우는 inflammatory diarrhea로 norovirus, vibrio cholera, rotavirus를 rule out 가능합니다. v. parahaemolyticus는 염증성 설사로 항생제를 고려할 수도 있지만 안 쓰고도 낫습니다. salmoella typhi는 장 점막을 뚫고 들어가 혈류를 타고 전신으로 퍼지는 전신감염을 일으킬 수 있어 항생제 치료가 필수입니다.
+25 감염 학습부 14번
+<Acute infectious diarrheal disease>
+1. [감염성 설사] Infectious diarrhea
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임
+대변에서 백혈구 관찰 안 됨
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+대변에 백혈구가 보이는 것으로 보아 감염성 설사이다.
+⟶여자 환자의 대변
+(발열, 복통, tenesmus일 경우 감염성 설사 의심)
+1. 누구를 먼저 진료? 여자 환자
+→ 대변에서 백혈구 관찰됨 = Inflammatory diarrhea (여자환자)
+관찰 안될시 non-inflammatory diarrhea (남자환자)
+(1) (남자 환자) 추가로 질문해야할 사항은?
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+숙주 요인에 따라 증상의 정도가 다르게 나타남
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 17ま19ま21ま23ま(잠복기 시간에 맞춰 알기)
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+-2시간 미만: 증상이 즉시 나타나 응급의학과에서 보게 된다
+-1~7시간: toxin이라 빠르고 경한 증상, hydration이 중요
+-8~16시간: B. cereus는 1~7, 8~16 둘 다 해당하지만 1~7시간 이내가 더 많다.
+-16시간 이상: norovirus - 생굴 먹고 하루 이틀 후 증상이 나타난다.
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 수액(normal saline, 필수) 20ま,21ま
+지사제(선택적, 환자 증상 완화해줄 때 사용)
+항생제X (Toxin에 의한 것은 항생제 투여 X)
+nausea가 심할 땐 항구토제(anti-emetics)
+(1) (여자환자) 추가로 질문해야 할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea (=infectious diarrhea)
+Mechanism
+Pathogens 20Pま25Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella,
+Campylobacter, EHEC, EIEC,
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23ま25Pま
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
+21Pまclostridium difficile은 invasion에 속하는 다른 pathogens과 성격이 아예 다름 (clostridium difficile은 다른 이유로 항생제를 썼던 환자의 장내에서 normal flora의 균형이 깨지면서 clostridium difficile toxin만 왕성해져서 diarrhea를 일으키는 경우이다. 즉, 먹는 것을 매개로 들어와서 장내에 infectious diarrhea를 일으키는 질환들과 감염경로에서 차이가 있다.
+-시험문제 예시는 ‘폐렴으로 일주일 간 항생제 투여를 받은 적이 있다’ ⟶ clostridium difficile
+- C. difficile toxin을 통해 환자 간 전파가 일어날 수 있어 격리 조치가 필요하다.
+- C. difficile 감염 환자 모두가 pseudomembranous colitis가 있는 건 아니다. C. difficile infection이 더 큰 범위이다. 진단 자체를 pseudomembranous colitis로 국한하면 안 된다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성 시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성 시, 균 확인(Culture) 및 항생제 결정.
+환자의 항생제 투여 경력 확인 (C. difficile인지 감별 위해)
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21,22,23ま25pま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま23ま25pま
+이때 vancomycin은 경구로 투여해야 한다. (IV 아님) =pure vancomycin
+vancomycin: G(+)에만 작용하고 G(-), anaerobe엔 효과 없는 제한적 항생제. MRSA 치료에 사용됨.
+vancomycin은 경구 흡수율이 0. -> 경구투여용 vancomycin은 전적으로 C. difficile 치료를 위해 만들어짐. MRSA 감염인데 oral로 주면 효과 없음. MRSA 감염일 때는 IV로 줘야함.
+야마를 무지무지 잘 타주시던 윤나라 교수님께서 강의안에 검은 글씨로 적혀 있던, 전혀 강조하시지 않은 선지를 답으로 출제하셨습니다... 다만 감염성 설사의 원인균을 꼭 외우라고 강조해주셨기 때문에 나머지 선지를 배제하는 방식으로 풀 수 있을 것 같습니다.
+<김다영 교수님 해설>
+대변 잠혈 검사에서 백혈구가 관찰되지 않았다는 부분이 가장 중요합니다. 백혈구가 관찰되지 않았기 때문에 비염증성 설사이고, 4번 Vibrio cholerae를 제외하면 전부 염증성 설사이기 때문에 답이 4번입니다.
+<Acute infectious diarrheal disease>
+1. [감염성 설사] Infectious diarrhea
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임
+대변에서 백혈구 관찰 안 됨
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+대변에 백혈구가 보이는 것으로 보아 감염성 설사이다.
+⟶여자 환자의 대변
+(발열, 복통, tenesmus일 경우 감염성 설사 의심)
+1. 누구를 먼저 진료? 여자 환자
+→ 대변에서 백혈구 관찰됨 = Inflammatory diarrhea (여자환자)
+관찰 안될시 non-inflammatory diarrhea (남자환자)
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) enterotoxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 17ま19ま21ま23ま(잠복기 시간에 맞춰 알기)
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+-2시간 미만: 증상이 즉시 나타나 응급의학과에서 보게 된다
+-1~7시간: toxin이라 빠르고 경한 증상, hydration이 중요
+-8~16시간: B. cereus는 1~7, 8~16 둘 다 해당하지만 1~7시간 이내가 더 많다.
+-16시간 이상: norovirus - 생굴 먹고 하루 이틀 후 증상이 나타난다.
+(2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea (=infectious diarrhea)
+Mechanism
+Pathogens 20Pま25Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella,
+Campylobacter, EHEC, EIEC,
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23ま25Pま
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+25pf) invasion/penetrating 감별은 중요하지 않고 pathogen은 외워라. 항생제 치료가 필요한 inflammatory diarrhea를 일으키는 균주와 아닌 균주를 감별 가능해야 한다
+Salmonella typhi- 장티푸스/ Salmonella nontyphi-살모넬라증(Salmonellosis)
+비염증성 설사에 관한 문제만 첨부합니다.
+<17년도 기출문제>
+55. 10세 남아가 친구들과 김밥을 사먹고 6시간 후부터 배가 아프고 토하고, 수양성 설사를 하여 병원에 열은 없었다. 수액치료를 받고 호전되어 2일 후에 퇴원하였다. 친구들도 같은 증상이 있었다. 진단은?
+① 로타 바이러스
+② 살모넬라 식중독
+③ 보툴리누스 중독
+④ 포도알균 식중독
+⑤ 위막성 장염
+답 : ④
+16기출
+26. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+① 주로 음식물에 부패하기 쉬운 여름철에 유행한다.
+② 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 깨끗이 씻어 먹으면 감염의 위험이 낮아진다.
+③ 항생제 투여는 필요하지 않다.
+④ 잠복기는 보통 7일~10일이다.
+⑤ 백신을 접종하면 발생율을 감소시킬 수 있다.
+정답: ③
+<16년도 이전 기출문제>
+50. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물에 부패하기 쉬운 여름철에 유행한다.
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 깨끗이 씻어 먹으면 감염의 위험이 낮아진다.
+3) 항생제 투여는 필요하지 않다.
+4) 잠복기는 보통 7일~10일이다.
+5) 백신을 접종하면 발생율을 감소시킬 수 있다.
+정답: 3번 (문경래 교수님)
+14기출
+11. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물이 부패하기 쉬운 여름철에 유행한다
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 굴을 씻어 먹으면 감염의 위험이 낮아진다
+3) 항생제 투여는 필요하지 않다
+4) 잠복기는 보통 7~10일이다
+5) 백신을 접종하면 발생율을 감소시킬 수 있다
+해설: 13년도 문제 그대로 출제.
+정답: ③ 항생제 사용안함, 탈수예방 위해 수액 공급
+12ま_17. / 11ま_58. / 10ま_7.
+15세 소아가 단체 급식을 하고 나서 36시간 후에 미열이 나고 수차례 토하여 병원에 왔다. 설사는 없었으며 하루정도 지난 후에 회복 되었다. 같이 식사를 했던 친구들도 같은 증상을 보였다고 한다. 가장 가능성 있는 원인 병원체는?
+➀ 보툴리누스
+➁ 살모넬라균
+➂ 노로바이러스
+➃ 로타바이러스
+➄ 아데노바이러스
+09ま_38. / 08ま_16. / 07ま_13.
+8세 소아가 12월 초에 하루전부터 미열이 있으면서 심하게 토하기 시작하여 탈수가 되어 병원에 왔다. 수양성 설사를 두차례 했다고 한다. 같은 반 짝궁도 3일전에 같은 증상이 있었다고 한다. 가능성이 높은 원인 병원체는?
+➀ 장바이러스
+➁ 아데노바이러스
+➂ E.Coli O157
+➃ 노로바이러스
+➄ 로타바이러스
+09ま_27. / 08ま_22.
+유치원생들이 점심으로 김밥을 먹은 후 10시간이 지나 배가 아프고 토하고 수분이 많은 설사를 하여 입원했다. 증세가 호전되어 하루 후에 대부분 귀가 하였다. 원인은?
+➀ 포도알균 식중독
+➁ 살모렐라 식중독
+➂ 보툴리누스 식중독
+➃ 세균성 이질
+➄ 거짓말 잘룩 결장염
+-------------------------------------------------------------------------
+12ま_17. / 11ま_58. / 10ま_7. 답➂
+09ま_38. / 08ま_16. / 07ま_13. 답➃
+- 8세, 심한 구토로 보아 노로가 맞는 듯
+09ま_27. / 08ま_22. / 07ま_9. 답➀
+- 08,07년에는 잠복기 4hr으로 나왔네요. ^^
+- 07년에는 김밥에 어묵까지 먹었네요..ㅋㅋ
+13ま_44. 초등학생들이 집단 급식을 한 후 6시간 후부터 복통을 배가 아프고 토하고 수분이 많은 설사를 하여 입원했다. 열은 없었다. 증세가 호전되어 하루 후에 대부분 귀가하였다. 원인병원체는?
+1) 보툴리누스
+2) 이질균
+3) 살모넬라
+4) 포도알균
+5) 로타바이러스
+<포도알균에 의한 식중독>
+- 잠복기 2~8hr
+- enterotoxin (heat stable) in the food
+- 열은 없거나 미열
+- 균의 증식과는 무관하므로 특별한 치료 없이 좋아짐 (24시간 내에 회복)
+- stool test에서 WBC (-)
+답 ④
+13ま_72. 32세 남자가 갑자기 구토, 복통, 설사가 발생하여 응급실로 내원하였다. 3시간 전 친구들과 샐러드를 먹었는데 같이
+먹은 친구들도 비슷한 증상이 발생하였다고 한다. 가장 가능성이 높은 원인균은?
+1) C. perfingens
+2) S. dysenteriae
+3) S. typhi
+4) S. aureus
+5) E. coli
+3시간 만에 증상이 나타났으므로 이미 만들어진(preformed) toxin에 의한 것으로 생각
+•2시간 미만 : heavy metals, chemicals, mushrooms
+•1~7시간 : S.aureus, B.cereus, Anisakis
+•8~14시간 : Anisakis, C.perfringens, B.cereus
+•14 시간 이상 : Norwalk agent, ETEC, V.cholerae, G.lambia
+답 ④
+13ま_73. 결혼식 피로연에 참석했던 20명의 사람들이 피로연이 끝나고 4시간 후 설사, 복통, 발열 등의 증상을 호소하며 단체로 병원에 방문하였다. 우선적으로 시행해야 할 치료는?
+1) 수분 공급
+2) 항생제 투여
+3) 혈액배양검사
+4) 진통제 투여
+5) 항구토제 투여
+수액 공급은 필수, 지사제는 환자가 힘들어할 경우 사용 가능, 항생제는 쓰지 않음.
+답 ①
+13ま_주12. S.aureus 에 의한 Toxic Shock Syndrome을 일으키는 toxin의 이름은?
+답> TSST-1 (toxic shock syndrome toxin-1)
+2023년도
+11
+감염병이 성립하는데는 세가지 인자가 있습니다. 미생물, 숙주 그리고 나머지 하나는?
+답 : 환경
+교수님이 수업시간에 주관식으로 내겠다고 한 내용입니다.
+감염병 성립의 3인자에는 1. 미생물 2. 숙주 3. 환경이 해당합니다.
+관련 학습부 내용 첨부합니다.
+6) 감염병 성립의 3인자 (1. 미생물 2. 숙주 3. 환경) ま(3인자를 써라!) 19, 20, 21, 23Pま
+미생물
+숙주 23Pま
+환경 23Pま
+Viruses, Bacteria, Fungi, Parasites, Bacterial Toxin
+① 인체의 해부학적 방어능력에 따라서 감염병 성립 유무 결정
+· Skin - Fatty acid, Mechanical barrier 등
+· Respiratory tract - Epiglottal reflex, Respiratory mucosa, Alveolar macrophage
+· GIT - Gastric Acid (pH 2~3), Ig A, 장내상재세균
+· Urogenital tract - 질 내의 low pH (Lactobacili → lactic acid)
+② Immune response
+-기회감염: immune response에 문제가 있는 사람만 걸림
+· Humoral response : Ag&Ab reaction(Bcell),
+Complement
+· Cell mediated immunity
+↔ immune response가 정상인 사람들도 병원체에 노출되면 질병에 걸리는 influenza, corona virus
+생물학적, 지역적, 계절적, 사회적 요인
+Infulenza: 주로 겨울, 초봄에 유행
+Vibrio 패혈증: 수온 18도 이상, 염분1%(21년 3%라고 하셨습니다)이상이어야 하므로 주로 여름에 발생.
+MERS : 중동지역에 가서 감염된 사람이 우리나라로 와서 전파됨.
+pf) 숙주: 정상 면역자 vs 면역이 떨어진 사람
+면역이 떨어지는 것도 HIV 환자, chemotheraphy에 의한 neutropenia 등에 따라 다름.
+-> 숙주가 너무 중요함.
+환경: 너무 중요함.
+ex) influenza: 주로 가을, 겨울에 유행
+쯔쯔가무시: 주로 가을
+pf) 비브리오 패혈증: 해수온도 18~20℃, 염분이 3% 정도인 바다. alcoholism, 간이 안 좋은 사람.
+-> 숙주, 환경 요인이 중요.
+- influenza: 누구나 걸릴 수 있음, 물론 면역이 약한 사람이 더 걸릴 수 있고 위험하긴 함
+- PCP: HIV감염 된 AIDS환자에게 기회감염으로, 호흡기 들어가면 pneumonia, 아무나 걸리지 않음
+<2014 기출문제>
+주관식문제
+91. 감염병이 성립되기 위해 필요한 3가지 중 괄호안에 들어갈 인자는 무엇일까요?
+미생물, ( ), 환경
+- 감염병 성립의 3인자 : 미생물, 숙주의 반응, 환경
+- 감염병 진단의 3요소 : 미생물학적 진단, 해부학적 진단, 숙주인자
+정답 : 숙주
+20
+감염병 진단의 3요소 중 해부학적 진단, 숙주인자를 제외한 나머지 하나는?
+답 : 미생물학적 진단
+감염병 진단의 3요소에는 1. 미생물학적 진단 2. 해부학적 진단 3. 숙주 인자가 있습니다. 앞에 나왔던 감염병 성립의 3인자와 헷갈리면 안 됩니다.
+7) 감염병 진단의 3요소 (주관식)19, 21王Pま 20, 22, 23Pま
+1. 미생물학적 진단 2. 해부학적 진단 3. 숙주인자
+pf) 적절한 진단, 적절한 항생제, 치료를 위해... (순서는 중요하지 않음)
+미생물학적 진단 (Microbiologic Diagnosis)
+Etiologic diagnosis
+- 원인 미생물이 무엇인가?
+단순히 폐렴이라고 하는 것은 해부학적 진단임.
+원인균에 따라 항생제가 다름.
+Klebsiella pneumoniae / Streptococcus Pneumoniae
+해부학적 진단 / 임상증후군
+(Anatomical Diagnosis)
+Site of Infection
+- 감염부위가 어디어디인가?
+; 질환이 미생물이 무엇인가에 따라 달라진다
+- S. aureus bacteremia
+-> 고름만있을 수도 / infective endocarditis
+-> 같은 균이라도 해부학적 위치에 따라 다름.
+- Methicillin-resistant Staphylococcus aureus의 경우 nafcillin, cefazolin 두 가지 가능.
+하지만 머리 쪽은 nafcillin만. cefazolin은 BBB 통과 못함.
+숙주인자
+(Host Factor) 22Pま
+숙주의 특성
+- 왜 이런 감염병이 생겼는가
+; 숙주상태가 어떤지에 따라 달라진다
+pregnancy, 면역력, 소아 등등
+임신 여부, 성인/소아, 몸무게, 면역상태, 뼈/인공관절 등
+∴ 같은 균이라도 해부학적으로 어느 부위 감염인지 진단해야 함. 반대로 같은 폐렴, 같은 뇌수막염 같은 질환이더라도 환자들끼리 치료가 동일하지 않다. 원인균에 따라서 달라진다.
+pf) 항생제를 쓴다는 것이 중요한 것이 아니라, 적절한 항생제를 골라 써야 한다는 것이 중요하다.
+관련 병원균은 Clostridium difficile로 metronidazole (oral or IV) 혹은 severe한 경우 vancomycin (oral)을 사용해 치료합니다.
+Inflammatory diarrhea
+Mechanism
+Pathogens 20Pま
+Invasion
+(or cytotoxin)
+Shigella, Salmonella,
+Campylobacter, EHEC, EIEC,
+Yersinia enterocolitica,
+Vibrio parahaemolyticus,
+Clostridium difficile, 21Pま23Pま1
+Entamoeba histolytica (곤충)
+Penetrating
+Salmonella typhi,
+Y. enterocolitica 이 둘은 invasion, penetrating 둘 다 한다
+⟶ Invasion, Penetrating을 했기 때문에 항생제 투여가 꼭 필요하다.
+v. parahaemolyticus는 inflammatory diarrhea, v. cholerae는 non-inflammatory diarrhea
+21Pまclostridium difficile은 invasion에 속하는 다른 pathogens과 성격이 아예 다름 (clostridium difficile은 다른 이유로 항생제를 썼던 환자의 장내에서 normal flora의 균형이 깨지면서 clostridium difficile toxin만 왕성해져서 diarrhea를 일으키는 경우이다. 즉, 먹는 것을 매개로 들어와서 장내에 infectious diarrhea를 일으키는 질환들과 감염경로에서 차이가 있다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성시, 균 확인(Culture) 및 항생제 결정.
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21ま22ま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま
+<22 기출>
+60
+72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
+혈액검사: 백혈구 24,000/㎣, 혈색소 10.0g/dL, 혈소판, 80,000/㎣, 크레아티닌 2.5mg/dl
+① 정주 Vancomycin
+② Gancyclovir
+③ 경구 Vancomycin
+④ Loperamide
+⑤ Ciprofloxacin
+답: ③
+69
+85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+13-2
+75세 남자, 설사로 병원 방문했다. 중이염으로 항생제 복용중이었다. 설사는 코처럼 끈적하고 줄줄 흘러나왔다. 치료제는?
+① IV Vancomycin
+② PO Vancomycin
+③ IV Ciprofloxacin
+④ PO Ciprofloxacin
+⑤ IV Ceftriaxone
+답 : ②
+13-1은 물 같은 설사인데 이 복원에서는 코처럼 끈적한 설사라고 해서 혼란이 있습니다.
+C. difficile의 경우 수양성 설사가 대부분이나, 선지 구성을 보았을 때 IV냐 PO냐를 따지는 것이 중요해 보이므로 해당 내용은 C. difficile인 것 같습니다.
+세균성 이질의 경우 수양성 설사로 시작해서 점액, 농 및 혈액성으로 변하기는 하나 가능한 항생제를 사용하지 않으므로 세균성 이질은 해당하지 않는 것 같습니다.
+C. difficile 관련 내용은 13-1을 참고해주세요.
+관련 이론으로 문경래 교수님 세균성 이질 내용을 첨부해놓겠습니다.
+10. 세균 이질(Shigellosis, Bacillary dysentery) 王王ま06ま09ま11ま12ま14ま16ま17ま18ま19ま20ま21ま22ま
+- 균이 조금만 들어와도 발병가능 매우 강력한 균 Pま
+- 급성 침습 장 감염을 일으키며 흔히 혈성 설사를 보인다.
+- 이질 : 발열, 복부경련 직장통, 점액변을 동반한 혈성 설사를 보이는 증후군
+1) 원인
+Group A : S. dysenteri (많은 exotoxin을 만들어 가장 중한 경과)
+B : S. flexneri (개발도상국에서 가장 흔한 균 → 과거의 우리나라에서 흔했음
+D : S. sonnei (선진국형, 점차 빈도가 늘고 있다) : 현재의 우리나라에서 가장 흔함
+2) 역학 및 병인
+- 호발연령 2-3세, 분-구강전파, 사람-사람전파, 수인성 식품매개성, 가족 내, 수용소 및 탁아소내 발병 집단급식 확산 후 S. sonnei에 의한 이질 유행
+- 적은 양(수십마리)의 균으로도 전파 가능 : 고병원성 (전염력 강함)
+- 대장상피 침입 : shigatoxin 생성
+- 주병소 - 하부대장(rectosigmoid colon) : 세균성 설사의 전형적인 소견 (mucoid, 변양이 적고, 열이 난다.) - 혈변, tenesmus, 등의 증상 나타난다.
+3) 증상
+① 잠복기 후(12시간~수일) 심한 복통, 구토, 식욕저하, 독성, 긴박감, 배변 시 통증, 변량 저하
+② 복부팽만, 통각, 장음항진, 수진 시 직장에 통각
+③ 설사 : 다량의 수양성으로 시작하여 점액, 농 및 혈액성으로 변함,
+tenesmus(이급후증 ∵대장염증) - 염증으로 인한 괄약근의 약화로 변의를 자꾸 느낌
+④ 신경계 증상 : 가장 흔한 장외 소견 ex) 경련, 두통, 기면 혼돈, 경부강직
+⇒ 원인 : shigatoxin 때문 X Pま
+-> 저칼슘증과 저나트륨증과 관련 (전해질 균형 문제)
+4) 합병증 (국시단골)
+- 탈수 : 가장 흔한 합병증, 신부전 및 사망의 원인 Pま
+cf. 급성설사의 합병증 : 탈수/ 만성설사의 합병증 : 영양결핍
+- 드물게 SIADH, 패혈증, 파종성 혈관내 응고(DIC), 용혈, 용혈성 요독 증후군 23Pま
+hemolytic uremic syndrome : 적혈구 모양이 깨져 helmet cell 모양, 혈소판 감소
+⇒혈액성 설사를 하는 경우 요독증후군이 올 수 있음을 환자 및 보호자에게 주지시킬 것!
+ex) 설사를 하는 환자에서 소변이 안나가고, amenia가 있고 helmet cell이 관찰되고 patlet가 감소되어있다. 원인은?
+->E. coli O157(가장 흔함), Shigella
+5) 진단 - 대변 내 백혈구 및 적혈구 검사
+: 말초혈액에서 심한 좌방이동을 겸한 백혈구 증가증 (Bandemia) 나타남 (미성숙 백혈구 ↑)
+= band form neutrophil
+- 대변 배양 검사 : 확진
+6) 치료 王王ま06ま09ま11ま12ま14ま16ま17ま18ま19ま20ま21ま22ま
+① 수분과 전해질의 교정(급성설사의 경우), 장운동 지연시키는 약제는 금기 ex)loperamide
+② Ampicillin, Bactrim : 내성균이 증가하고 있으므로 항생제 감수성 검사 후 사용
+③ 주요 치료약 : Ceftriaxone, Cefixime, 다른 3세대 경구용 cephalosporine
+세균성 설사는 가능하면 항생제를 사용하지 않는다.(내성 때문)
+7) 예방
+- 격리, 손 닦는 것이 중요함 (∵ 전염력↑)
+- 영, 유아에게 모유를 먹인다.
+제 4장. 세균감염
+1. 포도알균 감염(Staphylococcal infection)
+1) 원인 및 병인론
+(1) 외독소(exotoxin) : Hemolysin αβγδ, Leukocidin
+Exfoliative toxin (SSSS, scarletiniform rash) *피부 탈락
+Enterotoxin - food poisoning
+TSST-1 (toxic shock syndrome toxin-1) *피부 벗겨짐
+(2) 효소(enzyme) : Coagulase, Penicillinase 또는 β-lactamase, Protease
+포도알균
+황색 포도 알균 (S. aureus) 감염 20Pま
+1) 감염 형태
+ⅰ. 피부 및 연조직 : 종기(furuncle), 종창(carbuncle) 종기가 커진 것이 종창
+ⅱ. 폐렴 : 진행속도가 빠르고 기루(pneumatocele), 기흉, 농흉을 유발
+ⅲ. 패혈증 : 비인후 집락에서부터 균 침투 - 심내막염, 폐렴, 골 및 관절 감염
+2) 치료
+감염된 이물질(Catheter), 농을
+methicillin, nafcillin, cloxacillin, amoxicillin + clavulanate
+또는 2세대 cephalaosporin(3세대는 안됨)
+MRSA - vancomycin, teicoplanin, clindamycin 도 효과적일 수 있다.
+3) 독소 매개형 증후군 22Pま,22ま, 23Pま
+① 식중독 20Pま21Pま
+: 독소 섭취 후 2-7시간 내에 갑작스런(잠복기 짧음) 구토, 설사 동반, 발열 없으며 12-24시간
+내에 증상 소실, 드물게 쇼크 사망 (대부분 24시간 내에 빠르게 회복)
+ex) 단체로 김밥을 먹고 6시간 후 구토와 설사, 열은 없음
+→ Staphylococcal food poisoning 17ま,19Pま
+잠복기 2~3일 열이 심하고 토사곽란 → Salmonella food poisoning 잠복기가 중요
+겨울철 식중독 (심한 구토, 열은 거의 없고 설사는 하루, 이틀만에 좋아짐) → Norovirus
+통조림 등을 섭취 후 식중독 → botulinum toxin
+② 포도알균 화상피부 증후군(Staphylococcal Scald Skin Syndrome:4S)
+: exfoliative toxin이 유발하는 질환, 신생아 증상이 매우 심함, 동통을 동반하는 발적된 피부
+소견과 Nikolsky 징후 양성반응
+Nikolsky sign : 피부를 문지르면 피부가 벗겨진다.
+Staphylococcal Scald Skin Syndrome : 4S S. pneumonia
+⇒ burn과 동일 처치
+오른쪽 그림 : mediastinum이 왼쪽으로 밀림. 오른쪽에 pneumatocele
+원인은 Sarcosuchus, 치료는 meticillin, nafcillin, 저항성이 있으면 vancomycin
+폐염인데 안 좋아지면 응급이라 8시간마다 X-ray찍어야 한다.
+③ 독성 쇼크 중후군 (Toxic Shock Syndrome) TSS. 대부분 언급
+⒈ 원인
+- 15-25세의 월경을 하고 있는 여성에서 오며(95%), 탐폰 사용과 관련
+- S. aureus에서 분비되는 toxic shock syndrome toxin-1에 의함
+- TSST-1가 IL-1, TNF를 활성화하여 shock을 유발
+⒉ 임상 및 검사소견 --- Major criteria : 급성 발열, 발진, 저혈압
+⒊ 예방과 치료
+- 여성에서 생리대 탐폰을 사용 금한다.
+- 적극적인 수액요법 19Pま
+- β-lactamase 내성 penicillin 사용
+- 질 배액 감염부위의 배농, 질내 이물제거
+4) Coagulase 음성 포도알포균 감염 (CONS)
+균혈증, 심내막염, 카테터 감염, 요로감염
+S. epdermidis, 몸 안에 삽입하는 장치와 관련하여 감염을 일으킴.
+- 치료 : Vancomycin, teicoplanin
+주로 중요한 건 coagulase 양성. CONS는 심하지 않다.
+<17년도 기출문제>
+55. 10세 남아가 친구들과 김밥을 사먹고 6시간 후부터 배가 아프고 토하고, 수양성 설사를 하여 병원에 열은 없었다. 수액치료를 받고 호전되어 2일 후에 퇴원하였다. 친구들도 같은 증상이 있었다. 진단은?
+① 로타 바이러스
+② 살모넬라 식중독
+③ 보툴리누스 중독
+④ 포도알균 식중독
+⑤ 위막성 장염
+답 : ④
+<16년도 이전 기출문제>
+50. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물에 부패하기 쉬운 여름철에 유행한다.
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 깨끗이 씻어 먹으면 감염의 위험이 낮아진다.
+3) 항생제 투여는 필요하지 않다.
+4) 잠복기는 보통 7일~10일이다.
+5) 백신을 접종하면 발생율을 감소시킬 수 있다.
+정답: 3번 (문경래 교수님)
+①× 일명 겨울철 구토병으로 주로 1~2월에 유행한다. (겨울철 - 노로바이러스)
+②× 식수 염소 농도(10ppm 이하)에서 생존가능하기 때문에 흐르는 물에 굴을 씻는다고 바이러스가 죽지 않는다.
+④× 잠복기는 1~2일 이내
+⑤× 백신 예방접종은 로타, 노로는 백신 없음
+11. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물이 부패하기 쉬운 여름철에 유행한다
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 굴을 씻어 먹으면 감염의 위험이 낮아진다
+3) 항생제 투여는 필요하지 않다
+4) 잠복기는 보통 7~10일이다
+5) 백신을 접종하면 발생율을 감소시킬 수 있다
+해설: 13년도 문제 그대로 출제.
+정답: ③ 항생제 사용안함, 탈수예방 위해 수액 공급
+①× 일명 겨울철 구토병으로 주로 1~2월에 유행한다. (겨울철 - 노로바이러스)
+②× 식수 염소 농도(10ppm 이하)에서 생존가능하기 때문에 흐르는 물에 굴을 씻는다고 바이러스가 죽지 않는다.
+④× 잠복기는 1~3일 이내
+⑤× 백신 예방접종은 로타, 노로는 백신 없음
+12ま_17. / 11ま_58. / 10ま_7.
+15세 소아가 단체 급식을 하고 나서 36시간 후에 미열이 나고 수차례 토하여 병원에 왔다. 설사는 없었으며 하루정도 지난 후에 회복 되었다. 같이 식사를 했던 친구들도 같은 증상을 보였다고 한다. 가장 가능성 있는 원인 병원체는?
+➀ 보툴리누스
+➁ 살모넬라균
+➂ 노로바이러스
+➃ 로타바이러스
+➄ 아데노바이러스
+09ま_38. / 08ま_16. / 07ま_13.
+8세 소아가 12월 초에 하루전부터 미열이 있으면서 심하게 토하기 시작하여 탈수가 되어 병원에 왔다. 수양성 설사를 두차례 했다고 한다. 같은 반 짝궁도 3일전에 같은 증상이 있었다고 한다. 가능성이 높은 원인 병원체는?
+➀ 장바이러스
+➁ 아데노바이러스
+➂ E.Coli O157
+➃ 노로바이러스
+➄ 로타바이러스
+09ま_27. / 08ま_22.
+유치원생들이 점심으로 김밥을 먹은 후 10시간이 지나 배가 아프고 토하고 수분이 많은 설사를 하여 입원했다. 증세가 호전되어 하루 후에 대부분 귀가 하였다. 원인은?
+➀ 포도알균 식중독
+➁ 살모렐라 식중독
+➂ 보툴리누스 식중독
+➃ 세균성 이질
+➄ 거짓말 잘룩 결장염
+-------------------------------------------------------------------------
+12ま_17. / 11ま_58. / 10ま_7. 답➂
+09ま_38. / 08ま_16. / 07ま_13. 답➃
+- 8세, 심한 구토로 보아 노로가 맞는 듯
+09ま_27. / 08ま_22. / 07ま_9. 답➀
+- 08,07년에는 잠복기 4hr으로 나왔네요. ^^
+- 07년에는 김밥에 어묵까지 먹었네요..ㅋㅋ
+13ま_44. 초등학생들이 집단 급식을 한 후 6시간 후부터 복통을 배가 아프고 토하고 수분이 많은 설사를 하여 입원했다. 열은 없었다. 증세가 호전되어 하루 후에 대부분 귀가하였다. 원인병원체는?
+1) 보툴리누스
+2) 이질균
+3) 살모넬라
+4) 포도알균
+5) 로타바이러스
+<포도알균에 의한 식중독>
+- 잠복기 2~8hr
+- enterotoxin (heat stable) in the food
+- 열은 없거나 미열
+- 균의 증식과는 무관하므로 특별한 치료 없이 좋아짐 (24시간 내에 회복)
+- stool test에서 WBC (-)
+답 ④
+13ま_72. 32세 남자가 갑자기 구토, 복통, 설사가 발생하여 응급실로 내원하였다. 3시간 전 친구들과 샐러드를 먹었는데 같이 먹은 친구들도 비슷한 증상이 발생하였다고 한다. 가장 가능성이 높은 원인균은?
+1) C. perfingens
+2) S. dysenteriae
+3) S. typhi
+4) S. aureus
+5) E. coli
+3시간 만에 증상이 나타났으므로 이미 만들어진(preformed) toxin에 의한 것으로 생각
+•2시간 미만 : heavy metals, chemicals, mushrooms
+•1~7시간 : S.aureus, B.cereus, Anisakis
+•8~14시간 : Anisakis, C.perfringens, B.cereus
+•14 시간 이상 : Norwalk agent, ETEC, V.cholerae, G.lambia
+답 ④
+13ま_73. 결혼식 피로연에 참석했던 20명의 사람들이 피로연이 끝나고 4시간 후 설사, 복통, 발열 등의 증상을 호소하며 단체로 병원에 방문하였다. 우선적으로 시행해야 할 치료는?
+1) 수분 공급
+2) 항생제 투여
+3) 혈액배양검사
+4) 진통제 투여
+5) 항구토제 투여
+수액 공급은 필수, 지사제는 환자가 힘들어할 경우 사용 가능, 항생제는 쓰지 않음.
+답 ①
+13ま_주12. S.aureus 에 의한 Toxic Shock Syndrome을 일으키는 toxin의 이름은?
+답> TSST-1 (toxic shock syndrome toxin-1)
+16
+37세 남자가 3일 전부터 물설사를 하였고 2일 전 부터 열이났다. 혈압 120/80 mm/Hg, 맥박 110회/분, 호흡 18회/분, 체온 38.1C였다. 왼쪽 아랫배에 압통이 있었다. 대변펴바른 표본검사에서 (백혈: 나) 다수관찰되었다. 치료는?
+① 아목시실린(amoxiclin)
+② 독시사이클린(docycycline)+ceftiraxone
+③ 메트로니다졸(metronidazole)+ ciprofloxacin
+④ 시프로플롯사신(ciprofloxacin)
+⑤ 트리메토프림-술파메톡사졸 (trimethoprim-sulfamethoxazole)
+답 : ④
+대변펴바른표본검사에서 백혈구과 관찰되었으므로 inflammatory diarrhea입니다.
+C. difficile 제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone을 경험적 항생제로 사용합니다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성시, 균 확인(Culture) 및 항생제 결정.
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21ま22ま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま
+합병증: 탈수, SIADH, 패혈증, DIC, 용혈, 용혈성 요독 증후군
+치료: 수분, 전해질 공급 (장 운동 지연제는 X)
+해설
+23, 22, 21, 20, 19, 18, 17, 14, 12, 11, 09, 06년도 동일하게 출제된 문제입니다.
+증상(대변 내 WBC(+), 혈변, 후미증)을 주고 항상 치료법을 묻습니다. 위의 내용 외워주세요.
+10. 세균 이질(Shigellosis, Bacillary dysentery) 王王ま06ま09ま11ま12ま14ま16ま17ま18ま19ま20ま21ま22ま
+- 균이 조금만 들어와도 발병가능 매우 강력한 균 Pま
+- 급성 침습 장 감염을 일으키며 흔히 혈성 설사를 보인다.
+- 이질 : 발열, 복부경련 직장통, 점액변을 동반한 혈성 설사를 보이는 증후군
+1) 원인
+Group A : S. dysenteri (많은 exotoxin을 만들어 가장 중한 경과)
+B : S. flexneri (개발도상국에서 가장 흔한 균 → 과거의 우리나라에서 흔했음
+D : S. sonnei (선진국형, 점차 빈도가 늘고 있다) : 현재의 우리나라에서 가장 흔함
+2) 역학 및 병인
+- 호발연령 2-3세, 분-구강전파, 사람-사람전파, 수인성 식품매개성, 가족 내, 수용소 및 탁아소내 발병 집단급식 확산 후 S. sonnei에 의한 이질 유행
+- 적은 양(수십마리)의 균으로도 전파 가능 : 고병원성 (전염력 강함)
+- 대장상피 침입 : shigatoxin 생성
+- 주병소 - 하부대장(rectosigmoid colon) : 세균성 설사의 전형적인 소견 (mucoid, 변양이 적고, 열이 난다.) - 혈변, tenesmus, 등의 증상 나타난다.
+3) 증상
+① 잠복기 후(12시간~수일) 심한 복통, 구토, 식욕저하, 독성, 긴박감, 배변 시 통증, 변량 저하
+② 복부팽만, 통각, 장음항진, 수진 시 직장에 통각
+③ 설사 : 다량의 수양성으로 시작하여 점액, 농 및 혈액성으로 변함,
+tenesmus(이급후증 ∵대장염증) - 염증으로 인한 괄약근의 약화로 변의를 자꾸 느낌
+④ 신경계 증상 : 가장 흔한 장외 소견 ex) 경련, 두통, 기면 혼돈, 경부강직
+⇒ 원인 : shigatoxin 때문 X Pま
+-> 저칼슘증과 저나트륨증과 관련 (전해질 균형 문제)
+4) 합병증 (국시단골)
+- 탈수 : 가장 흔한 합병증, 신부전 및 사망의 원인 Pま
+cf. 급성설사의 합병증 : 탈수/ 만성설사의 합병증 : 영양결핍
+- 드물게 SIADH, 패혈증, 파종성 혈관내 응고(DIC), 용혈, 용혈성 요독 증후군 23Pま
+hemolytic uremic syndrome : 적혈구 모양이 깨져 helmet cell 모양, 혈소판 감소
+⇒혈액성 설사를 하는 경우 요독증후군이 올 수 있음을 환자 및 보호자에게 주지시킬 것!
+ex) 설사를 하는 환자에서 소변이 안나가고, amenia가 있고 helmet cell이 관찰되고 patlet가 감소되어있다. 원인은?
+->E. coli O157(가장 흔함), Shigella
+5) 진단 - 대변 내 백혈구 및 적혈구 검사
+: 말초혈액에서 심한 좌방이동을 겸한 백혈구 증가증 (Bandemia) 나타남 (미성숙 백혈구 ↑)
+= band form neutrophil
+- 대변 배양 검사 : 확진
+6) 치료 王王ま06ま09ま11ま12ま14ま16ま17ま18ま19ま20ま21ま22ま
+① 수분과 전해질의 교정(급성설사의 경우), 장운동 지연시키는 약제는 금기 ex)loperamide
+② Ampicillin, Bactrim : 내성균이 증가하고 있으므로 항생제 감수성 검사 후 사용
+③ 주요 치료약 : Ceftriaxone, Cefixime, 다른 3세대 경구용 cephalosporine
+세균성 설사는 가능하면 항생제를 사용하지 않는다.(내성 때문)
+7) 예방
+- 격리, 손 닦는 것이 중요함 (∵ 전염력↑)
+- 영, 유아에게 모유를 먹인다.
+1) 주로 사람에게 감염을 일으킨다. (시험에는 대부분 생후 1년된 영아)
+2) 온대지방에서는 겨울철 (1, 2월에 호발), 3개월 ~ 2세 미만에 호발 : 백신은 2-6개월에
+12월부터 증가하기 시작하여 2-3월 가장 높은 검출율을 나타내고 5월까지 유행 (습도와 관계가 있다고 함)
+3) 48시간의 잠복기, 중등도의 열, 구토로 증상이 시작하여 이어서 수양성 설사
+(예전에는 pseudocholera 라고 불림)
+4) 설사는 5-7일 지속한다. *설사가 주 증상
+5) 소장의 융모 끝의 세포를 감염시켜 파괴시킨다(villous atrophy). 소장 내 수분의 흡수에 장애를 받으며,
+↳=microvilli를 감염시킨다. lactose 같은 복합 탄수화물의 흡수에 장애를 받는다. -> ∴ 설사가 생김
+큰 소아 및 성인에 호발, 겨울철 식중독(초겨울), 설사보다 구토가 심하다. (하루이틀 뒤 좋아진다.)
+생굴, 오염된 야채, 식수
+백신이 없다. 겨울철 식중독 주의보가 나오면 거의 노로바이러스 (전염성 강함)
+로타바이러스보다 한달 정도 빠른 11월경부터 증가하기 시작하여 12-1월 가장 높은 검출율을 나타낸다
+*질병 관리청에서 rotavirus, adenovirus, norovirus, astrovirus에 대한 검사를 한다.
+**VP4, VP7 언급하심
+*로타바이러스
+분변 경구 감염, 잠복기 1-3일, fever, vomiting, diarrhea가 나타난다.
+아래는 교수님이 직접 보여주신 표는 아니지만 참고하여 공부하면 도움이 될 것 같습니다.
+로타바이러스와 노로바이러스 차이점을 아는 것이 중요!! 16,17,18,19pま
+Rotavirus
+Norovirus
+나이
+영, 유아에 발생 (어린애들)
+유아, 아동, 성인 모두
+발열
+흔함
+가끔 있음
+계절
+초겨울 (감기로 증상 시작)
+겨울철 식중독이라 불림
+설사 vs 구토
+구토로 시작해서 설사가 심함
+설사도 있으나 구토가 심함
+잠복기
+1-3일
+12-48시간
+발병
+1주일(5-7일)
+1-3일
+예방접종
+함 (어린나이에 해야 함)
+안 함
+(그동안의 야마에서는 노로바이러스의 잠복기가 1~3일이라고 되어있었지만, 교수님께서 노로바이러스의 잠복기는 12시간 정도라고 언급하셨습니다.)
+그 외에 내용은..
+Rotavirus는 공기, 전파 감염이고, 바이러스 모양이 중심에 core가 있는 바퀴모양이고...
+증상이 fever, vomitting, diarrhea 라는 것 정도만 알아두시면 될 듯 하네요.
+26. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+① 주로 음식물에 부패하기 쉬운 여름철에 유행한다.
+② 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 깨끗이 씻어 먹으면 감염의 위험이 낮아진다.
+③ 항생제 투여는 필요하지 않다.
+④ 잠복기는 보통 7일~10일이다.
+⑤ 백신을 접종하면 발생율을 감소시킬 수 있다.
+정답: ③
+50. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물에 부패하기 쉬운 여름철에 유행한다.
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 깨끗이 씻어 먹으면 감염의 위험이 낮아진다.
+3) 항생제 투여는 필요하지 않다.
+4) 잠복기는 보통 7일~10일이다.
+5) 백신을 접종하면 발생율을 감소시킬 수 있다.
+정답: 3번 (문경래 교수님)
+14기출
+11. 노로바이러스에 의한 설사에 관한 옳은 설명은?
+1) 주로 음식물이 부패하기 쉬운 여름철에 유행한다
+2) 낮은 염산 농도에서도 바이러스가 죽기 때문에 굴을 흐르는 물에 굴을 씻어 먹으면 감염의 위험이 낮아진다
+3) 항생제 투여는 필요하지 않다
+4) 잠복기는 보통 7~10일이다
+5) 백신을 접종하면 발생율을 감소시킬 수 있다
+정답: ③
+15세 소아가 단체 급식을 하고 나서 36시간 후에 미열이 나고 수차례 토하여 병원에 왔다. 설사는 없었으며 하루정도 지난 후에 회복 되었다. 같이 식사를 했던 친구들도 같은 증상을 보였다고 한다. 가장 가능성 있는 원인 병원체는?
+➀ 보툴리누스
+➁ 살모넬라균
+➂ 노로바이러스
+➃ 로타바이러스
+➄ 아데노바이러스
+정답 3
+09ま_38. / 08ま_16. / 07ま_13.
+8세 소아가 12월 초에 하루전부터 미열이 있으면서 심하게 토하기 시작하여 탈수가 되어 병원에 왔다. 수양성 설사를 두차례 했다고 한다. 같은 반 짝궁도 3일전에 같은 증상이 있었다고 한다. 가능성이 높은 원인 병원체는?
+➀ 장바이러스
+➁ 아데노바이러스
+➂ E.Coli O157
+➃ 노로바이러스
+➄ 로타바이러스
+정답 4
+09ま_27. / 08ま_22.
+유치원생들이 점심으로 김밥을 먹은 후 10시간이 지나 배가 아프고 토하고 수분이 많은 설사를 하여 입원했다. 증세가 호전되어 하루 후에 대부분 귀가 하였다. 원인은?
+➀ 포도알균 식중독
+➁ 살모렐라 식중독
+➂ 보툴리누스 식중독
+➃ 세균성 이질
+➄ 거짓말 잘룩 결장염
+정답 1
+60
+72세 여자가 5일 전부터 물 설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 100회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
+혈액검사: 백혈구 24,000/㎣, 혈색소 10.0g/dL, 혈소판, 80,000/㎣, 크레아티닌 2.5mg/dl
+① 정주 Vancomycin
+② Gancyclovir
+③ 경구 Vancomycin
+④ Loperamide
+⑤ Ciprofloxacin
+답: ③
+김다영P-세균성설사
+이 문제도 강의안 문제를 그대로 내셨습니다! 환자는 폐렴으로 항생제를 복용 중이었습니다. 항생제로 인해 장 내의 normal flora가 죽고 장내 상재균인 C. difficile이 과성장하게 됩니다. 이로 인해 물설사를 하게 되고, 발열, 백혈구 수치 증가 등이 나타나게 됩니다. 치료는 원인 항생제를 중단하고, 경구 vancomycin(severe한 경우)혹은 metronidazole(mild한 경우)을 사용하게 됩니다.
+clostridium difficile
+항생제 사용 후 원래 세균들은 죽고 장내 상재균인 C. difficile 균의 과 성장
+병원에서 발생하는 설사의 가장 흔한 원인균 (15-20%)
+입원환자 유병률 0,3-0,8% 병원, 지역마다 차이 있음
+단순장염부터 위막성 대장염 및 중독성 거대 결장에 이르기까지 임상양상 다양
+기전
+세균이 toxin A (endotoxin)와 toxin B (cytotoxin) 방출
+→mucosal damage & inflammation
+원인이 되는 흔한 항생제
+ampicillin, amoxicillin, clindamycin, cephalosporin 모든 항생제가 CDAD 일으킬 수 있음
+임상양상
+watery diarrhea, fever, leukocytosis, abdominal pain
+진단
+stool culture, PCR, ELISA(toxin 확인)
+endoscopy, sigmoidoscopy: pseudomembrane을 육안으로 확인
+치료
+원인 항생제 중단 22Pま
+metronidazole, po vancomycin,(우리나라에서 많이 사용) cholestyramine 등
+47. 72세 여자가 5일 전부터 물설사를 해서 병원에 왔다. 10일 전부터 폐렴으로 항생제를 복용 중이었다. 혈압 100/60 mmHg, 맥박 110회/분, 호흡 28회/분, 체온 38.1℃였다. 대장내시경검사 사진(사진34)이다. 혈액검사 결과는 다음과 같았다. 치료는?
+1) 비스무트(bismuth)
+2) 간시클로버(gancyclovir)
+3) 반코마이신(vancomycin)
+4) 로페라마이드(loperamide)
+5) 시프로플록사신(ciprofloxacin)
+5일 전부터 물설사
+폐렴으로 항생제 복용함
+체온이 높음
+내시경 검사상 위막 확인함
+백혈구 수치 높음
+크레아틴 수치 높음
+→CDAD를 강하게 의심
+⇒경구 반코마이신으로 치료
+정답 3번
+대변에 백혈구가 보이는 것으로 보아 감염성 설사입니다. 인도, 태국 여행은 samonella typhi를 의심할 수 있습니다. 대변 백혈구 검사 양성 시 균을 배양하여 확인하고 항생제를 결정합니다. 이 때 c. diffile이 의심되는 경우 metronidazole을 사용하고 이외의 경우에는 경험적으로 ciprofloxacin, ceftriaxone 투여합니다.
+[장티푸스] Typhoid fever 20ま
+1. 원인 및 역학
+1) Salmonella typhi (장티푸스)
+- (cf) S.paratyphi A, B : 파라티푸스
+2) 1종 전염병 : 즉시 신고 및 격리
+3) fecal to oral transmission
+4) 사람만이 유일한 숙주(사람 간 전파!)
+5) 1~4%는 장기보균자 (담낭)
+2. 임상양상
+1) 잠복기 ：1~3주
+(보통 설사를 해서 환자들이 병원에 오면 최근에 먹은 음식을 생각하지만, 장티푸스같은 경우는 수일전 먹었던 음식도 고려해야한다.)
+2) 발열 (설사는 1/3에서만 나타남)
+3) 상대적 서맥(relative bradycardia) 20pま21Pま
+: 열이 올라도 HR가 오르지 않음
+(EX- 1도가 오르면 맥박은 10회 이상 올라감
+39도에서도 맥박수 80회 / 원래 100회여야함)
+4) 장미진(rose spot) : 1주 말 (2~3일 후 소실)
+특이적인 증상이 아니므로 중요하지 않다
+5) 전신성 혈관내 응고증(DIC), 중추신경계 장애 (교수님께서는 합병증으로 한꺼번에 묶어서 설명하셨습니다.)
+6) 합병증 : 급성 담낭염, 장출혈/천공 (가장 흔한 complication)
+[relative bradycardia]21Pま
+장미진
+- 체온이 오르는 것에 비해 맥박이 많이 오르지 않음 ⟶ 장티푸스
+3. 진단
+1) widal test : 민감도/특이도 낮음 (장티푸스 검사에 더 이상 사용되지 않는다)
+2) 배양검사(확진) 20pま21Pま20ま : blood culture에서 자라는지 stool culture에서 자라는지가 중요, (장티푸스가 의심되는데 여기서 균이 자라지 않으면 urine culture나 bone marrow culture을 할 수도 있다.)
+5. 치료 및 예방
+1) 수액요법
+- oral hydration 추천
+2) 항생제 치료 19ま20ま
+- ciprofloxacin 또는 ceftriaxone(경험적 항생제)
+우리나라에서 발생하는 장티푸스는 두가지 항생제 다 치료가 성공적이지만 외국에서 발생한 장티푸스는 항생제에 내성이 생긴 경우가 많다. culture해서 항생제 감수성검사 필수로 해야한다.
+3) 장내 배설물 격리 ⇒ 가족끼리도 화장실 따로 써야!!
+- 치료 종료 48시간 후부터 24시간 간격으로 3회 배양검사 음성일 때까지
+4) 백신
+- 비경구용(주사) 아단위백신 (Vi capsular polysaccharide vaccine)
+- 경구용 약독화 생백신 (Ty21a)
+(요즘에는 비경구용 백신을 투여하고 있고, 2-3년 정도 효과가 있다. 우리나라에 살고 있는 경우에는 장티푸스 백신이 필요하지 않지만 동남아시아나 아프리카 여행시 예방 접종이 권유된다. 백신 맞아도 걸릴 확률 50%)
+<20 기출>
+#윤나라p-infectious diarrhea(감염성 설사)
+대변 펴바른 검사에서 WBC가 관찰되었다는 것은 감염성 설사임을 의미합니다. 아직 병원체가 뭔지 정확히 모르기 때문에 감염성 설사의 경험적 항생제인 ciprofloxacin을 투여해야 합니다. 만약 선지에 ciprofloxacin이 없으면 ceftriaxone을 골라주시면 됩니다.
+수업 중 풀어주셨던 국시 예제와 매우 유사한 문제입니다. 다만 감염성 설사의 치료법은 이론 설명하실 때는 언급이 없으셨고 문제 풀 때에만 말씀해주셨네요.
+61
+35세 남자가 설사, 복통, 구토를 호소하며 병원에 왔다. 점심으로 김밥을 먹었고 4시경부터 발생하였다고 한다. 혀가 말라보였다. 동료들도 비슷한 증상을 보인다고 하였다. 치료는?
+① ciprofloxacin
+② ceftriaxone
+③ normal saline
+④ metronidazole
+⑤ vancomycin
+답 : ③
+거의 매년 동일한 기출문제입니다!
+점심 식사 후 4시경부터 증상이 발생하였으므로, 잠복기가 1-7시간에 해당하는 S. aureus를 의심할 수 있습니다. 혀가 말라 보이는 탈수 증상이 보이므로 normal saline을 주면 됩니다.
+[감염성 설사] Infectious diarrhea
+(1) (남자 환자) 추가로 질문해야할 사항은?
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) toxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 18pま 17ま 19ま 21Pま(잠복기 시간에 맞춰 알기)
+(위 남자 환자 증례가 시험 문제에 나올 시 S. aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+(장을 자극하는 물질들)
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 수액(normal saline, 필수)20ま,
+지사제(선택적, 환자 증상 완화해줄 때 사용)
+항생제X (Toxin에 의한 것은 항생제 투여 X)
+<20,19,17년도 기출 동일>
+<2018>
+59
+32세 여자가 2시간 전부터 5차례 물설사를 하여 병원에 왔다. 6시간 전에 회사 수련회에서 김밥을 먹었다고 하며 동일한 증상을 보이는 동료들도 있다고 한다. 원인균은?
+① 황색포도알균
+② 장염비브리오균
+③ 클로스트리디움 디피실레
+④ 로타바이러스
+⑤ 노로바이러스
+답 : ①
+6시간 전에서 김밥을 먹었다는 것으로 보아 잠복기가 1-7시간인 황색포도알균이 답입니다.
+63
+20세 여성이 인도를 여행하고 귀국한 뒤에 고열과 설사증상이 있었다. 처방약제로 적절한 것은?
+① cefazolin
+② penicillin
+③ ceftriaxone
+④ tetracycline
+⑤ aminoglycoside
+답 : ③
+그동안의 기출문제와 유사하지만, 대변 펴바른 검사소견은 생략되었습니다. 하지만 인도를 여행하고 귀국한 뒤에 고열과 설사증상이 있었다는 것으로 보아 감염성 설사 infectious diarrhea를 유추할 수 있습니다. 치료는 경험적 항생제인 ciprofloxacin or ceftriaxone입니다.
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성시, 균 확인(Culture) 및 항생제 결정.
+C.difficile 치료는 metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral) 21Pま
+C.difficile제외 나머지 invasion 세균들은 ciprofloxacin, ceftriaxone 투여!!(경험적 항생제로 사용)21Pま
+<20년도 기출문제>
+2) Glycopeptide
+※ Oral Vancomycin 18Pま 19Pま 반드시 구분하기! 21Pま
+- CDAD(C. difficile associated diarrhea) 치료에 쓸 수 있다. CDAD 치료에는 무조건 oral vancomycin을 쓰는게 중요.
+- Oral vancomycin은 먹었을 때 혈중으로 전혀 흡수가 안된다. → 장내 감염을 cover
+- MRSA에 대해 쓰일 때는 무조건 IV로 줘야 한다.
+- Vancomycin에 비해 신독성은 적다.
+- 추가설명
+: Pseudomembranous colitis는 C. difficile에 감염되었을 때 나타날 수 있는 현상
+(감염이 된다고 해서 무조건 Pseudomembranous colitis 발생하는 것 아님 ⇒ CDAD ⊃ Pseudomembranous colitis)
+: CDAD 치료 원칙으로 Metronidazole을 사용하는데, 재발 또는 중증의 경우 Oral Vancomycin을 사용
+: 경구 항생제는 경구 투여 → 소장이나 대장에서 흡수 → 혈액 (혈중농도가 어느 정도 높아지면) → 조직으로 이동)
+⇒ 흡수율, 흡수되어서 혈액으로 가는 비율 등이 높아야 효과 있음
+⇒ Oral vancomycin은 장내에만 머물기 때문에 장내 C. difficile 치료에 사용 가능하고, 다른 기관의 MRSA에는 영향을 주지 않음.
+: IV Vancomycin은 장으로 가지 않기 때문에 사용하지 않음 (→ MRSA 감염 시 사용)
+(편집상 여백)
+Glycopeptide 계열
+Vancomycin
+Teicoplanin
+투 여 방 법
+IV
+IV , IM도 가능
+단백결합률
+10~55%
+90% (loading 필요)
+반 감 기
+3~13시간
+33~48시간 (더 길다.)
+투 약 횟 수
+하루 2번 투여 (입원치료 필요)
+하루 1번 투여 (외래치료 가능)
+중추신경계
+18Pま
+1~37% 통과 (BBB통과 O)
+거의 0% (BBB 통과 x)
+Q. MRSA에 의한 meningitis(brain abscess)시 사용 가능 한 glycopeptide 항생제는?
+답 : BBB통과 가능한 Vancomycin (CNS 감염 – Vancomycin)
+Q. Infective arthritis시 사용 가능 한 glycopeptide 항생제는?
+답 : Vancomycin, Teicoplanin 둘 다 가능 (CNS 감염이 아니므로)
+부 작 용
+Red man syndrome
+: IV로 빠르게 투여 시 발생
+투여되는 곳을 기점으로 피부에 빨갛게 rash가 생기는 증상 (알러지 반응은 아님)
+: 1~2시간에 걸쳐 천천히 투여 시 발생하지 않는다. 물에 희석해 1시간 이상 (2시간 정도) 걸쳐서 투입 필요
+Redman syndrome 없음
+(신독성이 아예 없는 것은 아니지만)
+Vancomycin에 비해 거의 없는 편
+신독성 (급성신부전 주의) 19Pま
+→ 득과 실을 따졌을 때 실이 많을 수 있는 항생제니 꼭 필요한 경우에만 사용해야
+비 용
+58,904(2g)/d
+90,784(400mg)/d
+적 응 증
+* MRSA , **PRSP(penicillin-resistant streptococcus pneumoniae)
+* C. difficile – associated diarrhea/infection 19Pま
+- 항생제를 쓰다 보니 장 속에 있는 normal flora들이 죽어버리고 C. difficile만 왕성해지다가 toxin으로 인해 생기는 질병
+- DOC 첫 번째는 metronidazole, 두 번째가 vancomycin
+- 그런데 IV vancomycin은 전혀 효과 없고, oral vancomycin으로 치료
+- Oral vancomycin은 장내 흡수율이 0 → 장 안에만 영향을 주기 때문에 C. difficile에 효과가 있다.
+- 그러나 귀의 고름에서 MRSA 균이 나온 경우는 oral vancomycin이 혈중으로 가지 않기 때문에 무조건 IV vancomycin을 써야 한다. → MRSA는 IV vancomycin
+* 어느 상황에서 IV vancomycin을 쓰고, oral vancomycin을 쓰는지 꼭 구별하자! 21Pま
+* β-lactam에 내성이 있는 G(+)에 쓴다고 생각, G(-)와 Anaerobe에는 전혀 효과 없음
+- G(+)라고 무조건 쓰는 것이 아니라 β-lactam에 내성인 G(+)에 쓴다는 것 주의!
+* C. difficile에 대한 치료는 Oral Vancomycin이다. (= CDAD의 치료에만 사용, 장 내 흡수가 0%) 19ま
+<20~18년도 기출>
+21. 85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원 치료를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다. 대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+<2020> 기출문제
+44
+25세 여자가 2일 전부터 설사, 발열이 발생하여 병원에 왔다. 인도, 파키스탄 여행 후 3일 전에 귀국했다고 한다. 대변펴바른검사에서 백혈구가 관찰되었다. 치료는?
+① vancomycin
+② ciprofloxacin
+③ cefazolin
+④ amoxicillin/clavulanate
+⑤ piperacillin
+답 : ②
+#윤나라p-infectious diarrhea(감염성 설사)
+대변 펴바른 검사에서 WBC가 관찰되었다는 것은 감염성 설사임을 의미합니다. 아직 병원체가 뭔지 정확히 모르기 때문에 감염성 설사의 경험적 항생제인 ciprofloxacin을 투여해야 합니다. 만약 선지에 ciprofloxacin이 없으면 ceftriaxone을 골라주시면 됩니다.
+수업 중 풀어주셨던 국시 예제와 매우 유사한 문제입니다. 다만 감염성 설사의 치료법은 이론 설명하실 때는 언급이 없으셨고 문제 풀 때에만 말씀해주셨네요.
+#20년 감염학 26번 학습부 p.4
+[감염성 설사] Infectious diarrhea
+요약
+대변 백혈구 검사로 음성(toxin = non-inflammatory), 양성(invasion = inflammatory) 확인.
+음성시, 잠복기를 통해 균 확인 및 증상 치료.
+(잠복기가 짧다면 세균의 toxin이 원인. 잠복기가 16시간 이상이면 Norovirus, Rotavirus가 원인.
+두 경우 모두 항생제 치료 필요하지 않고 증상 치료한다.)
+양성시, 균 확인(Culture) 및 항생제 결정.
+[국시예제]
+#KMLE에 유사 문제가 있어 첨부합니다.
+35. 37세 남자가 3일 전부터 물설사를 하였고 2일 전부터 열이났다. 혈압 120/80 mm/Hg, 맥박 110회/분, 호흡 18회/분, 체온 38.1℃였다. 왼쪽 아랫배에 압통이 있었다. 대변펴바른 표본검사에서 백혈구가 다수 관찰되었다. 치료는?
+1) 아목시실린(amoxicllin)
+2) 독시사이클린(doxycycline)
+3) 메트로니다졸(metronidazole)
+4) 시프로플록사신(ciprofloxacin)
+5) 트리메토프림-술파메톡사졸
+(trimethoprim-sulfamethoxazole)
+대변펴바른 표본검사에서 백혈구가 다수 관찰⇒ Inflammatory이므로 항생제 필요.
+Pathogen이 정확히 뭔지 모르니까 infectious diarrhea의 경험적 항생제인 ciprofloxacin 투여!!
+(시험문제에 ciprofloxacin이 없고 ceftriaxone이 있으면 ceftriaxone이 정답)
+정답 : 4번
+점심 식사 후 4시경부터 증상이 발생하였으므로, 잠복기가 1-7시간에 해당하는 S. aureus를 의심할 수 있습니다. 혀가 말라 보이는 탈수 증상이 보이므로 normal saline을 주면 됩니다.
+#감염학 26번 학습부 윤나라P 감염성 설사 2p-4p
+[감염성 설사] Infectious diarrhea
+남자(32세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사
+구토 동반
+혀가 매우 말라 보임, 발열(-)
+대변에서 백혈구 관찰 안 됨
+(1) (남자 환자) 추가로 질문해야할 사항은?
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인위생 5. 장관운동
+3. 위산 6. 장관상재균
+(2) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) toxin(S. aureus) 에 의해 발생
+표2 toxin시 - 잠복기 18pま 17ま 19ま
+(위 남자 환자 증례가 시험 문제에 나올 시 S.aureus 고르기)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Non-inflammatory diarrhea
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+C.perfringens
+B.cereus
+Norovirus
+(겨울)
+ETEC
+V.cholerae
+G. lambia
+(3) (남자 환자) 침범부위는?
+→시간이 짧게 걸리고 심각한 증상이 없는 것으로 보아 lower intestine보다는 Upper intestine 침범
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+Non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+Norovirus
+(4) (남자 환자) 치료는?
+→ 수액(필수),
+지사제(선택적, 환자 증상 완화해줄 때 사용)
+항생제(X, Toxin에 의한 것은 항생제 투여 X)
+< 17, 19년도 기출 동일 >
+점심식사 후 4시경부터이므로 잠복기는 3~4시간 정도 됩니다. 이러한 원인 중에 S.aureus가 가장 흔합니다.
+치료는 따로 항생제 주지 않고 수액을 줍니다.
+<2018>
+59
+32세 여자가 2시간 전부터 5차례 물설사를 하여 병원에 왔다. 6시간 전에 회사 수련회에서 김밥을 먹었다고 하며 동일한 증상을 보이는 동료들도 있다고 한다. 원인균은?
+① 황색포도알균
+② 장염비브리오균
+③ 클로스트리디움 디피실레
+④ 로타바이러스
+⑤ 노로바이러스
+답 : ①
+6시간 전에서 김밥을 먹었다는 것으로보아 잠복기가 1-7시간인 황색포도알균이 답입니다.
+50
+28세 여자가 인도에서 2주일 동안 봉사활동을 한 후 5일 전에 귀국하였고 3일 전부터 열이 나고 설사를 해서 병원에 왔다. 혈압 120/80mmHg, 맥박 60회/분, 호흡수 20회/분, 체온 39.2℃이다. 가슴에 5mm 크기의 붉은 반점이 여러개 보였다. 진단을 위해 필요한 검사는?
+① 혈액배양검사
+② 뇌척수액검사
+③ 간초음파
+④ 대장내시경
+⑤ 객담배양검사
+답 : ①
+1-3주의 잠복기, 발열, 설사, 특히 상대적 서맥과 장미진의 증상 등으로 보아 Salmonella typhi에 의한 장티푸스가 예상됩니다. 장티푸스는 배양검사를 통해 확진하며, 주로 혈액 배양과 대변 배양 검사를 이용합니다.
+#감염학 26번 학습부 윤나라P 감염성 설사 7-8p
+[장티푸스] Typhoid fever
+1. 원인 및 역학
+1) Salmonella typhi (장티푸스)
+- (cf) S.paratyphi A, B : 파라티푸스
+2) 1종 전염병 : 즉시 신고 및 격리
+3) fecal to oral transmission
+4) 사람만이 유일한 숙주(사람 간 전파!)
+5) 1~4%는 장기보균자 (담낭)
+2. 임상양상
+1) 잠복기 ：1~3주
+(보통 설사를 해서 환자들이 병원에 오면 최근에 먹은 음식을 생각하지만, 장티푸스 같은 경우는 수일 전 먹었던 음식도 고려해야 한다.)
+2) 발열 (설사는 1/3에서만 나타남)
+3) 상대적 서맥(relative bradycardia) 20pま
+: 열이 올라도 HR가 오르지 않음
+(EX- 1도가 오르면 맥박은 10회 이상 올라감
+39도에서도 맥박수 80회 / 원래 100회여야함)
+4) 장미진(rose spot) : 1주 말 (2~3일 후 소실)
+특이적인 증상이 아니므로 중요하지 않다
+5) 전신성 혈관내 응고증(DIC), 중추신경계 장애 (교수님께서는 합병증으로 한꺼번에 묶어서 설명하셨습니다.)
+6) 합병증 : 급성 담낭염, 장출혈/천공
+[relative bradycardia]
+장미진
+- 체온이 오르는 것에 비해 맥박이 많이 오르지 않음 ⟶ 장티푸스
+3. 진단
+1) widal test : 민감도/특이도 낮음 (장티푸스 검사에 더 이상 사용되지 않는다)
+2) 배양검사(확진) 20pま : blood culture에서 자라는지 stool culture에서 자라는지가 중요, (장티푸스가 의심되는데 여기서 균이 자라지 않으면 urine culture나 bone marrow culture을 할 수도 있다.)
+5. 치료 및 예방
+1) 수액요법
+- oral hydration 추천
+2) 항생제 치료 19ま
+- ciprofloxacin 또는 ceftriaxone(경험적 항생제)
+3) 장내 배설물 격리 ⇒ 가족끼리도 화장실 따로 써야!!
+- 치료 종료 48시간 후부터 24시간 간격으로 3회 배양검사 음성일 때까지
+4) 백신
+- 비경구용(주사) 아단위백신 (Vi capsular polysaccharide vaccine)
+- 경구용 약독화 생백신 (Ty21a)
+(요즘에는 비경구용 백신을 투여하고 있고, 2-3년 정도 효과가 있다. 우리나라에 살고있는 경우에는 장티푸스 백신이 필요하지 않지만 동남아시아나 아프리카 여행시 예방 접종이 권유된다.)
+<2019>
+26
+55세 남성이 5일전부터 설사를 해서 병원에 내원하였다. 2주전부터 폐렴에 대하여 항생제를 사용하고 있었다. 병원에서 체크한 체온이 섭씨 38도이었다. 치료는?
+① trimethoprim/sulfamethoxazole
+② amoxicillin/clavulanic acid
+③ metronidazole
+④ 미복원
+⑤ ceftriaxone
+답 : ③
+2주 전부터 항생제 사용 -> C.difficile!!
+C.difficile치료는 metronidazole사용(oral or IV), 혹은 severe한 경우에는 vancomycin(oral)
+19ま17ま
+C. difficile - 입원 중에 항생제를 사용한 경우 100% 원인균
+치료법 - metronidazole 사용(Oral or IV)
+severe한 경우에는 vancomycin (oral) (다른 pathogen과 치료법이 다름)
+C. difficile은 먹어서 생기는 것들과 달리 항생제를 사용 했을 때 생김. 치료가 다르므로 주의해야한다
+- V. parahaemolyticus, V. cholera 는 설사 유발, V. vulnificus는 설사 증상도 있을 수 있지만 심각하게 sepsis 일으킨다. 것!!
+다른 inflammatory pathogen과 차이점 알아두세요.
+문제에 항생제 언급 시 대부분 C. difficile 라고 하셨습니다.
+치료법 잘 봐주시고 vancomycin은 oral로만 가능하다는 것 잘 봐주세요.
+<18-2Q 기출>
+50
+85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원 치료
+를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다.
+대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+33
+문제 35세 남자가 설사, 복통, 구토를 호소하여 병원에 왔다. 점심으로 김밥을 먹었고 4시 경부터 증상이 발생하였다고 한다. 혀가 말라보였다. 동료들도 비슷한 증상을 보인다고 하였다. 치료는?
+① ciprofloxacin
+② ceftriaxone
+③ normal saline
+④ metronidazole
+⑤ ancomycin
+답 : ③
+점심식사 후 4시경부터이므로 잠복기는 3~4시간 정도 됩니다. 이러한 원인 중에 S.aureus가 가장 흔합니다.
+치료는 따로 항생제 주지 않고 수액을 줍니다.
+표2 toxin시 보세요! - 잠복기 18pま 17ま 19ま
+1~7시간과 16시간 이상 균주 중요하시다고 하셨습니다.
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+48. 잔칫집에 다녀온 사람들에게서 식중독으로 의심되는 환자가 12명 발생하여 역학조사를 하였다. 환자들은 심한 구토와 설사를 하였고 고열이나 발진은 없었으며 음식 섭취 4시간 후부터 증상이 나타났다. 의심되는 원인은?
+1) 보툴리누스
+2) 살모넬라
+3) 장염 비브리오
+4) 클로스트리듐
+5) 황색포도알균
+non-inflammatory.
+원인균은 S.aureus, 4시간이 키워드임.
+정답 : 5번
+43
+32세 여자가 5일째 물설사를 한다. 2일전 회사에서 생선초밥을 먹었다. 동일증상을 보이는 동료가 있다. 원인은?
+① 황색포도알균
+② 살모넬라
+③ 클로스트리디움 디피실
+④ 로타바이러스
+⑤ 노로바이러스
+답 : ⑤
+생선회를 먹은 후 5일째 watery diarrhea이면서 잠복기가 2일! 노로 바이러스겠네요!
+감염성 설사(infectious diarrhea)는 교수님께서 여러 증례를 통해 문제 푸는 순서와 방법을 자세히 알려주셨으니 꼭! 학습부를 통해 숙지하고 넘어가시기 바랍니다!
+아래 남자증례가 이번 문제와 유사하네요!
+[감염성 설사] Infectious diarrhea
+환자 상태를 토대로 inflammatory/non-inflammatory 구분하고 그 원인균, 치료법등을 물어보시는 문제 내신다고 하셨습니다.
+[증례]
+남자(32세)
+여자(28세)
+돌잔치 집에 다녀온지 5시간 후 설사시작
+5차례 수양성 설사 (watery diarrhea)
+구토 동반
+혀가 매우 말라 보임 (탈수)
+대변에서 백혈구 관찰 안 됨
+설사
+발열(39°C), 복통,
+뒤무직(tenesmus : 잔변감) 동반
+대변에서 백혈구 관찰됨
+1) 누구를 먼저 진료? 여자 환자
+→ 대변에서 백혈구 관찰됨 = Infectious diarrhea
+관찰 안될시 non-infectious diarrhea (남자환자)
+1) (여자환자) 추가로 질문해야 할 사항은?
+→ 어디서 누구와 같이 뭐를 먹고 몇 시간 만에 아파서 온 것인지 물어 본다
+숙주 요인:
+1. 나이 4. 면역장애
+2. 개인 5. 장관운동
+3. 위산 6. 장관상재균 (개인에 따라 증상 차이가 있을 수 있음)
+염증성 설사의 경우 원인균을 알아내어 항생제 선택, 치료기간, 격리기간, 등을 달리해야 한다
+2) (여자환자) toxin or invasion?
+→ invasion(발열이 동반 되므로)
+Inflammatory diarrhea 18pま
+Mechanism
+Location
+Illness
+Stool Findings
+Examples of Pathogens Involved
+Inflammatory
+(invasion
+or
+cytotoxin)
+Colon
+or
+distal small bowel
+Dysentery
+or
+Inflammatory
+diarrhea
+Fecal WBC
+O
+Shigellaspp.,Salmonella spp., 19ま
+Campylobacter, EHEC,EIEC,
+Yersinia enterocolitica,
+V. parahaemolyticus,
+C. difficile, Entamoeba histolytica
+Penetrating
+Distal
+small bowel
+Enteric
+fever
+Fecal
+mononuclear
+leukocytes
+Salmonella typhi, Y. enterocolitica
+salmonella의 경우 여러 serotype이 있는데, salmonella typhi를 제외한 나머지 non typhoidal salmonella들은 penetrating 까진 일으키지 않는다고 합니다.
+-
+19ま17ま
+C. difficile - 입원 중에 항생제를 사용한 경우 100% 원인균
+치료법 - metronidazole 사용(Oral or IV)
+severe한 경우에는 vancomycin (oral) (다른 pathogen과 치료법이 다름)
+C. difficile은 먹어서 생기는 것들과 달리 항생제를 사용 했을 때 생김. 치료가 다르므로 주의해야한다
+- V. parahaemolyticus, V. cholera 는 설사 유발, V. vulnificus는 설사 증상도 있을 수 있지만 심각하게 sepsis 일으킨다. 것!!
+다른 inflammatory pathogen과 차이점 알아두세요.
+문제에 항생제 언급 시 대부분 C. difficile 라고 하셨습니다.
+치료법 잘 봐주시고 vancomycin은 oral로만 가능하다는 것 잘 봐주세요.
+3) (남자 환자) 추가로 질문해야할 사항은?
+→ 어디서 누구와 같이 뭐를 먹고 몇 시간 만에 아파서 온 것인지 물어 본다
+4) (남자 환자) toxin or invasion?
+→ 5시간 만에 증상이 나타남 - 이미 만들어진(preformed) toxin(S. aureus) 에 의해
+( 발열이 없고 물설사만 있으니 toxin) 발열이 있으면 invasion
+표2 toxin시 보세요! - 잠복기 18pま 17ま 19ま
+1~7시간과 16시간 이상 균주 중요하시다고 하셨습니다.
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus (m/c)
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+5) (남자 환자) 침범부위는?
+→ proximal small bowel Upper intestinal - 잠복기가 짧기 때문에 upper intestine에서 감염
+6) (남자 환자) 치료는?
+→ 수액(필수),
+지사제(선택적, 환자 증상 완화해줄 때 사용/
+inflammatory 시 지사제를 줘서 멈춰버리면 농양 등을 배출해줘야 하기때문에 문제됨)
+항생제(X)
+16. 34세 남자가 아침부터 물설사를 하여 병원에 왔다. 2일 전에 회사 송년회에 참석했던 동료들 중에도 설사하는 사람이 있다고 하였다. 혈압 110/70 mm/Hg, 호흡 18회/분, 체온 37.8℃였다. 대변검사 결과는 다음과 같았다. 원인 미생물은?
+-백혈구 : 음성 -삼혈 : 음성
+1) 노로바이러스
+2) 로타바이러스
+3) 손네이이질균
+4) 황색포도알균
+5) 살모넬라엔테리티디스
+non-inflammatory. 키워드는 잠복기 2일
+⇒ 노로바이러스!!!
+정답 : 1번
+49
+35세 남자환자가 아침부터 물설사를 하여 병원에 왔다. 2일 전 저녁에 횟집에서 회식을 하였다고 한다 혈압은 100/70mmHg, 맥박 90회/분 호흡 22회/분 체온 37.6도 였다 대변검사에서 백혈구와 잠혈은 관찰되지 않았다. 원인 미생물은?
+① S. aureus
+② Salmonella typhi
+③ Rotavirus
+④ Norovirus
+⑤ Influenza virus
+답 :④
+20. 35세 남자환자가 아침부터 물설사를 하여 병원에 왔다. 2일전 저녁에 횟집에서 회식을 하였다고 한다. 혈압은 100/70mmHg, 맥박 90회/분, 호흡 22회/분, 체온 37.6도였다. 대변검사에서 백혈구와 잠혈은 관찰되지 않았다. 원인 미생물은?
+① S. aureus
+② Salmonella typhi
+③ Rotavirus
+④ Norovirus
+⑤ Influenza virus
+정답 : ④
+<해설>
+대변검사에서 백혈구가 관찰되지 않았기 때문에 non-inflammatory toxin이 원인인 설사
+이틀 전이므로 잠복기는 최소 16시간 이상이고, 성인 남성이 해산물을 섭취했으므로 노로바이러스가 맞습니다. S. aureus는 잠복기가 달라서 rule out, 살모넬라는 염증성설사를 일으키므로 rule out, 로타바이러스는 소아에서 호발하므로 rule out 할 수 있습니다.
+16. 34세 남자가 아침부터 물설사를 하여 병원에 왔다. 2일 전에 회사 송년회에 참석했던 동료들 중에도 설사하는 사람이 있다고 하였다. 혈압 110/70 mm/Hg, 호흡 18회/분, 체온 37.8℃였다. 대변검사 결과는 다음과 같았다. 원인 미생물은?
+-백혈구 : 음성 -삼혈 : 음성
+1) 노로바이러스
+2) 로타바이러스
+3) 손네이이질균
+4) 황색포도알균
+5) 살모넬라엔테리티디스
+non-inflammatory. 키워드는 잠복기 2일
+⇒ 노로바이러스!!!
+정답 : 1번
+<2018>
+49
+35세 남자환자가 아침부터 물설사를 하여 병원에 왔다. 2일 전 저녁에 횟집에서 회식을 하였다고 한다 혈압은 100/70mmHg, 맥박 90회/분 호흡 22회/분 체온 37.6도 였다 대변검사에서 백혈구와 잠혈은 관찰되지 않았다. 원인 미생물은?
+① S. aureus
+② Salmonella typhi
+③ Rotavirus
+④ Norovirus
+⑤ Influenza virus
+답 :④
+17년도 20번 문제와 동일한 문제로 일단 백혈구가 관찰되지 않았기 때문에 non inflammatory toxin으로 생각해야 하고 잠복기가 2일 인 것으로 보아 norovirus인 것을 유추할수 있습니다.
+#18 감염학 25번  학습부 p.3
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+50
+85세 남자가 설사와 발열을 주소로 병원에 왔다. 2주일 전부터 폐렴으로 입원 치료
+를 하였다가 설사를 하고 경구 섭취를 못하고 열이 지속되자 대학병원으로 왔다고 한다.
+대변검사에서 백혈구와 잠혈이 관찰되었다. 적절한 항생제는?
+① IV metronidazole
+② IV vancomycin
+③ IV nafcillin
+④ IV ciprofloxacin
+⑤ IV ceftriaxone
+답 : ①
+폐렴으로 입원치료중 설사와 열이 발생한 것으로 보아 C.difficile로 의심되기 때문에 IV metronidazole을 사용해야 합니다. 17기출과 동일.
+#18 감염학 25번  학습부 p.2
+Mechanism
+Location
+Illness
+Stool Findings
+Examples of Pathogens Involved
+Inflammatory
+(invasion
+or
+cytotoxin)
+Colon
+or
+distal small bowel
+Dysentery
+or
+Inflammatory
+diarrhea
+Fecal WBC
+O
+Shigellaspp.,Salmonella spp.,
+Campylobacter, EHEC,EIEC,
+Yersinia enterocolitica,
+V. parahaemolyticus,
+C. difficile, Entamoeba histolytica
+Penetrating
+Distal
+small bowel
+Enteric
+fever
+Fecal
+mononuclear
+leukocytes
+Salmonella typhi, Y. enterocolitica
+salmonella의 경우 여러 serotype이 있는데, salmonella typhi를 제외한 나머지 non typhoidal salmonella들은 penetrating 까진 일으키지 않는다고 합니다.
+- 18pま 17ま C. difficile 은 입원 중에 항생제를 사용한 경우 100% 원인균!! : metronidazole 사용(Oral or IV) 혹은 severe한 경우에는 vancomycin (oral)
+C. difficile은 먹어서 생기는 것들과 달리 항생제를 사용 했을 때 생김. 치료가 다르므로 주의해야한다
+52
+복강내감염과 같은 복합균에 의한 감염에 효과적으로 투여해 볼수 있는 약제는?
+① cefotetan
+② metronidazole
+③ gentamycin
+④ penicillin
+⑤ vancomycin
+답 : ①
+해설: 골반 내 감염등의 복합균에 의한 감염에는 2세대 cephalosporin을 투여해야 하고 여기에 속하는 것은 cefotetan
+17기출과 동일
+59
+32세 여자가 2시간 전부터 5차례 물설사를 하여 병원에 왔다. 6시간 전에 회사 수련회에서 김밥을 먹었다고 하며 동일한 증상을 보이는 동료들도 있다고 한다. 원인균은?
+① 황색포도알균
+② 장염비브리오균
+③ 클로스트리디움 디피실레
+④ 로타바이러스
+⑤ 노로바이러스
+답 : ①
+6시간 전에서 김밥을 먹었다는 것으로보아 잠복기가 1-7시간인 황색포도알균이 답입니다.
+#18 감염학 25번  학습부 p.3
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.cholerae
+G. lambia
+<2017>
+10. 35세 남자가 설사, 복통, 구토를 호소하며 병원에 왔다. 점심으로 김밥을 먹었고 4시경부터 증상이 발생하였다고 한다. 혀가 말라보였다. 동료들도 비슷한 증상을 보인다고 하였다. 치료는?
+① ciprofloxacin
+② ceftriaxone
+③ normal saline
+④ metronidazole
+⑤ vancomycin
+답 : ③
+<2017>
+10. 35세 남자가 설사, 복통, 구토를 호소하며 병원에 왔다. 점심으로 김밥을 먹었고 4시경부터 증상이 발생하였다고 한다. 혀가 말라보였다. 동료들도 비슷한 증상을 보인다고 하였다. 치료는?
+① ciprofloxacin
+② ceftriaxone
+③ normal saline
+④ metronidazole
+⑤ vancomycin
+답 : ③
+<해설>
+▶ Infectious diarrhea
+증례) 남자 32세, 돌잔치 집에 다녀온 지 5시간 후 설사시작, 5차례 수양성 설사(watery diarrhea), 구토 동반, 혀가 매우 말라보임 (탈수), 대변에서 백혈구 관찰 안 됨
+→ 5시간 만에 증상이 나타난 것으로 보아 이미 만들어진(preformed) toxin에 의한 것으로 볼 수 있다. (발열이 없고 물 설사만 있으니, toxin & invasion 중 toxin)
+1) 잠복기 (균주를 알아야 한다고 하셨습니다.)
+주증상
+잠복기
+2시간 미만
+1~7시간
+8~16시간
+16시간 이상
+Upper intestinal,
+nausea/ vomiting
+heavy metals,
+chemicals,
+mushrooms
+S.aureus
+B.cereus
+Anisakis
+Anisakis
+Norovirus
+(겨울)
+non-inflammatory diarrhea
+C.perfringens
+B.cereus
+ETEC
+V.ch

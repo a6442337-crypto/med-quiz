@@ -1,0 +1,184 @@
+[
+ {
+  "lec": 1,
+  "title": "감염학 서론·세균성 설사",
+  "prof": "윤나라",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "방어기전·발열기전·불명열·패혈증",
+  "prof": "김다영",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "항생제",
+  "prof": "서준원",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "포도알균·사슬알균·피부연조직감염",
+  "prof": "윤나라",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "매독·후천성면역결핍증",
+  "prof": "김다영",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "백신제작 1",
+  "prof": "임용",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "소아감염병 1",
+  "prof": "김가희",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "일반세균검사 1",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "가을철 열성질환",
+  "prof": "김동민",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "인플루엔자·성인 예방접종·면역저하 환자의 감염·혐기성 감염",
+  "prof": "서준원",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "폐렴",
+  "prof": "김다영",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "일반세균검사 2",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "소아감염병 2",
+  "prof": "김가희",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "소아감염병 3",
+  "prof": "김가희",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "항균제 감수성검사",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "백신제작 2",
+  "prof": "임용",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "항균제 감수성 기전·감수성검사",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "소아 예방접종",
+  "prof": "김가희",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "적절한 항생제 사용·일본뇌염",
+  "prof": "김동민",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "바이러스 감염증",
+  "prof": "김동민",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "임상 양상에 따른 기생충 감염",
+  "prof": "김민재",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "말라리아",
+  "prof": "김민재",
+  "ver": "검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "마이코박테리아·진균·바이러스 검사",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "뇌수막염·심내막염·요로감염·진균감염",
+  "prof": "윤나라",
+  "ver": "검안",
+  "file": "lec24.txt"
+ },
+ {
+  "lec": 25,
+  "title": "기타 미생물·감염질환의 혈청학적 검사",
+  "prof": "장숙진",
+  "ver": "검안",
+  "file": "lec25.txt"
+ },
+ {
+  "lec": 26,
+  "title": "백신제작 3",
+  "prof": "임용",
+  "ver": "검안",
+  "file": "lec26.txt"
+ }
+]

@@ -1,0 +1,115 @@
+감염학-임용 교수님
+백신제작1(2026/05/14)
+25년도에 처음 수업을 들어오셔서 기출이 1개년치밖에 없습니다. 교수님이 시험에 내신다고 직접적으로 언급하신 부분과 오래 설명하셨거나 강조하신 부분을 26Pま로 표시하였습니다. 임용 교수님께서 이전 면역학 시험과 유사하게 다지선다형 문제를 출제하시는 만큼, 단순 암기보다는 정확한 개념 이해가 중요할 것으로 보입니다.
+목차
+Introductions of vaccines
+Active immunity & Passive immunity
+<면역학 리뷰>
+Vaccine Development and Current Vaccines
+기출문제
+Introduction of vaccines
+- Live vaccine과 Killed vaccine은 전통적인 분류
+26pf) 분류 체계에서 Live vaccines의 (1), (2)번 그리고 Killed vaccines의 (5), (6)번 정도가 전통적인 분류에 따른 것이다. 이외에도 Recombinant, Viral vector vaccine, Reassortant 등 새로운 개념들이 생겨나고 있어 백신의 분류 체계가 계속 변하고 있는데, 최신 지견으로 하면 10가지로 분류할 수 있다. (10) mRNA Vaccines (Pfizer, Moderna against SARS-CoV-2 infection)
+- 백신은 항원이 세포질 안에 존재하느냐 여부에 따라 크게 live vaccine, killed vaccine로 구분됨. 항원이 세포질 안에 존재하면 live vaccine, 밖에 존재하면 killed vaccine.
+- live vaccine와 killed vaccine는 항체의 중화작용을 유도함 (백신의 전통적인 개념). killed vaccine의 주 작용은 항체의 중화작용.
+- live vaccine는 항체의 중화작용뿐만 아니라, 항원이 세포질로 직접 들어오기 때문에 Cytotoxic T cell을 자극함. 26pま 바이러스 감염이나 암에 대항하는 인체의 면역 반응은 항체보다 Cytotoxic T cell의 기능에 의존하므로, Live vaccine가 큰 이점을 가짐.
+- mRNA vaccine의 경우, 코로나바이러스의 spike protein을 발현하는 RNA를 cloning하고, 해당 RNA를 lipid nanoparticle(LNP)에 넣어 cell membrane과 fusion 되도록 만듦. RNA가 세포질 안으로 직접 들어가 spike protein을 생성함. 생성된 spike protein은 세포 밖으로 발현되거나 secretion되어 Helper T cell을 활성화, B cell에 작용해 항체 생성을 유도하고, 동시에 cytotoxic T cell도 자극함.
+- 즉, mRNA vaccine은 항체 생성뿐 아니라 cytotoxic T cell까지 자극함. 따라서 DNA vaccine와 RNA vaccine은 최신 분류에서는 Nucleic acid vaccine으로 분류되지만, 면역학적 특성과 작용 방식은 Live vaccine과 유사하다고 이해하면 됨. 26pま
+Comparison between live and inactivated vaccine 25ま, 26Pま
+26) Immunity 지속시간, Adjuvant(보조제) 유무, safety, Vertical & Horizontal spreading, CMI(Cell-Mediated Immunity) 유도, secretary IgA, reversion, interference 언급하셨습니다.
+- 지속시간: Live vaccine이 immunity 지속 시간이 더 긺.
+- Safety, reversion: Live vaccine은 보통 살아있는 바이러스를 약독화시켜서 사용하므로, 약독화되어 있던 바이러스가 다시 정상적인 wild type 성질을 회복할 가능성이 있음(reversion). 이 때문에 Live vaccine은 Killed vaccine에 비해 상대적으로 safety 문제가 존재함.
+- Vertical & Horizontal spreading: live vaccine은 정상적인 바이러스의 life cycle을 어느 정도 유지할 수 있어, Vertical & Horizontal spreading이 가능함. Vertical spreading은 부모에서 자식 세대로 전달되는 것, Horizontal spreading은 한 개체에서 다른 개체로 전파되는 것을 의미.
+- Live vaccine은 cytotoxic T cell을 자극할 수 있으며, IgA까지 만들어낼 수 있음.
+- Live vaccine은 다른 바이러스와의 상호작용(interference)이 이루어질 수 있음.
+ACTIVE IMMUNITY & PASSIVE IMMUNITY
+- active immunity: 곧 항원을 주는 것이다. Live vaccine, killed vaccine이 속함.
+- passive immunity: 항체를 만들기까지 최소 5일에서 일주일이 걸리는데, 인위적으로 항체를 먼저 줘 항체의 neutralization effect를 빠르게 치료에 사용하는 방법.
+Toxoid
+- Toxoid: toxin의 면역성을 보존한 것. toxin에는 A site와 B site가 있는데, B site는 toxin이 세포에 binding하고 세포 내로 들어갈 수 있도록 하는 역할을 하고, 세포 안으로 들어간 뒤에는 A site가 작동하면서 ADP-ribosylation과 같은 독성 작용을 일으킴.
+- toxin의 A site를 제거하고 B site만 남긴 것을 toxoid 26pま라고 하고, toxoid를 백신으로 사용하는 것이 toxoid vaccine.
+- Tetanus 같은 경우 toxoid vaccine를 투여함(active immunity). 그러나 항체가 형성되기까지 시간이 필요하므로, toxin이 세포에 binding 하기 전에 중화하는 antitoxin도 함께 투여함(passive immunity). 즉, Tetanus는 Passive & Active Immunization treatment를 모두 사용함. 26pま
+Vaccines
+- 백신에 크게 live vaccine, killed vaccine, purified viral proteins (subunit) vaccine 세 종류가 있음.
+- live vaccine: 병원성을 제거하거나 약독화(attenuation)시켜 병을 일으키지 않게끔 만든 백신. 약독화: 병을 일으키지 않도록 하지만, antigenicity와 immunogenicity는 유지함.
+- killed vaccine: 바이러스를 inactivation 시킴. 세포질 내로 들어가지 못해 replication 되지 않고, cytotoxic T cell 활성화 못함. 26pま
+- subunit vaccine: killed vaccine에 해당하는 개념. 바이러스의 binding portion (예: 코로나 바이러스 spike protein, RBD)만을 사용하면 실제 바이러스처럼 증식하거나 질병을 일으키지는 않지만, 해당 부위에 대한 antibody가 생성되며 이 항체가 바이러스의 binding을 막아 neutralization effect를 나타냄.
+- RBD는 molecular weight가 작기 때문에 단독으로는 면역반응이 충분히 유도되지 않을 수 있음. 따라서 면역성을 높이기 위해 carrier protein 등을 함께 붙여 사용하기도 함.
+Intracellular 항원 / Extracellular 항원
+- 세포질에 들어온 항원(Intracellular)과 endosome, vesicle, phagosome 등에 둘러싸여 세포질 내로 들어오지 못하는 항원(Extracellular)으로 나눔. endosome, vesicle, phagosome 등에 둘러싸인 항원은 Extracellular 항원에 속함.
+- Extracellular antigen은 MHC class II를 통해 CD4+ (Helper) T cell을 자극하고, Intracellular antigen은 MHC class I를 통해 CD8+ (cytotoxic) T cell을 자극함.
+- Killed vaccine과 subunit vaccine은 세포질 안으로 들어올 수 없으므로 Extracellular antigen. Live vaccine, Nucleic acid vaccine (RNA vaccine, LNP에 싸여 fusion으로 세포질에 들어옴)은 Intracellular antigen으로 작용하며 cytotoxic T cell을 활성화함.
+26pf) 그러나 Extracellular antigen도 cross presentation이 이루어질 수 있어, cytotoxic T cell을 활성화시킬 수 있다.
+<면역학 리뷰>
+- 일반 tissue로 유입된 항원은 lymph node로, blood로 유입되면 spleen으로, 점막으로 유입되면 MALT로 전달됨. T cell과 B cell은 말초 림프 조직에 모여 대기함.
+- Primary Lymphoid Organ: T 세포와 B 세포가 생성·교육받는 장소. Secondary/Peripheral Lymphoid Organ: Lymph node, Spleen, MALT 등.
+- Dendritic Cell이 외부 조직에서 항원을 포집하여 림프 기관으로 이동한 뒤 Naive T cell에게 항원을 전달함. Intracellular Antigen은 MHC class I을 통해 CD8+ T cell이, Extracellular Antigen은 MHC class II를 통해 CD4+ T cell이 인식함.
+- Three-Signal Model: Third Signal은 Dendritic Cell이 분비하는 Cytokine 신호로 Naive T cell의 Proliferation을 돕고 Th1, Th2, Th17 등 분화 방향을 결정함(26pf: third signal만 언급). First Signal은 TCR이 MHC-peptide complex를 인식하는 것, Second Signal(costimulatory)은 B7(CD80/86)-CD28.
+- Tfh cell은 림프절 내에서 B cell과 상호작용하여 항원 종류에 적합한 항체를 만들도록 유도함. Th1이나 Th17이 Tfh로 기능하면 Opsonization에 특화된 IgG1, IgG3 생성, Th2-like Tfh는 IgE 생성을 유도함.
+- LNP 기술을 사용한 백신은 항원을 세포질 안으로 들어가도록 돕고 항원 발현을 증가시켜 Tfh cell 활성화와 항체 생성 반응을 더욱 효과적으로 유도함.
+- 항원 전달 세포: Macrophage(현장 염증 조절), B cell(항체 생산), Dendritic Cell(면역 반응 방향 결정). cDC1은 IL-12를 생산하여 Naive T cell을 Th1으로, cDC2는 IL-6, IL-23 등으로 Th2나 Th17으로 분화 유도함.
+- Th1 cell은 현장의 macrophage에게 IFN-γ를 분비하여 M1 macrophage로 활성화, IL-1, IL-6, IL-12, TNF-α를 분비함. RA에서는 이 반응이 계속되므로 IL-6나 TNF-α antagonist를 사용함.
+- Cross-presentation: Migratory DC가 항원을 LN-resident DC(주로 XCR1+ cDC1)에 전달하고, cDC1이 extracellular source 항원을 MHC class I pathway로 CD8+ T cell에 제시하여 Cytotoxic T cell response를 유도함.
+26pま Immune module 분류가 제일 중요하다! 각 module에 해당하는 내용 구분 잘하기
+1. Type 1 Immune Module 26pま: 세포 내에서 증식하거나 vesicle에 갇혀 제거되지 않는 항원(바이러스 감염 세포, 암 세포, 결핵균)에 대응. adaptive cells: Th1, Th1-like Tfh, Cytotoxic T cell(CD8+). Innate effector cell: ILC1, NK cell, M1 macrophage.
+2. Type 2 Immune Module: Parasite, Allergen 등 세포 외 거대 항원. IgE 생성. Th2, Th2-like Tfh. ILC2, Basophils, Mast cells, Eosinophils, M2 macrophage.
+3. Type 3 Immune Module: 세포 외 Bacteria, Fungi. 호중구를 강력하게 유도. Th17, Th17-like Tfh. ILC3, Neutrophils.
+26pf) CXCL8, CCL2는 꼭 기억할 것. 26pま CXCL8은 Neutrophil(CXCR2)을 염증 부위로 유도하는 대표적인 chemokine, CCL2는 monocyte를 염증 부위로 유도하여 macrophage로 분화하게 함.
+- 코로나바이러스는 spike protein이 ACE2 receptor에 결합하면서 세포 감염이 이루어지므로, binding을 막는 항체(neutralizing effect)가 백신의 기본 목적. opsonization effect는 항체가 병원체 표면에 결합하여 식세포가 더 잘 제거하게 돕는 작용으로 neutralization과 다른 개념.
+- spike protein은 S1, S2 subunit으로 구성. subunit vaccine은 주로 S1 영역(receptor binding domain, RBD)을 항원으로 사용함.
+VACCINE DEVELOPMENT and CURRENT VACCINES
+26pf) 잘 정리된 그림이므로 암기해두기.
+VACCINE classification 25ま26pま 분류 잘하기
+1. LIVE VACCINES
+(1) Live non-attenuated natural virus vaccine: 약독화하지 않은 천연 바이러스 자체를 백신으로 사용. Ex) Adenovirus, Smallpox
+(2) Live attenuated vaccine: Ex) Ankara, Varivax, Sabin, MMRV, YFV
+(3) 26pま Recombinant viral vector vaccine: 질병을 일으키지 않는 다른 바이러스 유전자 안에 목표 항원 유전자를 끼워 넣어 제조. Ex) Replicating (Dengvaxia, rVSV-ZEBOV), non-replicating (AstraZeneca)
+(4) Reassortant Vaccines: Ex) RotaTeq, Rotarix, FluMist 25ま
+2. KILLED VACCINES
+(5) Inactivated virus vaccine: 바이러스를 배양한 후 포름알데히드 등으로 죽여서 통째로 주는 방식. SPF egg에서 키우는 Fluzone, human diploid cells에서 키우는 HAVRIX, Rabies, JBE(일본뇌염), Twinrix
+(6) Purified protein subunit vaccine: 특정 성분(예: 인플루엔자의 Hemagglutinin)만 분리. In SPF eggs (Fluvirin), In canine kidney cells (Flucelvax)
+(7) Recombinant subunit vaccine: In BICES (Flublok, NOVAVAX) / In Chinese Hamster Ovarian cells (Shingrix)
+(8) Virus-like particle (VLP) vaccine: Recombivax, Gardasil 9, Cervarix 25ま
+3. NUCLEIC ACID VACCINES
+(9) DNA based vaccine (10) RNA-based vaccine: BioNTech/Pfizer, Moderna
+26pf) 점막 면역과 관련된 IgA 반응은 Live vaccine에서 더 효과적으로 유도된다. DNA·RNA vaccine은 Cytotoxic T cell을 효과적으로 자극할 수 있다는 관점에서 Live vaccine과 유사한 면역학적 특징을 가진다. 수개월 만에 임상시험 단계에 진입할 정도로 신속한 개발이 가능하다.
+26pf) 위의 10가지 분류에서 (3)과 (4), (7)과 (8)은 같이 취급하는 경우도 있다.
+RECOMBINANT VIRAL VECTOR VACCINE 26pま 시험문제 출제예고
+- 뎅기열 원인 바이러스는 Arbovirus에 속함. Dengvaxia는 viral vector인 Yellow fever virus에 뎅기열 바이러스의 envelope protein 발현 유전자를 삽입한 것 26pま
+- rVSV-ZEBOV(에볼라 백신)는 envelope protein 유전자를 Vesicular Stomatitis Virus(VSV)에 삽입한 것이며, AstraZeneca 백신은 코로나바이러스의 spike protein(S1) 유전자를 simian adenovirus(침팬지 adenovirus)에 삽입한 것 26pま
+- Dengvaxia와 rVSV-ZEBOV는 replicating viral vector vaccine, AstraZeneca 백신은 인체 내에서 증식할 수 없는 non-replicating viral vector vaccine. 26pま
+INFLUENZA VACCINES 25ま
+1) Inactivated virus vaccine: Fluzone (달걀에서 키움)
+2) Purified protein subunit vaccine: Fluvirin (SPF egg에서 키운 후 HA만 purify), Flucelvax (canine kidney cell에서 키운 후 HA만 purify)
+26pf) Fluvirin은 비리니까 달걀에서 키움. Flucelvax는 cel이니까 cell에서 키운 것.
+3) Recombinant subunit vaccine: Flublok (HA 유전자를 baculovirus에 넣어 곤충 세포에서 HA만 대량 생산, BICES)
+4) Reassortant virus vaccine (유일한 생백신): FluMist, 달걀(SPF)에서 키움.
+26) Fluzone, Fluvirin, FluMist: 달걀에서 키운 것. Flublok, Flucelvax: 세포에서 키운 것이기 때문에 달걀 알러지가 있는 사람한테 줘도 됨. 25ま
+RECOMBINANT SUBUNIT VACCINE
+1) NOVAVAX(COVID-19 백신), Flublok(Influenza 백신) 26pま: BICES(baculovirus-insect-cell-expression system)로 HA나 spike protein을 곤충세포에서 대량 생산, 정제하여 nanoparticle 형태로 사용. viral vector를 단백질 생산 과정에만 이용하는 것으로 viral vector 자체를 인체에 투여하는 recombinant viral vector vaccine과 다름. 26pま
+2) Shingrix (대상포진 백신): Chinese Hamster Ovarian cells에서 얻어냄.
+VIRUS-LIKE PARTICLE (VLP) VACCINE
+- 바이러스의 껍데기 모양만을 만들어 면역을 유도하는 방식. Recombivax(B형 간염 백신), Gardasil 9, Cervarix (HPV 백신) 25ま26pま
+- recombinant subunit vaccine과의 비교: 둘 다 subunit을 이용하지만, VLP vaccine은 subunit이 저절로 virus처럼 particle을 형성함. 특히 B형 간염 바이러스나 HPV의 subunit이 virus처럼 assemble됨.
+25년도 기출 문제
+33. live vaccine 접종이 아닌 killed vaccine 접종 시에만 관련되는 서술은? 답: ② 실온(room temperature) 안정적 보관. killed vaccine은 stability at room temperature가 뛰어남. 점막 IgA 생산, reversion, 세포 매개성 면역, 수직감염은 모두 live vaccine의 특징.
+- Live vaccine은 병원성이 다시 회복될 수 있고(reversion to virulence) IgA가 만들어지며 Cell-mediated immunity를 생성하고 Transmission interruption 측면에서 더 우수하다. 더운 지역에서는 room temperature에 안정성을 가지는 killed vaccine이 유용하다. 25Pま
+- concerns about using live vaccines: attenuation시킨 live polio vaccine이 사람 위장관 내에서 mutation되어 virulence가 복원된 경우(VAPP, VDPV). 약독화 상태라도 임산부와 면역저하자에게는 병을 일으킬 수 있으므로 live viral vaccine을 주지 않는다. live vaccine은 대변·분비물로 배출되어 타인에게 전파될 수 있다(double-edged sword). 25Pま
+- live vaccine의 장점: Herd immunity. OPV 접종 후 분변으로 배출된 백신 바이러스가 노출된 사람에게 불현성 감염을 유도해 면역을 형성. 25Pま
+- Live vaccine에는 의도하지 않은 passenger virus가 섞여 들어갈 수 있다(killed vaccine은 함께 불활성화되므로 문제 없음).
+- Influenza, measles, mumps and yellow fever vaccines (IMMY 임용으로 외우라고 하심)은 embryonated chicken egg에서 생산하므로 계란에 anaphylaxis 반응을 보이는 사람에게는 투여 금기. 주로 allantoic cavity에 주입 후 배양.
+- killed vaccines 장점: reversion 없음, 열에 비교적 안정하여 열대 지역에서도 사용 용이. 단점: 면역 지속 기간이 짧고 보호 효과가 약함, IgA 유도가 적음, 불활화가 불완전할 경우 감염 위험.
+36. Virus의 치환(reassortment)을 통하여 제작하는 reassortant 백신은? 답: ④ Rotarix, ⑤ Flumist. 강의안에 따르면 Reassortant vaccine에는 RotaTeq, Rotarix, Flumist가 있다. 실제로 Rotarix는 monovalent attenuated vaccine이지만 교수님은 reassortant vaccine으로 분류하시는 것 같으니 주의.
+- Rotavirus(reoviridae)는 segment가 11개, orthomyxoviridae는 8개. 분절을 치환하면 reassortant.
+- Flumist(LAIV)는 HA, NA는 new virulent strain에서, 나머지 6개 segment는 attenuated donor master strain(온도 민감, 낮은 온도인 점막에서만 증식)에서 가져와 reassortant하여 만든다. 25Pま 달걀에서 키우므로 달걀 알러지가 있으면 접종하지 않는다.
+- rotavirus는 VP4(P type)와 VP7(G type) 두 outer capsid가 있다. Rotarix는 human rotavirus의 가장 흔한 P8, G1 단일 strain을 이용한 monovalent 백신. RotaTeq은 bovine rotavirus의 VP7을 human G1~G4로, VP4를 P8로 치환한 bovine-human reassortant pentavalent 백신. 25Pま
+37. virus capsid 혹은 envelope protein 유전자를 yeast genome에 cloning 후 배양액 상층액(supernatant)으로 농축하여 VLP 백신으로 사용하는 경우는? 답: ③ Recombivax, ⑤ Cervarix. VLP에는 HBV, HPV vaccine이 있다.
+- VLP: 바이러스의 구조 단백질 유전자만 선택해 재조합. 유전물질이 없어 감염 불가. S glycoprotein(HBsAg)이 HBV에서 항체의 주요 표적. 25Pま Recombivax와 Engerix-B는 효모에서 만든 B형간염 백신. HBsAg의 자기조립(self-assembly) 성질로 SVP(subviral particle)를 형성.
+- SHBs(S), MHBs(S2+S), LHBs(S1+S2+S). 3개를 모두 발현한 것이 Sci-B-Vac, Recombivax는 SHBs만 발현. NTCP receptor에 binding하는 것은 LHBs.
+- RTS,S 말라리아 백신: 말라리아 sporozoite 표면단백질 조각(RTS)과 HBsAg S 단백을 효모 안에서 함께 발현시켜 VLP를 만든다. 25Pま
+- envelope이 없는 virus는 지속성이 높고, envelope이 있는 virus는 소독에 매우 약하다. HPV 9개 serotype(6, 11, 16, 18, 31, 33, 45, 52, 58) 암기. 16, 18은 암 유발, Cervarix는 16, 18만 target.
+- Gardasil 9: 중년 여성(27–45세)은 근거 불충분, 9–14세 남녀 2회 접종 효과 있음, 임산부 접종 권장하지 않음, 수유 중 가능, meningococcal conjugate vaccine·Tdap와 동시 접종 가능. best는 첫 성관계 전 남녀 모두 접종. 25Pま
+- HPV는 L1, L2 capsid 중 바깥쪽 L1을 타겟으로 한다. HBV, HPV 모두 yeast에서 키워 VLP vaccine을 만들고, L1 capsid가 자동으로(ATP 필요 없이) assemble된다. 25Pま
+39. 달걀에 allergy가 있는 사람에게 접종이 가능한 Influenza 백신은? 답: ② Flucelvax, ④ Flublok. egg에 배양하여 제작하는 백신은 Fluzone, Fluvirin, Flumist 세 가지. flucelvax는 canine kidney cell, flublok은 곤충 세포에서 배양.
+- influenza vaccine 5가지를 구분할 수 있어야 한다(시험문제 출제, 오지선다 언급).
+- 관련 기출: Egg proteins에 anaphylactic reaction을 보이는 사람에게 투여해서는 안 되는 vaccine은 FluMist, yellow fever vaccine, MMR vaccine.
