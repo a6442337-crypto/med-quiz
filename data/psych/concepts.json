@@ -338,17 +338,6 @@
 "chu-geriatric#루이소체 치매"
 ]
 },
-"20-13": {
-"r": [
-"chu-geriatric#알츠하이머병",
-"chu-geriatric#전두측두엽 치매"
-]
-},
-"20-21": {
-"r": [
-"chu-geriatric#알츠하이머병"
-]
-},
 "23-54": {
 "r": [
 "chu-geriatric#섬망"
@@ -974,18 +963,6 @@
 "yoon-somatic#신체증상장애"
 ]
 },
-"20-02": {
-"r": [
-"yoon-somatic#질병불안장애",
-"yoon-somatic#신체증상장애"
-]
-},
-"20-09": {
-"r": [
-"yoon-somatic#신체증상장애",
-"yoon-somatic#질병불안장애"
-]
-},
 "26-02": {
 "r": [
 "yoon-depression#월경전 불쾌감 장애"
@@ -1063,11 +1040,6 @@
 "21-26": {
 "r": [
 "yoon-depression#월경전 불쾌감 장애"
-]
-},
-"20-29": {
-"r": [
-"yoon-ocd-trauma#취약 인자"
 ]
 },
 "26-04": {
@@ -1193,21 +1165,6 @@
 "r": [
 "yoon-depression#주요우울장애 생물학",
 "yoon-depression#지속성 우울장애"
-]
-},
-"20-14": {
-"r": [
-"yoon-somatic#정신신체"
-]
-},
-"20-23": {
-"r": [
-"yoon-somatic#전환장애"
-]
-},
-"20-24": {
-"r": [
-"yoon-somatic#전환장애"
 ]
 },
 "26-17": {
