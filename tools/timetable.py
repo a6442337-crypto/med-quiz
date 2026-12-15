@@ -52,7 +52,9 @@ class Sheet:
         return None
 
 
-KEY_RE = re.compile(r'^([가-힣A-Za-z]+?)(\d+)\s*:\s*(.*)$')
+# "감염3: …"뿐 아니라 한 강의를 둘로 나눈 "감염3-1: …", "감염3-2(기출): …"도 강의 3으로 읽는다(2026-12-15, 1학기 감염·정신·성장 강의가 빠지던 문제)
+KEY_RE = re.compile(r'^([가-힣A-Za-z]+?)(\d+)(?:-\(?(\d+)\)?)?(?:\([^)]*\))?\s*:\s*(.*)$')
+TIME_RE = re.compile(r'^\(?\d{1,2}:\d{2}(?:\s*[~-]\s*\d{1,2}:\d{2})?\)?$')
 
 
 def parse_cell(text):
@@ -64,11 +66,18 @@ def parse_cell(text):
         k = KEY_RE.match(l)
         if k and not l.startswith('('):
             # "그룹장1: 김미현 / 그룹장5: 성민수" 처럼 한 줄에 여러 개가 있을 수 있다
-            for part in re.split(r'\s*/\s*(?=[가-힣A-Za-z]+\d+\s*:)', l):
+            for part in re.split(r'\s*/\s*(?=[가-힣A-Za-z]+\d+(?:-\(?\d+\)?)?(?:\([^)]*\))?\s*:)', l):
                 kk = KEY_RE.match(part)
                 if kk:
-                    out['keys'].append({'prefix': kk.group(1), 'num': int(kk.group(2)),
-                                        'assignees': [a.strip() for a in kk.group(3).split('/') if a.strip()]})
+                    pre, num = kk.group(1), int(kk.group(2))
+                    names = [a.strip() for a in kk.group(4).split('/') if a.strip()]
+                    old = next((x for x in out['keys'] if x['prefix'] == pre and x['num'] == num), None)
+                    if old:  # 3-1·3-2처럼 같은 강의가 여러 줄이면 하나로 합친다
+                        old['assignees'] += [a for a in names if a not in old['assignees']]
+                    else:
+                        out['keys'].append({'prefix': pre, 'num': num, 'assignees': names})
+            continue
+        if TIME_RE.match(l) and not rest:  # 강의명 앞의 "09:30" 같은 시각 줄은 강의명이 아니다
             continue
         if l.startswith('#'):
             out['notes'].append(l.lstrip('# ').strip())
@@ -113,7 +122,10 @@ def parse_workbook(path):
         monday = sh.date(r, 3)
         weeks.append({'term': term, 'week': wk, 'monday': monday.isoformat(), 'row': r})
         for c in range(3, 10):
-            day = sh.date(r, c) or monday + dt.timedelta(days=c - 3)
+            day = sh.date(r, c)
+            # 날짜 칸이 다른 해로 잘못 적힌 경우(2026 1학기 7주 수~금이 2025로 적힘)는 그 주 월요일 기준으로 계산한다
+            if day is None or not (0 <= (day - monday).days <= 6):
+                day = monday + dt.timedelta(days=c - 3)
             if is_red(ws.cell(r, c)):
                 holidays.append(day.isoformat())
             for i, per in enumerate(PERIODS):

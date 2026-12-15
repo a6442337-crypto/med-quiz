@@ -36,10 +36,11 @@ def lecture_hours(slug):
             if k['prefix'] == s['prefix']:
                 per[k['num']].update((l['date'], p) for p in l['periods'])
                 prof[k['num']] = l['prof']
-    out = {}
+    # 한 칸에 강의 둘이 함께 적힌 경우(정신4·정신5가 같은 2시간)는 같은 시간을 두 번 세지 않는다(2026-12-15)
+    out, slots = {}, collections.defaultdict(set)
     for n in sorted(per):
         o = out.setdefault(prof[n], {'hours': 0, 'lectures': []})
-        o['hours'] += len(per[n]); o['lectures'].append(n)
+        slots[prof[n]] |= per[n]; o['hours'] = len(slots[prof[n]]); o['lectures'].append(n)
     # 학습부 번호가 없는 같은 과목 수업(보강, "5근골격계 종양학(조용진) 13:30~15:30" 같은 칸)도 그 교수님 시간에 더한다
     # (2026-12-11 근골격학 v281). 조건: 과목 강의 기간 안 · 이 과목 강의가 있는 교수 · 강의명에 과목 표기(drive_names)가 있음.
     days = [l['date'] for l in tt.get('lectures', []) if l['term'] == s['term'] and not l['red']
