@@ -1340,24 +1340,24 @@ carbapenem-resistant Enterobacteriaceae의 내성 기전은 β-lactamase에 의�
 *Beta-lactamase 23pま
 23검: 거의 전부 읽어주시며 정리해주셨습니다.. 오랜 시간 정리해주셔서 일단 23pま를 달아놨습니다.
 선택적으로 시간이 날 때 읽어보시고 눈에 바르시는데 좋지 않을까 싶습니다.
- Class A
+◆ Class A
 - Clavulanic acid, sulbactam, avibactam 등 inhibitor에 의해 효소활성 저해
 - S. aureus - penicillinase, GNB- TEM-1 등의 광범위 beta lactamase
 - TEM, SHV, CTX-M 등 extended spectrum beta lactamase (ESBL),
 - KPC carbapenemase, GES-5 carbapenemase
- Class B (Zn2+)
+◆ Class B (Zn2+)
 - Inhibited by EDTA
 - Penicillin, cephalosporin, carbapenem - (almost all beta-lactam
 - IMP, VIM, NDM carbapenemase
 - IMP-6 P. aeruginosa - R to meropenem > imipenem
- Class C
+◆ Class C
 - AmpC carbapenemase
 - Not inhibited by clavulanic acid
 - Hydrolase cefoxitin (cephamycin) => extended spectrum cephalosporin
 - Intrinsic in most gram negative bacteria
 - Plasmid mediated
 - CMY-2, DHA-1
- Class D
+◆ Class D
 - Oxacillinase, Acinotebacter baumannii, OXA-23 carbapenemase
 - OXA-48 carbapenemase producing Enterobacterales
 penicillin, cephalosporin계 항균제에 대한 내성은 대부분 β-lactamase 생성에 의해 일어납니다. 이는

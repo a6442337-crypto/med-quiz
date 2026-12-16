@@ -59,8 +59,8 @@ rabies virus (rhabdovirus family)
 ➔ 물린 직후 뭔가 증상을 호소하면 광견병이 아닌 경우가 많다.
 (3) 감염 속도와 사망률은 물린 장소에 따라 다르다
 : 얼굴(목)이 가장 사망률 높고(잠복기 짧다), 팔은 중간, 다리(잠복기가 길어진다)가 가장 낮다.
- 잠복기 길이 : 얼굴(목)<팔<다리
- 사망률 : 얼굴(목)>팔>다리
+◆ 잠복기 길이 : 얼굴(목)<팔<다리
+◆ 사망률 : 얼굴(목)>팔>다리
 (팔과 다리 물리면 spinal cord 타고 이동하지만 얼굴 물리면 cranial nerve 타고 이동하기 때문)
 개에게 물림
 2. 근육에서 바이러스 증식
@@ -244,7 +244,7 @@ Ex) Encephalitis(CMV encephalitis, Herpes encephalitis), pneumonia, hepatitis
 5) 합병증 19,20,22ま
 (1) 헤르페스 뇌염 : virus encephalitis 중에서 M/C 22ま26Pま
 26pf) 치료 가능한 유일한 viral encephalitis가 herpes encephalitis
-󰊈 주로 HSV-1 원인
+• 주로 HSV-1 원인
 ① 갑자기 열, 두통, 행동변화, 냄새 환각, focal seizure (← 주로 temporal lobe을 침범하기 때문)
 focal seizure의 경우 입 주위를 씰룩씰룩
 ② MRI나 EEG 검사 : 침범 부위 알 수 있다. (병변부위로 temporal lobe 쪽에 high signal 보임 – 90%)
@@ -253,12 +253,12 @@ focal seizure의 경우 입 주위를 씰룩씰룩
 ⇢ 확진을 하고 투여하는 것이 아니라 cell count를 해서 virus가 의심이 되면 치료약이 없으므로 Acyclovir를 투여
 ⑤ MRI의 90%에서 temporal lobe abnormality, gray matter에 high signal이 나타남
 ⑥ CSF tapping을 통한 PCR 검사 (민감도 98% ,특이도 95% 정도) 17ま
- 확진 : Brain biopsy가 가장 좋은 확진법, Gold Standard 이지만 쉽지 않다.
+◆ 확진 : Brain biopsy가 가장 좋은 확진법, Gold Standard 이지만 쉽지 않다.
 ∴ Acyclovir 투여 → CSF tapping 후 PCR → PCR 음성 나오면 Acyclovir 중단
 (증상 발생 후 24시간 이내에서부터 치료를 받더라도 대개 일주일 후에도 PCR 양성.
 acyclovir 투여한다 하더라도 PCR 민감도가 그렇게 감소하지 않으므로, 약 먼저 투여 후 검사 진행)
 26pf) acyclovir를 사용한 후 PCR 음성이 나오면 PCR을 한번 더 진행. 이때도 음성이 나오면 acyclovir를 끊음.
- 주관식 : 가장 민감하고 비침습적인 검사는?
+▶ 주관식 : 가장 민감하고 비침습적인 검사는?
 6) 증례 22ま
 Patient profile: 이도ㅇ 56y/F
 Chief Complaint: Altered mentality (onset: 내원 1일 전)
@@ -294,7 +294,7 @@ Glucose
 - CSF로 PCR 했더니 값이 28 정도 나옴->양성, 혈액에서 안 나오고 CSF에서 나온 것으로 보아, 혈액이 아닌 nerve를 통해 reactivation 되었겠다고 예상
 -> 이런 경우, herpes virus 의심, acyclovir 투여 후 완화
 (2) 헤르페스 뇌막염(meningitis)
-󰊈 주로 HSV-2 원인
+• 주로 HSV-2 원인
 ① 성기에 첫 감염이 생긴 환자에게 나타나는 합병증, mental status 변화는 보통 나타나지 않음
 ② 열, 두통, 눈부심 증세가 나타나며, 2-7일 지나면 저절로 낫는다.
 ③ 합병증 : rare (c.f. encephalitis 때에는 합병증이 많다)
@@ -317,10 +317,10 @@ Vesicular lesion이 민감도가 더 높음.
 ① 배양세포(fibroblast)에서 1-4일 이내에 CPE (cytopathic effect) 관찰
 - 아래 오른쪽 그림에서 normal fibroblast는 선 모양인데, CPE로 인한 형태변화(round) 및 cell death 유발
 ② Sensitivity : (바이러스 관찰)
- 바이러스 양 : vesicular lesion (intact) > ulcerative lesion / 1st episode > recurrent episode 26Pま
+◆ 바이러스 양 : vesicular lesion (intact) > ulcerative lesion / 1st episode > recurrent episode 26Pま
 - vesicle 상태일 때 이 수포를 터뜨려 병변바닥을 swab해서 보는 것이 더 민감도 높음
 - 재발보다는 최초 감염 시 나타난 병변일 때 민감도가 높음
- Immunocompromised host > immunocompetent host 26Pま
+◆ Immunocompromised host > immunocompetent host 26Pま
 ┌ immunocompromised host : 약물투여 or 방사선 등으로 면역 억제된 숙주
 └ immunocompetent host : 항원 투여 시 면역반응 나타나는 숙주
 (4) 핵산 증명 : PCR HSV의 DNA 증명 (특히 CSF)
@@ -368,16 +368,16 @@ Zoster는 reactivation 되면서 한 dermatome 쪽에서 병변이 생기는 경
 ※ Two clinical disease (차이점) ま
 Varicella or Chicken pox (수두)
 Herpes zoster (대상포진)
- 첫 번째 감염 시
- multiple stage rash
+◆ 첫 번째 감염 시
+◆ multiple stage rash
 (papule, vesicle, abscess 등이 한꺼번에 존재)
- ubiquitous & extremely contagious infection
+◆ ubiquitous & extremely contagious infection
 (높은 전염성)
- benign illness of childhood with exanthematous
+◆ benign illness of childhood with exanthematous
 vesicular rash
- reactivation of latent VZV, more common
+◆ reactivation of latent VZV, more common
 after the sixth decade (잠복했던 VZV가 재발하는 형태로 주로 나이 들어서 흔함)
- dermatomal, vesicular rash and usually associated
+◆ dermatomal, vesicular rash and usually associated
 with severe pain
 (대개는 dermatome을 따라 심한 통증과 함께 한쪽으로 rash 동반하면서 Grouped vesicle이 형성이 됨)
 사진: 성인 수두 환자
@@ -407,7 +407,7 @@ b. remains latent until reactivation
 몸통에 생기는 경우 거의 전파는 하지 않으나, 노출된 부위에 수포가 있는 경우는 전파 가능
 대상포진 환자의 수포에 노출이 된 경우 > 수두에 걸림
 그 이후 회복했다가 reactive 되는 경우 > 대상포진
- 주관식 : Herpes 중 aerosol을 통해 전파되는 것? : VZV 25ま
+▶ 주관식 : Herpes 중 aerosol을 통해 전파되는 것? : VZV 25ま
 4) 임상상
 (1) Chicken pox ま
 ① Highly contagious (90%)
@@ -437,7 +437,7 @@ d. 젊은 환자 : 대상 포진 생기면 반드시 HIV 감염 여부 확인
 ③ Ramsay-Hunt Syndrome 18ま
 : Facial nerve의 sensory branch를 involve시 ear canal & tongue에 lesion 발생
 ⇢ 이때는 steroid 투여 고려 (안면 신경마비 방지 위해)
- 3가지 Triad : 이통(耳痛), Ear canal의 수포성 발진, 안면마비
+▶ 3가지 Triad : 이통(耳痛), Ear canal의 수포성 발진, 안면마비
 (4) Treatment : 딱지가 앉을 때까지 acyclovir 사용(대개 5-7일) ま 18ま
 ① Pain control
 ② Vidarabine or acyclovir 주ま
@@ -451,10 +451,10 @@ postherapetic neuralgia을 예방하지는 못 함
 (pain 감소. 부작용을 고려해서 쓸 필요는 없음)
 (당뇨환자나 old age에서는 사용하지 않는 것이 좋다)
 * postherpetic nerualgia 예방을 위해서는 tricyclic antidepressants, gabapentin(neurontin) 등을 사용
- 22 검안 추가)
+◆ 22 검안 추가)
 Shingles의 치료엔 위 두 가지 치료제 뿐만 아니라, 다른 항바이러스제인
 valacyclovir, 21まfamciclovir 도 쓰입니다.
- Amitriptyline : TCA계열로 신경을 안정제로 효과가 있음. ま
+◆ Amitriptyline : TCA계열로 신경을 안정제로 효과가 있음. ま
 (20ml씩 3개월 투여했더니 postherpetic neuralgia를 줄였다는 data가 나오고 있음)
 Acyclovir와 같이 투여하여 postherpetic neuralgia발생을 감소시킬 수 있다. ( 5-7일, 딱지 앉을 때까지)
 4. 엡스타인-바 바이러스 (Epstein-Barr virus infection)
@@ -506,10 +506,10 @@ atypical lymphocytosis에 해당하는 내용으로 문제 내용에 포함되�
 ② 임파절 종대(lymphadenopathy)
 ③ 발열(fever)
 ✍ streptococcal pharyngitis와 증상이 비슷해 감별이 필요하다. 23ま 23,25Pま 26Pま
- infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
+◆ infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
 streptococcal pharyngitis인 줄 알고 치료제로
 ampicillin, amoxicillin 사용 시 80%에서 rash 발생
- streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
+◆ streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
 ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 ➔ ampicillin 썼는데 rash 생겼다면 infectious mononucleosis를 의심! 14ま
 ✍ 환자가 Fever가 있으면서 목이 아프다(임파선이 부어있음) 하면 무엇을 생각해야 하나?
@@ -545,9 +545,9 @@ ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 6) Treatment : supportive
 5. Cytomegalovirus infection 25ま
 dz와 infection 구별 26Pま
- 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
+◆ 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
 건강한 성인, 어린애에서 infectious mononucleosis를 일으킴
- CMV 감염은 건강한 사람에서도 나타나지만 CMV disease는 밑의 3그룹에서만 일어남.
+◆ CMV 감염은 건강한 사람에서도 나타나지만 CMV disease는 밑의 3그룹에서만 일어남.
 ⅰ. 면역기능이 떨어진 미숙아 (Congenital)
 ⅱ. 장기 이식환자 (Iatrogenic; 면역 억제제를 투여 중)
 ⅲ. 에이즈 환자 (면역기능 저하자)
@@ -602,7 +602,7 @@ infective mononucleosis를 유발하는 바이러스 : CMV, EBV 26Pま
 - CMV 감염에 의해 organ의 pathologic change가 있는 경우를 의미
 즉, 핵 내 봉입체가 있어야 disease라고 부른다.
 5) Organ transplantation 후 CMV Infection ま
- CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
+▶ CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
 (1) 시기 : 1-4개월 후
 (2) Symptom : fever, leukopenia, hepatitis, esophagitis, pneumonitis, colitis, gastritis, retinitis(later)
 (3) Vulnerable target organ : transplanted organ
@@ -621,7 +621,7 @@ infective mononucleosis를 유발하는 바이러스 : CMV, EBV 26Pま
 1) 바이러스 검출 : CMV infection 확인 26Pま
 - disease라고 하려면 cytopathic effect가 있어야한다.
 (1) CMV 배양 : 수일 또는 수 주가 걸림 (오래 걸려서 잘 이용 x)
- Overnight Tissue Culture Method(shell vial assay)
+◆ Overnight Tissue Culture Method(shell vial assay)
 : HCMV의 immediate early Ag에 대한 단세포군 항체를 이용
 (2) 항원 검출 (CMV antigenemia) : 말초 혈액의 단핵구를 도말하고, HCMV 특이 항원 염색 검사
 mAb를 이용해 항원을 detection
@@ -642,10 +642,10 @@ mAb를 이용해 항원을 detection
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease 치료에는 전혀 효과 없다) 26Pま
 3) Gancyclovir : CMV-DNA polymerase inhibitor보다 효과적. Drug of choice (치료의 목적)
- Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
 26pf) foscarnet은 DNA/RNA polymerase 억제제이다
- Gancyclovir에 내성 시 foscarnet 사용.
+◆ Gancyclovir에 내성 시 foscarnet 사용.
 Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용 주ま
 23,25,26) 약 이름에 부작용을 다 알려준다 (Foscarnet으로 외우면 됩니다. Ca 감소 / nephrotoxicity )
 * 주관식 : CMV 환자의 치료약 중, 칼슘 감소, 신장 독성을 나타내는 것은?
@@ -725,9 +725,9 @@ rabies virus (rhabdovirus family)
 ⑤ 감염시 IgM이 올라가는 경우가 있고, 올라가지 않는 경우가 있어서 serology(Igm)만으로 CMV를 진단하지 않습니다
 Ⅴ. Cytomegalovirus infection
 dz와 infection 구별
- 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
+◆ 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
 건강한 성인, 어린애에서 infectious mononucleosis를 일으킴
- CMV 감염은 건강한 사람에서도 나타나지만 CMV disease는 밑의 3그룹에서만 일어남.
+◆ CMV 감염은 건강한 사람에서도 나타나지만 CMV disease는 밑의 3그룹에서만 일어남.
 ⅰ. 면역기능이 떨어진 미숙아 (Congenital)
 ⅱ. 장기 이식환자 (Iatrogenic)
 ⅲ. 에이즈 환자 (면역기능 저하자)
@@ -780,7 +780,7 @@ Relative lymphocytosis는 EBV와 비슷하게 나타나고, ampicillin 사용 �
 - CMV 감염에 의해 organ의 pathologic change가 있는 경우를 의미
 즉, 핵 내 봉입체가 있어야 disease라고 부른다.
 5) Organ transplantation 후 CMV Infection ま
- CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
+▶ CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
 (1) 시기 : 1-4개월 후
 (2) Symptom : fever, leukopenia, hepatitis, esophagitis, pneumonitis, colitis, gastritis, retinitis(later)
 (3) Vulnerable target organ : transplanted organ
@@ -798,7 +798,7 @@ Relative lymphocytosis는 EBV와 비슷하게 나타나고, ampicillin 사용 �
 1) 바이러스 검출 : CMV infection 확인
 - disease라고 하려면 cytopathic effect가 있어야한다.
 (1) CMV 배양 : 수일 또는 수 주가 걸림 (오래 걸려서 잘 이용 x)
- Overnight Tissue Culture Method(shell vial assay)
+◆ Overnight Tissue Culture Method(shell vial assay)
 : HCMV의 immediate early Ag에 대한 단세포군 항체를 이용
 (2) 항원 검출 (CMV antigenemia) : 말초 혈액의 단핵구를 도말하고, HCMV 특이 항원 염색 검사
 (3) DNA 검출 : 혈액이나 뇌척수액에서 PCR을 이용하여 DNA 검출
@@ -818,9 +818,9 @@ Relative lymphocytosis는 EBV와 비슷하게 나타나고, ampicillin 사용 �
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor보다 효과적. Drug of choice (치료의 목적)
- Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
- Gancyclovir에 내성 시 foscarnet 사용.
+◆ Gancyclovir에 내성 시 foscarnet 사용.
 Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용 주ま
 23,25) 약 이름에 부작용을 다 알려준다 (Foscarnet으로 외우면 됩니다. Ca 감소 / nephrotoxicity )
 * 주관식 : CMV 환자의 치료약 중, 칼슘 감소, 신장 독성을 나타내는 것은?
@@ -862,8 +862,8 @@ herpes virus 에 속하는 것
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적.
-drug of choic gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
-4) Foscarnet : Gancyclovir-resistant CMV에도 사용 gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+drug of choic◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+4) Foscarnet : Gancyclovir-resistant CMV에도 사용◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답: ② (김동민 교수님 파트)
 (15년)주94. CMV 환자의 치료약중 Calcium 감소 , 신장독성을 나타내는 것은?
 해설)
@@ -871,9 +871,9 @@ Treatment
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적. drug of choice
- gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
- gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답 : Foscarnet
 (12년)주11. HIV 감염 환자가 음식을 삼킬 때 통증을 호소하였다. 환자는 발열이 동반되었고, 내시경 검사 상 식도의 원위부에 뱀모양의 3cm 가량의 궤양이 동반되었다. 가장 가능성 높은 미생물은?
 해설)
@@ -1096,8 +1096,8 @@ pf) 자고 있는데 박쥐가 물고갔다 → 무조건 의심 할 것!
 ➔ 물린 직후 뭔가 증상을 호소하면 광견병이 아닌 경우가 많다.
 (3) 감염 속도와 사망률은 물린 장소에 따라 다르다
 : 얼굴(목)이 가장 사망률 높고(잠복기 짧다), 팔은 중간, 다리(잠복기가 길어진다)가 가장 낮다.
- 잠복기 길이 : 얼굴(목)<팔<다리
- 사망률 : 얼굴(목)>팔>다리
+◆ 잠복기 길이 : 얼굴(목)<팔<다리
+◆ 사망률 : 얼굴(목)>팔>다리
 (팔과 다리 물리면 spinal cord 타고 이동하지만 얼굴 물리면 cranial nerve 타고 이동하기 때문)
 4) 임상 증상 22ま
 (1) 전구 증상
@@ -1263,10 +1263,10 @@ focal seizure의 경우 입 주위를 씰룩씰룩
 ④ 헤르페스 뇌염이 의심되면 진단이 내려지지 않았더라도 Acyclovir 투여 ま
 ⇢ 확진을 하고 투여하는 것이 아니라 cell count를 해서 virus가 의심이 되면 치료약이 없으므로 Acyclovir를 투여
 ⑤ CSF로 PCR 검사 (민감도 98% ,특이도 95% 정도) 17ま
- 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
+◆ 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
 (∴) Acyclovir 투여 → CSF tapping 후 PCR → PCR 음성 나오면 Acyclovir 중단
 (증상 발생후 24시간 이내에서부터 치료를 받더라도 대개 일주일 후에도 PCR 양성, 민감도가 그렇게 감소하지 x)
- 주관식 : 가장 민감하고 비침습적인 검사는?
+▶ 주관식 : 가장 민감하고 비침습적인 검사는?
 6) 증례 22ま
 - CSF tapping 시, 뇌압이 상당히 많이 상승되어 있음. WBC, protein 또한 상승 + lymphocyte dominant
 - MRI에서 특징적 소견 : temporal lobe에서 high signal (사진 동그라미)
@@ -1300,10 +1300,10 @@ Vesicular lesion이 민감도가 더 높음.
 ① 배양세포(fibroblast)에서 1-4일 이내에 CPE (cytopathic effect) 관찰
 - 오른쪽 그림에서 normal fibroblast는 선 모양인데, CPE로 인한 형태변화(round) 및 cell death 유발
 ② Sensitivity : (바이러스 관찰)
- 바이러스 양 : vesicular lesion > ulcerative lesion / 1st episode > recurrent episode
+◆ 바이러스 양 : vesicular lesion > ulcerative lesion / 1st episode > recurrent episode
 - vesicle 상태일 때 이 수포를 터뜨려 병변바닥을 swab해서 보는 것이 더 민감도 높음
 - 재발보다는 최초 감염 시 나타난 병변일 때 민감도가 높음
- Immunocompromised host > immunocompetent host
+◆ Immunocompromised host > immunocompetent host
 ┌ immunocompromised host : 약물투여 or 방사선 등으로 면역 억제된 숙주
 └ immunocompetent host : 항원 투여 시 면역반응 나타나는 숙주
 (4) 핵산 증명 : PCR HSV의 DNA 증명 (특히 CSF)
@@ -1426,7 +1426,7 @@ MRI상 temporal lobe 쪽에 high signal 보인다는 것이 힌트!! 이는 헤�
 5) INH, RFP, EMB
 해설)
 환자의 증상(행동이상, 고열, 혼동)을 보고 헤르페스 뇌염을 떠올리세요!!! 치료제는 바로 Acyclovir!!!
- 헤르페스 뇌염 : virus encephalitis 중에서 M/C
+☺ 헤르페스 뇌염 : virus encephalitis 중에서 M/C
 (1) 갑자기 열, 두통, 행동변화, 냄새 환각, focal seizure
 (2) MRI나 EEG 검사 : 침범 부위 알 수 있다.
 (병변부위로 temporal lobe 쪽에 high signal 보임)
@@ -1502,11 +1502,11 @@ Atypical lymphocytosis (2~3주) 75% ➔ 감염된 B cell을 죽이는 T cell의 
 ② 임파절 종대(lymphadenopathy)
 ③ 발열(fever)
 ✍ streptococcal pharyngitis와 증상이 비슷해 감별이 필요하다. 23Pま
- infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
+◆ infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
 streptococcal pharyngitis인 줄 알고 치료제로
 ampicillin, amoxicillin 사용 시 80%에서 rash 발생
 : 좀 더 전신적임
- streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
+◆ streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
 ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 ➔ ampicillin 썼는데 rash 생겼다면 infectious mononucleosis를 의심! 14ま
 ✍ 환자가 Fever가 있으면서 목이 아프다(임파선이 부어있음) 하면 무엇을 생각해야 하나?
@@ -1541,9 +1541,9 @@ ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 6) Treatment : supportive
 Ⅴ. Cytomegalovirus infection
 dz와 infection 구별
- 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
+◆ 건강한 사람 : 신생아의 선천성 감염, 어른의 단핵구증(→ 단지 infection이다)
 infectious mononucleosis와 비슷
- CMV 감염은 건강한 사람에서도 나타나지만 CMV dz.는 밑의 3그룹에서만 일어남.
+◆ CMV 감염은 건강한 사람에서도 나타나지만 CMV dz.는 밑의 3그룹에서만 일어남.
 ⅰ. 면역기능이 떨어진 미숙아 (Congenital)
 ⅱ. 장기 이식환자 (Iatrogenic)
 ⅲ. 에이즈 환자 (면역기능 저하자
@@ -1592,7 +1592,7 @@ Lymphocyte가 찌그러진 모습
 - CMV 감염에 의해 organ의 pathologic change가 있는 경우를 의미
 즉, 핵 내 봉입체가 있어야 disease라고 부른다.
 5) Organ transplantation 후 CMV Infection ま
- CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
+▶ CMV는 장기 이식이나 면역이 떨어진 사람에게 주의해야 할 바이러스라고 숙지
 (1) 시기 : 1-4개월 후
 (2) Symptom : fever, leukopenia, hepatitis, esophagitis, pneumonitis, colitis, gastritis, retinitis(later)
 (3) Vulnerable target organ : transplanted organ
@@ -1609,13 +1609,13 @@ Lymphocyte가 찌그러진 모습
 1) 바이러스 검출 : CMV infection 확인
 (disease라고 하려면 cytopathic effect를 확인해야 한다. cytopathic effect가 있어야 CMV dz라고 할 수 있음.)
 (1) CMV 배양 : 수일 또는 수주가 걸림 (오래걸려서 잘 이용 x)
- Overnight Tissue Culture Method(shell vial assay)
+◆ Overnight Tissue Culture Method(shell vial assay)
 : HCMV의 immediate early Ag에 대한 단세포군 항체를 이용
 (2) 항원 검출 (CMV antigenemia) : 말초 혈액의 단핵구를 도말하고, HCMV 특이 항원으로 염색하여 검사
 (3) DNA 검출 : 혈액이나 뇌척수액에서 PCR을 이용하여 DNA 검출
 ; PCR 검사 결과 양성이면 CMV Infection
 조직학적 검사결과 Inclusion body가 검출되면 CMV disease
- CMV dz로 진단을 내리기 위해서는 조직학적 검사를 시행해하여 inclusion body를 보여야 한다,
+◆ CMV dz로 진단을 내리기 위해서는 조직학적 검사를 시행해하여 inclusion body를 보여야 한다,
 ※ CMV의 Cytopathic effect
 2) Serologic assay : 항체 생성의 특이성 때문에 진단에 유용하지 않음
 (1) Ig G : 과거 감염되었음을 의미
@@ -1633,9 +1633,9 @@ Lymphocyte가 찌그러진 모습
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor보다 효과적. Drug of choice (치료의 목적)
- Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ Gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
- Gancyclovir에 내성 시 foscarnet 사용.
+◆ Gancyclovir에 내성 시 foscarnet 사용.
 Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용 주ま
 23’pf) 약 이름에 부작용을 다 알려준다 (Foscarnet으로 외우면 됩니다. Ca 감소 / nephrotoxicity )
 * 주관식 : CMV 환자의 치료약 중, 칼슘 감소, 신장독성을 나타내는 것은?
@@ -1704,7 +1704,7 @@ Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용 주
 ② 임파절 종대(lymphadenopathy)
 ③ 인후통(pharyngitis) M/C
 -streptococcal pharyngitis와 증상이 비슷해 감별이 필요하다.
- infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생.
+◆ infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생.
 streptococcal pharyngitis인 줄 알고 치료제로 ampicillin 사용 시 80%에서 rash 발생
 정답 : EBV
 (13년)32. 발열과 sore throat, lymphadenopathy를 주소로 내원한 28세 남자 환자가 혈구세포수 계산상 절대적 림프구 증다증이 있는 백혈구 증다증을 보였다. 말초혈액 도말검사상 아래 그림과 같은 림프구가 많이 증가되어 있었다. 환자 혈청으로 Spot test를 시행했을 때 양성 이었다.
@@ -1896,8 +1896,8 @@ herpes virus 에 속하는 것
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적.
-drug of choic gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
-4) Foscarnet : Gancyclovir-resistant CMV에도 사용 gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+drug of choic◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+4) Foscarnet : Gancyclovir-resistant CMV에도 사용◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답: ② (김동민 교수님 파트)
 (15년)주94. CMV 환자의 치료약중 Calcium 감소 , 신장독성을 나타내는 것은?
 해설)
@@ -1905,9 +1905,9 @@ Treatment
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적. drug of choice
- gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
- gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답 : Foscarnet
 (12년)주11. HIV 감염 환자가 음식을 삼킬 때 통증을 호소하였다. 환자는 발열이 동반되었고, 내시경 검사 상 식도의 원위부에 뱀모양의 3cm 가량의 궤양이 동반되었다. 가장 가능성 높은 미생물은?
 해설)
@@ -2020,14 +2020,14 @@ MRI 상으로 thalamic region에 high signal (T1 weighted signal)을 보이므�
 3) 감염자의 95%는 subclinical infection (무증상) (5%만이 증상을 나타냄)
 4) 뇌염발생시 후유증의 빈도가 높다 (일부는 뇌염을 발생시킴)
 2. 전파 양상
- natural reservoir : 철새
- virus가 가축(돼지, 닭 : 중간 숙주)의 체내에서 번식 (특히 돼지)
+◆ natural reservoir : 철새
+◆ virus가 가축(돼지, 닭 : 중간 숙주)의 체내에서 번식 (특히 돼지)
 ➔ 이를 흡혈한 Culex tritaeniorhynchus가 사람을 물어서 발생 (8-9월에 많이 발생)
 3. 잠복기 : 1-2주
 ✍ 일본뇌염에 걸린 사람은 격리시키나?
 : 이미 일본뇌염에 걸린 사람을 모기가 물고 그 옆에 아직 안 걸린 사람을 물어도 전파가 되지 않는다. 사람의 체내에 일본뇌염 을 일으키는 virus의 양이 적어서 사람끼리 전염이 안되므로 격리시킬 필요는 없음.
 4. 임상 양상
- Sx. triad : Fever, Convulsion, Paralysis of face & extremities
+◆ Sx. triad : Fever, Convulsion, Paralysis of face & extremities
 1) 급성으로 진행
 : fever, headache, vomiting, dizziness, 무욕상태, 흥분 상태
 ➔ 의식장애, 사지마비, 경련(10-24%에서 대발작), 혼수
@@ -2112,16 +2112,16 @@ ex2) DMZ 부근인 경우에서 갑자기 박쥐나 너구리가 물고 갔다. 
 (바이러스가 계속 퍼져나갈 수 있는 환경은 그리 많지 않음. DMZ 근처에서는 동물번식이 유지가 잘 되므로 유행 가능)
 (동물들의 개체수가 많아야 전파시킬 수 있는데 나흘이면 죽으니까 동물간의 전파가 어렵다)
 ⅲ. 동물에게 물렸을 때, 항생제는 언제 써야 할까? (항생제는 보통 3일정도)
- 사람 : 무조건 항생제 사용 (가장 감염가능성이 높음)
+◆ 사람 : 무조건 항생제 사용 (가장 감염가능성이 높음)
 주먹으로 이를 맞았을 때도 oral cavity의 세균을 타겟으로 항생제 써줘야 함.
- 개 : 얕게 물리는 경우가 많아(=눈에 보이는 부위만 신경 쓰면 됨) 항생제를 쓰나 안 쓰나
+◆ 개 : 얕게 물리는 경우가 많아(=눈에 보이는 부위만 신경 쓰면 됨) 항생제를 쓰나 안 쓰나
 별 차이가 없으므로 아주 심하지 않으면 안 씀.
 (손에 물린 경우에는 항생제 쓰지만, 손 이외의 부위 물린 경우에는 소독만 잘 해주면 된다.)
- 고양이 : 깊게 물리기 때문에 (심부상처를 많이 입힘 ; puncture wound) 써야 되는 경우가 많음.
+◆ 고양이 : 깊게 물리기 때문에 (심부상처를 많이 입힘 ; puncture wound) 써야 되는 경우가 많음.
 심하면 osteomyelitis 유발 가능하므로 반드시 3일정도 항생제 사용
 눈에 보이는 상처가 전부가 아니다.
 ⅳ. 광견병이 의심되는 경우(갑자기 박쥐나 개, 너구리가 물었을 경우) Ig이나 백신 투여 고려
- 기출선지 ま
+▶ 기출선지 ま
 - 동물에 물렸을 경우, 사용하는 항생제는 Amoxicillin / clavulanate를 PO(=Oral)로 주입[윤p] (o)
 - 동물에 물렸을 경우, 사용하는 항생제 Ampicillin/sulbactam를 IV로 주입[윤p] (o)
 - 응급실에 개 물려왔을 경우, 항생제 신속히 투여? (x)
@@ -2148,8 +2148,8 @@ ex2) DMZ 부근인 경우에서 갑자기 박쥐나 너구리가 물고 갔다. 
 ➔ 물린 직후 뭔가 증상을 호소하면 광견병이 아닌 경우가 많다.
 3) 감염 속도와 사망률은 물린 장소에 따라 다르다
 : 얼굴(목)이 가장 사망률 높고(잠복기 짧다), 팔은 중간, 다리(잠복기가 길어진다)가 가장 낮다.
- 잠복기 길이 : 얼굴(목)<팔<다리
- 사망률 : 얼굴(목)>팔>다리
+◆ 잠복기 길이 : 얼굴(목)<팔<다리
+◆ 사망률 : 얼굴(목)>팔>다리
 (팔과 다리 물리면 spinal cord 타고 이동하지만 얼굴 물리면 cranial nerve 타고 이동하기 때문)
 4. 임상 증상
 1) 전구 증상 ま
@@ -2360,7 +2360,7 @@ amoxicillin/clavulanate를 투여한다.
 2) 감염원
 처음 감염됐거나 재발되어 바이러스가 활발히 증식중인 사람
 ※ 헤르페스 바이러스의 전파 경로 Pま 22Pま
- 헤르페스 바이러스의 종류와 진하게 표시된 부분(혈액제제와 에어로졸 부분)은 교수님이 강조
+☑ 헤르페스 바이러스의 종류와 진하게 표시된 부분(혈액제제와 에어로졸 부분)은 교수님이 강조
 바이러스
 주산기
 혈액제제
@@ -2451,10 +2451,10 @@ focal seizure의 경우 입 주위를 씰룩씰룩
 (4) 헤르페스 뇌염이 의심되면 진단이 내려지지 않았더라도 Acyclovir 투여 ま
 ⇢ 확진을 하고 투여하는 것이 아니라 cell count를 해서 virus가 의심이 되면 치료약이 없으므로 Acyclovir를 투여
 (5) CSF로 PCR 검사 (민감도 98% ,특이도도 높다.)
- 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
+◆ 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
 (∴) Acyclovir 투여 → CSF tapping 후 PCR → PCR 음성 나오면 Acyclovir 중단
 (증상 발생후 24시간 이내에서부터 치료를 받더라도 대개 일주일 후에도 민감도가 그렇게 감소하지 x)
- 주관식 : 가장 민감하고 비침습적인 검사는?
+▶ 주관식 : 가장 민감하고 비침습적인 검사는?
 - CSF tapping 시, 뇌압이 상당히 많이 상승되어 있음. WBC, protein 또한 상승
 - MRI에서 특징적 소견 : temporal lobe에서 high signal (사진 동그라미)
 -> herpes virus 의심
@@ -2485,10 +2485,10 @@ Vesicular lesion이 민감도가 더 높음.
 (1) 배양세포(fibroblast)에서 1-4일 이내에 CPE (cytopathic effect) 관찰
 - 오른쪽 그림에서 normal fibroblast는 선 모양인데, CPE로 인한 형태변화(round) 및 cell death 유발
 (2) Sensitivity : (바이러스 관찰)
- 바이러스 양 : vesicular lesion > ulcerative lesion / 1st episode > recurrent episode
+◆ 바이러스 양 : vesicular lesion > ulcerative lesion / 1st episode > recurrent episode
 - vesicle 상태일 때 이 수포를 터뜨려 병변바닥을 swab해서 보는 것이 더 민감도 높음
 - 재발보다는 최초 감염 시 나타난 병변일 때 민감도가 높음
- Immunocompromised host > immunocompetent host
+◆ Immunocompromised host > immunocompetent host
 ┌ immunocompromised host : 약물투여 or 방사선 등으로 면역 억제된 숙주
 └ immunocompetent host : 항원 투여 시 면역반응 나타나는 숙주
 4) 핵산 증명 : PCR HSV의 DNA 증명 (특히 CSF)
@@ -2610,7 +2610,7 @@ MRI상 temporal lobe 쪽에 high signal 보인다는 것이 힌트!! 이는 헤�
 5) INH, RFP, EMB
 해설)
 환자의 증상(행동이상, 고열, 혼동)을 보고 헤르페스 뇌염을 떠올리세요!!! 치료제는 바로 Acyclovir!!!
- 헤르페스 뇌염 : virus encephalitis 중에서 M/C
+☺ 헤르페스 뇌염 : virus encephalitis 중에서 M/C
 (1) 갑자기 열, 두통, 행동변화, 냄새 환각, focal seizure
 (2) MRI나 EEG 검사 : 침범 부위 알 수 있다.
 (병변부위로 temporal lobe 쪽에 high signal 보임)
@@ -2648,10 +2648,10 @@ focal seizure의 경우 입 주위를 씰룩씰룩
 (4) 헤르페스 뇌염이 의심되면 진단이 내려지지 않았더라도 Acyclovir 투여 ま
 ⇢ 확진을 하고 투여하는 것이 아니라 cell count를 해서 virus가 의심이 되면 치료약이 없으므로 Acyclovir를 투여
 (5) CSF로 PCR 검사 (민감도 98% ,특이도도 높다.)
- 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
+◆ 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
 (∴) Acyclovir 투여 → CSF tapping 후 PCR → PCR 음성 나오면 Acyclovir 중단
 (증상 발생후 24시간 이내에서부터 치료를 받더라도 대개 일주일 후에도 민감도가 그렇게 감소하지 x)
- 주관식 : 가장 민감하고 비침습적인 검사는?
+▶ 주관식 : 가장 민감하고 비침습적인 검사는?
 - CSF tapping 시, 뇌압이 상당히 많이 상승되어 있음. WBC, protein 또한 상승
 - MRI에서 특징적 소견 : temporal lobe에서 high signal (사진 동그라미)
 -> herpes virus 의심
@@ -2740,11 +2740,11 @@ Atypical lymphocytosis (2~3주) 75% ➔ 감염된 B cell을 죽이는 T cell의 
 ② 임파절 종대(lymphadenopathy)
 ③ 인후통(pharyngitis) M/C
 ✍ streptococcal pharyngitis와 증상이 비슷해 감별이 필요하다.
- infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
+◆ infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생
 streptococcal pharyngitis인 줄 알고 치료제로
 ampicillin, amoxicillin 사용 시 80%에서 rash 발생
 : 좀 더 전신적임
- streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
+◆ streptococcal pharyngitis : 림프절 종대 시 감염 부위 쪽에 국한되어 발생 (주로 목에 있음)
 ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 ➔ ampicillin 썼는데 rash 생겼다면 infectious mononucleosis를 의심! ま
 ✍ 환자가 Fever가 있으면서 목이 아프다(임파선이 부어있음) 하면 무엇을 생각해야 하나?
@@ -2753,7 +2753,7 @@ ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 : Lymphadenitis & Splenomegaly 동반 시, EBV를 의심.
 3) CMV mononucleosis ( (1)제외하고 infectious mononucleosis증상과 거의 유사 )
 : 신생아기 이후 면역능이 정상인 사람의 HCMV 감염
-(1) Heterophile Ab negative mononucleosis Syndrome : M/C in normal host  EBV와 비교하기
+(1) Heterophile Ab negative mononucleosis Syndrome : M/C in normal host ▶ EBV와 비교하기
 (2) Pharyngitis & cervical LAP (lymphadenopathy)
 : rare, 림프절이나 비장의 종대, 간 기능 이상, 면역학적 이상 (cold agglutinin, RA factor, ANA)
 (3) PB : Relative lymphocytosis (atypical lymphocyte 10%)
@@ -2820,7 +2820,7 @@ ampicillin, amoxicillin (penicillin 계열) 사용 시 5~10% 에서 rash 발생
 ② 임파절 종대(lymphadenopathy)
 ③ 인후통(pharyngitis) M/C
 -streptococcal pharyngitis와 증상이 비슷해 감별이 필요하다.
- infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생.
+◆ infectious mononucleosis : spleen이 커짐, 전신적 림프절 종대 발생, 10%정도만 rash 발생.
 streptococcal pharyngitis인 줄 알고 치료제로 ampicillin 사용 시 80%에서 rash 발생
 정답 : EBV
 (13년)32. 발열과 sore throat, lymphadenopathy를 주소로 내원한 28세 남자 환자가 혈구세포수 계산상 절대적 림프구 증다증이 있는 백혈구 증다증을 보였다. 말초혈액 도말검사상 아래 그림과 같은 림프구가 많이 증가되어 있었다. 환자 혈청으로 Spot test를 시행했을 때 양성 이었다.
@@ -3012,8 +3012,8 @@ herpes virus 에 속하는 것
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적.
-drug of choic gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
-4) Foscarnet : Gancyclovir-resistant CMV에도 사용 gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+drug of choic◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+4) Foscarnet : Gancyclovir-resistant CMV에도 사용◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답: ② (김동민 교수님 파트)
 (15년)주94. CMV 환자의 치료약중 Calcium 감소 , 신장독성을 나타내는 것은?
 해설)
@@ -3021,9 +3021,9 @@ Treatment
 1) CMV-Ig
 2) Acyclovir : 예방적 치료. high dose로 사용 (active disease에는 효과 없다)
 3) Gancyclovir : CMV-DNA polymerase inhibitor. 보다 효과적. drug of choice
- gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
+◆ gancyclovir는 대게 dose dependent하게 hematotoxicity (WBC나 platelet이 감소) 생김 ➔ 모니터링 필요!
 4) Foscarnet : Gancyclovir-resistant CMV에도 사용
- gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
+◆ gancyclovir에 내성 시 foscarnet 사용. Ca 감소나 nephrotoxicity의 부작용이 있으므로 주의해서 사용
 정답 : Foscarnet
 (12년)주11. HIV 감염 환자가 음식을 삼킬 때 통증을 호소하였다. 환자는 발열이 동반되었고, 내시경 검사 상 식도의 원위부에 뱀모양의 3cm 가량의 궤양이 동반되었다. 가장 가능성 높은 미생물은?
 해설)
@@ -3171,19 +3171,19 @@ steroid, acyclovir 두 가지 뿐이므로 문제 출제가 된다면 제 의견
 ③ Ramsay-Hunt Syndrome
 : Facial nerve의 sensory branch를 involve시 ear canal & tongue에 lesion 발생
 ⇢ 이때는 steroid 투여 고려
- 3가지 Triad : 이통(耳痛), Ear canal의 수포성 발진, 안면마비
+▶ 3가지 Triad : 이통(耳痛), Ear canal의 수포성 발진, 안면마비
 (4) Treatment : 치료기간은 딱지가 앉을 때까지 (대개 5-7일) ま
 ① Pain control
 ② Vidarabine or acyclovir 주ま
- Antiviral therapy(Acyclovir)  예방x 치료o
+◆ Antiviral therapy(Acyclovir) ▶ 예방x 치료o
 : 피부 병변 나타나고 3일 이내에 사용하면 효과적
 postherpetic neuralgia의 발생을 감소시킬 수 있음
 : 면역력 떨어져 있는 사람은 치료약을 IV로 주입하여 내부 장기 침범을 예방
- 스테로이드 사용 가능 (routine으로 쓸 필요 x)
+◆ 스테로이드 사용 가능 (routine으로 쓸 필요 x)
 : postherapetic neuralgia을 예방하지는 못 함, 증상 완화 목적 (quality of life↑),
 (pain 감소. 부작용을 고려해서 쓸 필요는 없음)
 (당뇨환자나 old age에서는 사용하지 않는 것이 좋다)
- Amitriptyline : TCA계열로 신경을 안정제로 효과가 있음.
+◆ Amitriptyline : TCA계열로 신경을 안정제로 효과가 있음.
 (20ml씩 3개월 투여했더니 postherpetic neuralgia를 줄였다는 data가 나오고 있음)
 Acyclovir와 같이 투여하여 postherpetic neuralgia발생을 감소시킬 수 있다. ( 5-7일, 딱지 앉을 때까지)
 <18 기출>- 문제해설에 언급한 지문은 같지만 보기는 완전히 다른 문제입니다.
@@ -3230,8 +3230,8 @@ Shingles 치료는 항바이러스제인 acyclovir, valacyclovir, famciclovir를
 ➔ 물린 직후 뭔가 증상을 호소하면 광견병이 아닌 경우가 많다.
 3) 감염 속도와 사망률은 물린 장소에 따라 다르다
 : 얼굴(목)이 가장 사망률 높고(잠복기 짧다), 팔은 중간, 다리(잠복기가 길어진다)가 가장 낮다.
- 잠복기 길이 : 얼굴(목)<팔<다리
- 사망률 : 얼굴(목)>팔>다리
+◆ 잠복기 길이 : 얼굴(목)<팔<다리
+◆ 사망률 : 얼굴(목)>팔>다리
 (팔과 다리 물리면 spinal cord 타고 이동하지만 얼굴 물리면 cranial nerve 타고 이동하기 때문)
 4. 임상 증상
 1) 전구 증상 ま
@@ -3290,10 +3290,10 @@ temoral lobe에 high signal intensity는 헤르페스 합병증인 헤르페스 
 (4) 헤르페스 뇌염이 의심되면 진단이 내려지지 않았더라도 Acyclovir 투여
 ⇢ 확진을 하고 투여하는 것이 아니라 cell count를 해서 virus가 의심이 되면 치료약이 없으므로 Acyclovir를 투여
 (5) CSF로 PCR 검사 (민감도 98% ,특이도도 높다.)
- 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
+◆ 확진 : Brain biopsy가 가장 좋은 확진법이긴 하지만 쉽지 않다.
 (∴) Acyclovir 투여 → CSF tapping 후 PCR → PCR 음성 나오면 Acyclovir 중단
 (증상 발생후 24시간 이내에서부터 치료를 받더라도 대개 일주일 후에도 민감도가 그렇게 감소하지 x)
- 주관식 : 가장 민감하고 비침습적인 검사는?
+▶ 주관식 : 가장 민감하고 비침습적인 검사는?
 2) 헤르페스 뇌막염
 (1) 성기에 첫 감염이 생긴 환자에게 나타나는 합병증
 (2) 열, 두통, 눈부심 증세가 나타나며, 2-7일 지나면 저절로 낫는다.
@@ -3455,17 +3455,17 @@ Herpes 중 aerosol을 통해 전파되는 것은?
 ✍ two clinical disease (차이점) -똑같은 바이러스가 수두와 대상포진 모두 일으킴!
 Varicella or Chicken pox (수두)
 Herpes zoster (대상포진) ま
- 첫 번째 감염 시
- multiple stage의 rash 병변
+◆ 첫 번째 감염 시
+◆ multiple stage의 rash 병변
 (papule, vesicle, abscess 등이 한꺼번에 존재)
- ubiquitous & extremely contagious infection
+◆ ubiquitous & extremely contagious infection
 (높은 전염성)
- benign illness of childhood with exanthematous
+◆ benign illness of childhood with exanthematous
 vesicular rash
- reactivation of latent VZV, more common
+◆ reactivation of latent VZV, more common
 after the sixth decade
 (잠복했던 VZV가 재발하는 형태로 주로 나이 들어서 흔함)
- dermatomal(하나의 dermatome침범), vesicular rash and usually associated with severe pain
+◆ dermatomal(하나의 dermatome침범), vesicular rash and usually associated with severe pain
 (dermatome을 따라 심한 통증과 함께 rash 동반)
 3) 전파 경로
 (1) 수두 환자의 호흡기로부터 또는 대상 포진 환자의 수포로부터 나온 작은 물방울

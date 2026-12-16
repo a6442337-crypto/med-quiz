@@ -71,7 +71,7 @@ E test
 2) 항생제의 약력학적(PK), 약동학적(PD) 특성 이해
 3) 환자자신의 특성 (면역기능, 나이, 감염부위, 이물질 여부)
 2. 감수성 검사 결과의 해석
- 가급적 S 항생제 사용, 없으면 I, R은 가급적이면 사용하지 않음. 그렇지만 S, I를 사용해도 실패할 때가 많다.
+✱ 가급적 S 항생제 사용, 없으면 I, R은 가급적이면 사용하지 않음. 그렇지만 S, I를 사용해도 실패할 때가 많다.
 → in vitro 와 in vivo가 다르기 때문 23Pま
 * 환자의 체내 환경이 시험관 내 조건과 다른 점 20,21,23,25,26Pま
 1) 치료하려는 세균이 약물 침투가 어려운 장기 (CNS, 눈의 전방, prostate 등)
@@ -127,7 +127,7 @@ ex) P. aeruginosa로 인한 pneumonia의 경우 inoculum size가 108 이상이�
 25) 1/106이 내성 발현율, 1/108이 균 수라면, 살아남는 내성균 수 : 108/106= 100
 100마리가 숨어 감수성 균들이 다 죽고 나면 100 마리가 살아남아 다시 증식을 하게 되어
 내성 발현이 일어날 수 있습니다. 해당 발현에는 시간이 걸리기에 다시 감수성 검사 의뢰가 필요
-3) 배양시간이 다르다 - in vitro 와 in vivo의 다른 이유 
+3) 배양시간이 다르다 - in vitro 와 in vivo의 다른 이유 ③
 √ 감수성 검사는 하룻밤(overnight) 배양. (보통 12시간)
 √ inducible resistance 가능 (in vivo에서는 장기간 생존하므로)
 → 우리 몸에서는 in vitro와는 달리 균이 며칠이고 생존할 수 있다.
@@ -149,9 +149,9 @@ ex) Aminoglycoside(AG)은 porin channel과 산소의존성 pump를 통해 능동
 1. 감염 부위 (Site of infection)
 1) 중추신경계 감염 17ま
 √ BBB 잘 통과 : 일반적으로 고용량 투여 21,25Pま
- Chloramphenicol, Rifampin
- 3세대 cephalosporin (Cefotaxime, Ceftriaxone, Ceftazidime), 4세대도 가능
- Ampicillin
+▪ Chloramphenicol, Rifampin
+▪ 3세대 cephalosporin (Cefotaxime, Ceftriaxone, Ceftazidime), 4세대도 가능
+▪ Ampicillin
 (통과는 할 수 있는데 신통치는 않다. Listeria 감염에 의한 meningitis 시 ampicillin이 Listeria에 대해 susceptible 하므로 어쩔 수 없이 사용함)
 √ BBB 잘 통과하지 못하는 항생제 18,23Pま
 Aminoglycoside (1,2 세대) * lipid solubility가 떨어짐

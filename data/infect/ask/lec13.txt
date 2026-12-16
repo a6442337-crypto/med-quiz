@@ -587,10 +587,10 @@ TB 질병의 감염 위치, 환자의 특성, 약제 내성의 정도에 따라 
 - 청소년 : 살아갈 날이 많아 질병으로의 전환 가능성이 높아 치료함
 (2) 접촉자 검진
 - 소아청소년 접촉자 검진 대상자 고위험에 해당:
-󰋎 접촉자의 결핵 감염 위험성 영역
+① 접촉자의 결핵 감염 위험성 영역
 ① 유의한 접촉(일주일 기준 8시간 이상)
 ② 전염성이 높은 지표증례(도말 양성 호흡기 결핵)
-󰋏 접촉자의 결핵 발병 위험성
+② 접촉자의 결핵 발병 위험성
 ① 연령: 만 2세(24개월) 미만
 ② 기저질환 여부/면역저하자
 평가 항목에 해당 사항이 아무것도 없으면 저위험으로 평가
@@ -663,7 +663,7 @@ CNS 침범
 - tertiary
 - late latent
 (2) clinical menifestion of congenital syphilis
-󰋎 조기선천 매독(early congenital syphilis) : 출생-2세, 균 감염 자체에 의한 증세
+① 조기선천 매독(early congenital syphilis) : 출생-2세, 균 감염 자체에 의한 증세
 ① 비염(rhinitis, snuffles) : 코 막히고, 점액성, 화농성, 혈성 분비물
 ② 피부, 점막
 - 손 발바닥 반점구진 발진, 수포성 병변, 낙설, 구강, 생식기 점막 균열, 항문 편평 콘딜로마
@@ -678,7 +678,7 @@ CNS 침범
 (주황색 동그라미) 평편해 보이는 뼈
 (초록색 동그라미) 뼈가 파괴되어 보임
 → X-ray를 이용하여 골연골염 확인
-󰋏 만기 선천성 매독(late congenital syphilis)(영아기 이후)
+② 만기 선천성 매독(late congenital syphilis)(영아기 이후)
 : 2세 이후, Hypersensitivity에 의함(bone, tooth, eye, 8차 신경 등 침범)
 ① 치아 : Hutchinson 치아(아래 왼쪽 사진) - 영구치 앞니가 톱니 모양, 어금니도 오디모양
 ② 간질성 각막염
@@ -694,13 +694,13 @@ CNS 침범
 - 균 모양을 보는 검사
 Serology (both treponemal and non-treponemal test required) : 매독의 표준 검사
 (신생아 검진시, treponemal test 는 안함)
-󰋎 확진 검사 : Treponemal tests → 항체 검사
+① 확진 검사 : Treponemal tests → 항체 검사
 - 한번 양성이면 영원히 양성. (초기에 치료한경우 일부 음성 될 수 있음)
 - treponema pallidum에 대한 특수 항체 여부에 대한 검사
 - 신생아는 모체에게 받은 항체 영향으로 인해 위양성 발생 가능 → treponemal test X
 • TPPA (T. pallidum particle agglutination assay)
 • FTA-ABS (Fluorescent treponemal antibody absorption)
-󰋏 선별검사 (Non-treponemal tests)
+② 선별검사 (Non-treponemal tests)
 - 정량화되어 수치 확인. 질병 활성도와 연관 있음 (치료 상관없이 음성일 수 있음)
 - 매독균으로 인해 손상된 조직에 대한 비특이적 항체 생성 여부에 대한 검사 (매독 특이 항체는 아님)
 • RPR (Rapid Plasma Reagin)

@@ -7,6 +7,8 @@
       같은 강의를 다시 add 하면 덮어쓴다(초안 → 검안 교체).
   python3 tools/ask_index.py scrub <slug …>
       이미 저장된 lecNN.txt에서 학생 이름(names_in)을 다시 찾아 지운다.
+  python3 tools/ask_index.py symbols <slug …>
+      저장된 lecNN.txt의 기호 글꼴 문자(PUA, 사이트에서 빈 네모로 보임)를 보통 유니코드로 바꾼다(add도 자동으로 함).
   python3 tools/ask_index.py build <slug>
       data/<slug>/ask/ → <slug>/ask/ (meta.json, t/NN.json 역색인, c/NN.json 조각). build.py가 자동으로 부른다.
 
@@ -66,9 +68,42 @@ def source_names(text):
                     ns.add(n)
     return ns  # 성+이름 세 글자만(두 글자로 지우면 본문 단어가 지워짐)
 
+# HWP에서 옮길 때 Wingdings 등 기호 글꼴의 사적 영역(PUA) 문자로 남은 글머리표·번호를 보통 유니코드로 바꾼다.
+# 그대로 두면 사이트에서 빈 네모(□)로 보인다(2026-12-16 점검).
+SYMBOLS = {
+    **{0xF080 + i: c for i, c in enumerate('⓪①②③④⑤⑥⑦⑧⑨⑩')},           # Wingdings 0x80–0x8A
+    **{0xF08B + i: c for i, c in enumerate('⓿❶❷❸❹❺❻❼❽❾❿')},           # Wingdings 0x8B–0x95
+    0xF09E: '·', 0xF09F: '•', 0xF0A0: '▪', 0xF0A1: '○', 0xF0A2: '◎', 0xF0A7: '▪', 0xF0A8: '◻',
+    0xF0AB: '★', 0xF0AF: '✱', 0xF0B5: '◆', 0xF06C: '●', 0xF06E: '■', 0xF06F: '□', 0xF070: '◻',
+    0xF071: '❑', 0xF072: '❒', 0xF073: '◆', 0xF074: '◆', 0xF075: '◆', 0xF076: '❖', 0xF077: '◆',
+    0xF0D8: '➢', 0xF0E0: '→', 0xF0E8: '→', 0xF0F0: '⇨', 0xF0FC: '✓', 0xF0FE: '☑', 0xF0FB: '✗',
+    0xF021: '✎', 0xF026: '■', 0xF024: '●', 0xF032: '▶', 0xF04A: '☺', 0xF04C: '☹', 0xF000: 'β',
+    0x2981: '•', 0x1F86A: '→',                                       # ⦁(Z 점) 🡪: 글꼴에 거의 없음
+    0x1D6C3: 'β', 0x1D6FD: 'β', 0x1D6C6: 'ε',                       # 수학용 기울임 그리스 문자
+}
+# 한컴 기호 글꼴(보충 PUA, U+F0000~)의 번호 매김: 앞뒤 같은 종류가 이어지면 차례 번호로 본다.
+NUMS = '①②③④⑤⑥⑦⑧⑨⑩'
+
+
+def fix_symbols(text):
+    text = text.translate(SYMBOLS)
+    # 보충 PUA: 코드가 이어지는 묶음(2개 이상)은 차례 번호(①②…), 혼자 쓰인 것은 글머리표(•)로
+    codes = sorted({ord(c) for c in text if ord(c) >= 0xF0000})
+    runs = []
+    for c in codes:
+        if runs and c == runs[-1][-1] + 1:
+            runs[-1].append(c)
+        else:
+            runs.append([c])
+    rep = {}
+    for r in runs:
+        for i, c in enumerate(r):
+            rep[chr(c)] = NUMS[i] if len(r) > 1 and i < len(NUMS) else '•'
+    return text.translate(str.maketrans(rep)) if rep else text
+
 
 def clean(raw):
-    raw = unicodedata.normalize('NFC', raw)
+    raw = fix_symbols(unicodedata.normalize('NFC', raw))
     names = names_in(raw)
     raw = re.sub(r'<[^>\n]*학습부[^>\n]*>', '', raw)
     raw = PAGEHEAD.sub('\n', raw); raw = RUNHEAD.sub('\n', raw)
@@ -211,9 +246,16 @@ def main():
     p.add_argument('--ver', choices=['초안', '검안', '25검안'], required=True); p.add_argument('files', nargs='+')
     p = sp.add_parser('build'); p.add_argument('slug')
     p = sp.add_parser('scrub'); p.add_argument('slugs', nargs='+')
+    p = sp.add_parser('symbols'); p.add_argument('slugs', nargs='+')
     a = ap.parse_args()
     if a.cmd == 'add':
         cmd_add(a)
+    elif a.cmd == 'symbols':
+        for slug in a.slugs:
+            for f in sorted((R / 'data' / slug / 'ask').glob('lec*.txt')):
+                t = f.read_text(); u = fix_symbols(t)
+                if u != t:
+                    f.write_text(u); print(f'{slug}/{f.name}: 기호 {sum(a != b for a, b in zip(t, u))}개 바꿈')
     elif a.cmd == 'scrub':
         for slug in a.slugs:
             for f in sorted((R / 'data' / slug / 'ask').glob('lec*.txt')):
