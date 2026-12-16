@@ -9,7 +9,7 @@
 - 방문 통계: 모든 페이지 템플릿(src/home·quiz·note·guide.html)의 </head> 앞에 GoatCounter 스크립트(chase785, gc.zgo.at/count.js, async)를 둔다(사용자 요청, 2026-12-03). 외부 요청 금지 규칙의 예외이며 실패해도 페이지 동작엔 영향 없음. smoke.js는 이 요청을 빈 응답으로 가로챈다. 새 템플릿을 만들면 같은 스크립트를 넣는다.
 - 로그인·마이노트 동기화: 학번+PIN → 같은 Worker의 cloudflare/notes.js(D1 바인딩 DB, 표 자동 생성). 학번은 해시로만 저장(원문 저장·커밋 금지), PIN은 PBKDF2(실패 잠금 없음, 사용자 결정). 버튼에는 학번을 그대로 표시. 페이지는 src/sync.js(로그인 안 하면 브라우저에만 저장). 동기화 키: wrong·wrong_dyn·bm·memo·hist·exam_hist.
 - 학습부 Q&A 색인: 26 학습부 본문 → `tools/ask_index.py add` → data/<slug>/ask/lecNN.txt(이름·연락처 지운 정리본) → build가 <slug>/ask/ 생성(AUTOMATION.md 3-6b).
-- repeat 파트에는 변형 문항을 넣지 않는다. 내분비 gen.js 수정 후에는 정답 인덱스·선지 중복을 검사한다.
+- repeat 파트에는 변형 문항을 넣지 않는다. 예외: 탈마 예고 과목(meta `talma`, 근골격학 — 교수님들이 2026년 전 문항 새 출제 예고, 사용자 요청 2026-12-16)은 26 학습부 검안본을 반영할 때마다 26Pま 개념마다 소폭·대폭 변형(`pm`, id T…)을 강의당 최대 8개념×2 만든다(AUTOMATION.md 3-7b, `tools/pima.py`). 내분비 gen.js 수정 후에는 정답 인덱스·선지 중복을 검사한다.
 - 시간표 파일(state/timetable.json, logs/timetable.log)은 auto/timetable-vNNN PR에서만 바꾼다(과목 PR과 충돌 방지). 시간표 PR에는 build가 바꾼 과목 페이지(`*/index.html`·`*/lectures.json`)도 함께 넣는다(모의시험 수업 시간·시간표 탭이 시간표에서 나옴). parse가 `⚠ 강의 목록 변경`을 내면 그 과목의 강의 번호를 `tools/renumber_lectures.py`로 새 시간표에 맞춘다(AUTOMATION.md 1단계, 2026-12-11 근골격학 v281). 모의시험 수업 시간(tools/mock.py)은 학습부 번호가 없는 같은 과목 수업(보강·번호 없는 강의 칸)도 그 교수님 시간에 더한다.
 - 머지 뒤 배포 확인은 `gh api repos/<o>/<r>/actions/runs?per_page=1`(pages build and deployment 결과)·`deployments?per_page=1`로 한다. `pages`·`pages/builds` API와 GraphQL(`gh pr create` 등)은 이 환경의 프록시가 막아 403이 나니 호출하지 않는다(PR 생성은 REST `pulls`).
 - 이 환경에서는 원격 브랜치를 지울 수 없다. 브랜치 이름에 날짜·버전을 붙여 재사용하지 않고, 진행 여부는 열린 PR로 판단한다(tools/state.py).
