@@ -1,1044 +1,1106 @@
-소아정형외과학 (2025/11/06)
-그리고 골다공증 기출은 모두 삭제했습니다. 다만 그중 일부에 포함되어 있던 ‘골형성부전증’ 관련 문제는 남겨두었습니다. 초안에서 뒷부분 기출 이상하게 겹쳐지는 현상 고쳤습니다. 그에 따른 편집상의 이유로 11기출은 맨 마지막에 배치하였습니다. 또 언급되지 않아 회색 처리된 내용 중 기출에 나온 건 검은색 처리했습니다. 그 외 보실만한 큰 수정사항은 아래와 같습니다. 23년 학습부 두 개를 합친 것이다 보니 22년부터의 기출은 둘로 나누어져 있습니다.
-23년 기출 74p / 22년~ 116p / 22년~ 162p
-오래 걸린 만큼 막판에는 집중력이 다소 흐트러져 틀린 내용이 있을까 걱정됩니다. 잘못된 부분이 있으면 언제든 제보해주시고 알려주세요. 감기 조심하시구요. 파이팅입니다.
-제 기준 확실한 Pま는 “성장판이 있다!, 골막이 두껍다!”와 “나이와 체중에 따른 femur shaft fx. 치료”, “비후대”입니다.
-p14, 24 case 설명 수정
-p46, 60 설명 수정
-p18, 21, 35, 36 회색-> 검은색
-p28 23ま 추가
-p57, 61, 62, 68, 69 case 추가
-목차
-0. 선천성 및 발달성 소아 질환
-1. 소아에서 흔한 질환
-2. 다지증
-3. 합지증
-4. 선천성 윤상 구축대 증후군
-5. 선천성 사경
-6. 자세형 사두증
-7. Atlantoaxial rotatory dislocation
-8. 발달성 고관절 이형성증 23ま
-9. 선천성 만곡족 23ま
-10. 선천성 종외반족
-11. 선천성 중족골 내전
-12. 선천성 수직 거골
-13. 유연성 편평족 23ま
-14. 강직성 편평족
-15. 내족지 보행 23ま
-16. 대퇴골 골단 분리증 SCFE 23ま
-17. 하지 부동
-18. 소아 정형외과학
-Ⅰ. 골질환
-1. 골형성 부전증 Osteogenesis Imperfecta 19ま 18ま
-2. 연골 무형성증 Achondroplasia 22ま23ま
-3. 다발성 골단 이형성증 Multiple Epiphyseal Dysplasia
-4. 신경섬유종증 Neurofibromatosis, Von Reckling hausen’s disease
-5. 구루병 Rickets과 골연화증 Osteomalacia
-6. 부갑상선 기능 항진증 Parathyroidism
-Ⅱ. 소아정형외과학 서론
-1. 소아에서 흔한 질환
-2. 소아에서 흔한 골절
-3. Children are not just small adults
-Ⅲ. 소아 골격계의 특징 [성장판/골막]
-1 소아 골격계의 특징 23王ま23ま
-2 Anatomic difference 21ま 20ま 19ま
-3. Physiologic differences
-4. Fracture pattern in child
-5. Physeal injury
-6. Fracture pattern _ Salter-Harris Classification
-7. 소아 골절 치료에서 유의점 20ま 19ま 18ま
-8. 소아 골절의 합병증과 예후
-Ⅳ. 부위에 따른 소아에서 흔한 골절
-1. 분만골절
-2. 소아 학대 Child Abuse 19ま
-3. Osteogenesis Imperfecta 19ま 18ま
-4. Clavicle mid shaft fx.
-5. Proximal humerus fracture
-6. 소아에서 흔한 주관절부 손상 19ま
-7. Pulled elbow 요골구 아탈구 22ま 23ま
-8. Forearm both bone fracture
-9. Distal radius fracture
-10. Femur shaft fracture 22ま 23王ま
-11. Proximal femur fracture
-12. Proximal tibial fracture
-13. Distal tibio-fibular fracture
-14. Traumatic Physeal Arrest
-15. Pediatric femur shaft fracture
-16. 발목 주위 전환기성 골절 Transitional Fracture
-Quiz
-기출
-25) 수업을 시작하기에 앞서 교수님께서 하신 말씀입니다.
-이전 수업 중 첫 시간에는 시험에 낼 만한 것을 많이 다루진 않았다고 말씀하셨습니다. 두 번째 시간에서는 bone biology를 다뤘고, osteoblast와 osteoclast는 coupling이 되어있다, osteoblast에서 분비되는 물질(RANKL), RANKL과 결합하는 OPG, denosumab은 RANKL과 결합하여 파골세포의 분화와 활성화를 억제하는 제제, 골형성을 억제하는 sclerotin과 그 작용을 억제하는 romosozumab을 짚어주셨습니다.
-골다골증 약물 중 골흡수 억제제와 골형성 촉진제를 구분하여 알아두고, 그 약물들의 단기, 장기 합병증은 어떤 것이 있는지 공부하면 된다고 말씀하셨습니다.
-다음은 본격적인 수업 시작 전 교수님께서 설명해주신 case입니다.
-<Case>
-3y/F pf) 너무 어려서 객관적인 데이터와 일치되지 않으면 말을 믿을 수 없음
-보호자 曰
-“잘 걷지 않으려 해요.”, “자꾸 안아 달라고 해요”, “자다깨서 칭얼거려요”, “열 ᄄᅠᆯ어졌다가 어제부터 다시 나요”, “지금은 기침 안해요”
-C/C: gait disturbance
-Imp: transient synovitis of hip
-pyogenic coxitis
-- gait disturbance가 chief complaint, 즉 보행장애 주소로 내원
-감염으로 인한 transient synovitis of hip joint가 소아에서 가장 흔하다.
-혹은 고관절에 염증이 있는지 확인하려고 x-ray 찍었지만 특이사항 없음(하지만 r/o할 순 없음)
-무릎이 불편한 것 같다고 함 -> 무릎 자체에 pathology 있거나 hip pathology가 무릎에 referred pain을 유발했다고 유추할 수 있음
-x-ray(왼쪽): lt. knee에서 osteolytic 변화 관찰됨. 주위로 sclerotic margin은 없음
-MR(오른쪽): proximal tibia의 physis 위아래에 mass가 있고 그게 주위에 bone marrow edema를 만들고 있으며 cortex 넘어 주위에도 edema 형성(periosteum, soft tissue까지 invasion)
--> bone tumor(malignancy)나 염증이 원인이라고 유추할 수 있음(각각 확률은 5%, 95%)
-- 검사를 더 진행했더니 염증으로 밝혀져 curretage와 drainage를 함 -> 소아의 무릎 성장판이 손상됐을 가능성이 있음
-- 염증임을 파악한 뒤에는 보호자에게 설명이 필요함 (stress를 줄이기 위해 antibiotic therapy만 할 것인지, 그러기에는 abscess가 너무 크니 physis의 손상을 감수하고 drainage를 같이 할 것인지)
-(이때 환아의 보호자는 아파하는 환아에게 해줄 수 있는 게 없다는 것에 큰 좌절감을 느낄 수 있으므로 의료진은 그런 상황을 이해할 수 있어야 한다고 말씀하셨습니다)
-수술을 진행한 뒤, 6주 뒤, 6개월 뒤 x-ray를 찍었고, 6주 사진에는 안에 뭐가 있어 보이지만 점점 나아지고, 6개월 사진에서도 별 이상 없었음 (LLD 등이 생긴다해도 6개월까지는 차이 안 보일 것)
-계속 1년에 한 번씩 follow up 중, 다행히 문제없이 잘 자라는 중
-이후 교수님께서 정형외과를 선택하신 이유와 소아, 종양을 맡으며 가지시는 마음가짐을 설명해주셨습니다(학생 실습 때 정형외과 환자들은 대부분 퇴원할 때의 상태가 좋아보였음, 소아와 종양 파트는 고민도 많고 현재보다는 나중을 생각해야 함, 고민이 많은 파트임).
-0. 선천성 및 발달성 소아 질환
-소아에서 흔한 질환
-- 소아에서 흔한 질환은 나이에 따라 어느 정도 결정됨.
-◈ 출생 직후 소아에서 흔한 질환 유전적, anomaly 등이 많음
-Polydactyly
-Foot deformity
-: Club foot, Metatarsus adductus, Calcanoplano valgus
-Amniotic Band Syndrome 바로 수술하지 않으면 절단해야 할 수도 있음
-◈ 6개월~1세경 1세는 애들이 뒤집기 시작해서 걷는 나이기 때문에 중요한 시기임
-Developmental Dysplasia of Hip(DDH)
-Child Abuse 반드시 고려해야 함
-Pediatric Trigger finger
-Torticolis 여러 종류가 있음
-◈ 1세~10세경
-LCPD hip에 발생한 AVN
-Transient synovitis Vs Pyogenic coxitis
-Torticolis
-In toeing gait
-◈ 10세 이상
-LLD trauma와 관련이 있을 수도(있었지만 잊어버렸을 수도), 없을 수도 있음
-SCFE
-2. 다지증 Polydactyly
-• 수부 기형 중 가장 흔함
-• 무지에 편측성
-• Preaxial vs Postaxial
-• 잉여지 제거술
-(Extra Digit Ablation)
-▸손가락이 하나 더 많은 경우가 가장 많고 특히 엄지 손가락 한쪽 편에 손가락 하나가 더 많은 경우가 가장 흔함.
-▸왼쪽 사진: 보통 잉여지 제거술을 실시하는데, 모든 손가락이 전부 다 제대로 있는 경우 수술을 할 때 난감함.
-▸오른쪽 사진: 엄지 손가락을 합하면 좋겠지만 손가락 하나를 떼고 나면 엄지가 너무 작을 때가 있음.
-▸왼쪽 사진: skin만 붙어 있는 경우, 이 외에도 bone까지 만들어져 있는 등 type이 매우 다양함.
-▸preaxial: 엄지 손가락에 잉여지
-▸postaxial: 새끼 손가락에 잉여지
-3. 합지증 Syndactyly 25퀴즈
-• 다지증 다음으로 높은 빈도
-• 50%에서 양측성, 남아에서 흔하다
-• 3-4수지 간에서 흔하다
-• Simple vs Complex
-• Apert syn. Poland Syn
-• 수지 분리 및 피부이식
-pf) 다지증과 합지증은 보기만 해도 진단 가능. 보고 단어를 떠올릴 수만 있으면 된다.
-▸simple incomplete: skin만 없는 경우
-▸complicated: 아예 발달 자체가 잘 안 되어 있는 경우/ 수술을 할 때 soft tissue가 많이 필요함.
-▸수술을 할 때, full thickness skin이 필요하고 이를 위해 다른 곳에서 조금 떼 와야 하는 경우들도 꽤 있음.
-▸수지를 분리하고 이식이 필요한 경우가 많이 있음.
-▸web을 어떻게 만들어 줘야 하는지에 대한 도안.
-▸수술은 성형외과를 하기도 하고 정형외과에서도 하기도 함.
-4. 선천성 윤상 구축대 증후군 Congenital constriction Band Syndrome
-23퀴즈
-• 증식성 교원 조직이 심부 근막 및 드물게 골막 부위까지 도달하여 반지 모양의 수축대를 형성
-pf) 손발에 호발
-• 원위부에 혈행 장애, 임파 부종, 위축증 유발 pf) 심하면 혈행장애가 발생해 수술하지 않으면 절단
-해야 하는 경우도 있으므로 응급에 속함)
-• Z-성형술을 피부에 시행하여 수축대를 이완시킨다
-▸생후 6주 미만인 경우 다리가 통통함. 하지만 심부근막까지 단단해져 있고 밴드가 있는 경우 심부근막에 수축대가 있어서 그 아래 부종이 생김.
-5. 선천성 사경 Congenital Torticollis
-• 두부가 기울고 회전되는 변형
-• 두경부 골 기형에 의한 사경 Occipitocervical anomalies
-• 연부조직 이상에 의한 사경
-• 선천성 근성 사경은 SCM muscle의 편측성 구축에 의해 두부가 환측으로 기울고, 턱은 반대쪽으로 회전 변형 pf) SCM이 m/c site, 근성 사경이 80~90%, 그 외에 원인 중 하나가 자세성 사경 23Pま
-- 아이들에게 선천성 사경이 있는 경우 병변 반대쪽 머리가 반듯해 짐. 부모님들이 싫어함.
-- 치료: exercise (1st), 수술을 통한 release (운동을 통해 호전되지 않는 경우)
-- wry neck이라고 하기도 함
-6. 자세성 사두증 Positional Plagiocephaly 25추가 pf) 사경에 의해 발생 가능
-• 아기의 부드러운 두개골에 가해지는 외부 압력 때문에 머리 한쪽이 납작해지는 변형
-pf) 아이의 머리는 molding이 가능하기 때문
-• 양와위로 오래 누워있는 것과 같은 자세로 인해 발생
-• SIDS 예방 위해 권장되는 수면 자세와 연관
-7. Atlantoaxial rotatory dislocation 25추가 pf) 사경을 주소로 내원
-• Non-traumatic atlantoaxial rotatory subluxation(AARS), often associated with infection in the region of the neck and head, is called the Grisel’s syndrome
-• Operative treatment is required of the patients after a failed non-operative therapy, repeated dislocations, and in the presence of anatomical defects of the atlantoaxial complex
-pf) “갑자기 머리가 돌아가요” 감별: 환추와 축추 사이에 dislocation or synovitis
-감염이 원인인 경우 주로 1-2주 전 감기 과거력 있음, 2-3주 관찰만 해도 호전 가능
-dislocation 있는지 반드시 CT 찍어서 확인 필요, 있다면 치료 방향이 바뀔 수 있음. 수술도 많이 함.
-<case> Malingering(꾀병)
-정면에서 보면 자세 때문에 척추측만증처럼 보임(primary curve는 자세를 바꿔도 교정이 안되지만 secondary curve는 자세로 교정됨)
-lat. view에서 척추 사이의 틈이 보임(원래 측만증은 척추가 서로 겹쳐서 틈이 안보임)
-=> 일부러 이러고 있는 것
-꾀병을 의심하고 3일 뒀더니 다 좋아졌다고.
--> 아이들을 진료할 때는 모든 가능성을 고려해봐야 함
-8. 발달성 고관절 이형성증 19,20,21,22,23주ま 21,22,23,25Pま
-1) 정의 및 특징
-• Congenital Dislocation of the Hip, CDH pf) 예전 이름임
-• Developmental Dysplasia of the Hip, DDH
-• 유전적 소인과 역학적 환경 소인이 복합적으로 작용
-• 가족력, 인종간 차이, 여아에서 4~6배 호발
-• 둔위 태위, 첫번째 아기, 양수과소증
-• 좌측에 호발, 신생아 육아 습관에 따른 발병률 차이
-• 1000명 당 1명 정도 발생 pf) 흔한 편
-▸왼쪽 사진(정상)처럼, 원래는 femoral head가 몸속에 있는 비구에 결합하여 ball 부분 joint를 만듬.
-오른쪽 사진(DDH)의 경우, femoral head가 적절하게 눌러줘야 비구가 발달하는데 빠져버려서
-femoral head는 작아지고 비구는 편평해지게 됨. 서로 발달을 안 하는 것. 그래서 dysplasia라고 함.
-pf) subluxation(불완전 탈구)부터 dislocation(완전 탈구)까지 다양한 패턴을 보인다.
-▸다리를 벌릴수록 reduction이 잘 돼서 DDH 발생빈도 낮아짐.
-ex) 아메리카 인디안 중 특별한 부족은 밭일을 할 때, 아기 다리를 쭉 펴서 포를 돌돌 말아둔 채로 바구니 안에 넣어 놓게 되는 데 무릎이 모이게 되어서 DDH가 호발.
-ex) 우리나라의 경우, 업어 키울 때는 별로 없었다가 요즘 아이를 앞을 보게 한 뒤 앉혀서 키우게 되면서 DDH의 빈도가 늘어나게 됨.
-환자가 내원을 했을 때, 기저귀를 한 사이즈 큰 것을 사용, 안아 주거나 업어주는 등 다리를 벌리게 하는 양육방식을 안내함.
-2) 임상양상 및 진단 23,25Pま pf) 진단이 중요함
-✓Ortolani test
-✓Barrow Test
-✓Allis test
-✓단순 방사선 검사
-✓초음파 검사 ; α angle, β angle pf) 가장 중요!
-✓Trendelenburg 파행
-✓Waddling gait
-①
-▸ortolani test: reduction test > 안으로 reduction되면서 딸깍 하는 느낌이 남.
-▸Barlow test: provocation test > 밖으로 빠져나오는 느낌이 남.
-▸두 검사 모두 초기에만 의미가 있고 심해지면 의미 없음.
-② Allis test
-: 환자를 눕혀보면 빠져 있는 쪽의 무릎이 더 낮음.
-③ 단순 방사선 검사
-▸빨간 원: dislocation된 hip> 이 환자는 치료가 힘든 case, 이 정도 돼서 오면 정말 답답하다
-pf) 이 사진은 누가봐도 dislocation이 보이지만 아이들은 femoral head가 잘 안 보이는 경우가 더 많음 -> 그래서 초음파를 한다
-④ 초음파 검사
-▸아이를 옆으로 눕혀서 초음파 프로브를 댐.
-23Pま
-▸정상: α각 60도 이상(안으로 푹 꺼짐), β각 55도 이하(비구컵이 잘 발달하여 acetabulum의 위쪽으로 나감.)
-▸DDH: α각이 작아지면서 femoral head가 피부 쪽으로 가까워지려 함
-⑤ Trendelenburg 파행
-▸이 상태의 환아가 걷기 시작했을 때, Trendelenbrug 파행을 보임.
-▸빠져 있는 쪽 abductor가 일을 잘못해서 hip이 쳐지는 trendelenburg gait를 함. 양쪽이 다 빠지면 더 힘듦
-⑥ Waddling gait: 원래 아이들이 아장아장 걸어서 진단이 힘듦. DDH가 양측성인 경우 진단이 훨씬 늦어지게 됨.
-3) 치료
-✓탈구된 경우 하지 단축과 파행 (탈구 된 경우 하지 단축과 파행이 오는데 이는 너무 늦게 온 것)
-✓아탈구 경우 조기 퇴행성 골관절염 유발
-✓치료 원칙은 고관절에 무리한 외력을 가하지 않으면서 정복시키고 유지 23Pま
-✓관절의 동심성 정복 Concentric Reduction 23Pま
-✓유아기 (6개월 이전) – Pavlik Harness가 효과적!
-✓6-8개월 이상 – 마취하 도수 정복 및 Hip Spica Cast
-✓이후 – 수술적 정복술, 비구나 근위 대퇴골 절골술
-✓대퇴골두 무혈성 괴사 23Pま
-23,25Pま발견시기가 매우 중요(뒤집기/걷기 가능한지, 체중이 어떻게 되는지에 따라 치료 방법 달라짐)
-- 치료에서 가장 중요한 것은 무리한 외력을 가하지 않으면서 정복하고 유지하는 것: 빠져있는 것을 반드시 넣어야 한다!
-- 관절의 동심성 정복: 안에 꼭 끼게 잘 들어가 있어야 함
-유아기(뒤집기 하기 전)에는 Pavlik Harness가 효과적
-- 6~8개월 이상, 즉, 아기가 뒤집기 시작하면 pavlic harness가 효과 없어진다. -> Hip Spica cast
-- 아기가 이미 걷기 시작하면 수술적 정복술이나 절골술을 시행(부작용으로 AVN 발생 가능)
-4) case
-①
-생후 6개월
-22검) x-ray 상 정상처럼 보이는데 x-ray만 보고 판단할 수 없어 sono 찍었다고 하셨습니다. .
-- 왼 ) 6개월 때 내원. femoral head가 보이는 좋은 소견
-오 ) 1,2,3 순서대로 ilium, acetabulum, femoral head를 나타냄
-- x-ray: 왼 (pelvic AP) / 오(frog leg lat. view) femoral head 보임.
-- 초음파: α각와 β각이 충분히 잘 유지가 되고 있는 것을 보임.
-α각: acetabulum의 deepening을 나타냄 = 클수록 비구가 깊고 안정적이다 = reduction이 잘 됐다
-β각: labrum의 depth를 나타냄 = 작을수록 labrum이 잘 덮고 있다.
-- femoral head가 acetabulum 쪽으로 잘 들러붙을수록 α각도는 커지고 β각도는 작아진다
-같은 친구 생후 3개월
-- x-ray) 3개월 째 내원, 3개월 땐 원래 femoral head가 잘 안보여 뻥 뚫려보임 -> 6개월은 되어야 보인다
-- 오) femoral head가 정상처럼 보이지만 의심이 되면 3개월 땐 sono로 진단하고 있음.
-② 5개월 내원 21Pま
-왼쪽 사진)
-- 5개월 때 내원, femoral head가 보이기 시작
-- X-ray상에서 동그라미가 사각형 안에 잘 위치해야하는데, Rt.에서는 사각형 밖에 위치,
-- 이 때 Pavlik Harness 사용 가능
-- 다리를 벌리니 사각형 안에 들어감 = reduction이 됨
-- α각도 61, β각도 42 정도여서 괜찮을 것이라고 생각.
-⇒ 그래서 원래는 이때 Pavlik harness라는 교정기를 끼웠어야 하는데, 보호자를 믿고, 한 사이즈 큰 기저귀 채워서 abduction, reduction 되도록 많이 안아주라고 하고 보호자와 환자 돌려보냄
-오른쪽 사진)
-- 7개월 때 다시 내원. 아예 탈구가 일어남, 왼쪽 오른쪽 femoral head의 크기 차이가 난다(밖에 빠져나가면 발달 늦어짐)
-- 다리 벌려서 찍어도 네모격자에서 벗어남
-- 7개월이 되어 버리면 애기들이 뒤집기를 시작해서 Pavlik harness를 사용 못함
-⇒ Pavlik harness는 주로 3~6개월 아이에 사용, reduction도 안 되는 case이기 때문에 수술로 처치
-▸C-arm
-수술장에서 찍는 간단하고 여러 장 찍을 수 있는 X-ray기구
-방사선 조사량이 적어서 해상도가 낮아 arthrogram 실시. 2번째 그림처럼 주사바늘을 관절 안까지 넣고 3번 그림처럼 femoral head쪽에 조영제를 쫙 뿌림. 관절은 아주 좁은 틈만 있기 때문에 정상에서 조영제가 들어가면 안 되지만 dislocation되어 있는 경우 관절 안 빈 공간에 조영제가 전부 차게 됨.
-median fulling<7mm면 reduction이 된 것으로 봄
-- 왼) reduction이 잘 됐다고 판단. 보조기로 hip spica cast를 해서 reduction 유지. (먹었을 때 배가 나오므로 토하지 않도록 배쪽에는 구멍이 뚫려있음). 아기가 클 때마다 약 4~6주에 한 번씩 교체(약 3번 정도 교체함)
-12개월 째, reduction이 잘 됨.
-- 오) 낫고 나서 12개월까지 다리를 벌리게 해주는 보조기를 착용
-- 이후 3살 때까지도 발을 벌리게 만들어주는 보조기를 착용
-9. 선천성 만곡족 Congenital Clubfoot 21,22,23,25Pま, 21,22,23주ま
-1) 정의 및 특징
-• 선천성 첨내반족
-Talipes Equinovarus
-• 족부 발생 선천성 변형 중 가장 대표적인 질환
-• 단독 변형 또는 각종 증후군의 한 증상이기도 함
-• 출생 직후 육안 진단 pf) 태내에서는 진단 어려움(태아가 발을 구겨 넣고 있기 때문)
-• 체위성 만곡족 – 변형이 심하지 않고 유연하여 쉽게 수동적으로 교정됨
-강의안 그림에 번호를 달아 교수님께서 설명하신 순서대로 서술했습니다.
-①
-▸발이 골프 클럽처럼 보인다 해서 club foot
-▸성인이 사진과 같은 발로 자라게 된다면 발등으로 걷게 됨
-▸우리나라에는 별로 없지만, 방글라데시나 인도 등 가면 어렸을 때 치료를 제대로 못 받은 사람에게 많이 볼 수 있다.
-▸4가지 변형은 뒤에서 다시 설명할 예정
-- 오른쪽 아래 사진: medial에 주름이 있음
-③ 선천성 만곡족의 4가지 변형 18ま, 22,23,25Pま
-⒜ cavus: 발등이 높고 굽은 발, median arch가 커짐/ 반대말은 flat foot
-⒝ varus: 발바닥이 안쪽으로 휨. 여기선 hindfoot이 varus 되어 있다.
-⒞ adductus: hindfoot에 비해 forefoot이 medial 방향으로 휘어있음
-- 중족부가 안쪽으로 휘는 내회전
-- heel bisector line이 정상에서는 first/second web을 지나지만, 이 경우, second/third web을 지나게 됨
-⒟ equinus: ankle이 plantar flexion되면서 고정됨
-achilles tendon이 tightening되면서 calcaneous가 위로 들리게 됨
-▸정형외과적으로 매우 중요하고 4가지 변형을 모두 합쳐 congenital club foot을 이룸
-2) 병리해부학적 요소 25검) 아래는 기출에 나온 용어들이니 한번 보고 넘어가시길 바랍니다.
-① 족관절의 첨족 Equinus 변형
-② 후족부의 내반 Varus 변형
-③ 전족부의 내전 Adduction 변형
-④ 하퇴의 근 위축
-3) 치료
-✓치료 목표 – 만족스러운 외형을 가진 유연한 족부, 신발 착용, Plantigrade foot(발바닥이 지면에 닿음)
-✓어떤 치료를 시행하더라도 결코 정상적인 발을 만들 수 없음
-- 병변쪽 발이 정상 발보다 10~20mm작음.
-- 교수님께서는 부모님들께 commercial 목적으로 나온 신발을 특별하게 바꾸지 않고 신을 수 있는 발을 만드는 것이 목표라고 설명하심
-가만히 두면 발등으로 걷게 된다.
-- 이런 변형의 원인은 발의 변형만 있는 것이 아니라 무릎 아래 근육과 연부조직들의 contracture로 인해 발생하는 것임. 따라서 약간 작고 굽어지고 틀어져 있는 발로 남기 쉽다.
-✓족관절 운동 범위의 감소, 영구적인 하퇴 근육의 위축 및 족부 크기의 감소
-✓Ponsent Method - 요즘은 다 ponsent method 아니면 modified로 치료, 4~6개월까지 해볼 수 있음
-- reduction 1주, cast 1주를 5번 사이클로 돌리고 마지막 1주에는 achilles tenotomy cast를 하는 게 가장 기본적인 component. 계산상으로는 총 10주 걸림
-- 실제 임상에서는 환자가 내원을 안 하거나 교수님께서 외래가 없는 등의 이유로 대부분 좀 더 걸림
-아기들이 걷기 시작하기 전에 시행해야 하므로 되도록 빨리 와야 효과가 좋음
-✓연부조직 유리술 / 건이전술 / 절골술
-< ponsent method에서 쓰이는 cast
-10. 선천성 종외반족 Congenital Talipes Calcaneovalgus 25퀴즈
-pf) 병이 아님, club foot과 D/D하는 것이 필요, 변형은 심해보이나 가만히 놔둬도 잘 호전된다
-• 자궁 내 자세로 인하여 발생하는 족부 질환
-• 첫째 아이에서 흔하다 pf) 태내 환경이 좁고 모체 관리가 어려움
-• 전족부 외반, 거골하 관절 외전, 족관절 심하게 족배굴곡 dorsiflexion 되어 족배부가 하퇴부 전면과 닿는다
-• 변형은 유연하며 수동적으로 정상적인 모양을 취하게 할 수 있다
-• 다른 질환 동반은 드물다
-• 대부분 경과 관찰, 마사지만으로 충분
-11. 선천성 중족골 내전 Congenital Metatarsus Adductus 23Pま
-• 유아기 흔하게 발견되는 선천성 족부 변형
-• 50% 에서 양측성
-• 전족부 내측 편향, 약간 회외 supination 되어 있음
-• 후족부는 외반되기도 하며, 첨족 변형이 없다는 것이 만곡족과의 차이점
-• 족저부에서 보았을 때, 발뒤꿈치를 양분하는 선은 정상 족에서 제2족지 또는 제2족지와 제3족지 사
-이의 물갈퀴 공간을 통과한다
-• 이 선이 제 3족지 또는 그보다 더 외측으로 통과하면, 중족골 내전으로 진단
-• 80% 이상의 환자들이 3-4세 까지 자연 교정
-• 심한 경우 교정 절골술 고려 (대부분 필요가 없긴 함)
-▸club foot의 component임, 하지만 club foot은 이외에도 여러 가지 component들로 인해 변형된 것
-▸ 23Pま 환자는 metatarsus adductus로 내원하는 것이 아니라 아이가 걷는 데 발가락이 모임, 엄지 발가락이 서로 닿음, 걸을 때는 괜찮은데 뛰면 자기 발에 걸려 넘어짐 등을 주소로 내원함. chief compliant를 아는 것이 중요함
-▸in-toeing gait: 질환들이 몇 가지 있는 데 뒤에서 설명, congenital matatarsus adductus가 그 원인
-중 하나임. 발바닥 쪽에서 관찰하는 것이 반드시 필요(21p의 발바닥 사진 참고)
-.
-▸heel bisector line
-: 정상은 first나 second web을 지나야 하지만
-third나 fourth web을 지나갈 경우
-metatarsus adductus라 하고
-mild/ moderate/ severe로 구분함.
-- adductus가 심해질수록 lateral로 감
-가장 왼쪽 사진: 정상, 중간에 띠가 보여야 함(1/2~2/3 정도)
-- 가장 오른쪽 사진: caves foot
-12. 선천성 수직 거골 Congenital Vertical Talus 23퀴즈
-pf) 예후가 매우 나쁜 병. 다른 병원으로 보내라! (뭘 해도 안 좋기 때문 ㅠ)
-• 비교적 드문 변형
-• 족부를 최대 족저굴곡하고 촬영한 측방 단순 방사선 검사 상, 전족부가 후족부에 대하여 지속적으로 족배위로 전위되어 있으며, 주상골(navicular)이 거골(talus)에 대하여 배측으로 탈구된 상태가 정복되지 않음
-• 감별 질환 ; 편평족 (X-ray를 통해 감별)
-• 수술적 치료 필요 – 12개월 경. 3세 이후(이미 걷기 시작할 때)에 시행하는 경우 나쁜 예후
-수술은 12개월 경 환자가 걷기 시작할 때쯤 시행해야 하는 데 flat foot인 줄 알고 너무 늦게 오는 경우가 많고 3세 이후에는 환자가 아장아장 걷거나 빨리 뛰고 걷는 시기. 이때, 수술 시 정상 발을 만들기 매우 힘든 경우들이 많다.
-13. 유연성 편평족 Flexible Flatfoot 25Pま 21,22,23ま
-pf) flat foot은 강직성과 유연성으로 나뉘고 flexible flatfoot이 훨씬 많음.
-강직성을 만드는 것 중에 하나가 congenital vertical talus
-1) 정의 및 특징
-• 체중 부하 시 종 아치가 비정상적으로 낮아지거나 소실되며, 후족부는 외반 valgus 되고, 전족부는 후족부에 대하여 회외 Supination 되는 변형
-• 체중을 부하하지 않으면 정상적인 족부 형태를 보이는 경우, 유연성 편평족이라고 함.
-• 2세에서 97% 까지 관찰되나, 10세까지 4%로 감소함 25Pま
-2세까지는 arch가 아직 안 만들어져서 97%에서 관찰됨. 7세 미만에서 진단하는 것은 의미가 없고 초등학교 들어간 이후 진단하며 10세까지는 관찰함
-• 소아의 유연성 편평족은 대개 증상이 없다
-표 4번째 열의 모양을 전부 보고 넘어가셨으니 참고해서 봐주세요.
-▸cavus foot/high arch: forefoot과 hindfoot만 점 찍어지듯 보임
-▸flat foot: median arch가 무너지면서 같이 찍힘. 이를 median arch가 소실된다고 함
-▸가만히 서있을 때는 median arch가 안보이다가 tip toe gait를 하거나 toe rasing test를 하면 median arch가 생기고 이는 plantar fascia 때문임
-2) 검사 및 치료
-• 족지 거상 검사 Toe Raising Test 23Pま
-• 족지 기립 검사 Toe Standing Test 23Pま
-Toe raising test, Toe standing test는 유연성 편평족과 다른 질병(rigid flatfoot)을 구분할 수 있는 중요한 test. 이 검사를 시켰을 때 교정이 되면 유연성, 안되면 강직성
-• 치료; 환자의 연령, 증상, 변형 정도에 따라서 결정
-• 후경골근 강화 운동이 중요 23Pま
-후경골근(posterior tibial muscle) 강화가 매우 중요함: tip toe gait, 뒷축 없앤 슬리퍼, 교수님은 줄넘기시키심
-• 아킬레스건 연장술 및 외측 종골 연장 절골술
-3) Too many toes sign 25Pま
-- 유연성 편평족에서는 hind foot이 valgus되면서 too many toes sign이 보임
-- Too many toes sign: 정상에서는 뒤에서 봤을 때 발가락이 한두 개 보이지만 3개 이상이면 high valgus, sign 양성 25퀴즈
-< flexible/stiff한 경우 원인을 찾아 적절한 치료를 해야함
-<치료 case>
-수술: calcaneus lengthening (수술까지는 드물다)
-- 왼쪽 위부터 수술 전, 수술 직후, 수술 후 1년쯤 사진. 수술 전엔 calcaneus와 talus가 서로 겹쳐서 구분이 안되다가 수술을 후에 arch가 생기자 calcaneus와 talus가 서로 분리돼서 모양이 이쁘게 보임
-수술: Subtalar arthroereisis for flexible flatfoot in children,
-위의 lengthening과 달리 bar를 하나 넣어서 후족부가 더 이상 돌아가지 않도록 지지해줌.
-25초) 강의안에는 이 수술과정에 대한 사진이 포함되어 있지만 설명은 생략하셔서 혹시 궁금하시다면 강의안 참고하시면 될 것 같습니다.
-- 뛰는거 걷는거 다 문제 없지만 정상보다 더 피로하다 우리 발의 족저근막이 스프링 역할을 하는데 그 역할이 제대로 수행이 안되기 때문에 좀 피로한거 뿐 나머지는 크게 이상은 없음
-14. 강직성 편평족 Rigid Flatfoot 25추가
-• 체중 부하 여부와 상관없이 발의 아치가 항상 낮은 상태로 유지되는 편평족
-• 선천적 원인(예: 선천성 수직 거골) 또는 후천적 원인(예: 족근 결합, 골절, 관절염, 근육 질환 등)으로 인해 발생
-• 자속적인 통증이나 발의 기능장애를 유발할 수 있음, 유연성 편평족과 달리 보존적 치료만으로는 교정이 어렵고, 심한 경우 수술적 치료가 필요할 수 있음
-왼쪽 아래 사진: calcaneus와 talus가 연결되어 보임
-오른쪽 사진: 골성 연결이 보임
-severs’ disease
-Severs’ disease:
-epiphysis에 염증 발생,
-열 살 정도의 아이가 발이
-아프다고 할 때 의심할 수 있는 질환 중 하나
-15. 내족지 보행 In toeing gait 18,23ま, 23,25Pま
-1) 개요
-✓ 걸을 때 마다 발이 안쪽으로 돌아간다. 팔자걸음과 반대인 안짱 걸음. 빨리 걸으면 뒤뚱거리고, 무릎과 무릎이 부딪히거나, 발끝이 서로 부딪쳐 넘어지기도 함.
-pf) 아이가 걷기 시작했는데 발가락이 자꾸 모인다, 뛰다가 자기 발에 걸려 넘어진다며 내원
-✓ 비교적 흔한 증상이며, 대부분의 경우 시간이 지나면 저절로 호전됨.
-✓ 부목, 보조기, 교정기, 교정 신발 등 보장구 치료 효과는 거의 없음.
-2) 원인
-1. 발의 문제 ; 중족골 내전
-2. 하퇴의 문제 : 경골 내염전
-3. 대퇴의 문제 : 과도한 대퇴 전염각
-▸반드시 어디서부터 생긴 문제인지를 알아내야 함. → 구분하기 위한 5가지 검사가 있음
-▸아이들은 4번째 사진과 같은 W position을 선호(physiologic한 것, 9-10살까지는 interrotation이 더 잘됨). femoral antieverison이 증가되어 있기 때문.
-3) 경골 내염전
-✓ 무릎 관절 아래에서 경골이 안쪽으로 휜 것으로, 가장 흔한 것은 출생 후 O형 다리 (내반변형)와 동반.
-✓ 생후 2세까지 자연 교정이 되며
-✓ 대부분 생리적인 정상 발달 과정이므로 치료가 필요없다.
-✓ 드물지만 병적인 경우, 생후 2세가 지나서도 호전되지 않고 심한 보행 이상을 보이면
-경골의 정렬을 위한 수술이 필요하다. 특히 편측성일때는 수술적 교정이 필요함.
-4) 대퇴 전염각 증가
-✓ 소아에서 대퇴골의 전염각이 성인보다 증가되어 태어나는데, 이러한 전염각은 성장하면서 저절로 감소한다.
-✓ 대퇴골의 전염각이 과도하게 증가된 경우 안짱 걸음을 하는데, 보통 2~4세 이상 어린이의 안짱 걸음의 원인이 된다.
-✓ 다리를 벌린 채 무릎을 꿇고 앉는 W자형 바닥 앉기자세를 많이 관찰할 수 있다.
-✓ 이때는 다리를 쭉 뻗고 앉게 하거나, 양반다리 또는의자에 앉게 하는 것이 좋다.
-✓ 정상적으로 대부분 6~8세 까지는 호전되고, 그 이후에도 아주 심한 변형이 지속되면 대퇴골의 정렬을 위한 수술이 필요하다.
-5) 5가지 동적 검사 항목 (Torsional Profile by Staheli) 18,23주ま23,25Pま
-① 고관절의 내회전과 외회전
-② 대퇴 족부각 TFA Thigh-Foot-Angle
-③ 횡과각 TMA Transmalleolar Axis
-④ 발뒤꿈치를 양분하는 선의 각도 Heel-bisector angle
-⑤ 족부 진행각 FPA Foot progression angle
-▸원인을 구분해 내는 방법이고 5가지를 종합해서 원인 평가함. 반드시 외워야 함.
-(1) 고관절의 내회전과 외회전
-✓ 신생아
-내회전 40도 이상 (정상 10~60도),
-외회전 70도(정상 45 ~ 90도)
-✓ 10세경
-내회전은 평균 50도 (정상 25 ~ 65도),
-외회전은 45도 (정상 25 ~ 65도)
-▸internal rotation, external rotation이 얼마나 되는지를 측정하는 것이 중요함.
-보통 정상보다 internal rotation이 훨씬 더 증가하는 경향이 있음.
-(2) 대퇴 족부각 TFA Thigh-Foot-Angle
-✓ 복와위 및 슬관절을 90도 굴곡 시킨 상태에서 시행.
-✓ 경골 염전의 정도를 나타냄.
-✓ 신생아에서 대퇴-족부각은 평균 내측으로 5도(-5도).
-✓ 과도한 경골 내회전 염전은 대부분 소아에서 3~4세경 자연적으로 호전됨.
-✓ 8세 이상에서, 대퇴-족부각은 외측으로 평균 10도.
-▸엎드리게 한뒤 무릎을 90도로 굽히게 해 위에서 관찰하여 thigh를 연결한 각과 heel bisector line을 연결한 각도를 재야 함.
-▸8세 이상에서는 외측으로 평균 10도
-(3) 횡과각 TMA Transmalleolar Axis
-✓ 환아를 엎드리게 한 후, 무릎과 족부를 각각 직각으로 굴곡하여 족저부가 지면과 평행하게 한 후 족
-관절의 내과와 외과를 잇는 선에 직각이 되는 선과 대퇴부의 축이 이루는 각을 측정.
-✓ 태아는 경골내회전이 거의 20도.
-✓ 점차 외회전을 하고,
-✓ 성장에 따라 경골은 외회전을 지속하며, 성인은 평균 23도 (정상 0 ~ 40도)의 경골 외회전각
-▸heel bisector line의 각도와 med. malleola와 lat. malleola를 이은 선과의 각도
-(4) 발뒤꿈치를 양분하는 선의 각도 Heel-bisector angle
-✓ 후족부와 전족부의 중심축을 통해 그려지는 발뒤꿈치 양분선 (Heel-bisector line)은 전족부 내전 및
-외전을 평가하는데 도움. 23Pま
-✓ 중립족에서 발뒤꿈치를 양분하는 선은 제2갈퀴 공간을 지난다
-(5) 족부 진행각 FPA Foot progression angle
-✓ 환자의 보행로에서 가상의 직선과 발이 이루는 각.
-✓ 내족지 보행이 있는 환자는 음각 (negative value) pf) 내원하는 환자는 주로 이 경우
-✓ 외족지 보행이 있는 환자는 양각 (positive value)
-▸아이가 이랬다 저랬다 해서 측정에 어려움.
-16. 대퇴골 골단 분리증 SCFE Slipped Capital Femoral Epiphysis
-19주,20주,22,23ま 20P,22,25Pま 25퀴즈
-1) 정의
-▸미끄러져서 골단이 분리되는 질환(보통 뒤로 미끄러짐, 10~14세에 호발, 어른한테는 안 생김)
-▸왼쪽 사진: 오른쪽 별표 처진 부분은 epiphysis가 분리된 것
-▸남자는 12~14세, 여자는 10~12세 사이에 호발.
-2) CASE
-▸case: limping gait로 내원한 12살 남자의 X-ray. physis(성장판/ X-ray상 선으로 보임)가 Rt. side의 경우 posterior로 slip되고 있는 것이 보인다. CT를 찍었더니 뒤편으로 돌아가 있는 게 보임. 무조건 수술함.
-slip되는 지수를 보여줌
-▸수술: 여러개가 아니라 한 개의 핀을 박아서 더이상 미끄러지는 것을 방지. physis의 한가운데를 방패처럼 뚫는 것이 중요하고 이를 target이라 한다.
-pf) 고정 시 reduction하면 안됨! reduction 시도하다 physis로 가는 혈관이 다쳐 AVN 발생 가능
--> in situ pinning 함
-17. 하지 부동, LLD : 양측의 다리 길이가 차이 나는 것
-1) 원인
-✓ 일시적 또는 조금의 차이가 나타나는 것은 드물지 않으나, 하지 길이 차이가 2cm 이상이라면 임상적인 문제가 있을 수 있다.
-✓ 알려진 원인으로는 골절, 감염, 종양, 선천성 만곡족, 또는 다른 골격계의 증후군, 선청성 질환과 동반 가능하다.
-▸상지에 비해 하지의 경우 길이 차이가 나면 많이 알 수 있음. 상지는 별로 안 중요함
-▸자신의 키가 중요함. 비율이 중요함.
-2) 진단
-✓ 대부분 오랜 시간동안 적응하므로 별로 불편해 하지 않는다.
-✓ Limping gait, 보행 시 부자연스러운 다리 회전, 신발이 비정상적으로 닳는다거나, 바지단 접는 길이차이가 있다면 의심해 봐야 함.
-3) 하지 길이의 측정
-✓ SMD
-✓ Low extremity teleography
-✓ Wood-block test: 짧은 쪽 밑에다가 우드 블록을 놓고 위에 걸으면서 편한 것을 찾음.
-▸X-ray를 통해 길이를 측정하는 것은 어려워서 scale을 같이 넣고 촬영하기도 함.
-4) 하지 부동의 예측
-✓ 시간 차를 두고 몇 차례 하지 길이 측정을 해야, 최종 길이의 차이를 구할 수 있다.
-5) 치료
-✓ 2cm 미만의 경미한 하지 부동은 치료가 꼭 필요하지 않으며 필요한 경우 shoe lift만으로 충분.
-✓ 만약 성장이 끝난 후 예상되는 하지 길이의 차이가 2cm 이상이라면, 그 치료 방법에 대해서 만 12세 이전에 상의해야 함.
-✓ 치료 방법
-(1) 성장판 유합술: 긴 걸 짧게 함.
-(2) 하지 길이 연장술
-(3) 하지 단축술
-ex. 남자 아이 최종키를 예상해보았을 때 최종키가
-163이다. → 짧은 쪽을 길게 함
-최종키가 189cm→ 긴 쪽을 짧게 함
-법칙이 있는 것 아님, 계속해서 상의하며 적절한 시기 잡음
-다리에 스크류를 박아서 긴 쪽은 자라지 않게 하고, 짧은 쪽은 계속 자라게 함 -> 길이 같도록 함
-수술하는 타이밍이 중요! 외래 f/o로 여력이 2년 남았을 때/성장 패턴을 파악하여 수술
-18. LCPD (Legg-Calve-Perthes Disease) 소아성 대퇴골두 무혈성 괴사증 19ま
-21년에는 수업 안하셨지만, 22년에는 수업 하셨습니다 23,25 수업안하셨지만 25퀴즈
-: femoral head로 가는 혈관에 손상이 생겨서 발생 (ex. intratrochlear pressure가 높아서)
--성인에서 osteonecrosis of hip이라고 부르는 걸 소아에선 LCPD라 부름
--성인에서는 병이 호전되지가 않는 반면, 소아에서는 잘만 치료하면 회복, 예후가 좋음22Pま
--잘 치료 못할 경우 평생 다리를 절게됨
-femoral epiphysis가 매우 작고 변형된 모습
-- 이걸 그대로 두면 hinged abduction이 되어 femur head와 닿는 부분이 V자로 파임
-▶MRI 소견
--성인과 비슷
-위에서 full extension시킨 것에 비하면,
-abduction시켰을 때 femoral head가 acetabulum으로 더 쏙 들어가 보임
-⇒ 이정도 각도에서 수술을 해서 containment를 시킨다.
-- 치료 : containment theory 22검)올해는 콘 theory라며 베스킨라빈스의 동그란 콘을 연상하라고 하심
-↳ femoral head를 acetabulum에 잘 위치시켜 놓으면
-소아가 자라면서 둥근 모양의 femoral head가 만들어짐 → 따라서 containment가 중요
-- 가장 중요한 것은 잘 reduction된 hip을 유지하는 것. 따라서 어릴 때 발병하는 것이 예후가 좋다. - 요즘은 12살 미만에서 발견하면 예후가 좋은 편. 또한 양측성으로 와버리면 티가 안나기 때문에 조 심해야 한다.
-19. 소아정형외과학
-• 소아는 움직이는 타겟이다.
-• 적절한 시기에 적절한 조치가 반드시 필요하다.
-pf) splint는 이렇게 다니지 말라고 하는 것. 이렇게 걸어다녀버리면 아무 필요 없다
-Ⅰ. 골질환 pf) 이런 게 있구나 정도만 알아두면 됨
-1. 골형성 부전증 Osteogenesis Imperfecta 18,19ま
-- 제 1형 교원질 Type 1 collagen 유전자의 결함에 의한 유전성 질환 (COL1A1, COL1A2 genes)
-pf) 뼈가 매우 잘 부러지는 질환, 항상 유전자 이상이 있는 것은 아니다.
-- 골이 매우 쉽게 골절
-pf) 골다공증하고 좀 다르다. OI는 골밀도도 낮지만 골질 자체도 좋지 않음.
-- 인대, 공막, 치아의 상아질, 내이, 피부 등에도 증상이 발현
-(좌측 위) : blue sclera
-(좌측 아래) : fracture&heeling으로 varus 심한 모습
-(우측 사진) : nailing한 사진
-- 키가 작고, 얼굴은 삼각형 모양
-- 치아가 투명하고, 충치에 걸리기 쉬운 상아질형성부전증, 공막이 비정상적으로 투명하여 푸르게 보이는 청색 공막 blue sclera, 난청 발생 가능
-- 방사선 검사 상, 전신적인 골결핍, 장관골의 다발성 골절과 부정 유합에 의한 골변형
-- 골절 예방을 위해 사지 보호
-- 골절 빈도는 사춘기 이후 격감하는 경향
-pf) 위 사진 왼쪽 아래를 보면 varus가 심하다. 이는 골절이 생겼다가 회복이 되었다가 반복되었기 때문. 이러한 경우 nailing을 할 수 있으나 전부 수술하는 것은 아님. 중요한 것은 부러지지 않게 보호하는 것. 사춘기만 지나고 성인이 되면 활동량이 줄어들기 때문에 골절이 줄어들고, 정상적인 생활을 하기 쉽다.
-pf) Type을 1~4로 나누는데, 3~4는 산도 내려오면서 skull이 찌그러지기 때문에 사산의 가능성이 높음. 주로 치료하게 되는 것은 type 1
-pf) 1세 미만의 아이에게서 자꾸 골절이 생긴다하면 생각해 볼 것이 학대 (child abuse)와 OI인데, 둘 다 골절과 회복이 반복되어서 생기기 때문에 감별이 어렵다.
-교수님 case: 9개월에 골절로 내원했으니 가장 먼저 abuse 의심, 하지만 이 환자는 OI(아빠가 OI). 계속 골절로 내원함. healing은 정상이지만 잘 부러짐. 조심하면 잘 클 수 있음
-2. 연골무형성증 Achondroplasia 22ま,23주ま
-pf) 1970~1980년대에 많았으나 후손을 갖지 못하게 하는 사회적 폭력이 우리나라에서 발생했으며, 이로 인해 최근에는 Achondroplasia 환자는 한국에 거의 없다.
-- 왜소증 Dwarfism의 가장 흔한 형태
-- 사지가 몸통에 비해 상대적으로 더 짧은 불균형 단신
-- AD 유전: 부모중 한명만 있더라도 1/2의 확률로 영향 받는다(성기능은 정상이다.)
-- 성장판에서 연골세포의 증식을 억제하는 제 3형 섬유모세포성장인자 수용체 FGFR-3 유전자의 돌연변이에 의해 연골증식 기능이 향상되고 연골내 골화가 억제되기 때문에 발생 23Pま
-pf) 이렇게 밝혀진 유전자는 중요하다.
-- 출생 시부터 특징적인 외모, 두개골이 크고, 앞 이마가 튀어 나왔으며, 콧잔등이 납작하고 턱은 상대적으로 튀어나온 얼굴
-pf) mid face가 덜 발달되어서 콧잔등이 납작하고, 그에 비해 턱이 삐쭉 나와 있는 그런 모습을 보임
-- 몸통에 비해 팔다리가 짧고, 특히 아래팔보다 윗팔이, 종아리보다 넓적다리가 짧은 지근형 단신
-pf) distal portion에 비해서 proximal portion(femur, humerus)이 짧다. 지적능력은 정상이다.
-- 성장 종료 시 평균 신장은 남자가 130cm, 여자가 125cm (교수님은 둘다 130정도라고 하셨습니다)
-- 손은 3지와 4지가 벌어지는 삼지창 모양 (항상 보이는 것은 아님)
-- 안면 중앙부 저형성으로 인한 과밀 치아, 부정 교합, 재발성 중이염, 전도성 난청 등
-- 경추부에서 대후두공 기형으로 척추가 압박되어 호흡 장애, 청색증, 식사 장애, 사지 악화, 급사 가능
-pf) 대후두공이 좀 작아서 척추가 압박되어 갑자기 돌아가시는 분들이 생겨요.
-- 고관절의 굴곡 구축으로 인하여 요추 천만이 증가
-- 척추경 peducle이 짧아서 요추부의 선천성 척추관협착증 가능
-- 신경성 파행, 발기 불능, 진행성 사지 마비 등이 20~30대 시작
-- 사지 연장술 Limb lengthening(을 하면 정상키가 될 수 있기 때문에 좋은 적응증이 된다.)
-pf) 청색증도 올 수 있다.
-3. 다발성 골단 이형성증 Multiple Epiphyseal Dysplasia
-pf) MED도 dwarfism의 하나이긴 한데 신장이 achondroplasia보단 약간 더 크다. 중요한 건 얼굴이 정상이라는 점. Achondroplasia와 마찬가지로 autosomal dominant이다.
-골단 내 연골의 골화 장해 pf) metaphysis cupping - vitamin D 결핍과 감별
-- 2차 골화 중심의 결함 때문에 발생
-관절 연골에 대한지지 작용 상실되어 관절 변형 초래
-AD
-출생 시에는 정상이지만, 성장하면서 고관절, 슬관절, 족근 관절의 동통 호소
-성장은 정상인보다 느리고, 경도 또는 중등도의 사지가 짧은 불균형 왜소증
-신장은 145-170cm정도 (연골무형성증보다는 크다)
-얼굴 모양은 정상 23Pま
-조기 퇴행성 관절염으로 발전 가능
-- 골단 모양이 예쁘지 않고 구불구불하기 때문에 LCPD와 감별해야한다.
-4. 신경섬유종증 Neurofibromatosis, Von Recklinghausen’s disease
-pf) -tosis : 복수형으로, 뭐가 많다는 건 대부분 예후가 좋지 않은 경우가 많다.
-- Neurofibromin 유전자의 결함, 신경릉 neural crest에서 기원하는 세포들의 이상으로 발생하는 유전성 질환
-- 피부에 다발성의 작은 신경섬유종과 밀크커피색 cafe-au-lait 반점이 전신에 걸쳐 나타나고, 골격계에도 이차적인 변화 초래
-- AD
-- 사지 거대증을 초래하거나, 안면부 심한 기형, MPNST로 돌변 가능
-pf) TV에 나오는 얼굴 막 늘어지고 한쪽 발이 코끼리 다리 같이 늘어진 분들이 다 NF 환자들이다.
-pf) NF 환자들 피부가 거대해진다. 손이 엄청 커지기도 한다.
-pf) NF에는 타입이 2가지가 있는데, type 1을 정형외과에서 주로 본다. Type 2는 8번 청신경에 문제가 생겨서 deafness로 ENT에 내원한다. 드물게 type 1, 2가 같이 생기기도 한다.
-pf) (왼쪽 아래 사진) Cutaneous manifestation
-pf) (오른쪽 사진 왼쪽 상단 박스) NF도 유전자 변형이 잘 알려져있다.
-pf) 23PまPeripheral nerve에서 neurofibroma가 생겨나는 것이다. Nerve에서 기인한 종양이 2가지 있다. 하나는 Neurofibroma이고, 다른 하나는 Schwannoma. Neurofibroma는 전신에 많이 생긴다. 그 중에서도 pisiform type의 neurofibroma에서 sheath 자체가 부풀 듯이 생겨나는 질환이 있는데, 이를 MPNST, malignant peripheral sheath tumor라고 해서 malignant sarcoma로 바뀔 수 있다. 이렇게 되면 limb를 잃게 됨. 즉, 양성 종양이었는데 그게 시간이 지나면서 악성종양으로 바뀐다. 이렇게 양성에서 악성으로 변하는 것으로는 MPNST와 enchondroma가 있는데, 이들은 chondrosarcoma로 바뀔 수 있다. 이 두 가지 외에는 osteosarcoma로 바뀔 수 있는 질환이라고 밝혀진 게 별로 없다. 이런 것들을 전암성 병변이라고 하며, 전암성 병변으로는 HBV, HCV에 의한 hepatitis가 HCC로 가는 것이 있다. 이게 중요한 이유는 의사들이 전암성 병변이 암으로 진행하는 것을 막아야 하기 때문이다.
-5. 구루병 Rickets 과 골연화증 Osteomalacia
-pf) osteoporosis와는 개념이 비슷하지만 조금 다름. 밀도 자체가 떨어진다기보다는 골질이 떨어진 것
-- 비타민 D 대사 장애 pf) MED와 감별 필요
-- 성인에서는 골소주 Bone Trabecula로 구성된 뼈의 미세 구조는 유지되지만, 칼슘 또는 인산 혹은 이 둘 모두의 부족으로 뼈의 석회화가 이루어지지 않아, 골소주 자체가 약해지는 골연화증이 발생
-- 성장기 아동에서는 골결핍 뿐만 아니라, 성장에 필요한 골형성에도 장애를 초래하는 구루병 나타남
-- 병리 소견 ; 골단판의 성숙대가 넓어지는 것이 가장 큰 특징. 잠정 석회화대 Provisional calcificiation zone 에서 연골기질의 석회화가 저하된데 기인
-- 골간단부에서는 골모세포가 생산한 유골조직에 석회화가제대로 이루어지지 않은 채로 남아 있어서, 방사선 사진에서는 골단판의 폭이 넓어지고 골간단측 경계가 불규칙하고 불분명해진다. 골간부에서는 골연화증에서와 같이 골결핍 소견이 관찰되고 골흡수가 심하면 마치 골절선처럼 보이기도 함
-pf) 3세 미만의 아이들은 다 오다리다. (이후 11자가 되었다가 x자가 되었다가 어른이 되면 다시 오다리가 된다.) 일부 병적으로 오다리가 훨씬 심한 아이들의 경우 waddling gait를 보이기도 하는데, 그 원인으로 vitamin D deficiency가 있다. Vitamin deficiency는 우리나라가 과거 못 살았을 때나 선원들 괴혈병과 관련해서 나온다. 현재 우리나라는 엄마들이 잘 먹이기 때문에 malnutrition보다는 아이들 흡수 장애가 문제가 된다. 이런 아이들은 IV로 보충해줘야한다
-.
-pf) (왼쪽 사진) 오다리
-pf) (오른쪽 아래사진)특징적인 게 wrist X ray를 찍었을 때 cupping (끝판이 예쁘지 않다)이 보여서 rickets를 진단할 수 있다.
-6. 부갑상선 기능 항진증 Hyperparathyroidism
-- 부갑상선 호르몬의 증가로 신장에서 활성 비타민D의 생산이 활발해져서 고칼슘혈증, 고인산뇨증, 저인산혈증, 고칼슘뇨증이 나타나고, 혈중 염기성 인산 효소 ALP가 증가 (ALP 증가하면 bone turnover가 엄청 빨라진다)
-- Brown tumor (뼈가 예쁘지 않고 뻥뻥 뚫리는 데 이 모습이 tumor 같아서 brown tumor라고 함, 몸이 여러 군데에서 osteolysis가 일어남, 뼈종양처럼 보임)
-근력 쇠약, 요로 결석, 요통, 변형, 척추체의 병적 골절, 골통
-- 치료: 원인 제거 (thyroid cancer), phosphate, bisphosphonates, estrogen 등
-pf) 23Pまthyroid cancer 있을 때 늘어나기도 한다
-pf) parathyroid를 intermitent하게 주면 골형성, continuous하게 주면 골흡수, brown tumor 형성.
-우측 아래 사진 : osteolysis
-Ⅱ. 서론
-소아에서 흔한 질환
-소아는 나이대별로 신체적, 해부학적 특징 때문에 질환이나 다치는 부분이 다르다.
-소아의 가장 큰 특징 2가지: 성장판이 있다/골막이 두껍다 23,25Pま (밑에 다시 나옵니다)
-25초) 아래 내용은 앞에서 수업하신 내용이지만 혹시 몰라 남겨두겠습니다.
-◈ 출생 직후 기형이 많음 (대부분 유전적 소인을 가지거나 분만 전부터 이상이 있던 경우)
-- Polydactyly : 손가락/발가락이 더 많다.
-- Foot deformity : Club foot (오목한 발모양), Metatarsus adductus (내전증),
-Calcanoplano valgus (보기는 흉한데, 예후는 좋음, 발이 이상함)
-- Amniotic Band Syndrome(extremity deformity)
-: 자궁 안에서 amniotic band가 감겨 amputation이 된 상태로 태어나기도 하고,
-compartment synd.처럼 distal이 necrosis되기도 함
-◈ 6개월 ~ 1세경
-- Developmental Dysplasia of Hip (DDH) 발달성 고관절 이형성증,
-: 6m~1y까지 꼭 발견해야 함, 발견 늦으면 예후 안 좋을 수도
-- Child abuse 20Pま : 응급실 환자는 염두에 둬야함, 의사는 신고의 의무 있음
-(실제로 많이 신고됨)
-- Pediatric Trigger finger : 손가락 딸깍거리는 질병
-◈ 1세 ~ 10세경
-- LCPD (Legg Calve Perthes Disease) 20Pま : 3명 사람 이름, 동양에 많음, 소아의 대퇴골 무혈성 괴사
-- Transient synovitis (고관절 감기 걸린 것) Vs Pyogenic coxitis (고관절 염증 생김)
-예후가 매우 다름 꼭 둘 구분할것! ( 다음 학습부 범위 ) 22Pま
-*pyogenic coxitis 전체 hip pain중 1% 미만, 적절하게 transient synovitis 처치하지 않으면 생김
-- Torticolis(사경) : 목이 휨
-- In/Out toeing gait 18ま : 발가락이 안쪽으로 모여요
-◈ 10세 이상
-- LLD (leg length discrepancy) : 양다리 길이 차이 있음 - 하지부종
-임상적으로 1.5cm이상 차이가 나면 보행이 힘들어짐
-- SCFE (slipped capital femoral epiphysis) 19Pま
-: 고관절 골두가 머리 벗겨진 듯 보이는 것 – 제목이라도 꼭 알기
-소아에서 흔한 골절
-소아는 성장판과, 매우 두껍고 강도가 쎈 골막 25Pま이 있어서 골막의 형태, 치유 기전, 치료 방법, 예후가 매우 다르다. 또한 골절과 질환이 나이에 따른 특징이 있다.
-◈ 출생직후
-- 분만손상 : Clavicle fr., Femur shaft fr.
-◈ 6개월 ~ 3세경
-- Child abuse 20Pま 22Pま
-3세경의 아이는 떨어지더라도 혼자 잘 다칠 일이 없어 다쳐서 오면 소아학대를 꼭 의심해야 한다. (어른의 부주의 가능성도 고려)
-◈ 3세 ~ 10세경 엄마가 체력이 딸려서 아이들을 못 따라다녀 여러 가지가 다친다, 어른과 유사
-- Proximal humerus fr.
-- Distal humerus fr. : supracondylar fr. , Lateral condylar fr. +medial condylar fr.(rare)
-- Forearm both bone fr.
-- Distal radius fr.
-- Pelvis fr. & around hip fr. (고에너지 손상)
-- Femur shaft fr.
-- Around knee fr.
-- Tibia shaft fr.
-- Distal Tibia fr.
-◈ 10세 이상
-- Ankle fr.
-- Hand and Foot fr. sports 관련
-※ 잠시 교수님 case 설명
-생후 6개월 아이가 왼팔 잘 안 써서 내원, 어깨, 팔 전부 X-ray 찍어봤지만 애매할 때는 physical exam을 믿어야 함!
-아이랑 놀았더니 왼손으로도 교수님 손을 잡을 수 있었음 -> pseudoparalysis (정상)
-3. Children are not just small adults
-: 소아는 어른과 전혀 다른 개체이고 전혀 다른 physiology를 가지고 있다!
-Ⅲ. 소아 골격계의 특징 [성장판/골막] 22,23,25Pま
-1 소아 골격계의 특징 23ま
-- 외력에 대하여 탄력성이 크다.
-- 두꺼운 골막으로 덮여 있다.
-↳ 뼈한테 영양분을 공급해주는 route
-- 왕성한 재형성력 Remodeling power이 있다.
-→ 휘어진 안쪽은 채워지고 튀어나온 바깥쪽은 평평해져서 반듯해진다. (Wolff’s Law)
-- 골절의 치유 기간이 짧다. 2/3정도, 어릴수록 짧음
-- 골단과 골간단 사이에 특수한 골 구조인 골단판 (성장판, physis)이 있다.
-→ 소아 골절에서는 손상 사지에 과성장이 발생할 수 있다.
-d/t ① 골절 부위에 혈류 증가가 fracture site 뿐만 아니라 인접 골단판의 성장을 촉진한다.
-(소아는 이 부위에 신생혈관이 생겨버리기 때문에 과성장하는 것)
-② 소아는 뼈가 자라는 속도가 근육이 자라는 속도보다 훨씬 빠름 20Pま
-이 balance가 맞지 않으면 소아 급정상 시기 (10세)에 굉장히 뻣뻣해져 쪼그려 앉지 못함.
-만약, fracture로 뼈가 덜 자라게 잡고있던 periosteum이 찢어지면 뼈가 확 자라게 됨
-2 Anatomic difference
-1) Growth plate, physis 성장판
-- x-ray상에서 선으로 보이지만 실제로는 원판처럼 생긴 3차원 구조
-pf) 선처럼 보이는 부분에 뭔가 대단한 게 있을 거 같지만 오히려 아무것도 없는 부분이다.
-- 처음엔 성장판이 어떻게 성장하는지 몰랐으나 1700년대 John Hunter가 밝혀냄
-( 토끼 뼈를 이용한 실험 )
-diaphysis에 핀 2개를 꼽았더니
-→ 성장하면서 핀 사이의 거리 같음
-diaphysis와 epiphysis에 핀을 각각 한 개씩 꼽았더니
-→ 성장하면서 핀 사이의 거리 점점 길어짐
-⇒ 성장을 하는 구조물이 diaphysis와 epiphysis 사이
-에 있다보다! 라고 생각
-21,22,23,25王Pま25퀴즈 시험출제 ! 20,22,23ま아래 슬라이드 외워두세요!
-중요 :　hypertrophic zone (비후대) 22Pま 25퀴즈
-성장판의 5개 층 중 비후대는 산소분압이 낮고 혈관이 없어서 외력에 약하다
-뼈 손상 시 hypertrophic zone에서 주로 손상 발생 19ま21Pま
-그림 꼭 알아두어야 하고 다른 층 이름도 알아두기
-Provisional calcification zone은 골간에 가장 가깝다.
-hypertrophic zone은 X-ray상 멀겋게 띠처럼 보인다.
-22,23,25王Pま Q. 충격에 가장 잘 다치는 부분은 ? : hypertrophic zone
-2) Periosteum 골막
-뼈 겉은 싸는 막으로, 매우 두껍다 (Periosteum이 두꺼워서 소아는 callus가 잘 생긴다.)
-성인에서는 큰 역할하지 않음
-소아의 periosteum은 안에 혈행을 하고 있어서 매우 중요한 구조물임
-: fx. fragment가 멀리 떨어져 나가는 것을 막아줌
-한쪽 periosteum은 찢어지고 한쪽 periosteum은 안찢어졌을 때, fracture reduction을 용이하게 함
-안쪽에서의 안정성 제공
-22,23,25王Pま 소아 특징 2가지 쓰시오
-1. 두껍고 단단한 periosteum 2. growth plate 존재
-3. Physiologic differences
-1) growth remodeling : growth plate와 periosteum에 의해 나타나는 현상
-· Asymmetric growth of physis
-· Periosteum (Wolff's Law)
-: convex side에선 bone이 계속 resorption되고, concave side에선 bone이 새로 생김
-어른보다 소아에서 이러한 작용이 잘 일어남 (소아의 remodeling potential이 더 높음)
-왼쪽 사진: 6세 아이의 bone remodeling 과정
-오른쪽 사진:
- Bayonet
-: 총검술 할 때 총에 단도를 올려놓는 것처럼, bone의 과성장을 고려해서 일부러 단간을 맞춰놓지 않는 것
-(오른쪽 첫 번째 사진처럼 부러진 부위를 정확히 맞춰놓지 않고 느슨하게 1cm정도 겹쳐서 두는 것)
--> 예후가 훨씬 좋음
-하지만 보호자를 설득하는게 너무 힘들어서 거의 하지 않고 부러진 부위를 연결시켜버리고 이후에 조치를 취하는 방향으로 진행한다고 하셨습니다.
-요즘에는 병원평가에서 환자에게 선택지를 주는 것이 중요해져서.. 라고 합니다
-4. Fracture pattern in child
-1) Fracture type
-pf) 아래 1, 2, 3번은 소아에서만 보입니다.
-(1) Buckle(Torus) fracture ->distal radius 호발
-: 한쪽은 볼록 튀어나오고, 반대편은 정상이거나 움푹 들어감
-보통 compression force가 가해졌을 때 보임
-bending force가 있을 때 뽈록 튀어나오기만 한다.
-특별한 치료 없이 splinting만 해도 충분하다.
-(2) Traumatic bowing
-: 부러지지 않고 bowing만 발생 (힘 받는 속도가 느렸을 때)
-휘어져 있어 supination, pronation이 불가능 (reduction 잘 해줘야한다.)
-(2번사진 참조)-성인이든 소아든 forearm both bone은 intraarticular fracture로 구분한다.
-monteggia fracture ( bowing이 일어나면서 다른 구조물을 손상시키기도 함)
-ex. ulna가 bowing이 되면 radial head가 dislocation 되기도 함
-bowing을 어떻게 해결할지는 나이나 정도에 따라 결정하고 있음
-(3) Greenstick fracture
-: 한쪽 면은 붙어있고( 휘기만 하고 ), 한쪽만 뜯어지는 양상
-물에 젖은 나뭇가지 부러뜨릴 때의 양상
--> 거의 소아 / 성인은 periosteum이 얇고 약해서 잘 안생김.
-(4) Complete fracture (단시간에 힘 과하게 받을 때)
-: cortical breakage가 완벽하게 됨
-어른은 분쇄골절이 되기 쉽다. -> 작은 뼈조각들이 많아짐
-rarely comminuted (소아는 골막이 두꺼워서 분쇄조각을 많이 만들지 않음)
-2) Ligaments are stronger than physis 20Pま
-- 인대는 뼈보다 강하다 : 문제가 생기는 이유
-성인은 이 정도면 인대가 끊어졌을 텐데 소아는 인대가 끊어지는 게 아니라 fracture가 생겨버림. 이 특징 때문에 뒤에 나올 삼면 골절 발생 가능.
-epiphyseal separation 되기 쉬움, dislocation 되기 어려움, sprain 드묾
-ex. 성인 ACL은 가운데 substance tear가 많음 (ACL rupture)
-⇒ 이식술 통해 reconstruction 해줘야함
-소아는 똑같이 다치면 ACL이 너무 튼튼해서 tibia쪽에 뼛조각을 떼버림 (ACL aversion fx.)
-⇒ fracture만 healing되면 되므로 수술이 오히려 더 간단
--> 소아의 경우 : ankle sprain < ankle fracture
-5. Physeal injury
-: all childhood fracture의 30% 정도 차지
-5살 이하 어린이에게는 드물고 11-12살에서 가장 호발 (이른 청소년기)
-남자:여자 = 약 2:1 부잡해서 그럼, 요즘은 여자아이도 증가
-6. Fracture pattern _ Salter-Harris Classification
-Salter와 Harris가 type을 5개로 나누고 후에 Rang이 type 6(open fracture, physis 없어짐)를 추가함
-1) Salter-Harris type Ⅰ
-성장판이 떨어짐 (비후대에서 벌어짐) separation. 성장판만 나눠짐
-x-ray상에서 type Ⅰ과 Ⅴ는 잘 구분되지 않음 -> Ⅴ가 악성인데 진단이 어려워 예후 나쁘다
-예후가 좋음 / 찾기 어려움
-23초) Hypertropic zone에서 손상되는 거 다시 한 번 강조하셨습니다. 23王Pま
-physis에 lining되어있는 세포가 metaphysis쪽으로 계속 블록을 쌓고 있는데, 골절 시 다시 블록이 쌓이면 되므로
-2) Salter-Harris type Ⅱ 25Pま
-m/c, 삼각형(돛단배 모양)의 fragment를 형성
-periosteum이 터져있고 fracture line이 physis 따라가다가 metaphysis(diaphysis) 쪽으로 흘러감
-조금이라도 붙어 있으면 type2 로 분류, ankle이 갑자기 강력하게 plantar flextion되어 위쪽으로 올라감
-3) Salter-Harris type Ⅲ
--> 틸룩 골절 (소아는 lig.가 떨어지는 것이 아니라 lig.가 bone을 잡고 뜯어버림 - 뒤에 재설명)
-fracture line이 jt. 쪽으로 진행
-pf) Ankle은 고정된 상태에서 몸이 반대편으로 돌면 ligament가 강해서 뼈를 뜯음
-왼쪽 : ATFL이 distal tibia의 epiphysis를 떼어낸 모습
-오른쪽: knee에서 prox. tibia의 lat. side에 fracture
-힘의 방향이 joint 쪽으로
-4) Salter-Harris type Ⅵ
-fracture line이 jt. 쪽에서 (intraarticular) 생겨나서 metaphysis까지 연결됨
-Elbow varus 된 사람 원인이 되는 fracture
-Physeal injury도 자주 오고, AVN이 잘 와서 쉽지 않다.
-20Pま 22) 설명 거의 안하심
-- 부위 : elbow. distal humerus lat. condylar fx.
-physis를 가로질러서 fx. 발생
-반드시 open해서 수술해야함!!
-수술하지 않으면 변형이 계속 진행할 수 있음
-- 별거 아닌 것 같아 보이지만 매우 큰 trauma임
-빨간 화살표로 표시한 부분 간격이 2mm이상이 되면 수술해야함
-pf) 계명대 교수님께서 close로 lateral condylar fracture을 수술할 수 있다고 주장하신 이야기를 말씀하시며, 교과서에는 open으로 하라고 나와있으며, 교수님도 open해서 맞춘다고 하셨습니다.
-pf) elbow가 반듯하지 않고 varus되는 경우의 원인
-5) Salter-Harris type Ⅴ
-압력을 받아 compression된 것
-예후가 안좋음 (블록 쌓는 세포들이 충격을 받아 블록을 안 쌓음)
--> 선이 잘 보이지 않아 조기발견 어려움(정상으로 보인다)
--> 예후가 나쁘다(부상 당시 진단 어려움)
-Ⅴ
-injury 당시 femur의 shaft fracture에만 주목하여 distal femur의 physeal injury 인지 못함
-healing 후 봤더니 distal femur 뭉뚱그려져 자라지 못하고 있음. 아, injury 당시 physis의 손상이 있었고 그냥 부러진 게 아니라 compression fracture 였구나.
-6) Salter-Harris type Ⅵ (Rang)
-open fx. 되면서 physis 일부가 사라짐
-GradeⅥ: growth plate 자체가 사라지는 것
-7. 소아 골절 치료에서 유의점 20ま
-· 나이가 어릴수록 골절 치유 속도가 빠르고, 자연교정(remodeling potential) 되는 경우가 많다. 20Pま
-· 성인보다 비수술적 치료 방법이 더 자주 선택되나, 최근 TA, high energy trauma가 늘어나면서
-개방성골절, 복합골절, 여러 부위 골절의 빈도가 높아지면서, 수술이 필요한 경우가 증가하는 양상.
-· 팔꿈치 주위 골절의 경우 수술이 훨씬 좋은 결과를 보임. 20Pま 18,19ま
-↳ supracondylar fx. & lat. condylar fx. 는 수술하는 것이 좋다!!
-· 골절 치유 속도가 빨라, 유합이 잘 되는 점이 성인 골절 치료보다 장점이기도 하지만, 초기 진단이
-부적절하게 되어서 치료 시기를 놓칠 경우 이미 골유합이 이루어져 치료가 더욱 어려워지기도 함. (모르겠으면 빨리 보내라)
-· 소아 골절에서는 골절 유합 기간 고정하여도, 관절 강직이 거의 없기 때문에 물리 치료의 필요성이
-거의 없다.
-8. 소아 골절의 합병증과 예후
-· 불유합, 지연유합이 드물다.
-· 성장 자극으로 오히려 정상 측 팔, 다리보다 더 길어지는 과성장이 비교적 흔하다.
-· 과성장은 대퇴골 중간부위 골절에서 흔하고, 학동기 전후(10살전후) 환자에서 흔하다.
-· 성장판 손상에 의한 성장 장애 시, 뼈가 짧아지거나 휘는 변형이 가능함.
-※ 과성장이 일어나는 이유
-① 다치면 그 뼈로 blood flow가 더 많이 가서 더 빨리 성장
-② 골막이 찢어지면 골막이 tension으로 잡아주고 있던 뼈가 과성장
-Ⅳ. 부위에 따른 소아에서 흔한 골절
-분만골절
-- 사진 : Rt. femur shaft fx.
--> 이정도만 교정해도 알아서 좋아진다
-- 과거 난산의 경우, 아기의 clavicle을 골절시켜 어깨가
-끼이는 것을 방지시킨 후 치료하기도 했음
-최근엔 사용하지 않는 방법임
-cf. 분만 시 suction 방법, 겸자도 현재 거의 사용하지 않음
-⇒ 분만손상 많이 줄었음
-· 분만 골절로 흔한 부위는 쇄골 간부, 상완골 간부, 대퇴골 간부 등.
-· 쇄골 골절은 통증에 의한 가성 마비(아프니까 안 움직여!)를 보이며, 20Pま
-상완신경총 마비와 감별하려면 분만 후 수일이 경과하여야 한다.
-brachial plexus injury와 구분이 쉽지 않다. 둘 다 수술하는 질환은 아니어서 안정 취하면서 오랫동안 봐야 한다.
-BPI는 분만 시 산도로 나와있는 아기의 팔을 쭉 잡아당기며 발생 . 예후 더 안 좋음
-brachial flexus injury X, 쇄골골절만 O->며칠 뒤 팔 움직임
-brachial flexus injury O, 쇄골골절 O 일수있음을 염두에 둬라 <-계속 안 움직인다면
-· 다발성 골절을 보이는 경우, 골형성 부전증(OI)을 의심해야 한다.
-· pf) 발부터 나오는 경우 femur shaft fracture 생김
-femur shaft 골절 환자. 몇 주만 지나도 callus 참 -> 10년 경과하니 어디 다쳤는지 모를 정도
-humerus shaft 골절 환자, callus 참. 많이 굽었지만 관찰하다보니 거의 정상으로 돌아옴
-clavicle shaft 골절. 흔히 pseudoparalysis를 보임
-2. 소아 학대 Child Abuse 20,23Pま
-· 서로 다른 시기의 치유 과정을 보이는 사지골, 늑골, 두개골 등의 다발성 골절
-· 소아학대 어린이의 70%에서 연부조직 손상(멍, 손톱자국)이 동반됨. pf) 영양상태 안좋음
-· 특히 머리와 목에 손톱자국이나 피하 출혈이 있는지, 젖병을 물리며 나타나는 혀 손상이 있는지도 관찰해야.
-· 의심 시 신고 의무!! (정형외과 오기 전에 응급의학과에서 이미 신고 다 한다)
-· 다발성 골절을 확인하기 위해서 WBBS(whole body bone scan)가 좋다.
-* WBBS : specificity는 좀 낮으나 sensitivity 높아서 이상이 있으면 잘 보임
-← Rt. femur shaft fx.가 보이고, Lt. periosteum이 두꺼워지고 calcification 생기는 중이다.
-소아 학대 예시로 나왔으나 실제로는 골형성 부전증 환자
--> 골형성 부전증(Osteogenesis imperfecta) 와 잘 구분해야 함.
-(다음 장 임상 양상 참조)
-- 뼈가 잘 부러짐. -> 뱃속 사산, 태어나다 사망한다.
-- type 4가지 중 mild type의 경우 출생은 하나 자꾸 뼈가 부러지고, 이 경우 clinical, 유전자 검사를 해서 확진 후 보호해줘야 한다. (사망 가능성이 큼)
-pf) healing되는 중. 기저귀 때문에 이상한 매스처럼 보이는 부분 있지만 아기들한테 자주 보이는 모습
-3. 골형성 부전증 Osteogenesis Imperfecta 20Pま 18,19ま
-rare
-23,25) 앞서 설명하셨으나 작년 학습부에 있는 관계로 회색처리하고 삭제하지 않겠습니다.
-전 장의 골형성 부전증과 소아 학대를 구분해야 한다는 내용에서만 언급하시고 넘어가셨습니댜
-구분되는 임상 양상만 참고해주세요
-(1) 개요
-· 선천적으로 뼈가 약해서 쉽게 뼈가 부러지는 증상을 가지고 있는 상태의 총칭.
-· 우리나라에서 매년 20명 정도 진단되며, 전국적으로 600-1000명 정도의 환자가 있을 것으로 추산됨. (한국 골형성부전증 모임, KOIA)
-· 원인 : 대부분 typeⅠ collagen 유전자 결함
-(2) 증상 및 진단
-- 한 가지의 질환이 아니라, 뼈를 구성하는 많은 단백질의 이상이 발견됨
-- Blue sclera : 눈의 sclera가 파란색
-뼈가 잘 부러지지만 낫기도 잘 해서 수술이 반드시 필요하진 않음
-- 걸음마를 시작하면서부터 사춘기까지 골절을 가장 많이 경험
-- 어른이 되면 스스로 조심해서 골절의 빈도 감소 → 따라서 다 크고 난 후 deformity 교정해야 한다.
-- 반복적 골절로 일상생활에 지장이 있을 수 있음
-⇒ 당장의 fracture healing이 아니라, 장기적 관점에서 어떻게 삶의 질을 높일 것인지에 치료의 초점을 맞춤
-최종 키가 작음
-- 확진 : 유전자 검사
-- type 1, 4 : mild , type 2 : lethal
-- type 1은 hereditary한 disease, type 4는 새로운 mutation
-- 사진설명
-: 첫 내원 시 반복적 골절로 Rt. tibia가 앞으로 휘어있고 post. cortex가 상해있음
-Lt. tibia도 같은 변형이 보임(휘어있음)
-아기가 걷다가 말다가 함
-PID 8wks, fx. healing됐으나 변형은 그대로
-PID 4wks, 일어서다가 친구가 밀어서 주저앉아 pelvis fx. 생김
-cf. Cipa disease
-소아가 땀을 흘리지 않고, pain fiber가 없어서 통증을 못 느낌
-국내 환자 : 70명
-아이가 엄지손가락 다 깨물어서 없어져서 내원, 다리가 부러져도 계속 뛰어서 내원
-땀이 안나 체온조절이 안돼서 열이 나면 위험
-배두인족에서 60case를 모아서 보고한 연구가 가장 대규모의 연구
-4. Clavicle mid shaft fx. 3/F
-- Rt. clavible mid shaft있고 4주 후 fx.는 치유됐으나 뼈가 붙으면서 알사탕처럼 큰 callus(가골) 생김
-- 어른의 경우 8자 붕대나 수술을 많이 함
-- 소아의 경우 과거엔 8자 붕대를 권했으나, (소아에게 8자붕대는 거의 목 조르는 수준)
-현재는 가이드라인이 바뀌어 (만 12세 미만은) arm sling만 필요에 따라 하면 됨
-(12세 이상은 어른에 준해 치료하되 팔자붕대 잘 안한다)
-- open fx.이거나 다른 골절 동반하는 경우에만 수술하고 이거 아니면 open 수술 안 한다. (수술 시 잘 안붙을 가능성 높아 되도록 시행하지 않는다!)
-* 12세 기준으로 이하는 length까지 다 회복하는데 이상은 회복하지 못해 병변 쪽 어깨가 좁아진다. ->12살 미만은 그냥 내버려 두되 callus가 커져 불편할 수 있어 arm sling만 시행한다. 수술 X
-5. Proximal humerus fracture
-proximal humerus fx. 있었으나 (metaphysis fracture) reduction 후 coaptation splint로 잘 치유됨
-* coaptation splint = sugar tong
--> 6개월 후 완벽 healing
-즉 remodeling potential 높다! 수술 안 해도 된다! 22Pま
-pf) physis에 가까운 metaphyseal injury일수록 healing도 잘되고 remodeling potential 크다.
-AP에선 안 보이지만 lateral view로 보면 완전히 뒤로 빠져있으므로 놓치지 않도록 주의! fixation 후 healing
-6. 소아에서 흔한 주관절부 손상 19ま21Pま22Pま
-과상부 골절이 55-75퍼센트 차지하며 그 다음이 외과 골절
-- 빈도: supracondylar > lateral condylar > medial condylar
-supracondylar: 그나마 치료와 예후가 나음
-medial condylar: 예후가 가장 좋기는 하나 치료가 어려움
-1) Supracondylar fx. of the humerus 상완골 과상 골절
-• 상완골 원위 골 성장판 상부에 있는 골간단 부위 골절
-• 5~8세 사이에 호발
-• 손상 기전 ; 넘어질 때 주관절 신전 위치에서 손상, Extension type injury(95%)
-이때, 원위 골편이 후내측 또는 후외측으로 전위.
-• 치료 ; 전위된 골절은 Closed reduction and Percutaneous K-wires fixation 한마디로 수술해야 함
-• 합병증
-- 부정 유합, 즉 내반주 변형이 가장 흔하다.
-- Volkman ischemic contracture는 가장 심각한 합병증. 요즘은 거의 볼 수 없다.
-Forearm의 compartment syndrome이라고 볼 수 있음 23Pま
-(코브라 position) forearm ischemia가 와서 손의 움직임이 제한되는 것, 요즘은 거의 수술을 하기 때문에 rare
-- 초기에 5P sign(pain, pallor, pulselessness, paresthesia, paralysis) 있다면 Volkman ischemic contracture 의심하고 열어봐야 한다.
-요즘 볼 수 있는 Injury: radial n. injury & ulnar n. injury
-- 수상 시 Radial N. injury 동반 가능 22Pま
-- Medial K-wire fixation 시 med. 쪽은 Ulnar N. injury 유발 가능
-pf) flexion type에서는 앞쪽으로 artery 자리가 있을 수 있다. 만약 medial side로 핀을 고정하게 되면 elbow joint의 medial epicondylar groove 근처를 지나는 ulnar n.를 찌를 수 있기 때문에 medial쪽으로 하지 말라고 되어 있고 lat. 2핀 내지 3핀으로 한다.
-- Massive Passive ROM 시 Traumatic Myositis ossficans 유발 가능
-pf) 수술 잘되고 그냥 놔두라고 했는데 엄마들이 애기들 데려가서 도수 치료한다. 그러면 traumatic myositis ossificans라 해서 관절 내에 뼈가 생겨버린다. 굉장히 심각하고 ROM을 되돌리는데 6~7개월씩 걸릴 수 있으니 하지말라는건 안하면 좋겠다.
-다 몰라도 이것만큼은 알아둬야 한다. 22P,25Pま
--> supracondylar fracture 또는 lat. condylar fracture 시, brachial a. injury 와 radial n. palsy 유발
-Distal humerus supracondylar fracture S-H Grade3
-extension type이라 posterior로 이동
-Condyle 위편에서 fracture가 일어나는데, 오른쪽 사진의 brachial artery를 찢고 ant. cubital fossa가 검게 될 수 있다 (pulselessness)
-- radial n.: lat.에서 ant.로 주행
-- 골절 발생 시,
-구부러져서 radial n. palsy 많이 생김. 22Pま
-왼쪽은 extension type. 오른쪽 사진은 fossa가 보인다.
-pf) 3D CT가 chest PA의 2000배나 피폭되는 것은 상식으로 알아라. 요즘은 AI로 이미지 구현하는 기술도 나왔다.
-아직은 틈이 보인다.
-손가락을 넣어서 뒤쪽에서 앞쪽으로 눌러서 충분히 reduction해준다
-pf) 잘 맞은 경우 (humerus distal part에) 모래시계 모양이 보인다.
-K-wire를 박는다.
-lat. two pin 박는다.
-med.쪽은 ulnar n. 손상시킬 수 있으므로 lat. 핀 박음
-k-wire 잘 들어간 것 확인
-(위 내용 설명하시면서 추가로 보여주셨던 사진들입니다.)
-- 치료 :
-closed reduction and
-percutaneous K-wires fixation
-Physis, epiphysis 위치만 설명해주시고 넘어가셨습니다. (3번째 사진 팔꿈치 부분)
-왼) reduction 후 K-wires fixation 함
-중, 오) fixation 제거했는데 radial n. palsy
-지속됨
-이런 경우 6개월 지켜봄
-extension type의 supracondylar fx.
-(넘어질 때 팔로 짚고 넘어짐
--> 주관절 신전 위치에서 손상,
-원위 골편이 후내측 또는 후외측으로 전위)
-: humerus가 앞으로 튀어나와있음
-: brachial a. 손상과 radial n. palsy가 동반될 수 있는 골절
-실제로 교수님 환자에서 radial n. palsy 생김
-2) Distal humerus lateral condylar fracture
-• 3~14세 사이에 호발
-• 손상 기전 : 주관절이 신전 상태에서 넘어질 때, 내반 및 신전근 견인력에 의해서 견열 골절 되거나, 외반 및 압박력에 의해서 골절될 수 있 다.
-• 골절선은 외과에서부터 활차까지 이어진다.
-• 골편이 후외측에 있는 경우가 많고, 골절면이 사면이기 때문에
-• Internal Oblique X-ray 를 확인하는 것이 중요.
-lat. condylar는 posterolat.에 위치하므로 AP view보다는 int. oblique에서 잘 보인다.
--> Internal oblique x-ray 로 봤을 때 fracture line이 잘 맞아야 함.
-골절면이 사면이기 때문에 int. oblique x-ray 확인하는 것이 중요하다.
-• 전위된 골절은 Open reduction and Percutaneous K-wires fixation
-• 합병증 ; 불유합, 부정유합, 외반변형, 지연성 척골신경마비
-pf) supracondylar fx. 보다 외반변형이 많다.
-Distal humerus lateral condylar fracutre 7/F
-왼쪽 사진) lat. condyle가 골절되어 튀어나와있음 (radial head fx.가 아님!)
-7살 이하에서 이러한 모습이 보이면 humerus의 lateral condylar fracture 소견이다
-(7살은 아직 radial head가 완성되지 않음 -> humerus fracture임
-가운데 사진) 견열골절이라, 잘 맞춰야 하고 골막이 껴버릴 수 있으므로 closed reduction할 수 없다. open해서 k-wire fixation 한 것
-오른쪽 사진) k-wire 제거
-pf)대부분 open reduction을 해야하며, K-wire 사용한다. 6주에 빼낸다.
-Complication of distal humerus lateral condylar fracture
-complication
-- avascular necrosis가 와서 fishtail deformity가
-생기기도 함
-(사진에서 humerus 아래쪽이 넓어져 fishtail처럼 보임)
-- 후에 교정술을 해야하는 경우도 있다.
-- 그래서 lat. condylar fx. 치료가 훨씬 어렵다.
-Complication of distal humerus lateral condylar fracture
-4살 때 supracondylar fx. 이때는 잘 치유. 5살에 lat. condylar fx. 이때 잘 못 치유가 되어 심한 varus 발생.(가운데 오른쪽 두 개). 교정 수술 후 마지막 사진에서 일자인 것을 볼 수 있음
-Case: 7살 남아, dorsiflexion 상태로 finger extension 안됨 -> radial n. palsy, 다행히 회복함
-7. Pulled elbow 요골구 아탈구 22,23ま
-· 2~3세 소아에서 주로 발생. 7세 이후에는 거의 없다. 나이가 중요 (5세 아이가 팔을 쓰려 하지 않는다고 하면 의심해볼 것.)
-7살 이후에는 pulled elbow가 아니라 dislocation 발생
-· 손상 기전 : 전완이 회내전되고 주관절이 신전 상태에서 갑자기 잡아 당겨져서 발생
-엄마,아빠가 두 손을 위로 잡아당기면, elbow가 훅 빠짐
-(radial head도 덜 발달했고, 부착되야 하는 annular lig. 가 아직 안 만들어짐.)
-· 처음 발생 시 외고정은 필요하지 않으며,
-보호자에게 아탈구 기전을 설명하고 재발되지 않도록 주의 및 교육.
-(소아는 radial head가 잘 빠지고 잘 들어감)
-AP 상에서는 잘 안 보이고 Lat. 상에서 찍어야 볼 수 있다.
-하지만, x-ray에서 lateral view 찍으려고 flexion 하다가 저절로 reduction 되어서 문제없게 나옴. 위쪽에서 뭐 줄 때 아이 elbow가 shoulder보다 올라가면 정상이다.
-pf) 정복 방법 : radial head가 앞쪽으로 빠지기 때문에 radial head쪽을 엄지손가락으로 누른채로 그냥 full flexion시키면 딸깍하고 들어감
-Elbow disloation 7/F (진단 늦는다: 뭐가 뭔지 모르는 경우가 많음)
-- radial head가 빠져있다. (잘 모른다)
--radius shaft에 평행한 선을 그으면 이 선이 어떤 view에서도 capitulum을 통과해야 함. 사진을 보면 지나가지 않는 것을 확인 가능
--> dislocation 22Pま
-- closed reduction
-- 선이 capitulum을 지나는 것을 볼 수 있다.
-= 잘 정복되었다.
-8. Forearm both bone fracture (=Intraarticular fracture로 취급)
-Forearm both bone fracture 5/F
-어른의 경우 intraarticular fx.(pronation/supination해서 관절내 골절로 취급) 이므로 반드시 수술해야 하지만, 소아의 경우 10살까지도 수술하지 않고 보존적 치료. 어른은 수술 22Pま
-골절선이 관절내에 있느냐 마느냐가 중요 22Pま
-- 관절 내 골절 -> 잘 붙지 않고 gap이 생겨 healing 시 문제
--> primary bony callus가 생기지 않는 방식을 택해야 함
-- 관절 외 골절 -> secondary/primary 상관없이 technique 적용 하면 된다.
-forearm은 어린이는 위와 같이 치료하나, 어른에서는 pronation/supination 때문에 수술함
-pf) 정형외과에서 골절은 intraarticular/diaphyseal로 나뉨, 어른의 intraarticular fracture는 수술해야 함
-9. Distal radius fracture
-25검) “buckling torus fx.라고 한다. 이런 것도 보존치료로 충분하다” 라고만 하시고 넘어가셨습니다.
-Distal radius fracture 7/M
-torus fx.가 보여서 cast 해줌. 위 사진은 distal ulnar, distal radial 둘 다 fracture
-3달 후 잘 remodeling됨.
-10. Femur shaft fracture 22ま 23王Pま (23 이거 시험 냈으니까 잘 봐요)
-나이와 체중이 치료 결정에 중요
-비교적 강한 외력이 작용한 후 발생, TA, Fall down
-만약 1세 (3세) 미만에서 발생했다면 소아학대 의심해 봐야함
-나이에 따른 치료원칙이 상당히 다르다.
-> 5살 이하 : 보존적 치료 , 유아의 경우 pavlik harness , closed reduction and hip spika cast
-23년도에는 누워있으면 pavlik harness, 아장아장 걸으려하면 hip spika cast라고 하심.
-> 5-10살 : physis가 완전히 살아있어서 일반적인 수술로는 힘들다. 수술적 방법 – 최근에는 TEN(Titanium Elastic Nailing)23Pま(pf)잘 외워두세요)이 가장 선호됨
-40kg 미만에서는 TEN 가능.
-40kg을 넘어가게 되면 TEN을 못 쓴다! 이땐 plating을 하는 게 맞다. 25Pま
-> 11살 이상 : (성인에게 사용하는) Plating/conventional IM nailing 고려
-5~10세 사이는 TEN nailing! 23王Pま
-25검) 체중 얘기는 올해 처음 나온 것 같습니다. 두 번 반복해 설명하셨습니다. 알아두세요.
-11. Proximal femur fracture 분만손상
-Proximal femur fracture at birth 25초) 앞에서 수업하신 내용
-- 성인이라면 이런 골절 시 절대 안 붙지만 소아는 가만히 둬도 (겹쳐 둬도) 잘 붙음 ( healing 시 더 길어짐 고려)
-4년 후 잘 붙긴 했으나 LLD가 약간(9mm) 보임 (길어짐)
-⇒ 지켜보다가 성장이 약 1년 정도 남았을 때 더 긴 쪽이 더이상 성장하지 못하도록 epiphysiodesis하거나 최종 신장이 너무 작으면 짧은 쪽을 길게 함
-femur shaft fracture
-trauma 당시
-수술 직후/ 수술 3개월 후 / 수술 6개월 후/ 수술 2년 후
-6살 – TEN 시행한 case. trauma 직후 겹쳐 있음. reduction은 되지만 유지가 안됨 -> TEN
-보통 distal segment는 자기 자리에 있는데 proximal segment는 flexion되고 rotation 됨
-proximal segment를 위에서 아래로 눌러주고 reduction을 시켜서 TEN으로 고정해 유지해줌.
-Proximal femur fracture 3/M
-- 3살/ 트램펄린 타다가 삼촌 밑에 깔려서 병원 옴
-- (왼쪽사진) 응급실에선 별다른 이상 확인 못했다가 4일 후 외래로 내원. PID 4days 골절 양상 뚜렷해짐 → conservative tx.
-- PID 3wks, callus 많이 생김 (3번째 사진 왼쪽 다리 지저분해 보이는 부분이 callus)
-- PID 8wks, 잘 치료 됨 (잘 걸었다)
-femur subtrochanteric fracture 3/M
-trauma 직후 / 4주후 / 1년후 / 2.5년후 / 6년 후
-3살 보존 치료
-1년 후 사진에서 살짝 varus처럼 보이지만 LLD 같은 이상 없이 잘 치유되어 잘 자람.
-12. Proxim
+근골격계학 – 조용진 교수님 12번
+근골격계 종양 (2025/11/06)
+“수업 안 하셨어도 기출되었으면 내십니다. 기출은 그냥 공부 다 하세요.”
+“시험 직전 케이스 수업해주시는데 ... 정말 많은 부분이 케이스에서 출제 됩니다.”
+올해 수업에서는 2023년에 있었던 양성 종양, 악성 섬유성 조직구증, 악성 말초 신경초증, 다발성 골수종의 내용과 Case가 없어졌습니다. 꼭 기출 문제를 풀어주시면 감사하겠습니다.
+25Pま는 뚜렷한 편이었습니다. 기출 문제와 함께 참고해주시면 좋겠습니다. 감사합니다.
+25년도 근골격계 종양에서는 강의안에 있는 대부분의 텍스트를 생략하시고 case 사진 위주의 수업이 진행되었습니다. 그리고 수업은 각 질병마다 case 소개 →질병 소개 순으로 이루어졌으나, 학습부에는 가독성을 고려해 질병 소개 → case 소개 순으로 배치해놓은 점 참고 부탁드립니다.
+검안사항은 아래와 같고, 내용 변화는 거의 없습니다.
+화질 떨어지는 사진들 교체, 설명 추가, 가독성 향상, 검은색-회색 글씨 변경, 오탈자 수정
+<각종 코멘트들 아래와 같이 색 변경>
+초록글씨 – 교수님의 내용 관련 첨언
+파란글씨 – 수업 진행 관련 코멘트
+[Contents]
+Ⅰ. 근골격계 종양 Introduction 25NEW
+Ⅱ. Bone & Soft tissue tumor
+Ⅲ. 악성 골 종양
+골육종 Osteosarcoma
+연골육종 Chondrosarcoma 25NEW
+Ⅳ. 악성 연부조직 종양
+지방육종 Liposarcoma
+평활근육종 Leiomyosarcoma 25NEW
+Ⅴ. Other tumors
+거대세포종 Giant cell tumor of the bone
+전이성 암종 Metastatic Tumor
+Ⅵ. 환자를 대하는 태도 25NEW
+Ⅶ. 형성평가
+기출 문제
+Ⅰ. 근골격계 종양 Introduction 수업에 앞서 하신 말씀입니다. 3줄 요약했습니다.
+1. 교수님은 carcinoma bone metastasis에 (유방, 폐 등) 관심이 많으시다.
+2. 약물을 통해 전이를 막거나 이미 전이된 뼈를 강화하는 연구를 하셨다.
+3. 현재는 그러한 역할을 하는 백신을 연구하고 계신다. 면역계가 스스로 Ab를 만들어내게 하자는 발상이다.
+0. 수업 전 Case 25NEW
+CASE 00a – 표피낭종 (Epidermoid cyst)
+∙ 옆에도 Epidermoid cyst 수술 흉터가 있다.
+CASE 00b – 78/M 농양 (Abscess)
+∙ 배 안의 커다란 mass
+∙ MRI: Fluid다. true mass가 아니다.
+↳ Fluid 중에 이렇게 크게 있을 수 있는 것?
+↳ Abscess 뿐이다.
+∙ 우유처럼 생긴 농이 나온다.
+↳ 이런 농 보기 쉽지 않다. (보통 blood와 함께 나오기 때문)
+∙ 이런 농은 culture해도 균이 잘 안 나온다.
+↳ 이미 infection 반응 끝난 상황이다.
+↳ Culture하려면 주변의 살아있는 세포들을 보내는 게 더 낫다.
+CASE 00c – 거대한 mass
+∙ 이런 거대한 mass말고 작은 mass도 있다. 이에 대해 알아볼 것이다.
+종양의 분류 25NEW
+1) Benign VS Malignant
+Features
+Benign
+Malignant
+Structures
+Resemblance to normal cells (well differentiated)
+Abnormal; less similarity to normal cells (anaplastic)
+Growth rate
+Slow
+Rapid
+Mitoses
+Few
+Relatively common
+Growth
+Usually expansive
+Invasive
+Growth duration
+May stop growing
+Rarely stop growing
+Encapsulatoin
+Usually
+Rarely
+Metastasis
+None
+Frequent
+Effect on host
+Slight harm, due to location or complication
+(거의 mass effect)
+Significant harm, due to invasion & metastasis
+모든 항목 비교&설명해주셨습니다.
+2) Sarcoma VS Carcinoma
+Sarcoma
+Starts from connective tissues
+→ 중배엽 유래
+Starts from epithelial tissues
+→ 외배엽 유래
+Carcinoma
+Rare (1 %)
+Common (99 %)
+Often spreads via blood system
+Often spreads via lymph system
+Common in young patients
+Common in older patients
+3) Soft tissue and Bone sarcoma
+기원 세포와 sarcoma 모두 읽으셨습니다.
+어떤 종류가 있는지 이름이라도 보자는 의미라고 하셨습니다.
+4) Musculoskeletal tumors
+앞으로 하나하나 설명해 주신다고 하셨습니다.
+중요한 건 아니라고 하셨습니다.
+2. Bone & Soft tissue tumors Overview 23Pま(특히 기출 선지 꼭 확인)
+∙ 환자의 나이, 위치가 진단에 매우 중요 18~22ま25Pま
+↳ 나이와 위치가 sarcoma의 진단에 중요한 단서가 됩니다. 반드시 기억해 두세요!
+↳ 진짜 중요합니다!!!
+위치에는 두 가지 종류가 있음
+① 어떤 뼈에 존재 (femur, humerus, tibia..)
+② 뼈 안에서의 위치 (diaphysis, epiphysis, metaphysis..)
+→ ‘그 나이에 그 위치에 발병하면 ~다‘라고 진단을 내릴 수 있을 정도.
+ex) 10대, metaphysis서 시작해 다른 부분 invasion
+-> osteosarcoma!
+∙ Bone and soft tissue tumors are rare (1% 미만)
+∙ The cause (etiology) of tumors
+- basically unknown
+- Genetic cause ; related diseases,
+- secondary malignance d/t RTx
+- Trauma ??
+∙ Bone and soft tissue tumors
+- Recurrence / Metastasis (malignant tumor의 가장 중요한 특징)
+:① Benign: 재발, 전이하지 않는다. (재발하는 양성종양도 있지만 본질적으로는 X)
+② Malignant: 재발, 전이한다.
+↳ Recurrence는 원래 자리에서 recur, Metastasis는 원래 자리 말고 다른 compart에 생기는 것
+∙ Sarcoma ; Malignant tumors, bone and soft tissue (중배엽 기원의 악성종양)
+∙ often require treatment with Surgery c/s CTx, RTx
+↳ 치료는 근간은 수술이나, RT와 화학 요법을 병행하기도 한다.
+↳ CT,RT는 필요할 수도 아닐 수도 있음
+3. Physical Exam (P/E)
+Mass가 있을 때 살펴 봐야하는 것들
+1) Lesion
+∙ Size : Bean(매우 작은), Thumb tip(조금 더 큰), Egg, Fist(여성), Orange
+↳ Orange 보다 크면 Huge라고 표현
+∙ Shape : Round, Irregular
+∙ Quality : Fluctuation, Soft, Rubber(단단), Hard(딱딱)
+↳ 눌러봤을 때 어떤지
+∙ Tenderness : Tender, Non tender
+↳ 눌러봤을 때 환자가 아파하는지
+∙ Depth : Superficial, Deep
+↳ Extrimity에서 muscle fascia보다 위에 있으면 superficial, 더 깊이 있으면 deep이라고 한다.
+∙ Mobility : Movable, Fixed
+↳ 이동성이 있는지
+∙ Skin color change, skin retraction
+↳ ex. breast cancer – orange peel appearance
+∙ Skin temperature, Surrounding swelling
+∙ Trans-illumination
+↳ 결절종의 경우 손목, 발목 주변 같은 복잡한 tendon 구조를 가진 곳에서 잘 나타난다.
+↳ 안에 젤리 같은 것이 차있고, 껍질이 얇아서 trans-illumination한 모습을 보인다.
+2) Benign feature
+∙ Soft, small, superficial (부드럽고 작고 얕은 병변)
+3) Malignant feature
+∙ Large, deep, firm (크고 깊고 단단한 병변)
+4) Expection 21Pま
+∙ Dermatofibrosarcoma protuberans
+∙ Epithelioid sarcoma
+∙ Angiosarcoma
+∙ 셋 모두 매우 작지만 매우 악성이다. 종양은 워낙 다양하므로 위 특성을 맹신하지 말아야 함.
+4. History
+1) ★ Features of Malignancy 21Pま
+∙ Night pain (밤에 아픔) / Pain unrelated to activity (움직이는 것과 관계없음)
+∙ Insidious onset (서서히 발병)
+∙ Sudden enlargement in size (갑자기 커지기도)
+↳ D/D; infection
+∙ Newly noted mass (없던 것이 새로 생기기도)
+∙ History of malignancy (다른 곳에 암이 있었던 병력)
+↳ 유전자 질환 중 sarcoma 몇 가지 동반하는 경우가 있음
+∙ Prior radiation treatment (RTx. 한 적이 있는 경우)
+↳ 방사선 검사를 자주하는 정형, 신경외과 같은 의사의 경우, 잦은 방사선 노출로 인한 squamous cell cancer, sarcoma, 백내장같은 병의 가능성이 높다.
+∙ Other disease
+↳ 전암성 병변; neurofibromatosis, hemangioma
+∙ Constitutional symptoms
+↳ unexplained weight loss, fever
+5. Further Examination
+1) Signs of malignancy 아래와 같은 경우 malignancy일수도 있다는 점을 고려하고 검사 진행
+∙ Large
+∙ Deep
+∙ Firm consistency
+∙ Fixation to surrounding structures
+∙ Focally tender
+∙ Regional lymph adenopathy
+2) Diagnostic and Staging Tests 18~22ま 25Pま 순서 중요
+(1) P/Ex.
+↳ 신체 진찰과 문진 잘 해야 함 23Pま
+(2) Plain X-ray 23Pま25Pま
+↳ 반드시 찍어야 함 (골종양, 연부조직종양 모두) 정상이든 shadow든 중요한 정보가 됨 18~22ま
+↳ Soft tissue tumor라도 X-ray 상에서 독특한 음영을 보여주는 경우가 있음
+ex) Hemangioma : 안쪽에 작은 calcification 보임
+↳ Soft tissue도 X-ray 소견으로 여러 정보를 얻을 수 있으며, 정상인 경우 일부 질환들을 배제할 수 있다.
+(3) WBBS (Whole body bone scan) (3), (4), (5) 3가지는 순서를 바꿔서 해도 상관없음
+↳ 주사를 통해 radioactive한 약물을 주입해 전신의 bone에 uptake를 본다. 3시간 정도 후에 uptake된다. 새 뼈가 생기거나 혈류가 많아지는 만성골수염, bone tumor등에서 bone uptake가 증가한다.
+↳ 민감도↑, 특이도↓ 22ま 21Pま→ 정상과 비정상의 구분 능력은 뛰어나나, 그것이 무엇인지는 모름
+① 몸 다른 부위에도 이상이 있는지 확인 (skull부터 foot bone까지 한꺼번에 볼 수 있음)
+② 해당 부위의 bone turnover 증가/정상/감소 확인 (뼈가 사라지거나 만들어지는 과정)
+↳ WBBS에서 이상부위를 발견하면 X-ray, CT, MRI를 다시 찍어볼 수 있음
+(4) CT c enhance (부위별, lesion scan) (3), (4), (5) 3가지는 순서를 바꿔서 해도 상관없음
+- bone과 같은 밀도가 높은 조직 검사에 유용, 전신을 볼 수 있다.
+(5) MRI c enhance (부위별, lesion scan) (3), (4), (5) 3가지는 순서 바꿔서 해도 상관없음
+- CT에 비해서 soft tissue 검사에 유용
+CT와 MRI에서 사용하는 조영제는 서로 다르지만 동시에 사용하면 서로 영향을 미치기 때문에 다른 조영제가 wash out 될 때까지 기다려야함.
+굳이 같이 시행해야 한다면 순서나 시간을 환자에게 잘 알려주고 MRI먼저 찍는게 좋다.
+(6) PET & PET-CT (또는 PET-MR)
+- 악성인 경우에만 보험급여를 하기 때문에 biopsy로 악성 확진 후 PET 검사를 하곤 함
+PET는 soft tissue 중 glucose를 많이 쓰는 조직을 볼 수 있다.
+(7) Biopsy : 필요한 경우, 가장 마지막에 시행 18~22ま 25Pま
+↳ 가장 나중에 하는 이유?
+↳ 조직검사를 먼저 하게 되면 조직검사 과정에서 만들어지는 상처가 생김.
+↳ 이후 이미지 검사 해석에 교란이 옴
+↳ 모든 영상 검사 끝나고 biopsy해야 한다.
+↳ bx. 중에서도 incisional bx. 가 gold standard 22Pま23Pま(반복 언급)
+6. Determinate masses
+∙ 매우 특징적이기 때문에 영상 검사만으로도 또는 만져보기만 해도 충분히 알 수 있는 경우
+↳ 곧, Bx. 필요 없음
+∙ Lipomas (지방종)
+∙ Ganglions (결절종)
+∙ Heterotopic ossification (이소성골화증)
+∙ Hemangiomas (혈관종)
+∙ Diabetic myonecorsis
+∙ Pigmented villonodular synovitis (PVNS)
+7. Indeterminate masses
+∙ 대부분의 mass는 거의 비슷한 정도의 low, high signal 보임. 대부분의 mass가 T1 low, T2 high
+∙ 구분하기 어렵다. 조직검사해야 확진할 수 있음.
+∙ Masses that one can not identify
+→ Commonly...
+↳ low on T1 (검은색)
+↳ high on T2 (흰색)
+* inderminate masses usually require a biopsy to determine their nature
+8. Decision Making
+∙ 영상 검사까지 한 후 아래 넷 중 하나를 해야한다.
+∙ Observation
+∙ Needle biopsy
+∙ Incisional biopsy
+∙ Excisional biopsy
+↳ 왼쪽을 기대하고 biopsy하지만 실제 mass는 오른쪽 사진과 같다 (균일하지 않다)
+↳ 그러므로 얻은 표본이 전체 mass를 대표하는지 확신하기 어렵다.
+↳ 그러나 환자 입장에서는, 시간도 오래 걸리고(뼈생검 2주, 연부조직 생검 7~10일) 심리적 부담도 크다. 생검 결과 모호하면 재생검하는 게 원칙, 그러나 재생검까지 하면 환자가 더 힘들다.
+↳ 한 번 떼어낼 때 최대한 mass를 잘 대표할 수 있는 부위를 떼어내야 함.
+9. Biopsy 21Pま23Pま
+생검 후 결과 도출까지 소요시간 긴 편이며, 단계가 굉장히 중요, 애매하면 재평가 필수!
+1) Closed biopsy (Needle)
+∙ Fine needle Bx.
+↳ Almost no role is STS(Soft Tissue Sarcoma)
+↳ 23 gauge와 같은 매우 얇은 주사침으로 하는 biopsy.
+↳ Cell만 볼 수 있다. Tissue의 structure를 알 수는 없음. =결과가 왜곡되기 쉬움
+↳ Thyroid cancer같이 superficial하고 특징적인 질환은 FNA로 확진 가능
+↳ Breast cancer도 아주 제한적이지만 쓸 “수” 있음.
+∙ Core needle Bx.
+↳ Out- or in-patient 외래 or 입원 환자
+↳ local or regional/general Anes. 국소 or 부위/전신 마취
+↳ 14G needle or truecut 14G 바늘 or Truecut (아래 설명)
+↳ Fine needle Bx.보다 유용 최근에는 대부분 core needle Bx를 함
+[Trucut biopsy]
+∙ Core에 있는 틈으로 mass가 들어간다.
+∙ Sheath를 닫으면 들어간 mass가 갇히게 된다.
+∙ 병변이 supf. 해야하고 접근 용이해야함.
+∙ 외래 base로 마취없이도 가능
+∙ Thyroid, breast 경우에 많이 사용
+2) Open incisional Bx.
+∙ Gold standard 21,23Pま
+↳ Musculoskeletal tumor에 있어서는 open incisional Bx.가 Gold standard
+∙ Orient incision properly
+∙ Avoid complications
+∙ Review with radiologist and pathologist prior to biopsy
+3) Technique (이 경우는 잘못된 경우라고 합니다.) 23pf) 중요 x
+25) biopsy는 이렇게 해야한다는 얘기다~ 하며 넘어가셨습니다.
+→ longitudinal incision
+→ meticulous hemostasis
+→ do not dissect flaps
+→ small but adequate sample
+→ frozen section analysis
+→ culture when not sure
+→ 24 to 48 hours of antibiotics
+∙ biopsy를 잘 해내는지에 따라 병소 부위를 살릴 수도, 절단할 수도 있음
+4) Steps of Musculoskeletal tumors Biopsy 25NEW
+∙ biopsy는 믿을 만한 pathologists, radiologists가 있을 때만 해야 한다.
+10. Principles of Treatment: 진단부터 치료까지 어떻게 하는가
+23pf) introduction이므로 질환은 중요 x
+(1) Benign & self healing (Spontaneously stop growing)
+→ Observation만 하기도 함
+ex) Neurofibroma, Subcutaneous hemangioma
+(2) Benign-active (Slow glowing)
+→ Surgery
+ex) Deep lipoma, Myxomas
+(3) Benign-aggressive (Grow more rapidly and infiltrate locally)
+→ Surgery ± Radiation therapy
+ex) Aggressive fibromatosis, Atypical lipoma(liposarcoma grade1)
+(4) Develops metastases meta까지 하는 종양은 chemo까지 필요
+→ Surgery ± adjuvant therapy (RTx., CTx.) (c.f. CTx.: chemotherapy, RTx.: radiation therapy)
+↳ 즉, 여러 치료들을 병행할 수 있다. 근골격계 종양은 수술이 기본이지만 RTx., CTx.역할도 상당함
+ex) Myxoid liposarcomas, Most malignant fibrous histiocytomas, Synovial sarcomas
+11. 외과적 절제연 (Surgical margin)
+1) Satellite lesion vs Skip lesion
+[Satellite lesion vs Skip lesion]
+∙ 반응층: 종양 주위에 점점이들 (=종양 세포들이 흩어진 것)
+↳ 노란색 원 안처럼 멀리 떨어진 경우가 있을 수도 있다.
+∙ 종양 : (pseudo) capsule로 싸여있음
+∙ Satellite lesion : 종양 덩이 주변에 보이는 점들
+∙ Reactive zone : 종양 덩이 주변 종양세포로,
+seeding 가능 (원 종양에서 상당히 먼 곳까지 떨어져 있을 수 있음)
+1. Intralesional excision: 종양의 내부로 incision이 들어간 경우. 수술하다가 종양이 터진 경우
+병변을 제거하는데, 종양 일부가 남는 경우.
+2. Marginal excision: pseudo-capsule은 제거하였지만, 충분한 외과적 절제연을 갖지 못한 것 (노란 원)
+종양과 반응층까지 제거하기 위한 시도이나, 따로 떨어진 seed들은 제거가 되지 않기도
+3. Wide marginal excision 18,19,20,21Pま원칙
+: 충분한 margin을 갖게 절제한 경우
+satellite lesion은 종양주변에 연속적으로만 존재하지 않고 동떨어져 존재하는 경우도 많다. 안전역 (=반응층, reaction zone)을 충분히 포함해서 절제하는 것이 필요함
+2) Surgical Margins by Ennecking 22ま
+악성 골 및 연부 조직 종양에서 일차적인 수술의 목적은 Tumor Free or Negative Surgical Margin 을 얻는 것
+4 surgical margins by Ennecking
+Intralesional margin (병소내 절제연)
+= debulking, 안에서 curettage만 시행
+- 종양의 내부로 incision이 들어간 경우.
+Marginal margin (변연부 절제연)
+- pseudoCapsule까지 절제, recur 상당히 흔함
+충분한 절제연 갖지 못함
+Wide margins (광범위 절제연)
+- reactive zone 포함한 절제 : Gold standard
+충분한 절제연 가짐
+위 세 개는 앞 페이지에서의 분류와 같음, 아래의 margin이 추가됨
+Radical margins (근치적 절제연)
+- 해당 compartment를 거의 다 절제
+- 거의 amputation에 준한다.
+- e.g., 사지의 경우라면 amputation,
+- e.g., femur가 병소라면 femur 제거
+ex) quadriceps가 병소인 경우 insertion~origin 모두 제거
+12. 진단 알고리즘 (JOA Clinical Practice Guideline, 2020) 25NEW
+1) Suspected bone tumor
+전체적으로 읽어주셨습니다.
+2) Suspected soft tissue tumor
+전체적으로 읽어주셨습니다.
+아래 내용은 강의안에는 있지만 언급 없이 넘어가셨습니다.
+-asymptomatic, benign, with functional impairment after op.한 경우 observation한다.
+-asymptomatic, benign, in easily accessible site에 있는 경우 observation이나 resection한다.
+-plexiform neurofibroma, extensive IM hemangioma인 경우 resection may cause sever functional disability 할 수 있다.
+Ⅱ. Bone & Soft tissue tumor 25pf) 질병 이름을 알아두길 바란다고 하셨습니다.
+Benign Bone & Soft Ts. Tumors
+Malignant Bone & Soft Ts. Tumors
+Lipoma 지방종 m/c
+Hemangioma 혈관종
+교수님께서 악성화 종양이 두가지가 있다고 하시고선 angiosarcoma만 언급하셨습니다.
+Schwannoma 신경초종
+Neurofibroma 신경섬유종
+Ganglionic cyst 결절종
+Enchondroma 내연골종
+↳ 손, 발처럼 작은뼈에 많이
+↳ 연골 세포를 포함하나 양성
+Osteoid Osteoma 유골골종
+Osteochondroma 골연골종
+Fibrous Dysplasia 섬유성 이형성증
+Simple Bone Cyst (SBC) 고립성 골낭종
+23PまLiposarcoma 지방육종 (⇔ Lipoma)
+Angiosarcoma 혈관육종 (⇔ Hemangioma)
+MPNST 악성 말초 신경초종 (⇔ Neurofibroma)
+23,25PまOsteosarcoma 골육종 (⇔ Osteoid Osteoma)
+Chondrosarcoma 연골육종 (⇔ Enchondroma)
+Multiple Myeloma 다발성 골수종
+↳ 내과적 질환이나, OS에서 초진 자주하는 편
+Malignant Fibrous Histiocytoma (MFH) 악성 섬유성 조직구증
+↳ Immature한 cell들이 자기와 비슷한, 분화 안된 비슷한 cell들로만 증식 : 계통 없음.
+↳ H&E stain으로 개념 정립 과거에 뭔지 모르면 MFH로 진단하는 쓰레기통같은 진단명이었음
+↳ 현재 유전자지도를 통해 개념이 세분화되고 있음
+↳ 즉, 잘 안 쓰는 진단명
+Other Tumors
+23PまGiant cell tumors of the bone (GCT) 거대세포종
+↳ GCT of Soft tissue와 GCT of Bone 두가지 종류 있음. 연부조직에서는 양성
+23PまMetastatic tumor 전이성 종양
+↳ 남 : prostatic cancer, 여 : breast cancer, 전체 : lung cancer가 흔함. 현재 점점 증가 추세.
+25) 아래 내용은 23년에 매우 강조되었습니다.
+올해는 크게 언급 없으셨지만, 일단 남겨두었습니다.
+23Pま 4가지 잘 알기: liposarcoma, GCT, osteosarcoma, metastatic tumor
+★ [Classification] 21Pま 이 정도는 외워두자!
+∙ 신경초종, 신경섬유종 둘 다 신경기원 종양. 신경초종은 떼어내도 impairment 없음.
+∙ 반면 신경섬유종은 신경 자체를 절제하므로 수술 후 기능적 손상이 남음.
+언급 없이 넘어가셨습니다.
+아래 내용은 23년에도 언급 없으셨고 강의안에도 없는 내용입니다.
+일단 남겨두었습니다.
+Differential Diagnosis of Soft Tissue Masses ★ 20Pま
+Neoplasm
+Tumor like (tumor 아니지만 mass처럼 진단)
+(1) Benign
+- Lipoma (m/c)
+- Hemangioma (m/c)
+- Ganglionic cyst (손, 발목에 결절종)
+(2) Sarcoma (mesoderm origin)
+- MFH
+- Liposarcoma
+- Leiomyosarcoma
+- Rhabdomyosarcoma
+- Synovial sarcoma
+- MPNST
+(3) Metastatic cancer
+c.f. Carcinoma: ectoderm origin
+- Hematoma
+- Muscle rupture
+- Injection granuloma
+- Myositis ossificans(MO, HO)
+- Tumoral calcinosis
+Inflammatory (mass 느껴짐)
+- Myositis
+Infectious (mass 느껴짐)
+- Abscess
+진단명 정도는 숙지하고 있자!
+Ⅲ. 악성 골 종양
+1. Osteosarcoma 22ま23ま 18~22Pま 23,25王Pま
+25P: 제가 매우 좋아하는 병이에요! 제가 매우 좋아하니까 여러분도 많이 알아두시면 좋겠죠?
+과거P: 시험에 냈다
+1) Overview
+★ Aggressive malignant neoplasm arising from primitive transformed cells of mesenchymal origin that exhibit osteoblastic differentiation and produce malignant osteoid
+공격적인 악성 신생물이고. 원시 형질세포 기원으로 osteoblast로 분화가 제한되고 악성 osteoid를 만드는 종양이다.
+↳ Malignant osteoid를 만드는 모든 sarcoma를 osteosarcoma라고 부르기로 했다.
+22ま23ま23Pま(조직 사진, 왼쪽 사진과 유사한)
+∙ Malignant cell이 있으면서 이런 세포들(osteoid)이 있으면 osteosarcoma
+2) Incidence
+8th most common form of childhood cancer
+2.4% of all malignancies in pediatric patients
+20% of all primary bone cancers
+↳ (악성종양 중 m/c) 1년에 우리나라에서 200-300 case 정도
+3) Causes
+The causes of osteosarcoma are not known
+Radiotherapy for unrelated conditions may be a rare cause.
+4) Symptoms
+Pain that may be worse at night
+If the tumor is large, it can appear as a swelling
+The affected bone is not as strong as normal bones and may fracture with minor trauma (pathological fracture)
+↳ pathologic fx. 있으면 예후 나쁨
+↳ 이유 : pathologic fx.가 되면서 tumor cell이 blood를 돌아다님 -> lung meta 자주 됨
+25Pま 25P: 잘 외워두세요.
+아래 내용은 올해 강의안에 없었습니다.
+(4) 진단 : 잘 알려져 있어 진단 어렵지 않음
+(5) 치료 : 기본적으로 수술과 항암 화학요법(CTx.) (CTx. → 수술 → post. OP CTx.) 18,19,20ま
+22,23는 언급x
+Chemotherapy 잘 하지 않으면 사망
+5YSR(70~50%)에도 영향을 끼침 (농도 얼마나 잘 조절하는지)
+5) Case
+CASE 01 – 7/F 골육종 (Osteosarcoma) 23Pま
+22ま
+∙ C/C : Limping gait
+↳ Lt. Prox. Femur에 intramuscular mass (통증 호소 내원)
+∙ plain X-ray : 큰 특이사항 없음
+∙ MRI : Marrow edema
+↳ intramedullary mass (Lt. prox. femur)
+∙ Open bone Bx. : Conventional OSA
+↳ OSA = osteosarcoma
+↳ Conventional은 high-grade라는 뜻
+∙ Tx. : Neoadjuvant CTx. (2 cycle)
+→ 수술
+→ 수술 후 CTx.
+치료 순서 중요 王ま
+Imm. POD : nailing, double plating
+왼쪽만 보면 구획이 불분명해 정상처럼 보임 -> Malignant일 가능성 높음 (병변 경계가 확실할수록 benign )
+< Neoadjuvant CTx. 후 사진=수술 전 chemo >
+∙ Chemotherapy 후 마치 악화된 것처럼 calcification이 확실히 관찰됨
+↳ 하지만 malignant cell이 죽어서 보이는 것으로 오히려 좋은 소견이다. =chemo에 반응하고 있다는 sign
+↳ (위 → 아래) 종양이 매우 빨리 자라서 bone을 뚫고 나가버림
+< Wide marginal Excision and Recon. using Allograft >
+∙ 아이의 femur
+↳ 어른의 humerus 이용해 수술
+CASE 02 – 31/F 골육종 (Osteosarcoma) 7-8세가 많고, 31세는 골육종이 나타나기에는 나이 많은 편
+∙ C/C : knee pain
+∙ X-ray : Lt. distal femur lateral condyle 쪽 이상
+∙ MRI finding : post. distal femur에 cortical breakage 동반한 intra-medullary mass가 soft tissue로 infiltration (악성일 가능성 높음)
+∙ 첫 번째 사진 : PET-CT
+↳ uptake가 굉장히 높아 보임
+∙ 두 번째 사진 : Whole body bone scan
+Bx. : osteoid sarcoma 진단
+∙ Tx. : wide excision & reconstruction
+22Pま
+< 22 comment > 22Pま
+나이가 많을수록 수술의 성과가 좋지 않다.
+why? : Osteosarcoma는 수술보다 chemotherapy가 중요하다!
+사춘기 이상의 나이에서의 1년과 7살 아이에서의 수명 1년은 사회적으로 큰 차이가 있다. 어린아이일 때의 수명 1년의 의미는 없다고 보고 본인이 아닌 부모만의 동의만을 구해 full dose로 아주 tight하게 치료한다. (몸이 좋지 않아도 , 죽더라도 강한치료) ,
+사춘기 이상의 나이에서는 발열, 통증 등 본인의 의지를 고려하여 그때그때 dose를 조절한다.
+따라서 나이가 많을수록 조절된 약한 치료를 한다고 볼 수 있어 치료성적이 상대적으로 좋지 않다. 어린 나이일 때는 큰 위험을 무릅쓰고 강력하게 치료하여 치료성적은 상대적으로 좋은 편이다.
+CASE 03 – 78/M 골육종 (Osteosarcoma)
+∙ Medullary cavity에 있던 mass가 cortex를 뚫고 soft tissue invasion → 매우 안 좋음
+∙ wide excision 했음에도 lung에도 전이된 mass 확인
+∙ 제거, reconstruction 했지만 결국 meta로 돌아가심
+나이가 많은 경우, secondary form인 경우가 많음 -> 살리기 힘들다
+- 술, 담배 요인과 관련 없음 (환자의 경우 스님이었음)
+- CT finding : lung meta 확인
+CASE 04 – 17/M 골육종 (Osteosarcoma)
+∙ C/C : ankle pain
+∙ Ankle 주변에 osteoblastic change
+↳ Case 01-03까지의 osteolytic change와 다르다.
+∙ Marrow에 있던 tumor가 뚫고 나가서 periosteum을 들뜨게 만들고 있다.
+∙ MRI finding : cortical breakage, 렌즈모양 (intramedullary mass가 cortex를 뚫고 periostium으로 나감)
+∙ wide excision & reconstruction
+∙ Excision, osteochondral(혹은 osteoarticular) allograft 해서 double plating
+↳ articular surface 까지 그대로 가져다 쓰는 것
+∙ 순서대로 수술 직후, 수술 3개월 후, 9개월 후
+∙ 9개월 후 쯤 되면 fusion
+∙ POD 2yr 6mos
+chemotherapy가 중요하다. 5년 더 살면 좋은것이라고 언급하심
+청소년기, 60~70대에 발생 peak
+hip, knee는 tumor process가 많이 발달, ankle은 그렇지 않음\
+CASE 05 – 21/M 골육종(Osteosarcoma) 23Pま25Pま 25P: “기억에 남는 환자 중 하나인데“
+- C/C : back pain
+- X-ray, MRI : S1에 osteosarcoma, 병변이 sacrum 안쪽까지 침범
+- Conventional osteosarcoma 진단
+- Tx. : Total sacrectomy (상·하체 dissociation됨)
+; ilium 포함한 sacrum 부위 제거 (scitic n. 잘림)
+; femur allograft해 가로대 만듦
+(척추 무너지지 않도록)
+; L3~5 스크류 박아 ilium에 고정
+(by spine surgeon)
+(오른쪽사진) 상-하체를 연결하는 sacrum 자체를 제거하고 reconstruction
+* 수술 여부는 환자의 선택!!
+수술하지 않고 놔둘지, 보행장애, 대소변 장애의 리스크를 감수하고 수술을 진행할지
+-> 환자는 현재 2년 6개월째 생존하였고, 대소변(S2~4)은 가리지 못하나 이제 걸을 수 있다.
+sciatic n.는 잘렸으나, femoral n.를 대신 이용해 아주 힘들지만 걷기에 적응함
+2. 연골육종 (Chondrosarcoma) 1) ~ 5) 25는 언급 없이 넘어가셨습니다.
+1) Overview
+★ Cancer composed of cells derived from transformed cells that produce cartilage
+(연골을 형성하는 악성 종양으로, 골육종 다음으로 흔한 악성 골종양.)
+More common among older people than among children, and more often affects the axial skeleton than the appendicular skeleton
+(대개 50대 이상에서 호발하며, 골반골에 가장 흔하고, 대퇴골, 상완골, 늑골 등에서 발생)
+원발성 악성 골종양의 20% 정도 차지
+(pelvis내에 생기게 되면 detect늦어지게 되고, 체온이 높아 (섭씨 3도) malignancy potency가 높아짐)
+2) Classification and Grading
+3) 증상
+4) 검사
+종양에 대한 이학적 검사, 병력 청취, X-ray, CT, MRI, WBBS.
+X-ray 상 주변의 감소된 음영과 함께 병변 내 불규칙하게 분포하는 석회 침착을 관찰.
+5) Treatment
+Treatment depends on the location of the disease and the aggressiveness of the tumors.
+Surgery is the main form of treatment for chondrosarcoma (광범위 절제술이 최선의 치료)
+Chemotherapy or traditional radiotherapy are not very effective for most chondrosarcomas
+Complete surgical ablation is the most effective treatment, but sometimes this is difficult(방사선 요법이나 항암 화학 요법은 큰 의미 없다.)
+osteosarcoma와 이름은 비슷하지만 치료는 아예 다름. 연골육종 특성 상 꾸준히 느리게 자라므로, alkylating agents 등의 CTx. 약물들은 반감기가 짧아 의미가 없음. 따라서 op.가 중요하다 (그러나 어려움)
+6) Case
+CASE 06 – 28/M 연골육종 (Chondrosarcoma)
+Plain X-ray : Chondrosarcoma가 여러 곳에서 발병
+MHE (Multiple hereditary Exostoses) 환자
+↳ osteochondroma가 몸 여러군데 나타나는 병
+↳ AD(상염색체 우성)
+tissue자체가 밖으로 뻗쳐 나와 재발이 잦음: osteosarcoma와 다른점
+Rt. osteochondroma
+Lt. chondrosarcoma
+↳ osteochondroma가 chondrosarcoma로 transformation한다.
+↳ 뭔가 뻗쳐 나가듯이 보임
+∙ 재발해서 수술
+23) 환자가 waddling gait를 고치기를 희망해서 수술
+CASE 07 – 28/F 연골육종 (Chondrosarcoma) 25NEW
+∙ Chondrosarcoma의 특별한 다른 form
+↳ Osteochondroma가 오래 있으면 chondrosarcoma로 진행할 수 있음
+∙ 어렸을 때부터 mass가 있었으나 최근 갑자기 mass가 커져서 내원
+∙ WBBS에서 uptake 크게 증가 X
+∙ 하얀색이 전부 chondroid tissue
+∙ Osteochondroma를 덮고 있는 chondroid cap이 2cm 이상일 때, 악성으로 진단한다.
+∙ Op. 계획: 충분히 제거 후 allograft로 re-construction
+다음 페이지로 이어집니다.
+CASE 07 – 28/F 연골육종 (Chondrosarcoma) 앞 페이지와 이어지는 내용
+∙ 다른 사람 뼈로 Intercalary reconstruction (분절 간 재건술)
+↳ 이 경우 nail 또는 plate를 이중으로 사용해서 고정해야 한다.
+∙ 4 mo: Distal은 붙었는데 proximal은 안 붙었다.
+↳ 시간이 오래 걸린다.
+∙ 3년째, Fusion이 다 되었다.
+↳ 환자는 plate 빼 달라고 했으나 말도 안 된다. 바로 부러질거다. 이대로 살아야 한다.
+Ⅳ. 악성 연부조직 종양
+1. 지방육종(Liposarcoma) 23P王ま 25는 1) ~ 5) 설명 안 하셨습니다.
+1) Overview
+Malignant soft tissue tumor that arises in fat cells in deep soft tissue 굉장히 많음
+typically large bulky tumors which tend to have multiple smaller satellites extending beyond the main confines of the tumor
+2) Symptoms
+Deep seated mass
+3) Diagnosis
+Subtypes ★
+- Well-differentiated liposarcoma : 우리나라 기준, lipoma로 보는 경우도 O (metaX, recurX), artificial liposarcoma라고 따로 부르기도 함
+- Dedifferentiated liposarcoma 재발 많고 그쪽 limb을 잃기 쉬움
+- Myxoid/round cell liposarcoma
+- Pleomorphic liposarcoma : 크기도 크며 성격이 나쁨, 5YSR가 낮은 편
+4) Incidence and Prevalence
+Middle-aged and older adults (age 40 and above)
+The second most common of all soft-tissue sarcomas following malignant fibrous histiocytomas (MFH)
+5) Prognosis
+Varies depending on the site of origin, the type of cancer cell, the tumor size, the depth, and proximity to lymph nodes
+Well-differentiated liposarcomas treated with surgery and radiation have a low recurrence rate (about 10%) and rarely metastasize
+Five-year survival rates vary from 100% to 39% based on histological subtype
+well-differentiated liposarcoma가 잘 안 죽어 (5YSR 100%에 해당) 차이가 많은 것처럼 보임
+6) Case
+CASE 08 (OP Planing) – 36/M 지방육종 (Liposarcoma)
+C/C : Rt. upper thigh palpable mass detected a 1 yr. mass로 인해 오른쪽 다리가 두꺼워 보임
+X-ray finding : mass가 radiolucent하게 보임
+MRI T1 finding: subcu. fat과 signal과 비슷, huge mass
+* 표현 [> 6 cm or 3 cm] : huge
+* 표현 [deeper than m. fascia] : deep
+MRI fat suppression (FS) finding: Suppression 됨
+PET-CT : uptake가 크게 증가하진 않아 malignancy 가능성은 떨어짐
+- lipoma로 보이는데 훨씬 크고 septum(격막) 많음 -> liposarcoma
+치료법의 결정 : palliative(완화요법) or curative (수술) → 수술할 경우, 어느 부분이 위험한지 등을 고려하여 수술방향을 잡으며 조직검사를 시행한 부위를 포함하여 wide marginal excision 시행.
+* palliative : mass만 excision
+* curative : wide margin excision
+MRI finding (Op. planning) : 병변이 adductor canal (dangerous zone)을 involve하면서 nn.을 sacrify 해야 할 수도 (inguinal canal로 femoral a., v., n.이 지나가므로 이를 피해서 수술하도록 계획) -> wide marinal excision 하면 nonfunction limb이 되거나 amputation 해야할 수 있다.
+if, 무릎 뒤편에 종양이라면 sciatic n.를 피해 수술한다.
+▶ Where is the Dangerous Structure?
+왼쪽 그림의 초록색이 dangerous zone (adductor canal과 가깝다)
+CASE 08 (OP Planing) – 36/M 지방육종 (Liposarcoma) 앞 페이지와 이어지는 내용
+통째로 제거해야 한다. (Wide margin excision 시행)
+CASE 09 – 36/M 점액성 지방육종 (Liposarcoma, Myxoid)
+- MRI finding : 앞선 케이스의 liposarcoma보다 더 단단해 보이며, 음영이 다름
+- Wide marginal excision : Liposarcoma myxoid pattern에서 반드시 bx. Tract 포함해 tumor (T표시)를 제거해야 함
+(Wide marginal이라서 바닥부위에 종양 보이지 않음)
+수술 시에 tumor 부분이 보여서는 안됨. 정상 조직 부위까지 도려내야 함 -> 재발이 없게
+재발이 잦고, metastasis가 많으며 사망 위험 큼.
+CASE 10 – 41/F 점액성 지방육종 (Liposarcoma, Myxoid)
+- C/C : upper thigh (오금 윗 부분)에 mass
+- Wide margin excision : bx. Tract 자체를 포함해서 제거해줘야 함
+- 주의 : common peroneal n., post. tibial n. 지나가므로 주의해서 절제
+(왼쪽 사진) sciatic n.의 분지가 관찰됨. (post. tibial n. / common peroneal n.)
+- Op. planning 할 때 이러한 구조물이 위험할 것이라 생각하고 들어가야 한다.
+dissection 시 손상 주의해야 하므로 wide margin excision은 금지,
+이후 RT 여부 등을 생각해야 함.
+CASE 11 (캄보디아 봉사) – 점액성 지방육종 (Liposarcoma, Myxoid)
+upper thigh 에 big mass가 관찰된 환자
+- liposarcoma : myxoid type
+- 1년 후 잘 걸어다니심
+2. 평활근육종 (Leiomyosarcoma) 25NEW 25는 아래 내용 설명 안 하셨습니다.
+1) Overview, Treatments
+평활근 세포 또는 그 전구 세포에서 기원
+자궁, 봉강 및 후복막, 큰 혈관 등에 발생하지만, 사지 또는 체간에도 발생
+성인 연부조직 육종의 10 – 15%
+GIST 와 조직학적으로 유사하나, 임상적으로는 상이
+유전적 변이 ; 1p12, 2p, 13q, 10q, 16q의 결손, 17p, 8q, 5p 의 획득
+2) Treatments
+사지 및 체간의 평활근육종은 수술적 절제를 기본으로 하며, 추가적인 방사선 또는 항암치료에 대한 표준 지침은 아직 없다.
+치료 후 25 – 50% 에서 전이가 발견되며, 전이 발생 후 중간값 16개월 후에 사망.
+종양의 크기/종양의 깊이가 생존에 관련된 예후인자로 알려져 있음. 5cm 미만에서 전이 적고, 오래 생존.
+2) Case
+CASE 12 (Leiomyosarcoma) – Leiomyosarcoma (평활근육종)
+오른쪽 upper thigh에 mass
+∙ Fat component가 많다.
+↳ Fat인 줄 알았는데 평활근육종이었다.
+Ⅴ. Other tumors
+1. 거대세포종 (Giant cell tumor of the bone)
+19~23ま 22Pま23王Pま 25王Pま 25P) 굉장히 중요
+1) Definition 25) location, 치료 외에는 언급 없이 넘어가셨습니다.
+* Grow eccentrically
+* Epiphysis, also metaphysis
+* Cortical destruction
+(1) Primary bone neoplasm
+- 5~10% primary bone tumor
+- 20% benign bone tumors
+(2) first described Cooper 1818
+(3) Lebert microscopic description 1845
+(4) Generally benign (80%)
+(5) Potential for:
+- Recurrence (up to 50%)
+: 수술을 잘해도 recur를 잘한다.
+- Pulmonary metastasis
+: 꼭 폐를 확인해야 한다.
+- Malignant transformation (not common)
+: GCT는 Benign인데 Malignant 한 것도 있다. GCT of the bone 아닌데도
+(5) 호발 연령 : 20대 ~ 30대
+(6) 호발 부위 : 무릎 주변 (m/c)
+: bone tumor는 epiphysis, metaphysis 주변에 생긴다.
+-epiphysis에 생기는 tumor (시험은 X)
+1. GCT
+2. Chondroblastoma
+3. clear cell chondrosacroma
+2) Location, Age, Sex, Sx. → 진단에 중요
+무릎 주위, 손목 주위, 어깨 humerus 주위가 가장 많다. 23ま 25Pま
+실제론 “Knee 주위, elbow 주위, humerus 주위”라고 하셨습니다.
+무릎 주위에서 50% 가까이 발견되고,
+특징적으로 distal radius, proximal humerus에서도 꽤 발견
+20~30대에서 가장 흔하며, 40, 50대는 발생 수는 적지만, 악성인 경우가 많다.
+10대 미만에서는 드문 것으로 되어 있음
+3) Radiologic finding
+Purely lytic, Geographic bone destruction
+Expansile remodeling, Cortical penetration, Soft tissue extension
+대부분 Geographic pattern 의 osteolytic lesion 으로 나타나며,
+Expansile remodeling, Cortical penetration, Soft tissue extension이 특징적
+4) Treatment
+Extended curettage and Augmentation / Bone graft
+Wide resection
+- Tumors with extensive destruction
+- Impossible joint salvage
+- Expendable bones ; fibular head, distal ulna
+Intralesional curettage
+- High rate of recurrence : 30~50%
+High pressure pulsatile lavage and a high-speed burring
+Adjuvant Therapy 보조적 치료
+- Phenol
+Tumor necrosis with few adverse effects
+Poor Tissue penetration
+Limits tumor necrosis to superficial cell layers
+- PMMA(bone cement) 25) 이게 중요한 치료, 근데 여러분들한테 중요한 건 아니다
+- Hydrogen peroxide
+- Cryotherapy
+25) 강의안에 있지만 언급 없이 넘어간 슬라이드입니다.
+25 new slide
+아래 내용은 23, 25 모두 설명 안 하셨고 25 강의안에도 없습니다.
+기출된 내용이어서 일단 남겨두었습니다.
+-약물치료 22ま 22Pま그냥 출제하신 듯 23) 언급x, 조승환P 부분
+: GCT에서 osteolytic change가 심하기 때문에 osteoporosis 약물을 사용한다.
+22검) - 골흡수 억제기전 약물 : Bisphosphonate, denosumab, 선택적 에스트로젠 수용체 조절제, 여성호르몬
+- 골형성 자극 : 부갑상선 호르몬
+- 골흡수 억제 + 골형성 자극 : ROMOSOZUMAB 22ま 22Pま
+모르겠으면 romosozumab 찍으세요!
+5) Case
+CASE 13 – 62/M 거대세포종 (Giant cell tumor of the bone)
+23Pま25Pま 25P: “이거 시험 나올 거에요.”
+환자가 splint를 대고 내원하였다. (병변 기준 위, 아래 jt.를 고정하지 않은 잘못된 splint)
+C/C : 최근 갑자기 발생한 Lt. knee painful swelling (Local clinic 내원 후 Pathologic fracture impression 하에 splint apply 후 refer됨)
+Lt. knee AP & Lat. plane X-ray : Distal femur meta-epiphysis에 geographic pattern 의 osteolytic lesion 관찰 (오른쪽 그림 18,19,20,21Pま)
+osteolytic lesion 분류:
+1. geographic(boundary가 명확하게 보임, 성장하는데 오래 걸린다.)
+2. Moth eaten(두 type의 중간 정도)
+3. permeative(거의 정상처럼 보임, malignant potential이 매우 높다. 뼈를 뚫어서 거의 정상처럼 보이는 것이다.)
+Tx. : Curretage, bone cementing, plating
+굉장히 얇아져 있음
+CT
+: 약 5.9 x 4.2 x 7.9 cm 크기의 osteolytic mass가 distal femur의 meta-epiphysis에서 관찰되고 있으며, Intercondylar notch를 통해 ACL and PCL의 femoral attachment와 direct involvement 하고 있다.
+medial cortex 및 아래 관절강쪽으로 cortical breakdown이 있으며, 관절강을 침범하고 있어 intra-articular invasion도 보인다.
+calcification 관찰 가능
+MRI (T1 low, T2 high)
+: knee joint fluid가 증가되어 있고, soft tissue의 swelling도 보인다.
+Mass 내부는 hemorrhagic and cystic change가 있다.
+Joint effusion이 있으며, suprapatellar pouch와 proximal tibiofibular joint를 포함해 knee joint의 synovial thickening with enhancement가 있다.
+WBBS 21Pま23Pま25Pま 23ま굉장히 특징적
+: 기존의 WBBS의 결과지를 흑백 반전시켜서 lesion이 좀 더 잘 보이게 한다.
+: Increased uptake with central photon defect in the left distal femur
+: peripheral만 uptake 증가 (새로 생기는 bone을 밝게 비춰준다.)
+: Target sign, Hallow sign, Bull’s eye
+: GCT는 맨 안쪽에 시작하여 방사형으로 바깥쪽으로 나감
+: 안쪽은 정상처럼 보이지만 죽은 세포(공동;빈 공간), 바깥쪽은 활발한 GCT 세포로 구성
+Rule out giant cell tumor, distal femur, knee, left에 대하여,
+Curettage, High speed burr를 이용한 extended curettage를 시행하고, 그 이후에 host bone이 부족해져서 cementation, plate augmentation 시행
+12개월 추시 상 knee ROM full에 full weight bearing, no recurrence 보이고 있음
+걸어다니고 뛰어다는데 지장은 없다.
+2. Metastatic Tumor ★
+22ま23ま 21~22Pま23P王ま 25P王ま
+23, 25: 교수님께서 osteosarcoma 다음으로 좋아하는 질환 25) 검정글씨 부분 빼고 전부 넘어가심
+1) Introduction
+a. Pathologic Fracture d/t Metastatic tumors
+Diagnosis of SREs (skeletal related events)
+↳ carcinoma : bone으로 봤을 때 가장 흔하게 볼 수 있는 것
+↳ 부러짐
+↳ cancer 환자들이 오래 살면서 앓게 되는 질환 중 Musculoskeletal metastasis가 있음
+Prevalence of Pathologic Fracture
+Treatment Principle for Pathologic Fracture
+cookie-bite app. (쿠키를 베어먹은 형상)
+b. Tumor metastasis : Lung > Liver > Bone
+- 공통적인 특징 : 혈류가 일시적으로 떨어지는 부위. 그 중에서도 lung이 가장 우선.
+- Bone metastasis : prostate(남) and breast(여) cancers
+c. Bone metastasis
+Breast and Prostate cancers
+Prolonged clinical course and High incidence
+d. Current management of bone metastases (뼈 전이에 대한 current management)
+aimed primarily at reducing morbidity due to Skeletal-Related Events (SREs) so that quality of life and functional independence can be preserved or improved
+(환자의 QOL 상승과 기능적 독립(functional independence)을 목표로 한다)
+->치료계획 설정에 있어서도 중요하게 생각
+현재의 functional independence level이 치료계획 설정에 있어서 중요함
+2) 99m-Tc Bone Scintigraphy (= WBBS) 진단 시 가장 좋은 방법 21Pま
+Advantage
+⇒ 단점 : 특이도가 낮음 (병변을 잡아내는 능력은 높으나, 그 병변이 어떠한 것인지는 알 수 없다.)
+- Sensitive for identifying osseous metastasis c/s Sx.
+- Total skeletalP examination
+- Low cost
+Characteristics
+- Often the initial imaging modality
+- Poor specificity
+- Lack of anatomic detail → CT, MRI
+False negative
+- highly aggressive and rapid growing lytic tumor
+↳ d/t. minimal reactive bone formation
+high sensitivity, low specificity
+cost도 낮아서 많이 시행된다
+*WBBS = Whole body bone scan
+3) Plain X-ray 늘 찍는다
+Initial diagnostic test for bone pain
+- To assess bone structure and mechanical alignment
+Osteolytic change
+- detected when bone mineral loss 25-50%
+→ 40% 이상은 되어야 찾아낸다 ->조기발견 어렵다
+- at high risk for pathologic Fx.
+4) CASE
+25검) metastatic tumor의 case들은 교수님께서 넘어가신 슬라이드 사이사이에 산발적으로 있었으나
+학습 편의상 한 군데로 모았습니다. 양해 부탁드립니다.
+CASE 14 – 61/M Lung Adeno ca. with Multiple Mets
+여러 문제들을 한꺼번에 갖는 경우가 많다.
+pelvis에 큰 병변, chemoport도 달고 있음
+- C/C : Rt. hip pain
+- X-ray finding : lung adenocarcinoma mass,
+여러 부위의 뼈전이가 보이며,
+Rt.에 intertrochanteric fx. / Lt. femur는 골절
+직전으로 약해져 있고, pelvis에도 meta 여러개
+- 4주 전 내과에서 WBBS를 했고 어차피 multiple metastasis라고 치료 중이던 환자.
+- 4주 전 양측 femur, pelvis도 이미 다 meta진행됨
+- 훨씬 상황이 낫다. 아직 부러지지는 않았었음
+- 그보다 4주 전, 곧 2달 전
+- 이때 정형외과 협진 요청을 했다면 pathologic fx.까지 진행되진 않았을 것
+multiple bone metastasis
+- Tx. : 수술을 오른쪽만 할건지, 아니면 왼쪽도 할건지?
+여명이 중요 – 교수님 기준 6주
+: 6주 이하로 사실 것 같으면 손 안대 는 편 (수술 자체가 몸에 힘듦)
+(여명 6주 이상으로 예측될 시에만 수술 진행)
+- Tx.
+: Lt. Femur – curettage, cementing, nailing
+: Rt. Femur – bipolar hemiatheroplasty
+CASE 15 – 70/F Breast ca.
+- X-ray finding : Breast cancer가 femur head부위에 pathologic change가 나타남
+- 이미 Femur neck fracture
+- fracture 2주 전: 이미 neck 부위 meta 관찰
+- fracture 2주 전 MRI
+bipolar 등 처치 했으나,
+수술 후 4개월, lung meta로 사망하심...
+* 여명 6주 기준으로 수술여부를 결정하신다고 합니다
+(수술로 ambulatory status 향상 가능하므로)
+CASE 16 – 73/M lung ca.
+- Lung cancer (SCLC) :
+Lt. intertrochanter에 fracture
+- Rt.에도 병변이 보인다는 것에 주목
+- 3일 전 X-ray: 여기서도 rt. impending fx. 병변 확인됨, Lt.도 확인
+- 한달전: 이때도 이상이 있었음
+- SCLC는 CTx. 잘 듣는 CA인데도 제때 치료를 못했다
+- 어쨌든 수술함
+- meta 더 진행됐지만 수술 해놓아서 잘 딛고 살 수가 있다.
+CASE 17 – 66/F Breast ca. with Multiple Mets
+- Lt femur의 pathologic fx. (Rt.도 부러지기 직전)
+- breast cancer의 특징 : osteoblastic/lytic change가 동시에 옴
+↳ blastic change로 인해 bone의 density는 증가하지만, quality는 감소 → 잘 부러짐
+↳ 23ま전립선암도 마찬가지, 반면 HCC, thyroid CA, RCC는 수술 쉬움
+매우 얼룩덜룩한 모습 확인할 수 있음. 골수강내 구분이 어려워 nailing어려움. 그래서 Lt.만 수술하기로.
+환자분이 오른손을 왼손으로 잡고 계심
+↳ 6주 전에 humerus fx.
+↳ 정형외과에 물어보지도 않고 수술 어렵다고 안 함
+↳ 통증 때문에 생긴 습관이었음
+이미 왼쪽 소견상으로는 포기해야 했는데 버티고 앉아계시는 모습에 희망을 가지고 수술 진행함.
+-> 항상 환자를 보고 판단해야 한다
+6주 전 이미 Rt. humerus fx., Lt femur fx.
+pathology fx.가 일부 healing되고 있음
+Lt. femur 수술
+↳ bipolar hemiarthroplasty 이건 잘했는데... →
+수술하지 않은 Rt. femur fx.
+↳ 수술 5일 후 반대쪽 골절
+: blastic change 하는 breast/prostate cancer의 경우 경과 예측 힘듦
+반대쪽 femur도 수술 (plating)
+5) 병적골절… 얼마나 많을까? → 매우 많다
+이렇게 말씀하시고 17번 case로 쭉쭉 넘어가셨습니다.
+6) Therapeutic Options for Bone Metastasis
+a. Management Goal
+Maximaize pain control 가장 중요
+Achieve functional preservation and restoration
+Stabilize the skeleton
+Control tumor locally
+b. The Choice of Treatment
+Overall clinical condition
+Life expectancy
+Quality of Life
+7) Current Management → 다양한 방법 잘 써야 한다.
+Pain Management / Analgesia
+Systemic Therapy
+Radiation Tx.
+Surgery
+Early detection and aggressive management of metastases can improve the quality of life중요 and functional independence of patients
+nonvertebral, symptomatic의 경우 surgical fixation할 수도 있고 EBRT할 수도 있다
+Ⅵ. 환자를 대하는 철학
+CASE 18 – 21/F 평활근육종 (Leiomyosarcoma)
+∙ Lt. shoulder pain
+∙ X-ray: Lt.에 osteolytic change
+∙ MRI axial view: Fluid-fluid line
+MRI 찍으려 오래 누워있으니 발생하고, 당연하지만 axial view에서만 보임
+↳ Cavity 안 혈액이 분리되어 나타남
+↳ 동맥류성 골낭종 (Aneurysmal Bone Cyst; ABC) 의심
+∙ MRI 오른쪽 사진: 주위 periosteum or soft tissue에 inflammation 유발
+∙ CT: Cortex가 얇아져 있음
+↳ 얌전한 종양은 아니구나
+∙ WBBC: uptake 증가 많이 안보임
+↳ 긍정적일지도 모른다고 생각
+∙ SPECT: 중심이 비어있음
+↳ 동맥류성 골낭종 (Aneurysmal Bone Cyst; ABC) 더욱 의심
+∙ Biopsy: Leiomyosarcoma 나옴
+↳ Bone 안에서 leiomyosarcoma가 발생해 주위를 침범한 경우... 아예 상상할 수 없었다.
+↳ 꼭 해당하는 세포가 있어야만 그 tumor가 생기는 것이 아니다.
+∙ Curretage, cementing (왼쪽 사진) → 재발해서 다시 수술 (오른쪽 사진)
+∙ 그러나 결국 전신 전이 → 다른 병원으로 전원
+∙ 환자들과 친밀해지면 치료가 passive해지기 쉽다.
+∙ 항상 모든 환자를 살릴 수 있는 것은 아니다. 최선을 다하면 되고 그 이후는 환자와 나의 운명이다.
+Ⅶ. 형성평가
+문제 오류였습니다.
+기출문제 <2023 기출>
+39
+79세 남자가 우측 다리가 아파서 병원에 왔다. 통증은 두 달전부터 시작되었고 특별히 다친 기억은 없었다. 신체검사 상 통증은 주로 우측 사타구니 부근에서 관찰되었고, 의자에 앉았다가 일어서거나 걸을 때 더 심해졌다. 우측 고관절 운동영역은 굴곡 110도 신전 25도 외전 30도 내회전 0도 외회전 60도였다. 고혈압과 고지혈증 약물 치료중이었고, 7년전 전립선 암에 대해서 수술 시행받은 과거력이 있었다. 단순방사선 검사, 자기공명영상, 전신골주사검사 결과는 아래와 같을 때 가장 가능성이 높은 진단명은?
+① Legg-calve-perthes disease
+② Transient synovitis of hip
+③ Metasatatic bone tumor
+④ Femoral neck fracture d/t osteoporosis
+⑤ Acute osteomyelitis of the femur
+답: ③
+<22 기출>
+03
+79세 남자가 우측 다리가 아파서 병원에 왔다.
+통증은 두 달전부터 시작되었고 특별히 다친 기억은 없었다. 신체검사 상 통증은 주로 우측 사타구니 부근에서 관찰되었고, 의자에 앉았다가 일어서거나 걸을 때 더 심해졌다. 우측 고관절 운동영역은 굴곡 110도 신전25도 내전25도 외전 30도 내회전0도 외회전 60도였다. 고혈압과 고지혈증 약물 치료 중이었고, 7년 전 전립선 암에 대해서 수술 시행받은 과거력이 있었다. 다음과 같은 영상검사 소견일 때
+가장 가능성 높은 진단명은?
+① Legg calve perthes disease
+② Transient synovitis of hip
+③ Metastatic bone tumor. known prostate cancer
+④ Femoral neck fracture d/t osteoporosis
+⑤ Acute osteomyelitis of the femur
+답: ③
+#조용진P
+과거 전립선암의 병력, 오른쪽 prox. femur의 osteolytic한 병변, bone scan 소견을 보아 metastatic bone tumor임 을 알 수 있습니다. 특히 유방암과 전립선암에서 골전이가 잘 일어납니다.
+2. Metastatic Tumor ★ 22Pま 21Pま 시험에 냈다
+요즘은 사고사로 사망하는 사람보다 암으로 사망하는 사람이 더 많은 추세인데, 암 자체보다는 암에 의한 영양실조, 전이 등에 의해 사망합니다. 이에 따라 치료법도 많이 발전하고 있는데,
+즉 블루오션이라 교수님이 좋아하신다고 합니다 ^^
+1) Introduction
+(1) Pathologic Fracture d/t Metastatic tumors
+Diagnosis of SREs (skeletal related events)
+Prevalence of Pathologic Fracture
+Treatment Principle for Pathologic Fracture
+cookie-bite app. (쿠키를 베어먹은 형상)
+CASE – 61/M Lung Adeno ca. with Multiple Mets
+- X-ray finding
+: femur neck fx., pelvis 병변, chemo port, lung mass
+여러 문제들을 한꺼번에 갖는 경우가 많다
+4주 전 이미 bad condition
+(4주 전) 양측 femur, pelvis도 이미 다 meta진행됨
+- 이미 4주 전부터 병변이 진행되고 있었음
+22P) 이때 정형외과 협진 요청을 했다면 pathologic fx.까지 진행되진 않았을 것
+- C/C : Rt. hip pain
+- X-ray finding : 여러 부위의 뼈전이가 보이며, CXR에서도 lung mass가 관찰.
+- Tx. : 수술을 오른쪽만 할건지, 아니면 왼쪽도 할건지?
+여명이 중요 – 교수님 기준 6주
+: 6주 이하로 사실 것 같으면 손 안대 는 편 (수술 자체가 몸에 힘듦)
+(여명 6주 이상으로 예측될 시에만 수술 진행)
+- Tx.
+: Lt. Femur - 부러진 것처럼 tx. (intra-nailing)
+: Rt. Femur – bipolar hemiatheroplasty
+(2) Tumor metastasis : Lung > Liver > Bone
+- 공통적인 특징 : 혈류가 일시적으로 떨어지는 부위
+- Bone metastasis : prostate(남) and breast(여) cancers
+(3) Bone metastasis ★
+Breast and Prostate cancers
+Prolonged clinical course and High incidence
+(4) Current management of bone metastases (뼈 전이에 대한 current management)
+aimed primarily at reducing morbidity due to Skeletal-Related Events (SREs) so that quality of life and functional independence can be preserved or improved
+(환자의 QOL 상승과 기능적 독립(functional independence)을 목표로 한다)
+2) 99m-Tc Bone Scintigraphy (= WBBS) 진단 시 가장 좋은 방법 21Pま
+Advantage
+⇒ 단점 : 특이도가 낮음 (병변을 잡아내는 능력은 높으나, 그 병변이 어떠한 것인지는 알 수 없다.)
+- Sensitive for identifying osseous metastasis c/s Sx.
+- Total skeletalP examination
+- Low cost
+Characteristics
+- Often the initial imaging modality
+- Poor specificity
+- Lack of anatomic detail → CT, MRI
+False negative
+- highly aggressive and rapid growing lytic tumor
+↳ d/t. minimal reactive bone formation
+high sensitivity, low specificity
+cost도 낮아서 많이 시행된다
+*WBBS = Whole body bone scan
+3) Plain X-ray 늘 찍는다
+Initial diagnostic test for bone pain
+- To assess bone structure and mechanical alignment
+Osteolytic change
+- detected when bone mineral loss 25-50%
+→ 40% 이상은 되어야 찾아낸다 ->조기발견 어렵다
+- at high risk for pathologic Fx.
+4) CASE
+CASE – 70/F Breast ca.
+- X-ray finding : Breast cancer가 femur head부위에 pathologic change가 나타남
+(Femur neck fracture)
+fracture 2주 전 이미 neck 부위 meta 관찰
+bipolar 등 처치 했으나,
+술후 4개월, lung failure로 사망하심...
+* 여명 6주 기준으로 수술여부를 결정하신다고 합니다
+CASE – 73/M lung ca.
+- Lung cancer (SCLC) :
+Lt. intertrochanter에 pathologic change
+-> 3주 가량 사이에 급격한 변화 발생
+5) 병적골절… 얼마나 많을까? → 매우 증가하는 중
+6) Therapeutic Options for Bone Metastasis
+(1) Management Goal
+Maximaize pain control 가장 중요
+Achieve functional preservation and restoration
+Stabilize the skeleton
+Control tumor locally
+(2) The Choice of Treatment
+Overall clinical condition
+Life expectancy
+Quality of Life
+7) Current Management
+Pain Management / Analgesia
+Systemic Therapy
+Radiation Tx.
+Surgery
+Early detection and aggressive management of metastases can improve the quality of life and functional independence of patients
+우리에게 중요한 도표는 아니다.
+CASE – 66/F Breast ca. with Multiple Mets
+- Lt femur의 pathologic fx. (Rt.도 부러지기 직전)
+- breast cancer의 특징 : osteoblastic/lytic change가 동시에 옴 (blastic change로 인해 bone의 density는 증가하지만, quality는 감소)
+= calcification 심해져 밀도 자체는 증가하나 골질이 떨어짐 → 잘 부러짐
+환자분이 오른손을 왼손으로 잡고 계심
+→ humerus fx.
+이미 왼쪽 소견상으로는 포기해야 했는데 버티고 앉아계시는 모습에 희망을 가지고 수술 진행함.
+-> 항상 환자를 보고 판단해야 한다
+Rt. humerus fx., Lt femur fx. 직전
+(6주전 이미 골절직전)
+Lt. femur 수술 (성공적인 줄 알았는데 ->)
+수술하지 않은 Rt. femur fx.
+->수술 5일 후 반대쪽 골절된 절망적 소견..
+: blastic change 하는 breast/prostate cancer의 경우 경과 예측 힘듦
+반대쪽 femur도 수술
+( 절망적이지만 그래도 수술 하셨음 )
+(8) Musculoskeletal Tumor (Summary)
+(1) Diagnosis of extremity mass
+Careful Hx and P/Ex
+Image study : X-ray(절대 빼먹으면 x), Sono, CT, MRI, WBBS(민감도 높으나 특이도 낮음),
+PET-CT, Chest HRCT
+(soft tissue 평가 : Sono, MRI / bone 평가 : X-ray, CT)
+(Chest HRCT : lung metastatic tumor에 대한 평가)
+Tissue biopsy : Core Needle Bx. Open Incisional Bx.
+> cell structure 보려면 적어도 core needle biopsy 필요
+Multidisciplinary Approach : Surgeon, Physician, Pathologist, Radiologist
+(2) Treatment Principle of High grade Sarcoma
+Wide marginal Excision
+Adjuvant Chemotherapy
+(3) Attitude toward Metastatic bone tumor
+Improvement of Quality of Life, not life saving
+Curative setting Vs Conservative setting
+Multimodality : medication, brace, operation, education
+1) 골육종 (Osteosarcoma) - 악성 18,19,20,21Pま 시험에 냈다
+aggressive malignant neoplasm arising from primitive transformed cells of mesenchymal origin that exhibit osteoblastic differentiation and produce malignant osteoid
+(공격적인 악성 신생물이고. 원시 형질세포 기원으로 osteoblast로 분화가 제한되고 악성 osteoid를 만드는 종양이다)
+CASE 16 – 7/F 골육종 (Osteosarcoma)
+C/C : Lt. Prox. Femur에 intramuscular mass (통증 호소 내원)
+plain X-ray : 큰 특이사항 없음
+MRI : intramedullary mass (Lt. prox. femur)
+Tx. : 수술 전 CTx. (2 cycle) → 수술 → 수술 후 CTx. 치료 순서 중요 王ま
+Imm. POD : nailing, double plating
+어른의 humerus 이용해 수술
+CASE 17 – 31/F 골육종 (Osteosarcoma)
+C/C : knee pain
+X-ray, MRI finding : post. distal femur에 cortical breakage 동반한 intra-medullary mass가 soft tissue로 infiltration (악성일 가능성 높음)
+Bx. : osteoid sarcoma 진단
+CASE 18 – 78/M 골육종 (Osteosarcoma)
+나이가 많은 경우, secondary form인 경우가 많음
+- 술, 담배 요인과 관련 없음 (환자의 경우 스님이었음)
+- CT finding : lung meta 확인
+CASE 19 – 78/M 골육종(Osteosarcoma)
+POD 2yr 6mos
+- C/C : ankle pain
+- MRI finding : cortical breakage, 렌즈모양 (intramedullary mass가 cortex를 뚫고 periostium으로 나감)
+- Tx. : Excision, osteochondral allograft 해서 double plating
+- X-ray (POD 9mos) : fusion됨을 확인
+CASE 20 – 21/M 골육종 (Osteosarcoma)
+- C/C : back pain
+- X-ray, MRI : S1에 osteosarcoma, 병변이 sacrum 안쪽까지 침범
+- Tx. : Total sacrectomy (상·하체 dissociation됨)
+; sacrum 부위 제거 (scitic n. 잘림)
+; femur allograft해 가로대 만듦
+(척추 무너지지 않도록)
+; L3~5 스크류 박아 ilium에 고정
+(by spine surgeon)
+* 수술 여부는 환자의 선택!!
+(sacrum 제거하였으므로 대소변 가리지X,
+상·하체 분리됨->다리 아예 못움직임)
+(1) Overview
+★ Aggressive malignant neoplasm arising from primitive transformed cells of mesenchymal origin that exhibit osteoblastic differentiation and produce malignant osteoid
+(2) Incidence
+8th most common form of childhood cancer
+2.4% of all malignancies in pediatric patients
+20% of all primary bone cancers (악성종양 중 m/c) 1년에 우리나라에서 200-300 case 정도
+(3) Causes
+The causes of osteosarcoma are not known
+Radiotherapy for unrelated conditions may be a rare cause.
+(4) Symptoms
+Pain that may be worse at night
+If the tumor is large, it can appear as a swelling
+The affected bone is not as strong as normal bones and may fracture with minor trauma (pathological fracture)
+(4) 진단 : 잘 알려져 있어 진단 어렵지 않음
+(5) 치료 : 기본적으로 수술과 항암 화학요법(CTx.) (CTx. → 수술 → post. OP CTx.) 18,19,20ま
+Chemotherapy 잘 하지 않으면 사망
+5YSR(70~50%)에도 영향을 끼침 (농도 얼마나 잘 조절하는지)
+1) chondroblastoma
+2) osteosarcoma
+3) osteoid osteoma
+4) osteochondroma
+5) Giant cell tumor
+답 : ②
+05
+52세 여자가 우측 무릎이 아파서 병원에 왔다. 통증은 6개월 전부터 시작되었고,
+최근 갑자기 심해졌다. 관절은 다소 부어 있었지만, 피부가 벗겨지거나 발적은 관찰되지 않았다. 단순 방사선 검사 상 우측 원위 대퇴골 골간단부에 지도 모양- Geographic Pattern의 골감소 병변 Osteolytic lesion이 관찰되고, 자기 공명 영상 검사 상 같은 부위의 골병변은 T1WI 와 T2W2 에서 다양하게 관찰되었다. 전신 골주사 검사상 병변의 가장자리에 테크네슘 흡수가 증가되어 있으나, 중앙부에는 감소되어 있다. 가장 가능성 있는 높은 진단명은?
+① chondroblastoma
+② osteosarcoma
+③ osteoid osteoma
+④ osteochondroma
+⑤ giant cell tumor of the bone
+답: ⑤
+#조용진P
+조용진 교수님께서는 보통 수업하신 케이스를 그대로 출제하시나 이 문제는 학습부와 강의안에서 찾을 수 없는 케이스였습니다. 그러나 항상 똑같이 출제하셨던 GCT 기출에서 케이스만 바꾸시고 문제는 똑같아서 쉽게 풀 수 있는 문제였을 것으로 생각됩니다.
+오른쪽 distal femur에 부종과 압통을 동반한 병변이 관찰됩니다. Geographic pattern의 osteolytic한 모습이 giant cell tumor에서 가장 특징적인 소견입니다. 이에 따라 cortical breakdown이 보이며 관절강을 침범하기도 합니다. GCT는 안쪽에서 시작하여 방사형으로 바깥쪽으로 퍼져나가기 때문에 Bone scan 상 가장자리가 밝고 중앙부는 어두운 target sign, hallow sign이 나타날 수 있습니다.
+1) 거대세포종 (Giant cell tumor of the bone)19,20,21ま22Pま
+CASE – 62/M 거대세포종 (Giant cell tumor of the bone)
+환자가 splint를 대고 내원하였다. (병변 기준 위, 아래 jt.를 고정하지 않은 잘못된 splint)
+C/C : 최근 갑자기 발생한 Lt. knee painful swelling (Local clinic 내원 후 Pathologic fracture impression 하에 splint apply 후 refer됨)
+Lt. knee AP & Lat. plane X-ray : Distal femur meta-epiphysis에 geographic pattern 의 osteolytic lesion 관찰 (왼쪽 그림 18,19,20,21Pま)
+osteolytic lesion 분류:
+1. geographic(boundary가 명확하게 보임, 성장하는데 오래 걸린다.)
+2. Moth eaten(두 type의 중간 정도)
+3. permeative(거의 정상처럼 보임, malignant potential이 매우 높다. 뼈를 뚫어서 거의 정상처럼 보이는 것이다.)
+Tx. : Curretage, bone cementing, plating
+CT
+: 약 5.9 x 4.2 x 7.9 cm 크기의 osteolytic mass가 distal femur의 meta-epiphysis에서 관찰되고 있으며, Intercondylar notch를 통해 ACL and PCL의 femoral attachment와 direct involvement 하고 있다.
+medial cortex 및 아래 관절강쪽으로 cortical breakdown이 있으며, 관절강을 침범하고 있어 intra-articular invasion도 보인다.
+MRI (T1 low, T2 high)
+: knee joint fluid가 증가되어 있고, soft tissue의 swelling도 보인다.
+Mass 내부는 hemorrhagic and cystic change가 있다.
+Joint effusion이 있으며, suprapatellar pouch와 proximal tibiofibular joint를 포함해 knee joint의 synovial thickening with enhancement가 있다.
+WBBS 21Pま
+: 기존의 WBBS의 결과지를 흑백 반전시켜서 lesion이 좀 더 잘 보이게 한다.
+: Increased upt
