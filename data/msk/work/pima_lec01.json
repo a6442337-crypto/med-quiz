@@ -12,7 +12,11 @@
    ],
    "past_mark": true,
    "first": 179,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-01",
+    "T01-02"
+   ]
   },
   {
    "concept": "슬개 대퇴관절(Patellofemoral joint)",
@@ -34,7 +38,11 @@
    ],
    "past_mark": true,
    "first": 644,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-03",
+    "T01-04"
+   ]
   },
   {
    "concept": "내측 측부 인대 (MCL)",
@@ -48,6 +56,10 @@
    "past": [
     "25-47",
     "22-38"
+   ],
+   "pm_ids": [
+    "T01-05",
+    "T01-06"
    ]
   },
   {
@@ -61,6 +73,10 @@
    "first": 1846,
    "past": [
     "23-15"
+   ],
+   "pm_ids": [
+    "T01-07",
+    "T01-08"
    ]
   },
   {
@@ -91,7 +107,11 @@
    ],
    "past_mark": true,
    "first": 800,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-03",
+    "T01-04"
+   ]
   },
   {
    "concept": "맥머레이 검사(McMurray test)",
@@ -106,17 +126,21 @@
    ]
   },
   {
-   "concept": "CASE",
+   "concept": "ACL pseudo-laxity (PCL 손상 시 ACL 가성 이완)",
    "section": "슬부병변",
    "lines": [
     "<ACL pseudo laxity> 20,22,23,25ま23왕pま25왕pま,26pま [26) 1:29:44~]"
    ],
    "past_mark": true,
    "first": 2238,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-09",
+    "T01-10"
+   ]
   },
   {
-   "concept": "원인",
+   "concept": "반월연골판 파열의 원인(외상만 아님)·선별적 수술",
    "section": "슬부병변",
    "lines": [
     "연골판은 다쳐서만 찢어진다. → 틀린 말! 22Pま 26Pま",
@@ -124,10 +148,14 @@
    ],
    "past_mark": false,
    "first": 823,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-11",
+    "T01-12"
+   ]
   },
   {
-   "concept": "Bucket Handle Tear , , (3년 연속 주관식)",
+   "concept": "inside-out 연골판 봉합 시 신경 손상(내측 복재신경·외측 총비골신경)",
    "section": "슬부병변",
    "lines": [
     "26pf) 밖에서 매듭을 맺어야 하는데, 이때 중요한 해부학적 구조물을 묶어 버리면 안 된다. 내측은 saphenous n., 외측은 fibula 뒤에 있는 common peroneal n.를 피해야 한다. 내측과 외측이 주의해야 할 신경이 다르다. 26Pま",
@@ -135,10 +163,14 @@
    ],
    "past_mark": false,
    "first": 1290,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-15",
+    "T01-16"
+   ]
   },
   {
-   "concept": "이분 슬개골의 정의와 골절을 감별한다.",
+   "concept": "학습 목적(해부·생역학·연골판·인대·변형을 알고 MRI·신체검사로 진단)",
    "section": "슬부병변",
    "lines": [
     "26p) 해부학, 생역학, 무릎 안의 독특한 구조물인 반월 연골판과 인대를 다 알고, 내반슬·외반슬 같은 변형도 반드시 알고, 이를 MRI나 신체검사로 진단할 줄 알아야 한다. 26Pま"
@@ -148,7 +180,7 @@
    "past": []
   },
   {
-   "concept": "뼈",
+   "concept": "뼈 — fibula 위치로 내·외측·앞뒤 구분",
    "section": "Anatomy",
    "lines": [
     "26pf) 무릎 외측에는 tibia가 아니라 fibula가 후외측에 있다. X-ray 등에서 fibula 위치를 보고 내·외측과 앞뒤를 구분할 줄 알아야 한다. 26Pま"
@@ -177,7 +209,11 @@
    ],
    "past_mark": false,
    "first": 505,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-13",
+    "T01-14"
+   ]
   },
   {
    "concept": "동통 및 압통",
@@ -187,17 +223,24 @@
    ],
    "past_mark": false,
    "first": 740,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-04"
+   ]
   },
   {
-   "concept": "관절경(Arthroscopy) 수술",
+   "concept": "관절경 수술 — red-red zone 봉합(테두리 보존)",
    "section": "슬부병변",
    "lines": [
     ": red-red zone(피 많음) / red-white zone / white-white zone(피 안 감). meniscus의 테두리 (peripheral)가 끊어지면 기능이 없지만, 안쪽은 사이즈가 좀 작아져도 테두리만 살아 있으면 기능을 한다. 그래서 red-red zone은 꼭 보존시켜 줘야 한다 → red-red zone은 꿰맨다. 26Pま"
    ],
    "past_mark": false,
    "first": 1183,
-   "past": []
+   "past": [],
+   "pm_ids": [
+    "T01-13",
+    "T01-14"
+   ]
   },
   {
    "concept": "후방 십자 인대 손상 증상",
@@ -210,7 +253,12 @@
    "past": [
     "25-47",
     "25-46"
+   ],
+   "pm_ids": [
+    "T01-09",
+    "T01-10"
    ]
   }
- ]
+ ],
+ "note": "제목 오인 줄(10·11·12·13·14·18)은 원문 보고 바로잡음. 3·8·17(증상으로 병변 특정 불가·symptom/sign), 10·19(ACL pseudo-laxity), 16·18(테두리·red-red zone)은 같은 개념으로 묶음. 고른 8개념 = pm_ids가 있는 줄. 2·6·7·9·14·15(종자골·인대-힘줄·내외측 연골판 모양·McMurray·fibula 위치·varus/valgus)는 이번에 pm을 만들지 않음(일부는 선지로 사용)."
 }

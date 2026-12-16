@@ -1,30 +1,44 @@
 [
  {
+  "lec": 1,
+  "title": "슬관절의 질환 및 외상1",
+  "prof": "김동휘",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
   "lec": 2,
   "title": "슬관절의 질환 및 외상2",
   "prof": "김동휘",
-  "ver": "25검안",
+  "ver": "초안",
   "file": "lec02.txt"
  },
  {
   "lec": 3,
-  "title": "골질환",
+  "title": "기초과학·재활 및 신경-정형수술",
   "prof": "조용진",
-  "ver": "25검안",
+  "ver": "초안",
   "file": "lec03.txt"
  },
  {
   "lec": 4,
   "title": "안면부 기형",
   "prof": "천지선",
-  "ver": "25검안",
+  "ver": "초안",
   "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "근골격계 핵의학",
+  "prof": "정아리",
+  "ver": "초안",
+  "file": "lec05.txt"
  },
  {
   "lec": 6,
   "title": "근골격계 외상 개론",
   "prof": "이광철",
-  "ver": "25검안",
+  "ver": "초안",
   "file": "lec06.txt"
  },
  {
