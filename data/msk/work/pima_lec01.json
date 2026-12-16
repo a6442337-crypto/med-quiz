@@ -1,0 +1,264 @@
+{
+ "lec": 1,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "관절 연골(Articular Cartilage)",
+   "section": "Anatomy",
+   "lines": [
+    "관절연골21ま : Nerve, Blood supply, lymphatics 모두 없어서 자발적으로는 치유가 안 된다. 하지만 다치지 않으면 평생 사용할 수 있다. 항상성 유지. 오래 가고 평생 쓴다! 26Pま",
+    "나중에 연골을 재생시킬 때 이 calcified layer를 잘 제거하지 않으면 세포가 adhesion이 안 되어 다 탈락하고 재생이 안 된다. 그래서 이런 구조가 굉장히 중요하다. 26Pま",
+    "따라서 글루코사민, 콘드로이친, 하이알루론산과 같은 연골 성분을 섭취한다고 해서 관절이 좋아지지 않는다. 20,222,25ま 25pま26Pま"
+   ],
+   "past_mark": true,
+   "first": 179,
+   "past": [],
+   "pm_ids": [
+    "T01-01",
+    "T01-02"
+   ]
+  },
+  {
+   "concept": "슬개 대퇴관절(Patellofemoral joint)",
+   "section": "Anatomy",
+   "lines": [
+    "- sesamoid bone(종자골)는 힘줄을 보호하고 그 기능을 강화한다 22ま,26pま",
+    "이것을 슬관절전방동통증후군=슬개대퇴관절 증후군이라 한다. 수술할 병은 아니지만 수술할 병과 감별하기 위해서 중요하다. 26Pま 또 슬개골은 해부학적으로 조금 불안정한 위치에 있어 탈구도 잘 된다 (뒤에서 다룸)."
+   ],
+   "past_mark": true,
+   "first": 577,
+   "past": []
+  },
+  {
+   "concept": "슬부병변의 증상과 징후",
+   "section": "슬부병변",
+   "lines": [
+    "- 무릎의 병변은 어느 구조물을 다치든 증상은 다 같다. → 증상이 병변부를 특정짓지 못한다. 21,25ま26Pま",
+    "※ Symptom과 Sign의 차이 26Pま"
+   ],
+   "past_mark": true,
+   "first": 644,
+   "past": [],
+   "pm_ids": [
+    "T01-03",
+    "T01-04"
+   ]
+  },
+  {
+   "concept": "내측 측부 인대 (MCL)",
+   "section": "슬부병변",
+   "lines": [
+    "- MCL 단독 손상은 대표적으로 수술하지 않는 파열임 19Pま20ま23pま26Pま",
+    "26pf) stress view X-ray에서 벌어질 수 있는데, 이렇게 많이 벌어지면 ACL·PCL도 다 다친 것. 26Pま"
+   ],
+   "past_mark": true,
+   "first": 1587,
+   "past": [
+    "25-47",
+    "22-38"
+   ],
+   "pm_ids": [
+    "T01-05",
+    "T01-06"
+   ]
+  },
+  {
+   "concept": "Lachman test",
+   "section": "슬부병변",
+   "lines": [
+    "(2) Lachman test 23,22Pま王ま25ま: 가장 먼저 함. most sensitivity (acute stage에서 할 수 있는 검사) 26Pま",
+    "<false positive> 25pま 26Pま"
+   ],
+   "past_mark": true,
+   "first": 1846,
+   "past": [
+    "23-15"
+   ],
+   "pm_ids": [
+    "T01-07",
+    "T01-08"
+   ]
+  },
+  {
+   "concept": "인대 (Ligament)  (인대-힘줄의 구분)",
+   "section": "Anatomy",
+   "lines": [
+    "3. 인대 (Ligament) 18,20ま 25Pま(인대-힘줄의 구분) 26Pま"
+   ],
+   "past_mark": true,
+   "first": 241,
+   "past": []
+  },
+  {
+   "concept": "대퇴경골 관절",
+   "section": "Anatomy",
+   "lines": [
+    "< lat. & med. meniscus > 좌측 사진 -오른쪽 무릎을 위에서 내려다본 것 23ま 25pま25ま 26Pま"
+   ],
+   "past_mark": true,
+   "first": 367,
+   "past": []
+  },
+  {
+   "concept": "불안정 (Giving way)",
+   "section": "슬부병변",
+   "lines": [
+    "“다시 한 번 강조를 하면 무릎 안의 symptom이나 sign만으로 어떤 질환을 detection하기는 어렵다” 23ま25Pま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 800,
+   "past": [],
+   "pm_ids": [
+    "T01-03",
+    "T01-04"
+   ]
+  },
+  {
+   "concept": "맥머레이 검사(McMurray test)",
+   "section": "슬부병변",
+   "lines": [
+    "1) 맥머레이 검사(McMurray test) 22,23,25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 882,
+   "past": [
+    "23-15"
+   ]
+  },
+  {
+   "concept": "ACL pseudo-laxity (PCL 손상 시 ACL 가성 이완)",
+   "section": "슬부병변",
+   "lines": [
+    "<ACL pseudo laxity> 20,22,23,25ま23왕pま25왕pま,26pま [26) 1:29:44~]"
+   ],
+   "past_mark": true,
+   "first": 2238,
+   "past": [],
+   "pm_ids": [
+    "T01-09",
+    "T01-10"
+   ]
+  },
+  {
+   "concept": "반월연골판 파열의 원인(외상만 아님)·선별적 수술",
+   "section": "슬부병변",
+   "lines": [
+    "연골판은 다쳐서만 찢어진다. → 틀린 말! 22Pま 26Pま",
+    "“결론은 연령 무관하게 연골판은 무조건 수술하는 것은 아니다.” 25pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 823,
+   "past": [],
+   "pm_ids": [
+    "T01-11",
+    "T01-12"
+   ]
+  },
+  {
+   "concept": "inside-out 연골판 봉합 시 신경 손상(내측 복재신경·외측 총비골신경)",
+   "section": "슬부병변",
+   "lines": [
+    "26pf) 밖에서 매듭을 맺어야 하는데, 이때 중요한 해부학적 구조물을 묶어 버리면 안 된다. 내측은 saphenous n., 외측은 fibula 뒤에 있는 common peroneal n.를 피해야 한다. 내측과 외측이 주의해야 할 신경이 다르다. 26Pま",
+    "26pf) “lateral meniscus bucket handle tear를 inside-out으로 repair한 후, 환자가 심한 통증과 함께 foot drop이 왔다. 가장 먼저 의심해야 할 손상은?”→ 주관식이면 common peroneal nerve(총비골신경). 객관식이면 compartment syndrome, saphenous nerve injury 등을 보기로 넣을 수 있다. "
+   ],
+   "past_mark": false,
+   "first": 1290,
+   "past": [],
+   "pm_ids": [
+    "T01-15",
+    "T01-16"
+   ]
+  },
+  {
+   "concept": "학습 목적(해부·생역학·연골판·인대·변형을 알고 MRI·신체검사로 진단)",
+   "section": "슬부병변",
+   "lines": [
+    "26p) 해부학, 생역학, 무릎 안의 독특한 구조물인 반월 연골판과 인대를 다 알고, 내반슬·외반슬 같은 변형도 반드시 알고, 이를 MRI나 신체검사로 진단할 줄 알아야 한다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 130,
+   "past": []
+  },
+  {
+   "concept": "뼈 — fibula 위치로 내·외측·앞뒤 구분",
+   "section": "Anatomy",
+   "lines": [
+    "26pf) 무릎 외측에는 tibia가 아니라 fibula가 후외측에 있다. X-ray 등에서 fibula 위치를 보고 내·외측과 앞뒤를 구분할 줄 알아야 한다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 145,
+   "past": []
+  },
+  {
+   "concept": "내측 & 외측 측부인대 (Medial & Lateral Collateral Ligament)",
+   "section": "Anatomy",
+   "lines": [
+    "26pf) varus / valgus는 의사소통을 위한 기본적인 terminology이니 꼭 알고 있어야 한다. 26Pま proximal을 기준으로 distal이 lateral로 나가면 valgus(외반), medial로 나가면 varus(내반)."
+   ],
+   "past_mark": false,
+   "first": 319,
+   "past": [
+    "23-17"
+   ]
+  },
+  {
+   "concept": "Meniscus의 특성",
+   "section": "Anatomy",
+   "lines": [
+    "위 동그라미처럼 meniscus의 테두리가 (연속성이) 끊어지면 기능이 떨어진다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 505,
+   "past": [],
+   "pm_ids": [
+    "T01-13",
+    "T01-14"
+   ]
+  },
+  {
+   "concept": "동통 및 압통",
+   "section": "슬부병변",
+   "lines": [
+    "→ 환자가 아프다고 한 곳을 누른 후 기록한다. 치료 후 tracking, 치료 효과 확인 가능. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 740,
+   "past": [],
+   "pm_ids": [
+    "T01-04"
+   ]
+  },
+  {
+   "concept": "관절경 수술 — red-red zone 봉합(테두리 보존)",
+   "section": "슬부병변",
+   "lines": [
+    ": red-red zone(피 많음) / red-white zone / white-white zone(피 안 감). meniscus의 테두리 (peripheral)가 끊어지면 기능이 없지만, 안쪽은 사이즈가 좀 작아져도 테두리만 살아 있으면 기능을 한다. 그래서 red-red zone은 꼭 보존시켜 줘야 한다 → red-red zone은 꿰맨다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1183,
+   "past": [],
+   "pm_ids": [
+    "T01-13",
+    "T01-14"
+   ]
+  },
+  {
+   "concept": "후방 십자 인대 손상 증상",
+   "section": "슬부병변",
+   "lines": [
+    "- 관절경 검사: 전방십자인대의 가성 이완 (특이적) 22,23Pま25pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 2152,
+   "past": [
+    "25-47",
+    "25-46"
+   ],
+   "pm_ids": [
+    "T01-09",
+    "T01-10"
+   ]
+  }
+ ],
+ "note": "제목 오인 줄(10·11·12·13·14·18)은 원문 보고 바로잡음. 3·8·17(증상으로 병변 특정 불가·symptom/sign), 10·19(ACL pseudo-laxity), 16·18(테두리·red-red zone)은 같은 개념으로 묶음. 고른 8개념 = pm_ids가 있는 줄. 2·6·7·9·14·15(종자골·인대-힘줄·내외측 연골판 모양·McMurray·fibula 위치·varus/valgus)는 이번에 pm을 만들지 않음(일부는 선지로 사용)."
+}
