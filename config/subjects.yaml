@@ -23,6 +23,8 @@ subjects:
   - {slug: infect,   name: 감염학,              term: 1, prefix: 감염,       drive_names: [감염학],                    exam_names: [감염학],              auto: false, daily: false}
   - {slug: psych,    name: 정신의학,            term: 1, prefix: 정신,       drive_names: [정신의학],                  exam_names: [정신의학],            auto: false, daily: false}
   - {slug: growth,   name: 성장과발달,          term: 1, prefix: 성장,       drive_names: [성장과발달, 성장과 발달],  exam_names: [성장과발달, 성장과 발달], auto: false, daily: false}
+  - {slug: gi,       name: 소화기학,            term: 1, prefix: 소화,       drive_names: [소화기학, 소화기],         exam_names: [소화기학],            auto: false, daily: false}
+  - {slug: renal,    name: 신요로계학,          term: 1, prefix: 신요,       drive_names: [신요로계학, 신요로],       exam_names: [신요로계학],          auto: false, daily: false}
   - {slug: hemonc,   name: 혈액종양학,          term: 2, prefix: 혈종,       drive_names: [혈액종양학, 혈종],         exam_names: [혈액종양학],          auto: false}
   - {slug: forensic, name: 법의학,              term: 2, prefix: 법의학,     drive_names: [법의학],                    exam_names: [법의학],              auto: false, daily: false}
   - {slug: cardio,   name: 순환기학,            term: 2, prefix: 순환,       drive_names: [순환기학, 순환기],         exam_names: [순환기학],            auto: false}
