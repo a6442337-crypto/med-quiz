@@ -1,0 +1,84 @@
+{
+ "lec": 7,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "연구개 근육 신경 지배",
+   "pm": "연구개 근육 5개 중 tensor veli palatini만 제1인두궁 기원이라 삼차신경 V3 지배, 나머지 4개는 제4인두궁 기원으로 미주신경(CN X) 지배",
+   "pm_ids": [
+    "T07-01",
+    "T07-02"
+   ],
+   "past": []
+  },
+  {
+   "concept": "연구개 근육 혈액 공급",
+   "pm": "연구개 근육 대부분은 ascending palatine a.가 공급하고 palatopharyngeus만 ascending pharyngeal a.의 palatine branch(뒤쪽)에서 공급받음",
+   "pm_ids": [
+    "T07-03",
+    "T07-04"
+   ],
+   "past": []
+  },
+  {
+   "concept": "Greater palatine a. 보존",
+   "pm": "Greater palatine a.는 치열 맨 뒤에서 나와 경구개 쪽으로 주행하며 골막·점막을 공급하므로 구개성형술 피판 거상 때 반드시 보존",
+   "pm_ids": [
+    "T07-05",
+    "T07-06"
+   ],
+   "past": []
+  },
+  {
+   "concept": "Tensor·levator veli palatini sling",
+   "pm": "tensor·levator veli palatini가 sling을 이뤄 수축하면 연구개를 위·뒤로 당겨 인두 뒤벽에 붙이고, 구개열은 이 sling이 갈라져 비음이 남",
+   "pm_ids": [
+    "T07-07",
+    "T07-08"
+   ],
+   "past": [
+    "25-64"
+   ]
+  },
+  {
+   "concept": "점막하 구개열",
+   "pm": "점막하 구개열은 점막은 온전하나 근육이 갈라져 잘못 붙어 있고, triad(경구개 후연 절흔·연구개 투광·bifid uvula)로 진단해 빨리 수술해야 발음 교정 가능",
+   "pm_ids": [
+    "T07-09",
+    "T07-10"
+   ],
+   "past": [
+    "23-49"
+   ]
+  },
+  {
+   "concept": "수유",
+   "pm": "구개열 환아는 삼킴은 정상이나 구강내 음압을 못 만들어 수유가 어렵고, 특수 젖꼭지로 조금씩 자주·45~60° 세워·자주 트림시키며 먹임",
+   "pm_ids": [
+    "T07-11",
+    "T07-12"
+   ],
+   "past": [
+    "25-63"
+   ]
+  },
+  {
+   "concept": "구순열 수술 시기(Rule of over ten)",
+   "pm": "구순열 수술은 Rule of over ten(10주·Hb 10·10파운드·WBC 10,000 이하)에 따라 생후 3~4개월에 함",
+   "pm_ids": [
+    "T07-13",
+    "T07-14"
+   ],
+   "past": []
+  },
+  {
+   "concept": "구개열 치료 원칙·수술 시기",
+   "pm": "구개열 수술은 발음을 위해 12개월에 함 — 발음 문제는 나중에 교정이 안 되지만 수술로 생긴 상악 성장 저하(class III)는 악교정수술로 해결 가능",
+   "pm_ids": [
+    "T07-15",
+    "T07-16"
+   ],
+   "past": []
+  }
+ ]
+}

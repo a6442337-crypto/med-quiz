@@ -1,4 +1,8 @@
 근골격계 핵의학 (2026/12/15)
+[수정사항]
+내용추가 5,6,7,8,10,11,12,14,15,19,23,24,26p
+pf 표기 정리 4,5,8,10,11,19,21,23,24p
+26카훗 표시 추가, 단순 오타 수정
 목차
 0. Contents
 1. Bone scan
@@ -32,7 +36,7 @@ Kahoot Quiz
 0. Contents
 오늘 수업에서 다룰 내용은 뼈스캔, Bone PET, WBC scan, bone marrow scan이고 뼈스캔을 집중적으로 다룹니다.
 1. Bone scan (=Bone scintigraphy, 본스캔, 뼈스캔, 골주사검사)
-26pf) Bone scan은 굉장히 많이 찍는다. 하루에 판독하는 양의 2/3 정도를 차지한다.
+Bone scan은 굉장히 많이 찍는다. 하루에 판독하는 양의 2/3 정도를 차지한다.
 1) 원리
 Radio-pharmaceuticals
 : radioisotope + carrier → target
@@ -51,16 +55,16 @@ called chemisorption
 (인산염화합물의 phosphate 그룹은 뼈의 hydroxyapatite에 붙고 그 기전을 chemisorption 이라고 함.)
 3. The hydroxyapatite structure is exposed during bone remodelling.
 (hydroxyapatite는 bone remodelling시 뼈에 노출되고 거기에 붙게된다. bone remodeling이 많이 일어나는 곳에 붙는다!)
-골절, 뼈종양 시 bone remodelling이 활발해짐.)
+골절, 뼈종양 시 bone remodelling이 활발해짐.
 → So, more radiopharmaceutical will deposit in these areas
 → 국소 부위의 뼈스캔 제제의 섭취가 증가했다는 것은 병변 내의 bone remodelling이 증가했다, osteoblastic activity가 증가돼있다, 그 부분에 피가 잘 가고 있다 라는 의미이다.
 2) ★Tc-99m HDP 20,21,23Pま 22ま,25ま, 26Pま
 (Tc-99m : 감마선 방출, HDP : Bone에 침착되는 Tracer)
 23pf) 주사 제제가 혈관->capillary pool->cell 순서로 들어가고 나머지는 빠져나온다. 세포로 들어갔을 때 뼈에 가까이 가면 bone seeking agent들이 뼈에 붙기 때문에 시간이 지나고 background가 빠지면 사진이 찍힌다.
 • 금식은 필요하지 않음 20ま
-26pf) 30분 이상 누워있어야 하기 때문에 눕지 못할 정도의 과식만 주의하면 된다.
+30분 이상 누워있어야 하기 때문에 눕지 못할 정도의 과식만 주의하면 된다.
 • I.V injection → 주사한양의 50-60% localized on bone (HDP > MDP)
-→ Remain dose is cleared by kidneys. ((Quiz)-사진상 나타나는 부위) 19ま22ま
+→ Remain dose is cleared by kidneys. ((Quiz)-사진상 나타나는 부위) 19ま22ま26카훗
 (IV injection 된 Tc-99m HDP의 50~60%가 뼈에 침착, 나머지 절반은 콩팥 통해 소변으로 배설)
 • Peak bone uptake; 1 hr (injection 1시간 후에 bone uptake 최대)
 • Highest target-to-background ratio: 6-12 hr
@@ -68,16 +72,29 @@ called chemisorption
 • Tc-99m half life: 6hr (반감기 : 6시간)
 → Images are typically taken 3-4 hours after injection 19ま23ま
 혈관을 타고 여러 군데 돌아다니기 때문에 대비가 12시간 후에 가장 좋지만 1. 반감기가 6시간이고, 2. 6시간을 기다리기가 힘들기 때문에 20ま 3-4시간 후에 찍는다. 21Pま
+26pf) 주사 후 3~4시간 있다가 영상을 찍는다. 연초에는 정형외과 1년 차가 '방금 환자분이 왔다 갔는데 영상 언제 올라오냐'고 전화하는 경우가 있는데, 아침에 뼈 주사 맞고 가시면 영상은 오후에 찍게 된다.
 25) 아침에 오셔서 주사 맞고 점심에 내려와서 사진 찍는다.
-• 나이에 따른 normal bone scan 19ま(사진)
+• 나이에 따른 normal bone scan 19ま(사진) 26카훗
 <1세> <8세> <13세> <25세>
 25, 26) 1세, 8세 사진 강의안에 없습니다.
-13세, 25세 비교)
-13세의 경우 무릎 부위 성장판의 섭취가 까맣게 보인다. 이 제제가 소변을 통해 나가기 때문에, Kidney와 방광 쪽도 까맣게 보인다. 22ま
-무릎에 linear한 까만 줄들은 성장판으로 이게 자라면서 hydroxyapatite 구조가 노출 되어 있으니 bone trace(TC-99m HDP)가 많이 붙어 까맣게 보이는 것. 25세는 더 이상 안 찍힙니다.
-13세에서는 성장판이 있는 long bone, 어깨, 팔, 다리 등등이 까맣게 보이는 반면 25세는 성장이 일어나지 않기 때문에 까맣게 보이는 부분은 퇴행성 관절염으로 인한 bone erosion으로 섭취가 일어나는 것이다. (방광 신장으로 배설되는 것들도 관찰가능하다) 그런데 하필 이 환자가 골절 환자거나 암환자라면 이 부분을 오해할 수 있기에 나이에 따른 정상 성장판 위치, open되는 정도, 닫히는 시기를 잘 알고 있어야 하고 나이에 따라 bone scan의 정상소견이 다르다는 것을 알아야한다.
+나이에 따라 bone scan의 정상소견이 다르다는 것을 알아야 한다.
+구분
+13세
+25세
+성장판
+열려 있음 → 무릎 등 성장판 섭취↑
+닫힘 → 성장판 섭취 없음
+까맣게 보이는 곳
+long bone, 어깨, 팔, 다리 등 성장판
+퇴행성 관절염으로 인한 bone erosion 부위
+이유
+무릎에 linear한 까만 줄들은 성장판의 hydroxyapatite 노출 → tracer(Tc-99m HDP)가 많이 붙음
+성장이 일어나지 않음. 안 찍힘
+공통
+Kidney·방광도 까맣게 보임 (소변으로 배설) 22ま
+26pf) 소아암 환자의 뼈 전이를 보려고 뼈스캔을 찍었는데 양쪽 다리에 섭취가 있어서, 소아과 선생님이 '양쪽 다리에 전이가 된 거냐'고 물어보러 오시기도 한다. 하필 운이 없어 전이가 숨어 있을 수도 있지만, 이 나이대에 성장판이 열려 있는 것은 정상이고 전이가 symmetric하게 생길 확률은 굉장히 낮으므로 정상 성장판 섭취일 가능성이 높다. 그래서 정상 성장판이 언제 닫히는지 확실히 알아야 한다.
 3) ★★★민감도와 특이도 20王,22,23,25Pま, 19,21ま,25ま, 26Pま
-(굉장히 예민하지만, 어떤 질병에 대한 특이도는 낮다.) (Quiz)
+굉장히 예민하지만, 어떤 질병에 대한 특이도는 낮다. 26카훗
 • Very Sensitive (민감도가 높다)
 : Bone scan에서의 섭취 증가는 Bone remodelling, Osteoblastic activity를 반영한다.
 : Hot uptake on bone scan But Nothing on x-ray or CT
@@ -92,24 +109,27 @@ Case 1.
 → 원인을 감별해주진 않는다. (m/c fracture, tumor)
 → 과거력을 고려할 때, trauma로 인한 bone의 remodelling이 일어나고 있다고 해석 가능하다.
 → 뼈가 부러지고 나으려고 하는 뼈에 uptake 증가 나으려는 시도가 없으면 증가하지 않는다.
+26pf) Rib series X-ray로는 알고 봐도 fracture가 잘 안 보인다. Bone scan에서 focal 섭취가 보이면 그 부위의 osteoblastic activity가 국소적으로 증가했다는 것만 알 수 있을 뿐, 그렇다고 fracture라고 할 수는 없다. 원인이 뭐든지 간에.
 25,26) 사진 없습니다.
 23pf) 전신 다 찍어 본 사진. Multiple rib fx. 가 보이고 clavicle과 발목에도 uptake가 관찰된다.
 Case 2. 21ま
 → 무거운 물건 떨어뜨린 과거력 = trauma 가능성이 높다.
 → X-ray, CT는 정상으로 나옴, bone scan에서 uptake 관찰
-→ 동그라미 친 부분에 osteoblast activity가 focal하게 늘어났다.
+→ osteoblast activity가 focal하게 늘어났다.
+이 환자는 핵의학과 간호사로, 무거운 물건을 들고 가다 발 위로 떨어뜨렸다. X-ray에 CT까지 찍었는데도 fracture가 안 보이고 깨끗해서 bone scan을 찍었더니 focal 섭취가 보였다. X-ray나 CT에서 안 보이는 병변이 bone scan에서만 보이는 경우는 굉장히 흔하다.
 • (Quiz) Very sensitive but Not specific (특이도는 낮다) 20,21ま,23,25Pま,26Pま
 - 국소 뼈 병변 부위의 뼈 스캔 제제의 섭취정도는 병변내 뼈 교체율 및 혈류 공급에 의해 좌우됨
-- 어떤 뼈 병변이든 즉, 종양, 염증, 골절 등 원인 질환에 관계없이 bone remodeling, osteoblatic activity가
+- 어떤 뼈 병변이든 즉, 종양, 염증, 골절 등 원인 질환에 관계없이 bone remodeling, osteoblastic activity가
 있는 곳에는 모두 섭취가 있으므로 특이성이 없다. 20ま 25Pま
 - 민감하지만 특이성이 없음
 - 즉, Bone metastasis, fracture, inflammation 구분하지 못한다!
+26pf) 민감하지만 특이성이 없다는 것이 bone scan의 가장 큰 특징이다.
 - Hot uptake on bone scan But Nothing on x-ray or CT
 - ex. of bone scan
-IV Injection이므로 피가 통하는 곳이여야 uptake가 나타날 수 있다.
+IV Injection이므로 피가 통하는 곳이어야 uptake가 나타날 수 있다.
 25, 26) 오른쪽 사진 없습니다.
 ①-왼쪽) bone의 multiple meta인데 m/c 원인은 prostate와 breast. Tibia까지 전이된 걸 확인할 수 있다.
-26pf) 골전이는 늑골을 따라 길게 이어지는 양상
+골전이는 늑골을 따라 길게 이어지는 양상
 ①-오른쪽) 다발성 골절을 확인 가능.
 Metastasis는 나란히 줄지어서 서로 다른 뼈에 생기기 어려우므로 골절을 의심한다.
 그러나 운이 없게도 cancer 환자가 그 부위에 골절이 생긴 경우, single affect만으로는 구별할 수 없다.
@@ -120,12 +140,14 @@ Metastasis는 나란히 줄지어서 서로 다른 뼈에 생기기 어려우므
 Bone remodelling이 증가하는 환자의 전신 평가 시에도 bone scan이 이용된다.
 (3) Metastatic calcification
 bone에만 섭취되는 것이 아니라, hydroxyapatite 구조가 노출되면 섭취가 관찰되기 때문에 폐조직 metastatic calcification에서 섭취가 관찰된다.
-(4) Rhabdomyolysis 21Pま, 22ま, 23ま
+(4) Rhabdomyolysis 21Pま, 22ま, 23ま 26카훗
+26pf) 시험에도 자주 냈던 케이스이다.
 왼쪽) 18살 남학생이 앉았다 일어나는 벌을 받다가 근육이 손상됨
 cell membrane이 손상되면 원래 cell 밖에 있어야할 칼슘침착물들이 muscle cell내로 들어가게 되고 그 과정에서 bone tracer가 같이 붙는다. 손상된 muscle 따라서 bone tracer uptake 증가. 호전 후 uptake는 소실된다.
 오른쪽) 과도한 상체운동으로 근육 손상
-26pf) 주로 연초에 의욕에 불타서 운동을 열심히 하다가 rhabdomyolysis가 생겨 찍는 경우가 많다.
-26pf) 약에 의한 경우는 특정 근육이 아니라 여러 군데 근육 섭취가 증가하는 것을 볼 수 있다.
+-주로 연초에 의욕에 불타서 운동을 열심히 하다가 rhabdomyolysis가 생겨 찍는 경우가 많다.
+-약에 의한 경우는 특정 근육이 아니라 여러 군데 근육 섭취가 증가하는 것을 볼 수 있다.
+-횡문근융해증은 여러 원인으로 muscle이 망가지면서 muscle 안에 있던 것들이 밖으로 나와 문제가 되는 것으로, kidney가 망가질 수도 있다.
 23pf) Q. Calcification이 있으면 CT에서도 보여야 하는 것 아닌가요?
 A. CT에서도 안 보일 정도로 아주 낮은 밀도의 칼슘 침착물에 bone tracer가 붙어서 저렇게 보이는 것이다.
 • Normal Variants and Artifacts in Bone Scan 19,22,23Pま 18ま
@@ -134,44 +156,46 @@ A. CT에서도 안 보일 정도로 아주 낮은 밀도의 칼슘 침착물에 
 왼쪽 A) rib에 섭취가 증가(muscle이 붙어있는 부분)
 오른쪽 화살표 부분) 마찬가지로 병은 아니지만 보일 수 있다.
 오른쪽 C) Sternum uptake (이차 골화 중심)
-25pf) 등에도 여러 muscle들이 붙어 당기게 되면 그 부분의 뼈가 영향을 받아 섭취 증가할 수 있고 deltoid m. 붙은 부분도 드물지만 섭취 증가 가능하다. 병변과 normal variation을 다양한 사항을 고려해 판단해야한다.
-23pf) Manubriosternal junction에 focal uptake 있는 경우가 꽤나 흔하다. Normal variation이다.
-breast, prostate cancer은 주기적 뼈 scan의 대상
+등에도 여러 muscle들이 붙어 당기게 되면 그 부분의 뼈가 영향을 받아 섭취 증가할 수 있고 deltoid m. 붙은 부분도 드물지만 섭취 증가 가능하고 Manubriosternal junction에 focal uptake 있는 경우도 굉장히 흔해서 거의 대부분 이렇게 보이는데, 병변과 normal variation을 다양한 사항을 고려해 판단해야 한다.
+breast, prostate cancer는 주기적 뼈 scan의 대상
 53세 여자, 2012년에 breast cancer 진단, bone scan을 한 2013년 모습, 2년 후인 2015년에도 비슷. 하지만 2016년에 multiple meta 생김.
 2015년) 빨간 화살표 부분은 normal variant인지 병변인지 애매하긴하다.
 2016년) 몸통 부분 uptake 확인할 수 있고 무릎 부분은 관절염 의심.
-Single bone meta인지 stable하다가 aggrevation된 건지는 모르지만 normal variation과 meta를 유심히 보아 구별해야 하고 follow up 해야 한다.
+Single bone meta인지 stable하다가 aggravation된 건지는 모르지만 normal variation과 meta를 유심히 보아 구별해야 하고 follow up 해야 한다.
+Breast cancer는 10년 후 갑자기 skull meta나 brain meta로 나오기도 해서 항상 조심하면서 정기 검사를 한다.
 5) Bone scan image quality (image quality에 영향을 주는 요인) 시험에 안냄!
 • Dehydration – increased background activity : 탈수 시 영상이 좋지 않다.
 소변으로 잘 나가야 하는데 그렇지 못해서 뼈와 살 대비가 좋지 않다.
 • Renal function : 신장이 제대로 기능하지 않으면 배설이 안돼서 Background의 대조도가 좋지 않다.
 • obesity, ascites - increased background activity
-• (Quiz)20ま Age : 30대 이후에는 나이와 뼈 스캔의 질이 역 - 상관관계.
+• (Quiz)20ま Age : 30대 이후에는 나이와 뼈 스캔의 질이 역상관관계.
 (나이가 증가할수록 뼈 만드는 능력 줄어서 대조도가 하락하여 깨끗하게 침착되지 않는 것처럼 보임).
 • Previous history: chemotherapy, steroid, external radiation therapy :화학, 스테로이드, 방사선 치료 이력
+External RT를 받은 부분은 마치 지우개로 지운 것처럼 뼈 섭취가 확 감소되는 경우가 많다.
 • Quality of radiotracer : 약물의 질에 따라서
 • Scan timing : 빨리 찍었나, 늦게 찍었나에 따라서
 ∴ (QUIZ) 뼈스캔은 sensitive 하지만 specific하지 않다.
 Case) 81세, 여자, 교통사고 일주일 후 back pain으로 내원 19ま
-Q. 사진상 척추가 이상한 곳이 많다. (T12, L2, L3) 모두 이번 사고로 골절 된 것인가?
-A. Bone scan에서 음영이 가장 증가 된 20まT12 한 곳만 이번 사고로 골절된 것이고 나머지는 섭취가 희미하므로 예전에 생긴 것이라고 해석 가능하다. (보험금 때문에 예민하다.)
+Q. 사진상 척추가 이상한 곳이 많다. (T12, L2, L3) 모두 이번 사고로 골절된 것인가?
+A. Bone scan에서 음영이 가장 증가된 20まT12 한 곳만 이번 사고로 골절된 것이고 나머지는 섭취가 희미하므로 예전에 생긴 것이라고 해석 가능하다. (보험금 때문에 예민하다.)
+아래쪽 섭취는 facet joint의 degenerative arthritis에서 흔히 보이는 섭취이다. (물론 이번 사고로 다쳤을 수도 있다.)
 26초) 위 케이스로 밑의 내용들을 설명하십니다.
 6) ★Bone scan uptake 차이 20,21,22,23Pま 25Pま, 26Pま
 (1) Acute (within 2~4weeks)
-– 80% of fracture can be detected by bone scan 24 hours after trauma 26Pま
+– 80% of fracture can be detected by bone scan 24 hours after trauma 26Pま26카훗
 26pf) 원래 검은색이었는데 수업 직전에 빨간색으로 바꾸었습니다. 의미심장하죠?
 외상 후 24시간 내 bone scan으로 골절의 80% 진단할 수 있다.
 – 95% (100% in <65years old) can be seen after 3 days
 외상 후 3일 지나서 bone scan하면 95%진단가능/ 젊은 사람에서는 100%
-(2) Subacute (8~12 weeks)
+(2) Subacute (8~12 weeks) 26카훗
 (acute 보다 subacute일 때 섭취가 가장 높다. 뼈가 점점 더 활발히 만들어지므로 다친지 2~3달 후 peak. positive 가능성 증가)
 – Intensity of uptake increases (8~12주까지 bone uptake가 증가한다.)
 – Peak at subacute stage (2달째에 peak)
-(3) 고령 & 골다공증
-- Old age (>65 years old) (뼈만드는 능력이 떨어져 bone uptake 잘 안된다.)
-- Severe osteoporosis (골다공증 같은 뼈 융해 질환 시에도 bone uptake 안된다.)
+(3) 고령 & 골다공증 26카훗
+- Old age (>65 years old) (뼈만드는 능력이 떨어져 bone uptake 잘 안 된다.)
+- Severe osteoporosis (골다공증 같은 뼈 융해 질환 시에도 bone uptake 안 된다.)
 - uptake of trauma might be low on early stage of these patients 조기에 찍으면 안 나올 수 있다.
-→ The Maximum Degree of fracture uptake occurs 7 or more days after trauma
+→ The Maximum Degree of fracture uptake occurs 7 or more days after trauma 26카훗
 외상 후 7일 후 쯤에 bone scan 찍는 것이 좋다. 그 전엔 음성이 나올지도. old age에서 급하게 찍을 필요 없다. 21Pま
 26pf) 외상외과에서 외상 환자분들 빨리 찍어달라고 하는데 빨리 찍는다고 나오는 것이 아니기 때문에 보통 3~7일 정도 이후 찍는다.
 7) 지속시간 22ま23Pま
@@ -184,43 +208,46 @@ The time a fracture takes to return to normal on the bone scan
 (골절 후 bone scan에 정상으로 나오기까지 걸리는 시간은 골절 부위, 안정도, 손상 정도에 따라 다르다.)
 → 60~80% of non-displaced, uncomplicated fractures revert to normal in 1 year and
 over 95% revert in 3 years. (뼈 스캔 상, 단순골절의 60~80%가 1년정도 후면 정상으로 돌아가고, 3년이상 지나서 찍어보면 95%이상은 뼈 섭취가 안보이게 된다.(=정상으로 돌아갔다.))
-(Quiz 10번 보기: 골절 후“3년 째” 대부분의 골절 부위가 정상섭취로 회복된다.) 19ま
+(Quiz 10번 보기: 골절 후“3년째” 대부분의 골절 부위가 정상섭취로 회복된다.) 19ま
 22ま
 깨끗하게 close fracture된 경우) vertebra- 1y 후 59%만 정상으로 돌아온다. 3y 후 97% 정상
 long bone(femur, tibia)-1y 후 64% 회복, 3y 후 95% 회복
 Rib- 가장 빨리 회복된다. 3yr 후 100% 회복된다.
-모든 뼈 봤을 때 1y이면 30%만 뼈가 정상, 아직 osteoblastic activity가 정상보다 증가되어 있다. 3년 정도 지나면 거의 uptake가 안 보이고, all fractures의 평균도 5년 정도 지나면 84% 정도, 즉 꽤 오랜 세월이 지나야 uptake가 주변과 비슷해진다.
+모든 뼈 봤을 때 1y이면 30%만 뼈가 정상, 아직 osteoblastic activity가 정상보다 증가되어 있다.
+3년 정도 지나면 거의 uptake가 안 보이고, all fractures의 평균도 5년 정도 지나면 84% 정도
+즉 꽤 오랜 세월이 지나야 uptake가 주변과 비슷해진다.
 그래서 추정할 수 있는 기간이 너무 길어지기 때문에 가장 최근의 fracture 인지 확실히 알고 싶었다.
-그래서 똑똑한 사람들이 왜 항상 마지막(3상)만 찍느냐 해서 고안해 낸 것이 밑에서 설명할 Three phase bone scan
+똑똑한 사람들이 왜 항상 마지막(3상)만 찍느냐 해서 고안해 낸 것이 밑에서 설명할 Three phase bone scan
 2. Three phase bone scan 19,21Pま23ま,25ま
-(똑똑한 사람들이 왜 그때까지 기다리냐, 주사하자마자 동영상으로 쭉 찍어 보자해서 나온게 삼상 bone scan)
-일반 bone scan은 약물 주입 후 2~4시간 후 찍는 것(3상)이지만
+일반 bone scan은 약물 주입 후 3~4시간 후 찍는 것(3상)이지만
 3 phase bone scan은 약물 주입 후 계속 촬영한다.
 1) 3 phase 21ま, 25Pま, 25ま, 26Pま
 ① 1상 : Perfusion (intravascular) 주입하자마자 바로. 동맥혈로 퍼져 관류스캔
-② 2상 : Bloodpool (extravascular) 몇 분 더 있다가. capillary pool 스캔
+② 2상 : Blood pool (extravascular) 약 5분 후. capillary pool 스캔
 23pf) Hyperemic한 곳을 찾아낼 수 있다.
 ③ 3상 : bone (뼈에 침착) 마지막, 일반적인 평범한 뼈 스캔 20ま23ま
-ex. of 3phase bone scan ( osteoblast uptake도 높은데 피도 잘 가고 있다면 최근 다쳤을 가능성 높다 )
+Three phase를 오더하면 환자를 눕혀 놓고 주사하면서 바로 1상을 찍고, 약 5분 뒤 2상(혈액풀)까지 찍은 다음 '쉬다 오세요' 하고 3~4시간 후에 3상을 찍는다. 보통 뼈스캔은 3상만 찍는 것이다.
+ex. of 3phase bone scan (osteoblast uptake도 높은데 피도 잘 가고 있다면 최근 다쳤을 가능성 높다)
 1, 2상은 혈류 증가를 보는 것. 골절이 일어나도 2~3달 후까지 병변으로의 혈류증가가 지속되지는 않음.
 - 1상때 20ま콩팥에 섭취가 보이고, 1,2,3상 때 L3에 섭취가 증가한 것이 보인다.
-- 아직 혈류, 혈액 풀, 뼈 섭취가 증가 돼있는 뼈(L3 vertebra), 손상이 남아있는게 보인다. 23ま
-- 최근에 생긴 골절은 1,2,3 상 모두 증가.
+- 아직 혈류, 혈액 풀, 뼈 섭취가 증가돼 있는 뼈(L3 vertebra), 손상이 남아 있는 게 보인다. 23ま
+- 최근에 생긴 골절은 1,2,3 상 모두 증가. 26카훗
 - recent/old fx. 를 감별하기 위해 3상 스캔을 실시한다.
 - T12은 혈액풀(2상)이 증가하였지만 L2,3는 증가하지 않았다. 아래에 있는 거는 진짜 오래된 것이고 위에 있는 거는 아직 혈액이 가고 있는 최근 손상임을 알 수 있다.
 - 손상 2달 이내 경우 2상에서 증가 소견 관찰된다고 대략적으로 생각하면 된다.
 - Kidney도 관찰 가능하다.
-2) Active osteomyelitis (1,2,3상-관류, 혈액풀, 뼈섭취 모두 증가) (Quiz) 19ま
+1상은 동영상으로 찍어서 한 컷에 시간을 많이 들이지 못해 영상이 흐리다. 2상을 먼저 보고 1상을 보면 도움이 된다.
+2) Active osteomyelitis (1,2,3상-관류, 혈액풀, 뼈섭취 모두 증가) (Quiz) 19ま26카훗
 1,2,3상 전부 증가했다고 모두 최근의 fracture는 아니다.
 급성 골수염인 경우 발뒤꿈치에 단 한 번도 trauma나 수술 한 적이 없었지만 1,2,3 상 모두 증가되어 있었다.
 매우 대표적인 소견.
-3) Cellulitis 봉와직염 (관류,혈액풀은 증가, 뼈섭취 정상범위) (Quiz) 26Pま
+3) Cellulitis 봉와직염 (관류,혈액풀은 증가, 뼈섭취 정상범위) (Quiz) 26Pま26카훗
 <Perfusion> <Blood pool> <delay image>
 뼈는 괜찮지만 1상, 2상 때 right calf만 uptake가 많은 것을 보아 관류 차이가 심한 것을 알 수 있다.
 3상 때는 뼈 섭취 차이가 그렇게 크게 보이지 않는다.
 →뼈 쪽에는 차이가 심하지 않지만 연부 조직에는 관류, 혈액풀 차이가 큰 염증 소견을 보인다. 뼈 섭취는 정상.
 →1,2상만 증가할 경우 뼈 문제가 아닌 연부 조직 문제이다.
-4) Osteonecrosis (diabetic foot) (혈액순환 x osteoblast activity x) (Quiz)
+4) Osteonecrosis (diabetic foot) (혈액순환 x osteoblast activity x) (Quiz) 26카훗
 1,2,3상 내내 발가락이 안 보인다. Amputation 환자인 줄 알았는데 엑스레이 상에서는 발가락 뼈가 보인다.
 발가락 뼈가 괴사된 상태이다.
 → 피도 안 가고, bone remodelling이 전혀 일어나고 있지 않아 osteonecrosis, 즉 죽은 뼈가 된 것을 알 수 있다.
@@ -228,38 +255,39 @@ Amputation해야 한다.
 - 1,2,3상 모두 감소
 5) Active arthritis
 A환자는 정상, B환자는 active arthritis 환자.
-전신으로 혈액풀 영상을 얻기 위해 2상만 찍기도 한다. B환자는 어깨, 무릎, 발목, 손목, 팔꿈치 등 여러 관절들에서 혈액풀이 관찰된다. extravascular bone tracer을 보여준다. (Active inflammation)
+전신으로 혈액풀 영상을 얻기 위해 2상만 찍기도 한다. B환자는 어깨, 무릎, 발목, 손목, 팔꿈치 등 여러 관절들에서 혈액풀이 관찰된다. extravascular bone tracer를 보여준다. (Active inflammation)
 정상의 경우 관절 부위의 혈액풀(2상)은 증가되어 있지 않다.
 = active한 Multiple arthritis 소견이다.
-2, 3상 동안 손에 작은 관절들을 침범한 것을 볼 수 있음
+2, 3상 동안 손의 작은 관절들을 침범한 것을 볼 수 있음
 관절염 evaluation 시 혈액 풀 영상 가지고 판단할 수 있다.
 영상화해서 환자에게 active한 곳이 어딘지 보여줄 수 있다.
 Chronic arthritis는 혈액 풀이 증가되어 있지 않다.
 손발을 따로 찍지 않으면 희미해서 제대로 된 평가가 어렵다.
 6) CRPS (active phase, 오른쪽에 증상있다. bone scan으로 명확한 진단은 할 수 없다)
-- CRPS에서도 연산화 가능 : 교감신경긴장도 변화에 따라 perfusion이 달라지므로
+- CRPS에서도 영상화 가능 : 교감신경긴장도 변화에 따라 perfusion이 달라지므로
 (그러나 시기에 따라 소견이 다양함)
 3. Bone scan 외
 1) SPECT
 • Single Photon Emission Computed Tomography (SPECT)
 X ray & CT 관계 = Scan & SPECT 관계
 scan은 앞,뒤를 일반 카메라로 찍은 것과 같다. SPECT는 위 사진 같은 scan을 CT처럼 단층 촬영 해준다.
-구조가 복잡한부분 (skull base, vertebra, pelvis)관찰 할 때 찍는다. (핵의학에서 CT 라고 말씀하심)
+구조가 복잡한 부분 (skull base, vertebra, pelvis)관찰 할 때 찍는다. (핵의학에서 CT 라고 말씀하심)
 2) SPECT/CT
-23pf) SPECT는 감마영상 단층촬영, CT와 함께 붙여져 있는 기계로 fusion해서 볼 수 있다.
+SPECT/CT는 요즘 대부분 SPECT 뒤에 CT가 붙어 있는 기계로, 앞에서 SPECT를 찍고 뒤에서 CT를 찍어 fusion해서 본다.
 39/M Tc-99m HDP
 왼쪽) 표시된 부분이 병변 의심 부위이다. 이 부분의 SPECT/CT를 얻는다.
 오른쪽) uptake를 color로 바꿔 CT와 fusion하여 관찰한 이미지. 노란 부분에서 right pubic bone에 uptake 증가된 것 확인 가능
+SPECT/CT를 찍으면 해당 부위의 anatomy, 위치를 훨씬 더 잘 파악할 수 있다.
 일반 Bone scan에서는 왼쪽 무릎이 거의 정상처럼 보임
 SPECT/CT는 일반 bone scan보다 훨씬 예민해 섭취 증가 관찰 가능
 <정리> 25Pま, 26Pま
 bone scan은 osteoblastic activity를 보여준다. 23ま
 3 phase bone scan을 찍을 수 있는데
 1,2상만 증가 : 뼈는 괜찮으나 연부조직에 염증 있는 cellulitis를 의미
-1,2,3상 다 증가 : recent fracture나 osteomyelitis(구분X) 23ま
+1,2,3상 다 증가 : recent fracture나 osteomyelitis(구분X) 23ま 26카훗
 23pf) ex. NS에서 최근 수술을 해서 뼈를 만져놨다. 치료를 위해 뼈를 자르고 붙여서 recent fx. 를 만들었는데 오염이 생겼다면, 오염 여부를 어떻게 확인할까?
 - recent fracture나 osteomyelitis는 1,2,3상 다 증가한다. bone scan만으로 둘을 구분할 수 없다.
-26pf) 정형외과에서 수술을 했는데 염증이 생겼다. 이 염증이 살에만 있는지 뼈까지 염증이 있는지에 대한 평가가 매우 중요하다. 하지만 일반 삼상뼈스캔에서는 감별이 불가능하다. 골수염일때도 3상에서 전부 증가하고 뼈 수술시도 뼈 섭취가 증가하여 구분이 불가능하다. 이럴 때 어떻게 구분해야하나
+26pf)정형외과에서 수술을 했는데 염증이 생겼다. 이 염증이 살에만 있는지 뼈까지 염증이 있는지에 대한 평가가 매우 중요하다. 하지만 일반 삼상뼈스캔에서는 감별이 불가능하다. 골수염일때도 3상에서 전부 증가하고 뼈 수술시도 뼈 섭취가 증가하여 구분이 불가능하다. 이럴 때 어떻게 구분해야 하나?
 -> WBC/Bone marrow SCAN을 찍자! 25Pま
 4. WBC scan & Bone marrow scan 19Pま
 1) WBC scan(Tc-99m HMPAO)
@@ -277,9 +305,9 @@ WBC가 정상적으로 나타나는 부분 : RES시스템인 간, 비장에 망�
 -> bone marrow scan(오른쪽)에서 정상적 골수 섭취가 보임
 2) Bone marrow scan
 왜 백혈구 스캔으로 해결되지 않고 골수 스캔까지 찍나?
-- Radiolabeled WBC는 조혈골수에도 정상적으로 섭취되기 때문
+- Radiolabeled WBC는 조혈골수에도 정상적으로 섭취되기 때문 26카훗
 - Prior infection, fracture, orthopedic hardware등으로 인하여 조혈골수의 분포가 변하는 경우가
-있으므로 해당 경우에는 Bone marrow scan을 함께 시행하여 WBC scan을 평가하는것이 추천됨.
+있으므로 해당 경우에는 Bone marrow scan을 함께 시행하여 WBC scan을 평가하는 것이 추천됨.
 -같은 부분에 섭취가 있는 것을 보고 OM 때문이 아닌 bone marrow expansion 때문이라고 생각할 수 있지만 무릎은 복잡한 구조이기 때문에 SPECT/CT도 찍어봄
 21Pま (정리)
 1. WBC 섭취 = bone marrow scan 섭취
@@ -289,49 +317,58 @@ WBC가 정상적으로 나타나는 부분 : RES시스템인 간, 비장에 망�
 marrow scan상 섭취없음
 → WBC섭취는 염증에 의한 소견이었음을
 시사함(골수염 등).
-25) 노란색 화살표: WBC 섭취는 있는데 bone marrow 섭취는 없는 것으로 보아 marrow inflammation이 있다는 것을 알 수 있다. 즉, OM이 있다는 얘기.
-백혈구 스캔과 골수 스캔은 서로 다른 날에 찍어야 한다 26Pま
+노란색 화살표: WBC 섭취는 있는데 bone marrow 섭취는 없는 것으로 보아 marrow inflammation이 있다는 것을 알 수 있다. 즉, OM이 있다는 얘기. 26카훗
+26pf) 반대로 WBC 섭취와 골수 스캔 섭취가 둘 다 있으면 알 수 없는 상황이 된다. 정상 골수에 의한 섭취일 수도 있고 OM이 같이 있을 수도 있어 난감하다. 최근에도 이런 케이스가 있었다.
+백혈구 스캔과 골수 스캔은 둘 다 technetium을 labeling해서 찍는 검사이므로 서로 다른 날에 찍어야 한다 26Pま26카훗 “의미심장하죠?”
+26pf) 반감기가 6시간이기 때문에 같은 날 찍어버리면 겹치게 된다. 6시간이 지난다고 하더라도 많은 양이 남아있기 때문에 우리 병원에서는 48~72시간 정도 텀을 두고 두 번째 사진을 찍는다.
 23검안) 올해는 48~72시간, 약 3일 정도의 간격을 두고 찍으면 된다고 말씀하셨습니다.
-25검) 올해는 하루 간격으로 찍는다고 말씀하셨습니다. 같은 날만 아니면 괜찮을 것 같습니다..
-26) 반감기가 6시간이기 때문에 같은 날 찍어버리면 겹치게 된다. 6시간이 지난다고 하더라도 많은 양이 남아있기 때문에 우리 병원에서는 48~72시간 정도 텀을 두고 두 번째 사진을 찍는다.
+25검안) 올해는 하루 간격으로 찍는다고 말씀하셨습니다. 같은 날만 아니면 괜찮을 것 같습니다..
 3) Bone Scan의 한계점 22, 23ま, 25Pま
 • Not hot for every lesion (Bone marrow, osteolytic activity 강한 부위와 같이 침착되기 힘든 곳도 있다. cortex, osteoblastic activity 강한 부위에 침착되기 때문)
 • Sensitivity of bone scan is low when the lesions are
 – Bone marrow lesion (ex. Lymphoma) (Quiz)
 – Tumors that are predominantly osteolytic (such as multiple myeloma, RCC) (Quiz)
 (∵ Marrow와 osteolysis는 osteoblastic activity가 없어서)
+26pf) RCC나 multiple myeloma는 뼈를 녹이는 식으로 침범해서 bone scan에서는 섭취가 지워지는 쪽으로만 보이기 때문에 놓치기 쉽다. Bone scan은 cortex lesion, osteoblastic lesion에 sensitive하다.
 37/F S/P breast cancer osteolytic lesion은 bone scan에서 안보임.
-bone scan에서 살짝 패인거 같아 FDG-pet ct검사(오른쪽 아래 그림) 결과 meta된 암이 뼈를 갉아먹고 있음.
-bone meta가 언제나 bone scan hot scan hot uptake하는 것은 아니다.
-->osteolytic한 bone meta가 가능하다. 21Pま
+bone scan에서 살짝 패인 것 같아 FDG PET/CT검사(오른쪽 아래 그림) 결과 meta된 암이 뼈를 갉아먹고 있음.
+bone meta가 언제나 bone scan에서 hot uptake를 보이는 것은 아니다.
+->osteolytic한 bone meta가 가능하다.
+21Pま
 meta.된 암
+옆에 살짝 증가된 섭취는 spinous process가 부딪히거나 degenerative change가 생겨도 비슷하게 보이는 경우가 꽤 흔해서, 잘못하면 놓치기 쉽다.
 5. PET/CT
 1) FDG PET/CT
 25) PET/CT는 기계고, tracer가 FDG이다. 즉, 택시가 FDG이고 radiation은 F-18이다.
-(1) FDG? Fluorodeoxyglucose = Analogue of glucose (Quiz)
+(1) FDG? Fluorodeoxyglucose = Analogue of glucose (Quiz) 26카훗
 FDG는 glucose analogue기 때문에 glucose 대사가 증가된 부위의 uptake가 증가한다. 즉, 염증일 때도 cancer일 때도 증가한다. 두 개 구분은 불가능하다.
+26pf) FDG 섭취가 증가했다면 무조건 세 가지 중 하나이다: 생리적 섭취, cancer, inflammation. PET/CT 중에서는 FDG PET/CT를 가장 많이 찍는다.
 (2) PET/CT? 양전자를 방출하는 것들 (예: F-18)을 촬영하는 단층영상 기기인데, CT랑 fusion 영상을 얻을 수 있음
-첫 번째) 48세 정상 남자. 뇌에서 정상적으로 glucose를 쓰기 때문에 FG도 잘 들어간다. 극히 적은량이 들어가는거라 뇌에 영향을 끼치지는 않는다.
+첫 번째) 48세 정상 남자. 뇌에서 정상적으로 glucose를 쓰기 때문에 FDG도 잘 들어간다. 극히 적은 양이 들어가는거라 뇌에 영향을 끼치지는 않는다.
 두 번째) 74세 gastric cancer with hepatic metastasis. 신장이식을 받은 환자여서 신장이 하복부 쪽에 위치한다.
-세 번째) 70세 정형외과에서 수술한 지 얼마 안된 환자. 보형물이 들어가 있어 정상적인 inflammation이 보인다.
+세 번째) 70세 정형외과에서 수술한 지 얼마 안 된 환자. 보형물이 들어가 있어 정상적인 inflammation이 보인다.
 네 번째) 71세 lung cancer multiple metastasis. brain 쪽 uptake가 적은 이유는 cancer가 너무 많아 뇌로 가야 하는 것들이 상대적으로 줄어들었기 때문.
 이런 것들을 평가하기 위해 찍는 것이 FDG PET/CT이다. 정말 많이 찍는다.
 2) bone PET (F-18 NaF PET : 불화나트륨)
-γ-ray를 내뿜는 Tc-99mHDP scan은 bone scan으로 찍고 양전자를 내뿜는 F-18 NaF를 tracer로 Bone PET을 찍는다.
+γ-ray를 내뿜는 Tc-99m HDP scan은 bone scan으로 찍고 양전자를 내뿜는 F-18 NaF를 tracer로 Bone PET을 찍는다.
 F-18을 Na과 붙여 불화나트륨을 만든다.
-같은 환자에서 bone scan, Bone Pet, FDG PET 찍은 case
-같은 환자의 소견상 불화나트륨을 붙인 tracer를 사용하여 PET를 찍은 경우 resolution이 훨씬 좋아서 더 자세히 볼 수 있음. (보이지 않던 갈비쪽 병변, 골반 내 병변 등을 더 잘 확인 할 수 있음)
-파란 표시는 bone scan에서는 안 보이지만 F-18 NaF PET에서 보이는 병변
-빨간색 표시는 F-18 NaF PET에서 보이지만 FDG PET에서는 안 보이는 병변으로 osteoblastic activity는 높지만 포도당 대사는 높지 않다.
-그러나 NaF-PET이 더 비싸서 Bone scan을 더 많이 찍음
-똑같은 환자에서 젤왼쪽(bone scan)그림과 비교했을 때 오른쪽(bone-PET)에서 골반부위 검은색병변이 더 자세히 보인다.
-23pf) 포도당 대사만 증가되어 있고 osteoblastic activity가 없는 meta는 FDG PET에서만 보인다.
-Osteoblastic activity가 있으면 Bone scan이든 Bone PET이든 보인다.
+■ 같은 환자에서 bone scan, Bone PET, FDG PET을 찍은 case
+① Bone scan vs Bone PET(F-18 NaF)
+- 둘 다 osteoblastic activity를 봄 → osteoblastic activity가 있으면 bone scan이든 Bone PET이든 보인다
+- Bone PET: 불화나트륨(NaF)을 붙인 tracer로 PET을 찍음 → resolution이 훨씬 좋아 더 자세히 보임
+- 제일 왼쪽(bone scan)과 비교하면 오른쪽(Bone PET)에서 골반 부위 검은 병변이 더 자세히 보임
+- 보이지 않던 갈비뼈 쪽 병변, 골반 내 병변 등을 더 잘 확인할 수 있음
+- 단, NaF-PET이 더 비싸서 실제로는 bone scan을 더 많이 찍음
+② Bone PET vs FDG PET
+- F-18 NaF PET에서는 보이지만 FDG PET에서는 안 보이는 병변 = osteoblastic activity는 높지만 포도당 대사는 높지 않은 병변
+- FDG PET은 포도당 대사를 봄
+- 23pf) 반대로 포도당 대사만 증가되어 있고 osteoblastic activity가 없는 meta는 FDG PET에서만 보인다
+→ 26pf) 무슨 tracer를 썼느냐에 따라서 보이는 게 완전히 달라진다
 Bone scan : γ-ray(Tc-99m) + HDP / osteoblastic activity
 Bone PET : 양전자(F-18) + NaF / osteoblastic activity
 FDG PET : 양전자(F-18) + FDG(glucose analogue) / 포도당 대사
 ★<정리> 25Pま, 26Pま
--bone scan은 Tc-99m HDP과 같은 bone seeking agent를 labeling해서 찍는다.
+-bone scan은 Tc-99m HDP와 같은 bone seeking agent를 labeling해서 찍는다.
 -주사 후 3-4시간 이후에 찍고 금식도 필요 없다.
 -Very sensitive, but not specific
 -어떤 뼈 병변이든 bone remodelling, osteoblastic activity 있는 곳에는 섭취가 있다.
@@ -923,7 +960,8 @@ Even a 5% of bone turnover can be detected by bone scan (5%정도의 변화도 �
 • ex. of bone scan
 기출문제 - 18학년도
 22
-21세 남자 환자로 Left femur fracture로 4주 전 수술 받은 환자이다. 환자 이후 좌측 다리 열감 및 통증 있어 내원하였다. 사진은 환자의 병소 x-ray (A) 및 뼈스캔 (B-C-D)이다. 다음 중 옳은 설명을 고르시오.
+21세 남자 환자로 Left femur fracture로 4주 전 수술 받은 환자이다. 환자 이후 좌측 다리 열감 및 통증 있어 내원하였다
+. 사진은 환자의 병소 x-ray (A) 및 뼈스캔 (B-C-D)이다. 다음 중 옳은 설명을 고르시오.
 ① 뼈스캔에서 콩팥 섭취가 보이는 것은 비정상이다.
 ② 삼상 뼈스캔의 순서는 D-C-B로 촬영하였을 것이다.
 ③ 골절 4주는 뼈스캔에서 뼈섭취가 정상으로 돌아왔어야 하는 시기이다.
@@ -972,8 +1010,8 @@ Even a 5% of bone turnover can be detected by bone scan (5%정도의 변화도 �
 ② 본스캔을 보아 뼈종양이 강하게 의심된다.
 ③ 본스캔은 주사 후 1시간 이내에 촬영이 끝난다.
 ④ 본스캔은 골절을 진단하는데 민감도와 특이도가 높다
-⑤ 삼상
-사용하면 환부의 혈류까지 관찰할 수 있다.
+⑤ 삼상 사용하면 환부의 혈류까지 관찰할 수 있다.
+[출처] 19번 학습부 / 정아리 교수님
 [풀이] 본스캔은 뼈의 리모델링이 활발한 곳을 감지하기 때문에 골절과 뼈종양을 찾는데 유용한 검사입니다.
 골절과 뼈종양이 있는 곳은 뼈의 리모델링이 활발하기 때문에 본스캔에서 음영이 진하게 나타납니다.
 ① 골절 후 본스캔에서 정상으로 나오기까지 걸리는 시간은 골절 부위, 안정도, 손상 정도에 따라 다르기 때문에 골절 시기를 추정할 수는 없다.

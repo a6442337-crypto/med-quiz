@@ -1,0 +1,206 @@
+{
+ "lec": 6,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "변형(Deformity) — 내반·외반",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "3. Deformity(변형) 王Pま21Pま22Pま23Pま25Pま26Pま"
+   ],
+   "past_mark": true,
+   "first": 817,
+   "past": [
+    "22-31"
+   ],
+   "pm_ids": [
+    "T06-01",
+    "T06-02"
+   ]
+  },
+  {
+   "concept": "관절 동작(Motion) 용어",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "5. Motion(운동) 20ま,21ま,22ま,23Pま23ま25Pま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 919,
+   "past": [],
+   "pm_ids": [
+    "T06-03",
+    "T06-04"
+   ]
+  },
+  {
+   "concept": "MRI(연부조직·골 내 변화)",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "4) MRI 20ま, 22Pま, 23ま, 25ま, 26Pま → Specifity 가 높다 23) 척추 사진 언급"
+   ],
+   "past_mark": true,
+   "first": 1295,
+   "past": [],
+   "pm_ids": [
+    "T06-05",
+    "T06-06"
+   ]
+  },
+  {
+   "concept": "Salter의 치료 일반 원칙",
+   "section": "정형외과적 치료 원칙",
+   "lines": [
+    "1. General principle of treatment - by Rober B. Salter 18王Pま21Pま26Pま"
+   ],
+   "past_mark": true,
+   "first": 1430,
+   "past": [],
+   "pm_ids": [
+    "T06-07",
+    "T06-08"
+   ]
+  },
+  {
+   "concept": "일반적인 Splint 방법(부목 고정 원칙)",
+   "section": "정형외과적 치료 원칙",
+   "lines": [
+    "<일반적인 Splint 방법> 17王P 18王Pま21ま,22Pま,23Pま25Pま26Pま 고정 방법이 중요"
+   ],
+   "past_mark": true,
+   "first": 1992,
+   "past": [],
+   "pm_ids": [
+    "T06-09",
+    "T06-10"
+   ]
+  },
+  {
+   "concept": "골모 세포(osteoblast)",
+   "section": "기초 과학",
+   "lines": [
+    "(2) 골모 세포(osteoblast) 26Pま: 뼈를 만드는 세포 - 골치유로 강도 증가"
+   ],
+   "past_mark": false,
+   "first": 204,
+   "past": []
+  },
+  {
+   "concept": "파골 세포(osteoclast)",
+   "section": "기초 과학",
+   "lines": [
+    "(4) 파골 세포(osteoclast) 26Pま : 뼈를 없애는 세포 - 정상 뼈 모양 만듦"
+   ],
+   "past_mark": false,
+   "first": 208,
+   "past": []
+  },
+  {
+   "concept": "골의 성장(연골내·막내 골화)",
+   "section": "기초 과학",
+   "lines": [
+    "8. 골의 성장 ま 26Pま (또는 골절이 된 이후 골의 유합 과정)"
+   ],
+   "past_mark": false,
+   "first": 393,
+   "past": [],
+   "pm_ids": [
+    "T06-11",
+    "T06-12"
+   ]
+  },
+  {
+   "concept": "울프 법칙(Wolff's law)",
+   "section": "기초 과학",
+   "lines": [
+    "3) 울프 법칙(Wolff's law) ★ 21Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 441,
+   "past": [],
+   "pm_ids": [
+    "T06-13",
+    "T06-14"
+   ]
+  },
+  {
+   "concept": "초자 연골(Hyaline cartilage)",
+   "section": "기초 과학",
+   "lines": [
+    "(1) 초자 연골(Hyaline cartilage) : 가장 1차적인, 중요한, 비싼 연골 26Pま"
+   ],
+   "past_mark": false,
+   "first": 493,
+   "past": []
+  },
+  {
+   "concept": "응력-변형률 곡선 (stress-strain curve)",
+   "section": "기초 과학",
+   "lines": [
+    "4) 응력-변형률 곡선 (stress-strain curve) 26Pま"
+   ],
+   "past_mark": false,
+   "first": 658,
+   "past": []
+  },
+  {
+   "concept": "운동범위(ROM) 측정 — 몸의 중심축 기준",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "몸의 중심축을 기준으로 판단. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1064,
+   "past": []
+  },
+  {
+   "concept": "nerve 검사",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "6) nerve 검사 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1200,
+   "past": [
+    "23-59",
+    "25-23"
+   ]
+  },
+  {
+   "concept": "목적에 따른 영상 검사(X-ray 방향·CT·MRI)",
+   "section": "정형외과적 검사 16王 25P)주로 얘기할 내용",
+   "lines": [
+    "23) 밑의 세가지 잘 알아두라고 하셨습니다 23Pま 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1367,
+   "past": []
+  },
+  {
+   "concept": "피부 치유(1차·2차 치유)",
+   "section": "정형외과적 치료 원칙",
+   "lines": [
+    "2) 피부 20Pま 26Pま 자연적 치유는 1차와 2차 치유로 나뉜다."
+   ],
+   "past_mark": false,
+   "first": 1474,
+   "past": []
+  },
+  {
+   "concept": "골절 치유(primary·secondary healing)",
+   "section": "정형외과적 치료 원칙",
+   "lines": [
+    "6) 골절 시험에 내셨습니다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1536,
+   "past": [
+    "22-58"
+   ],
+   "pm_ids": [
+    "T06-15",
+    "T06-16"
+   ]
+  }
+ ],
+ "note": "제목 오인·기호 섞인 줄(1·2·3·4·5·8·9·12·14·15·16)은 원문 보고 바로잡음. 3(MRI)·14(목적에 따른 검사)는 같은 개념으로 묶어 한 쌍만 만듦. 고른 8개념 = pm_ids가 있는 줄(★ 5개 + 골의 성장·Wolff 법칙·골절 치유). 6·7(골모·파골세포)은 골의 성장·Wolff 문항의 선지로 사용. 10·11·12·13·15(초자연골·응력-변형률 곡선·ROM·신경 검사·피부 치유)는 이번에 pm을 만들지 않음."
+}
