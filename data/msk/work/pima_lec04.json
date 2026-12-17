@@ -1,0 +1,132 @@
+{
+ "lec": 4,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "봉합선에 따른 두개골 조기유합증의 분류",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "▶ 봉합선에 따른 두개골 조기유합증의 분류 王ま 20,21,22,23ま 23, 25Pま 26Pま"
+   ],
+   "past_mark": true,
+   "first": 475,
+   "past": [
+    "25-75",
+    "23-52",
+    "22-31"
+   ],
+   "pm_ids": [
+    "T04-01",
+    "T04-02"
+   ]
+  },
+  {
+   "concept": "안와기형 분류 (hypertelorism·telecanthus·hypotelorism)",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "3) 분류 23ま 17,21,22,23,25pま 26Pま 25pf) 하나는 낼 것 같다!"
+   ],
+   "past_mark": true,
+   "first": 904,
+   "past": [
+    "23-53"
+   ],
+   "pm_ids": [
+    "T04-03",
+    "T04-04"
+   ]
+  },
+  {
+   "concept": "두개안면열 번호 (cleft numbering system 4번·7번)",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "✓Cleft 7번 : 구순열 입 옆으로 진행된 경우 23ま25ま 25Pま26Pま"
+   ],
+   "past_mark": true,
+   "first": 1011,
+   "past": [
+    "25-77"
+   ],
+   "pm_ids": [
+    "T04-05",
+    "T04-06"
+   ]
+  },
+  {
+   "concept": "하악돌출증 (mandibular prognathism)",
+   "section": "Maxillofacial bone Surgery",
+   "lines": [
+    "1) Mandibular prognathism 하악돌출증 05 07 10 11ま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 1410,
+   "past": [
+    "25-78"
+   ],
+   "pm_ids": [
+    "T04-07",
+    "T04-08"
+   ]
+  },
+  {
+   "concept": "SSRO·하악 절골 때 mental n. 손상 주의",
+   "section": "Maxillofacial bone Surgery",
+   "lines": [
+    "수술을 시행할 때 주의해야하는 구조물 : mental n. 23pま25pま26Pま",
+    "- Sagittal split ramus osteotomy (SSRO) 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1443,
+   "past": [],
+   "pm_ids": [
+    "T04-09",
+    "T04-10"
+   ]
+  },
+  {
+   "concept": "두개안면왜소증 치료: 골격 수술 뒤 연부조직",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "• 골격수술완료 후 연부조직변형을 수술 19,22Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 1128,
+   "past": [],
+   "pm_ids": [
+    "T04-11",
+    "T04-12"
+   ]
+  },
+  {
+   "concept": "두개안면왜소증(하악) vs Treacher-Collins(관골) 주병변",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "두 질병의 주된 병변이 다르다는 점 기억하기! 25Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 1148,
+   "past": [],
+   "pm_ids": [
+    "T04-13",
+    "T04-14"
+   ]
+  },
+  {
+   "concept": "Treacher-Collins 하안검 결손 동반 시 연부조직 먼저",
+   "section": "Craniofacial Surgery (두개안면수술)",
+   "lines": [
+    "• 하안검 결손이 동반된 경우에만 연부조직 재건을 먼저 시행 후 골격수술 한다. 22,23,25Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 1206,
+   "past": [],
+   "pm_ids": [
+    "T04-15",
+    "T04-16"
+   ]
+  }
+ ],
+ "dropped": [
+  "(서론) '26p 26피마 추가'는 26쪽 수정 기록 줄이라 개념 아님"
+ ]
+}

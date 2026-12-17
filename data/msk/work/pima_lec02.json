@@ -1,0 +1,100 @@
+{
+ "lec": 2,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "이분 슬개골은 상외측에 남은 정상 변이로, 골절과 감별하고 수술하지 않는다",
+   "lines": [
+    "12. Bipartite Patella 19ま20ま(사진, 치료) 23Pま25Pま26Pま",
+    "- 골절과 감별해야 함 (골절이 아니다!) 18Pま25Pま26Pま",
+    "- 절대 수술 권하면 안된다. 잘 붙지도 않는다. 20ま21Pま25Pま26Pま"
+   ],
+   "past_mark": true,
+   "past": [],
+   "pm_ids": [
+    "T02-01",
+    "T02-02"
+   ]
+  },
+  {
+   "concept": "varus·valgus는 근위부 기준 원위부가 향하는 방향으로 구별한다(valgus = 원위부가 바깥, X자)",
+   "lines": [
+    "8. 슬관절의 변형 19pま21ま23ま25pま26pま",
+    "->proximal 기준으로 distal의 방향이 어떻게 됐냐에 따라 구별 25Pま26Pま"
+   ],
+   "past_mark": true,
+   "past": [
+    "25-48"
+   ],
+   "pm_ids": [
+    "T02-03",
+    "T02-04"
+   ]
+  },
+  {
+   "concept": "1세 미만 생리적 내반은 교정할 필요 없이 관찰한다(6~7세에 성인 정렬)",
+   "lines": [
+    "- 막 태어나서는 걷지 못해 오다리처럼 휘어 있음 ➜ 엄마들이 데리고 오지만 교정 필요 없다. 21Pま 26Pま"
+   ],
+   "past_mark": true,
+   "past": [
+    "22-39"
+   ],
+   "pm_ids": [
+    "T02-05",
+    "T02-06"
+   ]
+  },
+  {
+   "concept": "슬개골 탈구는 acute traumatic·recurrent·habitual(신전형·굴곡형)·permanent 5가지로 나눈다",
+   "lines": [
+    "° 슬개골 탈구의 종류 26Pま"
+   ],
+   "past_mark": true,
+   "past": [],
+   "pm_ids": [
+    "T02-07",
+    "T02-08"
+   ]
+  },
+  {
+   "concept": "apprehension test: 슬개골을 바깥으로 밀면 빠질 것 같아 움찔 — 슬개골 재발성 탈구",
+   "lines": [
+    "< Apprehension test> 23ま25ま26Pま"
+   ],
+   "past_mark": true,
+   "past": [
+    "25-51"
+   ],
+   "pm_ids": [
+    "T02-09",
+    "T02-10"
+   ]
+  },
+  {
+   "concept": "인대 신체검사는 안 아픈 순서 ACL → PCL → LCL → MCL → meniscus로 한다",
+   "lines": [
+    "↳ ACLPCLLCLMCLmeniscus  25Pま26Pま"
+   ],
+   "past_mark": true,
+   "past": [],
+   "pm_ids": [
+    "T02-11",
+    "T02-12"
+   ]
+  },
+  {
+   "concept": "varus stress test는 LCL, valgus stress test는 MCL — 0°·30°에서 보고, 0°에서도 벌어지면 십자인대 동반",
+   "lines": [
+    "Varus : 무릎 바깥쪽 인대가 얼마나 떨어지는지 확인 26Pま",
+    "Valgus : 무릎 내측이 얼마나 벌어지는지 확인 26Pま"
+   ],
+   "past_mark": true,
+   "past": [],
+   "pm_ids": [
+    "T02-13",
+    "T02-14"
+   ]
+  }
+ ]
+}

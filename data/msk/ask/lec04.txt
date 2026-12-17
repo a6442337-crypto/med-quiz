@@ -2,6 +2,14 @@
 출제 기조의 경우, 매년 4문항씩 객관식으로 출제하시며 전반적으로 기출을 타 주시는 편입니다. 출제 부분은 비교적 골고루 출제되지만 기존에 나오던 부분에서 주로 출제됩니다. 올해 교수님께서도 수업 내용 한두번 정도 읽으면 풀 수 있을 정도록 중요한 부분에서 쉽게 내겠다고 말씀하셨습니다.
 다만, 현재 상황이 상황이다 보니 귀찮아 하시는 분들도 기출만 보는 것보다는 학습부 내용도 굵직굵직한 내용 위주로 챙겨가는게 좋을 것으로 보입니다.
 이제 어떻게 보면 메이저(?) 과목의 마지막인 근골격계학이 시작되었습니다. 여러분들 조만간 있을 방학 기간을 생각하며 조금만 더 힘내세요. 모두 파이팅입니다!!!
+<수정사항>
+4, 15, 25p 내용추가 (4p는 강의안 반영)
+3, 5, 6, 7, 8, 12, 16, 19, 23, 25, 26, 31p 내용수정
+3p 26검) 추가
+5, 8p 색깔변경
+4, 8, 13, 26, 28, 30, 31p 오타수정
+15p 사진, 16p 첨언 위치 조정
+26p 26피마 추가
 CRANIOMAXILLOFACIAL SURGERY
 Ⅰ. 두개안면부 선천성 기형
 Ⅱ. CRANIOFACIAL SURGERY
@@ -51,7 +59,8 @@ angle’s classification: 환자의 부정교합이 어떤 classification에 속
 - Class 3: 하악이 앞으로 튀어나온 상태
 ③ 입술의 위치, 웃을 때 잇몸이 보이는지
 ⓐ Interlabial gap at rest : 3.5mm 이하
-ⓑ Maxillary incisor show in repose : 3mm 이하 가만히 무표정으로 있을 때 입이 살짝 벌려지는 정도
+ⓑ Maxillary incisor show in repose : 남 3.5mm, 여 5mm 이하 가만히 무표정으로 있을 때 입이 살짝 벌려지는 정도
+26검) 교수님께서 남 5mm, 여 3mm로 말씀하셨지만, 강의안 PPT 슬라이드 노트에는 남 3.5mm, 여 5mm로 나와 있어 AI에게 물어본 결과, 여성의 상악 중절치 노출량이 남성보다 많다고 합니다. 따라서 본문은 강의안 기준으로 수정했습니다.
 ⓒ Gingival exposure on smiling : 1-2mm 이하(정상) 웃었을 때, 잇몸이 많이 보이는 정도
 =>상악골이 긴 경우 늘어남, 심하면 상악골을 잘라내고 올려서 교정하고 심하지 않으면 입술을 내려서 덮어준다.
 ④ 기타 X-ray, 치열 모형분석
@@ -87,6 +96,7 @@ cephalometry: 위의 landmark를 이어서 생긴 각도를 재서 골격, 치�
 ③ 악간고정기간의 단축
 ④ 수술 후 기도문제가 적다
 ⑤ 구강위생상태 개선
+⑥ 영양상태 개선
 ① 수술시간과 비용이 높다
 ② 부정교합에 대한 적응력 없다
 ③ 만져질 수 있다
@@ -103,7 +113,7 @@ cephalometry: 위의 landmark를 이어서 생긴 각도를 재서 골격, 치�
 ② 스트레스 실딩(너무 고정이 강해서 치유되는 뼈의 강도가 떨어지는 현상)이 적다.
 ③ 흡수되기 때문에 제거하기 위한 수술이 필요 없다. (5년 후에 저절로 녹음)
 ④ 소아에서 사용시 유리한 점이 있다.
-26pf)원래는 absorable plate도 오래 고정해주면 좋지만, 어린이의 경우에는 뼈가 성장하고 있기 때문에 빨리 녹는 plate를 서야 하므로 Rigid fixation하고 1년정도 후 뺴주는 수술을 하는 것을 선호한다
+26pf)원래는 absorable plate도 오래 고정해주면 좋지만, 어린이의 경우에는 뼈가 성장하고 있기 때문에 빨리 녹는 plate를 써야 하므로 Rigid fixation하고 1년정도 후 빼주는 수술을 하는 것을 선호한다
 rigid fixation을 하면 어린이들은 성장하며 플레이트 위로 뼈가 자라 덮어버리기도 하기에
 6개월에서 1년 후에 빼줘야 하지만 absorbable plate system은 제거 수술을 할 필요가 없는 게 장점.
 5) 뼈의 구조상의 차이점
@@ -136,8 +146,8 @@ rigid fixation을 하면 어린이들은 성장하며 플레이트 위로 뼈가
 A : Ⅰ,Ⅱ (안와위쪽) 0~3세까지 수술할 수 있는 부위
 B : Ⅰ~Ⅲ (middle face까지(maxilla등)) 4~10세까지
 C : Ⅰ~Ⅴ(얼굴 아래쪽까지) 10세이상(성장끝난 후) ~18세
-25검) 위에서도 나왔던 설명 - 성장이 끝나기 전 뼈를 건드리면 변형이 올 수 있기 때문에 연령별로 수술 가능한 부분이 다름. 예를 들어 치아쪽 mandible은 10세 정도가 되어야 성장이 멈추기 때문에 그 이후부터 수술 가능.
-- 수술은 뼈가 완전히 성장한 뒤에만 가능하므로 위와 같이 연령별로 수술 가능한 부위가 나누어짐. 하악골이 가장 늦게 발달, 따라서 하악골은 10세 이후 성장이 완전히 멈췄을 때 수술한다.
+위에서도 나왔던 설명 - 성장이 끝나기 전 뼈를 건드리면 변형이 올 수 있기 때문에 연령별로 수술 가능한 부분이 다름. 예를 들어 mandible은 가장 늦게까지 성장하므로 보통 성인이 된 후 수술.
+- 수술은 뼈가 완전히 성장한 뒤에만 가능하므로 위와 같이 연령별로 수술 가능한 부위가 나누어짐. 하악골이 가장 늦게 발달, 따라서 하악골은 성장이 완전히 멈췄을 때 수술한다.
 - 위에서 아래로 갈수록 늦은 나이에 수술 가능함. 늦게까지 성장하는 부위 는 빨리 수술하면 안된다!
 II. Craniofacial Surgery (두개안면수술)
 0. Introduction
@@ -145,7 +155,7 @@ II. Craniofacial Surgery (두개안면수술)
 조기봉합된 cranial bone을 뼈가 잘 자랄 수 있도록 잘라주거나 벌려주는 수술을 19세기 말 부터 시행했다는 정도만 알면 됨.
 - 19세기 말 Lannelogue : 두개골 봉합선 선상절제
 - 1951년 Gillies : Crouzon disease의 Le Fort 3 전진술 21Pま
-Le Fort 1,2,3 fracture line을 모두 설명해주셨는데 해당 그림은 14pg에 있습니다.
+Le Fort 1,2,3 fracture line을 모두 설명해주셨는데 해당 그림은 15pg에 있습니다.
 - 1967년 Tessier : 두개강을 통한 전두개와 및 안와골 수술
 2) 두개안면수술의 기본원칙
 • Inconspicuous scar : 가능한 눈에 띄지 않는 부위를 절개해 두개안면골격을 충분히 노출
@@ -157,7 +167,7 @@ Le Fort 1,2,3 fracture line을 모두 설명해주셨는데 해당 그림은 14p
 • Rigid fixation : 뼈를 단단히 고정시킨다.
 • After reconstruction of the framework, soft tissue reconstruction was done
 : 뼈대를 먼저 재건, 그 다음에 연조직을 복원 19Pま
-예외 - 안와기형: soft tissue를 먼저 교정하고, 그 후 뼈대를 재건함 (차이점 강조하셨습니다) 23Pま
+예외 - 하안검 결손: soft tissue를 먼저 재건하고, 그 후 골격수술 (차이점 강조하셨습니다) 23Pま
 • Team approach : 신경외과, 소아과, 성형외과, 치과, 영양팀 등 함께 수술
 • Follow up 수술해도 2차적인 기형문제, 다른부분 수술 때문에 꾸준한 follow up 필요함
 • Secondary operation was necessary : 소아에서는 수술을 여러 번 시행. (한번으로 잘 안 끝남)
@@ -185,7 +195,7 @@ Le Fort 1,2,3 fracture line을 모두 설명해주셨는데 해당 그림은 14p
 - 원인 모르게 cranial vault와 cranial base에 있는 하나 또는 그 이상의 suture line이 생후 몇 개월 내에 유합해 버려서 두개골과 뇌조직의 성장에 장애를 초래하는 선천성 기형
 정상시기 전에 suture line이 닫히게 되면 머리에 기형이 생기는데 어떤 봉합선이 붙느냐에 따라서 두개골 변형이 달라지기 때문에 둘을 연결시켜서 알고 있어야 한다.
 - 이마 봉합선: 9개월에 가장 먼저 닫힘
-- 시상봉합선 (sagittal sinus): 남자는 16~18세, 여자는 14~16세로 가장 늦게 닫힘
+- 시상봉합선 (sagittal suture): 남자는 16~18세, 여자는 14~16세로 가장 늦게 닫힘
 ※ 두개봉합선과 정상적인 팽창
 두개골이 조기융합되면 보상적으로 다른 쪽이 더 자라게 되어 그에 따른 변형이 발생함
 - 어릴 때는 x-ray상 정상적으로 suture부위가 까맣게 나옴
@@ -206,7 +216,7 @@ lambdoid suture 모두 읽으셨습니다.
 3) 기능적 문제점
 (1) Increased ICP : ① Papilledema
 ② Optic atrophy
-③ Visual acticity decrease
+③ Visual acuity decrease
 (2) Hydrocephalus
 (3) Mental retardation (2차적 영향)
 ▶ 봉합선에 따른 두개골 조기유합증의 분류 王ま 20,21,22,23ま 23, 25Pま 26Pま
@@ -328,7 +338,7 @@ frontal bone이 안 자라면 앞쪽을 깨고 앞쪽에 frontal bar를 만들�
 요즘에는 해당 뼈를 monobloc으로 통째로 앞으로 끌어내는 수술을 하는 추세
 여러 개의 봉합선이 다 붙은 경우
 (clover leaf deformity 등)
-심한경우, 큰 기둥만 남겨놓고 나머지 bone을 다 뜯어냄. Scalp를 다 깨고 벌려 놓으면 중간중간 비어있는 부분(노란 원)은 dura에서 재생이 돼서 remodeling됨
+심한경우, scalp를 젖힌 뒤 큰 기둥만 남겨놓고 나머지 bone을 다 깨서 벌려 놓으면, 중간중간 비어있는 부분(노란 원)은 dura에서 재생이 돼서 remodeling됨
 2. 두개골 조기유합 증후군 지금까지 본 것은 산발성. 지금부터는 유전적으로 발생하는 증후군에 대해서 봄. 여러 유전적 요인에 의해 발병, 여러 증상이 동시에 나타남
 1) 정의
 두개골 조기유합증이 두개골뿐 아니라 얼굴까지 영향을 미쳐서 중안면의 발육이 저해되고 함몰되어서 개구리와 같은 얼굴모습을 초래
@@ -341,7 +351,7 @@ frontal bone이 안 자라면 앞쪽을 깨고 앞쪽에 frontal bar를 만들�
 ⓑ 안구돌출증:
 ⓒ 중안면부 함몰
 - orbital hypertelorism 머리뼈가 자라지 않아 눈이 튀어나와 보임
-- Class Ⅲ malocclusion 가운데얼굴이 함몰되어 상대적으로 하악이 튀어나옴 (pseudopronatism) 19Pま
+- Class Ⅲ malocclusion 가운데얼굴이 함몰되어 상대적으로 하악이 튀어나옴 (pseudoprognathism) 19Pま
 - High arched palate
 cf) class Ⅰ malocclusion: neutral (정상)
 25검) 여기서 정상이라함은 하악/상악의 위치가 정상이란거지 Class 1도 부정교합은 맞습니다.
@@ -362,6 +372,7 @@ class Ⅲ malocclusion: 하악이 튀어나옴.
 : 쪼개서 빼내지 않고 한 덩어리 통째로 빼내는 것
 cf) 쪼갠 경우 frontofacial advancement라고 부름.
 26pf)수술이 쉽지 않아 우리나라에서는 거의 시행하지 않는다
+얼굴뼈가 두개골과 연결되어 있고 바로 안쪽이 brain이라 어려움. 전국에 하는 사람이 10명도 안 됨
 (2) Frontal bone advancement + Le FortⅢ advancement 20,22Pま
 중안면부 함몰이 있는 경우 suture line을 osteotomy를 통해 앞으로 빼줌
 수술 전 수술 후
@@ -376,7 +387,7 @@ Lefort III : fronto-zygomatic bone부위까지 골절이 있는 경우, midface�
 - 시각 자체가 바깥으로 밀림
 1) 안와기형의 정의
 5-8주 사이의 발육이상이 있을 때 발생
-2) 진단 : IOD(Inter orbital distance, 양쪽 안구의 안쪽 벽 사이를 잇는 최단거리) 측정 CT의 horizontal view에서 측정
+2) 진단 : IOD(Inter orbital distance, 양쪽 안와의 안쪽 벽(medial wall) 사이를 잇는 최단거리) 측정 CT의 horizontal view에서 측정
 horizontal view
 ※ IOD 정상수치
 출생시: 16mm
@@ -385,13 +396,13 @@ Adult : 25mm(여), 28mm(남)
 ※ 수술시기 : 3-5세
 3) 분류 23ま 17,21,22,23,25pま 26Pま 25pf) 하나는 낼 것 같다!
 medial canthal tendon이 끊어지면 눈이 바깥으로 밀림
-Telecanthus(내안각 격리증)
+Telecanthus(내안각 격리증) tendon 문제
 - 내안각의 위치가 바깥으로 빠짐, pupil의 위치 정상, 몽고주름 때문에 실제보다 멀어져 보임
 - 외상 등의 이유로 눈을 잡는 med. canthal tendon이 잘려서 내안각이 둥그래지면서 멀어진다.
-Hypertelorism telecanthus와 다르게 눈 모양은 정상
+Hypertelorism bone 문제
 - 내안각의 위치가 바깥으로 빠짐, pupil의 위치 외측, 눈 사이 자체가 멂
 - 안와골자체가 커서 안와사이가 멀어져 보임
-telecanthus는 tendon이, hypertelorism은 bone이 문제
+(telecanthus와 다르게 눈 모양은 정상)
 Unilateral hypertelorsim
 - 한쪽에서 발생한 hypertelorism
 Hypotelorism
@@ -441,7 +452,7 @@ cleft 4(m/c), cleft 7이 가장 흔한 형태라고 하시면서 두가지 기�
 - 양안격리증
 - Treacher-Collins syndrome : 6,7,8번 안면열이 동시에 양측성으로 생김
 - 두개안면왜소증: 제 7번 안면열
-- Goldenhar syndrome : 두개안면왜소증, epibulbar dermoid, 선천성 척수기형이 동반
+- Goldenhar syndrome : 두개안면왜소증, epibulbar dermoid, 선천성 척추기형이 동반
 pf)두개안면열을 포함하는 syndrome이 이런 것들이 있다 정도만 이해하고 넘어가면 될 것 같아요
 5) 치료
 • 목표 : 침범되어 있는 각 해부학적 층별로 조직결손을 메워주는 것
@@ -533,7 +544,7 @@ Treacher-Collins 증후군
 ③ 선천성 얼굴기형 중 2위
 ④ 제7번 얼굴갈림증
 ① 신경능선세포의 불충분한 증식으로 양쪽 위턱돌기와 아래턱돌기의 근위부 유래구조의 발육부전
-② 광대뼈 없거나 매우 작음, 아래턱증,
+② 광대뼈 없거나 매우 작음, 소하악증,
 가운데귀결손, 입천장갈림증 발생
 ③ 양측성
 ④ 제 6,7,8 번 얼굴갈림증
@@ -585,7 +596,7 @@ A : 상악골에서 가장 들어가 있는 부분
 B : 하악골에서 가장 들어가 있는 부분
 ANS : anterior nasal spine
 PNS : posterior nasal spine
-Gn : Gonion
+Go : Gonion
 - SNA, SNB, ANB와 같은 각도를 측정하여 부위가 들어가 있는지/나와 있는지 판단
 25pf) 이정도만 알고 있으면 되고 환자의 SNA를 재는 것과 같은 문제는 출제하지 않는다.
 25검) 주요 Landmark를 기준으로 해서 각도를 측정한 후 상악이 들어가서 생긴 부정교합인지, 하악이 튀어나와서 생긴 부정교합인지 등을 확인할 수 있습니다.
@@ -599,13 +610,13 @@ cephalometry 19Pま X-ray사진상 계측점을 찍어서 측정
 4) 치아교정술
 - 악안면 수술 대상자들은 치아 occlusion(교합)이 안맞는 경우가 많아 수술전 교정을 먼저 한다.
 - prognathism(턱나옴증)같은 경우, 먼저 치아의 방향을 정상 위치로 맞춰준 뒤 (위 그림 상 윗니는 집어넣고, 아랫니는 앞으로 뺌), 뼈를 깨 턱을 안으로 집어 넣으면 어금니와 상하악의 위치가 맞게 됨.
-- 하악을 넣어줘야 하는 경우에 아래쪽 치아 두 개정도를 빼야 하는 경우도 있음.
+- 하악을 넣어줘야 하는 경우에 아래쪽 치아 하나를 빼야 하는 경우도 있음.
 ※ 수술전 교정치료의 필요성 25Pま
 A 하악이 튀어나와서 아래쪽 치아가 들어가있고, 위쪽 치아는 튀어나오는 식으로 보상성으로 성장.
 치아의 방향을 바꿔줘야 씹을 수 있기 때문에 교정치료와 bone surgery 함께 시행한다.
-치아 교정기간이 최소 2년 정도 걸리는데, 교정치료하고 악안면 수술하고, 수술하고 나서 또 교정치료를 해야하는데 이 기간만 4년이 걸린다. 따라서 요즘에는 수술을 먼저하고 후에 교정치료를 해 교정기간을 단축 시도하기도 한다. 즉, 양악수술 할때는 교정치료가 동반된다고 알고 있으면 될 것 같습니다.
-B 교정을 하니 치아는 정상적으로 교정되었지만 아래턱이 돌출되어 저작이 불가함
-C 양악 수술을 한 후의 정상 치아 위치
+교정치료하고 악안면 수술하고, 수술 후 또 교정치료를 해야 해서 최소 2년이 걸린다. 따라서 요즘에는 수술을 먼저하고 후에 교정치료를 해 교정기간을 단축 시도하기도 한다. 즉, 양악수술 할때는 교정치료가 동반된다고 알고 있으면 될 것 같습니다.
+B(교정 후) 교정을 하니 치아는 정상적으로 교정되었지만 아래턱이 돌출되어 저작이 불가함
+C(수술 후) 양악 수술을 한 후의 정상 치아 위치
 • 심한 골격기형을 보상하기 위해 상하악 incisor가 비정상적으로 기울어져 있다.
 • 수술전 교정치료로 decompensation
 • 수술 후 알맞은 incisor occlusion을 추구
@@ -613,11 +624,11 @@ C 양악 수술을 한 후의 정상 치아 위치
 5) Type of osteotomies
 상악골은 Le Fort I osteotomy, 하악골은 SSRO를 기본으로 하여 앞으로 빼주거나 뒤로 넣어줘서 모양을 맞추는 수술을 한다.
 • Skeletal osteotomy: 뼈를 잘라서 움직여줌
-• Dentoalveolar osteotomy : 상악&하악 정상, 치아만 돌출 ⇒ 앞에 있는 alveolar bone만 바르고 발치해 교정해줌.
-• Cortical osteotomy : occlusion과 무관하게 하악이 너무 큰 경우(ex. 사각턱을 줄이고 싶은 경우) ⇒ medulla는 손대지 않고 바깥쪽 cortex만 osteotomy를 시행해 두꺼운 부분을 얇게 해줌
+• Dentoalveolar osteotomy : 상악&하악 정상, 치아만 돌출 ⇒ 앞에 있는 alveolar bone만 자르고 발치해 교정해줌.
+• Cortical osteotomy : occlusion과 무관하게 아주 심하지 않은 경우(ex. 사각턱을 줄이고 싶은 경우) ⇒ medulla는 손대지 않고 바깥쪽 cortex만 osteotomy를 시행해 두꺼운 부분을 얇게 해줌
 2. 하악골 기형
 수술방법은 모두 같다. 튀어나온 경우 안으로 넣어주면 되고 들어간 경우 밖으로 빼줌에 따라서만 살ᄍᆞᆨ 바뀐다. 수술방법은 주로 Le Fort I osteotomy와 SSRO 두가지를 통해 뼈를 맞춰준다 생각하면 된다.
-1) Mandibular prognathism 하악돌출증 05 07 10 11ま25ま
+1) Mandibular prognathism 하악돌출증 05 07 10 11ま25ま26Pま
 (1) 정의 : 아래턱의 골격이 이상적으로 비대하여 앞으로 튀어나와 있는 것
 (2) 특징
 • Class III malocclusion (3급 부정교합) 17, 21ま
@@ -662,7 +673,6 @@ Micrognatism과 microgenia의 개념 정도만 알아둘것
 - Elongation osteotomy of mandibular ramus (SSRO): 턱이 작으므로 앞으로 빼줌
 lingual osteotomy를 통해 턱을 앞으로 빼주는 모습
 뼈를 빼줘서 생긴 빈 공간에 임플란트로 치아를 넣어줘야 할 수도 있다.
-심
 3) Microgenia (작은턱끝증)
 (1) 정의
 - 아래턱 자체의 크기는 정상인데 턱끝만 덜자란 경우
@@ -674,7 +684,7 @@ lingual osteotomy를 통해 턱을 앞으로 빼주는 모습
 들어가 있는 경우와 튀어나와 있는 경우, 길거나 짧은 경우가 있다. 절골 방법은 거의 Le Fort I osteotomy로 같고 변형 4가지에 대해서 앞으로 빼주거나 뒤로 넣어주거나 하는 식으로 수술 방법이 달라짐
 1) Maxillary micrognathism-retrognathism
 (1) 정의 : 상악의 발육부전 또는 상악의 후퇴로 인해서 중안면부가
-오목하게 보이는 것 (DC face)
+오목하게 보이는 것 (dish face)
 (2) 진단
 - 윗입술이 짧고 들어가 있음
 - Midface retrusion
@@ -711,7 +721,7 @@ le fort II, III는 midface 전체가 들어가 있는 경우 한다.
 (3) 치료
 mucosa를 절개해서 윗입술을 위로 당겨줄 수 있다.
 - (심할 경우) Le Fort I vertical reduction osteotomy and bone graft 똑같은 수술, bone을 아래로 내려줘서 부족한 부분을 채워주는 수술을 함 !
-26pf)요즘에는 자신의 bone graft가 아닌 allograft라고 하는 gtaft를 이용하는 경우도 있다 하지만 자신의 조직을 이용하는 것이 가장 좋다
+26pf)요즘에는 자신의 bone graft가 아닌 allograft라고 하는 graft를 이용하는 경우도 있다 하지만 자신의 조직을 이용하는 것이 가장 좋다
 ＜ Le Fort I 절골술 > 19Pま
 같은 LeFort 1, 위치에 따라 얼굴모양 바뀜
 A) 짧은 경우: 늘림
@@ -728,7 +738,8 @@ A : 정상 서양인
 B : 정상 동양인
 C : 상악, 하악이 모두 튀어나와 있다.
 D : 하악은 안 튀어나왔으나, 입만 튀어나와 있다.
-이 경우 dentoalveolar bone만 le fort I에서 절골 해서 안쪽으로 넣어주는 수술을 한다.
+경하면 dentoalveolar bone만 절골,
+심하면 Le Fort I + SSRO
 2) Bimaxillary dentoalveolar protrusion
 - 치료 : Bimaxillary dentoalveolar setback osteotomy
 치아 뽑아야 bone잘라내고 안쪽으로 넣을 수 있다. (공간적 문제)
@@ -1588,6 +1599,7 @@ cleft 7번 16,18,19Pま
 ③ 5번
 ④ 6번
 ⑤ 7번
+[출처] 12월 9일 17번 학습부/천지선 교수님
 [풀이]
 입 옆으로 진행된 cleft - cleft number 7번, 구순열은 4번
 41. 구순열은 cleft numbering system에서 몇 번에 해당하는가?
@@ -2240,6 +2252,7 @@ class III malocclusion 아닌 것은?
 ③ Treacher collins syndrome
 ④ Cleft palate pseudoprognathism
 ⑤ Cruzon’s syndrome
+[출처] 18번 학습부 / 천지선 교수님
 [풀이]
 **class Ⅲ malocclusion은 하악 나옴, 주걱턱(prognathism)을 의미
 ① Mandibular prognathism (하악돌출증)
@@ -2275,6 +2288,7 @@ class III malocclusion 아닌 것은?
 ③ 5번
 ④ 6번
 ⑤ 7번
+[출처] 18번 학습부 / 천지선 교수님
 [풀이] 16기출과 동일합니다.
 3. 두개안면열
 (1) 정의
@@ -2294,6 +2308,7 @@ class III malocclusion 아닌 것은?
 ④ 양쪽 손발의 합지증
 ⑤ 양안격리증
 [정답] ④
+[출처] 16.12.08 16학번 학습부 17번 pp.11-12 / 천지선 교수님
 [풀이] 야마입니다. 크루존 증후군은 머리뼈봉합조기유합중, 안구돌출증, 가운데얼굴 함몰 이 세가지 임상증상을 가지고 있고, 양안격리증은 안와사이가 넓은 것으로 단순히 눈동자 사이가 넓은 걸 말하는 것은 아닙니다. 가운데 얼굴이 함몰되었으니 눌려서 안와사이가 멀어지겠죠. 사진 보시면 잊으려고해도 잊혀지지 않습니다. 손발합지증 더해진 게 Apert SD라는 것도 잊지 마세요. 옛날 야마라 대충 봤기 땜에 기억이 안나서 당황했는데 손발합지증 사진이 떠올라서 맞출 수 있었습니다.
 7) 두개골 조기유합증후군
 1) 정의 : 두개골 조기유합증이 두개골뿐 아니라 얼굴까지 영향을 미쳐서 중안면의 발육이 저해되고
@@ -2324,6 +2339,7 @@ monobloc - bloc을 하나로 하여서 통째로 빼내는 것
 ④ plagiocephaly
 ⑤ turricephally
 [정답] ③
+[출처] 16.12.08 16학번 학습부 17번 pp./ 천지선 교수님
 [풀이] 이것도 왕마! 심지어 14년 보기까지 똑같이 나왔습니다. 역대로 어떤 suture line이 조기유합되는냐에 따른 유합증을 자주 물어보고 있으니 다른 것도 잘 알아두시는 것이 좋겠습니다. suture line이 닫히면 그 이후로 성장이 안되는 거에요. 예를 들어 세로로 닫히면 옆으로 못자라니까 앞뒤로 자라고 가로로 닫히면 앞뒤로 못늘어나니까 옆으로 자라는 식으로.. 저는 사진 보면서 극단적으로 이렇게 외웠습니다.
 1. 두개골 조기유합증
 (1) 정의
@@ -2386,6 +2402,7 @@ Clover leaf deformity (클로우버잎머리증)
 ④ plagiocephaly
 ⑤ turricephaly
 [정답] ③
+[출처] 12월 9일 17번 학습부/천지선 교수님
 [풀이]
 33
 33. Crouzon 증후군 환자에서 보이지 않는 증상은?
@@ -2395,6 +2412,7 @@ Clover leaf deformity (클로우버잎머리증)
 ④ 양쪽 손발의 합지증
 ⑤ 양안격리증
 [정답] ④
+[출처] 12월 9일 17번 학습부/천지선 교수님
 [풀이]
 Crouzon’s disease
 ⓐ 머리뼈봉합조기유합증
@@ -2417,6 +2435,7 @@ crouzon syndrome에 해당되는 기형 외에 손발 합지증이 나타날경�
 ④ 6번
 ⑤ 7번
 [정답] ②
+[출처] 12월 9일 17번 학습부/천지선 교수님
 [풀이]
 입 옆으로 진행된 cleft - cleft number 7번, 구순열은 4번
 15년도 기출은 해당부분이 복원되지 않았습니다.
@@ -2631,7 +2650,8 @@ Treacher-Collins Syndrome
 객관식으로 자주 나오는 것 같으니까 다시 한번 내용 살펴보시고 넘어가세요!
 가,다
 04' 05' 07 treacher-Colins 증후군에서는 ( 1 )에 주병변이 있고, 두개안면왜소증일 때는 ( 2 )에 일차적으로 병변이 온다.
-1. zigomatic bone(광대뼈)
+1. zigomati
+c bone(광대뼈)
 2. mandible(아래턱뼈 관절돌기)
 07' Crouzon 증후군 환자에서 보이지 않는 증상은?
 ① 두개골 조기유합증
@@ -2648,8 +2668,7 @@ crouzon syndrome에 해당되는 기형 외에 손발 합지증이 나타날경�
 Crouzon’s syndrome의 임상증상
 ① 두개유합증 - 주로 관상과 시상봉합에서 조기유합으로 나타나며 탑상두개(옥수수형태의 머리모양), 단두증(짧은 A-P diameter), 융선이 만져지는 시상봉합, 편평한 후두, 돌출된 이마 등이 동반된다.
 ② 안면의 특징
-ⓐ 얼굴 - 상악골의 형성부전으로 편평한 얼굴,
-상악전돌증
+ⓐ 얼굴 - 상악골의 형성부전으로 편평한 얼굴, 상악전돌증
 ⓑ 눈 - 얇은 안와로 인한 안구돌출증, 안와이저증, 양안격리증, 안구진탕, 안검하수, 사시, 각막염과 결막염에 잘 노출되며, 홍채결손증, 두 개내압의 증가로 인한 시신경의 손상으로 시력이 저하되고도 함.
 ⓒ 코 - 부리모양, 비골중격의 편위로 비호흡 장애 유발
 ⓓ 입 - 윗입술이 얇으며 토순(cleft lip)dl 있을 수 있고, 상악골의 밀집으로 Ⅲ급 부정교합, 역V자 형태의 구개, 구개열(clefg palate)이 있을 수 있다.
