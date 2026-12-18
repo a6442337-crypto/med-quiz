@@ -277,16 +277,17 @@
 ],
 "a": 4,
 "A": "⑤",
-"E": "퍼셉트론은 입력에 가중치를 곱해 더하는 선형 결합(회귀의 weight·input 구조)에 활성화 함수를 붙인 것으로, 선형 회귀와 같은 원리를 쓴다. 강의에서도 regression의 weight가 퍼셉트론으로 이어진다고 설명한다.",
-"B": "관련 강의: 강의 02 의료정보학의 소개",
-"N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
+"E": "26 학습부(07번 검안의 기출 부분): regression에는 weight와 input value가 있고, 코호트 자료와 regression으로 뽑은 weight(예: CHA2DS2-VASc 점수)가 machine learning의 perceptron으로 이어진다고 설명한다. 퍼셉트론은 각 입력에 가중치를 곱해 더한 값(선형 결합, 회귀와 같은 구조)을 활성화 함수에 통과시켜 출력을 정하므로, \"선형 회귀와 무관하다\"는 ⑤가 틀렸다. ①~④는 가중치·활성화 함수에 대한 옳은 설명이다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
+"N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함 · 26 학습부 07번 검안본의 기출 부분(2025 학습부 이론 포함)에 같은 문항·답이 실려 확인함",
 "img": [],
 "v": false,
 "y": [
 2022
 ],
-"ok": false,
-"ra": "⑤"
+"ok": true,
+"ra": "⑤",
+"vb": "검안"
 },
 {
 "id": "25-19",
@@ -338,8 +339,8 @@
 ],
 "a": 0,
 "A": "①",
-"E": "데이터베이스 내의 데이터와 이들을 사용하는 응용 프로그램이 서로 영향을 받지 않는 것은 data independency입니다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: 데이터베이스 접근법의 장점 중 data independency는 데이터베이스 안의 데이터와 그 데이터를 쓰는 응용 프로그램이 서로 영향을 받지 않는 것이다(데이터가 바뀌어도 응용 프로그램의 접근 방법이 바뀌지 않고, 프로그램이 바뀌어도 저장 구조가 영향을 받지 않음). Data sharing은 같은 데이터를 여럿이 쓰는 것, data integrity는 데이터의 정확성·일관성, data security는 보안, data redundancy는 중복으로 최소화해야 할 대상이다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "연도별 선지 순서가 달라 원래 번호는 2025 ⇒ ①, 2023 ⇒ ③, 2022 ⇒ ③",
 "img": [],
 "v": false,
@@ -348,8 +349,9 @@
 2023,
 2025
 ],
-"ok": false,
-"ra": "①"
+"ok": true,
+"ra": "①",
+"vb": "검안"
 },
 {
 "id": "25-23",
@@ -369,8 +371,8 @@
 ],
 "a": 0,
 "A": "①",
-"E": "2023년 기출을 약간 바꾼 문제이며 2022년에 그대로 나온 적이 있다. DBMS를 이용한 data warehouse의 데이터는 한 번 기록되면 지워지지 않는 non-volatile data이다(강조된 부분). on-line system, subject-oriented, end-user computing, multi-dimensional data analysis는 특징에 해당한다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: DBMS를 이용한 data warehouse의 특징은 historical data, internal/external, subject-oriented, end-user computing, on-line system, non-volatile data(한 번 기록되면 지워지지 않음 — 차트 기록은 고친 이력까지 남음), multi-dimensional analysis다. 따라서 volatile data가 특징이 아니다(①). 2022년에 같은 문항이 나왔다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "연도별 선지 순서가 달라 원래 번호는 2025 ⇒ ①, 2022 ⇒ ④",
 "img": [],
 "v": false,
@@ -378,8 +380,9 @@
 2022,
 2025
 ],
-"ok": false,
-"ra": "①"
+"ok": true,
+"ra": "①",
+"vb": "검안"
 },
 {
 "id": "25-24",
@@ -398,16 +401,17 @@
 ],
 "a": 1,
 "A": "②",
-"E": "22년도 문제와 똑같이 출제되었습니다. RDF는 웹 상의 정보를 표현하기 위한 규격입니다. RDF가 전 세계에 있는 웹페이지들을 structure화 시키게 되면 온톨로지를 구현할 수 있습니다. “<em>하늘</em>는 <em>푸른색</em>이다”는 em을 사용한 HTML의 구조입니다. <em>은 강조된 텍스트를 표현할 때 사용됩니다. 즉 하늘이 푸른색이라는 것을 표현합니다. ”<urn:바나나, urn:색, urn:노랑>“를 기입해주면 컴퓨터는 바나나는 노랑색을 가지고 있다고 이해하게 됩니다. 이러한 구조에 기반하여 의미 정보인 온톨로지를 표현하는 것이 RDF의 구조입니다. RDF는 XML을 이용하여 데이터를 표현합니다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: RDF(Resource Description Framework)는 웹 자원의 정보를 표현하는 규격으로 XML을 이용해 데이터를 표현한다. RDF로 전 세계 웹페이지를 구조화(structure)하면 관계를 구현한 의미 정보, 즉 온톨로지를 구현할 수 있다. 따라서 ② \"온톨로지를 구현하지 못한다\"가 틀린 설명이다. ③ <em>을 쓴 문장은 HTML 구조, ④ <urn:바나나, urn:색, urn:노랑>은 컴퓨터가 \"바나나는 노란색\"으로 이해하게 하는 RDF 구조다. 2022년과 같은 문항이다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "",
 "img": [],
 "v": false,
 "y": [
 2025
 ],
-"ok": false,
-"ra": "②"
+"ok": true,
+"ra": "②",
+"vb": "검안"
 },
 {
 "id": "25-26",
@@ -426,16 +430,17 @@
 ],
 "a": 0,
 "A": "①",
-"E": "2022년 기출의 선지를 바꾼 문항이다. 영상·음성 등 텍스트가 아닌 자료는 relational DB로 다루기 어려워 object DB를 쓴다. ② 저장보다 데이터 간 관계가 중요하다. ③ 비용은 고려 사항이지만 최우선은 아니다. ④ 데이터 간 연관에서 오류가 생기기 쉬우므로 고려해야 한다. ⑤ data mining의 4가지는 clustering, classification, regression, association rule learning이다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: 2022년 기출의 선지를 바꾼 문항이다. 영상·음성 등 텍스트가 아닌 자료는 relational DB(행렬·텍스트 기반)로 다루기 어려워 object DB를 쓴다(①). ② 저장보다 데이터 간 관계가 중요하다. ③ 비용도 고려하지만 최우선은 아니다. ④ 데이터 간 연관에서 오류가 생기기 쉬우므로 고려해야 한다. ⑤ data mining의 4가지는 clustering, classification, regression, association rule learning이고 redundancy는 아니다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "",
 "img": [],
 "v": false,
 "y": [
 2025
 ],
-"ok": false,
-"ra": "①"
+"ok": true,
+"ra": "①",
+"vb": "검안"
 },
 {
 "id": "23-28",
@@ -483,16 +488,17 @@
 ],
 "a": 0,
 "A": "①",
-"E": "DBMS를 이용한 data warehouse의 특징은 historical data, internal/external, subject-oriented, end-user computing, on-line system, non-volatile data(한 번 기록되면 지워지지 않음), multi-dimensional analysis이다. off-line이 아니라 on-line system이다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: data warehouse의 특징은 historical data, subject-oriented, end-user computing, on-line system, non-volatile data, multi-dimensional analysis다. off-line이 아니라 on-line system이므로 ①이 특징이 아니다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "",
 "img": [],
 "v": false,
 "y": [
 2023
 ],
-"ok": false,
-"ra": "①"
+"ok": true,
+"ra": "①",
+"vb": "검안"
 },
 {
 "id": "22-07",
@@ -511,16 +517,17 @@
 ],
 "a": 4,
 "A": "⑤",
-"E": "RDF는 웹 자원 정보를 구조화하는 규격으로, 웹 데이터를 구조화하면 온톨로지(관계를 구현한 의미 정보)를 구현할 수 있다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: RDF는 웹 자원의 정보를 표현하는 규격이고 XML로 데이터 모델을 표현한다. RDF로 웹 데이터를 구조화하면 온톨로지(structured data에서 관계를 구현한 것)를 구현할 수 있으므로 ⑤가 틀렸다. ③은 HTML 구조, ④는 RDF 구조다(2025년 24번과 같은 문항).",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
 "img": [],
 "v": false,
 "y": [
 2022
 ],
-"ok": false,
-"ra": "⑤"
+"ok": true,
+"ra": "⑤",
+"vb": "검안"
 },
 {
 "id": "22-12",
@@ -717,16 +724,17 @@
 ],
 "a": 4,
 "A": "⑤",
-"E": "강의의 LIMS 종류 목록은 Hematology, Chemistry, Immunology, Blood bank donor center, Blood bank transfusion, Surgical pathology, Pathology, Cytology, Microbiology, Flow cytometry로, 다섯 선지가 모두 목록에 있다. 복원 답은 ⑤(Pathology)이나 복원 해설에서도 근거가 분명하지 않다고 밝혔다(예전 기출은 Radiology가 정답).",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
-"N": "복원 답 ⑤ — 강의 목록상 다섯 선지 모두 LIMS 종류로 나와 정답 근거가 불분명함. 2026년 강의 자료로 확인 필요.",
+"E": "26 학습부: LIS(=LIMS) 종류 목록은 Hematology, Chemistry, Immunology, Blood bank donor center, Blood bank transfusion, Surgical pathology, Pathology, Cytology, Microbiology, Flow cytometry다. 학습부는 답을 ⑤(Pathology)로 두고, pathology는 병리학적 관점에서 판독·해석하는 영역이라고 설명한다(검체를 추적·관리하는 LIMS와 구분). 다만 목록에 Pathology도 있어 근거가 약하니 예전 기출(정답 Radiology)과 함께 기억해 둔다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
+"N": "26 학습부 07번(검안)도 답을 ⑤로 실었으나, 강의의 LIMS 종류 목록에는 Pathology도 들어 있어 다섯 선지 모두 목록에 있음 — 학습부 해설은 \"Pathology는 병리학적 관점에서 해석하는 것\"이라는 설명만 붙임(복원 당시에도 근거가 불분명했던 문항).",
 "img": [],
 "v": false,
 "y": [
 2025
 ],
-"ok": false,
-"ra": "⑤"
+"ok": true,
+"ra": "⑤",
+"vb": "검안"
 },
 {
 "id": "22-03",
@@ -775,7 +783,7 @@
 "a": 4,
 "A": "⑤",
 "E": "mHealth(모바일 헬스)는 환자 소통, 교육 프로그램, 의료인 간 소통, 공중보건에 모두 활용된다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"B": "관련 강의: 강의 06 의료정보학의 개요",
 "N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
 "img": [],
 "v": false,
@@ -803,7 +811,7 @@
 "a": 4,
 "A": "⑤",
 "E": "HIS(=CIS)의 구성은 CPOE, EMR/EHR, LIS, ICU 관리 도구, RIS, PACS, OA 등이다. ADM(Automated Dispensing Machine, 자동 조제기)은 이 목록에 없다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"B": "관련 강의: 강의 06 의료정보학의 개요",
 "N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
 "img": [],
 "v": false,
@@ -946,16 +954,17 @@
 ],
 "a": 4,
 "A": "⑤",
-"E": "LIMS 종류는 hematology, chemistry, immunology, blood bank, (surgical) pathology, cytology, microbiology, flow cytometry이다. Radiology는 RIS 영역이다.",
-"B": "관련 강의: 강의 06 의료정보시스템과 전자의무기록시스템 II",
+"E": "26 학습부: LIS(=LIMS) 종류는 hematology, chemistry, immunology, blood bank(donor center·transfusion), surgical pathology, pathology, cytology, microbiology, flow cytometry다. Radiology는 RIS(방사선정보시스템) 영역이므로 ⑤가 관련 없다.",
+"B": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안",
 "N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
 "img": [],
 "v": false,
 "y": [
 2022
 ],
-"ok": false,
-"ra": "⑤"
+"ok": true,
+"ra": "⑤",
+"vb": "검안"
 },
 {
 "id": "25-07",
@@ -1471,16 +1480,17 @@
 ],
 "a": 3,
 "A": "④",
-"E": "정밀의학은 유전체·임상·생활 데이터 등 보건의료 빅데이터를 바탕으로 환자를 하위 집단으로 나눠 치료를 정하는 것이다. 개인맞춤의학과 완전히 같은 말은 아니며(개인 하나만을 위한 치료라는 오해를 피하려 '정밀'을 씀), 분류 기준이 단백체학 하나에 한정되지 않고, 윤리적 결정은 오히려 늘어난다.",
-"B": "관련 강의: 강의 05 컴퓨터 기반 의학교육",
+"E": "26 학습부(06번 초안): omics(유전체·전사체·단백체·대사체 등) 빅데이터는 주로 정밀의학에 쓰이며, 정밀의학은 환자마다 유전 형질·환경·phenotype이 달라 집단에 일률적으로 같은 치료를 하지 않는 것이다. 즉 정밀의료를 실현하려면 보건의료 빅데이터가 필요하다(④). ① 개인맞춤의학과 완전히 같은 말은 아니다(개인 하나만을 위한 치료라는 오해를 피하려 '정밀'을 씀). ② 분류 기준은 단백체학 하나가 아니라 genome부터 microbiome까지 여러 omics와 임상 자료다. ③ 윤리적 결정은 오히려 늘어난다. ⑤ '정밀'은 개인 하나가 아니라 비슷한 특성의 하위 집단을 정밀하게 나눈다는 뜻이다.",
+"B": "26 학습부 06번(초안) · 의료정보학의 개요",
 "N": "2022년 복원 수합에는 정답·교수 표기가 없어, 정답은 이후 연도 같은 문항과 강의 내용으로, 교수는 같은 주제의 2023·2025년 문항으로 판단함",
 "img": [],
 "v": false,
 "y": [
 2022
 ],
-"ok": false,
-"ra": "④"
+"ok": true,
+"ra": "④",
+"vb": "초안"
 },
 {
 "id": "25-01",
