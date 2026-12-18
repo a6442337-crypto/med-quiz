@@ -1,0 +1,2222 @@
+신요로계학 – 임용 교수님 10번
+신장이식 임상면역학2 (2026/07/31)
+<검안사항>
+4p 내용 추가
+5p 야마 표시 추가
+12p 야마 표시 추가
+10p 내용 추가
+16p 내용 추가
+22p 야마 표시 추가
+24p 야마 표시 추가, 내용 추가
+78p 정답 수정
+88p 정답 수정
+기타 오탈자, 문법, 띄어쓰기, 표현 등 수정, 서식 수정, 가독성 향상
+1. 이전 시간 복습
+2. Introduction of transplantation
+3. Human Leukocyte Antigen, HLA (MHC-Major Histocompatibility Complex)
+4. 신장 이식 거부 반응을 막는 3가지 방법
+5. Hypersensitivity Immune Responses에 의해 설명되는 이식 거부 기전
+6. Direct or Indirect Allorecognition
+7. Acute Rejection with Direct Allorecognition by IV & II
+8. Chronic Rejection with Indirect Allorecognition by III & IV
+9. Graft Rejection을 막는 데 사용되는 면역억제제들
+10. 면역학 추가 수업
+이전 시간 복습
+1) 류마티스 관절염의 병태생리와 Rituximab(Anti-CD20)의 면역억제 기전
+26pf) 강조하고 싶은 것은 자가면역질환이나 장기 이식에 있어서 동일하게 Rituximab을 쓰는
+이유는 면역을 억제하기 위한 것이다.
+Type III, Type IVa, Type IVb 과민반응 중에서 APC, macrophage, neutrophil, T cell로 만들어지는
+Th1 cell, Th17 cell들이 Rheumatoid Arthritis에 주로 관여한다.
+Type III는 항체가 문제되기 때문에 항체를 생산하지 못하도록 하려면 B cell 결손시켜야 한다.
+T cell이 아닌 B cell만을 결손시키기 위해 B cell에 특이하게 존재하는 molecule인 CD20에
+binding하는 Rituximab을 사용한다.
+monoclonal Ab인 Rituximab 사용 시 B cell이 target이 되어 제거되고 이때 NK cell이나
+complement가 관여한다.
+과민반응은 과도한 면역반응이고 이로 인해 chronic inflammation이 진행된다.
+chronic inflammation 막는 방법: Type IV 과민반응 일으키는 Th1/Th17, IL-1, IL-6, TNF-a
+억제하거나 Rituximab으로 Type III 과민반응 기전 차단
+B cell을 depletion시킨다는 것은 면역을 억제한다는 것. 따라서 면역억제제가 장기이식뿐만
+아니라 자가면역 질환에도 쓰일 수 있다는 개념을 알고 가야 한다.
+- Rituximab: B cell의 CD20에 반응하는 monoclonal antibody, B Cell의 Type III 과민반응 차단
+- Alemtuzumab: CD52에 반응하는 monoclonal antibody, 장기 이식 수여자의 전반적인 면역 반응
+감소시킴
+CD52는 대부분의 면역세포에 광범위하게 위치하기에 target하면 B cell, T cell, macrophage,
+lymphocyte 모든 것이 광범위하게 억제된다.
+장기 이식에는 Rituximab, Alemtuzumab 모두 사용하지만 Alemtuzumab은 면역 전반을 차단하기
+때문에 RA 같은 자가면역 질환에는 사용하지 않는다.
+2) Regulatory T cell의 CTLA-4를 통한 면역 억제 기전 26Pま
+26pf) 우리 몸에서도 내 것에는 반응하지 않는 기전 중 가장 중요한 기전이 CTLA-4
+26초) 설명하실 때 판서하신 그림입니다.
+- Autoreactive T cell(=self-reactive T cell): self epitope에 반응하는 T cell
+원래는 self epitope에 면역세포가 반응하지 X
+APC는 self-MHC를 통해 self-epitope 제시
+Autoreactive T cell과 Regulatory T cell은 모두 자신의 TCR 통해 self-epitope 인지
+T cell의 CD28이 B7과 반응하는 secondary signal 발생
+Treg cell은 CD28에 비해 B7과의 결합 친화도가 훨씬 높은 CTLA-4를 발현, CD28 대신 결합해
+Autoreactive T cell의 활성화를 차단. 이후 직접 contact하거나 여러 cytokine을 생산해 면역 억제
+26초) 교수님께서 Treg cell은 CD28 대신 CTLA-4를 가지고 있다고 설명하셨는데, Treg cell은
+CD28, CTLA-4 둘 다 가지고 있습니다.
+2. Introduction of Transplantation
+1) Allorecognition, Allotypes, Alloreactive T lymphocytes
+- Allo는 같은 species 내에서 서로 다른 개체 간의 관계를 의미함. 다른 사람의 항원은 나에게
+alloantigen이 된다.
+→ 반대로 xeno는 종이 다른 경우를 의미함. ex) 돼지의 항원이 사람에게 들어오면 xenoantigen
+allorecognition: 다른 사람의 항원인 alloantigen을 인지하는 것
+- 대표적인 alloantigen: HLA(MHC)
+- MHC에 특화된 1~2% T cell: alloreactive(self-reactive) T lymphocyte
+2) Solid Organ Transplantation(SOT), Transplant, Autograft, Syngeneic graft (=Isograft), Allograft (=Allogeneic transplant), Xenograft
+- solid organ 이식 가능
+- graft는 이식물이라는 뜻. graftation이라 발음하지 않고 transplantation이란 용어 사용
+- autograft: 자기 것을 스스로에게 이식하는 것
+- syngeneic graft(=isograft): 유전적으로 동일한 개체 사이의 이식 e.g. 일란성 쌍둥이간의 이식
+allograft : 같은 species 내에서 서로 다른 개인 사이의 이식
+xenograft: 종이 다른 개체 사이의 이식 ex) 돼지 → 사람
+수혈도 일종의 transplantation
+3) Graft-versus-Host Disease (GVHD), Graft-versus-Leukemia (GVL), Bone marrow transplantation (BMT), Hematopoietic cell transplantation (HCT)
+(1) Graft-versus-Host Disease(GVHD) 26Pま
+bone marrow transplantation이나 stem cell transplantation시 발생
+일반 장기 이식 vs 골수/줄기세포 이식의 차이
+- 일반 장기 이식: kidney 같은 Recipient의 면역계가 이식된 Kidney(Non-self)를 공격
+- Bone marrow/Stem cell 이식: 이식된 Graft가 역으로 Recipient의 몸을 공격 (주객전도)
+→ Stem cell이 거부되지 않도록 Alemtuzumab(CD52) 등의 면역억제제로 Recipient의 면역계를 미리 극도로 억제해 둠
+→ graft와 함께 들어간 donor의 면역세포가 활성화되고 recipient의 몸을 non-self로 인식해 공격하는 주객전도가 일어남
+GVHD는 오른쪽 사진과 같이 피부발진을 일으킴
+GVHD는 피부, 간, 장에 병변을 일으키고 설사 유발 가능
+(2) Type II vs Type III hypersensitivity
+2형 과민반응: RBC나 세포 표면의 입자성 항원에 항체 결합
+3형 과민반응: 혈액 내 soluble한 항원과 항체가 결합하여 immune complex 형성
+→ immune complex가 특정 장소(혈관,신장,관절,장,간 등)에 결합해 병변 일으킴
+3형 과민반응의 대표 예시인 serum sickness와 arthus reaction도 피부 혈관염 및 발진 유발
+26초) gemini에 의하면 GVHD 자체는 4형 과민반응으로 분류하는 것이 일반적이라고 합니다.
+(3) Graft-versus-Leukemia (GVL) 26Pま
+GVHD는 recipient healthy cell을 공격해 문제가 된다.
+myeloid leukemia 환자의 경우, stem cell을 이식받아 암세포를 공격해 치료로 사용 가능
+- Graft-versus-Leukemia (GVL): stem cell을 이식해 암을 치료하는 기전
+- Graft-versus-Host Disease (GVHD): 암이 아닌 일반 세포를 공격해 원치 않는 부작용 발생
+26pf) GVL과 GVHD 용어의 차이점과 GVHD의 정의가 뭔지 알아두라고 하셨습니다.
+4) Mixed Lymphocyte Reaction (MLR), HLA matching or typing
+MHC가 사람에게 국한되었을 때 HLA(Human Leukocyte Antigen)이라고 부른다
+26초) 나머지 항목들은 한 번씩 읽는 정도로 넘어가셨습니다.
+① 수혈 전, 교차시험 Cross-Match Test 시에 공여자 Donor의 RBC와 수혜자 Recipient의 혈청 serum은 어떠한 면역반응을 확인하는가?
+수혈 검사 시 donor의 혈청과 내 RBC를 검사하는 것으로 헷갈리면 안 된다.
+donor의 RBC와 recipient의 혈청을 cross-match하면 응집 반응이 일어난다.
+- 2가지 항원 항체 반응의 정의
+- Precipitation(침전): 녹아 있는 항원(수용성)과 항체가 결합해 불용성 복합체 형성
+- Agglutination(응집): 입자 형태 항원(세포/적혈구)와 항체가 결합해 입자끼리 엉켜 응집
+- 사진의 우측이 positive
+agglutinin 항체가 RBC들과 cross-link하면 agglutination
+anti-B 항체와 사람의 RBC을 섞었을 때 응집되면 그
+사람의 혈액형은 B형
+② 혈액형 부적합, Incompatibility 시 일어나는 과민 면역반응 유형 (Type I – IV)은?
+Incompatibility: recipient의 혈청에 존재하는 항체가 donor의 RBC 표면 항원과 부적절하게
+반응해 적혈구가 파괴되는 면역학적 부적합 상태
+Incompatibility시 일어나는 과민 면역 반응: Type II 25ま
+- NK cell이나 complement가 결합하면 해당 RBC 파괴, hematuria 발생
+③ 그 반대로 성분수혈 Component Transfusion 예를 들면, 동결 혈장 수혈 Fresh Frozen Plasma Transfusion or 혈청치료 Serum Therapy 시 교차시험이 필요한가?
+교차시험은 RBC와 항체를 시험하는 것.
+RBC를 빼버리고 serum만 줄 때는 교차시험 필요X
+④ 무슨 까닭에 O형 사람에게 예외없이 A, B, AB형 RBC에 존재하는 동종항원 Alloantigen에 대한 항체 Alloantibody가 상시로 존재하는가?
+; People who lack the A or the B antigen, or both, make antibodies against the corresponding carbohydrates of commensal bacteria.
+혈액에 존재하는 항원도 사람마다 A형, B형, AB형이 다르기 때문에 Alloantigen이라고 한다.
+- 오른쪽 그림에서 A형 RBC에는 N-acetylgalactosamine 존재
+- A,B 항원을 구성하는 N-acetylgalactosamine, Galactose,
+N-acetylmuramic acid는 세균 세포벽과 구조적으로 매우 유사
+외부 세균/병원균에 노출되면서, 내 몸에 없는 혈액형 항원
+대해 이미 항체(Anti-A 또는 Anti-B)가 미리 생성되어 존재
+GalNAc, Gal 둘 다 있으면 AB형, 없으면 O형
+26초) GalNAc은 N-acetylgalactosamine, Gal은 galactose
+장기 이식할 때 문제 되는 alloantigen = transplantation antigen (TA)
+대표적인 TA인 HLA에 대한 항체를 가지고 있을 사람: 임신 자주 한 사람, 수혈 자주 한 사람,
+과거에 장기를 이식받은 사람
+5) 주요 혈액형 군의 특성과 수혈 적합성
+26pf) AB형의 수가 제일 적고 Rhesus antigen의 경우 D가 문제가 된다. Rh positive B형일 경우
+64가지 중 수혈 가능한 경우는 4가지이다.
+6) 다양한 장기들의 이식 과정 25ま
+특정 장기들은 사체(Cadaveric)에서 이식
+각막(cornea): vascularized되지 않아 면역억제제 필요X 25ま
+간(liver): HLA matching 영향을 덜 받는다. 25ま
+콩팥(kidney): HLA match, immunosuppression 모두 필요
+이자(pancreas): glucagon이나 insulin 분비하는 islet cell만 따로 분리해 vena cava 주입 가능
+심장(heart): 살아있는 사람 것을 이식할 수 없으므로 Cadaveric. HLA matching과 강력한 면역
+억제 필요
+26pf) liver에는 HLA typing이 필요 없다는 것은 일반인들이 알기 어려운 이야기이다.
+(편집상 여백)
+3. Human Leukocyte Antigen, HLA (MHC-Major Histocompatibility Complex)
+1) HLA와 MHC의 기본 개념
+- MHC(HLA)는 chromosome 6의 short arm에 위치, DP,DQ,DR / B,C,A순으로 구성
+(1) MHC class II와 class I의 구조
+- MHC class II : alpha chain + beta chain의 두 개의 chain으로 이루어진 구조
+→ DP / DQ / DR의 3개 region을 가짐
+- MHC class I : alpha1, alpha2, alpha3로 이루어진 single chain, beta2-microglobulin은 다른 곳에서 와서 형태 유지에 관여
+→ B / C / A의 3개 region을 가짐
+(2) T cell과 antibody의 차이점
+T cell: TCR이 MHC-peptide complex로 결합된 채로 인지
+→ T cell은 단백질만 인지하지만 antibody는 단백질뿐 아니라 탄수화물, 지질까지 인지
+(3) MHC 분자의 다양성 26Pま 26pf) 신성희p가 문제 낸 거 봤다
+가장 문제가 되는 부분은 MHC class II의 DR region
+DR region: A(alpha 축), B1(beta 축) 존재
+- DRA와 DRB1이 있고 추가로 DRB3, DRB4, DRB5 존재 (맨 오른쪽 그림 설명)
+- DR region에서 beta chain에 대한 유전자 DRB1외에 추가로 DRB 3 / 4 / 5 중 하나가 더 존재
+→ 이로 인해 DR region에서 매우 다양한 beta chain을 만들 수 있다
+→ 좌위(locus)만 4곳이 있고 여기에 서로 다른 유전자들이 들어가 변화가 매우 多
+(4) HLA-DR4
+HLA-DR4: DR region에서 DRA가 아닌 beta region에 문제가 있는 것
+HLA-DR4 유전형 가지고 있으면 Rheumatoid arthritis에 걸릴 확률이 굉장히 높다.
+beta 1 region에 다양한 유전자들이 혈청으로 구분(오른쪽 그림)
+오른쪽 박스 친 부분이 RA에 문제가 된다
+DR4는 beta region의 유전자 좌위라고 해석하면 된다.
+26초) 교수님께서 오른쪽 박스친 부분이 문제가 된다고 말씀하셨는데
+RA를 유발하는 shared epitope는 DRB1 beta chain의 70~74번째 아미노산
+서열인(QKRAA, ORRAA, RRRAA)인데 04:02는 70~71번째 아미노산에 아스
+파르트산, 글루탐산 등이 위치해 SE 구조를 가지지 않아 RA 위험도를
+올리지 않는다고 합니다.
+(5) HLA 발현 양상
+- MHC class I : (아버지로부터 받은 A, B, C) & (어머니로부터 받은 A, B, C)
+→ 한 세포 표면에 총 6가지 class I 분자가 발현될 수 있음 (codominant)
+- codominant: 부모 양쪽 다 동일하게 발현 (HLA)
+- autosomal dominant: 엄마는 직모, 아빠는 곱슬일 때 곱슬 유전자가 더 강하게 발현
+- MHC class II는 MHC class I과 같은 양상으로 6가지 발현X
+- MHC class II는 alpha chain과 beta chain으로 구성.
+- 아버지 유래 α/β chain와 어머니 유래 α/β chain이 조합된다.
+① Cis: 원래 존재하던 짝 (alpha chain과 beta chain)
+② Trans: 건너서 조합되는 것 (예. 엄마 것의 alpha chain과 아빠 것의 beta chain이 서로 조합)
+→ 이에 더해 DR region에 extra region까지 고려하면 MHC class II는 12가지 이상 생성
+- DR region에 β chain은 allele이 1100여 개 이상으로 굉장히 多
+(6) 주요 자가면역질환과 연관된 HLA 대립유전자 및 상대적 위험도
+26pf) MHC class II molecule의 DR region의 beta chain에 문제가 있으면 RA 같은 자가면역 질환 발병 위험이 커진다. Ankylosing spondylitis = B27은 시험에 굉장히 자주 나오고 celiac disease는 두 표에서 relative risk 차이가 있다. SLE의 DR3, DR4, B27은 자주 접하게 되기 때문에 기억해라
+26검) 표에서 Ankylosing spondylitis, Narcolepsy, Celiac disease, RA 언급하셨습니다.
+(7) MHC Class II (HLA-DR4)의 아미노산 전하 특성과 류마티스 관절염(RA) 감수성
+- MHC Class II molecule: beta 1 domain 부위를 통해 항원과 접촉, beta 1 domain에 variability
+집중되어 있음
+- MHC Class I molecule: alpha 1,2 domain이 항원 결합 홈을 형성하고, 그 홈의 벽이
+alpha-helix 구조로 되어 있음
+우측 상단 그림의 DRB1*04 = HLA-DR4
+DRB1은 MHC Class II molecule의 peptide binding groove를 형성하는 beta 1 domain 코딩
+대부분의 DR4 유전자는 beta chain의 67, 70, 71번째 아미노산이 양전하/염기성(파란색 K,R)를 띰
+→ 자가항원 결합력을 높여 RA 발병 위험 증가
+DRB1*04:02는 70, 71번째에 음전하/산성 아미노산(빨간색 D,E)을 가짐.
+→ 자가항원 결합 구조 형성되지 않아 RA 위험도 올라가지 X
+(8) MHC와 peptide의 결합 기전 및 Anchor residue
+· Anchor residue의 개념
+- 정의: MHC 분자의 cleft에 박히듯 결합하는 peptide 부위
+- MHC Class I의 Anchor Residue 특징
+- peptide 끝 부위 2곳의 anchor residue만 잘 맞으면 MHC Class I 분자와 단단히 결합
+26초) 교수님께서 막대기를 두 손으로 잡으시고 손이 MHC binding cleft, 막대기가 peptide
+손에 잡은 부위가 anchor residue라고 비유하여 설명하셨습니다.
+· MHC Class I vs Class II의 항원 결합 방식
+- MHC Class I Molecule: Peptide가 Cleft 내부로 쏙 들어간 형태이며, 양 끝단의 Anchor residue를 통해 매우 강하고 단단하게 고정
+→ MHC Class I은 항원을 CD8 T cell에 제시함. CD8 T cell은 제시받은 항원을 인지한 후 해당 Target cell을 직접 파괴하는 강력한 면역반응을 수행하므로, 항원을 더욱 확실하고 강력하게 잡아둘 필요가 있음
+- MHC Class II Molecule: 결합 부위 전반에 걸쳐 약 4개 정도가 고르게 분포하며 항원과 접촉함하고 anchor residue가 그렇게 강하지 않음
+26초) 왼쪽 그림에서 anchor residue, peptide binding groove(cleft), polymorphic residue of MHC, T cell contact residue of peptide 확인
+Every MHC molecule has a broad specificity for peptides and can bind multiple peptides that have common structural features, such as anchor residues. 26Pま
+=MHC molecule의 종류가 18~20개 정도밖에 안 되지만 다양한 peptide를 전달할 수 있는 이유는
+common structural features를 가진 anchor residue와 결합하는 넓은 특이성을 갖기 때문이다.
+(9) HLA 유전 양상
+26초) 멘델의 유전 법칙에 따라 전달이 된다 정도로만 설명하셨습니다.
+4. 신장 이식 거부 반응을 막는 3가지 방법
+1) 신장 이식 거부 반응을 막는 3가지 방법
+(1) Cross-Match Test 25ま
+: ABO and HLA Alloantibodies to prevent Hyperacute rejections
+↳ 특히 Multi gravida, multiple transfusion, previous transplantation history
+서로 다른 HLA에 대한 antibody 유무, ABO 혈액형 일치 여부 등을 확인
+항체가 있는지를 보는 것 ← Hyperacute rejection, 즉 Type II를 막기 위해 25ま
+(NK cell, complement가 관여)
+(2) HLA Typing 25ま
+① MLRs (Mixed Lymphocyte Reactions)
+② DNA Sequencing about HLA-A, HLA-B, & HLA-DR region 25ま
+(3) Immunosuppressive Therapy
+26pf) HLA typing, Immunosuppression(Tacrolimus, Sirolimus, Cyclosporin) 뒤에 다 나온다
+- ①,②가 1st, ③이 2nd, ④가 3rd 순서로 이루어짐
+②: cross matching할 때 alloantibody가 있는지 보는 방법
+↳ recipient serum에 HLA antibody가 있는지를 보는 것
+∴ donor의 cell과 complement를 recipient의 serum과 섞어줌
+→ complement가 link되고 → donor cell이 파괴가 됨
+⇒ donor cell에 항체가 결합을 함, “recipient에 항체가 있구나!”를 의미
+형광 물질을 넣어서 살아있으면 green, 죽으면 red를 띰
+↳ live cells green: 장기 이식 가능, dead cells red: 장기 이식시 hyperacute rejection 가능성↑
+2) 혈장 교환술(plasma exchange)
+혈액형이 불일치하는 경우에도 혈장교환술로 항체를 제거 후 신장 이식 성공
+plasma를 serum으로 교체해 다른 혈액형에 대한 항체를 제거
+3) Mixed Lymhocyte Reactions 25ま26Pま
+- 서로 다른 lymphocyte(donor B cell, recipient의 T cell)을 섞어주기 때문에 mixed lymphocyte reactions라고 부른다.
+T cell: recipient
+B cell: donor → Irradiation시켜 증식 억제
+26초) 교수님께서 계속 반대로 말씀하셨는데, 위 설명이 맞습니다.
+Donor에는 있는 HLA(MHC)가 Recipient에는 없을 때
+→ mismatch
+I) MHC molecule이 동일(3번) → T cell이 반응 無 → No proliferation
+II) MHC molecule이 불일치(mismatch) → T cell이 alloantigen 인식 → proliferation (반응 有)
+Donor에는 3번이 있음 but II 그림의 T cell (Recipient)에는 없음 → mismatch
+Responder cells(R): Recipient
+Stimulator cells (Sx): Donor → 증식을 억제 시켜놓음
+(Irradiation)
+배양을 4-5일 시켜놓으면
+→ incompatibility가 있으므로 recipient cell이 증식
+→ 중수소를 첨가함으로써 증식을 확인할 수 있음
+26초) 삼중수소 표지 타이미딘 사용
+⇒ 많이 증식할수록 histocompatibility difference가 크다
+4) HLA Typing
+빨간색: mismatch
+HLA
+R
+D
+Mismatch
+Locus A
+24
+33
+24
+-
+?
+Locus B
+35
+58
+07
+58
+1
+Locus DR
+04
+13
+01
+13
+1
+- Locus A에서 24는 donor에도 있고 Recipient에도 존재 → mismatch 없음
+- Locus B와 Locus DR에 Donor에는 있지만 Recipient에는 없는 것이 존재! → mismatch
+- HLA Typing시 Locus A, B, DR 검사한다. 25ま26Pま
+⇒ Mismatch 정의는 Donor에게는 있는 HLA gene이, Recipient에는 없을 때
+Donor에는 있는데, Recipient에는 없다 → mismatch
+[X] Donor에는 AB가 있는데, Recipient에는 AA로 B가 없다
+∴ mismatch이므로 Rejected
+[Y] Donor에는 AA로 A만 있고, Recipient에는 AB로 Donor에 있는 A가 있다
+∴ mismatch가 아니므로 Accepted
+답) (C)
+26pf) USMLE 전형적인 시험문제
+5) 신장이식 생존율에서의 HLA-A, B, DR의 영향
+cf) 유전자에서 6개인 이유는 부, 모 각각 하나씩 주고, A, B, DR 3종류이므로 2*3=6
+HLA가 mismatch 하나도 없으면 1년 생존율은
+약 97%, 5년 생존율이 조금 더 낮음
+HLA가 다 안맞으면 5년 생존율이 반 정도로 감소
+⇒처음 1년 생존율에는 큰 차이 없지만 5년 생존율 은 큰 차이를 보인다.
+26pf) HLA-A, -B, -DR 알아두세요 25ま
+5. Hypersensitivity Immune Responses에 의해 설명되는 이식 거부 기전25ま
+II&
+1) Hyperacute
+: Type II 25ま
+2) Acute
+: 몇 주 ~ 몇 달 내로 일어나며 m/c type, type IV와 type II hypersensitivity
+- with Direct allorecognition 25ま
+3) Chronic
+: type III, type IV
+- with indirect allorecognition 25ま
+pf) 같은 type IV hypersensitivity인데 기전이 다르다. 바로 다음에 설명할 것.
+4) Graft vs. Host
+: type IV에 의해 발생
+6. Direct or Indirect Allorecognition에 따른 이식 거부 기전 25ま26Pま
+1) Direct allorecognition & Indirect allorecognition 26Pま
+- 장기 이식 시 graft에 있는 donor APC가 자신의 molecule 통해 항원 전달
+- CD4, CD8 T cell들은 recipient의 것이다
+- acute rejection에서는 donor의 APC가 관여하여 2형, 4형 과민반응 일으킴(direct allorecognition)
+- 3형의 기전은 Indirect allorecognition
+- Indirect allorecognition: donor의 MHC molecule이 깨져서 항원의 processing이 일어난 후 recipient DC가 T cell에 항원 전달하는 현상. 이때 MHC는 self-MHC (=일반적인 항원 전달 기전)
+- Direct allorecognition: 장기 이식 시 graft의 dendritic cell이 자신의 MHC molecule 통해 항원을 T cell에 항원 전달하는 현상
+⇒ 우리 몸에서 남의 alloantigen(특히 MHC antigen)을 전담하는 T cell: alloreactive T cell
+alloreactive T cell이 alloantigen을 인식하는 2가지 방법: direct/indirect allorecognition
+→indirect는 일상적으로 일어나는 방법, acute rejection(direct)의 경우 장기 이식 시 graft에 있는 MHC molecule이 alloreactive T cell에 다른 사람의 alloantigen을 전달하는 방법
+- 우측 A 그림: donor의 APC가 자신의 MHC molecule를 통해 alloreactive T cell에 peptide 전달
+→ direct allorecognition
+- 우측 B,C 그림: indirect allorecognition
+2) Donor APC에 의한 직접 인지 기전 26Pま
+(1) Direct and Indirect Allorecognition
+(A)에서 kidney 위쪽의 초록색 세포
+= Direct allorecognition
+Donor의 DC가 Recipient의 LN에 감
+→ Recipient T cell에 직접 항원을 전달
+(A)에서 kidney 아래쪽의 주황색 세포
+= Indirect allorecognition
+Recipient의 DC가 processing을 거친 후 Recipient의 LN에서 recipient T cell에 항원을 전달
+(A) Direct allorecognition
+: Allogeneic APC(Donor의 항원전달세포)가 donor의 MHC와 donor의 peptide를 이걸 인지하는 recipient의 alloreactive T cell에 전달
+→ 항원 processing이 안 일어남
+(B) Indirect allorecognition
+: Allogeneic MHC가 파괴
+→ recipient의 APC가 processing
+→ allogeneic한 MHC molecule의 processed peptide를 자신의 Alloreactive T cell에게 전달
+⇒ alloreactive T cell에 항원을 전달하는 주체가 donor의 APC인지 recipient의 APC인지에 따라 direct/indirect로 나뉜다
+(2) Donor의 것인데 어떻게 Recipient가 인식하나
+정상적으로 항원을 전달할 때
+① T cell은
+“MHC(self)+peptide(nonself)”만 인식
+② MHC는 2번 인식함
+- TCR은 peptide만 보는 게 아니라
+[peptide + MHC] 를 같이 구조적으로 인식
+⇒ MHC가 자기 것이 아니면 원래는 반응 안 해야 정상 (MHC restriction)
+donor APC에 의한 direct allorecogition
+(예외적 현상)
+(B),(C)와 같은 direct allorecognition은 어떻게 일어나는가?
+→ donor의 MHC를 self로 인식하는 T cell group이 존재함(alloreactive T cell) 26Pま
+→ alloreactive T cell은 donor MHC+peptide를 정상적인 항원 제시 상태로 오인
+7. Acute Rejection with Direct Allorecognition by IV & II
+1) Type IV vs. Type II
+- Type IV: Th1, Th17, neutrophil이 관여, cell들이 관여한다고 해서 acute cellular rejection이라고도 함
+- 항체, complement 관여 X
+→ T cell을 제거하는 면역억제제 사용: anti-thymocyte globulin(ATG)
+- Type II: acute antibody mediated vascular rejection, cytotoxic rejection이므로 B cell 항체 관여
+- complement도 관여할 수 있다.
+2형, 4형 과민반응은 acute rejection에 관여한다.
+2) Antibody-Mediated rejection (ABMR): Complement & ADCC (Hypersensitivity type II) 26Pま
+NK cell이나 macrophage가 항체가 결합해 있으면 Fc receptor를 가지고 공격 (우측 그림 b)
+→ complement negative antibody mediated rejection
+우측 그림 b에서 complement가 결합하면 complement positive ABMR (좌측 그림 왼쪽)
+- 같은 ABMR이어도 complement가 관여하는 경우, 하지 않는 경우로 나뉘어진다. 26Pま
+↳ C4d 염색을 통해 확인 가능
+2형 과민반응은 혈관내피세포를 파괴한다.
+3형과의 차이점: 3형은 complex가 침착하는 것이고 2형은 항원에 항체가 결합한 다음 NK cell이나
+complement가 작용
+3) 과민반응 유형에 따른 이식 거부반응 기전
+graft cell의 APC → alloreactive T cell → Th1 cell, cytotoxic T cell
+⇒ acute rejection에서 Type IV hypersensitivity
+Tfh cell→B cell→항체 생성 ⇒ Type II hypersensitivity
+⇒ 두 반응을 합쳐서 acute rejection을 설명할 수 있다.
+2형과 4형의 공통점: 내 APC가 아닌 donor의 APC가 반응 유도→수일~몇달 내 장기 이식 거부 반응
+⇒ acute rejection
+Direct allorecognition
+: ① donor의 APC→T cell→Th1 cell→CD8+ T cell 활성화⇒graft를 rejection
+② Th1 cell→macrophage(Th17 cell은 neutrophil)도 가능
+Indirect allorecognition은 chronic한 경우에 해당
+26pf) 이 부분이 이해하기 제일 힘든 부분으로 내 것이 아닌 APC를 내 것처럼 인지하는 alloreactive
+T cell이 존재한다고 정리하라고 하셨습니다.
+4) Acute Cellular Rejection: Hypersensitivity type IVa & IVc
+26초) 4형 과민반응이 acute rejection에 관여한다는 것 언급하셨고 Th1 cell과 cytotoxic T cell 그림에서 언급하시고 넘어가셨습니다.
+8. Chronic Rejection with Indirect Allorecognition by III & IV
+- acute rejection과 chronic rejection은 시간의 차이가 존재
+- chronic rejection: donor의 HLA debris가 항원 processing을 일으키면서 recipient에 전달
+→기존 항원 전달 방식과 동일
+- 3형과 4형 과민반응에 의한 복합적인 반응으로 indirect한 항원 전달이 일어남
+- 염증 세포들이 혈관벽에 침착되어 거부반응을 일으킴 (우측 그림)
+빨간색: Acute rejection
+파란색: Chronic rejection
+9. Graft Rejection을 막는 데 사용되는 면역억제제들
+1) Steroids
+26pf) 스테로이드는 가장 흔하고 면역을 전반적으로 억제하기 때문에 신중하게 사용해야 한다.
+- Prednisone : prodrug로, ketone기가 hydroxyl기로 바뀌어 Prednisolone이 되지 않으면 효과x
+- steroid는 핵 내에 receptor 존재
+위 표의 빨간 박스는 hydrocortisone을 1이라 할 때, 이에 비해 다른 steroid가 몇 배나 강한지 나타냄
+Prednisone은 4배, Dexamethasone은 30배
+2) Corticosteroid therapy의 Activity and Effect 25ま26Pま
+모든 면역 반응(=염증 반응)이 저하됨
+여러 종류의 cytokine 생산이 ↓
+microbacterial cytotoxicity ↓
+PG, leukotrienes, COX-2, phospholipase A2 ↓
+Lipocortin은 계속 생산
+lymphocyte emigration, adhesion ↓
+면역 세포의 사멸(apoptosis)은 유도됨 25ま
+⇒ 스테로이드는 신중하게 사용해야 함
+3) 각 면역억제제들의 작용들 25ま26Pま
+ATG: acute rejection에서 type 4인 경우에 Th1 cell과 cytotoxic T cell이 관여
+→ ATG 사용해 thymocyte 자체를 제거
+Alemtuzumab: 모든 면역 세포에 발현되어 있는 CD52 target하는 monoclonal Ab 25ま26Pま
+- monocyte, macrophage 등 거의 모든 림프구에 발현
+- profound, long-lasting lymphopenia 유발
+Alemtuzumab과 Rituximab과의 비교를 수업 초반부부터 강조하셨습니다.
+Belatacept(Abatacept): CTLA-4와 IgG1의 Fc 부위 융합단백질로 B7과 결합해 CD28 결합 억제 25ま
+Anti-CD3 mAB: signal transduction에 관여
+Cyclosporine, Tacrolimus 26Pま: Calcineurin inhibitor
+Methotrexate: 핵 내에서 IL-2 생산하지 못하도록 억제
+Sirolimus: T cell proliferation시 mTOR pathway 차단
+Basiliximab: 생성된 IL-2와 IL-2 receptor binding(autocrine activation) 차단 25ま
+- CD25(IL-2 receptor)에 결합해 T cell proliferation 억제→면역 차단
+26pf) 면역억제제의 기전을 아는 것이 중요하다. lymphocyte 제거하는 것, cell signal 첫 단계에 들어
+와서 calcineurin, IL-2 생산 전 차단하는 것, 핵 내에서 차단하는 것, 만들어진 IL-2와 IL-2 receptor
+차단하는 것, 결합 후 mTOR 차단하는 것들을 알아야 한다.
+26초) 이미 언급된 내용들로 상단 표들 전반적으로 가볍게 읽으셨습니다.
+4) 면역억제제의 작용 정리 25ま26Pま
+pf) 면역억제제별 기전을 전체적으로 다시 설명하셨습니다.
+Alemtuzumab은 –zumab이고 Rituximab은 –ximab이다
+zumab은 사람에서 만들어지는 항체와 구조가 동일
+- 사람 것이 아니라 humanized
+ximab은 항원 결합 부위를 mouse에서 만든 것
+→ Rituximab 많이 주면 mouse의 항체를 받게 되고 3형 과민반응 일어날 수 있음
+zumab은 과민반응이 일어나지 않고 ximab은 일어난다. 25ま
+Alemtuzumab이 B cell depletion시켜도 T cell은 3년 내 50% recovery되고 B cell은 1년 내
+recovery된다.
+Alemtuzumab, Rituximab은 induction, maintenance에는 Belatacept, Cyclosporine, Tacrolimus 존재
+Belatacept, Abatacept는 CTLA-4의 B7 결합을 모방하여 autoreactive T cell과 Treg를 같이 억제한다.
+26검) autoreactive T cell과 Treg가 둘 다 CD28 신호를 받기 때문입니다.
+5) 접미사에 따른 약물의 특성 25ま
+-omab → Fully mouse, 항체가 생김
+-ximab → Chimeric, 항체가 생기므로 –umab보다 안 좋음 (3형 과민반응 유발)
+-zumab → Humanized
+-umab → Fully human 25ま
+26검) 직접 강의하신 슬라이드에는 없었던 사진이지만 작년에 출제된 주제라 남겨놓습니다.
+10. 면역학 추가 수업
+1) 질문에 대한 교수님 답변
+1형이나 4형 과민반응(poision ivy)은 처음 항원을 접했을 때는 반응이 일어나지 않는다
+첫 노출 시에는 sensitization, 두 번째 노출 시에 과민반응이 일어난다.
+2) CD28와 CTLA-4의 신호 전달 기전
+- CD28의 YMMM 서열의 Y(tyrosine)이 인산화 → PI3 kinase의 SH-2 domain이 인산화된
+p-YMMM과 결합되고 PI3 kinase 활성화 → PIP2가 PIP3로 변환 → 세포막에 급증한 PIP3는
+PH domain을 가진 여러 효소들을 끌어당기고 활성화시키고 cell이 activation
+- SHP-2에서 P는 인산기를 떼어내는 Phosphatase를 의미함.
+- PI3 kinase(CD28): Phosphate를 붙여주는 역할 → 신호 활성화
+- SHP-2(CTLA-4): Phosphate를 떼버리는 역할 → 신호 차단
+26초) PIP3가 오게 되면 PIP3의 내용들도 있다 정도로 언급하고 넘어가셨습니다.
+- CD28의 인산화(Phosphorylation) → PI3 Kinase 활성화 → PIP2가 PIP3로 변환 → PIP3 인지한 enzyme들이 집결해 신호 증폭
+Signal 1 단독으로는 활성화율이 1%에 불과하므로, 100% 완전한 T세포 활성화를 위해서는
+B7-CD28이 필요
+위 작용을 억제하는 약제로는 Belatacept, immune checkpoint blockade 등이 있음
+3) CTLA-4
+- High affinity: B7과의 결합이 CD28에 비해 훨씬 강함
+CTLA-4의 기전 중 trans-endocytosis: APC의 B7을 제거하고 안으로 갖고 와버림
+→ B7의 수가 확 줄어들고 CD28과의 작용도 감소
+<2025 기출문제>
+37
+신장 이식시 초급성, 급성, 그리고 만성 신장이식 거부반응에 따라서 Graft인 신장의 allogenic antigen인 HLA를 인식(Allorecognition)하는 양식과 더불어 이에 수반되는 과민반응(Hypersensitivity reaction)이 각각 다르다. 다음 중, 가장 흔한 급성 신장이식 거부(Acute kidney rejection) 반응에 관여하는 기전 중 적절한 항은? (정답 2개)
+① Direct allorecognition에 의한 II형 과민반응
+② Direct allorecognition에 의한 III형 과민반응
+③ Direct allorecognition에 의한 IV형 과민반응
+④ Indirect allorecognition에 의한 III형 과민반응
+⑤ Indirect allorecognition에 의한 IV형 과민반응
+답: ①, ③
+25Pま에서 출제된 문제입니다. 정답은 ①, ③ 입니다.
+이 문제의 핵심은 급성 신장이식 거부반응이 어떤 allorecognition 방식과 어떤 과민반응으로 설명되는지를 연결하는 것입니다.
+먼저 hypersensitivity의 type들을 암기해 주셔야 합니다. 각 과민반응별 특징을 기본으로 숙지하고 있어야하겠습니다.
+과민반응
+항원
+항체
+보체
+관여하는 세포
+1형
+Immediate,
+Anaphylactic
+수용성
+IgE
+관여 없음
+Mast cell
+2형
+Cytotoxic
+세포성
+IgM or IgG
+관여
+Macrophages,
+NK cell
+3형
+Immune complex
+수용성
+IgG
+관여
+Neutrophils,
+Mast cells
+4형
+Delayed
+수용성
+관여하지 않음
+관여 없음
+Th1 cells,
+Macrophages
+다음은 강의안에서 영어로 된 표를 한글로 옮겨 만든 표입니다. 개인적으로 듣기에 수업시간에 매우 강조된 피마 표 였지만 학습부에는 피마 표시가 없었네요. 거부반응 시기별 과민반응 유형을 매칭시켜 암기해야 합니다. 25년도에 관련 문제 다수 출제되었습니다.
+구분
+발생시기
+기전 및 혈관 조직 소견
+과민반응 유형
+초급성(Hyperacute)
+즉각적(Immediate)
+공여 조직에 대한 기존 형성 항체(Preformed antibodies)에 의해 발생. 주로 드문 사례인 ABO 혈액형 부적합으로 인해 유발됨. 수술 중에도 나타나며 이식 혈관의 혈전 형성 및 폐쇄를 보임.
+II형
+급성(Acute)
+수주~ 수개월
+외국(공여자) MHC에 직접 반응하는 T세포 매개 면역 반응. 이식 혈관에 염증 및 백혈구 침윤결과가 나타남. 가장 흔한 유형.
+IV형(주 - Cellular)
+II형(부 - Antibody mediated)
+만성(Chronic)
+수개월~ 수년
+외래MHC가 항원을 운반하는 자기MHC와"유사하게 보이는" 것에서 기인하는T세포 매개 과정. 이식 혈관의 내막 증식(Intimal thickening) 및 섬유화, 이식 장기의 위축을 초래함.
+III형 & IV형
+이식편대숙주병(GVHD)
+다양함
+이식편 내의 공여자T세포가 증식하여 수혜자의 조직을 공격함. 주로 골수 이식에서 나타나며 설사, 발진, 황달증상을 보임.
+IV형
+Direct allorecognition인지 Indirect allorecognition인지도 구분할 수 있어야 합니다. 25Pま였습니다. 학습부 관련이론 최대한 정리해보았습니다. 암기해주시면 되겠습니다.
+구분
+직접인식(Direct)
+간접인식(Indirect)
+항원제시세포(APC)
+Donor의 APC
+(암기법: Donor-Direct)
+Recipient의 APC
+(Recipient에 있는 APC가 항원을 Processing 후 항원전달)
+인식되는 MHC
+Donor의 온전한 MHC
+Recipient의 자기 MHC에 결합된
+기증자(donor) 펩타이드
+반응 강도
+매우 강력함
+(높은 빈도의 T세포 반응;
+Polyclonal activation)
+일반적인 외래 항원 반응 수준
+거부 반응 유형
+급성 거부반응(Acute rejection) 주도
+만성 거부반응(Chronic rejection)
+및
+항체 생성 관여
+과민 반응 유형
+Type IV
+Type II
+Type III
+(Type IV)
+직접적으로 정리해 언급한 바는 없지만 학습부 내용을 근거로 들자면 acute rejection은 direct allorecognition으로 설명되고, 그 기전은 type IV와 type II라고 정리되어 있습니다. 반면 chronic rejection은 indirect allorecognition에 의해 type III와 type IV로 설명된다고 되어 있습니다.
+따라서 급성 신장이식 거부반응에 해당하는 것은 direct allorecognition에 의한 II형 과민반응, direct allorecognition에 의한 IV형 과민반응이라 할 수 있겠습니다.
+각 문항을 하나씩 보면 다음과 같습니다.
+1. Direct allorecognition에 의한 II형 과민반응 ⇒ (O)
+급성 항체매개 거부반응(acute antibody-mediated rejection, ABMR)은 type II hypersensitivity에 해당합니다. acute rejection with direct allorecognition by IV & II, 그리고 ABMR은 hypersensitivity II라고 합니다.
+2. Direct allorecognition에 의한 III형 과민반응 ⇒ (X)
+III형은 acute rejection의 대표 기전이 아니라 chronic rejection 쪽에 더 해당합니다. chronic rejection은 indirect allorecognition by III & IV라고 정리할 수 있습니다.
+3. Direct allorecognition에 의한 IV형 과민반응 ⇒ (O)
+급성 세포성 거부반응(acute cellular rejection)은 type IVa, IVc로 설명됩니다. 즉 T cell 매개 급성 거부반응입니다.
+4. Indirect allorecognition에 의한 III형 과민반응 ⇒ (X)
+III형 자체는 chronic rejection과 연결되지만, 문제는 급성 거부반응을 묻고 있으므로 오답입니다.
+5. Indirect allorecognition에 의한 IV형 과민반응 ⇒ (X)
+IV형은 chronic rejection에서도 일부 관여할 수 있지만, 자료에서 급성 거부반응의 대표 연결은 direct allorecognition 입니다. 따라서 문제의 정답으로는 부적절합니다.
+정리하자면,
+급성 신장이식 거부반응은 주로 direct allorecognition에 의해 발생하며, 급성 세포성 거부반응은 IV형 과민반응, 급성 항체매개 거부반응은 II형 과민반응으로 설명될 수 있습니다. 반면 만성 거부반응은 주로 indirect allorecognition과 연관되며 III형, IV형 과민반응이 관여합니다. 따라서 정답은 ①, ③입니다.
+아래는 참고로 GPT가 정리한 표 만들어 수록해 둡니다. 편하신 것으로 암기하시면 되겠습니다.
+구분
+Allorecognition 방식
+항원 인식 방식
+주로 나타나는 거부반응
+Hypersensitivity type
+Hyperacute rejection
+기존 donor-specific antibody
+(perfonred Ab)
+수혜자 항체가 donor HLA를 바로 인식
+이식 직후 수분~수시간
+Type II
+Acute rejection
+(Cellular)
+Direct allorecognition
+donor APC의 HLA를 recipient T cell이 직접 인식
+이식 후 수일~수주
+Type IV
+Acute rejection
+(Antibody mediated)
+Direct allorecognition
+donor HLA에 대한 antibody 형성
+이식 후 수일~수주
+Type II
+Chronic rejection
+Indirect allorecognition
+recipient APC가 donor antigen을 processing 후 제시
+수개월~수년
+Type III + Type IV
+3. Hypersensitivity Immune Responses (과민 면역 반응)
+25Pま
+과민반응
+항원
+항체
+보체
+관여하는 세포
+1형
+Immediate, Anaphylactic
+수용성
+IgE
+관여 X
+Mast cell
+2형
+Cytotoxic
+세포성
+25Pま
+IgM or IgG
+관여
+25Pま
+Macrophages, NK cells
+3형
+Immune complex
+수용성
+IgG
+관여
+25Pま
+Neutrophils, Mast cells
+4형
+Delayed
+수용성
+관여 X
+관여 X
+TH1 cells, Macrophages
+25Pま ★위 표를 반드시 꼭꼭 숙지하시길 바랍니다★
+- target cell들(antigen)이 나머지는 다 수용성인데, 2형만 세포성 25Pま이라서 → 세포를 파괴하는 결과
+∴ 2형의 과민반응을 cytotoxic하다고 함.
+- 1형 같은 경우는 immediate, anaphylactic type → Mast cell이 관여
+- 2형은 NK cell, Macrophage가 관여 & complement 관여 25Pま → target cell 파괴
+- 3형은 혈액 속의 수용성 항원이 항체와 만나 complex를 형성하고,
+이 immune complex가 혈중에 침착(deposition)됨.
+↳ 특히 우리가 다른 동물(ex. horse, rabbit)에서 만든 항체(항독소, antitoxin) → Botulism, Diphtheria, Tetanus에서 사람에게 줌 (일시적으로 항원과의 neutralization mechanism을 이용하기 위해) → 하지만 그 항체(serum, IgG)가 사람의 몸에서 항원으로 작용 → immune complex 형성(3형 과민반응)
+cf) Tetanus 같은 경우는 요즘 사람에서 항체를 만들기 때문에 그 작용이 덜함.
+3형에서도 complement가 관여함
+↳ 3형의 main 보체인 C3a, C5a의 2가지 역할 25Pま
+① chemotaxin으로 작용 → Neutrophil을 recruit하는 작용
+② anaphylactoxin으로 작용 → C3a와 C5a가 mast cell에 결합해서 mast cell을 degranulation시킴 → histamine 분비, 부종 유발
+↳ 25초) 강의안 표에는 3형 관여 세포에 Neutrophil만 있지만 mast cell도 추가해야 하는 이유
+4형은 항체가 관여하기보다는 cell들이 관여 → TH1 cells, Macrophages
+↳ contact dermatitis, caseous necrosis을 일으키는 결핵에 대한 반응
+→ Type IVa hypersensitivity
+Type IV
+a
+TH1 cells, Macrophages에 반응
+b
+TH2 cells
+c
+Cytotoxic T cell에 반응
+d
+T cell
+5형은 2형으로 많이 분류가 되는데, receptor에 대한 antibody가 많이 있음
+(예. Myasthenia Gravis, Graves disease, Goodpasture disease 등)
+25초) Type V라는 건 공식적 Gell&Coombs 분류에는 없지만, 보통 Type II의 기능 변화형을 따로 빼서 Type V라고 부르기 때문에 2형으로 분류됩니다.
+2) 2형 과민반응
+25초) Fig 14.15와 함께 보시면 이해하기 좋습니다!
+- 2형 과민반응: 항원이 세포성이며, NK cell과 Macrophage가 관여함
+(1) 기전
+Adherence to FcγR and lysis by ADCC
+NK cell은 항체와 결합 → target cell을 파괴하는 ADCC
+Adherence to FcγR and phagocytosis
+Macrophage는 Fcγ receptor 가짐 → opsonization → phagocytosis
+Adherence to C3bR and phagocytosis
+① target에 항체가 붙으면 이것을 opsonization할 수 있는 것: Macrophage, Neutrophil → 작용
+② 여기에 complement가 cross linking → complement cross linking에 의해서 C3b가 target cell에 붙게 됨 → macrophage가 항체뿐만 아니라 C3b를 opsonin으로 인식해 phagocytosis
+Phagocyte에는 Fcγ receptor와 complement receptor가 존재하기 때문에 target을 opsonization시킬 수 있게 됨.
+Lysis by complement
+complement 단독으로 lysis를 시키는 경우
+구멍을 뚫어서(MAC, Membrane Attack Complex) target cell을 cytolysis 시킴
+↳ MAC을 형성하지 못하는 유전적 질환을 가진 사람은 Neisseria에 취약함 25Pま
+complement가 작동 → MAC(주황색 통로)이 형성이 됨.
+C3a, C5 convertase 언급하셨습니다.
+C3a, C5a는 특히 Anaphylatoxin, Chemotaxin으로 작용
+Chemotaxin으로 작용 → Neutrophil을 부름
+Anaphylatoxin으로 작용 → Mast cell을 부름
+(Basophil도 부르긴 함. 하지만 Mast cell이 더 오래 살고 많이 옴)
+∴ Mast cell, Neutrophil, NK cell 등 다양하게 2형 과민반응에 관여할 수 있음
+4) 4형 과민반응
+Th1, Th2, Th17 → 3가지 immune module들이 모두 작동
+25초) 여기까지만 말씀하시고 가볍게 넘어가셨습니다.
+6. Hypersensitivity Immune Responses에 의해 설명되는 이식 거부 기전
+&II
+25초) 표의 Acute 반응에서 II형 반응이 빠져있다고 말씀하셨습니다! II형은 Minor한 반응으로 일어나게 됩니다.
+1) Hyperacute
+: ABO type/ HLA cross matching
+Antibody가 있으면 → type II reaction에 의해서 Macrophage, Neutrophil, Complement 등에 의해서 수 시간 내에 거부 반응이 일어남
+⇒ 이를 Hyperacute
+2) Acute
+: 한 달 ~ 세 달 이런 주기로 일어나게 되며, type IV와 type II reaction
+↳ main은 IV형, minor로 II형
+3) Chronic
+: type III가 main이고, type IV가 minor로 일어남
+4) Graft vs. Host
+: type IV에 의해서 → diarrhea, rash, jaundice 같은 반응이 일어남
+25초) 각 반응들과 기간을 언급하셨습니다. Early acute rejection이 가장 흔하다!
+7. Direct or Indirect Allorecognition에 따른 이식 거부 기전 25Pま
+↳ recipient가 하는 것: direct/indirect한 방법이 있다!
+Direct
+donor에 있는 APC가 항원전달을 함
+(암기법: Donor Direct) 외워두세요! 25Pま
+Indirect
+recipient에 있는 APC가 항원을 processing한 후
+항원전달을 함
+- acute rejection에서는 Type IV와 Type II hypersensitivity가 일어남
+↳ Direct Allorecognition: donor에 있는 APC가 항원을 전달
+1) Direct allorecognition & Indirect allorecognition 25Pま
+- Direct allorecognition:
+Donor의 Dendritic Cell(DC)이 recipient의 T cell에 항원을 전달 → processing하지 않고 바로 결합
+Indirect allorecognition:
+donor에 있는 장기들의 cell들이 죽음
+→ cell들이 죽으면서 HLA가 조각남
+→ recipient에 있는 항원전달세포가 processing을 함
+⇒ 둘의 차이는 processing을 했냐/안했냐
+donor의 항원전달세포(APC)가 바로 전달해주는 것
+⇒ 이것이 direct allorecognition
+donor의 MHC processing
+그림 B) 정상적 면역 반응
+그렇다면 processing하지 않고도 donor의 dendritic cell이 바로 항원을 전달하는 것이 어떻게 가능한가?
+2) Donor의 항원전달세포가 자신의 MHC molecule에 자신의 peptide를 recipient 세포에 어떻게 전달되는가? 25Pま
+(1) Direct and Indirect Allorecognition
+(A)에서 kidney 위쪽의 초록색 세포
+= Direct allorecognition
+Donor의 DC가 Recipient의 LN에 감
+→ Recipient T cell에 직접 항원을 전달
+(A)에서 kidney 아래쪽의 주황색 세포
+= Indirect allorecognition
+Recipient의 DC가 processing을 거친 후 Recipient의 LN에서 recipient T cell에 항원을 전달
+(A) Direct allorecognition
+: Allogeneic APC(Donor의 항원전달세포)가 donor의 MHC와 donor의 peptide를 이걸 인지하는 recipient의 alloreactive T cell에 전달
+※ alloreactive T cell은 recipient에 있는 것! 헷갈리지 말아야 함.
+↳ 항원전달세포가 Donor의 것인데 어떻게 항원전달이 되지?
+25pf) 이를 중점적으로 이해해야 함.
+(B) Indirect allorecognition
+: Allogeneic MHC가 파괴
+→ recipient의 APC가 processing
+→ allogeneic한 MHC molecule의 processed peptide를 자신의 Alloreactive T cell에게 전달
+(2) Donor의 것인데 어떻게 Recipient가 인식하나
+(A) 정상적으로 전달할 때
+25pf) 전제조건을 잘 봐두세요!
+① T cell은
+“MHC(self)+peptide(nonself)”만 인식
+즉,
+- CD8 T cell → self MHC I + peptide
+- CD4 T cell → self MHC II + peptide
+② MHC는 2번 인식함
+- TCR은 peptide만 보는 게 아니라
+[peptide + MHC] 를 같이 구조적으로 인식
+⇒ MHC가 자기 것이 아니면 원래는 반응 안 해야 정상 (MHC restriction)
+(B),(C)와 같은 direct allorecognition은 어떻게 일어나는가?
+→ donor의 MHC를 self로 인식하는 T cell group이 존재함 (우리 몸의 1-10%의 T cell) 25Pま
+하나의 특정 T cell만 MHC를 self로 인식하는 것이 아니라 다양한 polyclonal T cell들이 구조적인 형태를 통해 MHC를 self로 인식하는 과정을 거침
+→ 일부 T cell들은 우연히
+“donor MHC + donor peptide 구조”를
+“self MHC + foreign peptide 구조”로
+인식할 수 있음
+→ 다양한 T cell들이 activation 되어서 일반 면역반응보다 강한 면역반응이 일어남
+(Polyclonal activation)
+8. Acute Rejection with Direct Allorecognition by IV & II
+↳ Direct한 allorecognition에 의해 발생하는 acute rejection
+↳ 기전: Type IV & II
+1) Type IV vs. Type II
+complement
+- Acute rejection이 Type IV인지, Type II인지를 구별할 수 있어야 함.
+<Primary Therapy> 25Pま
+※ Acute cellular Rejection (Hypersensitivity Type IVa, IVc)
+Pulse steroid therapy → 3일 정도 steroid를 IV injection
+Anti-thymocyte globulin(ATG)
+※ Acute antibody-mediate Rejection (Hypersensitivity Type II)
+- 항체가 문제 → Plasmapheresis
+- IVIG → 기전은 불명확
+Rituximab → B cell만을 depletion 시킴
+Type II인 경우, Bortezomib이 요즘 쓰이고 있음 (proteasome을 억제→ 단백질 분해를 막음)
+Type IV와 Type II hypersensitivity 확인
+1) Acute Cellular Rejection: Hypersensitivity type IVa & IVc
+ADCC
+NK cell
+빨간 괄호 부분: Type II reaction으로 오른쪽 그림의 (B)에 해당
+빨간 괄호의 위: Type IV reaction으로 오른쪽 그림의 (D)에 해당
+2) Antibody-Mediated rejection (ABMR): Complement & ADCC (Hypersensitivity type II)
+둘 다 NK cell이 관여하나, C4d-positive ABMR의 경우 complement와 NK cell이 함께 관여하지만, negative의 경우 NK cell만 직접 관여함.
+위의 1)에서 (B) 그림을 보면 Type II에서 complement가 관여하는 경우가 있고, macrophage나 NK cell이 작용하는 경우가 있음
+직접적으로 관련된 기출이 없어 HLA관련 기출 수록합니다.
+이 문제는 신장이식 전 HLA mismatch를 평가하는 검사인 Mixed Lymphocyte Reaction(MLR)에서
+① 공여자 HLA 항원이 전달되는 방식(allorecognition)과
+② 그 면역반응의 과민반응 유형을 묻는 문제입니다.
+MLR의 핵심 포인트는 다음과 같이 정리할 수 있습니다.
+< MLR(Mixed lymphocyte reaction) >
+• 정의
+= recipient T cell이 donor MHC(HLA)에 반응하여 증식하는 정도로 HLA mismatch(histocompatibility)를 평가하는 검사
+• 목적
+- HLA mismatch에 대한 T cell 반응성 평가
+- acute cellular rejection 위험 예측
+• 세포 구성
+- Responder cell → recipient T cell
+- Stimulator cell → donor cell (irradiation으로 증식 억제); Stimulator cell은 MHC만 제시하고 증식하지 못하게 처리함
+• 원리
+; donor MHC ≠ recipient MHC
+→ recipient T cell이 alloantigen 인식
+→ T cell proliferation
+• 증식 정도 = histocompatibility difference
+• 결과 해석
+- T cell proliferation ↑ ⇒ HLA mismatch ↑ ⇒ rejection risk ↑
+- T cell proliferation ↓ ⇒ compatibility ↑
+• 면역기전
+- MLR 반응 → direct allorecognition (; recipient T cell이 donor APC의 MHC 직접 인식)
+- 주요 관련 거부반응 ⇒ acute rejection
+- 관련 hypersensitivity ⇒ Type IV (주)
+• 이식 전 거부반응 예방 3가지
+- Cross-match test: donor-specific antibody 확인
+- HLA typing (MLR): HLA genotype 비교
+- Immunosuppressive therapy: T cell alloreactivity 평가
+수업시간에 직접적으로 언급하신 내용은 없으나, MLR 검사는 Recipient T cell이 donor의 MHC(HLA)를 직접(Direct) 인식하여 증식하는 반응을 측정하는 검사로, 이는 Direct allorecognition에 해당합니다. 이 과정은 T세포가 주도하는 세포 매개 면역반응으로, T cell proliferation과 cytokine 분비가 나타나는 type IV형 hypersensitivity와 유사한 기전을 반영합니다. 따라서 direct allorecognition + type IV hypersensitivity이라 할 수 있겠습니다.
+(37번 문제 해설에서 암기할 표들 외워주시면 매칭됩니다.)
+각 문항을 하나씩 보면 다음과 같습니다.
+1. Direct allorecognition에 의한 II형 과민반응 ⇒ (X)
+II형 과민반응은 항체 매개 반응(antibody-mediated)입니다. MLR은 항체 반응이 아니라 T cell proliferation assay이므로 해당하지 않습니다.
+2. Direct allorecognition에 의한 III형 과민반응 ⇒ (X)
+III형 과민반응은 immune complex deposition이 기전입니다. MLR은 immune complex와 관계없이 T cell activation을 보는 검사이므로 맞지 않습니다.
+3. Direct allorecognition에 의한 IV형 과민반응 ⇒ (O)
+MLR에서는 recipient T cell이 donor lymphocyte의 HLA를 직접 인식하여 활성화됩니다. 이는 T cell mediated hypersensitivity reaction이며, Type IV hypersensitivity에 해당합니다.
+4. Indirect allorecognition에 의한 III형 과민반응 ⇒ (X)
+Indirect allorecognition은 recipient APC가 donor antigen을 processing하여 제시하는 방식입니다. 이는 주로 chronic rejection에서 중요한 기전이며 MLR의 원리가 아닙니다.
+5. Indirect allorecognition에 의한 IV형 과민반응 ⇒ (X)
+IV형 자체는 T cell 반응이지만 MLR에서의 항원 인식 방식은 indirect가 아니라 direct입니다. 따라서 이 조합은 틀린 선택지입니다.
+정리하자면,
+MLR의 핵심 특징은
+• MLR = T cell proliferation test
+• direct allorecognition 검사
+• T cell mediated → Type IV hypersensitivity
+• acute cellular rejection 예측 검사
+으로 정리할 수 있습니다. 따라서 정답은 ③입니다.
+6. Mixed Lymphocyte Reaction (MLR), HLA matching or typing
+1) Mixed Lymphocyte Reaction (MLR)과 그 원리
+- MLR : donor lymphocyte와 recipient lymphocyte를 섞어 donor alloantigen에 대한 recipient의 반응을 평가하는 기법
+- 사람의 주요 alloantigen : RBC의 경우엔 ABO 항원, donor lymphocyte에선 MHC
+→ 이식 면역에서 MHC가 가장 중요한 alloantigen으로 작용
+→ MHC I : 대부분의 nucleated cell에서 발현 / MHC II : lymphocyte등의 APC에만 존재함
+→ Antigen presenting cell은 주요한 alloantigen인 MHC class I과 II를 모두 발현해 강력한 면역 반응을 유도
+- MLR의 원리 : Donor lymphocyte와 recipient lymphocyte를 섞으면 서로를 antigen으로 인식하여 자극을 주고, proliferation 함.
+→ 이때 별도의 조치가 없으면 donor와 recipient 중 어느 쪽이 증식했는지 구분이 어려움
+→ recipient의 면역 반응이 중요하기 때문에 donor 쪽은 항암제 또는 irradiation으로 분열 억제, alloantigen(MHC) 제공만 하도록 함. (recipient 쪽에서만 증식)
+→ recipient lymphocyte의 proliferation이 많을수록 둘 사이의 MHC incompatibility가 큰 것임
+→ incompatibility가 클수록 이식 거부 가능성이 증가한다 25Pま
+- 증식 평가는 트리튬(삼중수소, ³H)을 사용하는데, 증식이 많을수록 대사 및 동위원소의 소모가 증가하게 된다.
+25초) 교수님께서는 삼중수소에 대해서만 얘기하셨는데 실제로는 DNA의 재료인 thymidine에 삼중수소를 붙인 트리튬 표지 티미딘(³H-Thymidine, tritiated thymidine)을 첨가하며, 증식에 따른 DNA 합성이 활발할수록 thymidine의 사용이 증가해 최종적으로는 세포 내로 흡수된 동위원소로부터 방출된 방사선 수치를 측정해 증식 정도를 판단한다고 합니다.
+5. 신장 이식 거부반응을 막는 3가지 방법
+1) 신장 이식 거부반응을 막는 3가지 방법
+(1) Cross-Match Test
+: ABO and HLA Alloantibodies to prevent Hyperacute rejections
+↳ 특히 Multi gravida, multiple transfusion, previous transplantation history
+항체가 있는지를 보는 것 ← Hyperacute rejection, 즉 Type II를 막기 위해
+(NK cell, macrophage, neutrophil, complement가 관여)
+(2) HLA Typing
+: MLRs(Mixed Lymphocyte Reactions); DNA Sequencing about HLA-A, HLA-B, & HLA-DR region
+↳ Donor의 것) A, B, DR region을 하게 됨
+서로 다른 HLA incompatibility가 있음을 가시적으로 보는 방법 (요즘은 Sequencing을 함)
+(3) Immunosuppressive Therapy
+25pf) “면역억제제에 대해서 다 정리를 하고 가셔야 합니다.”
+- ①,②가 1st, ③이 2nd, ④가 3rd 순서로 이루어짐
+②: cross matching할 때 alloantibody가 있는지 보는 방법
+↳ recipient의 serum에 HLA antibody가 있는지를 보는 것
+∴ donor의 cell과 complement를 recipient의 serum과 섞어줌
+→ complement가 link되고 → donor cell이 파괴가 됨
+⇒ donor cell에 항체가 결합을 함, “recipient에 항체가 있구나!”를 의미
+형광 물질을 넣어서 살아있으면 green, 죽으면 red를 띠게 됨
+↳ 전부 red color를 띤다? ⇒ “Donor와 recipient 사이 incompatibility가 크다!”
+25초) 슬라이드 노트
+“Cross-matching is done to prevent hyperacute rejections from occurring.
+Cross-matching with fluorescent dyes in transplant immunology involves using fluorescently labeled antibodies to detect antibodies in a recipient's serum that bind to donor cells.
+임신, 수혈, 과거 이식력 환자의 경우, donor cell에 대한 항체의 존재를 확인.
+Cross-matching is performed to rule out preformed antibodies against donor HLA, which could cause hyperacute rejection (P524 Levinson MLR은 다름)”
+2) MLR-1
+T cell: recipient
+B cell: donor (stimulator 역할)
+25초) 교수님께서 계속 반대로 말씀하셨는데, 위 설명이 맞습니다.
+Donor에는 있는 HLA가 Recipient에는 없을 때
+→ mismatch 25Pま
+I) MHC molecule이 동일 → T cell이 반응 無
+II) MHC molecule이 불일치(mismatch) → T cell이 alloantigen 인식 → proliferation (반응 有)
+Donor에는 3번 동그라미라는 allele이 있음 but II 그림의 T cell (Recipient)에는 없음 → mismatch
+Responder cells(R): Recipient
+Stimulator cells (Sx): Donor → 증식을 억제 시켜놓음
+(Irradiation)
+배양을 4-5일 시켜놓으면
+→ incompatibility가 있으므로 recipient cell이 증식
+→ 중수소를 첨가함으로써 증식을 확인할 수 있음
+(증식하게 되면 중수소를 많이 이용)
+이게 무엇을 의미?)
+⇒ 많이 증식할수록 histocompatibility difference가 크다!
+[정리] Donor에는 있는데, Recipient에는 없을 때 → mismatch가 일어나는데,
+Donor에 있는 HLA가 alloantigen으로 작용해서 → recipient의 lymphocyte가 분열/증식
+분열/증식 하게 되면 삼중수소가 이용되고
+histocompatibility가 커질수록 Strain A lymphocytes의 증식이 많아지고
+cpm(isotype의 이용)이 많아짐 25Pま
+3) MLR-2
+Donor X: Recipient (Responder cell)
+Donor Y: Donor (Stimulator cell)라고 보면 됩니다.
+↳ recipient
+[왼쪽 파란색] Class I MHC
+Donor(stimulator cell)에는 있는데,
+Recipient(responder cell)에는 없는 HLA가 있으면
+→ CD8+ T lymphocyte의 증식
+→ target cell이 파괴됨 (cytotoxic reaction)
+[오른쪽 빨간색] Class II MHC
+Donor(stimulator cell)에는 있는데,
+Recipient(responder cell)에는 없는 HLA가 있으면 CD4+ helper T cell이 활성화
+→ cytokine의 분비가 많아짐
+<MLR 여부를 확인하는 방법>
+(왼쪽 아래) Type IV
+CD4+ T cell의 증식을 확인
+(왼쪽 설명에서 빨간색에 해당)
+(오른쪽 아래) Type VIII
+CD8+ T cell의 cytotoxicity를 확인
+(왼쪽 설명에서 파란색에 해당)
+25초) Type VIII이 과민반응이 아닌 것 같아서 찾아본 결과, GPT에서는 과민반응이 맞다고 합니다. (!!!)
+25검) Hypersensitivity type 4와 type 8을 말하는 것이 아니라 왼쪽은 CD4+ T cell, 오른쪽은 CD8+ T cell에 해당하는 설명입니다.
+[왼쪽] Measure T-cell proliferation
+→ T세포가 증식하는지 보는 것
+→ 지연형 과민반응 (Type IV hypersensitivity)
+→ 주로 CD4⁺ Th1 반응
+📌 cytokine 매개 염증
+[오른쪽] T세포가 직접 세포를 죽이는지 보는 것
+→ 세포독성 T세포 작용
+→ CD8⁺ T cell
+일부 교재에서 이것을
+"Type IV의 cytotoxic subtype"라고 하거나
+비공식적으로 "Type VIII"라고 부르기도 함
+정답은 ① ‘II형 과민반응과 초급성 거부(hyperacute rejection)반응‘입니다.
+이 문제는 신장이식 전 시행하는 cross-match test의 면역학적 기전과 이를 통해 예측할 수 있는 이식 거부 반응 유형을 묻는 문제입니다. 강의 내용 중 cross-match의 핵심 포인트는 다음과 같이 정리할 수 있습니다.
+< Cross-match test 목적 >
+• recipient 혈청에 donor HLA 또는 ABO 항원에 대한 antibody 존재 여부 확인
+• preformed alloantibody 검출
+< 검사 원리 >
+• recipient serum + donor lymphocyte
+• recipient antibody가 donor HLA에 결합
+• complement activation → cell lysis
+< 면역 반응 특징 >
+• 항체 매개 반응 (antibody mediated)
+• complement activation
+• cytotoxicity
+이는 Type II hypersensitivity의 전형적인 기전입니다.
+과민반응
+항원
+항체
+보체
+관여하는 세포
+1형
+Immediate,
+Anaphylactic
+수용성
+IgE
+관여 없음
+Mast cell
+2형
+Cytotoxic
+세포성
+IgM or IgG
+관여
+Macrophages,
+NK cell
+3형
+Immune complex
+수용성
+IgG
+관여
+Neutrophils,
+Mast cells
+4형
+Delayed
+수용성
+관여하지 않음
+관여 없음
+Th1 cells,
+Macrophages
+또한 cross-match 양성일 경우 이식 후 발생할 수 있는 대표적인 거부 반응은 다음과 같습니다.
+< Hyperacute rejection >
+• 발생 시기: 이식 직후 ~ 수시간
+• 원인: preformed antibody (anti-ABO, anti-HLA)
+• 기전: antibody + complement activation
+• 결과: graft 혈관 thrombosis, ischemic necrosis
+따라서 cross-match test는 Type II hypersensitivity 기전으로 발생하는 hyperacute rejection 위험을 확인하기 위한 검사입니다.
+각 문항을 하나씩 보면 다음과 같습니다.
+1. II형 과민반응과 초급성 거부(hyperacute rejection) 반응 ⇒ (O)
+Cross-match는 antibody mediated reaction을 확인하는 검사이며 이는 Type II hypersensitivity에 해당합니다. 또한 검출되는 항체는 이식 직후 발생하는 hyperacute rejection의 원인이 됩니다.
+2. II형 과민반응과 급성 거부(Acute rejection) 반응 ⇒ (X)
+Acute rejection은 주로 T cell mediated (Type IV) 반응이 중심이며 cross-match의 주요 목적이 아닙니다.
+3. III형 과민반응과 초급성 거부 ⇒ (X)
+III형은 immune complex mediated reaction으로 transplant rejection 기전과 맞지 않습니다.
+4. III형 과민반응과 급성 거부 ⇒ (X)
+5. III형 과민반응과 만성 거부 ⇒ (X)
+정리하자면,
+cross-match test는 recipient 혈청 내 preformed anti-donor antibody를 확인하는 검사이며, 이는 Type II hypersensitivity 기전으로 발생하는 hyperacute rejection 위험을 평가하기 위한 검사입니다.
+따라서 정답은 ① ’II형 과민반응과 초급성 거부(hyperacute rejection)‘입니다.
+3. Hypersensitivity Immune Responses (과민 면역 반응)
+25Pま
+과민반응
+항원
+항체
+보체
+관여하는 세포
+1형
+Immediate, Anaphylactic
+수용성
+IgE
+관여 X
+Mast cell
+2형
+Cytotoxic
+세포성
+25Pま
+IgM or IgG
+관여
+25Pま
+Macrophages, NK cells
+3형
+Immune complex
+수용성
+IgG
+관여
+25Pま
+Neutrophils, Mast cells
+4형
+Delayed
+수용성
+관여 X
+관여 X
+TH1 cells, Macrophages
+25Pま ★위 표를 반드시 꼭꼭 숙지하시길 바랍니다★
+- target cell들(antigen)이 나머지는 다 수용성인데, 2형만 세포성 25Pま이라서 → 세포를 파괴하는 결과
+∴ 2형의 과민반응을 cytotoxic하다고 함.
+- 1형 같은 경우는 immediate, anaphylactic type → Mast cell이 관여
+- 2형은 NK cell, Macrophage가 관여 & complement 관여 25Pま → target cell 파괴
+- 3형은 혈액 속의 수용성 항원이 항체와 만나 complex를 형성하고,
+이 immune complex가 혈중에 침착(deposition)됨.
+↳ 특히 우리가 다른 동물(ex. horse, rabbit)에서 만든 항체(항독소, antitoxin) → Botulism, Diphtheria, Tetanus에서 사람에게 줌 (일시적으로 항원과의 neutralization mechanism을 이용하기 위해) → 하지만 그 항체(serum, IgG)가 사람의 몸에서 항원으로 작용 → immune complex 형성(3형 과민반응)
+cf) Tetanus 같은 경우는 요즘 사람에서 항체를 만들기 때문에 그 작용이 덜함.
+3형에서도 complement가 관여함
+↳ 3형의 main 보체인 C3a, C5a의 2가지 역할 25Pま
+① chemotaxin으로 작용 → Neutrophil을 recruit하는 작용
+② anaphylactoxin으로 작용 → C3a와 C5a가 mast cell에 결합해서 mast cell을 degranulation시킴 → histamine 분비, 부종 유발
+↳ 25초) 강의안 표에는 3형 관여 세포에 Neutrophil만 있지만 mast cell도 추가해야 하는 이유
+4형은 항체가 관여하기보다는 cell들이 관여 → TH1 cells, Macrophages
+↳ contact dermatitis, caseous necrosis을 일으키는 결핵에 대한 반응
+→ Type IVa hypersensitivity
+Type IV
+a
+TH1 cells, Macrophages에 반응
+b
+TH2 cells
+c
+Cytotoxic T cell에 반응
+d
+T cell
+5형은 2형으로 많이 분류가 되는데, receptor에 대한 antibody가 많이 있음
+(예. Myasthenia Gravis, Graves disease, Goodpasture disease 등)
+25초) Type V라는 건 공식적 Gell&Coombs 분류에는 없지만, 보통 Type II의 기능 변화형을 따로 빼서 Type
+V라고 부르기 때문에 2형으로 분류됩니다.
+2) 2형 과민반응
+25초) Fig 14.15와 함께 보시면 이해하기 좋습니다!
+- 2형 과민반응: 항원이 세포성이며, NK cell과 Macrophage가 관여함
+(1) 기전
+Adherence to FcγR and lysis by ADCC
+NK cell은 항체와 결합 → target cell을 파괴하는 ADCC
+Adherence to FcγR and phagocytosis
+Macrophage는 Fcγ receptor 가짐 → opsonization → phagocytosis
+Adherence to C3bR and phagocytosis
+① target에 항체가 붙으면 이것을 opsonization할 수 있는 것: Macrophage, Neutrophil → 작용
+② 여기에 complement가 cross linking → complement cross linking에 의해서 C3b가 target cell에 붙게 됨 → macrophage가 항체뿐만 아니라 C3b를 opsonin으로 인식해 phagocytosis
+Phagocyte에는 Fcγ receptor와 complement receptor가 존재하기 때문에 target을 opsonization시킬 수 있게 됨.
+Lysis by complement
+complement 단독으로 lysis를 시키는 경우
+구멍을 뚫어서(MAC, Membrane Attack Complex) target cell을 cytolysis 시킴
+↳ MAC을 형성하지 못하는 유전적 질환을 가진 사람은 Neisseria에 취약함 25Pま
+complement가 작동 → MAC(주황색 통로)이 형성이 됨.
+C3a, C5 convertase 언급하셨습니다.
+C3a, C5a는 특히 Anaphylatoxin, Chemotaxin으로 작용
+Chemotaxin으로 작용 → Neutrophil을 부름
+Anaphylatoxin으로 작용 → Mast cell을 부름
+(Basophil도 부르긴 함. 하지만 Mast cell이 더 오래 살고 많이 옴)
+∴ Mast cell, Neutrophil, NK cell 등 다양하게 2형 과민반응에 관여할 수 있음
+6. Hypersensitivity Immune Responses에 의해 설명되는 이식 거부 기전
+&II
+25초) 표의 Acute 반응에서 II형 반응이 빠져있다고 말씀하셨습니다! II형은 Minor한 반응으로 일어나게 됩니다.
+1) Hyperacute
+: ABO type/ HLA cross matching
+Antibody가 있으면 → type II reaction에 의해서 Macrophage, Neutrophil, Complement 등에 의해서 수 시간 내에 거부 반응이 일어남
+⇒ 이를 Hyperacute
+2) Acute
+: 한 달 ~ 세 달 이런 주기로 일어나게 되며, type IV와 type II reaction ↳ main은 IV형, minor로 II형
+3) Chronic
+: type III가 main이고, type IV가 minor로 일어남
+4) Graft vs. Host
+: type IV에 의해서 → diarrhea, rash, jaundice 같은 반응이 일어남
+25초) 각 반응들과 기간을 언급하셨습니다. Early acute rejection이 가장 흔하다!
+6. 다음 설명 중 옳은 것은? (보기 불완전복원)
+① MHC class I molecules bind peptides of 12 or 13 amino acids
+② 미복원
+③ 미복원
+④ 미복원
+⑤ Peptides bind to stabilize the MHC molecules
+답 : ⑤
+2017년
+3. MHC에 관한 설명 중 참인 것? (2)
+① protein과 결합하여 안정화
+② Covalent 결합
+③ CD4와의 결합이 CD8과의 결합보다 더 sensitive
+④ CD1도 인식
+⑤ 미복원
+답: ①
+2014년
+20. MHC I에 대한 설명으로 옳은 것은? (복원이 불완전..)
+1) 핵이 있는 모든 세포의 표면에 발현
+2)
+3) ...는 염색체 6에 encoding
+4) ... self, non-self 구분
+5)
+2014년
+21. 옳은 것은? (4)
+1) MHC I분자크기 = 8-12 amino acid
+2) MHC II분자크기 〉 12 amino acid
+3) MHC분자는 peptide와 co-purified된다.
+4) TCR은 CD4 또는 CD8이 있을 때 더 sensitive하다.
+5)
+답 : 1, 2, 3, 4
+42
+다음 중 이식 시 면역억제가 필요하지 않는 장기이식과 HLA 일치 여부가 다른 장기이식에 비해 상대적으로 이식 성공여부에 크게 영향을 주지 않는 장기이식은? (정답 2개)
+① Cornea
+② Liver
+③ Kidney
+④ Heart
+⑤ Stem cell
+답: ①, ②
+정답은 ① Cornea, ② Liver 입니다.
+이 문제는 장기이식에서 면역억제가 필요하지 않거나 HLA 일치 여부가 이식 성공률에 상대적으로 큰 영향을 주지 않는 장기를 묻는 문제입니다. 강의안에서 장기이식의 면역학적 특징은 다음과 같이 정리할 수 있습니다.
+< 장기별 이식 면역 반응 특징 >
+• Cornea: 혈관이 없는 조직(avascular tissue) → 면역반응이 거의 발생하지 않음
+• Liver: HLA matching 정도가 graft outcome에 큰 영향을 주지 않음
+• Kidney: HLA matching이 graft survival에 중요한 영향을 줌
+• Heart: HLA matching이 중요하지만 현실적으로 donor 부족으로 strict matching이 어려움
+• Stem cell transplantation: HLA matching이 가장 중요
+따라서 HLA mismatch가 있어도 이식 성공률에 큰 영향을 주지 않는 대표적인 장기는 Cornea, Liver입니다.
+각 문항을 하나씩 보면 다음과 같습니다.
+1. Cornea ⇒ (O)
+각막은 vascularization이 되어 있지 않은 조직이기 때문에 면역세포 접근이 제한됩니다. 따라서 강의안에서도 “immunosuppression is not required because the cornea does not become vascularized”라고 정리되어 있으며, 면역 반응이 거의 발생하지 않아 HLA matching이 중요하지 않습니다.
+2. Liver ⇒ (O)
+간 이식의 특징은 “outcome is not affected by degree of HLA matching”입니다. 즉, HLA mismatch가 있어도 immunosuppression을 사용하면 이식이 가능하며, 다른 장기들에 비해 HLA matching의 영향이 상대적으로 작습니다.
+3. Kidney ⇒ (X)
+신장이식에서는 graft survival과 HLA matching이 밀접하게 관련됩니다. 특히 HLA-A, HLA-B, HLA-DR 일치 여부가 장기 생존율에 영향을 줍니다.
+4. Heart ⇒ (X)
+심장이식에서도 HLA mismatch는 rejection 위험과 관련되며 면역억제가 필요합니다.
+5. Stem cell ⇒ (X)
+조혈모세포 이식은 HLA matching이 가장 중요한 이식입니다. HLA mismatch 시 graft-versus-host disease(GVHD) 발생 위험이 증가합니다.
+정리하자면,
+• HLA matching 영향이 적은 장기
+→ Cornea, Liver
+• HLA matching이 중요한 장기
+→ Kidney, Heart, Stem cell
+따라서 정답은 ① Cornea, ② Liver입니다.
+RE: 6. 수혈 외, 시술하고 있는 移植 이식, Transplantation는?
+1) Cornea Transplantation
+- cornea는 “immunosuppression이 필요하지 않다(It is not required)”
+→ vascularization이 되어 있지 않기 때문에 면역 반응이 잘 일어나지 않기 때문
+→ graft survival rate가 비교적 높음
+- 보통 cadaveric donor에서 얻어 사용함 (살아 있는 사람이 제공하는 경우는 현실적으로 어려움)
+2) Liver Transplantation과 HLA Matching의 필요성
+- liver transplantation는 “outcome is not affected by degree of HLA matching”라는 특징을 가짐
+→ HLA가 맞지 않아도 immunosuppression을 사용하면서 이식 가능함
+→ liver transplantation에서는 HLA matching이 절대적인 제한 조건이 아님
+→ cornea보다는 graft survival rate가 낮음
+3) Kidney Transplantation과 HLA Matching의 중요성
+- kidney transplantation은 live donor가 좋은 경우도 있지만 cadaveric donor도 사용함
+- kidney transplantation에서 survival과 관련하여 HLA matching 여부가 중요함
+→ HLA mismatch가 있다고 해서 이식을 못 하는 것은 아님 (당장 hyperacute rejection으로 graft가 괴사하는 것이 아님) : immunosuppressive agents를 사용하기 때문!
+→ 당장 수술 후 1년 이내의 성적은 괜찮을 수 있으나, 시간이 지나면서 chronic rejection 발생이 HLA mismatch 여부에 따라 차이가 크게 나타남
+→ graft survival rate가 80% 이상
+4) Pancreas, Heart Transplantation에서의 특징
+- pancreas transplantation : insulin-dependent condition, 즉 islet cell 문제가 있는 경우에 사용됨
+heart transplantation : HLA matching을 따지다 보면 donor를 찾지 못할 상황이 됨. HLA matching을 엄격하게 따지는게 현실적으로 불가능함.
+→ 대신 강력한 immunosuppression을 사용해 면역 반응을 억제.
+5) Stem Cell Transplantation
+- leukemia나 malignancy가 있는 경우, 특정 hematologic condition이 있는 경우에 시행하는데 혈액종양내과에서도 다룰 것임
+- primary immunodeficiency처럼 유전적으로 면역이 결핍된 경우에도 시행됨
+- 표에서는 HLA-A, B, C and DR의 4가지를 검사한다고 되어있지만 실제로는 3가지를 주로 검사
+25초) 여기서는 3가지만 얘기하시고 뭐가 빠지는지는 말이 없으셨는데 뒤에 가서 HLA-A, B, and DR의 3가지를 본다고 하셨습니다. 3가지가 어디인지를 알아야 한다고 하셨습니다.
+- HLA typing은 chromosome 6에서 시행, donor와 recipient에서 각각의 부모로부터 물려받은 상동염색체에서 3개의 위치를 확인, 총 6개의 위치를 서로 비교하게 됨
+여섯 군데가 모두 일치하면 well matched 전혀 맞지 않으면 poor matched(꽝 매칭이라 하심)
+→ HLA가 전혀 맞지 않아도 반드시 필요한 경우 이식을 시행할 수는 있음. 이때의 결과(percentage)는 뒤에서 다룰 예정
+정답은 ① HLA-B, ③ HLA-A, ④ HLA-DR입니다.
+이 문제는 신장이식 전 donor와 recipient 사이의 HLA incompatibility를 평가하기 위해 시행하는 HLA DNA sequencing에서, 상대적으로 allele diversity가 매우 커서 항상 typing 대상으로 보는 HLA loci를 묻는 문제입니다. 강의안에서 HLA typing의 핵심은 다음과 같이 정리할 수 있습니다.
+< HLA의 위치와 분류 >
+• HLA는 chromosome 6 short arm에 위치
+• MHC class I: HLA-A, HLA-B, HLA-C
+• MHC class II: HLA-DP, HLA-DQ, HLA-DR
+< 이식에서 중요한 HLA typing 대상 >
+• MHC class I은 핵을 가진 거의 모든 세포에 존재하는 transplantation antigen이므로 중요
+• 강의에서는
+- MHC class I에서는 A, B 두 군데를 검사
+- MHC class II에서는 allele이 가장 많은 DR region, 특히 DR beta chain을 본다고 정리함
+< allele 수와 다양성 >
+• MHC class I 중에서는 B locus의 allele 수가 가장 많고, 그 다음이 A locus
+• MHC class II 중에서는 DR region의 beta chain allele 수가 가장 많음
+• 따라서 실제 이식 전 mismatch 비교를 위해 주로 보는 것은
+- HLA-A
+- HLA-B
+- HLA-DR
+각 문항을 하나씩 보면 다음과 같습니다.
+1. HLA-B ⇒ (O)
+강의안에서 MHC class I 중 B locus의 allele 수가 2,668개로 가장 많다고 제시되어 있습니다. 또한 이식 시 class I에서는 A, B를 검사한다고 되어 있으므로 HLA-B는 항상 typing 대상이 됩니다.
+2. HLA-C ⇒ (X)
+HLA-C도 class I이지만, 강의안에서는 이식 전 핵심 typing 대상으로 A, B를 우선적으로 본다고 정리되어 있습니다. 즉 C locus는 보기 중 “항상 HLA DNA sequencing 대상이 되는 핵심 3개 loci”에는 해당하지 않습니다.
+3. HLA-A ⇒ (O)
+강의안에서 MHC class I 중 A locus도 allele 수가 매우 많고, 이식 시 A, B 두 군데를 검사한다고 설명하셨습니다. 따라서 HLA-A는 정답에 포함됩니다.
+4. HLA-DR ⇒ (O)
+MHC class II 중에서는 DR region의 beta chain allele 수가 가장 많다고 강조됩니다. 또한 실제 typing에서도 DR region, 특히 DR beta chain allele이 서로 맞는지 주로 확인한다고 되어 있습니다. 따라서 HLA-DR은 대표적인 typing 대상입니다.
+5. HLA-DP ⇒ (X)
+HLA-DP는 class II에 속하지만, 강의에서 DP, DQ, DR 중 실제 이식 mismatch 확인에서 DR만 주로 본다고 하셨습니다. 따라서 정답이 아닙니다.
+정리하자면,
+이식 전 HLA typing에서 강의안 기준으로 핵심적으로 보는 loci는
+• MHC class I: HLA-A, HLA-B
+• MHC class II: HLA-DR
+입니다. 이식 전 HLA DNA sequencing의 핵심 3개 locus는 A, B, DR이며, 이는 allele 다양성이 크고 실제 donor-recipient mismatch 평가에서 가장 중요하기 때문입니다.
+III. HLA : Human Leukocyte Antigen (MHC-Major Histocompatibility Complex)
+1. HLA와 MHC의 기본 개념
+: HLA는 사람에서의 major histocompatibility complex (MHC)를 의미함
+→ MHC가 있다는 것은 minor histocompatibility complex도 존재함을 의미
+: HLA는 chromosome 6의 short arm에 위치
+1) MHC class II와 class I의 구조
+- MHC class II : alpha chain + beta chain의 두 개의 chain으로 이루어진 구조(그림 B 오른쪽)
+→ DP / DQ / DR의 3개 region을 가짐
+- MHC class I : alpha1, alpha2, alpha3로 이루어진 single chain, beta2-microglobulin은 다른 곳에서 와서 형태 유지에 관여
+→ B / C / A의 3개 region을 가짐
+2) MHC의 특성: codominant expression, broad specificity
+- MHC 분자는 일반적인 우성/열성의 발현형태가 아니라 codominant expression됨
+→ 어머니로부터 받은 MHC와 아버지로부터 받은 MHC, 한 쌍의 대립유전자(allele)가 모두 발현됨
+- MHC는 antigen과 결합하지만 항체와 달리 특정 항원 하나에만 특이적으로 결합하지는 않음
+→ 하나의 MHC 분자가 여러 항원(epitope)을 전달할 수 있음
+25초) 해당 부분 설명하시면서 물병을 드시고는 이렇게랑 이렇게 서로 맞잡는 형태가 다르다는 걸 설명하셨습니다. 그걸 따로 묘사하기가 힘들어서 specific antigen에만 binding하는 antibody와는 다르게 MHC molecule은 epitope을 얹어놓는 형태로, broad specificity를 가진다는 내용을 제미나이 돌려서 만들어 봤습니다.
+3) MHC 분자의 다양성 25초) 그림 PPT로 열심히 만들어봤습니다,,,
+- MHC class I : (아버지로부터 받은 A, B, C) & (어머니로부터 받은 A, B, C)
+→ 한 세포 표면에 총 6가지 class I 분자가 발현될 수 있음
+- MHC class II는 alpha chain과 beta chain으로 구성.
+→ 그중에서도 특히 DP와 DQ는 아버지 유래 α/β와 어머니 유래 α/β가 서로 섞여 4가지 조합의 α–β짝이 발현될 수 있음
+→ MHC class II는 class I보다 더 많은 종류가 발현가능
+- DR region은 alpha chain이 거의 변하지 않지만 기본적인 beta chain 외에 beta chain이 하나 더 존재할 수 있음
+→ DR region에서 beta chain에 대한 유전자 DRB1외에 추가로 DRB 3 / 4 / 5 중 하나가 더 존재
+→ 이로 인해 DR region에서 만들어질 수 있는 조합이 더 증가함
+25초) 지피티로 정리해본 예시입니다.
+① 염색체A : DRA + DRB1*01 (추가 DRB 없음) 유전자 가짐 → 1종류의 DR 분자 형성 (DR1)
+② 염색체B : DRA + DRB1*04 + DRB4 유전자 가짐 → 2종류의 DR 분자 형성 (DR4, DRB4)
+③ 염색체C : DRA + DRB1*15 + DRB5 유전자 가짐 → 2종류의 DR 분자 형성 (DR15, DRB5)
+→ 만약 부모로부터 각각 염색체 B와 C를 각각 받았다면, 이 사람의 B세포 표면에는 총 4종류 (DR4, DRB4, DR15, DRB5)의 HLA-DR 분자가 발현되는 형태로 DR region의 조합이 증가할 수 있음.
+25pf) 과제를 언급하시며 B lymphocyte의 표면에서 MHC class I과 class II가 최소 몇 종류 발현되는지 계산해 보라고 하시면서 최소 12개 이상, 개인에 따라 20개 이상 발현될 수 있다고 하셨는데 어떤 기준으로 12, 20이 나온건지는 잘 모르겠습니다...
+25검) 정리하자면, class I 2+2+2=6가지, class II DP(4가지)+DQ(4가지)+DR(2~4가지)=10~12가지
+지피티에 따르면 DP와 DQ에서는 부모에서 오는 alpha, beta chain이 섞이지 않고 쌍으로 존재하는 경우가 있다고 합니다. 이 때 DP(2가지), DQ(2가지)가 되어 최소인 12가지가 나옵니다. 또한, DR에서도 개인에 따라 4가지 이상 나오는 경우가 있어 최대 20가지 이상이 발현될 수 있다고 합니다. 그래서 최소 12개, 최대 20개 이상이라고 하신 것이 아닐지 추정해봅니다...
+2. HLA Polymorphism, Allele Diversity, HLA Typing
+1) HLA polymorphism과 matching이 어려운 이유
+- 그림의 왼쪽은 MHC I, 오른쪽이 MHC II로 epitope과의 binding site가 붉게 표시되어있음
+→ 이와 같은 binding site의 protein들도 결국 유전자의 종류에 따라 다르게 발현됨
+→ 아래의 그래프는 각 binding site를 결정하는 locus의 allele variability를 나타냄.
+→ allele은 수천 종이 있을 정도로 굉장히 많아 MHC matching이 쉽지 않다.
+2) MHC class I & II에서 변이
+- MHC class I에서 binding site는 a1, a2 chain에 의해서 결정됨
+→ 서로 다른 allele이 7,000–8,000개 정도 존재
+- MHC class II에서 epitope binding site는 beta chain, 그 중에서도 b1 chain에 존재함
+→ epitope binding site인 b1 chain을 결정하는 유전자 상의 locus가 b2보다 allele variability가 큼
+→ MHC class II의 변이도 그만큼 많이 존재하게 됨
+3) HLA typing에서 보는 부위
+transplantation antigen의 마지막 단계 검사로 DNA sequencing으로 HLA typing을 시행
+MHC class II 중 DP, DQ, DR 중 DR의 allele가 많기 때문에 DP와 DQ는 보지 않고 DR만 확인
+→ DR region 중에서도 alpha chain은 변이가 적어 두 종류만 존재함.
+→ 따라서 HLA typing을 할 때에는 DR region의 beta chain allele이 서로 맞는지 주로 확인하게 됨
+3. HLA 발현 양상
+1) HLA의 유전양상과 개념
+그림에서 빨간색으로 어머니 쪽의 DP2, 아버지 쪽의 DP6 유전자가 염색체에 표시되어 있고 세포 표면에 둘이 동시에 발현되어 있다.
+→ HLA antigen은 codominant expression으로 발현됨
+Locus와 allele : DP / DQ / DR 등은 locus(좌위)를 나타내는 용어이며 같은 locus에 존재하는 서로 다른 유전자를 allele이라고 함
+→ 그림에서의 DP2-DP6, DQ4-DQ18 사이의 관계가 allele에 해당
+2) HLA의 염색체 위치와 배열
+- MHC2는 major histocompatibility complex로, chromosome 6의 short arm에 위치하며 telomere에서 가까운 쪽부터 DP → DQ → DR 순으로 배열됨
+B, C, A는 MHC class I으로 major histocompatibility complex에 해당함
+두 major histocompatibility complex 사이사이에 존재하는 것이 minor histocompatibility complex 관련 유전자로 DM / DO, E / F 등이 존재한다.
+4. HLA 유전 양상과 이식
+1) HLA의 유전 양상
+- 어머니와 아버지의 HLA는 자녀에게 반반씩 전달되는 Mendelian inheritance의 전달 양상과 같이 유전되게 됨
+→ 부모로부터 이식을 받는 경우 절반 정도는 맞게 됨
+2) HLA와 장기이식
+- Mendelian inheritance와 같은 유전 양상 덕분에 부모로부터 이식을 받을 경우 절반이 일치하는 haploidentical donor가 됨.
+→ 주로 family member 사이에서 이식이 이루어지게 됨
+→ But 배우자로부터의 spouse donor등 유전적 연관성이 없는 개인 간 이식도 이뤄질 수 있음
+5. HLA Allele 수, HLA Typing 대상, HLA-질환 연관성
+1) HLA allele 수와 typing 대상
+- MHC class II 중에서 DR region이 beta chain의 allele 수가 1,211개로 제일 많음
+- MHC class I 중에서 B locus의 allele 수가 2,668개로 가장 많고 그 다음으로 A locus가 많음
+- MHC class I은 핵을 가진 모든 세포에 존재하는 transplantation antigen이기 때문에 이식시에 MHC class II보다 중요
+→ MHC class I에서는 A, B 두 군데를 검사하고 MHC class II에서는 allele이 제일 많은 DR region, 특히 DR beta chain을 봄
+- 어머니 쪽 A, B, DR 3 loci 아버지 쪽도 3 loci, 총 6 loci를 검사
+→ donor와 recipient 각각에서 HLA typing을 시행하여 서로 HLA mismatch 여부를 비교
+- (오른쪽 표)DR region에서도 기본 DR beta chain 1이 1,158개로 굉장히 많은 allele을 가짐.
+- HLA allele과 특정 질환 사이엔 ankylosing spondylitis와 HLA-B27 같은 연관성이 존재
+→ HLA-B27은 allele이 있으면
+ankylosing spondylitis 발생 위험이 70–100배 증가
+→ HLA-B27에는 subtype이 존재
+2) HLA-질환 연관성
+<2020년 기출>
+05
+다음 설명중 틀린 것은?
+① MHC molecules are polymorphic but not polygenic
+② Any individual inherits only an single allele at each locus form each parent
+③ each allele in individuals remains unchanged during his lifetime
+④ Most individuals are heterozygous
+⑤ Expression of alleles is co-dominant
+답 : ①
+05
+다음 설명 중 틀린 것은? (1)
+① MHC molecules are polymorphic and polygenic
+② Any individual inherits only an single allele at each locus from each parent
+③ Alleles in individuals exchange during his life
+④ Most individuals are heterozygous
+⑤ Expression of alleles is co-dominant
+답 : ③
+06
+다음 설명 중 틀린 것은?
+① MHC molecules are polymorphic but not polygenic
+② Any individual inherits only an single allele at each locus form each parent
+③ Most individuals are homozygous
+④ Expression of alleles is co-dominant
+⑤ Each allele in individuals remains unchanged during his lifetime
+답 : ①, ③
+2018년 1Q 3번과 같은 문제가 출제되었습니다.
+2016-3. 면역 Individual에 관한 것은?
+① MHC Polymorphism
+② MHC Polygeny
+③ MHC restriction
+④ Somatic hypermutation
+정답 : 1번
+2016-8. 다음 중 polygeny 혹은 polymorphism과 관련 있는 것은?
+① homozygous
+② VDJ recombination
+③ Co-dominant
+④ Immune individualization
+⑤ hypermutation
+정답 : ③, ④
+2015-18. Polymorphism에 관여하는 것은? (3)
+① Immune individualization
+② Co-dominant
+③ Heterozygous
+④ Restriction
+⑤ Alloantigen
+정답: ①, ③, ⑤
+2013-10. MHC polygeny?
+정답) heterozygous, co-dominant
+2012-38. MHC polygeny를 설명하는 용어는?(2)
+① Heterozygotes ② co-dominant ③ VDJ recombination ④ Hypermutation
+⑤ Alloantigen
+정답) 1, 2
+09
+다음 설명 중 틀린 것은?
+① Only a single peptides can be presented by any given MHC allele
+② TCR is specific for both a specific peptide and a particular MHC allele
+③ Alloreactive T cells recongnizes nonself MHC alleles
+④ All T cells can respond to superantigens
+⑤ Allelic variation in MHC molecules occurs predominantly with the peptide binding region
+답: ①,④
+17
+다음 설명 중 틀린 것은?
+① only a single peptides can be presented by any given MHC allele
+② TCR is specific for either a specific peptide or a particular MHC allele
+③ Alloreactive T cells recognizes nonself MHC molecules
+④ Only some T cells can respond to superantigens
+⑤ Allelic variation in MHC molecules occurs predominantly with the peptide-binding region
+답 : ①,②
+17
+다음 설명 중 옳은 것은? (2)
+① Only a single peptides can be presented by any given MHC allele
+② TCR is specific for either a specific peptide or a particular MHC allele
+③ Alloreactive T cells recognizes self MHC molecules
+④ Only some T cells can respond to superantigens
+⑤ Allelic variation in MHC molecules occurs predominantly with the peptide-binding region
+답 : ④,⑤
+18
+다음 설명 중 옳은 것은?
+① Only a single peptides can be presented by any given MHC allele
+② TCR is specific for either a specific peptide or a particular MHC allele
+③ Alloreactive T cells recognizes self MHC molecules
+④ Only some T cells can respond to superantigens
+⑤ Allelic variation in MHC molecules occurs predominantly with the peptide-binding region.
+답 : ④,⑤
+44
+다음 약제 중, T 림프구 표면에 발현되는 IL-2 Receptor의 alpha chain (CD25) 에 결합하여, IL-2에 의한 T림프구의 분열, 증식을 억제하는 면역억제제와 그리고 림프구(Lyphocyte) 표면에 존재하는 CD52에 결합 후, 보체에 의해 체내의 T 림프구, B 림프구의 대부분을 파괴하여 유실 (Depletion)시키는 면역억제제를 각각 고르면? (정답 2개)
+① Basiliximab
+② Belatacept
+③ Cyclosporine
+④ Tacrolimus
+⑤ Alemtuzumab
+답: ①, ⑤
+25Pま에서 출제된 문제입니다.
+정답은 ① Basiliximab, ⑤ Alemtuzumab입니다.
+이 문제는 T 림프구 활성화 과정에서 작용하는 면역억제제의 작용 기전을 묻는 문제입니다. 강의안에서 면역억제제의 작용 단계는 다음과 같이 정리할 수 있습니다.
+< T cell activation 과정 >
+• 항원 인식 (TCR–MHC 결합)
+• costimulatory signal (CD28–B7)
+• IL-2 생성
+• IL-2 receptor 결합 → T cell proliferation
+< 면역억제제의 주요 작용 단계 >
+• calcineurin inhibitor → IL-2 생성 억제
+• costimulation blocker → CD28–B7 차단
+• IL-2 receptor antibody → T cell proliferation 억제
+• lymphocyte depletion antibody → T/B cell 제거
+이 문제에서는 다음 두 가지 기전을 각각 갖는 약제를 묻고 있습니다.
+• IL-2 receptor α chain (CD25)에 결합 → T cell proliferation 억제
+• CD52에 결합 → complement에 의해 lymphocyte depletion
+각 약제의 특징은 다음과 같습니다.
+< Basiliximab >
+• monoclonal antibody
+• IL-2 receptor α chain (CD25)에 결합
+• IL-2에 의한 T cell proliferation 억제
+• transplant induction therapy에 사용
+< Alemtuzumab >
+• anti-CD52 monoclonal antibody
+• lymphocyte 표면의 CD52에 결합
+• complement-mediated cytotoxicity
+• T cell, B cell 대부분을 depletion
+다음은 강의안에 나와있는 면역억제제 간략히 정리해둔 것입니다. 참고하시면 되겠습니다.
+유도 요법(Induction)
+Basiliximab
+IL-2 수용체(CD25) 길항제: 활성화된T세포의 증식 신호(Signal 3) 차단
+비-세포 소실형(Non-depleting), 지속기간4-6주
+드문 주입 반응(안전성 높음)
+Alemtuzumab
+Anti-CD52: CD52 표적 림프구 용해 및 소실 유도
+강력한 세포 소실형, 회복에1-3년 소요
+사이토카인 방출 증후군(CRS), 혈구 감소
+ATG (Thymoglobulin)
+Polyclonal IgG: T세포 표면 다수 분자(CD2,3,4,8) 결합 및 용해
+강력한 세포 소실형, 지속3-6개월
+혈청병(Serum sickness), PTLD, CRS
+Rituximab
+Anti-CD20: B세포 소실 유도
+항체 매개 거부반응(AMR) 예방/치료용
+주입 반응, 감염 위험 증가
+유지 요법(Maintenance)
+Tacrolimus (FK506)
+FKBP-12 결합→ Calcineurin 억제: NFAT 탈인산화 차단→ IL-2 전사 억제
+표준 유지 요법, Trough level 모니터링 필수
+신독성, 당뇨(NODAT), 신경독성, 탈모
+Cyclosporine
+Cyclophilin 결합→ Calcineurin 억제: NFAT 활성 억제
+Tacrolimus와 유사하나 효능은 상대적 낮음
+신독성, 고혈압, 잇몸 비대, 다모증
+Belatacept
+CTLA4-Ig: APC의B7과 결합하여CD28 공조자극(Signal 2) 차단
+IV 주사(월1회), CNI 대체 가능(신독성 없음)
+PML(진행성 다초점 백질뇌병증), PTLD
+Mycophenolate (MMF)
+IMPDH 억제: De novo Purine 합성 차단→ 림프구 증식 억제
+현대 이식 요법의 핵심 항대사제
+위장장애(설사), 골수억제, 최기형성(임신 금기)
+Azathioprine
+6-MP로 변환: Purine 대사 방해 및DNA 합성 저해
+고전적 항대사제, TPMT 효소 유전형 확인 권장
+간독성, 골수억제(MMF보다 심함)
+Sirolimus (Rapamycin)
+mTOR 억제: Signal 3 하위 전달 차단→ 세포 주기(G1-S) 정지
+CNI 대체제 또는 병용, 항종양 효과 있음
+상처 치유 지연, 단백뇨, 고지혈증, 구내염
+Corticosteroids
+Glucocorticoid Receptor 결합: NF-κB 활성 억제 및 염증 사이토카인 전사 차단
+급성 거부반응 치료 및 저용량 유지 요법
+쿠싱 증후군, 당뇨, 골다공증, 고혈압
+각 문항을 하나씩 보면 다음과 같습니다.
+1. Basiliximab ⇒ (O)
+IL-2 receptor α chain (CD25)에 결합하여 IL-2에 의한 T 림프구 분열과 증식을 억제합니다.
+2. Belatacept ⇒ (X)
+CD80/86에 결합하여 CD28-B7 costimulatory signal을 차단하는 약제입니다.
+3. Cyclosporine ⇒ (X)
+calcineurin inhibitor로 IL-2 transcription을 억제합니다.
+4. Tacrolimus ⇒ (X)
+Cyclosporine과 동일하게 calcineurin inhibitor로 작용하여 IL-2 생성을 억제합니다.
+5. Alemtuzumab ⇒ (O)
+CD52에 결합하여 complement activation을 통해 T cell과 B cell을 depletion시킵니다.
+정리하자면,
+• IL-2 receptor α chain(CD25) 결합 → Basiliximab
+• CD52 결합 → lymphocyte depletion → Alemtuzumab
+따라서 정답은 ① Basiliximab, ⑤ Alemtuzumab입니다.
+10. Graft Rejection을 막는 데 사용되는 면역억제제들
+1) Steroids
+- Prednisone : prodrug로, 산소가 하이드록실기가 되면 작용을 하게 됨
+- steroid는 핵에 결합하는 면역 억제제 → 염증 반응을 전부 억제
+∴ steroid를 사용할 경우 tapering하면서 굉장히 조심히 사용해야 함. (약을 끊을 때도 tapering)
+위 표의 빨간 박스는 hydrocortisone을 1이라 할 때, 이에 비해 다른 steroid가 몇 배나 강한지 나타냄
+Prednisone은 4배, Dexamethasone은 30배
+2) Corticosteroid therapy의 역할과 결과
+NO, Adhesion molecules, Induction of endonucleases, Induction of apoptosis 언급하셨습니다.
+25pf) corticosteroid는 면역 제반을 억제함
+3) 각 면역억제제들의 작용들 25Pま
+Anti-CD3 mAB
+CD3와 complex를 억제하는 경우
+Belatacept
+CD28 대신 B7에 붙는 경우
+Alemtuzumab
+CD52에 대한 antibody를 만들어서
+→ antibody가 만들어지면
+→ complement에 의해서 T cell, B cell이 전부 다 파괴
+ATG
+TCR/CD3에 작용
+Cyclosporin
+Tacrolimus
+cytoplasm의 immunophilin에 결합해 Calcineurin을 억제
+↳ 덕분에 신장 이식율이 90%까지 높아지게 되었다!
+Basiliximab
+Daclizumab
+IL-2의 작용에 관여
+Sirolimus
+mTOR inhibitor
++ Mycophenolate, Azathioprine – DNA replication 억제
+25초) 위 표와 그림에서 파란색으로 박스친 부분 언급하셨습니다.
+4) 면역 억제제의 작용 정리
+Induction (I)
+Basiliximab
+IL-2 receptor antagonist
+Alemtuzumab
+T cell, B cell을 전부 억제
+Rituximab
+B cell 억제
+Anti-Thymocyte Globulin (ATG)
+Horse나 rabbit에 있는 antibody
+→ CD3, 4, 8 억제
+→ T cell이 depression됨
+I/M
+Belatacept
+CTLA4-Ig
+Glucocorticoid
+25초) 위 표는 교수님이 언급하신 내용만 정리해둔 것입니다 !
+<23-1Q 기출>
+53
+Checkpoint fusion protein으로 immunosuppressive drug은? (2)
+① Adalimumab
+② Etanercept
+③ Abatacept
+④ Vedolizumab
+⑤ Balatacept
+답 :3, 5번
+37
+checkpoint agonist로 immunosuppressive drug는? (2)
+① Adalimumab
+② Etanercept
+③ abatacept
+④ tacrolimus
+⑤ belatacept
+답: 26검) 3,5
+63
+Checkpoint agonist로 immunosuppressive drugs은?(2)
+① Adalimumab
+② Etanercept
+③ Abatacept
+④ Efalizumab
+⑤ Belatacept
+답: 3,5
+20
+checkpoint inhibitor anti-PD-1 inhibitor? (2)
+① adalimumab
+② ipilimumab
+③ nivolumab
+④ betalacept
+⑤ pembrolizumab
+답 : ⓷ & ⓹
+59
+Checkpoint blockade 약물은? (2)
+① Abatacept
+② Ipilimumab
+③ Adalizumab
+④ Alefacept
+⑤ Pembrolizumab
+답 : 2, 5
+48
+암세포 표면에 발현하는 checkpoint? (2)
+① PD-L1
+② TGF-B
+③ IL-10
+④ IDO
+⑤ CTLA-4
+답 : ①
+45
+다음 중 Calcineurin을 억제제로써 세포 내 Ca++ 농도를 인지하여 활성화하는 세포 내 전사인자 (transcriptional factor)인, NFAT의 dephosphorylation을 차단하여, 최종적으로 T 림프구의 IL-2 생산을 억제하는 면역억제제는? (정답 2개)
+① Azathioprine
+② Rapamycin
+③ Sirolimus
+④ Cyclosporine
+⑤ Tacrolimus
+답: 4, 5
+답은 4번과 5번입니다.
+1. Azathioprine은 methotrexate, mycophenolate, cyclophosphamide 등과 함께 cell cycle에 작용하여 DNA replication을 막습니다.
+2. Rapamycin은 sirolimus로, mTOR의 활성화를 억제하는 면역억제제입니다. mTOR activation 시, mRNA synthesis, Ribosome biosynthesis, lipid production, protein translation을 증가시킵니다.
+3. sirolimus는 T cell의 mTOR inhibition입니다.
+4. cyclosporin은 cyclophillin과 만나 복합체를 구성하고, calcineurin과 결합합니다. 이 작용은 ca2+ - calmodulin complex와 calcineurin이 결합하여 NFAT가 탈인산화되어 활성화되는 작용을 막습니다.
+5. Tacrolimus는 FKBP12와 만나 복합체를 구성하고, cyclosporin과 유사하게 작용합니다.
+3) 각 면역억제제들의 작용들 25Pま
+Anti-CD3 mAB
+CD3와 complex를 억제하는 경우
+Belatacept
+CD28 대신 B7에 붙는 경우
+Alemtuzumab
+CD52에 대한 antibody를 만들어서
+→ antibody가 만들어지면
+→ complement에 의해서 T cell, B cell이 전부 다 파괴
+ATG
+TCR/CD3에 작용
+Cyclosporin
+Tacrolimus
+cytoplasm의 immunophilin에 결합해 Calcineurin을 억제
+↳ 덕분에 신장 이식율이 90%까지 높아지게 되었다!
+Basiliximab
+Daclizumab
+IL-2의 작용에 관여
+Sirolimus
+mTOR inhibitor
++ Mycophenolate, Azathioprine – DNA replication 억제
+25초) 위 표와 그림에서 파란색으로 박스친 부분 언급하셨습니다.
+4) 면역 억제제의 작용 정리
+Induction (I)
+Basiliximab
+IL-2 receptor antagonist
+Alemtuzumab
+T cell, B cell을 전부 억제
+Rituximab
+B cell 억제
+Anti-Thymocyte Globulin (ATG)
+Horse나 rabbit에 있는 antibody
+→ CD3, 4, 8 억제
+→ T cell이 depression됨
+I/M
+Belatacept
+CTLA4-Ig
+Glucocorticoid
+25초) 위 표는 교수님이 언급하신 내용만 정리해둔 것입니다 !
+② Alefacept: CD2 결합(LFA-3-Ig) → T세포 활성 억제
+③ Belatacept: CTLA-4-Ig → APC의 B7(CD80/86) 차단 → T세포 costimulation 억제
+④ Abatacept: CTLA-4-Ig → B7-CD28 costimulation 차단 → T세포 활성 억제
+⑤ Adalimumab: anti-TNF-α monoclonal antibody → TNF-α 중화
+따라서 B7-CD28 costimulation을 막는 3, 4가 정답입니다.
+3) 각 면역억제제들의 작용들 25Pま
+Anti-CD3 mAB
+CD3와 complex를 억제하는 경우
+Belatacept
+CD28 대신 B7에 붙는 경우
+Alemtuzumab
+CD52에 대한 antibody를 만들어서
+→ antibody가 만들어지면
+→ complement에 의해서 T cell, B cell이 전부 다 파괴
+ATG
+TCR/CD3에 작용
+Cyclosporin
+Tacrolimus
+cytoplasm의 immunophilin에 결합해 Calcineurin을 억제
+↳ 덕분에 신장 이식율이 90%까지 높아지게 되었다!
+Basiliximab
+Daclizumab
+IL-2의 작용에 관여
+Sirolimus
+mTOR inhibitor
++ Mycophenolate, Azathioprine – DNA replication 억제
+25초) 위 표와 그림에서 파란색으로 박스친 부분 언급하셨습니다.
+4) 면역 억제제의 작용 정리
+Induction (I)
+Basiliximab
+IL-2 receptor antagonist
+Alemtuzumab
+T cell, B cell을 전부 억제
+Rituximab
+B cell 억제
+Anti-Thymocyte Globulin (ATG)
+Horse나 rabbit에 있는 antibody
+→ CD3, 4, 8 억제
+→ T cell이 depression됨
+I/M
+Belatacept
+CTLA4-Ig
+Glucocorticoid
+25초) 위 표는 교수님이 언급하신 내용만 정리해둔 것입니다 !
+-omab → Fully mouse, 항체가 생김
+-ximab → Chimeric, 항체가 생기므로 –umab보다 안 좋음
+-zumab → Humanized
+-umab → Fully human
+따라서 –umab을 접미사로 갖는 adalimumab을 답으로 고를 수 있습니다.
+5) 접미사에 따른 약물의 특성
+-omab → Fully mouse, 항체가 생김
+-ximab → Chimeric, 항체가 생기므로 –umab보다 안좋음
+-zumab → Humanized
+-umab → Fully human
+corticosteroid는
+① TNF-a production을 억제하고
+② 따라서 Macrophage microcidal activity를 억제하고
+③ Adhesion molecule expression을 억제해 leukocyte emigration을 막고
+④ phospholipid A2를 억제해 Prostaglandin synthesis을 억제하고
+⑤ Apoptosis induction합니다.
+시험장에서는 면역이 억제되는 선지가 5번 밖에 없어서 5번을 골랐던 것 같습니다. 1~4번은 모두 우리 몸의 면역 작용이 항진될 때 나타나는 반응입니다.
+10. Graft Rejection을 막는 데 사용되는 면역억제제들
+1) Steroids
+- Prednisone : prodrug로, 산소가 하이드록실기가 되면 작용을 하게 됨
+- steroid는 핵에 결합하는 면역 억제제 → 염증 반응을 전부 억제
+∴ steroid를 사용할 경우 tapering하면서 굉장히 조심히 사용해야 함. (약을 끊을 때도 tapering)
+위 표의 빨간 박스는 hydrocortisone을 1이라 할 때, 이에 비해 다른 steroid가 몇 배나 강한지 나타냄
+Prednisone은 4배, Dexamethasone은 30배
+2) Corticosteroid therapy의 역할과 결과
+또한, direct allocognition은 acute rejection, indirect allocognition은 delayed rejection을 일으키므로 답은 4, 5번입니다. 아래 관련 이론 숙지해주세요.
+6. Hypersensitivity Immune Responses에 의해 설명되는 이식 거부 기전
+&II
+3) Chronic
+: type III가 main이고, type IV가 minor로 일어남
+7. Direct or Indirect Allorecognition에 따른 이식 거부 기전 25Pま
+↳ recipient가 하는 것: direct/indirect한 방법이 있다!
+Direct
+donor에 있는 APC가 항원전달을 함
+(암기법: Donor Direct) 외워두세요! 25Pま
+Indirect
+recipient에 있는 APC가 항원을 processing한 후
+항원전달을 함
+- acute rejection에서는 Type IV와 Type II hypersensitivity가 일어남
+↳ Direct Allorecognition: donor에 있는 APC가 항원을 전달
+1) Direct allorecognition & Indirect allorecognition 25Pま
+- Direct allorecognition:
+Donor의 Dendritic Cell(DC)이 recipient의 T cell에 항원을 전달 → processing하지 않고 바로 결합
+Indirect allorecognition:
+donor에 있는 장기들의 cell들이 죽음
+→ cell들이 죽으면서 HLA가 조각남
+→ recipient에 있는 항원전달세포가 processing을 함
+⇒ 둘의 차이는 processing을 했냐/안했냐
+donor의 항원전달세포(APC)가 바로 전달해주는 것
+⇒ 이것이 direct allorecognition
+donor의 MHC processing
+그림 B) 정상적 면역 반응
+그렇다면 processing하지 않고도 donor의 dendritic cell이 바로 항원을 전달하는 것이 어떻게 가능한가?
+<면역학 관련 기출문제>
+51
+T cell signaling 중, transcription factor NFAT activation을 억제하는 면역억제제는? (2)
+① Rapamycin
+② Cyclosporin
+③ Tacrolimus
+④ Fingolimod
+⑤ Omalizumab
+답 : 2,3번
+답은 2번과 3번입니다. 야마 문제 + 약리학에서 배웠던 내용입니다.
+1. Rapamycin은 sirolimus로, mTOR의 활성화를 억제하는 면역억제제입니다. mTOR activation 시, mRNA synthesis, Ribosome biosynthesis, lipid production, protein translation을 증가시킵니다.
+2. cyclosporin은 cyclophillin과 만나 복합체를 구성하고, calcineurin과 결합합니다. 이 작용은 ca2+ - calmodulin complex와 calcineurin이 결합하여 NFAT가 탈인산화되어 활성화되는 작용을 막습니다.
+3. Tacrolimus는 FKBP12와 만나 복합체를 구성하고, cyclosporin과 유사하게 작용합니다.
+4. Fingolimod는 FTY720이라고도 불리기도 하며, S1P와 유사체로 사용됩니다. 이 면역억제제는 S1P lyase에 분해가 되지 않으면서, 내피세포의 tight junction을 강화시켜주는 역할을 합니다.
+5. omalizumab은 IgG의 form으로 IgE에 binding하는 면역억제제입니다. free form으로 돌아다니는 IgE의 양이 줄어들게되면 당연히 mast cell과 basophil에 붙는 항체 양이 줄어들고, 활성이 줄어듭니다.
+*볼 사람만 보세요, 참고로 적어봅니다.(4번 선지에 대한 내용입니다).
+S1P는 내피세포에 만들어져서 혈액이나 림프액에 많이 존재하는 물질입니다. 반면, CCL19와 CCL21은 림프노드에 주로 존재합니다. S1P은 S1PR1과, CCL19, 21은 CCR7과 결합합니다.
+S1PR1과 CCR7은 Tcell에 나타납니다.
+여기서 S1P의 유사체이면서 S1P lyase에 분해도 안되는 Fingolimod를 투여하면, t cell의 S1PR1를 down regulation 시킵니다. 이건 성숙한 t cell이 림프액에 돌아다니는 S1P를 인식하고, 혈액이나 림프액 쪽으로 나가야하는데 못 나가서 면역작용을 제대로 못하게 된다는 말입니다.(림프노드에서 못나감.)
+이외에도 혈관 tight junction을 강화해서 못나가게 한다고 합니다.
+* 4, 5번정도만 제대로 언급하셨고, 나머지는 관련 기전만 언급하셨거나, 기전도 언급하지 않았습니다. 면역학 학습부만 첨부하지만, 약리학 학습부를 참고하는 것이 더 효율적으로 생각됩니다.
+#Fig. 7.19 The transcription factor NFAT is regulated by calcium signaling. 22ま
+Ca2+이 들어오면 calmodulin과 결합. > calmodulin은 calcineurin과 complex를 이룸. > calcineurin은 NFAT를 phosphatase 시킴. > phosphate를 떼어버린 NFAT는 activation되어 핵 안으로 들어가transcriptional factor로 작용.
+이 작용을 억제하면 T cell expansion이 안 돼서 항암작용.
+Cyclosporin은 immunophilin과 결합하여 calcineurin을 억제 합니다.
+9-5. The exit of T cell from lymph nodes is controlled by a chemotactic lipid.
+(1) T cell exit from a lymph node via the cortical sinuses, which lead into the medullary sinus and then the efferent lymphatic vessel.
+1) The egress of T cells from secondary lymphoid organs involves the phospholipid molecule sphingosine 1-phosphate (S1P) (Fig. 9.10).
+a) lymph node -> efferent lymph vessel -> thoracic duct -> heart -> 다시 lymph node
+b) T cell에 발현되는 HEV에 작용하는 adhesion molecule = CD62L
+c,d)
+- lymph node에 있는 경우 = 곧 lymph로 나가야 함
+- S1PR1 증가 -> S1p sentitivity 증가
+- CCR7 감소 -> CCL19, CCL21 sensitivity 감소
+- lymph에 있는 경우 = 곧 lymph node로 들어와야 함
+- CCR7 증가 -> CCL19, CCL21 sentitivity 증가
+- S1PR1 감소 -> S1p sentitivity 감소
+2) S1P has chemotactic activity and signaling properties similar to chemokines, in that the receptors for S1P are G-protein- coupled receptors.
+3) S1P is constitutively produced by endothelial cells lining lymphatic vessels and the cortical and medullary sinuses of lymph nodes and is actively degraded by an enzyme S1P lyase, that is produced in the lymphoid tissue.
+Endothelial cell에서 S1P 만들어 림프액으로 배출한다.
+림프액 및 혈액에서 S1P의 농도가 높다.
+4) A concentration gradient of S1P is established between T-cell zone and the lymph.
+그림 오른쪽 림프액에서 S1P 농도가 높은 것을 확인할 수 있다.
+-> efferent lymphatic duct로 나가고 있는 것을 확인할 수 있다.
+(그 외에 CXCL13, CXCR5 언급하셨습니다.)
+(2) Naive T cells recently arrived from the blood express low levels of the S1P receptor, S1PR1, due to its internalization and down-regulation by S1P present in blood.
+- S1P1은 S1P의 receptor를 의미한다. -> 요즘은 S1PR1이라고 쓴다.
+1) During the hours required for reexpression of the receptor, naïve T cells are able to migrate within T-cell zones without sensing the S1P gradient.
+2) The up-regulation of S1PR1 by naïve T cells that fail to recognize antigen activates their migration to the cortical and medullary sinuses and out the efferent lymphatic vessel, ultimately returning them to the blood via the thoracic duct.
+3) T cells activated by antigen in lymphoid organs undergo more sustained downregulation of S1PR1 that persist for several days, during clonal expansion and effector T-cell differentiation (Fig. 9.10).
+CD28이 YMNM sequence에 PI3K를 불러들임
+-> cytoplasm에 PIP3가 많아짐
+-> AKT가 유도됨
+-> AKT가 FOXO1을 phosphorylation함
+-> FOXO1은 14-3-3에 의해 억제됨
+-> FOXO1이 transcription factor로 사용되는 CCR7, S1PR1은 발현이 억제됨
+-> 별도의 pathway로 CD69의 발현량이 증가함 -> CD69는 S1P1을 억제함
+23 검안) CD69와 S1P1은 서로 상반되는 작용을 한다.
+S1PR1이 발현되면 S1P1(S1P의 receptor)이 된다.
+AKT가 발현되면 lymph node 이동에 관여하는 Cd62l, CCR7, SIP1이 억제된다.
+결론) S1PR1이 발현이 억제되면 T cell이 Lymph node로의 이동이 억제된다.
+4) This is due to actions CD69, a surface protein induced within a few hours of T-cell receptor signaling that acts to internalize S1PR1.
+CD69 발현 -> S1PR1을 internalization -> S1PR1 발현 억제됨 -> lymph node로의 이동 억제됨
+(같은 내용입니다.)
+5) During this period, T cells cannot respond to the S1P gradient and do not exit the lymphoid organ.
+6) After several days of proliferation and effector T-cell differentiation, as T-cell activation wanes, CD69 expression decreases and S1PR1 reappears on the surface of effector T cells, allowing them to migrate out of the lymphoid tissue in response to the S1P gradient.
+(역시 같은 내용의 그림입니다.
+항원을 만나지 못한 naive T cell은 그대로 나간다는 내용만 추가되었습니다.)
+(3) The regulation of the exit of both naive and effector lymphocytes from secondary lymphoid organs by S1P is the basis for a new kind of potential immunosuppressive drug, FTY720 (fingolimod). 23pま
+FTY720은 multiple sclerosis의 약제이다.
+1) FTY720 inhibits immune responses by preventing lymphocytes from returning to the circulation, thereby sequestering them in lymphoid tissues and causing rapid onset of lymphopenia.
+2) FTY720 becomes phosphorylated and mimics S1P as an agonist at S1P receptors.
+FTY720은 lymphocyte가 circulation을 돌지 못하도록 lymphoid tissue에 붙잡아 면역반응을 억제한다. = sequestering
+-> lymphopenia
+3) Phosphorylated FTY720 is not degraded by S1P lyase and therefore causes chronic inactivation and down-regulation of S1PR1, leading to trapping of T cells in secondary lymphoid organs.
+① 기전1
+- S1P (Sphingosine 1-phosphate)와 FTY720 (fingolimod phosphate)는 유사체이다.
+-> 환 구조 유무의 차이
+- Phosphorlyated FTY720은 S1P lyase에 의해 degradation 일어나지 않는다.
+-> S1PR1을 chronic inactivation 및 down-regulation 시킨다.
+-> secondary lymphoid organ에 T cell 붙잡아두게 된다.
+- a)는 정상이고 b)는 FTY720이 작용하여 S1P1이 발현되지 못하여 밖으로 나가지 못한 경우이다.
+② 기전2
+- endothelial cell에서 tight junction을 강화시켜 lymphocyte를 붙잡아둔다.
+4) FTY720 may also inhibit lymphocyte exit by effect on endothelial cells that increase tight junction formation and close exit portals normally used by T cells.
+Mast cell, Basophil은 FcεR1이 존재하는 세포
+- Omalizumab 기전 : 혈청에 떠돌아다니는 IgE 양을 줄이면 그 수용체(FcεR1)도 적게 발현될 것이고, mast cell, basophil의 활성도 줄어들 것. 전체적으로 positive feedback 되는 경로를 막는다고 생각하면 될 것 같습니다.
+<23-1Q 기출>
+check point는 면역을 억제하는 것이고
+abatacept, belatacept, Anti-CTLA-4 (Ipilimumab, Tremelimumab) and Anti-PD1 (Pembrolizumab, Nivolumab) and anti-PD-L1
+암기해야합니다.
+원래 9단원 내용인데, 교수님이 따로 해당 단원을 나가시지 않으시고 수업 사이사이 언급하셔서 특정 학습부 파트를 정하기 힘듭니다. 그냥 문제 해설 정도만 숙지하고 있으면 될 것 같습니다.
+7)Natalizumab, Vedolizumab, Etrolizumab
+- Natalizumab은 α4에 특이적으로 반응하는 약
+- Vedolizumab은 MAdCAM1과 결합하는 약
+- Etrolizumab은 β7과 특이적으로 반응하는 약
+3) CTLA4 inhibitor vs CTLA4-fusion protein 22ま
+- CTLA4 inhibitor는 면역 증가제, CTLA4-fusion protein은 면역 억제제이다
+CTLA4-fusion protein : CTLA4에 Fc 부분을 결합시킨 것. CTLA4처럼 CD80에 결합해서 CD28이 CD80과 결합하지 못하게 한다. Ex) Abatacept, Belatacept 21ま 22ま
+(오른쪽 그림) CTLA4는 LRBA가 있어야 발현이 되는데 LRBA가 없는 환자는 Abatacept를 줘서 인위적으로 면역을 억제해야하는 상황이다.
+<23-1Q 기출>
+② MHC class Ⅰ molecules은 8 ~ 10개의 아미노산 서열과 결합합니다.
+③ 특정 MHC분자에 결합하는 펩티드 고정잔기는 동일하지 않을 수는 있지만 꼭 달라야하는 것은 아닙니다. ‘not’이 들어가서 틀렸습니다.
+⑤ 펩타이드는 세포 표면에 존재하는 MHC molecules를 안정화하는 역할을 수행합니다.
+④ Co-receptor인 CD4와 CD8은 TCR을 더욱 sensitive하게 만들어 반응을 더욱 활성화시킵니다.
+Part 3. Antigen Recognition by T Cells
+T세포와 B세포 항원인식방법의 차이 18, 20, 21. 22Pま23pま, 23ま, 23*Pま
+( T cell은 면역계의 boss다. boss는 아무나 쉽게 만나지 않는다. 심복을 통해서만 만나는데 그 심복이 MHC이다. MHC를 통해서만 만난다!! 또 얘는 자기 자신의 심복이 아니면 인식을 안함. 그래서 거부 반응. MHC molecule에 얹힌 항원만을 인식한다. ) pf) 예외 - superantigen
+- T세포는 바로 Ag을 인지할 수는 없고, MHC와 결합된 가공된 Ag 상태로만 인지함
+- T Cell Receptor(TCR)은 MHC와 그곳에 전시되어 있는 Ag를 동시에 인지함
+(18pま : MHC 없이 processed Ag만 인지한다는 언급은 틀림)
+- 즉 TCR은 [Foreign peptide + MHC]복합체를 한 단위로 인식한다.
+- MHC molecules are co-purified with their
+stably bound peptides -> 정제하면 같이 결합된 채로 분리된다.
+- Free Ag. : MHC에 결합되어지지 않은 항원. T cell에는 결합하지 못한다. B cell과는 결합할 수 있다.
+23pf) T cell은 자기자신의 MHC molecule이 전달해주는 항원의 펩타이드만을 인식하고 B cell은 탄수화물도 인식할 수 있고 DNA도 인식할 수 있고 lipid도 인식할 수 있다. 23Pま
+23검+)
+-예방접종을 만들 때 단백질을 포함한 항원을 만들어야 T cell을 반응시킬 수 있어서 좋은 예방접종을 만들 수 있다.
+-보통 세균의 예방접종으로 capsule과 polysaccharide를 항원으로 만드는데, 이러면 carbohydrate만을 쓰기 때문에 T cell이 제대로 반응하지 않는다(불완전한 백신).
+-해결방법 : conjugated vaccine을 만들어서 carbohydrate에 protein을 붙이는 방법으로 항원을 만들어 T cell, B cell 모두 반응시킬 수 있게 한다.
+4-11. TCR(T cell receptor) is very similar to Fab fragment (Ig superfamily).
+20, 21Pま,22ま, 23ま
+(Superfamily = Ig의 Fab와 분자구조가 닮아있다.) 아까 본 arm 형태와 TCR 비슷
+β chain= heavy chain에 해당 그림 상 둘 비슷하지만 유전자 달라
+- 위쪽 Variable region과 아래쪽 Constant region으로 구성
+- 이황화결합은 세포질 바깥쪽에 위치
+- Transmembrane region이 있다.(transmembrane의 +표시는
+basic한 a.a가 α chain에는 2개, β chain에는 1개 있다는 얘기다)
+- carbohydrate가 variable region에도 결합할 수 있다.
+(Ig의 Fab과 차이)
+하나의 항원과 수용체가 결합하면 다른 여러 가지 수용체가 모여든다.(clustering) 대표적으로 CD4, CD8 molecule이 있다.
+→helper T cell, cytotoxic T cell의 marker와 같은 수용체들이 달라붙는다.
+따라서 T세포의 수용체가 신호전달에 직접적으로 관여하지는 않고, 다른 marker들에게 신호를 매개하는 역할만 한다.
+- T cell은 HV region이 4번째도 있다. (Hypervariable region) ; (BCR과의 차이점) 22ま
+- 이를 HV4라고 부른다. 이는 Superantigen과 결합한다. 21ま, 23ま
+(Ag와 결합하는 것이 아니다.) (6장에서 자세히 배움) 22Pま
+- 대부분 T 세포는 α:β TCR로 이루어져 있다. (펩타이드 항원만을 인식)
+- 소수의 T 세포는 γ:δ TCR을 가진다. -> 전혀 다른 minor한 역할을 한다. 대부분의 α:β TCR과 달리 carbohydrate도 인식한다. (교수님께서 “애매한 역할”이라고 말씀하셨습니다.)
+- 17ま18Pまin addition to the three hypervariable regions shared with immunoglobulins, the T-cell receptor has a fourth hypervariability region, HV4, in both of its chains.
+23pf) superantigen이란? MHC가 전달해주는 항원이 아니다. MHC 전달 과정이 없이 MHC하고 T cell이 결합해 있는 그 옆에 와서 결합을 해버린다. superantigen이 결합한 T cell은 어떤 놈이든지 다 활성화 시킨다. 활성화된 다량의 T cell로 인해 우리 몸은 면역 과잉 상태가 되어버리고 cytokine을 massive하게 생산해 cytokine storm현상이 나타난다.
+> 박테리아 superantigens는 Vβ CDR2 루프에 주로 결합하고, Vβ CDR1 루프, HV4 루프라고 불리는 추가적인 루프에 결합합니다. (MHC 2 바깥표면과 TCR의 Vβ region에 붙는다.) 19ま
+- HV4는 super antigen에 대한 지배적인 결합장소이다.
+TCR관련 추가설명)
+- α chain, β chain은 각각 2개의 domain으로 이루어져 있다.
+- disulfide bond가 존재한다.
+Fab에는 carbohydrate가 없지만, TCR에는 carbohydrate가 있다.
+-> HV4가 바깥쪽에 위치한다.
+- 17ま18pま23pま B cell은 주로 표면 부분의 epitope을 인식할 수 있는 반면, (아까 한 공간 얘기) T cell 은 표면이 아닌 항원 안쪽에 있는 epitope도 인식할 수 있다.
+pf) TCR이 인식하는 부위는 epitope이라고 부르지 않고 peptide라고 부름 단백질이 깨져서 안쪽에 있는 단백질 조각인 peptide도 인식 가능
+: 위 그림처럼 항원의 바깥쪽에 있는 파란색 부분만이 아니라, 안쪽에 있는 빨간색 부분과 같은
+epitope을 T cell은 인식할 수 있다.
+그 이유는 APC가 항원을 잘게 쪼개서 MHC molecule에 결합시켜 T cell에게 제시하기 때문이다.
+=> APCs에 의해 Protein이 unfolded and processed (Antigen processing) 되어야 함을 나타낸다.(우리나라 말로 가공) 20,23Pま
+pf) Antigen processing은 phagolysosome에서 일어난다
+4-12. TCR recognizes Ag in the form of a complex of a foreign peptide and MHC molecule
+(TCR은 foreign peptide와 MHC 분자 둘다 인식한다. 22Pま 잊어버리면 안된다!!)
+소세지랑 빵이랑 둘 다 인식
+4-13. Two classes of MHC molecules with distinct subunit compositions but similar three-dimensional structures.
+#MHC molecule에는 어떤 종류가 있는가? : class 1,2 MHC (1,2말고 다른 것들도 있지만, 나머지는 중요하지 않다.)
+1) Human class 1 MHC molecule (α1,α2,α3,β2)
+- α chain(43kDa) encoded in MHC on chromosome 6
+23Pま β2 microglobulin (14kDq) encoded on chromosome 15 : a stabilizer
+- α chain과 β chain은 chromosome 상에서 멀리 떨어져 있고, 구조적 연관성이 떨어지지만 서로 꼭 필요하다. 두 chain은 공유결합이 아닌 분자간 인력으로 붙어있다.
+- α1과 α2 사이가 굽어져서 peptode-binding cleft가 형성됨 : peptide가 얹혀지는 부위
+class 1 MHC molecule은 핵이 있는 모든 세포에서 발현됨(RBC 제외 ; 핵x -> 말라리아의 타겟이 되어 면역이 생기기 어렵다.)
+모든 세포에서 항원은 class 1 MHC molecule을 통해서 T cell로 전달될 수 있음
+peptide
+MHC molecule
+그림 중요! 23Pま
+pf) 전형적인 Ig, TCR, Class 1 MHC 구조를 그려볼 수 있어야 함
+- TCR: antigen binding site
+- MHC: peptide-binding cleft
+2) Human class II MHC molecule(a1,a2,b1,b2)
+-Both α(34kDa) and β(29kDa)chains encoded in MHC(chromosome 6)
+- MHC Class I VS MHC Class II
+구조 비교 23*Pま, 23, 22, 21, 20, 19, 18pま(항체의 기본 구조 자꾸 그려보세요!)
+Human class I MHC molecule
+Human class II MHC molecule
+1. α Chain
+- α1, α2, α3 3종류로 구성
+- 6번 염색체 MHC locus에 유전자 위치
+2. β2-Microglobulin(β2m)
+- 직접 Ag와 binding하지는 않음
+- 결합을 안정화(stabilizer)하는 역할 수행
+22ま
+- 알파 사슬과는 약한 상호작용으로 연결
+- 15번 염색체에 유전자 위치
+- 1개의 chain + β~~ 하는 ptn 으로 구성
+- α1과 α2 사이에 peptide 붙는다.
+1. α Chain
+- α1, α2 2종류로 구성
+- 6번 염색체 MHC locus에 유전자 위치
+2. β Chain
+- β1, β2 2종류로 구성
+- 6번 염색체 MHC locus에 유전자 위치
+* MHC에서는 Ag-binding site가 아닌
+Peptide-binding cleft라고 부른다.
+- 2개의 chain으로 구성
+- α1과 β1 사이에 peptide 붙는다.
+-> 두 개의 분자구조를 그릴 수 있어야 한다고 하심. 23,22,21,20Pま
+4-14. Peptides are stably bound to MHC molecules, and also serve to stabilize the MHC molecule on the cell surface. 22ま, 23ま
+- MHC molecule은 peptide가 결합돼야 안정하다. (그 자체로는 불안정하다)
+보통 결합된 상태로 발현됨.
+4-15. MHC class I molecules bind short peptides of 8-10 amino acids by both ends.
+- 아주 제한적이다, 까다롭다.
+양 끝이 anchoring됨.
+4-16. The length of the peptides bound by MHC class II molecules is not constrained.
+- MHC에 Peptide가 붙는 방법 비교 (특히 아미노산 개수, anchor 부분에 주의하라) 22Pま22ま, 23*Pま
+MHC class I
+MHC class II
+- Short peptide (8~10 a.a. 좀 짧다)22ま, 23ま
+- 양 끝에서 anchor 형성하여 핀에 박힌 모양
+- 짧은 펩티드만 제시하므로 제공되는
+항원이 제한을 받는다.
+- Long peptide (12 a.a. 이상 좀 길다)
+22ま, 23ま
+- 가운데에 anchor 형성
+- MHC class I에 비해서 덜 제한적
+더 길어질 수 있음
+ex) Anchor Residues 비교
+< MHC class I에 결합하는 peptide 의 그림 >
+Hydrophobic a.a. (그림상 초록색 부분)
+- 양쪽에 존재 > 탈수축합 결합을 한다.
+- size는 아미노산 8-10개정도로 거의 비슷하다 (일정). 해당 예시 그림에는 첫 줄 (TY~~~LV)
+- Hydrophobic a.a는 다른 아미노산보다 결합력이 강하기 때문에 서로 결합하며, 이를 anchor residues라고 한다. 이는 하나의 MHC molecule에 여러 종류의 펩타이드가 결합하도록 한다.
+(다 똑같지는 않지만 비슷한 구조의 peptide가 얹어진다.)
+슷하긴 함)(교수님께서 No도 아니고 Yes도 아니라고 하셨습니다.)
+MHC는 broad peptide-binding specificity를 가진다. (BCR 및 TCR과 차이점)
+- 비슷한 anchor 특성 가진 분자면 다 붙을 수 있다.
+- 하나의 MHC와 다양한 peptide와 결합할 수 있다.
+--> 따라서 개인 내에는 적은 종류의 MHC만 존재하지만(6, 12개) 다양한 항원과 결합할 수 있다.
+근데 또 사람 한명 한명마다는 MHC가 모두 다르다. 같다면 사람 아니다. 복제인간이다.
+- 특정 MHC분자에 결합하는 펩티드 고정 잔기는 반드시 동일해야 하는 것은 아니지만 언제나 연관되어 있다. (유사성이 있다는 표현이 적절하다. 예를 들면 페닐알라닌(F)과 티로신(Y)는 모두 방향족 아미노산이고 발린(V)과 류신(L) 및 이소류신(I)는 모두 소수성 아미노산 이다.
+1) 끝에 쪽(N, C terminal)에 a.a의 sequence가 비슷 -> anchor residue 기능을 함
+2) 가운데 부분은 sequence에서 유사성이 없음
+23pf) MHC class1 -> 6가지, MHC class2 -> 12가지
+< MHC class II에 결합하는 peptide의 그림 >
+모든 펩티드가 1번 위치에는 소수성 잔기를 가지고 있고 4번 위치에는 음전하를 띠는 잔기(아스파라긴산(D) 또는 글루탐산(E)), 6번 위치에는 염기성 잔기(리신(K), 아르기닌(R), 히스티딘(H), 글루타민(Q) 또는 아스파라긴(N))을 갖는 경향이 있으며 9번 위치에는 소수성 잔기(티로신(Y), 류신(L), 페닐알라닌(F))을 갖는다.
+1) 안쪽 부분이 anchor residue 기능
+2) 펩티드를 가운데 부분에서 붙잡으므로 길이가 긴, 다양한 size를 가진 peptide도 MHC class II에 부착 가능 -> 12개 이상도 가능하나 무한정 늘어날 수는 없다.
+4-17. TCR:Peptide:MHC class I 22ま
+TCR
+peptide(8개)
+MHC class I molecule
+- α : β TCR recognizes peptide : MHC complex only 23,22,21,20Pま
+(TCR은 peptide가 얹혀진 MHC만을 인식한다. 반드시!!) : 자신의 MHC(self MHC)인지 확인해야함
+- This dual specificity underlies MHC restriction
+- 항원(foreign)도 인식해야 하지만 MHC(self)도 동시에 인식해야 한다. : dual specificity
+lipid와 carbohydrate는 다양성이 적다.
+lipid와 carbohydrate는 T-cell을 자극하지 못하기 때문에 T-independent Ag.이다.
+MHCⅠ - CD8 TC cell : killing
+MHCⅡ - CD4 TH cell : 신호만 전달
+(밑 그림 설명) H-2k : MHC의 한 type
+self MHC + 해당 구조에 맞는 항원 -> 이 2가지 조건을 모두 충족시켜야 함
+전달하는 방법에 따라 결과가 달라진다
+Donor의 APC에 의해 항원을 전달받은 경우 -> 조직이 바로 rejection됨
+self MHC에 의해서 전달받은 T cell은 일련의 면역반응이 형성되는 기간이 존재 : chronic rejection
+pf) “결국 중요한 것은 self MHC가 아니면 좋은 면역 반응을 기대하기 힘들다”라고 말씀하셨습니다.
+4-18. The CD4 and CD8 cell-surface proteins of T cells directly contact MHC
+molecules and are required to make an effective response to Ag (Co-receptors).
+⟶ helps activate the signaling cascade (Lck: tyrosine kinase) 23ま
+(T세포가 MHC분자를 인식할 때 보조인자(CD4, CD8)들이 있다. 김정은 트럼프가 단독 면담을 하지만 실제로는 단독 면담이 아니다. 통역도 있어야 하고 다 있다.)
+- CD4+cell = Helper T cell, CD8+cell = Cytotoxic T cell, 4x2=8x1
+- Co-receptor는 TCR을 더욱 sensitive하게 만들어 효과적인 작용이 일어나기 위해 도와줌
+1. CD4와 CD8 는 co-receptor라 불린다.
+2. CD4는 TH cell에, CD8은 TC cell에 존재하고 CD4는 MHC class II를, CD8은 MHC class I을 인지함. ⟶ MHC Restriction(구별한다는 의미)
+3. Binding site
+- CD4의 D1 도메인과 MHC class II의 β2 도메인
+이 상호작용함 (옆부분에 결합)
+- CD8의 α 도메인과 MHC class I의 α2 & α3 도메인이 상호작용함 (역시 옆 부분에 결합)
+4. TCR is more sensitive to Peptide : MHC in the presence of CD4 or CD8 than in the absence of CD4 or CD8. (없어도 인식은 하나, 있으면 더 좋아진다) 22Pま
+- Receptor clustering
+(1) Ligand 하나가 세포 receptor와 반응할 때
+(2) 관여되는 모든 co-receptor가 몰려드는 현상. 멀리 있는 receptor도 다가와 돕는다. (신호강도 증가)
+4-19. The two classes of MHC molecules are expressed differentially on cells.
+- MHC 분자 발현 大王ま
+1) MHC class I은 핵이 있는 모든 세포 표면에서 발현(적혈구x)
+2) MHC class II는 항원제시세포(APCs)와 흉선상피세포 표면, macrophage, B cell에서 집중적으로 발현
+- 주로 면역 세포
+3) IFN-α, β는 주로 MHC class I 발현을 증가시킴
+감염된 세포에서 주로 나옴.
+MHC의 발현을 증가시켜주는 cytokine
+4) IFN-γ는 MHC class I, II 둘 다 증가시킴
+- 또한 IFN-γ는 평상시 MHC class II를 발현하지 않는 세포들도 MHC class II를 발현하도록 유도할 수 있다.
+IFN-α, β, γ는 치료제로 사용하기도 한다.(면역증강용)
+5) 성숙 RBC는 둘 다 발현 안함
+- 안구 속의 vitreus humor ; 면역 세포가 없음 – 감염시 적출이 필요
+-> immune privileged site
+6) 뇌에서는 대부분의 세포가 MHC class II를 발현하지 않으나 대식세포와 연관된 microglia만 MHC class II를 발현한다.
+7) 사람의 경우, 활성화 된 T cell은 MHC class II 분자를 발현한다.
+23pf) RBC는 면역계의 불체포 특권을 갖고 있는 세포이다. 면역 반응에는 전혀 관여할 여지가 없다. 그리고 대부분의 감염 암을 일으키는 병원체나 세균이나 바이러스나 이런 것들이 RBC로 잘 안들어가 유일한 병원체로는 “말라리아”가 있다.
+23pf) Epithelial cells of the thymus는 thymus에 있는 dendritic cell과 똑같은 말이라고 하셨습니다. 그런데 중요하지 않다고 몰라도 된다고 하셨습니다.
+<23-1학기 기출>
+6. 다음 설명 중 옳은 것은? (보기 불완전복원)
+① MHC class I molecules bind peptides of 12 or 13 amino acids
+② 미복원
+③ 미복원
+④ 미복원
+⑤ Peptides bind to stabilize the MHC molecules
+답 : ⑤
+2017년
+3. MHC에 관한 설명 중 참인 것? (2)
+① protein과 결합하여 안정화
+② Covalent 결합
+③ CD4와의 결합이 CD8과의 결합보다 더 sensitive
+④ CD1도 인식
+⑤ 미복원
+답: ①
+2014년
+20. MHC I에 대한 설명으로 옳은 것은? (복원이 불완전..)
+1) 핵이 있는 모든 세포의 표면에 발현
+2)
+3) ...는 염색체 6에 encoding
+4) ... self, non-self 구분
+5)
+2014년
+21. 옳은 것은? (4)
+1) MHC I분자크기 = 8-12 amino acid
+2) MHC II분자크기 〉 12 amino acid
+3) MHC분자는 peptide와 co-purified된다.
+4) TCR은 CD4 또는 CD8이 있을 때 더 sensitive하다.
+5)
+답 : 1, 2, 3, 4
+109
+다음 설명 중 틀린 것은?
+① Only a single peptides can be presented by any given MHC allele
+② TCR is specific for both a specific peptide and a particular MHC allele
+③ Alloreactive T cells recognize nonself MHC molecules
+④ All T cells can respond to superantigen
+⑤ Allelic variation in MHC molecules occurs predominantly with the peptide binding region
+답 : ①, ④
+① (x) → only a single peptides이 틀렸습니다.
+many peptides가 맞습니다.
+② (o) → TCR은 peptide와 MHC allele 모두에 특이적입니다.
+③ (o) → Alloreactive T cell은 non-self를 인지하기 때문에 맞습니다.
+④ (x) → many T cell(2~20%)이 superantigen에 반응합니다. 모든 T세포가 반응하는 게 아닙니다.
+⑤ (o) → MHC molecules의 Allelic variation은 peptide-binding region에서 일어납니다.
+[ MHC Polygeny – individual ] 18,19,21,22ま 하나하나 다 선지로 나옵니다.
+Any individual inherits only a single allele at each locus from each parent
+부모로부터 받아서 하나의 allele를 가짐
+Most are heterozygous
+각 부모에게서 온 것이 다름
+co-dominant Expression
+각각의 유전자의 표현은 공동우성(양쪽이 모두 발현됨)
+(4) 한 개체 내에서 시간이 지나도 변화되지 않는다. 23Pま
+B cell은 germline에서 출발해서 activated B cell이 될 때까지 끊임없이 유전자가 바뀌지만,
+MHC는 germline에서 출발해서 늙어 죽을 때까지 모든 세포에서 평생 동일함.
+Ab와 TCR과 비교
+(5) Each person can make (이론적으로 polygeny 입장에서만 생각하면)
+→ 6 Class I MHC molecules : 3 (HLA-A, -B, -C) x 2 (아버지 & 어머니)
+→ 12 Class II MHC molecules : 3 (HLA-DP, -DQ, -DR) x 2 (α & β) x 2 (아버지 & 어머니)
+⇒ 이런 숫자로도 수많은 Ag presentation 가능
+Any given MHC allele can present many different peptides 21ま
+one peptide is bound at a time
+23검) 간단하게 생각하면 모든 항원을 5)번의 6, 12개로 모두 커버한다. 한 MHC allele가 여러 가지 peptide를 전달 할 수 있는 잠재력을 가지고 있다.
+[ MHC Polymorphism ] 18,19,22ま
+Alloantigens differ among members of the same species
+동종이형항원은 같은 종 내에서 다르다 (ex. ABO식 혈액형)
+Many alleles of the class I and class II MHC genes (polymorphism)
+All heterozygous humans have two HLA haplotypes (maternal and paternal)
+예수님 빼고 모든 이형접합체의 사람은 두 개(아버지 & 어머니)의 HLA 반수체를 갖고 있다.
+MHC haplotype : the set of MHC alleles on each chromosome
+Ex) HLA-A2, HLA-B5, HLA-DR3 … → 이런 haplotype 만들어질 이론적 확률 = 3 x 10⁶
+어머니, 아버지에게로부터 각각 받으므로 Possible 1013 combinations,
+돌연변이나 recombination 등을 고려 시 4 x 1019
+즉, 비슷한 사람이 존재할 수도 있겠지만 거의 모든 사람이 다르다고 할 수 있다.
+Polymorphism은 장기이식에는 부정적 영향을 끼침
+나 이외에는 모두 nonself, 그럼 불리한가?
+⇒ 그러나 polymorphism이 없으면 면역성이 떨어져서 생존하지 못함
+즉, Polymorphism은 개인의 입장에서는 불리하지만, 전체 종의 입장에서는 유리하다고 할 수 있음.
+Inbred mice are homozygous at all their MHC genes = 부모의 haploid의 MHC 유전자가 동일함
+- 장점: 연구하기에 좋음 / 단점: 생존에 불리 (한 전염병이 돌면 모두 죽는다)
+자연에서 개체수가 적은 멸종위기 종을 근친교배를 하게 됨
+→ 점점 Inbred화 됨 (MHC가 다양하지 않음)
+→ 질병이 돌면 멸종할 가능성이 있음
+생존을 위한 다양성 확보를 위해 Polymorphism이 있는 것
+ex1) 바나나: 제 2의 식량으로, 중요한 자원이지만 전세계적으로 단 한 종만 존재. 만약 바나나 돌림병이 창궐하면 바나나는 멸종함.
+ex2) GMO: 생산량도 높이고 병중에 강한 품종을 만들어 그 품종만을 재배하다보면, 언젠가는 식량의 위기가 올 수 있음.
+ex3) 감자: 유럽에서 감자 개량종만 생산하고 나머지 종자는 없애버림. 감자 돌림병이 발생해 감자를 생산할 수 없게 됨.
+[그림 ] 23Pま Inbred mice : homozygous MHC haplotypes
+그림 Ⓐ MHC 동일 : 거부반응 X
+MHC 다름 : 거부반응 O
+그림 Ⓑ MHC가 다르면 동일 항원이 와도 면역 반응이 달라짐(면역의 개인화) 23Pま ex. 코로나 백신
+23검) 엄마, 아빠에게 받은 allele가 각각 발현된다
+ㅇCo-dominant : MHC의 여러 유전자가 모두 발현된다
+Alleles in the human population 18,19,20,21ま
+막대 위의 숫자가 alleles의 개수
+Class Ⅰ에서는 alleles들의 숫자가 많다. why? α chain만 있으므로 alleles가 많아야 다양성 확보
+Class Ⅱ에선 α에 비해 β chain의 variation이 더 많다. (DPB>DPA, DQB>DQA, DRB>DRA)
+DRA는 monomorphic (allele가 적음) 21ま
+Monomorphic은 alleles가 적다는 뜻이며 즉, 다양성이 작다는 이야기이다.
+Class Ib도 일부 있음
+23검) peptid binding site가 다양= peptide 다양= T cell 다양 (peptide도 같이 인식하기 때문)
+[ New alleles ]
+Cross-over, point mutation or conversion, recombination 등에 의해 새로운 타입이 계속 만들어짐
+→ more polymorphic
+© 멘델의 유전법칙에 맞지 않는 자손이 recombination에 의해 출현.
+- 인류의 세대가 늘어날수록 더욱 더 polymorphic 해진다. 계속해서 새로운 allele들이 생겨날 수 있다.
+6-12. MHC polymorphism affects antigen recognition by T cells by influencing both peptide binding and the contacts between T-cell receptor and MHC molecule. 21,22ま 23pま
+MHC molecule이 peptide와 binding 하는 부위가 변하면 그 위에 올라가는 peptide도 변하고 전달해주는 T cell도 변하게 된다. (T세포와 MHC가 만날 때, 다른 MHC는 다르게 인식함)
+MHC molecule의 allelic variation은 peptide-binding region에 주로 발생한다. 21,22ま 22,23pま
+alterations of AA in the peptide pocket & binding specificities 모두 변화
+(MHC class I or II molecule의 동형단백질의 peptide pocket에서 아미노산의 변화)
+→ change the pocket’s binding specificities and in turn change peptide sequence motif
+→ “Individualization of immunity (면역의 개인화)” 18,19,21 주관식ま 21,23pま
+똑같은 감기 바이러스에 걸려도 이에 대한 면역반응은 사람마다 다르다. 똑같은 항원이라도 MHC molecule이 T cell에 신호를 전달하는 능력이 사람마다 다르기 때문에 면역반응의 크기와 형태가 다르다. 즉, Individualization of immunity(면역의 개인화) 때문에 같은 항원에 대한 면역반응이 사람마다 다르다. 23pま
+23검) 사진 마지막 줄 설명 수정 : MHC class ll는 β1입니다.
+Different allelic variants bind different peptides
+Different allelic variants of an isoform MHC class I molecule bind different peptides
+allele 관계인데 얹어지는 항원이 전혀 다름
+같은 Influenza여도 다른 peptide가 얹혀 있음
+TCR is specific for both a specific peptide and a particular MHC allele. 23pま 21ま
+MHC restriction (different MHC면 different peptide and different TCR)
+MHCα에 x라는 항원이 결합했을 때 TCR이 인식하게 됨.
+항원은 x인데 MHCβ와 결합하면 TCR이 인식하지 못함.
+MHCα에 y라는 항원이 결합하면 TCR이 인식하지 못함.
+dual specificity
+: MHC가 바뀌거나 Peptide가 바뀌면 인식하지 못함.
+즉, TCR은 반드시 Peptide와 MHC를 둘 다 인식함.
+①
+②
+③
+6-13. Alloreactive T cells recognizing non-self MHC molecules are very abundant. 22pま 21,22ま
+Alloreactive T cells (1-10%) 23pま이름 잘 알아두세요
+recognize allogeneic MHC molecules (Alloreaction or allreactivity)when a particular peptide is
+bound to it. → Strong immune reaction → 이식거부
+Alloreactive T cells는 nonself인 MHC를 잘 구분한다.
+환자를 대할 때 사람은 모두 인회적인 존재라는 것을 생각해야 한다.
+- Ⓐ : 이식받은 조직 APC의 MHC(nonself)에 alloreactive T cell이 반응해 강력한 면역반응을 유도
+- Ⓑ : 이식받은 조직의 세포에 있는 MHC를 나의 APC가 섭식
+→ MHC peptide를 alloreactive T cell에 제공
+→ 강력한 면역반응을 유도
+[ HLA or tissue typing ] = 조직 검사
+DNA sequencing using PCR + specific probes 요즘 많이 이용
+Serologic assays
+Donor cells + A battery of specific anti-MHC Abs + Complements
+MLR(Mixed Lymphocyte Reaction) 20Pま 가장 보편적 (뒷장에서 계속)
+Irradiated donor lymphocytes (stimulator) + live recipient lymphocytes (responde)
++ tritiated thymidine
+Cross-matching
+Preformed cytotoxic antibodies in the recipient
+※ HLA : 조직 이식에 중요
+Mixed lymphocyte reaction (MLR) : alloreactivity를 보는 것
+X, Y(유사분열 불활성화→공여자 역할)의 세포를 섞음.
+1) X의 CD8+ T cell이 Y의 classⅠ MHC를 인식 → cytotoxic T cell activation → 표적세포의 용해
+2) X의 CD4+ T cell이 Y의 classⅡ MHC를 인식 → helper T cell activation → 사이토카인 분비
+→ X와 Y의 MHC가 allo- 관계일지 또는 다른 관계일지(=거부 반응 일으키는 관계) 미리 알아보는 것
+반응이 일어나지 않으면 조직이 일치한다는 뜻이다.
+※ Among siblings in a single family (단일 유전자 상황)
+A 25% chance for both haplotypes to be shared;(실제로 더 낮다.)
+A 50% chance for one haplotype to be shared
+A 25% change for no haplotype to be shared
+new alleles가 계속 만들어지기 때문에, 둘째가 태어날 때 첫째와 같을 경우는 최대 25%
+위 그림의 경우라면, 5번째 아이를 낳으면 무조건 그전의 4명 중 한 명과 무조건 같음
+일란성 쌍둥이는 같을 확률이 굉장히 높고, 이란성 쌍둥이는 다르다.
+6-14. Many T cells(2~20%) respond to superantigens 18,19,21,22ま 21,22pま
+Superantigens bind to the Vβ region (CDR2, 1, and HV4 loop) of many TCRs and the outside surface of MHC class II molecules. (antigen presention 없이 T cell을 불러온다)
+23검) nonspecific하다. T cell은 activation된다.
+Bacterial superantigens : Vβ CDR2 > CDR1 loops or HV4 loops, but not CDR3 loop
+Viral superantigens : Vβ HV4 loop (additional loop)
+항원 특이성 없이 무작위로 작용하므로 동시에 불특정 다수의 T cell 활성화 가능 23pま
+(옆쪽(lat.쪽, side)에 binding하여)
+→ Massive production of cytokines by nonspecific nonspecific many CD4+ T cell clones
+23검) 23년 강의안에 nonspecific nonspecific many라는 말이 추가되었습니다.
+→ Systemic toxicity and suppression of the adaptive immune response (Cytokine storm=shock)
+(과도한 면역반응으로 인한 일종의 shock. 혈액응고, 다발성 장기 부전 발생 가능.)
+cytokine을 너무 많이 소모해 면역고갈생태, 탈진상태
+(증상만 강력할 뿐 실제 균을 제거하지 못한다.)
+<23-1Q 기출>
+superantigen이 presentation되기 보다는 processing 안된 상태로 옆에 와서 붙는다(걸쳐진다), nonspecific binding
+대표적인 Superantigen이
+Staphylococcus enterotoxin
+(구토를 엄청함)

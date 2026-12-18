@@ -1,0 +1,2359 @@
+만성 간염 2 (2026/02/09)
++ 20년도 기출파일은 아예 없습니다..ㅠㅠ 21년도는 한글파일 없어서 변환해서 최대한 해보았습니다..
+<목차>
+1. Autoimmune hepatitis
+2. Primary biliary cholangitis
+3. Primary sclerosing cholangitis
+4. Toxic and drug induced liver disease
+5. Alcoholic liver disease
+6. Non-alcoholic fatty liver disease
+7. Homework
+기출문제
+1. Autoimmune hepatitis : 드물고 중요도가 떨어진다
+1) 특징
+- Autoantibodies (+)
+- Elevated serum immunoglobulins
+- 동반된 자가면역질환이 많다 : Autoimmune thyroiditis, Rheumatoid arthritis(RA), autoimmune hemolytic anemia, Ulcerative colitis(UC), Membranoproliferative glomerulonephritis(MPGN), juvenile diabetes mellitus, vitiligo, celiac disease, sjogren’s syndrome 등
+pf) 만성 B형 간염과 만성 C형 간염이 각각 HBsAg 검사와 HCV antibody, HCV RNA 검사를 통해 치료 필요 여부를 판단했다. 하지만, autoimmune hepatitis 는 똑같이 만성 염증성 간 질환을 유발하지만 한가지 검사로 진단하는 것이 아니라 위 특징들이 나타났을 때 의심하게 된다.
+2) 원인: Interaction between regulatory T cells and effector cells
+건강한 사람은 liver autoantigen에 대하여 tolerance를 갖고 있지만, 이 tolerance가 깨져서 발생.
+steroid와 같이 면역을 억제하는 약제들을 통해 균형을 잡아가는 질환.
+3) 임상증상
+- bimodal한 연령분포 : 15~25 & 45~60 2개의 peak
+- 여성에서 더 흔하게 나타난다
+- 뚜렷한 특징
+∙ 젊은 여성~중년여성에서 뚜렷한 hyperglobulinemia와 고역가의 순환 ANA.
+∙ Fatigue, malaise, anorexia, acne, arthralgias, jaundice - common
+∙ Arthritis, maculopapular eruptions, erythema nodosum, colitis, pleurisy, pericarditis, anemia, azotemia, sicca syndrome
+pf) 실제 피부과에서 여드름 치료를 목적으로 약제를 복용하다가 간수치가 올라와 방문했던 환자가 있었다. 처음에는 약제 유발인줄 알았으나, 약제 중단 후에도 다시 간 수치가 올라 자가면역질환을 의심하고 검사를 진행했던 적이 있다.
+- 예후가 좋지 않은 경우
+∙ 처음 발견했을 때 이미 multi-lobular collapse가 존재하는 경우
+∙ 2주간 치료 후에도 빌리루빈이 개선되지 않는 경우
+4) 진단기준
+- 진단 기준이 모호하기 때문에 확진이 어렵다.
+Anti-microbial ab
+바이러스성 간염을 의심
+다른 질환을 제외(elimination)한 후 autoimmune hepatitis 특징적인 요인이 발견되면 그때 확정
+- score를 매겨 합산한 점수로 판단.
+: 해당 요인이 자가면역간염일 가능성을 높이는 인자면 점수를 더하고(+), 가능성을 낮추는 인자 면 점수를 뺀다(-)
+ex) 여성의 경우, 자가면역 간염일 가능성이 높아 +2, AMA는 primary billary cholangitis의 특징적인 marker이므로 양성이면 –4, viral marker 양성일 경우, 바이러스 간염 가능성이 더 높으니 –3, 약제복용력 있으면 –4, 없으면 +2 등등
+이런 식으로 항목 하나하나 전부 언급하셨습니다. 맥락 잡아가시면 될 것 같습니다.
+- 치료 후 회복(+2), 재발(+3)도 점수에 영향을 미치기 때문에 치료 전 15점 or 치료 후 17점을 넘는 경우 자가면역 질환이라고 진단할 수 있다. 그 아래 점수면 가능성이 있다고 생각한다.
+- 위 진단기준의 단순화 버전
+ANA, 다른 autoimmune marker, igG, 조직검사, 바이러스간염의 부재 등으로 점수를 매겨 6점 이상이면 probable, 7점 이상이면 definite 로 진단내린다.
+5) 치료 : steroid 쓴다!
+25검) 언급하신 부분 밑줄
+- 치료 : (m/c) steroid
+- induction에는 고용량 steroid + Azathioprine 사용
+remission 때 약제 사용방법은 steroid를 점차 낮춰가며 azathioprine을 쓰는 것
+만약, 환자가 azathioprine에 tolerable하지 않은 경우 steroid의 용량을 낮추어 단독 사용하기도 함
+cholestatic features: 빌리루빈 등의 수치가 높게 나타나면 UDCA(ursodeoxycholic acid) 투여과 함께 치료를 진행
+약제를 중단하고, 간수치가 다시 올라가는 relapse일 경우, 스테로이드 재투여
+환자가 전격성 간질환으로 진행 시, 간이식
+- 대체 치료: mycophenolate mofetil, cyclosporin, tacrolimus 등의 면역억제제로도 치료
+25검) 표에 ‘ciclosporin’은 cyclosporin의 오타입니다.
+2. Primary biliary cholangitis 22ま
+1) 특징
+- 원인 : unknown
+- 작거나 중간크기 담관의 cholangiocyte의 portal inflammation and necrosis
+main duct보다는 branch 쪽
+간 자체의 염증성 변화와 bile duct 주위 염증 발생
+→ cholestatic한 간수치를 중심으로 전반적인 간수치 상승
+- Anti-mitochondrial antibody (+) : 가장 특징적
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상 어느정도 진행되기 전까지 특이적인 Feature는 X
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (콜레스테롤 침착과 연관)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP, ALT/AST, IgM (autoimmune hepatitis는 IgG의 상승이 나타남)
+- Antimitochondrial antibody(+) in 90% of cases 21ま
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 22ま 예) 60kg 환자는 900mg/day
+- 약국용은 한알에 15~20mg 밖에 안들어있다.
+(1) clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과X
+• survival : 이식 없이 생존 연장
+(2) treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다. response가 있으면 예후가 좋다.
+(3) second line treatment → Obeticholic acid
+UDCA에 response가 없는 환자들에게 Obeticholic acid 10ml만 투여해도 ALP가 낮아졌다.
+고용량 투여를 하더라도 효과에서는 큰 차이가 없으나, 부작용으로 가려움증이 발생.
+placebo/ obeticholic acid(5~10mg)/ obeticholic acid(10mg) 각각을 투여한 세 군
+double blind phase: 의사와 환자 둘다 투여한 약을 모르는 시기
+open-label phase: 의사, 환자 둘다 투여한 약을 알고 있는 시기
+double blind phase에 가장 위 placebo군은 ALP 와 total bilirubin 수치가 떨어지지 않는 것과 다르게, obeticholic acid 투여 환자군은 ALP와 total bilirubin 수치가 떨어지는 것을 보아 확실한 효과가 있음을 의미.
+현재 우리나라에 들어오지 않는 약물이니, 이런 게 있다 정도 알자
+6) Stage
+- slient phase: AMA 양성이지만, 간수치 변화가 없는 시기
+Asymptomatic phase: 증상은 없지만, AMA 양성 + 간수치 상승이 발생하는 시기
+symptomatic phase: 증상(+), AMA 양성, 간수치 상승
+liver failure: PBC도 만성 간염으로, 간경변을 거쳐 liver failure로도 갈 수 있다. (사망 가능)
+AMA 양성이면서, cholestatic feature 중심의 간수치 상승이 관찰되면 PBC를 의심하여 UDCA를 씀
+AMA가 양성이면 PBC로 진행되긴 하지만!!
+AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+3. Primary sclerosing cholangitis
+1) 특징
+: Chronic cholestatic disease characterized by fibrosing inflammation of segments of the intrahepatic and extrahepatic bile ducts
+영상학적 검사 ERCP : bile duct가 울퉁불퉁한 beads-string sign 25Pま “잘 기억해두는 게 좋아요”
+구간마다 fibrosis가 생기기 때문
+Pま 사진주고 진단명을 낼 수도 있겠죠? PSC !!!
+조직학적 검사 : bile duct 주변에 'onion skin' fibrosis (fibrosing inflammation)
+pf) PBC는 간 내 중간 또는 작은 크기의 담관에 문제가 발생하는 질환인 반면, PSC는 common bile duct를 포함한 extrahepatic bile duct에 문제를 발생하는 질환. 또한, PBC는 portal inflammation, cholangiocyte necrosis의 변화를 만들지만, PSC는 fibrosis 변화를 발생시킨다.
+2) laboratory finding
+- PSC 65%에서 p-ANCA (+)
+- PSC 50% 이상에서 Ulcerative colitis 존재 → PSC 진단 시 대장내시경 권장
+3) 진단과 치료
+- 혈액학적 말고 영상학적으로 진단!
+- MRCP >> ERCP 요즘에는 ERCP보다 MRCP를 선호
+• Multifocal struturing and beading involving both the intrahepatic and extrahepatic biliary tree
+- 치료
+• 입증된 치료 없음
+• 고용량 UDCA(20mg/kg/day)는 해로움. but 황달개선을 위해 13mg/kg/day정도를 주기도 함
+• 간이식 (cholangiocarcinoma 있으면 금기)
+25검) PSC는 cholangiocarcinoma의 고위험군이기 때문에 work up를 잘 해야한다.
+4. Toxin and Drug Induced liver disease (DILI)
+1) 정의
+- 약물이나 독성 물질에 의한 간 손상
+- 급성 간 손상의 흔한 원인
+- 간염 뇌증이 동반된 모든 급성 간 기능 장애의 50% 이상을 차지
+(1) Drug metabolism (biotransformation)
+- 대부분 약물의 간독성은 phase 1 독성 대사산물에 의해 매개된다.
+• phase Ⅰ: 산화(Oxidation) / 환원(Reduction) / 가수분해(Hydrolysis)
+• phase Ⅱ : Glucuronidation / Sulfation / Inactivation by glutathione
+(2) Potential mechanisms 이런 기전들이 있구나..하고 보면 될 것 같아요
+➀ 세포막의 파열
+➁ 미토콘드리아 기능 억제
+➂ bile canaliculus 손상 (운반펌프붕괴)
+➃ CYP-450계 약물의 공유결합
+⑤ Apoptotic pathway의 활성화
+⑥ Drug adducts targeted by CTLs/cytokines
+약제의 부산물이 Cytotoxic T cell이나 cytokine의 변화를 야기해 간 손상
+(3) Pathogenesis 관련 요인
+똑같이 노출되었을 때, 약물, 환경, 숙주의 요인들이 상호작용하여 나타나는 증상의 정도가 다를 수 있다. → 여러 가지 요인을 모두 고려해야 함!
+2) Reactions
+(1) Hepatotoxic reaction
+Intrinsic (dose-dependent) reaction
+Idiosyncratic reaction
+예측
+가능
+불가능, 흔하지 않음
+용량의존성
+있음 : 많이 먹을수록 위험
+없음 : 많이 먹어도 괜찮을 수도 있고, 조금 먹었는데 바로 injury가 올 수도
+잠복기
+짧은 편
+일정하지 않음
+characteristic morphologic changes
+Adaptation 생길 수 있음
+처음 복용할 때는 간 손상이 있는 듯 하더니 적응 후에는 더 많은 용량이 들어와도 큰 문제 없이 간수치 정상화
+(Isoniazid, valporate, phenytoin, HMG-CoA reductase inhibitors)
+간외 증상
+(Rash, arthralgia, fever, leukocytosis,
+eosinophilia)
+Associated with immunology injury /
+direct hepatotoxicity
+속하는 약제
+(노란색표 참고)
+• Carbon tetrachloride
+• Acetaminophen
+• Amoxicillin-clavulanate
+• Isoniazid
+• Ciprofloxacin
+pf) 표가 강의안과 다르지만 내용은 같아 그대로 보존했습니다.
+25검) idiosyncratic reaction의 잠복기 부분에서 교수님께서 예전과 다르게 ‘약제 복용 중 또는 약제 노출 후 곧바로-intrinsic과 크게 차이가 없다.“ 라고 설명하셨습니다. 아래 추가한 올해 강의안 표에도 그렇게 나와있지만 그 아래의 노란색 표를 보면 이전 설명인 ‘일정하지 않음’에 더 가까워보입니다. 제미나이에 물어봐도 intrinsic은 ‘짧은 편으로 일정‘, idiosyncratic은 ‘일정하지 않음’이 맞다고 하고, 이후 교수님 설명 중에도 ‘일정하지 않음’이 확실해보여 기존 내용을 유지했습니다.
+25검) 올해 언급 표시
+- carbon tetrachloride / acetaminophen(고용량) : 간독성을 통한 necrosis 유발가능
+amoxicillin-clavulanate, isoniazid, ciprofloxacin은 idiosyncratic effect를 고려하며 처방해야함.
+estrogens/androgenic steroids는 portal inflammation 없는 cholestasis를 유발가능
+(2) Direct toxic drug(위 표) & Drug reactions (아래표)
+25검) 이런 부분들을 유의해야 하겠구나~ 하고 넘어가셨습니다.
+25검) 언급하신 부분 표시
+위 세 표 모두 한번 살펴보라고 하셨음. (여러가지 형태로 간내 손상을 유발이 가능하다)
+(3) Hepatocellular reaction
+- 임상증상 : 메스꺼움, 식욕부진, 입맛없음, 상복부통증
+- 검사소견 : 혈청 AST, ALT > 5 x ULN ULN: upper limit of normal (정상 상한치)
+혈청 ALP < 2 x ULN
+혈청 총 빌리루빈, direct 빌리루빈은 경우에 따라 다르다 (variable)
+- 영상 : Normal liver or diffuse, homogenous hepatomegaly
+No biliary dilation
+Pancreatic swelling may be present
+- 약제를 끊으면 금방 좋아짐 : 증상, 징후, 검사의 신속한 개선, 8~30일 내에 50% 이상 감소
+“ 약끊고 2주 뒤에 다시 오세요”
+- Hy's law : “Drug-induced hepatocellular jaundice" is a serious lesion with mortality from 10~50% ”황달 동반시(간수치와 빌리루빈 둘다 증가!!)에는 예후가 매우 안 좋을 수 있다“
+25검) 반대로 간 수치가 매우 높아도 빌리루빈이 정상 범위라면 mortality가 아주 높지는 않을 것이라고 예상할 수 있다.
+Hy's law는 hepatocellular reaction에서만 적용가능
+(4) Cholestatic reaction
+- 임상증상 : 황달, 가려움증(pruritus), 메스꺼움, 식욕부진
+- 검사소견 : 혈청 AST, ALT < 5 x ULN
+혈청 ALP > 2 x ULN
+혈청 총 빌리루빈, direct 빌리루빈 > 2 x ULN
+- 영상 : Normal liver or diffuse, homogenous hepatomegaly
+No biliary dilation → Obstructive는 아니라는 의미!
+No pancreatic abnormalities
+- 약을 끊으면 호전 but 굉장히 늦게 좋아짐. (30~60일, 180일 이상도 소요될 수 있음)
+- 장기 예후
+• 수 주에서 수개월 지속되는 protracted cholestatic syndrome
+• 손상의 원인인 약을 끊은 후에도 증상이 심해질 수 있다.
+• 환자의 대부분이 거의 완전히 회복
+• 매우 드물게(~1%) vanishing bile duct syndrome으로 진행
+**Hepatocellular와 Cholestatic 구별**
+→ R value : ALT/ALP 값이 정상의 몇 배인가. 절대적이진 않다..
+R value < 2 : cholestatic injury
+2 ≤ R value ≤ 5 : mixed hepatocellular-cholestatic injury
+R value > 5 : hepatocellular injury
+(5) Immunoallergic reaction
+➀ Halothane 전신마취제
+• 다발성 노출 후 심하고 치명적인 간손상
+• hypersensitivity reaction common : fever / eosinophilia / rash
+➁ Phenytoin
+• Hypersensitivity reaction
+• Steven-Johnson drug eruption(피부가 벗겨짐)이 일어날 수 있다.
+• Steven-Johnson drug eruption는 탈수, 피부 보호 탈락 등으로 예후가 매우 안 좋다.
+(6) Steatohepatitis
+[A] Macrovesicular steatosis
+• m/c form
+• fat vacuole이 크게 간세포를 채우고 핵이 한쪽으로 밀려 있는 형태가 관찰됨
+• 연관인자 : 알코올, 당뇨병, 타목시펜, 비만, Amiodarone
+*Amiodarone : phospholipid가 간, 눈, 갑상선, 피부에 침착해 문제 발생.
+치료는 일차적으로 투약중단하고 관찰하기. 약제 중단 시 호전
+[B] Microvesicular steatosis
+• 작은 fat vesicle들이 있고 핵 자체는 눌리지 않은 형태
+• 원인약제 : Tetracycline / Fialuridine / Valporic acid
+• 연관인자 : Acute fatty liver of pregnancy, Reye syndrome(Aspirin)
+(7)Mushroom poisoning
+• hepatic failure
+• dose-related 한개보다 여러개 먹은 사람이 더 안좋음
+• Muscarinic effect와 연관 : Diarrhea / vomiting / sweating
+3) 진단 까다롭다...
+- 다른 모든 질환의 가능성들이 exclusion되고 약을 멈췄을 때 정상화되는지 보는 것
+- 고려사항
+• PまTemporal relationship : 다른 질환들이 다 rule out된 상태에서 약을 복용했더니 간수치가 올랐고 약을 중단했더니 간 수치가 좋아졌다면 약 때문이었구나 하고 역으로 알게되는 것.
+• Course after cessation of the drug : 약 중단 후 시간에 따라 어떻게 간수치 등이 변화하는지
+• Risk factors
+• Concomitant drugs : 약제를 하나 먹었을 때는 괜찮은데 여러 약제를 복용하면서 drug-drug interaction으로 문제가 발생하는 경우
+• Search for nondrug causes : 약제가 아닌 바이러스성인지 기저질환이 있는지
+• Previous information concerning the drug : 노출력 관련
+• Response to rechallenge : 약을 다시 먹었을 때 다시 간수치가 올라가는지
+- Roussel-Uclaf Causality Assessment method
+위 고려사항 등을 점수화해서 판단하는 방법(음주력, 연령, 동반 약제, 다른 감염성 간염들 고려)
+환자 간수치가 올라가있을 때 원인을 파악할 때 쓸 수 있다.
+pf) causality 읽으셨습니다.
+4)치료
+➀ 즉시 약제 중단
+➁ supportive care가 동반됨
+➂ 가능한 해독제 : acetaminophen 과다복용시 N-acetylcysteine 사용 21ま22ま23ま25Pま
+독버섯(Amanita poisoning)에 Penicilin, thioctic acid 사용
+➃ 심각한 급성 or 독성 때문에 생긴 간부전때는 간 이식(LT)
+⑤ corticosteroid는 고려하지 않는다.
+5) 간독성을 일으키는 약물
+(1) Acetaminophen 타이레놀 : 생각보다 괜찮은 약. 간경화환자에게 NSAIDS는 안줘도 타이레놀은 줌.
+- 특징
+• 서양의 acute liver failure의 가장 흔한 원인
+• Intrinsic, dose-dependent hepatotoxin (한번에 많이 먹었을 때만 간독성 나타냄)
+→ 심한 centrilobular hepatic necrosis와 급성간부전 유도, 신부전을 동반하기도 함
+• single 10~15g 용량 : 간독성 일으킬 수 있음 (25g 이상은 fulminant hepatitis)
+• 간독성의 가능성을 높이는 경우
+- 이전에 알코올, phenobarbital, isoniazid 또는 다른 약물 복용
+- mixed-function oxidase system을 자극하는 조건 (oxidase system이 과활성화되었을 때)
+→ acetaminophen 투여 시 간손상이 극대화될 수 있음
+- 간 glutathion을 낮추는 조건 (예: starvation) acetaminophen 대사에 glutathion이 필요
+- 임상증상
+• 초기(4~12시간 후) : 구역질, 구토, 설사, 복통, short 곧바로 간손상을 입지는 않음
+• 24~48시간 후 : 간 손상이 명확해짐
+• 3~5일 후 : Maximal abnormality 간부전, 신부전, 심근 손상 등 심각한 증상이 나타남.
+- 치료
+• 혈중 농도는 간 손상의 중증도와 관련이 있다. (dose-dependent // 아래 기준 언급x)
+→ 섭취 4시간 후 level > 300μ g/mL : 심각한 손상 발생 예측
+level < 150μ g/mL : 간 손상이 거의 없음
+• 위세척과 보조요법 : 빨리해야 효과좋음
+• Activated charcoal 또는 cholestryamine 경구복용 : 남은 약물이 더 이상 흡수되는 것 방지
+(30분 안에 하지않으면 별로 효과 없음)
+먹자마자 응급실에 오면 가능, 하지만 보통 증상이 4-12시간 후에 나타나므로 증상이 있을 때 오면 효과가 좋지 않음
+• Sulfhydryl compounds(cysteamine, cysteine, or N-acetylcysteine 등) : 대사를 제한
+(8시간 안에 해야 하고, 24~36시간이 지나면 효과가 없다.)
+• 악화되면 LT를 고려.
+- 예후
+• 대부분 간 손상 없이 완전히 회복 (Expected survival rate > 80%)
+• 하지만 고용량 복용을 지속하면 chronic hepatitis, cirrhosis로 진행될 수 있다.
+(2) Isoniazid - 결핵약
+• toxic and idiosyncratic reaction (예측불가)
+• 대부분은 self-limited하지만 adaptive response가 나타나기도 하므로 모니터링 중요
+• 다양한 잠복기(~6개월)
+• 알코올중독환자와 다른 약제(barbiturates, rifampin, pyrazinamide)를 복용하는 환자에서 더 흔함
+• 나이가 많을수록 위험(35세 이상) : 50대 이상에서 최고빈도, 20대 이하에서 최저빈도
+25검) ‘나이가 많으면 injury 위험이 높고, 젊은 사람에게는 간 손상을 덜 유발한다‘ 정도로 설명하 셨습니다.
+(3) Amoxicillin-clavulanate "Augmentin "
+• Idiosyncratic mixed reaction
+• 가장 보편적으로 많이 쓰는 항생제이자, 약물 유발 간질환의 가장 흔한 원인
+• 증상이 cholestatic injury 형태로 나타나기도 함.
+• 긴 잠복기 → 약제를 끊은 후에도 간독성이 나타날 수 있다.
+• small bile duct에 영구적인 손상 유발 (vanishing bile duct syndrome) 예후가 안좋다
+(4) HMG CoA reductase inhibitors 고지혈증약, -statin계 약물
+• Idiosyncratic mixed hepatocellular and cholestatic reaction
+• statin계 약물을 복용하는 1~2%의 환자에서 간수치 상승이 나타날 수 있지만 임상적으로 유의미한 수준의 증가는 드물기 때문에 계속 모니터링할 필요는 없다.
+(5) Oral contraceptives
+• Cholestatic reaction
+• 가려움증과 황달을 동반한 intrahepatic cholestasis : 중단하면 좋아진다
+• liver cell neoplasm (adenoma) 발생 가능
+• cholesterol gallstone을 형성하는 경향 증가
+• 간정맥 혈전증을 일으킬 수 있다. (Budd-Chiari syndrome)
+(6) Total parenteral nutrition, TPN
+• steatosis, cholestasis 또는 gallstone에서 기인한 cholestatic hepatitis 야기할 수 있음
+• TPN formula의 탄수화물 칼로리 과다에서 유래될 수 있다.
+• 입원환자에서 약제를 바꿔보거나 lipid 함량을 높이면 도움이 될 수 있다.
+5. Alcoholic liver disease
+1) 인구당 알코올 소비량
+: 우리나라는 술을 매우 많이 먹는 편 (12.5L 이상)
+2) Alcohol
+- 미네랄, 단백질, 비타민 등의 영양소가 전혀 없는 고칼로리(70~100kcal/drink)음식
+- 소장의 proximal에서 가장 많이 흡수되며 소장의 비타민 흡수를 방해한다.
+∴ megaloblastic anemia 유발 가능
+∴ 알코올 환자에게 folate, pyridoxine(B₆), thiamine(B₁), nicotinic acid(niacin, B₃)를 투여
+- 흡수에 영향을 주는 요인 : 성별, 위에 음식존재여부(공복에 마시는지), 술을 마시는 속도 등
+- 간에서의 대사는 개개인의 체중과 유전적인 변이에 비례한다.
+- Metabolism :
+ethanol에서 ADH 작용을 받아 acetaldehyde로 변화하고, ALDH의 작용을 받아 acetate로 전환됨.
+위 과정에서 ROS와 carcinogen이 많이 발생하여 간내 손상 뿐만 아니라 carcinogen effect 동반.
+3) 만성 알코올 섭취로 인한 간 손상
+↓점차 아래로
+진행
+• Steatosis -- fatty liver
+• Hepatitis -- inflammation
+• Fibrosis -- excess collagen deposition
+• Cirrhosis -- tissue scarring
+• perivenular fat
+= ADH와 같은 위치
+(alcohol dehydrogenase)
+- Alcoholic steatohepatitis
+• balloon degeneration
+• spotty necrosis
+• polymorphonuclear infiltrate
+• fibrosis in the perivenular and perisinusoidal space of Disse
++ 알코올성 지방간염으로 보이는 조직 병변 위치(ex. perivenular)에 ADH가 관찰된다.
+steatosis는 많은 편
+10~20%는
+sonography에서 발견되지 않음
+cirrhosis로 진행하면 무조건 간암의 risk 존재!
+위 그림 결대로 읽으셨습니다. 보시면 될 것 같습니다.
+25검)
+정상 간에서 음주를 하면 80-90%는 steatosis 유발
+→ steatosis가 유발된 환자의 20-40%는 fibrosis 유발
+→ fibrosis가 유발된 환자의 8-20%는 cirrhosis 유발
+→ cirrhosis 상태에서 → (20-40%) clinical decompensation이 유도되어 cachexia, ascites
+→ (3-10%) 간세포암
+4) Risk factor : 양(quantity) / 성별 / C형간염 / 유전자(PNPLA3) / 지방간 → 술의 종류와 무관!
+남성이 매일 40~80 g씩 복용시, fatty liver 유발.
+남성이 10~20년 동안 매일 160g씩 복용시 hepatitis나 cirrhosis 유발.
+음주자 15% 가 알코올성 간질환 발생.
+실제로 여성은 알코올에 의한 간손상에 민감해 매일 20g 이상씩 복용시, 알코올 간질환이 유발됨.
+여성의 경우 더 취약하며, 20~30대에서도 간질환이 나타남.
+Hepatitis C 동반시, 더 안좋을 수 있음.
+genetic variation도 관여함.
+fatty liver가 있을 경우 손상이 더 유도됨.
+① Quantity
+• 알코올 섭취의 양과 기간 : 제일 중요한 risk factor 25Pま
+• 술의 종류와 마시는 방식(한번에 많이?매일 조금씩?)이 미치는 영향은 불분명.
+• 알코올성 간 질환의 발병 역치 바로 앞에서 이야기했음
+: 남성에서 >60~80g/day, 여성 >20~40g/day 씩 10년간 섭취
+• 하루에 160g 섭취는 알코올성 간경화 발병위험이 25배 증가
+• 위험한 음주 : 남성 15/week 또는 5 drinks/day 이상, 여성 8/week 또는 4 drinks/day 이상
+80g을 기점으로 HCC 발생 위험 급증
+많이 마실수록 간암 risk 증가
+dose dependent 하다
+특이하게 60g 아래로 복용했을 때는 오히려 risk 감소
+: daily 80g 이상 복용시 간세포암이 발생할 가능성이 높아짐.
+➁ Gender
+• 알코올성 간질환의 강력한 결정인자
+• 여성에서 더 적은 알코올 양으로도 더 심각한 간 질환 유발(susceptible)
+원인은 모름 ~ 에스트로겐, 체지방 비율, 알코올 대사능력의 영향 등등
+• 알코올 중독 여성에서 질환 나타나는 연령이 남자보다 더 낮다.
+➂ Obesity
+=obese
+: 음주와 비만은 synergistic
+25검) 비만/정상체중, 알코올 복용력 있음/없음 바탕으로 네 군으로 나누었을 때 간세포암 발생의 risk가 가장 높은 군은 음주를 하면서 비만인 군
+➃ Viral hepatitis
+교수님께서 좋아하는 그래프!
+HBV
+HCV
+둘다없음
+: HBV와 HCV가 걸린 경우, 알코올과 synergistic effect가 있어 HCC의 risk가 높아짐.
+25검) 위 그래프에서 hepatitis B와 C 둘다 없는 군의 경우보다 infection이 있는 경우 더 적은 alcohol intake에서 risk가 상승함 (C가 B보다 뚜렷함)
+25pf) “viral hepatitis 치료했고 간수치도 정상인데 이제 술 먹어도 되죠?“ → 안됩니다.
+5) 임상증상
+(1) Alcoholic fatty liver (steatosis)
+- 알코올을 많이 섭취하는 사람들의 90%에서 발생 (하루 평균 6잔 이상)
+- 보통 무증상
+- 증상이 있다면 → RUQ discomfort / nausea / 드물게 황달
+- 간이 커져서 만져질수도 있지만 normal consistency
+- 경미한 AST 상승
+- 치료 : 금주 → 임상증상과 조직학적 병소의 빠른 해결 (4~8주 내로 fat 사라짐)
+(2) Alcoholic steatohepatitis (hepatitis)
+- 10~50%가 5~10년 안에 cirrhosis로 진행
+- 넓은 스펙트럼 : 무증상 ~ hepatic failure
+- 특징적 : tender hepatomegaly, jaundice, fever
+- 대부분 수주 또는 수개월 후 회복함 (금주 시)
+- AST, ALT는 대개 2~7배(드물게 400IU 이상) 상승
+- AST/ALT > 1
+- 만성음주 : MCV(평균적혈구용적), uric acid 증가
+“Vitamin B(folate)가 부족하면 MCV가 높은 megaloblastic anemia가 있을 수 있다“
+- 심한 alcoholic steatohepatitis에서 혈청 TNF-a, interleukin-1a, interleukin-6,8 증가
+- severe form
+• critically ill patients with alcoholic hepatitis : 단기(30일이내) 사망률 50%이상
+• 심한 alcoholic hepatitis 진단 : coagulopathy(PT 5초 이상), anemia, serum albumin < 25g/L, serum bilirubin > 137 mol/L, renal failure, ascites → 예후 안좋다
+25검) 자세한 수치는 언급X
+(3) Severe alcoholic hepatitis “steroid 준다” 19ま21ま22ま23ま25Pま
+- severity를 진단할 수 있는 평가법
+➀ Maddrey's discriminant function : 32점 이상이면 예후 나쁨 25Pま
+4.6 x [PT’s PT – control PT(seconds)] + serum bilirubin(mg/dL)
+25검) 공식의 중요성 강조하셨습니다; 실제 환자에게 대입해 볼 수도 있고 혈액 검사 결과에 따라 치료가 달라진다.
+➁ MELD score : 21점 이상이면 치사율 상당
+- Lille score > 0.45 ; creatinine, albumin, PT, bilirubin을 이용해 구함
+: 환자에게 steroid 투여 일주일 후 lille score를 계산해 response 유무를 감별하고 steroid치료를
+지속할지 결정, > 0.45이면 스테로이드 효과가 없는 것. stroid 치료를 중단하는 지표로 사용
+-6개월 생존 확률 : Lile model > 0.45 → 25%
+Lile model ≤ 0.45 → 85%
+∴ 예후의 지표가 된다.
+- severe alcoholic hepatitis 환자에게 steroid 투여 시, 이득에 대한 그래프
+• 실선의 스테로이드 투여군이 점선의 placebo군보다 28일 survival rate가 유의하게 상승
+- 25Pま alcoholic hepatitis 환자 내원시, 알코올 중단 및 영양 공급 → discriminant fuction이나 MELD score를 계산해 심각도를 파악 → GI bleeding, renal failure, pancreatitis이 없을 시, 프레드니손 32mg 혹은 40mg 투여 (펜톡시필린 투여 또한 있었으나, 해리슨 개편 중 사라졌다)
+6) 진단 "No single diagnostic test"
+➀ History and physical examination
+: 약?? 술? 얼마나? 바이러스질환? 이전에도 간수치 올라간 적?
+➁ Laboratory diagnosis of alcoholic fatty liver and alcoholic hepatitis(혈액검사)
+➂ Imaging study : abdominal ultrasonography 다른 질환은 없는지, hepatomegaly는 없는지
+➃ Liver biopsy : gold standard
+pf) perivenular fibrosis나 volume degeneration 등의 조직 소견을 보는 것이 gold standard이지만,
+이것만을 목적으로 조직 검사를 시행하지 않는다 (일반적으로 1,2,3번을 통해 진단)
+7) 검사소견
+AST 상승, ALT 상승, AST/ALT >1
+r-GTP는 실제 외래에서 음주를 하는지 감별할 때 쓰는 수치
+(alcohol에 specific하지는 않지만 쉽게 유도되기 때문)
+: 진행된 간손상에서 Hypoalbuminemia와 coagulopathy가 흔함
+8) 치료 : 금주
+6. Nonalcoholic fatty liver disease (NAFLD) 21ま22ま
+국내 지방간질환 유병률이 증가중!
+1) Spectrum & Pathogenesis
+- spectrum은 alcoholic과 큰 차이가 나지 않는다.
+Non-alcoholic fatty liver(hepatic steatosis) : 지방간 조직 소견에 음주력이 없을 때 진단
+이후, 일부 환자에게서 질환이 Non-alcoholic steatohepatitis(NASH) → fibrosis → cirrhosis로 진행
+어느 하나의 기전으로 모든 것이 해석이 되는 질환이 아님.
+주요 기전:
+insulin resistance, 비만으로 인해서 adipose tissue가 증가하고 lipid가 침착됨.(hepatic steatosis)
+TG가 상승함에 따라 life toxicity, ER stress이 유발되어서 inflammation 발생.(steatohepatitis)
+이어서 apoptosis, necrosis가 진행하고, collagen이 침착하는 과정이 진행됨.(liver fibrosis)
+ROS 유발로 인한 DNA damage 발생과 anti-apoptosis의 발생으로 oncogenesis 발생(HCC)
+2) 진단 “elimination" 배제를 통해 진단하는 질환이다
+- NAFLD는 metabolic risk factor(비만, 당뇨)를 가지거나 fatty infiltration을 보이는 간 영상(초음파, CT, MRI)을 얻은 사람이 무증상적으로 aminotransferase level이 상승할 때 의심할 만 하다.
+- 제외
+• 알코올 섭취 과거력 없어야한다.
+• amiodarone, methotrexate, tamoxifen과 같은 steatogenic 약물에 대한 노출 없어야한다.
+• 바이러스성 B형 or C형 간염과 같은 다른 간질환이 없어야 한다.(같이 동반해 발생할 수도 있음)
+3) 위험인자
+• 비만
+• 2형 당뇨
+• 대사 증후군 (systemic hypertension, dyslipidemia, hyperuricemia/gout, cardiovascular disease)
+• dyslipidemia
+• 기타 합병증 : 다낭성 난소 증후군(PCOS), 갑상선 기증 저하증(Hypothyroidism), hypopituitarism 및 수면 무호흡증
+4) Staging
+• 영상학적 검사, 혈액검사, fibroscan 등을 단독으로 이용해 staging하지는 않지만, 자주 이용한다.
+• Abdominal imaging은 어떤 NAFLD 환자가 liver cell death, inflammation과 연관되있는지 알아낼 수 없음. → ultrasound(first choice), MRI(가장 정확)
+• staging을 해야하는 이유
+: 환자가 ALP가 높고 non-alcoholic fatty liver가 의심되는데, fatty liver상태인지 steatohepatitis 상 태인지를 알아야 이 환자가 향후에 cirrhosis로 가는지, 살빼고 운동하는것에서 멈추는 건지 구별.
+• NASH를 진단하는 특정 혈액검사는 아직 없다.
+→ ELF score, BARD score, NALFD fibrosis score, APRI score 를 이용하기도 함
+(1) Liver biopsy(Gold standard) - NASH
+- fat에 의해 밀려나있는 nucleus와 ballooning, Mallory’s hyaline bodies 관찰됨.
+Mallory’s hyaline bodies
+: steatohepatitis의 hallmark로, 전체 NAFLD 질환 중 진행한 형태로 볼 수 있음
+한계
+- Semi-quantitative scoring system
+- A snapshot of the dynamic changes (NAFLD의 spectrum 변화마다 다시 채취/확인해야함)
+- 매우 두꺼운 바늘을 이용 (16G needle로 15mm이상)
+→ 이정도로 전체 간을 대변할 수 있는가의 문제 또한 존재.
+- 숙련된 pathologist 필요 (Interobserver variation)
+- Invasive procedure (Pain, bleeding, puncture of other organs의 경우에 쉽게 하기 힘듦)
+(2) Fibroscan 조직검사를 대신해 많이 사용
+: 기기를 intercostal area쪽에 대고
+진동이 간을 지나면서 매질이 얼마나 에너지를 흡수하는지를 분석해 fibrosis정도를 파악
+진동파가 딱딱한 부분에서 더 잘 통과해 더 빨리 돌아오는 성질 이용
+(3) controlled attenuation parameter (조직검사의 수치들과 굉장히 유사)
+: 매질이 딱딱할수록, 더 잘 통과하는 성질을 이용해서 조직검사를 대신해 fibrosis 정도 파악.
+파동이 얼마나 상쇄되는지를 통해 steatosis를 함께 확인할 수 있음.
+steatosis
+fibrosis
+단위는 kPa, 수치 높을수록 fibrosis 심하다
+5) 임상증상
+- 대부분 무증상
+- 애매한 RUQ 복통, 간비대증
+- 환자의 50~90%에서 비만
+- 확립된 연관인자 : obesity / DM / hypertriglyceridemia / HTN / cardiovascular disease
+- 만성 피로, 기분변화, 폐쇄성 수면 무호흡증, 갑상선 기능장애 및 만성 통증 증후군
+- 대사증후군, 내피 기능이상, carotid intimal 두께 증사, carotid and coronary artiery의 plaque증가 등의 독립적인 위험인자 → NAFLD 자체가 대사증후군의 위험인자로 작용
+- 손바닥의 홍반, 거미 모반, 복수, 간뇌증, 복부 측부 혈관 등의 간질환 증상
+6) 치료
+- NAFLD 연관된 간 질환 치료
+- NAFLD 합병증 치료 (사망의 가장 중요한 원인이 CVD → focus를 두고 같이 치료)
+- 진행한 NAFLD의 합병증 치료
+- FDA가 승인한(확실한) NAFLD 치료법은 없다 → NASH의 위험인자를 개선하는데에 초점을 맞춤
+- 현재 사용하는 치료법
+➀ Lifestyle modification "현재 가장 좋은 치료“ 25Pま
+• 최소 3~5%의 체중감량은 steatosis를 개선.
+• steatohepatitis를 개선하기 위해서는 최대 10%까지의 체중감량 필요
+• 건강증진을 위한 운동이 hepatic steatosis 개선에 충분할 수 있다.
+➁ Pharmacologic therapies "승인된 건 없지만 연구중“
+: Metformin / Thiazolidenediones / Antioxidants / Vitamin E / Statins
+일부는 극심한 비만이 동반된 NAFLD 환자에게 사용하기도 함
+➂ Bariatric surgery 위절제술
+➃ Liver transplation : 최후의 보루
+7. homework
+해설)
+환자가 여성인 것은 자가면역질환의 위험인자이고, 음주력(-), 약물 복용(-), BMI 20.2로 정상.
+바이러스 표지자 상 HAV, HCV 음성. 과거 B형 간염 감염 후 회복 상태.
+간수치가 상승해있고, 빌리루빈도 상승된 간세포 손상 양상.
+자가면역 간염으로 생각하고, 항핵항체 검사를 시행한다.
+2번 – HBV 에 대한 면역이 이미 있습니다.
+3번 – HAV 에 대한 과거 감염 여부를 보는 것으로, 현재상황과 맞지 않습니다.
+4번 – 알파태아단백질은 간세포암을 보는 검사입니다. 상황에 맞게 않습니다.
+5번 – BMI 수치가 정상이니 지방간에 대한 검사는 우선순위라고 보기 힘듭니다.
+해설)
+환자가 음주력이 없고, 고도비만에 해당하는 몸무게를 가집니다. 혈액검사 상 항핵항체 양성 수치가 그다지 높은 수치라고 보기 힘들며, 간수치는 올라가있습니다. HAV는 과거 감염의 소견을 보이며, HBV는 면역의 상태를 보입니다. 트랜스페린 포화도는 정상수치로, 혈색소증을 의심하기는 어렵습니다.추가로, 영상소견은 간의 에코가 콩팥 기질의 밝기보다 높게 관찰되는 소견입니다.
+배제진단하여 비알코올지방간염을 의심할 수 있습니다.
+1번 – IgM anti-HAV가 음성으로, 급성 A형 간염을 의심하기는 어렵습니다.
+2번 – HBsAg가 음성으로 만성 B형 간염으로 생각하기 어렵습니다.
+3번 – 항핵항체 수치가 자가면역간염을 의심하기엔 너무 낮습니다.
+5번 – 트랜스페린 포화도가 정상수치로 혈색소증은 아닙니다.
+21년도 37번 문제와 굉장히 유사합니다
+해설)
+음주력이 존재하고 노랗게 황달의 소견이 관찰됩니다. 간 오른쪽 갈비 아래 3cm너비로 만져져 간비대 소견이 살짝 보입니다. 간수치가 올라가있고, 빌리루빈 수치 또한 올라가있습니다. 감마글루타밀전달효소 수치도 올라가있고, PT time도 올라가있습니다. 중증으로 보이는 알코올성 간염이 가장 의심되는 질환입니다. (*maddrey’s discriminant function : [4.6 x (23 – 14.0)] + 17.0 = 58.4 → 32점 이상)
+1번 – 중증 알코올성 간염의 치료는 금주와 스테로이드 투여입니다.
+해설)
+음주력이 존재하고 황달의 소견이 관찰됩니다. 간 오른쪽 갈비 아래 3cm너비로 만져져 간비대 소견이 살짝 보입니다. 간수치가 올라가있고, 빌리루빈 수치 또한 올라가있습니다. 감마글루타밀전달효소 수치도 올라가있습니다. 알코올성 간염이 가장 의심되는 질환입니다. (*maddrey’s discriminant function : [4.6 x (INR x 12.5 – 12.5)] + 3.2 = 26.2 → 32점보다 낮음. 중증이 아님을 의미한다)
+3번 – 중증이 아닌 알코올성 간염은 금주 후 보존적 치료로 충분합니다.
+<기출문제>
+2025
+29
+52세 남자가 5일 전부터 얼굴이 노랗게 변해서 왔다. 15년간 매일 소주 2병을 마신다고 하였다. 5일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5°C 였다. 공막은 황달이 있었고, 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액 검사 결과는 다음과 같았다. 치료는?
+아스파르테이트아미노전달효소 750U/L,
+알라닌아미노전달효소 680U/L,
+총 빌리루빈 12.8mg/dL,
+감마글루타밀펩티드분해효소 1485U/L,
+프로트롬빈시간 21.0초 (참고치, 12.7-15.4),
+IgG anti-HAV (+), IgM anti-HAV (-), HBsAg (+), anti-HBs (-), IgG anti-HBc (+), HBeAg (-), anti-HBe (+), HBV DNA <12IU/mL, anti-HCV (-)
+① Interferon
+② Tenofovir
+③ Prednisolone
+④ Cholestyramine
+⑤ Urodeoxycholic Acid
+답: ③
+장기간 음주력이 있고, γ-GTP 상승, 만성 바이러스 간염 소견은 없으므로 알코올성 간질환으로 진단할 수 있습니다. 알코올성 간질환의 치료는 중증도에 따라 다음과 같이 나눌 수 있습니다:
+severity 大 (Maddrey>32, MELD>21)
+steroid 투여
+(※ GI 출혈, 췌장염, 신부전은 금기)
+severity 小 (Maddrey<32, MELD<21)
+금주, 보존치료
+*Maddrey’s discriminant function:
+위 문제를 Maddrey 공식에 대입해보면 (21-13)x4.6+12.8 > 32 이므로 steroid 치료(prednisolone)를 해야합니다.
+5) 임상증상
+(1) Alcoholic fatty liver (steatosis)
+- 알코올을 많이 섭취하는 사람들의 90%에서 발생 (하루 평균 6잔 이상)
+- 보통 무증상
+- 증상이 있다면 → RUQ discomfort / nausea / 드물게 황달
+- 간이 커져서 만져질수도 있지만 normal consistency
+- 경미한 AST 상승
+- 치료 : 금주 → 임상증상과 조직학적 병소의 빠른 해결 (4~8주 내로 fat 사라짐)
+(2) Alcoholic steatohepatitis (hepatitis)
+- 10~50%가 5~10년 안에 cirrhosis로 진행
+- 넓은 스펙트럼 : 무증상 ~ hepatic failure
+- 특징적 : tender hepatomegaly, jaundice, fever
+- 대부분 수주 또는 수개월 후 회복함 (금주 시)
+- AST, ALT는 대개 2~7배(드물게 400IU 이상) 상승
+- AST/ALT > 1
+- 만성음주 : MCV(평균적혈구용적), uric acid 증가
+“Vitamin B(folate)가 부족하면 MCV가 높은 megaloblastic anemia가 있을 수 있다“
+- 심한 alcoholic steatohepatitis에서 혈청 TNF-a, interleukin-1a, interleukin-6,8 증가
+- severe form
+• critically ill patients with alcoholic hepatitis : 단기(30일이내) 사망률 50%이상
+• 심한 alcoholic hepatitis 진단 : coagulopathy(PT 5초 이상), anemia, serum albumin < 25g/L, serum bilirubin > 137 mol/L, renal failure, ascites → 예후 안좋다
+25검) 자세한 수치는 언급X
+(3) Severe alcoholic hepatitis “steroid 준다” 19ま21ま22ま23ま25Pま
+- severity를 진단할 수 있는 평가법
+➀ Maddrey's discriminant function : 32점 이상이면 예후 나쁨 25Pま
+4.6 x [PT’s PT – control PT(seconds)] + serum bilirubin(mg/dL)
+25검) 공식의 중요성 강조하셨습니다; 실제 환자에게 대입해 볼 수도 있고 혈액 검사 결과에 따라 치료가 달라진다.
+➁ MELD score : 21점 이상이면 치사율 상당
+- Lille score > 0.45 ; creatinine, albumin, PT, bilirubin을 이용해 구함
+: 환자에게 steroid 투여 일주일 후 lille score를 계산해 response 유무를 감별하고 steroid치료를
+지속할지 결정, > 0.45이면 스테로이드 효과가 없는 것. stroid 치료를 중단하는 지표로 사용
+-6개월 생존 확률 : Lile model > 0.45 → 25%
+Lile model ≤ 0.45 → 85%
+∴ 예후의 지표가 된다.
+- severe alcoholic hepatitis 환자에게 steroid 투여 시, 이득에 대한 그래프
+• 실선의 스테로이드 투여군이 점선의 placebo군보다 28일 survival rate가 유의하게 상승
+- 25Pま alcoholic hepatitis 환자 내원시, 알코올 중단 및 영양 공급 → discriminant fuction이나 MELD score를 계산해 심각도를 파악 → GI bleeding, renal failure, pancreatitis이 없을 시, 프레드니손 32mg 혹은 40mg 투여 (펜톡시필린 투여 또한 있었으나, 해리슨 개편 중 사라졌다)
+6) 진단 "No single diagnostic test"
+➀ History and physical examination
+: 약?? 술? 얼마나? 바이러스질환? 이전에도 간수치 올라간 적?
+➁ Laboratory diagnosis of alcoholic fatty liver and alcoholic hepatitis(혈액검사)
+➂ Imaging study : abdominal ultrasonography 다른 질환은 없는지, hepatomegaly는 없는지
+➃ Liver biopsy : gold standard
+pf) perivenular fibrosis나 volume degeneration 등의 조직 소견을 보는 것이 gold standard이지만,
+이것만을 목적으로 조직 검사를 시행하지 않는다 (일반적으로 1,2,3번을 통해 진단)
+7) 검사소견
+AST 상승, ALT 상승, AST/ALT >1
+r-GTP는 실제 외래에서 음주를 하는지 감별할 때 쓰는 수치
+(alcohol에 specific하지는 않지만 쉽게 유도되기 때문)
+: 진행된 간손상에서 Hypoalbuminemia와 coagulopathy가 흔함
+8) 치료 : 금주
+<2020년 조주연 교수님 수업 증례>
+해설 : 우선 황달 및 알코올 중독을 통해 간 질환을 의심 할 수 있습니다. 또한 복부 팽만 및 이동 둔탁음을 통해 간경화 증상 중 하나인 복수가 차있음을 알 수 있습니다. 결정적으로, 가슴 사진에서 gynecomastia를 확인할 수 있고 젖꼭지에 압통이 있으며 오목부종(Pitting edema), 양쪽 손바닥에 홍반 관찰(Palmar erythema) 등을 통해 간경변증의 진단적 소견이 관찰 되므로 간경화증임을 알 수 있습니다.
+<기출문제>-2018
+53
+55세 남자가 욕지기로 응급실에 내원하였다. 환자는 매일 소주 3병씩 20년 이상 지속적으로 음주를 하였으며, 최근 2주일 동안은 다른 음식 섭취 없이 음주만 지속하였다고 한다. 내원하여 확인한 검사는 다음과 같다. 본 환자의 단기 생존율을 개선시킬 것으로 기대되는 약제는?
+AST 2100 U/L, ALT 1900 U/L, Total bilirubin 12.5 mg/dL, Albumin 1.8 g/dL,
+PT(INR) 28초(기준치 : 9.5 - 13.5), r-GTP 890 U/L
+① Entecavir
+② Tenofovir
+③ Interferon
+④ Azathioprine
+⑤ Glucocorticoid
+답) ⑤
+49
+알코올성 간경화환자에서 치료의 주요 근간은?
+답) 금주
+2017년 기출
+48
+Severe alcoholic hepatitis 환자에서 단기간 생존률을 높이기 위한 약제는?
+답) glucocorticoid
+51. 알코올 간질환 진행인자가 아닌 것은?
+① 성별 ② 지방간 ③ PNPLA3 ④ 술의 종류 ⑤ 만성 C형 간염
+답) ④
+(학습부 17-18p)
+Alcoholic liver disease의 risk factor
+: 양(quantity), 성별, C형 간염, 유전자(PNPLA3), 지방간 - 술의 종류와는 무관!
+주관식 49.
+Severe alcoholic hepatitis의 기본적인 치료방침은?
+답)
+discriminant function≥ 32, MELD score ≥ 21 이면 steroid 약을 사용해보고 일주일 후 재평가
+Lille score를 계산해서 Lille score ＞ 0.45이면 약을 중단하거나 바꾸는 것을 고려한다.
+(학습부 19p) Severe alcoholic hepatitis의 치료
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score
+: 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에 재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- steroid 약 금기 : ① infection, ② GI bleeding
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. severe alcoholic hepatitis (discriminant function = 36)의 치료 약제 2가지는?
+답) prednisolone(prednisone), pentoxifylline
+Q. sever alcoholic hepatitis는 사망률이 높아 prenedisolone을 치료약제로 사용하는데,
+이때 discriminant function은 몇 점 이상인가?
+답) 32점
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+33
+43세 여자가 최근에 점점 심해지는 피로감 때문에 병원에 왔다. 1년 전 건강검진에서도 간기능에 이상이 있다는 얘기를 들었다고 한다. 술은 마시지 않았고, 약이나 건강보조식품도 복용하지 않았다고 한다. 키 160cm, 몸무게 50kg이었다. 복부 진찰에서 간이나 지라는 만져지지 않았다. 혈액 검사 결과는 다음과 같다. 진단을 위해 시행할 검사는?
+AST 80 U/L, ALT 60U/L, Total bilirubin 9.6mg/dL, Direct bilirubin 6.0mg/dL,
+ALP 850, Triglyceride 250mg/dL, Total Cholesterol 300mg/dL, HBsAg(-) HBsAb(+),
+Anti-HCV (-)
+① HAV IgM
+② HBV DNA
+③ HBcAb IgG
+④ Alpha fetoprotein
+⑤ Antimitochondrial Ab
+답: ⑤
+음주력이나 약물 복용력이 없고, 비만 환자가 아닌데 cholestatic한 간수치인 ALP를 중심으로 전반적인 간수치가 상승했습니다. 혈액 검사 결과 바이러스성 간염 가능성은 낮아보이고, TG, cholesterol 또한 높습니다. 이는 담도계에 문제가 생겨 담도 정체성 간손상을 의심해볼 수 있는 소견입니다.
+최근 심해진 피로감과 ALP 상승, 고지질혈증/고콜레스테롤혈증은 원발성 담즙성 간경변(Primary biliary cirrhosis, PBC)를 강력히 시사하는 소견입니다. PBC에 가장 특징적인 marker는 anti-mitochondrial Ab(AMA)(+) 이므로 진단을 위해 AMA test를 시행해야 합니다.
+PBC는 작거나 중간크기 담관에 호발하는 원인 불명의 질환입니다. 담즙이 정체되면서 고빌리루빈혈증, 고콜레스테롤혈증이 나타날 수 있습니다. 여성에서 더 자주 발생하고 피로감, 가려움증, 콜레스테롤 축적으로 인한 hyperpigmentation, xanthelasma가 대표적인 증상입니다. 치료는 1st UDCA(우루사) , 2nd obeticholic acid입니다.
+2. Primary biliary cholangitis 22ま
+1) 특징
+- 원인 : unknown
+- 작거나 중간크기 담관의 cholangiocyte의 portal inflammation and necrosis
+main duct보다는 branch 쪽
+간 자체의 염증성 변화와 bile duct 주위 염증 발생
+→ cholestatic한 간수치를 중심으로 전반적인 간수치 상승
+- Anti-mitochondrial antibody (+) : 가장 특징적
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상 어느정도 진행되기 전까지 특이적인 Feature는 X
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (콜레스테롤 침착과 연관)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP, ALT/AST, IgM (autoimmune hepatitis는 IgG의 상승이 나타남)
+- Antimitochondrial antibody(+) in 90% of cases 21ま
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 22ま 예) 60kg 환자는 900mg/day
+- 약국용은 한알에 15~20mg 밖에 안들어있다.
+(1) clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과X
+• survival : 이식 없이 생존 연장
+(2) treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다. response가 있으면 예후가 좋다.
+(3) second line treatment → Obeticholic acid
+UDCA에 response가 없는 환자들에게 Obeticholic acid 10ml만 투여해도 ALP가 낮아졌다.
+고용량 투여를 하더라도 효과에서는 큰 차이가 없으나, 부작용으로 가려움증이 발생.
+placebo/ obeticholic acid(5~10mg)/ obeticholic acid(10mg) 각각을 투여한 세 군
+double blind phase: 의사와 환자 둘다 투여한 약을 모르는 시기
+open-label phase: 의사, 환자 둘다 투여한 약을 알고 있는 시기
+double blind phase에 가장 위 placebo군은 ALP 와 total bilirubin 수치가 떨어지지 않는 것과 다르게, obeticholic acid 투여 환자군은 ALP와 total bilirubin 수치가 떨어지는 것을 보아 확실한 효과가 있음을 의미.
+현재 우리나라에 들어오지 않는 약물이니, 이런 게 있다 정도 알자
+6) Stage
+- slient phase: AMA 양성이지만, 간수치 변화가 없는 시기
+Asymptomatic phase: 증상은 없지만, AMA 양성 + 간수치 상승이 발생하는 시기
+symptomatic phase: 증상(+), AMA 양성, 간수치 상승
+liver failure: PBC도 만성 간염으로, 간경변을 거쳐 liver failure로도 갈 수 있다. (사망 가능)
+AMA 양성이면서, cholestatic feature 중심의 간수치 상승이 관찰되면 PBC를 의심하여 UDCA를 씀
+AMA가 양성이면 PBC로 진행되긴 하지만!!
+AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+33. autoimmune hepatitis 때 나타나는 autoantibody가 아닌 것은? (2011년 재시)
+47
+58세 여자가 3~4개월 전부터 약간의 피로감이 나타나 병원에 왔다. 환자는 1년 전부터 간헐적으로 전신에 가려움증이 있었다고 한다. 술이나 약물 복용력은 없었다. 신체검사에서 눈의 사진이다. 혈액검사 결과이다. 다음 시행할 검사는?
+혈액검사 : AST 20 IU/mL, ALT 35 IU/mL, alkaline phosphatase 560 U/L,
+GTP 480 IU/mL, bilirubin 2.2 mg/dL, albumin 3.5 g/dL, INR 1.1,
+HBsAg(-), IgG anti-HBc(+), anti-HCV(-)
+① anti-nuclear antibody
+② anti-smooth muscle antibody
+③ anti-mitochondrial antibody
+④ anti-liver microsomal antibody
+⑤ anti-neutrophil cytoplasmic antibody
+① anti-nuclear antibody
+② anti-mitochondrial andtibody
+③ anti-smooth muscle antibody
+④ antibody to soluble liver antigen
+⑤ anti-liver-kidney microsomal antibody
+27
+Anti-mitochondrial Ab가 발견되는 질환에서 치료제는?
+① tenofovir
+② UDCA
+③ prednisone
+④ cholestryramine
+⑤ rifampin
+답 : ②
+60
+46세 여자가 1년 전 시작된 전신가려움, 피곤을 주소로 내원하였다. Lab test와 그림은 다음과 같다. 치료는?
+AMA ab(+), AST 35IU/dL, ALT 40IU/dL, total bilirubin 3.5mg/dL
+direct bilirubin 1.6mg/dL, ALP 250U/L, r-GTP 520U/L
+① 스테로이드
+② 디페록사민
+③ 페니실라민
+④ 펜톡시실린
+⑤ UDCA
+답) ⑤
+38
+공복상태에서 검사한 혈액검사에서 AST 28IU/dL, ALT 32IU/dL, ALP 450IU/L 이며, GGT의 상승을 보인 환자에서 다음으로 시행할 검사는?
+① hepatitis virus study
+② serum ceruloplasmin
+③ transferrin saturation
+④ anti-nuclear antibody
+⑤ anti-mitochondrial antibody
+답) ⑤
+<22년도 대비 KMLE 中 PBC 문제>
+답: 4 5 3 3 5
+34
+24세 여자가 4시간 전에 아세트아미노펜 40알을 한꺼번에 먹었다고 응급실로 왔다. 혈압 125/80mmHg, 맥박 88회/분, 호흡 20회/분, 체온 36.5도였다. 신체 진찰에서 공막황달이나 간비대는 없었다. 응급실 도착 당시에 시행한 혈액 검사 결과는 다음과 같다. 치료는?
+AST 850 U/L, ALT 860U/L, Total bilirubin 1.5mg/dL, Albumin 3.3g/dL,
+ALP 250, r-GTP 110 U/L
+① N-acetylcysteine
+② beta blocker
+③ Prednisolone
+④ Ursodeoxycholic acid
+⑤ Cholestyramine
+답: ①
+아세트아미노펜 과다복용으로 간수치가 상승했습니다. 아세트아미노펜의 antedote는 N-acetylcysteine입니다.
+4)치료
+➀ 즉시 약제 중단
+➁ supportive care가 동반됨
+➂ 가능한 해독제 : acetaminophen 과다복용시 N-acetylcysteine 사용 21ま22ま23ま25Pま
+독버섯(Amanita poisoning)에 Penicilin, thioctic acid 사용
+➃ 심각한 급성 or 독성 때문에 생긴 간부전때는 간 이식(LT)
+⑤ corticosteroid는 고려하지 않는다.
+2. Primary biliary cholangitis 22ま
+1) 특징
+- 원인 : unknown
+- 작거나 중간크기 담관의 cholangiocyte의 portal inflammation and necrosis
+main duct보다는 branch 쪽
+간 자체의 염증성 변화와 bile duct 주위 염증 발생
+→ cholestatic한 간수치를 중심으로 전반적인 간수치 상승
+- Anti-mitochondrial antibody (+) : 가장 특징적
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상 어느정도 진행되기 전까지 특이적인 Feature는 X
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (콜레스테롤 침착과 연관)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP, ALT/AST, IgM (autoimmune hepatitis는 IgG의 상승이 나타남)
+- Antimitochondrial antibody(+) in 90% of cases 21ま
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 22ま 예) 60kg 환자는 900mg/day
+- 약국용은 한알에 15~20mg 밖에 안들어있다.
+(1) clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과X
+• survival : 이식 없이 생존 연장
+(2) treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다. response가 있으면 예후가 좋다.
+(3) second line treatment → Obeticholic acid
+UDCA에 response가 없는 환자들에게 Obeticholic acid 10ml만 투여해도 ALP가 낮아졌다.
+고용량 투여를 하더라도 효과에서는 큰 차이가 없으나, 부작용으로 가려움증이 발생.
+placebo/ obeticholic acid(5~10mg)/ obeticholic acid(10mg) 각각을 투여한 세 군
+double blind phase: 의사와 환자 둘다 투여한 약을 모르는 시기
+open-label phase: 의사, 환자 둘다 투여한 약을 알고 있는 시기
+double blind phase에 가장 위 placebo군은 ALP 와 total bilirubin 수치가 떨어지지 않는 것과 다르게, obeticholic acid 투여 환자군은 ALP와 total bilirubin 수치가 떨어지는 것을 보아 확실한 효과가 있음을 의미.
+현재 우리나라에 들어오지 않는 약물이니, 이런 게 있다 정도 알자
+6) Stage
+- slient phase: AMA 양성이지만, 간수치 변화가 없는 시기
+Asymptomatic phase: 증상은 없지만, AMA 양성 + 간수치 상승이 발생하는 시기
+symptomatic phase: 증상(+), AMA 양성, 간수치 상승
+liver failure: PBC도 만성 간염으로, 간경변을 거쳐 liver failure로도 갈 수 있다. (사망 가능)
+AMA 양성이면서, cholestatic feature 중심의 간수치 상승이 관찰되면 PBC를 의심하여 UDCA를 씀
+AMA가 양성이면 PBC로 진행되긴 하지만!!
+AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+알코올성 간염의 치료는 금주와 Nutritional support가 우선이며, Discriminant function이 32 이상 혹은 MELD score가 21 이상일 때(=Severe alcoholic hepatitis) GI bleeding, renal failure, pancreatitis가 없어야 스테로이드를 투여할 수 있습니다.
+Maddrey’s discriminant function을 계산해보면 4.6 x [17-13] + 2.0 = 20.4 정도로 32점에는 한참 못미치기 때문에 스테로이드 투여 적응증은 아닙니다. 중증이 아닌 알코올성 간염은 보존적 치료로 충분합니다.
+그리고 문제를 잘 읽어보면 이전 야마에서는 단순히 ‘치료는?’이라고 물어봤지만 올해는 ‘금주 치료를 위해서 투약할 수 있는 약제는?’이라고 물어보셨습니다. 따라서 조주연 교수님께서는 한번도 언급하지 않으셨고 강의안에서도 학습부에서도 찾을 수 없지만... 정신과 블록에서 배운 적 있는 Naltrexone이 답입니다.
+정신과 naltrexone 관련 내용과 알코올성 간염 관련 내용 함께 첨부하겠습니다.
+(4) 약물치료 王Pま 22,23Pま 25Pま 이 3가지 약 아주중요!
+급성기 치료가 아닌 유지치료에 쓰이는 약물
+> withdrawal symptoms 좋아지고 앞으로 술을 끊기 위한 치료이다.
+① 날트렉손 naltrexone 19,20,21,22,23Pま
+- opioid antagonist 25Pま 무려 2번이나 강조하신 내용
+알코올에 대한 갈망(Craving)을 줄인다.
+⇒ 단순히 유지치료뿐만 아니라 재발의 빈도와 심각성을 줄이는데 유용하다.
+- meso-limbic dopamine pathway에 영향 : 도파민의 농도를 낮추어 알코올 보상효과 또한 낮춤.
+- 간수치가 정상이 된 다음에 써야함! 21,23Pま
+② 아캄프로세이트 acamprosate 20,22ま 21,23Pま
+- GABA 효율성 증가(활성저하 억제), NMDA Rc 기능 감소 금단증상과 연관된 수용체들과 연관
+- withdrawal symptom (금단증상)에 좋음 – 금단증상이 원래 GABA가 떨어져서 손이 떨리는 것으로 GABA의 효율성이 증가하면 금단증상에 좋음.
+유지치료에 효과적
+pf) naltrexone은 한알로 한번만 먹는데 acamprosate는 아침 점심 저녁으로 먹어야 한다.
+⇒ 급성기 때는 ①,②사용하지 않고 BDZ 사용함
+③ Disulfiram
+: ALDH를 차단하여 acetaldehyde를 축적시켜 얼굴 화끈거리고 토하게 만든다.
+일부러 혐오감 느끼게 만드는 것.
+⇒ 일종의 혐오치료제(aversion therapy), 너무 위험해서 2005년에 사용 중단
+---------------------------------------------------------------------------------------------------------------------
+5) 임상증상
+(1) Alcoholic fatty liver (steatosis)
+- 알코올을 많이 섭취하는 사람들의 90%에서 발생 (하루 평균 6잔 이상)
+- 보통 무증상
+- 증상이 있다면 → RUQ discomfort / nausea / 드물게 황달
+- 간이 커져서 만져질수도 있지만 normal consistency
+- 경미한 AST 상승
+- 치료 : 금주 → 임상증상과 조직학적 병소의 빠른 해결 (4~8주 내로 fat 사라짐)
+(2) Alcoholic steatohepatitis (hepatitis)
+- 10~50%가 5~10년 안에 cirrhosis로 진행
+- 넓은 스펙트럼 : 무증상 ~ hepatic failure
+- 특징적 : tender hepatomegaly, jaundice, fever
+- 대부분 수주 또는 수개월 후 회복함 (금주 시)
+- AST, ALT는 대개 2~7배(드물게 400IU 이상) 상승
+- AST/ALT > 1
+- 만성음주 : MCV(평균적혈구용적), uric acid 증가
+“Vitamin B(folate)가 부족하면 MCV가 높은 megaloblastic anemia가 있을 수 있다“
+- 심한 alcoholic steatohepatitis에서 혈청 TNF-a, interleukin-1a, interleukin-6,8 증가
+- severe form
+• critically ill patients with alcoholic hepatitis : 단기(30일이내) 사망률 50%이상
+• 심한 alcoholic hepatitis 진단 : coagulopathy(PT 5초 이상), anemia, serum albumin < 25g/L, serum bilirubin > 137 mol/L, renal failure, ascites → 예후 안좋다
+25검) 자세한 수치는 언급X
+(3) Severe alcoholic hepatitis “steroid 준다” 19ま21ま22ま23ま25Pま
+- severity를 진단할 수 있는 평가법
+➀ Maddrey's discriminant function : 32점 이상이면 예후 나쁨 25Pま
+4.6 x [PT’s PT – control PT(seconds)] + serum bilirubin(mg/dL)
+25검) 공식의 중요성 강조하셨습니다; 실제 환자에게 대입해 볼 수도 있고 혈액 검사 결과에 따라 치료가 달라진다.
+➁ MELD score : 21점 이상이면 치사율 상당
+- Lille score > 0.45 ; creatinine, albumin, PT, bilirubin을 이용해 구함
+: 환자에게 steroid 투여 일주일 후 lille score를 계산해 response 유무를 감별하고 steroid치료를
+지속할지 결정, > 0.45이면 스테로이드 효과가 없는 것. stroid 치료를 중단하는 지표로 사용
+-6개월 생존 확률 : Lile model > 0.45 → 25%
+Lile model ≤ 0.45 → 85%
+∴ 예후의 지표가 된다.
+- severe alcoholic hepatitis 환자에게 steroid 투여 시, 이득에 대한 그래프
+• 실선의 스테로이드 투여군이 점선의 placebo군보다 28일 survival rate가 유의하게 상승
+- 25Pま alcoholic hepatitis 환자 내원시, 알코올 중단 및 영양 공급 → discriminant fuction이나 MELD score를 계산해 심각도를 파악 → GI bleeding, renal failure, pancreatitis이 없을 시, 프레드니손 32mg 혹은 40mg 투여 (펜톡시필린 투여 또한 있었으나, 해리슨 개편 중 사라졌다)
+6) 진단 "No single diagnostic test"
+➀ History and physical examination
+: 약?? 술? 얼마나? 바이러스질환? 이전에도 간수치 올라간 적?
+➁ Laboratory diagnosis of alcoholic fatty liver and alcoholic hepatitis(혈액검사)
+➂ Imaging study : abdominal ultrasonography 다른 질환은 없는지, hepatomegaly는 없는지
+➃ Liver biopsy : gold standard
+pf) perivenular fibrosis나 volume degeneration 등의 조직 소견을 보는 것이 gold standard이지만,
+이것만을 목적으로 조직 검사를 시행하지 않는다 (일반적으로 1,2,3번을 통해 진단)
+7) 검사소견
+AST 상승, ALT 상승, AST/ALT >1
+r-GTP는 실제 외래에서 음주를 하는지 감별할 때 쓰는 수치
+(alcohol에 specific하지는 않지만 쉽게 유도되기 때문)
+: 진행된 간손상에서 Hypoalbuminemia와 coagulopathy가 흔함
+8) 치료 : 금주
+<2020년 조주연 교수님 수업 증례>
+해설 : 우선 황달 및 알코올 중독을 통해 간 질환을 의심 할 수 있습니다. 또한 복부 팽만 및 이동 둔탁음을 통해 간경화 증상 중 하나인 복수가 차있음을 알 수 있습니다. 결정적으로, 가슴 사진에서 gynecomastia를 확인할 수 있고 젖꼭지에 압통이 있으며 오목부종(Pitting edema), 양쪽 손바닥에 홍반 관찰(Palmar erythema) 등을 통해 간경변증의 진단적 소견이 관찰 되므로 간경화증임을 알 수 있습니다.
+51
+52세 남자가 5일 전부터 얼굴이 노랗게 변해서 왔다. 20년간 매일 소주 1-2병을 마신다고 하였다. 10일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5도였다. 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액검사 결과는 다음과 같았다. 치료는?
+백혈구 10,600/mm3(중성구 60%), 혈색소 10.0g/dL, 혈소판 110,000/mm3,
+아스파르테이트아미노전달효소 382 U/L, 알라닌아미노전달효소 171 U/L, 총빌리루빈 17.0 mg/dL,
+감마글루타밀전달효소 650 U/L, 프로트롬빈시간 23초 (참고치, 12.7-15.4), 아밀라제 460 U/dL,
+리파아제 730 U/dL, IgM anti-HAV(-), HBsAg(-), IgM anti-HBc(-), anti-HCV(-), 항핵항체(-)
+① 프레드니솔론
+② 콜레스티라민
+③ 우르소데옥시콜산
+④ 언플릭시맙
+⑤ 금주 후 보존적 치료
+22검안) 답: ④
+해설: 162cm, 90kg 이므로 비만이라 비알코올성 지방간염이 답입니다.
+항핵항체가 양성이라 자가면역 간염이 답이라 생각할 수 있는데, 이는 자가면역 간염 진단 기준 중 하나일 뿐, 항핵항체 양성으로 자가면역 간염을 확진할 수 없습니다. (학습부 7번의 autoimmne hepatitis 진단기준표를 참고해주세요.) 또한 구글링 해보니, 비알코올성 지방간염에서도 항핵항체가 양성이 나올 수 있다고 합니다.
+<기출문제>-2018
+53
+55세 남자가 욕지기로 응급실에 내원하였다. 환자는 매일 소주 3병씩 20년 이상 지속적으로 음주를 하였으며, 최근 2주일 동안은 다른 음식 섭취 없이 음주만 지속하였다고 한다. 내원하여 확인한 검사는 다음과 같다. 본 환자의 단기 생존율을 개선시킬 것으로 기대되는 약제는?
+AST 2100 U/L, ALT 1900 U/L, Total bilirubin 12.5 mg/dL, Albumin 1.8 g/dL,
+PT(INR) 28초(기준치 : 9.5 - 13.5), r-GTP 890 U/L
+① Entecavir
+② Tenofovir
+③ Interferon
+④ Azathioprine
+⑤ Glucocorticoid
+답) ⑤
+49
+알코올성 간경화환자에서 치료의 주요 근간은?
+답) 금주
+2017년 기출
+48
+Severe alcoholic hepatitis 환자에서 단기간 생존률을 높이기 위한 약제는?
+답) glucocorticoid
+51. 알코올 간질환 진행인자가 아닌 것은?
+① 성별 ② 지방간 ③ PNPLA3 ④ 술의 종류 ⑤ 만성 C형 간염
+답) ④
+(학습부 17-18p)
+Alcoholic liver disease의 risk factor
+: 양(quantity), 성별, C형 간염, 유전자(PNPLA3), 지방간 - 술의 종류와는 무관!
+주관식 49.
+Severe alcoholic hepatitis의 기본적인 치료방침은?
+답)
+discriminant function≥ 32, MELD score ≥ 21 이면 steroid 약을 사용해보고 일주일 후 재평가
+Lille score를 계산해서 Lille score ＞ 0.45이면 약을 중단하거나 바꾸는 것을 고려한다.
+(학습부 19p) Severe alcoholic hepatitis의 치료
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score
+: 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에 재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- steroid 약 금기 : ① infection, ② GI bleeding
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. severe alcoholic hepatitis (discriminant function = 36)의 치료 약제 2가지는?
+답) prednisolone(prednisone), pentoxifylline
+Q. sever alcoholic hepatitis는 사망률이 높아 prenedisolone을 치료약제로 사용하는데,
+이때 discriminant function은 몇 점 이상인가?
+답) 32점
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+40
+45세 여성이 응급실에 8시간 전 시작된 복통으로 왔다. 우측 상복부에 7/10점의 강도의 통증과 함께 구토가 지속되었다고 한다. 과거력으로 고혈압, 당뇨가 있으며, 혈압 150/90mmHg, 맥박 78 회/분, 호흡 18회/분, 체온 37.2도였다. 신체검진에서 황달이 관찰되며, 우측 상복부에 압통이 확인되었다. 혈액 검사에서 total bilirubin 7.8mg/dL으로, 초음파에서 총담관의 폐쇄가 확인되고, 췌담관의 확장은 관찰되지 않았다. 본 환자에서 추가로 이상 소견으로 확인되는 검사는?
+① Alkaline phosphatase 상승
+② Aspartate transaminase 정상
+③ Lipase 상승
+④ CA 19-9 상승
+⑤ Unconjugated bilirubin 상승
+답: ①
+작년 기출이 그대로 출제되었습니다. 따로 언급하신 적은 없지만 생각해보면 풀 수 있는 문제입니다.
+common bile duct는 폐쇄되고, 췌담관은 확대되지 않았으므로, 간과 이자 사이의 담관이 막혔습니다. 이런 경우에는 담관의 막힌 부분으로 인해 cholangitis가 생기기 때문에 total bilirubin이 상승해 황달이 생기고 ALP, GGTP 상승 등이 일어납니다. AST와 ALT도 소폭 상승합니다.
+lipase는 이자 효소, CA19-9도 이자암의 biomarker이므로 크게 영향이 없습니다. 빌리루빈은 직접적으로 간세포에 이상이 생기지 않았으므로 직접 빌리루빈이 상승하게 됩니다.
+2. Primary biliary cholangitis 22ま
+1) 특징
+- 원인 : unknown
+- 작거나 중간크기 담관의 cholangiocyte의 portal inflammation and necrosis
+main duct보다는 branch 쪽
+간 자체의 염증성 변화와 bile duct 주위 염증 발생
+→ cholestatic한 간수치를 중심으로 전반적인 간수치 상승
+- Anti-mitochondrial antibody (+) : 가장 특징적
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상 어느정도 진행되기 전까지 특이적인 Feature는 X
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (콜레스테롤 침착과 연관)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP, ALT/AST, IgM (autoimmune hepatitis는 IgG의 상승이 나타남)
+- Antimitochondrial antibody(+) in 90% of cases 21ま
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 22ま 예) 60kg 환자는 900mg/day
+- 약국용은 한알에 15~20mg 밖에 안들어있다.
+(1) clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과X
+• survival : 이식 없이 생존 연장
+(2) treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다. response가 있으면 예후가 좋다.
+(3) second line treatment → Obeticholic acid
+UDCA에 response가 없는 환자들에게 Obeticholic acid 10ml만 투여해도 ALP가 낮아졌다.
+고용량 투여를 하더라도 효과에서는 큰 차이가 없으나, 부작용으로 가려움증이 발생.
+placebo/ obeticholic acid(5~10mg)/ obeticholic acid(10mg) 각각을 투여한 세 군
+double blind phase: 의사와 환자 둘다 투여한 약을 모르는 시기
+open-label phase: 의사, 환자 둘다 투여한 약을 알고 있는 시기
+double blind phase에 가장 위 placebo군은 ALP 와 total bilirubin 수치가 떨어지지 않는 것과 다르게, obeticholic acid 투여 환자군은 ALP와 total bilirubin 수치가 떨어지는 것을 보아 확실한 효과가 있음을 의미.
+현재 우리나라에 들어오지 않는 약물이니, 이런 게 있다 정도 알자
+6) Stage
+- slient phase: AMA 양성이지만, 간수치 변화가 없는 시기
+Asymptomatic phase: 증상은 없지만, AMA 양성 + 간수치 상승이 발생하는 시기
+symptomatic phase: 증상(+), AMA 양성, 간수치 상승
+liver failure: PBC도 만성 간염으로, 간경변을 거쳐 liver failure로도 갈 수 있다. (사망 가능)
+AMA 양성이면서, cholestatic feature 중심의 간수치 상승이 관찰되면 PBC를 의심하여 UDCA를 씀
+AMA가 양성이면 PBC로 진행되긴 하지만!!
+AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+common bile duct는 폐쇄되고, 췌담관은 확대되지 않았으므로, 간과 이자 사이의 담관이 막혔습니다. 이런 경우에는 담관의 막힌 부분으로 인해 cholangitis가 생기기 때문에 total bilirubin이 상승해 황달이 생기고 ALP, GGTP 상승 등이 일어납니다. AST와 ALT도 소폭 상승합니다.
+lipase는 이자 효소, CA19-9도 이자암의 biomarker이므로 크게 영향이 없습니다. 빌리루빈은 직접적으로 간세포에 이상이 생기지 않았으므로 직접 빌리루빈이 상승하게 됩니다.
+<Primary biliary cholangitis>
+1) 특징
+- 원인 : unknown
+- main duct가 아닌 작거나 중간크기 담관(branch)에 호발 20Pま
+- cholangiocyte의 portal inflammation and necrosis를 유발해 autoimmune hepatitis보다 간수치도 높고 cholestatic feature가 높음
+- Anti-mitochondrial antibody (+) 19ま21Pま : PBC의 가장 특징적 마커
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세- 하지만 의심을 해봐야 한다.
+case 6-2
+- 간 수치 상으로는 PBC가 의심되지만 탈모약을 복용하고 있어서 약 때문일 수도 있다.
+- 교수님이 찾아보니까 Finasteride(탈모약)이 간수치를 올리는 효과는 거의 없어서 PBC를
+의심하고 LAB test를 해보았다.
+pf) 간수치 높은데 AMA 양성, ‘Livertox’ 사이트에서 간독성을 알 수 있다고 하셨습니다.
+- 젊은 남자지만 PBC 진단!
+3) 임상증상 17, 20, 21ま
+- 비특이적, 초기 진단이 어려움
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (cholestatic feature=고콜레스테롤에 의함)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP(clolestatic feature), ALT/AST, IgM → autoimmune에서는 IgG 상승
+- Antimitochondrial antibody(+) in 90% of cases
+관련기출 없습니다.
+5. Drug induced liver injury(DILI)
+- Any degree of liver injury caused by a drug or a toxic
+substance
+- A frequent cause of acute liver injury
+- Accounts for more than 50% of all cases of acute liver failure
+with hepatic encephalopathy
+말그대로 약물이나,toxic substance 에 의해 간손상이 일어나는 경우, 그리고
+급성간염의 흔한 원인, 간성혼수를 야기할 수 있다.
+Drug metabolism
+약리학에서 배운내용이여서 교수님께서 빠르게 넘어가셨습니다.
+Potential mechanism of DILI
+이러한 여러가지 기전에 의해 DILI 발생하고, 어떤 기전인지에 따라 양상이 다르다.
+Factors involved in pathogenesis
+약제, 용량, grapefruit 같은 약인성 손상을 일으키는 물질이 같이 복용 되었는지, 다른
+toxin이나 chemical 이 있는지, 기저질환, 나이에 따라 달라 진단이 쉽지 않다.
+Dignosis
+- Temporal relationship
+- Course after cessation of the drug
+- Risk factors
+- Concomitant drugs
+- Search for nondrug causes
+- Previous information concerning the drug
+- Response to rechallenge
+B형간염과 같은 다른 질병과 동반될 수 있다. 이럴 경우, 약 때문인지 B형간염 활성화 때문인지
+애매할 수 있다. LFT가 오르기 전에 약을 했는지 같은 시간적인 관계에 대해 고려하고,
+약제를 끊었을때 개선되었는지, 다른 약물을 하는지, 끊고나서 증상 좋아졌다가 다시 시작하자마자 증상이 다시 생겼다면 DILI를 진단할 수 있다.
+Roussel-Uclaf causality Assessment Method
+이전의 진단을 토대로 점수화한다고 합니다. 이런 게 있다 정도만 알고 넘어가시면 될 것 같습니다.
+<Treatment>
+1. Immediate discontinuation of medication at the first sign of liver disease can
+prevent most fatal liver injuries
+2. Supportive care
+3. Available antidotes 22ま
+- N-acetylcysteine in acetaminophen overdosage
+- Penicillin and thioctic acid in Amanita poisoning
+간경변이 있는 사람에게 NSAID는 금기이고, acetaminophen은 줘도 된다.
+actaminophen은 low dose에서는 간독성이 적고, 몇십알씩 먹고 온 경우에는 N-acetylcystein을
+줘야하지만, 그게 아니고 간경변 환자에서 진통목적으로 사용할경우 NSAID가 아닌 acetaminophen을 줘야한다. 23Pま
+4. Severe, acute- or toxin induced liver failure
+- Liver transplantation
+Corticosteroid : no established value
+매일 소주 1병을 마시는 음주력, 황달, 간 비대를 통해 알코올성 간염을 의심할 수 있습니다.
+알코올성 간염의 치료는 금주와 Nutritional support가 우선이며, Discriminant function이 32 이상 혹은 MELD score가 21 이상일 때(=Severe alcoholic hepatitis) GI bleeding, renal failure, pancreatitis가 없어야 스테로이드를 투여할 수 있습니다. 위 환자에서는 간기능을 판단할 수 있는 지표 이외에는 주어지지 않았기 때문에 스테로이드인 prednisolone을 골라야합니다.
+Question 5.
+환자의 치료 방법? 22Pま
+금주, 수액 (lactated Ringer‘s solution)치료 19ま21ま23Pま
+1) alcoholic hepatitis : 이 환자의 경우 pancreatitis가 있어 glucocorticoid는 투여 불가
+2) acute pancreatitis : 금식(to rest the pancreas), 저지방 식단, 마약성 진통제
+Case7 이론
+I. Severe alcoholic hepatitis일 때 “Steroid (Glucocorticoid) 준다” 22ま23Pま
+- severity 및 예후를 진단할 수 있는 평가법
+➀ Maddrey's discriminant function 20Pま23Pま
+pf) Maddrey's discriminant function을 MELD score보다 더 많이 씀
+위 환자 score : 4.6 * (20-12)+8.2 = 45 ≧ 32
+*PT'S PT=환자 PT 수치, control PT=정상 PT 수치
+: 32점 이상이면 예후 나쁨
+→ 응급실 내원한 실제 환자에게 대입해 severe alcoholic hepatitis인지 아닌지에 따라 치료가 달라지므로 공식 매우 중요
+➁ Model for End-Stage Liver Disease (MELD) score : 21점 이상이면 치사율 상당
+➂ Lille score :
+: 환자에게 steroid 투여 일주일 후 response 유무를 감별해 steroid 치료를 지속할지 결정
+> 0.45이면 steroid 효과가 없는 것으로 판단해 steroid 치료 중단, conservative management
+- 6개월 생존 확률 : Lille model > 0.45 → 25%
+Lille model ≤ 0.45 → 85%
+∴ 예후의 지표가 된다.
+- (왼쪽 그래프 설명) Stopah trial: severe alcoholic hepatitis 환자에게 prednisone 20ま21ま22ま 사용할 때가 플라시보에 비해 survival rate 유의하게 높음 (해리슨 2054p. fig.363-1 / fig. 363-2)
+pf) 이 환자처럼 alcoholic hepatitis 와 acute pancreatitis가 동반 된 경우 steroid 투여할까요? NO
+- (오른쪽 알고리즘 설명) Alcoholic hepatitis는 금주와 Nutritional support가 우선이며, Discriminant function이 32 이상 혹은 MELD score가 21 이상일 때(=Severe alcoholic hepatitis) GI bleeding, renal failure, pancreatitis가 없어야 "steroid 투여“ 18ま20ま21ま22ま23Pま
+- alcoholic liver disease: glucose 투여 전에 vitamin B를 줌 -> Wernicke encephalopathy 예방
+- pentoxiphylline는 TNF-α를 억제하는 약으로 이전에 사용했지만 지금은 사용하지 않음
+pf) 약을 쓸 때마다 약이나 시술에 대한 Contraindication을 항상 생각해야 함. 원래 시험문제에 자주 내는 항목이었지만 몇
+년도 몇년도 야마를 봐서 올해는 안 낼까 봐
+pf) 스테로이드는 면역을 저하하는데 왜 쓸까?
+면역 반응이 너무 심하게 일어나서 AST, ALT, 빌리루빈이 상승됐다고 생각하고 면역을 좀 조절해주면 좋지 않을까 해서 시도를 했었고, 결과가 좋아서 지금 steroid를 투여하고 있는 상황
+<2020년 조주연 교수님 수업 증례>
+해설 : 우선 황달 및 알코올 중독을 통해 간 질환을 의심 할 수 있습니다. 또한 복부 팽만 및 이동 둔탁음을 통해 간경화 증상 중 하나인 복수가 차있음을 알 수 있습니다. 결정적으로, 가슴 사진에서 gynecomastia를 확인할 수 있고 젖꼭지에 압통이 있으며 오목부종(Pitting edema), 양쪽 손바닥에 홍반 관찰(Palmar erythema) 등을 통해 간경변증의 진단적 소견이 관찰 되므로 간경화증임을 알 수 있습니다.
+<기출문제>-2018
+53
+55세 남자가 욕지기로 응급실에 내원하였다. 환자는 매일 소주 3병씩 20년 이상 지속적으로 음주를 하였으며, 최근 2주일 동안은 다른 음식 섭취 없이 음주만 지속하였다고 한다. 내원하여 확인한 검사는 다음과 같다. 본 환자의 단기 생존율을 개선시킬 것으로 기대되는 약제는?
+AST 2100 U/L, ALT 1900 U/L, Total bilirubin 12.5 mg/dL, Albumin 1.8 g/dL,
+PT(INR) 28초(기준치 : 9.5 - 13.5), r-GTP 890 U/L
+① Entecavir
+② Tenofovir
+③ Interferon
+④ Azathioprine
+⑤ Glucocorticoid
+답) ⑤
+49
+알코올성 간경화환자에서 치료의 주요 근간은?
+답) 금주
+2017년 기출
+48
+Severe alcoholic hepatitis 환자에서 단기간 생존률을 높이기 위한 약제는?
+답) glucocorticoid
+51. 알코올 간질환 진행인자가 아닌 것은?
+① 성별 ② 지방간 ③ PNPLA3 ④ 술의 종류 ⑤ 만성 C형 간염
+답) ④
+(학습부 17-18p)
+Alcoholic liver disease의 risk factor
+: 양(quantity), 성별, C형 간염, 유전자(PNPLA3), 지방간 - 술의 종류와는 무관!
+주관식 49.
+Severe alcoholic hepatitis의 기본적인 치료방침은?
+답)
+discriminant function≥ 32, MELD score ≥ 21 이면 steroid 약을 사용해보고 일주일 후 재평가
+Lille score를 계산해서 Lille score ＞ 0.45이면 약을 중단하거나 바꾸는 것을 고려한다.
+(학습부 19p) Severe alcoholic hepatitis의 치료
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score
+: 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에 재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- steroid 약 금기 : ① infection, ② GI bleeding
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. severe alcoholic hepatitis (discriminant function = 36)의 치료 약제 2가지는?
+답) prednisolone(prednisone), pentoxifylline
+Q. sever alcoholic hepatitis는 사망률이 높아 prenedisolone을 치료약제로 사용하는데,
+이때 discriminant function은 몇 점 이상인가?
+답) 32점
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+2022
+40
+52세 남자가 5일 전부터 얼굴이 노랗게 변해서 왔다. 20년간 매일 소주 1-2병을 마신다고 하였다. 10일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5도였다. 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액 검사 결과는 다음과 같았다. 치료는?
+백혈구 10,600/(중성구 60%), 혈색소 10.0g/dL, 혈소판 110,000/, 아스파르테이트아미노전달효소 382U/L, 알라닌아미노전달효소 171U/L, 총 빌리루빈 17.0mg/dL, 감마글루타밀전달효소 650U/L, 프로트롬빈 시간 23초 (참고치, 12.7-15.4), IgM anti-HAV (-), HBsAg (-), IgM anti-HBc (-), anti-HCV(-), 항핵항체(-)
+① 프리드니솔론
+② 콜레스티라민
+③ 우르소데옥시콜산
+④ 인플릭시맙
+⑤ 금주 후 보존적 치료
+답:➀
+AST/ALT 비율 > 2 : alcoholic fatty liver and hepatitis
+•반감기가 짧아 술을 단기간 끊으면 금방 정상화
+γ-GTP 수치가 높다
+•반감기가 28일 정도로 길어서 정상수치로 회복하는데 더딤: 780정도면 2-3달 이상 금주 필요
+•follow up에 유용
+역치 이상의 음주량, AST,ALT, GGTP의 수치를 고려하여 alcoholic steatohepatits로 의심.
+MDF = [23(환자의 PT)-13(정상 PT)]x4.6+17(총 혈청빌리루빈 수치) = 63
+MDF가 32 이상일 때 Severe alcoholic hepatitis로 판단.
+Severe alcoholic hepatitis의 치료제는 steroid
+약물로 인한 급성 간부전의 치료는 다음과 같습니다.
+➀ 즉시 원인 약제 중단
+➁ supportive care가 동반됨
+➂ 가능한 해독제가 있는 경우엔 antidote 투약 : acetaminophen 과다복용시 N-acetylcysteine 사용
+독버섯(Amanita poisoning)에 Penicilin, thioctic acid 사용
+➃ 심각한 급성 or 독성 때문에 생긴 간부전 때는 간 이식(LT)
+⑤ corticosteroid는 고려하지 않는다.
+4. Toxin and Drug Induced liver disease (DILI)
+1) 정의
+- 약물이나 독성 물질에 의한 간 손상
+- 급성 간 손상의 흔한 원인
+- 간염 뇌증으로 인한 모든 급성 간 기능 장애의 50% 이상을 차지
+- 대부분 약물의 간독성은 phase 1 독성 대사산물에 의해 매개된다.
+• phase Ⅰ(cytochrome P450)
+: 산화(Oxidation) / 환원(Reduction) / 가수분해(Hydrolysis)
+• phase Ⅱ : Glucuronidation / Sulfation / Inactivation by glutathione
+- 질환이 없다는 것을 감별한 상태에서 5~90일 이내 약물을 복용한 경우, 또는 갑자기 간경화 환자가 과도한 양의 약물을 복용한 경우.
+- Lab test를 시행하고 다른 질환이 없음을 확인하는 식의 배제하는 방법으로, 문진을 통해 진단.
+(1) Potential mechanisms 이런 기전들이 있구나..하고 보면 될 것 같아요
+➀ 세포막의 파열
+➁ 미토콘드리아 기능 억제
+➂ bile canaliculus 손상 (운반펌프붕괴)
+➃ CYP-450계 약물의 공유결합
+⑤ Apoptotic pathway의 활성화
+⑥ Drug adducts targeted by CTLs/cytokines
+(2) Pathogenesis 관련 요인
+똑같이 노출되었을 때, 약물, 환경, 숙주의 요인들이 상호작용하여 나타나는 증상의 정도가 다를 수 있다. → 여러 가지 요인을 모두 고려해야 함!
+2) Reactions
+(1) Hepatotoxic reaction
+Intrinsic (dose-dependent)
+reaction
+Idiosyncratic reaction
+예측
+가능
+불가능, 흔하지 않음
+용량의존성
+있음 : 용량이 증가할수록 간손상 증가
+없음 : 많이 먹어도 괜찮을 수도 있고, 조금 먹었는데 바로 injury가 올 수도
+잠복기
+짧은 편
+일정하지 않음
+characteristic morphologic changes
+Adaptation 생길 수 있음
+: 처음에 간손상이 있다가 점차
+적응하면서 약의 용량을 높여도 잘
+치료되는 것
+(Isoniazid, valporate, phenytoin,
+HMG-CoA reductase inhibitors)
+간 외 증상
+(Rash, arthralgia, fever, leukocytosis,
+eosinophilia)
+Associated with immunology injury /
+direct hepatotoxicity
+속하는 약제
+(아래표 참고)
+• Carbon tetrachloride
+• Acetaminophen
+• Amoxicillin-clavulanate
+• Isoniazid
+• Ciprofloxacin
+*표시한 부분 읽으시고 넘어가심
+(2) Direct toxic drug(위 표) & Drug reactions (아래표)
+(p曰 이런 부분이 있어서 유해하겠구나 하고 넘어가면 될 것 같습니다)
+-oral contraceptive가 oncogenic하다는 것 짚고 넘어가심
+-p曰 이런 표가 있음
+(3) Hepatocellular reaction
+- 임상증상 : 메스꺼움, 식욕부진, 입맛 없음, 우상복부통증
+- 검사소견 : 혈청 AST, ALT > 5 x ULN
+혈청 ALP < 2 x ULN
+혈청 총 빌리루빈, direct 빌리루빈은 경우에 따라 다르다(variable)
+- 영상 : Normal liver or diffuse, homogenous hepatomegaly
+No biliary dilation
+Pancreatic swelling may be present
+- 약제를 끊으면 금방 좋아짐 : 증상, 징후, 검사의 신속한 개선, 8~30일 내에 50% 이상 감소
+“ 약끊고 2주 뒤에 다시 오세요”
+- Hy's law : “Drug-induced hepatocellular jaundice" is a serious lesion with mortality from
+→10~50% ”AST/ALT 3000이상, total bilirubin이 상승된 경우에는 예후가 매우 안 좋을 수 있다“
+AST/ALT 3000이상, total bilirubin이 정상이면 mortality 그렇게 높진 않음
+Hy's law는 hepatocellular reaction에서만 적용가능
+(4) Cholestatic reaction
+- 임상증상 : 황달, 가려움증(pruritus), 메스꺼움, 식욕부진
+- 검사소견 : 혈청 AST, ALT < 5 x ULN
+혈청 ALP > 2 x ULN
+혈청 총 빌리루빈, direct 빌리루빈 > 2 x ULN
+- 영상 : Normal liver or diffuse, homogenous hepatomegaly
+No biliary dilation → Obstructive는 아니라는 의미!
+No pancreatic abnormalities (hepatocelluar reaction과 다른점)
+- 약을 끊으면 호전 but 굉장히 늦게 좋아짐(30~60일, 180일 이상도 소요될 수 있음)
+- 장기 예후
+• 수 주에서 수개월 지속되는 protracted cholestatic syndrome
+• 손상의 원인인 약을 끊은 후에도 증상이 심해질 수 있다.
+• 환자의 대부분이 거의 완전히 회복
+• 매우 드물게(~1%) vanishing bile duct syndrome으로 진행
+**Hepatocellular와 Cholestatic 구별**
+→ R value : ALT/ALP 값이 정상의 몇 배인가. 절대적이진 않다..
+(5) Immunoallergic reaction
+➀Halothane (전신마취제)
+• 다발성 노출 후 심하고 치명적인 간손상
+• 일반적인 hypersensitivity reaction : fever / eosinophilia / rash
+➁Phenytoin
+• Hypersensitivity reaction
+• Steven-Johnson drug eruption(표피가 벗겨짐)이 일어날 수 있다.
+→피부 탈락으로 수분 손실이 많고 감염에 취약해 mortality가 굉장히 높음
+(6) Steatohepatitis
+[A] Macrovesicular steatosis
+• m/c form
+• lipid vacuole이 크게 간세포를 채우고 핵이 한쪽으로 밀려 있는 형태가 관찰됨
+• 연관인자 : 알코올, 당뇨병, 타목시펜, 비만, Amiodarone
+*Amiodarone : 간 이외 여러 부위(눈, 코, 갑상선, 폐 등)에 침착해 문제를 일으킬 수 있음
+치료는 일차적으로 투약중단하고 관찰하기.
+[B] Microvesicular steatosis
+• 수많은 작은 지방소포들이 있고 핵 자체는 눌리지 않은 형태
+• 원인약제 : Tetracycline / Fialuridine / Valporic acid
+• 연관인자 : Acute fatty liver of pregnancy, Reye syndrome(Aspirin)
+(7) Mushroom poisoning
+• hepatic failure
+• dose-related
+• Muscarinic effect와 연관 : Diarrhea / vomiting / sweating
+3) 진단 까다롭다...
+- 다른 모든 질환의 가능성들이 exclusion되고 약을 멈췄을 때 정상화되는지 보는 것
+- 고려사항
+• Temporal relationship : 다른 질환들이 다 rule out된 상태에서 약을 복용했더니 간수치가 올랐고 약을 중단했더니 간 수치가 좋아졌다면 약 때문이었구나 하고 역으로 알게 되는 것.
+• Course after cessation of the drug : 약 중단 후 진행
+• Risk factors
+• 약물 복용후 5일이 지났는가(5일 이내이면 약물보다는 다른 영향일 가능성이 높다)
+• 최근에 알코올을 마신적이 있는가(+1)
+• Concomitant drugs : drug-drug interaction 약제를 어떻게 복용하고 있나
+• Search for nondrug causes : 술이 원인인지 알았는데 B형 간염인 경우 바이러스성인지 기저질환이 있는지
+• Previous information concerning the drug : 이전의 노출력 기존에 먹는 약이 있었나
+• Response to rechallenge : 약제를 다시 복용했을 때 확실히 알 수 있지만 거의 사용 X
+- Roussel-Uclaf Causality Assessment method
+합리적, 간수치 상승했을 때 원인 판단하는 데에 아주 유용.
+8점 이상이면 가능성이 높다
+4) 치료
+➀ 즉시 원인 약제 중단
+➁ supportive care가 동반됨
+➂ 가능한 해독제가 있는 경우엔 antidote 투약 : acetaminophen 과다복용시 N-acetylcysteine 사용
+독버섯(Amanita poisoning)에 Penicilin, thioctic acid 사용
+➃ 심각한 급성 or 독성 때문에 생긴 간부전 때는 간 이식(LT)
+⑤ corticosteroid는 고려하지 않는다.
+5) 간독성을 일으키는 약물
+(1) Acetaminophen 타이레놀 : 생각보다 괜찮은 약. 간경화환자에게 NSAIDS는 안줘도 타이레놀은 줌.
+- 특징
+• 서양의 acute liver failure의 가장 흔한 원인
+• Intrinsic, dose-dependent hepatotoxin (한번에 많이 먹었을 때만 간독성 나타냄)
+→ 심한 centrilobular hepatic necrosis와 급성간부전 유도, 신부전을 동반하기도 함
+• single 10~15g 용량 : 간독성 일으킬 수 있음 (25g 이상은 급격한 hepatitis)
+• 간독성의 가능성을 높이는 경우
+: 이전에 알코올, phenobarbital, isoniazid 또는 다른 약물 복용
+mixed-function oxidase system을 자극하는 조건
+간 glutathione을 낮추는 조건(예: starvation)
+- 임상증상
+• 초기(4~12시간 후) : 구역질, 구토, 설사, 복통, short (이 때 간 손상이 있진 않음)
+• 24~48시간 후 : 간 손상이 명확해짐
+• 3~5일 후 : Maximal abnormality 간부전, 신부전, 심근 손상 등 심각한 증상이 나타남.
+- 과량 복용 시 치료
+• 혈중 농도는 간 손상의 중증도와 관련이 있다.
+→ 섭취 4시간 후 level > 300μ g/mL : 심각한 손상 발생 예측
+level < 150μ g/mL : 간 손상이 거의 없음
+• 위세척과 보조요법 : 빨리해야 효과좋음
+• Activated charcoal 또는 cholestyramine 경구복용 : 남은 약물이 더 이상 흡수되는 것 방지
+(30분 안에 하지 않으면 별로 효과 없음, 증상이 나타나면 별 효과 없지만 그래도 시도는 함)
+• Sulfhydryl compounds(cysteamine, cysteine, or N-acetylcysteine 등): 대사를 제한
+(8시간 안에 해야 하고, 24~36시간이 지나면 효과가 없다.)
+• 악화되면 간이식을 고려.
+- 예후
+• 대부분 간 손상 없이 완전히 회복 (Expected survival rate > 80%)
+• 하지만 반복적인 고용량 복용 시 chronic hepatitis, cirrhosis로 진행될 수 있다.
+(2) Isoniazid - 결핵약
+• toxic and idiosyncratic reaction (예측불가)
+→결핵 치료할 때, 보통 여러 약제를 함께 사용하기 때문에 간수치 상승하면 INH 때문이라고 생각할 수 있음
+• 대부분은 self-limited하지만 adaptive response가 나타나기도 하므로 모니터링 중요
+• 다양한 잠복기(~6개월)
+• 알코올중독환자와 다른 약제(barbiturates, rifampin, pyrazinamide)를 복용하는 환자에서 더 흔함
+• 나이가 많을수록 위험(35세 이상) : 50대 이상에서 최고빈도, 20대 이하에서 최저빈도
+(3) Amoxicillin-clavulanate "Augmentin "
+• Idiosyncratic mixed reaction
+• 가장 보편적으로 많이 쓰는 항생제이자, 약물 유발 간질환의 가장 흔한 원인
+• 긴 잠복기 → 약제를 끊은 후에도 간독성이 나타날 수 있다.
+• small bile duct에 영구적인 손상 유발 (vanishing bile duct syndrome)
+• cholastatic injury의 형태로 나타나기도 함
+(4) HMG CoA reductase inhibitors 고지혈증약, -statin계 약물
+• Idiosyncratic mixed hepatocellular and cholestatic reaction
+• statin계 약물을 복용하는 1~2%의 환자에서 간수치 상승이 나타날 수 있지만 임상적으로 유의미한 수준의 증가는 드물기 때문에 계속 모니터링할 필요는 없다.
+(5) Oral contraceptives
+• Cholestatic reaction
+• 가려움증과 황달을 동반한 intrahepatic cholestasis : 중단하면 좋아진다
+• liver cell neoplasm(adenoma)
+• cholesterol gallstone을 형성하는 경향 증가
+• 간정맥 혈전증을 일으킬 수 있다.(Budd-Chiari syndrome)
+(6) Total parenteral nutrition, TPN
+• steatosis, cholestasis 또는 gallstone에서 기인한 cholestatic hepatitis
+• 탄수화물 칼로리 과다에서 유래될 수 있다.
+• 입원환자에서 약제를 바꿔보거나 lipid 함량을 높이면 도움이 될 수 있다.
+4. Primary biliary cholangitis
+1) 특징
+- 원인 : unknown
+- main duct가 아닌 작거나 중간크기 담관(branch)에 호발 20Pま
+- cholangiocyte의 portal inflammation and necrosis를 유발해 autoimmune hepatitis보다 간수치도 높고 cholestatic feature가 높음
+- Anti-mitochondrial antibody (+) 19ま21Pま : PBC의 가장 특징적 마커
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상
+- 비특이적, 초기 진단이 어려움
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (cholestatic feature=고콜레스테롤에 의함)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP(clolestatic feature), ALT/AST, IgM → autoimmune에서는 IgG 상승
+- Antimitochondrial antibody(+) in 90% of cases
+→보통 AMA가 양성이면 PBC라고 생각
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 예) 60kg 환자는 900mg/day(고용량)
+- 약국용은 한알에 5~20mg 밖에 안 들어있다.
+- UDCA는 완치를 위한 약이 아니라 병의 진행을 늦추기 위한 약. UDCA에 효과가 나타나지 않으
+면 bezafibrate, obeticholic acid 등을 사용해보는 연구 중
+- obeticholic acid는 간수치가 높아지는 부작용이 있어 PDC에만 사용하는 약물
+- clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과 X
+• survival : 이식 없이 생존 향상
+- treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다.
+- second line treatment (UDCA가 들지 않는 환자에서의 치료) → Obeticholic acid
+-용량을 많이 투여할수록 ALP 수치가 낮아지는 것이 아니고 오히려 가려움증만 심해짐
+-10ml만 투여해도 부작용(가려움증) 없이 혈액학적 개선을 보일 수 있다.
+Double-blind phase나 open-label phase일 때 모두 ALP 감소
+아직 우리나라에 들어오지 않은 약제라 그냥 있다는 것만 알라고 하심
+6) Stage
+-Silent
+:AMA 양성, 혈액학적인 간수치 정상
+-Asymptomatic phase
+:간수치 살짝 상승, 증상은 없음
+-Symptomatic phase
+:AMA 양성, 간수치 상승, 증상(fatigue, pruritus, portal hypertension) 나타남
+-Liver failure
+:PBC가 만성간염을 일으키는 건데 더 진행해 간경변증으로 나타나거나 사망
+따라서 간수치 상승, cholestatic feature 간수치 상승, AMA 양성인 경우 PBC를 염두에 두고 검사를 진행해 PBC가 맞다면 UDCA 투여하여 환자의 예후를 개선할 수 있어야 함.
+AMA가 양성이면 PBC로 진행되긴 하지만!! AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+(*ANA 1:40은 정상 수치에 속합니다.)
+수업시간에 직접 다루진 않았지만 20년도 퀴즈, 이전 기출에 유사한 문제가 출제됐습니다.
+6. Nonalcoholic fatty liver disease (NAFLD)
+2) 진단 “elimination"
+- NAFLD는 metabolic risk factor(비만, 당뇨)를 가지거나 fatty infiltration을 보이는 간 영상(초음파, CT, MRI)을 얻은 사람이 무증상적으로 aminotransferase level이 상승할 때 의심할 만 하다.
+- 제외
+• 알코올 섭취 과거력 없어야한다.
+• amiodarone, methotrexate, tamoxifen과 같은 steatogenic 약물에 대한 노출 없어야한다.
+• 바이러스성 B형 or C형 간염과 같은 다른 간질환이 없어야 한다.
+3) 위험인자
+• 비만
+• 2형 당뇨
+• 대사 증후군 (systemic hypertension, dyslipidemia, hyperuricemia/gout, cardiovascular disease)
+• dyslipidemia
+• 기타 합병증 : 다낭성 난소 증후군(PCOS), 갑상선 기증 항진증(Hyperthyroidism), hypopituitarism 및 수면 무호흡증
+4) Staging
+• Abdominal imaging은 어떤 NAFLD 환자가 liver cell death, inflammation과 연관돼있는지 알아낼 수 없음. → ultrasound(first choice), MRI(가장 정확)
+• staging을 해야하는 이유
+: 환자가 ALP가 높고 non-alcoholic fatty liver가 의심되는데, fatty liver상태인지 steatohepatitis 상태인지를
+알아야 이 환자가 향후에 cirrhosis로 가는지, 살 빼고 운동하는 것에서 멈추는 건지 구별.
+• NASH를 진단하는 특정 혈액검사는 아직 없다.
+→ ELF score, BARD score, NALFD fibrosis score, APRI score
+최근 심해진 피로감과 ALP 상승, 고지질혈증/고콜레스테롤혈증은 원발성 담즙성 간경변(Primary biliary cirrhosis, PBC)를 강력히 시사하는 소견입니다. PBC에 가장 특징적인 marker는 anti-mitochondrial Ab(AMA)(+) 이므로 진단을 위해 AMA test를 시행해야 합니다.
+PBC는 작거나 중간크기 담관에 호발하는 원인 불명의 질환입니다. 담즙이 정체되면서 고빌리루빈혈증, 고콜레스테롤혈증이 나타날 수 있습니다. 여성에서 더 자주 발생하고 피로감, 가려움증, 콜레스테롤 축적으로 인한 hyperpigmentation, xanthelasma가 대표적인 증상입니다. 치료는 1st UDCA(우루사) , 2nd obeticholic acid입니다.
+PBC는 종종 출제되므로 증상, marker, 치료 모두 잘 알아두세요!!
+2. Autoimmune hepatitis : 드물고 중요도가 떨어짐. 교수님이 안 좋아하는 질환
+Case #4
+62세 여자가 20일 전부터 시작된 우상복부 통증과 소화불량, 오심 증상으로 개인의
+원 진료 후 복부 CT촬영을 하였다. 담낭벽 비후와 조영 증강 소견으로 급성 담낭염
+이 의심되어 3차 병원 응급실로 의뢰되었다. 내원 당시 시행한 혈액검사는 아래와
+같다. 환자는 수년 전부터 이상지질혈증으로 약제를 복용하였으며 음주력은 없었다.
+키는 153cm, 몸무게 55kg
+교수님 : 환자의 증상이 담낭염의 증상이긴 함. 하지만 이 경우에는 원래 간은 capsule에 싸여있는데, acute hepatitis가 오면 부어서 주변의 조직을 누르면서 둔통을 느끼게 하고 담낭에도 영향을 주어 진단에 혼선을 주었다고 볼 수 있다.
+Lab test : AST, ALT가 많이 증가하였고 ALP와 감마 GTT가 약간 증가한 소견
+CT 해석　: 간 자체에 이상은 없어 보임. cirrotic change나 splenomegaly 또한 보이지
+않음(만성 질환 아님).
+또한 우상복부 통증, 소화불량과 오심은 LFT (간기능검사 수치) 증가 시 흔한 소견이다.
+이후 대학병원에서 CT에서 관찰되지 않는 방사선 투과 담석 등의 원인을 알기 위해 복부 초음파를 시행하였습니다. 검사 결과 간 실질의 echogenecity와 echotexture는 정상범위이고 간내 담관 확장이 없었습니다. 그러나 peritoenal echogenicity의 증가가 있고 담낭벽이 3mm미만의 비후를 보이는데, distension 심하지 않으며 mural vascularity 소견 또한 보이지 않아 급성 담낭염의 가능성보다는 급성간염과 관련된 이차적 소견으로 생각되었습니다. 급성 간염에 대한 추가 혈액 검사를 시행하였으며 그 결과는 다음과 같습니다.
+CT와 기존 lab test를 종합적으로 고려해 보았을 때, 급성 간염으로 생각하여 추가 검사를 진행할 수 있다. 이차적 소견(reactive change) : 간에 염증이 심하면 주변조직에 영향을 주어 주변 조직(해당 case의 경우 담낭의 distension, preitoneal echogenicity 증가, 담낭벽의 약간의 비후).
+1) 특징 및 임상증상
+- Autoantibodies (+)
+- Elevated serum immunoglobulins
+- 동반된 자가 면역 질환이 많다 : Autoimmune thyroiditis, Rheumatoid arthritis(RA), Ulcerative colitis(UC), Membranoproliferative glomerulonephritis(MPGN) 등
+- bimodal age distribution : 15~25세와 45~60세에 가장 많다
+- 여성에서 더 많다.
+- 특이적인 증상이 없어(피로, 무력감, 식욕저하, 여드름 등) 진단하기 쉽지 않음.
+그나마 연관성 있는 arthralgia, juandice 증상이 있을 때 의심을 해야만 진단이 가능.
+2) 원인 -2021년 수업하지 않으셨습니다.
+건강한 사람은 liver autoantigen에 대하여 tolerance를 갖고 있지만, 이 tolerance가 깨져서 발생.
+steroid와 같은 면역억제제 복용으로 치료.
+4) 진단기준 20Pま
+내가 싫어하는 이유- 명확한 진단 기준이 없고 여러 가지의 potential을 종합하여 scoring 하여 진단.
+Anti-mitochondrial ab
+바이러스성 간염을 의심
+[표 설명] 다 읽으심
+- AMA(anti-mitochondrial ab): Primary biliary colitis에 특징적인 마커이기 때문에 만약 양성일 경우, auto-immune hepatitis일 가능성이 낮아짐
+- histological features
+∙ interface hepatitis, plasma cell인 경우 autoimmune일 확률 높음
+∙ biliary changes는 cholestatic feature이기 때문에 PBC(primary biliary colitis)/PSC(primary sclerosing cholangitis)일 확률이 높고 autoimmune일 확률은 낮음
+- response to therapy(치료까지 다 하고 진단을 내림)
+∙ remission: 약(steroid)이 잘 듣는 경우
+∙ relapse: 약(steroid) 끊으니까 안 좋아진 경우
+-진단 기준이 모호하기 때문에 확진이 어려우므로 다른 질환을 제외(elimination)한 후 autoimmune hepatitis 특징적인 요인이 발견되면 그때 확정
+- score를 매겨 합산한 점수로 판단.
+: 해당 요인이 자가면역간염일 가능성을 높이는 인자면 점수를 더하고(+), 가능성을 낮추는 인자 면 점수를 뺀다(-)
+- 치료 후 회복(+2), 재발(+3)도 점수에 영향을 미치기 때문에 치료 전 15점 or 치료 후 17점을 넘는 경우 자가면역 질환이라고 진단할 수 있다.
+21Pま-설마 시험에 점수를 외워서 진단하는 것은 나오지 않을 것이다.
+바이러스, 약재, 술 등의 요인이 있으면 자가면역으로 진단할 가능성이 떨어지고,
+여성, Ig증가, ANA등의 지표가 높을 때 자가면역의 가능성이 높아짐 정도는 알아두어야 한다.
+그리고 자가 면역을 의심할 상황을 주어 어떤 검사를 해야 하는가 정도까지를 물어볼 수 있다.
+-Simplified diagnostic criteria
+위의 진단기준과 크게 다르지 않고 7점 이상일 경우 definite AIH로 봄,간단화 한 표
+5)치료 : 면역억제제(steroid+Azathioprine) 쓴다 20Pま
+- 치료 : (m/c) steroid
+[표 설명] 다 읽으심
+-induction (간수치 정상화가 목표)
+:steroid 고용량(40-60mg) 사용 & azathioprine을 추가하기도 함
+-maintenance of remission (지속적 반응 유도)
+:steroid의 용량을 줄이면서 azathioprine을 씀
+:steroid monotherapy (azathioprine에 tolerable한 경우)
+-cholestatic features (빌리루빈 수치가 높은 경우)
+:UDCA 투여
+-Relapse (약 중단 후 간수치가 다시 상승한 경우)
+-Treatment failure of fulminant disease
+:간이식
+-Alternative treatment
+:mycophenolate mofetil, ciclosporin, tacrolimus 사용
+4. Primary biliary cholangitis
+1) 특징
+- 원인 : unknown
+- main duct가 아닌 작거나 중간크기 담관(branch)에 호발 20Pま
+- cholangiocyte의 portal inflammation and necrosis를 유발해 autoimmune hepatitis보다 간수치도 높고 cholestatic feature가 높음
+- Anti-mitochondrial antibody (+) 19ま21Pま : PBC의 가장 특징적 마커
+2) 역학
+- incidence : 100만명 중 0.7~49 case
+- F : M = 10: 1 → 여성에서 10배 더 발생
+- 평균 진단 나이 52세
+3) 임상증상
+- 비특이적, 초기 진단이 어려움
+- 피로감(fatigue) : 50~78%
+- 가려움증(pruritus) : 20~70%
+- 복통(abdominal pain) : ~17%
+- 질환이 진행됨에 따라 Hyperpigmentation, xanthelasma, xanthomata (cholestatic feature=고콜레스테롤에 의함)
+4) laboratory findings
+- Cholestatic liver enzyme abnormalities
+- Elevation in r-GTP, ALP(clolestatic feature), ALT/AST, IgM → autoimmune에서는 IgG 상승
+- Antimitochondrial antibody(+) in 90% of cases
+→보통 AMA가 양성이면 PBC라고 생각
+5) 치료
+: 고용량 UDCA(우루사) 13~15mg/kg/day 예) 60kg 환자는 900mg/day(고용량)
+- 약국용은 한알에 5~20mg 밖에 안 들어있다.
+- UDCA는 완치를 위한 약이 아니라 병의 진행을 늦추기 위한 약. UDCA에 효과가 나타나지 않으
+면 bezafibrate, obeticholic acid 등을 사용해보는 연구 중
+- obeticholic acid는 간수치가 높아지는 부작용이 있어 PDC에만 사용하는 약물
+- clinical effects
+• lab tests : 혈청 ALP, T-bil, r-GTP, AST, ALT, total cholesterol 개선 → 황달 완화
+• histology : 섬유화 진행 지연, portal inflammation 개선
+• symptoms : 피로나 가려움증에는 효과 X
+• survival : 이식 없이 생존 향상
+- treat response에 따른 예후
+: PBC 환자들 중 UDCA를 줬는데 response가 없으면 결국 inflammation, fibrosis로 진행되고 예후가 좋지 않다.
+- second line treatment (UDCA가 들지 않는 환자에서의 치료) → Obeticholic acid
+-용량을 많이 투여할수록 ALP 수치가 낮아지는 것이 아니고 오히려 가려움증만 심해짐
+-10ml만 투여해도 부작용(가려움증) 없이 혈액학적 개선을 보일 수 있다.
+Double-blind phase나 open-label phase일 때 모두 ALP 감소
+아직 우리나라에 들어오지 않은 약제라 그냥 있다는 것만 알라고 하심
+6) Stage
+-Silent
+:AMA 양성, 혈액학적인 간수치 정상
+-Asymptomatic phase
+:간수치 살짝 상승, 증상은 없음
+-Symptomatic phase
+:AMA 양성, 간수치 상승, 증상(fatigue, pruritus, portal hypertension) 나타남
+-Liver failure
+:PBC가 만성간염을 일으키는 건데 더 진행해 간경변증으로 나타나거나 사망
+따라서 간수치 상승, cholestatic feature 간수치 상승, AMA 양성인 경우 PBC를 염두에 두고 검사를 진행해 PBC가 맞다면 UDCA 투여하여 환자의 예후를 개선할 수 있어야 함.
+AMA가 양성이면 PBC로 진행되긴 하지만!! AMA만 양성이고 cholestatic liver enzyme 수치가 정상인 시점에서는 PBC라고 아직 진단을 내리지는 않는다.
+20년도 기출
+Primary biliary cholangitis의 임상증상으로 Xanthelasmas가 있다.
+Lab findings : AMA 양성이면 PBC로 생각할 수 있다.
+33. autoimmune hepatitis 때 나타나는 autoantibody가 아닌 것은? (2011년 재시)
+① anti-nuclear antibody
+② anti-mitochondrial andtibody
+③ anti-smooth muscle antibody
+④ antibody to soluble liver antigen
+⑤ anti-liver-kidney microsomal antibody
+[해설]
+[Autoimmune hepatitis]
+4) 진단기준 20Pま
+Anti-mitochondrial ab
+바이러스성 간염을 의심
+- AMA(anti-mitochondrial ab): Primary biliary colitis에 특징적인 마커이기 때문에 만약 양성일 경우, auto-immune hepatitis일 가능성이 낮아짐
+- histological features
+∙ interface hepatitis, plasma cell인 경우 autoimmune일 확률 높음
+∙ biliary changes는 cholestatic feature이기 때문에 PBC(primary biliary colitis)/PSC(primary sclerosing cholangitis)일 확률이 높고 autoimmune일 확률은 낮음
+- response to therapy
+∙ remission: 약(steroid)이 잘 듣는 경우
+∙ relapse: 약(steroid) 끊으니까 안 좋아진 경우
+- 진단 기준이 모호하기 때문에 확진이 어려우므로 다른질환을 제외(elimination)한 후 autoimmune hepatitis 특징적인 요인이 발견되면 그때 확정
+- Score를 매겨 합산한 점수로 판단.
+: 해당 요인이 자가면역간염일 가능성을 높이는 인자면 점수를 더하고 (+),
+가능성을 낮추는 인자면 점수를 뺀다 (-)
+- 치료 후 회복(+2), 재발(+3)도 점수에 영향을 미치기 때문에 치료 전 15점 또는
+치료 후 17점을 넘는 경우 자가면역 질환이라고 진단할 수 있다.
+-Simplified diagnostic criteria
+위의 진단기준과 크게 다르지 않고 7점 이상일 경우 definite AIH로 봄
+27
+Anti-mitochondrial Ab가 발견되는 질환에서 치료제는?
+① tenofovir
+② UDCA
+③ prednisone
+④ cholestryramine
+⑤ rifampin
+답 : ②
+[해설]
+anti-mitochondrial Ab가 발견되는 질환은 primary biliary cholangitis이며
+이 질환의 치료제는 UDCA입니다.
+60
+46세 여자가 1년 전 시작된 전신가려움, 피곤을 주소로 내원하였다. Lab test와 그림은 다음과 같다. 치료는?
+AMA ab(+), AST 35IU/dL, ALT 40IU/dL, total bilirubin 3.5mg/dL
+direct bilirubin 1.6mg/dL, ALP 250U/L, r-GTP 520U/L
+① 스테로이드
+② 디페록사민
+③ 페니실라민
+④ 펜톡시실린
+⑤ UDCA
+답) ⑤
+38
+공복상태에서 검사한 혈액검사에서 AST 28IU/dL, ALT 32IU/dL, ALP 450IU/L 이며, GGT의 상승을 보인 환자에서 다음으로 시행할 검사는?
+① hepatitis virus study
+② serum ceruloplasmin
+③ transferrin saturation
+④ anti-nuclear antibody
+⑤ anti-mitochondrial antibody
+답) ⑤
+<22년도 대비 KMLE 中 PBC 문제>
+답: 4 5 3 3 5
+37
+38세 남자가 건강검진에서 간수치가 높다고 병원에 왔다. 평소 술은 마시
+지 않는다고 하였다. 키 178cm, 몸무게 110kg이었다. 혈액 검사 결과는
+다음과 같았다. 복부 초음파 검사 사진이다. 치료는?
+총빌리루빈 0.7mg/dL, 알부민 4.1g/dL, 아스파르테이트아미노전달효소 125U/L, 알라닌아미노전달효소 154U/L, 알칼리인산분해효소 93U/L, 트랜스페린 포화도 32% (참고치, 22-46%), HBsAg(-) anti-HBs(+), anti-HCV (-), IgM anti-HAV (-), IgG anti-HAV(+), 항핵항체 1:40 양성
+① Prednisolone
+② Ursodeoxycholic acid
+③ Obeticholic acid
+④ Cholestyramine
+⑤ Weight loss
+답 : ⑤
+혈액검사결과를 보면 바이러스성 만성 간염은 배제할 수 있습니다. 음주력이 없으므로 알코올성 간질환도 배제할 수 있습니다. 환자의 BMI를 계산해보면 34.29이고, 초음파 사진에서 간이 콩팥보다 밝게 보이는 hyper-echoic fatty liver 소견을 통해 비알코올성 지방간염이 의심됩니다. 치료는 체중 감량, 운동입니다.
+(*ANA 1:40은 정상 수치에 속합니다.)
+수업시간에 직접 다루진 않았지만 20년도 퀴즈, 이전 기출에 유사한 문제가 출제됐습니다.
+이전년도 학습부 이론을 첨부합니다.
+6. Nonalcoholic fatty liver disease (NAFLD)
+2) 진단 “elimination"
+- NAFLD는 metabolic risk factor(비만, 당뇨)를 가지거나 fatty infiltration을 보이는 간 영상(초음파, CT, MRI)을 얻은 사람이 무증상적으로 aminotransferase level이 상승할 때 의심할 만 하다.
+- 제외
+• 알코올 섭취 과거력 없어야한다.
+• amiodarone, methotrexate, tamoxifen과 같은 steatogenic 약물에 대한 노출 없어야한다.
+• 바이러스성 B형 or C형 간염과 같은 다른 간질환이 없어야 한다.
+3) 위험인자
+• 비만
+• 2형 당뇨
+• 대사 증후군 (systemic hypertension, dyslipidemia, hyperuricemia/gout, cardiovascular disease)
+• dyslipidemia
+• 기타 합병증 : 다낭성 난소 증후군(PCOS), 갑상선 기증 항진증(Hyperthyroidism), hypopituitarism 및 수면 무호흡증
+4) Staging
+• Abdominal imaging은 어떤 NAFLD 환자가 liver cell death, inflammation과 연관돼있는지 알아낼 수 없음. → ultrasound(first choice), MRI(가장 정확)
+• staging을 해야하는 이유
+: 환자가 ALP가 높고 non-alcoholic fatty liver가 의심되는데, fatty liver상태인지 steatohepatitis 상태인지를
+알아야 이 환자가 향후에 cirrhosis로 가는지, 살 빼고 운동하는 것에서 멈추는 건지 구별.
+• NASH를 진단하는 특정 혈액검사는 아직 없다.
+→ ELF score, BARD score, NALFD fibrosis score, APRI score
+20년도 퀴즈
+학습부와 구글을 참고해 해설을 작성해 보았습니다..
+① IgM anti-HAV가 음성이기 때문에 급성 A형 간염 제외,
+② HBsAg가 음성이기 때문에 만성 B형 간염을 제외할 수 있습니다.
+③ 항핵항체(Anti-nuclear ab)를 보고 자가면역간염으로 헷갈릴 수 있으나
+자가면역감염의 진단 기준 score에서 ANA는 1:40이 +1점, 1:80은 +2점, 1:80이상은 +3점으로 책정되어 있습니다.
+(항체가 1:80은 되어야 자가면역간염일 가능성이 훨씬 높다는 말이겠죠?)
+④ 비알코올성 지방간(NAFLD)은
+첫째, 가장 큰 risk factor가 비만이고 (162cm 90kg)
+둘째, 복부초음파에서 fatty liver 소견을 보이고(구글 fatty liver 초음파 사진과 유사)
+셋째, 무증상적으로 aminotransferase level 상승했을 때 의심할 만합니다.
+위 환자는 알코올 섭취 과거력도 없고 약물에 대한 언급도 없으므로 비알코올성 지방간이 유력하다고 생각합니다.
+<22년도 대비 KMLE 中 NAFLD 문제>
+답: 2 1
+답: 4 1 1
+40
+52세 남자가 5일 전부터 소변색이 진해져서 병원에 왔다. 15년간 매일 소주 2병을 마신다고 하였다. 5일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5도였다. 공막은 황달이 있었고, 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액검사 결과는 다음과 같았다. 치료는?
+아스파르테이트아미노전달효소 750U/L, 알라닌아미노전달효소 680U/L, 총빌리루빈 12.8mg/dL, 알부민 3.2g/dL, 감마글루타밀펩티드분해효소 1485 U/L, 프로트롬빈 시간 21.0초 (참고 12.7-15.4), IgG anti-HAV(+), IgM anti-HAV(-), HBsAg(+) anti-HBs(-), IgG anti-HBc(+), HBeAg(-), anti-HBe(+), HBV DNA <12 IU/mL, anti-HCV(-)
+① Interferon
+② Tenofovir
+③ Prednisolone
+④ Cholestyramine
+⑤ Ursodeoxycholic acid
+답 : ③
+장기간 음주력이 있고, γ-GTP 상승, 만성 바이러스 간염 소견은 없으므로 알코올성 간질환으로 진단할 수 있습니다. 알코올성 간질환의 치료는 중증도에 따라 다음과 같이 나눌 수 있습니다:
+severity 大 (Maddrey>32, MELD>21)
+steroid 투여
+(※ GI 출혈, 췌장염, 신부전은 금기)
+severity 小 (Maddrey<32, MELD<21)
+금주, 보존치료
+*Maddrey’s discriminant function:
+위 문제를 Maddrey 공식에 대입해보면 (21-13)x4.6+12.8 > 32 이므로 steroid 치료(prednisolone)를 해야합니다.
+굳이 계산하지 않아도 답은 알 수 있지만 혹시 모르니 알아두세요!
+Ⅰ. Cirrhosis
+추가설명. Cirrhosis and its complications
+4번 문제를 설명하시면서 짚고 넘어간 ppt 내용입니다. 과도한 음주를 지속적으로 이어나가면 다음 순서대로 진행됩니다.
+1) Alcoholic fatty liver
+- Withdrawal of the alcohol
+> Rapid resolution of the clinical illness and histologic lesion
+(Fat disappears within 4 to 8 weeks)
+2) Alcoholic steatohepatitis
+- Critically ill patients with alcoholic hepatitis have short-term (30day) mortality rates > 50%
+- Severe alcoholic hepatitis
+: Coagulopathy (prothrombin time > 5s), anemia, serum albumin < 25g/L (2.5g/dL)
+serum bilirubin > 137mol/L (8mg/dL), renal failure, ascites
+3) Severe alcoholic hepatitis 21Pま
+- Maddrey’s discriminant function : 환자의 PT(프로트롬빈시간)와 빌리루빈이 높을 경우 스테로이드를 사용해야 하고, 환자가 LFT가 엄청 높은데 빌리루빈이 안높을 경우 점수가 낮기에 사용하지 않는다.
+4.6 ˟ [PT’s PT – control PT(seconds)] + serum bilirubin(mg/dL)
+poor prognosis ≥32
+- Model for End-Stage Liver Disease (MELD) score ≥ 21 : significant mortal
+ity
+- Lille score > 0.45
+: Use pretreatment variables* plus the change in total bilirubin at day seven of
+glucocorticoids(*creatinine, albumin, prothrombin time, bilirubin)
+> to identify patient unresponsive to therapy
+(일주일 사이에 별 개선이 없는 환자에게 고용량의 스테로이드 사용을 끊기 위해서 시행)
+- 환자의 6개월 생존율(진단의 지표) : Lille model > 0.45이면 25% / Lille model ≤ 0.45이면 75%
+위장관 출혈, 신부전, 췌장염이 없어야하며, pentoxifylline은 사용 안하고 PDS사용
+1. Causes of cirrhosis
+간질환이 진행됨에 따라 나타나는 최종적인 결과
+1) 주요 원인 (cirrhosis는 여러 병들의 공통적인 최종적인 형태일 뿐이고, 아래에 적힌 것들을 정확히 진단한 후 원인을 치료해야 cirrhosis를 막을 수 있다~ 이런 뜻으로만 이해해주세요)
+- Chronic hepatitis B
+- Chronic hepatitis C
+- Alcoholic liver disease
+- Nonalcoholic fatty liver disease (NAFLD)
+2) 부차적 원인
+주요 원인이 배제되었을 때 생각
+- Cholestatic and autoimmune liver disease : Primary biliary cirrhosis, primary sclerosing cholangitis, autoimmune hepatitis
+- Intrahepatic or extrahepatic biliary obstruction : Mechanical obstruction, biliary atresia, cystic fibrosis
+-Metabolic disorders : Hemochromatosis, Wilson disease, a1-antitrypsin deficiency, glycogen storage disease, abetalipoproteinemia, porphyria
+- Hepatic venous outflow obstruction : Budd-Chiari syndrome, veno-occlusive disease, right-sided heart failure
+- Drugs and toxins
+2. Definition
+- Histopathologic 하게 간의 구조상으로 fibrosis가 diffuse하게 process되어 있고, 정상 구조가 비정상적인 nodules들로 바뀌어있는 상태를 의미
+- biopsy를 하여 병리학적으로 진단하는 것이 가장 좋지만 모든 환자를 생검할 순 없기에 임상적으로 증상을 보고 진단한다
+- 무증상에서부터 복수차고 피를 토하고 황달이 오는 등의 final stage 수준의 chronic liver disease의 다양한 증상을 지닌 상태를 모두 포괄하는, 간단히 정의하기엔 너무나 넓은 스펙트럼의 질환이다.
+- 임상적으로 compensated(대상성 간병증, 증상없음) / decompensated(비대상성 간병증, 증상있음)로 나뉜다.
+- decompensated cirrhosis
+: ascites, variceal bleeding, encephalopathy, jaundice가 있는 cirrhosis 17주ま 21Pま
+3. Epidemiology
+- 정확한 incidence나 prevalence는 알 수 없음 (무증상 환자들이 종종 있기 때문에)
+- 질환의 morbidity나 mortality가 높아서 간경변은 굉장히 중요한 질환
+(생산적인 활동을 하는 40~60대에게 영향 끼치므로 사회적으로 중요)
+- 일반적으로 간경변을 생각하면 술 많이 마시는 40~50대 중년의 남성이 떠오른다.
+(생산활동하는 나이!! 회사 다니고.. 술마시고..)
+4. Liver lobule의 구조
+한번 보고 지나가셨습니다.
+portal triad / central v. / hepatic v. / sinusoid 언급
+5. Pathogenesis
+1) 손상 과정
+1. 세포 손상에 따라 inflammatory cell들이 옴
+2. stellate cell을 activation
+3. myofibroblast들이 stellate cell의 자극에 의해 생성
+4. autocrine stimulation통해 과정 반복되면 fibrosis까지 진행
+2) 특징
+- 간손상 지속시 간세포 자체도 형태학적 변화
+- stellate cell activation통해 sinusoid capillarization
+- fenestrae 소실
+- 혈액학적 변화도 나타남
+6. Natural history of cirrhosis
+1) Compensated cirrhosis
+- 만성적 간염에서 진행되어 증상은 없지만 조직학적으로 변형이 나타남
+- 간세포 암이 발생될 확률 높아짐
+- 이 상태에서 decompensated cirrhosis로의 진행을 최대한 늦추는게 중요함
+2) Decompensated cirrhosis
+생존율이 1.6yr로 매우 높은 morbidity, mortality
+- compensated에서 decompensated는 1년에 5~7%가 이환되고, 평균적으로 6년후에 이환된다.
+* compensated / decompensated 둘 다 HCC는 일어날 수 있다.
+- variceal hemorrhage, ascites, encephalopathy, jaundice 등의 합병증을 보임17주ま
+7. Two main consequences of cirrhosis 18Pま 20Pま
+앞으로 보게 될 내용의 전체적인 개요입니다. 꼭 알고계세요! (자체를 시험에 내는건 아님)
+질환이 왜 생겼는지, 치료를 어떻게 할지 머릿속에서 정리하는데 중요한 그림입니다.
+(화살표 따라가면서 그림 읽으셨습니다.)
+SBP : spontaneous bacterial peritonitis / HRS : hepatorenal syndrome
+21년도 퀴즈
+4. 47세 남자가 5일 전부터 얼굴이 노랗게 변해서 왔다. 15년간 매일 소주 2병을 마신다고 하였다. 15일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5도였다. 공막은 황달이 있었고, 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액검사 결과는 다음과 같았다. 치료는?
+아스파르테이트아미노전달효소 750U/L, 알라닌아미노전달효소 680U/L, 총빌리루빈 12.8mg/dL, 알부민 3.2g/dL, 감마글루타밀펩티드분해효소 1485 U/L, 프로트롬빈 시간 21.0초 (참고 12.7-15.4), IgM anti-HAV(-), HBsAg(-), IgM anti-HBc(-), anti-HCV (-)
+①프레드니솔론
+②콜레스티라민
+③옥트레오티드
+④인플릭시맙
+⑤우르소데옥시콜산
+→ 1번. 교수님게서 얼굴이 노랗게 변해서 왔다, 지나친 음주를 지속적으로 했다를 근거로 alcoholic hepatitis이고 이런 경우에 prednisolone을 쓴다. 라고 하시고 바로 넘어가셨습니다. 자세한 풀이는 작년 1Q 기출 51번에 있습니다. (풀이를 해 주시지 않아서 학습부 뒤 기출문제에 넣었습니다 초안기준37p)
+퀴즈 5번 문제를 빨리 넘기시고 지난 수업시간에 알코올과 관련된 부분을 소홀히 했다면서 하신 내용을 여기에 덧붙이겠습니다. (이것도 전반적으로 작년 1Q 51번 관련 이론과 비슷합니다)
+심한 음주를 지속하면 alcoholic fatty liver – alcoholic hepatitis – alcoholic liver cirrhosis로 증상이 악화될 수 있다. 지방간 상태에서 금주를 하게되면 몇 주 사이에 fat이 사라지면서 지방간이 개선될 수 있다. 저번 수업시간에는 severe한 경우에 금주말고 치료가 없다는 듯이 말했지만, severity가 높다고 판단되면 (mDF score>32 / Meld score>21) 스테로이드를 투여하고(GI bledding, pancreatitis가 있는 경우 스테로이드를 쓰면 안된다고 합니다), 그 후 스테로이드 반응에 따른 예후를 예측하기 위해 Lille model을 근거로 판단한 후 반응성이 좋지 않다면 스테로이드 투약을 멈춰야한다. mDF score<32 / Meld score<21 인 경우에는 금주와 보존적치료만 권장된다.
+20년도 기출
+51
+52세 남자가 5일 전부터 얼굴이 노랗게 변해서 왔다. 20년간 매일 소주 1-2병을 마신다고 하였다. 10일 동안 식사는 거의 하지 않고, 술만 마셨다고 하였다. 혈압 110/70 mmHg, 맥박 70회/분, 호흡 16회/분, 체온 36.5도였다. 간이 오른쪽 갈비 아래에서 3cm 너비로 만져졌다. 혈액검사 결과는 다음과 같았다. 치료는?
+백혈구 10,600/mm3(중성구 60%), 혈색소 10.0g/dL, 혈소판 110,000/mm3,
+아스파르테이트아미노전달효소 382 U/L, 알라닌아미노전달효소 171 U/L, 총빌리루빈 17.0 mg/dL,
+감마글루타밀전달효소 650 U/L, 프로트롬빈시간 23초 (참고치, 12.7-15.4), 아밀라제 460 U/dL,
+리파아제 730 U/dL, IgM anti-HAV(-), HBsAg(-), IgM anti-HBc(-), anti-HCV(-), 항핵항체(-)
+① 프레드니솔론
+② 콜레스티라민
+③ 우르소데옥시콜산
+④ 언플릭시맙
+⑤ 금주 후 보존적 치료
+역치 이상의 음주량, AST,ALT, GGTP의 수치를 고려하여 alcoholic steatohepatits로 의심.
+MDF = [23(환자의 PT)-13(정상 PT)]x4.6+17(총 혈청빌리루빈 수치) = 63
+MDF가 32 이상일 때 Severe alcoholic hepatitis로 판단.
+Severer alcoholic hepatitis의 치료제는 steroid
+<22년도 대비 KMLE 中 알코올성 간질환>
+답: 5 1 3
+답: 1 3
+파일이 깨져서 41번은 스샷으로라도 올립니다.
+2020 – 파일 없습니다.
+2019
+36
+34세 남자가 쉽게 피로하다고 병원에 왔다. 평소 술은 마시지 않는다고 하였다. 키 162cm, 몸무게 90kg이었다. 혈액검사 결과는 다음과 같았다. 복부초음파검사 사진이다. 진단은?
+총 빌리루빈 0.75mg/dL, 알부민 4.1g/dL, AST 125U/L, ALT 154 U/L, ALP 93U/L,
+트랜스페린 포화도 43%(참고치, 22~46%), HBsAg(-), anti-HBs(+), anti-HCV(-), IgM anti-HAV(-),
+IgG anti-HAV(+), 항핵항체 1:40 양성
+① 급성 A형 간염
+② 만성 B형 간염
+③ 자가면역간염
+④ 비알코올지방간염
+⑤ 혈색소증(hemochromatosis)
+답 : ➃
+학습부와 구글을 참고해 해설을 작성해 보았습니다..
+① IgM anti-HAV가 음성이기 때문에 급성 A형 간염 제외,
+② HBsAg가 음성이기 때문에 만성 B형 간염을 제외할 수 있습니다.
+③ 항핵항체(Anti-nuclear ab)를 보고 자가면역간염으로 헷갈릴 수 있으나
+자가면역감염의 진단 기준 score에서 ANA는 1:40이 +1점, 1:80은 +2점, 1:80이상은 +3점으로 책정되어 있습니다.
+(항체가 1:80은 되어야 자가면역간염일 가능성이 훨씬 높다는 말이겠죠?)
+④ 비알코올성 지방간(NAFLD)은
+첫째, 가장 큰 risk factor가 비만이고 (162cm 90kg)
+둘째, 복부초음파에서 fatty liver 소견을 보이고(구글 fatty liver 초음파 사진과 유사)
+셋째, 무증상적으로 aminotransferase level 상승했을 때 의심할 만합니다.
+위 환자는 알코올 섭취 과거력도 없고 약물에 대한 언급도 없으므로 비알코올성 지방간이 유력하다고 생각합니다.
+19년도 소화기학 1Q 08번 조주연 교수님
+1. Autoimmune hepatitis : 드물고 중요도가 떨어진다
+1) 특징
+- Autoantibodies (+)
+- Elevated serum immunoglobulins
+- 동반된 자가면역질환이 많다 : Autoimmune thyroiditis, Rheumatoid arthritis(RA), Ulcerative colitis(UC), Membranoproliferative glomerulonephritis(MPGN) 등
+3) 임상증상
+- bimodal한 연령분포 : 15~25 & 45~60
+- 여성에서 더 흔하게 나타난다
+- 뚜렷한 특징
+∙ 젊은 여성~중년여성에서 뚜렷한 hyperglobulinemia와 고역가의 순환 ANA.
+∙ Fatigue, malaise, anorexia, acne, arthralgias, jaundice - common
+∙ Arthritis, maculopapular eruptions, erythema nodosum, colitis, pleurisy, pericarditis, anemia, azotemia, sicca syndrome
+- 예후가 좋지 않은 경우
+∙ 처음 발견했을 때 이미 multi-lobular collapse가 존재하는 경우
+∙ 2주간 치료 후에도 빌리루빈이 개선되지 않는 경우
+4) 진단기준
+Anti-microbial ab
+바이러스성 간염을 의심
+- 진단 기준이 모호하기 때문에 확진이 어렵다.
+다른 질환을 제외(elimination)한 후 autoimmune hepatitis 특징적인 요인이 발견되면 그때 확정
+- scor를 매겨 합산한 점수로 판단.
+: 해당 요인이 자가면역간염일 가능성을 높이는 인자면 점수를 더하고(+), 가능성을 낮추는 인자 면 점수를 뺀다(-)
+- 치료 후 회복(+2), 재발(+3)도 점수에 영향을 미치기 때문에 치료 전 15점 or 치료 후 17점을 넘는 경우 자가면역 질환이라고 진단할 수 있다.
+6. Nonalcoholic fatty liver disease (NAFLD)
+2) 진단 “elimination"
+- NAFLD는 metabolic risk factor(비만, 당뇨)를 가지거나 fatty infiltration을 보이는 간 영상(초음파, CT, MRI)을 얻은 사람이 무증상적으로 aminotransferase level이 상승할 때 의심할 만 하다.
+- 제외
+• 알코올 섭취 과거력 없어야한다.
+• amiodarone, methotrexate, tamoxifen과 같은 steatogenic 약물에 대한 노출 없어야한다.
+• 바이러스성 B형 or C형 간염과 같은 다른 간질환이 없어야 한다.
+3) 위험인자
+• 비만
+• 2형 당뇨
+• 대사 증후군 (systemic hypertension, dyslipidemia, hyperuricemia/gout, cardiovascular disease)
+• dyslipidemia
+• 기타 합병증 : 다낭성 난소 증후군(PCOS), 갑상선 기증 항진증(Hyperthyroidism), hypopituitarism 및 수면 무호흡증
+4) Staging
+• Abdominal imaging은 어떤 NAFLD 환자가 liver cell death, inflammation과 연관돼있는지 알아낼 수 없음. → ultrasound(first choice), MRI(가장 정확)
+• staging을 해야하는 이유
+: 환자가 ALP가 높고 non-alcoholic fatty liver가 의심되는데, fatty liver상태인지 steatohepatitis 상태인지를
+알아야 이 환자가 향후에 cirrhosis로 가는지, 살 빼고 운동하는 것에서 멈추는 건지 구별.
+• NASH를 진단하는 특정 혈액검사는 아직 없다.
+→ ELF score, BARD score, NALFD fibrosis score, APRI score
+2018
+53
+55세 남자가 욕지기로 응급실에 내원하였다. 환자는 매일 소주 3병씩 20년 이상 지속적으로 음주를 하였으며, 최근 2주일 동안은 다른 음식 섭취 없이 음주만 지속하였다고 한다. 내원하여 확인한 검사는 다음과 같다. 본 환자의 단기 생존율을 개선시킬 것으로 기대되는 약제는?
+AST 2100 U/L, ALT 1900 U/L, Total bilirubin 12.5 mg/dL, Albumin 1.8 g/dL,
+PT(INR) 28초(기준치 : 9.5 - 13.5), r-GTP 890 U/L
+① Entecavir
+② Tenofovir
+③ Interferon
+④ Azathioprine
+⑤ Glucocorticoid
+답) ⑤
+해설
+alcohol liver dz.의 risk factor 중 하나인 음주량의 역치는 남성60~80g/day, 여성20-40g/day 씩 10년간 섭취입니다. 위의 환자의 history taking에서 보면 이미 음주량은 역치 이상을 넘기고 있습니다. LFT수치와 history taking으로 위 환자는 PT가 5초를 훨씬 넘기므로 severe alcoholic steatohepatis라고 생각됩니다.
+#18년도 소화기학1 13번 학습부 p.19 (조주연p 한승현)
+Alcoholic steatohepatitis (hepatitis)
+• 10~50%가 5~10년 안에 간경변 발생
+• 스펙트럼이 넓다 : 무증상~ hepatic failure
+• 갑상선종, 황달 및 발열이 급격히 나타남
+• 대부분 수주 또는 수개월 후에 회복함
+• AST, ALT는 대개 2~7배 (드물게> 400 IU) 상승
+• AST/ALT 1
+• MCV(평균적혈구용적), uric acid 증가
+• TNF-α, interleukin-1α, Interleukin-6, 8 증가
+• 알코올성 간염을 함께 가진 치명적인 환자: mortality rates 50 %
+• severity를 나타내는 소견
+: 혈액 응고 장애(PT>5초),고혈압, 빈혈, 혈청 알부민 감소, 혈청 빌리루빈 증가, renal failure, 복수
+Severe alcoholic hepatitis ⇒ steroid를 준다.
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score : 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에
+재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- 6개월 생존 확률 : Lille model ＞ 0.45 → 25% (예후의 지표가 된다)
+Lille model ≤ 0.45 → 85%
+- glucocorticoid는 단기(30일 이내)의 생존률을 올릴 수 있다 (간 자체를 좋게 하지는 못함)
+1) Steatosis (fatty liver)
+2) Hepatitis (inflammation)
+3) Fibrosis (excess collagen deposition)
+4) Cirrhosis (tissue scarring)
+따라서 알코올 성 간경화 환자라면 Alcoholic liver disease의 최종 단계에 도달했다고 볼 수 있습니다.
+해당 부분을 강의하신 조주연 교수님께서 수업 시간에 위와 같은 임상 증상을 열거하시고 그 중 3가지의 경우 대해서 강의를 하셨는데 첫 번째는 steatosis였고 두 번째는 steatohepatitis (hepatitis) 마지막은 Severe alcoholic hepatitis 였습니다. 이 중에서 치료법에 대한 말씀이 있으셨던 부분은 마지막 Severe alcoholic hepatitis에 대한 부분이었고 이 부분도 사실 치료법이라기 보다는 glucocorticoid를 이용한 단기(30일 이내)의 생존률을 올릴 수 있다는 내용이었으므로 이는 간경화(Cirrhosis) 환자에서의 근간이 되는 치료 요법은 아니라고 생각합니다. 그리고 마지막에 알콜성 간질환에 대한 근본적인 치료는 금주라고 말씀하셨으므로 답은 금주가 되겠습니다.
+#18년도 소화기학1 13번 학습부 p.19 (조주연p 한승현)
+5) 임상 증상
+(1) Alcoholic fatty liver (steatosis)
+- 알코올을 많이 섭취하는 사람들의 90%에서 발생 (하루 평균 6잔 이상)
+- 보통 무증상
+- RUQ 불편함, 메스꺼움 및 드물게 황달이 나타날 수 있다
+- 간이 커져서 만져질 수도 있지만 normal consistency
+- 경미한 AST 상승
+- 금주만으로 임상증상 및 조직 병변이 신속하게 좋아진다. (fat disappears within 4 to 8 weeks)
+(2) Alcoholic steatohepatitis (hepatitis)
+• 10~50%가 5~10년 안에 간경변 발생
+• 스펙트럼이 넓다 : 무증상~ hepatic failure
+• 갑상선종, 황달 및 발열이 급격히 나타남
+• 대부분 수주 또는 수개월 후에 회복함
+• AST, ALT는 대개 2~7배 (드물게> 400 IU) 상승
+• AST/ALT 1
+• MCV(평균적혈구용적), uric acid 증가
+• TNF-α, interleukin-1α, Interleukin-6, 8 증가
+• 알코올성 간염을 함께 가진 치명적인 환자: mortality rates 50 %
+• severity를 나타내는 소견
+: 혈액 응고 장애(PT>5초),고혈압, 빈혈, 혈청 알부민 감소, 혈청 빌리루빈 증가, renal failure, 복수
+(3) Severe alcoholic hepatitis ⇒ steroid를 준다
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+⇒ 4.6 x [PT's PT - control PT(seconds)] + serum bilirubin(mg/dL)
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score
+: 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에
+재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- 6개월 생존 확률 : Lille model ＞ 0.45 → 25% (예후의 지표가 된다)
+Lille model ≤ 0.45 → 85%
+- glucocorticoid는 단기(30일 이내)의 생존률을 올릴 수 있다 (간 자체를 좋게 하지는 못함)
+- 기본적인 Rule
+discriminant function≥ 32, MELD score ≥ 21 이면 steroid 약을 사용해보고 일주일 후 재평가
+Lille score를 계산해서 Lille score ＞ 0.45이면 약을 중단하거나 바꾸는 것을 고려한다.
+- steroid 약 금기 : ① infection, ② GI bleeding
+Alcoholic
+hepatitis
+금주, 영양보충
+Discriminant function ≥ 32
+혹은 MELD score ≥ 21
+치료 옵션
+Prednisolone 32mg/day
+Pentoxifylline 400mg
+환자에 GI 출혈이나 감염 없어야 함
+7) 진단 : No single diagnostic test
+1. 병력 및 신체검사 (history가 중요)
+2. 알코올성 지방간 및 간염의 실험실 진단
+3. 영상 : 복부 초음파
+4. liver biopsy : gold standard
+8) 치료 : 금주
+#18년도 소화기학1 13번 학습부 p.14-15 (조주연p 한승현)
+4) 치료
+① 즉시 약제 중단
+② supportive care가 동반됨
+③ 해독제가 있으면 준다.
+- acetaminophen : N-acetylcysteine 사용
+- 독버섯(Amanita poisoning) : Penicillin, thioctic acid 사용
+④ 심각한 급성 or 독소 때문에 생긴 liver failure 때는 liver transplantation
+⑤ corticosteroid는 고려하지 않는다.
+5) 간독성을 일으키는 약물
+(1) Acetaminophen
+- 특징
+·acute liver failure의 가장 흔한 원인
+·renal failure와 동반될 수 있다.
+·single 10-15g 용량 : 간독성 일으킬 수 있음 (25g 이상은 급격한 hepatitis)
+- 임상 증상
+·초기(4-12시간 후) : 구역질, 구토, 설사, 복통, short
+·24-48시간 후 : 간 손상이 명확해짐
+·3-5일 후 : Maximal abnormality 간부전, 신부전, 심근 손상 등 심각한 증상이 나타남
+- 치료
+·혈중 농도는 간 손상의 중증도와 관련이 있다.
+→ 섭취 4 시간 후 level300μg/mL : 심각한 손상 발생 예측
+level150μg/mL : 간 손상이 거의 없음
+·위세척과 보조요법이 중요하다.
+·activated charcoal 또는 cholestryamine이 남은 약물이 더 이상 흡수되는 것을 막아준다
+(30분 안에 하지 않으면 별로 효과가 없다)
+·sulfhydryl compounds(cysteamine, cysteine, or N-acetylcysteine 등)을 주면 대사하는데 제한을
+주기 때문에 효과가 있다. (8시간 안에 해야 하고, 24-36시간이 지나면 효과가 없다.)
+·LT를 고려할 수 있다.
+- 예후
+·대부분 간 손상 없이 완전히 회복된다. (Expected survival rates80%)
+·하지만 지연되거나 재발하는 경우 hepatitis, cirrhosis로 진행될 수 있다
+<Chronic hepatitis>
+50. 만성 C형 간염 진행인자가 아닌 것은?
+① 고령 ② 남성 ③ 비만 ④ 술 ⑤ HCV RNA
+답) ⑤
+[참고] 49. 다음 중 B형 간염 환자의 예후에 가장 영향을 미치는 것은?
+① 고령 ② 남성 ③ 비만 ④ 술 ⑤ HBV DNA
+답) ⑤
+(학습부 3p) Disease Course of HCV Infection (그림 중요)
+– 만성화가 가장 많이 되는 virus (85%) 18Pま
+(HBV가 워낙 많아서 착각하기 쉽다. B형 간염이 만성화 되는데 중요한 인자는 Age)
+– HCV RNA level 과 HCV genotype은 severity와 무관하다.
+(HBV는 HBV DNA level과 Histology가 주요 예후 인자)
+57. Pegylated interferone의 금기증이 아닌 것은?
+① 신부전증 ② 정신질환 ③ 간경변 ④ 면역저하자 ⑤ 장기이식자
+답) ①
+(학습부 6-7p)
+Peg-IFN/RBV 금기
+·Decompensated liver disease
+·Renal failure
+·Severe immunosuppression
+·Solid organ transplantation
+·Cytopenia
+·Severe psychiatric disease
+·Active substance abuse
+IFN 와 Peg-IFN의 부작용
+Flu-like symptoms
+Fever, Myalgia
+Hematologic
+Anemia, Leukopenia, Thrombocytopenia
+Thyroid
+Hyper/Hypothyroidism
+Metabolic
+Hyperglycemia, Hypertriglyceridemia
+Psychiatric
+Depression, Anxiety, Alopecia
+Gastrointestinal
+Diarrhea, Abdominal pain, Nausea, Vomiting
+Allergy
+Injection site reaction
+주관식 45.
+만성 C형 간염 환자에 대해서 치료 종료 12-24주 후에 HCV RNA를 확인했을 때, 바이러스가 검출되지 않는 것을 치료 목표로 한다. 이러한 바이러스 반응을 지칭하는 것은?
+답) SVR (Sustained Virologic Response)
+(학습부 5p) C형 간염의 치료 목표
+– Sustained virologic response(SVR) 18Pま
+: 계획된 치료가 끝난 후 HCV RNA가 12~24주 동안 10~20 IU/ml 이하(=검출되지 않음)이면
+이후에도 재발하지 않는다.
+12주간 치료
+투약 종료
+12~24주 후 재검
+검출 안 됨
+검출 안 됨
+SVR
+(평생 검출 안 될 확률 높다)
+<Autoimmune Liver Disease>
+60. 46세 여성이 1년 전 시작된 전신가려움과 피곤을 가지고 내원하였다. Lab test 결과와 그림은 다음과 같다. 치료는?
+AMA (+)
+AST 35 IU/dL
+ALT 40 IU/dL
+total bilirubin 3.5 mg/dL
+direct bilirubin 1.6 mg/dL
+ALP 250 U/L
+r-GTP 520 U/L
+① 스테로이드 ② 디페록사민 ③ 페니실라민 ④ 펜톡시실린 ⑤ UDCA
+답) ⑤
+Lab test 결과를 보면, AST와 ALT는 정상이고 ALP와 빌리루빈이 증가되어 있습니다.
+그리고 결정적으로 AMA가 양성인 것으로 보아 자가면역 간 질환 중에서 primary biliary cirrhosis에 의해 xanthomatosis(황색종증)이 발생한 것을 볼 수 있습니다.
+(학습부 10p) Primary biliary cirrhosis (cholangitis)
+- 작거나 중간 사이즈의 bile duct에 있는 cholangiocyte에서
+portal inflammation과 necrosis가 일어난 것
+⇒ 빌리루빈 배출이 되지 않아 황달이 생긴다.
+- Anti-mitochondrial antibody(AMA) (+) 18Pま
+특이하게 거의 대부분의 환자에서 AMA가 양성이 나온다.
+치료는 스테로이드가 아닌 고용량 UDCA(우루사) 투여
+<Toxin and Drug Induced Liver Disease>
+56. 62세 여성이 피로감을 느꼈고 2개월 전부터 폐결핵을 치료하고 있다.
+간기능 검사에서 AST가 248 IU/dL, ALT가 210 IU/dL 이다. 투약을 중단하거나 바꿔야 하는 약은?
+① Isoniazid ② rifampin ③ ethambutol ④ pyrazinamide ⑤ pyridoxine
+답) ①
+결핵약으로 쓰이는 것 중 간수치를 증가시키는 약물은 isoniazid입니다.
+(학습부 15p) Isoniazid (결핵약)
+·Toxic and idiosyncratic reaction (예측불가)
+·대부분은 self-limited 하지만 adaptive response가 나타나기도 하므로 모니터링이 중요하다
+·6개월까지 latency period가 달라질 수 있다.
+·barbiturates, rifampin, and pyrazinamide와 같은 다른 결핵약과 함께 쓰면 더 위험
+·나이가 많을수록 위험(35yr)
+주관식 46.
+Acetaminophen 과량 복용 시 투여할 수 있는 해독제는?
+답) NAC (N-acetylcysteine)
+Acetaminophen에 사용하는 해독제는 N-acetylcysteine입니다.
+Acetaminophen 치료에 사용되는 activated charcoal이나 cholestyramine 등도 답이 될 수 있을 지는 잘 모르겠으나 복원된 답을 우선으로 하겠습니다.
+(학습부 14p) DILI의 치료
+① 즉시 약제 중단
+② supportive care
+③ 해독제가 있으면 준다.
+- acetaminophen : N-acetylcysteine 사용
+- 독버섯(Amanita poisoning) : Penicillin, thioctic acid 사용
+④ 심각한 급성 or 독소 때문에 생긴 liver failure 때는 liver transplantation
+⑤ corticosteroid는 고려하지 않는다.
+<Alcoholic Liver Disease>
+51. 알코올 간질환 진행인자가 아닌 것은?
+① 성별 ② 지방간 ③ PNPLA3 ④ 술의 종류 ⑤ 만성 C형 간염
+답) ④
+(학습부 17-18p)
+Alcoholic liver disease의 risk factor
+: 양(quantity), 성별, C형 간염, 유전자(PNPLA3), 지방간 - 술의 종류와는 무관!
+주관식 48.
+Severe alcoholic hepatitis에서 단기간 생존을 높이기 위한 약제는?
+답) glucocorticoid
+(학습부 19p)
+glucocorticoid는 단기(30일 이내)의 생존률을 올릴 수 있다 (간 자체를 좋게 하지는 못함)
+severe alcoholic hepatitis에는 steroid제 (glucocorticoid)를 사용합니다.
+주관식 49.
+Severe alcoholic hepatitis의 기본적인 치료방침은?
+답)
+discriminant function≥ 32, MELD score ≥ 21 이면 steroid 약을 사용해보고 일주일 후 재평가
+Lille score를 계산해서 Lille score ＞ 0.45이면 약을 중단하거나 바꾸는 것을 고려한다.
+(학습부 19p) Severe alcoholic hepatitis의 치료
+- severity를 진단할 수 있는 평가법
+① Maddrey's discriminant function : 32점 이상이면 예후가 나쁘다.
+② MELD(Model for End-Stage Liver Disease) score : 21점 이상이면 치사율이 상당하다.
+- Lille score
+: 환자의 severity를 평가하는 것이 아니라, 환자에게 glucocorticoid(steroid)를 주고 일주일 후에
+재평가해서 좋아졌는지를 평가하는 것 (Lille score 0.45 이면 스테로이드 효과가 없는 것)
+- steroid 약 금기 : ① infection, ② GI bleeding
+Alcoholic
+hepatitis
+금주, 영양보충
+Discriminant function ≥ 32
+혹은 MELD score ≥ 21
+치료 옵션
+Prednisolone 32mg/day
+Pentoxifylline 400mg
+환자에 GI 출혈이나 감염 없어야 함
+< 기출문제 > - 김만우p
+이번 학습부 내용으로 못 푸는 문제들이나 동떨어진 개념의 문제들은 제외하였습니다.
+포인트가 비슷한 문제들도 있어 참고용으로 한 번 훑어보는 정도는 괜찮은 것 같습니다.
+Q. 만성 C형간염환자의 pegylated interferon and ribavirin 치료에서 완치 여부를 판정하는데 가장 중요한 반응은?
+① null response
+② early virologic response
+③ rapid virologic response
+④ sustained virologic response
+⑤ end-treatment virologic response
+답) ④
+해설) 만성 C형 감염의 치료 목표는 SVR입니다.
+Q. HCV RNA 양성인 만성C형간염의 항바이러스치료의 치료기간을 결정하는 가장 중요한 항목은?
+① 감염기간
+② 유전자형
+③ 간조직 소견
+④ SNP of IL28B gene
+⑤ aminotransferase level
+답) ②
+해설) genotype 1,4는 48주(1년)간, genotype 2,3은 24주(6개월)간 치료합니다.
+조주연 교수님은 곧 genotype과 상관없는 치료제가 나올 것이라 별로 중요하지 않다고 하셨습니다.
+Q. genotype 1b형인 만성C형간염환자에게 항바이러스치료를 시작하였다. 치료 계속여부를 결정하기 위해 HCV RNA를 검사하는 시기는?
+① 2 주 ② 4 주 ③ 8 주 ④ 12주 ⑤ 24주
+답) ④
+해설) EVR에 관한 내용입니다. 12주에 RNA를 검사하여 완치율을 계산하고 치료를 계속할 것인지 결정하는데, 요즘은 Peg-IFN 대신 DAA와 Ribavirin을 사용해서 시험에 내지 않는다고 하셨습니다.
+Q. rheumatoid arthritis를 앓고 있는 48세 여자가 6개월간 serum ALT 상승이 지속되어 병원에 왔다.
+혈액검사는 albumin 4.3g/dL, AST 260 IU, ALT 450 IU, alkaline phosphatase 76 IU, bilirubin 1.1 mg/dL, HBsAb (+), anti-HCV (-), HCV RNA (-), IgG의 상승소견을 보였다. 다음에 시행할 검사는?
+① HBV DNA ② IgM anti-HAV
+③ ceruloplasmin ④ antinuclear antibody
+⑤ antimitochondrial antibody
+답) ④
+해설) 류마티스 관절염을 갖고 있는 여성이기 때문에 자가면역성 간질환을 의심할 수 있고,
+이를 확인하는 방법은 ANA(antinuclear Ab.), SMA, anti-LKM-1 등을 검출하는 것입니다.
+AMA는 자가면역성 간질환 중 primary biliary cirrhosis에서만 양성으로 검출됩니다.
+Q. 류마티스관절염으로 치료중인 38세 여자가 수개월 전부터 피로와 오심이 나타남. 검사소견은 총단백 9.2g/dL, 알부민 4.5g/dL, AST 890 U, ALT 1,500 U, alkaline phophatase 88 U, 총빌리루빈 1.8 mg/dL, INR 1.0, HBsAg(-) HBsAb(+), HCV RNA(-), anti- HAV(-), 항핵항체 1:320, anti-LKM(-), pANCA(-), 간조직검사에서 interface hapatitis 소견과 plasma cell의 침착, 복부초음파는 특이소견 없음, 가장 좋은 치료는 ?
+① azathioprine
+② glucocorticoid
+③ plsmapheresis
+④ pegylated interferon
+⑤ ursodeoxycholic acid
+답) ②
+해설) 위 문제와 마찬가지로 자가면역 간염이므로 치료제는 corticosteroid 또는 면역억제제(azathioprine)입니다. azathioprine은 단독 사용이 불가능하다고 합니다. 따라서 답은 corticosteroid인 glucocorticoid입니다.
+Q. glucocorticoid의 투여로 치료 효과가 있는 질환은?
+가. primary biliary cirrhosis
+나. severe alcoholic hepatitis
+다. acetaminophen-induced hepatic failure
+라. autoimmune hepatitis
+① 가, 나, 다 ② 가, 다 ③ 나, 라 ④ 라 ⑤ 가, 나, 다, 라
+답) ③
+해설) primary biliary cirrhosis는 steroid가 아닌 고용량의 UDCA를 투여합니다.
+아세트아미노펜으로 인한 간질환에는 NAC를 써야 할 것 같습니다.
+Q. 자가면역간염의 설명이 아닌 것은?
+① 주로 여자에 발생
+② 간조직에는 cytotoxic T cell과 plasma cell이 주로 침착됨
+③ hypergammaglobulinemia
+④ anti-mitochondrial antibody 양성
+⑤ 치료제는 glucocorticoid
+답) ④
+해설) anti-mitochondrial antibody(AMA)는 primary biliary cirrhosis에만 양성입니다.
+Q. 38세의 남자가 피로감으로 병원에 왔다. 음주는 일주일에 맥주 1000 ml 정도이며 복용하는 약물은 없다고 한다. 혈액검사이다. 혈색소 14.2 g/dL, 백혈구 4,500/mm3, 혈소판 120,000/mm3, 알부민 2.9g/dL, 아스파르테이트 아미노전달효소 78U/L, 알라닌 아미노전달효소 120U/L, 알카리 인산분해효소 88 U/L, 총 빌리루빈 1.2 mg/dL. 검사는?
+➀ HBeAg
+➁ anti-HCV
+➂ IgM anti-HAV
+➃ IgM anti-HBc
+➄ anti-nuclear antibody
+답) ➄
+해설) 혈액검사치를 보면 대부분 정상 범위거나 이에 크게 벗어나지 않는 것으로 보아 간 이외의 질환을 의심할 수 있습니다. 자가면역성을 진단하기 위해서는 ANA를 검출해야겠지요.
+Q. autoimmune hepatitis 때 나타나는 autoantibody 가 아닌 것은?
+① antinuclear antibody
+② anti-mitochondrial antibody
+③ anti-smooth muscle antibody
+④ antibody to soluble liver antigen
+⑤ anti-liver-kindney microsomal antibody
+답) ②
+해설) 계속 같은 문제입니다. AMA는 primary biliary cirrhosis에만 양성
+Q. N-acetylcysteine의 투여로 효과가 있는 약물 기인성 간질환은?
+① isoniazid
+② halothane
+③ tetracycline
+④ asprin
+⑤ acetaminophen
+답) ⑤
+해설) NAC는 acetaminophen에 의한 간질환 해독에 사용합니다.
+Q. idiosyncratic reaction으로 간손상을 일으키는 것은?
+① carbon tetrachloride
+② Amanita mushroom
+③ acetaminophen
+④ oral contraceptives
+⑤ halothane
+답) ⑤
+Q. acetaminophen에 의한 간손상의 설명은?
+① isoniazid와 유사한 간손상기전
+② 만성음주자에서는 치료용량에서도 간손상이 나타남
+③ 조직소견은 바이러스간염과 유사
+④ 고열과 발한이 특징적 증상
+⑤ eosinophilia가 흔히 나타남
+답) ②
+Q. acetaminophen의 간독성 발생을 증가시키는 것이 아닌 것은 ?
+① alcohol ② isoniazid ③ starvation ④ cimetidine ⑤ phenobarbital
+답) ④
+해설) cimetidine은 CYP-450을 억제하여 독성 대사물의 생성을 감소시킨다고 합니다.
+Q. FDA에서 권장하는 acetaminophen 의 daily dose 는?
+① 2.25 g ② 3.25 g ③ 4.25 g ④ 5.25 g ⑤ 6.25 g
+답) ②
+Q. 경구 피임제 복용으로 나타날 수 있는 부작용이 아닌 것은?
+① steatohepatitis
+② hepatic adenoma
+③ cholesterol gallstone
+④ intrahepatic cholestasis
+⑤ hepatic vein thrombosis
+답) ①
+Q. ethanol 복용 후 얼굴의 홍조와 tachycardia가 나타날 수 있는데 이러한 증상을 유발시키는 물질은?
+답) acetaldehyde
+Q. 알코올성 간 질환에서 가장 흔한 유형은?
+답) alcoholic fatty liver
+Q. severe alcoholic hepatitis (discriminant function = 36)의 치료 약제 2가지는?
+답) prednisolone(prednisone), pentoxifylline
+Q. sever alcoholic hepatitis는 사망률이 높아 prenedisolone을 치료약제로 사용하는데,
+이때 discriminant function은 몇 점 이상인가?
+답) 32점
+Q. (KMLE) 알코올성 간질환의 발생에 영향을 주는 요인이 아닌 것은?
+① 알코올섭취량
+② 음주기간
+③ 술 종류
+④ 성별
+⑤ 영양 상태
+답) ③
+Q. 40세 남자환자 황달을 주소로 내원, 10년 전부터 하루 소주 3병씩 마신 병력이 있다. 과거력상 특이소견 없었다. 검사상 HBsAg(-), anti-HCV(-), IgM-anti HAV(-), total bilirubin : 15.3mg/dl,
+PT는 8초 이상 지연되었다. 가장 적절한 치료 약물은?
+① Azathioprine
+② Cylosporine
+③ Prednisolone
+④ anti-TNF bloker
+⑤ Colchicine
+답) ③
+해설) Prothrombin time과 빌리루빈 수치를 이용하여 discriminant function을 직접 계산해야 하는 문제입니다. 계산하면 52.1로 32 이상이므로 severe alcoholic hepatitis입니다.
+치료는 prednisolone 또는 스테로이드를 쓸 수 없을 때 pentoxifylline 등을 사용합니다.
+Q. 알콜성 간질환의 소견이 아닌 것은?
+① AST/ALT > 1
+② AST가 10배 이상 증가함
+③ PMNL이 5500/μL 이상이면 severe hepatitis를 의미함
+④ elevated MCV
+⑤ 간조직검사가 알콜성 간염의 중요한 진단방법임
+답) ②
+해설) 알코올성 간 질환에서는 AST, ALT가 경미하게 증가합니다.
+Q. (KMLE) 52세 남자가 우상복부 불쾌감과 피로감을 주소로 내원하였다. 과거 25년간 매일 소주 1병을 마셔왔다고 한다. 신체검진상 특이소견은 없었다.
+anti-HAV IgM(-), HBsAg(-), anti-HBV IgM(-), anti-HBs(+), HCV RNA(-), anti HCV(+)
+γ-GT 168, AST/ALT 340/105 IU/L 일 때, 진단은?
+① 급성 HAV 간염 ② 급성 HBV 간염
+③ 만성 HBV 간염 ④ 만성 HCV 간염
+⑤ 알코올성 간염
+답) ⑤
+Q. (KMLE) 20세 남자가 건강검진에서 발견된 LFT이상으로 내원. 키는 162cm, 체중 82kg, 간이 촉지되었다. 간염 가족력은 없었다. 초음파 상 간에 전반적인 에코 증가 소견이 있었다. 치료는?
+WBC 6,200 Hb 13.4 Plt 235,000
+AST 64 ALT 68
+HBsAg/anti-HBs/anti-HCV(-/-/-) AFP 4.3ng/mL
+① 체중감량 ② IFN ③ Steroid
+④ Penicillin ⑤ UDCA
+답) ①
+해설) BMI가 30 이상인 비만에 간비대가 있으며 AST와 ALT의 경한 증가가 있는 것으로 보아 지방간입니다. 지방간의 치료는 체중 감량입니다.
+Q. 20 % 소주 한 병(360 ml)에 들어있는 pure alcohol의 양은?
+① 약 40 g
+② 약 50 g
+③ 약 60 g
+④ 약 70 g
+⑤ 약 80 g
+답) ③
+(문서 끝. 총 3부)

@@ -1,0 +1,1987 @@
+간담도췌장질환 영상 (2026/07/22)
+소화기학 1Q 시험을 준비하면서 모두 느끼셨겠지만, 김진웅 교수님께서는 강의안의 사진을 중심으로 문제를 출제하시기 때문에, 시험에 한 번이라도 출제되었던 그림은 빨간색 박스로 표시해두었습니다. ★와 26Pま, 빨간색 박스 그림 위주로 빠르게 학습하시길 추천드립니다.
+혹시 모를 탈마를 대비하시고 싶은 분들을 위해 아래 내용을 정리해둡니다.
+역대 기출 통틀어 강의안 별표 슬라이드에서, ‘그대로’ 출제되지 않은 문제는 단 3문제가 있습니다.
+1) HCC와 감별해야 한다고 강조하셨던 hemangioma
+2) HCC MRI arterial phase enhancement 사진 (해당 내용 ★이지만 강의안 슬라이드와 다른 사진)
+3) PDAC 3장 슬라이드 중 2장은 별표, 1장은 비별표인데, 이 1장에서 출제
+요약하자면 결국 ★ 슬라이드가 중요하며, 시간이 널널하신 분들은 별표된 해당 질환 관련 슬라이드는 모두 한 번정도 이해하고 넘어가시면 탈마 대비도 수월할 것 같습니다.
+<검안사항>
+p. 59, 63, 12 26Pま추가 p.50 볼드체 p.43 멘트 삭제 p.20 멘트 빨간색 p.7, 12 멘트 추가 및 오타수정
+<목차>
+1. Imaging of disease
+2. Image Modality
+3. Liver
+1) 간의 해부학 9) Hepatic cyst = Bile duct cyst
+2) Liver disease의 분류 10) Multiple Bile duct cyst
+3) Acute Hepatitis 11) Hemangioma
+4) Liver Cirrhosis★ 12) Giant Hemangioma
+5) Hepatocellular Cancer (HCC)★ 13) Liver Laceration
+6) Fatty liver 14) Pyogenic Hepatic abscess★
+7) Focal Fat Deposition 15) Metastasis
+8) Focal Fat Sparing
+4. Gallbladder
+1) 담도의 해부학
+2) Gallstone★
+3) Acute cholecystitis★
+4) GB Polyp★
+5) Adenomyomatosis
+6) GB Cancer★
+5. Biliary tract
+1) Intrahepatic biliary stone (Hepatolithiasis, Calculi)★
+2) Choledocholithiasis (stone in Extrahepatic duct)★
+3) Acute Cholangitis
+4) Recurrent Pyogenic Cholangitis
+5) Clonorchiasis
+6) Morphologic Classification of Intrahepatic Cholangiocarcinoma(CCC)★
+7) Perihilar Bile Duct Cancer★
+8) distal bile duct cholangiocarcinoma
+9) choledochal cyst
+10) caroli disease★
+6. Pancreas
+1) acute pancreatitis★
+2) chronic pancreatitis★
+3) pancreatic cystic neoplasm
+4) pancreatic cancer★
+7. 기출문제
+25pf) cancer 치료의 첫 번째 원칙은 없애는 것. 전제조건은 정상 조직을 최대한 보존하기.
+inflammation은 정상 조직 보존하고 염증 억제 시키기
+치료 후 평가에 영상이 사용된다.
+1. Imaging of diseases - inflammation과 tumor를 감별할 줄 알아야 함! 22Pま
+수업 전반에 걸쳐 Housefield scale 원리를 적용해 설명하셨습니다.
+뼈 1000 > acute blood 60-90 > soft tissue(일반적인 조직) 30-45 > water 0 > Fat –100
+따라서 fat, water이 생기면 어두워지고, acute blood가 나타나면 밝아집니다.
+본 학습부를 읽는데 도움이 되는 참고사항)
+US에서는 지방이 더 밝게 나타난다.
+US에서는 stone, 지방이 있는 경우 shadowing / 반면 sludge, polyp은 shadowing X
+- Hounsfield unit; CT number 21Pま
+↳ 원리: 공기, 물 지방 soft tissue 뼈, 폐 등을 X-ray로 찍었을 때 X-ray 흡수하는 정도 다름
+이 정도에 따라 CT 상에서 다르게 보여짐. (Attenuation)
+↳ ex)X-ray 흡수 없이 투과하는 Air 같은 것들은 HU가 -1000으로 분류 (가장 검게 보임)
+ex)X-ray 투과 없이 흡수하는 뼈나 metal 등은 HU가 높음 (하얗게 보임)
+ex)물은 0으로 계산됨
+⇒ 이 차이를 통해 각 부분의 성분이 무엇인지 알 수 있다.
+⇒ 위의 그림에서 물, soft tissue의 수치 언급하셨습니다. 22Pま(시험에 냈다고 하심. 이외에도 뒤쪽에서 fat 등의 HU를 자꾸 물어보셨음)
+* Hemorrhage와 Ascites 25) 이미 배웠을 것, 자세히 설명 안하겠다.
+- 밝게 보이는 부분 (노란 별표)은 출혈, 어둡게 보이는 부분 (파란 별표)은 복수이다.
+- 출혈은 고음영 (교수님-50~60HU, 강의안-60~90HU), 체액은 저음영 (0HU)으로 보인다.
+attenuation(감쇠)의 차이다.
+- 위 사진들은 liver cirrhosis로 인한 복수, liver laceration으로 인한 hemorrhage
+* Inflammation 25) 저번 시간에 했으므로 넘어감
+염증은 물과 염증세포의 이동임을 잊지 말 것! 25Pま
+- 피부발적: (물과 염증세포가 병변으로 이동하였기 때문) 21,22Pま오늘 수업 중 여러 번 강조!
+pf) 모기물려서 빨갛게 부은 것 떠올려보기
+- 물이 증가함에 따라 soft tissue의 CT number가 낮아짐 (soft tissue > water > fat -100)
+→ 정상(하얀 박스)에 비해 enterocolitis(초록 박스) 연조직 부분은 CT 상에서 색 어두워짐
++ bowel wall이 두꺼워지고, mesentery 혈관 swelling
++ fat이 있던 부위는 물이 증가하면서 정상보다 CT 상에서 밝아짐
+- mucosa는 혈액이 많아 enhance 되게 나온다. enhance가 되지 않았다면 ischemia 상태
+- spleen은 면역 세포를 키우는 곳이라 균주가 잘 침투되지 않는다.
+→ 염증이 일어나지 않아 웬만하면 농양이 생기지 않음
+간의 경우 염증이 생기면 안쪽에 괴사 일어나서 농양 발생
+* Inflammation과 Tumor (왼쪽 - inflammation / 오른쪽 – tumor)
++ inflammation 예시: liver portal triad의 necrosis, inflammation
+↳ 염증세포가 오며 정상 육각형구조가 necrosis, 염증세포가 gradation하게 존재해(=내부에 정상세포가 존재함) 경계를 그리기 어려움, 물이 많아지므로 어두워짐 (뒤에서 반복설명하시는 내용을 합쳐서 작성했습니다.)
++ Tumor 예시: Cholangiocarcinoma 사진
+↳ 내부에 정상인 세포가 없어 경계가 매끈하진 않지만, 구분할 수 있게 보인다. 모양은 irregular lobulation, 위의 오른쪽 사진은 종양인데, 경계가 매끈하지는 않아도 우리가 경계를 그려볼 수는 있다. (구분할 수 있다).
+⇒ 염증: 경계 안 보임, 경계를 그리기 어려움 / 종양: 경계 보임, 경계를 그릴 수 있음 22,23,26Pま ⇒ 가장 큰 차이!
+* 공기배증, 기복증 Pneumoperitoneum 25, 26) 넘어감
+- 양성 궤양(하늘색 화살표) : 점막하 부종으로 조영 증강 되지 않는 위벽 비후와 궤양
+- 위의 천공소견 : 유리 가스, 주위에 염증성 변화, 기복증(노란색 화살표)
+* 고음영 : 뼈, foreign body, 결석, 석회화, metal 등 25, 26) 넘어감
+- 왼쪽 사진 : colon wall 뚫고 나온 치킨 뼈가 고음영으로 나타남
+- 중간 사진 : calcium 성분 결석이 fistula 생기면서 내려옴 → ileus
+- 오른쪽 사진 : metal(캡슐 내시경)로, 너무 밝다보니(3000 정도) 하얀 음영이 굴절되어 물질의 왼쪽 부분에는 artifact가 보인다.
+2. Imaging modality 26) 넘어감
+25) 복부와 다른 장기의 차이 : 복부는 영상의학에서 쓰이는 모든 기기를 사용
+- T1/T2 강조영상, 조영 증강 영상 있음
+- CT와 유사하게 각 혈관 phase(동맥기, 문맥기, 지연기) + hepatobiliary phase(간담도기) 영상 찍음.
+- T1 강조영상: fat이 하얗게 보임
+- T2 강조영상: fluid가 하얗게 보임 fat도 하얗게 보이기는 한다.
+: 대부분 병변은 fluid가 들어와 T2 강조영상에서 하얗게 high intensity로 보임
+- Gadoxetic acid: 간에서 쓰는 특이한 조영제, hepatocyte로 특이적으로 들어간다.
+보통의 조영제는 kidney로 배설되지만, 이건 간담도계로 배설되기 때문이다.
+조영제가 안 들어간 곳을 보고 병변을 파악한다.
+- 자기장을 걸어 수소이온을 이용한 검사방법. 연부조직을 잘 구분해내서 감별진단에 유용하다.
+3. Liver
+1) 간의 해부학 25) 나중에 배우라고 하시고 간단히 설명
+- liver를 위와 아래로 나누는 기준은 portal v. 21Pま22Pま bile duct는 portal vein을 따라간다.
+- Rt. Hepatic lobe와 Lt. hepatic lobe로 나뉨 – resection의 기준
+(기준은 ➀ IVC, ➁ fissure for GB (Cantlie line), ➂ Middle hepatic v.)
+- 1번 caudate lobe(가운데 center)를 기준으로 시계방향으로 돌려서 1~8까지 번호를 매김
+- 5번 뒤가 6번, 8번 뒤가 7번이 된다. (시계방향으로 돌렸기 때문)
+- 경계 : portal v. / IVC / hepatic v.
+25검) 경계를 이루는 구조물에 대해서 반복 설명하시면서도 hepatic v.을 뭉뚱그려서 얘기하고 자꾸 최남규 교수님이 설명하실거라고 그러는데 피마인지 아닌지 모르겠습니다. 강의안 사진에 잘 나와있으니 이거 기준으로 보시는게 좋을 것 같습니다..
+빨간 선이 portal v.
+상단왼쪽에서부터 점점 아래 level의 CT(A,B,C,D 순). 8번 아래 5번, 7번 아래 6번, 4a 밑에 4b번, 2번 아래가 3번.
+- 책에서 잘못 나눠놨다고 언급. 빨간색으로 고쳤듯 3번이 맞다 (portal v br보다 위쪽이 2번) pf) 이 segment들을 구별하라는 시험 문제는 안 낼거고~
+: segment는 알고 있어야 한다. 실제 임상에서 S7(segment 7) 등으로 말하기 때문.
+25) axial 단면 사진, 간단히 번호만 언급
+간의 경계에 대해 다시 한번 언급하셨습니다. - portal v. / IVC / hepatic v.
+2) Liver disease의 분류
+liver의 기능: 해독, 응고인자 및 albumin 합성, bile을 만드는 소화기관, 지방과 glycogen 저장
+liver에 질환이 생기면 위의 기능에 문제가 발생
+➀ Diffuse Hepatic disease
+- hepatitis (m/c) : A형은 별 문제가 되지 않음.
+B,C형은 치료가 잘 되지 않고 영구적인 손상을 일으킬 수 있음 → cancer
+- fatty liver :
+glucose 섭취 시 대부분 glycogen으로 저장 (20%를 liver, 나머지는 근육에 축적 - sarcoplasm)
+glycogen 저장용량이 포화 시 지방으로 치환되어 축적, 지방간이 생김. 25) 기전은 시험 x
+지방간은 당뇨, 고혈압을 비롯한 여러 가지 질환들을 일으키므로 지표로 사용
+25pf) 세계적으로 30%에 육박하므로 중요한 질환이다.
+➁ Focal Hepatic lesions
+Benign
+- focal fat deposition or sparing :
+지방이 한 군데에만 침착되면 deposition, 그 부분만 침착 안 되면 sparing
+- hepatic cyst (bile duct cyst)
+- biliary hamartomas
+- hemangioma
+- liver laceration
+- hepatic abscess
+Malignant
+- hepatocellular carcinoma (HCC): liver의 hepatocyte에 생김
+- cholangiocarcinoma (CCA): liver의 bile duct에 생김
+- metastasis
+- lymphoma
+3) (Acute) Hepatitis (26 √)
+정상 소견에서 bile duct는 보이지 않음
+- 혈류공급(dual supply가 특징) : hepatic a.(세번째 사진 파란색) 25~30% / 나머지는 portal v.(두번째, 세 번째 사진 빨간색)
+- hepatic a. 없이 portal v.만 supply 한다면 necrosis 될 수 있음
+- portal v.은 echogenic wall(첫번째 사진 파란색)이 존재하나 hepatic v.은 보이지 않음
+- 세 번째 사진 : hepatic a. (파랑), portal v. (빨강), 간문부 (초록)
+- acute hepatitis는 치료하면 대부분 좋아짐, 반복되면 liver cirrhosis로 이어짐
+- 특징 (아래 사진 왼쪽부터)
+➀ 염증이 생겨 물과 염증세포가 이동해 swelling, GB thickening
+(간이 커지면서 간접적인 영향으로 간에 붙은 담낭도 함께 부음)
+➁ 복수, edema, hepatic congestion
+➂ 간문맥에서 LN이 커짐(파란색), 간비대, portal v. 주변 저음영 (빨간색)
+기본적으로 v. 옆에는 lymphatic plexus 존재. 이곳에 edema가 생겨 저음영으로 관찰된다.
+hepatitis는 염증이므로 체액과 염증세포가 이동 → 체액의 이동으로 volume 증가(부음), 물은 HU가 0이므로 어둡게 보이게 된다.
+⇒ 즉 Hepatomegaly, GB wall thickening, Hepatic periportal lucency,
+Periportal LN enlargement, Ascites 등의 소견들이 나타남
+★4) Liver Cirrhosis 21~26Pま21~25ま : 간경화가 일어나지 않는 경우만 reversible하다.
+앞에 varices가 생겨서 나타난 피부 병변.
+spleen의 비대를
+관찰할 수 있다.
+LC = liver cirrhosis
+황달도 관찰할 수 있다.
+간 경화 사진 + B형 간염력 + 전신무력감으로 4년간 출제되었습니다. “시험에 잘 나옵니다”
+25) 문제로 많이 나온다고 하시고 풀이는 진행하지 않으심
+- 간 표면이 매끄럽지 않고 우둘툴툴(재생이 부분부분 반복되기 때문)
+(1) 정의: irreversible hepatocellular injury(반복된 염증)로 인해 fibrosis와 steatosis가 일어나
+cirrhosis 상태에 도달하는 것
+(P曰: 최근에는 이 irreversible 한 change들 중 reversible한 것들도 있다는 게 밝혀짐.
+하지만 전체적으로는 irreversible로 생각)
+(2) 원인 : alcoholic intoxication, HBV, HCV, autoimmune hepatitis 등
+21~25ま아래 사진으로 출제됨 / 관련 소견도 숙지할 것
+fissure
+★ (3) 특징 (각각 해당 번호 사진의 소견) 25Pま
+➀ hepatocyte injury가 계속 지속되면 간이 재생하려는 과정에서 regenerative nodule들 생김
+→ 간 표면이 부드럽지 않고 불규칙한 경계를 보임 (바깥쪽보다 안쪽에서 더 잘 확인 가능)
+25pf) 바깥쪽은 abd. wall이 있어서 안쪽 liver capsule(Glisson’s capsule)이 더 irregular하다.
+➁ 간이 수축되어서 fissure가 넓어짐. 22Pま
+➂ 통상적으로 right가 더 큼. splanchnic flow를 타고 온 독소를 대상으로, detoxification을 더 많이 하는 lobe이기 때문. 하지만 이 경우에는 왼쪽 lobe는 커지고, 오른쪽은 작아짐
+(알콜성 간경화는 반대)
+splenic v.과 mesenteric v.에서 오는 혈류가 섞이지 않고 lamina flow, 즉 층을 형성하여 간으로 들어옴. 그 중 mesenteric v.이 밑에서 옴 → main portal v.을 타고 대부분 오른쪽 lobe로 가게 됨. → 오른쪽 lobe 손상
+⇒ Lobar atrophy/hypertrophy: 간은 오른쪽 lobe이 혈류량이 많아 독성 물질로부터 먼저 손상받는다. 그로 인해 왼쪽 lobe(caudate lobe를 비롯한)는 커지고 오른쪽은 작아지게 된다.
+기능을 compensation 하려고 반대쪽이 커지는 것. 22Pま
+하지만 최종적으로 advanced form이 되면 둘 다 작아진다.
+25설명) right가 left보다 크기가 커서 혈류가 right로 더 많이 간다. 그래서 보통 술 먹으면 right가 더 많이 손상 받으므로 이를 보상하기 위해 왼쪽이 크기가 더 커지는 현상. left lobe는 커지고 right lobe는 심해지면 작아진다.
+➃ 간경화가 있으면 portal v.에서 간으로 혈류가 잘 들어가지 못해서 정체된다.
+portal v.은 크고 뚱뚱해지게 되고, 이로 인해 압력이 증가해서 간문맥 고혈압이 생긴다.
+portal vein은 mesenteric vessel과 splenic vessel에서 혈액을 받는데,
+간문맥 고혈압이 생기면 spleen에 더 높은 압력이 걸리게 된다.
+이로 인해 spleen 쪽의 portal v.이 막히고 커지면서 혈액이 정체되어서 샛길을 찾게 되는데
+이것이 collateral varices
+사진에서 비장의 비대와 varices 관찰 가능
+∴ Splenomegaly나 Splenorenal shunt 동반 가능
+★ Micro/Macronodule 동반 (nodular cirrhosis) 22Pま26Pま
+➀ Liver의 경계가 불규칙함. Caudate lobe, splenic v. 커져 있음.
+➁ Rt. lobe가 Lt. lobe보다 더 작은 것 확인 가능. Contour/atrophy. paraesophageal varix 나타남. (흰색 화살표) surface irregularity
+➂ Collateral vessel 들이 굉장히 발달하여 있음. 복수, splenomegaly 확인
+➃ Ascites가 차 있고, 혈관들 engorgement 나타남.
+➄/➅ 조그마한 결절들이 많이 보임. (macronodular cirrhosis) 재생결절이라고 생각하면 된다
+nodule들이 크게 보이면 macronodular cirrhosis, 작게 보이면 micronodular cirrhosis (이거까지 알 필요 X)
+pf) 간경화는 워낙 많기 때문에 시험문제에 잘 나옵니다~
+★ Portal HTN이 발생하며 여러 Varix들이 생김 25) 이름을 전부 외울 필요는 없지만 esophageal varix와 gastric fundal varix는 국시에 나와서 외우게 될 것
+좌상단, 우상단, 좌하단, 우하단 순서대로 ①~④
+➀ Esophageal varix, Paraesophageal varix
+➁ Gastric fundal varix (검정 화살표)
+- 조영증강 nodule(파란 원)이 HCC를 유발할 수도 있다
+➂ Paraumbilical varix (검정 화살표)
+➃ Splenorenal shunt (빨간 원), 복수, splenomegaly, rupture 일어날 수 있음
+왼쪽 그림) liver가 쪼그라들면서 portal v.이 빵빵해진다. splenic v.에서 portal v.으로 가는 경로도 막히게 되고 spleen도 커지게 되면서 우회하는 여러 가지 다양한 varices가 형성된다. (GEV, LGV, LRV, rectal varices, PUV 등)
+★5) Hepatocellular Cancer (HCC) 20~23ま21,22,25,26Pま시험 냈다고 하심
+arterial phase enhancement인 CT 사진 2번, MRI 사진 2번 출제
+“사진보고 진단 해야한다. 치료방법도 숙지”
+HCC는 간 경화 선행조건 + 영상소견으로 진단
+간경화 있고 결절 있으면 HCC!
+cirrhosis 심해지면 암이 생긴다
+(1) 초음파 (상단): 대부분 hypoechoic이지만 다양할 수 있다
+- 간 내 fat이 얼마나 존재하는가 / 기저질환으로 간경화 상태가 어떤가에 따라 다르게 보임
+(hypo-/iso-/hyper-echoic)다양하게 존재: iso는 절대 시험에 안 나온다.
+HCC는 fat이 있는 경우가 많은데, fat이 있으면 US에서 hyperechoic & shadowing(빨간 원)
+- Mosaic pattern은 특징적 소견 (dysplastic nodule, nodule in nodule, 눈알 모양. Hyper, Hypoechoic 섞임) 21Pま
+⇒ 모자이크 패턴이 존재한다 = fat을 동반하는 HCC일 가능성이 높다!
+‘nodule in nodule이 보이면 HCC다.’라고 생각해도 된다.
+dysplastic nodule: hepatocyte가 계속 재생하다가 dysplasia를 일으킴.
+HCC가 생기게 되면 dysplasia 안에 보이게 된다.
+dysplastic nodule이 보이면 HCC일 확률이 굉장히 높다.
+25초) 말씀을 모호하게 하셔서 찾아보니 간경변과 간암 사이의 중간 단계인 전암성 병변이라고 합니다. 전 학습부에 있었던 nodule in nodule 설명처럼 눈알 모양 사진으로 생각하시면 될 것 같습니다.
+(2) CT (하단) 25Pま여러분이 알아야할 건 초음파가 아닌 CT
+- Arterial phase에서 enhancement가 잘됨 (특징적 소견) 20~23ま21~23Pま
+- fat이 많아서 subcutaneous와 비슷한 정도로 보임
+⇒ fat이 있다(+ 기저질환으로 만성간염이나 간경화가 있을 때) = HCC를 암시하는 소견
+HCC는 angioinvasion이 많다.
+★ (3) CT/MRI 소견 추가 21,22,25,26Pま 25) 별표 쳐져 있죠?, 시험에 나오니까 자면 안돼
+아래 그림과 완전히 일치하지는 않지만, arterial phase enhanced 영상 출제되었습니다.
+- 오른쪽 맨 위 사진) pre에서는 정상조직보다 fat component가 많아서 low attenuation으로 보임
+arterial에서는 조영증강이 굉장히 잘 된다.
+- (1) 간동맥기에서 강한 조영증강 (Enhancement 잘됨, hypervascularity) 20~23ま22Pま
+↳ 이유) 정상 간의 3/4는 portal v.에서, 1/4는 hepatic a.에서 혈류공급 받음 (dual support)
+그와 달리 HCC는 신생조직이므로 대부분 hepatic a.에서 혈류를 공급받음
+⇒ Arterial phase에 조영제가 먼저 들어가 Enhancement
+- (2) Delayed Washout: 반대로 여기에서는 조영제가 부족한 상황!
+문맥기, 지연기에는 간 parenchyma에 비해 어두운 음영을 보임 22Pま
+문맥기, 지연기에서는 portal v. flow가 dominant한데 HCC 부위에서는 portal flow가 적으니 어둡다!
+- (3) 기저질환으로 만성간염이나 간경화 가지고 있음
+⇒ 세 가지 조건을 만족하면 암 중에서 유일하게 조직검사 없이 HCC로 진단 가능
++ T2 강조영상에서는 캡슐을 동반하며 고신호강도 보임. 캡슐 있으면 HCC 가능성 증가. 모든 HCC에서 캡슐이 있는 것은 아님.
+poorly differentiation 하면 캡슐 없음. (더 안 좋은 것)
+22Pま시험문제: 간경화 사진을 주고 Arterial phase 사진을 줌 → HCC
+크기가 2cm 이상이고, 조영증강 했을 때 동맥기에서 enhancement 되고, 지연기에서 어둡게 보인다 → HCC
+↳ 낸다면 이렇게 낼 거라고 하셨습니다.
+치료 : transarterial chemoembolization (hepatic a.를 막음)
+1
+2
+3
+4
+★- 혈관 침범이 매우 흔함, 특히 portal v. (특징적인 소견) 22Pま 26Pま
+“이런 사진과 수술이 시험 문제에 나올 수 있다” : portal v에 tumor가 보인다!
+➀ 간문맥 침범 ➁ 간문맥 침범 ➂ 간정맥 침범 ➃ 간정맥 침범 (위 사진 번호)
+- tumor thrombus가 생기는 것이 특징적 25Pま
+tumor thrombus는 안에 혈관이 발달되어서 enhancement 나타난다. (➂, ➃그림 화살표)
+benign thrombosis는 enhancement가 나타나지 않는다.
+“조영증강이 되는 thrombus가 있으면 HCC구나”
+- 혈관 주변 mass (➂ 왼쪽 그림 화살표 / 화살표 머리 - 혈관)
+이 혈액은 heart를 통해 lung으로 간다. 그래서 여러 증상들이 나타난다. 앞의 시험 문제 사진 참고.
+사진 보고 HCC인 것을 알아야 한다. 단, underlying liver cirrhosis 존재할 때
+26) 넘어가심
+(4) 치료: 고주파 파열 치료술 (RFA)
+- 바늘을 넣고 열을 이용해 태운다
+- 전자기파는 교류 형태 (+,-를 왔다 갔다 한다.)
+- cell membrane에 존재하는 전자는 +쪽으로 이동하는 특성
+(+,-를 왔다 갔다 하므로 전자도 1초에 수만번 이상 왔다갔다 이동하게 된다.)
+- 마찰열이 발생해 온도가 100도까지 올라갈 수 있음
+- 요즘은 RFA electrode를 여러 개 꽂아 주변의 satellite nodule까지 같이 치료
+- 하단 RFA 방식을 이용해 완치된 환자의 간 영상소견
+No-touch 기법
+HCC는 수술이 기본이다! 그렇지만 종양 크기가 작을 때는 RFA 하기도 한다.
+간도 많이 잘라내면 좋지 않으니 30년 전부터 RFA도 시행
+HCC의 치료는? 하고 물어봤을 때 RFA라고 답하면 안 되고 수술이라고 해야 한다!
+25pf) 간이식할 수 있으면 제일 좋고 그게 안되면 잘라내는 수술! 너무 많이 잘라내도 안 좋은데 그때 바늘 넣고 지짐. (RFA)
+26new 사진. 국회 앞에서 발표/강의했다. 그냥 넘어가심
+6) Fatty Liver 26Pま (별표는 없지만 강조하셨습니다. “요즘 지방간이 제일 문제죠”)
+pf) 지방간이 오면 성인병이 온 것. 지방간이 지속되면 15%는 hepatitis, 이 중 15%가 다시 liver cirrhosis가 생길 수 있어 정부에서도 많은 돈을 투자하고 있다. AST/ALT 수치가 올라가면 특히 위험하다.
+1
+2
+3
+4
+(1) CT 소견 22Pま
+➀ (정상) 간은 비장에 비해 비슷하거나 살짝 높은 HU에서 보여야 함 (55-70 HU)
+혈관이 간 실질에 비해 어둡게 보임
+➁ 간의 CT number가 굉장히 낮아져 있음(15HU) ⇒ 지방침착이 심해진 것 (전체가 침착)
+➁/➃ Liver 색이 어두워져 혈관(50-60)이 더 희게 보임 (역전 현상이 일어남)
+⇒ Severe fatty liver 상태 : pseudoangio sign (enhancement도 안 했는데 꼭 한 것 같아서)
+③ Focal fat deposition: 지방이 일부 침착된 경우(노란색 화살표)
+④ FS(Focal fat sparing): 이 부분만 지방 침착이 안 일어난 것(나머지는 다 침착)
+→ 이 두 부분이 tumor로 오인될 수 있기 때문에 중요!
+- 정상적으로 liver의 바깥으로 혈류가 나가려면 hepatic v.을 통해야 하는데 가끔 위치에 따라서 aberrant vein(비정상적 혈관)을 통해 나가게 되면 focal fat deposition / sparing 발생 가능
+* Vessel penetrating sign: 안쪽으로 혈관이 침투하는 것을 통해 정상 조직임을 판별
+(종양과 지방간의 구분법)
+- 혈류의 흐름이 일반적이지 않아 (portal v. → hepatic v.으로 가지 않음) 지방 대사가 비정상적으로 이루어져 생기는 것
+①
+②
+③
+④
+(2) 초음파 25) liver가 kidney에 비해 하얗게 보인다 정도만 아셔도 될 것 같습니다.
+- liver와 kidney는 원래 비슷하게 보임
+➀ (좌)Liver, (우)Kidney (fat이 초음파를 많이 산란, 반사시켜서 지방간은 초음파에서 하얗게 보임)
+➁/➂/➃ 간이 신장에 비해 하얘지는 정도에 따라서 mild, moderate, severe로 구별
+③ portal v. wall이 구분 안 될 정도로 하얗게 되면 moderate
+➃ 더 하얗게 되는 것이 아니라 아래 부분은 검은 부분이 나타남. 지방 침착이 심해서 아래까지 들어가지 못해서 검게 나타난다.
+pf) 요즘에는 도구가 다 좋아져서 이렇게 부정확하게 진단 안함. 수치가 다 나온다.
+7) Focal fat deposition (26 √)– 호발 부위 제외하고는 시험에 안 나옴
+25, 26) 임상적으로 중요하진 않으나 tumor와 혼동이 빈번하다는 것을 알고 있을 것
+1
+2
+3
+4
+5
+6
+(1) 정의: 지방 침착이 일어난 것
+23Pま(2) 호발부위: GB 주위, 4번 Segment 뒤쪽, Falciform lig. 주위, Subcapsular area
+상단 좌측: GB 주위(①) / 상단 우측: falciform lig. 주위(②), fissure 관찰(빨간 원)
+(3) 원인
+: 간에서 Hepatic v.으로 drain 될 때 이 네 부분들은 나머지 부분들과 다른 혈관으로 drain 됨 (aberrent vein)
+⇒ 간의 다른 실질 부분과 지방 축적 정도가 달라짐
+⇒ 따라서, Tumor와 감별이 필요!
+(4) 특징
+- fat은 초음파에서는 하얗고, CT에서는 어둡게 나옴 (이 부분이 지방 침착된 부분)
+- MRI에서는 하얗게 보였다가 (➄) → 간에서 지방 신호를 억제하고 나면 사라짐 (➅)
+- 정상 간에 fat이 쌓인 거라 혈관이 안으로 지나감
+- 모양은 다양하게 생김.
+- Capsule 없음, mass effect 없음(tumor와 다른 점). 치료 필요 없음.
+8) Focal Fat Sparing (26 √)
+(1) 정의: 지방 침착이 이 부분만 안 된 것
+(2) 호발부위: fat deposition과 같은 부위
+(3) 특징
+- 상단①: GB 주변
+- MRI T1 강조영상에서 지방 Suppression 시키면 하얗게 남음=sparing(하단➂: 4번 segment 뒤쪽)
+- 상단②: 8번 segment : common site가 아니라 종양구별이 어려움, 그렇지만 fat으로 감별됨
+- 초음파에서는 까맣게 보임
+- CT를 찍으면 안 보임 (초음파에서 나와서 암인 줄 알고 대형병원으로 전원하는 경우 多)
+↳ 감별법: CT
+Focal fat deposition과 Focal fat sparing이 호발 부위가 아닌 곳에서 생기면 꼭 further workup을 해야 한다! 종양 가능성 있음 22, 26Pま
+9) Hepatic cyst (Bile duct cyst) 25, 26) 넘어감
+⑦
+1
+2
+3
+4
+5
+6
+(1) 초음파 소견 (➀): 굉장히 얇은 wall을 가지고 있고, 뒤쪽으로 acoustic enhancement를 보임
+(2) CT (➁➂): CT에서도 물주머니 때문에 어둡게 보임
+(3) MRI T2WI (➄): 하얗게 보임
++ Benign한 소견! 사진 보면 알아야 함
+25, 26pf) 그냥 bile duct cyst (unilocular cyst). t2에서 bright. 중요한거 아님
+10) Biliary hamartomas (시험에 안 나와)
+정상적으로 연결되어야 할 bile duct가 태생적으로 연결이 안된 부분으로 cyst가 엄청나게 많음
+(1) 초음파소견 (하단): post. sonic enhancement가 많음 (Coarse echotexture, Starry sky)
+cyst가 작으면 cyst는 잘 안 보이고 post. sonic enhancement만 보인다.
+(하단 첫 번째, 두 번째 초음파 사진에서 하얗게 점처럼 보이는 부분)
+25) 외울 필요는 없고 원리가 이렇다
+background가 지방이 많으면 상대적으로 어둡게 보일 수도 있다. (시험 X)
+(2) CT (좌상단): 조그만 cyst들이 multiple로 보임
+(3) MRI T2WI (우상단): bright한 점들이 많이 보임, cyst가 많이 보이는데 이런 과오종은 congenital anomaly(von-Meyenburg complex)와 관련있다.
++ 간경화랑 비슷하게 생겼는데(cirrhosis mimic) 간경화 아님!
+치료는 특별히 필요없음, cancer 생기는 것 아니다!
+11) Hemangioma 21ま(강의안에 없는 CT 사진, 강의안 별표가 아닌 슬라이드 출제)
+HCC와 감별하는 점 때문에 출제하신 것 같습니다.
+특징소견 central fill in appearance / 혈관과 비슷하게 조영증강
+m/c benign hepatoma
+1
+2
+3
+4
+통상적으로 조영증강이 잘된다. vascular space로 조영제가 들어가고 빠져나가지 않기 때문에 차는 속도가 느림 (점점 차 들어가는 양상)
+(1) 특징: vascular space로 이루어져 있음 (내피세포가 안으로 자람) / hyperechoic rim이 특징적 21ま
+(2) 초음파 소견 (사진 번호 참고)
+➀ 기본적으로 산란이나 반사가 많이 일어나 하얗게(hyperechoic) 보임, homogenous한 상태
+- 너무 하얗게 되면 띠나 capsule만 보일 수도 있다.
+- 아래쪽으로 post. sonic enhancement도 관찰된다.
+echogenic 하면서 post. sonic enhancement가 보이는 것이 특징적 (typical 사진)
+➁/➂ background에 따라 isoechoic이나 hypoechoic하게 보이기도 함(우측 두 번째, 세 번째 사진)
+주변이 밝아서 어둡게 보일 수도 있음 (ex. fatty liver)
+➃ Giant Hemangioma: heterogenous하고 aggressive하게 보임
+다양하고 무섭게 보인다, 악성 종양과 혼동 가능 → CT 찍어봐야 한다.
+(3) 특징적 소견 (혈관으로 이루어진 장기라서 조영증강 시 특징적 소견 보임) 22Pま
+(a) Central fill in appreance (맨 위 사진 4가지): 점점 안쪽으로 조영제가 차 들어가는 모습
+(사진 왼쪽에서 오른쪽으로) 동맥기에서 바깥부터 점점 차들어가면서 지연기에서 달덩이처럼 밝게 보이게 된다(빨간색 동그라미).
+cf) HCC : 지연기에서 어둡게 보임 (wash out), 감별 중요!
+(b) Bright dot sign: 조영제가 아예 잘 안 들어가는 곳은 점처럼 나타남 (하늘색 화살표)
+조영제가 차 들어가는 속도가 느림. 점점 차 들어가긴 하지만 시간이 가도 조금밖에 차지 않는다.
+(c) Rapid & Homogenous enhancement : 계속 enhancement 되어 있는 형태가 보인다.
++ T2WI : cystic component가 있기 때문에 bright하게 보인다.
+25검) bright dot sign은 혈류 속도가 느린 곳, rapid & homogenous enhancement는 혈류 속도가 빠른 곳으로 보면 될 것 같습니다.
+(3) 위험도: hemangioma 자체는 문제가 되지 않지만, giant hemangioma의 경우 rupture 위험이 있어서 수술하기도 함
+12) Giant Hemangioma (26 √)
+(1) 특징: 굉장히 크고
+➀ (위 사진) 안쪽 secondary degeneration (ex. myxoid, fibrosis) 된 부분에는 조영제 잘 차지 않아 검게 보임
+➁ (아래 사진) degeneration이 없는 큰 tumor
+⇒ 조영제 차지 않는 부분 없이 점차 조영제가 전체적으로 차 들어감
+(2) HCC와의 차이점
+- HCC: delayed phase에서 washout 소견
+- Giant hemangioma: delayed phase에서 degeneration 된 부분에 조영제 안 차서 검게 보임
+hematoma
+13) Liver Laceration
+(1) 원인: 오토바이, 외상사고 등
+(2) 초음파 소견: liver 내에서 연결이 끊어지고 어둡게(Hypoechoic) 나타남
+(3) CT 소견(왼쪽부터) ➀ irregular low attenuated laceration,
+Enhancement가 안 됨. 바깥쪽으로 Hematoma, hemoperitoneum
+➁ 심한 경우 active bleeding이 있을 수 있음
+➂/➃ Resolving hematoma
+: 시간이 지나면서 점점 hematoma가 흡수되며 healing 되는데
+이 과정에서 hematoma가 fluid처럼 보일 수 있음
+(아물면서 점점 어두워지고 작아짐 → 다 흡수되면 0 HU 됨)
+25pf) acute hemorrhage는 60HU로 시작해서 하루에 3~4씩 떨어진다. 시간이 지나면 물성분처럼 바뀌기 때문에 low attenuation 된다.
+★14) Pyogenic Hepatic abscess 20, 25ま23, 26Pま
+(1) Acute stage
+necrosis
+- 조직소견: 면역반응으로 염증세포들이 정상적인 기질 패턴에 점처럼 찍혀 있음 (진한 보라색)
+: necrosis 주변 진한 부분은 inflammation이 격렬하게 일어나고 있는 부분, 이곳에서 멀어질수록 gradation으로 염증 세포 수 감소, 경계구별 어려움
+1> necrosis가 일어나면 abscess가 되고, 안쪽은 매끈해짐
+2> inflammation cell이 둘러싸면서 동일한 두께의 wall이 형성됨
+⤷ 벌집 모양(Cluster sign), 포도송이가 모인 듯한 같은 특징적 소견) 23Pま
+- MRI소견 (PVP): Cluster sign(+)
+25pf) abscess 초기 단계에 cystic lesion(작은 농양들을 말하시는 것 같아요.)들이 한 곳에 모여 cluster를 이루고 사이사이의 septum이 조영 증강되어 honeycomb 구조를 이룬다고 합니다. abscess는 염증 반응이 일어나기 때문에 주변에 edema가 생겨 상대적으로 어두운 저음영 부위가 생긴다고 합니다.
++ parenchyma에 inflammatory cell이 들어간다.
+- (조직사진) hepatocyte에 염증세포들이 존재(빨간원), 염증세포들이 존재하는 부분이 조영증강이 잘되는 부분
+- (아래 초음파 사진) margin이 불분명하다 → inflammation을 의미
+★ (2) subacute, chronic phase : 바깥쪽(wall 두께 일정) + 안쪽(necrosis로 매끈)
+아래 사진으로 20, 25ま 출제되어 처치를 물어보았습니다.
+“이런 사진을 준 다음 처치를 물어볼 수 있다.” 26Pま
+- 농양의 경계가 점점 분명해짐
+- 안쪽이 괴사 되며 물 성분들(cystic fluid)이 많이 보임, 일부에서는 air가 보이기도 함
+- multilayer로 보이는 경우 (Double target sign) (하늘색과 노란색 화살표)
+: granulation이 있어서 어둡고(하늘 화살표), edema로 인해 주변부도 다시 어두움(노란 화살표)
+↳ Chronic hepatic abscess의 특징적인 소견
+↳ ➀ 면역반응이 진행됨에 따라 granulation tissue로 성벽을 쌓음 (wall up, 하얗게, 하단 좌측)
+조영 증강되는 wall 두께가 일정 (tumor와의 감별점) 25Pま
+25) 조직 사진, double target sign 사진 가리키면서 wall 두께가 일정함을 강조하셨습니다.
++ ➁ 이로 인해 가장 안쪽에는 necrosis가 일어나서 뚜렷해짐. (검게 보임)
++ ➂ 가장 바깥쪽에는 hyperemia (=edema, 검게 보임) 발생
+- 처치: drainage (배액)
+(3) Liver abscess와 Cholangiocarcinoma의 감별 21,22,25,26Pま사진 보고 구분할 수 있겠죠?
+계속 반복했던 염증 vs 암 감별하기
+➀ Cluster sign이 있는가? (있으면 liver abscess)
+➁ Multi-layered enhancement
+↳ Abscess) 안쪽이 초음파 상에서 무언가 fluid가 찬 것처럼 매끈하게 보임 (double layer)
+겉의 capsule도 매끈하게 보이고 주변에 조영증강 된 wall 두께가 일정
+담도암) 안쪽이 tumor cell이라 fluid같이 매끈하게 보이지 않음. wall 두께가 irregular함
+➂ Round or well defined margin
+④ 안쪽의 매끄러움 정도
+⤷ Abscess) 안쪽 매끄러움
+담도암) 매끄럽지 않음. 불균질함
+* CCA of peripheral mass-forming type
++ 담관암은 bile duct가 같이 늘어나 있는 모습이 보임
++ delayed enhancement : fibrosis가 많음 → 혈류가 늦게 도달 → 느리게 조영증강
+ㄴ따라서 점점 차오르는 양상을 띄게 됩니다. 여러 번 반복하여 설명하셨음
+pf) 물질이 조직으로 가는 방법은 크게 2가지가 있음.
+관류(perfusion)와 확산(diffusion) diffusion은 perfusion에 비해 느림.
+fibrosis의 경우 혈관이 거의 없으므로 주로 확산을 통해 조영제가 도달하게 되므로 delayed enhancement가 생기는 것
+25) 담관암은 경계를 그릴 수 있다는 사진. 넘어감
+- Liver abscess (위쪽 사진들)
+: (맨 오른쪽 사진) cluster sign(파란색)이 보이고 wall thickness가 일정(빨간색)
+: abscess는 안쪽 혈관이 없어서 enhancement 되는 부분이 존재하지 않음
+: (맨 오른쪽 사진) cluster sign 부분이 enhancement 된 것처럼 착각할 수 있는데
+실제로 CT number를 측정해보면 enhancement 되지 않았음
+: (왼쪽 초음파 사진) debris가 바닥에 쌓여 있지 않고 환자 기준 우측으로 쌓여 있음
+→ 환자가 decubitus 자세로 누워 있음 (우측이 dependent position, 바닥)
+- Cholangiocarcinoma
+: 잘 보면 안쪽이 enhancement 된 것이 보임(우측 하단 초록색 화살표) - delayed enhancement
+: bile duct 늘어남; cholangiocarcinoma는 biliary epithelium에 생기기 때문,
+뒤에 있는 bile duct들을 다 누르게 되어서 bile duct가 다 늘어나게 된다.
+(necrosis가 일어났다면 안쪽이 enhance가 일어날 수 없어서, 이 경우는 abscess가 아닌 것)
+15) Metastasis 25) “설마 이걸 여러분에게 내겠습니까?”
+영상의학과 의사는 알아야겠지만 여러분이 알 필요는 없다.
+원발암의 조영증강 특성을 갖는다는 점만 기억하기!
+(1) 정의: 다른 조직에서 생긴 암이 간으로 가 전이암이 형성되는 것
+⤷ 온 몸의 cancer는 대부분 간으로 전이됨: gastric, colon, pancreas, GB, RCC, lung, thyroid, breast, melanoma
+(2) 특징(왼쪽 위부터 1,2,3 / 왼쪽 아래부터 4,5,6) : 대부분 어둡지만 melanoma는 MRT1에서 하얗게
+- 초기 primary cancer가 어떤 것이었나에 따라 다르게 나타남
+↳ hypoechoic(➀) 하게 나타날 수도, hyperechoic(➄) 하게 나타날 수도 있음
+↳ bull's eye sign(➃)이나, calcification을 동반(➄)하는 경우도 있음
+↳ 불규칙하게 침윤하는 경우도 있는데 대표적으로 breast cancer(⑥)에서 그렇게 보임
+(cyst처럼 보이기 때문에 cyst와 감별이 필요함)(➂)
+- hypoechoic이 가장 흔한 형태 : 암세포가 전이되어 자라기 시작하면 homogenous 하게 자라서
+계면이 없어 반사가 잘 안 일어난다. 이로 인해 hypoechoic 하게 나타난다.
+- 간은 전이암이 가장 잘 생기는 장기이다(mesenteric a. 때문).
+①
+- 종양의 종류에 따라 다양한 형태가 있을 수 있지만 multiple 하게 보인다는 것이 가장 특징적
+(6번째 사진 빼고 나머지의 공통적인 특징)
+- ①, ② / ③, ④, ⑤: colon의 adenocarcinoma / cholangiocarcinoma
+바깥쪽 조영증강이 잘되고 점점 차 들어가는 양상 (fibrous matrix니까!)
+- ⑥: neuroendocrine carcinoma(NEC); hypervascular metastasis 발생 (많음)
+- ⑦: double target sign 보임
+- ⑧: T2WI에서 하얗게 보임
+⑨: 안에 necrosis여서 주변만 enhance
+- ⑪, ⑫, ⑬: melanoma : 하얗게 보인다
+↳ 조영증강하면 다양한 크기의 multiple한 병변들이 간 양쪽에 발생
+23추가) multiple 하므로 metastasis 생각
+25검) 위 사진은 화질이 좀 떨어져서 올해 강의안 원본 사진도 같이 첨부합니다. 확대해서 보시면 좋을 것 같아요.
+(3) 전이암의 공통적인 특징
+- Meta가 오는 경우는 한 가지만 생기는 것이 아니라 여러 부분에서 동시다발적으로 생김
+대체로 동그란 모양으로 생김 (침윤성은 예외)
+- 전체적으로 hypervascular metastasis의 경우가 많다! (calcification이나, melanoma는 X)
+- 초기에 primary cancer가 어떤 것이었냐에 따라 다르게 나타나고, 대부분 multiple
+- ring like enhancement가 되는 경우가 많음
+→ 이후 delayed phase에는 intratumoral desmoplastic area로 enhancement (차 들어감)
++ 동시에 바깥쪽은 다시 까맣게 바뀜 (peripheral washout sign)
+4. Gallbladder
+liver의 기능 : detoxication, glycogen 저장, 소화액 분비
+소화액 중 bile을 만들어 내는데 이를 gallbladder에 저장
+음식 들어오면 GB 짜서 bile을 bile duct를 통해 내보냄
+→ duodenum에서 합류 → 소화
+1) Biliary duct의 해부학적 구조 25) 넘어감
+GB
+- CHD가 cystic duct와 만나 CBD가 됨.
+- extra hepatic bile duct를 CBD로 말하면 안됨.
+- ampulla에서 pancreatic duct 나옴.
+bile duct는 portal v.을 따라서 진행
+- bile의 경로: 간에서 bile이 만들어짐 → intrahepatic bile duct 통과 → GB에 저장됨
+→ extrahepatic bile duct를 통해 bile release
+- biliary tract: intrahepatic duct ~ extrahepatic duct
+- 큰 duct(CBD, CHD, BD)가 막히면 jaundice가 온다.
+작은 duct가 막히면 담관이 늘어난다 → 해당 부위에서 담즙 생성 감소 → 해당 조직 atrophy
+: 즉 chronic obstruction이 오면 atrophy가 오게 된다.
+★ 2) Gallstone (GB stone) 22,25,26Pま
+stone: shadowingO / sludge: shadowing X
+Sludge
+Stone
+Shadowing
+(1) 초음파 소견 분석(P: 총론에서 다 배우셨죠?)
+Stone
+- 종류 : cholesterol stone, pigment stone
+- abdominal wall, GB wall, GB wall과 liver 사이 hyperechoic zone (하얀 fat layer) 존재
+↳ fat은 계면이 많기 때문에 초음파에서 하얗게 보임
+- bile은 물처럼 nonechoic fluid로 보임
+- sludge 안에 stone이 보임
+↳ stone은 단단한 덩어리로 투과가 안되고 반사가 강하게 일어나 echogenic하게 보임
+↳ stone 뒤쪽은 초음파가 투과를 못해 shadow 생김, 작은 stone은 안 생길 수도
+(post. acoustic/sonic shadowing) 생길 수도 있고 안 생길 수도 있다.
+↳ sludge는 어느 정도 투과가 되기 때문에 shadow 지지는 X
+↳ sludge와 stone은 자세에 따라 움직이는 것이 특징
+↳ calcification이 강하게 될수록 뒤쪽에 shadow가 잘 보임
+- (상단 사진) sandy stone이 GB 위에 있고 뒤쪽으로 shadow 보임
+- 주의할 점
+➀ 담석은 CT보다 초음파가 sensitive 함
+➁ 담석이 의심되나 stone이 안 보이면 자세를 바꾸어보는 것이 중요
+↳ 가끔 stone이 안보이고 조그만 polyp들만 있는 것처럼 보일 수 있음 (아래 좌측)
+↳ 자세를 바꾸면 fundus 쪽, 뒤쪽으로 shadowing이 지는 것 확인 (아래 우측)
+- ① 정상처럼 보이지만 shadow 부분이 보인다 (빨간 원)
+- ② 자세를 바꾸었더니 stone이 보인다 (화살표)
+- 안 보이는 stone들이 있을 수 있으니 position change 하면서 관찰해야 한다.
+(2) CT 소견: stone의 성분에 따라 다르게 보임 (왼쪽부터 1, 2, 3, 4)
+26pf) 시험에는 명확한 소견으로 출제된다.
+➀ 칼슘 성분이 많은 pigment stone은 하얗게 보임 (가장 많은 형태)
+➁ cholesterol stone은 CT 상에서 HU 수치가 fat과 비슷한 radiolucent stone으로 어둡게 보임
+➂, ④ cholesterol과 bile 성분이 같기 때문에 GB 내에 아무것도 없는 것처럼 보이나 bile이 차면 숨겨져 있던 stone들이 보이게 됨
++ 일반적으로는 radiopaque (X선 투과 X) stone이 가장 많고,
+일부 radiolucent (X선 투과 O)나 isolucent stone이 보이기도 함
+25검) 교수님이 잘못 설명하신 것 같아서 추가합니다. 강의안에도 나와있듯이 bile과 cholesterol stone은 성분이 아니라 밀도의 관점에서 보는게 맞는 것 같습니다. 밀도가 비슷하면 CT 상에서 stone과 bile을 구별하기 어렵기 때문에 CT 상으로 담석을 찾지 못하면 초음파를 사용하면 됩니다.
+bile이 차면 숨겨져 있던 stone이 보이게 된다는 말이 의아해서 검색해보니, 초반에는 isodense한 bile과 cholesterol stone이 bile이 점점 농축되어 밀도가 변하면 stone과 대비를 이룬다는 말인 것 같습니다. 또한, stone 표면에 칼슘 등이 침착되면 주변 bile보다 밝게 보여 구분이 가능해진다고 합니다.
+stone 때문에 cancer, cholecystitis가 생길 수 있어서 중요하다!
+★ 3) Acute cholecystitis (26 √) 22ま22,23,25Pま 사진 보면 알겠지? 시험 내야지~
+- stone이 cystic duct를 막아 bile stasis가 나타나면서 염증 발생 → wall thickening
+(1) 증상: RUQ 통증을 호소 (Murphy‘s sign, tenderness), 발열
+(2) 초음파 소견
+- 염증이 생기면 혈액이 많이 공급되어 물 성분(edema)이 많아짐 → GB wall 두꺼워짐(하단 좌측)
+(통상적으로 GB wall 두께 > 3mm 되면 thickening으로 진단)
+- 주변 fat에도 echogenic change가 있음
+- 내부에 sludge가 있게 됨
+- bile duct가 두꺼워짐
+- 컬러 도플러 영상(하단 ②): 혈류량이 증가된 것 확인 (물, inflammation cell들 이동)
+(3) CT 소견 23Pま
+- stone이 radiopaque 하게 보이며, GB wall이 두꺼워져 있음 (하단 3번째 사진)
+- peripheral enhancement, 주변의 하얀 막 23Pま
+: bile이 소화효소이기 때문에 주변을 녹이면서 inflammation 발생
+- GB intraparenchyma에도 arterial phase에 hyperemia 소견 동반 (하단 4번째 사진)
+⇒ acute cholecystitis의 특징적 소견!
+- (상단 오른쪽) 구멍이 생겨서 바깥쪽으로 bile이 새게 됨 (검은색 화살표) → peritonitis
+- (우측 아래)
+- stone 때문에 막혀서 bile stasis, 세균증식으로 문제가 발생
+- 진단 후 적절한 치료를 하지 않으면 perforation 일어날 수 있음
+- (진행 과정) 주변에 fluid가 참 → peripheral enhancement 발생 → pericholecystic abscess
+→ 더 진행 시 GB 내부에 air 관찰됨, 일부에서 GB detect와 stone 동반
+환자가 우상복부 통증, 발열로 오게 됨. 병변 누르면 숨을 못 쉼
+(4) 치료: 수술
+(4) 합병증
+- GB wall에 air가 차는 경우(하단 가운데), 드물지만 당뇨환자에서 볼 수 있다.
+호기성 세균이 GB wall 따라서 생길 수 있음
+→ sepsis로 갈 수 있기 때문에 빨리 수술해야한다.
+- 주변에 농양, lumen에 air, rupture 발견됨
+- 초음파) linear한 echogenic air가 보임 (Reverberation artifact)
+⇒ acute cholecystitis의 합병증인 emphysematous cholecystitis의 특징적 소견
+⇒ 당뇨환자에서 잘 발생
+빨리 수술해야 한다. 폐혈증으로 간다.
+- ENBD 넣은 X-ray 사진(오른쪽) : GB wall에 air가 보인다. (화살표)
+22- 오른쪽 사진 air, 당뇨환자에서 잘 발생, 드물다(가운데 사진 찾기 힘들어서 책에서 갖고 옴)
+언급하셨습니다.
+25) 몰라도 돼. 이렇게 보일 수가 있다.
+★ 4) GB Polyp 22,25,26Pま cancerous change 할 수 있기 때문에 중요
+GB polyp이 있으면 봐야 할 것 - 커지는가 / cancer인가
+(1) GB stone과 감별이 중요 21Pま
+➀ stone과 달리 움직이지 않은 상태로 multiple로 있음
+➁ 모양과 크기가 중요(10mm 넘으면 cancer로 간주, 1cm 넘으면 수술)
+↳ Polypoid(pedunculated): (하단 1번째) 목이 있음, 높이 > 너비 길쭉하다
+크기가 커도 risk 낮음
+↳ Sessile: (하단 2,3번째) 높이 < 너비, 옆으로 길어짐, 더 주의가 필요한 상태 (암 확률이 polypoid에 비해 높다)
+↳ Flat: 높이 < 3mm, 납작한 모양
+25검) 흰 화살표가 pedunculated, 노란 화살표가 sessile인 것 같습니다.
+sessile이 pedunculated보다 예후가 더 안 좋다.
+가장 명확한 단서 : polyp 아래의 GB wall이 두꺼워진 것 → 초기 cancer가 아니다! (stage 올라감)
+(2) 초음파: GB stone과 마찬가지로 초음파에서 훨씬 잘 보임
+- (상단 왼쪽) 매우 큰 polypoid region (3cm 이상) 존재,
+- polyp인줄 알고 수술했는데 역시 cancer
+- (상단 오른쪽) 도플러 US 영상에서 보면 안쪽으로 혈류가 있는 것 보임
+→ cancer가 의심돼서 절제했더니 carcinoma in situ 였음 (크기가 커지면 의심해야)
+(조영제 안 써도 요즘은 기계가 좋아서 이렇게 보임..)
+25) 몰라도 돼 26) 초음파를 할 때는 position change를 꼭 확인해야 한다는 취지로 가져왔다
+➀ GB wall에 붙은 echogenic region이 irregular 하게 보여 암을 의심
+➁ 도플러 US로 보았더니 내부 혈류가 보이지 않았다.
+➂ 자세 이동 시 움직임이 보였다. (사람을 잘 돌려서 볼 것!!)
+⇒ polyp이 아니라 벽에 붙어있던 sludge가 움직인 것
+5) Adenomyomatosis → cancer랑 감별해야한다
+(1) 담관 상피의 구성: biliary epithelium → lamina propria → muscle layer → adventitia
+(submucosa 없음) cf) 식도는 serosa 없음
+(2) 정의: 염증이나 obstruction의 결과로 biliary epithelium이 재생되는 과정에서
+상피가 근육층까지 파고들어(∵submucosa X) 재생되는 과증식성 병변 (invagination)
+⤷이런 모습을 Rokitansky Aschoff sinus(=dilated cyst)라고 부른다.(빨간 원)
+(3) 조직 사진) mucosa 아래로 패인 부분이 생겼고 sinus들이 보임 (아래 경계가 mucosa)
+(4) MRI(가장 오른쪽): 두꺼워져있으며 안에 intralaminal cyst가 있는 것처럼 보임
+(5) 결과
+- 대부분 증상 없음. malignant로 진행될 가능성도 낮아 follow up만 하면 됨
+(cancer와 오인하지 않기 위해 알아야 함, 99% cancer 안 생김 25Pま).
+- diffuse / segment wall thickening 발생
+- Rokitansky Aschoff sinus (= dilated sinus cyst)가 초음파에서 reverberation, comet tail artifact
+형태로 나타나는 것이 특징적임 (echogenic)
+: beam이 조그만 cyst 안에서 양쪽 벽에 부딪히며 형성된 희미한 세로 줄무늬. 이게 전체에 있으면 generalized form, fundus 쪽에만 있으면 localized form.
++ 오른쪽 MRI 사진에서 노란 화살표가 intramural cyst (necklace sign, 목걸이 모양)=> adenomyomatosis
+(6) 3가지 형태로 분류 (각각 옆에는 단면 초음파 사진)
+➀ localized form: fundus에서 나타남(m/c), 안쪽으로 echogenic foci들이 보임,
+smooth wall thickening
+➁ segment form: body에서 나타남, body 부분 좁아져 있고 wall이 두꺼워져 있음
+: wall 안쪽으로 echogenic foci 들이 보임
+: 초음파에서 V shape artifact, comet tail artifact(꼬리)로 관찰됨
+➂ generalized form: 전층 다 invasion 하는 경우
+: Rokitansky Aschoff sinus (= dilated sinus cyst)으로 인해
+reverberation, comet tail artifact가 나타난다.
+: 50% 정도에서는 stone을 동반 가능
+CT에서는 cyst가 안 보이지만 MRI에서는 보이기 때문에 종종 MRI로 확진 검사 시행
+(5) 치료: 보통 malignant potential이 없으므로 그냥 경과 관찰함.
+cancer와 오인하지 말아야 한다!
+★ 6) GB Cancer 22,26Pま 25ま
+- liver에는 liver를 감싸는 hepatic capsule이 있는데, 이것은 Glisson’s capsule로 이어짐
+- GB와 liver는 Glisson's capsule(빨간 선)로 함께 감싸져 있어서 liver로 바로 전이됨
+- GB cancer는 예후가 굉장히 불량하며 빠르게 진단하는 것이 중요함
+- 상단 ②: wall이 두꺼워지고, stone과 조영증강이 잘 안되는 mass 동반, lymph node 커짐, layer destruction, 벽의 두께가 irregular
+- 하단 ②: liver parenchyme invasion
+- 하단 ③: sessile type, under line이 두꺼워진 진행된 type, 모양 irregular, 크기 >1cm
+: Mass replacing GB with LNs 사진) GB가 있어야 할 자리에 mass가 liver와 한 몸이 되어 매우 커져 있는 것을 볼 수 있음
+- advanced GB cancer는 처음에는 GB cancer보다 liver의 종양이 훨씬 커지는 것을 볼 수 있음
+- 우리나라에서 생기는 GB cancer는 둘 중 하나 : stone 있거나 / clonorchiasis 간흡충증
+- GB cancer는 biliary epithelium (mucosa)에 생긴다. muscle layer를 파고 들어갈 수도 있지만 bile duct를 타고 옆으로도 spread 할 수 있다.
+아래는 과거 학습부 내용입니다.
+(1) 특징: 간으로 전이가 쉬움, cystic duct를 타고 가기도 함
+(2) 원인: 대부분 stone (75%) - cancer의 대부분은 chronic inflammation에 의해 생김.
+파괴되고 재생되는 과정에서 cancer가 발생하는 것.
+(3) 여러 가지 형태로 존재
+➀ diffuse wall thickening 하는 형태 (상단 오른쪽)
+- GB벽이 liver와의 경계가 불분명할 정도로 두꺼워져 있음
+↳ 단, adenomyomatosis와는 다르게 전층에서 irregular 하게 두꺼워진 형태
+(염증은 regular, cancer는 irregular)
+↳ 또, adenomyomatosis와 다르게 뒤쪽으로 comet tail artifact가 X
+↳ layer가 구별되지 않고 enhancement가 잘 되는 소견을 보임
+➁ mass replacing GB (하단 4번째) (P: 요즘은 보기 힘들다. 발생 전에 환자가 옴)
+- 이 경우 혈관벽이 focal wall thickening 형태로 두꺼워짐
+- GB 전체가 mass로 가득 차게 됨.
+- GB가 보이지 않고 그 자리 replacing 하는 mass 형태로 보이게 됨
+⇒ GB 전체를 invasion 해서 GB는 lumen처럼 보이는 부분만 남아있음
+- large lymphadenopathy 동반
+- distant metastasis도 할 수 있음
+➂ 일부는 GB 바깥으로도 infiltration 하는 양상
+: 간으로 전이되는 경우는 간을 완전히 파고들어 liver cancer와 감별해야 함
+➃ Polypoid mass
+(P: 이렇게 세 type이 있고 몰라도 되는데, 이렇게 되면 GB wall 이 두꺼워지고, cancer다.)
+위 중간 사진을 보면 GB 자리에 mass가 대신 위치하는 것이 보인다.
++) wall thickening, polypoid mass 언급
+23검) 지금은 이렇게까지 오래 병을 묵혔다가 병원에 오지는 않는다.
+6. Biliary tract
+bile duct는 portal v.의 주행을 정확히 따라간다.
+bile duct = intrahepatic bile duct (IBD) (liver 내에 존재) + extrahepatic bile duct (EBD)
+EBD = common hepatic duct (cystic duct 위쪽) + common bile duct (cystic duct 아래쪽)
+* 간에서 생성된 bile이 rt.hepatic duct와 lt.hepatic duct로 내려오는데,
+lt.hepatic duct는 빙 돌아 내려와야해서 내려오기가 더 어렵다 → lt.hepatic duct가 더 쉽게 막혀서, 일반적으로 lt.segment atrophy가 더 쉽게 오게된다.
+* Pま 암이 생기는 위치에 따라 세 가지로 분류 (유병률에 차이가 있음)
+➀ intrahepatic bile duct에 생긴 것 (10%)
+➁ perihilar bile duct (CHD에 생긴 것) (60%) = Klatskin tour 예후가 안 좋음 (수술 힘들다.)
+↳ 증상이 빨리 나타나 중요한 혈관들을 invasion 할 수 있으므로 치료법이 다름
+➂ distal bile duct (CBD에 생긴 것) (30%)
+잘 생기는 순서로 시험문제가 자주 출제됨.
+★1) intrahepatic biliary stone (hepatolithiasis, calculi) 22,25,26Pま
+25검) 시험문제에 자주 나온다는데 국시 말하시는 것 같습니다. 따로 설명은 안 하고 넘어가셨습니다.
+26) 올해도 마찬가지였습니다. 중요하니까 시험에 많이 나온다고 하셨습니다.
+25) 1,2,3,4 + IgG4-related sclerosing cholangitis 언급
+25검) P曰: “sclerosing cholangitis는 알아야되나..?“ 근데 요새 크론병 환자가 많듯이 IgG4 related sclerosing cholangitis 환자도 많다고 언급하셨습니다. (gemini는 오히려 primary sclerosing cholangitis와 더 연관 있다고 하네요..)
+- pigment stone이 보임.
+(1) 상단 초음파 소견
+- stone이 생기며 옆쪽에 늘어나 있는 bile duct가 보임
+- 안쪽으로 echogenic한 stone과 뒤쪽으로 shadowing이 특징적 소견으로 나타남
+(개수에 따라 다르게 나타남)
+(2) 하단 영상소견
+- 늘어난 bile duct 내부에 stone이 가득 차 간 실질조직이 보이지 않음
+- 뒤쪽에서 stone이 보임
+- CT 상에서 돌은 하얗게 보임
+25) 시험문제(국시인 것 같습니다)에는 초음파 말고 CT 소견을 줄 것! (아래에서 세 번째 사진)
+(3) IHD stones : right IHD를 따라서 radiopaque한 stone 관찰 가능(CT, 오른쪽)
+뒤쪽으로 shadowing 관찰 가능(초음파, 왼쪽)
+(4) 감별을 해야 할 경우: Pneumobilia (P: 잘 몰라도 된다. 비슷하게 보일 수도 있다.)
+- bile duct 내부에 air가 보이는 것
+- CBD에 stone이 있어서 ampulla of vater 있는 곳을 choledochotomy (넓힘)
+→ 넓혀놓은 곳으로 air가 들어오기 시작함 → 반복적 inflammation
+25pf) air는 GI tract에서 오고 normal flora도 같이 들어온다. 따라서 염증 발생
+- air는 위쪽으로 뜨기 때문에 echogenic한 부분이 앞쪽 non-dependent portion에 모여있음
+- 확실히 echogenic한 stone과 달리 일부에서는 shadow가 보이지 않고 투과되기도 함
+- (초음파) 위쪽만 하얗게 보이고 아래는 reverberation artifact
+- 자세를 바꿨을 때 pneumobilia는 확실히 자유롭게 움직임
+(대부분 duct 내 stone 들은 impacted 되어 움직이지 않음)
+- CT 상에서 stone은 radiopaque 하게 보이지만, pneumobilia는 air로 까맣게 보임
+25,26PまCT appearance, US 부분이 ★, pneumobilia DDx 몰라도 됨
+25,26) IHD stones 사진 위주로 보시면 될 것 같습니다.
+★2) Choledocholithiasis (stone in Extrahepatic duct) 22,25,26Pま20,23,25ま
+아래 그림으로 3번 출제되었습니다.
+”이거 보고 뭐냐고 물어보면 뭔지 알아야한다.“
+(1) 영상
+- (좌측 상단) CT 조영증강 전: CBD 내의 impacted radiopaque stone이 보임
+- (우측 상단) 초음파 소견: 늘어나 있는 CBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+- (좌측 하단) CT 조영증강 후: 빨간색 화살표 stone
+23Pま↳ radiopaque stone 주변 염증으로 인한 bile duct wall thickening과 enhancement가 보임
+↳ 위쪽으로 bile duct가 늘어남
+↳ cholangitis가 동반된 것 확인
+- (우측 하단) MRI
+↳ MRI에서 대부분 stone은 (특히 pigment / cholesterol stone은) signal void intensity
+형태로 까맣게 보임
+↳ bile은 물 성분처럼 하얗게 보임
+⇒ extrahepatic bile duct (CBD)에 있는 stone을 볼 수 있음
+- CT에서는 성분에 따라 다르게 보이는데, iso-attenuation (cholesterol)한 경우가 가끔 있음
+AOV
+25pf) 문제에서 물어보는 것은 다음에 해야 할 처치.
+(2) bile sludge: 까맣게 보이는 stone과 달리 회색으로 보임 (shadow 별로 안 생김)
+: 초음파로 보면 더 잘보이고, shadowing이 없는 것 확인 (하단 사진)
+(23p: 잘 몰라도 된다고 하셨습니다.)
+3) Acute Cholangitis
+- 주로 나이 든 사람들에게 발생
+- BD가 늘어나고, 담관 주변으로 조영증강(inflammation)
+- 하단 1,2번째 사진) 오래 진행되었을 때 나타나는 소견으로 완전히 acute는 아님
+- 하단 1번째 사진) 하얗게 보이는 것이 portal v.이고 그 주변으로 bile duct들이 늘어나 있음
+(정상적으로 bile duct는 굉장히 얇아서 안 보여야 하는데 보임 → 막혀서 늘어남)
+- 하단 2번째 사진) bile duct 주변으로 hyperemia 소견
+- 하단 3번째 사진) stone 관찰됨 (노란색 화살표)
+- 하단 5번째 사진) 담관주변으로 조영증강: inflammation으로 hypoechoic
+(1) 특징: 보통 liver 안에서 형성됨 (intrahepatic bile duct)
+(2) 초음파 소견(오른쪽 위): 늘어난 bile duct (통상적으로 보이지 않아야 할 bile duct가 보임)
+: 주변으로 echogenic한 wall이 보임, 얼룩덜룩해 보임
+(3) CT 소견
+- 초음파와 비슷한 형태로 나타남 (늘어난 bile duct, ductal wall enhancement)
+- 간이 duct를 따라서 heterogenous patch enhancement 보임 (특징적 소견)
+(4) 원인
+➀ biliary obstruction
+➁ stone, clonochiasis (간흡충)에 의해 발생
+➂ biliary obstruction에 의해 secondary로 발생
+↳ 간에 AP(arterioportal) shunt가 보일 수 있음
+↳ MRI 상 다음 소견들이 특징적으로 잘 보임
+(a) duct가 늘어남 (b) periportal enhancement echogenicity periportal lucency
+(5) 진단
+➀ 환자에서 Charcot triad (fever/chill, jaundice, abdominal pain) 증상
+➁ Lab에서 leukocytosis 발견
+➂ image finding (위의 영상소견) - 요즘은 이걸로 진단
+⇒ 세 가지 소견을 가지고 특징적으로 급성 담관염 진단
+4) Recurrent Pyogenic Cholangitis (P: Chronic이 따로 없다.) 23Pま
+- (하단 1,2번째) lateral segment atrophy, caudate lobe 커짐, (4번째) CBD stone
+(1) 특징
+- acute cholangitis가 반복적으로 일어나는 경우 recurrent pyogenic cholangitis 발생
+- duct가 늘어나고 biliary cirrhosis, atrophy 보임.
+- 동양인에서 많이 발생.
+- 주로 왼쪽 lobe를 involvement 25Pま
+: 왼쪽 담관이 오른쪽 담관에 비해 더 완만해서 stone에 의해 더 잘 막힘
+(2) Pathogenesis
+- acute cholangitis가 계속 반복해서 발생해 liver의 lobar hypertrophy와 atrophy 동반
+- 계속 염증이 일어나 bile duct wall이 딱딱해지고 늘어남. 이로 인해 scar과 fibrosis가 계속
+반복되면서 bile을 형성하고 분비하는 원기능이 떨어지게 된다.
+이로 인해 liver는 atrophy가 일어나게 되고 이를 보상하기 위해 다른 부위는 커지게 됨
+→ liver의 모양이 lobulation되면서 이상해짐
+- 만성 parenchymal liver disease, 심하면 biliary cirrhosis나 cholagiocarcinoma로도 발전 가능
+(3) 진단: ➀ radiopaque stone이 extra CBD에도 존재
+➁ 안쪽으로도 늘어난 duct의 소견이 있을 경우
+⇒ 전형적으로 recurrent pyogenic cholangitis가 있다고 진단 가능
+(4) 원인: 많은 경우 stone, clonochiasis(간흡충)에 의해 발생
+(5) 영상 소견
+➀ intrahepatic bile duct가 굉장히 심하게 늘어나 있음 (왼쪽, 오른쪽의 뒷부분)
+➁ CT 상에서 radiolucent한 stone이 하얗게 보임 (하단 왼쪽 사진 노란색 화살표)
+➂ MRI 상에서 signal void가 까맣게 보임
+➃ Lt. hepatic lobe의 lat. segment atrophy (하단 왼쪽) / wall이 두꺼워짐 → cancer가 생길 수 있음
+(6) reurrent pyogenic cholangitis의 bile duct에 조영제를 넣어 본 biliary tract 영상 소견
+(cholangiogram)
+- duct의 tone이 떨어지고 wall이 두꺼워짐 → bile duct의 가운데 부분이 늘어나게 됨, 회복 X
+- bile duct가 더 irregular하고, 차 있으며, 끝쪽으로 갈수록 직경이 좁아져야 하는데 늘어나있음
+⤷계속 염증이 생기며 cancer가 생길 수 있다.
+- EBD가 굉장히 늘어나 있고, IBD도 늘어나 있음
+- 끝 가지들이 잘 안 보임 (가지 적은 나무 그루터기처럼 보임) : 특징적 소견
++ 군데군데 조영증강이 안된 부분 (filling defect)가 하얗게 보임
++ decrease in arborization: 나뭇가지가 줄어드는 것처럼 보임
+pf) common duct는 8mm까지가 정상이고 나이가 들거나 cholecystectomy를 하면 10mm까지 정상인데 위 환자는 20mm까지 늘어남 → 매우 비정상
+stone
+(7) 동반증상
+- abscess가 발생한다 (벌집 모양처럼 생겼음 – cluster sign, benign)
+- stone이 거의 항상 동반한다. 25Pま
+- 사진에서 stone 부분에 얼룩덜룩한 부분 확인 가능 – cancer가 생기는 것 (반복되는 염증은
+cancer를 유발한다.)
+(8) Cholangiocarcinoma(CCC)
+- 담관염이 왼쪽에 잘 생기므로 cancer도 왼쪽에 생긴 것을 볼 수 있음
+- 세 번째 사진 peripheral enhancement, 첫 번째 사진 stone, 사진 왼쪽에서 오른쪽으로 갈수록 점점 차 들어가는 양상 언급(아까 언급했던 ADC: cholangiocarcinoma이므로)
+- 정의) cholangitis가 오래되어 liver 표면이 irregular 해지고,
+조영증강을 했을 때 동맥기, 문맥기, 지연기에서 점점 enhance된 mass가 보임
+⇒ 반복적인 염증으로 인한 mass forming cholangiocarcinoma!
++ 안에 fibrotic tissue가 차 있어 느리게 enhance
+- 치료) 주로 recurrent pyogenic cholangitis가 있게 되면 cholangiocarcinoma가 발생 가능하므로
+추적 관찰을 하거나 해당 부분을 절제하는 치료를 해야 함
+- 영상소견)
+➀/➁/➂ CT: radiopaque stone, pneumobilia 보임.
+Rt. intrahepatic bile duct가 보임.
+: 조영증강을 했을 때 근처에 큰 mass가 보이게 됨
+: 조영증강을 할 때 점점 차들어가는 cholangiocarcinoma
+➅ PET-CT: hot uptake가 보임 (악성 종양 cholangiocarcinoma의 증거)
+➃/➄ MR cholangiogram 영상
+: 조영제가 차지 않아 보이는 distal CBD defect, radiopaque stone, biliary stone,
+=> cancer가 있었다. CBD stone이 있었다.
+cholangiocarcinoma가 잘 동반된다.
+bile duct dilatation, pneumobilia가 보임
+: post. segment가 atrophy 되어 있고, 동반된 mass가 있음
+25검)
+recurrent pyogenic cholangitis는 Lt. lobe dominant, stone 동반
+계속 반복되면 cancer 발생 (우리나라에서 cholangiocarcinoma 원인 두 가지 = 간흡충, 돌)
+stone, bile duct wall thickening, 주변에 mass, peripheral enhancement, 점점 차 들어가는 양상
+= recurrent pyogenic cholangitis로 인한 cholangiocarcinoma
+5) Clonorchiasis
+(1) 특징: 우리나라 남부에 많음 (endemic area) 특히 어촌지역 (100% relationship으로 알려짐)
+(2) 학명: Clonorchis sinensis (간흡충) → flukes (trematode)에 속함
+(3) 생활사
+➀ 민물 생선(참게, 삼각지의 송어, 숭어)을 생으로 먹게 되면 몸 안으로 들어옴
+➁ intestine에서 larva(우측 하단 핑크색)까지 자람
+➂ CBD를 통해서 liver로 감
+➃ 1~2mm 몸체가 끼일 때까지 bile duct의 distal (= peripheral) part로 감 (capsule에서 1-1.5cm 되는 정도의 자리)
+⑤ 간흡충이 끼어서 알을 낳고 살기 시작함
+➄ 간흡충이 끼이면서/죽은 뒤 염증을 일으켜 바깥쪽의 bile duct가 늘어남
+↳ recurrent pyogenic cholangitis와는 다르게 distal bile duct가 굉장히 많이 늘어나고,
+가지 수가 많아 보이게 diffuse한 dilatation이 일어남 (too many duct sign)
+↳ cholangiography 시도 굉장히 지저분하게 보임
+⤷한 번 늘어난 bile duct에서 간흡충을 빼낼 수가 없어 회복이 불가함 → 2~30년 지속되다가
+cholangiocarcinoma로 이어지게 됨
+25) 교수님께서 올해 기준으로 산발적으로 말씀하신 부분들을 정리했습니다. 위 생활사는 작년 기준으로 이해에 도움 되실 것 같아 남겨두겠습니다.
+- 외국에서는 생식을 안하기 때문에 잘 안 생기는 질환 (우리나라에 많음)
+- Clonorchis sinensis 간흡충 (기생충) → Clonorchiasis 간흡충증 (질환)
+cf) Paragonimus westermani 폐흡충 → Paragonimiasis 폐흡충증
+- 민물에 서식, 민물 생선이나 민물게 섭취 시 발생
+- 크기) 성충: 3~5mm(width) / fluke (larva 형태): 1~2mm
+- 인체 내로 알이 들어오면 깨지면서 bile duct를 찾아가게 된다 → bile duct를 통해 간으로 이동
+- 간으로 들어갈 때는 크기가 1~2mm의 larva 형태 (5mm 이하의 크기로 들어감)
+- bile duct를 통해 들어갈 때 자기 몸이 끼일 때까지 (들어갈 수 있을 때까지) 들어감 → 이곳에서 알을 낳고 자라게 됨 → 그 후 죽으면 염증이 생김 → 2~30년 지속되면 cancer
+(4) 영상소견
+- 상단③ CT 사진:
+노란색 화살표 = 간흡충이 끼어있는 것, bile duct 늘어나 있음 (회복 X)
+- 상단② 조직 사진: bile duct 내 worm이 보임, bile duct wall이 굉장히 두꺼워짐.
+하단 ②,③: 운이 좋으면 bile duct를 막고 있는 간흡충 성충도 보임
+- 하단④ MRCP) too many duct sign 소견 (안 보여야 할 duct가 늘어나서 너무 많이 보임)
+- filling defect들이 multiple로 있음
+- CT에서 가운데 central duct보다도 peripheral duct가 늘어나 있는 소견을 보임
+(5) Severe infection (MRCP 소견)
+- 상단① too many duct sign ↔ 하단① 정상 bile duct 소견
+- 상단③, 하단④: 움직이고 있는 worm이 관찰됨
+- 하얀색 화살표) clonorchis가 뭉쳐진 것 확인
+- stone도 만들고 cancer도 일으킨다.
+- filling defect
+★6) 간내담관암종 Morphologic Classification of Intrahepatic Cholangiocarcinoma(CCC)
+22,25Pま (전공의한테 별표, 의대생 별표 아님)
+그렇지만 periductal-infiltrating 중요함. 사진 보여주고 진단 물어보기도 한다.
+1. mass forming (맨 위 5가지 사진)
+2. duct 따라 발생하는 periductal infiltrating (가운데 4가지 사진) : 하얀 부분 cancer (빨간 원)
+3. duct 내부를 채우며 생기는 intraductal growing (rare) (맨 아래 4가지 사진)
+25Pま mass-forming, periductal-infiltrating을 알아야 함 ★
+intraductal-growing은 몰라도 된다
+치료는 제거 (surgery가 유일한 치료)
+- 빨간색 원 기준 위쪽이 intrahepatic bile duct, 아래쪽이 common bile duct
+- 빨간색 원 부분 bile duct가 좁아진 것을 확인
+25) 오늘 수업 들었으면 이 정도는 맞아야 한다. (진단을 묻는 문제)
+(1) Mass forming 형태
+- (좌측 하단) mass forming cancer가 생기고 바깥쪽 duct가 늘어난 모습
+- 조영증강 했을 때 바깥쪽부터 점점 차 들어가는 enhancement (fibrous matrix)
+(hemangioma와 다르다. hemangioma는 혈관과 비슷한 정도까지 증가, 엄청 밝다.)
+(2) Periductal - infiltrating 형태
+- bile duct가 늘어나 있고 (상단 ①), 경계가 불분명한 soft tissue (상단 ②)가 있음 (cancer)
+- MRCP cholangiogram이나 MRI에서 peripheral duct가 늘어나 있으면서,
+좁아져 있는 부분이 있고 이 부분에서 enhancement가 일어난 경우
+- 좁아진 부분 duct가 두꺼워져 있고, (하단 ④) 하얗게 보이는 부분이 다 cancer
+중간에 duct가 끊겨져 있음 (하단 ② 노란색 화살표)
+- duct를 따라서 보임
+해당 segment는 atrophy가 됨
+★7) Perihilar bile duct cancer 22Pま 시험에 잘 나온다
+하단 ②,③: bile duct가 두꺼워져 있음
+(1) 정의: Periductal infiltrating CC가 hilum에 생기게 되면 Klatskin tumor라고 함
+(bile duct cancer의 60%)
+(2) Bismuth-Corlette classification : Type에 따라서 다섯 가지로 나눔 25Pま
+26pf) 이걸 보고 cholangiocarcinoma인지 알면된다, stage 감별할 필요 없음
+➀Ⅰ: CHD (빨간색)만 침범한 경우, MRI/CT 소견에서 CHD만 두꺼워져 있음
+➁Ⅱ: CHD가 bile duct로 나누어지는 첫 번째 bifurcation 부위까지 침범하는 경우 (합류 부분)
+➂Ⅲa: 환자 입장에서 Rt. side를 바라보고 치우쳐 있음 (a가 오른쪽을 향함)
+bile duct의 Rt. 쪽의 second bifurcation 부위까지 침범 (오른쪽으로 더 많이 진행)
+➃Ⅲb: 환자 입장에서 Lt. side를 바라보고 치우쳐 있음 (b가 왼쪽을 향함) (23p : 잊어먹진 않겠지?)
+bile duct의 Lt. 쪽의 second bifurcation 부위까지 침범
+➄Ⅳ: 양쪽의 second bifurcation 부위까지 침범한 것
+⇒ 구별하는 이유는 type에 따라 수술법과 병기가 달라지기 때문
+Ⅳ는 수술 못하지만 anatomical variation에 따라 수술하기도 해서 외과와 논의해서 결정함.
+(수술 결정은 외과의사가, 수술 가능 기준을 알려주는 것은 영상의학과 의사가)
+하단 ①,②: 두꺼워진 소견
+8) Distal bile duct cholangiocarcinoma
+- distal CBD가 두꺼워짐 (하단 ①,② 노란색 화살표)
+- benign으로 염증만 있어서 좁아지는 경우와 cancer가 있어서 좁아지는 경우 구별
+✱ benign과 구별되는 distal CBD cholangiocarcinoma의 특징
+➀ delay기에 enhancment가 확실히 되고 벽이 두꺼워져 있는 것 확인
+➁ PET CT에서 uptake가 증가
+③ jaundice가 있으면 cancer (영상소견 말고 benign/malignant를 구분하는 중요 소견)
+: bilirubin이 혈중에서 2이상인지 여부
+⇒ 이 소견을 가진 경우 activity가 있는 mass가 있는 것으로 malignant 한 것
+: 구별하는 게 어렵다보니 구별하는 문제가 나오지는 않고 선지로 나온다.
+25, 26) 다 배웠다고 넘어감
+(뒤에 나오는 부분이지만 개념의 원활한 이해를 위해 앞으로 가져왔습니다.)
+: ➀ intrahepatic bile duct에서는 mass forming type이 가장 많이 생기고
+나머지 위치 ➁ perihilar bile duct와 ➂ distal bile duct에서는
+periductal infiltrating type이 생기는 경우가 많음
+★9) Choledochal cyst 22Pま
+cancer가 생길 수 있어 수술을 해줘야 합니다. 25) 넘기셨습니다.
+- 정상: CBD와 pancreatic duct는 wall 지나고 만나서 sphincter of oddi(muscle)로 둘러싸여 있음
+- 이전에 만나면 pancreatic duct의 압력이 높아 BD가 늘어나 CB로 역류할 수 있음.
+25 설명)
+- common bile duct와 pancreatic duct가 duodenal wall에서 만나 common duct를 이룸 (그림 a), common duct가 길어지게 되면 back flow 발생 → 압력이 높은 pancreatic duct로는 가지 않고
+상대적으로 압력이 낮은 bile duct 쪽으로 역류 → common bile duct가 늘어나게 됨
+- bile duct보다 pancreatic duct의 압력이 더 높은 이유:
+pancreatic duct는 pancreas가 감싸고 있고 bile duct는 주변에 아무것도 없음
+→ 같은 압력이 가해지면 pancreas 안에 있는 pancreatic duct보다 bile duct가 더 잘 늘어난다.
+25검) 설명 조금 수정했습니다.
+26) 올해 교수님은 간단히 설명하셨지만 원리가 잘 정리되어 있어 남겨둡니다.
+(1) 원인: 발생학적인 문제.
+AUPBD (pancreatic duct와 biliary tract가 하나로 합쳐짐)
+: bile duct 쪽이 압력이 더 작아서 그 쪽이 부풀고 역류가 일어남.
+(2) 분류: Todani classification Type 1이 시험문제에 자주 나온다.
+➀Ⅰ. 영상소견(cholangiogram, MR cholangiogram, MRCP)에서 solitary fusiform dilatation 된 것.
+절제해야 한다. common duct만 늘어난 것, m/c
+↳ type 1a 유형 (EHD만 fusiform 하게 dilatation) 하는 경우가 m/c
+➁Ⅱ. 드물게 나타남 diverticulum처럼 나누어진 것
+➂Ⅲ. choledochocele이 있음 → 끝부분 distal CBD에만 주머니 모양으로 늘어나 있음
+➃Ⅳa/b: IHD와 EHD를 다 침범한 경우
+- Ⅳa: IHD와 common duct 사이로 다 같이 늘어난 것
+- Ⅳb: 바깥쪽만 fusiform으로 dilatation 된 경우
+➄Ⅴ.= Calori dz. EHD는 침범 안 하고 IHD만 침범해 bile duct가 dilatation 된 것. stone을 동반하며 수술하기는 어렵다.
+- type 1이 가장 많다.
+- type 1 영상소견 : fusiform dilatation (상단 ①,②)
+- type 3 영상소견 (하단 ②,③) : dilatation, choledochocele 보인다. (→모양 화살표)
+★10) Caroli disease = Choledochal cyst type V 23, 26Pま
+“사진이 예뻐서 시험에 나오기 좋다”
+(1) 특징
+- 간 안쪽에서만 생겨 EHD는 정상범주에 있으면서 IHD는 fusiform segment가 있거나
+multifocal, segmental, saccular dilatation을 보이는 경우 풍선처럼 늘어나고 돌이 보인다.
+- 조영증강했을 때 dot like (점 모양으로) 조영증강되는 것이 특징
+- 많은 경우에서 stone 동반하기도 함 (④ 그림)
+LT만이 유일한 치료
+25) type Ⅱ, IV는 드물다
+26pf) autoimmune disease(PSC 등)은 영상소견이 cholangitis와 overlapping되며, lab finding에 의해 진단되는 경우가 많아 수업시간에 다루지 않았다. 그렇지만 요새는 해당질환자가 증가하고 있어 내년도 수업부터는 다뤄볼까 한다.
+6. Pancreas
+★1) Acute pancreatitis 22,23,26Pま “치료도 원인도 물을 수 있다”
+- 원인: gallstone, alcohol, 요새는 autoimmune disease도 원인으로 증가하고 있다.
+- 알코올의 경우 질환이 심하게 오기 때문에 조심해야 한다.
+hepatic congestion
+★(1) Mild pancreatitis26Pま
+- pancreas 실질이 swelling이 되며 주변과 경계가 불분명해짐
+- 염증이므로 주변에 물 성분이 많아 어두워짐, 사이사이로 차들어가서 물결무늬(상단, 하단 ③)
+- BD도 늘어날 수 있음
+⇒ interstial (edematous) pancreatitis라고 부름
+- pancreas는 인체에서 가장 강력한 소화효소를 내보내는 장기
+- pancreatitis가 위험한 이유:
+pancreatic enzyme이 새면 protein을 녹이는데 주변 구조물을 녹이게 됨.
+=> acute necrotic collection (뒤에 나옴) 아주 심각한 문제들이 생긴다.
+(2) US of Acute pancreatitis (26 √)
+25) stone이나 alcohol로 인해 발생하고 초음파 사진에서 땡땡 부어 있다.
+(1) 특징: pancreas가 swelling, attenuation, 주변으로 물이 참 (normal과 비교)
+(2) 초음파 소견: 물이 많이 있어 어두워지고 부어 있는 소견(echo 감소), 경계 불분명
+- 주변에 돌도 관찰됨 (하단 ③ 노란색 화살표)
+(3) 증상(complication) : pancreatic juice의 누출로 심한 통증, lipase와 amylase 상승
+관을 꽂아 pancreatic juice를 빼는 등의 치료는 하지만 수술은 잘 하지 않는다.
+★(3) Severe pancreatitis 22ま아래 그림 출제
+- 왼쪽 CT) pancreas가 붓고 물이 차고 조영증강이 되고 있음. pancreatic enzyme(단백질 분해 효소)이 밖으로 새나가서 몸을 녹이고 있는 것을 볼 수 있음. (tissue necrosis)
+- pancreatic parenchyma가 necrosis 되며 주변에서 fluid collection이 생김
+- 내부 air가 있는 abscess가 동반될 수도 있음 → drainage를 하거나 수술로써 처치
+- 심각한 정도에 따라 grade를 나눔 (ppt의 표 참조. 교수님이 읽으심).
+★(4) Severe Pancreatitis의 분류 22Pま (성분/시기에 따른 분류. 경과가 다르다.)
+➀ interstitial pancreatitis necrosis가 생기지 않음
+- 내부 성분이 homogeneous fluid (reactive fluid)
+- Acute peripancreatic collection → 4주 지나 wall 생기면 Pseudocyst
+- inflammation 때문에 체액이 이동해서 생긴 것.
+- 경계 분명
+➁ Necrotizing pancreatitis (사실상 더 심각한 상황)
+- 내부 성분이 homogeneous 하지 않고 fluid & nec
+rotic debris (하얗고, 물, 지방 등도 보이고)
+- pancreatic enzyme이 밖으로 빠져나와 주변 조직을 녹이면 acute necrotic collection
+→ 4주 지나 바깥쪽으로 enhanced 된 wall 생기면 walled of necrosis (경과 bad. 치료 어려움)
+- 조직이 녹아서 밝게 보이고, 경계가 불분명
+25,26) 똑같은 사진이라며 넘어감
+- 4주를 기점으로
+acute pancreatic fluid collection -> pseudocyst
+acute necrotizing pancreatitis -> walled of necrosis
+★ 치료 25) 강의안 상 별표지만 타입에 따라 치료가 다르다고 나중에 배운다고 넘어가셨습니다
+: 두 가지 타입의 치료 방법이 다름
+- interstitial edematous pancreatitis: 대증치료
+ㄴ pancreatic pseudocyst가 있으면 (증상이 있을 경우)drain / infection 있으면 surgery
+- necrotizing pancreatitis
+ㄴ acute necrotic collection: 관찰 후 문제가 되거나 장기부전 등이 있으면 drain → 수술
+ㄴ walled-off necrosis: surgery
+: 감염이 되거나 하는 경우에는 수술이나 배농으로 처치
+23검) necrosis가 있으면 빨리 bile juice 제거
+(수업은 하셨으나 이건 내과 내용인데 내가 이걸 시험문제 낼까? 하셔서 회색 처리하겠습니다.)
+22p: 이걸 쓰라고는 안 나오는데 처치를 어떻게 할거냐 하고 넘어가셨습니다)
+★2) Chronic Pancreatitis (26 √) 20,21,23ま22,25,26Pま 시험에 잘나옴!
+동일한 calcification 사진으로 3번 출제되었습니다.
+- calcification 있으면 chronic pancreatitis라고 생각하자!
+25) pancreas 따라 calcification 생긴 사진
+- pancreas atrophy, calcification 사진만 봐도 chronic pancreatitis (특징적 소견) 25Pま
+atrophy가 일어나 실질이 사실상 없는 상태(하단 ②)
+calcification이 생기면 chornic pancreatitis를 간주하고 이에 준한다
+(1) 영상소견 26Pま
+parenchyma atrophy 되었는데도 부어보이고, 주변으로 fluid가 있는 상태 = chornic pancreatitis인데 알코올 중독자가 또 술을 마시며 acute pancreatitis가 겹쳐 생김 (상단 ①)
+ductal dilatation, parenchyma가 아예 없는 상태, ductal stone, calcification (상단 ②)
+- 그 외 cancer로 발전할 수도 있다는 것이 중요
+(2) Pancreaticolith
+: 늘어난 panceratic duct 안에 stone이 있는 경우, stone이 막고 있는 케이스
+: proximal duct에 stone이 있고 duct가 늘어나 있으며, 뒤에 shadowing이 있는 소견
+: parenchyma가 얇아져 있음
+3) Pancreatic Cystic Neoplasm
+26pf) 진단 못해도 괜찮다. 이런게 보인다 정도로만
+- 췌장염도 계속되면 cancer를 일으킨다.
+- pseudocyst: 실제로 cyst 아님. epithelium이 없고 물이 차서 생긴 것.
+이에 반해, neoplasm은 epithelium이 있고 그게 single이면 benign, 여러 층이면 malignant 25) pseudocyst는 cancer가 생기는 것이 아님 (debris가 있음)
+- SCA는 드물고 MCN, IPMN이 많다.
+23,25Pま(1) SCA: 바깥쪽이 lobulation 울퉁불퉁
+(2) MCN: 바깥쪽이 원형, 매끈매끈
+(3) IPNM (intraductal papillary mucinous neoplasm)) : duct와 연결된 것이 보임
+25Pま 세 가지 cystic neoplasm의 모양의 차이를 알기(울퉁불퉁 lobule, 매끈매끈 원형, duct와 연결)
+(1) SCA (그냥 이런게 있다....!) (여성 80%, AIDS 환자에서 많이 생김)
+- 대부분 benign, 예후 좋음
+- lobulation (하단 ② 빨간원)
+- 벌집 모양(honeycomb)에 가운데 scar => serous
+(2) MCN
+대부분 구형, 큰 동그란 덩어리, 귤을 생각하면 된다, 매끈하다
+round or oval in shape, smooth contour 25Pま
+- 내부에 septum (귤 모양처럼)
+- malignant potential이 있으므로 반드시 수술 (mucinous cystadenoma가 cancerous change를 하게 되면 MCN)
+- cancer와 구별법) cancer는 enhancement 되는 solid portion이 존재
+cancer change를 잘 하지는 않는다.
+- 영상에서처럼 안쪽으로 커져서 large mass가 있고, 주변을 invasion 하는 소견 보임
+cancer change 시의 모양
+심해지면 내부에 enhanced portion 보임, 안에 mucin 차 있음 (노란색 화살표)
+(3) IPMN 25Pま빈도수가 많고 cancer가 많이 생기므로 중요
+- duct 내부에서 증식한 pancreatic epithelium이 mucinous transformation
+→ duct에서 mucin을 분비하게 되면서 dilatation 됨
+- main duct에 연결된 branch duct에 생겨서 늘어나는 경우 (branch duct type) 가 m/c
+↳ main duct에 연결이 되어 있는 것이 영상에서 관찰됨
+↳ 안쪽으로 늘어나는 duct hyperplasia는 영상에서 잘 보이지 X
+영상 소견
+- branch duct type: tail 쪽, cystic lesion이 main duct에 연결. 포도송이처럼 보인다. duct 바깥쪽에 생김
+- main duct type: main duct가 늘어난 모습, 드물고 예후 bad. total pancreatectomy, duct 안쪽에 생김
+- combined (mixed) type: main과 바깥쪽 duct 다 같이 늘어난 모습
+type을 나누는 이유는 예후가 다르기 때문!
+main duct type & combined type에서 악성도 제일 높음
+26pf) worrisome feature (high risk 감별)로는 main duct>5mm 등의 특징이 있다.
+1) pancreatic는 주변에 capsule이 없어서 막고 있는 장기가 없으며 2) 주변에 aorta, celiac artery 등 중요한 구조물이 많으며 3) 약이 잘 듣지 않아 → pancreatic cancer의 예후가 매우 나쁘다.
+1)의 이유로 cancer가 생기면 밖으로 쉽게 퍼지며, resectable이 unresectable 상태로 넘어가는데 6개월이면 충분하고, 3개월 만에 넘어가는 경우도 있다. (별명 silent kiler)
+4) Pancreatic Cancer
+★(1) Pancreatic ductal adenocarcinoma 22,23,26Pま21ま(23p: 그냥 봐도 알겠지?)
+- head에 잘 생김
+- liver parenchyma atrophy (상단 ②, 흰색 화살표)
+liver metastasis (하단 ①, 흰색 화살표)
+- double duct sign=pancreatic cancer가 head에 생기면 CBD와 pancreatic duct 같이 늘어남. (하단 ②) → 수술하기 어려움, 진행이 굉장히 빠름
+- MRCP 사진 (우측 하단) : duct들이 늘어나 있음
+- 특징:
+: pancreatic parenchymal atrophy가 되어 있고, duct가 늘어나 있음 (우측 상단)
+: uncinate process에서 경계가 불분명한 heterogeneous enhancing mass가 보임 (좌측 상단)
+CBD cancer는 CBD만 늘어남.
+- 종류
+(a) head에 발생 25) 아래 슬라이드가 head에 발생한 것이라고는 따로 설명하시지 않으셔서 그냥 췌장암종 사진이라고 생각하시면 될 것 같습니다.
+- 상단 ①: head가 커짐 – hypoechoic mass (노란색 화살표)
+- 하단 ①: fibrous matrix, 빨간 화살표 : 조영증강이 잘 안된다, delayed enhancement
+- 하단 ③ CT: lymph node 커져 있음 (화살표)
+- 하단 ④ CT: tail cancer가 spleen으로 invasion (노란색 화살표)
+- 주변을 굉장히 잘 infiltration 하는 것이 특징
+- 초음파) 거의 대부분 hypoechoic mass로 보인다. (위 초음파 사진)
+pancreas가 늘어나 있고 parenchyma가 atrophy
+- tail: colon, spleen 절제해도 괜찮아서 수술이 괜찮은 편 / head, neck, uncinate process: major vessel 주위에 생기면 수술적 제거를 할 방법이 없어서 예후가 굉장히 나쁘다
+- head가 커져있고 duct가 늘어나 있음.
+↳ pancreatic duct만 늘어나는 게 아니라,
+head 쪽으로 내려오는 CBD도 막힘 → intrahepatic duct dilatation 보임
+↳ Double duct sign (+): bile duct와 pancreatic duct가 같이 늘어나 있음 21Pま
+↳ heterogenous pool의 enhancing mass의 형태로 나타남
+↳ 만성췌장염의 소견 동반
+↳ 예후가 매우 나쁨: pancreatic capsule이 없어 바깥쪽으로 쉽게 invasion
+(b) uncinate process에 발생
+↳ aorta와 SMA를 invasion하고 있음 -> inoperable 상태
+↳ mesoportal junction (portal v. / splenic v. 들어가는 부분) invasion,
+↳ 앞쪽 SMV도 invasion 하고 있음
+(c) tail에 발생 (이 슬라이드는 별표 슬라이드가 아니지만, 아래 그림 출제)
+- 내시경으로 진단해야 하는데 내시경이 불가능한 경우가 많다.
+- 상단 ③은 바늘을 찔러 넣어서 biopsy하고 있는 것 (현재 그림에 바늘 보이지 않고 있음)
+- 진단 자체는 어렵지 않으나 예후가 나쁘다.
+(위 증례)
+↳ spleen을 침범하고, 주위 colon도 침범할 수 있음
+↳ 수술적 제거로 완치 가능
+↳ percutaneous biopsy를 시행하면 pancreatic tail의 poorly enhancing mass가 있고,
+spleen에 invasion하고 있는 것 확인됨
+* 초음파로는 확인되지 않는 소견이므로 조직검사 필요)
+* percutaneous biopsy: 초음파로 보면서 바늘을 넣어 조직을 cutting을 하고 빼냄
+(아래 증례: tail cancer로 확진됨)
+↳ spleen hilum에 pancreatic mass cancer가 보임
+↳ 도플러 US로 혈관 위치 확인 → 바늘이 들어가 pancreatic tail cancer에서 조직을 얻음
+(2) Pancreatic neuroendocrine tumor (NET) 22Pま
+- 다른 pancreas에 생긴 암보다 조영증강이 잘됨 (hypervascular type) 21,22Pま
+: 처음부터 조영증강이 잘 된다!
+- pancreas 어느 부분이든 생길 수 있음
+- malignant potential이 있는 경우 liver 등 다른 장기로 metastasis 될 수 있는데,
+- 종류
+- functional NET : insulinoma, glucagonoma, gastrinoma → 크기가 작고 증상이 있어서 빨리 찾음. (증상이 나오니까 병원을 빨리 찾아서 usually small size)
+- non-functional NET → 증상 없이 천천히 자라 발견됐을 때 크기가 큼.
+- 경계가 좋고 round-shape
+전이된 기관에서 생긴 전이암도 조영증강이 잘되는 hypervascular type
+(하단 ②의 liver와 NET가 비슷하게 관찰됨, 빨간 원)
+(liver에 hypervascular meta 오면 pancreas, kidney, thyroid 뒤져서 어디서 왔는지 찾는다.)
+- insulinoma나 gastrinoma 등 호르몬을 방출하는 경우에는
+non-functioning neuroendocrine tumor에 비해 조영증강이 더 잘됨
+(환자가 hypoglycemia에 빠져서 shock으로 오면 크기가 작은데도 뒤지기 시작함)
+23초안: 나중에 급성 복통, bowel에서 내용 많이 겹친다고 합니다. 고생하셨습니다.
+6. 기출문제
+2025
+25
+50세 남자가 1주 전부터 우상복부 통증을 호소한 남자의 간 초음파 영상 및 간문맥기 CT 영상 사진이다. 다음과 같은 소견이 보였을 때 치료는?
+① 간이식
+② 간절제술
+③ 고주파열치료
+④ 간동맥화학색전술
+⑤ 경피적농양배액술
+답: ⑤
+제시된 사진은 Pyogenic hepatic abscess입니다.
+왼쪽 초음파 사진은 chronic liver abscess의 특징적 소견인 double target sign입니다.
+오른쪽 CT 사진은 괴사되며 생긴 cystic fluid가 air와 층(air-fluid level)을 이루고 있습니다.
+김진웅 교수님은 치료에 대해 강의하지 않으셨지만 pyogenic liver abscess의 TOC는 항생제 & 배액술입니다. 신민호 교수님 학습부 참고해서 학습하시면 좋을 것 같습니다.
+14) Pyogenic Hepatic abscess 20ま23Pま
+(1) Acute phase
+necrosis
+- 조직소견: 염증세포들이 정상적인 기질 패턴에 점처럼 찍혀 있음 (진한 보라색)
+: necrosis 주변 진한 부분은 inflammation이 격렬하게 일어나고 있는 부분, 이곳에서 멀어질수록 염증 세포 수 감소
+: necrosis가 일어나면 abscess가 됨
+(벌집 모양, 포도송이가 모인 듯한 같은 특징적 소견) 23Pま
+- MRI소견 (PVP): Cluster sign(+)이 특징적으로 나타남 (포도송이, 벌집 모양) abscess의 특징적 소견
+25pf) abscess 초기 단계에 cystic lesion(작은 농양들을 말하시는 것 같아요.)들이 한 곳에 모여 cluster를 이루고 사이사이의 septum이 조영 증강되어 honeycomb 구조를 이룬다고 합니다. abscess는 염증 반응이 일어나기 때문에 주변에 edema가 생겨 상대적으로 어두운 저음영 부위가 생긴다고 합니다.
++ parenchyma에 inflammatory cell이 들어간다.
+그러나 inflammatory cell이 abscess 부분에만 존재하는 것이 아니다.
+→ 급성 abscess는 경계를 그리기 어려움
+- (조직 사진) hepatocyte에 염증세포들이 존재, 염증세포들이 존재하는 부분이 조영증강이 잘되는 부분
+- (아래 초음파 사진) margin이 불분명하다 → inflammation을 의미
+(2) subacute, chronic phase
+- 농양의 경계가 점점 분명해짐
+- 안쪽이 괴사 되며 물 성분들(cystic fluid)이 많이 보임, 일부에서는 air가 보이기도 함
+- multilayer로 보이는 경우 (Double target sign)
+↳ Chronic hepatic abscess의 특징적인 소견
+↳ ➀ 면역반응이 진행됨에 따라 granulation tissue로 성벽을 쌓음 (wall up, 하얗게 보임)
+조영 증강되는 wall 두께가 일정 (tumor와의 감별점) 25Pま
+25) 조직 사진, double target sign 사진 가리키면서 wall 두께가 일정함을 강조하셨습니다.
++ ➁ 이로 인해 가장 안쪽에는 necrosis가 일어나서 뚜렷해짐. (검게 보임)
++ ➂ 가장 바깥쪽에는 hyperemia (=edema, 검게 보임) 발생
+25검) CT 상에서 하얗게 보이는 granulation tissue 안쪽으로는 매우 어두운 necrosis가, 바깥쪽으로는 조금 어두운 edema가 보이는게 double target sign인 것 같습니다.
+(3) Liver abscess와 Cholangiocarcinoma의 감별 21,22,25Pま사진 보고 구분할 수 있겠죠?
+➀ Cluster sign이 있는가? (있으면 liver abscess)
+➁ Multi-layered enhancement
+↳ Abscess) 안쪽이 초음파 상에서 무언가 fluid가 찬 것처럼 매끈하게 보임 (double layer)
+겉의 capsule도 매끈하게 보이고 주변에 조영증강 된 wall 두께가 일정
+담도암) 안쪽이 tumor cell이라 fluid같이 매끈하게 보이지 않음. wall 두께가 irregular함
+➂ Round or well defined margin
+* CCA of peripheral mass-forming type
++ 담관암은 bile duct가 같이 늘어나 있는 모습이 보임
++ delayed enhancement : fibrosis가 많음 → 혈류가 늦게 도달 → 느리게 조영증강
+pf) 물질이 조직으로 가는 방법은 크게 2가지가 있음.
+관류(perfusion)와 확산(diffusion) diffusion은 perfusion에 비해 느림.
+fibrosis의 경우 혈관이 거의 없으므로 주로 확산을 통해 조영제가 도달하게 되므로 delayed enhancement가 생기는 것
+25) 담관암은 경계를 그릴 수 있다는 사진. 넘어감
+- Liver abscess (위쪽 사진들)
+: (맨 오른쪽 사진) cluster sign(파란색)이 보이고 wall thickness가 일정(빨간색)
+: abscess는 안쪽 혈관이 없어서 enhancement 되는 부분이 존재하지 않음
+: (맨 오른쪽 사진) cluster sign 부분이 enhancement 된 것처럼 착각할 수 있는데
+실제로 CT number를 측정해보면 enhancement 되지 않았음
+: (왼쪽 초음파 사진) debris가 바닥에 쌓여 있지 않고 환자 기준 우측으로 쌓여 있음
+→ 환자가 decubitus 자세로 누워 있음 (우측이 dependent position, 바닥)
+- Cholangiocarcinoma
+: 잘 보면 안쪽이 enhancement 된 것이 보임(초록색 화살표) - delayed enhancement
+: bile duct 늘어남; cholangiocarcinoma는 biliary epithelium에 생기기 때문,
+뒤에 있는 bile duct들을 다 누르게 되어서 bile duct가 다 늘어나게 된다.
+★(2) Choledocholithiasis (stone in Extrahepatic duct) 22,25Pま20,23ま 출제한 것 같음!
+(1) 영상
+- (좌측 상단) CT 조영증강 전: CBD 내의 impacted radiopaque stone이 보임
+- (우측 상단) 초음파 소견: 늘어나 있는 CBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+- (좌측 하단) CT 조영증강 후: 빨간색 화살표 stone
+23Pま↳ radiopaque stone 주변 염증으로 인한 bile duct wall thickening과 enhancement가 보임
+↳ 위쪽으로 bile duct가 늘어남
+↳ cholangitis가 동반된 것 확인
+- (우측 하단) MRI
+↳ MRI에서 대부분 stone은 (특히 pigment / cholesterol stone은) signal void intensity
+형태로 까맣게 보임
+↳ bile은 물 성분처럼 하얗게 보임
+⇒ extrahepatic bile duct (CBD)에 있는 stone을 볼 수 있음
+- CT에서는 성분에 따라 다르게 보이는데, iso-attenuation (cholesterol)한 경우가 가끔 있음
+AOV
+25pf) 문제에서 물어보는 것은 다음에 해야 할 처치.
+25) 사진 간단히 언급하시고 넘어감 (이준형p가 설명해주실 것)
+(2) bile sludge: 까맣게 보이는 stone과 달리 회색으로 보임 (shadow 별로 안 생김)
+(23p: 잘 몰라도 된다고 하셨습니다.)
+4) Liver Cirrhosis ★ 21~25Pま21~23ま : 간경화가 일어나지 않는 경우만 reversible하다.
+25) 문제로 많이 나온다고 하시고 풀이는 진행하지 않으심
+LC = liver cirrhosis
+황달도 관찰할 수 있다.
+앞에 varices가 생겨서 나타난 피부 병변.
+spleen의 비대를
+관찰할 수 있다.
+- 간 표면이 매끄럽지 않고 우둘툴툴(재생이 부분부분 반복되기 때문)
+(1) 정의: irreversible hepatocellular injury(반복된 염증)로 인해 fibrosis와 steatosis가 일어나
+cirrhosis 상태에 도달하는 것
+(P曰: 최근에는 이 irreversible 한 change들 중 reversible한 것들도 있다는 게 밝혀짐.
+하지만 전체적으로는 irreversible로 생각)
+23ま사진
+fissure
+★ (2) 특징 (각각 해당 번호 사진의 소견) 21ま25Pま
+➀ hepatocyte injury가 계속 지속되면 간이 재생하려는 과정에서 regenerative nodule들 생김
+→ 간 표면이 부드럽지 않고 불규칙한 경계를 보임 (바깥쪽보다 안쪽에서 더 잘 확인 가능)
+25pf) 바깥쪽은 abd. wall이 있어서 안쪽 liver capsule(Glisson’s capsule)이 더 irregular하다.
+주로 오른쪽 간이 작아지고(atrophy), 왼쪽 간이 보상작용으로 커진다.
+알코올 중독 환자들에게 잘 보이는데, 이는 알코올을 섭취했을 때 오른쪽부터 작용을 받기 때문이다.
+➁ 간이 수축되어서 fissure가 넓어짐. 22Pま
+➂ 통상적으로 right가 더 큼. splanchnic flow를 타고 온 독소를 대상으로, detoxification을 더 많이 하는 lobe이기 때문. 하지만 이 경우에는 왼쪽 lobe는 커지고, 오른쪽은 작아짐
+(알콜성 간경화는 반대)
+splenic v.과 mesenteric v.에서 오는 혈류가 섞이지 않고 lamina flow, 즉 층을 형성하여 간으로 들어옴. 그 중 mesenteric v.이 밑에서 옴 → main portal v.을 타고 대부분 오른쪽 lobe로 가게 됨. → 오른쪽 lobe 손상
+⇒ Lobar atrophy/hypertrophy: 간은 오른쪽 lobe이 혈류량이 많아 독성 물질로부터 먼저 손상받는다. 그로 인해 왼쪽 lobe는 커지고 오른쪽은 작아지게 된다. (caudate lobe도 커짐)
+기능을 compensation 하려고 반대쪽이 커지는 것. 22Pま
+하지만 최종적으로 advanced form이 되면 둘 다 작아진다.
+25설명) right가 left보다 크기가 커서 혈류가 right로 더 많이 간다. 그래서 보통 술 먹으면 right가 더 많이 손상 받으므로 이를 보상하기 위해 왼쪽이 크기가 더 커지는 현상. left lobe는 커지고 right lobe는 심해지면 작아진다.
+➃ 간경화가 있으면 portal v.으로 혈류가 잘 들어가지 못해서 정체된다.
+portal v.은 크고 뚱뚱해지게 되고, 이로 인해 압력이 증가해서 간문맥 고혈압이 생긴다.
+portal vein은 mesenteric vessel과 splenic vessel에서 혈액을 받는데,
+간문맥 고혈압이 생기면 spleen에 더 높은 압력이 걸리게 된다.
+이로 인해 spleen 쪽의 portal v.이 막히고 커지면서 혈액이 정체되어서 샛길을 찾게 되는데
+이것이 collateral varices
+사진에서 비장의 비대와 varices 관찰 가능
+∴ Splenomegaly나 Splenorenal shunt 동반 가능
+★ Micro/Macronodule 동반 (nodular cirrhosis) 22Pま
+➀ Liver의 경계가 불규칙함. Caudate lobe, splenic v. 커져 있음.
+➁ Rt. lobe가 Lt. lobe보다 더 작은 것 확인 가능. Contour/atrophy. paraesophageal varix 나타남. surface irregularity
+➂ Collateral vessel 들이 굉장히 발달하여 있음. 복수
+➃ Ascites가 차 있고, 혈관들 engorgement 나타남.
+➄/➅ 조그마한 결절들이 많이 보임. (macronodular cirrhosis) 재생결절이라고 생각하면 된다
+nodule들이 크게 보이면 macronodular cirrhosis, 작게 보이면 micronodular cirrhosis (이거까지 알 필요 X)
+★ Portal HTN이 발생하며 여러 Varix들이 생김 25) 이름을 전부 외울 필요는 없지만 esophageal varix와 gastric fundal varix는 국시에 나와서 외우게 될 것
+➀ Esophageal varix, Paraesophageal varix
+➁ Gastric fundal varix
+➂ Paraumbilical varix
+➃ Splenorenal shunt
+왼쪽 그림) liver가 쪼그라들면서 portal v.이 빵빵해진다. splenic v.에서 portal v.으로 가는 경로도 막히게 되고 spleen도 커지게 되면서 우회하는 여러 가지 다양한 varices가 형성된다. (GEV, LGV, LRV, rectal varices, PUV 등)
+25검) 우측 그림에서 좌상단, 우상단, 좌하단, 우하단 순으로 esophageal, perisplenic, periumbilical, splenorenal varix인 것 같습니. (교수님 설명 상)
+제시된 사진은 Gallbladder cancer입니다. wall이 두꺼워지고, stone과 조영증강이 잘 안되는 mass 동반, lymph node 커짐, layer destruction이 보입니다. 오른쪽 CT 사진에서 adenomyomatosis와는 다르게 전층에서 irregular 하게 두꺼워진 형태가 보입니다.
+★(5) GB Cancer 22Pま
+25) 교수님 말씀이 작년 학습부 내용과 비교하여 뒤죽박죽이여서 교수님께서 언급하신 부분을 초록색으로 정리하였습니다. 아래는 작년 학습부 내용이므로 보실 분들을 위해 남겨두겠습니다.
+- GB와 liver는 Glisson's capsule로 함께 감싸져 있어서 바로 전이가 됨
+- advanced GB cancer는 처음에는 GB cancer보다 liver의 종양이 훨씬 커지는 것을 볼 수 있음
+- Mass replacing GB with LNs 사진) GB가 있어야 할 자리에 mass가 liver와 한 몸이 되어 매우 커져 있는 것을 볼 수 있음
+- 우리나라에서 생기는 GB cancer는 둘 중 하나 : stone 있거나 / clonorchiasis 간흡충증
+- GB cancer는 biliary epithelium (mucosa)에 생긴다. muscle layer를 파고 들어갈 수도 있지만 bile duct를 타고 옆으로도 spread 할 수 있다.
+- polypoid mass with LNs 사진) sessile polyp (하얀색 화살표), 아래로 GB wall thickening
+- wall이 두꺼워지고, stone과 조영증강이 잘 안되는 mass 동반, lymph node 커짐, layer destruction
++ 오른쪽 위 사진을 보면 벽의 두께가 irregular 한 것을 볼 수 있음
+(1) 특징: 간으로 전이가 쉬움, cystic duct를 타고 가기도 함
+(2) 원인: 대부분 stone (75%) - cancer의 대부분은 chronic inflammation에 의해 생김.
+파괴되고 재생되는 과정에서 cancer가 발생하는 것.
+(3) 여러 가지 형태로 존재
+➀ diffuse wall thickening 하는 형태 (우측 상단)
+- GB벽이 liver와의 경계가 불분명할 정도로 두꺼워져 있음
+↳ 단, adenomyomatosis와는 다르게 전층에서 irregular 하게 두꺼워진 형태
+(염증은 regular, cancer는 irregular)
+↳ 또, adenomyomatosis와 다르게 뒤쪽으로 comet tail artifact가 X
+↳ layer가 구별되지 않고 enhancement가 잘 되는 소견을 보임
+➁ mass replacing GB (우측 하단) (P: 요즘은 보기 힘들다. 발생 전에 환자가 옴)
+- 이 경우 혈관벽이 focal wall thickening 형태로 두꺼워짐
+- GB 전체가 mass로 가득 차게 됨.
+- GB가 보이지 않고 그 자리 replacing 하는 mass 형태로 보이게 됨
+⇒ GB 전체를 invasion 해서 GB는 lumen처럼 보이는 부분만 남아있음
+- large lymphadenopathy 동반
+- distant metastasis도 할 수 있음
+➂ 일부는 GB 바깥으로도 infiltration 하는 양상
+: 간으로 전이되는 경우는 간을 완전히 파고들어 liver cancer와 감별해야 함
+➃ Polypoid mass
+(P: 이렇게 세 type이 있고 몰라도 되는데, 이렇게 되면 GB wall 이 두꺼워지고, cancer다.)
+위 중간 사진을 보면 GB 자리에 mass가 대신 위치하는 것이 보인다.
++) wall thickening, polypoid mass 언급
+23검) 지금은 이렇게까지 오래 병을 묵혔다가 병원에 오지는 않는다.
+arterial phase에서 주변 enhance가 나타나고, portal v.이 있어야 할 곳에 조영증강이 나타납니다.
+portal phase에서 경계가 굉장히 안 좋은 종양이 보입니다.
+또한 원래 blood만 보이는 portal v.에 tumor thrombus가 있는 것이 관찰되므로 angioinvasion입니다.
+angioinvasion은 HCC에서 매우 특징적이므로 바로 알아야 합니다!
+소화기학 12번 학습부
+5) Hepatocellular Cancer (HCC) 20ま21ま21Pま22Pま22ま★★★ 시험 냈다고 하심
+간경화 있고 결절 있으면 HCC!
+(1) 초음파 (상단)
+- 간 내 Fat이 얼마나 존재하는가 / 기저질환으로 간경화 상태가 어떤가에 따라 다르게 보임
+(hypo-/iso-/hyper-echoic): iso는 절대 시험에 안 나온다. 대부분 hypochoic HCC.
+fat이 있으면 hyperechoic으로 관찰됨
+- Mosaic pattern은 특징적 소견 (Nodule in nodule, 눈알 모양. Hyper, Hypoechoic 섞임) 21Pま
+⇒ 모자이크 패턴이 존재한다 = Fat을 동반하는 HCC일 가능성이 높다!
+‘nodule in nodule이 보이면 HCC다‘라고 생각해도 된다.
+(2) CT (하단)
+- Arterial phase에서 enhancement가 잘됨 (특징적 소견) 21ま21Pま22Pま23Pま
+- Fat이 많아서 subcutaneous와 비슷한 정도로 보임
+⇒ Fat이 있다(+기저질환으로 만성간염이나 간경화가 있을 때) = HCC를 암시하는 소견
+HCC는 angioinvasion이 많다.
+★ (3) CT/MRI 소견 추가 21ま21Pま22Pま
+- (1) 간동맥기에서 강한 조영증강 (Enhancement 잘됨, hypervascularity) 21ま22Pま
+↳ 이유) 정상 간의 3/4는 portal v.에서 1/4는 hepatic a.에서 혈류공급 받음. 그와 달리
+HCC는 신생조직이므로 대부분 hepatic a.에서 혈류를 공급받음
+⇒ Arterial phase에 조영제가 먼저 들어가 Enhancement
+- (2) Delayed Washout: 반대로 여기에서는 조영제가 부족한 상황!
+지연기에는 간 background에 비해 어두운 음영을 보임 21ま22Pま
+- (3) 기저질환으로 만성간염이나 간경화 가지고 있음
+⇒ 세 가지 조건을 만족하면 암 중에서 유일하게 조직검사 없이 HCC로 진단 가능
++ T2 강조영상에서는 캡슐을 동반하며 고신호강도 보임. 모든 HCC에서 캡슐이 있는 것은 아님.
+poorly differentiation 하면 캡슐 없음(더 안 좋은 것).
+22Pま시험문제: 간경화 사진을 주고 Arterial phase 사진을 줌 → HCC
+크기가 2cm 이상이고, 조영증강 했을 때 동맥기에서 enhancement 되고, 지연기에서 어둡게 보인다 → HCC
+↳ 낸다면 이렇게 낼 거라고 하셨습니다.
+★- 혈관 침범이 매우 흔함 (특징적인 소견) 22Pま
+➀ 간문맥 침범(Arterial) ➁ 간문맥 침범(Portal) ➂ 간정맥 침범(Tumor thrombus) ➃ 간정맥 침범
+Tumor는 안에 혈관이 발달되어서 enhancement 나타난다. Thrombosis는 enhancement가 나타나지 않는다.
+이 혈액은 heart를 통해 lung으로 간다. 그래서 여러 증상들이 나타난다. 앞의 시험 문제 사진 참고.
+<2021-1Q 기출>
+<2020-1Q 기출>
+08
+53세 남자의 조영증강 간 자기공명영상 (Dynamic enhanced liver MRI) 사진이다. 다음과 같은 소견이 보였을 때 진단은?
+① 국소지방회피 (Focal fat sparing)
+② 국소지방침착 (Focal fat deposition)
+③ 간세포암 (Hepatocellular carcinoma)
+④ 혈관종 (Hemangioma)
+⑤ 간농양 (Hepatic abscess)
+답 : ③
+08
+53세 남자의 조영증강 간 자기공명영상 (Dynamic enhanced liver MRI) 사진이다. 다음과 같은 소견이 보였을 때 진단은?
+① 혈관종 (hemangioma)
+② 국소지방침착 (focal fat deposition)
+③ 국소지방회피 (focal fat sparing)
+④ 간세포암 (hepatocellular carcinoma)
+⑤ 간농양 (hepatic abscess)
+답 : ④
+25) 해설은 맞으나 답이 잘못 입력되어 있습니다. ④가 답입니다.
+14
+전신 무력감으로 병원에 온 45세 남자의 복부 컴퓨터단층촬영(CT) 사진이다.
+8년 전 B형 간염이 있다는 이야기를 들었다고 한다. CT상 보이는 소견이 아닌 것은?
+① 비장종대(splenomegaly)
+② 정맥류(varices)
+③ 우측간엽의 위축 및 좌측 간외엽 비대
+(atrophy of right lobe and enlarged lateral segment of left Lobe)
+④ 간경화(Liver cirrhosis)
+⑤ 간암(Hepatocellular carcinoma)
+답: ④ ⑤
+26) 해당 문제는 liver cirrhsis와 정확하게 일치하는 강의안의 그림입니다. 문제에서 소견이 ’아닌 것‘을 물었으므로 답은 ⑤번이 적절한데요. 우선 개념적으로, liver cirrhosis와 관련된 합병증으로 varices, rt.lobe atrophy, splenomegaly가 대표적이기 때문으로 풀이할 수 있습니다.
+혹은 영상소견과 매칭해 풀이하는 방법도 있겠습니다.
+상단 ② - splenomegaly / 하단 ① - rt.lobe atrophy / 하단 ② - collateral varices
+작년과 동일한 문제가 출제되었습니다.
+⑴ 간 표면이 부드럽지 않음 (울퉁불퉁하고 불규칙한 경계를 보임)
+⑵ Fissure가 넓어짐 ⑶ 원래 더 큰 Rt. lobe이 작아지고 Lt. lobe이 커지는 양상을 보임
+⑷ nodule이 관찰됨 ⑸ Collateral vessel 들이 발달되어 있음
+⑹ splenomegaly가 관찰됨
+왼쪽 위 사진: 간 표면이 부드럽지 않고 울퉁불퉁한 경계를 보임.
+오른쪽 위 사진: 간이 수축되어 fissure가 넓어짐, splenomegaly가 관찰됨.
+왼쪽 아래 사진: Lt. lobe이 커지고 Rt. lobe이 작아짐.
+오른쪽 아래 사진: splenomegaly가 관찰됨.
+또한 만성 B형 간염은 liver cirrhosis의 가장 흔한 원인입니다.
+★ 4) Liver Cirrhosis 21Pま22Pま21ま22ま23Pま : 간경화가 일어나지 않는 경우만 reversible하다.
+조주연 교수님께 배웠다고 KMLE 문제를 보여주고만 넘어가셨습니다.
+앞에 varices가 생겨서 나타난 피부 병변.
+spleen의 비대를
+관찰할 수 있다.
+LC = liver cirrhosis
+황달도 관찰할 수 있다.
+(1) 정의: Irreversible hepatocellular injury(반복된 염증)로 인해 Fibrosis와 Steatosis가 일어나
+Cirrhosis 상태에 도달하는 것
+(P曰: 최근에는 이 irreversible 한 change들 중 reversible한 것들도 있다는 게 밝혀짐.
+하지만 전체적으로는 irreversible로 생각)
+fissure
+①
+②
+③
+④
+★ (2) 특징 (각각 해당 번호 사진의 소견) 21ま
+➀ Hepatocyte injury가 계속 지속되면 간이 재생하려는 과정에서 Regenerative nodule들 생김
+→ 간 표면이 부드럽지 않고 불규칙한 경계를 보임 (바깥쪽보다 안쪽에서 더 잘 확인 가능)
+주로 오른쪽 간이 작아지고(atrophy), 왼쪽간이 보상작용으로 커진다. 알코올 중독 환자들에게 잘 보이는 데, 이는 알코올을 섭취 했을 때 오른쪽부터 작용을 받기 때문이다.
+➁ 간이 수축되어서 Fissure가 넓어짐 22Pま
+➂ 통상적으로 right가 더 큼. splanchnic flow를 타고 온 독소를 대상으로, detoxification을 더 많이 하는 lobe이기 때문. 하지만 이 경우에는 왼쪽 Lobe는 커지고, 오른쪽은 작아짐
+(알콜성 간경화는 반대)
+Splenic v.과 mesenteric v.에서 오는 혈류가 섞이지 않고 lamina flow, 즉 층을 형성하여 간으로 들어옴. 그 중 Mesenteric v.이 밑에서 옴 → Main Portal v.을 타고 대부분 오른쪽 lobe로 가게 됨. → 오른쪽 lobe 손상
+⇒ Lobar atrophy/hypertrophy: 간은 오른쪽 lobe이 혈류량이 많아 독성 물질로부터 먼저 손상받는다. 그로 인해 왼쪽 lobe는 커지고 오른쪽은 작아지게 된다.(caudate lobe도 커짐) 기능을 compensation 하려고 반대쪽이 커지는 것. 22Pま
+하지만 최종적으로 advanced form이 되면 둘 다 작아진다.
+➃/➁ 간경화가 있으면 portal v.으로 혈류가 잘 들어가지 못해서 정체된다. portal v.은 크고 뚱뚱해지게 되고, 이로 인해 압력이 증가해서 간문맥 고혈압이 생긴다. portal vein은 mesenteric vessel과 splenic vessel에서 혈액을 받는데, 이로 인해 spleen에서 혈액이 잘 이동하지 못하게 된다. 이로 인해 그쪽으로 가는 정맥들이 다 막혀서 늘어나게 되어 varix가 생긴다.
+∴ Splenomegaly나 Splenorenal shunt 동반 가능
+★ Micro/Macronodule 동반 (nodular cirrhosis) 22Pま
+①
+②
+③
+④
+⑤
+⑥
+➀ Liver의 경계가 불규칙함. Caudate lobe, splenic v. 커져 있음.
+➁ Rt. lobe가 Lt.보다 더 작은 것 확인 가능. Contour/atrophy. paraesophageal varix 나타남.
+➂ Collateral vessel 들이 굉장히 발달하여 있음.
+➃ Ascite가 차 있고, 혈관들 engorgement 나타남.
+➄/➅ Macro Nodule들이 많이 보임. (macronodular cirrhosis)
+①
+②
+③
+④
+★ Portal HTN이 발생하며 여러 Varix들이 생김
+➀ Esophageal Varix, Paraesophageal varix.
+➁ Gastric Fundal varix
+➂ Paraumbilical varix
+➃ Splenorenal shunt
+P: 간의 표면이 매끈하지 않다 = cirrhosis구나!
+(첫번째) 단순복부촬영에서 췌장이 있어야 할 자리에서 Calcification이 관찰됩니다.
+(두번째) 초음파 소견에서 주췌관의 확장과 비균질한 에코가 관찰됩니다.
+(세번째) CT에서 Pancreas가 전반적으로 atrophy되어 있고
+duct를 따라 Radiopaque한 intraductal stone이 관찰됩니다. (불규칙한 하얀 석회)
+★(2) Chronic Pancreatitis 21ま20ま22Pま 시험에 잘나옴!
+-calcification 있으면 chronic pancreatitis라고 생각하자!
+-pancreas atrophy, calcification 사진만 봐도 chronic pancreatitis! (시험에 잘나옴!)
+(1) 영상소견 (여기서 또 작년에 사진 주고 주관식 냈는데 15% 맞아서 올해는 안 낼건데,,, 아닌가 냈나 이렇게 말씀하심 ㅡㅡ)
+- chronic 있다고 acute 안생기는거 아님. 반복적으로 생김. (특히 알코올 중독자들)
+- calcification 주변에 fluid 보이는 소견.
+- 만성적인 염증으로 인해, 당연히 조직이 atrophy가 되기 때문에
+특징적으로 모든 영상에서 stone이 보임 (parenchymal calcification)
+(plane radiogram에서 pancreas가 있어야 할 자리에 calcification이 보임)
+- Ductogram/MRI/초음파 소견: 2mm이상 duct가 irregular하게 dilation 되어있음
+- CT 소견에서 췌장실질 atrophy가 되어있고,
+내부 duct를 따라 Radiopaque한 intraductal stone들이 보임
+- MRCP나 MR Cholangiopacreatogram에서는 signal void로 보임
+주변이 지저분하고 새로운 episode가 관찰됨.
+- 그 외 cancer로 발전할 수도 있다는 것이 중요
+stone
+stone
+duct
+parenchymal
+duct
+stone
+(2) Pancreaticolith
+: 늘어난 Panceratic duct안에 stone이 있는 경우
+: proximal duct에 stone이 있고 duct가 늘어나 있으며, 뒤에 shadowing이 있는 소견
+: parenchymal이 얇아져 있음
++ 23p: 초음파 사진보고 맞추라 하진 않아요
+- (우측상단) 초음파소견: 늘어나있는 CBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+→ 오른쪽 윗배 압통, 반동압통과 더불어 고려하면, choledocholithiasis입니다.
+★(2) Choledocholithiasis (stone in Extrahepatic duct) 22Pま20ま 출제한 것 같음!
+(1) 영상
+- (좌측상단) CT 조영증강 전: CBD 내의 Intacted Radiopaque stone이 보임
+- (우측상단) 초음파소견: 늘어나있는 CBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+- (좌측하단) CT 조영증강 후
+23Pま↳ radiopaque stone 주변 염증으로 인한 bile duct wall thickening과 enhancement가 보임
+↳ 위쪽으로 bile duct가 늘어남
+↳ Cholangitis가 동반된 것 확인
+- (우측하단) MRI
+↳ MRI에서 대부분 stone은 (특히 pigmented stone, cholesterol stone은) Signal void intensity
+형태로 까맣게 보임
+↳ Bile은 물성분처럼 하얗게 보임
+⇒ extrahepatic bile duct(CBD)에 있는 stone을 볼 수 있음
+- CT에서는 성분에 따라 다르게 보이는데, Isoattenuation (Cholesterol)한 경우가 가끔 있음
+AOV
+arterial phase에서 주변 enhance가 나타나고, portal v.이 있어야 할 곳에 조영증강이 나타납니다.
+portal phase에서 경계가 굉장히 안 좋은 종양이 보입니다.
+또한 원래 blood만 보이는 portal v.에 tumor thrombus가 있는 것이 관찰되므로 angioinvasion입니다.
+angioinvasion은 HCC에서 매우 특징적이므로 바로 알아야 합니다!
+5) Hepatocellular Cancer (HCC) 20ま21ま21Pま22Pま★★★ 시험 냈다고 하심
+(1) 초음파 (상단)
+- 간 내 Fat이 얼마나 존재하는가 / 기저질환으로 간경화 상태가 어떤가에 따라 다르게 보임
+(hypo-/iso-/hyper-echoic): iso는 절대 시험에 안 나온다
+- Mosaic pattern은 특징적 소견 (Nodule in nodule, 눈알 모양. Hyper, Hypoechoic 섞임) 21Pま
+⇒ 모자이크 패턴이 존재한다 = Fat을 동반하는 HCC일 가능성이 높다!
+(2) CT (하단)
+- Arterial phase에서 enhancement가 잘됨 (특징적 소견) 21ま21Pま22Pま
+- Fat이 많아서 subcutaneous와 비슷한 정도로 보임
+⇒ Fat이 있다(+기저질환으로 만성간염이나 간경화가 있을 때) = HCC를 암시하는 소견
+★ (3) CT/MRI 소견 추가 21ま21Pま22Pま
+- (1) 간동맥기에서 강한 조영증강 (Enhancement 잘됨, hypervascularity) 21ま22Pま
+↳ 이유) 정상 간의 3/4는 portal v.에서 1/4는 hepatic a.에서 혈류공급 받음. 그와 달리
+HCC는 신생조직이므로 대부분 hepatic a.에서 혈류를 공급받음
+⇒ Arterial phase에 조영제가 먼저 들어가 Enhancement
+- (2) Delayed Washout: 반대로 여기에서는 조영제가 부족한 상황!
+지연기에는 간 background에 비해 어두운 음영을 보임 21ま22Pま
+- (3) 기저질환으로 만성간염이나 간경화 가지고 있음
+⇒ 세 가지 조건을 만족하면 암 중에서 유일하게 조직검사 없이 HCC로 진단 가능
++ T2 강조영상에서는 캡슐을 동반하며 고신호강도 보임. 모든 HCC에서 캡슐이 있는 것은 아님.
+poorly differentiation 하면 캡슐 없음(더 안 좋은 것).
+22Pま시험문제: 간경화 사진을 주고 Arterial phase 사진을 줌 → HCC
+크기가 2cm 이상이고, 조영증강 했을 때 동맥기에서 enhancement 되고, 지연기에서 어둡게 보인다 → HCC
+↳ 낸다면 이렇게 낼 거라고 하셨습니다.
+①
+②
+③
+④
+- 혈관 침범이 매우 흔함 (특징적인 소견) 22Pま P曰문맥 침범하면 묻지마 HCC다!
+➀ 간문맥 침범 ➁ 간문맥 침범 ➂ 간정맥 침범 ➃ 간정맥 침범
+Tumor는 안에 혈관이 발달되어서 enhancement 나타난다. Thrombosis는 enhancement가 나타나지 않는다.
+이 혈액은 heart를 통해 lung으로 간다. 그래서 여러 증상들이 나타난다. 앞의 시험 문제 사진 참고.
+(4) 치료: 고주파 파열 치료술 (RFA)
+- 요즘은 RFA electrode를 여러 개 꽂아 주변의 satellite nodule까지 같이 치료
+- 하단 RFA 방식을 이용해 완치된 환자의 간 영상소견
+- No-touch 기법
+HCC는 수술이 기본이다! 그렇지만 종양 크기가 작을 때는 RFA 하기도 한다.
+HCC의 치료는? 하고 물어봤을 때 RFA라고 답하면 안 되고 수술이라고 해야 한다!
+<2021-1Q 기출>
+08
+53세 남자의 조영증강 간 자기공명영상 (Dynamic enhanced liver MRI) 사진이다. 다음과 같은 소견이 보였을 때 진단은?
+① 국소지방회피 (Focal fat sparing)
+② 국소지방침착 (Focal fat deposition)
+③ 간세포암 (Hepatocellular carcinoma)
+④ 혈관종 (Hemangioma)
+⑤ 간농양 (Hepatic abscess)
+답 : ③
+<2020-1Q 기출>
+08
+53세 남자의 조영증강 간 자기공명영상 (Dynamic enhanced liver MRI) 사진이다. 다음과 같은 소견이 보였을 때 진단은?
+① 혈관종 (hemangioma)
+② 국소지방침착 (focal fat deposition)
+③ 국소지방회피 (focal fat sparing)
+④ 간세포암 (hepatocellular carcinoma)
+⑤ 간농양 (hepatic abscess)
+답 : ④
+08
+전신무력감으로 병원에 온 45세 남자의 복부 컴퓨터단층촬영(CT) 사진이다. 8년 전 B형 간염이 있다는 이야기를 들었다고 한다. CT상 보이는 소견이 아닌 것은?
+① 비장종대(splenomegaly)
+② 정맥류(varices)
+③ 우측간엽의 위축 및 좌측 간외엽 비대(atrophy of right lobe and enlared lateral segment of left Lobe)
+④ 간경화(Liver cirrhosis)
+⑤ 간암(Hepatocellular carcinoma)
+답: ⑤
+김진웅P – liver cirrhosis
+⑴ 간 표면이 부드럽지 않음 (울퉁불퉁하고 불규칙한 경계를 보임)
+⑵ Fissure가 넓어짐 ⑶ 원래 더 큰 Rt. Lobe이 작아지고 Lt. lobe이 커지는 양상을 보임
+⑷ nodule이 관찰됨 ⑸ Collateral vessel 들이 발달되어 있음
+⑹ splenomegaly가 관찰됨
+왼쪽 위 사진: 간 표면이 부드럽지 않고 울퉁불퉁한 경계를 보임.
+오른쪽 위 사진: 간이 수축되어 fissure가 넓어짐, splenomegaly가 관찰됨.
+왼쪽 아래 사진: Lt. lobe이 커지고 Rt. lobe이 작아짐.
+오른쪽 아래 사진: splenomegaly가 관찰됨.
+또한 만성 B형 간염은 liver cirrhosis의 가장 흔한 원인입니다.
+4) Liver Cirrhosis 21Pま22Pま21ま : 간경화가 일어나지 않는 경우만 reversible하다.
+➜ 울퉁불퉁한 경계, nodular cirrhosis
+➜ fissure가 넓어짐
+➜ Portal vein이 커짐
+➜ Spleen이 커진 것이 관찰됨
+➜ Caudate lobe
+(1) 정의: Irreversible hepatocellular injury(반복된 염증)로 인해 Fibrosis와 Steatosis가 일어나
+Cirrhosis 상태에 도달하는 것
+(P曰: 최근에는 이 irreversible 한 change들 중 reversible한 것들도 있다는 게 밝혀짐.
+하지만 전체적으로는 irreversible로 생각)
+①
+②
+③
+④
+★ (2) 특징 (각각 해당 번호 사진의 소견) 21ま
+➀ Hepatocyte injury가 계속 지속되면 간이 재생하려는 과정에서 Regenerative nodule들 생김
+→ 간 표면이 부드럽지 않고 불규칙한 경계를 보임 (바깥쪽보다 안쪽에서 더 잘 확인 가능)
+↳ scar가 생긴 것
+➁ 간이 수축되어서 Fissure가 넓어짐 22Pま
+➂ 통상적으로 right가 더 큼. splanchnic flow를 타고 온 독소를 대상으로, detoxification을 더 많이 하는 lobe이기 때문. 하지만 이 경우에는 왼쪽 Lobe는 커지고, 오른쪽은 작아짐
+(알콜성 간경화는 반대)
+Splenic v.과 mesenteric v.에서 오는 혈류가 섞이지 않고 lamina flow, 즉 층을 형성하여 간으로 들어옴. 그 중 Mesenteric v.이 밑에서 옴 → Main Portal v.을 타고 대부분 오른쪽 lobe로 가게 됨. → 오른쪽 lobe 손상
+⇒ Lobar atrophy/hypertrophy: 간은 오른쪽 lobe이 혈류량이 많아 독성 물질로부터 먼저 손상받는다. 그로 인해 왼쪽 lobe는 커지고 오른쪽은 작아지게 된다.(caudate lobe도 커짐) 기능을 compensation 하려고 반대쪽이 커지는 것. 22Pま
+하지만 최종적으로 advanced form이 되면 둘 다 작아진다.
+➃/➁ 간경화가 있으면 portal v.으로 혈류가 잘 들어가지 못해서 정체된다. portal v.은 크고 뚱뚱해지게 되고, 이로 인해 압력이 증가해서 간문맥 고혈압이 생긴다. portal vein은 mesenteric vessel과 splenic vessel에서 혈액을 받는데, 이로 인해 spleen에서 혈액이 잘 이동하지 못하게 된다. 이로 인해 그쪽으로 가는 정맥들이 다 막혀서 늘어나게 되어 varix가 생긴다.
+∴ Splenomegaly나 Splenorenal shunt 동반 가능
+★ Micro/Macronodule 동반 (nodular cirrhosis) 22Pま
+①
+②
+③
+④
+⑤
+⑥
+➀ Liver의 경계가 불규칙함. Caudate lobe, splenic v. 커져 있음.
+➁ Rt. lobe가 Lt.보다 더 작은 것 확인 가능. Contour/atrophy. paraesophageal varix 나타남.
+➂ Collateral vessel 들이 굉장히 발달하여 있음. Rt. lobe atrophy 보임
+➃ Ascites가 차 있고, 혈관들 engorgement 나타남.
+➄/➅ Macronodule들이 많이 보임.
+①
+②
+③
+④
+★ Portal HTN이 발생하며 여러 Varix들이 생김
+➀ Esophageal Varix, Paraesophageal varix.
+➁ Gastric Fundal varix
+➂ Paraumbilical varix
+➃ Splenorenal shunt
+P: 간의 표면이 매끈하지 않다 = cirrhosis구나!
+<2021-1Q 기출>
+사진에서 관찰되는 stone은 bile stasis를 일으켜 acute cholecystitis를 유발할 수 있습니다.
+또한 GB 주변의 조영증가는 염증으로 인해 주변에 혈액이 많아진 hyperemia를 시사합니다.
+4) Acute cholecystitis ★22Pま★
+-stone이 염증을 일으켜 발생
+복막염
+(1) 증상: RUQ 통증을 호소 (Murphy‘s sign, tenderness), 발열
+(2) 초음파 소견
+- 염증이 생기면 혈액이 많이 공급되어 물성분이 많아짐 → GB wall 두꺼워짐
+(통상적으로 GB wall 두께 > 3mm 되면 thickening으로 진단)
+- 주변 fat에도 echogenic change가 있음
+- 내부에 sludge가 있게 됨
+- 도플러 US영상 (➂): 혈류량이 증가된 것 확인(물, inflammation cell들 이동)
+(3) CT 소견
+- Radiopaque 하게 보이며, GB wall이 두꺼워져있음
+- GB intraparenchyma에도 arterial phase에 hyperemia 소견 동반
+⇒ Acute cholecystitis의 특징적 소견!
+-(우측 위) bile이 새서 복막염 발생
+-(우측 아래)
+- stone 때문에 막혀서 bile stasis, 세균증식으로 문제가 발생
+- 진단 후 적절한 치료를 하지 않으면 Perforation 일어날 수 있음
+- 진행과정) 주변에 fluid가 참 → Peripheral Enhancement 발생 → Pericholecystic Abcess
+→ 더 진행시 GB 내부에 Air 관찰됨, 일부에서 GB detect와 stone 동반
+(4) 합병증
+- 주변에 농양, Lumen에 air, Rupture 발견됨
+- 초음파) Linear한 Echogenic air가 보임 (Reverberation artifact)
+⇒ Acute cholecystitis의 합병증인 Emphysematous Cholecystitis의 특징적 소견
+⇒ 당뇨환자에서 잘 발생
+빨리 수술해야 한다. 패혈증으로 간다.
+22- 오른쪽 사진 air, 당뇨환자에서 잘 발생, 드물다(가운데 사진 찾기 힘들어서 책에서 갖고옴)
+언급하셨습니다.
+acute pancreatitis입니다. 사진을 보면 pancrease 형태가 이상하며 주위 tissue necrosis가 관찰됩니다.
+6. Pancreas
+1) Acute pancreatitis ★22Pま★
+Severe pancreatitis
+- pancreatic parenchyma가 necrosis 되며 주변에서 fluid collection이 생김
+- 내부 air가 있는 abscess가 동반될 수도 있음 → drainage를 하거나 수술로써 처치
+- 심각한 정도에 따라 grade를 나눔(ppt의 표 참조. 교수님이 읽으심).
+<2021 기출> * 소화기학이 아닌 ’임상표현-복통‘ 기출문제입니다.
+<Liver cirrhosis>
+① 간 표면이 부드럽지 않음 ② 울퉁불퉁하고 불규칙한 경계를 보임
+③ Fissure 사이가 넓어짐 ④ 원래 Rt. Lobe이 더 크지만, 작아지고 Lt. lobe이 커지는 양상을 보임
+⑤ nodule이 고 관찰됨 ⑥ Collateral vessel 들이 발달되어 있음
+⑦ splenomegaly가 관찰됨
+좌측 사진에서 Lt. Lobe이 커지고 Rt. Lobe이 작아진 것이 관찰됩니다.
+우측 사진에서 Spleen이 커져있는 것이 관찰됩니다.
+또한 만성 B형 간염이 Liver Cirrhosis의 가장 흔한 원인이므로 간경화를 답으로 고를 수 있습니다.
+김진웅 교수님은 HCC를 제외하고는 모두 수업중 설명해주신 사진으로 출제하셨습니다.
+강의안의 사진을 잘 기억해주시면 수월하게 문제푸실 수 있을 것 같습니다.
+출제된 사진은 아니나 특징들이 잘 나타나있는
+사진이라서 설명 추가하겠습니다.
+➜ 울퉁불퉁한 경계, nodular cirrhosis
+➜ fissure가 넓어짐
+➜ Portal vein이 커짐
+➜ Spleen이 커진 것이 관찰됨
+➜ Caudate lobe
+4) Liver Cirrhosis 21Pま★★★ : 간경화가 일어나지 않는 경우만 reversible하다.
+★2019년도 KMLE 문제를 보여주시고만 넘어가셨습니다. (P : 문제는 각자 알아서 공부하세요.)
+앞에 varices가 생겨서 나타난 피부 병변.
+spleen의 비대를
+관찰할 수 있다.
+LC
+= liver cirrhosis
+황달도 관찰할 수
+있다.
+(1) 정의: Irreversible hepatocellular injury로 인해 Fibrosis와 Steatosis가 일어나
+Cirrhosis 상태에 도달하는 것
+(P: 최근에는 이 irreversible 한 change들이 reversible 하다는 것들이 밝혀짐.
+하지만 전체적으로는 irreversible로 생각)
+(2) 특징 (각각 해당 번호 사진의 소견)
+➀ Hepatocyte injury가 계속 지속되면 간이 재생하려는 과정에서 Regenerative nodule들 생김
+→ 간 표면이 부드럽지 않고 불규칙한 경계를 보임 (바깥쪽보다 안쪽에서 더 잘 확인 가능)
+➁ Fissure과 Fissure 사이가 넓어짐
+➂ 통상적으로 right가 더 큼. splanchnic flow를 타고 온 독소를 대상으로, detoxificatoin을 더 많이
+하는 lobe이기 때문. 하지만 이 경우에는 왼쪽 Lobe는 커지고, 오른쪽은 작아짐
+(알콜성 간경화는 반대)
+-> Lobar atrophy/ hypertrophy: 간은 오른쪽 lobe이 혈류량이 많아 독성 물질로부터 먼저 손상 받는다. 그로 인해 왼쪽 lobe는 커지고 오른쪽은 작아지게 된다.
+하지만 최종적으로 advanced form이 되면 둘 다 작아진다.
+➃/➁ 간경화가 있으면 간의 압력이 증가해서 간문맥 고혈압이 생긴다. portal vein은 mesenteric
+vessel과 splenic vessel에서 혈액을 받는데, 이로 인해 spleen에서 혈액이 잘 이동하지 못하게
+된다. 이로 인해 varices가 생기게 된다.
+∴ Splenomegaly나 Splenorenal shunt 동반 가능
++ Micro/Macronodule 동반 (nodular cirrhosis)
+➀ Liver의 경계가 불규칙함
+➁ Rt. lobe가 Lt.보다 더 작은 것 확인 가능
+➂ Collateral vessel 들이 굉장히 발달하여 있음
+➄/➅ Macro Nodule들이 많이 보임
+- ascites 보임
+★ Portal HTN이 발생하며 여러 Varix들이 생김
+➀ Esophageal Varix, Paraesophageal varix.
+➁ Gastric Fundal varix
+➂ Paraumbilical varix
+➃ Splenorenal shunt
+니다.)
+P: 간의 표면이 매끈하지 않다 = cirrhosis구나!
+김진웅 교수님께선 작년부터 출제하셨으며, 작년에는 Liver Cirrhosis가 출제되지 않았습니다.
+췌장 꼬리에 생긴 adenocarcinoma입니다.
+(좌) CT 소견상 Spleen hilum쪽에 poorly enhancing lesion이 관찰됩니다.
+(우) US에서도 Hypoechoic한 mass가 관찰됩니다.
+② 거짓낭의 경우 wall 내부에 homogenous한 액체가 고인 것으로 보다 경계가 명확합니다.
+③ 궤사성췌장염의 경우 심한 복통을 동반하며 주변조직의 괴사가 관찰됩니다.
+④ 만성췌장염의 경우 calcification이 되어 하얀색 덩어리들이 박혀있는 듯한 모양이 관찰됩니다.
+⑤ 췌장 신경내분비 종양의 경우 다른 췌장암종에 비해 조영증강이 잘돼 밝게 관찰됩니다.
+PDAC가 피마이긴 하였으나, 강조하신 사진이 아닌 다른 사진에서 출제하셨습니다.
+양이 많아지더라도 관련 사진까지 꼼꼼히 공부해주시면 좋을 것 같습니다.
+4) Pancreatic Cancer
+- 사진상에서 Duct가 늘어나있고 parenchymal atrophy가 되어있음
+- Cancer가 영상소견에서 보이지는 않다. 문제 이상함! 교수님도 모르겠다고 하심.
+➀ PDAC ★21Pま★
+- 특징: pancreatic parenchymal atrophy가 되어있고, duct가 늘어나있음
+: proximal 을 보면 head와 uncinate process에서 경계가 불분명한 mass가 보임
+: liver에 meta되는 nodule 들이 보이고 있음
+- 종류
+(a) Head에 발생
+췌장
+head
+↳ Pancreatic duct만 늘어나는 게 아니라,
+Head 쪽으로 내려오는 CBD도 막힘 → Intrahepatic duct dilatation 보임
+↳ Double duct sign (+): Bile duct와 pancreatic duct가 같이 늘어나 있음 ★21Pま★
+↳ Heterogenous pool의 enhancing mass의 형태로 나타남
+↳ 만성췌장염의 소견 동반
+↳ 예후가 매우 나쁨: Pancreatic capsule이 없어 바깥쪽으로 쉽게 invasion
+: 이자의 위치가 deep portion에 있고 주변에 중요한 혈관/림프관들 많아
+(b) Uncinate process에 발생
+↳ Aorta와 SMA를 invasion하고 있음
+↳ Mesoportal junction (portal v. splenic v. 들어가는 부분) invasion,
+↳ 앞쪽 SMV도 invasion 하고 있음
+(c) Tail에 발생
+(위 사진 출제) 확대는 해설을 작성하며 한 것이며 수업중 강조하시지 않은 사진이었습니다.
+(위 증례)
+↳ Spleen을 침범하고, 주위 Colon도 침범할 수 있음
+↳ 수술적 제거로 완치 가능
+↳ Percutaneous biopsy를 시행하면 Pancreatic tail의 poorly enhancing mass가 있고,
+Spleen에 invasion하고 있는 것 확인됨
+* 초음파로는 확인되지않는 소견이므로 조직검사 필요)
+* Percutaneous biopsy: 초음파로 보면서 바늘을 넣어 조직을 cutting을 하고 빼냄
+(아래 증례: Tail cancer로 확진됨)
+↳ Spleen hilum에 pancreatic mass cancer가 보임
+↳ 도플러 US로 혈관 위치 확인 → 바늘이 들어가 pancreatic tail cancer에서 조직을 얻음
+② Pancreatic neuroendocrine tumor (NET)
+- 다른 Pancreas에 생긴 암보다 조영증강이 잘됨 (Hypervascular type) ★21Pま★
+- malignant potential이 있는 경우 liver 등 다른장기로 metastasis 될 수 있는데,
+전이된 기관에서 생긴 전이암도 조영증강이 잘되는 Hypervascular type
+- Insulinoma나 Gastrinoma 등 호르몬을 방출하는 경우에는
+non-functioning neuroendocrine tumor에 비해 조영증강이 더 잘됨
+김진웅 교수님께서는 2020년도부터 출제하셨습니다. 2020년에는 출제되지 않았습니다.
+작년과 같은 문제가 출제되었습니다. 해설에서 초록색 화살표 위치에 대해 의문을 표해주셨는데, 위치가 잘못 표시돼 있었던 것 같습니다. 초록색 화살표 부분에 mass가 관찰되며 MRI 사진에서 HCC의 특징적인 소견이 나타납니다.
+T2강조영상에서는 병변 부위가 하얗게 high intensity로 나타납니다.
+해당부위가 T1WI 조영 전에는 어두웠다가
+T1WI 간동맥기에 조영제가 들어가며 강한 조영증상이 나타나고
+T1WI 지연기에 빠르게 washout되며 간의 background에 비해 어두운 음영을 보입니다.
+T1WI 간담도기는 지연기에서 더 시간이 지난 상태로 더욱 어두운 음영입니다.
+(10분/20분 지연기 영상)
+⇒ early wash out이라는 HCC의 특징에 부합하는 소견을 보입니다. 따라서 정답은 ③입니다.
+① 혈관종은 조영증강 시 peripheral에서 시작하여 점점 안쪽으로 조영제가 차 들어가는 특징적 소견을 보여야 하고(central fill)
+⑤ 간농양은 necrosis로 인해 생긴 cystic fluid가 검게 보이고 그 주변을 granulation tissue가 둘러싸 하얗게 보이는 특징적 소견을 보이므로(clustered sign) 답이 될 수 없습니다.
+5) Hepatocellular Cancer (HCC) 21Pま20ま★★★
+(1) 초음파 (상단)
+- 간내 Fat이 얼마나 존재하는가 / 기저질환으로 간경화 상태가 어떤가에 따라 다르게 보임
+(hypo-/iso-/hyper-echoic) : iso는 절대 시험에 안 나온다
+- Mosaic pattern은 특징적 소견 (Nodule in nodule, 눈알 모양) ★21Pま★
+⇒ 모자이크 패턴이 존재한다 = Fat을 동반하는 HCC일 가능성이 높다!
+(2) CT (하단)
+- Arterial phase에서 enhancement가 잘됨 (특징적 소견) ★21Pま★
+- Fat이 많아서 subcutaneous와 비슷한 정도로 보임
+⇒ Fat이 있다(+기저질환으로 만성간염이나 간경화 되었을 때) = HCC를 암시하는 소견
+(3) CT/MRI 소견 추가 ★21Pま★
+- (1) 간동맥기기에서 강한 조영증상 (Enhancement 잘됨, hypervascularity)
+↳ 이유) 정상 간의 3/4는 portal v.에서 1/4는 hepatic a.에서 혈류공급 받음. 그와 달리
+HCC는 신생조직이므로 대부분 hepatic a.에서 혈류를 공급받음
+⇒ Arterial phase에 조영제가 먼저 들어가 Enhancement
+- (2) Delayed Washout: 반대로 여기에서는 조영제가 부족한 상황!
+지연기에는 간 background에 비해 어두운 음영을 보임
+- (3) 기저질환으로 만성간염이나 간경화 가지고 있음
+⇒ 세가지 조건을 만족하면 암 중에서 유일하게 조직검사 없이 HCC를 진단가능
++ T2 강조영상에서는 캡슐을 동반하며 고신호강도 보임 (P: 캡슐이 없는 tumor가 안 좋은 tumor)
+- 혈관 침범이 매우 흔함 (특징적인 소견)
+➀ 간문맥 침범 ➁ 간문맥 침범 ➂ 간정맥 침범 ➃ 간정맥 침범
+이 혈액은 heart를 통해 lung으로 간다. 그래서 여러 증상들이 나타난다. 앞의 시험 문제 사진 참고.
+(4) 치료: 고주파 파열 치료술 (RFA)
+- 교수님이 하시던 일인데 몰라도 된다고 하셨습니다.
+- 요즘은 RFA electrode를 여러개 꽂아 주변의 satellite nodule 까지 같이 치료
+- 하단 RFA 방식을 이용해 완치된 환자의 간 영상소견
+No- touch 기법
+<20-1Q 기출>
+(첫번째) 단순복부촬영에서 췌장이 있어야할 자리에서 Calcification이 관찰됩니다.
+(두번째) 초음파 소견에서 주췌관의 확장과 비균질한 에코가 관찰됩니다.
+(세번째) CT에서 Pancreas가 전반적으로 atrophy되어 있고
+duct를 따라 Radiopaque한 intraductal stone이 관찰됩니다. (불규칙한 하얀 석회)
+이러면서 사진 보면 pancreatitis인지 알아야 한다고 하심 =ㅅ=;; 소신껏 공부하세요
+(1) 영상소견 (여기서 또 작년에 사진 주고 주관식 냈는데 15% 맞아서 올해는 안 낼건데,,, 아닌가 냈나 이렇게 말씀하심 ㅡㅡ)
+- 만성적인 염증으로 인해, 당연히 조직이 atrophy가 되기 때문에
+특징적으로 모든 영상에서 stone이 보임 (parenchymal calcification)
+(plane radiogram에서 pancrease가 있어야 할 자리에 calcification이 보임)
+- Ductogram/MRI/초음파 소견: 2mm이상 duct가 irregular하게 dilation 되어있음
+- CT 소견에서 췌장실질 atrophy가 되어있고,
+내부 duct를 따라 Radiopaque한 intraductal stone들이 보임
+- MRCP나 MR Cholangiopacreatogram에서는 signal void로 보임
+주변이 지저분하고 새로운 episode가 관찰됨.
+- 만성췌장염이 있으면서 급성췌장염이 동반될 수도 있음
+- 그 외 cancer로 발전할 수도 있다는 것이 중요
+<20-1Q 기출>
+11) Hemangioma
+(1) 특징: Vascular space로 이루어져 있음
+(2) 초음파소견 (우측 위에서부터 ➀, ➁, ➂ 모두)
+➀ 기본적으로 산란이나 반사가 많이 일어나 하얗게 (hyperechoic) 보임
+➁/➂ 경우에 따라 isoechoic이나 hypoechoic하게 보이기도 함
+➃ Giant Hemangioma: Heterogenous 하고 aggressive 하게 보임
+(3) 특징적소견 (혈관으로 이루어진 장기라서 조영증강 시 특징적 소견 보임)
+(a) Central fill in appreance: 점점 안쪽으로 조영제가 차 들어가는 모습
+(b) Bright dot sign: 안쪽에서 Flow 속도가 다르기 때문에 나타남
+↳ 속도가 빠를수록 빠르게 차들어가고 (오른쪽 아래 ➀)
+느릴수록 느리게 차들어감 (오른쪽 아래 ➁, ➂)
+hemangioma는 처음 출제되었습니다.
+제시된 사진은 김진웅 교수님 강의안에 수록되어 있던 Pyogenic hepatic abscess사진입니다.
+왼쪽 초음파 사진은 chronic liver abscess의 특징적 소견인 double target sign입니다.
+오른쪽 CT 사진은 괴사되며 생긴 cystic fluid가 air와 층을 이루고 있습니다.(air-fluid level)
+김진웅 교수님은 치료에 대해 강의하지 않으셨지만 4번 문제와 같이 pyogenic liver abscess의 TOC는
+항생제 & 배액술입니다.
+14) Pyogenic Hepatic abscess
+(1) Acute phase
+- 조직소견: 염증세포들이 정상적인 기질패턴에서 점처럼 찍혀 있음
+: Necrosis가 일어나면 Abscess가 됨 (포도송이들 모여있는 것 같은 특징적 소견)
+- MRI소견: Clustered sign(+)이 특징적으로 나타남 (포도송이)
+(2) Subacute, Chronic phase
+- 농양의 경계가 점점 분명해짐
+- 안쪽이 괴사되며 물성분들(Cystic fluid)이 많이 보임, 일부에서는 Air가 보이기도 함
+- Multilayer로 보이는 경우 (Double Target Sign)
+↳ Chronic hepatic abscess의 특징적인 소견
+↳ ➀ 가장 안쪽에는 Necrosis가 일어남 (검게보임)
++ ➁ 그 밖에 Granulation tissue가 모여있음 (하얗게 보임)
++ ➂ 가장 바깥쪽에는 Hyperemia (=edema, 검게 보임) 발생
+(3) Liver abscess와 Cholangiocarcinoma의 감별 ★20Pま★
+➀ Cluster sign이 있는가? (있으면 Liver abscess)
+➁ Multi-layered enhacement
+↳ Abscess) 안쪽이 초음파상에서 무언가 Fluid가 차있는것처럼 보임 (double layer)
+담도암) 안쪽이 tumor cell이라 Fluid같이 매끈하게 보이지는 않음
+➂ Round or well defined margin
++ 담관암은 bile duct가 같이 늘어나있는 모습이 보임
++ 담관암은 경계가 그릴 수 있을 정도로 분명 (자라면서 정상조직 밀어내며 자람)
+- Liver abscess
+: 초음파로 봤을 때 안쪽에 차있는 Debris와 Fluid 부분이 확인됨 (CT로는 보기 힘듦)
+: Debris 있는 부분은 조영증강이 전혀 되지 않아 검게 보임
+- Cholangiocarcinoma
+: 담도암 안쪽의 Tumor cell들은 조금씩 조영증강이 됨 + 주변 bile duct 늘어나 있음
+강의안에 없었던 사진입니다. 일단 표시된 초록색 화살표의 의미를 잘 모르겠습니다. 정확히 화살표 머리가 있는 부분은 의미가 없는 것 같고 대신 그 위에 GB주변에서 음영이 변화하는 부분에 주목했습니다.
+T2강조영상에서는 병변 부위가 하얗게 high intensity로 나타납니다.
+해당부위가 T1WI 조영 전에는 어두웠다가
+T1WI 동맥기에 조영제가 들어가며 강한 조영증상이 나타나고
+T1WI 지연기에 빠르게 washout되며 간의 background에 비해 어두운 음영을 보입니다.
+T1WI 간담도기는 지연기에서 더 시간이 지난 상태로 더욱 어두운 음영입니다.(10분/20분 지연기 영상)
+⇒ early wash out
+이라는 HCC의 특징에 부합하는 소견을 보입니다. 따라서 정답은 ④입니다.
+① 혈관종은 조영증강 시 peripheral에서 시작하여 점점 안쪽으로 조영제가 차 들어가는 특징적 소견을 보여야 하고(central fill)
+⑤ 간농양은 necrosis로 인해 생긴 cystic fluid가 검게 보이고 그 주변을 granulation tissue가 둘러싸 하얗게 보이는 특징적 소견을 보이므로(clustered sign) 답이 될 수 없습니다.
+3. MRI
+- T1 강조영상, T2 강조영상, 조영 증강영상 있음
+- CT와 유사하게 각 혈관 phase(동맥기, 문맥기, 지연기) + Hepatobiliary phase (간담도기) 영상찍음
+↳ 2018 간세포암종 진료 가이드라인
+➀ T2 강조영상: Fluid를 보는 영상
+: 대부분 병변은 Fluid가 들어와 T2 강조영상에서 하얗게 high intensity로 보임
+➁ 확산강조영상
+➂ 조영전 T1 강조영상
+5) Hepatocellular Cancer (HCC) 20Pま★★★
+(1) 초음파 (상단)
+- 간내 Fat이 얼마나 존재하는가 / 기저질환으로 간경화상태가 어떤가에 따라 다르게 보임
+(hypo-/iso-/hyper-echoic)
+- Mosaic pattern은 특징적 소견 (단 위 사진과 다르게 캡슐이 없는것도 있음) ★20Pま★
+⇒ 모자이크 패턴이 존재한다 = Fat을 동반하는 HCC일 가능성이 높다!
+(2) CT (하단)
+- Arterial phase에서 enhancement가 잘됨 (특징적 소견) ★20Pま★
+- Fat이 많아서 subcutaneous와 비슷한 정도로 보임
+⇒ Fat이 있다(+기저질환으로 만성간염이나 간경화있을 때) = HCC를 암시하는 소견
+(3) CT/MRI 소견 추가 ★20Pま★
+- (1) 간동맥기기에서 강한 조영증상 (Enhancement 잘됨, hypervascularity)
+↳ 이유) 정상 간의 3/4는 portal v.에서 1/4는 hepatic a.에서 혈류공급 받음
+HCC는 신생조직이므로 대부분 hepatic a.에서 혈류를 공급받음
+⇒ Arterial phase에 조영제가 먼저 들어가 Enhancement
+- (2) Delayed Washout: 지연기에서 간 background에 비해 어두운 음영을 보임
+- (3) 기저질환으로 만성간염이나 간경화 가지고 있음
+⇒ 세가지 조건을 만족하면 암 중에서 유일하게 조직검사없이 HCC를 진단가능
++ T2 강조영상에서는 캡슐을 동반하며 고신호강도 보임
+7) Focal Fat deposition
+(1) 정의: 지방 침착이 일어난 것
+(2) 호발부위: ➀ GB 주위, ➁ 4번 Segment 뒤쪽, ➂ Falciform lig. 주위, ➃ Subcapsular area
+(3) 원인
+: 간에서 Hepatic v.으로 drain될 때 이 네 부분들은 나머지 부분들과 다른 혈관으로 drain 됨
+⇒ 간의 다른 실질부분과 지방 축적 정도가 달라짐
+⇒ 따라서, Tumor와 감별이 필요!
+(4) 특징
+- Fat은 초음파에서는 하얗고, CT에서는 어둡게 나옴 (이부분이 지방침착된 부분)
+- MRI에서는 하얗게 보였다가 (➄) → 간에서 Fat을 억제하고 나면 사라짐 (➅)
+8) Focal Fat Sparing
+(1) 정의: 지방 침착이 이 부분만 안 된 것
+(2) 호발부위: Fat deposition과 같은 부위 (P : 중요하지만 모르셔도 됩니다(??))
+(3) 특징
+- 초음파에서는 까맣게 보임
+- CT를 찍으면 안보임 (초음파에서 나와서 암인줄알고 대형병원으로 전원하는 경우 多)
+↳ 감별법: CT ★20Pま★
+- MRI T1 강조영상에서 지방 Suppression 시키면 하얗게 남음 (하단 ➂)
+11) Hemangioma
+(1) 특징: Vascular space로 이루어져 있음
+(2) 초음파소견 (우측 위에서부터 ➀, ➁, ➂ 모두)
+➀ 기본적으로 산란이나 반사가 많이 일어나 하얗게 (hyperechoic) 보임
+➁/➂ 경우에 따라 isoechoic이나 hypoechoic하게 보이기도 함
+➃ Giant Hemangioma: Heterogenous 하고 aggressive 하게 보임
+(3) 특징적소견 (혈관으로 이루어진 장기라서 조영증강 시 특징적 소견 보임)
+(a) Central fill in appreance: 점점 안쪽으로 조영제가 차 들어가는 모습
+(b) Bright dot sign: 안쪽에서 Flow 속도가 다르기 때문에 나타남
+↳ 속도가 빠를수록 빠르게 차들어가고 (오른쪽 아래 ➀)
+느릴수록 느리게 차들어감 (오른쪽 아래 ➁, ➂)
+14) Pyogenic Hepatic abscess
+(1) Acute phase
+- 조직소견: 염증세포들이 정상적인 기질패턴에서 점처럼 찍혀 있음
+: Necrosis가 일어나면 Abscess가 됨 (포도송이들 모여있는 것 같은 특징적 소견)
+- MRI소견: Clustered sign(+)이 특징적으로 나타남 (포도송이)
+(2) Subacute, Chronic phase
+- 농양의 경계가 점점 분명해짐
+- 안쪽이 괴사되며 물성분들(Cystic fluid)이 많이 보임, 일부에서는 Air가 보이기도 함
+- Multilayer로 보이는 경우 (Double Target Sign)
+↳ Chronic hepatic abscess의 특징적인 소견
+↳ ➀ 가장 안쪽에는 Necrosis가 일어남 (검게보임)
++ ➁ 그 밖에 Granulation tissue가 모여있음 (하얗게 보임)
++ ➂ 가장 바깥쪽에는 Hyperemia (=edema, 검게 보임) 발생
+(3) Liver abscess와 Cholangiocarcinoma의 감별 ★20Pま★
+➀ Cluster sign이 있는가? (있으면 Liver abscess)
+➁ Multi-layered enhancement
+↳ Abscess) 안쪽이 초음파상에서 무언가 Fluid가 차있는것처럼 보임 (double layer)
+담도암) 안쪽이 tumor cell이라 Fluid같이 매끈하게 보이지는 않음
+➂ Round or well defined margin
++ 담관암은 bile duct가 같이 늘어나있는 모습이 보임
++ 담관암은 경계가 그릴 수 있을 정도로 분명 (자라면서 정상조직 밀어내며 자람)
+- Liver abscess
+: 초음파로 봤을 때 안쪽에 차있는 Debris와 Fluid 부분이 확인됨 (CT로는 보기 힘듦)
+: Debris 있는 부분은 조영증강이 전혀 되지 않아 검게 보임
+- Cholangiocarcinoma
+: 담도암 안쪽의 Tumor cell들은 조금씩 조영증강이 됨 + 주변 bile duct 늘어나 있음
+강의안과 동일한 사진입니다.
+초음파소견: 늘어나있는 EBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+CT 조영증강 전: CBD 내의 Intacted Radiopaque stone이 보임
+이 두 사진을 통해 Choledocholithiasis를 확인할 수 있습니다.
+9) Choledocholithiasis (Stone in Extrahepatic duct)
+(1) 영상
+- (좌측상단) CT 조영증강 전: CBD 내의 Intacted Radiopaque stone이 보임
+- (우측상단) 초음파소견: 늘어나있는 EBD에 echogenic stone이 끼어있고 뒤쪽 shadowing 보임
+- (좌측하단) CT 조영증강 후
+↳ radiopaque stone 주변 염증으로 인한 bile duct wall thickening과 enhancement가 보임
+↳ 위쪽으로 bile duct가 늘어남
+↳ Cholangitis가 동반된 것 확인
+- (우측하단) MRI
+↳ MRI에서 대부분 stone은 (특히 pigmented stone, cholesterol stone은) Signal void intensity
+형태로 까맣게 보임
+↳ Bile은 물성분처럼 하얗게 보임
+⇒ extrahepatic bile duct(CBD)에 있는 stone을 볼 수 있음
+- CT에서는 성분에 따라 다르게 보이는데, Isoattenuation (Cholesterol)한 경우가 가끔 있음
+특징적으로 모든 영상에서 Stone이 관측이 된다.
+Plane radiogram에서 Pancreas가 있어야 할 자리에 Calcification이 보인다.
+CT 소견에서 췌장실질이 Atrophy가 되어있고, 내부 duct를 따라서, Radiopaque한 Intraductal stone이
+보인다.
+그 외에, 만성이자염의 원인으로는 음주가 가장 흔하며, 임상양상으로는,
+① Epigastric pain ② 흡수장애 (체중감소, 지방변) ③ Impaired glucose tolerance, DM이 존재한다.
+(1) 영상소견
+특징적으로 모든 영상에서 Stone이 보인다.
+(Plane radiogram에서 Pancrease가 있어야 할 자리에 Calcification이 보임)
+Ductogram / MRI / 초음파 소견 : 2mm 이상 Duct가 Irregular하게 Dilation 되어있다.
+CT 소견에서 췌장실질이 Atrophy가 되어있고, 내부 duct를 따라서, Radiopaque한
+Intraductal stone이 보인다.
+MRCP나 MR cholangiopancreatogram에서는 signal void로 보인다.
+만성췌장염이 있으면서 급성췌장염이 동반될 수 있다. ★
+그 외, Cancer로 발전될 수 있다는 것이 중요.

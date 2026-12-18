@@ -1,0 +1,981 @@
+3p 설명 추가
+4P 회색 글씨 검은색 전환
+5p 설명 추가
+6p 볼드체 변환
+10p 회색 글씨 검은색 전환
+12p 설명 추가
+18p 설명 추가
+20p 그림 C 제목 교체
+21p m/c 추가, 설명 추가, 볼드체 처리, 단어 수정
+23p 설명 추가
+24p 용어 수정
+25p 설명 추가
+26p 26Pま 추가, 회색 글씨 검은색 전환, 용어 수정
+31p 설명 추가
+32p 회색 글씨 검은색 전환
+35p 회색 글씨 검은색 전환
+37p 26Pま 추가
+41p 설명 추가
+오타 수정 – 2,3,4,5,10,11,12,13,15,20,21,24,25,27,31,35,37,40,42,44,47,51p
+Ⅰ. 사구체 질환 개요
+Ⅱ. 사구체(glomerulus)의 구조
+1) 구조
+2) 전자현미경검사 (Electron Microscopy = EM)을 이용한 단백질 침착부위 검사3) 용어의 정의 : Diffuse vs Focal & Global vs Segmental
+4) 사구체 질환의 진행 기전
+Ⅲ. 신장 질환
+1) Primary glomerulopathy
+1. Nephrotic Syndrome
+⓵ MCD (Minimal Change Disease, 미세변화질환)
+⓶ FSGS (Focal Segmental GlomeruloSclerosis, 국소분절사구체경화증) ⓷ MN (Membranous Nephropathy, 막신장증)
+⓸ MPGN (MembranoProliferative GlomeruloNephritis, 막증식성사구체신염) 2. RPGN (Rapidly progressive glomerulonephritis, 급진행성 사구체신염) 3. PIGN(Post-Infectious GlomeruloNephritis, 급성감염후사구체신염)
+4. IgA nephropathy (IgA 신병증)
+2) Systemic diseases & Heredity disorders
+1. Lupus Nephritis
+2. Diabetic nephropathy(당뇨병신증)
+3. Alport syndrome (알포트 증후군)
+4. Amyloidosis(아밀로이드증)
+3) Cystic diseases
+1. ADPKD(Autosomal dominant polycystic kidney disease, 상염색체우성 성인형 다낭신) 2. ARPKD(Autosomal recessive polycystic kidney disease, 상염색체열성 유아형 다낭신) 3. Cystic renal dysplasia(낭성신장형성이상)
+Ⅳ. 기출문제
+본과 1학년 때, pathogenesis, 병이 어떻게 생기는지에 대해 얘기를 했는데, 이번 수업에서는 조금이라도 한 번 언급하고 질환별로 쑥쑥 훑고 지나가는 형태로 수업하겠다고 말씀하셨습니다. 26검) 신장질환은 크게 4가지 부분 사구체(m/c), tubule, interstitium, blood vessel에 존재하는 질환이 있고 이번시간에 그 질환들에 대해 알아보겠다고 하십니다.
+Ⅰ. 사구체 질환 개요
+- 신장 질환의 종류
+사구체질환(Glomerular d’s)
+이번 수업은 신장 질환 중 가장 많은 사구체 질환을 중심으로 수업할 것.
+신세관 및 사이질 질환(Tubulointerstitial d’s)
+신혈관질환(Renal vascular d’s)
+신장의 낭성질환(Cystic d’s)
+요로폐쇄(Urinary obstruction)
+신장종양(Neoplasms)
+kidney는 retroperitoneal organ으로 양쪽에 존재하는데 kidney의 바깥쪽 cortex에만 사구체가 존재함. 한 쪽 kidney의 cortex에 100만여개의 사구체가 존재. 그렇게 많은 사구체가 현미경으로 보면 10~20 개 정도 보임. 그 정도로 작기 때문에 사구체 질환은 무조건 현미경 이용. 광학, 면역, 전자현미경 3가지 세트로 소견을 확인해 어느 구조에 이상이 있는지 진단.
+⚬ 신장 생검
+- kidney는 retro-peritoneal organ→ 엎드려서 생검
+- 지금은 초음파를 이용해 probe를 직접 대고 sono guided needle biopsy를 한다.
+- sono probe를 사용하는 이유: 사구체는 신장의 피질에만 존재하는데 depth 1cm 이내에 있으므로 kidney의 cortex를 정확히 생검해야 하기 때문이다.
+- needle biopsy를 하면 가느다란 실 모양의 조직을 취하게 되는데, 왼쪽 두 번째 사진에서 동글동글한 붉은 모양이 사구체이다. 반면 세 번째 사진처럼 medulla에서 biopsy를 하면 동글동글한 덩어리가 없다.
+정확하게 cortex에서 조직을 biopsy 하지 못하면 사구체를 얻지 못함 그대로 현미경에다 두고 육안으로 확인한 다음,
+위 사진의 붉은 덩어리(사구체)를 확인-> 이 부분을 넣어야 검사가 됨,
+보이지 않는 부분은 검사 결과 나오지 않음
+⚬ Pathologic examination of renal biopsy
+- 위의 LM 4가지(왼쪽부터 차례대로 H&E 염색, PAS 염색, Masson Trichrome 염색, silver 염색)는 전 세계 모든 Renal report에서 쓰이는 것이다.
+- PAS 염색은 GBM(glomerular basement memb.), TBM(tubular basement memb.)을 빨갛게 염색- Masson Trichrome 염색은 주로 collagen을 염색
+- silver 염색은 GBM을 진한 회색으로 염색
+- IF에서는 다양한 병인을 확인한다. (사진은 IgA - apple green color로 뒤에 다시 나옴) - 병인이 침착된 자리(ex. IgA가 침착된 자리, amyloid가 침착된 자리, viral particle 등)를 확인할 때 EM을 사용한다.
+- biopsy 후 광학현미경, 면역형광현미경,
+전자 현미경 검사를 진행한다.
+- 사구체는 Afferent arteriole을 타고
+들어와 여과를 하고 efferent arteriole로
+빠져나감. 이때, 이 혈관벽들이 얼마나
+두꺼워졌는가, 얼마나 망가졌는가를
+확인하는 것 – 광학현미경
+- 대부분의 사구체 질환들은 면역학적인
+기전에 의해 발생하기 때문에
+항원항체복합체들이 어디에 침착이
+됐는가를 확인하는 것- 면역형광현미경
+- 사구체의 여러 구조(basement
+membrane, endothelial cell, podocyte
+등)들 중 정확히 어디에 침착되어있는가
+확인하는 것 - 전자현미경
+⚬ Inflammatory renal disease
+- 사구체 질환 - 주로 면역학적 원인
+세뇨관 간질 질환 – 허혈성, 독성 및 전염성 원인이 많음
+- 사구체, 세뇨관, 사이질, 혈관의 4가지 구성성분을 침범하는 병변으로 구분 - 신장의 상호의존적 구조 때문에 병변이 진행하면 이차적으로 다른 구성성분에도 영향 - 사구체 질환 진단 시, 병리소견 외에 임상증상, 검사결과, 원인 등에 대한 종합적인 판단이 요구
+사구체 질환에 있어서 renal biopsy가 gold standard이기는 하나 임상적인 소견, lab 결과, 히스토리까지 전부 파악을 해야 진단을 할 수 있음. 임상 의사와 병리 의사가 의존적으로 함께 진단해나가는 영역.
+- 사구체질환의 진단은 같은 임상 증상을 보이면서 다른 병리 소견을 보이거나, 같은 병리 소견을 보이지만 다른 임상 증상을 보이는 경우가 많다.
+- 종양은 임상 증상이 아무리 다르더라도 병리 소견으로 정리가 되지만 사구체 질환은 그렇지 않기 때문에 병리 의사와 신장내과 의사의 커뮤니케이션이 굉장히 중요하다. (사구체 질환의 큰 특징) 23Pま
+병리 진단(신생검; renal biopsy) ;
+염증성 신질환 진단의 "Gold standard"
+- 유사한 임상소견을 보이는 신 질환의 감별에 매우 유용,
+임상 의사에게 신질환의 진단, 예후, 치료에 대한 정보를 제공
+하지만...
+1) 임상정보에 대한 요구도↑ (ex. proteinuria가 얼마나 심한지, BUN, Cr이 얼마나 높아져있는지 등) 2) 신생검 조직의 크기가 진단의 정확도에 영향 (ex; 군 신검에선 샘플 good 노인들 샘플 bad) 3) 다양한 병인에 의한 경우라도 신생검 조직 소견이 형태적으로 유사 4) 환자의 상태에 따른 변화, 치료 약제에 의한 변화 등 다양한 소견이 동시 다발적으로 발생 가능5) 진단 시 두 가지 이상의 질환이 공존하는 경우도 드물지 않음
+⚬ 신장생검 조직분배
+- 가느다란 실지렁이 같은 specimen을 잘라내고
+전자현미경, 광학현미경, 면역형광현미경 검사를 위해 각각의 고정액에 넣게 된다.
+- 예전에는 위 사진 같은 프로토콜에 따라 고정액에 넣었는데 지금은 임상의사와 함께 의심되는 질환에 따라 어떤 검사를 할 것인지 결정한다.
+ex) IgA nephropathy이면 IF가 가장 중요하니 가장 사구체가 잘 보이는 쪽을 면역형광검사에 넣게 된다. 병리 의사, 신장내과 의사의 커뮤니케이션이 가장 중요하고 진단적 중요도에 따라 조직 분배를 하게 된다.
+Ⅱ. 사구체(glomerulus)
+1) 구조
+- 오른쪽 그림처럼 맨 끝단에 있는 cortex에서 사구체가 대롱대롱 매달려있음.
+- 들세동맥을 타고 들어와 날세동맥을 타고 나가는 형태
+- Aorta > Renal artery > Segmental artery > Interlobar artery > Arcuate artery > Cortico radiate artery > Afferent arteriole > Glomerulus로 이어지며 Glomerulus는 cortex에만 존재함
+- 보우만 주머니 안에 모세혈관이 동그랗게 토리를 만들고 있는 것이 glomerulus이다. - 보우만 주머니 안에서 모세혈관을 잡아주고 있는 결합조직이 mesangium 이다. - mesangium안에는 mesangial cell이라는 macrophage가 존재한다.
+- 한쪽의 신장에는 약 100만여개의 사구체가 존재한다.
+- 네프론 : 하나의 사구체에서 시작하여 proximal tubule, loop of Henle, distal tubule, collecting duct로 이어지는 구조물 단위
+- 사구체라는 큰 덩어리가 있고, 주변에 tubule과 혈관이 있다.
+- tubule과 tubule 사이 빈 공간을 간질(interstitium)이라고 한다.
+- tubule에 병이 생겨 쪼그라들면 간질이 노출된다. (병적임)
+- afferent arteriole에서 들어오는 모세혈관들이 단위별로 똬리를 틀고 있다가 efferent arteriole로 빠져나감
+- 보우만 주머니에서 여과가 이루어지고 urinary space로 빠져나와 오줌이 만들어진다. - 보우만 주머니는 tubule과 이어지는 상피세포(parietal epithelium)로 피복되어 있고 안에는
+모세혈관이 분포.
+- 왼쪽에 있는 사구체와 달리 오른쪽 사구체는 사구체 기저막이 두꺼워져 있다.
+- 원인을 알기 위해 면역형광검사나 전자현미경 검사가 필요하다.
+- 사구체를 cross-section 한 그림
+- 바깥쪽 노란색 : 보우만 주머니
+- 보우만 주머니는 parietal epithelium(벽측상피세포)으로 피복되어 있다.
+- 안쪽엔 visceral epithelium=podocyte (장측상피세포)가 존재한다.
+- 사구체 속 모세혈관은 그물처럼 뭉쳐져 있으면서 토리를 틀다가 나가게 되는데 여기서 filtration이 일어나고 urinary component가 urinary space로 빠져 나간다.
+- 모세혈관은 너덜너덜하게 구멍(fenestrae)이 뚫려져 있다.
+- 모세혈관 lumen 바깥에는 기저막(basement membrane)이라는 구조물이 있음 (그림상 자주색으로 표현) podocyte와 함께 혈액의 성분에 따라 출입을 조절하는 장벽 역할
+- 기저막 바깥쪽에 visceral epithelium(=podocyte: 장측상피세포)의 cytoplasm이 마치 문어발처럼 달라붙어 있는데 이를 foot process라고 함
+⇒ 사구체의 모세혈관 벽은 (안쪽부터 순서대로) 구멍이 뚫린 혈관내피세포, 기저막, podocyte의 세포질 (장측 상피세포의 세포질)의 3층으로 이루어져 있다.
+2) 전자현미경검사(Electron Microscopy=EM)를 이용한 단백질 침착부위 검사
+- 어디에 침착되었는지 구체적인 위치 파악이 가능.
+- 사구체 질환의 기전은 대부분 면역학적 기전이기 때문에, 면역복합체가 사구체의 어느 구조에 침착되는지에 따라 질환이 결정된다.
+- 면역 단백질(면역 복합체)이 침착되는 부위
+1번: subepithelium(podocyte의 직하방)에 침착
+2번: epithelium 옆에 침착
+3번: subendothelium에 침착
+4번: mesangium에 침착
+5번: glomerular basement membrane에 침착
+-> 구체적인 위치는 전자 현미경을 통해 확인해야
+한다. IF를 통해 면역복합체가 침착되어 있음을
+짐작하고, EM을 통해 구체적 위치를 찾는 것!
+- mesangium (가운데 초록색) 이 모세혈관들을 너덜너덜하지 않게 서로 잡아줌
+- subepithelial deposit ; podocyte(장측상피세포) 밑에 침착
+- subendothelial deposit ; capillary 하방에 침착
+- mesangial deposit ; mesangium에 까맣게 침착
+* EP : podocyte(visceral epithelium)
+* LD : basement memb.
+* EN : 모세혈관 endothelium
+glomerular basement membrane 위아래로 구멍이 있는 EP, EN이 존재하여 모세혈관에서 바깥쪽으로 전하와 물질의 크기에 따라서 여과가 발생함
+3) 용어의 정의 : Diffuse vs. Focal & Global vs. Segmental 18Pま,19Pま
+Diffuse(미만성) (≥50%)
+Focal(국소성)
+신장 전체 사구체의 50% 이상 병변이 침범ex) 100개 중 50개 이상 질병이 보이면 diffuse
+신장 전체 사구체의 50% 미만 병변이 침범ex) 100개 중 10개 정도에 질병이 보이면 focal
+Global(광범위) (≥50%)
+Segmental(분절성)
+하나의 사구체에서 50% 이상 병변이 침범
+하나의 사구체에서 50% 미만 병변이 침범
+4) 사구체 질환의 진행기전
+1. Focal GS(glomerular sclerosis)
+→ Focal한 사구체의 손상에서 diffuse한 손상으로 변화해 감. 들어오는 피의 양은 같은데 일할 수 있는 사구체의 수가 줄어든다 (신실질 감소)
+→ glomerular hypertrophy (남아있는 사구체에 비대 발생. 과한 부담을 주므로), intraglomerular hypertension
+→ capillary hypertension
+→ 상피세포 및 내피세포의 손상
+→ 단백뇨(혈관이 손상되면서 여과되면 안되는 물질들까지 여과됨)
+2. Interstitial fibrosis / tubular atrophy
+: 사구체 손상보다 신기능의 이상 정도를 가장 잘 반영
+50% 미만 sclerosis ⟶ 75% sclerosis ⟶ 100% global sclerosis
+- (두 번째 사진) 하나의 사구체안에 (45% 정도) segmental하게 sclerosis 발생 - 오른쪽으로 가면서 sclerosis가 증가하고 마지막 사진에서는 global한 sclerosis 발생, 100% fibrosis가 되었다.
+- global sclerosis가 생기는 사구체가 등장하면 일을 할 수 있는 신장 실질이 감소 ⟶ glomerular hypertrophy ⟶ capillary hypertension ⟶ podocyte, 내피세포의 손상으로 단백뇨 발생 - (초록색 표시) tubule이 쪼그라들면서 기저막(PAS 염색에 의해 진하게 염색된 부분)이 노출된다. ⇒ interstitial fibrosis, tubular atrophy의 발생
+⇒ 주변조직의 손상이 사구체가 얼마나 망가져있는지를 나타내는 지표
+-60세 여자 환자
+-U/A : protein 3+, blood 3+
+-serum BUN, creatinine 상승
+-위 사진 : 염증은 심하지만 tubule은 아직 살아있는 상태
+-오른쪽 : 왼쪽 아래의 정상 kidney와 비교해서 염증세포가 infiltration, 사구체가 망가져 있는 global sclerosis, end stage kidney, tubular atrophy
+- 오른쪽 밑 고배율 사진을 보면 뽀글뽀글하게 빨갛게 변해버린 것이 죽어버린 사구체.
+- IF 결과; IgG 동그란 구조물은 모이지만 apple green color의 두드러진 형광빛은 안보임, IgA 강한 발현
+- 진단 : advanced IgA nephropathy, end stage kidney (경과한 과정에 따라 다 망가져버리면 구분할 수 없지만 IF나 EM 소견에 따라서 초기 질환을 진단. 망가지면 다 비슷하게 망가짐.)
+Ⅲ. 신장 질환
+Glomerular disease
+PRIMARY GLOMERULOPATHY
+- Acute Proliferative GN (급성 증식사구체신염)
+- Rapidly Progressive (crescentic) GN (급진행(초승달) 사구체신염) ; emergency에 해당- Membranous Nephropathy (GlomeruloNephritis) (막신장병증)
+- Minimal Change Disease (미소변화질환)
+- Focal Segmental GlomeruloSclerosis (초점분절사구체경화증)
+- MembranoProliferative GN (막증식사구체신염)
+- IgA nephropathy (IgA 신병증)
+- Chronic GN (만성사구체신염) ; 거의 투석 단계에 이름
+SYSTEMIC DISEASE WITH GLOMERULAR INVOLVEMENT - SLE , Diabetes mellitus, Amyloidosis
+- Goodpasture syndrome, Wegener granulomatosis, Microscopic polyarteritis/polyangitis - Henoch-Schonlein Purpura
+- Bacterial endocarditis
+HEREDITARY DISORDERS
+- Alport syndrome
+- Thin basement membrane disease (TBMD)
+- Fabry disease
+- Primary Glomerulopathy의 주황색 2가지 질환 : nephritic disease(염증성 질환) - Primary Glomerulopathy의 파란색 4가지 질환 : nephrotic syndrome(신증후군) - 간이나 신장은 본인이 손상되면 다른 데도 손상이 되고 다른 장기에 손상이 오면 이차적으로 공격을 받는 경우도 있음 – Systemic disease with glomerular involvement
+* Nephrotic syndrome : 소변에서 배설되는 단백질 양이 3.5g 이상, hyperlipidemia, 부종 나타남
+1) Primary glomerulopathy – Nephrotic syndrome23Pま
+답 :１번 - 백혈구 수치가 조금 올라있고, BUN/creatinine, ASO도 정상, 항핵항체 음성, 부종 있음 - ASO 높은 경우 post streptococcus glomerulonephritis 의심
+- protein 4+, 24시간 단백질 3850 mg -> nephrotic syndrome의 criteria가 3.5g 이상이므로 부합한다
+1. Nephrotic syndrome
+3.5g 이상의 단백뇨, 저알부민혈증, hyperlipidemia, edama 가 특징적 ① MCD (Minimal Change Disease, 미세변화신증, 미소변화질환) 23, 25ま
+LM
+IF
+EM
+sx.
+normal
+negative
+loss of foot process
+Nephrotic SD
+- 이름은 변화가 작아보이나 매우 심한 단백뇨를 보임
+① 소아 신증후군의 m/c 원인 (65%)
+② 현미경적 소견 26Pま
+- LM, IF : 정상(형태학적 변화가 거의 없음->이름에 minimal change라는 표현이 들어간 이유) - EM : 족돌기의 미만성 소실 (Visceral epithelial, Effacement of foot process) 22,23,26Pま - 비정상적인 ptn.이 foot process에 뭉쳐있는 양상(effacement) → Foot process가 다 붙어 버림
+→ 붙어버린 Foot process 소실 → 많은 양의 protein이 밖으로 나감 ----> 족돌기들이 다 붙어버리면, proteinuria가 생기는 이유?
+족돌기들이 다 붙으면 물리적으로 막고 있는 것 같아보이지만, foot process로서의 기능이 다 소실된
+상태. foot process가 기능하여 물질들을 걸러내야 하는데, 그러지 못하므로 ‘커피포트의 거름종이’처럼 단백질들이 다 빠져나간다!
+올해 교수님 표현에 의하면 ‘물을 많이 넣은 밀가루 반죽이 위를 덮은 것’과 비슷하다고 하셨습니다. 결론적으로 중요한 것은 막고 있는 것이 아니라 다 투과해버린다는 것!!
+- MCD는 소아에서 많고, 성인 환자도 가끔 존재함. 스테로이드에 잘 반응하는 편. - 광학현미경에선 정상소견 보임 25ま-MCD EM 사진
+-(붉은색 표시):effacement
+(=podocyte의 foot process loss) 25ま
+아래 정상 사진에 비해 매끈하다.
+- 정상 EM 사진
+- podocyte의 정상적인 foot process (바
+로 위의 MCD 사진과 비교하기)
+- podocyte의 foot process 안에
+actin filament(세포골격단백질)가
+있다.
+- foot process 사이는 nephrin
+이라는 단백질이 서로
+연결해주고 있다.
+-
+- 이것에 의해 foot process가
+반듯하게 서 있어야 하고, 그
+사이로 urination이 되어
+filtration이 이루어져야 하는데 이
+podocyte가 비정상적으로
+주저앉아 안에 있던 알부민이
+바깥으로 퍼져나가게 된다.
+강의안에는 있지만 올해는 자세히
+설명하지 않으셨습니다.
+2022 기종평 (왼쪽 11번)
+- 16세 남아, 전신 부종, 알부민과 총 단백질 떨어져 있으며 콜레스테롤 높음 - 24시간 소변 단백질 10.6g -> nephrotic syndrome에 준하는 결과
+- 소아 nephrotic syndrome에서 가장 비율이 높은 것이 MCD -> 가장 가능성이 큰 것을 물어봄 - minimal change disease는 foot process가 가장 큰 문제이므로 답은 2번 - 16세는 소아청소년과에 다니는 연령
+2023 공동 모의고사 (오른쪽 9번)
+- 극히 정상적인 광학현미경 검사 소견
+- 전자현미경 사진 : foot process가 망가진 모습
+올해 새롭게 추가하신 문제
+② FSGS (Focal segmental glomerulosclerosis, 국소분절사구체 경화증)
+LM
+IF
+EM
+focal, segmental sclerosis
+IgM, C3 (focal)
+loss of foot process
+① 신사구체의 일부(=focal) 에서 모세혈관에 분절성(=segmental) 경화증이 특징 18, 21Pま ② 임상증상: nephrotic and subnephrotic proteinuria, focal segmental이므로 신장 전체의 50%미만 병변이 침범. 하나의 사구체에서도 50% 미만의 모세혈관에서 경화성 변화가 나타남 20Pま ③ IF에서는 IgM, C3 등의 물질들이 침착되지만 이는 질병의 원인이 아닌 뭉쳐진 혈관들에 의해 빠져나가지 못한 질병의 결과로 침착이 되는 것 (진단에는 전혀 도움이 되지 않는다)
+④ EM 소견 : loss of foot process (MCD와 pathogenesis 같음) - 신증후군 범주에 드는 proteinuria EM 소견은 MCD와 비슷하지만 steroid에 반응이 없음
+하나의 glomerulus 안에 50%미만이 경화되어
+3개 중 1개이므로 focal, 병변 부위가 하나의 사구체에서 절반 미만이므로(노란색 동그라미)
+있으므로(붉은색 동그라미) segmental sclerosis
+segmental
+경화(떡살처럼
+보임)
+하나의 사구체 전체가 다 죽음 global sclerosis
+(올해 강의안엔 없었던 그림)
+살 아 있 는
+Glomerulus
+7개 중에서 1개가 살아있다 → diffuse (주로 end stage) (올해 강의안엔 없었던 그림)
+- D/Dx with MCD 18,19,20Pま 23, 26Pま
+정상 손상부위
+FSGS를 MCD로 진단하게 되는 이유 : 현미경 검사 시에 100만 개의 사구체 중 focal한 병변 부위가 발견되기 어렵다. (FSGS는 50% 미만으로 사구체 손상이 존재하므로 biopsy한 조직은 정상 사구체 조직일 수 있어 MCD로 잘못 진단할 수밖에 없다.)
+따라서 hidden FSGS를 고려한 study가 이루어져야 한다.
+공통점
+foot process의 이상 ⇒ MCD와 FSGS의 기전은 같다 EM : Visceral epi.의 변성이나 BM으로부터의 탈락 등 → Visceral epithelial cell injury (Effacement된 소견이 MCD와 FSGS 유사)
+차이점
+MCD와 구별되는 FSGS의 특징!
+· Hematuria
+· Non-selective proteinuria
+→ MCD에서는 albuminuria(selective), FSGS에서는 다른 protein도 많이 나옴· Resistant to steroid therapy (스테로이드 치료에 반응 X)
+→ MCD를 생각하고 steroid를 투여했는데 반응x
+· IF : IgM, C3 deposition (면역기전이 없는데 면역물질들이 발견) ま (참고사항 : 사구체가 망가지다보니 정상적으로 혈류에 떠다니던 IgM이나 보체가 경화로 인해 빠져나가지 못하고 여기에 묶여져 있다가 우연히 검출) FSGS에서 IF 검사시 염색된 부분이 발견되는 이유는 면역학적 원인 때문에 질병이 발생한 것이 아니라 FSGS가 발생하여 결과적으로 면역물질이 침착되었기 때문이다. MCD는 IF 검사 염색 음성.
+- MCD는 국소에서 시작하여 미만성이 되면서 질환이 되지만 FSGS는 국소 자체에서 질환이 됨
+※ 항체 매개성 사구체손상 23, 26Pま25ま
+각각에 대한 발병기전에 대한 질환의 예시 물어보셨습니다. 질환도 암기해놓는 것이 좋을 것 같습니다. - 사구체 신염의 대부분
+- 면역반응물이 과립상으로 사구체 기저막 또는 메산지움 내에 침착
+① 사구체내에 존재하는 조직항원에 의해 손상
+; 제자리 면역복합체 형성 (In Situ immune complex deposition)
+ⅰ) [그림 B]
+- Anti-GBM (Ab-induced) GN – membranous deposition (항사구체기저막신염)
+→ RPGN, Goodpasture synd.
+; 사구체의 기저막에 존재하는 항원(빨간 공모양)에 대한 항체가 발생하여 면역복합체가 기저막을 따라 침착되는 질환
+ⅱ) [그림 A] Heymann nephritis (헤이만신염) – subepithelial deposition (to megalin) 21Pま → MN (to PLA2R, phospholipase – A2 receptor) 25ま
+; 쥐를 대상으로 하는 실험에서 megalin이라는 단백질에 의해 항원항체복합체가 침착되는 것을 확인. 사람에서는 megalin 대신 PLA2R이라고 하는 것이 podocyte receptor인데 여기서 항원항체복합체가 형성되는 것. 자가면역질환이라고 표현해도 되겠음.
+or 순환혈액 내에 존재하는 조직항원이 사구체에 심어져서 손상
+② 순환 혈액 내에서 형성된 항원-항체복합체가 사구체 내에 침착되어 손상 ⅰ) [그림 C] 순환면역복합체 형성 (Circulating immune complex deposition)
+; Circulating immune complex GN - subendothelial deposition
+→ MPGN 25ま
+③ MN (Membranous Nephropathy, 막신장병증) m/c
+LM
+IF
+EM
+diffuse capillary wall thickening
+granular IgG, C3
+subepithelial deposit
+Ab to PLA2R
+① 현미경적 소견
+- LM : 사구체 모세혈관벽이 미만성 비후 (사구체 모세혈관벽을 따라 면역복합체 침착) - IF : IgG 침착 26검)교수님께서 IgG하면 MN이라고 생각할 정도라고 하셨습니다.
+- EM : 사구체 기저막의 상피세포 하부에 전자고밀도물질 침착 (subepithelial deposit) 18Pま 즉, BM과 VISCERAL EP. 사이에 면역복합체가 침착되는 것!
+↳ Podocyte의 megalin(PLA2R)에 대한 항체 형성되기 때문에 subepithelial deposit이 발생
+정상 Capillary wall thickening granular IgG detection
+subepithelial
+deposit
+visceral epi.
+기저막
+하방에 침착
+spike (돌기, 은돌기) 형성
+전자현미경으로 관찰시 podocyte
+- podocyte 하방에
+하방, BM 위쪽에 새까만 전자
+항원항체복합체 침착
+고밀도 물질들이 침착되어있음
+(대부분 IgG이다.)
+은염색 : basement membrane이 까맣게 보이며, deposit은 염색이 안 되어 해당 부위가 왕관모양(spike)으로 보임
+← 국시나 임종평 문제에서 spike가 가끔 언급됨.
+실질적으로 이것까지 볼 필요는 없으나 문제 풀기 위해 알아야 함.
+해를 돕기 위해 인터넷에서 찾은 그림입니다. 약간의 부연설명을 하자면, 항원항체복합체가 침착되는 정확한 위치는 GBM과 podocyte의 바닥면 사이고, 면역복합체들이 여기에 덩어리째로 쌓이면, 그 자극으로 인해 podocyte의 foot process들은 틈새를 잃고 납작하게 뭉개지면서 들러붙는 현상(Effacement) 이 발생합니다. 이때, Podocyte가 비정상적인 면역복합체 덩어리를 벽을 쳐서 격리시키려고, 새로운 기저막(Matrix) 물질을 분비해 복합체들 사이사이로 뻗어 올라가는 능동적인 반응을 통해 사이사이로 기둥을 세우며 자라난 새 기저막 구조물이 스파이크입니다. 여기서 헷갈릴 수 있는 것은 podocyte가 유도를 하는 것이고 spike 구조는 GBM의 구조입니다.
+아래 문제
+- 38세 여자, 부종으로 내원, 이상지질혈증, 단백 2+, nephrotic syndrome에 준하는 요단백 수치 - 광학현미경 소견 : 모세혈관 벽이 두꺼워져있음
+- 은 염색 : spike 형성 -> 이것까지만 해도 눈 감고 MN을 쓰면 된다.
+- 면역형광현미경 소견 : apple green color, IgG가 잘 보인다.
+공동 모의고사 문제
+- 54세 남자 환자, edema, 혈압약 복용 중
+- lupus 항체 검사 negative, ASO 정상
+- 이 문제에서는 사진만 집중해서 보기
+- IgG가 모두 (+) ⟶ MN / IgG4가 (+) ⟶ primary MN 26Pま
+- 간염, HBV 보유자인데 secondary로 신장이 망가지거나 암으로 인해 신장 질환이 있는 경우 primary인지 secondary인지 감별이 필요하다. 이 때 IgG4가 양성이면 primary이다. - (아래 그림) 위쪽이 capillary lumen, 붉은색 원 부분이 상피세포 부분. 상피세포 하방에 전자 고밀도 물질이 있는 것을 통해 subepithelial deposition임을 알 수 있으며, 하늘색 원 부분을 통해 intramembrane까지 내려온 advanced stage임을 알 수 있다.
+- advanced stage인 경우이며
+pf) 이 문제는 spike를 찾는 것이 출제의도인 것 같다. 실질적으로 찾는게 어려우면 IgG (+), subepithelial deposition -> MN으로 판단해서 풀면 된다. 23Pま
+- 아래 국시 문제의 사진에서 확인 할 수 있는 점은, LM 상에서 BM 위에 면역복합체의 침착으로 BM이 울퉁불퉁 솟아나와 보이는 ‘spike’를 볼 수 있으며, 나중에는 면역복합체들이 다 흡수되어 빠져나가 구멍이 뚫린 것처럼 보인다
+올해 새롭게 추가하신 문제
+26검) 은염색한 사진에서 spike모양을 보고 MN을 고르는 문제에서 나아가 PLA2R Ab-Ag의 complex 가 침착도는 것까지 알아야 하는 어려운 문제라고 하셨습니다.
+④ MPGN (MembranoProliferative GlomeruloNephritis, 막증식성사구체신염) ↳ MN과 헷갈릴 수 있음
+MN은 nephrotic syn.이 나타나지만 MPGN은 nephrotic syn. & nephritic syn.이 함께 나타나는 질환
+Dx
+LM
+IF
+EM
+MPGN type I
+mesangial /
+membranoproliferative GBM thickening
+IgG, C3, C1q, C4
+subendothelial
+deposit
+NS +, nephritic
+C3↓, C4↓
+- 순환 혈액 내에서 형성된 항원-항체복합체(사구체와 상관없음)가 사구체 내에 침착되어 손상 (혈관 내피의 구멍으로 들어와 기저막에 갇힘) -> 외부 면역 복합체에 의해 주변의 세포가 증식함: 순환면역복합체 형성 (Circulating immune complex deposition)
+; Circulating immune complex GN - subendothelial deposition (뚫린 endothelium 하방에 갇힘) → MPGN
+- 가장 오른쪽 사진인 LM을 보면 클로버 잎사귀 같은 lobulation 분엽화가 특징 (막 뭉쳐있음) - Nephrotic syndrome + Nephritic(염증 소견) 증상이 동시에 나타나기 때문에 단백뇨와 혈뇨가 동시에 관찰된다.
+- 기전 : 보체의 과활성화
+Type 1 : Classical pathway를 통하여 C4가 처음부터 관여를 하면서 C4가 C4b로 전환되고 C3도 C4b 에 의해 C3b로 전환되기 때문에 결과적으로 혈류에서 C3, C4는 감소하여 있음 Type 2 : alternative pathway를 통하여 C4가 관여하지 않기 때문에 혈류에서 C4는 정상수치 여기서 C3는 다른 물질들에 의해 C3b로 전환되어 C3는 감소
+- 왼쪽 type 1 MPGN이 우리가 계속 말한 전형적인 MPGN
+- 오른쪽 BM을 따라 시커먼 짱구 눈썹 같은 까만 밴드가 생기는 질환 – Dense deposit D’s 이게 type 2 MPGN
+---------여기까지 4가지의 nephrotic 질환, 아래부터는 nephritic 질환입니다.----------------------
+2. RPGN (Rapidly progressive(cresentic) glomerulonephritis, 급진행(초승달) 사구체신염) 19,20,21Pま,23ま 국시에 자주 출제 26Pま
+← 화살표의 두께가 예후를
+뜻하고(얼마나 임펙트가 센가),
+화살표의 길이가 chronic GN으로
+가기까지의 기간을 뜻한다.
+- poststreptococcal GN: 예후가 좋다.
+- chronic GN으로 진행하는 사구체 질환
+- membranous nephropathy: 그다지 예후가 좋지 않다.
+- crescentic GN: 두께가 두껍고 기간도 짧다. chronic GN으로 갈 가능성이 크고, 빨리 진행하여 예후가 좋지 않다.
+① 임상양상
+- 왼쪽 그림에서 초록색 실선: 사구체 기저막
+중간중간이 손상되어 끊어져 있음.
+- 모세혈관 안의 혈액성분들(WBC, RBC,
+Fibrin등)이 바깥쪽(urinary space)으로
+유리되어 빠져나감.
+- 빠져나간 혈액 성분들이 보우만 주머니 벽측
+상피세포들을 자극하고 염증반응을
+일으킴.
+- 염증반응에 지속적으로 노출되면 세포증식이
+일어나고 fibrin이 사이사이에 들어가면서
+섬유화되어(like 혈전) 초승달 모양이
+형성됨.
+- 신장기능 저하가 빠르게 진행
+- 수주 ~ 수개월 내에 비가역적인 신부전 유발 (가장 예후가 나쁘다)
+: CRF로 가장 빨리 진행, CRF로 진행될 가능성이 가장 큼.
+- 조직학적으로 보우만주머니 내에 탈락된 세포들이 모여 초승달 모양 형성 (crescent) → 초승달 (반월형) 사구체신염 (Crescentic nephritis) 21Pま
+parietal epithelium이 먼저 망가지기 시작
+; 안쪽의 진한 부분이 아직 살아있는 capillary
+→ urinary space에 염증물질들이 침착
+→ visceral epithelium에서 capillary까지 순차적 염증세포 침착
+→ 다양한 면역세포들이 침착, basement membrane이 끊어짐, 세
+포들이 피떡처럼 엉기고, 염증세포, 모세혈관 등으로 이루어진
+crescent 모양을 형성.
+- LM 상으로 죽은세포와 단백질들이 덕지덕지 붙어 cresent 형성
+23ま
+② RPGN 의 subtype 18,19,20,21,22,23,25,26Pま 종류에 따라 치료가 달라지기 때문에 중요 순서대로 type 1, 2, 3
+- Type Ⅰ RPGN (Anti-GBM Ab) (2~20%) : GBM에 대한 auto Ab. 형성에 의해 발생 (glomerulus의 BM에 대한 자가항체가 형성되어 생기는 질환)
+항원-항체 복합체가 기저막을 따라 침착됨
+capillary 기저막에 있는 항원에 대해 항체가 만들어지는
+것이라 동일한 성분을 가지고 있는 기저막도 공격.
+26검) 오른쪽과 같은 형태로 침착
+• Goodpasture syndrome (GPS)
+: 폐포의 기저막까지 같이 침범, 동일한 조성을 가진 BM에 대한 항체가 생성되어 발생 : 객혈과 혈뇨 증상 보임 (lung, kidney 증상 같이 나타남) 18,19Pま 23Pま : IF - IgG, C3 linear deposition along BM (lung, kidney)
+• or, renal limited : kidney에만 국한 ま
+(crescent 형성, IF로 봤을때 basement membrane를 따라 침착 → type 1일 가능성이 높다. 이 경우 renal limited인지 GPS인지 폐에 대해서도 조사해봐야 한다.)
+- Type Ⅱ RPGN (Immune complex) (15~40%) 특이적이지 않음
+: 다른 종류의 immune-mediated GN (ex. IgAN, MPGN 등)에서 crescent가 많이 형성된 경우 (기존의 여러 사구체 질환들이 진행되면서 crescent를 형성하는 경우)
+• IF : granular deposition of Ab
+- Idiopathic
+- Post-infectious GN, Lupus nephritis, HSP
+- Type Ⅲ RPGN (Pauci-immune) (40~80%) m/c 23,25ま 21,23,25,26Pま - pauci : ~이 희박한 / pauci-immune : 면역복합체가 희박한
+- Anti-neutrophil cytoplasmic antibody(ANCA) - associated, no immune deposit - 면역 복합체 침착은 없으면서 광학현미경 검사에서 조직을 보니 crescent가 형성되어 있다 ; LM에서만 보임, IF와 EM은 음성 22ま 23Pま
+- 반드시 ANCA 검사를 해야한다. 진단적 가치 높음 23Pま25ま
+- Wegener granulomatosis (Granulomatosis with polyangiitis) 23ま
+c-ANCA(neutrophil의 cytoplasm에 강한 양성을 보임) 양성. - Microscopic polyangiitis : p-ANCA(neutrophil의 perimembranous에 강한 양성을 보임) 양성.22ま기본적으로 혈관염을 일으키는 항체들
+- 3번째만 negative인 모습 ->
+pauci-immune
+← c-ANCA (Ab to PR3) proteinase3 - 검은색으로 보이는 분엽들이 neutrophil의 핵
+- 중성구는 원래 핵이 동그랗지 않고 여러 개로 분엽되어 있음 - 중성구의 세포질에 apple green color가 보임
+← p-ANCA (Ab to MPO)
+myeloperoxidase
+- membrane만 염색되어 있음 - 바깥쪽(peripheral)에서 색이 보임
+74세 여자
+- RPGN으로 생각함
+- BUN/CREATININE이 계속 올라가고 있는 상태
+- Renal mass : 2cm의 cystic mass
+steroid 치료, 다음 날 biopsy하고 출혈이 없으면 이후 steroid 치료 re-start 하려고 했음 - 면역형광검사 : 눈이 내리고 있다. 사구체가 잘 보이지 않는다. 교수님께서 무언가를 놓쳤다는 생각을 함.
+- 조직검사 : malignant B cell lymphoma, 완전한 조직의 파괴 - tubule이 하나 겨우 남아있었다.
+CD3 (-), CD20(+) -> B cell lymphoma
+- 조영제 없이 찍은 kidney는 특이사항이 없었고, 조영제 넣고 찍은 ct에서 cortex, medulla에 차이가 없는 lymphoma였다.
+- PET-CT : 양측 신장이 모두 종양으로 가득 차서 경계가 없는 모습 질환이 aggressive해서 환자는 항암치료 3개월 후에 사망하셨다.
+올해는 이 부분 case가 생략되었습니다.
+3. PIGN(Post-Infectious GlomeruloNephritis, 급성감염후사구체신염) = PSGN, acute GN 22ま
+- 예전에는 streptococcus에 의해서만 발생하는 것으로 오인하여 PSGN(post-streptococcal GN)이라고 불렀음, 다른 organism에 의한 infection에 의해서도 발생한다.
+Dx
+LM
+IF
+EM
+PIGN
+hypercellular; PMNLinfiltration
+granular IgG and
+C3 in GBM
+subepithelial humps
+type 3
+hypersensitivity
+① 임상 증상 : 콜라 색의 urine
+예후는 좋은 편이다.
+② 병인
+- 세균감염 (사슬알균 감염, 포도알균 심내막염, 폐렴사슬알균 감염, 매독 등이 선행질환) 수일 후 생김- m/i : 급성사슬알균 감염 후 사구체신염 (m/c)
+Gr. A β-hemolytic streptococci (Streptococcus pyogenes) 22ま
+(poststreptococcal glomerulonephritis, PSGN) post infectious GN(PIGN)
+(다른 organism에 의해서도 생김)
+③ 조직학적 소견
+• LM
+- Diffuse hypercellularity
+- proliferation of endothelial cell & mesangial cell with PMNL & monocytic infiltration - neutrophil이 가득 참 ⇒ 정상사구체 안에 급성염증세포가 다수 존재 26Pま • IF : C3 or IgG (특이적이진 않음, 별이 떠있는 것처럼 침착)
+• EM 22ま
+- subepithelial electron dense deposits (“hump”) 특이적이긴하나, 거의 관찰되지 않음 18,19,23Pま PIGN에서는 모든 subepithelial 자리에 hump가 생기는 게 아니므로 막상 EM으로 살펴본 부분에 hump가 있을 수도 없을 수도 있다. hump가 있으면 좋은 단서가 됨. hump가 없으면 LM 소견 및 환자의 병력을 보고 판단해야 됨. (짱구 혹 모양)
+LM : 왼쪽은 정상.
+오른쪽은 사구체가 커져 있고 빽빽해져 있다. 그 안의 혈관내피세포나 메산지움 외에 PMN (polymorphonuclear neutrophil, 다형핵백혈구)들이 다수로 관찰되어 복잡해 보이고 open된 capillary를 볼 수 없다.
+HUMP
+EM : 큰 혹의 모양의 Hump가
+subepithelial deposition으로
+나타난다. (특이적인 소견)
+IF에서 밤하늘에 별처럼 IgG나
+C3가 침착된 소견
+올해는 4개의 사진 중 오른쪽
+위 사진만 강의안에 포함되어
+있었습니다.
+- 5세 남아, 육안적 혈뇨, 눈 주위 부종
+- 2주 전 목이 붓고 아픈 증상
+- 혈뇨, urea nitrogen, creatinine, ASO 증가 -> PSGN을 생각
+- 정답 1번 면역복합체 침착
+- 짱구 혹같은 subepithelial deposition
+- 7세 남아, 콜라색 소변, 1개월 전에 고열이 나면서 목이 아파 해열제를 1주간 복용함 - 잘 모를 것 같다. 그냥 짱구 혹이라고만 생각해라.
+- duration 만큼의 감염이 있었고 해열제를 먹었다. -> history만으로 감염 후 사구체신염을 의심 pf) 보통 생검을 하지 않기 때문에 시험을 위한 사진이라 생각하면 되고 보통 PSGN은 history로 진단하고 처방한다.
+이후 나올 질환들에 대해 정리된 표입니다.
+4. IgA nephropathy (IgA 신병증)
+LM
+IF
+EM
+mesangial proliferation
+mesangial IgA deposit
+mesangial deposit
+HSP, Berger D’s(X, Buerger)
+① common ; 우리나라, 외국 모두 굉장히 많다.
+endothelium
+podocyte
+mesangial deposit
+② IF, EM : prominent mesangial deposition of IgA; 사구체 메산지움 내에 현저한 IgA 침착 ⇒ mesangium에 문제있으면 IgA nephropathy라고 유추할 수 있다. 21,23,26Pま25ま - mesangium에 질환을 일으키는 것은 IgA밖에 없음
+- 혈뇨와 mesangium에 병변이 있는 현미경 소견으로 진단가능
+- LM에서는 나뭇가지 모양의 빨간 덩어리가 보인다.
+- RPGN과 비교했을 때 RPGN은 혈관바깥에 IgG 침착되는 반면, IgA nephropathy는 그 안쪽으로 가지모양의 apple green color 양성 소견을 보인다.
+(다른 질환들과 IgG 침착 위치를 비교해보면 차이가 있다.)
+③ 육안적, 현미경적 혈뇨의 가장 흔한 원인 (단백뇨도 조금 나올 수 있음)
+④ 신증후군(nephrotic SD)도 동반 가능 (보통 환자들에게서 신증후군까진 아니고 proteinuria는
+자주보임)
+⑤ Henoch-Schonlein Purpura (HSP; Henoch-Schonlein 자색반증)의 일부로 나타날 수 있음 - 뒤에 나오는 내용인데, HSP 환자가 kidney까지 involve되면 IgA nephropathy의 소견을 보임
+첫 번째 문제
+- 20세 남자, 군신검에서 현미경적 혈뇨 관찰, 24시간 요단백 182.4 mg -> nephrotic syndrome의 범주는 아니다.
+- LM : 메산지움세포의 증식
+- IF : 메산지움에서 과립상으로 발현
+- mesangium에 침착된 전자현미경 소견을 찾으라는 조금 과한 문제 - 기찻길 모양 병변 -> basement membrane, 기찻길 아닌 곳이 mesangium (이것만 알면 된다.)
+두 번째 문제
+-19세 남자, 무통성 혈뇨로 신생검 시행, 표시는 안되어있지만 IgA 발현 소견 pf) 답이 손 들고 있는 문제이니 그냥 IgA nephropathy 적으면 된다.
+왼쪽 임종평 문제: biopsy 전에 임상적으로 IgA nephropathy를 의심하는 문제 pf) 다른 교수님께서 설명해주실 것 같아 언급은 하지 않고 답은 4번밖에 없으나 확진은 할 수 없다. 인후통과 콧물 등의 증상으로 PIGN(Post-infectious glomerulonephritis)으로 낚이기 쉽다
+오른쪽 문제
+- 기찻길처럼 생긴 쪽은 기저막, 덩어리진 곳은 메산지움이다. (IgA 침착)
+- hematuria, abdominal pain, palpable purpura가 buttock에 있으면 HSP - Henoch-Schonlein Purpura (HSP; Henoch-Schonlein 자색반증)에서 kidney involve 시 나타나는 임상증상에 해당한다. (배 아프고, 비이동성 관절통, 다리의 자반증) 올해 언급하셨습니다.
+올해 새롭게 추가하신 문제
+- 팔,다리의 purpura (kidney involve X)
+- 구강의 ulcer
+26검) IgA와 직접적인 관련은 없지만 자반이
+임상증상으로 나왔다고 가져온 문제입니다.
+이번 학습부나 신요로계와 무관한 문제이니
+넘기셔도 될 것 같습니다.
+2) Systemic diseases with glomerular involvement
+- systemic dz. 이후 secondary kidney involvement
+1. Lupus Nephritis
+: multisystem disease of autoimmune origin, characterized by a vast array of autoAb particularly antinuclear Ab (ANAs)
+- 루푸스 환자의 예후에서 가장 poor prognostic factor가 lupus nephritis이다.
+- WHO에서 lupus nephritis의 패턴을 6가지로 분류하고 있고, 각각 예후가 다르다. - 루푸스는 class 1부터 5까지 세분화하며, 11개의 진단 기준 중 4개 이상을 충족하면 루푸스로 진단 할 수 있다. 특히 환자의 예후에 큰 영향을 주는 것이 kidney를 침범 유무이다. 루푸스 질환의 검체에서는 다양한 종류의 조직학적 pattern들이 나타난다. : WHO 진단기준은 몰라도 된다고 하셨습니다. “다양한 형태의 사구체 손상을 가져온다“ 정도로 알고있으면 된다.
+- 광학현미경에서 다양한 형태로 나타나는데 병리의사가 무슨 type인지 진단하기 위해 필요한 것이지 우리가 알 필요는 없다.
+- 많은 염증세포가 침착되어있고, 마지막 사진에서는 거의 necrosis된 것을 확인 가능. - Lupus nephritis인 것을 알 수 있는 특징이 바로 IF staining 시 나타나는 Full house pattern 22ま 18,19,21,26Pま 23Pま
+- full house pattern : 모든 면역글로불린, 모든 보체가 양성이 나오는 것을 뜻한다. 23Pま25ま - IF 상에서 mesangium 및 capillary에 IgG, IgA, IgM, C3, C1q 등이 모두 나타나는 것을 말한다. (학자들이 포커게임 족보의 풀하우스에서 이름을 따왔다고 합니다.)
+공동 모의고사
+- 항핵항체, ds-DNA ab.가 나온다.
+pf) 사진 없어도 충분히 풀 수 있는 문제
+pf) 나머지는 lab 결과만으로는 고를 수 없는 질환들
+오른쪽 문제
+pf) 루푸스 신염에 대해 알았더라면 항체 positive를 통해서 풀 수 있었을 문제
+우선 사진은 퀄리티가 매우 낮기 때문에 문제를 푸는 데에 큰 도움이 되지 않는다고 하셨습니다. 그렇지만 ds DNA 항체가 양성이기 때문에 고민도 말고 루프스를 골라야 한다고 하셨습니다.
+- full house pattern이 나왔다. (Ig G, M, Kappa, Lamda)
+- lupus 검사 -> ds-DNA ab. 검사를 하면 된다.
+풀하우스 패턴 있고 correlation 없는 광학현미경 검사와 전자현미경 검사 결과가 있으면 거꾸로 임상의사에게 ana와 ds dna 검사확인해야 함.
+Lupus는 신장을 침범할 때, 다양한 조직 pattern과 예후를 보이기 때문에 이를 5가지로 grouping 해놓았다. 어떤 종류는 정상처럼 보이기도 하지만, 다른 종류는 necrosis가 관찰되는(다른 질환들은 보통 fibrosis됨) 등의 다양한 패턴을 보인다.
+① Minimal mesangial GN (WHO Ⅰ)
+② Mesangial proliferative GN (WHO Ⅱ)
+③ Focal proliferative GN (WHO Ⅲ)
+④ Diffuse proliferative GN (WHO Ⅳ)
+⑤ Membranous GN (WHO Ⅴ) -> MGN과 유사하다.
+사구체 절반 이상이 붕괴되어 경화 일어남
+Focal Proliferative GN 사구체necrosis
+21 강의안에는 없는 사진입니다.
+2. HSP (Henoch-Schonlein Purpura, 헤노호-쉔라인 자색반증)
+21검: 강의안에는 설명이 없지만, 뒤에 case quiz에 나오는 질환입니다. 설명과 사진은 작년 학습부를 참고하였습니다.
+올해는 강의안에 없는 질환이나 혹시 몰라 회색처리하여 남겨두었습니다.
+① 팔다리의 extensor area, 둔부의 자색반성 피부병변
+② 복통, 구토, 장출혈등의 복부증상과 비이동성 관절통
+③ 3~8세 소아(m/c)
+④ 신장이상소견
+- 환자의 1/3에서 신장문제
+- 육안 또는 현미경적 혈뇨, 단백뇨 및 신증후군까지 가능
+- IgA nephropathy와 유사 (일부에서 RPGN도 가능) 앞에서 언급됐었습니다!
+→ 신장 biopsy를 시행하면 대부분 IgA nephropathy처럼 나온다.
+IgA가 mesangium에 침착되는데, ‘가지를 따라 침착된다’ 고 표현하셨습니다.
+2. Diabetic glomerulopathy 21,22,23ま 25Pま-조직사진 출제됨 - 기전 : 비정상적인 glucose metabolism으로 인해 비정상적인 최종 당화 산물이 생성됨 -> 이것이 주로 혈관벽에 침윤됨(caramelization, 당화된다고 생각), Advanced Glycation End Products 만들어져 사이토카인 활성화(시멘트를 붙는 것 같은 느낌)
+26검) 주로 단백질 성분이 당화된다. (ex. mesangium, capilary basement membrane-type IV collagen) • 3가지 조직학적 형태변화: GBM thickening, mesangial expansion (혈관 유리질화) (→KW nodule) 22,25ま, arteriolar hyalinization
+• IF, EM : no deposit (면역학적 기전이 아닌 DM에 의해 발병하기 때문)
+* 당뇨 합병증이 생기는 이유
+잠깐 쓸데 없는 소리 하겠다하시면서 말씀하셨는데 크게 중요하지는 않습니다.
+혈중 glucose는 세포내에서 산화적 인산화과정을 거쳐 에너지를 생산하기도 하고 남은 glucose들은 글리코젠이나 지방으로 저장되는데 hyperglycemia 상황에서는 혈중 glucose를 다 처리할 수 없어 sorbitol pathway(polyol pathway와 같은 뜻)를 통해 남아도는 glucose를 처리하게 된다. sorbitol은 세포막 투과성이 좋지 않아 세포 내에 축적되고 세포는 osmol이 높아지게 된다. 그러면 세포는 팽창하고 손상이 발생하게 된다. 또한 sorbitol pathway에서는 NADPH가 많이 사용된다. NADPH는 항산화 역할을 하는 glutathione 형성에 중요한데 sorbitol pathway 활성화에 의하여 NADPH가 감소하므로 산화적 스트레스도 증가하게 된다. 이러한 손상에 주요 target은 미세혈관과 신경. 당뇨로인한 합병증이 생기는 원리이다. 또한 여러 대사물질과 cytokine들에 의해 손상을 받을 수 있고...
+Kimmelstiel-Wilson nodule (KW nodule) 22,23,25ま 18,19,21,23,25Pま (오른쪽 위 사진) Mesangium에 다른 면역복합체의 침착이 없음에도, 동글동글한 nodule 모양의 경화가 일어남. 이는 중요한 marker! 당화가 일어난 것!
+artery 벽이 두꺼워
+져 있음
+망가진 사구체
+- KW nodule (검은색 원) 이 잘 나타난 조직 소견 ⇒ 당뇨병성 신증 pf) 다른 교수님께 시험용 사진을 줘야 한다면 이것을 줄 것이다! 23,25ま조직사진!
+- 29세 남자 환자, HbA1c 9.6으로 저명한 당뇨 환자 25ま
+- 어떠한 패턴이 있는 것이 아니라 capillary가 망가지고 주변 간질에 염증, tubular atrophy 등 전체적으로 망가지는 모습
+25년도 기출 26번에서 diabetic glomerulopathy에 관한 검사소견을 제시하고 이상소견으로 나타날 가능성이 높은 항목을 고르라는 문제가 나왔습니다. 당뇨병이면 HbA1c가 정상 수치보다 높다는 것을 알고 있어야 풀 수 있는 문제였으니 정상 범위 5.6% 이하는 기억하고 있으면 좋을 것 같습니다.
+- 콩팥질환을 초래한 전신질환? -> 당뇨병이 정답
+22ま 높은 HbA1C, 혈당이 상승하고 있다. 조직 검사에서 저명한 KW nodule -> diabetic glomerulopathy
+3) Hereditary disorders
+1. TBMD (Thin basement membrane disease, 비박형 사구체기저막신증) 올해 강의안에는 없으나 질환명만 언급하시고 넘어가셨습니다.
+1학년 때 배웠던 것, 주로 어린이들이 선별검사에서 발견해서 오게 됨.
+중요한 이유는 Alport syndrome과 감별해야 하기 때문임.
+- 가족성 혈뇨(familial hematuria), 무증상이 대부분
+- 크면서 좋아진다.
+- 형태학적 소견
+: thin BM ま (150~250nm) (정상 BM 두께 : 300~350nm)
+- Alport synd. 과의 d/dx 필요(밑의 조직사진 및 설명 참조) 17Pま
+1. Alport syndrome (알포트 증후군) ま
+- 제 4형 콜라겐의 ą3,ą4,ą5 chain 이상
+- mainly, X-linked : Xp22 mutation (COL4ą5), 남아 > 여아
+제 4형 콜라겐의 alpha5 chain 이상, X 염색체 유전이므로 대부분 어린 남성에서 발병 26검) 하지만 상 염색체와도 관련이 있기 때문에 가끔은 여자아이로 출제되기도 한다. • mutation in type IV collagen (eye, ear & kidney)
+• 진행시 만성신기능상실(예후가 나쁘다), 신경감각성 난청 및 수정체 탈구 (귀가 안 들리고 안과 진단 history가 있다), 후방성 백내장, 각막이영양증 동반
+• 드물게 상염색체 유전 : COL4ą3, COL4ą4 mutation, 따라서 여자에게도 드물게 발병 • 혈뇨 (단백뇨 동반가능) : 5~20세 → 신기능 상실(20~50세)
+• 형태학적 소견 23Pま
+• EM: thinning & thickening, splitting of GBM
+BM이 얇아졌다, 두꺼워졌다함 (TBMD는 얇기만 하다) 26Pま
+- 일관적으로 얇아진 모습 -> TBMD
+- 얇았다가 두꺼워지고 두꺼워진 부분은 기저막 구성성분이 흐트러져 있고 부어있는 것처럼 보임 -> alport syndrome
+- Alport syndrome과 TBMD은 예후가 매우 다르므로 감별이 필요하다.
+Type 4 collagen이 있는 눈과 귀에 시력, 청력 손상이 같이 오게 됨.
+30세 남자, kidney 이상 소견, 10년 전부터 이상이 있었는데 검사를 하지 않았다. 이명, 난청이 있고 남동생도 난청이 있다. -> 유전자 문제
+조직검사 사진은 없고 내과 문제에 해당한다.
+원래 정상적인 기저막은 균일해야 하는데, 알포트 증후군의 경우 thickening된 곳은 기저막이 찢어지는 듯한 모습이 관찰된다. 이를 split이라고 함. (빨간 원)
+기저막의 분열과 층상화 (splitting, lamellation) -> 기저막은 세층으로 이루어져 있는데 세 층 사이의 경계가 무너지고 분열됨.
+Alport Syndrome
+왼쪽 그림: BM이 얇은 부분과 두꺼운 부분이 반복 오른쪽 그림: 3층의 BM의 경계가 사라짐(splitting)
+TBMD
+BM이 전체적으로 얇아진 것이 특징
+-> alport와의 감별점
+• 8세 남자환자.
+현미경적 혈뇨&단백뇨... Sensorineuronal type의 청각소실이 동반.
+신조직검사에서 GBM의 비후와 다발성 층판화가 관찰.
+진단명을 쓰고, 이질환의 유전적 변이는 type Ⅳ collagen 중 어느 chain의 이상이 주로 발견되는지 쓰시오
+답 : Alport Synd.
+type 4 collagen alpha 5
+이번 강의안에는 없는 내용입니다.
+3. Amyloidosis(아밀로이드증) 21ま-조직사진 출제됨 , 22Pま 국시 빈출 - 전신에서 발생할 수 있으며 어디든지 비정상적인 단백질이 침착됨, 예후가 좋지 않음. - 세포 외에 비정상적 단백질이 침윤되어 장기가 손상됨. (10nm 지름의 non-branching fibril) - 특히, 아밀로이드가 혈관벽과 mesangium에 침착
+- Congo-red 26Pま25ま로 염색하여 편광현미경으로 관찰해 apple green birefringence under polarized light
+amyloid가 침착되어 사구체 모세혈관이 거의 망가져 있음
+왼쪽 사진은 올해 강의안에는 없습니다.
+혈관벽에도 아주 두껍게 침착된 모습 (노란색
+원) 정상소견
+Congo red 21,26Pま로 염색
+왼쪽) 광학 현미경. 오렌지색 관찰.
+오른쪽) 편광 현미경. apple green pattern 관찰.
+전자현미경을 통해 관찰한 Amyloidosis
+매우 가느다란 침 형태의 비정상적인 단백질
+→ amyloid
+기종평 문제
+- 70세 남자, 전신부종, 24시간 소변검사 요단백 높음
+- amyloidosis는 다발성 골수종, 투석하는 사람이거나, idiopathic하게 나타날 수 있다. 나이가 들면서 나타날 수도 있다.
+- 다발성 골수종은 plasma cell neoplasm이다. 이 환자는 multiple myeloma가 있으니 형질세포질환관련 아밀로이드증이다.
+아래 case)
+amyloidosis 의심을 못했던 환자인데, 사구체가 두꺼워져 보이고 혈관 벽에 돌덩어리 같은 것이 보여서 콩고레드 염색을 해봤다.
+오렌지 빛 컬러로 보이고, 편광현미경에서 빛나는 fibril을 발견하여서 아밀로이드증으로 진단하였다.
+2021년 임종평 문제
+이 문제 또한 사진의 퀄리티가 좋지는 않지만 4장의 사진 모두 정상소견이라고 하셨습니다. 검사결과 혈뇨, 단백뇨 외에 아무 이상이 없어 소거법을 통해 질환 발달 전 상태인 무증상 요이상을 선택할 수 있습니다.
+<기타 문제들>
+이때까지 사구체 관련 질환만 보여주었음.
+하지만 사구체는 정상이고 세뇨관, 간질에 염증세포가 낀 질환이 있을 수 있음.
+Dexibuprofen 복용을 굳이 언급 → 약물에 의해 발생한 사이질 신염
+족돌기 손상은 보통 사구체 질환이 아니어도 가능, 노화로 인해서도 발생할 수 있음.
+- 빨간색 원에서 사구체를, 파란색 원에서 사이질을 관찰할 수 있습니다.
+또한 사이질에 염증세포들이 모여있는 것을 관찰할 수 있습니다.
+4) Cystic disease
+사구체 질환은 아니지만 직전 임종평에 나와서 언급만 하겠다고 하셨습니다,
+1. ADPKD(상염색체우성 성인형 다낭신)
+- PKD1 gene (polycystin-1), PKD2 gene (polycystin-1)
+- 40-50대에 detect됨.
+- 한두 개가 아니고 보글거리는 모습으로 생김.
+- 부검해보면 liver에서도 cyst 확인할 수 있음. berry aneurysm과도 잘 동반. (History 잘 확인)
+2. ARPKD(상염색체열성 유아형 다낭신)
+; PKHD1 gene (fibrocystin)
+3. Cystic renal dysplasia(낭성신장형성이상)
+- 발생학적 이상으로 비정상적 엽상 구조를 가짐
+- 편측 혹은 양측
+- 요관신우폐쇄, 요로의 무발육, 폐쇄 등 하부요로의 다른 기형 동반 - 편측: 반대측 신장이 정상이면 외과적 적출 후 예후 good
+양측: 신기능 상실초래
+- gross나 조직에서는 보이지 않아도 history 확인.
+- 아버지가 혈액투석 받고 있다는 것은 ADPKD를 암시. 가족력.
+- CT 찍었더니 양쪽에서 polycyst가 발생해있는 모습
+* 이전 기종평 문제 (22, 23, 25 수업 강의안에도 없습니다.)
+해설 ) 오른쪽 사진은 multiple myeloma에서 흔하게 언급되는 * punch-out region * multiple myeloma에서 bone marrow가 tumor cell로 extension 되면서 생김 multiple myeloma가 kidney를 involve했을 때 MIDD라고 하는데, Kappa or lambda light chain에 deposition이 일어남
+여기서 항체를 구성하는데 light chain도 필요하므로 사구체에 침착한 물질의 구성성분을 면역글로불린 경쇄라고 추측해서 답을 찾았으면 하는게 교수님의 바람이라고 하십니다..!
+답은 4
+해설 ) PAS 염색에서 사구체 모세혈관이 굉장히 두꺼워져 있음. 색연필로 한번 덧칠한 것 처럼! 전자현미경에서 subepithelial deposition이 있음
+답은 MN 막사구체 신염
+4) case quiz (22년도 학습부 기준입니다. 올해 수업 내용이 일부 포함되어있지만 앞 부분에 모두 있습니다.)
+Q. pt has hematuria and hemoptysis with a linear pattern on IF.
+1. Dx :
+2. pathogenesis of this disease?
+Dx. : type 1 RPGN(Crescentic GN-Anti-GBN GN)-Goodpasture syndrome pathogenesis of this disease? : type II hypersensitivity reaction with antibodies against GBM and alveolar basement membrane proteins
+Q . A pt has granulomatosis with polyangiitis; he is c-ANCA(+) on Ab. screening. What type of nephritis is this?
+A. RPGN due to granulomatosis with polyangiitis(Wegener)
+Q. Describe the key staining difference between granulomatosis with polyangiitis (Wegener) and microscopic polyangiitis
+A. Wegener : c-ANCA(+)
+microscopic polyangiitis : p-ANCA(+)
+Q. A pt presents hematuria and hemoptysis. You suspect Goodpasture syndrome. Which Ab. would confirm Dx?
+A. Ab. to glomerular and alveolar BM.
+Q. A pt is diagnosed with microscopic polyangiitis. An autoimmune workup is done. Which labs will likely be positive?
+A. MPO-ANCA(p-ANCA)
+Q. A boy has hematuria, abdominal pain, and palpable purpura on his buttocks. Where would you expect to find immune deposit on renal biopsy?
+mesangium에 침착
+HSP의 전형적인 증상. 관절통, 복통, kidney, 다리에 자반.
+mesangium에 Immune deposition
+Dx: Henoch-Schonlein Purpura
+Q. A man has HBV and subendothelial immune deposits seen on renal biopsy. What are some of the Sx of this kidney disease?
+subendothelial deposition=>MPGN
+생각!
+A. hematuria, HTN, and RBC casts(may also present with nephrotic-range proteinuris and severe edema)
+Dx. MPGN(1형)
+HBV 정보를 준 것은 HBV virus로 인해 secondary로 MPGN 등의 사구체 질환이 생길 수 있기 때문에 힌트 개념으로 제시해준 것이라고 합니다.
+Q. Splitting of GBM is seen on EM of a kidney biopsy in a pt with hearing difficulties, retinopathy, and hematuria.
+m/c inheritance pattern?
+대부분 X-linked Alport syndrome(can’t see, can’t pee, can’t hear a bee’)
+Q. 8/M, 현미경적 혈뇨 & 단백뇨 Sensorineuronal
+type 의 청각소실이 동반. 신조직검사에서 GBM 의 비후와 다발성 층판화가 관찰 . 1) Dx.
+2)유전적 변이
+1) Dx. : Alport syndrome
+2) 유전적 변이 : X-linked → type Ⅳ 콜라겐의 변이로 일어남.
+Q. A pt has signs of both nephritic and nephrotic syndromes, with intramembranous immune deposits on kidney biopsy. What is his serum C3 level?
+A. The C3 level will be low (C4 level은 정상입니다)
+Dx. - type II MPGN (앞에서 잠깐 언급, 짱구눈썹처럼 membrane을 따라 진하게): a/w C3 nephritic factor
+- stabilizes C3 convertase and consumes C3
+<lab data에서 MPGN type 1과 2의 차이>
+MPGN type1 : 보체활성의 classical pathway와 관련됨 – C3, C4 모두 낮아짐 MPGN type2 : 보체활성의 alternative pathway와 관련됨 – C3만 낮아짐, C4는 정상
+Q. Identify the nephritic syndrome with these findings:
+LM: hypercellular glomeruli, IF: "lumpy bumpy,"
+EM: subepithelial immune complexes (ICs)
+Acute postinfectious glomerulonephritis
+Q. A child exhibits HTN, periorbital edema, and hematuria 2 weeks after having strep throat. Describe the findings on EM.
+A. subepithelial "Hump"가 특징
+EM shows subepithelial immune deposit
+2021년 기종평 문제입니다. LM을 보면 lupus처럼 보이지만 짱구 머리 혹과 같은 HUMP를 보면 Postincectious glomerulonephritis를 꼭 떠올려주라고 하셨습니다.
+Q. 7/F. 3 일 동안 후두염 증상과 발열이 있다가 항생제 처방 후 회복 10일 후 갑자기 눈이 붓고 열이 나며 붉은 소변 색깔. 사구체신염을 의심하고 신생검을 시행 다음중 진단에 가장 도움이 될 수 있는 혈청면역검사는
+① C4
+② IgG
+③ B 형간염표면항원 (HBsAg)
+④ 항연쇄구균용혈소 O ( antistreptolysin O, ASO)
+⑤ 항핵항체검사 (anti nuclear antibody test)
+④ 항연쇄구균용혈소 O ( antistreptolysin O, ASO)
+Q. A pt has nephrotic syndrome. Biopsy
+shows Kimmelstiel Wilson lesions, mesangial
+expansion, and GBM thickening. Dx?
+Diabetic glomerulonephropathy
+21검: nephrotic syndrome을 갖고 있다는 말은 primary
+nephrotic SD일수도 있지만 현재 단백질이 많이 유출
+되고 있다는 것을 의미할수 있다고 하셨습니다
+Q. 40/F, 피로감 , 상하지부종 (onset : 3Mo.)
+U/A : 단백 2+, 혈액 1+, 24hr protein 9g. IF
+및 EM 상 면역복합체 침착(-), 콩팥질환을 초래
+한 전신질환은
+① 고혈압 ② 당뇨병
+③ B 형간염 ④ SLE ⑤ AIDS
+혈관들이 확장된 것을 볼 수 있습니다.
+② 당뇨병
+Q. 60/F, IgA 신병증으로 인한 말기신부전으로 6 년 전 신장이식 . 추적관찰 중 Cr 1.6mg/dL, HbA1C 11% 로 입원하였다. 환자는 입원 4 개월 전 대상포진 치료할 때 혈당이 상승하였으나 회복 후 공복혈당은 정상이었다 . 신장 조직검사 . 진단은 ?
+① Recurrent IgA nephropathy
+② MPGN
+③ transplant glomerulopathy ④ Amyloidosis
+⑤ Diabetic glomerulopathy
+KW nodulle
+⑤ Diabetic glomerulopathy
+오른쪽: IF(-) 소견을 말해주는 것. IF(+)는 오른쪽과 같은 조용한 초록색이 아닌 apple green color의 형과색으로 나타나야 한다
+※ 참고
+HbA1C = glucose와 비가역적으로 결합된 적혈구. 임상적으로 6.5%만 돼도 높다고 생각할 수 있습니다. 정상적으로 120일인 적혈구의 수명을 다할 때까지 결합된 상태를 유지하기 때문에 persistent hyperglycemia 지표로 많이 사용한다. HbA1C가 상승해 입원했다는 것은 DM을 전제로 깔아주는 것.
+Q. 26/F 빈혈과 열이 발생하여 혈액종양내과 입원 후 단백뇨가 있어 전과 P/Hx : 월경과다, 최근 시력감소가 있어 안과 진료. P/Ex : 안면홍조, 하지부종
+진단은?
+① 막증식토리콩팥염 ② 루프스 신염
+③ 에반스 증후군
+④ 용혈성 요독증후군 ⑤ 막토리콩팥염증
+subendothelial
+deposition
+검사실 소견
+· 혈액검사
+혈색소 7.1g/dL
+혈소판 36000/mm3
+Haptoglobin 5mg/dL
+LDH 1677 IU/L
+Direct Coomb’s test, ANA 양성 C3/C4 26/3 mg/dL
+BUN/Cr 24.2/1.7mg/dL
+· 요검사
+단백질 4+, RBC many/HPF, WBC
+사구체의 necrosis
+9/HPF
+full house pattern 관찰가능
+해설)두번째 사진의 subendothelial deposition을 보고 MPGN을 생각할 수 있지만 사구체의 necrosis는 MPGN과는 맞지 않습니다.
+결정적으로 ANA 양성 및 안면홍조 → lupus를 짐작
+문제를 풀 수 있는 keyword는 ANA 양성!
+Q. Which type of nephrotic syndrome may
+be caused by Ab. to phospholipase A2
+receptors?
+membranous nephropathy
+38세 여자가 한 달 전부터 발생한 심한 부종으로 왔다. 평소
+고혈압이 있었고 3개월 전부터 이상지질혈증(dyslipidemia)으로
+추가적으로 약을 복용하고 있었다. 소변검사에서 단백 2+,
+적혈구 11~15/HPF 였으며, 24시간 요단백은 3,057 mg이었다.
+신증후군을 의심하여 신생검을 시행하였다. 광학현미경검사에서
+사구체모세혈관벽이 두꺼워져 있었으며, 은염색(silver stain)에서
+돌기형성이 보였다. 다음은 IgG에 대한 면역형광염색 소견이다.
+진단은?
+① IgA nephropathy ② MCD ③ MN ④ FSGS ⑤MPGN
+풀이) 부종, 이상지질혈증, 요단백을 통해 nephrotic SD임을 알 수 있다. 또한 광학현미경에서 모세혈관벽의 비후와 Spike(돌기형성), IgG라는 힌트를 통해 MGN임을 알 수 있다. Nephrotic SD이고 두꺼워져 있으면 MGN을 먼저 생각해야한다.
+정답) ③ MN
+membranous nephropathy(MPGN으로 가능)
+Q. 31/M, avid weight lifter, anabolic steroid
+use for weight training, proteinuria
+(11g/24hrs) Dx. ?
+FSGS(하나의 사구체에서 일부 fibrosis가 관찰됨)
+Q. 8세 소아 거품뇨를 보여 시행한 검사결과 .
+한달간 스테로이드를 투여하였으나 치료효과가
+없어 신생검시행. 가장 가능성높은 원인은
+(serum Albumin 2.3, 단백뇨 4+)
+FSGS
+30. 20세 남자가 군신검에서 현미경적 혈뇨가 관찰되었다. 소변검사에서 요단백 1+, 적혈구 11~15/HPF, 24시간 요단백 182.4 mg이었다. 신생검을 시행하였고, 광학현미경검사에서 메산지움세포의 증식이 있는 초점증식사구체신염 소견, 면역형광현미경검사에서 IgA, IgM, kappa, lambda, C3가 사구체 메산지움에서 과립상으로 발현되었다. 이 남자의 신생겸 전자현미경 사진으로 가장 적합한 것은?
+풀이) 전자 현미경에사진에서 메산지움을 찾으라는 문제임. 빨간선=기저막
+요단백 182.4 mg인 것은 nephrotic SD에는 못 미치는 수치이다.(심하진 않음) 광학현미경 검사에서 메산지움 세포의 증식 → IgA nephropathy (m/c)
+LM에서 FSGS의 pattern을 보임(secondary FSGS)
+IF에서 IgA, IgM 등이 메산지움에서 과립상으로 발현
+1~3번은 BM의 문제
+1번은 intramembranous 2번은 subepithelial 3번은 정상 사진입니다.
+정답) 4번째사진(메산지움 안에 까맣게 침착)
+Q. 19세 남자가 무통성 혈뇨로 병원에 왔다. 신생검시행. 진단은? ① IgA 신병증 ② 미소변화질환 ③ 알포트 증후군 ④ 얇은 기저막병 ⑤ 굿패스처 증후군
+풀이) 무통성 혈뇨, IgA등을 확인하면 쉽게 IgA nephropathy임을 확인할 수 있다. LM : 특별한 소견이 없으면서 빨간 나뭇가지 모양이 증식 (mesangial proliferation)IF : capillary loop를 따라서가 아니라 뻗어나가는 가지줄기 같은 모양으로 apple green color가 관찰
+정답) ① IgA 신병증
+Ⅳ. 신장 질환 총 정리 (작년 학습부에서 가져왔습니다)
+진 단 명
+소 견
+PRIMARY GLOMERULOPATHIES
+Minimal Change Disease, MCD
+LM, IF: 정상
+EM: 족돌기의 미만성 소실 (visceral epithelium)
+Focal segmental
+glomerulosclerosis, FSGS
+MCD와 유사 (D/DX 필요)
+임상적 차이점이 존재(본문참조)
+Membraneous
+glomerulonephritis
+LM: 사구체 모세혈관벽이 미만성 비후
+IF: IgG 침착
+EM: 사구체 기저막의 상피세포 하부에 전자고밀도물질 침착 (subepithelial deposit)
+membranoproliferative glomerulonephritis, MPGN
+Proteinuria with hematuria
+Hypocomplementemia
+1. Type 1은 C3, C4 둘다 감소 Type 2는 C3 감소 C4 정상. 2. Type 1은 BM(subendothelial) 하방 침착! Type 2는 BM 따라 침착
+IgA nephropathy
+IF: 사구체 메산지움 내에 현저한 IgA 침착
+Rapidly progressive glomerulonephritis, RPGN
+조직학적으로 보우만 강내에 탈락된 세포들이 모여 초승달 형성 (crescent)
+- RPGN의 subtype
+① Type Ⅰ RPGN (Anti-GBM Ab)(2~20%)
+- Goodpasture syndrome (GPS)
+② Type Ⅱ RPGN (Immune complex)(15~40%)
+③ Type Ⅲ RPGN (Pauci-immune)(40~80%)
+Acute glomerulonephritis
+(PSGN)
+LM: Diffuse hypercellularity
+proliferation of endothelial cell & mesangial cell with PMNL & monocytic infiltration
+IF : C3 or IgG
+EM: subepithelial electron dense deposits (“hump”)
+SYSTEMIC DISEASE WITH GLOMERULAR INVOLVEMENT
+Diabetic nephropathy
+Capillary BM thickening
+Diffuse mesangial sclerosis
+Nodular glomerurosclerosis
+Henoch-Schonlein Purpura
+혈뇨, 단백뇨 및 신증후군. Ig A nephropathy와 유사
+thin basement membrane disease(유전성)
+BM이 매우 얇아짐 (Alport와 d/dx)
+Alport syndrome(유전성)
+EM : thinning & thickness of BM
+기저막의 분열과 층상화 (splitting, lamellation) IF : type4 collagen chain (-)
+대량 단백뇨, 전신 부종이 나타나고 스테로이드 투여시 호전되는 반응을 보이고 있습니다. 그리고 광학현미경에서는 사구체가 정상처럼 보이지만 전자현미경 상에서 상피세포의 foot process 소실이 관찰됩니다. 따라서 MCN으로 진단할 수 있고 이상소견으로는 foot process의 소실을 들 수 있습니다.
+1. Nephrotic syndrome
+3.5g 이상의 단백뇨, 저알부민혈증, hyperlipidemia가 특징적
+① MCD (Minimal Change Disease, 미소변화질환) 23ま
+Dx
+LM
+IF
+EM
+sx.
+MCD
+normal
+negative
+loss of foot
+process
+nephrotic SD
+(proteinuria)
+① 소아 신증후군의 m/c 원인 (65%)
+② 현미경적 소견
+- LM, IF : 정상(형태학적 변화가 거의 없음->이름에 minimal change라는 표현이 들어간 이유) - EM : 족돌기의 미만성 소실 (Visceral epithelial, Effacement of foot process) 22,23,25Pま
+- 비정상적인 ptn.이 foot process에 뭉쳐있는 양상(effacement) → Foot process가 다 붙어 버림 → 붙어버린 Foot process 소실 → 많은 양의 ptn.이 밖으로 나감
+----> 참고) 족돌기들이 다 붙어버리면, proteinuria가 생기는 이유?
+족돌기들이 다 붙으면 물리적으로 막고 있는 것 같아 보이지만, foot process로서의 기능이 다 소실된 상태. foot process가 기능하여 물질들을 걸러내야 하는데, 그러지 못하므로 ‘커피포트의 거름종이’처럼 단백질들이 다 빠져나간다!
+- 만약 minimal change disease 논문에서 EM 사진이 없다면 잘못된 것.
+- MCD는 소아에서 많고, 성인 환자도 가끔 존재함. 스테로이드에 잘 반응하는 편. - 광학현미경에선 정상소견 보임 -MCD EM 사진
+-(붉은색 표시):effacement
+(=podocyte의 foot process loss)
+- 정상 EM 사진
+- podocyte의 정상적인 foot process (바
+로 위의 MCD 사진과 비교하기)
+- podocyte의 foot process 안에
+actin filament(세포골격단백질)가
+있다.
+- foot process 사이는 nephrin
+이라는 단백질이 서로
+연결해주고 있다.
+-
+- 이것에 의해 foot process가
+반듯하게 서 있어야 하고, 그
+사이로 urination이 되어
+filtration이 이루어져야 하는데 이
+podocyte가 비정상적으로
+주저앉아 안에 있던 알부민이
+바깥으로 퍼져나가게 된다.
+2022 기종평 (왼쪽 11번)
+- 16세 남아, 전신 부종, 알부민과 총 단백질 떨어져 있으며 콜레스테롤 높음 - 24시간 소변 단백질 10.6g -> nephrotic syndrome에 준하는 결과
+- 소아 nephrotic syndrome에서 가장 비율이 높은 것이 MCD -> 가장 가능성이 큰 것을 물어봄 - minimal change disease는 foot process가 가장 큰 문제이므로 답은 2번 - 16세는 소아청소년과에 다니는 연령
+2023 공동 모의고사 (오른쪽 9번)
+- 극히 정상적인 광학현미경 검사 소견
+- 전자현미경 사진 : foot process가 망가진 모습
+Kimmelstiel-Wilson nodule이 관찰되고 면역글로불린이나 보체 침착이 없다는 조건을 보면 당뇨병 신병증의 소견과 일치합니다. 따라서 HbA1c를 확인하여 이 수치가 상승해있는지 확인해야 합니다.
+3. Diabetic glomerulopathy 21,22,23ま 25Pま-조직사진 출제됨
+- 기전 : 비정상적인 glucose metabolism으로 인해 비정상적인 최종 당화 산물이 생성됨 -> 이것이 주로 혈관벽에 침윤됨
+• 3가지 조직학적 형태변화: GBM thickening, mesangial expansion, arteriolar hyalinization (혈관 유리질화) (→KW nodule) 22ま
+• IF, EM : no deposit (면역학적 기전이 아닌 DM에 의해 발병하기 때문)
+* 당뇨 합병증이 생기는 이유
+잠깐 쓸데 없는 소리 하겠다하시면서 말씀하셨는데 크게 중요하지는 않습니다. 혈중 glucose는 세포내에서 산화적 인산화과정을 거쳐 에너지를 생산하기도 하고 남은 glucose들은 글리코젠이나 지방으로 저장되는데 hyperglycemia 상황에서는 혈중 glucose를 다 처리할 수 없어 sorbitol pathway(polyol pathway와 같은 뜻)를 통해 남아도는 glucose를 처리하게 된다. sorbitol은 세포막 투과성이 좋지 않아 세포 내에 축적되고 세포는 osmol이 높아지게 된다. 그러면 세포는 팽창하고 손상이 발생하게 된다. 또한 sorbitol pathway에서는 NADPH가 많이 사용된다. NADPH는 항산화 역할을 하는 glutathione 형성에 중요한데 sorbitol pathway 활성화에 의하여 NADPH가 감소하므로 산화적 스트레스도 증가하게 된다. 이러한 손상에 주요 target은 미세혈관과 신경. 당뇨로인한 합병증이 생기는 원리이다. 또한 여러 대사물질과 cytokine들에 의해 손상을 받을 수 있고...
+Kimmelstiel-Wilson nodule
+capillary loop가 두꺼워져
+퉁퉁해진 기저막을 관찰할 수
+22,23ま 18,19,21,23,25Pま
+있다.
+(올해 강의안엔 없는 그림)
+Mesangium에 다른 면역복합체의
+침착이 없음에도, 동글동글한
+nodule 모양의 경화가 일어남.
+이는 중요한 marker!
+있다.
+(올해 강의안엔 없는 그림)
+Renal Vascular lesion (Arteriosclerosis) 파란색(혈관벽) 빨간색(lumen) 오른쪽그림 보면 혈관벽이 두꺼워지고 lumen이
+Pyelonephritis (신우신염)도 동반될 수 있음(올해 강의안엔 없는 그림)
+굉장히 좁아져 있다. 혈관이 손상되면서 혈장액들이 혈관벽에 침착된다. hyalization or sclerosis (올해 강의안엔 없는 그림)
+artery 벽이 두꺼워
+져 있음
+망가진 사구체
+- KW nodule (검은색 원) 이 잘 나타난 조직 소견 ⇒ 당뇨병성 신증 pf) 다른 교수님꼐 시험용 사진을 줘야 한다면 이것을 줄 것이다! 23ま조직사진!
+- 29세 남자 환자, HbA1c 9.6으로 저명한 당뇨 환자
+- 어떠한 패턴이 있는 것이 아니라 capillary가 망가지고 주변 간질에 염증, tubular atrophy 등 전체적으로 망가지는 모습
+- 콩팥질환을 초래한 전신질환? -> 당뇨병이 정답
+22ま 높은 HbA1C, 혈당이 상승하고 있다. 조직 검사에서 저명한 KW nodule -> diabetic glomerulopathy
+빨간색 원에서 artery 혹은 arteriole의 벽이 두꺼워진 것을 관찰할 수 있다. 화살표로 표시된 곳에서 capillary wall이 두꺼워진 것을 관찰할 수 있다.
+련 기출
+비교적 건강해보이는 58세 여자가 정기건강검진을 위해 내원하였다. 신체검사상 경도의 고혈압 소견이 관찰되었으며, 검사실 검사 상 BUN/Cr level이 각각 2.2mg/dL였다 또한 소변 검사에서 미세 알부민뇨가 관찰되었으며 24시간 소변 단백량은 250mg였다. 2개월 후 내원 시 역시 고혈압 소견과 함께 BUN/Cr level은 각각 3.8mg/dL, 38mg/dL로 상승하였으며 24시간 소변단백량도 2.8g/day로 상승하였다. 신 생검하여 조직검사상 소견은 다음과 같다.다음 중 이 환자에서 검사실 검사항목 중 가장 비정상적일 것으로 예상되는 것은?
+07
+① ANA
+② ANCA
+③ Hba1c
+④ Anti-GBM antibody
+⑤ C3 nephritic factor
+비교적 건강해 보이는 58세 여자가 거품뇨를 증상으로 방문했다. 신체검사 상 경도의 고혈압 소견이 관찰되었으며, 검사실 검사상 BUN/Cr level이 각각 3.8mg/dl 38mg/dl였다. 또한 소변검사에서 미세알부민뇨가 관찰되었으며 24시간 소변 단백량은 250mg 였다. 신생검을 시행하였으며 광학현미경 소견은 kimmelsiel-wilson nodule이 저명한 nodular glomerulosclerosis 와 함께 renal arterosclerosis가 관찰되며, 전자현미경 검사상 capillary memb. 두께의 증가가 관찰되었다.
+다음과 같은 상황에서 가장 비정상적일 것으로 추정되는 수치는?/증가할 수 있는 05
+소견은?
+① ANA
+② C3Nef
+③ C-ANCA
+④ HbA1c
+⑤ Anti-PLA2R Ab
+답: ④
+다음 중 옳은 질환은? (그림은 총 3개였습니다..하나가 기억이 나질 않네요ㅠㅠ) 16 ① Diabetic nephropathy
+② MSGN
+③ IgA nephropathy
+④ PSGN
+⑤ Alport syndrome
+답 : ⓵
+29. 60세 여자 환자는 Ig A 신병증으로 말기신부전이 발생하여 5년간 복막투석을 시행하던 중 6년전 뇌사자로부터 신장이식을 받았다. 추적관찰중 Cr 1.6mg/dL과 HbA1c 11%로 입원하였다. 환자는 입원 4개월 전 대상포진 치료할 때 혈당이 상승하였으나 회복 후 공복혈당은 정상이었다. 신장조직 검사소견은 아래의 사진과 같았다. 가장 가능한 진단은?
+① 재발성 IgA 콩팥병증
+② 막성토리콩팥병증
+③ 만성이식콩팥병증
+④ 아밀로이드 콩팥병
+⑤ 당뇨병성 콩팥병증
+첫 번째 그림 : Kimmelstiel-Wilson nodule 보임.
+두 번째 그림 : IF에서 별다른 침착이 보이지 않음
+당뇨병신증의 특징적인 증상인 nodule이 보였으므로 답은 5번
+7. 40세 여자가 3개월 전부터 피곤하고 다리가 부어서
+병원에 왔다. 소변검사시 요단백 2+, 혈액 1+이었고,
+24시간 소변 단백은 9,000mg이었다. 콩팥 질환을 의심
+하여 신생검을 시험하였고, 아래 사진은 콩팥의 광학현
+미경 사진이다. (PAS염색) 면역형광 및 전자현미경 검
+사에서 면역복합체 침착은 보이지 않았다. 이 여자의
+콩팥질환을 초래하는 전신 질환은?
+① 고혈압 ② 당뇨 ③ B형 간염 ④ SLE ⑤ AIDS
+풀이) 단백뇨, 혈뇨도 있고 소변 단백양이 어마어마하다.
+면역복합체 침착은 보이지 않았다. → MM, MCD 등은 아님
+콩팥질환을 초래하는 전신질환 이라고 했으므로 Secondary glomerulopathy를 고르면 됩니다. 전신질환이란 걸 대놓고 말해줬으니 좋은 문제는 아니라 하심! 사진상 혈관 벽 두꺼워져있고, mesangium의 nodular sclerosis를 확인할 수 있으므로!!
+정답) ② 당뇨
+29. 비교적 건강해 보이는 58세 여자가 정기건강검진을 위해 내원하였다. 신체검사 상 경도의 고혈압소견이 관찰되었으며, 검사실 검사 상 BUN/Cr level이 각각 2.2mg/dL, 25mg/dL 였다. 또한 소변 검사에서 미세알부민뇨가 관찰되었으며 24시간 소변 단백량은 250mg 였다. 2개월 후 내원 시 역시 고혈압소견과
+함께 BUN/Cr level은 각각 3.8mg/dL, 38mg/dL로 상승하였으며 24시간 소변 단백량도 2.8g/day로 상승하였다. 신 생검을 시행하였으며 광학현미경 소견은 kimmelsiel-wilson nodule이 저명한 nodular glomerulosclerosis오 함께 renal arterosclerosis가 관찰되며, 전자현미경 검사 상 capillary membrane 두께의 증가가 관찰되었다. 다음 중 이 환자에서 검사실 검사항목 중 가장 비정상적일 것으로 예상되는 것은? ⓵ ANA ⓶ ANCA ⓷ hemoglobin A1c
+⓸ Anti-GBM antibody ⓹ C3 nephritic factor
+답 : ⓷번
+29. 비교적 건강해 보이는 58세 여자가 정기건강검진을 위해 내원하였다. 신체검사 상 경도의 고혈압소견이 관찰되었으며, 검사실 검사 상 BUN/Cr level이 각각 2.2mg/dL, 25mg/dL 였다. 또한 소변 검사에서 미세알부민뇨가 관찰되었으며 24시간 소변 단백량은 250mg 였다. 2개월 후 내원 시 역시 고혈압소견과 함께 BUN/Cr level은 각각 3.8mg/dL, 38mg/dL로 상승하였으며 24시간 소변 단백량도 2.8g/day로 상승하였다. 신 생검을 시행하였으며 광학현미경 소견은 kimmelsiel-wilson nodule이 저명한 nodular
+glomerulosclerosis오 함께 renal arterosclerosis가 관찰되며, 전자현미경 검사 상 capillary membrane 두께의 증가가 관찰되었다. 다음 중 이 환자에서 검사실 검사항목 중 가장 비정상적일 것으로 예상되는 것은?
+⓵ ANA
+⓶ ANCA
+⓷ hemoglobin A1c
+⓸ Anti-GBMantibody
+⓹ C3 nephritic factor
+답 : ⓷번
+해설: 12,13,14년동일ま
+* 12년도에는 그림과 함께 출제 되었습니다.
+(문서 끝. 총 2부)

@@ -1,0 +1,177 @@
+[
+ {
+  "lec": 1,
+  "title": "신기능검사 및 전해질",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "신장 병리",
+  "prof": "홍란",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "신장이식 임상면역학 1",
+  "prof": "임용",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "요검사",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "급성신손상",
+  "prof": "윤영민",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "성인 사구체질환 Ⅰ",
+  "prof": "김현리",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "만성콩팥병",
+  "prof": "신병철",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "임상적 접근",
+  "prof": "정종훈",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "전해질 Ⅰ",
+  "prof": "정종훈",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "신장이식 임상면역학 2",
+  "prof": "임용",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "성인 사구체질환 Ⅱ",
+  "prof": "김현리",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "신핵의학검사",
+  "prof": "정아리",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "요로결석",
+  "prof": "임동훈",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "비뇨기구 설치",
+  "prof": "김민석",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "소아신장질환",
+  "prof": "고영권",
+  "ver": "초안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "임신과 신장 및 신혈관 질환",
+  "prof": "신병철",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "세뇨관·사이질 질환",
+  "prof": "윤영민",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "전해질 Ⅱ",
+  "prof": "정종훈",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "요로감염",
+  "prof": "임동훈",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "신요로종양",
+  "prof": "김민석",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "생식비뇨손상",
+  "prof": "김민석",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "투석을 위한 혈관접근",
+  "prof": "유영선",
+  "ver": "검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "소아신부전·소아비뇨",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "배뇨기능장애",
+  "prof": "조원진",
+  "ver": "검안",
+  "file": "lec24.txt"
+ },
+ {
+  "lec": 25,
+  "title": "신요로계 영상진단",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec25.txt"
+ }
+]
