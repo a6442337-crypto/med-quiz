@@ -20,7 +20,7 @@ LOG = R / 'logs/timetable.log'
 PERIODS = ['1', '2', '3', '4', '점심', '5', '6', '7', '8', '저녁']
 RED = 'FFFF0000'
 sys.path.insert(0, str(R / 'tools'))
-from common import load_config, today_kst  # noqa: E402
+from common import load_config, today_kst, strip_time  # noqa: E402
 
 
 def is_red(cell):
@@ -101,7 +101,7 @@ def parse_cell(text):
                 rest[i] = l[:m.start()]
                 break
     joined = '\n'.join(rest)
-    out['title'] = re.sub(r'\s+', ' ', joined.split('\n')[0] if joined else '').strip()
+    out['title'] = strip_time(re.sub(r'\s+', ' ', joined.split('\n')[0] if joined else '').strip())
     if not out['title'] and rest:
         out['title'] = rest[0]
     return out
@@ -172,7 +172,7 @@ def lectures_of(data, cfg, slug):
             continue
         for k in l['keys']:
             if k['prefix'] == s['prefix']:
-                out.setdefault(k['num'], {'num': k['num'], 'date': l['date'], 'title': l['title'], 'prof': l['prof']})
+                out.setdefault(k['num'], {'num': k['num'], 'date': l['date'], 'title': strip_time(l['title']), 'prof': l['prof']})
     return [out[k] for k in sorted(out)]
 
 
