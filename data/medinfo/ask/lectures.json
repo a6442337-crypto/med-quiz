@@ -33,5 +33,19 @@
   "prof": "박건",
   "ver": "검안",
   "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "의료정보학의 개요",
+  "prof": "정중화",
+  "ver": "초안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "의료데이터 법윤리와 정보보안",
+  "prof": "정중화",
+  "ver": "검안",
+  "file": "lec07.txt"
  }
 ]
