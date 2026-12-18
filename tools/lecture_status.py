@@ -13,7 +13,7 @@
 학생 이름(시간표의 초안자·검안자)은 결과에 넣지 않는다.
 """
 import difflib, json, re, sys
-from common import R, jload, load_config, subject
+from common import R, jload, load_config, subject, strip_time
 
 RANK = {'검안': 3, '초안': 2, '25': 1}
 _ROMAN = {'Ⅰ': '1', 'Ⅱ': '2', 'Ⅲ': '3', 'III': '3', 'II': '2', 'I': '1'}
@@ -47,7 +47,7 @@ def title_fix():
 
 def tt_title(l):
     fx = title_fix()
-    return next((fx[f"{k['prefix']}{k['num']}"] for k in l['keys'] if f"{k['prefix']}{k['num']}" in fx), l['title'])
+    return next((fx[f"{k['prefix']}{k['num']}"] for k in l['keys'] if f"{k['prefix']}{k['num']}" in fx), strip_time(l['title']))
 
 
 def tt_lectures(slug):

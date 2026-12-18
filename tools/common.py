@@ -1,5 +1,5 @@
 """공통 함수: 설정·상태 파일 읽기/쓰기, 한국 날짜."""
-import datetime as dt, json, pathlib
+import datetime as dt, json, pathlib, re
 import yaml
 
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -33,3 +33,12 @@ def jsave(path, obj):
     p = R / path
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + '\n')
+
+
+_TIME_IN_TITLE = re.compile(r'\s*\(?\d{1,2}\s*:\s*\d{2}(?:\s*[~\-–]\s*\d{1,2}\s*:\s*\d{2})?\)?\s*')
+
+
+def strip_time(title):
+    """강의명에 붙은 수업 시간("… 13:30 ~ 15:30")을 뗀다(시간표 칸 글자가 그대로 들어온 경우, 사용자 요청 2026-12-18)"""
+    t = _TIME_IN_TITLE.sub(' ', title or '')
+    return re.sub(r'\s+', ' ', t).strip() or (title or '')
