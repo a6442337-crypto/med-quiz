@@ -1,0 +1,132 @@
+{
+ "lec": 10,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "Anatomy 25王",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "1. Anatomy 25王Pま25ま 26Pま",
+    "Double S line : 옆에서 보았을 때 경추는 전만(Lordosis), 흉추는 후만(Kyphosis), 요추는 전만(Lordosis), 천추는 후만(Kyphosis) 22ま,23주ま 26pま . 26검) 태어날 때는 약간 kyphotic -> 목을 가누면서 cervcal lordosis, 걷기 시작하면서 lumbar lordosis가 만들어짐"
+   ],
+   "past_mark": true,
+   "first": 66,
+   "past": []
+  },
+  {
+   "concept": "요추 - sagittal plane",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "<척추의 신경> 22王Pま23Pま23ま25Pま 26Pま",
+    "①-1) 경추의 뼈 : 7개, 신경근 : 8개 (경추의 신경근은 양측으로 8개가 있다 23ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 320,
+   "past": []
+  },
+  {
+   "concept": "Affection of Cervical Spine (경추부 병변)",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "1) Cervical Disc Herniation and radiculopathy (경추 추간판 탈출증 및 신경근증) 17ま18ま19ま21Pま26Pま",
+    "26검) ‘추간판 탈출증을 검사하는 방법을 쓰시오’하면 신경근병증을 묻는지 척수증을 묻는지 구분해서 답해야 한다고 하셨습니다. 26Pま"
+   ],
+   "past_mark": true,
+   "first": 407,
+   "past": []
+  },
+  {
+   "concept": "진찰 소견",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "① Straight leg raising test 20ま21Pま22Pま25Pま26Pま"
+   ],
+   "past_mark": true,
+   "first": 1313,
+   "past": []
+  },
+  {
+   "concept": "X-ray finding",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "협부 pars interarticularis의 뼈가 없다. (Hook mechanism이 없다.) 22ま23Pま25Pま25주ま 26Pま"
+   ],
+   "past_mark": true,
+   "first": 1470,
+   "past": []
+  },
+  {
+   "concept": "Idiopathic scoliosis (m/c, 85%); 특발성 척추측만증",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "1. Idiopathic scoliosis (m/c, 85%); 특발성 척추측만증 21Pま22Pま25Pま26Pま",
+    "③ adolescent type 25Pま26Pま",
+    "26pf) \"10세“ 전후가 중요하다. 10세 이전에는 골수술을 자제하지만, 10세 이후에는 상황에 따라 성인이 되지 않았더라도 골수술을 진행한다. 23Pま26Pま",
+    "- 대개 통증이 없다. (no pain in children usually) 22Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 918,
+   "past": []
+  },
+  {
+   "concept": "Reflex 변화는 어떤지 알 수 있어야 한다! <-> 거꾸로 물어봐도 알 수 있어야!",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "C6 : C5와 같이 biceps m. 지배 , 엄지손가락의 sensory 26Pま"
+   ],
+   "past_mark": false,
+   "first": 556,
+   "past": []
+  },
+  {
+   "concept": "수술적 치료 (앞과 뒤가 있다)",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "* Cervical Radiculopathy vs. Cervical Myelopathy 22Pま 26Pま"
+   ],
+   "past_mark": false,
+   "first": 701,
+   "past": []
+  },
+  {
+   "concept": "Lower back pain (요통)",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "● 요통과 관련된 통증의 종류 23Pま25Pま26Pま"
+   ],
+   "past_mark": false,
+   "first": 1165,
+   "past": []
+  },
+  {
+   "concept": "방사통 (radiating pain)",
+   "section": "DISEASE OF THE SPINE",
+   "lines": [
+    "교수님 언급 내용26Pま"
+   ],
+   "past_mark": false,
+   "first": 1185,
+   "past": []
+  },
+  {
+   "concept": "상부 경추 손상 ( C1&C2 )",
+   "section": "INJURY AND FRACTION OF THE SPINE",
+   "lines": [
+    "- flexion 된 상태에서 위에서 누름(압박) 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1684,
+   "past": []
+  },
+  {
+   "concept": "Spinal Cord injury (척수 손상)",
+   "section": "INJURY AND FRACTION OF THE SPINE",
+   "lines": [
+    "2. Spinal Cord injury (척수 손상) 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1914,
+   "past": []
+  }
+ ]
+}
