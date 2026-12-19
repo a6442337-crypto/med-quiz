@@ -1,0 +1,114 @@
+{
+ "lec": 14,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "감별 진단과 치료",
+   "section": "소아 고관절 질환",
+   "lines": [
+    "(2) 감별 진단과 치료 26Pま",
+    "• 화농성 관절염 예측 인자: 38.5℃ 이상 발열, 체중 부하 불능, ESR 40 mm/h 이상, 백혈구 12,000 이상, CRP 2.0 mg/dL 이상 23Pま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 1122,
+   "past": []
+  },
+  {
+   "concept": "대퇴골두의 혈행 26王",
+   "section": "고관절의 해부, 생역학, 진찰",
+   "lines": [
+    "• 내측 대퇴회선동맥에서 나온 외측 골단동맥이 골두 대부분을 공급 23Pま26Pま 25ま"
+   ],
+   "past_mark": true,
+   "first": 221,
+   "past": []
+  },
+  {
+   "concept": "대퇴골두 골괴사",
+   "section": "성인 고관절 질환",
+   "lines": [
+    "1) 대퇴골두 골괴사 23ま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 404,
+   "past": []
+  },
+  {
+   "concept": "영상 소견",
+   "section": "성인 고관절 질환",
+   "lines": [
+    "• 골주사: cold in hot 병변 / MRI: T1 저신호 띠, T2 이중선 징후 23Pま25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 488,
+   "past": []
+  },
+  {
+   "concept": "위험 인자",
+   "section": "성인 고관절 질환",
+   "lines": [
+    "26초) 내측 대퇴회선동맥에서 나온 외측 골단동맥 26Pま",
+    "26pf) 알코올과 스테로이드가 골괴사에 굉장히 중요한 영향을 미침. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 445,
+   "past": []
+  },
+  {
+   "concept": "진단",
+   "section": "골반과 대퇴의 외상",
+   "lines": [
+    "• 출혈과 장기 손상이 사망의 주원인: 활력 징후가 먼저 26Pま",
+    "• 전후면 사진의 진단 가치 90%, 입구상과 출구상(각 40도) 추가 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1295,
+   "past": []
+  },
+  {
+   "concept": "Legg-Calvé-Perthes 병",
+   "section": "소아 고관절 질환",
+   "lines": [
+    "26pf) LCPD가 소아의 대퇴골두 골괴사(ONFH)라는 것 정도만 알면 됨. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 943,
+   "past": [
+    "25-69"
+   ]
+  },
+  {
+   "concept": "일과성 고관절 활액막염",
+   "section": "소아 고관절 질환",
+   "lines": [
+    "26pf) 일과성 고관절 활액막염은 감염성(화농성) 고관절염과 감별하는 것이 임상적으로 중요하게 알아야 하는 부분. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1104,
+   "past": []
+  },
+  {
+   "concept": "인공관절 치환술과 합병증",
+   "section": "골반과 대퇴의 외상",
+   "lines": [
+    "• 골두로 가는 상지대동맥의 손상이 골괴사의 원인 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1577,
+   "past": []
+  },
+  {
+   "concept": "비전형 대퇴골 골절",
+   "section": "골반과 대퇴의 외상",
+   "lines": [
+    "(10) 비전형 대퇴골 골절 26Pま"
+   ],
+   "past_mark": false,
+   "first": 1693,
+   "past": [
+    "22-48",
+    "25-56"
+   ]
+  }
+ ]
+}

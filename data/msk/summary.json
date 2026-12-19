@@ -32,11 +32,11 @@
      "src": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술 — 2026 강의 03"
     },
     {
-     "title": "소아 정형외과 — 선천성 질환·소아 골절",
+     "title": "소아 정형외과 — 성장판·소아 골절·고관절·족부",
      "html": "summary/cho-peds-congenital.html",
      "img": "summary/cho-peds-congenital.jpg",
      "pdf": "summary/cho-peds-congenital.pdf",
-     "src": "25 학습부 11번(검안) · 소아정형외과학 — 2026 강의 08"
+     "src": "26 학습부 08번(초안) · 소아정형외과학 (사진은 기출 그림)"
     },
     {
      "title": "근골격계 종양 — 영상·병리·감별",
@@ -99,11 +99,11 @@
    "prof": "조승환",
    "items": [
     {
-     "title": "고관절 병변 — 무혈성 괴사·활액막염·Perthes·골절",
+     "title": "고관절 질환 — 골두 혈행·골괴사·활액막염·Perthes·골반·대퇴 외상",
      "html": "summary/cho-hip.html",
      "img": "summary/cho-hip.jpg",
      "pdf": "summary/cho-hip.pdf",
-     "src": "25 학습부 08번(검안) · 고관절병변1 — 2026 강의 14"
+     "src": "26 학습부 14번(검안) · 고관절 질환과 골반·대퇴 외상 (사진은 기출 그림)"
     },
     {
      "title": "관절염·골관절 감염 — 활액 분석·류마티스·척추관절염·골수염·결핵 (+골다공증)",
@@ -129,7 +129,7 @@
      "html": "summary/son-nerve-vascular.html",
      "img": "summary/son-nerve-vascular.jpg",
      "pdf": "summary/son-nerve-vascular.pdf",
-     "src": "26 학습부 11번(초안) · 신경·근육 및 혈관 질환"
+     "src": "26 학습부 11번(검안) · 신경·근육 및 혈관 질환"
     }
    ]
   },
@@ -141,7 +141,7 @@
      "html": "summary/park-upper-limb.html",
      "img": "summary/park-upper-limb.jpg",
      "pdf": "summary/park-upper-limb.pdf",
-     "src": "26 학습부 12번(초안) · 상지의 질환 + 13번(초안) · 상지의 외상 (사진은 기출 그림)"
+     "src": "26 학습부 12번(검안) · 상지의 질환 + 13번(검안) · 상지의 외상 (사진은 기출 그림)"
     }
    ]
   },

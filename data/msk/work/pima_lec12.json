@@ -1,0 +1,177 @@
+{
+ "lec": 12,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "(서론)",
+   "section": "",
+   "lines": [
+    "안녕하세요. 근골격계학 12번 학습부를 맡게 된 고미르입니다. 박형석 교수님께서 새롭게 AI를 통해 강의안을 만드셔 바뀌게 된 내용으로 새롭게 작성하였고, 기존 학습부는 참고할 수 있도록 남겨두었습니다. 교수님께서 첨언하신 내용은 26pf), 교수님이 강조하신 내용은 26Pま, 작년 기출된 내용은 25ま로 표시하였습니다. 그리고 ppt마다 맨 처음과 마지막에 나오는 증례 토의는 아시고 가시면",
+    "26Pま 추가: 22p"
+   ],
+   "past_mark": true,
+   "first": 8,
+   "past": []
+  },
+  {
+   "concept": "근육 구조 26pf) 다 배웠으니까 간단하게 넘어감",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "Rotator cuff muscles 22Pま23王Pま23ま25Pま25ま, 26Pま"
+   ],
+   "past_mark": true,
+   "first": 109,
+   "past": []
+  },
+  {
+   "concept": "동결견 (frozen shoulder) 23王,",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "3. 동결견 (frozen shoulder) 21ま22ま23王Pま23ま25Pま25ま, 26Pま"
+   ],
+   "past_mark": true,
+   "first": 336,
+   "past": []
+  },
+  {
+   "concept": "Rotator cuff disease (RCD, 회전근개 질환) , ,",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "5. Rotator cuff disease (RCD, 회전근개 질환) 21ま22ま23Pま23ま25Pま, 25ま, 26Pま"
+   ],
+   "past_mark": true,
+   "first": 429,
+   "past": []
+  },
+  {
+   "concept": "Lateral epicondylitis (외측 상과염) ,",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "1) Lateral epicondylitis (외측 상과염) 21ま22ま23Pま23ま25Pま25ま, 26Pま"
+   ],
+   "past_mark": true,
+   "first": 658,
+   "past": []
+  },
+  {
+   "concept": "드퀘르벵 건초염 (De Quervain’s disease) 23王,,",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "5. 드퀘르벵 건초염 (De Quervain’s disease) 23王Pま25Pま,25ま, 26Pま"
+   ],
+   "past_mark": true,
+   "first": 856,
+   "past": []
+  },
+  {
+   "concept": "증례 토의",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "0. 증례 토의 26Pま",
+    "26Pま",
+    "26Pま",
+    "외상·이벤트 유무 확인: 찔리거나 상처가 난 event가 있는지 물어 감염 가능성을 반드시 rule out 26Pま"
+   ],
+   "past_mark": false,
+   "first": 585,
+   "past": []
+  },
+  {
+   "concept": "증례 토의",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "0. 증례 토의 26Pま",
+    "3) 증례 토의 26Pま",
+    "앞의 세 가지 질환과 구분되는 Septic shoulder 26Pま"
+   ],
+   "past_mark": false,
+   "first": 78,
+   "past": []
+  },
+  {
+   "concept": "손 anatomy",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "26Pま",
+    "26Pま",
+    "26pf) 어느 신경이 손상되었을 때, 어느 test를 하는지 잘 알아야 한다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 756,
+   "past": []
+  },
+  {
+   "concept": "동결견 영상 소견",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "- 동결견 진단: 배제 원칙 26Pま,"
+   ],
+   "past_mark": false,
+   "first": 371,
+   "past": []
+  },
+  {
+   "concept": "석회성 건염 진단",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "26pf) 석회가 통증의 원인이 아닐 수 있다. 26Pま 석회는 형성기와 흡수기 통증이 발생한다. 흡수기에 통증이 가장 심하다."
+   ],
+   "past_mark": false,
+   "first": 414,
+   "past": [
+    "22-21",
+    "25-20"
+   ]
+  },
+  {
+   "concept": "치료",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "동결견: 점진적으로 진행, Passive ROM 제한이 특징적 26Pま,"
+   ],
+   "past_mark": false,
+   "first": 534,
+   "past": []
+  },
+  {
+   "concept": "정리",
+   "section": "어깨, The Shoulder",
+   "lines": [
+    "- Passive ROM 제한: 관절 자체가 굳은 동결견이 동반되어 있다고 판단 26Pま"
+   ],
+   "past_mark": false,
+   "first": 573,
+   "past": []
+  },
+  {
+   "concept": "수근관증후군 (Carpal tunnel syndrome)",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "26pf) 전골간 신경 (AIN)에 이상이 있는 경우는 OK sign을 못한다. 엄지 IP와 검지 DIP의 능동 굴곡이 약하다로 다르게 표현한 것을 알아야 한다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 854,
+   "past": []
+  },
+  {
+   "concept": "방아쇠수지 증후군 (trigger finger)",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "6. 방아쇠수지 증후군 (trigger finger) 26Pま"
+   ],
+   "past_mark": false,
+   "first": 903,
+   "past": []
+  },
+  {
+   "concept": "화농성 굴곡건초염",
+   "section": "팔꿈치와 손, The Elbow and Hand",
+   "lines": [
+    "7. 화농성 굴곡건초염 26Pま"
+   ],
+   "past_mark": false,
+   "first": 936,
+   "past": []
+  }
+ ]
+}
