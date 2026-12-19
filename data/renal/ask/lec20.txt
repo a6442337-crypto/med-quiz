@@ -1,0 +1,5004 @@
+신요로 종양 (2026/ 08/ 05)
+3p 위치 변경
+4p 볼드체 처리
+6p 볼드체 처리
+8p 글자색 변경
+21p 볼드체 처리
+27p 오개념 수정, 볼드체 처리
+28p 설명 추가
+31p 설명 추가
+35p 용어 수정
+40p 볼드체 처리
+41p 용어 수정
+42p 설명 추가, 용어 수정
+43p 설명 추가
+44p 설명 추가
+47p 볼드체 처리
+48p 회색 글씨 검은색 처리
+오타 수정 4,5,7,10,14,18,19,22,23,25,27,28,29,30,34,35,36,40,42,43,44,45p
+목차
+0. 서론; Genito-Urinary cancer
+1. RCC (Renal Cell Carcinoma)
+2. UTUC (Upper Tract Urothelial Carcinoma)
+3. Bladder tumor
+4. Prostate cancer
+5. Testicular tumor
+6. Penile cancer
+7. 기출문제
+0. Genito-Urinary cancer ; 서론
+비뇨기암은 비뇨기 장기에 생기는 걸 다 포함. 남녀 다 생길 수 있는 것.
+소변 생성 및 나오는 통로는 남녀 다 동일하기에 비뇨기과에서 다룸. (여자환자 비율이 약 30%)
+- 여성의 genital tr.은 산부인과에서 다루고, 남성의 생식기는 비뇨기과에서 다룸
+신장암, 요관암, 방광암, 전립선암, 요도암, 음경암, 고환암 (부신암은 내분비시간에 다룰 것)
+음경암, 고환암은 드물기 때문에 이런게 있구나 정도만 알면 되고 신장(RCC), 방광, 전립선암이 main
+- 가장 많이 생기는 것은 전립선암, 방광암, 신장암 순서임.
+1. RCC (Renal Cell Carcinoma) 신세포암
+RCC의 전형적인 CT 소견
+콩팥에 혹이 튀어나와 있는 것이 관찰됨 (화살표)
+1) Epidemiology
+(1) 2023년 (국가암등록통계) : 총 암 발생건수 : 288,613명
+- 보통 3년 전에 통계가 나온다. 2026년 올해 나온 2023년 통계.
+* 신장암 총발생자수 : 7367명(2.6%, 10위) 적은 편은 아닌..
+* 남녀 성비 2.2 : 1 (남>여)
+- 남자가 더 많이 걸림. 더 많은 risk factor를 가지기 때문. ex) 담배
+* 남성암 중 7위 : 5073명(3.4%), 여성암 중 13위 : 2294명 (1.5%)
+* 호발연령 : 60대 30.1%, 50대 22.8%, 70대 이상 18.5%
+- 완전 고연령층 보다는 중장년층에서 많다
+- 많이 발생하고, 치명적인 암이 중요
+(2) 매년 2%씩 증가
+(3) 영상진단검사 중 우연히 발견되는 신장암의 비율 : 50~60%
+- 신장암을 특정할 수 있는 혈액 내 biomarker가 존재하지 않아 CT나 sono가 필수적이고, 증상이 없어 건강검진 등에서 incidental finding되는 경우가 많다.
+(4) 서양인에 비해 아시아인에서 발병률이 더 낮다.
+2) Etiology : RCC의 risk factors
+흡연, 비만 고혈압, 투석 25Pま26Pま 크게 세가지이다.
+(1) 흡연 : 1.5~2.5배 더 발생
+25p) 여성 흡연자 비율이 과거보단 늘어나 미래엔 여성 RCC환자가 늘어날 수도..?
+(2) 비만 : BMI가 1씩 증가시 발생위험은 1.07배 증가
+(3) 고혈압 : 고혈압에 의한 신손상, 염증, 신세관의 대사 및 기능변화
+(4) occupational exposure – cadmium, solvents, asbestos
+(5) 유전요인 : von Hippel-Lindau disease : VHL disease(양측성), Hereditary papillary RCC : HPRCC
+(6) Acquired cystic disease of the kidney in ESRD -> 투석환자들.
+(ESRD; End-Stage Renal Disease로 투석 자체가 암을 만드는 것이 아닌 장기간 투석이
+신낭성질환을 유발하여 RCC 위험의 증가로 이어지는 것입니다.)
++ PCKD(polycystic Kidney disease) 환자도 RCC에 잘 걸린다.
+3) Pathology
+origin : prox. renal tubular epithelium : RCC는 근위세뇨관 상피에서 기원
+Round to ovoid shape
+Pseudocapsule이 존재 (암을 둘러싸고 있는 캡슐 > 경계가 매우 명확)
+· partial nephrectomy의 근거
+· RCC 초기에는 주변조직으로 invasion (-)
+-> 초기 치료시 예후가 좋지만, 캡슐이 깨지고 침윤이 시작되면 예후가 급격히 나빠진다.
+즉 초기 RCC의 경우에는 이 pseudocapsule 때문에 종양이 비교적 잘 국한되고 주변 조직 침윤이 잘 나타나지않아 부분 신절제술을 시행해볼 수 있는 근거가 되는 것입니다.
+Hemorrhage & necrosis (+) 종양에 혈관이 풍부하기 때문
+Tumor thrombus in renal v. and/or IVC
+RCC는 림프전이 뿐만 아니라 정맥을 타고 성장할 수 있습니다.
+Metastasis : 26Pま lung(m/c), liver, bone, LN, adrenal gl.
+· 신장암 진단시 Chest CT를 통해 lung metastasis를 반드시 확인해야 한다. 폐 전이가 m/c
+26검) 전이가 잘되는 곳을 알아야 하는 이유는 우선적으로 그곳을 위주로 검사해 전이 여부를 확인할 수 있기 때문이다.
+RCC 환자의 신장 단면; 동그란 캡슐이 명확한 margin을 가지며 가장자리에 암세포가 있고, 가운데에 hemorrhage와 necrotic tissue가 관찰된다.
+즉 RCC는 육안적으로 노랗고 둥글며 출혈,괴사를 동반하고 가성피막을 만들며 폐 전이가 가장 흔함
+(1) Classification of Subtypes of RCC
+이렇게 type을 나누는 이유는, type에 따라 ICI(면역관문억제제)의 약제 반응이 다르기 때문
+① Clear cell RCC (70~80%); m/c
+② Papillary RCC (10~15%) : type 1 and type 2로 나뉘지만 최근에는 경계가 모호해지는 추세
+③ Chromophobe RCC (3~5%) : good Px
+대부분 위의 세 개중에 한 개로 나온다.
+④ Collecting duct carcinoma (<1%)
+⑤ Renal medullary carcinoma (rare)
+⑥ Unclassified RCC (1~3%)
+4) Symptom : 초기에는 대부분 무증상!!
+Pseudocapsule 덕분에 침윤이 느리고 천천히 자라므로 초기에는 대부분 무증상
+(1) Internist tumor : fatigue, fever, wt loss
+RCC가 비뇨기 증상만 보이는 것이 아닌 다양한 내과적 전신 증상을 일으킨다는 뜻입니다.
+증상이 나타났다는 것은 어느 정도 진행된 것. (체중 감소가 가장 많이 관찰됨)
+(2) Classic triad; 7~10%, hematuria, palpable mass, flank pain
+이 세 가지 증상이 모두 나타나는 경우는 7~10%에 불과하며, 이 증상들이 나타나면 이미 초기를 지나 다른 장기로 침범된 진행성 상태를 의미 (건강검진이 활성화되지 않았을 때의 이야기)
+- hematuria : mass가 커져 collecting duct 침범 / palpable mass : 신장쪽으로 점점 커져 만져짐
+flank pain : mass effect가 있어서 통증이 느껴짐.
+(3) Sx 2ndary to metastatic dz: dyspnea, cough, bone pain
+(4) Paraneoplastic SD: 20%
+① Erythrocytosis : 3~10% - tumor에서 erythropoietin을 분비
+② Hypercalcemia : 13% - cancer cell에 의해 PTH related peptide를 활성화
+③ HTN : 37% (신장의 RAAS 혈압 조절 기능 마비)
+④ Stauffer SD : 3~20%
+: reversible SD of hepatic dysfunction in the absence of hepatic metastasis w/ (특히 rt.) RCC
+IL-6의 증가로 liver의 acute inflammation을 일으켜 간 전이가 없는 RCC 환자에서 생기는
+간기능 이상.
+⑤ 증가 (증가 감소 되는 것은 비특이적인 양상이어서 중요x)
+- elevation of alkaline phosphatase and bilirubin
+- prolonged prothrombin time
+- hypergammaglobulinemia
+⑥ 감소 – hypoalbuminemia
+⑦ 동반증상 : fever, fatigue, wt loss
+⑧ 치료
+- resolve after tumor resection (nephrectomy)
+- paraneoplastic SD이나 각종 증상들은 nephrectomy를 통해 mass를 제거하지 않으면 호전되지 않는다.
+5) Tumor grading & staging
+(0) Grading & Staging ?
+- Grade : 암세포의 악성도 / 분화도 -> 같은 신장암이라도 1년안에 퍼지지만 어떤 것은 2-3년 후에도 퍼지지 않음.
+- Stage : 암이 퍼진 정도 / 크기, 림프절, 원격 전이 등
+(1) Fuhrman grade – nuclear grade
+: 핵크기, 핵모양의 다양성, 핵소체의 선명도에 따라 4단계 구분.
+투명세포와 유두상RCC의 예후를 예측하는 인자로 적용한다.
+-> 과거의 방식, 현재는 안씀!!
+(2) WHO/ ISUP (International Society of Urological Pathology) grading : 현재 표준!!
+: 핵소체 (nucleolus)가 보이는 정도에 따라 grading
+: Grade가 낮을 수록 분화도가 높고 정상세포와 가깝다는 의미 (재발 ↓ 전이 ↓)
+: Grade가 높을수록 악성도가 높고 재발 가능성이나 전이 위험도가 증가
+Grade
+특징
+Grade 1
+nucleolus가 거의 보이지 않음 (×400에서만 관찰)
+원래 보이지 않는 것이 정상
+Grade 2
+nucleolus가 ×400에서는 잘 보이고, ×100에서는 잘 안보임
+Grade 3
+nucleolus가 ×100에서도 명확하게 보임
+Grade 4
+아래 중 하나라도 있으면 해당
+extreme nuclear pleomorphism
+multinucleated giant cells
+sarcomatoid differentiation
+rhabdoid differentiation
+- grade 1이 가장 분화가 잘 된 착한 암이고, grade 4는 악성도가 매우 높고 재발 위험이 크다. (병리과가 해줌)
+26검) 간단히 구분하면 Grade1,2는 예후가 좋은 것, Grade 3,4는 재발도 잘하고 진행도 빠른 것
+(3) Tumor staging
+- 병기의 종류
+① Clinical staging (임상적 병기) : 수술 전 CT, MRI 등 영상학적 검사로 추정하는 병기
+② Pathological staging (병리적 병기) : 수술 후 조직을 떼어내어 확진한 최종 병기
+goal : Selection of appropriate therapy & Prognostic information
+- Chest X-ray, Abdominal-pelvic CT or MRI, Bone scan
+- TNM system : RCC는 주로 size, invasion에 따라 결정
+- T 병기 기준 : 즉 T1, 2는 크기를 기준(신장에 국한). T3는 v.과 fat 침범. T4는 인접 장기 침범
+병기
+기준 및 특징
+T1
+크기 7cm 이하, 신장 내부에 국한됨
+T2
+크기 7cm 초과, 신장 내부에 국한됨
+T2a : 7~10cm
+T2b : 10cm 초과
+T3
+신장 밖으로 퍼졌으나 Gerota’s fascia는 넘지 않음
+Renal v., segmental v., Renal fat 침범시 해당 (kidney의 주변으로만)
+T4
+Gerota’s fascia를 넘어서 침범하거나, adrenal gl. 또는 인접 장기까지 퍼진 경우
+T1은 초기, T2,3는 중기, T4는 말기 정도에 해당. / 26pf : 학생 때 외울 필요는 없다.
+6) Diagnosis - 가장 중요한 것은 CT
+● chest PA ( or chest CT)
+● IVP
+● US : 동네 병원에서 대개 US에서 혹이 발견되어 내원하는 경우가 많다.
+● CT 25Pま 26Pま : 가장 권장되는 검사
+● Renal angiography
+● MRI : CT 결과가 애매한 경우 MRI를 촬영하기도 하나, 기본적으로는 CT를 통해 진단
+● Bone scan
+● vena cavography
+● PET CT
+● Renal mass biopsy
+(1) RCC – ultrasonogram
+kidney 부위에 둥근 형태의 mass가 튀어나온 것이 관찰된다.
+(2) RCC – CT findings
+-조영제를 넣으면 장기와 혈관이 잘 보이므로 cancer, infection을 보기 위해선 조영제 주입 필요.
+-조영제가 마지막으로 신장을 통해서 방광으로 나와 요관이 조영된다.
+그렇기 때문에 delayed-excretory phase가 비뇨기과에서 중요함
+-즉, RCC의 경우는 혈관이 잘 조영되고 venous phase에서 조영제가 더 빨리 빠져나간다.
+Non-enhance phase
+Arterial phase
+조영제 주입 전 단계
+26검) 해부학적 위치, fluid, stone 정도는 조영제 없이 찍어도 볼 수 있다.
+조영제가 a.를 통해 들어오는 단계
+lt. kidney의 RCC 조직이 주변 조직보다 강하게 enhancement된다.
+Venous phase
+Delayed-excretory phase
+조영제가 v.을 통해 빠져나가는 단계
+RCC는 주변 kidney 조직보다 조영제가 훨씬 더 빨리 빠져나가는 wash out 현상이 나타난다.
+주변보다 어둡게 보이는 hypodense 양상
+조영제가 urine으로 배출되어 ureter가 조영되는 단계
+조영제가 더욱 빠져나간 것이 확인됨
+7) Treatment : Stage에 따라 다른 치료 25ま
+Cytoreductive surgery : 신장암은 대장암과 더불어 metastasis가 있더라도 가능한 경우 원발 종양을 제거하는 수술을 하는 몇 안되는 암 중 하나이다.
+Nephrectomy : 신장암 치료의 가장 핵심적인 원칙
+(1) cT1a (4cm 이하 mass) 25ま
+- Partial nephrectomy (원칙) : 혹만 제거하여 신장 기능을 최대한 살린다. 보존적 치료
+- Radical nephrectomy : partial nephrectomy가 불가능한 경우 시행
+- Percutaneous ablation : 경피적 종양 제거술으로 RFA가 이에 해당 (김진웅 교수님 담당)
+- Active surveillance
+(2) cT1b (4~7cm mass)
+- Partial nephrectomy (원칙)
+- Radical nephrectomy : partial nephrectomy가 불가능한 경우 시행
+(3) cT2 (7cm 이상 mass)
+- Radical nephrectomy (원칙) (mass가 너무 크다.)
+- Partial nephrectomy : 신장이 하나이거나 신장 기능이 저하되어 투석 위험이 있는 경우 고려
+(4) cT3 25ま
+- Radical nephrectomy
+- 부분 절제는 재발 위험이 높고 기술적으로 힘들다.
+(5) cT4
+- Resectable : Radical nephrectomy + ICI (Ipilimumab + Nivolumab)
+- 약물 치료로 크기를 줄인 후 수술 하기도 한다.
+- Unresectable : ICI (Ipilimumab + Nivolumab)
+ICI; Immune Checkpoint Inhibitor, 면역관문억제제
+26검) 신장암과 대장암은 전이가 되도 수술하는 암이다.
+※ Radical Nephrectomy
+- 혈관 결찰 순서 25Pま 26Pま: 수술 시 반드시 a.를 먼저 물고, 그 다음에 v.을 물어야 한다.
+v.부터 막으면 피가 들어오기만 하고 나가지 못해 신장이 congestion되며, 수술 중 엄청난 출혈이 발생할 수 있다.
+- 범위 : 신장과 함께 부신 및 주변 지방 조직을 포함하여 조직을 통째로 절제한다.
+※ Partial Nephrectomy : 신장 기능을 보존하기 위해 암 조직만 제거하는 수술
+vessel Clamping : 피가 나는 것을 막기 위해 Bulldog clamp라는 기구로 혈관을 일시적으로 차단한다.
+혈관을 물고 있는 시간은 자르고 봉합하는 것을 포함하여 반드시 30분 이내이어야 한다. 30분이 넘어가면 신장 조직에 necrosis가 올 수 있다.
+과거 복강경으로는 30분 내에 절제와 봉합을 마치는 것이 어려워 개복수술을 하기도 했으나, 최근에는 로봇 수술을 통해 정교하고 빠르게 시행할 수 있다.
+※ 수술적 접근 및 포지션
+- 신장은 retroperitoneal organ이다.
+- 똑바로 누워 정면으로 접근하면 bowel을 모두 젖혀야 하므로 시야 확보가 어렵다.
+- Decubitus 자세 (lat. position)으로 수술하면 장이 아래로 떨어지며 kidney, a., v., ureter 노출이 훨씬 쉬워진다.
+- 사진 속 파란색 원 : 신장 / 노란색 선 : 요관 / 빨강 파랑 : 혈관
+※ 수술 동영상 (Partial Nephrectomy)
+① kidney를 확인하기 위해 먼저 Ureter를 찾아 들어 올린 후, 이를 따라 위로 올라가며 박리
+② Psoas m. 위쪽에서 kidney를 확인하고, 오른쪽 수술의 경우 IVC를 확인
+③ 가장 먼저 Renal a.를 찾아 박리해 놓는 것이 핵심
+④ perirenal fat를 자르고 들어가면 연보라색의 Kidney 조직이 보이며, 그 위로 튀어나온 mass를 확인
+⑤ bulldog clamp로 vessel clamping하여 피가 통하지 않게 하고, 연보라색이던 Kidney 조직이 하얗게 변하는 것을 확인한다. 이 상태에서 신속하게 암 조직을 절제해야 한다.
+⑥ Pseudocapsule을 따라 mass만 깔끔하게 excision한다.
+⑦ 절제 부위를 실로 꿰매어 봉합한 후, 물어놨던 혈관을 풀어 다시 피가 통하게 하며 수술을 종료
+⑧ 결과
+왼쪽 사진의 lt. kidney에 있던 mass가 오른쪽 사진에서는 제거된 것을 확인할 수 있다.
+(6) Metastatic RCC
+① cytoreductive nephrectomy, metastasectomy
+- 전신에 암이 퍼졌더라도 수술로 일차 종양을 제거할 수 있는 상황이면 nephrectomy를 시행하는 것이 원칙
+② immunotherapy
+- INF alpha, IL-2
+- immune checkpoint inhibitor (면역관문억제제) 25Pま 26pf) 혈종시간에 배울 것..
+25p) 혈액종양내과에서 아마 배웠을 것, -mab으로 끝나는 약제들. 종류가 다양하고 계속 업데이트되어 교수님들도 외우기 힘들다.
+③ targeted therapy : VHL gene mutation
+④ radiation
+⑤ chemotherapy
+- 왼쪽 사진처럼 lt. RCC가 상당히 커져 있는 경우, 오른쪽 사진의 Thoracic CT에서 폐 내부에 둥근 혹들이 관찰되면 전이성 신장암으로 진단
+8) Benign renal tumor
+- benign tumor가 꽤 존재하기 때문에 양성이어도 암만큼 중요함.
+(1) Oncocytoma 25ま
+- 3~5% of renal tumor
+- 육안적 소견 : tan or light brown, central stellate scar, no necrosis
+- Tx : 방사선학적으로 RCC와 감별이 안되고 RCC와 공존 가능하므로 양성이지만 수술적 치료가 필요하다.
+① radical nephrectomy (계속 자라남)
+② renal-sparing surgery (partial nephrectomy)
+- CT상으로는 RCC와 감별이 힘들고, 조직 검사로 구별해야 한다. 25ま
+- 계속 커지지만 주변 장기로의 invasion이 없어 종양학적 분류로 암은 아니다.
+즉 spoke-wheel enhancement나 stellate scar가 oncocytoma를 시사할 수 있지만, 영상만으로 감별하기는 어렵고 조직 검사로 구별
+- spoke wheel enhancement (바퀴 살 모양 조영 증강) or stellate scar
+- 교과서적으론 위와 같이 표현하기도 하는데 실제 CT로 RCC와 구별은 힘들다
+- 암인 줄 알고 신장을 절제했는데 양성(oncocytoma)으로 판명될 경우, 환자/보호자와의 갈등 및 실비보험 문제 등 진료실에서 애를 먹는 경우도 있다..
+(2) Angiomyolipoma; AML (혈관근지방종) 25ま26Pま
+① 3 major histologic component : fat, smooth m., blood vessel
+즉 혈관이 많은 근육에 생긴 지방종
+② Two distinct clinical type
+a. Pt w/ Tuberous Sclerosis; AML in 45~80%, bilateral, asymptomatic
+-결절성 경화증 환자에서 AML이 잘 발생하며 양측성과 다발성인 경우가 흔함.
+-> AML이 양측성으로 있는 경우 Tuberous Sclerosis가 있는지 확인.
+b. Pt w/o TS : unilateral, larger
+③ Dx
+a. US : very high echogenicity of fat
+b. CT : negative density lipoma 성분 때문에 RCC보다 훨씬 더 까맣게 보인다.
+- 암도 아니고 양성이어서 대부분 무증상이지만, 혈관이 많아 크기가 커지게 되면 bleeding, hematuria를 일으킬 수 있다. 기본적으로 4cm 이상이면 조치를 취해야함! 25ま
+④ Tx : Sx (출혈, 통증) & tumor size (4cm) 로 구분
+a. Asymptomatic lesions<4cm : F/U w/ yearly CT or US 매년 추적 관찰.
+b. Asymptomatic or mildly symptomatic lesion>4cm : F/U w/ 6mo. CT or US
+6개월 단위 추적 관찰
+25초) 교수님께서는 (4cm 이상) or (Symptomatic) 이면 아래의 치료(절제술 or 색전술)를 한다고 설명하셨는데, 강의안 상으로는 위와 같이 서술되어 있고 검색 결과도 크기가 4cm 이상이더라도 환자 상태에 따라 F/U할수도 있다고 합니다.
+26검) F/U 할 수도 있지만 일반적으로 4cm이상이면 시술을 한다고 말씀하셨습니다.
+c. Lesion>4cm w/ moderate or severe Sx 25ま
+: renal sparing surgery (Partial nephrectomy) or renal a. embolization (AML로 가는 혈관을 embolization 시켜준다.)
+- RCC와는 다르게 fat 성분으로 인해 까맣게 보인다. -> AML이겠구나..
+(3) Renal cyst 25ま
+굉장히 흔하며(현 강의실에 10명 정도 있을법한), 암으로의 발전 가능성을 판단하는 것이 중요
+- Bosniak classification 25Pま26Pま 25ま
+Renal cyst 중 어떤 것은 암으로 될 수 있고 아닐 수도 있기에 Bosniak classification으로 분류.
+- 그림 E의 cyst에 하얗게 enhancing되는 mass가 RCC이다. solid한 enhancing component가 있으면 malignance를 의심해야 한다.
+- (I, II)와 (IIF, III, IV)의 악성 가능성이 다르다. 전자는 암이 아니어서 F/U할 필요가 없고, 후자는 암의 가능성이 있다. 암으로의 발전 가능성을 판단하고 어떤 조치를 취할지가 중요 25Pま
+Category
+Features
+Usual Follow-up
+악성 가능성
+I
+Simple cyst w/o calcification or septa
+단순 낭종, 내부 투명함
+None
+0%
+II
+Benign cyst w/ thin septa
+and/or fine calcification
+얇은 격막이 존재
+None
+양성
+IIF
+Multiple thin septa, coarser calcification,
+minimal wall thickening,
+or intrarenal cyst > 3cm
+2와 3 사이의 모호한 단계
+Imaging* every 6mo, then yearly if stable (변화시 수술)
+III
+thickened walls,
+presence of radiographic enhancement;
+40~50% may be malignant
+두꺼운 격막, 조영 증강
+Imaging every 3mo
+Consider surgery (Partial nephrectomy) or ablation
+약 50%가 암
+IV
+enhancing soft-tissue component;
+most are malignant -> 무조건 수술
+조영 증강되는 nodule이 존재
+surgery or ablation
+90% 이상 암
+*Contrast-enhanced CT or contrast-enhanced MRI
+- IIF는 영상의학과에서 양성인지 악성인지 확신이 서지 않을 때 주는 면피용 단계
+6개월 단위로 F/U해야 하고, septation이 계속 두꺼워지거나 enhancing nodule이 생기면 Cystic RCC를 강력히 의심해야 합니다
+2. UTUC (Upper Tract Urothelial Carcinoma) -> 신우와 요관에 발생
+0) Urothelial carcinoma (Transitional cell carcinoma, TCC)
+과거에는 요로 상피를 transitional epithelium으로 불렀기 때문에 TCC (Transitional Cell Carcinoma)라는 용어를 주로 사용했다.
+현재는 Urothelial Carcinoma가 정확한 표준 명칭이다. 그렇지만 학회나 임상 현장에서는 여전히 두 용어를 혼용해서 사용한다,,
+Urothelial carcinoma : Cancer of Urethra, Bladder, ureter and renal pelvis (모두 urothelial cell로 덮여 있음 -> 그렇기에 생기는 암도 똑같음)
+소변의 이동 경로 : Renal pelvis -> Ureter -> Bladder -> Urethra
+UTUC는 요로 상피암 중에서도 특히 상부 기관인 Renal pelvis (신우)와 Ureter(요관)에 발생한 암이고, 이렇게 발생 위치(상부/하부)에 따라 분류한 이유는 치료 방법이 완전히 다르기 때문이다.
+발생 원인 : 소변이 지나가는 경로인 Urothelial epithelium에 암이 생기면서 상피층에 상처를 입히고 출혈, hematuria를 유발한다.
+Painless hematuria가 UTUC의 가장 전형적이고 흔한 증상이며, 암 mass가 요관을 막아 소변 배출을 방해함으로써 신장이 부어올라 수신증이 나타나기도 한다. 반대로 요관 결석은 극심한 통증을 유발한다.
+통증은 없는데 혈뇨가 나오고, US나 CT에서 수신증이 관찰되면 UTUC를 의심해야 한다.
+1) Renal pelvis & ureter tumor
+(1) Epidemiology (2023년 통계)
+- 전체 암의 약 0.6% 정도로 흔하지는 않다. (신장암, 방광암, 전립선암 환자에 비해 수가 적다.)
+① Ureter tumor
+: 843건 (전체암의 0.3%)
+: 남자 486건, 여자 348건
+: 70대 > 60대 > 80대
+② Renal pelvis tumor
+: 782건 (전체암의 0.3%)
+: 남자 521건, 여자 261건
+: 70대 > 60대 > 80대
+- M>F, 고령일수록 발생 빈도가 높아진다.
+(2) Dx
+① IVP (Intravenous Pyelography) : 정맥 조영제 투여 후 배설되는 과정을 관찰
+② RGP (Retrograde Pyelography) : 카테터를 이용해 하부에서 위로 조영제를 주입
+- 즉 IVP는 정맥->신장 배설-> 요로 조영 / RGP는 방광 쪽에서 요관으로 조영제 주입.
+③ AGP
+④ CT or MRI; 진단은 CT를 가장 많이 사용
+⑤ cystoscopy
+⑥ ureteroscopy w/ Bx : 요관을 직접 들여다보는 확진 단계
+⑦ urine cytology (소변 세포진 검사) : 소변에 섞여 나오는 암세포를 확인 정상의 경우 urothelial cell만 관찰된다.
+※ IVP : Filling defect를 확인
+- Renal pelvis (왼쪽 사진)나 Ureter (오른쪽 사진) 내부에 암이 있으면 해당 자리에 조영제가 채워지지 않는 Filling defect가 관찰된다. (암 뿐만 아니라 stone이어도 관찰됨.)
+- 요관 암의 경우 암의 가장자리로만 조영제가 간신히 지나가는 양상이 보일 수 있다.
+※ CT : Enhancing mass 확인 & Delayed phase에서 Filling defect 확인
+- renal pelvis에 mass가 확인된다. + 수신증도 관찰됨.
+- Delayed phase에 소변이 내려오는 단계에서 renal pelvis의 Filling defect를 통해 UC를 강력히 의심할 수 있다.
+- Ureter안을 채우고 있는 enhanced mass가 관찰된다.
+※ Ureter cancer RGP
+- cystoscopy를 통해 catheter를 요관 입구로 삽입한 뒤 조영제를 직접 쏘아 올린다.
+- IVP는 조영제가 내려올 때까지 기다려야 하는데, RGP는 원하는 시간대에 원하는 양의 조영제를 주입할 수 있어 훨씬 더 정확하고 선명한 Filling defect 확인이 가능하다.
+- 오른쪽 사진 화살표 : 조영증강시 filling defect가 관찰된다.
+※ Ureteroscopy 제일 확실한 것
+- 내시경으로 관찰시 암 조직이 마치 브로콜리 모양으로 몽글몽글하게 자라나 있고, 이 모양만 보고도 99% 암으로 확신할 수 있다.
+- 암이 확실해 보인다면 가급적 조직 검사를 시행하지 않는데, 조직을 떼어내는 순간 암세포가 주변으로 퍼지는 Seeding 현상이 발생할 수 있기 때문이다.
+(3) Staging 방광과 비슷. 다 외울 필요 없고 전이가 있냐 없냐가 중요.
+- Stage 1 : mucosa층에만 국한
+- Stage 2 : muscularis층까지 침범
+- Stage 3 : fat 조직까지 침범
+- Stage 4 : LN invasion이 있거나 원격 전이가 있는 경우; Poor Px
+- 림프절 전이나 원격 전이가 있는 말기 상태에서는 수술을 하지 않고 Chemotherapy를 시행하는 것이 원칙
+(4) Tx
+① Single small mass (2cm 이하), low grade tumor, papillary appearance
+: Kidney sparing surgery (Endoscopic resection or Ureteroureterostomy) 고려 가능
+- Endoscopic resection (가운데 그림) : 내시경으로 들어가서 레이저로 혹만 지져주는 방식
+- Ureteroureterostomy (오른쪽 그림) : 암이 있는 요관 부위만 자르고 위아래를 이어주는 방식
+② 원격전이나 LN invasion이 없는 경우 (아주 초기가 아니라면 통으로 절제함)
+: Nephroureterectomy c bladder cuff excision 25초) c는 with를 의미한다고 하네요
+- 암세포가 요로 상피 라인을 타고 흐르는 성질이 있어, 부분만 자르면 재발 위험이 매우 높으므로 신장 + 요관 전체 + 방광 일부를 통째로 제거해야 한다.
+- Bladder cuff excision (오른쪽 그림) : 요관이 방광으로 들어가는 입구 (Cuff) 부위까지 포함하여 방광의 일부를 함께 절제하는 것
+3. Bladder tumor
+1) Bladder tumor : Urothelial tumor의 대부분
+(1) Risk factor
+① cigarette smoking 25Pま 26Pま
+- 가장 강력한 risk factor
+- 폐암과 거의 비슷한 수준의 위험도
+② occupational exposure : chemical dye, rubber, petroleum, leather, printing worker
+- 과거에 염색 많이 하는 미용실 직원, 광부, 집안 인테리어 하는 사람들이 많이 걸렸다.
+- 현재는 제재와 환경이 개선되어 과거보다는 빈도가 낮아졌다.
+③ cyclophosphamide
+④ artificial sweetener
+⑤ physical trauma : infection (주혈흡충)
+⑥ genetic factor
+(2) Sx
+① Hematuria 25Pま : 85~90%, painless gross, microscopic, intermittent
+- 무통성 혈뇨 : 방광암의 가장 전형적이고 중요한 증상
+- 담배를 피우는 사람이 통증이 없는데 소변에서 피가 나왔으면 거의 100% 방광암으로 의심해야 한다.
+② Bladder irritation Sx : 간혹 가다가 있긴한데 있으면 많이 진행이 된 것.
+: frequency, urgency, dysuria, especially in diffuse CIS
+: 일반적인 치료에 잘 낫지 않는 방광염의 경우 요세포검사와 방광경검사를 시행하여 방광암을 감별
+③ Metastatic Sx
+- Bone pain : 방광암은 뼈로 전이가 잘 되고, 전이 시 뼈 통증을 유발할 수 있다.
+- Flank pain : 방광암이 ureter입구를 막으면, 수신증이 발생하여 옆구리 통증이 나타날 수 있다.
+(3) Laboratory findings 검사실 검사
+① routine testing : 혈뇨, 농뇨, azotemia, 빈혈
+② urinary cytology : 요검체에서 악성상피세포를 현미경으로 관찰
+- 암세포가 소변으로 떨어져서 나옴
+- 분화도가 나쁜 종양이나 상피내암에서 민감도가 높다.
+- 분화도가 좋은 종양은 위음성률 20%이상, 위양성률 1~12%이며 전반적 민감도 : 48(31~100)%, 특이도 : 94(62~100)%
+민감도는 떨어지지만 특이도가 높아 암세포가 나오는 것만으로 방광암을 확진할 수 있다.
+- 요세포검사에서 양성일 경우는 신배부터 전립선요도까지 요로상피종양이 있을 가능성을 염두에 두라.
+③ tumor markers
+- 방광암의 조기진단, 수술 후 추적검사 및 예후관찰에 이용
+- NMP22, NMP22 BladderChek, BTA test, BTA TRAK, ImmunoCyt, CxBladder, UroVysion test 등의 소변을 이용한 표지자가 이용된다.
+- 요세포검사보다 민감도는 높으나 특이도는 낮다. -> screen용으로 사용하고 큰 신뢰는 X
+- 보조적으로 사용하며 유용하지 않다.
+※ Bladder Cancer – US
+- hyperechoic solid mass lesion
+- 볼록 튀어나온 mass가 있으면 방광암 의심 가능
+※ Bladder Cancer – CT
+- 볼록 튀어나온 혹이 관찰된다.
+(4) Cystoscopy 25Pま 26Pま 25ま
+① 내시경으로 방광과 요도를 직접 관찰하는 것으로 방광암의 진단에 가장 중요
+- 혹이 작은 경우는 US나 CT로 발견이 힘들다.
+- Hollow viscus의 특성 : 방광은 위나 대장처럼 속이 비어 있는 장기이므로, 아주 커지기 전까지는 CT 같은 영상 검사로 찾아내기 어렵다. 위암, 대장암 진단을 위해 내시경을 하는 것과 같은 원리이다.
+② 전부요도 및 전립선요도관찰하고 요관구에서 배출되는 요색깔을 관찰
+- 혈뇨가 있는 환자에서 방광암을 R/O하기 위해 반드시 시행해야 한다.
+③ 종양이 발견되면 종양의 모양, 크기, 위치, 범위 및 다발 여부 등을 관찰한다.
+- 브로콜리 모양의 혹이 관찰되면 약 95% 이상 암으로 의심할 수 있다.
+④ 유두상종양은 비근침습암인 경우가 많고 편평형, 고형, 목 없는 모양인 경우는 근육침습암의 가능성이 높다.
+⑤ 적색의 양탄자 양상의 점막병변은 상피내암종에서 볼 수 있다.
+⑥ 요로상피세포의 초기변화를 방광경검사로 알 수 없거나 CIS인 경우는 PDD나 NBI등을 이용한 검사가 시도되고 있다.
+- Papillary mass : 볼록하게 튀어나온 모양으로, 경계가 명확하다. 수술적 제거가 용이하고 예후가 상대적으로 좋다.
+- Flat / Sessile mass : 우둘투둘하게 바닥에 깔린 모양으로 경계가 불분명하다. 더 깊게 invasion해 있으며 발견 및 제거가 어려워 재발이 잘 되고 예후가 나쁘다.
+(5) Tx 26Pま
+- TUR-BT (Transurethral resection of bladder tumor) 경요도 방광종양 절제술 진단 겸 치료 25ま
+: initial Tx for visible lesion and performed to
+① remove all visible tumor (치료적 목적)
+② provide specimens for pathologic examination to determine stage and grade (진단적 목적)
+- 요도를 통해 내시경을 삽입하여 방광 내부의 종양을 절제하는 수술
+- 내시경 끝에 달린 갈고리 모양의 전기 칼이나 레이저를 이용하여 종양 부위를 직접 긁어내거나 잘라낸다.
+- 방광은 소변 저장 및 배설이라는 중요한 역할을 수행하는데, 암 때문에 방광을 통째로 들어낼 경우, 소변 주머니를 차는 Urostomy나 Neobladder 수술이 필요하다. 이러한 수술들은 합병증이 매우 많고 환자의 삶의 질을 크게 떨어뜨린다.
+따라서 혹이 크지 않다면 최대한 방광 기능을 살리는 TURBT를 시행
+(6) Staging
+- Bladder has three main histologic layer
+① Urothelium
+② Lamina propria
+③ Detrusor or muscularis propria
+- Ta : confined to urothelium
+CIS : flat, high grade lesion confined to the same layer
+T1 : invading lamina propria (mucosa 전층을 침범했을때)
+- Unlike the urothelium, lamina propria is rich vessel & lymphatics
+-> providing opportunity for metastasis
+urothelium
+Lamina Propria
+m. layer
+Perivesical fat
+- CIS : urothelium내에 암세포가 넓게 퍼져 있는 상태로, 타 장기의 CIS와 달리 방광암에서의 CIS는 예후가 매우 좋지 않다. 전 층으로 퍼질 위험이 높기 때문
+- Ta : 암세포가 Urothelium에 국한 (mucosa 겉부분)
+- T1 : 암세포가 Lamina propria까지(mucosa) 침범
+- T2 : m. layer까지 침범 환자의 운명이 바뀌는 분기점
+- T3 : 방광 근육을 뚫고 Perivesical fat까지 침범한 상태. TURBT로 너무 깊게 절제하면 방광에 perforation이 생길 수 있으므로 T3부터는 주로 CT, MRI로 병기를 판단한다.
+- Non-Muscle Invasive (Ta, T1) : 대부분 TURBT 만으로 치료를 마무리
+- Muscle Invasive (T2 이상) 26Pま : 재발을 굉장히 잘하고 전이 속도가 빨라 TUR-BT로 끝낼 수 없고 radical cystectomy를 통해 방광을 완전히 제거한다.
+26검) 작년 학습부 기준 잘못된 설명이 있어 수정했습니다.
+방광벽에서 mucosa는 urothelium+lamina propria를 말합니다. 방광에서는 submucosa 거의 없거나 불명확합니다. 교수님께서 설명하실 때 mucosa를 못뚫고 겉부분에만 있으면 Ta, mucosa를 뚫으면 T1이라고 하시는 걸로 보아 lamina propria를 mucosa로 보는 것이 더 적절합니다. (다만 Ta에서는 urothelium에만 국한되어 있기 때문에 mucosa를 못 뚫었다고 표현하시는 것 같습니다.)
+(Ta/T1/T2/T3) 구분을 (mucosa 겉부분/mucosa 뚫고/muscle 침범/ 주변 fat까지)로 기억하시면 편하실 것 같습니다.
+25초) ureter와 비슷하다고만 하시고 넘어가셨습니다
+2) Non muscle invasive bladder cancer
+방광암은 Detrusor m.(배뇨근)을 침범했느냐에 따라 NMIBC, MIBC(>=T2)로 분류하고, 치료 패러다임이 완전히 달라진다.
+(1) Definition
+- 과거엔 supf. bladder cancer라고 불렀으나 현재는 NMIBC가 표준용어이다.
+- Ta, T1, CIS 단계를 포함하며, 전체 방광암 환자의 약 70%를 차지한다.
+- 대부분의 암은 cis일 경우 예후가 되게 좋지만 방광암의 cis인 경우에는 예후 안좋음.
+->진단과 치료가 힘들고 잘 퍼지기 때문.
+(2) Tumor biology
+- 높은 재발률 : 수술은 간단하지만 원발부위인 방광이 계속 존재하기에 재발이 높다.
+ㆍ Ta Low grade (가장 초기) : 수술 후에도 재발률이 50~70%에 달한다.
+ㆍ T1 : 재발률이 80% 이상으로 급격히 상승
+- 재발이 잘되는 이유
+ㆍ 방광 전체가 아닌 mass만 잘라내는 수술적 한계
+ㆍ 방광 내에 항상 소변이 차 있어 암세포가 소변을 타고 다른 부위로 퍼지기 쉬운 Seeding구조
+- 진행 위험
+ㆍ 단순 재발을 넘어 더 깊은 층으로 파고들거나 (T1 이상), High grade로 악화될 확률이 존재한다. (Ta : 약 5%, T1 : 약 50%)
+(3) Px
+- 종양의 크기가 크거나 개수가 많을수록 예후가 불량하다.
+- papillary 형태가 sessile보다 예후가 훨씬 좋다.
+- 림프관, 혈관 침범 여부
+- 방광암 환자에게 수신증이 동반되었다는 것은 암이 이미 근육층을 먹고 요관 입구를 막았다는 것을 시사하고, 매우 좋지 않은 예후 인자이다. 26Pま
+(4) Intravesical Tx
+- 방광암 수술 후 남아있을 수 있는 암세포를 제거하고 재발 및 진행을 억제하기 위해 방광 안에 직접 약제(BCG)를 넣는 치료. 밑의 indication에 해당할 경우 시행한다.
+- BCG라는 생결핵균을 방광에 주입한다.
+- 결핵균이 방광 내 암세포와 결합하여 면역 반응을 유도하는 면역 요법의 일종으로, 결핵에 걸린 사람이 방광암에 덜 걸린다는 과거의 임상적 관찰에서 시작되었다.
+- Indication 25ま (26수업중에서도 가볍게 지나가셨지만 숙지해야할 것 같습니다.)
+ㆍ Multifocal tumor
+ㆍ Large tumor (>=3cm)
+ㆍ Recurrent tumor
+ㆍ High grade tumor
+ㆍ T1 tumor 25ま
+ㆍ CIS
+ㆍ Involvement of prostatic urethra & ducts
+ㆍ Positive cytology after TUR-BT : TURBT 수술 후에도 소변 세포진 검사에서 암세포가 계속 나오는 경우
+(5) Bacillus Calmette Guerin injection (BCG)
+- 보통 일주일에 한 번씩, 총 6주 동안 방광에 주입하는 것이 표준이고, Nelaton catheter를 통해 방광 내로 약제를 넣는다.
+- S/E : fever, 면역 반응으로 인한 통증, 실제 결핵 감염 등
+- Contraindication : 상처난 혈관을 통해 결핵균이 혈액 내로 바로 침투하여 전신적인 부작용을 일으킬 수 있어 다음과 같은 경우 금기
+① Gross Hematuria 육안적 혈뇨
+② Traumatic Catheterization : 관을 삽입하다가 요도가 찢어지는 등 상처가 나면 주입 중단
+(6) Effect of BCG
+- TURBT만 했을 때보다 재발과 진행확률을 약 40%가량 낮추는 강력한 효과
+- 방광암 환자들의 예후 개선을 위해 임상에서 매우 빈번하게 사용되는 중요한 치료
+3) Muscle invasive bladder cancer
+암세포가 근육층(T2 이상)을 침범한 경우, TURBT만으로는 치료 불가능하고 방광을 절제해야 하는데, motility도 높고 QOL도 떨어진다.
+(1) Neoadjuvant chemotherapy 선행 항암화학요법
+: 수술 전 암세포의 크기를 줄이고 미세 전이를 조절하여 생존율을 높인다.
+- GC Chemo Tx (Gemcitabine + Cisplatin)
+- MVAC (Methotrexate, Vinblastine, Adriamycin, Cisplatin)
+(2) Radical cystectomy + pelvic LN dissection
+- 방광 제거 시엔 신장에서 만들어진 소변을 저장-배출할 통로가 필요하기에
+neobladder, ileal conduit를 만든다.
+1. Neobladder (장으로 방광을 만들어 주는 것)
+2. Ileal conduit (요관을 장에 연결해 장루처럼 밖으로 빼주는 것, 소변 주머니 차야함)
+※ Neobladder 인공 방광
+- 장을 이용해 방광 모양을 만들어 원래의 Urethra에 연결한다.
+- 장점 : 외관상 소변 주머니를 차지 않아도 되므로 정상적인 모습에 가깝다.
+- 단점 : 실제 방광이 아니므로 스스로 소변 보기가 힘들 수 있고, UTI가 빈번히 발생할 수 있다.
+※ Ileal conduit 회장 도관
+- 회장의 일부를 잘라 요관과 연결하고, 이를 피부 밖으로 빼내어 통로를 만든다.
+- 평생 배에 소변 주머니를 차고 살아야 한다.
+- 장점 : 인공 방광 단점의 반대. 소변 보는 것에 불편함이 없다.
+- 단점 : QOL이 크게 저하된다. (냄새, 화장실 이용 불편, 주머니 관리 등)
+4) Tx of metastatic bladder cancer
+원격 전이가 있는 경우에는 수술(Radical Cystectomy)보다는 전신 요법(항암)에 집중한다.
+(1) -> 효과없으면 (2) -> 효과 없으면 (3)의 순서로 시행
+(1) Systemic Chemotherapy
+- GC, MVAC
+(2) Immunotherapy
+- ICI; Pembrolizumab
+(3) Antibody drug conjugate (ADC)
+- 암세포를 표적하는 항체에 강력한 항암제를 매달아 전달하는 최신 약물 요법
+- Enfortumab
+4. Prostate cancer 25Pま 26Pま
+1) Epidemiology
+- 작년(2022년 통계)까지만 해도 남성암 2위
+- 올해(2023년 통계) 남성암 1위 26p) 비뇨기과의 먹거리가 많아졌다.
+- 전체 암으로 생각해도 5위 정도..?
+- 99년엔 9위였는데 이제는 우리 병원에서 제일 많은 암수술이 전립선암이 되었다.
+2) 원인 : 유전, 내인 환경인자가 관여
+(1) 유전인자
+- 유전병은 아니지만 가족력이 있다. 직계 가족 중 환자가 있으면 위험도가 높다.
+-> 아버지가 전립선암 환자라면 본인은 40대부터 조기 PSA 검사를 시작하는 것이 권장
+- 55세 이전의 이른 나이에 진단되는 경우, 약 절반 정도는 유전적 성향과 관련이 있다.
+(2) 내인인자
+- 고령일수록 발생 빈도가 증가한다.
+- 인종도 영향이 있다.
+(3) 환경인자
+- 서구화된 식습관, 특히 고지방 섭취가 전립선암 발생의 가장 큰 외부요인 중 하나이다.
+3) 임상양상
+(1) 증상
+- 대부분의 초기 전립선암은 증상이 없기 때문에 환자들이 “증상이 없는데 무슨 암이냐” 물어볼 때 증상이 없는 것이 초기이고 증상이 나타나면 이미 늦은 것이라고 설명해야 한다.
+- 전이 환자의 약 90%에서 Bone metastasis가 관찰될 정도로 뼈로 전이가 가장 잘된다. 25Pま26Pま ( cf. 조기에 진단 못 할 경우 신경외과, 정형외과로 척추 마비, 골반 뼈 골절 등의 증상으로 많이 감 – 전이가 이미 많이 된 것 )
+4) 전립선암의 진단
+전립선암을 의심할 수 있는 소견은 직장수지검사의 이상소견, 혈청PSA 증가 및 TRUS에서 저음영 병변 등이며, 전립선암의 확진은 전립선 침생검으로 이루어진다.
+즉, screening test는 주로 PSA 26Pま, 확진은 biopsy
+(1) 직장수지검사(DRE) 26pf :잘하지는 않는다
+- 항문으로 손가락을 넣어 전립선을 직접 만져보는 직장수지검사
+- 정상 소견 : 엄지손가락 아래의 두툼한 근육 부위인 Thenar eminence를 만지는 것과 비슷한 느낌이 나야 한다.
+- 악성 소견 (암 의심) : 돌처럼 아주 딱딱한 느낌이 나고, nodule이 촉지된다.
+그러나 결절이 촉진된다고 무조건 암은 아니고 감별해야할 질환들이 존재.
+(2) PSA (Prostate Specific Antigen) 25Pま 25ま 26Pま 4ng/ml 이하가 정상 수치.
+- 1990년대에 도입되어 현재까지 전립선암 Screening에 있어 가장 중요한 검사
+- 전립선 조직이 파괴될 때 혈액 속으로 방출되는 단백질 -> 혈액검사
+- organ-specific, not cancer-specific
+- 민감도는 높으나 특이도는 낮아 확진용보다는 Screening 검사로 주로 활용된다.
+- 암뿐만 아니라 전립선의 정상 구조가 파괴되는 다양한 상황에서 상승할 수 있다.
+ㆍ 전립선암, BPH, Prostatitis, aging, ischemia, urinary retention, ejaculation
+ㆍ 젊은 남성의 PSA 수치가 높게 나왔을 경우 최근에 사정을 했는지 확인해야 한다.
+① Tumor marker 25p) PSA 정상 수치만 알면 된다.
+- PSA의 정상수치 25Pま : 4ng/ml 일반적으로 3~4이하를 정상으로 간주
+- PSA Velocity : 1년 동안 PSA 수치가 얼마나 올랐는지를 측정한다. 기준은 0.75ng/ml/y
+올해4, 내년4 -> 암 가능성 낮음 / 올해4, 내년6 -> 암 가능성 높음
+- PSA Density : 전립선 부피 대비 PSA 수치; 기준은 0.15
+전립선 volume이 클수록 PSA가 올라가는 경향이 있는데 같은 PSA 수치라도 전립선 크기가 작은 사람의 수치가 더 위험하다.
+- Free PSA : 전체 PSA 중 결합하지 않은 free PSA의 비율. 기준은 25%
+25% 이하이면 Pca 암일 가능성이 높다.
+(3) Image
+① TRUS
+- 전립선이 전형적인 밤 모양으로 관찰되는데, cancer가 hypoechoic lesion으로 보인다.
+- 초음파 상에서 이정도로 보이려면 암이 상당히 진행된 상태여야 한다.
+- 초기 전립선암은 초음파로 발견하기가 매우 힘들다.
+② MRI
+- 암 부위에서 low signal이 관찰된다.
+- TRUS에 비해 암을 찾아내는 detection 능력이 훨씬 뛰어나지만, 초기 단계에는 보이지 않는 경우가 많다. 그래서 PSA가 중요
+PI-RADs 26추가 26Pま
+- MRI를 찍게되면 영상의학과가 PI-RADs에 의거해 병변에 따라서 1점부터 5점까지 점수를 매김.
+- 1,2단계는 암이 아닐 거 같은 것, 3단계는 애매한 병변, 4단계는 암일 가능성 높음, 5단계는 거의 암
+(renal cyst에서 다룬 bosniak 분류와 유사함)
+3단계 이상부터 조직검사를 시행, 그 이전은 지켜본다
+③ Bone Scan
+- 전립선암이 가장 흔하게 전이되는 부위인 bone metastasis를 확인하기 위한 검사
+- 전신 뼈 스캔 상에서 암세포가 뼈를 파괴하거나 침범한 부위가 까맣게 나타난다.
+④ 임상적 병기분류 26) 중요하지 않다며 넘어가셨습니다
+(4) 전립선생검 (Prostate biopsy) 확진은 무조건 생검! 25ま
+- PSA 수치가 4이상이면 반드시 Prostate Bx를 통해 암 여부를 확진해야 한다.
+- 12부위에서 random biopsy를 진행함.
+※ 전립선 조직검사의 적응증 25ま
+① PSA > 3~4 ng/ml 25Pま 26Pま (요즘은 3이 기준이기도 하다..)
+② DRE에서 nodule이나 혹이 만져지는 경우
+③ 전립선 조직검사의 재검 (Repeat Bx) 적응증일 때
+- PSA가 지속적으로 상승
+- 이전 조직검사에서 Pre-cancerous lesion이 있었을 때
+: ASAP(Atypical Small Acinar Proliferation), 2곳 이상에서 PIN(Prostatic Intraepithelial Neoplasia)
+- 전립선암 환자를 적극적 관찰 (Active surveillance) 중일 때
+④ 전립선 MRI, US 등에서 암 의심 소견이 보였을 때
+- Transrectal US 유도 하에 시행
+- 항문을 통해 초음파 기구를 삽입하여 전립선을 직접보면서 조직을 채취
+- 12-core random biopsy : 전립선의 특정 부위가 아닌, 전체적인 12군데 부위에서 Random으로 조직을 채취하는 것이 표준
+(5) 전립선암의 병리 25ま 26Pま
+① 95%가 adenocarcinoma이고 그 외에 urothelial carcinoma, NET, sarcoma
+② 전립선암의 70~80%가 Peripheral zone에서 발생, 10~20%가 Transitional zone에서 발생
+③ Grade : Gleason grade를 따른다. 25Pま
+- 높을수록 poor Px
+- 조직검사 결과에 따라 암세포의 분화도를 5단계로 나눈다.
+- 1~2점 : 정상에 가까운 세포 모양으로, 암으로 간주하지 않는다.
+- 3~5점 : 실제 암(Malignancy)에 해당
+- Gleason Score 계산법 : 조직 검사상 가장 많이 보이는 패턴과 두 번째로 많이 보이는 패턴의 점수를 합산
+3점 : 암 중에서는 예후가 가장 좋다. group 1(<=6)의 경우 전이도 거의 안한다.
+3+4=4+3=7점 : 중등도의 악성도
+8~10점 (4+4, 4+5, 5+5) : 매우 악성도가 높고 전이 및 진행 속도가 빠름
+(6) Prostate cancer 진단 과정
+① PSA(>=4) or DRE(딱딱한 nodule) or TRUS or MRI 중 하나라도 이상소견 관찰
+② Prostate Bx 시행 : 반드시 조직검사를 통해 확진
+③ Prostate MRI와 Bone scan으로 clinical staging 시행
+④ 나이, gleason grade, TNM staging을 고려하여 치료계획 설정
+5) 전립선암의 치료
+(1) 원격 전이가 없는 전립선암의 치료 26Pま 25ま
+- 갑상샘암과 더불어 전립선암은 진행을 잘 안하기 때문에 risk에 따른 그룹을 나누어 다른 치료
+- 환자의 나이, 건강상태, 전립선암의 병기, PSA 수치, 글리슨 점수, TNM Staging 등을 고려하여 선택
+25ま (표를 숙지해야 문제가 풀립니다.)
+위험도
+주요 기준
+치료 옵션
+Very Low Risk
+- T1 : 진단은 되었으나 MRI상 안보임
+PSA<10
+Gleason Grade 1 (6점 이하)
+12개 코어 중 3개 미만 양성
+50% 이하 침범/core
+경과 관찰
+26검) 진행을 안하는 경우가 많다.
+Low Risk
+T2 : MRI에서 종양이 관찰됨
+PSA<10
+Gleason Grade 1
+근치적 전립선 적출술,
+방사선 치료, (둘의 치료 효과는 똑같다.)
+기대여명 10년 이하면 경과관찰
+Intermediate
+PSA 10~20
+Gleason Grade 2~3 (7점)
+근치적 전립선 적출술,
+방사선 치료 + 호르몬 치료,
+기대여명 5~10년 이하면 경과관찰
+High/Very High
+PSA>20
+Gleason Grade 4~5 (8,9,10점)
+T3 이상 또는 전이 상태
+방사선 치료 + 호르몬 치료,
+근치적 전립선 적출술 (기대여명 5년 이상일 경우)
+- 전립선암은 방사선치료와 전립선 적출술의 치료 효과가 비슷하다.
+25p) high와 low를 외우면 편할 것. 둘 다 아니면 intermediate
+- 기대여명의 기준은 보통 80살이다. 예를 들어 환자 나이가 85세인 경우 다른 지병으로 사망할 가능성이 높기 때문에 굳이 위험을 감수해 치료하지 않는다. 80세보다 적으면 적극적 치료 시행.
+※ Active surveillance (전립선암, 갑상선암에만 존재하는 개념)
+- T1c 이하, Gleason Grade 1(3+3=6점), PSA<10, 12개 core 중 3개 미만 양성, 50%이하 침범
+- 전립선암은 대부분이 느리게 진행
+- 특히 Gleason grade가 1인 경우 metastasis까지 가는 경우가 매우 드묾
+- PSA, MRI, Prostate Bx를 1년마다 repeat하면서 PCA의 진행을 관찰
+-> 능동적 감시 대상이 되는 환자들의 수술이후 gleason grade 상승 (40%), locally advanced가 있는 경우 (4~12%)
+-> 질병이 진행되는 경우가 1년째 14%, 3년째 42.9%로 보고되기도 함
+- 추적 관찰 중 암이 진행되는 소견이 보이면 수술‘
+- 한국 남성 평균 수명(약 80세)을 고려할 때, 80세 이상이거나 기대여명이 5~10년 이하인 환자는 적극적 치료 없이 경과 관찰만 하는 경우가 많다.
+※ Radical Prostatectomy
+- Localized prostate cancer 및 locally advanced prostate cancer
+- 전립선은 골반 가장 깊숙한 곳에 위치하여 공간이 매우 좁다. -> 로봇 수술이 효과적
+- 수술 순서
+① Bladder와 Prostate 사이를 자른다.
+② Seminal vesicle과 Vas deferens를 포함하여 전립선을 잘라낸다.
+③ Rectum과 전립선 사이를 박리하여 Urethra쪽을 절단하고 전립선을 적출한다.
+④ 전립선이 제거되어 끊어진 소변 길을 다시 Suture하여 연결한다.
+⑤ 소변줄을 유치하고 수술 종료
+- 발생할 수 있는 부작용 2가지
+1. levator ani m.을 자르며 괄약근이 손상되어 요실금이 발생한다.
+2. 노란색으로 표시된 neurovascular bundle 중 S2,3,4의 발기에 관여하는 신경이 손상되며 발기 장애가 발생한다.
+※ 수술 동영상 (Radical Prostatectomy) 26검) 드라이브에 업로드했습니다. (안봐도 될 것 같습니다)
+① 전립선 박리 및 방광과의 분리
+: 전립선의 왼쪽과 오른쪽 면을 차례로 박리하여 주변 조직으로부터 자유롭게 한다.
+: 방광과 전립선이 만나는 경계 부위를 자른다.
+: 수술 전 유치한 소변줄(녹색)을 가이드 삼아 방광 목을 절제한다.
+② 후면 구조물 처리
+: Vas deferens를 먼저 찾고, 정액의 대부분을 생성하는 Seminal vesicle 좌우측을 확인하여 절제
+: 전립선과 직장 사이의 좁은 공간으로 들어가 박리
+③ 요도 절단 및 전립선 적출
+: 요도 위를 지나가는 큰 혈관들을 묶거나 지혈하여 시야 확보
+: 전립선과 요도 사이의 연결 부위를 자른다. 이때 소변줄이 다시 보이고, 전립선이 완전히 적출된다.
+④ 방광-요도 문합술
+: 전립선이 빠져나가 끊어진 방광과 요도를 실로 꿰매어 연결
+: 소변줄을 새로 거치하여 소변이 잘 배출되도록 하고 수술 종료
+(2) 원격 전이가 있는 전립선암의 치료 26Pま
+- 유방암처럼, 전립선암도 호르몬 의존성 암이기 때문에 호르몬 치료를 한다.
+- 2000년대~2010년대 : ADT (androgen deprivation therapy) : anti androgen 사용
+- 현재 : Abiraterone, Apalutamide, Enzalutamide 중 하나 + ADT
+※ 전립선암과 남성 호르몬과의 관계
+- 전립선암의 암세포는 남성호르몬에 의존해서 증식
+- 따라서 남성호르몬의 생성을 차단하거나 기능을 억제시킴으로써 전립선암의 진행을 막거나 진행속도를 늦출 수가 있음
+※ ADT, Androgen Deprivation Therapy
+① Surgical castration : both orchiectomy
+- 남성호르몬의 95%가 고환에서, 5%가 부신에서 나오기 때문에 거세시키면 전립선암의 진행을 늦출 수 있다.
+- 약물이 나오기 전 많이 했던 치료
+- 조선시대때 내시들이 전립선암에 걸리지 않았던 이유
+② LHRH agonist or LHRH antagonist (주사제)
+③ Anti androgen (먹는 약)
+※ 남성 호르몬 분비 기전
+- 시상하부에서 GnRH 분비
+-> ant. pituitary gl.가 testes, 부신에서 testosterone 분비하도록 한다.
+- GnRH를 억제하거나, 계속 분비시켜 desensitization시키면 testosterone이 생성되지 않는다.
+- LHRH agonist (Leuprorelin, Goserelin, Triptorelin) :
+-> LHRH는 본래 pulsatile하게 분비되는데, agonist를 고용량으로 지속적으로 주면 Pituitary GnRH Receptor를 desensitization 시켜 LH 분비 억제
+-> testosterone 급격히 감소
+- LHRH antagonist (Degarelix) : 뇌하수체 수용체를 직접 차단하여 testosterone을 즉각 감소시킴
+※ Anti-Androgen (1st generation)
+- 테스토스테론이 전립선에 있는 남성 호르몬 수용체에 결합하는 것을 막음
+- Bicalutamide
+※ 전립선암의 호르몬 치료 (ADT, Androgen Deprivation Therapy)
+- LHRH agonist + Bicalutamide (Anti-Androgen) 병용 투여
+: LHRH agonist를 투여시 초기 1~2주 동안 남성호르몬이 증가해서 발생하는 부작용을 줄이기 위해 Bicalutamide를 초기 4주동안만 같이 투여
+※ 전립선암의 호르몬 치료제
+① 남성호르몬 생성차단
+: 고환제거
+: LHRH (=GnRH, Gonadotropin releasing hormone or Luteinizing hormone releasing hormone) agonist
+: LHRH antagonist
+② Anti androgen
+: 1st generation (Bicalutamide)
+: 2nd generation (Enzalutamide, Apalutamide, Darolutamide) ->1세대보다 강력 (많이 사용)
+③ CYP17A1 inhibitor : Abiraterone
+※ Anti-Androgen (2nd generation)
+① Enzalutamide, Apalutamide
+: 전립선내에 남성호르몬수용체 차단 뿐만 아니라 테스토스테론이 호르몬 수용체의 핵 내 이동과 DNA 결합까지 차단해(이중/삼중작용) 더 강력한 anti androgen 기능을 함
+② Abiraterone
+: CYP17A1 효소를 차단해 고환이나 부신에서 테스토스테론 합성 경로를 차단
+: 부신에서 cortisol 생성도 차단해서 prednisolone도 같이 복용해야 함
+※ 거세저항성 전립선암 (CRPC, Castration-resistant prostate cancer)
+- 전립선암 환자에게 호르몬 치료를 계속하면 남성호르몬 수용체의 변형으로 인해 호르몬 치료에 내성이 생기는 상태, 보통 호르몬 치료 시작 후 2년 정도 지나면 내성 발생
+- 안드로겐 수용체의 변형 등으로 인해 낮은 호르몬 수치에서도 암세포가 증식함
+- 호르몬 치료에 반응은 하지 않지만 테스토스테론 수치가 높아지면 전립선암의 악화속도가 높아지므로 CRPC가 오더라도 호르몬 치료는 지속해야함
+- 원격전이가 없이 CRPC(M0 CRPC)인 경우는 항암치료 (Docetaxel)
+- 원격전이가 있이 CRPC(M1 CRPC)인 경우는 2nd generation anti-androgen을 투여
+5. Testicular tumor
+1) Epidemiology
+2023년 국가암통계에서 전체 315건으로 전체 남성암 발생의 0.2%
+30대>20대>40대 젊은 남성(20~30대)에게 주로 발생
+원인
+: 백인, 잠복고환 병력, 고환암 가족력, 고환상피내암 Hx
+: Trauma Hx, testicular atrophy
+2) 고환암의 분류
+- GCT중 seminoma가 m/c이고 spermatocytic tumor가 2nd m/c이다. non seminomatous GCT는 종류가 매우 다양
+- Non-GCT는 드물다.
+3) Sx
+무통성, 서서히 커지면서 단단한 종괴가 고환에서 촉지 25p) 커진 뒤 오면 치료가 힘들다
+고환암이 진행될 경우 고환내 출혈이나 testicular infarct으로 인한 통증
+림프절 전이로 인해 복부내 림프절이 촉지되기도 함
+4) Dx
+(1) 초음파
+- 고환내에 hypoechoic lesion
+(2) Testicular tumor marker 25Pま26Pま
+① AFP : non seminomatous GCT의 70~80%에서 상승
+② LDH : seminoma (70%), non seminomatous GCT (60%)
+③ beta hCG : Choriocarcinoma (100%), Embryonal carcinoma (60%),
+Yolk sac tumor (25%), Teratoma (25%)
+26p) 암종별 차이는 중요하지 않고 이 세 개 종양 표지자가 상승되어있고 초음파에 mass 보이면 고환암
+의심!
+5) Tx : Radical orchiectomy - 진단 겸 치료
+- 접근법 : Scrotum이 아닌 inguinal 쪽을 절개한다.
+Spermatic cord까지 한꺼번에 제거하기 위함
+- Radical orchiectomy 후 고환암이 확진되면 Abdomen pelvic CT + Thorax CT를 찍어서 고환암의 병기 설정 후 고환암 type과 병기에 따라 후복막 림프절 절제술, CTx, RTx 등을 추가로 시행
+25p) 교수님도 환자 볼때나 찾아보시는 표. 알 필요 없다고 하셨습니다.
+6. Penile cancer
+1) 발생률
+2023년에 68건 발생, 전체 남성암의 0.02% 극히 드물다
+70대>80대>60대
+2) Risk factor
+포경수술 (-), 위생상태 25Pま, smoking, multiple sex partner, STD, HPV (16, 18)
+-> 성파트너가 음경암 or 자궁 경부암이 있으면 HPV 검사 필요
+Smegma : 음경암의 가장 큰 원인으로, glans를 자극하여 만성 염증을 유발해 음경암을 발생시킴
+잘 까서(?) 잘 씻는 것이 중요
+x밥의 어원이라고,,
+3) 병리 및 증상
+- 98% 이상이 SqCC
+- 음경 끝에 이상한 궤양이나 혹이 생김
+- LN 전이가 없고 병변이 원발병소 (penis)에만 국한되어 있다면 Partial Penectomy or Total penectomy를 시행
+- 서혜부 림프절 전이가 있다면 LN dissection 후 CTx or RTx를 시행
+4) Tx
+(1) Partial Penectomy
+- 암이 발생한 부위를 절단한다.
+- 단면에 corpus cavernosum, spongiosum, urethra 등이 관찰된다.
+- 수술 후 음경 크기 감소로 인한 환자의 심리적 상실감이 큰 수술
+7. 기출문제 - 1개년만 김민석 교수님의 출제입니다.
+13
+신장암 및 신장에 발생하는 종양에 대한 설명으로 틀린 것은?
+① T1a의 신장암의 경우 가능하다면 부분 신장절제술을 시행한다
+② Oncocytoma는 CT에서는 RCC와 구별이 어려우나 MRI를 찍으면 감별진단이 가능하다
+③ 신장물혹의 경우 bosniak classification으로 구분하며 2F의 경우 주기적인 영상추적관찰이 필요하다
+④ 신장암 3기라도 Radical nephrectomy는 하는 것이 원칙이다
+⑤ angiomyolipoma는 양성종양이지만 4cm이상일 경우 surgical Tx or intervention이 필요하다
+① (O) T1a 신장암의 치료 원칙은 partial nephrectomy입니다.
+② (X) Oncocytoma는 방사선학적으로 RCC와 감별이 안 되어, 조직 검사로 구별해야 합니다.
+③ (O) 신장 물혹은 Bosniak classification으로 구분하여 I, II, IIF, III, IV로 구분하며 IIF는 매 6개월마다 악성화 여부를 추적검사합니다.
+④ (O) 신장암은 적극적으로 수술하는 암에 해당되며, cT3의 경우 radical nephrectomy가 치료 원칙입니다.
+⑤ (O) 교수님 언급(초록 글씨)에서 출제되었습니다. Angiomyolipoma는 양성종양이지만 증상이 있거나 4 cm 이상인 경우 절제술 또는 색전술이 필요합니다.
+<신요로계 12번 김민석P 신요로 종양>
+25년 13번 문제 선지 ① T1a의 신장암의 경우 가능하다면 부분 신장절제술을 시행한다 (O)
+25년 13번 문제 선지 ④ 신장암 3기라도 Radical nephrectomy는 하는 것이 원칙이다 (O)
+7) Treatment
+Cytoreductive surgery : 신장암은 대장암과 더불어 metastasis가 있더라도 가능한 경우 수술을 하는 몇 안되는 암 중 하나이다.
+Nephrectomy : 신장암 치료의 가장 핵심적인 원칙
+① (O) (1) cT1a (4cm 이하 mass)
+- Partial nephrectomy (원칙) : 혹만 제거하여 신장 기능을 최대한 살린다.
+- Radical nephrectomy : partial nephrectomy가 불가능한 경우 시행
+- Precutaneous ablation
+- Active surveillance
+(2) cT1b (4~7cm mass)
+- Partial nephrectomy (원칙)
+- Radical nephrectomy : partial nephrectomy가 불가능한 경우 시행
+(3) cT2 (7cm 이상 mass)
+- Radical nephrectomy (원칙) (mass가 너무 크다.)
+- Partial nephrectomy : 신장이 하나이거나 신장 기능이 저하되어 투석 위험이 있는 경우 고려
+④ (O) (4) cT3
+- Radical nephrectomy
+- 부분 절제는 재발 위험이 높고 기술적으로 힘들다.
+(5) cT4
+- Resectable : Radical nephrectomy + ICI (Ipilimumab + Nivolumab)
+- 약물 치료로 크기를 줄인 후 수술 하기도 한다.
+- Unresectable : ICI (Ipilimumab + Nivolumab)
+25초) ICI; Immune Checkpoint Inhibitor, 면역관문억제제
+25년 13번 문제 선지 ② Oncocytoma는 CT에서는 RCC와 구별이 어려우나 MRI를 찍으면 감별진단이 가능하다 (X)
+8) Benign renal tumor
+(1) Oncocytoma
+- 3~5% of renal tumor
+- 육안적 소견 : tan or light brown, central satellate scar, no necrosis
+- Tx : 방사선학적으로 RCC와 감별이 안되고 RCC와 공존 가능하므로 양성이지만 수술적 치료가 필요하다.
+① radical nephrectomy (계속 자라남)
+② renal-sparing surgery (partial nephrectomy)
+② (X) - CT상으로는 RCC와 감별이 힘들고, 조직 검사로 구별해야 한다.
+- 계속 커지지만 주변 장기로의 invasion이 없어 종양학적 분류로 암은 아니다.
+- spoke wheel enhancement (바퀴 살 모양 조영 증강) or stellate scar
+- 교과서적으론 위와 같이 표현하기도 하는데 실제 CT로 RCC와 구별은 힘들다
+- 암인 줄 알고 신장을 절제했는데 양성(oncocytoma)으로 판명될 경우, 환자/보호자와의 갈등 및 실비보험 문제 등 진료실에서 애를 먹는 경우도 있다..
+25년 13번 문제 선지 ⑤ angiomyolipoma는 양성종양이지만 4cm이상일 경우 surgical Tx or intervention이 필요하다 (O)
+(2) Angiomyolipoma; AML (혈관근지방종)
+① 3 major histologic component : fat, smooth m., blood vessel
+② Two distinct clinical type
+a. Pt w/ Tuberous Sclerosis; AML in 45~80%, bilateral, asymptomatic
+b. Pt w/o TS : unilateral, larger
+③ Dx
+a. US : very high echogenicity of fat
+b. CT : negative density 25p) lipoma 성분 때문에 RCC보다 훨씬 더 까맣게 보인다.
+- 대부분 무증상이지만, 혈관이 많아 bleeding, hematuria를 일으킬 수 있다.
+④ Tx : Sx (출혈, 통증) & tumor size (4cm) 로 구분
+a. Asymptomatic lesions<4cm : F/U w/ yearly CT or US
+b. Asymptomatic or mildly symptomatic lesion>4cm : F/U w/ 6mo. CT or US
+⑤ (O) 25초) 교수님께서는 (4cm 이상) or (Symptomatic) 이면 아래의 치료(절제술 or 색전술)를 한다고 설명하셨는데, 강의안 상으로는 위와 같이 서술되어 있고 검색 결과도 크기가 4cm 이상이더라도 환자 상태에 따라 F/U할수도 있다고 합니다.
+c. Lesion>4cm w/ moderate or severe Sx
+: renal sparing surgery (Partial nephrectomy) or renal a. embolization (AML로 가는 혈관을 embolization 시켜준다.)
+- RCC와는 다르게 fat 성분으로 인해 까맣게 보인다.
+25년 13번 문제 선지 ③ 신장물혹의 경우 bosniak classification으로 구분하며 2F의 경우 주기적인 영상추적관찰이 필요하다 (O)
+(3) Renal cyst 굉장히 흔하며(현 강의실에 10명 정도 있을법한), 암으로의 발전 가능성을 판단하는 것이 중요
+- Bosniak classification 25Pま
+- 그림 E의 cyst에 하얗게 enhancing되는 mass가 RCC이다. solid한 enhancing component가 있으면 malignance를 의심해야 한다.
+- (I, II)와 (IIF, III, IV)의 악성 가능성이 다르다. 전자는 암이 아니어서 F/U할 필요가 없고, 후자는 암의 가능성이 있다. 암으로의 발전 가능성을 판단하고 어떤 조치를 취할지가 중요 25Pま
+Category
+Features
+Usual Follow-up
+악성 가능성
+I
+Simple cyst w/o calcification or septa
+단순 낭종, 내부 투명함
+None
+0%
+II
+Benign cyst w/ thin septa
+and/or fine calcification
+얇은 격막이 존재
+None
+양성
+③ (O) IIF
+Multiple thin septa, coarser calcification,
+minimal wall thickening,
+or intrarenal cyst > 3cm
+2와 3 사이의 모호한 단계
+Imaging* every 6mo, then yearly if stable (변화시 수술)
+III
+thickened walls,
+presence of radiographic enhancement;
+40~50% may be malignant
+두꺼운 격막, 조영 증강
+Imaging every 3mo
+Consider surgery (Partial nephrectomy) or ablation
+약 50%가 암
+IV
+enhancing soft-tissue component;
+most are malignant
+조영 증강되는 nodule이 존재
+surgery or ablation
+90% 이상 암
+48. 전이여부진단에가장좋은검사법은?
+①신동맥조영술
+②복부단순촬영술
+③경정맥신우조영술
+④역행성요로조영술
+⑤복부전신단층촬영술
+48~49번은 연결 된 문제 입니다. 12년도 1~2번과 동일 문제이고 무통성 혈료는 증례로 나왔을 경우 신세포암과 방광암으로 구분 됩니다. 12년도 51~52번 문제도 함께 보시고 문제상에서 두 암의 차이를 확인하세요.
+2. Malignant tumor
+3) Bladder Tumor
+3. 진단
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진 : 방광암!!!
+✱ 대신 할 수 있는 것이 TUR (Transurethral Resection)
+- 마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고
+- cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+✱ 간단히 보는 방광암 Tx
+- Ta : TUR 시행
+- Tis, Ta, T1 : TUR 시행 후 BCG
+- 근육층 침범한 방광암(T2~) : 방광 들어냄 (radical cystectomy)
+- 전이한 방광암 : chemotherapy (30~50%에서 효과 있음)
+※ 고유층, submucosa 침범시 T1 이므로 BCG 를 주입합니다.
+근육층을 침범했으면 T2이므로 radical cystectomy
+(근치적 방광 적출술)을 시행
+12-5. 표재성 방광암 환자에서 경 요도절제술 후 방광내 BCG 주입법의 적응증이 아닌 경우는?
+1. Tis
+2. Ta, single
+3. Ta, recurrent
+4. Ta, multiple
+5. T1, low grade
+BCG 주입법의 대상은 Tis, Ta, T1의 병기로 large, multiple. high-grad or recurrent와 고유판침법에 해당됩니다.
+특이하게 Tis도 TUR 후 BCG 주입하네요!! 아래 table로 확인해주세요!
+답:　②
+11-1~3. 70세 남자가 무통성 육안적 혈뇨를 주소로 비뇨기과에 내원하였다. 과거력상 20년이상의 흡연외에 특이소견은 없었다. IVP 상 좌측 방광벽에 2Cm 크기의 음영결손이 관찰되었다.
+11-1. 확진을 위해 가장 먼저 시행해야 할 검사는?
+① 복부 초음파 검사
+② 복부자기공명영상술
+③ 방광경검사 및 생검
+④ 복부전산화단층촬영
+⑤ 경직장초음파촬영술
+답 3)
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+11-2. 상기환자는 경요도절제술시행 후 조직검사상 고유층을 침범한 이행세포암으로 확진되었다. 이 환자의 병기는?
+① Ta ② T1 ③ T2 ④ T3 ⑤ T4
+고유층을 침범하였으므로 T1
+답 2)
+11-3. 이 환자의 적절한 치료는?
+① 호르몬치료
+② 방사선 치료
+③ 전신 화학요법
+④ 방광내 BCG 주입
+⑤ 근치적 방광적출술
+T1의 경우 TUR + BCG 이므로
+답 4)
+49
+49. 상기환자가 근육층을 침범하는 신세포암으로 진단 되었고 다른 장기의 전이는 없었을 때 가장 좋은 치료법은?
+① 면역치료
+② 방사선치료
+③ 부분신절제술
+④ 전신항암치료
+⑤ 근치적신절제술
+답 : 5 --> 3
+신장의 부분절제가 가능한 이유 : 신장은 5개의 segment a. 가 상호연결이 되어있지 않아서 부분 절제가 용이합니다. (장인엽교수님 수업에서 배웠던 신장해부학파트 참고)
+14
+15년동안 담배를 폈던 골초 혁진이가 painless gross hematuria를 주소로 내원하였다. cystoscopy에서 상기 소견 관찰되었다. 의심되는 질병에 대한 설명으로 옳지 않은 것은?
+① Abdomen pelvic CT가 림프절 전이나 방광주위장기 전이 여부를 파악하는 데 도움이 된다
+② TUR-BT로 진단 및 치료한다
+③ PET-CT가 bladder내의 mass 평가 및 전이여부를 평가하는 데 유용하다
+④ pT1일 경우 BCG같은 방광 내 주입요법이 환자의 재발율을 줄여준다
+⑤ 수술적 처치 이후 방광내시경으로 추척관찰한다
+흡연자, Painless gross hematuria를 통해 방광암을 의심할 수 있습니다. Cystoscopy에 의해서 방광의 종물이 확인됩니다.
+① (O) 방광암에서 사용할 수 있는 영상학적 검사는 US, CT로 배웠습니다. 그 중에서도 전이 여부를 알기 위해서는 CT가 유용합니다.
+② (O) TUR-BT를 통해 치료하고 (종물을 제거하므로), 해당 검체를 통해 조직학적 진단을 내립니다.
+③ (X) 방광암 영상학적 검사로 PET-CT를 사용한다는 내용을 배운 적이 없습니다. PET-CT tracer인 FDG는 소변으로 배설되므로 방광에 저류되어 uptake와 retention을 구분할 수 없어 mass 평가에 대해 유용하지 않은 검사입니다. 26검) 방광암의 진단에 가장 중요한 것은 cystoscopy입니다.
+④ (O) intravesical therapy 의 적응증 중에 T1 tumor가 있습니다. 그밖에 CIS인 경우, multifocal tumor인 경우 등등 방광 내 BCG 주입의 적응증을 잘 알아두시면 도움될 것 같습니다.
+⑤ (O) 정확히 배운 바 없으나, 초기 진단시에도 cystoscopy가 가장 중요한 검사임을 고려할 때 (방광 내 종물이 몇 개나 있는지, 어디에 있는지, 어떤 모양인지 등을 파악해야 함) 추적검사에서도 활용될 것임을 유추할 수 있습니다. 명시적으로 말씀하신 적이 없기에 역시나 시험장에서 마지막까지 고민한 선지입니다..
+<신요로계 12번 김민석P 신요로 종양>
+3. Bladder tumor
+1) Bladder tumor : Urothelial tumor의 대부분
+(1) Risk factor
+① cigarette smoking 25Pま
+- 가장 강력한 risk factor
+- 폐암과 거의 비슷한 수준의 위험도
+② occupational exposure : chemical dye, rubber, petroleum, leather, printing worker
+- 과거에 염색 많이 하는 미용실 직원, 광부, 집안 인테리어 하는 사람들이 많이 걸렸다.
+- 현재는 제재와 환경이 개선되어 과거보다는 빈도가 낮아졌다.
+③ cyclophosphamide
+④ artificial sweetener
+⑤ physical trauma : infection (주혈흡충)
+⑥ genetic factor
+(2) Sx
+① Hematuria 25Pま : 85~90%, painless gross, microscopic, intermittent
+- 무통성 혈뇨 : 방광암의 가장 전형적이고 중요한 증상
+- 담배를 피우는 사람이 통증이 없는데 소변에서 피가 나왔으면 거의 100% 방광암으로 의심해야 한다.
+② Bladder irritation Sx
+: frequency, urgency, dysuria, especially in diffues CIS
+: 일반적인 치료에 잘 낫지 않는 방광염의 경우 요세포검사와 방광경검사를 시행하여 방광암을 감별
+③ Metastatic Sx
+- Bone pain : 방광암은 뼈로 전이가 잘 되고, 전이 시 뼈 통증을 유발할 수 있다.
+- Flank pain : 방광암이 ureter입구를 막으면, 수신증이 발생하여 옆구리 통증이 나타날 수 있다.
+(3) Laboratory findings 검사실 검사
+① routine testing : 혈뇨, 농뇨, azotemia, 빈혈
+② urinary cytology : 요검체에서 악성상피세포를 현미경으로 관찰
+- 분화도가 나쁜 종양이나 상피내암에서 민감도가 높다.
+- 분화도가 좋은 종양은 위음성률 20%이상, 위양성률 1~12%이며 전반적 민감도 : 48(31~100)%, 특이도 : 94(62~100)%
+민감도는 떨어지지만 특이도가 높아 암세포가 나오는 것만으로 방광암을 확진할 수 있다.
+- 요세포검사에서 양성일 경우는 신배부터 전립선요도까지 요로상피종양이 있을 가능성을 염두에 두라.
+③ tumor markers
+- 방광암의 조기진단, 수술 후 추적검사 및 예후관찰에 이용
+- NMP22, NMP22 BladderChek, BTA test, BTA TRAK, ImmunoCyt, CxBladder, UroVysion test 등의 소변을 이용한 표지자가 이용된다.
+- 요세포검사보다 민감도는 높으나 특이도는 낮다. -> screen용으로 사용하고 큰 신뢰는 X
+※ Bladder Cancer – US
+- hyperechoic solid mass lesion
+- 볼록 튀어나온 mass가 있으면 방광암 의심 가능
+25년 14번 문제 선지 ① Abdomen pelvic CT가 림프절 전이나 방광주위장기 전이 여부를 파악하는 데 도움이 된다 (O)
+※ Bladder Cancer – CT
+- 볼록 튀어나온 혹이 관찰된다.
+25년 14번 문제 선지 ⑤ 수술적 처치 이후 방광내시경으로 추척관찰한다 (O)
+(4) Cystoscopy 25Pま
+① 내시경으로 방광과 요도를 직접 관찰하는 것으로 방광암의 진단에 가장 중요
+- 혹이 작은 경우는 US나 CT로 발견이 힘들다.
+- Hollow viscus의 특성 : 방광은 위나 대장처럼 속이 비어 있는 장기이므로, 아주 커지기 전까지는 CT 같은 영상 검사로 찾아내기 어렵다. 위암, 대장암 진단을 위해 내시경을 하는 것과 같은 원리이다.
+② 전부요도 및 전립선요도관찰하고 요관구에서 배출되는 요색깔을 관찰
+- 혈뇨가 있는 환자에서 방광암을 R/O하기 위해 반드시 시행해야 한다.
+③ 종양이 발견되면 종양의 모양, 크기, 위치, 범위 및 다발 여부 등을 관찰한다.
+- 브로콜리 모양의 혹이 관찰되면 약 95% 이상 암으로 의심할 수 있다.
+④ 유두상종양은 비근침습암인 경우가 많고 편편형, 고형, 목 없는 모양인 경우는 근육침습압의 가능성이 높다.
+⑤ 적색의 양탄자 양상의 점막병변은 상피내암종에서 볼 수 있다.
+⑥ 요로상피세포의 초기변화를 방광경검사로 알 수 없거나 CIS인 경우는 PDD나 NBI등을 이용한 검사가 시도되고 있다.
+- Papillary mass : 볼록하게 튀어나온 모양으로, 경계가 명확하다. 수술적 제거가 용이하고 예후가 상대적으로 좋다.
+- Flat / Sessile mass : 우둘투둘하게 바닥에 깔린 모양으로 경계가 불분명하다. 더 깊게 invasion해 있으며 발견 및 제거가 어려워 재발이 잘 되고 예후가 나쁘다.
+25년 14번 문제 선지 ② TUR-BT로 진단 및 치료한다 (O)
+(5) Tx
+- TUR-BT (Transurethral resection of bladder tumor) 경요도 방광종양 절제술
+: initial Tx for visible lesion and performed to
+① remove all visible tumor (치료적 목적)
+② provide specimens for pathologic examination to determine stage and grade (진단적 목적)
+- 요도를 통해 내시경을 삽입하여 방광 내부의 종양을 절제하는 수술
+- 내시경 끝에 달린 갈고리 모양의 전기 칼이나 레이저를 이용하여 종양 부위를 직접 긁어내거나 잘라낸다.
+- 방광은 소변 저장 및 배설이라는 중요한 역할을 수행하는데, 암 때문에 방광을 통째로 들어낼 경우, 소변 주머니를 차는 Urostomy나 Neobladder 수술이 필요하다. 이러한 수술들은 합병증이 매우 많고 환자의 삶의 질을 크게 떨어뜨린다.
+따라서 혹이 크지 않다면 최대한 방광 기능을 살리는 TURBT를 시행
+(6) Staging
+- Bladder has three main histologic layer
+① Urothelium (mucosa)
+② Lamina propria (submucosa)
+③ Detrusor or muscularis propria
+- Ta : confined to urothelium
+CIS : flat, high grade lesion confined to the same layer
+T1 : invading lamina propria (mucosa 아래까지)
+- Unlike the urothelium, lamina propria is rich vessel & lymphatics
+-> providing opportunity for metastasis
+urothelium
+Lamina Propria
+m. layer
+Perivesical fat
+- CIS : urothelium내에 암세포가 널게 퍼져 있는 상태로, 타 장기의 CIS와 달리 방광암에서의 CIS는 예후가 매우 좋지 않다. 전 층으로 퍼질 위험이 높기 때문
+- Ta : 암세포가 Urothelium (mucosa)에 국한
+- T1 : 암세포가 Lamina propria (submucosa)까지 침범
+- T2 : m. layer까지 침범 25Pま 환자의 운명이 바뀌는 분기점
+- T3 : 방광 근육을 뚫고 Perivesical fat까지 침범한 상태. TURBT로 너무 깊게 절제하면 방광에 perforation이 생길 수 있으므로 T3부터는 주로 CT, MRI로 병기를 판단한다.
+- Non-Muscle Invasive (Ta, T1) : 대부분 TURBT 만으로 치료를 마무리
+- Muscle Invasive (T2 이상) : 재발을 굉장히 잘하고 전이 속도가 빨라 TURBT로 끝낼 수 없고 radical cystectomy를 통해 방광을 완전히 제거한다.
+25초) ureter와 비슷하다고만 하시고 넘어가셨습니다
+2) Non muscle invasive bladder cancer
+방광암은 Detrusor m.(배뇨근)을 침범했느냐에 따라 NMIBC, MIBC(>=T2)로 분류하고, 치료 패러다임이 완전히 달라진다.
+(1) Definition
+- 과거엔 supf. bladder canccer라고 불렀으나 현재는 NMIBC가 표준용어이다.
+- Ta, T1, CIS 단계를 포함하며, 전체 방광암 환자의 약 70%를 차지한다.
+(2) Tumor biology
+- 높은 재발률
+ㆍ Ta Low grade (가장 초기) : 수술 후에도 재발률이 50~70%에 달한다.
+ㆍ T1 : 재발률이 80% 이상으로 급격히 상승
+- 재발이 잘되는 이유
+ㆍ 방광 전체가 아닌 mass만 잘라내는 수술적 한계
+ㆍ 방광 내에 항상 소변이 차 있어 암세포가 소변을 타고 다른 부위로 퍼지기 쉬운 Seeding구조
+- 진행 위험
+ㆍ 단순 재발을 넘어 더 깊은 층으로 파고들거나 (T1 이상), High grade로 악화될 확률이 존재한다. (Ta : 약 5%, T1 : 약 50%)
+(3) Px
+- 종양의 크기가 크거나 개수가 많을수록 예후가 불량하다.
+- papillary 형태가 sessile보다 예후가 훨씬 좋다.
+- 림프관, 혈관 침범 여부
+- 방광암 환자에게 수신증이 동반되었다는 것은 암이 이미 근육층을 먹고 요관 입구를 막았다는 것을 시사하고, 매우 좋지 않은 예후 인자이다.
+25년 14번 문제 선지 ④ pT1일 경우 BCG같은 방관 내 주입요법이 환자의 재발율을 줄여준다 (O)
+(4) Intravesical Tx
+- 방광암 수술 후 남아있을 수 있는 암세포를 제거하고 재발 및 진행을 억제하기 위해 방광 안에 직접 약제를 넣는 치료
+- BCG라는 생결핵균을 방광에 주입한다.
+- 결핵균이 방광 내 암세포와 결합하여 면역 반응을 유도하는 면역 요법의 일종으로, 결핵에 걸린 사람이 방광암에 덜 걸린다는 과거의 임상적 관찰에서 시작되었다.
+- Indication
+ㆍ Multifocal tumor
+ㆍ Large tumor (>=3cm)
+ㆍ Recurrent tumor
+ㆍ High grade tumor
+ㆍ T1 tumor
+ㆍ CIS
+ㆍ Involvement of prostatic urethra & ducts
+ㆍ Positive cytology after TUR-BT :
+TURBT 수술 후에도 소변 세포진 검사에서 암세포가 계속 나오는 경우
+(5) Bacillus Calmetter Guerin injection (BCG)
+- 보통 일주일에 한 번씩, 총 6주 동안 방광에 주입하는 것이 표준이고, Nelaton catheter를 통해 방광 내로 약제를 넣는다.
+- S/E : fever, 면역 반응으로 인한 통증, 실제 결핵 감염 등
+- Contraindication : 상처난 혈관을 통해 결핵균이 혈액 내로 바로 침투하여 전신적인 부작용을 일으킬 수 있어 다음과 같은 경우 금기
+① Gross Hematuria 육안적 혈뇨
+② Traumatic Catheterization : 관을 삽입하다가 요도가 찢어지는 등 상처가 나면 주입 중단
+(6) Effect of BCG
+- TURBT만 했을 때보다 재발과 진행확률을 약 40%가량 낮추는 강력한 효과
+- 방광암 환자들의 예후 개선을 위해 임상에서 매우 빈번하게 사용되는 중요한 치료
+3) Muscle invasive bladder cancer
+암세포가 근육층(T2 이상)을 침범한 경우, TURBT만으로는 치료 불가능하고 방광을 절제해야 하는데, motility도 높고 QOL도 떨어진다.
+(1) Neoadjuvant chemotherapy 선행 항암화학요법
+: 수술 전 암세포의 크기를 줄이고 미세 전이를 조절하여 생존율을 높인다.
+- GC Chemo Tx (Gemcitabine + Cisplatin)
+- MVAC (Methotrexate, Vinblastine, Adramycin, Cisplatin)
+(2) Radical cystectomy + pelvic LN dissection
+- Neobladder
+- Ileal conduit
+※ Ileal conduit 회장 도관
+- 회장의 일부를 잘라 요관과 연결하고, 이를 피부 밖으로 빼내어 통로를 만든다.
+- 평생 배에 소변 주머니를 차고 살아야 한다.
+- 장점 : 인공 방광 단점의 반대. 소변 보는 것에 불편함이 없다.
+- 단점 : QOL이 크게 저하된다. (냄새, 화장실 이용 불편, 주머니 관리 등)
+※ Neobladder 인공 방광
+- 장을 이용해 방광 모양을 만들어 원래의 Urethra에 연결한다.
+- 장점 : 외관상 소변 주머니를 차지 않아도 되므로 정상적인 모습에 가깝다.
+- 단점 : 실제 방광이 아니므로 스스로 소변 보기가 힘들 수 있고, UTI가 빈번히 발생할 수 있다.
+4) Tx of metastatic bladder cancer
+원격 전이가 있는 경우에는 수술(Radical Cystectomy)보다는 전신 요법에 집중한다.
+(1) -> 효과없으면 (2) -> 효과 없으면 (3)의 순서로 시행
+(1) Systemic Chemotherapy
+- GC, MVAC
+(2) Immunotherapy
+- ICI; Pembrolizumab
+(3) Antibody drug conjugate (ADC)
+- 암세포를 표적하는 항체에 강력한 항암제를 매달아 전달하는 최신 약물 요법
+- Enfortumab
+<2022, 21, 20, 17 기출 동일>
+37
+72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0-2.5cm 크기의 유두상 종물이 관찰되었다.
+상기환자에서 시행해야 할 가장 적절한 치료는?
+① 면역치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 경요도방광종양절제술
+답: ⑤
+<2022, 21, 20, 17 기출 동일>
+39
+수술 후 조직검사에서 방광의 근육층을 침범한 방광암으로 확진되었다. 이 환자의 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 방광내 BCG 주입
+⑤ 근치적방광적출술
+26검) 김민석p의 수업에서는 근육층을 침범한 경우 먼저 선행항암요법을 진행하고 방광절제를 하면서 neobladder나 ileal conduit을 해준다고 수업하셨습니다. 출제 교수님이 달라 단언할 수는 없지만 적절한 핵심 치료는 근치적 방광 적출술이지만 ‘다음 치료’를 묻는 경우는 전신화학요법이 답이라고 생각됩니다.
+답: 5 (26년도 강의안 기준 2번)
+38
+72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0-2.5cm 크기의 유두상 종물이 관찰되었다.
+수술 후 조직검사에서 방광의 고유층(lamina propria)를 침범하고 상피내암종을 동반한 방광암으로 확진되었다. 이 환자의 재발을 방지하기 위한 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 방광내 BCG 주입법
+답: ⑤
+15
+기저질환이 없는 ECOG 0의65세 남자환자는 PSA8.5로 Prostate biopsy를 시행하여 Prostate adenocarcinoma, Gleason 점수 8점(4+4)보였고 Bone scan상 뼈전이는 없었으며 Prostate MRI에서 cT2bN0 소견이다. 다음 이 환자의 치료로 적절한 것은?
+① Chemotherapy
+② Radical prostatectomy
+③ Active surveillance
+④ LNRH agonist 주사 요법
+⑤ Partial prostatectomy
+기저질환 없고 ECOG 0이므로 건강한 환자이며, 65세이므로 한국 남성 평균 수명 80세를 고려할 때 기대여명이 10년 이상입니다. 전립선암 제외하면 모든 컨디션 양호하여 일반 원칙에 의거하여 치료합니다.
+글리슨 점수를 기준으로 할 때 8점은 Grade group 4에 해당하여 high/very high 위험군이며, clinical staging으로도 cT2b이므로 low risk 위험군은 배제됩니다 (cT2a까지만 low risk). 기대 여명이 5년보다 길기에 근치적 전립선 적출술 실시합니다.
+<신요로계 12번 김민석P 신요로 종양>
+(5) 전립선암의 병리
+① 95%가 adenocarcinoma이고 그 외에 urothelial carcinoma, NET, sarcoma
+② 전립선암의 70~80%가 Peripheral zone에서 발생, 10~20%가 Transitional zone에서 발생
+③ Grade : Gleason grade를 따른다. 25Pま
+- 높을수록 poor Px
+- 조직검사 결과에 따라 암세포의 분화도를 5단계로 나눈다.
+- 1~2점 : 정상에 가까운 세포 모양으로, 암으로 간주하지 않는다.
+- 3~5점 : 실제 암(Malignancy)에 해당
+- Gleason Score 계산법 : 조직 검사상 가장 많이 보이는 패턴과 두 번째로 많이 보이는 패턴의 점수를 합산
+3점 : 암 중에서는 예후가 가장 좋다. group 1(<=6)의 경우 전이도 거의 안한다.
+3+4=4+3=7점 : 중등도의 악성도
+8~10점 (4+4, 4+5, 5+5) : 매우 악성도가 높고 전이 및 진행 속도가 빠름
+(6) Prostate cancer 진단 과정
+① PSA(>=4) or DRE(딱딱한 nodule) or TRUS or MRI 중 하나라도 이상소견 관찰
+② Prostate Bx 시행 : 반드시 조직검사를 통해 확진
+③ Prostate MRI와 Bone scan으로 clinical staging 시행
+④ 나이, gleason grade, TNM staging을 고려하여 치료계획 설정
+5) 전립선암의 치료
+(1) 원격 전이가 없는 전립선암의 치료
+- 환자의 나이, 건강상태, 전립선암의 병기, PSA 수치, 글리슨 점수, TNM Staging 등을 고려하여 선택
+25초) 위 표에서 언급하신 내용 정리입니다
+위험도
+주요 기준
+치료 옵션
+Very Low Risk
+- T1 : 진단은 되었으나 MRI상 안보임
+PSA<10
+Gleason Grade 1
+12개 코어 중 3개 이하 양성
+50% 이하 침범/core
+경과 관찰
+Low Risk
+T2 : MRI에서 종양이 관찰됨
+PSA<10
+Gleason Grade 1
+근치적 전립선 적출술,
+방사선 치료,
+기대여명 10년 이하면 경과관찰
+Intermediate
+PSA 10~20
+Gleason Grade 2~3
+근치적 전립선 적출술,
+방사선 치료 + 호르몬 치료,
+기대여명 5~10년 이하면 경과관찰
+High/Very High
+PSA>20
+Gleason Grade 4~5
+T3 이상 또는 전이 상태
+방사선 치료 + 호르몬 치료,
+근치적 전립선 적출술 (기대여명 5년 이상일 경우)
+- 전립선암은 방사선치료와 전립선 적출술의 치료 효과가 비슷하다.
+25p) high와 low를 외우면 편할 것. 둘 다 아니면 intermediate
+※ Active surveilance
+- T1c 이하, Gleason Grade 1(3+3=6점), PSA<10, 12개 core 중 3개 이하 양성, 50%이하 침범
+- 전립선암은 대부분이 느리게 진행
+- 특히 Gleason grade가 1인 경우 metastasis까지 가는 경우가 매우 드묾
+- PSA, MRI, Prostate Bx를 1년마다 repeat하면서 PCA의 진행을 관찰
+-> 능동적 감시 대상이 되는 환자들의 수술이후 gleason grade 상승 (40%), locally advanced가 있는 경우 (4~12%)
+-> 질병이 진행되는 경우가 1년째 14%, 3년째 42.9%로 보고되기도 함
+- 추적 관찰 중 암이 진행되는 소견이 보이면 수술‘
+- 한국 남성 평균 수명(약 80세)을 고려할 때, 80세 이상이거나 기대여명이 5~10년 이하인 환자는 적극적 치료 없이 경과 관찰만 하는 경우가 많다.
+※ Radical Prostatectomy
+- Localized prostate cancer 및 locally advanced prostate cancer
+- 전립선은 골반 가장 깊숙한 곳에 위치하여 공간이 매우 좁다. -> 로봇 수술이 효과적
+- 수술 순서
+① Bladder와 Prostate 사이를 자른다.
+② Seminal vesicle과 Vas deferens를 포함하여 전립선을 잘라낸다.
+③ Rectum과 전립선 사이를 박리하여 Urethra쪽을 절단하고 전립선을 적출한다.
+④ 전립선이 제거되어 끊어진 소변 길을 다시 Suture하여 연결한다.
+⑤ 소변줄을 유치하고 수술 종료
+※ 수술 동영상 (Radical Prosatectomy)
+① 전립선 박리 및 방광과의 분리
+: 전립선의 왼쪽과 오른쪽 면을 차례로 박리하여 주변 조직으로부터 자유롭게 한다.
+: 방광과 전립선이 만나는 경계 부위를 자른다.
+: 수술 전 유치한 소변줄(녹색)을 가이드 삼아 방광 목을 절제한다.
+② 후면 구조물 처리
+: Vas deferens를 먼저 찾고, 정액의 대부분을 생성하는 Seminal vesicle 좌우측을 확인하여 절제
+: 전립선과 직장 사이의 좁은 공간으로 들어가 박리
+③ 요도 절단 및 전립선 적출
+: 요도 위를 지나가는 큰 혈관들을 묶거나 지혈하여 시야 확보
+: 전립선과 요도 사이의 연결 부위를 자른다. 이때 소변줄이 다시 보이고, 전립선이 완전히 적출된다.
+④ 방광-요도 문합술
+: 전립선이 빠져나가 끊어진 방광과 요도를 실로 꿰매어 연결
+: 소변줄을 새로 거치하여 소변이 잘 배출되도록 하고 수술 종료
+(2) 원격 전이가 있는 전립선암의 치료
+- 유방암처럼, 전립선암도 호르몬 의존성 암이기 때문에 호르몬 치료를 한다.
+- 2000년대~2010년대 : ADT (androgen deprivation therapy) : anti androgen 사용
+- 현재 : Abiraterone, Apalutamide, Enzalutamide 중 하나 + ADT
+※ 전립선암과 남성 호르몬과의 관계
+- 전립선암의 암세포는 남성호르몬에 의존해서 증식
+- 따라서 남성호르몬의 생성을 차단하거나 기능을 억제시킴으로써 전립선암의 진행을 막거나 진행속도를 늦출 수 가 있음
+※ ADT, Androgen Deprivation Therapy
+① Surgical castration : both orchiectomy
+- 남성호르몬의 95%가 고환에서, 5%가 부신에서 나오기 때문에 거세시키면 전립선암의 진행을 늦출 수 있다.
+- 약물이 나오기 전 많이 했던 치료
+- 조선시대때 내시들이 전립선암에 걸리지 않았던 이유
+② LHRH agonist or LHRH antagonist
+③ Anti androgen
+※ 남성 호르몬 분비 기전
+- 시상하부에서 GnRH 분비
+-> ant. pituitary gl.가 testes, 부신에서 testosterone 분비하도록 한다.
+- GnRH를 억제하거나, 계속 분비시켜 desensitization시키면 testosterone이 생성되지 않는다.
+- LHRH agonist (Leuprorelin, Goserelin, Triptorelin) :
+-> LHRH는 본래 persatile하게 분비되는데, agonist를 지속적으로 주면 Pituitary GnRH Rc를 desensitization 시켜 LH 분비 억제
+-> testosterone 급격히 감소
+- LHRH antngonist (Degarelix) : 뇌하수체 수용체를 직접 차단하여 testosterone을 즉각 감소시킴
+※ Anti-Androgen (1st generation)
+- 테스토스테론이 전립선에 있는 남성 호르몬 수용체에 결합하는 것을 막음
+- Bicalutamide
+※ 전립선암의 호르몬 치료 (ADT, Androgen Deprivation Therapy)
+- LHRH agonist + Bicalutamide 병용 투여
+: LHRH agonist를 투여시 초기 1~2주 동안 남성호르몬이 증가해서 발생하는 부작용을 줄이기 위해 Bicalutamide를 초기 4주동안만 같이 투여
+※ 전립선암의 호르몬 치료제
+① 남성호르몬 생성차단
+: 고환제거
+: LHRH (=GnRH, Gonadotropin releasing hormone or Luteinizing hormone releasing hormone) agonist
+: LHRH antagonist
+② Anti androgen
+: 1st generation (Bicalutamide)
+: 2nd generation (Enzalutamide, Apalutamide, Darolutamide)
+③ CYP17A1 inhibitor : Abiaterone
+※ Anti-Androgen (2nd generation)
+① Enzalutamide, Apalutamide
+: 전립선내에 남성호르몬수용체 차단 뿐만 아니라 테스토스테론이 호르몬 수용체의 핵 내 이동과 DNA 결합까지 차단해(이중/삼중작용) 더 강력한 anti androgen 기능을 함
+② Abiraterone
+: CYP17A1 효소를 차단해 고환이나 부신에서 테스토스테론 합성 경로를 차단
+: 부신에서 cortisol 생성도 차단해서 prednisolone도 같이 복용해야 함
+25초) 내용 순서가 뭔가 뒤죽박죽인데 강의안 순서를 따랐습니다,,
+※ 거세저항성 전립선암 (CRPC, Castration-resistant prostate cancer)
+- 전립선압 환자에게 호르몬 치료를 계속하면 남성호르몬 수용체의 변형으로 인해 호르몬 치료에 내성이 생기는 상태, 보통 호르몬 치료 시작 후 2년 정도 지나면 내성 발생
+- 안드로겐 수용체의 변형 등으로 인해 낮은 호르몬 수치에서도 암세포가 증식함
+- 호르몬 치료에 반응은 하지 않지만 테스토스테론 수치가 높아지면 전립선암의 악화속도가 높아지므로 CRPC가 오더라도 호르몬 치료는 지속해야함
+- 원격전이가 없이 CRPC(M0 CRPC)인 경우는 항암치료 (Docetaxel)
+- 원격전이가 있이 CRPC(M1 CRPC)인 경우는 2nd generation anti-androgen을 투여
+53. 상기환자는 10년 후 골반골전이가 있는 전립선암으로 확인되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ②
+40
+상기환자는 국소전립샘암(T1c)으로 확진되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+41
+41. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는?
+① 골
+② 폐
+③ 간
+④ 뇌
+⑤ 신장
+답 : 1) 골
+16-79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+16
+정기검진에서 PSA 14소견을 보인 60세 남자이다. 경직장 초음파상 전립선의 크기는 45g이었고, 직장수지검사상 특이 소견은 없었다. 소변 검사는 모두 정상 소견이었다. 다음으로 해야 할 검사는?
+① Free PSA
+② 경직장 전립선생검
+③ Abdomen pelvic CT
+④ 전립샘액 배양
+⑤ Urine cytology
+DRE 실시하여 특이소견 없었고, PSA 검사 14로 매우 높으며(정상 3~4 이하), TRUS를 통해 전립선이 비대해져 있음을 알 수 있습니다 (정상 20~30g 또는 mL). PSA 수치로 보아 biopsy가 필요합니다. (경직장 전립성 생검의 적응증 PSA >3~4의 기준을 만족합니다.)
+<신요로계 12번 김민석P 신요로 종양>
+4) 전립선암의 진단
+전립선암을 의심할 수 있는 소견은 직장수지검사의 이상소견, 혈청PSA 증가 및 TRUS에서 저음영 병변 등이며, 전립선암의 확진은 전립선 침생검으로 이루어진다.
+(1) 직장수지검사(DRE)
+- 항문으로 손가락을 넣어 전립선을 직접 만져보는 직장수지검사
+- 정상 소견 : 엄지손가락 아래의 두툼한 근육 부위인 Thenar eminence를 만지는 것과 비슷한 느낌이 나야 한다.
+- 악성 소견 (암 의심) : 돌처럼 아주 딱딱한 느낌이 나고, nodule이 촉지된다.
+(2) PSA (Prosate Specific Antigen) 25Pま
+- 1990년대에 도입되어 현재까지 전립선암 Screening에 있어 가장 중요한 검사
+- 전립선 조직이 파괴될 때 혈액 속으로 방출되는 단백질 -> 혈액검사
+- organ-specific, not cancer-specific
+- 민감도는 높으나 특이도는 낮아 확진용보다는 Screening 검사로 주로 활용된다.
+- 암뿐만 아니라 전립선의 정상 구조가 파괴되는 다양한 상황에서 상승할 수 있다.
+ㆍ 전립선암, BPH, Prostatitis, aging, ischemia, urinary retention, ejaculation
+ㆍ 젋은 남성의 PSA 수치가 높게 나왔을 경우 최근에 사정을 했는지 확인해야 한다.
+① Tumor marker 25p) PSA 정상 수치만 알면 된다.
+- PSA의 정상수치 25Pま : 4ng/ml 일반적으로 3~4이하를 정상으로 간주
+- PSA Velocity : 1년 동안 PSA 수치가 얼마나 올랐는지를 측정한다. 기준은 0.75ng/ml/y
+올해4, 내년4 -> 암 가능성 낮음 / 올해4, 내년6 -> 암 가능성 높음
+- PSA Density : 전립선 부피 대비 PSA 수치; 기준은 0.15
+전립선 volume이 클수록 PSA가 올라가는 경향이 있는데 같은 PSA 수치라도 전립선 크기가 작은 사람의 수치가 더 위험하다.
+- Free PSA : 전체 PSA 중 결합하지 않은 free PSA의 비율. 기준은 25%
+25% 이하이면 암일 가능성이 높다.
+(3) Image
+① TRUS
+- 전립선이 전형적인 밤 모양으로 관찰되는데, cancer가 hypoechoic lesion으로 보인다.
+- 초음파 상에서 이정도로 보이려면 암이 상당히 진행된 상태여야 한다.
+- 초기 전립선암은 초음파로 발견하기가 매우 힘들다.
+② MRI
+- 암 부위에서 low signal이 관찰된다.
+- TRUS에 비해 암을 찾아내는 detection 능력이 훨씬 뛰어나지만, 초기 단계에는 보이지 않는 경우가 많다. 그래서 PSA가 중요
+③ Bone Scan
+- 전립선암이 가장 흔하게 전이되는 부위인 bone metastasis를 확인하기 위한 검사
+- 전신 뼈 스캔 상에서 암세포가 뼈를 파괴하거나 침범한 부위가 까맣게 나타난다.
+④ 임상적 병기분류 25) 중요하지 않다며 넘어가셨습니다
+(4) 전립선생검 (Prostate biopsy)
+- PSA 수치가 4이상이면 반드시 Prostate Bx를 통해 암 여부를 확진해야 한다.
+※ 전립선 조직검사의 적응증
+① PSA > 3~4 25Pま
+② DRE에서 nodule이나 혹이 만져지는 경우
+③ 전립선 조직검사의 재검 (Repeat Bx) 적응증일 때
+- PSA가 지속적으로 상승
+- 이전 조직검사에서 Pre-cancerous lesion이 있었을 때
+: ASAP(Atypical Small Acinar Proliferation), 2곳 이상에서 PIN(Prostatic Intraepithelial Neoplasia)
+- 전립선암 환자를 적극적 관찰 (Active surveillance) 중일 때
+④ 전립선 MRI, US 등에서 암 의심 소견이 보였을 때
+- Transrectal US 유도 하에 시행
+- 항문을 통해 초음파 기구를 삽입하여 전립선을 직접보면서 조직을 채취
+- 12-core random biopst : 전립선의 특정 부위가 아닌, 전체적인 12군데 부위에서 Random으로 조직을 채취하는 것이 표준
+52. 이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+38
+다음 중 PSA수치가 증가하는 질환이나 상태가 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+답 :③
+해설)
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+PSA 증가 질환
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번
+(김민석P 기출은 없습니다)
+<2023 기출>
+38
+72세 남자가 내원 일주일 전 배뇨 중 발생한 육안적 혈뇨를 주소로 외래에 내원하였다. 과거력상 특이소견은 없으며 소변검사에서 RBC many, WBC 0-1이었고, 이상형태 적혈구가 10% 이하였다. 방광경검사에서 좌측벽과 후벽에 3개의 1.0-2.5cm 크기의 유두상 종물이 관찰되었다. 상기환자에서 시행해야 할 가장 적절한 치료는?
+① 면역치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 경요도방광종양절제술
+두가지 버전으로 복원되었으나 한 복원은 작년과 동일하여 새로운 정보가 추가된 문제만 해설하도록 하겠습니다.
+이상형태 적혈구가 10% 이하인 것으로 보아 non-glomerular hematuria인 것을 알 수 있습니다. 환자의 나이가 많고 육안적 혈뇨, 방광경 검사에서 관찰된 유두상 종물로 보아 방광암을 의심할 수 있습니다.
+크기가 3cm이하이므로 경요도방광종양절제술을 시행합니다.
+그 이후 조직검사를 의뢰한 후 stage에 따라 처치가 달라집니다.
+[1] Bladder Cancer
+① Epidemiology
+1. 2017년 발생한 암의 총발생수: 총232,255명
+방광암발생수: 4,379명(1.9%)
+방광암 조발생률: 8.5명/10만명
+남녀비: 4.0 : 1
+2. 남성발생수: 3,525(남성암 중 10위)
+여성발생수: 854명
+3. 연령별 발생수; 70대:33.9%, 60대: 25.3%, 80대:21.6%
+4. 조직학적으로 상피암종: 93.6%, 육종: 0.1%
+암종 중 이행상피세포암: 89.8%(m/c), 선암: 1.9%, 편평상피세포암: 0.6%
+② Risk factor
+cigarette smoking: case 문제에서 담배! 나이! 혈뇨! 있으면 방광암 의심!! 17,21,22pま
+occupational exposure: chemical dye, rubber, petroleum, leather, printing worker
+cyclophosphamide(항암제)
+Cyclophosphamide
+artificial sweetener
+physical trauma: infection(주혈흡충), instrument(기구), calculi (결석)(아주 오랫동안 자극되어야 가능)
+genetic factors
+③ Symptom
+1. Painless gross, microscopic hematuria 17,20,21,22,23pま: 85~ 90% ; 가장 중요한 증상 (microscopic hematuria도 gross hematuria에 준해서 검사하고 치료한다.)
+- 가끔 나타날 수도 있고(어쩌다 한번 나옴), blood clot이 보일 수도 있음
+cf. 17pま 21, 22pま무통성의 혈뇨일 경우 의심해야 할 병 => malignant 여부를 확인
+No. 1: 방광암
+No. 2: 신장암
+- 혈뇨 => infection, stone, congenital anomaly, 내과적 질환, 혈관질환, 암
+2. Bladder irritation symptom: frequency, urgency, dysuria(특히 초기에(CIS))
+- 일반적인 치료에 잘 낫지 않는 방광염의 경우 요세포 검사와 방광경 검사를 시행하여 방광암을 감별해야 한다
+- 소변검사에서 pyuria가 계속 나온다 <- 방광염이 흔하지만 방광암도 생각하기! 암이 있어도 소변 내 wbc 증가할 수 있다
+- 방광암 의심시 먼저 cystoscopy를 하고, 신장암이 있는지 보기 위해 양쪽 ureteral orifice 에서 피가 나오는지 확인한다. 검사 시 만약 infection(UTI)있으면 잘못하면 sepsis에 빠질 수 있다. 따라서 항생제를 써서 요로감염 치료한 다음 cystoscopy를 한다. (중요한 얘기다)
+3. metastatic symptom : bone pain, flank pain
+④ Laboratory findings; 검사실 검사 >> 100% 신뢰할 수 없다
+- routine testing: 혈뇨, 농뇨
+- urine cytology: 분화도가 좋은 종양은 위양성률과 위음성률이 높음.
+- 소변에서 tumor marker 검사: NMP22, BTA
+- IVP: 과거에 많이 사용
+- US: 방광에 소변이 있어야 함
+⑤ Cystoscopy (방광경): 방광암 확진, 매우 중요! 19,20,21,22pま
+- 방광이 의심스러울 때 가장 먼저 해야 하는 검사: 방광경검사
+- 보통 방광경검사하면서 urine을 받아 cytology를 같이 진행
+방광을 직접 보고 mass를 확인(가장 정확)
+mass가 다 암은 아니므로 반드시 조직검사
+신장암: 애매할 때 조직검사 / 방광암: 무조건 내시경으로 보고 조직검사
+1. 내시경으로 방광과 요도를 직접 관찰
+2. 요관도 관찰하여 혈뇨 여부 확인
+3. 종양이 발견되면 종양의 모양, 크기, 위치, 범위 확인이 매우 중요
+4. 유두상종양(papillary tumor)는 비근침습암(non-muscle invasive)인 경우가 많고,
+편평형, sessile type(목 없는 형)은 근육침습암의 가능성이 높다.
+5. 적색의 양탄자 양상(velvety)의 점막 병변은 상피내암종(CIS)에서 볼 수 있다.
+6. 요로상피세포의 초기변화를 방광경검사로 알 수 없거나 CIS인 경우는 PDD나 NBI 등을 이용한 검사가 시도되고 있다.
+- 다 예후와 관련된 인자이다.
+- 상피내암종은 대개 stomach ca., cervix ca.에서는 예후가 좋지만, 방광암에서는 반은 좋고 반은 안좋다. 1,2년 지나서 갑자기 다른 장기로 meta하는 경우가 있어 주의관찰 필요
+1. 왼쪽 : 빨간색 동그라미 방광암
+2. 오른쪽 : papillary tumor 모식도, multiple하게 있다. 안쪽에 혈관이 자라는 모습.
+⑥ bladder biopsy
+1. 방광암의 최종진단은 병리학적 확진이 필수적
+2. 방법 2가지
+1) 방광경검사 도중에 조직의 일부 채취.
+2) 마취 하에 TURBT(transurethral resection of bladder tumor, 경요도절제술)로 완벽하게 절제 <- 요즘 거의 대부분 사용. 환자가 편하고, 점막에만 있는 경우 진단 겸 치료 가능. (muscle침범한 경우는 치료는 안됨)
+3. TURBT는 돌출된 종양과 함께 근육층까지 절제하여 병리검사를 시행해야 한다.
+근육 침범여부에 따라 예후와 치료방법 결정. 근육 침범한 경우 radical cystectomy해야함.
+4. TURB는 진단과정이지만 NMIBC의 경우 치료과정이다.
+5. TURB후 무작위 생검은 논란의 대상이나 부분방광절제술이 예정되어 있거나, 요세포검사에서 암세포가 검출되나 방광경검사에서 종양이 보이지 않거나 비근침습방광암만 있는 경우에 시행한다.
+✱ cytoscopy시, papillary mass는 산호초처럼 보임
+- muscle침투시 radical surgery한다.
+⑦ imaging diagnosis
+- IVP (조영제, 금식으로 요즘 잘 안함)
+- US 첫 검사. 암 확인되면 CT
+- CT : 기본, 진단, 전이 여부 확인 stage-workup
+- MRI
+- Bone scan, Chest X-ray, PET CT: 전이 여부 확인
+방광암의 특징은 재발(1년 이내에 90%), 진행(전이)이므로 향후 F/U 잘 하는 것이 중요
+정리) 환자가 왔다 -기본적으로 혈뇨가 있어서 온다.
+-> 일단 암을 생각한다. 물론 요로 감염, stone일 수도 있음 -> 소변검사해서 요로 감염 여부 확인, 기본 사진 찍어서 stone 있는지 확인 -> 이런 걸 제외하고 원인을 잘 모르겠다. -> 방광경검사를 한다. 단, UTI를 치료한 후에! -> mass 가 발견되면 마취하고 TUR하여 조직검사를 의뢰한다. -> stage 결정됨 - 근육 침범여부에 따라 치료 달라짐.
+- CT는 일단 cystoscopy로 확인된 다음 전이여부를 보기 위해서 함. chest PA, bone scan도 마찬가지
+<2022, 21, 20, 17 기출 동일>
+근육층을 침범한 방광암은 T2입니다.
+T2부터는 radical cystectomy를 시행해야 합니다.
+muscle층을 기준으로17ま,21,22,23p
+1. non-muscle invasive cancer (Ta, T1)
+- Ta, T1까지는 TUR + BCG(or 항암제)
+2. muscle invasive cancer (T2이상)
+- T2~T4는 radical cystectomy
+교수님이 강조하신 부분이 바뀌어서 기출들은 답들이 애매해져서 고민이 많았는데, 본 시험에는 명확하게 답을 선택할 수 있는 문제가 나왔습니다.
+⑨ stage
+muscle층을 기준으로 17ま,21,22,23pま,
+1. non-muscle invasive cancer (Ta, T1)
+2. muscle invasive cancer (T2이상)
+- Ta, T1까지는 TUR + BCG(or 항암제)
+- T2~T4는 radical cystectomy
+cf) 방광을 들어내고 인공방광을 넣어줄 때,
+- ileum, colon, stomach을 사용함
+CIS : 점막에만
+Ta : 점막에 있는데 papillary 모양
+T1 : submucosa 침범 (lamina propria 침범)
+T2 : 근육 침범
+T3 : 근육층 넘어서 지방층이나 serosa도 침범
+T4 : 주위 장기로 침범한 것
+Basement membrane 밑에 lamina propria, muscularis mucosa까지 mucosa에 해당한다.
+화살표 표시한 부분에 lamina propria가 있고 그보다 살짝 위에 basement membrane이 있다.
+※ superficial cancer 17pま,11ま
+- Tis : carcinoma in situ
+- Ta : mucosa
+- T1 : submucosa
+- T2 : Muscle
+<2022, 21, 20, 17 기출 동일>
+PSA수치가 상승하는 상황은 '전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검, 전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후' 입니다.
+'PSA수치 or DRE 시행' 둘 중 하나라도 비정상이면 전립선 생검을 해야합니다.
+<15번 신요로계학 230704 김철성p>
+[2] Prostate Cancer
+1. 역학
+- 서구 선진국에서 남성암 중 발생률이 가장 높은 암
+- 2020년 전립선암 발생자수: 16,815명, 장기별 상대빈도는 12,9% 연령표준화발생률은 74.8명/10만명,
+- 우리나라 전체 남성암 중 유병률 3위
+- 5년 생존율 : 94%
+2. 원인 19pま
+(1) 유전적 원인
+- 약 10%의 전립선암이 유전성향이 있음
+- 가족력이 있는 경우 발생 위험도가 높음
+(2) 내인인자
+- 나이(많을수록)
+- 흑인>백인>아시아인
+(3) 환경인자
+- 고지방의 섭취
+(4) 기타
+- 흡연
+3. 전립선암의 선별검사 (Screening)
+(1) 전립선암 선별검사로 전립선암의 사망률을 줄일 수 있느냐에 대한 논란이 있음
+(빨리 발견하지만 과잉치료)
+(2) 선별검사의 지침
+-75세 이상에서는 선별검사를 권장하지 않는다.
+- 기대여명이 10년 이상인 50세 이상: 1년에 한번씩 PSA(prostate-specific antigen) 검사
+- 가족력 있거나 흑인인 경우 45세 이상부터 DRE, PSA 검사
+- 딱딱하게 만져진다면 일단 암 의심
+4. 전립선암의 병리, Pathology
+(1) 정상 전립선은 섬유세포와 근섬유로 된 기질
+(fibromuscular stroma)(30%) + glandular epithelium(70%)
+(2) 전립선암은 glandular epithelium에서 발생
+(3) 95%가 선암 = adenocarcinoma
+(4) 70~80%는 말초대, peripheral zone 21pま에서 발생 : rectal exam 중요
+(5) 10~20%는 이행대, 나머지 5%는 중심대에서 발생
+5. Grading & Staging 17pま
+① Gleason grading system - 암의 병기, 예후와 연관이 있음. 21,22pま
+조직 소견이 중요하다!
+- 전립선의 세포 형태를 분화도가 제일 좋은 1등급부터 가장 나쁜 5등급까지 나눈다.
+- 암조직에서 가장 많이 나타나는 Gleason 등급과, 그 다음으로 많이 나타나는 등급을 합쳐 표시한다. (10점 만점) ; 8점 이상은 예후 안좋고 6점이하는 아주 예후 좋다.
+ex) 5+3 은 분화도 나쁜 조직이 더 많다는 것이고, 3+5는 분화도 좋은 조직이 많다는 것.
+ex) group5 : 9점보다 큰 경우. 악성도가 심한 것이다.
+② Staging에서 T1c일 경우 DRE에서 hard하게 만져지면 무조건 biopsy
+6. 전립선암의 진행양상
+(1) 전이방법은 직접침범, 혈관 및 림프관
+(2) 림프절전이는 폐쇄림프절, 특히 골반 내 림프절에서 가장 많이 관찰된다.
+(3) iliac, presacral, periaortic lymph node침범이 흔하다.
+(4) 몸통뼈대계 (axial skeletal system), 즉 뼈가 흔한 전이 장소 23pま로, 요추 부위가 가장 흔하다.
+(5) 그 외에 대퇴골, 골반, 흉추, 늑골, 흉골, 두개골 쇄골 순서로 침범 가능.
+(6) 뼈 전이 병소는 특징적으로 osteoblastic 양상
+- 골절 많고, 척추 침범에 의해 척수 압박으로 하지 마비도 가능
+(7) 장기 : 폐, 간, 부신 등으로 전이도 많음.
+<*Metastasis 핵심> 23pま
+1. Hematogenous metastasis: bone 18ま21pま (osteoblastic 80% ) lumbar spine (m/c)
+2. Lymphatic spread 21pま: obturator lymph node로 가장 먼저 감(골반쪽)!
+3. 장기: lung
+7. 증상/ 징후 / 검사실 소견
+(1) 초기단계 17pま
+- asymptomatic 무증상(전이가 일어나야 증상 발현) 21,22pま
+: periperal zone에 생기기 때문에 요도와 관계 X
+- elevated PSA level(PSA의 상승)
+(수치상승을 보고 전립샘암인가? 의심!! 하고 확진검사 필요!)
+- incidentally nodule on rectal exam (직장에서 우연히 결절이 발견됨)
+- incidentally discovered cancer on pathologic exam of BPH
+(BPH 검사에서 우연히 발견됨)
+(2) 증상이 나타나면 국소적 진행 또는 먼곳 전이의 가능성을 시사한다.
+- 방광 출구 폐쇄, 지연, 혈뇨, 요실금, 뼈의 통증, 손발저림, 다리약화
+<incontinence, impotence>
+(3) 뼈통증: 뼈전이
+(4) 직장수지검사: 결절 촉지
+(5) 말기 척수 침범 시 마비
+(6) 검사실 소견
+- PSA가 대부분 상승
+8. 진단 ま 19pま21pま23pま
+<기본 원칙>
+환자 배뇨증상 -> 소변검사, 기본검사, PSA, DRE 검사 -> PSA 증가 또는 rectal exam에서 딱딱하게 만져짐 -> 전립선암 의심 -> biopsy 시행 -> 진단 후 stage 결정 방법: CT(다른 장기 확인, prostate 잘 구별 안됨,), MRI(prostate를 가장 잘 볼 수 있는 검사), bone scan(뼈 전이), PET-CT(전반적으로 multiple meta있고 환자 안좋으면) 기본은 CT,MRI, bone scan
+(21,22ま-전립선 생검 및 MRI가 답이었음)
+- PSA, DRE 중에 하나만 의심스러우면 초음파(for 조직검사) 시행
+(1) DRE : 불규칙하고 단단한 nodule
+- 감별해야 할 질환: 전립선 결핵, 육아종전립선염, 섬유화된 전립선염, 전립선결석, 직장벽의 정맥결석20pま
+(2) Tumor marker (PSA 3ng/ml↑, ※과거는 4ng/ml↑) Prostate Specific Antigen
+- 전립선 상피세포에서 생성되는 serine protease
+- 정액의 액화에 관여, 반감기는 2~3일
+- prostate가 손상받으면 증가(그런데 그런 경우가 많음)
+- 전립선에 특이적이지만 전립선암에 특이적인 것은 아니다. (★꼭 기억하기!!) 20pま
+- PSA가 상승하는 질환(★꼭 기억하기!!)17ま17,21,22,23pま王pま
+: 전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검,
+전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후
+- 그래서 biopsy해야 함
+- 다른 질환과 감별하는 방법
+: 나이 보정 참조 범위로 판단, PSA 밀도, PSA 속도, 분자학적 형태로 비교
+(3) 전립선 생검: 초음파(TRUS;transrectal u/s)로 위치확인하면서 생검하는 것 → 확진 17ま
+- PSA 수치가 2.5~4.0ng/ml이상인 경우 (4이상으로 기억하기!)
+- 10~12부위에서 시행, 촉지해서 이상이 있는 부위는 추가적으로 시행
+- 항문을 통해서 하기 때문에 sepsis 위험성 있음 : 예방적 항생제는 반드시 투여 20,23pま
+- 금기
+: 혈액응고이상, 직장항문 통증, 심한 면역억제상태, 급성전립선염
+20pま- 첫 생검에서 high grade PIN, ASAP (atypical amall acinar proliferation)이 나오면 3~6개월 후 재생검을 한다.
+PIN : Prostatic intraepithelial neoplasia
+(4) 영상의학검사
+- 초음파, MRI / CT는 별 효과 없음. 찍지 않는다(Lymph meta 있을 때만)
+- Bone scan: 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+- peripheral zone에서 hypoechoic하게 보임
+원래 하얗게 보여야 정상
+<정상 소견>
+- 오른쪽 위는 하얗게 보이는 seminal vesicle
+- 아래 두 사진은 T2 weighted image에서
+하얗게 보이는 정상 peripheral zone
+(high intensity)
+- 빨간색으로 표시한 부분이 까맣게(low intensity) 보이는 cancer
+- bone scan에서 시커멓게 보이는 부분
+=> metastasis 의심 가능
+- skull부터 다 갈 수 있음. 특히 lumbar vertebral
+- 그러나 골절, 디스크, stenosis, trauma 있을 때도 까맣게 보일 수 있음 => 감별 필요
+*임상적 병기 (몰라도 된다고 하셨습니다.)
+T1 - 만져지지 않음 / T2 - 만져짐
+T3 - 전립선 넘어서 만져짐
+T4 - 전립선 주위로 퍼진 경우
+<2022기출>
+52. 이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+38
+다음 중 PSA수치가 증가하는 질환이나 상태가 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+답 :③
+해설)
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+PSA 증가 질환
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번
+<2022기출>
+36
+(35-36)
+65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA 수치는 7.7ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+상기 환자는 검사 걸과 글리슨 점수 7(4+3)의 전립선암으로 확진되었다. 국소병기결정을 위한 가장 적절한 검사법은?
+① 자기공명영상
+② 컴퓨터단층촬영
+③ 직장초음파촬영
+④ 방광요도경검사
+⑤ 배설성요로조영술
+답: ①
+52
+-53
+53. 상기환자는 10년 후 골반골전이가 있는 전립선암으로 확인되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ②
+40
+상기환자는 국소전립샘암(T1c)으로 확진되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+41
+41. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는?
+① 골
+② 폐
+③ 간
+④ 뇌
+⑤ 신장
+답 : 1) 골
+16-79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+<2022 기출>
+35
+(35-36)
+65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA 수치는 7.7ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+이 환자의 적절한 다음 검사는?
+① 요세포검사
+② 전립선생검
+③ 방광경검사
+④ 자기공명영상
+⑤ 경직장초음파촬영
+답: ②
+PSA수치가 4이상인 경우 반드시 전립선 생검을 해야합니다.
+PSA수치가 상승하는 상황은 '전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검, 전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후' 입니다.
+'PSA수치 or DRE 시행' 둘 중 하나라도 비정상이면 전립선 생검을 해야합니다.
+13번 김철성P 학습부
+8. 진단 ま 19pま21pま⇒ sono시 hypoechoic(거무스름하게 보임)
+<기본 원칙>
+- PSA, DRE 중에 하나만 의심스러우면 초음파(for 조직검사) 시행
+(1) DRE : 불규칙하고 단단한 nodule
+- 감별해야 할 질환: 전립선 결핵, 육아종전립선염, 섬유화된 전립선염, 전립선결석, 직장벽의 정맥결석20pま
+(2) Tumor marker (PSA 3ng/ml↑, ※과거는 4ng/ml↑) Prostate Specific Antigen
+- 전립선 상피세포에서 생성되는 serine protease
+- 정액의 액화에 관여, 반감기는 2~3일
+- prostate가 손상받으면 증가(그런데 그런 경우가 많음)
+- 전립선에 특이적이지만 전립선암에 특이적인 것은 아니다. (★꼭 기억하기!!) 20pま
+- PSA가 상승하는 질환(★꼭 기억하기!!)17ま17,21,22pま王pま
+: 전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검,
+전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후
+- 그래서 biopsy해야 함
+- 다른 질환과 감별하는 방법
+: 나이 보정 참조 범위로 판단, PSA 밀도, PSA 속도, 분자학적 형태로 비교
+(3) 전립선 생검: 초음파(TRUS;transrectal u/s)로 위치확인하면서 생검하는 것 → 확진 17ま
+- PSA 수치가 2.5~4.0ng/ml이상인 경우 (4이상으로 기억하기!)
+- 10~12부위에서 시행, 촉지해서 이상이 있는 부위는 추가적으로 시행
+- 항문을 통해서 하기 때문에 sepsis 위험성 있음 : 예방적 항생제는 반드시 투여 20pま
+- 금기
+: 혈액응고이상, 직장항문 통증, 심한 면역억제상태, 급성전립선염
+20pま- 첫 생검에서 high grade PIN, ASAP (atypical amall acinar proliferation)이 나오면 3~6개월 후 재생검을 한다.
+PIN : Prostatic intraepithelial neoplasia
+DRE, PSA로 전립선암 의심
+Biopsy(TRUS)로 확진 후 MRI, bone scan, CT로 metastasis 확인 (21ま-전립선 생검 및 MRI가 답이었음)
+(4) 영상의학검사
+- 초음파, MRI / CT는 별 효과 없음. 찍지 않는다(Lymph meta 있을 때만)
+- Bone scan: 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+- peripheral zone에서 hypoechoic하게 보임
+원래 하얗게 보여야 정상
+<정상 소견>
+- 오른쪽 위는 하얗게 보이는 seminal vesicle
+- 아래 두 사진은 T2 weighted image에서
+하얗게 보이는 정상 peripheral zone
+(high intensity)
+- 빨간색으로 표시한 부분이 까맣게(low intensity) 보이는 cancer
+*임상적 병기 (몰라도 된다고 하셨습니다.)
+- bone scan에서 시커멓게 보이는 부분
+=> metastasis 의심 가능
+- 그러나 골절, 디스크, stenosis, trauma 있을 때도
+까맣게 보일 수 있음 => 감별 필요
+T1 - 만져지지 않음
+T2 - 만져짐
+T3 - 전립선 넘어서 만져짐
+T4 - 전립선 주위로 퍼진 경우
+52. 이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+38
+다음 중 PSA수치가 증가하는 질환이나 상태가 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+답 :③
+해설)
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+PSA 증가 질환
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번
+36
+(35-36)
+65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA 수치는 7.7ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+상기 환자는 검사 걸과 글리슨 점수 7(4+3)의 전립선암으로 확진되었다. 국소병기결정을 위한 가장 적절한 검사법은?
+① 자기공명영상
+② 컴퓨터단층촬영
+③ 직장초음파촬영
+④ 방광요도경검사
+⑤ 배설성요로조영술
+답: ①
+#김철성P - 전립선암(비뇨기계 종양)
+전립선 암을 진단하는 검사는 PSA 검사, 전립선 생검, 초음파(TRUS), MRI, Bone scane이 있습니다.
+이중 MRI의 경우 암을 포함한 전립선의 크기를 측정하고 주위조직으로 암의 침습정도, 림프절의 전이여부를 알고자 시행합니다. 이는 늘 시행하진 않지만 다음의 경우 시행한다고 합니다.(출처 : 삼성서울병원) - 뼈스캔에서는 정상이지만, 직장수지검사에서 국소적으로 진행된 암이 의심됨
+- 혈청 전립선특이항원(Psa) 수치가 높고 (20ng/ml 이상),전립선 침생검에서 암조직의 분화도가 나쁜 경우
+- 전이의 가능성이 높을 때 골반내 림프절 전이 여부를 판단하기 위해 시행
+환자는 직장수지검사에서 결절이 촉지되지 않았으나 생검 검사 결과 글리슨 점수 7으로 확진되었습니다. 글리슨 점수=가장 많이 나타나는 형태의 등급점수 + 그 다음으로 많이 나타나는 형태의 등급점수
+글리슨 점수 4 이하는 분화도가 좋아 예후가 좋으며, 5-7은 중간 정도이고 8이상은 분화도가 좋지 않습니다. 그러므로 글리슨 점수 7이상은 주변기관으로 침범, 림프절 전이 등과 같이 예후가 좋지 않은 전립선암으로 간주됩니다.
+(출처 : 국가암정보센터)
+따라서 전립선 암의 예후가 좋지않다고 판정되는 환자이므로 MRI를 시행해야 한다고 생각합니다.
+[2] Prostate Cancer
+8. 진단 ま 19pま21pま⇒ sono시 hypoechoic(거무스름하게 보임)
+<기본 원칙>
+- PSA, DRE 중에 하나만 의심스러우면 초음파(for 조직검사) 시행
+(1) DRE : 불규칙하고 단단한 nodule
+- 감별해야 할 질환: 전립선 결핵, 육아종전립선염, 섬유화된 전립선염, 전립선결석, 직장벽의 정맥결석20pま
+(2) Tumor marker (PSA 3ng/ml↑, ※과거는 4ng/ml↑) Prostate Specific Antigen
+- 전립선 상피세포에서 생성되는 serine protease
+- 정액의 액화에 관여, 반감기는 2~3일
+- prostate가 손상받으면 증가(그런데 그런 경우가 많음)
+- 전립선에 특이적이지만 전립선암에 특이적인 것은 아니다. (★꼭 기억하기!!) 20pま
+- PSA가 상승하는 질환(★꼭 기억하기!!)17ま17,21,22pま王pま
+: 전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검,
+전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후
+- 그래서 biopsy해야 함
+- 다른 질환과 감별하는 방법
+: 나이 보정 참조 범위로 판단, PSA 밀도, PSA 속도, 분자학적 형태로 비교
+(3) 전립선 생검: 초음파(TRUS;transrectal u/s)로 위치확인하면서 생검하는 것 → 확진 17ま
+- PSA 수치가 2.5~4.0ng/ml이상인 경우 (4이상으로 기억하기!)
+- 10~12부위에서 시행, 촉지해서 이상이 있는 부위는 추가적으로 시행
+- 항문을 통해서 하기 때문에 sepsis 위험성 있음 : 예방적 항생제는 반드시 투여 20pま
+- 금기
+: 혈액응고이상, 직장항문 통증, 심한 면역억제상태, 급성전립선염
+20pま- 첫 생검에서 high grade PIN, ASAP (atypical amall acinar proliferation)이 나오면 3~6개월 후 재생검을 한다.
+PIN : Prostatic intraepithelial neoplasia
+DRE, PSA로 전립선암 의심
+Biopsy(TRUS)로 확진 후 MRI, bone scan, CT로 metastasis 확인 (21ま-전립선 생검 및 MRI가 답이었음)
+(4) 영상의학검사
+- 초음파, MRI / CT는 별 효과 없음. 찍지 않는다(Lymph meta 있을 때만)
+- Bone scan: 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+- peripheral zone에서 hypoechoic하게 보임
+원래 하얗게 보여야 정상
+<정상 소견>
+- 오른쪽 위는 하얗게 보이는 seminal vesicle
+- 아래 두 사진은 T2 weighted image에서
+하얗게 보이는 정상 peripheral zone
+(high intensity)
+- 빨간색으로 표시한 부분이 까맣게(low intensity) 보이는 cancer
+*임상적 병기 (몰라도 된다고 하셨습니다.)
+- bone scan에서 시커멓게 보이는 부분
+=> metastasis 의심 가능
+- 그러나 골절, 디스크, stenosis, trauma 있을 때도
+까맣게 보일 수 있음 => 감별 필요
+T1 - 만져지지 않음
+T2 - 만져짐
+T3 - 전립선 넘어서 만져짐
+T4 - 전립선 주위로 퍼진 경우
+<21년도, 20년도 기출 동일>
+52
+-53
+53. 상기환자는 10년 후 골반골전이가 있는 전립선암으로 확인되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ②
+40
+상기환자는 국소전립샘암(T1c)으로 확진되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+41
+41. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는?
+① 골
+② 폐
+③ 간
+④ 뇌
+⑤ 신장
+답 : 1) 골
+16-79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+답: 2)호르몬치료
+37
+72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0-2.5cm 크기의 유두상 종물이 관찰되었다.
+상기환자에서 시행해야 할 가장 적절한 치료는?
+① 면역치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 경요도방광종양절제술
+답: ⑤
+무통성의 육안적 혈뇨는 방광암의 주요증상입니다. 거기에 흡연과 72세 나이는 방광암을 의심하게하는 단서입니다. 방광암은 초기진단시 70~80%가 비근육침습암입니다. 크기도 3cm가 넘지 않으므로 위험인자일 확률이 낮습니다.
+비근육 침습암의 치료로는 경도적 방광종양절제술(TUR-BT)를 시행합니다.
+[1] Bladder Cancer
+⑥ bladder biopsy
+1. 방광암의 최종진단은 병리학적 확진이 필수적
+2. 방법: 방광경검사 도중에 조직의 일부 채취. 요즘에는 마취 하에 TUR(transurethral resection), 경요도절제술으로 완벽하게 절제
+3. TURBT는 돌출된 종양과 함께 근육층까지 절제하여 병리검사를 시행해야 한다.
+근육 침범여부에 따라 예후와 치료방법 결정
+4. TURB는 진단과정이지만 NMIBC의 경우 치료과정이다.
+5. TURB후 무작위 생검은 논란의 대상이나 부분방광절제술이 예정되어 있거나, 요세포검사에서 암세포가 검출되나 방광경검사에서 종양이 보이지 않거나 비근침습방광암만 있는 경우에 시행한다.
+✱ cytoscopy시, papillary mass는 산호초처럼 보임
+-muscle침투시 radical surgery한다.
+<21년도, 20년도, 17년도 기출 동일>
+38
+72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0-2.5cm 크기의 유두상 종물이 관찰되었다.
+수술 후 조직검사에서 방광의 고유층(lamina propria)를 침범하고 상피내암종을 동반한 방광암으로 확진되었다. 이 환자의 재발을 방지하기 위한 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 방광내 BCG 주입법
+답: ⑤
+#김철성P- 방광암(비뇨기계 종양)
+작년도 문제와 똑같이 내셨습니다.
+고유층을 침범한 방광암은 T1입니다.
+재발을 방지하기 위해 TUR과 함께 intravesical BCG(immunotherapy)나 항암제를 주입해야 합니다.
+[1] Bladder Cancer
+⑫ treatment
+치료법
+(1) TUR-BT (transurethral resection of the bladder tumor, 경도적 방광종양절제술) 17,21ま21pま
+- T1인 경우는 1달 정도 후에 다시, Re-TUR-BT
+(2) TUR-BT + intravesical BCG (immunotherapy) or intravesical chemotherapy 21ま 21pま
+- 위험도가 증가한 경우, 방광 안에 BCG나 항암제 주입
+- (1), (2)는 muscle 침범 안할 때 치료
+(3) radical cystectomy with urinary diversion
+a. adjuvant chemotherapy
+b. neoadjuvant chemotherapy
+chemotherapy는 술전이나 술후에 시행
+- 근육 침범 안 했어도, BCG 불응성, 림프혈관 침범, 방광 or 전립선요도의 CIS 동반 시 early radical cystectomy 시행
+- radical cystectomy + PLND (pelvic lymph node dissection) + urinary diversion (창자 이용해서 대용 방광)
+: radical cystectomy의 기본
+- partial cystectomy
+: 방광의 dome 쪽, lateral 쪽, 멀리 떨어져 있을 경우는 일부분만 절제
+- adjuvant chemotherapy (미리 항암 치료 or 수술 후 항암치료) + radical cystectomy
+- bladder preserving therapy
+: 나이가 많거나, 합병증 많을 때, 근 층 침범이 얕을 때, 전신 마취 금기일 때
+→ complete TUR + chomotherapy + irradiation
+: radiotherapy, chemotherapy, immunotherapy도 가능
+(4) systemic chemotherapy 전이되었을 때
+(5) radiotherapy 혈뇨나 pain 있을 때
+(6) immunotherapy: immune checkpoint inhibitor 최근 많이 시행, 전이되었을 때
+(7) combination therapy
+④ 다른 장기로 전이 했을 때 : 17pま
+- systemic chemotherapy, radiotherapy, immunotherapy, 앞에 3개 묶어서 combination therapy
+- Immunotherapy : immune checkpoint inhibitor (약물 종류는 몰라도 되고, 전이되었을 때 면역 치료가 중요한 역할을 한다는 것만 알아두라고 하셨습니다.)
+⑤ Neoadjuvant chemotherapy, Adjuvant chemotherapy, RT, PDT, intravesical chemotherapy
+2. cancer의 stage에 따른 치료법
+(1) Treatment of non-muscle invasive bladder cancer(NMIBC)
+1) TUR-BT
+2) ReTUR-BT
+3) Intravesical chemotherapy or immunotherapy
+4) early radical cystectomy: 초고위험도 NMIBC
+적응증: BCG불응성, 미세유두성 조직변이, 림프혈관 침범, 방광 or 전립선 요도의 상피내암종CIS 동반
+5) radiotherapy
+TUR-BT를 하고, 방광에 약물 집어 넣는다!
+(2) Tx. of muscle invasive bladder cancer(MIBC)
+1) Radical cystectomy + PLND + urinary diversion
+2) Partial cystectomy + PLND
+3) Neoadjuvant chemotherapy + Radical cystectomy
+4) Radical cystectomy + Adjuvant chemotherapy
+5) Bladder preserving therapy: complete TUR+concomitant chemotherapy & irridiation
+6) Radiotherapy
+7) Chemotherapy
+8) Immunotherapy
+** PLND: Pelvic Lymph Node Dissection
+근육 침범하면 radical cystectomy 한다
+(3) Tx. of metastatic bladder cancer
+1) systemic chemotherapy
+2) immunotherapy: immune checkpoint inhibitor
+a. PD-1 inhibitor: pembrolizumab, Nivolumab
+b. PD-L1 inhibitor: atezolizumab, Avelumab, Durvalumab
+c. CTLA-4 inhibitor: Ipilimumab, Tremelimumab
+전이되면 chemotherapy하고, 최근에는 immunotherapy한다
+<21년도, 20년도, 19년도, 18년도 기출 동일>
+39
+70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+이 남자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 소변검사
+② 증상점수
+③ 압력요류검사
+④ 직장손가락검사
+⑤ 혈청전립샘 특이항원
+답: ③
+#김철성P- BPH(비뇨기계 종양)
+환자는 70세에 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 보입니다. 이로 미루어보아 BPH가 의심됩니다. 다음 5가지로 진단합니다.
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) 환자 호소 증상을 점수화
+. mild: 0~7, moderate: 8~9, severe: 20~35
+요류측정은 위 초기평가요소 5가지에 속하지 않으므로 답은 ③입니다
+[1] BPH
+5. 진단 (초기평가요소;Initial evaluation 5가지) 17,21ま王pま
+※ 필수검사 5가지
+- Medical History: 타질환과의 D/D 및 R/O을 위해서(ex. trauma, 수술, foley, stone 등)
+- DRE (직장수지검사) & Focused P/Ex & focused P/ex
+- U/A (소변검사): Hematuria/Pyuria 확인을 위해서
+- PSA in select patients: 전립샘 항원 검사 (cancer rule out 용) (PSA>3ng/dl: 전립샘암 의심)
+- IPSS(international prostate symptom score), 환자가 호소하는 증상을 점수화 17pま
+mild: 0~7, moderate: 8~9, severe: 20~35 (8점부터 치료 필요)
+※ 그러고 나서 옵션으로 하는 테스트(더 감별하려고); Optional diagnostic test
+- Uroflometry (요속측정)
+- PVR (배뇨후 잔뇨측정) ; post-void residual (PVR) urine test
+- Pr-flow study (방광내압-요속측정)
+- Cystoscopy (방광경)
+- TRUS (transrectal US, 경직장초음파)
+방광에 날개 모양으로 나타남
+6시 방향은 verumontanum(정구)
+양측에 보이는 것은 요도점막
+이 뒤가 전립선
+<21년도, 20년도, 19년도 기출 동일>
+45
+45. 70세 남자가 야간뇨, 빈뇨, 약한 요흐름 등의 하부요로 증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정 약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 증상점수
+② 소변검사
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 형청전립샘특이항원
+답 : 3번 잔뇨검사
+13-53~54. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의 하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+13-53. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+ⓛ 소변검사
+② 증상점수
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+40
+70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+상기 환자는 경직장초음파검사에서 전립선 용적은 40g이었으며 혈청 PSA치는 1.5ng/ml 였다. 이 환자에게 전립선 수술을 하고자 한다. 전립선 수술의 적응증이 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+답:
+#김철성P- 방광암(비뇨기계 종양)
+그동안 세트 문제였던 문제와 다른 문제가 나왔지만 교수님께서 중요하다고 하셔서 학습부에 pま 표시된 부분에서 나왔습니다. 물론 수업시간에서 한 적응증에 없는 것도 많지만 감염과 폐쇄의 기준으로 보면 답은 쉽게 고를 수 있습니다.
+다음은 아산병원 홈페이지 참고자료로 이것을 보면 감염과 폐쇄가 발생하는 경우 수술을 적용을 할 수 있다고 확인할 수 있습니다.
+[1] BPH
+7. Tx 치료 13ま, 17pま
+➃ surgical therapy 17pま ⇒시험에 반드시 낸다고 하심 17ま 18pま19pま
+- 수술의 적응증 21pま(시험에 잘 나옵니다)
+refractory urinary retention
+recurrent gross hematuria
+recurrent UTI
+bladder stone
+large bladder diverticula
+renal insufficiency
+약물 치료에 반응 안 할 경우
+a. TURP: 가장 많이 시행하는 수술
+b. TUIP: incision. 작을 때.
+c. open prostatectomy : “감자 캔다” (b, c는 요즘 잘 안 함)
+※ TURP의 단점은 역행성 사정(Retrograde Ejaculation)이 생기는 것임
+21, 22: TURP 혹은 laser 하는데 요즘은 laser 많이 한다.
+1. 교감신경자극제
+2. 부교감신경자극제
+3. 알파교감신경차단제
+4. 베타교감신경차단제
+5. 5-알파 산화효소억제제
+4 - 5. 75세 남자가 급성요폐를 주소로 내원하였다. 경직장수지검사 상 전립선이 30g정도 커져있었다.
+5. 응급처치 후 원할한 배뇨를 위해서 상기 환자에게 투여할 적절한 약제는?
+① 항생제
+② 베타차단제
+③ 알파차단제
+④ 테스토스테론
+⑤ 5-알파환원효소제
+<21년도 기출문제>
+70
+(70-71) 65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA수치는 7.7 ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+이 환자의 적절한 다음 검사는?
+① 요세포검사
+② 전립선생검
+③ 방광경검사
+④ 자기공명영상
+⑤ 경직장초음파촬영
+답 : ②
+환자는 Tumor marker인 PSA 수치가 3ng/ml이상인 상태입니다. 이는 전립선에 특이적이지만 전립선암에 특이적인 지표는 아니므로 전립선암 확진을 위한 검사가 필요합니다.
+확진을 위해선 초음파를 보면서 위치 확인 및 전립선을 생검해야 합니다.
+늘 기출되었던 내용의 문제이므로 확실하게 개념을 알아야합니다
+(2) prostate cancer (peripheral zone 75%, 예후 좋은 편)
+1. 역학 (올해 처음 언급!)
+(1) 서구 선진국에서 남성암 중 발생률이 가장 높은 암
+(2) 2017년 우리 나라 12,797명 (전체 장기별 상대 빈도는 10%), 10만명당 29명, 전체 남성암 중 4위
+(3) 5년 생존율 : 94%
+2. 원인 19pま
+(1) 유전적 원인
+- 약 10%의 전립선암이 유전성향이 있다.
+- 가족력이 있는 경우 발생 위험도가 높다. (+나이가 들수록 발생 위험도 증가)
+(2) 내인인자
+- 나이 (많을수록)
+- 흑인>백인>아시아인
+(3) 환경인자
+- 고지방의 섭취
+(4) 기타
+- 흡연
+3. 전립선암의 선별검사 (Screening)
+(1) 전립선암 선별검사로 전립선암의 사망률을 줄일 수 있느냐에 대한 논란이 있음.(빨리 발견하지만 과잉치료)
+(2) 선별검사의 지침
+- 50세 이상 : DRE, PSA 검사
+- 가족력 있으면 40세 이상부터 DRE, PSA 검사
+4. 전립선암의 병리, Pathology (올해 처음 언급!)
+(1) 정상 전립선은 섬유세포와 근섬유로 된 기질 (fibromuscular stroma) + glandular epithelium
+(2) 전립선암은 glandular epithelium에서 발생
+(3) 95%가 선암 = adenocarcinoma
+(4) 70~80%는 말초대, peripheral zone 21pま에서 발생 : rectal exam 중요
+(5) 10~20%는 이행대, 나머지 5%는 중심대에서 발생
+5. Grading & Staging 17pま
+① Gleason grading system - 암의 병기, 예후와 연관이 있음. 21pま 조직 소견이 중요하다!
+- 전립선의 세포 형태를 분화도가 제일 좋은 1등급부터 가장 나쁜 5등급까지 나눈다.
+- 암조직에서 가장 많이 나타나는 Gelason 등급과, 그 다음으로 많이 나타나는 등급을 합쳐 표시한다. (10점 만점) ; 높을수록 예후 안 좋음.
+ex) 5+3 은 분화도 나쁜 조직이 더 많다는 것이고, 3+5는 분화도 좋은 조직이 많다는 것.
+ex) group5 : 9점보다 큰 경우. 악성도가 심한 것이다.
+② Staging에서 T1c일 경우 DRE에서 hard하게 만져지면 무조건 biopsy
+6. 전립선암의 진행양상
+(1) 전이방법은 직접침범, 혈관 및 림프관
+(2) 림프절전이는 폐쇄림프절, 특히 골반 내 림프절에서 가장 많이 관찰된다.
+(3) iliac, presacral, periaortic lymph node침범이 흔하다.
+(4) 몸통뼈대계 (axial skeletal system), 즉 뼈가 흔한 전이 장소로, 요추 부위가 가장 흔하다.
+(5) 그 외에 대퇴골, 골반, 흉추, 늑골 흉골, 두개골 쇄골 순서로 침범 가능.
+(6) 뼈 전이 병소는 특징적으로 osteoblastic 양상
+- 골절 많고, 척추 침범에 의해 척수 압박으로 하지 마비도 가능
+(7) 장기 : 폐, 간, 부신 등으로 전이도 많음.
+<*Metastasis 핵심>
+1. Hematogenous metastasis
+- bone 18ま21pま
+2. Lymphatic spread 21pま
+- obturator lymph node로 가장 많이 감!
+3. 장기
+- lung
+7. 증상/ 징후 / 검사실 소견
+(1) 초기단계 17pま
+- asymptomatic 무증상 (전이가 일어나야 증상 발현) 21pま
+: periperal zone에 생기기 때문에 요도와 관계 X
+- elevated PSA level (PSA의 상승)( 수치상승을 보고 전립샘암인가? 의심!! 하고 확진검사 필요!)
+- incidentally nodule on rectal exam (직장에서 우연히 결절이 발견됨)
+- incidentally discovered cancer on pathologic exam of BPH (BPH 검사에서 우연히 발견됨)
+(2) 증상이 나타나면 국소적 진행 또는 먼곳 전이의 가능성을 시사한다.
+- 방광 출구 폐쇄, 지연, 혈뇨, 요실금, 뼈의 통증, 손발저림, 다리약화 <incontinence, impotence>
+(3) 뼈통증 : 뼈전이
+(4) 직장수지검사 : 결절 촉지
+(5) 말기 척수 침범 시 마비
+(6) 검사실 소견
+-PSA가 대부분 상승
+8. 진단 ま,19pま21pま⇒ sono시 hypoechoic
+<기본 원칙>
+- PSA, DRE 중에 하나만 이상이 있어도 조직 검사를 한다.
+(1) DRE : 불규칙하고 단단한 nodule
+- 감별해야 할 질환 : 전립선 결핵, 육아종전립선염, 섬유화된 전립선염, 전립선결석, 직장벽의 정맥결석20pま
+(2) Tumor marker (PSA 3ng/ml ↑, ※과거는 4ng/ml ↑)
+- 전립선 상피세포에서 생성되는 serine protease
+- 정액의 액화에 관여, 반감기는 2~3일
+- 전립선에 특이적이지만 전립선암에 특이적인 것은 아니다. (★꼭 기억하기!!) 20pま
+- PSA가 상승하는 질환 (★꼭 기억하기!!)ま, 17pま 17ま21pま(2021 – 아래의 4가지 언급)
+: 전립선암, BPH, 전립선염, 전립선허혈, 급성요폐, 사정 직후, TURP, 전립선 생검, 전립선 마사지, 직장수지검사, 경직장초음파 등 여러 처치나 검사 후
+- 다른 질환과 감별하는 방법
+: 나이 보정 참조 범위로 판단, PSA 밀도, PSA 속도, 분자학적 형태로 비교
+(3) 전립선 생검 : 초음파(TRUS;transrectal u/s)보면서 위치확인하면서 생검하는 것 → 확진 17ま
+- PSA 수치가 2.5~4.0ng/ml이상인 경우 (4이상으로 기억하기!)
+- 10~12부위에서 시행, 촉지해서 이상이 있는 부위는 추가적으로 시행
+- 항문을 통해서 하기 때문에 sepsis 위험성 있음 : 예방적 항생제는 반드시 투여 20pま
+- 금기
+: 혈액응고이상, 직장항문 통증, 심한 면역억제상태, 급성전립선염
+20pま- 첫 생검에서 high grade PIN, ASAP (atypical amall acinar proliferation)이 나오면 3~6개월 후 재생검을 한다.
+PIN : Prostatic intraepithelial neoplasia
+(4) 영상의학검사
+- 초음파, MRI / CT는 별 효과 없음. 찍지 않는다(Lymph meta 있을 때만)
+- Bone scan : 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+- (옆의 세 사진) : 빨간색으로 표시한 부분이 low intensity, 까맣게 보이는 cancer
+- peripheral zone에서 hypoechoic하게 보임.
+<정상 소견>
+- 오른쪽 위는 하얗게 보이는 seminal vesicle
+- 아래 두 사진은 T2 weighted image에서 high intensity, 하얗게 보이는 정상 peripheral zone
+*임상적 병기 (몰라도 된다고 하셨습니다.)
+T1 - 만져지지 않음
+T2 - 만져짐
+T3 - 전립선 넘어서 만져짐
+T4 - 전립선 주위로 퍼진 경우
+9. 치료
+- bone scan에서 시커멓게 보이는 부분으로 metastasis 의심 가능
+- 그러나 골절, 디스크 있을 때도 이렇게 보일 수 있음.
+<Prostate cancer clinical state>
+1. T1, T2(초기) - 수술, 방사선 치료 중 하나 (결과는 비슷)
+2. 재발했다면? 혹은 주위 조직으로 파급? (=biochemical relapse, biochemical failure : PSA가 증가함)
+(1) 전이 없음: 호르몬 치료, 방사선 치료
+(2) 전이 있음: 호르몬 치료
+→ 호르몬 치료에 resistant 해지면서 death 로 이어짐.
+(1) 국소 전립샘암, localized prostate cancer (Tis, T1, T2)
+- 주의 깊게 관찰(watchful waiting) : 노인, 다른 질환이 있음, 잘 분화된 전립샘암
+- active surveillance
+: 환자가 확진 되었는데 수술을 원하지 않을 때 → 정기적으로 biopsy , 상태가 크게 안 좋아지면 그 때 수술
+- radical prostectomy : best, 싹제거 (장기+주위 LN까지 제거)
+: 수술적응증 → 여명이 10년이상 남은 사람, 다른 합병증 없음, 국소 암일 경우
+- Radiotherapy(RT) : 수술의 적응증이 안되고 신체가 약할 때 (건강할 땐 아닙니다!)ま
+- 냉동요법 (cryotherapy)
+- 미세수술(로봇수술)
+- chemotherapy
+(2) 국소적으로 진행된 암, locally advanced prostate cancer (T3)
+(전립선 밖으로 살짝 침범)
+- 수술적치료 시 수술 전 호르몬요법이나 방사선치료를 병용
+- 방사선치료 하고 있었을 경우 호르몬 요법 병행
+(3) 근치국소치료 후 재발된 전립선암, recurrence after definitive local therapy
+- 수술 후 재발된 전립선 암 : 방사선치료, 호르몬치료
+- 방사선치료 후 재발된 전립선 암 : 호르몬 치료
+21pま 21년: 기본적으로 수술, 수술원하지 않으면 방사선치료 (결과는 별 차이 없다)
+좀 더 진행이 된 경우에는 수술보다는 방사선치료 + 호르몬치료
+(4) 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+<Initial endocrine therapy>
+1. surgical resection : orchiectomy (고환적출술)
+2. LHRH agonist 또는 antagonist
+3. anti-androgen
+4. 3~5년만 효과가 있음.
+- 초기 내분비 치료 : 호르몬 치료로 에스트로겐 주입(길항작용)
+(남성 호르몬을 제거)=antiandrogen, 남성호르몬 제거치료시 뼈전이 감소 & PSA 감소 내분비치료, 즉 호르몬 치료가 안되면, chemotherapy한다
+-> chemotherapy안되면 target therapy, androgen 표적치료한다
+- 호르몬 치료에 듣지 않는 전립샘암 : chemotherapy or target therapy
+(5) 거세저항성전립선암, castration-resistant prostate cancer (CRPC) (20: 올해 처음 언급!)
+- systemic chemotherapy(기본)
+- 2nd generation anti-androgens
+- 면역치료
+- targeted therapy ; 전립선암이 발생하는 과정을 차단. 특히 호르몬 치료에 안 들었을 때 사용.
+- palliative therapy (증상치료)
+20년도 기출 동일합니다
+<19년도>
+52-53
+65세 남자가 종합검진 결과 PSA가 5.23ng/mL로 비뇨기과에 내원하였다. 요검사상 특이소견은 없었고 직장수지검사에서도 결절은 만져지지 않았다.
+52. 이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+<18년도>
+38
+다음 중 PSA수치가 증가하는 질환이나 상태가 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+해설)
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+PSA 증가 질환
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번
+71
+(70-71) 65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA수치는 7.7 ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+이 환자의 적절한 다음 검사는?
+① 자기공명영상
+② 컴퓨터단층촬영
+③ 직장초음파촬영
+④ 방광요도경검사
+⑤ 배설성요로조영술
+답 : ①
+#김철성P - 전립선암(비뇨기계 종양)
+전립선 암을 진단하는 검사는 PSA 검사, 전립선 생검, 초음파(TRUS), MRI, Bone scane이 있습니다.
+이중 MRI의 경우 암을 포함한 전립선의 크기를 측정하고 주위조직으로 암의 침습정도, 림프절의 전이여부를 알고자 시행합니다. 이는 늘 시행하진 않지만 다음의 경우 시행한다고 합니다.(출처 : 삼성서울병원) - 뼈스캔에서는 정상이지만, 직장수지검사에서 국소적으로 진행된 암이 의심됨
+- 혈청 전립선특이항원(Psa) 수치가 높고 (20ng/ml 이상),전립선 침생검에서 암조직의 분화도가 나쁜 경우
+- 전이의 가능성이 높을 때 골반내 림프절 전이 여부를 판단하기 위해 시행
+환자는 직장수지검사에서 결절이 촉지되지 않았으나 생검 검사 결과 글리슨 점수 7으로 확진되었습니다. 글리슨 점수=가장 많이 나타나는 형태의 등급점수 + 그 다음으로 많이 나타나는 형태의 등급점수
+글리슨 점수 4 이하는 분화도가 좋아 예후가 좋으며, 5-7은 중간 정도이고 8이상은 분화도가 좋지 않습니다. 그러므로 글리슨 점수 7이상은 주변기관으로 침범, 림프절 전이 등과 같이 예후가 좋지 않은 전립선암으로 간주됩니다.
+(출처 : 국가암정보센터)
+따라서 전립선 암의 예후가 좋지않다고 판정되는 환자이므로 MRI를 시행해야 한다고 생각합니다.
+학습부 내용상 교수님은 CT를 언급하지 않으셨습니다. 하지만 조사 결과 CT도 MRI와 함께 침습정도, 전이여부를 알고자 시행할 수 있다고 합니다. 문제를 풀어보시고 교수님께 질문드려보세요!
+70번 이론 참고해주세요!
+<20년도 기출>
+<2019 기출>
+73
+(72-73) 65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA수치는 7.7 ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+상기 환자는 검사 결과 글리슨점수 7(4+3)의 전립선암으로 확진되었다. 국서병기결정을 위한 가장 적절한 검사법은?
+① 자기공명영상
+② 컴퓨터단층촬영
+③ 직장초음파촬영
+④ 방광요도경검사
+⑤ 배설성요로조영술
+답 : ①
+16-79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+52
+-53
+53. 상기환자는 10년 후 골반골전이가 있는 전립선암으로 확인되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ②
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+답: 2)호르몬치료
+<18-2Q 기출>
+40
+상기환자는 국소전립샘암(T1c)으로 확진되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+41
+41. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는?
+① 골
+② 폐
+③ 간
+④ 뇌
+⑤ 신장
+답 : 1) 골
+72
+(72-73) 72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0 – 2.5 cm 크기의 유두상 종물이 관찰되었다.
+이 환자에서 시행해야 할 가장 적절한 치료는?
+① 면역치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 경요도방광종양절제술
+답 : ⑤
+무통성의 육안적 혈뇨는 방광암의 주요증상입니다. 거기에 흡연과 72세 나이는 방광암을 의심하게하는 단서입니다. 방광암은 초기진단시 70~80%가 비근육침습암입니다. 크기도 3cm가 넘지 않으므로 위험인자일 확률이 낮습니다.
+비근육 침습암의 치료로는 경도적 방광종양절제술(TUR-BT)를 시행합니다.
+(1) bladder cancer (M/C) 17pま (60대 남성/흡연/무증상혈뇨) ⇒어디를 침범하느냐에 따라 예후가 달라짐
+1. Epidemiology
+(1) 2017년 방광암 발생수 : 4,379명 (총 암 발생자의 2% 정도), 10만명당 8.5명
+(2) 남성에서 4배 많음 (남성 3,525명, 여성 854명)
+(3) 연령별 발생수 : 70대>60대>80대
+(4) 조직학적으로 상피암종이 93.6%이고
+이 중 이행상피세포암이 89.8% (m/c) 17Pま
+- 한국의 비뇨기계 종양 중 m/c (미국에서는 2위)
+< 한국에서 호발하는 요로계 종양순위 >
+no.1 전립선
+no.2 방광암
+no.3 신장암
+no.4 고환암
+- 재발 잘하고 뿌리가 깊은 방광암
+2. Risk factor
+① cigarette smoking : case 문제에서 담배! 나이! 혈뇨! 있으면 방광암 의심!!17Pま21pま
+② occupational exposure : chemical dye, rubber, petroleum, leather, printing worker
+③ cyclophosphamide (항암제)
+④ artificial sweetener
+⑤ physical trauma : infection, instrument(기구
+), calculi
+⑥ genetic factors
+3. 증상
+① 육안상 또는 현미경상 17,20,21pま무통성의 혈뇨 : 85~ 90% ; 가장 중요한 증상
+- 가끔 나타날 수도 있고(어쩌다 한번 나옴), blood clot이 보일 수도 있음
+cf. 17pま 21pま무통성의 혈뇨일 경우 의심해야 할 병 (malignant 여부를 확인해야 함)
+no.1 : 방광암
+no.2 : 신장암
+② Bladder irritation symptom : frequency, urgency, dysuria (특이 CIS가 있는 경우 잘 나타남)
+- 일반적인 치료에 잘 낫지 않는 방광염의 경우 요세포 검사와 방광경 검사를 시행하여 방광암을 감별해야 한다.
+③ metastatic symptom : bone pain, flank pain
+4. Laboratory findings ; 검사실 검사 >> 100% 신뢰할 수 없다
+- routine testing : 혈뇨, 농뇨
+- urine cytology : 분화도가 좋은 종양은 위양성률과 위음성률이 높음.
+- 소변에서 tumor marker 검사 : NMP22, BTA
+- IVP : 과거에 많이 사용
+- US : 방광에 소변이 있어야 함
+5-(1) Cystoscopy (방광경) : 방광암 확진, 매우 중요! 19,20,21pま
+1. 내시경으로 방광과 요도를 직접 관찰
+2. 요관도 관찰하여 혈뇨 여부 확인
+3. 종양이 발견되면 종양의 모양, 크기, 위치, 범위 확인이 매우 중요
+4. 유두상종양(papillary tumor)는 비근침습암(non-muscle invasive),, 초기 종양인 경우가 많고,
+편평형, sessile type(목 없는 형)은 근육침습암의 가능성이 높다.
+5. 적색의 양탄자 양상(velvety)의 점막 병변은 상피내암종(CIS)에서 볼 수 있다.
+1. 왼쪽 : 빨간색 동그라미 방광암
+2. 오른쪽 : papillary tumor 모식도, 안쪽에 혈관이 자라는 모습.
+5-(2) Bladder biopsy
+- 방광암의 최종진단은 병리학적 확진이 필수적.
+- 과거 : 방광경검사 도중에 조직의 일부 채취, 현재 : 마취 하에 TUR(transurethral resection), 경요도절제술으로 완벽하게 절제
+- 경요도절제술로 돌출된 종양과 함께 근육층까지 절제하여 병리 검사 시행해야 한다. (근육 침범 여부에 따라 예후, 치료방법 결정)
+- TURB(transurethral resection of the bladder)는 진단 과정이면서 치료 과정.
+✱ cytoscopy시, papillary mass는 산호초처럼 보임
+cytoscopy대신 할 수 있는 것이 TUR (Transurethral Resection)
+(요즘엔 mass보이면 biopsy안하고 TUR한다. 방광암,BPH일 때 시행)
+- muscle침투시 radical surgery한다.
+6. Imaging diagnosis
+- 방광경으로 mass 확인하고, 근육 침범 여부 확인 → Staging 시작
+- IVP (조영제, 금식으로 요즘 잘 안함)
+- 초음파 검사(첫검사) ; 여기서 암 확인되면 → CT : 암의 크기, 위치, 다른 장기 전이 여부 확인, staging 결정
+- MRI : CT와 비슷
+- Bone scan, chest X-ray, PET-CT : 전이 여부 확인
+p.s.: 방광암 → 확진하고 수술 or 수술하고 확진함
+왜? 방광에서 발생하는 암의 90% 는 malignant 하니까 이상하면 떼놓고 조직검사해서 암이였구나 하는 경우가 많다(임상에서는).
+7. Histopathology
+(1) 방광암의 약 98%는 상피암종으로 대부분은 요로상피암종이다.
+(2) 유두상 요로상피암종 - 예후 좋음
+(3) 상피내암종 - 예후 나쁨 ; 근침습방광암으로 진행하는 경향이 강하여, 적극적 치료와 관찰이 요구된다.
+(4) 세포분화도가 재발이나 병기 진행, 예후와 관련이 있음
+- 저악성 유두상요로상피종양 : papilary urothelial neoplasm of low malignant potential
+- 저등급 유두상요로상피암종 : low grade papillary urothelial ca.
+- 고등급 유두상요로상피암종 : high grade papillary urothelial ca.
+8. Stage 19pま 21pま
+17ま 21pま
+muscle층을 기준으로,
+1. non-muscle invasive cancer (Ta, T1)
+2. muscle invasive cancer (T2이상)
+- Ta, T1까지는 TUR + BCG(or 항암제)
+- T2~T4는 radical cystectomy
+cf) 방광을 드러내고 인공방광을 넣어줄 때,
+- ileum, colon, stomach을 사용함
+CIS : 점막에만
+Ta : 점막에 있는데 papillary 모양
+T1 : submucosa 침범
+T2 : 근육 침범
+T3 : 근육층 넘어서 지방층도 침범
+T4 : 주위 장기로 침범한 것
+◯ superficial cancer17pま,11ま
+- Tis : carcinoma in situ
+- Ta : mucosa
+- T1 : submucosa
+- T2 : Muscle
+9. Characteristics and Natural history
+(1) 방광암의 중요한 특성은 재발과 진행이다. : 특히 분화도가 낮고, 병기가 높을 때
+(2) 세포분화도와 병기는 재발, 진행, 생존율에 깊은 연관이 있다.
+(3) 저분화도 암은 침윤암으로 잘 진행하지 않지만 고분화도암은 침윤암으로 잘 진행.
+(4) 림프절 전이 많을수록 병기 높아짐
+(5) 방광암은 초기 진단 시 70~80%는 비근육침습암. : 상피내암종, Ta, T1이 해당된다.
+(6) 비근육침범암의 위험인자 : 다발성, 3cm 이상 크기, 상피내암종일 때, 재발 또는 조기 재발 20,21pま
+→ 재발, 근육 침범 가능, 예후 안 좋고 생존율 낮아짐
+(7) 처음 방광암으로 진단된 환자의 15~20%는 근육침습암으로 예후가 안 좋음.
+(8) 근육침습암의 50%에서 미세한 전이가 동반되어 있음.
+(9) 방광암의 재발은 병력, 세포분화도, 수와 크기와 관련이 있다.
+(10) 재발은 진단 후 첫 1~2년에 흔히 나타난다.
+(11) 재발의 위험인자 : T1이상, multiple(>4개), large(>3cm), high grade tumor, CIS, sever dysplasia 20pま
+재발이 자주 일어나면 비근육침습암임에도 불구하고 radical cystectomy 할 수도 있다.
+방광의 음영 결손 (전형적 소견)
+- 두껍고 목이 없는 방광암 (두꺼운 빨간색 동그라미)
+- 이런 sessile type의 종양은 측벽에 있을 때, 요관 구를 막아버림 + muscle 침범 많음
+(오른쪽 신장에서 조영제가 내려오지 않는 모습)
+- 병기 높은 상태
+- 요관부를 종양이 막아버려서, 조영제가 들어오는 모습이 안 보임.
+왼쪽은 정상의 모습
+Invasive sessile type
+- 오른쪽이 예후가 더 좋다.
+(papillary type이라 그런 것 같습니다.)
+(정상) CT 누워서 찍으니까 조영제가 아래에 차서 저렇게 보임.
+* Risk stratification for NMIBC (non muscle-invasive bladder cancer)
+1. low risk
+2. intermediate risk
+3. high risk
+- high grade, T1 이상
+- 재발 잦음, high grade Ta, 크기 3cm이상
+- CIS인 경우
+- BCG (면역치료 약물이라고 합니다.) 치료 했는데 실패한 경우
+- Lymphovascular invasion
+- Prostatic urethra를 침범한 경우
+9. Treatment
+① TUR-BT (transurethral resection of the bladder tumor) - 경도적 방광종양절제술 17ま21pま
+- T1인 경우는 1달 정도 후에 다시, Re-TUR-BT
+② TUR-BT + intravesical BCG (immunotherapy) or intravesical chemotherapy 21pま
+- 위험도가 증가한 경우, 방광 안에 BCG나 항암제 주입
+- ➀,➁는 muscle 침범 안할 때 치료
+③ early radical cystectomy > 미리 전이를 막음
+- 초고위험도 NMIBC
+- 적응증 : BCG 불응성, 미세유동성 조직 변이, 림프 혈관 침범, 방광 or 전립선 요도의 상피내암종 동반
+④ radiotherapy
+⑤ 근침범 했을 때 : Radical cystectomy with urinary diversion
+- 근육 침범 안 했어도, BCG 불응성, 림프혈관 침범, 방광 or 전립선요도의 CIS 동반 시 early radical cystectomy 시행
+- radical cystectomy + PLND (pelvic lymph node dissection) + urinary diversion (창자 이용해서 대용 방광)
+: radical cystectomy의 기본
+- partial cystectomy
+: 방광의 dome 쪽, lateral 쪽, 멀리 떨어져 있을 경우는 일부분만 절제
+- adjuvant chemotherapy (미리 항암 치료 or 수술 후 항암치료) + radical cystectomy
+- bladder preserving therapy
+: 나이가 많거나, 합병증 많을 때, 근 층 침범이 얕을 때, 전신 마취 금기일 때
+→ complete TUR + chomotherapy + irradiation
+: radiotherapy, chemotherapy, immunotherapy도 가능
+④ 다른 장기로 전이 했을 때 : 17pま
+- systemic chemotherapy, radiotherapy, immunotherapy, 앞에 3개 묶어서 combination therapy
+- Immunotherapy : immune checkpoint inhibitor (약물 종류는 몰라도 되고, 전이되었을 때 면역 치료가 중요한 역할을 한다는 것만 알아두라고 하셨습니다.)
+⑤ Neoadjuvant chemotherapy, Adjuvant chemotherapy, RT, PDT, intravesical chemotherapy
+- 제거 + 조직검사도 가능
+*Urinary diversion (20:올해 처음 언급) - 2021에도 언급
+1. Types of urinary diversion
+- bladder substitution (intestinal neobladder)
+: Stauder, Hautman, Ghoneim neobladder (수술자의 이름을 따서)
+2. Used intestine of diversion
+- ileum, colon, stomach
+<Ileal conduit> : 가장 보편적이고 M/C한 수술
+- ileum을 15~20cm 정도 자르기
+- 요관과 피부 사이 연결
+- 콩팥에서 피부로 바로 소변이 흐르도록
+- urine bag을 달아주어야 한다
+<Kock pouch>
+- ileum을 40~50cm 자르기
+- intussusception을 양쪽에서 만들어서, 피부 쪽에서 요실금 방지, 신장 쪽에서 역류 방지
+- 수술 후, 창자 모양 확인 가능
+20년도 기출 동일합니다
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적출술
+5) 경요도방광종양절제술
+답 5)
+17-78. 수술 후 조직검사에서 방광의 근육층을 침범한 방광암으로 확진 되었다.
+이 환자의 적절한 다음 치료는?
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG 주입
+5) 근치적방광적출술
+답 : 5)
+73
+(74-75) 72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0 – 2.5 cm 크기의 유두상 종물이 관찰되었다.
+수술 수 조직검사에서 방광의 고유층 (lamina propria)을 침범한 방광암으로 확진되었다. 이 환자의 재발을 방지하기 위한 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 방광내 항암제주입법
+답 :⑤
+#김철성P- 방광암(비뇨기계 종양)
+작년도 문제와 똑같이 내셨습니다.
+고유층을 침범한 방광암은 T1입니다.
+재발을 방지하기 위해 TUR과 함께 intravesical BCG(immunotherapy)나 항암제를 주입해야 합니다.
+#21년 신요로계학 17번 학습부
+(1) 17pま bladder cancer (M/C) 17pま (60대 남성/흡연/무증상혈뇨) ⇒어디를 침범하느냐에 따라 예후가 달라짐
+Ta가 두 부류로 나뉘는 거 확인!!
+- Ta : TUR 시행
+*BCG적응증 17pま18pま19pま
+- Tis, Ta, T1 : TUR 시행 후 BCG
+(BCG는 우리가 알고있는 vaccine 맞습니다~
+immunotherapy로 재발방지 위해)
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+2. Risk factor
+① cigarette smoking : case 문제에서 담배! 나이! 혈뇨! 있으면 방광암 의심!!17Pま
+② occupational exposure : chemical dye, rubber, petroleum, leather, printing worker
+③ cyclophosphamide (항암제)
+④ artificial sweetener
+⑤ physical trauma : infection, instrument(기구), calculi
+⑥ genetic factors
+3. 증상
+① 육안상 또는 현미경상 17,20pま무통성의 혈뇨 : 85~ 90% ; 가장 중요한 증상
+- 가끔 나타날 수도 있고(어쩌다 한번 나옴), blood clot이 보일 수도 있음
+cf. 17pま 무통성의 혈뇨일 경우 의심해야 할 병 (malignant 여부를 확인해야 함)
+no.1 : 방광암
+no.2 : 신장암
+② Bladder irritation symptom : frequency, urgency, dysuria (특이 CIS가 있는 경우 잘 나타남)
+- 일반적인 치료에 잘 낫지 않는 방광염의 경우 요세포 검사와 방광경 검사를 시행하여 방광암을 감별해야 한다.
+③ metastatic symptom : bone pain, flank pain
+CIS : 점막에만
+Ta : 점막에 있는데 papillary 모양
+T1 : submucosa 침범
+T2 : 근육 침범
+T3 : 근육층 넘어서 지방층도 침범
+T4 : 주위 장기로 침범한 것
+◯ superficial cancer17pま,11ま
+- Tis : carcinoma in situ
+- Ta : mucosa
+- T1 : submucosa
+- T2 : Muscle
+17ま muscle층을 기준으로,
+1. non-muscle invasive cancer (Ta, T1)
+2. muscle invasive cancer (T2이상)
+- Ta, T1까지는 TUR + BCG
+- T2~T4는 radical cystectomy
+9. Treatment
+① TUR-BT (transurethral resection of the bladder tumor) - 경도적 방광종양절제술 17ま
+- T1인 경우는 1달 정도 후에 다시, Re-TUR-BT
+② TUR-BT + intravesical BCG (immunotherapy) or intravesical chemotherapy
+- 위험도가 증가한 경우, 방광 안에 BCG나 항암제 주입
+- ➀,➁는 muscle 침범 안할 때 치료
+③ early radical cystectomy > 미리 전이를 막음
+- 초고위험도 NMIBC
+- 적응증 : BCG 불응성, 미세유동성 조직 변이, 림프 혈관 침범, 방광 or 전립선 요도의 상피내암종 동반
+④ radiotherapy
+③ 근침범 했을 때 : Radical cystectomy with urinary diversion
+- 근육 침범 안 했어도, BCG 불응성, 림프혈관 침범, 방광 or 전립선요도의 CIS 동반 시 early radical cystectomy 시행
+- radical cystectomy + PLND (pelvic lymph node dissection) + urinary diversion (창자 이용해서 대용 방광)
+: radical cystectomy의 기본
+- partial cystectomy
+: 방광의 dome 쪽, lateral 쪽, 멀리 떨어져 있을 경우는 일부분만 절제
+- adjuvant chemotherapy (미리 항암 치료 or 수술 후 항암치료) + radical cystectomy
+- bladder preserving therapy
+: 나이가 많거나, 합병증 많을 때, 근 층 침범이 얕을 때, 전신 마취 금기일 때
+→ complete TUR + chomotherapy + irradiation
+: radiotherapy, chemotherapy, immunotherapy도 가능
+④ 다른 장기로 전이 했을 때 : 17pま
+- systemic chemotherapy, radiotherapy, immunotherapy, 앞에 3개 묶어서 combination therapy
+- Immunotherapy : immune checkpoint inhibitor (약물 종류는 몰라도 되고, 전이되었을 때 면역 치료가 중요한 역할을 한다는 것만 알아두라고 하셨습니다.)
+⑤ Neoadjuvant chemotherapy, Adjuvant chemotherapy, RT, PDT, intravesical chemotherapy
+<방광암의 Keypoint> pま
+1. 노령의 환자에서 무통성 육안적 혈뇨, 흡연 시 제일 먼저 방광암을 생각하자.
+2. 방광 tumor의 95% 이상은 transitional cell carcinoma이고, 담배가 주요한 원인이다.
+3. 방광암의 진단 : 방광경으로 mass 확인 → 경요도적방광종양절제술을 시행하여 조직학적 확진, 근육층의 침범여부를 확인하여 예후와 치료 결정
+4. 비근육침범방광암이라도 크기가 3cm 이상, 조직학적 high grade, CIS, multiple tumor, T1 병기에서는 방광 내 BCG나 항암제 투입, 3~6개월마다 추적 조사
+5. 근육침범방광암은 근치적 방광절제술
+6. 전이방광암은 항암치료 & 면역치료
+<18-2Q 기출>
+54-55
+55. 수술 후 조직검사에서 방광의 고유층(lamina propria)을 침범한 방광암으로 확진되었다.
+이 환자의 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 방광내 BCG주입
+⑤ 근치적방광적출술
+답 : ④
+44
+44. 상기환자는 수술 후 고유층을 침범한 이행세포암으로 판명되었다. 다음 처치로 가장 적절한 치료는?
+① 호르몬요법
+② 방사선요법
+③ 전신적화학적요법
+④ BCG 주입
+⑤ 근치적방광적출술
+74
+(76-77) 70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요 흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+이 남자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 소변검사
+② 증상점수
+③ 압력요류검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 :③
+#김철성P- BPH(비뇨기계 종양)
+환자는 70세에 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 보입니다. 이로 미루어보아 BPH가 의심됩니다. 다음 5가지로 진단합니다.
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) 환자 호소 증상을 점수화
+. mild: 0~7, moderate: 8~9, severe: 20~35
+요류측정은 위 초기평가요소 5가지에 속하지 않으므로 답은 ③입니다
+#21년도 신요로계학 17번 학습부
+(1) BPH (T zone 100%) 50대가 넘으면 누구나 발생
+3. 증상 12ま
+① Obstructive symptoms(voiding sx)
+- weak urinary stream
+- hesitancy : 소변이 잘 안 나오고 배에 힘을 줘야 나옴
+- abdominal straining
+- intermittency : 소변이 끊긴다.
+- incomplete bladder emptying
+- urinary retention : 요폐. 소변이 한 방울도 안 나온다.
+→ 술, 감기약, 소변을 많이 참았을 때 흔히 나타남
+- post-void dribbling : 소변을 다 눈 줄 알고 옷을 입었는데, 방울방울 나옴.
+② Irritative symptoms (storage sx.) 17pま
+- frequency (빈뇨)
+- nocturia (야간뇨)
+- urgency (급박뇨)
+- urge incontinence
+- dysuria (배뇨통)
+5. 진단 (초기평가요소;Initial evaluation 5가지) 17ま19王pま(P曰 : 이번 시험에 나와! 아닌가?)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE (직장수지검사) & Focused P/Ex & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score), 환자가 호소하는 증상을 점수화 한 것 17pま
+. mild: 0~7, moderate: 8~9, severe: 20~35 (8점부터 치료 필요)
+- Quality of Life
+※ 옵션으로 하는 테스트; Optional diagnostic test
+- Uroflometry (요속측정)
+- PVR (배뇨후 잔뇨측정) ; post-void residual (PVR) urine test
+- Pr-flow study (방광내압-요속측정)
+- Cystoscopy (방광경)
+- TRUS (transrectal US, 경직장초음파)
+#20년도 기출
+<2019년도>
+<18-2Q 기출>
+56-57
+70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+56. 이 남자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 소변검사
+② 증상점수
+③ 요류측정
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+45
+45. 70세 남자가 야간뇨, 빈뇨, 약한 요흐름 등의 하부요로 증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정 약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 증상점수
+② 소변검사
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 형청전립샘특이항원
+답 : 3번 잔뇨검사
+13-53~54. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의 하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+13-53. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+ⓛ 소변검사
+② 증상점수
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+75
+(76-77) 70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요 흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+상기 환자는 경직장초음파검사에서 전립선용적은 40g이었으며 혈청 PSA치는 1.5 ng/ml였다. 이 환자에게 일차적 치료로 약물요법을 하고자 한다. 다음 중 적절하지 않은 약물은?
+① 알파차단제
+② PDE5억제제
+③ 항무스카린제
+④ 항남성호르몬제
+⑤ 5알파환원효소억제제
+답 :④
+#김철성P- 방광암(비뇨기계 종양)
+환자는 방광암의 치료로 약물요법을 시행하고자 합니다.
+쓰일 수 있는 약물로 1.알파차단제 2. 5알파환원효소억제제 3. 항무스카린제 4.베타3 agonist인 PDE5억제제와 그 외 많은 약물이 있습니다. 항남성호르몬제는 치료제로써 이용되지 않습니다.
+22검) ‘빈뇨, 급박뇨, 야간뇨 증상 + 전립선 비대 + PSA 정상 수치’이므로 상기 환자는 방광암이 아니라 BPH인 것으로 추정됩니다.
+<서울아산병원>
+전립선은 정맥총과 탄성 섬유가 풍부한 결합조직에 의해 둘러쌓여 있으며 정상 성인의 전립선 무게는 약 15~20g, 길이는 4cm 정도 됩니다. 전립선은 선 조직과 이를 둘러싼 섬유근 조직으로 이루어진 기간이며 요도를 중심으로 동심원 형태로 배열되어 있고 15~30개의 도관이 전립선 요도와 연결되어 있습니다.
+#21년도 신요로계 학습부 17번
+7. Tx 치료13ま, 17pま
+<원칙>
+- 기본 검사를 한 후, 증상이 심하고 아래 열거한 것과 같은 합병증이 있으면 수술
+: 수술의 적응증 (반드시 알기!) 20pま
+retractory retention, 혈뇨, 방광 결석, recurrent UTI, renal insufficiency
+- 증상이 8점 미만? : 약 X, 관찰만
+- 증상이 8점 이상? : uroflow, PVR(잔뇨 측정) 등 추가 검사
+→ 환자의 결정에 따라 약물 혹은 수술, 최소 침습 수술(stent, 열 치료, 레이저 치료) 하기
+* TUR-P : 가장 많이 시행하는 수술, 가장 효과 좋음
+HOLEP : Holmium Laser Enucleation of the Prostate
+↑ 위 두 가지를 가장 많이 함.
+① watchful waiting
+- 증상이 약한 사람
+- 합병증이 없는 중증도 또는 심한 사람
+: 취침 전 수분 섭취 제한, 알코올 제한, 카페인 제한, 1년에 1회 재검사와 초기 평가 반복
+② Medical therapy(70~80%)18pま(alpha-adrenergic blocker, 5 alpha-reductase inhibitor 병행 )
+a. alpha-adrenergic blockers (M/C) : Alfuzosin, Doxazosin, Tamsulosin, Terazosin (약이름은 알필요 없다고....)
+- 방광, 전립선 주변에 많이 분포해 있는 alpha adrenergic receptor들을 차단
+- 근육을 이완
+. 전립선 근육의 이완(배뇨 원활하게 함)
+. LUTS(Lower Urinary Track Symptom);하부 요로 증상 secondary to BPH
+. Equal effectiveness, rapid, durable response
+∙ Dose dependent, well tolerated, safe
+. Slight differences in adverse events
+. 부작용 : orthosatic hypotension 기립성 저혈압 (가장 문제), dizziness, tiredness,
+ejaculatory problems, nasal congestion (감기 증상)
+b. 5 alpha-reductase inhibitor (크기를 줄임) (장기간 사용해야 함. 크기가 큰 경우 효과 좋음.)
+- Testosterone은 전립선 세포 안에서, 5 alpha reductase에 의해 DHT(dihydrotestosterone)으로 변함.
+- 효소 차단 ; 6개월 이상 사용 시 크기가 20~30% 감소.
+. LUTS associated with demonstrable prostatic enlargement : 30g 이상인 경우
+. to prevent progression of disease (AUR, surgery)
+- 나이가 들수록 심해지는 증상을 완화하여 요폐, 수술까지 가는 경우 줄임.
+. 오랫동안 복용시, sexual dysfunction (발기 부전, 사정이 잘 안 됨)
+20ま∙ 전립선 암 환자에서 6개월 사용하면 PSA 수치가 50%로 감소. (반드시 기억!!)
+a+b 의 혼합요법 : 증상호전 + 진행 방지를 위함
+c. anti-muscarinic agents (올해 처음 언급!!)
+- OAB (overactive bladder), 즉 방광 자극 증상이 심할 때
+- muscarinic receptors induce detrusor contraction ; 이걸 차단.
+d. beta 3 agonists
+- enhance bladder relaxation, frequency 개선
+e. PDE5 inhibitor (phosphodiesterase 5) : 발기약
+f. combination
+g. phytotheraphy : 식물에서 추출. 생약!! 성분의 식물요법, 이론상만 효과적, 부작용은 없는 편
+- saw palmetto
+- 연구 결과로 증명되지 않았지만 해롭지도 않음.
+* Combination therapy
+1. alpha adrenergic blockers + 5 alpha reductase inhibitors (기본)
+2. alpha adrenergic blockers + anti muscarinic agents.
+3. alpha adrenergic blockers + beta 3 agonist + 여기에 5 alpha reductase inhibitor나 anti muscarinic agents
+4. alpha adrenergic blockers + PDE5 inhibitor
+5. alpha adrenergic blockers + desmopressin ; 야간뇨가 심할 때
+➂ minimally invasive therapy
+a. urethral stent
+b. hyperthermia & thermotherapy(열 치료) : TUMT
+c. transurethal needle ablation(TUNA)
+d. high intensity focused rltrasound(HIFU)
+e. transurethral electrovaporization(TUVP)
+f. laser ablation(보기지문)ま
+➃ surgical therapy 17pま⇒시험에 반드시 낸다고 하심 17ま 18pま19pま
+- 수술의 적응증
+. refractory urinary retention
+. recurrent gross hematuria
+. recurrent UTI
+. bladder stone
+. large bladder diverticula
+. renal insufficiency
+∙ 약물 치료에 반응 안 함
+a. TUR-P : 가장 많이 시행하는 수술
+b. TUIP
+c. open prostatectomy : “감자 캔다” (b, c는 요즘 잘 안 함)
+※ TUR의 단점은 역행성 사정(Retrograde Ejaculation)이 생기는 것임
+<BPH 정리하기!> 20 P ま
+1. BPH는 이행대 (T-zone)에서 100% 발생하고, 전립선암은 75%은 말초대에서 발생한다.
+- 전립선암은 DRE에서 확인 가능, BPH는 잘 안 만져짐
+2. BPH와 전립선 암은 전혀 다른 질환이다.
+3. 전립선의 크기 증가는 노화와 남성호르몬이 관여한다.
+4. BPH의 증상은 배뇨증상과 저장 증상으로 나타나며, 전립선의 크기와 증상은 비례하지 않는다.
+5. ★BPH의 기본 검사는 병력, 직장수지검사를 포함한 신체검사, 소변검사, PSA, 전립선 증상점수 (5가지 반드시 알아두기!)
+- +)그 외 경직장초음파검사, 요속측정, 잔뇨측정, 요역동학검사, cystoscope 등을 선택적으로 할 수 있다.
+6. 약물치료의 기본은 알파차단제와 5-alpha reductase inhibitor이다.
+- 그 외 추가적으로 anti muscarinic agent, PDE5 inhibitor, 식물 추출약 가능.
+7. BPH로 인한 합병증 : 잦은 요로감염, 방광결석, 혈뇨, 신기능의 저하, 잦은 요저류가 발생할 경우는 수술!
+-TURP가 가장 기본 치료.
+#21년도 기출
+#
+13-54. 상기환자는 요검사상 RBC & WBC : 0-1/HFF, 국제전립선증상점수 : 21, 최대요흐름속도 : 10 ml/sec,
+1. 교감신경자극제
+2. 부교감신경자극제
+3. 알파교감신경차단제
+4. 베타교감신경차단제
+5. 5-알파 산화효소억제제
+12-7 해설
+Medical therapy
+a. alpha-adrenergic blockers : Alfuzosin, Doxazosin, Tamsulosin, Terazosin
+b. 5 alpha-reductase inhibitor
+c. a+b 의 혼합요법 : 증상호전 + 진행 방지를 위함
+d. phytotheraphy : 생약 성분의 식물요법, 이론상만 효과적, 부작용은 없는 편
+☞ 알파교감신경차단제와 5-알파환원효소억제제 모두 해당합니다. 5번은 ‘산화’가 아니라 ‘환원’이죠
+4 - 5. 75세 남자가 급성요폐를 주소로 내원하였다. 경직장수지검사 상 전립선이 30g정도 커져있었다.
+5. 응급처치 후 원할한 배뇨를 위해서 상기 환자에게 투여할 적절한 약제는?
+① 항생제
+② 베타차단제
+③ 알파차단제
+④ 테스토스테론
+⑤ 5-알파환원효소제
+alpha-adrenergic nerve를 차단하여 전립선 근육을 이완시켜 배뇨를 원활하게 함
+⑤은 효소제가 아닌 효소억제제죠! 답 3)
+<20년도 기출문제>
+72
+(72-73) 65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA수치는 7.7 ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+이 환자의 적절한 다음 검사는?
+① 요세포검사
+② 전립선생검
+③ 방광경검사
+④ 자기공명영상
+⑤ 경직장초음파촬영
+답 : ②
+환자는 Tumor marker인 PSA 수치가 3ng/ml이상인 상태입니다. 이는 전립선에 특이적이지만 전립선암에 특이적인 지표는 아니므로 전립선암 확진을 위한 검사가 필요합니다.
+확진을 위해선 초음파를 보면서 위치 확인 및 전립선을 생검해야 합니다.
+늘 기출되었던 내용의 문제이므로 확실하게 개념을 알아야합니다
+22검) 2021년 70번과 동일하므로 생략
+73
+(72-73) 65세 남자가 종합검진 결과 혈청 PSA 수치가 이상이 있어 비뇨의학과에 내원하였다. 요검사에서 특이소견은 없었고 혈청 PSA수치는 7.7 ng/ml였으며 직장수지검사에서 전립선은 정상보다 커져 있었으나 결절은 촉지되지 않았다.
+상기 환자는 검사 결과 글리슨점수 7(4+3)의 전립선암으로 확진되었다. 국서병기결정을 위한 가장 적절한 검사법은?
+① 자기공명영상
+② 컴퓨터단층촬영
+③ 직장초음파촬영
+④ 방광요도경검사
+⑤ 배설성요로조영술
+답 : ①
+#김철성P - 전립선암(비뇨기계 종양)
+전립선 암을 진단하는 검사는 PSA 검사, 전립선 생검, 초음파(TRUS), MRI, Bone scane이 있습니다.
+이중 MRI의 경우 암을 포함한 전립선의 크기를 측정하고 주위조직으로 암의 침습정도, 림프절의 전이여부를 알고자 시행합니다. 이는 늘 시행하진 않지만 다음의 경우 시행한다고 합니다.(출처 : 삼성서울병원) - 뼈스캔에서는 정상이지만, 직장수지검사에서 국소적으로 진행된 암이 의심됨
+- 혈청 전립선특이항원(Psa) 수치가 높고 (20ng/ml 이상),전립선 침생검에서 암조직의 분화도가 나쁜 경우
+- 전이의 가능성이 높을 때 골반내 림프절 전이 여부를 판단하기 위해 시행
+환자는 직장수지검사에서 결절이 촉지되지 않았으나 생검 검사 결과 글리슨 점수 7으로 확진되었습니다. 글리슨 점수=가장 많이 나타나는 형태의 등급점수 + 그 다음으로 많이 나타나는 형태의 등급점수
+글리슨 점수 4 이하는 분화도가 좋아 예후가 좋으며, 5-7은 중간 정도이고 8이상은 분화도가 좋지 않습니다. 그러므로 글리슨 점수 7이상은 주변기관으로 침범, 림프절 전이 등과 같이 예후가 좋지 않은 전립선암으로 간주됩니다.
+(출처 : 국가암정보센터)
+따라서 전립선 암의 예후가 좋지않다고 판정되는 환자이므로 MRI를 시행해야 한다고 생각합니다.
+학습부 내용상 교수님은 CT를 언급하지 않으셨습니다. 하지만 조사 결과 CT도 MRI와 함께 침습정도, 전이여부를 알고자 시행할 수 있다고 합니다. 문제를 풀어보시고 교수님께 질문드려보세요!
+22검) 2021년 71번과 동일하므로 생략
+74
+(74-75) 72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0 – 2.5 cm 크기의 유두상 종물이 관찰되었다.
+이 환자에서 시행해야 할 가장 적절한 치료는?
+① 면역치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 경요도방광종양절제술
+답 : ⑤
+무통성의 육안적 혈뇨는 방광암의 주요증상입니다. 거기에 흡연과 72세 나이는 방광암을 의심하게하는 단서입니다. 방광암은 초기진단시 70~80%가 비근육침습암입니다. 크기도 3cm가 넘지 않으므로 위험인자일 확률이 낮습니다.
+비근육 침습암의 치료로는 경도적 방광종양절제술(TUR-BT)를 시행합니다.
+22검) 2021년 72번과 동일하므로 생략
+75
+(74-75) 72세 남자가 내원 3일 전 배뇨 중 발생한 무통성 육안적 혈뇨를 주소로 외래에 내원하였다. 1일 1갑 이상의 담배를 40년간 피운 병력이 있으며 방광경검사에서 좌측벽과 후벽에 3개의 1.0 – 2.5 cm 크기의 유두상 종물이 관찰되었다.
+수술 수 조직검사에서 방광의 고유층 (lamina propria)을 침범한 방광암으로 확진되었다. 이 환자의 재발을 방지하기 위한 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 근치방광적출술
+⑤ 방광내 항암제주입법
+답 : ⑤
+#김철성P- 방광암(비뇨기계 종양)
+재발을 방지하기 위해 TUR과 함께 intreavesical BCG(immunotherapy)나 항암제를 주입합니다.
+기존의 기출에서는 BCG 주입만을 언급했는데, 이번 시험에선 항암제 주입을 물어보셨습니다.
+22검) 2021년 73번과 동일하므로 생략
+76
+(76-77) 70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요 흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+이 남자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 소변검사
+② 증상점수
+③ 압력요류검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+#김철성P- BPH(비뇨기계 종양)
+환자는 70세에 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 보입니다. 이로 미루어보아 BPH가 의심됩니다. 다음 5가지로 진단합니다.
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) 환자 호소 증상을 점수화
+. mild: 0~7, moderate: 8~9, severe: 20~35
+요류측정은 위 초기평가요소 5가지에 속하지 않으므로 답은 ③입니다.
+22검) 2021년 74번과 동일하므로 생략
+77
+(76-77) 70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요 흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+상기 환자는 경직장초음파검사에서 전립선용적은 40g이었으며 혈청 PSA치는 1.5 ng/ml였다. 이 환자에게 일차적 치료로 약물요법을 하고자 한다. 다음 중 적절하지 않은 약물은?
+① 알파차단제
+② PDE5억제제
+③ 항무스카린제
+④ 항남성호르몬제
+⑤ 5알파환원효소억제제
+답 : ④
+#김철성P- 방광암(비뇨기계 종양)
+환자는 방광암의 치료로 약물요법을 시행하고자 합니다.
+쓰일 수 있는 약물로 1.알파차단제 2. 5알파환원효소억제제 3. 항무스카린제 4.베타3 agonist인 PDE5억제제와 그 외 많은 약물이 있습니다. 항남성호르몬제는 치료제로써 이용되지 않습니다.
+22검) 2021년 75번과 동일하므로 생략
+<19년도 기출문제>
+52-53
+65세 남자가 종합검진 결과 PSA가 5.23ng/mL로 비뇨기과에 내원하였다. 요검사상 특이소견은 없었고 직장수지검사에서도 결절은 만져지지 않았다.
+52. 이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+Tumor marker인 PSA가 3ng/ml 이상인 것으로 보아 전립선 암이 의심될 때에는 TRUS with biopsy
+즉, 초음파보면서 위치확인하면서 생검하는 것으로 확진합니다.
+(2) prostate cancer (peripheral zone 75%, 예후 좋은 편)
+1. 원인 19pま
+① 식이요법 : 고지방
+② 유전적 원인 10%
+③ 고기와 관계 있다.
+④ 50대 m/c
+2. Grading & Staging 17pま
+① Gleason grading system - 조직 소견이 중요하다!
+② Staging에서 T1c일 경우 DRE에서 hard하게 만져지면 무조건 biopsy
+3 증상
+① 초기단계 17pま
+- asymptomatic 무증상 (전이가 일어나야 증상 발현) b/c periperal zone에 생기기때문
+- elevated PSA level (PSA의 상승)( 수치상승을 보고 전립샘암인가? 의심!! 하고 확진검사 필요!)
+- incidentally nodule on rectal exam (직장에서 우연히 결절이 발견됨)
+- incidentally discovered cancer on pathologic exam of BPH (BPH 검사에서 우연히 발견됨)
+② 국소적 진행 또는 전이암
+- 방광 출구 폐쇄, 지연, 혈뇨, 요실금, 뼈의 통증, 손발저림, 다리약화 <incontinence, impotence>
+4 특징
+- 혈행성 전이의 호발 부위 : 뼈!!!18ま 80%는 bone으로 전이가 일어난다. ⇒반드시 출제
+. axial skeletal (m/c) : Pelvic bone, vertebra, rib, skull
+. 내장 전이 : 폐, 간, 부신, CNS
+5 진단 ま,19pま⇒ sono시 hypoechoic
+- DRE : 불규칙하고 단단한 nodule
+- Tumor marker (PSA 3ng/ml ↑, ※과거는 4ng/ml ↑)
+- TRUS with biopsy : 초음파보면서 위치확인하면서 생검하는 것 → 확진 17ま
+- 전이 여부를 확인하기 위해 MRI 검사(CT는 잘 보이지 않음)
+- Bone scan : 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+<18-2Q 기출>
+39
+이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선 생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+답 : ②
+77. 이 환자의 적절한 다음 검사는?
+1) 골주사 2) 전립선생검 3) 복부전산화단층촬영
+4) 복부자기공명영상술 5) 경직장전립선 초음파촬영
+해설(김철성p)
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은 아니지만 암을 배제하기 위해 확진검사를 꼭! 하여야 하겠습니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA가 높다고 했으므로로 확진을 위해 TRUS with biopsy를 해줍니다.
+답 : 2)
+52-53
+53. 상기환자는 10년 후 골반골전이가 있는 전립선암으로 확인되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ②
+전이암 (T4)의 경우 항암제 전에 호르몬치료를 먼저 해야 합니다.
+6. 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best, 싹제거 (장기+주위 LN까지 제거)
+(수술적응증: 여명이 10년이상 남은 사람만 수술한다. 즉, 수명이 10년이상 남은사람)
+- Radiotherapy(RT) : 수술의 적응증이 안되고 신체가 약할 때 (건강할 땐 아닙니다!)ま
+- 냉동요법
+- 미세수술(로봇수술)
+- chemotherapy
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 : 호르몬 치료로 에스트로겐 주입(길항작용)
+(남성 호르몬을 제거)=antiandrogen, 남성호르몬 제거치료시 뼈전이 감소 & PSA 감소 내분비치료, 즉 호르몬 치료가 안되면, chemotherapy한다
+-> chemotherapy안되면 target therapy, androgen 표적치료한다
+- 호르몬 치료에 듣지 않는 전립샘암 : chemotherapy or target therapy
+16-79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+답: 2)호르몬치료
+<18-2Q 기출>
+42
+42. 이 환자(전립샘암환자)의 bone scanning 결과 뼈 전이가 확인 되었다. 올바른 치료법은?
+① 호르몬요법
+②
+③
+④
+⑤
+답 : 1) 호르몬 요법
+79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+54-55
+68세 남자가 내원 3일 전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20년간 피운 병력이 있으며 방광경검사에서 좌측벽에 3 x 4 cm 크기의 유두상 종물이 관찰되었다.
+54. 이 환자에서 시행해야 할 가장 적절한 다음 치료는?
+① 방사선치료
+② 방광부분절제술
+③ 방광내 항암제주입
+④ 근치적방광절제술
+⑤ 경요도방광종양절제술
+답 : ⑤
+위 환자의 case에서 60대 남성, 흡연, 무통성 혈뇨를 통해 bladder cancer임을 알 수 있습니다.
+bladder cancecr는 Cystoscopy (방광경) & biopsy로 확진할 수 있고 papillary mass가 보입니다.
+요즘에는 cytoscopy 대신 할 수 있는 것이 TUR (Transurethral Resection)입니다
+(요즘엔 mass보이면 biopsy안하고 TUR함/ 방광암, BPH일 때 시행)
+TUR (Transurethral Resection)은 마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고, cancer의 종류와 깊이 (muscle 침투 유무)의 확인이 가능하고 muscle 침투 시 radical surgery합니다.
+즉 ⑤ TUR-BT (transurethral resection of the bladder tumor) - 경도적 방광종양절제술이 답이 됩니다.
+1) bladder cancer (60대 남성/흡연/무증상혈뇨) ⇒어디를 침범하느냐에 따라 예후가 달라짐
+① 한국의 비뇨기계 종양 중 m/c (미국에서는 2위)
+< 한국에서 호발하는 요로계 종양순위 >
+no.1 전립선
+no.2 방광암
+no.3 신장암
+no.4 고환암
+② 60 ~ 70 세에 호발
+③ Transitional cell ca. (이행상피 종양) : 모든 방광 종양의 90%
+④ 재발 잘하고 뿌리가 깊은 방광암
+1. 위험인자
+① cigarette smoking: case 문제에서 담배! 나이! 혈뇨! 있으면 방광암 의심!!
+② occupational exposure : chemical dye, rubber, petroleum, leather, printing worker
+③ cyclophosphamide
+④ artificial sweetener
+⑤ physical trauma : infection, instrument, calculi
+2. 증상과 징후
+① 중증도의 육안상 현미경상 무통성의 혈뇨 : 85~ 90%
+cf. 무통성의 혈뇨일 경우 의심해야 할 병 (malignant 여부를 확인해야 함)
+no.1 : 방광암
+no.2 : 신장암
+② Bladder irritation symptom : frequency, urgency, dysuria
+③ metastatic sx. : bone pain, flank pain
+3. 진단
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ 19pまCystoscopy (방광경) & biopsy 로 확진 : 방광암
+✱ cytoscopy시, papillary mass는 산호초처럼 보임
+cytoscopy대신 할 수 있는 것이 TUR (Transurethral Resection)
+(요즘엔 mass보이면 biopsy안하고 TUR한다. 방광암, BPH일 때 시행)
+- 마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고
+- cancer의 종류와 깊이(muscle침투 유무)의 확인이 가능
+- muscle침투시 radical surgery한다.
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+17ま
+muscle층을 기준으로,
+- Ta, T1까지는 TUR + BCG
+- T2~T4는 radical cystectomy
+cf) 방광을 드러내고 인공방광을 넣어줄 때,
+- ileum, colon, stomach을 사용함
+4. Stage 19pま
+◯ superficial cancer
+- Tis : carcinoma in situ
+- Ta : mucosa
+- T1 : submucosa
+- T2 : Muscle
+5. Treatment
+① TUR-BT (transurethral resection of the bladder tumor) - 경도적 방광종양절제술
+② TUR-BT + intravesical BCG (immunotherapy) (➀,➁는 muscle 침범 안할 때 치료)
+③ Radical cystectomy with urinary diversion
+④ Adjuvant chemotherapy
+⑤ Neoadjuvant chemotherapy
+⑥ systemic chemotherapy 17pま
+⑦ others - RT, PDT, intravesical chemotherapy
+<18-2Q 기출>
+43
+43. 75세 남자가 내원 3일 전 부터 무통성 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20년간 피운 병력이 있으며, 방광경검사 상 좌측벽에 1~2cm 크기의 유두상종물이 4개 확인 되었다.
+이 환자의 다음 처치는?
+① 방사선치료
+② 방광부분절제술
+③ 방광내항암제주입
+④ 근치적방광적출술
+⑤ 경요도방광종양절제술
+(17-77~78)
+75세 남자가 내원 3일 전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20
+년간 피운 병력이 있으며 방광경 검사상 좌측벽에 1-2cm 크기의 유두상 종물이 4개 확인 되었다.
+17-77. 이 환자의 다음 처치는?
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적출술
+5) 경요도방광종양절제술
+답 5)
+17-78. 수술 후 조직검사에서 방광의 근육층을 침범한 방광암으로 확진 되었다.
+이 환자의 적절한 다음 치료는?
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG 주입
+5) 근치적방광적출술
+답 : 5)
+54-55
+55. 수술 후 조직검사에서 방광의 고유층(lamina propria)을 침범한 방광암으로 확진되었다.
+이 환자의 적절한 다음 치료는?
+① 방사선치료
+② 전신화학요법
+③ 방광부분절제술
+④ 방광내 BCG주입
+⑤ 근치적방광적출술
+답 : ④
+Bladder cancer가 Ta(large, multiple, high-grade, or reccurent), T1, Tis 일 때는 TUR+BCG 적응증이 됩니다.
+◯ superficial cancer
+- Tis : carcinoma in situ
+- Ta : mucosa
+- T1 : submucosa
+- T2 : Muscle
+Ta가 두 부류로 나뉘는 거 확인!!
+- Ta : TUR 시행
+*BCG적응증 17pま18pま19pま
+- Tis, Ta, T1 : TUR 시행 후 BCG
+(BCG는 우리가 알고있는 vaccine 맞습니다~
+immunotherapy로 재발방지 위해)
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+<18-2Q 기출>
+44
+44. 상기환자는 수술 후 고유층을 침범한 이행세포암으로 판명되었다. 다음 처치로 가장 적절한 치료는?
+① 호르몬요법
+② 방사선요법
+③ 전신적화학적요법
+④ BCG 주입
+⑤ 근치적방광적출술
+56-57
+70세 남자가 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+56. 이 남자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 소변검사
+② 증상점수
+③ 요류측정
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+위 환자의 case에서 빈뇨, 급박뇨, 요주저, 야간뇨, 약한 요흐름 등의 증상과 함께 환자가 70세의 남자인 것으로 미루어 볼 때 환자는 BPH로 의심됩니다. BPH로 의심될 경우 초기평가요소 5가지로 진단합니다.
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score)
+. mild: 0~7, moderate: 8~9, severe: 20~35
+요류측정은 위 초기평가요소 5가지에 속하지 않으므로 답은 ③입니다.
+(1) BPH (T zone 100%) 50대가 넘으면 누구나 발생
+1. Pathophysiology of symptom
+① mechanical or static obstruction
+- enlarged adenoma
+- volume, consistency, shape
+② functional or dynamic mechanism
+- tone of smooth muscle in the prostatic urethra, prostate & prostatic capsule
+- alpha-1-adrenoceptor mediates contractile properties of prostatic smooth m.
+③ detrusor instability
+- detrusor hyperplasia & hypertrophy
+2. BPH라 할 수 있는 3가지 조건(모두 나타나야 함)
+① prostate enlargement가 나타남(25~30g이상, 정상은 20g정도)
+② bladder outlet obstruction이 나타남(요소가 초당 10cc 이하,, 교수님도 헷갈리신대요,, 시험엔 안내신다고..)
+③ LUTS(lower urinary tract symptom) 나타남
+∗ McNeal's zonal anatomy - 반드시 알아 둘 것!
+- BPH는 100% transitional zone에, prostate ca는 거의 peripheral zone에 발생한다.
+3. 증상
+① Obstructive symptoms(voiding sx)
+- weak urinary stream
+- hesitancy
+- abdominal straining
+- intermittency
+- incomplete bladder emptying
+- urinary retention
+- post-void dribbling
+② Irritative symptoms(storage sx.)
+- frequency (빈뇨)
+- nocturia (야간뇨)
+- urgency (급한 것)
+- urge incontinence
+- dysuria
+4. 유발요인 (아래 세가지 중요)
+- cold : 자율신경계와 관련 되어있어, 기관지를 수축시키면서 전립선까지 영향을 미쳐 소변보기 힘들게 함
+- psychogenic stress
+- bladder overdistention
+. alcohol drinking
+. prolonged delay in voiding : 소변을 참으면 극도로 수축되어 정작 화장실에서 안 나올 수 있다.
+- anticholinergics
+- antidepressant, tranquilizer
+- α-adrenergic agents (감기약 성분)
+- inflammation
+5. 진단 (초기평가요소 5가지) 17ま 19王pま
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score)
+. mild: 0~7, moderate: 8~9, severe: 20~35
+<18-2Q 기출>
+45
+45. 70세 남자가 야간뇨, 빈뇨, 약한 요흐름 등의 하부요로 증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정 약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 증상점수
+② 소변검사
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 형청전립샘특이항원
+답 : 3번 잔뇨검사
+13-53~54. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의 하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+13-53. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+ⓛ 소변검사
+② 증상점수
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+답 : ③
+13-53 관련 해설
+2. Malignant tumor
+(5) Prostatic cancer
+4). 진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+( PSA> 3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+<18년도 이전 기출>
+36
+58세 남자가 건강검진에서 시행한 초음파에서 왼쪽 콩팥 위쪽에 종양이 발견되어 수술을 받았다. 종양은 육안상 밝은 황회색의 조직으로 괴사와 출혈을 동반하고 있었으며, 현미경적으로 당원과 지질을 함유한 투명세포로 구성되어 있었다. 이 종양은 어떠한 유전자의 돌연변이에 의해 발생되는가?
+① BRAF
+② EGFR
+③ VHL
+④ RAS
+⑤ WNT1
+객관식 36. (기존 홍란p 기출과 지문 유사)
+(김철성p 파트) 새로운 문제입니다ㅠㅠ
+renal cancer의 risk factor 중 유전성 신암인 Von- Hippel-lindau D’s 입니다. 올해도 언급은 하셨지만,, 시험에 내진 않을거라고 하셨는데..
+Von- Hippel-lindau D’s : 유전성 RCC. 반드시 RCC로 진행. (Acquired Cystic Disease of Kidney, ACDK)
+이 질환의 50%가 RCC를 가지고 있고, tumor suppressor gene인 VHL gene mutation으로
+HIF(hypoxia inducible factor) 알파가 accumulation되고, 그에 따라 angiogenesis 등이 나타납니다.
+38-40. 65세 남자가 종합검진 결과 PSA가 8ng/ml로 비뇨기과에 내원하였다. 요 검사상 특이소견은 없었고, 직장수지검사에서도 결절은 만져지지 않았다.
+38
+다음 중 PSA수치가 증가하는 질환이나 상태가 아닌 것은?
+① 전립선암
+② 전립선염
+③ 전립선 결석
+④ 전립선 생검
+⑤ 전립선 비대증
+천상의 비뇨기과.. 작년과 답도 동일합니다. 매년 기출되는 문제고 선지만 조금씩 달라지니 아래 이론 확인하시고 선지 1245에 해당하는 것은 외워주세요
+40번 이론 참조
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+해설(김철성p) PSA 증가 질환(PSA 증가 있다고 해서 반드시 암은 아니다!, 50%에서만 암)
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+답 : 3)
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번
+39
+이 환자의 적절한 다음 검사는?
+① 골주사
+② 전립선 생검
+③ 복부전산화단층촬영
+④ 복부자기공명영상술
+⑤ 경직장전립선초음파촬영
+PSA수치가 높아서 전립선 암이 의심될 때는 검사 후 암을 배제하기 위해서도 전립선 생검을 시행해야 합니다.
+40번 이론 참조
+40
+상기환자는 국소전립샘암(T1c)으로 확진되었다. 가장 적절한 치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+국소 전립생 암의 TOC는 radical prostectomy입니다.
+(2) prostate cancer (peripheral zone 75%, 예후 좋은 편)
+1. 원인 17pま
+① 식이요법 : 고지방
+② 유전적 원인 10%
+③ 고기와 관계 있다.
+④ 50대 m/c
+2. Grading & Staging 17pま
+① Gleason grading system - 조직 소견이 중요하다!
+② Staging에서 T1c일 경우 DRE에서 hard하게 만져지면 무조건 biopsy
+2. 증상
+① 초기단계 17pま
+- asymptomatic 무증상 (전이가 일어나야 증상 발현) b/c periperal zone에 생기기때문
+- elevated PSA level (PSA의 상승)( 수치상승을 보고 전립샘암인가? 의심!! 하고 확진검사 필요!)
+- incidentally nodule on rectal exam (직장에서 우연히 결절이 발견됨)
+- incidentally discovered cancer on pathologic exam of BPH (BPH 검사에서 우연히 발견됨)
+② 국소적 진행 또는 전이암
+- 방광 출구 폐쇄, 지연, 혈뇨, 요실금, 뼈의 통증, 손발저림, 다리약화 <incontinence, impotence>
+3. 특징
+- 혈행성 전이의 호발 부위 : 뼈!!!17pま 80%는 bone으로 전이가 일어난다. ⇒반드시 출제
+. axial skeletal (m/c) : Pelvic bone, vertebra, rib, skull
+. 내장 전이 : 폐, 간, 부신, CNS
+4. 진단 ま,17pま⇒ sono시 hypoechoic
+- DRE : 불규칙하고 단단한 nodule
+- Tumor marker (PSA 3ng/ml ↑, ※과거는 4ng/ml ↑)
+- TRUS with biopsy : 초음파보면서 위치확인하면서 생검하는 것 → 확진 17ま
+- 전이 여부를 확인하기 위해 MRI 검사(CT는 잘 보이지 않음)
+- Bone scan : 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+5. PSA 증가 질환(PSA 증가 있다고 해서 반드시 암은 아니다!, 50%에서만 암)ま, 17pま 17ま
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+6. 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best, 싹제거 (장기+주위 LN까지 제거)
+(수술적응증: 여명이 10년이상 남은 사람만 수술한다. 즉, 수명이 10년이상 남은사람)
+- Radiotherapy(RT) : 수술의 적응증이 안되고 신체가 약할 때 (건강할 땐 아닙니다!)ま
+- 냉동요법
+- 미세수술(로봇수술)
+- chemotherapy
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 : 호르몬 치료로 에스트로겐 주입(길항작용)
+(남성 호르몬을 제거)=antiandrogen, 남성호르몬 제거치료시 뼈전이 감소 & PSA 감소 내분비치료, 즉 호르몬 치료가 안되면, chemotherapy한다
+-> chemotherapy안되면 target therapy, androgen 표적치료한다
+- 호르몬 치료에 듣지 않는 전립샘암 : chemotherapy or target therapy
+77. 이 환자의 적절한 다음 검사는?
+1) 골주사 2) 전립선생검 3) 복부전산화단층촬영
+4) 복부자기공명영상술 5) 경직장전립선 초음파촬영
+해설(김철성p)
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은 아니지만 암을 배제하기 위해 확진검사를 꼭! 하여야 하겠습니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA가 높다고 했으므로로 확진을 위해 TRUS with biopsy를 해줍니다.
+답 : 2)
+78. 상기환자는 국소전립선압(T1c, gleason score7)으로 확진되었다. 가장 적절한 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설 :
+전립선암의 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best
+- Radiotherapy(RT) : 신체가 약할 때
+- 냉동요법
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 :
+호르몬 치료로 에스트로겐 주입(남성 호르몬을 제거)
+=antiandrogen
+- 호르몬 치료에 듣지 않는 전립샘암 :
+chemotherapy or target therapy
+79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설 : (위의 문제 해설과 같습니다.)
+전립선암의 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best
+- Radiotherapy(RT) : 신체가 약할 때
+- 냉동요법
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 :
+호르몬 치료로 에스트로겐 주입(남성 호르몬을 제거)
+=antiandrogen
+- 호르몬 치료에 듣지 않는 전립샘암 :
+chemotherapy or target therapy
+(80 - 83) 65세 남자가 종합검진 결과 PSA가 8.7 ng/ml로 비뇨기과에 내원하였다.
+요 검사상 특이소견은 없었고 직장수지검사에서도 결절은 만져지지 않았다.
+80. 이 환자의 적절한 다음 검사는?
+1) 골주사
+2) 전립선생검
+3) 복부전산화단층촬영
+4) 복부자기공명영상술
+5) 경직장전립선초음파촬영
+답) 2번. 전립선생검(TRUS with biopsy)
+해설)
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은 아니지만 암을 배제하기 위해 확진검사를 꼭! 하여야 하겠습니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA 8.7 > 3 이므로 확진을 위해
+TRUS with biopsy를 해줍니다.
+81. 상기환자는 국소전립선암(T1c, gleason score 7 으로 확진되었다. 가장 적절한 치료법은 ?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+82. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는 ?
+1)골 2)폐 3)간 4)뇌 5)신장
+해설)
+전립선암의 혈행선 전이의 호발 부위는 뼈입니다.!
+참고로, RCC는 lung으로 전이가 잘됩니다.
+답)1번 골
+40
+40. 상기환자는국소전립샘암(T1c, gleason score7)으로확진되었다. 가장적절한치료법은?
+① 표적치료
+② 호르몬치료
+③ 전신항암치료
+④ 근치적전립선절제술
+⑤ 경요도전립선절제술
+답 : ④
+16-78번과 동일한 문제
+전이가 되지 않은 전립샘암 환자의 경우 근치적 전립선 절제술을 시행합니다.
+전이가 된 전립샘 암의 경우에는 호르몬치료를 합니다.
+전립샘 암에서 전이가 잘 되는 장기는 골(뼈) 입니다.
+6. 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best, 싹제거 (장기+주위 LN까지 제거)
+(수술적응증: 여명이 10년이상 남은 사람만 수술한다. 즉, 수명이 10년이상 남은사람)
+- Radiotherapy(RT) : 수술의 적응증이 안되고 신체가 약할 때 (건강할 땐 아닙니다!)ま
+- 냉동요법
+- 미세수술(로봇수술)
+- chemotherapy
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 : 호르몬 치료로 에스트로겐 주입(길항작용)
+(남성 호르몬을 제거)=antiandrogen, 남성호르몬 제거치료시 뼈전이 감소 & PSA 감소 내분비치료, 즉 호르몬 치료가 안되면, chemotherapy한다
+-> chemotherapy안되면 target therapy, androgen 표적치료한다
+- 호르몬 치료에 듣지 않는 전립샘암 : chemotherapy or target therapy
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+답: 4) 근치적전립선절제술
+41
+41. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는?
+① 골
+② 폐
+③ 간
+④ 뇌
+⑤ 신장
+답 : 1) 골
+15-82와 동일한 기출
+전립선암의 혈행선 전이의 호발 부위는 골(뼈) 입니다.
+RCC는 lung으로 전이가 잘됩니다.
+3. 특징
+- 혈행성 전이의 호발 부위 : 뼈!!!17pま 80%는 bone으로 전이가 일어난다. ⇒반드시 출제
+. axial skeletal (m/c) : Pelvic bone, vertebra, rib, skull
+. 내장 전이 : 폐, 간, 부신, CNS
+42. 이 환자(전립샘암환자)의 bone scanning 결과 뼈 전이가 확인 되었다. 올바른 치료법은?
+① 호르몬요법
+②
+③
+④
+⑤
+답 : 1) 호르몬 요법
+보기 복원이 되지 않았습니다.
+16-79문제와 동일한 보기 일 것을 추정 됩니다.
+전립샘암 전이시 TOC는 호르몬 요법 입니다.
+6. 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best, 싹제거 (장기+주위 LN까지 제거)
+(수술적응증: 여명이 10년이상 남은 사람만 수술한다. 즉, 수명이 10년이상 남은사람)
+- Radiotherapy(RT) : 수술의 적응증이 안되고 신체가 약할 때 (건강할 땐 아닙니다!)ま
+- 냉동요법
+- 미세수술(로봇수술)
+- chemotherapy
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 : 호르몬 치료로 에스트로겐 주입(길항작용)
+(남성 호르몬을 제거)=antiandrogen, 남성호르몬 제거치료시 뼈전이 감소 & PSA 감소 내분비치료, 즉 호르몬 치료가 안되면, chemotherapy한다
+-> chemotherapy안되면 target therapy, androgen 표적치료한다
+- 호르몬 치료에 듣지 않는 전립샘암 : chemotherapy or target therapy
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+답: 2)호르몬치료
+43
+43. 75세 남자가 내원 3일 전 부터 무통성 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20년간 피운 병력이 있으며, 방광경검사 상 좌측벽에 1~2cm 크기의 유두상종물이 4개 확인 되었다.
+이 환자의 다음 처치는?
+① 방사선치료
+② 방광부분절제술
+③ 방광내항암제주입
+④ 근치적방광적출술
+⑤ 경요도방광종양절제술
+17-77~78 문제와 동일 합니다.
+아래 관련 기출과 해설을 보시는 것이 효율적이라 생각 되어 이 문제에서 의 해설은 생략합니다.
+항상 나오는 왕마 문제라고 하더니 올해도 출제 되었습니다.
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고,
+방광암의 확진은 cystoscopy & biopsy
+이후, 경요도방광종양절제술로 제거합니다.
+<방광암의 진단>
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱대신 할 수 있는 것이 TUR (Transurethral Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료,
+진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray(17-77~78)
+75세 남자가 내원 3일 전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20
+년간 피운 병력이 있으며 방광경 검사상 좌측벽에 1-2cm 크기의 유두상 종물이 4개 확인 되었다.
+17-77. 이 환자의 다음 처치는?
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적출술
+5) 경요도방광종양절제술
+답 5)
+17-78. 수술 후 조직검사에서 방광의 근육층을 침범한 방광암으로 확진 되었다.
+이 환자의 적절한 다음 치료는?
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG 주입
+5) 근치적방광적출술
+답 : 5)
+17-77 해설
+항상 나오는 왕마 문제라고 하더니 올해도 출제 되었습니다. 하지만 올해는 이 다음번 문제가 살짝 다
+르게 출제 되었으니 주의해서 봐주세요
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고,
+방광암의 확진은 cystoscopy & biopsy
+이후, 경요도방광종양절제술로 제거합니다.
+17-77 관련 이론 <방광암의 진단>
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱대신 할 수 있는 것이 TUR (Transurethral Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+17-78 해설
+: 이 문제가 바로 문제의 조건을 살짝 바꾼 문제입니다.
+작년까지는 매년 고유층을 침범한 종양으로 출제되어 BCG주입하면 되었지만 올해는 근육층 침범으로 바뀌었고 근육층을 침범할 경우 방광암 T2로 근치적방광적출술을 시행해야 합니다.
+- Ta(single low-to-moderate grade) : TUR 시행
+- Tis, Ta(large multiple), T1 : TUR 시행 후 BCG
+(BCG는 우리가 알고있는 vaccine 맞습니다~immunotherapy로 재발방지 위해)
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+44
+44. 상기환자는 수술 후 고유층을 침범한 이행세포암으로 판명되었다. 다음 처치로 가장 적절한 치료는?
+① 호르몬요법
+② 방사선요법
+③ 전신적화학적요법
+④ BCG 주입
+⑤ 근치적방광적출술
+43번 관련 기출 문제와 해설을 참고하세요
+(비근육침범암의 위험 인자 중 ‘다발성’을 갖고 있다고 볼 수 있겠습니다.)
+43번 관련 기출 문제와 해설을 참고하세요
+45. 70세 남자가 야간뇨, 빈뇨, 약한 요흐름 등의 하부요로 증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정 약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+① 증상점수
+② 소변검사
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 형청전립샘특이항원
+답 : 3번 잔뇨검사
+45~47번은 연결된 왕마 문제 입니다
+2. Malignant tumor
+(5) Prostatic cancer
+4). 진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+( PSA> 3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+13-54. 상기환자는 요검사상 RBC & WBC : 0-1/HFF, 국제전립선증상점수 : 21, 최대요흐름속도 : 10 ml/sec,
+전립샘크기 : 45g 이었다. 다음 중 증상개선을 위한 적절한 치료법이 아닌 것은?
+① 알파차단제
+② 베타차단제
+③ 레이져열치료
+④ 경요도전립샘절제술
+⑤ 5알파-환원효소억제제
+답 : ②
+위 환자는 BPH환자로 국제전립선증상점수 21점으로 severe(20∼35)에 해당됨.
+•medical Tx : alpha-adrenergic blockers, 5 alpha-reductase inhibitor
+•surgical Tx :
+- TUR-P(Transurethral resection of the prostate),
+TUIP(Transurethral incision of the prostate)
+- open prostatectomy
+•minimally invasive therapy
+- 레이져치료
+16-82. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정 약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+1) 잔뇨검사
+2) 증상점수
+3) 소변검사
+4) 직장손가락검사
+5) 혈청전립샘특이항원
+16-82 해설
+● 진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+(PSA> 3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+12-6~7. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의 하부요로증상을 주소로 내원하였다.
+외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+12-6. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+1. 잔뇨검사
+2. 증상점수
+3. 소변검사
+4. 직장손가락검사
+5. 혈청전립샘특이항원
+12-6 해설 : 증상으로 보아 BPH로 판단할 수 있습니다. BPH
+진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+12-7. 다음 중 전립샘 비대증환자에서 가장 효과적인 약물은?
+1. 교감신경자극제
+2. 부교감신경자극제
+3. 알파교감신경차단제
+4. 베타교감신경차단제
+5. 5-알파 산화효소억제제
+12-7 해설
+Medical therapy
+a. alpha-adrenergic blockers : Alfuzosin, Doxazosin, Tamsulosin, Terazosin
+b. 5 alpha-reductase inhibitor
+c. a+b 의 혼합요법 : 증상호전 + 진행 방지를 위함
+d. phytotheraphy : 생약 성분의 식물요법, 이론상만 효과적, 부작용은 없는 편
+☞ 알파교감신경차단제와 5-알파환원효소억제제 모두 해당합니다. 5번은 ‘산화’가 아니라 ‘환원’이죠
+46
+46. 최근상기남자가감기약을복용후급성요폐로응급실에내원하였다. 이환자에게우선시행해야할치료는?
+① 도뇨관삽입
+② 복부단순촬영
+③ 알파차단제투여
+④ 역행성요도조영술
+⑤ 방광요도경검사
+답 : 1)
+45번 관련 기출과 해설을 참고하세요
+45번 관련 기출과 해설을 참고하세요
+47. 상기환자는 알파차단제와 5-a 환원효소차단제를 1년째 복용 중 이며 급성요폐로 응급실에 2차례 내원하여 치료 받은 적이 있다. 이 환자의 적절한 다음 치료는?
+①
+② 호르몬치료
+③
+④ 경요도 전립선 절제술
+⑤ 근치적 전립선 절제술
+45번과 연결되는 문제이나 16-83과 동일한 기출 입니다.
+아래 관련 기출과 해설을 참고하세요.
+45번과 연결되는 문제이나 16-83과 동일한 기출 입니다.
+아래 관련 기출과 해설을 참고하세요.
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+16-83 해설 :
+●Tx 치료
+③ surgical therapy
+“수술의 적응증”
+refractory urinary retention(2년째 약을 복용했지만 치료되지 않는 요폐이므로)
+recurrent gross hematuria
+recurrent UTI
+bladder stone
+large bladder diverticula
+renal insufficiency
+48
+48-49.65세남자가무통성육안적혈뇨를주소로내원. 초음파검사상우측신하극 3x4cm의종물발견
+48. 전이여부진단에가장좋은검사법은?
+①신동맥조영술
+②복부단순촬영술
+③경정맥신우조영술
+④역행성요로조영술
+⑤복부전신단층촬영술
+48~49번은 연결 된 문제 입니다. 12년도 1~2번과 동일 문제이고 무통성 혈료는 증례로 나왔을 경우 신세포암과 방광암으로 구분 됩니다. 12년도 51~52번 문제도 함께 보시고 문제상에서 두 암의 차이를 확인하세요.
+2. Malignant tumor
+3) Bladder Tumor
+3. 진단
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진 : 방광암!!!
+✱ 대신 할 수 있는 것이 TUR (Transurethral Resection)
+- 마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고
+- cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+✱ 간단히 보는 방광암 Tx
+- Ta : TUR 시행
+- Tis, Ta, T1 : TUR 시행 후 BCG
+- 근육층 침범한 방광암(T2~) : 방광 들어냄 (radical cystectomy)
+- 전이한 방광암 : chemotherapy (30~50%에서 효과 있음)
+※ 고유층, submucosa 침범시 T1 이므로 BCG 를 주입합니다.
+근육층을 침범했으면 T2이므로 radical cystectomy
+(근치적 방광 적출술)을 시행
+12-5. 표재성 방광암 환자에서 경 요도절제술 후 방광내 BCG 주입법의 적응증이 아닌 경우는?
+1. Tis
+2. Ta, single
+3. Ta, recurrent
+4. Ta, multiple
+5. T1, low grade
+BCG 주입법의 대상은 Tis, Ta, T1의 병기로 large, multiple. high-grad or recurrent와 고유판침법에 해당됩니다.
+특이하게 Tis도 TUR 후 BCG 주입하네요!! 아래 table로 확인해주세요!
+답:　②
+11-1~3. 70세 남자가 무통성 육안적 혈뇨를 주소로 비뇨기과에 내원하였다. 과거력상 20년이
+상의 흡연외에 특이소견은 없었다. IVP 상 좌측 방광벽에 2Cm 크기의 음영결손이 관찰되었다.
+11-1. 확진을 위해 가장 먼저 시행해야 할 검사는?
+① 복부 초음파 검사
+② 복부자기공명영상술
+③ 방광경검사 및 생검
+④ 복부전산화단층촬영
+⑤ 경직장초음파촬영술
+답 3)
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+11-2. 상기환자는 경요도절제술시행 후 조직검사상 고유층을 침범한 이행세포암으로 확진되었다. 이 환자의 병기는?
+① Ta ② T1 ③ T2 ④ T3 ⑤ T4
+고유층을 침범하였으므로 T1
+답 2)
+11-3. 이 환자의 적절한 치료는?
+① 호르몬치료
+② 방사선 치료
+③ 전신 화학요법
+④ 방광내 BCG 주입
+⑤ 근치적 방광적출술
+T1의 경우 TUR + BCG 이므로
+답 4)
+49
+49. 상기환자가 근육층을 침범하는 신세포암으로 진단 되었고 다른 장기의 전이는 없었을 때 가장 좋은 치료법은?
+① 면역치료
+② 방사선치료
+③ 부분신절제술
+④ 전신항암치료
+⑤ 근치적신절제술
+답 : 5 --> 3
+신장의 부분절제가 가능한 이유 : 신장은 5개의 segment a. 가 상호연결이 되어있지 않아서 부분 절제가 용이합니다. (장인엽교수님 수업에서 배웠던 신장해부학파트 참고)
+48번 참고 하세요
+71. 다음 중 방광경검사의 적응증이 아닌 것은
+1. 전립샘암
+2. 방광암
+3. 혈뇨
+4. 재발성 요로감염
+5. 역행성 신우조영술
+해설 - 김철성P
+항상 빈출되는 왕마 문제입니다. 아닌 보기 하나만 바꿔서 내셨습니다.
+방광경검사의 적응증 : 혈뇨, 방광암, 재발성요로감염, 역행성 신우조영술, 방광결석,요도협착,요도결석 등
+.
+매년마다 나오는 빈출이고 혈뇨, 방광암, 재발성요로감염, 역행성 신우조영술, 이 4가지
+외우시고 다른 답 하나 고르는 문제가 계속 나왔습니다.
+72. 요관 폐색에 의한 수신증 발생 시 가장 먼저 병리학적 변화가 오는 곳은
+1) 신배
+2) 신우
+3) 요관
+4) 방광
+5) 요도
+정답 : 1
+해설 - 김철성p
+hydronephrosis 초기에 calyx(신배)의 fornix 부분에 먼저 이상이 생긴다.
+73. 다음 중 PSA 치가 증가하는 질환이나 상태가 아닌 것은
+1) 전립선암
+2) 전립선염
+3) 전립선 결석
+4) 전립선 생검
+5) 전립선 비대증
+해설 - 김철성p
+** PSA 증가 질환(PSA 증가 있다고 해서 반드시 암은 아니다!, 50%에서만 암)ま, 17pま
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+74.
+65세 남자가 종합검진 결과 PSA가 8.7ng/ml로 비뇨기과에 내원하였다. 요 검사상 특이소견은 없었
+고, 직장수지검사에서도 결절은 만져지지 않았다. 이 환자의 적절한 다음 검사는
+1) 골주사
+2) 전립선 생검
+3) 복부전산화단층촬영
+4) 복부자기공명영상술
+5) 경직장전립선초음파촬영
+해설 - 김철성p
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은
+아니지만 암을 배제하기 위해 확진검사를 꼭! 해야 합니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA가 높다고 했으므로 확진을 위해 TRUS with biopsy를 해줍니다.
+(TRUS with biopsy : 초음파로 위치 확인하면서 생검하는 것)
+* TRUS : Transrectal Ultrasound
+(77-78)
+75세 남자가 내원 3일 전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20
+년간 피운 병력이 있으며 방광경 검사상 좌측벽에 1-2cm 크기의 유두상 종물이 4개 확인 되었다.
+답 5)
+해설
+항상 나오는 왕마 문제라고 하더니 올해도 출제 되었습니다. 하지만 올해는 이 다음번 문제가 살짝 다
+르게 출제 되었으니 주의해서 봐주세요
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고,
+방광암의 확진은 cystoscopy & biopsy
+이후, 경요도방광종양절제술로 제거합니다.
+<방광암의 진단>
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱대신 할 수 있는 것이 TUR (Transurethral Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료,
+진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+77. 이 환자의 다음 처치는
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적출술
+5) 경요도방광종양절제술
+78. 수술 후 조직검사에서 방광의 근육층을 침범한 방광암으로 확진 되었다. 이 환자의 적절한 다음 치료는
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG 주입
+5) 근치적방광적출술
+답 : 5)
+해설 : 이 문제가 바로 문제의 조건을 살짝 바꾼 문제입니다. 작년까지는 매년 고유층을 침범한 종양으로 출제되어 BCG주입하면 되었지만 올해는 근육층 침범으로 바뀌었고 근육층을 침범할 경우 방광암 T2로 근치적방광적출술을 시행해야 합니다.
+- Ta(single low-to-moderate grade) : TUR 시행
+- Tis, Ta(large multiple), T1 : TUR 시행 후 BCG
+(BCG는 우리가 알고있는 vaccine 맞습니다~
+immunotherapy로 재발방지 위해)
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+79. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름 등의 하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은
+1) 잔뇨검사
+2) 증상점수
+3) 소변검사
+4) 직장손가락검사
+5) 혈청전립샘특이항원
+해설 - 김철성p
+**진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : Hematuria/Pyuria 확인을 위해서
+- PSA in select patients : 전립샘 항원 검사 (PSA>3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) 17pま
+. mild: 0~7, moderate: 8~9, severe: 20~35
+80. 78세 남자가 급성요폐로 응급실에 내원하였다. 과거력 상 알파 차단제와 5-알파 환원효소차단제를 2년째 복용 중이며 최근 과음으로 발생한 급성요폐로 응급실에 2차례 내원하여 치료받은 적이 있다. 이 환자의 적절한 다음 치료는
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+.해설 - 김철성p
+③ surgical therapy 17pま
+- 수술의 적응증
+. refractory urinary retention
+. recurrent gross hematuria
+. recurrent UTI
+. bladder stone
+. large bladder diverticula
+. renal insufficiency
+81. 65세 남자가 무통성 육안적혈뇨를 주소로 내원하였다. 초음파 검사 상 우측 신하극 3x4cm의 불균질한 에코를 보이는 종물이 발견되었다. 이 질환의 확진과 전이여부를 진단하기 위한 가장 좋은 검사법은
+1) 신동맥조영술
+2) 전신단층촬영술
+3) 복부단순촬영술
+4) 역행성요로조영술
+5) 경정맥성요로조영술
+정답: 2번
+해설 –김철성p
+① IVP : 과거에 많이 사용 : 혈뇨있을 때!! IVP 검사!!
+② U/S : 많이 사용하고 있으며 의사의 실력이 중요
+- mass 확인 : cystic (benign), solid (malignant)
+③ CT : 신장암!!! 진단및 병기 확인에 가장 좋음, mass평가에 가장 좋다.
+-주변장기로의 전이확인이 가능, Vena cava 잘 안보이면 MRI찍는다.
+④ renal angiography
+⑤ bone scan : 뼈 전이를 확인하기 위해
+⑥ MRI : 신장암이 renal vein을 따라 vena cava로 thrombus 가 이동함. ま
+그 때 thrombi 가 vena cava 에 있나 없나를 보는, 즉 vena cava 전이 여부 확인
+⑦ fine needle aspiration
+a. renal abscess 또는 infected cyst 가 의심될 때
+b. RCC 와 metastatic malignancy 의 감별이 필요할 때
+c. RCC 와 renal lymphoma 의 감별이 필요할 때
+⑧ venacavography
+⑨ PET :전이 질환의 전신 치료에 대한 반응을 보는데 유용
+82. 상기환자는 근육층을 침범하는 신세포암으로 진단되었다. 가장 좋은 치료법은
+1) 면역치료
+2) 표적치료
+3) 방사선 치료
+4) 항암치료법
+5) 근치적 신절제술
+정답: 5번
+해설 –김철성p
+근육층까지 침범하는 RCC이면서 3x4정도의 종물로 보아 T1~T2 정도 되는 cancer로 의심되며 이때는
+Radical nephrectomy를 시행해줍니다.
+학습부 내용 첨부합니다.
+7. Treatment
+1) localized RCC
+① Radical nephrectomy
+: fascia- fat- renal parenchymal 을 한 덩어리로 제거하여야 tumor가 퍼지지 않는다.
+- 수술법 : renal a. 와 v. 을 clamping 하고 kidney를 ice로 10분간 처리하면 4도 정도의 온
+도에서 1hr 가량 function을 유지하며 수술 가능
+- solitary kidney 일 경우 partial surgery 함
+② renal (or nephron) sparing surgery : 4cm 이하의 적은 병변에서 시행 Partial nephrectomy
+③ cryoablation (냉동), HIFU ( 초음파 이용해서 태움), RF ablation (radio frequency )
+: 여러개의 작은 병변이 있을 때 시행
+④ 관찰: 3cm 이하의 작은 병변을 가진 노인의 경우
+2) Metastatic RCC (30%) (효과 좋은 것 두가지: 5번 면역치료 & 6번 표적치료)
+① radical nephrectomy
+② 방사선 치료
+③ 호르몬 치료
+④ 항암 치료
+⑤ 면역 치료 : INF alpha, IL-2
+⑥ 표적치료 : gene을 차단, 최근추세이나 효과가 좋지는 않음
+<16기출>
+73. 다음 중 급성요폐로 응급실에 내원한 70세 환자에게 도뇨관을 삼입하려 한다. 다음의 도뇨관 삽입법중 틀린 것은?
+1) 삽입 후 도뇨관을 하복부에 고정한다.
+2) 요도 내에 윤활제를 부드럽게 주입한다.
+3) 성기를 복부와 수직으로 세워 도뇨관을 삽입한다.
+4) 외성기와 주변피부를 멸균 용액으로 넓게 소독한다.
+5) 도뇨관을 삽입 후 소변배출 여부를 확인하지 않고 풍선을 부풀린다.
+답 : 5)
+해설 (김철성p)
+<도뇨관 삽입 방법>
+1. 글러브 착용 : 무균적으로 착용
+2. 멸균제 도포 (소독)
+- 요도 입구부터 시작하여 점점 넓게 도포한다.
+- 소독제로 베타딘을 사용
+- Glans만 소독한다(x)
+3. 외과적 방포 덮기 (구멍포 씌우기)
+4. 윤활제 주입 : 남성은 주사기로 주입
+여성은 도뇨관 위에 직접 도포
+5. 도뇨관 삽입 : 남성의 경우 카테터 끝까지 삽입
+- 한 번 삽입을 실패 했을시 두 번은 하지 않는다.
+- 도뇨관이 들어가지 않을 때에는 가는 것을 선택해서
+다시한다(X)
+- 삽입시 penis를 위로 올려 복부와 수직이 되게 한다.
+6. 요배출 확인
+7. ballooning : saline 5cc 집어넣어준다
+8. 삽입 완료 후 glans 부위를 다시 소독해주고,
+카테터를 복부에 고정시킨다.
+74. 다음 중 방광경검사의 적응증이 아닌 것은?
+1) 혈뇨 2) 방광암 3) 요관결석 4) 재발성 요로감염 5) 역행성 신우조영술
+해설(김철성p) _강의안과 학습부에 해당 내용이 없어서 인터넷 검색했습니다.
+교수님께서 알아두라고 강조하셨었습니다.
+요도 및 방광 등 하부요로의 해부학적인 형태와 육안적 소견을 확인할 수 있기 때문에 요도협착, 요도결석, 전립선비대증, 방광암, 방광결석 등 하부요로 질환의 진단이 기본적인 적응증입니다. 특히 혈뇨의 원인을 밝히는 데 유용하며, 원인을 알 수 없는 요로감염의 진단에도 이용할 수 있습니다. 또한 요도 및 방광 종양이 의심되는 환자 혹은 종양 치료를 받고 추적검사 중인 환자에게 방광경검사를 이용하여 요세포검사 및 조직검사를 하여 종양의 진단 및 재발 여부를 확인할 수 있습니다. 요관 및 신장 등 상부요로 질환에 대한 검사에도 이용할 수 있는데, 요관카테터를 방광 내에 있는 요관 입구에 삽입하여 신장의 소변을 채취하는 요세포검사에 이용할 수 있으며, 요관의 막힘이나 요관 및 신장의 형태를 확인하기 위해서 시행하는 역행성신우 요관조영술 촬영에도 이용할 수 있습니다. 또한 방광경에 기구를 삽입하여 방광 및 요도의 결석 혹은 이물질을 제거하는 등의 치료 목적으로도 사용할 수 있습니다.
+답 : 3) 요관결석
+75. 요관 폐색에 의한 수신증 발생시 가장 먼저 병리학적 변화가 오는 곳은?
+1) 신배 2) 신우 3) 요관 4) 방광 5) 요도
+해설(김철성p)Hydronephrosis 수신증
+답 : 1) calyx 신배
+76. 다음 중 PSA가 증가하는 원인이 아닌 것은?
+1) 전립선염 2) 전입선암 3) 전립선 결석 4) 직장수지검사 5) 전립선비대증
+해설(김철성p) PSA 증가 질환(PSA 증가 있다고 해서 반드시 암은 아니다!, 50%에서만 암)
+① 전립샘암 ② BPH ③ 감염 (전립샘염) ④ 전립샘 생검
+⑤ 요도의 기구 ⑥ 전립샘 경색 ⑦ 심한 전립샘 마사지
+답 : 3)
+77. 이 환자의 적절한 다음 검사는?
+1) 골주사 2) 전립선생검 3) 복부전산화단층촬영
+4) 복부자기공명영상술 5) 경직장전립선 초음파촬영
+해설(김철성p)
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은 아니지만 암을 배제하기 위해 확진검사를 꼭! 하여야 하겠습니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA가 높다고 했으므로로 확진을 위해 TRUS with biopsy를 해줍니다.
+답 : 2)
+78. 상기환자는 국소전립선압(T1c, gleason score7)으로 확진되었다. 가장 적절한 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설 :
+전립선암의 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best
+- Radiotherapy(RT) : 신체가 약할 때
+- 냉동요법
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 :
+호르몬 치료로 에스트로겐 주입(남성 호르몬을 제거)
+=antiandrogen
+- 호르몬 치료에 듣지 않는 전립샘암 :
+chemotherapy or target therapy
+79. 이 환자가 10년 후 척추와 골반뼈에 전이가 발생하였다. 가장 적절한 다음 치료법은?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설 : (위의 문제 해설과 같습니다.)
+전립선암의 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best
+- Radiotherapy(RT) : 신체가 약할 때
+- 냉동요법
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 :
+호르몬 치료로 에스트로겐 주입(남성 호르몬을 제거)
+=antiandrogen
+- 호르몬 치료에 듣지 않는 전립샘암 :
+chemotherapy or target therapy
+(80-81) 75세 남자가 내원 3일 전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑 이상의 담배를 20년간 피운 병력이 있으며 방광경 검사상 좌측벽에 2 x 1.5cm 크기의 유두상 종물이 확인 되었다.
+80. 이 환자의 다음 처치는?
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적출술
+5) 경요도방광종양절제술
+해설
+항상 나오는 ..문제입니다. 왕마이니 꼭 기억해주세요;)
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+이후, 경도적방광종양절제술로 제거합니다.
+<방광암의 진단>
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱ 대신 할 수 있는 것이 TUR (Transurethral
+Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료,
+진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+81. 수술 후 조직점사에서 방광의 고유층을 침범한 CIS(carcinoma in situ)로 확진 되었다. 이 환자의 적절한 다음 치료는?
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG 주입
+5) 근치적방광적출술
+해설 :
+- Ta(single, low-to-moderate grade) : TUR 시행
+- Tis, Ta(large multiple), T1 : TUR 시행 후 BCG
+(BCG는 우리가 알고있는 vaccine 맞습니다~
+immunotherapy로 재발방지 위해)
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+82. 70세 남자가 빈뇨, 야간뇨, 약한 요흐름을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다. 이 환자에서 기본적으로 검사해야 할 사항이 아닌 것은?
+1) 잔뇨검사
+2) 증상점수
+3) 소변검사
+4)직장손가락검사
+5) 혈청전립샘특이항원
+해설 :
+●진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+( PSA> 3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+83. 78세 남자가 급성요폐로 응급실에 내원하였다. 과거력상 알파차단제와 5-알파 환원효소차단제를 2년째 복용 중이며 최근 과음으로 발생한 급성요폐로 응급실에 2차례 내원하여 치료받은 적이 있다. 이 환자의 적절한 다음 치료는?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설 : ●Tx 치료
+③ surgical therapy
+“수술의 적응증”
+refractory urinary retention(2년째 약을 복용했지만 치료되지 않는 요폐이므로)
+recurrent gross hematuria
+recurrent UTI
+bladder stone
+large bladder diverticula
+renal insufficiency
+84. 65세 남자가 무통성 육안적혈뇨를 주소로 내원하였다. 초음파검사 상 우측 신하극 3 x 4cm의 불균질한 에코를 보이는 종물이 발견되었다. 이 질환의 확진과 전이여부를 진단하기 위하 가장 좋은 검사법은?
+1) 신동맥조영술
+2) 전산단층촬영술
+3) 복부단순촬영술
+4) 역행성요로조영술
+5) 경정맥성요로조영술
+해설
+-Dx.
+① IVP : 과거에 많이 사용 : 혈뇨있을 때!! IVP 검사!!
+② U/S : 많이 사용하고 있으며 의사의 실력이 중요
+mass 확인 : cystic (benign), solid (malignant)
+③ CT : 신장암 !!!진단및 병기 확인에 가장 좋음
+④ renal angiography
+⑤ bone scan : 뼈 전이를 확인하기 위해
+⑥ MRI : 신장암이 renal vein을 따라 vena cava로 thrombus 가 이동함.
+<15기출>
+79. 다음 중 급성요폐로 응급실에 내원한 70세 환 자에게 도뇨관을 삽입하려 한다. 다음의 도뇨관 삽입방법 중 틀린 것은?
+1) 삽입 후 도뇨관을 하복부에 고정한다.
+2) 요도내에 윤활제를 부드럽게 주입한다.
+3) 외성기와 주변피부를 멸균용액으로 소독한다.
+4) 성기를 복부와 수직으로 세워 도뇨관을 삽입한다.
+5) 도뇨관을 10cm정도 삽입 후 5cc의 증류수를 넣고 풍선을 부풀린다.
+해설)
+카테터는 거의 끝까지 삽입하여야 풍선 부풀릴 때 요도 파열을 막을 수 있습니다.
+남성의 경우 요도(20cm)에 폴리(25-30cm)카테터를 카테터 끝까지 부드럽게 삽입합니다.
+Ⅰ. 경요도적 시술 (Transurethral Procedures)
+중 도뇨 (urethral catheterization)
+3) 카테터 삽입방법 (도뇨법)
+1. 글러브 착용 : 무균적으로 착용
+2. 멸균제 도포 (소독)
+- 요도 입구부터 시작하여 점점 넓게 도포한다.
+- 소독제로 베타딘을 사용
+- Glans만 소독한다(x)
+3. 외과적 방포 덮기 (구멍포 씌우기)
+4. 윤활제 주입 : 남성은 주사기로 주입
+여성은 도뇨관 위에 직접 도포
+5. 도뇨관 삽입 : 남성의 경우 카테터 끝까지 삽입
+- 한 번 삽입을 실패 했을시 두 번은 하지 않는다.
+- 도뇨관이 들어가지 않을 때에는 가는 것을 선택해서 다시한다(X)
+- 삽입시 penis를 위로 올려 복부와 수직이 되게 한다.
+6. 요배출 확인
+7. ballooning : saline 5cc 집어넣어준다
+8. 삽입 완료 후 glans 부위를 다시 소독해주고, 카테터를 복부에 고정시킨다.
+(80 - 83) 65세 남자가 종합검진 결과 PSA가 8.7 ng/ml로 비뇨기과에 내원하였다.
+요 검사상 특이소견은 없었고 직장수지검사에서도 결절은 만져지지 않았다.
+80. 이 환자의 적절한 다음 검사는?
+1) 골주사
+2) 전립선생검
+3) 복부전산화단층촬영
+4) 복부자기공명영상술
+5) 경직장전립선초음파촬영
+해설)
+prostate cancer 초기단계 특징은 무증상, PSA level상승입니다. PSA증가 있다고 해서 반드시 암은 아니지만 암을 배제하기 위해 확진검사를 꼭! 하여야 하겠습니다.
+* Tumor marker : PSA 3ng/ml ↑
+남자의 PSA 8.7 > 3 이므로 확진을 위해
+TRUS with biopsy를 해줍니다.
+답) 2번. 전립선생검(TRUS with biopsy)
+81. 상기환자는 국소전립선암(T1c, gleason score 7 으로 확진되었다. 가장 적절한 치료법은 ?
+1) 표적치료
+2) 호르몬치료
+3) 전신항암치료
+4) 근치적전립선절제술
+5) 경요도전립선절제술
+해설)
+전립선암의 치료
+① 국소 전립샘암 (Tis, T1, T2)
+- 주의 깊게 관찰 : 노인, 잘 분화된 전립샘암
+- radical prostectomy : best
+- Radiotherapy(RT) : 신체가 약할 때
+- 냉동요법
+② 국소 진행 암 (T3)
+- RT 주로 사용
+- 보조적 호르몬 + RT
+③ 전이암 (T4) : 항암제 전에 호르몬!!! 치료를 먼저함
+- 초기 내분비 치료 :
+호르몬 치료로 에스트로겐 주입(남성 호르몬을 제거)
+=antiandrogen
+- 호르몬 치료에 듣지 않는 전립샘암 :
+chemotherapy or target therapy
+답) 4번
+, 근치적전립선절제술(radical prostectomy)
+82. 이 환자가 향후 전이를 가장 잘 할 수 있는 장기는 ?
+1)골 2)폐 3)간 4)뇌 5)신장
+해설)
+전립선암의 혈행선 전이의 호발 부위는 뼈입니다.!
+참고로, RCC는 lung으로 전이가 잘됩니다.
+답)1번 골
+83. 다음 중 PSA치가 증가하는 질환이나 상태가 아닌 것은 ?
+1) 전립선암
+2) 전립선염
+3) 전립선결석
+4) 전립선생검
+5) 전립선비대증
+해설)
+PSA 증가 질환
+①전립샘암 ②BPH ③감염(전립샘염) ④전립샘 생검
+⑤요도의 기구 ⑥전립샘 경색 ⑦심한 전립샘 마사지
+답)3번,
+전립선 결석은 PSA 증가 하지 않습니다.~
+(84-85) 75세 남자가 내원 3일전부터 무통성 육안적 혈뇨를 주소로 내원하였다. 1일 1갑이상의 담배를 20년간 피운 병력이 있으며 방광경 검사상 좌측벽에 2X1.5 cm 크기의 유두상 종물이 확인되었다.
+84. 이 환자의 다음 처치는?
+1) 방사선치료
+2) 방광부분절제술
+3) 방광내 항암제주입
+4) 근치적방광적수술
+5) 경요도방광종양절제술
+해설)
+항상 나오는 ..문제입니다. 왕마이니 꼭 기억해주세요;)
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+이후, 경도적방광종양절제술로 제거합니다.
+<방광암의 진단>
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱ 대신 할 수 있는 것이 TUR (Transurethral
+Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료,
+진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+답)5번,
+경요도방광종양절제술
+85. 수술 후 조직검사에서 방광의 고유층을 침범한 이행세포암으로 확진 되었다. 이 환자의 적절한 다음 치료는 ?
+1) 방사선치료
+2) 전신화학요법
+3) 방광부분절제술
+4) 방광내 BCG주입
+5) 근치적방광적출술
+해설)
+고유층, submucosa 침범한 경우 T1이므로
+방광내 BCG를 주입해줍니다. ;-)
+<방광암의 치료>
+- Tis, Ta : TUR 시행
+- T1 : TUR 시행 후 BCG
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+만약 근육층까지 침범했다면? T2이므로
+radical cystectomy(근치적 방광 적출술)를 해주면 됩니다.
+답) 4번,
+방광내 BCG주입
+<14기출>
+110. 다음은 남성요도 카테터의 삽입 방법이다. 틀린것은?
+ⓛ 무균적으로 방포를 덮는다.
+➁ 멸균제를 음경과 주위피부에 도포한다.
+③ 윤활제를 남성의 요도내로 충분히 주입한다.
+➃ 도뇨관을 삽입 후 복부에 고정한다.
+➄ 요배출의 확인없이 5cc의 증류수를 넣고 풍선을 부풀린다.
+정답➄
+해설 ➄ 요배출을 확인한 뒤에 증류수를 넣어야함
+Ⅰ. 경요도적 시술 (Transurethral Procedures) 중
+도뇨 (urethral catheterization)
+3) 카테터 삽입방법 (도뇨법)
+1. 글러브 착용 : 무균적으로 착용
+2. 멸균제 도포 (소독)
+- 요도 입구부터 시작하여 점점 넓게 도포한다.
+- 소독제로 베타딘을 사용
+- Glans만 소독한다(x)
+3. 외과적 방포 덮기 (구멍포 씌우기)
+4. 윤활제 주입 : 남성은 주사기로 주입 여성은 도뇨관 위에 직접 도포
+5. 도뇨관 삽입 : 남성의 경우 카테터 끝까지 삽입
+- 한 번 삽입을 실패 했을시 두 번은 하지 않는다.
+- 도뇨관이 들어가지 않을 때에는 가는 것을 선택해서 다시한다(X)
+- 삽입시 penis를 위로 올려 복부와 수직이 되게 한다.
+6. 요배출 확인
+7. ballooning : saline 5cc 집어넣어준다
+8. 삽입 완료 후 glans 부위를 다시 소독해주고, 카테터를 복부에 고정시킨다.
+111-113). 75세 남자가 급성요폐를 주소로 내원하였다. 경직장수지검사 상 전립선이 30g정도 커져있었다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+111. 가장 먼저 시행해야 할 처치는?
+① 도뇨관 삽입
+② 방사선 치료
+③ 전립선생검
+④ 알파차단제 투여
+⑤ 경요도전립선절제술
+정답 ➀
+해설:
+상기환자는 경직장수지검사 상 전립선이 30g정도 커져있었다는 증상으로 보아 BPH로 판단할 수 있다. 이 경우, 급성요폐를 가장 우선적으로 해결해주어야하며 요배출을 해주어야 하는데, 이를 위해서는 도뇨관 삽입이 필요함
+112. 이 환자에서 가장 기본적으로 검사해야할 사항이 아닌 것은?
+➀ 소변검사 ➁ 증상점수 ➂ 요흐름검사
+➃ 직장손가락검사 ➄ 혈청전립선특이항원
+정답➂
+해설:
+BPH의 진단(초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+113. 응급처치 후 빈뇨와 야간뇨를 치료하기위해 상기환자에게 투여할 적절한 약제가 아닌 것은?
+➀ 알파차단제
+➁ 베타차단제
+➂ 항무스카린제
+➃ 5-알파환원효소억제제
+➄ 알파차단제 + 5-알파환원효소억제제
+정답➁
+해설:
+BPH의 약물치료
+1. alpha-adrenergic blockers(알파차단제)
+: Alfuzosin, Doxazosin, Tamsulosin, Terazosin
+2. 5-alpha-reductase inhibitor(5-알파환원효소억제제)
+3. a+b 의 혼합요법 : 증상호전 + 진행 방지를 위함
+4. phytotheraphy : 생약 성분의 식물요법, 이론상만 효과적, 부작용은 없는 편
+5. 항무스카린제 : (학습부에는 실려있지 않으나 알파차단제와 더불어 BPH에 사용되는 대표적인 약)
+114. 70세 남자가 건강검진에서 혈정PSA치가 9ng/이 이었고, 소변검사와 전립선액검사는 정상이었다. 확진을 위한 적절한 검사는?
+➀ 골주사
+➁ 전립선생검
+➂ 방광경검사
+➃ 자기공명영상술
+➄ 경직장초음파검사
+정답➁
+해설:
+PSA > 3ng/dl 은 tumor marker로 전립선암이 의심되므로 전립선의 확진을 위해 TRUS with biopsy가 필요함
+115. 전립선암의 가장 흔한 전이장기는?
+➀ 뇌
+➁ 폐
+➂ 간
+➃ 위
+➄ 골
+정답➄
+해설:
+전립선암의 혈행선 전이의 호발 부위는 뼈!
+116-117). 70세 남자가 무통성 육안적 혈뇨를 주소로 비뇨기과에 내원하였다. 과거력상 20년이상의 흡연외에 특이소견은 없었다. IVP 상 좌측 방광벽 및 후벽에 1-2Cm 크기의 음영결손이 3개가 관찰되었다.
+116. 확진을 위해 가장 먼저 시행해야 할 검사는?
+① 복부 초음파 검사
+② 복부자기공명영상술
+③ 방광경검사 및 생검
+④ 복부전산화단층촬영
+⑤ 경직장초음파촬영술
+정답➂
+해설:
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+방광암의 진단
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진
+✱ 대신 할 수 있는 것이 TUR (Transurethral
+Resection)
+-마취하에 내시경으로 잘라내는 것으로 치료,
+진단이 동시에 가능하고
+-cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+117. 상기환자는 경요도절제술시행 후 조직검사상 고유층을 침범한 이행세포암으로 확진되었다. 이 환자의 적절한 치료는?
+① 호르몬치료
+② 방사선 치료
+③ 전신 화학요법
+④ 방광내 BCG 주입
+⑤ 근치적 방광적출술
+정답➃
+해설:
+고유층을 침범했을 경우 병기는 T1, 이에
+따른 치료는 TUR(경도적방광종양절제술) + BCG
+주입
+방광암의 치료
+- Tis, Ta : TUR 시행
+- T1 : TUR 시행 후 BCG
+- 근육층 침범한 방광암(T2~)
+: 방광 들어냄 (radical cystectomy)
+- 전이한 방광암
+: chemotherapy (30~50%에서 효과 있음)
+⇒ 고유층, submucosa 침범시 T1 이므로 BCG 를 주입한다.
+근육층을 침범했으면 T2이므로 radical
+cystectomy(근치적 방광 적출술)을 시행한다.
+118. 신세포암의 전산단층촬영술의 소견은?
+➀ 종물의 조영증강이 없음
+➁ 신실질과의 분명한 경계
+➂ 뒤메아리의 증강이 있음
+➃ 종물의 불균질한 조영증강
+➄ 정상 신실질에 비해 높은 감쇄계수
+정답➃
+해설:
+초음파소견
+RCC
+simple renal cyst
+경계부
+경계가 불분명
+(Irregular margin)
+경계가 분명
+(smooth margin & well defined wall)
+내부 에코
+비균질성
+(Heterogenous)
+균질하고
+내부에코 없음
+(No int. echo & homogenous)
+모양
+동그랗다
+(Typically round)
+타원형 & 원형
+(Oval & round)
+후방 음향
+뒤메아리 증감이 없음
+(Post. acoustic enhancement )
+뒤메아리 증감이 있음
+(Post. acoustic enhancement↑)
+CT소견
+종물 내 조영제 증가가 나타남
+종물 내 조영제 증가 없음
+<13기출>
+50. 75세 남자가 급성요폐를 주소로 내원하였다. 1주일전부터 감기약을 복용했으며 경직장수지검사 상 전립선이 30g정도 커져있었다. 가장 먼저 시행해야 할 처치는?
+① 도뇨관 삽입
+② 방사선 치료
+③ 전립선생검
+④ 알파차단제 투여
+⑤ 경요도전립선절제술
+해설(오답체크) : 요배출이 가장 먼저 되어야 하며 이를 위해서는 도뇨관 삽입이 필요함(비뇨기구 설치 시간에 언급하셨어요)
+답 ①
+(51~52) 70세 남자가 무통성 육안적 혈뇨를 주소로 내원하였다. 초음파상 좌측 방광의 좌측요관부 부근에 1cm 의 고형 종물이 관찰되었다.
+51. 가장 적절한 다음검사는?
+ⓛ 방광 조영술
+② 가슴 단순 촬영
+③ 자기 공명 영상술
+④ 전산 단층 촬영술
+⑤ 방광경 검사 및 조직검사
+52. 상기 환자는 술 후 고유층을 침범한 이행세포암으로 판명되었다. 다음 처치로 가장 적절한 치료는?
+ⓛ 호르몬 요법
+② 방사선요법
+③ 전신적화학적 요법
+④ 방광내 BCG주입법
+⑤ 근치적 방광적출술
+해설(오답체크) : 고유층(lamina propria, subserosa)을 침범하였으므로 T1, TUR 시행 후 방광내 BCG주입법으로 치료합니다.
+2. Malignant tumor
+3) Bladder Tumor
+3. 진단
+① IVP : 과거에 많이 사용
+② US : 방광에 소변이 있어야 함
+③ urine cytology
+④ Cystoscopy (방광경) & biopsy 로 확진 : 방광암!!!
+✱ 대신 할 수 있는 것이 TUR (Transurethral Resection)
+- 마취하에 내시경으로 잘라내는 것으로 치료, 진단이 동시에 가능하고
+- cancer의 종류와 깊이의 확인이 가능
+⑤ CT & MRI
+⑥ bone scan
+⑦ chest X-ray
+✱ 간단히 보는 방광암 Tx
+- Ta : TUR 시행
+- Tis, Ta, T1 : TUR 시행 후 BCG
+- 근육층 침범한 방광암(T2~) : 방광 들어냄 (radical cystectomy)
+- 전이한 방광암 : chemotherapy (30~50%에서 효과 있음)
+※ 고유층, submucosa 침범시 T1 이므로 BCG 를 주입합니다.
+근육층을 침범했으면 T2이므로 radical cystectomy
+(근치적 방광 적출술)을 시행
+답 : 51번 ⑤/ 52번 ④
+(53-54) 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의
+하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+53. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+ⓛ 소변검사
+② 증상점수
+③ 잔뇨검사
+④ 직장손가락검사
+⑤ 혈청전립샘특이항원
+2. Malignant tumor
+5) Prostatic cancer
+4. 진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해서
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+( PSA> 3ng/dl: 전립샘암 의심)
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+답 : ③
+54. 상기환자는 요검사상 RBC & WBC : 0-1/HFF, 국제전립선증상점수 : 21, 최대요흐름속도 : 10 ml/sec,
+전립샘크기 : 45g 이었다. 다음 중 증상개선을 위한 적절한 치료법이 아닌 것은?
+① 알파차단제
+② 베타차단제
+③ 레이져열치료
+④ 경요도전립샘절제술
+⑤ 5알파-환원효소억제제
+위 환자는 BPH환자로 국제전립선증상점수 21점으로
+severe(20∼35)에 해당됨.
+•medical Tx : alpha-adrenergic blockers
+5 alpha-reductase inhibitor
+•surgical Tx :
+- TUR-P(Transurethral resection of the prostate),
+TUIP(Transurethral incision of the prostate)
+- open prostatectomy
+•minimally invasive therapy
+- 레이져치료
+답 : ②
+55. 60세 남자가 건강검진에서 PSA치가 5.4 ng/ml 이여서 전원되었다. 본원에서 재 측정한 PSA치는 4.3 ng/ml
+이었다. 이 환자에서 정확한 진단을 위해 시행해야 할 가장 적절한 검사는 ?
+① 전립샘생검
+② 직장손가락검사
+③ 전산단층촬영술
+④ 자기공명영상술
+⑤ 곧창자경유초음파촬영술
+PSA 측정치 > 3ng/ml은 tumor marker로 전립선암의 소견을 보이므로 전립선암의 진단을 위해서는 TRUS(transrectal ultrasound) with biopsy 를 통해 확진을 한다.
+답 :　①
+56. 전립선암의 가장 흔한 전이 장기는 ?
+① 간 ② 골 ③ 폐 ④ 뇌 ⑤ 위
+전립선암의 혈행선 전이의 호발 부위는 뼈
+올해도 역시 피마입니다!!
+참고로, RCC는 lung으로 전이가 잘되죠!
+답 : ②
+57. 단순 신낭종의 초음파촬영술의 소견이 아닌 것은?
+① 종물의 혼합메아리
+② 구형이나 타원형모양
+③ 뒤메아리의 증강이 있음
+④ 신실질과의 분명한 경계
+⑤ 종물의 내부메아리가 없음
+해설 : 종물의 혼합메아리는 RCC의 내부에코에 해당되는 내용입니다. 아래 표로 확인해주세요
+(메아리~메아리~하니까 왜 김민종 생각이 나는지.. 하하)
+① 종물의 혼합메아리는 RCC
+② 분명한 경계는 cyst
+③ 뒤메아리 증감은 cyst
+④ 균질한 메아리도 cyst
+⑤ 내부메아리가 없는 건 cyst
+여기서 헷갈리시면 안되는 게 CT소견입니다!! 뒤에 또 문제 나옵니다!!
+학습부 p.6 참고해주세요.
+답 :①
+<12기출>
+(1~2) 65세 남자가 무통성 육안적 혈뇨를 주소로 내원하였다. 초음파 검사상 우측 신중앙에 약 8cm 의 불균질한 에코를 보이는 종물이 발견되었다.
+1. 이 질환의 확진과 주위 장기의 침범 여부를 결정하기 위한 가장 좋은 검사는?
+ⓛ 신동맥 조영술
+② 복부 단순 촬영술
+③ 전산단층 촬영술
+④ 역행성 요로 조영술
+⑤ 경정맥 요로 조영술
+2. 상기환자는 주위 장기에 전이가 없는 신세포암으로 진단되었다. 가장 좋은 치료법은?
+ⓛ 면역치료
+② 표적치료
+③ 방사선 치료
+④ 항암치료법
+⑤ 근치적 신 절제술
+우선 신장과 방광을 구분하여 접근하여야 합니다. 둘다 주 원인은 담배입니다!
+신장암 의심시, 확진과 주위 장기의 침범여부를 결정하기 위한 가장 좋은 검사는 우선적으로 CT입니다.
+참고로 신정맥과 대정맥 침범을 확인하는데 가장 좋은 검사는 MRI 라는 것 까지 알아두세요.
+만약 주위 장기에 전이가 없는 신세포 암 이라면 부분 콩팥 절제술을 시행합니다.
+모두 왕ま 이니 꼭 알아두세요
+한글/영어 모두 알아두셔야 할 거 같아요!!
+답:1.③ , 2.⑤
+(3~4) 65세 남자가 무통성 육안적 혈뇨를 주소로 내원하였다. 경정맥요로조영술상 방광의 좌측벽에 1cm 의 고형 종물이 관찰되었다.
+3. 확진을 위한 가장 적절한 검사는?
+ⓛ 복부 단순 촬영
+② 전산 단층 촬영술
+③ 자기공명 영상술
+④ 복부 초음파 검사
+⑤ 방광경 검사 및 조직검사
+방광암의 확진은 방광경 검사 & biopsy입니다.
+이행상피암이며, 담배가 주 원인입니다. 방광암은 비뇨기계 종양 2위입니다.
+1위는 전립선암
+Tx: 우선 방광암 진단시 일차적 치료는 TUR(경요도종양 절제술)입니다.
+이후 조직검사상
+고유층, submucosa 침범시 T1 이므로 BCG 를 주입합니다.
+근육층을 침범했으면 T2이므로 radical cystectomy(근치적 방광 적출술)을 시행합니다.
+답:⑤
+5. 표재성 방광암 환자에서 경 요도절제술 후 방광내 BCG 주입법의 적응증이 아닌 경우는?
+1. Tis
+2. Ta, single
+3. Ta, recurrent
+4. Ta, multiple
+5. T1, low grade
+BCG 주입법의 대상은 Tis, Ta, T1의 병기로 large, multiple. high-grad or recurrent와 고유판침법에 해당됩니다.
+특이하게 Tis도 TUR 후 BCG 주입하네요!! 아래 table로 확인해주세요!
+답:　②
+(6-7). 70세 남자가 빈뇨, 야간뇨, 약한 요흐름등의 하부요로증상을 주소로 내원하였다. 외상이나 수술의 과거력은 없었고 당뇨나 특정약물의 복용도 없었다.
+6. 이 환자에서 기본적으로 검사해야 할 사항이 아닌것은?
+1. 잔뇨검사
+2. 증상점수
+3. 소변검사
+4. 직장손가락검사
+5. 혈청전립샘특이항원
+해설 : 증상으로 보아 BPH로 판단할 수 있습니다. BPH 진단 (초기평가요소 5가지)
+- History : 타질환과의 D/D 및 R/O 을 위해
+- DRE & Focused P/Ex (직장수지검사) & focused P/ex
+- U/A (소변검사) : 염증확인을 위해서
+- PSA in select patients : 전립샘 항원 검사
+- IPSS (international prostate symptom score) : 증상의 심각도를 보기 위함
+. mild: 0~7, moderate: 8~9, severe: 20~35
+답-1
+7. 다음 중 전립샘 비대증환자에서 가장 효과적인 약물은?
+1. 교감신경자극제
+2. 부교감신경자극제
+3. 알파교감신경차단제
+4. 베타교감신경차단제
+5. 5-알파 산화효소억제제
+sol.
+Medical therapy
+a. alpha-adrenergic blockers : Alfuzosin, Doxazosin, Tamsulosin, Terazosin
+b. 5 alpha-reductase inhibitor
+c. a+b 의 혼합요법 : 증상호전 + 진행 방지를 위함
+d. phytotheraphy : 생약 성분의 식물요법, 이론상만 효과적, 부작용은 없는 편
+☞알파교감신경차단제와 5-알파환원효소억제제 모두 해당합니다. 5번은 ‘산화’가 아니라 ‘환원’이죠!
+답-3
+8. 60세 남자가 정기건강검진에서 시행한 혈청 전립샘 특이항원(PSA)치가 4.2ng/ml이었다. 이 환자에서 확진을 위해 시행해야 할 검사는?
+1. 전립샘생검
+2. 전산단층촬영술
+3. 직장손가락검사
+4. 자기공명영상술
+5. 곧창자경유초음파촬영술
+sol.진단
+- DRE : 불규칙하고 단단한 nodule
+- Tumor marker (PSA 3ng/ml ↑, ※과거는 4ng/ml ↑)
+- TRUS with biopsy : 초음파보면서 생검하는 것 → 확진
+- CT or MRI 는 별로 도움이 되지 않음
+- Pelvic lymphadenectomy
+- Bone scan : 뼈 전이를 확인하기 위해 (80~90%는 뼈 전이함)
+☞ tumor marker인 PSA가 3ng/ml 이상이니, 전립샘암을 의심하고 확진을 위해 생검합니다. 전립샘암 확진은 생검!
+답-1
+46. 전립선암의 가장 흔한 전이 장기는?
+1.간 2.골 3.뇌 4.폐 5.대장
+답-2
+< 11기출>
+1 - 2. 70세 남자가 무통성 육안적 혈뇨를 주소로 비뇨기과에 내원하였다. 과거력상 20년이상의 흡연외에 특이소견은 없었다. IVP 상 좌측 방광벽에 2Cm 크기의 음영결손이 관찰되었다.
+1. 확진을 위해 가장 먼저 시행해야 할 검사는?
+① 복부 초음파 검사
+② 복부자기공명영상술
+③ 방광경검사 및 생검
+④ 복부전산화단층촬영
+⑤ 경직장초음파촬영술
+답 3)
+흡연과 무통성혈뇨 증상을 보이므로 방광암일 가능성이 크고, 방광암의 확진은 cystoscopy & biopsy
+2. 상기환자는 경요도절제술시행 후 조직검사상 고유층을 침범한 이행세포암으로 확진되었다. 이 환자의 병기는?
+① Ta ② T1 ③ T2 ④ T3 ⑤ T4
+고유층을 침범하였으므로 T1
+답 2)
+3. 이 환자의 적절한 치료는?
+① 호르몬치료
+② 방사선 치료
+③ 전신 화학요법
+④ 방광내 BCG 주입
+⑤ 근치적 방광적출술
+T1의 경우 TUR + BCG 이므로
+답 4)
+4 - 5. 75세 남자가 급성요폐를 주소로 내원하였다. 경직장수지검사 상 전립선이 30g정도 커져있었다.
+4. 가장 먼저 시행해야 할 처치는?
+① 도뇨관 삽입
+② 방사선 치료
+③ 전립선생검
+④ 알파차단제 투여
+⑤ 경요도전립선절제술
+요배출이 가장 먼저 되어야 하며 이를 위해서는 도뇨관 삽입이 필요함
+답 1)
+5. 응급처치 후 원할한 배뇨를 위해서 상기 환자에게 투여할 적절한 약제는?
+① 항생제
+② 베타차단제
+③ 알파차단제
+④ 테스토스테론
+⑤ 5-알파환원효소제
+alpha-adrenergic nerve를 차단하여 전립선 근육을 이완시켜 배뇨를 원활하게 함
+⑤은 효소제가 아닌 효소억제제죠!
+답 3)
+6. 70세 남자가 건강검진에서 혈장 PSA 치가 9ng/dl 이었고 소변검사의 전립선액검사는 정상이었다. 확진을 위한 적절한 검사는?
+① 골주사
+② 전립선생검
+③ 방광경검사
+④ 자기공명영상술
+⑤ 경직장초음파검사
+PSA > 3ng/dl 은 tumor marker로 전립선암이 의심되므로 전립선의 확진을 위해 TRUS with biopsy
+답 2)
+7. 전립선암의 가장 흔한 전이장기는?
+① 뇌 ② 폐 ③ 간 ④ 위 ⑤ 골
+전립선암의 혈행선 전이의 호발 부위는 뼈
+답 5)
+8. 신세포암의 초음파촬영술의 소견은?
+① 종물의 혼합메아리
+② 신실질과의 분명한 경계
+③ 뒤메아리의 증감이 있음
+④ 종물의 낮은 균질한 메아리
+⑤ 종물의 내부메아리가 없음
+p. 6쪽 반복되는 문제입니다!
+답 1)
+<10기출>
+(1~2) 67세 남자가 건강 검진상 우연히 발견된 우측 신종물을 주소로 내원하였다. 우 신초음파 소견상 우신상극에 4cm크기의 과다메아리( hyper- echolc)의 고형 종물이 관찰되었다.
+1. 이 환자의 확진과 임상적 병기결정을 위하여 가장 유용한 임상진단법은?
+① 자기 공명영상술
+② 전신단순촬영술
+③ 콩팥동맥조영술
+④ 배설성요로조영술
+⑤ 양전자단층촬영술
+CT는 신장암 진단에 가장 좋은 방법임
+답 2)
+2. 이 환자는 임상적으로 타기관에 전이가 없는 콩팥에 국한된 콩팥세포암종으로 진단되었다. 가장 적절한 치료는?
+① 표적치료법
+② 방사선치료
+③ 호르몬 요법
+④ 부분콩팥절제술
+⑤ 전신적화학요법
+전이되지 않은 신장암의 치료는 radical nephrectomy or partial nephrectomy.
+답 4)
+3~4. 70 세 남자가 육안적 혈뇨를 주소로 내원하였다. 하루 1갑 이상의 담배를 20여년간 피운 과거력이 있으며 방광경검사에서 우측 요관구 근처에 여러개의 유두상 종물이 관찰되었다.
+3. 이환자의 확진을 위하여 가장 좋은 진단법은?
+① 배설 요로조영술
+② 전산단층촬영술
+③ 복부초음파촤영술
+④ 역방향요로조영술
+⑤ 방광경검사와 조직검사
+요관구(ureter orifice의 종양입니다. 같은 이행상피라 urothelial carcinoma라고 칭합니다) 진단은 방광암과 같습니다.
+방광암의 확진은 cystoscopy & biopsy
+답 5)
+4. 상기환자의 일차적 치료로 가장 적절한 치료법은?
+① 방사선 치료
+② 전신 화학요법
+③ 방광부분절제술
+④ 경요도종양 절제술
+⑤ 방광내 BCG 주입법
+Ureteral orifice 근처이므로 bladder cancer가 맞습니다. stage가 명확히 주어지지 않았으나 “multiple“ lesion은 Ta에서도 나타날 수 있으니 근육층을 침범했다는 내용이 없으면 TUR + BCG가 맞겠고 이중 1차적 치료는 TUR이므로 답은 ④ 경요도종양 절제술(TUR-BT)로 정정하겠습니다.
+답 : ④ 경요도종양 절제술
+5. 표재성 방광암의 치료시 방광내 BCG 주입법의 적응증이 아닌 것은?
+① 재발성
+② 다발성
+③ 고유판침범
+④ 상피내암종
+⑤ 중등도 분화도
+BCG 주입법의 대상은 Ta, T1의 병기로 large, multiple. high-grad or recurrent와 고유판침법에 해당된다.
+답 5)
+6~8. 70세의 남자가 빈뇨, 세뇨, 야간뇨, 요주저를 주소로 내원하였다. 과거력상 고혈압외의 다른　질환은 없었고 외상이나 수술의 기왕력도 없었다.
+6. 이 환자의 진단을 위해서 시행하는 기본검사가 아닌 것은?
+① 소변검사
+② 병력 청취
+③ 요흐름 검사
+④ 국제 전립선증상점수
+⑤ 혈청 전립샘 특이항원
+본 환자는 BPH 소견을 보이고 있으며, BPH 진단을 위한 초기 평가 요소 5가지로 history, DRE(직장수지검사), U/A(소변검사), PSA(전립샘항원검사), IPSS(international prostate symptom score)가 있다.
+답 3)
+7. 상기환자의 증상개선을 위하여 약물요법을 시행하고자 한다. 다음 중 사용할 수 있는 약제가 아닌 것은?
+① 생약 약제
+② 베타차단제
+③ 알파 차단제
+④ 항무스카린제
+⑤ 5 알파 – 환원효소 억제제
+1, 3, 5는 BPH의 medical therapy이고, 항무스카린제의 경우 방광평활근의 수축을 억제하여 더 많은 요를 저장할 수 있게 함으로써 배뇨증상을 개선한다.
+답 2)
+8. 상기환자는 2년간의 약물치료 후 증상은 개선되었으나 혈청 PSA 측정치가 6ng/ml 였다. 이 환자가 다음 시행해야 할 검사로 적절한 것은?
+① 전립선 생검술
+② 자기공명영상술
+③ 배설요로조영술
+④ 전산단층 촬영술
+⑤ 경직장 초음파 촬영술
+7번에 환자가 약물요법으로 치료를 한 것으로 보아, BPH였음을 알 수 있습니다. 그런데 2년 후 PSA수치가 상승했으므로 BPH가 재발했는지 prostae ca.인지를 R./O해줄 필요가 있습니다. 암인지 아닌지를 확인해야 하므로 biopsy가 필요합니다.
+답 1)
+9. 흉통을 주소로 내원한 환자가 검사상 요추와 갈비뼈에 다발성전이를 동반한 전립샘암환자로 진단되었다. 이환자의 가장 적절한 치료는?
+① 방사선치료
+② 전신항암요법
+③ 항남성호르몬제제
+④ 골반림프절절제술
+⑤ 근치전립샘 절제술
+전이된 전립샘암은 항암제 전에 호르몬 치료를 먼저 수행한다,
+1) 초기 내분비 치료 : 호르몬 치료로 에스트로겐주입 (남성호르몬을 제거)
+2) 호르몬 치료에 듣지 않는 전림샘암 : 항암제
+답 3)
+< 08기출>
+1. 방광후벽에 1X2 cm 의 다수의 종물이 발견되어 경요도 방광암절제술을 시행하였다. 방광근육층을 침범한 Grade 2의 이행세포암으로 판명되었다. 다음 시행할 적절한 처치는?
+① 관찰
+② 방광내 BCG투여
+③ 방사선 치료
+④ 근치적방광적출술
+⑤ 전신적함암제투여
+T2-T4 : radical cystectomy
+답 4)
+2. 다음 중 신세포암의 초음파 소견은?
+① 신세포암과 콩팥 조직의 경계가 분명하다.
+② 균질한 낮은 메아리를 나타낸다.
+③ 뒤메아리의 증강이 있다.
+④ 종물내에 조영제의 증강이 나타난다.
+⑤ 과다메아리 또는 혼합 메아리가 나타난다.
+①, ②, ③은 cyst의 소견입니다.
+④ CT에서의 RCC 소견입니다. 질문은 초음파 소견이므로 (X)
+답 5)
+3. 70세 남자가 급성 요폐가 발생하여 응급실로 내원 하였다. 이환자에게 맨 처음 시행해야 할 처치는?
+① 요도카테타 삽입
+② 경요도 전립샘절제술
+③ 알파 차단제 투여
+④ 방광 요도경검사
+⑤ 경피적 방광피부루 설치술
+먼저 소변부터 빼주고 다른 처치를 함
+답 1)
+4. 전립선 암으로 근치적 전립샘절제술을 시행받은 환자가 3년후 PSA가 120ng/dl이고, 뼈스캔에서 다수의 전이소견을 보였다. 이 환자의 가장 적절한 치료는?
+① 방사선 치료
+② 호르몬 치료
+③ 전신적 항암치료
+④ 골반림프절 절제술
+⑤ 면역치료
+전이암은 항암제 전에 호르몬 치료를 먼저함
+답 2)
+<06기출>
+1. 신장에 발생한 신혈관근육지방종(renal angiomyoー　lipoma) 에 대한 설명 중 맞은 것은?
+① 방사선 검사로 확진이 어려워 일반적으로 조직검사가 필요하다.
+② 결정성경화증에 동반되어 나타난 경우 일측성으로 주로 발생한다.
+③ 신장의 양성종양이나 악성종양으로 변화할 수 있으므로 근치적 절제술이 치료 원칙이다.
+④ CT에서 fat 성분으로 인해 고음영을 US에서 저반향　병변을 나타내 진단이 가능하다.
+⑤ 크기가 작고 증상이 없는 경우 정기적인 검사를 하면서 관찰 할 수 있다.
+1, 4) 진단
+U/S : very high intensity echoes of fat (하얗게 보임)
+CT : negative density if fat (까맣게 보임)
+2) 결정성경화증을 동반하는 경우 양측성이 더 많음(45 ~ 80%)
+3) 치료
+mild Sx : observation
+severe Sx : renal sparing surgery, renal artery embolization
+2) 양측성으로 주로 나타납니다.
+답 5)
+2. 신장암의 증세에 관한 설명 중 맞는 것은?
+① Classic triad 로 palpable mass, hematuria, flank pain이 질병의 초기에 나타난다.
+② 부종양증후군으로 많은 것은 고혈압, 고칼슘혈증, 적혈구 증가증 등이다.
+③ Stauffer 증후군은 PCC환자에서 간전이에 의한 간기능　이상 소견이다.
+④ Stauffer 증후군에서 간기능이상은 비가역적이다.
+⑤ Von Hippel-Lindau disease에서 발생하는 신장암은 대게 일측성이고 단일 병소를 보인다.
+① 초기엔 무증상이다.
+③ 간전이가 아닌 nonspecific한 liver dysfunction이다
+④, ⑤ 교수님 언급X
+답 2)
+3. 신장암에서 암에 의한 신정맥과 대정맥 침범을 확인　하는데 가장 좋은 진단법은?
+① MRI ② IVP ③ CT
+④ reanl angiography ⑤ PET
+1) MRI : 신장암이 renal vein을 따라 vena cava로 thrombus가 이동하며, 그때 thrombi가 vena cava에 있나 없나를 보는데 좋음
+답 1)
+4. 60세 남자가 무통성 육안적 혈뇨를 주소로 내원하였다. 진찰 및 병력에서 담배를 많이 피우는 것 이외에는 특이소견이 없었다. 가장 의심되는 질병은?
+① 신장암 ② 전립선비대증 ③ 방광암
+④ 요관암 ⑤ 요관결석
+방광암 : 주증상은 무통성의 혈뇨이고 주원인은 흡연
+답 3)
+5. 65세 남자환자가 건강검진에서 방광 우측 측벽에 약 3cm 크기의 종물과 약 1cm 크기의 종물이 발견되었다. 소변검사에서 환자는 현미경적인 혈뇨를 보이고 있었고, IVP상에는 광내에 초음파에서 발견된 종물부위와 일치하는 부위에 충만결손을 보이는 것 외에 상부요로의 이상소견은 없었다. 다음 중 옳은 설명은?
+① 다음 검사로 CT를 촬영하여 정확한 병기를 결정한다.
+② 다음 단계로 방광내시경을 실시하여 종물이 발견되는 경우 경요도적 방광종양절제술을 시행한다.
+③ 경요도적방광종양 절제술 후 표재성 방광암으로 나올 경우 더 이상의 처치는 필요없다.
+④ 조직검사에서 근육층을 침범하면 방광 내 BCG 치료가 필요하다.
+⑤ 다발성종양이므로 근치적 방광절제술이 필요하다.
+1) 방광암은 cystoscopy와 biopsy를 통해 확진
+3) 표재성방광암의 경우(~T1), 경요도적방광종양 절제술 후 BCG
+4) 근육층을 침범하면 T2이상으로 radical cystectomy
+5) 다발성종양이라도 표재성의 경우 Ta이므로 BCG 적응증
+답 2)
+6. 전립선 비대증에 대한 설명 중 맞는 것은?
+① 진단에는 전립선 특이항원의 증가가 중요하다.
+② 직장수지 검사에서 딱딱하게 만져진다.
+③ 남성호르몬과 관련이 있다.
+④ 성행위는 전립선 비대증을 악화시킨다.
+⑤ 전립선비대증은 전립선암으로 진행할 수 있는 전구　병변의 가능성이 있다.
+①,②는 prostate ca.의 소견이고
+③ 교수님이 언급은 안하셨지만, p.3에 summary보시면 이 질문에 대한 답이 나와 있습니다!
+④, ⑤는 아닌거 같죠? 교수님도 언급안하셨어요!
+1) 초기평가요소 : history, P/E & DRE(직장수지검사), 소변검사, PSA(전립샘항원검사), IPSS
+2) 전립선 비대증은 직장수지검사에서 매끈하고 부드럽게 만져진다.
+3) 원인 : 식이요법(m/c), 유전적 원인, 바이러스, 인종적 원인, 화학적 발암물질 등
+답 3)
+7. 전립선암과 BPH진단에 대한 설명중 옳은 것은?
+① DRE(직장수지검사)와 PSA(전립선특이항원)는 screening에 가장 중요한 검사이다.
+② 조직검사에서 전립선암으로 확진된 경우 암의 국소적 진행여부를 알기 위해 CT를 촬영한다.
+③ TRUS(경직장초음파검사)를 통해 전립선암의 경우 곤반량병변을 확인할 수 있고, 진단율이 매우 높다.
+④ BPH의 초기검사로 history, P/E & DRE, PSA, 소변검사, IPSS(전립선 증상 설문지), TRUS(경직장초음파 검사)가 포함된다.
+⑤ PSA 의 상승은 전림선암에서만 상승하여 특이도가 높다.
+2) CT와 MRI는 전립선암에는 별도움이 되지 않음
+4) BPH의 초기검사 : history, P/E & DRE, PSA, 소변검사, IPSS(전립선 증상 설문지)
+5) PSA 증가질환 : BPH, 전림선암, 감염(전립선염), 전립선 생검, 요도의 기구 등
+답 1)
+8. 61세의 건강한 남자환자가 건강검진에서 실시한 PSA 검사에서 6.0 으로 상승을 보여 조직학적 검사상 전립선암으로 진단되었고, 방사선검사에서 림파선이나 국소적 진행이 없는 것으로 확인되었다. 이 상황에서 적절한 치료는?
+가. androgen deprivation & anti-androgen therapy
+나. primary radiation therapy
+다. chemothrapy
+라. radical prostectomy
+① 가, 나, 다
+② 가, 다
+③ 나, 라
+④ 라
+⑤ 가, 나, 다, 라
+radical prostectomy가 가장 적절하며, 수술적응증이 안되고 신체가 약할때는 primary radiation therapy. 문제에서는 건강한 사람 이기 때문에 radiation therapy는 필요하지 않다
+이하 내용은 작년 학습부 마지막 페이지에도 달려있어서 그냥 남겨놓았습니다..
+전립선암
+- 원인 : 유전(가족력), 환경(지방식, 고기와 관련)
+- 가장 많은 비뇨기과 암, 급상승
+- 초기에는 증상이 없음, 전립선 뒤쪽에 호발하므로 진행이 되어야 증상이 나타남
+- 돌처럼 딱딱
+- 진단 : ⓵ DRE ⓶ PSA : 3ng/ml 이상
+- 확진 : TRUS with biopsy : 초음파보면서 위치확인하면서 생검하는 것
+- 전이 : 뼈에 가장 많다
+- 치료 : 방사선 치료(수술이 불가능한 상황 시), 전립선암 말기 시 호르몬 치료->안들면 chemotherapy-> target therapy
+방광암
+- 남>여, 담배가 위험인자
+- 증상 : painless gross hematuria, 혈뇨 : 신장암, 방광암(방광암에서 더 많음)
+- 진단 :　혈뇨 있을 때 소변검사 -> cystoscopy&biopsy or TUR
+- transitional cell carcinoma
+- 방광암 IVP, CT, cystoscopy 사진
+- treatment : TUR(경요도 절제술) / muscle invasion이 있을 때 radical cystectomy & bladder substitution / muscle invasion 없지만 CT 소견상 LN metastasis 있으면 항암치료
+- BCG 적응증 Ta(large, multiple, high-grade, or reccurent), T1, Tis
+RCC
+- 담배가 위험인자
+- von Hippel-Lindau disease, acquired cystic disease of the kidney in ESRD
+- 증상 : 처음에 증상 X(general symptom만), classic triad(혈뇨, 측복통, mass)
+- lung에 전이가 많다 : chest PA 사진 ( <-> 전립샘암은 뼈에 전이가 많다)
+- pareneoplastic syndrome(erythrocytosis, Hypercalcemia, Hypertension, Stauffer syndrome)
+- tumor thrombus in renal vein -> vena cava
+- radiacal -> partial nephrotomy : 합병증 calyx 잘리므로 urine leak, bleeding
+- staging : 1(tumor within capsule), 2(tumor invastion of perinephric fat), 3(tumor involvement of reqional lymph node), 4(adjacent organs or distant metastasis)
+- 진단 : CT - enhancement, 초음파 - heterogenous echo
+- cystic RCC 사진, radical nephrectomy 사진, renal cyst와의 US, CT 소견 차이 사진
+- D/D 해야 하는 질환 : simple renal cyst, angiomyolipoma, renal abcsess, renal pelvis tumor, renal lymphoma, adrenal cancer, metastatic cancer, A-V malformation
+- 치료 : radical nephrotomy, partial nephrotomy, immunotherapy(INF alpha, IL-2), target therapy
+신장의 benign tumor - Angiomyolipoma
+- US : very hign echogenicity of fat, CT : negative density 소견
+Wilm's tumor
+- 소아에서 renal mess가 있다면
+- 예후 아주 좋고, 아주 초기를 제외하고는 방사선치료+chemotherapy+근치적수술 함께
+- 강의안에 D/D할 질환들이 있긴있었음
+BPH
+- 나이가 많은 남성에서
+- 이행대 - T zone(안쪽)
+- 암으로 이행하지 X
+- 저장성 증상 소변 보기 힘들고, 야간뇨, urinary frequency
+- α-adrenergic agents (감기약 성분)이 유발요인
+- 진단 History , DRE & Focused P/Ex (직장수지검사) & focused P/ex, U/A (소변검사) , PSA in select patients ,IPSS (international prostate symptom score) mild: 0~7, moderate: 8~9, severe: 20~35
+- 치료
+Medical therapy(70~80%) alpha-adrenergic blockers : Alfuzosin, Doxazosin, Tamsulosin, Terazosin,
+5 alpha-reductase inhibitor - 혼합요법, phytotheraphy
+surgical therapy - 수술의 적응증. refractory urinary retention recurrent gross hematuria, recurrent UTI
+bladder stone large bladder diverticula renal insufficiency
+TUR-P : 가장 많이 시행하는 수술
+minimally invasive therapy
+Testis tumor
+- 어린 나이
+- tumor marker : AFP, B-HCG, LDH
+- L.N 전이 많음
+- lung에 전이
+(문서 끝. 총 4부)

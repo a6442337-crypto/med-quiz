@@ -1,0 +1,1310 @@
+소화기학 – 이준형 교수님 35번
+담도의 양성질환1 (2026/07/23)
+25년에는 해당학습부 범위에서 131~134번까지 총 4문제가 출제되었습니다. 134번 문제는 표시된 답이 오류로 생각되어 답과 해설을 수정했습니다.
+마지막 case부분에서 몇 개의 사진을 교체했습니다.
+교수님께서 족보를 언급하시며 족보와 동일한 문제는 한 문제도 출제하지 않았다고 하셨습니다. 따라서 안타깝게도 학습부의 전체 내용을 읽어보시는것을 추천드립니다.
+작년 강의와 사진은 1-2장을 제외하고는 거의 일치했고, 마지막 case 또한 사진만 몇 장 바뀌었을 뿐, 문제 의도 자체는 바뀐 부분은 없었습니다. 교수님께서 족보는 하나도 타지 않으셨다고 있으면 버리시라고 하셔서, 아마 피마 위주로 공부가 필요할 것이라 생각됩니다.
+전체적으로 교수님 언급하신 부분은 학습부 수정 원칙에 따라 파란색으로 수정했고, 첨언 부분은 초록색 및 26검안으로 표시했습니다.
+소화기 마무리 다들 파이팅하시기 바랍니다.
+<수정사항>
+오래된 피마 삭제, 전체적인 가독성 개선 및 오탈자 수정
+교수님 언급(pf) 부분 표시 추가 및 파란색 처리
+p.3 pf 내용 수정
+p.5 26검안 추가, 26pf 추가, 내용 일부 추가
+p.8 26검안 추가
+p.10 26pf 추가
+p.11 26검안 추가
+p.12 pf 내용 수정, 오개념 수정 및 26검안 추가
+p.14 내용 추가
+p.16 26검안 추가
+p.19 26Pま 추가, 26검안 추가
+p.28 내용 추가
+p.35 문제 첨언
+134번 문제 코멘트 추가
+<목차>
+1. Physiology of bile production and flow
+1) Bile secretion and composition
+2) Bile acid
+3) Enterohepatic circulation
+4) Gallbladder and sphincteric functions
+2. Gallstones
+1) Epidemiology and pathogenesis
+2) Diagnosis
+3) Symptoms of gallstone disease
+4) Natural history
+5) Treatment
+3. Congenital abnormality
+1) Choledochal cyst
+2) Congenital biliary ectasia
+3) anomalous pancreaticobiliary unions (APBDU, AUPBD)
+4. Choledocholithiasis
+1) Pathophysiology and Clinical manifestation
+2) Complication
+3) Diagnosis and treatment
+5. Trauma, Strictures, and hemobilia
+6. Sclerosing cholangitis
+7. SOD stenosis, dyskinesia, biliary dyskinesia
+8. AEs of ERCP(Adverse Events of ERCP)
+9. 형성평가
+10. 기출문제
+1. Physiology of bile production and flow
+1) Bile secretion and composition
+- bile 생산: hepatic lobule (간에서 만들어짐)
+- bile 분비: canaliculi, small bile ductules, larger bile ducts를 통해 분비
+아래 세 줄은 전체적 내용 이해를 위해 필요한 개념
+- 간의 Rt. & Lt. lobe에서 생산된 bile은 각각 Rt. & Lt. intrahepatic duct를 통해 이동하며, 둘이 만나는 부분을 hilum이라 하고, 합쳐진 것을 common hepatic duct라 한다.
+- 이 duct가 Gall Bladder에서 나오는 cystic duct와 합쳐지면 common bile duct(CBD)라 한다.
+pf) 아래 그림에서 초록색 bile duct는 hepatic a.와 portal v.이 같이 간다. (portal triad)
+cf) 초록색이 hepatic duct. 왼쪽은 하나이지만 변이가 많다.
+cf) 간은 왼쪽 1/3, 오른쪽 2/3 정도로 오른쪽이 더 크다.
+Cystic duct
+Common hepatic duct
+Common Bile duct(CBD)
+hilum
+- bile의 구성 성분 : bile acids (80%, 가장 많음), lecithin 등의 phospholipids (16%),
+unesterified cholesterol (4%, 가장 적음)
+pf) 비율을 외울 필요는 없고, 결석이 만들어질 때 cholesterol 비율이 관련되므로 알아놓는 정도.
+- bile은 하루에 약 500~600ml 정도 생산된다.
+- bile의 분비 mechanism
+∙ active transport of bile acids from hepatocytes into the bile canaliculi
+∙ active transport of other organic anions
+∙ cholangiocellular secretion
+⇒ secretin-mediated and cycle AMP dependent mechanism과 연관
+2) Bile acid
+(1) 종류
+- Primary bile acids : Liver에서 합성됨. cholic acid, chenodeoxycholic acid(CDCA)로 구성됨.
+- Secondary bile acids : Colon에서 합성된다. deoxycholate, lithocholate, ursodeoxycholic acid(UDCA)로 구성됨.
+23검) 생성된 bile acid가 장을 통해서 나갔다가 다시 흡수되는 것이 secondary bile acid이다.
+(2) 역할
+- promote bile flow
+- solubilize cholesterol and phospholipid in the gallbladder by mixed micelle formation
+- enhance dietary lipid digestion and absorption by forming mixed micelles in the proximal small intestine 지방을 직접 소화시키지는 않지만 소화(흡수)를 도움.
+Ampulla of Vater(AOV) - duodenum으로 개구
+그림 설명: bile은 간에서 만들어져서 작은 관 지나 right, left intrahepatic duct 지나서 내려옴
+3) Enterohepatic circulation
+- bile acid의 총량은 2~4g 정도이다.
+- bile acid는 간에서 만들어진 후 정상적으로는 장을 통해 흘러 내려와야 한다.
+대변색은 담즙 색을 따라간다. 신생아의 경우 황금색 또는 초록색 대변을 봐야 정상.
+↳ 담즙이 정상적으로 장으로 내려와 bilirubin이 장내에서 변환되어 착색되기 때문
+26 검안) 흑색변은 melena, 회색변은 biliary atresia 등으로 담즙의 색이 나타나지 않은 것.
+biliary atresia로 황달 심함.
+(공효진 나온 영화: 공효진이 가정부 역할로 엄지원 딸을 훔치러 집에 들어간다. biliary atresia로 간 이식이 필요해서)
+- Ileum에서 재흡수가 가장 많이 (90% 이상) 일어난다.
+- 5~10% 가량 (0.2~0.4g)이 대장에 남아 있다가 대변으로 배출된다.
+- 위 cycle은 식사 중에 한 번 이상 일어나며, 하루에 5~10번 정도 일어난다.
+23검) 먹은 음식에 따라 나오는 양이 다르다.
+- Enterohepatic circulation 장애 중요 X 읽어보기
+① synthesis: 간경변증
+hepatic function이 떨어져 bile acid 합성에 문제가 있다. ⇒ 황달 발생
+② biliary secretion: 원발성 담즙성 간경변증 (PBC)
+stricture와 같은 이유로 인해 bile이 bile duct를 통과하지 못함 ⇒ 황달 발생
+③ maintenace of conjugated bile acid: 소장 게실
+소장 게실이 일어나면 bacteria overgrowth의 위험이 있다. bacteria는 conjugation 장애 일으켜서 unconjugated bile acid가 증가한다.
+④ reabsorption: 크론병
+Ileum에서 크론병이 생기면 bile acid 재흡수가 감소한다.
+4) Gallbladder and sphincteric functions
+(1) sphincter 조임
+- 단식 상태일 때 Sphincter of Oddi가 AOV(Ampulla of Vater)를 둘러싸 꽉 쥐어짜고 있는 상태
+- duodenum의 내용물이 CBD로 역류하는 것 방지한다. (역류하면 감염이 일어남)
+26 검안) Sphincter of Oddi가 헐거우면 역류가 발생한다. 특히 EST 후에 잘 발생한다.
+- 이 시기에 GB에 bile을 채운다.
+26 pf) 초음파 검사 시에 금식하고 오라는 이유가 금식 시 담즙 배출 필요가 사라지므로, Sphincter of Oddi에 높은 압이 걸려 담낭이 팽팽해져 초음파로 보기가 좋아진다. Sphincter of Oddi의 수축 상태는 duodenum 속 음식물의 역류를 막고 GB에 담즙을 채운다.
+↳ -CCK는 음식 섭취시 분비됨 (담낭 수축, Sphincter of Oddi 이완 역할)
+-금식 상태 : → CCK 분비 감소→ Sphincter of Oddi 수축→ 담즙이 duodenum으로 덜 나감 → 담낭에 담즙 축적 → 담낭 팽창 ⇒ 결과: 담낭이 커져 초음파에서 잘 보임
+(2) sphincter 이완
+- 식사에 의한 peptide hormone (Cholecystokinin=CCK) 분비
+∙ 지방과 아미노산의 소화와 연관하여 Duodenum 점막에서 분비됨
+∙ GB 강하게 수축
+∙ Sphincter of Oddi(SOD) 수축력 감소 23검) resistance 감소
+- Bile의 내용물이 duodenum으로 배출되어 소화를 도움
+* GB의 bile 수용량 : 30mL
+<AOV 잘라놓은 것 & Sphincter of Oddi>
+- Sphincter는 근육으로 구성.
+- 평소에 금식시에는 pressure 높아 담즙이 담낭에 머물러 있음.
+2. Gallstones
+흔하게 볼 수 있는 소견이다.
+23검) Gallstone (담낭에 생기는 결석)과 choledocholithiasis (CBD에 생기는 결석)는
+다른 종류이므로 반드시 구분할 것 23Pま
+1) Epidemiology and pathogenesis
+· Epidemiology
+- 미국 같은 서양 국가의 경우 비만과 연관이 많아 남성의 경우 7.9%, 여성은 16.6% 정도이다.
+- 50세 이상의 환자에서 더 흔하다.
+- 우리나라는 좀 적은 편이다 (3% 정도).
+- 하지만 꾸준히 증가하는 추세이다. (식습관 문제와 고령화, 검사 많이 함.)
+· 생성 이유 : 비정상적인 bile acid composition
+· 종류: cholesterol stones과 pigment stones 23Pま
+pf) 예전엔 다 외웠다. 요즘도 가끔 내는 사람 있지만 교수님은 출제 안하심
+① Cholesterol stones (90%)
+pf) Composition에 문제가 생김. bile에서 구성비가 가장 낮은 cholesterol이 높아지면 cholesterol stone이 생길 수 있는 환경이 됨.
+cholesterol monohydrate+calcium salts(>50%), bile pigments, proteins, and fatty acids.
+② Pigment stones : primarily of calcium bilirubinate; <20% cholesterol
+“black”과 “brown” types이 존재, latter forming secondary to chronic biliary infection.
+둘이 생기는 기전이 다르므로 기억해야 함.
+(1) Cholesterol stones and biliary sludge 22ま
+사진: ERCP할 때 나온 사진인데 밝다. 돌의 모양을 띠진 않고 말랑말랑하고 잘 빠진다. 밝고 결정이 잘 안 만들어져 있음.
+- 구성 성분: Cholesterol monohydrate+calcium salts(>50%), bile pigments, proteins, fatty acids
+- 모양 : 노랗게 빛나고, 진흙같이 생김, 결정화 되지 않고 지저분함 ⇒ biliary sludge
+26 pf) 그림 설명 (해리슨에 나온 그림)
+- 담즙 구성 성분: bile acid, lecithin(phospholipid), cholesterol
+- 어떠한 방식으로든 Cholesterol 비율이 상대적으로 올라간다면 (즉, cholesterol 농도 증가/ bile acid OR lecithin 수치 감소), Cholesterol이 supersaturation되어 녹아서 Nucleation되고(결정화), Microstone이 된 뒤 다 뭉치면 Gallstone(cholesterol stone)이 만들어진다.
+I. 원인 23Pま 22ま 21ま
+위 그림에서 1번 부분 내용. 셋 모두 결국 cholesterol의 비율이 증가한다.
+① cholesterol 증가
+② bile acid가 감소
+③ lecithin이 감소
+(1은 cholesterol이 증가, 2,3은 cholesterol 함량 증가)
+II. Cholesterol supersaturation 예전엔 다 외웠다.
+① Increased biliary secretion of cholesterol
+: Obesity 22ま, increased activity of HMG-CoA reductase, high-caloric and cholesterol-rich diets, drugs
+② Hyposecretion of bile acids and phospholipids
+: 정상인은 high cholesterol diet를 하더라도 biliary cholesterol secretion이 증가하지 않으며, genetic factor가 cholesterol stone 형성에 일부 관여함.
+mutation in the CYP7A1 gene : results in a deficiency of the enzyme cholesterol 7-hydroxylase, mutations in the MDR3 gene
+③ Nucleation
+1) Nucleation of cholesterol monohydrate crystals
+- Excess of pronucleating factors : Mucin and certain non-mucin glycoproteins
+- Deficiency of antinucleating factors: apolipoproteins A-1, A-2 and other glycoproteins
+④ GB Hypomotility
+: fasting, parenteral nutrition, pregnancy or drugs that inhibit GB motility
+GB contraction 할 때 장기간 금식하거나 parenteral 영양하면 CCK 분비 안돼 motility에 문제
+⇒ 정리 21ま 대사성 질환과 관련 있다고 이해해라.
+: Demographic/genetic factors
+Obesity, Metabolic syndrome
+Weight loss
+Female sex hormones
+increasing age
+Gallbladder hypomotility leading to stasis and formation of sludge
+- Prolonged parenteral nutrition
+- Pregnancy
+- Fasting
+- Drugs such as octreotide
+Clofibrate therapy : increased biliary secretion of cholesterol
+Decreased bile acid secretion : primary biliary cirrhosis, genetic defect of the CYP7AIgene
+Decreased phosphoipid secretion : genetic defect of the MDR3 gene
+Miscellaneous : High-calorie, high-fat diet, spinal cord injury
+25 pf) 예전에는 cholesterol stone이 생길 수 있는 원인들이나 cholesterol stone과 pigment stone을 어떻게 구별할 수 있는지에 대한 문제를 많이 냈지만 최근에는 잘 안 내신다고 합니다.
+26 검안) 금식을 오래한 경우, 비만인 경우, 대사성 질환이 있는 경우, 여성이 임신한 경우, 약을 썼을 경우, 등등 모두 GB의 움직임을 감소시키고, 이는 전부 Cholesterol stone을 유발하는 인자가 됩니다.
+(2) Pigment stones 25ま26Pま
+- 구성 성분 : Calcium bilirubinate가 많고, 20% 미만의 Cholesterol
+unconjugated bilirubin이 칼슘 이온과 결합하면 calcium bilirubinate를 형성하는데 이게 침착, 응집하면 pigment stone이 생성됨.
+- 원인: 질환과 관련되어 많이 생김. 다 외우면 좋겠지만 못 외우겠으면 대사성 질환은 cholesterol stone과 관련, pigment stone은 질환들, infection과 관련 있다로 기억
+Demographic/genetic factors : Asia, rural setting
+Chronic hemolysis
+Alcoholic cirrhosis
+Ileal disease, Ileal resection or bypass
+Pernicious anemia
+Cystic fibrosis
+Increasing age
+Chronic biliary tract infection, parasite infections
+23‘) black과 brown 구분해보기
+- 종류 : black pigment stone, brown pigment stone
+① black pigment stone 23ま25ま26Pま
+- 모양
+- 특징 : 까맣고 뭉쳐져 결정 형성한 딱딱한 stone(짱돌, 조약돌 같음).
+- 원인 21ま23ま25ま: hemolysis (hemolytic anemia, pernicious anemia), liver cirrhosis, Gilbert’s syndrome, cystic fibrosis, ileal disease, ileal resection/bypass
+② brown pigment stone
+- 모양
+- 특징 : black pigment stone보다는 약하지만 cholesterol stone보다는 단단하고 형체 가짐
+↳ 부드럽고 진흙같은 모양의 돌
+cholesterol stone보다는 덜 밝다. black pigment stone보다 밝음.
+- 원인 21ま: bacteria infection
+⇒ pigment stones을 만드는 질환
+1. Demographic/ genetic factors: Asia, rural setting
+2. Chronic hemolysis
+3. Alcoholic cirrhosis
+4. Pernicious anemia
+5. Cystic fibrosis
+6. Chronic biliary tract infection, parasite infections
+7. lncreasing age
+8. Ileal disease, ileal resection or bypass
+25 pf) hemolysis, cirrhosis, pernicious anemia, infection, ileal disease 언급
+black과 brown pigment stone의 원인이 각각 다르다는 것 다시 한번 언급하셨습니다.
+2) Diagnosis
+(1) 복부 X선 검사
+* 화살표로 표시된 부분이 결석
+“이렇게 발견되는 경우는 매우 드물다.
+이 환자의 경우 black pigment stone이라 잘 보이는 것”
+- 장점
+∙ 상대적으로 가격이 저렴
+∙ 가장 쉽고 빠르다.
+∙ Calcified gallstone, emphysematous cholecystitis, gallstone ileus 진단에 도움
+(나머지엔 큰 도움 되지 않음)
+- 단점
+∙ 진단 가치가 떨어짐
+∙ 방사능에 노출되기 때문에 임산부의 경우 적용할 수 없음
+26 pf) 보통 가장 먼저 X선 검사를 하지만, GB 관찰에 있어서는 임상 진단 가치가 많이 떨어진다고 알고 있으면 된다.
+(2) 복부초음파 – Gallstone의 procedure of choice 25Pま
+GB
+Gall stone
+* 결석에 의해 가려져서 까맣게 나타나는 부분
+Post. acoustic shadowing
+⋅stone의 특징
+- 뒤에 그림자
+- 체위 변경, 혹은 probe로 건드리면 위치 이동
+- 방사선 비투과성 (밝게 보임)
+⋅초음파의 장단점
+- 장점 (GB의 특징 ↔ Bile duct와 구분,
+초음파는 GB 보는데 상당히 좋은 검사, 췌장 관찰엔 CT가 가장 좋음 23Pま25Pま26Pま
+∙ 빠르게 시행 가능
+∙ 95% 이상에서 gallstone 확인 가능
+∙ GB 외에 Liver나 bile duct, pancreas도 확인 가능
+∙ radiation에 노출되지 않기 때문에 임산부에게 적용 가능
+∙ 실시간으로 GB의 volume이나 수축성 확인이 가능
+26 검안) 초음파는 환자와 이야기하면서도 진행이 가능하여, 환자의 자세 변경 요청 등도 쉽게 가능하다는 장점이 있다. 또한 probe로 직접 배를 눌러 보는 등 Murphy sign 확인도 가능하다.
+- 단점 (모든 초음파의 특징)
+∙ 장내 공기 음영이 있을 시 검사 진행이 어려움 (모든 초음파의 가장 큰 한계)
+∙ obesity나 ascites가 동반된 경우 확인이 어려움
+(3) Radioisope scan (HIDA, DIDA scan)
+⋅Scan의 특징
+cholecystitis보다는 담즙이 잘 흘러가는지 운동성 질환을 진단하는 데에 사용함.
+일반적이지 않고 특수한 경우에 사용함.
+- SOD function을 볼 수 있는 검사.
+- 방사성 동위원소 uptake된 상태에서 시간에 따라 차오른 게 빠져나가는 것을 관찰
+⋅Scan의 장단점
+- 장점
+∙ Cystic duct의 obstruction 쉽게 확인 가능
+∙ 담관도 동시에 확인 가능
+- 단점
+∙ 방사선 노출 위험 때문에 임산부의 경우 금기
+∙ 황달 환자(혈청 빌리루빈 수치가 높은 환자)의 경우 너무 부정확하여 검사 적용 X
++ bile obstruction이 있을 때도 사용 제한
+3) Symptoms of gallstone disease
+일반적으로 증상 없는 경우가 대부분이지만 증상 생길 수 있음
+- 담석으로 cystic duct나 CBD가 막히면, 담즙이 빠져나가지 못해 intraluminal pressure 상승과 distension이 생겨서 증상 발생
+* CBD의 정상 두께 : 5~7mm (⇒ 7mm 이상이면 CBD 확장됐다고 판단)
+- 막혀서 흘러내려가야 할 bile이 duct에 고임 → inflammation 발생
+- 증상
+∙ biliary colic, misnomer
+pf) Colic은 산통으로, 임산부가 애를 낳는 것처럼 엄청 아팠다가 갑자기 좋아지는 현상. 실제로는 꾸준히 아프다고 한다. 최근에는 해리슨에도 colic이라는 용어 잘못되었다고 한다. Intermittent(간헐적) 하기보다는 꾸준히 아프고 nausea, vomiting, fever 등이 동반될 수 있음.
+오른쪽 윗배에 갑자기 시작되어 일정 시간 지속된 후 호전되는 통증을 반복적으로 경험 가능
+∙ nausea, vomiting
+∙ fever, chills
+∙ complaints of short-lasting, vague epigastric fullness, dyspepsia, eructation, flatulence
+4) Natural history
+- 60~80%에서 무증상 (25년간 추적 관찰해도 무증상)
+⇒ 경과관찰 해도 됨. (치료가 필요한 사람만 치료하기)
+- 진단 후 5년 이내에 증상이 발생할 가능성 : 2~4%(5%미만)
+- 1년 이내 합병증 발생할 가능성 : 0.1~0.3% 낮다
+25 pf) 알아야 될 것은 대부분 무증상이라는 것,
+우리나라 담석 발생률이 3%인데 거기서도 대부분이 무증상
+5) Treatment
+모두 치료하는 것이 아니라는 것 기억하기! 필요한 경우만 한다. 25Pま26Pま
+(1) Medical treatment(내과적 치료)
+- UDCA(우루사Ⓡ) 투여
+10~15mg/kg per day. 60kg이면 600~900mg으로 상당히 고용량 써야 함.
+- Indication
+∙ normal functioning GB
+∙ radiolucent stones 26Pま 방사성 투과하는 매우 얇은 stone. 주로 cholesterol stone이 해당됨
+CT, X-ray에서 잘 안보이고 초음파에서 겨우 보일 때
+∙ stone size < 10mm
+- 문제점
+∙ Pigment stone의 경우는 거의 반응이 없음
+cholesterol stone은 진흙 같아 radiopaque, pigment stone은 radiolucent라서 반응이 없음
+26 검안) 교수님께서 반대로 언급하신 것 같습니다. UDCA는 radiolucent한 stone에만 효과가 있고, cholesterol stone은 radiolucent(X-ray 잘 안보이고 초음파 제일 잘보임)합니다. 반면 pigment stone은 칼슘염 함량이 높아 radiopaque하고, UDCA가 듣지 않습니다. 26Pま
+∙ 30~50%에서는 3~5년 안에 재발
+∙ 약을 주면 평생 먹어야 하기 때문에 비용적 부담도 큼
+⇒ 담석 있는 환자를 대상으로 일반적으로 약물 치료를 하지는 않으며,
+특수한 경우에 한해 약을 써볼 수는 있다.
+(2) Surgical treatment(수술적 치료) - 이게 중요! 25Pま26Pま
+증상 없는 담낭 결석은 내버려 둔다!
+26 pf) GB stone이 있는 환자는 모든 환자를 치료하지는 않고,
+치료를 한다면 근본적인 치료는 surgical treatment, 그에 대한 indication은 아래와 같이 정해져 있다.
+⋅ Indication 25Pま26Pま
+① 증상이 나타난 경우 (잠을 못자거나 일을 멈출 정도로 불편이 있을 만큼 통증이 있는 경우, tenderness압통)
+② 과거에 gallstone의 합병증이 있었을 때 25) 급성 담낭염, cholangitis, pancreatitis 언급
+- history of cholecystitis
+- history of pancreatitis
+- history of gallstone fistula
+③ 합병증 발생 가능성이 높은 경우
+- Calcified or porcelain gallbladder (도자기 담낭) - GB Cancer risk가 높음 (담낭암은 예후가 안 좋아서 수술 고민)
+calcification된 담석(하얀색)이 GB wall을 따라 존재
+GB벽이 Calcification되어 higsity
+조영제 안들어간 사진. GB가 수축되어 있고 겉에 벽이 calcification되어 있음
+④ gallstone이 3cm 이상일 때 (23검- 합병증이 심하게 올 수 있다.)
+⑤ 담낭암과 담도암의 위험도가 높은 congenitally anomalous gallbladder: AUPBD 등
+⋅ Laparoscopic cholecystectomy – Gold standard! 위 indication에 해당할 경우 시행한다. 26Pま
+요즘은 다빈치를 이용한 로봇 cholecystectomy도 많이 시행
+- 구멍 3개 정도 뚫음 지금은 1,2개로도 가능
+- 4%에서 합병증 발생 더 줄어듦 합병증 거의 없음
+- 5% 정도에서 open surgery로 전환
+ex) 출혈 발생, 수술력 있는 환자에 adhesion 있는 경우
+- 사망은 극히 낮음 (<0.1%)
+- bile duct injury <1%
+: Cystic duct 잘라야 되는데 Bile duct 잘라버림
+3. Congenital abnormality
+1) Choledochal cyst(= Biliary cyst, 총담관낭) 26Pま
+여성에서 더 많이 발생하고 아시아인들에게서 더 흔하다
+10만 명에 1명 꼴로 발생. 대개 어렸을 때 진단되나 성인에서도 많이 진단됨
+- Cyst 형성 → 와류 생김 → Inflammation 및 cell damage → 결석 → Cancer
+=premalignant condition: Cyst가 악성종양을 초래하는 특이한 case ⇒ 수술적 치료 진단 25Pま26Pま
+(green : CBD / yellow : pancreatic duct)
+▲ Pattern of biliary duct-pancreatic duct junction and insertion into duodenum
+: 4가지 모두 정상 구조이다. 다양한 구조를 가진다.
+bile duct와 pancreatic duct는 변형이 많다.
+빨간 화살표: 정상 경로
+▲ Anomalous Pancreaticobiliary junction(APBJ) 26Pま
+pf) pancreatic juice가 duodenum으로 못 가고 common bile duct로 가버린다. 그래서 고여 있으면서 choledochal cyst가 생김.
+: CBD와 pancreatic duct의 junction이 더 앞에서 형성되어 AOV와 1.5cm 이상 떨어져 있으면 pancreatic juice가 CBD나 pancreatic duct로 역류할 수 있다.
+26 초) 앞에서 나온 사진인데 이 부분에 필요한 설명에 다시 사용하셔서 가져왔습니다.
+빨간 원부분에 생기는 암을 Perihilar cancer라 하는데 common hepatic duct와 hilum이 포함됨. Klastskin tumor라고도 함. 좌우 2개의 intrahepatic duct가 만나는 부위의 반경 2cm 내에 생김. 그 아래로 생기는 암은 distal cholangiocarcinoma라고 합니다. 분류할 때는 intrahepatic duct까지를 intrahepatic duct cancer라고 하고 hilum아래부터는 extrahepatic duct cancer라고 함.
+(1) Todani classification 다 외울 필요는 없고 치료가 필수라는 것 기억하기!
+암이 잘 생기는 type: type 1, 4 25Pま
+1형과 4형은 반드시 수술 고려. 나머지는 다른 치료 가능
+① Type 1 cyst 21ま 22ま 23ま 25ま26Pま
+: m/c, extrahepatic bile duct의 확장 CBD의 cystic change
+- 암이 잘 생기기 때문에 수술적 절제 (낭종 절제) 가 필요
+- 치료: complete surgical excision, cholecystectomy, Roux-en-Y hepaticojejunostomy
+type1 cyst를 excision하고, intrahepatic duct만 남아있는 곳에 소장을 이어서 문합.
+(Roux-en-Y hepaticojejunostomy가 기본)
+② Type 2 cyst : 게실 형태 (CBD 밖에 게실 형태로 빠져나와 있음.)
+extrahepatic duct의 diverticulum. type2는 수술 잘 안 함.
+③ Type 3 cyst: duodenum 안쪽으로 생김
+- duodenum 안쪽이므로 유일하게 내시경적으로 제거 가능
+④ Type 4 cyst : extra, intra 모두 침범 CBD, intrahepatic duct 침범
+⑤ Type 5 cyst :　intra만 침범. Caroli’s disease (가장 까다롭다, 돌도 잘 생긴다. AOV는 근육으로 쥐어짜주면서 나오는데 와류 생겨서 잘 안 빠져나옴. 돌과 암 모두 잘 생김)
+cancer risk 높음, 한쪽만 침범한 경우는 수술을 고려, 양쪽 다 침범한 경우 간 이식까지도 고려
+26 검안) 찾아보니 Type 4도 intra, extra 모두 침범하나, type 4의 intrahepatic cyst는 extrahepatic cyst에 의해 발생한 이차적인 cyst라서 절제 치료 시 대부분 호전된다고 하고, type 5의 경우에는 intrahepatic cyst가 원발성이므로 가장 까다롭다고 합니다.
+통통해진 CBD
+25pf) choledochal cyst는 대개 증상이 없지만,
+소아에서는 보통 만져지는 종괴로, 성인에서는 황달과 같은 증상으로 진단된다는 차이가 있다.
+가장 흔한 증상은 jaundice. RUQ pain 있는 경우 간혹 있음. 증상 없이 오는 경우도 많다.
+MRI사진) Bile duct 위치 확인(빨간 원).
+Choledochal cyst생김 (type 1으로 extrahepatic bile duct가 확장됨)
+- premalignant condition이기 때문에 치료는 수술. Bile juice가 내려오다가 고여서 와류 생겨서 계속 돌면서 inflammation 생기고, cancer risk 높아짐. 수술 필수.
+(2) 수술적 제거
+type 1, 4는 반드시 수술, type 3는 내시경으로도 치료해볼 수 있다.
+Cyst (확장된 extrahepatic bile duct)를 전부 절제하고, 담낭암 예방으로 담낭도 함께 절제한 뒤 남아 있는 담관을 jejunum에 연결하는 Hepaticojejunostomy를 한다.
+2) Congenital biliary ectasia
+- 흔하지 않음
+- Caroli’s disease (=Type V Choledochal cyst)
+∙ Intrahepatic duct를 침범
+⇒ Cancer risk가 높다. “이 정도까지만 아셔도 돼요”
+23검) 진단 : ultrasound, MRC, CT
+progression to secondary biliary cirrhosis, cholangiocarcinoma 잘 생길 수 있다.
+3) anomalous pancreaticobiliary ductal unions (APBDU) 23Pま26Pま
+- Choledochal cyst와 관련
+담관과 췌장관이 만나기도 안 만나기도 하는데 만나면 공통관을 형성. 공통관 길이가 1.5cm를 넘으면 안됨. 넘으면 APBDU. Reflux가 일어날 수 있음.
+- CBD와 pancreatic duct의 junction이 AOV와 1.5cm 이상 떨어져 있을 때.
+⋅ (위) pancreatic duct에서 bile duct로 reflux ⇒ Choledochal cyst ⇒ 반복적 inflammation에 의해서 Cholangiocarcinoma
+⋅ (아래) bile duct에서 pancreatic duct로 reflux ⇒ recurrent Pancreatitis ⇒ Pancreatic cancer
+- Cancer를 유발하기 때문에 치료가 필요하나, 초기에 발견되는 경우는 매우 드묾
+`
+25pf) a는 정상, b와 c (공통관이 1.5cm 넘음)는 정상적으로 압력이 가지 않아 와류가 잘 생김.
+b에서는 pancreatic duct에서 CBD로 역류되고, c에서는 더 완만한 각도여서 그 반대로 역류된다.
+↳ APBDU에서는 CBD와 pancreatic duct의 합류지점이 AOV 상방에 위치하여 공통관이 비정상적으로 길어지고, 이로 인해 Sphincter of Oddi의 조절을 받지 못해 압력 차에 따른 역류 발생.
+=> b에서는 본래 더 높은 압력을 가지는 pancreatic duct의 췌액이 CBD로 역류,
+c에서는 합류 각도가 완만하고 담즙 정체가 동반되어 CBD의 담즙이 pancreatic duct로 역류.
+- Type
+① Y type: long common channel이 15mm
+② pb type: pancreatic duct appears to join the common bile duct (b)
+③ bp type: insertion of the bile duct is into the pancreatic duct (c)
+- Recurrent pancreatitis (1-5%), Choledochal cysts(94%-100% in two series)
+- biliary tract malignancy의 위험 증가->수술 고려
+① gallbladder cancer의 62.5%
+② gallbladder adenomyomatosis 의 50%
+③ common bile duct cancer의 33.3%에서 AUPBD가 동반됨
+- 치료: cholecystectomy, resection of the bile duct(cyst), and hepaticojejunostomy
+(편집 상 여백)
+4. Choledocholithiasis CBD stone Choledocho- : 담관(CBD) / Lithiasis : 결석
+1) Pathophysiology and Clinical manifestation
+- Gallstone 환자 중 10~15%의 경우에서 CBD 통과함
+Gallstone은 대부분 담낭에 생김. cystic duct를 타고 내려옴. CBD를 통과하는 경우 문제 생김
+- 나이가 증가함에 따라 발생률 증가
+- 고령의 환자에서 Cholecystectomy 시행했을 때 25%까지 choledocholithiasis 발생
+- 대부분 담낭에서 만들어진 Cholesterol stone
+cf) GB stone과 CBD stone은 다르다! GB는 적응증일 경우만 치료, CBD는 무조건 치료! 23Pま26Pま
+cf) GB는 7~10cm이지만, bile duct는 7~11mm(세븐일레븐)로 매우 작은 결석에도 잘 막힌다.
+2) Complication
+(1) Cholangitis (담관염) – m/c
+⋅acute, chronic 하게 나타남. CBD가 막히면 담즙 정체(stasis)로 세균이 증식하여 담관염이 발생한다. 심하면 liver abscess까지도 가능하다.
+⋅Bacteria are present on bile culture in ~75% of patients with acute cholangitis early
+⋅Charcot’s triad 26Pま - Cholangitis 진단에 매우 specific (cholangitis의 3대 증상- 황산발, CBD가 막혀서 obstructive jaundice)
+：jaundice (황달) + biliary pain (산통) +fever with chills (발열)
+26 pf) 백혈구↑, 산통, 발열 증상 있으면 acute cholecystitis. (acute cholecystitis 3대 증상- 백산발)
+CBD를 막는 것은 cholangitis이기 때문에 황달 증상은 cholangitis에서 생긴다.
+26 검안) cholecystitis의 경우 “백산발”(백혈구 증가/산통/발열), cholangitis의 경우 “황산발”(황달/산통/발열)
+⇒ 혈액검사 하면 infection marker, bilirubin이 상승한 것을 볼 수 있다.
+⋅특징 : 일반적으로 bile juice는 sterile지만 cholangitis 환자 중 75%는 bile에 균이 검출됨
+: blood culture에서 균이 배양되며, leukocytosis도 동반됨
+⋅종류
+① Nonsuppurative acute cholangitis
+Ampulla of Vater(AOV)
+- m/c. 항생제 반응성이 훨씬 좋음. 상대적으로 경한 cholangitis
+AOV를 돌로 막으면 췌장염, 담관염
+② Suppurative acute cholangitis
+흘러내리는 pus
+예후가 안좋음. 담즙은 원래 깨끗한데 pus가 생김. hepatic abcess 동반 가능
+- 상대적으로 항생제 반응성 떨어지고, 제때 치료받지 못하면 100% 사망 26Pま
+- Raynold’s pentad
+: Charcot’s triad + mental confusion, septic shock (혈압 강하)
+- treatment : ERCP with endoscopic sphincterotomy 22Pま
+⋅ Cholangitis는 grade를 나눌 수 있음. 아래 내용 중 모두 해당 사항 없으면 Grade 1(mild)
+일반적 환자들은 grade 2에서 진단됨
+⋅ Treatment (항생제와 원인 문제 해결을 동시에 같이 시행한다.) 22ま21ま
+- 항생제
+① 광범위 항생제보다 narrow spectrum 항생제가 더 좋음 ⇒ m/c 균에 맞춤형 약제 사용
+② 가장 흔한 3가지 균 : E. coli, Klebsiella spp., Pseudomonas spp. 25Pま 23Pま
+⇒ 3세대 cephalosporin 또는 quinolone 약제 사용 23Pま
+가장 흔한 원인균을 고르라고 하면 E.coli. Ecoli가 없을 경우 Klebsiella spp.를 선택할 것.
+2개 중에서 고르는건 애매하다. 교수님은 출제 안하심
+pseudomonas spp.는 최근 들어 많이 증가하는 중.
+➂ 최근 내성 관련, 특히 ESPL producing의 경우 carbapenem을 사용함
+ESBL(extended spectrum beta lactamase)-positive. 우리나라 많고, 대구 경상도는 70%까지 ESBL positive E.coli 나온다. 내성균 많이 나오고 거기 맞춰서 항생제 사용함.
+25pf) grade 1은 cephalosporin, quinolone 계통만 써도 되지만,
+grade 2, 3에서는 일반적으로 piperacillin/tazobactam을 쓰거나 carbapenem 계통 항생제를 쓴다.
+특히 grade 3에서 quinolone 단독 사용은 권고 x.
+1차 치료제는 3세대 cephalosporin(E.coli, Klebsiella), 그 외 quinolone(Klebsiella)
+그래도 안 좋으면 carbapenem(meropenem, imipenem)
+- 원인 문제 해결
+결석이 m/c, 결석은 암이나 여러 원인들에 의해 생김. 결석으로 인해 담도가 막혀서 생기고 담도 막힌걸 해결하는 방법에 ERCP, PTBD가 있다. 수술실에서는 약자만 알면 된다.
+① Endoscopic Retrograde Cholangio-Pancreatography 23Pま
+(ERCP, 내시경적 역행성 췌담관 조영술)
+교수님이 가장 많이 사용하심
+Endoscope
+· 순방향
+간/담낭 → bile duct → Ampulla of Vater(AOV)
+· ERCP (역방향 retrograde)
+식도 통해 endoscope 넣고 AOV로 들어감
+- 담도 폐쇄를 해결하고 환자에게 가장 안전하고 좋은 방법이다.
+- grade 2 이상이면 drainage를 먼저 시행하고 임상 증상 호전되면 EST 시행 후 STONE 제거
+② Percutaneous Transhepatic Biliary Drainage
+(PTBD, 피부간경유 담관 배액술, 경피경간 담도배액술)
+아프고 고령환자들은 의식이 명료하지 않아 자다가 뽑아버린다. 위험한 상황 생길 수 있어서 ERCP 먼저 함.
+간/담낭 → bile duct → Ampulla of Vater(AOV)가 순방향
+* PTBD : 피부 통해 catheter 넣고 간 통해 bile duct로 들어감
+⇒ PTBD는 순방향
+결석(하얀 것)에 의한 obstruction
+: ERCP 안되는 경우 시행 (내시경이 안되기 때문)
+ex) 수술로 인해 구조가 바뀐 경우, 산소마스크 씌우지 못하는 경우
+25초) ENBD와 ERBD를 한글로 뭐라고 하는지도 시험 문제 나오니까 적어놨다고 지나가듯이 말씀하셨습니다. 실제로 교수님 기출문제로 출제된 바 있기 때문에 피마 달아두었습니다.
+drain 하는 방법 2가지
+③ Endoscopic NasoBiliary Drainage (ENBD, 내시경적 경비적 담즙배액술) 21ま25Pま
+밖에 나와 있다. ERBD와 가장 큰 차이
+- 코를 통해 쌓인 bile을 빼낸다.
+- 장점: bile을 검체로 보낼 수 있음. 다시 조영제를 써서 잔여 결석을 확인 가능, bile을
+얻을 수 있다. 제거할 때 당기면 쉽게 빠진다. (천천히 빼야함)
+- 단점: 환자가 불편감을 느끼고 아프다. (침 삼킬 때 목 아픔)
+④ Endoscopic Retrograde Biliary Drainage (ERBD, 내시경적 역행성 담즙배액술) 22ま25Pま
+배 속에 있다. 오래 유지할 때 사용. cholangiocarcinoma 3~6개월 유지시.
+- 장점: 환자는 불편감을 못 느낀다.
+- 단점: 추가 시술 불가능하다. 제거할 때 내시경을 다시 해야 한다.
+⑤ Endoscopic Sphincterotomy (EST, 내시경적 유두괄약근 절개술) 23Pま 22ま
+왜 계속 책에 나오는지 모르겠음(교수님). 절제가 아니라 절개다.
+절제: 자르는, excision, -ectomy/ 절개: 찢는, incision, -otomy
+Sphincter of Oddi(SOD)를 일부 자름
+(bile 배출 위해)
+- 결석 빼는데 용이하지만 합병증(특히 천공)이 많이 생긴다.
+(2) Obstructive jaundice
+담관 결석보다 cancer에서 생김. 빌리루빈 수치가 15, 20 이상 이럴 경우는 stone보다는 악성 종양을 의심해봐야 한다.
+- 대개 악성 종양에서 특징적인 증상
+- Chronic calculous cholecystitis가 흔히 동반되어 GB는 상대적으로 indistensible함
+- Courvoisier’s law
+: distal CBD가 막히면서 cystic duct가 막히고 GB가 커져서 오른쪽 상복부에서 만져지는데 통증이 없는 경우로 동반시 AOV 막을 수 있는 악성 종양 의심.
+아프면 inflammation(cholangitis, cholecystitis). 악성 종양은 천천히 진행돼서 통증 없음.
+: AOV cancer, duodenum cancer, pancreatic cancer, cholangiocarcinoma
+↳ 담관 → 췌장 두부 → AOV →십이지장 (담즙이 흘러가는 해부학적 경로 생각)
+Lab
+➀ bilirubin: infection, cholecystitis 환자에서 bilirubin 5 mg/dL이상인 경우 CBD stone 의심
+cholecystitis애서 infection marker가 없을 경우 악성 병변 생각해야함.
+➁ ALP : 담도폐쇄 예측할 수 있는 인자
+➂ aminotransferase : acute obstruction과 관련있음
+➃ obstruction이 호전된 후 aminotransferase는 호전되나, bilirubin은 정상화가 1~2주 소요될 수 있음, 그 뒤로 ALP가 호전됨
+- 담도폐쇄 예측할 수 있는 인자 3가지 : bilirubin, ALP, γ-GTP
+(3) Pancreatitis
+- acute pancreatitis의 가장 흔한 원인이 gallstone이고 cholecystitis 환자에서 pancreatitis가 동반됐다면 결석을 가장 의심해야 한다.
+- 원인 : stone이 CBD와 pancratic duct가 만나는 곳보다 아래를 막은 경우
+- 증상 : epigastric pain, back pain이나 왼쪽 상복부가 아픈 경우
+gallstone이 내려오면서 췌장관을 막음.
+25pf) 좌측 그림 설명
+담석으로 인해서 bile duct obstruction으로 cholangitis와 황달 증상이 생길 수 있고, 췌관이 막혀 압력이 상승하고, 췌관의 분지들을 통해 췌장액이 췌장 실질로 누출되면서 acute pancreatitis가 발생한다.
+(4) Secondary biliary cirrhosis
+- 반복적으로 Choledocholithiasis가 있을 경우, inflammation이 지속적 유발되면서 bile duct가 줄어들게 됨.
+- CBD에 stone 있어도 obstruction 없으면 증상 없음. 간의 intrahepatic bile duct를 막으면
+- 간세포에 scar가 생김 → fibrosis : bile이 흘러나오질 못하고 간 자체의 atrophy가 유발됨.
+⇒ Liver cirrhosis : irreversible, 간이식 말곤 방법이 없음, 복수가 차는 등 동반 증상 있음
+Bile duct
+Lt. Liver가 짜부러짐
+CBD
+원래 bile duct는 직경이 작아서 잘 안 보이는데, gallstone이 많아서 bile duct 막혀서 막힌 부위 위쪽이 확장되어 잘 보임.
+- 간의 lt. lobe atrophy
+- biliary cirrhosis
+- portal hypertension에 의한 합병증이 올 수 있고, HCC 발병률도 높음.
+지용성 비타민의 결핍
+3) Diagnosis and treatment
+(1) 복부초음파 가장 먼저, 하지만 진단적 가치는 낮음 (↔ GB와 차이) 23Pま25Pま
+GB 관찰에 좋다 26Pま
+- 장점
+∙ 빠르고, 다른 장기들도 관찰 가능 (GB는 잘 볼 수 있지만, bile duct는 잘 안보임)
+∙ 민감도가 높음
+∙ 결석과 악성 종양을 감별하기 위해 초음파 유도 하에 조직검사 가능
+- 단점
+∙ 장내 공기 음영이 있을 시 검사 진행이 어려움
+∙ obesity나 ascites가 동반된 경우 확인이 어려움
+∙ 담관의 원위부는 확인이 어려움
+(2) 컴퓨터 단층 촬영술 (CT) TOC
+bile duct 관찰에 좋다 26Pま
+- 일반적으로 가장 많이 하고 가장 좋은 방법
+stone
+Bile duct
+위 사진에서 bile duct는 담즙 차 있어서 어둡게 보임. choledocholithiasis
+- 장점
+∙ 주변 구조물까지 확인 가능
+∙ 결석과 악성 종양 감별 가능
+- 단점
+∙ 조영제 신독성
+∙ 임산부에게 적용 불가
+∙ 너무 마른 환자의 경우 잘 안보일 수 있음
+(3) Magnetic resonance cholangiopancreatography(MRCP)
+Bile duct에 stone(검은색) 여러개 있는 모습
+Gall Bladder
+- 장점
+∙ 가장 sensitive한 검사방법, CT에서 진단이 불분명하면 시행할 수 있음
+∙ 담관과 그 주변 구조물을 가장 잘 볼 수 있음
+∙ 임산부에서 사용가능
+- 단점
+∙ 있는건 확인할 수 있는데 치료가 안됨
+∙ 너무 비쌈 (보험 돼도 본인부담금 40~50만원)
+∙ 폐쇄공포증 있으면 안됨
+∙ 4-50분 정도 소요되어 노인 등 힘듦
+(4) 내시경적 역행석 췌담관 조영술, ERCP 진단 목적이 아닌 치료 목적 23ま
+하다가 췌장염 잘 생기므로 진단 목적으로는 하지 않는다.
+filling defect. stone
+- 장점
+∙ duct 구조물을 잘 볼 수 있음
+∙ 진단과 시술을 동시에 할 수 있음
+- 단점
+∙ gastroduodenal obstruction 있는 경우 제한됨
+∙ 임산부, 수술한 환자, 췌장염이 심한 경우에서 제한됨
+∙ 합병증이 많음
+∙ 내시경 제한되는 환자들에게 시행할 수 없음
+■ 정리
+- Choledocholithiasis는 발견시 무조건 제거 (일반적으로 증상 없으면 치료하지 않는 GB stone과의 차이점) 25ま 26Pま
+↳ 주머니 안에 동전이 있으면 (GB stone) 문제 없지만, 수도관에 동전이 끼면(CBD stone) 즉시 제거한다고 생각하기!
+pf) 담관은 직경이 얇아 obstruction 잘 생기므로 밤에 위급상황이 생길 수 있다. 따라서 증상이 없어도 choledocholithiasis는 제거한다.
+- ERCP with sphincterotomy 시행하여 결석 제거
+- GB stone 동반 시에는 Laparoscopic cholecystectomy 시행 (GB stone만 있으면 경과관찰)
+(ERCP후 무조건 cholecystectomy 시행하는 것 아님!)
+(5) 여러 사진들 23Pま 사진에서 결석 찾을 줄 알아야 함
+Ampulla of Vater
+Pus
+stone
+- ERCP는 내시경으로 보는 화면과 조영제를 넣은 후 X-ray로 보는 화면이 있다.
+- stone으로 인한 filling defect 관찰 가능하다.
+풍선
+∙ 첫 번째 사진 : endoscopic Sphincterotomy (빨간 원 : Sphincter 절개한 부분)
+∙ 두 번째 사진 : 구멍을 더 키우기 위해 Endoscopic Papillary Balloon Dilation(EPBD) 시행
+- EPBD : 풍선으로 AOV 입구를 좀 더 확장하는 방법
+∙ 세 번째 사진 : EPBD 시행하는 것을 X-ray로 본 사진
+풍선
+결석
+십이지장으로
+빠져나온 결석
+(cholesterol+ pigment혼합형)
+5. Trauma, Strictures, and hemobilia
+1) Benign stricture
+- surgical trauma (m/c), 1/500 cholecystectomy
+- bile leakage, abscess formation in postoperative periods
+- endoscopic brushing cytology 가 악성병변과 감별에 도움
+① 빨간 원 부분이 조영되지 않는 것을 볼 수 있다. (반복적 chloangitis)
+해당 환자는 liver transplantation 환자로, 사선으로 박힌 surgical clip을 확인할 수 있다. suture을 해놓고 fibrosis가 생긴 것이다. (benign stricture)
+cancer도 비슷하게 좁아져 있어 cytology로 감별해야 한다.
+② EPBD에서 풍선(붉은 박스)이 bile duct를 확장시키고 있다. plastic stent를 넣는다.
+③ 넓히고 나니 두꺼운 카테터가 bile duct 안으로 들어갈 수 있게 되었다.
+④ 다시 막힐 경우를 대비하여 ERBD를 길게 넣어놨다.
+2) Hemobilia 23ま 25ま
+- traumatic or operative injury of liver, bile duct (m/c cause), iatrogenic
+NOAC이나 anti-platelet agent를 여러 개 먹고 있거나 암이 있는 환자에서도 잘 생김.
+- abscess, tumor hemorrhage, mechanical complication
+- triad : melena, obstructive jaundice, biliary pain
+- 대부분 호전, bleeding이 심할 경우 angiography 시행해서 embolization 26Pま
+- 호전 없는 경우 수술 (ligation of bleeding vessel)
+- AOV orifice에 피나는 모습 -bleeding
+6. Sclerosing cholangitis
+⋅특징 : Primary sclerosing Cholangitis(PSC) 환자의 75~80%는 IBD (특히 Ulcerative Colitis) 동반 23Pま25Pま26Pま
+⋅IgG4-associated cholangitis는 PSC와 biochemical, cholangiographic feature가 비슷하여 감별이 필요함. 26Pま
+⋅ Cholangiocarcinoma Risk가 아주 높음
+⋅ 증상 : RUQ통증, 가려움증, 황달, acute Cholangitis
+⋅진단 : 바로 진단하지 않고 임상 증상, immunologic factor (anti nuclear Ab, anti-Sm Ab, pANCA가 동반될 수도 있음), 영상소견 (ERCP, MRCP), 병리 소견을 종합적으로 판단.
+- 담관이 반듯하게 보이지 않고 중간중간 끊어져 있고(염주알 모양) 여러 구간의 협착과 확장이 번갈아 나타난다.
+조직 검사 시 양파 모양
+⋅치료 : Cholestyramine : 가려움증 호전
+UDCA(우루사) : (LFT 호전, but 생존율 향상에는 효과 없음)
+아직 약은 생존율 향상에 효과가 없고 예후가 안 좋으며 간 이식을 고려한다.
+Vitamin D and calcium : may help prevent the loss of bone mass
+Glucocorticoids, methotrexate, cyclosporine: not efficacious
+balloon dilatation or stenting
+26pf) 최근에는 환자가 간암으로 진행할 위험이 높다고 판단되고, 그 진단 가치가 확실하다면 간 이식을 통해 생존율을 높일 수 있다.
+⋅예후: unfavorable 불량.
+7. SOD stenosis, dyskinesia, biliary dyskinesia 운동성 질환
+⋅biliary colic accompanied by signs of recurrent, intermittent biliary obstruction
+⋅produced by acalculous cholecystopathy, SOD stenosis, or SOD dyskinesia
+⋅Sphincter of Oddi dysfunction (SOD) : stenosis + dyskinesia 의 개념
+결석이 생기는 것이 아니다. function에 의해 생긴다. 진단과 치료가 만만치 않다.
+↳흔하게 보이는 질환은 아님. 명확한 원인은 없는데 RUQ pain, LFT ↑ 이 동반되고, 영상에서 담관 확장 소견은 보이나 결석은 관찰되지 않을 때 의심 가능
+1) SOD stenosis
+- sphincter of Oddi가 좁아져 있는 것.
+- 5 criteria (1) upper abdominal pain, usually RUQ or epigastric;
+(2) abnormal liver tests;
+(3) dilatation of the CBD upon MRCP or ERCP examination;
+(4) delayed (>45 min) drainage of contrast material from the duct
+(5) increased basal pressure of the SOD (manometry)
+- 기능 검사는 only 간쓸개관 scan 검사로 가능하다. 간 배출능 검사를 시행한다.
+- 진단은 ERCP로 manometry로 최종 confirm받지만, 우리나라에서 거의 안 하고 진단 가치 떨어진다.
+▸scan 기능 검사 확진은 아니고 진단에 도움이 된다
+-정상. 60분 안에 다 배출 -배출하지 못함. dysfunction 진단 가능.
+↳ 일반적으로 담관 질환 진단에서 scan 검사를 많이 하지는 않지만, SOD stenosis와 dyskinesia 같은 운동성 질환을 평가 할 때 해볼 수 있다.
+▸manometry
+-bile duct에 넣어 압을 검사
+-확진을 위해 쓰이는 검사지만 manometry를 시행하면 이로 인한 합병증이 생길 위험 있음
+-Treatment : endoscopic or surgical sphincteroplasty(EST)
+Sphincterotomy indication
+(1) prolonged duration of symptoms,
+(2) lack of response to symptomatic treatment
+(3) presence of severe disability
+(4) the patient’s choice of sphincterotomy over surgery
+2) Biliary SOD(Sphincter of Oddi dyskinesia)
+- 운동 자체가 떨어진 질환
+- 3 criteria
+(1) biliary pain이 있으면서
+(2) absence of bile duct stones or other abnormalities
+(3) elevated liver enzymes or a dilated CBD, but not both. (둘 다 있으면 stenosis)
+- spasm of the sphincter,
+- denervation sensitivity resulting in hypertonicity,
+- abnormalities in the sequencing or frequency rates of the sphincteric contraction waves.
+- 통증의 다른 원인을 찾지 못하고 cholangiography 나 manometry 에서 SOD 의심될 때
+nitrate, anticholinergics 를 사용해 볼 수 있다.
+- 약물 치료에 반응이 없고 SOD pressure 가 상승되어 있을 경우 endoscopic or surgical sphincterotomy 시행 가능
+8. Adverse Events of ERCP
+“시험문제 낼 수도 있음”
+∙ 췌장염 Pancreatitis(m/c) : Post-ERCP-Pancreatitis(PEP)
+- 예방으로는 pancreatic duct에 ERPD 시행하며 stent 삽입
+∙ 담관염
+∙ 담낭염
+∙ 출혈
+∙ 천공
+∙ 진정 관련 합병증 프로포폴 쓸 때 숨을 못 쉬거나 혈압이 확 떨어짐
+26) 질의 응답
+예전에 CBD 돌을 수술(외과)로 많이 뺐는데, 요즘은 ERCP(내과)로 뺀다.
+CBD제거(절제)하는거 어렵다. 절제할 시 CBD제거 후 hepaticojejunostomy를 문합에 가장 많이 사용. 그러나 절제하더라도 바꿀 수 없는 원인(유전자, 비만 등)이 너무 많다. 결국 수술로 돌을 제거하더라도 원인이 해결 안돼서 또 돌이 생기고 다시 생길 경우는 해결이 더 어려워진다. 따라서 담관을 섣불리 제거하지 않는다.
+담낭은 아직 내시경으로 제거하기 어렵고 stone만 내시경으로 제거한다.
+EST는 절개술로 어떤 방식으로든 돌을 빼낸다. 잡아 당기거나 basket을 이용하거나.
+cystic duct는 꼬불꼬불해서 돌 잡아당기면 다 찢어져서 십이지장으로 보낸다.
+25년-134번 문제처럼 결석이 많은 경우도 수술적 제거하지 않는다. 되도록 ERCP처럼 비수술 방식으로 제거한다.
+9. 형성평가
+- 30대 남자. 건강 검진 초음파
+GB stone. 담낭 내에 돌 있음. 경과 관찰하고 보낸다.
+◆ 약물 치료를 한다면 어떤 약제?
+약물치료는 cholesterol stone처럼 radiolucent할 때 사용 26Pま
+⇒ UDCA(Ⓡ우루사). 하지만 효과 별로 좋지 않고, 재발 잘하고 약값도 문제.
+◆ 수술적 절제가 필요한 경우는? 26Pま
+⇒ 수술 적응증
+① 증상이 나타난 경우 (잠을 못자거나 일을 멈출 정도로 불편이 있을 만큼 통증이 있는 경우)
+② 과거에 gallstone의 합병증이 있었을 때
+- history of cholecystitis
+- history of pancreatitis
+- history of gallstone fistula
+③ 합병증 발생 가능성이 높은 경우
+- Calcified or porcelain gallbladder (GB Cancer risk가 높음)
+④ gallstone이 3cm 이상일 때
+⑤ 담낭암과 담도암의 위험도가 높은 congenitally anomalous gallbladder: AUPBD 등
+- 59세 남자
+- 우상복부 통증
+vital sign BP 80/60mmHg, HR 100, RR 20, BT 38.3
+혈액검사 WBC 16710/ml, CRP 10.5mg/dL
+AST/ALT 111/84 U/L, total bilirubin 6.76mg/dL
+Charcot’s triad인 황달, 산통, 발열 (황산발) + 혈압 저하가 나타남.
+만약 의식 저하까지 있다면 Raynold’s pentad까지 보임. 급성 담관염 의심!
+◆ 다음으로 시행해야 하는 영상 검사는?
+⇒ 가장 먼저 초음파를 시행하지만 진단 가치가 떨어지므로 CT로 진단한다.
+CT 사진
+GB
+CBD
+파란원(하얀색): 돌 CBD가 돌로 인해 bile juice로 차 확장돼 보이는 소견.
+◆ 항생제는 어떤 항생제를 쓸 것인가?
+⇒ 3세대 cephalosporin, quinolone
+◆ 치료를 위해 시행해야 하는 검사는?
+⇒ ERCP
+- ERCP 사진 23Pま
+inflammation이 심해서 fistula 생긴 모습
+pus 흘러나오는 모습
+결석 제거하는 모습
+Endoscopic sphincterotomy
+(+) 이전 학습부 사진인데 완전히 같지는 않지만 비슷한 듯하여 첨부합니다.
+◆ 다음 담석의 원인이 되는 것은?
+⇒ black pigment stone의 원인.
+hemolysis (hemolytic anemia, pernicious anemia), liver cirrhosis, Gilbert’s syndrome, cystic fibrosis, ileal disease, ileal resection/bypass
+Fluro 사진.
+ERCP하면 내시경 사진만 보여주지 않고 fluoroscopy 조영술 사진도 같이 보여줌.
+왼쪽은 미리 찍은 사진이고, 오른쪽은 조영술 사진이다. 빨간색 원이 stone이다.
+하얗게 조영된거 안에 검은 것들이 stone
+- 30대 여자
+- 건강검진 초음파에서 담도 확장
+- MRCP 사진
+- Bile duct (빨간원)이 엄청나게 확장되어 있음. pancreatic duct랑 미리 만남.
+선천성 기형. 진단은 Choledochal cyst. type 1
+◆ 동반 질환은?
+⇒ APBDU (anomalous pancreaticobiliary ductal unions)
+◆ Todani 분류는?
+⇒ extra만 늘어난 Type 1. m/c
+◆ 치료는?
+⇒ 증상 없다고 경과 관찰하면 절대 안됨! 무조건 절제술 해야함! 23Pま25ま26Pま
+남은 병변 꼬매고 hepatico-jejunostomy 시행
+25pf) choledochal cyst로 인한 cancer가 잘 생기는 이유를 반복적으로 설명하셨습니다.
+<choledochal cyst가 GB cancer, cholangiocarcinoma가 잘 생기는 이유
+↳ bile duct에서는 담즙이 한 방향으로 정상적으로 흘러야하는데, 담관이 낭성으로 확장되면 담즙이 정체되어 그 안에서 계속 머무르게 됨(pf.와류가 생김). 이로 인해 반복적 염증이 잘 생기고, 결과적으로 암 발생 위험이 증가하게 된다. 따라서 수술적 치료 필요.
+89세 여자
+황달로 내원
+ERCP 사진
++) 통증도 없고 열도 안났음
+ERCP사진 나중에 보게 되면 대부분 stone 아니면 cancer. 조영술 해봐서 담관이 하얗게 조영되는데 안에 검은게 보이면 결석, 안보이면 아예 끊어진 cancer
+- stricture. Courvoisier’s law 있었을 것으로 예상.
+- 빨간 원 부분이 문제. 밑으로 조영이 안된다. stone은 bile duct 안에 filling defect가 관찰되지 만 이 사진에서는 조영이 완전히 안되는 부분이 관찰된다. 악성 종양이 막고 있음을 의심.
+- 내시경 직경 11-12mm정도라 두께 추정 가능하다. 정상 담관 두께가 7~11mm인데 현재 엄청 넓어져있다.
+◆ 진단은? cholangiocarcinoma.
+마무리: case 2와 4 (cancer 감별) 사진 구분하기! 가장 중요한 것은 ERCP! 26Pま
+25)　아래로 과거 형성평가인데 삭제하지 않고 유지하겠습니다.
+#case 1
+Charcot’s triad → 담관염 의심하기
+bile duct
+stone
+오른쪽 위 사진에서 pus가 많이 나오는 것을 볼 수 있다.
+stone
+#case 2
+우상복부 통증, 황달, 혈압 떨어짐, 여기에 의식저하까지 일어나면 Raynold’s pentad.
+→ 담관염 의심하기
+stone
+pigment stone들이 나온다. filling defect가 있어서 어둡게 보이는(음영이 다른) stone 보임
+#case 3
+cholesterol stone
+-하얗고 뚜렷하게 보이지 않고 지저분한 양상을 보인다.
+stone
+10. 기출문제
+2025 기출
+131
+34세 여자 환자가 건강 검진에서 발견된 담도 확장을 주소로 내원하였다. 환자의 자기공명 담도췌관 조영술 사진이다. 이 질환에 대한 설명으로 옳은 것은? (한가지)
+① ERCP 검사는 필수적인 검사이다.
+② 낭종 절제술을 시행한다.
+③ 내시경적 절제술을 시행한다.
+④ 증상이 없다면 경과 관찰한다.
+⑤ anomalous pancreaticobiliary unions(APBDU)와 관련성이 떨어진다.
+답: ②
+Choledochal cyst 소견입니다. 1형과 4형은 반드시 수술적 치료를 해야 하고 3형은 내시경적 치료만 고려하는 것도 가능합니다. 위 영상소견은 Type 1에 해당하므로 낭종 절제술과 Roux-en-Y hepaticojejunostomy를 해야합니다.
+1) Choledochal cyst(= Biliary cyst, 총담관낭) 22Pま
+여성에서 더 많이 발생하고 아시아인들에게서 더 흔하다
+- Cyst 형성 → 와류 생김 → Inflammation 및 cell damage → 결석 → Cancer
+=premalignant condition: Cyst가 악성종양을 초래하는 특이한 case⇒수술적 치료 진행 23,25Pま
+(green : CBD / yellow : pancreatic duct)
+▲ Pattern of biliary duct-pancreatic duct junction and insertion into duodenum
+: 4가지 모두 정상 구조이다. 다양한 구조를 가진다.
+▲ Anomalous Pancreaticobiliary junction(APBJ)
+: CBD와 pancreatic duct의 junction이 더 앞에서 형성되어 AOV와 1.5cm 이상 떨어져 있으면 pancreatic juice가 CBD나 pancreatic duct로 역류할 수 있다.
+(1) Todani classification 다 외울 필요는 없고 치료가 필수라는 것 기억하기!
+암이 잘 생기는 type: type 1,4 25Pま
+1형과 4형은 반드시 수술 고려
+① Type 1 cyst 23ま 22ま 21ま 22Pま 21Pま 25Pま
+: m/c, extrahepatic bile duct의 확장 CBD의 cystic change
+- 암이 잘 생기기 때문에 수술적 절제 (낭종 절제) 가 필요
+- 치료: complete surgical excision, cholecystectomy, Roux-en-Y hepaticojejunostomy
+② Type 2 cyst : 게실 형태 CBD 밖에 게실형태로 빠져나와있음
+③ Type 3 cyst: duodenum 안쪽으로 생김
+- duodenum 안쪽이므로 유일하게 내시경적으로 제거 가능
+④ Type 4 cyst : extra, intra 모두 침범 CBD, intrahepatic duct 침범
+⑤ Type 5 cyst :　intra만 침범. Caroli’s disease
+cancer risk 높음, 한쪽만 침범한 경우는 수술을 고려, 양쪽 다 침범한 경우 간 이식까지도 고려
+통통해진 CBD
+25pf) choledochal cyst는 대개 증상이 없지만,
+소아에서는 보통 만져지는 종괴로, 성인에서는 황달과 같은 증상으로 진단된다는 차이가 있다.
+(2) 수술적 제거
+type 1, 4는 반드시 수술, type 3는 내시경으로도 치료해볼 수 있다.
+cyst(확장된 extrahepatic bile duct)를 전부 절제하고, 담낭암 예방으로 담낭도 함께 절제한 뒤 남아 있는 담관을 jejunum에 연결하는 hepaticojejunostomy를 한다.
+(2) Pigment stones 22,21Pま
+- 구성 성분 : Calcium bilirubinate가 많고, 20% 미만의 Cholesterol
+- 원인 : Demographic/genetic factors : Asia, rural setting
+Chronic hemolysis
+Alcoholic cirrhosis
+Ileal disease, Ileal resection or bypass
+Pernicious anemia
+Cystic fibrosis
+Increasing age
+Chronic biliary tract infection, parasite infections
+23‘) black과 brown 구분해보기
+- 종류 : black pigment stone, brown pigment stone
+25) 언급하신 내용 bold 처리
+① black pigment stone 21Pま23ま
+- 모양
+- 특징 : 까맣고 뭉쳐져 결정 형성한 딱딱한 stone(짱돌, 조약돌 같음).
+- 원인 21ま23ま: hemolysis(hemolytic anemia, pernicious anemia), liver cirrhosis, Gilbert’s syndrome, cystic fibrosis, ileal disease, ileal resection/bypass
+② brown pigment stone 21Pま
+- 모양
+- 특징 : black pigment stone보다는 약하지만 cholesterol stone보다는 단단하고 형체 가짐
+↳ 부드럽고 진흙같은 모양의 돌
+23검) cholesterol stone보다는 덜 밝다.
+- 원인 21ま: bacteria infection
+⇒ pigment stones을 만드는 질환
+1. Demographic/ genetic factors: Asia, rural setting
+2. Chronic hemolysis
+3. Alcoholic cirrhosis
+4. Pernicious anemia
+5. Cystic fibrosis
+6. Chronic biliary tract infection, parasite infections
+7. lncreasing age
+8. Ileal disease, ileal resection or bypass
+25pf) hemolysis, cirrhosis, pernicious anemia, infection, ileal disease 언급
+black과 brown pigment stone의 원인이 각각 다르다는 것 다시 한번 언급하셨습니다.
+2) Hemobilia 23ま
+- traumatic or operative injury of liver, bile duct (m/c cause), iatrogenic
+NOAC이나 anti-platelet agent를 여러 개 먹고 있거나 암이 있는 환자에서도 잘 생김
+- abscess, tumor hemorrhage, mechanical complication
+- triad : melena, obstructive jaundice, biliary pain
+- 대부분 호전, bleeding이 심할 경우 angiography 시행해서 embolization
+- 호전 없는 경우 수술 (ligation of bleeding vessel)
+- AOV orifice에 피나는 모습 -bleeding
+1) 50세 여자가 melena를 주소로 내원하였다. 우상복부에 통증을 느끼고 있어 내시경을 찍은 결과 사진은 아래와 같다. 혈액 검사 결과는 다음과 같을 때 해당 질병의 명칭은?
+혈색소 11.6 백혈구 5300 혈소판 53000 총단백질/알부민 5.32/2 총빌리루빈 4
+혈액요소질소 크레아티닌 29/0.8 아스파르테이트아미노전달효소 175
+알라닌아미노전달효소 94 CA19-9 정상치보다 증가
+2) 74세 여자 흑색변으로 내원했다. 1주일전 우상복부 통증으로 피부경유 담낭배액술을 실시했다. 생체징후는 혈압 100/80mmHg, 호흡수 14회/분, 심박수 88회/분, 체온 섭씨 36.5이다. 혈액검사와 영상은 다음과 같다. 진단은?
+백혈구 4600 /mm3 혈색소 9.6 g/dL 혈소판 110,000 /mm3
+AST 14 IU/L ALT 24 IU/L 총빌리루빈 4.18 mg/dL
+ALP 331 U/L GGT 428 U/L 탄수화물항원 84.1 U/mL
+*수치가 달라서 둘 다 첨부합니다
+① 위장 출혈
+② 식도 정맥류
+③ 혈액 담즙증
+④ 소장 출혈
+⑤ 거짓 정맥류
+답:③
+134
+82세 여자 환자가 1일 전부터 발생한 우상복부 통증을 주소로 내원하였다. 혈압 120/80mmHg, 맥박 100회/분, 호흡 20회/분, 체온 39.9℃이다. 다음은 혈액검사와 내시경 역행성 담췌관 조영술 사진이다. 치료를 고르시오.(한가지)
+혈색소 14.2g/dL, 백혈구 21,200/mm3, 혈소판 88,000/mm3, 아스파르테이트아미노산전달효소 129IU/L, 알라닌아미노전달효소 131IU/L, 총빌리루빈 4.4mg/dL, 알칼리인산분해효소 213U/L, 감마글루타밀전달효소 427U/L
+① 담낭 절제술
+② 온쓸개관 절제술
+③ 부신 피질 호르몬
+④ 이자 샘창자 절제술
+⑤ 내시경적 경비적 담즙 절제술 배액술
+답: 2 ⑤
+담관에 결석이 보입니다. Choledocholithiasis는 발견되면 무조건 제거해야 하며,
+ERCP with sphincterotomy 시행하여 결석 제거합니다.
+참고로 체온이 상승하고 WBC 수치가 오른 것을 보면 stone으로 인한 cholangitis도 의심해볼 수 있습니다. ERCP with sphincterotomy와 함께 항생제 투여도 해볼 수 있습니다.
+학습부 앞에 서술된 질의응답 내용부분을 첨부합니다.
+26) 질의 응답
+예전에 CBD 돌을 수술(외과)로 많이 뺐는데, 요즘은 ERCP(내과)로 뺀다.
+CBD제거(절제)하는거 어렵다. 절제할 시 CBD제거 후 hepaticojejunostomy를 문합에 가장 많이 사용. 그러나 절제하더라도 바꿀 수 없는 원인(유전자, 비만 등)이 너무 많다. 결국 수술로 돌을 제거하더라도 원인이 해결 안돼서 또 돌이 생기고 다시 생길 경우는 해결이 더 어려워진다. 따라서 담관을 섣불리 제거하지 않는다.
+담낭은 아직 내시경으로 제거하기 어렵고 stone만 내시경으로 제거한다.
+EST는 절개술로 어떤 방식으로든 돌을 빼낸다. 잡아 당기거나 basket을 이용하거나.
+cystic duct는 꼬불꼬불해서 돌 잡아당기면 다 찢어져서 십이지장으로 보낸다.
+25-134번 문제처럼 결석이 많은 경우도 수술적 제거하지 않는다. 되도록 ERCP처럼 비수술 방식으로 제거한다.
+먼저 5번 선지는 ENBD, 내시경적 경비적 담즙배액술이 잘못 옮겨진걸로 추측되고
+수업에서 질의응답한 내용을 참고하면 2번 선지의 온쓸개관 절제술은 잘 하지 않는다고 했으므로 답으로 표기된 2번 선지는 답이 아니라고 생각합니다.
+ERCP의 grade에 따른 절차를 보면 grade3처럼 환자의 상태가 안 좋아(severe) 결석을 바로 제거하기 어려운 경우 긴급으로 담즙 배액을 한 후 상태가 호전되면 EST를 수행하므로
+drain방법 2가지인 ENBD와 ERBD 중 선지에 나와있는 ENBD로 drain을 먼저 한다가 답이 될 것 같습니다.
+(4) 내시경적 역행석 췌담관 조영술, ERCP 진단 목적이 아닌 치료 목적 23ま
+filling defect. stone
+- 장점
+∙ duct 구조물을 잘 볼 수 있음
+∙ 진단과 시술을 동시에 할 수 있음
+- 단점
+∙ gastroduodenal obstruction 있는 경우 제한됨
+∙ 임산부, 수술한 환자, 췌장염이 심한 경우에서 제한됨
+∙ 합병증이 많음
+∙ 내시경 제한되는 환자들에게 시행할 수 없음
+■ 정리
+- Choledocholithiasis는 발견시 무조건 제거 (일반적으로 치료하지 않는 GB stone과의 차이점) 25Pま
+↳ 주머니 안에 동전이 있으면 (GB stone) 문제 없지만, 수도관에 동전이 끼면(CBD stone) 즉시 제거해야한다고 생각하기!
+- ERCP with sphincterotomy 시행하여 결석 제거
+- GB stone 동반 시에는 Laparoscopic cholecystectomy 시행 (GB stone만 있으면 경과관찰)
+(ERCP후 무조건 cholecystectomy 시행하는 것 아님!)
+(5) 여러 사진들 23Pま 22Pま 사진에서 결석 찾을 줄 알아야 함
+Ampulla of Vater
+Pus
+stone
+- ERCP는 내시경으로 보는 화면과 조영제를 넣은 후 X-ray로 보는 화면이 있다.
+풍선
+∙ 첫 번째 사진 : endoscopic Sphincterotomy (빨간 원 : Sphincter 절개한 부분)
+∙ 두 번째 사진 : 구멍을 더 키우기 위해 Endoscopic Papillary Balloon Dilation(EPBD) 시행
+- EPBD : 풍선으로 AOV 입구를 좀 더 확장하는 방법
+∙ 세 번째 사진 : EPBD 시행하는 것을 X-ray로 본 사진
+풍선
+결석
+십이지장으로
+빠져나온 결석
+(cholesterol+ pigment혼합형)
+⑥ 내시경 조임근 절개술
+답:①,⑥
+23 기출
+01
+82세 여자 1일 전 우상복부 통증으로 내원하였다. 혈압 120/80, 맥박 100회/분,
+호흡수 20회/분, 체온 39.9(37.8)℃이다. 다음은 혈액검사와 ERCP 사진이다. 치료는?
+혈색소 14.2 백혈구 21200(20000) 혈소판 80000
+AST 129(126) ALT 131(130)
+빌리루빈 4.4(3)
+ALP 213(22) 감마글루타민전달효소 427(420)
+* 괄호 안의 숫자는 다르게 복원된 숫자 적었습니다.
+① 내시경 유두조임근 절개술
+② 내시경적 지혈술
+③ 원위 췌장 절제술
+④ 쓸개절제술
+⑤ 경과 관찰
+답: ①
+담관에 결석이 보입니다. Choledocholithiasis는 발견되면 무조건 제거해야 하며,
+ERCP with sphincterotomy 시행하여 결석 제거합니다.
+소화기학 07번 학습부
+(4) 내시경적 역행석 췌담관 조영술, ERCP
+filling defect. stone
+- 장점
+∙ duct 구조물을 잘 볼 수 있음
+∙ 진단과 시술을 동시에 할 수 있음
+- 단점
+∙ gastroduodenal obstruction 있는 경우 제한됨
+∙ 수술한 환자 제한됨
+∙ 합병증이 많음
+∙ 내시경 제한되는 환자들에게 시행할 수 없음
+■ 정리
+- Choledocholithiasis는 발견되면 무조건 제거해야한다!
+- ERCP with sphincterotomy 시행하여 결석 제거
+- GB stone 동반 시에는 Laparoscopic cholecystectomy 시행 (GB stone만 있으면 경과관찰)
+(ERCP후 무조건 cholecystectomy 시행하는 것 아님!)
+⑥ 내시경 조임근 절개술
+답:①,⑥
+02
+1) 50세 여자가 melena를 주소로 내원하였다. 우상복부에 통증을 느끼고 있어 내시경을 찍은 결과 사진은 아래와 같다. 혈액 검사 결과는 다음과 같을 때 해당 질병의 명칭은?
+혈색소 11.6 백혈구 5300 혈소판 53000 총단백질/알부민 5.32/2 총빌리루빈 4
+혈액요소질소 크레아티닌 29/0.8 아스파르테이트아미노전달효소 175
+알라닌아미노전달효소 94 CA19-9 정상치보다 증가
+2) 74세 여자 흑색변으로 내원했다. 1주일전 우상복부 통증으로 피부경유 담낭배액술을 실시했다. 생체징후는 혈압 100/80mmHg, 호흡수 14회/분, 심박수 88회/분, 체온 섭씨 36.5이다. 혈액검사와 영상은 다음과 같다. 진단은?
+백혈구 4600 /mm3 혈색소 9.6 g/dL 혈소판 110,000 /mm3
+AST 14 IU/L ALT 24 IU/L 총빌리루빈 4.18 mg/dL
+ALP 331 U/L GGT 428 U/L 탄수화물항원 84.1 U/mL
+*수치가 달라서 둘 다 첨부합니다
+① 위장 출혈
+② 식도 정맥류
+③ 혈액 담즙증
+④ 소장 출혈
+⑤ 거짓 정맥류
+답:③
+Pま에서 출제되었습니다.
+melena가 발생하였고, AOV orifice에서 피가 나는 모습을 볼 수 있습니다.
+소화기학 07번 학습부
+2) Hemobilia 23Pま 시험에 낼 수도 있다.
+- traumatic or operative injury of liver, bile duct (m/c cause), iatrogenic
+- abscess, tumor hemorrhage, mechanical complication
+- triad : melena, obstructive jaundice, biliary pain
+- 대부분 호전, bleeding이 심할 경우 angiography 시행해서 embolization
+- 호전 없는 경우 수술 (ligation of bleeding vessel)
+- AOV orifice에 피나는 모습 -bleeding
+없습니다.
+그림은 black pigment stone입니다. black pigment stone의 원인에는 용혈, 간경화 등이 있습니다. 관련 이론 참고해주세요.
+소화기학 07번 학습부
+① black pigment stone 21Pま
+- 모양
+- 특징 : 까맣고 뭉쳐져 결정 형성한 딱딱한 stone(짱돌, 조약돌 같음).
+- 원인 21ま: hemolysis(hemolytic anemia, pernicious anemia), liver cirrhosis, Gilbert’s syndrome, cystic fibrosis, ileal disease, ileal resection/bypass
+자기공명 담도췌관 조영술 사진에서 담도가 확장되어 있는 모습이 관찰됩니다.
+Type I Choledochal cyst이며 암이 잘 생기므로 수술적 절제가 필요합니다. 수술 방법으로는 낭절제술 및 hepaticojejunostomy을 시행합니다.
+소화기학 07번 학습부
+(1) Todani classification 다 외울 필요는 없고 치료가 필수라는 것 기억하기!
+① Type 1 cyst 22ま 21ま 23Pま 22Pま 21Pま
+[
+그림 #58]
+: m/c, extra만 침범
+- 암이 잘 생기기 때문에 수술적 절제 (낭종 절제) 가 필요
+- 치료: complete surgical excision, cholecystectomy,
+Roux-en-Y hepaticojejunostomy
+⑥ 내시경 조임근 절개술
+답:①,⑥
+고령이고 두 번째 사진에서 담관에 결석이 보이므로 CBD stone 환자입니다.
+CBD stone 환자는 합병증으로 cholangitis 가 잘 생기는데
+-acute (1일 전 내원)
+-Charcot‘s triad (혈액검사 상 infection marker 상승, bilirubin 상승)
+-첫 번째 사진에서 pus가 흘러내림
+⇒ suppurative acute cholangitis가 합병증으로 생긴 것을 알 수 있습니다.
+cholangitis의 치료는 항생제+원인문제 해결입니다.
+suppurative acute cholangitis는 ERCP with endoscopic sphincterotomy를 합니다.
+3. Choledocholithiasis
+- Choledocho- : 담관(CBD)
+- Lithiasis : 결석
+1) Pathophysiology and Clinical manifestation
+- Gallstone 환자 중 10~15%의 경우에서 CBD 통과함
+- 나이가 증가함에 따라 발생률 증가
+- 고령의 환자에서 Cholecystectomy 시행했을 때 25%까지 choledocholithiasis 발생
+- 대부분 Cholesterol stone
+* GB stone과 CBD stone은 다르다!
+“여기서부터 헷갈리면 완전 뒤죽박죽 되는거에요.”
+”담관결석은 모든 환자가 다 치료해야 한다.”
+2) Complication
+(1) Cholangitis(담관염) – m/c 검)얇아서 빨리 치료해야 함 21Pま
+- acute, chronic 하게 나타남
+- Charcot’s triad 22,21Pま - Cholangitis 진단에 매우 specific!
+∙ jaundice (황달)
+∙ biliary pain (산통)
+∙ fever with chills (발열)
+⇒ 혈액검사 하면 infection marker, bilirubin이 상승한 것을 볼 수 있다.
+- 특징
+∙ 일반적으로 bile juice는 sterile(무균상태)하지만 cholangitis 환자 중 75%는 bile에 균이 검출됨
+∙ blood culture에서 균이 배양되며, leukocytosis도 동반됨
+- 종류
+∙ Nonsuppurative acute cholangitis
+Ampulla of Vater(AOV)
+① m/c
+② 항생제 반응성이 훨씬 좋음. 상대적으로 경한 cholangitis
+∙ Suppurative acute cholangitis
+흘러내리는 pus
+① 상대적으로 항생제 반응성 떨어지고, 제때 치료받지 못하면 100% 사망
+② Raynold’s pentad 22,21Pま
+: Charcot’s triad + mental confusion, septic shock(혈압 강하)
+③ treatment
+: ERCP with endoscopic sphincterotomy 22Pま
+- Cholangitis는 grade를 나눌 수 있음 “이런게 있다 정도만 알기. 외울 필요 없음.”
+- Treatment (항생제와 원인 문제 해결을 동시에 같이 시행한다.) 21ま
+∙ 항생제
+① 광범위 항생제보다 narrow spectrum 항생제가 더 좋음 ⇒ m/c 균에 맞춤형 약제 사용
+② 가장 흔한 3가지 균 22Pま : E. coli, Klebsiella spp., Pseudomonas spp.
+E. coli와 Klebsiella spp.가 비슷하게 많고 pseudomonas spp.는 최근에 많이 증가함
+⇒ 3세대 cephalosporin 또는 quinolone 약제 사용 22,21Pま
+➂ 최근 내성 관련, 특히 ESBL(+)인 경우 carbapenem을 사용함
+“강의용이니 외울 필요 없다.”
+∙ 원인 문제 해결
+① Endoscopic Retrogradee Cholangio-Pancreatography 22,21Pま
+(ERCP, 내시경적 역행성 췌담관 조영술)
+Endoscope
+간/담낭 → bile duct → Ampulla of Vater(AOV) 가 순방향
+* ERCP : 식도 통해 endoscope 넣고 AOV로 들어감
+⇒ ERCP는 역방향(retrograde)
+: 담도 폐쇄를 해결하고 환자에게 가장 안전하고 좋은 방법이다.
+“grade에 따라서 시행한다고 까지만 알고 있으면 됨.”
+② Percutaneous Transhepatic Bile Drainage
+(PTBD, 피부간경유 쓸개관 배액술, 경피경간 담도배액술)
+간/담낭 → bile duct → Ampulla of Vater(AOV) 가 순방향
+* PTBD : 피부 통해 catheter 넣고 간 통해 bile duct로 들어감
+⇒ PTBD는 순방향
+결석에 의한 obstruction
+: ERCP 안되는 경우 시행 (내시경이 안되기 때문)
+ex) 수술로 인해 구조가 바뀐 경우, 산소마스크 씌우지 못하는 경우
+③ Endoscopic NasoBiliary Drainage (ENBD, 내시경적 경비적 담즙배액술) 21ま
+: 코를 통해 쌓인 bile을 빼낸다. 환자가 불편감을 느낀다.
+다시 조영제를 써서 잔여 결석을 확인할 수 있고 bile을 얻을 수 있는 장점이 있다.
+④ Endoscopic Retrograde Biliary Drainage (ERBD, 내시경적 역행성 담즙배액술)
+: 환자는 불편감을 못 느낀다.
+⑤ Endoscopic Sphincterotomy (EST, 내시경적 유두괄약근 절개술) 21ま
+bile 배출을 위해 Sphincter of Oddi(SOD)를 일부 자름
+: 결석 빼는데 용이하지만 합병증(특히 천공)이 많이 생긴다.
+21년 기출과 똑같습니다.
+④ Endoscopic Retrograde Biliary Drainage (ERBD, 내시경적 역행성 담즙배액술)
+: 환자는 불편감을 못 느낀다.
+(1) Cholesterol stones and biliary sludge 22,21Pま
+- 구성 성분 : (Cholesterol monohydrate + calcium salts)가 50%, bile pigments, proteins, fatty acids
+- 모양 : 밝은 색의 모래, 진흙같이 생김 ⇒ biliary sludge
+- 원인 21ま : cholesterol이 증가 or bile acid가 감소 or lecithin이 감소
+⇒ supersaturation이 일어남 → nucleation이 일어남 → 뭉치고 뭉쳐서 gall stone 형성
+∙ Cholesterol supersaturation
+① Increased biliary secretion of cholesterol
+: Obesity, increased activity of HMG-CoA reductase, high-caloric and cholesterol-rich diets, drugs “중요한건 친절하게 진한 글씨로 해놨다!”
+② Hyposecretion of bile acids and phospholipids
+∙ Nucleation
+∙ GB Hypomotility
+: fasting, parenteral nutrition, pregnancy or drugs that inhibit GB motility
+“국시에 원인을 간혹 물어보므로 알아두기.”
+⇒ 정리 21ま : Demographic/genetic factors
+Obesity, Metabolic syndrome
+Weight loss
+Female sex hormones
+increasing age
+Gallbladder hypomotility leading to stasis and formation of sludge
+- Prolonged parenteral nutrition
+- Pregnancy
+- Fasting
+- Drugs such as octreotide
+이준형 교수님 - Type I choledochal cyst (담도의 양성질환)
+자기공명 담도췌관 조영술 사진에서 담도가 확장되어 있는모습이 관찰됩니다.
+Type I Choledochal cyst이며 암이 잘 생기므로 수술적 절제가 필요합니다. 수술 방법으로는 낭절제술 및 hepaticojejunostomy을 시행합니다. ④ 낭종 절제술과 간공장문합술을 골라주시면 되겠습니다.
+(1) Todani classification
+- Type 1~5
+∙ Type 1 cyst (m/c) 21ま
+: 암이 잘 생기기 때문에 수술적 절제가 필요 22,21Pま, 우리나라에서 가장 많은 case
+치료-complete surgical excision, cholecytectomy, Roux-en-Y hepaticojejunostomy
+Pま에서 출제하셨습니다.
+Cholesterol stones
+and biliary sludge
+Pigment stones
+black pigment stone
+brown pigment stone
+체중, 여성, 호르몬 관련
+hemolysis
+liver cirrhosis
+Gilbert’s syndrome
+cystic fibrosis
+ileal disease
+ileal resection/bypass
+bacteria infection
+사진을 보고 Cholesterol stone / Black pigment stone / Brown pigment stone 구별할 수 있어야하고 각 특징들을 알아두라고 하셨습니다.
+흑옥색의 stone이 관찰되므로 black pigment stone이며 만성 용혈, 간경화 등과 관련이 있습니다.
+. Gallstones
+1) Epidemiology and pathogenesis
+- 생각보다 흔한 질환이나, 우리나라는 좀 적은 편이다. 하지만 꾸준히 증가하는 추세이다.
+- 50세 이상의 환자에서 더 흔하다.
+- 생성 이유 : 비정상적인 bile acid composition
+- 종류 : Cholesterol stone(90%), Pigment stone “둘을 비교하는 것 단골 메뉴!” 21Pま
+(1) Cholesterol stones and biliary sludge 21Pま
+- 구성 성분 : (Cholesterol monohydrate + calcium salts)가 50%, bile pigments, proteins, fatty acids
+- 모양 : 모래, 진흙같이 생김 ⇒ biliary sludge
+- 원인 : cholesterol이 증가 or bile acid가 감소 or lecithin이 감소
+⇒ supersaturation이 일어남 → nucleation이 일어남 → 뭉치고 뭉쳐서 gall stone 형성
+∙ Cholesterol supersaturation
+① Increased biliary secretion of cholesterol
+: Obesity, increased activity of HMG-CoA reductase, high-caloric and cholesterol-rich diets, drugs “중요한건 친절하게 진한 글씨로 해놨다!”
+② Hyposecretion of bile acids and phospholipids
+: 대부분 유전자에 문제가 있는 경우에 발생 이렇게 간단하게만 말하고 넘어가셨습니다.
+∙ Nucleation 두 종류가 있다고만 말씀하시고 그 내용은 언급 안하셨습니다.
+① nucleation 생성 촉진인자
+② nucleation 생성 억제 감소인자
+∙ GB Hypomotility
+⇒ 정리 : Obesity, Metabolic syndrome
+Weight loss
+Female sex hormones
+Gallbladder hypomotility leading to stasis and formation of sludge
+- Prolonged parenteral nutrition
+- Pregnancy
+- Fasting
+- Drugs such as octreotide
+“대부분 체중, 여자, 호르몬과 관련되어있어요.”
+강의안에서 진하게 표시된 부분만 적었습니다. 더 궁금하신 분은 강의안 p.15 참고해주세요.
+(1) Pigment stones 21Pま
+- 구성 성분 : Calcium bilirubinate가 많고, 20% 미만의 Cholesterol
+- 원인 : Chronic hemolysis
+Alcoholic cirrhosis
+Chronic biliary tract infection, parasite infections
+Ileal disease, Ileal resection/bypass
+“엄청 중요한건 아니지만 공부하는 사람 입장에서 진하게 해놓은 것들은 잘 알아야겠죠?”
+강의안에서 진하게 표시된 부분만 적었습니다. 더 궁금하신 분은 강의안 p.18 참고해주세요.
+- 종류 : black pigment stone, brown pigment stone
+∙ black pigment stone 21Pま
+① 모양
+② 특징 : 흑옥색의 딱딱한 stone
+③ 원인 : hemolysis(hemolytic anemia, pernicious anemia), liver cirrhosis, Gilbert’s syndrome, cystic fibrosis, ileal disease, ileal resection/bypass
+∙ brown pigment stone 21Pま
+① 모양
+② 특징 : black pigment stone보다는 약하지만 cholesterol stone보다는 단단함
+③ 원인 : bacteria infection 21Pま
+“사진을 보고 Cholesterol stone / Black pigment stone / Brown pigment stone 구별할 수 있어야합니다.”
+각 stone의 특징을 구분해서 알아야합니다.
+⑥ 내시경 조임근 절개술
+답 : 1, 6
+이준형 교수님 – cholangitis (담도의 양성질환)
+① 총빌리루빈 4.4 mg/dL(0.1~1.2)수치 상승 ② 체온 39.9℃, 발열 ③ 우상복부 통증
+→ 전형적인 cholangitis 증상을 나타내고 있습니다.
+ERCP의 내시경 사진
+ERCP 조영술 사진
+흘러내리는 pus가 보임
+→ Suppurative acute cholangitis
+CBD stone이 확인됨
+치료는
+1. 항생제 사용(3세대 cephalosporin또는 quinolone 약제 사용)
+2. 원인 문제 해결
+① ERCP 내시경 역행 쓸개이자 조영술
+② PTBD(ERCP가 안되는 경우) 피부간경유 쓸개관 배액술
+③ ENBD 내시경코경유 쓸개관 배액술
+④ ERBD
+⑤ Endoscopic Sphincterotomy (EST) 내시경 조임근 절개술
+: bile 배출을 위해 Sphincter of Oddi를 절개
+3. Choledocholithiasis
+- Choledocho- : 담관(CBD)
+- Lithiasis : 결석
+1) Pathophysiology and Clinical manifestation
+- Gallstone 환자 중 10~15%의 경우에서 CBD 통과함
+- 나이가 증가함에 따라 발생률 증가
+- 고령의 환자에서 Cholecystectomy 시행했을 때 25%까지 choledocholithiasis 발생
+- 대부분 Cholesterol stone
+* GB stone과 CBD stone은 다르다! “여기서부터 헷갈리면 완전 뒤죽박죽 되는거에요”
+2) Complication
+(1) Cholangitis(담관염) – m/c 21Pま
+- acute, chronic 하게 나타남
+- Charcot’s triad 21Pま - Cholangitis 진단에 매우 specific!
+∙ jaundice (황달)
+∙ biliary pain (산통)
+∙ fever (발열)
+⇒ 혈액검사 하면 infection marker, bilirubin이 상승한 것을 볼 수 있다.
+“여러분들 시험에선 이 세 증상 모두 줄 거예요. 꼬아서 내진 않을 거예요”
+- 특징
+∙ 일반적으로 bile juice는 sterile(무균상태)하지만 cholangitis 환자 중 75%는 bile에 균이 검출됨
+∙ blood culture에서 균이 배양되며, leukocytosis도 동반됨
+- 종류
+∙ Nonsuppurative acute cholangitis
+Ampulla of Vater(AOV)
+① m/c
+② 항생제 반응성이 훨씬 좋음. 상대적으로 경한 cholangitis
+∙ Suppurative acute cholangitis
+흘러내리는 pus
+① 상대적으로 항생제 반응성 떨어지고, 제 때 치료받지 못하면 100% 사망
+② Raynold’s pentad 21Pま
+: Charcot’s triad + mental confusion, septic shock(혈압 강하)
+③ treatment
+: ERCP with endoscopic sphincterotomy
+- Cholangitis는 grade를 나눌 수 있음
+“grade 나누는 기준은 알면 좋긴 하지만 너무 어려우니 어렵다 싶으면 그냥 X표 치세요.”
+교수님께서 지금은 몰라도 된다고 하셔서 학습부에 싣지 않았습니다. 궁금하신 분은 강의안 p.32~34 참고해주세요.
+- Treatment
+∙ 항생제
+① 광범위 항생제보다 narrow spectrum 항생제가 더 좋음 ⇒ m/c 균에 맞춤형 약제 사용
+② 가장 흔한 균 : E. coli와 Klebsiella spp.가 비슷하게 많음
+(굳이 따지자면 E. coli가 더 많다.)
+⇒ 3세대 cephalosporin 또는 quinolone 약제 사용 21Pま
+“나중에 임상실습 나갔을 때 필요할테니 보여주는 거니까 지금 외울 필요는 없어요.”
+∙ 원인 문제 해결
+① Endoscopic Retrogradee Cholangio-Pancreatography (ERCP) 21Pま
+Endoscope
+간/담낭 → bile duct → Ampulla of Vater(AOV) 가 순방향
+* ERCP : 식도 통해 endoscope 넣고 AOV로 들어감
+⇒ ERCP는 역방향(retrograde)
+: grade에 따라 담도 폐쇄를 해결하는 방법이 다르다. moderate 이상인 경우 stone 제거 전에 bile drainage가 선행되어야 함.
+“지금 당장은 필요 없고 나중에 훌륭한 사람 되라고~”
+② Percutaneous Transhepatic Bile Drainage (PTBD)
+간/담낭 → bile duct → Ampulla of Vater(AOV) 가 순방향
+* PTBD : 피부 통해 catheter 넣고 간 통해 bile duct로 들어감
+⇒ PTBD는 순방향
+결석에 의한 obstruction
+: ERCP 안되는 경우 시행 (내시경이 안되기 때문)
+ex) 수술로 인해 구조가 바뀐 경우, 산소마스크 씌우지 못하는 경우
+③ Endoscopic NasoBiliary Drainage (ENBD)
+: 코를 통해 쌓인 bile을 빼낸다.
+④ Endoscopic Retrograde Biliary Drainage (ERBD)
+⑤ Endoscopic Sphincterotomy (EST)
+이준형 교수님께서는 올해 첫 출제를 하셨습니다.
+출제하실 부분을 명확히 강조하셨기 때문에 Pま위주로 공부하시면 될 것 같습니다.
+bile 배출을 위해 Sphincter of Oddi(SOD)를 일부 자름
+자기공명 담도췌관 조영술 사진에서 담도가 확장되어 있는모습이 관찰됩니다.
+Type I Choledochal cyst이며 암이 잘 생기므로 수술적 절제가 필요합니다. 수술 방법으로는 낭절제술 및 hepaticojejunostomy을 시행합니다. ④ 낭종 절제술과 간공장문합술을 골라주시면 되겠습니다.
+4. Congenital abnormality
+1) Choledochal cyst(= Biliary cyst, 총담관낭)
+- Cyst가 악성종양을 초래하는 특이한 case (premalignant condition) ⇒ 수술적 치료 진행
+(일반적으로 Cyst가 악성으로 가는 경우는 매우 드물다.)
+- Cyst 형성 → Inflammation
+→ 결석
+→ Cancer
+green : CBD / yellow : pancreatic duct
+* CBD와 pancreatic duct의 junction엔 여러 가지 anomaly가 있다.
+* CBD와 pancreatic duct의 junction이 AOV와 1.5cm 이상 떨어져있으면 pancreatic juice가 CBD로 역류할 수 있다.
+(1) Todani classification
+- Type 1~5
+∙ Type 1 cyst (m/c)
+: 암이 잘 생기기 때문에 수술적 절제가 필요 21Pま
+통통해진 CBD
+(2) 수술적 제거
+- hepatico-jejunostomy
+2) Congenital biliary ectasia
+- 흔하지 않음
+- Caroli’s disease (=Type V Choledochal cyst)
+∙ Intrahepatic duct를 침범
+⇒ Cancer risk가 높다. “이 정도 까지만 아셔도 돼요”
+3) anomalous pancreaticobiliary ductal unions (APBDU)
+- Choledochal cyst와 관련
+* pancratic duct에서 bile duct로 reflux ⇒ Choledochal cyst ⇒ Cholangiocarcinoma
+* bile duct에서 pancreatic duct로 reflux ⇒ Pancreatitis ⇒ Pancreatic cancer
+- Cancer를 유발하기 때문에 치료가 필요하나, 초기에 발견되는 경우는 매우 드묾
+이준형 교수님께서는 올해 첫 출제를 하셨습니다.
+출제하실 부분을 명확히 강조하셨기 때문에 Pま위주로 공부하시면 될 것 같습니다.
+왼쪽 사진처럼 피부를 뚫고 관을 넣어서 배액하는 방법입니다.
+PTGBD는 쓸개(GB), PTBD는 담도(biliary) 배액
+#ERBD, ERPD
+일반적인 내시경을 꼽아서 duodenum 2nd 까지 삽입 후, AOV를 통해 담체관으로 접근하는 방식입니다.
+이 방법이 역행성 배액법인 이유는 담즙, 췌장액의 생리학적 분비 방향과 반대이기 때문입니다. 정상 췌담관액은 pancreatic duct & common bile duct -> AOV -> duodenum 순서로 이동하지만, 이 방법에서 내시경은 duodenum -> AOV -> duct 순서로 이동합니다. anterograde/retrograde 여부는 정상 신체의 생리학적 분비 방향이 기준입니다.
+위의 ERBD, ERPD와 같은 방식입니다. 차이점은 위의 방식에선 입으로 삽입하는 일반적인 내시경이었으나, 여기선 코로 삽입하는 비위관을 사용합니다. 이것도 똑같이 retrograde입니다.
+없음

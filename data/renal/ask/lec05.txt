@@ -1,0 +1,2464 @@
+Acute Renal Injury (2026/07/29)
+<주요 검안사항>
+<기타 자잘한 검안사항(검안본 기준이며 윈도우 한글이면 변경 내용 추적으로 확인도 가능합니다)>
+내용 추가 p.: 6,7,8,12,13,14,15,16,17,18,22,24,25,27,30,33,37,39,40,42,43,47,48,50,51,52,5317,
+오류 및 오탈자 수정 p.: 7,8,9,10,23,24,26,28,29,30,31,32,37,39,44,46,48,51,53,55,61
+기출문제 점검:
+피마/야마 표시 점검 p.: 12(야마추가), 15(피마추가), 21(피마추가)
+글씨색 변경표 및 목차 수정 p.: 1,2,3,4,5,6,9,10,13,14,18,21,28,29,30,37
+기출파트 여백 조정 – 빨리보기: 2025년(p.54), 2023년(p.67), 2022년(p.78), 2021년(p.83), 2020년(p.87), 2019년(p.93), 2018년(p.100), 2017년(p.106) 2016년(p.108), 2015년(p.110), 2014년(p.112), 2013년(p.114), 2011년(p.115), 그 외기출(p.116), 서남대기출(p.117)
+25년 기출문제 점검: 86번, 87번, 88번, 89번, 90번 (91번은 이후 학습부와 중복을 피하기 위해 수록하지 않았습니다)
+글자색 변경: 여러 곳이라 따로 세진 않았습니다
+< [CONTENT] >
+서론
+1) 신장내과 강의
+2) ACUTE KIDNEY INJURY (AKI, 급성신손상)
+3) 임상표현별 최종학습 성과
+4) 실행학습목표
+5) 무뇨증/핍뇨증 (anuria/oliguria)
+<Case 1>
+A. AKI definition
+(1) 정의
+(2) AKI staging( K/DIGO GUIDELINE, 2012)
+(3) AKI definition
+B. AKI pathophysiology
+(1) The main causes of acute kidney injury(AKI)
+(2) Degree of cell injury and dysfunction is heterogeneous in the kidney
+(3) Phases of AKI pathophysiology
+(4) Early biomarkers of AKI
+C. AKI – lab tests
+(1) Serum Creatinine (sCr)
+(2) Serum Blood Urea Nitrogen (BUN)
+(3) Cystatin C (CysC)
+(4) Urine Flow: Oliguria
+(5) Urine Microscopy
+(6) Urinary Chemical Indices
+D. AKI-Imaging and Biopsy
+(1) uUltrasound
+(2) kKidney biopsy
+(3) Biopsy의 금기
+(3) maintenance phase
+(4) recovery phase
+(5) Mechanisms of prerenal and intrinsic AKI
+(6) Phases of acute kidney injury
+(7) Four phases of acute tubular necrosis
+E. Etiology and Pathophysiology of AKI
+(1) Prerenal AKI
+(2) Intrarenal AKI
+(3) Postrenal AKI
+(4) Main categories of aAcute Kidney iInjury
+<Case 1>
+<Case 2>
+(5) Important Indices
+(6) Renal Failure index
+(7) Intrinsic AKI
+(8) pPathophysiology of Ischemic Acute Renal Failure
+(9) Nephrotoxic AKI
+(10) Postrenal AKI
+F. Clinical manifestation
+G. Evaluation and Management of AKI
+(1) Diagnosis of AKI
+(2) Laboratory findings of AKI
+(3) Complication of AKI
+(4) Treatment of AKI
+<Case 5>
+H. Contrast induced AKI
+(1) Contrast induced acute kidney injury (CI-AKI)
+(2) Risk factors
+(3) CI-AKI의 기전 및 Treatment
+I. Rhabdomyolysis (=횡문근융해증)
+<Case 6>
+(1) 기전
+(2) 원인
+(3) AKI 유발 기전
+(4) 임상 증상
+(5) 종류
+(6) 진단
+(7) 치료
+(8) 치료 및 예방
+J. Acute uric acid nephropathy
+서론
+1) 신장내과 강의
+1. 임상적 접근 : hematuria, proteinuria, oliguria...
+2. 수분 : Hypovolemia(dehydration), volume overload(edema)
+3. 전해질-Na : hypo- or hypernatremia
+4. 전해질-K : hypo- or hyperkalemia
+5. 산과 염기 : Metabolic acidosis/alkalosis
+6. AKI(ARF) 26) ARF,CRF는 AKI의 옛날 명칭입니다.
+7. CKD(CRF) and RRT – HD, PD, KT
+8. GN – primary and secondary
+9. TIN(tubulointerstitial nephritis) - acute or chronic
+10. 기타 – renal vascular d’s, ADPKD, pregnancy and kidney
+신장내과 전체 강의 목차입니다. 이번 학습부는 AKI를 다루는 강의입니다.
+2) ACUTE KIDNEY INJURY (AKI, 급성신손상)
+- 양쪽 콩팥 안에는 nephron이라는 신 단위가 100만개씩 존재
+- Nephron은 Glomerulus(사구체)와 Tubule(세뇨관)으로 구성되어 있으며 병변이 둘 중 어디에 생긴 것인지 감별해야 됨
+- 급성신손상: 정상이었던 콩팥 기능이 갑자기 안 좋아지는 상태
+학습목표
+1. 무뇨와 핍뇨를 정의한다. : 무뇨는 소변아예 X 핍뇨는 하루에 300 이하
+2. 급성 신부전을 정의하고 분류한다.
+3. 급성 신부전증의 병인 및 병태 생리를 기술한다.
+4. 급성 신부전증의 경과에 따른 증상과 생화학적 소견을 기술한다.
+5. 신성(renal)과 신전성(prerenal) 급성 신부전을 구분한다. : intrinsic과 postrenal은 구분 어려움 (같이 합병 많이 됨)
+6. 고식적 치료와 투석 치료의 적응증을 기술한다.
+7. 비핍뇨성 신부전을 기술한다.
+8. 전신성 핍뇨와 콩팥세관 괴사에 의한 핍뇨를 구별한다.
+9. 급성 신부전의 치료 원칙을 기술한다.
+10. 급성 신부전의 치료에서 수분 제한의 원칙을 기술한다.
+11. 급성 신부전에서 이뇨를 유도하기 위한 단계적 처치 방법을 기술한다.
+12. 급성 신부전에서 고혈압과 경련이 생기는 발병기전을 기술한다.
+26초) 하나씩 읽어주셨고 그렇게 중요해보이진 않아 문제로 낼 것은 아니지만 한 번 읽어보라고 하셨습니다.
+3) <임상표현별 최종학습 성과>
+14. 다뇨증(polyuria)
+하루에 소변이 3000ml 이상 나오는 것
+23. 무뇨증/핍뇨증(anuria/oliguria)
+anuria는 소변이 나오지 않는 것, oliguria는 400ml 미만으로 나오는 것
+- polyuria는 AKI 회복기에 GFR은 돌아오지만 세뇨관 재흡수 기능이 덜 회복돼서 생기기 때문에 소변량에 맞춰수액 보충이 필요하다. 보충을 제대로 하지 않으면 prerenal AKI로 진행된다.
+필요성
+- 무뇨증/핍뇨증이 있는 경우 콩팥기능상실과 요로폐쇄를 감별하고 콩팥손상을 예방하기 위한 신속한 치료가 필요하다.
+최종학습성과
+1. 무뇨증/핍뇨증의 원인을 감별할 수 있다. 25Pま : 콩팥기능상실(90%, 신장내과), 요로폐쇄(10%, 비뇨기과)
+- 감별을 위한 검사 : 혈청 혈액요소질소, 크레아티닌비, 소변지표검사, 콩팥초음파검사
+- 본2 수준에서는 콩팥전/콩팥내/콩팥후로 나누어 알자!
+2. 무뇨증/핍뇨증이 있는 사람에게서 원인에 따른 적합한 치료계획을 세울 수 있다.
+신병철 교수님께서 만든 부분을 가지고 오신거라고 합니다
+4) 실행학습목표
+1. 무뇨증/핍뇨증이 있는 사람에게서 콩팥 전과 콩팥 내 그리고 콩팥 후 콩팥기능상실의 발병기전을 설명할 수 있다. (콩팥 전&내⇒신장내과 콩팥 후⇒비뇨기과)
+2. 무뇨증/핍뇨증이 있는 사람에게서 병력청취와 신체진찰을 통해 원인을 감별할 수 있다.
+(ex. 환자가 한약을 먹거나, 일주일 전부터 소변이 안나오면 postrenal AKI 가능성↑)
+3. 무뇨증/핍뇨증이 있는 사람에게서 유효순환용적 상태를 평가할 수 있다.
+4. 무뇨증/핍뇨증이 있는 사람에게서 원인 감별을 위한 검사를 시행하고 결과를 해석할 수 있다.
+(혈청 혈액요소질소/크레아티닌 비, 소변지표검사, 콩팥초음파검사)
+신장 평가에서 vit. D, EPO 수치... 이런거 다 평가하기는 힘들다. 노폐물을 잘 걸러내는가로 평가함
+5. 무뇨증/핍뇨증이 있는 사람에게서 특수검사가 필요한 경우를 가려낼 수 있다(콩팥생검)
+6. 무뇨증/핍뇨증이 있는 사람에게서 급성콩팥기능상실과 만성콩팥기능상실을 감별할 수 있다.
+AKI AKD CKD 감별해야 함
+7. 무뇨증/핍뇨증이 있는 사람에게서 식사요법을 교육할 수 있다.
+특히 우리나라는 식사로 해결하려고 함
+8. 무뇨증/핍뇨증이 있는 사람에게서 원인질환과 합병증에 따른 치료계획을 세울 수 있다.
+9. 무뇨증/핍뇨증이 있는 사람에게서 도뇨가 필요한 경우를 판단할 수 있다.
+10. 무뇨증/핍뇨증이 있는 사람에게서 투석 치료가 필요한 경우를 판단할 수 있다.
+5) 무뇨증/핍뇨증 (anuria/oliguria)
+과학적 개념과 원리
+1. 배뇨와 관련된 방광과 요도의 조절기전을 설명할 수 있다.
+2. 사구체질환과 요세관사이질 질환의 병태생리를 설명할 수 있다.
+필수 임상술기 및 진료수행
+1. 배 진찰 / 2. 남성도뇨관 삽입(OSCE) / 3. 여성도뇨관 삽입 / 4. 소변량이 줄었어요(CPX) / 5. 몸이 부어요
+보통 혈뇨 or 핍뇨로 내원한다고 합니다
+맥락 23Pま 26) 약제들에 따른 원인을 보고 결정해야 된다하시고 넘어가셨습니다.
+1. 콩팥 전 (m/c) 혈액량이 부족해 쇼크 등으로 콩팥 전에서 문제가 있는 경우가 가장 많음
+1) 콩팥 관류 저하 [약물(비스테로이드소염제 등), 양쪽 콩팥동맥 폐쇄]
+-> NSAID: prostaglandin 억제 -> afferent artery vasoconstriction 23Pま
+-> 당뇨병성 신병증 (hyperfilteration) : hyperfiltration -> angiotensin 2 Rc/ ACEi 사용해 efferent 동맥을 열어주고 afferent 동맥을 줄여줘서어 hyperfilteration 억제 : CKD 환자에게도 사용 23Pま
+2) 전신 관류 저하(혈량저하)
+2. 콩팥 내 1) 요세관사이질 질환(급성 요세관 괴사, 사이질 콩팥염)
+2) 사구체질환(토리콩팥염) GN
+3) 콩팥혈관병변(혈관염) 혈뇨 있으면 신장내과로!!
+CRP 높고 발열 시 의심. 치료를 빨리하는게 예후에 중요함.
+3. 콩팥 후 1) 요로 폐쇄(전립샘비대증, 요로결석) ⇒ 비뇨기과로 보내기
+<Case 1>
+- - 64세 M /
+- cough, weakness, nausea, anorexia(전형적인 요독 증상), 목마름으로 내원 /
+- 2주 전 URI 검사 /
+- 혈압약으로 thiazide diuretics(이뇨제, 다이클로짇) 복용 중 /
+26검) 최초의 혈압약인 이뇨제로, distal tubule에서 나트륨을 뺀다. 요즘은 thiazide 안 쓴다.
+- 1년 전 sCr 0.7(이땐 정상 수치) /
+- 혈압 110/60
+- 검사 결과 BUN 54, Cr 2.8 (azotemia) / 소변 내 glucose, protein, blood (-)
+- 진단명은? → AKI.
+26pf) 밤에 소변을 많이 보는 증상이 있으면 CKD(Chronic renal disease)있을 확률↑
+26검) CKD가 진행되면 요농축능이 떨어지고 이게 밤에 심해져서 밤에 소변을 많이 보게 되기 때문
+AKI는 이러한 증상을 느끼지 못함. 만약 이 환자도 증상이 없었다면 CKD와 감별해야 함
+25p) AKI죠. 원인은 이제 찾아봐야겠죠? 같이 수업을 하면서 조직검사를 할지 그런 걸... 이런 경우에는 조직 검사를 하지 않고 sCr이 0.7이기 때문에 AKI... 그러나 1년 전이라 또 애매하네요. 신기능 감소겠죠? EGFR 감소로 보는 것이 맞습니다.
+eGFR 감소로 신기능 저하로 진단. eGFR 계산 공식은 요즘에는 CKED-EPI를 가장 많이 씁니다.
+cystatin C : 모두 nuclear cell에서 나옴
+creatine : skeletal muscle에서 나옴 : 너무 마른 할머니에서 BUN이 올랐다 -> cystatin C 체크
+A. AKI definition
+(1) 정의
+- 급성콩팥손상 (acute kidney injury, AKI)은 신장의 구조변화와 급격한 사구체여과 (glomerular filtration) 의 감소에 의한 신장 기능장애를 포괄하는 다양한 질병 상태의 임상 증후군임
+- 임상적으로 수시간 내지 수주에 걸쳐 단기간에 사구체여과율(glomerular filatration rate, GFR) 의 감소로 인해 신장에서 정상적으로 배설되어야하는 질소대사물(nigtrogenous waste products)을 포함한 다양한 요독 물질의 저류와 수분과 전해질의 균형을 유지하는 기능 저하로 세포 외 용적의 증가, 전해질 및 산-염기 평형의 장애를 초래하는 상태를 지칭함 (항상성에 문제)
+26pf) 중요한 건 AKI는 GFR이 단기간에 갑자기 떨어지는 상태.
+- GFR : Inulin clearance나 DTPA scan같은 핵의학 검사로 직접 측정한 사구체 여과율
+- 우리는 실제 GFR을 직접 재는 것이 아니라 creatinine이나 cystatin C를 이용해 계산한 eGFR을 통해 그 변화를 간접적으로 판단한다.(eGFR = estimated glomerular filtration rate)
+(2) AKI staging (K/DIGO GUIDELINE, 2012) 王ま주ま19ま
+sCr/GFR
+Urine output
+Risk
+Cr 1.5배 증가 or GFR>25% 감소
+6시간동안 0.5 ml/kg/h 미만
+Injury
+Cr 2배 증가 or GFR>50% 감소
+12시간동안 0.5 ml/kg/h 미만
+Failure
+Cr 3배 증가 or GFR>75% 감소
+24시간동안 0.3ml/kg/h 미만
+or 12시간동안 무뇨
+Loss
+persistent AKI
+ESKD
+end-stage kidney disease
+sCr/GFR Urine output
+Risk - Cr 1.5배 증가 or GFR>25% 감소 6시간동안 0.5 ml/kg/h 미만
+Injury - Cr 2배 증가 or GFR>50% 감소 12시간동안 0.5 ml/kg/h 미만
+Failure - Cr 3배 증가 or GFR>75% 감소 24시간동안 0.3ml/kg/h 미만 or 12시간동안 무뇨
+Loss : persistent AKI
+ESKD : end-stage kidney disease
+26검) 빈칸 숫자 채우기 시험에 낸다고 하십니다!!
+sCr
+Urine output
+Stage 1
+평소의 1.5배 증가
+혹은 절대량 0.3 mg/dl 이상 증가
+6시간동안 0.5 ml/kg/h 미만
+Stage 2
+평소의 2배 증가
+12시간동안 0.5 ml/kg/h 미만
+Stage 3
+평소의 3배 증가
+혹은 절대량 4mg/dl 이상,
+입원후 투석 고려
+24시간동안 0.3 ml/kg/h 미만
+혹은 12시간 동안 무뇨
+sCr Urine output
+Stage 1 - 평소의 1.5배 증가 혹은 절대량 0.3 mg/dl 이상 증가 6시간동안 0.5 ml/kg/h 미만
+Stage 2 - 평소의 2배 증가 12시간동안 0.5 ml/kg/h 미만
+Stage 3 - 평소의 3배 증가 혹은 절대량 4mg/dl 이상, 입원후 투석 고려 24시간동안 0.3 ml/kg/h 미만 혹은
+12시간동안 무뇨
+26pf) 요즘은 대부분 KDIGO 가이드라인을 보고 RIFLE classification은 거의 쓰이지 않는다. 조대 병원에서 교수님께서는 소변량이 6시간동안 0.5 ml/kg/h 미만으로 떨어지는 Oligouria 상태가 확인되면 일차적으로 Loop diuretics를 써보고 그래도 회복안되면 투석한다고 하셨습니다.
+(3) AKI definition 23Pま21王Pま주ま sCr , Urine output 두가지로 정의!
+• The criteria maintain a 48-hour time interval for absolute changes in creatinine and a 7-day time interval for relative changes in creatinine
+• Acute kidney disease (AKD)
+• changes in creatinine may evolve over periods longer than 7 days and, thus, not meet the AKI definition.
+• AKD can occur with or without other acute or CKDs and disorders
+26) AKD는 단순한 '손상(Injury)을 넘어 '질병(Disease) 단계로 진행했다고 정의하며 AKI, CKD나 타 질환에 상관없이 발생할 수 있음
+- AKI : 7일 이내 sCr이 50% 이상 증가 or 2일 안에 0.3mg/dL 이상 증가 or oliguria
+26pf) 조영제 CT를 시행한 신기능 저하 환자에서 오늘 측정한 sCr 수치와 7일 뒤의 sCr 수치를 비교하여 AKI 발생 여부를 평가할 예정임
+- CKD : GFR<60 for >3month + 구조적 변화(3개월 이상)
+- AKD : 7일~3개월 사이에 sCr 증가. 3개월 안에 다시 좋아짐.
+- NKD : 보통 일반 사람 (다 없으면 NKD)
+26초) 교수님 환자 중 딸의 신장을 이식받고 싶어 찾아온 아버지가 딸이 마약사범이라 마약류에 대한 거부반응으로 이식 불가했다는 썰을 들려주셨습니다.
+B. AKI pathophysiology
+(1) The main causes of acute kidney injury (AKI)
+• Associated with decreased kidney perfusion.
+• A decrease in oxygen delivery severe or prolonged enough to impair cellular function can cause tubular or vascular endothelial dysfunction.
+• The mismatch between oxygen delivery and demand is more prominent in certain regions of the kidney because variations in blood flow are characteristic of the kidney circulation.
+- AKI의 주요 원인은 신장 관류 감소로 인해 산소 공급이 줄어드는 것 ischemic AKI가 가장 흔함
+- 출혈(ex. GI bleeding)이나 탈수 등으로 인해 관류가 떨어지는 Prerenal AKI가 대표적임
+- 급성 출혈 시 산소를 운반하는 적혈구가 줄어들어 산소 공급이 감소하면서 결국 Tubular dysfunction 및 Vascular endothelial dysfunction을 일으킴
+Acute tubular necrosis(ATN) pathologic
+• Result from severe or prolonged hypoperfusion or toxic injury determining lethal injury.
+However, the most common findings described in AKI
+• Detachment of renal tubular epithelial (RTE) cells from the basement membrane
+• Effacement and loss of the brush border in proximal tubular segments
+• Formation of tubular casts derived from sloughed cells and tubular debris,
+• Interstitial edema
+• Congestion of the peritubular capillaries
+→ 이러한 손상을 해결하기 위해 적극적인 수액(ex. Nnormal saline, balanced crystalloid solutuion, lactated Ringer) 공급을 시행함
+위 내용 가볍게 읽고 넘어가셨습니다.
+AKI에서 수액을 과도하게 투여하면 혈액이 희석되어 creatinine이 일시적으로 감소해 신기능이 개선된 것처럼 보일 수 있으나 이는 hemodilution 효과일 수 있고, ATN에서 세뇨관 내 탈락 세포와 debris를 씻어내기 위한 목적으로 hydration을 시행하기도 하지만 무분별한 수액 투여는 volume overload를 유발할 수 있으므로 원인을 정확히 평가하고 이뇨제 사용 등을 병행하여 체액 상태를 신중히 조절해야 한다.
+(2) Degree of cell injury and dysfunction is heterogeneous in the kidney
+• Cells in the cortical region can remain viable and able to functionally and structurally recover
+• Cells within the prox. tubule and the thick ascending limb in the outer medulla are more likely to suffer injury. 25Pま 26Pま 가장 많이 손상 되는 부위!!
+• With sublethal injury, disruption of the actin cytoskeleton and loss of polarity lead to tubular back leak and obstruction
+• In more severe AKI, cell death occurs and can be confirmed by the presence of cellular debris and casts in the urine sediment.
+AKI에서 가장 잘 손상되는 부위가 어디인가 시험 출제한다고 하셨습니다. 25Pま 26Pま 25ま
+A) Outer medulla에 위치한 Proximal tubule과 Thick ascending limb
+- AKI에서는 신장 전체가 균일하게 손상되는 것이 아니라 부위별로 손상 정도가 다르며, 혈류와 산소 공급이 비교적 풍부한 피질 세포는 회복 가능성이 높지만, 산소 요구량이 높고 원래 혈류가 제한적인 outer medulla의 proximal tubule과 thick ascending limb는 허혈성 손상에 취약함
+26검) 우리 몸은 proximal tubule에서 creatinine을 배설을 시켜줘야 한다. 그런데 Trimethoprim, Fenofibrate와 같은 약물을 사용하면 이 배설이 안 된다. 따라서 실제로 GFR 저하 없이 sCr만 상승하게 된다.
+- 세뇨관 손상이 심한 경우(특히 proximal tubule 손상)에는 creatinine이 크게 상승할 수 있으며, 환자에서 BUN은 크게 오르지 않고 creatinine만 현저히 상승한 경우에는 단순 prerenal AKI보다는 postrenal AKI, 심한 tubular injury, 또는 약물(ex. Trimethoprim, Fenofibrate) 사용과 감별해야 한다.에 의한 급성 간질성 신염과 같은 intrinsic renal pathology를 감별해야 한다.
+살모넬라로 인한 AKI 썰 들려주셨습니다
+(3) Phases of AKI pathophysiology
+1) 세포 중심
+정상 세뇨관 상피세포 + 정상 내피세포 → 내피세포 손상과 혈류 감소→ 세뇨관 상피세포 apoptosis/necrosis → neutrophil, M1 macrophage 유입 → 세포 탈락과 관강 폐쇄 → GFR 감소 → 살아남은 세포 증식 → M2 macrophage 전환 → 염증 해소 → 세뇨관과 혈관 구조 회복
+<정상>
+- tubular epithelial cell+endothelial cell+capillary+pericyte(잘 안보임)
+<AKI>
+- Necrotic debri가 tubule쪽을 막음. Injury가 endothelial dysfunction을 일으킴.
+- Inflammation을 만드는 M1 macrophage가 활성화 pf) M1 macrophage는 치유되면서 M2로 바뀜
+- NO release의 감소 때문에 vasoconstriction
+pf) AKI는 위와 같은 회복 기전을 통해 가역적일 수 있지만, 많은 경우 완전 회복되지 못하고 만성 손상으로 남아 CKD로 진행할 수 있다.
+- neutrophil, injury로 인한 혈류 감소로 fibrosis가 쌓인다 → 이런 경우 fully recovery 불가능하다.
+25) fibrosis가 쌓이면 steroid, 면역억제제 등의 치료는 의미 없다. ARB정도가 최선.. ↔ AKI라면 steroid 쓸지 고민
+2) 임상적 단계 중심
+· Initiation phase: 신장 혈류 감소로 ATP 고갈이 발생하거나 독성 손상이 가해지면서 세포 기능 이상이 시작되고, cytokine 증가에 따른 염증 반응이 유발되어 신장 관류가 더욱 악화
+26검) 스테로이드 쓴다고 해도 효과 없음. 원인을 찾아야 함.
+· Extension phase: 세뇨관 세포의 necrosis와 apoptosis가 진행되어 손상 범위가 확대되고 GFR이 감소하며, 염증 반응이 증폭되는 시기로 치료적 개입이 가장 중요한 단계
+· Maintenance phase: 신장 혈류는 부분적으로 안정되지만 GFR은 낮은 상태로 유지되며, 동시에 세포의 복구, 이동, 증식 과정이 시작
+· Recovery phase: 세포 분화가 지속되고 세뇨관 상피의 극성이 재확립되면서 구조적·기능적 회복이 이루어짐.
+- 보통 환자들은 extension phase까지 치료를 받다가, 손상이 안정되는 maintenance phase에 퇴원하고, 이후 외래에서 recovery phase의 기능 회복 여부를 확인함
+교수님께서 문제 낼 거없으면 위 그림에서 단계 명칭 가리고 영어로 쓰는 문제 낸다고 하셨습니다!!. 26Pま
+- GFR 100은 정상일 때를 100%로 본 것
+- 허혈(Ischemia) 손상을 받으면 세뇨관 세포가 즉시 손상되어 실제 사구체 여과율(True GFR)은 100%에서 40% 이하로 떨어짐
+- Creatinine은 근육에서 생성되어 축적되는 물질이므로, 실제 GFR이 급감하더라도 혈중 Creatinine 수치에 반영되기까지는 2~3일의 시간이 걸림
+26검) 따라서 CT 찍자마자 바로 검사하는 건 의미 없음
+→ 손상 직후 바로 시행한 검사에서 sCr 수치가 크게 오르지 않았다고 해서 안심하면 안 되며, 2~3일 뒤의 수치 변화를 확인해야 됨
+- Initiation phase: Ischemia 등의 자극으로 세포 손상(Cell injury)이 시작되고 Brush Border Membrane(BBM) 손실 및 세뇨관 폐쇄(Tubular obstruction)가 발생하는 단계
+- Extension phase: Corticomedullary junction(CMJ)의 미세혈관 손상(Microvascular injury)과 저산소증(Hypoxia)이 지속되는 단계, microvascular coagulopathy + inflammation amplification
+- Maintenance phase: GFR이 낮은 상태로 plateau를 이루고 creatinine이 더 이상 급격히 오르지 않는 단계 이때 세포가 dedifferentiation, migration, proliferation을 시작.
+- Recovery phase: 손상된 세포가 redifferentiation과 repolarization을 통해 회복, 이전 손상이 어느정도인가, 그전 심장 기능이 얼마나 됐는가에 따라서 recovery가 다르다.
+(4) Early biomarkers of AKI 22ま25ま
+• KIM-1
+• Neutrophil gelatinase–associated lipocalin (NGAL) : 조선대병원에서 검사함 25Pま26Pま
+26검) AKI 검사는 이거 내보면 됨. tubule이 손상되면 나오는 marker임. 써놓은 이유가 있겠죠?
+• Tissue inhibitor of metalloproteinase 2 (TIMP-2)
+• Insulin-like growth factor binding protein 7 (IGFBP7)
+• Interleukin 18
+- 마커 수치가 높게 나왔다고 해서 그 수치 자체가 투석을 결정하는 절대적 지표가 되는 것은 아님
+- 세뇨관 손상이 진행 중임을 반영하는 조기 지표로만 참고
+NGAL은 Proximal tubule 손상 시 조기에 상승하는 AKI의 조기 biomarker로 blood NGAL과 urine NGAL 중 urine이 더 의미가 있다. 검사 비용이 높고 예후를 완전히 예측하는 지표는 아니다. 조선대병원에서 하는 검사이기 때문에 알아둘 것!
+C. AKI – lab tests
+(1) Serum Creatinine (sCr)
+• widely available, easy to measure, 그리고 80년 이상 사용되어 온 신기능 평가 지표
+• creatinine을 이용해 kidney function을 평가하는 것은 이상적이지 않음(kidney function 외에도 age, sex, muscle mass, catabolic rate 등이 영향을 미치기 때문)
+26검) 고령이고 여자면 CKD인 거 같아도 그게 아니라 eGFR 공식 때문에 신기능을 과소평가한 것
+• 또한 GFR (glomerular filtration rate)의 변화는 sCr 농도 변화와 잘 상관되지 않는 경우가 많음
+• 특히 injury event 이후 24–72시간 동안은, sCr이 실제보다 kidney function을 과대평가(overestimate) 할 수 있음
+• Fluid administration은 sCr에 의한 AKI 진단을 지연시키는 또 다른 흔한 요인으로, 수액 축적은 total body water(TBW)를 증가시키고 creatinine의 volume of distribution을 변화시켜 결과적으로 kidney function을 과대평가할 가능성을 초래함
+- catabolic state에 따라서 변화가 생기는데 catabolic state에 따른 변화는 BUN이 더 큼(ex. Liver cirrhosis, septic shock, steroid 투여)AKI가 발생하면 GFR은 즉시 감소하지만 혈청 creatinine은 축적되어 혈중 농도가 상승하기까지 시간이 필요해서 일반적으로 24-72시간이 지나야 상승이 관찰된다. 그러나 지금까지 오래 사용되고 콩팥 상태가 어느 정도인지 예측할 수 있는 가장 좋은 평가 방법.
+(2) Serum Blood Urea Nitrogen (BUN)
+• kidney function을 평가하는 데 사용, BUN 상승은 흔히 GFR 감소 때문이지만 항상 그런 것은 아님.
+• 위장관 출혈(gastrointestinal bleeding), corticosteroid 치료, 고단백 식이(high-protein diet)는 urea 생성을 증가시키며, eGFR과 무관하게 BUN을 상승시킬 수 있음.
+• BUN 농도는 주로 proximal tubular reabsorption에 의해 조절되며, 따라서 urine flow rate에 크게 의존.
+• effective circulating volume이 감소하거나 congestive heart failure가 있는 경우, tubular flow가 감소하면서 urea 재흡수가 증가하고 serum urea 농도가 상승.
+26검) BUN이 많이 높으면 요독이 높아서 환자의 의식이 저하됨 -> 투석을 고려!
+- Urea는 Small molecule이므로 BUN 수치 하나만으로 Mid molecule이나 High molecule(ex. beta2 microglobulin 등)에 해당하는 모든 요독 물질을 완벽히 대변할 수는 없다는 한계
+- tubule 쪽 손상이 있거나 postrenal AKI가 있을 때는 creatinine이 확 올라가지만 BUN은 그렇게 많이 오르지 않을 수 있다. catabolic state에서 단백질이 많이 분해되면 urea 생성이 증가하고, GI bleeding, 스테로이드 사용, 고단백 식이 같은 상황에서도 BUN이 상승. 또한 proximal tubule 재흡수, 그리고 순환 혈류 상태의 영향을 받음.
+(3) Cystatin C (CysC)
+• 저분자(low-molecular-weight), 13.36-kDa의 비당화 단백질(non-glycosylated protein)로, 사구체(glomerulus)에서 자유롭게 여과되며, proximal tubule에서 재흡수되고 대사되며, tubular 또는 extrarenal secretion은 없음
+• 성별(sex), 인종(race), 또는 근육량(muscle mass)에 의해 유의하게 영향을 받지 않음
+• 나이(age), glucocorticoid 과다 또는 보충, 갑상선 질환(thyroid disorders), 염증(inflammation), 흡연(cigarette smoking), 그리고 일부 증식성 질환(proliferative disorders)의 영향을 받을 수 있음
+• 이 지표를 사용하는 것이 AKI 관리에 미치는 영향에 대한 임상적 근거는 없음
+Cystatin C는 대형 연구에서 아직 creatinine 기반 eGFR만큼 표준적으로 쓰이진 않지만, 근육량이 적은 노인에서는 혈청 creatinine이 실제 신기능 저하를 과소반영해 creatinine 기반 eGFR이 실제보다 높게 나올 수 있고, 이때 cystatin C 기반 eGFR이 더 낮게 산출되어 CKD 단계(예: eGFR < 30)를 더 정확히 반영할 수 있어 빈혈 치료(ESA 주사) 등 보험 기준 판단에 도움이 되므로 보조적으로 함께 측정하기도 한다.
+26검) ADPKD 환자들은 근육량이 적고 말랐다. Cystatin C는 측정하면 높게 나온다.
+(4) Urine Flow : Oliguria
+• The normal response of the kidney to decreased effective circulating volume and kidney perfusion is
+to concentrate the urine and increase sodium reabsorption.
+• AKI associated with ineffective perfusion is often accompanied by urine output less than 0.5 mL/kg/hr 25Pま, and urinary flow can provide useful information about the cause of AKI
+• Oliguric AKI is more frequent, non-oliguric AKI can be present at diagnosis in approximately 33%
+• High-dose potent diuretic agents, hypercalcemia, and kidney vasodilators
+26pf) 심한 부종이 없고 고칼륨혈증도 없으며 대사성 산증은 수액으로 보충 가능한 상태일 때는 금식을 시키며 체내 수분 생성을 최소화하여 하루정도는 투석을 미룰 수 있음
+시간당 용량이 얼마일 때 OLIGURIA라 하는지는 외워두자.
+25검) 소변이 나온다 → 투석을 해야 할 정도로 심각한 상태는 X
+25검) 이뇨제 : 소금, 물을 빼는 것 / 소변 : 소금, 물, 요독(BUN/Cr)이 나가는 것
+만약, 환자가 소변이 잘 나오는데도 BUN/Cr 수치가 계속 증가해 있는 상태라면, 소변을 통해 소금, 물만 빠져나가고 있는 것(독소배출은 안됨) → 투석이 필요
+(5) Urine Microscopy 25검) 가볍게 읽으셨습니다.(임상에서 굳이 이렇게 안　나누신다고..)(임상에서 굳이 이렇게 안나누신다고..)
+• Used as a tool to discriminate between functional and intrinsic kidney disorders
+• the presence of RTE cell, RTE cell cast, or granular cast had high specificity (93.0% to 98.6%) to
+discriminate AKI versus non-AKI patients.
+• urine NGAL had a sensitivity of 64.5% and specificity of 64.5% to predict AKI development.
+• ATN - brownish-pigmented cellular casts and many RTE cells are observed in more than 75%
+• RBC casts suggest the presence of glomerular or kidney vascular inflammatory disease and, rarely, if ever, occur with ATN.
+• AIN - large numbers of polymorphonuclear leukocytes, suggests acute pyelonephritis or papillary necrosis.
+• Brownish-pigmented granular casts and positive occult blood tests on urine in the absence of hematuria indicates either hemoglobinuria or myoglobinuria.
+• Uric acid crystals in fresh, warm urine may suggest a diagnosis of acute uric acid nephropathy
+• “back-of-envelope-shaped” oxalic acid crystals suggests ethylene glycol toxicity.
+- ATN(급성 세뇨관 괴사): Brownish-pigmented cellular/granular casts 및 RTE cell이 관찰되고 조직이 괴사하여 녹아 나오는 것으로, 소변이 갈색으로 보이게 됨 (Muddy brown cast)
+- Glomerular / Vascular disease: RBC casts가 특징적으로 관찰됨
+AIN(급성 간질성 신염): 한약/NSAIDs 복용이나 알레르기 반응 시 Polymorphonuclear leukocytes (WBC, 백혈구)가 보일 수 있음
+26검) 그러나 AIN 백혈구는 관찰하기도 어렵고, 임상에서 열심히 봐주지 않음 -> 결국 biopsy
+- Uric acid crystals: 급성 요산 신증(Acute uric acid nephropathy) 시 관찰
+- Back-of-envelope-shaped oxalic acid crystals: Ethylene glycol 중독 시 관찰 (실제 임상 진단 시 관찰되는 경우는 드묾)
+(6) Urinary Chemical Indices 25Pま26Pま
+(FENa계산 공식은 반드시 외우고 있어야된다고 하셨습니다!!
+26검) 시험에 나오기도 하고, 신장내과에 레포트할 때 이정도는 알려주면 좋겠다고 하십니다.. )
+• Function to appropriately absorb Na+ and other electrolytes is a reflection of intact cellular structure and likelihood for recovery
+• FENa=[Urine Na+/Plasma Na+]/[Urine creatinine/Plasma creatinine] × 100 25Pま26Pま
+- 1%미만이면 Prerenal AKI
+위에 Urine Na 있으면 아래에 Plasma Na, Na가 위에 있으면 Cr은 반대로 배치
+25검) 분자분모에 U,P가 각각 하나씩 있으므로 Cr,Na만 구분하면 되는데 저는 <UC=궤양성대장염=몸 밑쪽질환=분모>로 외웠읍니다..
+• It was initially thought to be useful in differentiating between reversible perfusion-related AKI and ATN
+• Relevance of using spot urine chemistries as a diagnostic tool has been questioned,
+• Widely variable, influenced by medications (diuretics, aminoglycosides, contrast), and affected by concomitant diseases (cirrhosis, sepsis).
+• In experimental studies of sepsis, decreasing urine Na+ and FENa have been demonstrated in the context of increasing kidney blood flow.
+- FENa는 이미 수액(Fluid)을 공급받았거나, 조영제(Contrast) 사용, 이뇨제(Diuretics) 투여, 간경변(Cirrhosis), 패혈증(Sepsis) 등의 기저 상태에서는 세뇨관 재흡수 기능이 교란되어 왜곡될 수 있어 절대적인 진단 기준은 아님 하지만 JVP나 피부 탄력을 보는 것과 같은 신체진찰이 익숙하지 않을 때 intravascular volume depletion 확인하는 보조 수단으로는 유용하기 때문에 꼭 알아둘 것. 25Pま
+• The FE of uric acid and urea nitrogen have been proposed as an alternative marker to evaluate the degree of tubular injury. 25검) BUN은 이뇨제의 영향을 덜 받으므로 urea nitrogen을 두 번째로 많이 본다
+• With tubular damage, high FEurea (>50%) is expected to parallel changes in FENa , with the possible
+advantage of being less affected by diuretic use.
+• Uric acid is another marker that is absorbed by the proximal tubule with the advantage that is not affected by loop or thiazide diuretics.
+• FEUric acid below 12% have been associated with a higher likelihood of rapid recovery, whereas levels above 20% are suggestive of ATN.
+- FENa외에도 FEUREA, FEURIC acid, 소변 Phosphate 분율 등을 평가하여 세뇨관 손상 정도를 판단할 수 있음
+쇼그렌 증후군(Sjogren's syndrome): 쇼그렌 환자에서 잘 발생하는 Type 1 RTA (Distal Renal Tubular Acidosis) 등의 세뇨관 장애 진단 및 협진 시 이러한 지표들이 유용하게 활용됨
+FEUrea : 환자가 이미 이뇨제(Diuretics)를 복용 중인 상태일 때 FENa 대신 매우 유용하게 활용할 수 있음.
+- FEUrea > 50%: 세뇨관 손상 시사
+FEUric acid: Proximal tubule에서 재흡수되는 지표로 Loop/Thiazide 이뇨제에 영향을 받지 않음.
+FEUric acid <12%: 빠른 신기능 회복 시사
+FEUric acid >20%: ATN 시사
+26) 올해는 가볍게 읽고 넘어가셨습니다.
+25P) 생각해야 할 것
+- RBCs, RBC casts, Dysmorphic RBCs: 사구체 질환 의심
+- dysmorphic RBC가 없다 : 콩팥쪽 문제. Stone, tumor 등
+D. AKI-Imaging and Biopsy
+(1) Ultrasound 신장내과에서 가장 많이 보는 imaging
+• Kidney parenchyma, 크기(size) 26Pま, 반흔(scarring), 석회화(calcification), 그리고 kidney cyst를 구조적으로 평가하는 데 매우 우수한 영상 검사 방법.
+• Kidney size가 작으면 CKD 진단을 강하게 시사함
+• Cortical echogenicity를 평가할 수 있으며, CKD의 대부분 원인에서 hyperechoic cortex(하얗게)가 관찰. (정상 cortex는 liver에 비해 hypoechoic하다.)
+25검) 오른콩팥은 간과 붙어있기 때문에 초음파 상으로 간과의 echo 비교를 통해 예후 어느정도 판단 가능(25P. 구글 찾아보면 이미지 많이 있어요)
+• ATN에서는 ultrasound상 kidney가 커져(enlarged) 보이며, cortical echogenicity는 정상이고, medulla는 정상 또는 hypoechoic하게 보이는데, 이는 주로 interstitial edema 때문. 25P) echo가 다양하므로 biopsy 필요
+26검) cortex가 하얗다면 CKD이다. 동그랗다면 AKI이다.
+• 폐색(obstruction)이 있는 kidney는 보통 크기는 정상이나, pelvicalyceal system이 확장(dilated)되어 나타남.
+26) hydronephrosis가 있으면 비뇨의학과적 문제가 있는 것이므로 CT 촬영해야함
+- 정상 콩팥 크기는 보통 약 10cm 정도인데 이보다 많이 작아져 6~8cm 정도라면 이미 구조적으로 문제가 있는 상태임
+- 체격에 따라 콩팥의 크기는 차이가 난다
+- 만성 신부전, 특히 ESRD 가능성이 매우 높고 사구체가 대부분 손상되어 회복이 어렵기 때문에 조직검사(biopsy)를 해도 치료 방침이 달라질 가능성이 거의 없다. AKI인지 CKD인지 구분이 어려운 경우에도 초음파에서 콩팥 크기와 피질의 밝기(hyperechogenicity)를 보면 예후를 어느 정도 판단할 수 있으며, 작고 하얗게 보이면 만성 변화로 보는 것이 타당하다.
+(2) Kkidney biopsy 25ま
+• AKI의 원인이 명확하지 않거나, 경과가 2–3주 이상으로 길어지거나, heavy proteinuria 및/또는 persistent hematuria가 동반되는 경우 kidney biopsy를 보통 고려.
+26검) ATN(Acute Tubular Necrosis)인지 ATIN(Acute Tubulointerstitial Nephritis)인지 감별하기 위해서 biopsy를 한다. ATN은 conservative therapy를 하고, ATIN은 inflammation이라 steroid를 써야 하기 때문에, 이렇게 치료방법이 전혀 다르므로 biopsy가 필요하다.
+26) 혈뇨만 단독으로 있을 경우엔 시행하지 않음(통계상 혈뇨 자체가 콩팥을 빠르게 악화시키는 직접적 요인은 아니며, 출혈 위험을 무릅쓰고 Biopsy를 할 실익이 적기 때문)
+• 대부분의 nephrologist는 AKI의 원인에 확신이 없거나, kidney injury의 원인이 불분명(obscure etiology)할 때 biopsy를 시행.
+26검) 혈뇨만 가지고는 안 하지만, 원인이 불분명하거나 군신검인 경우 시행
+• Minor complications
+→ hematuria, 그리고 약 15%에서 관찰되는 arteriovenous fistulae 형성
+→ 20%–86%에서 발생하는 perinephric hematoma
+• Major complications
+→ 약 2%–8%에서 발생하며, 수혈이 필요한 경우, 출혈을 멈추기 위한 시술이 필요한 경우, 그리고 요로 폐색(urinary tract obstruction)을 포함.
+→ 그럼에도 불구하고, 임상적으로 판단한 AKI 진단이 ATN과 일치하지 않는 경우에는 kidney biopsy를 고려.
+26) CKD환자의 경우 콩팥이 딱딱해진 상태이므로 biopsy시 대량출혈 위험이 높음
+kidney biopsy의 가장 major complication인 출혈이 생기면 콩팥이 capsule로 싸여 있어 피가 차면 심한 통증이 생기고 embolization 같은 시술이 필요할 수 있다. 과거에는 이런 색전술이 발달하지 않아 nephrectomy를 하거나 심지어 사망하는 경우도 있었지만 정확한 원인 진단을 위해서는 biopsy가 필요하다.
+초음파로 보면서 신장의 왼쪽 아래쪽 cortex(하극 posterior cortex)를 찌른다. 그 부위가 큰 혈관이 비교적 적어서 출혈 위험이 덜하기 때문. 25ま 26) 전세계 어딜 가나 같은 부위를 찌른다
+25검) 오른쪽 초음파 사진에서 parenchyma를 둘러싸고 있는 빨간 선이 cortex입니다. 정상 콩팥에서는 cortex가 까맣고 예쁘게(?) 보여야 합니다. 만약 cortex가 하얗거나 울퉁불퉁하면 CKD, ESRD로 진행됐다고 생각할 수 있습니다
+(3) Biopsy의 금기 26Pま
+<
+Biopsy의 금기>
+1) 절대적 금기
+조절되지 않은 고혈압
+출혈성 소인: 지혈 장애 및 피가 잘 안 멈추는 환자
+수신증
+26검) 수신증을 해결하면 되기 때문에 조직검사 안 함.
+비협조적 환자: 초음파를 보면서 호흡을 맞춰(숨 참기) 시술해야 하는데, 협조가 안 되면 콩팥이 위아래로 움직여 biopsy할 수 없음(ARB 등의 약물치료로 대체함)
+26검) 정신지체 환자들도 단백뇨가 있는 경우가 있는데, 협조가 안 되므로 조직검사 할 수 없음.
+2) 상대적 금기
+단일 신장
+신장의 종양: 종양이 관찰되면 굳이 조직검사를 하지 않고 수술적 절제를 시행한 후 절제된 조직으로 병리 검사함
+항혈소판제 또는 항응고제 복용
+26초) 오른쪽 영어 표는 bleeding risk, anticoagulation concerns, hypertension, small hyperechoic kidneys, horseshoe kidney만 간단하게 언급하신 후 한 번 읽어보라 하시고 넘어가셨습니다.
+E. Etiology and Pathophysiology of AKI
+Prerenal vs Intrarenal vs Postrenal 구분 중요 25Pま 각론이라고 생각할 것!
+• Prerenal AKI : 신혈류량의 감소로 인해 신기능 저하된 경우
+• Intrarenal or intrinsic renal AKI : 신실질에 구조적 손상으로 인한 경우
+• Postrenal AKI : 요로계 폐쇄로 인해 발생한 경우
+(1) Prerenal AKI
+: 신혈류량 감소로 인해 신기능 저하된 경우 (FENA로 봅니다)
+① Hypovolemia (m/c) 21王Pま
+- ECF 손실 증가 : hemorrhage, burn, dehydration (혈압이 있어서 이뇨제 쓴 경우)
+- GI fluid 손실 : vomitting, diarrhea, enterocutaneous fistula 25검) 겨울철 로타/노로바이러스 장염환자가 설사/구토로 탈수
+- diuresis 복용하고 있는 경우 dehydration이 심해짐 -> prerenal AKI 가능
+② Low cardiac output state : Heart failure 환자 등에서 ejection fraction(좌심실 박출률)이 떨어지면서 신장으로 가는 혈류량이 유지되지 못해 발생함
+disease of the myocardium(MI), cardiac toamponade
+③ Altered renal systemic vascular resistance ratio
+A. systemic vasodilation : sepsis 21Pま23Pま(혈관확장으로 혈액이 신장으로 가지 않아 prerenal AKI 유발)
+혈액량은 정상, 혈류량 감소
+-> balanced crystalloid solution (하트만 등. isotonic한 saline) 처방/
+-> 혈압이 떨어졌으면 혈관수축제 처방 (노르에피네프린, 바소프레신)
+B. renal vasoconstriction : norepinephrine, cyclosporine, FK506(=tacrolimus) : 신장이식 후 면역억제제
+C. cirrhosis with ascites (hepatorenal syndrome) 25검) LC 환자는 effective volume이 없다
+④ Renal hypoperfusion with impairment of renal autoregulatory responses - 드뭅니다
+⑤ Hyperviscosity syndrome (rare)
+azotemia가 심하고 BUN이 많이 상승
+(2) Intrarenal (or intrinsic renal AKI)
+: 신실질의 구조적 손상으로 인한 경우
+26검) MCD, FSGS에서 ATN이 잘 동반됨
+① Renovascular (artery, vein) obstruction : RASAS system 활성화로 생김.
+고령에서 atherosclerosis(plaque)가 주 원인이다 -> 고지혈증 조절 필요
+-> RAAS 활성화 되기 때문에 ACEi/ARB mineralocorticoid receptor antagonist를 투여해서 혈압을 조절
+② Disease of glomeruli or renal microvasculature
+③ Acute tubular necrosis (ATN) (m/c) 21Pま
+1) ischemia: prerenal 단계에서 허혈(ischemia)이 지속되면 결국 세뇨관 세포가 손상되는 intrinsic 상태로 진행함
+★2) Toxins (독성물질들이 tubule 손상시킴)
+- Exogenous : radiocontrast(조영제), calcineurin inhibitors(Cyclosporine), antibiotics(aminoglycosides) ,
+chemotheraphy(cisplatin-항암제), antifungal(amphotericin B), organic solvents(ethylene glycol), acetaminophen, illegal abortifacients
+25검) Cyclosporine은 아까 prerenal에도 인자로 있었다고 하셨습니다. pre,intrinsic이 연속적인 것임을 강조하고 싶으셨던 것 같아요
+23p : 이런 toxin 들 때문에 문제가 생길 수 있다고만 언급하시고 넘어갔습니다.
+- Endogenous: hypercalcemia(calcium), rhabdomyolysis(myoglobinuria), hemolysis(hemoglobinuria),
+uric acid, oxalate, plasma cell dyscrasia(myeloma)
+25검) toxin에 별표 쳐져 있어서 언급안하신 것도 검정색 처리 했습니다. 언급하신 것은 빨간색 처리했습니다.
+④ interstitial nephritis: Allergic, infection, infiltration, inflammatory, nonvascular
+⑤ intratubular obstruction: myeloma proteins, uric acid, oxalate(M protein), acyclovir, methotrexate
+25검) prerenal, intrinsic의 etiology가 정리된 표는 너무 내용이 많아서 따로 정리하지는 않았습니다. 참공이 필요하시면 강의안 35,36페이지 참고해주세요..
+(3) Postrenal AKI : 요로계 폐쇄(Obstruction)로 인해 발생한 경우
+(4) Main categories of aAcute Kidney iInjury (해리슨)
+: -이게 좀 더 정확하다고함
+王Pま 세가지 약 꼭 외우세요
+26검) 전부 읽으셨습니다
+Prerenal AKI (신전성)
+- Colitis 등 fluid loss에 의한 Volume depletion: 설사/구토 등으로 인한 체액 결손일 경우, 적극적인 수액 공급(hydration)을 통해 신기능을 빠르게 회복시킬 수 있음
+- Heart Failure 및 Liver Cirrhosis: 함부로 수액을 대량 투여하면 안 됨
+(cardiorenal syndrome 혹은 hepatorenal syndrome type 1, 2의 경우)
+2. Intrinsic AKI (신실질성)
+- 세뇨관(Tubule) 손상이 심해지거나 괴사된 세포 및 Debris가 세뇨관을 막아 GFR이 급격히 떨어짐.
+3. Postrenal AKI (신후성)
+- 요로계 폐쇄로 인해 발생함.
+- 주요 원인: 요로 결석(Stone), 방광암(Bladder cancer), 요관/요로상피암(Urothelial cancer)
+▶ Prerenal ARF 일으키는 3가지 약제 23Pま21Pま주ま
+: NSAIDs, ACE-I/ARB, Cyclosporine
+약물은 대부분 toxin으로 작용해 renal로 들어갈 것 같지만 특이하게도 이 세 가지는 prerenal에 들어간다!
+25검) 설명하신 부분 정리입니다
+ARB : angiotensin II를 억제 → efferent arteriole vasodilation → GFR 감소
+NSAIDs : 두가지 기전
+(1) Allergic reaction으로 TIN을 일으킴
+(2) Prostaglandin 억제 → afferent arteriole vasoconstriction
+Postrenal : 할머니,할아버지 소변을 잘 못 보시는 경우, tumor가 막는 경우 등
+23P) 2차적인 원인이 제일 많다. 신장내과에서 약을 잘못주는 경우는 cyclosporin, FK506 이고 나머지는 대부분 다른 문제(NSAID) 정도이다. 원인이 되는 약제는 일단 끊어야 되고, risk factor는 교정해야 환자가 좋아지기 때문에 알아 두는 것이 중요하다.
+23p)26검) TTP(Thrombotic Thrombocytopenic Purpura)는 신경학적 증상(의식 소실)이 주로 나타나고, HUS(Hemolytic Uremic Syndrome)는 급성 신손상이 주로 나타난다고 합니다.는 의식이 있고 HUS는 의식이 없다
+< Case 1 >
+-> 아까 그 환잔데 thirst가 추가. Prerenal AKI나 ischemic AKI
+⇒ 이뇨제 먹던 사람의 Cr이 올랐고 갈증을 느꼇다.
+⇒ Volume이 부족해서 발생한 Prerenal AKI이다. d/t Diuretics
+진단: stage 3에 해당하는 prerenal AKI
+⇒ 치료는 이뇨제 끊고, fluid 주면 됨
+< Case 2 >
+전체적으로 읽으셨습니다.
+따로 언급 부분 : urine output=oliguria, BUN, sCr, azotemia
+26) muddy brown granular cast가 교과서적으로 나타나지만 실제 임상에서는 거의 관찰되지 않는다.
+26검) 병력으로 치료하면 되고, 임상에서 그렇게 많지는 않다.
+21Pま ▶ Muddy granular casts : renal type AKI 강력히 의심할 수 있다.
+진단: stage 3에 해당하는 prerenal AKI
+< Case 2 결론 >
+⇒ 배에 칼을 맞고 온 환자 : 출혈, 혈압 낮음 + Cast
+⇒ Ischemic acute tubular necrosis (ATN)
+(5) 가장 중요하고 꼭 암기해야 하는 Indices 王王Pま 주ま 23ま 25ま 25Pま 26Pま (공식 꼭 외우라 하셨습니다!!)
+26검) 분자분모 중 하나를 외우고 나머진 반대로 외우기, 기준이 1이라는 것 꼭 외우기!)
+오늘 수업에서 가장 중요한 내용. 표 내용, 숫자까지 꼭꼭꼭 외워야 합니다!!
+FENa 공식 다시 언급, FENa < 1% → prerenal 의심
+Urine Na < 30 mEq/L → 볼륨 떨어져 있나 생각, Urine Na 높으면 → ATN 가능성
+교수님은 환자의 volume state(vascular volume)를 신체진찰로 평가할 때 JVP(jugular venous pressure)를 가장 유용한 지표로 꼽는다. 25Pま(여러 번 얘기하심)
+- 많이 올라오면 volume overload, 거의 안 보이면 volume depletion
+25검) 겨드랑이도 많이 확인하는 부위이지만 교수님은 JVP가 가장 좋다고 하셨습니다.
+(6) Renal failure index 주의 23Pま
+1) Prerenal azotemia 임에도 불구하고 FeNa > 1% 인 경우 (모두 urine sodium이 증가하는 경우 4가지)
+① Diuretics 투여 후 -> 바로 FeEUriea를 계산하고 환자 재확인 21Pま
+② Bicarbonaturia – sodium이 urine에 같이나감
+③ Preexisting CKD complicated by salt wasting
+④ Adrenal insufficiency 시에 aldosterone이 나오지 않음
+(urine osmol 100이상, urine Na 30이하: LC나 heart failure로 인해 고저나트륨혈증)
+- 이뇨제 투여나 수액 공급 이후에는 FENa는 신뢰도가 떨어지게 되며, bicarbonaturia, salt-wasting CKD, adrenal insufficiency등과 같이 urine sodium이 증가하는 상황에서는 FENa가 1% 이상이어도 prerenal일 수 있음.
+(7) Intrinsic AKI (Renal AKI) -> case 2 23ま
+Intrinsic AKI(Renal AKI)
+1) disease of large renal vessels
+2) disease of renal microcirculation and glomeruli
+3) ischemic and nephrotoxic AKI
+4) tubulointerstitial disease
+☞ most intrinsic renal azotemia*
+-> ischemia (ischemic AKI)(m/c) and nephrotoxin (nephrotoxic AKI)
+26) 그림 한 번 보라 하시고 넘어가셨습니다.
+small vessel
+large vessel
+tubule
+ATN, rhabdomyolysis, hemolysis, endotoxicity, ischemic ATN, septic
+intratubular
+Endogenous : M-protein -> cast nephrophathy
+uric acid -> tumor lysis synd.
+.
+eExogenous : acyclovir, MTX (항상 레벨 체크. 너무 높은 경우치료는 투석)
+interstitium
+allergy, infection, infiltration, inflammation
+- 세뇨관 독성 손상(Toxic ATN)과 interstitium → AIN (알러지 반응) 강조, AKI 환자를 볼 때 약물 사용 여부를 반드시 의심할 것. 25Pま
+(7) Intrinsic AKI(Renal AKI) -> case 2 23ま
+- ATN의 m/c한 원인 : 허혈성 손상으로 tubule쪽이 손상이 많이 되는 것
+- Prerenal azotemia (요독증) and ischemic AKI
+: part of a spectrum of manifestation of renal hypoperfusion. renal type과 같은 선상에 있음.
+- Patch and focal necrosis of tubular epithelium (tubule이 가장 먼저 손상됨) with detachment of cells from basement membrane → occlusion of tubule lumens with casts composed of intact or degenerated tubular epithelial cells, Tamm-Horsefall protein and pigment.
+→ leukocyte accumulation in vasa recta.
+26) 아래 표는 CKD 수업 때 설명할 것이기 때문에 넘어간다고 하셨습니다.
+Mechanism
+Condition
+Intravascular volume depletion
+and hypotension
+Hemorrhage; gastrointestinal, renal, and dermal losses
+Decreased effective intravascular volume
+Congestive heart failure, cirrhosis, hepatorenal syndrome, peritonitis
+Systemic vasodilation
+/renal vasoconstriction
+Sepsis, hepatorenal syndrome
+Large-vessel renal
+vascular disease
+Renal artery thrombosis or embolism, intraoperative arterial cross-clamping, renal artery stenosis, cholesterol emboli
+Small-vessel renal
+vascular disease
+Sepsis, vasculitis, atheroembolism, hemolytic-uremic syndrome, malignant hypertension, scleroderma, preeclampsia, sickle cell anemia, hypercalcemia, transplant rejection
+Impaired renal blood flow
+(신혈류량을 줄이는 것들)
+Cyclosporine, tacrolimus, ACEIs, ARBs, NSAIDs, radiocontrast agents
+심장이 빨리 뛰고 active한 bleeding이 있는 상태
+→ Prerenal AKI
+① Normal perfusion pressure
+afferent a.로 혈액이 들어오고,
+efferent a.로 빠져나가면서
+tubule로 노폐물과 creatinine이 빠져나가게 됩니다.
+② Decreased perfusion pressure
+Hypoperfusion이 되면 intra-granular pressure가 증가하는 방향으로 가기 위해
+afferent a.를 확장
+(prostaglandins)
+→ RAS↑→ efferent a.(angiotensin)를 수축시켜 GFR을 유지합니다.
+① Normal perfusion pressure
+afferent a.로 혈액이 들어오고,
+efferent a.로 빠져나가면서 tubule로 노폐물과 creatinine이 빠져나가게 됩니다.
+② Decreased perfusion pressure
+Hypoperfusion이 되면 intraglomerular pressure가 증가하는 방향으로 가기 위해 afferent a.를 확장
+(prostaglandins) → RAS↑→ efferent a.(angiotensin)를 수축시켜 GFR을 유지합니다.
+③ Decreased perfusion pressure (Presence of NSAIDs
+: prostaglandins inhibitior)를 사용하면, 확장된 afferent a.가 수축되어버려 혈액이 덜 들어오게 되고, 여과가 잘 이루어지지 않아 (GFR감소) 노폐물과 creatinine이 덜 빠져 나가게 됩니다. 결국 혈중 creatinine이 증가.
+④Decreased perfusion pressure
+(Presence of
+ACE-I or ARB) 23ま
+고혈압약인 ACE-I, ARB를 사용하면
+angiotensinⅡ가 만들어지지 않아 수축된 efferent a.
+가 확장되어 혈류가 빠져나가 여과가 잘 안돼(GFR감소) AKI가 발생할 수 있음
+-> Case3
+③ Decreased perfusion pressure (Presence of NSAIDs
+: prostaglandins inhibitor)
+NSAIDS를 사용하면, 확장된 afferent a.가 수축되어버려 혈액이 덜 들어오게 되고, 여과가 잘 이루어지지 않아(GFR감소) 노폐물과 creatinine이 덜 빠져 나가게 됩니다. 결국 혈중 creatinine이 증가.
+④ Decreased perfusion pressure
+(Presence of ACE-I or ARB) 23ま
+고혈압약인 ACE-I, ARB를 사용하면
+angiotensinⅡ가 만들어지지 않아(혹은 angiotensinⅡ 수용체를 차단하여) 수축된 efferent a.가 확장되어 혈류가 빠져나가 여과가 잘 안돼(GFR감소) AKI가 발생할 수 있음
+-> Case 3
+- SGLT2 억제제는 afferent arteriole을 수축시키면서 사구체 내 압력이 감소하고 hyperfiltration이 교정됨 하지만 이 약은 natriuresis와 이뇨 효과를 동반해 체액량을 줄일 수 있으므로 AKI 상황에서는 중단해야 한다.(Prerenal AKI 가능)
+25검) 교수님 설명이 너무 헷갈려서 여러 번 녹음 들어본 뒤 정리한 내용입니다. 위 표의 설명은 대부분 작년 내용이지만 이해에 도움이 될 듯하여 따로 지우지 않았습니다.
+<정상(1)> 혈류는 afferent a. → 사구체 → efferent a. 순으로 이동
+<(2)> Hypoperfusion이 되면 intra-glomeruranular pressure가 증가하는 방향으로 가기 위해
+→ 앞(afferent arteriole)은 열어주고/뒤(efferent arteriole)는 좁힌다
+→ 사구체 안 압력 증가(glomerular hypertension, hyperfiltration) → 장기적으로 당뇨/CKD 진행 가능
+→ 신장의 보호를 위해 뒤(efferent)를 넓혀줌 ☞ ACEi, ARB(위 그림 (4))
+<(4)> ACEi, ARB 사용으로 efferent arteriole 확장 → hyperfiltration 막음
+cf) SGLT2 inhibitor 기전 : afferent arteriole의 수축
+<(3)> NSAIDs : Prostaglandin(vasodilation) 억제 → afferent arteriole 수축
+→ 위 약제들은 AKI의 치료 기전과 정 반대(AKI 악화 가능)
+→ AKI 치료 시 위 약제들을 잠깐 끊어야 한다
+23년도 기출문제는 특정 약물이 사구체의 어느쪽에 작용하는 지 묻는 문제였습니다.
+[NSAIDs, SGLT2는 afferent 수축 / ACEi, ARB는 efferent 확장]으로 외우시면 됩니다!
+(8) pPathophysiology of Ischemic Acute Renal Failure
+: O2 감소 = 신혈류량 감소 의미
+- AKI 발생 시 세뇨관(Tubule) 손상과 미세혈관(Microvasculature) 손상은 독립적으로 일어나지 않음
+- 세뇨관 세포의 손상이 미세혈관 관류 장애를 유발하고, 미세혈관의 손상 및 염증 반응(Inflammatory pathway)이 다시 세뇨관 손상을 가중시키는 악순환 유발
+- 심부전으로 신관류가 떨어진 상태에서 Captopril같은 ACEi/ARB를 고용량 증량하면 Efferent arteriole이 확장되어 사구체 내 압력이 급감함 → GFR 급격히 저하 및 BUN/sCr 현저한 상승.
+- ACEi/ARB 사용은 Aldosterone 분비를 억제하여 세뇨관에서의 K+ 배설을 감소시킴 → AKI와 맞물려 Hyperkalemia 발생
+- Heart failure로 인해 심박출량이 떨어지면 체내 Effective circulating volume이 부족해지면 ADH (Vasopressin) 분비 촉진 → 체내 수분이 과다하게 차오르면서 나트륨이 희석되는 Hyponatremia 나타남
+CHF로 Captopril 사용중이었음, 3번 줄 정도면 많이 사용. 용량 늘리자 BUN/Cr증가함 (1.2->3.6)
+→ hyper azotemia → 투석해야..
+-pril로 끝나는 약물⇒ ACEI 23ま
+25,26) 올해 언급 안하신 내용인데 23년도 기출문제에 이걸 알아야 풀 수 있는 문제가 있습니다.
+ACE-I인 Captopril이 Acute kidney injury를 일으켰다.
+( efferent a.를 확장시켜 ischemic 하게 됨, hyperkalemia 발생 가능)
+⇒ Vasomotor type of acute kidney injury caused by captopril
+따라서 ACEi/ARB를 사용하면 2-3주 안에 Lab을 다시 확인해서 hyperkalemia나 AKI가 발생하는지 확인
+(9) Nephrotoxic AKI
+COMMON RENAL TUBULAR Toxins
+ACUTE INTERSTITIAL NEPHRITIS
+Aminoglycosides, (항생제)
+β-LACTAM ANTIBIOTICS
+Radiocontrast agents(조영제)
+Penicillin
+Cephalosporins
+Acyclovir
+Ampicillin
+Cisplatin (항암제) (m/c)
+Methicillin
+Sulfonamides
+Nafcillin
+Methotrexate
+DIURETICS
+Cyclosporine (면역억제제)
+Furosemide
+Tacrolimus
+Hydrochlorothiazide
+Amphotericin B (항진균제)
+Triamterene
+Methotrexate
+OTHER ANTIBIOTICS
+Foscarnet
+Sulfonamides
+Pentamidine
+Vancomycin
+Ethylene glycol
+Rifampin
+Toluene
+Acyclovir
+Cocaine
+Indinavir
+HMG-CoA reductase inhibitors : statin
+(고지혈증약)
+NSAIDS
+Ibuprofen, Naproxen, Indomethacin
+-> 이 약제들 자체가 원인이 되지는 않지만, 이뇨제로 인해 intravascular volume도 함께 빠지게 되어 prerenal AKI 유발
+다 맞는 건 아니다
+-> Antibiotics : 만들 순 있지만, 굳이 만들진 않고 조심히 투여한다. 특히 Acyclovir하고 NSAIDS 조심해야하고, Vancomycin도 target 농도에 맞춰서 잘 조절해서 투여해야한다.
+26검) acyclovir는 crystalluria(결정뇨)로 신병증을 유발함
+- Cisplatin은 항암제 중 가장 흔하고 (lung cancer에 씀) 심한 신독성을 유발하므로 항상 AKI가 발생하는지 잘 확인해야 함
+26검) Cisplatin은 사실 바로 CKD로 진행하며 cisplatin induced nephropathy는 워낙 잘 알려져 있다
+26검) 백금계 항암제 nephrotoxicity 순서는 Cisplatin > Carboplatin > Oxaliplatin
+항생제같은 경우엔 allergic reaction으로 인한 interstitial nephritis가 생기는지 확인해야 함
+요즘에 NSAIDs는 Cr 떨어진 환자는 거의 사용안한다
+26초) 빨간색 부분 다 언급하셨습니다.
+26검) AIN 의심 시 가장 먼저 조직검사가 아닌 약제 변경을 해본다.
+ex. β-lactam이나 cepha를 썼으면 그다음에 quinolone계로 바꿔보기
+➊ Nephrotoxic AKI - Exogenous
+1) predisposing factors 21王Pま 4가지 반드시 외우기!!! 19ま
+① elderly patient (고령) 26Pま
+② preexisting chronic renal insufficiency (원래 신장이 안 좋았던 사람) 26Pま
+③ true or effective hypovolemia (원래 hypovolemia 있을 경우)
+④ concomitant exposure to other toxin – 2개 같이쓰는 경우(항생제&NSAID)
+26검) 4가지 중에서도 ①, ②가 살아보니 가장 중요하다고 하셨습니다
+(다만 시험에 낼 건 아니라고 덧붙이긴 하셨습니다)
+2) Contrast nephropathy
+3) Antibiotics
+- aminoglycoside (M/C iatrogenic nephrotoxin) 25검) 요즘 aminoglycoside 잘 안 쓴다고 합니다.
+: ATN in 10-30 % in patient with AM
+- amphotericin B
+: intrarenal vasoconstriction and direct toxicity to proximal tubule epithelium
+: Liposomal amphotericin B – less nephrotoxicity
+4) heavy metals poisoning
+5) chemotherapeutic agent
+: streptozotocin(거의 쓰지 않음), cisplatin(m/c 폐암에서 사용) – proximal tubule accumulation
+6) psychotropic agent (phencyclidine)
+7) anesthetic agent (methoxyflurane and enflurane)
+25검) 교수님도 잘 모르신다고..
+➋ Nephrotoxic AKI – Endogenous
+(Endogenous : 몸에서 과다하게 생성되어 문제가 발생하는 경우)
+· Most common: calcium, myoglobulin, hemoglobulin, urate, oxalate, myeloma light chain 21Pま주ま
+21Pま주ま 원래 내 몸에 있는데 많아지면 AKI를 일으키는 6가지. 암기!! 25,26) 올해는 그닥 강조 안하셨습니다
+1) hypercalcemia: compromised GFR by inducing intrarenal vasoconstriction -> eGFR 감소
+2) rhabdomyolysis: myoglobinuria​
+- muscular symptoms and tender swollen muscle ​
+3) hemolysis : hemoglobinuria​
+4) multiple myeloma​
+26) 교수님 환자 중 hypercalcemia 소견 보이는 환자 케이스 언급하셨습니다.
+- 환자 소견: 기력 저하로 응급실 내원, sCr 2.2mg/dL, Serum Calcium 14mg/dL(Hypercalcemia), Phosphate 1.1mg/dL(Hypophosphatemia)
+- Hypercalcemia가 AKI를 유발하는 기전 2가지:
+1. Polyuria: Volume depletion(탈수)이 발생하여 Prerenal AKI 유발.
+2. Renal Vasoconstriction: 고칼슘혈증 자체가 신장 혈관을 수축시켜 신관류 감소 및 GFR 저하 유발.
+- 원인 질환: Hypercalcemia+Hypophosphatemia 조합을 보고 Primary Hyperparathyroidism (부갑상선 기능 항진증) 의심함. 실제 PTH 검사 결과 1100으로 확인되어 부갑상선 문제로 최종 진단.
+26검) intact PTH를 측정하는 것은 질환 감별에 도움이 되며, Tertiary hyperparathyroidism이면 수술해야함
+(10) Post-renal AKI 26) 비뇨의학과 교수님들께서 잘 설명해주실 것이라고 넘어가셨습니다.
+retroperitoneal fibrosis
+very rare하지만 fibrosis로 인해 좁아질 수 있다.
+① Ureteric
+- calculi(stone), blood clot, sloughed papillae, cancer, external compression
+② Bladder neck
+- neurogenic bladder (기능의 상실: 할머니/당뇨),
+prostatic hypertrophy, cancer, calculi,
+blood clot (남자 BPH, 여자 cancer가 m/c)
+③ Urethra
+- Stricture, congenital valve, phimosis
+- 임상 소견: 방광이 배꼽 부위까지 과도하게 팽창하여 내원함.
+- 단계적 응급 처치:
+1차 처치: 즉시 도뇨관을 삽입하여 감압 및 소변 배출을 유도함.
+2차 처치(도뇨관 삽입 실패 시): 비뇨의학과적 수술을 하거나 18G Needle을 이용해 방광을 뚫고 소변을 배 출시킨 후 협진을 진행함.
+23p) stone하고 blot clot과 같은 구조적인 문제 때문에 생기는 것이 postrenal AKI, 뒤쪽으로 hydronephrosis가 생기면서 BUN에 비해 Cr이 더 많이 오르는 특징이 있다 23Pま
+- GFR이 떨어지기 전에 이미 tubular injury가 시작될 수 있으므로 creatinine이 오르기 전에 조기 진단할 수 있는 early biomarker(NGAL 등)를 찾으려는 연구가 진행.
+- 현재까지 임상에서 널리 사용할 만큼 specific하고 결정적인 biomarker는 아직 없음
+F. Clinical manifestation
+F. Clinical manifestation
+1) Oliguria(핍뇨 < 500ml/day) (정상: 1500ml/day) ↱ 소변이 잘 나오는 경우도 있음
+ATN initiating and maintenance 시기동안의 특징이지만 ATN의 40-50%에서는 nonoliguric!! (소변이 나옴!)
+26검) 다른 교수님 강의에서도 나왔듯이 핍뇨를 정의하는 수치는 책마다 조금씩 다릅니다
+if Oliguria > 4 weeks*( 투석 치료 진행해야 됨) 21pま
+① diffuse cortical necrosis
+② RPGN
+③ renal artery occlusion (주3번 문제로 보통 냈음.) thrombectomy를 하는 경우가 간혹 있는데 그건 거의 하지 않고 anticoagulant 준다. 고지질혈증 치료를 massive하게 해야 함
+④ renal vasculitis (ANCA확인)
+⑤ renal emboli
+⑥ superimposed volume depletion
+if Oliguria > 4 weeks*( 투석 치료 진행해야 됨) 21pま
+①diffuse cortical necrosis ②RPGN
+③renal artery occlusion (주3번 문제로 보통 냈음.) thrombectomy를 하는 경우가 간혹 있는데
+그건 거의 하지 않고 anticoaugulant 준다. 고지질혈증 치료를 massive하게 해야 함
+④renal vasculitis (ANCA확인) ⑤renal emboli ⑥superimposed volume depletion
+2) water retention
+⇨ 숨이 찰 때 ventilation보다 빠르게 투석, 이뇨제 쓰면서 적극적으로 치료한다
+: most common problem, weight gain and edema
+3) renal pain
+⇨ 거의 없지만, 있다면 stone, infection, tumor 일 때이다.
+↳ mortality ↑
+4) hematuria
+: nephritic syndrome, vascular occlusive state 일 때 이다.
+5) Infection - leading cause of morbidity and mortality
+⇨ 환자가 ARF와서 사망하는 가장 큰 원인 요새는 urea가 쌓여서 사망하지는 않는다(다 투석 돌림)
+6) Cardiovascular complication
+- volume overload, hypertension, arrhythmia, pericarditis
+7) Neurologic abnormality
+⇨ 기력이 저하되었는지, confused한지, neurogenic sym. 확인하기
+- lethargy, somnolence, confusion, disorientation, asterixis, agitation,
+myoclonic muscle twiching, generalized seizure
+8) Gastrointestinal manifestation
+anorexia, nausea, vomiting, ileus, poorly defined abdominal complaint
+- GI bleeding (10-30%) ↳ Uremic Sx.에서 가장 먼저 나타나는 것
+9) Uremic syndrome
+① anorexia, nausea, vomiting
+② nervous irritability, hyperreflexia, seizure, asterix, coma
+③ hemorrhagic signs (ecchymoses, gastric and colonic hemorrhage)
+④ pericarditis
+26) 전체적으로 거의 안 읽으시고 임상 증상만 간단히 읽으셨습니다.
+26검) uremic syndrome의 가장 전형적인 증상은 아침밥 먹으려고 할 때 울렁거리는 것
+AKI 환자가 응급실로 와서 상태가 심해 CRRT(continuous renal replacement therapy)까지 필요할 정도라면, 예후가 매우 좋지 않다는 것을 환자와 보호자에게 설명해야 한다. 서울대병원에서 발표된 연구에서도 AKI로 CRRT를 시행한 환자의 약 50%가 사망했다고 보고되었을 만큼, 사망률이 높은 중증 상태.
+G. Evaluation and Management of AKI
+(1) Diagnosis of AKI : CKD와 구분하기!
+Initial objective is to determine if renal failure is acute or chronic
+☞ CKD suggested (Chronic에서만 나타나는 증상들) 23Pま
+① anemia : Hepcidin 증가하며 철분 흡수 억제
++ tubule 쪽에 있는 EPO를 만드는 조혈모세포가 죽으면서
+② radiologic evidence of osteodystrophy 26검) ex. 골다공증
+③ bilateral small kidney <8.5cm 王Pま 주ま
+④ neuropathy
+⑤ others (ex, modestly elevated serum uric acid, phosphatase level)
+26검) intact PTH (iPTH)가 증가되어 있으면 CKD를 더 시사하는 소견임
+23p) cortex가 intact 하면 AKI거나 DM DKD. Acute 일땐, 정상크기 이거나 조금 더 큼! ( 부어서 )
+크기 작아지면 Chronic!
+☞ ESRD with normal-sized or enlarged kidney*
+王Pま주ま 25王Pま26Pま (시험에 나올 것 같다고 하셨습니다)
+(보통 작아지면 만성이지만 예외로 !!! 신장 크기가 정상인데 chronic일 경우. )
+-> amyloidosis, PCKD, diabetic glomerulosclerosis(m/c), HIV-associated nephropathy(한 번도 본 적 없음)
+26초) 교수님께서 amyloidosis라기 보다 multiple myeloma일 때 Cast Nephropathy가 생겨 M-protein이 박히며 콩팥 사이즈가 커지고 하얗게 보인다고 하셨진다고 하시으며 나중에 바꾼다고 하셨습니다.
+26검) 알고는 계세요 제가 안 내더라도 국가고시에 나오겠죠~
+(2) Laboratory findings of AKI
+1) serial measurement of serum creatinine
+: serum BUN/Cr ratio는 10 : 1이 유지되어야 하는데, > 20 : 1 인 경우 54가지
+23Pま
+王Pま 주ま
+25검) 올해는 비율 얘기는 따로 안하셨습니다. 과거피마라 회색처리 안했습니다.
+① prerenal ARF - Dehydration
+② GI bleeding
+③ hypercatabolism (ex. Liver Cirrhosis)
+④ excessive protein intake
+2) hyperkalemia, hyperphosphatemia, hypocalcemia, elevated uric acid and CPK -> rhabdomyolysis
+3) hyperuricemia (>15mg/dl) with hyperkalemia, hyperphosphatemia, increased LDH - acute urate nephropathy, tumor lysis syndrome (LDH 증가했는데 림프종)
+--> 너무 심한 경우에는 투석 시작하면서 lymphoma 치료 시작한다.
+4) wide serum anion and osmolar gap - ethylene glycol of methanol ingestion.
+5) severe anemia in absence of hemorrhage
+-> hemolysis, multiple myeloma, thrombotic microangiopathy
+6) systemic eosinophilia
+-> allergic interstitial nephritis or atheroembolic disease, polyarteritis nodosa
+26검) 그러나 eosinophilia가 없다고 AIN 배제할 수 없기 때문에 찝찝하면 조직검사를 해야 함
+7) serum amylase level
+-> rise less than twice normal
+당뇨 환자에서 eGFR이 30 mL/min/1.73㎡ 미만이면 metformin은 반드시 중단해야 한다. metformin은 신장으로 배설되는데, 신기능이 많이 떨어지면 약이 몸에 축적되어 lactic acidosis(유산산증)를 일으킬 수 있기 때문(4번 항목의 anion gap 증가와 연관)
+(3) Complication of AKI
+⇨ 1) ~ 3) 까지는 환자의 생명과 직결되는 문제이므로 바로 투석을 해줘야 된다.
+1) expansion of ECF volume
+2) hyperkalemia 25P) sinus bradycardia, AV block 있으면 먼저 calcium gluconate. 이후 인슐린 투여. 안되면 투석
+3) metabolic acidosis
+Hyperkalemia + metabolic acidosis가 있으면 가장 먼저 고칼륨을 교정해야 한다.
+고칼륨이 교정되지 않으면 심정지(cardiac arrest)로 바로 이어질 수 있기 때문
+4) hyperphosphatemia
+5) hypocalcemia
+6) anemia, prolongation of BT and leukocytosis
+7) infection* - AKI (50-90%)의 심각하고 흔한 합병증. 사망의 75% 까지 차지
+-> AKI로 인한 사망 : 1등 기저질환, 2등 감염 23ま
+면역이 줄어듦!!
+8) cardiopulmonary complication
+무분별하게 수액을 많이 주면 volume overload → 폐부종 → intubation 또는 심정지로 이어질 수 있다.
+따라서 체액 조절은 매우 신중해야 한다
+9) GI bleeding (10-30%)
+AKI → uremia → platelet dysfunction → bleeding tendency
+10) uremic synd.
+11) recovery phase : volume depletion(polyuria 때문에 주로 생김), hypernatremia, hypokalemia,
+hypomagnesemia, hypophosphatemia, hypocalcemia
+-> 이런 electrolyte의 balance를 잘 체크하면서 치료해야한다!
+26검) 58세여자환자, 81세여자환자 사례 이야기 잠깐 하셨습니다
+1. Reversible AKI
+- Effective renal perfusion(유효 신관류량) 저하나 external obstruction으로 발생한 경우 예후가 좋음
+2.
+Self-Limited AKI
+- Acute tubular necrosis도 스스로 많이 좋아짐
+3.
+Irreversible AK
+I
+- 콩팥 조직 전체에 광범위한 괴사(Necrosis)가 발생한 경우, 콩팥 세포가 죽어 재생 불가능한 상태가 됨
+(4) Treatment of AKI 23ま
+(
+1) AKI 치료의 주요한 4가지 목적 주ま 25Pま
+① 가역적인 원인을 반드시 수정
+② 추가적인 손상 예방 : hypovolemic shock이면 intrinsic하게 약을 잘못 쓰지 않는지, ACEI 같은 약물 중단
+③ 핍뇨성 신부전을 비핍뇨성 신부전으로 전환시킨다
+: oligodiuretics 잘 써주고 polyuria의 경우 6h씩 나눠서 loading을 적절히 교정한다.
+④ maintenance and recovery 시기에 대사를 촉진 시킨다 : 보존적 치료를 해주는 것
+26) 위 표 가볍게 읽고 넘어가셨습니다
+위 표(세실)는 참고만 해라. drugs 조절, volume 잘 맞추고 이뇨제 사용과 같은 큰 틀만 확인할 것.
+(2) Nonmodifiable and Modifiable Risk Factors for AKI
+26) 한 번 읽어보라고 하셨습니다
+(3) 교정 가능한 원인들을 고쳐줄 것 23ま
+① 약물 중지
+② prerenal type의 Hypovolemic, hypotensive 환자
+자
+- BP유지 위하여 a) 항고혈압약 중지 b) isotonic volume – expanding solution or Blood
+volume state보면서 진행하는 것이 좋음
+③ Accident victim with crushed extremities - isotonic saline 으로 보충! volume을 확인하며 수 리터 보충!
+④ low FeNa due to intrarenal vasoconstriction ( volume depletion 있고, vasoconstriction 있는 경우 )
+즉, 혈액부족한데 부어있고 소변이 나오지 않는 경우
+- volume challenge with 40-80 mg of furosemide
+e
+furosemide는 치료효과를 보기위해 유효혈중농도를 넘겨야하므로 Continuous IV infusion 진행
+⑤ Obstructed patient -> urologic consultation
+(4) 악화인자는 제거할 것
+① Vascular volume depletion
+a) Absolute: aggressive use of diuretics, GI fluid losses, dehydration
+b) Effective: low cardiac output, renal hypoperfusion with atheroembolic disease, ascites with liver disease, nephritic syndrome
+25검) 언급하신 내용 간략하게 정리했습니다
+환자가 소변이 잘 나온다 → 이뇨제를 끊어줘야됨. 중요!
+effective volume이 떨어지면 → 심장약 사용 고려
+② Drugs : aminoglycosides, prostaglandin synthesis inhibitors in setting of renal hypoperfusion, diuretics in dosage to cause volume depletion
+③ Obstruction
+a) Tubular : uric acid, Bence-Jones protein and so on
+b) Post-tubular : prostatic hypertrophy, necrotic papillae, ureteral stone
+④ Infections: sepsis with hypotension, urinary tract infections
+⑤ Toxins: radiographic contrast material
+⑥ Hypertensive crises
+⑦ Metabolic : hypercalcemia, hyperphosphatemia
+(5) 추가적인 손상을 예방을 위하여!
+① Avoid radiocontrast agent (ex, CT scan) : 꼭 필요한 경우인지 잘 생각해서 실시해야 함(72시간 내 반복투여X) 25Pま
+② Avoid NSAIDs, nephrotoxic antibiotics (반코마이신보다는 테이코플라닌 사용!!!)
+: 그
+냥 아프다고 막 쓰면 안 된다
+③ Drug dosage : blood level 조사하고 그에 맞춰서 용량조절이 중요하다.
+(6) General support : 매일 검사와 치료를 해준다.
+☞ conservative management without dialysis
+1) catheter 사용 최소화한다.
+2) fluid 섭취 조절 - intake of fluid: 500 ml + preceding U/O*
+- "500ml(insensible loss) + 전날 나온 소변의 양" 만큼 공급 (insensible loss : 숨쉴 때, 땀으로 배출되는 양)
+-열이 나는 환자는 fluid양을 증가 시킨다.
+3) Diet ( 저염식!! 저단백식이!! (단, 필수 아미노산은 증가), 고칼로리식이)
+26검) 간부전식은 단백질이 많고, 급성신부전식(급성신손상 식단)은 단백질을 제한함
+① sufficient calories to avoid catabolism and starvation ketoacidosis
+while minimizing production of nitrogenous waste
+☞ protein 0.6-0.8 g/kg/day, carbohydrate 100 g/day as calory
+② Na, Cl, K 줄인다.
+③ protein intake : urea를 생성시켜 BUN이 상승하게 되므로 제한해줍니다.
+: restricted to 0.8 g/kg/day (0.7-1.0g)
+④ carbohydrate (100g/day) and fat high calory ∴ 칼로리는 충분히 공급
+: ensure adequate caloric intake (35 kcal/kg/day)
+⑤ IV infusion of essential amino acid and glucose
+4) Hyperkalemia control
+5) Dialysis** : to prevent complications of acute renal failure
+필요하다고 판단될 경우 환자가 arrest 나기 전에 주저하지 말고 투석 25Pま
+6) Metabolic acidosis : s-bicarbonate > 15mmol/L or arterial pH > 7.2
+KDIGO stage 2–3 AKI 같은 중증 AKI에서는 metabolic acidosis를 적절히 교정(bicarbonate 교정)하는 것이 예후에 도움이 됨.
+7) Hypocalcemia - usually asymptomatic, calcium carbonate or gluconate if Sx
+8) Hyperphosphatemia - restriction of dietary phosphate- phosphate binding agent (aluminum hydroxide, calcium acetate, sevelamer)
+9) Hypermagnesemia - Discontinue Mg++ containing antacids
+10) Hyperuricemia- typically mild (< 15 mg/dl) - not treated with allopurinol except acute uric acid nephropathy 25검) 교수님은 10 기준으로 교정하신다고 합니다
+11) CHF - indicate volume overload use continuous AV hemofiltration
+12) Hypertension
+13) Bleeding - correction of anemia, desmopressin or conjugate estrogen
+14) Infection - prophylactic antibiotics is not effective
+15) Hypervolemia control 1) salt and water intake restriction, 2) diuretics,
+3) dopamine, 4) ultrafiltration or dialysis
+16) Hyponatremia and hypoosmolality, hypernatremia
+17) Anemia: blood transfusion and EPO
+volume depletion이 심하거나 빈혈이 심해서 hemodynamic instability가 있는 경우 즉각적인 효과가 있는 수혈이 우선.
+18) Drug use carefully
+(7) Dialysis ** 투석의 적응증
+- early dialysis: controversy
+-> 미국은 CRRT(Continuous Renal Replacement Therapy)가 비싸서 잘 안 돌리지만 우리나라는 보험 때문에 의 경우 투석 비용이 저렴하여 기 때문에 많이 돌리는 추세임
+실제로 효과는 거의 없다, 하지만 혈액학적으로 불안정하기 때문에 시행하는 것. 했다고 손해는 아님.
+- indicated in maintenance phase 투석적응증
+① severe hyperkalemia : > 6.5 mEq/L after treatment
+② severe metabolic acidosis : HCO3 < 10 mEq/L after bicarbonate therapy
+25검) HCO3 낮으면 hyperventilation상태(CO2를 날리기 위해). Acc. muscle을 쓰기 때문에 환자가 숨 쉬기 힘들다. Intubation하고 투석 해야됨
+자신 있으면 다음날 돌려도 됨
+③ hypervolemia - pulmonary edema – 폐가 xray에서 하얗게보임
+④ progressive azotemia : BUN > 100, Cr > 10 mg/dl
+⑤ encephalopathy, seizure, bleeding diathesis, pericarditis, uremic enteropathy
+- absolute indication* 21pま23pま
+1) symptoms and sign of uremia
+2) management of refractory hypervolemia, hyperkalemia, acidosis
+26) 교정이 안되면 사망률 높음(빅5 병원 기준 30일 이내 사망률이 50~60%)
+(8) Other specific therapy
+Acute intrinsic renal failure
+☞ no specific therapy in ischemic and nephrotoxic AKI
+1) AGN & vasculitis
+-> glucocorticoid, alkylating agent, plasmapheresis
+plasmapheresis는 HUS, TTP 등에서 제한적으로 쓰이고 적응증이 많지 않음. 명확한 적응증이 되면 적극적으로 시행
+2) malignant hypertensive nephroscilerosis, toxemia of pregnancy, other vascular disease
+-> aggressive control of systemic arterial Pr
+2. Postrenal azotemia - 비뇨기과 가라
+PCN 삽입 또는 Foley catheter 삽입 → 막힌 것을 빨리 풀어주는 것이 가장 중요
+- urologic and radiologic method
+- diuresis for several days following relief of obstruction
+<Case 5>
+그냥 읽고 넘어가셨습니다.
+H. Contrast induced AKI
+H. Contrast induced AKI
+26pf) 이 질환의 contrast : CT contrast를 의미
+26) MRI contrast는 gadolinium based contrast라서 AKI도 일으키지 않고 들어가는 양도 적음
+(1) Contrast induced acute kidney injury (CI-AKI)
+- CM 노출 후 7일 이내에 serum creatinine이 50% 이상 증가
+- 또는 48시간 이내에 ≥ 0.3 mg/dL 증가
+- 또는 urine output이 0.5 ml/kg/hr 미만으로 6시간 이상 지속
+(2) Risk factors
+- CI-AKI의 위험도는 patient-related factor와 procedure-related factor에 의해 영향
+- Preexisting CKD는 가장 중요한 위험 인자
+- STEMI 환자가 PCI를 시행받는 경우 위험도 증가
+- Contrast volume이 많을수록 (>350 ml 또는 >4 ml/kg) 위험 증가
+- 72시간 이내에 반복 투여 시 위험 증가
+CI-AKI risk factor로 밑줄쳐진 부분 읽고 넘어가셨습니다.
+(3) CI-AKI의 기전 및 Treatment 23ま25ま
+-▲ 주요 기전 (완전히 다 증명된 것은 아님)
+: Contrast media는 신장에서 여과되지만 재흡수되지 않는다. 반면 물은 재흡수되기 때문에, 세뇨관 안에 contrast가 농축되면서 tubular fluid viscosity 증가→ tubular obstruction 발생→ tubular cell 손상 (apoptosis, necrosis) → Hydration 필요!!
+26검) 사실 심장이 한 번 박출하면 콩팥으로 20-25%가 가기 때문에, 바로 투석을 해도 많이 걸러지지 않음. 예방할 수 있는 건 hydration이 유일하다.26검) viscosity가 증가하여 손상된다는 일종의 가설이라고 하셨습니다.
+▲- Prevention and Treatment - 오른쪽 표 25王Pま
+: 가장 중요하고 근거 있는 방법은 Hydration only. 충분한 isotonic fluid (0.9% normal saline
+또는 isotonic bicarbonate 차이 없음) 공급을 통한 희석이 중요. oral이 아닌 IV로 투여.
+226) 위 표에 언급된 여러 approaches들을 언급하시면서 효과적이라고 증명된 건 hydration 뿐이라고 강강조하셨습니다.
+NAC, Statins, SGLT2i(오히려 손상 가능), Vitamin C, Theophylline 전부 실패했다고 강조하셨습니다.
+-▲ hydration 방법 (Chosun university hospital protocol) 23ま25ま
+: ➊ Isotonic fluid (NEJM protocol)
+: 0.9% Normal saline 1 ml/kg/hr을 시술 전 12시간 + 후 12시간,
+그러나 외래 환자를 12시간 수액 주는 건 현실적으로 어렵다.
+→ ➋ →Isotonic sodium bicarbonate (JAMA RCT protocol프로토콜 사용)
+:, 5DW 4500 ml + NaHCO₃ 4 amp , 시술 전 3 ml/kg/hr × 1시간과 시술 후 1 ml/kg/hr × 6시간으로 짧은 시간 안에 충분히 volume expansion 해주는 방식
+26검) 물론 hypocalcemia, hypokalemia, metabolic alkalosis가 있으면 bicarbonate protocol로 하기는 어려움
+I. Rhabdomyolysis (=횡문근융해증) 25ま
+<CASEase ６>＞
+26) 위 환자는 Rhabdomyolysis. 겨울철 노인분들이 전기장판에서 장시간 움직이지 않으면 몸이 안움직이시면서 소변이 잘 안나온다고 내원. 압박+열손상으로 seasonal하게 rhabdomyolysis가 자주 발생할 수 있음
+중요 point : 소변에 Blood는 4+인데, 실제로 RBC는 거의 보이지 않는다. (myoglobin 때문) → Rhabdomyolysis 21Pま
+(1) 기전
+• striated skeletal muscle의 breakdown으로 인해 세포 내용물이 혈액으로 유리되는 상태
+• 임상적으로는 acute neuromuscular weakness, dark urine, 그리고 serum CK ≥ 2000 U/L 상승이 특징
+<Mechanism>
+• Renal vasoconstriction and ischemic tubular injury, cast formation, and myoglobin-induced direct tubular toxicity.
+• Acellular, red-brown-pigmented casts result from the precipitation of myoglobin with Tamm-Horsfall proteins when the tubular concentration of myoglobin is increased and the urinary space is acidic.
+• These casts cause kidney injury by tubular obstruction, which eventually leads to a reduction in GFR.
+• Finally, while the exact mechanisms are not known, myoglobin is felt to be a direct tubular toxin through some combination of lipid peroxidation, inflammation, and oxidative injury
+근육 파괴 → myoglobin 침전 + 혈관수축 → tubule 막힘 → GFR 감소 → AKI로 이어질 수 있음 Direct tubular toxin, Lipid peroxidation, Inflammation,Oxidative injury,등을 통해 추가적으로 세뇨관을 손상시킬 것으로 생각됨. Rhabdomyolysis로 AKI가 생겼는지로 입원 여부를 구분한다.(랍도 중 AKI 있으면 입원/없으면 입원X)
+(2) 원인 21pま빨간부분 뿐만아니라 파란부분까지 강조하셨습니다.
+① 근육 손상 : 외상, electric shock, hypothermia, 고체온증, 일사병
+② 과도한 근육 운동(m/c) ; 경련발작, delirium tremens, 운동 21Pま (레그프레스 & 스피닝)
+③ 근육 허혈 : 지속적인 압박(혼수), 큰혈관 압박 (thrombosis, embolism, dissection)
+④ 대사성 질환 : hypokalemia, 저인산혈증, DKA, hypo- hypernatremia
+⑤ 감염 : influenza, infectious mononucleosis, legionnaire, tetanus
+⑥ 독소 : 알코올, ethylene glycol, toluene, snake and insect bite
+⑦ 약제 : amphetamine, heroin, salicylate overdose, 코카인,
+HMG-CoA reductase inhibitor :LFT 상승 (statin제제 – lovastatin 25Pま) 23pま 21Pま, fibrates
+25검) Statin은 Rhabdomyolysis 생기면 다시 쓰면 안됩니다
+⑧ 면역 질환 : polymyositis, dermatomyositis 25Pま
+: 횡문근융해증인데 뭔가 원인이 없을 경우 생각! 이 경우에는 류마티스내과로 전과
+26) 젊은사람 중 뭔가 이유모를 심하지않은 횡문근융해증일 때 면역질환 의심하고
+MRI, biopsy 통해 확진 가능
+26) 위 그림에서 cause of rhabdomyolyosis로 trauma, statin(특히 cyclosporine 함께투여시), alcohol 언급하셨습니다.
+(3) AKI 유발 기전
+① Myoglobin이 intrarenal oxidative stress 유발 -> tubular injury -> intratubular cast 형성
+: hypovolemia(이때 막힌 걸 뚫어준 다는 생각으로 hydration) or acidosis 시 악화
+② cell free myoglobin: NO bioactivity -> intrarenal vasoconstriction & ischemia
+(4) 임상증상 대부분 무증상
+- muscle weakness, pain, swelling, cramps, 일부 무증상-> 대개 self limiting​
+- 심한 경우 swelling에 의한 혈관, 신경 압박되어 compartment syndrome - fasciotomy
+​- extramuscular complication- metabolic abnormality, AKI
+(5) 종류 26) 올해는 넘어가셨습니다.
+① Pure exertional rhabdomyolysis: 순수하게 운동 외 별다른 유발인자 없음.
+- CK elevation, marked myoglobinuria, CK증가는 수 일 - 수 주 내 정상화
+- Volume contraction이나 renal failure가 없는 한, 심한 rhabdomyolysis로 진행안함
+② Genetically transmitted defect: recurrent rhabdomyolysis event, FHx
+- ATP의 생성에 관여하는 효소 부족으로 운동 중 ATP가 고갈되어 발생.
+- Carnitine palmitoyltransferase deficiency, myophosphorylase deficiency.
+일반적인 횡문근융해증은 근육 세포가 깨지면서 핵산이 배출되므로 혈중 요산 수치가 올라가는 것이 정상. rhabdomyolysis인데 uric acid가 낮다면 단순 운동 때문이 아닌 유전성 renal hypouricemia 의심하고 유전자 검사 시행. 25검) 교과서 내용으로 생각(?)해보라고 하셨습니다.
+③ Nonhereditary, nonexertional rhabdomyolysis
+- Drugs, toxins, infection 등에 의한 rhabdomyolysis
+: 그 자체로 또는 운동과 함께
+- 가장 흔한 원인: alcoholics나 cocaine 사용자가 운동하는 경우.
+- Hyperuricemia, hyperkalemia, hypocalcemia 동반: myoglobinuric AKI에서 흔함. 23pま
+(rhabdomyolysis 기전) - Intracellular ca2+ 증가
+(6) 진단 王ま 주ま
+1) 요검사: 요 잠혈 반응 양성이면서 RBC가 보이지 않는 경우
+- Heme을 포함하고 있는 적혈구 외 다른 물질, myoglobinuria or hemoglobinuria
+2) 혈액검사:
+- increased Cr (BUN/Cr <5), BUN보다는 Cr이 많이 뜀
+- Hyperphosphathemia (released from muscle)
+- Hypocalcemia (d/t ectopic calcification) -> 유일하게 떨어지는 것
+- Hyperuricemia(이 경우엔 조금 위험한 case), hyperkalemia (d/t cellular damage)
+- CPK ↑myoglobulin ↑ : 거의 이거로 진단
+26검) myoglobulin이 먼저 떨어지고 CPK가 나중에 떨어짐
+26검) 찾아보니 혈중 myoglobulin의 농도는 빠르게 오르고 빠르게 떨어지기 때문에, 실제로 신장에 손상을 주는 myoglobulin보다 CPK를 진단에 더 잘 이용한다고 합니다.
+3) Tc-99m medromnate bone scanning (보이는 근육이 손상된 곳이다) – 확진 23pま
+원래는 bone, kidney, bladder만 보여야 정상인데, muscle이 bone scan에 의하여 보인다
+원래 bone scan에서 bone, kidney, bladder가 나와야 정상
+비정상적으로 양쪽 thigh m.이 보임 (최근 m/c 한 원인: 남 – leg press, 여 – spinning)
+(7) 치료
+1) Pure exertional rhabdomyolysis
+: metabolic finding 없으면 물 많이 마시고 추적관찰(massive hydration) 23pま
+26) API까지 오지 않으면 퇴원해도됨 API까지 오면 입원
+2) Myoglobinuric acute renal failure
+① Aggressive and early intravenous fluid therapy : urine>200ml/hr, isotonic saline 23pま
+② Urine alkalization : myoglobin, hemoglobin, uric acid등은 alkali urine에 잘 녹음 -> 잘 안 함
+26검) 강의안엔 urine pH 6-7, serum pH < 7.5가 target이라고 써있습니다
+오히려 Electrolyte imbalance가 생기기 때문에 controversial함
+③ Hypocalcemia : 대개 추적관찰
+: IV calcium-hypokalemia Sx이 심하거나,심한 hyperkalemia가있는 경우에만 사용
+④ Ectopic calcification
+: 회복시, diuretic phase에서 hypercalcemia 발생- 대개 self-limited
+(8) 치료 및 예방
+1. Prevent continued muscle damage
+2. Fluid replacement
+• isotonic solutions such as 0.9% normal saline at a rate to maintain urine output above 200 mL/hr is
+advisable.
+3. Urine alkalinization – controversial 25검) 그냥 hydration이 낫다고 하십니다.
+• proposed to reduce precipitation of myoglobin in the renal tubule
+• however, the potential adverse outcomes of worsened hypocalcemia and calcium-phosphate
+deposition in the kidney limit the advisable use of alkaline fluids.
+4. Dialysis – if necessary
+5. Fasciotomy – relief of compartment syndrome
+전부 언급하셨습니다.
+J. Acute uric acid nephropathy = Tumor lysis syndrome
+항암치료 후..
+(1) Hyperuricemia, hyperkalemia, hyperphosphatemia, lactic acidosis, hypocalcemia 23Pま,25Pま26Pま (꼭 알고있으라고 하셨습니다) 다 오르고 Ca만 감소
+림프종처럼 종양 burden이 큰 환자는 항암 시작 전부터 TLS가 발생 가능. 암세포가 깨지며 방출된 대량의 인산이 칼슘과 결합해서 저칼슘혈증 발생. 이 상태에서 항암 치료를 강행하면 전해질 폭발(K, P 급증)로 인해 치명적인 부정맥이나 신부전이 올 수 있어서 중환자실에서 CRRT 안정화시킨 후, 신장 기능을 확보한 상태에서 Chemotherapy 진행.
+⤷ 조선대병원은 현재 불가능
+(2) Dx : uric acid to creatinine ration in urine > 1 - 진단에 필수적
+(3) Tx
+1) Hydration and diuresis
+2) Urine alkalization (필수)
+3) Allopurinol 23pま
+26검) allopurinol은 임상적으로 증명이 되었지만 rasburicase는 증명되지 않아서 allopurinol을 쓰는 게 맞다. 그러나 allopurinol은 Stevens-Johnson syndrome 위험이 있다...
+4) Dialysis : K>6.0 mEq/L, s-uric acid>10 mg/dL 안되면 투석
+s-Cr>10 mg/dL, s-P>10 mg/dL, symptomatic hypocalemia present
+-> 암세포 깨지면서 uric acid 증가/ 림프종에서 많이 생긴다
+기출문제
+2025년 기출문제 (윤영민 교수님은 25년도와 23년도만 출제하셨습니다)
+86
+45세 당뇨병성신증환자가 당뇨족으로 조영제 ct 시행하려고 한다. 환자의 혈청 크레 아티닌은 2.0mg/l이다. 이 환자에서 조영제 연관 급성 신손상을 예방 할 수 있는 방법은?
+① ct 검사 전/후 만니톨
+② ct 검사 전/후 ACEi 투약
+③ ct 검사 전/후 이뇨제 투약
+④ ct 검사 전/후 등장성수액 투약
+⑤ ct 검사 전/후 24시간 금식 유지
+조영제 연관 급성 신손상을 예방 할 수 있는 가장 중요하고 근거 있는 방법은 isotonic fluid(0.9% normal saline)을 통한 수분 공급입니다.
+(3) CI-AKI의 기전 및 Treatment
+- 주요 기전 - 왼쪽 그림 (완전히 다 증명된 것은 아님)
+: Contrast media는 신장에서 여과되지만 재흡수되지 않는다. 반면 물은 재흡수되기 때문에, 세뇨관 안에 contrast가 농축되면서 tubular fluid viscosity 증가→ tubular obstruction 발생→ tubular cell 손상 (apoptosis, necrosis) → Hydration 필요!!
+- Prevention and Treatment - 오른쪽 표 25王Pま 시험 출제!
+: 가장 중요하고 근거 있는 방법은 Hydration only. 충분한 isotonic fluid (0.9% normal saline
+또는 isotonic bicarbonate 차이 없음) 공급을 통한 희석이 중요. oral이 아닌 IV로 투여.
+위 표에 언급된 여러 approaches들을 언급하시면서 효과적이라고 증명된 건 hydration 뿐이라고 강조하셨습니다.
+- hydration 방법 (Chosun university hospital protocol) 23ま
+: 0.9% Normal saline 1 ml/kg/hr을 시술 전 12시간 + 후 12시간, 외래 환자를 12시간 수액 주는 건 현실적
+으로 어렵다.
+→Isotonic sodium bicarbonate 프로토콜 사용, 5DW 4500 ml + NaHCO₃ 4 amp , 시술 전 3 ml/kg/hr × 1시간과 시술 후 1 ml/kg/hr × 6시간으로 짧은 시간 안에 충분히 volume expansion 해주는 방식
+pre-renal acute kidney injury를 시사하는 소견은 FeNa 0.5% (FeNa<1) 뿐입니다. 자세한 수치의 경우 관련이론의 표 참고해주세요. 환자의 volume state를 평가할 때는 겨드랑이 보다 JVP를 평가하며 탈수인 경우 건조한 겨드랑이가 관찰됩니다.
+(5) 가장 중요하고 꼭 암기해야 하는 Indices 王王Pま 주ま 23ま 25Pま
+25 초) 저희 학번에서는 그닥 강조하는 느낌은 아니셨습니다만 반복되는 내용이라 피마 달아두겠습니다.
+오늘 수업에서 가장 중요한 내용. 표 내용, 숫자까지 꼭꼭꼭 외워야 합니다!!
+FENa 공식 다시 언급, FENa < 1% → prerenal 의심
+Urine Na < 30 mEq/L → 볼륨 떨어져 있나 생각, Urine Na 높으면 → ATN 가능성
+교수님은 환자의 volume state(vascular volume)를 신체진찰로 평가할 때 JVP(jugular venous pressure)를 가장 유용한 지표로 꼽는다. 25Pま(여러 번 얘기하심)
+- 많이 올라오면 volume overload, 거의 안 보이면 volume depletion
+25검) 겨드랑이도 많이 확인하는 부위이지만 교수님은 JVP가 가장 좋다고 하셨습니다.
+1) Fraction excretion of sodium <1%
+2) urine sodium concentation <10(mmol/L)
+3) urine creatine to plasma creatine ratio >40
+4) urine urea nitrogen to plasma urea nitrogen ratio >8
+5) urine specific gravity >1.020
+6) urine osmolality >500(mosmol/kg H2O)
+7) plasma BUN/creatine ratio >20
+8) renal failure index <1
+9) urinary sediment Hyaline casts
+88
+환자가 신기능 감소로 내원하여 원인 질환 감별 위해 신장조직검사를 시행 예정이다. 신장초음파에서 양측신장 특이소견 없었다. 환자에게 어느 부분에서 조직검사한다고 설명하겠는가?
+① Left kidney lower pole
+② Left kidney upper pole
+③ Right kidney lower pole
+④ Right kidney upper pole
+⑤ Left kidney mid pole
+Kidney biopsy는 초음파를 보며 신장의 왼쪽 아래쪽 cortex(하극 posterior cortex)에서 시행합니다. 그 부위가 큰 혈관이 비교적 적어서 출혈 위험이 덜하기 때문입니다. 전세계 어딜 가나 같은 부위를 찌른다고 하셨지만 강조하지는 않으셨던 것 같습니다...
+(2) kidney biopsy
+• AKI의 원인이 명확하지 않거나, 경과가 2–3주 이상으로 길어지거나, heavy proteinuria 및/또는 persistent hematuria가 동반되는 경우 kidney biopsy를 보통 고려. 25P) CKD라면 유전자검사도 필요
+• 대부분의 nephrologist는 AKI의 원인에 확신이 없거나, kidney injury의 원인이 불분명(obscure etiology)할 때 biopsy를 시행.
+• Minor complications
+→ hematuria, 그리고 약 15%에서 관찰되는 arteriovenous fistulae 형성
+→ 20%–86%에서 발생하는 perinephric hematoma 25P) 많이 발생. Ex)Biopsy 2주 후 등이 뻐근하다
+• Major complications
+→ 약 2%–8%에서 발생하며, 수혈이 필요한 경우, 출혈을 멈추기 위한 시술이 필요한 경우, 그리고 요로 폐색(urinary tract obstruction)을 포함.
+→ 그럼에도 불구하고, 임상적으로 판단한 AKI 진단이 ATN과 일치하지 않는 경우에는 kidney biopsy를 고려.
+kidney biopsy의 가장 major complication인 출혈이 생기면 콩팥이 capsule로 싸여 있어 피가 차면 심한 통증이 생기고 embolization 같은 시술이 필요할 수 있다. 과거에는 이런 색전술이 발달하지 않아 nephrectomy를 하거나 심지어 사망하는 경우도 있었지만 정확한 원인 진단을 위해서는 biopsy가 필요하다.
+초음파로 보면서 신장의 왼쪽 아래쪽 cortex(하극 posterior cortex)를 찌른다. 그 부위가 큰 혈관이 비교적 적어서 출혈 위험이 덜하기 때문. 25P) 전세계 어딜 가나 같은 부위를 찌른다
+25검) 오른쪽 초음파 사진에서 parenchyma를 둘러싸고 있는 빨간 선이 cortex입니다. 정상 콩팥에서는 cortex가 까맣고 예쁘게(?) 보여야 합니다. 만약 cortex가 하얗거나 울퉁불퉁하면 CKD, ESRD로 진행됐다고 생각할 수 있습니다
+급성 신손상의 표지자로 KIM, NGAL 등이 있으며 NGAL이 임상에서 자주 이용됩니다. 조선대 병원에서도 검사하고 있다고 합니다. 다음 수업시간에 급성 신세뇨관 손상의 표지자로도 언급하셨습니다.
+(4) Early biomarkers of AKI 22ま
+• KIM-1
+• Neutrophil gelatinase–associated lipocalin (NGAL) : 조선대병원에서 검사함 25Pま
+• Tissue inhibitor of metalloproteinase 2 (TIMP-2)
+• Insulin-like growth factor binding protein 7 (IGFBP7)
+• Interleukin 18
+NGAL은 Proximal tubule 손상 시 조기에 상승하는 AKI의 조기 biomarker로 blood NGAL과 urine NGAL 중 urine이 더 의미가 있다. 검사 비용이 높고 예후를 완전히 예측하는 지표는 아니다. 조선대병원에서 하는 검사이기 때문에 알아둘 것!
+<2020년 신요로계학 기출>
+11
+다음 중 세뇨관성 단백뇨를 측정할 수 있는 검사가 아닌 것은?
+① N-acetyl-β-D-glucosaminase (NAG)
+② β-lipoprotein
+③ Kidney injury molecule-1 (KIM-1)
+④ α1-microglobulin
+⑤ Neutrophil gelatinase associted lipocalin (NGAL)
+답 : ②
+<2018년 신요로계학 기출>
+54
+검사단백뇨에서 틀린 설명은?
+① 정상소변에서 총단백량은 <150mg/day이다.
+② 사구체성 단백뇨증은 심한 단백뇨 (>3-4/day)를 보인다.
+③ 비선택석 사구체성 단백뇨증은 알부민등과 함깨 고분자량 단백이 소변에 보인다.
+④ kidney injury molecule-1(KIM-1)이나 neutrophil gelatinade associated lipocalin(NAGAL)은 만성 신장손장 지표로 사구체 손상을 의미한다.
+⑤ 세뇨관성 단백뇨는 저분자량 단백이 재흡수되지 못하고, 소변으로 나오는데 대표적 단백으로는 α1 microglobulin과 retinol binding protein이 있다.
+답 : ④
+33. 검사단백뇨(proteinuria)에서 틀린 설명은?
+⓵ 정상 소변에서 총 단백량은 <150mg/day이다.
+⓶ 사구체성 단백뇨증은 심한 단백뇨 (>3-4/day)를 보인다.
+⓷ 비선택적 사구체성 단백뇨증은 알부민등과 함께 고분자량 단백이 소변에 보인다.
+⓸ kidney injury molecule-1(KIM-1)이나 neutrophil gelatinase associated lipocalin(NAGAL)은 만성 신장손상 지표로 사구체 손상을 의미한다.
+⓹ 세뇨관성 단백뇨는 저분자량 단백이 재흡수되지 못하고, 소변으로 나오는데 대표적 단백으로는 α1-microglobulin과 retinol binding protein 이다.
+정답 : 4
+90
+24세 여자가 기력저하로 내원하였다. 1주일 전부터 과도한 운동을 시작하였다고
+한다. 양쪽 허벅지에 압통이 있었다. 검사 결과는 다음과 같다. 가장 먼저 해야 할 치료는?
+혈청 크레아티닌 1.7mg/dL, 크레아티닌 포스포키나아제(CPK) 54,000
+① 금식
+② 푸로세미드 투약
+③ 등장성 수액 투여
+④ 농축 적혈구 수혈
+⑤ N-아세틸시스테인 투약
+Rhabdomyolysis로 인해 intrinsic renal AKI가 발생할 수 있습니다. 과도한 운동을 하였고 혈청 크레아티닌이 상승하였고 특히 CPK가 상승한 소견을 통해 횡문근 융해증을 진단할 수 있습니다. 횡문근 융해증의 치료는 등장성 수액을 통한 aggressive and early fluid therapy입니다.
+I. Rhabdomyolysis( =횡문근융해증 )
+<CASE６＞
+위 환자는 Rhabdomyolysis. 겨울철 노인분들이 전기장판에서 장시간 움직이지 않으면 몸이 안움직이시면서 소변이 잘 안나온다고 내원. 압박+열손상으로 seasonal하게 rhabdomyolysis가 자주 발생할 수 있다.
+중요 point : 소변에 Blood는 4+인데, 실제로 RBC는 거의 보이지 않는다. (myoglobin 때문) → Rhabdomyolysis 21Pま
+(1) 기전
+- striated skeletal muscle의 breakdown으로 인해 세포 내용물이 혈액으로 유리되는 상태
+임상적으로는 acute neuromuscular weakness, dark urine, 그리고 serum CK ≥ 2000 U/L 상승이 특징
+<Mechanism>
+• Renal vasoconstriction and ischemic tubular injury, cast formation, and myoglobin-induced direct tubular toxicity.
+• Acellular, red-brown-pigmented casts result from the precipitation of myoglobin with Tamm-Horsfall proteins when the tubular concentration of myoglobin is increased and the urinary space is acidic.
+• These casts cause kidney injury by tubular obstruction, which eventually leads to a reduction in GFR.
+• Finally, while the exact mechanisms are not known, myoglobin is felt to be a direct tubular toxin through some combination of lipid peroxidation, inflammation, and oxidative injury
+근육 파괴 → myoglobin 침전 + 혈관수축 → tubule 막힘 → GFR 감소 → AKI로 이어질 수 있다. Direct tubular toxin, Lipid peroxidation, Inflammation,Oxidative injury,등을 통해 추가적으로 세뇨관을 손상시킬 것으로 생각됨. Rhabdomyolysis로 AKI가 생겼는지로 입원 여부를 구분한다.(랍도 중 AKI 있으면 입원/없으면 입원X)
+(2) 원인 21pま빨간부분 뿐만아니라 파란부분까지 강조하셨습니다.
+① 근육 손상 : 외상, electric shock, hypothermia, 고체온증, 일사병
+② 과도한 근육 운동(m/c) ; 경련발작, delirium tremens, 운동 21Pま (레그프레스 & 스피닝)
+③ 근육 허혈 : 지속적인 압박(혼수), 큰혈관 압박 (thrombosis, embolism, dissection)
+④ 대사성 질환 : hypokalemia, 저인산혈증, DKA, hypo- hypernatremia
+⑤ 감염 : influenza, infectious mononucleosis, legionnaire, tetanus
+⑥ 독소 : 알코올, snake and insect bite
+⑦ 약제 : amphetamine, heroin, salicylate overdose, 코카인,
+HMG-CoA reductase inhibitor :LFT 상승 (statin제제 – lovastatin 25Pま) 23pま 21Pま, fibrates
+25검) Statin은 Rhabdomyolysis 생기면 다시 쓰면 안됩니다
+⑧ 면역 질환 : polymyositis, dermatomyositis 25Pま
+: 횡문근융해증인데 뭔가 원인이 없을 경우 생각! 이 경우에는 류마티스내과로 전과
+25검) 젊은사람 중 뭔가 이유모를 심하지않은 횡문근융해증일 때 면역질환 의심가능
+MRI, biopsy 통해 확진 가능
+(3) AKI 유발 기전
+① Myoglobin이 intrarenal oxidative stress 유발 -> tubular injury -> intratubular cast 형성
+: hypovolemia(이때 막힌 걸 뚫어준 다는 생각으로 hydration) or acidosis 시 악화
+② cell free myoglobin: NO bioactivity -> intrarenal vasoconstriction & ischemia
+(4) 임상증상 대부분 무증상
+- muscle weakness, pain, swelling, cramps, 일부 무증상-> 대개 self limiting​
+- 심한 경우 swelling에 의한 혈관, 신경 압박되어 compartment syndrome- fasciotomy
+​- extramuscular complication- metabolic abnormality, AKI
+(5) 종류
+① Pure exertional rhabdomyolysis: 순수하게 운동 외 별다른 유발인자 없음.
+- CK elevation, marked myoglobinuria, CK증가는 수 일 - 수 주 내 정상화
+- Volume contraction이나 renal failure가 없는 한, 심한 rhabdomyolysis로 진행안함
+② Genetically transmitted defect: recurrent rhabdomyolysis event, FHx
+- ATP의 생성에 관여하는 효소 부족으로 운동 중 ATP가 고갈되어 발생.
+- Carnitine palmitoyltransferase deficiency, myophosphorylase deficiency.
+일반적인 횡문근융해증은 근육 세포가 깨지면서 핵산이 배출되므로 혈중 요산 수치가 올라가는 것이 정상. rhabdomyolysis인데 uric acid가 낮다면 단순 운동 때문이 아닌 유전성 renal hypouricemia 의심하고 유전자 검사 시행. 25검) 교과서 내용으로 생각(?)해보라고 하셨습니다.
+③ Nonhereditary, nonexertional rhabdomyolysis
+- Drugs, toxins, infection 등에 의한 rhabdomyolysis
+: 그 자체로 또는 운동과 함께
+- 가장 흔한 원인: alcoholics나 cocaine 사용자가 운동하는 경우.
+- Hyperuricemia, hyperkalemia, hypocalcemia 동반: myoglobinuric AKI에서 흔함. (rhabdomyolysis 기전)- Intracellular ca2+ 증가
+(6) 진단 王ま 주ま
+1) 요검사: 요 잠혈 반응 양성이면서 RBC가 보이지 않는 경우
+- Heme을 포함하고 있는 적혈구 외 다른 물질, myoglobinuria or hemoglobinuria
+2) 혈액검사:
+- increased Cr (BUN/Cr <5), BUN보다는 Cr이 많이 뜀
+- Hyperphosphathemia (released from muscle)
+- Hypocalcemia (d/t ectopic calcification) -> 유일하게 떨어지는 것
+- Hyperuricemia(이 경우엔 조금 위험한 case), hyperkalemia (d/t cellular damage)
+- CPK ↑myoglobulin ↑ : 거의 이거로 진단
+3) Tc99m medromate bone scanning (보이는 근육이 손상된 곳이다) – 확진 23pま
+원래는 bone, kidney, bladder만 보여야 정상인데, muscle이 bone scan에 의하여 보인다
+원래 bone scan에서 bone, kidney, bladder가 나와야 정상
+비정상적으로 양쪽 thigh m.이 보임 (최근 m/c 한 원인: 남 – leg press, 여 – spinning)
+(7) 치료
+1) Pure exertional rhabdomyolysis
+: metabolic finding 없으면 물 많이 마시고 추적관찰(massive hydration) 23pま
+2) Myoglobinuric acute renal failure
+① Aggressive and early intravenous fluid therapy : urine>200ml/hr, isotonic saline ま23pま
+② Urine alkalization : myoglobin, hemoglobin, uric acid등은 alkali urine에 잘 녹음 -> 잘 안 함
+오히려 Electrolyte imbalance가 생기기 때문에 하지 않는다.
+③ Hypocalcemia : 대개 추적관찰
+: IV calcium-hypokalemia Sx이 심하거나,심한 hyperkalemia가있는 경우에만 사용
+④ Ectopic calcification
+: 회복시, diuretic phase에서 hypercalcemia 발생- 대개 self-limited
+22년 56번 문제와 관련된 내용입니다. 경피적 신장 조직검사를 하지 않아도 되는 경우는 CKD with small kiney 와 classic diabetic nephropathy 두 경우입니다. 관련 기출 확인해주세요.
+25검) 윤영민 교수님 문제라고 되어있지만 번호상으로나 내용상으로나 정종훈 교수님 문제같습니다. 7번 학습부 22페이지 내용 첨부합니다. biopsy 안해도 되는 두 가지는 CKD with small kidney, classic diabetic nephropathy입니다. 답은 3번입니다. 본 학습부 16페이지에도 biopsy 금기 내용 있긴 합니다.
+(8) Renal Biopsy in AKI 21Pま
+- 기본적으로는 하지 않지만 특별한 치료를 하기 위해 진단이 필요한 경우 하게 됩니다.
+(1) 5가지 암기!! indicated in
+GN(사구체신염), vasculitis, HUS(용혈성 요독성: 조직검사로 진단 후 eculizumab),
+TTP(혈전성 혈소판감소성 자반증. 의식이 없어서 조직검사 불가), AIN (알레르기 간질성 신염)
+*Indication of renal biopsy in AKI
+1) no obvious cause of AKI
+2) either extrarenal clinical evidence or a history of systemic disease
+3) heavy proteinuria and persistent hematuria
+4) marked hypertension in the absence of volume
+5) prolonged (> 2-3 weeks) oliguris
+6) anuria in the absence of obstructive uropathy
+-> 잘 모르겠으면 biopsy 하는게 맞습니다.
+23PまTEST 콩팥생검 사진. 오른손잡이는 Lt. Low 하게 들어간다. kidney sono를 보면서 들어간다. 콩팥은 캡슐로 둘러쌓여 있기 때문에 출혈이 있으면 묵직하게 아프다고 함-> 초음파로 혈종 확인. 심하면 angio CT. arteriovenous malformation 있으면 혈뇨가 철철나옴: 혈뇨가 나오면 조직검사함.
+* Kidney biopsy in AKI
+- pre & post-renal failure가 배제되고 azotemia의 원인이 불분명할 때
+- Ischemia, nephrotoxic injury가 아닌 specific treatment에 반응하는 경우
+특별한 치료 (ATIN은 완전히 치료법이 달라짐. 스테로이드 사용 유무 변화.)
+1) anti-GBM disease (혈장교환술 해야 함, 7회 이상 하고 치료)
+2) necrotizing GN
+3) HUS/TTP
+4) allergic interstitial nephritis
+-> 뭔가 치료가 바뀔 것 같으면 조직검사를 실시한다.
+* Biopsy 금기
+하나의 kidney (잘못하면 바로 투석행, 꼭 필요한 경우가 아니라면 안 한다)
+협조하지 않는 환자 (6시간 반듯이 누워있을 수 있는 사람)
+Diastolic BP > 90mmHg (큰 문제는 아니다)
+Platelet < 60,000 mm3
+PT > 3 sec from control
+Prolonged bleeding time
+--> 수혈하고 교정한 후에 진행한다
+<22기출>
+56
+다음 중 신조직생검을 하지 않아야 하는 경우가 아닌 것은?
+① 24시간 뇨 protein 5g/24hr인 환자
+② Single kidney
+③ BP 160/130mmHg
+④ 정신 이상으로 협조적이지 않은 만성 신질환 환자
+⑤ Platelet < 30000
+답: ①
+103. 다음 질환 중 일반적으로 신장 조직검사가 필요하지 않는 경우는? ⓸
+⓵ RPGN without serologic diagnosis
+⓶ Nephrotic syndrome in adult onset
+⓷ Unexplained acute renal failure
+⓸ Classic Diabetic nephropathy with retinopathy
+⓹ SLE with renal involvement
+91. 다음 중 일반적으로 신장 조직검사가 필요하지 않는 경우는?
+① 20년 지속된 당뇨병성 신증에서의 신기능 장애
+② 5주간 지속되는 급속 신부전 상태
+③ 성인에서 발생한 신증후군
+④ 신장 이식환자에서 발생한 급성 신부전
+⑤ SLE 환자에서 발생한 심한 단백뇨
+답 : ①
+12-94) 다음 중 신장 조직검사가 일반적으로 진단에 도움이 되지 못하는 경우는?
+① RPGN
+② Diabetic nephropathy with retinopathy, neuropathy
+③ SLE
+④ NS in adult
+⑤ Renal transplant with AKI
+정답: ②
+11-60) 다음 중 경피적 신장 조직 검사의 금기 사항 중 틀린 것은?
+① 검사에 비협조적인 경우
+② Single kidney
+③ High blood pressure 170/130 mmHg
+④ Acute glomerulonephritis with edema
+⑤ Platelet count 40,000/㎕
+정답: ④
+74
+45세 당뇨병성신증환자가 당뇨족으로 조영제 ct 시행하려고 한다. 환자의 혈청 크레아티닌은 2.0mg/dl이다. 검사시 필요한 처치는?
+① ct 검사 전/후 만니톨
+② ct 검사 전/후 ACEi
+③ ct 검사 전/후 이뇨제
+④ ct 검사 전/후 등장성수액
+⑤ ct 검사 전/후 24시간 금식 유지
+답: ④
+마찬가지로 수업시간에 강조하셨던 피마에서 내셨습니다
+조영제 CT전에 등장성 수액으로 volume expansion한 후 CT를 찍습니다.
+7. Chosun university hospital protocol (CIN prophylaxis) 23王pま (예방법?)
+CI 발생 위험성이 큰 사람은 Metformin 중단(Type2 acidosis가 생길 수 있으니까), Hydration(isotonic saline) -> volume expansion해서 CT를 찍는다.
+3만 prerenal ARF에 해당합니다.
+아래의 prerenal ARF 와 Intrinsic renal ARF 수치 표 꼭 암기하시는게 좋을 것 같습니다.
+25검) 1번선지 수업시간에 지나가듯이 설명하셨는데, 겨드랑이가 온도 등의 이유로 축축하면 제대로 환자 상태를 평가할 수 없으므로 JVP를 가장 유용한 지표로 생각한다고 하셨습니다. (드립 치신줄 알았는데 실제 선지였네요)
+(5) 가장 중요하고 꼭 암기해야 하는 Indices 王王Pま 주ま 23Pま
+오늘 수업에서 가장 중요한 내용. 표 내용, 숫자까지 꼭꼭꼭 외워야 합니다!!
+⇒ FENA 공식으로 계산할 수 있으셔야 합니다.
+23p) FENA가 응급실에서 initial하게 다른 병원을 안 거치고 와서 아무것도 연결하기 전에 한 검사면 믿을 수 있는데, 이 사람을 연고지 병원에서 NS를 주다가 대형병원으로 온 것이면 FENA에 변화가 생기기 때문에 FENA를 사실 믿기는 힘들다. 참고 자료 정도로 보는 것이 맞다. 그래도 수치는 무조건 시험에 나옴
+23) 윤영민 교수님은 UA sodium concentration은 30 이하를 기준으로 한다고 하심
+1) Fraction excretion of sodium <1%
+2) urine sodium concentation <10(mmol/L)
+3) urine creatine to plasma creatine ratio >40
+4) urine urea nitrogen to plasma urea nitrogen ratio >8
+5) urine specific gravity >1.020
+6) urine osmolality >500(mosmol/kg H2O)
+7) plasma BUN/creatine ratio >20
+8) renal failure index <1
+9) urinary sediment Hyaline casts
+77
+62세 여자가 3일 전에 두통, 어지러움으로 ER로 내원하였다. ramipril을 처방받고 크레아틴이 0.7mg/dL에서 3.7mg/dL로 상승하였다. 다음 그림에서 ramipril이 작용하는 부위로 알맞은 것은?
+①
+②
+③
+④
+⑤
+답: ②
+ramipril은 ACE inhibitor입니다. ACE-I를 사용하면 angiotensinⅡ가 만들어지지 않아 efferent a.가 확장되어 혈류가 빠져나가 여과가 잘 안되어 creatinine이 덜 빠져나가게 됩니다.
+(6) Ischemia AKI -> case 2
+- ATN의 m/c한 원인 : 허혈성 손상으로 tubule쪽이 손상이 많이 되는 것
+- prerenal azotemia (요독증) and ischemic ARF
+: part of a spectrum of manifestation of renal hypoperfusion. renal type과 같은 선상에 있음.
+- Patch and focal necrosis of tubular epithelium (tubule이 가장 먼저 손상됨) with detachment of cells from basement membrane → occlusion of tubule lumens with casts composed of intact or degenerated tubular epithelial cells, Tamm-Horsefall protein and pigment.
+→ leukocyte accumulation in vasa recta.
+23p) contrainduced nephrotoxicity와 비슷하게 tubule이 막히면서 necrosis가 되고 leukocyte가 침착.
+Mechanism
+Condition
+Intravascular volume depletion
+and hypotension
+Hemorrhage; gastrointestinal, renal, and dermal losses
+Decreased effective intravascular volume
+Congestive heart failure, cirrhosis, hepatorenal syndrome, peritonitis
+Systemic vasodilation
+/renal vasoconstriction
+Sepsis, hepatorenal syndrome
+Large-vessel renal
+vascular disease
+Renal artery thrombosis or embolism, intraoperative arterial cross-clamping, renal artery stenosis, cholesterol emboli
+Small-vessel renal
+vascular disease
+Sepsis, vasculitis, atheroembolism, hemolytic-uremic syndrome, malignant hypertension, scleroderma, preeclampsia, sickle cell anemia, hypercalcemia, transplant rejection
+Impaired renal blood flow
+(신혈류량을 줄이는 것들)
+Cyclosporine, tacrolimus, ACEIs, ARBs, NSAIDs, radiocontrast agents
+23검) 아래 사진들을 교수님이 “이렇게 이렇게 이렇게...“ 하면서 넘어가셨습니다.
+① Normal perfusion pressure
+afferent a.로 혈액이 들어오고,
+efferent a.로 빠져나가면서
+tubule로 노폐물과 creatinine이 빠져나가게 됩니다.
+② Decreased perfusion pressure
+혈액이 diarrhea, vomitting과 같은 원인에 의해 들어오지 않으면 afferent a.를 확장
+(prostaglandins)
+→ RAS↑→ efferent a.(angiotensin)를 수축시켜 GFR을 유지합니다.
+③ Decreased perfusion pressure (Presence of NSAIDs
+: prostaglandins inhibitior)를 사용하면, 확장된 afferent a.가 수축되어버려 혈액이 덜 들어오게 되고, 여과가 잘 이루어지지 않아 (GFR감소) 노폐물과 creatinine이 덜 빠져 나가게 됩니다. 결국 혈중 creatinine이 증가.
+④Decreased perfusion pressure
+(Presence of
+ACE-I or ARB)
+고혈압약인 ACE-I, ARB를 사용하면
+angiotensinⅡ가 만들어지지 않아 수축된 efferent a.
+가 확장되어 혈류가 빠져나가 여과가 잘 안되(GFR감소) creatinine과 노폐물이 덜 빠져나가게 됩니다. -> Case3
+선택적으로 공부해주세요! 재작년 설명을 지우지 않겠습니다.
+AKI의 사망요인 1등이 기저질환의 악화, 2등이 감염입니다.
+J. PROGNOSIS
+(1) 50% mortality – 지난 30년간 변화없다. 단일질환 사망률 1등. 기저질환 때문. 환자 나이는 증가함.
+(2) Underlying causes 원인질환에 의해서 사망률이 달라진다. -> 우리가 할 수 있는게 많이 없다
+① trauma or major surgery : 60%
+② toxin-related ARF : 30%
+③ obstetric patient : 15%
+(3) Higher mortality rate* 주ま 19ま23pま
+① older patient
+② patient with more severe renal damage
+③ serious underlying disorder (infection : 적극적 치료, cancer : 투석도 연명치료이므로 하지 않는다)
+④ patient with multiple organ failure : 이미 간부전 같은게 있으면 버티기 힘들다
+⑤ oliguria at time of presentation & serum Cr > 3.0 mg/dl
+(4) AKI의 사망원인
+① Underlying disease – 69.9%
+② Infection - 43.9%
+③ Cardiovascular - 36.0%
+AKI 환자가 오면 가장 먼저 isotonic saline을 줘서 저혈압을 예방합니다.
+I. Treatment of AKI *
+(1) ARF 치료의 주요한 4가지 주ま
+① 가역적인 원인을 반드시 수정
+② 추가적인 손상 예방 : hypovolemic shock이면 intrinsic하게 약을 잘못 쓰지 않는지, ACEI 같은 약물 중단
+③ 핍뇨성 신부전을 비핍뇨성 신부전으로 전환시킨다
+: oligodiuretics 잘 써주고 polyuria의 경우 6h씩 나눠서 loading을 적절히 교정한다.
+④ maintenance and recovery 시기에 대사를 촉진 시킨다 : supportive care를 해주는 것
+(2) AKI Tx guidelines 王Pま 주ま 20Pま
+(각각 치료가 다르기 때문에 나눠서 치료)
+① General - 신장 혈류를 줄이거나(ex-NSAID), nephrotoxic한 약(항생제, 조영제) 들은 피한다.
+② Prerenal - Restore blood pressure and intravascular volume ⇨ normal saline을 주면 90%까지는 회복.
+③ Postrenal - Urologic evaluation ⇨ 비뇨기과로 보냄
+④ Intrinsic (renal) : 수액을 줌으로서
+- Prevent hypotension
+- 핍뇨성을 비핍뇨성으로 전환.
+- edema 있을 경우 이뇨제 사용 (80-100mg furosemide ←신기능 떨어져도 사용할 수 있는 이뇨제)
+- edema 없을 경우 normal saline사용 (250-500mL saline intravenously)
+(3) 치료는 원인들을 고쳐주면 된다 : 23p) 이렇게 잘 할 수 있죠?
+① 약물 중지
+② prerenal 형태의 Hypovolemic, hypotensive 환자
+- BP유지 위하여 a) 항고혈압약 중지 b) isotonic volume – expanding solution or Blood
+③ Accident victim with crushed extremities - isotonic saline 으로 보충!
+④ low FeNa due to intrarenal vasoconstriction ( volume depletion 있고, vasoconstriction 있는 경우 )
+즉, 혈액부족한데 부어있고 소변이 나오지 않는 경우 fluid 주면서 소변을 빼주어야 합니다.
+- volume challenge with 40-80 mg of furosemide
+⑤Obstructed patient -> urologic consultation
+-> 23p) 이렇게 잘 할 수 있죠? 하면서 훑고 넘어가셨습니다.
+복원 오류인 것 같습니다. 제 기억에 아래 선지는 맞게 복원이 되었는데, 질문 부분이 ‘세뇨관 손상을 반영하는 표지자‘가 아니라 ’급성신손상 표지자’였습니다. (무엇보다 복원에 ‘혈청 크레아티닌보다 조기에 검출하는 표지자’라고 나와있는데, 혈청 크레아티닌은 신기능 평가에 사용되는 물질입니다.)
+만일 복원이 오류이고, 제 기억이 맞다면 답은 ④입니다. IL-5가 아니라 IL-18입니다.
+이전까지 ‘세뇨관성 단백뇨 표지자’를 출제하셨다가 작년부터 ‘급성신손상 표지자’를 출제하셨는데, 올해는 (복원된 문제 따르면) 다시 ‘세뇨관성 단백뇨 표지자’를 출제하셨습니다. 후년엔 어디서 출제할지 모르니, 위 2가지를 모두 암기하시는 것이 좋을 것 같아 관련 이론에 이 2가지 모두 넣었습니다.
+크레아티닌은 크레아틴인산(creatine phosphate)과 크레아틴(creatine)으로부터 생성되는 내인성 물질로, 매일 비교적 일정한 양의 크레아티닌이 생성되어 혈중에 분포합니다. 크레아티닌은 주로 신장으로 대부분, 소량은 대변으로 배설되며 근위세뇨관에서 약 7-10% 가량이 소변으로 분비되며 신기능 평가에 널리 이용되는 물질입니다. 그러나 혈청 크레아티닌은 AKI 조기 검출에는 제한점이 있어, 이보다 조기에 손상을 발견할 수 있는 표지자인 NGAL, NAG, KIM-1, IL-18, L-FABP을 사용합니다. 임상에서는 NAG와 NGAL을 많이 사용한다고 합니다.
+3) 세뇨관성 단백뇨 표지자 21ま21pま22pま
+- 대표적인 저분자량 단백 21pま22pま
+-> α1-microglobulin, β2-microglobulin, retinol binding protein (RBP),
+리소자임(lysozyme), Tamm-Horsfall 당단백 등
+-> 20pま19王pま주로 이용되는 단백은 α1-microglobulin, RBP
+- β2-microglobulin은 pH 6 미만의 소변에서 불안정하므로 적합하지 않다.
+⌌근위세뇨관 손상 지표 - Cystatin C
+⌎원위세뇨관 손상 지표 - Tamm-Horsfall mucoprotein
+(각각의 의미를 주관식이어도 쓸 수 있어야 함.) 22pま21pま20pま19王pま
+- 세뇨관 손상이 있을 경우 20pま19王pまN-acetyl-β-D-glucosaminase(NAG)가 세뇨관 세포들 로부터 유출되어 소변으로 배출된다.
+-> 특히 신장의 근위세뇨관 상피세포에 많이 존재한다.
+-> NAG 같은 고분자량 효소는 소변 내에서 안정적이며 분자량이 커서 사구체를 통과하지
+못하므로 세뇨관 손상의 지표가 될 수 있다. 21pま22pま
+4) 급성신손상 표지자(Marker)
+- 급성신손상(Acute kidney injury or Acute renal failure)
+- 급성신손상은 전통적으로 급성신부전 개념으로 사용되다가 2004년에
+Acute Dialysis Quality Initiative에서 혈청 크레아티닌과 소변량 변화에 따라
+RIFLE(Risk, Injury, Failure, Loss, End-stage kidney disease) 기준을 발표
+- 이후 2012년 KDIGO에서 새로운 AKI 기준을 정의 21pま22pま
+① 48시간 이내에 혈청 크레아티닌이 0.3mg/dL 이상 증가하거나,
+② 기저 상태의 1.5배 이상 크레아티닌 농도가 증가하거나,
+③ 소변량이 6시간 동안 0.5mL/kg/h 미만인 경우
+- 혈청 크레아티닌이 좋기는 하지만 급성신손상의 조기 검출에는 제한점이 있다.
+- 이보다 조기에 손상을 발견할 수 있는 표지자로는 21pま21ま22pま
+① Neutrophil Gelatinase-Associated Lipocalin(NGAL) 20pま19王pま21pま
+② NAG 21pま
+③ kidney Injury molecule 1 (KIM-1)
+④ interleukin 18 (IL-18)
+⑤ liver-type fatty acid binding protein (L-FABP) 등이 있다.
+.
+- KIM-1은 잘 안 쓰는데, NGAL은 엄청 많이 쓴다.
+- NAG와 NGAL는 임상에서 많이 쓴다! 19大王pま22pま
+<2021년 신요로계학 기출>
+문대수p
+다음 중 신장의 조기 손상을 발견할 수 있는 표지자가 아닌 것은?
+① Neutrophil Gelatinase-Associated Lipocalin (NGAL)
+② NAG
+③ kidney Injury molecule 1 (KIM-1)
+④ retinol binding protein (RBP)
+⑤ liver-type fatty acid binding protein (L-FABP)
+답 : ④
+<2020년 신요로계학 기출>
+11
+다음 중 세뇨관성 단백뇨를 측정할 수 있는 검사가 아닌 것은?
+① N-acetyl-β-D-glucosaminase (NAG)
+② β-lipoprotein
+③ Kidney injury molecule-1 (KIM-1)
+④ α1-microglobulin
+⑤ Neutrophil gelatinase associted lipocalin (NGAL)
+답 : ②
+<2018년 신요로계학 기출>
+54
+검사단백뇨에서 틀린 설명은?
+① 정상소변에서 총단백량은 <150mg/day이다.
+② 사구체성 단백뇨증은 심한 단백뇨 (>3-4/day)를 보인다.
+③ 비선택석 사구체성 단백뇨증은 알부민등과 함깨 고분자량 단백이 소변에 보인다.
+④ kidney injury molecule-1(KIM-1)이나 neutrophil gelatinade associated lipocalin(NAGAL)은 만성 신장손장 지표로 사구체 손상을 의미한다.
+⑤ 세뇨관성 단백뇨는 저분자량 단백이 재흡수되지 못하고, 소변으로 나오는데 대표적 단백으로는 α1 microglobulin과 retinol binding protein이 있다.
+답 : ④
+<2015년 신요로계학 기출>
+33. 검사단백뇨(proteinuria)에서 틀린 설명은?
+⓵ 정상 소변에서 총 단백량은 <150mg/day이다.
+⓶ 사구체성 단백뇨증은 심한 단백뇨 (>3-4/day)를 보인다.
+⓷ 비선택적 사구체성 단백뇨증은 알부민등과 함께 고분자량 단백이 소변에 보인다.
+⓸ kidney injury molecule-1(KIM-1)이나 neutrophil gelatinase associated lipocalin(NAGAL)은 만성 신장손상 지표로 사구체 손상을 의미한다.
+⓹ 세뇨관성 단백뇨는 저분자량 단백이 재흡수되지 못하고, 소변으로 나오는데 대표적 단백으로는 α1-microglobulin과 retinol binding protein 이다.
+정답 : 4번
+56
+다음 중 신조직생검을 하지 않아야 하는 경우가 아닌 것은?
+① 24시간 뇨 protein 5g/24hr인 환자
+② Single kidney
+③ BP 160/130mmHg
+④ 정신 이상으로 협조적이지 않은 만성 신질환 환자
+⑤ Platelet < 30000
+답: ①
+고대 기출에서만 관련 기출을 찾을 수 있었습니다.
+① 보기는 오히려 신생검의 indication에 가깝습니다.
+나머지 보기는 신생검의 contraindication입니다.
+2) kidney biopsy 조직검사 ; kidney 질환의 최종진단
+-Renal biopsy in evaluation of renal disease : mostly percutaneous approach
+↱ 최종 진단. glomerular dz일 때 해야함
+(1) Indication of renal biopsy (의사가 indication - 의사마다 다르다. indication은 잘 안나온다)
+1 RPGN without serologic diagnosis
+2 nephrotic syndrome without obvious cause: especially in adult
+3 SLE with renal involvement
+4 unexplained renal failure of any cause with immunosuppressive therapy
+5 unexplained proteinuria below the nephrotic range to exclude nephrosis in evolution
+: proteinuria > 1g/24 hrs or reduced GFR
+6 renal transplant with acute and chronic renal failure
+↱ DM으로 인한 것이라고 99% 확신 시
+22Pま21Pま, 20Pま*rarely indicated in ①CKD with small kidney, ②classic diabetic nephropathy
+⇒ biopsy 할 필요 없는 두 가지! 꼭 외워주세요! ↳ 10년 이상 + proteinuria + retinopathy가 있을 때!
+biopsy해도 원인진단 X, 그냥 fibrosis, sclerosis만 나와
+(2) Contraindication of percutaneous renal biopsy 20Pま 21Pま22Pま
+중요! biopsy하면 안 되는 경우! 외워주세요!!
+cf) 반드시 경피적 신생검의
+contraindication 이라고 해야 한다.
+그냥 신생검이면 containdication 아님!
+(Open biopsy랑 경피적 biopsy랑 달라) “시험문제 잘 내주니 걱정마라”
+: uncooperative 환자협조 없을 때
+: presence of single kidney (if percutaneous biopsy) (제일 중요!!)
+: bleeding disorder( platelet < 60,000, PT > 3 sec, prolonged BT)
+: uncontrolled hypertension (diastolic Pr > 90 mmHg)
+91. 다음 중 일반적으로 신장 조직검사가 필요하지 않는 경우는?
+① 20년 지속된 당뇨병성 신증에서의 신기능 장애
+② 5주간 지속되는 급속 신부전 상태
+③ 성인에서 발생한 신증후군
+④ 신장 이식환자에서 발생한 급성 신부전
+⑤ SLE 환자에서 발생한 심한 단백뇨
+답 : ①
+12-94) 다음 중 신장 조직검사가 일반적으로 진단에 도움이 되지 못하는 경우는?
+① RPGN
+② Diabetic nephropathy with retinopathy, neuropathy
+③ SLE
+④ NS in adult
+⑤ Renal transplant with AKI
+정답: ②
+11-60) 다음 중 경피적 신장 조직 검사의 금기 사항 중 틀린 것은?
+① 검사에 비협조적인 경우
+② Single kidney
+③ High blood pressure 170/130 mmHg
+④ Acute glomerulonephritis with edema
+⑤ Platelet count 40,000/㎕
+정답: ④
+(2021년 기출문제)
+82
+다음 중 intrinsic renal ARF의 index로 가능한 것은?
+① urine sodium<20
+② plasma bun/cr ration<50
+③ urine specific gravity>1.020
+④ FeNa<1
+⑤ hyaline casts
+답 : ②
+표만 외우면 쉽게 풀 수 있는 문제입니다!
+prerenal ARF
+intrinsic renal ARF
+FeNa
+<1
+>1
+urine Na
+<10
+>20
+urine Cr / plasma Cr
+>40
+<20
+urine Urea / plasma Urea
+>8
+<3
+urine specific gravity
+>1.020
+~1.010
+urine osmolarity
+>500
+~300
+plasma BUN / plasma Cr
+>20
+<10-15
+renal failure index
+<1
+>1
+urinary sediment
+hyaline cast
+muddy brown granular cast
+G. Diagnosis of AKI
+(5) 가장 중요하고 꼭 암기해야 하는 Indices 王王Pま 주ま
+오늘 수업에서 가장 중요한 내용. 표 내용, 숫자까지 꼭꼭꼭 외워야 합니다!!
+⇒ prerenal과 renal type을 구분하는 지표로 사용.(post renal은 초음파로 구분가능)
+FeNa(Fractional excretion of sodium)를 가장 많이 쓰고, 공식까지 외워야 한다.
+FeNa 구하는 문제도 의사 국시 매년 나옴.
+prerenal ARF : 물 부족 상태&신장은 정상 ⇒ 신장이 소변량을 줄이려고 한다. ( 물 버리면 안되니까 )
+① 신장에서 재흡수 ↑하려고 Na+를 재흡수(Na+에 물이 따라오니까)
+② 그 결과 소변량이 감소되고 소변내 sodium 농도는 10 이하가 된다.
+③ 소변량은 줄이면서 creatinine 등등 노폐물은 그대로이니 urine내의 creatinine 농도는 증가(40배 이상)
+④ 소변내의 Urea도 증가(8배 이상)
+⑤,⑥ 소변량 감소로 urine specific gravity(비중)은 증가, 농축뇨이니 Urine osmolality도 증가
+⑦ normal BUN= 10, Creatinine=1 그래서 BUN/creatinine=10 이지만, creatinine은 재흡수가 안되고 BUN은 재흡수가 된다. AKI일 때 둘 다 상승하지만 BUN이 훨씬 더 많이 상승하여 20배 이상이 된다.
+<18, 16, 14 기출>
+주3
+Urine diagnostic index in differentiation of prerenal ARF
+1) Fraction excretion of sodium <1%
+2) urine sodium concentation <10(mmol/L)
+3) urine creatine to plasma creatine ratio >40
+4) urine urea nitrogen to plasma urea nitrogen ratio >8
+5) urine specific gravity >1.020
+6) urine osmolality >500(mosmol/kg H2O)
+7) plasma BUN/creatine ratio >20
+8) renal failure index <1
+9) urinary sediment Hyaline casts
+#오글암기
+우선 숫자 1과 10은 모두 미만(<)으로 부등호가 표시되고 나머지는 그 반대입니다.
+1살과 10살 아이를 둔 40세 엄마가 81세의 노부모를 부양하려면 월500이 필요한데 20시간을 하루에 일해야 한다.
+(1%) (10mmol) (40) (8) (1.020) (500) (20) (1)
+정신 나간 짓 같지만 전 이렇게 하니 단번에 외워져서....;;;;
+<17기출>
+Intrinsic ARF 빈칸채우기
+<11기출>
+2. 35세 여자, 폐렴으로 세팔로스포린계 항생제와 amikacin(aminoglycoside계) 사용, 입원 당시 Cr 1.5mg/dL에서 3일 뒤 5.1mg/dL로 상승, 소변 검사에서 muddy brown granular cast 관찰. 가장 가능성 있는 진단명은?
+① Acute tubular necrosis
+② Acute glomerulonephritis
+③ Rhabdomyosis
+④ Acute interstitial nephritis
+⑤ Renal atheroembolism
+정답:①
+해설: muddy brown granular cast 관찰.-> ARF의 큰 특징! (P. 13참고)
+<09이전 서남대>
+2. Azotemia와 oliguria가 있는 환자에서 다음 중 어느 것이 acute tubular necrosis에 합당한 소견인가?(05.09년)
+가. FeNa 0.6%
+나. urinary cratinine concentration 131mg/dL
+다. urine osmolarity 626 mosm/KgH2O
+라. spot urine sodium 43mEq/L
+① 가,나,다 ② 가,다 ③ 나, 라 ④라 ⑤ 가,나,다,라
+정답:④
+해설: ATN은 intrinsic renal입니다.
+(2020년 기출문제)
+47
+35세 남자가 소변량이 감소되어 병원에 왔다. 검사 결과는 다음과 같다. 원인은?
+혈청 Na/K : 140/5.0 mEq/L, BUN/Cr : 40/2.8 mg/dL
+소변 Na/Cr : 50/50 mEq/L
+① 탈수
+② 구토
+③ 화상
+④ 간경화
+⑤ 이뇨제
+아마 신병철 교수님 파트인 것 같습니다. 소변량이 감소했고, 주어진 자료로 교수님께서 강조하신 FeNa를 계산할 수 있는데, 계산해보면 2%가 됩니다. 이는 1보다 큰 값으로, 주어진 보기 중에 FeNa 값이 1보다 큰 값이 되는 조건들을 대입해보면, 이뇨제가 답입니다. 신병철 교수님 주관식 문제에 늘 등장하던 개념입니다.
+예외사항에 해당하는 부분 꼭 외워주세요!
+48
+66세 남자가 2일 전부터 소변량이 감소되어 병원에 왔다. 신체진찰에서 하복부 불쾌감을 호소하고 부드러운 종물이 만져졌다. 혈액검사에서 혈중요소질소/크레아티닌은 40/2.5 mg/dL이다. 검사나 처치는?
+① 경정맥 요로 조영술
+② 방광 카테터 삽입
+③ 콩팥 초음파
+④ 콩팥 조직검사
+⑤ 혈액투석
+답 : 2 or 3
+신병철 교수님께서 내신 문제인데, 수업시간에 강조하지 않으셨던 post renal AKI에 관한 문제인 것 같습니다. kmle문제를 찾아보면 소변량 감소인데 하복부에 종물이 만져진다는 류의 post renal AKI 문제가 존재합니다. 수업시간에는 비뇨기과에 보낸다 라고만 수업하셨지만, 일단 맨 처음의 조치는 방광 카테터 삽입하여 증상을 완화시키거나 초음파로 결석으로 수신증이 생긴건지 찾아볼 수 있습니다.
+답은 2번 혹은 3번인 것 같은데 교수님께서 정확히 어떤 포인트를 원하시는 건지는 잘 모르겠지만, 비뇨기과 교수님들께서 뇨 정체시 우선 방광 카테터 삽입하는 것을 강조하신 부분이 있기 때문에 2번이 더 가까운 것 같습니다.
+50
+75세 남자가 소변량이 감소하여 병원에 왔다. 4주 전에 허혈성심질환으로 관상동맥조영술을 받고 스텐트를 삽입하였다. 신체진찰에서 하지 피부에 그물모양의 발진이 발견되었다. 검사결과는 다음과 같다. 진단은?
+혈청크레아티닌 : 40 mg/dL, 크레아티닌 6.8 mg/dL
+소변검사 : 호산구뇨 (+)
+① 급성 세뇨관 괴사
+② 콩팥 죽상색전증
+③ 조영제유발신손상
+④ 콩팥동맥혈전증
+⑤ 콩팥정맥혈전증
+교수님께서 20년도 강조하신 소변에서 호산구뇨가 보일 때 예상할 수 있는 질환에서 문제가 나왔습니다. 두가지 경우가 있는데 항생제에 의해서 유도된 급성 알레르기성 간질성신염이나, 혹은 콩팥 죽상색전증에서 나타납니다. 따라서 답은 2번입니다.
+56
+23세 여자가 갑작스러운 두통과 시력 저하로 병원에 왔다. 혈압은 200/110 mmHg, 혈청 크레아티닌 3.0 mg/dL, 복부 청진에서 잡음(bruit)이 들렸다. 검사는?
+① 자기공명영상 촬영술
+② 도플러 콩팥초음파
+③ 복부골반 전산촬영
+④ 캅토프릴콩팥조영술
+⑤ 콩팥동맥촬영술
+답 : ① vs ②
+30세 미만의 23세 여자가 고혈압이 있고, 복부 청진이 잡음(bruit)가 들렸습니다. 이를 근거로 RAS를 의심할 수 있습니다. ①,②,④는 선별검사에 해당하고, ⑤은 확진검사에 해당합니다. 순서상 확진검사에 앞서 선별검사를 하는 것이 맞다고 보아 ⑤은 아닌 것 같습니다.
+먼저, ①,④ 중에서 사용가능한 것은 Creatinine의 수치를 통해 알 수 있습니다.
+serum creatinine < 2.0mg/dL
+serum creatinine > 2.0mg/dL
+captopril scintigram
+MR angiography
+환자의 creatinine > 2.0mg/dL임으로 ①MR angiography(자기공명영상 조영술)를 사용하면 됩니다.
+①.② 중 고르는 기준은 따로 나와 있지 않아 고르기가 어렵습니다. 일단 학습부와 추가로 조사한 내용에 따르면, Doppler ultrasound는 initial screening test이고 가장 ideal screening test입니다. 가장 좋은 screening test를 찾는다면 Doppler ultrasound가 맞을 수 있지만, 만약 교수님께서 출제하신 의도가 creatinine 농도를 통해 더 적절한 것을 찾는 것이라면 MR angiography라고 생각합니다.
+해설자가 확답을 하기는 조금 어려워서 구구절절 풀이를 적어놨습니다. 올바른 답을 아시는 분은 알려주세요!
+복원장 코멘트) 교수님께서 종강후 지도학생을 통해 정답을 알려주셨습니다. 답은 1번입니다. 크레아티닌 수치가 3이기 때문에 가장 적절한 것은 자기공명영상을 통한 혈관촬영술이라고 하셨습니다. 도플러 초음파가 틀린 이유는 설명해주지 않으셨지만, 교수님의 의도는 크레아티닌 수치로 인해 정확한 답을 구하는 것이었다고 생각합니다. 정답율도 6%로 매우 낮았다고 합니다. 관련 내용 꼼꼼히 옵세하게 암기 하시면 좋을 것 같습니다.
+아래 그림은 추가 자료로 screening test로 Renal artery Duplex(Doppler ultrasound), MRA(MR angiogrpahy)가 사용됬음을 알 수 있습니다.
+58
+55세 남자가 2일 전부터 왼쪽 옆구리통증이 있어 병원에 왔다. 3개월 전에 폐암을 진단받았다. 2주 전부터 전신 부종이 발생하여 약물치료 중이었다. 혈압 120/80 mmHg이다. 혈액검사와 소변검사는 다음과 같다. 검사는?
+혈액검사결과 : 크레아티닌 1.0 mg/dL, 알부민 2.3 g/dL
+소변검사 : 비중 1.015, 단백 4+, 혈뇨 3+
+① 콩팥요관방광 촬영
+② 콩팥 도플러 초음파
+③ 복부골반 전산촬영
+④ 콩팥 자기공명촬영
+⑤ 콩팥 정맥조영술
+답 : ⑤
+위 환자는 단백뇨와 hypoalbuminemia가 관찰되는 nephrotic syndrome이 있습니다. nephrotic syndrome의 증상으로 전신 부종이 발생하여 약물치료를 시행했습니다. 그런데 renal vein thrombosis가 발생하여 신장이 커지게 되면서 왼쪽 옆구리 통증이 발생하였습니다. renal vein thrombosis의 확진검사로 selective renal venography를 사용합니다.
+복원장코멘트) 교수님께서 역시 종강후 답을 알려주셨습니다. 5번이 답이고, 설명은 동기분께서 잘 해주셨습니다.
+59
+36세 여자가 소변량이 감소하여 병원에 왔다. 인근 병원에서 전치태반으로 응급수술을 실시하고 호흡곤란이 악화되었다고 한다. 혈압 90/60 mmHg이다. 검사결과는 다음과 같다. 복부 CT 결과는 다음과 같다.(화살표). 진단은?
+혈액검사: 백혈구 10,600/mL, 혈색소 6.8 g/dL, 혈소판 27,000/mL,
+나트륨 115 mEq/L, 칼륨 7.0 mEq/L, 혈중요소질소 107 mg/dL, 크레아티닌 12.9 mg/dL
+소변검사: 요단백3+, 잠혈4+, 적혈구 다수/고배율시야
+① 급성 콩팥피질괴사
+② 급성 세뇨관괴사
+③ 급성 사이질콩팥염
+④ 급성 토리콩팥염
+⑤ 만성 토리콩팥염
+답 : ①
+신병철p의 원래 주관식으로 나왔던 문제들이 객관식으로 바뀌면서, 새롭게 해석해야 하는 사례들이 많아졌습니다. 이 문제는 전치 태반으로 응급수술을 한 여성의 소변량이 감소한 것에 근거하여 급성 콩팥피질괴사임을 알 수 있습니다. 또한 복부 CT를 보실 수 있다면 콩팥피질이 괴사됬음을 확인하여 더 정확히 답을 내릴 수 있습니다. 따라서 답은 급성 콩팥피질괴사입니다.
+추가로 전치 태반 외 임신 중독의 경우에도 소변량이 감소합니다.
+2019년 기출문제
+<2019>
+주1
+Definition of acute kidney injury stage 3 (K/DIGO guideline)
+1-1 by serum creatinine
+1)
+2)
+3)
+1-2 by urine output
+1)
+2)
+문제 해설관련 이론
+1-1 by serum creatinine
+1) 3.0 time baseline
+2) increase in serum creatinine to ≧ 4.0 mg/kg
+3) initiation of renal replacement therapy
+1-2 by urine output
+1) urine output < 0.3 ml/kg/h for ≧ 24 hours
+2) anuria for ≧ 12 hours
+(2) Acute definition 王Pま주ま전통적으로 주관식 1번 문제
+① Increase in sCr by ≥0.3 mg/dl within 48 hours; (2일전 sCr 0.9mg/dL → 2일 후 sCr 1.3mg/dL = AKI)
+② Increase in sCr to ≥1.5 times baseline, which is known or presumed to have occurred within
+the prior 7 days; or (baseline이 중요! sCr이 0.5mg/dl → 1.1mg/dl 로 증가했을 때 정상범위이지만
+2배 이상 증가 되었으므로 AKI)
+③ Urine volume <0.5 ml/kg/h for 6 hours. (시간도 중요함ま)
+하나만 만족해도 AKI
+③ ⇒ 소변량은 1시간에 1kg당 1cc (몸무게 90kg라면 1시간에 90cc). 기준의 절반 이하일 때 소변량이 줄어들었다고 판단
+1) Increase in sCr by ≥0.3 mg/dl within 48 hours
+2) Increase in sCr to ≥1.5 times baseline, which is known or presumed to have occurred within the prior 7 days
+3) Urine volume ＜0.5 ml/kg/h for 6 hours
+Stage 3 of acute kidney injury (K/DIGO guideline) 17,15,14,13ま
+1) 3.0 times baseline
+2) Increase in serum creatinine to ≥ 4.0 mg/dl (Anuria for ≥ 12 hours)
+3) Initiation of renal replacement therapy
+4) Urine output : ＜0.3 ml/kg/h for ≥ 12 hours
+주2
+Predisposing factors of exogenous nephrotoxic acute kidney injury
+1)
+2)
+3)
+4) concomitant exporusre to other toxin
+주2
+Predisposing factors of exogenous nephrotoxic acute kidney injury
+1)
+2)
+3)
+4) concomitant exporusre to other toxin
+1) elderly patient
+2) preexisting chronic renal insufficiency
+3) true or effective hypovolemia
+4) concomitant exporusre to other toxin
+1) predisposing factors – exogenous 王Pま 4가지 반드시 외우기!!!
+① elderly patient
+② preexisting chronic renal insufficiency
+③ true or effective hypovolemia
+④ concomitant exposure to other toxin
+2) predisposing factors – edogenous
+Most common: calcium, myoglobulin, hemoglobulin, urate, oxalate, myeloma light chain
+Pま주ま 원래 내 몸에 있는데 많아지면 AKI를 일으키는 6가지 암기
+별표는 없었지만(!!!) 암기하라고 언급하심
+6) Superimposed volume depletion
+주3
+Causes of prolonged(>4 weeks) oliguric AKI
+1)
+2)
+3)
+4)
+5)
+6) Superimposed volume depletion
+1) diffuse cortical necrosis
+2) RPGN
+3) renal artery occlusion
+4) renal vasculitis
+5) reanl emboli
+6) Superimposed volume depletion
+1) Oliguria(핍뇨 < 500ml/day) (정상: 1500ml/day) ↱ 소변이 잘 나오는 경우도 있음
+ATN initiating and maintenance 시기동안의 특징이지만 ATN의 40-50%에서는 nonoliguric!!(맹물이 나옴)
+if oliguria > 4 weeks*( 대부분은 1-2주면 좋아지는데 만약 4주이상 oliguria일때!!) 王Pま주ま
+①diffuse cortical necrosis ②RPGN ③renal artery occlusion (주3번 문제로 보통 냈음.)
+④renal vasculitis ⑤renal emboli ⑥superimposed volume depletion
+1) diuretics used
+2) bicarbonaturia
+3) preexisting CRF complicated by salt wasting
+4) adrenal insufficiency
+1) Prerenal azotemia 임에도 불구하고 FeNa > 1% 인 경우 (모두 urine sodium이 증가하는 경우 4가지)
+王Pま 주ま
+① Diuretics 투여 후
+② Bicarbonaturia – sodium이 urine에 같이
+③ Preexisting CRF complicated by salt wasting
+④ Adrenal insufficiency 시에 aldosterone이 나오지 않음
+2) Intrinsic Renal azotemia 임에도 불구하고 FeNa < 1% 인 경우 王Pま 주ま
+① Liver Cirrhosis
+② Chronic Heart Failure
+③ Burns
+④ sepsis
+⑤ Acute vasculitis
+#오글암기(18)
+1%이하의 링 컨 A B S <‘링컨’은 미국의 자동차브렌드이름입니다>
+(>1%) (LC) (CHF) (Acute....)(Burns)(Sepsis)
+1) Older patient
+2)
+3)
+4)
+5)
+1) Older patient
+2) patient with more severe renal damage
+3) serious underlying disorder (infection, cancer)
+4) patient with multiple organ failure
+5) oliguria at time of presentation and serum creatinine > 3.0 mg/dL
+(1) 50% mortality – 지난 30년간 변화없다!! Pま 환자에게 이야기 해줘야한다. 단일질환 사망률 1등
+(2) Underlying causes 원인질환에 의해서 사망률이 달라진다.
+① trauma or major surgery : 60%
+② toxin-related ARF : 30% 산부인과 toxin은 요즘 Px 좋음.
+③ obstetric patient : 15%
+(3) Higher mortality rate* 王Pま 주ま 외워야겠죠?
+① older patient
+② patient with more severe renal damage
+③ serious underlying disorder (infection, cancer)
+④ patient with multiple organ failure
+⑤ oliguria at time of presentation & serum Cr > 3.0 mg/dl
+(4) AKI의 사망원인
+① Underlying disease - 69.9%
+② Infection - 43.9%
+③ Cardiovascular - 36.0%
+7. 급성 신부전에서 예후가 나쁠 것으로 생각되는 경우는? (05,06년) 정답 :
+가. 하루 400mL 이하의 핍뇨
+나. 3mg/dL 이상의 혈청 creatinine
+다. multiple organ failure
+라. old age
+가,나,다 가,다 나, 라 라 가,나,다,라
+주6
+Risk factor of contrast-induced nephropathy
+1) Chronic renal insufficiency
+2)
+3)
+4)
+5)
+1) Chronic renal insufficiency
+2) diabetes mellitus
+3) congestive heart failure
+4) hypovolemia
+5) multiple myeloma
+1. Radiocontrast nephropathy (= CIN, contrast induced nephropathy)
+(1) 정의: 조영제 사용 48시간 이내에 creatinine이 최소 1mg/dL 상승하는 경우
+(2) 기전 : intrarenal vasoconstriction - endothelin - 1증가
+(3) 경과 : 24-48시간 내에 BUN/Cr 상승, 3-5일에 peak를 이루고, 1주 후 resolution
+(4) Risk factor 5가지! 王Pま 주ま
+① Chronic renal insufficiency ② Diabetes mellitus ③ Congestive heart failure
+④ Hypovolemia ⑤ Multiple myeloma
+(5) Nonoliguric ARF, dose-related, FeNa<1%
+(6) 예방 : hydration이 가장 효과적임
+탈마한 문제입니다. 하지만 학습부에는 왕마이자 주관식 마로 표시가 되어있습니다.
+역대 기출은 항상 Prevention contrast induced nephropathy(CIN = Radiocontrast nephropathy) 이었습니다.
+20. Prevention contrast induced nephropathy(CIN = Radiocontrast nephropathy)
+① hydration이 가장 효과적 (0.9% N/S)
+② NAC (N-acetylcysteine)
+<2018년 기출문제>
+주1
+Definition of acute kidney injury (K/DIGO guideline 2012)
+1) Increase in sCr by ≥0.3 mg/dl within 48 hours
+2) Increase in sCr to ≥1.5 times baseline, which is known or presumed to have occurred within the prior 7 days
+3) Urine volume ＜0.5 ml/kg/h for 6 hours
+16,15,14,13 ま 강의안 p3
+위에 기출과 더불어 아래의 Stage3에 관한 문제도 함께 엮어서 암기해 주시기 바랍니다.
+서로 비슷한 항목을 비교해가며 보신다면 암기하기에도 더 수월하실 겁니다.
+1) 3.0 times baseline
+2) Increase in serum creatinine to ≥ 4.0 mg/dl (Anuria for ≥ 12 hours)
+3) Initiation of renal replacement therapy
+4) Urine output : ＜0.3 ml/kg/h for ≥ 12 hours
+주2
+Causes of prolonged (4 weeks) oliguric AKI
+1) diffuse cortical necrosis
+2) RPGN
+3) renal artery occlusion
+4) renal vasculitis
+5) renal emboli
+6) superimposed volume depletion
+17,16,15,14,13ま 강의안 p15
+#오글암기
+지연되자 레날 아베가 슈퍼에서 RPG게임으로 코티졸을 뿌렸다.
+(Prolonged) (Renal A.V.E) (Superim....) (RPGN) (diffuse cortical...)
+주3
+Urine diagnostic index in differentiation of prerenal ARF
+1) Fraction excretion of sodium <1%
+2) urine sodium concentation <10(mmol/L)
+3) urine creatine to plasma creatine ratio >40
+4) urine urea nitrogen to plasma urea nitrogen ratio >8
+5) urine specific gravity >1.020
+6) urine osmolality >500(mosmol/kg H2O)
+7) plasma BUN/creatine ratio >20
+8) renal failure index <1
+9) urinary sediment Hyaline casts
+17,16,14,13ま 강의안 p20
+강의안 표를 그대로 출제하셨습니다. 수업에서도 표 바로 오른쪽에 있던 intrinsic renal은 별 언급이 없으셨고 prerenal부분만 강조하고 암기하라고 말씀하셨습니다. 그리고 역대 기출에서 공통적으로 단위가 생략되어 있었는데 2번과 6번 항목은 단위를 기입하실 것을 추천드립니다 :-)
+#오글암기
+우선 숫자 1과 10은 모두 미만(<)으로 부등호가 표시되고 나머지는 그 반대입니다.
+1살과 10살 아이를 둔 40세 엄마가 81세의 노부모를 부양하려면 월500이 필요한데 20시간을 하루에 일해야 한다.
+(1%) (10mmol) (40) (8) (1.020) (500) (20) (1)
+정신 나간 짓 같지만 전 이렇게 하니 단번에 외워져서....;;;;
+주4
+FeNa<1% despite intrinsic renal AKI
+1) Liver cirrhosis
+2) Congestive heart failure
+3) Sepsis
+4) Burns
+5) Acute vasculitis
+15 ま 강의안 p20
+올 해 기출과 아래 지난 기출유형 모두 알아두셔야 합니다.
+#오글암기
+1%이하의 링 컨 A B S <‘링컨’은 미국의 자동차브렌드이름입니다>
+(>1%) (LC) (CHF) (Acute....)(Burns)(Sepsis)
+1) Diuretics used
+2) Bicarbonaturia
+3) Preexisting CRF complicated by salt wasting
+4) Adrenal insufficiency
+주5
+AKI Tx guidelines
+1) General – Avoid drugs that reduce renal blood flow and/or are nephrotoxic
+2) Prerenal – Restore blood pressure and intravascular volume
+3) Postrenal - Urologic evaluation
+4) Intrinsic – Prevent hypotension and try to convert oliguria to nonoliguria. If edematous, try Furosemide 80~100mg / If nonedematous, try saline 250~500ml IV
+17ま 강의안 p24
+수업에서도 3번 postrenal을 제외하고 강조하셨습니다.
+주6
+Diagnosis of rhabdomyolysis
+1) 요검사 : 요 잠혈 반응 양성이면서 RBC가 보이지 않는 경우(0개~1개)
+2) 혈액검사 : increased Cr (BUN/Cr <5), hypocalcemia, CPK상승
+3) 확진검사 : (Tc^99m (Technetium) medromate) Bone scanning
+16ま 강의안 p32
+6. FeNa > 1% despite prerenal ARF (Prerenal azotemia 임에도 불구하고 FeNa >1% 인 경우
+① Diuretics 투여 후
+② Bicarbonaturia –sodium이 urine에 같이
+③ Preexisting CRF complicated by salt wasting
+④ Adrenal insufficiency 시에 aldosterone이 나오지 않음
+7. AKI Tx. guidelines
+① general - 신장 혈류를 줄이거나 (ex-NSAID), nephrotoxic한 약들은 피한다.
+② Prerenal - Restore blood pressure and intravascular volume → normal saline을 주면 90%까지는
+회복
+③ Postrenal - Urologic evaluation → 비뇨기과로 보냄
+④ Intrinsic - Prevent hypotension
+- 핍뇨성을 비핍뇨성으로 전환
+- edema 있을 경우 이뇨제 사용 (80-100mg furosemide ← 신기능 떨어져도 사용할 수 있
+는 이뇨제)
+- edema 없을 경우 normal saline사용 (250-500ml saline intravenously)
+12. Renal Biopsy in ARF
+(보통 안하지만 원인이 불분명할 때, specific treatment에 반응하는 경우 시행)
+① GN
+② vasculitis
+③ HUS
+④ TTP(thrombotic thrombocytopenic purpura, 혈전성 혈소판감소성 자반증)
+⑤ AIN(Allergic interstitial nephritis, 알레르기 간질성 신염)
+13. 4주 이상 oliguria 일 때 원인
+① diffuse cortical necrosis
+② RPGN
+③ renal artery occlusion
+④ renal vasculitis
+⑤ renal emboli
+⑥ superimposed volume depletion
+14. Stage 3 of acute kidney injury
+① 3.0 times baseline
+② increase in serum creatinine to > 4.0 mg/dL
+③ initiation of renal replacement therapy
+④ urine output: < 0.3 ml/kg/h for > 24 hours OR Anuria for > 12 hours
+18. Intrinsic Renal ARF 빈칸 채우기
+19. Maintenance phase –AKI에서 kidney 회복에 시간이 걸리는 4가지 이유
+① vasoconstriction
+② decreased glomerular permeability
+③ tubular obstruction
+④ backleak of filtrate
+20. Prevention contrast induced nephropathy(CIN = Radiocontrast nephropathy)
+① hydration이 가장 효과적 (0.9% N/S)
+② NAC (N-acetylcysteine)
+24. urine에서 eosinophiliuria 나타나는 경우 2가지
+① antibiotic-induced acute allergic interstitial nephritis
+② atheroembolic AKI
+27. 투석의 적응증
+① severe hyperkalemia : > 6.5mEq/L after treatment
+② severe metabolic acidosis : HCO3 < 10mEq/L after bicarbonate therapy
+③ pulmonary edema due to fluid overload
+여기까지는 환자의 생명과 직결되므로 바로 투석해줘야 합니다.
+2017년 기출문제
+<2016 기출문제>
+127. Definition of acute kidney injury (K/DIGO guideline)
+1) 48시간이내 혈청 크레아티닌의 농도가 0.3mg/dl 이상 증가한 경우
+(Increase in sCr by ≥ 0.3 mg/dl within 48 hours)
+2) 7일 이내 혈청 크레아티닌 농도가 본인의 원래 수치보다 1.5배 이상 증가한 경우
+(Increase in sCr to ≥ 1.5 times baseline, which is known or presumed to have occurred within the prior 7 days)
+3) 6시간동안 소변량이 0.5ml/kg/hr 인 경우 (Urine volume < 0.5 ml/kg/h for 6 hours.)
+128. Cause of prolonged (4weeks) oliguric AKI (대부분은 1-2주면 좋아지는데
+만약 4주이상 oliguria일 때)
+① diffuse cortical necrosis
+② RPGN
+③ renal artery occlusion
+④ renal vasculitis
+⑤ renal emboli
+⑥ superimposed volume depletion
+129. Diagnostic index in prerenal AKI
+1) FeNa 〈 1%
+2) Urine sodium concentration :
+3) Urine creatignine to plasma creatinine ratio :
+4) Urine specific gravity : 〉1.020
+5) Urine osmolality: 〉500mosmol/kgH2O
+6) Plamsa BUN/creatinine ratio:
+7) Renal failure index: 〈1
+8) Urinary sediment :
+1) FeNa 〈 1%
+2) Urine sodium concentration: 〈 10
+3) Urine creatignine to plasma creatinine ratio: 〉 40
+4) Urine specific gravity : 〉1.020
+5) Urine osmolality: 〉 500mosmol/kgH2O
+6) Plamsa BUN/creatinine ratio: 〉 20
+7) Renal failure index: 〈1
+8) Urinary sediment : Hyaline casts
+130. FeNa 〉 1% despite prerenal AKI
+1)
+2)
+3)
+4)
+1) Diuretics 투여 후
+2) Bicarbonaturia
+3) Preexisting CRF complicated by salt wasting
+4) Adrenal insufficiency 시에 aldosterone이 나오지 않음
+131. Prevention for contrast induced nephropathy
+1)
+2)
+1) hydration이 가장 효과적!
+2) NAC (N-acetylcysteine)
+132. Diagonisos of rhabdomyolysis
+1) 요검사 :
+2) 혈액검사 : increased Cr (BUN/Cr <5), hypocalcemia, CPK ↑
+3) 확진검사 :
+1) 요검사: 요 잠혈 반응 양성이면서 RBC가 보이지 않는 경우(0-1개)
+2) 혈액검사: increased Cr (BUN/Cr <5),
+Hypocalcemia
+3) 확진 검사 : bone scanning
+원래는 bone, kidney, bladder만 보여야 정상인데, muscle이 bone scan에 의하여 보인다
+2015년 기출문제
+<2015 기출문제>
+ACUTE KIDNEY INJURY
+118. Definition of acute kidney injury (K/DIGO guideline)
+1)
+2)
+3)
+118. Definition of acute kidney injury (K/DIGO guideline)
+1) Increase in sCr by ≥ 0.3 mg/dl within 48 hours; or
+2) Increase in sCr to ≥ 1.5 times baseline, which is known or presumed to have occurred within the prior 7 days; or
+3) Urine volume < 0.5 ml/kg/h for 6 hours.
+119. Stage 3 of acute kidney injury (K/DIGO guideline)
+1)
+2)
+3)
+4) Urine output :
+119. Stage 3 of acute kidney injury (K/DIGO guideline)
+1) 3.0 times baseline
+2) Increase in serum creatinine to ≥ 4.0 mg/dl
+(Anuria for ≥ 12 hours)
+3) Initiation of renal replacement therapy
+4) Urine output : <0.3 ml/kg/h for ≥ 12 hours
+120. Causes of prolonged (4weeks) oliguric AKI
+1)
+2)
+3)
+4)
+5)
+6) Superimposed volume depletion
+120. Causes of prolonged (4weeks) oliguric AKI
+1) Diffuse cortical necrosis
+2) RPGN
+3) Renal a. occlusion
+4) Renal vasculitis
+5) Renal emboli
+6) Superimposed volume depletion
+121. FeNa <1% despite renal AKI
+1)
+2)
+3)
+4)
+5) Acute vasculitis
+121. FeNa <1% despite renal AKI
+1) Liver disease
+2) Congestive heart failure
+3) Norepinephrine administration
+4) Sever burns and sepsis
+5) Acute vasculitis
+122. Prevention for contrast induced nephropathy
+1)
+2)
+122. Prevention for contrast induced nephropathy ; hydration이 가장 효과적임
+1) NAC (N-acetylcysteine)
+2) Theophyling/aminophylline
+123. Causes of rhabdomyolysis
+1)
+2)
+3)
+4)
+5) Infection or metabolic disorders (hypophosphatemia, sever hypothyroidism)
+123. Causes of rhabdomyolysis
+1) Trauma crush injury
+2) Acute muscle ischemia
+3) Prolonged seizure, excessive exercise
+4) Heat stroke, malignant hyperthermia
+5) Infection or metabolic disorders (hypophosphatemia, sever hypothyroidism)
+<2014년 기출문제 기출문제>
+119. stage 3 of acute kidney injury (K/DIGO guideline)
+1) 이틀(2일) 만에 sCr 이 0.3 mg/dl 증가 ==>2 & 0.3
+2) 일주일(1주) 만에 원래 평소 유지하던 sCr 수치가 1.5배 증가한 경우==>1&1.5
+3) 6시간 만에 소변량이 0.5 ml/kg/h 이하로 감소한 경우==>6&0.5
+120. predisposing factors of nephrotoxic AKI (exogeneous)
+1) 환자가 고령인 경우
+2) 환자가 이전부터 chronic renal insufficiency 질환을 가지고 있었던 경우
+3) true or effective hypovolemia
+4) 다른 nephrotoxin 과 함께 사용했을 때
+121. Cause of prolonged (>4weeks) oliguric AKI
+1)RPGN
+2)superimposed volume depletion
+3)diffuse cortical necrosis
+4)renal artery occlusion
+5)renal emboli
+6)renal vasculitis
+122. Urime diagnostic indices in differentiation of prerenal vs intrinsic renal ARF
+123. FeNa >1% despite prerenal AKI
+1)이뇨제 투여 후
+2)Bicarbonaturia
+3)이전에 지니고 있던 CRF에서 sodium wasting 특징을 갖는 합병증이 생긴 경우
+4)adernal insufficiency으로 알도스테론이 나오지 않아서
+-prerenal AKI 인 경우 소변 속 Na 농도는 감소해야는데 증가하는 경우를 말합니다~
+-1)과 2)는 치료 후 합병증으로 보시면 됩니다
+:이뇨제 자체가 세뇨관에서 Na의 재흡수를 막고 물과 함께 끌고 내려가 소변으로 배출시키는 성질이 있습
+니다.
+:산증의 치료를 위해 Bicarbonate를 투여한 경우 Bicarbonate가 세뇨관에서 H이외에 Na 과 결합하여 소
+변으로 함께 Bicarbinaturia 로 배설될 수 있습니다.
+-3)은 CRF(만성신부전)이 있었는데 Na 까지 소모되는 합병증이 생긴 경우입니다.
+-4)는 부신부전으로 알도스테론이 안나와서 Na가 재흡수되지 못하고 배설되는 경우입니다.
+124. Indication of renal biopsy in AKI
+1)TTP(Thrombotic thrombocytopenic purpura)
+2)HUS(hemolytic uremic syndrome)
+3)AIN(allergic interstitial nephritis)
+4)GN(glumerulonephritis)
+5)Vasculitis
+6)AKI의 명백한 원인을 알 수 없을 때
+<2013년 기출문제 기출문제>
+2014문제와 겹치지 않는 한 문제
+4. urine에서 eosinophiliuria 나타나는 경우
+antibiotic induced acute allergic interstitial nephritis
+atheroembolic ARF
+<그 외 연도>
+3. 급성신손상을 일으키는 모형이다. 대표적인 약제 한가지를 쓰시오.
+답) NSAID
+해설) NSAIDs
+NSAIDS를 사용하면, 확장된 afferent a.가 수축되어버려 혈액이 덜 들어오게 되고, 여과가 잘 이루어지지 않아 노폐물과 creatinine이 덜 빠져 나가게됩니다. 결국 혈중 creatinine이 증가합니다.
+<2011년 기출문제 기출문제>
+1. 35세 남자, 소변량이 감소되어 내원, 다음 중에서 가능성이 있는 질환은?( 서남대 문제 09문제와 동일)
+혈청 Na/K : 140/5.0 mEq/L, BUN/Cr : 40/2.8mg/dL
+소변 Na/Cr : 50/50 mEq/L
+Dehydration
+Vomiting
+Liver disease
+Severe burns
+Diuretics
+정답:
+해설: FeNa = (50*2.8)/(50*140)*100=2
+prerenal 임에도 불구하고 FeNa >1 인경우입니다.
+이런경우는 Diuretics ② Bicarbonaturia
+③ Preexisting CRF complicated by salt wasting ④ Adrenal insufficiency 이 있습니다.
+2. 35세 여자, 폐렴으로 세팔로스포린계 항생제와 amikacin(aminoglycoside계) 사용, 입원 당시 Cr 1.5mg/dL에서 3일 뒤 5.1mg/dL로 상승, 소변 검사에서 muddy brown granular cast 관찰. 가장 가능성 있는 진단명은?
+Acute tubular necrosis
+Acute glomerulonephritis
+Rhabdomyosis
+Acute interstitial nephritis
+Renal atheroembolism
+정답:
+해설: muddy brown granular cast 관찰.-> ARF의 큰 특징! (P. 13참고)
+3. 57세 남자. 근육통과 핍뇨를 주소로 내원. 고혈압과 고지혈증(statin) 치료제 복용 중. 혈압 170/100mmHg, serum Cr : 3.0mg/dL, 소변검사-Blood (4+) RBC 0-1/HPF 급성신부전의 원인으로 가장 가능성이 있는 것은 무엇인가?
+급성 신염
+악성 고혈압
+용혈성 요독 증후군
+횡문근 융해증
+신전성 질소 혈증
+정답: Rhabdomyolysis(=횡문근융해증 )( P.21참고)
+해설: 요검사: 요 잠혈 반응 양성이면서 RBC가 보이지 않는 경우(0-1개)
+혈액검사: increased Cr(BUN/Cr <5)
+<그 외 연도 기출문제
+3. 급성신손상을 일으키는 모형이다. 대표적인 약제 한가지를 쓰시오.
+답) NSAID
+해설) NSAIDs
+NSAIDS를 사용하면, 확장된 afferent a.가 수축되어버려 혈액이 덜 들어오게 되고, 여과가 잘 이루어지지 않아 노폐물과 creatinine이 덜 빠져 나가게됩니다. 결국 혈중 creatinine이 증가합니다.
+2009년 이하 서남대 기출문제>
+1. 급성신부전에 대한 설명이다. 맞는 조합은? (05.06년)
+가. 급성 신부전의 가장 많은 형태가 신전성(prerenal) 신부전이다.
+나. 급성 신부전의 병태생리는 세뇨관 손상이 있은 후 사구체 여과율의 감소가 초래되는 것이다.
+다. 세뇨관의 허혈성 손상시에는 수질이 피질보다 쉽게 손상 받을 수 있다.
+라. 괴사되어 떨어져 나간 세뇨관 상피 세포와 세뇨관 세포에서 분리된 mucoprotein이 원주(cast)를 형성하여 세뇨관을 막아 사구체 여과율을 저하시킨다.
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+2. Azotemia와 oliguria가 있는 환자에서 다음 중 어느 것이 acute tubular necrosis에 합당한 소견인가?(05.09년)
+가. FeNa 0.6%
+나. urinary cratinine concentration 131mg/dL
+다. urine osmolarity 626 mosm/KgH2O
+라. spot urine sodium 43mEq/L
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: ATN은 intrinsic renal입니다.
+3. 급성 신부전에서 fractional excretion of sodium(FeNa)가 보통 1%이하인 것은?(05,08년)
+가 Hypovolemia
+나. Severe burns
+다. Liver disease
+라. Acute glomerulonephritis
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설:(12년도에는 으로 나와 있지만, 라. Acute glomerulonephritis <p.14참고>는 intrinsic renal 임에도 불구하고 FeNa<1%입니다. 그래서 이라고 생각합니다. )
+가,나,다 는 prerenal 이니 FeNa<1% 이고 라,는intrinsic renal 임에도 불구하고 FeNa<1% 이니 정답!
+4. 35세 남자가 소변량이 감소되어 내원하였다. 검사 결과는 다음과 같다. 다음 중에서 가능성이 있는 질환은?
+혈청 Na-K-Cl : 135-5.2-94 mEq/L
+소변 Na-K-Cl : 12-30-15 mEq/L
+가. Burns
+나. Vomiting
+다. Diarrhea
+라. Dehydration
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: urine의 Na 농도 < 20 mEq 일 때, prerenal!
+prerenal ARF의 원인<p.6참고>: - hemorrage, burns, dyhydration,
+- GI loss: vomitting, surgical drainage, diarrhea
+-renal fluid loss: diuretics, osmotic diuretics, hypoadrenalism
+5. 급성 신부전증 환자에서 신 조직검사는 다음 중에서 어느 것이 예상될 때 시행하면 좋은가?(05,06년)
+가. 사구체 신염
+나. 용혈성 요독성 (Hemolytic uremic syndrome)
+다. 알레르기 간질성 신염 (Allergic interstitial nephritis)
+라. 혈전성 혈소판 감소성 자반증(Thrombotic thrombocytopenic purpura)
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설:<p.16참고>renal biopsy indicated in GN(사구체신염), vasculitis, HUS(용혈성 요독성), TTP(혈전성 혈소판감소성 자반증), AIN(알레르기 간질성 신염)
+6. 다음 중 급성 신부전 환자에서 투석 치료의 절대적 적응증은?(05년)
+가. 치료에 반응하지 않는 폐부종
+나. 요독성 뇌증
+다. 치료에 반응하지 않는 대사성 산증
+라. 치료에 반응하지 않는 저칼륨혈증
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설:<p.18 참고>투석의 절대적 적응증!!
+① symptoms and sign of uremia
+② management of refractory hypervolemia, hyperkalemia, acidosis
+요독성 뇌증일 경우에 투석을 하긴 하지만, 절대 적응증에는 해당되지 않네요
+절대적응증 3가지 교수님이 외우라고 하셨으니까 암기암기! 그래서 답은 2번입니다.
+7. 급성 신부전에서 예후가 나쁠 것으로 생각되는 경우는? (05,06년)
+가. 하루 400mL 이하의 핍뇨
+나. 3mg/dL 이상의 혈청 creatinine
+다. multiple organ failure
+라. old age
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설:<p.19참고> Higher mortality rate*
+① older patient
+② patient with more severe renal damage
+③ serious underlying disorder (infection, cancer)
+④ patient with multiple organ failure
+⑤ oliguria at time of presentation & serum Cr > 3.0 mg/dl
+8. 급성 신부전의 치료와 예후에 관한 설명 중 바른 것은?(05년)
+가. 치료 기술의 발달로 최근 사망률은 10% 정도로 감소하였다.
+나. 사망의 가장 큰 원인은 신부전 자체에 의한 요독증이다.
+다. 혈액 투석은 급성 신부전에서 신기능의 회복을 촉진시킨다.
+라. 핍뇨성 신부전을 비핍뇨성 신부전으로 전환시키면 치료에 도움이 된다.
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: 가. 사망률 50%
+나. 사망의 가장큰 원인은 primary illness의 악화로 인한 사망
+다. 혈액투석은 합병증을 최소화시킨다
+9. 30세 여자가 교통사고로 인한 우측 대퇴부 손상으로 응급실로 내원하여 치료받던 중 내원 후 5일째부터 핍뇨가 발생되었다. 이환자에서 급성 신세뇨관 손상에 의한 핍뇨로 생각할 수 있는 소견들은?(06년)
+가. 요삼투압 > 500mOsm/Kg
+나. 요 Na > 40mEq/L
+다. 요/혈청 creatinine 비 > 40
+라. 요 나트륨 배설분획 > 1
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: 급성 신세뇨관 손상에 의한 핍뇨로 intrinsic renal에 해당합니다
+10. AFR로 치료중인 환자에서 4주 후에도 계속 소변양이 200ml/day인 경우 의심해야 되는 질환은?(06년)
+가. RPGN
+나. Renal vasculitis
+다. Renal artery occlusion
+라. ARF d/t radiocontrast dye
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: if oliguria > 4 weeks*( 대부분은 1-2주면 좋아지는데 만약 4주이상 oliguria일때!!)
+①diffuse cortical necrosis ②RPGN ③renal artery occlusion
+④renal vasculitis ⑤renal emboli ⑥superimposed volume depletion
+11. 급성 신부전 환자에서 투석 치료가 필요한 경우는?(06년)
+가. 이뇨제등의 약물치료에도 불구하고 폐부종이 심할 때
+나. 약물치료에 반응이 없는 심한 대사성 산혈증
+다. 약물치료에 반응이 없는 고칼륨혈증
+라. 하지부종이 있을 때
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+해설: <p.18 참고> indicated in maintenance phase
+① severe hyperkalemia : > 6.5 mEq/L after treatment
+② severe metabolic acidosis : HCO3 < 10 mEq/L after bicarbonate therapy
+③ pulmonary edema due to fluid overload
+④ progressive azotemia : BUN > 100, Cr > 10 mg/dl
+⑤ encephalopathy, seizure, bleeding diathesis, pericarditis, uremic enteropathy
+12. 급성 신부전의 치료와 예후에 관한 설명 중 바른 것은?(06년)
+가. 치료 기술의 발달로 최근 사망률은 10% 정도로 감소하였다.
+나. 사망의 가장 큰 원인은 신부전 자체보다는 기저 질환의 악화이다.
+다. 혈액 투석은 급성 신부전에서 신기능의 회복을 촉진시킨다.
+라. 핍뇨성 신부전을 비핍뇨성 신부전으로 전환시키면 치료에 도움이 된다.
+가,나,다 가,다 나, 라 라 가,나,다,라
+정답:
+13. ARF 신생검 lx.(07년)
+- Pre & Post - renal failure가 배제되고 axotemia의 원인이 불분명할 때
+- Ischemia, nephrotoxic ingury가 아닌 specific treatment에 반응하는 경우
+14. 급성 신부전에서 예후가 나쁠 것으로 생각되는 것은?(07년)
+- older patient
+- patient with more severe renal damage
+- serious underlying disorder (infection, cancer)
+- patient with multiple organ failure
+- oliguria at time of presentation & serum Cr > 3.0 mg/dl
+15. intrinsic renal ARF입에도 FeNa<1%인 경우?(주관식)(05.08년)
+①Liver Cirrhosis ②Chronic Heart Failure
+③Burns ④sepsis
+⑤Acute vasculitis
+16. guideline for treating acute renal failure(08년)
+- General - Avoid drugs
+- Prerenal - Restore blood pressure and intravascular volume
+- Postrenal - Urologic evaluation
+- Intrinsic - Prevent hypotension
+- convert oligura to nonoliguria
+- edema 있을 경우 80-100mg furosemide
+- edema 없을 경우 saline
+17. ARF의 주요 사망원인?(08년)
+- Underlying disease - 69.9%
+- Infection - 43.9%
+- Cardiovascular -– 36.0%
+18. Predisposing factors of Nephrotoxic ARF-exogenous(09년)
+- elderly patient
+- preexisting chronic renal insufficiency
+- true of effective hypovolemia
+- concomitant exposure to other toxin
+19. FeNa > 1% despite prerenal ARF(09년)
+- Diuretics 투여 후
+- Bicarbonaturia – sodium이 urine에 같이
+- Preexisting CRF complicated by salt wasting
+- Adrenal insufficiency
+20. ARF에서 핍뇨성을 비핍뇨성으로 전환했을 때(09년)
+- 장점 : survival rate가 증진된다.
+- 방법 : furosemide, dopamine IV, mannitol IV
+21. High mortality rate in ARF 환자(09년)
+- older patient
+- patient with more severe renal damage
+- serious underlying disorder (infection, cancer)
+- patient with multiple organ failure
+- oliguria at time of presentation & serum Cr > 3.0 mg/dl
+22. 다음은 급성신부전 유발 원인들이다. 이중 Prerenal ARF의 원인이 아닌 것은?(09년)
+Hypovolemia
+Low cardiac output
+Altered renal systemic vascular ratio
+Hyperviscosity syndrome
+Interstitial nephritis
+정답:
+해설;prerenal ARF의 원인<p.6참고>
+23. Azotemia와 Oliguria가 있는 환자. 다음 중 어느 것이 Acute tubular necrosis에 합당한 소견인가?(09년)
+FeNa 0.6%
+Ucr concentration 131mg/dL
+Urine osmolality 626mosm/kgH2O
+Spot urine sodium 43mEq/L
+Urine hyaline cast(+)
+정답:
+해설: Acute tubular necrosis 는 intrinsic renal에 해당합니다.
+urine sodium concentration> 40 (mmol)
+24. 35세 남자가 소변량이 감소되어 내원하였다. 검사결과는 다음과 같았다. 진단은?(09년)
+혈청 Na/K : 140/5.0mEq/L
+BUN/Cr : 30/2.8 mg/dL
+소변 Na/Cr :50/50 mEq/L
+부신부전 설사 심한 구토 화상 울혈성심부전
+정답:
+해설:prerenal이면서 FeNa>1%인 질병입니다.
+prerenal 임에도 불구하고 FeNa >1 인경우는
+Diuretics ② Bicarbonaturia ③ Preexisting CRF complicated by salt wasting ④ Adrenal insufficiency
+25. 급성신부전시 조직검사가 불필요한 경우는?(09년)
+Anti-GBM
+HUS
+ATN
+AIN
+TTP
+정답:
+26. ARF의 증거 4가지
+- decreased GFR
+- retention of nitrogenous waste product
+- perturbation of ECFV and electrolyte, acid-base homeostasis
+- increased BUN and s-Cr in clinically significant ARF
+daily increase in serum creatinine > 0.5 mg/day, BUN > 10 mg/day
+(문서 끝. 총 3부)

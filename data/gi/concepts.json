@@ -1,0 +1,2720 @@
+{
+ "q": {
+  "23-2Q-16": {
+   "r": [
+    "ryu-sy-gi-anatomy#식도 벽 · 위치"
+   ]
+  },
+  "23-2Q-50": {
+   "r": [
+    "ryu-sy-gi-anatomy#위 병리"
+   ]
+  },
+  "22-2Q-48": {
+   "r": [
+    "ryu-sy-gi-anatomy#Barrett 식도 · 식도암"
+   ]
+  },
+  "22-2Q-57": {
+   "r": [
+    "ryu-sy-gi-anatomy#식도 벽 · 위치"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "ryu-sy-esophagus-surgery#식도열공 탈장"
+   ]
+  },
+  "23-2Q-17": {
+   "r": [
+    "ryu-sy-esophagus-surgery#Achalasia"
+   ]
+  },
+  "23-2Q-18": {
+   "r": [
+    "ryu-sy-esophagus-surgery#식도열공 탈장"
+   ]
+  },
+  "23-2Q-19": {
+   "r": [
+    "ryu-sy-esophagus-surgery#양성 종양"
+   ]
+  },
+  "23-2Q-89": {
+   "r": [
+    "ryu-sy-esophagus-surgery#Achalasia"
+   ]
+  },
+  "22-2Q-33": {
+   "r": [
+    "ryu-sy-esophagus-surgery#식도열공 탈장"
+   ]
+  },
+  "22-2Q-39": {
+   "r": [
+    "ryu-sy-esophagus-surgery#Achalasia"
+   ]
+  },
+  "21-2Q-13": {
+   "r": [
+    "ryu-sy-esophagus-surgery#Barrett 식도",
+    "ryu-sy-gi-anatomy#Barrett 식도 · 식도암"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#천공 수술"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#궤양 출혈",
+    "kim-yd-peptic-ulcer#궤양 출혈",
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "23-2Q-22": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "23-2Q-23": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "23-2Q-24": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#Free air · 천공"
+   ]
+  },
+  "23-2Q-28": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#위절제 재건"
+   ]
+  },
+  "23-2Q-29": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#고도비만 수술"
+   ]
+  },
+  "22-2Q-09": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#Free air · 천공"
+   ]
+  },
+  "22-2Q-21": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "ryu-sy-gastric-cancer#재건"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "ryu-sy-gastric-cancer#진단 · 신체검사"
+   ]
+  },
+  "23-2Q-25": {
+   "r": [
+    "ryu-sy-gastric-cancer#치료 알고리즘 ★"
+   ]
+  },
+  "23-2Q-26": {
+   "r": [
+    "ryu-sy-gastric-cancer#치료 알고리즘 ★"
+   ]
+  },
+  "23-2Q-27": {
+   "r": [
+    "ryu-sy-gastric-cancer#진단 · 신체검사"
+   ]
+  },
+  "22-2Q-34": {
+   "r": [
+    "ryu-sy-gastric-cancer#진단 · 신체검사"
+   ]
+  },
+  "26-05": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#비대날문협착 (HPS)"
+   ]
+  },
+  "26-06": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#장중첩증 ★",
+    "hong-jh-congenital-gi-imaging#비대날문협착 (HPS)",
+    "hong-jh-congenital-gi-imaging#회전이상 · 중장 꼬임"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#식도폐쇄 + 기관식도루"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#Hirschsprung병 ★"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#기타 식도"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#기타 식도"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD",
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#설사"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#변비"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "26-81": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "26-82": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "26-83": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#변비"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#설사"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "22-2Q-41": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도암"
+   ]
+  },
+  "26-2Q-45": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#알코올성 간염"
+   ]
+  },
+  "26-2Q-47": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#횡문근융해 감별"
+   ]
+  },
+  "26-2Q-48": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐"
+   ]
+  },
+  "26-2Q-49": {
+   "r": [
+    "lee-jh-chronic-hepatitis#원발 담즙성 담관염"
+   ]
+  },
+  "26-2Q-50": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#약물 유발 간손상"
+   ]
+  },
+  "26-2Q-51": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#A형 간염",
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐"
+   ]
+  },
+  "26-2Q-52": {
+   "r": [
+    "lee-jh-chronic-hepatitis#원발 담즙성 담관염"
+   ]
+  },
+  "26-2Q-53": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#알코올성 간염"
+   ]
+  },
+  "26-2Q-54": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#A형 간염",
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐"
+   ]
+  },
+  "26-2Q-55": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐"
+   ]
+  },
+  "26-2Q-56": {
+   "r": [
+    "lee-ji-liver-approach#ALP · GGT",
+    "lee-ji-liver-approach#황달 분류"
+   ]
+  },
+  "25-100": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "25-101": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#복수 · SBP"
+   ]
+  },
+  "25-102": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#간신증후군"
+   ]
+  },
+  "25-119": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#복수 · SBP"
+   ]
+  },
+  "25-120": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#복수 · SBP"
+   ]
+  },
+  "25-121": {
+   "r": [
+    "joo-jy-peds-hbp#윌슨병 ⭐"
+   ]
+  },
+  "25-122": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#C형 간염"
+   ]
+  },
+  "25-96": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#신체 징후"
+   ]
+  },
+  "25-97": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "25-98": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#간성뇌증"
+   ]
+  },
+  "25-99": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#신체 징후"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#A형 간염",
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "22-05": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "lee-ji-liver-approach#해부 · 혈류"
+   ]
+  },
+  "22-2Q-94": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 B형 간염"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#간성뇌증"
+   ]
+  },
+  "22-46": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#C형 간염"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "21-47": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#정맥류 출혈 ⭐"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "kim-yd-peptic-ulcer#위선종"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "kim-yd-peptic-ulcer#제균 치료"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "kim-yd-peptic-ulcer#증상 · 합병증"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#만성 위염 A형 vs B형"
+   ]
+  },
+  "26-76": {
+   "r": [
+    "kim-yd-peptic-ulcer#궤양 출혈"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#출혈 양상",
+    "kim-yd-peptic-ulcer#궤양 출혈",
+    "kim-yd-peptic-ulcer#항궤양제"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "kim-yd-peptic-ulcer#제균 치료"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 병독인자"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "kim-yd-peptic-ulcer#증상 · 합병증"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "kim-yd-peptic-ulcer#궤양 출혈",
+    "kim-yd-gastritis-gi-bleeding#출혈 양상"
+   ]
+  },
+  "23-2Q-53": {
+   "r": [
+    "kim-yd-peptic-ulcer#위산 분비 · 점막 방어"
+   ]
+  },
+  "23-2Q-54": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 병독인자"
+   ]
+  },
+  "23-2Q-55": {
+   "r": [
+    "kim-yd-peptic-ulcer#증상 · 합병증"
+   ]
+  },
+  "23-2Q-56": {
+   "r": [
+    "kim-yd-peptic-ulcer#증상 · 합병증"
+   ]
+  },
+  "22-2Q-40": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 진단",
+    "kim-yd-peptic-ulcer#제균 치료"
+   ]
+  },
+  "22-2Q-63": {
+   "r": [
+    "kim-yd-peptic-ulcer#원인 · 병리"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "kim-yd-peptic-ulcer#원인 · 병리"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "26-32": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈",
+    "kim-yd-gastritis-gi-bleeding#궤양 출혈"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈",
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "23-2Q-47": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "23-2Q-48": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈"
+   ]
+  },
+  "23-2Q-49": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "23-2Q-51": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#특수 위염"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "lee-jh-pancreatitis#원인 ⭐"
+   ]
+  },
+  "22-2Q-25": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#출혈 양상"
+   ]
+  },
+  "22-2Q-26": {
+   "r": [
+    "kim-yd-peptic-ulcer#제균 치료",
+    "kim-yd-gastritis-gi-bleeding#만성 위염 A형 vs B형"
+   ]
+  },
+  "22-2Q-27": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#정맥류 출혈"
+   ]
+  },
+  "22-2Q-62": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "22-2Q-92": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈",
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "moon-sp-acute-abdomen#궤양 천공 (m/c 천공)"
+   ]
+  },
+  "26-2Q-64": {
+   "r": [
+    "moon-sp-hbp-case#담도암"
+   ]
+  },
+  "26-2Q-65": {
+   "r": [
+    "moon-sp-acute-abdomen#급성 담낭염",
+    "moon-sp-hbp-case#담도암",
+    "moon-sp-hbp-case#췌장암"
+   ]
+  },
+  "26-2Q-66": {
+   "r": [
+    "moon-sp-hbp-case#간세포암"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "moon-sp-acute-abdomen#급성 장간막 허혈"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "moon-sp-acute-abdomen#구불결장 꼬임",
+    "moon-sp-acute-abdomen#유착성 소장폐쇄",
+    "moon-sp-acute-abdomen#구불결장 게실염(천공)"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "moon-sp-acute-abdomen#궤양 천공 (m/c 천공)"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "moon-sp-acute-abdomen#독성 거대결장"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "moon-sp-acute-abdomen#장중첩증"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "moon-sp-acute-abdomen#구불결장 게실염(천공)",
+    "moon-sp-acute-abdomen#구불결장 꼬임"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "moon-sp-acute-abdomen#대동맥 파열"
+   ]
+  },
+  "23-2Q-81": {
+   "r": [
+    "moon-sp-acute-abdomen#급성 담낭염"
+   ]
+  },
+  "23-2Q-82": {
+   "r": [
+    "moon-sp-acute-abdomen#구불결장 게실염(천공)",
+    "moon-sp-acute-abdomen#구불결장 꼬임"
+   ]
+  },
+  "23-2Q-83": {
+   "r": [
+    "moon-sp-acute-abdomen#충수염",
+    "moon-sp-acute-abdomen#맹장 게실염"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "moon-sp-acute-abdomen#비장 손상 (좌상복부)"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "moon-sp-acute-abdomen#교액 서혜부 탈장 · 내탈장"
+   ]
+  },
+  "22-2Q-22": {
+   "r": [
+    "moon-sp-acute-abdomen#관상 장기 폐쇄 (colic)"
+   ]
+  },
+  "22-2Q-35": {
+   "r": [
+    "moon-sp-acute-abdomen#급성 장간막 허혈"
+   ]
+  },
+  "22-2Q-50": {
+   "r": [
+    "moon-sp-acute-abdomen#벽측복막 염증 (체성통)"
+   ]
+  },
+  "26-84": {
+   "r": [
+    "kim-sj-malabsorption#지질 소화 · 지방변"
+   ]
+  },
+  "26-85": {
+   "r": [
+    "kim-sj-malabsorption#담즙산 · 장간순환"
+   ]
+  },
+  "26-86": {
+   "r": [
+    "kim-sj-malabsorption#Schilling test ★"
+   ]
+  },
+  "26-87": {
+   "r": [
+    "kim-sj-malabsorption#단장증후군"
+   ]
+  },
+  "25-87": {
+   "r": [
+    "kim-sj-malabsorption#지질 소화 · 지방변"
+   ]
+  },
+  "25-89": {
+   "r": [
+    "kim-sj-malabsorption#Schilling test ★"
+   ]
+  },
+  "25-90": {
+   "r": [
+    "kim-sj-malabsorption#단장증후군"
+   ]
+  },
+  "23-2Q-90": {
+   "r": [
+    "kim-sj-malabsorption#담즙산 · 장간순환"
+   ]
+  },
+  "23-2Q-91": {
+   "r": [
+    "kim-sj-malabsorption#Schilling test ★"
+   ]
+  },
+  "23-2Q-92": {
+   "r": [
+    "kim-sj-malabsorption#단장증후군"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#증상 · 병기"
+   ]
+  },
+  "26-51": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#Lynch 증후군 (HNPCC)"
+   ]
+  },
+  "26-88": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#위험인자 · 예방 ★"
+   ]
+  },
+  "26-89": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#FAP ★"
+   ]
+  },
+  "26-90": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#선별 검사 ★"
+   ]
+  },
+  "26-91": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#감시 대장내시경 ★"
+   ]
+  },
+  "25-91": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#위험인자 · 예방 ★"
+   ]
+  },
+  "25-94": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#감시 대장내시경 ★"
+   ]
+  },
+  "23-2Q-93": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#위험인자 · 예방 ★"
+   ]
+  },
+  "23-2Q-94": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#FAP ★"
+   ]
+  },
+  "23-2Q-95": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#선별 검사 ★"
+   ]
+  },
+  "22-2Q-38": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#감시 대장내시경 ★"
+   ]
+  },
+  "21-39": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#감시 대장내시경 ★"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#내시경 치료"
+   ]
+  },
+  "21-58": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#내시경 치료"
+   ]
+  },
+  "21-61": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#FAP ★"
+   ]
+  },
+  "26-2Q-04": {
+   "r": [
+    "kim-sj-cirrhosis#간성뇌증",
+    "kim-sj-cirrhosis#복수"
+   ]
+  },
+  "26-2Q-05": {
+   "r": [
+    "kim-sj-cirrhosis#문맥고혈압 ⭐",
+    "kim-sj-cirrhosis#복수"
+   ]
+  },
+  "26-2Q-06": {
+   "r": [
+    "kim-sj-cirrhosis#정맥류 출혈 ⭐"
+   ]
+  },
+  "26-2Q-07": {
+   "r": [
+    "kim-sj-cirrhosis#간성뇌증"
+   ]
+  },
+  "26-2Q-09": {
+   "r": [
+    "kim-sj-cirrhosis#정맥류 출혈 ⭐"
+   ]
+  },
+  "26-2Q-10": {
+   "r": [
+    "kim-sj-cirrhosis#복수"
+   ]
+  },
+  "26-2Q-11": {
+   "r": [
+    "kim-sj-cirrhosis#간신증후군"
+   ]
+  },
+  "26-07": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#만성 복통"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#구토"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "joo-jy-peds-gi#위식도 역류"
+   ]
+  },
+  "25-142": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#탈수 평가 · 수액"
+   ]
+  },
+  "23-2Q-58": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#탈수 평가 · 수액"
+   ]
+  },
+  "23-2Q-59": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#감염성 설사"
+   ]
+  },
+  "23-2Q-61": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#변비"
+   ]
+  },
+  "22-2Q-19": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#감염성 설사"
+   ]
+  },
+  "22-2Q-30": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#설사 정의 · 기전"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "joo-jy-peds-gi#장중첩증 ⭐"
+   ]
+  },
+  "26-09": {
+   "r": [
+    "joo-jy-peds-gi#비대 날문 협착증 ⭐"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "joo-jy-peds-gi#아구창"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "joo-jy-peds-gi#선천 거대결장 ⭐"
+   ]
+  },
+  "26-92": {
+   "r": [
+    "joo-jy-peds-gi#위식도 역류"
+   ]
+  },
+  "25-135": {
+   "r": [
+    "joo-jy-peds-gi#비대 날문 협착증 ⭐"
+   ]
+  },
+  "25-136": {
+   "r": [
+    "joo-jy-peds-gi#장중첩증 ⭐"
+   ]
+  },
+  "25-137": {
+   "r": [
+    "joo-jy-peds-gi#선천 거대결장 ⭐"
+   ]
+  },
+  "25-138": {
+   "r": [
+    "joo-jy-peds-gi#위식도 역류"
+   ]
+  },
+  "25-143": {
+   "r": [
+    "joo-jy-peds-gi#음식 단백 유발 직결장염"
+   ]
+  },
+  "23-2Q-60": {
+   "r": [
+    "joo-jy-peds-gi#음식 단백 유발 직결장염"
+   ]
+  },
+  "23-2Q-62": {
+   "r": [
+    "joo-jy-peds-gi#비대 날문 협착증 ⭐"
+   ]
+  },
+  "23-2Q-63": {
+   "r": [
+    "joo-jy-peds-gi#장중첩증 ⭐"
+   ]
+  },
+  "23-2Q-64": {
+   "r": [
+    "joo-jy-peds-gi#멕켈 게실 · 이물"
+   ]
+  },
+  "23-2Q-65": {
+   "r": [
+    "joo-jy-peds-gi#음식 단백 유발 직결장염"
+   ]
+  },
+  "23-2Q-66": {
+   "r": [
+    "joo-jy-peds-gi#식도 폐쇄 · 기관식도루 ⭐"
+   ]
+  },
+  "23-2Q-79": {
+   "r": [
+    "joo-jy-peds-gi#식도 폐쇄 · 기관식도루 ⭐"
+   ]
+  },
+  "21-78": {
+   "r": [
+    "joo-jy-peds-gi#장중첩증 ⭐"
+   ]
+  },
+  "26-2Q-39": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 담즙정체 ⭐"
+   ]
+  },
+  "26-2Q-40": {
+   "r": [
+    "joo-jy-peds-hbp#간외 담도 폐쇄"
+   ]
+  },
+  "25-140": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 B형 간염"
+   ]
+  },
+  "25-144": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 B형 간염"
+   ]
+  },
+  "23-2Q-67": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 B형 간염"
+   ]
+  },
+  "26-49": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#장내 세균 · 영양 재활용"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#직장 · 근막"
+   ]
+  },
+  "26-60": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#서혜부 탈장 해부"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#장내 세균 · 영양 재활용"
+   ]
+  },
+  "25-81": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#혈관 · 림프 ★"
+   ]
+  },
+  "25-83": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#서혜부 탈장 해부"
+   ]
+  },
+  "23-2Q-11": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#수술 방법"
+   ]
+  },
+  "23-2Q-31": {
+   "r": [
+    "kim-kj-anal-disease#항문관 해부 ★",
+    "kim-kj-colorectal-anatomy-hernia#직장 · 근막"
+   ]
+  },
+  "23-2Q-36": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#장내 세균 · 영양 재활용"
+   ]
+  },
+  "23-2Q-37": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#혈관 · 림프 ★"
+   ]
+  },
+  "22-2Q-14": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#감염성 · 부식성 식도염"
+   ]
+  },
+  "22-2Q-15": {
+   "r": [
+    "kim-yd-peptic-ulcer#원인 · 병리",
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "22-2Q-17": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#진단 · 장 준비"
+   ]
+  },
+  "22-2Q-18": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#장내 세균 · 영양 재활용"
+   ]
+  },
+  "22-2Q-67": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#직장 · 근막",
+    "kim-kj-anal-disease#항문관 해부 ★"
+   ]
+  },
+  "22-2Q-77": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#Lynch (HNPCC)"
+   ]
+  },
+  "21-59": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "21-92": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "26-48": {
+   "r": [
+    "kim-kj-anal-disease#항문관 해부 ★",
+    "kim-kj-colorectal-anatomy-hernia#직장 · 근막"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "kim-kj-anal-disease#치핵"
+   ]
+  },
+  "26-55": {
+   "r": [
+    "kim-kj-anal-disease#치열"
+   ]
+  },
+  "25-71": {
+   "r": [
+    "kim-kj-anal-disease#항문관 해부 ★"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "kim-kj-anal-disease#기타 항문 질환"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "kim-kj-anal-disease#치핵"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "kim-kj-anal-disease#항문 농양 · 치루 ★"
+   ]
+  },
+  "25-80": {
+   "r": [
+    "kim-kj-anal-disease#치열"
+   ]
+  },
+  "23-2Q-30": {
+   "r": [
+    "kim-kj-anal-disease#항문 농양 · 치루 ★"
+   ]
+  },
+  "23-2Q-32": {
+   "r": [
+    "kim-kj-anal-disease#치핵"
+   ]
+  },
+  "23-2Q-33": {
+   "r": [
+    "kim-kj-anal-disease#기타 항문 질환",
+    "kim-kj-colorectal-cancer-tx#직장암 ★"
+   ]
+  },
+  "23-2Q-42": {
+   "r": [
+    "kim-kj-anal-disease#변실금 · 직장탈출"
+   ]
+  },
+  "22-2Q-45": {
+   "r": [
+    "kim-kj-anal-disease#치열",
+    "kim-kj-anal-disease#변실금 · 직장탈출"
+   ]
+  },
+  "22-2Q-53": {
+   "r": [
+    "kim-kj-anal-disease#변실금 · 직장탈출"
+   ]
+  },
+  "22-2Q-83": {
+   "r": [
+    "kim-kj-anal-disease#항문 농양 · 치루 ★"
+   ]
+  },
+  "22-2Q-89": {
+   "r": [
+    "kim-kj-anal-disease#항문 농양 · 치루 ★"
+   ]
+  },
+  "26-58": {
+   "r": [
+    "kim-kj-small-bowel-surgery#단장증후군"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장폐쇄 ★"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장 종양"
+   ]
+  },
+  "25-85": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장폐쇄 ★"
+   ]
+  },
+  "25-86": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장 종양"
+   ]
+  },
+  "23-2Q-43": {
+   "r": [
+    "kim-kj-small-bowel-surgery#장피누공"
+   ]
+  },
+  "23-2Q-44": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장 종양"
+   ]
+  },
+  "23-2Q-45": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장폐쇄 ★"
+   ]
+  },
+  "23-2Q-69": {
+   "r": [
+    "kim-kj-small-bowel-surgery#크론병 (외과)"
+   ]
+  },
+  "22-2Q-01": {
+   "r": [
+    "kim-yh-colorectal-benign#궤양성 대장염 (외과)"
+   ]
+  },
+  "22-2Q-06": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장 종양"
+   ]
+  },
+  "22-2Q-07": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장폐쇄 ★"
+   ]
+  },
+  "22-2Q-11": {
+   "r": [
+    "moon-sp-acute-abdomen#벽측복막 염증 (체성통)"
+   ]
+  },
+  "22-2Q-42": {
+   "r": [
+    "kim-yh-colorectal-benign#급성 충수염 진단"
+   ]
+  },
+  "22-2Q-54": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "22-2Q-70": {
+   "r": [
+    "kim-yd-peptic-ulcer#위산 분비 · 점막 방어"
+   ]
+  },
+  "22-2Q-79": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "22-2Q-82": {
+   "r": [
+    "kim-kj-small-bowel-surgery#단장증후군"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#좌 vs 우 · 진단"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#직장암 ★",
+    "kim-kj-colorectal-cancer-tx#결장암 치료"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#FAP 수술"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#Lynch (HNPCC)"
+   ]
+  },
+  "25-75": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#좌 vs 우 · 진단"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#병기 · 예후"
+   ]
+  },
+  "25-82": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#직장암 ★"
+   ]
+  },
+  "23-2Q-38": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#결장암 치료",
+    "kim-kj-colorectal-cancer-tx#직장암 ★"
+   ]
+  },
+  "23-2Q-39": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#직장암 ★"
+   ]
+  },
+  "23-2Q-40": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#병기 · 예후"
+   ]
+  },
+  "23-2Q-41": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#Lynch (HNPCC)"
+   ]
+  },
+  "22-2Q-29": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#FAP 수술"
+   ]
+  },
+  "22-2Q-65": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#결장암 치료"
+   ]
+  },
+  "22-2Q-75": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#직장암 ★",
+    "kim-kj-colorectal-cancer-tx#결장암 치료"
+   ]
+  },
+  "22-2Q-91": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "21-2Q-31": {
+   "r": [
+    "joo-jy-peds-gi#만성 비특이 설사"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "ryu-sy-gi-anatomy#소화관 벽 층"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#만성 위염 A형 vs B형"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#Ménétrier병"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "lee-jun-ibd-1#생물학제제 · 치료 목표"
+   ]
+  },
+  "26-44": {
+   "r": [
+    "kim-yh-colorectal-benign#궤양성 대장염 (외과)"
+   ]
+  },
+  "26-59": {
+   "r": [
+    "kim-kj-small-bowel-surgery#크론병 (외과)"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#탈장 수술 · 기타 탈장"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "kim-yh-colorectal-benign#결장 꼬임"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "kim-yh-colorectal-benign#궤양성 대장염 (외과)"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "kim-yh-colorectal-benign#대장 가성폐쇄 (Ogilvie)"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염",
+    "kim-yh-colorectal-benign#급성 충수염 진단",
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "26-73": {
+   "r": [
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염"
+   ]
+  },
+  "26-74": {
+   "r": [
+    "kim-yh-colorectal-benign#급성 충수염 진단"
+   ]
+  },
+  "26-75": {
+   "r": [
+    "kim-yh-colorectal-benign#충수 종양"
+   ]
+  },
+  "25-103": {
+   "r": [
+    "kim-yh-colorectal-benign#결장 꼬임"
+   ]
+  },
+  "25-104": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "25-105": {
+   "r": [
+    "kim-yh-colorectal-benign#궤양성 대장염 (외과)"
+   ]
+  },
+  "25-106": {
+   "r": [
+    "kim-yh-colorectal-benign#대장 가성폐쇄 (Ogilvie)"
+   ]
+  },
+  "25-107": {
+   "r": [
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염",
+    "kim-yh-colorectal-benign#급성 충수염 진단",
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "25-109": {
+   "r": [
+    "kim-yh-colorectal-benign#급성 충수염 진단"
+   ]
+  },
+  "25-110": {
+   "r": [
+    "kim-yh-colorectal-benign#충수 종양"
+   ]
+  },
+  "23-2Q-70": {
+   "r": [
+    "kim-yh-colorectal-benign#크론병 (외과)"
+   ]
+  },
+  "23-2Q-71": {
+   "r": [
+    "kim-yh-colorectal-benign#궤양성 대장염 (외과)"
+   ]
+  },
+  "23-2Q-73": {
+   "r": [
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염"
+   ]
+  },
+  "22-2Q-43": {
+   "r": [
+    "kim-yh-colorectal-benign#급성 충수염 진단"
+   ]
+  },
+  "22-2Q-44": {
+   "r": [
+    "kim-yh-colorectal-benign#결장 꼬임",
+    "kim-yh-colorectal-benign#게실염",
+    "kim-yh-colorectal-benign#대장 가성폐쇄 (Ogilvie)"
+   ]
+  },
+  "22-2Q-66": {
+   "r": [
+    "kim-yh-colorectal-benign#충수 종양"
+   ]
+  },
+  "22-2Q-80": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "21-67": {
+   "r": [
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염",
+    "kim-yh-colorectal-benign#급성 충수염 진단"
+   ]
+  },
+  "21-94": {
+   "r": [
+    "kim-kj-small-bowel-surgery#크론병 (외과)"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "lee-jun-ibd-1#UC 치료"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "lee-jun-ibd-1#IBD 개요 · 병인"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "lee-jun-ibd-1#UC 치료"
+   ]
+  },
+  "23-2Q-09": {
+   "r": [
+    "lee-jun-ibd-1#UC 내시경 ★"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#특수 위염"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "lee-jun-ibd-others#장결핵 ⭐"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "lee-jun-ibd-others#방사선 대장염"
+   ]
+  },
+  "26-45": {
+   "r": [
+    "lee-jun-ibd-others#게실 질환"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "lee-jun-ibd-others#과민성 장증후군"
+   ]
+  },
+  "26-47": {
+   "r": [
+    "lee-jun-ibd-others#장간막 허혈"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "lee-jun-ibd-others#장결핵 ⭐",
+    "lee-jun-ibd-1#UC 내시경 ★"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "lee-jun-ibd-others#장결핵 ⭐"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "lee-jun-ibd-others#IBD와 임신"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "lee-jun-ibd-others#독성거대결장"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "lee-jun-ibd-others#독성거대결장"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "lee-jun-ibd-others#장간막 허혈"
+   ]
+  },
+  "23-2Q-10": {
+   "r": [
+    "lee-jun-ibd-1#UC 분류"
+   ]
+  },
+  "23-2Q-12": {
+   "r": [
+    "lee-jun-ibd-others#방사선 대장염"
+   ]
+  },
+  "23-2Q-13": {
+   "r": [
+    "lee-jun-ibd-others#장결핵 ⭐"
+   ]
+  },
+  "23-2Q-14": {
+   "r": [
+    "lee-jun-ibd-others#게실 질환"
+   ]
+  },
+  "23-2Q-15": {
+   "r": [
+    "lee-jun-ibd-others#과민성 장증후군"
+   ]
+  },
+  "23-2Q-97": {
+   "r": [
+    "lee-jun-ibd-1#UC 정의 · 임상"
+   ]
+  },
+  "22-2Q-13": {
+   "r": [
+    "lee-jun-ibd-1#UC 치료"
+   ]
+  },
+  "22-2Q-24": {
+   "r": [
+    "lee-jun-ibd-others#방사선 대장염"
+   ]
+  },
+  "22-2Q-37": {
+   "r": [
+    "lee-jun-ibd-others#게실 질환"
+   ]
+  },
+  "22-2Q-60": {
+   "r": [
+    "lee-jun-ibd-1#UC 내시경 ★",
+    "lee-jun-ibd-others#장 베체트"
+   ]
+  },
+  "22-2Q-72": {
+   "r": [
+    "lee-jun-ibd-others#현미경적 대장염"
+   ]
+  },
+  "21-18": {
+   "r": [
+    "lee-jun-ibd-others#장간막 허혈",
+    "lee-jun-ibd-others#방사선 대장염",
+    "lee-jun-ibd-others#독성거대결장"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "kim-jw-gi-imaging#SMA 증후군"
+   ]
+  },
+  "26-64": {
+   "r": [
+    "kim-jw-gi-imaging#진행성 위암 ⭐"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "kim-jw-gi-imaging#이완불능증 ⭐"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "kim-jw-gi-imaging#진행성 위암 ⭐"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "kim-jw-gi-imaging#대장암",
+    "kim-jw-gi-imaging#허혈성 대장염",
+    "kim-jw-gi-imaging#크론병 ⭐"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "kim-jw-gi-imaging#크론병 ⭐"
+   ]
+  },
+  "23-2Q-74": {
+   "r": [
+    "kim-jw-gi-imaging#식도암"
+   ]
+  },
+  "23-2Q-75": {
+   "r": [
+    "kim-jw-gi-imaging#진행성 위암 ⭐"
+   ]
+  },
+  "23-2Q-76": {
+   "r": [
+    "kim-jw-gi-imaging#소장 폐쇄 ⭐"
+   ]
+  },
+  "23-2Q-77": {
+   "r": [
+    "kim-jw-gi-imaging#크론병 ⭐"
+   ]
+  },
+  "23-2Q-80": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#십이지장 폐쇄·협착"
+   ]
+  },
+  "22-2Q-08": {
+   "r": [
+    "kim-jw-gi-imaging#식도암"
+   ]
+  },
+  "22-2Q-32": {
+   "r": [
+    "kim-jw-gi-imaging#급성 충수염"
+   ]
+  },
+  "22-2Q-47": {
+   "r": [
+    "kim-jw-gi-imaging#소장 폐쇄 ⭐"
+   ]
+  },
+  "22-2Q-56": {
+   "r": [
+    "kim-jw-gi-imaging#GIST"
+   ]
+  },
+  "22-2Q-78": {
+   "r": [
+    "kim-jw-gi-imaging#크론병 ⭐"
+   ]
+  },
+  "26-2Q-41": {
+   "r": [
+    "kim-jw-hbp-imaging#간세포암 ⭐"
+   ]
+  },
+  "26-2Q-42": {
+   "r": [
+    "kim-jw-hbp-imaging#간경변 ⭐"
+   ]
+  },
+  "26-2Q-43": {
+   "r": [
+    "kim-jw-hbp-imaging#담석 · 급성 담낭염"
+   ]
+  },
+  "26-2Q-44": {
+   "r": [
+    "kim-jw-hbp-imaging#급성 췌장염"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "kim-jw-hbp-imaging#총담관결석 · 간내결석"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "kim-jw-hbp-imaging#간경변 ⭐"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "kim-jw-hbp-imaging#담낭 용종 · 담낭암",
+    "kim-jw-hbp-imaging#담석 · 급성 담낭염"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "kim-jw-hbp-imaging#간경변 ⭐"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "kim-jw-hbp-imaging#만성 췌장염"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "kim-jw-hbp-imaging#총담관결석 · 간내결석"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "kim-jw-hbp-imaging#간경변 ⭐"
+   ]
+  },
+  "26-2Q-57": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐",
+    "choi-ng-hbp-anatomy-biliary#담관암"
+   ]
+  },
+  "26-2Q-58": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간내담석"
+   ]
+  },
+  "26-2Q-59": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담관암"
+   ]
+  },
+  "26-2Q-60": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담낭암"
+   ]
+  },
+  "26-2Q-61": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#총담관낭"
+   ]
+  },
+  "26-2Q-62": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#급성 담낭염",
+    "choi-ng-hbp-anatomy-biliary#담석 · 만성 담낭염"
+   ]
+  },
+  "26-50": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#대장암 동시성 간 전이"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "25-60": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#총담관낭"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#급성 담낭염",
+    "choi-ng-hbp-anatomy-biliary#담석 · 만성 담낭염",
+    "choi-ng-hbp-anatomy-biliary#담낭암"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담석 · 만성 담낭염",
+    "choi-ng-hbp-anatomy-biliary#담낭 용종"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담석 · 만성 담낭염"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담낭암"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담관암"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담낭암"
+   ]
+  },
+  "26-2Q-12": {
+   "r": [
+    "lee-jh-pancreatitis#만성 췌장염"
+   ]
+  },
+  "26-2Q-13": {
+   "r": [
+    "lee-jh-pancreas-tumor#낭성 병변 분류",
+    "lee-jh-pancreatitis#국소 합병증",
+    "lee-jh-pancreatitis#만성 췌장염"
+   ]
+  },
+  "26-2Q-16": {
+   "r": [
+    "lee-jh-pancreatitis#자가면역 췌장염"
+   ]
+  },
+  "26-2Q-17": {
+   "r": [
+    "lee-jh-pancreatitis#치료"
+   ]
+  },
+  "25-123": {
+   "r": [
+    "lee-jh-pancreatitis#국소 합병증"
+   ]
+  },
+  "25-124": {
+   "r": [
+    "lee-jh-pancreatitis#만성 췌장염"
+   ]
+  },
+  "25-125": {
+   "r": [
+    "lee-jh-pancreas-tumor#낭성 병변 분류",
+    "lee-jh-pancreatitis#국소 합병증"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "lee-jh-pancreatitis#원인 ⭐"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "lee-jh-pancreatitis#자가면역 췌장염",
+    "lee-jh-pancreas-tumor#낭성 병변 분류",
+    "lee-jh-chronic-hepatitis#자가면역 간염"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "lee-jh-pancreatitis#중증도 · 예후"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "lee-jh-pancreatitis#국소 합병증",
+    "lee-jh-pancreas-tumor#낭성 병변 분류"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "lee-jh-pancreatitis#자가면역 췌장염"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "lee-jh-pancreatitis#진단 ⭐"
+   ]
+  },
+  "22-2Q-81": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "26-2Q-24": {
+   "r": [
+    "lee-jh-chronic-hepatitis#정의 · 만성화",
+    "lee-jh-chronic-hepatitis#D형 간염"
+   ]
+  },
+  "26-2Q-25": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 산모"
+   ]
+  },
+  "26-2Q-26": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 약제 ⭐"
+   ]
+  },
+  "26-2Q-29": {
+   "r": [
+    "lee-jh-chronic-hepatitis#만성 C형 간염"
+   ]
+  },
+  "26-2Q-31": {
+   "r": [
+    "lee-jh-chronic-hepatitis#혈청 표지자 해석",
+    "lee-jh-chronic-hepatitis#만성 C형 간염",
+    "lee-jh-chronic-hepatitis#D형 간염"
+   ]
+  },
+  "25-117": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 산모"
+   ]
+  },
+  "25-118": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 약제 ⭐"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "lee-jh-chronic-hepatitis#만성 C형 간염",
+    "lee-jh-chronic-hepatitis#혈청 표지자 해석"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "lee-jh-chronic-hepatitis#만성 B형 간염 단계"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 산모"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "lee-jh-chronic-hepatitis#만성 C형 간염"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 약제 ⭐",
+    "lee-jh-chronic-hepatitis#만성 B형 간염 단계",
+    "lee-jh-chronic-hepatitis#B형 간염 산모"
+   ]
+  },
+  "26-2Q-18": {
+   "r": [
+    "lee-jh-pancreas-tumor#치료"
+   ]
+  },
+  "26-2Q-28": {
+   "r": [
+    "kim-sj-cirrhosis#간성뇌증"
+   ]
+  },
+  "26-2Q-30": {
+   "r": [
+    "joo-jy-peds-hbp#윌슨병 ⭐"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간",
+    "lee-jh-chronic-hepatitis#B형 간염 산모",
+    "lee-jh-chronic-hepatitis#만성 B형 간염 단계"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "lee-jh-chronic-hepatitis#원발 담즙성 담관염"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "lee-jh-chronic-hepatitis#원발 담즙성 담관염"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "lee-jh-chronic-hepatitis#폐쇄성 황달 효소"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "lee-jh-chronic-hepatitis#폐쇄성 황달 효소"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "lee-jh-chronic-hepatitis#약물 · 알코올 · 지방간"
+   ]
+  },
+  "26-2Q-23": {
+   "r": [
+    "lee-jh-pancreas-tumor#검사 ⭐"
+   ]
+  },
+  "25-127": {
+   "r": [
+    "lee-jh-pancreas-tumor#치료"
+   ]
+  },
+  "25-129": {
+   "r": [
+    "lee-jh-pancreas-tumor#IPMN ⭐"
+   ]
+  },
+  "25-130": {
+   "r": [
+    "lee-jh-pancreas-tumor#검사 ⭐"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "lee-jh-pancreas-tumor#검사 ⭐"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "lee-jh-pancreas-tumor#치료"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "lee-jh-pancreas-tumor#역학 · 위험"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "lee-jh-pancreas-tumor#치료"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "lee-jh-pancreas-tumor#IPMN ⭐"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "lee-jh-pancreas-tumor#치료"
+   ]
+  },
+  "26-2Q-14": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐"
+   ]
+  },
+  "26-2Q-15": {
+   "r": [
+    "lee-jh-biliary-benign#총담관낭 ⭐"
+   ]
+  },
+  "26-2Q-19": {
+   "r": [
+    "lee-jh-biliary-benign#담낭 담석 치료"
+   ]
+  },
+  "26-2Q-20": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐"
+   ]
+  },
+  "26-2Q-21": {
+   "r": [
+    "lee-jh-pancreas-tumor#IPMN ⭐"
+   ]
+  },
+  "26-2Q-27": {
+   "r": [
+    "kim-sj-cirrhosis#SBP"
+   ]
+  },
+  "25-131": {
+   "r": [
+    "lee-jh-biliary-benign#총담관낭 ⭐"
+   ]
+  },
+  "25-132": {
+   "r": [
+    "lee-jh-biliary-benign#흑색 색소 담석"
+   ]
+  },
+  "25-133": {
+   "r": [
+    "lee-jh-biliary-benign#혈액담즙증"
+   ]
+  },
+  "25-134": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "lee-jh-biliary-benign#총담관결석"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "lee-jh-biliary-benign#총담관낭 ⭐"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐",
+    "lee-jh-biliary-benign#총담관결석"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "lee-jh-biliary-benign#흑색 색소 담석"
+   ]
+  },
+  "26-2Q-33": {
+   "r": [
+    "shin-mh-biliary-abscess#증상 담석 · 담낭염"
+   ]
+  },
+  "26-2Q-34": {
+   "r": [
+    "shin-mh-biliary-abscess#화농성 간농양 ⭐",
+    "shin-mh-biliary-abscess#Klebsiella 간농양"
+   ]
+  },
+  "26-2Q-36": {
+   "r": [
+    "shin-mh-liver-tumor#근치 치료 ⭐"
+   ]
+  },
+  "26-2Q-37": {
+   "r": [
+    "shin-mh-liver-tumor#근치 치료 ⭐",
+    "shin-mh-liver-tumor#간이식"
+   ]
+  },
+  "26-2Q-38": {
+   "r": [
+    "shin-mh-liver-tumor#국소 · 전신 치료",
+    "shin-mh-liver-tumor#근치 치료 ⭐"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "shin-mh-biliary-abscess#담낭 용종"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "shin-mh-biliary-abscess#증상 담석 · 담낭염"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "shin-mh-biliary-abscess#Klebsiella 간농양"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "shin-mh-biliary-abscess#무증상 담석"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "shin-mh-biliary-abscess#담낭 용종"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "shin-mh-biliary-abscess#재발성 화농성 담관염"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "shin-mh-biliary-abscess#담즙 누출 · 잔류 담석"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "shin-mh-biliary-abscess#담즙 누출 · 잔류 담석"
+   ]
+  },
+  "22-25": {
+   "r": [
+    "shin-mh-biliary-abscess#재발성 화농성 담관염"
+   ]
+  },
+  "22-27": {
+   "r": [
+    "shin-mh-biliary-abscess#화농성 간농양 ⭐"
+   ]
+  },
+  "26-2Q-01": {
+   "r": [
+    "shin-dg-pancreas-surgery#PD · PPPD",
+    "shin-dg-pancreas-surgery#DP",
+    "shin-dg-pancreas-surgery#TP · CP · 국소 절제"
+   ]
+  },
+  "26-2Q-02": {
+   "r": [
+    "shin-dg-pancreas-surgery#가성동맥류 출혈 ⭐"
+   ]
+  },
+  "26-2Q-03": {
+   "r": [
+    "shin-dg-pancreas-surgery#비장절제 후 OPSI"
+   ]
+  },
+  "26-2Q-32": {
+   "r": [
+    "shin-dg-pancreas-surgery#보조치료"
+   ]
+  },
+  "25-111": {
+   "r": [
+    "shin-dg-pancreas-surgery#PD · PPPD",
+    "shin-dg-pancreas-surgery#DP",
+    "shin-dg-pancreas-surgery#TP · CP · 국소 절제"
+   ]
+  },
+  "25-112": {
+   "r": [
+    "shin-dg-pancreas-surgery#가성동맥류 출혈 ⭐"
+   ]
+  },
+  "25-113": {
+   "r": [
+    "shin-dg-pancreas-surgery#비장절제 후 OPSI"
+   ]
+  },
+  "25-114": {
+   "r": [
+    "shin-dg-pancreas-surgery#보조치료"
+   ]
+  },
+  "V01": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#미주신경절단술 ★"
+   ]
+  },
+  "V02": {
+   "r": [
+    "ryu-sy-peptic-ulcer-surgery#천공 수술"
+   ]
+  },
+  "V03": {
+   "r": [
+    "ryu-sy-gastric-cancer#재건"
+   ]
+  },
+  "V04": {
+   "r": [
+    "ryu-sy-gastric-cancer#진단 · 신체검사"
+   ]
+  },
+  "V05": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#비대날문협착 (HPS)"
+   ]
+  },
+  "V06": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#장중첩증 ★"
+   ]
+  },
+  "V07": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#식도폐쇄 + 기관식도루"
+   ]
+  },
+  "V08": {
+   "r": [
+    "hong-jh-congenital-gi-imaging#Hirschsprung병 ★"
+   ]
+  },
+  "V09": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증"
+   ]
+  },
+  "V10": {
+   "r": [
+    "lee-ji-gi-symptoms-esophagus#식도이완불능증",
+    "lee-ji-gi-symptoms-esophagus#GERD"
+   ]
+  },
+  "V11": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#알코올성 간염"
+   ]
+  },
+  "V12": {
+   "r": [
+    "lee-ji-liver-signs-hepatitis#B형 간염 ⭐",
+    "lee-ji-liver-signs-hepatitis#A형 간염"
+   ]
+  },
+  "V13": {
+   "r": [
+    "kim-yd-peptic-ulcer#궤양 출혈",
+    "kim-yd-gastritis-gi-bleeding#궤양 출혈"
+   ]
+  },
+  "V14": {
+   "r": [
+    "kim-yd-peptic-ulcer#H. pylori 진단"
+   ]
+  },
+  "V15": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#만성 위염 A형 vs B형"
+   ]
+  },
+  "V16": {
+   "r": [
+    "kim-yd-gastritis-gi-bleeding#초기 평가 ★",
+    "kim-yd-gastritis-gi-bleeding#하부 · 소장 · 원인 불명 출혈"
+   ]
+  },
+  "V17": {
+   "r": [
+    "moon-sp-acute-abdomen#궤양 천공 (m/c 천공)"
+   ]
+  },
+  "V18": {
+   "r": [
+    "moon-sp-acute-abdomen#비장 손상 (좌상복부)",
+    "moon-sp-acute-abdomen#급성 담낭염"
+   ]
+  },
+  "V19": {
+   "r": [
+    "moon-sp-acute-abdomen#교액 서혜부 탈장 · 내탈장"
+   ]
+  },
+  "V20": {
+   "r": [
+    "moon-sp-acute-abdomen#급성 담낭염"
+   ]
+  },
+  "V21": {
+   "r": [
+    "kim-sj-malabsorption#Schilling test ★"
+   ]
+  },
+  "V22": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#FAP ★"
+   ]
+  },
+  "V23": {
+   "r": [
+    "kim-sj-colorectal-cancer-dx#감시 대장내시경 ★"
+   ]
+  },
+  "V24": {
+   "r": [
+    "kim-sj-cirrhosis#복수",
+    "kim-sj-cirrhosis#SBP"
+   ]
+  },
+  "V25": {
+   "r": [
+    "joo-jy-peds-gi-symptoms#만성 복통"
+   ]
+  },
+  "V26": {
+   "r": [
+    "joo-jy-peds-gi#비대 날문 협착증 ⭐"
+   ]
+  },
+  "V27": {
+   "r": [
+    "joo-jy-peds-hbp#신생아 담즙정체 ⭐",
+    "joo-jy-peds-hbp#간외 담도 폐쇄"
+   ]
+  },
+  "V28": {
+   "r": [
+    "joo-jy-peds-gi#음식 단백 유발 직결장염"
+   ]
+  },
+  "V29": {
+   "r": [
+    "kim-kj-colorectal-anatomy-hernia#서혜부 탈장 해부"
+   ]
+  },
+  "V30": {
+   "r": [
+    "kim-kj-anal-disease#치열"
+   ]
+  },
+  "V31": {
+   "r": [
+    "kim-kj-small-bowel-surgery#소장폐쇄 ★"
+   ]
+  },
+  "V32": {
+   "r": [
+    "kim-kj-colorectal-cancer-tx#좌 vs 우 · 진단"
+   ]
+  },
+  "V33": {
+   "r": [
+    "kim-yh-colorectal-benign#급성 충수염 진단",
+    "kim-yh-colorectal-benign#복잡 · 특수 충수염"
+   ]
+  },
+  "V34": {
+   "r": [
+    "kim-yh-colorectal-benign#충수 종양"
+   ]
+  },
+  "V35": {
+   "r": [
+    "kim-yh-colorectal-benign#대장 가성폐쇄 (Ogilvie)",
+    "kim-yh-colorectal-benign#결장 꼬임"
+   ]
+  },
+  "V36": {
+   "r": [
+    "kim-yh-colorectal-benign#게실염"
+   ]
+  },
+  "V37": {
+   "r": [
+    "lee-jun-ibd-1#UC 치료",
+    "lee-jun-ibd-others#독성거대결장"
+   ]
+  },
+  "V38": {
+   "r": [
+    "lee-jun-ibd-others#과민성 장증후군"
+   ]
+  },
+  "V39": {
+   "r": [
+    "lee-jun-ibd-others#장간막 허혈",
+    "lee-jun-ibd-1#UC 치료"
+   ]
+  },
+  "V40": {
+   "r": [
+    "lee-jun-ibd-others#장결핵 ⭐"
+   ]
+  },
+  "V41": {
+   "r": [
+    "kim-jw-gi-imaging#SMA 증후군"
+   ]
+  },
+  "V42": {
+   "r": [
+    "kim-jw-hbp-imaging#담석 · 급성 담낭염"
+   ]
+  },
+  "V43": {
+   "r": [
+    "kim-jw-hbp-imaging#만성 췌장염"
+   ]
+  },
+  "V44": {
+   "r": [
+    "kim-jw-hbp-imaging#담낭 용종 · 담낭암",
+    "kim-jw-hbp-imaging#담석 · 급성 담낭염"
+   ]
+  },
+  "V45": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간의 혈액 순환 ⭐"
+   ]
+  },
+  "V46": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담낭암"
+   ]
+  },
+  "V47": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#담석 · 만성 담낭염",
+    "choi-ng-hbp-anatomy-biliary#담낭 용종"
+   ]
+  },
+  "V48": {
+   "r": [
+    "choi-ng-hbp-anatomy-biliary#간내담석"
+   ]
+  },
+  "V50": {
+   "r": [
+    "lee-jh-chronic-hepatitis#B형 간염 산모"
+   ]
+  },
+  "V51": {
+   "r": [
+    "lee-jh-chronic-hepatitis#자가면역 간염",
+    "lee-jh-chronic-hepatitis#원발 담즙성 담관염"
+   ]
+  },
+  "V52": {
+   "r": [
+    "lee-jh-biliary-benign#급성 담관염 ⭐",
+    "lee-jh-pancreatitis#치료",
+    "lee-jh-biliary-benign#총담관결석"
+   ]
+  },
+  "V53": {
+   "r": [
+    "shin-mh-biliary-abscess#Klebsiella 간농양"
+   ]
+  },
+  "V54": {
+   "r": [
+    "shin-mh-liver-tumor#근치 치료 ⭐"
+   ]
+  },
+  "V55": {
+   "r": [
+    "shin-mh-liver-tumor#간이식"
+   ]
+  },
+  "V56": {
+   "r": [
+    "shin-mh-biliary-abscess#담낭 용종",
+    "shin-mh-biliary-abscess#증상 담석 · 담낭염"
+   ]
+  },
+  "V57": {
+   "r": [
+    "shin-dg-pancreas-surgery#PD · PPPD",
+    "shin-dg-pancreas-surgery#DP"
+   ]
+  },
+  "V58": {
+   "r": [
+    "shin-dg-pancreas-surgery#가성동맥류 출혈 ⭐"
+   ]
+  },
+  "V59": {
+   "r": [
+    "shin-dg-pancreas-surgery#비장절제 후 OPSI"
+   ]
+  },
+  "V60": {
+   "r": [
+    "shin-dg-pancreas-surgery#보조치료"
+   ]
+  }
+ }
+}

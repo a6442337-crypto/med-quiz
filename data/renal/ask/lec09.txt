@@ -1,0 +1,4799 @@
+전해질1 (2026/07/30)
+학습부 순서가 강의 순서와 조금씩 다르지만 내용을 이해하는데엔 큰 문제가 없을 것 같아 크게 바꾸지는 않았습니다.
+내용 추가 9, 17, 26, 33, 47p
+글자 색 변경 3, 21, 44, 45, 51p
+26Pま 추가 8, 31, 32, 41p
+pf 추가 3, 4p
+Ⅰ Fluid, Electrolytes, Acid Base Balance
+0. 수업 전 설명
+1. Volume disturbance
+1) Normal volume regulation
+(1) Factors for volume control
+(2) Mechanism of volume regulation
+2) Volume disorder
+(1) Volume depletion (Hypovolemia)
+(2) Volume expansion (Hypervolemia)
+2. OSMOLALITY DISTURBANCE
+1) Normal osmolality regulation
+2) Osmolality disorder
+(1) Hypotonic disorder (Hyponatremia)
+(2) Hypertonic disorder (Hypernatremia)
+기출문제
+0. 수업 전 설명
+volume balance, electrolyte (K+) balance, osmolality (Na+) balance, acid base balance 4가지 중 electrolyte balance와 osmolality balance가 중요하다. 다른 electrolyte는 acute하게 문제를 일으키지 않지만 Na와 K는 큰 문제를 일으킬 수 있다.
+- Na : brain에 큰 영향을 준다. Hyponatremia 상황에서는 brain edema에 의해 즉사할 수 있다.
+- K : heart에 큰 영향을 준다. K이 올라가면 심장에 폭탄을 터뜨리기 때문에 이 역시 즉사할 수 있다.
+1. Volume Disturbance (충혈, 구토, 설사) Pま pf) Volume은 중요하다!
+ISV(interstitial volume)와 IVV(intravascular volume)을 합친 ECF에 sodium과 물이 가장 많다.
+이 ECF의 volume이 감소하면 volume depletion(shock), 증가하면 volume expansion(edema)이다
+1) Normal volume regulation
+여기서 말하는 volume은 ECF volume : ICF volume과는 아무 상관이 없다. ECF에 sodium이 얼마만큼 있느냐에 따라서 volume의 양이 조절된다.
+ECF volume은 tissue perfusion과 관련되어 있어 중요 : brain, heart 등으로 이어짐
+- K, H, Ca 등 여러 가지 imbalance가 동시에 나타나면 가장 우선적으로 교정할 것이 volume
+(1) Factors for volume control pま pf) 제일 중요한 것
+- Volume 조절 = plasma volume (충분한 소금물) + blood pressure (heart, vasculature)
+적절한 양의 plasma volume 뿐만 아니라 이를 운반할 수 있는 혈압 필요
+Volume이 아무리 많아도 직접 장기에 perfusion하는 효과적인 circulating volume이 있어야 한다.
+→ venous blood보다는 arterial blood가 중요
+이때 관여하는 것은 ISF가 아닌 IVF, 즉 Circulating Volume이다. 좀 더 깊게 들어가면 IVF 중 Arterial Volume(15%)=Effective Circulating Volume(ECV), 즉 직접적으로 Brain, Kidney 등 주요 장기로 가는 양이 중요하다! 또, volume도 많아야 하지만 전신에 공급할 vessel의 BP도 있어야함
+① plasma volume pま
+- Na에 가장 많음 (소금에 따라오는 물이 항상 있기 때문)
+(1) First line defence in volume loss: Na 재흡수, 0.9% NS
+장소: PCT, Collecting Tubule에서 재흡수 22Pま
+Na resorption이 가장 중요! (물이 따라들어오기 때문)
+효과적인 이유: Na는 cell 내부(ICF)로 못 들어가고 isotonic하기 때문에 ECF에만 공급됨.
+- 1000cc 물만 주면 80/250/670(파랑 박스에서 오른쪽부터)으로 나뉘어 대부분 ICF로 들어감
+(물은 ECF, ICF 마음대로 드나들 수 있음)
+- 1000CC NS 섭취 시 250ml이 IVV로 가고 750ml이 ISV로 감.
+1)Proximal tube에서 물과 함께 Na 재흡수
+2)collecting tube에서 Na+ 단독 재흡수(by Aldosterone)
+→ Volume에서는 물보다 Na가 중요하다!!
+Na resorption을 많이 해서 ECF, 특히 intravascular space에 많이 넣어줘야 함.
+(2) Second line defence in volume loss: H2O 재흡수, D5W
+장소: Collecting tubule by ADH
+덜 효과적인 이유: 순수한 물이므로 자유롭게 Cell 내로 들어가버림 → ECF 보충에 비효율적
+1000cc 물(D5W) 섭취 시 80ml가 IVV로 감
+: Na 재흡수 또는 0.9% NS로도 회복이 안될 때 차선책으로
+이때 흡수하는 H2O는 순수한 물 (1에서 Na와 함께 물이 들어오는 것과는 다름)
+Na 재흡수는 PCT에서도 일어나지만 collecting tubule이 재흡수에 가장 중요
+물의 plasma volume 증가 효과: 미미 (조금이라도 도움을 주는 second line으로 사용)
+Vomiting, diarrhea, bleeding 시에 first line으로 Na와 물이 같이 재흡수되며 이것으로
+부족하면 second line으로 ADH에 의해 물이 조금이라도 재흡수된다.
+사진) 같은 1000ml를 줘도 IVV(intravascular volume) 증가량이 NS는 250ml, D5W는 80ml
+<응급실에 환자가 vomiting, diarrhea, bleeding으로 내원 시>
+0.9% Normal Saline이 가장 좋다 23ま,25ま26Pま (정말 여러 번 반복)
+26검) 정말,, 정말 많이 강조하셨습니다
+Vomiting, bleeding 등의 상황에서 5% DW는 절대 안된다!!
+26검) 뒤에 더 자세히 나옵니다.
+First line defence: Na+은 cell 안으로 들어갈 수 없고 vessel의 안과 밖으로만 이동 가능
+1000cc주입시 혈액 내 1/4(250cc), interstitial tissue 3/4(750cc)로 들어감
+- Second line defence: 물은 ICF(2/3), ECF(1/3)모두 골고루 이동 가능하므로
+tissue perfusion시 water 줘도 큰 도움 안 됨.
+(단, 너무 안좋을 때에는 물이라도 주입해 주어야 한다.)
+② blood pressure
+BP = CO x PVR
+- Heart가 pumping을 잘 해줘야 하고 vessel이 constriction을 잘 해줘야 함
+여러 호르몬에 의해 조절
+- CO(=stroke volume×heart rate) × PVR(dilatation or constriction of vasculature)
+(2) Mechanism of volume regulation
+<몸에서 volume regulation 하는 방법> 22Pま
+Volume이 떨어진 (Bleeding) 경우 : stimulus (ECBV=EAV=ECV) 증가!
+(effective circulating blood volume=effective arterial volume= effective circulating volume)
+-> sensor: Carotid sinus와 Kidney의 Baroreceptor가 감지
+-> mediatior: RAAS, Sympathetic Nerve System, ADH를 통해 fluid reservation
+-> Effect (CVS, Renal)
+: baroreceptor가 stimulus monitoring 후 signal 전달 -> 호르몬 변화
+-> kidney (Na+, 물 재흡수), Heart(rate 증가, contractability), 혈관(수축)으로 Volume 증가
+요약) Carotid sinus, juxtaglomerular apparatus에서 감지 - 호르몬 분비
+- 호르몬이 콩팥, 심장, 혈관에서 혈압, plasma volume 올림 – 상태 회복
+이게 중요! (아래 ecv 설명) baroreceptor를 자극하는 blood loss, 설사, vomiting 후 volume이 떨어지면 venous blood가 아니라 effective arterial blood
+① Stimulus : Effective Circulating Volume(ECV) 19ま26Pま pf) 이게 중요하다
+≒ Effective arterial Blood Volume(EABV)
+이름은 다양하지만 중요한 것은 ‘effective’ 하다는 점.
+= Kidney, Carotid Sinus로 가서 직접적으로 stimulus를 줄 수 있는 volume (ISV, ICF는 영향 x)
+25p) 우리 몸의 volume이 부족하다 = EBV가 부족하다
+tissue perfusion에 관여! 우리 몸의 blood volume양 포함
+1) IVV(가장 영향을 줌) 중에서도 arterial volume이 중요
+즉, vital organ으로 순환하여 perfusion에 직접적으로 영향을 주는, baroreceptor를 자극하는
+동맥혈의 volume (특히 volume에 민감한 기관인 뇌와 신장으로 흐르는 동맥혈)이 중요
++) venous blood는 정체되어있기 때문에 perfusion은 일어나지 않음
+2) IVV 중에 vein(85%)을 제외한 artery(15%)에 해당하는 volume(이 부분에 변화가 있어야 자극!)
+pf) 보통 5L 중 750ml이다. 수치가 나오면 이게 어떤 의미인지 파악하는 것이 중요
+<ECV가 떨어지는 3가지 상황> - pf) 3번째부터 중요하죠
+25p) ISV나 전체 ECF volume에 상관없이 IVV가 줄어들면 우리 몸은 BP가 감소하고 volume이 감소했다고 인지한다
+1. Hypovolemia: IVV, ISV 모두 감소- IVV 감소를 인지한 Baroreceptor 작동
+-> Na 재흡수, Vasconstriction
+-> Volume 감소, BP 감소
+ex) 출혈, 구토
+2. Normal Volume: IVV 감소, ISV 증가, 전체 ECF volume은 일정 (IVV->ISV로 이동)
+- IVV 감소를 인지한 Baroreceptor 작동
+-> Na 재흡수, Vasconstriction
+-> BP만 감소
+ex) sepsis, trauma, inflammation, surgery
+3. Hypervolemia: IVV 감소, ISV 증가 (외부에서 IVV로 들어오는 즉시 ISV로 빠져나감)
+전체 ECF volume 증가했음에도 IVV 감소를 인지한 Baroreceptor 작동
+-> Na, 물 재흡수, Vasconstriction
+-> ISV Edema 발생 (악순환), BP 감소
+ex) Heart Failure, Nephrotic Syndrome, Liver Cirrhosis
+<ECV가 증가하는 상황>
+Na 흡수 → IVV, ISV 증가 → ECF 증가
+ISV 증가로 edema 발생
+IVV 증가로 BP 증가
+cf) 위의 IVV 감소하는 경우에는 BP 감소한다
+Acute Glomerular Nephritis: Na의 재흡수 증가, IVV와 ISV 모두 증가.
+BP 증가(IVV 영향), Edema 발생(ISV 영향).
+치료는 혈압조절, Na 섭취제한, Na 빼주기
+② Sensor (monitoring) : Baroreceptor
+<ECV의 증감을 감지하는 3곳>
+① Carotid sinus★
+② Aortic arch
+③ Juxtaglomerular apparatus★
+③ Signaling(mediator) 21, 22Pま
+<Volume 적을 때>
+: 3 hormone system ("hypovolemic hormone")
+궁극적 목표 1. volume 상승, 2. BP 상승
+① RAAS : Na 관련
+- angiotensin Ⅱ(vasoconstricton), aldosterone(Na 재흡수)
+② Sympathetic nervous system (교감신경)) : Na 관련
+- epinephrine, norephinephrine, Dopamine
+③ Antidiuretic hormone : 물 재흡수 관련
+- ①, ②로도 부족할 때 물이라도 재흡수
+- ADH : 가장 마지막으로 volume 증가에 관여하는 기전
+⇒ Na absorption, heart rate, vasoconstriction에 관여하는 중요한 호르몬 세 가지이다!
+- volume depletion이 있을 때 이 3가지 호르몬이 나오며 이를 hypovolemic hormone이라 한다.
+- ①,②가 primary하고 ③은 앞선 두 가지 방법으로도 안될 때
+26검) 25년 기출 56번에 관련 문제가 있는데 primary가 RAAS, 교감신경인데 답은 ADH라 해설하신 분께서 조금 헷갈리게 작성하신 것 같습니다. 해당 문제 해설에도 첨부했지만 무엇이 first line인지 묻는 문제가 아니라 특정 요인에 가장 중요한 영향을 미치는 요인을 묻는 문제였습니다. ADH는 물, RAAS는 삼투압 변화보단 혈압 및 체액량 조절에 관여합니다.
+<Volume 많을 때>
+volume 증가
+→ heart의 atrium에서 ANP(atrial natriuretic peptide)를 분비
+→ ANP가 kidney에서 Na resorption 감소
+→ Na excretion 증가
+임상에서는 BNP(B-type natriuretic peptide, volume이 많을 때 분비)를 측정해 volume이 많은 상태인지 확인
+④ Effector (action at target)
+↳ 25p) 호르몬들에 의해 증상이 나타난다
+<volume depletion 상황>
+① plasma volume
+- 호르몬에 의해 sodium & water resorption → salt & water balance
+② blood pressure
+- 호르몬에 의해 CO 증가, vasconstriction → protect hemodynamic change
+25p) SNS로 인해 skin의 vasoconstriction으로 피부가 차가워지고 cyanosis 발생
+→ bleeding 시 HR 증가, 혈관 수축, 소변 감소
+2) Volume disorders : ECF의 Na⁺ 양과 관련된 질환
+- volume depletion (hypovolemia) : Na 양 감소 → hypoperfusion, hypotension
+volume expansion (hypervolemia) : Na 양 증가 → adema
+25p) 호프집에서 짠 안주를 먹고 갈증으로 인해 맥주를 마셔 소변량이 증가한 상황
+- 짠 걸 먹으면 갈증이 유발됨: Na의 농도 증가의 결과
+- 갈증 때문에 물 많이 마셔서 오줌량 증가됨: Na의 양의 증가로 체액량이 늘어나 생긴 결과
+⇒ volume은 Na의 양에 의해 결정
+(1) Volume depletion pま
+: 다양한 disbalance 중 가장 중요하고 가장 먼저 치료해야 할 불균형
+- hypovolemia : ECF volume(특히 IVV, intravascular volume 감소를 의미)감소
+- Na+양 감소에 의해 생김
+- hypoperfusion과 shock 유발
+① State : volume depletion pま
+IVV가 떨어진 2가지 상태 :
+1. Absolute hypovolemia (진짜 volume 부족) ECV 감소 (m/c)
+- renal, extrarenal loss : hypovolemia, IVV의 Na이 밖으로 나가서 감소
+- 출혈, 구토, 이뇨제 사용시
+- ex) Hemorrhage, Vomiting, Diuretics
+⇒ ‘Vasoconstriction’으로 BP 증가, 피부가 차갑게 느껴짐
+2. Relative hypovolemia (가짜 양 부족) ECV 감소
+- circulatory compromise, fluid loss는 아닌 상태
+즉, ECF volume이 감소된 것은 아닌 상태. 정상 or 증가
+- IVV(혈장) → ISV로의 이동으로 IVV이 감소한 상태
+Venous blood쪽으로 이동이 일어나 edema 발생
+ex) Sepsis, nephrotic syndrome
+밖으로 bleeding loss가 없는데도 불구하고 콩팥에서 소듐 재흡수를 많이 증가시키는데 재흡수한 소듐이 ivv에서 바로 isv로 가버려서 계속 소듐이 흡수됨
+sepsis: ivv가 isv로 넘어가버려서 edema 없이 ivv가 떨어짐
+25p) 치료는 absolute은 부족한 IVV를 공급하고 relative는 ISV에서 IVV로 이동시키는 방식으로, 방법이 다르다
+<relative hypovolemia>
+: ECF가 감소하지 않았음에도 ECV(EABV)가 감소하는 상황
+ⅰ) Vasodilation: sepsis 등으로 인해 혈관이 확장돼 BP 감소에도 혈관 수축이 정상적으로
+일어나지 않아 피부가 따듯함
+ⅱ) Positive Na/water balance: kidney에서 지속적으로 Na를 resorption해서 생김. 흡수한 Na가
+IVV로 들어오자마자 ISV로 빠져나가 Na 재흡수가 계속 일어난다.
+ex. heart failure, cirrhosis, nephrotic syndrome
+② 원인 : volume depletion pf) bleeding이 m/c
+▶ 신장 문제에 의함인지 / 신장 문제가 아닌지 : 소변을 통해 구분
+Renal – absolute : Diuretics
+Renal – Relative : Nephrotic Syndrome
+Extrarenal – Absolute : bleeding (m/c), vomiting, diarrhea: absolute한 extrarenal cause
+↳ 증상: BP 감소, cyanosis, HR 증가
+Extrarenal – Relative : sepsis, congestive heart failure, cirrhosis,: ECF 정상인데 ECV가 감소하는 경우가 어렵다
+25) 원인을 찾기 어렵다는 뜻으로 추측됩니다
+25p) 구토, 설사, 피를 맛보면 짬 → Na 소실이라는 뜻
+22Pま
+왜 renal/extrarenal 로 나누는가? Kidney는 Regulatory Organ 이므로 Bleeding 시 소변억제 하여 항상성 조절.
+ex) 체내 K가 부족한상황이라면?
+Oligouria시 Kidney가 정상이라는 의미= Extrarenal Cause임을 유추
+반대로 Urine으로 K가 많이 나온다 = Renal Cause 임을 유추
+1. Renal cause이며 absolute에 해당 - diuretics
+2. Extrarenal cause이며 absolute에 해당(kiney가 원인 아님) - bleeding, vomiting, diarrhea
+3. Extrarenal cause이며 relative에 해당 - sepsis (밖으로 나가지는 않지만 IVV -> Interstitial space)
+4. Renal cause이며 relative에 해당 Nephrotic syndrome (밖에서 온 Na -> IVV -> Interstitial space), Kidney가 원인
+③ 임상소견: volume depletion
+- volume depletion을 완화시키는 호르몬들의 작용에 의해 kidney, heart, vessel에서 증상 발생
+kidney : volume을 지키기 위해 소변을 생성 X → oliguria, anuria, 소변 Na · Cl 감소
+hemodynamic : pulse rate 증가, 혈액을 주요 장기들로 보내기 위해 피부 vessel을 수축시켜
+축축해지고 cyanosis
+- 비특이적인 증상들: 피로, 사지약화, 갈증, 누웠다 일어날 때 어지럼증
+더 심한 상태: 핍뇨, 피부 창백, chest pain, 의식 소실 등
+- 정량적인 증상들: IVV 손실량
+┌ 5% 이상 시 증상 발생
+└ 10~20% 이상 시 BP 감소, 청색증, 사지 차가워짐, 의식소실
+26검) sepsis 때는 따뜻
+이처럼 Volume depletion은 BP, Pulse, Skin 등 Physical Examination이 중요하다
+pf) 임상에서 가장 많이 볼 수 있는 소견들이므로 이 소견들을 봤을 때 volume이 떨어졌다는
+것을 알 수 있어야 한다.
+-임상소견이 나타나는 정도는 다음에 따라 결정됨
+1. 얼마나 많이
+2. 얼마나 빠른 속도로
+3. 어떤 종류의 volume이 (blood인지 ECF인지 등)
+4. kidney와 vessel 반응 여부
+올해 강의안에서 빠졌습니다.
+<Volume loss의 nature별 차이>21Pま,22ま,22Pま“중요합니다”– 올해 강의안에서 빠졌습니다.
+증상의 경중은 IVV 소실량이 결정
+1. Diabetes Insipidus (요붕증): ADH 고갈로 순수한 물만 빠진다. ICF, ISV, IVV 모두에서 소실
+1000cc 소실시 IVV 80ml loss → 가장 경함
+cf) 2/3은 ICF, 1/3은 ECF에서 빠진다. ECF 중에서 1/4이 IVV에서 빠진다 → 1/12 (1/3 x 1/4)
+치료: Dextrose (Cell 내로 물 유입) 23ま
+2. Vomiting: Na와 물이 함께 나옴. ECF 전체에서 IVV와 ISV 모두 소실.
+1000cc 소실시 IVV 250ml loss → 상대적으로 급하지 않다
+치료: Normal Saline (IVV, ISV 모두 보충)
+3. Bleeding: IVV에서만 소실
+1000cc 소실시 IVV 1000ml loss → 가장 심각하고 가장 빨리 증상 나타남
+치료: Plasma (IVV 보충)
+④ Physical examination : volume depletion
+Orthostatic change (누웠다가 일어날 때)
+: HR 15-20 증가, BP 10-20 감소, JVPr 감소
+1. Interstitial volume의 감소
+→ skin turgor(피부탄력성), mucous
+membrane의 moistness 감소
+2. Plasma volume의 감소
+→ BP, jugular vein의 pressure 감소
+25p) 검사실 결과가 중요한 전해질,
+산염기 불균형과 달리 volume disorder은
+physical examination이 중요하다
+1. Sepsis : vasodilation → warm extremity
+2. True hypovolemia
+: vasoconstriction → cold extremity, cyanosis
+(perfusion에 관여하는 중요한 장기로 blood를 보내기 위해서)
+26pf) 임상에서의 주요 포인트.
+Bleeding, vomiting, diarrhea 등이 일어나면 에피네프린/노르에피네프린이 피부 주위 vein을
+vasoconstriction – perfusion에 관여하는 주요 장기로 피를 보냄 – 피부 vein 수축 – cyanosis
+26검 요약) 밖으로 피가 안 빠짐 – 따뜻해짐
+밖으로 피가 빠짐 - 차가워짐
+<ECF volume depletion>
+- Intravascular: BP 감소, PR 증가
+- Interstitial: shock, skin turgor 감소
+- dry mouth
+⑤ Diagnosis : volume depletion – Physical exam이 중요
+1. Initial assessment
+: lab finding보다 physical examination이 더 중요하다 (BP, orthostatic change 등)
+2. Lab finding 22ま21Pま22Pま다 외워야 한다!
+1) Urine sodium concentration(오줌의 Na 농도) < 20 mEq/L (Kidney가 Na를 재흡수하기 때문)
+특히 Bleeding, Vomiting, Diarrhea 시 kidney가 Na 재흡수를 촉진해 urine sodium이 감소
+이때, urine sodium을 더 자세히 평가하기 위하여, urine의 fractional excretion 측정
+2) Fractional excretion of Na (FENa) < 1% → volume 감소를 정확히 알 수 있다 23ま 25Pま
+Fractional excretion of urea < 30~35%
+↳ 응급실에 이미 lasix 등의 이뇨제를 맞고 온 환자는 urine의 Na가 다시 상승된 상태이므로 FENa는 환자 상태 평가에 적절치 않다. 이때 사용하는 검사가 Urea Excretion Test! 25ま
+→ volume depletion을 평가할 때 원래는 Na가 더 좋지만 이뇨제를 썼으면 Urea 26Pま
+26pf) 이뇨제를 쓴 환자 케이스(기출)를 그대로 언급하셨습니다. 이 경우 답은 urea를 골라야 합니다.
+3) Urine osmolarity > 400-450 mosmol/kg
+: 물 부족하니 삼투 증가
+4) Urine specific gravity > 1.020
+5) Urinanalysis finding: relatively normal
+6) Bun & plasma creatinine 농도 의미 크게 없다
+: 정상에서는 BUN/P Cr이 10:1, Hypovolemic 상태에서는 20:1 이상으로 증가
+: kidney에서 volume 떨어져 있으니 urea 재흡수 높아져 BUN 비율 증가
+7) acid-base change
+- hypokalemia with M.alkalosis : vomiting, diuretics
+- hypokalemia with M.acidosis : diarrhea
+8) Hgb, Na, K
+3. fluid challenge
+: 과거에는 NS 500cc 주입해 혈압이 올라가는 것을 근거로 volume loss가 있음을 예상했다
+요즘은 거의 하지 않는다
+4. Invasive Hemodynamic monitoring
+: 중한 경우 PCWP, CVP 쓰기도 함
+3.4는 올해 강의안에서 빠졌습니다.
+⑥ 치료
+가. volume depletion – Plasma volume 올려야 함
+치료 목표- circulating blood volume을 높여 tissue perfusion 유지 Pま
+어렵지 않지만 m/c이고 빨리 처리해야 하기 때문에 알아둬야 한다.
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 가장 중요한 것은 Na를 보충시키는 것이며 보통 first choice는 N/S (normal saline) 大王ま19ま22ま23ま22Pま25ま26Pま
+응급실 내원환자는 거의 무조건 N/S 주입
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용 시, ICF와 ECF 모두로 분배되고, 특히 ICF(2/3)로 많이 분배
+1000cc 줘도 IVV로 80ml 들어감 (5% D/W는 순수한 물을 주는 것과 같음)
+- N/S (normal saline) 사용 시, ECF volume만을 증가시킴
+1000cc 중 250ml가 IVV, 750ml가 ISV로 들어간다.
+- hypertonic saline solution은 신장내과 의사가 사용 함부로 사용하면 안 된다.
+- 5% D/W (solute free solution) -> effective in DI, Sweating
+pf) 5% DW를 주면 가짜 의사다. 모를 때는 Normal Saline을 주면 된다.
+㉡ Colloid containing solution (IVS에 protein 주는 것)
+- albumin과 plasma solution: 100% IVV로
+: IVS를 확장시킴
+but, 효과도 거의 차이 안 나고 비싸고(albumin)/nephrotoxicity와 infection 위험(starch)으로
+잘 사용하지 않음
+cf) 구하기 쉽고 싼 N/S가 더 좋은 Treatment
+㉢ Blood
+- most potent IVS expander이다. 많이 쓸 수 없고, 고가이고, 합병증(infection) 때문에 많이 사용하지 않는다. 심한 출혈이 있는 경우에 산소 전달 능력을 유지하기 위해서 사용할 수 있다.
+cf) Blood는 심한 Bleeding일 때 N/S와 함께 사용
+bleeding 일때도 Normal saline이 먼저!
+나. Relative hypovolemia – 올해 강의안에서 빠졌습니다.
+In peripheral vasodilation: Vasoconstrictor agent
+In state of edema: underlying disease control
+(2) Volume expansion
+- Hypervolemia 의미 → ECF volume증가
+- ECF의 Na 양 증가에 의해 생김
+- Adema를 일으킴
+- 왼쪽 : generalized edema 오른쪽 : pitting edema
+→ 둘 다 interstitial volume이 최소 2-3L 늘어난 상태. ICF와는 무관
+신장내과에서 다루는 edema는 양쪽 발이 모두 부어 있는 상태다 - 전신성
+edema가 있는 환자는 Na 농도에 상관 없이 Na의 양이 증가한 상태
+Pulmonary Edema를 제외하고는 volume expansion은 emergency가 없다.
+부었다는 것= 간질액에 fluid가 많다는 것= ECF의 Na 농도가 아니라 Na 양이 많다는 것!
+① Pathophysiology of Volume expandated state
+<Edema의 기전>
+주로 ISV와 IVV 사이의 vascular membrane에 문제가 생겨 starling’s force에 의해
+1. 우측상단→좌측하단처럼 IVV→ISV로 fluid 이동
+2. IVV가 줄어든 만큼, Kidney에서 renal fluid retension 해서 회복시킴 (노란색)
+Q. edema가 유지되는 조건? (sodium retention)
+A.
+시작: Hydrostatic Pressure 증가/ Oncotic Pressure 감소/ Capillary Permeability 증가로 fluid 빠짐
+유지: 빠진 만큼 Kidney에서 계속 Na, 물 재흡수
+→ 시작은 혈관이지만 뒷받침하는 것은 Kidney다.
+② Edema가 생기는 두 가지 큰 원인
+①
+②
+① AGN (ECV 증가) 25ま: Kidney 문제 – rare
+: Acute glomerulonephritis는 primary renal sodium retension,
+즉 신장에서 Na을 계속 resorption해 volume expansion을 일으킴
+⇒ Na가 ISV로 들어가 IVV, ISV 모두 증가 (Capillary Wall은 정상)
+혈압↑ & Edema
+kidney에서 na+흡수 증가 & IVV증가
+② CHF(만성심부전), LC(간경화), NS(신증후군) - Volume expansion 대표 질환, 임상 m/c Pま
+: Capillary Wall의 이상으로, 염분섭취 즉시 IVV에서 ISV로 빠져 edema가 생김
+→ 몸에서 IVV가 부족하다 느껴 신장을 통해 Na+ 재흡수, but 바로 ISV로 들어가버림
+⇒ ISV가 많이 늘어나고(edema) IVV는 오히려 줄어듦 (hypovolemia) (visious cycle) edema만
+(Edematous Disease triad : HF, Liver cirrhosis, Nephrotic syndrome ) 22ま
+→ 증상은 hypervolemia지만 실제 상태는 hypovolemia
+25) ECF가 증가한 hypervolemia지만 IVV가 감소해 몸은 hypovolemia로 인식해서 edema 악화
+우리 몸은 Na+이 부족한지 알고 흡수를계속해 결국 ISV로도 Na+이 계속 이동
+edema생겼는데 혈압 높지 않은 경우? albumin같은 Protein 줘야함!
+③ 원인 : volume expansion 22Pま 25Pま
+1) Primary renal sodium retension (Kidney origin) (kidney만 문제!)
+(1) primary renal disease(AGN) : 고혈압과 Edema 21ま
+(2) primary hormonal excess
+: 과도한 알도스테론에 의해 Volume↑되면서 고혈압만. Edema는 없음
+a) mineralocorticoid excess: ECF로의 Na+ 재흡수 증가에 의해 고혈압 유발
+b) SIADH: 고혈압은 흔하지 않음
+2) Secondary renal sodium retension (임상에서 흔한 질환) 고혈압 없음. Edema만.
+: m/c, Starling force의 변화(Secondary, KD이상 X)에 의해 발생 (정수압 증가, 삼투압 감소,
+모세혈관 벽 투과도 변화)
+(Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome 25Pま26Pま
+AGN은 많이 줄어들었다. 대표적인게 PSGN(목감기 일주일 후에 콜라색 소변) → primary
+④ 임상소견 : volume expansion
+∙ edema의 증상
+∙ shortness of breath : pulmonary edema 때문에 발생
+∙ paroxysmal nocturnal dyspnea : 누워있으면 한두 시간 뒤 숨이 가쁨
+∙ orthopnea: 눕자마자 숨이 가쁨
+∙ hypertension: IVV에 edema
+∙ edema = ISV에 3L 이상의 fluid 축적 (ex. 70kg 환자의 정상 ISV는 10.5L인데 14L면 edema)
+∙ edema = serum protein(albumin)이 oncotic pressure에 관여
+- serum albumin이 3g/dl 이하이면 edema가 생긴다
+<depletion과의 차이>
+Intravascular: hypertension, S3 gallop sound, JVP 증가
+Interstitial: pitting edema, pulmonary rale
+other: pleural effusion, ascites
+⑤ 진단 : volume expansion – Edema / Ascites / BNP
+1. 임상증상 (신체진찰이 중요)
+: Edema, elevated jugular venous Pr, inspiratory pulmonary crepitations, pleural effusion,
+Hypertension 등을 확인
+2. Lab finding
+: Elevated BNP in cardiac failure and renal disease (BNP는 ANP의 B-type)
+→ 진단에 도움이 되지만, specific하진 않음, 임상적으로 많이 사용
+⑥ Treatment
+1. Underlying disease 치료 25Pま
+2. ECF의 volume 감소 (by negative sodium balance ) 21Pま
+1) Na+ 섭취 제한
+- 20~40mmol/day
+2) 이뇨제 사용 (Na+ 빼주기)
+↳ loop diuretics가 가장 강력하고 신장 기능에 상관 없이 사용 가능 23ま
+- CKD 환자에게 early distal diuretics는 효과가 없다(but, 임상에서는 많이 사용)
+→ lasix 사용 (시험에 많이 나옴)
+3) Extracorporeal fluid removal by Ultrafiltration Na 제한, 이뇨제 사용으로도 안될 때
+- hemofiltraion: 인위적으로 피 빼서 필터로 물 제거 후 다시 주입
+- CAPD(continuous ambulatory peritoneal dialysis, 복막투석)
+: osmolarity가 높은 물을 복강에 넣으면 혈액에서 복강으로 물이 이동한다. 이후
+배액하면 넣은 양보다 많은 양의 fluid가 빠진다 (ex. 2L 넣으면 4L 나옴)
+: 이뇨제(diuretics)나, ultrafiltration은 위급한 상황에 사용하며 그 적응증들은
+- hypertension
+- pulmonary edema or pleural effusion(폐기능 이상)
+- hepatic congestion, 복수
+- skin integrity, cellulitis(skin이 벌어져 감염 위험) 와 연관된 말초부종
+<volume disorder에 대해 마지막으로 한번 더 강조하신 것들> 25Pま
+depletion: BP 떨어지고 shock 발생
+depletion 시에 어떤 수액 쓰는지 (0.9% N/S)
+edema의 원인 kidney vs. Starling’s
+edema 치료는 underlying disease 치료
+2. Osmolality disturbance – 가장 까다롭지만 가장 중요!!
+- hyponatremia 시 brain edema가 생기며 ventricle이 다 막힌다.
+Foramen magnum으로 herniation되면서 사망
+환자의 생명과 직결되기 때문에 잘 치료해야 한다.
++) hypernatremia는 반대로 위축이 되어 CNS 증상 + vessel 깨짐 – bleeding
+잘못 치료하면 환자가 죽을 수 있으므로 잘 알아둬야 함
+① Hyponatremia
+Osmolality에 가장 영향을 주는 게 Sodium → Potassium이나 Calcium이나 Phosphorus는 중요 X
+하지만 원래 Osmolality에는 Sodium 외에도 Potassium, Glucose, BUN 등이 영향을 줌
+→ 다른 물질들이 많으면 Hyponatremia상태임에도 불구하고 osmolality가 올라가거나 정상인 경우도 있음 = Hypertonic -tonic은 다른 물질도 포함하는 용어
+∴ BUN이나 Glucose 같은 다른 물질들도 Osmotic pressure를 만드는 데 기여하기 때문에, 단순히 Sodium 수치 하나만 보지 말고 전체적인 조화를 보고 환자의 상태를 판단해야함
+하지만 우리는 Hyponatremia만 알아두면 됨
+② Hypernatremia
+Hypernatremia는 무조건 Hypertonic
+Osmolality 계산 공식에 Sodium이 들어가기 때문이라서 뒤 내용에서 후술
+1) Normal osmolality regulation
+- Osmoregulation:
+ECF의 Sodium 농도 변화 → ECF osmolality → ICF volume(cell volume)이 조절됨
+∴ ICF는 그대로인데 ECF에 있는 Sodium 농도 변화 때문에 volume이 변함
+- ECF osmolality: ECF Na 농도(Na양/물)에 의해 결정 21Pま22Pま 21ま22ま23ま
+대부분 이 Sodium 농도도 분모인 물에 의해서 영향을 받음
+(우리가 소금을 먹는건 어렵지만 물은 먹기 쉽기 때문)
+[Na 양의 변화 보다는 22Pま20Pま물의 변화에 의해 농도 결정]
+: 소금을 아주 많이 먹거나 소금이 아주 많이 빠져나가는 경우는 드묾.
+소금을 많이 먹으면 갈증이 나 물을 먹게 되어 소금의 양 변화는 별 부담이 없어짐
+영향: 물-> sodium concentration -> osmolality -> cell volume
+드문 경우 : 정신과 환자의 갈증, 물 못먹는 신생아, 스스로 물 마시지 못하는 요양원의 아픈 사람들
+[1] Water distribution between ICF and ECF
+- 우리 몸은 크게 ECF, ICF로 나눠짐
+- ICF와 ECF 중 Interstitial space, Intravascular space의 osmolality는 똑같아야 함
+(물이 왔다갔다 하기 때문)
+- 우리 몸의 osmolality는 cell 안팎이 같음 (280osmole)
+→ 이때 가장 중요한 역할을 하는 성분이 Sodium 25ま
+- Plasma compartment와 Interstitial compartment 사이에 이동하지 못하는 Albumin에 의해 형성된 Oncotic pressure가 Osmolality에 영향
+→ ECF에서는 자유롭게 이동하는 Na가 중요해짐
+(By Starling force)
+- Osmotic pressure에 의해 cell membrane을 통한 물의 이동이 일어남
+- But, Cell 내부와 밖은 전해질에 의해 물의 이동이 형성
+(1) ECF osmolality 변화에 따른 cell volume의 변화
+* cell volume은 ECF osmolality에 의해 결정되고 ECF osmolality는 Na의 농도에 의해 결정되고
+Na의 농도는 물의 양에 의해 결정된다 26Pま
+- cell 밖(ECF)의 Na↑
+→ Osmotic pressure↑
+→ cell 안에 있는 물이 나와 cell 위축
+- cell 밖(ECF)의 물↑ = cell 밖의 Na↓
+→ Osmotic pressure↓
+→ 물이 ICF로 들어옴
+→ Edema 생김
+ICF Cell에 Edema:
+Heart, Liver, Colon edema는 큰 상관이 없지만 Brain edema가 생기면 곧 죽음
+⇒ Brain cell은 이런 변화에 민감
+21Pま20Pま
+: Brain edema와 관련이 깊기 때문에
+Hyponatremia가 가장 중요
+-> CNS 증상이 생김
+(2) ECF의 Na+ 농도가 Osmotic pressure change를 결정
+Osmolarity에 영향을 주는 인자 = Na, K
+but, Potassium은 ICF에 있고 농도가 거의 변하지 않음
+→ ECF에 있는 Na의 농도가 잘 변함
+→ Sodium의 농도 변화 = Sodium의 양은 별로 변하지 않는데 물이 들어왔다 나갔다 하는 물에 의한 영향이 크다.
+→ Osmolality를 변화시키는 방법 = 소금은 직접 먹기 힘들고 분모인 water를 변화시키는 것
+∴ Osmoregulation은 Sodium 농도에 따라서 변화되지만, 실상은 Water metabolism에 의해서
+영향을 받는다
+= Water regulation의 핵심은 Thirst(갈증)
+= 소금 자체 섭취 및 배출로 Na+를 변화시키기 어렵기 때문에 Addition/Loss of water으로 조절
+[2] Physiology of Osmoregulation
+(1) Water regulation
+∙ Water ingestion
+: 주로 갈증에 의해 물을 마심
+∙ Renal water excretion
+:　먹었던 물이 kidney로 배출될 때는 AVP (ADH, vasopressin) 22Pま작용
+↳water reabsorption 증가시키는 호르몬
+∙ AVP(Arginine vasopressin)
+: 몸에 물이 부족할 때 ADH는 collecting duct에 있는 principal cell의 V2 receptor에 작용해
+aquaporine2 활성화 시켜 kidney에서 물 흡수 증가 – water permeability 증가
+→ ADH의 효과를 억제하여 수분을 배출시키고 싶을 때 V2 receptor antagonist를 사용함
+tonicity는 effective osmolarity의 개념. 뒤에 더 설명 나옵니다!
+Hypotonic plasma(plasma osmolality ↓)인 경우 갈증이 감소하고 물을 내보냄으로써 정상으로,
+Hypertonic plasma(plasma osmolality ↑)인 경우 갈증이 생기고 ADH 분비에 의해 물을 흡수시켜 정상으로 되돌린다.
+→ Plasma osmolality를 변화시키기 위해서는 Sodium의 양을 주거나 받거나 하는 것이 아니라
+물의 변화를 주는 게 중요하며 물은 갈증과 ADH에 의해서 영향을 받음 25ま 26Pま
+(2) 갈증과 ADH를 통해 osmolality를 조절 19Pま – 올해 강의안에서 빠졌습니다.
+∙ hypotonic plasma(몸에 물 많음) 시 : 갈증 X, ADH도 작용X
+∙ hypertonic plasma(물이 적음) 시 : 갈증 유발, ADH 작용하여 물 흡수
+우리 몸에 갈증을 유발시키는 Osmolarity 발생
+1. Hypothalamus에서 삼투농도가 높아진 것을 인식, ADH분비 촉진
+2. Collecting tubule에서 water channel(aquaporin-2) 개방 → Medulla의 concentration
+3. Loop of Henle에서 삼투압차를 발생시켜 water channel로의 물 재흡수 가능하게 함.
+- 물의 흡수 여부: Na양/물에 의해 결정
+∙ hyponatremia, hypernatremia를 일으킬 수 있고 결국 osmotic pressure 변화 → brain에 영향
+(osmoregulation은 ADH가 아주 중요) 25Pま
+- Osmotic pressure 증가 → Post. pituitary gland에서 ADH 분비
+⇒ kidney의 collecting duct에서 aquaporin2를 열어 물이 흡수되도록 함
+- ADH는 water channel만 open, 물을 tubule에서 medulla로 재흡수 하는 능력 X
+Tubule에서 medullary interstitium으로 물이 들어가게 하는 것은 헨레고리에 의해서
+: Na,K,Cl을 간질에 축적 → osmotic pressure 증가 → tubule에서 interstitium으로 물 흡수
+⇒ ADH가 작동하려면 분비뿐만 아니라 헨레고리가 정상작동 해야 함
+loop of henle에서 이온들의 흡수를 원동력으로 collecting duct의 물 흡수가 가능한 것
+: nephrogenic DI
+[3] Control of osmoregulation
+(1) Overview of osmolality control
+: Osmotic pressure 증가 → hypothalamus에 있는 sensor가 blood osmolality 감지 →
+pituitary gl.의 ADH 분비 & 갈증 유발 → water intake & water reabsorption in tubule ↑
+⇒ Osmotic pressure 감소
+pf) 예전 책에 있던 도표고 화살표 오류가 있지만 이만한 도표가 없어 가져왔다.
+왼) ECF osmolality (280~290이 정상) 단 2%만 증가해도
+→ osmoreceptor에서 감지하여 갈증 유발 & ADH 분비
+→ ECF osmolality 감소
+오) Volume(ECBV) 감소(Carotid sinus와 kidney에서 혈압과 혈액량 감지)
+→ RAAS system & SNS 먼저 작용
+- 보통은 Osmolality가 높아야 ADH 분비되지만 ECBV가 많이 감소되었을 때도 분비된다.
+→ ECBV(Effective Circulating Blood Volume)이 8%까지 감소하면 → ADH 분비
+: 환자들이 갈증으로 힘들어 하는 것은 이것 때문
+- Angiotensin2가 Oropharyngeal receptor 통해 갈증 유발
+결국 ECF omsolality 정상으로 떨어짐!
+Effective circulating volume이 8% 떨어지는 것은 ECF osmolality가 2% 증가하는 것과 비슷
+(2) Volume regulation and Osmoregulation 25Pま26Pま
+25, 26p) 앞서 설명한 Volume regulation과 Osmoregulation의 차이를 말해주는 중요한 도표
+- what is being sensed : volume regulation – ECBV/Osmoregulation – plasma osmolality
+sensor : volume – carotid sinus, juxtaglomerular apparatus/Osmoregulation – hypothalamus
+effector : volume – RAAS, SNS, ADH(ADH는 RAAS, SNS로 해결 안될 때 나오는 마지막 보루)
+Osmoregulation – ADH (Osmoregulation은 물, volume은 sodium이므로)
+what is affected : volume – Na/Osmoregulation - 물
+Osmoregulation: kidney에서 water excretion에 관여
+Volume regulation: Sodium excretion에 관여
+volume regulation의 sensor로서 juxtaglomerular apparatus 언급하심.
+volume regulation에서는 Na 양을 조절하지만 osmoregulation에서는 물 양을 조절함. Na는 건들지 않음.
+[4] Osmolality and tonicity
+(total) Osmolality : ECF의 모든 particle의 농도 – 삼투압에 관여
+→ 2 x Na + glucose/18 + BUN/2.8 + ···
+Tonicity (effective osmolality) 26Pま : Osmotic pressure를 통해 물을 이동시키는 데에 관여하는 물질들의 농도 → 물의 이동, ICF의 양 변화 O
+→ 2 x Na + glucose/18 – Na와 glucose만 포함
+Na, glucose는 ECF에서 ICF로 이동하지 않아 osmolality를 높여 물의 이동에 영향을 주지만 BUN(시험에 잘 나옴), ethanol 등의 물질은 ECF에서 ICF로 이동하기 때문에 ECF에서만 osmolality를 높일 수 없다.
+즉, ineffective osmolality에 해당하는 BUN, ethanol은 osmotic pressure에 관여하지 않지만 total osmolality에는 영향을 준다. → 물의 이동, ICF의 양 변화 X
+26Pま 시험에 잘 나온다
+- Effective osmol의 대표적인 것은 sodium(Na), glucose
+Na만 섭취 → Na가 ICF 내로 투과 X (Na-K ATPase에 의해서 안 들어감)
+(Sodium 증가 = Osmolarity 증가)
+→ ECF osmotic pressure 증가 → cell volume 감소
+: 물의 이동이 생겨 cell volume 변화 → Effective osmolality
+- Urea = Ineffective osmol
+urea만 넣었을 때 → urea가 diffusion(확산)에 의해 ICF 내로 이동 → ECF와 ICF 농도 동일해짐 → osmotic pressure 동일 → 물 이동 X
+: Osmolality를 높이더라도, 물의 이동이 나타나지 않아 cell volume 변화x
+→ Ineffective osmolality 해당
+- Ineffective osmolality : BUN, ethanol, methanol, ethylene glycol, isopropyl alcohol
+CKD 환자에서 urea가 배출이 되지 않아 osmolality가 올라가지만 osmotic pressure에는 변화 X
+Hyponatremia : serum Na < 135mEq/L
+hypo-osmolality : serum osmolality < 275mOsm/kg (정상 : 275~285mOsm/kg)
+osmolality에는 Na, glucose, BUN, ethanol 등이 관여하지만 가장 대표적인 것이 Na이기 때문에 osmolality를 곧 Na라고 하기도 한다.
+Hypotonic hyponatremia : Na < 135 & osmolality < 275 → 그냥 Hyponatremia라고 생각하면 된다
+Hypertonic hyponatremia : glucose가 800이라 osmolality는 올라가있는데 나트륨은 낮은 상태
+Isotonic hyponatremia : Na는 낮은 상태인데 osmolality는 정상인 상태
+2) Osmolality disorder
+25p) 임상에서는 그냥 Hyponatremia, Hypernatremia라고 함
+: 임상적으로 아주 흔하고, CNS의 edema와 관련하여 중요
+osmolality에 가장 크게 관여하는 것이 Na이기 때문에 hypernatremia냐 hyponatremia냐 구분
+일부 hyponatremia에서 osmolality가 감소하는 경우가 아닌 증가하거나 정상인 경우가 존재
+→ 이를 구별하기 위해 tonicity 개념을 사용합니다 중요하진 않다
+hyponatremia는 hypotonicity/hypertonicity/normal 3가지 다 가능.
+hypernatremia는 100% hypertonic
+[1] Hyponatremia: 물의 변화 (Hypotonic~)
+Osmolarity 계산 공식 = 2 X Na
+Sodium 정상치 (135~145) X 2 = 270~290 mOsm/kg
+정의 - serum Na < 135 meq/L (135 ＜ 정상 ＜145)
+- Osmolality < 285mosm/kg
+always result of increased circulating AVP of increased AVP sensitivity with free water intake
+이 값은 혈장 나트륨 값에 2배를 한 것과 유사한데, 약 15정도가 차이나는 것은 Glc나 BUN등의 물질에 의한 것이며, 이 차이가 큰 경우가 문제가 된다고 합니다. 이는 나중에 더 배울 것)
+- 항상 ADH가 많아서 물 재흡수가 많아져 생김
+(1) Introduction
+Three osmolality state in Hyponatremia
+Hyponatremia는 physical만으로 알 수 없음.
+Serum sodium을 측정해봐야 함.
+Serum sodium의 정상치는 알아둬야 함(135~145). 25pま
+측정된 Osmolality는 275에서 한 285 이하 정도
+= serum sodium보다 조금 더 수치가 높음(계산 공식에 의한 sodium osmolality는 270)
+= 285 정도로 나오는 거는 sodium 말고 다른 것들이 섞여 있기 때문에 그렇게 나옴
+True hyponatremia and Pseudohyponatremia
+Na⁺↓
+Osmolality ↓
+- True hyponatremia
+: 실제로 osmolality 감소돼서 중요
+-> 증상을 일으키므로.
+Glucose가 많아서
+osmolality가 높음
+Na⁺↓
+Osmolality 정상 or ↑
+-Pseudohyponatremia
+(왼쪽 그림)
+- Hyperlipidemia or Hyperproteinemia 등에 의해 발생하며, 요즘은 진단적 도구의 발달로 곧바로 감별이 가능.
+(tonicity 정상)
+(오른쪽 그림)
+- Glucose or mannitol 에 의해 발생.
+기전) Glucose ↑ -> hIgh Osmolality
+삼투압 차로 인해 Cell의 물이
+ECF 로 빠짐 -> Na 농도 낮게 측정
+그러므로, Hyponatremia & High
+Osmolality로 측정됨.(Hypertonic)
+- True hyponatremia와 Hyperglycemia
+감별이 중요!
+감별이 중요!
+25p) Hyponatremia = Serum sodium이 135 이하인 상태
+보통의 hyponatremia = Osmolarity가 떨어져 있는 것이 정상(Osmolarity가 올라 있는 경우가 있음)
+Hyponatremia에는 세 유형이 있다 :
+a) Hypotonic Hyponatremia (True Hyponatremia)
+b) Hypertonic Hyponatremia (Translocational Hyponatremia)
+c) Isotonic Hyponatremia (Pseudohyponatremia)
+pf) 임상적으로 중요한 건 a라서 b와 c는 몰라도 되지만 시험 문제에는 자주 나온다.
+a) Hyponatremia with low p. osmolality – 우리가 공부하고자 하는 진정한 의미의 Hyponatremia
+True Hyponatremia
+=Hypotonic hyponatremia
+초기 Na은 ECF 140,
+osmolality는 ICF, ECF 모두 280
+→ ECF 내 Water 유입
+→ Serum Na 농도↓,
+Serum osmolality↓
+→ ECF에서 ICF로 물의 이동
+→ ICF Potassium 농도도 변화함
+→ 평형
+→ Cell volume↑, Edema
+∴ s. osmolality 감소!
+= 진정한 의미의 hyponatremia
+b) Hyponatremia with high p. osmolality
+Hypertonic hyponatremia
+Glucose↑(Effective osmol)
+→ Cell membrane 안으로 못 들어감
+→ ECF로 물이 빠짐
+→ 물은 들어가는데 Sodium은 그대로
+→ Sodium 농도 희석
+= Hyponatremia지만 Osmolarity는
+290 이상으로 증가
+임상적으로 hyponatremia가 있으면서
+plasma osmolarity가 증가된 경우는
+두 가지밖에 없음
+① 당뇨환자
+② Mannitol 사용
+이 경우 brain: 위축
+c) Hyponatremia with Normal p. osmolality
+pf) 예전에는 약방의 감초같이 시험문제에 나왔는데 요즘은 이런 경우가 없기 때문에 시험에 안 나온다. 몰라도 된다.
+Isotonic Hyponatremia
+= Pseudohyponatremia
+Hyperlipidemia가 있거나
+Hyperproteinemia가 높을 때, Sodium을 측정하는 임상병리기구의 특성 때문에 생김 → 요즘은 거의 없음
+- hyperlipidemia, hyperproteinemia가 있으면 노란색으로 표시된 고형성분이 증가하고 전체 혈장의 물의 비율이 감소되는데 일부 검사는 전체 혈장을 희석해 Na를 측정하기 때문에 포함되는 Na의 양이 적어져 hyponatremia로 측정될 수 있다. 하지만 실제 Na의 농도는 정상인 상태이다.
+분모 plasma volume은 일정한데 lipid랑 protein 때문에 분자 plasma water에 있는 Na이
+적게 측정되어 normal osmolality, hyponatremia (임상에 거의 없다.)
+(요즘엔 분모에 plasma water가 들어가기 때문에 최근 시험에 나오지 않는다고 하심)
+(하지만 알아두면 좋죠 하시며 넘어가셨으니 가볍게 읽고 넘어가세요~!)
+앞으로 등장하는 hyponatremia는 전부 hypotonic hyponatremia입니다.
+(2) Pathogenesis
+⇒ 물이 많은 경우 Hyponatremia가 되는데, 어떠한 pathogenesis에서 물이 많아지는가?
+1. kidney 정상인데 물을 너무 많이 마시는 경우 (psychogenic polydipsia)
+: schizophrenia에서 나타남
+- 체내에 물이 많아지면 ADH 분비가 안 되고 소변으로 물이 나옴.
+그러나 물을 계속 먹기 때문에 생김 (= 신장기능은 정상)
+- 정신과 환자 : anticholinergic agent/antitricyclic agent 복용
+→ ADH release, 갈증 일으켜 물 많이 섭취
+2. kidney가 물을 배출 못 하는 경우(Chronic Kidney Disease)
+3. 물이 충분한데도 ADH가 제멋대로 계속 나오는 경우(SIADH 22Pま 26Pま
+– 가장 m/c, 가장 중요, hypovolemia) 21Pま
+- 우리 몸의 osmolality와 상관없이 ADH 계속 분비
+25p) 임상적으로 외래에서 만성적으로 hyponatremia를 보이는 환자의 약 80~90%는 거의 대부분 정신과 환자. 약제 때문이기도 하고 정신과 환자 자체가 갈증을 많이 느낌
+두번째 원인은 신장에서 물 배출이 안되는 경우
+1. Psychogenic polydipsia – 물 섭취 과다
+- Schizophrenia 환자에서 흔하다
+: hypothalamic dysfunction으로 인한 ADH release 증가
+anticholinergic medication으로 인한 갈증
+2. Renal failure
+- Kidney의 물 배출 이상으로 인한 Na⁺의 농도 저하
+3. Increased ADH release – appropriate / inappropriate 가장 중요
+a) Appropriate - 정상
+- Hypovolemia
+: 설사, 구토 시 EABV(Effective Arterial Blood
+Volume) 감소
+- Hypervolemia
+: Heart failure, liver cirrhosis,
+nephrotic syndrome에서 ECF volume은
+많지만 EABV은 감소
+⇒ 당연히 ADH 분비!!
+즉 volume depression 시 ADH가 분비되는 것 (별로 중요X)
+b) inappropriate - SIADH 19Pま22Pま26Pま 약방의 감초처럼 시험에 잘 나온다
+Inappropriate release = 우리 몸에 물이 많으면 ADH 분비를 억제하여 그 물을 소변으로 빼내야 하는데 그것을 못하는 경우 = 우리 몸에 맞지 않게 ADH가 많이 분비되고 있는 상태
+- 원래대로라면 Na 농도가 떨어졌을 때 ADH 분비를 즉시 멈춰야 함.
+→ 기전이 고장 나 버려서 계속 분비
+→ ADH가 너무 많이 나오니까 물이 계속 재흡수
+→ 결과적으로 몸 안의 sodium 농도는 더욱 떨어짐
+- 대표적인 질환으로는 SIADH, Adrenal gland 기능 부전, Hypothyroidism 25ま이 있음
+Osmolality도 올라가지 않고, volume도 정상인데 ADH 계속 분비
+(SIADH, adrenal insufficiency, Hypothyroidism )
+adrenal function test
+thyroid function test 꼭 해야한다! 중요한 소견
+임상적으로多, 시험多
+ADH가 pituitary gl.가 아닌 비정상적 경로로 나옴
+대표적인게 SIADH, adrenal insufficiency, hypothyroidism
+4. ETIOLOGY 25Pま
+17王Pま,18王Pま,19Pま,
+20Pま,21Pま22Pま
+Volume 감별 아주 중요!!
+=> 빨간 상자 암기
+▷ Physical exam 매우 중요 26Pま
+(ECF volume 판단에 사용)
+① Hypovolemic : BP 저하
+② Hypervolemic : Edema
+③ Euvolemic : BP 정상, Edema 없음
+←기계로 감별
+- hyponatremia의 3가지 volume state: 감별진단에 중요
+응급실: 환자의 volume, 즉 edema 유무, 혈압, 맥박을 확인
+- Lipid, Protein가 많아서 기계가 sodium 수치를 낮게 측정하는 것인지
+- Glucose가 올라가서 물이 ECF로 나와 Sodium 농도는 낮아졌지만 osmol은 높은지
+- Sodium & Osmolarity도 낮은 것이 진짜 질환 = True hyponatremia
+Physical exam을 통해 Edema가 있는지 확인하는 것 25Pま
+① hypervolemia: Volume 증가
+Na 양 많아서 edema 있는 상태인데 그 상태에 물이 더 들어감.
+즉, Na 증가하여 edema 발생 + 물 증가로 hyponatremia
+(대표적인 병: Heart failure, liver cirrhosis, nephrotic syndrome) 25Pま26Pま
+3가지 volume state 중 가장 중요.
+② hypovolemia: Volume 감소
+물이 떨어지지만 Na가 더 감소 → Na농도 감소
+(physical 상 BP 감소, Shock, skin thermo 감소, dry mouth)
+(원인: diarrhea, vomitting, diuretics))
+Na 양도 떨어진 경우이기 때문에 volume depletion 상태.
+③ euvolemia: Volume 정상 → Na농도 감소, edema 없다.
+(물은 증가해도 Na와 함께 세포 내로도 가기 때문에 edema=ISV와는 별로 상관 없음)
+(대표적인 병: SIAD, 갑상선기능저하증25ま, Corticosteroid 결핍, Primary polydipsia) 26Pま
+25p) 시험 문제 내기도 좋고 임상적으로도 많기 때문에 약방의 감초처럼 국가고시에도 항상 나옴
+-euvolemia와 hypervolemia는 물 섭취 제한, hyponatremia는 Na 공급!
+-즉, hypo/hypernatremia를 결정하는 것은 H20의 양이며 edema 여부를 결정하는 것은 Na의 양.
+25p) SIAD
+- 과거에는 SIADH(Syndrome of Inappropriate Antidiuretic Hormone)라고 호르몬 명칭을 바로 썼음
+- 지금은 SIAD(Syndrome of Inappropriate Antidiuresis)라고 씀
+- ADH 호르몬 자체의 문제뿐만 아니라 수분 배설 저하(Antidiuresis) 상태 전체를 포괄하기 때문
+- 현재 SIADH와 SIAD를 혼용하기도 하지만, 최신 경향은 SIAD라는 텀을 많이 쓰는 추세
+세 가지 상황 다 Na의 양보다 물이 더 많다.
+신체진찰로 감별할 수 있다.
+Edema 있으면 hyper, BP 낮으면 hypo, BP 정상이고 edema 없으면 euvolemic
+volume은 Na, Na 농도는 물이 중요하다!! 계속 강조하셨습니다
+Acute hyponatremia
+acute는 거의 없고 항시 만성이다
+- menopause 이전의 여성에서 m/c : estrogen & ADH 때문
+- 원인 : iatrogenic, 수술 후 물을 많이 섭취한 환자에서 물이 ADH 증가와 함께 축적되어
+: colonoscopy 시 물을 많이 마심
+: marathon 선수들 물 많이 먹어서
+임상적으로는 거의 없음.
+Diuretics induced hyponatremia 22Pま
+- 특히 thiazide-type diuretics(hypertension의 primary choice drug)와 elderly patients
+- 여러 가지 기전에 의해 hyponatremia 일으키며 약제 복용 1-2주 내에 생김
+이뇨제임에도 불구하고 Na의 배출보다 물의 재흡수가 많아져 hyponatremia가 생김
+- 따라서 old age patient가 의식불명으로 응급실 내원 시 반드시 고혈압 약제 살펴봐야 함
+5. Clinical manifestation : Brain edema 18pま
+- cell 안 삼투압 감소해 세포 안 으로 물이 들어가서 brain이 커져 CNS 증상 나타남
+-> encephalopathy
+hyponatremia로 물이 cell 내부로 들어가 edema 발생
+커진 brain이 foramen magnum으로 herniation → spinal cord 압박
+headache, n/v, confusion, speech trouble, seizure, 의식장애 등의 소견이 보임
+판별이 어려울 때는 대부분 chronic으로 생각하고 치료해야 함 (급격한 치료 시 악화 가능)
+1) Acute hyponatremia (48시간 이내)-거의 없다. 대부분 chronic
+- brain edema 심함
+- 초기증상 : Nonspecific symptoms
+(Nausea, Headache, Vomiting, lethargy, weakness, somnolence) -cns 증상이 많다.
+- 급격한 진행 시 Seizure, Coma, Death
+- brain에 lesion 있으면 noncardiogenic pulmonary edema 발생하여 사망
+- 치료 안하면 fatal, medical emergency
+- acute water intoxication이라고 표현하기도 함
+- acute도 대부분 chronic한 상태에서 어떤 event에 의해 acute하게 나타나는 것
+2) Chronic hyponatremia (48시간 이후)
+- CNS 증상 거의 없음 adaptation 되어있다
+Na 수치가 120mEq/L까지 내려가도 안 나타날 수 있음
+- 장기적인 합병증 2가지
+: 22Pま17pま, 19pま인지 능력 감소, 골밀도 감소 => 잘 넘어지고, 골절 발생 (elderly)
+6. Diagnosis
+다음과 같은 환자가 CNS 증상 있으면 Hyponatremia를 꼭 의심해야 한다!
+- heart failure 환자
+- LC 환자
+- 다량의 IV fluid 투여 받는 환자
+D/D 하기 위한 Lab finding
+1) plasma osmolarity
+2) urine osmolarity
+3) urine Na concentration
+4) urine K concentration
+*아래표가 중요!!! 17,19,20ま, 17-25Pま26Pま 오늘 가장 중요. 이건 꼭 알아야 한다.
+시험에 아주 자주 나온다
+<serum Na이 135 mEq/L인 환자가 내원>
+└ 증가: hyperglycemia
+↳ 두 상황 모두 Na 관련 치료는 안 한다
+→ volume(ECFV)을 봐야 함
+① 감소: 구토, 이뇨제
+② 증가: CHF, LC, NS
+③ 정상: SIADH
+신장이 정상이라면 물이 많기 때문에 소변으로 많이 배출해 urine osmolality가 떨어짐
+신장의 희석 능력이 떨어진 상태에서는 계속 물을 재흡수해서 urine osmolality가 올라감
+pf) 시험에는 ‘135 이하면 그 다음에 해야 하는 것은 무엇이냐’ 이런 식으로 나온다.
+→ osmolarity 확인하고 volume 상태 확인
+7. Treatment 17pま20pま22ま 절대 빨리 교정하면 안된다!!
+➀ Acute인지 Chronic인지 잘 감별하고(어려우니까 그냥 chronic으로 생각하는 게 좋다), 소금 투입
+➁ 24시간 내에 8-10mM 이상 교정하지 말고, 48시간 내에 18mM 이상 교정하면 안 된다. -> 빨리 올리면 ODS(osmotic demyelination syndrome)가 합병증으로 발생해 사망할 수 있다. 그러므로 천천히 교정한다.(뒤에 더 자세히)18pま19pま22Pま 26Pま
+chronic 환자의 혈액 농도를 너무 빨리 교정할 경우 Brain shrinkage가 온다. 19pま
+➂ follow up을 자주한다.
+hyponatremia 환자에서 심각한 증상(coma, seizure, severe vomiting or headache)이 있으면 volume에 상관 없이 brain edema 치료 위해 → 무조건 3% saline IV 23ま 단! 4-6 mEq/L만 올린다 26Pま
+: 4-6 정도로도 brain edema 교정이 가능하고 ODS 예방해야 한다
+심각한 증상이 없는 환자
+→ underline disease 치료 (specific하게), 3% saline 절대 금지 26Pま
+←증상이 경미한 경우
+hypovolemic: 0.9% N/S
+hypervolemic: fluid restriction, 이뇨제, tolvaptan(V2RB)
+euvolemic: fluid restriction, 그래도 안되면 tolvaptan
+⇒ 심각한 증상 동반되면 3% saline 23ま25Pま26Pま
+- Slow correction rate이 중요!
+<vasopressin antagonist>
+➀ ADH 억제제
+➁ vaptans계열 – tolvaptan (V2 Receptor Antagonist) : SIADH에 효과적인 약제
+➂ Chronic hyponatremia에서 많이 쓰임
+rule of 6s: 처음에 6 이상, 24시간 내에 6 이상 올리지 마라
+<treatment complication> 23ま
+chronic hyponatremia 환자에서는 ICF 내 전해질을 ECF로 배출해 edema를 줄인다.
+이 상태에서 3% saline으로 급격히 교정하면 ICF가 급격히 빠져 나온다.
+→ Cell Shrinkage ⇒ ODS(osmotic demyelination syndrome) = CPM(central pontine myelinolysis)
+25p) CPM은 옛날 이름, 요즘은 ODS라 함
+ODS 20ま 22Pま25ま26Pま
+-너무 빨리 교정했을 때 발생
+(24시간 내에 8-10 이상, 48시간 내에 18 이상 교정 시)
+-갑작스럽게 brain shrinkage
+->pons 손상 발생 23ま25ま, brain demyelination 발생
+-alcoholism, malnutrition 시 호발 23ま25ま
+3가지 위험요소
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간 내에 S. Na 8-10 mEq/L 이상 빠르게 교정할때
+▷ ODS의 특징
+- 임상증상: Too rapid hyponatremia 교정 시, 2-6일 뒤 발생 23ま25ま
+Para-quadraparesis, Dysphagia, Dysarthria, diplopia, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!(poor prognosis, 예방이 중요)
+25p) 실수로 너무 빨리 교정했다면 다시 hyponatremia 상태 만들어야 된다
+8. SIAD(Synrome of inappropriate Antidiuersis, SIADH) 王ま22ま23ま26Pま
+(나올 때마다 강조하심)
+25pf) 과거에는 SIADH(Inappropriate ADH)라는 용어를 썼으나, ADH 수치가 정상인 경우도 존재하기 때문에 현재는 항이뇨 작용 자체가 부적절하다는 의미의 SIAD를 주로 사용
+- 그 중 Euvolemic hyponatremia를 유발하는 가장 흔한 원인이 SIADH! (임상적으로 多)
+환자의 체액량(Volume)이 겉보기에는 정상(Euvolemia)이라 초기에 인지하기 어렵고, 증상이 심해진 후에야 병원을 찾는 경우가 많음.
+(1) Definition : 체내 osmolarity에 관계없이 무분별하게 ADH가 분비되는 질환
+(2) Pathophysiology 슬라이드 기전 읽으셨습니다
+ADH 분비 -> water retention, 체중 증가 -> osmolality, Na+ 감소 -> hypotonic hyponatremia
+ADH가 너무 많이 분비되다 보니 ECF도 약간 증가 (임상 증상은 X) -> Urine으로 Na+ 분비 > 40meq/L
+(3) 4 characteristics of SIADH 26Pま
+1) Hypotonic hyponatremia
+2) Euvolemia : edema나 shock도 없고 혈압도 괜찮음 - volume은 물의 양과 관련이 없기 때문에
+3) High urine sodium concentration (urine Na>40meq/L)
+4) High urine osmolality (100 이상)
+25pf) 그래서 이 병의 지문을 줄 때는 항상
+‘BP 정상, 맥박 정상, Dry skin 없음, edema 없음’인 환자에서 hyponatremia다‘라고 줌.
+(4) ETIOLOGY 17王Pま19Pま25Pま
+1. Malignant neoplasia
+- SCLC(Small Cell Lung Cancer, 75% in SIAD of cancer) 王22Pま23Pま : ADH 계속 분비
+(신장내과 시험에서 chest X-ray가 나오면 1. SCLC에 의한 SIADH, 2. pulmonary edema 둘 중 하나다.)
+ex) 50세, 흡연력, chest X-ray에 mass, hyponatremia. 진단은? -> SIADH
+- lymphoma,leukemia
+2. CNS disorder(뇌와 관련된 거의 모든 질환)
+- tumor, infection, trauma, porphyria
+3.Drug (대부분 정신과에서 사용하는 약제들)
+- SSRI
+chlorpropamide, vincristine, carbamazepine, clofibrate
+CPM, desmopressin, oxytocin
+임상에서 drug들이 SIADH를 자주 일으킨다.
+4. Pulmonary disease (폐렴 등 모든 종류의 폐 관련 질환)
+- tuberculosis, pneumonia, lung abscess
+- ventilatior with positive pressure
+5. Others (idiopathic)
+(5) Diagnosis
+SIADH의 진단 기준 王ま17王Pま19ま23Pま25Pま26Pま무조건 외우시라!
+1. decreased plasma osmolality(<275 mosm)
+2. Urine osm > 100 mosm
+3. Urine Na > 40 mEq/L
+4. Euvolemia
+5. Euvolemic hypoosmolality 유발 가능한 질환들 없어야 함 감별 중요!!
+(hypothyroidism, hypocortisolism)22Pま → SIAD와 증상 비슷
+2가지 질환에서의 lab finding이 SIADH와 비슷하기 때문에 thyroid function test,
+ACTH stimulation test를 같이 해서 R/O해야 함.
+6. no hypokalemia, no acid-base disorder
+7. other finding : hypouricemia (<4mg/dl)
+(6) Treatment
+- Three treatment
+1. tx of underlying disease
+2. initial therapy to raise S. Na
+3. prolonged therapy
+hyponatremia에서 CNS 증상이 있다 -> 3% saline을 줌 -> brain edema 해결 23Pま
+- Water restriction : 일반적인 경우.(하루 800mL)
+- V2 receptor antagonist : IV conivaptan, oral tolvaptan(~vaptan) 23Pま
+25pf) 요즘 많이 쓰는 약이 tolvaptan
+- SIADH는 Chronic Hyponatremia이므로 역시 빨리 교정하면 X (16년 학습부내용 un)
+혈액량을 평가하는 데 가장 좋은 소변 검사 지표는 FeNa입니다. 그러나 문제에서 이뇨제를 사용 중이므로 FeUrea를 사용하여야 합니다. 자주 빈출되는 문제이므로 암기해주세요.
+2. Lab finding 21Pま다 외워야 한다! 22Pま
+1) Urine sodium concentration(오줌의 Na농도) < 20 mEq/L (Kidney가 Na를 재흡수 하기 때문)
+특히 Bleeding, Vomiting, Diarrhea 시 kidney 가 Na 재흡수 촉진해, urine sodium이 감소한다.
+이때, urine sodium을 더 자세히 평가하기 위하여, urine의 fractional excretion 측정
+2) Fractional excretion of Na (FENa) < 1% → volume 감소를 정확히 알 수 있다 23ま 25Pま
+Fractional excretion of urea < 30~35%
+↳ 응급실에 이미 lasix 등의 이뇨제를 맞고 온 환자는 urine의 Na가 다시 상승된 상태이므로 FENa는 환자 상태 평가에 적절치 않다. 이때 사용하는 검사가 Urea Excretion Test! 25Pま
+96. 세포 외액의 Effective circulating blood volume 상태를 가장 정확히 반영하는 검사는?
+① Urine sodium 농도
+② Urine specific gravity
+③ Fractional excretion of Sodium (Urine)
+④ Urine osmolality
+⑤ Urine chloride
+해설: Evaluation of urine
+Urine examination in central to the renal evaluation of the patient
+* fractional excretion of sodium(FeNa), FeUrea
+-> effective circulating volume을 나타내는 가장 중요한 소견
+답: 3) Fractional excretion of sodium (Urine)
+83. 45세 남자 환자가 급성 신부전 진단 하 응급실로 내원하였다. 환자는 내원 시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+해설: 이뇨제를 먹고 Na+가 1% 이상 나오면 urea로 판단한다고 합니다. 기출 문제 중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용한다고 합니다.
+답: ②
+10-39) 급성 신부전으로 내원한 환자에서 신전성과 신성원인의 감별진단에 이용되는 가장 효과적인 검사는?
+① FeNa
+② Urine Na
+③ Urine BUN/Cr ratio
+④ Urine Cl
+⑤ Urine osmolality
+정답: ①
+해설: pre-renal과 renal 원인 감별진단에 이용되는 가장 효과적인 검사는 FeNa라고 합니다.
+54
+다음 중 세포의 용적 변화에 가장 중요한 역할을 하는 인자는?
+① Intracellular Potassium 농도
+② Extracellular Potassium 농도
+③ Intracellular Sodium 농도
+④ Extracellular Sodium 농도
+⑤ Extracellular urea 농도
+세포의 용적 변화에 가장 중요한 역할을 하는 인자는 extracellular sodium 농도입니다. extracellular sodium의 농도에 따라 삼투압의 변화로 cell이 expansion되거나 shrinkage됩니다. 참고로 extracellular sodium의 양과 헷갈리지 않도록 주의해주세요. sodium의 양은 ECV의 용적을 변화시킵니다.
+③ Osmolality imbalance Pま
+- fluid은 Na+의 양이라면 osmolality는 Na+의 농도이다
+- Na+의 농도는 ECF의 변화보다는 ICF(cell volume)에 영향을 많이 줌
+ECF에 H2O 흡수 ⟶ ECF의 Na+ 농도가 감소 → (hyponatremia)=Hyposmolarity⟶ 많아진 물이 ICF로 들어감 ⟶ cell volume 증가: Edema
+ECF에 NaCl 흡수 ⟶ECF의 Na+ 농도가 증가 →(hypernatremia)=Hyperosmolarity⟶ ECF에 Na농도가 높아졌으므로, ICF의 물이 ECF로 빠져나옴 ⟶ cell volume 감소(shrinkage)
+25) 슬라이드 안의 농도 수치 다 읽으셨습니다. 농도 수치까지 봐주세요
+오른쪽 아래는 처음에 300이고 나중에 290이라고 하셨습니다.
+결론적으로 ECF에 있는 Na+의 농도의 변화는 Cell volume을 변화시킴! ま
+※ brain은 skull에 싸여 있어 cell volume 변화에 가장 취약하다.
+┌ cell volume 증가: pons가 있는 foramen magnum으로 herniation 됨
+└ cell volume 감소: vessel damage로 CNS bleeding 발생
+25p) Na+의 양을 변화시키는 것보다 물의 양을 변화시키는 것이 쉽기 때문에 물의 영향을 많이 받음
+1. sodium
+2. potassium
+3. urea
+4. phosphate
+5. glucose
+58
+다음 중 세포 외액 삼투압을 결정하는 데 가장 중요한 인자는?
+① glucose
+② potassium
+③ albumin
+④ sodium
+⑤ phosphate
+답: ④
+54
+다음 중 세포 내 삼투압을 결정하는 데 가장 중요한 혈관 내 인자는?
+① Sodium
+② Potassium
+③ Albumin
+④ Glucose
+⑤ Phosphate
+답 : ①
+29
+다음 중 세포의 용적 변화에 가장 중요한 역할을 하는 인자는?
+① Intracellular Sodium 농도
+② Extracellular Sodium 농도
+③ Intracellular Potassium 농도
+④ Extracellular Potassium 농도
+⑤ Extracellular Urea 농도
+답 : ②
+24
+Plasma osmolality를 결정하는 전해질 중 effective osmole로 작용하는 물질은?
+① Glucose, Na
+② Na, BUN
+③ Na, Ethanol
+④ Glucose, BUN
+⑤ Ethanol, BUN
+답 : ①
+86. Serum osmolality 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+해설 : plasma Na 농도가 Plasma osmolality를 결정한다.
+답 : ①
+89. 다음 중 세포의 용적 변화에 가장 중요한 요소는?
+① Extracellular potassium의 농도
+② Intracellular potassium의 농도
+③ Extracellular sodium의 농도
+④ Intracellular sodium의 농도
+⑤ Extracellular urea의 농도
+정답: 3
+89. 세포내액의 양(ICF volume) 변화에 영향을 주는 가장 중요한 인자는? 4
+1) 세포내액의 Potassium 양
+2) 세포내액의 Potassium 농도
+3) 세포외액의 Sodium 양
+4) 세포외액의 Sodium 농도
+5) 세포외액의 Potassium 농도
+85. 다음 중 혈관 내 삼투압을 결정하는데 가장 중요한 혈관 내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+해설
+Serum에서도 Na이, 혈관내에서도 Na이 삼투압의 주요 결정인자이고, 혈액교질삼투압 중에서는 albumin이 삼투압의 가장 주요 결정인자입니다.
+56
+Serum osmolarity 변화에 가장 중요한 영향을 미치는 Hormone은?
+① Aldosterone
+② Angiotensin II
+③ Atrial Natriuretic Peptide
+④ Antidiuretic hormone
+⑤ Corticosteroid
+올해는 RAAS(angiotensin Ⅱ, aldosterone), sympathetic system)이 primary하게 작용하고 ADH가 앞선 두 가지 작용으로도 안 될 때 작용한다고 설명하셨는데 과거 야마 답은 4번입니다. ADH가 가장 distal에서 작용한다는 점을 고려해볼 때 serum osmolarity에 가장 중요한 영향을 미친다고 볼 수도 있을 것 같습니다.
+또한, ADH는 용질이 아니라 물만 조절하기 때문에 혈정 Na 농도와 혈청 삼투압에 가장 직접적이고 강한 영향을 준다고 합니다(by ChatGPT). 관련 기출의 해설도 참고해주세요.
+26검) 검색 결과 angiotensin II과 aldosterone은 삼투압 변화보단 혈압 및 체액량 조절에 관여합니다.
+③ Signaling(mediator) 21, 22Pま
+<volume 적을 때>
+: 3 hormone system ("hypovolemic hormone")
+궁극적 목표 1. volume 상승, 2. BP 상승
+① RAAS : Na 관련
+- angiotensin Ⅱ(vasoconstricton), aldosterone(Na 재흡수)
+② Sympathetic nervous system (교감신경))
+- epinephrine, norephinephrine, Dopamine
+③ Antidiuretic hormone : 물 재흡수 관련
+- ADH : 가장 마지막으로 volume 증가에 관여하는 기전이다.
+⇒ Na absorption, heart rate, vasoconstriction에 관여하는 중요한 호르몬 세 가지이다
+25p) ①,②가 primary하고 ③은 앞선 두 가지 방법으로도 안될 때
+<volume 많을 때>
+volume이 증가
+→ heart의 atrium에서 ANP(atrial natriuretic peptide)를 분비
+→ ANP가 kidney에서 Na reabsorption 감소
+→ Na excretion 증가
+88. 다음 중 plasma osmolarity에 영향을 주는 가장 중요한 호르몬은?
+1) angiotensin Ⅱ
+2) aldosterone
+3) Renin
+4) Norepinphrine
+5) Antidiuteric hormone
+<hypovolemic hormone>
+first line defence
+①RAAS : Na 관련
+- angiotensin Ⅱ, aldosterone
+: angiotensin Ⅱ-> 혈관수축, 갈증유발, 알도스테론
+분비
+② sympathetic nervous system(교감신경) : Na 관련
+- epinephrine and norephinephrine
+second line defence
+③ antidiuretic hormone : 물 재흡수 관련
+- ADH : 가장 마지막으로 volume 증가에 관여하는
+기전이다.
+★ plasma osmolarity에 영향을 주는 가장 중요한 호르몬
+답 : ⑤
+58
+다음 질환 중 ECF volume은 증가하면서 ECBV도 증가하는 경우는?
+① Nephrotic syndrome
+② Congestive hear failure
+③ Sepsis
+④ Acute glomerulonephritis
+⑤ Liver cirrhosis
+답: ④
+야마와 유사하게 출제되었습니다.
+AGN은 신장에서 Na를 계속 reabsorption해 Volume expansion을 일으킵니다.
+→ IVV↑ ISV↑ ECF volume↑ ECBV↑
+CHF, LC, NS 등은 Capillary Wall의 이상으로, 염분섭취 즉시 IVV에서 ISV로 빠져 edema가 생깁니다.
+→ IVV↓ ISV↑ ECF volume↑ ECBV↓
+②Edema가 생기는 두가지 큰 원인
+①
+②
+① AGN (ECV 증가): Kidney 문제
+: Acute glomerulonephritis는 primary renal sodium retension,
+즉 신장에서 Na을 계속 reabsorption해 Volume expansion을 일으킴
+⇒ Na가 ISV로 들어가 IVV, ISV 모두 증가 (Capillary Wall은 정상)
+혈압↑ & Edema
+kidney에서 na+흡수 증가 & IVV증가
+② CHF(만성심부전), LC(간경화), NS(신증후군) - Volume expansion 대표 질환, 임상 m/c Pま
+: Capillary Wall의 이상으로, 염분섭취 즉시 IVV에서 ISV로 빠져 edema가 생김
+→몸에서 volume이 부족하다 느껴 신장을 통해 Na+ 재흡수, but 바로 ISV로 들어가버림
+⇒ ISV가 많이 늘어나고(edema) IVV는 오히려 줄어듦(hypovolemia)
+edema만
+( Edematous Disease triad : HF, Liver cirrhosis, Nephrotic syndrome ) 22ま
+25) ECF가 증가한 hypervolemia지만 IVV가 감소해 몸은 hypovolemia로 인식해서 edema 악화
+우리 몸은 Na+이 부족한지 알고 흡수를계속해 결국 ISV로도 Na+이 계속 이동
+edema생겼는데 혈압 높지 않은 경우? albumin같은 Protein 줘야함!
+③ 원인 : volume expansion 22Pま 25Pま
+1) Primary renal sodium retension (Kidney origin) (kidney만 문제!)
+(1) primary renal disease(AGN) : 고혈압과 Edema 21ま
+(2) primary hormonal excess
+: 과도한 알도스테론에 의해 Volume↑되면서 고혈압만. Edema는 없음
+a) mineralocorticoid excess: ECF로의 Na+ 재흡수 증가에 의해 고혈압 유발
+b) SIADH: 고혈압은 흔하지 않음
+2) Secondary renal sodium retension (임상에서 흔한 질환) 고혈압 없음. Edema만.
+: m/c, Starling force의 변화(Secondary, KD이상 X)에 의해 발생 (정수압 증가, 삼투압감소, 모세혈관 벽 투과도 변화)
+(Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome 25Pま
+AGN은 많이 줄어들었다. 대표적인게 PSGN(목감기 일주일 후에 콜라색 소변) → primary
+IVV를 가장 많이 증가시킬 수 있는 제제는 0.9% normal saline입니다.
+2. Volume Disturbance (충혈, 구토, 설사) pま
+ISV(interstitial volume)와 IVV(intravascular volume)을 합친 ECF에 sodium과 물이 가장 많다.
+이 ECF의 volume이 감소하면 volume depletion(shock), 증가하면 volume expansion(edema)이다
+1) Normal volume regulation
+volume regulation은 ECF volume regulation이고 ECF는 tissue perfusion과 관련되어 있어 중요하다
+potassium, hydrogen, calcium등 여러 가지 imbalance가 multiple하게 동시에 나타나면 가장 우선적으로 교정할 것이 volume이다
+(1) Factors for volume control pま
+- Volume 조절 = plasma volume (충분한 소금물) + blood pressure (heart, vasculature)
+25p) bp는 각 장기로 blood를 이동시켜줌
+이때 관여하는 것은 ISF가 아닌 IVF, 즉 Circulating Volume이다. 좀 더 깊게 들어가면 IVF 중 Arterial Volume(15%)=Effective Circulating Volume(ECV), 즉 직접적으로 Brain, Kidney 등 주요 장기로 가는 양이 중요하다! 또, volume도 많아야 하지만 전신에 공급할 vessel의 BP도 있어야함
+① plasma volume pま
+(1) first line defence in volume loss: Na재흡수, 0.9%NS
+장소: PCT, Collecting Tubule에서 재흡수 22Pま ”가장 중요“
+효과적인 이유: Na는 cell 내부(ICF)로 못들어가고 isotonic하기 때문에 ECF에만 공급된다
+1000CC NS 섭취시 250ml이 IVV로 가고 750ml이 ISV로 간다
+1)Proximal tube에서 물과 함께 Na 재흡수
+2)collecting tube에서 Na+ 단독 재흡수(by Aldosterone)
+(2) second line defence in volume loss: H2O 재흡수, D5W
+장소: Collecting tubule by ADH
+덜 효과적인 이유: 순수한 물이므로 자유롭게 Cell 내로 들어가버림→ ECF 보충하는데 비효율적
+1000cc 물(D5W) 섭취시 80ml가 IVV로 감
+: Na 재흡수 또는 0.9%NS로도 회복이 안될 때 차선책으로
+이때 흡수하는 H2O는 순수한 물 (1에서 Na와 함께 물이 들어오는 것과는 다름)
+Na 재흡수는 PCT에서도 일어나지만 Collecting tubule이 재흡수에 가장 중요한 역할 한다
+물의 plasma volume 증가 효과는 미미하다 (조금이라도 도움을 주는 second line으로 사용)
+vomiting, diarrhea, bleeding 시에 first line으로 Na와 물이 같이 재흡수되며 이것으로 부족하면 second line으로 ADH에 의해 물이 조금이라도 재흡수된다.
+같은 1000ml를 줘도 IVV(intravascular volume) 증가량이 NS는 250ml, D5W는 80ml 이다
+<응급실에 환자가 vomiting, diarrhea, bleeding으로 내원시>
+0.9% Normal Saline이 가장 좋다 23ま,25pま(정말 여러번 반복)
+First line defence: Na+은 cell 안으로 들어갈 수 없고 vessel의 안과 밖으로만 이동 가능
+1000cc주입시 혈액 내 1/4(250cc), interstitial tissue 3/4(750cc)로 들어감
+- Second line defence: 물은 ICF(2/3), ECF(1/3)모두 골고루 이동 가능하므로
+tissue perfusion시 water 줘도 큰 도움 안 됨.
+(단, 너무 안좋을 때에는 물이라도 주입해 주어야 한다.)
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+60
+Hyponatremia 치료 중 발생할 수 있는 합병증인 ODS(CPM)에 관한 설명 중 틀린 것은?
+① 급성보다는 만성 Hyponatremia 치료 시 더 흔하게 발생한다.
+② Malnutrition, alcoholism 환자에서 더 흔하게 발생한다.
+③ Hyponatremia을 교정 하자마자 즉시 증상이 발생한다.
+④ 주로 brain의 pons를 침범하나 다른 부위에서도 발생할 수 있다.
+⑤ 예방을 위해서는 Hyponatremia 교정 시 사용하는 Na의 양보다는 Na 농도 상승 속도 조절이 더 중요하다.
+답: ③
+야마와 유사하게 출제되었습니다.
+① 급성보다는 만성 Hyponatremia 치료 시 더 흔하게 발생한다.
+② Malnutrition, alcoholism 환자에서 더 흔하게 발생한다.
+③ Hyponatremia 교정 후 2-6일 뒤 증상이 발생한다.
+④ 주로 brain의 pons를 침범하나 다른 부위에서도 발생할 수 있다.
+⑤ 예방을 위해서는 Hyponatremia 교정 시 사용하는 Na의 양보다는 Na 농도 상승 속도 조절이 더 중요하다.
+7. Treatment 17pま20pま22ま 절대 빨리 교정하면 안된다!!
+➀ Acute인지 Chronic인지 잘 감별하고(어려우니까 그냥 chronic으로 생각하는 게 좋다), 소금을 넣어준다.
+➁ 24시간 내에 8-10mM 이상 교정하지 말고, 48시간 내에 18mM 이상 교정하면 안된다. -> 빨리 올리면 ODS(osmotic demyelination syndrome)가 합병증으로 발생해 사망할 수 있다. 그러므로 천천히 교정한다.(뒤에 더 자세히)18pま,19pま22Pま
+chronic 환자의 혈액 농도를 너무 빨리 교정할 경우 Brain shrinkage가 온다. 19pま
+➂ follow up을 자주한다.
+hyponatremia 환자에서 심각한 증상(coma, seizure, severe vomiting or headache)이 있으면
+→ 무조건 3% saline IV 23ま 단! 4-6 mEq/L만 올린다
+: 4-6 정도로도 brain edema 교정이 가능하고 ODS 예방해야 한다
+심각한 증상이 없는 환자
+→ underline disease 치료 (specific하게), 3% saline 절대 금지
+←증상이 경미한 경우
+hypovolemic: 0.9% N/S
+hypervolemic: fluid restriction, 이뇨제, tolvaptan(V2RB)
+euvolemic: fluid restriction, 그래도 안되면 tolvaptan
+⇒ 심각한 증상 동반되면 3% saline 23ま25Pま
+- Slow correction rate이 중요!
+<vasopressin antagonist>
+➀ ADH 억제제
+➁ vaptans계열 – tolvaptan (V2 Receptor Antagonist) : SIADH에 효과적인 약제
+➂ Chronic hyponatremia에서 많이 쓰임
+rule of 6s: 처음에 6이상, 24시간 내에 6이상 올리지 마라
+<treatment complication> 23ま
+chronic hyponatremia 환자에서는 ICF내 전해질을 ECF로 배출해 edema를 줄인다
+이 상태에서 3% saline으로 급격히 교정하면 ICF가 급격히 빠져 나온다
+→ Cell Shrinkage ⇒ CPM(central pontine myelinolysis)=ODS(osmotic demyelination syndrome)
+25p) CPM은 옛날 이름, 요즘은 ODS라 함
+ODS 20ま 22Pま
+-너무 빨리 교정했을 때 발생
+(24시간 내에 8-10 이상, 48시간 내에 18이상 교정 시)
+-갑작스럽게 brain shrinkage
+->pons 손상 발생 23ま, brain demyelination 발생
+-alcoholism, malnutrition시 호발 23ま
+3가지 위험요소
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간내에 S. Na 8-10 mEq/L 이상 빠르게 교정할때
+▷ ODS의 특징
+- 임상증상: Too rapid hyponatremia 교정시, 2-6일 뒤 발생 23ま
+Para-quadraparesis, Dysphagia, Dysarthria, diplopia, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!(poor prognosis, 예방이 중요)
+25p) 실수로 너무 빨리 교정했다면 다시 hyponatremia 상태 만들어야 된다
+<2022기출>
+<2020기출>
+92. Hyponatremia 교정시 Osmotic demyelination syndrome 발생 예방을 위해 가장 주의해야 할 사항은?
+1) Total sodium amount
+2) Correction Rate of plasma Na concentration
+3) Low blood pressure
+4) Respiratory failure
+5) Acute kidney injury
+▣ Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+답: ②
+64
+원인이 불분명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+① 10% D/W
+② 0.9% normal saline
+③ 3% saline
+④ Albumin
+⑤ 5% D/W
+답: ②
+야마와 동일하게 출제되었습니다.
+volume depletion 상황일 때 first choice는 무조건 N/S입니다.
+⑥ 치료
+가. volume depletion – Plasma volume 올려여함
+치료목표- circulating blood volume을 높여 tissue perfusion유지 Pま
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 가장 중요한 것은 Na를 보충시키는 것이며 보통 first choice는 N/S (noraml saline) 大王ま19ま22ま23ま22Pま25Pま
+응급실 내원환자는 거의 무조건 N/S 주입
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용시, ICF와 ECF 모두로 분배되고, 특히 ICF(2/3)로 많이 분배
+1000cc줘도 IVV로 80ml 들어감 (5% D/W는 순수한 물을 주는 것과 같음)
+- N/S (normal saline) 사용시, ECF volume만을 증가시킴
+1000cc 중 250ml가 IVV, 750ml가 ISV로 들어간다
+- hypertonic saline solution은 신장내과 의사가 사용 함부로 사용하면 안된다
+- 5% D/W (solute free solution) -> effective in DI, Sweating
+㉡ Colloid containing solution (IVS에 protein 주는 것)
+- albumin과 plasma solution: 100% IVV로 들어간다
+: IVS를 확장시킴
+but, 효과도 거의 차이 안 나고 비싸고 nephrotoxic과 infection 위험으로 잘 사용하지 않음
+cf) 구하기 쉽고 싼 N/S가 더 좋은 Treatment
+㉢ Blood
+- most potent IVS expander이다. 합병증 때문에 많이 사용하지 않고,
+심한 출혈이 있는 경우에 산소 전달 능력을 유지하기 위해서 사용할 수 있다
+cf) Blood는 심한 Bleeding일 때 N/S와 함께 사용
+bleeding 일때도 Normal saline이 먼저!
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+66
+Hyponatermia로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장 적절한 경우는?
+혈압: 125/85mmHg 부종(-)
+Serum Na 120mEq/L, serum osmolality 245mosm, urine osmorality 350mosm,
+urine Na 60mEq/L
+① Severe hypothyroidism
+② Congestive heart failure
+③ Nephrotic syndrome
+④ Psychogenic polydipsia
+⑤ Hyperlipidemia
+답: ①
+야마와 동일하게 출제되었습니다.
+과거 해설이 잘 되어 있어 첨부합니다.
+6. Diagnosis -
+다음과 같은 환자가 CNS 증상 있으면 Hyponatremia를 꼭 의심해야한다!
+- heart failure 환자
+- LC 환자
+- 다량의 IV fluid 투여 받는 환자
+D/D 하기 위한 Lab finding
+1) plasma osmolarity
+2) urine osmolarity
+3) urine Na concentration
+4) urine K concentration
+*아래표가 중요!!! 17,19,20ま, 17-23Pま 25Pま
+<serum Na이 130 mEq/L인 환자가 내원>
+└ 증가: hyperglycemia
+↳ 두 상황 모두 Na 관련 치료는 안 한다
+→ volume을 봐야함
+① 감소: 구토, 이뇨제
+② 증가: CHF, LC, NS
+③ 정상: SIADH
+<17 기출>
+Q) Hyponatremia 로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장 적절한 경우는?
+혈압 125/85 , 부종 (-) , s.Na 120mEq/L , s.osmolality 245 mosm , urine osmolality 350 mosm
+urine Na 60mEq/L
+① severe hypothyroidism
+② congestive heart failure
+③ nephrotic syndrome
+④ psychogenic polydipsia
+⑤ hyperlipidemia
+A) 1
+2023 기출
+21
+체액 부족으로 내원한 환자에서 체액 보충을 위한 가장 호과적인 수액 제제는?
+① 10% D/W
+② 5% D/W
+③ 0.9% NaCl solution
+④ 3% NaCl solution
+⑤ plasma solution
+답: ③
+체액부족의 first choice는 normal saline입니다. 매년 출제되는 왕마이므로 꼭 기억하세요.
+⑥ 치료
+가. Treatment of volume depletion – Volume 올려여함
+치료목표- circulating blood volume을 높여 tissue perfusion유지 Pま
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 가장 중요한 것은 Na를 보충시키는 것이며 보통 first choice는 N/S (noraml saline) 大王ま 19,22ま 22,23Pま
+응급실 내원환자는 거의 무조건 N/S 주입
+23:N/S OR Hartmann solution, Lactate ringer solution
+cf) 5% D/W 는 사용하지 않는다고 하심 23Pま
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용시, ICF와 ECF 모두로 분배되고, 특히 ICF로 많이 분배
+(5% D/W는 순수한 물을 주는 것과 같음)
+- N/S (normal saline) 사용시, ECF volume을 증가시킴
+- 5% D/W (solute free solution) -> effective in DI, Sweating
+㉡ Colloid containing solution (IVS에 protein 주는 것)
+- albumin과 plasma solution
+: IVS를 확장시킴
+but, 비싸고 nephrotoxic 위험으로 잘 사용하지 않음
+cf) 구하기 쉽고 싼 N/S가 더 좋은 Treatment
+㉢ Blood
+- most potent IVS expander이다. 합병증 때문에 많이 사용하지 않고,
+심한 출혈이 있는 경우에 vital sign을 유지하기 위해서 사용한다.
+cf) Blood는 심한 Bleeding일 때만, 그것도 N/S와 함께 사용
+bleeding 일때도 Normal saline이 먼저!
+나. Treatment of Relative hypovolemia
+In peripheral vasodilation: Vasoconstrictor agent
+In state of edema: underlying disease control
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+22
+5% DW로 효과적으로 교정할 수 있는 것은?
+① gi bleeding
+② vomiting
+③ diapedes insipidus
+④ diarrhea
+⑤ diuretics
+답: ③
+DI의 경우 cell 내로 물이 유입될 필요가 있으므로 dextrose로 교정해 주어야 합니다.
+22ま 21,22Pま, 23王Pま 각각 구분하는 것 매우 중요 특히 치료 정말 중요 !
+<어떤 volume이 떨어져 있는가,>
+1. Diabetes Insipidus (DI, 요붕증): ADH가 안나와서 소변에 Na가 없다 (물만 나옴, 가장 경함)
+치료: Dextrose (Cell 내로 물 유입)
+2. Vomiting: Na와 물이 함꼐 나옴. IVV와 ISV모두 소실.
+1000cc vomiting 해도 IVV는 250cc만 loss= 상대적으로 급하지 않다
+치료: Normal Saline (IVV, ISV 모두 보충)
+3. Bleeding 22ま 23Pま: IVV만 소실. 5L Bleeding 시 IVV 5L loss= 가장 심각한 문제(Shock의 위험)
+치료: Plasma(Blood)- IVV 보충
+88. 다음 체액 소실을 일으키는 질환 중 똑같은 양의 체액이 소실시 가장 먼저 체액 소실 증상이 나타나는 경우는?
+1) GI bleeding
+2) Vomiting
+3) Diabetes insipidus
+4) Diarrhea
+5) Sweating
+25
+다음 중 세포 외액 삼투압을 결정하는 데 가장 중요한 인자는?
+1. sodium
+2. potassium
+3. urea
+4. phosphate
+5. glucose
+거의 매해 출제되는 왕마입니다. 세포 외액 삼투압을 결정하는 데 가장 중요한 인자는 sodium입니다.
+1) Normal osmolality regulation
+- Osmoregulation: ECF osmolality에 의해 ICF volume(cell volume)을 조절
+- ECF osmolality: ECF Na 농도(Na양/물)에 의해 결정 21,22Pま 21,22ま
+[ Na 양의 변화 보다는 20,22Pま물의 변화에 의해 농도 결정]
+: 소금을 아주 많이 먹거나 소금이 아주 많이 빠져나가는 경우는 드묾.
+소금을 많이 먹으면 갈증이 나 물을 먹게 되어 소금의 양 변화는 별 부담이 없어짐 ]
+영향: 물-> sodium concentration -> osmolality -> cell volume
+드문 경우 : 정신과 환자의 갈증, 물 못먹는 신생아, 스스로 물 마시지 못하는 요양원의 아픈 사람들
+86. Serum osmolality 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+해설 : plasma Na 농도가 Plasma osmolality를 결정한다.
+답 : ①
+89. 다음 중 세포의 용적 변화에 가장 중요한 요소는?
+① Extracellular potassium의 농도
+② Intracellular potassium의 농도
+③ Extracellular sodium의 농도
+④ Intracellular sodium의 농도
+⑤ Extracellular urea의 농도
+정답: 3
+89. 세포내액의 양(ICF volume) 변화에 영향을 주는 가장 중요한 인자는? 4
+1) 세포내액의 Potassium 양
+2) 세포내액의 Potassium 농도
+3) 세포외액의 Sodium 양
+4) 세포외액의 Sodium 농도
+5) 세포외액의 Potassium 농도
+85. 다음 중 혈관 내 삼투압을 결정하는데 가장 중요한 혈관 내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+85. 다음 중 혈관내 삽투압을 결정하는데 가장 중요한 혈관내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+해설
+Serum에서도 Na이, 혈관내에서도 Na이 삼투압의 주요 결정인자이고, 혈액교질삼투압 중에서는 albumin이 삼투압의 가장 주요 결정인자입니다.
+29
+60세 남자가 급성신부전으로 혈액량 감소하여 내원하였다. 특별한 원인 약제 사용한 적 없다. 이 환자의 혈액량 평가에 가장 좋은 소변 검사 지표는?
+① FeNa
+② ADH level
+③ TTKG
+④ urine osmolarity
+⑤ urine specific gravity
+답: ①
+AKI에서 아무런 약제를 사용하지 않았을 경우 혈액량 평가는 FeNa로 합니다.
+25) 관련 이론이 빈약하여 올해 이론 첨부합니다
+2. Lab finding 21Pま다 외워야 한다! 22Pま
+1) Urine sodium concentration(오줌의 Na농도) < 20 mEq/L (Kidney가 Na를 재흡수 하기 때문)
+특히 Bleeding, Vomiting, Diarrhea 시 kidney 가 Na 재흡수 촉진해, urine sodium이 감소한다.
+이때, urine sodium을 더 자세히 평가하기 위하여, urine의 fractional excretion 측정
+2) Fractional excretion of Na (FENa) < 1% → volume 감소를 정확히 알 수 있다 23ま 25Pま
+Fractional excretion of urea < 30~35%
+↳ 응급실에 이미 lasix 등의 이뇨제를 맞고 온 환자는 urine의 Na가 다시 상승된 상태이므로 FENa는 환자 상태 평가에 적절치 않다. 이때 사용하는 검사가 Urea Excretion Test! 25Pま
+2) Volume disorders : ECF의 Na⁺양과 관련된 질환
+(1) Volume depletion 23Pま
+: 다양한 disbalance중 가장 중요하고 가장 먼저 치료해주어야 할 불균형 (Emergency)
+- Hypovolemia : ECF volume(특히 IVV, intravascular volume 감소를 의미)감소
+- Na+양 감소에 의해 생김
+- hypoperfusion과 shock 유발
+(2) Volume expansion
+Hypervolemia
+Na+양 증가에 의해 생김
+Edema 유발
+<2015>
+96. 세포 외액의 Effective circulating blood volume 상태를 가장 정확히 반영하는 검사는?
+① Urine sodium 농도
+② Urine specific gravity
+③ Fractional excretion of Sodium (Urine)
+④ Urine osmolality
+⑤ Urine chloride
+해설: Evaluation of urine
+Urine examination in central to the renal evaluation of the patient
+* fractional excretion of sodium(FeNa), FeUrea
+-> effective circulating volume을 나타내는 가장 중요한 소견
+답: 3) Fractional excretion of sodium (Urine)
+<2013>
+83. 45세 남자 환자가 급성 신부전 진단 하 응급실로 내원하였다. 환자는 내원 시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+해설: 이뇨제를 먹고 Na+가 1% 이상 나오면 urea로 판단한다고 합니다. 기출 문제 중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용한다고 합니다.
+답: ②
+<2010>
+10-39) 급성 신부전으로 내원한 환자에서 신전성과 신성원인의 감별진단에 이용되는 가장 효과적인 검사는?
+① FeNa
+② Urine Na
+③ Urine BUN/Cr ratio
+④ Urine Cl
+⑤ Urine osmolality
+정답: ①
+해설: pre-renal과 renal 원인 감별진단에 이용되는 가장 효과적인 검사는 FeNa라고 합니다.
+30
+다음 이뇨제 중 신기능장애 환자에게 가장 효과적인 약제는?
+1. thiazide 2. mannitol 3. spironolactone 4. acetazolamide 5. furosemide
+교수님께서 furosemmide가 가장 potent한 diuretics임을 올해 여러번 강조하셨습니다.
+- 23:빨간 밑줄친 부분 약제들이 작용하는 부위 강조하셨습니다. 특히 Henle Loop에 작용하는 Furosemide22ま가 가장 potent한 diuretics임을 여러번 강조하셨습니다. 23Pま
+올해 처음 기출된 유형의 문제입니다.
+참고로 hyponatremia 이더라도 의식이 저하되지 않은 경우 normal saline을 사용합니다.
+다음 이론 알아두시면 관련 문제는 문제없이 푸실 수 있을겁니다.
+마지막으로 정리해보자면, 23Pま
+5% D/W는 물을 줄 때, 특히 hypernatremia + 링겔 전 vein잡을 때(keep vein open)
+Normal saline은 ECF에 fluid가 들어가기 때문에 BP떨어질 때 사용 (모르겠으면 무조건 이거!) 22ま
+3% saline은 신장내과, 응급의학과 교수만 씀
+-> 잘못하면 위험! hyponatremia인 상황에서 씀, 특히 brain edema 빼줄 때
+colloidal solution은 수술 시 외과에서 ->intravascular space에 100% 들어가기 때문 / but 고가
+< 07번 신요료계학 230629 정종훈P>
+3% saline은 cell edema를 교정하기 위해 사용
+0.9% normal saline 보다 osmotic pressure가 3배
+-> 1000cc주면 cell안에 있던 물 1600cc가 밖으로 빠짐
+-> ECF에 1000cc+1600cc=2600cc 들어갈 수 있음
+=> 3% hypertonic saline은 medical emergency로 hyponatremia 치료할 때 사용
+마지막으로 정리해보자면, 23Pま
+5% D/W는 물을 줄 때, 특히 hypernatremia + 링겔 전 vein잡을 때(keep vein open)
+Normal saline은 ECF에 fluid가 들어가기 때문에 BP떨어질 때 사용 (모르겠으면 무조건 이거!) 22ま
+3% saline은 신장내과, 응급의학과 교수만 씀
+-> 잘못하면 위험! hyponatremia인 상황에서 씀, 특히 brain edema 빼줄 때
+colloidal solution은 수술 시 외과에서 ->intravascular space에 100% 들어가기 때문 / but 고가
+<2022년>
+<2020년>
+57
+원인이 불분명한 volume depletion을 보이는 환자에서 초기치료에 가장 효과적인 수액제제는?
+① 10% DW
+② 5% DW
+③ 3% saline
+④ 0.9% normal saline
+⑤ Albumin
+답:④
+19
+심한 구토로 내원한 환자에서 Volume depletion이 발생 시 체액 보충을 위한 가장 효과적인 수액 제제는?
+① 10% D/W
+② 5% D/W
+③ 0.9% NaCl solution
+④ 3% NaCl solution
+⑤ Plasma solution
+답 : ③
+30
+저혈압으로 내원한 체액 감소가 의심되는 환자에서 초기 치료에 가장 효과적인 수액은?
+① 10% D/W
+② 0.9% normal saline
+③ 3% saline
+④ Albumin
+⑤ 5% D/W
+답 : ②
+<18년>
+78
+구토 증상으로 내원한 환자가 hyponatremia, hypokalemia, metabolic alkalosis, volume depletion을 보일 때, 가장 중요한 초기 치료제는?
+① 5% dextrose in water
+② 3% saline
+③ KCl
+④ 0.9% normal saline
+⑤ Sodium bicarbonate
+답 : ④
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+33
+다음 중 SIADH 환자에서 나타날 수 있는 소견 중 적합하지 않은 사항은?
+① urine osmolarity 40 mosm
+② euvolemic state
+③ serum uric acid 3mg/dL
+④ urine Na excretion 60mEq/dL
+⑤ plasma osmolality 250mosm
+① urine osmolality 100mosm 이상
+② euvolemia
+③ serum uric acid 4mg/dL 이하
+④ urine Na excretion 40mEq/dL 이상
+⑤ plasma osmolality 275mosm 이하
+야마와 유사합니다. 아래 박스만 외워주세요.
+<20번 신요로계학 230706 전종훈p>
+8. SIADH(Synrome of inappropriate ADH, SIAD ) 王ま17王pま22ま23Pま(나올때마다 강조하심)
+SIADH의 진단 기준 王ま17王Pま19ま23Pま
+1. decreased plasma osmolality(<275 mosm)
+2. Urine osm > 100mosm20pま22Pま
+3. Urine Na > 40 mEq/L20pま22Pま
+4. Euvolemia
+5. Euvolemic hypoosmolality 유발 가능한 질환들 없어야 함 감별 중요!!
+(hypothyroidism, hypocortisolism)22Pま
+2가지 질환에서의 lab finding이 SIADH와 비슷하기 때문에 thyroid function test,
+adrenal function test를 같이 해서 R/O해야 함.
+6. no nypokalemia, no acid-base disorder
+7. other finding : hypouricemia (<4mg/dl)
+hyponatremia가 있을 때 volume이 증가/정상/감소 3가지로 나눌 수 있다.
+- 그 중 Euvolemic hyponatremia를 유발하는 가장 흔한 원인이 SIADH! (임상적으로 多)
+따라서 혈압 정상. edema X
+(1) Definition : 체내 osmolarity에 관계없이 무분별하게 ADH가 분비되는 질환
+(2) Pathophysiology 슬라이드 기전 읽으셨습니다
+ADH 분비 -> water retention, 체중 증가 -> osmolality, Na+ 감소 -> hypotonic hyponatremia
+ADH가 너무 많이 분비되다 보니 ECF도 약간 증가 (임상 증상은 X) -> Urine으로 Na+ 분비 > 40meq/L
+(3) 4 characteristics of SIADH
+1)Hypotonic hyponatremia
+2)Euvolemia : 1000cc 들어와봤자 1/3만 들어가는 ECF에는 큰 영향이 없다.
+3)High urine sodium concentration (urine Na>40meq/L)
+4)High urine osmolality (100이상)
+(4) ETIOLOGY 17王Pま19Pま
+1. Malignant neoplasia
+- SCLC(Small Cell Lung Cancer, 75% in SIAD of cancer) 王22Pま23Pま : ADH 계속 분비
+(신장내과 시험에서 chest X-ray가 나오면 1. SCLC에 의한 SIADH, 2. pulmonary edema 둘 중 하나다.)
+ex) 50세, 흡연력, chest X-ray에 mass, hyponatremia. 진단은? -> SIADH
+- lymphoma,leukemia
+2. CNS disorder
+- tumor, infection, trauma, porphyria
+3.Drug (대부분 정신과에서 사용하는 약제들)
+- SSRI
+chlorpropamide, vincristine, carbamazepine, clofibrate
+CPM, desmopressin, oxytocin
+임상에서 drug들이 SIADH를 자주 일으킨다.
+4. Pulmonary disease
+- tuberculosis, pneumonia, lung abscess
+- ventilatior with positive pressure
+5. Others (idiopathic)
+(5) Diagnosis
+SIADH의 진단 기준 王ま17王Pま19ま23Pま
+1. decreased plasma osmolality(<275 mosm)
+2. Urine osm > 100mosm20pま22Pま
+3. Urine Na > 40 mEq/L20pま22Pま
+4. Euvolemia
+5. Euvolemic hypoosmolality 유발 가능한 질환들 없어야 함 감별 중요!!
+(hypothyroidism, hypocortisolism)22Pま
+2가지 질환에서의 lab finding이 SIADH와 비슷하기 때문에 thyroid function test,
+adrenal function test를 같이 해서 R/O해야 함.
+6. no nypokalemia, no acid-base disorder
+7. other finding : hypouricemia (<4mg/dl)
+(6) Treatment
+- Three treatment
+1. tx of underlying disease
+2. initial therapy to raise S. Na
+3. prolonged therapy
+hyponatremia에서 CNS 증상이 있다 -> 3% saline을 줌 -> brain edema 해결 23Pま
+- Water restriction : 일반적인 경우.(하루 800mL)
+- V2 receptor antagonist : IV conivaptan, oral talvaptan(~vaptan) 23Pま
+- SIADH는 Chronic Hyponatremia이므로 역시 빨리 교정하면 X (16년 학습부내용 un)
+<22기출>
+<20기출>
+<19기출>
+25
+다음 중 SIADH의 특징적인 임상검사 소견 중 틀린 것은?
+① Serum Na 125mEq/L
+② Urine Na 5mEq/L
+③ Serum Cr 1.2mg/dL
+④ Serum uric acid 4mg/dL
+⑤ Serum osmolality 250mOsmol/L
+답 : ②
+<16기출>
+47. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+⓵ Euvolemia by physical examination
+⓶ urine osmolarity : 150mOsm/L
+⓷ uric acid : 3mg/dl
+⓸ urine Na+ : 5mEq/L
+⓹ plasma osmorality : 250 mOsm/L
+정답 : ⓸
+<15기출>
+91. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+1) Urine osmorality : 200 mOsm/L
+2) Urine Na : 10mEq/L
+3) Euvolemia by physical examination
+4) Normal thyroid function test
+5) Plasma osmorality : 260mOsm/L
+답: ②
+37
+Hyponatremia 치료 중 발생할 수 있는 합병증인 ODS에 대한 설명 중 틀린 것은?
+① 급성보다는 만성 hyponatremia 치료 시 더 흔하게 발생한다.
+② Malnutrition, alcoholism시 더 흔하게 발생한다.
+③ 중추신경계의 pons를 주로 침범한다.
+④ 예방을 위해서는 hyponatremia 교정시 사용하는 Na 양 보다는 Na 농도 상승속도 조절이 더 중요하다.
+⑤ Hyponatremia 교정 후 즉시 발생한다.
+답: ⑤
+① 급성보다는 만성 hyponatremia 치료 시 더 흔하게 발생한다.
+② Malnutrition, alcoholism시 더 흔하게 발생한다.
+③ 중추신경계의 pons를 주로 침범한다.
+④ 예방을 위해서는 hyponatremia 교정시 사용하는 Na 양 보다는 Na 농도 상승속도 조절이 더 중요하다.
+⑤ Hyponatremia 교정 후 2-6일 뒤 발생한다.
+<16번 신요로계학 230705 정종훈p>
+7. Treatment 17,20,23Pま 절대 빨리 교정하면 안된다!! 22ま
+➀ Acute인지 Chronic인지 잘 감별하고(어려우니까 그냥 chronic으로 생각하는 게 좋다), 소금을 넣어준다.
+➁ 18,19,22,23Pま 24시간 내에 8-10mM 이상(최근 4-6mM까지) 정하지 말고, 48시간 내에 18mM 이상 교정하면 안된다. -> 빨리 올리면 ODS(osmotic demyelination syndrome)가 합병증으로 발생해 사망할 수 있다. 그러므로 천천히 교정한다.
+chronic 환자의 혈액 농도를 너무 빨리 교정할 경우 Brain shrinkage가 온다. 19Pま
+➂ follow up을 자주한다.
++23검) 신경증상이 있는 hyponatremia에서는 #% saline을 우선 준다
+이후 volume 상태에 따라 치료한다
+-normal: 물 제한, ADH Rc antagonist(vaptans: tolvaptan)다음 수업 때 강조하십니다
+-hypovolemic: volume이 떨어져 ADH 나온 것이므로 NS으로 volume 교정
+-hypervolemic: 원인은 HF, LC, NS에 의해 sodium의 content 증가
+->Na 제한, 이뇨제
+- 4 general strategies in tx of hyponatremia 19pま
+ADH antagonist
+19pま
+① Hypovolemic인 경우 volume 증가 위해 Normal saline!!
+ex) 환자가 vomiting을 심하게 하여 BP가 70/50, Na+농도 125. 어떤 fluid를 사용?
+Normal saline => volume이 떨어져 있을 때는 volume 교정이 무엇보다 중요!!
+② Hypervolemic, edema 있는 경우 water restriction, underlying disease(HF,LC 등)를 치료, VRA(V2 receptor anatagonist)
+③ 22PまEuvolemic인데 acute hyponatremia 온 경우 hypertonic saline(3% saline) 줘서 cell 안 물 빼내야한다. (brain edema 교정)
+심한 증상( + brain edema -> 3% saline
+증상 x -> water restriction
+증상 x, volume(BP) 감소 -> normal saline
+④증상이 chronic일 때는 water restriction, VRA
+- 슬라이드 간단 정리
+1) 응급(의식소실) -> Hypertonic saline (3% saline) 투여
+2) Hypovolemic -> Volume replacement (Normal Saline)
+3) Hypervolemic -> Water restriction
+4) Euvolemic -> Water restriction
+5) ADH의 문제 -> VRA (ADH 억제제) 투여
+-갑작스럽게 Sodium농도가 증가시키게 되면 합병증(ODS)의 위험이 높다. 23Pま
++23검) Brain cell들이 osm 변화에 보상중인 상태이기 때문
+(cell swelling된 상태에서 이를 보상하기 위해 용질을 밖으로 빼내는 중!
+이때 빠르게 ECF의 Na 농도가 올라간다면 물이 더 빠져서 거꾸로 cell shrinkage 일어남)
+<vasopressin antagonist>
+➀ ADH 억제제
+➁ vaptans계열 - tolvaptan
+➂ Chronic hyponatremia에서 많이 쓰임
+<treatment complication>
+- pathogenesis
+① hyponatremia 발생 시 brain에 물이 많이 들어와 붓게 됨.
+② brain edema를 없애기 위해 brain cell에서 Na,Cl을 빼내어 edema 줄어들도록 adaptation
+③ 이때 갑자기 Na를 너무 많이 주면 brain shrinkage 발생.
+▷ 2일간 adaptation이 이루어지며 48시간 내에는 adaptation 안 일어난 상태라 3% saline 처치해도 되는데 48시간 이후에 brain이 살기 위해 준비하고 있는데 거기에 3% saline 주면 brain shrinkage 발생. 사망
+ODS 20ま 22,23Pま
+-너무 빨리 교정했을 때 발생
+(24시간 내에 8-10 이상, 48시간 내에 18이상 교정 시)
+-갑작스럽게 brain shrinkage
+->pons 손상 발생, brain demyelination 발생
+-alcoholism, malnutrition시
+잘 발생
+3가지 위험요소
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간내에 S. Na 8-10 mEq/L 이상 빠르게 교정할때
+▷ ODS의 특징
+- 임상증상: Too rapid hyponatremia 교정시, 2-6일 뒤 발생
+Para-quadraparesis, Dysphagia, Dysarthria, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!(poor prognosis, 예방이 중요)
+- MRI T2 Image에서 화살표 부위의 Pontine이 하얗게 나올 경우 Osmotic demyelination syndrome 의심!
+-천천히 치료하는 것이 매우 중요하다. 22ま 23Pま
+마지막으로 치료에서 중요한 것 정리 22Pま
+hyponatremia에서 증상 있으면 3% saline
+증상 없으면 water restriction
+volume 감소 시 NS
+절대 하루에 8-10mM 이상 감소 X, (임상에서는 주로 4-6만 함)
+<2022기출>
+<2020기출>
+92. Hyponatremia 교정시 Osmotic demyelination syndrome 발생 예방을 위해 가장 주의해야 할 사항은?
+1) Total sodium amount
+2) Correction Rate of plasma Na concentration
+3) Low blood pressure
+4) Respiratory failure
+5) Acute kidney injury
+▣ Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+답: ②
+2022 기출
+04
+furosemide를 투여한 경우 나타날 수 있는 부작용은?
+① edema
+② 농축뇨 생성 기능 부전
+③ Na+ 뇨 배설 감소
+④ 심부전
+⑤ hyperkalemia
+답: ②
+①,④ edema와 심부전의 치료제로 사용됩니다.
+②,③,⑤ furosemide는 loop에서 Na, K, Cl의 재흡수를 억제하고 배설을 증가시키는 loop 이뇨제입니다.
+따라서 농축뇨 생성 기능 부전, Na+뇨 배설 증가, hypokalemia를 유발합니다.
+(3) Na+, K+ and Cl- transport in Asc. Henle's loop ま
+① Na, Cl, K가 1:2:1의 비율로 능동수송 ま
+② 이에 따른 전압차이 발생
+③ 전압 차 보상에 따른 Ca, Mg 흡수
+✓ Loop 이뇨제
+ex)20Pま19まFurosemide, ethacrynic acid
+원리: Na, K, Cl channel 억제해서 sodium이 medulla에 축적되지 못하고 삼투질 농도를 형성하지 못해 물 재흡수 못함→ urine으로 물이 다 빠져나감
+15. 고혈압 환자에게 이뇨제인 furosemide를 투여하였다. 작용 부위는?
+근위 세뇨관의 Na+과 glucose의 공동운반
+세뇨관의 Na+ - K+ pump
+Henle 세뇨관의 Na+-K+-Cl 공동운반
+피질 집합관의 Na+ channels
+원위 세뇨관의 Na+-Cl- 공동운반
+정답: ③
+12. furosemide를 투여한 경우 나타날 수 있는
+작용은?
+① edema
+② decreased ability to concentrated urine
+③ Decreased Na excretion in urine
+④ heart failure
+⑤ hyperkalemia 정답) 2번
+57
+원인이 불분명한 volume depletion을 보이는 환자에서 초기치료에 가장 효과적인 수액제제는?
+① 10% DW
+② 5% DW
+③ 3% saline
+④ 0.9% normal saline
+⑤ Albumin
+답:④
+volume depletion 상황일 때 first choice는 무조건 N/S입니다. 심지어는 출혈에 의한 상황일 때도 N/S와 수혈을 같이 한다고 합니다.
+⑥ 치료
+가. volume depletion – Volume 올려여함
+치료목표- circulating blood volume을 높여 tissue perfusion유지 Pま
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 가장 중요한 것은 Na를 보충시키는 것이며 보통 first choice는 N/S (noraml saline) 大王ま19ま22Pま
+응급실 내원환자는 거의 무조건 N/S 주입
+cf) 5% D/W 는 사용하지 않는다고 하심
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용시, ICF와 ECF 모두로 분배되고, 특히 ICF로 많이 분배
+(5% D/W는 순수한 물을 주는 것과 같음)
+- N/S (normal saline) 사용시, ECF volume을 증가시킴
+- 5% D/W (solute free solution) -> effective in DI, Sweating
+㉡ Colloid containing solution (IVS에 protein 주는 것)
+- albumin과 plasma solution
+: IVS를 확장시킴
+but, 비싸고 nephrotoxic 위험으로 잘 사용하지 않음
+cf) 구하기 쉽고 싼 N/S가 더 좋은 Treatment
+㉢ Blood
+- most potent IVS expander이다. 합병증 때문에 많이 사용하지 않고,
+심한 출혈이 있는 경우에 vital sign을 유지하기 위해서 사용한다.
+cf) Blood는 심한 Bleeding일 때만, 그것도 N/S와 함께 사용
+bleeding 일때도 Normal saline이 먼저!
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+57
+중년 남성의 요도손상에 대한 설명 (술에 취해 발을 헛디뎌~) 다음 중 틀린 것을 고르시오
+① 골반골절이 흔히 동반된다
+② 혈뇨의 소견을 보인다
+③ 복강 내 터진 상태로 응급수술이 필요하다
+④ 심장증상이 흔히 동반된다
+⑤ 예방적항생제로 복강 내 감염을 방지한다
+답: ④
+조영제를 넣었는데 조영제가 방광에 머물지 않고 위로 퍼지는 것으로 보아 방광이 복강 방향으로 터진 상황임을 알 수 있습니다.
+① 방광 손상은 골반골절에 의해 뼈 조각에 찔려 일어나는 경우가 많습니다.
+② 방광 손상시 gross hematuria가 발생합니다.
+③ 방광이 복강내로 터진 경우엔 응급수술이 필요합니다.
+④ 심장 증상이 정확히 무엇을 의미하는지 모르겠습니다. 학습부에서 관련된 내용을 찾지 못해 검색을 통해 MSD 매뉴얼에는 골반골절과 동반되는 출혈 때문에 hypovolemic shock가 올 수 있다고 합니다.
+⑤ 다음은 구글링을 통해 찾은 내용입니다.
+‘After the catheter is taken out, urination should return to normal in a few weeks. You'll usually take antibiotics for a few days to get rid of any infection in the bladder from the injury or the catheter.’
+요도 손상의 경우 복강내외 상관 없이 결국 카테터를 통해 도뇨한다고 합니다. 이후 카테터를 통한 감염을 예방하기 위해 항생제를 사용한다고 하였으니 맞는 보기인 것 같습니다.
+④, ⑤ 보기는 학습부 내용이 아닌 해설자의 검색을 통해 해설을 달았습니다. 때문에 정확하지 않을 수 있으니 이 점 양해 바랍니다.
+3) Bladder injury 방광 손상 20Pま
+- 단독적으로 방광 손상만 있는 경우는 드물다.
+: 80~94% have associated non-urologic injury
+대개 pelvic fracture와 함께 있는 경우가 가장 많다.22Pま (날카로운 골반 뼈 조각이 직접 방광을 찌름)
+: Conversely, bladder injury occur in only 5% to 10% of pelvic fractures
+Sudden force applied to full bladder may result in a rapid rise in intravesical pressures and
+lead to rupture without pelvic fracture
+방광에 소변이 차있는 경우 손상 받기 쉬움(술 먹고 교통사고를 예시로)22Pま
+Clinical sign & Sx.
+: most reliable sign of bladder injury is gross hematruia(가장 중요한 지표)22Pま, 복통
+: which is present in 93% to 100% of cases
+Diagnosis
+: Cystography (소변줄로 조영제를 넣고 방광에서 조영제가 새어나오는지 확인)
+Treatment
+① 방광이 복강 내로 터질 때 (intraperitoneal rupture)
+– 소변이 복강 내로 흘러들어가, 장을 자극 및 오염시켜 복막염을 일으킴
+→ 바로 응급 수술
+② 방광이 복강 외로 터질 때 (extraperitoneal rupture)
+– 특별히 장기가 없기 때문에 소변이 차 있어도 큰 문제없음
+→ indwelling large size (20Fr이상) foley catheter for 2wks (소변줄) → 자연적으로 치유됨.
+방광이 bowel으로 터지면 intraperitoneal rupture
+방광이 앞이나 뒤로 터지면 extraperitoneal rupture
+cystogram
+- 소변줄로 방광으로 조영제를 넣는다.
+- 방광이 터졌다면 조영제가 새어나간다.
+정상
+조영제 새지 않음
+방광이 동그란 달 모양으로 관찰
+Intraperitoneal rupture
+조영제가 방광을 채우지 못해 달 모양 유지가 안 됨
+CT상 복강 내 조영제 유출이 관찰됨
+조영제가 위쪽 복강 내로 퍼져나감 → 응급 수술
+Extraperitoneal rupture
+조영제가 위로 올라가지 않고, extraperitoneal 쪽으로 조영제가 새고 있음
+CT상 조영제가 peritoneum을 뚫지 않고 골반 내 머물러 있음
+→ Foley catheter 2wks
+방광 손상 관련 문제는 처음입니다.
+혈관 내 삼투압을 결정하는데 가장 중요한 혈관 내 인자는 albumin인데 헷갈리게 문제가 나올 수 있으니 이 개념 확실하게 잡고 가시길 바랍니다.
+1) Normal osmolality regulation
+- Osmoregulation: ECF osmolality에 의해 ICF volume(cell volume)을 조절
+- ECF osmolality: ECF Na 농도(Na양/물)에 의해 결정 21Pま 22Pま 21ま
+[ Na 양의 변화 보다는 22Pま20Pま물의 변화에 의해 농도 결정]
+: 소금을 아주 많이 먹거나 소금이 아주 많이 빠져나가는 경우는 드묾.
+소금을 많이 먹으면 갈증이 나 물을 먹게 되어 소금의 양 변화는 별 부담이 없어짐
+영향: 물-> sodium concentration -> osmolality -> cell volume
+드문 경우 : 정신과 환자의 갈증, 물 못먹는 신생아, 스스로 물 마시지 못하는 요양원의 아픈 사람들
+(1) Water movement between ISS and IVS compartment
+ISS와 IVS사이 : Starling forces에 의해 결정- Capillary Wall이 관여
+이때 Blood 내 RBC, Protein: 통과 X. 전해질과 물은 통과
+-> vessel안의 fluid가 interstitial space으로 (세포 안이 아님) 갈 때는
+vessel wall이 있는 membrane을 통과해야 한다.
+- 정수압, 삼투압, 막의 투과성에 의해 변화
+Starling force를 결정하는 3가지 인자 22Pま
+(IVS에서 ISS로 fluid가 왔다갔다 하게 하는 힘)
+①Vascular permeability (Wall 자체의 문제)
+②Hydrostatic Pressure difference (모세혈관과와 간질액의 Pressure 차이)
+③Oncotic Pressure change (삼투압의 차이) 주로 알부민에 의해서
+cf)혈관 내의 osmotic pressure를 oncotic pressure 라고 한다
+위 내용을 도식화 한 것.
+Hydrostatic pressure: 높은 쪽→낮은 쪽
+: Vessel 내 Pressure가 높으면 간질로 물이 빠져나간다
+Osmotic pressure: 낮은 쪽→높은 쪽으로
+: Vessel 내 알부민이 많으면 혈관 내로 물이 들어온다.
+Membrane characteristics(permeability) 21Pま
+: 혈관 벽 손상 시 물이 왔다 갔다 한다
+86. Serum osmolality 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+해설 : plasma Na 농도가 Plasma osmolality를 결정한다.
+답 : ①
+89. 다음 중 세포의 용적 변화에 가장 중요한 요소는?
+① Extracellular potassium의 농도
+② Intracellular potassium의 농도
+③ Extracellular sodium의 농도
+④ Intracellular sodium의 농도
+⑤ Extracellular urea의 농도
+정답: 3
+89. 세포내액의 양(ICF volume) 변화에 영향을 주는 가장 중요한 인자는? 4
+1) 세포내액의 Potassium 양
+2) 세포내액의 Potassium 농도
+3) 세포외액의 Sodium 양
+4) 세포외액의 Sodium 농도
+5) 세포외액의 Potassium 농도
+85. 다음 중 혈관 내 삼투압을 결정하는데 가장 중요한 혈관 내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+85. 다음 중 혈관내 삽투압을 결정하는데 가장 중요한 혈관내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+해설
+Serum에서도 Na이, 혈관내에서도 Na이 삼투압의 주요 결정인자이고, 혈액교질삼투압 중에서는 albumin이 삼투압의 가장 주요 결정인자입니다.
+59
+다음 체액소실을 일으키는 질환 중 동일한 양의 체액소실 시 가장 먼저 체액소실 증상이 나타나는 질환은?
+① diabetes insipidus
+② vomiting
+③ GI bleeding
+④ diarrhea
+⑤ severe sweating
+답: ③
+bleeding시 IVV 소실양을 따지는 것이 중요한데 같은 양의 체액을 소실하였다면 당연히 bleeding에서 IVV 소실이 가장 높습니다.
+다음은 16년도 해설 내용입니다.
+blood volume loss에 의한 증상은 다음과 같습니다.
+<5% : 증상없음 1.6% 손실인 DI(요붕증)---------④
+5-15% : 증상이 나타나기 시작 5% 손실인 diarrhea, vomiting----------②, ③
+>10-20% : hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness (저혈압, 청색증, 차가워짐, 의식소실) 20% 손실인 GI bleeding-----------①
+#22Pま 새로 추가된 내용, 슬라이드
+-임상소견이 나타나는 정도는 1. 얼마나 많이, 2. 얼마나 빠른 속도로,
+3. 어떤 volume이 떨어져 있는가, 4. kidney와 vessel 반응 여부에 따라 결정
+21Pま, 22Pま“중요합니다”
+#22Pま 새로 추가된 내용
+<어떤 volume이 떨어져 있는가,>
+1. Diabetes Insipidus (요붕증): ADH가 안나와서 소변에 Na가 없다 (물만 나옴, 가장 경함)
+치료: Dextrose (Cell 내로 물 유입)
+2. Vomiting: Na와 물이 함꼐 나옴. IVV와 ISV모두 소실.
+1000cc vomiting 해도 IVV는 250cc만 loss= 상대적으로 급하지 않다
+치료: Normal Saline (IVV, ISV 모두 보충)
+3. Bleeding: IVV만 소실. 5L Bleeding 시 IVV 5L loss= 가장 심각한 문제
+치료: Plasma (IVV 보충)
+88. 다음 체액 소실을 일으키는 질환 중 똑같은 양의 체액이 소실시 가장 먼저 체액 소실 증상이 나타나는 경우는?
+1) GI bleeding
+2) Vomiting
+3) Diabetes insipidus
+4) Diarrhea
+5) Sweating
+65
+65세 여자 환자가 급성 신부전 진단하 응급실로 내원하였다. 환자는 내원 시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+답: ②
+Effective circulating volume (ECV) 평가에 가장 sensitive한 검사는 FeNa이지만, 이뇨제를 사용한 경우에는 FeUrea를 사용합니다.
+수업 시간에 언급하시지 않으셨습니다. 최근 몇 년간 기출된 적도 없으나, 2013년에 똑같은 문제로 기출된 적이 있어 관련 기출에 해설과 함께 첨부합니다.
+<2015>
+96. 세포 외액의 Effective circulating blood volume 상태를 가장 정확히 반영하는 검사는?
+① Urine sodium 농도
+② Urine specific gravity
+③ Fractional excretion of Sodium (Urine)
+④ Urine osmolality
+⑤ Urine chloride
+해설: Evaluation of urine
+Urine examination in central to the renal evaluation of the patient
+* fractional excretion of sodium(FeNa), FeUrea
+-> effective circulating volume을 나타내는 가장 중요한 소견
+답: 3) Fractional excretion of sodium (Urine)
+<2013>
+83. 45세 남자 환자가 급성 신부전 진단 하 응급실로 내원하였다. 환자는 내원 시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+해설: 이뇨제를 먹고 Na+가 1% 이상 나오면 urea로 판단한다고 합니다. 기출 문제 중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용한다고 합니다.
+답: ②
+<2010>
+10-39) 급성 신부전으로 내원한 환자에서 신전성과 신성원인의 감별진단에 이용되는 가장 효과적인 검사는?
+① FeNa
+② Urine Na
+③ Urine BUN/Cr ratio
+④ Urine Cl
+⑤ Urine osmolality
+정답: ①
+해설: pre-renal과 renal 원인 감별진단에 이용되는 가장 효과적인 검사는 FeNa라고 합니다.
+66
+Volume expansion을 일으키는 질병 중 기전이 다른 한 가지는?
+① Nephrotic syndrome
+② Rt. heart failure
+③ Lt. heart failure
+④ Acute glomerulonephritis
+⑤ Liver cirrhosis
+답: ④
+16년도 87번과 13년도 이전에도 동일하게 출제된 적 있는 문제입니다.
+ECF volume은 Na의 양이 결정한다고 배웠죠! Volume expansion에는 크게 두 가지 기전이 있습니다. 1)신장 문제로 인해 신장에서 Na을 배설시키지 못해 그에 따라 volume expansion이 일어나는 경우
+ex)AGN, mineralocorticoid excess, SIADH
+2)capillary wall이 망가져 Na이 족족 간질액으로 빠져버려 몸에서 Na이 부족하다고 느껴 신장에서 Na을 계속해서 재흡수 하는 경우
+ex)HF, Liver cirrhosis, nephrotic syndrome
+각각 해당하는 질병뿐만 아니라 고혈압, edema 여부나 ecv 증감 등도 출제된 적 있으니 아래 개념을 통해 꼼꼼히 숙지해주세요.
+1) Primary renal sodium retention (Kidney origin)
+→신장에서 Na을 배설시키지 못해서 volume expansion 발생. IVV와 ISV가 모두 증가하고 IVV증가하니까 ECV도 증가!
+(1) primary renal disease(AGN) : 고혈압과 Edema
+(2) primary hormonal excess
+: 과도한 알도스테론에 의해 Volume↑되면서 고혈압만. Edema는 없음
+a) mineralocorticoid excess: ECF로의 Na+ 재흡수 증가에 의해 고혈압 유발
+b) SIADH: 고혈압은 흔하지 않음
+2) Secondary renal sodium retension (임상에서 흔한 질환) 고혈압 없음. Edema만.
+: m/c, Starling force의 변화(Secondary, KD이상 X)에 의해 발생 (정수압 증가 or 삼투압감소)
+(Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome)
+→Na이 족족 ISV로 빠져버리니까 IVV는 오히려 감소, ECV도 감소!
+②Edema가 생기는 두가지 큰 원인
+①
+②
+① AGN (ECF 증가): Kidney 문제
+: Acute glomerulonephritis는 primary renal sodium retension,
+즉 신장에서 Na를 잘 배설시키지 못해서 Volume expansion을 일으킴
+⇒ Na가 ISV로 들어가 IVV, ISV 모두 증가 (Capillary Wall은 정상)
+혈압↑ & Edema
+kidney에서 na+흡수 증가 & IVV증가
+② CHF(만성심부전), LC(간경화), NS(신증후군) - Volume expansion 대표 질환, 임상 m/c Pま
+: Capillary Wall의 이상으로, 염분섭취 즉시 IVV에서 ISV로 빠져 edema가 생김
+→몸에서 Na+이 부족하다 느껴 신장을 통해 Na+ 재습수, but 바로 ISV로 들어가버림
+⇒ ISV가 많이 늘어나고(edema) IVV는 오히려 줄어듦(hypovolemia) edema만
+( Edematous Disease triad : HF, Liver cirrhosis, Nephrotic syndrome )
+우리 몸은 Na+이 부족한지 알고 흡수를계속해 결국 ISV로도 Na+이 계속 이동
+edema생겼는데 혈압 높지 않은 경우? albumin같은 Protein 줘야함!
+③ 원인 : volume expansion
+1) Primary renal sodium retension (Kidney origin) (kidney만 문제!)
+(1) primary renal disease(AGN) : 고혈압과 Edema 21ま
+(2) primary hormonal excess
+: 과도한 알도스테론에 의해 Volume↑되면서 고혈압만. Edema는 없음
+a) mineralocorticoid excess: ECF로의 Na+ 재흡수 증가에 의해 고혈압 유발
+b) SIADH: 고혈압은 흔하지 않음
+2) Secondary renal sodium retension (임상에서 흔한 질환) 고혈압 없음. Edema만.
+: m/c, Starling force의 변화(Secondary, KD이상 X)에 의해 발생 (정수압 증가 or 삼투압감소)
+(Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome) pま
+22Pま
+<21 기출>
+56
+Volume expansion을 일으키는 질환 중 hypertension을 일으킬 확률이 가장 높은 질환은?
+① Rt. heart failure
+② Lt. heart failure
+③ Glomerulonephritis
+④ Nephrotic syndrome
+⑤ Liver cirrhosis
+답 : ③
+<18 기출>
+72
+ECF volume과 ECBV 두 가지 모두 증가하는 경우는?
+① sepsis
+② congestive heart failure
+③ liver cirrhosis
+④ nephrotic syndrome
+⑤ acute glomerulonephritis
+답 : ⑤
+93. ECF가 증가하면서 ECBV도 같이 증가하는 경우는?
+1) nephrotic syndrome
+2) congestion heart failure
+3) sepsis
+4) acute glomerulonephritis
+5) liver cirrhosis
+＜１6기출>
+87. 다음 질환들 중 volume expasion이 발생하는 기전이 다른 한가지 질환은?
+1) Acute glomerulonephritis
+2) Rt heart failure
+3) Lt heart failure
+4) Nephrotic syndrome
+5) Liver cirrhosis
+<13년도 이전 년도미상>
+82. 다음 질환들 중 volume expansion이 발생하는 기전이 다른 한가지 질환은?
+1) Acute glomerulonephritis
+2) Rt. heart failure
+3) Lt. heart failure
+4) Nephrotic syndrome
+5) Liver cirrhosis
+답 : ①
+69
+다음 중 SIADH 환자에게 나타나는 소견중 적절하지 않은 것은?
+① Urine osmolarity 150 mosmol/L
+② Hypovolemic state
+③ Serum uric acid 3.0 mg/dL
+④ Urine Na 60 mEq/L
+⑤ Plasma osmolarity 250 mosmol/L
+답: ②
+SIADH 진단기준 관련 문제입니다.
+②Hypovolemic state가 아닌 euvolemia를 보입니다.
+SIADH의 임상특징
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity (U. osm. > 100mosm)
+4. High urine Na 농도 (U. Na > 40mEq/L)
+5. euvolemic hypoosmolality 유발 가능한 다른 원인 없을 것
+6. hypouricemia (<4mg/dl)
+SIADH 진단기준은 거의 매년 나오는 왕마이니 잘 외워주셔야 합니다.
+SIADH의 진단 기준 17王pま, 19pま, 王ま, 19ま
+1. decreased plasma osmolality(<275 mosm)
+2. Urine osm > 100mosm20pま22Pま
+3. Urine Na > 40 mEq/L20pま22Pま
+4. Euvolemia
+5. Euvolemic hypoosmolarity 유발 가능한 질환들 없어야 함 감별 중요!!
+(hypothyroidism, hypocortisolism)22Pま
+2가지 질환에서의 lab finding이 SIADH와 비슷하기 때문에 thyroid function test,
+adrenal function test를 같이 해서 R/O해야 함.
+6. other finding : hypouricemia(<4mg/dl)
+<20기출>
+25
+다음 중 SIADH 환자에서 나타날 수 있는 소견 중 적합하지 않은 사항은?
+① Urine Na excretion : 10 mEq/L
+② Euvolemia state
+③ Serum Uric acid : 3.0 mg/dL
+④ Urine osmolality : 165 mosmol
+⑤ Plasma osmolality : 240 mosmol
+답 : ①
+<19기출>
+25
+다음 중 SIADH의 특징적인 임상검사 소견 중 틀린 것은?
+① Serum Na 125mEq/L
+② Urine Na 5mEq/L
+③ Serum Cr 1.2mg/dL
+④ Serum uric acid 4mg/dL
+⑤ Serum osmolality 250mOsmol/L
+답 : ②
+<16기출>
+47. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+⓵ Euvolemia by physical examination
+⓶ urine osmolarity : 150mOsm/L
+⓷ uric acid : 3mg/dl
+⓸ urine Na+ : 5mEq/L
+⓹ plasma osmorality : 250 mOsm/L
+정답 : ⓸
+<15기출>
+91. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+1) Urine osmorality : 200 mOsm/L
+2) Urine Na : 10mEq/L
+3) Euvolemia by physical examination
+4) Normal thyroid function test
+5) Plasma osmorality : 260mOsm/L
+답: ②
+73
+만성 Hyponatremia의 치료시 발생할 수 있는 합병증인 ODS(CPM)의 예방을 위해 가장 관심 가져야 하는 것은?
+① 사용하는 NaCl의 총량
+② Serum Na의 농도를 상승시키는 속도
+③ 이뇨제의 적절한 사용
+④ 사용하는 NaCl의 수액 혼합 비율
+⑤ 치료 전 MRI 평가
+답: ②
+ODS는 chronic hyponatremia 환자를 너무 빨리 교정했을 때 일어나는 합병증입니다. 따라서 이 합병증을 예방하기 위해서는 Na 농도를 상승시키는 속도를 조절하는 것이 가장 중요합니다.
+7. Treatment 17pま20pま 절대 빨리 교정하면 안된다!!
+➀ Acute인지 Chronic인지 잘 감별하고(어려우니까 그냥 chronic으로 생각하는 게 좋다), 소금을 넣어준다.
+➁ 22Pま24시간 내에 8-10mM 이상 교정하지 말고, 48시간 내에 18mM 이상 교정하면 안된다. -> 빨리 올리면 ODS(osmotic demyelination syndrome)가 합병증으로 발생해 사망할 수 있다. 그러므로 천천히 교정한다.18pま,19pま
+chronic 환자의 혈액 농도를 너무 빨리 교정할 경우 Brain shrinkage가 온다. 19pま
+➂ follow up을 자주한다.
+ODS 20ま 22Pま
+-너무 빨리 교정했을 때 발생
+(24시간 내에 8-10 이상, 48시간 내에 18이상 교정 시)
+-갑작스럽게 brain shrinkage
+->pons 손상 발생, brain demyelination 발생
+-alcoholism, malnutrition시
+잘 발생
+3가지 위험요소
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간내에 S. Na 8-10 mEq/L 이상 빠르게 교정할때
+▷ ODS의 특징
+- 임상증상: Too r
+apid hyponatremia 교정시, 2-6일 뒤 발생
+Para-quadraparesis, Dysphagia, Dysarthria, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!(poor prognosis, 예방이 중요)
+- MRI T2 Image에서 화살표 부위의 Pontine이 하얗게 나올 경우 Osmotic demyelination syndrome 의심!
+92. Hyponatremia 교정시 Osmotic demyelination syndrome 발생 예방을 위해 가장 주의해야 할 사항은?
+1) Total sodium amount
+2) Correction Rate of plasma Na concentration
+3) Low blood pressure
+4) Respiratory failure
+5) Acute kidney injury
+▣ Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+답: ②
+Serum Na – Plasma osmol – Urine osmol – ECFV 순서입니다.
+22검) 기존 해설의 답은 1번입니다. 그런데 위의 환자에서 serum osmolality가 300으로, hypertonic 한 상황이기 때문에 hyperglycemia가 의심되는 상황입니다. 따라서 serum glucose를 측정하는 것이 더 옳다고 생각합니다. 다만 수업 때 hyperlipidemia와 hyperlipidemia에 대한 강조가 전혀 없었고, 이전 기출문제들에서도 ‘Serum Na – Plasma osmol – Urine osmol – ECFV’ 순서에 관한 문제들이 출제되었기 때문에 1 or 2로 남겨두겠습니다. 참고해서 공부해 주세요.
+p.9
+*아래표가 중요!!! 19王pま20pま21pま
+17기출,17pま,18pま, 19pま
+위의 도표를 간단히 정리한 슬라이드!!
+Hyponatremia Dx.
+알고리즘
+(아래 측정 순서 암기)
+Step1) S. Na 측정
+Step2) P. osm. 측정
+Step3) U. osm. 측정
+Step4) extracellular fluid volume level 측정
+S.Na 감소되어있으면
+P.osm 측정해야한다!
+lipid, ptn.
+DM
++renal failure
+hypothyroidism, hypoadrenocorticoidism
+측정 순서 (S. Na 측정 -> P. osm. 측정 -> U. osm. 측정 -> ECFV 측정) 19ま, 20ま
+#20년도 객21번
+자주 나오는 단골문제입니다.
+Plasma osmolality-Urine osmolality-ECFV평가-Urine Na
+S. Na가 과정의 가장 처음에 오고 U. Na가 가장 마지막에 옵니다.
+26
+Serum Na 120mEq/L인 환자가 내원 시 전해질 이상의 원인을 알기 위한 감별진단 시 시행하는 검사의 순서가 옳은 것은?
+① Urine Na - Plasma osmolality – ECFV 평가 - Urine osmolality
+② ECFV 평가 – Urine osmolality – plasma osmolality – Urine Na
+③ Urine osmolality - ECFV 평가 – plasma osmolality – Urine Na
+④ ECFV 평가 – Urine osmolality – Urine Na - plasma osmolality
+⑤ plasma osmolality – Urine osmolality - ECFV 평가 – Urine Na
+답 : ⑤
+Plasma osmolality-Urine osmolality-ECFV평가-Urine Na
+S. Na가 과정의 가장 처음에 오고 U. Na가 가장 마지막에 옵니다.
+91. Serum Na 120mEq/L인 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+1) Serum Anion gap-plasma osmolality-ECF volume
+2) Plasma osmolality-urine osmolality-ECF volume
+3) Urine osmolality-ECF volume-Plasma osmolality
+4) Serum osmolal gap-urine osmolality-ECF volume
+5) TTKG-ECF volume-urine osmolality
+해설
+[Hyponatremia 진단 순서]
+S. Na -> P. osmolality -> U. osmolality -> ECFV
+5번[10]
+의식장애를 호소한 환자에서 Serum Na농도가 120mEq/L, Serum osmolality 240mosmol/L 시 감별진단을 위해 다음 단계로 검사해야할 사항은?
+① U. osmolality ② U. K lever ③ U. Cl level ④ State of ECFV ⑤ U. Na level
+답 : ①
+[Hyponatremia 진단 순서]
+S. Na -> S. osmolality -> U. osmolality -> ECFV
+6번[08]
+환자에서 Serum Na 농도가 120mEq/ L시 다음 단계로 검사해야 할 내용은?
+① U. osmolality ② U. K lever ③ P. osmolality ④ State of ECFV ⑤ U. Na level
+답 : ③
+54
+다음 중 세포 내 삼투압을 결정하는 데 가장 중요한 혈관 내 인자는?
+① Sodium
+② Potassium
+③ Albumin
+④ Glucose
+⑤ Phosphate
+답 : ①
+ECF의 sodium 농도에 따라 osmotic forces에 의해 ISS와 ICF사이로 물이 이동하고 이에 따라 cell volume이 변하게 됩니다. 따라서 물의 이동에 따라 세포 내 삼투압도 달라질 것이므로 이를 결정하는 것은 sodium이라고 할 수 있습니다.
+(2) Water movement between ICF and ECF compartment Pま
+ISS와 ICF사이 : osmotic forces (물만 왔다갔다) Pま
+- 일반적으로 Cell mebrane을 사이에 두고 농도가 낮은 쪽에서 높은 쪽으로 이동 하는 힘
+보통 ICF와 ECF 모두 280mosmole을 유지하고 있는데 osmotic pressure의 변화가 생기면
+물이 이동함.
+- Na+, K+가 세포 안팎으로 농도가 같아서 osmotic force를 대등하게 유지
+질환 있어도 ICF K+농도 변화 거의 없는 반면 ECF Na+농도 변화는 있음
+ECF의 Na+농도에 따라 결국 Cell volume이 변한다!
+55
+다음 체액 소실을 일으키는 질환 중 손실량이 가장 적은 것은?
+① GI bleeding
+② Vomiting
+③ Diarrhea
+④ Diabetes insipidus
+⑤ Severe sweating
+답 : ④
+16년과 20년에 비슷한 문제가 출제된 적 있습니다. 다만 올해는 교수님께서 해당 부분을 강의하시면서 이 문제의 답이 될 만한 근거를 수업하지 않으신 것 같습니다. 이 부분은 16년 기출 해설을 참고해 주세요.
+blood volume loss에 의한 증상은 다음과 같습니다.
+<5% : 증상없음 1.6% 손실인 DI(요붕증)---------④
+5-15% : 증상이 나타나기 시작 5% 손실인 diarrhea, vomiting----------②, ③
+>10-20% : hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness (저혈압, 청색증, 차가워짐, 의식소실) 20% 손실인 GI bleeding-----------①
+② 원인 : volume depletion
+▶ 신장 문제에 의함인지 / 신장 문제가 아닌지 소변을 통해 구분
+(Kidney밖으로 어떤 물질이 빠지면 Kidney가 그 물질을 재흡수 하고 Kidney로 빠지면 소변으로 나오기 때문)
+Renal cause이며 absolute에 해당 - diuretics
+Extrarenal cause이며 absolute에 해당(kiney가 원인 아님) - bleeding, vomiting, diarrhea pま
+(Extrarenal cause는 그 원인으로 인해 urine의 변화가 있기 때문에 주의해야 함
+:bleeding시 소변의 양 감소, vomiting으로 인한 hypokalemia시 소변에 K+이 줄어듬)
+Extrarenal cause이며 relative에 해당 sepsis (밖으로 나가지는 않지만 IVV -> Interstitial space)
+Renal cause이며 relative에 해당 Nephrotic syndrome (밖에서 온 Na -> IVV -> Interstitial space), Kidney가 원인
+③ 임상소견 : Volume depletion
+▶ 동맥에서 Volume이 부족하다고 느껴, renal과 hemodynamic한 반응이 일어난다.
+(Kidney / Heart / Vessel에서 반응하는 게 임상소견)
+- nonspecific : 피곤, 약해짐, 갈증, postural dizziness
+- more severe state : oliguria(소변양감소), cyanosis(청색증), 복부/가슴 통증, 심한 경우 의식 소실
+1. Dextrose : 1000cc 주면 2/3은 ICF로 1/3은 ECF로 가는데 그중 IVV로는 1/12(1/3 x 1/4) 전달
+즉, 1000cc x 1/12라서 100cc도 안됨
+2. Saline : 1000cc 주면 ICF로는 하나도 못가고 IVV로 1/4이 전달
+즉, 1000cc x 1/4 = 250cc가 전달
+3. plasma expanders : IVV에 직접 1000cc 전달 가능
+bleeding시 가장 좋은 치료, 하지만 plasma나 blood는 고가라서 처음 치료엔 Normal Saline씀
+DI(Diabetes insipidus)에는 dextrose주고 vomiting엔 saline써라!
+▶ Blood volume loss에 의한 증상
+- IVV loss < 5% → 증상 없음
+> 5-15% → 증상이 나타나기 시작
+> 10-20%(심할 때) : severe degree hypovolemia
+→ hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness
+(저혈압, 청색증, 차가워짐, 의식소실)
+56
+Volume expansion을 일으키는 질환 중 hypertension을 일으킬 확률이 가장 높은 질환은?
+① Rt. heart failure
+② Lt. heart failure
+③ Glomerulonephritis
+④ Nephrotic syndrome
+⑤ Liver cirrhosis
+답 : ③
+Volume expansion이 되는 원인 중 Heart failure, nephrotic syndrome, liver cirrhosis는 ISV가 많이 늘어나고 IVV는 오히려 줄어들어 edema만 생기고, Acute glomerulonephritis는 IVV가 늘어나고, ISV도 늘어나기 때문에 혈압과 Edema가 동시에 나타납니다. 따라서 혈압을 일으킬 수 있는 확률이 높은 것은 ③ glomerulonephritis입니다.
+②Edema가 생기는 두가지 큰 원인
+①
+②
+① AGN (ECF 증가): Kidney 문제
+: Acute glomerulonephritis는 primary renal sodium retension,
+즉 신장에서 Na를 잘 배설시키지 못해서 Volume expansion을 일으킴
+⇒ Na가 ISV로 들어가 IVV가 많이 늘어나고 ISV도 늘어남 혈압↑ & Edema
+kidney에서 na+흡수 증가 & IVV증가
+② CHF(만성심부전), LC(간경화), NS(신증후군) - Volume expansion 대표 질환 Pま
+: 어떤 이유로 인해 IVV의 fluid가 ISV로 빠져 hypovolemia 초래
+→몸에서 Na+이 부족하다 느껴 신장을 통해 Na+를 더 흡수시키나 바로 ISV로 들어가버림
+⇒ ISV가 많이 늘어나고(edema) IVV는 오히려 줄어듦(hypovolemia) edema만
+( Edematous Disease triad : HF, Liver cirrhosis, Nephrotic syndrome )
+우리 몸은 Na+이 부족한지 알고 흡수를계속해 결국 ISV로도 Na+이 계속 이동
+edema생겼는데 혈압 높지 않은 경우? albumin같은 Protein 줘야함!
+[20 기출]
+19
+심한 구토로 내원한 환자에서 Volume depletion이 발생 시 체액 보충을 위한 가장 효과적인 수액 제제는?
+① 10% D/W
+② 5% D/W
+③ 0.9% NaCl solution
+④ 3% NaCl solution
+⑤ Plasma solution
+답 : ③
+매년 기출되는 대왕대왕대왕대왕마입니다.
+Volume depletion의 1st choice는 0.9% NaCl solution = Normal saline입니다!
+(1) Volume depletion pま
+: 다양한 disbalance중 가장 중요하고 가장 먼저 치료해주어야 할 불균형이다. pま
+- hypovolemia : ECF volume(특히 IVV, intravascular volume 감소를 의미)감소
+- Na양 감소에 의해 생긴다.
+- hypoperfusion, shock 유발
+⑥ 치료 : volume depletion – Volume 올려주기!
+치료목표- circulating blood volume을 높여 tissue perfusion을 유지한다. Pま
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 가장 중요한 것은 Na를 보충시키는 것이며 보통 first choice는 N/S (noraml saline) 大王ま이다. 19ま
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용시, ICF와 ECF 모두로 분배되고, 특히 ICF로 많이 분배된다.
+(5% D/W는 순수한 물을 주는 것과 같다.)
+- N/S (normal saline) 사용시, ECF volume을 증가시킨다.
+- 5% D/W (solute free solution) -> effective in DI, Sweating
+㉡ Colloid containing solution (IVS에 protein 주는 것)
+- albumin과 plasma solution
+: IVS를 확장시킨다.
+but, 비싸고 nephrotoxic 위험으로 잘 사용하지 X
+위 증상들 중 volume depletion을 가장 먼저 교정해야한다고 판단하였습니다.
+따라서 ④ 0/9% normal saline을 답으로 골랐습니다.
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+20
+체액 소실을 일으키는 다음 질환 중 똑같은 양의 체액이 소실 시 가장 먼저 증상이 나타나는 경우는?
+① Diarrhea
+② Vomiting
+③ Diabetes Insipidus
+④ Gastric ulcer bleeding
+⑤ Severe sweating
+답 : ④
+16년에 동일한 문제가 출제된 적 있습니다.
+다만 올해는 교수님께서 해당 부분을 강의하시면서 이 문제의 답이 될 만한 근거를 수업하지 않으신 것 같습니다. 16년 88번 문제 해설을 참고하시는 편이 좋겠습니다.
+blood volume loss에 의한 증상은 다음과 같습니다.
+<5% : 증상없음 1.6% 손실인 DI(요붕증)---------③
+5-15% : 증상이 나타나기 시작 5% 손실인 diarreha, vomiting----------①, ②
+>10-20% : hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness (저혈압, 청색증, 차가워짐, 의식소실) 20% 손실인 GI bleeding-----------④
+② 원인 : volume depletion
+▶ 신장 문제에 의함인지 / 신장 문제가 아닌지 : 소변을 통해 구분
+(Kidney밖으로 어떤 물질이 빠지면 Kidney가 그 물질을 재흡수 하고 Kidney로 빠지면 소변으로 나오기 때문)
+Renal cause이며 absolute에 해당 - diuretics
+Extrarenal cause이며 absolute에 해당 - bleeding, vomiting, diarrhea pま
+Extrarenal cause이며 relative에 해당 sepsis (밖으로 나가지는 않지만 IVV -> Interstitial space)
+Renal cause이며 relative에 해당 Nephrotic syndrome (밖에서 온 Na -> IVV -> Interstitial space), Kidney가 원인
+③ 임상소견 : Volume depletion
+▶ 동맥에서 Volume이 부족하다고 느껴, renal과 hemodynamic한 반응이 일어난다.
+(Kidney / Heart / Vessel에서 반응하는 게 임상소견)
+- nonspecific : 피곤, 약해짐, 갈증
+- more severe state : oliguria(소변양감소), cyanosis(청색증), 복부/가슴 통증, 심한 경우 의식 소실
+▶ Blood volume loss에 의한 증상
+- IVV loss < 5% → 증상 없음
+> 5-15% → 증상이 나타나기 시작
+> 10-20%(심할 때) : severe degree hypovolemia
+→ hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness
+(저혈압, 청색증, 차가워짐, 의식소실)
+88. 다음 체액 소실을 일으키는 질환 중 똑같은 양의 체액이 소실시 가장 먼저 체액 소실 증상이 나타나는 경우는?
+1) GI bleeding
+2) Vomiting
+3) Diabetes insipidus
+4) Diarrhea
+5) Sweating
+해설
+▶동맥에서 volume이 부족하다고 느껴, renal과 hemodynamic한 반응이 일어난다.
+- nonspecific : 피곤, 약해짐, 갈증
+- more severe state : oliguria(소변양감소), cyanosis(청색증), 복부/가슴 통증,
+▶blood volume loss에 의한 증상
+- IVV loss<5% -> 증상없음
+5-15% -> 증상이 나타나기 시작
+>10-20% -> hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness (저혈압, 청색증, 차가워짐, 의식소실)
+a) 1L의 water가 체내 유입될 경우 균질하게 분포할 것이므로 본디 ECF와 ICF에서 분포하던 대로 IVV에는 1/12이 들어가게 된다. 고로 1L의 water 손실이 있을 경우 IVV는 80cc가 감소할 것이고 이는 본디 5L가 들어있는 IVV를 기준으로 하면 약 1.6%의 손실이 있게 됩니다.
+→DI(요붕증)에 의한 소실 양상입니다.
+b) 1L의 N/S가 체내 유입될 경우 Osmolality가 동일한 N/S는 모두 ECF로 유입되게 될 것이고, 1L 중 1/4이 IVV로 들어가게 될 것입니다. 그런고로 1L의 ECF의 손실이 있는 경우와 동일하므로 1L 중 1/4인 IVV는 250cc, 즉 250cc의 손실이 있게 되고 이는 5L의 IVV기준 5% 손실과 동일.
+→주로 diarrhea, vomiting에 의한 체액 소실 양상.
+c) 1L의 blood가 체내 유입될 경우 blood는 모두 IVV로 들어갈 것이므로 1L의 손실은 곧 5L 기준 20%의 손실입니다. → GI bleeding이 있을 경우의 양상
+이상이 뒤에 나올 IV Fluid Therapy의 핵심이며,
+Vomiting, Diarrhea시 5% D/W를 쓰지 않고 N/S를 사용하는 이유입니다.
+21
+Serum Na 110 mEq/L 로 내원한 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+① Plasma osmolality – Urine osmolality – ECF volume
+② Serum osmolal gap – Plasma osmolality – ECF volume
+③ Urine chloride – ECF volume – Plasma osmolality
+④ Serum osmolal gap – Urine osmolality – ECF volume
+⑤ TTKG – ECF volume – Urine osmolality
+답 : ①
+자주 나오는 단골문제입니다.
+Plasma osmolality-Urine osmolality-ECFV평가-Urine Na
+S. Na가 과정의 가장 처음에 오고 U. Na가 가장 마지막에 옵니다.
+17pま,18王pま<올해(20년도)는 없는 슬라이드이지만 피마 표시 때문에 남겨놓았습니다.>
+암기!!!
+=> 파란 점선박스 두 개는 Urine osmolarity 통해 감별
+암기!!!18pま
+가짜->치료 안해도됨
+DM->DM부터 치료해야함
+GI tr.통한배출(vomiting시
+=> 환자의 plasma sodium 감소 -> serum osmolarity 측정 -> Volume -> Urine osmolarity 측정
+=> sodium이 떨어져 있더라도 osmolarity 정상, 증가, 감소인 경우 감별해야 함
+=> 신장이 정상이라면(ex. psychogenic polydipsia), 우리 몸의 osmolarity가 떨어져 있을 때 배출되는 소변의 osmolarity는 떨어진다.(우리 몸에 희석되어 있는 물을 배출 시켜 정상으로 회복시킴) 그림을 보시면 U. osmolarity<100임을 알 수 있다.
+*아래표가 중요!!! 19王pま20pま
+17기출,17pま,18pま, 19pま
+위의 도표를 간단히 정리한 슬라이드!!
+Hyponatremia Dx.
+알고리즘
+(아래 측정 순서 암기)
+Step1) S. Na 측정
+Step2) P. osm. 측정
+Step3) U. osm. 측정
+Step4) extracellular fluid volume level 측정
+S.Na 감소되어있으면
+P.osm 측정해야한다!
+lipid, ptn.
+DM
++renal failure
+hypothyroidism, hypoadrenocorticoidism
+교수님께서 순서에 큰 의의를 두시지 않으셔서 위 아래 도표에서 설명하실 때 순서가 조금 다르지만 기출을 보면 아래 순서로 되어 있으니 아래걸로 암기하시길 추천 드립니다.
+(S. Na 측정 -> P. osm. 측정 -> U. osm. 측정 -> ECFV 측정)
+┗ 올해 수업에서 P. om -> ECFV -> U.osm 순서로 설명하셨습니다.
+But, 19ま확인결과 P.om - U. osm - ECFV 평가 - U. Na 순서가 정답으로 나왔습니다.
+91. Serum Na 120mEq/L인 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+1) Serum Anion gap-plasma osmolality-ECF volume
+2) Plasma osmolality-urine osmolality-ECF volume
+3) Urine osmolality-ECF volume-Plasma osmolality
+4) Serum osmolal gap-urine osmolality-ECF volume
+5) TTKG-ECF volume-urine osmolality
+해설
+[Hyponatremia 진단 순서]
+S. Na -> P. osmolality -> U. osmolality -> ECFV
+5번[10]
+의식장애를 호소한 환자에서 Serum Na농도가 120mEq/L, Serum osmolality 240mosmol/L 시 감별진단을 위해 다음 단계로 검사해야할 사항은?
+① U. osmolality ② U. K lever ③ U. Cl level ④ State of ECFV ⑤ U. Na level
+답 : ①
+[Hyponatremia 진단 순서]
+S. Na -> S. osmolality -> U. osmolality -> ECFV
+6번[08]
+환자에서 Serum Na 농도가 120mEq/ L시 다음 단계로 검사해야 할 내용은?
+① U. osmolality ② U. K lever ③ P. osmolality ④ State of ECFV ⑤ U. Na level
+답 : ③
+22
+Chronic hyponatremia의 치료 시 발생할 수 있는 합병증인 ODS(CPM)의 예방을 위해 가장 중요한 사항은?
+① 사용하는 NaCl의 총량
+② 치료 전 glucose 농도평가
+③ 이뇨제의 적잘한 사용
+④ 사용하는 NaCl의 수액 혼합 비율
+⑤ Serum Na의 농도를 상승시키는 속도
+답 : ⑤
+기출문제에서도 몇차례 출제되었고 20Pま였습니다.
+ODS는 chronic hyponatremia환자를 너무 빨리 교정했을 때 일어나는 합병증입니다. 따라서 이 합병증을 예방하기 위해서는 Na 농도를 상승시키는 속도를 조절하는 것이 가장 중요합니다.
+- pathogenesis
+① hyponatremia 발생 시 brain에 물이 많이 들어와 붓게 됨.
+② brain edema를 없애기 위해 brain cell에서 Na,Cl을 빼내어 edema 줄어들도록 adaptation
+③ 이때 갑자기 Na를 너무 많이 주면 brain shrinkage 발생.
+▷ 2일간 adaptation이 이루어지며 48시간 내에는 adaptation 안 일어난 상태라 3% saline 처치해도 되는데 48시간 이후에 brain이 살기 위해 준비하고 있는데 거기에 3% saline 주면 brain shrinkage 발생. 사망
+ODS 20Pま
+-너무 빨리 교정했을 때 발생 (24시간 내에 8-10 이상, 48시간 내에 18이상 교정 시)
+-pons 손상 발생
+-alcoholism, malnutrition시
+잘 발생
+3가지 위험요소 (간단히 언급)
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간내에 S. Na 8-10 mEq/L 이상 빠르게 교정할때
+▷ ODS의 특징
+- 임상증상: Too rapid hyponatremia 교정시, 2-6일 뒤 발생
+Para-quadraparesis, Dysphagia, Dysarthria, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!
+#18년도 객74번
+92. Hyponatremia 교정시 Osmotic demyelination syndrome 발생 예방을 위해 가장 주의해야 할 사항은?
+1) Total sodium amount
+2) Correction Rate of plasma Na concentration
+3) Low blood pressure
+4) Respiratory failure
+5) Acute kidney injury
+▣ Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+답: ②
+25
+다음 중 SIADH 환자에서 나타날 수 있는 소견 중 적합하지 않은 사항은?
+① Urine Na excretion : 10 mEq/L
+② Euvolemia state
+③ Serum Uric acid : 3.0 mg/dL
+④ Urine osmolality : 165 mosmol
+⑤ Plasma osmolality : 240 mosmol
+답 : ①
+자주 나오는 단골문제입니다.
+SIADH의 임상특징 (거의 매해 나오니 반드시 기억!!)
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity (U. osm. > 100mosm)
+4. High urine Na 농도 (U. Na > 40mEq/L)
+5. euvolemic hypoosmolality 유발 가능한 다른 원인 없을 것
+6. hypouricemia (<4mg/dl)
+8. SIADH(Synrome of inappropriate ADH, SIAD)王ま, 17王pま
+- Euvolemic hyponatremia를 유발하는 가장 흔한 원인!
+(1) Definition : 체내 상태에 관계없이 무분별하게 ADH가 분비되는 질환
+(2) Pathophysiology
+(3) 4 characteristics of SIADH
+1)Hyptotonic hyponatremia
+2)Euvolemia
+3)High urine sodium concentration
+4)High urine osmolality
+(4) ETIOLOGY 17王pま, 19pま
+1. Malignant neoplasia
+- SCLC(Small Cell Lung Cancer, 75% in SIAD of cancer) : ADH 계속 분비
+=> CNS, Lung 문제, 정신과약 복용시 ADH 증가
+-> 가장 Typical 하다!
+- lymphoma,leukemia
+2.CNS disorder
+- tumor, infection, trauma, porphyria
+3.Drug
+- SSRI
+(시험 문제에서는 chest X-ray를 주거나 과거력으로 lung cancer를 준다)
+ex) Na 농도 120, chest X-ray tumor있음. 진단은? SCLC!
+4. Pulmonary disease
+- tuberculosis, pneumonia, lung abscess
+- ventilatior with positive pressure
+5. Others (idiopathic)
+(5) Diagnosis
+SIADH의 진단 기준 17王pま, 19pま, 王ま, 19ま
+1. decreased plasma osmolality(<275 mosm)
+2. Urine osm > 100mosm20pま
+3. Urine Na > 40 mEq/L20pま
+4. Euvolemia
+5. Euvolemic hypoosmolarity 유발 가능한 질환들 없어야 함
+(hypothyroidism, hypocortisolism)
+6. other finding : hypouricemia(<4mg/dl)
+(6) Treatment
+- Three treatment : 증상없을 때 3가지 치료한다.
+1. tx of underlying disease
+2. initial therapy to raise S. Na
+3. prolonged therapy
+- Water restriction : 증상 있을 때.
+- V2 receptor antagonist : IV conivaptan, oral talvaptan(~vaptan)
+- SIADH는 Chronic Hyponatremia이므로 역시 빨리 교정하면 X (16년 학습부내용)
+역대 기출과 비교해보았을 때, 이 문제에서 urine osmolality 수치가 빠져있는 것 같습니다. (아마 복원 과정에서..?)
+일단 S.Na가 135보다 작고, serum osmolality도 280보다 작으므로 ‘hypotonic hyponatremia’
+부종이 있으므로 increased ECFV 즉, CHF, LC, NS 의심!
+<17 기출>
+Q) Hyponatremia 로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장 적절한 경우는?
+혈압 125/85 , 부종 (-) , s.Na 120mEq/L , s.osmolality 245 mosm , urine osmolality 350 mosm
+urine Na 60mEq/L
+① severe hypothyroidism
+② congestive heart failure
+③ nephrotic syndrome
+④ psychogenic polydipsia
+⑤ hyperlipidemia
+A) 1
+해설)
+1st. S.Na 120mEq/L -> P.om 245 mosm 이므로 ‘hypotonic hyponatremia‘
+이 과정에서 ⑤ hyperlipidemia 제외 가능 (P.om이 280-295 일 때를 만족해야하므로)
+2nd. U.osm 350 osm이므로 impaired diluting ability에 이상이 생겼음을 알 수 있음
+이 과정에서 ④ psychogenic polydipsia 제외 가능 (P.om이 100이하를 만족해야하므로)
+3rd. ECFV을 보면 이 환자는 부종 (-) 이므로
+이 과정에서 ② congestive heart failure 과 ③ nephrotic syndrome 제외 가능 (얘넨 ECF volume↑)
+따라서, rule out 방법을 통해 ① severe hypothyroidism 이 정답!
+<2016>
+47. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+⓵ Euvolemia by physical examination
+⓶ urine osmolarity : 150mOsm/L
+⓷ uric acid : 3mg/dl
+⓸ urine Na+ : 5mEq/L
+⓹ plasma osmorality : 250 mOsm/L
+정답 : ⓸
+해설
+16王Pま, 王ま SIADH의 임상특징 (거의 매해 나오니 반드시 기억!!)
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity (U. osm. > 100mosm)
+4. High urine Na 농도 (U. Na > 40mEq/L)
+5. euvolemic hypoosmolality 유발 가능한 다른 원인 없을 것
+6. hypouricemia (<4mg/dl)
+⓸ urine Na+ 5mEq/L (U. Na > 40mEq/L 기준에 미치지 않으므로 SIADH가 아닙니다)
+⓵,⓶번 보기는 정상 복원 되지 않아 작년 기출에서 임의로 추가했습니다.
+<2015>
+91. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+1) Urine osmorality : 200 mOsm/L
+2) Urine Na : 10mEq/L
+3) Euvolemia by physical examination
+4) Normal thyroid function test
+5) Plasma osmorality : 260mOsm/L
+답: ②
+1. Hypotonic hyponatremia (Plasma osmolality <275)
+2. Euvolemia
+3. High urine osmolality ( > 100osm)
+4. High urine Na 농도 (U.Na >40mEq/L)
+▣ SIDAH의 4가지 임상특징 (반드시 기억!)
+② Urine Na : 10mEq/L 의 나트륨 농도는
+(U.Na >40mEq/L) 라는 기준에 미치지 못함을
+알 수 있습니다.
+29
+다음 중 세포의 용적 변화에 가장 중요한 역할을 하는 인자는?
+① Intracellular Sodium 농도
+② Extracellular Sodium 농도
+③ Intracellular Potassium 농도
+④ Extracellular Potassium 농도
+⑤ Extracellular Urea 농도
+답 : ②
+17년도 기출과 동일합니다.
+매우 기본적인 내용이며 매년 똑같이 출제되는 것은 아니지만 비슷한 문제들이 출제됩니다.
+세포의 용적 변화에 가장 중요한 역할을 하는 인자는 extracellular sodium 농도입니다.
+(3) Major type of imbalance (기본적인 건 다 했고 이제 4가지 각론입니다)
+-Fluid(volume) imbalance: Na+ content change (혈압 관련) <Na 양은 ECF volume결정> Pま
+-Electrolyte imbalance: K+ concentration change (전기학적 이상 일으킴 ex) 심장 arrythmia)
+-Osmolality imbalance: Na+ concentration change (brain에 영향)
+-Acid base imbalance: H+ concentration change (머리 끝에서 발 끝까지 모든 기능 영향)
+*If multiple disorder were existed,
+The most important disorder is voulme disorder especially volume depletion
+Q:환자가 4가지 다 이상이 왔을 때 가장 먼저 해결 해줘야할 것은?
+A: volume depletion (Na+ content)
+① Fluid(volume) imbalance
+Na+content의 변화로 인한 ECF volume change를 의미 (ICF는 변화없음)
+세포는 변화가 없고 전체적인 fluid가
+① Diarrhea, Vomiting, Hemorrhage에 의해 ECF loss가 일어나면 volume depletion
+(hypotension, decreased tissue perfusion, shock)
+② CHF, LC, NS에 의해 ECF gain이 일어나면 Volume expansion (edema, hypertension)
+Plasma osmolality에 관여하는 인자는 Na, BUN, Glucose 등이 있으나 BUN (urea)는 막을 자연스럽게 투과하여
+ineffective osmole로 작용하고 Na, Glucose만이 transporter 등으로 이동하여 effective osmole로 작용합니다.
+<2015>
+19. 다음 이뇨제 중 뇌손상과 대뇌부종을 가지고 있는 실신 환자에의 급성 치료에 가장 유용한 것은?
+1) Acetazolamide
+2) Amiloride
+3) Ethancrynic acid
+4) Furosemide
+5) Mannitol
+<2013>
+83. 45세 남자 환자가 급성 신부전 진단하 응급실로 내원하였다. 환자는 내원시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+해설 : 이뇨제를 먹고 Na+가 1%이상 나오면 urea로 판단한다고 합니다.
+기출 문제중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용한다고 합니다.
+답 : ②
+86. Serum osmolality 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+해설 : plasma Na 농도가 Plasma osmolality를 결정한다.
+답 : ①
+89. 다음 중 세포의 용적 변화에 가장 중요한 요소는?
+① Extracellular potassium의 농도
+② Intracellular potassium의 농도
+③ Extracellular sodium의 농도
+④ Intracellular sodium의 농도
+⑤ Extracellular urea의 농도
+정답: 3
+** Na이 미치는 영향
+Na의 양은 ECF의 volume을, Na의 농도는 ICF의 volume을 조절한다. 세포 용적의 변화는 intercellular fluid(ICF)와 관련있으며 ICF의 volume 조절은 ECF의 Na+ concentration에 의해서 조절됩니다
+89. 세포내액의 양(ICF volume) 변화에 영향을 주는 가장 중요한 인자는?
+1) 세포내액의 Potassium 양
+2) 세포내액의 Potassium 농도
+3) 세포외액의 Sodium 양
+4) 세포외액의 Sodium 농도
+5) 세포외액의 Potassium 농도
+★ ICF의 부피변화는 Na+의 농도, ECF는 Na+의 양!
+내액-농도/ 외액-양 ㄴㄴ/ㅇㅇ 같은 자음인 걸 기억해두시면 헷갈리지 않을 것 같아요.^^;
+Serum : Na
+혈관내 : Na
+혈액교질삼투압 : albumin이 삼투압의 주요 결정인자입니다.
+[19 기출]
+23
+체액의 변화시 이를 교정하기 위한 신체의 반응을 일으키는데 관여하는 가장 중요한 체액 변화는?
+① Intracellular volume
+② Interstitial volume
+③ Effective circulating volume
+④ Intravascular volume
+⑤ Extracellular volume
+ECV는 IVV 중에서도 vein(85%)을 제외한 artery(15%)에 해당하는 volume으로, 혈압 감지하는 Carotid sinus, Aortic arch, Juxtaglomerular apparatus 모두 동맥에 존재하기 때문에 Intravascular volume보다 ECV가 정답입니다.
+(2) Mechanism of volume regulation
+몸에서 volume regulation하는 방법:
+stimulus (ECV) -> sensor (Baroreceptor) -> mediatior (SNS, RAAS, ADH) -> Effect (CVS, Renal)
+- Stimulus : Effective Circulating Volume(ECV) 19pま18Pま
+≒ Effective arterial Blood Volume(EABV) : IVV 중에서도 arterial volume
+즉 vital organ으로 순환하는 동맥혈의 volume(특히, 감지하는 기관인 뇌와 신장으로 흐르는 동맥혈). 혈장 중에 vein(85%)을 제외한 artery(15%)에 해당하는 volume이다.
+artery의 volume이 떨어졌을 때 depletion
+artyery의 volume이 증가했을 때 expansion을 baroreceptor가 감지해!
+ㄱ. ECV가 감소하는 3가지 상황
+(->엄밀히 말하자면 우리몸이 ECV가 감소한 것으로 인식하는 3가지 상황이 더 맞는 표현인 듯)
+: 우리몸은 IVV로만 body volume 인식함
+IVV가 감소하여 ECV가 감소하는 것으로 느껴, 전체 volume이 감소한 줄 알고, volume을 증가시키려는 기전이 일어난다.
+①Hypovolemia, Na 감소 - 실제로 volume 감소(IVV, ISV 다 빠져서 baroreceptor가 인식)
+hemorrhage, vomiting
+②hypovolemia, Na 정상 - 실제로 volume 정상이지만, IVV에서 ISV로 넘어가버림 : IVV 감소
+-vasodilation등으로 막투과성 증가로 인해, oncotic pressure 감소
+surgery, sepsis, trauma, inflammation
+③hypervolemia, Na 증가 - 실제로 volume 증가 18Pま19pま(중요해요, 임상적으로 多)
+IVV ⟶ ISV : IVV 감소 ⟶ Kidney에서 Na+, 물 재흡수 증가 ⟶ 흡수한 체액, Na+이 다시 IVV ⟶ ISV
+: 악순환, edema
+-heart 문제로 venous pressure 높은 경우
+-liver cirrhosis에서 albumin생산 감소로 oncotic pressure 떨어진 경우
+-permeability 문제인 경우
+CHF(congestive hert failure), NS(nephrotic syndrome), LC(liver cirrhosis)
+ㄴ. ECV가 증가하는 상황 17ま
+- Hypervolemia, Na↑- 실제 volume증가(빠지는 것은 없고 들어오기만)
+ex)AGN(acute glomerular nephritis)
+- Sensor(monitoring) : baroreceptor
+<high pressure 감지하는 3곳(주요 2곳)>
+① Carotid sinus★
+② Aortic arch
+③ Juxtaglomerular apparatus★
+모두다 동맥혈이 흐르는 곳이다. (BP change를 감지해)
+<low pressure 감지하는 곳>
+- atrium(심장)
+24
+Plasma osmolality를 결정하는 전해질 중 effective osmole로 작용하는 물질은?
+① Glucose, Na
+② Na, BUN
+③ Na, Ethanol
+④ Glucose, BUN
+⑤ Ethanol, BUN
+답 : 2 -> 1
+Mannitol은 뇌부종 때 쓰이는 대표적인 약물입니다.
+참고로 폐부종 때 쓰이는 약물은 무엇일까요?? Loop diuretics입니다! (ex. Furosemide)
+20검안 : 복원 문제 해설이 이상해서 찾아본 결과, 답은 1번이 될 것 같습니다.
+(출처 :
+An effective osmole is one that is UNABLE to cross from the Extracellular fluid (ECF) to the Intracellular fluid (ICF). Therefore it will generate an oncotic force that draws fluid across a membrane.
+Effective osmoles include: Na+ and Glucose.
+An ineffective osmole will contribute to total plasma osmolality but because it can freely move from the ECF to ICF, it generates no oncotic pressure. A classic example of an ineffective osmole is Urea(BUN).
+4) Major type of imbalance (기본적인 건 다 했고 이제 4가지 각론입니다)
+-Fluid(volume) imbalance: Na+ content change (혈압 관련)
+-Electrolyte imbalance: K+ concentration change (전기학적 이상 일으킴 ex) 심장 arrythmia)
+-Osmolality imbalance: Na+ concentration change (brain에 영향)
+-Acid base imbalance: H+ concentration change (머리 끝에서 발 끝까지 모든 기능 영향)
+*If multiple disorder were existed,
+The most important disorder is voulme disorder especially volume depletion
+Q:환자가 4가지 다 이상이 왔을 때 가장 먼저 해결 해줘야할 것은?
+A: volume depletion 19Pま(이거 시험문제 나옵니다! volume expansion은 아니고.. 우선 volume을 줘야만 tissue perpussion이 되니까)
+(1) Fluid(volume) imbalance 17Pま18Pま19Pま(아주 잘 알아야합니다.)
+Na+content의 변화로 인한 ECF volume
+change를 의미(ICF는 무시)
+- volume expansion (edema, hypertension)
+- volume depletion (hypotension, decreased
+tissue perfusion, shock)
+(2) Electrolyte imbalance
+ECF에서 다양한 전해질(특히 Na+, K+, Ca2+)의 농도 변화에 의해 생기는 불균형
+각각 증감에 따라 hypernatremia, hyponatremia / hyperkalemia, hypokalemia /
+hypercalcemia, hypocalcemia를 초래
+→ 세포 부피의 변화(change in cell volume)
+→ 신경근계의 장애
+(disturbance in neuromuscular system)
+(3) Osmolality imbalance(가장 어렵다!)
+Na+ concentration 변화에 의해 삼투질농도 불균형
+brain edema or shrinkage에 의한 CNS 증상
+ECF에 H2O흡수 ⟶ 저장성(hypotonic), (hyponatremia) ⟶ 많아진 물이 ICF로 들어감. ⟶ cell volume증가
+ECF에 NaCl흡수 ⟶ 고장성(hypertonic), (hypernatremia) ⟶ ECF에 Na농도가 높아졌으므로, ICF의 물이 ECF로 빠져나옴. ⟶ cell volume 감소(shrinkage)
+25
+다음 중 SIADH의 특징적인 임상검사 소견 중 틀린 것은?
+① Serum Na 125mEq/L
+② Urine Na 5mEq/L
+③ Serum Cr 1.2mg/dL
+④ Serum uric acid 4mg/dL
+⑤ Serum osmolality 250mOsmol/L
+답 : ②
+SIADH의 임상특징 (거의 매해 나오니 반드시 기억!!)
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity (U. osm. > 100mosm)
+4. High urine Na 농도 (U. Na > 40mEq/L)
+5. euvolemic hypoosmolality 유발 가능한 다른 원인 없을 것
+6. hypouricemia (<4mg/dl)
+17기출,17pま,18pま, 19pま
+위의 도표를 간단히 정리한 슬라이드!!
+Hyponatremia Dx.
+알고리즘
+(아래 측정 순서 암기)
+Step1) S. Na 측정
+Step2) P. osm. 측정
+Step3) U. osm. 측정
+Step4) extracellular fluid volume level 측정
+S.Na 감소되어있으면
+P.osm 측정해야한다!
+lipid, ptn.
+DM
++renal failure
+hypothyroidism, hypoadrenocorticoidism
+8. SIADH(Synrome of inappropriate ADH, SIAD)王ま, 17王pま
+- Euvolemic hyponatremia를 유발하는 가장 흔한 원인!
+(1) Definition : 체내 상태에 관계없이 무분별하게 ADH가 분비되는 질환
+(2) Pathophysiology
+(3) 4 characteristics of SIADH - 넘어가심
+(4) ETIOLOGY 17王pま, 19pま
+1. Malignant neoplasia
+- SCLC(Small Cell Lung Cancer, 75% in SIAD of cancer) : ADH 계속 분비
+=> CNS, Lung 문제, 정신과약 복용시 ADH 증가
+- lymphoma,leukemia
+2.CNS disorder
+- tumor, infection, trauma, porphyria
+3.Drug
+- SSRI
+(시험 문제에서는 chest X-ray를 주거나 과거력으로 lung cancer를 준다)
+ex) Na 농도 120, chest X-ray tumor있음. 진단은? SCLC!
+(5) Diagnosis
+SIADH의 진단 기준 17王pま, 19pま, 王ま
+1. Urine osm > 100mosm
+2. Urine Na > 40 mEq/L
+3. Euvolemia
+4. Euvolemic hypoosmolarity 유발 가능한 질환들 없어야 함
+(hypothyroidism, hypocortisolism)
+<18-3Q 기출>
+80
+Hyponatremia 환자가 BP 130/80, 부종 2+, Na 120, sOsm 245, urine Na 5일 때 상태는?
+① vomiting
+② SIADH
+③ CHF
+④ Diuretics
+⑤ hyperlipidemia
+답 : ③
+역대 기출과 비교해보았을 때, 이 문제에서 urine osmolality 수치가 빠져있는 것 같습니다. (아마 복원 과정에서..?)
+일단 S.Na가 135보다 작고, serum osmolality도 280보다 작으므로 ‘hypotonic hyponatremia’
+부종이 있으므로 increased ECFV 즉, CHF, LC, NS 의심!
+#18 신요로계 12-1번 정진실 학습부 P6
+* hyponatremia 감별 알고리즘 순서 : serum Na -> Plasma osmolarity -> Urine osmolarity -> ECF volume 측정
+이 그림은 꼭 기억해주세요!!
+이 순서와 수치로 문제를 풀 수 있습니다!
+<17 기출>
+Q) Hyponatremia 로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장
+적절한 경우는?
+혈압 125/85 , 부종 (-) , s.Na 120mEq/L , s.osmolality 245 mosm , urine osmolality 350 mosm
+urine Na 60mEq/L
+① severe hypothyroidism
+② congestive heart failure
+③ nephrotic syndrome
+④ psychogenic polydipsia
+⑤ hyperlipidemia
+A) 1
+해설)
+1st. S.Na 120mEq/L -> P.om 245 mosm 이므로 ‘hypotonic hyponatremia‘
+이 과정에서 ⑤ hyperlipidemia 제외 가능 (P.om이 280-295 일 때를 만족해야하므로)
+2nd. U.osm 350 osm이므로 impaired diluting ability에 이상이 생겼음을 알 수 있음
+이 과정에서 ④ psychogenic polydipsia 제외 가능 (P.om이 100이하를 만족해야하므로)
+3rd. ECFV을 보면 이 환자는 부종 (-) 이므로
+이 과정에서 ② congestive heart failure 과 ③ nephrotic syndrome 제외 가능 (얘넨 ECF volume↑)
+따라서, rule out 방법을 통해 ① severe hypothyroidism 이 정답!
+<2016>
+47. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+⓵ Euvolemia by physical examination
+⓶ urine osmolarity : 150mOsm/L
+⓷ uric acid : 3mg/dl
+⓸ urine Na+ : 5mEq/L
+⓹ plasma osmorality : 250 mOsm/L
+정답 : ⓸
+해설
+16王Pま, 王ま SIADH의 임상특징 (거의 매해 나오니 반드시 기억!!)
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity (U. osm. > 100mosm)
+4. High urine Na 농도 (U. Na > 40mEq/L)
+5. euvolemic hypoosmolality 유발 가능한 다른 원인 없을 것
+6. hypouricemia (<4mg/dl)
+⓸ urine Na+ 5mEq/L (U. Na > 40mEq/L 기준에 미치지 않으므로 SIADH가 아닙니다)
+⓵,⓶번 보기는 정상 복원 되지 않아 작년 기출에서 임의로 추가했습니다.
+<2015>
+91. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+1) Urine osmorality : 200 mOsm/L
+2) Urine Na : 10mEq/L
+3) Euvolemia by physical examination
+4) Normal thyroid function test
+5) Plasma osmorality : 260mOsm/L
+▣ SIDAH의 4가지 임상특징 (반드시 기억!)
+② Urine Na : 10mEq/L 의 나트륨 농도는
+(U.Na >40mEq/L) 라는 기준에 미치지 못함을
+알 수 있습니다.
+답: ②
+1. Hypotonic hyponatremia (Plasma osmolality <275)
+2. Euvolemia
+3. High urine osmolality ( > 100osm)
+4. High urine Na 농도 (U.Na >40mEq/L)
+26
+Serum Na 120mEq/L인 환자가 내원 시 전해질 이상의 원인을 알기 위한 감별진단 시 시행하는 검사의 순서가 옳은 것은?
+① Urine Na - Plasma osmolality – ECFV 평가 - Urine osmolality
+② ECFV 평가 – Urine osmolality – plasma osmolality – Urine Na
+③ Urine osmolality - ECFV 평가 – plasma osmolality – Urine Na
+④ ECFV 평가 – Urine osmolality – Urine Na - plasma osmolality
+⑤ plasma osmolality – Urine osmolality - ECFV 평가 – Urine Na
+답 : ⑤
+Plasma osmolality-Urine osmolality-ECFV평가-Urine Na
+S. Na가 과정의 가장 처음에 오고 U. Na가 가장 마지막에 옵니다.
+6. Diagnosis - 밑의 approach 표 보기
+(올해에는 이 슬라이드 설명 skip)
+다음과 같은 환자가 의식 소실 시 Hyponatremia를 꼭 의심해야한다!
+- CHF 환자
+- LC 환자
+- 다량의 IV fluid 투여 받는 환자
+D/D 하기 위한 Lab finding
+1) plasma osmolarity
+2) urine osmolarity
+3) urine Na concentration
+4) urine K concentration
+17pま,18王pま(올해는 없는 슬라이드이지만 피마 표시 때문에 남겨놓았습니다.)
+암기!!!
+=> 파란 점선박스 두 개는 Urine osmolarity 통해 감별
+암기!!!18pま
+가짜->치료 안해도됨
+DM->DM부터 치료해야함
+GI tr.통한배출(vomiting시
+=> 환자의 plasma sodium 감소 -> serum osmolarity 측정 -> Volume -> Urine osmolarity 측정
+=> sodium이 떨어져 있더라도 osmolarity 정상, 증가, 감소인 경우 감별해야 함
+=> 신장이 정상이라면(ex. psychogenic polydipsia), 우리 몸의 osmolarity가 떨어져 있을 때 배출되는 소변의 osmolarity는 떨어진다.(우리 몸에 희석되어 있는 물을 배출 시켜 정상으로 회복시킴) 그림을 보시면 U. osmolarity<100임을 알 수 있다.
+*아래표가 중요!!!19王pま
+17기출,17pま,18pま, 19pま
+위의 도표를 간단히 정리한 슬라이드!!
+Hyponatremia Dx.
+알고리즘
+(아래 측정 순서 암기)
+Step1) S. Na 측정
+Step2) P. osm. 측정
+Step3) U. osm. 측정
+Step4) extracellular fluid volume level 측정
+S.Na 감소되어있으면
+P.osm 측정해야한다!
+lipid, ptn.
+DM
++renal failure
+hypothyroidism, hypoadrenocorticoidism
+교수님께서 순서에 큰 의의를 두시지 않으셔서 위 아래 도표에서 설명하실 때 순서가 조금 다르지만 기출을 보면 아래 순서로 되어 있으니 아래걸로 암기하시길 추천 드립니다.
+(S. Na 측정 -> P. osm. 측정 -> U. osm. 측정 -> ECFV 측정)
+91. Serum Na 120mEq/L인 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+1) Serum Anion gap-plasma osmolality-ECF volume
+2) Plasma osmolality-urine osmolality-ECF volume
+3) Urine osmolality-ECF volume-Plasma osmolality
+4) Serum osmolal gap-urine osmolality-ECF volume
+5) TTKG-ECF volume-urine osmolality
+해설
+[Hyponatremia 진단 순서]
+S. Na -> P. osmolality -> U. osmolality -> ECFV
+5번[10]
+의식장애를 호소한 환자에서 Serum Na농도가 120mEq/L, Serum osmolality 240mosmol/L 시 감별진단을 위해 다음 단계로 검사해야할 사항은?
+① U. osmolality ② U. K lever ③ U. Cl level ④ State of ECFV ⑤ U. Na level
+답 : ①
+[Hyponatremia 진단 순서]
+S. Na -> S. osmolality -> U. osmolality -> ECFV
+6번[08]
+환자에서 Serum Na 농도가 120mEq/ L시 다음 단계로 검사해야 할 내용은?
+① U. osmolality ② U. K lever ③ P. osmolality ④ State of ECFV ⑤ U. Na level
+답 : ③
+28
+다음은 응급실로 내원한 환자의 ABGA 소견이다. 검사 소견상 가장 합당한 질환은?
+pH 7.2, HCO3 12mEq/L, PaCO2 26mmHg, Serum Na 140mEq/L, Serum Cl 96mEq/L
+① Severe vomiting
+② Primary hyperaldosteronism
+③ Distal renal tubular acidosis
+④ Alcoholic Ketoacidosis
+⑤ Diarrhea
+step 1) pH 7.2 → acidosis
+step 2) HCO3- 12mEq/L → metabolic
+compensated pCO2=1.5xHCO3+8 ∓2 = 1.5x12+8=26mmHg 이므로 보상작용은 정상.
+step 3) anion gap = Na - ( Cl + HCO3 ) 이므로 140 - (96 + 12) = 32.
+step 4) delta ration = Δ AG / Δ HCO3 (AG 평균은 10, HCO3 평균은 24로 계산)
+= (AG-10)/(24-HCO3) = 22/12 = 1.83
+주어진 정보로는 AG가 32로 high AG라서 metabolic acidosis를 유발한 것으로는
+Alcoholic ketoacidosis가 정답.
+내용에 들어가기 앞서, vomiting환자 케이스를 보여주셨습니다.
+case) 45세 남자가 pyloric obstruction 때문에 sever vomiting으로 응급실 내원
+: 먼저, physical examination을 시행한다.
+->BP 80/ 50mmHg, PR 90/min, dehydrated skin/tongue
+: initial Lab check한다.(serum Na/K/ABGA)
+-> Na 129 mEq/L , Cl 115 mEq/L, K 3.1 mEq/L, ABGA pH 7.5/ HCO3 29mEq/L, PaCO2 44mEq/L
+→ 이 모든걸 Routine check로 시행합니다.
+왕Pま 모두암기!
+normal value는 기본이라고 하셨습니다
+암기팁! 거의 다 5로 끝난다고 교수님께서 설명해주셨습니다.
+정상치가 시험에 주어지지 않기 때문에 모두 외워둬야 한다 하셨어요.
+주어진 정상치를 위의 case와 비교해보니, vomiting 후 일어나는 4가지 증상；
+volume depletion(hypotension), hyponatremia, hypokalemia, metabolic alkalosis가 일어남
+(양 ↓/ Na ↓/ K ↓/pH ↑) 이 단원에서는 이 4가지에 대한 게 전부입니다.
+30
+저혈압으로 내원한 체액 감소가 의심되는 환자에서 초기 치료에 가장 효과적인 수액은?
+① 10% D/W
+② 0.9% normal saline
+③ 3% saline
+④ Albumin
+⑤ 5% D/W
+답 : ②
+<18,17,14 출제>
+위 증상들 중 volume depletion을 가장 먼저 교정해야 한다고 판단하였습니다.
+따라서 ② 0/9% normal saline이 답입니다. 초기선택은 N/S!!
+★치료 : volume depletion – 무조건 Volume 올려주기!
+치료목표- circulating blood volume을 높여 tissue perfusion을 지탱한다.
+▶ 어떤 수액을 줄지는 손실액의 특성에 달려있는데, 보통 first choice는 N/S 大王ま이다.
+왜냐하면 colloid나 blood를 주어도 특정한 경우가 아니면, 딱히 N/S를 줬을 때와 차이나는 임상적 증가를 보이지는 않는다.
+출제예상)
+volume loss를 보이고 vital sign에 (임의상황) 한 환자에게 줄 수액은?
+답 : N/S
+㉠ crystalloid solution
+- 5% D/W 와 saline이 crystalloid solution에 해당
+- 5% D/W 사용시, ICF와 ECF 모두로 분배되고, 특히 ICF로 많이 분배된다.
+(5% D/W는 순수한 물을 주는 것과 같다.)
+- N/S (normal saline) 사용시, ECF volume을 증가시킨다.
+㉡ Colloid containing solution
+- albumin과 plasma solution
+: IVS를 확장시킨다.
+: 화상치료에 도움 / but, 비싸고 infection위험으로 잘 사용하지 X
+- large molecular weight carbohydrate molecule
+: ISS로 넘어가지 않아서 IVS 확장에 효과적(N/S보다 효과가 좋은 적은 없음)
+: nephrotoxic in some case
+㉢ Blood
+- most potent IVS expander이다. 합병증 때문에 많이 사용하지 않고,
+심한 출혈이 있는 경우에 vital sign을 유지하기 위해서 사용한다.
+▶ Relative hypovolemia의 치료
+1. Vasodilation ( sepsis..)시에 치료
+: 기저원인을 먼저 제거하고, 정상 vascular 반응을 복구한다.
+1) 등장성 crystalloid solution (N/S)
+2) vasoconstrictor 약제
+2. Edema(CHF, LC, NS)인 경우 치료 : 기저질환 조절
+<14 기출>
+Q) 다음과 같은 체액, 전해질, 산염기 균형 이상이 동시에 발생 시 가장 먼저 교정해야 하는 소견은?
+① hypernatremia
+② volume depletion
+③ metabolic acidosis
+④ metabolic alkalosis
+⑤ hypokalemia
+A) 2
+[18 기출]
+72
+ECF volume과 ECBV 두 가지 모두 증가하는 경우는?
+① sepsis
+② congestive heart failure
+③ liver cirrhosis
+④ nephrotic syndrome
+⑤ acute glomerulonephritis
+답 : ⑤
+왕마 문제입니다! ECF volume과 ECBV 모두 증가하는 경우는 항상 acute glomerulonephritis (AGN)으로 기출됩니다.
+#18 신요로계 9-2번 임미소 학습부 P9-10
+①
+②
+① AGN
+: Acute glomerulonephritis는 primary renal sodium retension,
+즉 신장에서 Na를 잘 배설시키지 못해서 Volume expansion을 일으킨다.
+⇒ IVV가 많이 늘어난다. ISV도 늘어난다. 혈압↑ & Edema
+② CHF(만성심부전), LC(간경화), NS(신증후군) - Volume expansion 대표 질환
+: Secondary renal sodium retesion, 즉 Starling force가 장애를 받아서ま,
+따라서 신장이 Na를 재흡수하는 방향으로 보상을 함으로서 Volume expansion이 일어난다. ⇒ ISV가 많이 늘어난다. IVV는 오히려 줄어든다. edema만!!
+( Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome )
+1) Primary renal sodium retension (Kidney origin)
+(1) primary renal disease(AGN) : 고혈압과 Edema를 유발
+(2) primary hormonal excess 18pま
+: 과도한 알도스테론에 의해 Volume↑되면서 혈압↑/Edema는 없다( ∵ aldosterone escape )
+a) mineralocorticoid excess: ECF로의 Na+ 재흡수 증가에 의해 고혈압 유발
+b) SIADH: 고혈압은 흔하지 않음
+cf) Aldosterone escape: 알도스테론이 증가된 환자에서는 Staling force(정수압이 증가)에 의해
+Na+가 간질에서 tubule로의 back-flow가 일어나 이것이 Na+의 excretion을 증가시킴으로
+결국 Na+의 balance가 유지되고 edema가 일어나지 않는다고 합니다. - 참고
+2) Secondary renal sodium retension
+: m/c, Starling force의 변화(Secondary, KD이상 X)에 의해 발생 (정수압 증가 or 삼투압감소)
+Edema 동반 (Edematous Disease triad하면 HF, Liver cirrhosis, Nephrotic syndrome)
+73
+다음 이뇨제로 사용되는 약제 중 hyponatremia가 가장 흔하게 발생하는 약제는?
+① furosemide
+② spironolactone
+③ acetazolamide
+④ thiazide
+⑤ amiloride
+답 : ④
+#18 신요료계 12-1번 정진실 학습부 P3
+▷ 이뇨제에 의한 hyponatremia
+- 대부분 심각한 diuretic-induced hyponatremia는 thiazide-type diuretics 때문에 발생
+- 치료 시작 1~2주 내에 발생
+- elderly patients, 특히 low body mass인 환자에게 호발
+74
+Hyponatremia 치료 중 발생할 수 있는 ODS의 설명 중 옳은 것은?
+① 주로 급성보다 만성일 때 나타난다.
+② 뇌의 brain cortex만 침범한다.
+③ 환자에게 brain edema가 발생한다.
+④ alcoholism malnutrition 환자에 적다.
+⑤ 병소를 EEG로 확인한다.
+답 : ①
+① chronic 환자를 너무 빨리 교정할 경우 발생하는 것이 ODS!
+② pons 손상 有 (demyelinating lesion of brain, pons)
+③ hyponatremia로 인한 brain edema를 없애기 위해 뇌가 adaptation되어 있는 상태인데, 이때 갑자기 Na를 다량
+투여하면 brain shrinkage 발생
+④ malnutrition이나 alcoholism 같은 상황에서 잘 발생
+⑤ 구글링 해봤는데
+#18 신요로계 12-1번 정진실 학습부P7-8
+① hyponatremia 발생 시
+brain에 물이 많이 들어와 붓게 됨.
+② brain edema를 없애기 위해 brain cell에서
+Na,Cl을 빼내어
+edema 줄어들도록 adaptation
+③ 이때 갑자기 Na를 너무 많이 주면
+brain shrinkage 발생
+▷ 2일간 adaptation이 이루어지며 48시간 내에는 adaptation 안 일어난 상태라 3% saline 처치해도 되는데
+48시간 이후에 brain이 살기 위해 준비하고 있는데 거기에 3% saline 주면 brain shrinkage 발생. 사망
+▷ ODS의 특징
+- 임상증상 : Too rapid hyponatremia 교정시, 2-6일 뒤 발생
+Para-quadraparesis, Dysphagia, Dysarthria, Locked in syndrome, seizure, coma
+=> Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!
+ODS
+-너무 빨리 교정했을 때 발생
+(24시간 내에 8-10 이상, 48시간 내에 18이상 교정 시)
+- pons 손상 발생
+- alcoholism, malnutrition시 잘 발생
+- 3가지 위험요소
+1) S. Na <120 mEq/L 인 상황
+2) 2-3일 이상의 지속기간
+3) 24시간내에 S. Na 8-10 mEq/L 이상
+빠르게 교정할때
+<17 기출>
+Q) Hyponatremia 치료 중 발생할 수 있는 합병증인 ODS에 대한 설명 중 틀린 것은?
+① 급성보다는 만성 hyponatremia 치료 시 더 흔하게 발생한다.
+② malnutrition, alcoholism시 더 흔하게 발생한다.
+③ hyponatremia 교정 후 즉시 발생한다.
+④ 중추신경계의 pons를 주로 침범한다.
+⑤ 예방을 위해서는 hypnatremia 교정시 사용하는 Na양 보다는 Na 농도 상승속도 조절이 더 중요하다.
+A) 3 (즉시 발생이 아니라 2~6일 후 발생)
+<16,15 기출>
+Q) 만성 Hyponatremia의 치료시 발생할 수 있는 합병증인 ODS(CPM)의 예방을 위해
+가장 관심 가져야 하는 것은?
+① 사용하는 NaCl의 총량
+② Serum Na의 농도를 상승시키는 속도
+③ 이뇨제의 적절한 사용
+④ 사용하는 NaCl의 수액 혼합 비율
+⑤ 치료 전 MRI 평가
+A) 2
+76
+Hypokalemia 교정 시 potassium 투여와 관련된 것으로 틀린 것은?
+① 증상이 경미할 때, KCl 경구투여가 좋다.
+② 혈관으로 주입 시 생리식염수에 희석해야 한다.
+③ 하루 총량은 200~250mEq를 초과해서는 안된다.
+④ 말초혈관으로 주입 시 시간당 10~20mEq 이하로 넣는다.
+⑤ hypokalemia 교정이 계속 안될 경우, hypermagnesemia 의심하고 먼저 교정한다.
+답 : ⑤
+①,② 증상이 경미할 때는 경구 KCl capsule로!
+K<3.0인 경우 (즉, 심각한 경우), IV로 N/S에 KCl 희석하여 주입
+⑤ Hypokalemia 환자 내 50%가 Magnesium deficiency이 공존!!
+hypermagnesemia라고 하였으므로 틀린 보기!
+#18 신요로계 12-2번 김도형 학습부 P5
+1. Oral로 KCl 준다.
+2. K<3.0 일때 IV로 준다.
+- ま Protocol of IV K replacement
+1) Peripheral blood로 줄 때는 1L N/S에 20-40 이상 섞지 말고, Central vein에 줄 때는 60이상 섞지 말아라.
+2) 시간당 10-20 이상은 주지마라
+3) 하루에 200-250 이상은 주지마라
+- Hypokalemia 환자 내 50%가 Magnesium deficiency이 공존!!
+확인해보고 Magnesium 교정도 같이 해줘야 Hypokalemia 교정 가능
+77
+다음 Hyperkalemia 치료 방법 중 우리 몸의 전체 potassium 양에는 변화가 없는 것은?
+① hemodialysis
+② beta-agonist
+③ diuretics
+④ cation exchange resin
+⑤ peritoneal dialysis
+답 : ②
+Hyperkalemia는 ECF에 potassium이 과다한 상태!
+ECF의 K+을 ICF로 들여보내는 기전을 사용한 치료법이라면 체내 total potassium 양에는 변화가 없을 것이라 생각
+보기 중 beta-agonist가 Na-K ATPase를 활성화하여 ICF로 K+를 들여보냄!
+#18 신요로계 12-1번 정진실 학습부 P14
+Na-K ATPase activity 증가요인
+- Insulin(주요 인자)
+- Catecholamine (beta agonist)
+- Increased plasma K 농도
+insulin , beta-adrenergic activity 증가, ECF내 K+농도 증가 -> Na-K ATPase 활성화 -> ECF로 들어오는 K은 Na-K ATPase pump에 의해 ICF로 들어간다.
+-> 치료에 사용됨
+K 많이 먹게 되면 일차적으로 ECF의 K을 올리지 않기 위해 cell 안으로 넣고 부족하면 cell 밖으로 빼낸다.
+가장 중요한 부위는 Collecting Duct !! -> 조절해서 분비함!!!
+Proximal tubule과 Henle's loop 에서는 재흡수만!!!
+몸에 K 많을 때 분비하는 건 CD, 여기에 관여하는 호르몬은 Aldosterone (K 분비에 가장 중요한 호르몬)
+78
+구토 증상으로 내원한 환자가 hyponatremia, hypokalemia, metabolic alkalosis, volume depletion을 보일 때, 가장 중요한 초기 치료제는?
+① 5% dextrose in water
+② 3% saline
+③ KCl
+④ 0.9% normal saline
+⑤ Sodium bicarbonate
+답 : ④
+위 증상들 중 volume depletion을 가장 먼저 교정해야한다고 판단하였습니다.
+따라서 ④ 0/9% normal saline을 답으로 골랐습니다.
+#18 신요로계 9-2번 임미소 학습부 P13-14
+(1) 0.9% Normal saline
+Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않습니다.
+그래서 D/W와 달리 100% ECF 에만 들어갑니다.
+IVS에 들어간 양을 보니 5%네요. D/W 보다 높죠?
+그래서 vomiting, diarrhea 일땐 5% D/W 보다는 Normal saline을 사용하는게 더 좋습니다. ま
+(2) Hypertonic saline(3%) → cell volume을 감소시키는 것이 목적
+- 삼투압이 높은 solution으로 ECF에 주입시 ICF의 water를 ECF로 끌고 옵니다.
+(ECF에 1000cc를 주면 결국 2600cc가 늘어나는 효과)
+- IVS 증가 : B.P증가, 18Pま ISS 증가 : pulmonary edema 위험이 있는 위험한 solution
+부작용 방지를 위해 이뇨제를 같이 사용할 필요가 있습니다.
+- 임상적: Brain edema시 사용
+(cf) edema시 각각 ICF는 brain에 ISS는 폐에 가장 치명적!!
+(3) Dextrose in saline solution (D/S) : glucose 첨가
+(4) Ringer's solution
+→ K, Ca, NaCl, bicarbonate 들어있음, 외과에서 사용하고 내과에서는 사용하지 않는다.
+(5) Lactated ringer's solution (=Hartmann solution)
+: 외과에서 주로 사용, 체액과 거의 비슷, lactate가 들어있음
+Lactic acidosis, metabolic alkalosis 환자에겐 절대로!! 사용하면 안됨! pま
+80
+Hyponatremia 환자가 BP 130/80, 부종 2+, Na 120, sOsm 245, urine Na 5일 때 상태는?
+① vomiting
+② SIADH
+③ CHF
+④ Diuretics
+⑤ hyperlipidemia
+답 : ③
+역대 기출과 비교해보았을 때, 이 문제에서 urine osmolality 수치가 빠져있는 것 같습니다. (아마 복원 과정에서..?)
+일단 S.Na가 135보다 작고, serum osmolality도 280보다 작으므로 ‘hypotonic hyponatremia’
+부종이 있으므로 increased ECFV 즉, CHF, LC, NS 의심!
+#18 신요로계 12-1번 정진실 학습부 P6
+* hyponatremia 감별 알고리즘 순서 : serum Na -> Plasma osmolarity -> Urine osmolarity -> ECF volume 측정
+이 그림은 꼭 기억해주세요!!
+이 순서와 수치로 문제를 풀 수 있습니다!
+<17 기출>
+Q) Hyponatremia 로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장
+적절한 경우는?
+혈압 125/85 , 부종 (-) , s.Na 120mEq/L , s.osmolality 245 mosm , urine osmolality 350 mosm
+urine Na 60mEq/L
+① severe hypothyroidism
+② congestive heart failure
+③ nephrotic syndrome
+④ psychogenic polydipsia
+⑤ hyperlipidemia
+A) 1
+해설)
+1st. S.Na 120mEq/L -> P.om 245 mosm 이므로 ‘hypotonic hyponatremia‘
+이 과정에서 ⑤ hyperlipidemia 제외 가능 (P.om이 280-295 일 때를 만족해야하므로)
+2nd. U.osm 350 osm이므로 impaired diluting ability에 이상이 생겼음을 알 수 있음
+이 과정에서 ④ psychogenic polydipsia 제외 가능 (P.om이 100이하를 만족해야하므로)
+3rd. ECFV을 보면 이 환자는 부종 (-) 이므로
+이 과정에서 ② congestive heart failure 과 ③ nephrotic syndrome 제외 가능 (얘넨 ECF volume↑)
+따라서, rule out 방법을 통해 ① severe hypothyroidism 이 정답!
+[17 기출]
+16. Hypokalemia를 유발하는 상황은?
+1) insulin deficiency 2) β adrenalgic antagonist 3) metabolic alkalosis 4) Hyperosmolarity
+답) 3번
+해설)
+[POTASSIUM HOMEOSTASIS] K+을 많이 꺼내거나, 못 집어 넣으면 Hyperkalemia ① hyperosmolarity 상황에서는 K+을 세포 밖으로 꺼낸다. ② K+을 세포 안으로 집어넣는데 관여하는 insulin이나 epinephrin이 감소 - 1) 2) 상황 – 하면 못 집어넣어서 hyperkalemia 유발
+↔ PH가 증가하는 metabolic alkalosis 때는 K+이 세포 안으로 들어간다 – hypokalemia
+89. 다음 중 세포의 용적 변화에 가장 중요한 요소는?
+① Extracellular potassium의 농도
+② Intracellular potassium의 농도
+③ Extracellular sodium의 농도
+④ Intracellular sodium의 농도
+⑤ Extracellular urea의 농도
+정답: 3
+** Na이 미치는 영향
+Na의 양은 ECF의 volume을, Na의 농도는 ICF의 volume을 조절한다. 세포 용적의 변화는 intercellular fluid(ICF)와 관련있으며 ICF의 volume 조절은 ECF의 Na+ concentration에 의해서 조절됩니다
+93. ECF가 증가하면서 ECBV도 같이 증가하는 경우는?
+1) nephrotic syndrome
+2) congestion heart failure
+3) sepsis
+4) acute glomerulonephritis
+5) liver cirrhosis
+답 4)
+해설)
+매년 출제되는 동일한 의미의 문제입니다. 답은 항상 acute glomerulonephritis이지만 질문을 조금씩 바꾸십니다. Effective Circulating Volume(ECV) ≒ Effective arterial Blood Volume(EABV),
+즉 vital organ으로 순환하는 동맥혈의 volume(특히, 감지하는 기관인 뇌와 신장으로 흐르는 동맥 혈). 혈장 중에 vein(85%)을 제외한 artery(15%)에 해당하는 volume이다.
+94. 같은 양을 주입했을 때 intravenous volume이 가장 많이 증가하는 경우는?
+1) whole blood
+2) 0.9% NS
+3) 5% DW
+4) 3% saline
+5) 0.45% half saline
+답 : 1)
+해설
+내용이 너무 방대하여 일단 답을 확인할 수 있는 부분만 첨부 했습니다. 더 자세한 내용을 알고 싶으신 분은 10번 학습부(2017) IV fluid therapy부분을 참조해 주세요.
+▶ Blood
+① 100% IVS (intravenous space)로만 들어감 ま
+② 빈혈환자, 출혈중인 환자
+② PRC is usually given(Packed Red cell)
+: plasma는 없는 농축된 적혈구
+** IVS에 제일 많이 들어가는 순서
+⇒ Blood > Isotonic saline > 5% D/W
+95. Hyponatremia 치료 중 발생할 수 있는 합병증인 ODS에 대한 설명 중 틀린 것은?
+1) 급성보다는 만성 hyponatremia 치료 시 더 흔하게 발생한다.
+2) malnutrition, alcoholism시 더 흔하게 발생한다.
+3) hyponatremia 교정 후 즉시 발생한다.
+4) 중추신경계의 pons를 주로 침범한다.
+5) 예방을 위해서는 hypnatremia 교정시 사용하는 Na양 보다는 Na 농도 상승속도 조절이 더 중요하다.
+정답: 3번
+해설 – 정종훈p
+1) 만성 hponatremia 환자를 너무 빨리 교정할 경우 brain shirinkage가 더 잘 발생합니다. 2) malnutrition, alcoholism을 원래 가지고 있는 경우 흔하게 발생합니다. 3) Too rapid hyponatremia 교정시, 2-6일 뒤 발생합니다. 4) 주로 pons를 침범합니다 5) Na 농도 상승 속도 조절이 중요합니다
+- hyponatremia시, Acute인지 Chronic인지 잘 감별하고(어려우니까 그냥 chronic으로 생각하는게 좋다) , 소금을 넣어준다. - まchronic 환자를 너무 빨리 교정할 경우 Brain shrinkage가 온다.
+① hyponatremia 발생 시 brain에 물이 많이 들어와 붓게 됨. ② brain edema를 없애기 위해 brain cell에서 Na,Cl을 빼내어 edema 줄어들도록 adaptation ③ 이때 갑자기 Na를 너무 많이 주면 brain shrinkage 발생. ▷ 2일간 adaptation이 이루어지며 48시간 내에는 adaptation 안 일어난 상태라 3% saline 처치해도 되 는데 48시간 이후에 brain이 살기 위해 준비하고 있는데 거기에 3% saline 주면 brain shrinkage 발생. cell들이 죽는다.
+** ODS의 특징
+- 임상증상: Too rapid hyponatremia 교정시, 2-6 일 뒤 발생 Para-quadraparesis, Dysphagia, Dysarthria, Locked in syndrome, seizure, coma → Hyponatremia 치료에서 가장 중요한 것은 이 합병증을 없애는 것!!!
+MRI T2 Image에서 화살표 부위의 Pontine이 하얗게 나올 경우 Osmotic demyelination syndrome 의심!
+97. Hypokalemia 교정시 주의해야 할 사항 중 틀린 것은
+?
+1) Potassium 중 KCl 이 가장 효과적이다.
+2) Potassium 주입 속도는 일반적으로 시간당 10-20 mEq 이하로 한다.
+3) 하루 투여하는 Potassium 양은 200-250 mEq 이상 초과하지 않는 게 좋다.
+4) Potassium 은 5% D/W 에 혼합하여 사용하는게 가장 좋다.
+5) 수액에 혼합하여 투여 시 Potassium 농도는 말초정맥으로 투여시 20-40 mEq/L 이상 초과 하지 않는게 좋다.
+풀이)
+1) 비경구나 경구나 가장 좋은 것은 KCl
+2) Rate : IV로 10 - 20 mEq/hr 초과하면 X
+3) total K가 200 - 250mEq/day 초과하면 X
+4) K 혼합용액은 N/S가 가장 좋아요
+1. Oral로 K 준다. 2. K<3.0 일때 IV로 준다. - ま Protocol of IV K replacement
+1) Peripheral blood로 줄 때는 1L N/S에 20-40 이상 섞지 말고, Central vein에 줄 때는 60이상 섞지 말아라.
+2) 시간당 10-20 이상은 주지마라
+98. Hyperkalemia에서 Na/K ATPase 영향 주는 물질은?
+1) insulin
+2-4) 보기미복원
+activity를 증가시키는 것은 Insulin, Catecholamine (beta agonist) Increased plasma K농도입니다.
+** hyperkalemia의 치료 약제
+① Insulin ② Beta 2 agonist ③ Diuretics ④ Sodium bivarbonate ⑤ Calcium gluconate
+→ 이중 Na/K ATPase 영향 주는 물질은 insulin, beta agonist입니다
+99. 원인이 불명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+1) 10% D/W
+2) 0.9% normal saline
+3) 3% saline
+4) Albumin
+5) 5% D/W
+정답: 2
+해설)
+어떤 수액을 줄지는 손실액의 특성에 달려있는데, 보통 first choice는 N/S 大王ま이다. 왜냐하면 colloid나 blood를 주어도 특정한 경우가 아니면, 딱히 N/S를 줬을 때와 차이나는 임상적 증가 를 보이지는 않는다.
+101. Hyponatremia 로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장 적절한 경우는?
+혈압 125/85 , 부종 (-) , s. Na 120mEq/L , s. osmolality 245 mosm , urine osmolality 350 mosm urine Na 60mEq/L
+1. severe hypothyroidism 2. congestive heart failure 3. nephrotic syndrome
+4. psychogenic polydipsia 5. hyperlipidemia
+정답: 1번
+해설 – 정종훈p
+17pま,18pま 반드시 외우세요!!
+위의 도표를 간단히 정리한 슬라이드!!
+Hyponatremia Dx.
+알고리즘
+(아래 측정 순서 암기)
+Step1) S. Na 측정
+Step2) P. osm. 측정
+Step3) U. osm. 측정
+Step4) extracellular fluid volume level 측정
+S.Na 감소되어있으면
+P.osm 측정해야한다!
+lipid, ptn.
+DM
++renal failure
+hypothyroidism, hypoadrenocorticoidism
+* hyponatremia 감별 알고리즘 순서 : serum Na -> Plasma osmolarity -> Urine osmolarity -> ECF volume 측정 <해설> 위의 사진을 참고해서 보시면 좋을 것 같아요~ 1st. S.Na 120mEq/L -> P.om 245 mosm 이므로 hypotonic hyponatremia
+[16 기출]
+85. 다음 중 혈관내 삽투압을 결정하는데 가장 중요한 혈관내 인자는?
+1) Sodium
+2) Potassium
+3) Albumin
+4) Glucose
+5) Phosphate
+해설
+Serum에서도 Na이, 혈관내에서도 Na이 삼투압의 주요 결정인자이고, 혈액교질삼투압 중에서는 albumin이 삼투압의 가장 주요 결정인자입니다.
+86. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+1) 5% D/W
+2) 10% D/W
+3) 3% NaCl solution
+4) 0.9% NaCl solution
+5) plasma
+해설
+0.9% Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않는다. 그래서 D/W와 달리 100% ECF 에만 들어간다. 그래서 vomiting, diarrhea 일 땐 5% D/W 보다는 Normal saline을 사용하는 게 더 좋다.
+87. 다음 질환들 중 volume expasion이 발생하는 기전이 다른 한가지 질환은?
+1) Acute glomerulonephritis
+2) Rt heart failure
+3) Lt heart failure
+4) Nephrotic syndrome
+5) Liver cirrhosis
+해설
+: ● Overfilling theory(Hypervolemia with ECV↑)
+: AGN. 몸상태와 상관없이 계속 Na를 재흡수하므로 IVV증가, ISV도 증가
+●Underfilling theory(Hypervolemia with ECV↓)
+: CHF, LC, NS의 경우 Na가 IVV로 들어오는 족족 ISV로 이동하므로 IVV는 감소하고 ISV는 증가, IVV가 감소하므로 Na재흡수기전은 지속되어 악순환이 일어남
+88. 다음 체액 소실을 일으키는 질환중 똑같은 양의 체액이 소실시 가장 먼저 체액 소실 증상이 나타나는 경우는?
+1) GI bleeding
+2) Vomiting
+3) Diabetes insipidus
+4) Diarrhea
+5) Sweating
+해설
+▶동맥에서 volume이 부족하다고 느껴, renal과 hemodynamic한 반응이 일어난다.
+- nonspecific : 피곤, 약해짐, 갈증
+- more severe state : oliguria(소변양감소), cyanosis(청색증), 복부/가슴 통증,
+▶blood volume loss에 의한 증상
+- IVV loss<5% -> 증상없음
+5-15% -> 증상이 나타나기 시작
+>10-20% -> hypotension, peripheral cyanosis, cold extremity, reduced level of consciousness (저혈압, 청색증, 차가워짐, 의식소실)
+a) 1L의 water가 체내 유입될 경우 균질하게 분포할 것이므로 본디 ECF와 ICF에서 분포하던 대로 IVV에는 1/12이 들어가게 된다. 고로 1L의 water 손실이 있을 경우 IVV는 80cc가 감소할 것이고 이는 본디 5L가 들어있는 IVV를 기준으로 하면 약 1.6%의 손실이 있게 됩니다.
+→DI(요붕증)에 의한 소실 양상입니다.
+b) 1L의 N/S가 체내 유입될 경우 Osmolality가 동일한 N/S는 모두 ECF로 유입되게 될 것이고, 1L 중 1/4이 IVV로 들어가게 될 것입니다. 그런고로 1L의 ECF의 손실이 있는 경우와 동일하므로 1L 중 1/4인 IVV는 250cc, 즉 250cc의 손실이 있게 되고 이는 5L의 IVV기준 5% 손실과 동일.
+→주로 diarrhea, vomiting에 의한 체액 소실 양상.
+c) 1L의 blood가 체내 유입될 경우 blood는 모두 IVV로 들어갈 것이므로 1L의 손실은 곧 5L 기준 20%의 손실입니다. → GI bleeding이 있을 경우의 양상
+이상이 뒤에 나올 IV Fluid Therapy의 핵심이며,
+Vomiting, Diarrhea시 5% D/W를 쓰지 않고 N/S를 사용하는 이유입니다.
+89. 만성 Hyponatremia의 치료시 발생할 수 있는 합병증인 ODS(CPM)의 예방을 위해 가장 관심을 가져야 하는 것은?
+1) 사용하는 NaCl의 총량
+2) Serum Na의 농도를 상승시키는 속도
+3) 이뇨제의 적절한 사용
+4) 사용하는 NaCl의 수액 혼합 비율
+5) 치료전 MRI 평가
+해설
+Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+91. Serum Na 120mEq/L인 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+1) Serum Anion gap-plasma osmolality-ECF volume
+2) Plasma osmolality-urine osmolality-ECF volume
+3) Urine osmolality-ECF volume-Plasma osmolality
+4) Serum osmolal gap-urine osmolality-ECF volume
+5) TTKG-ECF volume-urine osmolality
+해설
+[Hyponatremia 진단 순서] S. Na -> S. osmolality -> U. osmolality -> ECFV
+[15 기출]
+91. 다음 SIADH를 진단하는데 합당한 소견 중 틀린 것은?
+1) Urine osmorality : 200 mOsm/L
+2) Urine Na : 10mEq/L
+3) Euvolemia by physical examination
+4) Normal thyroid function test
+5) Plasma osmorality : 260mOsm/L
+▣ SIDAH의 4가지 임상특징 (반드시 기억!)
+② Urine Na : 10mEq/L 의 나트륨 농도는
+(U.Na >40mEq/L) 라는 기준에 미치지 못함을
+알 수 있습니다.
+답: ②
+16. hyperkalemia (복원 미완성)
+ㄱ. 인슐린 분비 감소
+ㄴ. 베타-adrenergic antagonist
+ㄷ. metabolic acidosis
+ㄹ. cell lysis
+복원이 덜 되었지만 hyperkalemia를 일으키는 기전들에 대해 물어보고 있는 것 같아요~
+hyperkalemia의 기전을 크게 셋으로 나눠보면
+신장의 K 배출 이상
+① GFR 감소 : renal failure 때문
+② tubular secretion 감소 pま
+: hyporeninemic hypoaldosteronism
+addison’s disease
+NSAIDs, ACEI, ARB, heparin
+K의 ICF에서 ECF로의 이동
+: 대사성 산증
+세포 파괴(외상, 저체온증 등)
+lack of insulin
+medication(베타-blocker, Digoxin)
+pseudohyperkalemia : 용혈이 있다
+따라서 전부 다 맞는 말이네요~
+정답 : 가,나,다,라
+88. 다음 중 plasma osmolarity에 영향을 주는 가장 중요한 호르몬은?
+1) angiotensin Ⅱ
+2) aldosterone
+3) Renin
+4) Norepinphrine
+5) Antidiuteric hormone
+<hypovolemic hormone>
+first line defence
+①RAAS : Na 관련
+- angiotensin Ⅱ, aldosterone
+: angiotensin Ⅱ-> 혈관수축, 갈증유발, 알도스테론
+분비
+② sympathetic nervous system(교감신경) : Na 관련
+- epinephrine and norephinephrine
+second line defence
+③ antidiuretic hormone : 물 재흡수 관련
+- ADH : 가장 마지막으로 volume 증가에 관여하는
+기전이다.
+★ plasma osmolarity에 영향을 주는 가장 중요한 호르몬
+답 : ⑤
+89. 세포내액의 양(ICF volume) 변화에 영향을 주는 가장 중요한 인자는?
+1) 세포내액의 Potassium 양
+2) 세포내액의 Potassium 농도
+3) 세포외액의 Sodium 양
+4) 세포외액의 Sodium 농도
+5) 세포외액의 Potassium 농도
+★ ICF의 부피변화는 Na+의 농도, ECF는 Na+의 양!
+내액-농도/ 외액-양 ㄴㄴ/ㅇㅇ 같은 자음인 걸 기억해두시면 헷갈리지 않을 것 같아요.^^;
+Serum : Na
+혈관내 : Na
+혈액교질삼투압 : albumin이 삼투압의 주요 결정인자입니다.
+답: ③
+90. 다음 수액 중 intravascular volume을 증가시키는 효과가 가장 적은 것은?
+1) 5% Dextrose and water
+2) 0.9% Normal saline
+3) Albumin
+4) Ringer's solution
+5) Plasma
+▣ Volume Depletion시 주는 수액들
+1. Crystalloid solution
+- 5% D/W : ICF, ECF 모두로 배분
+- Saline : ECF로만 배분. Volume depletion이 있는 환자에게 First choice는 Crystalloid solution 중에서도 Saline, 그 중에서도 Normal Saline (N/S=0.9% saline)입니다.
+2. Colloid solution : albumin등이 포함된 수액으로 혈관용적(IVV)만 확장시킵니다.
+3. Blood : 합병증 때문에 많이 사용하지는 않지만 매우 심한 출혈이 있는 경우에 vital sign을 안정시키기 위해 사용합니다.
+수액을 줄때 분배되는 양
+(보통 시험에는 5% Dextrose나 N/S 이 2가지로만 출제)
+5% Dextrose로 줄때
+ICF
+8/12
+ECF
+4/12
+ISV
+3/12(=1/4)
+IVV
+1/12
+N/S로 줄때 : ICF는 안늘어남
+ECF
+1
+ISV
+3/4
+IVV
+1/4
+콜로이드용액 (albumin포함) : IVV만 늘어남
+ECF
+0
+ISV
+0
+IVV
+1
+즉, IVV 증가 효과가 가장 적은 것은
+답:①
+92. Hyponatremia 교정시 Osmotic demyelination syndrome 발생 예방을 위해 가장 주의해야 할 사항은?
+1) Total sodium amount
+2) Correction Rate of plasma Na concentration
+3) Low blood pressure
+4) Respiratory failure
+5) Acute kidney injury
+▣ Osmotic demyelination syndrome(ODS)
+Brain edema 시 빠른 Na 교정으로 인해 발생하는 탈수초성 뇌손상
+Hypotonic hyponatremia로 인해 Brain edema 발생 시 Brain은 Cell 내 Osmolytes를 밖으로 내보냄으로써 Adaptation 한다. 이때 너무 빨리 Na 교정해주면 뇌가 오히려 Shrinkage 되면서 환자는 사망한다.
+Brain Adaptation : 48시간 이내 완료
+답: ②
+94. 다음 부종을 나타내는 질환 중 Effective circulating blood volume (ECBV) 이 증가되어 있는 질환은?
+1) Left heart failure
+2) Acute glomerulonephritis
+3) Liver cirrhosis with ascite
+4) Nephrotic syndrome
+5) Right heart failure
+풀이 : 1), 3), 5) heart failure, LC 는 전체 volume은 커지지만 부종 발생하면서 IVV는 줄어듬. 때문에 ECBV는 감소
+2) 전체 volume도 커지고 부종도 발생하지만 IVV도 상승. 신장에서 계속해서 나트륨과 물을 배설시키지 않기 때문입니다. 따라서 effective circulating volume 상승
+ECBV가 증가하는 상황 : Hypervolemia, Na↑- 실제 volume증가
+AGN(acute glomerular nephritis)
+답 : 2) Acute glomerulonephritis
+95. Hypokalemia 교정을 위해 비경구적으로 Potassium 투여 시 주의하여야 할 사항 중 틀린 것은?
+1) Potassium 중 KCl 이 가장 효과적이다.
+2) Potassium 주입 속도는 일반적으로 시간당 10-20 mEq 이하로 한다.
+3) 하루 투여하는 Potassium 양은 200-250 mEq 이상 초과하지 않는 게 좋다.
+4) Potassium 은 5% D/W 에 혼합하여 사용하는게 가장 좋다.
+5) 수액에 혼합하여 투여 시 Potassium 농도는 말초정맥으로 투여시 20-40 mEq/L 이상 초과하지 않는게 좋다.
+풀이 :
+1) 비경구나 경구나 가장 좋은 것은 KCl
+2) Rate : IV로 10 - 20 mEq/hr 초과하면 X
+3) total K가 200 - 250mEq/day 초과하면 X
+4) K 혼합용액은 N/S가 가장 좋아요
+5) 말초정맥 투여시 K는 20-40 넘으면 안됩니다.
+답 : 4)
+96. 세포 외액의 Effective circulating blood volume 상태를 가장 정확히 반영하는 검사는?
+1) Urine sodium 농도
+2) Urine specific gravity
+3) Fractional excretion of Sodium (Urine)
+4) Urine osmolality
+5) Urine chloride
+풀이 : Evaluation of urine
+Urine examination is central to the renal evaluation of the patient
+* fractional excretion of sodium(FeNa), FeUrea
+⇒ effective circulate volume을 나타내는 가장 중요한 소견
+답 : 3) Fractional excretion of Sodium (Urine)
+98. 다음 약제 중 Hyperkalemia를 일으킬 수 있는 약제가 아닌 것은?
+1) Angiotensin converting enzyme inhibitor
+2) NSAIDs
+3) Beta agonist
+4) Heparin
+5) Angiotensin II receptor blocker
+풀이 : 이뇨제 중에서 K 보존 이뇨제들을 제외한 모든 이뇨제들은 Hypokalemia를 일으킵니다.
+Hyperkalemia를 일으키는 약물들 : ACE inhibitor, Angiotensin receptor blocker, K보존 이뇨제(amiloride, spironolactone), NSAID, heparin, calcineurin inhibitor (cyclosporin, tacrolimus), trimethoprim, beta blocker, digoxin, succinylcholine 이 있습니다.
+답 : 3) Beta agonist
+99. 심한 Hyperkalemia 로 EKG 변화가 있을 시 가장 먼저 투여해야 할 약제는?
+1）Insulin and glucose
+2) Calcium
+3) Sodium bicarbonate
+4) loop diuretics
+5) Cation exchange resin
+풀이 : Hyperkalemia 치료
+심장상태 회복 : K 증가로 인해 심장리듬이 불안정해질 경우 Calcium을 투여.
+2. ECF → ICF로 이동 : Insulin, β agonist을 주로 사용 (glucose, sodium bicarbonate도 사용)
+3. 소장 or 신장을 통해 K 배출 증가
+- Cation exchange resin
+- DIalysis
+Diuretics
+답 : 2) Calcium
+[14 기출]
+3. 이뇨제를 투여중인 체액 감소가 의심된 환자에서 체액 상태를 평가하는데 가장 좋은 검사는?
+① Fractional Excretion of Urea
+② Fractional Excretion of Na
+③ Urine osmolality
+④ Urine specific gravity
+⑤ Urine Na concentration
+답 : ①
+풀이 : 이 문제 역시 매번 기출되는 王마입니다. 이뇨제 사용 , 체액감소 의심시 체액 평가에 이용되는 것은 Fractional Excretion of Urea (Fe Urea)
+참고로 Fractional Excretion of Urea < 30~35% 인걸 지표로 본다고 합니다.
+73. 다음과 같은 체액, 전해질 , 산염기 균형 이상이 동시에 발생시 가장 먼저 교정해야 하는 소견은?
+① Hypernatremia
+② Volume depletion
+③ Metabolic acidosis
+④ Metabolic alkalosis
+⑤ Hypokalemia
+답 : ②
+풀이 : 매번 기출되는 王마입니다. 항상 가장 먼저 교정해야하는 소견은 Volume depletion!!!
+74. 다음중 Effective Circulating volume이 증가한 경우는?
+① Vomiting
+② Sepsis
+③ Congestive Heart Failure
+④ Diarrhea
+⑤ Acute glomerulonephritis
+답 : ⑤
+풀이:
+- Volume loss : Vomiting, Diarrhea 이므로 ①, ④ 는 정답이 될 수 없어요.
+- Sepsis : 전체 Volume은 유지되지만, 간질로 혈액이 빠져나가면서 부종이 발생하고 결국 혈관용적(IVV)는 줄어들게되어 Effective circulating volume은 감소
+- Volume expansion : CHF (Congestive Heart Failure), LC(liver cirrhosis), NS(Nephrotic syndrome), Acute Glomerulonephritis.
+CHF, LC, NS : 전체 Volume은 커지지만 부종발생하면서 IVV는 줄어듬. 때문에 Effective circulating volume은 감소!
+Acute GN : 전체 Volume도 커지고, 부종도 발생하지만 IVV도 상승. 신장에서 계속해서 나트륨과 물을 배설시키지 않기 때문입니다. 따라서 Effective circulating volume 상승!
+77. SIDAH 진단에 도움이 되는 다음 소견 중 틀린 것은?
+① Urine Osmolality > 100 mosm
+② Urine Na concentration < 20mEq/L
+③ Euvolemia 상태
+④ Hypouricemia
+⑤ Plasmaosmolality < 275 mosm
+답 : ②
+SIDAH의 4가지 임상특징
+- Hypotonic hyponatremia (Plasma osmolality <275)
+- Euvolemia
+- High urine osmolality
+- High urine Na 농도 (U.Na >40mEq/L)
+따라서 답은 ②
+보기 ④는 혈장삼투압이 낮아지므로 혈장 내 uric acid의 농도도 낮아져 Hypouricemia(<4mg/dl)도 SIDAH의 맞는 소견입니다..확실하게 틀린 것은 ②
+<2013 기출>
+83. 45세 남자 환자가 급성 신부전 진단 하 응급실로 내원하였다. 환자는 내원 시 소변양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+정답: ②
+해설: 관련내용 15 page
+이뇨제를 먹고 Na+가 1%이상 나오면 urea로 판단합니다. 기출 문제 중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용합니다.
+91. 다음 중 일반적으로 신장 조직검사가 필요하지 않는 경우는?
+① 20년 지속된 당뇨병성 신증에서의 신기능 장애
+② 5주간 지속되는 급속 신부전 상태
+③ 성인에서 발생한 신증후군
+④ 신장 이식환자에서 발생한 급성 신부전
+⑤ SLE 환자에서 발생한 심한 단백뇨
+답 : ①
+해설 : 관련내용 18 page
+신조직검사가 필요하지 않은 경우는 당뇨병성 신증일 때입니다. indication을 외우지 마시고 필요 없는 경우와 contraindication을 외워주세요.
+Indication of renal biopsy
+1) RPGN without serologic diagnosis
+2) nephrotic syndrome without obvious cause
+: especially in adult
+3) SLE with renal involvement
+4) unexplained renal failure of any cause with immunosuppressive therapy
+5) unexplained proteinuria below the nephrotic range to exclude nephrosis in evolution
+: proteinuria > 1g/24 hrs or reduced GFR
+6) renal transplant with acute and chronic renal failure
+신조직검사가 필요하지 않은 두 가지 경우
+➊ CRF with small kidney, ➋ classic diabetic nephropathy
+<2012년 기출>
+12-90) 현미경적 혈뇨로 내원한 환자에서 원인이 사구체질환으로 추정 시 가장 도움이 되는 소견은?
+① 24시간 단백뇨 310mg/day
+② Urine blood clot (+)
+③ History of fresh colored gross hematuria
+④ RBC cast (+)
+⑤ RBC dysmorphism (20%)
+정답: ④
+해설: 관련내용 4 page
+- Diagnostic of GN : Hematuria(혈뇨) 이면서,
+- dysmorphic RBC
+- RBC cast(+)
+- proteinuria > 500mg/dL
+12-91) Ccr을 평가하는 Cockcroft-Gault formula 공식은?
+① Ccr=(140-age) x body weight / (72 x Scr)
+② Ccr=(140-body weight) x age / (72 x Scr)
+③ Ccr=(120-age) x body weight / (62 x Scr)
+④ Ccr=(120-body weight) x age / (62 x Scr)
+⑤ Ccr=(120-Scr) x age / (62 x body weight)
+정답: ①
+해설: Creatinine clearance 구하기
+(1) Ccr by plasma and urine Cr, urine volume
+(2) Cockcroft-Gault formula
+: Ccr=(140-age) x body weight / (72 x Scr)
+→ 여기에다 여자인 경우에는 0.85를 곱해준다
+12-92) 다음 질환 중 Serum complement의 농도 변화가 없는 질환은?
+① Active SLE
+② PSGN
+③ IgA nephropathy
+④ Endocarditis
+⑤ Shunt nephritis
+정답: ③
+해설: 관련내용 17 page
+low C level in (complement 떨어지는 질환)
+⇒ active SLE, PSGN, endocarditis, MPGN, cryoglobulinemia, shunt nephritis,
+GN associated with visceral abscess
+12-93) 다음 질환 중 RBC cast, dysmorphic RBC(80%), 24시간 뇨단백 1.2g/day 소견이 나타날 수 있는 가장 가능성이 큰 질환은?
+① PSGN
+② MCNS
+③ Diabetic nephropathy
+④ MGN
+⑤ FSGS
+정답: ①
+해설: 관련내용 20 page
+Nephritic syndrome
+- is a Glomerulonephritis(AGN)
+- glomerulus에 inflammation이 일어나 permeability가 증가 원인
+- AGN의 원형(prototype)은 PSGN
+- AGN이 necrotizing crescentic GN과 빠르고 비가역적인 신장 기능 장애를 동반하면 RPGN
+Nephrotic syndrome
+- FSGS, MGN, MCNS, MPGN, diabetic nephropathy, amyloidosis, SLE
+12-94) 다음 중 신장 조직검사가 일반적으로 진단에 도움이 되지 못하는 경우는?
+① RPGN
+② Diabetic nephropathy with retinopathy, neuropathy
+③ SLE
+④ NS in adult
+⑤ Renal transplant with AKI
+정답: ②
+해설: 관련내용 18 page
+신조직검사가 필요하지 않은 경우는 당뇨병성 신증일 때입니다. indication을 외우지 마시고 필요 없는 경우와 contraindication을 외워주세요.
+Indication of renal biopsy
+1) RPGN without serologic diagnosis
+2) nephrotic syndrome without obvious cause
+: especially in adult
+3) SLE with renal involvement
+4) unexplained renal failure of any cause with immunosuppressive therapy
+5) unexplained proteinuria below the nephrotic range to exclude nephrosis in evolution
+: proteinuria > 1g/24 hrs or reduced GFR
+6) renal transplant with acute and chronic renal failure
+신조직검사가 필요하지 않은 두 가지 경우
+➊ CRF with small kidney, ➋ classic diabetic nephropathy
+<2011년 기출>
+11-58) 육안적 혈뇨를 주소로 내원한 환자에서 glomerulonephritis를 의심하는 소변검사 소견 중 적합하지 않는 소견은?
+① Proteinuria 2.5g/day
+② RBC dysmorphism 80%
+③ Blood clot (+) ④ RBC cast (+)
+⑤ RBC 50-100/HPF
+정답: ③
+해설: 관련내용 4 page
+blood clot이 나왔다는 것은 postrenal 문제로, 절대 신장문제가 아니란 것을 알 수 있습니다.
+11-59) 다음 신기능 검사 중 GFR 측정에 가장 정확한 검사는?
+① Urine Cr X urine volume / plasma Cr
+② Inulin clearance
+③ Serum clearance level
+④ Cockcroft gault formula
+⑤ Serum cystatin C level
+정답: ②
+해설: 관련내용 9 page
+GFR 측정에 가장 정확한 검사는 Inulin clearance
+11-60) 다음 중 경피적 신장 조직 검사의 금기 사항 중 틀린 것은?
+① 검사에 비협조적인 경우
+② Single kidney
+③ High blood pressure 170/130 mmHg
+④ Acute glomerulonephritis with edema
+⑤ Platelet count 40,000/㎕
+정답: ④
+해설: 관련내용 18 page
+Contraindication of percutaneous renal biopsy
+: uncooperative 환자협조 없을 때
+: kidney 한 개만 있을 때
+: bleeding disorder 일 때
+: uncontrolled hypertension (diastolic Pr > 90 mmHg)
+11-61) 신증후군의 진단에 가장 중요한 소견은?
+① Heavy proteinuria
+② Generalized edema
+③ Hypercholesterolemia
+④ Hypoalbuminemia
+⑤ Hypertriglyceridemia
+정답: ①
+해설:
+nephrotic SD 가장 중요한 검사소견은 heavy proteinuria이고,
+nephritic SD 경우는 hematuria with RBC cast입니다.
+<2010 기출>
+10-24) Nephrotic syndrome의 소견 중 진단에 가장 중요한 소견은?
+① WBC cast ② RBC cast
+③ Heavy proteinuria ④ Generalized edema
+⑤ Hyperlipidemia
+정답: ③
+해설:
+nephrotic SD 가장 중요한 검사소견은 heavy proteinuria이고,
+nephritic SD 경우는 hematuria with RBC cast입니다.
+10-27) Rapid progressive GN을 유발하는 가장 흔한 신장 조직검사 소견은?
+① GBM thickening
+② Focal segmental sclerosis
+③ Crescentic GN
+④ Mesangial proliferative GN
+⑤ Foot process fusion
+정답: ③
+해설: RPGN의 가장 중요한 소견은 crescentic GN입니다.
+10-28) Serum Cr 3.3mg/dl, 소변량 감소로 내원한 환자에서 신부전의 초기 감별진단에 가장 좋은 검사법은?
+① Sonogram ② abdominal CT with contrast dye
+③ IVP ④ KUB
+⑤ Angiogram with dye
+정답: ①
+해설:
+prerenal 문제일 경우, lab결과로 확인하고, renal 문제와 postrenal 문제는 초음파로 확인합니다.
+10-29) 다음 질환 중 혈중 complement level이 정상인 질환은?
+① SLE ② shunt nephritis
+③ PSGN ④ MPGN
+⑤ FSGN
+정답: ⑤
+해설: 관련내용 17 page
+low C level in (complement 떨어지는 질환)
+⇒ active SLE, PSGN, endocarditis, MPGN, cryoglobulinemia, shunt nephritis,
+GN associated with visceral abscess
+10-33) 급성 신부전의 가장 흔한 원인은?
+① Acute GN
+② Ischemic ATN
+③ Toxic ATN
+④ Volume depletion
+⑤ BPH
+정답: ④
+해설: 관련내용 22 page
+pre & renal& post 별로 각기 다른 원인이 있지만 그중 m/c은 Volume depletion
+10-39) 급성 신부전으로 내원한 환자에서 신전성과 신성원인의 감별진단에 이용되는 가장 효과적인 검사는?
+① FeNa ② Urine Na
+③ Urine BUN/Cr ratio ④ Urine Cl
+⑤ Urine osmolarity
+정답: ①
+해설:
+pre-renal과 renal 원인을 감별진단에 이용되는 가장 효과적인 검사는 FeNa라고 합니다.
+10-40) 만성 신부전을 의심하는 소견 중 가장 중요한 소견은?
+① Bilateral small kidney ② Severe anemia
+③ Renal osteodystrophy
+④ Peripheral neuropathy
+⑤ Hypocalcemia
+정답: ①
+해설: 관련내용 10 page
+sono를 보면 전반적으로 하얗게 보이는 것과, 신장의 크기가 8cm 이하로 줄어드는 것으로 CRF를 진단할 수 있다고 설명하셨습니다. 보기에는 small kidney만 있으므로 답은 ①
+10-47) 60세 남자환자로 blood clot을 동반한 육안적 혈뇨의 진단을 위해 시행한 IVP, sonogram 검사가 정상인 경우, 다음으로 시행하여야 할 검사법은?
+① RBC cast 검사
+② 24 hours urine protein
+③ Bladder cystoscopy
+④ Microalbuminemia 검사
+⑤ Renal angiography
+정답: ③
+해설: 관련내용 5 page
+flow chart를 보면 알 수 있듯이, IVP와 sonogram 다음에는 반드시 cystoscopy를 해봐야합니다.
+10-48) 다음 중 serum Na=142, serum Cl=115, HCO3=20mEq/L의 검사소견을 보일 수 있는 질환은?
+① diabetic ketoacidosis ② uremic acidosis
+③ lactic acidosis ④ diarrhea
+⑤ salicylate intoxication
+정답: ④
+10-50) Ccr측정을 위해 사용되는 Cockcroft Gault formula 계산을 위해 필요한 사항이 아닌 것은?
+① 환자의 나이 ② 환자의 몸무게
+③ 환자의 BUN 농도 ④ 환자의 Scr 농도
+⑤ 환자의 성별
+정답: ③
+해설: 관련내용 16 page
+Cockcroft Gault formula:
+Ccr = (140-age) × Bwt / Pcr × 72
+(여성의 경우 ×0.85)
+10-108) 30세 남자가 3일전부터 혈뇨와 RBC cast, proteinuria 3+, 신기능저하와 부종을 주소로 내원하였다. 이 환자에 속하는 증후군을 고르시오.
+① acute nephritic SD
+② nephrotic SD
+③ chronic glomerulonephritis
+④ RPGN
+⑤ asymptomatic urinary abnormalities
+정답: ①
+해설:
+RBC cast로 nephritic SD임을 알 수 있습니다.
+<2010 이전 기출>
+08-10) 다음 중 사구체 여과율을 가장 정확하게 측정할 수 있는 방법은?
+① Serum creatinine ② Creatinine clearance
+③ BUN ④ FeNa
+⑤ Inulin clearance
+정답: ⑤
+해설:
+GFR 측정에 가장 정확한 검사는 Inulin clearance
+08-19) Nephritic syndrome의 소변 검사실 소견 중 가장 중요한 소견은?
+① WBC cast ② RBC cast
+③ Heavy proteinuria ④ Eosinophilia
+⑤ Blood clot
+정답: ②
+해설: nephrotic SD의 가장 중요한 검사소견은 heavy proteinuria, nephritic SD의 경우는 hematuria with RBC cast입니다.
+08-22) 건강 검진에서 Urine dipstick으로 발견된 단백뇨에 대한 evaluation을 위해 다음 단계로 시행하는 검사는?
+① Renal sonogram ② 24 hours urine protein
+③ BUN, Scr 측정 ④ microalbuminemia 검사
+⑤ IVP
+정답: ②
+해설: 관련내용 8 page
+dipstick 검사를 한 다음에는 24 hours urine protein을 해봐야합니다.
+08-24) 다음 질환 중 혈중 complement level이 정상인 질환은?
+① SLE ② IgA nephropathy
+③ PSGN ④ MPGN
+⑤ shunt nephritis
+정답: ②
+해설:
+low C level in (complement 떨어지는 질환)
+⇒ active SLE, PSGN, endocarditis, MPGN, cryoglobulinemia, shunt nephritis,
+GN associated with visceral abscess
+07-39) 20세의 남자가 소변검사에서 단백뇨 소견으로 내원하였다. 검사상 환자는 단백뇨 외에는 이상소견이 없었으며, 24시간 urine protein의 양은 600mg이었다. 다음으로 검사해야 할 것은?
+① IVP
+② fractional excretion of 24hrs proteinuria
+③ Renal biopsy ④ Renal sonogram
+⑤ Renal angiogram
+정답: ②
+해설: 관련내용 8 page
+07-36) Acute glomerulonephritis 진단에 가장 중요한 소견은?
+① Azotemia ② Urine protein(+++)
+③ Urine WBC(+), WBC cast(+)
+④ Urine RBC(+), RBC cast(+)
+⑤ Diabetic nephropathy
+정답: ④
+해설: 관련내용 20 page
+AGN은 hematuria, RBC cast, dysmorphic RBC, proteinuria등이 보이는데, 가장 중요한 것은 역시 RBC cast입니다.
+07-41) 다음 사구체 질환 중 serum complement가 감소할 수 있는 질환은?
+(가) PSGN (나) SLE
+(다) cryoglobulinemia (라) shunt nephritis
+① 가, 나, 다 ② 가, 다 ③ 나, 라
+④ 라 ⑤ 가, 나, 다, 라
+정답: ⑤
+해설:
+low C level in (complement 떨어지는 질환)
+⇒ active SLE, PSGN, endocarditis, MPGN, cryoglobulinemia, shunt nephritis,
+GN associated with visceral abscess
+07-44) 60세 남자환자가 수일 전부터 발생한 소변량 감소로 응급실로 내원하였다. 환자는 하복부 불쾌감을 호소하고, 응급혈액 검사 상 BUN/Cr이 40/2.5 이었다. 다음 단계로 검사해야 할 것은?
+① Renal sonogram ② IVP
+③ Bladder catheterization ④ Renal biopsy
+⑤ Fluid challenge test
+정답: ①
+해설: oliguria의 3 major cause가 pre-renal, renal, post renal 병변인데 이것은 Renal sonogram으로 감별 가능합니다.
+<주관식>
+작년엔 주관식 없었던 듯하나 문제 보존을 위해 남겨둡니다.
+05-주) ARF와 CRF의 D/D에 중요한 검사소견 하나를 쓰시오.
+⇒ Renal sonogram으로 감별가능, CRF의 경우 신장이 하얗게 보이고 크기가 8cm 이하로 줄어든 것을 관찰할 수 있다.
+06-주) 만성 신부전의 진단에 가장 좋은 영상 진단법과 그 소견은?
+⇒ Ultrasonogram, bilateral reduced renal size
+06-주) acute renal failure의 3가지 병태 생리학적인 원인 중 가장 흔한 원인은?
+⇒ prerenal cause
+05-주) dipstick 검사로 proteinuria 검출시, 다음 단계 검사법 2개를 쓰시오.
+⇒ 24 hour urine protein & UPEP
+해설: 관련내용 8 page
+답이 학습부마다 다르네요. 어떤 해에는 위의 답이 맞다고 나와있고, 어떤 해의 답은 “24 hour urine protein & dipstick for microalbuminemia” 라고 나와 있습니다.. 각자 8page 참고하셔서 생각해보세용
+05-주) Nephrotic SD와 Nephritic SD의 가장 중요한 검사소견의 차이는?
+⇒ Nephrotic SD : heavy proteinuria
+Nephritic SD : hematuria with RBC cast
+[13 이전 기출]
+86. Serum osmolality 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+답 : ①
+해설 : plasma Na 농도가 Plasma osmolality를 결정한다.
+88. 다음 질환 중 ECF volume 은 증가하나 ECBV 은 감소하는 경우는?
+① Vomiting
+② Congestive heart failure
+③ Sepsis
+④ Diarrhea
+⑤ Acute glomerulonephritis
+답 : ②
+해설 : 심부전이 발생하면 심장이 혈액을 정맥에서 동맥으로 제대로 내보내지 못하여 정맥압과 모세혈관압이 오르고 모세혈관 여과가 늘어난다. 동시에 동맥압이 낮으므로 신장에서의 염과 수분 배설의 감소로 혈액 부피가 증가될 뿐 아니라 모세혈관 정수압도 더욱 증가되어 부종이 악화되는 결과를 초래한다. 즉 ECF의 volume은 증가하나 ECBV는 감소하게 된다.
+94. 원인이 불분명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+① 10% D/W
+② 3% saline
+③ plasma
+④ normal saline
+⑤ 5% D/W
+해설
+Fluid Therapy
+0.9% Normal saline
+Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않습니다. 그래서 D/W와 달리 100% ECF 에만 들어갑니다.
+그래서 vomiting, diarrhea 일땐 5% D/W 보다는 Normal saline을 사용하는게 더 좋습니다.
+답 : ④
+64. 다음 체액, 산염기 균형 이상 중 진단에 이학적 감사가 가장 중요한 것은?
+① Hyponatremia
+② Volume depletion
+③ Hyperkalemia
+④ metabolic alkalosis
+⑤ metabolic acidosis
+해설 : ★ Volume depletion (: 모든 종류의 체액불균형 중에서 가장 응급입니다.)계속 나오고있는 기출이예요><!!!
+답 : ②
+66. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한
+가장 효과적인 수액제제는?
+① 5% D/W
+② 10% D/W
+③ 3% NaCl solution
+④ 0.9% NaCl solution
+⑤ Plasma
+해설
+0.9% Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않는다. 그래서 D/W와 달리 100% ECF 에만 들어간다. 그래서 vomiting, diarrhea 일 땐 5% D/W 보다는 Normal saline을 사용하는 게 더 좋다.
+답 : ④
+71
+Hyperkalemia의 치료 시 사용되는 다음 약제 중 작용기전이 전혀 다른 것은?
+① Insulin
+② Sodium bicarbonate
+③ Calcium gluconate
+④ Diuretic
+⑤ Exchange resin
+답 : ③
+77. 다음 체액, 산염기 균형 이상 중 진단에 이학적 감사가 가장 중요한 것은?
+① Hyponatremia
+② Volume depletion
+③ Hyperkalemia
+④ metabolic alkalosis
+⑤ metabolic acidosis
+해설
+★ Volume depletion (: 모든 종류의 체액불균형 중에서 가장 응급입니다.) 24P의 64번과 같은 문제네요. 계속 기출되는 것을 알 수 있겠죠!!! 이건 무조건 나올듯이요.
+답 :　②
+80. 심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생시 체액 보충을 위한 가장 효과적인 수액제제는?
+① 5% D/W
+② 10% D/W
+③ 3% NaCl solution
+④ 0.9% NaCl solution
+⑤ Plasma
+해설
+0.9% Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않는다. 그래서 D/W와 달리 100% ECF 에만 들어간다. 그래서 vomiting, diarrhea 일 땐 5% D/W 보다는 Normal saline을 사용하는 게 더 좋다.
+답 : ④
+82. 다음 질환들 중 volume expansion이 발생하는 기전이 다른 한가지 질환은?
+1) Acute glomerulonephritis
+2) Rt. heart failure
+3) Lt. heart failure
+4) Nephrotic syndrome
+5) Liver cirrhosis
+해설
+(1) Overfilling theory(Hypervolemia with ECV↑)
+: AGN. 몸상태와 상관없이 계속 Na를 재흡수하므로 IVV증가, ISV도 증가
+(2) Underfilling theory(Hypervolemia with ECV↓)
+: CHF, LC, NS의 경우 Na가 IVV로 들어오는 족족 ISV로 이동하므로 IVV는 감소하고 ISV는 증가, IVV가 감소하므로 Na재흡수기전은 지속되어 악순환이 일어남
+답 : ①
+학습부 문제
+1. 대사성 염기혈증의 가장 흔한 임상적 원인은?
+① Diarrhea
+② Methanol poisoning
+③ Vomiting
+④ Salicylate poisoning
+⑤ Hyperaldosteronism
+1해설
+Vomiting은 위산을 토하므로 산이 부족해져 M.alkalosis를 일으키는 대표적 원인
+(이 부분은 다음 부분에 해당하는 부분이예요ㅠㅠ)
+답: ③
+2. 세포내 부피변화에 영향을 주는 가장 중요한 인자는? (2번이나 출제)
+① 혈청 소듐 농도
+② 혈정 소듐 개수
+③ 혈청 알부민 농도
+④ 혈청 알부민 개수
+⑤ 세포막의 투과성
+2해설
+ICF의 부피변화는 Na+의 농도, ECF는 Na+의 양!
+답: ①
+3. 체액의 부피 조절의 자극으로서 작용하는 가장 중요한 인자는? (2번이나 출제)
+① ICF volume
+② Effective circulating volume
+③ ECF volume
+④ Interstitial fluid volume
+⑤ Intravascular volume
+3해설
+EABV(Effective Arterial Blood Volume)=ECV에서 volume을 인지하고 자극한다.
+답: ②
+4. 체외로의 체액소실이 없이 발생하는 volume depletion의 원인 질환 중, vascular space에서 interstitial space로 체액이동이 되는 질환은?
+① Acute pancreatitis
+② Bowel infarction
+③ Noncardiogenic pulmonary edema
+④ Acute myocardial infarction
+4해설
+체액소실이 없는데도, volume depletion에 들어간다는 말은, relative hypovolemia 즉, 실제로는 normal이거나, hypervolemia이지만, ECF volume만 감소하여 감소된 것처럼 느끼는 상태를 말한다. 이에는 vasodilation된 경우와, edema가 일어나는 2가지 경우가 있는데, vasodilation에는 sepsis나 염증반응이 있고, edema가 일어나는 질환에 심장관련질환(CHF), LC, NS이 있다.
+답: 모두 해당
+5. 환자에서 다발성으로 다음 질환이 동시에 발생시 가장 먼저 치료해야 할 사항은? (2번이나 출제)
+① 대사성 염기혈증
+② 대사성 산혈증
+③ 저나트륨혈증
+④ Volume depletion
+⑤ 부종
+5해설
+Volume depletion을 가장 먼저 치료해야 한다고 교수님이 강조하셨죠. 14 P마이며 왕마입니다.
+답: ④
+6. 급성 신부전으로 내원한 환자에서 이뇨제를 사용중인 경우 감별진단에 이용되는 가장 효과적인 검사는?
+① FENa
+② Urine Na
+③ FEUrea
+④ Urine Cl
+⑤ U. osmolarity
+6해설
+FENa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FEUrea를 이용하는 것이 가장 효과적이다.
+답: ③
+7. 다음 질환 중 Volume expansion의 기전이 다른 질환은?(2번이나 출제)
+① Liver cirrhosis
+② Right Heart failure
+③ Nephrotic syndrome
+④ Acute Glomerulonephritis
+⑤ Left heart failure
+7해설
+82해설과 동일
+(1) Overfilling theory(Hypervolemia with ECV↑)
+: AGN. 몸상태와 상관없이 계속 Na를 재흡수하므로 IVV증가, ISV도 증가
+(2) Underfilling theory(Hypervolemia with ECV↓)
+: CHF, LC, NS의 경우 Na가 IVV로 들어오는 족족 ISV로 이동하므로 IVV는 감소하고 ISV는 증가, IVV가 감소하므로 Na재흡수기전은 지속되어 악순환이 일어남
+답: ④
+8. 다음 Volume excess를 일으키는 질환 중 Volume excess의 발생 기전이 다른 한가지 질환은?
+① Primary aldosteronism
+② Acute glomerulonephritis
+③ Nephrotic syndrome
+④ Right heart failure
+⑤ Left heart failure
+8해설
+복원이 잘못 된 듯 합니다. ①, ②는 Kidney origin의 Primary sodium retension에 의해 발생하고, ③, ④, ⑤는 secondary sodium retension으로 발생합니다.
+답 : ①, ②
+◇ 출처미상 문제들
+1번[06]
+Diarrhea로 인한 Volume depletion시 치료에 가장 무난하게 사용될 수 있는 수액제제 한 가지는?
+답 : Normal saline
+Vol. depletion 시 어떤 수액을 줄지는 손실액의 특성에 따라 다르지만 보통 Fist choice, N/S
+2번[07]
+Volume depletion시 치료로 사용되는 수액제재의 설명 중 옳은 것은?
+가. 5% D/W solution 투여는 Intracellular volume을 효과적으로 증가시키는 수액제제이다.
+나. Vomiting, Diarrhea 등으로 인한 Volume loss시 주로 사용되는 수액제제는 Na가 포함된 Saline solution이다.
+다. Blood는 Intravascular volume 증가에 효과적인 수액이다.
+라.Albumin containing solution은 주로 Intracellular volume depletion시 효과적으로 사용되는 수액이다.
+답 : 가, 나, 다
+라. Albumin은 Intracellular volume을 감소시키기 위해 사용합니다.
+3번[06]
+Serum Na 140mEq/L, Measured serum osmolality 300mmol인 경우 가능한 원인은?
+가. Hyperglycemia 나. Methanol use 다. Mannitol use
+라. Ethanol use
+답 : 나, 라
+Serum Osmolality가 300mmol인 것으로 보았을 때 Effective 또는 Ineffective osmolarity가 들어온 것으로 생각 할 수 있는데 Na의 삼투농도는 정상인 것으로 보아 ICF, ECF간 물의 이동이 일어나지 않았음을 유추할 수 있습니다. 따라서 물의 이동을 일으키지 않는 Ineffective osmolality를 고르면 됩니다.
+4번[06]
+Hyponatremia 치료 시 나타날 수 있는 ODS의 예방을 위한 가장 좋은 방법은?
+답 : Na을 0.5mEq/L/hr의 속도로 천천히 투여
+ODS란 Adaptation이 이미 진행된 Brain에 Na을 급속 투여 시 발생하는 것이므로 Brain cell shrinkage가 일어나 지 않도록 천천히 투여합니다.
+5번[10]
+의식장애를 호소한 환자에서 Serum Na농도가 120mEq/L, Serum osmolality 240mosmol/L 시 감별진단을 위해 다음 단계로 검사해야할 사항은?
+① U. osmolality ② U. K lever ③ U. Cl level ④ State of ECFV ⑤ U. Na level
+답 : ①
+[Hyponatremia 진단 순서]
+S. Na -> S. osmolality -> U. osmolality -> ECFV
+6번[08]
+환자에서 Serum Na 농도가 120mEq/ L시 다음 단계로 검사해야 할 내용은?
+① U. osmolality ② U. K lever ③ P. osmolality ④ State of ECFV ⑤ U. Na level
+답 : ③
+[Hyponatremia 진단 순서]
+S. Na -> S. osmolality -> U. osmolality -> ECFV
+7번[03]
+Hyponatremia의 감별 진단에 중요한 Physical examination은?
+답 : ECF volume 확인
+감별진단 시 시행되는 Physical examination은 ECF vol.을 파악하기 위함이며 Vol. 상태를 통해 원인질환을 감별할 수 있습니다.
+Physical exam
+Vol. state
+원인질환
+Dry mouth, Skin turgor, Dehydration
+Hypovolemia
+Vomiting, Diarrhea, Diuretics(thiazide)
+Edema
+Hypervolemia
+CHF, LC, NS
+Euvolemia
+SIADH, Primary polydipsia, CRI
+8번[05]
+Hyponatremia 또는 Hypernatremia에 의한 증상은 주로 [ ] 증상이며 치료 시 가장 중요한 것은 염분을 투여하는 [ ] 이다.
+답 : CNS, 속도
+9번[06]
+Serum Na 115mEq인 환자가 내원 시 감별 진단을 위해 다음 단계에서 해야 할 검사와 이학적 소견은?
+답 : 다음 단계검사 : S. osmolality 측정, 이학적 소견 : CNS 증상(Stupor, Seizer, Coma)
+S. Na < 120mEq/L 상태일 때, Brain cell이 Swelling 되면서 Stupor, Seizure, Coma이 발생합니다.
+10번[10]
+SIADH의 소견 중 틀린 것은?
+① S. Na 128mEq/L ② U. Na 60mEq/L ③ P. osmolality 260mosm ④ Edema ⑤ Hypouricemia
+답 : ④
+Edema가 아니라 Euvolemia입니다. 또한 진단 기준으로 Hypourecemia( <4mg/dL)가 있습니다.
+SIADH의 네 가지 임상특징 반드시 기억!
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity
+4. High urine Na 농도 (U. Na > 40mEq/L)
+Criteria for the diagnosis of SIADH
+1. Decreased plasma osmolality ( < 275 mosm)
+2. Inappropriate urinary concentration
+- U. osm > 100 mosm with normal renal function
+3. Elevated urinary sodium excretion (U. Na > 40)
+4. Clinical euvolemia - Absence of sign of hypovolemia
+5. Absence of other potential cause of euvolemic hypoosmolality
+-Hypothyroidism, Hypocortisolism, Diureticuse
+6. Others finding : Hypouricemia( <4mg/dL)
+11번[06]
+SIADH의 임상 소견 중 틀린 것은 ?
+① S. Na 120mEq/L ② U. Na 4mEq/L ③ S. Cr 1.2mg/dL ④ S. uric acid 4 mg/dL
+⑤ S. osmolality 250 mosmol
+답 : ②
+③번은 인터넷 검색을 해보니 SIADH 때 S. Cr은 Low normal serum creatinine 상태를 유지한다고 합니다. 정상범위가 0.5 – 1.5mg/dL 임을 감안했을 때 낮은 수치는 아니지만 틀린 답이라 할 수는 없을 것 같습니다.
+12번[06]
+SIADH에서 나타날 수 있는 특징적인 Urine chemistry 소견은?
+답 : U. osmolality 100mosm 이상으로 증가, U sodium 40 mEq/L 이상의 Natriuresis
+13.번[05]
+SIADH 소견 중 아닌 것은?
+① S. Na 150mEq/L ② S. osmolality 250mEq/L ③ U. Na 80mEq/L
+④ S Cr 1.3/dL ⑤ blood Pressure 110/70mmHg
+답 : ①
+SIADH는 Hyponatremia를 유발하기 때문에 ①번은 틀립니다.
+14번[03]
+SIADH 의 임상적 특징을 기술하시오(4가지 이상)
+답 :
+SIADH의 네 가지 임상특징 반드시 기억!
+1. Hypotonic hyponatremia ( P. osm. < 275 mosm.)
+2. Euvolemia
+3. High urine osmolarity
+4. High urine Na 농도 (U. Na > 40mEq/L)
+15번[05]
+SIADH의 가장 중요한 원인 한 가지와 소변 검사 상 나타나는 중요한 소견 한 가지는?
+답 : Lung cancer, Natriuresis
+16번[07]
+Hyponatremia의 치료에 관한 다음 사항 중 옳은 것은?
+가. 치료 시 가장 주의해야 하는 것은 급격하게 혈중 Na 농도를 상승시키지 말아야 하는 점이다.
+나. 치료 시 S. Na 농도 목표는 120~125mEq/L 정도이다.
+다. ODS는 Malnutrition, Alcholism 환자에서 흔하다.
+라. Acute시 S. Na 120mEq/L 이하인 경우는 즉각적인 치료가 필요하다.
+답 : 가, 나, 다, 라
+17번[08]
+다음 중 Potassuium을 세포 외에서 세포 내로 이동시키는데 가장 중요한 인자는?
+① Beta antagonist ② Alpha agonist ③ M. acidosis ④ Insulin
+⑤ Hypertonicity
+답 : ④
+K를 ICF로 이동시키는 인자 : Insulin, Beta-agonist, M. alkalosis, alpha-antagonist
+18번[06]
+TTKG는 무엇을 보는 검사법인가?
+답 : Kidney의 K 배설 장애 확인
+TTKG는 소변과 혈장의 K 농도 차를 이용해 알도스테론 작용의 유무를 판별하는 값입니다. TTKG의 증가는 알도스테론 작용으로 인한 K 배출의 증가를 의미합니다.
+19번[07]
+TTKG에 관한 설명 중 옳은 것은?
+가. Hyperkalemia 시 5 이하인 경우는 Aldosterone 작용의 감소를 의미한다.
+나. TTKG는 K in collecting duct lumen/Plasma K 비율이다.
+다. Hypokalemia 시 4 이상인 경우는 Increased distal K secretion을 의미한다.
+라. Proximal tubule의 K secretion을 나타내는 수치이다.
+답 : 가, 나, 다
+라에서 Proximal tubule이 아닌 Collecting duct입니다.
+TTKG(TransTubular K concentration Gradient)
+TTKG는 소변과 혈장의 K 농도 차를 이용해 알도스테론 작용의 유무를 판별하는 값입니다. TTKG의 증가는 알도스테론 작용으로 인한 K 배출의 증가를 의미합니다.
+(공식은 외울 필요 없고 의미만 알면 됩니다)
+상태
+TTKG 범위
+정상 S. K농도 상태
+TTKG 8-9
+Hyperkalemia 상태
+알도스테론 작용 O
+TTKG > 10
+알도스테론 작용 X
+TTKG < 7
+Hypokalemia 상태
+알도스테론 작용 O
+TTKG < 3
+알도스테론 작용 X
+TTKG > 4
+20번[07]
+Hypokalemia의 치료에 대한 설명 중 옳은 것은?
+가. Potassium은 시간당 50~100mEq/L이상 빠른 시간에 공급한다.
+나. Potassium은 하루 200~250mEq/L 이상은 가급적 사용하지 않는다.
+다. Potassium 투여속도 조절은 환자의 심전도 소견이 중요하다.
+라. Potassium chloride는 수액에 희석하여 주사하고 직접 정맥으로 주사해서는 안 된다.
+답 :나, 라
+가. 시간당 20이상 넘기지 않습니다.
+나. 맞음
+다. 정확히는 모르겠습니다. 책을 찾아봐도 정확히 나오지는 않았지만 Potassium의 투여 속도 자체를 결정하는 인자를 찾기가 쉽지 않네요.
+라. 맞음
+21번[08]
+Serum K 7.2mEq/L로 내원한 환자에서 심전도 검사 상 이상 소견이 있을 시 가장 먼저 투여해야 할 약제는 ?
+① Diuretics ② Insulin ③ Calcium ④ Beta agonist ⑤ Sodium bicarbonate
+답 : ③
+Hyperkalemia 응급 치료 3단계
+1. 먼저 심장리듬부터 회복!
+EKG change, K > 7 mEq/L 일 때 Calcium 투여
+2. Insulin 투여
+(투여 시 급격한 혈당 감소를 방지하기 위해 Glc 같이 투여합니다)
+3. Albuterol inhalation
+22번[03]
+Hyperkalemia의 치료 시 사용되는 약제 중 혈중 K 농도에는 영향을 주지 않는 약제는?
+답 : Calcium gluconate
+23번[03]
+Hyperkalemia의 치료에 사용되는 약제를 분류하고 각각 사용되는 약제를 기술하시오.
+답 :
+1. Ca gluconate : EKG change, K > 7 mEq/L 일 때
+2. Insulin + Glucose or beta-agonist : Cell 안으로 K+을 넣어줌
+3. Albuterol(Diuretics) : 신장을 통한 K 배출
+24번[05]
+신장이 산 염기 대사에 관여하는 가장 중요한 기전은 bicarbonate의 [ ] 와 [ ]이다.
+답 : Reabsorption, Regeneration
+25번[10]
+다음 중 S. Na 142, S. Cl 115, S. HCO3 20mEq/L의 검사 소견을 보일 수 있는 질환은?
+① Diabetic Ketoacidosis ② Uremic acidosis ③ Lactic acidosis ④ Diarrhea
+⑤ Salicylate intoxication
+답 : ④
+♣AG를 이용하는 문제로 AG값은 7입니다. normal value는 8-12이지만, 문제를 풀기위해 정상으로 간주합니다. 4번을 제외한 나머지 상황은 전부 AG가 증가하는 경우들의 예입니다.
+26번[11]
+S. Na 120mEq/L 인 환자에서 원인 질환 감별을 위한 단계적 검사의 순서로 가장 적합한 것은?
+① S. AG - P. osmolality - ECF volume
+② P. osmolality - U. osmolality - ECF volume
+③ U. osmolality - ECF volume - P. osmolality
+④ S. osmolal gap - U. osmolality - ECF volume
+⑤ TTKG - ECF volume - U. osmolality
+답 : ②
+♣ 학습부 7p에 그림을 보면 쉽게 풀 수 있죠. 16pま이기도 합니다.
+Serum Na가 <135mEq/L이므로 p. osmolality -> u. osmolality -> ECF volume순으로 검사합니다.
+27번[11]
+Hyponatremia의 치료 중 발생할 수 있는 ODS의 설명 중 틀린 것은?
+① 주로 acute hyponatremia의 교정 시 발생한다.
+② 주된 병소는 Pons이다
+③ 치료 시 사용되는 Na의 양보다는 Hyponatremia의 교정 속도가 합병증 발생에 관여한다.
+④ Alcoholism, malnutrition 환자에서 흔하다.
+⑤ 증상은 Hyponatremia 교정 후 수일 후에 나타난다.
+답 : ① 주로 Chronic hyponatremia의 교정 시 발생합니다. 나머지는 모두 옳은 문항입니다.
+28번[05]
+IV로 Potassium 투여 시 반드시 지켜져야 하는 원칙 3가지?
+답 :
+1. 농도 : K 20 - 40 in Peripheral vein, - 60 in Central vein (mEq/in N/S L)
+2. Rate : IV로 10 - 20 mEq/hr 초과하면 X
+3. total K가 200 - 250mEq/day 초과하면 X
+29번[07]
+Urine anion gap의 공식은?
+① Urine AG = U. Na - ( U. K – U. HCO3 )
+② Urine AG = U. Na - ( U. Cl – U. HCO3 )
+③ Urine AG = U. K - ( U. Na – U. HCO3 )
+④ Urine AG = U. K - ( U. Cl – U. HCO3 )
+⑤ Urine AG = U. Na - ( Ur. K – U. Cl )
+답 : 답 없음 Urine AG = U. Na + U. K – U. Cl
+Urine AG in Hyperchloremic acidosis
+Urine AG = U. Na + U. K – U. Cl
+Urine NH4는 직접 측정이 어렵기 때문에 Cl과 함께 배출된다는 점을 이용해 이용해 간접적으로 측정합니다.
+Negative : In diarrhea with normal renal response to M. acidosis
+(Diarrhea 시에는 HCO3 loss가 일어나므로 신장에서 Acidosis로 인식하고 NH4를 생산하여 H+를 배출하기 때문)
+0 or Positive : In RTA
+(RTA에서는 NH4가 안 만들어지기 때문)
+- UAG = U. Na + U. K –[ U. Cl+ U. NH4 ]
+- For urine ammonium ion[NH4] check
+- For D/D between RTA and extrarenal bicarbonate loss [ diarrhea]
+30번[08]
+다음 중 Anion gap이 정상인 질환은?
+① Diarrhea
+② Uremia acidosis
+③ Lactic acidosis
+④ Diabetes ketoacidosis
+⑤ Salicylate intoxication
+답 : ① Diarrhea
+31번[07]
+의식장애로 내원한 환자의 검사실 소견 상 pH 7.1, Serum bicarbonate 5mEq/L, pCO2 15.5mmHg, Serum Na 142, Serum Cl 102 소견을 보였다. 이 환자의 원인질환으로 가능성이 있는 질환은?
+가. Uremic acidosis
+나. Diarrhea
+다. Methanol intoxication
+라. Renal tubular acidosis
+답 : 가 다
+Anion gap = 142 - ( 102 + 5 ) = 35
+High AG metabolic acidosis 이므로 가와 다가 정답입니다.
+나, 라는 Normal AG metabolic acidosis의 원인질환
+32번[05]
+Anion gap 은 [ 　　] acidosis의 감별진단에 중요하며 정상범위는 [ ]이다.
+답 : Metabolic, 8~12mEq/L
+33번[02]
+60Kg, 40세 남자환자의 검사실 소견 상 serum Na 140, K 5.2, Cl 100, HCO3 14, PCO2 35mmHg의 소견을 보였다. Serum anion gap은 얼마인가?
+답 : Serum A/G =Na - [Cl + HCO3] = 140 - [100+14] = 26
+34번[02,03]
+Serum anion gap의 계산법은?
+답 : Serum A/G =Na - [Cl + HCO3]
+35-37번[02]
+Case 2 평소 만성기관지염, 신부전으로 치료 중이던 40세의 남자환자로 간헐적인 치료를
+행하고 있던 중 최근 감기 후 발생한 심한 피로감과 호흡곤란, 전신피로감, 구토, 의식혼탁을
+주소로 내원하였다. 혈압은 120/70, PR은 90/min, RR은 30/min,
+검사실 소견상 pH 7.0 HCO3 14, pCO2 40, serum Na 148 Cl 98 mEq/L였다.
+환자의 산염기 평형장애에 관한 다음 질문에 답하시오.
+35번. 검사실 소견에 의하면 환자의 산 염기 장애는 대사성인가, 호흡성인가?
+답 : 대사성
+36번. 만약 대사성 또는 호흡성이라면 호흡, 신장의 반응이 적절한가, 적절하지 않은가? 그리고 그 이유는?
+답 : 적절하지 않다. 이유는 보상기전에 따라 pCO2 = 1.5X14 +8 =29 이어야 하지만, 현재 환자의 pCO2 = 40으로 호흡저하 상태이다.
+37번. 이 환자의 Anion gap 을 계산하고 환자의 최종진단명을 기술하시오.
+답 : AG = 148 - (14 + 98) =36
+최종진단명 : High AG metabolic acidosis & Respiratory acidosis
+38번[03]
+Acid-base imbalance를 감별진단하기 위한 Step을 기술하시오.
+답 :
+Step1) Acidosis / Alkalosis and Metabolic / Respiratory 구별하기
+Step2) Compensation response 정상여부 판단하기
+Step3) Anion gap 계산하기
+39-42번[02]
+평소 만성기관지염, 신부전증으로 치료 중이던 40세, 60Kg의 남자환자로 간헐적인 치료를
+시행하고 있던 중 최근 장염으로 인한 심한 설사와 감기 후 발생한 심한 피로감과 호흡곤란,
+전신피로감, 구토, 의식혼탁을 주소로 내원하였다.
+혈압은 80/60 PR은 120/min RR은 30/min
+검사실 소견 상 pH 7.0 HCO3 14, pCO2 40, serum Na 150 Cl 100 mEq/L 였다.
+다음 질문에 답하시오.
+39번. 환자의 치료에 가장 먼저 처치해야 할 사항은?
+답 : 체액 보충
+40번. 심전도 검사 상 Intraventricular block 발생 시 가장 먼저 사용할 약제는?
+답 : Calcium
+41번. 환자의 산염기 평형장애에 관한 다음 질문에 답하시오.
+가. 검사실 소견에 의하면 환자의 산 염기 장애는 대사성인가, 호흡성인가?
+답 : 대사성
+나. 만약 대사성 또는 호흡성이라면 호흡, 신장의 반응이 적절한가, 적절하지 않은가? 그리고 그 이유는?
+답 : 대사성이며 호흡 보상기전에 따라 pCO2 = 1.5X14 +8 =29 이어야 정상이므로 적절하지 않다.
+다. 만약 [나]번의 반응이 정상이라면 이 환자의 산염기 평형장애의 진단은?
+답 : 대사성 산증
+라. 만약 [나]번의 반응이 비정상이라면 이 환자의 산염기 평형장애의 진단은?
+답 : 대사성 산증 + 호흡성 산증
+42번. 이 환자의 Anion gap 을 계산하고 환자의 최종진단명을 기술하시오.
+답 : AG = 150 - ( 100 + 14 ) = 36
+최종진단명 : High AG metabolic acidosis & Respiratory acidosis
+43번[05]
+45세 남자환자가 심한 출혈 후 발생한 의식소실로 내원하였다. 환자의 검사실소견은 다음과 같다.
+pH 7.2, HCO3 14, pCO2 40, serum Na 145, Cl 98 mEq/L
+다음은 이 환자의 산염기 대사이상을 감별진단하는 단계적인 순서로 [ ] 에 가장 적당한 답을 기입하시오.
+1번. step1 에서는 환자는 [　　　　] acidosis 일 가능성이 많다.
+답 : Metabolic
+2번. 다음단계는 pCO2 의 변화를 보는 것으로 계산된 변화로 추정하면 산 염기 이상이 Simple인가 Mixed form인가?
+답 : Mixed form
+3번. 만약 simple 이라면 산 염기 이상의 진단명은?
+답 : metabolic acidosis
+4번. 다음단계는 [ ] 을 계산하는 순서로 이 환자의 경우 계산된 수치가 [ ]이다.
+답 : Anion gap, 33
+57번[06]
+RTA의 특징은 다음과 같다. 괄호 안을 채우시오.
+[ ] acidosis
+[ ] serum anion gap
+[ ] urine anion gap
+답 : metabolic, normal, positive
+58번[08]
+Urine anion gap이 진단에 도움을 주는 질환은?
+① metabolic alkalosis
+② RTA
+③ respiratory acidosis
+④ hypokalemia
+⑤ hyperkalemia
+답 : ② RTA
+59번[11]
+다음 중 SIADH 환자에서 나타날 수 있는 소견 중 적합하지 않는 사항은?
+① U. osmolality 150mosmol ② Euvolemia state ③ S. Uric acid 3.0mg/dL
+④ U Na excretion 5mEq/L ⑤ P osmolality 250mosmol
+답 : ④
+♣SIADH의 임상적 특징을 외우면 쉽게 풀 수 있는 문제입니다. 문제들이 대부분 U Na excretion인 것이 답이 많아요. (U. Na excretion > 40mEq/L이어야 SIADH의 임상적 특징이죠)
+60번[11]
+Hypokalemia 환자의 치료에 대한 설명 중 틀린 사항은?
+① 비 경구 투여 시 KCl이 가장 좋다.
+② Potassium 혼합 시 사용되는 수액은 5% D/W가 좋다.
+③ Potassium 혼합 시 수액 1L에 K는 40-60mEq 정도 사용한다.
+④ Potassium 혼합수액 사용 시 K는 시간당 20mEq이상 주입하지 않는 게 좋다.
+⑤ 하루 주입하는 Potassium 총량은 200-250mEq 이상 넘지 않는 게 좋다.
+답 : ②
+Treatment of Hypokalemia
+Rapid correction 하면 오히려 Hyperkalemia으로 사망! 천천히 투여한다!
+(1) K > 3.0 일 때 → Oral replacement
+(2) K < 3.0 일 때 → IV therapy
+KCl를 N/S에 섞어서 희석시켜 줘야 하며 다음 프로토콜을 지킨다.
+<Protocol>
+1)농도 : K 20 - 40 in Peripheral vein, - 60 in Central vein (mEq/in N/S L)
+2)Rate : IV로 10 - 20 mEq/hr 초과하면 X
+3)total K가 200 - 250mEq/day 초과하면 X
+61번[11]
+다음은 Hyperkalemia를 일으킬 가능성이 많은 약제 아닌 것은?
+① NSAIDS ② Beta agonist ③ Heparin ④ Angiotensin Ⅱ receptor blocker ⑤ Angiotensin converting enzyme inhibitor
+답 : ②
+♣Beta agonist는 K를 Cell 안으로 넣어주기 때문에 hypokalemia를 일으킬 수 있다.
+Hyperkalemia를 일으키는 약물들 : ACE inhibitor, Angiotensin receptor blocker, K 보존 이뇨제(amiloride, spironolactone), NSAID, heparin, calcineurin inhibitor (cyclosporin, tacrolimus), trimethoprim, beta blocker, digoxin, succinylcholine 이 있습니다.
+62번[11]
+다음은 응급실로 내원한 환자의 검사 소견이다. 가장 적합한 산, 염기 대사 이상 진단은?
+pH7.68 HCO3 40mEq/L PCO2 35mmHg
+S. Na 135mEq/L S. Cl 84mEq/L S. K 4.5mEq/L
+① Simple M. alkalosis
+② M alkalosis and R. alkalosis
+③ M. alkalosis and M. acidosis
+④ Simple R. alkalosis
+⑤ R. alkalosis and M acidosis
+답 :②
+pH7.68, HCO3 40mEq/L → M. alkalosis
+PCO2 = 40 + 0.7( 35 – 24 ) = 47.7, PCO2 35mmHg이므로 Respiratory Alkalosis
+64번[12]
+다음 체액, 산 염기 균형 이상 중 진단에 이학적 감사가 가장 중요한 것은?
+① Hyponatremia
+② Volume depletion
+③ Hyperkalemia
+④ metabolic alkalosis
+⑤ metabolic acidosis
+답 : ②
+Volume depletion
+(모든 종류의 체액불균형 중에서 가장 응급입니다.)
+1] 2종류의 Volume depletion
+[1] Renal or extrarenal loss: 출혈, 구토, 이뇨제 사용으로 인해서 체외로 체액이 빠져나감
+[2] Relative hypovolemia: 체외로의 체액손실 없이 IVV가 감소하는 경우
+- 과도하게 Vasodilation이 일어난 경우 : Sepsis
+- 전신부종과 함께 IVV가 줄어드는 경우 : 심부전(HF), 간경화(LC), 신증후군(NS)
+2] Clinical manifestation
+[1] 동량의 체액이 체외로 소실됐어도, 어떤 원인에 의해서 그런 체액의 소실이 발생했는가에
+따라서 ECF에서 없어지는 물의 양이 다르다.
+- 요붕증(DI)에 의한 소실: Solute-free water가 소실된다.
+- 설사에 의한 소실: ECF가 소실된다.
+- 출혈에 의한 소실: Blood가 소실된다.
+[2] Hypovolemia시의 physical Examination[P/E]
+- 소아: Skin turgo, Mucous membrane의 습한 정도 등이 감소
+- 성인: Systemic blood pressure의 감소, Central venous pressure의 감소
+65번[12]
+신체의 체액 감소 시 증가하는 Hypovolemic Hormone 중 아닌 것은?
+① ADH
+② ANP
+③ Angiotensin Ⅱ
+④ Epinephrine
+⑤ Norepinephrine
+답 : ②
+♣ANP는 hypervolemic 상황에서 작동되는 호르몬입니다.
+66번[12]
+심한 설사로 내원한 환자에서 일반적인 volume depletion이 발생 시 체액 보충을 위한
+가장 효과적인 수액제제는?
+① 5% D/W
+② 10% D/W
+③ 3% NaCl solution
+④ 0.9% NaCl solution
+⑤ Plasma
+답 : ④
+0.9% Normal saline
+Normal saline 1L를 넣었을 때, 이 용액은 우리 몸의 삼투압과 같아서 물의 이동이 따로 일어나지 않는다. 따라서 D/W와 달리 100% ECF 에만 들어간다.
+IVS에 들어간 양 : 6.6%
+그러므로 vomiting, diarrhea 일 경우 5% D/W 보다는 Normal saline을 사용하는 게 더 좋다.
+67번[12]
+의식장애로 응급실로 내원한 환자에서 Serum Na 115mEq/L, Serum osmolality 230 mosmol, urine Na 60mEq/L, Urine osmolality 150mosmol 소견을 보였고 volume 상태는 정상이었다.
+이 환자의 의식장애의 다음 원인 중 추정할 수 있는 가장 적합한 질환은?
+① Congestive Heart failure
+② Small cell carcinoma of lung
+③ Liver cirrhosis
+④ Diuretic use
+⑤ Severe vomiting
+답 : ②
+위의 환자는 전형적인 SIADH 임상적 특징을 보이고 있습니다. SIADH는 체내 상태에 관계없이 무분별하게 ADH를 분비하는 질환으로 원인은 주로 폐암(SCC)입니다.
+68번[12]
+만성 Hyponatremia의 치료 시 발생할 수 있는 합병증인 ODS[CPM]의 예방을 위해
+가장 관심을 가져야 하는 것은?
+① 사용하는 NaCl의 총량
+② Serum Na의 농도를 상승시키는 속도
+③ 이뇨제의 적절한 사용
+④ 사용하는 NaCl의 수액 혼합 비율
+⑤ 치료전 MRI 평가
+답 : ②
+♣ 16pま이자 계속 빈출되는 내용입니다. 농도 변화의 속도에 관심을 가져야 합니다!
+69번[12]
+다음 중 세포 밖의 Potassium을 세포 안으로 이동시키는 인자 중 틀린 것은?
+① Metabolic alkalosis
+② Alpha antagonist
+③ Beta agonist
+④ Insulin
+⑤ Hyperglycemia
+답 : ⑤
+K를 ICF로 이동시키는 인자 : Insulin, Beta-agonist, M. alkalosis, alpha-antagonist
+70번[12]
+Hypokalemia로 내원한 환자에서 Urine K 5mEq/d 소견을 보였다. 다음 원인 질환 중 가장 가능성이 큰 질환은?
+① Diarrhea
+② Vomiting
+③ Proximal Renal tubular acidosis
+④ Primary Hyperaldosteronism
+⑤ Distal renal tubular acidosis
+답 :　①
+Hypokalemia에서 Urine K < 15 mEq/dL인 경우이므로 아래의 표에서 왼쪽 부분에 있는
+'lower GI K loss(=Diarrhea)‘가 정답이 됩니다.
+Urine K > 15mEq/dL 인 경우
+- Vomiting
+- Mineralocorticoid excess (Primary hyperaldosteronism)
+- PRTA, DRTA
+71번[12]
+Hyperkalemia의 치료 시 사용되는 다음 약제 중 작용기전이 전혀 다른 것은?
+① Insulin
+② Sodium bicarbonate
+③ Calcium gluconate
+④ Diuretic
+⑤ Exchange resin
+답 : ③
+72번[12]
+응급실에서 시행한 ABGA 소견은 다음과 같다. 가장 가능성이 있는 산 염기 이상 소견은?
+pH 7.08, HCO3 10mEq/L, PCO2 40mmHg, Serum Na 135, Serum Cl 115, serum K 4.5mEq/L
+① Simple metabolic acidosis
+② Mixed metabolic acidosis and respiratory acidosis
+③ Simple metabolic alkalosis
+④ Mixed metabolic alkalosis and respiratory alkalosis
+⑤ Mixed metabolic acidosis and metabolic alkalosis
+답 : ②
+Step1) pH↓, HCO3↓, PCO2 정상 → Metabolic acidosis
+Step2) 호흡 보상기전 평가
+PCO2 = 1.5 x [HCO3] + 8
+= 1.5 x 10 +8 = 23 ± 2,
+현재 PCO2 = 40mmHg이므로 호흡저하 상태
+Respiratory acidosis가 동반됨
+Step3) Anion gap 계산
+AG = Na - ( Cl + HCO3)
+= 135 - ( 115 + 10 ) = 10, Normal AG
+→ Normal AG mixed metabolic acidosis and respiratory acidosis
+73번[12]
+RTA 진단에 도움이 되는 Urine Anion Gap 측정을 통해서 소변 내 농도변화를 간접적으로 알 수 있는 소변 내 성분은?
+① Urine Na
+② Urine NH4
+③ Urine Cl
+④ Urine Hydrogen
+⑤ Urine Phosphate
+답 : ②
+♣ U. AG = U. Na + U K+ - U. Cl-를 통해 positive, negative를 구합니다. U. AG을 통해서 NH4의 소변 내 농도변화를 간접적으로 확인합니다.
+74번[13]
+다뇨를 주소로 내원한 45세 남자환자의 검사실 소견이다. 다음 중 가장 가능성이 큰 다뇨의 원인은?
+하루 소변양 : 4L / day
+Urine osmolality : 100mosmol/L
+① Diabetes inspidus
+② Medullary cystic disease
+③ Diuretic use
+④ Mannitol Use
+⑤ Diabetes mellitus
+답 : ①
+Urine osmolality를 이용해 Polyuria의 원인을 감별하는 문제로 가장 가능성 있는 질환을 고르는 것입니다. 아래 해설을 보시면 Urine osmolality가 100mosmol/L이므로 DI로 판단됩니다.
+76번[13]
+45세 남자 환자가 급성 신부전 진단 하 응급실로 내원하였다. 환자는 내원 시 소변 양 증가를 위해 이전 병원에서 이뇨제를 사용했다. 이 환자의 체액량 평가를 위한 소변 검사 중 가장 좋은 검사는?
+① FeNa
+② FeUrea
+③ TTKG
+④ Urine osmolality
+⑤ Urine Specific gravity
+답 : ②
+해설 : 이뇨제를 먹고 Na+가 1%이상 나오면 urea로 판단한다고 합니다.
+기출 문제 중 유사 문제에 대한 해설을 언급하자면 FeNa가 가장 sensitive한 index이지만, 이뇨제를 사용한 경우에는 FeUrea를 이용한다고 합니다.
+77번[13]
+다음 중 Serum osmolality를 변화 시키나 세포내 용적에는 변화를 주지 않는 것은?
+① Urea
+② Sodium chloride
+③ Water
+④ Glucose
+⑤ Mannitol
+답 : ①
+Ineffective osmolarity(ex. BUN, Urea)처럼 세포막을 자유로이 투과하는 물질은 ECF와 ICF간 Osmolarity 차이를 발생시키지 않기 때문에 Cell volume에 영향주지 못합니다.
+78번[13]
+Serum osmolarity 변화에 가장 중요한 영향을 미치는 조절 기전은?
+① Sodium balance
+② Water balance
+③ Potassium balance
+④ Protein balance
+⑤ Na / K ATPase
+답 : ①
+해설 : plasma Na 농도가 Plasma osmolality를 결정합니다.
+79번[13]
+Hyponatremia 치료 중 발생할 수 있는 합병증인 ODS에 관한 설명 중 틀린 것은?
+① 만성 보다는 급성 Hyponatremia 치료 시 더 흔하다.
+② Malnutrition, alcoholism시 더 흔하게 발생한다.
+③ Hyponatremia 교정 후 수 일 후에 발생한다.
+④ 주로 Brain의 pons를 침범한다.
+⑤ 예방을 위해서는 Hyponatremia 교정 시 사용하는 Na의 양보다는 Na 농도 상승 속도 조절이 더 중요하다.
+답 : ①
+♣ 만성 hyponatremia 치료 중에 더 흔하게 일어납니다.
+80번[13]
+Hypokalemia 환자의 치료 시 사용되는 Potassium에 대한 설명 중 틀린 것은?
+① 증상이 심한 경우 KCl 비 경구 투여가 가장 효과적인 약제이다.
+② 말초 혈관으로 K 투여 시에는 희석할 필요가 없다.
+③ 하루에 투여하는 K 총 양은 가능하면 200-250 mEq 이상 사용하지 않는다.
+④ 혈관으로 K 투여 시 시간당 10-20 mEq 이하로 투여한다.
+⑤ 경구 투여 시 K제제는 potassium phospate 등을 사용할 수 있다.
+답 : ②
+♣ K 투여시에는 saline과 섞어서 희석하여 사용해야지, 그대로 사용하면 큰일납니다!
+84번[13]
+Hyperkalemia의 치료 약제 중 혈중 Potassium 농도에는 변화를 주지 않는 것은?
+① Insulin
+② Beta 2 agonist
+③ Diuretics
+④ Sodium bivarbonate
+⑤ Calcium gluconate
+답 : ⑤
+♣ 칼륨의 농도 교정에는 영향을 주지 않지만, 심장기능의 회복을 위해 칼슘을 사용한다는 것 잊지 마세요!
+85번[13]
+원인이 불분명한 Volume depletion 증상을 보이는 환자에서 초기 치료에 가장 효과적인 수액제제는?
+① 10% D/W
+② 3% saline
+③ plasma
+④ normal saline
+⑤ 5% D/W
+답 : ④
+87번[13]
+Hyponatremia로 내원한 환자에서 다음과 같은 이학적 소견과 검사실 소견을 보일 수 있는 가장 적절한 경우는?
+혈압: 125/85mmHg 부종(-)
+Serum Na 120mEq/L, Serum osmolality 245 mosm,
+Urine osmolality 200 mosm, Urine Na 60 mEq/L
+① Vomiting
+② Nephrotic syndrom
+③ SIADH
+④ Diuretics
+⑤ Hyperlipidemia
+답 : ③
+위 환자는 SIADH의 전형적인 특징양상을 보이고 있습니다.
+88번[13]
+원위성 신세관성 산증은 집합관에서 수소이온의 배설 장애로 인하여 발생하는 질환이다. 다음의 지표들 중에서 요 암모늄 배설을 간접적으로 나타내는 것들의 조합을 고르시오.
+가) Urine anion gap
+나) Urine pCO2
+다) Urine osmolarity gap
+라) Urine Cl
+① 가, 나, 다 ② 가, 다 ③ 나, 라 ④ 라 ⑤ 가, 나, 다, 라
+답 : 답 없음, (가, 라)
+♣ 문제에서 원위성 신세관성 산증이라고 하였습니다. Type I RTA를 말하네요.
+요 암모늄 배설을 간접적으로 나타내는 지표는 Urine anion gap이지요.
+Urine AG = U. Na + U. K – U. Cl 이 식에 의해, 가,라가 답이 되어야 할 것 같습니다.
+문제 복원이 완벽하게 된 것이고, 저기서 굳이 답을 고르자면 4번을 해야겠네요.
+(문서 끝. 총 4부)

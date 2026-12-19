@@ -1,0 +1,326 @@
+{
+ "updated": "2026-12-18",
+ "note": "26 학습부 검안본의 교수님 강조 부분과 기출 포인트를 교수님별로 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "류성엽",
+   "items": [
+    {
+     "title": "위장관의 해부 및 병리 — 식도 층·위 혈관·Barrett·스트레스 궤양·장 병리",
+     "html": "summary/ryu-sy-gi-anatomy.html",
+     "img": "summary/ryu-sy-gi-anatomy.jpg",
+     "pdf": "summary/ryu-sy-gi-anatomy.pdf",
+     "src": "26 학습부 01번(검안) · 위장관의 해부 및 병리"
+    },
+    {
+     "title": "식도의 외과적 질환 — Zenker·achalasia 수술, Nissen, 열공탈장, leiomyoma, 식도암 수술",
+     "html": "summary/ryu-sy-esophagus-surgery.html",
+     "img": "summary/ryu-sy-esophagus-surgery.jpg",
+     "pdf": "summary/ryu-sy-esophagus-surgery.pdf",
+     "src": "26 학습부 07번(검안) · 식도의 외과적 질환"
+    },
+    {
+     "title": "소화성 궤양의 외과적 치료 — 미주신경절단술 비교, 재건술, 천공 수술, 덤핑, 비만 수술",
+     "html": "summary/ryu-sy-peptic-ulcer-surgery.html",
+     "img": "summary/ryu-sy-peptic-ulcer-surgery.jpg",
+     "pdf": "summary/ryu-sy-peptic-ulcer-surgery.pdf",
+     "src": "26 학습부 11번(검안) · 소화성 궤양의 외과적 치료"
+    },
+    {
+     "title": "위암 — 원인, 진단·Virchow node, 육안 분류·TNM, 치료 알고리즘·ESD, 재건",
+     "html": "summary/ryu-sy-gastric-cancer.html",
+     "img": "summary/ryu-sy-gastric-cancer.jpg",
+     "pdf": "summary/ryu-sy-gastric-cancer.pdf",
+     "src": "26 학습부 12번(검안) · 위암"
+    }
+   ]
+  },
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "선천성 소화기 질환 영상 — 식도폐쇄·HPS·double bubble·회전이상·장중첩·Hirschsprung",
+     "html": "summary/hong-jh-congenital-gi-imaging.html",
+     "img": "summary/hong-jh-congenital-gi-imaging.jpg",
+     "pdf": "summary/hong-jh-congenital-gi-imaging.pdf",
+     "src": "26 학습부 02번(검안) · 선천성 소화기 질환 영상"
+    }
+   ]
+  },
+  {
+   "prof": "이정인",
+   "items": [
+    {
+     "title": "위장관 질환의 증상·징후·검사와 식도질환 — 설사·변비, achalasia·GERD·식도암",
+     "html": "summary/lee-ji-gi-symptoms-esophagus.html",
+     "img": "summary/lee-ji-gi-symptoms-esophagus.jpg",
+     "pdf": "summary/lee-ji-gi-symptoms-esophagus.pdf",
+     "src": "26 학습부 03-1·03-2번(검안) · 위장관 질환의 증상과 징후 및 검사 · 식도질환"
+    },
+    {
+     "title": "간질환 환자에 대한 접근 — 간 기능·간 효소·빌리루빈",
+     "html": "summary/lee-ji-liver-approach.html",
+     "img": "summary/lee-ji-liver-approach.jpg",
+     "pdf": "summary/lee-ji-liver-approach.pdf",
+     "src": "26 학습부 24번(검안) · 간질환 환자에 대한 접근"
+    },
+    {
+     "title": "간질환의 증상·징후와 급성 간염 — 문맥고혈압 합병증·바이러스·약물·알코올",
+     "html": "summary/lee-ji-liver-signs-hepatitis.html",
+     "img": "summary/lee-ji-liver-signs-hepatitis.jpg",
+     "pdf": "summary/lee-ji-liver-signs-hepatitis.pdf",
+     "src": "26 학습부 25번(검안) · 간질환의 증상 및 징후 · 급성간염"
+    }
+   ]
+  },
+  {
+   "prof": "김영대",
+   "items": [
+    {
+     "title": "소화성 궤양 — 위산 분비, H. pylori 병독인자·진단·제균, 궤양 증상·출혈, ZES",
+     "html": "summary/kim-yd-peptic-ulcer.html",
+     "img": "summary/kim-yd-peptic-ulcer.jpg",
+     "pdf": "summary/kim-yd-peptic-ulcer.pdf",
+     "src": "26 학습부 04번(검안) · 소화성 궤양"
+    },
+    {
+     "title": "위염·위장관 출혈 — A/B형 위염·Ménétrier, 출혈 초기 평가, 궤양·정맥류 출혈",
+     "html": "summary/kim-yd-gastritis-gi-bleeding.html",
+     "img": "summary/kim-yd-gastritis-gi-bleeding.jpg",
+     "pdf": "summary/kim-yd-gastritis-gi-bleeding.pdf",
+     "src": "26 학습부 05-1·05-2번(검안) · 위염 · 위장관 출혈"
+    }
+   ]
+  },
+  {
+   "prof": "문성표",
+   "items": [
+    {
+     "title": "급성 복증 및 복막염 — 통증 성상, 위치별 단서 조합 → 진단·영상·치료",
+     "html": "summary/moon-sp-acute-abdomen.html",
+     "img": "summary/moon-sp-acute-abdomen.jpg",
+     "pdf": "summary/moon-sp-acute-abdomen.pdf",
+     "src": "26 학습부 06번(검안) · 급성 복증 및 복막염"
+    },
+    {
+     "title": "소화기 질환 증례토의 — 간·담도·췌장 질환 감별 단서",
+     "html": "summary/moon-sp-hbp-case.html",
+     "img": "summary/moon-sp-hbp-case.jpg",
+     "pdf": "summary/moon-sp-hbp-case.pdf",
+     "src": "26 학습부 33번(검안) · 소화기 질환 증례토의"
+    }
+   ]
+  },
+  {
+   "prof": "김성중",
+   "items": [
+    {
+     "title": "결장·직장의 양성질환 Ⅱ(흡수장애) — 흡수 부위, 담즙산·지방변, Schilling test, 단장증후군",
+     "html": "summary/kim-sj-malabsorption.html",
+     "img": "summary/kim-sj-malabsorption.jpg",
+     "pdf": "summary/kim-sj-malabsorption.pdf",
+     "src": "26 학습부 08번(검안) · 결장 직장의 양성질환 Ⅱ(흡수장애)"
+    },
+    {
+     "title": "결장직장암 원인과 진단 — 위험인자, FAP·Lynch, 선별 대장내시경, 감시 간격, 내시경 치료",
+     "html": "summary/kim-sj-colorectal-cancer-dx.html",
+     "img": "summary/kim-sj-colorectal-cancer-dx.jpg",
+     "pdf": "summary/kim-sj-colorectal-cancer-dx.pdf",
+     "src": "26 학습부 16번(검안) · 결장직장암 원인과 진단"
+    },
+    {
+     "title": "간경변증 — 문맥고혈압·정맥류·복수·간신증후군·간성뇌증·급성 간부전",
+     "html": "summary/kim-sj-cirrhosis.html",
+     "img": "summary/kim-sj-cirrhosis.jpg",
+     "pdf": "summary/kim-sj-cirrhosis.pdf",
+     "src": "26 학습부 27번(검안) · 간경변증 I·II"
+    }
+   ]
+  },
+  {
+   "prof": "주정연",
+   "items": [
+    {
+     "title": "소아 소화기 질환의 증상 및 징후 — 설사·탈수 수액, 변비, 구토, 복통 alarm, 출혈",
+     "html": "summary/joo-jy-peds-gi-symptoms.html",
+     "img": "summary/joo-jy-peds-gi-symptoms.jpg",
+     "pdf": "summary/joo-jy-peds-gi-symptoms.pdf",
+     "src": "26 학습부 09번(검안) · 소아 소화기 질환의 증상 및 징후"
+    },
+    {
+     "title": "소아 위장관 질환 — 날문협착·장중첩·Hirschsprung·TEF·음식 단백 직결장염",
+     "html": "summary/joo-jy-peds-gi.html",
+     "img": "summary/joo-jy-peds-gi.jpg",
+     "pdf": "summary/joo-jy-peds-gi.pdf",
+     "src": "26 학습부 20번(검안) · 소아 위장관 질환"
+    },
+    {
+     "title": "소아 간담췌 질환 — 소아 B형 간염·신생아 담즙정체·담도 폐쇄·윌슨병",
+     "html": "summary/joo-jy-peds-hbp.html",
+     "img": "summary/joo-jy-peds-hbp.jpg",
+     "pdf": "summary/joo-jy-peds-hbp.pdf",
+     "src": "26 학습부 23번(검안) · 소아 간담췌 질환"
+    }
+   ]
+  },
+  {
+   "prof": "김경종",
+   "items": [
+    {
+     "title": "결장·직장·항문의 해부생리와 탈장 — 직장·근막, Drummond, butyrate·urea recycling, 장 준비, 서혜부 탈장",
+     "html": "summary/kim-kj-colorectal-anatomy-hernia.html",
+     "img": "summary/kim-kj-colorectal-anatomy-hernia.jpg",
+     "pdf": "summary/kim-kj-colorectal-anatomy-hernia.pdf",
+     "src": "26 학습부 10-1·10-2번(검안) · 결장, 직장, 항문의 해부생리 · 탈장"
+    },
+    {
+     "title": "항문질환 — 항문관 경계, 직장탈출, 치핵·치열, 농양·치루(Goodsall), 항문암",
+     "html": "summary/kim-kj-anal-disease.html",
+     "img": "summary/kim-kj-anal-disease.jpg",
+     "pdf": "summary/kim-kj-anal-disease.pdf",
+     "src": "26 학습부 13번(검안) · 항문질환"
+    },
+    {
+     "title": "소장의 외과적 질환 — 소장폐쇄·교액, 크론병 수술, 소장 종양, 장피누공, 단장증후군",
+     "html": "summary/kim-kj-small-bowel-surgery.html",
+     "img": "summary/kim-kj-small-bowel-surgery.jpg",
+     "pdf": "summary/kim-kj-small-bowel-surgery.pdf",
+     "src": "26 학습부 14번(검안) · 소장의 외과적 질환"
+    },
+    {
+     "title": "결장직장암 치료와 예후 — FAP·Lynch 수술, 좌우 결장암, 병기·예후, 직장암 TME·LAR·APR",
+     "html": "summary/kim-kj-colorectal-cancer-tx.html",
+     "img": "summary/kim-kj-colorectal-cancer-tx.jpg",
+     "pdf": "summary/kim-kj-colorectal-cancer-tx.pdf",
+     "src": "26 학습부 17번(검안) · 결장직장암 치료와 예후"
+    }
+   ]
+  },
+  {
+   "prof": "김영훈",
+   "items": [
+    {
+     "title": "결장·직장의 양성질환 Ⅰ — 게실염(Hinchey), 결장 꼬임, Ogilvie, UC·크론병 수술, 급성 충수염·충수 종양",
+     "html": "summary/kim-yh-colorectal-benign.html",
+     "img": "summary/kim-yh-colorectal-benign.jpg",
+     "pdf": "summary/kim-yh-colorectal-benign.pdf",
+     "src": "26 학습부 15-1·15-2번(검안) · 결장·직장의 양성질환 Ⅰ · 급성충수염"
+    }
+   ]
+  },
+  {
+   "prof": "이준",
+   "items": [
+    {
+     "title": "염증성 장질환 Ⅰ — 병인, UC 내시경·분류·ASUC 치료, 생물학제제·치료 목표",
+     "html": "summary/lee-jun-ibd-1.html",
+     "img": "summary/lee-jun-ibd-1.jpg",
+     "pdf": "summary/lee-jun-ibd-1.pdf",
+     "src": "26 학습부 18번(검안) · 염증성 장질환과 기타 양성질환 Ⅰ"
+    },
+    {
+     "title": "염증성 장질환과 기타 양성질환 Ⅱ — IBD 합병증·임신·장결핵·IBS·게실·장허혈",
+     "html": "summary/lee-jun-ibd-others.html",
+     "img": "summary/lee-jun-ibd-others.jpg",
+     "pdf": "summary/lee-jun-ibd-others.pdf",
+     "src": "26 학습부 19번(검안) · 염증성 장질환과 기타 양성질환 II"
+    }
+   ]
+  },
+  {
+   "prof": "김진웅",
+   "items": [
+    {
+     "title": "위장관 질환의 영상 — 식도·위·소장·대장 대표 사진",
+     "html": "summary/kim-jw-gi-imaging.html",
+     "img": "summary/kim-jw-gi-imaging.jpg",
+     "pdf": "summary/kim-jw-gi-imaging.pdf",
+     "src": "26 학습부 21번(검안) · 위장관 질환의 영상"
+    },
+    {
+     "title": "간담췌 질환 영상 — 간경변·간암·담낭·담관·췌장 대표 사진",
+     "html": "summary/kim-jw-hbp-imaging.html",
+     "img": "summary/kim-jw-hbp-imaging.jpg",
+     "pdf": "summary/kim-jw-hbp-imaging.pdf",
+     "src": "26 학습부 36번(검안) · 간담도췌장질환의 영상"
+    }
+   ]
+  },
+  {
+   "prof": "최남규",
+   "items": [
+    {
+     "title": "간담도췌장 해부·담도질환 — 간 혈류·Ranson·비장·담낭염·담낭암·담관암",
+     "html": "summary/choi-ng-hbp-anatomy-biliary.html",
+     "img": "summary/choi-ng-hbp-anatomy-biliary.jpg",
+     "pdf": "summary/choi-ng-hbp-anatomy-biliary.pdf",
+     "src": "26 학습부 22번(검안) · 간담도췌장의 해부학, 담관 · 담도질환"
+    }
+   ]
+  },
+  {
+   "prof": "이준형",
+   "items": [
+    {
+     "title": "췌장염 — 급성 췌장염 원인·진단·중증도·치료, 만성·자가면역 췌장염",
+     "html": "summary/lee-jh-pancreatitis.html",
+     "img": "summary/lee-jh-pancreatitis.jpg",
+     "pdf": "summary/lee-jh-pancreatitis.pdf",
+     "src": "26 학습부 26번(검안) · 췌장염"
+    },
+    {
+     "title": "만성 간염 Ⅰ·Ⅱ — 만성 B·C·D형, PBC·PSC, 약물·알코올·지방간",
+     "html": "summary/lee-jh-chronic-hepatitis.html",
+     "img": "summary/lee-jh-chronic-hepatitis.jpg",
+     "pdf": "summary/lee-jh-chronic-hepatitis.pdf",
+     "src": "26 학습부 28·29번(초안, 기출추가) · 만성간염"
+    },
+    {
+     "title": "췌장의 종양 1 — 췌장 선암·신경내분비종양·IPMN 등 낭성 종양",
+     "html": "summary/lee-jh-pancreas-tumor.html",
+     "img": "summary/lee-jh-pancreas-tumor.jpg",
+     "pdf": "summary/lee-jh-pancreas-tumor.pdf",
+     "src": "26 학습부 34번(검안) · 췌장의 종양1"
+    },
+    {
+     "title": "담도의 양성질환 1 — 담석 종류·총담관결석·담관염 배액·총담관낭·PSC",
+     "html": "summary/lee-jh-biliary-benign.html",
+     "img": "summary/lee-jh-biliary-benign.jpg",
+     "pdf": "summary/lee-jh-biliary-benign.pdf",
+     "src": "26 학습부 35번(검안) · 담도의 양성질환1"
+    }
+   ]
+  },
+  {
+   "prof": "신민호",
+   "items": [
+    {
+     "title": "담도의 양성질환 2·간농양 — 담석·담낭염·용종 처치, 화농성 간농양",
+     "html": "summary/shin-mh-biliary-abscess.html",
+     "img": "summary/shin-mh-biliary-abscess.jpg",
+     "pdf": "summary/shin-mh-biliary-abscess.pdf",
+     "src": "26 학습부 30번(검안) · 담도의 양성질환2 · 간농양"
+    },
+    {
+     "title": "간의 종양 — 간세포암 진단·병기·치료, 기타 간종양",
+     "html": "summary/shin-mh-liver-tumor.html",
+     "img": "summary/shin-mh-liver-tumor.jpg",
+     "pdf": "summary/shin-mh-liver-tumor.pdf",
+     "src": "26 학습부 31번(검안) · 간의 종양"
+    }
+   ]
+  },
+  {
+   "prof": "신다겸",
+   "items": [
+    {
+     "title": "췌장의 종양 2 — 췌장 수술 종류·수술 후 합병증·보조치료",
+     "html": "summary/shin-dg-pancreas-surgery.html",
+     "img": "summary/shin-dg-pancreas-surgery.jpg",
+     "pdf": "summary/shin-dg-pancreas-surgery.pdf",
+     "src": "26 학습부 32번(검안) · 췌장의 종양2"
+    }
+   ]
+  }
+ ]
+}

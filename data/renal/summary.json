@@ -1,0 +1,251 @@
+{
+ "updated": "2026-12-18",
+ "note": "26 학습부 검안본의 교수님 강조 부분과 기출 포인트를 교수님별로 정리한 표입니다. 표를 누르면 크게 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김상미",
+   "items": [
+    {
+     "title": "신기능검사 — 크레아티닌 제한점·cystatin C·eGFR 계산식·소변 채취",
+     "html": "summary/kim-sm-renal-function.html",
+     "img": "summary/kim-sm-renal-function.jpg",
+     "pdf": "summary/kim-sm-renal-function.pdf",
+     "src": "26 학습부 01번(검안) · 신기능검사"
+    },
+    {
+     "title": "요검사·혈액가스·전해질 검사 — 시험지봉 해석·요침사·ABGA·가성 고칼륨혈증",
+     "html": "summary/kim-sm-urinalysis.html",
+     "img": "summary/kim-sm-urinalysis.jpg",
+     "pdf": "summary/kim-sm-urinalysis.pdf",
+     "src": "26 학습부 04번(검안) · 소변검사·혈액 및 전해질 검사"
+    }
+   ]
+  },
+  {
+   "prof": "홍란",
+   "items": [
+    {
+     "title": "신장 병리 — 사구체 질환별 LM·IF·EM 소견",
+     "html": "summary/hong-r-renal-pathology.html",
+     "img": "summary/hong-r-renal-pathology.jpg",
+     "pdf": "summary/hong-r-renal-pathology.pdf",
+     "src": "26 학습부 02번(검안) · 신장 병리"
+    }
+   ]
+  },
+  {
+   "prof": "임용",
+   "items": [
+    {
+     "title": "신장이식 임상면역학 1 — 과민반응 유형·이식 거부·allorecognition",
+     "html": "summary/lim-y-transplant-immunology-1.html",
+     "img": "summary/lim-y-transplant-immunology-1.jpg",
+     "pdf": "summary/lim-y-transplant-immunology-1.pdf",
+     "src": "26 학습부 03번(검안) · 신장이식 임상면역학 1"
+    },
+    {
+     "title": "신장이식 임상면역학 2 — HLA typing·GVHD·면역억제제",
+     "html": "summary/lim-y-transplant-immunology-2.html",
+     "img": "summary/lim-y-transplant-immunology-2.jpg",
+     "pdf": "summary/lim-y-transplant-immunology-2.pdf",
+     "src": "26 학습부 10번(검안) · 신장이식 임상면역학 2"
+    }
+   ]
+  },
+  {
+   "prof": "윤영민",
+   "items": [
+    {
+     "title": "급성신손상 — KDIGO 병기·FENa·신생검·조영제 AKI·횡문근융해",
+     "html": "summary/yoon-ym-aki.html",
+     "img": "summary/yoon-ym-aki.jpg",
+     "pdf": "summary/yoon-ym-aki.pdf",
+     "src": "26 학습부 05번(검안) · 급성신손상"
+    },
+    {
+     "title": "세뇨관·사이질 질환 — ATI·AIN·결정 신병증·NSAID·aminoglycoside",
+     "html": "summary/yoon-ym-tubulointerstitial.html",
+     "img": "summary/yoon-ym-tubulointerstitial.jpg",
+     "pdf": "summary/yoon-ym-tubulointerstitial.pdf",
+     "src": "26 학습부 17번(검안) · 세뇨관·간질성 질환"
+    }
+   ]
+  },
+  {
+   "prof": "김현리",
+   "items": [
+    {
+     "title": "성인 사구체질환 Ⅰ — 사구체성 혈뇨·5대 증후군·혈청 표지자·PSGN",
+     "html": "summary/kim-hr-glomerular-1.html",
+     "img": "summary/kim-hr-glomerular-1.jpg",
+     "pdf": "summary/kim-hr-glomerular-1.pdf",
+     "src": "26 학습부 06번(검안) · 성인 사구체질환 Ⅰ"
+    },
+    {
+     "title": "성인 사구체질환 Ⅱ — 신증후군 원인 질환·IgA 콩팥병·루푸스·당뇨병성 신증 감별",
+     "html": "summary/kim-hr-glomerular-2.html",
+     "img": "summary/kim-hr-glomerular-2.jpg",
+     "pdf": "summary/kim-hr-glomerular-2.pdf",
+     "src": "26 학습부 11번(검안) · 성인 사구체질환 Ⅱ"
+    }
+   ]
+  },
+  {
+   "prof": "신병철",
+   "items": [
+    {
+     "title": "만성콩팥병 — 정의·병기·요독 증상·빈혈·CKD-MBD·투석 적응증",
+     "html": "summary/shin-bc-ckd.html",
+     "img": "summary/shin-bc-ckd.jpg",
+     "pdf": "summary/shin-bc-ckd.pdf",
+     "src": "26 학습부 07번(검안) · 만성콩팥병"
+    },
+    {
+     "title": "신대체요법·신혈관질환 — 투석 합병증·이식 거부·RAS·ADPKD·임신",
+     "html": "summary/shin-bc-rrt-vascular.html",
+     "img": "summary/shin-bc-rrt-vascular.jpg",
+     "pdf": "summary/shin-bc-rrt-vascular.pdf",
+     "src": "26 학습부 16번(검안) · 신대체요법·신혈관질환"
+    }
+   ]
+  },
+  {
+   "prof": "정종훈",
+   "items": [
+    {
+     "title": "신장질환 임상적 접근 — 혈뇨·단백뇨·질소혈증·신생검·주요 증후군",
+     "html": "summary/jung-jh-clinical-approach.html",
+     "img": "summary/jung-jh-clinical-approach.jpg",
+     "pdf": "summary/jung-jh-clinical-approach.pdf",
+     "src": "26 학습부 08번(검안) · 임상적 접근"
+    },
+    {
+     "title": "전해질 Ⅰ — 체액량·삼투압 조절·저나트륨혈증·SIAD·ODS",
+     "html": "summary/jung-jh-electrolyte-1.html",
+     "img": "summary/jung-jh-electrolyte-1.jpg",
+     "pdf": "summary/jung-jh-electrolyte-1.pdf",
+     "src": "26 학습부 09번(검안) · 전해질 Ⅰ"
+    },
+    {
+     "title": "전해질 Ⅱ — 나트륨·칼륨·산염기·RTA",
+     "html": "summary/jung-jh-electrolyte-2.html",
+     "img": "summary/jung-jh-electrolyte-2.jpg",
+     "pdf": "summary/jung-jh-electrolyte-2.pdf",
+     "src": "26 학습부 18번(검안) · 전해질 2"
+    }
+   ]
+  },
+  {
+   "prof": "정아리",
+   "items": [
+    {
+     "title": "신핵의학검사 — DTPA·MAG3·DMSA·이뇨 신스캔",
+     "html": "summary/jung-ar-renal-nuclear.html",
+     "img": "summary/jung-ar-renal-nuclear.jpg",
+     "pdf": "summary/jung-ar-renal-nuclear.pdf",
+     "src": "26 학습부 12번(검안) · 신핵의학검사"
+    }
+   ]
+  },
+  {
+   "prof": "임동훈",
+   "items": [
+    {
+     "title": "요로결석 — NCCT·응급 배액·치료 선택·결석 종류·예방",
+     "html": "summary/lim-dh-urolithiasis.html",
+     "img": "summary/lim-dh-urolithiasis.jpg",
+     "pdf": "summary/lim-dh-urolithiasis.pdf",
+     "src": "26 학습부 13번(검안) · 요로결석"
+    },
+    {
+     "title": "요로감염·성매개감염 — 무증상 세균뇨·방광염·폐색·요도염·매독",
+     "html": "summary/lim-dh-uti.html",
+     "img": "summary/lim-dh-uti.jpg",
+     "pdf": "summary/lim-dh-uti.pdf",
+     "src": "26 학습부 19번(검안) · 요로감염·성매개감염"
+    }
+   ]
+  },
+  {
+   "prof": "김민석",
+   "items": [
+    {
+     "title": "비뇨기구 설치·요로폐색 — 도뇨관·PCN/DJ·BPH·UPJO",
+     "html": "summary/kim-ms-bph-upjo.html",
+     "img": "summary/kim-ms-bph-upjo.jpg",
+     "pdf": "summary/kim-ms-bph-upjo.pdf",
+     "src": "26 학습부 14번(검안) · 비뇨기구 설치·요로폐색"
+    },
+    {
+     "title": "신요로종양 — RCC·AML·Bosniak·방광암·전립선암·고환암",
+     "html": "summary/kim-ms-gu-tumor.html",
+     "img": "summary/kim-ms-gu-tumor.jpg",
+     "pdf": "summary/kim-ms-gu-tumor.pdf",
+     "src": "26 학습부 20번(검안) · 신요로종양"
+    },
+    {
+     "title": "생식비뇨손상 — 신장·요관·방광·요도·음경 손상",
+     "html": "summary/kim-ms-gu-trauma.html",
+     "img": "summary/kim-ms-gu-trauma.jpg",
+     "pdf": "summary/kim-ms-gu-trauma.pdf",
+     "src": "26 학습부 21번(검안) · 생식비뇨손상"
+    }
+   ]
+  },
+  {
+   "prof": "고영권",
+   "items": [
+    {
+     "title": "소아신장질환 — 혈뇨·단백뇨·PSGN·신증후군·IgA·HSP·HUS",
+     "html": "summary/ko-yk-peds-glomerular.html",
+     "img": "summary/ko-yk-peds-glomerular.jpg",
+     "pdf": "summary/ko-yk-peds-glomerular.pdf",
+     "src": "26 학습부 15번(초안) · 소아신장질환"
+    },
+    {
+     "title": "소아비뇨 — 소아 UTI·VUR·물콩팥증·고환 염전·야뇨증",
+     "html": "summary/ko-yk-peds-urology.html",
+     "img": "summary/ko-yk-peds-urology.jpg",
+     "pdf": "summary/ko-yk-peds-urology.pdf",
+     "src": "26 학습부 23번(검안) · 소아비뇨"
+    }
+   ]
+  },
+  {
+   "prof": "유영선",
+   "items": [
+    {
+     "title": "투석을 위한 혈관접근 — 동정맥루·인조혈관·합병증",
+     "html": "summary/yoo-ys-vascular-access.html",
+     "img": "summary/yoo-ys-vascular-access.jpg",
+     "pdf": "summary/yoo-ys-vascular-access.pdf",
+     "src": "26 학습부 22번(검안) · 투석을 위한 혈관접근"
+    }
+   ]
+  },
+  {
+   "prof": "조원진",
+   "items": [
+    {
+     "title": "배뇨장애 — 배뇨 신경생리·신경인성 방광·요실금",
+     "html": "summary/cho-wj-voiding-dysfunction.html",
+     "img": "summary/cho-wj-voiding-dysfunction.jpg",
+     "pdf": "summary/cho-wj-voiding-dysfunction.pdf",
+     "src": "26 학습부 24번(검안) · 배뇨장애"
+    }
+   ]
+  },
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "신요로계 영상진단 — CT·Bosniak·APN·결석·방광 손상·부신",
+     "html": "summary/hong-jh-gu-imaging.html",
+     "img": "summary/hong-jh-gu-imaging.jpg",
+     "pdf": "summary/hong-jh-gu-imaging.pdf",
+     "src": "26 학습부 25번(검안) · 신요로계 영상진단"
+    }
+   ]
+  }
+ ]
+}

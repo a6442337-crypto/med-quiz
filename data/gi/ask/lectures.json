@@ -1,0 +1,254 @@
+[
+ {
+  "lec": 1,
+  "title": "위장관의 해부 및 병리",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "선천성 소화기 질환 영상",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "위장관 질환의 증상과 징후 및 검사",
+  "prof": "이정인",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "소화성 궤양",
+  "prof": "김영대",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "위염·위장관 출혈",
+  "prof": "김영대",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "급성 복증 및 복막염",
+  "prof": "문성표",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "식도의 외과적 질환",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "결장 직장의 양성질환 Ⅱ",
+  "prof": "김성중",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "소아 소화기 질환의 증상 및 징후",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "결장, 직장, 항문의 해부생리",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "소화성 궤양의 외과적 치료",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "위암",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "항문질환",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "소장의 외과적 질환",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "결장·직장의 양성질환 Ⅰ",
+  "prof": "김영훈",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "결장직장암 원인과 진단",
+  "prof": "김성중",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "결장직장암 치료와 예후",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "염증성 장질환과 기타 양성질환 Ⅰ",
+  "prof": "이준",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "염증성 장질환과 기타 양성질환 Ⅱ",
+  "prof": "이준",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "소아 위장관 질환",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "위장관 질환의 영상",
+  "prof": "김진웅",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "간담도췌장의 해부학·담낭 질환",
+  "prof": "최남규",
+  "ver": "검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "소아 간담췌 질환",
+  "prof": "주정연",
+  "ver": "검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "간질환 환자에 대한 접근",
+  "prof": "이정인",
+  "ver": "검안",
+  "file": "lec24.txt"
+ },
+ {
+  "lec": 25,
+  "title": "간질환의 증상 및 징후",
+  "prof": "이정인",
+  "ver": "검안",
+  "file": "lec25.txt"
+ },
+ {
+  "lec": 26,
+  "title": "췌장염",
+  "prof": "이준형",
+  "ver": "검안",
+  "file": "lec26.txt"
+ },
+ {
+  "lec": 27,
+  "title": "간경변증",
+  "prof": "김성중",
+  "ver": "검안",
+  "file": "lec27.txt"
+ },
+ {
+  "lec": 28,
+  "title": "만성 간염 Ⅰ",
+  "prof": "이준형",
+  "ver": "초안",
+  "file": "lec28.txt"
+ },
+ {
+  "lec": 29,
+  "title": "만성 간염 Ⅱ",
+  "prof": "이준형",
+  "ver": "초안",
+  "file": "lec29.txt"
+ },
+ {
+  "lec": 30,
+  "title": "담도의 양성질환 2·간농양",
+  "prof": "신민호",
+  "ver": "검안",
+  "file": "lec30.txt"
+ },
+ {
+  "lec": 31,
+  "title": "간의 종양",
+  "prof": "신민호",
+  "ver": "검안",
+  "file": "lec31.txt"
+ },
+ {
+  "lec": 32,
+  "title": "췌장의 종양 2",
+  "prof": "신다겸",
+  "ver": "검안",
+  "file": "lec32.txt"
+ },
+ {
+  "lec": 33,
+  "title": "소화기 질환 증례토의",
+  "prof": "문성표",
+  "ver": "검안",
+  "file": "lec33.txt"
+ },
+ {
+  "lec": 34,
+  "title": "췌장의 종양 1",
+  "prof": "이준형",
+  "ver": "검안",
+  "file": "lec34.txt"
+ },
+ {
+  "lec": 35,
+  "title": "담도의 양성질환 1",
+  "prof": "이준형",
+  "ver": "검안",
+  "file": "lec35.txt"
+ },
+ {
+  "lec": 36,
+  "title": "간담췌 질환 영상",
+  "prof": "김진웅",
+  "ver": "검안",
+  "file": "lec36.txt"
+ }
+]
