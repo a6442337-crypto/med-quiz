@@ -21,7 +21,7 @@
 """
 import argparse, collections, difflib, html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import R, load_config, jload
+from common import R, load_config, jload, fix_old_hangul
 from timetable import lectures_of
 
 CIR = '①②③④⑤⑥⑦'
@@ -68,9 +68,9 @@ def main():
     ap.add_argument('--rel-years', default='2020,2021')
     a = ap.parse_args()
     W = pathlib.Path(a.work); D = R / 'data' / a.slug
-    A = json.loads((W / 'all.json').read_text())
+    A = json.loads(fix_old_hangul((W / 'all.json').read_text()))
     if (W / 'extra.json').exists():
-        A += json.loads((W / 'extra.json').read_text())
+        A += json.loads(fix_old_hangul((W / 'extra.json').read_text()))
     CH = json.loads((D / 'chapters.json').read_text())
     PIDX = {c['prof']: i for i, c in enumerate(CH)}
     relyears = {int(y) for y in a.rel_years.split(',') if y}

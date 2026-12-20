@@ -100,6 +100,7 @@ python3 tools/timetable.py lectures <slug>
 ### 3-3. 읽기와 추출
 - `read_drive_file(file_id, account="dept", part=N)`로 **마지막 부까지** 모두 읽는다. 결과가 크면 "Output has been saved to <경로>"로 파일에 저장된다. 그 파일을 `$W/<연도><a|b>_<N>.txt`로 복사하고, 부를 순서대로 이어 붙여 `$W/<연도><a|b>.txt`를 만든다.
 - 작은 부는 결과가 대화에 그대로 들어온다. 이때는 필요한 문항만 `$W/extra.json`에 손으로 옮긴다(형식은 아래). 마지막 부에 2026년 담당이 아닌 교수 문항이나 주관식만 남았다면 읽지 않아도 된다(첫 부의 "복원순서/출제교수님" 표로 판단).
+- **옛한글 깨짐**(2026-12-20): 한글 문서에서 'ㅏ'가 아래아로 입력된 글자(예: 짝→첫가끝 조합 ㅉ+아래아+ㄱ), 가운뎃점 자리의 아래아, 홀로 쓰인 첫소리 글머리는 웹에서 옛한글로 보인다. assemble.py·short.py·ask_index.py가 읽을 때 `common.fix_old_hangul`로 고치고, validate.py가 data/<slug>에 남은 조합형 자모(U+1100–11FF 등)를 오류로 막는다. extra.json·past.json·요약표에 손으로 옮길 때도 이 함수를 거치거나 validate 오류를 보고 고친다.
 - "Too many subrequests" 오류가 나면 1분 뒤 한 번만 다시 시도한다. 그래도 안 되면 그 파일을 건너뛰고 리포트에 적는다.
 - 복원 해설(문항마다 `답:` 바로 뒤에 `# 홍길동 교수님`/`# 홍길동p`가 있는 형식)은 도구로 추출한다.
   ```bash

@@ -18,7 +18,7 @@
 import difflib, html, json, pathlib, re, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from assemble import clean_ex, NEWPARA
-from common import R, load_config, jload
+from common import R, load_config, jload, fix_old_hangul
 from timetable import lectures_of
 
 MISS = '<div class="small" style="color:#b07a12">[그림 누락: 원본 복원 파일의 그림을 아직 넣지 못했습니다]</div>'
@@ -55,11 +55,11 @@ def main():
         return CH[PIDX[p]]['groups'][-1][0]
     items = []
     for i in range(0, len(args), 3):
-        for x in json.loads(unicodedata.normalize('NFC', open(args[i]).read())):
+        for x in json.loads(fix_old_hangul(unicodedata.normalize('NFC', open(args[i]).read()))):
             if x['prof'] in PIDX and len(x['opts']) < 4 and x.get('ans', '').strip():
                 items.append(dict(x, year=int(args[i + 1]), q=int(args[i + 2])))
     if (W / 'short_extra.json').exists():
-        items += [x for x in json.loads((W / 'short_extra.json').read_text()) if x['prof'] in PIDX]
+        items += [x for x in json.loads(fix_old_hangul((W / 'short_extra.json').read_text())) if x['prof'] in PIDX]
     groups = []
     for it in sorted(items, key=lambda x: -x['year']):
         for g in groups:

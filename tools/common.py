@@ -6,6 +6,30 @@ R = pathlib.Path(__file__).resolve().parent.parent
 KST = dt.timezone(dt.timedelta(hours=9))
 
 
+# 옛한글(첫가끝 조합) 깨짐: 한글 문서에서 'ㅏ'가 아래아(ᆞ)로 입력된 글자(ᄍᆞᆨ→짝, ᄁᆞ→까),
+# 가운뎃점 자리의 아래아(운영자ᆞ강사), 홀로 쓰인 첫소리(ᄀ·ᄂ 글머리)가 그대로 옮겨지면 웹에서 옛한글로 보인다.
+# 학습부·복원 기출에서 글자를 가져오는 모든 곳(ask_index.clean, assemble, short)이 이 함수를 거치고,
+# validate.py가 남은 조합형 자모(U+1100–11FF, A960–A97F, D7B0–D7FF)를 오류로 잡는다(2026-12-20).
+_OLD_WORDS = {'어\u1104\u1160\u11ab': '어떤', '오\u115f\u119e\u11bb': '왔'}
+_CHO_COMPAT = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
+OLD_HANGUL_RE = re.compile('[\u1100-\u11ff\ua960-\ua97f\ud7b0-\ud7ff]')
+
+
+def fix_old_hangul(text):
+    import unicodedata
+    if not OLD_HANGUL_RE.search(text):
+        return text
+    for a, b in _OLD_WORDS.items():
+        text = text.replace(a, b)
+    # 첫소리 + 아래아(+ 받침) → 첫소리 + ㅏ(+ 받침)
+    text = re.sub('([\u1100-\u1112])\u119e', lambda m: m.group(1) + '\u1161', text)
+    text = text.replace('\u119e', '·')  # 남은 아래아는 가운뎃점
+    text = unicodedata.normalize('NFC', text)
+    # 홀로 남은 현대 첫소리 → 호환 자모(ㄱ, ㄴ…)
+    text = re.sub('[\u1100-\u1112](?![\u1161-\u11a7])', lambda m: _CHO_COMPAT[ord(m.group()) - 0x1100], text)
+    return unicodedata.normalize('NFC', text)
+
+
 def today_kst():
     return dt.datetime.now(KST).date()
 

@@ -486,7 +486,7 @@ RIG-1-like receptors (RLRs)
 * Discrimination between viral RNA and human RNA
 -Viral RNAs have no capping → uncapped 5’-triphosphate RNAs
 -Human RNA capping: the addition of a modified guanin nucleotide, a 7 methylguanosine (m7G), to the 5’ triphosphate end of mRNA
-바이러스 RNA와 사람 RNA는 어떻게 구별할ᄁᆞ? 바이러스 중에는 RNA가 바로 들어가서 mRNA가 될 수 있는 것도 있고, 다시 복제를 한 다음에 mRNA를 만들어야 하는 것도 있음
+바이러스 RNA와 사람 RNA는 어떻게 구별할까? 바이러스 중에는 RNA가 바로 들어가서 mRNA가 될 수 있는 것도 있고, 다시 복제를 한 다음에 mRNA를 만들어야 하는 것도 있음
 =>바이러스 RNA는 mRNA와 다르다는 얘기
 Human mRNA는 5′ 쪽에 capping이 돼 있음. 바이러스 RNA는 그런 형태로 되어 있지 않음 → receptor들이 그것을 구별해서 인식할 수 있다.
 * TLR-3, -7, -9 sense extracellular viral RNAs and DNAs that enter the cell via the endocytic pathway

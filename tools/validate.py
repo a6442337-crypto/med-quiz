@@ -6,7 +6,7 @@
 CIR = "①②③④⑤⑥⑦"
 import json, pathlib, re, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import R
+from common import R, OLD_HANGUL_RE
 
 # 사이트·PDF·데이터에 넣지 않는 것: 학생 개인정보(전화번호, '○○ 학우' 같은 이름 표기).
 # '학습부'라는 출처 표기는 허용(2026-11-16 사용자 결정).
@@ -145,6 +145,13 @@ def main():
         # 예외: 시간표 탭 맨 아래 데이터 제공자 표기(<p class="credit">…</p>, 사용자 요청 2026-12-10)
         txt = re.sub(r'<p class="credit">.*?</p>', '', p.read_text(), flags=re.S) if p.exists() else ''
         if p.exists() and any(rx.search(txt) for rx, _ in FORBIDDEN_RE): allerr.append(f'{p.relative_to(R)}: 개인정보 포함')
+    # 옛한글(첫가끝 조합형 자모)로 깨진 글자: 과목 원본(data/<slug>) — 페이지·색인은 여기서 만들어진다(2026-12-20)
+    for s in slugs:
+        for base in (R / 'data' / s,):
+            for f in sorted(base.rglob('*')):
+                if f.suffix in ('.json', '.txt', '.html', '.js') and f.is_file():
+                    t = f.read_text(errors='ignore'); m = OLD_HANGUL_RE.search(t)
+                    if m: allerr.append(f'{f.relative_to(R)}: 옛한글로 깨진 글자 ({t[max(0, m.start() - 8):m.end() + 8]!r}) — tools/common.py fix_old_hangul로 고칠 것')
     for x in allerr: print('오류:', x)
     print(f'검사 {len(slugs)}과목 · 오류 {len(allerr)}개')
     sys.exit(1 if allerr else 0)
