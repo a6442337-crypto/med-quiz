@@ -18,7 +18,7 @@
 """
 import argparse, json, pathlib, re, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import R
+from common import R, fix_old_hangul
 
 S = 256         # 역색인 샤드 수 (많을수록 질문 하나가 읽는 양이 줄어 Worker CPU 한도에 유리)
 G = 40          # 조각 파일 하나에 든 조각 수
@@ -103,7 +103,7 @@ def fix_symbols(text):
 
 
 def clean(raw):
-    raw = fix_symbols(unicodedata.normalize('NFC', raw))
+    raw = fix_old_hangul(fix_symbols(unicodedata.normalize('NFC', raw)))
     names = names_in(raw)
     raw = re.sub(r'<[^>\n]*학습부[^>\n]*>', '', raw)
     raw = PAGEHEAD.sub('\n', raw); raw = RUNHEAD.sub('\n', raw)
