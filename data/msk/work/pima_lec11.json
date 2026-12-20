@@ -1,0 +1,117 @@
+{
+ "lec": 11,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "말초 신경병증의 증상 — 지각 고유 영역",
+   "section": "",
+   "lines": [
+    "26pf) autonomous zone 감각 저하 → 신경근 배제, 그 말초신경 문제로 거의 단정 26Pま"
+   ],
+   "past_mark": true,
+   "first": 2,
+   "past": []
+  },
+  {
+   "concept": "골든타임 — 근육이 먼저",
+   "section": "",
+   "lines": [
+    "4) 골든타임 26pf) 신경이나 뼈, tendon 때문이 아닌 근육 때문이다!! 26Pま",
+    "a. 근육 – 근골격계 중 blood supply가 안됐을 때 가장 먼저 손상됨. 23ま26Pま",
+    "- 6-12시간 후 비가역적 변화 (6-8시간: 재접합의 Golden time) 25Pま26Pま",
+    "- 근육의 골든타임이 신경에 대한 골든타임보다 짧다 (우선순위는 근육이 먼저여야) 25Pま26Pま",
+    "- 응급 근막절개술(fasciotomy) 26Pま",
+    "26pf) [case 1] 눈에 보이는 뼈가 다가 아니고 근육이 살아야 한다. 손발에서는 혈관과 근육이 중요하다는 것을 강조 26Pま"
+   ],
+   "past_mark": true,
+   "first": 18,
+   "past": []
+  },
+  {
+   "concept": "심부정맥혈전증 — 예방·고위험군",
+   "section": "",
+   "lines": [
+    "(1) Deep vein thrombosis(심부 정맥 혈전증) 16ま25Pま26Pま",
+    "⑤ 치료 – DVT 예방이 가장 중요. 26Pま",
+    "High risk factor : 비만, 다발성 외상, 수술, 고령, 심혈관 질환, 폐 질환, 암 환자, 정맥류 등 25ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 10,
+   "past": []
+  },
+  {
+   "concept": "구획증후군 — 수상 정도보다 심한 통증",
+   "section": "",
+   "lines": [
+    "- pain = 수상(injury) 정도보다 심한 통증 26Pま",
+    "26pf) 특히 외상 환자라면 구획 증후군이 아닌지 봐야 한다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 16,
+   "past": []
+  },
+  {
+   "concept": "경직형 뇌성마비 (Spastic type) – m/c",
+   "section": "",
+   "lines": [
+    ": 심부건 반사 항진 (DTR) 26Pま, 간대성 경련=clonus (+)",
+    "pyramidal tract의 문제는 뇌의 병변 반대측에 마비 일으킴. (hemiplegia) 26Pま"
+   ],
+   "past_mark": true,
+   "first": 4,
+   "past": []
+  },
+  {
+   "concept": "말초신경 손상 분류 — 진탕·축삭 단열·신경 단열",
+   "section": "",
+   "lines": [
+    "- 진탕과 축색 단열은 재생이 잘되지만, 신경 단열은 재생이 잘 안됨 26Pま"
+   ],
+   "past_mark": true,
+   "first": 6,
+   "past": []
+  },
+  {
+   "concept": "진행성 근이영양증 — Gowers' sign",
+   "section": "",
+   "lines": [
+    "*Gowers' sign (+) 16ま26Pま"
+   ],
+   "past_mark": true,
+   "first": 8,
+   "past": []
+  },
+  {
+   "concept": "Homans' sign과 Hoffmann sign 구분",
+   "section": "",
+   "lines": [
+    "a. Homans' sign 26Pま",
+    "26pf) Hoffmann sign과는 다르므로 서로 구분할 수 있어야 한다. 26Pま"
+   ],
+   "past_mark": true,
+   "first": 11,
+   "past": []
+  },
+  {
+   "concept": "신경인성 파행과 혈관성 파행 — 경사로 감별",
+   "section": "",
+   "lines": [
+    "26pf) 경사로 감별 : 신경인성 파행은 오르막(허리 굽힘)이 편하고 내리막(허리 폄)이 힘듦 26Pま"
+   ],
+   "past_mark": false,
+   "first": 9,
+   "past": []
+  },
+  {
+   "concept": "하지 동맥 주행 — 표재 대퇴동맥이 main",
+   "section": "",
+   "lines": [
+    "26pf) aorta에서 periphery까지 artery 주행과 그중 무엇이 main으로 내려오는지 정도는 알고 계시면 됩니다. 26Pま"
+   ],
+   "past_mark": false,
+   "first": 9,
+   "past": []
+  }
+ ],
+ "note": "2026-12-21 검안본(대화로 받은 한 부)의 26Pま 줄을 손으로 나눠 개념으로 정리"
+}
