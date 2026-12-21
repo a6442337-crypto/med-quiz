@@ -1,0 +1,94 @@
+순환기학의 소개 (2026/09/14)
+순환기학 – 정중화 교수님 01번
+순환기학 1번 학습부. 올해 처음 생긴 수업이라 모든 내용을 새로 작성했습니다. 교수님께서 강의안없이 칠판에 프리스타일로 순환기학의 뼈대를 잡는 느낌의 수업을 진행하셨습니다. 딱히 강조점이랄게 없기도 했고 과연 이게 시험에 나올까하는 생각도 드는 것 같습니다. 앞으로 배울 순환기학이 대강 이런 흐름이다 정도 알고 가시는 용도로 읽어보시면 좋지 않을까 생각합니다.
+(검안) 순환기학을 전반적으로 소개해주시는 내용이라 가볍게 읽어보시면 좋을 것 같습니다. 26검)표시는 최대한 자제하고 검정 글씨로 수정하였습니다.
+- 중요 수정 사항 : p.6 ‘Tricuspid valve는 regurgitation은 거의 없고 stenosis만 발생’ -> ‘Tricuspid valve는 stenosis는 거의 없고 regurgitation 위주로 발생’으로 수정
+- 간단한 설명 보충 : p.2 Hypertrophic cardiomyopathy / p.3 Coronary artery / p.5 Nodal cell / p.6 Arrhythmia / p.8 Aspirin / p.9 GDMT full term 추가 / 26검) 추가 p.2,p.8
+< 목차 > 심장의 구조 및 질환 (1) 심근질환 2) 전도계질환 3) 판막질환 4) 심낭막질환) / 심장질환의 진단 / 심장질환의 치료
+1. 심장의 구조 및 질환
+1) Intro
+순환기학의 심장에는 성인심장과 소아심장이 있고, 성인심장에서 질환, 검사법, 치료법을 배운다. 치료법에는 약물, 중재시술, 수술이 있다. 심장의 구조와 생리가 검사법과 치료법의 근간이 된다. 심장은 근육, 전도계, 혈관, 판막, 심낭막, 피로 구성되어 있다.
+2) Idiopathic Cardiomyopathy
+Hypertrophic, Dilated, restricted cardiomyopathy는 Idiopathic하다. Hypertrophic은 유전질환이 흔하고, Dilated는 Viral infection에서 lymphocyte infiltration이 myocardial cell을 파괴할 때 잘생긴다. Restrictive는 Sarcoidosis, Amyloidosis같은 infiltrative disease가 심장의 interstitium, myofiber사이사이 공간에 발생할 때 사이토카인 반응을 일으켜 myocardial cell을 파괴할 때 발생한다.
+(1) Hypertrophic cardiomyopathy
+- 근육이 두꺼워진 질환
+- RA로 SVC와 IVC가 들어오고, LA에는 pulmonary v.이 들어오는 구멍이 4개가 있다.
+- RV는 5mm이하의 두께로 벽이 가늘고(강의에서 LV로 설명하셨는데 잘못 말씀하신 것 같습니다) LV는 10mm전후의 두께로 벽이 두껍고, 내부에 papillary m.을 가지고 있다.
+- LV와 RV를 지나는 선을 기준으로 잘라보면 LV는 도넛같이 동그란 모양으로 보이고, RV는 약간 삼각형같이 구부러진 모양으로 보인다.
+- LV의 벽이 두꺼워지면 Left ventricle hypertrophy, RV의 벽이 두꺼워지면 Right ventricle hypertrophy로 부르고 이런 식으로 4개의 각 방마다 hypertrophy 명칭이 있다.
+- Hypertrophic cardiomyopathy는 현미경적으로 관찰하면 Myofibril 개수가 늘어있다(dilated cardiomyopathy와 감별점 26Pま
+(참고로, Hypertrophic cardiomyopathy는 Myofibril 개수 증가로 인해 심근 두께가 증가하고, Dilated cardiomyopathy는 Sarcomere 개수 증가로 인해 심근 길이가 길어져 심장 크기가 커집니다.)
+- 26검) Hypertrophic cardiomyopathy는 myosin head의 genetic mutation에 의해 발생하는 경우를 예시로 들면서, 유전질환이 많다고 하셨습니다.
+(2) Dilated cardiomyopathy
+- Dilated cardiomyopathy는 벽이 두껍지는 않은데 벽의 크기가 커지는 질환
+- Dilated cardiomyopathy는 현미경적으로 관찰하면 Sarcomere의 개수가 늘어있다(hypertrophic cardiomyopathy와 감별점)
+(3) Restricted cardiomyopathy
+- 심장의 운동성에 Contraction과 relaxation이 있고, Contraction의 Power를 Systolic power, Relaxation의 Power를 Lusitropic Power라고 부른다.
+- Restricted cardiomyopathy는 Lusitropic power가 망가져서 생기는 diastolic dysfunction으로 심장으로 들어오는 피가 줄어들어 결과적으로 Stroke Volume이 줄어들기 때문에 Contraction이 안되는 질환만큼 심각하다.
+3) Ischemic cardiomyopathy
+(1) 협심증
+- Coronary artery의 구조 : Coronary artery는 aorta root의 sinus of valsalva 부위에서 기시한다.
+오른쪽으로 Rt. Coronary a.가 나오고, 이는 Post. descending a.와 Post. lateral br.로 나눠진다. 왼쪽으로 Lt. main coronary a.가 나와서 뒤쪽으로 감아도는 Lt. circumflex a.와 Lt. anterior descending a.가 나오고 Lt. anterior descending a.에서 D1, D2라는 가지가 나오고 Lt. circumflex a.에서 M1, M2라는 가지가 나온다.
+Coronary a.에 stenosis가 생기면 Ischemia가 발생한다. Ischemia는 Supply(coronary flow)와 Demand(Myocardial oxygen consumption)가 맞지 않는 상태를 말한다. 심근이 분당 60~100회 운동하려면 에너지 공급이 필요하고 이는 ATP를 통해 전달된다. ATP를 만드는 방법은 glucose를 이용하는 방법과 fatty acid, ketone을 이용하는 방법이 있고, 정상 성인에서는 Fatty acid와 ketone을 많이 이용한다.
+심근에 문제가 생기면 Fatty acid 대사가 떨어지고 Glucose 대사가 올라가면서 산소 요구량이 엄청 올라서 심근이 허혈상태가 된다. 이를 해결하기 위해 ketone을 공급해주는 약이 나왔고, 이게 SGLT2 inhibitor이다. 소변에서 glucose재흡수를 억제해서 체내 glucose가 부족하면 우리몸은 ATP를 만들기위해서 ketone을 쓰게되는 원리이다. 당뇨병약으로 출시되었지만 심장이 좋아지는 약이다.
+26초) Fatty acid와 ketone을 이용해서 ATP를 만들때도 산소가 필요하며, 심장에서 Glucose대신 Fatty acid, Ketone을 쓰는 이유는 포도당은 뇌에서 사용하기 위해 양보하고 지방산이 우리 몸에 많이 축적되어있기 때문이라고 합니다.
+(2) Stenosis
+- 모든 전신 혈관의 artery는 endothelium, media, adventitia로 이루어진 three layer이다.
+Endothelium : NO에 의해서 relaxation. 야채나 과일을 먹게되면 함유된 NO3가 Saliva에 의해 NO2로 전환되고, NO2는 위장관에서 NO로 전환되는데, NO가 혈관으로 흡수되면 endothelium을 relaxation시키는 역할을 한다.
+Endothelial cell 사이사이 공간으로 LDL이 들어가면 subintimal(=subendothelial) deposition이 일어나서 안쪽에 쌓이게 되고 침착이 많이되면 혈관 내로 튀어나오게 되고 이를 plaque(동맥 경화반)라고 한다.
+Plaque가 flow를 제한할 정도(50% 이상 좁아짐)가 되면 Stenosis라고 부르고, 70% 이상 좁아져서 환자에게 chest pain 등 증세를 일으키면 Angina(협심증)라고 부르고 Stable과 Unstable 두가지 타입이 있다.
+Stable Angina와 unstable Angina : Stable Angina는 그냥 커져있는 상태를 말한다. Plaque의 껍질은 fibrous cap으로 이뤄져있고, 내부는 lipid(phagocytosis한 macrophage들이 모여서 liquified 되어있다). 이게 썩으면 necrosis가 되고, necrosis가 생기면 터지게 되는데 터지게 되면 Unstable이라 부르고, 여기에 Myocardial infarction(NSTEMI, STEMI로 구분)과 Unstable Angina가 속한다.
+Plaque가 터지게되면 fibrin이 망을 형성하고 RBC, PLT 등이 달라붙고 Platelet aggregation(vWF에 의해 GP2b/3a가 활성화됨)이 유발되고 Thrombus(혈전)가 생긴다. PLT만 엉겨붙으면 white Thrombus, RBC까지 엉겨붙으면 Red Thrombus.
+Angina의 증세 : 허혈에 의해서 tightness가 생기는 chest pain이 가장 흔하게 발생하고, 이는 운동할 때 심해졌다가 쉴 때 괜찮아지는 exertional pain으로 나타난다.
+MI : Coronary a. 들이 혈전으로 완전히 막혀버리는 경우. 심근에 혈액공급이 안되어 심근이 괴사하기 시작하고 괴사에 의해 심근이 죽어가는 단계를 MI라고 부른다. 심근은 원래 피가 적게오면 운동을 안하고 다시 혈액이 공급되면 다시 뛰는 Hibernation이라는 메커니즘을 갖고 있기 때문에 심초음파를 이용해 MI를 판단할 때 다시 혈류 공급이 되었을 때 뛰는지 여부를 보고 판단할 수 있다.
+3) 전도계 질환
+(1) 전도계
+RA와 SVC junction에 있는 Sinoatrial Node는 겉은 fibrous cap으로, 내부는 세포덩어리로 구성되어있다. 세포덩어리는 Nodal cell로 되어있고, 이는 일반 세포와는 다른 액션포텐셜을 보인다. 또한, RCA에 의해 혈액 공급을 받는다.
+Nodal cell의 Action potential : 일반 세포의 Action potential과 다르게 자발적인 depolarization이 관찰되고, threshold를 넘으면 spike가 생기는 모습을 보인다. 이를 통해 분당 60~100회의 자발적인 맥박을 만들어낸다. (Nodal cell의 spontaneous depolarization을 담당하는 ion channel은 funny channel)
+SA node에서 발생된 전기신호는 AV node와 LA로 전달되는데 AV node로 전달하는 길을 internodal fiber, LA로 전달하는 길을 Interatrial fiber라고 부른다. fiber가 lipid로 코팅되어 있어서 빠르게 신호를 전달할 수 있다. 다음으로 Atrium에서 Ventricle로 이어지는 길이 His bundle이다. His bundle은 Lt. bundle과 Rt. bundle로 나눠지고, Lt. bundle은 다시 Lt. anterior과 Lt. posterior로 나뉜다. bundle의 말단은 미세한 섬유가 되어 근육에 박히게 되는데 이를 Purkinje fiber라고 한다.
+(2) 전도계 질환
+전도계에 병이 발생하면 Sinoatrial node부터 시작해서 AV node, Lt. bundle, Rt. bundle 이런식으로 발생한다.
+Sinoatrial 질환 : Sinoatrial dysfunction(SA block – 1도, 2도(type1, 2), 3도로 구분, Sick sinus syndrome) -> 자세한 질환은 각론에서 배우자고 하셨습니다.
+AV node 질환 : AVN block(1도, 2도(type1, 2), 3도로 구분, 이 중 2도의 type 1을 Wenckebach block(벤케바흐 블록)이라 부른다.
+Right bundle 질환 : Right bundle branch block
+Left bundle 질환 : Left bundle branch block이라하고, 자세히는 Lt. anterior Fascicle에 생기면 Lt. anterior fascicle block, Lt. posterior Fascicle에 생기면 Lt. posterior fascicle block이라 부른다.
+(3) Arrhythmia
+주로 LA와 LV에서 질환이 발생한다.
+LA의 대표적인 부정맥 : Atrial fibrillation, Atrial flutter, Atrial Premature Beat, Atrial tachycardia
+LV의 대표적인 부정맥 : Ventricular tachycardia, Ventricular fibrillation, Ventricular flutter, Ventricular Premature Beat
+기형에 의한 부정맥 : PSVT(re-entry tachycardia, 주로 accessory pathway(=WPW)에 의해 발생)
+4) 판막 질환
+(1) 판막질환
+심장의 판막은 Tricuspid Valve, Mitral valve, Aortic valve, Pulmonary valve 4가지로 구성되어있다. 일부 사람의 경우 IVC 입구에 있던 valve(Eustachian valve)가 남아있기도하다.
+판막질환은 크게 Stenosis와 Regurgitation이 있다. Tricuspid Valve는 stenosis는 거의 없고 regurgitation 위주로 발생하고 나머지 3개 valve는 Stenosis, Regurgitation 둘 다 발생할 수 있다.
+(2) Stenosis
+Ex) Aortic Valve Stenosis : 잘 안열리고 완전히 닫히지 않는 모습. Stenosis가 생기면 Flow acceleration이 생긴다. 단위시간당 관을 지나는 피의 양이 같아야하는데 이를 채우기 위해서 혈류속도가 빨라져서 발생한다. Flow acceleration은 청진상 murmur로 나타난다. Stenosis가 심할수록 murmur가 강하게 들린다.
+(3) Regurgitation
+Ex) Mitral Valve regurgitation : Mitral valve는 Anterior Mitral valve leaflet과 Posterior Mitral valve leaflet으로 구성되어있다. 판막이 혈액 흐름의 반대방향으로 밀리는 prolapse 현상이 생기면 피가 역류해서 Regurgitation이 발생한다.
+5) 혈관 질환 – 별로 중요하지 않다고 넘어가셨습니다.
+6) 심낭막 질환
+- 심낭은 visceral pericardium과 parietal pericardium으로 둘러싸인 공간을 말한다.
+- 심낭에 물이 차면 Pericardial effusion이라 부르고, 물이 많이차서 RV가 팽창하는 걸 방해하게되면 Tamponade라 부른다. Tamponade가 발생하면 RV가 정상적으로 팽창하지 못하고, SVC, IVC에서 온 혈액이 RV까지 잘 못들어오는 상황이 발생한다. 결과적으로 SV에 영향을 주고, BP가 떨어지게 된다.
+- 심낭에 염증이 생기면 Pericarditis라 부르고, Viral과 immune에 의해 발생한다.
+2. 심장 질환의 진단
+(1) 검사법
+- ~gram과 ~graphy의 차이 : graphy는 검사 행위(과정)고, gram은 검사를 통해 얻은 결과물을 의미한다.
+- EKG (심전도) : 학생수준에서는 이거만 알면 충분하다. 26Pま
+- Echocardiography / Cardiac CT / MRI / Coronary angiography / Cardiac catheterization / Electrophysiologic study(EPS) / HUT(Head-Up Tilt test)
+- Holter(첫글자 대문자 주의) : 3일, 7일, 14일짜리가 있다.
+- ABPM(Ambulatory Blood Pressure Monitoring)과 CART BP(반지형 연속 혈압 측정기)
+- (Implantable or not) Event recorder
+3. 심장 질환의 치료 (약물, 중재시술, 수술)
+(1) 약물
+- 약을 쓸 수 있는 질환 : Hypertension, Arrhythmia, Angina(MI 포함), dyslipidemia, cardiomyopathy 등
+- Hypertension : ACE inhibitor(~pril) / Angiotensin Receptor Blocker(~sartan) / Beta blocker(Carvedilol, Bisoprolol) / Calcium channel blocker(Amlodipine, Levotension, Diltiazem, Verapamil) / diuretics(Furosemide, Hydrochlorothiazide, Indapamide)
+- Arrhythmia : 부정맥은 1, 2, 3, 4의 classification과 Digoxin, Adenosine의 unclassified로 구분된다. Class 1의 치료제는 sodium channel blocker(Mexiletine, Propafenone, lidocaine), Class 2의 치료제는 Beta blocker, Class 3의 치료제는 potassium channel blocker(Amiodarone, Dronedarone, sotalol), Class 4의 치료제는 calcium channel blocker
+- Angina : 혈관 확장제(nitrate, nitrite 계열) / Beta blocker - HR을 감소시켜서 심근의 산소요구량을 낮추는 기전. 흉통이 감소됨
+26검) Nitrate와 Beta blocker를 병용하면 chest pain 개선 효과가 더 크게 나타난다고 하셨습니다.
+- MI : 항혈소판제 - anti-platelet, aspirin과 clopidogrel이 속하고 혈소판 응집을 억제 (aspirin은 thromboxane A2를 억제하여 혈소판 응집을 막음) / Thrombolytics - Urokinase, tPA, 혈전을 녹이는 약제 / Anticoagulant - Warfarin, INR를 보고 2~3으로 유지해야하지만 이게 꽤 어렵다. 따라서 요새는 NOAC(Rivaroxaban, Edoxaban)이라는 약제를 사용한다.
+- Dyslipidemia : Mixed dyslipidemia – hypercholesterolemia + Low HDL + Hyper Triglyceride / Calculated LDL = TG/5 + HDL (학습부 표기 그대로) / Hypercholesterolemia의 치료약 – Statin(간에서 콜레스테롤, LDL 합성 억제, Atorvastatin, Rosuvastatin) / LDL cholesterol이 180mg/dL을 초과하는 경우 familial cholesterolemia로 부르고, 유전된다. 아킬레스건이 두꺼워져있고, 눈가에 Xanthelasma가 보인다. / 요새는 Apolipoprotein B를 측정하기도 한다. / Hypertriglyceridemia - TG가 높으면 Fibrate, Omega3를 사용한다. / Low HDL – 임상적으로 사용되는 약제는 없음.
++) Hepatocyte의 표면에는 LDL receptor가 있어서 순환하는 LDL을 흡수한다. 고콜레스테롤 환자에서는 LDL receptor가 down regulation되고, PCSK9에 의해서 LDL receptor가 파괴되는 현상이 더 많이 나타난다. 요새는 PCSK9 inhibitor가 개발되었다. 26Pま
+- Cardiomyopathy : 4 pillars(GDMT=Guideline-Directed Medical Therapy)치료가 나오면서 cardiomyopathy 치료의 패러다임이 많이 바뀌었고, 특히 dilated cardiomyopathy의 치료에서 변화가 많았다. 26Pま
+: 4 pillars – 1) ARB + sacubitril 2) Beta blocker 3) SGLT2 inhibitor 4) spironolactone
+: Sacubitril – Natriuretic peptide(ANP, BNP)는 체내 물이 많이 저류되면 sodium을 신장 밖으로 내보내는 역할을 한다. Heart failure에서는 Natriuretic peptide가 올라가서 NT-proBNP나 BNP를 측정하여 진단도구로도 이용한다. 이런 Natriuretic peptide를 파괴하는 물질을 억제하는 약이 sacubitril이다. Sacubitril에 ARB를 붙여서 Entresto라는 약으로 판매중이다.
+(문서 끝. 총 1부)

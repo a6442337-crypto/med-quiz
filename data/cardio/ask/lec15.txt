@@ -1,0 +1,1307 @@
+심도자검사, 심혈관 조영술 (2026/09/21)
+p4. 내용 색상 변경(LA에 카테터가 들어갈 수 없다는 점 강조)
+p5. 교수님께서 예시로 드신 혈압 내용 첨부
+p5 .26검안 추가설명
+p6. 26검안 추가설명
+p7. 내용 색상 변경
+p22. 26검안 추가설명
+p25. 26검안 추가설명
+p28. 내용추가
+전반적 가독성 향상 및 오탈자 수정
+심도자술, 심혈관 조영술
+0. Division of cardiology
+1. History
+1) progression of catheterization
+2) coronary angiography
+3) coronary angioplasty
+2. Current status
+1) Coronary angiogram
+2) Pitfalls of balloon angioplasty
+3) Stent angioplasty
+4) Interventionist field other than CAD
+3. 기출문제
+0. Division of cardiology
+interventionist
+Electrophysiologist
+Imaging/Echocardiographist
+- Coronary a.(관상동맥)은 3가닥으로 이루어져 있으며 심장 근육에 혈액 공급을 통해 oxygen을 제공하는 역할을 하는데, interventionist는 이러한 혈관들을 뚫는 사람들을 의미합니다.
+- 심장내과는 혈관(ex. coronary artery, aorta, peripheral vessels)을 담당하는 interventionist, conduction system과 같은 Pacemaker, 빈맥 등을 담당하는 Electrophysiologist, valve나 이런 것들을 imaging을 담당하는 echocardiographist가 있습니다. 요즘은 이 분야들이 융합되고 있으며, team approach를 많이 하는 추세입니다.
+pf) 윗 개념들은 시험에 나오지 않습니다.
+‘심도자검사’에서 심도자란?
+플라스틱 관을 혈관으로 삽입하여, 체내 절개 부위를 최소화하고. 피를 덜 흘리는 쪽으로 수술하는 치료법이다. 진단과 치료를 동시에 수행하며 약물 치료와 외과 수술의 중간 영역을 담당한다.
+1. History
+1) progression of catheterization; minimal invasive
+(1) Claude Bernard(12 July 1813 ~ 10 Feb 1878)
+- 최초의 심도자술
+- 말의 경정맥과 경동맥을 절개하여 우심실과 좌심실에 진입 (1844년)
+- 심도자술을 통하여 심장 내 압력을 측정 (1847년)
+진단목적으로 심도자술 사용
+(2) Pulmonary Artery Catheterization 20Pま21Pま22Pま23Pま,26Pま
+각 그림과 그래프에 해당하는 내용알기! 그림과 그래프를 보고 어디 pressure를 측정하는지 알 수 있어야함
+경제적으로 발전하면서 혈관 질환이 증가하고 수명이 늘어나게 되며, 부정맥 질환들(심방세동 등)이 증가합니다. 또한 판막질환(노화가 원인)이 증가하고 있으며, 이렇게 유행하는 심장질환들이 있습니다.
+심초음파의 발달로 활용이 줄어들었다가 퇴행성 판막질환의 증가로 치료를 위해 다시 증가 추세다.
+: 심인성 shock이냐 다른 원인에 의한 shock이냐 감별할 때 pul. a. wedge pressure 측정
+특히나, 심장 이식이 증가하면서, 정확하게 pulmonary artery pressure를 측정하는 것이 중요해졌습니다. 이 pressure를 측정하기 위해 jugular v. 또는 femoral v. 을 통해 카테터를 주입합니다.
+① Right atrial pressure
+② Right ventricular pressure
+③ Pulmonary artery pressure
+④ Pulmonary arterywedge pressure 17ま21ま
+atrium은 pressure가 낮음
+ventricle에서 systole, diastole이 일어남
+완만한 모양의 압력변화가 나타남
+카테터가 유일하게 들어갈 수 없는 부분: LA 26Pま
+<그림> Normal values and wave configurations by the pulmonary artery catheter
+* Pul. a. wedge pressure(폐동맥 쐐기압) 23Pま
+- LA는 유일하게 catheter가 들어갈 수 없는 곳 (정확한 LA pressure 측정: RA에서 septal puncture를 해야함)
+- 심장의 system은 closed system이기 때문에 pulmonary a.의 가장 끝부분을 풍선으로 막아 pressure를 인식하여 측정할 수 있습니다.
+- LA으로 들어가 직접 압력을 측정할 수 없기 때문에 pul. capillary wedge pressure를 측정하여 LA의 압력을 간접적으로 구하는 방법입니다.
+- 이는 pul. capillary wedge pressure와 lt. atrial pressure가 같을 것이라 가정
+- Volume이 많냐 적냐를 시사하는 소견(Pul. a. wedge pressure가 낮으면 volume 양이 적고, 높으면 volume 양이 많은 것) → 즉, volume status를 가장 잘 반영하는 지표
+- lt. atrial pressure = preload(심장에 걸리는 처음 압력)
+- 말초 vein(femoral v., jugular v.)으로 들어가게 되면 RA, RV로는 들어갈 수 있다.
+- 임상적 수치 해석 예시
+PCWP 2~3 mmHg(감소) + 혈압 저하(80/60) + 혈변 병력 → 저혈량성 저혈압
+PCWP 18~19 mmHg(증가) + 폐 울혈 + 쌕쌕거림(Wheezing) → 폐부종이므로 이뇨제 투여.
+* Pulmonary artery pressure
+: pulmonary HTN을 구할 때 사용
+22) 예전에는 이러한 각각의 pressure을 측정하는 방법이 문제로 나왔는데 요즘은 x
+(3) The discovery of X-ray (1895~)
+- Wilhelm Roentgen이 ‘X-ray'를 발견
+- 부인의 왼손으로 최초의 ‘X-ray' 찍음
+- catheter가 들어간 위치 파악하는데 기여
+(4) Werner Forssmann, 1st living human (1929)
+- 25세 의과대학 졸업
+- 인간에서 최초의 심도자술을 시행
+- Urethral catheter를 이용하여 arm vein을 통해 cardiac catheterization을 넣고 x-ray 찍음
+당시에는 병원에서 해고당하고 비뇨의학과로 시골에서 개업하면서 생활, 훗날 노벨상 수상
+26검) 앞서 봤던 최초의 심도자술은 말의 경정맥,경동맥을 노출시켜서 시행한 것이고 Forssmann이 행한 시술은 cut down하지 않았다는 차이가 있습니다.
+(5) Cournand and Richards Jr, 1940년대
+- Forssmann의 cardiac catheterization 방법으로 우측 심장의 생리학 연구, 노벨상 수상
+- Pressure and cardiac output measurement (oximetry)할 수 있는 방법 만듦
+- 실제로 The Oxygen Fick Principle은 임상에서도 많이 사용함
+26검) 이외에도 Thermodilution이라는 카테터를 우심방을 통해 폐동맥까지 삽입 후, 생리식염수를 빠르게 주입한 다음, 환자의 혈액과 생리식염수가 혼합될때 환자의 혈액 온도변화를 측정해 환자의 심박출량을 계산하는 방법도 간단히 언급하셨습니다.
+(6) Henry Zimmerman (1915-2007)
+-bilateral cardiac catheterization, 1950
+-First left heart catheterization, left ulnar artery cut-down
+(칼로 피부를 째고 혈관을 노출시키는 것)
+(처음으로 왼쪽으로의 접근을 시도함)
+(7) Sven Ivar Seldinger (1921-1998)
+이전에는 피부를 cut-down을 하고 catheterization 해야했기 때문에, 흉터와 같은 단점이 있었음
+- 혈관을 노출시키지 않고 경피적으로 (transcutaneous) 혈관에 삽관하는 기법을 개발 (endothelial injury 최소화)
+관을 밀어 넣다가 혈전이 생길 수 있기 때문에 needle을 통해 먼저 guide wire를 넣어줌.
+(이 needle을 Seldinger needle이라고 함)
+혈전증 잘 생기는 3가지 조건 (virchow’s triad): stasis of blood, hypercoagulability, endothelial injury
+25,26 pf) virchow’s triad 올해도 언급 하셨지만 가볍게 넘어갔습니다.
+2) coronary angiography
+(1) Mason Sones (1958) ★ 20Pま,19Pま,22Pま,23Pま,26王Pま(답 중에 하나)
+- 최초로 coronary angiogram (최초로 영상진단)
+; TV screen 통해 X-ray를 계속 찍어서 영상으로 실시간 중계 되도록
+- cardiac cinematographer이다.
+1st patient는 vagal reaction으로 실패
+- cardiac catheterization에서 Sones의 업적은 coranary bypass surgery와 interventional cardiology에 중요한 역할을 함
+(2) Melvin Paul Judkins
+- coronary angiography에 사용되는 카테터 기구 모양을 만듦
+(Judkins catheter: 현재도 가장 많이 사용되는 카테터)
+3) coronary angioplasty
+(1) Charles Theodore Dotter (1920-1985) ★ 25王Pま(첫번째 문제)
+17ま,18ま,19ま,22ま,23Pま,23ま,25王Pま,25ま, 26王Pま
+(17년도부터 강조하시고, 거의 매해 출제)
+중재시술의 아버지(최초의 중재시술-peripheral에 시행)
+- Only diagnosis → Also treatment
+(knife를 쓰지 않고, 기존에 진단만 하던 것에서 처음으로 치료를 함)
+- Jan 16, 1964 대퇴동맥 협착이었지만 수술을 거부하던 Laura Shaw를 시술로 치료, catheter 이용한 최초의 endovascular 치료!
+→ peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 catheter-delivered stent를 이용하여 치료
+처음으로 intervention을 성공시킨 의사
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소 중 17ま
+coronary a. 진단 = Mason sones
+25) Sones는 arteriography를 하지만, X-ray를 찍으면서 진단
+coronary a. 치료 = Andreas Gruentzig (두번째 문제) 25王Pま
+26pf) 우리나라에서는 1997년경 연세대 세브란스병원 조승연 교수가 최초로 Angioplasty 도입
+(2) Andreas R. Gruentzig ★★ 25王Pま(두번째 문제) 17ま,18ま,19ま,20ま,22ま,23ま,25王Pま,25ま, 26王Pま(거의 매해 출제)
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+(부엌에서 balloon angioplasty를 개발. Steve Jobs의 Garage와 Gruentzig의 kitchen 비교하심)
+- Dotter가 치료한 peripheral a.는 터져도 stable한 혈관인 반면, coronary a.는 터지면 부정맥이 오거나 pericardium에 피가 차서 cardiac tamponade가 올 수 있고, 사망에 이를 수 있는 혈관
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음
+- Together with Myler(흉부외과 의사) : coronary angioplasty during CABG
+→ 1st human case : failed engagement, cardiac arrest로 환자 사망
+→ (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+[사진] Gruentzig가 30세 보험 매판원에게 시행한 balloon angioplasty follow up한 사진
+(a) Stenosis before
+(b) immediately after
+(c) 10 years after
+(d) 23 years after
+- PCI: Percutaneous Coronary Intervention
+2. Current status
+1) Coronary angiogram
+25王Pま) 왼쪽은 혈관이 2개, 오른쪽은 혈관이 1개입니다.
+25) 위 王ま는 객관식 선택지로 출제하셨습니다.
+- Judkins 카테터 사용 → 시계/반시계방향으로 돌리면 혈관으로 들어감
+- 손목이나 다리 혈관으로 카테터가 들어가고 안에 플라스틱 관을 넣은 후 조영제 쏘면서 x-ray 영상을 계속해서 찍음
+→ 혈관이 막혔는지 확인 가능
+- 우리의 심장은 3D(입체)인데, 영상은 2D이기 때문에 단점 극복하기 위해서 여러 각도에서 촬영
+- cranial 쪽에서 찍으면 distal part 잘보임 / caudal 쪽에서 찍으면 prox. part 잘보임
+→ Left coronary artery
+: 두가닥으로 branch 냄 17ま,18ま,25王Pま
+→ Right coronary artery
+: 한가닥으로 branch 냄 17ま,18ま,25王Pま
+pf) 원래는 혈관은 하얗게 보이는데, 시술 시 혈관이 잘 보이도록 reverse하여 검은색으로 봄
+2) Pitfalls of balloon angioplasty ★ (balloon angioplasty의 위험,단점) 18ま,19Pま,20Pま,21Pま,21ま,22Pま,22ま, 23Pま,23ま,25王Pま, 26王Pま
+① early elastic recoil
+balloon으로 arterial lumen을 넓혀놓으면, 마치 다이어트 할 때 요요현상처럼 반동형성으로 다시 탄성이 줄어듦 → 혈관 크기 줄어듦
+② subintimal dissection with thrombus: 혈관벽이 찢어짐
+endothelial injury가 심하게 생기면 → 혈전이 생김 → 갑자기 확 막힘 (심근경색)
+→ 그래서 만든 것이 stent: 금속망 (찢어진 곳의 혈관 벽을 눌러 혈류 유지)
+그 전까지는 Gruentzig의 풍선을 이용했는데 recoil 현상으로 환자의 예후가 더 안 좋아지거나 풍선이 찢어져서 문제가 발생하였고 그런 문제점들을 해결하기 위해서 stent 기술이 도입되게 되었습니다.
+금속 stent는 balloon angioplasty의 단점인 recoil과 dissection을 방지할 수 있다!
+3) Stent angioplasty
+(1) Ulrich Sigwart & JaquesPuel (1986)
+- First stent implantation in human
+(2) Bare metal stent (BMS) 19Pま21Pま22Pま22ま23Pま
+Bare metal stent → Drug-eluting stent 과정을 잘 알아두는게 좋다고 하셨습니다.
+recoil이나 dissection과 같은 단점들 → 금속으로 눌러버리면 혈류량을 유지할 수 있음.
+이를 Bare metal stent (BMS)라고 함.
+Coronary a.의 눈에 보이지 않는 미세혈관의 혈류들이 재협착 일어나지 않도록 BMS에 구멍이 송송 뚫려 있음.
+(3) Drug-eluting stent(DES) ★21Pま22Pま22ま23Pま23ま(재흡착률 15%, 2세대는 5%)
+➤ DES 발명 원인
+- BMS: 시술 후 arterial injury에 의해 혈관 세포 재생 작용으로 scar formation,
+Neointimal hyperplasia 발생, 재협착을 초래함.
+- DES: BMS로 인한 재협착을 방지하기 위해서 발명
+by 항암제를 계속 조금씩 나오게 하는 폴리머 성분을 BMS와 결합시켜서 cell의 proliferation을 막음. BMS구멍 사이로 다시 세포들이 차는 부작용(stenosis)을 없앰.
+BMS는 재협착률 약 40%, 초창기 DES는 20%정도, 근래의 DES는 재협착률이 5% 미만으로 아주 좋아지고 있다.
+- 금속망으로 Bare-metal Stent를 사용했더니 재협착이 발생하여 cell의 hyperproliferation을 막아주는 약물 용출(Drug-eluting) stent를 사용하게 됐다.
+Drug에는 sirolimus와 Paclitaxel이 있는데, 이는 항암제의 일종
+➤ 1st generation DES
+위 그림은 1st generation DES의 구조입니다. (drug+polymer)
+위 그림은 이런 DES를 삽입했을 때 염증으로 인해 thrombosis가 생긴 모습을 나타낸 것이고, 이런 부작용을 없애기 위해 오른쪽과 같은 구조의 2nd generation DES를 만들어내게 된다.
+➤ 2nd generation DES
+2nd generation에서는 금속 두께 감소하고, 지지대를 CoCr 및 PtCr 합금으로 교체하고, 독성이 더 적은 약물로 교체하고, polymer가 inflmmation 반응이 적게 나오도록 교체하였다.
+최근에는 거의 2nd generation DES만 사용한다.
+요즘 나오는 스텐트의 종류에는 이런 것들이 있다 ~ 하시고 넘어갔습니다.
+➤ Bioresorbable Vascular Scaffold
+- 체내에서 녹을 수 있는 스텐트가 출시되었지만, 장기들이 재협착할 확률이 높아 퇴출
+25) Dotter와 Gruntzig 한 번 더 정리하고 가셨습니다.
+26년도) 올해 강의안에 없는 내용입니다.
+(5) Cardiogenic shock PCI (영상 보여주셨습니다)
+- 왼쪽 사진에 막힌 혈관을 마사지 해주면서 오른쪽 사진과 같이 시술함
+- Judkins 카테더를 걸고 조영제를 넣으면서 조영술 시행
+22, 23, 25) 추가로 VV, VA등 ECMO 에 대해 간단히 설명해주셨는데 ECMO는 류영상 교수님이 다루실 거라고 하셔서 여기 적진 않겠습니다.
+(6) Oxygen supply in coronaty artery
+- 보통 특정 부위의 허혈 증상을 없애려면
+1) 해당 부위의 산소 추출율을 늘리거나
+2) 혈류량을 늘린다.
+그러나 심장은 다른 organ들과는 달리 tissue에서 saturation을 조절하지 않고, 항상 혈류에서 최대로 산소를 추출한다. 따라서 Oxygen supply 같은 경우, “Flow가 많다 = Oxygen이 많다”이다. 심장에 허혈 증세가 있으면 심장의 혈류량을 늘리는 방법밖엔 없다.
+혈류량 이므로 심장의 허혈 증상을 없애려면 관상동맥의 혈압을 높이거나 혈관의 직경을 늘려줘야 한다.
+- 협심증을 진단하는 방법이 결국 ‘Ohm’s law’로, 혈류량 이므로 무조건 flow를 늘려주어야 한다.
+- Adenosine과 같은 약물을 이용하여 vasodilation을 시켜, 최대한 resistance를 없애 이 flow의 차이를 검사할 수 있다.
+(7) During maximal vasodilation
+(좌) 개별 심장혈관을 확장시켜서 flow를 관찰하고 평가한다.
+(우) 증상 없는 환자. 건강검진 CT에서 혈관 좁아보여서 검사. 운동부하검사(Treadmill test) 정상, 핵의학 SPECT도 정상, FFR (압력으로 혈류 재기)이 4분의 3 미만으로 (25%이상) 떨어지지 않아 정상이다. 결국 이 환자 stent 안넣어도 된다.
+→ flow가 정상이 되면, 허혈증상이 나타나지 않는다 !
+(8) Fractional flow reserve (FFR)
+25) 올해는 시험에 나오지 않습니다.
+18ま,19Pま,19ま,21Pま,23Pま
+Flow를 pressure로 치환한 것으로, 압력으로 혈류 재는건 FFR이다.
+plaque를 경계로 양쪽에서 압력을 재서 그 차이를 통해 병이 진짜 flow가 떨어져있는지를 검사한다.(압력으로 혈류 재는 검사) adenosine같은 혈관확장제를 쓰면 저항이 거의 없어져서 혈류가 급격하게 많아지게 되는데, 이 때 혈류의 비가 압력의 비가 된다. 따라서 이 검사는 동맥경화가 얼마나 심한지를 볼 수 있습니다.
+>>FFR이 0.75 미만: 협심증으로 인한 증상 즉, 25% 이상 혈류 감소여야만이, stent 시술한다.
+환자 case(71-year-ld male in OPD)를 보여주시면서 FFR이 0.75 밑으로 떨어지면 유의미한 허혈이 발생했다고 볼 수 있다고 하셨습니다.
+4) Interventionist field other than CAD
+요새는 coronary artery뿐만 아니라 aorta, 하지동맥, 판막질환, 부정맥 등도 수술하지 않고 시술로 치료하고 있음.
+(1) Aorta
+➤ Abdominal Aortic Aneurysm & Thoracic Aortic Aneurysm
+- 대동맥류는 터지면 대부분이 급사이기 때문에, 빠르게 치료해주어야 한다.
+- 복부대동맥류와 흉부대동맥류는 수술하는 경우 드물다! 주로 시술! 17ま
+→ AAA
+renal a.를 막아버리면 신부전이 올 수 있으므로 renal a. 밑에 가서 stent 편다. stent 밖 빈 공간에 정체된 혈액으로 혈전이 생성되고 혈전이 녹게 되면 결국 좁아져서 혈관벽이 붙게 되면서 치유됨.
+→ TAA surgical repair
+- TAA surgical repair 시에 deep hypolthermia와 cardiac arrest 발생!
+- mortality 3-20% / stroke rate 3-17%
+➤Aortic dissection→ hybrid treatment
+- Aortic dissection 시 Hybrid treatment 시행 + 만약 주위 혈관 있으면 stent의해 막아 버리니까 삽입하기 전에 먼저 다른 혈관과 문합해준다. (중요한 subclavian a. 같은 경우 막히면 안되기 때문에 hybrid를 통해 lt. common carotid a.에 연결시켜 준다.)
+(2) Peripheral artery disease
+➤ Distribution of peripheral artery disease
+➤68-year-old male with DM foot
+혈관 개통술을 해주면 피가 통하면서 괴사 범위가 줄어듦 → 절단을 피하거나 절단 부위가 줄어듦
+(3) Severity of MS – MVA 4~6cm²
+<mitral valve stenosis 진단 - MVA 측정>
+- mitral stenosis가 심해질수록 blood flow가 빨라지는데, 4V2이 pressure gradient.
+- echo를 통해 구멍 면적 자체를 측정하기도 함
+- pressure half time을 측정하여 220을 측정값으로 나눔
+pressure half time이 길어질수록 Mitral valve area는 작아지게 됨
+⇨ mitral valve area(MVA)는 6 정도 되는 것이 정상인데, MVA 값이 1.5 미만이면 severe MS
+(75% 이상 좁아져 있으면 유의미)
+(4) Structural heart disease
+- 수술을 언제 하느냐가 중요하다. 증상이 있고 severe한 경우 무조건 수술을 한다.
+- Severe 하지만 asymptomatic하고 수술하는 경우가 시험에 많이 나온다. (PBMC)
+- 뭐가 severe한 것인지 알아두는 것이 중요 22Pま,23Pま,25Pま
+- 판막 질환은 severe한 상황이 아니면 무조건 경과 관찰이고, 심지어 severe하다고 하더라도 증상이 있어야지만 수술할 수 있다.
+교수님 설명 추가_ 판막
+; 과거: 심장 멈추게 함 > pump(oxygenation) > 판막 갈아줌 > pump 끔 > 심장 다시 움직이게 함
+; 현재: 환자를 재워두고 심장이 뛰는 상황에서도 판막시술 가능 (Intervention)
+➤ Inoue balloon technique for percutaneous mitral ballon valvotomy
+- 승모판막 협착증 시 mild한 경우에는 대부분 수술보다는 Balloon으로 시술한다. 17ま
+- RA에서 LA로 들어가기 위해서 septal puncture를 시행하고 balloon으로 LA, LV 사이의 mitral valve를 찢어준다.
+LA에 혈전이 있거나, 승모판 역류가 중등도 이상으로 동반된 경우에는 풍선 시술 중 색전증이 생기거나 역류가 더 악화되므로 시술을 피하고 수술적 치료를 해야 함.
+- MS 환자는 Diastole 동안 LA에서 LV로 피가 잘 못 빠져나가 LA 압력이 상승하고 크게 늘어난다.
+시술 전 diastole에서 LA와 LV에 pressure gradient 발생한다.
+- 시술 이후 압력차가 정상으로 떨어지게 된다.
+26pf) EKG에서 Q~T까지가 systole, T파 직후 early diastole (mitral valve 열리는 시기), P파가 나오는 시점이 late diastole (atrium을 쥐어짜는 시기)을 의미한다.
+➤ Aortic stenosis
+- 요즘 점점 증가하고 있는 추세이다..
+- 현재 고령화로 인한 퇴행성(degenrative)이 매우 많아진다.
+Bicuspid aortic valve도 원인이 될 수 있다.
+26검) Bicuspid aortic valve란 선천적으로 aortic valve가 2개의 leaflet으로만 구성되어 젊을 때는 큰증상이 없지만 30-50대에 접어들며 AS,AR,등이 발생하게 되는 질병입니다.
+<사진> Aortic stenosis etiology
+➤ Prognosis of severe AS
+- Aortic stenosis의 예후는 폐암 말기 정도
+- 3대 증상인 협심증, 실신, 심부전 발현 시
+1년 사망률 50%
+- 70-80대 노인에 호발하기 때문에, 수술이 어려워 주로 시술한다. 그래서 TAVI 이용
+severe한데, 증상은 없는 잠복기 중요
+* 수술이 불가능하거나 고위험군의 심한 대동맥판
+폐쇄에서 시행하는 시술 이름은? 17ま,18ま
+: TAVI (Transcatheter aortic valve implantation)
+➤ Percutaneous Aortic Valve Therapy 21Pま23王Pま23ま
+- “수술 말고 시술로 하자!” → 시술로 aortic valve를 넣자는 주장으로 Percutaneous Aortic Valve Therapy 만듦
+Stent로 기존 판막 찌그러뜨리고 새로운 판막으로 대체
+➤ TAVI (Transcatheter Aortic Valve Implantation) or TAVR (Replacement)★17ま18ま19pま20pま20ま22pま22ま23王Pま23ま25王Pま25ま26王Pま
+- (a) 풍선으로 넓히는 방법
+- (b) 자연적으로 펴지도록 하는 방법
+➤ decreased PG after TAVI
+시술 전에는 systole 때 LV 압력은 159mmHg, aorta 압력은 87mmHg에 불과하여 수축기 peak-to-peak이 74mmHg에 달한다.
+TAVI 판막 삽입 후 판막이 넓어져 aorta 압력이 정상 회복되며, 압력차가 2mmHg로 거의 소실된다.
+pressure load가 증가하면 심장은 심근 두께를 두껍게 만드는 hypertrophy 반응
+근육 운동을 많이 하면 팔 근육이 두꺼워지는 것과 동일한 원리
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+- Femoral a.로 도관을 삽입하여 오른쪽 사진에서 만든 인공판막으로 aortic valve를 교체
+(오른쪽 사진에 보이는 것은 형상기억 합금으로 혈액에 들어가면 모양에 맞게 펴진다.)
+- 새로운 판막이 들어있는 스텐트가 펴지면서 원래 있던 판막을 찌그러뜨린다.
+➤ response for pressure load
+- pressure overload→ LV는 hypertrophy, LA는 dilation 일어난다.
+➤ adaption in valvular regurgitation
+- volume overload→ chamber가 wall thickness와 함께 dilation 일어난다.
+chamber wall이 얇아지면서 점점 커지게 되면 irreversible하게 된다.
+26pf) severe한 판막질환 경우 regurgitation인데 증상이 있으면 수술해야 함. (국시에 많이 출제)
+➤ Left Atrial Appendage Closure (2004)
+- 심방세동 환자의 경우 혈전이 생겨 혈관을 타고 이동하여 뇌졸중 발생 위험 있음
+- 보통 anticoagulation 약으로 예방하나, 출혈이 심해 할 수 없는 사람들이 하는 시술
+- 혈전이 날아가지 못하게 우산을 펴 놓은 형태
+- 보험 안 되는 고가의 시술
+-26검) moderate MS 이상의 환자에서는 NOAC는 사용하지 않고 wafarin을 사용한다
+➤ Percutaneous Treatment for Congenital Disease
+Patent ductus arteriosus
+(A) Small ductus closed with a single coil
+(B) ductus with an Amplatzer PDA device
+Atrial septal defect
+(A) Amplatzer ASD device in place
+(B) Two separate defects closed with two CardioSEAL devices
+- PDA나 ASD 같은 것도 시술로 많이 막고 있다.
+(조영국 교수님이 강의하실 거라고 가볍게 넘어가셨습니다.)
+➤ Percutaneous Mitral Valve Repair(2003) 19王pま19ま21ま23王Pま,23ま,25王Pま
+- Regurgitation이 심하면 Mitral valve를 clip으로 찝어 역류 방지
+- 우리나라에서 2년 전부터 시술 시작함
+- 류마티스열 앓는 동남아 사람들이 많아지면서 환자 늘 것
+- 여러 회사에서 만든 것으로 mitral valve repair를 하고 있다.
+(교수 曰: 별표 쳐져있는거 보니 승모판 인거같지?)
+이제는 전부 percuteneous로 수술합니다.
+(수업중 영상 : 경식도 초음파로 심장 본다. 핀으로 표지하고 3D image로도 본다. 우리나라는 내년에 아산으로 들어오려함)
+이후로 우리병원에 있는 기계 설명하셨습니다. VT ablation, AF ablation ( 3D mapping하고 지진다)
+➤ Transcatheter mitral valve repair ★20pま
+- 심장이 커지면서 mitral valve가 제대로 닫히지 않아 secondary mitral valve regugitation이 발생
+→ septal puncture를 통해 mitral valve에 들어가서 clip으로 찝어주는 것
+➤ VT ablation (The 1st case in CSUH by Kim SS 2019)
+- Mapping system을 통해 CT영상과 hybrid를 하여 심장 모양을 만든다.
+- 심장에 VT를 일으킬 확률이 높은 부분을 ablation 카테터로 지져주는 것이다.
+➤ AF ablation (The 1st case in CSUH by Kim SS 2019)
+- 심방 세동이 나타나는 곳에 전기 차단을 해주는 것이다.
+-re-entry가 부정맥의 흔한 기전 중 하나
+25년도 王Pま정리) 교수님께서 찝어주신 중요내용입니다.
+26년도 王Pま 1, 2, 4번에 추가합니다.
+1. Charles Theodore Dotter 26王Pま
+- 대퇴동맥 협착이었지만 수술을 거부하던 Laura Shaw를 시술로 치료
+- catheter 이용한 최초의 endovascular 치료!
+- 중재시술의 아버지
+2. Andreas F. Gruentzig 26王Pま
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+3. balloon angioplasty의 위험,단점
+① early elastic recoil
+② subintimal dissection with thrombus
+4. TAVI (Transcatheter Aortic Valve Implantation) or TAVR (Replacement) 26王Pま
+5. Percutaneous Mitral Valve Repair(2003)
+Regurgitation이 심하면 Mitral valve를 clip으로 찝어 역류 방지
+6. Coronary a.(관상동맥)은 3가닥
+① 왼쪽: 2가닥
+② 오른쪽: 1가닥
+<2025년 기출문제>
+54
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Charles Dotter
+② Andreas Gruentizig
+③ Paul Judkins
+④ Mason Sones
+⑤ Werner Forssmann
+답:①
+매번 나오는 문제입니다.
+첫 카테터를 사용한 중재시술은 Charles Dotter(대퇴 동맥에 시행),
+카테터를 이용한 첫 관상동맥 중재시술은 Andreas Gruentzig입니다.
+번갈아가면서 나오니까 둘 다 암기하세요
+(1) Charles Theodore Dotter (1920-1985) ★ (첫번째 문제)
+17ま,18ま,19ま,22ま,23Pま,23ま, 25王Pま (17년부터 강조하시고, 거의 매해 출제)
+중재시술의 아버지
+- Only diagnosis → Also treatment
+(knife를 쓰지 않고, 기존에 진단만 하던 것에서 처음으로 치료를 함)
+- Jan 16, 1964 대퇴동맥 협착이었지만 수술을 거부하던 Laura Shaw를 시술로 치료, catheter 이용한 최초의 endovascular 치료!
+→ peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 cathter-delivered stent를 이용하여 치료
+처음으로 intervention을 성공시킨 의사
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소 중 17ま
+coronary a. 진단 = Mason sones
+25) Sones는 arteriography를 하지만, X-ray를 찍으면서 진단
+coronary a. 치료 = Andreas Gruentzig (두번째 문제) 25王Pま
+<22기출>
+18
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentiziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+<20기출>
+27
+관상동맥 협착에 수술이 아닌 경피적 풍선 확장술을 통하여 관상동맥 질환을 처음으로 치료한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Werner Forssmann
+④ Charles Dotter
+⑤ Andreas Gruentziq
+답 : ⑤
+<19기출>
+11
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+111
+세계 최초로 경피적 혈관 성형술을 시행한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+<18기출>
+25
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+28
+세계 최초로 경피적 관상동맥 중재술을 시행한 사람은?
+① Mason Sone
+② Charles Dotter
+③ Werner Forssmann
+④ Paul Judkins
+⑤ Andreas Gruentzig
+답 : ⑤
+55
+최초로 관상동맥 질환을 수술이 아닌 경피적 풍선 성형술로 치료한 사람은?
+① Mason Sones
+② Andreas Gruentzig
+③ Charles Dotter
+④ Paul Judkins
+⑤ Werner Forssmann
+답: ②
+교수님께서 수업시간에 답까지 알려주신 문제입니다.
+최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 angioplasty를 성공적으로 시행한 사람은 Andreas Gruentzig입니다.
+3) coronary angioplasty
+(1) Charles Theodore Dotter (1920-1985) ★ (첫번째 문제)
+17ま,18ま,19ま,22ま,23Pま,23ま, 25王Pま (17년부터 강조하시고, 거의 매해 출제)
+중재시술의 아버지
+- Only diagnosis → Also treatment
+(knife를 쓰지 않고, 기존에 진단만 하던 것에서 처음으로 치료를 함)
+- Jan 16, 1964 대퇴동맥 협착이었지만 수술을 거부하던 Laura Shaw를 시술로 치료, catheter 이용한 최초의 endovascular 치료!
+→ peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 cathter-delivered stent를 이용하여 치료
+처음으로 intervention을 성공시킨 의사
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소 중 17ま
+coronary a. 진단 = Mason sones
+25) Sones는 arteriography를 하지만, X-ray를 찍으면서 진단
+coronary a. 치료 = Andreas Gruentzig (두번째 문제) 25王Pま
+(2) Andreas F. Gruentzig ★★ 17ま,18ま,19ま,20ま,22ま,23ま, 25王Pま (두번째 문제)
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+(부엌에서 balloon angioplasty를 개발. Steve Jobs의 Garage와 Gruentzig의 kitchen 비교하심)
+- Dotter가 치료한 peripheral a.는 터져도 stable한 혈관인 반면, coronary a.는 터지면 부정맥이 오거나 pericardium에 피가 차서 cardiac tamponade가 올 수 있고, 사망에 이를 수 있는 혈관
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음
+- Together with Myler(흉부외과 의사) : coronary angioplasty during CABG
+→ 1st human case : failed engagement, cardiac arrest로 환자 사망
+→ (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+[사진] Gruentzig가 30세 보험 매판원에게 시행한 balloon angioplasty follow up한 사진
+(a) Stenosis before
+(b) immediately after
+(c) 10 years after
+(d) 23 years after
+-PCI: Percutaneous Coronary Intervention
+<23기출>
+23
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+<22기출>
+18
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentiziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+<20기출>
+27
+관상동맥 협착에 수술이 아닌 경피적 풍선 확장술을 통하여 관상동맥 질환을 처음으로 치료한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Werner Forssmann
+④ Charles Dotter
+⑤ Andreas Gruentziq
+답 : ⑤
+<19기출>
+11
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+<18기출>
+111
+세계 최초로 경피적 혈관 성형술을 시행한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+25
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+28
+세계 최초로 경피적 관상동맥 중재술을 시행한 사람은?
+① Mason Sone
+② Charles Dotter
+③ Werner Forssmann
+④ Paul Judkins
+⑤ Andreas Gruentzig
+답 : ⑤
+56
+수술이 불가능하거나 고위험군의 심한 대동맥판 폐쇄에게 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Transcatheter mitral valve repair
+답: ③
+교수님께서 수업시간에 답까지 알려주신 문제입니다.
+심한 대동맥 판막 협착 환자의 femoral a.로 도관을 삽입하여 aortic valve를 교체해주는 시술은 TAVI(Transcatheter Aortic Valve Implantation) 또는 TAVR(Transcatheter Aortic Valve Replacement)입니다.
+(4) Structural heart disease
+- 수술을 언제 하느냐가 중요하다. 증상이 있고 severe한 경우 무조건 수술을 한다.
+- Severe 하지만 asymptomatic 하고 수술하는 경우가 시험에 많이 나온다. (PBMC)
+- 뭐가 severe한 것인지 알아두는 것이 중요 22Pま23Pま25Pま
+23) 판막 질환은 severe한 상황이 아니면 무조건 경과 관찰이고 심지어 severe 하다고 하더라도 증상이 있어야지만 수술할 수 있다고 하셨습니다.
+교수님 설명 추가_ 판막
+; 과거: 심장 멈추게 함 > pump(oxygenation) > 판막 갈아줌 > pump 끔 > 심장 다시 움직이게 함
+; 현재: 환자를 재워두고 심장이 뛰는 상황에서도 판막시술 가능 (Intervention)
+➤ Inoue balloon technique for percutaneous mitral ballon valvotomy
+- 승모판막 협착증 시 수술보다는 Balloon으로 시술한다. 17ま
+(rt. atrium에서 lt. atrium으로 들어가기 위해서 septal puncture를 시행하고 balloon으로 LA, LV
+사이의 mitral valve를 찢어준다.)
+➤ Aortic stenosis
+요즘 점점 증가하고 있는 추세
+- 현재 퇴행성이 매우 많아짐
+<사진> Aortic stenosis etiology
+➤ Prognosis of severe AS
+- Aortic stenosis의 예후는 폐암 말기 정도
+- Aortic stenosis에서 협심증, 실신하는 사람의
+1년 사망률 50%
+- 70-80대 노인에 호발하기 때문에, 수술이 어려워 주로 시술한다. 그래서 TAVI 이용
+severe한데, 증상은 없는 잠복기 중요
+* 수술이 불가능하거나 고위험군의 심한 대동맥판
+폐쇄에서 시행하는 시술 이름은? 17ま,18ま
+: TAVI (Transcatheter aortic valve implantation)
+➤ Percutaneous Aortic Valve Therapy 21Pま23王Pま23ま
+- “수술 말고 시술로 하자!” → 시술로 aortic valve를 넣자는 주장으로 Percutaneous Aortic Valve Therapy 만듦
+Stent로 기존 판막 찌그러뜨리고 새로운 판막으로 대체
+25) 올해 시험에 나오지 않습니다.
+➤ TAVI (Transcatheter Aortic Valve Implantation) or TAVR (Replacement) ★ 17ま,18ま, 19pま, 20pま, 20ま, 22pま,22ま, 23王Pま, 23ま, 25王Pま
+- (a) 풍선으로 넓히는 방법
+- (b) 자연적으로 펴지도록 하는 방법
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+- Femoral a.로 도관을 삽입하여 오른쪽 사진에서 만든 인공판막으로 aortic valve를 교체
+(오른쪽 사진에 보이는 것은 형상기억 합금으로 혈액에 들어가면 모양에 맞게 펴진다.)
+- 새로운 판막이 들어있는 스텐트가 펴지면서 원래 있던 판막을 찌그러뜨린다.
+➤ Left Atrial Appendage Closure (2004)
+- 심방세동 환자의 경우 혈전이 생겨 혈관을 타고 이동하여 뇌졸중 발생 위험 있음
+- 보통 anticoagulation 약으로 예방하나, 출혈이 심해 할 수 없는 사람들이 하는 시술
+- 혈전이 날아가지 못하게 우산을 펴 놓은 형태
+- 보험 안 되는 고가의 시술
+➤ Percutaneous Treatment for Congenital Disease
+Patent ductus arteriosus
+(A) Small ductus closed with a single coil
+(B) ductus with an Amplatzer PDA device
+Atrial septal defect
+(A) Amplatzer ASD device in place
+(B) Two separate defects closed with two CardioSEAL devices
+- PDA나 ASD 같은 것도 시술로 많이 막고 있다.
+(조영국 교수님이 강의하실 거라고 가볍게 넘어가셨습니다.)
+➤ Percutaneous Mitral Valve Repair(2003) 19王pま19ま21ま23王Pま,23ま
+25王Pま
+- Regurgitation이 심하면 Mitral valve를 clip으로 찝어 역류 방지
+- 우리나라에서 2년 전부터 시술 시작함
+- 류마티스열 앓는 동남아 사람들이 많아지면서 환자 늘 것
+- 여러 회사에서 만든 것으로 mitral valve repair를 하고 있다.
+(교수 曰: 별표 쳐져있는거 보니 승모판 인거같지?)
+이제는 전부 percuteneous로 수술합니다.
+(수업중 영상 : 경식도 초음파로 심장 본다. 핀으로 표지하고 3D image로도 본다. 우리나라는 내년에 아산으로 들어오려함)
+이후로 우리병원에 있는 기계 설명하셨습니다. VT ablation, AF ablation ( 3D mapping하고 지진다)
+➤ Transcatheter mitral valve repair ★20pま
+- 심장이 커지면서 mitral valve가 제대로 닫히지 않아 secondary mitral valve regugitation이 발생
+→ septal puncture를 통해 mitral valve에 들어가서 clip으로 찝어주는 것
+➤ VT ablation (The 1st case in CSUH by Kim SS 2019)
+- Mapping system을 통해 CT영상과 hybrid를 하여 심장 모양을 만든다.
+- 심장에 VT를 일으킬 확률이 높은 부분을 ablation 카테터로 지져주는 것이다.
+➤ AF ablation (The 1st case in CSUH by Kim SS 2019)
+- 심방 세동이 나타나는 곳에 전기 차단을 해주는 것이다.
+<23기출>
+<22기출>
+19
+수술이 불가능하거나 고위험군의 심한 대동맥 판막 협착에서 시행할 수 있는 시술의 이름은?
+① percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Transcatheter mitral valve repair
+답 : ③
+<21기출>
+67
+증상이 있으나 수술 위험도가 높은 승모판막 질환 환자에게 시행할 수 있는 것은?
+(수술이 불가능한 승모판막 폐쇄부전의 치료 방법은?)
+① Transcatheter mitral valve repair
+② Percutaneous aortic valve therapy
+③ Transcatheter aortic valve replacement
+④ Percutaneous mitral valve repair
+⑤ Percutaneous coronary intervention
+<20기출>
+28
+수술이 불가능하거나 고위험군의 심한 대동맥판막 협착에서 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral ballonn valvotomy
+③ Transcatheter aortic valve replacement
+④ Left atrial appendage clossure
+⑤ Transcatheter mitral valve repair
+답 : ③
+<2023년 기출문제>
+23
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+매해 사람은 두분중 한명으로 출제됩니다. andreas gruentziq, charles dotter를 키워드와 연결해서 외워주세요.
+- Charles: 수술을 거부하던 Laura Shaw를 시술로 치료, catheter를 이용한 최초의 경피적 혈관 성형술 - Andreas: 최초로 경피적 관상동맥 중재술 시행
+3) coronary angioplasty
+(1) Charles Theodore Dotter (1920-1985) ★ 17ま,18ま,19pま,19ま,20pま,21pま,22Pま,22ま,23Pま
+- Only diagnosis --> Also treatment
+(knife를 쓰지 않고, 기존에 진단만 하던 것에서 처음으로 치료를 함)
+- Jan 16, 1964 대퇴동맥 협착이었지만 수술을 거부하던
+Laura Shaw를 시술로 치료, catheter 이용한 최초의
+endovascular 치료!
+--> peripheral arterial disease(SFA, Superficial femoral
+artery)를 최초로 angioplasty와 cathter-delivered stent를
+이용하여 치료
+처음으로 intervention을 성공시킨 의사
+23) 교수님께서 “처음으로” 치료를 했다고 매우 강조하셨습니다.
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소 중 17ま
+23王pま) 위 그래프에서 빨간 네모 표시되어있는 두 인물이 중요하다고 하셨습니다.
+해당 그래프 던져주고 인물 맞추기 문제 내신다고 하셨습니다.
+1979년의 Gruentzig를 시험에 내겠다고 말씀하셨지만, 두 명 다 계속해서 강조하신 만큼 1958년의 Mason sones도 알아두면 좋을 것 같습니다.
+coronary a. 진단 = Mason sones
+coronary a. 치료 = Andreas Gruentzig (둘을 구분해서 알아두는 것이 중요!) (첫번째 문제)
+(2) Andreas F. Gruentzig ★★ 17ま,18ま,19王pま,19ま,20pま,20ま,22pま,23王pま
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+(부엌에서 balloon angioplasty를 개발. Steve Jobs의 Garage와 Gruentzig의 kitchen 비교하심)
+23검) Dotter가 치료한 peripheral a.는 터져도 stable한 혈관인 반면 coronary a.는 터지면 부정맥이 오거나 pericardium에 피가 차서 cardiac tamponade가 올 수 있고, 사망에 이를 수 있는 혈관
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest로 환자 사망
+--> (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+23王pま) 올해 출제하시겠다고 말씀하신 인물입니다.
+[사진] Gruentzig가 30세 보험 매판원에게 시행한 balloon angioplasty follow up한 사진
+(a) Stenosis before
+(b) immediately after
+(c) 10 years after
+(d) 23 years after
+23) 23년뒤 follow up 해봤는데도 실제로 예후가 매우 준수했다고 합니다.
+-PCI: Percutaneous Coronary Intervention
+<22기출>
+<20기출>
+27
+관상동맥 협착에 수술이 아닌 경피적 풍선 확장술을 통하여 관상동맥 질환을 처음으로 치료한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Werner Forssmann
+④ Charles Dotter
+⑤ Andreas Gruentziq
+답 : ⑤
+<19기출>
+11
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+111
+세계 최초로 경피적 혈관 성형술을 시행한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+<18기출>
+25
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+28
+세계 최초로 경피적 관상동맥 중재술을 시행한 사람은?
+① Mason Sone
+② Charles Dotter
+③ Werner Forssmann
+④ Paul Judkins
+⑤ Andreas Gruentzig
+답 : ⑤
+24
+수술이 불가능하거나 고위험군의 심한 대동맥 판막 협착에서 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Transcatheter mitral valve repair
+답 : ③
+작년과 동일한 문제로 출제되었고 21에서는 승모판막 질환에 대한 치료로 PMVR이 출제되었습니다.
+대동맥 판막협착에 대한 수술이므로 TAVI입니다.
+➤ Percutaneous Aortic Valve Therapy 21pま23王pま
+- 시술로 aortic valve를 넣자는 주장으로
+Percutaneous Aortic Valve Therapy 만듦
+Stent로 기존 판막 찌그러뜨리고 새로운 판막으로 대체
+➤ TAVI (Transcathter Aortic Valve Implantation) or TAVR (Replacement) ★ 17ま,18ま, 19pま, 20pま, 20ま, 22pま,22ま, 23王pま
+(세 번째 문제)
+이름출제
+- (a) 풍선으로 넓히는 방법
+- (b) 자연적으로 펴지도록 하는 방법
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+- Femoral a.로 도관을 삽입하여 오른쪽 사진에서 만든 인공판막으로 aortic valve를 교체
+(오른쪽 사진에 보이는 것은 형상기억 합금으로 혈액에 들어가면 모양에 맞게 펴진다.)
+- 새로운 판막이 들어있는 스텐트가 펴지면서 원래 있던 판막을 찌그러뜨린다.
+➤ Percutaneous Mitral Valve Repair(2003) 19王pま19ま21ま23王pま
+- Regurgitation이 심하면 Mitral valve를 clip으로 찝어 역류 방지
+- 우리나라에서 2년 전부터 시술 시작함
+- 류마티스열 앓는 동남아 사람들이 많아지면서 환자 늘 것
+➤ Left Atrial Appendage Closure (2004)
+- 심방세동 환자의 경우 혈전이 생겨 혈관을 타고
+이동하여 뇌졸중 발생 위험 있음
+- 보통 anticoagulation 약으로 예방하나, 출혈이 심해
+할 수 없는 사람들이 하는 시술
+- 혈전이 날아가지 못하게 우산을 펴 놓은 형태
+- 보험 안 되는 고가의 시술
+➤ Percutaneous Treatment for Congenital Disease
+Patent ductus arteriosus
+(A) Small ductus closed with a single coil
+(B) ductus with an Amplatzer PDA device
+Atrial septal defect
+(A) Amplatzer ASD device in place
+(B) Two separate defects closed with two CardioSEAL devices
+- PDA나 ASD 같은 것도 시술로 많이 막고 있다.
+(조영국 교수님이 강의하실 거라고 가볍게 넘어가셨습니다.)
+- 여러 회사에서 만든 것으로 mitral valve repair를 하고 있다.
+(교수 曰: 별표 쳐져있는거 보니 승모판 인거같지?)
+이제는 전부 percuteneous로 수술합니다.
+(수업중 영상 : 경식도 초음파로 심장 본다. 핀으로 표지하고 3D image로도 본다. 우리나라는 내년에 아산으로 들어오려함)
+이후로 우리병원에 있는 기계 설명하셨습니다. VT ablation, AF ablation ( 3D mapping하고 지진다)
+➤ Transcatheter mitral valve repair ★20pま
+- 심장이 커지면서 mitral valve가 제대로 닫히지 않아 secondary mitral valve regugitation이 발생
+→ septal puncture를 통해 mitral valve에 들어가서 clip으로 찝어주는 것
+<22기출>
+19
+수술이 불가능하거나 고위험군의 심한 대동맥 판막 협착에서 시행할 수 있는 시술의 이름은?
+① percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Transcatheter mitral valve repair
+답 : ③
+<21기출>
+67
+증상이 있으나 수술 위험도가 높은 승모판막 질환 환자에게 시행할 수 있는 것은?
+(수술이 불가능한 승모판막 폐쇄부전의 치료 방법은?)
+① Transcatheter mitral valve repair
+② Percutaneous aortic valve therapy
+③ Transcatheter aortic valve replacement
+④ Percutaneous mitral valve repair
+⑤ Percutaneous coronary intervention
+<20기출>
+28
+수술이 불가능하거나 고위험군의 심한 대동맥판막 협착에서 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral ballonn valvotomy
+③ Transcatheter aortic valve replacement
+④ Left atrial appendage clossure
+⑤ Transcatheter mitral valve repair
+답 : ③
+25
+풍선 확장술보다 일반금속 스텐트에서 줄일 수 있는 것은?
+① fracture
+② restenosis
+③ hypersensitivity
+④ thrombosis
+⑤ dissection
+답 : ⑤
+매해 일반금속스텐트의 장점과 약물용출 스텐트의 장점에 대해 출제되고 22에선 약물용출스텐트에 대해 나왔습니다.
+풍선 확장술의 단점: 반동형성 (recoil), 박리로 인한 급성 폐쇄 (dissection)
+→일반 금속 스텐트 사용
+일반 금속 스텐트 단점: 재협착 (stenosis)
+→약물 용출 스텐트 사용
+2) Pitfalls of balloon angioplasty ★
+(balloon angioplasty의 위험,단점) 19王pま,20pま,21pま,21ま,22pま
+23王pま
+① early elastic recoil
+(마치 다이어트 할 때 요요현상처럼 반동형성으로 다시 혈관 크기 줄어듦)
+② subintimal dissection with thrombus
+(혈관이 찢어져서 다시 막힘)
+→ stent를 만듦 (찢어진 곳의 혈관 벽을 눌러 혈류 유지)
+23) 그 전까지는 Gruentzig의 풍선을 이용했는데 recoil 현상으로 환자의 예후가 더 안 좋아지거나 풍선이 찢어져서 문제가 발생하였고 그런 문제점들을 해결하기 위해서 stent 기술이 도입되게 되었습니다.
+23王pま) 금속 stent는 balloon angioplasty의 단점인 recoil과 dissection을 방지할 수 있다!! (두 번째 문제)
+3) Stent angioplasty
+(1) Ulrich Sigwart & JaquesPuel (1986)
+- First stent implantation in human
+(2) Bare metal stent (BMS) 19王pま21pま22pま22ま23王pま
+Bare metal stent -> Drug-eluting stent 과정을 잘 알아두는게 좋다고 하셨습니다.
+(3) Drug-eluting stent(DES) ★21pま22pま22ま23王pま
+DES 발명 이유 / DES1,2세대 전체적인 특징들
+➤ DES 발명 원인 (재흡착률 15%, 2세대는 5%)
+- BMS: 시술 후 arterial injury에 의해 혈관 세포 재생 작용으로 신생내막 발생, 재협착
+(endothelial cell 찢어진 것이 재생되면서 scar formation, neointimal hyperplasia)
+- DES: BMS로 인한 재협착을 방지하기 위해서 발명
+by 항암제를 계속 조금씩 나오게 하는 폴리머 성분을 BMS와 결합시켜서 cell의 proliferation을 막음. BMS구멍 사이로 다시 세포들이 차는 부작용(stenosis)을 없앰
+BMS는 재협착률 약 40%, 초창기 DES 는 20%정도, 근래의 DES 는 재협착률이 5% 미만으로 아주 좋아지고 있다.
+- (시험에 냈다고 하심) 금속망으로 Bare-metal Stent를 사용했더니 재협착이 발생하여 cell의 hyperproliferation을 막아주는 약물 용출(Drug-eluting) stent를 사용하게 됐다.
+위 그림은 1st generation DES의 구조이다 (drug+polymer)
+아래 왼쪽 그림은 이런 DES를 삽입했을 때 thrombosis가 생긴 모습을 나타낸 것이고, 이런 부작용을 없애기 위해 오른쪽과 같은 구조의 2nd generation DES를 만들어내게 된다.
+23) 요새는 거의 2nd generation DES밖에 안쓴다고 하셨습니다.
+요즘 나오는 스텐트의 종류에는 이런 것들이 있다 ~ 하시고 넘어갔습니다.
+위에서 나온 인물들 정리 한 번 하시고 가셨습니다. 22pま여기서 두 번째 문제가 나온다 하셨는데 Gruentzig가 아닐까 조심스레 예상해봅니다. 22검) 빨간 동그라미 쳐진 인물들 한 번씩 읽고 지나가셨습니다.
+23) 앞으로 체내에서 녹을 수 있는 스텐트가 나올 것이라고 말씀만 하시고 해당 표는 넘기셨습니다.
+<22기출>
+<21기출>
+68
+풍선 확장술 보다 일반금속 스텐트에서 줄일 수 있는 것은?
+① 스텐트 골절(fracture)
+② 스텐트 재 협착(restenosis)
+③ 과민반응(hypersensitivity)
+④ 스텐트 혈전증(thrombosis)
+⑤ 박리로 인한 급성 폐쇄(dissection)
+<18기출>
+30
+풍선확장술보다 일반 금속 스텐트에서 줄일 수 있는 것은?
+① 스텐트 혈전증 (thrombosis)
+② 스텐트 재협착 (restenosis)
+③ 스텐트 골절 (fracture)
+④ 급성 반동 (recoil)
+⑤ 과민 반응 (hypersensitivity)
+답 : ④
+46
+일반 금속 스텐트보다 1세대 약물 용출 스텐트에서 현저하게 감소하는 것은?
+① 스텐트 혈전증(Stent thrombosis)
+② 신생내막 형성으로 인한 재협착(Restenosis)
+③ 혈관 박리(Dissection)
+④ 급성 반동(Recoil)
+⑤ 과민반응(Hypersensitivity)
+답 : ②
+<2022년 기출문제>
+18
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로 카테터를 이용한 중재시술의 문을 연 사람은?
+① Mason Sones
+② Paul Judkins
+③ Andreas Gruentiziq
+④ Charles Dotter
+⑤ Werner Forssmann
+답 : ④
+#김현국 P
+사람은 Andreas Gruentiziq 아니면 Charles Dotter가 나옵니다.
+- Charles: 수술을 거부하던 Laura Shaw를 시술로 치료, catheter를 이용한 최초의 경피적 혈관 성형술
+- Andreas: 최초로 경피적 관상동맥 중재술 시행
+이렇게 키워드 위주로 외워주시면 됩니다!
+3) coronary angioplasty
+(1) Charles Theodore Dotter (1920-1985) 17ま,18ま,19pま19ま★20pま21pま22pま
+- Only diagnosis --> Also treatment
+(knife를 쓰지 않고, 진단만 하던 것에서 치료를 함)
+- Jan 16, 1964 대퇴동맥 협착이었지만 수술을 거부하던
+Laura Shaw를 시술로 치료, catheter 이용한 최초의
+endovascular 치료!
+--> peripheral arterial disease(SFA, Superficial femoral
+artery)를 최초로 angioplasty와 cathter-delivered stent를
+이용하여 치료
+처음으로 intervention을 성공시킨 의사
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소 중 17ま
+(2) Andreas F. Gruentzig 17ま18ま,19王pま19ま★20pま22pま
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+(부엌에서 balloon angioplasty를 개발. Steve Jobs의 Garage와 Gruentzig의 kitchen 비교하심)
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest로 환자 사망
+--> (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+[사진] Gruentzig가 30세 보험 매판원에게 시행한 balloon angioplasty follow up한 사진
+(a) Stenosis before
+(b) immediately after
+(c) 10 years after
+(d) 23 years after
+-PCI: Percutaneous Coronary Intervention
+대동맥 판막 협착을 보고 답을 TAVI로 고를 수 있습니다.
+나머지는 대동맥 판막과 관련없는 시술입니다.
+➤ Percutaneous Aortic Valve Therapy 21pま
+- 시술로 aortic valve를 넣자는 주장으로
+Percutaneous Aortic Valve Therapy 만듦
+Stent로 판막 찌그러뜨리고 새로운 판막으로 대체
+➤ TAVI (Transcathter Aortic Valve Implantation) or TAVR (Replacement)
+이름출제 17ま,18ま, 19pま★20pま22pま
+- (a) 풍선으로 넓히는 방법
+- (b) 자연적으로 펴지도록 하는 방법
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+- Femoral a.로 도관을 삽입하여 오른쪽 사진에서 만든 인공판막으로 aortic valve를 교체
+(오른쪽 사진에 보이는 것은 형상기억 합금으로 혈액에 들어가면 모양에 맞게 펴진다.)
+- 새로운 판막이 들어있는 스텐트가 펴지면서 원래 있던 판막을 찌그러뜨린다.
+21년 기출 (19년 기출과 동일)
+풍선 확장술의 단점: 반동형성 (recoil), 박리로 인한 급성 폐쇄 (dissection)
+→일반 금속 스텐트 사용
+일반 금속 스텐트 단점: 재협착 (stenosis)
+→약물 용출 스텐트 사용
+낸다고 강조하신 부분에서 출제되었습니다.
+(2) Bare metal stent (BMS) 19王pま21pま22pま
+시험에는 BMS → DES 가 되는 과정을 냈다고 하셨습니다. Bare metal stent -> Drug-eluting stent 만 설명하심 22pま
+(3) Drug-eluting stent(DES) ★21pま22pま DES 발명 이유 / DES1,2세대 전체적인 특징들
+➤ DES 발명 원인 (재흡착률 15%, 2세대는 5%)
+- BMS: 시술 후 arterial injury에 의해 혈관 세포 재생 작용으로 신생내막 발생, 재협착
+(endothelial cell 찢어진 것이 재생되면서 scar formation, neointimal hyperplasia)
+- DES: BMS로 인한 재협착을 방지하기 위해서 발명
+by 항암제를 계속 조금씩 나오게 하는 폴리머 성분을 BMS와 결합시켜서 cell의 proliferation을 막음. BMS구멍 사이로 다시 세포들이 차는 부작용(stenosis)을 없앰
+BMS는 재협착률 약 40%, 초창기 DES 는 20%정도, 근래의 DES 는 재협착률이 5% 미만으로 아주 좋아지고 있다.
+- (시험에 냈다고 하심) 금속망으로 Bare-metal Stent를 사용했더니 재협착이 발생하여 cell의 hyperproliferation을 막아주는 약물 용출(Drug-eluting) stent를 사용하게 됐다.
+위 그림은 1st generation DES의 구조이다 (drug+polymer)
+아래 왼쪽 그림은 이런 DES를 삽입했을 때 thrombosis가 생긴 모습을 나타낸 것이고, 이런 부작용을 없애기 위해 오른쪽과 같은 구조의 2nd generation DES를 만들어내게 된다.
+요즘 나오는 스텐트의 종류에는 이런 것들이 있다 ~ 하시고 넘어갔습니다.
+위에서 나온 인물들 정리 한 번 하시고 가셨습니다. 22pま여기서 두 번째 문제가 나온다 하셨는데 Gruentzig가 아닐까 조심스레 예상해봅니다. 22검) 빨간 동그라미 쳐진 인물들 한 번씩 읽고 지나가셨습니다.
+21, 19년 기출
+<2021 기출문제>
+67
+증상이 있으나 수술 위험도가 높은 승모판막 질환 환자에게 시행할 수 있는 것은?
+(수술이 불가능한 승모판막 폐쇄부전의 치료 방법은?)
+① Transcatheter mitral valve repair
+② Percutaneous aortic valve therapy
+③ Transcatheter aortic valve replacement
+④ Percutaneous mitral valve repair
+⑤ Percutaneous coronary intervention
+<문제 해설>
+우선 승모판 질환 환자이므로 mitral valve에 관련된 치료 방법인 1, 4를 먼저 고를 수 있습니다. 저는 1번과 4번 수술의 차이를 잘 모르겠습니다. 짧은 견해로는 1번과 4번의 수술이 동일하다고 여겨집니다. 만약 1번의 복원이 transcatheter mitral valve replacement라면, repair와 replacement는 엄연히 다르기 때문에 4번으로 고를 수 있습니다. 수술 위험도가 높은 승모판막 질환 환자에게 시행할 수 있는 시술을 물어보는 문제는 percutaneous mitral valve repair 라고 답을 외워주시면 될 것 같습니다.
+➤ Percutaneous Mitral Valve Repair(2003) 19王pま19ま
+➤ Left Atrial Appendage Closure (2004)
+- 심방세동 환자의 경우 혈전이 생겨 혈관을 타고
+이동하여 뇌졸중 발생 위험 있음.
+- 보통 anticoagulation약으로 예방하나, 출혈이 심해
+할 수 없는 사람들이 하는 시술
+- 혈전이 날아가지 못하게 우산을 펴 놓은 형태
+- 보험 안되는 고가의 시술
+➤ Percutaneous Treatment for Congenital Disease
+Patent ductus arteriosus
+(A) Small ductus closed with a single coil
+(B) ductus with an Amplatzer PDA device
+Atrial septal defect
+(A) Amplatzer ASD device in place
+(B) Two separate defects closed with two CardioSEAL devices
+- PDA나 ASD 같은 것도 시술로 많이 막고 있다.
+(조영국 교수님이 강의하실 거라고 가볍게 넘어가셨습니다.)
+- 여러 회사에서 만든 것으로 mitral valve repair를 하고 있다.
+(교수 曰: 별표 쳐져있는거 보니 승모판 인거같지?)
+이제는 전부 percuteneous로 수술합니다.
+(수업중 영상 : 경식도 초음파로 심장 본다. 핀으로 표지하고 3D image로도 본다. 우리나라는 내년에 아산으로 들어오려함)
+이후로 우리병원에 있는 기계 설명하셨습니다. VT ablation, AF ablation ( 3D mapping하고 지진다)
+➤ Transcatheter mitral valve repair ★20pま
+- 심장이 커지면서 mitral valve가 제대로 닫히지 않아 secondary mitral valve regugitation이 발생
+→ septal puncture를 통해 mitral valve에 들어가서 clip으로 찝어주는 것
+수술이 불가능하거나 고위험군의 심한 대동맥판막 협착에서 시행할 수 있는 시술의 이름은 Transcatheter aortic valve replacement입니다.
+68
+풍선 확장술 보다 일반금속 스텐트에서 줄일 수 있는 것은?
+① 스텐트 골절(fracture)
+② 스텐트 재 협착(restenosis)
+③ 과민반응(hypersensitivity)
+④ 스텐트 혈전증(thrombosis)
+⑤ 박리로 인한 급성 폐쇄(dissection)
+<문제 해설>
+풍선 확장술의 위험(단점)을 숙지하면 쉽게 풀 수 있는 문제입니다. 풍선 확장술은 recoil(반동형성)
+및 dissection with thrombus (박리로 인한 급성 폐쇄)의 위험이 있습니다. 이를 극복하는 방법으로는 stent 사용이 있습니다.
+2) Pitfalls of balloon angioplasty
+(balloon angioplasty의 위험,단점) 19王pま★20pま★21pま22pま
+- early elastic recoil
+(마치 다이어트 할 때 요요현상처럼 반동형성으로 다시 혈관크기 줄어듬)
+- subintimal dissection with thrombus
+(혈관이 찢어져서 다시 막힘)
+→ stent를 만듦 (찢어진 곳의 혈관 벽을 눌러 버린다)
+#19 기출 동일_ dissection
+#18 기출
+<2020 기출문제>
+- 심도자술, 심혈관 조영술
+27
+관상동맥 협착에 수술이 아닌 경피적 풍선 확장술을 통하여 관상동맥 질환을 처음으로 치료한 사람은?
+① Mason Sones
+② Paul Judkins
+③ Werner Forssmann
+④ Charles Dotter
+⑤ Andreas Gruentziq
+답 : ⑤
+최초로 심장혈관에 balloon angioplasty를 시행한 사람은 Andreas F. Gruentzig입니다.
+3) coronary angioplasty
+angioplasty가 개발됨에 따라 심장병으로 인한 사망률이 감소중 17ま
+(1) Charles Theodore Dotter (1920-1985) 17ま,18ま,19pま19ま★20pま
+- Only diagnosis --> Also treatment
+(knife를 쓰지 않고, 진단만 하던 것에서 치료를 함)
+- Jan 16, 1964 Laura Shaw(대퇴동맥 협착이었지만
+수술을 거부했음)를 치료, catheter 이용한 최초의
+endovascular 치료!
+--> peripheral arterial disease(SFA, Superficial femoral
+artery)를 최초로 angioplasty와 cathter-delivered stent를
+이용하여 치료
+(2) Andreas F. Gruentzig 17ま18ま,19王pま19ま★20pま
+- 최초로 말초 동맥이 아닌 심장 혈관(coronary a.)에 balloon angioplasty를 성공적으로 시행
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest
+--> (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+[사진] Gruentzig가 30세 보험 매판원에게 시행한 balloon angioplasty : a에서 d그림 갈수록 호전
+(a) Stenosis before
+(b) immediately after
+(c) 10 years after
+(d) 23 years after
+수술이 불가능하거나 고위험군의 심한 대동맥판막 협착에서 시행할 수 있는 시술의 이름은 Transcatheter aortic valve replacement입니다.
+➤ Prognosis of severe AS
+- Aortic stenosis의 예후는 폐암말기 정도
+- Aortic stenosis에서 협심증, 실신하는 사람의 1년 사망률 50%
+- 70-80대 노인에 호발하기 때문에, 수술이 어려워 주로 시술한다. 그래서 TAVI이용
+(수술이 불가능하거나 고위험군의 심한 대동맥판 폐쇄에서 시행하는 시술 이름은?
+: TAVI 17ま,18ま)
+Transcatheter aortic valve implantation
+➤ TAVI (Transcathter Aortic Valve Implantation) or TAVR (Replacement)
+이름출제 17ま,18ま, 19pま★20pま
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+- Femoral a.로 도관을 삽입하여 오른쪽 사진에서 만든 인공판막으로 aortic valve를 교체
+(오른쪽 사진에 보이는 것은 형상기억 합금으로 혈액에 들어가면 모양에 맞게 펴진다.)
+- 새로운 판막이 들어있는 스텐트가 펴지면서 원래 있던 판막을 찌그러뜨린다.
+<19년도 기출문제>
+- 심도자술, 심혈관 조영술
+11
+관상동맥 협착에 수술이 아닌 경피적 풍선 성형술로 관상동맥질환을 최초로 치료한 사람은?
+① Mason sones
+② Paul judkins
+③ Andreas gruentziq
+④ Charles dotter
+⑤ Werner forssmann
+답 : ③
+최초로 심장혈관에 balloon angioplasty를 시행한 사람은 Andreas F. Gruentzig입니다.
+(2) Andreas F. Gruentzig 17ま,18ま, 19王pま-②
+- 최초로 말초 동맥이 아닌 심장 혈관에 balloon angioplasty를 성공적으로 시행
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음....
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest
+--> (Sep 16, 1977) 2번째 시도 끝에 human case 성공
+관련 이론 봐주세요!
+Fractional flow reserve (FFR) 18ま 19王Pま(교수 曰: 개념 몰라도 됨. 압력으로 혈류 재는건 FFR)
+plaque를 경계로 양쪽에서 압력을 재서 그 차이를 통해 진짜 flow가 떨어져있는지를 검사한다.
+(압력으로 혈류 재는 검사)
+adenosine같은 혈관확장제를 쓰면 저항이 거의 없어져서 혈류가 급격하게 많아지게 되는데, 이 때 혈류의 비가 압력의 비가 된다. 따라서 이 검사는 동맥경화가 얼마나 심한지를 볼 수 있습니다.
+교수님이 판막이름만 알면 맞출 수 있다고 하셨는데 정말 수업시간에 강조한 그대로 나왔습니다. 수술 위험도가 높은 환자에게 시행 할 수 있는 것은 Percutaneous mitral valve repair입니다.
+➤ Percutaneous Mitral Valve Repair(2003) 19王pま-⑤'
+(교수 曰: 대동맥인지 승모판 시술 냈는데, 영어만 알면 맞춰요! 승모판이 어째서 뭐 하는 시술은? 승모판 뭐! 이런문제)
+- Mitral valve 를 clip으로 찝어 역류 방지
+- 우리나라에 아직 도입되지 않음
+- 류마티스열 앓는 동남아 사람들이 많아지면서 앞으로 환자 늘것.
+<18-3Q 기출>
+27
+수술이 불가능하거나 고위험군의 심한 대동맥판 폐쇄에서 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Coronary angiogram
+답 : ③
+74
+풍선 확장술 보다 일반금속 스텐트에서 줄일 수 있는 것은?
+① 스텐트 골절(fracture)
+② 스텐트 재 협착(restenosis)
+③ 과민반응(hypersensitivity)
+④ 스텐트 혈전증(thrombosis)
+⑤ 박리로 인한 급성 폐쇄(dissection)
+답 : ⑤
+풍선 확장술보다 금속스텐트에서 줄일수 있는 것은 recoil과 dissection입니다. 과거 기출의 답은 recoil이 대부분이 었는데 꼼꼼히 암기하지 않으면 실수할수 있는 문제였습니다.
+2) Pitfalls of balloon angioplasty
+(balloon angioplasty의 위험,단점) 19王pま-③-객관식 꼬아서 냄
+- early elastic recoil
+(반동형성으로 혈관크기 줄어듬)
+- subintimal dissection with thrombus
+(혈관이 찢어져서 다시 막힘) -> (그래서 stent를 만듦)
+최초로 angioplasty를 시행한 사람은 Charles Dotter입니다.
+(1) Charles Theodore Dotter (1920-1985) 17ま,18ま,19pま
+- Only diagnosis --> Also treatment
+(catheter를 이용하여 진단만 하던 것에서 치료로 이용)
+- Jan 16, 1964 Laura Shaw(대퇴동맥 협착이었지만 수술을 거부했음)를 치료, catheter 이용한 최초의 치료!
+--> peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 cathter-delivered stent를 이용하여 치료
+매년기출 王ま
+Charles Theodore Dotter (1920-1985)
+- Only diagnosis --> Also treatment
+(catheter를 이용하여 진단만 하던 것에서 치료로 이용)
+- Jan 16, 1964 Laura Shaw(대퇴동맥 협착이었지만 수술을 거부했음)를 치료, catheter 이용한 최초의 치료!
+--> peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 cathter-delivered stent를 이용하여 치료
+새로운 문제입니다.
+26
+관상동맥의 해부학적 협착과 생리학적 협착이 36% 정도에서 불일치를 보인다고 알려져 있다. 압력 철선을 이용하여 생리학적 협착 정도를 나타내는 지표의 이름은?
+① Drug eluting stent
+② Fractional flow reserve
+③ Coronary angiogram
+④ Intravascular ultrasound
+⑤ Percutaneous coronary intervention
+답 : ② Fractional flow reserve
+fractional flow reserve 王Pま
+plaque를 경계로 양쪽에서 압력을 재서 그 차이를 통해 병이 진짜 flow가 떨어져있는지를 검사한다.
+adenosine같은 약을 쓰면 저항이 거의 없어져서 혈류가 급격하게 많아지게 되는데,
+이 때 혈류의 비가 압력의 비가 된다. 따라서 이 검사는 동맥경화가 얼마나 심한지를 볼 수 있다.
+27
+수술이 불가능하거나 고위험군의 심한 대동맥판 폐쇄에서 시행할 수 있는 시술의 이름은?
+① Percutaneous coronary intervention
+② Percutaneous mitral balloon valvotomy
+③ Transcatheter aortic valve implantation
+④ Left atrial appendage closure
+⑤ Coronary angiogram
+답 : ③
+매년 기출 王ま
+'Aortic stenosis는 70-80대 노인에 호발하기 때문에, 수술이 어려워 주로 시술한다. 그래서 TAVI이용'
+➤ Aortic stenosis
+<좌> Aortic stenosis etiology
+<우>- Aortic stenosis 의 1년 사망률 50%
+- 70-80대 노인에 호발하기 때문에, 수술이 어려워 주로 시술한다. 그래서 TAVI이용ま
+➤ TAVI (Transcathter Aortic Valve Implantation) or TAVR(Replacement) Pま,ま
+- Deployment of TAVI Devices (시험에 낼 거라고 하심)
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+28
+세계 최초로 경피적 관상동맥 중재술을 시행한 사람은?
+① Mason Sone
+② Charles Dotter
+③ Werner Forssmann
+④ Paul Judkins
+⑤ Andreas Gruentzig
+답 : ⑤
+매년 기출 王ま
+Andreas F. Gruentzig 王Pま
+- 최초로 balloon angioplasty를 성공적으로 시행
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음....
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest
+--> (Sep 16, 1977) 2번째 시도 끝에 성공
+29
+다음 중 옳은 설명은?
+① 관상동맥은 왼쪽 2가닥, 오른쪽 1가닥씩 총 3가닥이다 (이번 학습부 내용)
+② 증상을 동반하지 않은 심한 판막질환은 무조건 관찰한다
+③ 대동맥류는 꼭 수술적 치료가 필요하다 (이번 학습부 내용)
+④ 감염성 심내막염의 치료 기간은 2주 내외이다
+⑤ 감염성 동맥류로 인한 뇌출혈을 동반한 감염성 심내막염은 조기 수술적 치료가 필요하다
+답 : ①
+① 옳은 보기
+② 무증상이어도 수술을 하는 경우가 존재합니다. (틀린 보기)
+③ 복부대동맥류와 흉부대동맥류는 수술하지 않고 보통 '시술'합니다. (틀린 보기)
+④ 짧게는 2주, 길게는 8주까지 사용합니다. 2주 내외 아님! (틀린 보기)
+⑤ '감염성 동맥류로 인한 뇌출혈'은 조기 수술적 치료의 적응증에 해당하지 않습니다. (틀린 보기)
+Left coronary arteryま Right coronary artery ま
+: 두 가닥으로 branch 냄 : 한 가닥으로 branch 냄
+➤ Abdominal Aortic Aneurysm & Thoracic Aortic Aneurysm
+- 복부대동맥류와 흉부대동맥류는 수술하는 경우 드물다! 주로 시술!
+해당 학습부 내용이 아닌 해설은 삭제했습니다.
+30
+풍선확장술보다 일반 금속 스텐트에서 줄일 수 있는 것은?
+① 스텐트 혈전증 (thrombosis)
+② 스텐트 재협착 (restenosis)
+③ 스텐트 골절 (fracture)
+④ 급성 반동 (recoil)
+⑤ 과민 반응 (hypersensitivity)
+답 : ④
+17년도에는 '1세대 약물 용출 스텐트'에서 감소하는 것을 물어보는 문제가 출제되었는데,
+올해는 그 전 단계인 '일반 금속 스텐트'에서 줄일 수 있는 것과 관련된 문제가 나왔습니다.
+다시 말해 '풍선확장술'의 문제점을 묻는 문제라고 할 수 있겠습니다! (이번 수업중에 강조하신 내용입니다)
+- early elastic recoil
+(반동형성으로 혈관크기 줄어듬)
+- subintimal dissection with thrombus
+(혈관이 찢어져서 다시 막힘) -> (그래서 stent를 만듦)
+Balloon angioplasty
+recoil & subintimal dissection 18ま
+A. BMS(일반금속stent)
+excessive neointimal hyperplasia
+restenosis 17ま
+B. 1st DES
+Delayed arterial healing &
+stent thrombosis
+C. 2nd DES
+17 기출문제 (4Q는 1문제출제, 3Q 47번과 동일문제 출제)
+45
+대퇴동맥 협착으로 허혈 증상이 심하였으나 수술을 거부했던 Laura shaw라는 여성에게 혈관 성형술을 시행한 사람으로, 카테터를 이용한 혈관 질환 치료의 문을 연 인물은?
+① Mason Sones
+② Paul Judkins
+③ Charles Dotter
+④ Werner Forssmann
+⑤ Andreas Gruentzig
+답: ③
+[관련내용]
+(1) Charles Theodore Dotter (1920-1985)
+- Only diagnosis --> Also treatment
+(catheter를 이용하여 진단만 하던 것에서 치료로 이용)
+- Jan 16, 1964 Laura Shaw를 치료, catheter 이용한 최초의 치료!
+--> peripheral arterial disease(SFA, Superficial femoral artery)를 최초로 angioplasty와 cathter-delivered stent를 이용하여 치료
+46
+일반 금속 스텐트보다 1세대 약물 용출 스텐트에서 현저하게 감소하는 것은?
+① 스텐트 혈전증(Stent thrombosis)
+② 신생내막 형성으로 인한 재협착(Restenosis)
+③ 혈관 박리(Dissection)
+④ 급성 반동(Recoil)
+⑤ 과민반응(Hypersensitivity)
+답 : ②
+[관련내용]
+(2) Bare metal stent(BMS)
+➤ BMS역할
+- prevent acute vessel occlusion
+- reduce chronic recoil
+- prenvent complications from dissection
+(3) Drug-eluting stent(DES)
+arterial injury
+Activation of vascular smooth-muscle cells
+Proliferation and migration of vascular smooth-muscle cells and extracellular-matrix formation
+- BMS : 시술 후 arterial injury에 의해 혈관세포 재생 작용으로 신생내막 발생, 재협착
+- DES : BMS 후 신생내막으로 인한 재협착을 방지하기 위해서 발명 --------②
+47
+세계 최초로 경피적 관상동맥 중재술(percutaneous coronary intervention)을 시행한 사람은? (4Q 46번과 동일 문제)
+① Mason Sones
+② Paul Judkins
+③ Charles Dotter
+④ Werner Forssmann
+⑤ Andreas Gruentzig
+답 : ⑤
+[풀이] 위키피디아 Coronary angioplasty was first introduced in 1977 by Andreas Gruentzig in Switzerland.
+[관련내용]
+(2) Andreas F. Gruentzig
+- 최초로 balloon angioplasty를 성공적으로 시행
+- (Nov, 1976) AHA에서 동물혈관 넓히는 실험한 것 발표; 혹평받음....
+- Together with Myler : coronary angioplasty during CABG
+--> 1st human case : failed engagement, cardiac arrest
+--> (Sep 16, 1977) 2번째 시도 끝에 성공
+48
+다음 중 옳은 설명은?
+① 스텐트 자체가 녹아 없어지는 것은 아직 시판되지 않았다.
+② 관상동맥은 왼쪽, 오른쪽 각각 1가닥씩 총 2가닥으로 이루어져 있다.
+③ 복부 대동맥류는 꼭 수술적 치료가 필요하다.
+④ 증상을 동반한 심한 승모판막 폐쇄는 수술이 우선이다.
+⑤ 1950년부터 현재까지 심장으로 인한 사망률은 점차 감소하는 추세이다.
+답 : ⑤
+[관련내용]
+① 스텐트 자체가 녹아 없어지는 것은 아직 시판되지 않았다.(X)
+BVS (녹아서 없어지는 것)
+- Bioresorbable vascular scaffold
+- 현재 시판되서 사용되고 있다!
+- 단점 : 1세대만큼 두껍다
+- 두꺼워서 2세대 만큼은 많이 쓰이지 않지만, 곧 많이 쓰일거라고 예상
+② 관상동맥은 왼쪽, 오른쪽 각각 1가닥씩 총 2가닥으로 이루어져 있다.(X)
+→ Left coronary artery → Right coronary artery
+: 두가닥으로 branch 냄 : 한가닥으로 branch 냄
+③ 복부 대동맥류는 꼭 수술적 치료가 필요하다.(X)
+➤ Abdominal Aortic Aneurysm & Thoracic Aortic Aneurysm
+- 복부대동맥류와 흉부대동맥류는 수술하는 경우 드물다! 주로 시술!
+→ AAA → TAA surgical repair
+- TAA surgical repair 시에 deep hypolthermia와 cardiac arrest 발생!
+- mortality 3-20% / stroke rate 3-17%
+④ 증상을 동반한 심한 승모판막 폐쇄는 수술이 우선이다.(X)
+➤ Mitral valve stenosis
+- 승모판막 협착증 시 수술보다는 Balloon으로 시술한다.
+- Percutaneous Mitral Balloon Valvotomy
+<사진> percutaneous mitral ballon valvotomy
+⑤ 1950년부터 현재까지 심장으로 인한 사망률은 점차 감소하는 추세이다.(O)
+(편집상 여백)
+49
+다음 중 간접적인 좌심방 압력을 반영하는 지표로서, 좌심기능 저하와 심인성 쇽을 구분하는 데 사용하기도 하는 지표는?
+답 : ④
+[관련내용]
+(2) Pulmonary Artery Catheterization
+①Right atrial pressure ②Right ventricular ③Pulmonary artery ④Pulmonary artery
+pressure pressure wedge pressure
+<그림> Normal values and wave configurations by the pulmonary artery catheter
+-pul. a. wedge pressure
+: pul. vein 과 lt. atrium의 압력 측정하기 힘들기 때문에, pul. a. wedge pressure 측정
+: 심인성 shock 이냐 다른 원인에 의한 shock 이냐 감별할 때 pul. a. wedge pressure 측정
+50
+수술 고위험군이나 불가능한 심한 대동맥판 폐쇄에서 시행할 수 있는 시술의 이름은?
+① Surgical aortic valve replacement
+② Percutaneous coronary intervention
+③ Percutaneous mitral balloon valvotomy
+④ Transcatheter aortic valve implantation
+⑤ Left atrial appendage closure
+답 : ④
+[풀이] 주관식으로 내실 수도 있다며 full term을 몇 번이나 강조하신 王Pま가 나왔네요. '대동맥판' 교체가 필요하므로 ①번과 ④번을 고를 수 있고, 수술 고위험군이라 했으므로 ①번을 지울 수 있을 것 같습니다.
+[관련내용]
+위키피디아 참고 내용입니다. - Aortic valve replacement
+Another promising alternative for many high risk and older patients is transcatheter aortic valve replacement (TAVR), which delivers a new valve to the site of the diseased valve through a catheter. The replacement valve is collapsed and packaged in a way similar to a stent. Once in place it is expanded, pushing the old valve's leaflets out of the way, and functions in place of the old valve. The catheter may be inserted through the femoral artery or through a small incision in the chest and then through a large artery or the tip of the left ventricle.
+학습부 참고 내용입니다.
+➤ TAVI (Transcathter Aortic Valve Implantation) or TAVR(Replacement)
+- Deployment of TAVI Devices
+→ 형상기억 합금
+→ 일정 온도 되면 자기형상대로 돌아감
+→ 안에 새로운 판막이 들어있다.
+(문서 끝. 총 2부)

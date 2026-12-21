@@ -1,0 +1,1541 @@
+심부전 (2026/09/15)
+p.2 내용추가, p.11,20 강의안사진 추가, p.18 pf 수정, p.32 내용추가, p.42 내용추가,
+p.47 강의안 사진추가, p.41 26pま추가, p.53 26검안 추가 p.54 내용추가, p.55 사진 설명추가
+<contents>
+I. Pathophysiology and Diagnosis of HF
+II. Management of HF
+III. 과목별 과정평가
+I. Heart Failure : Pathophysiology and Diagnosis
+1. Definition
+<ACCF/AHA/HFSA>
+✓ A complex clinical syndrome that results from any structural or functional impairment of ventricular filling or ejection of blood leading to cardinal manifestation of dyspnea and fatigue and fluid retention.
+<ESC>
+✓ emphasizes typical symptoms (e.g., breathlessness, ankle swelling, and fatigue) and signs (e.g., elevated jugular venous pressure, pulmonary crackles, and peripheral edema) caused by a structural and/or functional cardiac abnormality, resulting in a reduced cardiac output and/or elevated intracardiac pressures at rest or during stress.
+<KSHF>
+- 심부전은 심장이 muscle, valve, coronary a. , nervous system 등의 문제로 인해 제 기능을 못하는 상태
+- 심장의 기능적 혹은 구조적 이상으로, 심실의 혈액 충만 혹은 심실의 혈액 박출에 이상이 발생하여, 호흡곤란, 다리부종, 피로 등의 증상이 생기고, 폐의 수포음, 경정맥압 상승 등의 신체징후가 동반될 수 있는 임상증후군이다.
+23pf, 25pf), 26pf) 심장은 전신에서 피를 받고, 전신으로 피를 전달하는 역할을 한다. 여기서 기능적, 구조적 이상이 생기면 heart failure라 진단한다.
+2. Heart Failure : Key Concepts 19p, 25p : 간단히 언급 23p : 1학년때 다 배웠다
+(1) Cardiac output(CO) = Stroke volume(SV) × Heart Rate(HR) - 정상은 약 5L 정도
+→ 한번 짜주는 양이 SV이고 1분에 얼마나 심장이 뛰는지가 HR입니다. 심장은 CO를 일정하게 유지하고자 합니다. 수축기능이 떨어져서 SV가 떨어지게 된다면 HR가 올라가서 Cardiac Output을 보상해주고자 합니다.
+(2) Stroke Volume은 preload, afterload, myocardial contractility에 의해 정의됩니다.
+* Preload = LV로 들어가는 피의 양
+* Afterload = LV에서 말초혈관 쪽으로 피를 보내는 것에 대한 저항 = Peripheral resistance
+(말초저항 증가 시 Afterload는 증가하고 Cardiac output은 감소합니다.)
+* Myocardial contractility = 심근의 수축능력
+(3) Blood Pressure = CO × Systemic Valvular Resistance (SVR) 심장이 혈액을 뿜어낼 때 혈관 벽에 가해지는 압력
+(4) Ejection Fraction(구출율) 23,26Pま:(End diastolic volume – End systolic volume / End diastolic volume) × 100
+심장기능이 좋은지 나쁜지를 쉽게 평가를 할 수 있는 수치입니다. LV에 피가 최대로 많이 들어왔을 때의 양에서 수축을 해서 내보냈을 때의 양을 뺀 만큼을 비율로 계산하여 심장의 기능을 측정하는 것으로서, 심초음파를 통해 쉽게 알 수 있습니다. 대략적으로 50% 이상은 되야 정상입니다. (얼마나 피를 팍팍 정상적으로 잘 뿜어 내느냐)
+→ 심장 수축 기능을 가장 간단하게 알 수 있는 중요한 방법 - 심초음파를 꼭해야 한다. 19pま, 25Pま, 26Pま
+∗ The Pressure-Volume Loop
+교수님께서 강의안 그림들 중에서 문제를 낸다고 하셨습니다. 뒤에 나올 그림들을 이해하시려면 이 그래프를 잘 이해하셔야 합니다! 심장의 Dynamic을 이해하는데 필요하다. 19, 22Pま, 23pま
+이 그래프 가로는 LV volume 세로는 LV pressure입니다
+*A점은 aortic valve는 닫히고 mitral valve가 열려 LA에서 LV로 혈액이 들어오는 시기입니다. 압력의 증가 없이 volume이 증가합니다.
+*B점은 LV에 blood가 가득 차서 Aorta로 내보낼 준비를 하는데 Aortic valve 열어야 하기 때문에 LV가 수축해서 부피는 변하지않지만 압력은 증가하는 isovolumic contraction이 발생합니다
+*C점은 B에서 압력이 점점오르다가 arterial pressure를 이기고 aortic vavle가 열린 시점입니다 더 내보기 위해 LV의 압력은 올라가고 부피는 줄어들게 됩니다
+*D점이 C에서 압력이 계속 오르다가 가장 높은 압력인 systolic BP입니다
+*E점은 LV의 압력이 최대치를 찍고 내려오면서 arterial pressure보다 낮아지는 시점에 aortic vavle가 닫히며 isovolumic relaxation상태가 되어 A점으로 간다
+**B점에서 A점을 뺀 부피가 Stroke volume입니다 = End diastolic volume – End systolic volume
+25검안) Systolic BP, Diastolic BP는 peripheral에서 측정합니다.
+19ま
+검은색 : 정상 / 빨간색 :(preload or afterload or inotropy)　증가했을 때 / 녹색 : 감소했을 때
+왼쪽 위 : preload가 증가하면 LV로 피가 많이 들어와서 EDV가 증가해서 SV가 증가 감소하면 SV 감소
+- preload ↑ → EDV ↑ → 박출량(SV) ↑
+오른쪽 위 : afterload가 증가하면 그만큼 수축기 압력이 늘어나지만 동맥의 저항이 세지기 떄문에 내보낼 수 있는 SV가 감소 (Peripheral resistance가 증가하여, isovolumic contraction을 할 때 더 올라감)
+- afterload ↑ → LV가 더 높은 압력에서 수축 → 박출량(SV) ↓
+아래 : contractility가 증가하면 압력이 늘어나고 동맥에 저항은 변함없기 떄문에 SV 증가 Contractility가 감소하면 짜주는 힘이 감소하여 ESV가 더 증가하고 SV 감소
+- contractility ↑ → 최대한 더 낮은 ESV까지 심장 수축 → 박출량(SV) ↑
+normal과 decrease contractility를 비교해놓은 그림
+contractility ↓ -> ESV ↑-> SV ↓ -> preload ↑ EDV↑ 2번그림
+Try to compensate
+BP ↓ -> PVR ↑ -> afterload ↑ 3번그림
+ultimately decompensated
+Cardiogenic shock
+26초) 교수님 설명에 덧붙여서 썼습니다.
+어떤 이유로 contractility가 감소해 혈액을 다 짜내지 못하면 ESV가 증가하고 이로 인해 SV와 BP가 감소한다.
+감소한 SV 즉 감소한 CO를 보상하기 위해서 preload를 올리려고 한다. 즉 circulating volume을 늘리려고 하는데 contractility가 떨어져 있기 때문에 이것이 유지되기 힘들다.
+감소한 BP를 보상하기 위해 peripheral vascular resistance가 증가, 즉 afterload도 증가하게 되고 이것은 SV 감소로 또다시 이어진다.
+contractility가 고갈난 심장은 늘어난 afterload를 감당하지 못해서 ESV가 더 커지고 BP와 SV는 더 감소하게 되어 결국 Cardiogenic shock에 빠지고 Heart Failure가 생긴다.
+1번 : 정상
+2번 : HF등으로 contractility가 감소해 SV가 떨어지고 BP가 떨어지는데, sympathetic nerve system에 작용해 resistance를 증가시키고 constraction을 시켜 HR, BP를 올려 보상한다.
+3번 : contractility가 떨어지다 보면 결국 afterload가 증가해 SV가 다시 감소
+이 cycle이 한계에 도달하면 BP ↓ afterload ↑ 시켜서 contraction이 더 줄어들고 SV는 감소하고 결국 Heart Failure가 생긴다
+19pf) 교수님께서 본 학습부 2, 3, 4쪽에 나온 그림들을 설명해주시며 강의안 그림에서 시험나온다고 하셨습니다. 세 그림 잘 기억해두시기 바랍니다. 19Pま
+- contractility 감소 -> SV 감소 -> CO 감소 -> 혈압 감소
+1) baroreceptor가 혈압감소를 인지하여 resistance를 증가시킴 -> afterload 증가
+2) preload 증가
+보상작용들이 잘 유지되면, 혈압도 잘 유지되고 주요 장기에 피를 전달해주는 심장의 기능이 잘 유지된다.
+- Preload가 증가 – 보내야 하는 혈액의 양이 늘어남
+- Afterload가 증가 – Peripheral resistance가 증가함 pf) 더 세게 짜줘야 함
+3. Epidemiology
+- 세계적으로 가장 주요한 사망원인
+- 나이가 많을수록 증가 : 40~59세 중 1~2% / 80세 이상에서 12%까지 증가
+- Survival rate 50%에 불과하다
+- severe HF 환자는 1년 사망률이 40% 정도로 매우 높음
+- 보통 progressive HF or sudden cardiac death(Ventricular fibirilation 99%이상)에 의해 사망
+- 재입원도 흔하다.
+- 우리나라에서 점점 증가하고 있으며, 여자가 조금 더 많다.
+pf) 고령화로 인해 유병율, 사망률 모두 증가추세
+4. 심부전 용어의 정리
+- 만성 심부전 (chronic HF):　심부전 진단을 받고 경과가 안정적이나 서서히 질병이 진행하는 경우
+- 급성 신부전 (acute HF): 갑자기 심부전 증상/징후가 악화되어 계획에 없던 입원 또는 응급실 방문이 필요한 경우
+- 새로 진단된 (de novo HF): 심근경색, 심근염 등의 이유로 처음 심부전 증상이 발생한 경우
+- 대상성 (Compensated HF): 일정기간 증상이 없거나 호전된 경우
+- 비대상성 (decompensated HF): 만성 심부전이 갑자기 또는 서서히 악화되는 경우
+> 각각의 상태에 맞게 치료하는 것이 중요하다
+19pf) EF 떨어진다고 다 문제되는 것은 아니다. 약으로 조절되는 경우 chronic compensated로 큰 문제 없이 지나갈 수 있고 acute decompensated일 경우 응급실로 실려 온다. 23Pま 25Pま
+26pf) 심부전 진단받고 비교적 부종 등의 증상없이 유지되면 chronic compensated HF. 그러다가 갑자기 다른 원인에 의해 문제가 생기는 경우 acute decompensated HF.
+5. Universal Definition of HF
+Heart Failure (HF) is a clinical syndrome with diverse causes characterized by the presence of typical symptoms, physical examination signs, and laboratory or imaging abnormalities suggestive of pulmonary or systemic congestion or changes in cardiac output that can be attributed to an underlying structural or functional cardiac abnormality.
+• Clinical symptoms and signs of HF include dyspnea on exertion, orthopnea, jugular venous distention, rales, S3 gallop, and abdominal and leg swelling.
+• Diagnostic certainty is amplified by confirmatory elevation in natriuretic peptide (BNP [B-type natriuretic peptide] or NT-BNP [N-terminal B-type natriuretic peptide]) levels or imaging evidence (lung ultrasound, chest radiography, echocardiography, computed tomography) of pulmonary congestion and elevated intracardiac filling pressures.
+26pf) HF는 구조적 또는 기능적 심장문제로 인해 생긴 symptom과 sign이 있어야한다. 예를 들어 LV 수축 기능의 문제로 인해서 LV의 압력이 올라가고 이와 연결된 곳들이 순차적으로 압력이 올라가서 pulmonary a.에서 interstitial쪽으로 물이 빠져나오고 pulmonary edema가 생기고 숨이 차게 된다. 이런 방식으로 dyspnea 등의 sign이 나오고, laboratory finding 등의 검사에서 pulmonary 또는 systemic congestion 같은 결과가 나오면 HF로 진단하게 된다.
+심장에 구조적으로 문제가 있는지 보는 것이 가장 중요하고, 그런 다음 위에 나온 symptom들이 있고, 검사상 BMP가 올라가있는 것도 중요하다. X-ray상 pulmonary congestion이 있으면 HF로 진단한다.
+대부분의 환자가 숨차서 오는데 심부전인지 다른 문제인지 알 수 없다. dyspnea, pitting edema, JVP 상승이 있는 경우, LV EF에 따라 HF를 분류한다.
+25검안) 환자가 숨찬 증상, 부종, 피로감 같은 HF 증상을 보이고, 이를 뒷받침하는 심장 구조적·기능적 이상이 있어야 함 → 단순히 증상과 심장 이상만으로는 불충분하고, 아래 조건 중 최소 한 가지 이상이 추가로 입증되어야 함
+① Elevated natriuretic peptide levels
+: BNP, NT-proBNP 같은 심부전 표지자가 상승한 경우
+② Objective evidence of cardiogenic pulmonary or systemic congestion
+: 객관적으로 입증된 울혈 소견 (예: 흉부 X-ray 상 폐부종, 초음파에서 IVC 확장, 체액 저류로 인한 말초 부종 등)
+6. Classification of HF <중요개념!! Normal Range 반드시 숙지> (HF증상이 있어야 하고 EF에 따라 분류)
+23, 25pf) 시험에는 안 나오겠지만 HF별로 이해를 하려면 알아두는 게 좋다.
+26pf) EF가 HF를 분류하는 기준이라는 점이 중요하다. 원인, 치료, 예후 등이 모두 다르다. 그래서 EF를 보기 위한 심장초음파가 중요하다.
+(1) HFrEF (박출률 감소 심부전) HF reduced EF 22ま : Systolic failure (EF < 40% 50%) 심장기능이 떨어져있다
+: 확연히 초음파 등에서 나쁨. 증상o
+- Systole때 제대로 된 기능을 하지 못해서 발생하며, Ejection Fraction(EF)이 많이 떨어져 있는 것이 특징입니다.
+- HFpEF보다 심장기능이 좋지 않습니다. - 응급실에 오는 대부분의 HF 환자 특별한 event가 있어서 내원.
+(Myocarditis, MI 등의 injury)
+- 응급치료를 해야하는 경우
+(2) HFpEF(박출률 보전 심부전) HF preserved EF : Diastolic failure (EF ≥ 50%) - 심장기능이 정상이다
+- 예전에는 diastolic heart failure라 불렸습니다..
+- Ejection Fration은 정상이지만 Heart failure와 같은 symptoms과 signs을 보이는 HF
+환자가 더 많이 발생, 나이들면 자연스럽게 발생하는경우가 많다 치료는 간단 – 서서히 안좋아지는 경우
+(Chronic한 질환. HTN, DM, CKD 등에 의해 서서히 진행된 경우이므로 cormorbid한 질환이 많아 예후 좋지 않다)
+초음파상 정상
+(3) HFmrEF(박출률 중간 심부전) HF mildly reduced EF : LVEF 40-49% 올해 8월말부터 바뀐 가이드라인에서 삭제
+HF하면 EF가 떨어졌느냐 안떨어졌느냐를 생각합시다!! 문제에서 ‘좌심실 구현율’, 혹은 ‘좌심실 구출률’ 등으로 제시가 됩니다. 그러면 EF가 Normal range에 있는지 잘 확인하도록 합시다. 대략 40을 기준으로 생각하시면 됩니다.
+- reduced, preserved 이 두가지로만 진단을 내리면 안 되고, 구조적인 문제 또한 고려해야 한다. LVH라든가 LAH.
+그러나 처음 보는 사람은 잘 몰라서, NT-proBNP라는 marker가 있다. 이것이 상승되어 있으면 LV filling pressure가 올라가 있다고 생각하면 된다. EF는 정상이더라도 확장이 안된다든가 하는 문제가 있을 수 있다.
+나눈 이유는 치료, 원인, 예후가 모두 다르기 때문이다. HFrEF에서 HFpEF로 진행되는 경우도 있고, HFpEF에서 HFrEF로 진행되는 경우도 있고 반반. 그러나 예후는 HFrEF와 HFpEF 모두 안좋고, 사망률이 비슷하다. (합병증 때문)
+>이후에 HFpEF 와 HFrEF 의 초음파 영상을 보여주셨습니다. 영상이라 캡쳐해서 담는 것은 의미 없다고 생각해 담지 않았습니다. 영상내용은 HFrEF에서 확실히 더 심장이 제대로 뛰지 못하는 것이 느껴지고, 초음파 사진 옆에 표에 있는 EF의 값을 통해 어떤 상태인지 알 수 있다는 내용입니다. 영상을 보고 싶으신 분들은 22년 수업 영상 18:30부터 봐주세요.
+4 Chamer view parasternal long axis view
+26초) 교수님께서 심장초음파에서 대해서 설명해주셨습니다. 설명하신 구조들을 설명하는 사진을 첨부했으니 같이 봐주시면 좋을 것 같습니다. 오른쪽 위 사진은 parasternal short axis view 사진입니다.
+영상설명은 심장이 비교적 움직이는 것처럼 보이지만 영상 속 심장은 기능이 많이 떨어진 심장이라고 하셨습니다. 오른쪽 아래의 엠모드 수치를 보면 LV end diastolic dimension이 68.9로 정상인 50-55보다 굉장히 확장되어 있고 이것을 반영하여 EF가 자동으로 계산한 값이 29.8로 굉장히 낮습니다. 심장은 커져있고 EF도 30정도로 낮아진 환자가 숨이 차는 등의 증상으로 내원하면 HFrEF로 진단할 수 있습니다.
+이후의 설명을 반영하자면, 심장벽 자체가 얼마나 움직이는 것도 중요하지만, 심장벽 자체가 늘어나고 줄어드는 것이 보이는지가 더 중요한 것으로 설명하신 것 같습니다.
++심장기능은 90% 이상이 심실 기능이다
+6. Etiology 17pま22ま
+22ま HFpEF Amyloidosis 출제됨
+- 심장에 문제가 생기면 결국 모든 질환의 끝은 HF이다.
+- 전반적으로는 고혈압이 가장 흔하고 EF 감소 중에서는 CAD가 가장 흔하다 가장 먼저 R/O해야 한다. 19, 25pま
+EF가 정상인 질환과 감소하는 질환 구별하자
+26pf) 이후에 앞으로 배울 것이라고 하시면서 표 내용과 그 밖에 내용도 간단히 언급하셨습니다.
+coronary artery disease – 심장 근육에 피와 영양분 전달 감소
+hypertension – 혈압이 높으면 심장에 구조적 문제가 생긴다
+Valvular heart disease - AS, AR, MS, MR
+arrhythmia – A-fib이 m/c
+cardiomyopathy – 무언가가 침착되는 cardiac amyloidosis이 대표적인 restrictive cardiomyopathy
+myocarditis - 심장 근육에 염증
+toxic cardiomyopathy – 항암치료, 술 등
+기타 - autoimmune, congenital, pericarditis, stress, Takotsubo Cardiomyopathy, COPD, thyrotoxicosis, anemia, 출산 전후 심기능 저하
+- 고혈압, DM, Hyperlipidemia, Smoking(CAD의 risk factor)시 HF가 생길 수 있습니다. (Chronic)
+19pf) 고혈압 단독으로는 잘 발생하지 않고 CAD와 함께 있을 때 생기는 경우가 많다.
+젊은 사람에서는 할 필요가 없겠지만 이러한 risk factor들이 2~3개 있는 사람의 경우 상담 평가가 중요하다.
+- Valvular heart disease 15%정도 (MR, AR에서 regurgitation이 생기는 경우)
+- Cardiomyopathy는 심근 자체에 문제가 생기게 될 경우에도 HF가 생깁니다.
+- DCMP(dilated cardiomyopathy) 10~20%
+coranary artery disease의 CAG 영상을 보여주셨습니다. 영상을 보고 싶으신 분은 22년 수업 영상의 22:30분 부분을 참고해주세요.
+26pf) 영상처럼 RCA가 혈전으로 막히면 MI가 올 수 있다. stent로 뚫어서 치료
+pf) 남녀에 따라 나뉘어진다
+7. Pathophysiology
+다양한 원인에 의해서 지속적으로 LV wall stress를 받으면 이를 보상하려고 하지만, 심장이 커지고 기능부전이 생기고 이로 인해서 다시 wall stress를 받는 Vicious cycle로 빠지게 된다.
+- HFrEF는 progressive 한 질병이다. MI가 오면 피가 안 가서 심장의 특정 부위에 손상이 온다. (괴사)
+- MI와 같은 질병에 의해 HF가 발생하면 recovery가 되지않는데, 그에 대한 compensatory mechanism에 의해 주변 myocyte가 과부화되어 결국 질병은 더욱 악화된다. (처음에는 보상하려다 결국 악화)
+1) Compensatory mechanism 17pま
+26pf) MI가 와서 심근으로 피가 못가서 LV function, 수축력이 떨어졌을 때, SV, CO 감소하고 BP도 감소하면 Baroreceptor가 이를 감지하고 compensation하면서 뇌한테 activation시키는 것이 RAAS와 sympathetic nervous system이다.
+RAAS에 의해서 angiotensin 2가 Na를 재흡수하고 알도스테론 분배해서 물도 재흡수하고 vasoconstriction시켜서 preload랑 afterload을 올려서 혈압을 올린다.
+Sympathetic nervous system에 의해서 혈압도 올리고 주요 장기로 피를 보낼 수 있도록 한다.
+중요한건 RAAS와 sympathetic nervous system! 19, 25pま 26pま
+이로 인해서 심장은 힘들어죽겠는데 할 일이 많아진다 18ま
+(1) HR ↑
+(2) Preload ↑ : Sodium retention ↑
+(3) Afterload ↑ : Vasoconstriction ↑
+HF에서 처음에 CO가 부족해 이를 보상하기 위해 RAAS, symphathetic pathway가 salt & water retention 과 vasconstriction 등을 하지만 이는 결국 afterload와 preload를 증가시켜 더욱 더 심장이 무리하게 한다.
+처음에는 compensation을 시키지만, 결국에는 심장을 악화시킨다. 그래서 위의 세 가지를 완화시켜주는 것이 장기적으로 사망률을 개선시킬 수 있는 HF의 치료의 중점이다.
+→ compensation을 하기 위한 작용이 심장을 악화시킨다. Vicious cycle
+HF가 왔을 때 올라가는 BNP는 RAAS와 symphathetic pathway 활성화와는 다르게, 몸에 좋은 역할을 해준다. vasodilation을 시켜주고 NP은 Natriuretic protein으로 소변으로 나트륨을 내보내면서 물도 같이 내보낸다. 이를 통해서 afterload, preload가 줄어들고 심장이 쉴 수 있도록 도와준다.
+2) Pathophysiology of heart failure
+- LV, RV failure가 오면 보상작용에 의해 주변 심근 수축력이 올라가고, cardiac workload가 늘어나 심근세포가 늘어난다.
+→ compensatory hypertrophy, dilatation이 초래: (LV) remodeling
+3) LV remodeling (Lt. ventricular remodeling) 주요원인 : 교감신경계 항진, RAAS 활성화
+- 정의 : Transition to symptomatic HF is accompanied by increasing activation of neurohormonal,
+adrenergic, and cytokine systems that lead to a series of adaptive changes within the myocardium
+- HF가 온 경우 보상하기 위해서 neurohormonal, adrenergic, cytokine system을 이용해 심장자체가 커짐
+- MI라고 가정을 해보면, LV와 RV가 똑같이 뛰어야 유지가 되는데, infarction이 와서 기능이 떨어져 EF를 맞추려고 일을 열심히 한다. 그 결과 LVH가 생기고, LV diameter가 커지고 hypertrophy 되었던 것도 서서히 얇아지고 결국에는 악화된다. 그렇게 늘어나다 보면 LV wall이 결국 얇아진다. 커진 심장에 비해 Mitral valve는 과부하가 걸려 valve도 잘 안 닫혀 지는 기능이상을 보이게 되고 결국 ischemic DCMP(dilated cardiomyopathy)에 빠지게 된다.
+- EF가 떨어지면 baroreceptor에서 sympathetic nerve system에서 peripheral resistance를 증가시키고, 이로 인해 Renal BP가 떨어지면 RAAS를 activation시키고 vasopressin이 분비되어 BP를 유지시킨다. > vasoconstriction, water retention > 심장에 부하 > compensation > 악화
+Increase LV end-diastolic volume, LV wall thinning -> LV dilation -> increase in afterload -> decrease in stroke volume (Vicious cycle)
+-> 마치 풍선을 처음 샀을때에는 바람을 불기전에 뭔가 팽팽한데 자꾸 불어넣다 보니 나중에는 복원력이 떨어져서 늘어져 있는 것을 생각하시면 됩니다.
+- LV remodeling의 진행을 늦추고 reverse시키는 것이 HF 치료의 목표
+vasodilation, excretetion하는 nitric-uretic pathway.
+✓ LV remodeling contribute to the progression of HF.
+✓ Reverse LV remodeling by medical and device Tx is associated with improved clinical outcomes in Pts with HFrEF.
+✓ One of the goals of therapy for HF is to prevent and/or reverse LV remodeling.
+심장이 풍선이라고 생각하면, 자주 불면 늘어나는 것과 유사하다.
+ACC/AHA stages of HFrEF
+1) Stage A : risk만 있는 환자. HTN, CV disease, DM 등이 있는 환자. 증상X
+2) Stage B : 아직까지는 전 단계. 증상이 별로 없다. dyspnea, pitting edema는 없지만 LV filling pressure가 좀 올라가있고, BNP가 조금 올라가 있지만 증상은 없다. compensate하면서 구조이상이 생긴다.
+3) Stage C : EF가 떨어지기 시작하고 증상이 나타나기 시작한다. 숨도 차고 LV function도 떨어진다.
+4) Stage D : 반복적으로 증상이 나타난다. 약을 사용해도 조절이 잘 안된다.
+Stage C부터 HF이고, A,B일 때도 기저질환을 치료하는 예방이 중요하다.
+Trajectories of HF
+stage C 혹은 D에서도 치료를 잘하면 EF가 정상인 Improved HF나 Remission이 될 수도 있다. 그러나 ImpHF나 remHF가 되더라도 약을 잘 안먹고 치료를 잘 안하면 다시 HF가 심해질 수 있다. HF환자는 몸이 좋아졌더라도 안심하지말고 약을 계속 잘 먹어야한다. 완전히 Recovery되는 경우는 매우 드물다
+11. Symptoms and signs typical of HF 15ま 19p: 읽어봐라
+26) 전형적인 증상, 특이적인 징후 모두 언급하셨습니다.
+S3 심음 – 확장기에 LA에서 LV로 들어와야 하는데 저류가 되어 있어, LV wall에 피가 부딪히는 소리. HF sign중 하나이다.
+< Functional status > 18pま 19pま Dyspnea를 기준으로 분류
+: NYHA Functional Classification 19: 예후와 관련이 있다!
+Class I : 활동하는데 전혀 지장 없음. 일상생활 가능
+Class II : 일상생활 하는데 약간 불편한 정도.
+Class III : Resting 상태에서는 괜찮지만, 운동할 때 힘든 정도. 조금만 움직여도 증상이 있는 상태.
+Class IV : 활동을 전혀 하지 못함. 대부분 누워 있음. 예후가 좋지 않다. ま (class가 예후와 관계가 없다 X)
+> 보통 class II, III 상태에서 병원에 온다고 언급하셨습니다
+12. Precipitating Factors in HF
+26pf) 약을 잘 안먹는 경우가 가장 많고, NSAIDs 복용, 고혈압이 조절안되는 경우, 염분 섭취 과다, 음주, 새로운 MI 발생을 언급하셨습니다.
+pf)밑줄친 부분 언급하시며 HF환자가 왔을 때 이러한 점들을 파악하고 그에 대한 교정치료가 필요하다고 말씀하셨습니다. HTN, NSAIDs와 CCB 추가로 언급하셨습니다.
+-NSAIDs를 먹으면 Salt, water retention이 생겨 악화되는 경우가 있다.
+-negative inotropic properties(CCB)를 사용하면 심근수축력을 낮춰 버릴 수 있다.
+13. Physical examination 17pま
+1)General appearance and V/S
+26pf) 형광펜부분 언급
+- 위와 같은 general appearance를 보인다. 전형적인 HF환자의 모습
+- V/S : 처음엔 교감신경의 작용에 의해 HR, BP가 올라간 듯 보이지만 결국엔 BP 떨어짐
+> Atrial fibrillation or flutter
+> Pulsus alternans : LV filling volume이 증가함에 따라 맥박의 크기가 증가했다 감소했다 하는 증상 HF 말기
+> Chene-strokes respiration
+> 청진 시 Crackling sound
+> pulmonary edema가 심해 pitting edema
+> 피부는 차갑고 BP 떨어짐
+2) Jugular veins 정상적으로는 잘 안보인다
+- Estimation of Rt atrial pressure (atrial pressure를 대변한다)
+- Heart failre가 있으면 atrium으로 피가 들어가지 못하고 jugular vein에 저류 되어 있어 JVP가 증가합니다.
+- Pt lying recumbent, head tilted at 45°
+- Hepatojugular reflux 23P, 25Pま
+: 복부의 liver 부분을 15~30초 동안 누르면 HF환자에서 venous pressure의 증가에 의해 Jugular vein이 관찰됨 > Right HF가 있다. HF sign
+- Giant V wave with TR
+∗ Estimated jugular venous pressure (JVP 측정방법) 45도 눕혀 경정맥을 관찰
+Sternal notch ~ Engaged jugular vein(Engagement된 가장 높은 jugular v.)까지의 거리가 3cm
+Right ventricle ~ Sternal notch 까지의 거리가 5cm
+JVP = 3cm + 5cm = 8cm - 정상 / HF시 8cm 이상으로 증가
+이렇게 도드라진 혈관의 길이를 재어 8cm 이상이면 HF라고 생각
+26pf) PE로 확인하면 좋은데, 사실 어렵다. 정상적으로 보이는 위치보다 JVP가 상승되어있으면, HF나 LV filling pressure가 올라가있다고 생각하자.
+3) Pulmonary examination – pulmonary edema에 의해 발생
+- pulmonary rales d/t transudate
+- expiratory wheezing : increased bronchial atrerial pressure에 의한 cardiac asthma의 증상이므로
+asthma, COPD 등과 감별해야한다. bronchospasm이 아니라 pul. edema에 의한 소리
+- Pleural effusion (both or Rt. side)
+4) Cardiac examination
+- cardiac enlargment
+- point of Maximun inpulse : 심장이 커져서 apical impulse가 조금도 왼쪽 아래쪽에서 들림
+- 심음은 판막이 닫히며 나는 소리
+- S1 : mitral valve, tricuspid valve가 닫히면서 나는 소리 -> S1이 들리기 시작하면 수축기 시작
+- S2 : aortic valve, pulmonary valve가 닫히면서 나는 소리 -> S2이 들리기 시작하면 이완기 시작
+- S3 gallop : MV open시 LV에 남아있는 혈액과 부딪히며 생성 => diastolic murmur
+S3 들리면 다 HF 19p, 25p, 26pま 25ま
+- TR, MR murmur
+- systolic murmur가 들리면 AS, MR, diastolic murmur가 들리면 MS, AR.
+5) Abdomen and extremities
+- dependent lower extremity symmetric pitting edema
+- venous return이 되지 않아 저류로 인해 발생
+6) Cardiac cachexia pf) 제목만 언급하셨습니다.
+< 시험에서 case 문제가 출제될 경우의 예시 > 17pま 25pま 26pま 25ま
+호흡곤란으로 응급실로 왔고 V/S이 주어집니다. Physical examination 상에서 JVP가 올라가 있고 심청진 상으로 S3가 들리고 피부가 차갑고, 청진해 보니 pulmonary 쪽에 crakling sound가 들린다. peripheral 쪽에 pitting edema에 다리가 차갑다. 라고 제시가 되면 HF이고 그에 따른 치료를 하면 됩니다. + point of maximum impulse가 좀 더 왼쪽 아래쪽으로 치우쳐있다.
+14. Diagnosis 18,19,22pま19,22ま25pま25ま26pま
+심부전이 의심되는 환자의 초기검사
+- 심전도 : Cardiac rhythm, LVH, prior MI, QRS width 기본적으로 한다.
+- 흉부 방사선 촬영
+- 일반혈액검사, 혈청전해질 및 신장기능, 간기능 검사를 포함하는 일반화학검사, 갑상선 기능검사, 요검사
+- 심장초음파18,19,23,25pま22ま25ま26pま
+(하나만 해야 한다면 초음파! Ejection fraction 측정 위함)
+- 혈중 BNP 또는 NT-proBNP 측정 18,23,25pま19ま26pま- 2순위
+두가지는 항상 시험에 나온다.
+26) 우상단 사진에서 pleural effusion과 cardiomegaly 확인할 수 있습니다.
+1) Chest X-ray 19ま
+- Cardiac size and shape, as well as the state of the pulmonary vasculature, and may identify noncardiac causes of the patient’s symptoms.
+Pulmonary congesion이 있는지, 심장 size가 커져 있는지, 다른원인이 있는지 감별하기 위해 X-ray를 찍습니다
+- Although patients with acute HF have evidence of pulmonary hypertension, interstitial edema, and/or pulmonary edema, the majority of patients with chronic HF do not.
+Acute HF에서는 Pulmonary edema를 보이지만 Chronic HF에서는 Pulmonary edema가 안 보일 수도 있습니다.
+심부전에서도 cardiac marker는 올라갈 수 있지만, CAD 때문에 생긴 것이 아니고, oxidation이 잘 되지 않은 피가 가니까 myocardiac injury가 생겨서 올라가는 것.
+-> 심장이 커지고 가슴 쪽에 물이 찬 것 같이 보인다 = HF
+이런 x-ray를 보이면서 EF가 정상이다>>> 심장이 아닌 콩팥등의 문제일 수 있다.
+-> Lung 질환에서도 이런 비슷한 X-ray소견을 보일 수 있기 때문에 X-ray 만으론 잘 알 수 없음, 심초음파를 봐야함.
+pf) 정상 x-ray를 알아둬야 비교가 가능하다.
+2) Assessment of LV function – noninvasive cardiac imaging
+(1) 2D echo-Doppler 18,19pま : a semiquantitative assessment of LV size and function as well as the presence or absence of valvular and/or regional wall motion abnormalities (indicative of a prior MI)
+심장이 커져 있는지, Valve가 문제 있는지 반드시 평가하기 위해 2D echo-Doppler를 반드시 시행합니다.
+- most useful index of LV function = Ejection fraction 26pま 이거 보려고 하는거다
+(2) Cardiac MRI : Cardiac anatomy and function, for determining of the cause of HF (amyloidosis, ischemic CMP, hemochromatosis)
+Valvular heart disease가 있다든지, Myocarditis가 있다든지, Cardiomyopathy가 있다든지를 확인할 수 있다.
+(3) Cardiopulmonary exercise test
+3) Biomarkers 19pま23pま25pま26pま
+- B(brain)-type natriuretic peptide(BNP) and N-terminal pro-BNP 18pま25pま26pま
+: 진단 시 가장 중요!
+B type인 이유가 brain에서 생성된다고 생각해서 B type이었는데 알고보니 심방과 심실의 심근세포에서 분비되며 좌심실이 주요 생성 장기입니다
+- 심실의 용적 증가 및 압력과부하에 대한 보상작용으로 proBNP가 생성되는데 생물적 작용이 있는
+C- terminal proBNP와 생물적 작용이 없는 N-terminal proBNP로 구분되어 있습니다.
+BNP가 생물학적인 작용을 하고, NT proBNP는 특별한 작용은 없다.
+- 심실의 기능이상을 잘 반영하고 나이가 들수록, 남자보다 여자가 더 높다고 알려져있습니다
+- 염분배출, 이뇨역할, 혈압강하, 평활근 이완 작용을 합니다. - angiotensin 2와 반대 역할
+- 진단 뿐만이 아니라 예후 및 중증도, 치료에 대한 반응 정도를 대변하는 지표이기도 합니다.
+- BNP나 NTproBNP가 증가되어 있는 상황이면 LV Filling pressure가 올라가 있는 상황이다. 높을수록 severity가 높다. 예후와 반비례한다. pf) 일주일 내에 떨어지면 좋으나 남아있으면 나쁘다.
+- NTproBNP는 심부전 상황뿐 아니라 다른 상황에서도 올라가는 경우가 있기 때문에 다른 질환과 감별해야 한다.
+심장초음파, BNP, NTproBNP는 반드시 알아두세요 23Pま25Pま26pま
+25검안) BNP와 NT pro-BNP 외에도 Galectin-3, soluble ST-2 등이 있으나 그냥 이런 것들이 있다고만 언급하시고 넘어가셨습니다.
+4) False positive or negative result of BNP
+- 타 질환과의 D/Dx가 중요하다.
+- 심부전이 아니지만 높은 BNP값을 가지는 경우도 있고, 심부전이지만 낮은 BNP를 가지는 경우도 있으므로
+증상 등 여러 가지 상황을 보고 판단해야한다.
+- 고령, COPD, infection, sepsis 등 여러 상황에서 BNP가 올라가고 비만은 낮은 등 임상은 쉽지않다. 하지만 학 생수준에서는 BNP가 상승하면 심부전이라고 생각해도 될 것 같다.
+5) Comorbidities
+26pf) HF와 당뇨가 서로 동반 및 악화시키는 경우가 흔하므로 질병만이 아닌 환자를 봐야 한다.
+diabetes, insulin resistance, inflammation, obesity, sleep apnea, depression 등이 모두 HF와 연관되어 있다.
+6) Diagnostic argorithm for chronic heart failure presenting in the outpatient or community setting
+26Pま 26pf) 시험에 나온다??
+- 숨이 차고 pitting되는 등 HF가 의심되는 환자가 오면 기본적인 X-ray, 심전도, 피검사 등을 한다.
+- 검사에서는 이상이 없는데 HF가 의심되면 NT-proBNP 검사를 한다
+- NT-proBNP가 올라가면 당연히 Echo를 하고, 정상인 경우에도 여전히 HF가 의심되면 Echo를 한다. 결국 2가지
+- Echo를 통해서 EF를 보고 LV function을 확인한다.
+15. Differential diagnosis
+- 폐질환 vs 심질환 구별하기위해 BNP검사와 심초음파 검사를 한다
+-> 높은 BNP수치를 보이지만 심부전이 없는 경우가 몇 가지 있지만 학생 입장에서는 NT-proBNP가 높으면 그냥 HF로 생각하면 된다고 하셨습니다. 그래도 궁금하신 분들을 위해 표 첨부합니다.
+19: 표 중에서 일부 호흡기질환이 있을 경우 높은 BNP수치를 보이지만 심부전이 없다라고만 언급
+심부전 증상과 징후 감별 진단 부정확한 BNP 혹은 NT-proBNP를 보이는 경우
+18まCOR PULMONALE 19p: 호흡기학에서 할거다~
+Also referred to as pulmonary heart disease, is broadly defined by altered RV structure and/or function in the context of chronic lung disease and is triggered by the presence of pulmonary HTN.
+** Diagnosis
+19년도에도 엄청 간단히 넘어가셨는데 18기출이 있네요 ㅜ
+첫 번재 그림이 TB ,
+두 번째 그림이 emphysema 환자에서의 x-ray라고 합니다
+기출 되었던 만큼 x-ray사진 잘봐주세요
+- Tx. = lung의 질환을 치료해준다.
+15. case presentation 19: 교수님께서 언급하신 것만 밑에 적고 가도록 하겠습니다.
+시험에 나온다기보다는 교수님께서 그냥 이런 환자가 있었다 정도 설명인 것 같습니다
+chest pain 내원, pro -BNP 정상인거 확인
+Past history 4가지 조사한 이유 = 저 4가지가 arteriosclerosis의 risk factor이기 때문에
+V1, V2, V3, V4의 ST elevation > LAD(ant., septal 쪽)에 이상
+lead 2, lead 3, aVF의 ST depression으로 미루어보아 STEMI로 잠정판단 (STEMI의 치료는 primary PCI)
+26pf) 심전도에서 ST elevation -> MI -> 혈관이 어딘가 막혔을 것이다.
+불안정한 EKG 사진으로 보아 V-fib이 발생 26pf) 교수님이 환자를 보고 5분 뒤에 갑자기 발생
+V-fib은 가장 흔한 사망원인 중 하나로 MI걸린 사람이 V-fib이 많이 발생한다
+혈관이 막혀서 피공급 x → 전기적으로 불안정 → 알아서 뛴다 → v-fib발생
+위에서 EKG부터 계속 DC cardioversion을 통해 조금씩 바뀌는 것을 볼 수 있다.
+Stent를 이용해 심혈관 막힌 것을 뚫고 치료 2주 후 follow up해보니 빨간 원 부분에 LV aneurysm with apical thrombi 생성되어 anticoagulant 처방 이후에 size주는 것을 확인
+(anterioseptal부분의 기능이 떨어졌고, 이런 환자는 나중에 HF 잘 생김)
+26pf) 심장기능에 대해 설명하시면서 wall motion이 어떤 느낌인지 설명하셨습니다. 아코디언같은 wall motion은 wall이 움직이는 것보다 wall 두께가 늘어났다 줄어드는 것이 더 중요한 것 같습니다. 그리고 이 환자를 통해서 혈관을 잘 뚫어줘도 골든타임을 놓치면 심장근육이 안돌아올 수 있다는 점을 알 수 있다고 하셨습니다.
+이전과 비교해봤을 때 심장이 커져 있는 것을 볼 수 있다. 이제는 외래에서 follow up을 계속하고 있으며 5년 내에 HF로 다시 내원할 수 있다고 말씀하셨습니다.
+II. Heart Failure: Management
+HF with preserved EF (≥ 50%)
+<General principles> 19p: 별거없다!
+Therapeutic targets
+- Control of congestion
+- Stabilization of HR and BPs
+->19: Diuretics 사용하여 BP 낮춰주기만 언급 나머지는 언급도 없었어요
+좌심실 기능이 보존된 심부전 환자의 약물치료
+- 수분 저류에 이한 증상은 이뇨제를 사용해 치료
+- 협심증 혹은 심근허혈이 심부전 증상을 악화 시킬 땐 관상동맥 중재술 시행하는 것이 타당
+2. Acute Decompensated Heart Failure 17pま19pま25pま25ま26pま
+- ADHF(Acute decompensated heart failure)
+: 처음이든 잘 유지가 되다가 갑자기 안 좋아졌든 간에, compensation이 갑자기 안되서 환자가 숨차고, 부어있고, 혈압 떨어져 있고, renal dysfunction까지 온다. 보통 응급실로 옴.
+- 보통 약을 잘 안 먹었거나, 또는 URI infection, PTE, arrhythmia, MI, NSAID 복용, 음주 등으로 HF가 급격하게 악화될 수 있다. 응급.
+pul. edema가 있어서 숨이 찰 때, 혈압이 정상이면 이뇨제를 사용해서 물을 빼는 것이 1번 치료
+SBP가 90이하로 30분 이상 혈압이 낮으면, catecholamine 등의 inotropic therapy가 1번 치료 25pま26pま
+그 외 shock이 오면 inotrophic 과 함께 mechanical circulatory support도 함께 할 수 있다.
+1) Volume management =>정상혈압에서 pul. edema가 심할 때 (X-ray 등 주어짐) 17ま19pま
+Intravenous(IV) diuretic agents : IV로 주입, Rapidly and effectively relieve symptoms of congestion
+Loop diuretics 18,19,23pま19ま25ま(ex. Furosemide) with thiazide diuretics
+: Lasix(furosemide의 상품명)22ま가 가장 약효가 강하기 때문에 사용. 최대한 빨리 물을 빼줘야 하기 때문.
+- 신장기능이 떨어지는 것도 perfusion이 줄어들어서 일 수도 있지만 vein congestion 때문일 수도 있어 일단 이뇨제 사용한다.
+- 콩팥기능 떨어져서 안나올 때 투석을 한다. 어찌되었든 1st. 치료는 diuretics!
+The Cardiorenal syndrome 발생시 diuretics 쓴다. Diuretics에 반응하지 않으면 투석.
+2) Vascular therapy (Vasodilators) => afterload와 preload를 줄여 줄 수 있다. 응급실에서 사용한다. loading 감소
+IV nitrates, nitroprusside, hydralazine, ACEI, ARB -> 혈압이 괜찮아야 사용가능 (BP 100정도)
+Nesiritide (recombinant brain-type natriuretic peptide)
+Recombinant human relaxin-2, or serelaxin : inc. production of nitric oxide (NO)
+3) Inotropic therapy => contractibility 증가 – 혈압 낮을 때 사용 25ま
+Dobutamine(β1-adrenergic agonist, 혈압이 90~100mmHg일 때에), Dopamine Milrinone (PD-3 inhibitor) +NEP
+Levosimendan (calcium sensitizer), Digoxin, Omecamtiv mecarbil (selective myosin activator)
+4) Neurohormonal antagonists
+Rolofylline (diuretics act as selective A1 adenosine receptor antagonist)
+Tolvaptan (Samsca®, oral selective vasopressin-2 antagonist)
+pf) 이런 약제들이 있다 정도만 언급하셨습니다. 추가로 Tolvaptan은 HF가 굉장히 심하면 쓰기도 한다고 하셨습니다.
+임상에서는 실제로는 동시에 쓴다.
+처음 치료는 이뇨제이다
+하지만 혈압이 많이 떨어져 있으면 이뇨제보다 혈압 올리는게 우선! 25ま26pま
+ADHF 치료원칙 3가지
+- congestion으로 인해서 숨차는 증상으로 왔을 때, 이뇨제로 Decongestion
+MI, arrhythmia 등의 trigger factor를 조절 및 치료
+- long term 관점에서 치료 – 사망률 개선
+26pf) RAAS, sympathetic nervous system 활성화가 HF를 악화시키는 것을 막아주는 치료가 HF의 예후를 개선
+3. Congestive Heart Failure(chronic) “The Donkey” analogy
+당나귀가 심장이라고 한다면 어떻게 당나귀를 편하게 만들어 줘야할까요?
+당나귀 = 심장, 당나귀 짐= preload, 당나귀가 앞으로 나아가는 길 = afterload
+(1) 짐을 덜어주고 : Preload ↓
+-> 물을 빼줘서 circulating vol. 줄이고 Lasix나 vasodilator를 써줍니다.
+(2) 저항이 없는 길로 : Afterload ↓
+-> RAAS를 block 시켜주기 위해 ARB, ACEI 써줍니다.
+(3) 천천히 가도록 하고 : HR ↓
+-> β-blocker
+(4) 당근을 줍시다 : Contractility ↑
+-> Inotropic agents (Dobutamine)
+4. HF with reduced EF (≤ 40%) 17ま, 18, 22, 25pま25ま26Pま
+HF에서 long term하게 mortality를 줄일 수 있는 5가지 약제
+(1) ACE inhibitor or ARB(Angiotensin II receptor blocker) - MI, DM, HF에도 효과있는약제
+- 어떤 약제를 써도 상관없다. Placebo에 비해 사망률이 15~20% 감소.
+(2) β-Blocker (ex. β1 selective인 Bisoprolol, Carvedilol, Metoprolol)
+- 3가지만 효과 (ACEi, ARB는 모두 비슷하다)
+Sympathetic nerve system을 억제시켜 HR을 줄여 환자에게 도움이 된다.
+HR가 낮을수록 예후 좋다 - pulmonary edema 심한 환자에서는 사용 X
+(3) Mineralocorticoid receptor antagonist (ex. spironolactone)
+(4) ARNI(Angiotensin receptor Neprilysin inhibitor) - ACEi. ARB 대신 사용하는 약
+- Sacubitril-valsartan
+(5) SGLT2 inhibitor – 당뇨약인데 HF 에 도움
+- Dapagliflozin, Empagliflozin
+사망률이 18~25% 개선
+(6) vericiguat – 새로 나온 약제
+HF 악화시키는 시스템 두 가지: sympathetic nervous system, Renin-angiotensin system
+→ 이걸 교정해 주는 게 환자 예후 결정에 중요하다. 25pま 26pま
+19pま23pま25pま26pま (1)~(5) 5가지는 반드시 암기합시다!
+26pf) 올해는 (1),(4)번 묶어서 한가지로 보시고 4가지라고 말씀하셨습니다.
+ARNI가 ACEi, ARB 대신 사용하는 약이라서 그렇게 말씀하신 것 같습니다.
+가능하면 환자가 견딜 수 있는 최대 용량을 써줍니다. 뒤에서도 반복!
+** 추가적으로 Hydralazine-nitrates도 motality를 낮추는 효과를 가지고 있습니다.
+- statin은 CAD등에 의한 MI가 있을 때는 도움이 되지만 그 외에는 도움 X
+(coronary artery 질환으로 HF 생긴거면 statin 쓰는게 맞지만 다른원인에서는 statin 의미가 없다.)
+- hydralazine/isosorbide : vasodilator들(nitrate계열)인데 아프리카, 아메리카의 인종(흑인)에서 도움
+- loop diuretics(Laxis) 는 증상개선에 도움을 주지만 long term하게 사용해 mortality를 낮추지는 않는다
+- Omega 3가 살짝 효과가 있다.
+- Anemia가 있는 경우 철분을 Replacement하는 것이 중요하다.
+- Ivabradine이 HR 높은환자에서 도움이 된다.
+- Diuretics, digoxin은 mortality 변화에 영향을 주지 않는다.
+25검안) 과거 학습부에 있던 추가 내용들인데 이해를 돕기 위해 남겨두겠습니다. 26pf) 언급표시
+<Management of Pts with HFrEF>
+ACEi, ARNI, Beta blocker, SGLT2 inhibitor(Dapaglifozin, Empagliflozin), loop diuretics 사용
+congestion이 있을 때 oral로 loop diuretics써준다
+EF가 많이 떨어지면 Ventricular fibrilation이 생기고, Sudden Death할 수가 있다.- ICD 시술한다
+sinus rhythm인데 EF가 떨어져 있으면서 QRS widening이 있으면 CRT같은 장치를 달아서 LV function을 개선한다
+<Treatment of HFrEF stages C and D>
+ARNI, beta blocker, MRA, SGLT2i 등으로 처음에는 조절을 해본다.
+조절이 안되고 적응증을 만족하면 ICD, CRT 등을 써본다.
+그래도 개선되지 않으면 cadiac transplant를 고려해본다.
+<GDMT and Target Doses in HFrEF>
+- ACEi, ARB는 표 이외에도 더 많지만 class effect가 있어서 대부분 비슷한 효과가 있어서 아무거나 쓰면 된다.
+- ARB에서는 Valsartan, MRA에서는 spironolactone이 HF에 대한 연구가 많아서 자주 사용된다.
+- Beta blocker는 metoprolol, carvedilol, bisoprolol 세가지만 효과가 있다. propranol 등 다른 종류는 안 된다.
+- Vasodilator, ARNi(Sacubitril-valsartan), SGLT2 inhibitor
+- Target dose까지 고용량으로 쓰면 효과가 좋지만, HF환자들은 혈압이 낮아서 고용량으로 쓰기 힘들다.
+- ARB는 ~sartan, ACEi는 ~pril이 붙는다. 이 두 가지는 하나의 계열이지만 동시에 같이 쓰면 신기능이 안좋아진다
+- 혈압약은 처음부터 세게 쓰면 안된다. low dose부터 서서히 환자가 tolerable 할 수 있는 maximal dose까지 서서히 올린다.
+<HF with reduced EF>
+Neurohormonal antagonism
+✓ Meta-analyses, 23% reduction in mortality and 35% reduction in combination endpoint of mortality and hospitalizations in pts with ACEI
+✓ BB provide further 35% reduction in mortality on top of ACEI
+✓ Class effect and sequence of administration
+: ACEIs and ARBs as a class,
+: BB (carvedilol, bisoprolol, metoprolol succinate)
+✓ Dose dependent improvement in outcomes
+Mineralocorticoid receptor antagonists (MRA)
+✓ Elevated aldosterone levels in HFrEF promote sodium retention, electrolyte imbalance, and endothelial dysfunction and may directly contribute to myocardial fibrosis.
+✓ Hyperkalemia and worsening renal function
+✓ Nonselective antagonist (spironolactone) and selective agent (eplerenone)
+RAAS therapy and neurohormonal “escape”
+✓ Since angiotensin II can be generated by non-ACE pathways, levels of angiotensin II may recover to pretreatment levels during long-term ACEI therapy.
+✓ It remained unclear whether combination therapy was clearly superior to a strategy of maximizing a single agent through dose titration.
+25검안) ACE 억제제 장기 치료 시에도 ACE 이외의 경로로 angiotensin II가 생성되어 혈중 농도가 다시 올라갈 수 있다. ACEI와 ARB 병용요법이 단일제 최대 용량 치료보다 확실히 우월한지는 명확하지 않다.
+✓ Guidelines discourage the combination of an ACEI, ARB, and spironolactone in HFrEF due to the risks of hyperkalemia and renal dysfunction, and for most patients, treatment with either an ACEI or ARB and spironolactone is appropriate.
+Renin이 angiotensinogen을 angiotensin I으로 바꿔주고, ACE가 angiotensin I을 angiotensin II로 바꿔준다.
+angiotensin II가 HF에서 BP를 조절하고, sympathetic nerve system을 activation하고, kidney에서 sodium, water를 retention시키고 aldosterone을 분비시킨다. aldosterone이 또 이러한 비슷한 작용을 한다.
+이러한 과정으로 vasoconstriction이 되고, pituitary gland에서 ADH를 분비하여 수분을 재흡수하여 BP를 올리는데 HF에서는 이러한 과정이 독이 된다.
+> ACEi, ARB는 이러한 과정을 억제시켜 preload, afterload를 감소시켜 HF에 도움을 준다.
+Alternative vasodilators (Arteriovenous vasodilation)
+- Hydralazine and nitrates = vasodilation을 시킨다
+- Hydralazine + nitrate 병용 → HFrEF 환자에서 생존율 개선
+- 적응 대상: RAS 억제제(ACEI/ARB/ARNI)를 신부전, 고칼륨혈증 등으로 못 쓰는 환자
+- 근거: African-American Heart Failure Trial (A-HeFT)
+26pf) 다른 약제를 사용할 수 없으면 사용해보는데, 다른 연구에서는 별로 효과가 없다는 결과가 나왔다.
+ARNI (Angiotensin receptor Neprilysin inhibitor)
+- Valsaltan (angiotensin receptor blocker) + Sacubitril (neprilysin inhibitor)
+- 상품명= Entresto
+<ARNI의 기전>
+ANP, BNP, CNP는 Natriuretic protein으로 vasodilation 및 소변의 excretion을 증가시켜서 afterload와 preload를 줄여서 심장의 부담을 덜어주는 좋은 역할을 한다.
+Angiotensin 2는 반대로 vasoconstriction 및 수분과 나트륨의 retention을 증가시켜서 afterload와 preload를 늘려서 심장에 무리는 준다.
+Neprilysin은 ANP, BNP, CNP와 Angiotensin 2와 모두 결합하여 없어지고 비활성화된다. 심장에 좋은 역할을 하는 BNP 등을 증가시키기 위해서 Neprilysin을 억제시키는 Neprilysin inhibitor인 Sacubitrl을 사용한다. 그 결과 BNP가 증가해서 좋지만, Angiotensin 2도 증가하는 부작용이 나타나는데 이 부작용을 ARB인 Valsaltan을 사용하여 막는다
+- guide line: 현재는 가능하면 사용하면 좋은 약, ACEi에 비해 mortality를 약 20% 줄이는 효과 있음
+pf) digoxin은 사망률 감소는 기대하기 어렵고 쓸 약이 없을 때 사용한다고 합니다.
+Heart rate modification
+- Ivabradine
+: SA node에서 funny channel을 억제해서 HR를 떨어뜨리는 작용.
+Contractility를 떨어뜨리지 않고 Heart rate만 줄여주는 역할.
+BB에 비해 심장의 loading을 줄여서 EF가 더 낮은 환자에게 사용 가능.
+BB는 contractility를 떨어뜨리는 negative inotropic 효과가 있어서 congestion이 심한 사람에게는 쓰기 어렵다.
+맥박수가 70회 이상 LV EF가 35% 이하 일 때, BB, ACEI를 사용할 수 없거나 효과가 없을 때 사용!
+normal sinus rhythm이 있는 환자에서만 사용한다.
+pf) CV death 및 hospital admission이 18% 감소
+pf) EF가 35%이하로 많이 낮고, HR가 70이상으로 올라가있는 환자 + sinus rhythm 동율동에서 사용가능
+HR를 낮춰주기 때문에 협심증에도 사용가능
+SGLT2 inhibitor - Dapagliflozin, Empagliflozin (당뇨약) 26pま
+Reduced glucose reabsorption
+←
+- SGLT2는 proximal tubule에 있는 glucose를 재흡수하는 통로인데, SGLT2 inhibitor는 이를 억제해 glucose를 배출함으로써 혈당을 낮추는 당뇨약이다
+- glucose와 함께 수분과 sodium의 흡수를 억제해 volume을 줄이는 작용을 해서 HF 환자에게 좋다.
+- metabolism도 좋게 해서 HF와 콩팥기능에도 도움이 된다.
+- re-hospitalizaton과 CV sudden death를 줄인다는 연구 결과 있다.
+25검안) 과거 일부 당뇨약은 심부전 위험을 높여 CV 안전성 검증이 의무화되었음. SGLT2 억제제(Dapagliflozin, Empagliflozin)는 CVOT에서 심혈관, 신장 보호 효과가 입증되었으며 이후 비당뇨 심부전 환자에서도 유효성이 확인됨. 현재는 당뇨 유무와 관계없이 심부전 표준치료제로 사용되고 있음.
+- 당뇨없이 순수하게 HF만 있는 환자 대상 실험
+- 왼쪽은 Dapagliflozin, 오른쪽은 Empagliflozin 관련연구
+- 당뇨가 없는 사람에서도, CV outcome을 각각 26%, 약 25%을 줄이는 효과가 있었다.
+- Glucose와 sodium을 uptake 억제시키면 volume이 줄어들어, HF에 도움이 된다.
+- 다른 metabolism도 조절하고, sodium도 빠져나가 kidney function에도 도움이 된다.
+Soluble guanylyl cyclase stimulation
+- Vericiguat : sGC와 똑같은 역할을 하는 약제로 HF 말기에 다른 약제를 써도 효과가 없는 경우 사용
+sGC가 NO에 의해 stimulation되어서 활성화되면, inflammation을 줄이고 vasodilation시키는 등 심장에 좋은 역할을 한다. cyclic GMP를 GMP로 바꿔서 vasodilatation 시킴
+Myosin activation
+- omecamtiv mecarbil
+- 아직 연구가 더 필요한 약제
+Digoxin 요즘엔 거의 안쓴다
+contractility를 올려주는 intropic effect, 그러나 mortality, QOL 개선 효과 없다
+- 후순위 보조 요법 (late-line therapy)
+- 치료 범위가 매우 좁고 신장으로 배설되기 때문에 신부전이 쉽게 생기고 문제가 많다. 혈중 농도 조금만 높아져도 심각한 부정맥이나 중독 증상이 나타날 수 있다.
+oral diuretics
+- Loop diuretics : water retention 환자의 경우 꼭 쓴다.
+- 생존률을 올린다는 데이터는 없다.
+- acute decompensated HF에서 가장 먼저 사용하지만, long term survival은 입증되어 있지 않다.
+CCB
+- Verapamil, Diltiazem 22ま
+- negative inotropic effect가 있기 때문에 절대 쓰지 않는다! 19ま22,23pま25pま 절대금기
+- 혈압약 ABCD 중에 C는 절대 쓰면 안된다. A= ACEi, ARB B= beta blocker C= CCB D=diuretics
+- HF 환자들은 보상작용으로 살려고 HR가 높아져있는데, HR를 잡자고 CCB를 쓰면 안된다.
+- 특히 EF가 40이하로 떨어진 환자에서는 절대로 쓰면 안된다.
+HMG-CoA reductase inhibitors (Statins)
+- HF에서는 효과 없다. MI, CAD 등을 유발하는 동맥경화에 쓴다
+Anticoagulation and antiplatelet therapy
+- 반드시 써야하는 것은 아니고, 원인 질환에 따라 쓸 수도 있다.
+- MI에서는 반드시 써야하지만 routine하게는 쓰지 않는다.
+Fish oil
+- Omega 3가 효과가 조금 있다고 하는데 큰 의미는 없다.
+- routine하게는 쓰지 않는다.
+Micronutrients
+-별로 효과 없다
+-thiamine and selenium deficiency
+Enhanced external counterpulsation (EECP)
+Exercise
+- 숨차다고 가만히 있지 말고 운동을 하는 것이 도움이 된다.
+pf) Cormorbid한 질환이 있을 경우 같이 잘 조절해야한다.
+Atrial fibrillation가 HFpEF에 가장 동반이 많이 되니까 잘 치료해야하고, 당뇨도 잘 조절해야한다.
+5. Harm in Symptomatic (NYHA Fc Ⅱ-Ⅳ) Pts with HFrEF 17pま 쓰면 안되는 약!!
+(1) Thiazolidinediones (당뇨약)
+(2) NSAIDs or COX-2 inhibitors
+(3) Diltiazem or verapamil (CCB)
+- 특히 1세대 CCB, verapamil, diltiazem
+: negative inotropic effect 때문에 절대 사용 X
+(4) ARB와 ACEI를 함께 쓰면 안됨! (Renal function만 악화) hypokalemia를 일으켜서
+6. Cardiac resynchronization therapy (CRT) 심장 재동기화 치료
+- 당나귀에 바퀴를 달아주는 것과 같다.
+- RV와 LV가 동시에 수축해야 하는데 HF 때문에 특히 Left bundle branch block 으로 인해 오른쪽이 먼저 뛰고 왼쪽이 뛰거나 하는 등 Synchronization이 일어나지 못하면 HF가 훨씬 더 악화된다.
+- CRT는 Lead 3개 Rt. atrium, Rt. ventricle, Lt. ventricle(via coronary sinus) 동시에 자극을 줘서 LV와 RV가 동시에 수축할 수 있도록 resynchronization 해줍니다.
+- EF가 떨어져있고, QRS widening이 있는 환자에서, CRT와 ICD를 동시에 사용하면 ICD only보다 생존률 증가
+- CRT의 indication (한국에서도 보험 기준) 15, 17ま
+- LVEF ≤35%, sinus rhythm,
+- LBBB with a QRS width ≥150ms and remained NYHA class II, III,
+or ambulatory IV symptoms on GDMT
+25검안) LBBB가 있으면 전기 신호가 오른쪽 심실에 먼저 전달되고 왼쪽 심실은 지연되어 수축 동기화가 깨지게 됩니다. 이로 인해 심실 수축 효율이 떨어지지만, CRT를 통해 우심방과 관상정맥을 통한 전극 삽입으로 좌·우심실을 동시에 자극하여 동시 수축을 유도함으로써 심장 기능을 개선할 수 있습니다.
+pf) 강의안에는 있지만 그냥 넘기셨습니다.
+=> QRS width가 크다는 것은 심장의 전기전도가 잘 안 되고 LV와 RV의 desynchronization을 의미하므로 CRT로 치료 시 효과가 좋음.
+7. Implantable Cardioverter Defibrillator (ICD)
+적응증은 EF<35%
+- Sudden cardiac death (SCD)를 예방하기 위한 장치 - mortality 변화는 없지만 sudden death 50%줄임
+- SCD의 대부분의 원인은 Ventricular fibrillation. (HF걸리면 V-fib올 수 있다 ICD로 recovery 가능)
+- ICD의 Lead는 RV에 위치하고 언제 일어날지 모르는 ventricular fibrillation이 발생시 shock을 주면 멈출 수 있게
+한다. (심장마사지, cardioverter의 역할을 하게 된다)
+- LV function이 아주 좋지 않은 환자에게는 sudden death가 발생할 수 있으니 다는 것이 좋겠습니다
+- 19p) 저번 학습부 범위: HCMP의 prevention은 ICD로만 가능하다 .
+8. Other management for HF
+(1) Surgical therapy in HF
+- CABG - coronary artery 문제인 경우
+- surgical ventricular restoration
+Functional(or secondary) mitral regurgitation
+(2) Cellular and Gene-based therapy - 갈길이 멀다
+- BM-derived precursor cells or autologous cardiac-derived cellss
+- Cardiac-derived stem cells c-kit positive cells, cardiosphere-derived cellss
+- SERCA2a, stromal-derived factor Ⅰ
+(3) Heart transplantation 치료 안되면 결국 이식해야. 23Pま
+- 말기 심부전 환자에서는 가장 근본적으로 예후를 개선시킬 수 있다.
+- 진단된 HFrEF 환자를 어떤 치료 전략(약물, 기기치료, 이식 등)으로 관리할지 단계별로 안내하는 표
+HFrEF 환자는 long term하게는 mortality를 줄이기 위해 ACEi, 혹은 ARB, ARNI를 사용하고, Beta blocker, MRA, SGLT2 inhibitor 반드시 사용한다. Congestion이 있으면 이뇨제를 써서 물 빼주는게 가장 중요하다. 26Pま
+LBBB나 QRS widening처럼 필요한 경우 CRT하고, 계속 EF가 낮아서 SCD 위험이 있으면 ICD하고, 환자의 증상에 따라 처치를 하다가 안되면 결국 심장 이식도 고려해봐야한다.
+pf) 심장기능이 좋아지는 걸 볼 수 있다고 하고 넘어가셨습니다.
+25검안) 왼쪽 - 좌심실 확장, 심실 수축력이 약해 보이고, EF 감소(HFrEF 소견) 시사
+오른쪽 - 좌심실 크기가 상대적으로 줄어들고, 수축력이 향상된 모습
+즉, 치료 효과로 좌심실 기능이 개선된 상태로 보입니다.
+[case]
+URI symptom, 숨 차다 > MI 보다 myocarditis 가능성
+호흡곤란, pitting edema 등의 HF 증상
+HF 증상이 있고, 혈액검사를 했더니 CK-MB, Troponin-I, NT-proBNP가 올라가 있다. > 심부전이다.
+CK-MB, Troponin-I 상승은 coronary a. MI일수도 있지만, 젊은 사람이고 risk factor가 없어서 rule out
+STEMI, ST elevation은 없고 HR이 굉장히 빠르다. > compensation 작용.
+V/S : BP 120/80, PR 110/min
+Cardiomegaly가 있고, both pleural effusion이 있다.
+Tx : Furosemide 1순위로 증상 개선, effusion을 빼 주기 위해 thoracostomy를 병행한다.
+25검안) BP 100 정도면 ① IV loop diuretics, 혈압 낮을 경우 ② Inotropics
+초음파 검사 결과 Cardiomegaly, wall motion이 전반적으로 감소해있어서 잘 뛰지 않는다.
+LV end diastolic diameter 확장, EF 20.7%
+숨 차고 pulmonary edema, HF symptom sign이 있음 > HFrEF
+26pf) wall motion에 대해 설명하셨습니다. wall motion은 wall이 왔다갔다 움직이는 것이 아니라 wall의 두께변화가 있는지를 보시면 될 것 같습니다.
+CAD를 보기 위해 찍었던 CT는 괜찮다.
+In-hospital medications
+* Lasix 40mg #1 > Furosemide 혈압이 정상이면 첫 번째로 IV Furosemide
+* Aldactone 25mg #1 > Spironolactone(MRA)
+* Concor 1.25mg #1 > Bisoprolol(BB)
+* Entresto 50mg #2 > Sacubitril/Valsartan(ARNI)
+* Forxiga 10mg #1 > Dapagliflozin(SGLT2-inhibitor)
+반드시 써야하는 약제 4가지 혈압이 떨어져있으면 첫 번째로 Inotropics
+5~6개월 후 심장 size, EF가 정상으로 돌아왔다.
+remission됐다고 볼 수도 있다. 하지만 약을 줄이는 것은 괜찮아도 안먹으면 또 안좋아질 수 있다.
+26pf) 지금까지는 HFrEF 환자에 대한 이야기였고, 이 뒤부터는 HFpEF 환자 이야기로
+HFrEF와 HFpEF를 구분할 필요가 있다
+9. HFpEF 환자의 management
+- contractility가 떨어진 reduced EF만 생각하지 말고, diastolic dysfunction도 항상 생각을 하자
+- Atrial fibrillation, 당뇨병, CKD, COPD, anemia, 노쇠 등에 의해서 전신에 염증이 생기고 microvascular dysfunction이 생긴다. 그래서 심장이 수축은 비교적 잘 되는데, 확장이 잘 안되면서 congestion, 숨차는 증상이 생기고, BNP가 상승한다.
+- 보통 외래로 5,60대 고혈압이 있는 환자들이 온다.
+그러면 X-ray에서는 congestion이 아주 심하지는 않은데, BNP를 올라가있고 심장초음파에서 diastolic dysfunction이 있고 원인이 될 수 있는 COPD 등의 질환이 있으면 진단을 내릴 수 있다.
+- aging, CAD, PH, Obesity 등에 의한 고혈압에 의해 생기는 질환이므로 이러한 원인들을 교정하고 증상 조절하는 것이 치료다. 즉 기저질환을 치료하는 것이 main
+- HFrEF에서 사용하는 약제들이 효과가 있다는 유의미한 통계 결과는 없다.
+- 과거연구결과에서 SGLT2 inhibitor가 HFpEF환자의 완화에 도움이 된다는 내용이 있었다. (EF 40 이상에서)
+26) 강의안 삭제
+26pf)고혈압, 고령, 동맥경화, 당뇨병 등 risk marker에 의해 심장에 pathology한 변화가 오면서 HF가 올 수 있다
+- 지금까지의 주요 임상시험에서 HFpEF 환자의 예후를 확실히 개선하는 약제는 없다.
+- 특별한 치료는 없고 동반 질환에 대한 치료가 1번이며 증상 완화를 목표로 한다.
+25검안) HFpEF는 병태생리가 다인성이라 한 가지 약으로 해결하기 힘들고 현재는 증상 조절, 동반질환 관리(고혈압, 당뇨, 비만, 신부전 등)가 중심이라는 의미로 말씀하신 것 같습니다.
+- HFpEF 환자에서 SGLT2 억제제가 처음으로 뚜렷한 임상적 유익을 보여줌.
+사망률 개선은 제한적이지만 HF 입원율 유의하게 감소, 증상 개선 효과 입증함.
+따라서 HFpEF에서도 SGLT2 억제제가 유일하게 근거 기반으로 권장되는 약물이 됨.
+26검안) HFpEF 환자를 대상으로 한 연구에서, Empagliflozin은 CV사망/HF입원을 약 21% 감소시켰고, Dapagliflozin은 HF 악화를 약 18% 감소시켰다. 이는 HFpEF에서 뚜렷한 효과를 보인 최초의 약제로, 교수님께서 강조하셨습니다.
+<Finerenone in HFpEF>
+- MRA와 다르게 non-steroid여서 hyperkalemia 위험도 더 적고, 성호르몬과 연관된 gynecomastia 등의 부작용도 굉장히 적다.
+- 당뇨병이 있고 신기능이 떨어진 HFpEF 환자에게 좋은 효과 (CV death를 약 13% 줄이는 효과)
+- 보험기준이 타이트해서 아직까지는 비싼 최신 약제
+- steroid 계통인 MRA(spironolactone) 같은 경우, 몸 속에서 스테로이드가 성 호르몬과 비슷한 역할을 하기 때문에 여성형 유방 등의 부작용이 생길 수 있고, hyperkalemia 부작용도 있다.
+pf) 1~3번 간단하게 읽고 넘기셨습니다.
+26) 강의안 삭제
+- HFmrEF : diuretucs for fluid retention, SGLT2 inhibitor 가 class 1
+- HFpEF: diuretucs, SGLT2 inhibitor가 class 1
+– HFpEF는 원인 치료가 중요하다
+- 올해 ECS에서 업데이트된 Heart Failure Management
+<Management of Heart Failure> 26Pま
+– 가장 기본적인 Foundational medical therapy 학생 입장에서 가장 중요 26Pま
+HFrEF인 경우 ACEi/ARNI or ARB, Beta-blocker, SGLT2i, MRA
+HFpEF인 경우 SGLT2i, nsMRA
+최근 국가고시에서 HFrEF 환자에게 4가지 중 3가지 약을 쓴 환자가 증상이 개선되지 않았을 때 써야하는 약물로 나머지 약물이 정답선지로 출제되었다고 합니다
+– Additional medical therapy 기본 약물치료 이후
+congestion이 왔으면 loop diuretics를 주고, 철분이 부족하면 철분을 준다.
+Hydralazine 써볼 수 있고, 비만인 경우 그 자체로도 숨이 차는 원인이 될 수 있기 때문에 위고비, 마운자로 사용
+Digoxin, Vericiguat도 정 안되면 써볼 수 있다.
+– Directed Interventional therapy 위의 약물치료로도 계속 증상이 있는 경우
+wide QRS가 있으면 CRT를 쓰거나, ICD 사용
+AS, MR 등의 판막질환이 있으면 그 질환을 치료
+마지막까지 모든 치료법이 효과적이지 않은 경우, 심장 이식을 고려
+26) 초록색 class 1이 여러 연구에서 가장 입증된 치료방법으로 class 1 위주로 보시면 될 것 같습니다.
+26pf) 마지막 정리 26Pま
+심부전 Heart Failure가 어떤 질환인가 : 심장에 구조적 및 기능적 문제가 있어서 숨이 차고 congestion이 생기는 등의 sign을 보이는 질환
+진단 : 피검사로 BNP, 심장초음파검사로 EF를 측정하고 systolic diastolic dysfunction 확인 가장 중요
+치료 : 처음에 응급실로 숨차서 왔을 때, 혈압이 정상이면 이뇨제로 물 빼주고 혈압이 떨어지는 shock 상태면 혈압을 올려주는 약을 쓰자
+장기적으로 봤을 때는 EF마다 다르지만, reduced EF일 때 사용하는 4가지 약제는 꼭 기억했으면 좋겠다
+ACEi/ARB, ARNI, Beta blocker, SGLT2i, MRA
+쭉 읽으며 정리해주셨습니다.
+사망률 줄이는 약 ACE-i/ARNI,BB,MRA,SGLT2i
+특정환자에서 사용
+Volume overload->Diuretics
+SR with LBBB 150ms이상->CRT-P/d
+ischaemic aetiology->ICD
+atrial fibrillation->anti coagulation
+Aortic stenosis->SAVR/TAVI
+mitral regurgitation->TEE MV repair
+Heart rate SR >70 BPM->ivabradine
+black race(african american)->hydralazine/ISDN
+ACE-i/ARNi intolerance->ARB
+특정환자 중 진행된 심부전에 사용
+Heart transplantation,MCS as BTT/BTC,Long term MCS as DT
+퇴원한다면 적절한 관리를 해야 한다.
+<수업 마지막에 알려주신 시험 관련 사항>22ま
+- 문제수는 저번 수업까지해서 총 7문제 출제
+- 과거 본인의 시험문제와 비슷하다고 언급
+- 이번 수업내용에서는 주로 HF의 치료가 main이다
+- 저번 수업내용(8번 학습부 참고)에서 HCMP에서는 sudden death, 유전자. 치료와 관련된 내용이 중요
+- DCMP의 치료, PAH에 대한 내용 중요
+III. 과목별 과정 평가 : 심부전
+26초) 올해는 다루지 않았지만, 참고하시면 도움이 될 것 같아 남겨두겠습니다.
+운동 시 숨이 참, 호흡음 감소=pleural effusion의심, 거품소리= pulmonary edema 의심
+Hb 약간 떨어짐, BNP 오름 -> HF 초음파 상 LVEF는 정상 ->HFpEF 정답 : 2번 (HFpEF)
+숨차서 내원한 환자/ BNP 오르고 LVEF 낮음 -> HFrEF로 진단
+당뇨, 고혈압, 흡연력 있으며, HF의 가장 흔한 원인은 CAD이므로 확인하기 위해 CAG 정답 : 5번
+항암치료 중이며 숨이 차서 내원한 환자, pulmonary edema, pleural effusion 있음->HF 의심
+진단하기 위해서는 심초음파검사, 뇌나트륨이뇨펩티드 정답 : 1번, 4번
+붓고, 빨리 걸을 때 숨이 차서 내원한 환자/ 목정맥 늘어나있고 심잡음 들리며 오목부종 있음-> HF의심
+정답 : 1번
+HF 의심되는 환자에서 pulmonary edema가 심하니 furosemide 정답 : 4번
+O2 saturation낮으니 산소흡입/ acute decompensated HF이므로 Furosemide 정답 : 1번, 4번
+<25년 기출>
+30-1
+55세 남자가 호흡곤란을 주소로 응급실에 내원했다. 15년간 고혈압과 당뇨병을 앓았으며, 1년 전에 관상동맥 중재시술 받았다. 혈압은 160/95, 맥박 118, 체온 36.9도이다. 응급실 내원 당시 청색증, 앉을 때 호흡곤란, 폐 하부의 거품소리, 제3심음이 들렸다. 단순 가슴 촬영 소견은 다음과 같다. 치료는?
+① 이뇨제
+② 니트로글리세린
+③ 도부타민
+④ 항생제
+⑤ 0.9% 식염수
+답: ①
+23년 32번 문제가 왕마문제였는데, 환자상태를 다르게 하여 출제하셨습니다. 환자 원래 상태는 정상혈압일때가 기준인데 올해 문제에서는 BP 160/95의 고혈압 환자네요.
+문제의 핵심조건은 제3심음과 폐부종 소견입니다. 이는 모두 심부전의 소견으로, 왕마에서 나오던 포인트는 정상혈압의 심부전 환자가 폐부종 소견을 보일 때 가장 먼저 투여할 약물이 IV diuretic, 즉 이뇨제라는 부분이었습니다. 위와 같이 고혈압 환자일 경우 IV nitrate로 vasodilation이 필요합니다. 다만, 교수님께서 강조하신 포인트중 하나가 폐부종이 있을 경우 처음 치료는 이뇨제라는 것을 많이 강조하셔서 저는 이뇨제를 답으로 골랐습니다.
+정리하자면 이 환자는 혈압이 높기 때문에 이뇨제와 함께 혈관을 확장시켜 심장의 부담을 추가로 줄여주는 니트로글리세린을 병행하여 사용하기도 합니다. 하지만 폐부종의 주된 원인인 과도한 수분을 해결하는 것이 가장 중요하므로, 이뇨제가 먼저 고려되는 것이 맞습니다.
+26초) 이뇨제를 첫 치료로 사용하기 위해서는 혈압이 정상이라는 것이 전제되어야합니다. Vital이 불안정한 고혈압환자이기 때문에 니트로글리세린로 먼저 치료해야한다고 생각합니다.
+수정하겠습니다. 수업시간에 잘 나타나지 않는다고 말씀하셨던 HF와 고혈압이 동시에 있는 환자입니다. 처음에는 65번 문제와 혈압만 다른 점 때문에 고혈압에 중요한 단서라고 생각하고 니트로글리세린을 먼저 써야한다고 생각했습니다. 하지만 AI의 도움을 받아본 결과, 니트로글리세린을 이뇨제보다 먼저 사용하려면 SBP 180~200mmHg 이상의 고혈합성 응급이 나타나거나 협심증 증상이 주 증상으로 나타나야한다고 합니다. 현재 환자는 전형적인 HF 소견들을 보이고 있고 혈압도 SBP 기준 180을 넘지 않기 때문에 HF를 해결하기 위한 이뇨제를 치료로 사용하면 될 것 같습니다.
+26검안) 교수님께서 제시하신 치료 원칙은 혈압이 정상 → 이뇨제가 1번 치료, 혈압이 떨어져 있는 경우 → inotropic이 1번 치료라 하셨지만, 혈압이 높은 경우의 기준은 언급하지 않으셨습니다. 또한 교수님이 수업에서 이뇨제를 강조 하셨고, 관련 기출 답도 이뇨제였습니다. 하지만 박근호 교수님이 출제하신 65번 문제도 이뇨제가 답이기 때문에 소신 껏 답을 골라주시면 되겠습니다.
+2. Acute Decompensated Heart Failure 17pま19pま25pま
+- ADHF(Acute decompensated heart failure)
+: 처음이든 잘 유지가 되다가 갑자기 안 좋아졌든 간에, compensation이 갑자기 안되서 환자가 숨차고, 부어있고, 혈압 떨어져 있고, renal dysfunction까지 온다. 보통 응급실로 옴.
+- 보통 약을 잘 안 먹었거나, 또는 URI infection, PTE, arrhythmia, MI, NSAID 복용으로 HF가 급격하게 악화될 수 있습니다. 응급.
+혈압이 괜찮으면 pul. edema가 있을 때는 혈압이 정상이라는 전제하에 물을 빼는 것이 1번 치료이다(diuretics) 25pま
+그 외 혈압이 낮으면 inotrophic, shock이 오면 inotrophic 과 함께 mechanical circulatory support도 함께 할 수 있다.
+1) Volume management =>정상혈압에서 pul. edema가 심할 때 (X-ray 등 주어짐) 17ま19pま
+Intravenous(IV) diuretic agents : IV로 주입, Rapidly and effectively relieve symptoms of congestion
+Loop diuretics 18,19,23pま 19ま(ex. Furosemide) with thiazide diuretics
+: Lasix(furosemide의 상품명)22ま가 가장 약효가 강하기 때문에 사용합니다. 최대한 빨리 물을 빼줘야 하기때문.
+- 신장기능이 떨어지는 것도 perfusion이 줄어들어서 일 수도 있지만 vein congestion 때문일 수도 있어 일단 이뇨제 사용한다.
+- 콩팥기능 떨어져서 안나올 때 투석을 한다. 어찌되었든 1st. 치료는 diuretics!
+The Cardiorenal syndrome 발생시 diuretics 쓴다. Diuretics에 반응하지 않으면 투석.
+2) Vascular therapy (Vasodilators) => afterload와 preload를 줄여 줄 수 있다. 응급실에서 사용한다. loading 감소
+IV nitrates, nitroprusside, hydralazine, ACEI, ARB -> 혈압이 괜찮아야 사용가능 (BP 100정도)
+Nesiritide (recombinant brain-type natriuretic peptide)
+Recombinant human relaxin-2, or serelaxin : inc. production of nitric oxide (NO)
+3) Inotropic therapy => contractibility 증가 – 혈압 낮을 때 사용
+Dobutamine(β1-adrenergic agonist, 혈압이 90~100mmHg일 때에), Dopamine Milrinone (PD-3 inhibitor) +NEP
+Levosimendan (calcium sensitizer), Digoxin, Omecamtiv mecarbil (selective myosin activator)
+4) Neurohormonal antagonists
+Rolofylline (diuretics act as selective A1 adenosine receptor antagonist)
+Tolvaptan (Samsca®, oral selective vasopressin-2 antagonist)
+pf) 이런 약제들이 있다 정도만 언급하셨습니다. 추가로 Tolvaptan은 HF가 굉장히 심하면 쓰기도 한다고 하셨습니다.
+임상에서는 실제로는 동시에 쓴다.
+처음 치료는 이뇨제이다 여러 번 언급,
+하지만 혈압이 많이 떨어져 있으면 이뇨제보다 혈압 올리는게 우선!
+pf) 표시한 부분 간단하게 언급하시고 넘어가셨습니다.
+25검안) venous constriction과 RAAS에 관련된 치료가 우선이다.
+47. 상기 상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (Digoxin) ② 도파민 (Dopamine)
+③ 베타 차단제 (beta-blocker) ④ 고리작용 이뇨제 (loop diuretics)
+⑤ 칼슘채널 차단제 (Calcium channel blocker)
+[정답] : 47 - ④번
+37
+[37~38] 45세 남자가 2일 전부터 시작된 호흡곤란을 주소로 응급실로 내원하였다. 혈압은 120/80mmHg이었으며, 시진상, 목정맥은 팽창되었고, 사지는 차갑고, 가슴청진에서 제3심음이 들렸고, 양쪽 폐하부에서 수포음이 들렸다. 가슴 X선 사진은 다음과 같았다. 이 환자에서 다음 중 감소하는 것은?
+① 전부하 (preload)
+② 후부하 (afterload)
+③ 혈중 pro BNP 농도
+④ 심박수 (heart rate)
+⑤ 일회 박출량 (stroke volume)
+답 : ⑤ 일회 박출량 (stroke volume)
+38
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (digoxin)
+② 도파민 (dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제 (loop diuretics)
+답 : ⑤ 고리작용 이뇨제 (loop diuretics)
+35
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신(Digoxin)
+② 도파민(Dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제(loop diuretics)
+[정답] : ⑤ 고리작용 이뇨제(loop diuretics)
+31-1
+58세 남자가 6개월 전부터 시작된 복부팽만과 양 하지 부종으로 내원하였다. 경정 맥이 확장되어 있었고 간이 오른쪽 갈비뼈 밑에서 4cm 너비로 만져졌다. 호흡곤란과 폐부종 소견도 있었다. 치료는?
+① 심장막 천자술
+② 베타차단제
+③ 수술
+④ 모르핀
+⑤ 이뇨제
+답 : ③
+환자 소견 : 수개월(만성) 경과의 복부팽만·하지부종(복수·말초부종), 경정맥 팽창, 간비대(우상 복부 촉진) 및 호흡곤란·폐부종 소견 → 전신정맥울혈 소견이 만성적으로 나타나는 모습입니다.
+또한 왼쪽 동그라미부분을 보시면 심장 윤곽선을 따라 하얗게 띠 모양으로 나타난 pericaldial calcification을 관찰가능합니다.
+⇒전신정맥울혈소견과 심막 석회화사진을 종합해보면 수축성 심막염(constrictive pericarditis)임을 진단할 수 있습니다.(결핵 등으로 pericardium이 딱딱해져 심실 충만이 제한되는 것)
+수축성 심막염은 심막의 섬유화·비후로 인해 심장 충만(특히 이완기)이 제한되므로, 근본적(근치적) 치료는 손상된 심막을 제거하는 심막절제술이 필요합니다. 이뇨제
+등 보존적 치료는 증상 완화에 도움되나 근본적 해결은 되지 않습니다.
+26초) 1.베타차단제 2.산소공급 3.니트로프루시드 4.이뇨제 5.도파민
+이렇게 복원된 버전도 있었지만 31-1번이 맞는 복원같다는 해설이 있어서 31-2번 문제는 따로 넣지 않겠습니다.
+(2) Constrictive pericarditis vs. Restrictive cardiomyopathy (감별해야 함, 요즘 시험엔 잘 나오긴 함 학생이 감별하기 어렵다)
+① respiratory variation in mitral E velocity
+RCMP: 호흡에 따른 variation 거의 없다
+(myocardium 자체에 문제가 있어)
+Constrictive pericarditis: 호흡에 따른 variation 커질 수 있다.
+(interventricular septum에는 별 문제가 없어 septal bounce로 조절)
+② Mitral annulus velocity
+RCMP : mitral annulus 쪽에 infiltration 되어있어 velocity 감소
+Constrictive pericarditis : pericardium의 문제. myocardium과 상관없으므로 비교적 정상
+※ Restrictive vs Constrictive
+Restrictive CP는 호흡에 따른 변화가 크지 않다.
+Constrictive pericarditis는 변화가 크다.
+cf) Constrictive pericarditis : 결핵 등으로 인해 pericardium이 딱딱해진 것. septum은 문제가 없으므로 좌우로 이동 가능. 하지만 restrictive는 septum이 움직이지 않는다.
+Kssmaul’s sign은 둘 다 양성이라는 것만 언급하고 넘어가셨습니다.
+옛날에 필기시험으로 많이 나왔었다고 합니다.
+시험에는 안 낸 것 같다고 말씀하셨습니다.(22‘)
+RCMP 관련한 사진과 문제는 새로 출제하신 것 같습니다.
+계속 기출되는 왕마문제입니다.
+RV failure로 인한 목정맥 팽창, LV failure로 인한 제3심음, 수포음 모두 심부전의 소견입니다. 심부전에서 가장 먼저 해야할 것은 이뇨제의 투여입니다. x-ray 소견을 봐도 현재 pulmonary edema가 생긴 것을 알 수 있기에 더더욱 이뇨제인 푸로세미드를 투여해야 합니다.
+참고로 아미오다론과 딜티아젬은 부정맥 치료제, 노르에피네프린은 승압제입니다.
+II. Heart Failure: Management
+HF with preserved EF (≥ 50%)
+<General principles> 19p: 별거없다!
+Therapeutic targets
+- Control of congestion
+- Stabilization of HR and BPs
+->19: Diuretics 사용하여 BP 낮춰주기만 언급 나머지는 언급도 없었어요
+좌심실 기능이 보존된 심부전 환자의 약물치료
+- 수분 저류에 이한 증상은 이뇨제를 사용해 치료
+- 협심증 혹은 심근허혈이 심부전 증상을 악화 시킬 땐 관상동맥 중재술 시행하는 것이 타당
+2. Acute Decompensated Heart Failure 17pま19pま25pま
+- ADHF(Acute decompensated heart failure)
+: 처음이든 잘 유지가 되다가 갑자기 안 좋아졌든 간에, compensation이 갑자기 안되서 환자가 숨차고, 부어있고, 혈압 떨어져 있고, renal dysfunction까지 온다. 보통 응급실로 옴.
+- 보통 약을 잘 안 먹었거나, 또는 URI infection, PTE, arrhythmia, MI, NSAID 복용으로 HF가 급격하게 악화될 수 있습니다. 응급.
+혈압이 괜찮으면 pul. edema가 있을 때는 혈압이 정상이라는 전제하에 물을 빼는 것이 1번 치료이다(diuretics) 25pま
+그 외 혈압이 낮으면 inotrophic, shock이 오면 inotrophic 과 함께 mechanical circulatory support도 함께 할 수 있다.
+1) Volume management =>정상혈압에서 pul. edema가 심할 때 (X-ray 등 주어짐) 17ま19pま
+Intravenous(IV) diuretic agents : IV로 주입, Rapidly and effectively relieve symptoms of congestion
+Loop diuretics 18,19,23pま 19ま(ex. Furosemide) with thiazide diuretics
+: Lasix(furosemide의 상품명)22ま가 가장 약효가 강하기 때문에 사용합니다. 최대한 빨리 물을 빼줘야 하기때문.
+- 신장기능이 떨어지는 것도 perfusion이 줄어들어서 일 수도 있지만 vein congestion 때문일 수도 있어 일단 이뇨제 사용한다.
+- 콩팥기능 떨어져서 안나올 때 투석을 한다. 어찌되었든 1st. 치료는 diuretics!
+The Cardiorenal syndrome 발생시 diuretics 쓴다. Diuretics에 반응하지 않으면 투석.
+2) Vascular therapy (Vasodilators) => afterload와 preload를 줄여 줄 수 있다. 응급실에서 사용한다. loading 감소
+IV nitrates, nitroprusside, hydralazine, ACEI, ARB -> 혈압이 괜찮아야 사용가능 (BP 100정도)
+Nesiritide (recombinant brain-type natriuretic peptide)
+Recombinant human relaxin-2, or serelaxin : inc. production of nitric oxide (NO)
+3) Inotropic therapy => contractibility 증가 – 혈압 낮을 때 사용
+Dobutamine(β1-adrenergic agonist, 혈압이 90~100mmHg일 때에), Dopamine Milrinone (PD-3 inhibitor) +NEP
+Levosimendan (calcium sensitizer), Digoxin, Omecamtiv mecarbil (selective myosin activator)
+4) Neurohormonal antagonists
+Rolofylline (diuretics act as selective A1 adenosine receptor antagonist)
+Tolvaptan (Samsca®, oral selective vasopressin-2 antagonist)
+pf) 이런 약제들이 있다 정도만 언급하셨습니다. 추가로 Tolvaptan은 HF가 굉장히 심하면 쓰기도 한다고 하셨습니다.
+임상에서는 실제로는 동시에 쓴다.
+처음 치료는 이뇨제이다 여러 번 언급,
+하지만 혈압이 많이 떨어져 있으면 이뇨제보다 혈압 올리는게 우선!
+마찬가지로 왕마입니다.
+심부전 환자에서 원인 감별 진단을 위해 해야 하는 검사는 두 가지로
+1. 심초음파
+2. 뇌나트륨이뇨펩티드(BNP)
+검사입니다. 본 문제에서는 심장초음파 검사가 되겠습니다.
+14. Diagnosis 18,19,22pま19,22ま25pま
+심부전이 의심되는 환자의 초기검사
+- 심전도 : Cardiac rhythm, LVH, prior MI, QRS width 기본적으로 한다.
+- 흉부 방사선 촬영
+- 일반혈액검사, 혈청전해질 및 신장기능, 간기능 검사를 포함하는 일반화학검사, 갑상선 기능검사, 요검사
+- 심장초음파18,19,23pま22ま25pま(하나만 해야 한다면 초음파! Ejection fraction 측정 위함)
+- 혈중 BNP 또는 NT-proBNP 측정 18,23pま19ま25pま- 2순위
+두가지는 항상 시험에 나온다.
+25검안) 우상단 사진에서 pleural effusion과 cardiomegaly 확인할 수 있습니다.
+1) Chest X-ray 19ま
+- Cardiac size and shape, as well as the state of the pulmonary vasculature, and may identify noncardiac causes of the patient’s symptoms. (Pulmonary congesion이 있는지, 심장 size가 커져 있는지, 다른원인이 있는지 감별하기 위해 X-ray를 찍습니다)
+- Although patients with acute HF have evidence of pulmonary hypertension, interstitial edema, and/or pulmonary edema, the majority of patients with chronic HF do not. (Acute HF에서는 Pulmonary edema를 보이지만 Chronic HF에서는 Pulmonary edema가 안 보일 수도 있습니다.)
+심부전에서도 cardiac marker는 올라갈 수 있지만, CAD 때문에 생긴 것이 아니고, oxidation이 잘 되지 않은 피가 가니까 myocardiac injury가 생겨서 올라가는 것.
+-> 심장이 커지고 아래오른쪽 그림을 보면 가슴 쪽에 물이 찬 것 같이 보인다 = HF
+이런 x-ray를 보이면서 EF가 정상이다>>> 심장이 아닌 콩팥등의 문제일 수 있다.
+-> Lung 질환에서도 이런 비슷한 X-ray소견을 보일 수 있기 때문에 X-ray 만으론 잘 알 수 없음, 심초음파를 봐야함.
+pf) 정상 x-ray를 알아둬야 비교가 가능하다.
+25검안) 새 슬라이드 두 장이 추가되었으나 언급 없이 넘어가셔서 따로 정리하지는 않고 첨부만 해두겠습니다.
+2) Assessment of LV function – noninvasive cardiac imaging
+(1) 2D echo-Doppler 18,19pま : a semiquantitative assessment of LV size and function as well as the presence or absence of valvular and/or regional wall motion abnormalities (indicative of a prior MI)
+심장이 커져 있는지, Valve가 문제 있는지 반드시 평가하기 위해 2D echo-Doppler를 반드시 시행합니다.
+- most useful index of LV function = Ejection fraction 이거 보려고 하는거다
+(2) Cardiac MRI : Cardiac anatomy and function, for determining of the cause of HF (amyloidosis, ischemic CMP, hemochromatosis)
+Valvular heart disease가 있다든지, Myocarditis가 있다든지, Cardiomyopathy가 있다든지를 확인할 수 있다.
+(3) Cardiopulmonary exercise test
+3) Biomarkers 19pま23pま25pま
+25검안) 역시 언급 없으셨지만 강의안에 새로 추가되어 있어 첨부합니다.
+- B(brain)-type natriuretic peptide(BNP) and N-terminal pro-BNP 18pま25pま
+: 진단 시 가장 중요!
+B type인 이유가 brain에서 생성된다고 생각해서 B type이었는데 알고보니 심방과 심실의 심근세포에서 분비되며 좌심실이 주요 생성 장기입니다
+- 심실의 용적 증가 및 압력과부하에 대한 보상작용으로 proBNP가 생성되는데 생물적 작용이 있는
+C- terminal proBNP와 생물적 작용이 없는 N-terminal proBNP로 구분되어 있습니다.
+BNP가 생물학적인 작용을 하고, NT proBNP는 특별한 작용은 없다.
+- 심실의 기능이상을 잘 반영하고 나이가 들수록, 남자보다 여자가 더 높다고 알려져있습니다
+- 염분배출, 이뇨역할, 혈압강하, 평활근 이완 작용을 합니다. - angiotensin 2와 반대 역할
+- 진단 뿐만이 아니라 예후 및 중증도, 치료에 대한 반응 정도를 대변하는 지표이기도 합니다.
+- 심부전이 아니지만 높은 BNP값을 가지는 경우도 있고, 심부전이지만 낮은 BNP를 가지는 경우도 있으므로
+증상 등 여러 가지 상황을 보고 판단해야한다.
+- BNP나 NTproBNP가 증가되어 있는 상황이면 LV Filling pressure가 올라가 있는 상황이다. 높을수록 severity가 높다. 예후와 반비례한다. pf) 일주일 내에 떨어지면 좋으나 남아있으면 나쁘다.
+- NTproBNP는 심부전 상황뿐 아니라 다른 상황에서도 올라가는 경우가 있기 때문에 다른 질환과 감별해야 한다.
+심장초음파, BNP, NTproBNP는 반드시 알아두세요 23Pま25Pま
+25검안) BNP와 NT pro-BNP 외에도 Galectin-3, soluble ST-2 등이 있으나 그냥 이런 것들이 있다고만 언급하시고 넘어가셨습니다.
+4) False positive or negative result of BNP
+- 타 질환과의 D/Dx가 중요하다.
+5) Comorbidities
+- HF와 당뇨가 서로 악화시키는 경우가 흔하므로 질병만이 아닌 환자를 봐야 한다.
+25검안) diabetes, sleep apnea, obesity, depression 모두 HF와 연관되어 있다.
+6) Diagnostic argorithm for HF
+이와 같은 flow chart를 이용하여 HF를 진단합니다. history로부터 하여 Physical examination 등
+그 다음으로 해야 할 검사는 BNP, NTproBNP를 검사한다. 정상일 경우 별일 아니다.
+BNP가 올라가 있을 경우 심장 초음파 검사를 하여 LV function test, 구조적, 기능적 이상을 체크한다.
+EF가 떨어져 있다면 HFrEF, 보존될 경우 HFpEF.
+지금까지 공부해왔던 것을 기억해보면서 flow chart를 따라가 봅시다. - 참고
+BNP, Echocardiography, BNP를 측정하지 못하는 곳일 경우 echocardography한다 언급
+14. Differential diagnosis
+pf) 표시된 부분 간단히 언급하셨습니다
+- 폐질환 vs 심질환 구별하기위해 BNP검사와 심초음파 검사를 한다
+-> 높은 BNP수치를 보이지만 심부전이 없는 경우가 몇 가지 있지만 학생 입장에서는 NT-proBNP가 높으면 그냥 HF로 생각하면 된다고 하셨습니다. 그래도 궁금하신 분들을 위해 표 첨부합니다. - 참고
+19: 표 중에서 일부 호흡기질환이 있을 경우 높은 BNP수치를 보이지만 심부전이 없다라고만 언급
+심부전 증상과 징후 감별 진단 부정확한 BNP 혹은 NT-proBNP를 보이는 경우
+18まCOR PULMONALE 19p: 호흡기학에서 할거다~
+Also referred to as pulmonary heart disease, is broadly defined by altered RV structure and/or function in the context of chronic lung disease and is triggered by the presence of pulmonary HTN.
+** Diagnosis
+19년도에도 엄청 간단히 넘어가셨는데 18기출이 있네요 ㅜ
+첫 번재 그림이 TB ,
+두 번째 그림이 emphysema 환자에서의 x-ray라고 합니다
+기출 되었던 만큼 x-ray사진 잘봐주세요
+- Tx. = lung의 질환을 치료해준다.
+심부전에서 long term하게 mortality를 줄일 수 있는 5가지 약제는 암기하셔야 합니다.
+1. ACEI, ARB
+2. beta blocker(ex. bisoprolol, carvedilol, metoprolol)
+3. mineralocorticoid receptor antagonist(ex. spironolactone)
+4. ARNI(angiotensin receptor neprilysin inhibitor): sacubitril-valsartan
+5. SGLT2 inhibitor: dapagliflozin, empagliflozin
+이중에서 CCB(칼슘채널차단제)인 베라파밀은 포함되어 있지 않으므로 3번이 답입니다.
+4. HF with reduced EF (≤ 40%) 17ま, 18, 22pま 25Pま
+HF에서 long term하게 mortality를 줄일 수 있는 5가지 약제
+(1) ACE inhibitor or ARB(Angiotensin II receptor blocker) - MI, HF, DM에도 효과있는약제
+- 어떤 약제를 써도 상관없다. Placebo에 비해 사망률이 15~20% 감소.
+(2) β-Blocker (ex. β1 selective인 Bisoprolol, Carvedilol, Metoprolol)
+- 3가지만 효과(ACEi, ARB는 모두 비슷하다)
+Sympathetic nerve system을 억제시켜 HR을 줄여 환자에게 도움이 된다.
+HR가 낮을수록 예후 좋다 - pulmonary edema 심한 환자에서는 사용 X)
+(3) Mineralocorticoid receptor antagonist (ex. spironolactone)
+(4) ARNI(Angiotensin receptor Neprilysin inhibitor) - ACEi. ARB 대신 사용하는 약
+- Sacubitril-valsartan
+(5) SGLT2 inhibitor – 당뇨약인데 HF 에 도움
+- Dapagliflozin, Empagliflozin
+사망률이 18~25% 개선
+(6) vericiguat – 새로 나온 약제
+=>19pま23pま25pま 이 5가지는 반드시 암기합시다!
+가능하면 환자가 견딜 수 있는 최대 용량을 써줍니다. 뒤에서도 반복!
+** 추가적으로 Hydralazine-nitrates도 motality를 낮추는 효과를 가지고 있습니다.
+- statin은 CAD등에 의한 MI가 있을 때는 도움이 되지만 그 외에는 도움 X
+(coronary artery 질환으로 HF 생긴거면 statin 쓰는게 맞지만 다른원인에서는 statin 의미가 없다.)
+- hydralazine/isosorbide : vasodilator들(nitrate계열)인데 아프리카, 아메리카의 인종(흑인)에서 도움
+- loop diuretics(Laxis) 는 증상개선에 도움을 주지만 long term하게 사용해 mortality를 낮추지는 않는다
+- Omega 3가 살짝 효과가 있다.
+- Anemia가 있는 경우 철분을 Replacement하는 것이 중요하다.
+- Ivabradine이 HR 높은환자에서 도움이 된다.
+- Diuretics, digoxin은 mortality 변화에 영향을 주지 않는다.
+25검안) 과거 학습부에 있던 추가 내용들인데 이해를 돕기 위해 남겨두겠습니다.
+HF 악화시키는 시스템 두 가지: sympathetic nervous system, Renin-angiotensin system
+→ 이걸 교정해 주는 게 환자 예후 결정에 중요하다. 25pま
+<HFrEF Guildeline>
+ACEi, ARNI, Beta blocker, SGLT2 inhibitor, loop diuretics 등 언급하셨습니다.
+EF가 떨어지면 Ventricular fibrilation이 생기고, Sudden Death할 수가 있다.- ICD 시술한다
+QRS complex가 130~150 혹은 그 이상일 경우 CRT를 할 수 있다.
+<올해 미국에서 발표한 자료>
+ARNI가 ACEi or ARB보다 우선적으로 처방
+치료 후에도 LVEF가 낮으면 sudden death 예방을 위해 ICD
+더 악화되면 cardiac transplant, palliative care등을 생각해 볼 수 있다
+hydralazine/isosorbide가 흑인에 효과있다.
+그래도 안된다면 Heart transplantation
+pf) 그냥 넘기셨습니다.
+- 혈압약은 처음부터 세게 쓰면 안된다. low dose부터 서서히 환자가 tolerable 할 수 있는 maximal dose까지 서서히 올린다.
+- ARB는 ~sartan, ACEi는 ~pril이 붙는다.
+이 두 가지는 하나의 계열(as a class), 그러나 동시에 같이 쓰면 안 된다.
+- Beta blocker는 metoprolol, carvedilol, bisoprolol 세가지만 효과가 있다. propranol 안 된다.
+- Vasodilator, ARNi(Sacubitril-valsartan), SGLT2 inhibitor 뒤에서 설명
+목정맥 팽창, 제3심음, 폐부종을 시사하는 수포음 모두 심부전의 소견입니다. 문제의 상황에서와 같이 정상 혈압에 폐부종의 소견을 보일 때 가장 먼저 투여해야할 것은 IV diuretics입니다. 이에 furosemide와 같은 loop diuretics가 있습니다.
+2. Acute Decompensated Heart Failure 17pま19pま중요하다언급
+ADHF(Acute decompensated heart failure) : Dyspnea와 Pul. congestion이 심한 환자
+cardiac performance가 떨어져 있고, perfusion이 떨어져서 renal dysfunction까지 오게 됩니다.
+보통 약을 잘못 먹거나 또는 URI infection, PTE, arrhythmia, ischemia 등이 같이 동반 된 경우 HF가
+급격하게 악화 될 수 있습니다. 이러한 상황에는 원인을 빨리 파악하여 원인치료가 중요합니다.
+ADHF 의 management에 대한 개괄적인 표
+pul. edema가 있을 때는 혈압이 정상이라는 전제하에 물을빼는 것이 1번치료이다(diuretics)
+그 외 CO가 낮으면 inotrophic, shock 이 오면 inotrophic 과 함께 mechanical circulatory support 도 함께 할 수 있다고 언급
+1) Volume management =>정상혈압에서 pul. edema가 심할 때(X-ray 등 주어짐) 17ま19pま
+Intravenous(IV) diuretic agents : IV로 주입, Rapidly and effectively relieve symptoms of congestion
+Loop diuretics 18,19,23pま 19ま(ex. Furosemide) with thiazide diuretics
+: Lasix(furosemide의 상품명)22ま가 가장 약효가 강하기 때문에 사용합니다. 최대한 빨리 물을 빼줘야 하기때문
+perfusion이 줄어들어 소변이 잘안올 수 있다 그러면 투석을 한다 어찌되었든 1st. 치료는 diuretics!.
+<The cardiorenal syndrome>
+HF가 심해지면 Renal function도 떨어지고, Creatine 수치도 증가, Urine이 배출 되지 않고. Diuretics에 반응하지 않습니다. 이런 경우에는 투석을 해야합니다.
+2) Vascular therapy (Vasodilators) => afterload와 preload를 줄여 줄 수 있다. 응급실에서 사용한다. loading 감소
+IV nitrates, nitroprusside, hydralazine, ACEI, ARB -> 혈압이 괜찮아야 사용가능 (BP 100정도)
+Nesiritide (recombinant brain-type natriuretic peptide)
+Recombinant human relaxin-2, or serelaxin : inc. production of nitric oxide (NO)
+3) Inotropic therapy => contractibility 증가 – 혈압 낮을 때 사용
+Dobutamine(β1-adrenergic agonist, 혈압이 90~100mmHg일 때에), Dopamine Milrinone (PD-3 inhibitor) +NEP
+Levosimendan (calcium sensitizer), Digoxin, Omecamtiv mecarbil (selective myosin activator)
+4) Neurohormonal antagonists - 언급X
+Rolofylline (diuretics act as selective A1 adenosine receptor antagonist)
+Tolvaptan (Samsca®, oral selective vasopressin-2 antagonist)
+19,23p: 처음치료는 이뇨제이다 여러번 언급
+47. 상기 상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (Digoxin) ② 도파민 (Dopamine)
+③ 베타 차단제 (beta-blocker) ④ 고리작용 이뇨제 (loop diuretics)
+⑤ 칼슘채널 차단제 (Calcium channel blocker)
+[정답] : 47 - ④번
+37
+[37~38] 45세 남자가 2일 전부터 시작된 호흡곤란을 주소로 응급실로 내원하였다. 혈압은 120/80mmHg이었으며, 시진상, 목정맥은 팽창되었고, 사지는 차갑고, 가슴청진에서 제3심음이 들렸고, 양쪽 폐하부에서 수포음이 들렸다. 가슴 X선 사진은 다음과 같았다. 이 환자에서 다음 중 감소하는 것은?
+① 전부하 (preload)
+② 후부하 (afterload)
+③ 혈중 pro BNP 농도
+④ 심박수 (heart rate)
+⑤ 일회 박출량 (stroke volume)
+답 : ⑤ 일회 박출량 (stroke volume)
+38
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (digoxin)
+② 도파민 (dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제 (loop diuretics)
+답 : ⑤ 고리작용 이뇨제 (loop diuretics)
+35
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신(Digoxin)
+② 도파민(Dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제(loop diuretics)
+[정답] : ⑤ 고리작용 이뇨제(loop diuretics)
+33
+상기 환자(32번)에서 원인 감별진단을 위해 시행해야 하는 검사는?
+① D-dimer
+② CRP
+③ Troponin I
+④ 뇌나트륨이뇨펩티드
+⑤ 크레아틴키나아제 (CK)
+답 : ④
+앞문제 이어 작년 29번문제가 변형되어 출제되었습니다.
+심부전의 진단은 1. 심장초음파 2D echo doppler 2.bran type natriuretic peptide (BNP 뇌나트륨이뇨펩티드) N terminal pro BNP입니다. 작년에는 심장초음파를 물어봤는데 올해는 BNP를 물어보는 문제가 출제되었습니다.
+14. Diagnosis 18,19,22pま19,22ま
+심부전이 의심되는 환자의 초기검사
+- 심전도 : Cardiac rhythm, LVH, prior MI, QRS width 기본적으로 한다.
+- 흉부 방사선 촬영
+- 일반혈액검사, 혈청전해질 및 신장기능, 간기능 검사를 포함하는 일반화학검사, 갑상선 기능검사, 요검사
+- 심장초음파 18,19,23pま22ま (하나만 해야 한다면 초음파! - Ejection fraction 측정 위함)
+- 혈중 BNP 또는 NT-proBNP 측정 18,23pま19ま - 2순위
+두가지는 항상 시험에 나온다.
+1) Chest X-ray 19ま
+- Cardiac size and shape, as well as the state of the pulmonary vasculature, and may identify noncardiac causes of the patient’s symptoms. (Pulmonary congesion이 있는지, 심장 size가 커져 있는지, 다른원인이 있는지 감별하기 위해 X-ray를 찍습니다)
+- Although patients with acute HF have evidence of pulmonary hypertension, interstitial edema, and/or pulmonary edema, the majority of patients with chronic HF do not. (Acute HF에서는 Pulmonary edema를 보이지만 Chronic HF에서는 Pulmonary edema가 안 보일 수도 있습니다.)
+심부전에서도 cardiac marker는 올라갈 수 있지만, CAD때문에 생긴 것이 아니고, oxidation이 잘 되지 않은 피가 가니까 myocardiac injury가 생겨서 올라가는 것.
+-> 심장이 커지고 아래오른쪽 그림을 보면 가슴쪽에 물이 찬거같이 보인다 HF
+이런 x-ray를 보이면서 EF가 정상이다>>> 심장이 아닌 콩팥등의 문제일 수 있다
+-> Lung 질환에서도 이런 비슷한 X-ray소견을 보일 수 있기 때문에 X-ray 만으론 잘 알 수 없음, 심초음파를 봐야함.
+2) Assessment of LV function
+(1) 2D echo-Doppler 18,19pま : a semiquantitative assessment of LV size and function as well as the presence or absence of valvular and/or regional wall motion abnormalities (indicative of a prior MI)
+심장이 커져 있는지, Valve가 문제 있는지 반드시 평가하기 위해 2D echo-Doppler를 반드시 시행합니다.
+- most useful index of LV function = Ejection fraction 이거 보려고 하는거다
+(2) Cardiac MRI : Cardiac anatomy and function, for determining of the cause of HF (amyloidosis, ischemic CMP, hemochromatosis)
+Valvular heart disease가 있다던지, Myocarditis가 있다던지, Cardiomyopathy가 있다던지를 확인할 수 있다.
+3) Biomarkers 19pま23pま
+- B(brain)-type natriuretic peptide(BNP) and N-terminal pro-BNP 18pま
+B type 인 이유가 brain에서 생성된다고 생각해서 B type이었는데 알고보니 심방과 심실의 심근세포에서 분비되며 좌심실이 주요 생성 장기입니다
+- 심실의 용적 증가 및 압력과부하에 대한 보상작용으로 proBNP가 생성되는데 생물적 작용이 있는
+C- terminal proBNP와 생물적 작용이 없는 N-terminal proBNP로 구분되어 있습니다.
+BNP가 생물학적인 작용을 하고, NT proBNP는 특별한 작용은 없다.
+- 심실의 기능이상을 잘 반영하고 나이가 들수록, 남자보다 여자가 더 높다고 알려져있습니다
+- 염분배출, 이뇨역할, 혈압강하, 평활근 이완 작용을 합니다. - angiotensin 2와 반대 역할
+- 진단 뿐만이 아니라 예후 및 중증도, 치료에 대한 반응 정도를 대변하는 지표이기도 합니다.
+- 심부전이 아니지만 높은 BNP값을 가지는 경우도 있고, 심부전이지만 낮은 BNP를 가지는 경우도 있으므로 증상 등 여러 가지 상황을 보고 판단해야한다
+BNP나 NTproBNP가 증가되어 있는 상황이면 LV Filling pressure가 올라가 있는 상황이다. 높을수록 severity가 높다. 예후와 반비례한다.
+NTproBNP는 심부전 상황뿐 아니라 다른 상황에서도 올라가는 경우가 있기 때문에 다른 질환과 감별해야 한다.
+심장초음파, BNP, NTproBNP는 반드시 알아두세요 23Pま
+4) Diagnostic argorithm for HF
+이와 같은 flow chart를 이용하여 HF를 진단합니다. history 로부터 하여 Physical examination 등
+그 다음으로 해야 할 검사는 BNP, NTproBNP를 검사한다. 정상일 경우 별 일 아니다.
+BNP가 올라가 있을 경우 심장 초음파 검사를 하여 LV function test, 구조적, 기능적 이상을 체크한다.
+EF가 떨어져 있다면 HFrEF, 보존될 경우 HFpEF.
+지금까지 공부해왔던 것을 기억해보면서 flow chart를 따라가 봅시다. - 참고
+BNP, Echocardiography, BNP를 측정하지 못하는 곳일 경우 echocardography한다 언급
+LVEDD >52 로 증가, EF<40 으로 감소 로 보아 확장형 심근증으로 인한 박출률 감소 심부전이 왔음을
+추론할 수 있습니다.
+HFrEF에서 장기 생존율을 증가시키는 약제들로는 ACE inhibitor or ARB, B-Blocker, Mineralocorticoid receptor antagonist, Ivabradine, ARNI, SGLT2 inhibitor가 있습니다. CCB는 negative inotropic effect가 있 기 때문에 절대 쓰지 않는 약제입니다.
+1.carvedilol : B-blocker
+2. rosuvastatin : statin
+3.spironolactone : Mineralocorticoid receptor antagonis
+4.empagliflozin :SGLT2 inhibitor
+5 Sacubitril-valsartan – ARNI
+2번 statin은 장기생존률 증가에 효과가 없습니다.
+4번 empagliflozin 은 수업때 말씀안해주신 약제인데 출제하셨네요
+4. HF with reduced EF (≤ 40%) 18,22p 17ま
+HF에서 long term하게 mortality를 줄일 수 있는 5가지 약제!!!! (Diuretics, digoxin은 mortality 변화 X)
+(1) ACE inhibitor or ARB(Angiotensin II receptor blocker) - MI, HF, DM에도 효과있는약제
+- 어떤 약제를 써도 상관없다. Placebo에 비해 사망률이 15~20% 감소.
+(2) β-Blocker (ex. β1 selective인 Bisoprolol, Carvedilol, Metoprolol) - 3가지만 효과(ACEi, ARB는 모두 비슷하다)
+Sympathetic nerve system을 억제시켜 HR을 줄여 환자에게 도움이 된다.
+HR가 낮을수록 예후 좋다 - pulmonary edema 심한 환자에서는 사용 X)
+(3) Mineralocorticoid receptor antagonist (ex. spironolactone)
+(4) ARNI(Angiotensin receptor Neprilysin inhibitor) - ACEi. ARB 대신 사용하는 약
+- Sacubitril-valsartan
+(5) SGLT2 inhibitor – 당뇨약인데 HF 에 도움
+- Dapagliflozin, Empagliflozin
+사망률이 18~25% 개선
+=>19pま23pま 이 5가지는 반드시 암기합시다! 가능하면 환자가 견딜 수 있는 최대 용량을 써줍니다. 뒤에서도 반복!
+** 추가적으로 Hydralazine-nitrates도 motality를 낮추는 효과를 가지고 있습니다.
+- statin은 CAD등에 의한 MI가 있을 때는 도움이 되지만 그 외에는 도움 X
+- hydralazine/isosorbide : vasodilator들(nitrate계열)인데 아프리카, 아메리카의 인종(흑인)에서 mortality에 도움O
+- loop diuretics(Laxis) 는 증상개선에 도움을 주지만 long term하게 사용해 mortality를 낮추지는 않는다
+- Omega 3가 살짝 효과가 있다.
+- Anemia가 있는 경우 철분을 Replacement하는 것이 중요하다.
+- Ivabradine이 70세 이상 환자에서 HR에 도움이 된다.
+<HFrEF Guildeline>
+ACEi, ARNI, Beta blocker, SGLT2 inhibitor, loop diuretics 등 언급하셨습니다.
+EF가 떨어지면 Ventricular fibrilation이 생기고, Sudden Death할 수가 있다.
+QRS complex가 130~150 혹은 그 이상일 경우 CRT를 할 수 있다.
+<올해 미국에서 발표한 자료>
+ARNI가 ACEi or ARB보다 우선적으로 처방
+치료 후에도 LVEF가 낮으면 sudden death 예방을 위해 ICD
+더 악화되면 cardiac transplant, palliative care등을 생각해 볼 수 있다
+SGLT2 inhibitor, Beta blocker 다시한번 언급하셨습니다.
+hydralazine/isosorbide가 흑인에 효과있다.
+그래도 안된다면 Heart transplantation
+- 혈압약은 처음부터 세게 쓰면 안된다. low dose부터 서서히 환자가 tolerable 할 수 있는 maximal dose까지 서서히 올린다.
+- ARB는 ~sartan, ACEi는 ~pril이 붙는다.
+- Beta blocker는 metoprolol, carvedilol, bisoprolol 세가지만 효과가 있다. propranol 안된다.
+- Vasodilator, ARNi(Sacubitril-valsartan), SGLT2 inhibitor 언급
+- HF with reduced EF
+Neurohormonal antagonism
+✓ Meta-analyses, 23% reduction in mortality and 35% reduction in combination endpoint of mortality and hospitalizations in pts with ACEI
+✓ BB provide further 35% reduction in mortality on top of ACEI
+✓ Class effect and sequence of administration
+: ACEIs and ARBs as a class,
+: BB (carvedilol, bisoprolol, metoprolol succinate)
+✓ Dose dependent improvement in outcomes
+Mineralocorticoid receptor antagonists (MRA)
+✓ Elevated aldosterone levels in HFrEF promote sodium retention, electrolyte imbalance, and endothelial dysfunction and may directly contribute to myocardial fibrosis.
+✓ Hyperkalemia and worsening renal function
+✓ Nonselective antagonist (spironolactone) and selective agent (eplerenone)
+RAAS therapy and neurohormonal “escape”
+✓ Since angiotensin II can be generated by non-ACE pathways, levels of angiotensin II may recover to pretreatment levels during long-term ACEI therapy.
+✓ It remained unclear whether combination therapy was clearly superior to a strategy of maximizing a single agent through dose titration.
+✓ Guidelines discourage the combination of an ACEI, ARB, and spironolactone in HFrEF due to the risks of hyperkalemia and renal dysfunction, and for most patients, treatment with either an ACEI or ARB and spironolactone is appropriate.
+Renin이 angiotensinogen을 angiotensin I으로 바꿔주고, ACE가 angiotensin I을 angiotensin II로 바꿔준다.
+angiotensin II가 HF에서 BP를 조절하고, sympathetic nerve system을 activation하고, kidney에서 sodium, water를 retention시키고 aldosterone을 분비시킨다.
+aldosterone이 또 이러한 비슷한 작용을 한다.
+이러한 과정으로 vasoconstriction이 되고, pituitary gland에서 ADH를 분비하여 수분을 재흡수하여 BP를 올리는데 HF에서는 이러한 과정이 독이 된다.
+> ACEi, ARB는 이러한 과정을 억제시켜 preload, afterload를 감소시켜 HF에 도움을 준다.
+4-1 neurohormonal antagonism
+- ACEI, BB를 주면 mortality가 23%나 감소된다
+- 19pまACEI는 어떤 것을 줘도 효과 비슷
+- 19pまBB(β1 selective인 carvedilol, bisoprolol, metoprolol succinate)만! 효과좋다
+ACEI를 못 쓰는 경우 ARB를 대신 쓴다 ( ACEI는 dry cough 부작용이 있다)
+- ACEi와 ARB를 같이 쓰는 것은 도움 x
+4-2 mineralcorticoid antagonists
+- spironolactone이 효과있다
+4-3 Alternative vasodilators(Arteriovenous vasodilation)
+- Hydralazine and nitrates = vasodilation을 시킨다
+4-4 Heart rate modification 19: 강의안에 검은 글씨로 되어있지만 자세히 설명하셨고 중요하다 언급하셔서 피마 해놓겠습니다
+- 19pまIvabradine : Heart rate를 줄여주는 역할. 심장의 loading을 줄여준다.
+Mortality를 줄여줍니다. SA node에서 funny channel을 억제해서 HR를 떨어뜨리는 작용을 합니다. β-Blocker는 contractility를 떨어뜨리는 negative inotropic효과가 있는 것에 비해 Ivabradine는 Funny ion channel을 inhibition시켜서 단순히 HR만 떨어뜨릴 목적으로 사용합니다.
+처음부터 사용하는게 아니고 맥박수가 70회 이상 LV EF가 35%이하 일 때 BB, ACEI가 소용없을 때 사용!
+Normal sinus rhythm이 있는 환자에서만 사용한다.
+※19pまARNI(angiotensin receptor neprilysin inhibitor) _ LCX(LCZ)696 중요하다 언급!
+--> Valsaltan (angiotensin receptor blocker) + Sacubitril (neprilysin inhibitor) 상품명=Entrsto
+<ARNI의 기전>
+neprilysin은 HF에 도움이 되는 ANP, BNP, CNP의 작용을 억제하는 작용을 하는데, ARNI는이를 억제함으로써 HF에 도움이 되는 방향으로 작용한다.(그림왼쪽아래)
+그런데 neprilysin은 anigiotensin II의 작용도 억제해 이를 억제하게되면 HF에 안좋은 방향으로 작용하게 되므로 이를 막기 위해 ARB인 Valsaltan과 같이 사용한다.
+guide line: 현재는 가능하면 사용하면 좋은 약, mortality 약 20% 줄이는 효과 있음
+digoxin은 사망률 감소는 기대하기 어렵고 쓸 약이 없을 때 사용한다고 합니다
+※SGLT2 inhibitor - Dapagliflozin, Empagliflozin (당뇨약임)
+- SGLT2는 proximal tubule에 있는 glucose를 재흡수하는 통로인데, SGLT2 inhibitor는 이를 억제해 glucose를 배출함으로써 혈당을 낮추는 당뇨약이다
+- glucose와 sodium의 흡수를 억제해 volume을 줄이고, metabolism을 좋게 해서 다양한 HF에 도움이 되는 작용을 한다.(그림참고)
+- re-hospitalizaton과 CV sudden death를 줄인다는 연구결과 있음
+- Glucose와 sodium을 uptake 억제시키면 volume이 줄어들어, HF에 도움이 된다.
+- 이외에 다른 metabolism도 조절하고, sodium도 빠져나가 kidney function에도 도움이 된다.
+당뇨가 없는 사람에서도, CV outcome을 26%을 줄이는 효과가 있었다.
+디곡신은 요새 거의 안쓴다. Therapeutic reange가 굉장히 좁고 side effect가 많다.
+4-5 oral diuretics
+- Loop diuretics : water retention 환자의 경우 꼭 쓴다, 생존률을 올린다는 데이터는 없다. acute decompensated HF에서 가장 먼저 사용하지만 long term survival은 입증되어 있지 않다.
+4-6 CCB (딜티아젬, 베라파밀22ま)
+negative inotropic effect가 있기 때문에 절대 쓰지 않는다! 19ま22,23pま 절대금기
+특히 EF가 40이하로 떨어진 환자에서는 절대로 쓰면 안된다.
+4-7 Statins
+- 효과 없다.
+4-8 Anticoagulation and antiplatelet therapy
+- MI에서는 반드시 써야하지만 routine하게는 쓰지 않는다.
+4-9 Fish oil
+Omega 3가 효과가 조금 있다. routine하게는 쓰지 않는다.
+4-10 Exercise
+숨차다고 가만히 있지 말고 운동을 하는 것이 도움이 된다.
+Cormorbid한 질환이 있을 경우 같이 치료한다.
+5. Harm in Symptomatic (NYHA Fc Ⅱ-Ⅳ) Pts with HFrEF 17pま 쓰면 안되는 약!!
+(1) Thiazolidinediones (당뇨약)
+(2) NSAIDs or COX-2 inhibitors
+(3) Diltiazem or verapamil (CCB)
+- 특히 1세대 CCB, verapamil, diltiazem
+: negative inotropic effect 때문에 절대 사용 X
+(4) ARB와 ACEI를 함께 쓰면 안됨! (Renal function만 악화) hypokalemia를 일으켜서
+41. 상기환자 내원시 심전도상 정상 동리듬 (non-LBBB), 심박수 70회/분, QRS 120ms을 보였고, 혈중 크레아티닌 및 전해질은 정상소견이었다. 환자는 Bisoprolol(베타차단제) 2.5mg, Ramipril(ACE 억제제) 5mg, furosemide 20mg을 복용중이었다. 다음중 이 환자에서 추가로 생존률을 증가시키는 치료는?
+① 디곡신 (Digoxin)
+② 나이트레이트 (Nitrate)
+③ 스피로노락톤 (Spironolactone)
+④ 안지오텐신 수용체 차단제 (ARB) 추가
+⑤ 심장 재동기화 치료 (Cardiac resynchronization therapy)
+[정답] : 3
+75. 상기 환자의 의심 질환에 대한 회복 후 일반적인 처치에 대해 맞는 것은?
+① 고혈압과 같은 동반질환에 대한 적절한 치료와 함께, 회복 후에도 절대안정(absoluted rest)이 필요하다.
+② beta-blocker, aldosterone antagonist, digitalis 등은 장기 생존율을 증가시키는 약제이다.
+③ ACE inhibitor 혹은 angiotensin II receptor blocker는 심박구출률이 감소된 환자에서는 금기이다.
+④ Ivaradine은 negative inotropic effect가 있어서 예후 개선에 도움이 되지 못한다.
+⑤ 심박구출률이 35%이하이고, 넓은 QRS 간격(LBBB형태)를 보이는 경우, 심장재동기화 치료가 증상 개선에 도움이 된다.
+[정답] : 5
+22년 기출
+24
+55세 남자가 호흡곤란을 주소로 내원하여 시행한 M-mode 사진이다. 이 환자에서 장기 생존률을 개선시키는 약제로 틀린 것은?
+① 베라파밀
+② 에날라프릴
+③ 비소프롤롤
+④ 다파글리플로진
+⑤ 사쿠비트릴/발사트란
+답: ①
+박근호 교수님은 21,20년도에 연수를 가셔서 문제를 출제하지 않으셨고 22년도에 다시 들어오셔서 19년도 기출과 비슷하게 출제하신다고 예고하셨고 18기출과 비슷하게 출제하셨습니다.
+초음파 소견에서 EF = 30.97%로 EF < 40%이고 , EDV = 267.83ml 인 것으로 보아 확장성 심근 병증으로 보입니다.
+HFrEF에서 장기 생존률을 증가시키는 약제들로는 ACE inhibitor or ARB, β-Blocker, Mineralocorticoid receptor antagonist, Ivabradine, ARNI, SGLT2 inhibitor가 있습니다. CCB는 negative inotropic effect가 있기 때문에 절대 쓰지 않는 약제입니다.
+① Verapamil - CCB
+② Enalapril – ACE inhibitor
+③ Bisoprolol - β-Blocker
+④ Dapagliflozin – SGLT2 inhibitor
+⑤ Sacubitril-valsartan - ARNI
+27번 순환기학 220914 박근호P (심부전)
+4. HF with reduced EF (≤ 40%) 18pま17ま22pま
+HF에서 long term하게 mortality를 줄일 수 있는 5가지 약제!!!! (Diuretics, digoxin은 mortality 변화 X)
+(1) ACE inhibitor or ARB(Angiotensin II receptor blocker) - MI, HF, DM에도 효과있는약제
+- 어떤 약제를 써도 상관없다.
+(2) β-Blocker (ex. β1 selective인 Bisoprolol, Carvedilol, Metoprolol - 3가지만 효과
+HR가 낮을수록 예후 좋다 - pulmonary edema 심한 환자에서는 사용 X)
+(3) Mineralocorticoid receptor antagonist (ex. spironolactone)
+(4) ARNI(Angiotensin receptor Neprilysin inhibitor) - ACEi. ARB 대신 사용하는 약
+- Sacubitril-valsartan
+(5) SGLT2 inhibitor – 당뇨약인데 HF 에 도움
+- Dapagliflozin, Empagliflozin
+=>19pま 이 5가지는 반드시 암기합시다! 가능하면 환자가 견딜 수 있는 최대 용량을 써줍니다. 뒤에서도 반복!
+** 추가적으로 Hydralazine-nitrates도 motality를 낮추는 효과를 가지고 있습니다.
+- statin은 CAD등에 의한 MI가 있을 때는 도움이 되지만 그 외에는 도움 X
+- hydralazine/isosorbide : vasodilator들 인데 아프리카, 아메리카의 인종에서 mortality에 도움O
+- loop diuretics(Laxis) 는 증상개선에 도움을 주지만 long term하게 사용해 mortality를 낮추지는 않는다
+<올해 미국에서 발표한 자료>
+ARNI가 ACEi or ARB보다 우선적으로 처방
+치료 후에도 LVEF가 낮으면 sudden death 예방을 위해 ICD
+더 악화되면 cardiac transplant, palliative care등을 생각해 볼 수 있다
+4-1 neurohormonal antagonism
+- ACEI, BB를 주면 mortality가 23%나 감소된다
+- 19pまACEI는어떤것을줘도효과비슷 ,
+19pまBB (β1 selective인 carvedilol, bisoprolol, metoprolol succinate)만! 효과좋다
+ACEI를 못 쓰는 경우 ARB를 대신 쓴다 ( ACEI는 dry cough 부작용이 있다)
+- ACEi와 ARB를 같이 쓰는 것은 도움 x
+4-2 mineralcorticoid antagonists
+- spironolactone이 효과있다
+-> 빨간 박스 부분이 HF 환자를 힘들게 하는 Angiotensin2의 효과입니다. 따라서 이런 효과들이 안 나타나도록
+ACE I, ARB를 써줘야 합니다.
+4-3 arteriovenous vasodilation
+- Hydralazine and nitrates = vasodilation을 시킨다
+4-4 Heart rate modification 19: 강의안에 검은 글씨로 되어있지만 자세히 설명하셨고 중요하다 언급하셔서 피마 해놓겠습니다
+- 19pまIvabradine : Heart rate를 줄여주는 역할. 심장의 loading을 줄여준다.
+Mortality를 줄여줍니다. SA node에서 funny channel을 억제해서 HR를 떨어뜨리는 작용을 합니다. β-Blocker는 contractility를 떨어뜨리는 negative inotropic효과가 있는 것에 비해 Ivabradine는 Funny ion channel을 inhibition시켜서 단순히 HR만 떨어뜨릴 목적으로 사용합니다.
+처음부터 사용하는게 아니고 맥박수가 70회 이상 EF가 35%이하 일 때 BB, ACEI가 소용없을 때 사용!
+※19pまARNI(angiotensin receptor neprilysin inhibitor) _ LCX(LCZ)696 중요하다 언급!
+--> Valsaltan (angiotensin receptor blocker) + Sacubitril (neprilysin inhibitor) 상품명=Entrsto
+<ARNI의 기전>
+neprilysin은 HF에 도움이 되는 ANP, BNP, CNP의 작용을 억제하는 작용을 하는데, ARNI는이를 억제함으로써 HF에 도움이 되는 방향으로 작용한다.(그림왼쪽아래)
+그런데 neprilysin은 anigiotensin II의 작용도 억제해 이를 억제하게되면 HF에 안좋은 방향으로 작용하게 되므로 이를 막기 위해 ARB인 Valsaltan과 같이 사용한다.
+guide line: 현재는 가능하면 사용하면 좋은 약, mortality 약 20% 줄이는 효과 있음
+digoxin은 사망률 감소는 기대하기 어렵고 쓸 약이 없을 때 사용한다고 합니다
+※SGLT2 inhibitor - Dapagliflozin, Empagliflozin
+- SGLT2는 proximal tubule에 있는 glucose를 재흡수하는 통로인데, SGLT2 inhibitor는 이를 억제해 glucose를 배출함으로써 혈당을 낮추는 당뇨약이다
+-그런데 이 과정에서 volume을 줄이고, metabolism을 좋게해서 다양한 HF에 도움이 되는 작용을 한다.(그림참고)
+re-hospitalizaton과 CV sudden death를 줄인다는 연구결과 있음
+4-5 oral diuretics
+Loop diuretics : water retention 환자의 경우 꼭 쓴다, 생존률을 올린다는 데이터는 없다
+4-6 CCB
+negative inotropic effect가 있기 때문에 절대 쓰지 않는다! 19ま22pま
+41. 상기환자 내원시 심전도상 정상 동리듬 (non-LBBB), 심박수 70회/분, QRS 120ms을 보였고, 혈중 크레아티닌 및 전해질은 정상소견이었다. 환자는 Bisoprolol(베타차단제) 2.5mg, Ramipril(ACE 억제제) 5mg, furosemide 20mg을 복용중이었다. 다음중 이 환자에서 추가로 생존률을 증가시키는 치료는?
+① 디곡신 (Digoxin)
+② 나이트레이트 (Nitrate)
+③ 스피로노락톤 (Spironolactone)
+④ 안지오텐신 수용체 차단제 (ARB) 추가
+⑤ 심장 재동기화 치료 (Cardiac resynchronization therapy)
+[정답] : 3
+75. 상기 환자의 의심 질환에 대한 회복 후 일반적인 처치에 대해 맞는 것은?
+① 고혈압과 같은 동반질환에 대한 적절한 치료와 함께, 회복 후에도 절대안정(absoluted rest)이 필요하다.
+② beta-blocker, aldosterone antagonist, digitalis 등은 장기 생존율을 증가시키는 약제이다.
+③ ACE inhibitor 혹은 angiotensin II receptor blocker는 심박구출률이 감소된 환자에서는 금기이다.
+④ Ivaradine은 negative inotropic effect가 있어서 예후 개선에 도움이 되지 못한다.
+⑤ 심박구출률이 35%이하이고, 넓은 QRS 간격(LBBB형태)를 보이는 경우, 심장재동기화 치료가 증상 개선에 도움이 된다.
+[정답] : 5
+28
+70세 남자가 내원 2일 전부터 악화된 호흡곤란을 주소로 응급실로 내원하였다. 혈압은 110/70mmHg, 맥박은 분당 110회였다. 시진상 목정맥이 팽창되었고, 가슴청진에서 제 3심음이 들렸으며, 양쪽 폐하부에서 수포음이 들렸다. 다음은 환자의 흉부 X-ray 소견이다. 가장 먼저 투여해야 할 약제는?
+① 노르에피네프린
+② 아미오다론
+③ 딜티아젬
+④ 푸로세미드
+⑤ 생리식염수 대량정주
+답:④
+박근호 교수님 왕마입니다. 목정맥 팽창, 제3심음, 폐부종을 시사하는 수포음 모두 심부전의 소견입니다. 문제의 상황에서와 같이 정상 혈압에 폐부종의 소견을 보일 때 가장 먼저 투여해야할 것은 IV diuretics입니다. 이에 furosemide와 같은 loop diuretics가 있습니다. ’심부전의 첫 치료는 이뇨제이다‘라고 숙지하시길 바랍니다.
+Management
+HF with preserved EF (≥ 50%)
+<General principles> 19p: 별거없다!
+Therapeutic targets
+- Control of congestion
+- Stabilization of HR and BPs
+->19: Diuretics 사용하여 BP 낮춰주기만 언급 나머지는 언급도 없었어요
+좌심실 기능이 보존된 심부전 환자의 약물치료
+- 수분 저류에 이한 증상은 이뇨제를 사용해 치료
+- 협심증 혹은 심근허혈이 심부전 증상을 악화 시킬 땐 관상동맥 중재술 시행하는 것이 타당
+2. Acute Decompensated Heart Failure 17pま19pま중요하다언급
+ADHF(Acute decompensated heart failure) : Dyspnea와 Pul. congestion이 심한 환자
+cardiac performance가 떨어져 있고, perfusion이 떨어져서 renal dysfunction까지 오게 됩니다.
+보통 약을 잘못 먹거나 또는 URI infection, PTE, arrhythmia, ischemia 등이 같이 동반 된 경우 HF가
+급격하게 악화 될 수 있습니다. 이러한 상황에는 원인을 빨리 파악하여 원인치료가 중요합니다.
+ADHF 의 management에 대한 개괄적인 표
+pul. edema가 있을 때는 혈압이 정상이라는 전제하에 물을빼는 것이 1번치료이다(diuretics)
+그 외 CO 가 낮으면 inotrophic, shock 이 오면 inotrophic 과 함께 mechanical circulatory support 도 함께 할 수 있다고 언급
+1) Volume management =>정상혈압에서 pul. edema가 심할 때(X-ray 등 주어짐) 17ま19pま
+Intravenous(IV) diuretic agents : IV로 주입, Rapidly and effectively relieve symptoms of congestion
+Loop diuretics 18pま19pま 19ま(ex. Furosemide) with thiazide diuretics
+: Lasix(furosemide의 상품명)22ま가 가장 약효가 강하기 때문에 사용합니다. 최대한 빨리 물을 빼줘야 하기때문
+perfusion이 줄어들어 소변이 잘안올 수 있다 그러면 투석을 한다 어찌되었든 1st. 치료는 diuretics!.
+<The cardiorenal syndrome>
+HF가 심해지면 Renal function도 떨어지고, Creatine 수치도 증가, Urine이 배출 되지 않고. Diuretics에 반응하지 않습니다. 이런 경우에는 투석을 해야합니다.
+2) Vascular therapy (Vasodilators) => afterload와 preload를 줄여 줄 수 있다. loading 감소
+IV nitrates, nitroprusside, hydralazine, ACEI, ARB -> 혈압이 괜찮아야 사용가능 (BP 100정도)
+Nesiritide (recombinant brain-type natriuretic peptide)
+Recombinant human relaxin-2, or serelaxin : inc. production of nitric oxide (NO)
+3) Inotropic therapy => contractibility 증가 – 혈압 낮을 때 사용
+Dobutamine(β1-adrenergic agonist, 혈압이 90~100mmHg일 때에), Dopamine Milrinone (PD-3 inhibitor)
+Levosimendan (calcium sensitizer), Digoxin, Omecamtiv mecarbil (selective myosin activator)
+4) Neurohormonal antagonists - 언급X
+Rolofylline (diuretics act as selective A1 adenosine receptor antagonist)
+Tolvaptan (Samsca®, oral selective vasopressin-2 antagonist)
+19p: 처음치료는 이뇨제이다 여러번 언급
+47. 상기 상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (Digoxin) ② 도파민 (Dopamine)
+③ 베타 차단제 (beta-blocker) ④ 고리작용 이뇨제 (loop diuretics)
+⑤ 칼슘채널 차단제 (Calcium channel blocker)
+[정답] : 47 - ④번
+37
+[37~38] 45세 남자가 2일 전부터 시작된 호흡곤란을 주소로 응급실로 내원하였다. 혈압은 120/80mmHg이었으며, 시진상, 목정맥은 팽창되었고, 사지는 차갑고, 가슴청진에서 제3심음이 들렸고, 양쪽 폐하부에서 수포음이 들렸다. 가슴 X선 사진은 다음과 같았다. 이 환자에서 다음 중 감소하는 것은?
+① 전부하 (preload)
+② 후부하 (afterload)
+③ 혈중 pro BNP 농도
+④ 심박수 (heart rate)
+⑤ 일회 박출량 (stroke volume)
+답 : ⑤ 일회 박출량 (stroke volume)
+38
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신 (digoxin)
+② 도파민 (dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제 (loop diuretics)
+답 : ⑤ 고리작용 이뇨제 (loop diuretics)
+[정답] : ⑤ 고리작용 이뇨제(loop diuretics)
+35
+상기 환자에서 가장 먼저 투여해야 할 약제는?
+① 디곡신(Digoxin)
+② 도파민(Dopamine)
+③ 생리식염수 대량 정주
+④ 베타 차단제 (beta-blocker)
+⑤ 고리작용 이뇨제(loop diuretics)
+29
+상기 환자에서 원인 감별진단을 위해 우선적으로 시행해야 하는 검사는?
+① 심내막 심근생검
+② 심장초음파 검사
+③ 흉부 컴퓨터 단층촬영
+④ 심장 자기공명영상
+⑤ 관상동맥 조영술
+답:②
+심부전의 진단으로 1순위로 심장초음파, 2순위로 혈중 BNP 또는 NT-proBNP를 측정합니다.
+14. Diagnosis 18pま19ま19pま22pま
+심부전이 의심되는 환자의 초기검사
+- 심전도 : Cardiac rhythm, LVH, prior MI, QRS width
+- 흉부 방사선 촬영
+- 일반혈액검사, 혈청전해질 및 신장기능, 간기능 검사를 포함하는 일반화학검사, 갑상선 기능검사, 요검사
+- 심장초음파 18pま19pま (하나만 해야 한다면 초음파! - Ejection fraction 측정 위함)
+- 혈중 BNP 또는 NT-proBNP 측정 18pま19ま - 2순위
+1) Chest X-ray 19ま
+- Cardiac size and shape, as well as the state of the pulmonary vasculature, and may identify noncardiac causes of the patient’s symptoms. (Pulmonary congesion이 있는지, 심장 size가 커져 있는지, 다른원인이 있는지 감별하기 위해 X-ray를 찍습니다)
+- Although patients with acute HF have evidence of pulmonary hypertension, interstitial edema, and/or pulmonary edema, the majority of patients with chronic HF do not. (Acute HF에서는 Pulmonary edema를 보이지만 Chronic HF에서는 Pulmonary edema가 안 보일 수도 있습니다.)
+-> 심장이 커지고 아래오른쪽 그림을 보면 가슴쪽에 물이 찬거같이 보인다 HF
+이런 x-ray를 보이면서 EF가 정상이다>>> 심장이 아닌 콩팥등의 문제일 수 있다
+-> Lung 질환에서도 이런 비슷한 X-ray소견을 보일 수 있기 때문에 X-ray 만으론 잘 알 수 없음, 심초음파를 봐야함.
+2) Assessment of LV function
+(1) 2D echo-Doppler 18pま19pま : a semiquantitative assessment of LV size and function as well as the presence or absence of valvular and/or regional wall motion abnormalities (indicative of a prior MI)
+심장이 커져 있는지, Valve가 문제 있는지 반드시 평가하기 위해 2D echo-Doppler를 반드시 시행합니다.
+- most useful index of LV function = Ejection fraction 이거 보려고 하는거다
+(2) Cardiac MRI : Cardiac anatomy and function, for determining of the cause of HF (amyloidosis, ischemic CMP, hemochromatosis)
+3) Biomarkers 19pま
+- B(brain)-type natriuretic peptide(BNP) and N-terminal pro-BNP 18pま
+B type 인 이유가 brain에서 생성된다고 생각해서 B type이었는데 알고보니 심방과 심실의 심근세포에서 분비되며 좌심실이 주요 생성 장기입니다
+- 심실의 용적 증가 및 압력과부하에 대한 보상작용으로 proBNP가 생성되는데 생물적 작용이 있는
+C- terminal proBNP와 생물적 작용이 없는 N-terminal proBNP로 구분되어 있습니다.
+- 심실의 기능이상을 잘 반영하고 나이가 들수록, 남자보다 여자가 더 높다고 알려져있습니다
+- 염분배출, 이뇨역할, 혈압강하, 평활근 이완 작용을 합니다. - angiotensin 2와 반대 역할
+- 진단 뿐만이 아니라 예후 및 중증도, 치료에 대한 반응 정도를 대변하는 지표이기도 합니다.
+- 심부전이 아니지만 높은 BNP값을 가지는 경우도 있고, 심부전이지만 낮은 BNP를 가지는 경우도 있으므로 증상 등 여러 가지 상황을 보고 판단해야한다
+4) Diagnostic argorithm for HF
+이와 같은 flow chart를 이용하여 HF를 진단합니다. history 로부터 하여 Physical examination 등
+지금까지 공부해왔던 것을 기억해보면서 flow chart를 따라가 봅시다. - 참고
+BNP, Echocardiography, BNP를 측정하지 못하는 곳일 경우 echocardography한다 언급
+14. Differential diagnosis
+- 폐질환 vs 심질환 구별하기위해 BNP검사와 심초음파 검사를 한다
+-> 높은 BNP수치를 보이지만 심부전이 없는 경우가 몇 가지 있지만 학생 입장에서는 NT-proBNP가 높으면 그냥 HF로 생각하면 된다고 하셨습니다. 그래도 궁금하신 분들을 위해 표 첨부합니다. - 참고
+19: 표 중에서 일부 호흡기질환이 있을 경우 높은 BNP수치를 보이지만 심부전이 없다라고만 언급
+심부전 증상과 징후 감별 진단 부정확한 BNP 혹은 NT-proBNP를 보이는 경우
+6. Etiology 17pま
+＞빨간색 밑줄 쳐저있는 부분 언급하셨습니다. HFrEF 부분에서 DCMP, myocarditis 추가로 언급하셨습니다.
+따라서 각각 상황에 따라 원인을 찾아보고 그에 대해 대응하는 치료전략이 필요하다고 언급하셨습니다. 아래 내용은 올해는 언급하지 않으셨지만 남겨두겠습니다.
+- Coronary artery disease가 가장 흔하다 60~75% 19ま
+- 고혈압이 있는 경우에도 HF가 생길 수 있습니다. (Chronic)
+19p: 고혈압 단독으로는 잘 발생하지않고 CAD와 함께 있 을 때 생기는 경우가 많습니다
+- Valvular heart disease (MR, AR에서 regurgitation이 생기는 경우)
+- Cardiomyopathy는 심근 자체에 문제가 생기게 될 경우에도 HF가 생깁니다.
+- DCMP(dilated cardiomyopathy) 10~20%
+이후에 coranary artery disease의 CAG 영상을 보여주셨습니다. 영상을 보고싶으신 분은 해당수업영상의 22:30분 부분을 참고해주세요
+46. 주로 심실 수축 기능이 유지되는 심부전(Heart failure with preserved ejection fraction)을 보이는 질환은?
+① 제한 심근병증 ② 확장 심근병증
+③ 승모판 역류증 ④ 급성 신근경색증
+⑤ 알코올성 심근병증
+[정답] : ①번
+<19년 기출>
+20
+심부전이 있는 고혈압 환자에게 가장 적절하지 않은 항고혈압제를 고르시오.
+① ramipril
+② diltiazem
+③ losartan
+④ spironolactone
+⑤ bisoprolol
+답 : ②
+심부전 환자에게 사용하면 안 되는 약을 고르는 문제입니다.
+여러 약이 있지만, 기억할만 한, 빈출되는 약은 Diltiazem과 Verapamil입니다. 둘 다 CCB입니다.
+① ramipril: 이름 뒤에 -pril이 붙네요. ACEI, Angiotensin Converting Enzyme Inhibitor입니다.
+② diltiazem: CCB, Calcium Channel Blocker입니다.
+③ losartan: 이름 뒤에 -sartan이 붙네요. ARB, Angiotensin Receptor Blocker입니다.
+④ spironolactone: potassium-sparing diuretics입니다.
+⑤ bisoprolol: selective β1 adrenergic receptor blocker입니다.
+#순환기내과 박근호 교수님 19심부전 강의안 p.93
+심부전 환자에게 사용하면 안 되는 약
+#순환기학 19년도 28번 학습부 p.23
+5. Harm in Symptomatic (NYHA Fc Ⅱ-Ⅳ) Pts with HFrEF 17pま 쓰면 안되는 약!!
+(1) Thiazolidinediones (당뇨약)
+(2) NSAIDs or COX-2 inhibitors
+(3) Diltiazem or verapamil (CCB)
+- 특히 1세대 CCB, verapamil, diltiazem
+: negative inotropic effect 때문에 절대 사용 X
+(4) ARB와 ACEI를 함께 쓰면 안됨! (Renal function만 악화) hypokalemia를 일으켜서
+4. HF with reduced EF (≤ 40%) 17pま
+표시된 약제를 쓰면 HFrEF 환자의 mortality를 감소시킬 수 있습니다.
+(1) ACE inhibitor or ARB(Angiotensin II receptor blocker)
+(2) β-Blocker (ex. β1 selective인 Bisoprolol, Carvedilol, Metoprolol)
+(3) Mineralocorticoid receptor antagonist (ex. spironolactone)
+=> 이 3가지는 반드시 암기합시다! 가능하면 환자가 견딜 수 있는 최대 용량을 써줍니다.
+(4) Ivabradine : Heart rate를 줄여주는 역할. 심장의 loading을 줄여준다.
+Mortality를 줄여줍니다. SA node에서 funny channel을 억제해서 HR를 떨어뜨리는 작용을 합니다. β-Blocker는 contractility를 떨어뜨리는 negative inotropic효과가 있는 것에 비해 Ivabradine는 Funny ion channel을 inhibition시켜서 단순히 HR만 떨어뜨릴 목적으로 사용합니다. 이름 정도는 알아둡시다.
+(5) Digoxin : mild한 inotropic효과는 있으나 잘 쓰이지는 않습니다.
+motality 개선에 효과가 없습니다.
+(6) CCB(Calcium channel blocker) - Vasodilation을 시키기는 하지만 nagative inotropic한 기능이 있으므로 절대 쓰지 않습니다. 오히려 motality를 증가시킵니다.
+24
+좌심실 수축 기능이 감소되는 심부전의 가장 흔한 원인 질환은?
+① 확장성 심근병증
+② 갑상선 중독증
+③ 관상동맥질환
+④ 심장아밀로이드증
+⑤ 승모판 역류증
+답 : ① ③
+“좌심실 수축 기능이 감소되는 심부전”은 HFrEF, Heart Failure with reduced Ejection Fraction입니다. HFrEF의 가장 흔한 원인은 관상동맥질환입니다.
+6. Etiology 17pま
+< HFrEF >
+- Coronary artery disease가 가장 흔하다 60~75%
+- 고혈압이 있는 경우에도 HF가 생길 수 있습니다. (Chronic)
+19p: 고혈압 단독으로는 잘 발생하지않고 CAD와 함께 있 을 때 생기는 경우가 많습니다
+- Valvular heart disease (MR, AR에서 regurgitation이 생기는 경우)
+- Cardiomyopathy는 심근 자체에 문제가 생기게 될 경우에도 HF가 생깁니다.
+- DCMP(dilated cardiomyopathy) 10~20%
+19: 빨간 줄로 밑줄 쳐진 부분은 다 언급하셨습니다
+<없음>
+25
+pressure-volume loop가 실선에서 점선으로 변했다. 다음 중 틀린 내용은?
+① 좌심실 이완기말 용적 그대로
+② 심박출량 감소
+③ Preload 증가
+④ Afterload 증가
+⑤ 수축기 압력 증가
+답 :③
+그래프의 가로축은 LV volume이고, 세로축은 LV pressure입니다.
+그래프가 실선에서 점선으로 변했습니다.
+① 좌심실 이완기말 용적 그대로: 좌심실 이완기말용적은 LV volume이 최대치이고, LV pressure가 낮은 (위 그래프에서)숫자1입니다. 이것은 변하지 않았습니다.
+② 심박출량 감소: 심박출량은 심실의 부피변화량의 최댓값입니다. 숫자2->숫자3의 상황이 수축기입니다. 이 때의 부피변화량은 감소했습니다.
+③ Preload 증가: Preload는 LV로 들어오는 혈액의 양입니다. 숫자4->숫자1의 상황이 이완기의 상황인데, 이 때 들어오는 혈액의 양(=심실의 부피변화량=Preload)을 보면 감소했습니다. 따라서 Preload감소가 맞습니다.
+④ Afterload 증가: Afterload는 대동맥압입니다. LV의 압력 변화를 보면 알 수 있습니다. 숫자1->숫자2의 상황은 isovolumic contraction입니다. Aortic valve와 Mitral valve가 모두 닫혀있고, LV가 수축하면서 점점 LV압력이 올라가다가, 숫자2의 지점(LV압력과 대동맥압이 같아지는 지점=Afterload)에서 Aortic valve가 열리면서 혈액이 대동맥으로 나가게 됩니다. Afterload는 증가했습니다.
+⑤ 수축기 압력 증가: 숫자2->숫자3 상황을 보면, 수축기의 압력이 증가했음을 알 수 있습니다.
+19pま 교수님께서 강의안 그림들중에서 문제를 낸다고 하셨습니다 뒤에 나올 그림들을 이해하시려면 이 그래프를 잘이해하셔야합니다!
+이 그래프 가로는 LV volume 세로는 LV pressure입니다
+*A점을 보시면 LV volume도 가장 낮고 pressure도 가장 낮은 것으로 보아 수축을 한 뒤 힘도 다쓰고 blood도 없는 상태입니다 atrial pressure가 LV pressure보다 높아질 때 mitral valve가 열려 LV로 blood가 들어오며 압력변화는 크게 없습니다
+*B점은 LV에 blood가 가득 차서 Aorta로 내보낼 준비를 하는데 Aortic valve 열어야 하기 때문에 LV가 수축해서 부피는 변하지않지만 압력은 증가하는 isovolumic contraction이 발생합니다
+*C점은 B에서 압력이 점점오르다가 arterial pressure를 이기고 aortic vavle가 열린 시점입니다 더 내보기위해 LV의 압력은 올라가고 부피는 줄어들게 됩니다
+*D점이 C에서 압력이 계속 오르다가 가장 높은 압력인 systolic BP입니다
+*E점은 LV의 압력이 최대치를 찍고 내려오면서 arterial pressure보다 낮아지는 시점에 aortic vavle가 닫히며 isovolumic relaxation상태가 되어 A점으로 간다
+**B점에서 A점을 뺀 부피가 Stroke volume입니다
+<없음>
+103
+55세 남자가 3일전부터 시작된 호흡곤란을 주소로 응급실로 내원하였다. 혈압 110/80mmHg, 맥박은 분당 120회였으며, 시진상 목정맥은 팽창되어 있었다. 청진에서 제3심음이 들렸고, 양쪽 폐하부에서 수포음이 들렸다. 단순 가슴 촬영소견은 다음과 같다. 가장 먼저 투여해야할 약제는?
+① 베타 차단제
+② 고리작용 이뇨제
+③ 도파민
+④ 디곡신
+⑤ 생리식염수 대량 정주
+답 : ②
+먼저 혈압은 정상이지만 맥박이 정상보다 높습니다. LV pumping의 문제가 있음이 예상되고 또한 목정맥이
+팽창되어 있으므로 이로 인한 overload가 되었음을 알 수 있습니다.
+영상소견에서 뭉툭한 횡격막과 pulmonary cogestion을 볼 수 있고, 다른 소견들을 종합했을 때, pulmonary edema라고 진단할 수 있습니다.
+기영재 교수님의 왕마 문제니 꼭 외워두시길 바랍니다.
+4. 신체검진 검사 소견 진단방법: X-ray, 심전도, 심초음파 (흐름만! 수치기억ㄴㄴ)
+보통 나이드신(aged) 할머니(female)가 MI나 DM을 앓고 계신 경우
+(1) Clinical Findings
+① 처음에 보통 호흡곤란이나 흉통으로 온다.
+② 환자 안색이 창백, 식은땀, 의식상태가
+쳐져 있는 경우가 많다.
+③ 보통 SBP is reduced (<90 mmHg)
+④ 낮은 혈압 보상하기 위해 HR은 90–110 beats/min
+⑤ jugular v. 확장(심장이 이완기에 일을 잘 못한다는 의미)
+⑥ S3 gallop
+⑦ Cheyne Stokes respiration (영상시청)
+⑧ MI 합병증으로 MR, VSR(systolic murmur 들릴수 있다)
+⑨ pul. edema 있는 경우 청진상으로 바스락 거리는 소리(rale,
+cra
+Cardiogenic shock d/t AMI: ECG Q waves/ST elevation/LBBB; 절반 이상 anterior(LAD); left main → aVR만 ST 상승 나머지 하강. CXR pulmonary edema(butterfly). Echo: MR, VSD, tamponade 진단 18Pま; 의심 시 즉시 2D echo. PA catheter: RA,RV pressure, CO, PCWP.
+결론(신체검진·검사·진단): 64/F DM, dyspnea, BP 90/70 HR110 RR24, 목정맥 팽창, 다리부종, 폐하부 crackle, S3 → 진단: 심전도, 심초음파. 혈압→ABGA→x-ray→심전도→심초음파→관상동맥조영술 순.
+Tx of CS d/t AMI: volume(수액)+승압제(BP 90 이상; norepinephrine, dopamine, dobutamine) 19Pま, hypoxemia 교정 산소.
+13. Diagnosis 18pま19pま: 초기검사 ECG, CXR, 혈액검사, 심장초음파(하나만 해야 한다면 초음파 - EF 측정), 혈중 BNP/NT-proBNP(2순위). Chest X-ray: acute HF에서는 pulmonary edema, chronic HF는 안 보일 수 있음; lung 질환에서도 비슷 → 심초음파 필요. 2D echo-Doppler: most useful index of LV function = EF. Cardiac MRI: HF 원인(amyloidosis, ischemic CMP, hemochromatosis). BNP/NT-proBNP: 심실 용적·압력과부하로 생성, 좌심실 주요; 나이·여자에서 높음; 염분배출·이뇨·혈압강하·평활근이완(angiotensin II 반대); 진단·예후·중증도 지표.
+2018 기출 37: 45세 남자 2일전 호흡곤란, BP 120/80, 목정맥 팽창, 사지 차갑고, S3, 수포음, CXR. 감소하는 것은? ①전부하 ②후부하 ③pro BNP ④심박수 ⑤일회 박출량 답:⑤ (교감·RAAS로 preload, afterload, HR 증가, proBNP 증가; LV dilation으로 SV 감소)
+38: 가장 먼저 투여할 약제? ①디곡신 ②도파민 ③생리식염수 대량 ④베타차단제 ⑤고리작용 이뇨제 답:⑤
+2017 3Q 33: 70세 남자 BP 100/60 ... 맞는 소견? ①HR 감소 ②SV 증가 ③SVR 감소 ④PCWP 증가 ⑤LVEDV 감소 답:④ (PCWP=LA pressure=preload 지표, 증가)
+34: 중요한 두 가지 검사? ②심장 초음파, 혈중 BNP 답:② / 35: 가장 먼저 투여할 약제 ⑤고리작용 이뇨제 / 36: 장기 생존율 증가 약제로 틀린 것? ①베타차단제 ②ACEi ③CCB ④MRA ⑤ARNI 답:③ CCB
+2017 4Q 15: 중요한 두가지 검사 ③BNP, 심초음파 / 16: 먼저 투여 ④고리 이뇨제
+2016 46: 75세 여자 기좌호흡, 목정맥, 수포음, 함요부종. 맞는 것? ①판막질환 가장 많다 ②기좌호흡 전형, S3 흔히 안 들림 ③pro-BNP는 감별 진단, 중증도 및 치료효과 판정에 도움 ④LV remodeling 시 LV 확장 및 벽 비후 ⑤NYHA class 예후 차이 없음 답:③; 47 먼저 투여 ④고리작용 이뇨제
+2015 73: 맞는 것? ①CMP나 판막 원인 가장 많다 ②HJR, 사지 따뜻 ③pro-BNP 중증도·예후 도움 안 됨 ④remodeling 시 예후 더 좋다 ⑤예후 나쁘며 NYHA IV가 I/II보다 더 나쁘다 답:5; 74 먼저 투여 ③loop diuretics
+39: 심장초음파(EF 24.6%, EDV 187ml), 관상동맥 협착 없음. 장기 생존률 증가 약제로 틀린 것? ①캅토프릴 ②비소프로롤 ③로수바스타틴 ④스피로노락톤 ⑤사쿠비트릴/발사르탄 답:③ (HFrEF mortality 감소: ACEi/ARB, BB, MRA, ivabradine, ARNI; CCB는 오히려 증가, HF에서 statin 효과 X)
+HFrEF(EF≤40%) 18pま17ま: (1) ACEi or ARB (2) BB(bisoprolol, carvedilol, metoprolol 3가지만 효과; pulmonary edema 심한 환자 사용 X) (3) MRA(spironolactone) 반드시 암기. Hydralazine-nitrates도 mortality 감소. (4) Ivabradine: SA node funny channel 억제, HR만 감소(수축력 감소 없음), mortality 감소, BB 써도 HR 높을 때. (5) Digoxin: mortality 개선 효과 없음, intoxication, therapeutic range 좁음. (6) CCB: negative inotropic, 절대 쓰지 않음, mortality 증가. MI 아닌 HF에서 statin 효과 X. ARNI(sacubitril/valsartan, LCZ696): ACEi/ARB 대체, ACEi 대비 사망률 20% 감소. Diuretics, digoxin은 mortality 변화 X.
+48: 65세 남자 3년 전부터 숨참, 50갑년 흡연, 100m 걷기 힘듦, PND 없음, 호흡음 감소, 거품소리 없음, 정강이 오목부종, 심초음파 RV 비대·폐동맥고혈압. 진단? ①급성 심근염 ②확장성 심근병증 ③비후성 심근병증 ④폐성심(Cor pulmonale) ⑤만성 폐혈전색전증 답:④ (chronic lung disease + PH + RV 변화 = cor pulmonale; Tx는 lung 질환 치료)
+2017 3Q 37: EF 30% 증상 있는 HF 일반 치료로 틀린 것? ①전부하 감소, 후부하 증가시키는 치료가 효과적 ②hydralazine+nitrates 생존률 개선 ③ivabradine 수축력 감소 없이 HR만 감소 ④ICD로 급성 심장사 예방 ⑤정상 동리듬, QRS≥150ms LBBB면 CRT 답:① (preload↓, afterload↓ 모두 줄여야)
+38: HFpEF 보이는 질환? ①승모판 역류 ②DCMP ③만성 MI ④알코올성 CMP ⑤심장 아밀로이드증 답:⑤ (HFpEF: HCM, RCM(amyloid 침착, 확장 장애))
+2016 40: 50세 여자, LVEDD 60mm, EF 35% → ②확장 심근병증. DCMP: LV 확장, 벽 얇음, EF 감소 systolic failure, functional MR, CAD 정상인데 심장 커져 있으면 DCM.
+41: 정상 동리듬(non-LBBB), HR 70, QRS 120ms, Cr·전해질 정상, bisoprolol+ramipril+furosemide 복용 중. 추가로 생존률 증가 치료? ①디곡신 ②나이트레이트 ③스피로노락톤 ④ARB 추가 ⑤CRT 답:3 (ACEi+ARB 병용 금지; CRT는 LBBB·QRS≥150 필요)
+HFrEF에서 쓰면 안 되는 약 16Pま: thiazolidinediones, NSAIDs/COX-2, diltiazem/verapamil, ARB+ACEI 병용.
+Therapeutic algorithm HFrEF: ACEI & BB → 지속 시 MRA → ARB/ARNI → ivabradine → CRT(QRS duration 증가) → heart transplantation.
+46(2016): HFpEF 보이는 질환? ①제한 심근병증 ②확장 ③MR ④급성 MI ⑤알코올성 답:①
+ADHF 17pま: class IV, dyspnea·pul. congestion 심함; 원인 파악·원인치료. 1) Volume management: IV loop diuretics(furosemide) ± thiazide 2) Vasodilators: IV nitrates, nitroprusside, hydralazine, ACEI, ARB(혈압 괜찮아야, BP~100), nesiritide, serelaxin 3) Inotropes: dobutamine(BP 90~100), milrinone, levosimendan, digoxin, omecamtiv mecarbil 4) Neurohormonal antagonists: rolofylline, tolvaptan(V2 antagonist, free water). Cardiorenal syndrome → 투석.
+Etiology HF: 60-75% CAD(HTN), 20-30% non-ischemic DCM. NYHA class IV 예후 나쁨(1년 30-40%, 5년 60-70% 사망). LV remodeling: 교감·RAAS, LVEDV 증가, 벽 얇아짐, dilation → afterload↑ → SV↓, 예후 악화.
+2015 75: 회복 후 처치 맞는 것? ①절대안정 ②BB, aldosterone antagonist, digitalis 생존율 증가 ③ACEi/ARB HFrEF 금기 ④ivabradine negative inotropic ⑤EF≤35%, 넓은 QRS(LBBB) → CRT 도움 답:5
+CRT: lead 3개(RA, RV, LV via coronary sinus), QRS widening = desynchronization. ICD: SCD(대부분 VF) 예방, lead RV.
+(문서 끝. 총 3부)
