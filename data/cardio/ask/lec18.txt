@@ -1,0 +1,2681 @@
+허혈성 심질환 III (2026/09/22)
+시험관련 공지는 다음과 같습니다.
+1. 반드시 써야하는 약제 4종, coronary angiography를 반드시 해야하는 경우는 꼭 출제한다고 하셨고
+2. 시험은 최대한 쉽게 출제한다고 하셨습니다. (사례형이라고 하셨습니다. 케이스보고 판단하는 문제인 것 같습니다.)
+3. 또한 추가된 슬라이드는 시험에 출제하지 않는다고 하셨으니
+학습에 참고바랍니다!
+<검안목록>
+p.4 내용보충
+p.6 concave, convex 설명추가, 글씨 두께 변경
+p.7 설명추가
+p.12 troponin 설명추가
+p.15 26검안 추가
+p.20 설명 보충
+p.24 26p 추가
+p.26 설명추가
+p.29, p.34, p.36 회색글씨 검정으로 전환
+p.30 26검안 추가 / p.56, 81, 100 기출문제 답 수정 및 해설
+<ST-segment Elevation Myocardial Infarction(STEMI)>
+1. Pathophysiology
+2. Clinical Presentation
+3. Physical Finding
+4. Laboratory findings
+5. Definition & Universal Classification of MI
+6. Complications of AMI
+7. Drug Therapy for STEMI
+8. Reperfusion Tx for Pts with STEMI
+1) Fibrinolysis
+2) Percutaneous Coronary Intervention
+기출문제
+<ST-segment Elevation Myocardial Infarction(STEMI)>
+0. Acute coronary syndrome의 진단
+26pf) ACS = UA + MI(NSTEMI, STEMI) + SCD.
+UA와 NSTEMI는 pathophysiology·treatment strategy가 비슷
+→ 묶어서 NSTE-ACS로 따로 분류(지난 시간), 오늘은 STEMI.
+- ECG와 바이오마커를 검사하여 ECG 상 ST 상승이 보이고 바이오마커가 양성이면 STEMII로 진단.
+Presentation: ischemic discomfort(chest pain)를 주소로 내원한 환자
+26pf) 과거엔 chest pain이라 했으나 2012년부터 ischemic discomfort(chest discomfort)로 용어 변경.
+non-specific한 chest discomfort도 IHD의 주요 증상으로 봐야 함 (흉통 → 흉부 불쾌감).
+→ history taking, physical examination을 통해 clinical probability를 확인
+→ working Dx.(= 잠정적 진단, tentative diagnosis); acute coronary syndrome으로 진단
+- 왼쪽 사진 : 혈관 내강의 non-obstructive(partially obstructive) thrombus (autopsy) → subendocardial infarction → 과거 non-Q MI = NSTEMI
+- 오른쪽 사진 : otally occlusive thrombus → endocardium~epicardium 전층(transmural) infarction → 과거 pathologic Q를 반드시 남긴다 하여 Q wave MI = STEMI
+26pf) ACS의 pathophysiology 근간 = non-obstructive든 totally obstructive든 atherosclerotic plaque 위에 결부된 pathology에 의한 thrombosis formation. 이 thrombosis가 main pathophysiology.
+- 과거에는 Transmural infarct & pathologic Q wave가 생긴다 하여 STEMI를 Q wave MI(transmural MI)라고 하기도 하였는데 Q wave가 생기지 않는 경우도 있어서 현재는 Q wave MI라고 부르지 않는다.
+→ ECG; ST elevation 여부 확인
+26pf) ACS 환자 내원 시 가장 먼저 시행할 객관적 검사 = 12-lead rest ECG. 광범위한 myocardial injury를 시사하는 ST elevation이 특징적(evolutional change로 나타남). Pathology(biopsy)까지는 시간이 너무 걸리고 못 할 수도 있어 transmural 여부를 알 수 없음 → 그냥 STEMI라 부르기로 분류한 것이다.
+- biopsy 전에는 transmural인지 아닌지 모른다.
+- non Q MI(NQMI) : ST elevation이 없거나 depression되고 T wave 변화만 있다
+→ Biochemical marker : myocardiac injury유무를 확인하기
+- myocardial injury가 없으면 unstable angina, 있으면 NSTEMI
+→ final Dx. : 3가지로 진단을 내린다. (Unstable angina, No ST elevation MI, ST elevaton MI)
+26pま 아래 두가지의 차이는 반드시 알고 있어야 한다고 하셨습니다.
+NSTE-ACS : total occlusion이어도 collateral이 있고, main pathophysiology가 subtotal thrombotic occlusion → 더 커져 완전히 막히는 것을 예방하기 위한 antithrombotic Tx. (antiplatelet + anticoagulation).
+STEMI : 완전히 막힌 상태 → vessel patency의 prompt restoration이 필요 → 위험에 처한 myocardium을 하나라도 빨리 살려(myocardial salvage) outcome 개선 → reperfusion Tx.가 추가됨.
+= NSTE-ACS와 STEMI 치료의 차이점
+1. Pathophysiology
+1) STEMI의 발생 – 일반적 상황
+- 기존의 atherosclerosis에 의해 좁아진 coronary a.에 thrombotic occlusion이 생겨
+coronary blood flow가 급감 내지 차단되는 상황에서 발생한다.
+23) total thrombotic occlusion에 의한 myocardial necrosis가 벌어진 상황.
+교수님 曰: atherosclerosis와 vulnerable plaque 등에 의해 취약한 동맥경화 관이다.
+rupture, dissection, ulceration 등에 취약한 상태이다.
+√ Mural thrombi → Coronary a. (total) occlusion → MI
+- coronary a. thrombus : pre-existing atherosclerotic plaque의 fissure, erosion, rupture 같은 pathologic change로 인해 thrombus 발생 → 완전히 틀어막고 벽에 꽉 찬 상태 = 벽재혈전(mural thrombi) → coronary a. occlusion → 혈류 급감·차단 → MI 발생
+혈관 손상이 있는 곳에서 fissure, rupture가 일어나 Mural thrombus 형태로 나타남. 여기에 Fibrin이 들러붙고 coronary a.를 막게 되어 결국에는 MI를 유발하게 된다. (정상 상피와 plaque의 cap이 만나는 부분인 ‘shoulder’에서 잘 발생)
+pf) atherosclerotic plaque 위에 plaque가 destruction, rupture되거나 ulceration, erosion, fissuring이 오고 그것이 destruction 되면서 그 위에 thrombus가 형성되는데 이것을 mural thrombi라고 한다. 그리고 이것이 coronary a.를 total occlusion 하게 되고 이로 인해 MI가 오게 된다.
+첫 번째 시간에 다뤘던 다이아그램의 교집합 부분, 그 3가지가 모두 문제가 될 수 있다는 것. 교집합 부분은 모두 ACS가 발생할 수 있는 자리이다. (spasm, inflammation, congenital anomaly)
+- vulnerable plaque : lipid core가 많거나 fibrous cap이 많은 것, smooth m. cell이 부족한 경우,
+extracellular matrix가 부족한 경우.
+- thrombogenesis가 증가된 상황에서 잘 발생
+2) STEMI의 발생 - 흔치 않은 경우
+- Coronary embolization
+- Congenital abnormalities
+- Coronary spasm
+- Systemic ds. (Particularly inflammatory) : sepsis = ischemic imbalance를 일으켜 secondary MI
+√ Increased risk of developing AMI
+- Patients with multiple coronary risk factors
+- Patients with Unstable angina
+- Medical conditions such as
+∙ Hypercoagulability
+∙ Collagen vascular ds.
+∙ Cocaine abuse
+∙ Intracardiac thrombi or masses - 떨어져 나가서 cardiac embolization 유발
+<Pathophysiology에 따른 STEMI medication Tx. 정리>
+☆ UA/NSTEMI와 다르게 STEMI에서는 fibrinolytic TX.가 추가됩니다.
+Pathophysiology
+Medication Tx
+Atherosclerosis → 좁아진 Coronary a.
+Anti-ischemic Tx. : NTG
+Vascular injury → platelet 부착 및 응집
+Anti-platelet Tx. : Aspirin, Clopidogrel
+Vascular injury → Thrombi 생성
+Anti-Coagulants Tx: Heparin, Enoxaparin
+Thrombi 에 Fibrin이 들러붙음
+Fibrinolytic Tx. : tPA, streptokinase
+심장 부담을 줄여주자
+β blocker, ACEI, CCB
+형성된 Plaque를 안정화시켜주자
+Statin
+2. Clinical Presentation
+1) Pain : Very severe, deep & visceral 16Pま
+→ 묵직한 & 숨을 못 쉬는 & 데굴데굴 구르는 극심한 형태의 통증(압통, 방사통)
+23) pain은 chronic stable angina에서 봤던 typical한 anginal pain과 site, radiation 양상, nature 등이 거의 유사한데, 그 정도가 very severe하고 deep & visceral 하다. 그리고 지속시간이 길고 특별하게 palliative method가 없다. 즉, 극심하고 잘 조절되지 않는다.
+Stable angina에서 볼 수 없었던 통증, termporal pattern도 prolong되고 very severe
+- Site : central portion of chest &/or epigastrium
+→ inf. wall MI가 있을 경우 Epigastrium에 잘 나타남
+- Nature : heavy, squeezing, crushing, stabbing or burning
+- Radiates to the arm, abdomen, back, lower jaw, neck
+→팔, 배, 등 (배꼽 위로 올라가지 않음) & 아래턱, 목 (눈썹 위로 올라가지 않는 통증)
+26pf) site·nature·radiation은 CSA의 typical anginal pain과 대동소이함.
+√ 17Pま 18Pま Acute, severe chest pain이 나타날 수 있는 다른 질환과의 감별진단
+- Acute pericarditis (뒤에서 다룹니다)
+: ECG에서 ST elevation이 concave한 형태로 나타남 (convex 형태인 STEMI와 다른 점), 체위 변화나 호흡에 따라 통증의 정도가 달라짐
+26검안) convex: 찐빵처럼 볼록함, concave: 살짝 꺼진 오목한 형태
+- Aortic dissection
+: 도끼로 등을 찍는 듯한 심각한 chest/back 통증 : 대동맥 내막이 찢어졌기 때문. MI와 비슷한 임상양상을 보이므로 감별이 필요하다. & MI보다 통증의 지속이 길다 & AR murmur & mediastinal widening 등
+- GI disorder
+: chest discomfort는 epigastrium까지 나타날 수 있음
+ex) GB disease(gallbladder), esophageal ds.(achalasia, DES) 등. diffuse esophageal spasm, achalasia와 같은 esophageal motility disorder, GERD, peptic ulcer
+: esophageal manometry 등의 방법을 사용하여 감별해야 하는 경우도 있다
+- Pulmonary embolism
+: abruptly developed unexplained dyspnea의 흔한 원인, pulmonary a. 가 pulmonary infarct가 생긴 곳에 국한된 통증
+- Costochondritis
+: Costochondritis(Tietze syndrome) = 근골격계 통증.
+position change에 의해 통증이 악화되거나 완화됨, Palpation 시 통증이 심해짐
+- Tension pneumothorax
+: Pleural space로 공기가 들어가기만 하고(check valve) 못 나옴 → 폐 압박, 기흉 확장 → acute chest pain 발생
+Pleura에 구멍이 나서 공기가 들어가 빠져나오지 않는 것, tactile fremitus 감소, hyperresonance 보임
+2) Other less common presentation
+- Sudden onset breathlessness(dyspnea) → pulmonary edema, congestion air hunger를 호소 (숨이 안 쉬어져요..)
+- Sudden loss of consciousness, a confusional state 의식저하 → shock 같은 경우
+- Sensation of Profound weakness 극심한 전신 쇠약감(cardiac output 감소하면서 circulating collapse 오기 때문)
+- Arrhythmia 부정맥
+- Evidence of peripheral embolism LV thrombi가 생긴 후 떨어져 나갈 수 있기 때문
+- Unexplained drop of BP : pump failure과 관련
+23) 결국 이런 것들은 transient ischemic heart failure에 의한 것.
+3. Physical Finding 17Pま
+26초) 쭉 언급하셨습니다.
+1) Anxious & restless, pallor, perspiration, coolness of extremities 19Pま
+- 환자의 sympathetic tone↑, O2 demand↑, CO↓, Perfusion↓ 때문
+- peripheral hypoperfusion 상태가 되어 pallor, 사지 차가워짐.
+- 차갑고 축축하고 창백해짐. 매우 불안, 차갑고 축축한 사지, 진땀, 창백 → acute critically ill-looking appearance.
+2) Abnormal periapical systolic pulsation
+- LV systolic 때, PMI(point of maximal impurse; heart의 apex 부분)가 dyskinetic bulging을 함으로써, systolic 때 시진을 했을 때 PMI가 훨씬 더 넓어보이고 left downward displacement가 있으면서 확대되어 보이는 것.
+즉, LV dilatation heart failure를 의미.
+- 비정상적인 ant. wall or apex infarction 시 apical dyskinesia 있을 경우에 dyskinetic bulging(바깥쪽으로 팽대) 관찰 가능 (apical aneurysm)
+→ 정상적으로는 midclaviular line과 4,5th intercostal space의 교점에 위치하는데 (nipple 위치)
+3) Signs of ventricular dysfunction
+- S3, S4 gallop (특히, LV dysfunction)ま
+26pf) MI → ventricular stiffness↑ → diastole가 원활치 않음 → S3·S4 gallop발생
+= early ventricular dysfunction의 증거
+- intensity of S1 ↓
+- Paradoxical splitting of S₂ (P2A2) 16Pま
+→ 정상적으로는 AV가 먼저 닫힌 후 PV가 닫혀야 하지만 LV systolic function이 떨어져 있어
+Ejection time 길어지며 AV보다 PV가 먼저 닫히는 현상; A2와 P2 순서 역전 (청진 가능)
+→ LV dysfunction을 의미
+4) Transient apical systolic murmur
+- ischemic MR 시 apical systolic murmur 또는 pansystolic murmur
+(21’에는 ischemic MI라고 말씀하셨습니다.) (mitral regurgitation 16Pま)
+: papillary m. dysfunction or rupture, chordae tendinae의 rupture 등이 원인이 됨
+5) Pericardial friction rub
+- transmural ischemia이기 때문에 pericarditis가 올 수 있다.
+; 원래 부드럽게 심장을 싸고 보호해야 하는데 visceral pericardium과 parietal pericardium의 염증에 따른 마찰로 인해 발생하는 소리 (귀 뒤 머리카락이 비벼지는 바스락 거리는 소리).
+보통 Acute pericarditis의 소견이지만, 이와는 또 다른 transmural pericarditis가 MI의 complicaton으로 나타날 수 있음 → pericardial friction rub 발생
+6) ↓Carotid pulse : LV dysfunction (CO↓의미)
+26pf) = 혈압이 떨어졌다는 의미.
+7) Jugular venous distension
+- LV Failure에 의해 동반된 secondary RV Failure (CVP가 증가되어)
+8) ↑Body temperature (38°C 이상)
+- non-specific inflammatory response, tissue necrosis 등으로 인한 것
+9) Variable arterial pressure
+- Lt. ventricular dysfunction(LVF)으로 인해 혈압이 들쭉날쭉함
+4. Laboratory findings
+1) MI progresses through the temporal stages
+- Acute (first few hours ~ 7 days) 첫 주
+- Healing (7 days ~ 28 days) 한 달 이내
+- Healed (29 days ~) 한 달 이후
+pf) 논문이나 책마다 다 다를 수 있음 ex) acute를 24시간, subacute를 28일, 1달 지나면 chronic 등등
+2) Lab Tests of value in confirming the Dx. 22,23ま
+→ ECG, Serum biomarker, Cardiac imaging, nonspecific indices of tissue necrosis & inflammation
+26pf) 진단에서 가장 중요한 건 ECG(non-invasive)이고 serum biomarker로 myocardial injury를 확인할 수 있다. cardiac imaging은 뒤 universal definition에서 myocardial ischemia의 evidence를 확증하는 데 들어가므로 상당히 중요한 modality이고, 그 외 tissue necrosis 및 inflammation의 non-specific index 이다.
+23) Cardiac imaging에서 m/c 툴은 echocardiography
+(1) Electrocardiogram 17ま大王ま23Pま,25Pま26Pま
+① ST-segment elevation; 특징적인 소견
+- transmural myocardial injury를 시사하는 소견
+- AMI 초기에 IRA(Infarct-Related Artery)의 total occlusion으로 인해 나타남
+- 심근세포의 repolarization에 문제가 생긴 것
+② Evolutional change of EKG 위에서부터 순서대로
+① Hyperacute T wave (tented T) - stage 1 : 좌우대칭인 경우가 많다!
+**다른 질환의 secondary T change는 비대칭인 경우 많음
+② t wave가 커지면서 j point가 따라 올라가면서 ST elevation 발생 - stage 2
+③ ST elevation으로 plateau 형성 후 내려오면서 이후 ST가 다시 내려오면서(정상화되며)T inversion - stage 3 (evolutional change)
+- Abnormal (Fixed, Pathologic) Q wave (width : 0.08 sec 이상 & depth : R wave에 비해 1/3~1/4 이상)
+26pf) 폭 0.04초(0.08초 이상으로도 정의), 깊이 R wave의 1/3 이상(1/4로 정의하기도)
+→ "1/3 이상" 정도로 알면 됨.
+→ Q wave는 septal depolarization으로 인해 나타남, infarct territory에 위와 같은 변화가 생긴다.
+→ 따라서 어느 부위에 생겼는지 알 수 있음
+③ Infarct territory 20, 23ま22Pま25Pま★20Pま“시험문제 출제” (ECG 주고 Infarct territory 물어보는 문제 출제)
+- inferior wall MI: right coronary a.
+- anterior wall MI: LAD
+- lateral wall MI: left circumflex a. , Rt. coronary a.
+26pf) Lat. wall의 IRA는 LCX 또는 RCA: RCA dominant인 경우 posterolateral br.가 RCA에서 나오므로 RCA일 수도 있음.
+ⅰ. Apicoseptum : V1-V2 or V1-V3
+ⅱ. Anterior wall : V1-V4 특히 V3-V4를 involve
+ⅲ. Lateral wall : I, aVL, V5-V6 / high lateral MI: V5-V6 (Lt. circumflex a. 중에서도 prox br. or diagonal br.)
+ⅳ. Inferior wall : II, III, aVF 18ま17ま19Pま 21ま
+26pf) II, III, aVF 변화는 posterior wall MI라고도 하지만 inferior wall MI라 부름.
+- 여기에 ST elevation + 원인 모를 hypotension → 반드시 RV infarction을 의심하고 Rt. precordial lead 검사
+ⅴ. Posterior wall: Reciprocal change in V1 (mirror image) ま17Pま18Pま19Pま22Pま23Pま25Pま
+- 정상 V1 : small R
+26pf) 심장 뒷벽(post. wall)은 표준 12유도로 직접 못 본다. 그래서 등쪽에 V7~V9를 붙이면 뒷벽 MI의 ST elevation, Q wave가 정상적으로 보임.
+V7~V9를 안 찍었으면, 뒷벽의 반대편인 V1에서 거울상(reciprocal change) 으로 판단한다.
+이때 거울상이기 때문에 전부 뒤집혀서 보임:
+뒷벽의 pathologic Q(아래로 파임) → V1에서는 tall R(위로 솟음)
+뒷벽의 ST elevation → V1에서는 ST depression
+∴ V1에 tall R + ST depression이 있으면 post. wall MI를 의심.
+- Reciprocal change in V1: tall R(←abnormal Q )+ ST depression/elevation
+→ Post. wall MI를 의심해봐야 함
+→ post. lead (V7-V9)에서 ST elevation → Post. MI 확인.
+26pf) V1에서 Tall R을 나타내는 질환 : RVH, counterclockwise rotation, left bundle branch block
+이런게 있다 알고있으면 됩니다!
+cf) V1에서 tall R을 보이는 경우는 어떤 경우인가? (4가지) 17Pま18Pま
+- post. wall MI, counterclockwise rotation, RBBB, RVH
+26초) 올해는 LBBB라고 말씀하셨으나 찾아보니 교과서·작년 학습부 기준 RBBB입니다...
+26pf) V1~V4 MI(apical septum + ant. wall)의 reciprocal change는 II, III, aVF에 ST depression으로 나타남
+∵ 전류 방향이 반대이므로 lead 쪽으로 전류가 오면 올라가고, 멀어지면 내려가게 ECG가 설계돼 있음.
+- V3,4,5 쪽으로 갈수록 R wave가 줄어드는 양상
+ⅵ. RV infartion : V3R, V4R에서 ST elevation 확인. 25ま
+① II, III, aVF에 ST-elevation 보여서 inf. wall MI 있을 때 23ま
+② 혹은 이유없이 hypotension 있으면 의심
+→ right precordial lead- 우흉부유도 심전도 (V3R, V4R)를 확인한다.
+25,26pf) ①일 경우 왜 의심? → Inf. wall MI의 IRA = RCA인데, RV free wall에 피를 공급하는 RV branch가 RCA mid portion에서 분지함 → RCA total occlusion 시 RV branch도 막혀 RV infarction이 동반될 가능성이 많음
+→ V3R·V4R(왼쪽 chest lead와 대칭 위치) 촬영.
++) V1-V6라면 extensive MI라고 생각해볼 수 있음
+(2) Blood test - Serum Cardiac Biomarker 王ま 20ま 22Pま23Pま
+① CK-MB, TnT/TnI가 specificity가 좋기 때문에 주로 사용된다. ま
+26pf) 1970~90년대까지 myoglobin, LDH, AST(간의 대표 효소) 등을 검사했으나 Non-specific 하여 요새 사용 안 함
+② Specificity : TnI > TnT > CK-MB 19ま|
+26초) "troponin이 CK-MB보다 more specific"까지만 언급하시고 TnI vs TnT 순위는 언급없으셨습니다.
+③ Cardiac Biomarkers in STEMI
+- reperfusion (점선; 심근 효소 wash outま) 상태에서 peak와 normalization이 일찍 나타남
+ⅰ. CK-MB – 참고치의 3~4배까지 상승
+심근뿐만 아니라 뇌에도 있는 enzyme, but 주로 심근
+- 여러 종류의 CK isoform 中 CK-MB가 cardiac specificity가 좋음
+26pf) CK isoenzyme 3개 : CK-BB, MB, MM
+이 중 그 안에도 isoform 있으나 CK-MB가 cardiac specific하다. 단 골격근/뇌 등 다른 장기에도 있어 specificity가 떨어질 수 있어서 요즘은 cardiac specific troponin 사용.
+myoglobin은 damgage후 2시간이면 혈중에 노출되는 가장 빠른 biomarker였음.
+- damage 받은 후 3~6시간 내에 상승
+- peak time: 12시간~24시간
+- normalization: 3~4일(48~72시간 )
+ⅱ. TnT(binding 도움)/TnI(binding 방해)
+– 참고치의 50배까지도 상승
+골격근에도 있으나 면역학적으로 다른 단백질이기 때문에 면역학적 검사로 구분이 가능
+예전에는 high sensitivity하지 못해서 검출만 된다면 myocardiac necrosis의 증거였음
+최근에는 정상인에서도 소량 검출이 되기도 하므로 cut off value가 정해져 있음
+- myofibril의 myosin·actin이 sliding하며 수축·이완하고, 거기에 tropomyosin이 있고 troponin complex(T·I·C)가 붙어 있음.
+- T = tropomyosin과 결합(binding triggering)
+- I = inhibitory(결합 방해)
+- C = 칼슘과 관련
+troponin C는 심근 특이성이 없으므로 검사하지 않고 T, I만 검사함
+26pf) 95%는 myo-filament와 complex를 형성, 5%는 cytoplasm에 free 형태로 존재. 빠르면 damage 2~3h 후부터 free form(5%)이 급격히 방출, 이후 bound form(95%)이 서서히 방출.
+- troponin은 damage 받은 후 3-6시간 내에 상승
+- peak time: 12~24(~48)시간
+; myocardial necrosis가 진행되면서 complex가 유리되면서 peak.
+높이는 infarction의 사이즈, necrosis 정도에 따라 달라짐.
+- 상승의 지속 : 10일(TnI), 14일(TnT)
+∴ CK-MB가 정상치여도 TnT, TnI 상승돼있으면 MI로 진단 가능
+cardiac specific하다.
+troponin complex = myofilament + troponin
+근육 수축의 역할을 담당.
+TnT: tropomyosin과 결합. / TnI: actin, myosin 결합 방해.
+정상인의 serum에는 거의 발견되지 않아 TnT는 0.14ug/ml, TnI는 0.06ug/ml보다 높으면 문제로 인식
+TnI는 심근에만 존재하는데 비해 TnT는 골격근에 존재하기도 해서 TnI의 specificity가 더 높다.
+; 다른 이유로 증가할 수 있지만 MI에 비해 소폭 증가.
+ischemic damage가 아니더라도 증가 가능.
+정상 상한치 99백분위수보다 증가된 경우(아주미미한 양) -> positive
+25pf) 요즘은 검사법이 좋아져서 기준치가 더 낮아짐, 시험에서는 기준치 제시해줄 것이다,
+- troponin이 CK에 비해 더 느리게 peak 찍고 상승의 지속을 갖다 Normalize 된다는 특징을 Acute MI 진단에 이용 가능 19Pま
+예) 혈액 검사시 TnT/TnI 수치가 상승 되어 있는데 CK-MB 수치가 낮은 상태라면
+3일 이상 된 acute MI & 7일 이상 된 Recent MI 의심
+→ acute MI는 7일 이내에 발생한 경우를 말함
+25pf) Troponin은 처음에 free form(전체양의 5%)으로 있던 애들이 쏟아져 나오고, 결합되어 있던 나머지 95% 때문에 깨지더라도 서서히 normalize.
+시험에 내지는 않음, 국시에 나올수도 있으니 강조하는 것!
+21Pま20Pま18ま즉, TnT 또는 TnI가 증상 발생 후 Interval을 두고 찾아온 환자의 MI 진단에 도움이 된다
+26초) 다른 원인에 의해서도 troponin이 증가하는 경우에 대해 알고 있으라고 하셨습니다. 빈맥, CHF,
+severe HTN(hypertensive emergency), systemic inflammation·myocarditis·pericarditis, stress CMP, structural heart ds.(AS), aortic dissection, coronary spasm, cardiac procedure, infiltrative ds.(sarcoidosis, amyloidosis).등 표의 좌측 내용 한번씩 쭉 읽어주셨습니다. 이 표는 2012년(Harrison) 것으로 이후 분류가 많이 바뀌었고 중요하진 않다고 하셨습니다.
+26pf) stress CMP의 Takotsubo는 일본의 문어잡는 통발로 apex bulging을 표현하기 위해 사용된 용어
+☑ MI가 아닌데 Cardiac troponin이 상승하는 경우 – MI 때보다 미미하게 증가해서 구분 가능하다
+1) cardiac
+- tachyarrhythmia
+- congestive heart failure
+- stress cardiomyopathy (Tako-tsubo cardiomyopathy)
+: DCMP의 일종으로 Apex가 dyskinetic해져 ballooning되어 문어 잡는 통발(Tako-tsubo)처럼 보임,
+stress가 해소되면 reversible함
+- 그 외, infection, aortic dissection, coronary spasm, cardiac procedure,
+infiltrative disease(amyloidosis, sarcoidosis 등)
+2) non-cardiac or systemic
+- renal failure / sepsis, shock 등 / Rhabdomyolysis
+26pf) pulmonary embolism, cardiac contusion, trauma, 감전, thyroidism, toxicity, renal failure, CRF언급하셨습니다.
+26초) 새로 보강된 슬라이드 2장입니다. "여러분들한테 알려주는 것"이라고만 하시고 시험출제 안한다고 하셨으니 관심있으신 분들은 읽어보시면 좋을 것 같습니다.
+26pf) 과거(old test)의 검출 한계
+: cTnT 0.1 ng/mL = 100 ng/L, cTnI 0.03 ng/mL = 30 ng/L (교수님이 단위를 ng/L로 환산해 말씀하신 듯 합니다..).
+- 요즘은 전부 hs(high-sensitivity) 검사. 주요 제조사는 3곳. (hs-cTnI: Siemens, Abbott / hs-cTnT: Roche 단독)
+→ 전 세계 기관이 같은 것을 쓰므로 TnT는 기관별 차이가 없음. TnI는 회사별·성별 차이가 있어 해당 기관의 검사 수치를 정확히 참고해야 함.
+- hs-cTn의 LoD(limit of detection)는 1~5 ng/L → 과거 100 ng/L에서 1 ng/L까지 → 약 10~100배 정밀·민감해짐.
+- 99th percentile = URL(upper reference limit): 100명 중 99명이 갖는 수치가 아닌 1명만 갖는 높은 수치를 이상으로 정함(변이계수 10% 이내 기준). 이것이 cut-off value.
+- 제조사 자료로 본 99th percentile
+: hs-cTnT 여 <14, 남 <22 ng/L (남>여 ∵ 근육량 많은 것으로 보임)
+: hs-cTnI 여 ≤15, 남 ≤20 ng/L
+→ 대략 "여 14~15, 남 20~22 ng/L"로 알고 접근하면 됨.
+- 올 8월 5th universal definition에서 sex-specific cut-off를 정함 → 여성에서 MI detection 정확도 증가, underdiagnosis 저하가 목적으로 제안됨.
+26초) 시험에는 안낸다고 하셨습니다.
+26pf)
+- 지난 시간 NSTEMI vs UA를 myocardial injury 유무로 구별한다고 했는데, 그것을 어떻게 진단(rule in/out)하는지 보여주는 flow chart.
+- ESC가 2015년 제안, Circulation 2016 게재. 연구자·의사마다 밑의 수치는 조금씩 다름.
+- rule out = 진단 배제 / rule in = MI로 진단 / 중간 회색지대 = observe.
+- Acute chest pain(ischemic discomfort)으로 내원 → ST elevation 있으면 STEMI로 치료
+→ 없으면 NSTE-ACS에서 injury 유무 판단.
+- 증상 발생 3h 이후 내원했는데 0h hs-cTn이 LoD 미만(A: hs-cTnT Roche 5, hs-cTnI Abbott 2 ng/L = 정상인 수준) → troponin은 2~3h면 오르기 시작하므로 MI 아님 → rule out → UA 가능성.
+26검안) 수치가 어느정도 오른상태면 변화량(델타값)이 중요하다. 변화량이 없으면 p.13 표에서 나온 질환들 같이 chronic한 상태이다. acute coronary syndrome을 진단하려고 하는 거기 때문에 델타값이 크지 않으면 rule out 할 수 있다.
+- 3h 이내 내원 등('No'): 0h 값이 B 미만(hs-cTnT 12, hs-cTnI 5)이면서 1h delta가 C 미만(3, 2) → rule out.
+- 처음부터 D(52) 이상이거나 delta가 E(5, 6) 이상 → rule in → NSTEMI로 진단.
+- ∴ 절대값 = myocardial injury 유무, delta 값 = acute injury vs chronic injury(지속적으로 올라 있는 condition들) 구별의 clue → rise and fall이 중요. 수치를 외울 게 아니라 "처음부터 cut-off의 2~3배 확실히 높고 delta도 크면 acute myocardial injury"로 이해할 것.
+26초) LoD 표의 개별 수치는 읽지 않으셨습니다
+(3) Cardiac imaging – Echocardiography 23Pま
+26pf) 진단에 도움 + acute chest pain 질환들과의 D/D + MI 뒤에 나오는 mechanical Cx. 4가지의 발생 유무를 확인할 수 있는 중요한 diagnostic modality.
+① Wall motion abnormality; 특히 akinesia, dyskinesia
+→ WMA로 MI의 infarct territory 확인
+② D/Dx. with ds. with severe chest pain or Cx. 18Pま
+ⅰ. Acute aortic dissection
+: aortic regurgitation과 함께 ascending aorta dilatation, intimal flap이 확인되면 acute aortic dissection
+ⅱ. Pulmonary thromboembolism
+ⅲ. Tension pneumothorax
+ⅳ. MI의 complication (특히 mechanical complication)
+- ventricular septal rupture →2D echo로 봤을 때 LV와 RV 사이 모자이크 패턴 나타남 (communication 확인)
+- Acute MR : pansystolic murmur, LV에서 LA로의 regurgitation volume fraction 확인
+- True or pseudoaneurysm of myocardium 2D Echo로 주로 감별 가능
+③ RV infarction
+RV dilatation, RV의 ejection fraction 감소로 인한 RVE를 관찰, wall motion abnormality, TR관찰 등
+Inf. wall MI가 있을 때 dilation 또는 RV systolic dysfunction, TR 등을 확인해볼 수 있는데 그렇게 되면
+RV infarction을 진단하는 데 도움이 될 것이다.
+④ Quantification of infarct size 정량화
+⑤ Evaluation of systolic Function of non-infarct area
+⑥ Evaluation of global systolic function of LV
+⑦ LV thrombus 유무 → large ant. wall MI가 있었을 때 apex에 잘 생기는 mural LV thrombi를 진단
+26pf) MV로 들어온 피는 바로 aorta로 나가는 게 아니라 대부분 apex까지 갔다가 apex가 꽉 짜주면서 LVOT → AV → aorta로 나감(사각형 그림처럼 바로 나가는 게 아님).
+Ant.(특히 apical) large infarction으로 apical aneurysm이 bulging되면 못 짜줌
+→ apex에 eddy(소용돌이) → 점성 있는 피가 멈칫 돌다가 LV trabeculum에 엉겨붙음 → LV thrombus.
+⑧ Pericardial effusion (pericarditis)
+- 왼쪽 그림 (A): Diastole 상태
+· 빨간 화살표 : 심실사이중격 (IVS)
+- 오른쪽 그림 (B): Systole 상태
+· 정상 소견:
+Systole 때 2가지 특징
+①systolic inward motion(세모 모양으로 apex가 막 부딪히듯이 안쪽으로 다가옴)
+②wall thickening
+· 심실중격이 두꺼워졌으므로 수축하는 중임
+· 노란색 원 안에 화살표 : systolic inward가 아니라 오히려 밖으로 나가는 방향으로 움직임 & 벽의 thinning이 관찰; diastole의 형태유지 (apical akinesia 또는 dyskinesia)
+· 이 경우 apex를 involve한 MI
+· Infarct related a.는 LAD (Ant. wall infarct)
+<Ventricular septal rupture following AMI (2-D Echo)>
+왼쪽 그림 (A): 주황색 원이 LV와 RV 사이 apical septum에 small defect(shunt).
+오른쪽 그림 (B)
+: Turbulent flow가 defect를 통해 Lt. to Rt.로 shunt flow를 만들고 있다. 이 defect가 확인되면 MI 후에 ventricular septal rupture가 Cx.로 온 것을 알 수 있다.
+medical treatment는 즉각적인 수술.
+5. Definition and Universal classification of MI
+1) Definition of Myocardial Infarction
+26pf) MI 정의의 연혁
+- MI 정의는 전 세계 심장학자들이 모여 규정하는 것이라 변화가 많았음.
+① 최초 정의는 WHO 1959년 : myocardial necrosis가 반드시 있어야 하고, 증상 + ECG 변화만으로 진단하던 시절(specific cardiac biomarker가 없어 진단기준에 못 넣음).
+② 1970년대 cardiac enzyme(당시엔 biomarker란 용어도 없음)의 증가가 necrosis를 증명
+→ 진단기준에 비로소 myocardial injury 개념이 들어감.
+③ 2012년(14년 전) ESC·ACC·AHA·WHF 4개 단체 공동정의(universal definition/classification) → European Heart Journal 게재, Harrison에 아직 그대로 실려 있음.
+④ 2018년 4th.
+⑤ 지난 8월 말 독일 뮌헨 ESC에서 5th 발표
+(1) Criteria for acute myocardial infarction
+☑ acute MI 정의 26초)빨간 박스 내용 언급하셨습니다.
+26pf) myocardial injury만 있어서는 MI가 아님.
+injury = cTn 상승으로 확인, acute 여부 = delta 값.
+Working Dx. 후 ECG 찍고 바로 cTn 검사 → 올라 있으면 'myocardial injury'로 분류하는 것이지 MI는 아님
+→ 구분할 줄 알아야 함!
+(2012년엔 "꼭 구분해야 한다"고 명시하진 않았지만 "5가지 중 하나에 들어가야 MI"라고 써 놓았고, 2018년에 확실히 구분하자고 정립)
+26Pまtroponin 상승만으로는 myocardial injury이지 MI가 아니며, 둘을 구분할 줄 알아야 한다고 강조하셨습다. 이부분이 굉장히 중요하다고 하셨습니다!
+- 기본 전제: cTn이 99th percentile URL(threshold) 이상 + delta 변화(acute)
++ 아래 5가지 중 하나
+- 즉 기본 전제가 충족되면서 아래의 5가지 myocardial ischemia의 clinical evidence 중 하나를 충족하면
+→ AMI
+<clinical evidence of myocardial ischemia>
+① Ischemic symptom : ACS, MI를 시사하는 prolonged severe chest pain
+② ECG에서 새롭게 생긴 ST-T change 또는 새롭게 생긴 LBBB가 보임
+③ ECG에서 Pathological Q wave가 보임
+④ imaging 검사에서 new loss of viable myocardium or new regional wall motion abnormality 보임
+⑤ angiography나 autopsy에서 intracoronary thrombus 발견
+26초) 표의 아래 부분은 뒤(universal classification)에서 반복되므로 작은 글씨는 볼 필요 없다고 하셨습니다.
+- PCI 연관 MI
+: cTn이 5배 상승(baseline이 정상인 경우)하거나 cTn이 20% 이상 상승(baseline이 올라가 있는 경우)했을 때,
+거기에 추가적으로 symptom, ECG 변화, Angiographic finding, wall motion abnormality가 있는 경우
+→ PCI 직후 생기는 MI에서의 ECG는 Pathologic Q wave가 나타나지 않는데, 이는 q wave 변화가 제일
+늦게 생기기 때문이다.
+- stent thrombosis 연관 MI
+: angiography&autopsy 상에서 양성이어야 하고, cardiac biomarker가 한 번이라도 올랐던 경우
+imaging 검사로 wall motion abnormality 확인이 있을 경우
+즉, cardiac death를 제외하고 나머지는 모두 20pまCardiac biomarker의 양성 소견이 먼저 충족되어야 함!
+☑ prior MI 진단
+① 증상의 유무와 상관없이 pathological Q wave를 보이는 경우
+② viable myocardium의 loss로 fail to contract인 경우
+③ pathological findings of a prior MI
+위의 세 가지 중에 한가지라도 만족하면 진단
+2) Universal Classification of MI
+Type 1~3: myocardial injury 관련 / 4: PCI 관련 / 5: CABG 관련
+(1) Type 1 : Spontaneous myocardial Infarction 25Pま
+→ 전 페이지 AMI 정의의 기본전제(99th percentile URL을 상회하는 myocardial necrosis의 증거 존재)와 clinical evidence of myocardial ischemia 5개 중 ⑤intracoronary thrombus 확인된 경우
+- CAD를 가진 경우가 대부분이나 MINCA(Myocardial infarction with normal coronary artery)도 존재
+- 정량적인 plaque에 rupture, fissure, ulceration, erosion, dissection과 같은 것에 의해서 thrombus가 intracoronary thrombus로 발생하여 coronary blood flow를 급감시키거나 차단시켜서 발생
+- 보통 이야기하는 common pathophysiology로 생긴 MI
+(2) Type 2 : Myocardial infarction secondary to an ischemic imbalance
+→ O2 demand 증가 등에 의한 2차적인 MI
+26pf) atherosclerosis와 관련 없이 O2 supply-demand imbalance로 생기는 것.
+2012년 표에는 'secondary MI'라 쓰지 않고 "ischemic imbalance에 의해 2차적으로 생기는 MI"라고만 되어있음.
+(올해 5th에서 secondary MI로 확실히 정립)
+clinical evidence of myocardial ischemia에서 ⑤intracoronary thrombus가 아닌, ①~④ 중 하나를 만족시키는 경우
+- coronary emboli, coronary spasm, systemic disease 등에 의한 ischemic imbalance로 생긴 secondary MI
+- O2 supply & demand의 mismatch
+(3) Type 3 : Myocardial infarction resulting in death when biomarker values are unavailable
+→ cardiac biomarker의 sample이 안된 상태로 sudden cardiac death로 사망한 경우 autopsy로 확인
+26pf) biomarker 검사할 시간도 없이 환자가 cardiac death(급사)한 경우
+: pre-admission 단계에서 사망해 troponin(injury) 단계는 빠져 있음.
+- 이때 근거로 제시할 수 있는 건 (혹시 찍을 수 있었다면) ECG 뿐 = ischemic ECG나 new LBBB
+- autopsy로는 thrombi가 아니라 myocardial necrosis 확인으로 증명
+cardiac biomarker를 미처 sample을 못했을 수 있어 myocardial ischemia(symptom)와 EKG change만으로 진단
+(4) Type 4a : Myocardial infarction related to percutaneous coronary intervention (PCI)
+26pf) Type 4 = PCI 관련.
+4a: 99th percentile cut-off의 5배 이상 상승(intervention관련) + ischemic 증거 확인.
+4b: stent thrombosis - 5배까지 필요 없고 cut-off만 넘으면 됨. (과거엔 4c도 있었음.)
+→ procedure 도중 major coronary a. 또는 major br.가 막힌 소견 필요 (cut-off 수치로부터 5배 이상 상승)
+(5) Type 4b : Myocardial infarction related to stent thrombosis
+(6) Type 4c: instant restenosis 26초)과거에는 있었다고 하시며 표에는 없지만 언급하셨습니다
+→ 99th percentile URL의 5배 이상 증가한 경우
+(7) Type 5 : Myocardial infarction related to coronary artery bypass grafting (CABG)
+→ 99th percentile URL의 10배 이상 상승(수술 후 48시간 이내)
+(procedure나 수술 중에는 자연스럽게 myocardium을 건들게 되므로)
+26초) 표를 전체적으로 읽어주신 후 형광펜 친 부분들을 추가로 읽어주시면서 이런 부분들이 있다는 정도만 알고 있으라고 하셨습니다. 추가로 Type 1(spontaneous, 가장 중요), 2(secondary), 3(cardiac death), 4(PCI), 5(CABG) 순으로 한 번 더 정리해주셨습니다
+25) 가장 중요한건 type1이고 myocardial necrosis의 증거인 cTn 상승과 clinical evidence of myocardial ischemia 5개 중 하나가 있어야 MI로 진단할 수 있다고 다시 한 번 강조하셨습니다.
+26초) 아래 세장은 추가된 새 슬라이드이며 시험에 출제하지 않을거라고 하셨으니 관심있으신 분들은 읽어보시면 좋을 것 같습니다. (글씨가 작고 배부된 강의안에 넣지 않은 이유는 크게 알 필요가 없어서...라고 하셨습니다)
+26pf) 2018년 4th universal classification (Circulation 2018).
+① plaque disruption에 의한 coronary atherosclerosis와 Type 1 MI의 연관성을 강조
+② 그와 상관없는 O2 supply-demand imbalance를 Type 2로 정의
+③ 가장 중요한 new concept = myocardial infarction과 myocardial injury를 확실히 구분.
+26pf)
+왼쪽 = 2012년 표
+오른쪽 = 2018년 표 : direct myocardial injury(cardiac / systemic)를 따로 아래로 빼고, 그 위에 secondary MI(Type 2)를 일으키는 원인을 supply 감소 / demand 증가로 따로 분리함
+: coronary embolism, coronary spasm, coronary dissection(aortic dissection이 coronary로 propagation된 것), tachy/bradyarrhythmia, severe HTN(hypertensive emergency) 등을 위로 뺌.
+과거에는 이것들이 direct damage 표 안에 통틀어 있던 것
+26초) 시대 변화에 따라 troponin 상승, myocardial injury의 정의가 달라질 수 있다는 것을 보여주려는 것이며 "크게 중요한 건 아니다"라고 하셨습니다.
+26pf) 지난 8월(2026) ESC 뮌헨에서 나온 5th universal definition : 5개로 나누지 말고 3개로 간단히 하자.
+① Primary MI: 과거 spontaneous MI를 개명. 여기에 SCAD(spontaneous coronary a. dissection), vasospasm, embolism까지 포함 이들은 2018년엔 secondary MI(perfusion 감소)의 주요 원인이었고, 그 전엔 direct myocardial damage의 cardiac etiology였던 것들인데, 결국 혈류를 방해하는 것(abrupt closure, flow 급감)은 atherosclerotic plaque와 똑같으므로 따로 분류하지 말고 primary MI에 몽땅 넣자는 것.
+② Secondary MI: O2 supply-demand imbalance에 의한 2차 MI를 아예 secondary MI로 명명.
+③ Procedure-related MI: PCI든 surgery든 procedure 관련 MI로 통합.
+- 이 3개 질병 분류 체계에 ICD-11 코드를 부여 → globally 통계·질병 예방 사업·진단과 치료 구분에 도움.
+Imaging 강조, sex-specific troponin threshold(p.11)로 여성 underdiagnosis 감소.
+∴ 결론: 교과서적으로는 5가지지만 3가지로 바뀌어 가는 추세이고, 과거 secondary MI 원인으로 보던 dissection·spasm·embolism이 atherosclerosis에 더해 primary MI의 원인으로 추가됨.
+6. Complications of AMI 王ま19ま20ま 22Pま23Pま
+1) Cardiogenic shock 17Pま21Pま25Pま
+- mechanical Cx.을 제외하고 순수하게 pump failure(by MI)에 의한 shock
+- mortality 가장 높음
+26pf) cardiogenic shock의 정의는 책마다 다르지만, Harrison은 STEMI 후 cardiogenic shock을 pump failure가 원인인 경우로 한정 → mechanical Cx.에 의해서도 shock이 생길 수 있으나 그건 배제.
+∴ post-MI cardiogenic shock = pump failure에 의한 것에 한한다!
+(1) Pump failure
+- 병원에서 사망하는 STEMI 환자의 early moratlity의 주된 원인. (원내 사망률 40~50%)
+- myocardial contractility의 장애 → 혈압이 저하되어 조직 내 적절한 혈류가 공급 못되는 상황
+(2) Diagnosis ま
+① Exclusion criteria
+- AMI의 Cx. 중 mechanical Cx.에 의한 것들은 배제해야 함!
+- 즉, Shock의 course가 순수한 pump failure로 인한 것일 때만 Cardiogenic shock이라 할 수 있음
+② Clinical criteria
+- 사지가 창백하고 차갑다 → peripheral hypoperfusion이 있다는 것을 의미
+- Peripheral vasoconstriction, Peripheral cyanosis, Mental confusion, Oliguria/anuria (renal blood flow 급감) 중 1가지 있으면 만족
+③ Hemodynamic criteria
+- SBP<90 이 30분 이상 지속 : LVEDP(=PCWP=LA pressure) 18 mmHg 이상 유지에도 CI<1.8.
+- 18 mmHg의 의미: pulmonary congestion을 일으키지 않으면서 CO를 최대한 극대화할 수 있는 LV preload의 상한선 → 이 이상이면 pulmonary congestion.
+- 18까지 확보했는데도 CI 1.8을 못 넘으면 pump failure.
+26pf) in-hospital mortality가 과거엔 90%(cardiogenic shock 오면 다 죽음) → 얼마 전까지 40~50% → percutaneous MCS·surgically implanted device 등장 후 30%대까지 감소. 그래도 여전히 in-hospital mortality가 가장 높은 serious·critical Cx.
+- persistant hypotension : 적어도 30분 이상 Systolic BP < 90mmHg
+- LVEDP (LA pressure, LA filling pressure, PCWP, PAWP) > 18mmHg (정상범위 5~14mmHg)로 적절하게 유지가 되고 있음에도 불구하고 Cardiac index <1.8L/min/㎡로 CO가 감소된 상태
+(3) Treatment
+① Drug (초기 응급 약제) : 저혈압을 해소한 후, afterload를 감소시킴
+intropic effect가 있는 약제를 쓸 수 있음
+- Dopamine (peripheral vasopressor)
+> 저용량에서 renal blood flow 증가시켜 혈압이 떨어졌을 때 사용하기 좋은 inotropic agent
+Dobutamine (vasodilator, inotropics)
+> afterload 감소시켜 주기 때문에 혈압이 많이 떨어지지 않았을 때 사용
+NE (inotropic effect)
+25pf) inotropic agent들은 hemodynamic instability 개선을 도와주지만 mortality 감소 효과는 증명X
+26pf) vasopressor과 vasodilator은 서로 반대되지만 상황에 맞춰서 사용한다.
+승압제로 First 사용은 NE, 그다음이 Dopamine(도파민도 HR 증가시켜서 처음부터 쓰지는 않음)
+epinephrine은 HR을 올리고 젖산 증가시켜서 승압제로 쓰지 않음에 주의!
+Dobutamine은 강심제로 수축력을 증가시키고 혈압을 올려줌
+- afterload 감소: Nitrate (vasodilator) / Norepinephrine (sympathomimetics)
+: ventricular performance를 유지시키려는 노력.
+혈압이 안정된 후에는 CO를 올리기 위해 후부하를 줄여주는 약 사용
+- Vasopressor→Inotropics→Vasodilator의 순서대로 씀!
+② Reperfusion-Revascularization therapy 19Pま21Pま 25Pま
+- 완전히 occlusion된 coronary를 reopen함으로 myocardial salvage → pump failure 회복
+-↓Mortality (up to 35%)
+26초) 슬라이드 수치(35%)는 언급하지 않으셨고, in-hospital mortality가 30%대까지 떨어졌다고 하셨습니다.
+- cardiogenic shock가 있으면 빨리 primary PCI 해줘야 함 (시간적 여유가 없다)
+- 가장 중요한 treatment로 빠르면 빠를수록 좋다.
+26pf) 약물치료는 증상 완화 및 clinical course 전환엔 도움되지만 mortality엔 큰 영향 없음
+→ 사망률을 줄이는 방법은 빨리 개통시키는 것 = reperfusion과 revascularization이 궁극적 치료.
+③ IABP (=Intra-aortic balloon pumping=Intra-aortic balloon counterpulsation,
+대동맥내대위박동펌프=대동맥내풍선대위박동) ま18Pま19Pま
+26pf) 궁극적 치료로 가기 전 bridging therapy: hypoperfusion → multi-organ failure로 사망하기 전에 CO·혈압을 유지하는 중간 단계, life-salvage.
+> CO↑ + coronary perfusion↑
+- coronary a. perfusion은 diastole 때 passive하게 이루어지기 때문에 diastolic pressure 유지가 필요
+- retrograde하게 Femoral a. → abdominal aorta → thoracic aorta → Lt. subclavian a. 기시부 직하방에 길쭉한 풍선의 끝이 오도록 함 (upper extremity나 brain으로 가는 혈류 방해를 막기 위함)
+→ 풍선의 양쪽 끝이 Lt. subclavian a.와 Descending aorta에 위치
+- EKG와 연동해서 diastole 때에는 풍선이 inflation, systole 시작과 동시에 풍선이 deflation
+26pf) IABP 풍선 끝 위치를 aortic arch 바로 직후, 직하방, 결국 thoracic descending aorta에 위치
+25p)26p) ex) 물총을 막았다 쏠 때 더 강하게 나가는 것
+26pf) coronary perfusion은 짜주는 게 아니라 diastole 때 aortic diastolic pressure를 driving force로 자연스럽게 이루어짐.
+- Cardiogenic shock으로 BP감소→ perfusion pressure까지 감소 → 막힌 혈관에 엎친 데 덮친 격 → diastolic pressure 유지로 coronary perfusion pressure 증가.
+- Systole 시 deflation = 물총 앞을 막았다가 확 열면 같은 힘으로 더 멀리 나가는 것 → CO↑. ∴ SBP↓·DBP↑ → MAP 변화 없음 = perfusion↑ → renal perfusion↑ → urine output↑, CO↑, mortality↓.
+→ ↑Dia. BP /↓Sys. BP /↑Coronary a. perfusion pr. /↑CO (10~20%) / ↓PR /↑Urine output /↑RBF ま
+→ 이완기혈압 증가로 Coronary perfusion 증가
+수축기혈압 감소 & afterload 감소로 CO 증가 → HR 감소
+- HR이 느려지면서 Cardiac cycle이 길어져서 diastolic filling time이 증가되어 Coronary blood flow가 증가
+→ urine output은 CO가 증가하니까 renal blood flow 증가함에 따라 증가
+- MAP (Mean Arterial Pressure)의 변화는 거의 없다(↑Dia. BP /↓Sys. BP )
+- motality 감소는 못하지만 궁극적 치료 가기 위한 bridging therapy
+; BTR (bridge to recovery), BTD (bridge to decision), BTT (bridge to transplantation)
+보기출제ま
+가. 이완기에 풍선은 팽창하여 관동맥관류압을 증가시킨다. (O)
+나. 수축기혈압 감소가 있으나 이완기 혈압 증가가 있어서 평균혈압은 거의 변함없다 (O)
+다. 혈역학적으로 10~20% 의 심박출량 증가가 있다. (urine output도 증가) (O)
+라. 수축기때 풍선은 수축하지만 후부하는 감소한다. (O)
+④ Percutaneous MCS (Mechanical Circulation Support)
+; extracorporeal life support system: 체외에서 LV의 역할을 해주는 device들
+- Tandem Heart : 심장 바깥쪽에 모터를 달아서 LV에서 피를 빼줌
+- 일종의 Pump로 trans-septal cannulation을 통해 LA의 피가 LV를 우회하여 femoral a.로 보내 peripheral circulation으로 보내지기 때문에 LV를 쉬게 해줌; A-A system (CO 30~60% 증가)
+- Impella devices : 끝에 풍선이 달린 카테터를 aorta에 넣어 LV에서 피를 뽑아주는 장치 (프로펠러를 돌림)
+- VA-ECMO (Extracorporeal Membrane Oxygenation) : Femoral a./v.를 이용해 산소는 넣어주고 이산화탄소는
+제거한 혈액을 공급 (심폐의 역할); V-A system (CO 75~100% 증가)
+- Hemolysis & thrombosis가 부작용, CO 2.5-5L/min 증가
+⑤ Surgically implanted devices : LV에 구멍을 뚫어서 바깥에서 기계로 피를 빼서 systemic circulation 돌려줌
+26pf) 심장 기능 개선될 수 있도록 하는 bridge therapy
+2) Heart Failure (HF)
+(1) Killip classification
+- ami 환자 250명을 2년간 CCU에서 치료하며 만든 것.
+25) myocardial necrosis와 classification 연결해서 4가지 class 전부 읽으셨습니다
+26초) class별 necrosis·mortality 수치는 IV(40%, 90%)만 말씀하시고 나머지는 빠르게 읽고만 넘기셨습니다
+- 1960년대 말 Cardiogenic shock의 Hospital mortality rate가 85~95%라고 되어 있지만 요즘은 35%까지도 줄임
+26pf) 1967년 Killip이 정의: HF 유무, myocardial necrosis 양, in-hospital mortality.
+I = HF 없음,
+II = pulmonary congestion만(mild~moderate HF),
+III = pulmonary edema 있는 severe HF,
+IV = cardiogenic shock(앞 criteria) - necrosis가 전체의 40% 이상이면 여기 빠지기 쉽고 1967년 당시 in-hospital mortality는 90%.
+(2) Hemodynamic classification of AMI 17Pま18Pま21Pま
+26pf) 10년 뒤 1976년 Forrester가 PCWP와 CI로 4개 hemodynamic subset 제시.
+diuretics
+- X축: PCWP가 18mmHg보다 높아지면
+→ pulmonary congestional edema가 발생
+LA pressure = LVEDP
+- Y축: Cardiac Index 2.2 기준으로 나눔
+- Cardiac output 적정 수준 유지 & PCWP
+적정 수준(18~20mmHg) 유지를 위해 각 상황에 따른 약제 처치가 필요
+- Subset IV = PCWP 18 이상으로 올렸는데도 CI 낮음 = cardiogenic shock → mortality가 10년 만에 90% → 50%.
+- Subset II = PCWP↑ → pulmonary congestion·edema =
+HF(mild~moderate~severe 모두 해당),
+mortality 9%(과거 약 30%).
+- Subset III = peripheral hypoperfusion(CI↓) → 18까지 맞춰 CO 올리려는 노력 필요, hypovolemic shock일 가능성 높음.
+- Subset I = 정상.
+※ PCWP(Pulmonary Capillary Wedge Pressure) 측정하는 이유: LA pr. 직접 측정 불가능하기 때문
+- Swan-Ganz catheter를 jugular v.으로 넣어 RA > pulmonary a. > pulmonary capillary pressure 측정
+Ⅰ : Normal Hemodynamics (CO와 LVEDP)가 모두 그나마 잘 유지되는 영역
+Ⅱ : Pulmonary Congestion
+PCWP 증가로 pulmonary caplillary에서 exudate > pulmonary congestion, edema 가능성 높음
+→ Diuretics 필요, after load 감소위해 vasodilator
+보상작용으로 Cardiac Index는 유지가 되는 상태
+- mild to moderate or severe heart failure의 경우
+- LV의 diastolic pressure가 증가되어있는 상태
+- preload가 증가, LV workload가 증가되어 있으므로 diuretics 처방
+- stroke volume 증가를 위해 vasodilator, inotropics 처방
+→ 제일 먼저 diuretics와 vasodilator, 추가로 혈압을 확인해서 필요시 inotropics
+Ⅲ : Hypovolemic shock Cardiac output, preload ↓ → Fluids, EP, dobutamine, dopamine 필요
+- peripheral hypoperfusion
+- preload가 감소되어있는 상태 (PCWP 정상 내지 감소)
+- 치료는 preload를 증가 - fluid replacement를 해 cardiac index를 올려야 함 (Ⅱ와 반대)
+Ⅳ : Cardiogenic shock (PCWP >18mmHg / CI<2.2L/min/m2) 23Pま25Pま
+개선됐으나 여전히 mortality 낮다; (25pf) 30~40%로 알고 있으면 될 것 같습니다)
+- pulmonary congestion과 hypoperfusion이 혼재된 상태
+- 혈압유지가 되는 경우 : vasodilator, inotropics 처방
+- 혈압이 떨어지고 있는 경우 : vasopressor, inotropics 처방, 혈압 돌아오면 vasodilator로 change
+#. 혈압이 유지되는 것이 중요하다!! 21Pま
+why? peripheral circulation을 유지, multi-organ failure를 방지, coronary perfusion pressure 유지 혹은 증가.
+그래서 처음에 사용하는 drugs이 vasopressor이다. Dopamine과 NE가 대표적이다.
+Myocardial contraction을 증가시키는 dobutamine.
+(3) Management of CHF (위의 그림에서 Ⅱ에 해당) 23Pま
+26pf)
+- cardiogenic shock이 아니라도 HF가 있으면 diuresis, hypoxemia 교정, afterload reduction, inotropic support.
+- PAWP = PCWP = LA pressure = LVEDP = LV filling pressure = LV preload 다 같은 말
+→ optimal 18 mmHg가 되도록 Swan-Ganz catheter로 확인하며 congestion 안 될 정도까지 유지하면서 CO를 올리는 노력을 해야함.
+① Avoidance of hypoxemia d/t pul. congestion
+→ diuresis(preload reduction), vasodilator (afterload reduction), inotropic support
+- inotropic support (myocardial salvage)
+- PCWP를 18~20mmHg으로 유지하기 위해 monitoring 하면서 노력 (이보다 더 높으면 pulmonary congestion)
++ LV filling이 이루어져야 CO 유지됨 (스탈링 가설에 따르면 sarcomere가 어느정도 늘어나야 제대로 일을 함)
+- mitral valve stenosis가 없다면 LA의 압력 = LV filling pressure
+- mitral valve stenosis, LA myxoma등 있다면 LA의 압력 > LV filling pressure (atrioventricular flow 저해)
+② The optimal LV filling or PAWP may vary considerably among patients
+18~20mmHg 유지 (-> preload control) 25pf) 재료인 피가 없는데 열심히 뛰어봤자 의미 없음
+③ Drugs
+ⅰ. Diuretic agents fluid overload를 막기 위해
+ⅱ. Nitrates (Balanced vasodilator : preload 감소, afterload 감소)
+ⅲ. Vasodilators 후부하를 줄여서 심장이 쉴 수 있게 도와줌
+ⅳ. ACEI – Hypertension이나 LV failure을 동반한 MI 환자 (LV ejection fraction 40% 미만) 에게 반드시 처방
+Q) Hypertension이나 LV failure 동반한 MI 환자에게 반드시 사용해야하는 약제는? 22Pま 23Pま
+A) ACE inhibitor
+26pf) 슬라이드에 하나 빠진 것 = inotropic agent: dopamine·dobutamine.
+혈압이 떨어져 있으면 vasoconstrictive 작용이 있는 dopamine,
+혈압이 유지되면 vasodilative + inotropic 작용의 dobutamine.
+23) beta blocker는 MI가 있는 LV dysfunction에서 반드시
+ACEI는 MI유무와 상관없이 LV dysfunction에 반드시.
+특히 ACEI 중요하다고 여러번 강조하셨습니다.
+3) Mechanical Complications 25Pま
+26pf) 전부 in-hospital mortality 5~10%에 이르는 중대 합병증
+(1) Acute MR 25ま
+- Common onset : 초반(acute stage)에 잘 생김. 보통 infarction 후 2~7일(보통 1주 내), mechanical Cx. 전반이 1~3주 사이, 보통 2~4일, 1주 이내에 생김.
+① Papillary m. (PM) rupture 25ま
+- Posteromedial PM이 m/c 파열 ∵ PDA (posterior desc. a; RCA의 가지.)가 single blood supply 하므로 취약
+( cf. Anterolateral PM은 dual blood supply 받음 : LAD의 diagonal br. + LCX(obtuse marginal br. )
+- papillary m.이 떨어져서 tensing이 잘 되지 않음 → mitral valve compliance↓ → MR
+(25pf) 경첩이 떨어진 문이 약한 바람에도 쉽게 여닫히는 상황으로 비유하셨습니다)
+② AMI 사망률의 5% 차지
+③ Post-inf. wall MI, 2~7days → LA compliance 증가되지 않은 상황(acute) → Acute pulmonary edema → CHF
+- 서서히 MR이 오면 LA가 받아들일 준비가 되어 compliance↑(ΔV/ΔP) → pul. v. 로 압력이 전달되지 않음
+- 급격히 MR이 오면 LA가 받아들일 준비가 되지 않음 → LV pr.가 LA를 지나 고스란히 pul. v.로 전달
+→ PCWP↑ → pul. edema 생성 (가장 문제)
+④ severe한 MR – papillary m.이 떨어짐 – apex pansystolic murmur, base로 radiation되는 murmur 발생
+26pf) apex의 pansystolic murmur가 axilla 쪽(뒤쪽)으로 radiation; thrill도 만져질 수 있음
+⑤ D/D; pansystolic murmur가 apex/left lower sternal border에서 들리는 모든 질환
+(by Echocardiography 19ま) →감별은 초음파로!
+- PM dysfunction, Chordae tendineae rupture, VS rupture (Acute MR은 Apical pansystolic murmur & thrill), RVI(RVH로 TV가 뒤로 제껴짐), TR associated with pul. embolism
+25pf) TV가 바로 옆에 있어서 TR과 D/D해야함
+⑥ Echocardiography
+- Severe MR, Ruptured papillary muscle’s head moving (papillary m.이 mitral valve에 붙어서 swinging), Hyperkinetic LV(mitral regurgitation 때문에 blood가 aorta+LA까지 감)
+⑦ Tx : early operation을 통해 과거 25%였던 mortality를 더 낮출 수 있다. 수술밖에 없다.
+(2) Myocardial rupture (심장 파열) ま22ま23ま
+26pf) 말 그대로 심장에 구멍이 나거나 찢어지고 터지는 것.
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium은 rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar 생기기도 전에 구멍이 나 버림
+⑤ Post-MI 1day~3wk(1~4days) : 처음 1주에 자주 발생
+- First MI에서 scar가 없어 단단하지 못해 구멍이 날 가능성이 높음
+- Collateral 적은 경우 damage가 커버되지 않아 자주 발생
+⑥ Course
+- rupture → EMD (전기 신호만 있음) / hemopericardium → cardiac tamponade → sudden cardiac death
+(EMD : ElectroMechanical Dissociation = Pulseless Electrical Activity, PEA)
+- Incomplete myocardial rupture → blood clot or pericardium이 살짝 막으면서 새로운 층을 형성
+→ pericardium의 bulging → Pseudoaneurysm (incomplete rupture는 pinpoint같은 구멍)
+26pf) true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+pseudoaneurysm : Pinpoint로 작게 생긴 incomplete rupture에서 발생함.
+- 아주 작은 부분만 damage되면 그쪽으로만 피가 스며나가다가 바깥에서 pericardium이 들러붙거나 thrombus가 일시적으로 틀어막음. 그럼 organization되어 압력을 견디(지혈)는데, 나중에 그 부분이 약화되어 바깥쪽으로 팽대됨. 즉 epicardium과 pericardium이 바깥층을 형성하고 endocardium과 myocardium만 손상된 상태
+(true aneurysm은 전층 involve)
+⑦ Tx : Early Op. (pericardiocentesis 우선 하고 수혈 또는 fluid replacement, patch 대주거나 direct suture)
+25pf) intervention중에 3mm로 얇은 RV벽에 구멍 생겨서 myocardial rupture 발생하는 경우 많음 -> 응급수술
+(3) Ventricular septal rupture ま22ま23ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals, HTN pts, 특히 thrombolytic therapy시 잘 생김
+- myocardial necrosis → damge받은 부분에 clot → thrombolytic therapy를 하면 clot이 녹아 defect
+드러남 → septal rupture
+③ Multivessel disease: Anterior wall MI – Apical septum에 구멍
+Postero-Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일(첫 1주)
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt. Lower Sternal Border)
+26pf) MR(PM rupture)의 murmur는 apex, VSR은 좌흉골연 하부(LLSB)에서 들림
+=> 위치로 구별하며 thrill 만져질 수 있음.
+- Thrill (만져지는 것 - 청진의 IV 단계 이상의 murmur) 새롭게 신체검사에서 확인
+- Echocardiography : LV와 RV 사이의 defect와 shunt를 확인 (모자이크 패턴의 turbulent flow)
+- S-G catheter (Swan-Ganz catheter)
+: Intra-Jugular vein or Rt. subclavian vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+SVC → RA → 팁이 RV → LV에 도달한다면 Ventricular septal rupture가 있음을 진단 (RV-LV shunt)
+⑥ Tx : Early Op. (patch closure Op.)
+(4) pseudoaneurysm
+26pf) 잘라내주는 수술이 필요하고 구멍난 것은 꿰매줘야함
+4) RV infarction ま18ま22ま21P 25ま26Pま
+26pf) 시험에 잘 나오겠지~? nitrate주는건 오답 함정 선지다!!
+예시) Inf. wall MI ECG를 주고(V4R을 주면 눈치채니까)
+내원 시 SBP 120 → 80으로 갑자기 떨어졌다.
+다음으로 시행할 검사는? → 우흉부 유도 ECG(V3R·V4R 상승)
+가장 먼저 할 치료는? → 이뇨제 X, solute 충분한 IV fluid replacement O.
+"nitrate를 준다"는 혈압을 떨어뜨리므로 X
+**"MI 환자는 처음에 무조건 nitrate"라고 기계적으로 동그라미 치면 안 됨, 함정.
+★20Pま “시험문제 출제” (시험에 잘 나오겠지?)
+inf. wall MI 환자의 common Cx.; RV free wall에 피를 공급하는 RV branch가 RCA의 mid portion에서 나오기 때문.
+inf. wall MI 환자의 원인 모를 Hypotension, CVP↑(RHF O), no rale(: LHF X) ⇨ RV infarction 시사 20Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+26pf) Inf. wall MI에서 이유 없이 갑작스러운 hypotension이 왔는데 LHF(pump failure)에 의한 게 아니고
+CVP↑ + rale 안 들림(no rale = 좌심부전 없음) → 좌심부전 없이 우심부전
+→ CO를 줄이는 원인 = RV preload 감소(RV contractility↓
+→ pulmonary circulation, 즉 PA로 나가는 피의 양↓).
+② Dx 18Pま
+ⅰ. RV infarct 의심 소견 : Inf. MI + unknown hypotension (+ pulmonary congestion 등의 LHF sign 없음)
+가) Hypotension (systemic venous distension) /↑CVP, but no rale (LVF sign 없음)
+나) Kussmaul’s sign (흡기시 CVP가 감소하지 않고 증가하는 것; RV filling impairment)
+다) Paradoxical pulse (흡기시 원래 RV filling 증가에 의해 LV의 filling이 약간 떨어지는데,
+과도하게 LV systolic pressure 감소하는 것 <10mmHg)
+25pf) Paradoxical pulse에서 intraventricular septum이 LV쪽으로 휘기 때문에 LV filling이 떨어져 CO감소하고 BP떨어진다
+23) 즉, 이런 것들은 jugular venous pressure이 증가하고 RV dysfunction, filling defect가 있는 RV failure를 의미한다
+ⅱ. EKG : Rt. Precordial lead (V3R~V6R, 특히 V4R) ST elevation
+ⅲ. Echocardiography : RV distension, RV Wall Motion Abnormality, ↓RVEF(>55%가 정상), no PE
+③ Hemodynamics : RA Pressure >10mmHg (정상 ≤5-6mmHg), RA Pressure/PCWP >0.8 (정상 0.5~0.6)
+26pf) 정상 RAP는 5 미만, LAP는 약 8 → 비율 5/8 = 0.6이라 0.8이 안 됨.
+RAP가 10 이상으로 오르고 LAP보다 상당한 비율로 증가(≥0.8)한 경우.
+④ Tx. 18ま22Pま25ま
+ⅰ. Volume expansion ま → 첫 번째 치료는 승압제가 아니라 vein에 “fluid replacement”가 답이다!!
+(preload 증가) 20Pま21ま26Pま
+26pf) RV preload↓이니 diuresis를 준다는 것은 틀림!
+: fluid를 1~2L 급속 투여 → RV preload 억지로 올림 → pulmonary circulation↑ → LV로 들어오는 피↑ → ECF(LV preload) 확보해야 CO 유지.
+- 병리 : RV infarction → 폐순환량 감소 (CVP 증가) → LA, LV로의 혈액량 감소(preload 감소) → CO 감소 → Hypotension
+- 따라서 Volume expansion 통해 preload를 증가시켜야 한다. (solute + normal saline을 급속으로 1~2L정도)
+- 효과 : RA preload 증가 → pulmonary circulation → LA preload 증가
+- CO 유지 → tissue perfusion과 metabolic drainage 높임
+- fluid replacement 계속해도 혈압 안 오르면 LV failure 의심,
+이 경우 S-G catheter로 monitoring 하면서 afterload 감소시켜줘야 함 (vasodilator)
+ⅱ. Effort to improve LV performance with attendant reduction of PCWP (18~20mmHg) & PAP (inotropic agent 사용)
+26검안) Inf. wall MI가 온 상태이므로 당연히 LV function도 떨어진 상태여서 이를 증가시키려고 노력해야 함.
+ⅲ. If hypotension continued inspite of fluid replacement → LA filure를 동반한다고 판단
+→ Vasodilator with S-G catheter insertion
+5) LV thrombus
+LV (mural) thrombi -> arterial embolism
+; 주로 LV 벽에 자주 발생하며 떨어져 나가면 systemic(arterial) embolism 잘 일으킴
+(1) Incidence
+- Ant. wall MI는 10~40% 발생하나, Inf. wall MI는 거의 드물다.
+(2) Site
+- usually at apex (during ant. wall MI)
+· MV를 통해 LV로 들어온 혈액이 aorta로 나갈 때 실제로는 apex를 한 바퀴 돌아서 (소용돌이 형성) 나감
+→ LV가 제대로 pumping이 되지 않는 상태에서는 (예: apical dyskinesia or akinesia) 저류가 생김
+→ LV의 trabeculation 등에 mural thrombus 생성 (large size)
+(3) Risk of embolization
+- Large size, mobility 있으면 emboli가 생길 가능성 커짐
+(4) Dx. tool : 2-D echocardiography
+√ Need for Anticoagulation (3~6Mo) in AMI (예방적 목적)
+- Documentation of LV thrombi
+- Large infarcts(esp, anterior infarct)
+- CHF
+- Large apical aneurysm or dyskinesia
+6) Pericarditis 16ま18ま19ま25Pま
+(1) transmural MI의 초기에 발생 (1주일 안에)
+26pf) 증상이 없는 경우가 주로 많음.
+(2) Dx
+① Pericardial friction rub / Pericardial (pleuritic) pain 18ま
+- 귀 뒤에 머리카락 비비는 소리
+- deep breathing, position change 등에 의해 증상의 악화가 나타남
+- supine & decubitus : 통증 악화 vs lean forward (앞으로 몸을 숙임) : 통증 개선
+② Radiating pain : trapezius muscle 타고 back 쪽으로 방사되는 pain
+③ Echocardiography에서 pericardial effusion 관찰 시 진단
+④ ECG에서 concave한 ST elevation 소견
+(3) Tx
+Aspirin 650mg qid (고용량 아스피린 4번에 걸쳐 총 2.4g 정도 복용) or NSAID 19Pま
+- 가장 좋은 치료
+- 주의: anticoagulation은 hemopericardium에 의한 tamponade를 조장할 수 있음 (금기x 유의)
+23초) 작년까지 금기로 적혀있었는데 올해는 유의하라고만 말씀하셨습니다
+25초) 올해도 주의하라고만 말씀하셨습니다
+26초) 올해도 유의/주의하라고만 말씀하셨습니다.
+(4) Dressler’s syndrome (post-MI syndrome, delayed pericarditis)
+26pf) 보통 MI 후 3주 이후(슬라이드엔 2주) ~ 3개월 사이 후기에 생기는 delayed pericarditis = Dressler syndrome. necrosis된 myocardium을 항원으로 인식하는 autoimmune 기전으로 생각됨
+- myocardium or pericardium의 파괴된 조직을 항원으로 인식하는 auto immune disease로 추측
+① Post-MI, 2wk~ 3Mo. (healed stage)
+② Unknown cause, may be autoimmune disease
+③ Tx : 고용량 Aspirin, NSAID, Colchicine (O) / Steroid(X) ← myocardial healing, scar formation을 더디게 함
+23초) immune mediated지만 Steroid는 사용하면 안된다
+25초) 첫 4주에만 쓰지 말라는 뜻입니다!!
+26초) 스테로이드는 초기에 사용하는 것이 안좋다고 말씀하셨습니다.
+7) Electrophysiologic Complication
+(1) Conduction disturbance (전도장애) ま
+- 급성 inf. wall MI시 Right coronary a. 에 의한 경색으로 오는 AV 전도장애가 흔함 王ま
+- sinus bradycardia, sinus pause
+- second degree AV block (3~10%) : Mobitz type 1&2 (2가 더 안 좋은 상황)
+26pf) 가장 많이 생기는 게 bradycardia·sinus pause(SA node·AV node 문제);
+2nd degree AV block 中 Mobitz type II는 병적 상태라 주의.
+- Complete Heart block → severe bradycardia
+26pf)MI 후 전도장애 중 가장 주의해야 할 게 complete heart block이고, 아래는 그때 쓸 수 있는 치료 3가지:
+: inf. wall infarction이 있을 때 잘 옴.
+: IV atropine (parasympatholytic=vagolytic effect)
+atropine — vagolytic(미주신경 억제) 작용으로 HR↑ (positive chronotropic)
+aminophylline(positive chronotropic effect) (bronchial asthma 치료제 ; HR↑) ま
+- aminophylline IV — 원래는 천식 환자에게 쓰는 bronchodilator(theophylline 계열)인데, positive chronotropic effect(심박수를 빠르게 하는 작용)도 있어서 씀
+: temporary pacemaker 삽입(대퇴정맥 통해 심장 apex에 꽂음), percutaneous pacing patch (앞가슴, 등에 붙여서 전기 자극)
+: 계속 지속되면 permanent pacemaker 삽입
+New developed BBB: 특히 LBBB
+(2) Tachyarrhythmia
+- SVT : Sinus tachycardia (m/c), PAC(premature atrial contraction)/PJC(premature junctional contraction), Af(atrial flutter), AF(atrial fibrillation), AVNRT(AV node re-entry tachycardia), AJR(accelerated junctional rhythm)
+- Ventricular tachyarrhythmia : PVC(premature ventricular contraction), AIVR(accelerated idioventricular rhythm), VT(ventricular tachycardia), Vf(ventricular fibrillation)
+26초) 종류는 읽지 않으시고 부정맥에서 강의한다고 하시며 넘기셨습니다.
+· AIVR (Accelerated IdioVentricular Rhythm) : IVR이 분당 100회 미만으로 나타나는 경우
+= Slow Ventricular Tachycardia 예후 좋음 → 48시간 내에 나타나는 것은 적극적으로 치료하지 말 것
+예) thrombolytic therapy를 했을 때 reperfusion arrhtymia로 나타남
+→ 이 때 VT라고 Electric shock 주면 안 된다
+· 정상 IVR : 분당 20회 ~ 40회
+· 정상 IJR : 분당 40회 ~ 60회
+· 정상 Sinus Rhythm : 분당 60회 ~ 100회
+7. Drug Therapy for STEMI 大王ま NSTEMI에서 얘기한것과 거의 똑같다
+26pf) 네가지 약제 잊어버리면 안돼!
+26pf) STEMI의 약제는 대동소이. Acute ischemic Tx.는 NSTEMI때와 똑같음
+: hypoxemia 있으면 O2, bed rest, 초반 nitrate, 혈압 높으면 ACEI, β-blocker, antiplatelet + anticoagulation
+→ 여기에 나중에 reperfusion만 추가되는 것.
+1)★ antiplatelet agent (anti-thrombotic) : Aspirin, Clopidogrel (P2Y12 receptor blockers), GpIIb/IIIa inhibitor 26Pま
+- Aspirin + P2Y12 inhibitor = DAPT.
+- Early invasive strategy(STEMI에선 primary PCI) 계획 시 GpIIb/IIIa inhibitor까지 3종 사용
+26pf) 아스피린은 평생 사용해야함
+dual antiplatelet therapy, intervention 예정, intracoronary thrombi budding에서 사용 가능
+→ 완전히 막히지 않으면 하지 않음
+2) anticoagulation (anti-thrombotic) ex) heparin, enoxaprin, fondaparinux, bivalirudin, LMWH
+LV thrombi가 있는 경우 사용 가능.
+26초) 약제 이름은 읽지 않으시고 '반드시 해야 한다'고만 하셨습니다.
+26pf) antithrombotic Tx.(antiplatelet + anticoagulation)는 NSTE-ACS와 똑같이 반드시 시행 — reperfusion Tx.를 한다고 생략되는 것 아님.
+3) ★beta blocker (anti-ischemic) LV dysfunction에서 매우 유용 26Pま
+- 그 어떤 약제보다도 가장 먼저 써야 하는 약. 빠르면 빠를수록 좋고 계속 써야 하는 약
+나중에 혈압이 떨어지면 사용X
+- block arrhythmogenic effect of CA (카테콜아민)
+- ↓Myocardial O2 demand, ↓platelet aggregation,
+- myocardial contractility 조정 => improve subendocardial perfusion
+26pf)
+- 초기엔 catecholamine의 proarrhythmic action을 block,
+이후 mortality↓ & 운동능력 향상(운동 시 BP·HR su
+rge 방지).
+- Contractility를 줄여 vigorous contraction이 microcirculation을 방해하는 것을 막음
+→ subendocardial perfusion↑; HR↓·contractility↓ → O2 demand↓.
+- 퇴원 시 반드시 쓰는 4가지 中 하나.
+4) Nitrate (anti-ischemic) = balanced vasodilator 26Pま
+- Dilate epicardial coronary a., ↑collateral circulation, Dilate pul. vein
+- ↓preload & myocardial O2 demand, Antiplatelet effect
+- Hypotension이 없는 상태에서 long-acting agent 사용
+26초) 슬라이드에는 있으나 세부 작용은 언급하지 않으셨고, 퇴원 시 4가지 약제에 들어가지 않는다고만 하셨습니다
+5) Ca channel blocker (anti-ischemic) 26Pま
+- motility 감소 효과는 입증되지 않았지만, symptom control에 효과, hypotension 환자에 사용 가능
+beta blocker 대신 사용 (beta blocker보다는 떨어짐)
+6) ★ACE inhibitor (plate stabilization) (안지오텐신 전환 효소) LV dysfunction에서 매우 유용
+26pf) LV failure·hypertensive 환자에 씀. 중요한 vasodilator → afterload↓, LV intracardiac pressure↓
+→ 심장이 커지는 것(positive remodeling) 예방 = LV remodeling↓.
+- ↓ 6.5% of mortality
+- More effective in ant. wall MI/ OMI/ HF
+- ACEI는 여러 경로를 차단해서 LV remodeling↓하는 역할(심장이 커지는 것을 예방)
+: afterload를 감소시켜 줌으로써 LV wall에 미치는 tension을 감소 > infarct myocardium이 얇아지고 나중에 expansion되는 것을 압력을 낮춤 → HF의 incidence 낮춤
+LV ejection fraction 40% 미만인 경우 반드시 사용
+25pf) CCB와 ACEI는 hypotension이나 LVF일 때 당연히 써야한다!
+7) ★Statin (plate stabilization) 26Pま
+26pf) unstable plaque가 찢어지고 헐어 thrombosis가 생긴 상태일때 안의 lipid·cell component가 쏟아져 나온 곳이 fibrous cap으로 제대로 덮이고 lipid가 더 차지 않도록 plaque stabilization시키는 역할이므로 반드시 사용한다.
+- HMG coA reductase inhibitor : atherosclerosis의 progression 막고 Anti PLT effect
+8) Morphine
+- acute MI 환자에 있어서 가장 강력한 analgesic
+- 위의 약들로 control 되지 않는 환자들에게서 사용할 수 있는 약물
+- Respiratory distress insufficiency를 유발할 수 있으므로 사용 시 주의해야 함
+\
+大王ま # Long-term use after discharge in patients with MI mortality 감소에 중요한 약제 4가지 “퇴원 시 처방해야 한다” 21ま23pま25pま25ま26Pま
+26Pま 퇴원 후 chronic maintenance + mortality 감소를 위해 꼭 쓰는 4가지: aspirin, ACEI, β-blocker, statin.
+** Nitrate·CCB는 4가지에 들어가지 않음
+① beta blocker
+② ACE inhibitor (ACEI에 intolerable한 경우에는 ARB)
+③ antiplatlet agent : Aspirin
+④ Plaque-stabilization : statin
+A : aspirin, anti-platelet agent (dual anti-platelet agent)
+B : beta-blocker
+R : Ras blocker (ACE inhibitor, ARB, aldosteron blocker)
+S : statin
+7. Reperfusion Tx. for Pts with STEMI 20ま,22Pま
+26pf) 여기까지는 NSTE-ACS와 똑같고 STEMI에서 달라지는 건 reperfusion Tx. 막혔으니 뚫어줘야 함.
+방법 2가지: ① pharmacotherapy = fibrinolysis(= thrombolysis) ② mechanical = intervention(PCI), 응급 CABG.
+23) STEMI에서 primary PCI와 thrombolytic therapy가 추가되어서 사용할 수 있다고 하셨습니다.
+-용어 revascularizaion: 혈관 수선(SAP에서 언급)/ reperfusion: 재관류/ recanalization: 뚫어주는것
+1) Fibrinolysis (Pharmacologic reperfusion therapy, Thrombolytic therapy) (19: 용량 같은 것은 전혀 몰라도 됩니다~)
+- Sx. presentation 후 30분 이내에 fibrin이 뭉쳐지기 전 fresh한 상태에서 치료하는 것이 효과가 가장 좋다
+(door to needle time: 환자가 응급실 들어와서 바늘 꽂을때까지의 시간)
+- STEMI 증상 발현 1시간 이내에 치료했을 때 in-hospital death의 Relative Risk를 50% 줄일 수 있다.
+(1) 치료의 목표
+- prompt restoration of full coronary arterial patency (보통 개통률 70%)
+(2) 약물 종류
+- tissue plasminogen activator (tPA), tenecteplase (TNK), reteplase (rPA), urokinase, streptokinase
+25pf) urokinase. streptokinase는 요즘 쓰지 않는다
+26pf) urokinase는 옛날 녹십자에서 사람 소변에서 추출하던 약. 교수님 전공의 때(1980년대 말) 많이 씀. 1990년대 초부터 fibrin-specific plasminogen activator가 recombinant로 나옴: tPA, tenecteplase(TNK), reteplase(rPA). tPA는 우리 몸에 자연히 존재하는 물질(양이 적을 뿐). 요즘은 tPA를 1시간 반 동안 투여하는 regimen을 많이 씀.
+(진하게 표시한 것들이 요즘 잘 사용하는 fibrin specific한 FDA 승인된 약물)
+(3) Timing of fibrinolysis 19Pま
+- most benefit : 증상 발현 1~3시간 이내 (30분 이내에 병원에 오는 것은 무리)
+- modest and intermediate benefit : (3~)6시간(과거의 Golden time) 이내 (요즘 golden time은 1시간)
+- some benefit : ischemia sx.(chest pain)이 계속되거나, ST elevation이 계속 있거나, 새롭게 LBBB가 생기는 경우 등에서는 12시간 넘어서 ~24시간까지
+early presentation
+: 환자가 보통 2시간 이내에 오는 것을 early presentation이라 한다.
+: thrombolytic therapy를 하는데 early presentation의 경우가 더 유리하다.
+delay presentation : 환자가 2시간 넘어서는 경우
+: PCI와 같은 intervention therapy를 하는 것이 더 유리하다.
+(4) Fibrinolysis가 PCI보다 일반적으로 선호되는 경우 19Pま20ま25ま 많진 않다
+26pf) 원칙은 약이 아니라 primary PCI
+- Thrombolysis를 하는 경우 = PCI 가능 병원으로 transportation에 1시간 이상 걸릴 것으로 예상되는 logistical concern(미국처럼 넓은 나라; 우리나라는 땅이 좁아 상관없음)
+→ thrombolysis 후 adjunctive PCI 고려
+- 그 외엔 primary PCI 원칙. 즉 약을 주입하는 시점 ~ balloon inflation 시점의 gap이 1시간 넘을 것으로 예상되면 그 자리에서 일단 주고 봄.
+√ 환자가 증상을 발현한 지 1시간이 안 되었고,
+- PCI를 하기에 적합한 병원으로의 transfer가 힘들 때 (이송 시간이 1시간 이상 걸릴 때)
+- PCI 시행 기대 시각이 Fibrinolysis 치료가 기대되는 시각보다 1시간 이상 지체될 때
+(door to balloon time=요즘은 FMC to device time)
+(5) Clear(Absolute) Contraindication to Fibrinolytic Tx. 17ま,18ま,21ま25ま
+① History of cerebrovascular hemorrhage at any time 과거의 언제 event라도 안 됨
+② A nonhemorrhagic(or ischemic) stroke or other CVA within the past year (ex. TIA)
+③ Uncontrolled Marked hypertension (SBP>180 mmhg &/or DBP>110mmHg)
+④ Suspicion of aortic dissection aortic dissection이 healing 되는 과정을 방해해 더 악화시킬 수 있음
+26pf) dissection은 대나무 쪼개듯 propagation되다가 hematoma가 차고 organization되면서 healing되는데, thrombolysis를 하면 강한 압력의 blood flow가 파도치듯 갈라진 부분으로 치고 들어가 계속 갈라내므로 X.
+⑤ Active internal bleeding (excluding menses)
+– GI bleeding 포함. 생리혈은 제외 생리혈은 uterine contraction에 의해 지혈되므로
+26pf) 명백히 하지 말아야 하는 경우: 출혈이 있거나 최근 출혈·수술·CPR로 출혈이 의심되는 경우(, 평생 한 번이라도 hemorrhagic CVA가 있었던 경우(어릴 때든 언제든, 시기와 무관), 혈압 조절이 안 되는 경우, aortic dissection 등.
+(6) Relative Contraindication to Fibrionlytic Tx. 25ま
+26pf) 상대적 금기 = 출혈·출혈 경향이 있었으나 시기가 좀 지난 것들 → 조심해서 할 수 있음.
+① Current use of anticoagulants (INR ≧ 2)
+② A recent (<2 weeks) invasive or surgical procedure or prolonged (>10 min) CPR 21ま
+③ Known bleeding diathesis
+④ Pregnancy
+⑤ A hemorrhagic ophthalmic condition (diabetic retinopathy)
+⑥ Active peptic ulcer disease
+⑦ A history of severe hypertension (currently adequately controlled)
+⑧ Risk of an allergic reaction to streptokinase
+⑨ 1년 이내에 TIA가 있는 경우
+2) Primary Percutaneous Coronary Intervention 23Pま
+- primary PCI : 사전 thrombolytic tx. 없는 PCI
+- adjunctive PCI : thrombolytic tx. 후 시행한 PCI
+· rescue, immediate, delayed, elective
+20년도) 표 skip
+26pf)
+primary PCI = 미리 하는 thrombolysis 없이 intervention = direct PCI라고도 함.
+adjunctive PCI = thrombolysis 후 시행.
+(1) Primary PCI ≥ Thrombolytic therapy
+：thrombolytic therapy를 하지 않고 어떻게든 바로 PCI를 시행하는 것이 원칙
+26pf) 확실히 뚫어주므로 다시 막힐 가능성↓, mortality↓ → reperfusion Tx.에서 가장 우선.
+(2) Primary PCI의 장점 – mortality, recurrent ischemia, recurrent MI 모두 감소,
+major bleeding(hemorrhagic stroke, intracerebral hemorrhage) 감소
+특히! complete revascularization 성공률 높음.
+26초) 장점은 빠르게 읽고만 넘기셨습니다.
+26pf) primary PCI를 원칙으로 하는 이유:
+① major bleeding risk↓
+: thrombolysis를 아무한테나 안 하고 STEMI에만 하는 이유가 major bleeding(살리려다 뇌출혈) 때문
+② 효과가 빠르고 complete(full) revascularization을 눈으로 바로 확인 가능.
+개통률: thrombolytic은 1~1.5h에 약 70%, primary PCI는 D2B 60분 이내로 하여 95% 이상
+(3) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- 진단이 불확실한 경우 (진단 확실하지 않은데 thrombolysis 하면 bleeding 등 Cx.가 많을 수 있기 때문)
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+26pf) 아주 급박한 상황 → thrombolysis 하고 있을 게 아니라 보나 마나 바로 primary PCI; logistical concern이고 뭐고 다 제쳐놓고 무조건 보내서 PCI.
+increased bleeding risk
+symptom onset 후 2~3시간이 지난 상황 (late presentation)
+26pf) fibrinolysis는 1시간 이내가 가장 좋고 3시간 이내까지는 해볼 수 있으나, 그 이상은 아예 시도도 하지 말라고 함. 이미 fresh clot이 아니고 organization이 시작되기 때문 (3시간 이후는 당연히 primary PCI 우선.)
+- bypass graft occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+(4) Adjunctive PCI = Pharmacoinvasive strategy
+: thrombolytic therapy를 하고 그 결과에 상관없이 angiography를 하고 intervention을 하는 경우.
+: reperfusion failure, MI 재발, infarct의 확장, post infarct angina, recurrent ischemia가 있을 때 시행.
+✓Cardiac cath. & CAG should be carried out after fibrinolysis
+Rescue PCI
+· failure of reperfusion : persistant chest pain & ST-segment elevation > 90min 일 때 시행
+Urgent PCI
+· coronary artery reocclusion : re-elevation of ST-segments &/or recurrent chest pain
+· development of recurrent ischemia : recurrent angina or a positive stress test
+26pf)
+rescue PCI = thrombolysis 실패(ST elevation resolution 안 됨, pain 계속, LBBB 계속) 시.
+urgent PCI = coronary a. reocclusion 의심(좋아졌다가 ST 다시 올라오고 통증 재발, reinfarct 온 것 같을 때). 말이 거기서 거기다.. (연구자들이 논문 쓰면서 명명한 용어들이라 크게 신경 쓰지 않아도 됨.)
+Elective PCI following Routine CAG
+· Asymptomatic patientS following administration fibrin이ytic therapy
+· thrombolytic therapy를 하고 coronary angiography를 하고 근본적 치료를 위해 시술을 하는 것
+26pf) 증상도 없고 문제도 없지만 나중에 ischemia의 증거가 확실히 보임
+→ 차분하게 CAG로 coronary anatomy를 규명한 뒤 intervention.
+rescue PCI, Urgent PCI는 위급한 상황, elective는 비교적 여유있는 상황
+(5) Reperfusion Tx for Pts with STEMI 25Pま
+25pf) 환자가 MI임을 자각하고 119 신고하는 경우는 19%에 불과
+26pf) 요즘은 119에서 미리 알아보고 primary PCI가 가능한 병원(PCI-capable hospital)으로 이송하므로 대부분 문제가 없음.
+; total ischemic time = golden time = 2시간으로 알고 있으면 됨
+26Pま total ischemic time은 머릿속에 명제로 박아둘 것 : 120분(2시간)을 넘으면 안 됨
+→ 넘으면 예후가 매우 나빠짐. 증상 발생 후 2시간 안에 해결되는 것이 가장 좋음.
+15분 지나면 cardiomyocyte가 깨지고 24시간 지나면 necrosis 완성된다.
+2시간 내로 coronary flow를 full restoration하면 많은 부분 살릴 수 있다.
+☑ PCI가 가능한 의료 기관으로 간 경우
+· 가급적이면 PCI 가능한 곳으로 가는 게 좋음
+· Door-to-Balloon Time (과거 용어) : 응급이송체계를 통해 병원에 와서 Ballon 첫 inflation 할 때까지 걸린 시간
+① FMC-device time (요즘 용어) 90분 이하여야 함. (Door to balloon time과 비슷한 개념)
+√ FMC (First Medical Contact) : ambulance 등 응급이송체계에서 의료진을 만난 순간
+26pf) 119에 응급구조사가 타고 있으면 그 사람도 medical staff이므로 FMC;
+집에 들것 들고 와서 만난 순간, 앰뷸런스 안에서 만난 순간 모두 FMC.
+옛날엔 병원에 들어온 시점(door)을 썼는데 요즘은 FMC를 씀
+→ FMC-device time, 요즘은 FMC-balloon time으로 또 바뀜 → 90분(1시간 반) 이내.
+√ Device : Balloon 이외에도 thrombectomy 등의 수술로 다른 장치를 쓸 수 있다
+FMC → door → EKG → intervention activation → call intervention team → lab → needle → balloon
+25pf) door-balloon time을 60분 이내로 할 것을 권고.
+26pf) 요즘 D2B time을 또 엄격하게 정해 [병원 도착 → 심도자실 이동 → balloon까지 60분 이내(옛날엔 90분)].
+정리: total ischemic time 120분 / FMC-device 90분 / door-to-balloon(와이어 넣고 balloon 부풀 때까지) 60분.
+25pf) PCI 가능 의료 기관을 간 경우에는 total ischemic time이 120분이 아닌 90분이다
+② Diagnostic angiogram 시행 후 가급적이면 PCI 시행
+☑ PCI가 가능한 의료 기관으로 가지 못했을 때 21ま25ま
+① 환자를 평가 및 진단하는 DIDO time(Door In Door Out)이 30분 이하인가요?
+*DIDO time이란 PCI referral hospital(PCI가 불가능한 병원)에 들어가서 PCI receiving hospital(PCI 가능한 병원)으로 출발하는 데에 걸리는 시간을 말함 = 불가능 병원에서 체류한 시간
+→ yes) PCI할 수 있는 병원으로 보낼 때까지 FMC-device time이 120분 이내라면 transfer 합니다.
+*120분은 90분에 이송 시간 30분 더한 것, total ischemic time 120분
+26pf) transportation time은 1시간 이내(앞 thrombolysis 기준과 동일)
+→ 가서 60분 이내에 intervention → 그렇게 하더라도 최대한 120분 안에 모든 것을 끝내도록.
+→ no) PCI할 수 있는 병원으로 보낼 때 까지 FMC-device time이 120분을 넘긴다면
+30분 이내로 thrombolytic agent 치료 합니다 (30분은 이전의 Door to Needle time 개념)
+치료 후 최대한 빨리 PCI 가능한 병원으로 이송
+26pf) 어쩔 수 없이 fibrinolysis를 해야 하면 door-to-needle time 30분: 하기로 마음먹었으면 병원 도착 후 30분 안에 투여 (cf. D2B는 intervention, 옛날 90분 → 60분). Cardiogenic shock·severe HF가 없는 상황에서 FMC-device(total ischemic) time이 120분을 넘을 것으로 우려되면 약을 갖고 있는 한 그 자리에서 30분 이내에 줌.
++) 그런데 PCI 할 수 없는 병원에서 cardiogenic shock이나 severe HF 있다면 시간 고려하지 말고 무조건 보내라
+26pf) 낙도·시골 보건소 등 PCI를 할 수 없는 병원(non-PCI-capable hospital)으로 갔을 때,
+그림의 별표(*) 각주 = cardiogenic shock이나 severe HF 환자는 보지도 말고 바로 보내라는 뜻.
+#. 치료 결과 평가
+- thrombolytic therapy 성공: symptom 소실 & EKG에 ischemia의 evidence
+(ST elevation이 90분 후에 50%이상 회복) 가 사라짐
+→ 이후 3시간 동안은 bleeding risk가 높으므로 intervention 없이 환자를 지켜본다.
+→ 3시간이 지난 다음 PCI 등을 진행
+⇒ routine parmaco-invasive strategy
+26pf) 약을 주고 나서 가만히 기다리는 게 아니라 adjunctive PCI를 위해 3~24시간 내에 transfer(intervention 가능하도록); reocclusion이 오면 바로 이송.
+- thrombolytic therapy의 실패
+: ongoing angina 혹은 새롭게 생긴 LBBB → rescue PCI가 필요 → urgent transfer → diagnostic angiogram
+→ 다시 치료 방향 결정 (Drugs, PCI, CABG)
+26초안) 아래는 작년 내용으로 잘 정리되어있어 남기겠습니다.
+25pf) 기억해야할 것:
+total ischemic time = golden time = 2시간
+PCI 가능한 병원 도착했으면 60분 안에 치료
+PCI 불가능 병원 도착이면 30분 내로 fibrinolytic agent 투여 시작
+STEMI 환자의 치료 – 22,23,25 수업에는 언급하지 않았지만 도움이 될 것 같아 뒤에 남겼습니다.
+: anti-platelet, anti-ischemic, anti-angional therapy → chronic stable angina
+dual anti-platelet therapy를 포함한 anti-thrombotic therapy가 시행되면서 거기에 반드시 anti-coagulation이
+되어야 하는게 non ST-elevation Acute coronary syndrome의 treatment.
+: 이제는 완전히 막혔기 때문에 myocardium이 damage를 받는다. 빨리 뚫어주는 것이 중요하다.
+: Reperfusion therapy가 추가된다.
+non ST-elevation MI에서는 thrombolytic therapy는 하면 안 된다. bleeding risk가 크기 때문이다.
+- Reperfusion 방법에는 Fibrinolysis와 Primary PCI가 있는데 이 중 primary PCI가 AMI의 현재 가장 좋은 치료
+: 빠르고 & mortality 줄여주고 & angina나 infarction의 재발 적고 & bleeding 등 부작용도 적다
+- PCI success rate는 95%까지 달하는 데에 비해 thrombolytic therapy는 즉각 개통되는 것도 아니고
+90분 개통율이 70-80% 미만이다.
+- 우리나라 같은 경우에는 중소 종합병원에서도 충분히 primary PCI를 시행할 수 있어 거의 대부분
+primary PCI로 치료한다.
+- 국토가 넓은 외국에서 위의 모식도 사용 (primary PCI를 사용 못하는 경우가 있기 때문),
+모식도에서 굵은 화살표는 얇은 화살표보다 더 선호하는 방법이라는 뜻
+<23 형성평가> 26초) 26년에는 수업하지 않으셨습니다.
+학습부 36p. 답: 4
+학습부 52p. 답: 1
+<25 기출문제>
+95
+63세 남자 환자가 1시간 전부터 호흡이 어렵고 어지러워 응급실로 내원하였다. 5일 전 급성 하벽부 심근경색으로 일차적 관상동맥중재술을 시행받았다. 혈압은 86/54 mmHg, 맥박 102회/분, 호흡수 23회/분이었다. 양쪽 폐 하부에서 수포음이 들렸고 내원 시 심첨부에서 Grade III/Ⅵ의 수축기 심잡음이 청진되었다. 가장 가능성이 높은 합병증은 무엇인가?
+① 급성 심낭염
+② 우심실 경색
+③ 유두근 파열
+④ 스텐트 혈전증
+⑤ 좌심실류 파열
+급성 심근경색 후 1주일 이내 발생한 저혈압, 급성 폐부종(양쪽 폐 수포음), 그리고 심첨부에서 새로 청진된 수축기 심잡음은 유두근 파열로 인한 급성 승모판 역류의 전형적인 임상 양상입니다.
+3) Mechanical Complications 25Pま
+(1) Acute MR
+- Common onset : 초반(acute stage)에 잘 생김. 보통 infarction 후 1주~3주 사이, 대부분 1주 내
+① Papillary m. (PM) rupture
+- Posteromedial PM이 m/c 파열 ∵ PDA (posterior desc. a; RCA의 가지.)가 single blood supply 하므로 취약
+( cf. Anterolateral PM은 dual blood supply 받음 : LAD, LCX )
+- papillary m.이 떨어져서 tensing이 잘 되지 않음 → mitral valve compliance↓ → MR
+(25pf) 경첩이 떨어진 문이 약한 바람에도 쉽게 여닫히는 상황으로 비유하셨습니다)
+② AMI 사망률의 5% 차지
+③ Post-inf. wall MI → LA compliance 증가되지 않은 상황(acute) → Acute pulmonary edema → CHF
+- 서서히 MR이 오면 LA가 받아들일 준비가 되어 compliance↑(ΔV/ΔP) → pul. v. 로 압력이 전달되지 않음
+- 급격히 MR이 오면 LA가 받아들일 준비가 되지 않음 → LV pr.가 LA를 지나 고스란히 pul. v.로 전달
+→ PCWP↑ → pul. edema 생성 (가장 문제)
+④ severe한 MR – papillary m.이 떨어짐 – apex pansystolic murmur, base로 radiation되는 murmur 발생
+⑤ D/D; pansystolic murmur가 apex/left lower sternal border에서 들리는 모든 질환
+(by Echocardiography 19ま) →감별은 초음파로!
+- PM dysfunction, Chordae tendineae rupture, VS rupture (Acute MR은 Apical pansystolic murmur & thrill), RVI(RVH로 TV가 뒤로 제껴짐), TR associated with pul. embolism
+25pf) TV가 바로 옆에 있어서 TR과 D/D해야함
+⑥ Echocardiography
+- Severe MR, Ruptured papillary muscle’s head moving (papillary m.이 mitral valve에 붙어서 swinging), Hyperkinetic LV(mitral regurgitation 때문에 blood가 aorta+LA까지 감)
+⑦ Tx : early operation을 통해 과거 25%였던 mortality를 더 낮출 수 있다. 수술밖에 없다.
+(2) Myocardial rupture (심장 파열) ま22ま23ま
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium은 rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar 생기기도 전에 구멍이 나 버림
+⑤ Post-MI 1day~3wk: 처음 1주에 자주 발생
+- First MI에서 scar가 없어 단단하지 못해 구멍이 날 가능성이 높음
+- Collateral 적은 경우 damage가 커버되지 않아 자주 발생
+⑥ Course
+- rupture → EMD (전기 신호만 있음) / hemopericardium → cardiac tamponade → sudden cardiac death
+(EMD : ElectroMechanical Dissociation = Pulseless Electrical Activity, PEA)
+- Incomplete myocardial rupture → blood clot or pericardium이 살짝 막으면서 새로운 층을 형성
+→ pericardium의 bulging → Pseudoaneurysm (incomplete rupture는 pinpoint같은 구멍)
+- true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+⑦ Tx : Early Op. (pericardiocentesis 우선 하고 수혈 또는 fluid replacement, patch 대주거나 direct suture)
+25pf) intervention중에 3mm로 얇은 RV벽에 구멍 생겨서 myocardial rupture 발생하는 경우 많음 -> 응급수술
+(3) Ventricular septal rupture ま22ま23ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals, HTN pts, 특히 thrombolytic therapy시 잘 생김
+- myocardial necrosis → damge받은 부분에 clot → thrombolytic therapy를 하면 clot이 녹아 defect
+드러남 → septal rupture
+③ Multivessel disease: Anterior wall MI – Apical septum에 구멍
+Postero-Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일(첫 1주)
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt. Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV 단계 이상의 murmur) 새롭게 신체검사에서 확인
+- Echocardiography : LV와 RV 사이의 defect와 shunt를 확인 (모자이크 패턴의 turbulent flow)
+- S-G catheter (Swan-Ganz catheter)
+: Intra-Jugular vein or Rt. subclavian vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+SVC → RA → RV → LV에 도달한다면 Ventricular septal rupture가 있음을 진단 (RV-LV shunt)
+⑥ Tx : Early Op. (patch closure Op.)
+(4) pseudoaneurysm
+4) RV infarction ま18ま22ま21P ★20Pま “시험문제 출제” (시험에 잘 나오겠지?)
+inf. wall MI 환자의 common Cx.; inf. wall에 피를 공급하는 RV branch가 RCA의 mid portion에서 나오기 때문.
+inf. wall MI 환자의 원인 모를 Hypotension, CVP↑(RHF O), no rale(: LHF X) ⇨ RV infarction 시사 20Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+② Dx 18Pま
+ⅰ. RV infarct 의심 소견 : Inf. MI + unknown hypotension (+ pulmonary congestion 등의 LHF sign 없음)
+가) Hypotension (systemic venous distension) /↑CVP, but no rale (LVF sign 없음)
+나) Kussmaul’s sign (흡기시 CVP가 감소하지 않고 증가하는 것; RV filling impairment)
+다) Paradoxical pulse (흡기시 원래 RV filling 증가에 의해 LV의 filling이 약간 떨어지는데,
+과도하게 LV systolic pressure 감소하는 것 <10mmHg)
+25pf) Paradoxical pulse에서 intraventricular septum이 LV쪽으로 휘기 때문에 LV filling이 떨어져 CO감소하고 BP떨어진다
+23) 즉, 이런 것들은 jugular venous pressure이 증가하고 RV dysfunction, filling defect가 있는 RV failure를 의미한다
+ⅱ. EKG : Rt. Precordial lead (V3R~V6R, 특히 V4R) ST elevation
+ⅲ. Echocardiography : RV distension, RV Wall Motion Abnormality, ↓RVEF(>55%가 정상), no PE
+③ Hemodynamics : RA Pressure >10mmHg (정상 ≤5-6mmHg), RA Pressure/PCWP >0.8 (정상 0.5~0.6)
+④ Tx. 18ま22Pま
+ⅰ. Volume expansion ま → 첫 번째 치료는 승압제가 아니라 “fluid replacement”가 답이다!!
+(preload 증가) 20Pま21まheart failure때 무조건 diuretics먼저가 아니라는점
+- 병리 : RV infarction → 폐순환량 감소 (CVP 증가) → LA, LV로의 혈액량 감소(preload 감소) → CO 감소 → Hypotension
+- 따라서 Volume expansion 통해 preload를 증가시켜야 한다. (solute + normal saline을 급속으로 2L정도)
+- 효과 : RA preload 증가 → pulmonary circulation → LA preload 증가
+- CO 유지 → tissue perfusion과 metabolic drainage 높임
+- fluid replacement 계속해도 혈압 안 오르면 LV failure 의심,
+이 경우 S-G catheter로 monitoring 하면서 afterload 감소시켜줘야 함 (vasodilator)
+ⅱ. Effort to improve LV performance with attendant reduction of PCWP (18~20mmHg) & PAP (inotropic agent 사용)
+ⅲ. If hypotension continued inspite of fluid replacement → LA filure를 동반한다고 판단
+→ Vasodilator with S-G catheter insertion
+5) LV thrombus
+LV (mural) thrombi -> arterial embolism
+; 주로 LV 벽에 자주 발생하며 떨어져 나가면 arterial embolism 잘 일으킴
+(1) Incidence
+- Ant. wall MI는 10~40% 발생하나, Inf. wall MI는 거의 드물다.
+(2) Site
+- usually at apex (during ant. wall MI)
+· MV를 통해 LV로 들어온 혈액이 aorta로 나갈 때 실제로는 apex를 한 바퀴 돌아서 (소용돌이 형성) 나감
+→ LV가 제대로 pumping이 되지 않는 상태에서는 (예: apical dyskinesia or akinesia) 저류가 생김
+→ LV의 trabeculation 등에 mural thrombus 생성 (large size)
+(3) Risk of embolization
+- Large size, mobility 있으면 emboli가 생길 가능성 커짐
+(4) Dx. tool : 2-D echocardiography
+√ Need for Anticoagulation (3~6Mo) in AMI (예방적 목적)
+- Documentation of LV thrombi
+- Large infarcts(esp, anterior infarct)
+- CHF
+- Large apical aneurysm or dyskinesia
+6) Pericarditis 16ま18ま19ま25Pま
+(1) transmural MI의 초기에 발생 (1주일 안에)
+(2) Dx
+① Pericardial friction rub / Pericardial (pleuritic) pain 18ま
+- 귀 뒤에 머리카락 비비는 소리
+- deep breathing, position change 등에 의해 증상의 악화가 나타남
+- supine & decubitus : 통증 악화 vs lean forward (앞으로 몸을 숙임) : 통증 개선
+② Radiating pain : trapezius muscle 타고 back 쪽으로 방사되는 pain
+③ Echocardiography에서 pericardial effusion 관찰 시 진단
+④ ECG에서 concave한 ST elevation 소견
+(3) Tx
+Aspirin 650mg qid (고용량 아스피린 4번에 걸쳐 총 2.4g 정도 복용) or NSAID 19Pま
+- 가장 좋은 치료
+- 주의: anticoagulation은 hemopericardium에 의한 tamponade를 조장할 수 있음 (금기x 유의)
+23) 작년까지 금기로 적혀있었는데 올해는 유의하라고만 말씀하셨습니다
+25) 올해도 주의하라고만 말씀하셨습니다
+(4) Dressler’s syndrome (post-MI syndrome, delayed pericarditis)
+- myocardium or pericardium의 파괴된 조직을 항원으로 인식하는 auto immune disease로 추측
+① Post-MI, 2wk~ 3Mo. (healed stage)
+② Unknown cause, may be autoimmune disease
+③ Tx : Aspirin, NSAID, Colchicine (O) / Steroid(X) ← myocardial healing, scar formation을 더디게 함
+23) immune mediated지만 Steroid는 사용하면 안된다 25) 첫 4주에만 쓰지 말라는 뜻입니다!!
+하벽부 심전도 소견 + 저혈압과 서맥 → Inferior wall MI에 동반된 RV infarction입니다.
+우심실 경색으로 인한 저혈압 시에는 정맥으로 수액을 신속히 공급하여 전부하를 증가시켜 혈압을 교정해야 합니다
+4. Laboratory findings
+1) MI progresses through the temporal stages
+- Acute (first few hours ~ 7 days) 첫 주
+- Healing (7 days ~ 28 days) 한 달 이내
+- Healed (29 days ~) 한 달 이후
+pf) 논문이나 책마다 다 다를 수 있음 ex) acute를 24시간, subacute를 28일, 1달 지나면 chronic 등등
+2) Lab Tests of value in confirming the Dx. 22,23ま
+→ ECG, Serum biomarker, Cardiac imaging, nonspecific indices of tissue necrosis & inflammation
+23) Cardiac imaging에서 m/c 툴은 echocardiography
+(1) Electrocardiogram 17ま大王ま23Pま,25Pま
+① ST-segment elevation; 특징적인 소견
+- transmural myocardial injury를 시사하는 소견
+- AMI 초기에 IRA(Infarct-Related Artery)의 total occlusion으로 인해 나타남
+- 심근세포의 repolarization에 문제가 생긴 것
+② Evolutional change of EKG 오른쪽 그림 위에서부터 순서대로
+- Hyperacute T wave (tented T) - stage 1
+- j point가 따라 올라가면서 ST elevation 발생 - stage 2
+- ST elevation으로 plateau 형성 후 내려오면서 이후 T inversion - stage 3 (evolutional change)
+- Abnormal (Fixed, Pathologic) Q wave (width : 0.04 sec 이상 & depth : R wave에 비해 1/4 이상)
+→ Q wave는 septal depolarization으로 인해 나타남, infarct territory에 위와 같은 변화가 생긴다.
+→ 따라서 어느 부위에 생겼는지 알 수 있음
+③ Infarct territory 20, 23ま22Pま25Pま★20Pま“시험문제 출제” (ECG 주고 Infarct territory 물어보는 문제 출제)
+- inferior wall MI: right coronary a.
+- anterior wall MI: LAD
+- lateral wall MI: left circumflex a.
+ⅰ. Apicoseptum : V1-V2 or V1-V3
+ⅱ. Anterior wall : V1-V4 특히 V3-V4를 involve
+ⅲ. Lateral wall : I, aVL, V5-V6 / high lateral MI: Ⅰ, aVL (Lt. circumflex a. 중에서도 prox br. or diagonal br.)
+ⅳ. Inferior wall : II, III, aVF 18ま17ま19Pま 21ま
+- 여기에 ST elevation + 원인 모를 hypotension → 반드시 RV infarction을 의심하고 Rt. precordial lead 검사
+ⅴ. Posterior wall: Reciprocal change in V1 (mirror image) ま17Pま18Pま19Pま22Pま23Pま25Pま
+- 정상 V1 : small R
+- Reciprocal change in V1: tall R(←abnormal Q )+ ST depression/elevation
+→ Post. wall MI를 의심해봐야 함
+→ post. lead (V7-V9)에서 ST elevation → Post. MI 확인.
+- V3,4,5 쪽으로 갈수록 R wave가 줄어드는 양상
+ⅵ. RV infartion : V3R, V4R에서 ST elevation 확인.
+① II, III, aVF에 ST-elevation 보여서 inf. wall MI 있을 때 23ま
+② 혹은 이유없이 hypotension 있으면 의심
+→ right precordial lead- 우흉부유도 심전도 (V3R, V4R)를 확인한다.
+25pf) ①일 경우 왜 의심? -> Rt. coronary a. 가 infarct related니까; inf. wall MI다 – Rt. coronary a. 어디선가 막혔겠구나. RV로 가는 br.도 막혔나 의심 가능
++) V1-V6라면 extensive MI라고 생각해볼 수 있음
+cf) V1에서 tall R을 보이는 경우는 어떤 경우인가? (4가지) 17Pま18Pま
+- post. wall MI, counterclockwise rotation, RBBB, RVH
+1. 우심실 경색
+2. 전벽부 심실경색
+3. 급성 승모판 폐쇄부전증
+4. 폐동맥 고혈압
+5. 심인성 쇼크
+답 : 우심실경색
+02
+45세 남자 환자가 2시간 동안 지속되는 심한 가슴 통증과 심와부 불편감을 호소하며 개인 내과의원에 내원하였다. 지역 의원에서 검사한 심전도는 그림1과 같았다. 이에 환자는 근처 대학병원 응급실로 즉시 전원되었다. 환자는 급성 병색을 보이는 한편 지속되는 통증과 급체 증상을 호소하고 식은땀을 흘리고 있다. 내원시 혈압은 75/50mmHg, 심박수는 분당 53회다. 청진에서 흉골우연 4번째 늑골 부위에서 GⅢ/Ⅵ의 범수축기 심잡음이 들린다. 흉부 X선 검사에서 폐울혈의 소견은 없다. 이 환자의 진단명은?
+① 전벽부 심근경색
+② 심인성 쇼크
+③ 우심실경색
+④ 폐동맥 고혈압
+⑤ 좌심실 혈전
+답: ③
+60
+55세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/50mmHg, 심박수는 분당 46회였다. 이 환자에 대한 설명 중 옳은 것은?
+① 좌심실 전중격부의 심근경색이 의심된다.
+② 미만성 혈관 연축성 협심증이 의심된다.
+③ 혈압 상승을 위해 우선 생리식염수를 정맥투여한다.
+④ 허혈 개선을 위해 우선 베타차단제를 투여한다.
+⑤ 허혈 개선을 위해 우선 질산염을 정맥투여한다.
+97
+72세 여성이 5시간 전부터 극심한 흉통이 지속되어 응급실에 내원하였다. 아래는 내원 당시 응급실에서 찍은 ekg이다. 혈액 검사결과는 다음과 같다. 이때 primary PCI가 아닌 약물치료가 필요한 경우는?
+CK-MB 334ng/ml (정상 5미만), troponin I 84ng/ml (정상 0.04미만)
+myoglobin 567ng/ml (정상 70미만)
+① 응급실에서 심폐소생술 10분이상
+② 2주 전 담낭절제술
+③ 6개월 전 뇌출혈 수술
+④ 이완기혈압 110
+⑤ FMC-device time 120분 이상
+혈액검사 결과 CK-MB, troponin I, myoglobin 모두 현저히 상승하였으며 V1-V6 유도에서 ST 분절이 상승한 것으로 보아 Anterior wall STEMI입니다.
+① X 혈전용해술의 상대적 금기증에 해당합니다.
+② X 2주 전 담낭절제술과 같이 2주 이내의 수술은 혈전용해술의 상대적 금기증에 해당합니다.
+③ X 뇌출혈 병력은 시점과 무관하게 혈전용해술의 절대적 금기증에 해당합니다.
+④ X 조절되지 않는 고혈압은 혈전용해술의 절대적 금기증에 해당합니다.
+⑤ O PCI가 불가능한 병원에서 PCI가 가능한 병원으로 이송하여 시술받기까지의 예상 시간(FMC-device time)이 120분을 초과할 경우 혈전용해술을 우선 시행합니다.
+7. Reperfusion Tx. for Pts with STEMI 20ま,22Pま
+23) STEMI에서 primary PCI와 thrombolytic therapy가 추가되어서 사용할 수 있다고 하셨습니다.
+-용어 revascularizaion: 혈관 수선(SAP에서 언급)/ reperfusion: 재관류/ recanalization: 뚫어주는것
+1) Fibrinolysis (Pharmacologic reperfusion therapy, Thrombolytic therapy) (19: 용량 같은 것은 전혀 몰라도 됩니다~)
+- Sx. presentation 후 30분 이내에 fibrin이 뭉쳐지기 전 fresh한 상태에서 치료하는 것이 효과가 가장 좋다
+(door to needle time: 환자가 응급실 들어와서 바늘 꽂을때까지의 시간)
+- STEMI 증상 발현 1시간 이내에 치료했을 때 in-hospital death의 Relative Risk를 50% 줄일 수 있다.
+(1) 치료의 목표
+- prompt restoration of full coronary arterial patency (보통 개통률 70%)
+(2) 약물 종류
+- tissue plasminogen activator (tPA), tenecteplase (TNK), reteplase (rPA), urokinase, streptokinase
+25pf) urokinase. streptokinase는 요즘 쓰지 않는다
+(진하게 표시한 것들이 요즘 잘 사용하는 fibrin specific한 FDA 승인된 약물)
+(3) Timing of fibrinolysis 19Pま
+- most benefit : 증상 발현 1~3시간 이내 (30분 이내에 병원에 오는 것은 무리)
+- modest and intermediate benefit : 6시간(과거의 Golden time) 이내 (요즘 golden time은 1시간)
+- some benefit : ischemia sx.(chest pain)이 계속되거나, ST elevation이 계속 있거나, 새롭게 LBBB가 생기는 경우 등에서는 12시간 넘어서 ~24시간까지
+early presentation
+: 환자가 보통 2시간 이내에 오는 것을 early presentation이라 한다.
+: thrombolytic therapy를 하는데 early presentation의 경우가 더 유리하다.
+delay presentation : 환자가 2시간 넘어서는 경우
+: PCI와 같은 intervention therapy를 하는 것이 더 유리하다.
+(4) Fibrinolysis가 PCI보다 일반적으로 선호되는 경우 19Pま20ま 많진 않다
+√ 환자가 증상을 발현한 지 1시간이 안 되었고,
+- PCI를 하기에 적합한 병원으로의 transfer가 힘들 때 (이송 시간이 1시간 이상 걸릴 때)
+- PCI 시행 기대 시각이 Fibrinolysis 치료가 기대되는 시각보다 1시간 이상 지체될 때
+(door to balloon time=요즘은 FMC to device time)
+(5) Clear(Absolute) Contraindication to Fibrinolytic Tx. 17ま,18ま,21ま
+① History of cerebrovascular hemorrhage at any time 과거의 언제 event라도 안 됨
+② A nonhemorrhagic(or ischemic) stroke or other CVA within the past year (ex. TIA)
+③ Uncontrolled Marked hypertension (SBP>180 mmhg &/or DBP>110mmHg)
+④ Suspicion of aortic dissection aortic dissection이 healing 되는 과정을 방해해 더 악화시킬 수 있음
+⑤ Active internal bleeding (excluding menses)
+– GI bleeding 포함. 생리혈은 제외 생리혈은 uterine contraction에 의해 지혈되므로
+(6) Relative Contraindication to Fibrionlytic Tx.
+① Current use of anticoagulants (INR ≧ 2)
+② A recent (<2 weeks) invasive or surgical procedure or prolonged (>10 min) CPR 21ま
+③ Known bleeding diathesis
+④ Pregnancy
+⑤ A hemorrhagic ophthalmic condition (diabetic retinopathy)
+⑥ Active peptic ulcer disease
+⑦ A history of severe hypertension (currently adequately controlled)
+⑧ Risk of an allergic reaction to streptokinase
+⑨ 1년 이내에 TIA가 있는 경우
+2) Primary Percutaneous Coronary Intervention 23Pま
+- primary PCI : 사전 thrombolytic tx. 없는 PCI
+- adjunctive PCI : thrombolytic tx. 후 시행한 PCI
+· rescue, immediate, delayed, elective
+20년도) 표 skip
+(1) Primary PCI ≥ Thrombolytic therapy
+：thrombolytic therapy를 하지 않고 어떻게든 바로 PCI를 시행하는 것이 원칙
+(2) Primary PCI의 장점 – mortality, recurrent ischemia, recurrent MI 모두 감소,
+major bleeding(hemorrhagic stroke, intracerebral hemorrhage) 감소
+특히! complete revascularization 성공률 높음.
+(3) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- 진단이 불확실한 경우 (진단 확실하지 않은데 thrombolysis 하면 bleeding 등 Cx.가 많을 수 있기 때문)
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+increased bleeding risk
+symptom onset 후 2~3시간이 지난 상황 (late presentation)
+- bypass graft occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+(4) Adjunctive PCI = Pharmacoinvasive strategy
+: thrombolytic therapy를 하고 그 결과에 상관없이 angiography를 하고 intervention을 하는 경우.
+: reperfusion failure, MI 재발, infarct의 확장, post infarct angina, recurrent ischemia가 있을 때 시행.
+Rescue PCI
+· failure of reperfusion : persistant chest pain & ST-segment elevation > 90min 일 때 시행
+Urgent PCI
+· coronary artery reocclusion : re-elevation of ST-segments &/or recurrent chest pain
+· development of recurrent ischemia : recurrent angina or a positive stress test
+Elective PCI following Routine CAG
+· thrombolytic therapy를 하고 coronary angiography를 하고 근본적 치료를 위해 시술을 하는 것
+rescue PCI, Urgent PCI는 위급한 상황, elective는 비교적 여유있는 상황
+(5) Reperfusion Tx for Pts with STEMI 25Pま
+25pf) 환자가 MI임을 자각하고 119 신고하는 경우는 19%에 불과
+;total ischemic time = golden time = 2시간으로 알고 있으면 됨
+15분 지나면 cardiomyocyte가 깨지고 24시간 지나면 necrosis 완성된다.
+2시간 내로 coronary flow를 full restoration하면 많은 부분 살릴 수 있다.
+☑ PCI가 가능한 의료 기관으로 간 경우
+· 가급적이면 PCI 가능한 곳으로 가는 게 좋음
+· Door-to-Balloon Time (과거 용어) : 응급이송체계를 통해 병원에 와서 Ballon 첫 inflation 할 때까지 걸린 시간
+① FMC-device time (요즘 용어) 90분 이하여야 함. (Door to balloon time과 비슷한 개념)
+√ FMC (First Medical Contact) : ambulance 등 응급이송체계에서 의료진을 만난 순간
+√ Device : Balloon 이외에도 thrombectomy 등의 수술로 다른 장치를 쓸 수 있다
+FMC → door → EKG → intervention activation → call intervention team → lab → needle → balloon
+25pf) door-balloon time을 60분 이내로 할 것을 권고.
+25pf) PCI 가능 의료 기관을 간 경우에는 total ischemic time이 120분이 아닌 90분이다
+② Diagnostic angiogram 시행 후 가급적이면 PCI 시행
+☑ PCI가 가능한 의료 기관으로 가지 못했을 때 21ま
+① 환자를 평가 및 진단하는 DIDO time(Door In Door Out)이 30분 이하인가요?
+*DIDO time이란 PCI referral hospital(PCI가 불가능한 병원)에 들어가서 PCI receiving hospital(PCI 가능한 병원)으로 출발하는 데에 걸리는 시간을 말함 = 불가능 병원에서 체류한 시간
+→ yes) PCI할 수 있는 병원으로 보낼 때까지 FMC-device time이 120분 이내라면 transfer 합니다.
+*120분은 90분에 이송 시간 30분 더한 것, total ischemic time 120분
+→ no) PCI할 수 있는 병원으로 보낼 때 까지 FMC-device time이 120분을 넘긴다면
+30분 이내로 thrombolytic agent 치료 합니다 (30분은 이전의 Door to Needle time 개념)
+치료 후 최대한 빨리 PCI 가능한 병원으로 이송
++) 그런데 PCI 할 수 없는 병원에서 cardiogenic shock이나 severe HF 있다면 시간 고려하지 말고 무조건 보내라
+#. 치료 결과 평가
+- thrombolytic therapy 성공: symptom 소실 & EKG에 ischemia의 evidence
+(ST elevation이 90분 후에 50%이상 회복) 가 사라짐
+→ 이후 3시간 동안은 bleeding risk가 높으므로 intervention 없이 환자를 지켜본다.
+→ 3시간이 지난 다음 PCI 등을 진행
+⇒ routine parmaco-invasive strategy
+- thrombolytic therapy의 실패
+: ongoing angina 혹은 새롭게 생긴 LBBB → rescue PCI가 필요 → urgent transfer → diagnostic angiogram
+→ 다시 치료 방향 결정 (Drugs, PCI, CABG)
+25pf) 기억해야할 것:
+total ischemic time = golden time = 2시간
+PCI 가능한 병원 도착했으면 60분 안에 치료
+PCI 불가능 병원 도착이면 30분 내로 fibrinolytic agent 투여 시작
+STEMI 환자의 치료 – 22,23,25 수업에는 언급하지 않았지만 도움이 될 것 같아 뒤에 남겼습니다.
+: anti-platelet, anti-ischemic, anti-angional therapy → chronic stable angina
+dual anti-platelet therapy를 포함한 anti-thrombotic therapy가 시행되면서 거기에 반드시 anti-coagulation이
+되어야 하는게 non ST-elevation Acute coronary syndrome의 treatment.
+: 이제는 완전히 막혔기 때문에 myocardium이 damage를 받는다. 빨리 뚫어주는 것이 중요하다.
+: Reperfusion therapy가 추가된다.
+non ST-elevation MI에서는 thrombolytic therapy는 하면 안 된다. bleeding risk가 크기 때문이다.
+- Reperfusion 방법에는 Fibrinolysis와 Primary PCI가 있는데 이 중 primary PCI가 AMI의 현재 가장 좋은 치료
+: 빠르고 & mortality 줄여주고 & angina나 infarction의 재발 적고 & bleeding 등 부작용도 적다
+- PCI success rate는 95%까지 달하는 데에 비해 thrombolytic therapy는 즉각 개통되는 것도 아니고
+90분 개통율이 70-80% 미만이다.
+- 우리나라 같은 경우에는 중소 종합병원에서도 충분히 primary PCI를 시행할 수 있어 거의 대부분
+primary PCI로 치료한다.
+- 국토가 넓은 외국에서 위의 모식도 사용 (primary PCI를 사용 못하는 경우가 있기 때문),
+모식도에서 굵은 화살표는 얇은 화살표보다 더 선호하는 방법이라는 뜻
+퇴원용 약제 4가지는 ①aspirin ③ACE inhibitor ④β-blocker ⑤statin(HMG-CoA 환원요소)입니다.
+②CCB는 Acute therapy에서 β-blocker를 사용할 수 없는 경우에 고려하는 2차 선택 약제입니다.
+Medical Treatment of NSTE-ACS
+Acute therapy
+beta-blocker, aspirin, statin, ACEI 4가지 반드시 줌
+Bed rest, oxygen, ECG monitoring → oxygen은 hypoxia 있을 때만 투여 (saturation 90% 미만)
+nitrate → 혈압이 높은 초반에 아주 좋음, balanced vasodilator(preload, afterload 모두 control -> O2 demand 감소, supply 증가 효과), hypotension 시 금기
+20p) 24~48 시간 전에는 초기에는 IV도 가능하지만 이후에는 oral로 줘야 함, 하지만 48시간이 넘어서 사용하는 것은 권장하지 않음; Nitrate tolerance가 생길 수 있기 때문 (철칙 : 혈압이 낮은 환자한테 금기)
+β-blocker(HR-slowing CCB(second option - diltiazem)) : HR 감소, catecholamine의 작용을 block해서 anti-arrhythmogenic, MI의 재발을 막고 mortality 감소시킴, 금기증 없는 경우 초기에 반드시 사용하는 것이 좋음 → heart failure, AV conduction disturbances, 저혈압, 서맥 시 금기
+19pまnitroglycerine은 안 써도 되지만 β-blocker는 금기증 없는 경우 무조건 씀
+만약 β-blocker 쓰지 못하는 경우 2세대 CCB 고려해볼 수 있음
+ACE inhibitor or ARB → 혈압 괜찮다면 AV heart failure의 신호가 보일 때 쓰는 것이 좋음
+- Hypertension을 control하고 LV failure가 있는 ACS 환자들에게 있어서 반드시 사용 23Pま
+intensive Tx. with statin prior to PCI (statin - cholesterol lowering agent) - coronary a.내에서 항염작용
+- Anti-thrombotic therapy
+1)Dual anti-platelet therapy(DAPT) → Anti-platelet therapy 중 1세대: 혈소판감소 유발, 2세대: clopidogrel(ADP receptor blocker) 사용 3세대: prasugrel, ticagrelor
+요즘 쓰는 potent anti-platelet 약제 : Clopidogrel, Prasugrel, Ticagrelor 22Pま
+Prasugrel은 clopidogrel보다 potent해서 major bleeding의 risk ↑→ Ticagrelor를 많이 사용
+2)anti-coagulant therapy → Enoxaparin/Heparin : Indirect thrombin inhibitor 22Pま / Direct thrombin inhibitor : Bivalirudin / Factor X inhibitor : fondaparinux
+23검) Nitrate, Heparin은 초기에 IV로 쓰는게 원칙이다. 24-48시간 동안은 IV로 써주고 나중에 Oral로 바꾼다.
+Maintenance therapy 23Pま
+Dual anti-platelet therapy(DAPT), anti-ischemic therapy(beta-blocker, CCB, ARB/ACEI), lipid lowering agent
+lipid lowering agent(statin) 장기투여 → lipid core 생성 억제 기능
+DAPT : Aspirin + ADP Rc. blocker 중 하나, aspirin 단독투여 아님
+Nitrate (X) : Nitrate의 장기효과는 입증되지 않음
+4가지 약 : Aspirin, ACE inhibitor, β-blocker, Statin 23Pま
+Treatment strategies for NSTE-ACS
+Anti-ischemic treatment와 Anti-thrombotic treatment를 동시에 진행함 19Pま
+Antiplatelet therapy
+Aspirin
+ADP Rc blocker
+ex. Clopidogrel, Prasugrel(Clopidogrel보다 빠르고 강함), Ticagrelor(Pyrimidine 계통), Cangrelor(ATP 유사체)
+→ stable angina의 치료와는 다르게 Aspirin에 더해서 사용해야 함
+cf. Prasugrel과 clopidogrel은 간에서 대사되는데 prasugrel이 대사 단계가 하나로 작용이 빠르고 강함
+Glycoprotein Ⅱb/Ⅲa antagonists
+→ IIb/IIIa는 platelet aggregation에 중요한 역할, intra-coronary a.의 thrombus들을 해체하기 위해 antagonist가 필요함.
+25pf) stable angina에선 예방 차원, 여기서는 치료 차원
+Anticoagulant therapy 18Pま
+stable angina에는 없는 조건
+왜 써줘야 하나? → UA나 NSTEMI & STEMI는 Thrombotic occlusion이 기본적 pathophysiology이기 때문
+Unstable angina는 thrombus formation 됨 → thrombus가 더 커지지 않도록 anti-thrombotic therapy 추가
+Indirect thrombin inhibitor
+Heparin
+Low molecular weight heparin(enoxaparin)
+Fondaparinux (Factor Ⅹa inhibitor) - common pathway inhibitor
+Bivalirudin (Direct thrombin inhibitor)
+25pf) indrect thrombin inhibitor는 anti-thrombin III를 보조해서 thrombin 억제이므로 indirect, 거머리에서 추출한 물질 Bivalirudin은 thrombin을 direct로 막는다.
+Anti-anginal(ischemic) therapy
+Nitroglycerin(NTG)
+β-blocker : CCB보다 우선
+Calcium channel blockers (CCB) : BB를 사용하지 못할 때 CCB 고려
+Plaque stabilizing therapy
+post MI 후에 mortality 줄여주는 약제 (항염증 작용)
+Statin
+ACE inhibitors(ACEI)
+ARB
+Revascularization
+이제는 revascularization이 거의 필수처럼 쓰이고 있음
+cf. STEMI는 여기에 reperfusion therapy도 추가
+★★★ 18,23,25Pま王Pま 퇴원용 약제 4가지 : aspirin, ACE inhibitor, β-blocker, statin
+25검안) 피마인지 긴가민가한데 별표가 많아서 지우진 않았습니다. 추가로 찾아보니 aspirin 대신에 P2Y12 inhibitor도 추가된 DAPT라는 내용이 있었습니다. 나머지 약제는 일치합니다. 참고해주세요
+<23 기출문제>
+07
+57세 여자가 2시간 동안 지속되는 심한 가슴 통증과 심와부 불편감을 호소하며 개인 내과의원에 내원하였다. 지역 의원에서 검사한 심전도는 그림1과 같았다. 이에 환자는 근처 대학병원 응급실로 즉시 전원되었다. 환자는 급성 병색을 보이는 한편 지속되는 통증과 급체 증상을 호소하고 식은땀을 흘리고 있다. 내원시 혈압은 75/50mmHg, 심박수는 분당 53회다.
+청진에서 흉골우연 4번째 늑골 부위에서 GI/VI의 범수축기 심잡음이 들린다. 흉부 X선 검사에서 폐울혈의 소견은 없다. 이 환자의 진단명은?
+① 급성 승모판 부전
+② 만성 승모판 부전
+③ 우심실 경색
+④ 폐동맥 고혈압
+⑤ 심인성 쇼크
+1. 우심실 경색
+2. 전벽부 심실경색
+3. 급성 승모판 폐쇄부전증
+4. 폐동맥 고혈압
+5. 심인성 쇼크
+답 : 우심실경색
+심전도 그래프를 보면 inf. wall에 해당하는 lead Ⅱ, Ⅲ의 ST elevation이 관찰됩니다. 또한 원인모를 hypotension을 보이는 것으로 보아 inf. wall MI 환자에게서 흔히 나타나는 RV infarction임을 알 수 있습니다.
+순환기학 23년도 학습부 9번 고영엽 교수님
+4. Laboratory findings
+1) MI progresses through the temporal stages
+- Acute (first few hours ~ 7 days) 첫 주
+- Healing (7 days ~ 28 days) 한 달 이내
+- Healed (29 days ~) 한 달 이후
+2) Lab Tests of value in confirming the Dx. 22ま
+→ ECG, Serum biomarker, Cardiac imaging, nonspecific indices of tissue necrosis & inflammation
+23) Cardiac imaging에서 m/c 툴은 echocardiography
+(1) Electrocardiogram 17ま 大王ま 23Pま
+① ST-segment elevation; 특징적인 소견
+- transmural myocardial injury를 시사하는 소견
+- AMI 초기에 IRA(Infarct-Related Artery)의 total occlusion으로 인해 나타남
+- 심근세포의 repolarization에 문제가 생긴 것
+② Evolutional change of EKG 순서대로
+- Hyperacute T wave (tented T) - stage 1
+- j point가 따라 올라가면서 ST elevation 발생 - stage 2
+- ST elevation으로 plateau 형성 후 내려오면서 이후 T inversion - stage 3
+- Abnormal (Fixed) Q wave (width : 0.04 sec 이상 & depth : R wave에 비해 1/4 이상)
+→ Q wave는 septal depolarization으로 인해 나타남
+③ Infarct territory 20ま22Pま★20Pま“시험문제 출제” (ECG 주고 Infarct territory 물어보는 문제 출제)
+ⅰ. Apicoseptum : V1-V2 or V1-V3
+ⅱ. Anterior wall : V1-V4 특히 V3-V4를 involve
+ⅲ. Lateral wall : I, aVL, V5-V6 / high lateral MI: Ⅰ, aVL
+ⅳ. Inferior wall : II, III, aVF 18ま17ま19Pま 21ま
+- 여기에 ST elevation + 원인 모를 hypotension → 반드시 RV infarction을 의심하고 Rt. precordial lead 검사
+ⅴ. Posterior wall: Reciprocal change in V1 (mirror image) ま17Pま18Pま19Pま22Pま23Pま
+- 정상 V1 : small R
+- 20PまReciprocal change in V1: tall R(←abnormal Q )+ ST depression(←ST elevation)
+→ Post. wall MI를 의심해봐야 함
+→ post. lead (V7-V9)에서 ST elevation → Post. MI 확인.
+- V3,4,5 쪽으로 갈수록 R wave가 줄어드는 양상
+ⅵ. RV infartion : V3R, V4R에서 ST elevation 확인.
+II, III, aVF에 ST-elevation 보여서 inf. wall MI 있을 때 hypotension 있으면 의심
+→ right precordial lead- 우흉부유도 심전도 (V3R, V4R)를 확인한다.
++) V1-V6라면 extensive MI라고 생각해볼 수 있음
+cf) V1에서 tall R을 보이는 경우는 어떤 경우인가? (4가지) 17Pま18Pま
+- post. wall MI, counterclockwise rotation, RBBB, RVH
+23) 다 읽으시고 예시 들어주셨습니다.
+- inferior wall MI: right coronary a.
+- anterior wall MI: LAD
+- lateral wall MI: left circumflex a.
+위아래 ECG 상 V2,3,4,5에 ST-elevation이 있으므로 anterolateral wall에 병변이 있음을 알 수 있습니다. 초음파 상에서도 해당 부위에 병변, aneurysm이 생긴 것을 볼 수 있습니다.
+25검) aneursym으로 인해 papillary m.의 function이 떨어지는 경우 MR을 동반할 수 있으며, apex에서 systolic murmur와 grade 4/5에서 특징적인 thrill도 느껴질 수 있게 됩니다 (VS rupture와 myocardial rupture둘다 anterolateral MI로 생길 수 있는 complication이기 때문에 시험장에서는 ECHO를 통해 구분해야 할 것 같습니다)
+순환기학 23년도 학습부 9번
+(2) Myocardial rupture (심장 파열) ま
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar가 생기기도 전에 구멍이 나 버림
+⑤ 1주-3주 (주로 1주 이내)
+First MI와 Collateral 적은 경우에서 흔함
+⑥ Course
+- rupture → EMD(전기 신호만 있음) / hemopericardium→cardiac tamponade → sudden cardiac death
+(EMD: ElectroMechanical Dissociation)
+- Incomplete myocardial rupture → blood clot이 살짝 막음 → pericardium의 bulging → Pseudoaneurysm
+- true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+⑦ Tx : Early Op. (pericardiocentesis하고 patch 대줌)
+우선 ECG상으로 anterolateral 뱡향에 ST-elevation 되어있는 것을 보아 LAD infarct로 인한 complication이 발생했음을 알 수 있습니다. 범수축기 심잡음이 나는 것을 보아 대표적인 질환인 MR이나 VSD를 생각해 볼 수 있겠습니다. MR, VSD 모두 mechaninal complacation 에 해당합니다. 이때 Post-MI 1일 후 발생했다는 점, acute MR의 경우 posteromedial PM에 잘 생긴다는 점을 고려했을 때, 해당 환자는 MR이 아닌 VS rupture가 발생했다는 것을 추론할 수 있습니다. VS rupture는 post-MI 1일-4일에 발생하며, ant. wall과 post. wall에 둘다 생길 수 있습니다. (물론 VS rupture의 청진 부위는 심첨부가 아니지만, 구멍이 뚫리는 부위가 apical septumgrade IV 정도 되면 apex에서도 청진음이 잘 들리지 않을까 생각됩니다.)
+기출에 주어진 사진이 흑백이라 헷갈립니다. 도플러 사진이 있어서 flow 가 보이면 확실했겠지만... 23년도 학습부에 Ventricular septal rupture 2D echo 사진이 있었습니다. 기출과 같은 사진은 아니지만 학습에 참고하시면 좋겠습니다.
+순환기학 학습부 9번
+(3) Ventricular septal rupture ま 22ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals, HTN pts, 특히 thrombolytic therapy시 잘 생김
+→ damge받은 부분에 clot → thrombolytic therapy를 하면 그것이 녹아 defect 드러나 septal rupture.
+③ MVD : Anterior wall MI – Apical septum에 구멍
+Postero-Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일(첫 1주)
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt. Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV 단계 이상의 murmur) 새롭게 신체검사에서 확인
+- Echocardiography : LV와 RV 사이의 defect와 shunt를 확인.( 모자이크 패턴의 turbulent flow)
+- S-G catheter (Swan-Ganz catheter)
+: Intra-Jugular vein or Rt. subclavian vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+SVC → RA → RV → LV 에 도달한다면 Ventricular septal rupture가 있음을 진단할 수 있다.
+⑥ Tx : Early Op. (patch closure Op.)
+- 왼쪽 그림 (A): Diastole 상태
+· 빨간 화살표 : 심실사이중격 (IVS)
+- 오른쪽 그림 (B): Systole 상태
+· 정상 소견: systolic inward motion(세모 모양으로 apex가 막 부딪히듯이 안쪽으로 다가옴) & wall thickening
+· IVS가 두꺼워졌으므로 수축하는 중임
+· 노란색 원 안에 화살표 : systolic inward가 아니라 오히려 밖으로 나가는 방향으로 움직임 & 벽의 thinning이 관찰; diastole의 형태유지 (apical akinesia 또는 dyskinesia)
+· 이 경우 apex를 involve한 MI
+· IRA는 LAD (Ant. wall infarct)
+<Ventricular septal rupture following AMI (2-D Echo)>
+왼쪽 그림 (A): 주황색 원이 LV와 RV 사이 apical septum에 small defect.
+오른쪽 그림 (B)
+: Turbulent flow가 defect를 통해 lt. to rt.로 shunt flow를 만들고 있다. 이 defect가 확인되면 MI 후에 ventricular septal rupture가 Cx.로 온 것을 알 수 있다.
+medical treatment는 즉각적인 수술.
+<22 기출문제>
+심전도 그래프를 보면 inf. wall에 해당하는 lead Ⅱ, Ⅲ의 ST elevation이 관찰됩니다. 또한 원인모를 hypotension을 보이는 것으로 보아 inf. wall MI 환자에게서 흔히 나타나는 RV infarction임을 알 수 있습니다.
+4) RV infarction 21Pま22Pま18ま ★20Pま “시험문제 출제” (시험에 잘 나오겠지?)
+02
+45세 남자 환자가 2시간 동안 지속되는 심한 가슴 통증과 심와부 불편감을 호소하며 개인 내과의원에 내원하였다. 지역 의원에서 검사한 심전도는 그림1과 같았다. 이에 환자는 근처 대학병원 응급실로 즉시 전원되었다. 환자는 급성 병색을 보이는 한편 지속되는 통증과 급체 증상을 호소하고 식은땀을 흘리고 있다. 내원시 혈압은 75/50mmHg, 심박수는 분당 53회다. 청진에서 흉골우연 4번째 늑골 부위에서 GⅢ/Ⅵ의 범수축기 심잡음이 들린다. 흉부 X선 검사에서 폐울혈의 소견은 없다. 이 환자의 진단명은?
+① 전벽부 심근경색
+② 심인성 쇼크
+③ 우심실경색
+④ 폐동맥 고혈압
+⑤ 좌심실 혈전
+답: ③
+inf. wall MI 환자의 common Cx.
+inf. wall MI 환자의 원인 모를 Hypotension, CVP↑, no rale ⇨ RV infarction을 강력히 시사 20Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+② Dx 18Pま
+ⅰ. RV infarct 의심 소견 : Inf. MI + unknown hypotension (+ pulmonary congestion 등의 LHF sign 없음)
+가) Hypotension (systemic venous distension) /↑CVP, but no rale (LHF sign 없음)
+나) Kussmaul’s sign (흡기시 CVP가 감소하지 않고 증가하는 것, RV filling limitation)
+다) Paradoxical pulse (흡기시 과도하게 systolic pressure 감소하는 것)
+ⅱ. EKG : Rt. Precordial lead (V3R~V6R, 특히 V4R)
+ⅲ. Echocardiography : RV distension, RV Wall Motion Abnormality, ↓RVEF, no PE
+③ Hemodynamics : RA Pressure >10mmHg (정상 ≤5-6mmHg), RA Pressure/PCWP >0.8 (정상 약 0.5)
+④ Tx. 18ま 22Pま
+ⅰ. Volume expansion ま → 첫 번째 치료는 승압제가 아니라 “fluid replacement”가 답이다!!
+(preload 증가) 20Pま21ま
+- fluid replacement 계속해도 혈압 안 오르면 LV failure 의심,
+이 경우 S-G catheter로 monitoring 하면서 afterload 감소시켜줘야 함 (vasodilator)
+- 병리 : RV infarction → 폐순환량 감소 (CVP 증가) → LA, LV로의 혈액량 감소 → CO 감소 → Hypotension
+- 따라서 Volume expansion 통해 preload를 증가시켜야 한다. cf) RVP는 정상 systole에서 30mmHg 가량
+- 효과 : CO 유지 → tissue perfusion과 metabolic drainage 높임
+ⅱ. Effort to improve LV performance with attendant reduction of PCWP (18~20mmHg) & PAP
+ⅲ. If hypotension continued inspite of fluid replacement → LA filure를 동반한다고 판단
+→ Vasodilator with S-G catheter insertion
+5) LV thrombus
+(1) Incidence
+- Ant. wall MI는 10~40% 발생하나, Inf. wall MI는 거의 드물다.
+(2) Site
+- usually at apex
+· MV를 통해 LV로 들어온 혈액이 aorta로 나갈 때 실제로는 apex를 한 바퀴 돌아서 (소용돌이 형성) 나감
+→ LV가 제대로 pumping이 되지 않는 상태에서는 (예: apical dyskinesia) 저류가 생김
+→ LV의 trabeculation 등에 mural thrombus 생성 (large size)
+(3) Risk of embolization
+- Large size, mobility 있으면 emboli가 생길 가능성 커짐
+(4) Dx. tool : 2-D echocardiography
+√ Need for Anticoagulation (3~6Mo) in AMI (예방적 목적)
+- Extensive anterior wall MI
+- HF
+- Documentation of LV thrombi
+- Large apical aneurysm or dyskinesia
+<21 기출문제>
+우선 ECG상으로 anterolateral 뱡향에 ST-elevation 되어있는 것을 보아 LAD infarct로 인한 complication이 발생했음을 알 수 있습니다. 범수축기 심잡음이 나는 것을 보아 대표적인 질환인 MR이나 VSD를 생각해 볼 수 있겠습니다. 이때 Post-MI 1일 후 발생했다는 점, acute MR의 경우 posteromedial PM에 잘 생긴다는 점을 고려했을 때, 해당 환자는 MR이 아닌 VS rupture가 발생했다는 것을
+추론할 수 있습니다. VS rupture는 post-MI 1일-4일에 발생하며, ant. wall과 post. wall에 둘다 생길 수 있습니다. 물론 VS rupture의 청진 부위는 심첨부가 아니지만, 구멍이 뚫리는 부위가 apical septumgrade IV 정도 되면 apex에서도 청진음이 잘 들리지 않을까 생각됩니다. 확실하게 알려면 도플러 US 사진이 있으면 좋은데 죄다 흑백이네요... 아마 잘린 apex 부분에 defect가 있지 않을까 싶습니다.
+- 순환기 12번 학습부 고영엽 교수님
+(3) Ventricular septal rupture ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals, HTN pts, 특히 thrombolytic therapy시 잘 생김
+→ necrosis에 의해 혈전이 생겼는데, thrombolytic therapy를 하면 그것이 녹아 septal rupture 일으킴
+③ MVD : Anterior wall MI – Apical septum에 구멍
+Postero-Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt. Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV 단계 이상의 murmur)
+- Echocardiography : LV와 RV 사이의 defect와 blood passage를 확인.
+- S-G catheter (Swan-Ganz catheter)
+· Intra-Jugular vein or Rt. subclavian vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+· SVC → RA → RV → LV 에 도달한다면 Ventricular septal rupture가 있음을 진단할 수 있다.
+⑥ Tx : Early Op. (patch closure Op.)
+없습니다.
+(2) Myocardial rupture (심장 파열) ま
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium은 rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar 생기기도 전에 구멍이 나 버림
+⑤ Post-MI 1day~3wk 보통 1일~4일, First MI와 Collateral 적은 경우에서 흔함
+⑥ Course
+- rupture → EMD (전기 신호만 있음) / hemopericardium → cardiac tamponade → sudden cardiac death
+(EMD: ElectroMechanical Dissociation = Pulseless Electrical Activity, PEA)
+- Incomplete myocardial rupture → blood clot이 살짝 막음 → pericardium의 bulging → Pseudoaneurysm
+- true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+⑦ Tx : Early Op. (pericardiocentesis 우선 하고 수혈 또는 fluid replacement, patch 대줌)
+없습니다.
+<21 기출문제>
+60
+55세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/50mmHg, 심박수는 분당 46회였다. 이 환자에 대한 설명 중 옳은 것은?
+① 좌심실 전중격부의 심근경색이 의심된다.
+② 미만성 혈관 연축성 협심증이 의심된다.
+③ 혈압 상승을 위해 우선 생리식염수를 정맥투여한다.
+④ 허혈 개선을 위해 우선 베타차단제를 투여한다.
+⑤ 허혈 개선을 위해 우선 질산염을 정맥투여한다.
+<문제 해설>
+심전도 상 lead Ⅱ,Ⅲ,aVF에서 ST elevation이, 나머지 lead에서는 ST depression이 보입니다.
+임상 소견들과 종합했을 때 inf. wall의 STEMI가 의심되고, 저혈압이 있지만 심부전 등의 의심소견이 없기 때문에 RV infarction의 동반을 고려해야 합니다.
+① LV inf. wall infarction입니다. 전중격부 심근경색은 V1~V4에서 ST elevation이 보여야 합니다.
+② 혈관 연축성 협심증, 즉 variant angina도 일시적으로 ST elevation이 있을 수 있습니다. 하지만 주로 새벽에 발생하는 통증을 호소하기 때문에 우선적으로 고려할 진단은 아닙니다.
+③ RV infarction이 동반된 경우 우선적 처지는 fluid replacement이므로 정답입니다.
+④, ⑤ 모두 STEMI의 치료가 맞지만 이 문제에서는 RV infaction에 의한 저혈압의 교정이 우선입니다.
+단순히 STEMI의 치료만을 생각하고 답을 골랐으면 틀릴 수 있는 문제였습니다.
+하벽부의 ST분절 상승이 있으면서 원인 불명의 저혈압이 있다면 반드시 RV infarction을 생각해주세요!
+<순환계학 16번 고영엽p 이정석>
+2) Lab Tests of value in confirming the Dx
+→ ECG, Serum cardiac marker, Cardiac imaging이 중요
+(1) Electrocardiogram 17ま 大王ま
+① ST-segment elevation
+- transmural myocardial injury를 시사하는 소견
+- AMI 초기에 IRA(Infarct-Related Artery)의 total occlusion으로 인해 나타남
+- 심근세포의 repolarization에 문제가 생긴 것
+② EKG 의 시간에 따른 변화 추세
+- Hyperacute T wave (tented T)
+- j point가 따라 올라가면서 ST elevation 발생
+- 나중에 내려오면서 T inversion
+- Abnormal (Fixed) Q wave (width : 0.04 sec 이상 & depth : R wave에 비해 1/4 이상)
+→Q wave는 septal depolarization으로 인해 나타남
+③ Infarct territory 20ま ★20Pま “시험문제 출제” ( ECG 주고 Infarct territory 물어보는 문제 출제)
+ⅰ. Apicoseptum : V1-V2 or V1-3
+ⅱ. Anterior wall : V1-4 or V3-V4
+ⅲ. Lateral wall : I, aVL, V5-V6
+ⅳ. Inferior wall : II, III, aVF 18ま17ま19Pま
+- 여기에 ST elevation + 원인 모를 hypotension → 반드시 RV infarction을 의심하고 Rt. precordial lead 검사
+ⅴ. Posterior wall : Reciprocal change in V1 (mirror image) ま 17Pま18Pま 19Pま
+- 정상 V1 : small R
+- 20PまReciprocal change in V1 : tall R + ST depression + V7~V9를 post. lead라고 하는데 여기서 ST elevation이 보이면 Post. MI
+- V3,4,5 쪽으로 갈수록 R wave가 줄어드는 양상
+→ Post. wall MI를 의심해봐야 함
+ⅵ. RV infartion : V3R, V4R에서 ST-elevation 있으면 강력하게 의심
+cf) V1에서 tall R을 보이는 경우는 어떤 경우인가? (4가지) 17Pま18Pま (19: 내 강의와 상관없는 내용입니다)
+- post. wall MI, counterclockwise rotation, Complete RBBB, RVH
+<문제 해설>
+① 이완기 혈압 110은 absolute fibrinolytic contraindication에 해당되기 때문에 primary PCI가
+필요합니다.
+② 2주 전 담낭절제는 relative fibrinolytic contraindication에 해당되기 때문에 primary PCI가 필요합니다.
+③ 응급실에서 심폐소생술 10분 이상은 cardiogenic shock으로 보이므로, primary PCI가 필요합니다.
+④ cerebrovascular hemorrhage history가 있으면 absolute fibrinolytic contraindication에 해당되기
+때문에 primary PCI가 필요합니다.
+⑤ FMC-device time 120분 이상에서는 fibrinolysis가 PCI보다 선호됩니다.
+<순환계학 16번 고영엽p 이정석>
+2) Percutaneous Coronary Intervention
+(1) Primary PCI의 장점 – mortality, recurrent ischemia, recurrent MI, major bleeding 모두 감소, 짧은 시간에 complete revascularization 획득 가능
+(2) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock시 (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+- bypass occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+(3) Adjunctive PCI를 꼭 하는 경우
+- 약물 치료를 했는데도 post infarct ischemia(angina) 생겼을 때 (즉, 약물에 반응 없을 때)
+- Expansion of infarct or MI의 재발
+- thrombolytic therapy 실패시 하는 PCI
+** Fibrinolysis가 PCI보다 일반적으로 선호되는 경우 19Pま 20ま
+- 환자가 증상을 발현한 지 1시간이 안 되었을 때
+√ PCI를 하기에 적합한 병원으로의 transfer가 힘들 때 (이송 시간이 1시간 이상 걸릴 때)
+√ PCI 시행이 기대되는 시각이 Fibrinolysis 치료가 기대되는 시각보다 1시간 이상 지체될 때
+STEMI의 치료를 묻는 왕마 문제입니다. 매년 비슷하게 출제되고 있습니다.
+① Nitrate 투여는 STEMI의 기본 치료에 해당하므로 맞습니다.
+② 학습부에 명확히 나와있진 않지만, 당연히 저산소증이 있으면 산소공급이 필요합니다.
+③ Morphine은 흉통이 심한 경우 진통제로 사용 가능합니다.
+④ 저분자량 헤파린을 치료에 쓸 수 있으나, 환자는 뇌내출혈의 병력이 있기 때문에 금기입니다.
+이 환자에게는 적절한 치료라고 할 수 없습니다.
+⑤ primary PCI가 급성 STEMI의 근본적인 치료에 해당합니다. 따라서 맞습니다.
+#20,18기출 동일
+46
+다음 중 급성 ST분절 상승 심근경색 환자에서 약물을 이용한 재관류 대신 일차적 관상동맥 중재술이 필요한 경우는?
+① 우회혈관 폐쇄 또는 심인성 쇼크가 발생한 경우
+② 6개월 전 허혈성 뇌졸중의 병력이 있는 경우
+③ 응급실에서 10분 이상 심폐소생술을 시행 받은 경우
+④ 2주 전에 담낭절제수술을 받은 경우
+⑤ 이완기 혈압이 110mmHg 이상인 경우
+18년도에 기출하셨던 문제를 똑같이 출제하셨습니다.
+Fibrinolytic Tx. 가 금기인 경우와 primary PCI가 필요한 경우를 헷갈리지 않고 확실히 알아두시면 좋을 것 같습니다.
+① 우회혈관 폐쇄 또는 심인성 쇼크가 발생한 경우
+-> cardiogenic shock 또는 우회혈관 폐쇄시 빨리 primary PCI를 해주어야합니다. 이것은 primary PCI의 적응증입니다.
+② 6개월 전 허혈성 뇌졸중의 병력이 있는 경우
+③ 응급실에서 10분 이상 심폐소생술을 시행 받은 경우
+④ 2주 전에 담낭절제수술을 받은 경우
+⑤ 이완기 혈압이 110mmHg 이상인 경우
+-> ②~⑤는 Fibrynolytic Tx.가 금기되는 경우로 ②⑤는 절대적 금기, ③④는 상대적 금기입니다
+2019년 해설)
+수업 시간에 배운 내용에 따르면 fibrinolysis의 Contraindication과 Cardiogenic shock의
+두 경우 모두 Primary PCI를 시행해야 합니다.
+하지만 선지를 분석해본 결과 ①⑤는 Fibrinolytic Tx.의 Clear Clx, ②④는 Fibrinolytic Tx.의 Relative Clx., ③은 Primary PCI를 꼭 시행해야 하는 경우입니다.
+정답이 하나라고 가정했을 때 가장 가까운 답은 Cardiogenic shock라고 생각합니다.
+62
+젊은 남성이 급성 심근경색으로 치료받았다. 퇴원 시 처방할 약물로 적절하지 않은 것은?
+① CCB
+② 베타블로커
+③ 아스피린
+④ ACEI
+⑤ HMG-CoA 환원효소
+<문제 해설>
+퇴원시 처방해야할 mortality 감소에 중요한 약제 4가지는 반드시 외워주세요! beta blocker, ACE inhibitor, antiplatelet agent인 aspirin, plaque-stabilization인 statin입니다.
+<순환계학 16번 고영엽p 이정석>
+3) Drug Therapy for STEMI 大王ま19Pま
+1) beta blocker (anti-ischemic)
+- 그 어떤 약제보다도 가장 먼저 써야 하는 약
+- block arrhythmogenic effect of CA (카테콜아민)
+- ↓Myocardial O2 demand, ↓platelet aggregation, improve subendocardial perfusion
+2) anticoagulation (anti-thrombotic)
+3) antiplatelet agent (anti-thrombotic) : Aspirin, Clopidogrel (P2Y12 receptor blockers), GpIIb/IIIa inhibitor
+4) Nitrate (anti-ischemic)
+- Dilate epicardial coronary a. ↑collateral circulation, Dilate pul. vein
+- ↓preload & myocardial O2 demand, Antiplatelet effect
+- Hypotension이 없는 상태에서 long-acting agent 사용
+5) Ca channel blocker (anti-ischemic)
+- (beta blocker보다는 떨어짐)
+6) ACE inhibitor (plate stabilization) (안지오텐신 전환 효소)
+- ↓ 6.5% of mortality
+- More effective in ant. wall MI/ OMI/ HF
+- ACEI는 여러 경로를 차단해서 LV remodeling↓하는 역할(심장이 커지는 것을 예방)
+: afterload를 감소시켜 줌으로써 LV wall에 미치는 tension을 감소시켜주고,
+결국 infarct myocardium이 얇아지고 나중에 expansion되는 것을 압력을 낮춤 → HF의 incidence 낮춤
+7) Statin (plate stabilization)
+- HMG coA reductase inhibitor : atherosclerosis의 progression 막고 Anti PLT effect
+8) Morphine
+- acute MI 환자에 있어서 가장 강력한 analgesic
+- 위의 약들로 control 되지 않는 환자들에게서 사용할 수 있는 약물
+- Respiratory distress insufficiency를 유발할 수 있으므로 사용 시 주의해야 함
+大王ま # mortality 감소에 중요한 약제 4가지 “퇴원 시 처방해야 한다”
+20Pま ① beta blocker
+② ACE inhibitor (ACEI에 intolerable한 경우에는 ARB)
+③ antiplatlet agent : Aspirin
+④ Plaque-stabilization : statin
+A : aspirin, anti-platelet agent (dual anti-platelet agent)
+B : beta-blocker
+R : Ras blocker (ACE inhibitor, ARB, aldosteron blocker)
+S : statin
+<20 기출문제>
+40
+60세 여성 5일 전부터 발생했던 극심한 흉통 및 간헐적 재발을 주소로 내원했다. 다음중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK, CK-MB
+② Myoglobin
+③ sGOT 또는 hsCRP
+④ Troponin I, T
+⑤ NT-proBNP
+답 : ④
+이번에도 왕마문제입니다! 심근경색 진단에 가장 유용한 Biomarker를 고르라고 하면 망설임 없이 답으로 TnT, TnI를 골라주시면 됩니다.
+① CK-MB도 진단검사로 사용 가능하나, Troponin보다는 특이도가 낮습니다.
+(2) Blood test - Serum Cardiac Biomarker 王ま
+① CK-MB, TnT/TnI가 specificity가 좋기 때문에 주로 사용된다. ま
+→과거에는 LDH, SGOT, Myoglobin(가장 빨리 상승)을 사용했으나 Non-specific하여 요새 사용 안함
+② Specificity : TnI > TnT > CK-MB 19ま
+③ Cardiac Biomarkers in STEMI
+ⅰ. CK
+- 여러 종류의 CK 中 CK-MB가
+cardiac specificity가 좋음
+- damage 받은 후 6시간 내에 상승
+- peak time: 12시간~24시간
+- normalization: 72시간
+ⅱ. TnT / TnI
+- damage받으면 4-6시간 내에 혈중 수치 상승
+- peak time: 12시간~48시간
+- normalization: 7일~10일
+- Tn의 증가는 myocardial necrosis의 정도
+반영 & 예후와 연관이 있다
+- reperfusion (점선; 심근 효소 wash outま) 상태에서 peak와 normalization이 일찍 나타남
+- troponin이 CK에 비해 더 느리게 peak 찍고 Normalize 된다는 특징을 Acute MI 진단에 이용 가능 19Pま
+예) 혈액 검사시 TnT/Tn 수치I가 상승 되어 있는데 CK-MB 수치가 낮은 상태라면 3일 이상 된 acute MI & 7일 이상 된 Recent MI 의심
+→acute MI는 7일 이내에 발생한 경우를 말함
+20pま18ま즉, TnT 또는 TnI가 증상 발생 후 Interval을 두고 찾아온 환자의 MI 진단에 도움이 된다
+☑MI가 아닌데 Cardiac troponin이 상승하는 경우 20년도 추가-한 번 읽어보세요~
+1)cardiac
+-tachyarrhythmia
+-congestive heart failure
+-stress cardiomyopathy (Tako-tsubo cardiomyopathy)
+: DCMP의 일종으로 Apex가 dyskinetic해져 ballooning되어 문어 잡는 통발(Tako-tsubo)처럼 보임, stress가 해소되면 reversible함
+-그 외, infection, aortic dissection, coronary spasm, cardiac procedure, infiltrative disease(amyloidosis, sarcoidosis 등)
+2)non-cardiac or systemic
+-trauma(burn)
+-renal failure
+-sepsis, shock 등
+<19년도 기출문제>
+57
+60세 여성 5일 전부터 흉통. 심근경색 진단에 가장 유용한 검사는?
+① hsCRP
+② CK, CK-MB
+③ Troponin I, T
+④ Myoglobin
+⑤ NT-proBNP
+답 : ③
+<18년도 기출문제>
+15
+57세 남자 환자가 5일 전부터 발생했던 극심한 흉통 및 간헐적 재발을 주소로 내원했다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK, CK-MB
+② Myoglobin
+③ Troponin T or I
+④ hsCRP
+⑤ NT-proBNP
+답 : ③
+<17년도 기출문제>
+09
+9. 57세 남자 환자가 5일 전부터 발생했던 극심한 흉통 및 간헐적 재발을 주소로 내원했다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+⓵ CK, CK-MB
+⓶ Myoglibin
+⓷ Troponin T or I
+⓸ hsCRP
+⓹ NT-proBNP
+답: ⓷
+<16년도 이전 기출문제>
+16말 27
+60세 남자 환자가 1주일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK-MM
+② CK-MB
+③ Myoglobin
+④ Troponin T
+⑤ NT-proBNP
+[정답] : ④ Troponin T
+53
+57세 남자 환자가 1주일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK-MM
+② CK-MB
+③ Troponin T
+④ Myoglobin
+⑤ NT-proBNP
+45. 57세 남자 환자가 10일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+①LDH
+②트로포닌T
+③CK-MB
+④IMA(ischemia modified albumin)
+⑤hsCRP
+답 : ②
+10일 후에도
+남아있는 것
+은 troponin T
+49. 금성 심근경색증이 의심되는 환자에게 응급 심근효소검사를 시행하였다. 다음 보기 중 옳지 않는 것은?
+①경색 초기에 재관류 되면 심근효소의 증가는 더 오래 지속된다.
+②myoglobin은 심장 특이도가 낮은 심근효소검사이다.
+③troponin T는 심근 손상 후 2주일까지도 증가되어 있다.
+④troponin T의 증가 정도와 심근 손상 정도는 상관관계가 있다.
+⑤CK-MB는 상대적으로 특이도가 높은 심근 효소 검사이다.
+답 ①
+재관류되면 심근효소가 wash out되어 농도가 낮아진다.
+5. 57세 남자 환자가 1주일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK-MB
+② Myoglobin
+③ Troponin T
+④ NT-proCRP
+⑤ hsCRP
+41
+55세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/50mmHg, 심박수는 분당 46회였다. 이 환자에 대한 설명 중 옳은 것은?
+① 좌심실 전중격부의 심근경색이 의심된다.
+② 미만성 혈관 연축성 협심증이 의심된다.
+③ 혈압 상승을 위해 우선 생리식염수를 정맥투여한다.
+④ 허혈 개선을 위해 우선 베타차단제를 투여한다.
+⑤ 허혈 개선을 위해 우선 질산염을 정맥투여한다.
+답 : ③
+심전도 상 lead Ⅱ,Ⅲ,aVF에서 ST elevation이, 나머지 lead에서는 ST depression이 보입니다.
+임상 소견들과 종합했을 때 inf. wall의 STEMI가 의심되고, 저혈압이 있지만 심부전 등의 의심소견이 없기 때문에 RV infarction의 동반을 고려해야 합니다.
+① LV inf. wall infarction입니다. 전중격부 심근경색은 V1~V4에서 ST elevation이 보여야 합니다.
+② 혈관 연축성 협심증, 즉 variant angina도 일시적으로 ST elevation이 있을 수 있습니다. 하지만 주로 새벽에 발생하는 통증을 호소하기 때문에 우선적으로 고려할 진단은 아닙니다.
+③ RV infarction이 동반된 경우 우선적 처지는 fluid replacement이므로 정답입니다.
+④, ⑤ 모두 STEMI의 치료가 맞지만 이 문제에서는 RV infaction에 의한 저혈압의 교정이 우선입니다.
+단순히 STEMI의 치료만을 생각하고 답을 골랐으면 틀릴 수 있는 문제였습니다.
+하벽부의 ST분절 상승이 있으면서 원인 불명의 저혈압이 있다면 반드시 RV infarction을 생각해주세요!
+2) Lab Tests of value in confirming the Dx
+→ECG, Serum cardiac marker, Cardiac imaging이 중요
+(1) Electrocardiogram 17ま 大王ま
+① ST-segment elevation
+- transmural myocardial injury를 시사하는 소견
+- AMI 초기에 IRA(Infarct-Related Artery)의 total occlusion으로 인해 나타남
+- 심근세포의 repolarization에 문제가 생긴 것
+② EKG 의 시간에 따른 변화 추세
+- Hyperacute T wave (tented T)
+- j point가 따라 올라가면서 ST elevation 발생
+- 나중에 내려오면서 T inversion
+- Abnormal (Fixed) Q wave (width : 0.04 sec 이상 & depth : R wave에 비해 1/4 이상)
+→Q wave는 septal depolarization으로 인해 나타남
+③ Infarct territory ★20Pま “시험문제 출제” ( ECG 주고 Infarct territory 물어보는 문제 출제)
+ⅰ. Apicoseptum : V1-V2 or V1-3
+ⅱ. Anterior wall : V1-4 or V3-V4
+ⅲ. Lateral wall : I, aVL, V5-V6
+ⅳ. Inferior wall : II, III, aVF 18ま17ま19Pま
+- 여기에 ST elevation + 원인 모를 hypotension → 반드시 RV infarction을 의심하고 Rt. precordial lead 검사
+ⅴ. Posterior wall : Reciprocal change in V1 (mirror image) ま 17Pま18Pま 19Pま
+- 정상 V1 : small R
+- 20PまReciprocal change in V1 : tall R + ST depression + V7~V9를 post. lead라고 하는데 여기서 ST elevation이 보이면 Post. MI
+- V3,4,5 쪽으로 갈수록 R wave가 줄어드는 양상
+→ Post. wall MI를 의심해봐야 함
+ⅵ. RV infartion : V3R, V4R에서 ST-elevation 있으면 강력하게 의심
+cf) V1에서 tall R을 보이는 경우는 어떤 경우인가? (4가지) 17Pま18Pま (19: 내 강의와 상관없는 내용입니다)
+- post. wall MI, counterclockwise rotation, Complete RBBB, RVH
+<V2R, V3R, V4R, V5R, V6R lead 위치> < Post. lead 위치>
+· post.. lead 위치 : 5th ICS의 post axillary line, post. midclavicular line, vertebral transverse process 옆
+- V4R 위치 : 5th ICS Right midclavicular line
+4) RV infarction 18ま ★20Pま “시험문제 출제”
+inf. wall MI 환자의 common Cx.
+inf. wall MI 환자의 원인 모를 Hypotension , CVP↑, no rale ⇨ RV infarction을 강력히 시사 20Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+② Dx 18Pま
+ⅰ. Rv infarct 의심 소견 : Inf. MI + unknown hypotension (+ pulmonary congestion 등의 LHF sign 없음)
+가) Hypotension /↑CVP, but no rale (LHF sign 없음)
+나) Kussmaul’s sign (흡기시 JVP가 감소하지 않고 증가하는 것)
+다) Paradoxical pulse (과도하게 systolic pressure 감소하는 것)
+ⅱ. EKG : Rt. Precordial lead (V3R~V6R, 특히 V4R)
+ⅲ. Echocardiography : RV distension, RV Wall Motion Abnormality, ↓RVEF, no PE
+③ Hemodynamics : RA Pressure>10mmHg( 정상≤5-6mmHg), RA Pressure/PCWP >0.8 (정상 약 0.6)
+④ Tx 18ま
+ⅰ. Volume expansion ま →첫 번째 치료는 승압제가 아니라 “fluid replacement”가 답이다!! (preload 증가) 20Pま
+- 병리 : RV infarction → 폐순환량 감소 (CVP 증가) → LA, LV로의 혈액량 감소 → CO 감소 → Hypotension
+- 따라서 Volume expansion 통해 preload를 증가 시켜야 한다. cf) RVP는 정상 systole에서 30mmHg 가량
+- 효과 : CO 유지 → tissue perfusion과 metabolic drainagement 높임
+ⅱ. Effort to improve LV performance with attendant reduction of PCWP (18~20mmHg) & PAP
+ⅲ. If hypotension continued inspite of fluid replacement → Vasodilator with S-G catheter insertion
+<18년도 기출문제>
+16
+60세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/50mmHg, 심박수는 분당 55회였다. 이 환자에 대한 설명 중 옳은 것은?
+① 혈관 연축성 협심증이 의심된다.
+② 광범위한 전측벽부 심근경색이 의심된다.
+③ 허혈 개선을 위해 질산염의 정맥투여가 필요하다.
+④ 생리 식염수의 정맥투여가 우선 필요하다.
+⑤ 좌전하행동맥의 완전 폐쇄가 의심된다.
+답 : ④
+<17년도 기출문제>
+10
+10. 60세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원 시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/50mmHg, 심박 수는 분당 55회였다. 이 환자에 대한 설명 중 옳은 것은?
+① 혈관 연축성 협심증이 의심된다.
+② 광범위한 전측벽부 심근경색이 의심된다.
+③ 허혈 개선을 위해 질산염의 정맥투여가 필요하다.
+④ 생리식염수의 정맥투여가 우선 필요하다.
+⑤ 좌전하행동맥의 완전 폐쇄가 의심된다.
+답 : ④
+42
+50세 남자가 3시간 전부터 시작된 흉통을 주소로 응급실로 내원하였다. 혈압은 100/60mmHg, 심전도는 다음과 같다. 이 환자의 진단과 문제를 일으킨 것으로 생각되는 병변은?
+① 급성 전벽부 ST분절 상승 심근경색, 좌전하행동맥
+② 급성 하벽부 ST분절 상승 심근경색, 좌전하행동맥
+③ 급성 측벽부 ST분절 상승 심근경색, 좌전하행동맥
+④ 급성 전벽부 ST분절 상승 심근경색, 우관상동맥
+⑤ 급성 하벽부 ST분절 상승 심근경색, 우관상동맥
+답 : ①
+심근경색 의심 환자의 심전도를 해석하는 문제로, 17년도 기출문제와 거의 비슷하게 나왔습니다.
+V1~V4의 ST elevation이 보이므로 전측벽부의 심근경색이 있습니다. 우선 ②, ⑤는 아닙니다.
+다음으로 병변부위를 보면 전벽부 심근경색은 LAD, 측벽부 심근경색은 LCA, 하벽부 심근경색은 RCA에 병변이 있습니다. 따라서 정답은 ①입니다.
+올해 학습부에는 빠졌지만 Anterior/septal : LAD, Inferior : RCA, Lateral : LCA로 매칭해서 외워주세요.
+41번 문제 관련 이론을 참고해주세요.
+<17년도 기출문제>
+11
+11. 55세 남자가 2시간 전부터 시작된 흉통을 주소로 응급실로 왔다. 혈압은 110/70mmHg, 심전도는 다음과 같다. 이 환자의 진단과 문제를 일으킨 것으로 생각되는 병변은?
+① 급성 측벽부 ST분절 상승 심근경색, 좌회선동맥
+② 급성 전벽부 ST분절 상승 심근경색, 좌전하행동맥
+③ 급성 하벽부 ST분절 상승 심근경색, 좌전하행동맥
+④ 급성 전벽부 ST분절 상승 심근경색, 우관상동맥
+⑤ 급성 하벽부 ST분절 상승 심근경색, 우관상동맥
+답 : ②
+<16년도 이전 기출문제>
+50세 남자가 3시간 전부터 시작된 흉통을 주소로 응급실로 왔다. 혈압은 100/60mmHg, 심전도는 다음과 같다. 이 환자의 진단과 문제를 일으킨 것으로 생각되는 병변은?
+① 급성 전벽부 ST분절 상승 심근경색, 좌전하행동맥
+② 급성 하벽부 ST분절 상승 심근경색, 좌전하행동맥
+③ 급성 측벽부 ST분절 상승 심근경색, 좌전하행동맥
+④ 급성 전벽부 ST분절 상승 심근경색, 우관상동맥
+⑤ 급성 하벽부 ST분절 상승 심근경색, 우관상동맥
+[정답] : 1
+43
+77세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40mmHg, 맥박수는 98회/분, 호흡수 26회/분, 심첨부에서 GIV의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사상, 흉부유도 전체에서 ST분절이 3~4mm 상승되어 있었다. 다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 ST분절 상승 심근경색
+② 폐울혈과 급성 폐부종
+③ 건삭파열 및 유두근 파열
+④ 심근 파열과 심낭압전
+⑤ 펌프 부전과 심인성 쇼크
+답 : ⑤
+작년 기출과 비슷한 문제로, STEMI의 합병증을 묻고 있습니다.
+우선 ST분절의 상승과 흉통, 호흡곤란으로 볼 때 진단명인 ①은 당연히 맞습니다.
+②,③은 모두 acute MR에 의해 발생 가능하고, ④와 함께 mechanical complication에 속합니다.
+⑤는 다른 mechanical complication이 배제된 후에 진단을 내릴 수 있다는 점이 중요한데, 환자는 청진 시 수포음이 들리는 폐부종의 증상을 보이기 때문에 배제하여 진단하기 어렵습니다.
+따라서 가장 거리가 먼 진단은 ⑤입니다.
+6. Complications of AMI 19ま 王ま
+1) Cardiogenic shock
+mortality 가장 높다 17Pま
+(1) Pump failure
+- 병원에서 사망하는 STEMI 환자의 주된 원인
+- myocardial contractility의 장애 → 혈압이 저하되어 조직 내 적절한 혈류가 공급 못되는 상황
+(2) Diagnosis ま
+① Exclusion criteria
+- AMI의 Cx 중 mechanical Cx에 의한 것들은 배제해야 한다.
+- 즉, Shock의 course 가 순수한 pump failure로 인한 것일 때만 Cardiogenic shock이라 할 수 있다.
+② Clinical criteria
+- Peripheral vasoconstriction, Peripheral cyanosis, Mental confusion, and Oliguria
+③ Hemodynamic criteria
+- 지속적인 hypotension : 적어도 30분 이상 Systolic BP < 90mmHg
+- LVEDP (PCWP) > 18mmHg (Preload는 유지된 상태)임에도 불구하고
+- Cardiac index < 1.8L/min/m2 (CO 감소된 상태)
+(3) Treatment
+① Drug (초기 응급 약제): 저혈압을 해소한 후, afterload를 감소시킨다.
+- 저혈압 해소 (승압제) : Norepinephrine(대표적), Dopamine ( vasopressor ) / Dobutamine (inotropics, LV contraction 향상)18ま *EP는 아님
+승압제로 First 사용은 NE, 그 다음이 Dopamine(도파민도 HR 증가시켜서 처음부터 쓰지는 않음)
+epinephrine은 HR을 올리고 젖산 증가시켜서 승압제로 쓰지 않음에 주의!
+Dobutamine은 강심제로 수축력을 증가시키고 혈압을 올려줌
+- afterload 감소: Nitrate (vasodilator) / Norepinephrine (sympathomimetics)
+혈압이 안정된 후에는 CO를 올리기 위해 후부하를 줄여주는 약 사용
+-Vasopressor→Inotropics→Vasodilator의 순서대로 씀!
+② Reperfusion-Revascularization therapy 19Pま
+- 가장 중요한 treatment로 빠르면 빠를수록 좋다
+- ↓Mortality (up to 35%)
+- cardiogenic shock가 있으면 빨리 primary PCI 해줘야 함 (시간적 여유가 없다)
+③ IABP (=Intra-aortic balloon pump, 대동맥내 대위박동펌프) ま 18Pま19Pま
+- motality 감소는 못하지만 궁극적 치료 가기 위한 bridging therapy
+- IABP를 사용한 것과 사용하지 않은 것이 별반 차이가 없다는 연구로 현재 논란
+- Systole때에는 풍선이 감압이 되어 수축 & diastole 때에는 풍선이 팽창하는 작용
+- Femoral a. 통해 retrograde로 Lt. subclavian a. 기시부 직하방에 길쭉한 풍선의 끝이 오도록 함
+→ 풍선의 양쪽 끝이 Lt. subclavian a.와 Descending thoracic a.에 위치
+→ upper limb와 cerebral blood flow에 가는 혈류 방해 X
+- ↑Coronary a. perfusion pr. / ↑CO(10~20%)/ ↓Sys. BP /↑Dia. BP /↓PR /↑Urine output /↑RBF ま
+→수축기혈압 감소&후부하 감소로 CO 증가, 이완기혈압 증가로 Coronary perfusion 증가 (둘은 비례 관계)
+→urine output은 CO가 증가하니까 증가함
+→CO 증가는 미미한 편임
+- MAP (Mean Arterial Pressure)의 변화는 거의 없다
+- HR이 느려지면서 Cardiac cycle이 길어져서 diastolic filling time이 증가되어 Coronary blood flow가 증가
+보기출제ま
+가. 이완기에 풍선은 팽창하여 관동맥관류압을 증가시킨다. (O)
+나. 수축기혈압 감소가 있으나 이완기 혈압 증가가 있어서 평균혈압은 거의 변함없다 (O)
+다. 혈역학적으로 10~20% 의 심박출량 증가가 있다. (urine output도 증가) (O)
+라. 수축기때 풍선은 수축하지만 후부하는 감소한다. (O)
+④ Percutaneous MCS (Mechanical Circulation Support)
+- TandemHeart: 일종의 Pump로 trans-septal puncture를 통해 LA의 피가 LV를 우회하여 펌프로 보내지기 때문에 LV를 쉬게 해줌
+- VA-ECMO : Femoral a./v.를 이용해 산소는 넣어주고 이산화탄소는 제거한 혈액을 공급
+-Impella devices: LV에 넣게 되면 Aorta로 피를 잘 보낼 수 있게 하는 motor 역할을 함, Hemolysis& thrombosis가 부작용, CO 2.5-5L/min증가
+⑤ Surgically implanted devices
+3) Mechanical Complications
+(1) Acute MR
+- Common onset : infarction 후 1주, 늦어도 2주 내 발병 ま
+① Papillary m. (PM) rupture
+- Posteromedial PM이 m/c 파열 ∵ PDA (posterior desc. a; RCA의 가지.)가 single blood supply 하므로 취약
+( cf. Anterolateral PM은 dual blood supply 받음 : LAD, LCX )
+② AMI 사망률의 5% 를 차지
+③ Post-inf. wall MI → LA compliance 증가되지 않은 상황 → Acute pulmonary edema
+- 서서히 MR이 오면 LA가 받아들일 준비가 되어 compliance↑(ΔV/ΔP) → pul. v. 로 압력이 전달되지 않음
+- 급격히 MR이 오면 LA가 받아들일 준비가 되지 않음 → LV pr. 가 LA를 지나 고스란히 pul. v로 전달
+→ PCWP↑ → pul. edema 생성 (가장 문제)
+④ D/D ( by Echocardiography 19ま )→감별은 초음파로!
+ⅰ. PM dysfunction, Chordae rupture
+ⅱ. VS rupture (Acute MR은 Apical pansystolic murmur & thrill), RVI, TR ass/w pul. embolism
+⑤ Echocardiography
+- Severe MR, Ruptured PM head moving, Hyperkinetic LV
+⑥ Tx: early operation을 통해 과거 25%였던 mortality를 더 낮출 수 있다.
+(2) Myocardial rupture (심장 파열) ま
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar가 생기기도 전에 구멍이 나 버림
+⑤ 1주-3주 (주로 1주 이내)
+First MI와 Collateral 적은 경우에서 흔함
+⑥ Course
+- rupture → EMD(전기 신호만 있음) / hemopericardium→cardiac tamponade → sudden cardiac death
+(EMD: ElectroMechanical Dissociation)
+- Incomplete myocardial rupture → blood clot이 살짝 막음 → pericardium의 bulging → Pseudoaneurysm
+- true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+⑦ Tx : Early Op. (pericardiocentesis하고 patch 대줌)
+(3) Ventricular septal rupture ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals , HTN pts 의 특히 thrombolytic therapy시 잘 생김
+→ necrosis에 의해 혈전이 생겼는데, thrombolytic therapy를 하면 그것이 녹아 septal rupture 일으킴
+③ MVD : Anterior wall MI – Apical septum에 구멍
+Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt.Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV단계 이상의 mumur)
+- Echocardiography
+- S-G catheter (Swan-Ganz catheter)
+· Jugular vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+· SVC → RA → RV → LV 에 도달한다면 Ventricular septal rupture가 있음을 진단할 수 있다.
+⑥ Tx : Early Op. (patch closure Op.)
+(4) pseudoaneurysm
+<19년도 기출문제>
+<18년도 기출문제>
+91
+60세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40㎜Hg, 맥박수는 98회/분, 심첨부에서 GⅣ의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사 상, 흉부유도 전체에서 ST분절이 3~4㎜ 상승되어 있었다.
+다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 폐부종
+② 심근 파열 및 심낭압전
+③ 급성 심근경색
+④ 펌프 부전
+⑤ 유두근 파열
+답 : ① ④
+19
+60세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40㎜Hg, 맥박수는 98회/분, 심첨부에서 GⅣ의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사상, 흉부유도 전체에서 ST분절이 3~4㎜ 상승되어 있었다. 다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 심근경색
+② 급성 폐부종
+③ 유두근 파열
+④ 심근 파열
+⑤ 펌프 부전
+답 : ② ⑤
+44
+65세 여자가 2시간 전에 발생한 극심한 흉통을 주소로 응급실에 내원하였다. 내원 당시 혈압은 80/50mmHg, 심박수는 90/min이었다. 과거력상 4개월 전 뇌내출혈로 입원하여 치료받은 적이 있었다. 이 환자에서 급성 ST분절 상승 심근경색이 의심될 때 다음 중 적절한 치료가 아닌 것은?
+① Isosorbide dinitrate 정맥주사
+② 저산소증 있으면 O2(2~4L/min) 공급
+③ 극심한 통증 경감을 위한 morphine 투여
+④ 저분자량 헤파린 투여
+⑤ 응급 관상동맥조영술 및 중재술
+답 : ④
+26검안) ①
+STEMI의 치료를 묻는 왕마 문제입니다. 매년 비슷하게 출제되고 있습니다.
+① Nitrate 투여는 STEMI의 기본 치료에 해당하므로 맞습니다.
+② 학습부에 명확히 나와있진 않지만, 당연히 저산소증이 있으면 산소공급이 필요합니다.
+③ Morphine은 흉통이 심한 경우 진통제로 사용 가능합니다.
+④ 저분자량 헤파린을 치료에 쓸 수 있으나, 환자는 뇌내출혈의 병력이 있기 때문에 금기입니다.
+이 환자에게는 적절한 치료라고 할 수 없습니다.
+⑤ primary PCI가 급성 STEMI의 근본적인 치료에 해당합니다. 따라서 맞습니다.
+7. Reperfusion Tx for Pts with STEMI
+-Reperfusion 방법에는 Fibrinolysis와 Primary PCI가 있는데 이 중 primary PCI가 AMI의 현재 가장 좋은 치료
+: 빠르고 & mortality 줄여주고 & angina나 infarction의 재발 적고 & bleeding 등 부작용도 적다
+-PCI success rate는 95%까지 달하는 데에 비해 thrombolytic therapy는 즉각 개통되는 것도 아니고 90분 개통율이 70-80% 미만이다.
+-우리나라 같은 경우에는 중소 종합병원에서도 충분히 primary PCI를 시행할 수 있어 거의 대부분 primary PCI로 치료한다.
+-국토가 넓은 외국에서 위의 모식도 사용 (primary PCI를 사용 못하는 경우가 있기 때문), 모식도에서 굵은 화살표는 얇은 화살표보다 더 선호하는 방법이라는 뜻
+☑ PCI가 가능한 의료 기관으로 간 경우
+· 가급적이면 PCI 가능한 곳으로 가는 게 좋음
+· Door-to-Balloon Time (과거 용어) : 응급이송체계를 통해 병원에 와서 Ballon intervention 할 때까지 걸린 시간
+① FMC-device time (요즘 용어) 90분 이하여야 함. (Door to balloon time과 같은 말)
+√ FMC = First Medical Contact : ambulance 등 응급이송체계에서 의료진 만나 치료를 받을 수도 있음
+√ Device : Balloon 이외에도 thrombectomy 등의 수술로 다른 장치를 쓸 수 있다
+② Diagnostic angiogram 시행 후 가급적이면 PCI 시행
+☑ PCI가 가능한 의료 기관으로 가지 못했을 때
+①환자를 평가 및 진단하는 DIDO time(Door In Door Out)이 30분 이하인가요?
+*DIDO time이란 PCI referral hospital(pci가 불가능한 병원)에서 PCI receiving hospital(pci 가능한 병원)까지 가는 데에 걸리는 시간을 말함
+→ yes) PCI할 수 있는 병원으로 보낼 때 까지 FMC-device time이 120분 이내라면 transfer 합니다.
+*120분은 90분에 이송 시간 30분 더한 것
+→ no) PCI할 수 있는 병원으로 보낼 때 까지 FMC-device time이 120분을 넘긴다면
+30분 이내로 thrombolytic agent 치료 합니다 (30분은 이전의 Door to Needle time 개념)
+→ 이후 3시간 동안은 bleeding risk가 높으므로 처치 없이 환자를 지켜본다
+→ 처치 이후 3시간 ~ 24시간 사이에 angiography 시행
+- 치료 결과 평가
+- successful thrombolytic therapy : symptom 소실 & EKG에 ischemia의 evidence가 사라짐
+- thrombolytic therapy의 실패
+: ongoing angina 혹은 새롭게 생긴 LBBB → rescue PCI가 필요 → urgent transfer → diagnostic angiogram → 다시 치료 방향 결정 (약, PCI, CABG)
+1) Fibrinolysis (Thrombolytic therapy) (19:용량 같은 것은 전혀 몰라도 됩니다~)
+- presentation 후 30분 이내에 fibrin이 뭉쳐지기 전 fresh한 상태에서 치료하는 것이 효과가 가장 좋다
+- STEMI 증상 발현 1시간 이내에 치료했을 때 in-hospital death의 Relative Risk를 50% 줄일 수 있다.
+(1) 치료의 목표
+-prompt restoration of full coronary arterial patency
+(2) 약물 종류
+- tissue plasminogen activator (tPA), urokinase, streptokinase, tenecteplase (TNK), reteplase (rPA)
+(진하게 표시한 것들이 요즘 잘 사용하는 약물)
+· Streptokinase : 요즘은 allergic reaction이 많아서 아예 사용하고 있지 않은 약물
+(3) Timing of fibrinolysis 19Pま
+- most benefit : 증상 발현 1~3시간 이내 (30분 이내에 병원에 오는 것은 무리)
+- modest and intermediate benefit : 6시간(과거의 Golden time) 이내
+- some benefit : ischemia sx.(chest pain) 이 계속되거나 새롭게 LBBB가 생기는 경우 등 evidence가 있으면 12시간-24시간 까지
+(4) Fibrinolysis가 PCI보다 일반적으로 선호되는 경우 19Pま
+- 환자가 증상을 발현한 지 1시간이 안 되었을 때
+√ PCI를 하기에 적합한 병원으로의 transfer가 힘들 때 (이송 시간이 1시간 이상 걸릴 때)
+√ PCI 시행이 기대되는 시각이 Fibrinolysis 치료가 기대되는 시각보다 1시간 이상 지체될 때
+(5) Clear(Absolute) Contraindication to Fibrinolytic Tx. 17,18Pま,18ま
+① History of cerebrovascular hemorrhage at any time 과거의 언제 event라도 안 됨
+② A nonhemorrhagic stroke or other CVA within the past year 1년 내에 TIA를 포함한 Ischemic stroke가 있었던 경우
+③ Uncontrolled Marked hypertension (SBP>180 mmhg &/or DBP>110mmHg)
+④ Suspicion of aortic dissection aortic dissection이 healing 되는 과정을 방해해 더 악화 시킬 수 있음
+⑤ Active internal bleeding (excluding menses) – 생리혈은 제외 생리혈은 uterine contraction에 의해 지혈되므로
+(6) Relative Contraindication to Fibrionlytic Tx.
+① Current use of anticoagulants (INR ≧ 2)
+② A recent (<2 weeks) invasive or surgical procedure or prolonged (>10 min) CPR ま
+③ Known bleeding diathesis
+④ Pregnancy
+⑤ A hemorrhagic ophthalmic condition (diabetic retinopathy)
+⑥ Active peptic ulcer disease
+⑦ A history of severe hypertension (currently adequately controlled)
+⑧ Risk of an allergic reaction to streptokinase
+2) Percutaneous Coronary Intervention
+- primary PCI : 사전 thrombolytic tx. 없는 PCI
+- adjunctive PCI : thrombolytic tx. 후 시행한 PCI
+· rescue, immediate, delayed, elective
+20년도) 표 skip
+(1) Primary PCI ≥ Thrombolytic therapy
+(2) Primary PCI의 장점 – mortality, recurrent ischemia, recurrent MI, major bleeding 모두 감소, 짧은 시간에 complete revascularization 획득 가능
+(3) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock시 (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+- bypass occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+(4) Adjunctive PCI를 꼭 하는 경우
+- 약물 치료를 했는데도 post infarct ischemia(angina) 생겼을 때 (즉, 약물에 반응 없을 때)
+- Expansion of infarct or MI의 재발
+- thrombolytic therapy 실패시 하는 PCI
+3) Drug Therapy for STEMI 大王ま19Pま
+1) beta blocker
+- 그 어떤 약제보다도 가장 먼저 써야 하는 약
+- block arrhythmogenic effect of CA (카테콜아민)
+- ↓Myocardial O2 demand, ↓platelet aggregation, improve subendocardial perfusion
+2) anticoagulation
+3) antiplatelet agent : Aspirin, Clopidogrel, GpIIb/IIIa inhibitor
+4) Nitrate
+- Dilate epicardial coronary a. ↑collateral circulation, Dilate pul. vein
+- ↓preload & myocardial O2 demand, Antiplatelet effect
+- Hypotension이 없는 상태에서 long-acting agent 사용
+5) Ca channel blocker
+- (beta blocker보다는 떨어짐)
+6) ACE inhibitor (안지오텐신 전환 효소)
+- ↓ 6.5% of mortality
+- More effective in ant. wall MI/ OMI/ HF
+- ACEI는 여러 경로를 차단해서 LV remodeling↓하는 역할(심장이 커지는 것을 예방)
+: afterload를 감소시켜 줌으로써 LV wall에 미치는 tension을 감소시켜주고,
+결국 infarct myocardium이 얇아지고 나중에 expansion되는 것을 압력을 낮춤 → HF의 incidence 낮춤
+7) Statin
+- HMG coA reductase inhibitor : atherosclerosis의 progression 막고 Anti PLT effect
+8) Morphine
+- acute MI 환자에 있어서 가장 강력한 analgesic
+- 위의 약들로 control 되지 않는 환자들에게서 사용할 수 있는 약물
+- Respiratory distress insufficiency를 유발할 수 있으므로 사용 시 주의해야 함
+大王ま # mortality 감소에 중요한 약제 4가지 “퇴원 시 처방해야 한다”
+20Pま ① beta blocker
+② ACE inhibitor (ACEI에 intolerable한 경우에는 ARB)
+③ antiplatlet agent : Aspirin
+④ Plaque-stabilization : statin
+<18년도 기출문제>
+<16년도 이전 기출문제>
+17
+57세 남자가 2시간 전에 발생한 극심한 흉통을 주소로 응급실에 내원하였다. 내원 당시 혈압은 80/50mmHg, 심박수는 90/min이었다. 과거력상 4개월 전 뇌내출혈로 입원하여 치료받은 적이 있었다. 이 환자에서 급성 ST분절 상승 심근경색이 의심될 때, 다음 중 적절한 치료가 아닌 것은?
+① Isosorbide dinitrate 정맥주사
+② 저산소증 있으면 O2(2~4L/min) 공급
+③ 통증이 심하면 morphine 투여
+④ 저분자량 헤파린 투여
+⑤ 일차적 관상동백 중재술(primary PCI)
+답 : ④
+29
+57세 남자가 2시간 전에 발생한 극심한 흉통을 주소로 응급실에 내원하였다. 내원당시 혈압은 80/50mmHg, 심박수는 90/min이었다. 과거력상 4개월 전 뇌내출혈로 입원하여 치료받은 적이 있었다. 이 환자에서 급성 ST분절 상승 심근경색이 의심될 때 다음 중 적절한 치료가 아닌 것은?
+① Isosorbide dinitrate 정맥주사
+② 저산소증 있으면 O2(2~4L/min) 공급
+③ 통증이 심하면 morphine 투여
+④ 저분자량 헤파린 투여
+⑤ 일차적 관상동백 중재술(primary PCI)
+[정답] : 4
+56
+62세 남자가 2시간 전에 발생한 극심한 흉통을 주소로 응급실에 내원하였다. 내원 당시 혈압은 80/50mmHg, 심박수는 90/min이었다. 과거력상 4개월 전 뇌내출혈로 입원하여 치료받은 적이 있었다. 이 환자에서 급성 ST분절 상승 심근경색이 의심될 때 다음 중 적절한 치료가 아닌 것은?
+① Isosorbide dinitrate 정맥주사
+② 저산소증 있으면 O2(2~4L/min) 공급
+③ 통증 심하면 Morphine 투여
+④ 저분자량 헤파린 투여
+⑤ 일차적 관상동맥 중재술(Primary PCI)
+[정답] : ④
+55. 62세 남자가 2시간 전에 발생한 극심한 흉통을 주소로 응급실에 내원하였다. 과거력상 4개월 전 뇌내출혈로 입원하여 치료받은 적이 있었다. 이환자에서 급성 ST분절 상승 심근경색이 의심될 때 다음 중 적절한 치료가 아닌 것은?
+①nitroglycerin 0.4-0.6mg 설하투여
+②저산소증 있으면 산소(2-4L/min) 공급
+③통증심하면 몰핀 투여
+④일차적 관상동맥 중재술
+⑤즉각적인 혈전용해술
+답 ⑤
+46
+다음 중 급성 ST분절 상승 심근경색 환자에서 약물을 이용한 재관류 대신 일차적 관상동맥 중재술이 필요한 경우는?
+① 우회혈관 폐쇄 또는 심인성 쇼크가 발생한 경우
+② 6개월 전 허혈성 뇌졸중의 병력이 있는 경우
+③ 응급실에서 10분 이상 심폐소생술을 시행 받은 경우
+④ 2주 전에 담낭절제수술을 받은 경우
+⑤ 이완기 혈압이 110mmHg 이상인 경우
+18년도에 기출하셨던 문제를 똑같이 출제하셨습니다.
+Fibrinolytic Tx. 가 금기인 경우와 primary PCI가 필요한 경우를 헷갈리지 않고 확실히 알아두시면 좋을 것 같습니다.
+① 우회혈관 폐쇄 또는 심인성 쇼크가 발생한 경우
+-> cardiogenic shock 또는 우회혈관 폐쇄시 빨리 primary PCI를 해주어야합니다. 이것은 primary PCI의 적응증입니다.
+② 6개월 전 허혈성 뇌졸중의 병력이 있는 경우
+③ 응급실에서 10분 이상 심폐소생술을 시행 받은 경우
+④ 2주 전에 담낭절제수술을 받은 경우
+⑤ 이완기 혈압이 110mmHg 이상인 경우
+-> ②~⑤는 Fibrynolytic Tx.가 금기되는 경우로 ②⑤는 절대적 금기, ③④는 상대적 금기입니다
+(4) Fibrinolysis가 PCI보다 일반적으로 선호되는 경우 19Pま
+- 환자가 증상을 발현한 지 1시간이 안 되었을 때
+√ PCI를 하기에 적합한 병원으로의 transfer가 힘들 때 (이송 시간이 1시간 이상 걸릴 때)
+√ PCI 시행이 기대되는 시각이 Fibrinolysis 치료가 기대되는 시각보다 1시간 이상 지체될 때
+(5) Clear(Absolute) Contraindication to Fibrinolytic Tx. 17,18Pま,18ま
+① History of cerebrovascular hemorrhage at any time 과거의 언제 event라도 안 됨
+② A nonhemorrhagic stroke or other CVA within the past year 1년 내에 TIA를 포함한 Ischemic stroke가 있었던 경우
+③ Uncontrolled Marked hypertension (SBP>180 mmhg &/or DBP>110mmHg)
+④ Suspicion of aortic dissection aortic dissection이 healing 되는 과정을 방해해 더 악화 시킬 수 있음
+⑤ Active internal bleeding (excluding menses) – 생리혈은 제외 생리혈은 uterine contraction에 의해 지혈되므로
+(6) Relative Contraindication to Fibrionlytic Tx.
+① Current use of anticoagulants (INR ≧ 2)
+② A recent (<2 weeks) invasive or surgical procedure or prolonged (>10 min) CPR ま
+③ Known bleeding diathesis
+④ Pregnancy
+⑤ A hemorrhagic ophthalmic condition (diabetic retinopathy)
+⑥ Active peptic ulcer disease
+⑦ A history of severe hypertension (currently adequately controlled)
+⑧ Risk of an allergic reaction to streptokinase
+(3) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock시 (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+- bypass occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+2019년 해설 수정)
+수업 시간에 배운 내용에 따르면 fibrinolysis의 Contraindication과 Cardiogenic shock의
+두 경우 모두 Primary PCI를 시행해야 합니다.
+하지만 선지를 분석해본 결과 ①⑤는 Fibrinolytic Tx.의 Clear Clx, ②④는 Fibrinolytic Tx.의 Relative Clx., ③은 Primary PCI를 꼭 시행해야 하는 경우입니다.
+정답이 하나라고 가정했을 때 가장 가까운 답은 Cardiogenic shock라고 생각합니다.
+47
+63세 남자 환자가 2개월 전부터 반복적으로 발생하는 흉통으로 병원에 왔다. 고혈압으로 치료 중이었으며, 40갑년의 흡연가이다. 핵의학 검사에서 여러 부위에 가역적 혈류 결손이 의심되는 소견이 보여 관상동맥 조영술을 시행하였다. 이 환자의 치료에 대해 맞는 것은?
+① 치료 방법의 결정을 위해 운동부하 심전도 검사가 필요하다.
+② 만성 안정형 협심증이므로 적절한 약물치료만으로 충분하다.
+③ 경피적 또는 수술적 관상동맥 재개통술의 적응증이 된다.
+④ 금연과 철저한 혈압관리는 장단기 예후에 큰 영향이 없다.
+⑤ 관상동맥중재술이 우회로술에 비해 재협착의 빈도가 낮다.
+① 치료 방법의 결정을 위해 운동부하 심전도 검사가 필요하다.
+-> CAG 결과 관상동맥이 막혀있으므로 angina가 발생할 수 있고 exercise stress test 시행시 위험할 수 있으므로 하면 안됩니다.
+② 만성 안정형 협심증이므로 적절한 약물치료만으로 충분하다.
+-> ‘평소에는 정상이다가 운동 유발시 흉통이 발생하는 만성 안정형 협심증‘이 아니고, 2개월동안 반복적으로 발생한 흉통이므로 unstable angina라고 생각합니다. CAG 결과 관상동맥이 막혀있으므로 약물 치료가 아닌, 수술을 실시해야 합니다.
+③ 경피적 또는 수술적 관상동맥 재개통술의 적응증이 된다.
+-> 영상 사진을 보게 되면, Left main coronary a.가 막혀서 LCX와 LAD에 혈액이 흐르지 않고 있습니다. Left main disease의 경우 CABG가 더 유리하고, 고혈압이 있을 경우 CABG가 효과적이나 PCI와 CABG 모두를 고려할 수 있습니다. 영상만으로 판단하기 어렵지만, 결과적으로 reperfusion-revascularization(재개통술)의 적응증이 됩니다.
+④ 금연과 철저한 혈압관리는 장단기 예후에 큰 영향이 없다.
+-> 흡연자에게 금연은 큰 영향이 있고, 원인 질환인 고혈압을 관리하는 것은 예후에 영향을 줍니다.
+⑤ 관상동맥중재술이 우회로술에 비해 재협착의 빈도가 낮다.
+-> 관상동맥 중재술이 우회로술에 비해 재협착의 빈도가 더 높습니다. PCI는 stent를 이용하기 때문에 stenosis 가 더 잘 일어납니다.
+학습부에 해당내용을 찾을 수 없었으나, ③ 번이 정답이라고 생각합니다...
+<Exercise Stress Testing의 금기증 > 王ま 18pま,20pま
+- 48시간 이내 Rest(Unstable) angina가 있는 경우
+- 심장박동의 리듬이 불안정한 경우
+- AS가 심각한 경우 (cardiac output이 적은상태)
+- 급성 심근염인 경우
+- 조절되지 않는 심부전이 있는 경우
+- Severe pulmonary hypertension
+- Acvtive infective endocarditis
+② Stress Myocardial Radionuclide Perfusion Imaging
+-exercise나 pharmacologic stress를 가하면서 Thallium 201 or technetium 99m sestamibi를 사용
+- stress를 먼저 찍고 stable상태를 찍음 (stress일 때도, rest일때도 좋으면 normal인 상태!)
+- fixed : 방사선동위원소 uptake를 못한다는 뜻 myocardial infarction이후에 scar가 된 부분임
+= old infarct → 비가역적임
+- partially reversible : ischemia & infarct 혼재
+- completely reversible : reversible ischemia → 기능회복 가능! (재관통 했을 때 benefit이 있음)
+- 검게 나타난 부분이 perfusion이 안 되는 상태 (히말라야 눈 쌓인 산을 상상 → 하얀 부분 정상)
+- 안정 시에 좋아지면 가역적, 안정 시에도 그대로면 비가역적(fixed defect) 이미 necrosis 발생한 것
+7. Reperfusion Tx for Pts with STEMI
+-Reperfusion 방법에는 Fibrinolysis와 Primary PCI가 있는데 이 중 primary PCI가 AMI의 현재 가장 좋은 치료
+: 빠르고 & mortality 줄여주고 & angina나 infarction의 재발 적고 & bleeding 등 부작용도 적다
+-PCI success rate는 95%까지 달하는 데에 비해 thrombolytic therapy는 즉각 개통되는 것도 아니고 90분 개통율이 70-80% 미만이다.
+-우리나라 같은 경우에는 중소 종합병원에서도 충분히 primary PCI를 시행할 수 있어 거의 대부분 primary PCI로 치료한다.
+-국토가 넓은 외국에서 위의 모식도 사용 (primary PCI를 사용 못하는 경우가 있기 때문), 모식도에서 굵은 화살표는 얇은 화살표보다 더 선호하는 방법이라는 뜻
+2) Percutaneous Coronary Intervention
+(1) Primary PCI ≥ Thrombolytic therapy
+(2) Primary PCI의 장점 – mortality, recurrent ischemia, recurrent MI, major bleeding 모두 감소, 짧은 시간에 complete revascularization 획득 가능
+(3) Primary-PCI를 꼭 해야 하는 경우 17Pま18ま
+- thrombolytic tx를 할 수 없을 때 (Thrombolytic tx.의 contraindication에 해당하는 경우)
+- severe heart failure가 있는 경우 (20 추가)
+- cardiogenic shock시 (환자 상태가 매우 좋지 않은 매우 위급한 상황)
+- bypass occlusion
+: CABG 했는데 graft vessel에 thrombus 생긴 경우 thrombolysis로는 잘 안 녹는다)
+(4) Adjunctive PCI를 꼭 하는 경우
+- 약물 치료를 했는데도 post infarct ischemia(angina) 생겼을 때 (즉, 약물에 반응 없을 때)
+- Expansion of infarct or MI의 재발
+- thrombolytic therapy 실패시 하는 PCI
+<19 기출>
+허혈성 심질환3 (2021/01/11)
+14
+60세 남자가 급성 전벽부 심근경색증으로 치료받던 중 입원 6일째 갑자기 호흡곤란과 의식장애가 발생했다. 혈압은 80/40mmHg, 심박수는 100회/분이었고, 사지는 차가웠으며 흉부전체에서 새롭게 Rale과 Grade Ⅳ/Ⅵ의 범수축기 심잡음이 심첨부에서 들렸으며 이는 심기저부로 방사되었다. 상태파악과 확진을 위해 즉시 시행해야할 검사는?
+① 우흉부유도 심전도
+② 경흉부 심초음파
+③ 관상동맥조영술
+④ 좌심실조영술
+⑤ 흉부 자기공명영상(MRI)
+답 : ②
+Acute MI의 치료 중 발생한 상황이므로 AMI의 합병증에 관한 문제임을 파악할 수 있습니다.
+문제 조건을 분석했을 때 다음 네 가지 가능성이 있습니다.
+1) 입원 6일째 발생 & 흉부 전체에서 새롭게 rale & 범수축기 심잡음 & 심첨부에서 들렸다 → Acute MR
+가장 가능성이 높은 것 같습니다.
+2) 혈압은 80/40mmHg, 심박수는 100회/분 & 사지는 차가웠다 → Cardiogenic shock
+3) 전벽부 심근경색 & 심첨부 → LV thrombus
+4) 60세 & 입원 6일째 발생 & 새로운 범수축기 심잡음 → Ventricular Septal Rupture
+문제에서 물어보듯이 상태파악과 확진을 위해서라면 위 4가지 경우를 감별진단 해야 합니다.
+감별진단을 위해서는 Echocardiography를 사용합니다. 따라서 답을 ②로 수정합니다.
+참고로 RVI에서는 rale이 나타나지 않으므로 ①은 정답 후보에서 제외할 수 있습니다.
+Cardiogenic shock
+mortality 가장 높다 17Pま
+(1) Pump failure
+- 병원에서 사망하는 STEMI 환자의 주된 원인
+- myocardial contractility의 장애 → 혈압이 저하되어 조직 내 적절한 혈류가 공급 못되는 상황
+(2) Diagnosis ま
+① Exclusion criteria
+- AMI의 Cx 중 mechanical complication에 의한 종류는 mechanical Cx에 의한 것들은 배제해야 한다.
+- 즉, Shock의 course 가 순수한 pump failure로 인한 것일 때만 Cardiogenic shock이라 할 수 있다.
+② Clinical criteria
+- Peripheral vasoconstriction, Peripheral cyanosis, Mental confusion, and Oliguria
+③ Hemodynamic criteria
+- 지속적인 hypotension : 적어도 30분 이상 Systolic BP < 90mmHg
+- LVEDP (PCWP) > 18mmHg (Preload는 유지된 상태)임에도 불구하고
+- Cardiac index < 1.8L/min/m2 (CO 감소된 상태)
+Acute MR
+- Common onset : infarction 후 1주, 늦어도 2주 내 발병 ま
+① Papillary m. (PM) rupture
+- Posteromedial PM이 m/c 파열 ∵ PDA (posterior desc. a; RCA의 가지.)가 single blood supply 하므로 취약
+( cf. Anterolateral PM은 dual blood supply 받음 : LAD, LCX )
+② AMI 사망률의 5% 를 차지
+③ Post-inf. wall MI → LA compliance 증가되지 않은 상황 → Acute pulmonary edema
+- 서서히 MR이 오면 LA가 받아들일 준비가 되어 compliance↑(ΔV/ΔP) → pul. v. 로 압력이 전달되지 않음
+- 급격히 MR이 오면 LA가 받아들일 준비가 되지 않음 → LV pr. 가 LA를 지나 고스란히 pul. v로 전달
+→ PCWP↑ → pul. edema 생성
+④ D/D ( by Echocardiography )
+ⅰ. PM dysfunction, Chordae rupture
+ⅱ. VS rupture (Acute MR은 Apical pansystolic murmur & thrill), RVI, TR ass/w pul. embolism
+⑤ Echocardiography
+- Severe MR, Ruptured PM head moving, Hyperkinetic LV
+⑥ Tx: early operation을 통해 과거 25%였던 mortality를 더 낮출 수 있다
+Ventricular septal rupture ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals , HTN pts 의 특히 thrombolytic therapy시 잘 생김
+→ necrosis에 의해 혈전이 생겼는데, thrombolytic therapy를 하면 그것이 녹아 septal rupture 일으킴
+③ MVD : Anterior wall MI – Apical septum에 구멍
+Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt.Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV단계)
+- Echocardiography
+- S-G catheter (Swan-Ganz catheter)
+RV infarction ま
+inf. wall MI 환자의 원인 모를 Hypotension , CVP↑, no rale ⇨ RV infarction을 강력히 시사 19Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+② Dx 18Pま
+ⅰ. Rv infarct 의심 소견 : Inf. MI + unknown hypotension (+ pulmonary congestion 등의 LHF sign 없음)
+가) Hypotension /↑CVP, but no rale (LHF sign 없음)
+나) Kussmaul’s sign (흡기시 JVP가 감소하지 않고 증가하는 것)
+다) Paradoxical pulse (과도하게 systolic pressure 감소하는 것)
+ⅱ. EKG : Rt. Precordial lead (V3R~V6R, 특히 V4R)
+LV thrombus
+(1) Incidence
+- Ant. wall MI는 10~40% 발생하나, Inf. wall MI는 거의 드물다.
+(2) Site
+- usually at apex
+· MV를 통해 LV로 들어온 혈액이 aorta로 나갈 때 실제로는 apex를 한 바퀴 돌아서 나감
+→ LV가 제대로 pumping이 되지 않는 상태에서는 (예: apical dyskinesia) 저류가 생김
+→ LV의 trabeculation 등에 mural thrombus 생성
+<16년도>
+55세 남자가 내원 2시간 전 발생한 흉통을 주소로 내원하였다. 내원시 검사한 심전도는 아래와 같은 소견을 보였고 혈압은 70/40mmHg, 심박수는 분당 55회였다. 다음으로 가장 먼저 시행해야 할 검사는?
+① 경흉부 심초음파
+② 후벽 흉부유도 심전도
+③ 우흉부유도 심전도
+④ 전기적 생리검사
+⑤ 관상동맥 경련 유발검사
+답 : ③
+[풀이] II, II, aVF에서 ST분절 상승이 보이네요. inf. wall MI 뜨면 RV infarction 의심하고
+우흉부유도 심전도 찍어야 합니다.
+하벽부 심근경색같이 RV infarction이 의심되는 상황이라면 반드시 Rt. precordial lead를 찍어서
+V3R이나 V4R에서 ST elevation을 관찰해서 RV infarction을 확인한다.
+Inferior wall : II, III, aVF
+1) MI로 처음 오면 EKG랑 심근효소 검사를 하니까 심초음파는 아무래도 심전도에 비하면 나중에 하겠죠.
+심초음파는 MI 합병증(ischemic MR, ventricular septal rupture, 혈심낭 등) 볼때 유용하겠네요.
+2) post. wall MI는 우리 수준에는 너무 어려워서... 5번 학습부 30페이지에 나와있는대로
+inf. wall MI의 m/c 합병증인 RV infarction을 일단은 먼저 검사해보겠습니다.
+4) 심전기생리검사는 부정맥의 원인과 발생기전을 규명하는 검사라고 하네요. 부정맥 의심되면 하겠죠.
+5) variant angina 잡아낼 때 쓰는 유발검사입니다. 이런 상황에서 환자 죽일 일 있습니까?
+57
+60세 여성 5일 전부터 흉통. 심근경색 진단에 가장 유용한 검사는?
+① hsCRP
+② CK, CK-MB
+③ Troponin I, T
+④ Myoglobin
+⑤ NT-proBNP
+답 : ③
+역대 왕마입니다. 꼭 답 기억해주세요.
+(2) Blood test - Serum Cardiac Biomarker 王ま
+1 CK-MB, TnT/TnI가 specificity가 좋기 때문에 주로 사용된다. ま 요즘은 민감도도 많이 좋아졌다
+2 Specificity : TnI > TnT > CK-MB ま
+3 Cardiac Biomarkers in STEMI
+<18,17 기출>
+동일 문제 출제
+<16 기출>
+[정답] : ④ Troponin T
+16말 27
+60세 남자 환자가 1주일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK-MM
+② CK-MB
+③ Myoglobin
+④ Troponin T
+⑤ NT-proBNP
+<15 기출>
+53
+57세 남자 환자가 1주일 전부터 발생한 흉통을 주소로 내원하였다. 다음 중 심근경색을 진단하기 위해 가장 유용한 검사는?
+① CK-MM
+② CK-MB
+③ Troponin T
+④ Myoglobin
+⑤ NT-proBNP
+91
+60세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40㎜Hg, 맥박수는 98회/분, 심첨부에서 GⅣ의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사 상, 흉부유도 전체에서 ST분절이 3~4㎜ 상승되어 있었다.
+다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 폐부종
+② 심근 파열 및 심낭압전
+③ 급성 심근경색
+④ 펌프 부전
+⑤ 유두근 파열
+답 : ① ④
+ST segment 상승이 있는 STEMI입니다. AMI의 complication 중 해당하지 않는 것을 고르면 됩니다.
+20 수정) 흡기 시 수포음은 폐부종의 특징이고 급성 폐부종은 유두근 파열로 인한 acute MR로 발생하는 문제이기 때문에 1번은 맞는 것 같습니다.
+또한 펌프 부전은 Mechanical Cx.이 배제되었을 때 진단 가능한데 이미 mecahnical Cx.의 소견을 보이고 있다고 생각해 4번이 제일 답에 가까워 보입니다.
+(관련이론이 너무 길어져 진단과 치료법은 제외하고 큰 제목만 남겨두겠습니다.)
+6. Complications of AMI 王ま →③
+1) Cardiogenic shock
+mortality 가장 높다 17Pま
+(1) Pump failure
+- 병원에서 사망하는 STEMI 환자의 주된 원인
+- myocardial contractility의 장애 → 혈압이 저하되어 조직 내 적절한 혈류가 공급 못되는 상황
+(2) Diagnosis ま
+① Exclusion criteria
+- AMI의 Cx 중 mechanical Cx에 의한 것들은 배제해야 한다. → ④
+- 즉, Shock의 course 가 순수한 pump failure로 인한 것일 때만 Cardiogenic shock이라 할 수 있다.
+② Clinical criteria
+- Peripheral vasoconstriction, Peripheral cyanosis, Mental confusion, and Oliguria
+③ Hemodynamic criteria
+- 지속적인 hypotension : 적어도 30분 이상 Systolic BP < 90mmHg
+- LVEDP (PCWP) > 18mmHg (Preload는 유지된 상태)임에도 불구하고
+- Cardiac index < 1.8L/min/m2 (CO 감소된 상태)
+2) Heart Failure (HF)
+3) Mechanical Complications
+(1) Acute MR
+- Common onset : infarction 후 1주, 늦어도 2주 내 발병 ま
+① Papillary m. (PM) rupture → ⑤
+- Posteromedial PM이 m/c 파열 ∵ PDA (posterior desc. a; RCA의 가지.)가 single blood supply 하므로 취약
+( cf. Anterolateral PM은 dual blood supply 받음 : LAD, LCX )
+② AMI 사망률의 5% 를 차지
+③ Post-inf. wall MI → LA compliance 증가되지 않은 상황 → Acute pulmonary edema →①
+- 서서히 MR이 오면 LA가 받아들일 준비가 되어 compliance↑(ΔV/ΔP) → pul. v. 로 압력이 전달되지 않음
+- 급격히 MR이 오면 LA가 받아들일 준비가 되지 않음 → LV pr. 가 LA를 지나 고스란히 pul. v로 전달
+→ PCWP↑ → pul. edema 생성
+④ D/D ( by Echocardiography )
+ⅰ. PM dysfunction, Chordae rupture
+ⅱ. VS rupture (Acute MR은 Apical pansystolic murmur & thrill), RVI, TR ass/w pul. embolism
+⑤ Echocardiography
+- Severe MR, Ruptured PM head moving, Hyperkinetic LV
+⑥ Tx: early operation을 통해 과거 25%였던 mortality를 더 낮출 수 있다.
+(2) Myocardial rupture (심장 파열) ま → ②
+① AMI 사망률의 10%를 차지
+② 압력이 높은 LV > RV, Atrium rare
+③ m/c in old age, female(이유 모름), HTN pts
+④ Anterolateral wall MI (LAD territory에 주로 infarct) 광범위한 손상으로 scar가 생기기도 전에 구멍이 나 버림
+⑤ First MI와 Collateral 적은 경우에서 흔함
+⑥ Course
+- rupture → EMD(전기 신호만 있음), cardiac tamponade → sudden cardiac death
+(EMD: ElectroMechanical Dissociation)
+- Incomplete myocardial rupture → blood clot이 살짝 막음 → pericardium의 bulging → Pseudoaneurysm
+- true aneurysm : 심장의 모든 층으로 구성 vs pseudoaneurysm : 심장의 epicardium과 pericardium으로 구성
+⑦ Tx : Early Op. ( patch, simple closure 등 )
+(3) Ventricular septal rupture ま
+① 1~3% of AMI, 5% in mortality of AMI
+② old age, case of ↓collaterals , HTN pts 의 특히 thrombolytic therapy시 잘 생김
+→ necrosis에 의해 혈전이 생겼는데, thrombolytic therapy를 하면 그것이 녹아 septal rupture 일으킴
+③ MVD : Anterior wall MI – Apical septum에 구멍
+Inferior wall MI – Basal septum에 구멍
+④ Post-MI 1day~3wk 보통 1일~4일
+⑤ Dx.
+- New pansystolic murmur at LLSB (Lt.Lower Sternal Border)
+- Thrill (만져지는 것 - 청진의 IV단계)
+- Echocardiography
+- S-G catheter (Swan-Ganz catheter)
+· Jugular vein을 통해 pulmonary a.의 wedge pr.를 재는 catheter
+· SVC → RA → RV → LV 에 도달한다면 Ventricular septal rupture가 있음을 진단할 수 있다.
+⑥ Tx : Early Op. (patch closure Op.) 수술하기 어려운 경우임
+4) RV infarction ま
+inf. wall MI 환자의 원인 모를 Hypotension , CVP↑, no rale ⇨ RV infarction을 강력히 시사 19Pま
+① Inferior wall MI의 가장 흔한 합병증 (RCA가 막히면 올 수 있다.)
+5) LV thrombus
+6) Pericarditis 18ま16ま
+(1) transmural MI의 초기에 발생 (1주일 안에)
+7) Electrophysiologic Complication (19: 김성수 교수님이 가르치니깐 맛만 보세요~)
+(1) Conduction disturbance (전도장애) ま
+- 급성 inf. wall MI시 Right coronary a. 에 의한 경색으로 오는 AV 전도장애가 흔함 王ま
+- sinus bradycardia, sinus pause
+- second degree AV block (3~10%) : Mobitz type 1&2
+- Complete Heart block
+: IV atropine, aminophylline (bronchial asthma 치료제 ; HR↑: 심장 빨리 뛰게) ま
+: temporary pacemaker 삽입 , percutaneous pacing patch (앞가슴, 등에 붙여서 전기 자극)
+- New developed BBB
+(2) Tachyarrhythmia
+- SVT : Sinus tachycardia (m/c), PAC/PJC, Af, AF, AVNRT, AJT
+- Ventricular tachyarrhythmia : PVC, AIVR, VT, Vf (파란색은 life threatening)
+<18 중간고사 기출>
+19
+60세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40㎜Hg, 맥박수는 98회/분, 심첨부에서 GⅣ의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사상, 흉부유도 전체에서 ST분절이 3~4㎜ 상승되어 있었다. 다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 심근경색
+② 급성 폐부종
+③ 유두근 파열
+④ 심근 파열
+⑤ 펌프 부전
+답 : ⑤
+104
+44세 남자가 급성 전벽부 ST분절 상승 심근경색증으로 치료받던 중 입원 1주일째 심호흡시 악화되는 흉통과 양쪽 승모근으로 방사되는 통증을 호소하였다. 신체검사상 심낭마찰음이 들렸다. 이 환자에 대한 설명으로 맞는 것은?
+① 방사통 양상을 고려할 때, 허혈성 흉통일 가능성이 크다.
+② 배경색이 의심되므로, 즉시 항혈전제를 투여한다.
+③ 치료 목적이므로, 고용량의 아스피린을 투여한다.
+④ 눕거나 기지개를 펴면 통증이 완화될 수 있다.
+⑤ 재발을 막기 위해, 초기에 스테로이드를 사용한다.
+답 : ③
+STEMI에서 증상과 악화되고 추가적인 증상을 통해 MI 합병증을 예상해볼 수 있습니다.
+흉통과 승모근방사 및 심낭마찰음을 통해 pericarditis가 합병된 것으로 예상됩니다.
+6. Complications of AMI 王ま
+6) Pericarditis 18ま16ま
+(1) transmural MI의 초기에 발생 (1주일 안에)
+(2) Dx
+① Pericardial friction rub/ Peicardial (pleuritic) pain 18ま
+- 귀 뒤에 머리카락 비비는 소리
+- deep breathing, position change 등에 의해 증상의 악화와 완화가 나타남
+· supine & decubitus : 통증 악화 vs lean forward (앞으로 몸을 숙임) : 통증 개선
+② Radiating pain : trapezius muscle 타고 back 쪽으로 방사되는 pain
+③ Echocardiography에서 pericardial effusion 관찰 시 진단
+(3) Tx
+Aspirin 650mg qid (고용량 아스피린) 19Pま
+- 가장 좋은 치료
+- 주의: anticoagulation은 hemopericardium과 tamponade 를 조장할 수 있으므로 금기!!
+(4) Dressler’s syndrome
+- 원인은 잘 모르나 Autoimmune disease라고 생각
+① Post-MI, 2wk~ 3Mos (healed stage)
+② Unknown cause, may be autoimmune disease
+③ Tx : Aspirin, NSAID, Colchicine (O) / Steroid(X) ← ventricular healing을 더디게 함
+<18 기출>
+23
+44세 남자가 금성 전벽부 ST분절 상승 심근경색증으로 치료받던 중 입원1주일째 심호흡시 악화되는 흉통과 양쪽 승모근으로 방사되는 통증을 호소하였다. 신체검사상 심낭마찰음이 들렸다. 이 환자에 대한 설명으로 맞는 것은?
+① 방사통 양상을 고려할 때, 허혈성 흉통일 가능성이 크다.
+② 배경색이 의심되므로, 즉시 항혈전제를 투여한다.
+③ 치료 목적이므로, 하루 2.6g의 아스피린을 투여한다.
+④ 눕거나 기지개를 펴면 통증이 완화될 수 있다.
+⑤ 재발을 막기 위해, 초기에 스테로이드를 사용한다.
+답 : ③
+19
+60세 남자가 1시간 전부터 시작된 흉통과 호흡곤란으로 병원에 왔다. 혈압은 70/40㎜Hg, 맥박수는 98회/분, 심첨부에서 GⅣ의 범수축기 잡음이 들리고 흉부 전체에서 수포음이 들렸다. 사지는 차고 청색증이 관찰되었다. 심전도 검사상, 흉부유도 전체에서 ST분절이 3~4㎜ 상승되어 있었다. 다음 중 이 환자의 상태와 가장 거리가 먼 것은?
+① 급성 심근경색
+② 급성 폐부종
+③ 유두근 파열
+④ 심근 파열
+⑤ 펌프 부전
+답 : ⑤
+⑤ 청진시 흉부 전체에서 수포음이 들리는 폐부종의 증상을 보이기 때문에 mechanical complication이라고 판단해, 다른 mechanical complication이 배제된 후
+<18년 기출>
+15. 5일 전 흉통 MI 진단: ③ Troponin T or I. CK-MB·TnT/TnI specificity 좋음(TnI>TnT>CK-MB); CK 12시간~1일 peak, 3일 정상화; TnT/TnI 2주까지 → recent MI; myoglobin 2시간 내 상승, 특이도 낮음; 재관류 시 washout.
+16. 하벽 STEMI + 저혈압(70/50, HR 55): ④ 생리식염수 정맥투여 (RV infarction → volume expansion).
+17. 4개월 전 뇌내출혈 + STEMI 의심, 적절하지 않은 치료: ④ 저분자량 헤파린 (항응고 금기). primary PCI는 가능.
+18. IABP 맞는 것: ④ 관상동맥 관류압 증가 (DBP 증가, SBP 감소, MAP 거의 불변, RBF·urine output 증가, CO 증가).
+19. 전벽 STEMI + 폐부종 + 심첨부 GIV 범수축기 잡음 + 쇼크, 가장 거리가 먼 것: ⑤ 펌프 부전 (mechanical complication 배제 후 진단).
+20. 하벽 MI 서맥·저혈압 급감, 가장 먼저: ② 도부타민(당시 복원 해설).
+21. 전벽 MI 6일째 호흡곤란·쇼크·심첨부 GIV 범수축기 잡음(기저부 방사): ② 경흉부 심초음파 (acute MR, VSR, LV thrombus 등 감별).
+- Cardiogenic shock: pump failure, mechanical complication 배제, SBP<90 30분 이상, PCWP>18, CI<1.8.
+- Acute MR: infarction 후 1주(늦어도 2주) 내, posteromedial PM 파열 m/c(PDA 단일 공급, RCA), 하벽 MI 후 → 급성 폐부종; 심첨부 범수축기 잡음; 심초음파 감별; 조기 수술.
+- VSR: 1~3%, 고령·HTN·혈전용해 시, 전벽 MI → apical septum, 하벽 → basal septum, post-MI 1~4일, LLSB 범수축기 잡음 + thrill, 조기 patch closure.
+- RV infarction: 하벽 MI의 가장 흔한 합병증, 저혈압 + CVP 증가 + no rale, Kussmaul sign, V4R ST 상승, 치료 volume expansion.
+- LV thrombus: 전벽 MI 10~40%, apex.
+22. 퇴원 시 반드시 투여 아닌 것: ④ 칼슘통로 차단제 (BB, ACEI(ARB), aspirin, statin).
+23. 전벽 STEMI 1주일째 심낭마찰음·승모근 방사통: ③ 하루 2.6g 아스피린 (steroid 금기, anticoagulation 금기). Dressler: 2주~3개월, aspirin·NSAID·colchicine.
+24. 혈전용해 대신 primary PCI 필요: ③ 심인성 쇼크. Clear CI: 뇌출혈 병력(언제든), 1년 내 비출혈성 뇌졸중, SBP>180/DBP>110, 대동맥 박리 의심, 활동성 내부출혈. Relative CI: INR≥2 항응고, 2주 내 수술·10분 이상 CPR, 출혈 경향, 임신, 당뇨망막병증, 활동성 궤양, 조절된 심한 고혈압 병력, streptokinase 알레르기. Primary PCI 필수: 혈전용해 금기, cardiogenic shock, bypass occlusion.
+<17년 기출> 7. NSTEMI 치료 옳지 않은 것: ③ tPA. 9. 5일 전 흉통: ③ Troponin. 10. 하벽 STEMI+저혈압: ④ 생리식염수. 11. 전벽 STEMI, LAD: ②. 12. DES 후 2차 예방: ④ statin LDL 무관 투여 (DAPT 최소 1년, BB 우선, ACEI는 저혈압 시 제한).
+- Treatment of ACS: antiplatelet(aspirin, clopidogrel, GP IIb/IIIa는 조기 침습 계획 시), anti-ischemic(NTG, BB 우선/CCB), antithrombotic(heparin, enoxaparin), plaque stabilizing(statin, ACEI), mechanical reperfusion(PCI, CABG). 산소는 포화도 90% 이하일 때.
+<16년> 27. 1주 전 흉통: ④ Troponin T. 29. 뇌내출혈 4개월 전: ④ 저분자량 헤파린. 30. 심낭염: ③ 아스피린 2.6g.
+<15년> 53. ③ Troponin T. 54. ④ CCB. 56. ④ LMWH. 57. ③. 58. 하벽 MI+저혈압: ③ 우흉부유도 심전도.
+<14년> 45. 10일 전 흉통: ② 트로포닌T. 47. 혈전용해 명확 금기: ④ SBP>180. 50. ⑤ CCB. 48. AMI에서 BB 사용해야 하는 경우: ③ 2기 고혈압(저혈압, severe COPD, 서맥, heart block 아니면 24h 내 BB). 51. ④ 우흉부유도. 49. 옳지 않은 것: ① 재관류 시 효소 증가 더 오래 지속(실제로는 washout). 55. 뇌출혈 병력: ⑤ 즉각적 혈전용해술 부적절. 56. 안정형 협심증 ①.
+<13년> 1. AS 동반 흉통 원인 아닌 것: ① 좌심실 충만압 감소(당시 ①or②). 4. Killip III ①. 5. ③. 7. ⑤. 8. ②. 9. ④. 10. ①. 11. ⑤.
+<12년> 9~15, <11년> 16, 17, 19, 20, <10년> 1: 04번 학습부 7부와 같은 문항 재수록(IABP 14번은 이 학습부에서 "가, 다"로 표기).
+(문서 끝. 총 4부)

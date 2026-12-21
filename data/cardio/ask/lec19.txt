@@ -1,0 +1,1777 @@
+허혈성 심질환의 외과적 치료 (2026/09/23)
+작년 21번 학습부를 토대로 작성했으나, 가독성을 높이기 위해 구성과 표현을 상당 부분 수정했습니다.
+p.9 Y-graft 내용 수정
+p.9 OPCAB 최근에 사용 회색처리
+p.12 Sequential anastomosis 내용 수정 하나의 graft가 여러개의 coronary target에 serial side-to-side/ end-to-side로 anastomosis 하는 것
+p.13 Y-graft 내용 추가 LIMA 측면에 다른 graft(RIMA, radial a. 등)을 Y자 형태로 연결해 한 개의 graft를 만든 후, 여러 coronary a.와 연결하는 것
+p.14 오타 수정 CBP -> CPB (Cardiopulmonary bypass)
+p.15 오타수정 OPACAB -> OPCAB
+p.16 오타수정 potency -> patency (막히지 않고 열린 상태)
+p.19 VT 수치 10% -> 15~30% 수정 (강의안반영)
+p.21 pf) Echo로 VSD defect 및 left-to-right shunt 확인 및 동시에 ischemic MR 감별 추가
+p.22 pf) 강의안 상 annular dilatation + papillary muscle dysfunction + LV wall asynergy 추가
+목차
+허혈성 심질환의 외과적 치료
+1. Anatomy of Coronary Artery
+1) Right coronary artery
+2) Left coronary artery
+3) Dominance of coronary artery
+기출문제
+2. Surgical Treatment of Ischemic Heart Disease
+1) Indication
+2) Contraindication
+3) Surgical technique (Choice of bypass graft and harvest)
+3. Complication of Coronary Artery Disease
+1) Left ventricular aneurysm
+2) Postinfarction VSD
+3) Postinfarction LV free wall rupture
+4) Ischemic mitral insufficiency
+기출문제
+허혈성 심질환의 외과적 치료
+*수업 시작 전 질문
+-Q. 어제 배운 tricuspid valve에서 ring annuloplasty할 때, 한쪽 귀퉁이를 비워놓는 이유?
+->A. AV node가 있는 쪽이기 때문에 잘못 건들이면 complete AV block이 올 수 있다.
+그 외에 다른 이유도 있으니 찾아보라고 언급하셨습니다.
+1. ANATOMY OF CORONARY ARTERY
+23) 당뇨환자나 Calcification이 너무 심한 사람들은 수술하는 것 외에는 방법이 없기에 어떻게 수술하는지, 언제 하는지 알면 된다.
+-coronary artery는 대동맥의 coronary sinus (Right sinus, Left sinus, non-coronary sinus)에서 나온다
+· Right sinus -> Right coronary a.
+· Left sinus -> Left coronary a. ->LAD(Left anterior descending artery), LCX(Left Circumflex Artery)
+pf) 관상동맥의 병변은 주로 proximal 부위에 발생하는데, 이때 CABG와 PCI를 고려할 수 있다.
+CABG: Proximal 병변 부위를 bypass 하더라도 distal 부위 관류를 유지해 심근을 살림. Native vessel을 사용하므로 long-term patency가 우수함. Septum에 혈류 공급하는 LAD의 septal branch에 사용.
+PCI: Proximal 병변 자체를 직접 개통함. 스텐트와 같은 이물질 삽입으로 restenosis가 생길 수 있음.
+- congenital anomaly
+① Rt. aortic sinus 또는 RCA(Right Coronary Artery)에서 LCX(Left Circumflex Artery)가 나오는 경우 (m/c)
+② RCA와 coronal br.가 coronary sinus에서 따로따로 나오는 경우
+③ LAD, LCX가 left sinus에서 따로따로 나오는 경우
+④ Single coronary a. (rare)
+1) Right coronary artery
+-Right coronary artery의 branch (앞쪽이 Rt. ventricle이므로 Rt. coronary sinus도 앞쪽에 위치합니다.)
+-RV가 이루는 margin이 acute margin, LV(뒤쪽)가 이루는 margin을 obtuse margin이라고 함
+->acute margin 쪽을 지나는 branch를 acute marginal br./ant. ventricular br.
+-심장의 뒤쪽으로 돌아가 septum 쪽으로 내려가는 post. descending a.를 냄 (가장 중요한 br.)
+->이 br.가 조금 더 가서 AV nodal a.를 냄 (AV node 혈류 공급, RCA에서 나가는 것이 대부분, LCX에서 나가는 경우도 존재)
+->AV nodal a. 나가고, 그 뒤로 조금 더 왼쪽으로 뻗어나가 Rt. posterolateral br.를 냄
+-Rt. dominant coronary a. system
+① Infundibular branch(=conal branch) : RCA에서 가장 먼저 나오는 br. / conus 쪽으로 나오는 br.
+(pulmonary a.가 나가기 직전의 RV 부분이 conal septum/infundibulum)
+25) LAD를 통해 나오는 br.와 loop를 형성
+pf) VSD는 tricuspid valve 근처에 주로 발생하지만, TOF(Tetralogy of Fallot)에서는 infundibulum 부위까지 크게 미친다.
+② Sinus nodal branch : 55% 이상 from RCA / 40~45%는 from LCX (뒤로 돌아서) 26Pま
+25) SVC와 RA 사이 Junction에 있는 것이 SA node인데 이를 supply 한다.
+③ Anterior ventricular br. (=acute marginal br.) :
+-RV 앞쪽에 있는 것이 acute margin, LV 뒤쪽에 obtuse margin (해부학적인 이름)
+-그 margin 쪽을 supply 하는 branch가 acute marginal a. (혹은 ant. ventricular br.)
+④ Posterior descending artery (PDA) 21P, 25P, 26Pま
+-acute marginal branch를 내고 RCA가 atrioventricular groove를 따라 심장 뒤쪽으로 돌아가서
+밑으로 쭉 내려가는 br.냄: post. descending a. (PDA)
+-septum의 posterior 1/3를 supply
+-나머지 anterior 2/3: LAD에서 나오는 septal br.
+즉, interventricular septum의 뒤 1/3을 PDA가, 앞 2/3을 LAD가 supply. 16,17,20,21P,25P,26Pま
+-우리나라의 경우 PDA가 대부분 RCA에서 나옴 (90% 이상): 주로 Rt. dominant coronary a. system
+pf) Septum은 좌심실 수축 기능에 매우 중요하므로 CABG 등 수술 시 반드시 커버되어야 한다.
+pf) LAD 폐색 시 PDA 간 collateral circulation이 형성되어 혈류 보충이 이루어질 수 있다.
+⑤ AV nodal artery : ④에서 조금 더 지나서 위쪽으로 올라오는 artery (AV node 위치 확인)
+-AV node Triangle of Koch의 꼭짓점 부위에 위치하는데, VSD closure 수술 시 이 부위를 깊 게 봉합할 경우 complete block이 발생할 수 있어 주의해야 함.
+-주로 AV nodal a.에서 supply하나, Lt. dominance 시 LCX에서도 supply 함. (9:1정도)
+⑥ Right posterolateral br. : AV node를 지나서 마지막 br.를 내는 것
+acute margin
+앞쪽: Rt. coronary sinus, RA, RV
+뒤쪽: Lt. coronary sinus, LA, LV
+① Infundibular br. (=conal br.)
+② sinus nodal br. : SVC하고 RA 만나는 junction 부위에 위치하고, 손상 시 sick sinus syndrome, sinus arrest 발생 위험이 있음. RCA에서 약 55%, LCX에서 약 45% supply 담당.
+③ Anterior ventricular br. (=acute marginal br.)
+④ Posterior descending artery (PDA)
+⑤ AV nodal br.
+⑥ Right posterolateral br.: 심장십자부에서 가지를 냄
+2) Left coronary artery 20, 23P, 25Pま
+-크게 Left anterior descending a. 와 갈라져서 뒤로 돌아가는 Left circumflex a.로 나뉜다.
+① Left anterior descending artery (LAD) 16,17,18,20,23P,25P,26Pま 가장 중요하다
+- 1. RV로 가는 infundibular br. : RCA의 infundibular br.와 collateral ring을 이룸.
+- 2. Septal br. : septum을 supply하는 br. septum의 2/3를 supply
+- 3. Diagonal br. : circumflex a.와 LAD 사이 비스듬하게 분지함.
+② Left circumflex artery : 갈라지는 부분에서 뒤로 (mitral valve 뒤로 돌아간다.)
+- 1. Sinus node br. : 45%
+- 2. Obtuse Marginal br : LV의 obtuse margin을 supply.
+- 3. Left dominance : Lt. circumflex a.에서 PDA를 내고, Rt. 쪽으로 더 돌아 posterolateral br.를 냄
+(AV nodal a.도 나올 수 있음)
+③ Ramus intermedius : LAD와 LCX 갈라지는 중간에서 br.를 내는 경우(약 10%). OM branch (big OM) 처럼 기능함
+infundibular br.
+diagonal br.
+obtuse margin
+LAD
+LCX
+septal br.
+marginal br.
+SA nodal br.
+3) Dominance of coronary artery 25Pま
+- LV post. aspect & post. 1/3 of ventricular septum : supply to RCA or LCA (이 역할을 둘 중 누가하느냐)
+- Right dominance : RCA에서 -> PDA & PL br. 내는 경우 90%
+- Left dominance : LCX에서 -> PDA & PL br. 내는 경우 10%
+- Balanced circulation : 두 개가 돌아와 합쳐짐-> RCA & LCX에서 같이 PDA 이룸
+왼쪽 그림 : right dominance (90%)
+오른쪽 그림 : left dominance (10%)
+cf. Crux cordis (후방 십자 부위) 20Pま: 심장의 후면에서 심방, 심실을 가르는 coronary sulcus와
+LV, RV를 가르는 post. interventricular sulcus가 십자가처럼 만나는 지점
+*Crux cordis을 기준으로 PDA가 오른쪽에서 나오면 Rt. dominance, PDA가 왼쪽에서 나오면 Lt. dominance
+<기출문제> (작년 학습부에 있던 내용)
+25검안) 수업시간에 언급하진 않으셨지만, 한 번 풀어보세요. 이석기 교수님 파트와 겹친다고 합니다.
+1. 다음 중 좌주관상동맥의 분지는?
+가. 좌전하행동맥(LAD)
+나. 중간분지(ramus intermedius)
+다. 좌회선 동맥(Lt. circumflex a.)
+라. 예각변연 분지(acute marginal br.)
+답. 가나다
+2. 다음 중 우관상동맥의 가지혈관으로 맞는 것의 조합은?
+가. AV nodal a.
+나. obtuse marginal br.
+다. post. descending a.
+라. diagonal br.
+답. 가다
+2. Surgical Treatment of Ischemic Heart Disease
+- "어떤 때에 PCI인지 CABG인지 판단할 줄 아는 것이 중요하다." 서홍주P
+-coronary a. disease의 대표적 우선 치료는 PCI -> 어려운 부위만 수술적 치료 CABG
+-문제 부위에 femoral a. 혹은 radial a. puncture를 통해 stent 시술 (PCI)
+->해당 부위가 완전히 막혀 wire로 뚫기 어렵거나, 시술 중 perforation 위험이 높은 경우
+->수술적으로 막힌 부분을 우회함 (CABG)
+순환기 내과에서 쓰는 PCI
+coronary a. Dz에서 생긴 합병증에 대해서 치료를 한다.. 이렇게 크게 세 가지 부분
+CABG (coronary a. bypass graft) 관상동맥우회술
+pf.) 보통 coronary a. 의 proximal portion에서 폐색이 발생하는데, proximal portion 자체에는 주요 branch가 많지 않다. 실제 심근에 혈류를 공급하기 위해서는 distal portion에 혈류가 잘 전달되는 것이 중요하다. 따라서 막힌 부위보다 아래쪽에 혈관을 연결해 폐색 부위를 우회하는 것이 CABG.
+*차이점
+-PCI: 이물질 stent를 삽입하므로 항응고제 평생 복용 필요
+-CABG: 자기 혈관 이식해서 우회, 전신마취 후 가슴 열어야 하는 수술
+1) Indication 16~25P, 16~25ま, 26Pま
+- Left main disease : LCA 직경 50% 이상 줄어들면 증상이 없어도 수술 (CABG)
+PCI 시행 중 Left main을 막으면 arrest가 올 수 있음, 과거에는 CABG가 원칙이지만, 요즘은 PCI를 하는 편.
+- Stable angina : 운동 시에는 pain, resting 시에는 괜찮음. 대부분 PCI를 하지만,
+three vessel 질환(LAD, LCX, RCA) or two vessel 질환 + 좌심실 기능 저하 시 (LVEF ≤ 50% )→ CABG
+medical treatment, PCI 에도 증상 지속되는 경우→ CABG
+23) 요즘엔 그냥 three vessel에도 stent 하는데, calcification이 심하고 stent를 못 넣는 경우 CABG!
+25) three vessel disease에 LV function 많이 떨어져있을 때 수술적 처치 고려
+- Unstable angina, acute infarction : MI로 진행할 수 있으므로 ICU 입원 후 PCI, 안되는 경우 CABG
+pf) 심각한 MI로 cardiogenic shock 이 오면, 과거에는 IABP (Intra-Aortic Balloon pump) 등을 사용해 coronary perfusion 개선 후 PCI 진행했다. 요즘은 ECMO를 사용한다.
+옛날에는 이런 경우 수술의 역할이 컸으나 지금은 intervention
+MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 약물치료한 후 CAG 후 PCI
+22, 23, 25, 26) 약물치료 언급 안함
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics (throm->요새 잘 안 하고 그냥 뚫는다)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG 딱딱하게 막혀있으면 CABG
+IABP는 요새 잘 안씀 --> 에크모(ECMO) 위주로 한다. 에크모 돌리고 뚫을 수 있으면 PCI, 안되면 CABG
+- Postinfarction angina : Acute MI 발생 후 4주 이내 angina symptom이 계속되는 경우 CABG
+AMI 이후에 협심증 오거나 3, 4주 이내에 협심증 재발한 경우 → CABG
+*PCI가 안되는 사람들(chronic tubular obstruction으로 완전히 막혀 뚫을 수 없는 경우 등)
+-> CABG의 indication이 된다.
+Absolute 한 건 아니지만 상황에 따라 이렇게 치료한다!
+2) CABG Contraindication 16Pま
+- Nonischemic cardiomyopathy: valvular heart disease에 해봐야 효과가 없음
+- Pulmonary hypertention (≥60mmHg, 심각한 RV dysfunction이 동반된 경우): HF 진행 중, 해줘도 안 좋을 확률 높음
+- Severe LV dysfunction (LVEF ≤ 15%): 살리기 어려움, 이식과 같은 다른 방법 고려
+3) Operation (Choice of bypass graft and harvest)
+대부분의 coronary a. Dz는 proximal에 많이 생긴다. Lt. 부위는 뒤로 돌아가기 때문에 잘 안보인다. (수술힘듦)
+하지만 proximal에 병변이 있기 때문에 CABG를 distal에 연결한다.
+PCI는 막힌 곳을 뚫는 것이지만 어딘지 잘 안 보이기 때문에 막히지 않은 proximal과 distal을 이어준다.
+그냥 PCI로 막힌 곳을 뚫어 주는 것이 더 좋지 않으냐? -->stent는 이물질, 언젠가 다시 막힐 수 있다.
+CABG는 자신의 혈관을 가져다 쓴다.--> 개통률의 차이가 있다.
+-CABG를 위해 자가 혈관 (bypass graft)를 채취하는 것이 필수적
+-In situ graft: 혈관의 원래 기시부와 혈류를 유지한 채, 한쪽만 잘라 coronary a.에 연결함
+-free graft: 혈관을 완전히 떼어낸 뒤 한쪽은 aorta에, 다른 한쪽은 coronary a.에 연결함
+23) CABG에는 Graft(우회할 도관)가 필요하다. 2~3mm 혈관을 인조혈관으로 연결하면 다 막힌다. 그래서 몸 속에 있는 혈관을 이용하는 것이 CABG이다.
+(1) Choice of bypass graft 16, 17Pま (한글로도 알아두세요. 시험은 한글로)
+- Internal thoracic artery(=Internal mammary artery) 18,20,22,23P,25P,26Pま 가장 많이 사용
+: Subclavian a.의 1st br
+- Sternum의 양쪽 뒤편을 따라 아래로 주행해 심장 수술 시 채취하기 쉬움.
+- 직경 약 1.5 ~2.0mm 정도
+- 10년 개통률이 90% 이상으로 매우 높아 LAD에 주로 사용함 25ま
+- 과거에는 LIMA(Left, in situ graft)를 주로 사용했지만, 요즘은 LIMA(Left)와 RIMA(Right, free graft) 를 Y 모양으로 연결해 다혈관 우회술을 시행하기도 함.
+23) 연결만 잘하면 10년 생존률이 97~98% 된다.
+- 혈관 자체의 특성 때문이다. 두꺼워 봐야 1~1.5mm여서 잘 안 막힌다.
+Left 부분에서는 mammary a.의 origin인 subclavian a.를 그대로 살린다. (in situ graft)
+Right 부분에서는 다 떼버리고 left에 연결시킨다. (free graft)
+long term patency가 좋기 때문에 가장 많이 사용. 혈관 자체가 잘 안 막힌다.
+LIMA(=Left internal mammary artery)가 patency가 좋아 1번으로 쓴다.
+LAD or diagonal에다 주로 연결한다. (long term patency) 20Pま
+- Greater saphenous vein 25ま
+:Internal malleolus 앞쪽 및 복사뼈를 따라 위로 올라가는 굵은 정맥 (두번째로 많이 사용, free graft)
+-Varicose vein이 심한 경우 사용할 수 없음.
+- Radial artery :
+- Ulnar artery를 통한 collateral flow를 확인하기 위해 Allen’s test, 그 결과 음성일 때 사용 (free graft)
+- Right gastroepiploic artery :
+:위의 Great curvature를 따라 주행함.
+- Sternotomy를 길게 해 복부 절개한 후, diaphragm에 작은 구멍을 내 심장 쪽으로 끌어올려 사용 (in situ graft)
+23) Int. mammary a.처럼 blood supply의 source가 원래 몸에 있는 그대로를 가져다 연결하는 것이
+in situ graft.
+- Inferior epigastric artery -> 안 쓴다.
+GORE-TEX graft (인조 graft) 쓸 수도 있겠지만, 다 막힘
+(2) Coronary anastomosis
+: Coronary a.의 직경이 1.5mm 이상 & plaque가 없는 부위에 연결해야 함 20,23,26Pま, 25ま
+pf) 동양인의 관상동맥은 서양인 (약 3mm)에 비해 매우 가늘다. 직경이 1mm이하로 가늘면 anastomosis 후 occlusion 위험이 높다.
+- 어디다 댈 것인가 결정하는게 중요. atherosclerosis 없어야한다.
+① In situ graft: Lt. int. mammary a. (LIMA)와 같이 proximal 부위는 그대로 둔 채, distal 부위만 LAD 등에 연결하는 방식
+-proximal 부위는 그대로 subclavian a.에 붙어 있어 blood origin 유지 (Subclavian a.의 1st br.)
+-distal 부위만 잘라 붙여주면 subclavian a. -> int. mammary a. ->LAD로 혈류 흐름.
+-LAD는 중요한 혈관이므로 long term patency가 매우 좋은 LIMA를 연결함.
+aorta에 calcification이 있거나 하는 경우 대동맥 구멍 뚫어도 되지 않는 y-graft 이용.
+② Free graft: Greater saphenous vein과 같이 혈관을 완전히 채취하여 proximal 부위는 aorta에, distal portion은 coronary a. 에 연결하는 방식
+-Aorta (blood orogin) -> Greater saphenous vein -> Coronary a. 로 혈류 흐름
+23) Radial a. 도 마찬가지로, Blood source를 Aorta로 해서 연결시키면 Free graft
+cf) free graft: Great saphenous vein, radial artery / in situ graft: LIMA, Rt. gastroepiploic a.
+③ Sequential anastomosis: 연결할 coronary a.가 3-4개 인 경우, 하나의 graft으로 연속적으로 연결하는 방식. 26Pま
+-하나의 graft가 여러 coronary target에 serial side-to-side 또는 end-to-side로 anastomosis
+pf) Lt. int. mammary(in. situ graft)를 rt. int. mammary(free graft)에 Y자 graft로 붙이는건 Y-graft
+(diagonal br.에도 연결, 중간에 opening 만들어서 obtuse marginal br. 연결하는 식)
+(보통은 3-4개 연결할 때 RCA, LCX의 obtuse marginal br, LAD, diagonal br에 연결하는데
+이 이상이면 graft를 그만큼 가지고 올 수 없어 힘이 든다.)
+-장점 : 수술시간 단축, graft 채취 개수 적음, multiple opening (혈류량 유지, patency 좋음) 20P, 25ま
+-단점 : graft의 proximal 부위가 막히면 연결된 부위 모두가 허혈 상태 위험 20Pま
+23) 그래도 시간절약되며, 우리 몸에 graft 수가 많은 건 아니라서 가장 많이 사용한다.
+(3) Conventional CABG(on-pump coronary artery bypass): 가장 기본적인 방법
+: CPB (Cardiopulmonary bypass) 가동 후 cardioplegia를 주입해 심장을 정지 상태로 만들어 CABG 시행
+-Cardioplegia (심근정지액): 심정지 상태에서 심근 손상을 방지함.
+심장으로 들어가는 피를 바깥으로 빼내는 것 + 심장 정지시키고 산소 첨가해서 다시 넣어주는 것
+= 심폐 bypass (CP bypass)
+(4) OPCAB(off-pump coronary artery bypass) 18Pま: 최근에 사용
+: 심장은 뛰고 있는 상태에서 CPB를 돌리지 않고 우회로를 만들어 연결함
+-기본적으로 OPCAB을 우선 시행, 불가능한 경우에 conventional CABG를 사용함.
+고령, 폐상태가 좋지 않은 경우에 수술
+<Graft harvesting> m/c 혈관 4가지
+Int. mammary a. harvesting
+-가운데 갈라 sternum을 열고(medial sternotomy),
+왼쪽 부분을 견인기로 들어올림.
+-sternum 아래쪽 LIMA를 확인하고, distal 부위만 절단하여 coronary a.에 연결함.
+sternum 열면 바로 보임. vein과 artery 한꺼번에 in situ graft
+요새는 양쪽 다 떼서 Lt.는 in situ로, Rt.는 free graft로 띠어서 붙여 쓴다.
+<LIMA를 채취하는 수술 장면>
+-Sternum 열면 벽쪽에서 확인된다, 채취해 심장에 연결
+GSV (great saphenous vein)-
+free graft : 허벅지 쪽이 굵어서 허벅지 쪽을 많이 쓴다. 여러 부분 필요하면 쫙 떼서 두 개로 나눠서 쓸 수 있음.
+Rt. GEA-in situ graft : medial sternotomy를 하고 Peritoneum만 열면 이를 떼서, 구멍 낸 Diaphragm으로 올려서 PDA와 연결해준다.
+Radial a.-free graft
+Allen test 무조건 해야 한다.
+<기타 graft 채취>
+-Radial a.: Allen’s test 한 후, 음성이면 절개 해 free graft로 채취함.
+-Great saphenous v.: 다리 전체에 걸쳐 혈성, 종아리쪽 혈관이 가늘고 상태가 좋지 않은 경우, 허벅지쪽 채취를 선호하기도 함.
+-Right gastroepiploic artery: Sternotomy 할 때, xiphoid process 아래까지 절개해 위 노출함, distal 부위 절단 한 후 diaphragm 하부에 구멍을 뚫어 올려 주로 PDA에 연결함.
+=>LIMA와 함께 가장 많이 쓰이는 graft
+<GSV 채취 수술 장면>
+saphenous vein 채취하는 장면
+<Anastomosis> <Sequential anastomosis & prox. anastomosis>
+직경이 1.5mm 이상이고 plaque 없는 부분을 찾아서 (atherosclerosis 없는 부분)
+longitudinal incision,
+end-to-side anastomosis가 원칙
+<위그림> 한개의 graft로 여러 부분을 supply. 중간 부분을 너무 조여버리면 아예 피가 다 안 가버릴 수 있어 테크닉이 필요.
+<아래 그림> GSV를 가져와 aorta에 연결하는 proximal anastomosis (free graft)
+Sequential anastomosis : 하나의 graft가 여러개의 coronary target에 serial side-to-side/ end-to-side로 anastomosis 하는 것
+-Aorta 조작을 최소화하거나 피할 수 있음.
+-문합 회수를 줄여 수술 시간을 단축함.
+-Patency가 우수한 LIMA의 활용 범위를 극대화함.
+23) Coronary angiography로 어디가 막혔는지를 보는데, 대부분 coronary는 proximal이 막히는데, 대동맥과 coronary a. 는 뒤쪽에 있어서 bypass를 proximal에 연결할 수 없다. PCI는 proximal의 막힌 부분을 뚫어주는 것인데, bypass를 distal에 연결해줘도 앞뒤로 피가 모두 공급이 가기 때문에 그래서 CABG를 distal에 연결해줘도 아무런 문제가 없다. 그리고 자기의 조직이기 때문에 잘 안 막힌다.
+Proximal 관상동맥이 막혔을 때 distal에 혈관을 anastomosis 해주는데 이 수술법이 타당한 이유?
+결과적으로 보면 관상동맥은 proximal이 중요하진 않다. myocardium을 파고드는 branch(distal)가 중요한데, 거기에 피만 가면 된다. 따라서 CABG에서 distal part에 문합해도 충분하다. 이를 통해서 proximal, distal 다 먹여 살릴 수가 있다. 당연히 뚫어 주는 게 좋겠지만 그렇지 못 할 경우에는 CABG가 수술적으로 타당하다.
+<Y-graft> (첫번째 그림이 m/c->두개의 혈관으로 4개의 문합 가능)
+Y-graft : LIMA 측면에 다른 graft(RIMA, radial a. 등)을 Y자 형태로 연결해 한 개의 graft를 만든 후, 여러 coronary a.와 연결하는 것
+왼쪽 : LIMA를 in situ graft로 RIMA를 free graft로 가져와서 Y자로 연결하는 Y graft. 대부분 LIMA를 LAD에 연결하고, Y를 돌려서 연결. OM은 Obtuse margin, Obtuse marginal br.에 연결하고 PDA까지 연결해줌.
+오른쪽 : saphenous a.를 free graft로
+-편집상 여백-
+<Conventional CABG>
+-CPB(Cardiopulmonary bypass)를 이용해 심장을 정지 시키고 CABG 시행함.
+->봉합이 용이하고, 심장이 수축되어 수술 시 조작이 용이함.
+-Aorta를 cross clamp 한 후 심근 정지액을 주입하여 심장을 정지, 보존함.
+-RA 또는 SVC/IVC에 관을 넣어 전신 정맥혈을 체외로 배출
+-> 배출된 정맥혈을 이물질 제거 및 산소화
+-> 산소화된 혈액을 aorta에 관을 통해 전신으로 다시 주입함.
+- 하늘색 원 : Radial a.를 뒤로 해서 OM(Obtuse Marginal)에다가 붙여줌
+- 노란색 원 : Saphenous v.이 뒤로 돌아가서 대동맥-PDA 연결
+- 파란색 원 : 대동맥 aortic canula가 연결되어 있음
+- 검정색 원 : SVC, IVC canula를 넣는데, RA에 하나만 넣어서 통째로 drain시킬 수 있음.
+- 보라색 원 : LIMA를 LAD에 연결함. LIMA를 경계로 오른쪽이 RV, 왼쪽이 LV
+<OPCAB off pump CABG> 심장이 뛰고 있는 상태에서 수술 진행
+심장 apex를 들어올리는 기계 Y graft
+coronary artery(PDA)를 눌러주는 기계
+(왼쪽)
+- 심장 Apex를 빨판 기구를 이용해 심장을 적절히 들어올려 PDA, OM 등을 노출함.
+지나치게 들어올릴 경우 심실세동을 유발할 수 있으므로 주의해야 함.
+Coronary a.(PDA)를 빨판 기구로 눌러 고정함.
+이에 연결하려면 심장이 뛰고 있으므로 동작이 줄어들게 드는 기계와 누르는 기계를 댄다.
+(오른쪽)
+-LIMA 사용이 어려워 RIMA를 LAD로 연결함. 추가로 Y자 형태로 확장하면 다중 문합 가능함.
+AV fistula 때문에 subclavian a.를 손대면 좋지 않기에 LIMA를 Free graft로 통째로 떼버리고
+Rt.를 Int. mammary a.에 대고 Lt.를 돌려 연결해서 쓴 Case.
+-편집상 여백-
+Pre OP(왼쪽) vs post OP(오른쪽) ( 주요 구조물 파란색 글씨로 표시 )
+<LAD>
+- proximal이 좁다. Stent보다 CABG가 patency(열린상태) 좋다. Distal에 LIMA를 LAD에 연결해줬다.
+LAD의 septal br. 중요
+이 정도가 넓다 -> 이어준다. Int. mammary a. 이용하여 연결, 피가 proximal쪽
+혈관이 많이 막혀있어서 피가 위아래(양방향)로 감
+coronary a.는 근육 곳곳에 들어가 혈액공급 해줘야 하기 때문에 distal이 중요하다. → CABG가 중요
+(septum을 커버하는 중요한 LAD는 무조건 LIMA를 이용!)
+*OM(obtuse marginal br.)
+circumflex LAD radial a. 이용
+(OM 중 제일 똑똑하고 잘생긴 놈만 연결, 주변 먹여 살림)
+- proximal 쪽 매우 좁아져 있다. 심장 뒤쪽 base 쪽이기 때문에 접근할 수 없음. 제일 굵은 곳 찾아서 연결
+(blood origin: aorta)
+*RCA(posterolateral br.)
+구불구불 한 곳 일일이 포기 -> muscle을 많이 supply하는 중요 혈관(PDA)을 우선적으로 연결
+PDA가 중요 20, 22, 23Pま Saphenous v. 이용해서 연결
+->septum을 Supply 하기 때문
+pf) Rt. dominance 환자에서는 RCA의 PDA, PL branch를 살리는 것이 심근 보존에 매우 중요하다.
+23) Coronary proximal 부위에는 중요 br.가 없다. Lt. coronary a.의 가장 중요 부위는 LAD Septal br. 로, 이 부위만 살려도 큰 문제 없다 .RCA에서는 PDA가 가장 중요. 그래서 그 근처에서 가장 중요한 것을 살려 연결한다.
+(4) Coronary endarterectomy: 잘 사용하지 않음
+-Coronary a. 내부에 atherosclerosis가 길게 깔려 있을 때, 혈관을 절개해 내막과 plaque를 직접 제거 (endarterectomy) 후 CABG를 연결함.
+coronary a.의 intima hyperplasia로 인해 생긴 plaque를 혈관을 째서 제거한 후 CABG.
+- Indication : Rt. Dominant에서 RCA total occlusion인 경우(calcification)가 m/c 25ま
+- technique : removal of atheromatous plaque
+많이 쓰는 방법은 아니다.
+3. Complication of coronary artery disease → 대부분 사망 18Pま대표적인 4가지
+1) Left ventricular aneurysm
+- aneurysmal dilation of LV
+2) Postinfarction VSD (septum에 구멍, infaction 맞은 부위에 necrosis가 와서 결손됨)
+3) Postinfarction LV free wall rupture (infaction 맞은 부위에 necrosis가 와서 결손됨.
+피가 엄청 나와 tamponade가 걸리고 따라서 급사할 수 있다.)
+4) Ischemic mitral insufficiency (papillary m.에 infarction이 와서 끊어져 버림)
+1) Left ventricular aneurysm 16,21,22,23,25P,26Pま 21,22,23,25ま
+(1) Morphology 21ま
+- Transmural infarction : 전 층이 infarction이 생긴 경우. m/c (10~30%)
+- Antero-lateral infarction(apex) : Antero-lateral (85%), inferior (rare)
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육 없이 매끈)
+- Outer : thin, outpouching
+- Akinetic (무운동성) or dyskinetic (역운동성, 수축기에 오히려 팽창함)
+- Mural thrombus : 50% 이상 발생. (혈류 지체, 와류로 발생) 만성화될 경우, pericarditis, adhesion, calcification도 동반될 수 있음.
+① True aneurysm
+- Aneurysm wall 자체가 LV wall로 이루어짐
+- LV muscle이 scarring, thinning 되어 dilation됨
+- Apex에 잘 생김.
+- dyskinetic, akinetic movement
+② False aneurysm (pseudo aneurysm)
+- Post MI 시 LV wall rupture로 피가 새어나온 상태
+- 원래 파열되면 sudden death 하는 것이 대부분, 운 좋게 pericardium 이나
+pericardial adhesion이 막아주어 형성됨. :localized hemopericardium
+- Inferior infarct에 의해 생기는 경우 많음(m/c)
+- Aneurysm wall이 pericardium and adhesive tissue로 이루어짐.
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- Dyskinetic, akinetic movement (비정상적인 Systolic and diastolic movement)
+- Cardiac output 감소, wall tension 증가로 LV dilatation -> LV dysfunction, CHF 발생함.
+② Mural thrombi and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia 15~30%에서 생김
+- scar tissue and normal tissue의 경계 부분에서 re-entry 회로가 형성되어 -> reentrant ventricular
+tachycardia(VT의 주요인) 발생 가능
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 대부분 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion (비특이적)
+Echo : LV morphology (dilatation), thrombus
+CT or MRI : aneurysm, anatomy
+LV angio c CAG : 어떤 coronary a. 문제인지, aneurysm이 얼마나 큰지 확인 가능 (gold standard)
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54%
+LV dysfunction : 36%
+<EKG and Echo>
+-EKG 비특이적
+-Echo에서 aneurysm, thrombus확인함.
+(4) Surgical treatment 16Pま18Pま
+① Indication
+- 증상 동반된 경우 (Heart failure and angina symptom)
+- Thromboembolism history (mural thrombus)
+- Ventricular tachyarrhythmia: 경계 부위에 cryoablation (냉동절제술)로 전기 전도 차단함.
+cf) Risk of ventricular rupture :
+True aneurysm의 경우 심근 벽이 얇아지더라도 rupture 확률은 20% 미만으로 낮음, 따라서 단순 rupture 위험만을 이유로 수술하지 않음.
+② surgical technique pf) Technique 까지 알 필요 없는데
+ventricular aneurysmectomy
+: Aneurysm 부위 절제하고 꿰맴, 예전 방식
+- 좌심실 모양이 뒤틀려 심실 수축력 좋지 않음.
+ventricular reconsturction
+: 좌심실 내부에 패치를 덧대어 원래의 좌심실 모양으로 재건함, 최근 방식
+실린더 모양이 ejaculation에 중요
+(Dor procedure:방추형의 모양을 유지해줌)
+Dor procedure:방추형의 모양을 유지해줌 – Ventricular Reconstruction
+23) 째고 패치로 막아줘서 모양을 유지해줌. aneurysm도 꼬매줌. 대표적인 방법.
+2) Postinfarction VSD 16,17,21,22,23,25P,26Pま 21,22,23,25ま
+(1) Morphology and Clinical Mx 21, 22ま
+① Morphology
+- AMI 후 2~4일 안에 (1주일 이내) 발생 (systolic murmur) (1-2%)
+- Interventricular septum의 anterior apex part: m/c 20P multiple (아래 왼쪽 사진에서 밑에 있는 원 부분)
+pf) 소아 congenital VSD는 membranous portion에 호발한다.
+② Clinical Mx
+- AMI 후 2~4일 안에 (1주일 이내) Cardiogenic shock & heart failure 진행함.
+- Harsh holosystolic murmur 새롭게 청진됨.
+- Chest X-ray : pulmonary edema, venous congestion 소견 (폐 부분 하얗게)
+: Lt->Rt shunt로 폐로 혈류 증가
+Ischemic Mitral regurgitaion과 감별 진단 26Pま
+MI complication post-infaction VSD와 ischemic MR은 murmur만으로 감별 어려움 (둘 다 harsh, holosystolic murmur)
+-> Echo, Right heart catheterization으로 감별
+- Echo 22,23Pま: Mitral valve regurgitation 관찰
+pf) Echo로 VSD defect 및 left-to-right shunt 확인 및 동시에 ischemic MR 감별
+- Cardiac catheterization : definitive Dx(swan-ganz: Rt. Cath)
+-> RV 쪽 혈액을 채취해 산소 포화도를 측정했을 때, Lt to Rt shunt 로 산소 포화도가 대폭 상승해 있는 경우 VSD로 확진함. (Rt. O2 sat. 80~90↑, LV saturation과 유사)
+LAD쪽의 infarction Large ant. septal rupture
+(2) Natural course and Surgical treatment 21, 22ま
+① Natural course
+- 24hr survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16,18Pま 21,22ま (20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주) fibrous scarring 형성되면 봉합 유지에 더 유리함.
+pf) Infacted tissue는 매우 연약해 급성기에 수술할 경우 봉합사가 심근을 찢어 실패할 위험이 높다. Hemodynamic stability가 유지되면 기다리는 것이 더 좋다.
+- Operative technique : LV tomy(원래 VSD는 RA 통해 수술, 유일하게 LV 여는 수술/Apex에 생기기 때문에)
+patch closure
+(LV열어서 patch 붙인다) (중요 X) 수술방법까지는 알 필요 없음.
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+3) Postinfarction LV free wall rupture
+(1) Incidence
+: 10- 11% of AMI (post. MI VSD보다 10배 흔함)
+(2) Pathology
+① Acute : LV rupture 로 massive bleeding 발생. cardiac tamponade, sudden cardiac death로 직결됨.
+② Subacute : 미세하게 피가 새어나오는 경우 pericardial cavity에 피가 차면서 서서히 진행됨.
+->주변 pericardium 과 adhesion에 의해 pseudoaneurysm 형태로 만성화되기도 함.
+③ Chronic : Pseudoaneurysm.
+pf) Necrotic tissue를 꿰매면 LV 수축 압력에 의해 조직이 모두 찢어질 수 있다. 부위가 크지 않을 경우 정상 심근 부위까지 넓게 patch를 대고 cyanocrylate (의료용 순간 접착제)를 활용하여 봉합한다.
+4) Ischemic mitral insufficiency ; MR
+(1) Morphology and Pathophysiology 16Pま
+① Morphology
+- Acute mitral insufficiency: papillary muscle supply 하는 coronary a. infarction에 의해
+ⅰ. Ruptured papillary muscle (3/4 : posteromedial / 1/4 : anterolateral)
+pf) Anterolateral papilary m.은 dual blood supply를 받아 single blood supply를 받는 posteromedial papillary m. 이 infactino에 더 취약하다
+ⅱ. Papillary muscle necrosis
+-> papillary muscle의 dysfunction으로 LA의 적응 기간 없이 급격하게 pulmonary edema, HF 로 진 행함. 응급 수술 필요.
+- Chronic mitral insufficiency (partial ruptured, necrosis)
+pf) 강의안 상 annular dilatation + papillary muscle dysfunction + LV wall asynergy
+: 서서히 진행되어 보상기전으로 초기에 증상이 비교적 적으나 결국 수술이 필요함.
+② Pathophysiology : Ischemia가 발생하면 papillary m.이 수축, 이완 작용을 수행하지 못함.
+-Infarction 되면 LV remodelling으로 LV와 annulus가 늘어나 mitral valve leaflet을 아래로 잡아당김.
+-> LV 수축기 시 mitral valve 가 제대로 닫히지 않는 mitral regurgitation 발생.
+infarct→dysfunction
+annulus 늘어남
+<Normal>
+infarct이 되면, LV가 늘어남. & Annulus 역시 같이 늘어남.
+폐에도 문제 발생.
+(2) Clinical Mx, Natural history and Surgical treatment
+① Clinical Mx (Acute)
+- Within 2 to 7 days of infarct(1주일이내)
+- Systolic murmur(postinfarct VSD와 감별 필요), CHF
+- diagnosis : Echo and Coronary angiography on IABP(현재 ECMO 사용) -> 수술 시 CABG.
+② Natural history(acute)
+- Poor Px,
+- 24hr 이상 Survival - 25%
+- Partial rupture : 24hr - 70%,
+1month –50% 한달 후에 생존한 경우, chronic course로 진행한 것으로 봄.
+③ Surgical treatment
+- Indication : 진단 즉시 수술.
+- Valvuloplasty or MVR
+pf) necrosis tissue는 봉합하더라도 다시 터질 위험이 크다. 수술 중 재파열은 환자 사망으로 이어지므로 valvuloplasty 보다 MVR (mitral valve replacement) 교체하는 것이 원칙.
+pf) 고령 환자의 경우 조직 판막(stent가 튀어나온 bioprosthetic valve) 가 LV 내벽을 자극해 LV wall rupture를 유발할 수 있으므로 금속 판막을 사용하는 것을 고려한다.
+※ 인공판막
+금속판막
+: stent가 없어서 mitral valve 다시 터지지 않음.
+2. 조직판막
+: stent가 있어서 infarction된 tissue를 찢으면 터질 수 있음.
+기출문제 - 2025년
+46
+관상동맥우회술 해야하는 경우?
+① 좌측 주관상동맥 직경의 90% 협착, 증상없음
+② 이중혈관질환, 좌심실기능유지
+③ 폐동맥고혈압 80mmHg 이상인 만성심부전
+④ 박출계수 15% 미만 non-ischemic cardiomyopathy
+⑤ 단일 관상동맥 질환, 좌전하행지 60% 협착
+관상동맥우회술 적응증은 왕마입니다. 특히 이 문제는 몇 년째 그대로만 나오고 있습니다. 선지를 확실하게 암기하세요
+① O Left main coronary artery의 직경이 50% 이상 협착된 경우 증상이 없어도 CABG의 절대적 적응증이 됩니다.
+② X Two vessel disease는 일반적으로 CABG의 적응증이 되지 않으며, three vessel disease이면서 좌심실 기능이 저하된 경우에 CABG를 고려합니다.
+③ X 60mmHg 이상의 심한 pulmonary hypertension은 수술 위험도가 높아 CABG의 금기증에 해당합니다.
+④ X Non-ischemic cardiomyopathy는 CABG로 효과를 볼 수 없으며, EF 15% 미만은 수술 위험이 높아 금기증입니다.
+⑤ X Single coronary artery disease는 일반적으로 PCI의 적응증이며, CABG를 시행하지 않습니다.
+ABG (coronary a. bypass graft) 관상동맥우회술
+- 보통 proximal이 막힘.
+- proximal에는 중요한 branch들이 별로 없음
+- supply를 위해서는 근육으로 파고드는 br.들에 피를 공급하는 게 중요
+(여기서는 언급 안하셨지만 전체적인 내용을 이해하는 데에 있어서 중요하다고 생각합니다.)
+막힌 부분 아래로 혈관 연결해 bypass
+자기 혈관을 사용하기 때문에 longterm patency는 더 좋다.
+*차이점
+-stent 삽입: 이물질을 넣는 것->항응고제 평생 복용 필요
+-CABG: 자기 혈관 이식해서 bypass, 전신마취해서 가슴 열어야 하는 수술
+1) Indication 16~23Pま 25Pま, 16~22ま23ま(하나하나 다 읽으셨습니다)
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는 게 원칙!
+->stent 넣다가 막히면 바로 사망하므로 손 잘 안댐, main은 보통 수술이 원칙
+23) 요즘은 그냥 stent도 많이 하고 ballooning도 많이 해서 PCI를 많이 하지만 ballooning left main에서 flow가 막힐 시 위험한 상황이 발생할 수 있어 안 하는데 요즘은 급하면 다 하더라. 원래는 수술이 원칙이다!
+- Stable angina : 운동 시에는 pain, resting 시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+medical treatment에도 반응이 없는 경우→ CABG
+23) 요즘엔 그냥 three vessel에도 stent 하시는데 만일 Calcification이 심하고 stent를 못 넣는 경우 CABG!
+25) three vessel disease에 LV function 많이 떨어져있을 때 수술적 처치 고려
+- Unstable angina : unstable angina, Acute MI는 PCI로 빨리 뚫어주는 게 원칙-> 잘안되면 CABG고려
+옛날에는 이런 경우 수술의 역할이 컸으나 지금은 intervention
+MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI
+PCI 안되면 CABG. (PCI: 관상동맥 중재술, percutaneous coronary intervention)
+22, 23, 25) 약물치료 언급X
+- Acute infarction : CABG같은 수술이 우선은 X. 먼저 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics (throm->요새 잘 안 하고 그냥 뚫는다)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG 딱딱하게 막혀있으면 CABG
+IABP는 요새 잘 안씀 --> 에크모(ECMO) 위주로 한다.
+에크모 돌리고 뚫을 수 있으면 PCI, 안되면 CABG
+- Postinfarction angina : MI가 지나고 나서 호전은 되었으나 angina symptom이 계속되는 경우-> CABG -> sypmtom호전을 보일 수 있음
+AMI 이후에 협심증 오거나 3, 4주 이내에 협심증 재발한 경우 → CABG
+딱 떨어지는 indication은 없다.
+*PCI가 안되는 사람들(chronic tubular obstruction으로 완전히 막혀 뚫을 수 없는 경우 등)
+-> CABG의 indication이 된다.
+Absolute 한 건 아니지만 상황에 따라 이렇게 치료한다!
+관상동맥우회술 적응증 위주로 출제하셨었는데, 탈마..하신 것 같습니다. 이제는 세부 사항도 암기하셔야할 것 같습니다. 정답을 피마도 아닌 곳에서 출제했습니다. 아래 관련 이론의 coronary endarterectomy = 관상동맥내막절제술입니다.
+① O CABG는 직경 1.5mm 이상의 혈관에 시행 가능하며, 문합 부위 원위부에는 심한 plaque가 없어야 합니다.
+② O LIMA는 장기 개존성이 매우 우수하여 가장 중요한 혈관인 LAD에 우선적으로 연결합니다.
+③ O 연속문합술은 하나의 도관으로 여러 곳을 문합하여 수술 시간을 단축하는 방법입니다.
+④ X Coronary endarterectomy는 Rt. Dominant에서 RCA total occlusion인 경우에 주로 사용합니다.
+⑤ O CABG의 graft로는 internal thoracic artery, greater saphenous vein 등이 사용됩니다.
+(4) Coronary endarterectomy → 실제로는 잘 안함, 잘 막힘. patency 별로다.
+RCA가 total로 막혀서 어쩔 수 없는 경우에 시행한다.
+-atheromatous plaque 계속 생겨서 막힘->특히 RCA에서 많이 생김
+-RCA가 total로 막히게 되면 혈관 째서 plaque 제거하고 CABG (많이 쓰는 방법은 아님)
+coronary a.의 intima hyperplasia로 인해 생긴 plaque를 혈관을 째서 제거한 후 CABG.
+- Indication : Rt. Dominant에서 RCA total occlusion인 경우(calcification)가 m/c
+- technique : removal of atheromatous plaque
+많이 쓰는 방법은 아니다.
+매년 그대로 출제하시는 왕마입니다. 선지를 잘 외워두세요
+① X MI 후 1주 이내에 발생하며, 한 달은 너무 늦습니다.
+② O LAD infarction으로 인한 anterior septum rupture가 가장 흔합니다.
+③ X 진단 즉시 수술하는 것이 원칙이며, 혈역학적으로 안정적인 경우에만 1-2주 지연을 고려할 수 있습니다. 4주는 너무 늦습니다.
+④ X 가장 잘 생기는 곳은 anterior septum입니다.
+⑤ X 예후가 매우 나빠, 1주 생존율이 50% 미만입니다.
+2) Postinfarction VSD 16,17,21,22,23,25Pま 21ま22ま23ま - septum에 구멍 생김
+(1) Morphology and Clinical Mx 21ま22ま
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~4일 안에 (1주일 이내) 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part) (20Pま)
+- VSD site : ant or apex of septum, multiple (아래 왼쪽 사진에서 밑에 있는 원 부분에 많이 생김)
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarct 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..) 안 들리던 게 갑자기 들림
+- Chest : pul. venous hypertension, pul. congestion(LV->RV 혈액 과다이동) 순식간에 폐가 하얘진다.
+: Lt->Rt side로 오지 않아야할 피가 넘어와 결국 폐 쪽으로 피가 엄청나게 감
+- Echo : R/O ischemic MR (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦) 22, 23Pま
+:holosystolic murmur들리는 경우가 infact 이후에 오는 complication중에 2개가 있으므로
+-> postinfarction VSD & ischemic mitral insufficiency (갑자기 들리기 시각)
+->Echo해보면 비교가 가능함 (Echo상으로도 구별 안되면 Rt. side cath)
+LCX가 돌아가는 부분이 papillary m. supply--> papillary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmur인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath)
+-> RV쪽으로 넣어서 산소 포화도 재보면 알 수 있다. (Rt. O2 sat. 80~90↑)
+-> LV만큼의 saturation이 있다면 LV에서 피가 넘어온 것
+LAD쪽의 infarction Large ant. septal rupture
+(2) Natural course and Surgical treatment 21ま 22ま
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま 21ま22ま (20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술한다.
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주) ->fribrotic change 오면 꿰매도 안 터짐.
+infarction이 일어난 부위는 다 썩은 부위라서 꿰매면 뜯어지기 쉽다. 그런데 시간이 좀 지나면 scarring이 되면서 패치로 봉합하더라도 잘 안 뜯어진다. 그래서 기다릴 수 있으면 기다리는 게 좋으나 거의 기다리기 힘들다.
+- Operative technique : LV tomy(원래 VSD는 RA 통해 수술, 유일하게 LV 여는 수술/Apex에 생기기 때문에)
+patch closure
+(LV열어서 patch 붙인다) (중요 X) 수술방법까지는 알 필요 없음.
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+3) Postinfarction LV free wall rupture
+(1) Incidence
+: post. MI VSD의 10배. 훨씬 많다 11% of AMI
+(2) Pathology
+① Acute : LV가 터지면 massive bleeding. 거의 죽는다.
+Hemopericardium -> tamponade 오면 시간 벌 수가 없어서 살 수가 없다.
+② Subacute : small rupture이 되었으나 다행히 주변에 pericardium adhesion이 있어서
+Pseudo aneurysm에 빠질 수 있다. 이러한 상황은 견딜 수 있다. (아주 운 좋은 경우)
+cardiac tamponade가 되면 shock 빠지기 때문에 emergency로 수술.
+->adhesion잘 돼있어서 버티다 보면 chronic으로
+③ Chronic : 잘 견딜시. false aneurysm으로 간다. CHF
+이걸 꼬매면, infarction이 온 부위라 다 뜯어질 수 있다.
+-> 잘 안 꼬매고 patch를 크게 대서 본드 바름. 옛날에는 히스토아크릴 없이 순간접착제를 사용하여 붙이기도
+-> 지금도 너무 조직 상태가 안 좋으면 사용할 수 있음
+몇 년째 그대로 내고 계시는 왕마입니다. 선지를 잘 외워주세요
+① O 대부분 전층경색 후 발생합니다.
+② O 약 85%가 전측방이나 심첨부에 위치합니다.
+③ O 환자의 절반 이상에서 벽재 혈전이 동반됩니다.
+④ O 전측방 또는 심첨부에 생기는 좌심실류는 거의 진성 좌심실류이고, 가성 좌심실류는 후하방 경색 후 흔합니다.
+⑤ X 진성 좌심실류는 파열 위험이 매우 낮아 파열 자체가 수술 적응증이 되지 않습니다. 수술은 심부전, 협심증, 색전증, 심실성 부정맥 등이 있을 때 시행합니다.
+1) Left ventricular aneurysm 16,21,22,23,25Pま 21, 22ま 23ま
+(1) Morphology 21ま
+- Transmural infarction : 전 층이 infarction이 생긴 경우. 대부분. M/C (10~30%)
+- Antero-lateral infarction(apex) : LAD쪽의 infarction, 85%가 antero-lateral에서 발생, inferior는 rare
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육 없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (rhythmical하지 않음. muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. (혈류가 지체, 와류 때문에 생김) calcification도 생길 수 있다.
+- pericardium에 붙어서 pericardial adhesion이 생길 수도 있다. Calcification도 생길 수 있다.
+① True aneurysm
+- LV wall자체가 aneurysm의 wall
+- LV muscle이 원인 (LV wall 자체가 늘어짐)
+- apex에 잘 생김.
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+- Fibrous scarring
+- dyskinetic, akinetic movement
+② False aneurysm (pseudo aneurysm이라고도 한다)
+- infarct 후 LV가 터짐(rupture)
+-> 원래 피가 pericardium안에 차며 cardiac tamponade-> 급사
+-운이 좋은 경우 pericardial adhesion이 생겨서 피가 국소적으로 찬다. (죽진 않는다)
+:localized hemopericardium
+- cardiac rupture, pericardial adhesion이 있는 사람에 localized hemopericardium
+- Inferior infarct에 의해 생기는 경우가 가장 많다. (m/c)
+- Aneurysm wall : pericardium and adhesive tissue (LV wall이 아님)
+→ false aneurysm
+→ True와 다르게 localized hemopericardium이 오래되서 aneurysm wall이 된 것!
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement. 안 뛰거나 잘 안 뛰거나. dyskinetic, akinetic movement
+- COP감소, wall tension↑→ LV dilatation, aneurysm 생김.
+② Mural thrombi and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia 10%에서 생김
+- scar tissue and normal tissue의 경계 부분에서 전도의 이상으로 우회로가 생겨서
+￫ reentrant ventricular tachycardia(VT의 주 요인) 발생 가능
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 대부분 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion (비특이적)
+Echo : LV morphology, thrombus
+CT or MRI : aneurysm, anatomy aneurysm이 어디에 있는지
+LV angio c CAG : 어디 coronary a.가 문제인지, aneurysm이 얼마정도 되는지 확인 가능 gold standard
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54% (systolic때 안뜀 & diastolic때 뜀)
+LV dysfunction : 36% (모든 생명과 관련)
+<EKG and Echo>
+-EKG는 비특이적
+-echo상 aneurysm확인
+가능하고, thrombus있다면
+보인다.
+(4) Surgical treatment 16Pま18Pま
+① Indication
+- 증상 있으면 수술! : Heart failure and angina symptom
+- Thromboembolism history
+- Ventricular tachyarrhythmia → 그 부분을 지져주면 좋아질 수도 있음. 생명 위험, 무조건 수술
+cf) Risk of ventricular rupture :
+aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다.
+② surgical technique 23) 여기까지 알 필욘 없다
+ventricular aneurysmectomy
+: 다 자르고 꼬맨다. 옛날 방법이라 잘 안 씀
+ventricular reconsturction (20p: 요즘 쓰는 technique)
+: aneurysm모양 유지하면서 안쪽의 늘어나는 부위를 막아 ventricle 자체를 reconstruction
+실린더 모양이 ejaculation에 중요 23, 25) 요즘 주로 쓴다. 방법까진 알 필요x
+(Dor procedure:방추형의 모양을 유지해줌)
+Dor procedure:방추형의 모양을 유지해줌 – Ventricular Reconstruction
+23) 째고 패치로 막아줘서 모양을 유지해줌. aneurysm도 꼬매줌. 대표적인 방법.
+#22,20,19, 18, 17, 16, 15, 13, 12년도
+① LCA 직경이 50% 이상 줄어들면 증상이 없어도 수술해야 하므로 정답입니다.
+② 삼중 혈관 질환 (LAD, LCX, RCA) + 좌심실 기능 저하 시 시행합니다.
+③ 폐동맥압이 60mmHg 이상이면 CABG 금기입니다.
+④ EF가 15% 미만이면 CABG 금기입니다.
+⑤ LV 기능이 정상이면서 1~2 vessel 질환은 PCI의 적응증입니다.
+CABG (coronary a. bypass graft) 관상동맥우회술
+- 보통 proximal이 막힘.
+- proximal에는 branch들이 별로 없음
+- supply를 위해서는 근육으로 파고드는 br.들에 피를 공급하는 게 중요
+(여기서는 언급 안하셨지만 전체적인 내용을 이해하는 데에 있어서 중요하다고 생각합니다.)
+자기 혈관을 사용하기 때문에 longterm patency는 더 좋다.
+1) Indication 16,17,20,21,22Pま23Pま 16~21ま22ま(하나 하나 다 읽으셨습니다)
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는게 원칙!
+막히면 바로 사망하므로 symptom 오면 바로 수술
+23) 요즘은 그냥 stent도 많이 하고 ballooning도 많이 해서 PCI를 많이 하지만 ballooning left main에서 flow가 막힐 시 위험한 상황이 발생할 수 있어 안하는데 요즘은 급하면 다 하더라. 원래는 수술이 원칙이다!
+- Stable angina : 운동시에는 pain, resting시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+약물 치료를 했는데도 증상이 지속되는 경우→ CABG
+23) 요즘엔 그냥 three vessel에도 stent 하시는데 만일 Calcification이 심하고 stent를 못 넣는 경우 CABG!
+- Unstable angina : MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI
+PCI 안되면 CABG. (PCI: 관상동맥 중재술, percutaneous coronary intervention)
+22, 23) 약물치료 언급X
+- Acute infarction : CABG같은 수술이 우선은 X. 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics (throm->요새 잘 안 하고 그냥 뚫는다)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG
+딱딱하게 막혀있으면 CABG
+IABP는 요새 잘 안씀 --> 에크모(ECMO) 위주로 한다.
+에크모 돌리고 뚫을 수 있으면 PCI, 안되면 CABG
+- Postinfarction angina : AMI 이후에 협심증 오거나 3, 4주 이내에 협심증 재발한 경우 → CABG
+Absolute한 건 아니지만 상황에 따라 이렇게 치료한다!
+2) CABG Contraindication 16Pま
+- nonischemic cardiomyopathy – 효과가 없어서 굳이 수술 안한다고 합니다
+- pulmonary hypertention (60mmHg 이상, lung에 문제가 있는 경우)
+- severe LV dysfunction (EF(ejection fraction)가 15% 이하인 경우) - 수술하다가 사고 날 수 있답니다
+<15, 13기출>
+118. 관상동맥 우회술을 해야 하는 경우는?
+① 좌측 주관상동맥의 직경이 40% 협착되어 있고 증상이 없는 경우
+② 삼중혈관질환 이면서 좌심실기능이 저하된 환자
+③ 폐동맥 고혈압을 동반한 만성 신부전환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+[정답] : ②
+<12 기출>
+93. 관상동맥우회술의 적응증이 아닌 것은?
+① 좌측 주관상동맥의 직경이 70% 이상 협착되어있고 흉통이 심한 경우
+② 삼중혈관 질환이면서 좌심실 기능이 저하된 환자
+③ 폐동맥고혈압을 동반한 만성 신부전환자
+④ 삼중혈관 질환이면서 박출계수가 20%, 환자 나이다 80세인 경우
+⑤ 급성 심근 경색 3주 후 협심증이 재발한 경우
+94. 관상동맥우회술에 대한 설명으로 틀린 것은?
+① 일반적으로 직경 1.5mm 이상의 모든 관상동맥은 원위부에 심한 플라크가 없는 한 우회술의 대상이 될 수 있다.
+② 내흉동맥은 우수한 장기 개존성 때문에 주로 좌전하행동맥에 사용된다.
+③ 연속문합수은 수술시간이 단축된다는 장점이 있다.
+④ 관상동맥 내막 절제술은 좌측 우세상 상태에서 좌측관상동맥이 완전히 폐쇄되었을 때 주로 사용된다.
+⑤ 우회도관에는 대복재정맥, 내흉동맥 등이 사용된다.
+36
+경색 후 심실중격결손(postinfarction VSD)에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+답 : ②
+매년 그대로 출제된 문제입니다.
+① 급성 심근경색 후 2~4일째에 가장 많이 생깁니다
+③ 혈역학적으로 안정적일 때는 2~3주 후에 하고 불안정적일 때는 즉시 수술합니다.
+④ Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 1주 이상 survival rate가 50% 이하이다(Natural course일 때 한 달 생존율은 10~20%에 해당합니다.)
+2) Postinfarction VSD 16,17,21,22,23Pま 21ま22ま - septum에 구멍 생김
+(1) Morphology and Clinical Mx 21ま22ま
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~4일 안에 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part) (20Pま)
+- VSD site : ant or apex of septum, multiple (아래 왼쪽 사진에서 밑에 있는 원 부분에 많이 생김)
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarc 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..) 안 들리던 게 갑자기 들림
+(holosystolic murmur들리면 postinfarction VSD와 MR 둘다 떠올릴 수 있다. 에코로 감별)
+- Chest : pul. venous hypertension, pul. congestion(LV->RV 혈액 과다이동) 순식간에 폐가 하얘진다.
+- Echo : R/O ischemic MR (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦) 22, 23Pま
+LCX가 돌아가는 부분이 papillary m. supply--> papillary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmur인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath) & 산소 포화도 재보면 알 수 있다. (Rt. O2 sat. 80~90↑)
+Large ant. septal rupture
+(2) Natural course and Surgical treatment 21ま 22ま
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま 21ま22ま (20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술한다.
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주)
+infarction이 일어난 부위는 다 썩은 부위라서 꿰매면 뜯어지기 쉽다. 그런데 시간이 좀 지나면 scarring이 되면서 패치로 봉합하더라도 잘 안 뜯어진다. 그래서 기다릴 수 있으면 기다리는 게 좋으 나 거의 기다리기 힘들다.
+- Operative technique : LV tomy(원래 VSD는 RA 통해 수술, 유일하게 LV 여는 수술/Apex에 생기기 때문에)
+patch closure
+(LV열어서 patch 붙인다) (중요 X) 수술방법까지는 알 필요 없음
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+③ mural thrombus가 50% 이상 발생합니다.
+⓸ 진성 좌심실류는 apex에서 잘 생깁니다.
+⑤ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터진다고 합니다.(10% 미만) wall 약하다고 수술을 하지는 않고, 따라서 틀린 보기입니다.
+1) Left ventricular aneurysm 16,21,22,23Pま 21ま22ま
+(1) Morphology 21ま
+- Transmural infarction : 전층이 infarction이 생긴 경우. 대부분. M/C (10~30%)
+- Antero-lateral (apex) : 85%가 apex에서 발생. inferior(rare)는 드물다.
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. (혈류가 지체, 와류 때문에 생김) calcification도 생길 수 있다.
+- pericardium에 붙어서 pericardial adhesion이 생길 수도 있다. Calcification도 생길 수 있다.
+① True aneurysm
+- LV muscle이 원인 (LV wall 자체가 늘어짐)
+- apex에 잘 생김.
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+- Fibrous scarring
+- dyskinetic, akinetic movement
+② False aneurysm (pseudo aneurysm이라고도 한다)
+- inferior infarct 후 LV가 터졌는데 원래 pericardium에 붙어 있어 운이 좋은 경우
+pericardial adhesion이 생겨서 피가 국소적으로 찬다. (죽진 않는다)
+- cardiac rupture, pericardial adhesion이 있는 사람에 localized hemopericardium
+- Inferior aneurysm인 경우가 가장 많다. (m/c)
+- Aneurysm wall : pericardium and adhesive tissue
+→ True와 다르게 localized hemopericardium이 오래되서 aneurysm wall이 된 것!
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement. 안 뛰거나 잘 안 뛰거나. dyskinetic, akinetic movement
+- COP감소, wall tension↑→ LV dilatation 그래서 aneurysm 생김.
+② Mural thrombi and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia 10%에서 생김
+- scar tissue and normal tissue가 있는 상황에서 전도의 이상으로 우회로가 생겨서
+￫ reentrant ventricular tachycardia(VT의 주 요인)
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 대부분 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion
+Echo : LV morphology, thrombus
+CT or MRI : aneurysm, anatomy aneurysm이 어디에 있는지
+LV angio c CAG : gold standard
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54%
+LV dysfunction : 36% (모든 생명과 관련)
+(4) Surgical treatment 16Pま18Pま
+① Indication
+- 증상 있으면 수술! : Heart failure and angina
+- Thromboembolism
+- Ventricular tachyarrhythmia → 생명 위험, 무조건 수술
+cf) Risk of ventricular rupture :
+aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다.
+② surgical technique 23) 여기까지 알 필욘 없다
+ventricular aneurysmectomy : 다 자르고 꼬맨다 옛날 방법이라 잘 안 씀
+ventricular reconstruction (20p: 요즘 쓰는 technique) : 실린더 모양이 ejaculation에 중요
+23) 요즘 주로 쓴다. (Dor procedure:방추형의 모양을 유지해줌)
+#22,20,19, 18, 17, 16, 15, 13, 12년도 문제
+③ 폐동맥압이 60mmHg 이상이면 CABG 금기입니다.
+④ EF가 15% 미만이면 CABG 금기입니다.
+⑤ LV 기능이 정상이면서 1~2 vessel 질환은 PCI의 적응증입니다.
+CABG (coronary a. bypass graft) 관상동맥우회술
+- 보통 proximal이 막힘.
+- proximal에는 branch들이 별로 없음
+- supply를 위해서는 근육으로 파고드는 br.들에 피를 공급하는 게 중요
+(여기서는 언급 안하셨지만 전체적인 내용을 이해하는 데에 있어서 중요하다고 생각합니다.)
+자기 혈관을 사용하기 때문에 longterm patency는 더 좋다.
+1) Indication 16, 17, 20, 21, 22Pま 16~21ま(하나 하나 다 읽으셨습니다)
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는게 원칙!
+막히면 바로 사망하므로 symptom 오면 바로 수술
+stent도 많이 하고 ballooning도 많이 해서 PCI를 많이 하지만 main disease에서
+ballooning할 시 위험한 상황이 발생할 수 있어 원래는 수술이 원칙이다!
+- Stable angina : 운동시에는 pain, resting시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+약물 치료를 했는데도 증상이 지속되는 경우→ CABG
+- Unstable angina : MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI. PCI 안되면 CABG. (PCI: 관상동맥 중재술, percutaneous coronary intervention)
+22) 약물치료 언급X
+- Acute infarction : 바로 수술 하지는 않는다. 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics(thrombo- 요새 잘 안한다.)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG
+딱딱하게 막혀있으면 CABG
+IABP는 요새 잘 안씀 --> IABP나 에크모(ECMO)
+에크모 돌리고 뚫을 수 있으면 PCI, 안되겠으면 CABG
+- Postinfarction angina : AMI 이후에 협심증 오
+거나 3,4 주 이내에 협심증 재발한 경우 → CABG
+Absolute한 건 아니지만 상황에 따라 이렇게 치료한다!
+#22,21,20,1918,17,16년도 동일
+<15, 13기출>
+<12 기출>
+93. 관상동맥우회술의 적응증이 아닌 것은?
+① 좌측 주관상동맥의 직경이 70% 이상 협착되어있고 흉통이 심한 경우
+② 삼중혈관 질환이면서 좌심실 기능이 저하된 환자
+③ 폐동맥고혈압을 동반한 만성 신부전환자
+④ 삼중혈관 질환이면서 박출계수가 20%, 환자 나이다 80세인 경우
+⑤ 급성 심근 경색 3주 후 협심증이 재발한 경우
+94. 관상동맥우회술에 대한 설명으로 틀린 것은?
+① 일반적으로 직경 1.5mm 이상의 모든 관상동맥은 원위부에 심한 플라크가 없는 한 우회술의 대상이 될 수 있다.
+② 내흉동맥은 우수한 장기 개존성 때문에 주로 좌전하행동맥에 사용된다.
+③ 연속문합수은 수술시간이 단축된다는 장점이 있다.
+④ 관상동맥 내막 절제술은 좌측 우세상 상태에서 좌측관상동맥이 완전히 폐쇄되었을 때 주로 사용된다.
+⑤ 우회도관에는 대복재정맥, 내흉동맥 등이 사용된다.
+32
+경색 후 심실중격결손(postinfarction VSD)에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+답 : ②
+① 급성 심근경색 후 2~4일째에 가장 많이 생깁니다.
+③ 혈역학적으로 안정적일 때는 2~3주 후에 하고 불안정적일 때는 즉시 수술합니다.
+④ Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 1주 이상 survival rate가 50% 이하이다(Natural course일 때 한 달 생존율은 10~20%에 해당합니다.)
+2) Postinfarction VSD 16, 17, 21Pま 22Pま 21ま - septum에 구멍 생김
+(1) Morphology and Clinical Mx 21ま
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~3일 안에 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part) (20Pま)
+- VSD site : ant or apex of septum, multiple (아래 왼쪽 사진에서 밑에 있는 원 부분에 많이 생김)
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarc 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..) 안 들리던 게 갑자기 들림
+(holosystolic murmur들리면 postinfarction VSD와 MR 둘다 떠올릴 수 있다. 에코로 감별)
+- Chest : pul. venous hypertension, pul. congestion 순식간에 폐가 하얘진다.
+- Echo : R/O ischemic MR (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦)22Pま
+LCX가 돌아가는 부분이 papillary m. supply--> papillary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmur인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath) & 산소 포화도 재보면 알 수 있다 (O2 sat. ↑).
+Large ant. septal rupture
+(2) Natural course and Surgical treatment 21ま
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま21ま(20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술한다.
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주)
+infarction이 일어난 부위는 다 썩은 부위라서 꿰매면 뜯어지기 쉽다. 그런데 시간이 좀 지나면 scarring이 되면서 쫀득쫀득해져 잘 안 뜯어진다. 그래서 기다릴 수 있으면 기다리는 게 좋으나 거의 기다리기 힘들다.
+- Operative technique : LV tomy(유일하게 LV여는 수술), patch closure
+(LV열어서 patch 붙인다) (중요 X) 수술방법까지는 알 필요 없음
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+③ mural thrombus가 50% 이상 발생합니다.
+⓸ 진성 좌심실류는 apex에서 잘 생깁니다.
+⑤ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터진다고 합니다.(10% 미만) wall 약하다고 수술을 하지는 않고, 따라서 틀린 보기입니다.
+1)Left ventricular aneurysm 16, 21Pま22Pま21ま
+(1) Morphology 21ま
+- Transmural infarction : 전층이 infarction이 생긴 경우. 대부분. M/C (10~30%)
+- Anterolateral(apex) : 85%가 apex에서 발생. inferior(rare)는 드물다.
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. (혈류가 지체, 와류 때문에 생김) calcification도 생길 수 있다.
+- pericardium에 붙어서 pericardial adhesion이 생길 수도 있다. Calcification도 생길 수 있다.
+① True aneurysm
+- LV muscle이 원인
+- apex에 잘 생김.
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+- Fibrous scarring
+- dyskinetic, akinetic movement
+② False aneurysm (pseudo aneurysm이라고도 한다)
+- inferior infarc 후 LV가 터졌는데 운이 좋으면
+pericardial adhesion이 생겨서 피가 국소적으로 찬다. (죽진 않는다)
+- cardiac rupture, pericardial adhesion, localized hemopericardium
+- Inferior aneurysm인 경우가 가장 많다.
+- Aneurysm wall : pericardium and adhesive tissue
+→ True와 다르게 localized hemopericardium이 오래되서 aneurysm wall이 된 것!
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement. 안 뛰거나 잘 안 뛰거나. dyskinetic, akinetic movement
+- COP감소, wall tension↑→ LV dilatation
+② Mural thrombi and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia 10%에서 생김
+- scar tissue and normal tissue가 있는 상황에서 전도의 이상으로 우회로가 생겨서
+￫reentrant ventricular tachycardia(VT의 주 요인)
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 대부분 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion
+Echo : LV morphology, thrombus
+CT or MRI : aneurysm, anatomy aneurysm이 어디에 있는지
+LV angio c CAG : gold standard
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54%
+LV dysfunction : 36% (모든 생명과 관련)
+(4) Surgical treatment 16Pま18Pま
+① Indication
+- 증상 있으면 수술! : Heart failure and angina
+- Thromboembolism
+- Ventricular tachyarrhythmia → 생명위험, 무조건 수술
+cf) Risk of ventricular rupture :
+aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다.
+② surgical technique (여기까지 알 필욘 없다)
+ventricular aneurysmectomy : 다 자르고 꼬멘다 옛날 방법이라 잘 안씀
+ventricular reconsturction (20p: 요즘 쓰는 technique) : 실린더 모양이 ejaculation에 중요
+(Dor procedure:방추형의 모양을 유지해줌)
+#22,20,19, 18, 17, 16, 15, 13, 12년도 문제
+③ 폐동맥압이 60mmHg 이상이면 CABG 금기입니다.
+④ EF가 15% 미만이면 CABG 금기입니다.
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증이라고 합니다.
+CABG (coronary a. bypass graft) 관상동맥우회술
+- 보통 proximal이 막힘.
+- proximal에는 branch들이 별로 없음
+- supply를 위해서는 근육으로 파고드는 br.들에 피를 공급하는 게 중요
+(여기서는 언급 안하셨지만 전체적인 내용을 이해하는 데에 있어서 중요하다고 생각합니다.)
+자기 혈관을 사용하기 때문에 longterm patency는 더 좋다.
+1) Indication 16, 17, 20, 21Pま(하나 하나 다 읽으셨습니다) (순환기내과에서 하는 PCI가 안되는 경우)
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는게 원칙!
+막히면 바로 사망하므로 symptom 오면 바로 수술
+- Stable angina : 운동시에는 pain, resting시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+증상 있는데 약에 반응 안하는 경우 → CABG
+- Unstable angina : MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI. PCI 안되면 CABG. (PCI: 관상동맥 중재술, percutaneous coronary intervention)
+- Acute infarction : 바로 수술 하지는 않는다. 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics(thrombo- 요새 잘 안한다.)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG
+IABP는 요새 잘 안씀 --> 에크모(ECMO)
+에크모 돌리고 뚫을 수 있으면 PCI, 안되겠으면 CABG
+- Postinfarction angina : AMI 이후에 협심증 오거나 3,4 주 이내에 협심증 재발한 경우 → CABG
+2) CABG Contraindication 16Pま
+- nonischemic cardiomyopathy – 효과가 없어서 굳이 수술 안한다고 합니다
+- pulmonary hypertention (60mmHg 이상, lung에 문제가 있는 경우)
+- severe LV dysfunction (EF(ejection fraction)가 15% 이하인 경우) - 수술하다가 사고 날 수 있답니다
+#20년도 문제
+매년 똑같이 반복되는 문제입니다. 기출로 공부해주세요!
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압 (60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증 (출처 : KMLE)
+#19년도 문제
+22
+관상동맥 우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경의 90% 협착 되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg이상인 만성 심부전 환자
+④ 박출계수가 15% 미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+답 : ①
+관상동맥 우회술CABG, Coronary Artery Bypass Graft의 적응증을 묻는 문제입니다. 금기증인 상황을 제외하고, 적응증인 상황을 골라내면 됩니다.
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증(출처: KMLE)
+#18년도 문제
+86
+관상동맥우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경이 90% 협착 되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg이상인 만성 심부전 환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+답 : ①
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증 (출처 : KMLE)
+출제된 질환에 관련한 정확한 기준을 암기하면 될 것 같습니다.
+18, 17, 16기출 동일
+<15, 13기출>
+118. 관상동맥 우회술을 해야 하는 경우는?
+① 좌측 주관상동맥의 직경이 40% 협착되어 있고 증상이 없는 경우
+② 삼중혈관질환 이면서 좌심실기능이 저하된 환자
+③ 폐동맥 고혈압을 동반한 만성 신부전환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+[정답] : ②
+12 기출
+93. 관상동맥우회술의 적응증이 아닌 것은?
+① 좌측 주관상동맥의 직경이 70% 이상 협착되어있고 흉통이 심한 경우
+② 삼중혈관 질환이면서 좌심실 기능이 저하된 환자
+③ 폐동맥고혈압을 동반한 만성 신부전환자
+④ 삼중혈관 질환이면서 박출계수가 20%, 환자 나이다 80세인 경우
+⑤ 급성 심근 경색 3주 후 협심증이 재발한 경우
+94. 관상동맥우회술에 대한 설명으로 틀린 것은?
+① 일반적으로 직경 1.5mm 이상의 모든 관상동맥은 원위부에 심한 플라크가 없는 한 우회술의 대상이 될 수 있다.
+② 내흉동맥은 우수한 장기 개존성 때문에 주로 좌전하행동맥에 사용된다.
+③ 연속문합수은 수술시간이 단축된다는 장점이 있다.
+④ 관상동맥 내막 절제술은 좌측 우세상 상태에서 좌측관상동맥이 완전히 폐쇄되었을 때 주로 사용된다.
+⑤ 우회도관에는 대복재정맥, 내흉동맥 등이 사용된다.
+Coronary endarterectomy : -Rt. Dominant에서 RCA total occlusion인 경우가 m/c
+93
+경색 후 심실중격결손에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+답 : ②
+역시 매년 나오는 서홍주 교수님 문제입니다^^!!
+① 급성 심근경색 후 한 달째 가장 많이 생긴다. ← 2~4일 째에 가장 많이 생깁니다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다. ← 혈역학적으로 안정적일 때는 2~3주 후에
+하고 불안정적일 때는 즉시 수술합니다.
+④ 잘 생기는 장소는 inferior septum이다. ← Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 환자의 50% 이상이 한 달 이상 생존한다. ← 1주 이상 survival rate가 50% 이하이다(Natural course일
+때 한 달 생존율은 10~20%에 해당합니다.
+2) Postinfarction VSD 16, 17, 21Pま - septum에 구멍 생김
+(1) Morphology and Clinical Mx
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~4일 안에 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part) (20Pま)
+- VSD site : ant or apex of septum, multiple
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarc 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..)
+(holosystolic murmur들리면 postinfarction VSD와 MR 둘다 떠올릴 수 있다. 에코로 감별)
+- Chest : pul. venous hypertension, pul. congestion
+- Echo : R/O ischemic MR (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦)
+LCX가 돌아가는 부분이 papillary m. supply--> papillary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmur인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath) & 산소 포화도 재보면 알 수 있다.
+Large ant. septal rupture
+(2) Natural course and Surgical treatment
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま(20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술한다.
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주)
+- Operative technique : LV tomy(유일하게 LV여는 수술), patch closure
+(LV열어서 patch 붙인다) (중요 X)
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+#20년도 문제
+① 전층 경색이 m/c입니다.
+② 좌심실 전측방, 첨부에서 85% 발생하므로 맞는 보기입니다.
+③ pericardium에 붙어서 pericardial adhesion이 생길 수 있습니다.
+④ 좌심실류로 인한 심실파열의 가능성은 낮으므로 틀린 보기입니다.
+⑤ 심첨부에서 생기는 좌심실류는 거의 진성 좌심실류입니다.
+1)Left ventricular aneurysm 16, 21Pま
+(1) Morphology
+- Transmural infarction : 전층이 infarction이 생긴 경우. 대부분. M/C (10~30%)
+- Anterolateral(apex) : 85%가 apex에서 발생. inferior(rare)는 드물다.
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. (혈류가 지체, 와류 때문에 생김) calcification도 생길 수 있다.
+- pericardium에 붙어서 pericardial adhesion이 생길 수도 있다. Calcification도 생길 수 있다.
+① True aneurysm
+- LV muscle이 원인
+- apex에 잘 생김.
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+- Fibrous scarring
+- dyskinetic, akinetic movement
+- aneurysm wall : LV wall
+② False aneurysm (pseudo aneurysm이라고도 한다)
+- inferior infarc 후 LV가 터졌는데 운이 좋으면
+pericardial adhesion이 생겨서 피가 국소적으로 찬다. (죽진 않는다)
+- cardiac rupture, pericardial adhesion, localized hemopericardium
+- Inferior aneurysm인 경우가 가장 많다.
+- Aneurysm wall : pericardium and adhesive tissue
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement. 안 뛰거나 잘 안 뛰거나.
+- COP감소, wall tension↑→ LV dilatation
+② Mural thrombi and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia
+- scar tissue and normal tissue가 있는 상황에서 전도의 이상으로 우회로가 생겨서
+￫reentrant ventricular tachycardia(VT의 주 요인)
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 대부분 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion
+Echo : LV morphology, thrombus
+CT or MRI : aneurysm, anatomy
+LV angio c CAG : gold standard
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54%
+LV dysfunction : 36% (모든 생명과 관련)
+(4) Surgical treatment 16Pま18Pま
+① Indication
+- 증상 있으면 수술! : Heart failure and angina
+- Thromboembolism
+- Ventricular tachyarrhythmia → 생명위험, 무조건 수술
+cf) Risk of ventricular rupture :
+aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다.
+② surgical technique (여기까지 알 필욘 없다)
+ventricular aneurysmectomy : 다 자르고 꼬멘다
+ventricular reconsturction (20p: 요즘 쓰는 technique) : 실린더 모양이 ejaculation에 중요
+(Dor procedure:방추형의 모양을 유지해줌)
+-> LV 모양을 유지시켜 주면서 수술한다는 것만 알고 있어라.
+#20년도 문제
+18, 17, 16 동일하게 출제된 문제입니다.
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② mural thrombus가 50% 이상 발생합니다.
+③ 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+⓸ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터짐. 10%미만이다.
+wall 약하다고 수술을 하지는 않는다. 따라서 틀린 보기입니다.
+⑤ 진성 좌심실류는 apex에서 잘 생깁니다.
+15 기출
+111. 다음 중 좌심실류(left ventricular aneurysm)에 관한 맞는 설명은?
+① 전층(transmural) 경색보다는 내막하(subendocardium)경색에서 주로 발생
+② 좌심실 후하벽에 호발
+③ 좌심실류의 외면은 일반적으로 주위 심막과 유착이 없다
+④ 진성 좌심실류는 심실파열의 가능성이 높기 때문에 진단 즉시 수술해야 한다
+⑤ 심장초음파상 수축기 무운동성이나 이상운동성을 보인다.
+정답] 5
+13 기출
+13. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+1) 거의 대부분 전층 경색증 후 발병한다.
+2) 주로 (85%) 심첨부 근처 즉 전측방에 위치한다.
+3) 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+4) 좌심실류의 반흔 조직과 그 주위의 정상 심근 사이의 경계부위에서는
+전도로에 변화를 일으켜 심각한 심실성 빈맥을 일으킬 수 있다.
+5) 심첨부 즉 전측방에서 생기는 좌심실류는 거의 가성 좌심실류이다.
+정답] 5
+기출문제 - 2020년도
+95
+관상동맥우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경이 90% 협착되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg 이상인 만성 심부전 환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어있는 경우
+매년 똑같이 반복되는 문제입니다. 기출로 공부해주세요!
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압 (60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증 (출처 : KMLE)
+2. Surgical Treatment of Ischemic Heart Disease
+- "어떤 때에 PCI인지 CABG인지 판단할 줄 아는 것이 중요하다." 서홍주P
+내과에서 쓰는 PCI
+coronary a. Dz에서 막힌 부분을 우회한다. - CABG
+coronary a. Dz에서 생긴 합병증에 대해서 치료를 한다. 이렇게 크게 세 가지 부분
+CABG (coronary a. bypass graft)
+- 보통 proximal이 막힘.
+- proximal에는 branch들이 별로 없음
+- supply를 위해서는 근육으로 파고드는 br.들에 피를 공급하는 게 중요
+1) Indication 16, 17Pま, 20Pま(하나 하나 다 읽으셨습니다)
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는게 원칙!
+막히면 바로 사망하므로 symptom 오면 바로 수술
+- Stable angina : 운동시에는 pain, resting시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+증상 있는데 약에 반응 안하는 경우 → CABG
+- Unstable angina : MI로 충분히 갈 수 있으므로 일단 ICU 입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI. PCI 안되면 CABG.
+(PCI: 관상동맥 중재술, percutaneous coronary intervention)
+- Acute infarction : 바로 수술 하지는 않는다. 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics(thrombo- 요새 잘 안한다.)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG
+IABP는 요새 잘 안씀 --> 에크모(ECMO)
+에크모 돌리고 뚫을 수 있으면 PCI, 안되겠으면 CABG
+- Postinfarction angina : AMI 이후에 협심증 오거나 3,4 주 이내에 협심증 재발한 경우 → CABG
+- 당뇨 환자
+2) CABG Contraindication 16Pま
+- nonischemic cardiomyopathy – 효과가 없어서 굳이 수술 안한다고 합니다
+- pulmonary hypertention (60mmHg 이상, lung에 문제가 있는 경우)
+- severe LV dysfunction (EF(ejection fraction)가 15% 이하인 경우) - 수술하다가 사고 날 수 있답니다
+관상동맥 우회술CABG, Coronary Artery Bypass Graft의 적응증을 묻는 문제입니다. 금기증인 상황을 제외
+하고, 적응증인 상황을 골라내면 됩니다.
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증(출처: KMLE)
+86
+관상동맥우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경이 90% 협착 되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg이상인 만성 심부전 환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+답 : ① 좌측 주관상동맥의 직경이 90% 협착 되어있고 증상이 없는 경우
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증 (출처 : KMLE)
+출제된 질환에 관련한 정확한 기준을 암기하면 될 것 같습니다.
+18, 17, 16기출 동일
+<15, 13기출>
+118. 관상동맥 우회술을 해야 하는 경우는?
+① 좌측 주관상동맥의 직경이 40% 협착되어 있고 증상이 없는 경우
+② 삼중혈관질환 이면서 좌심실기능이 저하된 환자
+③ 폐동맥 고혈압을 동반한 만성 신부전환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+[정답] : ②
+12 기출
+93. 관상동맥우회술의 적응증이 아닌 것은?
+① 좌측 주관상동맥의 직경이 70% 이상 협착되어있고 흉통이 심한 경우
+② 삼중혈관 질환이면서 좌심실 기능이 저하된 환자
+③ 폐동맥고혈압을 동반한 만성 신부전환자
+④ 삼중혈관 질환이면서 박출계수가 20%, 환자 나이다 80세인 경우
+⑤ 급성 심근 경색 3주 후 협심증이 재발한 경우
+94. 관상동맥우회술에 대한 설명으로 틀린 것은?
+① 일반적으로 직경 1.5mm 이상의 모든 관상동맥은 원위부에 심한 플라크가 없는 한 우회술의 대상이 될 수 있다.
+② 내흉동맥은 우수한 장기 개존성 때문에 주로 좌전하행동맥에 사용된다.
+③ 연속문합수은 수술시간이 단축된다는 장점이 있다.
+④ 관상동맥 내막 절제술은 좌측 우세상 상태에서 좌측관상동맥이 완전히 폐쇄되었을 때 주로 사용된다.
+⑤ 우회도관에는 대복재정맥, 내흉동맥 등이 사용된다.
+Coronary endarterectomy : -Rt. Dominant에서 RCA total occlusion인 경우가 m/c
+96
+경색 후 심실중격결손에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+답 : ②
+역시나 매년 동일한 서홍주 교수님 문제입니다!
+① 급성 심근경색 후 한 달째 가장 많이 생긴다. ← 2~4일 째에 가장 많이 생깁니다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다. ← 혈역학적으로 안정적일 때는 2~3주 후에
+하고 불안정적일 때는 즉시 수술합니다.
+④ 잘 생기는 장소는 inferior septum이다. ← Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 환자의 50% 이상이 한 달 이상 생존한다. ← 1주 이상 survival rate가 50% 이하이다(Natural course일
+때 한 달 생존율은 10~20%에 해당합니다.
+2) Postinfarction VSD 16, 17Pま18Pま - septum에 구멍 생김
+(1) Morphology and Clinical Mx
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~4일 안에 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part) (20Pま)
+- VSD site : ant or apex of septum, multiple
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarc 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..)
+(holosystolic murmur들리면 postinfarction VSD와 MR 둘다 떠올릴 수 있다. 에코로 감별)
+- Chest : pul. venous hypertension, pul. congestion
+- Echo : R/O ischemic MR (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦)
+LCX가 돌아가는 부분이 papillary m. supply--> papillary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmur인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath) & 산소 포화도 재보면 알 수 있다.
+(2) Natural course and Surgical treatment
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま(20: 학생 수준에선 알 필요 없다)
+- Indication : 진단 즉시 수술한다. Large ant. septal rupture
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (1-2주)
+- Operative technique : LV tomy, patch closure
+(LV열어서 patch 붙인다) (중요 X)
+- 무조건 막아줘야 하는 병이다! (이정도만 알기...)
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다. ← 혈역학적으로 안정적일 때는 2~3주 후에
+하고 불안정적일 때는 즉시 수술합니다.
+④ 잘 생기는 장소는 inferior septum이다. ← Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 환자의 50% 이상이 한 달 이상 생존한다. ← 1주 이상 survival rate가 50% 이하이다(Natural course일
+때 한 달 생존율은 10~20%에 해당합니다.
+100. 경색 후 심실중격결손(postinfarction VSD)에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+답 : ②
+97
+관상동맥 질환의 합병증으로 좌심실류에 대한 설명이다. 틀린 것은?
+① 거의 대부분 전층경색증 후 발생한다.
+② 주로(약 85%) 심실의 전측방이나 첨부에 위치한다.
+③ 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+④ 심첨부 즉, 전측방에서 생기는 좌심실류는 거의 진성 좌심실류이다.
+⑤ 심실파열의 위험성은 수술의 적응증이다.
+답 : ⑤
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+③ mural thrombus가 50% 이상 발생합니다.
+④ 진성 좌심실류는 apex에서 잘 생깁니다.
+⑤ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터짐. 10%미만이다.
+wall 약하다고 수술을 하지는 않는다. 따라서 틀린 보기입니다.
+∎Left ventricular aneurysm
+○ Morphology
+- 거의 대부분 전층경색증(trans-mural infarction) 후 발생한다. ← 보기 ①
+- 85%가 anterolateral에서 발생. inferior는 드물다. ← 보기 ②
+- Inner : well border (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. ← 보기 ③
+- Pericardium에 붙어서 Pericardial adhesion생길 수도 있다.
+○ True aneurysm
+- LV muscle이 원인이다.
+- apex에 잘 생김. ← 보기 ④
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+○ False aneurysm
+- infarc 후 LV터졌는데 운이 좋으면 pericardial adhesion이 생겨서 피가 국소적으로 찬다.
+- Inferior aneurysm인 경우가 가장 많다.
+○ Pathophysiology
+- LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement - COP감소, wall tension↑→ LV dilatation
+○ 증상 : 무증상, angina, VT(15~30%)
+○ 5 year survival rate
+- Akinetic : 69%
+- Dyskinetic : 54%
+- LV dysfunction : 36% (모든 생명과 관련)
+○ 수술
+① Indication
+- 증상 있으면 수술!
+- Thromboembolism
+- Ventricular tachyarrhythmia → 무조건 수술
+Cf) Risk of ventricular rupture
+Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다. ← 보기 ⑤ 관련
+18, 17, 16 동일하게 출제된 문제입니다.
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② mural thrombus가 50% 이상 발생합니다.
+③ 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+⓸ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터짐. 10%미만이다.
+wall 약하다고 수술을 하지는 않는다. 따라서 틀린 보기입니다.
+⑤ 진성 좌심실류는 apex에서 잘 생깁니다.
+15 기출
+111. 다음 중 좌심실류(left ventricular aneurysm)에 관한 맞는 설명은?
+① 전층(transmural) 경색보다는 내막하(subendocardium)경색에서 주로 발생
+② 좌심실 후하벽에 호발
+③ 좌심실류의 외면은 일반적으로 주위 심막과 유착이 없다
+④ 진성 좌심실류는 심실파열의 가능성이 높기 때문에 진단 즉시 수술해야 한다
+⑤ 심장초음파상 수축기 무운동성이나 이상운동성을 보인다.
+정답] 5
+13 기출
+13. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+1) 거의 대부분 전층 경색증 후 발병한다.
+2) 주로 (85%) 심첨부 근처 즉 전측방에 위치한다.
+3) 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+4) 좌심실류의 반흔 조직과 그 주위의 정상 심근 사이의 경계부위에서는
+전도로에 변화를 일으켜 심각한 심실성 빈맥을 일으킬 수 있다.
+5) 심첨부 즉 전측방에서 생기는 좌심실류는 거의 가성 좌심실류이다.
+정답] 5
+기출문제 - 2019년
+22
+관상동맥 우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경의 90% 협착 되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg이상인 만성 심부전 환자
+④ 박출계수가 15% 미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+답 : ①
+관상동맥 우회술CABG, Coronary Artery Bypass Graft의 적응증을 묻는 문제입니다. 금기증인 상황을 제외하고,
+적응증인 상황을 골라내면 됩니다.
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증(출처: KMLE)
+65
+경색 후 심실중격결손에 대한 설명으로 옳은 것은?
+① 급성심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌전하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해지도록 4주정도 후에 한다.
+④ 잘 생기는 장소는 inf. septum이다.
+⑤ 환자의 50% 이상이 한 달 이상 생존한다.
+① 급성 심근경색 후 한 달째 가장 많이 생긴다. ← 2~4일 째에 가장 많이 생깁니다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다. ← 혈역학적으로 안정적일 때는 2~3주 후에
+하고 불안정적일 때는 즉시 수술합니다.
+④ 잘 생기는 장소는 inferior septum이다. ← Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 환자의 50% 이상이 한 달 이상 생존한다. ← 1주 이상 survival rate가 50% 이하이다(Natural course일
+때 한 달 생존율은 10~20%에 해당합니다.
+108
+관상동맥 질환의 합병증으로 좌심실류에 대한 설명이다. 틀린 것은?
+① 거의 대부분 전층경색증(trans-mural infarction) 후 발생한다.
+② 환자의 약 반 이상에서 내면에 벽재 혈전(mural thrombus)이 부착되어 있는 것을 볼 수 있다.
+③ 주로 (약 85%) 심실의 전측방이나 첨부에 위치한다.
+④ 심실파열의 위험성은 수술의 적응증이다.
+⑤ 심첨부 즉 전측방에서 생기는 좌심실류는 거의 진성 좌심실류이다.
+답 : ④
+18, 17, 16 동일하게 출제된 문제입니다.
+① 좌심실류는 거의 대부분 전층경색증 후 발생합니다.
+② mural thrombus가 50% 이상 발생합니다.
+③ 85%가 anterolateral에서 발생하고 inferior는 드물게 발생합니다.
+⓸ Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안 터짐. 10%미만이다.
+wall 약하다고 수술을 하지는 않는다. 따라서 틀린 보기입니다.
+⑤ 진성 좌심실류는 apex에서 잘 생깁니다.
+기출문제 - 2018년
+86
+관상동맥우회술을 해야하는 경우는?
+① 좌측 주관상동맥의 직경이 90% 협착 되어있고 증상이 없는 경우
+② 이중혈관 질환이면서 좌심실기능이 유지되는 환자
+③ 폐동맥고혈압이 80mmHg이상인 만성 심부전 환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+답 : ① 좌측 주관상동맥의 직경이 90% 협착 되어있고 증상이 없는 경우
+② CABG 적응증은 삼중혈관 질환 + 좌심실 기능 저하시 (15기출 지문)
+③ 폐동맥 고혈압(60mmHg 이상) -----------> 수술 금기
+④ EF(ejection fraction)가 15% 이하인 경우 -----------> 수술 금기
+⑤ LV기능 정상 + 1~2 vessel 질환은 PCI 적응증 (출처 : KMLE)
+출제된 질환에 관련한 정확한 기준을 암기하면 될 것 같습니다.
+CABG(coronary a. bypass graft)
+1) Indication 16, 17Pま
+- Left main disease : LCA직경 50% 이상 줄어들면 증상이 없어도 수술(CABG)하는게 원칙!
+막히면 바로 사망하므로 symptom 오면 바로 수술
+- Stable angina : 운동시에는 pain, resting시에는 괜찮다.
+three vessel 질환(LAD, LCX, RCA) + 좌심실 기능 저하 시 → CABG
+증상 있는데 약에 반응 안하는 경우 → CABG
+- Unstable angina : 일단 ICU입원시키고 medical Tx한 후 CAG하고 난 뒤 PCI. PCI 안되면 CABG.
+(PCI: 관상동맥 중재술, percutaneous coronary intervention)
+- Acute infarction : 바로 수술 하지는 않는다. 뜷어 주는게 최고
+치료는 4시간 이내(효과 좋음). PCI or thrombolytics(thrombo- 요새 잘 안한다.)
+그 상태에서 cardiogenic shock 오면 IABP → CAG → PCI or CABG
+IABP요새 잘 안씀 --> 에크모(ECMO)
+에크모 돌리고 뚫을 수 있으면 PCI, 안되겠으면 CABG
+- Postinfarction angina : AMI 이후에 협심증 오거나 3,4 주 이내에 협심증 재발한 경우 → CABG
+2) CABG Contraindication 16Pま
+- nonischemic cardiomyopathy – 효과가 없어서 굳이 수술 안한다고 합니다
+- pulmonary hypertention (60mmHg 이상, lung에 문제가 있는 경우)
+- severe LV dysfunction (EF(ejection fraction)가 15% 이하인 경우) - 수술하다가 사고 날 수 있답니
+<15, 13기출>
+118. 관상동맥 우회술을 해야 하는 경우는?
+① 좌측 주관상동맥의 직경이 40% 협착되어 있고 증상이 없는 경우
+② 삼중혈관질환 이면서 좌심실기능이 저하된 환자
+③ 폐동맥 고혈압을 동반한 만성 신부전환자
+④ 박출계수가 15%미만이면서 nonischemic cardiomyopathy가 있는 환자
+⑤ 단일 관상동맥 질환으로 좌전하행지가 60% 협착되어 있는 경우
+[정답] : ②
+12 기출
+93. 관상동맥우회술의 적응증이 아닌 것은?
+① 좌측 주관상동맥의 직경이 70% 이상 협착되어있고 흉통이 심한 경우
+② 삼중혈관 질환이면서 좌심실 기능이 저하된 환자
+③ 폐동맥고혈압을 동반한 만성 신부전환자
+④ 삼중혈관 질환이면서 박출계수가 20%, 환자 나이다 80세인 경우
+⑤ 급성 심근 경색 3주 후 협심증이 재발한 경우
+94. 관상동맥우회술에 대한 설명으로 틀린 것은?
+① 일반적으로 직경 1.5mm 이상의 모든 관상동맥은 원위부에 심한 플라크가 없는 한 우회술의 대상이 될 수 있다.
+② 내흉동맥은 우수한 장기 개존성 때문에 주로 좌전하행동맥에 사용된다.
+③ 연속문합수은 수술시간이 단축된다는 장점이 있다.
+④ 관상동맥 내막 절제술은 좌측 우세상 상태에서 좌측관상동맥이 완전히 폐쇄되었을 때 주로 사용된다.
+⑤ 우회도관에는 대복재정맥, 내흉동맥 등이 사용된다.
+Coronary endarterectomy : -Rt. Dominant에서 RCA total occlusion인 경우가 m/c
+87
+경색 후 심실중격결손(postinfarction VSD)에 대한 설명은?
+① 급성 심근경색 후 한 달째 가장 많이 생긴다.
+② 주로 좌정하행지의 완전폐쇄와 동반된다.
+③ 수술은 결손부위가 단단해 지도록 4주정도 후에 한다.
+④ 잘 생기는 장소는 inferior septum이다.
+⑤ 환자의 50%이상이 한 달 이상 생존하다.
+① 급성 심근경색 후 한 달째 가장 많이 생긴다. ← 2~4일 째에 가장 많이 생깁니다.
+③ 수술은 결손부위가 단단해지도록 4주 정도 후에 한다. ← 혈역학적으로 안정적일 때는 2~3주 후에
+하고 불안정적일 때는 즉시 수술합니다.
+④ 잘 생기는 장소는 inferior septum이다. ← Anterior septum(LAD infarct) : M/C (apex part)
+⑤ 환자의 50% 이상이 한 달 이상 생존한다. ← 1주 이상 survival rate가 50% 이하이다(Natural course일
+때 한 달 생존율은 10~20%에 해당합니다.
+2)Postinfarction VSD 16, 17Pま18Pま
+(1) Morphology and Clinical Mx
+① Morphology
+- AMI 후에 1~2%에서 발생, AMI 후 2~4일 안에 발생 (systolic murmur 들린다)
+- Anterior septum(LAD infarct) : M/C (apex part)
+- VSD site : ant or apex of septum, multiple
+② Clinical Mx (lt. heart failure 증상과 비슷)
+- infarc 오고 1-2주 이내 Cardiogenic shock & heart failure 갑자기 발생.
+- Harsh holosystolic murmur (VSD가 systolic mm.이니까..)
+(holosystolic murmur들리면 postinfarction vsd와 MR 둘다 떠올릴 수 있다. 에코로 감별)
+- Chest : pul venous hypertension, pul congestion
+- Echo : R/O ischemic mitral insufficiency (반드시 초음파가 필요함 → murmur만으로는 구분 힘듦)
+LCX가 돌아가는 부분이 papillary m. supply--> pappilary m.이 제기능 못하면 MR 생긴다.
+MR 때문에 생긴 murmurd인지 VSD 때문에 생긴 murmur인지 구분해야 한다.
+- Cardiac cath : definitive Dx(swan-ganz: Rt. Cath)
+(2)Natural course and Surgical treatment
+① Natural course
+- 24hr이상 survival: 75%
+- 1wk : 50% 이하
+- 2wk : 30% 이하
+- 4wk : 10~20%
+infarc온 tissue들은 necrosis가 일어난다. --> 1~2주 후 scarring
+② Surgical treatment 16Pま18Pま
+- Indication : 진단 즉시 수술한다. Large ant. septal rupture
+- Operating time
+Hemodynamic unstable : immediately
+Hemodynamic stable : delay (2 to 3wk)
+- Operative technique : LV tomy, patch closure
+(LV열어서 patch 붙인다) (중요 X)
+추가설명: 진단이 내려지면 수술을 바로 해야하는데,
+infarct가 생긴 부분은 다 썩어서 꼬매면 다시 틀어진
+다고 합니다. 그래서 또 수술하고 또 수술하고 그걸
+반복해야 하는데, 그러면 오히려 예후가 나쁘다고
+하네요. 그래서 환자가 조금만 견딜 수 있으면
+최대한 견디다가 수술을 한다고 합니다. 수술을 최대
+한 기다리면 기다릴수록 수술은 용이해지고 환자의
+예후는 좋아진다고 하네요. 이 수업에서 강의안 외에 거의 유일하다시피 강조하신 부분이었습니다.
+또한, LV를 열어서 하는 수술도 이것 밖에 없다고 하셨습니다.
+∎Left ventricular aneurysm
+○ Morphology
+- 거의 대부분 전층경색증(trans-mural infarction) 후 발생한다. ← 보기 ①
+- 85%가 anterolateral에서 발생. inferior는 드물다. ← 보기 ②
+- Inner : well border (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생. ← 보기 ③
+- Pericardium에 붙어서 Pericardial adhesion생길 수도 있다.
+○ True aneurysm
+- LV muscle이 원인이다.
+- apex에 잘 생김. ← 보기 ④
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+○ False aneurysm
+- infarc 후 LV터졌는데 운이 좋으면 pericardial adhesion이 생겨서 피가 국소적으로 찬다.
+- Inferior aneurysm인 경우가 가장 많다.
+○ Pathophysiology
+- LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement
+- COP감소, wall tension↑→ LV dilatation
+○ 증상 : 무증상, angina, VT(15~30%)
+○ 5 year survival rate
+- Akinetic : 69%
+- Dyskinetic : 54%
+- LV dysfunction : 36% (모든 생명과 관련)
+○ 수술
+① Indication
+- 증상 있으면 수술!
+- Thromboembolism
+- Ventricular tachyarrhythmia → 무조건 수술
+Cf) Risk of ventricular rupture
+Aneurysm이 생겨 wall이 약해서 rupture의 위험을 생각할 수 있지만 실제로는 거의 안터짐. 10%미만
+wall 약하다고 수술을 하지는 않는다. ← 보기 ⑤ 관련
+1)Left ventricular aneurysm 16Pま
+(1) Morphology
+- Transmural infarction : 전층이 infarction이 생긴 경우. 대부분. M/C (10~30%)
+- Anterolateral(apex) : 85%가 apex에서 발생. inferior(rare)는 드물다.
+- Inner : well border, no muscle, fibrous scarring, no trabeculation (근육없이 매끈)
+- Outer : thin, outpouching
+- Akinetic or dyskinetic (muscle이 없으므로)
+- Mural thrombus : 50%이상 발생.(혈류가 지체, 와류) calcification도 생길 수 있다.
+- pericardium에 붙어서 Pericardial adhesion생길 수도 있다. calcification도 생길 수 있다.
+① True aneurysm
+- LV muscle이 원인
+- apex에 잘 생김.
+- LV wall scaring, thin, dilated
+- Aneurysm wall : LV wall
+② False aneurysm
+- infarc 후 LV터졌는데 운이 좋으면
+pericardial adhesion이 생겨서 피가 국소적으로 찬다.
+- cardiac rupture, pericardial adhesion, localized hemopericardium
+- Inferior aneurysm인 경우가 가장 많다.
+- Aneurysm wall : pericardium and adhesive tissue
+(2) Pathophysiology
+① LV dysfunction(m/c) and heart failure
+- 비정상적인 Systolic and diastolic movement. 안 뛰거나 잘 안 뛰거나.
+- COP감소, wall tension↑→ LV dilatation
+② Mural thrombus and systemic emboli
+- LV wall injury, local stasis
+③ Ventricular tachyarrhythmia
+- scar tissue and normal tissue가 있는 상황에서 전도의 이상으로 우회로가 생겨서
+￫reentrant ventricular tachycardia(VT의 주 요인)
+(3) Clinical feature, diagnosis, natural Hx
+① Sx : 무증상, angina(ischemia), CHF, VT(15~30%)
+② 진단
+ECG : ST elevation, T inversion
+Echo : LV morphology, thrombus
+CT or MRI : aneurysm, anatomy
+LV angio c CAG : standard
+③ 5 year survival rate
+Akinetic : 69%
+Dyskinetic : 54%
+LV dysfunction : 36% (모든 생명과 관련)
+13. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+1) 거의 대부분 전층 경색증 후 발병한다.
+2) 주로 (85%) 심첨부 근처 즉 전측방에 위치한다.
+3) 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+4) 좌심실류의 반흔 조직과 그 주위의 정상 심근 사이의 경계부위에서는
+전도로에 변화를 일으켜 심각한 심실성 빈맥을 일으킬 수 있다.
+5) 심첨부 즉 전측방에서 생기는 좌심실류는 거의 가성 좌심실류이다.
+정답] 5
+18년도 이전 기출 – 경향성이 다른 문제도 있지만 풀어보시는 것을 추천합니다.
+1. 관상동맥 우회술의 우회도관으로 사용 될 수 있는 혈관은?
+가. 내흉동맥(int. mammary a.)
+나. 대복재정맥(greater saphenous v.)
+다. 요골동맥(radial a.)
+라. 우위대망막 동맥(rt. gastroepiploic a.)
+1) 가나다 2) 가다 3) 나라 4) 라 5) all
+2. 관상동맥 질환 환자 중 관상동맥우회술을 해야 하는 경우는?
+가. 좌측 주관상동맥이 70% 이상 협착된 경우
+나. 삼중혈관이면서 좌심실 기능의 저하가 있는 환자
+다. 이중혈관 질환이면서 중증의 승모판 협착이 있는 환자
+라. 단일혈관 질환이면서 안정형 협심증을 보이는 경우
+1) 가나다 2)가다 3) 나라 4) 라 5) all
+가,나는 확실히 맞고 라는 확실히 틀리고 다는 모르겠어서.. 그런데 다행히 가,나 보기가 없네요!
+50%이상 줄어들면 증상 없어도 즉시 수술! 수술하는게 원칙
+3. 다음 좌심실류 환자 중 수술을 해야 하는 경우는?
+가. 폐부종이 있으면서 협심증이 있는 환자
+나. 중풍의 과거력이 있으면서 좌심실에 혈전이 있는 환자
+다. 심실성 빈맥이 나타나 가끔씩 실신하는 환자
+라. 가성 좌심실류를 형성하여 혈심낭이 형성된 환자
+1) 가나다 2) 가다 3) 나라 4) 라 5) all
+진성 좌심설류와 가성 좌심실류
+-> 가성 좌심실류는 파열의 위험성이 크기 때문에 그 자체로 수술절제의 적응이 된다.
+4. 경색 후 심실중격결손에 대한 설명은?
+가. 급성심근경색후 2~4일째 가장 많이 생긴다.
+나. 주로 하방 좌심실 경색증과 연관되어 생긴다.
+다. 존재 자체로 수술 적응이 된다.
+라. 대부분 환자가 혈역학적으로 안정되어 있어 2~3주 이상 기다려서 수술해도 된다.
+1) 가나다 2) 가다 3) 나라 4)라 5)all
+대부분의 환자가 혈역학적으로 불안정 합니다.
+1. 관상 동맥 질환의 수술 적응증은?
+가. 좌측 주관상동맥이 50% 이상 협착된 경우
+나. 급성 심근경색증 환자 중 심인성 쇼크에 빠진 경우
+다. 불안정 협심증
+라. 이중 혈관 질환이면서 좌심실 기능이 정상인 경우
+답. 가. 나. 다.
+이중이 아니라 혈관 3개임. 그리고 좌심실 기능이 저하된 경우일 때
+2. 관상동맥 질환의 수술 적응증은?
+가. 좌측 주관상동맥이 50% 이상 협착된 경우
+나. 급성 심근경색증 환자 중 심인성 쇽에 빠진 경우
+다. 불안정 협심증
+라. 삼중혈관 질환이면서 좌심실 기능이 저하된 경우
+답: 가나다라
+4. 관상동맥 우회술(CABG)의 우회 도관으로 사용 될 수 있는 혈관은?
+가. 내흉동맥(int. mammary a.)
+나. 대복재정맥(greater saphenous v.)
+다. 요골동맥(radial a.)
+라. 고어택스(Gortex)
+답: 가나다
+6. 관상동맥 우회술의 우회 도관으로 사용 될 수 있는 혈관은?
+가. 내흉동맥(int. mammary a.)
+나. 대복재정맥(greater saphenous v.)
+다. 요골동맥(radial a.)
+라. 하복벽 동맥(inf. epigastric a.)
+답: 가나다라 가나다 (23검 : inf. epigastric a.는 사용하지 않습니다.)
+7. 관상동맥 우회술시 연속문합술(sequential anastomosis)의 장점은?
+가. 수술시간이 단축된다.
+나. 한 우회로에서 여러 개의 출구가 형성되므로 개방성을 높일 수 있다.
+다. 우회도관의 개수를 줄일 수 있다.
+라. 우회로가 막혀도 여러 부위의 관상동맥이 막히지 않는다.
+답: 가나다
+우회로가 막하면 여러 부위의 관상동맥이 다 막힙니다. 이게 연속 문합술의 단점입니다.
+8. 관상동맥우회술시, 연속문합술의 단점은?
+가. 수술시간이 단축된다.
+나. 한 우회로에서 여러 개의 출구가 형성 되므로 개방성을 높일 수 있다.
+다. 우회도관의 개수를 줄일 수 있다.
+라. 우회로가 막히면 여러 부위의 관상동맥이 막히게 된다.
+답: 라
+9. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 옳은 것은?
+가. 거의 대부분 전층 경색증 후 발병한다.
+나. 주로 (85%) 전측방에 위치한다.
+다. 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+라. 심첨부 즉 전측방에서 생기는 좌심실류는 거의 진성 좌심실류이다.
+답: 가나다라
+10. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+가. 거의 대부분 전층 경색증 후 발병한다.
+나. 주로 (85%) 측방이나 횡격막과 인접하여 생기는 후방 좌심실류가 대부분이다.
+다. 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+라. 심첨부 즉 전측방에서 생기는 좌심실류는 거의 가성 좌심실류이다.
+답: 나라
+나: 주로 전측방. 라: 진성입니다.
+11. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+1) 거의 대부분 전층 경색증 후 발생한다.
+2) 주로 (85%) 심실의 하벽에 위치한다.
+3) 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+4) 좌심실류의 반흔 조직과 그 주위의 정상 심근 사이의 경계부위에서는 전도로에 변화를 일으켜 심각한 심실성 빈맥을 일으킬 수 있다.
+5) 심첨부 즉 전측방에서 생기는 좌심실류는 거의 진성 좌심실류이다.
+답: 2번 전측방입니다.
+13. 관상동맥 질환의 합병증으로 좌심실류에 대한 설명으로 틀린 것은?
+1) 거의 대부분 전층 경색증 후 발병한다.
+2) 주로 (85%) 심첨부 근처 즉 전측방에 위치한다.
+3) 환자의 약 반 이상에서 내면에 벽재혈전이 부착되어 있는 것을 볼 수 있다.
+4) 좌심실류의 반흔 조직과 그 주위의 정상 심근 사이의 경계부위에서는 전도로에 변화를 일으켜 심각한 심실성 빈맥을 일으킬 수 있다.
+5) 심첨부 즉 전측방에서 생기는 좌심실류는 거의 가성 좌심실류이다.
+답 5번 진성입니다.
+14. 좌심실류의 수술 적응증은?
+가. 심부전이 있는 환자
+나. 진성 좌심실류 환자
+다. 심실성 빈맥이 있는 환자
+라. 심실 파열의 위험성
+답: 가다
+Sx(+) 증상 있으면 수술! : Heart failure and angina
+Thromboembolism, Ventricular tachyarrhythmia
+15. 좌심실류의 수술 적응증은?
+가. 심부전이나 협심증의 증상이 있는 환자
+나. 혈전 색전증이 있는 환자
+다. 심실성 빈맥이 있는 환자
+라. 심실 파열의 위험성
+답: 가나다
+17. 경색 후 심실중격 결손에 대한 설명으로 옳은 것은?
+가. 급성심근 경색 후 14일째 가장 많이 생긴다.
+나. 주로 좌전하행관상동맥의 완전폐쇄와 동반된다.
+다. 수술은 결손부위가 단단해 지도록 4주정도 후에 한다
+라. 잘 생기는 장소는 전방 심첨부쪽의 심실 중격이다.
+답: 나라
+가. 경색 후 2~4일 이내 발생
+다: 바로 수술이 원칙인데 혈역학적으로 안전할 경우 2~3주 정도 기다릴 수 있다는 말
+18. 경색 후 심실중격 결손에 대한 설명으로 옳은 것은?
+가. 급성심근 경색 후 7일째 가장 많이 생긴다.
+나. 주로 우관상동맥의 완전폐쇄와 동반된다.
+다. 수술은 결손부위가 단단해 지도록 2주정도 후에 한다
+라. 잘 생기는 장소는 전방 심첨부쪽의 심실 중격이다.
+답: 라
+나: LAD의 완전폐쇄임
+다: 즉시 수술이 원칙
+17. 경색 후 심실중격 결손에 대한 설명으로 옳은 것은?
+가. 급성심근 경색 후 1~4일째 가장 많이 생긴다.
+나. 앞쪽 또는 심첨부의 심실 중격은 전방 심근경색과 관련되어 있다.
+다. 이학적 검사와 흉부방사선 촬영상 폐부종의 소견을 보인다.
+라. 주로 좌전하행관상동맥의 완전폐쇄와 동반된다.
+답 가나다라
+18. 경색 후 심실중격 결손에 대한 설명으로 옳은 것은?
+가. 급성심근 경색 후 1~4일째 가장 많이 생긴다.
+나. 앞쪽 또는 심첨부의 심실 중격은 후방 심근경색과 관련되어 있다.
+다. 이학적 검사와 흉부방사선 촬영상 폐부종의 소견을 보인다.
+라. 주로 우관상동맥의 완전폐쇄와 동반된다.
+답: 가. 다.
+(문서 끝. 총 2부)
