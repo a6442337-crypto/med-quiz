@@ -1,0 +1,48 @@
+{
+ "lec": 16,
+ "year": 26,
+ "concepts": [
+  {
+   "concept": "Thompson squeeze test 판정",
+   "section": "",
+   "lines": [
+    "26Pま: Thompson squeeze test: 움직이지 않는 게 양성, plantar flexion 되는 게 음성이며 정상. 아킬레스건 파열 잘되는 부위는 중간 부분이고 치료는 수술해도 되고 안 해도 된다."
+   ],
+   "past_mark": true,
+   "first": 9,
+   "past": []
+  },
+  {
+   "concept": "요통 (척추 근육 이상)",
+   "section": "",
+   "lines": [
+    "2. 요통 25Pま 26Pま"
+   ],
+   "past_mark": true,
+   "first": 16,
+   "past": []
+  },
+  {
+   "concept": "Hamstring strain",
+   "section": "",
+   "lines": [
+    "8. Hamstring strain 26Pま 25Pま 19-21Pま"
+   ],
+   "past_mark": true,
+   "first": 43,
+   "past": [
+    "25-07"
+   ]
+  },
+  {
+   "concept": "Achilles tendon rupture (부위·치료)",
+   "section": "",
+   "lines": [
+    "13. Achilles tendon rupture 26Pま 25Pま"
+   ],
+   "past_mark": true,
+   "first": 59,
+   "past": []
+  }
+ ]
+}
