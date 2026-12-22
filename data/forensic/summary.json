@@ -1,0 +1,81 @@
+{
+ "updated": "2026-12-22",
+ "note": "2026년 법의학 학습부 검안본(01~08번)으로 강의마다 만든 정리표입니다. 올해 교수님 강조(26Pま)와 2020~2025년 기출(ま)이 나온 곳을 표시하고, 마지막 칸에 기출에서 어떻게 물었는지 적었습니다. 문항이 가장 많은 「손상론」과 「시체현상」, 「질식사」 표를 먼저 보세요. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김윤신",
+   "items": [
+    {
+     "title": "법의학 서론 · 검시제도 · 변사",
+     "html": "summary/law-death-investigation.html",
+     "img": "summary/law-death-investigation.jpg",
+     "pdf": "summary/law-death-investigation.pdf",
+     "src": "26 학습부 01번(검안) · 법의학 서론, 검시제도"
+    },
+    {
+     "title": "시체현상 · 사후경과시간 · 간섭소견",
+     "html": "summary/postmortem-changes.html",
+     "img": "summary/postmortem-changes.jpg",
+     "pdf": "summary/postmortem-changes.pdf",
+     "src": "26 학습부 02번(검안) · 시체현상과 사후경과시간, 간섭현상"
+    },
+    {
+     "title": "손상론 (둔기 · 예기 · 총창 · 두부손상)",
+     "html": "summary/injuries.html",
+     "img": "summary/injuries.jpg",
+     "pdf": "summary/injuries.pdf",
+     "src": "26 학습부 03번(검안) · 손상론"
+    },
+    {
+     "title": "교통사고 손상 · 생활반응 · 자타살 감별",
+     "html": "summary/traffic-injury-interpretation.html",
+     "img": "summary/traffic-injury-interpretation.jpg",
+     "pdf": "summary/traffic-injury-interpretation.pdf",
+     "src": "26 학습부 04번(검안) · 교통사고 손상, 손상의 해석"
+    },
+    {
+     "title": "질식사 · 익사 · 온도이상 · 감전",
+     "html": "summary/asphyxia-environment.html",
+     "img": "summary/asphyxia-environment.jpg",
+     "pdf": "summary/asphyxia-environment.pdf",
+     "src": "26 학습부 05번(검안) · 질식사, 익사, 온도이상, 감전, 기아사"
+    },
+    {
+     "title": "중독사 (독물 · 농약 · 알코올 · 약물)",
+     "html": "summary/toxicology.html",
+     "img": "summary/toxicology.jpg",
+     "pdf": "summary/toxicology.pdf",
+     "src": "26 학습부 06번(검안) · 중독사"
+    },
+    {
+     "title": "신생아 · 소아 · 모성사망",
+     "html": "summary/child-maternal-death.html",
+     "img": "summary/child-maternal-death.jpg",
+     "pdf": "summary/child-maternal-death.pdf",
+     "src": "26 학습부 06번(검안) · 소아신생아, 모성사망"
+    },
+    {
+     "title": "내인성 급사",
+     "html": "summary/sudden-natural-death.html",
+     "img": "summary/sudden-natural-death.jpg",
+     "pdf": "summary/sudden-natural-death.pdf",
+     "src": "26 학습부 07번(검안) · 내인성 급사"
+    },
+    {
+     "title": "개인식별 · 유전자 검사",
+     "html": "summary/identification-dna.html",
+     "img": "summary/identification-dna.jpg",
+     "pdf": "summary/identification-dna.pdf",
+     "src": "26 학습부 08번(검안) · 개인식별, 친자감별"
+    },
+    {
+     "title": "사망진단서 · 의료문서",
+     "html": "summary/medical-certificates.html",
+     "img": "summary/medical-certificates.jpg",
+     "pdf": "summary/medical-certificates.pdf",
+     "src": "26 학습부 08번(검안) · 사망진단서, 의료법학"
+    }
+   ]
+  }
+ ]
+}
