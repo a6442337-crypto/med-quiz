@@ -164,5 +164,17 @@
     }
    ]
   }
+ ],
+ "total_first": true,
+ "total_note": "12/23 시험 직전에 훑어보는 표입니다. 휴대폰에서는 표를 줄이지 않고 한 줄씩 세로로 펴서 보여 줍니다.",
+ "total": [
+  {
+   "title": "조용진 교수님 단답형 32문항 대비 — 피마 정리 (92줄)",
+   "sub": "단서 → 쓸 답(영문) · 뼈 생물학·골다공증 · 재활 · 소아 · 종양",
+   "html": "summary/total-cho-short.html",
+   "src": "26 학습부 03번·08번(검안)의 26Pま 전부 + 예년 Pま·기출 · 17번 종양은 올해 강의안(26 학습부 없음)",
+   "img": "summary/total-cho-short.jpg",
+   "pdf": "summary/total-cho-short.pdf"
+  }
  ]
 }
