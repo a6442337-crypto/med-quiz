@@ -33,10 +33,11 @@ def load_subject(slug):
 
 def verify_status(qs):
     """문항들의 검증 상태 → (라벨, 개수). 라벨은 가장 약한 쪽을 따른다.
-    미검증(ok=false) / 초안 검증(vb='초안') / 검안 검증(vb='검안') / 교과서(vb='교과서', 강의 근거 없음) / 강의안(vb='강의안', 학습부가 나오지 않는 강의) / 검증(vb 없음, 옛 데이터)"""
+    미검증(ok=false) / 초안 검증(vb='초안') / 검안 검증(vb='검안') / 교과서(vb='교과서', 강의 근거 없음) / 강의안(vb='강의안', 학습부가 나오지 않는 강의) / 피드백(vb='피드백', 교수님 문제 피드백 강의로 확정) / 검증(vb 없음, 옛 데이터)"""
     c = {'미검증': 0, '초안': 0, '검안': 0, '교과서': 0, '25학습부': 0, '강의안': 0, '검증': 0}
     for x in qs:
-        c['미검증' if x.get('ok') is False else (x.get('vb') or '검증')] += 1
+        k = '미검증' if x.get('ok') is False else (x.get('vb') or '검증')
+        c[k] = c.get(k, 0) + 1  # '피드백'은 있는 과목에만 생긴다
     n = len(qs)
     if c['미검증'] == n: label = '미검증'
     elif c['미검증']: label = '일부 검증'
@@ -166,6 +167,7 @@ def build_subject(slug):
             '검안 검증': ' · 정답·해설은 2026년 강의 기준 · <b>검안으로 검증됨</b>' + (f"(강의 근거가 없는 {vc['교과서']}문항은 교과서·진료지침으로 확인)" if vc['교과서'] else ''),
             '검증': ' · 정답·해설은 2026년 강의 기준'}[label]
     if vc['강의안']: sub += f" · 올해 강의안 기준 {vc['강의안']}문항"
+    if vc.get('피드백'): sub += f" · 문제 피드백 강의로 확인 {vc['피드백']}문항"
     pdf = R / slug / pdf_name(meta)
     pdf_link = f'<a class="pdf" href="{html.escape(pdf.name)}" download>문제집 PDF</a>' if pdf.exists() else ''
     sm = R / 'data' / slug / 'summary.json'  # 교수님별 요약자료 (선택, 과목 페이지 「요약자료」 탭 #summary)
