@@ -295,3 +295,4 @@
 - **사진을 찾지 못한 질환**: 소아 학대(골간단 모서리 골절), greenstick 골절, pulled elbow, 상완신경총 마비, 일과성 활액막염, chondroblastoma, NOF, adamantinoma, chordoma, Ewing's sarcoma, lymphoma, desmoid, myositis ossificans, synovial sarcoma, rhabdomyosarcoma, ABC, LCH.
 - 뺀 사진: 사진만으로 구분이 어려운 증례(schwannoma·MPNST·liposarcoma 51/F·chondrosarcoma 33/F)와 이미 문항이 있는 증례.
 - 모의시험 구성(76문항·100점)은 그대로. 문제집 PDF는 다시 만들지 않음.
+- **골라 풀기**: 사진 진단 문항 95개의 해설 끝에 `[사진 진단 · 단원]` 표시를 붙여, 문제 검색에 「사진 진단」을 넣고 「검색된 95문항 모두 풀기」를 누르면 이 문항만 풀 수 있음(「사진 진단 소아 골절」처럼 단원까지 가능). 화면 코드 변화 없음. 원발암을 묻는 P325·P326과 치료·신경을 묻는 P151·P152는 뺌.
