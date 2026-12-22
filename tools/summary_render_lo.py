@@ -256,7 +256,28 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
                         continue
                     ps.append(f'<text:p text:style-name="{d.p_style()}">{d.runs(par, px, col, bold)}</text:p>')
                 cw = sum(ws[ci:ci + c['span']]) - 14 * PT
-                for src, cap in c['imgs']:
+                # 사진이 여러 장인 칸(증례 사진 줄): 같은 높이로 옆으로 나란히 놓고 설명은 줄마다 '왼쪽부터'로 모은다
+                imgs = c['imgs']
+                if len(imgs) > 1 and c['span'] > 1:
+                    from PIL import Image
+                    H, gap, lines = 150 * PT, 8 * PT, []
+                    for src, cap in imgs:
+                        f = base / (src or '')
+                        if not (src and f.exists()):
+                            continue
+                        iw, ih = Image.open(f).size
+                        w = min(iw * H / ih, cw)
+                        if not lines or sum(x[1] + gap for x in lines[-1]) + w > cw:
+                            lines.append([])
+                        lines[-1].append((f, w, w * ih / iw, cap.strip()))
+                    gst = d.style('graphic', f'<style:graphic-properties style:wrap="none" style:vertical-pos="top" style:vertical-rel="baseline" fo:margin-right="{gap:.2f}pt" fo:border="none" fo:padding="0pt" draw:stroke="none" draw:fill="none"/>')
+                    for ln in lines:
+                        fr = ''.join(f'<draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{w:.2f}pt" svg:height="{h:.2f}pt" draw:z-index="0"><draw:image><office:binary-data>{base64.b64encode(f.read_bytes()).decode()}</office:binary-data></draw:image></draw:frame>' for f, w, h, _ in ln)
+                        ps.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}">{fr}</text:p>')
+                        cap = ('왼쪽부터  ' if len(ln) > 1 else '') + '  /  '.join(x[3] for x in ln if x[3])
+                        ps.append(f'<text:p text:style-name="{d.p_style(mt=2 * PT)}">{d.runs([(cap, "")], 11, MUTE)}</text:p>')
+                    imgs = []
+                for src, cap in imgs:
                     f = base / (src or '')
                     if src and f.exists():
                         from PIL import Image
@@ -346,6 +367,7 @@ def main(slug, names):
                 raise SystemExit(f'{n}: 긴 쪽이 한 장에 안 들어감')
             subprocess.run(['pdftoppm', '-jpeg', '-jpegopt', 'quality=82', '-scale-to-x', '3816', '-scale-to-y', '-1', '-singlefile', str(tall), str(Path(td) / 'one')], check=True)
             from PIL import Image, ImageChops
+            Image.MAX_IMAGE_PIXELS = None  # 우리가 만든 긴 표 그림(사진 많은 표는 2억 픽셀이 넘음)
             im = Image.open(Path(td) / 'one.jpg').convert('RGB')
             g = ImageChops.difference(im, Image.new('RGB', im.size, 'white')).convert('L').point(lambda v: 255 if v > 12 else 0)
             box = g.getbbox()

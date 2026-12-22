@@ -317,3 +317,4 @@ drive-mcp의 쪽별 읽기(`get_pdf_pages`·`read_pdf_text`)로 조용진 교수
 - **125쪽**: 제목은 Lymphoma지만 사진은 punched-out skull(multiple myeloma)이라 myeloma 문항으로 씀.
 - 얼굴·수술 전 몸 사진과 환자 이름·번호·날짜가 보이는 쪽(소아 98~107쪽 SCFE 증례 등)은 쓰지 않음. 답이 적힌 글자는 지움.
 - 관련 개념 32문항 모두 연결. 모의시험 구성(76문항·100점)은 그대로. 문제집 PDF는 다시 만들지 않음.
+- 요약표 내려받기용 PDF·JPG(cho-tumor)와 합본을 새 사진까지 넣어 다시 만듦. WeasyPrint가 없는 환경이라 `summary_render_lo.py`를 썼고, 사진이 여러 장인 칸은 옆으로 나란히 놓도록 고침(21쪽 → 11쪽).
