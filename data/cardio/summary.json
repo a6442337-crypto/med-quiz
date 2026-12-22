@@ -1,0 +1,307 @@
+{
+ "updated": "2026-12-22",
+ "note": "2026년 순환기학 학습부 검안본으로 강의마다 하나씩 만든 정리표 33개입니다(13·22·23·24번 강의는 2025년 검안본, 15번은 초안). 올해 교수님 강조(26Pま)와 2026·2025·2023·2022년 등 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되거나 올해 나온 항목입니다. 마지막 칸에는 기출에서 어떻게 물었는지와 문항 번호, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "정중화",
+   "items": [
+    {
+     "title": "순환기학의 소개 — 심근·관상동맥·전도계·판막·심낭 질환과 검사·약물 지도",
+     "html": "summary/jung-intro.html",
+     "img": "summary/jung-intro.jpg",
+     "pdf": "summary/jung-intro.pdf",
+     "src": "26 학습부 01번(검안) · 순환기학의 소개"
+    },
+    {
+     "title": "심전도 Ⅰ — 전도계, 유도의 각과 벽, 정상값, 심박수 계산",
+     "html": "summary/jung-ecg1.html",
+     "img": "summary/jung-ecg1.jpg",
+     "pdf": "summary/jung-ecg1.pdf",
+     "src": "26 학습부 06번(검안) · 심전도 I"
+    },
+    {
+     "title": "심전도 Ⅱ — 심방·심실 비대, 각차단, 심근경색 부위, ST 변화와 QT",
+     "html": "summary/jung-ecg2.html",
+     "img": "summary/jung-ecg2.jpg",
+     "pdf": "summary/jung-ecg2.pdf",
+     "src": "26 학습부 17번(검안) · 심전도 II"
+    },
+    {
+     "title": "고혈압 — 측정법별 기준, 백의·가면고혈압, 이차성, 약 고르기",
+     "html": "summary/jung-htn.html",
+     "img": "summary/jung-htn.jpg",
+     "pdf": "summary/jung-htn.pdf",
+     "src": "26 학습부 27번(검안) · 고혈압"
+    },
+    {
+     "title": "심초음파 — 단면별 구조물, M-mode, 도플러",
+     "html": "summary/jung-echo.html",
+     "img": "summary/jung-echo.jpg",
+     "pdf": "summary/jung-echo.pdf",
+     "src": "26 학습부 28번(검안) · 심초음파"
+    }
+   ]
+  },
+  {
+   "prof": "박근호",
+   "items": [
+    {
+     "title": "심부전증 — EF 분류·BNP와 심초음파·급성기 이뇨제·4가지 기둥 약",
+     "html": "summary/park-hf.html",
+     "img": "summary/park-hf.jpg",
+     "pdf": "summary/park-hf.pdf",
+     "src": "26 학습부 02번(검안) · 심부전증"
+    },
+    {
+     "title": "심근질환·폐인성심질환 — HCM·DCM·타코츠보·아밀로이드·폐고혈압",
+     "html": "summary/park-cmp.html",
+     "img": "summary/park-cmp.jpg",
+     "pdf": "summary/park-cmp.pdf",
+     "src": "26 학습부 30번(검안) · 심근질환, 폐인성심질환"
+    }
+   ]
+  },
+  {
+   "prof": "고영엽",
+   "items": [
+    {
+     "title": "허혈성심질환 Ⅰ — 안정형 협심증: 산소 수요·공급, 부하검사, 관상동맥조영술 적응증",
+     "html": "summary/ko-ihd1.html",
+     "img": "summary/ko-ihd1.jpg",
+     "pdf": "summary/ko-ihd1.pdf",
+     "src": "26 학습부 03번(검안) · 허혈성심질환 I"
+    },
+    {
+     "title": "허혈성심질환 Ⅱ — 항협심증·항혈소판 약, PCI와 CABG, NSTE-ACS, 변이형 협심증",
+     "html": "summary/ko-ihd2.html",
+     "img": "summary/ko-ihd2.jpg",
+     "pdf": "summary/ko-ihd2.pdf",
+     "src": "26 학습부 04번(검안) · 허혈성심질환 II"
+    },
+    {
+     "title": "허혈성심질환 Ⅲ — STEMI의 재관류, 합병증, 퇴원 약제 4가지",
+     "html": "summary/ko-ihd3.html",
+     "img": "summary/ko-ihd3.jpg",
+     "pdf": "summary/ko-ihd3.pdf",
+     "src": "26 학습부 18번(검안) · 허혈성심질환 III"
+    }
+   ]
+  },
+  {
+   "prof": "최동현",
+   "items": [
+    {
+     "title": "증상과 병력청취 — 흉통·호흡곤란·심계항진·실신 감별",
+     "html": "summary/choi-symptoms.html",
+     "img": "summary/choi-symptoms.jpg",
+     "pdf": "summary/choi-symptoms.pdf",
+     "src": "26 학습부 05번(검안) · 심혈관계질환의 증상과 병력청취"
+    },
+    {
+     "title": "신체검사 — S1·S2·S3·S4, 잡음의 위치·모양과 조작",
+     "html": "summary/choi-exam.html",
+     "img": "summary/choi-exam.jpg",
+     "pdf": "summary/choi-exam.pdf",
+     "src": "26 학습부 07번(검안) · 심혈관계질환의 신체검사"
+    },
+    {
+     "title": "심장판막질환 Ⅰ — 승모판 협착·역류·탈출증",
+     "html": "summary/choi-mitral.html",
+     "img": "summary/choi-mitral.jpg",
+     "pdf": "summary/choi-mitral.pdf",
+     "src": "26 학습부 11번(검안) · 심장판막질환 I"
+    },
+    {
+     "title": "심장판막질환 Ⅱ — 대동맥판 협착·역류",
+     "html": "summary/choi-aortic.html",
+     "img": "summary/choi-aortic.jpg",
+     "pdf": "summary/choi-aortic.pdf",
+     "src": "26 학습부 26번(검안) · 심장판막질환 II"
+    }
+   ]
+  },
+  {
+   "prof": "하정민",
+   "items": [
+    {
+     "title": "심장핵의학 — 관류 SPECT 판독, 부하 약물, FDG 생존능",
+     "html": "summary/ha-nuclear.html",
+     "img": "summary/ha-nuclear.jpg",
+     "pdf": "summary/ha-nuclear.pdf",
+     "src": "26 학습부 08번(검안) · 심장핵의학"
+    }
+   ]
+  },
+  {
+   "prof": "김상미",
+   "items": [
+    {
+     "title": "심장표지자 — troponin 연속 검사, BNP/NT-proBNP, 위험 표지자",
+     "html": "summary/kimsm-marker.html",
+     "img": "summary/kimsm-marker.jpg",
+     "pdf": "summary/kimsm-marker.pdf",
+     "src": "26 학습부 09번(검안) · 심장표지자"
+    }
+   ]
+  },
+  {
+   "prof": "김현국",
+   "items": [
+    {
+     "title": "감염성 심내막염 — Duke 기준, 식도경유초음파, 수술 시기와 예방",
+     "html": "summary/kimhk-ie.html",
+     "img": "summary/kimhk-ie.jpg",
+     "pdf": "summary/kimhk-ie.pdf",
+     "src": "26 학습부 10번(검안) · 감염성심내막염"
+    },
+    {
+     "title": "심도자·관상동맥조영술 — 역사의 인물, 스텐트, TAVI",
+     "html": "summary/kimhk-cath.html",
+     "img": "summary/kimhk-cath.jpg",
+     "pdf": "summary/kimhk-cath.pdf",
+     "src": "26 학습부 15번(초안) · 심도자검사, 심혈관조영술"
+    }
+   ]
+  },
+  {
+   "prof": "이종은",
+   "items": [
+    {
+     "title": "심혈관계 영상의학 Ⅰ — 흉부 X선의 심장 경계, 판막·전극·도관 위치",
+     "html": "summary/leeje-cxr.html",
+     "img": "summary/leeje-cxr.jpg",
+     "pdf": "summary/leeje-cxr.pdf",
+     "src": "26 학습부 12번(검안) · 심혈관계 영상의학 I"
+    },
+    {
+     "title": "심혈관계 영상의학 Ⅱ — 관상동맥 CT(CCTA)의 적응증과 준비",
+     "html": "summary/leeje-ccta.html",
+     "img": "summary/leeje-ccta.jpg",
+     "pdf": "summary/leeje-ccta.pdf",
+     "src": "25 학습부 13번(25 검안) · 영상의학 II"
+    },
+    {
+     "title": "심혈관계 영상의학 Ⅲ — CAD-RADS, 대동맥 박리·벽내혈종·동맥류",
+     "html": "summary/leeje-aorta.html",
+     "img": "summary/leeje-aorta.jpg",
+     "pdf": "summary/leeje-aorta.pdf",
+     "src": "26 학습부 14번(검안) · 심혈관계 영상의학 III"
+    }
+   ]
+  },
+  {
+   "prof": "김성수",
+   "items": [
+    {
+     "title": "부정맥 Ⅰ — 진단 검사, 항부정맥제, 서맥과 박동기·CRT·ICD",
+     "html": "summary/kimss-brady.html",
+     "img": "summary/kimss-brady.jpg",
+     "pdf": "summary/kimss-brady.pdf",
+     "src": "26 학습부 16번(검안) · 부정맥/급사 I"
+    },
+    {
+     "title": "부정맥 Ⅱ — 심방세동·조동, PSVT·WPW, 심실빈맥, 유전성 급사",
+     "html": "summary/kimss-tachy.html",
+     "img": "summary/kimss-tachy.jpg",
+     "pdf": "summary/kimss-tachy.pdf",
+     "src": "26 학습부 20번(검안) · 부정맥/급사 II"
+    }
+   ]
+  },
+  {
+   "prof": "서홍주",
+   "items": [
+    {
+     "title": "허혈성심질환의 외과적 치료 — CABG 적응증과 도관, 기계적 합병증",
+     "html": "summary/seo-cabg.html",
+     "img": "summary/seo-cabg.jpg",
+     "pdf": "summary/seo-cabg.pdf",
+     "src": "26 학습부 19번(검안) · 허혈성심질환의 외과적 치료"
+    },
+    {
+     "title": "대동맥질환·심막질환·심종양의 외과적 치료",
+     "html": "summary/seo-aorta.html",
+     "img": "summary/seo-aorta.jpg",
+     "pdf": "summary/seo-aorta.pdf",
+     "src": "26 학습부 29번(검안) · 대동맥질환의 외과적 치료/심막질환/심종양"
+    },
+    {
+     "title": "심장판막질환·심부전의 외과적 치료 — 수술 기준, ECMO, 심장이식",
+     "html": "summary/seo-valve.html",
+     "img": "summary/seo-valve.jpg",
+     "pdf": "summary/seo-valve.pdf",
+     "src": "26 학습부 31번(검안) · 심장판막질환의 외과적 치료, 심부전의 외과적 치료"
+    }
+   ]
+  },
+  {
+   "prof": "유영선",
+   "items": [
+    {
+     "title": "말초혈관질환 — PAD, 급성 하지 허혈, 버거병, 정맥류, DVT",
+     "html": "summary/yoo-vascular.html",
+     "img": "summary/yoo-vascular.jpg",
+     "pdf": "summary/yoo-vascular.pdf",
+     "src": "26 학습부 21번(검안) · 말초혈관질환"
+    }
+   ]
+  },
+  {
+   "prof": "조영국",
+   "items": [
+    {
+     "title": "소아 심질환의 진단 — 심음·심잡음, 소아 심전도, 심부전",
+     "html": "summary/jo-ped1.html",
+     "img": "summary/jo-ped1.jpg",
+     "pdf": "summary/jo-ped1.pdf",
+     "src": "25 학습부 22번(25 검안) · 소아심전도, 소아심질환 진단"
+    },
+    {
+     "title": "선천성심질환 Ⅰ — VSD·ASD·AVSD·PDA·폐동맥협착·축착",
+     "html": "summary/jo-chd1.html",
+     "img": "summary/jo-chd1.jpg",
+     "pdf": "summary/jo-chd1.pdf",
+     "src": "25 학습부 23번(25 검안) · 선천성심질환 I"
+    },
+    {
+     "title": "선천성심질환 Ⅱ·후천성 — TOF·TGA·TAPVR, 류마티스열, 심근염·심근병증",
+     "html": "summary/jo-chd2.html",
+     "img": "summary/jo-chd2.jpg",
+     "pdf": "summary/jo-chd2.pdf",
+     "src": "25 학습부 24번(25 검안) · 선천성심질환 II, 후천성심질환"
+    }
+   ]
+  },
+  {
+   "prof": "기영재",
+   "items": [
+    {
+     "title": "쇼크·심막질환·심장종양 — 해마다 같은 6문항",
+     "html": "summary/ki-pericard.html",
+     "img": "summary/ki-pericard.jpg",
+     "pdf": "summary/ki-pericard.pdf",
+     "src": "26 학습부 25번(검안) · 쇼크, 심막질환, 심장종양"
+    }
+   ]
+  },
+  {
+   "prof": "이석기",
+   "items": [
+    {
+     "title": "외과적 해부학·인공심폐기 — 방 구별, Koch 삼각, CPB·ECMO·심정지액",
+     "html": "summary/lee-anat.html",
+     "img": "summary/lee-anat.jpg",
+     "pdf": "summary/lee-anat.pdf",
+     "src": "26 학습부 32번(검안) · 외과적 해부학, 인공심폐기 운용"
+    },
+    {
+     "title": "선천성심질환의 외과적 치료 — ASD·VSD·TOF·TGA 수술과 단락",
+     "html": "summary/lee-chd.html",
+     "img": "summary/lee-chd.jpg",
+     "pdf": "summary/lee-chd.pdf",
+     "src": "26 학습부 33번(검안) · 선천성심질환의 외과적 치료"
+    }
+   ]
+  }
+ ]
+}
