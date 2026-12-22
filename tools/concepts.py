@@ -213,12 +213,13 @@ def _txt(h):
 
 
 def codes(slug):
-    """행 번호(표 글자 + 순서, 예: B3) → 행 참조"""
-    out = {}
+    """행 번호(표 글자 + 순서, 예: B3) → 행 참조. 문항 id와 겹치는 번호(예: 변형 V10)는 뒤에 r을 붙임(V10r)."""
+    out, ids = {}, {x['id'] for x in load_q(slug)}
     for i, (stem, tb) in enumerate(tables(slug).items()):
         t = (chr(64 + i // 26) if i >= 26 else '') + chr(65 + i % 26)
         for j, r in enumerate(tb['rows']):
-            out[f'{t}{j + 1}'] = f"{stem}#{r['key']}"
+            c = f'{t}{j + 1}'
+            out[c + 'r' if c in ids else c] = f"{stem}#{r['key']}"
     return out
 
 
