@@ -190,6 +190,8 @@ def build_subject(slug):
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
             .replace('__SYNCV__', hashlib.sha1((R / 'src/sync.js').read_bytes()).hexdigest()[:8]).replace('__GEN__', gen.read_text() if gen.exists() else GEN_STUB).replace('__DATA__', data))
+    if meta.get('mock', {}).get('hero'):  # 시험 안내가 아니라 지난 시험 구성으로 짠 모의시험(신경계학 2026-12-22)은 홍보 문구를 바꾼다
+        page = page.replace('시험 안내 배점대로 짠', html.escape(meta['mock']['hero']))
     (R / slug).mkdir(exist_ok=True)
     (R / slug / 'index.html').write_text(theme(page))
     sp = R / slug / 'summary.html'
