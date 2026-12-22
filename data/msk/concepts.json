@@ -4652,6 +4652,174 @@
    "r": [],
    "n": "- 부갑상선 기능 항진증: PTH 증가 → 골흡수 증가, 칼슘 상승·인 저하\n- 골막하 흡수(손가락 중간마디)와 brown tumor(용해성 병변)",
    "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P391": {
+   "r": [
+    "cho-tumor#Ewing's sarcoma"
+   ]
+  },
+  "P392": {
+   "r": [
+    "cho-tumor#Ewing's sarcoma"
+   ]
+  },
+  "P393": {
+   "r": [
+    "cho-tumor#Chordoma"
+   ]
+  },
+  "P394": {
+   "r": [
+    "cho-tumor#Non-ossifying fibroma"
+   ]
+  },
+  "P395": {
+   "r": [
+    "cho-tumor#Chondroblastoma · CMF"
+   ]
+  },
+  "P396": {
+   "r": [
+    "cho-tumor#Chondroblastoma · CMF"
+   ]
+  },
+  "P397": {
+   "r": [
+    "cho-tumor#Adamantinoma · Paget"
+   ]
+  },
+  "P398": {
+   "r": [
+    "cho-tumor#Adamantinoma · Paget"
+   ]
+  },
+  "P399": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ],
+   "n": "- osteoblastoma: osteoid osteoma보다 크고 reactive bone rim이 없는 경우가 많음\n- 척추 posterior element에 흔하고, long bone metaphysis에서는 blastic 또는 lytic\n- aggressive할 수 있어 wide resection",
+   "nb": "2026 강의안 17번 · 근골격계종양학(조용진 교수님, 12/22)"
+  },
+  "P400": {
+   "r": [
+    "cho-tumor#Desmoid tumor"
+   ]
+  },
+  "P401": {
+   "r": [
+    "cho-tumor#Myositis ossificans"
+   ]
+  },
+  "P402": {
+   "r": [
+    "cho-tumor#Synovial sarcoma"
+   ]
+  },
+  "P403": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P404": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P405": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P406": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P407": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P408": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P409": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ],
+   "n": "- Erb's palsy: C5·C6, waiter's tip position, 회복이 가장 잘 됨\n- 머리가 나온 뒤 어깨가 산도에 걸려 brachial plexus가 늘어나 생김\n- Horner syndrome이 함께 있는 경우도 있음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P410": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P411": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ],
+   "n": "- osteomyelitis: 뼈 속(골수) 감염, septic arthritis: 관절 안 감염\n- X-ray 변화는 약 2주 뒤, 초기에는 MRI(bone edema)\n- ESR·CRP·CBC 상승, blood culture 양성 가능. 경과는 CRP로 봄\n- sequestrum(죽은 뼈)은 제거, involucrum(새 뼈)은 남겨 둠",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P412": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "P413": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "P414": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P415": {
+   "r": [],
+   "n": "- 소아 femoral neck fracture: 드물고 큰 힘으로 생김\n- 합병증: avascular necrosis(가장 중요), coxa vara, 성장판 조기 폐쇄, nonunion\n- 빨리 정복하고 screw로 고정",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P416": {
+   "r": [],
+   "n": "- 소아 femoral neck fracture의 합병증: avascular necrosis(가장 중요), coxa vara, 성장판 조기 폐쇄, nonunion\n- femoral head가 하얗게 변하고 납작해지면 AVN을 의심, 초기에는 MRI",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P417": {
+   "r": [
+    "cho-peds-congenital#무릎 주위 성장판 골절"
+   ],
+   "n": "- tibial eminence fracture: 소아의 ACL equivalent, ligament가 뼈보다 강해 뼈가 뜯김\n- Meyers-McKeever I(비전위) cast / II(뒤쪽 hinge) closed reduction + cast / III(완전 전위) surgery",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P418": {
+   "r": [
+    "cho-peds-congenital#발목 전환기 골절 · 성장판 정지"
+   ]
+  },
+  "P419": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P420": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P421": {
+   "r": [
+    "cho-peds-congenital#소아 학대 red flag ⭐"
+   ]
+  },
+  "P422": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
   }
  }
 }
