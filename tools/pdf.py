@@ -34,7 +34,7 @@ def q_html(n, x, by_id, band=''):
     if x.get('ok') is False:
         tags += '<span class="tag u">미검증</span>'
     elif x.get('vb'):
-        tags += f'<span class="tag {"k1" if x["vb"] in ("초안", "25학습부") else "k2"}">{"25 학습부" if x["vb"] == "25학습부" else x["vb"]} 검증</span>'
+        tags += f'<span class="tag {"k1" if x["vb"] in ("초안", "25학습부") else "k2"}">{"25 학습부" if x["vb"] == "25학습부" else "피드백 강의" if x["vb"] == "피드백" else x["vb"]} 검증</span>'
     big = ' big' if x['id'] in BIG else ''  # meta.pdf_big: 심전도 여러 장을 세로로 붙인 그림처럼 크게 실을 문항
     imgs = ''.join(f'<div class="img{big}"><img src="{(R / x["_slug"] / s).as_uri()}"></div>' for s in x.get('img', []))
     if x.get('t') == 's':  # 주관식: 선지 대신 답 쓰는 칸
@@ -46,6 +46,8 @@ def q_html(n, x, by_id, band=''):
         A = x.get('A') if not x.get('v') and x.get('A') else (''.join(CIR[i] for i in x['a']) if x.get('t') == 'm' else CIR[x['a']])
         if x.get('t') == 'm':
             tags += '<span class="tag s">복수 정답</span>'
+    if x.get('low'):
+        tags += '<span class="tag lo">정답률 낮음</span>'
     extra = ''
     if x.get('ok') is False and x.get('pred'):
         extra += '<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>'
@@ -59,6 +61,8 @@ def q_html(n, x, by_id, band=''):
         extra += '<div class="src">올해(26) 학습부가 없어 2025 학습부 기준으로 검증함</div>'
     elif x.get('vb') == '강의안':
         extra += '<div class="src">26 학습부가 나오지 않는 강의라 올해(2026) 강의안으로 검증함</div>'
+    elif x.get('vb') == '피드백':
+        extra += '<div class="src">교수님 문제 피드백 강의로 확인함</div>'
     elif x.get('vb') == '교과서':
         extra += '<div class="src">강의 자료에 근거가 없어 교과서·진료지침으로 확인함</div>'
     elif x.get('vb'):
@@ -103,6 +107,8 @@ def render(slug):
               '검증': ''}[label]
         if vc.get('강의안'):
             lv += f" 26 학습부가 나오지 않는 강의의 {vc['강의안']}문항은 <b>올해 강의안</b> 기준입니다(문항마다 표시)."
+        if vc.get('피드백'):
+            lv += f" 강의 자료에 근거가 없는 {vc['피드백']}문항은 교수님 <b>문제 피드백 강의</b>로 확인했습니다."
         out.append('<div class="principle"><b>정답 표기 원칙</b>: 복원 해설의 답을 그대로 따르지 않고, 2026년 강의 내용으로 다시 풀어 정답을 정했습니다. 복원 해설의 답과 다른 문항은 <span class="red">빨간 ※</span>로 표시했습니다.' + lv + '</div>')
     else:
         out.append('<div class="principle"><b>정답 표기 원칙</b>: <span class="red">미검증판</span> — ' + ('2026년 강의 자료가 아직 없어, 복원 해설의 답을 그대로 따르지 않고 교과서·일반 의학 지식으로 모든 문항을 다시 풀어 정답과 해설을 정했습니다. 복원 해설의 답과 다른 문항은 <span class="red">빨간 ※</span>로 표시했습니다' if RESOLVED else '2026년 강의 자료가 아직 없어 복원 해설의 답을 실었습니다') + '(문항마다 <b>미검증</b> 표시). 강의 자료가 올라오면 다시 검증해 새 판을 올립니다.</div>')

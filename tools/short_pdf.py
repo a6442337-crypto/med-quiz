@@ -33,6 +33,8 @@ def q_html(n, x, by_id, slug):
     else:
         tags = ''.join(ytag(k) for k in x['keys']) + '<span class="tag k2">기출</span>'
     tags += '<span class="tag s">주관식</span>'
+    if x.get('low'):
+        tags += '<span class="tag lo">정답률 낮음</span>'
     imgs = ''.join(f'<div class="img"><img src="{(R / slug / s).as_uri()}"></div>' for s in x.get('img', []))
     extra = ''
     if x.get('N') and not x['N'].startswith('주관식 예상'):
