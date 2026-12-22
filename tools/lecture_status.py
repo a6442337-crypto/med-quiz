@@ -4,9 +4,9 @@
     python3 tools/lecture_status.py <slug>     # 표로 확인
     (build.py가 build_subject 때 <slug>/lectures.json으로 씀 → 홈의 시간표 탭이 읽음)
 
-단계: 검안(26 검안) > 초안(26 초안) > 25(25 학습부로 대체) > 없음.
+단계: 검안(26 검안) > 초안(26 초안) > 강의안(26 학습부가 안 나와 올해 강의안으로) > 25(25 학습부로 대체) > 없음.
 근거(사이트에 실제로 들어간 것만 본다):
-  - data/<slug>/ask/lectures.json   학습부 Q&A 색인의 강의별 ver (검안·초안·25검안)
+  - data/<slug>/ask/lectures.json   학습부 Q&A 색인의 강의별 ver (검안·초안·강의안·25검안)
   - data/<slug>/past.json·variants.json의 B   "26 학습부 NN번(검안) · 강의명"
   - data/<slug>/summary.json의 src             "26 학습부 NN번(초안) · …", "25 학습부 … — 2026 강의 08·17·18"
 학습부 번호는 시간표 번호와 다를 수 있어(의료정보학·발열 등) 강의명으로 먼저 맞추고, 못 찾으면 같은 번호로 둔다.
@@ -15,7 +15,7 @@
 import difflib, json, re, sys
 from common import R, jload, load_config, subject, strip_time
 
-RANK = {'검안': 3, '초안': 2, '25': 1}
+RANK = {'검안': 4, '초안': 3, '강의안': 2, '25': 1}
 _ROMAN = {'Ⅰ': '1', 'Ⅱ': '2', 'Ⅲ': '3', 'III': '3', 'II': '2', 'I': '1'}
 
 

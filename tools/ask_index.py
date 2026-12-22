@@ -243,7 +243,7 @@ def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
     p = sp.add_parser('add'); p.add_argument('slug'); p.add_argument('--lec', type=int, required=True)
     p.add_argument('--title', required=True); p.add_argument('--prof', required=True)
-    p.add_argument('--ver', choices=['초안', '검안', '25검안'], required=True); p.add_argument('files', nargs='+')
+    p.add_argument('--ver', choices=['초안', '검안', '강의안', '25검안'], required=True); p.add_argument('files', nargs='+')
     p = sp.add_parser('build'); p.add_argument('slug')
     p = sp.add_parser('scrub'); p.add_argument('slugs', nargs='+')
     p = sp.add_parser('symbols'); p.add_argument('slugs', nargs='+')

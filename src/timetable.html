@@ -26,7 +26,7 @@
 .c.today{background:var(--cFAFCFF,#FAFCFF)!important}
 .c .t{font-weight:700;font-size:13px;color:var(--ink);word-break:keep-all}.c .m{color:var(--mute);font-size:11.5px}
 .c .ps{display:flex;gap:3px;flex-wrap:wrap;margin-top:2px}.c .kk{font-size:11px;font-weight:700;color:var(--sub)}
-.c.s2{border-left-color:var(--c2E9B63,#2E9B63)!important}.c.s1{border-left-color:var(--pri)!important}.c.s25{border-left-color:var(--cE0A100,#E0A100)!important}.c.sno{border-left-color:var(--cF08A55,#F08A55)!important}
+.c.s2{border-left-color:var(--c2E9B63,#2E9B63)!important}.c.s1,.c.sg{border-left-color:var(--pri)!important}.c.s25{border-left-color:var(--cE0A100,#E0A100)!important}.c.sno{border-left-color:var(--cF08A55,#F08A55)!important}
 .c.red .t{color:var(--cD92D20,#D92D20)}.c.brk .t{font-weight:600;color:var(--sub)}
 a.c:hover{background:var(--cF7FAFF,#F7FAFF)!important}
 .dtabs{display:none;gap:6px;margin-bottom:10px;overflow-x:auto}.dtabs button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line2);background:var(--cFFFFFF,#fff);border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--sub);white-space:nowrap}.dtabs button.on{background:var(--pri);border-color:var(--pri);color:#fff}
@@ -41,7 +41,7 @@ a.c:hover{background:var(--cF7FAFF,#F7FAFF)!important}
 __HEADER__
 <main><section><div class="sh"><h2>시간표</h2><span class="small" id="ver"></span><span class="small">· 강의마다 사이트에 반영된 학습부 단계</span></div>
 <div class="ttbar"><button id="prev" aria-label="이전 주">◀</button><span class="wk" id="wk"></span><button id="next" aria-label="다음 주">▶</button><button id="now">이번 주</button><span class="sp"></span><label><input type="checkbox" id="only"> 반영이 필요한 강의만 강조</label></div>
-<div class="legend"><span><i class="pill ok2">검안</i>26 검안 반영</span><span><i class="pill ok1">초안</i>26 초안 반영(검안 대기)</span><span><i class="pill y25">25</i>올해 학습부가 없어 25 학습부로 대체</span><span><i class="pill no">미반영</i>수업은 했는데 사이트에 없음</span><span><i class="pill wait">수업 전</i>아직 수업하지 않은 강의</span></div>
+<div class="legend"><span><i class="pill ok2">검안</i>26 검안 반영</span><span><i class="pill ok1">초안</i>26 초안 반영(검안 대기)</span><span><i class="pill ok1">강의안</i>26 학습부가 나오지 않아 올해 강의안으로 반영</span><span><i class="pill y25">25</i>올해 학습부가 없어 25 학습부로 대체</span><span><i class="pill no">미반영</i>수업은 했는데 사이트에 없음</span><span><i class="pill wait">수업 전</i>아직 수업하지 않은 강의</span></div>
 <div class="dtabs" id="dtabs"></div>
 <div id="tt"><div class="empty">불러오는 중…</div></div>
 <div id="sum" style="margin-top:16px"></div>
@@ -61,19 +61,19 @@ const md=s=>`${+s.slice(5,7)}/${+s.slice(8)}`;
 let T,LV={},wi=0,day=0;
 const mob=()=>matchMedia('(max-width:700px)').matches;
 
-/* 강의 한 칸의 반영 상태: s2 검안 · s1 초안 · s25 25학습부 · sno 미반영 · swait 수업 전 · null 사이트에 없는 과목 */
+/* 강의 한 칸의 반영 상태: s2 검안 · s1 초안 · sg 강의안 · s25 25학습부 · sno 미반영 · swait 수업 전 · null 사이트에 없는 과목 */
 function stat(l){
   const k=(l.k||[])[0];if(!k)return null;
   const m=LV[k.s];if(!m)return {cls:null,k};
   const lv=m[String(k.n)];
-  if(lv==='검안')return {cls:'s2',k,lv};if(lv==='초안')return {cls:'s1',k,lv};if(lv==='25')return {cls:'s25',k,lv};
+  if(lv==='검안')return {cls:'s2',k,lv};if(lv==='초안')return {cls:'s1',k,lv};if(lv==='강의안')return {cls:'sg',k,lv};if(lv==='25')return {cls:'s25',k,lv};
   return {cls:l.d<=TODAY?'sno':'swait',k};
 }
 function pills(st){
   if(!st)return'';
   if(!st.cls)return '';
   const p={s2:'<i class="pill old">초안 ✓</i><i class="pill ok2">검안 ✓</i>',s1:'<i class="pill ok1">초안 ✓</i><i class="pill wait">검안 대기</i>',
-   s25:'<i class="pill y25">25 학습부</i>',sno:'<i class="pill no">초안 ✗</i><i class="pill no">검안 ✗</i>',swait:'<i class="pill wait">수업 전</i>'}[st.cls];
+   sg:'<i class="pill ok1">강의안 ✓</i>',s25:'<i class="pill y25">25 학습부</i>',sno:'<i class="pill no">초안 ✗</i><i class="pill no">검안 ✗</i>',swait:'<i class="pill wait">수업 전</i>'}[st.cls];
   return `<span class="ps">${p}</span>`;
 }
 /* 넓은 화면: 시간표 전체가 한 화면에 들어오게 행을 화면 높이로 나눈다(점심·저녁은 0.55배). 폰은 내용에 맞춰 늘어남 */
@@ -99,9 +99,9 @@ function render(){
   const only=document.getElementById('only').checked;
   /* 과목별 이번 주 요약 */
   const by={};
-  ls.forEach(l=>{const st=stat(l);if(!st||!st.cls)return;const s=st.k.s;(by[s]=by[s]||{s2:new Set,s1:new Set,s25:new Set,sno:new Set,swait:new Set})[st.cls].add(st.k.n)});
-  document.getElementById('sum').innerHTML=Object.keys(by).length?`<div class="sumrow">${Object.entries(by).map(([s,c])=>{const n=k=>c[k].size,tot=['s2','s1','s25','sno','swait'].reduce((a,k)=>a+n(k),0);
-   return `<a href="${s}/"><strong>${esc(T.subjects[s]||s)} <span class="small">이번 주 강의 ${tot}</span></strong><span class="n">${[['s2','검안'],['s1','초안'],['s25','25'],['sno','미반영'],['swait','수업 전']].filter(([k])=>n(k)).map(([k,t])=>`${t} ${n(k)}`).join(' · ')}</span><div class="bar3">${[['s2','#2E9B63'],['s1','#1E5EEB'],['s25','#E0A100'],['sno','#F08A55'],['swait','#D5D8DF']].map(([k,col])=>n(k)?`<i style="width:${n(k)/tot*100}%;background:${col}"></i>`:'').join('')}</div></a>`}).join('')}</div>`:'';
+  ls.forEach(l=>{const st=stat(l);if(!st||!st.cls)return;const s=st.k.s;(by[s]=by[s]||{s2:new Set,s1:new Set,sg:new Set,s25:new Set,sno:new Set,swait:new Set})[st.cls].add(st.k.n)});
+  document.getElementById('sum').innerHTML=Object.keys(by).length?`<div class="sumrow">${Object.entries(by).map(([s,c])=>{const n=k=>c[k].size,tot=['s2','s1','sg','s25','sno','swait'].reduce((a,k)=>a+n(k),0);
+   return `<a href="${s}/"><strong>${esc(T.subjects[s]||s)} <span class="small">이번 주 강의 ${tot}</span></strong><span class="n">${[['s2','검안'],['s1','초안'],['sg','강의안'],['s25','25'],['sno','미반영'],['swait','수업 전']].filter(([k])=>n(k)).map(([k,t])=>`${t} ${n(k)}`).join(' · ')}</span><div class="bar3">${[['s2','#2E9B63'],['s1','#1E5EEB'],['sg','#5B8DEF'],['s25','#E0A100'],['sno','#F08A55'],['swait','#D5D8DF']].map(([k,col])=>n(k)?`<i style="width:${n(k)/tot*100}%;background:${col}"></i>`:'').join('')}</div></a>`}).join('')}</div>`:'';
   /* 요일 탭(폰) */
   const dt=document.getElementById('dtabs');
   if(day>=show.length)day=show.length-1;
