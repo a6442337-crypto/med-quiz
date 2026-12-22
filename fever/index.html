@@ -90,7 +90,7 @@ details.info{font-size:13.5px;color:var(--sub)}details.info summary{cursor:point
 .tags{display:inline-flex;flex-wrap:wrap;gap:4px}.tags span{font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;background:var(--pri-bg);color:var(--pri-ink)}
 .tags span.y{background:var(--cFFFFFF,#fff);color:var(--pri-ink);box-shadow:inset 0 0 0 1px var(--pri-line)}.tags span.v{background:var(--varbg);color:var(--var)}
 .tags span.g{background:var(--cF0F2F6,#F0F2F6);color:var(--mute);font-weight:500}.tags span.s{background:var(--cE6F4F1,#E6F4F1);color:var(--c0F6B61,#0F6B61)}
-.tags span.u{background:var(--warnbg);color:var(--c9A4A00,#9A4A00)}.tags span.k1{background:var(--pri-bg);color:var(--pri-ink)}.tags span.k2{background:var(--cE8F5EE,#E8F5EE);color:var(--c1F6B43,#1F6B43)}
+.tags span.u{background:var(--warnbg);color:var(--c9A4A00,#9A4A00)}.tags span.k1{background:var(--pri-bg);color:var(--pri-ink)}.tags span.lo{background:var(--badbg);color:var(--bad-ink)}.tags span.k2{background:var(--cE8F5EE,#E8F5EE);color:var(--c1F6B43,#1F6B43)}
 .memo{background:var(--cFFFBEA,#FFFBEA);border:1px solid var(--cF3E2A6,#F3E2A6);border-radius:12px;padding:10px 14px;margin-bottom:14px}.memo label{font-size:12px;font-weight:700;color:var(--c7A5B00,#7A5B00)}
 .memo textarea{display:block;width:100%;border:0;background:transparent;font:inherit;font-size:14px;resize:vertical;outline:none;min-height:44px}
 .stem{font-size:16px;line-height:1.8;margin:0 0 6px}.stem div{margin:2px 0}
@@ -277,6 +277,8 @@ const eqA=(x,a)=>isM(x)?(Array.isArray(a)&&a.length===x.a.length&&a.every(i=>x.a
 const mine=(a,i)=>Array.isArray(a)?a.includes(i):a===i;
 const cirOf=(x,P,v)=>{const L=v===undefined?(isM(x)?x.a:[x.a]):(Array.isArray(v)?v:[v]);return L.map(i=>P?P.indexOf(i):i).sort((p,q)=>p-q).map(i=>CIR[i]).join('')};
 const togA=(a,i)=>{const s=Array.isArray(a)?a.slice():[];const k=s.indexOf(i);if(k<0)s.push(i);else s.splice(k,1);s.sort((p,q)=>p-q);return s.length?s:undefined};
+/* 정답률 낮음: low = 정답률이 낮았던 기출 번호(keys 중) 목록 */
+const isLow=x=>!!(x.low||[]).length;
 const KIND=x=>x.fa?'형성평가':(x.v?(x.pred?'예상 문제':'변형'):'');
 const NRM=t=>String(t).toLowerCase().normalize('NFC').replace(/[\s\-–·.,'’"()\/_~:;]/g,'');
 const autoGrade=(x,t)=>{if(!(x.acc||[]).length)return null;const n=NRM(t);return !!n&&x.acc.some(a=>{const ex=a[0]==='=',m=NRM(ex?a.slice(1):a);return m&&(ex?n===m:n.includes(m))})};
@@ -290,7 +292,7 @@ const yrsOf=x=>x.v?((byId[x.base]||{}).y||[]):(x.y||[]);
 function pool(){let q=D.q.filter(x=>st.chs.has(x.ch));
  if(st.yrs.size<YEARS.length)q=q.filter(x=>yrsOf(x).some(y=>st.yrs.has(y)));
  if(st.fmt==='mc')q=q.filter(x=>!isS(x));if(st.fmt==='s')q=q.filter(isS);
- if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);if(st.kind==='pred')q=q.filter(x=>x.pred||x.fa);
+ if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);if(st.kind==='pred')q=q.filter(x=>x.pred||x.fa);if(st.kind==='low')q=q.filter(isLow);
  if(st.kind==='bm')q=q.filter(x=>bm.has(x.id));
  if(st.kind==='wrong')q=q.filter(x=>wrong.has(x.id)).concat(Object.values(wdyn).filter(x=>st.chs.has(x.ch)));return q}
 const varyChs=()=>new Set([...st.chs].filter(c=>isVary(MODE[c])));
@@ -344,7 +346,7 @@ function study(){
  <div class="form">
  ${frow('교수님 · 파트',`${st.chs.size}/${M.ch.length} 선택`,`<div class="pc" id="chs"><button class="chip all ${allC?'on':''}" data-all>전체 선택</button>${M.ch.map(c=>`<button class="chip ${st.chs.has(c.id)&&!allC?'on':''}" data-c="${c.id}" title="${esc(c.why||'')}"><b>${esc(c.prof)} <span class="md ${isVary(c.mode)?'vary':''}">${MODEL[c.mode]||c.mode}</span>${TAGH(c)}</b><small>${esc(c.title.replace(/^[^.]+\.\s*/,''))}</small></button>`).join('')}</div>`)}
  ${YEARS.length>1?frow('출제 연도','',YEARS.map(y=>`<button class="chip ${st.yrs.has(y)?'on':''}" data-y="${y}">${y}</button>`).join('')):''}
- ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),...(D.q.some(x=>x.pred)?[['pred',`예상 문제 ${D.q.filter(x=>x.pred||x.fa).length}`]]:[]),...(D.q.some(x=>x.fa)?[['fa',`형성평가 ${D.q.filter(x=>x.fa).length}`]]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
+ ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),...(D.q.some(x=>x.pred)?[['pred',`예상 문제 ${D.q.filter(x=>x.pred||x.fa).length}`]]:[]),...(D.q.some(x=>x.fa)?[['fa',`형성평가 ${D.q.filter(x=>x.fa).length}`]]:[]),...(D.q.some(isLow)?[['low',`정답률 낮음 ${D.q.filter(isLow).length}`]]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
  ${nS?frow('문제 형식','',[['all','전체'],['mc','객관식만'],['s',`주관식만 ${nS}`]].map(([k,t])=>`<button class="chip ${st.fmt===k?'on':''}" data-f="${k}">${t}</button>`).join('')):''}
  ${frow('순서 · 문항 수','',[['shuffle','무작위'],['seq','문제집 순서']].map(([k,t])=>`<button class="chip ${st.order===k?'on':''}" data-o="${k}">${t}</button>`).join('')+'<span style="width:10px"></span>'+[10,20,50,0].map(n=>`<button class="chip ${st.n===n?'on':''}" data-n="${n}">${n||'전부'}</button>`).join(''))}
  ${frow('선지 순서','',[[true,'섞기'],[false,'원래 순서']].map(([k,t])=>`<button class="chip ${st.mix===k?'on':''}" data-m="${k}">${t}</button>`).join(''))}
@@ -377,10 +379,10 @@ function study(){
 /* ── 문항 공통 ── */
 function baseTag(x){const b=byId[x.base];return b?`원본 ${b.keys.map(k=>`20${k.slice(0,2)} #${k.slice(3).replace('-1','')}`).join(', ')}`:(x.N||'')}
 /* 검증 표시: ok=false → 미검증, vb='초안'|'검안' → 그 자료로 검증, vb='교과서' → 강의 근거 없어 교과서·진료지침으로 확인, vb 없음(옛 데이터) → 검증 */
-const VL=x=>x.ok===false?'미검증':(x.vb==='교과서'?'교과서로 확인함':(x.vb==='25학습부'?'2025 학습부로 검증됨':(x.vb?x.vb+'으로 검증됨':'검증됨')));
-function tags(x){const u=`<span class="${x.ok===false?'u':(x.vb==='초안'||x.vb==='25학습부'?'k1':'k2')}">${x.ok===false?'미검증':(x.vb==='교과서'?'교과서 확인':(x.vb==='25학습부'?'25 학습부 검증':(x.vb?x.vb+' 검증':'검증')))}</span>`;
+const VL=x=>x.ok===false?'미검증':(x.vb==='교과서'?'교과서로 확인함':x.vb==='피드백'?'문제 피드백 강의로 확인함':(x.vb==='25학습부'?'2025 학습부로 검증됨':(x.vb?x.vb+'으로 검증됨':'검증됨')));
+function tags(x){const u=`<span class="${x.ok===false?'u':(x.vb==='초안'||x.vb==='25학습부'?'k1':'k2')}">${x.ok===false?'미검증':(x.vb==='교과서'?'교과서 확인':x.vb==='피드백'?'피드백 강의 확인':(x.vb==='25학습부'?'25 학습부 검증':(x.vb?x.vb+' 검증':'검증')))}</span>`;
  if(x.v)return `<span class="v">${x.fa?'형성평가':x.pred?(isS(x)?'예상 주관식':'예상 문제'):'변형'+(x.lv?' · '+(LVL[x.lv]||x.lv):'')}</span>${u}<span class="g">${esc(x.dyn?x.N:baseTag(x))}</span>`;
- return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace('-1','')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+(isM(x)?'<span class="s">복수 정답</span>':'')+u+`<span class="g">${esc(x.g)}</span>`}
+ return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace('-1','')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+(isM(x)?'<span class="s">복수 정답</span>':'')+(isLow(x)?`<span class="lo" title="${esc(x.low.map(k=>`20${k.slice(0,2)} #${k.slice(3)}`).join(', '))}">정답률 낮음</span>`:'')+u+`<span class="g">${esc(x.g)}</span>`}
 const H=x=>hist[x.id]||[0,0];
 function rec(x,ok){const h=H(x);hist[x.id]=[h[0]+1,h[1]+(ok?1:0)];LS.set('hist',hist)}
 function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('wrong_dyn',wdyn)}else{if(ok)wrong.delete(x.id);else wrong.add(x.id);LS.set('wrong',[...wrong])}}
