@@ -164,13 +164,11 @@ const totDl=MG.total?`<div class="alldl"><a href="${esc(MG.total)}" download="${
 /* 교수님별 바깥 링크(summary.json profs[].links: [{label,url}]) — PDF 받기 버튼 바로 오른쪽, 새 탭 */
 const profLinks=p=>extA(byP[p].links);
 const profDl=p=>{const f=(MG.profs||{})[p],n=byP[p].items.filter(x=>x.pdf).length,lk=profLinks(p);return f||lk?`<div class="pdl">${f?`<a href="${esc(f)}" download="${esc(fn(p+' 교수님'))}">${esc(p)} 교수님 전체 표 PDF 받기</a>`:''}${lk}${f?`<small>정리표 ${n}개${n>1?' · 한 파일':''}</small>`:''}</div>`:''};
-const profHtml=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
+root.innerHTML=`<div class="panel sm"><h2>교수님별 요약자료</h2><div class="src">${esc(S.note||'')}${S.updated?` (${esc(S.updated)} 정리)`:''}</div>${allDl}
 ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${esc(p)} 교수님 <small>${esc(lec(p))} · 정리표 ${it.length}개</small></summary>
-${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`,
-totHtml=(S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>${totDl}
-${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'';
-/* summary.json total_first: 시험 직전 과목은 총정리표를 맨 위에 */
-root.innerHTML=S.total_first?totHtml+profHtml:profHtml+totHtml;
+${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
++((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>${totDl}
+${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'');
 /* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ── */
 const designW=t=>{const m=parseFloat(getComputedStyle(t).minWidth);return m>0?m:900};
 function fitAll(){root.querySelectorAll('.sheet').forEach(sh=>{
