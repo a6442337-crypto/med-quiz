@@ -1,0 +1,3548 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "26-01": {
+   "r": [
+    "kim-brain-tumor#Oligodendroglioma ⭐"
+   ]
+  },
+  "26-02": {
+   "r": [
+    "kim-brain-tumor#Pilocytic astrocytoma"
+   ]
+  },
+  "26-03": {
+   "r": [
+    "ahn-primitive-reflex#Landau",
+    "ahn-primitive-reflex#Rooting"
+   ]
+  },
+  "26-04": {
+   "r": [
+    "ahn-peds-malformation-skin#대뇌겉질 이주 이상"
+   ]
+  },
+  "26-06": {
+   "r": [
+    "ahn-peds-malformation-skin#신경섬유종증 1형"
+   ]
+  },
+  "26-07": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "ahn-peds-seizure#West syndrome",
+    "ahn-peds-malformation-skin#결절경화증"
+   ]
+  },
+  "26-09": {
+   "r": [
+    "ahn-peds-seizure#Childhood absence epilepsy"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "ahn-peripheral-muscle#중증근무력증"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로",
+    "kimhw-brain-circuits#운동 계획·실행 회로"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "kimhw-brain-circuits#공포 회로 · 감정 조절"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로",
+    "kimhw-brain-circuits#운동 계획·실행 회로"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "kimhw-epilepsy#항경련제 작동 기전",
+    "kimhw-epilepsy#흥분과 억제의 균형"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "kimhw-epilepsy#전두엽(보조운동영역) 뇌전증"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "kimhw-epilepsy#피질 발달 이상과 뇌전증",
+    "ahn-peds-malformation-skin#대뇌겉질 조직화 이상"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "kimhw-epilepsy#항경련제와 피부 발진"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매",
+    "kimhw-brain-circuits#기억 회로"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매",
+    "kimhw-dementia-types#급속 진행성 치매"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "kimbo-spine-infection#화농성 척추골수염 · 추간판염"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "kimbo-spine-infection#척추 경막외 농양"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "kimjh-exam-coma#Foster Kennedy 증후군"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "kimjh-exam-coma#UMN · LMN 구분 (김진호)",
+    "kimhs-neuro-exam#UMN vs LMN 징후"
+   ]
+  },
+  "26-31": {
+   "r": [
+    "kimjh-exam-coma#환각 · 착각 · 망상"
+   ]
+  },
+  "26-32": {
+   "r": [
+    "kimjh-exam-coma#UMN · LMN 구분 (김진호)"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병",
+    "kimhw-brain-circuits#기저핵 회로"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "kimjh-movement-disorders#윌슨병"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "kimjh-movement-disorders#생리적 떨림",
+    "kimjh-movement-disorders#파킨슨 떨림"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "kimjh-exam-coma#Ciliospinal reflex"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "kimjh-exam-coma#섬망"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "kimhs-neuro-exam#UMN vs LMN 징후",
+    "kimhs-neuro-exam#척수병증 징후"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "kimhs-neuro-exam#시신경 교차(C) 병변",
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "kimhs-csf-icp#정상압 수두증",
+    "kimjh-movement-disorders#정상압수두증"
+   ]
+  },
+  "26-44": {
+   "r": [
+    "kimhs-csf-icp#CSF 순환 경로"
+   ]
+  },
+  "26-45": {
+   "r": [
+    "kimhs-csf-icp#Monro-Kellie doctrine"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "kimhs-csf-icp#Cytotoxic edema",
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "26-50": {
+   "r": [
+    "ahn-stroke-localization#Lateral medullary syndrome"
+   ]
+  },
+  "26-51": {
+   "r": [
+    "ahn-stroke-treatment#세포독성 부종 · 악성 뇌부종",
+    "kimhs-csf-icp#Cytotoxic edema"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "ahn-stroke-treatment#항혈소판제",
+    "ahn-stroke-treatment#일과성 허혈발작"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "ahn-cns-infection#단순포진 뇌염 ⭐"
+   ]
+  },
+  "26-54": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "ahn-cns-infection#산발성 CJD ⭐"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "bong-nmj-muscle#LEMS ⭐"
+   ]
+  },
+  "26-58": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "26-59": {
+   "r": [
+    "bong-nmj-muscle#Inclusion body myositis"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "bong-spinal-peripheral#ALS (루게릭병) ⭐"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "26-64": {
+   "r": [
+    "bong-spinal-peripheral#Subacute combined degeneration (SCD) ⭐ 2022·2023 기출 · 경추 sagittal T2"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "bong-headache-types#편두통 ⭐"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "bong-headache-types#군발두통"
+   ]
+  },
+  "26-67": {
+   "r": [
+    "bong-vertigo-types#뇌졸중 · 탈수초 질환 · 전정 편두통",
+    "bong-vertigo-types#전정신경염 ⭐"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "bong-vertigo-types#BPPV (이석증)"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "bong-toxic-metabolic#베르니케 뇌병증 ⭐"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "bong-toxic-metabolic#간성 뇌병증 ⭐"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "bong-demyelinating#시신경척수염범주질환 ⭐"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "bong-demyelinating#MOG 항체 연관질환 ⭐",
+    "bong-demyelinating#시신경척수염범주질환 ⭐"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "joo-degenerative-spine#경추 척수병증 징후",
+    "kimhs-neuro-exam#척수병증 징후"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "joo-degenerative-spine#추간판 퇴행성 변화",
+    "joo-degenerative-spine#요추 척추관 협착증",
+    "joo-degenerative-spine#후종인대 골화증"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-peripheral-muscle-path#SMA"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "lim-cns-degenerative-path#Alzheimer disease",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "26-81": {
+   "r": [
+    "lim-cns-degenerative-path#ALS",
+    "lim-peripheral-muscle-path#ALS"
+   ]
+  },
+  "26-82": {
+   "r": [
+    "lim-cns-degenerative-path#Multiple sclerosis",
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "26-83": {
+   "r": [
+    "kimjho-cerebrovascular#동맥 내 혈전제거술",
+    "ahn-stroke-treatment#정맥 내 혈전용해술"
+   ]
+  },
+  "26-84": {
+   "r": [
+    "kimjho-cerebrovascular#코일 색전술",
+    "kimjho-cerebrovascular#클립 결찰술"
+   ]
+  },
+  "26-85": {
+   "r": [
+    "kimjho-cerebrovascular#지주막하출혈 (김재호)",
+    "kimhc-imaging-basics#지주막하출혈 영상 (김현철)"
+   ]
+  },
+  "26-86": {
+   "r": [
+    "kimjho-cerebrovascular#모야모야병 (김재호)"
+   ]
+  },
+  "26-87": {
+   "r": [
+    "seo-head-spine-trauma#급성 경막외혈종"
+   ]
+  },
+  "26-88": {
+   "r": [
+    "seo-head-spine-trauma#중심척수증후군"
+   ]
+  },
+  "26-89": {
+   "r": [
+    "kimhc-imaging-basics#초급성 뇌경색 CT",
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "26-90": {
+   "r": [
+    "kim-infarct-location#Lacunar infarct",
+    "ahn-stroke-localization#Lacunar infarction"
+   ]
+  },
+  "26-91": {
+   "r": [
+    "ahn-stroke-localization#ACA infarction",
+    "kim-infarct-location#Territorial infarct"
+   ]
+  },
+  "26-92": {
+   "r": [
+    "kimhc-imaging-basics#지주막하출혈 영상 (김현철)",
+    "kimjho-cerebrovascular#지주막하출혈 (김재호)"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "ahn-peds-malformation-skin#Sturge-Weber 증후군"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "ahn-peds-malformation-skin#결절경화증"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "ahn-peds-seizure#BCECTS"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "ahn-peds-seizure#열성경련"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "ahn-peds-seizure#열성경련"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "ahn-peds-seizure#BCECTS"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "ahn-peds-seizure#West syndrome"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "ahn-peds-seizure#Childhood absence epilepsy"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "ahn-peds-seizure#Childhood absence epilepsy"
+   ]
+  },
+  "23-26-s": {
+   "r": [
+    "ahn-peds-seizure#Juvenile myoclonic epilepsy",
+    "kimhw-epilepsy#청소년 근간대성 뇌전증 (김후원)"
+   ]
+  },
+  "22-49": {
+   "r": [
+    "ahn-peds-seizure#Lennox-Gastaut syndrome"
+   ]
+  },
+  "21-21": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "ahn-peripheral-muscle#GBS"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "ahn-peripheral-muscle#중증근무력증"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "ahn-peripheral-muscle#GBS"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "ahn-primitive-reflex#Parachute"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "ahn-peds-headache-vascular#요추천자 금기",
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "20-15": {
+   "r": [
+    "ahn-primitive-reflex#Parachute",
+    "ahn-primitive-reflex#Landau"
+   ]
+  },
+  "20-20": {
+   "r": [
+    "ahn-primitive-reflex#Landau"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 두통에서 영상이 필요한 경우"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "ahn-peds-headache-vascular#CSF 정상치",
+    "ahn-peds-headache-vascular#요추천자 금기"
+   ]
+  },
+  "20-19": {
+   "r": [
+    "ahn-peds-headache-vascular#CSF 정상치",
+    "ahn-peds-headache-vascular#요추천자 금기"
+   ]
+  },
+  "20-22": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 두통에서 영상이 필요한 경우"
+   ]
+  },
+  "20-23": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 무조짐 편두통"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "ahn-peds-headache-vascular#CSF 정상치",
+    "ahn-primitive-reflex#Parachute",
+    "ahn-primitive-reflex#Tonic neck"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "ahn-peds-malformation-skin#신경관 분절 이상 (통앞뇌증)",
+    "ahn-peds-malformation-skin#신경관 형성 이상"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "ahn-peds-headache-vascular#신생아 세균수막염"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "ahn-peds-malformation-skin#늘어진 영아"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "23-2Q-34": {
+   "r": [
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "23-2Q-35": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "22-2Q-57": {
+   "r": [
+    "ahn-peripheral-muscle#GBS"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "ahn-peds-malformation-skin#신경관 형성 이상",
+    "ahn-peds-malformation-skin#신경관 분절 이상 (통앞뇌증)"
+   ]
+  },
+  "23-25-s": {
+   "r": [
+    "ahn-primitive-reflex#Parachute"
+   ]
+  },
+  "23-2Q-36": {
+   "r": [
+    "ahn-peds-malformation-skin#강직 하지마비 (뇌성마비)"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "ahn-peds-malformation-skin#대뇌겉질 이주 이상"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "ahn-peds-headache-vascular#수막염 합병증"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "23-2Q-37": {
+   "r": [
+    "ahn-peds-malformation-skin#결절경화증"
+   ]
+  },
+  "22-2Q-55": {
+   "r": [
+    "ahn-peds-malformation-skin#Sturge-Weber 증후군"
+   ]
+  },
+  "22-2Q-56": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "25-105": {
+   "r": [
+    "kimhs-csf-icp#수두증 수술"
+   ]
+  },
+  "25-101": {
+   "r": [
+    "kimhs-csf-icp#뇌압 낮추기 — 단계"
+   ]
+  },
+  "25-102": {
+   "r": [
+    "kimhs-csf-icp#Cytotoxic edema",
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "25-103": {
+   "r": [
+    "kimhs-csf-icp#CSF 순환 경로"
+   ]
+  },
+  "25-97": {
+   "r": [
+    "kimhs-neuro-exam#Corneal reflex"
+   ]
+  },
+  "25-98": {
+   "r": [
+    "kimhs-neuro-exam#신경근병증 검사",
+    "kimhs-neuro-exam#척수병증 징후"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "kimhs-neuro-exam#Corneal reflex"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "kimhs-neuro-exam#신경근병증 검사",
+    "kimhs-neuro-exam#척수병증 징후"
+   ]
+  },
+  "25-99": {
+   "r": [
+    "kimhs-neuro-exam#Conduction aphasia"
+   ]
+  },
+  "23-20-s": {
+   "r": [
+    "kimhs-neuro-exam#Conduction aphasia"
+   ]
+  },
+  "21-07": {
+   "r": [
+    "kimhs-csf-icp#Cytotoxic edema",
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "21-33": {
+   "r": [
+    "kimhs-csf-icp#뇌압 낮추기 — 단계"
+   ]
+  },
+  "20-09": {
+   "r": [
+    "kimhs-csf-icp#Cytotoxic edema",
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "25-100": {
+   "r": [
+    "kimhs-csf-icp#Monro-Kellie doctrine"
+   ]
+  },
+  "25-104": {
+   "r": [
+    "kimhs-csf-icp#폐쇄성(비교통) 수두증",
+    "kimhs-csf-icp#CSF 순환 경로"
+   ]
+  },
+  "25-85": {
+   "r": [
+    "ahn-cns-infection#바이러스(무균성) 수막염 ⭐"
+   ]
+  },
+  "25-86": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "25-87": {
+   "r": [
+    "ahn-cns-infection#결핵성 수막염"
+   ]
+  },
+  "25-88": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "23-54": {
+   "r": [
+    "ahn-cns-infection#결핵성 수막염"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "ahn-cns-infection#단순포진 뇌염 ⭐"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "ahn-cns-infection#바이러스(무균성) 수막염 ⭐"
+   ]
+  },
+  "23-63": {
+   "r": [
+    "bong-headache-types#긴장형두통"
+   ]
+  },
+  "23-72": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "ahn-cns-infection#바이러스(무균성) 수막염 ⭐"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "21-15": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "20-01": {
+   "r": [
+    "ahn-cns-infection#바이러스(무균성) 수막염 ⭐"
+   ]
+  },
+  "20-02": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "25-89": {
+   "r": [
+    "ahn-cns-infection#신경매독 ⭐"
+   ]
+  },
+  "25-90": {
+   "r": [
+    "ahn-cns-infection#산발성 CJD ⭐"
+   ]
+  },
+  "23-2Q-52": {
+   "r": [
+    "ahn-cns-infection#신경매독 ⭐"
+   ]
+  },
+  "22-2Q-54": {
+   "r": [
+    "ahn-cns-infection#PML"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "ahn-stroke-treatment#뇌졸중 위험인자"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "ahn-stroke-localization#비우세반구 (주로 Rt.)",
+    "ahn-stroke-localization#MCA 전체 폐색"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "ahn-stroke-treatment#정맥 내 혈전용해술"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "ahn-stroke-treatment#항응고제"
+   ]
+  },
+  "25-80": {
+   "r": [
+    "ahn-stroke-treatment#일과성 허혈발작",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "25-81": {
+   "r": [
+    "ahn-stroke-treatment#위험인자 목표치",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "25-91": {
+   "r": [
+    "kimjho-cerebrovascular#동맥 내 혈전제거술",
+    "ahn-stroke-treatment#정맥 내 혈전용해술"
+   ]
+  },
+  "23-60": {
+   "r": [
+    "ahn-stroke-treatment#일과성 허혈발작",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "ahn-stroke-treatment#항응고제",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "23-62": {
+   "r": [
+    "ahn-stroke-treatment#급성기 합병증 예방",
+    "ahn-stroke-treatment#항응고제"
+   ]
+  },
+  "23-64": {
+   "r": [
+    "kimhs-neuro-exam#시각로(D) 이후 병변",
+    "ahn-stroke-localization#MCA 전체 폐색"
+   ]
+  },
+  "23-65": {
+   "r": [
+    "ahn-stroke-localization#INO · One-and-a-half"
+   ]
+  },
+  "25-82": {
+   "r": [
+    "ahn-stroke-treatment#혈전 생성과 트롬빈"
+   ]
+  },
+  "25-83": {
+   "r": [
+    "ahn-stroke-treatment#뇌혈류 자동조절"
+   ]
+  },
+  "25-84": {
+   "r": [
+    "ahn-stroke-treatment#세포독성 부종 · 악성 뇌부종",
+    "ahn-stroke-localization#Malignant MCA infarction"
+   ]
+  },
+  "23-2Q-53": {
+   "r": [
+    "ahn-cns-infection#뇌유낭종증"
+   ]
+  },
+  "23-2Q-57": {
+   "r": [
+    "ahn-stroke-localization#ACA infarction"
+   ]
+  },
+  "23-2Q-58": {
+   "r": [
+    "ahn-stroke-treatment#위험인자 목표치",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "23-2Q-59": {
+   "r": [
+    "ahn-stroke-localization#Lateral medullary syndrome"
+   ]
+  },
+  "22-2Q-49": {
+   "r": [
+    "ahn-stroke-treatment#혈전 생성과 트롬빈"
+   ]
+  },
+  "22-2Q-50": {
+   "r": [
+    "ahn-stroke-treatment#일과성 허혈발작"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "kimhc-imaging-basics#초급성 뇌경색 CT",
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "25-53": {
+   "r": [
+    "kim-infarct-location#Internal borderzone"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "kimhc-imaging-basics#지주막하출혈 영상 (김현철)",
+    "kimjho-cerebrovascular#지주막하출혈 (김재호)"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "kimhc-imaging-basics#고혈압성 출혈 위치"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "kimhc-imaging-basics#초급성 뇌경색 CT",
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "ahn-stroke-treatment#허혈성 뇌졸중 분류 (TOAST)"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "kimhc-imaging-basics#뇌동맥류 호발 부위"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "ahn-stroke-treatment#허혈성 뇌졸중 분류 (TOAST)"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "kimhc-imaging-basics#Hounsfield 수치 (HU)"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "kimhc-imaging-basics#Hounsfield 수치 (HU)"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "kimhc-imaging-basics#Hounsfield 수치 (HU)"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "kimhc-imaging-basics#지주막하출혈 영상 (김현철)",
+    "kimjho-cerebrovascular#지주막하출혈 (김재호)"
+   ]
+  },
+  "22-57": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "22-58": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "kimbo-spine-infection#수술 후 척추 감염"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "kimbo-spine-infection#척추 경막외 농양"
+   ]
+  },
+  "23-66": {
+   "r": [
+    "kimbo-spine-infection#수술 후 척추 감염"
+   ]
+  },
+  "23-68": {
+   "r": [
+    "kimbo-spine-infection#척추 경막외 농양"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "kimhs-neuro-exam#뇌혈류 검사"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "kimhs-csf-icp#CSF 생성 · 양"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "kimbo-spine-infection#화농성 척추골수염 · 추간판염"
+   ]
+  },
+  "23-2Q-67": {
+   "r": [
+    "kimbo-spine-infection#화농성 척추골수염 · 추간판염"
+   ]
+  },
+  "22-2Q-61": {
+   "r": [
+    "kimbo-spine-infection#수술 후 척추 감염"
+   ]
+  },
+  "22-41": {
+   "r": [
+    "kimhs-neuro-exam#뇌혈류 검사"
+   ]
+  },
+  "25-112": {
+   "r": [
+    "kimch-cns-malformation#Primary neurulation 이상"
+   ]
+  },
+  "25-114": {
+   "r": [
+    "kimch-cns-malformation#Dandy-Walker 기형"
+   ]
+  },
+  "25-113": {
+   "r": [
+    "kimch-cns-malformation#Chiari 기형"
+   ]
+  },
+  "25-109": {
+   "r": [
+    "joo-epilepsy-surgery#수술 대상자 기준"
+   ]
+  },
+  "25-111": {
+   "r": [
+    "joo-epilepsy-surgery#Anterior temporal lobectomy"
+   ]
+  },
+  "23-46": {
+   "r": [
+    "joo-epilepsy-surgery#수술 대상자 기준"
+   ]
+  },
+  "23-47": {
+   "r": [
+    "joo-epilepsy-surgery#Anterior temporal lobectomy"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "joo-epilepsy-surgery#수술 대상자 기준"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "joo-epilepsy-surgery#Corpus callosotomy",
+    "ahn-peds-seizure#Lennox-Gastaut syndrome"
+   ]
+  },
+  "21-31": {
+   "r": [
+    "joo-epilepsy-surgery#침습 검사",
+    "joo-epilepsy-surgery#비침습 검사"
+   ]
+  },
+  "21-32": {
+   "r": [
+    "joo-epilepsy-surgery#Anterior temporal lobectomy"
+   ]
+  },
+  "20-28": {
+   "r": [
+    "joo-epilepsy-surgery#수술 대상자 기준"
+   ]
+  },
+  "25-110": {
+   "r": [
+    "joo-epilepsy-surgery#Epileptogenic zone"
+   ]
+  },
+  "25-106": {
+   "r": [
+    "joo-degenerative-spine#요추 추간판 탈출증"
+   ]
+  },
+  "25-108": {
+   "r": [
+    "joo-degenerative-spine#추간판 퇴행성 변화",
+    "joo-degenerative-spine#요추 척추관 협착증",
+    "joo-degenerative-spine#후종인대 골화증"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "kimch-cns-malformation#예후가 나쁜 경우"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "kimch-cns-malformation#Dandy-Walker 기형"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "kimch-cns-malformation#Primary neurulation 이상"
+   ]
+  },
+  "25-107": {
+   "r": [
+    "joo-degenerative-spine#경추 추간판 탈출증"
+   ]
+  },
+  "23-30-s": {
+   "r": [
+    "kimch-cns-malformation#Chiari 기형"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로",
+    "kimhw-brain-circuits#시각 경로"
+   ]
+  },
+  "25-61": {
+   "r": [
+    "kimhw-brain-circuits#운동 학습 회로",
+    "kimhw-brain-circuits#기억 회로"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "kimhw-dementia-types#급속 진행성 치매"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "kimhw-brain-circuits#기억 회로",
+    "kimhw-brain-circuits#후각 경로"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "kimhw-epilepsy#측두엽 뇌전증"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "kimhw-epilepsy#발작과 구별할 질환"
+   ]
+  },
+  "22-25": {
+   "r": [
+    "kimhw-brain-circuits#변연계 · Papez 회로"
+   ]
+  },
+  "21-26": {
+   "r": [
+    "kimhw-dementia-types#파킨슨병 치매",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "kimhw-brain-circuits#기억 회로",
+    "kimhw-brain-circuits#기저핵 회로"
+   ]
+  },
+  "20-16": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "20-26": {
+   "r": [
+    "kimhw-dementia-types#파킨슨병 치매",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "20-30": {
+   "r": [
+    "kimhw-brain-circuits#기억 회로",
+    "kimhw-brain-circuits#운동 학습 회로"
+   ]
+  },
+  "20-35": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "25-62": {
+   "r": [
+    "kimhw-brain-circuits#변연계 · Papez 회로"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "23-2Q-22": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "23-2Q-23": {
+   "r": [
+    "kimhw-dementia-types#전측두엽 치매"
+   ]
+  },
+  "22-2Q-59": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인",
+    "kimhw-dementia-types#혈관성 치매"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 종료(resolved) 추정",
+    "kimhw-epilepsy#약 끊기"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "kimhw-epilepsy#역학"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "kimhw-epilepsy#흥분과 억제의 균형"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "kimhw-epilepsy#측두엽 뇌전증"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 진단 기준"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "kimhw-epilepsy#특발성 전신 뇌전증"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "kimhw-epilepsy#발작과 구별할 질환"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 종료(resolved) 추정",
+    "kimhw-epilepsy#약 끊기"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "bong-toxic-metabolic#알코올 금단증후군 ⭐",
+    "kimhw-epilepsy#뇌전증 진단 기준"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 중첩증"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "kimhw-epilepsy#흥분과 억제의 균형"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "kimhw-epilepsy#청소년 근간대성 뇌전증 (김후원)",
+    "ahn-peds-seizure#Juvenile myoclonic epilepsy"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "kimhw-epilepsy#전두엽(보조운동영역) 뇌전증"
+   ]
+  },
+  "23-41-s": {
+   "r": [
+    "kimhw-epilepsy#측두엽 뇌전증"
+   ]
+  },
+  "23-42-s": {
+   "r": [
+    "kimhw-epilepsy#흥분과 억제의 균형"
+   ]
+  },
+  "22-54": {
+   "r": [
+    "kimhw-epilepsy#청소년 근간대성 뇌전증 (김후원)",
+    "kimjh-movement-disorders#근간대경련"
+   ]
+  },
+  "22-55": {
+   "r": [
+    "kimhw-epilepsy#항경련제 부작용"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "kimhs-neuro-exam#시신경 교차(C) 병변",
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "25-60": {
+   "r": [
+    "kimhw-brain-circuits#운동 계획·실행 회로",
+    "kimhw-brain-circuits#체성감각 경로"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "kimhw-brain-circuits#공포 회로 · 감정 조절"
+   ]
+  },
+  "23-43-s": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로",
+    "kimhw-brain-circuits#운동 계획·실행 회로"
+   ]
+  },
+  "22-2Q-58": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매",
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "22-53": {
+   "r": [
+    "kimhw-brain-circuits#언어 회로",
+    "kimhs-neuro-exam#Wernicke aphasia"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "lim-peripheral-muscle-path#SMA",
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "lim-peripheral-muscle-path#Becker MD",
+    "lim-peripheral-muscle-path#Duchenne MD"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "lim-cns-degenerative-path#Multiple sclerosis",
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "lim-cns-degenerative-path#Alzheimer disease",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "lim-peripheral-muscle-path#SMA",
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "lim-peripheral-muscle-path#Charcot-Marie-Tooth",
+    "bong-spinal-peripheral#CMT1A · HNPP"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "lim-peripheral-muscle-path#Myasthenia gravis",
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "lim-cns-degenerative-path#ALS",
+    "lim-peripheral-muscle-path#ALS"
+   ]
+  },
+  "20-04": {
+   "r": [
+    "lim-cns-degenerative-path#ALS",
+    "lim-peripheral-muscle-path#ALS"
+   ]
+  },
+  "25-50": {
+   "r": [
+    "lim-peripheral-muscle-path#Myasthenia gravis",
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "lim-cns-degenerative-path#ALS",
+    "lim-peripheral-muscle-path#ALS"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-cns-degenerative-path#ALS"
+   ]
+  },
+  "22-46": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "22-47": {
+   "r": [
+    "lim-peripheral-muscle-path#Becker MD",
+    "bong-nmj-muscle#Becker (BMD)"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "kimjh-exam-coma#소뇌 징후",
+    "kimjh-movement-disorders#소뇌 떨림"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "kimjh-exam-coma#의식을 유지하는 구조"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "kimjh-movement-disorders#헌팅턴병",
+    "kimjh-movement-disorders#무정위운동"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "kimjh-movement-disorders#진행핵상마비"
+   ]
+  },
+  "23-06": {
+   "r": [
+    "kimjh-exam-coma#Romberg 검사"
+   ]
+  },
+  "23-08": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "kimjh-exam-coma#심부건반사 등급과 클로누스"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "kimjh-exam-coma#소뇌 징후",
+    "kimjh-movement-disorders#소뇌 떨림"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "kimjh-exam-coma#Romberg 검사"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "kimjh-exam-coma#경직 vs 경축"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "kimjh-movement-disorders#본태떨림"
+   ]
+  },
+  "21-06": {
+   "r": [
+    "kimjh-movement-disorders#근긴장이상"
+   ]
+  },
+  "20-14": {
+   "r": [
+    "kimjh-movement-disorders#진행핵상마비"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "kimjh-movement-disorders#근긴장이상"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "kimjh-movement-disorders#윌슨병"
+   ]
+  },
+  "23-2Q-29": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병",
+    "lim-cns-degenerative-path#Idiopathic Parkinson disease"
+   ]
+  },
+  "22-2Q-52": {
+   "r": [
+    "kimjh-movement-disorders#본태떨림"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "kimhs-neuro-exam#Glasgow Coma Scale"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "kimjh-exam-coma#Ciliospinal reflex"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "kimhs-neuro-exam#CN III · IV · VI 마비"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "kimjh-exam-coma#Doll’s eye · caloric test"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "kimjh-exam-coma#동공 크기와 위치",
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "kimjh-exam-coma#Ciliospinal reflex"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "kimjh-exam-coma#섬망"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "kimjh-exam-coma#섬망"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "kimjh-exam-coma#중뇌 병변의 교차마비"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "kimjh-exam-coma#시상 병변의 감각이상",
+    "ahn-stroke-localization#시상 병변"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "kimjh-movement-disorders#도리깨운동"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "kimjh-exam-coma#Foster Kennedy 증후군"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "kimjh-exam-coma#Rinne · Weber"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "kimjh-exam-coma#감금증후군 vs 식물상태",
+    "ahn-stroke-localization#Locked-in syndrome"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "kimjh-exam-coma#Doll’s eye · caloric test"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "kimjh-exam-coma#감금증후군 vs 식물상태",
+    "ahn-stroke-localization#Locked-in syndrome"
+   ]
+  },
+  "23-16-s": {
+   "r": [
+    "kimjh-exam-coma#Pronator drift"
+   ]
+  },
+  "23-17-s": {
+   "r": [
+    "kimhs-neuro-exam#안면마비 중추성 vs 말초성",
+    "ahn-peripheral-muscle#Bell palsy"
+   ]
+  },
+  "22-43": {
+   "r": [
+    "kimjh-exam-coma#기억상실"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "kimjh-exam-coma#거짓국소화징후"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "seo-head-spine-trauma#두부외상 첫 검사",
+    "kimhs-neuro-exam#Glasgow Coma Scale"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "seo-head-spine-trauma#급성 경막하혈종"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "seo-head-spine-trauma#척추뼈 개수"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "bong-nmj-muscle#Inclusion body myositis"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "bong-spinal-peripheral#CIDP"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "bong-nmj-muscle#Dermatomyositis ⭐"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "20-27": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "20-40": {
+   "r": [
+    "bong-nmj-muscle#Dermatomyositis ⭐"
+   ]
+  },
+  "23-2Q-13": {
+   "r": [
+    "bong-nmj-muscle#LEMS ⭐"
+   ]
+  },
+  "23-2Q-14": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "22-2Q-62": {
+   "r": [
+    "bong-nmj-muscle#Hypokalemic periodic paralysis ⭐"
+   ]
+  },
+  "22-2Q-63": {
+   "r": [
+    "bong-nmj-muscle#LEMS ⭐"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "bong-nmj-muscle#Hypokalemic periodic paralysis ⭐"
+   ]
+  },
+  "20-41": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "20-46": {
+   "r": [
+    "bong-nmj-muscle#Dermatomyositis ⭐"
+   ]
+  },
+  "20-53": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "20-94": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "23-2Q-07": {
+   "r": [
+    "bong-spinal-peripheral#Carpal tunnel syndrome (median n.) ⭐"
+   ]
+  },
+  "23-2Q-08": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "22-2Q-64": {
+   "r": [
+    "bong-spinal-peripheral#ALS (루게릭병) ⭐"
+   ]
+  },
+  "25-115": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "25-117": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "25-118": {
+   "r": [
+    "bong-nmj-muscle#Hypokalemic periodic paralysis ⭐"
+   ]
+  },
+  "25-120": {
+   "r": [
+    "bong-spinal-peripheral#ALS (루게릭병) ⭐"
+   ]
+  },
+  "25-121": {
+   "r": [
+    "bong-spinal-peripheral#Miller Fisher syndrome"
+   ]
+  },
+  "25-122": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "25-123": {
+   "r": [
+    "bong-spinal-peripheral#Radial neuropathy 2025 기출 · 답 right radial nerve"
+   ]
+  },
+  "25-126": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "23-2Q-19": {
+   "r": [
+    "kim-brain-tumor#Meningioma"
+   ]
+  },
+  "22-2Q-60": {
+   "r": [
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "25-92": {
+   "r": [
+    "kimjho-cerebrovascular#코일 색전술",
+    "kimjho-cerebrovascular#클립 결찰술"
+   ]
+  },
+  "25-96": {
+   "r": [
+    "kimjho-cerebrovascular#모야모야병 (김재호)",
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "23-50": {
+   "r": [
+    "kimjho-cerebrovascular#코일 색전술",
+    "kimjho-cerebrovascular#클립 결찰술"
+   ]
+  },
+  "25-94": {
+   "r": [
+    "kimjho-cerebrovascular#SAH 뒤 합병증",
+    "kimhs-csf-icp#교통성 수두증"
+   ]
+  },
+  "25-95": {
+   "r": [
+    "kimjho-cerebrovascular#뇌내출혈 (김재호)",
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "23-2Q-48": {
+   "r": [
+    "kimjho-cerebrovascular#SAH 뒤 합병증",
+    "kimhs-csf-icp#교통성 수두증"
+   ]
+  },
+  "22-2Q-66": {
+   "r": [
+    "kimjho-cerebrovascular#뇌내출혈 (김재호)",
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "V01": {
+   "r": [
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "V02": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 두통에서 영상이 필요한 경우"
+   ]
+  },
+  "V05": {
+   "r": [
+    "kimjho-cerebrovascular#동맥 내 혈전제거술",
+    "ahn-stroke-treatment#정맥 내 혈전용해술"
+   ]
+  },
+  "V06": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "V07": {
+   "r": [
+    "kimhc-imaging-basics#고혈압성 출혈 위치"
+   ]
+  },
+  "V08": {
+   "r": [
+    "kimhc-imaging-basics#초급성 뇌경색 CT",
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "V12": {
+   "r": [
+    "seo-head-spine-trauma#급성 경막외혈종"
+   ]
+  },
+  "V13": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "V14": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "V15": {
+   "r": [
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "V16": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "V17": {
+   "r": [
+    "kimhw-brain-circuits#기억 회로",
+    "kimhw-brain-circuits#운동 학습 회로"
+   ]
+  },
+  "V19": {
+   "r": [
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "V20": {
+   "r": [
+    "lim-peripheral-muscle-path#Becker MD",
+    "lim-peripheral-muscle-path#Duchenne MD"
+   ]
+  },
+  "V21": {
+   "r": [
+    "kimjh-exam-coma#소뇌 징후"
+   ]
+  },
+  "V22": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "V23": {
+   "r": [
+    "kimjh-exam-coma#의식을 유지하는 구조"
+   ]
+  },
+  "P001": {
+   "r": [
+    "ahn-primitive-reflex#Tonic neck"
+   ]
+  },
+  "P002": {
+   "r": [
+    "ahn-primitive-reflex#Landau"
+   ]
+  },
+  "P003": {
+   "r": [
+    "ahn-primitive-reflex#Parachute"
+   ]
+  },
+  "P004": {
+   "r": [
+    "ahn-peds-malformation-skin#대뇌겉질 이주 이상"
+   ]
+  },
+  "P005": {
+   "r": [
+    "ahn-peds-malformation-skin#신경섬유종증 1형"
+   ]
+  },
+  "P006": {
+   "r": [
+    "ahn-peds-malformation-skin#결절경화증"
+   ]
+  },
+  "P007": {
+   "r": [
+    "ahn-peds-malformation-skin#Sturge-Weber 증후군"
+   ]
+  },
+  "P008": {
+   "r": [
+    "ahn-peds-malformation-skin#강직 하지마비 (뇌성마비)"
+   ]
+  },
+  "P009": {
+   "r": [
+    "ahn-peds-malformation-skin#강직 사지마비 (뇌성마비)"
+   ]
+  },
+  "P010": {
+   "r": [
+    "ahn-peds-malformation-skin#강직 반신마비 (뇌성마비)"
+   ]
+  },
+  "P011": {
+   "r": [
+    "ahn-peds-malformation-skin#아테토이드 뇌성마비"
+   ]
+  },
+  "P012": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "P013": {
+   "r": [
+    "ahn-peds-headache-vascular#수막염 합병증"
+   ]
+  },
+  "P014": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 모야모야병"
+   ]
+  },
+  "P015": {
+   "r": [
+    "ahn-peds-headache-vascular#소아 뇌정맥동 혈전증"
+   ]
+  },
+  "P016": {
+   "r": [
+    "kimhs-neuro-exam#Conduction aphasia"
+   ]
+  },
+  "P017": {
+   "r": [
+    "ahn-stroke-treatment#항혈소판제",
+    "ahn-stroke-treatment#일과성 허혈발작"
+   ]
+  },
+  "P018": {
+   "r": [
+    "ahn-stroke-treatment#항응고제"
+   ]
+  },
+  "P019": {
+   "r": [
+    "ahn-stroke-treatment#뇌혈류 자동조절"
+   ]
+  },
+  "P020": {
+   "r": [
+    "ahn-stroke-treatment#혈전 생성과 트롬빈"
+   ]
+  },
+  "P021": {
+   "r": [
+    "ahn-stroke-localization#MCA 전체 폐색",
+    "ahn-stroke-localization#우세반구 (주로 Lt.)"
+   ]
+  },
+  "P022": {
+   "r": [
+    "ahn-stroke-localization#ACA infarction"
+   ]
+  },
+  "P023": {
+   "r": [
+    "ahn-stroke-localization#PCA infarction"
+   ]
+  },
+  "P024": {
+   "r": [
+    "ahn-stroke-localization#Basilar occlusion · Top of basilar"
+   ]
+  },
+  "P025": {
+   "r": [
+    "ahn-stroke-localization#Medial medullary infarction"
+   ]
+  },
+  "P026": {
+   "r": [
+    "ahn-stroke-localization#Lateral medullary syndrome"
+   ]
+  },
+  "P027": {
+   "r": [
+    "ahn-stroke-treatment#Stroke unit"
+   ]
+  },
+  "P028": {
+   "r": [
+    "ahn-stroke-treatment#허혈 반음영"
+   ]
+  },
+  "P029": {
+   "r": [
+    "ahn-stroke-treatment#증상 알아차리기와 첫 검사"
+   ]
+  },
+  "P030": {
+   "r": [
+    "ahn-stroke-treatment#증상 알아차리기와 첫 검사"
+   ]
+  },
+  "P031": {
+   "r": [
+    "ahn-stroke-treatment#세포독성 부종 · 악성 뇌부종",
+    "ahn-stroke-localization#Malignant MCA infarction"
+   ]
+  },
+  "P032": {
+   "r": [
+    "ahn-stroke-treatment#급성기 합병증 예방"
+   ]
+  },
+  "P033": {
+   "r": [
+    "ahn-stroke-treatment#위험인자 목표치",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "P034": {
+   "r": [
+    "kimhc-imaging-basics#Hounsfield 수치 (HU)"
+   ]
+  },
+  "P035": {
+   "r": [
+    "ahn-stroke-treatment#증상 알아차리기와 첫 검사"
+   ]
+  },
+  "P036": {
+   "r": [
+    "kimhc-imaging-basics#아급성 뇌경색 CT",
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "P037": {
+   "r": [
+    "kim-infarct-location#Internal borderzone"
+   ]
+  },
+  "P038": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "P039": {
+   "r": [
+    "kimhc-imaging-basics#지주막하출혈 영상 (김현철)",
+    "kimjho-cerebrovascular#지주막하출혈 (김재호)"
+   ]
+  },
+  "P040": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "P041": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "P042": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "P043": {
+   "r": [
+    "kimhc-imaging-basics#MRI 출혈 시기별 신호"
+   ]
+  },
+  "P044": {
+   "r": [
+    "kimbo-spine-infection#화농성 척추골수염 · 추간판염",
+    "kimbo-spine-infection#척추 경막외 농양"
+   ]
+  },
+  "P045": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 중첩증"
+   ]
+  },
+  "P046": {
+   "r": [
+    "ahn-peds-seizure#West syndrome"
+   ]
+  },
+  "P047": {
+   "r": [
+    "ahn-peds-seizure#Lennox-Gastaut syndrome"
+   ]
+  },
+  "P048": {
+   "r": [
+    "ahn-peds-seizure#Childhood absence epilepsy"
+   ]
+  },
+  "P049": {
+   "r": [
+    "ahn-peds-seizure#BCECTS"
+   ]
+  },
+  "P050": {
+   "r": [
+    "ahn-peds-seizure#Juvenile myoclonic epilepsy",
+    "kimhw-epilepsy#청소년 근간대성 뇌전증 (김후원)"
+   ]
+  },
+  "P051": {
+   "r": [
+    "kimch-cns-malformation#Dandy-Walker 기형"
+   ]
+  },
+  "P052": {
+   "r": [
+    "kimch-cns-malformation#Primary neurulation 이상"
+   ]
+  },
+  "P053": {
+   "r": [
+    "kimch-cns-malformation#Chiari 기형",
+    "kimch-cns-malformation#Myelomeningocele"
+   ]
+  },
+  "P054": {
+   "r": [
+    "joo-epilepsy-surgery#Anterior temporal lobectomy"
+   ]
+  },
+  "P055": {
+   "r": [
+    "joo-epilepsy-surgery#Corpus callosotomy",
+    "ahn-peds-seizure#Lennox-Gastaut syndrome"
+   ]
+  },
+  "P056": {
+   "r": [
+    "joo-epilepsy-surgery#Irritative zone",
+    "joo-epilepsy-surgery#Pacemaker zone",
+    "joo-epilepsy-surgery#Lesional zone"
+   ]
+  },
+  "P057": {
+   "r": [
+    "kimhs-csf-icp#Monro-Kellie doctrine"
+   ]
+  },
+  "P058": {
+   "r": [
+    "kimhs-csf-icp#폐쇄성(비교통) 수두증",
+    "kimhs-csf-icp#CSF 순환 경로"
+   ]
+  },
+  "P059": {
+   "r": [
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "P060": {
+   "r": [
+    "kimhs-csf-icp#Cytotoxic edema",
+    "kimhs-csf-icp#Vasogenic edema"
+   ]
+  },
+  "P061": {
+   "r": [
+    "kimhw-brain-circuits#시각 경로"
+   ]
+  },
+  "P062": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로"
+   ]
+  },
+  "P063": {
+   "r": [
+    "kimhw-brain-circuits#체성감각 경로"
+   ]
+  },
+  "P064": {
+   "r": [
+    "kimhw-brain-circuits#운동 계획·실행 회로",
+    "kimhw-brain-circuits#체성감각 경로"
+   ]
+  },
+  "P066": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "P067": {
+   "r": [
+    "kimhw-brain-circuits#공포 회로 · 감정 조절"
+   ]
+  },
+  "P068": {
+   "r": [
+    "kimhw-brain-circuits#기억 회로",
+    "kimhw-brain-circuits#운동 학습 회로"
+   ]
+  },
+  "P069": {
+   "r": [
+    "kimhw-brain-circuits#변연계 · Papez 회로"
+   ]
+  },
+  "P070": {
+   "r": [
+    "kimhw-epilepsy#항경련제 작동 기전",
+    "kimhw-epilepsy#흥분과 억제의 균형"
+   ]
+  },
+  "P071": {
+   "r": [
+    "kimhw-epilepsy#측두엽 뇌전증"
+   ]
+  },
+  "P072": {
+   "r": [
+    "kimhw-epilepsy#측두엽 뇌전증"
+   ]
+  },
+  "P074": {
+   "r": [
+    "kimhw-epilepsy#전두엽(보조운동영역) 뇌전증"
+   ]
+  },
+  "P075": {
+   "r": [
+    "kimhw-epilepsy#항경련제 부작용"
+   ]
+  },
+  "P076": {
+   "r": [
+    "ahn-cns-infection#신경매독 ⭐"
+   ]
+  },
+  "P077": {
+   "r": [
+    "ahn-cns-infection#신경매독 ⭐"
+   ]
+  },
+  "P078": {
+   "r": [
+    "ahn-cns-infection#뇌유낭종증"
+   ]
+  },
+  "P079": {
+   "r": [
+    "ahn-cns-infection#뇌 톡소플라스마증"
+   ]
+  },
+  "P080": {
+   "r": [
+    "ahn-cns-infection#단순포진 뇌염 ⭐"
+   ]
+  },
+  "P081": {
+   "r": [
+    "ahn-cns-infection#일본뇌염 ⭐"
+   ]
+  },
+  "P082": {
+   "r": [
+    "ahn-cns-infection#PML"
+   ]
+  },
+  "P083": {
+   "r": [
+    "ahn-cns-infection#산발성 CJD ⭐"
+   ]
+  },
+  "P084": {
+   "r": [
+    "lim-peripheral-muscle-path#Dejerine-Sottas disease"
+   ]
+  },
+  "P085": {
+   "r": [
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "P086": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-peripheral-muscle-path#SMA"
+   ]
+  },
+  "P087": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-peripheral-muscle-path#SMA"
+   ]
+  },
+  "P088": {
+   "r": [
+    "lim-peripheral-muscle-path#SMA",
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "P089": {
+   "r": [
+    "lim-peripheral-muscle-path#Duchenne MD",
+    "lim-peripheral-muscle-path#Becker MD"
+   ]
+  },
+  "P090": {
+   "r": [
+    "lim-peripheral-muscle-path#Myasthenia gravis",
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "P091": {
+   "r": [
+    "lim-peripheral-muscle-path#Charcot-Marie-Tooth",
+    "bong-spinal-peripheral#CMT1A · HNPP"
+   ]
+  },
+  "P092": {
+   "r": [
+    "lim-peripheral-muscle-path#Schwannoma",
+    "kim-brain-tumor#Vestibular schwannoma"
+   ]
+  },
+  "P093": {
+   "r": [
+    "lim-cns-degenerative-path#Idiopathic Parkinson disease",
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "P094": {
+   "r": [
+    "kimjh-movement-disorders#헌팅턴병"
+   ]
+  },
+  "P095": {
+   "r": [
+    "lim-cns-degenerative-path#Alzheimer disease",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "P096": {
+   "r": [
+    "lim-cns-degenerative-path#Multiple sclerosis",
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "P097": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨 떨림"
+   ]
+  },
+  "P098": {
+   "r": [
+    "kimjh-exam-coma#소뇌 징후",
+    "kimjh-movement-disorders#소뇌 떨림"
+   ]
+  },
+  "P099": {
+   "r": [
+    "kimjh-movement-disorders#본태떨림"
+   ]
+  },
+  "P100": {
+   "r": [
+    "kimjh-movement-disorders#본태떨림"
+   ]
+  },
+  "P101": {
+   "r": [
+    "kimjh-movement-disorders#근긴장이상"
+   ]
+  },
+  "P102": {
+   "r": [
+    "kimjh-movement-disorders#근간대경련",
+    "kimjh-movement-disorders#헌팅턴병",
+    "kimjh-movement-disorders#도리깨운동"
+   ]
+  },
+  "P103": {
+   "r": [
+    "kimjh-movement-disorders#도리깨운동"
+   ]
+  },
+  "P104": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "P105": {
+   "r": [
+    "kimjh-movement-disorders#다계통위축"
+   ]
+  },
+  "P106": {
+   "r": [
+    "kimjh-movement-disorders#진행핵상마비"
+   ]
+  },
+  "P107": {
+   "r": [
+    "kimjh-movement-disorders#윌슨병"
+   ]
+  },
+  "P108": {
+   "r": [
+    "kimhs-csf-icp#정상압 수두증",
+    "kimjh-movement-disorders#정상압수두증"
+   ]
+  },
+  "P109": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "P110": {
+   "r": [
+    "ahn-peripheral-muscle#DMD"
+   ]
+  },
+  "P111": {
+   "r": [
+    "ahn-peripheral-muscle#중증근무력증"
+   ]
+  },
+  "P112": {
+   "r": [
+    "kimhs-neuro-exam#안면마비 중추성 vs 말초성",
+    "ahn-peripheral-muscle#Bell palsy"
+   ]
+  },
+  "P113": {
+   "r": [
+    "ahn-peripheral-muscle#GBS"
+   ]
+  },
+  "P114": {
+   "r": [
+    "ahn-peripheral-muscle#SMA"
+   ]
+  },
+  "P115": {
+   "r": [
+    "kimhs-neuro-exam#의식 수준 5단계",
+    "kimjh-exam-coma#섬망"
+   ]
+  },
+  "P116": {
+   "r": [
+    "kimjh-exam-coma#감금증후군 vs 식물상태",
+    "ahn-stroke-localization#Locked-in syndrome"
+   ]
+  },
+  "P117": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡"
+   ]
+  },
+  "P118": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡",
+    "kimjh-exam-coma#중추신경성 과호흡",
+    "kimjh-exam-coma#Apneustic 호흡",
+    "kimjh-exam-coma#Ataxic 호흡"
+   ]
+  },
+  "P119": {
+   "r": [
+    "kimjh-exam-coma#Doll’s eye · caloric test"
+   ]
+  },
+  "P120": {
+   "r": [
+    "kimjh-exam-coma#Ciliospinal reflex"
+   ]
+  },
+  "P121": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "P123": {
+   "r": [
+    "kimjh-exam-coma#기억상실"
+   ]
+  },
+  "P124": {
+   "r": [
+    "kimjh-exam-coma#거짓국소화징후"
+   ]
+  },
+  "P127": {
+   "r": [
+    "kimjh-exam-coma#동공 크기와 위치"
+   ]
+  },
+  "P129": {
+   "r": [
+    "kimjh-exam-coma#Rinne · Weber"
+   ]
+  },
+  "P131": {
+   "r": [
+    "kimjh-exam-coma#Pronator drift"
+   ]
+  },
+  "P132": {
+   "r": [
+    "kimjh-exam-coma#심부건반사 등급과 클로누스"
+   ]
+  },
+  "P133": {
+   "r": [
+    "kimjh-exam-coma#Romberg 검사"
+   ]
+  },
+  "P134": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염",
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "P136": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "P137": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "P138": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "P140": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "P141": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "P142": {
+   "r": [
+    "kimhw-dementia-types#치료 가능한(가역적) 치매"
+   ]
+  },
+  "P143": {
+   "r": [
+    "kimhw-dementia-types#전측두엽 치매"
+   ]
+  },
+  "P144": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매",
+    "kimhw-dementia-types#혈관성 치매",
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "P145": {
+   "r": [
+    "kim-brain-tumor#Metastatic tumor"
+   ]
+  },
+  "P146": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "P147": {
+   "r": [
+    "kim-brain-tumor#Oligodendroglioma ⭐"
+   ]
+  },
+  "P148": {
+   "r": [
+    "kimhs-neuro-exam#시신경 교차(C) 병변",
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "P149": {
+   "r": [
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "P150": {
+   "r": [
+    "kim-brain-tumor#Pituitary adenoma"
+   ]
+  },
+  "P151": {
+   "r": [
+    "kim-brain-tumor#Meningioma"
+   ]
+  },
+  "P152": {
+   "r": [
+    "kim-brain-tumor#Meningioma"
+   ]
+  },
+  "P153": {
+   "r": [
+    "kim-brain-tumor#Medulloblastoma"
+   ]
+  },
+  "P154": {
+   "r": [
+    "seo-head-spine-trauma#급성 경막외혈종"
+   ]
+  },
+  "P155": {
+   "r": [
+    "seo-head-spine-trauma#급성 경막하혈종"
+   ]
+  },
+  "P156": {
+   "r": [
+    "seo-head-spine-trauma#만성 경막하혈종"
+   ]
+  },
+  "P157": {
+   "r": [
+    "seo-head-spine-trauma#미만성 축삭손상"
+   ]
+  },
+  "P158": {
+   "r": [
+    "seo-head-spine-trauma#뇌탈출"
+   ]
+  },
+  "P159": {
+   "r": [
+    "seo-head-spine-trauma#중심척수증후군"
+   ]
+  },
+  "P160": {
+   "r": [
+    "seo-head-spine-trauma#Brown-Séquard 증후군"
+   ]
+  },
+  "P161": {
+   "r": [
+    "seo-head-spine-trauma#전척수 · 후척수증후군"
+   ]
+  },
+  "P162": {
+   "r": [
+    "bong-headache-types#편두통 ⭐"
+   ]
+  },
+  "P163": {
+   "r": [
+    "bong-headache-types#편두통 ⭐"
+   ]
+  },
+  "P164": {
+   "r": [
+    "bong-headache-types#군발두통"
+   ]
+  },
+  "P165": {
+   "r": [
+    "kimhw-brain-circuits#전정 경로",
+    "bong-vertigo-types#전정신경염 ⭐"
+   ]
+  },
+  "P166": {
+   "r": [
+    "bong-vertigo-types#전정신경염 ⭐"
+   ]
+  },
+  "P167": {
+   "r": [
+    "bong-vertigo-types#메니에르병 ⭐"
+   ]
+  },
+  "P168": {
+   "r": [
+    "bong-vertigo-types#BPPV (이석증)"
+   ]
+  },
+  "P169": {
+   "r": [
+    "bong-vertigo-types#BPPV (이석증)"
+   ]
+  },
+  "P170": {
+   "r": [
+    "bong-spinal-peripheral#Subacute combined degeneration (SCD) ⭐ 2022·2023 기출 · 경추 sagittal T2"
+   ]
+  },
+  "P171": {
+   "r": [
+    "bong-spinal-peripheral#ALS (루게릭병) ⭐"
+   ]
+  },
+  "P172": {
+   "r": [
+    "bong-spinal-peripheral#Conus medullaris",
+    "bong-spinal-peripheral#Cauda equina",
+    "seo-head-spine-trauma#척수원추 vs 마미증후군"
+   ]
+  },
+  "P173": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "P174": {
+   "r": [
+    "bong-spinal-peripheral#Miller Fisher syndrome"
+   ]
+  },
+  "P175": {
+   "r": [
+    "bong-spinal-peripheral#CIDP"
+   ]
+  },
+  "P176": {
+   "r": [
+    "bong-spinal-peripheral#CMT1A · HNPP"
+   ]
+  },
+  "P177": {
+   "r": [
+    "bong-spinal-peripheral#Carpal tunnel syndrome (median n.) ⭐"
+   ]
+  },
+  "P178": {
+   "r": [
+    "bong-spinal-peripheral#Radial neuropathy 2025 기출 · 답 right radial nerve"
+   ]
+  },
+  "P179": {
+   "r": [
+    "bong-spinal-peripheral#Peroneal neuropathy"
+   ]
+  },
+  "P180": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "P181": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "P182": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "P183": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "P184": {
+   "r": [
+    "bong-nmj-muscle#LEMS ⭐"
+   ]
+  },
+  "P185": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "P186": {
+   "r": [
+    "bong-nmj-muscle#Hypokalemic periodic paralysis ⭐"
+   ]
+  },
+  "P187": {
+   "r": [
+    "bong-nmj-muscle#Dermatomyositis ⭐"
+   ]
+  },
+  "P188": {
+   "r": [
+    "bong-nmj-muscle#Inclusion body myositis"
+   ]
+  },
+  "P189": {
+   "r": [
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "P190": {
+   "r": [
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "P191": {
+   "r": [
+    "bong-demyelinating#다발성경화증 ⭐"
+   ]
+  },
+  "P192": {
+   "r": [
+    "bong-demyelinating#시신경척수염범주질환 ⭐"
+   ]
+  },
+  "P193": {
+   "r": [
+    "bong-toxic-metabolic#알코올 금단증후군 ⭐"
+   ]
+  },
+  "P194": {
+   "r": [
+    "bong-toxic-metabolic#베르니케 뇌병증 ⭐"
+   ]
+  },
+  "P195": {
+   "r": [
+    "bong-toxic-metabolic#간성 뇌병증 ⭐"
+   ]
+  },
+  "P196": {
+   "r": [
+    "bong-toxic-metabolic#저나트륨혈증 → CPM/ODS ⭐"
+   ]
+  },
+  "P197": {
+   "r": [
+    "joo-degenerative-spine#경추 척수병증 징후",
+    "kimhs-neuro-exam#척수병증 징후"
+   ]
+  },
+  "P198": {
+   "r": [
+    "joo-degenerative-spine#경추 추간판 탈출증"
+   ]
+  },
+  "P199": {
+   "r": [
+    "joo-degenerative-spine#경추 추간판 탈출증"
+   ]
+  },
+  "P200": {
+   "r": [
+    "joo-degenerative-spine#요추 추간판 탈출증"
+   ]
+  },
+  "P201": {
+   "r": [
+    "joo-degenerative-spine#요추 추간판 탈출증"
+   ]
+  },
+  "P202": {
+   "r": [
+    "kimjho-cerebrovascular#SAH 뒤 합병증",
+    "kimhs-csf-icp#교통성 수두증"
+   ]
+  },
+  "V24": {
+   "r": [
+    "ahn-peds-malformation-skin#결절경화증",
+    "ahn-peds-seizure#West syndrome"
+   ]
+  },
+  "V25": {
+   "r": [
+    "ahn-peds-seizure#Childhood absence epilepsy"
+   ]
+  },
+  "V26": {
+   "r": [
+    "ahn-peds-seizure#열성경련"
+   ]
+  },
+  "V27": {
+   "r": [
+    "ahn-peds-seizure#West syndrome"
+   ]
+  },
+  "V28": {
+   "r": [
+    "ahn-peds-headache-vascular#영아 이후 세균수막염"
+   ]
+  },
+  "V29": {
+   "r": [
+    "ahn-peds-malformation-skin#대뇌겉질 조직화 이상",
+    "ahn-peds-malformation-skin#신경관 분절 이상 (통앞뇌증)"
+   ]
+  },
+  "V30": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "V31": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "V32": {
+   "r": [
+    "ahn-cns-infection#단순포진 뇌염 ⭐"
+   ]
+  },
+  "V33": {
+   "r": [
+    "ahn-stroke-localization#ACA infarction"
+   ]
+  },
+  "V34": {
+   "r": [
+    "ahn-stroke-treatment#항응고제"
+   ]
+  },
+  "V35": {
+   "r": [
+    "ahn-stroke-treatment#위험인자 목표치",
+    "ahn-stroke-treatment#항혈소판제"
+   ]
+  },
+  "V36": {
+   "r": [
+    "kimhc-imaging-basics#만성 뇌경색 CT"
+   ]
+  },
+  "V37": {
+   "r": [
+    "kimhc-imaging-basics#뇌실질내 출혈 원인"
+   ]
+  },
+  "V38": {
+   "r": [
+    "kimhc-imaging-basics#뇌동맥류 호발 부위"
+   ]
+  },
+  "V39": {
+   "r": [
+    "kimhc-imaging-basics#Hounsfield 수치 (HU)"
+   ]
+  },
+  "V40": {
+   "r": [
+    "kimhw-brain-circuits#시각 경로",
+    "kimhs-neuro-exam#시각로(D) 이후 병변"
+   ]
+  },
+  "V41": {
+   "r": [
+    "kimhw-brain-circuits#항상성 조절"
+   ]
+  },
+  "V42": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 진단 기준"
+   ]
+  },
+  "V43": {
+   "r": [
+    "bong-toxic-metabolic#알코올 금단증후군 ⭐",
+    "kimhw-epilepsy#뇌전증 진단 기준"
+   ]
+  },
+  "V44": {
+   "r": [
+    "kimhw-epilepsy#뇌전증 종료(resolved) 추정",
+    "kimhw-epilepsy#약 끊기"
+   ]
+  },
+  "V45": {
+   "r": [
+    "kimhw-dementia-types#루이소체 치매"
+   ]
+  },
+  "V46": {
+   "r": [
+    "kimhw-dementia-types#급속 진행성 치매"
+   ]
+  },
+  "V47": {
+   "r": [
+    "lim-peripheral-muscle-path#Wallerian degeneration"
+   ]
+  },
+  "V49": {
+   "r": [
+    "lim-cns-degenerative-path#ALS",
+    "lim-peripheral-muscle-path#ALS"
+   ]
+  },
+  "V50": {
+   "r": [
+    "lim-cns-degenerative-path#Alzheimer disease",
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "V51": {
+   "r": [
+    "kimjh-exam-coma#Romberg 검사"
+   ]
+  },
+  "V52": {
+   "r": [
+    "kimjh-movement-disorders#진행핵상마비"
+   ]
+  },
+  "V53": {
+   "r": [
+    "kimjh-movement-disorders#도리깨운동"
+   ]
+  },
+  "V54": {
+   "r": [
+    "ahn-stroke-localization#INO · One-and-a-half",
+    "kimhs-neuro-exam#CN III · IV · VI 마비"
+   ]
+  },
+  "V55": {
+   "r": [
+    "kimjh-exam-coma#Apneustic 호흡"
+   ]
+  },
+  "V56": {
+   "r": [
+    "kimjh-exam-coma#경직 vs 경축"
+   ]
+  },
+  "V57": {
+   "r": [
+    "bong-nmj-muscle#Dermatomyositis ⭐"
+   ]
+  },
+  "V58": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "V59": {
+   "r": [
+    "bong-nmj-muscle#중증근무력증 ⭐"
+   ]
+  },
+  "V60": {
+   "r": [
+    "bong-nmj-muscle#Myotonic dystrophy ⭐"
+   ]
+  },
+  "V61": {
+   "r": [
+    "bong-spinal-peripheral#Guillain-Barré syndrome (GBS) ⭐"
+   ]
+  },
+  "V62": {
+   "r": [
+    "bong-nmj-muscle#Hypokalemic periodic paralysis ⭐"
+   ]
+  },
+  "V63": {
+   "r": [
+    "seo-head-spine-trauma#두부외상 첫 검사",
+    "kimhs-neuro-exam#Glasgow Coma Scale"
+   ]
+  },
+  "V64": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐"
+   ]
+  },
+  "V65": {
+   "r": [
+    "ahn-primitive-reflex#Parachute"
+   ]
+  },
+  "V66": {
+   "r": [
+    "ahn-peds-malformation-skin#결절경화증"
+   ]
+  },
+  "V67": {
+   "r": [
+    "ahn-peripheral-muscle#중증근무력증"
+   ]
+  },
+  "V68": {
+   "r": [
+    "ahn-cns-infection#세균성 수막염 ⭐"
+   ]
+  },
+  "V69": {
+   "r": [
+    "ahn-stroke-localization#Medial medullary infarction"
+   ]
+  },
+  "V70": {
+   "r": [
+    "ahn-stroke-treatment#항응고제"
+   ]
+  },
+  "V71": {
+   "r": [
+    "kimhc-imaging-basics#아급성 뇌경색 CT"
+   ]
+  },
+  "V72": {
+   "r": [
+    "kim-infarct-location#Lacunar infarct",
+    "ahn-stroke-localization#Lacunar infarction"
+   ]
+  },
+  "V73": {
+   "r": [
+    "kim-brain-tumor#Oligodendroglioma ⭐"
+   ]
+  },
+  "V74": {
+   "r": [
+    "kim-brain-tumor#Glioblastoma, IDH-wild type ⭐",
+    "kim-brain-tumor#Pilocytic astrocytoma"
+   ]
+  },
+  "V75": {
+   "r": [
+    "seo-head-spine-trauma#만성 경막하혈종"
+   ]
+  },
+  "V76": {
+   "r": [
+    "seo-head-spine-trauma#Brown-Séquard 증후군"
+   ]
+  },
+  "V77": {
+   "r": [
+    "bong-headache-types#편두통 ⭐"
+   ]
+  },
+  "V78": {
+   "r": [
+    "bong-headache-types#편두통 ⭐"
+   ]
+  },
+  "V79": {
+   "r": [
+    "bong-vertigo-types#BPPV (이석증)"
+   ]
+  },
+  "V80": {
+   "r": [
+    "bong-demyelinating#시신경척수염범주질환 ⭐"
+   ]
+  },
+  "V81": {
+   "r": [
+    "bong-toxic-metabolic#간성 뇌병증 ⭐"
+   ]
+  },
+  "V82": {
+   "r": [
+    "bong-spinal-peripheral#Subacute combined degeneration (SCD) ⭐ 2022·2023 기출 · 경추 sagittal T2"
+   ]
+  },
+  "V83": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "V84": {
+   "r": [
+    "kimhw-epilepsy#항경련제와 피부 발진"
+   ]
+  },
+  "V85": {
+   "r": [
+    "kimhw-brain-circuits#공포 회로 · 감정 조절"
+   ]
+  },
+  "V86": {
+   "r": [
+    "kimhw-dementia-types#알츠하이머 치매"
+   ]
+  },
+  "V87": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-cns-degenerative-path#ALS"
+   ]
+  },
+  "V88": {
+   "r": [
+    "lim-peripheral-muscle-path#ALS",
+    "lim-peripheral-muscle-path#SMA"
+   ]
+  },
+  "V89": {
+   "r": [
+    "kimjh-exam-coma#Decerebrate rigidity (김진호)",
+    "kimhs-neuro-exam#Decorticate vs decerebrate"
+   ]
+  },
+  "V90": {
+   "r": [
+    "kimjh-movement-disorders#파킨슨병"
+   ]
+  },
+  "V91": {
+   "r": [
+    "kimjh-movement-disorders#본태떨림"
+   ]
+  },
+  "V92": {
+   "r": [
+    "kimjh-exam-coma#Cheyne-Stokes 호흡",
+    "kimjh-exam-coma#중추신경성 과호흡",
+    "kimjh-exam-coma#Apneustic 호흡",
+    "kimjh-exam-coma#Ataxic 호흡"
+   ]
+  },
+  "25-70": {
+   "r": [],
+   "n": "- 나이가 들어도 유지·증가: 지식·어휘(world knowledge) = 결정성 지능\n- 나이가 들면 감소: 처리 속도 · 작업기억 · 장기기억(이름 떠올리기, 자유회상) = 유동성 지능\n- 정상 노화가 아닌 신호: 익숙한 동네에서 길을 잃음, 시간·장소 지남력 저하, 혼자 하던 일상생활을 못 함 → 치매 평가",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환"
+  },
+  "P135": {
+   "r": [],
+   "n": "- 나이가 들어도 유지·증가: 지식·어휘(world knowledge) = 결정성 지능\n- 나이가 들면 감소: 처리 속도 · 작업기억 · 장기기억(이름 떠올리기, 자유회상) = 유동성 지능\n- 정상 노화가 아닌 신호: 익숙한 동네에서 길을 잃음, 시간·장소 지남력 저하, 혼자 하던 일상생활을 못 함 → 치매 평가",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환"
+  },
+  "V18": {
+   "r": [],
+   "n": "- 나이가 들어도 유지·증가: 지식·어휘(world knowledge) = 결정성 지능\n- 나이가 들면 감소: 처리 속도 · 작업기억 · 장기기억(이름 떠올리기, 자유회상) = 유동성 지능\n- 정상 노화가 아닌 신호: 익숙한 동네에서 길을 잃음, 시간·장소 지남력 저하, 혼자 하던 일상생활을 못 함 → 치매 평가",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환"
+  },
+  "25-71": {
+   "r": [],
+   "n": "- 노쇠(frailty) 기준 5가지(Fried): 체중 감소, 탈진, 활동 저하, 느린 거동, 근력 약화\n- 인지 저하와 시각·청각 저하도 생활능력을 떨어뜨리는 요인으로 함께 본다.\n- 생활능력이 떨어진 노인에서는 노쇠 때문인지, 치매 때문인지 먼저 가른다. 인지에 문제가 없고 장애만 있으면 노쇠 쪽이다.",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환"
+  },
+  "25-75": {
+   "r": [],
+   "n": "- 2024 Lancet 위원회: 수정 가능한 치매 위험요인 14가지, 모두 관리하면 약 45% 예방\n- 7%(가장 큼): 중년기 청력 감퇴 · 높은 LDL 콜레스테롤\n- 5%: 초기 교육 부족 · 노년기 사회적 고립\n- 3%: 우울증 · 외상성 뇌손상 · 대기오염\n- 2%: 시력 손실, 고혈압 · 당뇨 · 흡연 · 운동 부족",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환, Lancet 2024 위원회 보고"
+  },
+  "P139": {
+   "r": [],
+   "n": "- 2024 Lancet 위원회: 수정 가능한 치매 위험요인 14가지, 모두 관리하면 약 45% 예방\n- 7%(가장 큼): 중년기 청력 감퇴 · 높은 LDL 콜레스테롤\n- 5%: 초기 교육 부족 · 노년기 사회적 고립\n- 3%: 우울증 · 외상성 뇌손상 · 대기오염\n- 2%: 시력 손실, 고혈압 · 당뇨 · 흡연 · 운동 부족",
+   "nb": "26 학습부 19번(검안) · 치매, 퇴행성 질환, Lancet 2024 위원회 보고"
+  },
+  "22-11": {
+   "r": [],
+   "n": "- 안 써서 생긴 위축(disuse): type 2 섬유가 먼저 작고 각지게 위축\n- 탈신경(denervation): small angulated fiber → grouped atrophy, target fiber\n- 재신경지배(reinnervation): fiber type grouping(한 다발이 모두 type 1 또는 type 2)\n- 예외: Werdnig-Hoffmann(SMA)은 신경성 위축이지만 각진 섬유가 뚜렷하지 않다.",
+   "nb": "26 학습부 15번(검안) · 신경 병리"
+  },
+  "V48": {
+   "r": [],
+   "n": "- 안 써서 생긴 위축(disuse): type 2 섬유가 먼저 작고 각지게 위축\n- 탈신경(denervation): small angulated fiber → grouped atrophy, target fiber\n- 재신경지배(reinnervation): fiber type grouping(한 다발이 모두 type 1 또는 type 2)\n- 예외: Werdnig-Hoffmann(SMA)은 신경성 위축이지만 각진 섬유가 뚜렷하지 않다.",
+   "nb": "26 학습부 15번(검안) · 신경 병리"
+  },
+  "23-15-s": {
+   "r": [],
+   "n": "- 가까운 곳을 볼 때 세 가지가 함께 일어난다: 눈모음(convergence) · 수정체 굴절력 증가(조절) · 동공 수축\n- 세 가지 모두 동안신경(CN III)이 맡는다.\n- 빛반사는 없고 근접반사만 남으면 light-near dissociation(중뇌 등쪽 병변, Argyll Robertson 동공)이다.",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사, 교과서"
+  },
+  "P122": {
+   "r": [],
+   "n": "- 가까운 곳을 볼 때 세 가지가 함께 일어난다: 눈모음(convergence) · 수정체 굴절력 증가(조절) · 동공 수축\n- 세 가지 모두 동안신경(CN III)이 맡는다.\n- 빛반사는 없고 근접반사만 남으면 light-near dissociation(중뇌 등쪽 병변, Argyll Robertson 동공)이다.",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사, 교과서"
+  },
+  "P126": {
+   "r": [],
+   "n": "- 한쪽씩 자극하면 느끼지만 양쪽을 동시에 자극하면 병터 반대쪽을 놓치는 현상\n- 기본 감각은 정상이고 두정엽(이차 감각영역) 병변을 뜻한다.\n- 함께 보는 피질 감각: 입체인지(stereognosis), 두점 구별, 글자 인지(graphesthesia)",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사 혼수진단"
+  },
+  "P128": {
+   "r": [],
+   "n": "- 삼차신경 척수핵에서 입·코 둘레는 위쪽, 얼굴 바깥쪽은 아래쪽(경수 쪽)이 맡는다.\n- 병변이 위에 있을수록 감각 소실이 얼굴 가운데에 생긴다. 아래쪽 병변이면 가운데가 남고 바깥쪽이 떨어진다.\n- 말초 가지(V1·V2·V3)가 다치면 양파껍질이 아니라 가지 영역대로 떨어진다.",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사 혼수진단"
+  },
+  "P130": {
+   "r": [],
+   "n": "- 구역반사(gag): 들어가는 길 CN IX, 나오는 길 CN X. 삼킴도 같이 본다.\n- CN XI: 흉쇄유돌근(고개를 반대쪽으로 돌림) · 승모근(어깨 으쓱)\n- CN XII: 혀. 내밀면 병변 쪽(말초)으로 치우친다.",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사 혼수진단"
+  },
+  "P065": {
+   "r": [],
+   "n": "- 대뇌피질을 세포 배열(층 구조)에 따라 52개로 나눈 번호\n- 4 일차운동 · 6 전운동/보조운동 · 3,1,2 일차감각 · 5,7 이차감각\n- 17 일차시각 · 41,42 일차청각 · 44,45 Broca · 22 Wernicke",
+   "nb": "26 학습부 12번(검안) · 신경계 구조와 기능"
+  },
+  "P073": {
+   "r": [],
+   "n": "- DBS: 뇌전증에서는 시상 전핵(ANT)을 자극해 발작 빈도를 줄인다.\n- 파킨슨병에서는 시상밑핵(STN)이나 창백핵 안쪽(GPi)을 자극한다.\n- 다른 신경 자극: 미주신경 자극(VNS) = 왼쪽 미주신경, 약물 난치성이면서 절제할 수 없을 때",
+   "nb": "26 학습부 13번(검안) · 경련성질환"
+  },
+  "P125": {
+   "r": [],
+   "n": "- 전도실어증: 유창 · 이해 정상 · 따라 말하기만 안 됨(arcuate fasciculus)\n- 실행증(apraxia): 힘·감각은 정상인데 배운 동작을 못 함\n- 실인증(agnosia): 감각은 정상인데 무엇인지 알아보지 못함",
+   "nb": "26 학습부 18번(검안) · 신경학적 검사 혼수진단"
+  }
+ }
+}
