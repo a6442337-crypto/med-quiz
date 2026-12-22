@@ -255,7 +255,7 @@
 - **교과서와 다른 곳**(해설에 적음): myeloma 골수 plasma cell >20%(현재 기준 ≥10%), fibrous dysplasia와 NF type II, liposarcoma는 fat을 포함하지 않음, 고전적 MFH 이름.
 - **요약표 예년 태그**(사용자 요청): 25·23 학습부 본문의 ま(그해 시험)·Pま(교수님 강조)·王 표시와 사이트 기출(22·23·25)을 cho-tumor 해당 내용마다 `wtag`로 붙임. 양성 vs 악성(25 #28) 행 추가.
 - **요약표 증례 사진**(사용자 요청): cho-tumor 사진을 20 → 50장으로 늘리고 질환 바로 아래 「증례 사진」 줄에 모음. 설명 끝에 출처(23·25 학습부, 2025 기출). 너비는 이 표에서만 1.2배(18 → 21.6%). 진단이 엇갈리는 증례(40/M MFH: 본문에 synovial sarcoma)와 얼굴이 보이는 사진은 뺌. 사진 안 촬영 날짜·이름은 가림(이미 올린 5장의 날짜도 가림).
-- **못 읽은 쪽**: 강의안 252쪽 중 120·148~157·180쪽. 강의안의 사진은 열 수 없어 23·25 학습부에 실린 같은 증례 사진을 씀.
+- **못 읽었던 쪽**: 강의안 252쪽 중 120·148~157·180쪽은 12/22 낮에 쪽별 읽기로 모두 봄(글자 없이 사진만 있음). 120쪽 = 28/F chondrosarcoma 수술 뒤 사진, 148~157쪽 = 허벅지 뒤 큰 덩이 증례(진단명 없음), 180쪽 = 손목 schwannoma 수술 사진. 아래 「강의안 사진으로 보충」 참고.
 ## 형성평가 문항 추가 (2026-12-22, 사용자 요청)
 
 26 학습부에 실린 형성평가·수업 퀴즈·강의안 예제 70문항을 `fa:true`(`FA-01`~`FA-70`)로 더함. 기존 3문항(F22)을 합쳐 「문제 종류 → 형성평가」 73문항. 18·19번(이광철)은 26 학습부가 없어 작년(25) 학습부 14번 퀴즈를 씀.
@@ -292,8 +292,28 @@
 - 정답은 모두 학습부·강의안에 적힌 진단. 지문에는 나이·성별·주소만 두고, 볼 소견과 감별은 해설에 적음. 사진만으로 구분이 어려운 문항(천골 골절, 7/F osteosarcoma 등)에만 단서를 남김.
 - 기존 종양 문항 19개(P303~P308·P310~P313·P315~P319·P321·P322·P327·P328)는 지문에서 답이 드러나던 영상 설명을 해설로 옮김.
 - 기출·형성평가와 겹치는 질환은 비고(`N`)에 표시. 관련 개념 62문항 모두 연결(표에 없는 개념은 보충 정리).
-- **사진을 찾지 못한 질환**: 소아 학대(골간단 모서리 골절), greenstick 골절, pulled elbow, 상완신경총 마비, 일과성 활액막염, chondroblastoma, NOF, adamantinoma, chordoma, Ewing's sarcoma, lymphoma, desmoid, myositis ossificans, synovial sarcoma, rhabdomyosarcoma, ABC, LCH.
+- **사진을 찾지 못한 질환**: greenstick 골절, pulled elbow, lymphoma, rhabdomyosarcoma, ABC, LCH(강의안 세 개에도 사진이 없음). 나머지는 아래 「강의안 사진으로 보충」에서 채움.
 - 뺀 사진: 사진만으로 구분이 어려운 증례(schwannoma·MPNST·liposarcoma 51/F·chondrosarcoma 33/F)와 이미 문항이 있는 증례.
 - 모의시험 구성(76문항·100점)은 그대로. 문제집 PDF는 다시 만들지 않음.
 - **골라 풀기**: 사진 진단 문항 95개의 해설 끝에 `[사진 진단 · 단원]` 표시를 붙여, 문제 검색에 「사진 진단」을 넣고 「검색된 95문항 모두 풀기」를 누르면 이 문항만 풀 수 있음(「사진 진단 소아 골절」처럼 단원까지 가능). 화면 코드 변화 없음. 원발암을 묻는 P325·P326과 치료·신경을 묻는 P151·P152는 뺌.
 - **정답 수정(P346)**: 7세 여아 팔꿈치 사진의 답을 Monteggia fracture-dislocation → **elbow dislocation**으로 고침. 2026 강의안(12/16) 슬라이드 제목이 「Elbow Dislocation 7/F」이고 26 학습부 08번에도 「Elbow dislocation case 7세 여아」로 적혀 있으며, 사진에 척골 골절이 없음.
+
+## 강의안 사진으로 보충 (2026-12-22 오후, 사용자 요청)
+
+drive-mcp의 쪽별 읽기(`get_pdf_pages`·`read_pdf_text`)로 조용진 교수님 2026 강의안 세 개(12/16 소아정형 2개, 12/22 17강)를 다시 읽어 사진 진단 문항 32개(`P391`~`P422`)와 17강 요약표 사진 28장을 더함.
+
+| 단원 | 전 | 추가 | 지금 | 더한 질환 |
+|---|---|---|---|---|
+| 근골격계 종양 | 33 | 18 | 51 | Ewing 2, chordoma, NOF, CMF, chondroblastoma, adamantinoma, Paget, osteoblastoma, desmoid, myositis ossificans, synovial sarcoma, schwannoma 2, multiple myeloma(skull), enchondroma, fibrous dysplasia 2 |
+| 소아 골절 | 24 | 8 | 32 | Salter-Harris III·V, cubitus varus(X-ray), femoral neck fracture와 AVN, tibial eminence fracture, physeal arrest, child abuse |
+| 소아 질환 | 8 | 4 | 12 | transient synovitis, osteomyelitis, femoral anteversion, internal tibial torsion |
+| 선천성 질환 | 20 | 2 | 22 | Erb's palsy, diplegia |
+| 골질환·병태생리 | 10 | 0 | 10 | |
+| 합계 | 95 | 32 | 127 | |
+
+- **그림뿐인 문항**: chondroblastoma, Erb's palsy, internal tibial torsion, child abuse, diplegia는 강의안에도 환자 사진 없이 그림만 있음.
+- **강의안에 없는 단서**(나이·검사값 등)는 전형적인 값으로 지문에 넣음. 강의안 증례의 나이·성별은 cubitus varus(5/M)와 physeal arrest(10/F)만 그대로 씀.
+- **진단이 엇갈리는 증례**: 허벅지 뒤 큰 덩이(148~157쪽)는 강의안에서 atypical lipoma 슬라이드 바로 뒤에 진단명 없이 나오고, 25 학습부는 myxoid liposarcoma로 적음. 문항으로 내지 않고 요약표 Lipoma 줄에 사진과 메모만 둠.
+- **125쪽**: 제목은 Lymphoma지만 사진은 punched-out skull(multiple myeloma)이라 myeloma 문항으로 씀.
+- 얼굴·수술 전 몸 사진과 환자 이름·번호·날짜가 보이는 쪽(소아 98~107쪽 SCFE 증례 등)은 쓰지 않음. 답이 적힌 글자는 지움.
+- 관련 개념 32문항 모두 연결. 모의시험 구성(76문항·100점)은 그대로. 문제집 PDF는 다시 만들지 않음.
