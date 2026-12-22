@@ -87,6 +87,44 @@ def wrap_dots(frag):
     return ''.join(p if p.startswith('<') else re.sub(r'(?<=\S)·(?=\S)', '·<wbr>', p) for p in re.split(r'(<[^>]*>)', frag))
 
 
+def img_size(path):
+    """JPEG·PNG 머리글에서 (너비, 높이). 읽지 못하면 None"""
+    b = path.read_bytes() if path.is_file() else b''
+    if b[:8] == b'\x89PNG\r\n\x1a\n':
+        return int.from_bytes(b[16:20], 'big'), int.from_bytes(b[20:24], 'big')
+    if b[:2] != b'\xff\xd8':
+        return None
+    i = 2
+    while i + 9 < len(b):
+        if b[i] != 0xFF:
+            return None
+        m = b[i + 1]
+        if m == 0xFF:  # 채움 바이트
+            i += 1
+        elif 0xC0 <= m <= 0xCF and m not in (0xC4, 0xC8, 0xCC):
+            return int.from_bytes(b[i + 7:i + 9], 'big'), int.from_bytes(b[i + 5:i + 7], 'big')
+        elif m == 0x01 or 0xD0 <= m <= 0xD8:
+            i += 2
+        else:
+            i += 2 + int.from_bytes(b[i + 2:i + 4], 'big')
+    return None
+
+
+def size_imgs(slug, frag):
+    """요약표 조각의 <img>에 원래 크기(width·height와 --iw·--ar)를 넣는다. 그림이 늦게 떠도 표 높이가 바뀌지 않아
+    스크롤이 튀지 않는다(2026-12-23). 조각 원본(data/)은 그대로 두고 summary-data.json에만 들어간다."""
+    def one(m):
+        tag = m.group(0)
+        src = re.search(r'\ssrc="([^"]+)"', tag)
+        wh = img_size(R / slug / html.unescape(src.group(1))) if src and not re.search(r'\swidth=', tag) else None
+        if not wh or not all(wh):
+            return tag
+        v = f'--iw:{wh[0]};--ar:{wh[0] / wh[1]:.4f}'
+        tag = re.sub(r'\sstyle="', f' style="{v};', tag, count=1) if ' style="' in tag else tag.replace('<img', f'<img style="{v}"', 1)
+        return tag.replace('<img', f'<img width="{wh[0]}" height="{wh[1]}"', 1)
+    return re.sub(r'<img\b[^>]*>', one, frag)
+
+
 def merge_summary_pdfs(slug, meta, summary):
     """요약자료 PDF 합치기: 과목 전체(파트 순서 교수님 → 총정리)를 <slug>/summary/all.pdf 한 파일로,
     교수님마다(표가 2개 이상일 때) <slug>/summary/prof-NN.pdf (NN: 파트 순서). 표가 1개면 그 표 PDF를 그대로 쓴다.
@@ -172,6 +210,15 @@ def build_subject(slug):
     pdf_link = f'<a class="pdf" href="{html.escape(pdf.name)}" download>문제집 PDF</a>' if pdf.exists() else ''
     sm = R / 'data' / slug / 'summary.json'  # 교수님별 요약자료 (선택, 과목 페이지 「요약자료」 탭 #summary)
     summary = json.loads(sm.read_text()) if sm.exists() else None
+    sver = None  # 요약자료 캐시 버전: 표 내용(그림 크기 포함)·화면 코드(src/summary.js)가 바뀌면 바뀐다
+    if summary:
+        sh = hashlib.sha1(sm.read_bytes() + (R / 'src/summary.js').read_bytes())
+        # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다 (교수님별 items + 총정리 total)
+        for it in [i for pr in summary.get('profs', []) for i in pr.get('items', [])] + summary.get('total', []):
+            if it.get('html'):
+                it['body'] = size_imgs(slug, wrap_dots((R / 'data' / slug / it['html']).read_text()))
+                sh.update(it['body'].encode())
+        sver = sh.hexdigest()[:8]
     if summary and (any(p.get('items') for p in summary.get('profs', [])) or summary.get('total')):
         pdf_link = '<a href="#summary" data-v="summary">요약자료</a>' + pdf_link  # 요약자료 탭(#summary, 열 때 summary-data.json을 불러옴)
     for ex in meta.get('extra_pdfs', []):  # 추가 PDF(예: 주관식 예상 문제집) — <slug>/extra/ 에 둔다(pdf.py가 <slug>/*.pdf를 지우므로)
@@ -187,7 +234,7 @@ def build_subject(slug):
     if not cver and (R / slug / 'concepts.json').exists():
         (R / slug / 'concepts.json').unlink()
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes() + b''.join(f.read_bytes() for f in sorted((R / 'data' / slug / 'summary').glob('*.html')))).hexdigest()[:8] if summary else None, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': sver, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
@@ -198,10 +245,6 @@ def build_subject(slug):
     (R / slug / 'index.html').write_text(theme(page))
     sp = R / slug / 'summary.html'
     if summary:
-        # 표 조각(HTML)은 data/<slug>/summary/에 두고 페이지에 그대로 넣는다 (교수님별 items + 총정리 total)
-        for it in [i for pr in summary.get('profs', []) for i in pr.get('items', [])] + summary.get('total', []):
-            if it.get('html'):
-                it['body'] = wrap_dots((R / 'data' / slug / it['html']).read_text())
         summary['merged'] = merge_summary_pdfs(slug, meta, summary)  # 표 PDF 합본(전체·교수님별) 받기 버튼
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary}, ensure_ascii=False)
         (R / slug / 'summary-data.json').write_text(sdata)

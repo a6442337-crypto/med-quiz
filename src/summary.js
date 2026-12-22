@@ -68,9 +68,12 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table.total tr.grp td{background:var(--cE3E9F3,#e3e9f3);color:var(--c2F4A6D,#2f4a6d);font-weight:800;font-size:13.5px}
 :is(#smv,#zv) .sheet table.total td.pt{background:var(--cFFF8EC,#fff8ec)}
 :is(#smv,#zv) .sheet table.total td figure{margin:6px 0 0}
-:is(#smv,#zv) .sheet table.total td figure img{max-height:110px;width:auto;max-width:100%}
+:is(#smv,#zv) .sheet table.total td figure img{max-height:var(--mh);width:auto;max-width:100%}
+/* 그림을 불러오기 전에도 자리가 잡히게 너비를 비율(--ar)·원래 너비(--iw)로 미리 계산한다(build.py size_imgs) */
+:is(#smv,#zv) .sheet table.total td figure img[width]{width:min(100%,calc(var(--iw)*1px + 2px),calc((var(--mh) - 2px)*var(--ar) + 2px))}
+:is(#smv,#zv) .sheet table.total{--mh:110px}
 :is(#smv,#zv) .sheet table.total tr{break-inside:avoid}
-:is(#smv,#zv) .sheet table.flow td figure img{max-height:130px}
+:is(#smv,#zv) .sheet table.flow{--mh:130px}
 :is(#smv,#zv) .sheet table.total td figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
 /* 총정리표 중 table.flow: 좁은 화면에서 줄여 보여 주지 않고 한 줄을 카드처럼 세로로 편다(td data-l = 칸 이름) */
 @media(max-width:700px){
@@ -83,7 +86,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table.flow tr.grp td{background:var(--cE3E9F3,#e3e9f3);padding:8px 10px;font-size:15px}
 :is(#smv,#zv) .sheet table.flow tr td.pt{background:var(--cFFF8EC,#fff8ec);margin:3px 0;padding:5px 10px}
 :is(#smv,#zv) .sheet table.flow td.emp{display:none}
-:is(#smv,#zv) .sheet table.flow td figure img{max-height:240px}
+:is(#smv,#zv) .sheet table.flow{--mh:240px}
 :is(#smv,#zv) .sheet table.flow td[data-l]::before{content:attr(data-l);display:inline-block;margin-right:6px;font-size:11.5px;font-weight:700;color:var(--mute)}
 }
 #smv .sm+.sm{margin-top:14px}
@@ -171,20 +174,30 @@ ${profs.length?profs.map(p=>{const it=byP[p].items;return `<details><summary>${e
 ${profDl(p)}${it.map(fig).join('')}</details>`}).join(''):'<div class="empty">아직 올라온 요약자료가 없습니다.</div>'}</div>`
 +((S.total||[]).length?`<div class="panel sm"><h2>총정리 요약자료</h2><div class="src">${esc(S.total_note||'과목 전체를 한 표로 모은 시험 직전용 정리표입니다.')}</div>${totDl}
 ${S.total.map(x=>`<details><summary>${esc(x.title)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</summary>${fig(x)}</details>`).join('')}</div>`:'');
-/* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ── */
+/* ── 표 맞춤: 화면이 표의 원래 너비(표 min-width, 기본 900px)보다 좁으면 그 너비로 그린 뒤 비율대로 줄인다 ──
+   이미 맞춰 둔 표를 원래 크기로 풀었다가 다시 재면 안 된다: 그 순간 문서 높이가 크게 바뀌어 읽던 위치가 튀거나 맨 아래로 간다(2026-12-23).
+   inner의 높이는 transform·sheet 높이와 상관없이 잴 수 있으니, 바뀐 값만 덮어쓴다. */
 const designW=t=>{const m=parseFloat(getComputedStyle(t).minWidth);return m>0?m:900};
-function fitAll(){root.querySelectorAll('.sheet').forEach(sh=>{
- const inner=sh.firstElementChild,t=inner.querySelector('table');if(!t)return;
- inner.style.width='';inner.style.transform='';sh.style.height='';
- const W=designW(t),cw=sh.clientWidth;
- if(!cw||cw>=W){sh.classList.remove('fit');return}
- const k=cw/W;inner.style.width=W+'px';inner.style.transform=`scale(${k})`;
- sh.style.height=Math.ceil(inner.offsetHeight*k)+'px';sh.classList.add('fit');sh.dataset.k=k});}
-let rt;const onR=()=>{if(!root.isConnected){removeEventListener('resize',onR);return}clearTimeout(rt);rt=setTimeout(fitAll,120)};addEventListener('resize',onR);
-root.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',fitAll));
-root.querySelectorAll('.sheet img').forEach(i=>{if(!i.complete)i.addEventListener('load',fitAll,{once:true})});
-fitAll();
-
+const put=(el,k,v)=>{if(el.style[k]!==v)el.style[k]=v};
+function fit(list){
+ const on=[];
+ for(const sh of list){const inner=sh.firstElementChild,t=inner&&inner.querySelector('table');if(!t)continue;
+  const cw=sh.clientWidth;if(!cw)continue; /* 접혀 있어 너비가 없으면 그대로 둔다(펼칠 때 맞춘다) */
+  const W=designW(t);
+  if(cw>=W){if(sh.classList.contains('fit')){sh.classList.remove('fit');inner.style.width='';inner.style.transform='';sh.style.height=''}continue}
+  on.push([sh,inner,W,cw/W])}
+ for(const [sh,inner,W] of on){put(inner,'width',W+'px');sh.classList.add('fit')}
+ const hs=on.map(([,inner,,k])=>Math.ceil(inner.offsetHeight*k)+'px');
+ on.forEach(([sh,inner,,k],i)=>{put(inner,'transform',`scale(${k})`);put(sh,'height',hs[i]);sh.dataset.k=k});}
+const sheets=el=>[...el.querySelectorAll('.sheet')];
+/* 너비가 바뀔 때만 다시 맞춘다. 휴대폰은 스크롤로 주소창이 접히고 펴질 때마다 높이만 바뀌므로 무시한다 */
+let lastW=root.clientWidth;
+const onR=()=>{if(!root.isConnected){removeEventListener('resize',onR);return}const w=root.clientWidth;if(w&&w!==lastW){lastW=w;fit(sheets(root))}};
+addEventListener('resize',onR);
+root.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)fit(sheets(d));onR()}));
+/* 그림 자리는 build.py가 넣은 width·height로 미리 잡혀 있다. 크기를 모르는 그림만 불러온 뒤 그 표 하나를 다시 잰다 */
+root.querySelectorAll('.sheet img').forEach(i=>{if(!i.complete)i.addEventListener('load',()=>fit([i.closest('.sheet')]),{once:true})});
+fit(sheets(root));
 
 /* 맞춤 상태의 표를 누르면 크게 보기 */
 const openZ=initZ();root.addEventListener('click',e=>{const sh=e.target.closest('.sheet');if(!sh)return;
