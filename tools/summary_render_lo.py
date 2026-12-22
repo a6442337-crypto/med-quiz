@@ -13,6 +13,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 FONT = 'Noto Sans CJK KR'
 W_PX = 1272                  # summary_render.js 화면 폭
+IMG_H = {}                    # 사진 높이 상한을 따로 준 사진(img data-h)
 PT = 842.0 / W_PX            # CSS px → pt (A4 가로 폭에 맞춰 줄임)
 PW, PH = 842.0, 595.5        # A4 가로(pt)
 MX, MY = 16 * PT, 14 * PT    # .wrap padding
@@ -96,6 +97,8 @@ class Parse(HTMLParser):
             s.fig = [None, '']
         elif t == 'img' and s.fig is not None:
             s.fig[0] = a.get('src')
+            if a.get('data-h', '').isdigit():
+                IMG_H[a.get('src')] = int(a['data-h'])   # 표마다 사진 높이 상한(px)을 따로 줄 때
         elif t == 'figcaption':
             s.in_cap = True
         elif t == 'b':
@@ -282,7 +285,7 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
                     if src and f.exists():
                         from PIL import Image
                         iw, ih = Image.open(f).size
-                        sc = min(cw / iw, 110 * PT / ih)
+                        sc = min(cw / iw, IMG_H.get(src, 110) * PT / ih)
                         gst = d.style('graphic', '<style:graphic-properties style:wrap="none" style:vertical-pos="top" style:vertical-rel="baseline" fo:border="none" fo:padding="0pt" draw:stroke="none" draw:fill="none"/>')
                         ps.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}"><draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{iw * sc:.2f}pt" svg:height="{ih * sc:.2f}pt" draw:z-index="0"><draw:image><office:binary-data>{base64.b64encode(f.read_bytes()).decode()}</office:binary-data></draw:image></draw:frame></text:p>')
                     if cap.strip():
