@@ -70,6 +70,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table.total td figure{margin:6px 0 0}
 :is(#smv,#zv) .sheet table.total td figure img{max-height:110px;width:auto;max-width:100%}
 :is(#smv,#zv) .sheet table.total tr{break-inside:avoid}
+:is(#smv,#zv) .sheet table.flow td figure img{max-height:130px}
 :is(#smv,#zv) .sheet table.total td figcaption{font-size:10.5px;font-weight:400;margin-top:2px}
 /* 총정리표 중 table.flow: 좁은 화면에서 줄여 보여 주지 않고 한 줄을 카드처럼 세로로 편다(td data-l = 칸 이름) */
 @media(max-width:700px){
@@ -82,6 +83,7 @@ body.zv-open{overflow:hidden}
 :is(#smv,#zv) .sheet table.flow tr.grp td{background:var(--cE3E9F3,#e3e9f3);padding:8px 10px;font-size:15px}
 :is(#smv,#zv) .sheet table.flow tr td.pt{background:var(--cFFF8EC,#fff8ec);margin:3px 0;padding:5px 10px}
 :is(#smv,#zv) .sheet table.flow td.emp{display:none}
+:is(#smv,#zv) .sheet table.flow td figure img{max-height:240px}
 :is(#smv,#zv) .sheet table.flow td[data-l]::before{content:attr(data-l);display:inline-block;margin-right:6px;font-size:11.5px;font-weight:700;color:var(--mute)}
 }
 #smv .sm+.sm{margin-top:14px}
