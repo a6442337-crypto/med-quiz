@@ -18353,20 +18353,26 @@
   "lv": "minor",
   "pred": true,
   "t": "s",
-  "stem": "<div>7세 여아가 넘어져 팔꿈치가 아프다. 붉은 선은 radius 축이다. 다음 사진을 보고 진단은? <span class=\"small\">(영어로 쓸 때는 소문자, 약자 가능)</span></div>",
+  "stem": "<div>7세 여아가 넘어져 팔꿈치가 아프다. 붉은 선은 radius 축이다. 뼈가 부러진 곳은 보이지 않는다. 다음 사진을 보고 진단은? <span class=\"small\">(영어로 쓸 때는 소문자, 약자 가능)</span></div>",
   "o": [],
   "a": -1,
-  "A": "Monteggia fracture-dislocation",
+  "A": "elbow dislocation (팔꿈치 탈구)",
   "acc": [
-   "monteggia",
-   "몬테지아",
-   "몬테기아"
+   "elbowdislocation",
+   "elbowdx",
+   "dislocationofelbow",
+   "dislocationoftheelbow",
+   "팔꿈치탈구",
+   "팔꿈치관절탈구",
+   "주관절탈구",
+   "radialheaddislocation",
+   "요골두탈구"
   ],
-  "E": "사진: ulna가 휘거나 부러지고, radius 축을 이은 선이 capitellum을 지나지 않는다(radial head dislocation). 어떤 view에서든 이 선은 capitellum을 지나야 한다(22Pま). radial(posterior interosseous) nerve를 확인하고, ulna 길이를 회복해야 radial head가 들어간다. 감별: 뼈가 정상이면 pulled elbow. 출처: 26 학습부 08번. [사진 진단 · 소아 골절]",
+  "E": "사진: radius와 ulna는 부러지지 않았는데 팔꿈치 관절이 어긋났고, radius 축을 이은 선이 capitellum을 지나지 않는다. 어떤 view에서든 이 선은 capitellum을 지나야 하고, 안 지나면 radial head가 빠진 것이다(22Pま). 도수 정복 뒤 선을 다시 그어 capitellum을 지나는지 확인한다. 감별: Monteggia 골절-탈구는 ulna shaft 골절(또는 휘어짐)이 함께 있고, pulled elbow는 X-ray가 정상이다. 강의안 제목도 Elbow Dislocation 7/F. 출처: 26 학습부 08번, 2026 강의안(12/16). [사진 진단 · 소아 골절]",
   "B": "26 학습부 08번(검안) · 소아정형외과학",
-  "N": "주관식 예상 · 사진 보고 진단 · 26 학습부 08번 증례 사진 · 같은 질환: 기출 2025 #36·2023 #44",
+  "N": "주관식 예상 · 사진 보고 진단 · 26 학습부 08번 증례 사진 · 12/22 정답 수정(전에는 Monteggia로 잘못 적음)",
   "img": [
-   "figs/px-monteggia.jpg"
+   "figs/px-elbowdx.jpg"
   ],
   "v": true,
   "ok": true,
