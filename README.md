@@ -24,7 +24,7 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
 
 `data/<slug>/meta.json`
 ```json
-{"slug":"neuro","name":"신경계학","title":"신경계학 최근 5개년 기출 문제집","years":[2025,2023,2022,2021,2020],
+{"slug":"neuro","name":"신경계학","title":"신경계학 최근 6개년 기출 문제집","years":[2026,2025,2023,2022,2021,2020],
  "missing_years":[2024],"verified":false,"basis":2026,"exam":"2026-11-30","updated":"2026-11-16",
  "ch":[{"id":0,"title":"Ⅰ. …","prof":"안지예","mode":"minor","why":"판단 근거"}],"notes":["PDF 일러두기"]}
 ```
