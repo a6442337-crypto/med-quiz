@@ -1,0 +1,4328 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "25-43": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#손상 기전 · 병력"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#손상 기전 · 병력"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-ligament#MCL · LCL"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "kim-knee-ligament#반월연골판·슬개골",
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#손상 기전 · 병력"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "kim-knee-ligament#반월연골판·슬개골",
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "kim-knee-ligament#반월연골판·슬개골",
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL",
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "kim-knee-meniscus#박리성 골연골염(OCD)"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "kim-knee-meniscus#손상 기전 · 병력"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "kim-knee-meniscus#인대 신체검사 ⭐",
+    "kim-knee-ligament#ACL 파열 ⭐"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "kim-knee-meniscus#슬관절 변형 ⭐"
+   ]
+  },
+  "25-50": {
+   "r": [
+    "kim-knee-meniscus#반월연골판 파열",
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "kim-knee-meniscus#손상 기전 · 병력"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "kim-knee-meniscus#반월연골판 파열",
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "kim-knee-meniscus#반월연골판 파열",
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "kim-knee-meniscus#소아 생리적 정렬 ⭐"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "kim-knee-meniscus#박리성 골연골염(OCD)"
+   ]
+  },
+  "22-41": {
+   "r": [
+    "kim-knee-meniscus#Bucket handle tear"
+   ]
+  },
+  "25-28": {
+   "r": [],
+   "n": "- 양성: 정상 세포와 비슷(well differentiated), 천천히 자라고 분열상이 적으며 피막에 싸여 밀어내듯 자람\n- 악성: 역형성(anaplastic), 빨리 자라고 분열상이 많으며 주변을 침윤",
+   "nb": "25 학습부(작년 검안본) · 근골격계 종양"
+  },
+  "25-29": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "cho-tumor#검사 순서",
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "cho-tumor#만성 골수염 감별",
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "cho-tumor#만성 골수염 감별",
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "cho-peds-congenital#Monteggia 골절-탈구"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "cho-peds-congenital#Monteggia 골절-탈구"
+   ]
+  },
+  "23-46": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "cho-peds-congenital#소아 근골격계 특징 ⭐"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "cho-peds-congenital#소아 근골격계 특징 ⭐"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "cho-peds-congenital#소아 근골격계 특징 ⭐"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "22-29": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "23-74": {
+   "r": [],
+   "n": "- 연골무형성증: 왜소증의 가장 흔한 형태, 상염색체 우성, FGFR-3 돌연변이로 연골내 골화가 억제됨\n- 큰 두개골·튀어나온 이마·납작한 콧잔등, 팔다리 근위부가 짧은 지근형 단신, 삼지창 손\n- 지능은 정상 · 대후두공이 좁아 척수가 눌리면 호흡 장애·급사 가능",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "23-37": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "23-73": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐",
+    "cho-hip#대퇴골두 혈행 ⭐"
+   ],
+   "n": "- 대시보드 손상: 무릎이 부딪힌 힘이 골두를 뒤로 밀어 고관절 후방 탈구와 비구 후벽 골절을 만듦\n- 후벽 골절: 비구 골절 중 가장 흔하고(25%), 후방 탈구·좌골신경 손상을 흔히 동반\n- 대퇴 골두 골절도 대부분 후방 탈구와 함께 생기며 약 85%가 계기판 손상",
+   "nb": "26 학습부 14번(검안) · 고관절 질환과 골반·대퇴 외상"
+  },
+  "22-25": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "25-75": {
+   "r": [
+    "chun-craniofacial#두개골 조기유합증 ⭐"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "chun-craniofacial#Crouzon / Apert"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "chun-craniofacial#두개안면열 번호"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "chun-craniofacial#성장 시기 · 수술 연령 ⭐"
+   ]
+  },
+  "23-52": {
+   "r": [
+    "chun-craniofacial#두개골 조기유합증 ⭐"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "chun-craniofacial#Crouzon / Apert",
+    "chun-craniofacial#안와기형(hypertelorism)"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "chun-craniofacial#두개골 조기유합증 ⭐"
+   ]
+  },
+  "22-32": {
+   "r": [
+    "chun-craniofacial#Crouzon / Apert"
+   ]
+  },
+  "22-33": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "choi-cleft-palate#수술 시기 ⭐"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐",
+    "jung-bone-scan#민감도·특이도 ⭐"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐",
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "23-47": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "23-48": {
+   "r": [
+    "jung-bone-scan#뼈 밖 섭취·정상 변이"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "jung-bone-scan#뼈 밖 섭취·정상 변이"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐",
+    "jung-bone-scan#한계·PET"
+   ]
+  },
+  "20-46": {
+   "r": [
+    "jung-bone-scan#민감도·특이도 ⭐",
+    "jung-bone-scan#원리·Tc-99m HDP ⭐"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "23-22": {
+   "r": [],
+   "n": "- 지방 색전증: 대퇴·경골 등 장관골, 다발성 골절 뒤 2~3일에 호흡곤란·빈맥·고열\n- 불안·의식 혼탁, 목·겨드랑이·결막의 점상출혈, 혈압은 정상\n- PaO2 60 mmHg 이하(가장 중요한 검사), 흉부 X-ray 눈보라 모양 침윤\n- 치료: 산소 공급(PaO2 70 mmHg 이상 유지)과 수액",
+   "nb": "26 학습부 06번(검안) · 근골격계 외상 개론"
+  },
+  "23-24": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "22-47": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "21-49": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "23-67": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "lee-trauma-basics#부목 · 석고 ⭐"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "lee-trauma-basics#부목 · 석고 ⭐",
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "lee-trauma-basics#부목 · 석고 ⭐"
+   ]
+  },
+  "22-50": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "25-53": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "lee-trauma-basics#방사선 원칙 ⭐ · 강의 18·19"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "25-60": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "22-43": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "22-48": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "25-61": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "25-62": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "23-68": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐",
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "choi-cleft-palate#수유·중이염"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "23-49": {
+   "r": [
+    "choi-cleft-palate#점막하 구개열 ⭐"
+   ]
+  },
+  "25-70": {
+   "r": [
+    "cho-infection-arthritis#급성 혈행성 골수염 ⭐"
+   ]
+  },
+  "25-71": {
+   "r": [
+    "cho-infection-arthritis#골다공증",
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "cho-infection-arthritis#신경병성(Charcot) 관절 ⭐"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "cho-infection-arthritis#골다공증"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "cho-infection-arthritis#급성 혈행성 골수염 ⭐"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "cho-infection-arthritis#골다공증",
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "cho-infection-arthritis#골다공증"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "cho-hip#Perthes병"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "cho-infection-arthritis#골다공증"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "cho-hip#대퇴골두 혈행 ⭐"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "cho-hip#일과성 활액막염",
+    "cho-infection-arthritis#세균성 관절염 ⭐"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "cho-hip#대퇴경부 골절"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "cho-hip#대퇴경부 골절"
+   ]
+  },
+  "23-69": {
+   "r": [
+    "cho-hip#대퇴골두 혈행 ⭐"
+   ]
+  },
+  "20-12": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "20-21": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "20-24": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "20-32": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "son-nerve-vascular#뇌성마비"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "son-nerve-vascular#골든타임 ⭐"
+   ]
+  },
+  "22-56": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐"
+   ]
+  },
+  "22-57": {
+   "r": [],
+   "n": "- 연골무형성증: 왜소증의 가장 흔한 형태, 상염색체 우성, FGFR-3 돌연변이로 연골내 골화가 억제됨\n- 큰 두개골·튀어나온 이마·납작한 콧잔등, 팔다리 근위부가 짧은 지근형 단신, 삼지창 손\n- 지능은 정상 · 대후두공이 좁아 척수가 눌리면 호흡 장애·급사 가능",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "22-58": {
+   "r": [
+    "cho-infection-arthritis#골다공증"
+   ],
+   "n": "- 골다공증성 골절 호발 부위: 척추 압박골절(가장 흔함) → 대퇴 경부 → 요골 원위부 → 상완골 근위부",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "25-09": {
+   "r": [
+    "son-spine#해부 · Double S line ⭐"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "son-spine#특발성 척추측만증 ⭐"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "son-spine#요추 추간판 탈출증 ⭐"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "son-spine#척추관 협착증"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "son-spine#척추의 신경 ⭐"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "23-06": {
+   "r": [
+    "son-spine#요추 추간판 탈출증 ⭐"
+   ]
+  },
+  "22-51": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "22-52": {
+   "r": [
+    "son-spine#해부 · Double S line ⭐"
+   ]
+  },
+  "22-53": {
+   "r": [
+    "son-spine#특발성 척추측만증 ⭐"
+   ]
+  },
+  "22-54": {
+   "r": [
+    "son-spine#척추분리증 · 전방전위증"
+   ]
+  },
+  "22-55": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "son-spine#경추 척수증 vs 신경근증 ⭐"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "son-spine#척추분리증 · 전방전위증"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "23-62": {
+   "r": [
+    "son-spine#해부 · Double S line ⭐"
+   ]
+  },
+  "22-60": {
+   "r": [
+    "cho-infection-arthritis#골다공증"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "park-upper-limb#석회성 건염"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "park-upper-limb#동결견"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "park-upper-limb#석회성 건염"
+   ]
+  },
+  "23-59": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "23-60": {
+   "r": [
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "park-upper-limb#석회성 건염"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "lee-sports#팀 주치의"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "lee-sports#좌골결절 견열골절"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "25-03": {
+   "r": [],
+   "n": "- 필론 골절: 고에너지 축성 압박으로 거골이 치고 올라가 경골 원위 관절면이 분쇄됨(정면충돌·낙상)\n- 연부조직 손상을 동반하고 치료하기 매우 어려움\n- 바로 수술하지 않고 연부조직이 회복될 때까지 기다림\n- 발목 골절은 회전 손상, 필론은 축성 압박이라는 점이 다름",
+   "nb": "26 학습부 15번(초안) · 하지의 외상"
+  },
+  "25-04": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "lee-lower-limb#리스프랑 손상"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "lee-lower-limb#종골 골절"
+   ]
+  },
+  "23-08": {
+   "r": [],
+   "n": "- 필론 골절: 고에너지 축성 압박으로 거골이 치고 올라가 경골 원위 관절면이 분쇄됨(정면충돌·낙상)\n- 연부조직 손상을 동반하고 치료하기 매우 어려움\n- 바로 수술하지 않고 연부조직이 회복될 때까지 기다림\n- 발목 골절은 회전 손상, 필론은 축성 압박이라는 점이 다름",
+   "nb": "26 학습부 15번(초안) · 하지의 외상"
+  },
+  "23-10": {
+   "r": [
+    "lee-lower-limb#종골 골절"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "lee-sports#발목 외측 염좌 ⭐"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "lee-sports#발목 외측 염좌 ⭐"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "lee-sports#발목 외측 염좌 ⭐"
+   ]
+  },
+  "22-11": {
+   "r": [],
+   "n": "- 필론 골절: 고에너지 축성 압박으로 거골이 치고 올라가 경골 원위 관절면이 분쇄됨(정면충돌·낙상)\n- 연부조직 손상을 동반하고 치료하기 매우 어려움\n- 바로 수술하지 않고 연부조직이 회복될 때까지 기다림\n- 발목 골절은 회전 손상, 필론은 축성 압박이라는 점이 다름",
+   "nb": "26 학습부 15번(초안) · 하지의 외상"
+  },
+  "22-12": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "lee-lower-limb#종골 골절"
+   ]
+  },
+  "21-20": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "20-17": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "20-18": {
+   "r": [
+    "lee-lower-limb#종골 골절"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "lee-lower-limb#발목 골절"
+   ]
+  },
+  "23-63": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "V01": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL"
+   ]
+  },
+  "V02": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "V03": {
+   "r": [
+    "kim-knee-meniscus#소아 생리적 정렬 ⭐"
+   ]
+  },
+  "V04": {
+   "r": [
+    "kim-knee-meniscus#반월연골판 파열",
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "V05": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "V06": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "V07": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "V08": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "V09": {
+   "r": [
+    "chun-craniofacial#두개안면열 번호"
+   ]
+  },
+  "V10": {
+   "r": [
+    "chun-craniofacial#Crouzon / Apert"
+   ]
+  },
+  "V11": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐",
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "V12": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐"
+   ]
+  },
+  "V13": {
+   "r": [
+    "lee-trauma-basics#방사선 원칙 ⭐ · 강의 18·19"
+   ]
+  },
+  "V14": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18·19"
+   ]
+  },
+  "V15": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "V16": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "V17": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "V18": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐",
+    "cho-hip#Perthes병"
+   ]
+  },
+  "V19": {
+   "r": [
+    "cho-infection-arthritis#신경병성(Charcot) 관절 ⭐"
+   ]
+  },
+  "V20": {
+   "r": [
+    "cho-infection-arthritis#세균성 관절염 ⭐",
+    "cho-hip#일과성 활액막염"
+   ]
+  },
+  "V21": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "V22": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "V23": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐"
+   ]
+  },
+  "V24": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "V25": {
+   "r": [
+    "lee-sports#발목 외측 염좌 ⭐"
+   ]
+  },
+  "V26": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "V27": {
+   "r": [
+    "lee-lower-limb#거골 골절 ⭐"
+   ]
+  },
+  "V28": {
+   "r": [
+    "lee-lower-limb#리스프랑 손상"
+   ]
+  },
+  "T01-01": {
+   "r": [
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "T01-02": {
+   "r": [
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "T01-03": {
+   "r": [
+    "kim-knee-ligament#슬부 병변 증상·징후 ⭐"
+   ]
+  },
+  "T01-04": {
+   "r": [
+    "kim-knee-ligament#슬부 병변 증상·징후 ⭐"
+   ]
+  },
+  "T01-05": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL"
+   ]
+  },
+  "T01-06": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "T01-07": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐"
+   ]
+  },
+  "T01-08": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐",
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "T01-09": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "T01-10": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "T01-11": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐",
+    "kim-knee-meniscus#반월연골판 파열"
+   ]
+  },
+  "T01-12": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐",
+    "kim-knee-meniscus#반월연골판 파열"
+   ]
+  },
+  "T01-13": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "T01-14": {
+   "r": [
+    "kim-knee-meniscus#반월연골판 파열",
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "T01-15": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "T01-16": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "T02-01": {
+   "r": [
+    "kim-knee-meniscus#Bipartite patella ⭐"
+   ]
+  },
+  "T02-02": {
+   "r": [
+    "kim-knee-meniscus#Bipartite patella ⭐"
+   ]
+  },
+  "T02-03": {
+   "r": [
+    "kim-knee-meniscus#슬관절 변형 ⭐"
+   ]
+  },
+  "T02-04": {
+   "r": [
+    "kim-knee-meniscus#슬관절 변형 ⭐"
+   ]
+  },
+  "T02-05": {
+   "r": [
+    "kim-knee-meniscus#소아 생리적 정렬 ⭐"
+   ]
+  },
+  "T02-06": {
+   "r": [
+    "kim-knee-meniscus#소아 생리적 정렬 ⭐"
+   ]
+  },
+  "T02-07": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "T02-08": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "T02-09": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "T02-10": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "T02-11": {
+   "r": [
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "T02-12": {
+   "r": [
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "T02-13": {
+   "r": [
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "T02-14": {
+   "r": [
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "T03-01": {
+   "r": [
+    "cho-osteoporosis#위험도별 치료 ⭐",
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "T03-02": {
+   "r": [
+    "cho-osteoporosis#위험도별 치료 ⭐"
+   ]
+  },
+  "T03-03": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "T03-04": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "T03-05": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "T03-06": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "T03-07": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절",
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "T03-08": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절",
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "T03-09": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "T03-10": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "T03-11": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "T03-12": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "T03-13": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "T03-14": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "T03-15": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "T03-16": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "T04-01": {
+   "r": [
+    "chun-craniofacial#두개골 조기유합증 ⭐"
+   ]
+  },
+  "T04-02": {
+   "r": [
+    "chun-craniofacial#두개골 조기유합증 ⭐"
+   ]
+  },
+  "T04-03": {
+   "r": [
+    "chun-craniofacial#안와기형(hypertelorism)"
+   ]
+  },
+  "T04-04": {
+   "r": [
+    "chun-craniofacial#안와기형(hypertelorism)"
+   ]
+  },
+  "T04-05": {
+   "r": [
+    "chun-craniofacial#두개안면열 번호"
+   ]
+  },
+  "T04-06": {
+   "r": [
+    "chun-craniofacial#두개안면열 번호",
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-07": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "T04-08": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "T04-09": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "T04-10": {
+   "r": [
+    "chun-craniofacial#계측 · 하악 돌출증"
+   ]
+  },
+  "T04-11": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-12": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-13": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-14": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-15": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T04-16": {
+   "r": [
+    "chun-craniofacial#두개안면왜소증 vs Treacher-Collins"
+   ]
+  },
+  "T05-01": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐"
+   ]
+  },
+  "T05-02": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐"
+   ]
+  },
+  "T05-03": {
+   "r": [
+    "jung-bone-scan#민감도·특이도 ⭐"
+   ]
+  },
+  "T05-04": {
+   "r": [
+    "jung-bone-scan#민감도·특이도 ⭐"
+   ]
+  },
+  "T05-05": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "T05-06": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "T05-07": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "T05-08": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "T05-09": {
+   "r": [
+    "jung-bone-scan#정상화까지 ⭐"
+   ]
+  },
+  "T05-10": {
+   "r": [
+    "jung-bone-scan#정상화까지 ⭐",
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "T05-11": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "T05-12": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐",
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "T05-13": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "T05-14": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "T05-15": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "T05-16": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "T06-01": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "T06-02": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "T06-03": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "T06-04": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "T06-05": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "T06-06": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "T06-07": {
+   "r": [
+    "lee-trauma-basics#치료 원칙 · 연부조직 치유"
+   ]
+  },
+  "T06-08": {
+   "r": [
+    "lee-trauma-basics#치료 원칙 · 연부조직 치유"
+   ]
+  },
+  "T06-09": {
+   "r": [
+    "lee-trauma-basics#부목 · 석고 ⭐"
+   ]
+  },
+  "T06-10": {
+   "r": [
+    "lee-trauma-basics#부목 · 석고 ⭐"
+   ]
+  },
+  "T06-11": {
+   "r": [
+    "lee-trauma-basics#골 구조 · 성장 · 생역학"
+   ]
+  },
+  "T06-12": {
+   "r": [
+    "lee-trauma-basics#골 구조 · 성장 · 생역학"
+   ]
+  },
+  "T06-13": {
+   "r": [
+    "lee-trauma-basics#골 구조 · 성장 · 생역학"
+   ]
+  },
+  "T06-14": {
+   "r": [
+    "lee-trauma-basics#골 구조 · 성장 · 생역학"
+   ]
+  },
+  "T06-15": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "T06-16": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "T07-01": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "T07-02": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "T07-03": {
+   "r": [
+    "choi-cleft-palate#혈액 공급 ⭐"
+   ]
+  },
+  "T07-04": {
+   "r": [
+    "choi-cleft-palate#혈액 공급 ⭐"
+   ]
+  },
+  "T07-05": {
+   "r": [
+    "choi-cleft-palate#혈액 공급 ⭐"
+   ]
+  },
+  "T07-06": {
+   "r": [
+    "choi-cleft-palate#혈액 공급 ⭐"
+   ]
+  },
+  "T07-07": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "T07-08": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "T07-09": {
+   "r": [
+    "choi-cleft-palate#점막하 구개열 ⭐"
+   ]
+  },
+  "T07-10": {
+   "r": [
+    "choi-cleft-palate#점막하 구개열 ⭐"
+   ]
+  },
+  "T07-11": {
+   "r": [
+    "choi-cleft-palate#수유·중이염"
+   ]
+  },
+  "T07-12": {
+   "r": [
+    "choi-cleft-palate#수유·중이염"
+   ]
+  },
+  "T07-13": {
+   "r": [
+    "choi-cleft-palate#수술 시기 ⭐"
+   ]
+  },
+  "T07-14": {
+   "r": [
+    "choi-cleft-palate#수술 시기 ⭐"
+   ]
+  },
+  "T07-15": {
+   "r": [
+    "choi-cleft-palate#수술 시기 ⭐"
+   ]
+  },
+  "T07-16": {
+   "r": [
+    "choi-cleft-palate#수술 시기 ⭐"
+   ]
+  },
+  "T08-01": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "T08-02": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "T08-03": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "T08-04": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "T08-05": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "T08-06": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "T08-07": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "T08-08": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "T08-09": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "T08-10": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "T08-11": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "T08-12": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "T08-13": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "T08-14": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "T08-15": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "T08-16": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "T09-01": {
+   "r": [
+    "cho-infection-arthritis#관절염 총론 · 활액 분석 ⭐"
+   ]
+  },
+  "T09-02": {
+   "r": [
+    "cho-infection-arthritis#관절염 총론 · 활액 분석 ⭐",
+    "cho-infection-arthritis#류마티스 관절염"
+   ]
+  },
+  "T09-03": {
+   "r": [
+    "cho-infection-arthritis#화농성 vs 결핵성 척추염 ⭐"
+   ]
+  },
+  "T09-04": {
+   "r": [
+    "cho-infection-arthritis#화농성 vs 결핵성 척추염 ⭐"
+   ]
+  },
+  "T09-05": {
+   "r": [
+    "cho-infection-arthritis#건선 · 반응성 · IBD 관절염"
+   ]
+  },
+  "T09-06": {
+   "r": [
+    "cho-infection-arthritis#건선 · 반응성 · IBD 관절염"
+   ]
+  },
+  "T09-07": {
+   "r": [
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "T09-08": {
+   "r": [
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "T09-09": {
+   "r": [
+    "cho-infection-arthritis#류마티스 관절염"
+   ]
+  },
+  "T09-10": {
+   "r": [
+    "cho-infection-arthritis#류마티스 관절염"
+   ]
+  },
+  "T09-11": {
+   "r": [
+    "cho-infection-arthritis#세균성 관절염 ⭐"
+   ]
+  },
+  "T09-12": {
+   "r": [
+    "cho-infection-arthritis#세균성 관절염 ⭐"
+   ]
+  },
+  "T09-13": {
+   "r": [
+    "cho-hip#일과성 활액막염",
+    "cho-infection-arthritis#세균성 관절염 ⭐"
+   ]
+  },
+  "T09-14": {
+   "r": [
+    "cho-hip#일과성 활액막염",
+    "cho-infection-arthritis#세균성 관절염 ⭐"
+   ]
+  },
+  "T09-15": {
+   "r": [
+    "cho-infection-arthritis#골관절 결핵"
+   ]
+  },
+  "T09-16": {
+   "r": [
+    "cho-infection-arthritis#골관절 결핵"
+   ]
+  },
+  "T10-01": {
+   "r": [
+    "son-spine#해부 · Double S line ⭐"
+   ]
+  },
+  "T10-02": {
+   "r": [
+    "son-spine#해부 · Double S line ⭐"
+   ]
+  },
+  "T10-03": {
+   "r": [
+    "son-spine#척추의 신경 ⭐"
+   ]
+  },
+  "T10-04": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐",
+    "son-spine#척추의 신경 ⭐"
+   ]
+  },
+  "T10-05": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "T10-06": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "T10-07": {
+   "r": [
+    "son-spine#요추 추간판 탈출증 ⭐"
+   ]
+  },
+  "T10-08": {
+   "r": [
+    "son-spine#요추 추간판 탈출증 ⭐"
+   ]
+  },
+  "T10-09": {
+   "r": [
+    "son-spine#척추분리증 · 전방전위증"
+   ]
+  },
+  "T10-10": {
+   "r": [
+    "son-spine#척추분리증 · 전방전위증"
+   ]
+  },
+  "T10-11": {
+   "r": [
+    "son-spine#특발성 척추측만증 ⭐"
+   ]
+  },
+  "T10-12": {
+   "r": [
+    "son-spine#특발성 척추측만증 ⭐"
+   ]
+  },
+  "T10-13": {
+   "r": [
+    "son-spine#경추 척수증 vs 신경근증 ⭐"
+   ]
+  },
+  "T10-14": {
+   "r": [
+    "son-spine#경추 척수증 vs 신경근증 ⭐"
+   ]
+  },
+  "T10-15": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "T10-16": {
+   "r": [
+    "son-spine#척수 손상 ⭐"
+   ]
+  },
+  "T11-01": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐"
+   ]
+  },
+  "T11-02": {
+   "r": [
+    "son-nerve-vascular#지각 고유 영역 ⭐"
+   ]
+  },
+  "T11-03": {
+   "r": [
+    "son-nerve-vascular#골든타임 ⭐"
+   ]
+  },
+  "T11-04": {
+   "r": [
+    "son-nerve-vascular#골든타임 ⭐"
+   ]
+  },
+  "T11-05": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "T11-06": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "T11-07": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "T11-08": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "T11-09": {
+   "r": [
+    "son-nerve-vascular#뇌성마비"
+   ]
+  },
+  "T11-10": {
+   "r": [
+    "son-nerve-vascular#뇌성마비"
+   ]
+  },
+  "T11-11": {
+   "r": [
+    "son-nerve-vascular#말초신경 구조·손상"
+   ]
+  },
+  "T11-12": {
+   "r": [
+    "son-nerve-vascular#말초신경 구조·손상"
+   ]
+  },
+  "T11-13": {
+   "r": [
+    "son-nerve-vascular#근이영양증"
+   ]
+  },
+  "T11-14": {
+   "r": [
+    "son-nerve-vascular#근이영양증"
+   ]
+  },
+  "T11-15": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "T11-16": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "T12-01": {
+   "r": [
+    "park-upper-limb#동결견"
+   ]
+  },
+  "T12-02": {
+   "r": [
+    "park-upper-limb#동결견",
+    "park-upper-limb#어깨 통증 감별 ⭐"
+   ]
+  },
+  "T12-03": {
+   "r": [
+    "park-upper-limb#석회성 건염"
+   ]
+  },
+  "T12-04": {
+   "r": [
+    "park-upper-limb#석회성 건염"
+   ]
+  },
+  "T12-05": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "T12-06": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "T12-07": {
+   "r": [
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "T12-08": {
+   "r": [
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "T12-09": {
+   "r": [
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "T12-10": {
+   "r": [
+    "park-upper-limb#어깨 통증 감별 ⭐",
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "T12-11": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "T12-12": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "T12-13": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "T12-14": {
+   "r": [
+    "park-upper-limb#어깨 통증 감별 ⭐"
+   ]
+  },
+  "T12-15": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "T12-16": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ]
+  },
+  "T13-01": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "T13-02": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "T13-03": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "T13-04": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "T13-05": {
+   "r": [
+    "park-upper-limb#쇄골·주상골 골절"
+   ]
+  },
+  "T13-06": {
+   "r": [
+    "park-upper-limb#쇄골·주상골 골절"
+   ]
+  },
+  "T13-07": {
+   "r": [
+    "park-upper-limb#쇄골·주상골 골절"
+   ]
+  },
+  "T13-08": {
+   "r": [
+    "park-upper-limb#쇄골·주상골 골절"
+   ]
+  },
+  "T13-09": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐",
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "T13-10": {
+   "r": [
+    "park-upper-limb#외상 초기 평가·구획증후군 ⭐",
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "T13-11": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "T13-12": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "T13-13": {
+   "r": [
+    "park-upper-limb#외상 초기 평가·구획증후군 ⭐"
+   ]
+  },
+  "T13-14": {
+   "r": [
+    "park-upper-limb#외상 초기 평가·구획증후군 ⭐"
+   ]
+  },
+  "T13-15": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "T13-16": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "T14-01": {
+   "r": [
+    "cho-hip#대퇴골두 혈행 ⭐"
+   ]
+  },
+  "T14-02": {
+   "r": [
+    "cho-hip#대퇴골두 혈행 ⭐"
+   ]
+  },
+  "T14-03": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "T14-04": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "T14-05": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "T14-06": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "T14-07": {
+   "r": [
+    "cho-hip#일과성 활액막염"
+   ]
+  },
+  "T14-08": {
+   "r": [
+    "cho-hip#일과성 활액막염"
+   ]
+  },
+  "T14-09": {
+   "r": [
+    "cho-hip#골반 골절·비전형 골절"
+   ]
+  },
+  "T14-10": {
+   "r": [
+    "cho-hip#골반 골절·비전형 골절"
+   ]
+  },
+  "T14-11": {
+   "r": [
+    "cho-hip#대퇴골두 혈행 ⭐",
+    "cho-hip#대퇴경부 골절"
+   ]
+  },
+  "T14-12": {
+   "r": [
+    "cho-hip#대퇴경부 골절"
+   ]
+  },
+  "T14-13": {
+   "r": [
+    "cho-hip#Perthes병"
+   ]
+  },
+  "T14-14": {
+   "r": [
+    "cho-hip#Perthes병"
+   ]
+  },
+  "T14-15": {
+   "r": [
+    "cho-hip#골반 골절·비전형 골절"
+   ]
+  },
+  "T14-16": {
+   "r": [
+    "cho-hip#골반 골절·비전형 골절"
+   ]
+  },
+  "T16-01": {
+   "r": [
+    "lee-sports#요통"
+   ]
+  },
+  "T16-02": {
+   "r": [
+    "lee-sports#요통"
+   ]
+  },
+  "T16-03": {
+   "r": [
+    "lee-sports#햄스트링 염좌 ⭐"
+   ]
+  },
+  "T16-04": {
+   "r": [
+    "lee-sports#햄스트링 염좌 ⭐"
+   ]
+  },
+  "T16-05": {
+   "r": [
+    "lee-sports#아킬레스건 파열 ⭐"
+   ]
+  },
+  "T16-06": {
+   "r": [
+    "lee-sports#아킬레스건 파열 ⭐"
+   ]
+  },
+  "T16-07": {
+   "r": [
+    "lee-sports#아킬레스건 파열 ⭐"
+   ]
+  },
+  "T16-08": {
+   "r": [
+    "lee-sports#아킬레스건 파열 ⭐"
+   ]
+  },
+  "P001": {
+   "r": [],
+   "n": "- 망상골(woven): 미성숙·병적, 약하고 유연, 교체가 빠름 → 층판골로 가는 단계\n- 층판골(lamellar): 응력 방향으로 잘 배열된 성숙골, 피질골과 해면골이 여기에 속함\n- 피질골은 단단하고 교체가 느림 · 해면골은 전체 골격의 약 20%, 구멍이 많고 탄력 있음",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P002": {
+   "r": [],
+   "n": "- 골원(osteon, Haversian system): 층판 여러 개가 모인 뼈의 기본 단위, 세동맥·세정맥·모세혈관·신경을 담음\n- Haversian canal: 골원 한가운데를 세로로 지남\n- Volkmann canal: 골원끼리 가로·비스듬히 연결, 골막과 해면골 쪽으로 이어짐",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P003": {
+   "r": [],
+   "n": "- 골원(osteon, Haversian system): 층판 여러 개가 모인 뼈의 기본 단위, 세동맥·세정맥·모세혈관·신경을 담음\n- Haversian canal: 골원 한가운데를 세로로 지남\n- Volkmann canal: 골원끼리 가로·비스듬히 연결, 골막과 해면골 쪽으로 이어짐",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P004": {
+   "r": [],
+   "n": "- 영양동맥: 골간으로 들어가 피질골 안쪽 2/3를 공급 → 골수강내 금속정 reaming 때 손상될 수 있음\n- 골막 혈관: 피질골 바깥 1/3을 공급 → 수술 중 골막을 벗길 때 손상 위험",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P005": {
+   "r": [],
+   "n": "- 뼈 기질 = 대부분 무기질 + 유기질 약 20~25%\n- 무기질: calcium hydroxyapatite → 압축 강도\n- 유기질: 90%가 type I collagen → 인장 강도\n- osteocalcin: 비타민 K 의존성, 가장 많은 비교원성 단백질",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P006": {
+   "r": [],
+   "n": "- 뼈 기질 = 대부분 무기질 + 유기질 약 20~25%\n- 무기질: calcium hydroxyapatite → 압축 강도\n- 유기질: 90%가 type I collagen → 인장 강도\n- osteocalcin: 비타민 K 의존성, 가장 많은 비교원성 단백질",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P007": {
+   "r": [
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "P008": {
+   "r": [
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "P009": {
+   "r": [
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "P010": {
+   "r": [
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "P011": {
+   "r": [
+    "cho-osteoporosis#골 세포·coupling ⭐"
+   ]
+  },
+  "P012": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "P013": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ],
+   "n": "- 조혈모세포가 osteoclast로 바뀌는 데 중요한 두 가지: M-CSF와 RANKL (25Pま)",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P014": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "P015": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "P016": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P017": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P018": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P019": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P020": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P021": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P022": {
+   "r": [
+    "cho-osteoporosis#노화·골다공증 진단"
+   ]
+  },
+  "P023": {
+   "r": [
+    "cho-osteoporosis#위험도별 치료 ⭐"
+   ]
+  },
+  "P024": {
+   "r": [
+    "cho-osteoporosis#위험도별 치료 ⭐"
+   ]
+  },
+  "P025": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P026": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P027": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "P028": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "P029": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "P030": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P031": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P032": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P033": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "P034": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "P035": {
+   "r": [],
+   "n": "- 비타민 D: 골다공증성 골절 예방에 하루 800 IU 권장(보통 식사로는 약 400 IU)\n- 칼슘: 성인 750 mg 이상, 골절 치유 중·폐경 후·임신부는 1,200 mg 이상\n- 활성화 순서: 피부(자외선)·음식 → 간 → 신장(1-alpha hydroxylase, PTH가 자극)",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P036": {
+   "r": [],
+   "n": "- 영양성 구루병: 비타민 D 섭취 부족\n- 가족성 저인산혈증 구루병: 가장 흔한 유전성, X-linked dominant, 근위 세뇨관의 인산 재흡수 장애\n- 유전성 비타민 D 의존성: I형 = 1-alpha hydroxylase 결함 · II형 = 비타민 D3 수용체 결함\n- 신성 구루병: 신장이 비타민 D를 활성화하지 못함 → 칼슘 흡수↓, PTH↑",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P037": {
+   "r": [],
+   "n": "- 영양성 구루병: 비타민 D 섭취 부족\n- 가족성 저인산혈증 구루병: 가장 흔한 유전성, X-linked dominant, 근위 세뇨관의 인산 재흡수 장애\n- 유전성 비타민 D 의존성: I형 = 1-alpha hydroxylase 결함 · II형 = 비타민 D3 수용체 결함\n- 신성 구루병: 신장이 비타민 D를 활성화하지 못함 → 칼슘 흡수↓, PTH↑",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P038": {
+   "r": [],
+   "n": "- 구루병 = 칼슘 흡수가 부족해 골기질이 석회화되지 못함\n- 손목 AP를 가장 먼저 찍음: 성장판 cupping(볼록 → 오목), 골간단 fraying, 성장판 비후\n- 장골이 휘고 병적 골절·근긴장 저하·성장 지연이 올 수 있음",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P039": {
+   "r": [
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ]
+  },
+  "P040": {
+   "r": [
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ],
+   "n": "- 관절연골 4층: 표층(콜라겐이 관절면과 평행) → 중간층 → 심층(프로테오글리칸 최다, 콜라겐 수직) → 석회화층(type X collagen)\n- tidemark: 진짜 관절연골과 석회화 연골의 경계\n- tidemark를 넘지 않는 얕은 열상은 낫지 않고, 연골하골까지 간 열상은 섬유연골로 치유됨",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P041": {
+   "r": [
+    "kim-knee-ligament#관절연골·인대 해부 ⭐"
+   ],
+   "n": "- 관절연골 4층: 표층(콜라겐이 관절면과 평행) → 중간층 → 심층(프로테오글리칸 최다, 콜라겐 수직) → 석회화층(type X collagen)\n- tidemark: 진짜 관절연골과 석회화 연골의 경계\n- tidemark를 넘지 않는 얕은 열상은 낫지 않고, 연골하골까지 간 열상은 섬유연골로 치유됨",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P042": {
+   "r": [],
+   "n": "- 초자연골(hyaline): 관절면\n- 섬유연골(fibrocartilage): 건·인대 부착부, 관절연골 손상 뒤에 생김\n- 탄성연골(elastic): 기관 · 섬유탄성연골(fibroelastic): 반월연골판",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P043": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "P044": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "P045": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "P046": {
+   "r": [
+    "cho-osteoporosis#연골·디스크·건·신경"
+   ]
+  },
+  "P047": {
+   "r": [
+    "son-nerve-vascular#말초신경 구조·손상"
+   ]
+  },
+  "P048": {
+   "r": [
+    "son-nerve-vascular#말초신경 구조·손상"
+   ]
+  },
+  "P049": {
+   "r": [
+    "son-nerve-vascular#말초신경 구조·손상"
+   ]
+  },
+  "P050": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "P051": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "P052": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "P053": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "P054": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P055": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P056": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P057": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P058": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P059": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P060": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P061": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P062": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P063": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P064": {
+   "r": [
+    "cho-osteoporosis#보행·보조기 ⭐"
+   ]
+  },
+  "P065": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "P066": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "P067": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "P068": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ]
+  },
+  "P069": {
+   "r": [
+    "cho-osteoporosis#절단·이소성 골화"
+   ],
+   "n": "- 이소성 골화 예방: diphosphonate(etidronate) 또는 NSAIDs(indomethacin), 방사선 — 효과는 일정하지 않음",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "P070": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "P071": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "P072": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "P073": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "P074": {
+   "r": [
+    "lee-trauma-basics#영상 · 신경 검사 ⭐"
+   ]
+  },
+  "P075": {
+   "r": [
+    "cho-peds-congenital#유아 골절 · 석고 합병증"
+   ]
+  },
+  "P076": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P077": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P078": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P079": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P080": {
+   "r": [
+    "cho-peds-congenital#화농성 관절염"
+   ]
+  },
+  "P081": {
+   "r": [
+    "cho-hip#일과성 활액막염"
+   ]
+  },
+  "P082": {
+   "r": [
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "P083": {
+   "r": [
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "P084": {
+   "r": [
+    "cho-peds-congenital#Lyme병"
+   ]
+  },
+  "P085": {
+   "r": [
+    "cho-peds-congenital#Lyme병"
+   ]
+  },
+  "P086": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P087": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P088": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P089": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P090": {
+   "r": [
+    "cho-peds-congenital#소아 학대 red flag ⭐"
+   ]
+  },
+  "P091": {
+   "r": [
+    "cho-peds-congenital#소아 학대 red flag ⭐"
+   ]
+  },
+  "P092": {
+   "r": [],
+   "n": "- 골형성 부전증: type I collagen 유전자(COL1A1·COL1A2) 결함으로 골절과 회복을 반복\n- 청색 공막 · 상아질형성부전증 · 난청 · 삼각형 얼굴 · 작은 키\n- 골절 빈도는 사춘기 이후 크게 줄어듦\n- 골다공증과 달리 골밀도뿐 아니라 골질 자체도 좋지 않음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P093": {
+   "r": [],
+   "n": "- 골형성 부전증: type I collagen 유전자(COL1A1·COL1A2) 결함으로 골절과 회복을 반복\n- 청색 공막 · 상아질형성부전증 · 난청 · 삼각형 얼굴 · 작은 키\n- 골절 빈도는 사춘기 이후 크게 줄어듦\n- 골다공증과 달리 골밀도뿐 아니라 골질 자체도 좋지 않음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P094": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "P095": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "P096": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ]
+  },
+  "P097": {
+   "r": [
+    "cho-peds-congenital#발목 전환기 골절 · 성장판 정지"
+   ]
+  },
+  "P098": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P099": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P100": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P101": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P102": {
+   "r": [
+    "cho-peds-congenital#상완골 과상 골절"
+   ]
+  },
+  "P103": {
+   "r": [],
+   "n": "- 상완골 외과 골절: 붙어 있던 근육이 잡아 뜯는 견열골절 → 골막이 낄 수 있어 도수 정복이 안 되고, 대부분 관혈적 정복 + K-강선\n- fishtail deformity: AVN이 와서 상완골 아래쪽이 물고기 꼬리처럼 넓어 보임, 내반·외반 변형이 올 수 있음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P104": {
+   "r": [
+    "cho-peds-congenital#Monteggia 골절-탈구"
+   ]
+  },
+  "P105": {
+   "r": [
+    "park-upper-limb#손목·손가락 건 질환"
+   ],
+   "n": "- 소아 방아쇠 엄지: Notta 결절이 A1 활차에 걸림 → 쉬어도 좋아지지 않아 수술\n- 성인: A1 활차가 두꺼워지고 염증이 생김 → 휴식·주사",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P106": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "P107": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "P108": {
+   "r": [],
+   "n": "- 분만 중 어깨가 산도에 걸려 상완신경총이 늘어남\n- Erb 마비(1형): C5·C6, waiter's tip 자세, 회복이 가장 잘 됨\n- Horner 증후군을 함께 가질 수 있음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P109": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "P110": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "P111": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "P112": {
+   "r": [],
+   "n": "- Charcot-Marie-Tooth병: 상염색체 우성, 30대쯤부터 발등이 높은 요족(cavus foot)이 나타남\n- 소아는 대부분 편평족이므로, 어른에게 요족이 보이면 이 병을 생각함",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P113": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- Ortolani: 빠진 골두를 안으로 넣는 정복 검사(딸깍)\n- Barlow: 밖으로 빠져나오게 하는 유발 검사 — 둘 다 초기에만 의미가 있음\n- Allis: 눕혀서 무릎을 세우면 빠진 쪽 무릎이 더 낮음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P114": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- Ortolani: 빠진 골두를 안으로 넣는 정복 검사(딸깍)\n- Barlow: 밖으로 빠져나오게 하는 유발 검사 — 둘 다 초기에만 의미가 있음\n- Allis: 눕혀서 무릎을 세우면 빠진 쪽 무릎이 더 낮음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P115": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- Ortolani: 빠진 골두를 안으로 넣는 정복 검사(딸깍)\n- Barlow: 밖으로 빠져나오게 하는 유발 검사 — 둘 다 초기에만 의미가 있음\n- Allis: 눕혀서 무릎을 세우면 빠진 쪽 무릎이 더 낮음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P116": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- 초음파가 가장 중요: 정상 α각 60도 이상 · β각 55도 이하\n- α각이 클수록 비구가 깊고 안정적, β각이 작을수록 관절순이 잘 덮음\n- DDH: 얕은 α, 깊은 β",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P117": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- 6개월 이전(뒤집기 전): Pavlik harness\n- 6~18개월: 마취하 도수 정복 + 고수상 석고(hip spica cast)\n- 그 이후(걷기 시작): 수술적 정복, 비구·근위 대퇴골 절골술 · 합병증으로 대퇴골두 무혈성 괴사",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P118": {
+   "r": [
+    "cho-peds-congenital#발달성 고관절 이형성증"
+   ],
+   "n": "- 6개월 이전(뒤집기 전): Pavlik harness\n- 6~18개월: 마취하 도수 정복 + 고수상 석고(hip spica cast)\n- 그 이후(걷기 시작): 수술적 정복, 비구·근위 대퇴골 절골술 · 합병증으로 대퇴골두 무혈성 괴사",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P119": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P120": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P121": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P122": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P123": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P124": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P125": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P126": {
+   "r": [],
+   "n": "- 선천성 종외반족: 자궁 안 자세 때문에 발이 심하게 배굴되어 발등이 정강이 앞면에 닿음\n- 첫째 아이에게 흔하고 다른 질환 동반은 드묾\n- 유연해서 손으로 정상 모양이 됨 → 대부분 마사지하며 경과 관찰, 만곡족보다 예후가 훨씬 좋음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P127": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P128": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P129": {
+   "r": [],
+   "n": "- 선천성 근성 사경: SCM 한쪽 구축 → 머리는 환측으로 기울고 턱은 반대쪽으로 돌아감\n- 사경의 80~90%가 근성\n- 치료: 운동이 먼저, 호전되지 않으면 수술로 유리",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P130": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ],
+   "n": "- 2 cm 미만 하지 부동: 꼭 치료하지 않아도 되고, 필요하면 shoe lift로 충분\n- 성장이 끝난 뒤 2 cm 이상 차이가 예상되면 만 12세 이전에 치료를 상의\n- 시간 차를 두고 여러 번 길이를 재야 최종 차이를 예측할 수 있음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P131": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "P132": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "P133": {
+   "r": [],
+   "n": "- 소아는 인대가 성장판보다 강해, 어른이면 ACL이 끊어질 힘에 경골 융기가 뜯겨 나감\n- Meyers-McKeever: I형 비전위 → 석고 · II형 전위(뒤쪽 경첩 유지) → 도수 정복 + 석고 · III형 완전 전위 → 수술",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "P134": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P135": {
+   "r": [
+    "cho-tumor#Biopsy"
+   ]
+  },
+  "P136": {
+   "r": [
+    "cho-tumor#검사 순서"
+   ]
+  },
+  "P137": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P138": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P139": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P140": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P141": {
+   "r": [
+    "jung-bone-scan#민감도·특이도 ⭐",
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P142": {
+   "r": [
+    "cho-tumor#병적 골절 수술 기준"
+   ]
+  },
+  "P143": {
+   "r": [
+    "cho-tumor#Enchondroma",
+    "cho-tumor#Chondrosarcoma"
+   ]
+  },
+  "P144": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P145": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P146": {
+   "r": [
+    "cho-tumor#만성 골수염 감별",
+    "cho-infection-arthritis#아급성 · 만성 골수염"
+   ]
+  },
+  "P147": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "P148": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "P149": {
+   "r": [
+    "cho-hip#대퇴골두 골괴사 ⭐"
+   ]
+  },
+  "P150": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "P151": {
+   "r": [
+    "cho-peds-congenital#소아 대퇴 간부 골절 · 과성장 ⭐"
+   ]
+  },
+  "P152": {
+   "r": [
+    "cho-peds-congenital#Monteggia 골절-탈구"
+   ]
+  },
+  "P153": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P154": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐"
+   ]
+  },
+  "P155": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐"
+   ]
+  },
+  "P156": {
+   "r": [
+    "kim-knee-ligament#ACL 파열 ⭐"
+   ]
+  },
+  "P157": {
+   "r": [
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "P158": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "P159": {
+   "r": [
+    "kim-knee-ligament#MCL · LCL",
+    "kim-knee-meniscus#인대 신체검사 ⭐"
+   ]
+  },
+  "P160": {
+   "r": [
+    "kim-knee-ligament#반월연골판 파열 ⭐"
+   ]
+  },
+  "P161": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "P162": {
+   "r": [
+    "kim-knee-meniscus#슬개골 탈구 ⭐"
+   ]
+  },
+  "P163": {
+   "r": [
+    "son-spine#요추 추간판 탈출증 ⭐"
+   ]
+  },
+  "P164": {
+   "r": [
+    "son-nerve-vascular#근이영양증"
+   ]
+  },
+  "P165": {
+   "r": [
+    "son-nerve-vascular#심부정맥혈전증 ⭐"
+   ]
+  },
+  "P166": {
+   "r": [
+    "son-nerve-vascular#구획증후군 ⭐"
+   ]
+  },
+  "P167": {
+   "r": [
+    "son-spine#척추의 신경 ⭐"
+   ]
+  },
+  "P168": {
+   "r": [
+    "son-spine#경추 추간판 탈출 · 신경근증 ⭐"
+   ]
+  },
+  "F22-01": {
+   "r": [
+    "cho-peds-congenital#Salter-Harris 분류 ⭐"
+   ],
+   "n": "- 상완골 외과 골절: 붙어 있던 근육이 잡아 뜯는 견열골절, 바깥쪽으로 전위\n- 도수 정복이 안 되어 대부분 관혈적 정복 + K-강선 고정\n- 합병증: AVN에 의한 fishtail deformity",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "F22-02": {
+   "r": [
+    "cho-osteoporosis#BP 부작용·비전형 골절"
+   ]
+  },
+  "F22-03": {
+   "r": [],
+   "n": "- 골원(osteon, Haversian system): 층판 여러 개가 모인 뼈의 기본 단위, 세동맥·세정맥·모세혈관·신경을 담음\n- Haversian canal: 골원 한가운데를 세로로 지남\n- Volkmann canal: 골원끼리 가로·비스듬히 연결, 골막과 해면골 쪽으로 이어짐",
+   "nb": "26 학습부 03번(검안) · 기초과학·재활 및 신경-정형수술"
+  },
+  "FA-01": {
+   "r": [
+    "cho-osteoporosis#RANKL / OPG ⭐"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "cho-osteoporosis#골다공증 약 ⭐"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "FA-04": {
+   "r": [],
+   "n": "- 선천성 종외반족: 자궁 안 자세 때문에 발이 심하게 배굴되어 발등이 정강이 앞면에 닿음\n- 첫째 아이에게 흔하고 다른 질환 동반은 드묾\n- 유연해서 손으로 정상 모양이 됨 → 대부분 마사지하며 경과 관찰, 만곡족보다 예후가 훨씬 좋음",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "FA-05": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐",
+    "cho-hip#Perthes병"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "cho-peds-congenital#SCFE · LCPD ⭐"
+   ]
+  },
+  "FA-07": {
+   "r": [
+    "cho-peds-congenital#족부 변형 · 내족지 보행"
+   ]
+  },
+  "FA-08": {
+   "r": [],
+   "n": "- 주소(chief complaint): 환자가 병원에 온 이유가 되는 가장 큰 불편\n- 위치 · 시작 시점 · 기간 · 악화·완화 요소 · 받은 치료와 효과를 함께 확인",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "FA-09": {
+   "r": [
+    "lee-trauma-basics#관절 동작 · 변형 ⭐"
+   ]
+  },
+  "FA-10": {
+   "r": [
+    "cho-osteoporosis#근육·근력검사"
+   ]
+  },
+  "FA-11": {
+   "r": [
+    "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "FA-12": {
+   "r": [],
+   "n": "- 선천성 수직 거골: 발바닥이 배 밑바닥처럼 불룩함(rocker bottom)\n- 최대 족저굴곡 측면 사진에서도 주상골이 거골 위로 탈구된 채 정복되지 않음\n- 편평족과 X-ray로 감별 · 걷기 시작하는 12개월경 수술, 3세가 넘으면 정상 발을 만들기 어려움",
+   "nb": "26 학습부 08번(검안) · 소아정형외과학"
+  },
+  "FA-13": {
+   "r": [
+    "jung-bone-scan#민감도·특이도 ⭐"
+   ]
+  },
+  "FA-14": {
+   "r": [
+    "jung-bone-scan#뼈 밖 섭취·정상 변이"
+   ]
+  },
+  "FA-15": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "FA-16": {
+   "r": [
+    "jung-bone-scan#뼈 밖 섭취·정상 변이",
+    "jung-bone-scan#원리·Tc-99m HDP ⭐"
+   ]
+  },
+  "FA-17": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "FA-18": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "FA-19": {
+   "r": [
+    "jung-bone-scan#뼈 밖 섭취·정상 변이"
+   ]
+  },
+  "FA-20": {
+   "r": [
+    "jung-bone-scan#3상 골주사 ⭐"
+   ]
+  },
+  "FA-21": {
+   "r": [
+    "jung-bone-scan#한계·PET"
+   ]
+  },
+  "FA-22": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-23": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-24": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-25": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "FA-26": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "FA-27": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "FA-28": {
+   "r": [
+    "jung-bone-scan#골절 검출 시기 ⭐"
+   ]
+  },
+  "FA-29": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-30": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-31": {
+   "r": [
+    "jung-bone-scan#WBC·골수 스캔 ⭐"
+   ]
+  },
+  "FA-32": {
+   "r": [
+    "jung-bone-scan#원리·Tc-99m HDP ⭐",
+    "jung-bone-scan#한계·PET"
+   ]
+  },
+  "FA-33": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "FA-34": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "FA-35": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "FA-36": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "FA-37": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18·19"
+   ]
+  },
+  "FA-38": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "FA-39": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "FA-40": {
+   "r": [
+    "lee-trauma-basics#골절 치유"
+   ]
+  },
+  "FA-41": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "FA-42": {
+   "r": [
+    "choi-cleft-palate#연구개 근육·신경 ⭐"
+   ]
+  },
+  "FA-43": {
+   "r": [
+    "choi-cleft-palate#혈액 공급 ⭐"
+   ]
+  },
+  "FA-44": {
+   "r": [
+    "park-upper-limb#동결견",
+    "park-upper-limb#어깨 통증 감별 ⭐"
+   ]
+  },
+  "FA-45": {
+   "r": [
+    "park-upper-limb#어깨 통증 감별 ⭐"
+   ]
+  },
+  "FA-46": {
+   "r": [
+    "park-upper-limb#어깨 통증 감별 ⭐",
+    "park-upper-limb#회전근개 질환"
+   ]
+  },
+  "FA-47": {
+   "r": [
+    "park-upper-limb#팔꿈치 질환"
+   ]
+  },
+  "FA-48": {
+   "r": [
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "FA-49": {
+   "r": [
+    "park-upper-limb#손 신경·수근관증후군"
+   ]
+  },
+  "FA-50": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "FA-51": {
+   "r": [
+    "park-upper-limb#쇄골·견관절"
+   ]
+  },
+  "FA-52": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐",
+    "park-upper-limb#외상 초기 평가·구획증후군 ⭐"
+   ]
+  },
+  "FA-53": {
+   "r": [
+    "park-upper-limb#팔꿈치·전완"
+   ]
+  },
+  "FA-54": {
+   "r": [
+    "park-upper-limb#외상 초기 평가·구획증후군 ⭐"
+   ]
+  },
+  "FA-55": {
+   "r": [],
+   "n": "- 저지수지(Jersey finger): 굽힌 끝마디가 강제로 펴짐 → 심지굴건(FDP) 손상 → 끝마디를 못 굽힘 → 힘줄이 말려 올라가므로 신속히 의뢰\n- 망치수지(Mallet finger): 펴진 끝마디가 강제로 굽혀짐 → 신전건 손상 → 끝마디를 못 폄 → 안정형은 편 상태로 부목",
+   "nb": "26 학습부 13번(검안) · 상지의 외상"
+  },
+  "FA-56": {
+   "r": [
+    "park-upper-limb#상완골 골절 → 요골신경 ⭐"
+   ]
+  },
+  "FA-57": {
+   "r": [
+    "park-upper-limb#원위 요골·주상골"
+   ]
+  },
+  "FA-58": {
+   "r": [
+    "park-upper-limb#원위 요골·주상골"
+   ]
+  },
+  "FA-59": {
+   "r": [
+    "lee-sports#요통"
+   ]
+  },
+  "FA-60": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-61": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-62": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-63": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-64": {
+   "r": [
+    "lee-sports#햄스트링 염좌 ⭐"
+   ]
+  },
+  "FA-65": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-66": {
+   "r": [
+    "lee-sports#손상–짝"
+   ]
+  },
+  "FA-67": {
+   "r": [
+    "lee-sports#손상–짝",
+    "kim-knee-ligament#PCL 파열 · ACL 가성 이완 ⭐"
+   ]
+  },
+  "FA-68": {
+   "r": [
+    "lee-sports#아킬레스건 파열 ⭐"
+   ]
+  },
+  "FA-69": {
+   "r": [],
+   "n": "- Turf toe: 엄지발가락 제1중족지절 관절이 과신전되어 족저판이 다친 손상\n- 인조 잔디, 앞부분이 부드럽고 잘 휘는 신발이 위험 요인",
+   "nb": "강의 자료에 자세한 설명 없음 — 교과서"
+  },
+  "FA-70": {
+   "r": [
+    "lee-lower-limb#발목 골절"
+   ],
+   "n": "- 후과 골절: 관절면의 25% 이내면 보존적 치료, 25% 이상이면 수술 고려\n- 외과·내과·후과가 모두 부러지면 삼과 골절",
+   "nb": "26 학습부 16번(검안) · 스포츠의학"
+  },
+  "P169": {
+   "r": [
+    "cho-tumor#Sarcoma vs Carcinoma"
+   ]
+  },
+  "P170": {
+   "r": [
+    "cho-tumor#Sarcoma vs Carcinoma"
+   ]
+  },
+  "P171": {
+   "r": [
+    "cho-tumor#Sarcoma vs Carcinoma"
+   ]
+  },
+  "P172": {
+   "r": [
+    "cho-tumor#★ 악성을 의심할 병력·진찰"
+   ]
+  },
+  "P173": {
+   "r": [
+    "cho-tumor#★ 악성을 의심할 병력·진찰"
+   ]
+  },
+  "P174": {
+   "r": [
+    "cho-tumor#★ 악성을 의심할 병력·진찰"
+   ]
+  },
+  "P175": {
+   "r": [
+    "cho-tumor#★ 악성을 의심할 병력·진찰"
+   ]
+  },
+  "P176": {
+   "r": [
+    "cho-tumor#검사 순서"
+   ]
+  },
+  "P177": {
+   "r": [
+    "cho-tumor#검사 순서"
+   ]
+  },
+  "P178": {
+   "r": [
+    "cho-tumor#Biopsy"
+   ]
+  },
+  "P179": {
+   "r": [
+    "cho-tumor#Biopsy"
+   ]
+  },
+  "P180": {
+   "r": [
+    "cho-tumor#Biopsy"
+   ]
+  },
+  "P181": {
+   "r": [
+    "cho-tumor#Biopsy"
+   ]
+  },
+  "P182": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P183": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P184": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P185": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P186": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P187": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P188": {
+   "r": [
+    "cho-tumor#Enneking 절제연"
+   ]
+  },
+  "P189": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P190": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P191": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P192": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P193": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P194": {
+   "r": [
+    "cho-tumor#Enneking 병기"
+   ]
+  },
+  "P195": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P196": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P197": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P198": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P199": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P200": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P201": {
+   "r": [
+    "cho-tumor#나이·위치"
+   ]
+  },
+  "P202": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P203": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P204": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P205": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P206": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P207": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P208": {
+   "r": [
+    "cho-tumor#항암·방사선·면역염색"
+   ]
+  },
+  "P209": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P210": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P211": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P212": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P213": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P214": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P215": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P216": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P217": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P218": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P219": {
+   "r": [
+    "cho-tumor#Enchondroma"
+   ]
+  },
+  "P220": {
+   "r": [
+    "cho-tumor#Chondroblastoma · CMF"
+   ]
+  },
+  "P221": {
+   "r": [
+    "cho-tumor#Chondroblastoma · CMF"
+   ]
+  },
+  "P222": {
+   "r": [
+    "cho-tumor#Chondroblastoma · CMF"
+   ]
+  },
+  "P223": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P224": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P225": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P226": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P227": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P228": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P229": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P230": {
+   "r": [
+    "cho-tumor#Non-ossifying fibroma"
+   ]
+  },
+  "P231": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P232": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P233": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P234": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P235": {
+   "r": [
+    "cho-tumor#Adamantinoma · Paget"
+   ]
+  },
+  "P236": {
+   "r": [
+    "cho-tumor#Adamantinoma · Paget"
+   ]
+  },
+  "P237": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P238": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P239": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P240": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P241": {
+   "r": [
+    "cho-tumor#Osteosarcoma 아형"
+   ]
+  },
+  "P242": {
+   "r": [
+    "cho-tumor#Osteosarcoma 아형"
+   ]
+  },
+  "P243": {
+   "r": [
+    "cho-tumor#Osteosarcoma 아형"
+   ]
+  },
+  "P244": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P245": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P246": {
+   "r": [
+    "cho-tumor#Chondrosarcoma"
+   ]
+  },
+  "P247": {
+   "r": [
+    "cho-tumor#Chondrosarcoma"
+   ]
+  },
+  "P248": {
+   "r": [
+    "cho-tumor#Chordoma"
+   ]
+  },
+  "P249": {
+   "r": [
+    "cho-tumor#Chordoma"
+   ]
+  },
+  "P250": {
+   "r": [
+    "cho-tumor#Ewing's sarcoma"
+   ]
+  },
+  "P251": {
+   "r": [
+    "cho-tumor#Ewing's sarcoma"
+   ]
+  },
+  "P252": {
+   "r": [
+    "cho-tumor#Ewing's sarcoma"
+   ]
+  },
+  "P253": {
+   "r": [
+    "cho-tumor#Lymphoma"
+   ]
+  },
+  "P254": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P255": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P256": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P257": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P258": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P259": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P260": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P261": {
+   "r": [
+    "cho-tumor#Lipoma"
+   ]
+  },
+  "P262": {
+   "r": [
+    "cho-tumor#Lipoma"
+   ]
+  },
+  "P263": {
+   "r": [
+    "cho-tumor#Lipoma"
+   ]
+  },
+  "P264": {
+   "r": [
+    "cho-tumor#Lipoma"
+   ]
+  },
+  "P265": {
+   "r": [
+    "cho-tumor#Desmoid tumor"
+   ]
+  },
+  "P266": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P267": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P268": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P269": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P270": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P271": {
+   "r": [
+    "cho-tumor#Hemangioma"
+   ]
+  },
+  "P272": {
+   "r": [
+    "cho-tumor#Myositis ossificans"
+   ]
+  },
+  "P273": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P274": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P275": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P276": {
+   "r": [
+    "cho-tumor#Schwannoma · Myxoma"
+   ]
+  },
+  "P277": {
+   "r": [
+    "cho-tumor#MFH"
+   ]
+  },
+  "P278": {
+   "r": [
+    "cho-tumor#MFH"
+   ]
+  },
+  "P279": {
+   "r": [
+    "cho-tumor#MFH"
+   ]
+  },
+  "P280": {
+   "r": [
+    "cho-tumor#Soft-tissue sarcoma 공통"
+   ]
+  },
+  "P281": {
+   "r": [
+    "cho-tumor#Soft-tissue sarcoma 공통"
+   ]
+  },
+  "P282": {
+   "r": [
+    "cho-tumor#Liposarcoma"
+   ]
+  },
+  "P283": {
+   "r": [
+    "cho-tumor#Liposarcoma"
+   ]
+  },
+  "P284": {
+   "r": [
+    "cho-tumor#Synovial sarcoma"
+   ]
+  },
+  "P285": {
+   "r": [
+    "cho-tumor#Synovial sarcoma"
+   ]
+  },
+  "P286": {
+   "r": [
+    "cho-tumor#Rhabdomyosarcoma"
+   ]
+  },
+  "P287": {
+   "r": [
+    "cho-tumor#Rhabdomyosarcoma"
+   ]
+  },
+  "P288": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P289": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P290": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P291": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P292": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P293": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P294": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P295": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P296": {
+   "r": [
+    "cho-tumor#Simple(unicameral) bone cyst"
+   ]
+  },
+  "P297": {
+   "r": [
+    "cho-tumor#Simple(unicameral) bone cyst"
+   ]
+  },
+  "P298": {
+   "r": [
+    "cho-tumor#Simple(unicameral) bone cyst"
+   ]
+  },
+  "P299": {
+   "r": [
+    "cho-tumor#Aneurysmal bone cyst"
+   ]
+  },
+  "P300": {
+   "r": [
+    "cho-tumor#Aneurysmal bone cyst"
+   ]
+  },
+  "P301": {
+   "r": [
+    "cho-tumor#Langerhans cell histiocytosis"
+   ]
+  },
+  "P302": {
+   "r": [
+    "cho-tumor#Osteoid osteoma"
+   ]
+  },
+  "P303": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P304": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P305": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P306": {
+   "r": [
+    "cho-tumor#Giant cell tumor ⭐"
+   ]
+  },
+  "P307": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P308": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P309": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P310": {
+   "r": [
+    "cho-tumor#Osteosarcoma ⭐"
+   ]
+  },
+  "P311": {
+   "r": [
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P312": {
+   "r": [
+    "cho-tumor#Chondrosarcoma",
+    "cho-tumor#★ Osteochondroma"
+   ]
+  },
+  "P313": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P314": {
+   "r": [
+    "cho-tumor#★ Multiple myeloma"
+   ]
+  },
+  "P315": {
+   "r": [
+    "cho-tumor#Lipoma"
+   ]
+  },
+  "P316": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P317": {
+   "r": [
+    "cho-tumor#★ Fibrous dysplasia"
+   ]
+  },
+  "P318": {
+   "r": [
+    "cho-tumor#Hemangioma"
+   ]
+  },
+  "P319": {
+   "r": [
+    "cho-tumor#Hemangioma"
+   ]
+  },
+  "P320": {
+   "r": [
+    "cho-tumor#MFH"
+   ]
+  },
+  "P321": {
+   "r": [
+    "cho-tumor#Liposarcoma"
+   ]
+  },
+  "P322": {
+   "r": [
+    "cho-tumor#Liposarcoma"
+   ]
+  },
+  "P323": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P324": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P325": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P326": {
+   "r": [
+    "cho-tumor#Metastatic bone tumor ⭐"
+   ]
+  },
+  "P327": {
+   "r": [
+    "cho-tumor#Simple(unicameral) bone cyst"
+   ]
+  },
+  "P328": {
+   "r": [
+    "cho-tumor#Simple(unicameral) bone cyst"
+   ]
+  }
+ }
+}
