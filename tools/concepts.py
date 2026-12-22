@@ -10,8 +10,11 @@ build가 부르는 build(slug) → <slug>/concepts.json (페이지가 해설을 
   {"rows": {"<ref>": {"t": 표 제목, "p": 교수, "h": [열 이름], "c": [칸 HTML(rowspan 펼침)], "k": 행 키, "i": 이름 칸 번호}},
    "q": {"<id>": {"r": [...], "n": "...", "nb": "..."}}}
 
-명령
+명령 (새 과목에 붙이는 순서: status → sheet → 검수해 연결표 작성 → apply → check, AUTOMATION.md 3-8b)
+  python3 tools/concepts.py status                   과목마다 요약표·관련 개념이 있는지, 연결된 문항 수
   python3 tools/concepts.py rows <slug>              표 행 키 목록
+  python3 tools/concepts.py sheet <slug> [--all]     검수용 자료 → data/<slug>/work/concepts_sheet/ (rows.txt = 행 번호·내용, qNN.txt = 강의별 문항·정답·추천 행). 커밋하지 않음
+  python3 tools/concepts.py apply <slug> <연결표>    '문항id … 행번호 …' 줄들(예: 25-43 23-13 A5 B6)을 concepts.json에 합침(적은 문항만 바뀌고 n·nb는 그대로)
   python3 tools/concepts.py suggest <slug> [--all]   행 참조 자동 추천(아직 없는 문항만, --all이면 전부) → data/<slug>/work/concepts_suggest.json
   python3 tools/concepts.py check <slug>             참조가 실제 행을 가리키는지·빠진 문항 검사(validate.py도 부름)
 """
@@ -91,6 +94,25 @@ def row_index(slug):
     return idx
 
 
+def _norm(ref):
+    """행 이름의 별표·띄어쓰기만 바뀐 경우를 같은 행으로 보기 위한 비교용 글자."""
+    return re.sub(r'[\s⭐★·]', '', ref)
+
+
+def resolver(idx):
+    """참조 → 실제 행 참조. 행 이름에서 별표·띄어쓰기만 바뀌었으면 새 이름으로 이어 주고, 없으면 None."""
+    nk = collections.defaultdict(set)
+    for k in idx:
+        nk[_norm(k)].add(k)
+
+    def f(ref):
+        if ref in idx:
+            return ref
+        c = nk.get(_norm(ref), ())
+        return next(iter(c)) if len(c) == 1 else None
+    return f
+
+
 def load_q(slug):
     d = R / 'data' / slug
     qs = json.loads((d / 'past.json').read_text())
@@ -106,6 +128,8 @@ def build(slug):
         return None
     cq = json.loads(src.read_text()).get('q', {})
     idx = row_index(slug)
+    find = resolver(idx)
+    cq = {k: {**v, 'r': [find(r) or r for r in v['r']]} if v.get('r') else v for k, v in cq.items()}
     rows = {}
     for v in cq.values():
         for ref in v.get('r', []):
@@ -128,12 +152,12 @@ def check(slug):
     idx = row_index(slug)
     ids = {x['id'] for x in load_q(slug) if not x.get('dyn')}
     errs = []
-    keys = collections.Counter(k for k in idx)
+    find = resolver(idx)
     for qid, v in cq.items():
         if qid not in ids:
             errs.append(f'concepts: 없는 문항 {qid}')
         for ref in v.get('r', []):
-            if ref not in idx:
+            if not find(ref):
                 errs.append(f'concepts: {qid} → 없는 요약표 행 {ref}')
         if not v.get('r') and not v.get('n'):
             errs.append(f'concepts: {qid} 행 참조도 노트도 없음')
@@ -183,9 +207,94 @@ def suggest(slug, every=False):
     print(f'{len(res)}문항 → {out.relative_to(R)}')
 
 
+# ---- 새 과목에 붙이기: 검수 자료 만들기 · 연결표 합치기 ----
+def _txt(h):
+    return re.sub(r'\s+', ' ', BeautifulSoup(str(h or ''), 'html.parser').get_text(' ')).strip()
+
+
+def codes(slug):
+    """행 번호(표 글자 + 순서, 예: B3) → 행 참조"""
+    out = {}
+    for i, (stem, tb) in enumerate(tables(slug).items()):
+        t = (chr(64 + i // 26) if i >= 26 else '') + chr(65 + i % 26)
+        for j, r in enumerate(tb['rows']):
+            out[f'{t}{j + 1}'] = f"{stem}#{r['key']}"
+    return out
+
+
+def sheet(slug, every=False):
+    suggest(slug, every)
+    d = R / 'data' / slug / 'work'
+    sg = json.loads((d / 'concepts_suggest.json').read_text())
+    d = d / 'concepts_sheet'
+    d.mkdir(exist_ok=True)
+    code = codes(slug)
+    rev = {v: k for k, v in code.items()}
+    lines, it = [], iter(code)
+    for stem, tb in tables(slug).items():
+        lines.append(f"\n## {stem} | {tb['p']} | {tb['t']}")
+        lines += [f"{next(it)} [{r['key']}] " + _txt(' / '.join(r['cells'][r['ni'] + 1:])) for r in tb['rows']]
+    (d / 'rows.txt').write_text('\n'.join(lines))
+    by = collections.defaultdict(list)
+    for x in load_q(slug):
+        if x['id'] not in sg:
+            continue
+        m = re.search(r'(\d+)번', x.get('B') or '')
+        a, o = x.get('a'), x.get('o') or []
+        ans = ' + '.join(_txt(o[i]) for i in (a if isinstance(a, list) else [a])) if o and a not in (None, -1) else '주관식: ' + _txt(x.get('A'))
+        cand = ','.join(rev.get(r, '?') for _, r in sg[x['id']]['cand'][:3])
+        by[int(x.get('lec') or (m[1] if m else 0))].append(f"{x['id']} {_txt(x.get('stem'))[:150]} ▶{ans[:90]} ◆{_txt(x.get('E'))[:130]} [{cand}]")
+    for f in d.glob('q*.txt'):
+        f.unlink()
+    for lec, ls in sorted(by.items()):
+        (d / f'q{lec:02d}.txt').write_text('\n'.join(ls))
+    print(f'{sum(map(len, by.values()))}문항 · {len(code)}행 → {d.relative_to(R)}')
+
+
+def apply(slug, path):
+    code, ids = codes(slug), {x['id'] for x in load_q(slug)}
+    src = R / 'data' / slug / 'concepts.json'
+    doc = json.loads(src.read_text()) if src.exists() else {'note': '문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.', 'q': {}}
+    seen = {}
+    for no, l in enumerate(open(path), 1):
+        w = l.split('#')[0].split()
+        if not w:
+            continue
+        q, r = [t for t in w if t in ids], [t for t in w if t not in ids]
+        bad = [t for t in r if t not in code]
+        if bad or not q or not r:
+            sys.exit(f'{no}번째 줄: 모르는 문항·행 번호 {bad or l.strip()}')
+        for i in q:
+            if i in seen:
+                sys.exit(f'{no}번째 줄: {i}가 {seen[i]}번째 줄에도 있음')
+            seen[i] = no
+            doc['q'].setdefault(i, {})['r'] = [code[t] for t in r]
+    order = [x['id'] for x in load_q(slug)]
+    doc['q'] = {i: doc['q'][i] for i in order if i in doc['q']} | {i: v for i, v in doc['q'].items() if i not in ids}
+    src.write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    print(f"{len(seen)}문항 연결, 아직 없는 문항 {sum(i not in doc['q'] for i in order)}개")
+
+
+def status():
+    for m in sorted((R / 'data').glob('*/meta.json')):
+        slug = m.parent.name
+        n = sum(not x.get('dyn') for x in load_q(slug))
+        src = m.parent / 'concepts.json'
+        q = json.loads(src.read_text()).get('q', {}) if src.exists() else {}
+        st = '요약표 없음(표부터 만들기)' if not (m.parent / 'summary.json').exists() else '아직 안 붙임' if not q else '빠진 문항 있음' if len(q) < n else '완료'
+        print(f"{slug:9} 문항 {n:4} · 연결 {len(q):4} · 보충만 {sum(not v.get('r') for v in q.values()):3} · {st}")
+
+
 if __name__ == '__main__':
+    if sys.argv[1] == 'status':
+        status()
+        sys.exit()
     cmd, slug = sys.argv[1], sys.argv[2]
-    if cmd == 'rows':
+    if cmd == 'sheet':
+        sheet(slug, '--all' in sys.argv)
+    elif cmd == 'apply':
+        apply(slug, sys.argv[3])
+    elif cmd == 'rows':
         for s, tb in tables(slug).items():
             ks = [r['key'] for r in tb['rows']]
             dup = [k for k, n in collections.Counter(ks).items() if n > 1]
