@@ -170,7 +170,7 @@ table.dt{border-collapse:collapse;margin:8px auto;font-size:13px}table.dt td,tab
 .plist input{width:16px;height:16px;accent-color:var(--pri)}
 /* 실전 모의시험·경향 */
 .mock h3{margin:0 0 6px;font-size:18px;font-weight:800}
-.mock table.pt{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}.mock .pt td,.mock .pt th{white-space:nowrap;border-bottom:1px solid var(--line);padding:6px 8px;text-align:center}.mock .pt th{color:var(--mute);font-weight:600}.mock .pt td:first-child,.mock .pt th:first-child{text-align:left}
+.mock .ptw{overflow-x:auto}.mock table.pt{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}.mock .pt td,.mock .pt th{white-space:nowrap;border-bottom:1px solid var(--line);padding:6px 8px;text-align:center}.mock .pt th{color:var(--mute);font-weight:600}.mock .pt td:first-child,.mock .pt th:first-child{text-align:left}
 .mock summary{cursor:pointer;font-size:13.5px;color:var(--pri);font-weight:600;margin-top:8px}
 .hero{background:var(--dark);color:#fff;border-radius:18px;padding:26px 30px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero>div{flex:1 1 420px}
 .hero .bd{display:inline-block;background:var(--pri);font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:8px}.hero strong{font-size:21px;line-height:1.45;display:block}.hero .small{color:var(--cB8BFD3,#B8BFD3)}
@@ -494,8 +494,8 @@ const LIM=()=>D.mock&&D.mock.minutes||0;
 function mockStart(){startRun(mockBuild(),{exam:true,mock:true,lim:LIM(),title:`${M.name} 실전 모의시험`})}
 function mockPanelFixed(P,sv,nm,ns){const f1=v=>Math.round(v*10)/10;
  return `<div class="box mock"><h3>모의시험 ${P.total}문항 · ${f1(P.points)}점 만점</h3><div class="small">${esc(P.src||'시험 출제 안내')}대로 교수님별 문항 수·주관식 수·배점을 맞췄습니다. 점수는 교수님 배점을 그 교수님 문항 수로 똑같이 나눠 계산합니다(문제마다 배점이 다른 파트도 같게 나눔). 주관식은 대소문자·띄어쓰기·약자를 너그럽게 자동 채점하고, 결과 화면에서 맞음/틀림을 바꿀 수 있습니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
- <details open><summary>교수님별 구성 (객관식 ${nm} · 주관식 ${ns})</summary><table class="pt"><tr><th>교수님 (강의)</th><th>배점</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
- ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${f1(r.pts)}점</td><td><b>${r.n}</b></td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table>
+ <details open><summary>교수님별 구성 (객관식 ${nm} · 주관식 ${ns})</summary><div class="ptw"><table class="pt"><tr><th>교수님 (강의)</th><th>배점</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
+ ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${f1(r.pts)}점</td><td><b>${r.n}</b></td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table></div>
  <div class="small">${P.profs.filter(r=>r.how).map(r=>`${esc(r.prof)}: ${esc(r.how)}`).join(' · ')}</div>
  <div class="small">변형 %는 목표치입니다. 그 교수님의 변형·예상 문항이 모자라면 기출로 채웁니다.</div></details>
  <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
@@ -503,9 +503,9 @@ function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',nu
  const nm=P.profs.reduce((s,r)=>s+r.nm,0),ns=P.profs.reduce((s,r)=>s+r.ns,0);
  if(P.fixed)return mockPanelFixed(P,sv,nm,ns);
  const ex=P.profs.filter(r=>r.extra).map(r=>r.prof);
- return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. 기본은 시간당 ${P.per_hour}문항${P.total!==P.hours*P.per_hour?`이고, 남는 ${P.total-P.hours*P.per_hour}문항은 수업이 많은 교수님(${esc(ex.join('·'))})께 1문항씩 더했습니다`:'입니다'}. 객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
- <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
- ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table>
+ return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. ${ex.length?`시간에 비례해 나누고 남은 ${ex.length}문항은 ${esc(ex.join('·'))} 교수님께 1문항씩 더했습니다. `:''}${P.s_years.length?`객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형`:'변형'} 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
+ <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><div class="ptw"><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
+ ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table></div>
  <div class="small">변형 %는 목표치입니다. 그 교수님의 변형 문항이 모자라면 기출로 채웁니다(특히 객관식 변형은 아직 적습니다). 시간표: ${esc(P.timetable||'')}</div></details>
  <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
 function wireMock(){if(!D.mock)return;$('#mock').onclick=mockStart;
