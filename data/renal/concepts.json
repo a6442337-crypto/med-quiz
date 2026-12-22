@@ -12,7 +12,6 @@
   },
   "26-04": {
    "r": [
-    "kim-sm-renal-function#AKI·CKD 진단 지표 ★(26Pま)",
     "kim-sm-urinalysis#당뇨병성 신병증 평가(26Pま)"
    ]
   },
@@ -34,8 +33,7 @@
   "25-29": {
    "r": [
     "kim-sm-renal-function#혈청 cystatin C ★(26Pま)",
-    "kim-sm-renal-function#혈청 크레아티닌 제한점 ★(26王Pま)",
-    "kim-sm-urinalysis#소변량(26Pま)"
+    "kim-sm-renal-function#혈청 크레아티닌 제한점 ★(26王Pま)"
    ]
   },
   "25-30": {
@@ -55,9 +53,8 @@
   },
   "25-36": {
    "r": [
-    "kim-sm-renal-function#혈청 크레아티닌 제한점 ★(26王Pま)",
     "kim-sm-renal-function#혈청 cystatin C ★(26Pま)",
-    "kim-sm-renal-function#AKI·CKD 진단 지표 ★(26Pま)"
+    "kim-sm-renal-function#혈청 크레아티닌 제한점 ★(26王Pま)"
    ]
   },
   "26-02": {
@@ -92,22 +89,17 @@
   },
   "26-36": {
    "r": [
-    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)",
-    "hong-r-renal-pathology#루푸스콩팥염",
-    "hong-r-renal-pathology#알포트 증후군"
+    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)"
    ]
   },
   "26-37": {
    "r": [
-    "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)",
-    "hong-r-renal-pathology#아밀로이드증",
-    "hong-r-renal-pathology#막신장병증(MN)"
+    "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)"
    ]
   },
   "26-38": {
    "r": [
-    "hong-r-renal-pathology#당뇨병성 콩팥병",
-    "hong-r-renal-pathology#막신장병증(MN)"
+    "hong-r-renal-pathology#당뇨병성 콩팥병"
    ]
   },
   "26-39": {
@@ -117,8 +109,7 @@
   },
   "25-25": {
    "r": [
-    "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)",
-    "hong-r-renal-pathology#알포트 증후군"
+    "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)"
    ]
   },
   "25-27": {
@@ -129,14 +120,12 @@
   },
   "25-28": {
    "r": [
-    "hong-r-renal-pathology#아밀로이드증",
-    "hong-r-renal-pathology#루푸스콩팥염",
-    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)"
+    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)",
+    "hong-r-renal-pathology#아밀로이드증"
    ]
   },
   "23-06": {
    "r": [
-    "hong-r-renal-pathology#아밀로이드증",
     "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)"
    ]
   },
@@ -147,21 +136,18 @@
   },
   "23-08": {
    "r": [
-    "hong-r-renal-pathology#RPGN(반달 사구체신염) ★(26Pま)",
-    "hong-r-renal-pathology#루푸스콩팥염",
-    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)"
+    "hong-r-renal-pathology#RPGN(반달 사구체신염) ★(26Pま)"
    ]
   },
   "26-54": {
    "r": [
-    "lim-y-transplant-immunology-1#Direct vs Indirect allorecognition",
-    "lim-y-transplant-immunology-2#거부반응 기전(3강과 연결)"
+    "lim-y-transplant-immunology-1#이식 거부 시기별 ★",
+    "lim-y-transplant-immunology-1#Direct vs Indirect allorecognition"
    ]
   },
   "26-55": {
    "r": [
-    "lim-y-transplant-immunology-1#Ⅲ형 과민반응(26Pま)",
-    "lim-y-transplant-immunology-1#Ⅱ형 과민반응(26Pま)"
+    "lim-y-transplant-immunology-1#Ⅲ형 과민반응(26Pま)"
    ]
   },
   "26-56": {
@@ -177,6 +163,7 @@
   },
   "26-62": {
    "r": [
+    "lim-y-transplant-immunology-1#이식 거부 시기별 ★",
     "lim-y-transplant-immunology-1#Direct vs Indirect allorecognition"
    ]
   },
@@ -187,8 +174,7 @@
   },
   "25-39": {
    "r": [
-    "lim-y-transplant-immunology-1#Ⅲ형 과민반응(26Pま)",
-    "lim-y-transplant-immunology-1#Ⅱ형 과민반응(26Pま)"
+    "lim-y-transplant-immunology-1#Ⅲ형 과민반응(26Pま)"
    ]
   },
   "26-57": {
@@ -209,7 +195,6 @@
   "26-60": {
    "r": [
     "lim-y-transplant-immunology-2#IL-2 신호 차단",
-    "lim-y-transplant-immunology-2#Calcineurin 억제제(26Pま)",
     "lim-y-transplant-immunology-2#림프구 제거 항체"
    ]
   },
@@ -226,14 +211,13 @@
   "26-65": {
    "r": [
     "lim-y-transplant-immunology-2#Calcineurin 억제제(26Pま)",
-    "lim-y-transplant-immunology-2#림프구 제거 항체",
-    "lim-y-transplant-immunology-2#공동자극 차단"
+    "lim-y-transplant-immunology-2#림프구 제거 항체"
    ]
   },
   "25-37": {
    "r": [
     "lim-y-transplant-immunology-2#거부반응 기전(3강과 연결)",
-    "lim-y-transplant-immunology-1#Direct vs Indirect allorecognition"
+    "lim-y-transplant-immunology-1#이식 거부 시기별 ★"
    ]
   },
   "25-41": {
@@ -253,7 +237,6 @@
   },
   "25-44": {
    "r": [
-    "lim-y-transplant-immunology-2#Calcineurin 억제제(26Pま)",
     "lim-y-transplant-immunology-2#IL-2 신호 차단",
     "lim-y-transplant-immunology-2#림프구 제거 항체"
    ]
@@ -276,8 +259,8 @@
   },
   "25-49": {
    "r": [
-    "lim-y-transplant-immunology-1#Direct vs Indirect allorecognition",
-    "lim-y-transplant-immunology-2#거부반응 기전(3강과 연결)"
+    "lim-y-transplant-immunology-2#거부반응 기전(3강과 연결)",
+    "lim-y-transplant-immunology-1#이식 거부 시기별 ★"
    ]
   },
   "26-29": {
@@ -333,6 +316,11 @@
   "23-75": {
    "r": [
     "yoon-ym-aki#신전성 vs 신성 지표 ★(26Pま)"
+   ]
+  },
+  "23-78": {
+   "r": [
+    "yoon-ym-aki#신성(ATN · AIN)"
    ]
   },
   "23-79": {
@@ -395,6 +383,12 @@
     "kim-hr-glomerular-1#감염후 사구체신염(PSGN)"
    ]
   },
+  "22-82": {
+   "r": [
+    "kim-hr-glomerular-1#사구체성 vs 비사구체성 혈뇨 ★",
+    "kim-sm-urinalysis#원주(cast)(26Pま)"
+   ]
+  },
   "26-87": {
    "r": [
     "kim-hr-glomerular-2#막신장병증(MN)",
@@ -413,8 +407,7 @@
   },
   "26-90": {
    "r": [
-    "kim-hr-glomerular-1#혈뇨 정의 · 연령(26Pま)",
-    "kim-hr-glomerular-1#사구체성 vs 비사구체성 혈뇨 ★"
+    "kim-hr-glomerular-1#혈뇨 정의 · 연령(26Pま)"
    ]
   },
   "25-102": {
@@ -424,9 +417,8 @@
   },
   "25-93": {
    "r": [
-    "kim-hr-glomerular-2#RPGN · 혈관염",
     "kim-hr-glomerular-1#RPGN(반달 사구체신염)",
-    "kim-hr-glomerular-1#사구체 질환 5대 증후군"
+    "kim-hr-glomerular-2#RPGN · 혈관염"
    ]
   },
   "25-95": {
@@ -441,9 +433,8 @@
   },
   "23-102": {
    "r": [
-    "kim-hr-glomerular-2#RPGN · 혈관염",
     "kim-hr-glomerular-1#RPGN(반달 사구체신염)",
-    "kim-hr-glomerular-1#사구체 질환 5대 증후군"
+    "kim-hr-glomerular-2#RPGN · 혈관염"
    ]
   },
   "23-98": {
@@ -451,10 +442,16 @@
     "kim-hr-glomerular-2#당뇨병성 신증 감별"
    ]
   },
+  "22-62": {
+   "r": [
+    "kim-hr-glomerular-1#RPGN(반달 사구체신염)",
+    "hong-r-renal-pathology#RPGN(반달 사구체신염) ★(26Pま)"
+   ]
+  },
   "22-74": {
    "r": [
     "kim-hr-glomerular-2#MPGN",
-    "kim-hr-glomerular-1#사구체 질환 5대 증후군"
+    "kim-hr-glomerular-1#혈청 표지자 3가지 ★(26Pま)"
    ]
   },
   "22-80": {
@@ -474,9 +471,7 @@
   },
   "22-85": {
    "r": [
-    "kim-hr-glomerular-2#MPGN",
-    "kim-hr-glomerular-1#사구체 질환 5대 증후군",
-    "kim-hr-glomerular-1#당뇨병성 신병증"
+    "kim-hr-glomerular-2#무증상 혈뇨 질환"
    ]
   },
   "22-87": {
@@ -487,13 +482,18 @@
   "22-88": {
    "r": [
     "kim-hr-glomerular-1#RPGN(반달 사구체신염)",
-    "kim-hr-glomerular-2#RPGN · 혈관염",
-    "kim-hr-glomerular-1#사구체 질환 5대 증후군"
+    "kim-hr-glomerular-2#RPGN · 혈관염"
    ]
   },
   "23-31": {
    "r": [
-    "kim-hr-glomerular-1#사구체성 vs 비사구체성 혈뇨 ★"
+    "kim-hr-glomerular-1#사구체성 vs 비사구체성 혈뇨 ★",
+    "jung-jh-clinical-approach#혈뇨 + 혈괴 ★(26Pま)"
+   ]
+  },
+  "26-92": {
+   "r": [
+    "shin-bc-ckd#병기(G1~G5) ★"
    ]
   },
   "26-93": {
@@ -521,14 +521,35 @@
     "shin-bc-ckd#CKD-MBD ★(26Pま)"
    ]
   },
+  "25-70": {
+   "r": [
+    "shin-bc-ckd#병기(G1~G5) ★"
+   ]
+  },
   "25-71": {
    "r": [
-    "shin-bc-ckd#투석해도 지속되는 이상 ★(26Pま)"
+    "shin-bc-ckd#투석해도 지속되는 이상 ★(26Pま)",
+    "shin-bc-ckd#요독 증상(26Pま)"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "shin-bc-ckd#신기능 저하와 혈중 농도 그래프 ★(26Pま)"
    ]
   },
   "25-73": {
    "r": [
     "shin-bc-ckd#요독성 심낭염"
+   ]
+  },
+  "25-75": {
+   "r": [
+    "shin-bc-ckd#CKD-MBD ★(26Pま)"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "shin-bc-ckd#병기(G1~G5) ★"
    ]
   },
   "23-58": {
@@ -543,7 +564,12 @@
   },
   "23-60": {
    "r": [
-    "shin-bc-rrt-vascular#투석 불균형 증후군 (26Pま)"
+    "shin-bc-ckd#기타 합병증"
+   ]
+  },
+  "22-89": {
+   "r": [
+    "shin-bc-ckd#병기(G1~G5) ★"
    ]
   },
   "22-90": {
@@ -554,6 +580,12 @@
   "22-91": {
    "r": [
     "shin-bc-ckd#신기능 저하와 혈중 농도 그래프 ★(26Pま)"
+   ]
+  },
+  "22-92": {
+   "r": [
+    "shin-bc-ckd#신대체요법 적응증(26Pま)",
+    "kim-hr-glomerular-1#당뇨병성 신병증"
    ]
   },
   "22-94": {
@@ -603,6 +635,7 @@
   },
   "26-107": {
    "r": [
+    "hong-jh-gu-imaging#신피질 괴사 (26Pま)",
     "shin-bc-rrt-vascular#임신과 신장 (26Pま)"
    ]
   },
@@ -624,7 +657,9 @@
   "25-116": {
    "r": [
     "shin-bc-rrt-vascular#임신과 신장 (26Pま)"
-   ]
+   ],
+   "n": "- 콩팥경색(renal infarction): 대부분 색전. 심방세동으로 생긴 혈전이 콩팥동맥을 막는다.\n- 갑작스러운 옆구리 통증 + 혈뇨 + 발열·CVA 압통 + LDH 상승\n- 통상 CT로 진단(쐐기 모양 조영 결손), 확진은 콩팥동맥조영술\n- 급성이면 수술보다 약물 치료: 항응고제(warfarin)",
+   "nb": "26 학습부 16번(검안) · 임신과 신장 및 신혈관 질환"
   },
   "25-76": {
    "r": [
@@ -648,13 +683,26 @@
   },
   "25-81": {
    "r": [
-    "shin-bc-rrt-vascular#이식 후 감염 (26Pま)",
-    "shin-bc-rrt-vascular#거부반응 (25·26Pま)"
+    "shin-bc-rrt-vascular#이식 후 감염 (26Pま)"
    ]
+  },
+  "25-82": {
+   "r": [
+    "shin-bc-rrt-vascular#임신과 신장 (26Pま)",
+    "kim-hr-glomerular-2#신증후군 일반"
+   ],
+   "n": "- 신증후군(특히 막신장병증·MPGN·아밀로이드증)은 과응고 상태라 콩팥정맥 혈전증이 잘 생긴다.\n- 왼쪽 콩팥정맥이 길어 주로 왼쪽에 생기고, 왼쪽 고환정맥이 막혀 왼쪽 덩굴정맥류가 동반된다.\n- 진단: 선택적 콩팥정맥조영술 / 치료: 항응고제(warfarin)",
+   "nb": "26 학습부 16번(검안) · 임신과 신장 및 신혈관 질환"
   },
   "25-83": {
    "r": [
     "shin-bc-rrt-vascular#ADPKD (26Pま)"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)",
+    "yoon-ym-aki#신전성 vs 신성 지표 ★(26Pま)"
    ]
   },
   "23-61": {
@@ -664,9 +712,7 @@
   },
   "23-65": {
    "r": [
-    "shin-bc-rrt-vascular#거부반응 (25·26Pま)",
-    "shin-bc-rrt-vascular#이식 후 감염 (26Pま)",
-    "shin-bc-rrt-vascular#신장이식 검사·면역억제"
+    "shin-bc-rrt-vascular#이식 후 감염 (26Pま)"
    ]
   },
   "23-67": {
@@ -675,6 +721,11 @@
    ]
   },
   "23-68": {
+   "r": [
+    "shin-bc-rrt-vascular#ADPKD (26Pま)"
+   ]
+  },
+  "23-69": {
    "r": [
     "shin-bc-rrt-vascular#ADPKD (26Pま)"
    ]
@@ -692,6 +743,16 @@
   "22-102": {
    "r": [
     "shin-bc-rrt-vascular#신동맥 협착 · FMD"
+   ]
+  },
+  "22-103": {
+   "r": [
+    "shin-bc-rrt-vascular#ADPKD (26Pま)"
+   ]
+  },
+  "22-104": {
+   "r": [
+    "shin-bc-rrt-vascular#ADPKD (26Pま)"
    ]
   },
   "22-105": {
@@ -724,6 +785,12 @@
     "shin-bc-rrt-vascular#투석 중 저혈압 (25·26Pま)"
    ]
   },
+  "26-70": {
+   "r": [
+    "jung-jh-clinical-approach#주요 신장 증후군 ★(26Pま)",
+    "kim-sm-urinalysis#원주(cast)(26Pま)"
+   ]
+  },
   "26-74": {
    "r": [
     "jung-jh-clinical-approach#신생검 금기 ★(26Pま)"
@@ -754,9 +821,21 @@
     "jung-jh-clinical-approach#단백뇨 종류"
    ]
   },
+  "23-34": {
+   "r": [
+    "jung-jh-clinical-approach#주요 신장 증후군 ★(26Pま)",
+    "kim-hr-glomerular-2#신증후군 일반"
+   ]
+  },
   "22-56": {
    "r": [
     "jung-jh-clinical-approach#신생검 금기 ★(26Pま)"
+   ]
+  },
+  "22-67": {
+   "r": [
+    "jung-jh-clinical-approach#주요 신장 증후군 ★(26Pま)",
+    "kim-sm-urinalysis#원주(cast)(26Pま)"
    ]
   },
   "22-70": {
@@ -781,8 +860,8 @@
   },
   "25-53": {
    "r": [
-    "jung-jh-electrolyte-1#체액량 조절 vs 삼투압 조절 ★(26Pま)",
-    "jung-jh-electrolyte-1#체액 부족(volume depletion)"
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)",
+    "yoon-ym-aki#신전성 vs 신성 지표 ★(26Pま)"
    ]
   },
   "25-56": {
@@ -795,6 +874,12 @@
     "jung-jh-electrolyte-1#체액 과다(volume expansion)"
    ]
   },
+  "25-59": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)",
+    "jung-jh-clinical-approach#체액 구획(전해질 도입)"
+   ]
+  },
   "25-60": {
    "r": [
     "jung-jh-electrolyte-1#삼투성 탈수초 증후군(ODS)"
@@ -803,6 +888,16 @@
   "25-66": {
    "r": [
     "jung-jh-electrolyte-1#저나트륨혈증 접근 ★(26Pま)"
+   ]
+  },
+  "23-96": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)"
+   ]
+  },
+  "22-59": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)"
    ]
   },
   "22-65": {
@@ -817,7 +912,8 @@
   },
   "26-67": {
    "r": [
-    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)"
+    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)",
+    "jung-jh-electrolyte-2#산염기 접근 (26Pま)"
    ]
   },
   "26-68": {
@@ -843,8 +939,7 @@
   },
   "26-77": {
    "r": [
-    "jung-jh-electrolyte-2#RTA",
-    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)"
+    "jung-jh-electrolyte-2#RTA"
    ]
   },
   "25-62": {
@@ -855,24 +950,23 @@
   "25-65": {
    "r": [
     "jung-jh-electrolyte-2#산염기 접근 (26Pま)",
-    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)"
+    "jung-jh-electrolyte-2#대사성 알칼리증 (26Pま)"
    ]
   },
   "23-32": {
    "r": [
-    "jung-jh-electrolyte-2#저나트륨 · 고나트륨",
-    "jung-jh-electrolyte-1#저나트륨혈증 접근 ★(26Pま)"
+    "jung-jh-electrolyte-1#교정 속도 · 3% 식염수 ★(26Pま)",
+    "jung-jh-electrolyte-2#저나트륨 · 고나트륨"
    ]
   },
   "23-33": {
    "r": [
-    "jung-jh-electrolyte-1#저나트륨혈증 접근 ★(26Pま)",
+    "jung-jh-electrolyte-1#SIAD 진단 기준 ★(26Pま)",
     "jung-jh-electrolyte-2#저나트륨 · 고나트륨"
    ]
   },
   "23-35": {
    "r": [
-    "jung-jh-electrolyte-1#교정 속도 · 3% 식염수 ★(26Pま)",
     "jung-jh-electrolyte-2#저칼륨혈증 (26Pま)"
    ]
   },
@@ -902,6 +996,11 @@
     "jung-jh-electrolyte-2#산염기 접근 (26Pま)"
    ]
   },
+  "22-15": {
+   "r": [
+    "jung-jh-electrolyte-2#산염기 접근 (26Pま)"
+   ]
+  },
   "22-60": {
    "r": [
     "jung-jh-electrolyte-2#고칼륨혈증 (26Pま)"
@@ -919,7 +1018,7 @@
   },
   "22-69": {
    "r": [
-    "jung-jh-electrolyte-1#저나트륨혈증 접근 ★(26Pま)",
+    "jung-jh-electrolyte-1#SIAD 진단 기준 ★(26Pま)",
     "jung-jh-electrolyte-2#저나트륨 · 고나트륨"
    ]
   },
@@ -943,9 +1042,27 @@
     "jung-jh-electrolyte-2#Bartter · Gitelman"
    ]
   },
+  "23-21": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)",
+    "jung-jh-electrolyte-2#삼투압 · 수액"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "jung-jh-clinical-approach#체액 구획(전해질 도입)",
+    "jung-jh-electrolyte-1#체액량 조절 vs 삼투압 조절 ★(26Pま)"
+   ]
+  },
   "23-24": {
    "r": [
     "jung-jh-electrolyte-2#산염기 접근 (26Pま)"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "jung-jh-electrolyte-1#체액량 조절 vs 삼투압 조절 ★(26Pま)",
+    "jung-jh-electrolyte-1#Tonicity(26Pま)"
    ]
   },
   "23-26": {
@@ -958,6 +1075,24 @@
     "jung-jh-clinical-approach#주요 신장 증후군 ★(26Pま)"
    ]
   },
+  "23-28": {
+   "r": [
+    "jung-jh-clinical-approach#주요 신장 증후군 ★(26Pま)"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)",
+    "yoon-ym-aki#신전성 vs 신성 지표 ★(26Pま)"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 과다(volume expansion)"
+   ],
+   "n": "- 고리 이뇨제(furosemide)가 가장 강력하고 신장 기능에 상관없이 쓸 수 있다.\n- CKD 환자에게 원위세관에 작용하는 이뇨제(thiazide)는 효과가 떨어진다.\n- 저염식·이뇨제로 안 되면 한외여과로 수분을 뺀다.",
+   "nb": "26 학습부 09번(검안) · 전해질 Ⅰ"
+  },
   "26-13": {
    "r": [
     "jung-ar-renal-nuclear#검사 준비"
@@ -965,8 +1100,7 @@
   },
   "25-68": {
    "r": [
-    "jung-ar-renal-nuclear#Tc-99m DMSA ★",
-    "jung-ar-renal-nuclear#Tc-99m MAG3"
+    "jung-ar-renal-nuclear#Tc-99m DMSA ★"
    ]
   },
   "25-69": {
@@ -987,7 +1121,8 @@
   "22-107": {
    "r": [
     "jung-ar-renal-nuclear#Tc-99m DTPA",
-    "jung-ar-renal-nuclear#Tc-99m MAG3"
+    "jung-ar-renal-nuclear#Tc-99m MAG3",
+    "jung-ar-renal-nuclear#Tc-99m DMSA ★"
    ]
   },
   "22-17": {
@@ -1012,8 +1147,7 @@
   },
   "26-110": {
    "r": [
-    "lim-dh-urolithiasis#응급 배액 ★(26Pま)",
-    "lim-dh-urolithiasis#체외충격파쇄석술(SWL)"
+    "lim-dh-urolithiasis#응급 배액 ★(26Pま)"
    ]
   },
   "25-108": {
@@ -1023,20 +1157,24 @@
   },
   "25-113": {
    "r": [
-    "lim-dh-urolithiasis#체외충격파쇄석술(SWL)"
+    "lim-dh-urolithiasis#응급 배액 ★(26Pま)",
+    "lim-dh-uti#감염된 요로 폐색 (26Pま)"
    ]
   },
   "23-108": {
    "r": [
-    "lim-dh-urolithiasis#내시경 · 경피적 수술",
     "lim-dh-urolithiasis#응급 배액 ★(26Pま)",
     "lim-dh-uti#감염된 요로 폐색 (26Pま)"
    ]
   },
   "22-47": {
    "r": [
-    "lim-dh-urolithiasis#응급 배액 ★(26Pま)",
-    "lim-dh-urolithiasis#내시경 · 경피적 수술"
+    "lim-dh-urolithiasis#응급 배액 ★(26Pま)"
+   ]
+  },
+  "21-56": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 과다(volume expansion)"
    ]
   },
   "21-86": {
@@ -1092,7 +1230,9 @@
   "23-103": {
    "r": [
     "lim-dh-uti#공기증 신우신염"
-   ]
+   ],
+   "n": "- 황색육아종깔때기신장염(XGP): 결석·요로 폐색이 있는 콩팥의 아급성 감염(P. mirabilis 최다, E. coli)\n- 심하지 않은 38도 정도의 열과 옆구리 통증이 오래간다. CT에서 '곰발바닥' 모양\n- 신장종양과 구분이 어려워 신장절제술 또는 부분절제술을 한다.\n- 당뇨 + 쇼크·의식 저하 + 신실질 내 공기면 공기증 신우신염",
+   "nb": "26 학습부 19번(검안) · 요로감염"
   },
   "23-104": {
    "r": [
@@ -1103,6 +1243,13 @@
    "r": [
     "lim-dh-uti#요도염 (26Pま)"
    ]
+  },
+  "23-106": {
+   "r": [
+    "lim-dh-uti#매독 혈청검사 (26Pま)"
+   ],
+   "n": "- 1기 매독: 무통성·단발성 굳은 궤양 / 2기 매독: 전신 발진(손바닥·발바닥 확인), 편평콘딜롬(condyloma lata, 표면에 균이 많음)\n- 첨규콘딜롬(condyloma acuminata)은 HPV 6·11이 원인\n- 2기 매독 치료: benzathine penicillin G 1회 근주",
+   "nb": "26 학습부 19번(검안) · 요로감염"
   },
   "22-42": {
    "r": [
@@ -1126,7 +1273,8 @@
   },
   "22-53": {
    "r": [
-    "lim-dh-urolithiasis#통증 기전(26Pま)"
+    "lim-dh-urolithiasis#통증 기전(26Pま)",
+    "lim-dh-urolithiasis#영상 진단 ★(26Pま)"
    ]
   },
   "26-48": {
@@ -1159,16 +1307,25 @@
     "kim-ms-bph-upjo#UPJO"
    ]
   },
+  "25-17": {
+   "r": [
+    "kim-ms-bph-upjo#PCN · DJ stent (26Pま)"
+   ]
+  },
   "25-18": {
+   "r": [
+    "kim-ms-bph-upjo#BPH 수술 (25·26Pま)"
+   ]
+  },
+  "25-19": {
    "r": [
     "kim-ms-bph-upjo#BPH 수술 (25·26Pま)"
    ]
   },
   "25-20": {
    "r": [
-    "kim-ms-bph-upjo#BPH 수술 (25·26Pま)",
-    "kim-ms-bph-upjo#BPH 진단 (25·26Pま)",
-    "kim-ms-bph-upjo#BPH 약물 (25·26Pま)"
+    "kim-ms-bph-upjo#BPH 약물 (25·26Pま)",
+    "kim-ms-bph-upjo#BPH 진단 (25·26Pま)"
    ]
   },
   "23-44": {
@@ -1204,7 +1361,6 @@
   },
   "25-13": {
    "r": [
-    "kim-ms-gu-tumor#신낭종 · Bosniak (26Pま)",
     "kim-ms-gu-tumor#신세포암(RCC)"
    ]
   },
@@ -1235,8 +1391,8 @@
   },
   "26-45": {
    "r": [
-    "kim-ms-gu-trauma#신장 손상 — 치료",
-    "kim-ms-gu-trauma#신장 손상 — 등급"
+    "kim-ms-gu-trauma#신장 손상 — 등급",
+    "kim-ms-gu-trauma#신장 손상 — 치료"
    ]
   },
   "26-47": {
@@ -1251,7 +1407,6 @@
   },
   "25-12": {
    "r": [
-    "kim-ms-gu-trauma#신장 손상 — 치료",
     "kim-ms-gu-trauma#신장 손상 — 등급"
    ]
   },
@@ -1277,9 +1432,7 @@
   },
   "26-21": {
    "r": [
-    "ko-yk-peds-glomerular#혈뇨 감별",
-    "ko-yk-peds-glomerular#IgA 신병증",
-    "ko-yk-peds-urology#요석 · 고칼슘뇨증"
+    "ko-yk-peds-glomerular#혈뇨 감별"
    ]
   },
   "26-22": {
@@ -1334,7 +1487,8 @@
   },
   "22-63": {
    "r": [
-    "ko-yk-peds-glomerular#신증후군·MCNS (25·26Pま)"
+    "ko-yk-peds-glomerular#신증후군·MCNS (25·26Pま)",
+    "kim-hr-glomerular-2#신증후군 일반"
    ]
   },
   "26-27": {
@@ -1359,8 +1513,7 @@
   },
   "25-103": {
    "r": [
-    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)",
-    "yoo-ys-vascular-access#인조혈관 (graft)"
+    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)"
    ]
   },
   "25-104": {
@@ -1375,14 +1528,12 @@
   },
   "23-47": {
    "r": [
-    "yoo-ys-vascular-access#중심정맥 협착 (26Pま)",
-    "yoo-ys-vascular-access#혈류빼앗김(steal) 증후군 (26Pま)"
+    "yoo-ys-vascular-access#중심정맥 협착 (26Pま)"
    ]
   },
   "22-18": {
    "r": [
-    "yoo-ys-vascular-access#인조혈관 (graft)",
-    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)"
+    "yoo-ys-vascular-access#인조혈관 (graft)"
    ]
   },
   "22-19": {
@@ -1432,7 +1583,7 @@
   },
   "26-16": {
    "r": [
-    "hong-jh-gu-imaging#신피질 괴사 (26Pま)"
+    "hong-jh-gu-imaging#급성 신우신염 (26Pま)"
    ]
   },
   "26-17": {
@@ -1447,14 +1598,166 @@
   },
   "25-23": {
    "r": [
-    "hong-jh-gu-imaging#신피질 괴사 (26Pま)",
-    "hong-jh-gu-imaging#급성 신우신염 (26Pま)"
+    "hong-jh-gu-imaging#신피질 괴사 (26Pま)"
+   ]
+  },
+  "21-17-1": {
+   "r": [
+    "hong-r-renal-pathology#아밀로이드증"
+   ]
+  },
+  "21-18": {
+   "r": [
+    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)"
+   ]
+  },
+  "21-19": {
+   "r": [
+    "kim-ms-gu-tumor#신세포암(RCC)"
+   ]
+  },
+  "21-32": {
+   "r": [
+    "yoo-ys-vascular-access#접근로 감염"
+   ]
+  },
+  "21-33": {
+   "r": [
+    "yoo-ys-vascular-access#중심정맥 협착 (26Pま)"
+   ]
+  },
+  "21-34": {
+   "r": [
+    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "yoo-ys-vascular-access#접근로 준비",
+    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)"
+   ]
+  },
+  "21-37": {
+   "r": [
+    "jung-ar-renal-nuclear#Tc-99m DMSA ★",
+    "ko-yk-peds-urology#APN vs 방광염"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "jung-ar-renal-nuclear#Tc-99m MAG3",
+    "jung-ar-renal-nuclear#Tc-99m DTPA"
+   ]
+  },
+  "21-52": {
+   "r": [
+    "jung-jh-electrolyte-1#저나트륨혈증 접근 ★(26Pま)"
+   ]
+  },
+  "21-53": {
+   "r": [
+    "jung-jh-electrolyte-2#RTA"
+   ]
+  },
+  "21-55": {
+   "r": [
+    "jung-jh-electrolyte-1#체액 부족(volume depletion)"
+   ]
+  },
+  "21-57": {
+   "r": [
+    "jung-jh-clinical-approach#단백뇨 종류"
+   ]
+  },
+  "21-58": {
+   "r": [
+    "jung-jh-electrolyte-2#산염기 접근 (26Pま)",
+    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)"
+   ]
+  },
+  "21-59": {
+   "r": [
+    "kim-hr-glomerular-2#루푸스콩팥염"
+   ]
+  },
+  "21-60": {
+   "r": [
+    "hong-r-renal-pathology#RPGN(반달 사구체신염) ★(26Pま)",
+    "kim-hr-glomerular-1#RPGN(반달 사구체신염)"
+   ]
+  },
+  "21-61": {
+   "r": [
+    "kim-hr-glomerular-1#혈청 표지자 3가지 ★(26Pま)",
+    "kim-hr-glomerular-1#감염후 사구체신염(PSGN)"
+   ]
+  },
+  "21-62": {
+   "r": [
+    "kim-hr-glomerular-2#IgA 콩팥병"
+   ]
+  },
+  "21-63": {
+   "r": [
+    "kim-hr-glomerular-2#당뇨병성 신증 감별"
+   ]
+  },
+  "21-65": {
+   "r": [
+    "kim-ms-gu-tumor#방광암",
+    "kim-hr-glomerular-1#혈뇨 정의 · 연령(26Pま)"
+   ]
+  },
+  "21-66": {
+   "r": [
+    "yoon-ym-tubulointerstitial#NSAID 신합병증",
+    "yoon-ym-tubulointerstitial#급성 사이질 신염(AIN) (26Pま)"
+   ]
+  },
+  "21-77": {
+   "r": [
+    "lim-dh-uti#요도염 (26Pま)"
+   ]
+  },
+  "21-78": {
+   "r": [
+    "kim-ms-gu-trauma#요관 손상"
+   ]
+  },
+  "21-79": {
+   "r": [
+    "kim-ms-gu-trauma#후부요도 손상 (26Pま)",
+    "kim-ms-gu-trauma#전부요도 손상"
+   ]
+  },
+  "21-80": {
+   "r": [
+    "ko-yk-peds-urology#고환 염전 (26Pま)"
+   ],
+   "n": "- 급성 부고환염: 요로 균이 거슬러 올라가 생긴다. 40대 이하는 C. trachomatis, 40대 이상은 E. coli\n- 고열 + 음낭 통증, 음낭을 올리면 통증이 줄어든다(Prehn 징후).\n- 치료: quinolone 계열 항생제",
+   "nb": "26 학습부 19번(검안) · 요로감염"
+  },
+  "21-81-1": {
+   "r": [
+    "yoon-ym-aki#조영제 AKI(CI-AKI)"
+   ],
+   "n": "- 콩팥 죽상색전증(콜레스테롤 색전증): 동맥경화가 심한 고령에서 관상동맥조영술·대동맥 수술 뒤에 잘 생긴다.\n- 그물모양 발진(livedo reticularis) + 호산구 증가·호산구뇨, 신기능은 몇 주에 걸쳐 서서히 나빠진다.\n- 생검에서 콜레스테롤 결정이 빠져나간 자리가 보인다. 효과적인 치료는 따로 없다.\n- 조영제 AKI는 노출 뒤 48시간 안에 시작하고 피부 발진이 없다.",
+   "nb": "26 학습부 16번(검안) · 임신과 신장 및 신혈관 질환"
+  },
+  "21-82": {
+   "r": [
+    "yoon-ym-aki#신전성 vs 신성 지표 ★(26Pま)"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "jung-ar-renal-nuclear#이뇨 신스캔 해석 ★★★"
    ]
   },
   "V01": {
    "r": [
-    "kim-sm-renal-function#소변 채취 ★(26Pま)",
-    "kim-sm-renal-function#ACR · PCR 정량"
+    "kim-sm-renal-function#ACR · PCR 정량",
+    "kim-sm-renal-function#소변 채취 ★(26Pま)"
    ]
   },
   "V02": {
@@ -1476,16 +1779,13 @@
   },
   "V05": {
    "r": [
-    "hong-r-renal-pathology#IgA 콩팥병 ★(26Pま)",
-    "hong-r-renal-pathology#막신장병증(MN)",
-    "hong-r-renal-pathology#루푸스콩팥염"
+    "hong-r-renal-pathology#RPGN(반달 사구체신염) ★(26Pま)",
+    "hong-r-renal-pathology#막신장병증(MN)"
    ]
   },
   "V06": {
    "r": [
-    "hong-r-renal-pathology#막신장병증(MN)",
-    "hong-r-renal-pathology#아밀로이드증",
-    "hong-r-renal-pathology#미세변화신증(MCD) ★(26Pま)"
+    "hong-r-renal-pathology#막신장병증(MN)"
    ]
   },
   "V07": {
@@ -1495,8 +1795,7 @@
   },
   "V08": {
    "r": [
-    "hong-r-renal-pathology#알포트 증후군",
-    "hong-r-renal-pathology#루푸스콩팥염"
+    "hong-r-renal-pathology#알포트 증후군"
    ]
   },
   "V09": {
@@ -1507,7 +1806,7 @@
   "V10": {
    "r": [
     "lim-y-transplant-immunology-2#Cross-match",
-    "lim-y-transplant-immunology-2#GVHD · GVL(26Pま)"
+    "lim-y-transplant-immunology-1#이식 거부 시기별 ★"
    ]
   },
   "V11": {
@@ -1547,9 +1846,7 @@
   },
   "V18": {
    "r": [
-    "kim-hr-glomerular-2#FSGS",
-    "kim-hr-glomerular-2#미세변화신증(MCD)",
-    "kim-hr-glomerular-2#막신장병증(MN)"
+    "kim-hr-glomerular-2#FSGS"
    ]
   },
   "V19": {
@@ -1559,9 +1856,7 @@
   },
   "V20": {
    "r": [
-    "kim-hr-glomerular-2#미세변화신증(MCD)",
-    "kim-hr-glomerular-2#막신장병증(MN)",
-    "kim-hr-glomerular-2#MPGN"
+    "kim-hr-glomerular-2#막신장병증(MN)"
    ]
   },
   "V21": {
@@ -1601,14 +1896,13 @@
   },
   "V28": {
    "r": [
-    "jung-jh-electrolyte-2#대사성 산증 원인 (26Pま)",
-    "jung-jh-electrolyte-2#저칼륨혈증 (26Pま)",
     "jung-jh-electrolyte-2#RTA"
    ]
   },
   "V29": {
    "r": [
-    "jung-ar-renal-nuclear#검사 준비"
+    "jung-ar-renal-nuclear#검사 준비",
+    "jung-ar-renal-nuclear#이뇨 신스캔 해석 ★★★"
    ]
   },
   "V30": {
@@ -1628,8 +1922,8 @@
   },
   "V33": {
    "r": [
-    "lim-dh-uti#급성 방광염",
-    "lim-dh-urolithiasis#통증 기전(26Pま)"
+    "lim-dh-uti#국소 vs 전신 UTI (26Pま)",
+    "lim-dh-uti#신우신염 · 영상"
    ]
   },
   "V34": {
@@ -1669,6 +1963,7 @@
   },
   "V41": {
    "r": [
+    "yoo-ys-vascular-access#자가혈관 동정맥루 (fistula)",
     "yoo-ys-vascular-access#접근로 준비"
    ]
   },
@@ -1681,8 +1976,7 @@
   },
   "V43": {
    "r": [
-    "yoo-ys-vascular-access#혈류빼앗김(steal) 증후군 (26Pま)",
-    "yoo-ys-vascular-access#중심정맥 협착 (26Pま)"
+    "yoo-ys-vascular-access#혈류빼앗김(steal) 증후군 (26Pま)"
    ]
   },
   "V44": {
