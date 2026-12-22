@@ -14,6 +14,7 @@ CIR = '①②③④⑤⑥⑦'
 MODE = {'repeat': '반복 출제', 'minor': '소폭 변형', 'major': '대폭 변형'}
 LV = {'minor': '소폭', 'major': '대폭'}
 e = html.escape
+BIG = set()
 RESOLVED = False  # meta.answer_basis == '교과서' → 미검증 문항도 복원 답이 아니라 교과서로 다시 푼 답
 
 
@@ -21,7 +22,7 @@ def ytag(k):
     return f'<span class="tag">20{k[:2]} #{k[3:].replace("-1", "")}</span>'
 
 
-def q_html(n, x, by_id):
+def q_html(n, x, by_id, band=''):
     tags = ''
     if x.get('v'):
         b = by_id.get(x.get('base'))
@@ -34,7 +35,8 @@ def q_html(n, x, by_id):
         tags += '<span class="tag u">미검증</span>'
     elif x.get('vb'):
         tags += f'<span class="tag {"k1" if x["vb"] in ("초안", "25학습부") else "k2"}">{"25 학습부" if x["vb"] == "25학습부" else x["vb"]} 검증</span>'
-    imgs = ''.join(f'<div class="img"><img src="{(R / x["_slug"] / s).as_uri()}"></div>' for s in x.get('img', []))
+    big = ' big' if x['id'] in BIG else ''  # meta.pdf_big: 심전도 여러 장을 세로로 붙인 그림처럼 크게 실을 문항
+    imgs = ''.join(f'<div class="img{big}"><img src="{(R / x["_slug"] / s).as_uri()}"></div>' for s in x.get('img', []))
     if x.get('t') == 's':  # 주관식: 선지 대신 답 쓰는 칸
         tags += '<span class="tag s">주관식</span>'
         opts = '<div class="blank">답: </div>'
@@ -66,14 +68,15 @@ def q_html(n, x, by_id):
     if x.get('v') and x.get('vn'):
         extra += f'<div class="lv">{"출제 형식" if x.get("pred") else "변형 내용"}: {e(x["vn"])}</div>'
     src = f'<div class="src">근거: {e(x["B"])}</div>' if x.get('B') else ''
-    return (f'<div class="q" id="q{n}"><div class="qh"><b>{n}.</b>{tags}</div><div class="stem">{x["stem"]}</div>{imgs}'
+    return (f'<div class="q" id="q{n}">{band}<div class="qh"><b>{n}.</b>{tags}</div><div class="stem">{x["stem"]}</div>{imgs}'
             f'{opts}<div class="ans"><div class="h">정답 {e(A)}</div>'
             f'<div>{e(x["E"])}</div>{src}{extra}</div></div>')
 
 
 def render(slug):
-    global RESOLVED
+    global RESOLVED, BIG
     meta, qs = load_subject(slug)
+    BIG = set(meta.get('pdf_big', []))
     RESOLVED = meta.get('answer_basis') == '교과서'
     for x in qs:
         x['_slug'] = slug
@@ -114,9 +117,10 @@ def render(slug):
         out.append(f'<section class="ch"><h2>{e(c["title"])}</h2><div class="chsub">2026 담당: {e(c["prof"])} 교수님 · {len(xs)}문항 · {MODE.get(c["mode"], c["mode"])}</div>')
         g = None
         for x in xs:
+            band = ''  # 묶음 제목은 첫 문항 안에 넣는다(따로 두면 그림이 큰 문항 앞에서 제목만 있는 쪽이 생김)
             if x.get('g') != g:
-                g = x.get('g'); out.append(f'<div class="band">{e(g or "")}</div>')
-            n += 1; out.append(q_html(n, x, by_id))
+                g = x.get('g'); band = f'<div class="band">{e(g or "")}</div>'
+            n += 1; out.append(q_html(n, x, by_id, band))
         out.append('</section>')
     if var:
         out.append('<section class="ch"><h2>예상 변형 문항</h2><div class="chsub">교수님별 변형 수준(소폭: 보기·수치·발문 변경 / 대폭: 같은 개념을 다른 증례·형식으로)에 맞춰 만든 예상 문제입니다.</div>')
