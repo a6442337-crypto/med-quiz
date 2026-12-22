@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 표는 글자로 되어 있어 확대해도 선명하고, 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+  "updated": "2026-12-22",
+  "note": "26 학습부 검안본을 바탕으로 교수님별로 정리한 표입니다. 표는 글자로 되어 있어 확대해도 선명하고, 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다. 「26ま」는 2026년 본시험에 나온 내용입니다. 2026-12-22에 강의마다 표가 하나씩은 있도록 14개를 새로 넣었습니다.",
   "profs": [
     {
       "prof": "안지예",
@@ -25,6 +25,39 @@
           "img": "summary/ahn-peripheral-muscle.jpg",
           "pdf": "summary/ahn-peripheral-muscle.pdf",
           "src": "26 학습부 17번 · 소아 말초신경, 근육질환 (사진은 기출 그림)"
+        },
+        {
+          "title": "소아 — 뇌 발달기형·신경피부증후군·뇌성마비",
+          "html": "summary/ahn-peds-malformation-skin.html",
+          "img": "summary/ahn-peds-malformation-skin.jpg",
+          "pdf": "summary/ahn-peds-malformation-skin.pdf",
+          "src": "26 학습부 01·02번 · 소아 신경계 진단과 중추신경계 발달 이상, 소아신경·중추신경계질환 (기출 포인트는 2021~2026 복원 기출)"
+        },
+        {
+          "title": "소아 — 요추천자·CSF·수막염·두통·뇌혈관질환",
+          "html": "summary/ahn-peds-headache-vascular.html",
+          "img": "summary/ahn-peds-headache-vascular.jpg",
+          "pdf": "summary/ahn-peds-headache-vascular.pdf",
+          "src": "26 학습부 01·02번 · 소아 신경계 진단, 소아신경·중추신경계질환 (기출 포인트는 2020~2026 복원 기출)"
+        }
+      ]
+    },
+    {
+      "prof": "김학성",
+      "items": [
+        {
+          "title": "두개내압항진과 수두증 — CSF 순환·수두증·뇌압 조절·뇌부종",
+          "html": "summary/kimhs-csf-icp.html",
+          "img": "summary/kimhs-csf-icp.jpg",
+          "pdf": "summary/kimhs-csf-icp.pdf",
+          "src": "26 학습부 11번 · 두개내압항진과 수두증 (기출 포인트는 2020~2026 복원 기출)"
+        },
+        {
+          "title": "신경계 진찰과 보조검사 — 의식·GCS·실어증·시야·뇌신경·UMN/LMN·척수 징후",
+          "html": "summary/kimhs-neuro-exam.html",
+          "img": "summary/kimhs-neuro-exam.jpg",
+          "pdf": "summary/kimhs-neuro-exam.pdf",
+          "src": "26 학습부 03번 · 신경계 질환의 검사 및 보조진단 (기출 포인트는 2022~2026 복원 기출)"
         }
       ]
     },
@@ -44,6 +77,13 @@
           "img": "summary/ahn-cns-infection.jpg",
           "pdf": "summary/ahn-cns-infection.pdf",
           "src": "26 학습부 14번 · 중추신경계 감염증 (⭐ = 26Pま, 26P·기출 질환만, 사진은 2019–2025 기출 그림)"
+        },
+        {
+          "title": "뇌졸중 병태생리·급성기 치료·2차 예방 — 시간·약·목표치",
+          "html": "summary/ahn-stroke-treatment.html",
+          "img": "summary/ahn-stroke-treatment.jpg",
+          "pdf": "summary/ahn-stroke-treatment.pdf",
+          "src": "26 학습부 04·05번 · 뇌혈관 질환1·2 (기출 포인트는 2022~2026 복원 기출)"
         }
       ]
     },
@@ -63,6 +103,56 @@
           "img": "summary/kim-infarct-location.jpg",
           "pdf": "summary/kim-infarct-location.pdf",
           "src": "26 학습부 06번 · 신경계 영상진단"
+        },
+        {
+          "title": "신경계 영상 기본 — HU 수치·뇌경색 시기별 CT·출혈 원인과 위치·MRI 시기별 신호",
+          "html": "summary/kimhc-imaging-basics.html",
+          "img": "summary/kimhc-imaging-basics.jpg",
+          "pdf": "summary/kimhc-imaging-basics.pdf",
+          "src": "26 학습부 06번 · 신경계 영상진단 (기출 포인트는 2021~2026 복원 기출)"
+        }
+      ]
+    },
+    {
+      "prof": "김비오",
+      "items": [
+        {
+          "title": "척추 감염 — 척추골수염·경막외 농양·수술 후 감염",
+          "html": "summary/kimbo-spine-infection.html",
+          "img": "summary/kimbo-spine-infection.jpg",
+          "pdf": "summary/kimbo-spine-infection.pdf",
+          "src": "26 학습부 07번 · 척추와 척수 감염 (기출 포인트는 2021~2026 복원 기출)"
+        }
+      ]
+    },
+    {
+      "prof": "김치호",
+      "items": [
+        {
+          "title": "중추신경계 선천기형 — 발생 단계·대표 기형·예후",
+          "html": "summary/kimch-cns-malformation.html",
+          "img": "summary/kimch-cns-malformation.jpg",
+          "pdf": "summary/kimch-cns-malformation.pdf",
+          "src": "26 학습부 09번 · 중추신경계 선천성질환 (기출 포인트는 2022·2023·2025 복원 기출, 2026 문항 없음)"
+        }
+      ]
+    },
+    {
+      "prof": "주창일",
+      "items": [
+        {
+          "title": "뇌전증의 수술적 치료 — 수술 대상·병소 개념·검사·수술법",
+          "html": "summary/joo-epilepsy-surgery.html",
+          "img": "summary/joo-epilepsy-surgery.jpg",
+          "pdf": "summary/joo-epilepsy-surgery.pdf",
+          "src": "26 학습부 10번 · 경련성질환의 수술적 치료 (기출 포인트는 2020~2026 복원 기출)"
+        },
+        {
+          "title": "양성 척추질환 — 경추·요추 추간판탈출, 협착증, OPLL, 전방전위증",
+          "html": "summary/joo-degenerative-spine.html",
+          "img": "summary/joo-degenerative-spine.jpg",
+          "pdf": "summary/joo-degenerative-spine.pdf",
+          "src": "26 학습부 26번 · 양성 척추질환 (기출 포인트는 2025·2026 복원 기출)"
         }
       ]
     },
@@ -82,6 +172,13 @@
           "img": "summary/kimhw-dementia-types.jpg",
           "pdf": "summary/kimhw-dementia-types.pdf",
           "src": "26 학습부 19번 · 치매&퇴행성 질환 (⭐ = 26Pま, 기출 포인트는 같은 학습부의 기출 해설, 사진은 2013 기출 그림·기출 표시된 강의 슬라이드, 강의에 없는 치료는 일반 지식으로 표시)"
+        },
+        {
+          "title": "뇌전증 — 정의·종료 기준·증후군·약물·중첩증",
+          "html": "summary/kimhw-epilepsy.html",
+          "img": "summary/kimhw-epilepsy.jpg",
+          "pdf": "summary/kimhw-epilepsy.pdf",
+          "src": "26 학습부 13번 · 경련성질환 (기출 포인트는 2020~2026 복원 기출, 약의 피부 발진 분류 일부는 교과서)"
         }
       ]
     },
@@ -113,18 +210,25 @@
           "img": "summary/kimjh-movement-disorders.jpg",
           "pdf": "summary/kimjh-movement-disorders.pdf",
           "src": "26 학습부 16번 · 운동장애질환 (26Pま·기출 내용만, ま = 기출 연도, 사진은 2022–2025 기출 그림)"
+        },
+        {
+          "title": "혼수와 신경학적 검사 — 호흡·동공·뇌간반사·자세·감각·소뇌·국소징후",
+          "html": "summary/kimjh-exam-coma.html",
+          "img": "summary/kimjh-exam-coma.jpg",
+          "pdf": "summary/kimjh-exam-coma.pdf",
+          "src": "26 학습부 18번 · 신경학적 검사, 의식장애와 혼수 (기출 포인트는 2021~2026 복원 기출)"
         }
       ]
     },
     {
-      "prof": "김종규",
+      "prof": "서종훈",
       "items": [
         {
-          "title": "뇌종양 종류별 비교 — 전이성·신경교종·수막종·뇌하수체 샘종·수모세포종 (소견/진단·치료·예후)",
-          "html": "summary/kim-brain-tumor.html",
-          "img": "summary/kim-brain-tumor.jpg",
-          "pdf": "summary/kim-brain-tumor.pdf",
-          "src": "26 학습부 20번 · 뇌종양 (⭐ = 26Pま, 사진은 2018–2025 기출 그림, 작은 글씨는 옛 기출·참고)"
+          "title": "두부·척추 외상 — 두개내 출혈·DAI·뇌탈출·척수손상",
+          "html": "summary/seo-head-spine-trauma.html",
+          "img": "summary/seo-head-spine-trauma.jpg",
+          "pdf": "summary/seo-head-spine-trauma.pdf",
+          "src": "26 학습부 21번 · 두부 및 척추, 척수 외상 (기출 포인트는 2025·2026 복원 기출)"
         }
       ]
     },
@@ -174,9 +278,33 @@
           "src": "26 학습부 25번 · 독성대사성질환 (⭐ = 26Pま, 26P·기출 질환 위주, 사진은 2015–2020 기출 그림 + CPM은 학습부 사진, '일반'은 올해 강의에 치료 설명이 없던 것)"
         }
       ]
+    },
+    {
+      "prof": "김종규",
+      "items": [
+        {
+          "title": "뇌종양 종류별 비교 — 전이성·신경교종·수막종·뇌하수체 샘종·수모세포종 (소견/진단·치료·예후)",
+          "html": "summary/kim-brain-tumor.html",
+          "img": "summary/kim-brain-tumor.jpg",
+          "pdf": "summary/kim-brain-tumor.pdf",
+          "src": "26 학습부 20번 · 뇌종양 (⭐ = 26Pま, 사진은 2018–2025 기출 그림, 작은 글씨는 옛 기출·참고)"
+        }
+      ]
+    },
+    {
+      "prof": "김재호",
+      "items": [
+        {
+          "title": "뇌혈관질환 2 (신경외과) — ICH·SAH·동맥류·혈전제거술·경동맥협착·모야모야",
+          "html": "summary/kimjho-cerebrovascular.html",
+          "img": "summary/kimjho-cerebrovascular.jpg",
+          "pdf": "summary/kimjho-cerebrovascular.pdf",
+          "src": "26 학습부 27번 · 뇌혈관 질환 2 (기출 포인트는 2022·2023·2025·2026 복원 기출)"
+        }
+      ]
     }
   ],
-  "total_note": "과목 전체에서 최근 기출·올해 강조 질환을 한 표로 모았습니다. 붉은 굵은 글씨는 복원된 5개년(2020·2021·2022·2023·2025) 매년 기출된 왕마입니다.",
+  "total_note": "과목 전체에서 최근 기출·올해 강조 질환을 한 표로 모았습니다. 붉은 굵은 글씨는 복원된 5개년(2020·2021·2022·2023·2025) 매년 기출된 왕마입니다. 「26ま」는 2026년 본시험에 나온 내용입니다.",
   "total": [
     {
       "title": "신경계학 질환 총정리 — 원인·임상양상·검사·치료·출제포인트 (70개 질환)",

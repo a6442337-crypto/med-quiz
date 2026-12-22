@@ -44,7 +44,7 @@ class Parse(HTMLParser):
 
     def __init__(s):
         super().__init__(convert_charrefs=True)
-        s.cols, s.rows, s.note = [], [], []
+        s.cols, s.rows, s.note, s.note_imgs = [], [], [], []
         s.row = s.cell = None
         s.fmt = []            # 열린 글자 꾸밈 스택
         s.in_note = s.in_cap = s.skip = s.note_first = False
@@ -140,7 +140,7 @@ class Parse(HTMLParser):
         elif t == 'div' and s.in_note:
             s.in_note = False
         elif t == 'figure' and s.fig is not None:
-            s.cell['imgs'].append(tuple(s.fig))
+            (s.cell['imgs'] if s.cell is not None else s.note_imgs).append(tuple(s.fig))
             s.fig = None
         elif t == 'figcaption':
             s.in_cap = False
@@ -285,7 +285,7 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
                     if src and f.exists():
                         from PIL import Image
                         iw, ih = Image.open(f).size
-                        sc = min(cw / iw, IMG_H.get(src, 110) * PT / ih)
+                        sc = min(cw / iw, IMG_H.get(src, 220 if c['span'] > 1 else 110) * PT / ih)
                         gst = d.style('graphic', '<style:graphic-properties style:wrap="none" style:vertical-pos="top" style:vertical-rel="baseline" fo:border="none" fo:padding="0pt" draw:stroke="none" draw:fill="none"/>')
                         ps.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}"><draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{iw * sc:.2f}pt" svg:height="{ih * sc:.2f}pt" draw:z-index="0"><draw:image><office:binary-data>{base64.b64encode(f.read_bytes()).decode()}</office:binary-data></draw:image></draw:frame></text:p>')
                     if cap.strip():
@@ -311,6 +311,16 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
     for par in p.note:
         if any(t.strip() for t, _ in par):
             note_x.append(f'<text:p text:style-name="{nst}">{d.runs(par, 13.5, INK)}</text:p>')
+    for src, cap in p.note_imgs:      # 설명 칸에 넣은 사진 — 설명 아래에 한 장씩
+        f = base / (src or '')
+        if src and f.exists():
+            from PIL import Image
+            iw, ih = Image.open(f).size
+            sc = min(tw * .6 / iw, 220 * PT / ih)
+            gst = d.style('graphic', '<style:graphic-properties style:wrap="none" style:vertical-pos="top" style:vertical-rel="baseline" fo:border="none" fo:padding="0pt" draw:stroke="none" draw:fill="none"/>')
+            note_x.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}"><draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{iw * sc:.2f}pt" svg:height="{ih * sc:.2f}pt" draw:z-index="0"><draw:image><office:binary-data>{base64.b64encode(f.read_bytes()).decode()}</office:binary-data></draw:image></draw:frame></text:p>')
+            if cap.strip():
+                note_x.append(f'<text:p text:style-name="{d.p_style(mt=2 * PT)}">{d.runs([(cap.strip(), "")], 11, MUTE)}</text:p>')
     tbl_x = [f'<table:table table:name="T" table:style-name="{tbl}">{cols}{hx}{"".join(rows_x)}</table:table>']
     body += note_x + tbl_x if p.note_first else tbl_x + note_x
     ph = page_h or PH
