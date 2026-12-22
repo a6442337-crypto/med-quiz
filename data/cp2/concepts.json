@@ -1,0 +1,739 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "25-07": {
+   "r": [
+    "jung-cough-anatomy#늑골을 올리는 근육 ⭐",
+    "jung-cough-anatomy#늑골을 내리는 근육"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#후두 근육 신경"
+   ]
+  },
+  "21-04": {
+   "r": [
+    "jung-cough-anatomy#후두 연골·막(21ま)"
+   ]
+  },
+  "21-05": {
+   "r": [
+    "jung-cough-anatomy#늑골을 올리는 근육 ⭐",
+    "jung-cough-anatomy#늑골을 내리는 근육"
+   ]
+  },
+  "21-06": {
+   "r": [
+    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#후두 근육 신경"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "choi-circulation#기립 시 변화",
+    "choi-circulation#압수용기 반사"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "choi-circulation#혈압 결정 ⭐"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "choi-cough-physiology#기침 단계 ⭐"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "choi-circulation#혈관별 특징"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "choi-cough-physiology#관련 부위·수용체",
+    "choi-cough-physiology#기간·양상 분류",
+    "choi-cough-physiology#기침 반사 경로"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "choi-cough-physiology#기침 단계 ⭐",
+    "choi-cough-physiology#기침 반사 경로"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "choi-cough-physiology#기침 반사 경로",
+    "choi-cough-physiology#관련 부위·수용체",
+    "choi-cough-physiology#기침 단계 ⭐"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "choi-cough-physiology#자극 종류"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "choi-cough-physiology#기간·양상 분류"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "choi-cough-physiology#관련 부위·수용체",
+    "choi-cough-physiology#기침 반사 경로"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "choi-cough-physiology#자극 종류"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "yoon-chest-exam#청진",
+    "yoon-chest-exam#타진"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐",
+    "yoon-chest-exam#청진"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "yoon-chest-exam#촉진 ⭐",
+    "yoon-chest-exam#타진"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐",
+    "yoon-chest-exam#촉진 ⭐"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "yoon-chest-exam#촉진 ⭐",
+    "yoon-chest-exam#질환별 소견 조합 ⭐"
+   ]
+  },
+  "22-05": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "yoon-chest-exam#시진"
+   ]
+  },
+  "21-16": {
+   "r": [
+    "yoon-chest-exam#청진",
+    "yoon-chest-exam#촉진 ⭐"
+   ]
+  },
+  "21-17": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐",
+    "yoon-chest-exam#타진"
+   ]
+  },
+  "21-18": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐",
+    "yoon-chest-exam#청진"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "seo-septic-shock#정의",
+    "seo-septic-shock#승압제 순서(출제 예고)"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "seo-septic-shock#승압제 순서(출제 예고)",
+    "seo-septic-shock#간농양 증례"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "seo-septic-shock#1시간 묶음 ⭐"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "seo-septic-shock#항생제 중단 판단"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "seo-infectious-cough#IRPs(25王Pま)"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "seo-infectious-cough#IRPs(25王Pま)"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "seo-infectious-cough#급성 인두염(王Pま)"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "seo-infectious-cough#급성 상기도 감염·기관지염",
+    "seo-infectious-cough#급성 인두염(王Pま)"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "seo-infectious-cough#COVID-19 경과·치료"
+   ]
+  },
+  "21-01": {
+   "r": [
+    "seo-infectious-cough#COVID-19 경과·치료"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "seo-infectious-cough#급성 인두염(王Pま)",
+    "seo-infectious-cough#급성 상기도 감염·기관지염"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "seo-infectious-cough#세균성 폐렴"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "mun-respiratory-cough#폐기능 해석(23Pま)",
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "mun-respiratory-cough#급성 기관지염(<3주)"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "mun-respiratory-cough#기침형 천식",
+    "mun-respiratory-cough#호산구 기관지염 ⭐"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "mun-respiratory-cough#폐기능 해석(23Pま)",
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "mun-respiratory-cough#폐기능 해석(23Pま)"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "mun-respiratory-cough#급성 기관지염(<3주)"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "mun-respiratory-cough#만성기침 초기 평가 ⭐"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "choi-upper-airway#상기도기침증후군",
+    "mun-respiratory-cough#호산구 기관지염 ⭐"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "mun-respiratory-cough#호산구 기관지염 ⭐",
+    "mun-respiratory-cough#폐기능 해석(23Pま)"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "mun-respiratory-cough#만성기침 초기 평가 ⭐"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "mun-respiratory-cough#감염 후 기침(3~8주)"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "ki-cv-cough#폐부종 기전 ⭐",
+    "ki-cv-cough#심부전 증상·징후"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "ki-cv-cough#ACE 억제제 기침 ⭐"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "ki-cardiogenic-shock#원인 ⭐",
+    "ki-cardiogenic-shock#혈역학"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "ki-cardiogenic-shock#치료 순서(25Pま)",
+    "ki-cardiogenic-shock#원인 ⭐"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "ki-cv-cough#Cardiac asthma(23Pま)",
+    "ki-cv-cough#심부전 증상·징후"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "ki-cv-cough#ACE 억제제 기침 ⭐"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "lee-gerd-cough#PPI 경험적 치료 ⭐"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "lee-gerd-cough#치료 순서 ⭐",
+    "lee-gerd-cough#역류성 기침 역학(22·21ま)",
+    "lee-gerd-cough#PPI 경험적 치료 ⭐"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "lee-gerd-cough#PPI 경험적 치료 ⭐"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "lee-gerd-cough#치료 순서 ⭐",
+    "lee-gerd-cough#PPI 경험적 치료 ⭐"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "choi-upper-airway#LPRD ⭐",
+    "choi-upper-airway#상기도기침증후군"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "choi-upper-airway#UACS 권고 ⭐",
+    "choi-upper-airway#상기도기침증후군"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "choi-upper-airway#LPRD ⭐"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "choi-upper-airway#UACS 권고 ⭐",
+    "choi-upper-airway#상기도기침증후군"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "choi-upper-airway#LPRD ⭐"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "choi-upper-airway#만성기침 진료지침 ⭐"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "choi-upper-airway#UACS 권고 ⭐",
+    "choi-upper-airway#상기도기침증후군"
+   ]
+  },
+  "21-19": {
+   "r": [
+    "choi-upper-airway#LPRD ⭐"
+   ]
+  },
+  "21-20": {
+   "r": [
+    "choi-upper-airway#만성기침 진료지침 ⭐"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "kim-adrenal-shock#부신성 쇼크 특징(25Pま)"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "kim-adrenal-shock#의인성 쿠싱 → 중단(23ま 25Pま)"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "kim-adrenal-shock#쇼크 환자 첫 확인 ⭐"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "kim-adrenal-shock#의인성 쿠싱 → 중단(23ま 25Pま)",
+    "kim-adrenal-shock#종류"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "mun-shock-classification#심장성 ⭐",
+    "sun-hypovolemic-obstructive#폐쇄성(23ま)"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "mun-shock-classification#분포성 'NASA'(23·25Pま)",
+    "mun-shock-classification#심장성 ⭐"
+   ]
+  },
+  "23-08": {
+   "r": [
+    "mun-shock-classification#분포성 'NASA'(23·25Pま)",
+    "mun-shock-classification#저혈량성"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "mun-shock-classification#심장성 ⭐"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "mun-shock-classification#심장성 ⭐"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "mun-shock-classification#초음파(23Pま)"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "mun-simman#아나필락시스(소크라티브)",
+    "sun-anaphylaxis#1차 치료 ⭐"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "mun-shock-classification#저혈량성",
+    "mun-simman#출혈성(비장·골반)"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "kim-bp-humanities#앎의 세 단계 ⭐"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "kim-bp-humanities#활력징후 ⭐",
+    "kim-bp-humanities#기계화와 소외"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "kim-bp-humanities#앎의 세 단계 ⭐"
+   ]
+  },
+  "23-06": {
+   "r": [
+    "kim-bp-humanities#좋은 죽음(2025 미강의)"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "sun-anaphylaxis#1차 치료 ⭐",
+    "sun-anaphylaxis#불응성 ⭐"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "sun-anaphylaxis#불응성 ⭐",
+    "sun-anaphylaxis#보조 치료(23ま)",
+    "sun-anaphylaxis#1차 치료 ⭐"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "sun-hypovolemic-obstructive#산소공급(25Pま)"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "sun-hypovolemic-obstructive#혈역학 표 ⭐"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "sun-hypovolemic-obstructive#수액 반응성 ⭐"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "sun-hypovolemic-obstructive#폐쇄성(23ま)"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "sun-hypovolemic-obstructive#소생 목표 ⭐"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "sun-hypovolemic-obstructive#폐쇄성(23ま)"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "sun-hypovolemic-obstructive#폐쇄성(23ま)"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "sun-hypovolemic-obstructive#혈역학 표 ⭐"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "sun-hypovolemic-obstructive#수액 반응성 ⭐"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "sun-hypovolemic-obstructive#소생 목표 ⭐"
+   ]
+  },
+  "25-23-2": {
+   "r": [
+    "kim-neurogenic-shock#기전 ⭐",
+    "kim-neurogenic-shock#해부(23·25Pま)"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "kim-neurogenic-shock#강의 증례(23ま)",
+    "kim-neurogenic-shock#징후"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "kim-neurogenic-shock#징후",
+    "kim-neurogenic-shock#해부(23·25Pま)"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "kim-neurogenic-shock#징후",
+    "kim-neurogenic-shock#기전 ⭐"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "kim-neurogenic-shock#기전 ⭐"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "kim-neurogenic-shock#강의 증례(23ま)",
+    "kim-neurogenic-shock#징후"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "ahn-professionalism#쇼크에 적용",
+    "ahn-professionalism#요소 ⭐"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "mun-shock-classification#쇼크의 정의(23Pま)",
+    "sun-hypovolemic-obstructive#산소공급(25Pま)"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "ahn-professionalism#쇼크에 적용",
+    "ahn-professionalism#요소 ⭐"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "han-hansen#한센병 계몽(21~25 같은 문항)",
+    "han-hansen#말의 낙인(25Pま)"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "han-hansen#면역·팬데믹(25Pま)"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "han-hansen#쉬운 설명"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "han-hansen#소록도병원 · 새빛"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "han-hansen#쉬운 설명"
+   ]
+  },
+  "V01": {
+   "r": [
+    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#후두 근육 신경"
+   ]
+  },
+  "V02": {
+   "r": [
+    "choi-circulation#기립 시 변화",
+    "choi-circulation#압수용기 반사"
+   ]
+  },
+  "V03": {
+   "r": [
+    "choi-cough-physiology#기침 단계 ⭐",
+    "choi-cough-physiology#기침 반사 경로"
+   ]
+  },
+  "V04": {
+   "r": [
+    "yoon-chest-exam#타진"
+   ]
+  },
+  "V05": {
+   "r": [
+    "yoon-chest-exam#촉진 ⭐",
+    "yoon-chest-exam#질환별 소견 조합 ⭐"
+   ]
+  },
+  "V06": {
+   "r": [
+    "seo-septic-shock#승압제 순서(출제 예고)"
+   ]
+  },
+  "V07": {
+   "r": [
+    "seo-infectious-cough#급성 인두염(王Pま)"
+   ]
+  },
+  "V08": {
+   "r": [
+    "mun-respiratory-cough#호산구 기관지염 ⭐"
+   ]
+  },
+  "V09": {
+   "r": [
+    "mun-respiratory-cough#만성기침 초기 평가 ⭐",
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "V10": {
+   "r": [
+    "mun-respiratory-cough#감염 후 기침(3~8주)"
+   ]
+  },
+  "V11": {
+   "r": [
+    "choi-upper-airway#만성기침 진료지침 ⭐",
+    "mun-respiratory-cough#기침형 천식"
+   ]
+  },
+  "V12": {
+   "r": [
+    "choi-upper-airway#UACS 권고 ⭐"
+   ]
+  },
+  "V13": {
+   "r": [
+    "kim-adrenal-shock#의인성 쿠싱 → 중단(23ま 25Pま)",
+    "kim-adrenal-shock#부신성 쇼크 특징(25Pま)"
+   ]
+  },
+  "V14": {
+   "r": [
+    "mun-shock-classification#심장성 ⭐",
+    "mun-shock-classification#저혈량성"
+   ]
+  },
+  "V15": {
+   "r": [
+    "mun-shock-classification#저혈량성",
+    "mun-simman#출혈성(비장·골반)"
+   ]
+  },
+  "V16": {
+   "r": [
+    "kim-bp-humanities#활력징후 ⭐"
+   ]
+  },
+  "V17": {
+   "r": [
+    "sun-hypovolemic-obstructive#혈역학 표 ⭐"
+   ]
+  },
+  "V18": {
+   "r": [
+    "sun-hypovolemic-obstructive#소생 목표 ⭐"
+   ]
+  },
+  "V19": {
+   "r": [
+    "sun-anaphylaxis#불응성 ⭐"
+   ]
+  },
+  "V20": {
+   "r": [
+    "kim-neurogenic-shock#징후",
+    "kim-neurogenic-shock#원인"
+   ]
+  },
+  "V21": {
+   "r": [
+    "kim-neurogenic-shock#징후",
+    "kim-neurogenic-shock#기전 ⭐"
+   ]
+  }
+ }
+}
