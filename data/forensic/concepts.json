@@ -1,0 +1,1065 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "25-03": {
+   "r": [
+    "postmortem-changes#선홍색 시반",
+    "postmortem-changes#회갈색 시반"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "law-death-investigation#사인을 판단하는 과정",
+    "toxicology#중독사의 검사"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "toxicology#니코틴 중독"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "toxicology#청산염 중독",
+    "toxicology#LD50"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "toxicology#케타민"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "postmortem-changes#선홍색 시반",
+    "postmortem-changes#회갈색 시반"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "toxicology#아질산염 중독"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "toxicology#니코틴 중독"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "toxicology#청산염 중독",
+    "toxicology#LD50"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "traffic-injury-interpretation#차량 추락 · 화재 · 침수의 사인 확인"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "postmortem-changes#선홍색 시반",
+    "postmortem-changes#회갈색 시반"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "postmortem-changes#사후변화·독물학적 간섭소견",
+    "postmortem-changes#화재시체의 간섭소견",
+    "postmortem-changes#자가융해"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "toxicology#유기인제 중독"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "toxicology#아질산염 중독"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "toxicology#에틸알코올(주정) 중독",
+    "law-death-investigation#사망의 종류 판단원칙"
+   ]
+  },
+  "21-16": {
+   "r": [
+    "toxicology#유기인제 중독"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "traffic-injury-interpretation#차량 추락 · 화재 · 침수의 사인 확인"
+   ]
+  },
+  "21-37": {
+   "r": [
+    "toxicology#아질산염 중독"
+   ]
+  },
+  "20-29": {
+   "r": [
+    "toxicology#유기인제 중독"
+   ]
+  },
+  "20-30": {
+   "r": [
+    "toxicology#아질산염 중독",
+    "postmortem-changes#회갈색 시반"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "child-maternal-death#대리 뮌하우젠 증후군"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "child-maternal-death#양수색전증"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "child-maternal-death#피학대아 증후군",
+    "child-maternal-death#아동학대 신고의무"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "child-maternal-death#양수색전증"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "sudden-natural-death#사인의 확실성 등급"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "injuries#두개골 골절과 Puppe’s rule"
+   ]
+  },
+  "22-29": {
+   "r": [
+    "child-maternal-death#대리 뮌하우젠 증후군"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "traffic-injury-interpretation#생활반응의 예",
+    "traffic-injury-interpretation#생활반응의 정의"
+   ]
+  },
+  "21-13": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "child-maternal-death#대리 뮌하우젠 증후군"
+   ]
+  },
+  "21-40": {
+   "r": [
+    "child-maternal-death#양수색전증"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "20-32": {
+   "r": [
+    "child-maternal-death#양수색전증"
+   ]
+  },
+  "20-33": {
+   "r": [
+    "child-maternal-death#제대권락과 제대 이상"
+   ]
+  },
+  "20-34": {
+   "r": [
+    "child-maternal-death#피학대아 증후군",
+    "child-maternal-death#아동학대 신고의무"
+   ]
+  },
+  "20-35": {
+   "r": [
+    "sudden-natural-death#영유아급사증후군"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "law-death-investigation#변사(變死)"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "sudden-natural-death#사인의 확실성 등급"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "sudden-natural-death#경장간막탈장"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "asphyxia-environment#배제적 진단이 필요한 사인",
+    "sudden-natural-death#청장년급사증후군"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "sudden-natural-death#Myocardial bridging"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "sudden-natural-death#이첨 대동맥판막"
+   ]
+  },
+  "23-08": {
+   "r": [
+    "sudden-natural-death#마르판 증후군과 심장 압전"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "law-death-investigation#변사(變死)"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "asphyxia-environment#배제적 진단이 필요한 사인",
+    "sudden-natural-death#청장년급사증후군"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "sudden-natural-death#마르판 증후군과 심장 압전"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "postmortem-changes#시반과 피하출혈의 감별"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "sudden-natural-death#경장간막탈장"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "asphyxia-environment#외상성 질식사"
+   ]
+  },
+  "21-14": {
+   "r": [
+    "law-death-investigation#사인(Cause of death)",
+    "injuries#절창 · 자창 · 할창"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "sudden-natural-death#폐혈전색전증"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "sudden-natural-death#마르판 증후군과 심장 압전"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "sudden-natural-death#확장성 심근병증"
+   ]
+  },
+  "20-36": {
+   "r": [
+    "sudden-natural-death#경장간막탈장"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "asphyxia-environment#익사의 주요 부검소견",
+    "asphyxia-environment#익사의 기전과 경과",
+    "asphyxia-environment#플랑크톤과 표모피"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "asphyxia-environment#의사와 위장의사의 감별"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "postmortem-changes#연소혈종",
+    "asphyxia-environment#화재사의 주요 소견",
+    "traffic-injury-interpretation#화재의 생활반응"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "traffic-injury-interpretation#생활반응의 예",
+    "traffic-injury-interpretation#생활반응의 정의"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "postmortem-changes#부패망",
+    "asphyxia-environment#뇌격사와 뇌문"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "asphyxia-environment#완전의사와 불완전의사"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "asphyxia-environment#외상성 질식사"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "asphyxia-environment#전류반"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "23-06": {
+   "r": [
+    "asphyxia-environment#익사의 주요 부검소견",
+    "asphyxia-environment#익사의 기전과 경과"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "traffic-injury-interpretation#화재의 생활반응",
+    "asphyxia-environment#화재사의 주요 소견"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "postmortem-changes#부패망",
+    "asphyxia-environment#뇌격사와 뇌문"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "asphyxia-environment#익사의 주요 부검소견",
+    "asphyxia-environment#익사의 기전과 경과",
+    "asphyxia-environment#플랑크톤과 표모피"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "traffic-injury-interpretation#화재의 생활반응",
+    "asphyxia-environment#화재사의 주요 소견"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "asphyxia-environment#의사와 위장의사의 감별"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "asphyxia-environment#감전사의 기전",
+    "asphyxia-environment#전류반"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "asphyxia-environment#경부압박질식사의 기전"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "asphyxia-environment#완전의사와 불완전의사",
+    "asphyxia-environment#의사와 교사"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "21-07": {
+   "r": [
+    "asphyxia-environment#플랑크톤과 표모피",
+    "asphyxia-environment#익사의 주요 부검소견"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "postmortem-changes#화재시체의 간섭소견",
+    "postmortem-changes#연소혈종"
+   ]
+  },
+  "21-12": {
+   "r": [
+    "traffic-injury-interpretation#화재의 생활반응",
+    "asphyxia-environment#화재사의 주요 소견"
+   ]
+  },
+  "21-26": {
+   "r": [
+    "asphyxia-environment#의사와 위장의사의 감별"
+   ]
+  },
+  "21-29": {
+   "r": [
+    "asphyxia-environment#배제적 진단이 필요한 사인",
+    "asphyxia-environment#저체온사"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "asphyxia-environment#저체온사"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "asphyxia-environment#외상성 질식사"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "asphyxia-environment#전류반"
+   ]
+  },
+  "21-09": {
+   "r": [
+    "postmortem-changes#연소혈종"
+   ]
+  },
+  "20-23": {
+   "r": [
+    "asphyxia-environment#완전의사와 불완전의사"
+   ]
+  },
+  "20-25": {
+   "r": [
+    "asphyxia-environment#익사의 주요 부검소견",
+    "asphyxia-environment#익사의 기전과 경과",
+    "asphyxia-environment#플랑크톤과 표모피"
+   ]
+  },
+  "20-26": {
+   "r": [
+    "asphyxia-environment#화재사의 주요 소견",
+    "traffic-injury-interpretation#화재의 생활반응"
+   ]
+  },
+  "20-27": {
+   "r": [
+    "asphyxia-environment#저체온사"
+   ]
+  },
+  "20-28": {
+   "r": [
+    "asphyxia-environment#감전사의 기전",
+    "asphyxia-environment#전류반"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "medical-certificates#선행원사인",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "medical-certificates#쯔쯔가무시병 사례",
+    "medical-certificates#기여사인"
+   ]
+  },
+  "23-09": {
+   "r": [
+    "medical-certificates#선행원사인",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "identification-dna#두개골의 성별 · 인종 감별",
+    "identification-dna#골반골의 성별 감별"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "identification-dna#mtDNA 검사",
+    "identification-dna#Beyond STR"
+   ]
+  },
+  "22-05": {
+   "r": [
+    "law-death-investigation#사인을 판단하는 과정",
+    "law-death-investigation#사인의 우선 · 연립 · 합동"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "medical-certificates#선행원사인",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "medical-certificates#기여사인"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "medical-certificates#선행원사인",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "medical-certificates#쯔쯔가무시병 사례",
+    "medical-certificates#기여사인"
+   ]
+  },
+  "20-37": {
+   "r": [
+    "identification-dna#두개골의 성별 · 인종 감별",
+    "identification-dna#골반골의 성별 감별"
+   ]
+  },
+  "20-38": {
+   "r": [
+    "identification-dna#mtDNA 검사"
+   ]
+  },
+  "20-39": {
+   "r": [
+    "medical-certificates#선행원사인",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "20-40": {
+   "r": [
+    "medical-certificates#기여사인"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "injuries#동측 · 대측충격손상"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "postmortem-changes#시반과 피하출혈의 감별"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "injuries#손상검사의 요령"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "injuries#외표에 드러나지 않는 손상 부위"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "postmortem-changes#부패에 영향을 주는 인자"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "traffic-injury-interpretation#자살을 시사하는 소견",
+    "traffic-injury-interpretation#주저손상과 방어손상"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "injuries#정형손상 · 정형좌상"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "injuries#손상의 법의학적 감정사항"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "injuries#정형손상 · 정형좌상"
+   ]
+  },
+  "23-07": {
+   "r": [
+    "injuries#동측 · 대측충격손상"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "injuries#외상성 뇌저부 지주막하출혈"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "injuries#외표에 드러나지 않는 손상 부위"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "postmortem-changes#부패에 영향을 주는 인자"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "traffic-injury-interpretation#자살을 시사하는 소견",
+    "traffic-injury-interpretation#주저손상과 방어손상"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "injuries#손상의 법의학적 감정사항"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "injuries#동측 · 대측충격손상"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "injuries#산탄총창"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "injuries#외상성 뇌저부 지주막하출혈"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "injuries#경막상 · 경막하 · 지주막하 출혈",
+    "injuries#외표에 드러나지 않는 손상 부위"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "traffic-injury-interpretation#주사위손상",
+    "traffic-injury-interpretation#충돌 형태와 치명성",
+    "traffic-injury-interpretation#보행자 손상의 단계"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "traffic-injury-interpretation#자·타살 감별의 기준"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "traffic-injury-interpretation#자·타살 감별의 기준"
+   ]
+  },
+  "21-31": {
+   "r": [
+    "injuries#손상의 법의학적 감정사항"
+   ]
+  },
+  "21-39": {
+   "r": [
+    "traffic-injury-interpretation#보행자 손상을 정하는 인자",
+    "traffic-injury-interpretation#보행자 손상의 단계"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "traffic-injury-interpretation#주사위손상"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "traffic-injury-interpretation#생활반응의 정의",
+    "traffic-injury-interpretation#생활반응의 예"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "injuries#산탄총창"
+   ]
+  },
+  "20-18": {
+   "r": [
+    "injuries#두개골 골절과 Puppe’s rule"
+   ]
+  },
+  "20-19": {
+   "r": [
+    "injuries#외표에 드러나지 않는 손상 부위"
+   ]
+  },
+  "20-20": {
+   "r": [
+    "injuries#동측 · 대측충격손상"
+   ]
+  },
+  "20-22": {
+   "r": [
+    "traffic-injury-interpretation#주사위손상"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "injuries#둔기손상과 예기손상의 감별"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "injuries#산탄총창"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "injuries#둔기손상과 예기손상의 감별"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "injuries#총창의 자·타살 판단",
+    "injuries#사입구와 발사 거리"
+   ]
+  },
+  "22-25": {
+   "r": [
+    "injuries#정형손상 · 정형좌상"
+   ]
+  },
+  "22-27": {
+   "r": [
+    "injuries#열창"
+   ]
+  },
+  "22-33": {
+   "r": [
+    "injuries#둔기손상과 예기손상의 감별"
+   ]
+  },
+  "21-17": {
+   "r": [
+    "injuries#사입구와 발사 거리"
+   ]
+  },
+  "21-18": {
+   "r": [
+    "injuries#사입구와 발사 거리"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "injuries#창(創)과 상(傷)",
+    "injuries#절창 · 자창 · 할창"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "injuries#열창"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "injuries#정형손상 · 정형좌상"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "injuries#열창"
+   ]
+  },
+  "21-15": {
+   "r": [
+    "injuries#절창 · 자창 · 할창"
+   ]
+  },
+  "20-10": {
+   "r": [
+    "injuries#상해와 손상"
+   ]
+  },
+  "20-11": {
+   "r": [
+    "injuries#창상 용어"
+   ]
+  },
+  "20-12": {
+   "r": [
+    "injuries#표피박탈"
+   ]
+  },
+  "20-13": {
+   "r": [
+    "injuries#중선출혈"
+   ]
+  },
+  "20-14": {
+   "r": [
+    "injuries#열창"
+   ]
+  },
+  "20-16": {
+   "r": [
+    "injuries#사입구와 발사 거리"
+   ]
+  },
+  "20-17": {
+   "r": [
+    "injuries#산탄총창"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "postmortem-changes#시체현상의 정의와 분류",
+    "postmortem-changes#간섭소견의 정의와 사전기 소견",
+    "postmortem-changes#소생술(CPR) 간섭소견"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "postmortem-changes#체온하강",
+    "postmortem-changes#시반의 이동과 양측성 시반",
+    "postmortem-changes#시강"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "postmortem-changes#시체현상의 정의와 분류"
+   ]
+  },
+  "23-05": {
+   "r": [
+    "postmortem-changes#체온하강",
+    "postmortem-changes#시반의 이동과 양측성 시반",
+    "postmortem-changes#시강"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "postmortem-changes#시체현상의 정의와 분류"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "postmortem-changes#체온하강",
+    "postmortem-changes#시반의 이동과 양측성 시반",
+    "postmortem-changes#시강"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "postmortem-changes#사후경과시간 추정법",
+    "postmortem-changes#간섭소견의 정의와 사전기 소견"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "postmortem-changes#시반"
+   ]
+  },
+  "22-32": {
+   "r": [
+    "postmortem-changes#시강",
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "postmortem-changes#시체현상의 정의와 분류"
+   ]
+  },
+  "21-04": {
+   "r": [
+    "postmortem-changes#시강",
+    "postmortem-changes#시강의 조기 출현"
+   ]
+  },
+  "21-08": {
+   "r": [
+    "postmortem-changes#간섭소견의 정의와 사전기 소견",
+    "postmortem-changes#소생술(CPR) 간섭소견"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "postmortem-changes#부패망",
+    "asphyxia-environment#뇌격사와 뇌문"
+   ]
+  },
+  "20-05": {
+   "r": [
+    "postmortem-changes#시체현상의 정의와 분류"
+   ]
+  },
+  "20-06": {
+   "r": [
+    "postmortem-changes#시반"
+   ]
+  },
+  "20-07": {
+   "r": [
+    "postmortem-changes#부패 가스와 purging"
+   ]
+  },
+  "20-08": {
+   "r": [
+    "postmortem-changes#현장소견(scene markers)",
+    "postmortem-changes#사후경과시간 추정법"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "law-death-investigation#檢視와 檢屍"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "toxicology#KCl과 인슐린"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "law-death-investigation#법의실무의 대상"
+   ]
+  },
+  "21-01": {
+   "r": [
+    "law-death-investigation#검시에서 의사의 의무"
+   ]
+  },
+  "20-01": {
+   "r": [
+    "law-death-investigation#檢視와 檢屍"
+   ]
+  },
+  "20-02": {
+   "r": [
+    "law-death-investigation#검시제도 비교"
+   ]
+  },
+  "20-03": {
+   "r": [
+    "law-death-investigation#검시에서 의사의 의무"
+   ]
+  },
+  "20-04": {
+   "r": [
+    "law-death-investigation#변사(變死)"
+   ]
+  },
+  "20-31": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "V01": {
+   "r": [
+    "postmortem-changes#회갈색 시반",
+    "toxicology#아질산염 중독"
+   ]
+  },
+  "V02": {
+   "r": [
+    "postmortem-changes#체온하강",
+    "postmortem-changes#시반의 이동과 양측성 시반",
+    "postmortem-changes#시강"
+   ]
+  },
+  "V03": {
+   "r": [
+    "injuries#중선출혈"
+   ]
+  },
+  "V04": {
+   "r": [
+    "injuries#사입구와 발사 거리"
+   ]
+  },
+  "V05": {
+   "r": [
+    "asphyxia-environment#전형적 의사와 비전형적 의사",
+    "asphyxia-environment#완전의사와 불완전의사"
+   ]
+  },
+  "V06": {
+   "r": [
+    "asphyxia-environment#뇌격사와 뇌문",
+    "postmortem-changes#부패망"
+   ]
+  },
+  "V07": {
+   "r": [
+    "child-maternal-death#생산아와 사산아의 감별"
+   ]
+  },
+  "V08": {
+   "r": [
+    "child-maternal-death#흔들린 아이 증후군"
+   ]
+  },
+  "V09": {
+   "r": [
+    "sudden-natural-death#사인의 확실성 등급"
+   ]
+  },
+  "V10": {
+   "r": [
+    "medical-certificates#쯔쯔가무시병 사례",
+    "medical-certificates#사망의 원인 네 칸"
+   ]
+  },
+  "V11": {
+   "r": [
+    "traffic-injury-interpretation#생활반응의 예",
+    "traffic-injury-interpretation#생활반응의 정의"
+   ]
+  },
+  "V12": {
+   "r": [
+    "sudden-natural-death#확장성 심근병증"
+   ]
+  },
+  "V13": {
+   "r": [
+    "traffic-injury-interpretation#자살을 시사하는 소견",
+    "traffic-injury-interpretation#주저손상과 방어손상"
+   ]
+  }
+ }
+}
