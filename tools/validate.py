@@ -78,7 +78,7 @@ def check(slug):
         if (x.get('pred') or x.get('fa') or x.get('pm')) and x.get('base') is None: pass  # 사용자 요청 예상 문항·형성평가·26Pま 개념 문항은 원본 없이 가능
         elif x.get('base') not in pids: errs.append(f"{slug}:{x['id']} 원본 {x.get('base')} 없음")
         if not x.get('fa') and x.get('lv') not in ('minor', 'major'): errs.append(f"{slug}:{x['id']} lv={x.get('lv')}")
-        if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred') and not (talma and x.get('pm')): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
+        if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred') and not x.get('fa') and not (talma and x.get('pm')): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
     if var:  # 정답 위치 쏠림 경고 (변형 규칙: 고르게)
         cnt = [sum(1 for x in var if x['a'] == i) for i in range(5)]
         if max(cnt) > 0.4 * len(var) and len(var) >= 10: warns.append(f'{slug}: 변형 정답 위치 쏠림 {cnt}')
