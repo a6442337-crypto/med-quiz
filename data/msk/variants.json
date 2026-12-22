@@ -8968,8 +8968,7 @@
   "A": "flexion + external rotation (굴곡·외회전)",
   "acc": [
    "externalrotation",
-   "외회전",
-   "er"
+   "외회전"
   ],
   "E": "26 학습부: 고관절 안이 농으로 차면 용적이 줄수록 아파서 hip은 flexion + external rotation, knee는 flexion을 유지한다.",
   "B": "26 학습부 08번(검안) · 소아정형외과학",
@@ -9334,17 +9333,31 @@
   "A": "Salter-Harris type II",
   "acc": [
    "=2",
-   "=ii",
-   "=typeii",
    "=type2",
    "=sh2",
-   "=shii",
+   "=shtype2",
+   "=salterharris2",
+   "=salterharristype2",
+   "=salterharrisfracturetype2",
    "=2형",
-   "typeii형",
-   "2형",
+   "=type2형",
+   "=제2형",
+   "=sh2형",
+   "=salterharris2형",
+   "=ii",
+   "=typeii",
+   "=shii",
+   "=shtypeii",
+   "=salterharrisii",
+   "=salterharristypeii",
+   "=salterharrisfracturetypeii",
+   "=ii형",
+   "=typeii형",
+   "=제ii형",
+   "=shii형",
+   "=salterharrisii형",
    "Ⅱ",
-   "salterharrisii",
-   "salterharris2"
+   "ⅱ"
   ],
   "E": "25·26Pま: type II가 가장 흔하고 metaphysis 쪽에 삼각형 fragment(Thurston-Holland fragment)가 생긴다.",
   "B": "26 학습부 08번(검안) · 소아정형외과학",
@@ -9394,17 +9407,31 @@
   "A": "Salter-Harris type V",
   "acc": [
    "=5",
-   "=v",
-   "=typev",
    "=type5",
    "=sh5",
-   "=shv",
+   "=shtype5",
+   "=salterharris5",
+   "=salterharristype5",
+   "=salterharrisfracturetype5",
    "=5형",
+   "=type5형",
+   "=제5형",
+   "=sh5형",
+   "=salterharris5형",
+   "=v",
+   "=typev",
+   "=shv",
+   "=shtypev",
+   "=salterharrisv",
+   "=salterharristypev",
+   "=salterharrisfracturetypev",
+   "=v형",
+   "=typev형",
+   "=제v형",
+   "=shv형",
+   "=salterharrisv형",
    "Ⅴ",
-   "typev형",
-   "5형",
-   "salterharrisv",
-   "salterharris5"
+   "ⅴ"
   ],
   "E": "26王Pま: type I은 separation(예후 좋음), type V는 compression으로 초기에 정상처럼 보여 진단이 늦고 결과가 치명적(예: dashboard injury 후 조기 physeal closure).",
   "B": "26 학습부 08번(검안) · 소아정형외과학",
@@ -10338,8 +10365,8 @@
   "A": "titanium elastic nail (TEN, elastic intramedullary nailing)",
   "acc": [
    "elastic",
-   "ten",
-   "tens",
+   "=ten",
+   "=tens",
    "탄성"
   ],
   "E": "22·25ま 23王Pま: 학령기 femur shaft fracture는 TEN. 나이보다 체중에 따라 치료법을 정한다(25·26Pま). 2023·2025 기출(Elastic IM nailing).",
@@ -10491,7 +10518,7 @@
   "A": "수술 전 항암(neoadjuvant chemotherapy) → 수술 → 수술 후 항암(adjuvant chemotherapy)",
   "acc": [],
   "E": "王ま(치료 순서 중요): 수술 전 CTx(2 cycle) → 수술 → 수술 후 CTx. Osteosarcoma는 수술보다 chemotherapy가 중요하다(22Pま). 순서를 맞게 써야 정답으로 스스로 채점하세요.",
-  "B": "2026 강의 17 5근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
+  "B": "2026 강의 17 근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
   "N": "주관식 예상 · 25 학습부 기준. 올해 강의안에는 \"wide marginal excision + chemotherapy\"로만 있고 순서는 적혀 있지 않음",
   "img": [],
   "v": true,
@@ -10588,7 +10615,7 @@
    "6"
   ],
   "E": "22P: 여명이 6주 이하로 예상되면 수술하지 않는 편이고, 6주 이상일 때만 수술한다. 치료 목표는 SRE 감소로 QOL·functional independence 유지.",
-  "B": "2026 강의 17 5근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
+  "B": "2026 강의 17 근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
   "N": "주관식 예상 · 25 학습부에만 있는 내용(올해 강의안에는 없음)",
   "img": [],
   "v": true,
@@ -10695,7 +10722,7 @@
    "골수염"
   ],
   "E": "2025 #40(객관식) 사진. 정답: 만성 골수염(chronic osteomyelitis). 종양과 감별이 필요한 대표 병변. [사진 진단 · 종양]",
-  "B": "2026 강의 17 5근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
+  "B": "2026 강의 17 근골격계종양학 · 근거: 25 학습부(작년 12번 검안2 · 근골격계 종양)",
   "N": "주관식 예상 · 기출 사진으로 만든 진단 단답형 예상 문제 · 2025 #40 · 25 학습부 기준(올해 강의안에는 없는 증례)",
   "img": [
    "figs/25-40.jpg"
@@ -10843,7 +10870,8 @@
   "A": "elastic intramedullary nailing (TEN)",
   "acc": [
    "elastic",
-   "ten",
+   "=ten",
+   "=tens",
    "탄성"
   ],
   "E": "2025 #27·2023 #46(객관식) 사진. 학령기 소아 femur shaft fracture → titanium elastic nail(26 학습부 08번).",
@@ -14905,7 +14933,7 @@
    "multinucleat",
    "다핵"
   ],
-  "E": "강의안 「GCTB」 조직 소견.",
+  "E": "Mononuclear stromal cell 사이에 핵이 많은 거대세포(multinucleated giant cell)가 흩어져 있고 mitotic figure가 보인다. 강의안 「GCTB」 조직 소견.",
   "B": "2026 강의안 17번 · 근골격계종양학(조용진 교수님, 12/22) 「GCTB」",
   "N": "주관식 예상 · 올해 강의안",
   "img": [],
@@ -18368,7 +18396,7 @@
    "radialheaddislocation",
    "요골두탈구"
   ],
-  "E": "사진: radius와 ulna는 부러지지 않았는데 팔꿈치 관절이 어긋났고, radius 축을 이은 선이 capitellum을 지나지 않는다. 어떤 view에서든 이 선은 capitellum을 지나야 하고, 안 지나면 radial head가 빠진 것이다(22Pま). 도수 정복 뒤 선을 다시 그어 capitellum을 지나는지 확인한다. 감별: Monteggia 골절-탈구는 ulna shaft 골절(또는 휘어짐)이 함께 있고, pulled elbow는 X-ray가 정상이다. 강의안 제목도 Elbow Dislocation 7/F. (12/22 전에는 답을 Monteggia로 잘못 적었음.) 출처: 26 학습부 08번, 2026 강의안(12/16). [사진 진단 · 소아 골절]",
+  "E": "사진: radius와 ulna는 부러지지 않았는데 팔꿈치 관절이 어긋났고, radius 축을 이은 선이 capitellum을 지나지 않는다. 어떤 view에서든 이 선은 capitellum을 지나야 하고, 안 지나면 radial head가 빠진 것이다(22Pま). 도수 정복 뒤 선을 다시 그어 capitellum을 지나는지 확인한다. 감별: Monteggia 골절-탈구는 ulna shaft 골절(또는 휘어짐)이 함께 있고, pulled elbow는 X-ray가 정상이다. 강의안 제목도 Elbow Dislocation 7/F. 출처: 26 학습부 08번, 2026 강의안(12/16). [사진 진단 · 소아 골절]",
   "B": "26 학습부 08번(검안) · 소아정형외과학",
   "N": "주관식 예상 · 사진 보고 진단 · 26 학습부 08번 증례 사진 · 12/22 정답 수정",
   "img": [
@@ -19598,13 +19626,13 @@
   "stem": "<div>37세 여자가 손가락이 부어 왔다. 다음 손 X-ray와 MRI를 보고 진단은? <span class=\"small\">(영어로 쓸 때는 소문자, 약자 가능)</span></div>",
   "o": [],
   "a": -1,
-  "A": "enchondroma (내연골종, 4th finger proximal phalanx)",
+  "A": "enchondroma (내연골종, 4th finger middle phalanx)",
   "acc": [
    "enchondroma",
    "내연골종",
    "연골종"
   ],
-  "E": "사진: 4번째 손가락 proximal phalanx 골수강 안의 경계가 뚜렷한 용해성 병변, MRI에서 엽상 고신호. 손에서 가장 흔한 원발 골종양이다. 안에 stippled(popcorn) 석회화가 보일 수 있다. 여러 개면 Ollier, 혈관종이 함께 있으면 Maffucci. 사진 출처: 23 학습부. [사진 진단 · 종양]",
+  "E": "사진: 4번째 손가락 middle phalanx 골수강 안의 경계가 뚜렷한 용해성 병변, MRI에서 엽상 고신호. 손에서 가장 흔한 원발 골종양이다. 안에 stippled(popcorn) 석회화가 보일 수 있다. 여러 개면 Ollier, 혈관종이 함께 있으면 Maffucci. 사진 출처: 23 학습부. [사진 진단 · 종양]",
   "B": "2026 강의안 17번 · 근골격계종양학(조용진 교수님, 12/22)",
   "N": "주관식 예상 · 사진 보고 진단 · 올해 강의안 질환 · 사진은 23 학습부",
   "img": [
