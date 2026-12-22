@@ -386,7 +386,8 @@ const DAPH=p=>p in DAP?`<span class="tg D" title="${esc('답치기 PDF 대상. '
 const byId=Object.fromEntries(D.q.map(x=>[x.id,x]));
 const PROF=Object.fromEntries(M.ch.map(c=>[c.id,c.prof]));
 const SUMM=!!D.summary;
-const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const ENT={'&#x27;':"'",'&#39;':"'",'&quot;':'"','&lt;':'<','&gt;':'>','&amp;':'&','&nbsp;':' '};/* plain: 태그를 떼고 글자 참조를 풀어 준다(쓰는 곳에서 esc로 다시 감쌈) */
+const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/&(?:#x27|#39|quot|lt|gt|amp|nbsp);/g,m=>ENT[m]).replace(/\s+/g,' ').trim();
 const IC={
 ai:'<svg width="14" height="15" viewBox="5.3 2.8 15.9 17.4" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Zm6 11l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9L18 14Z" fill="currentColor"/></svg>',
  x:'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
