@@ -86,7 +86,7 @@ def render(slug):
     cnt = {c['id']: sum(1 for x in past if x['ch'] == c['id']) for c in meta['ch']}
     years = sorted(meta.get('years', []))
     exam = meta.get('exam')
-    exam_s = f" · {meta.get('basis', 2026)} 총괄평가({int(exam[5:7])}/{int(exam[8:])}) 대비" if exam else ''
+    exam_s = f" · {meta['pdf_for']}" if meta.get('pdf_for') else f" · {meta.get('basis', 2026)} 총괄평가({int(exam[5:7])}/{int(exam[8:])}) 대비" if exam else ''
     sub = f"{' · '.join(map(str, years))} 복원 기출 · 총 {len(past)}문항{exam_s}"
     if var:
         sub += f" · 예상 변형 {len(var)}문항"

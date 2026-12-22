@@ -4,7 +4,7 @@
   python3 tools/dapchi_pdf.py <slug> [--html 미리보기.html]
 
 설정: data/<slug>/extra_dapchi.json
-  {title, file(<slug>/ 아래 경로), notes[], profs:[{ch, years[], lectures, trend, ref?{ids[], who}}]}
+  {title, file(<slug>/ 아래 경로), notes[], profs:[{ch, years[], lectures, trend, ref?{ids[], items[], who}}]}  (ref.items = 사이트에 없는 참고 문항: keys·stem·o·a·E)
 문항·답·해설은 data/<slug>/past.json(사이트와 같은 26 학습부 기준 답)에서 가져온다.
 같은 문항(연도 태그가 여러 개)은 한 번만 싣고, 지문이 비슷한데 선지가 바뀐 짝은 ≈ 표시로 적는다.
 PDF는 headless Chrome(google-chrome)으로 만든다(신경계학 답치기 PDF와 같은 방식). Chrome이 없으면 weasyprint로 만든다.
@@ -34,7 +34,7 @@ def one_line(E, limit=150):
 
 
 def key_label(k):
-    return k  # 25-12, 23-2Q-07 등 사이트 표기 그대로
+    return re.sub(r'-(1|s)$', '', k) if k.count('-') > 1 else k  # 25-12, 23-2Q-07 등 사이트 표기(번호가 겹쳐 붙인 -1·주관식 -s는 뺌)
 
 
 def lecture_of(q):
@@ -157,9 +157,9 @@ def build(slug):
         ref = p.get('ref')
         if ref:
             body.append(f'<h3>참고 · 같은 강의의 {e(ref["who"])} 출제분</h3>')
-            for i in ref['ids']:
+            for q in [by_id[i] for i in ref.get('ids', [])] + ref.get('items', []):
                 n += 1
-                body.append(q_html(n, by_id[i], slug, [], ref['who']))
+                body.append(q_html(n, q, slug, [], ref['who']))
         total += n
         ylab = '·'.join(str(y)[2:] for y in sorted(ys, reverse=True))
         rows.append(f'<tr><td class="p">{e(c["prof"])}</td><td class="l">{e(p["lectures"])}</td><td class="c">{n}</td><td class="c">{ylab}</td><td>{e(p["trend"])}</td></tr>')
