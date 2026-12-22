@@ -28,8 +28,12 @@ PHONE = re.compile(r'01[016789][\s.-]?\d{3,4}[\s.-]?\d{4}')
 URL = re.compile(r'https?://\S+|youtu\.?be\S*|www\.\S+')
 PAGEHEAD = re.compile(r'[^\n]{0,40}\(\d{4}/\d{1,2}/\d{1,2}\)\s*-\s*\d+\s*-')
 RUNHEAD = re.compile(r'[가-힣A-Za-z0-9]+\s*-\s*[가-힣]{2,4}\s*교수님\s*\d{1,2}번\s*[가-힣]{2,4}')
-DROP_LINE = re.compile(r'안녕하세요|문의|연락|카톡|카카오|링크|녹화본|학우|검안자|초안자|수합자\)?\s*[가-힣]{2,4}입니다|맡은|작성한|검안 사항|^\[목차\]$'
+# 인사말·연락처·제작 안내 줄만 지운다. '문의'·'연락'·'카톡'·'링크'를 낱말로만 보면 '전문의'·'논문의'가 든 강의 본문까지 지워진다(2026-12-22 의료정보학에서 발견).
+DROP_LINE = re.compile(r'안녕하세요|문의 ?사항|(?<![전논])문의(?:는|해 ?주|하시|주세|주시)|연락 ?(?:주세|주시|주십|부탁|바랍)|(?:카톡|카카오톡|문자|메일)(?:으로|로|나) ?(?:연락|문의|알려)'
+                       r'|녹화본|아래 ?링크|링크 ?(?:는|를) ?(?:아래|첨부|공유|올)|링크 ?첨부|학우|검안자|초안자|수합자\)?\s*[가-힣]{2,4}입니다|맡은|작성한|검안 사항|^\[목차\]$'
                        r'|학과 공유 드라이브\)|부 중 \d+부까지|part=\d')
+# '# '로 시작하는 줄 가운데 파일 제목·담당 교수 표시만 지운다(강의 소제목 '# Audit Trail …'은 남긴다)
+DROP_HASH = re.compile(r'^# (?:\d{1,2}번 |[가-힣]{2,4} ?교수님|<)|\.hwpx?\b')
 HEADING = re.compile(r'^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.|\d{1,2}\.\s|\d{1,2}\)\s|[①②③④⑤⑥⑦⑧⑨]\s|▶|<[^>]{2,40}>$)')
 TOC = re.compile(r'(?:^|\s)(?:\d{1,2}\)|\d{1,2}\.|[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s')
 SKIP_START = re.compile(r'^(관련 기출|\d{4}\s*기출문제)')
@@ -113,8 +117,9 @@ def clean(raw):
     out, skip = [], False
     for l in raw.split('\n'):
         l = re.sub(r'[\t  ]+', ' ', l).strip()
-        if not l or l.startswith('# ') or DROP_LINE.search(l):
+        if not l or DROP_LINE.search(l) or (l.startswith('#') and DROP_HASH.search(l)):
             continue
+        l = re.sub(r'^# ', '', l)
         if SKIP_START.match(l):
             skip = True; continue
         if skip:

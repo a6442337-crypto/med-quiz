@@ -344,7 +344,7 @@ PR을 만든 뒤 바로 머지한다. 시간표 버전 PR(1단계), 새 과목 P
 4c. **요약자료 갱신** (재검증한 강의마다, 그리고 1의 '요약표 갱신 필요'): 그 강의의 요약표를 **새 학습부 기준으로 다시 만든다**. `src`만 고치지 않는다.
    - 표 HTML(`data/<slug>/summary/<이름>.html`)을 새 학습부(26 검안 > 26 초안)의 26Pま·26pf·26검 보충과 기출 포인트로 다시 쓴다. 형식(열 4~5개 질환 비교표, 표 안 그림은 `<slug>/summary/`의 기출 그림 JPEG)과 파일 이름은 그대로 둔다. 25 학습부와 달라진 내용(치료 지침 변경, 새 Pま, 빠진 주제)을 반영하고, 정답을 바꾼 문항이 있으면 표 내용도 그에 맞춘다.
    - `summary.json` 해당 항목의 `src`를 `26 학습부 NN번(검안|초안) · <강의명> (사진은 … 기출 그림)`으로, 필요하면 `title`도 고친다. 교수님이 작년과 달라 작년 교수님 이름을 적어 둔 경우 그 표기를 지운다.
-   - `node tools/summary_render.js <slug> <이름>`으로 받기용 JPEG·PDF를 다시 만들고, build가 다시 만든 합본(`<slug>/summary/all.pdf`·`prof-NN.pdf`·`data/<slug>/summary_merged.json`)을 함께 커밋한다.
+   - `node tools/summary_render.js <slug> <이름>`(Chrome도 WeasyPrint도 없으면 `python3 tools/summary_render_lo.py <slug> <이름>`, LibreOffice로 교수님별 표·총정리표 모두 됨)으로 받기용 JPEG·PDF를 다시 만들고, build가 다시 만든 합본(`<slug>/summary/all.pdf`·`prof-NN.pdf`·`data/<slug>/summary_merged.json`)을 함께 커밋한다.
    - 초안으로 만든 표는 그 강의 검안본이 오면 다시 4c를 한다(`src`의 `(초안)`이 그 표시다). 리포트 재검증 절에 갱신한 표 목록을 적는다.
    - 그 과목에 `data/<slug>/concepts.json`(문항별 관련 개념)이 있으면 표를 다시 쓴 뒤 `python3 tools/concepts.py check <slug>`로 행 참조가 살아 있는지 보고, 바뀐 행 이름에 맞춰 참조를 고친다. 정답을 바꾼 문항·새로 넣은 문항은 `concepts.py suggest <slug>`로 후보를 받아 검수해 넣는다(README '관련 개념').
 4d. **탈마 예고 과목**(`meta.talma`, 지금은 근골격학): 이번에 **검안본**을 반영한 강의마다 3-7b대로 26Pま 개념 변형(소폭·대폭)을 만든다. 초안만 반영한 강의는 만들지 않고 검안본이 올 때 만든다.

@@ -1,0 +1,376 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "25-29": {
+   "r": [
+    "jeong-digital-health#Assistive·Augmentative·Autonomous",
+    "jeong-digital-health#SaMD와 AIaMD",
+    "jeong-digital-health#SaMD 위험 등급"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "jeong-digital-health#합성데이터"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "jeong-digital-health#PCCP 사전 변경관리계획",
+    "jeong-digital-health#AI로 좋아지는 것"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "jeong-digital-health#디스킬링 de-skilling"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "jeong-digital-health#Data·Information·Knowledge·Wisdom"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "jeong-overview#Lifelog data"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "jeong-overview#Ensemble 모델",
+    "jeong-db-his#Overfitting과 데이터 나누기"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "jeong-overview#Lifelog data"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "jeong-db-his#Overfitting과 데이터 나누기",
+    "jeong-overview#Ensemble 모델"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "jeong-db-his#퍼셉트론과 가중치"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "jeong-db-his#Data mining 4가지"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "jeong-db-his#Data independency"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "jeong-db-his#Data warehouse의 특성"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "jeong-db-his#RDF와 온톨로지"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "jeong-db-his#Relational DB와 Object DB",
+    "jeong-db-his#Data mining 4가지"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "jeong-db-his#Data mining 4가지"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "jeong-db-his#Data warehouse의 특성"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "jeong-db-his#RDF와 온톨로지"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "jeong-db-his#Relational DB와 Object DB",
+    "jeong-db-his#Data mining 4가지"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "jeong-db-his#Imaging modality",
+    "jeong-db-his#PACS의 4요소"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "jeong-digital-health#CPOE의 정의와 장점",
+    "kim-his#처방전달시스템 OCS"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "jeong-digital-health#HIT의 이점"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "jeong-db-his#RIS의 옳은 선지들",
+    "jeong-overview#DICOM"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "jeong-db-his#PACS의 4요소",
+    "kim-his#영상정보시스템 PACS"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "jeong-db-his#LIS의 종류",
+    "kim-his#검사정보시스템 LIS"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "jeong-digital-health#HIT의 이점"
+   ]
+  },
+  "22-05": {
+   "r": [
+    "kim-his#HIS의 구성"
+   ],
+   "n": "- CIS(clinical information system, 임상정보시스템)는 HIS의 임상 부분\n- 구성: CPOE(처방), EMR/EHR(기록), LIS(진단검사), PACS·RIS(영상), 중환자실(ICU) 관리 도구\n- ADM은 구성에 들지 않음",
+   "nb": "22 학습부 05번(검안) · 의료정보시스템과 전자의무기록시스템 — 26 학습부에는 없음"
+  },
+  "22-08": {
+   "r": [
+    "jeong-db-his#CPOE에 들어가는 항목과 이점",
+    "jeong-digital-health#CPOE의 정의와 장점"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "jeong-db-his#CPOE에 들어가는 항목과 이점",
+    "jeong-digital-health#CPOE의 정의와 장점"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "jeong-db-his#RIS의 옳은 선지들",
+    "jeong-db-his#Imaging modality"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "jeong-digital-health#EHR과 EMR의 구분"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "jeong-db-his#LIS의 종류",
+    "kim-his#검사정보시스템 LIS"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "park-cdss#3단계 추론",
+    "park-cdss#2단계 모니터링·경고",
+    "park-cdss#블랙박스와 설명 가능 AI"
+   ]
+  },
+  "25-08": {
+   "r": [
+    "park-bayes#베이즈 이론의 요지",
+    "park-bayes#라플라스와 결정론"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "park-bayes#베이즈 공식과 사후확률"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "park-cdss#위험 알림",
+    "park-cdss#그 밖의 적용 분야"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "park-bayes#베이즈 이론의 요지",
+    "park-bayes#라플라스와 결정론"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "park-bayes#베이즈 공식과 사후확률"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "park-cdss#메타분석",
+    "park-cdss#가짜 의학정보"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "park-bayes#베이즈 이론의 활용",
+    "park-bayes#베이즈 이론의 요지"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "park-bayes#양성예측도와 음성예측도"
+   ]
+  },
+  "20-24": {
+   "r": [
+    "park-bayes#베이즈 이론의 요지"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "park-smart-learning#21세기 교육",
+    "park-smart-learning#의과대학의 교육 목표",
+    "park-smart-learning#환자중심 의사 역량"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "park-smart-learning#4차 산업혁명의 핵심"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "park-smart-learning#확장현실 XR"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "park-smart-learning#Educare와 Educere",
+    "park-smart-learning#디지털 트윈"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "park-smart-learning#강의 녹음과 NotebookLM",
+    "park-smart-learning#스마트패드"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "park-smart-learning#4차 산업혁명의 핵심"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "park-smart-learning#4차 산업혁명기 의료기술"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "jeong-overview#omics와 정밀의학"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "kim-his#처방전달시스템 OCS",
+    "kim-his#전자의무기록 EMR"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "kim-healthcare-db#CDW 임상데이터웨어하우스",
+    "kim-his#데이터웨어하우스 CDW와 EDW"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "kim-healthcare-db#AI가 할 수 없는 것"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "kim-healthcare-db#CDW 임상데이터웨어하우스",
+    "kim-healthcare-db#국민건강영양조사"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "kim-healthcare-db#생성형 AI 활용 4단계"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "kim-healthcare-db#생성형 AI·LLM·에이전트 AI"
+   ]
+  },
+  "V01": {
+   "r": [
+    "jeong-db-his#Data warehouse의 특성"
+   ]
+  },
+  "V02": {
+   "r": [
+    "jeong-db-his#Data independency"
+   ]
+  },
+  "V03": {
+   "r": [
+    "jeong-overview#DICOM",
+    "jeong-db-his#PACS의 4요소"
+   ]
+  },
+  "V04": {
+   "r": [
+    "jeong-db-his#Data mining 4가지"
+   ]
+  },
+  "V05": {
+   "r": [
+    "park-bayes#베이즈 이론의 요지",
+    "park-bayes#라플라스와 결정론"
+   ]
+  },
+  "V06": {
+   "r": [
+    "park-bayes#베이즈 공식과 사후확률"
+   ]
+  },
+  "V07": {
+   "r": [
+    "park-cdss#위험 알림",
+    "park-cdss#그 밖의 적용 분야"
+   ]
+  },
+  "V08": {
+   "r": [
+    "park-smart-learning#확장현실 XR"
+   ]
+  },
+  "V09": {
+   "r": [
+    "kim-healthcare-db#국민건강영양조사",
+    "kim-healthcare-db#레지스트리 데이터"
+   ]
+  },
+  "V10": {
+   "r": [
+    "kim-healthcare-db#생성형 AI·LLM·에이전트 AI"
+   ]
+  },
+  "22-04": {
+   "r": [],
+   "n": "- mHealth(mobile health): 휴대폰·태블릿 같은 모바일 기기를 이용한 의료\n- 활용 분야: 환자와의 소통(patient communication), 교육(education programs), 의료인 간 소통(professional communication), 공중보건(public health), 자료 접근, 진료 현장 기록, 만성질환 관리, 행정·재무, 응급 이송, 임상시험, body area network\n- 예: 백신 맞는 날을 문자(SMS)로 알려 주기",
+   "nb": "22 학습부 05번(검안) · 의료정보시스템과 전자의무기록시스템 — 26 학습부에는 없음"
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "updated": "2026-12-22",
+ "note": "2026년 의료정보학 학습부 검안본(01~07번)으로 강의마다 만든 정리표입니다. 올해 교수님 강조(26Pま)와 2025·2023·2022년 등 예전 기출(ま)이 나온 곳을 표시하고, 마지막 칸에 기출에서 어떻게 물었는지 적었습니다. 정중화 교수님은 해마다 같은 문항을 거의 그대로 내시므로 「데이터베이스·RIS·LIS」 기출 개념 표를 먼저 보세요. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "정중화",
+   "items": [
+    {
+     "title": "해마다 나오는 기출 개념 — 데이터베이스·data mining·RDF·RIS·PACS·LIS",
+     "html": "summary/jeong-db-his.html",
+     "img": "summary/jeong-db-his.jpg",
+     "pdf": "summary/jeong-db-his.pdf",
+     "src": "26 학습부 07번·06번·02번(검안)의 기출·관련 이론 부분 (CPOE 이점은 03-2번 검안)"
+    },
+    {
+     "title": "디지털 헬스케어·의료정보학 개요 — SaMD·PCCP·디스킬링·DIKW·EHR·CPOE",
+     "html": "summary/jeong-digital-health.html",
+     "img": "summary/jeong-digital-health.jpg",
+     "pdf": "summary/jeong-digital-health.pdf",
+     "src": "26 학습부 04번(검안) · 디지털 헬스케어 2, 의료정보학의 개요"
+    },
+    {
+     "title": "의료정보학의 개요 — PACS·빅데이터·AI 파이프라인·편향·상호운용성",
+     "html": "summary/jeong-overview.html",
+     "img": "summary/jeong-overview.jpg",
+     "pdf": "summary/jeong-overview.pdf",
+     "src": "26 학습부 06번(검안) · 의료정보학의 개요"
+    },
+    {
+     "title": "의료데이터 법윤리와 정보보안 — 비밀누설·데이터 3법·환자 권리·익명화",
+     "html": "summary/jeong-law-security.html",
+     "img": "summary/jeong-law-security.jpg",
+     "pdf": "summary/jeong-law-security.pdf",
+     "src": "26 학습부 07번(검안) · 의료데이터 법윤리와 정보보안"
+    },
+    {
+     "title": "의료정보학의 소개 — vibe coding·AlphaFold·AI 논문",
+     "html": "summary/jeong-intro-ai.html",
+     "img": "summary/jeong-intro-ai.jpg",
+     "pdf": "summary/jeong-intro-ai.pdf",
+     "src": "26 학습부 02번(검안) · 의료정보학의 소개"
+    }
+   ]
+  },
+  {
+   "prof": "박건",
+   "items": [
+    {
+     "title": "진료의사결정시스템 ① — CDSS 4단계·의사결정이론·증거중심의학",
+     "html": "summary/park-cdss.html",
+     "img": "summary/park-cdss.jpg",
+     "pdf": "summary/park-cdss.pdf",
+     "src": "26 학습부 01번(검안) · 진료의사결정시스템"
+    },
+    {
+     "title": "진료의사결정시스템 ② — 베이즈 이론·진단 지표·ROC",
+     "html": "summary/park-bayes.html",
+     "img": "summary/park-bayes.jpg",
+     "pdf": "summary/park-bayes.pdf",
+     "src": "26 학습부 01번(검안) · 진료의사결정시스템"
+    },
+    {
+     "title": "컴퓨터 기반 의학교육 — 21세기 교육·4차 산업혁명·디지털 도구",
+     "html": "summary/park-smart-learning.html",
+     "img": "summary/park-smart-learning.jpg",
+     "pdf": "summary/park-smart-learning.pdf",
+     "src": "26 학습부 05번(검안) · 컴퓨터 기반 의학교육 (사진은 기출 그림)"
+    }
+   ]
+  },
+  {
+   "prof": "김상미",
+   "items": [
+    {
+     "title": "의료 데이터베이스 — 의료데이터 특징·청구 데이터·CDW",
+     "html": "summary/kim-healthcare-db.html",
+     "img": "summary/kim-healthcare-db.jpg",
+     "pdf": "summary/kim-healthcare-db.pdf",
+     "src": "26 학습부 03-1번(검안) · 의료 데이터베이스의 개요와 활용"
+    },
+    {
+     "title": "병원정보시스템 — OCS·EMR·CDSS·LIS·PACS·데이터웨어하우스",
+     "html": "summary/kim-his.html",
+     "img": "summary/kim-his.jpg",
+     "pdf": "summary/kim-his.pdf",
+     "src": "26 학습부 03-2번(검안) · 병원정보시스템 (사진은 기출 그림)"
+    }
+   ]
+  }
+ ]
+}

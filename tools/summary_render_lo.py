@@ -1,11 +1,11 @@
-"""총정리표 HTML 조각 → 받기용 PDF(A4 가로)·JPEG — Chrome·WeasyPrint가 모두 없을 때 쓰는 LibreOffice 판.
+"""요약표(교수님별 표·총정리표) HTML 조각 → 받기용 PDF(A4 가로)·JPEG — Chrome·WeasyPrint가 모두 없을 때 쓰는 LibreOffice 판.
 사이트·Chrome·WeasyPrint 판과 같은 글꼴(Noto Sans CJK KR)과 같은 틀(제목·출처·표 색·묶음 행·출제포인트 칸·그림·王ま·출제예고 표시)로 만든다.
   python3 tools/summary_render_lo.py <slug> total-ent total-eye …
   (data/<slug>/summary/<name>.html → <slug>/summary/<name>.pdf·.jpg)
 표를 ODF(.fodt)로 옮겨 `soffice --headless --convert-to pdf`로 바꾼다. 글꼴이 없으면 tools/fonts 부분 글꼴을 ~/.local/share/fonts에 복사한다.
 JPEG는 같은 표를 한 장짜리 긴 쪽으로 만든 뒤 pdftoppm으로 폭 3816px 그림으로 바꾼다(다른 렌더러와 같은 폭).
 (reportlab 판 summary_render_rl.py는 한글 글꼴로 WenQuanYi(중국 글꼴)를 써서 사이트와 글씨 모양이 달랐다 — 2026-12-14 이 판으로 바꿈)"""
-import json, re, shutil, subprocess, sys, tempfile
+import base64, json, re, shutil, subprocess, sys, tempfile
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -46,7 +46,7 @@ class Parse(HTMLParser):
         s.cols, s.rows, s.note = [], [], []
         s.row = s.cell = None
         s.fmt = []            # 열린 글자 꾸밈 스택
-        s.in_note = s.in_cap = s.skip = False
+        s.in_note = s.in_cap = s.skip = s.note_first = False
         s.fig = None
 
     def para(s):
@@ -85,9 +85,10 @@ class Parse(HTMLParser):
         elif t in ('td', 'th'):
             if t == 'th':
                 s.row['head'] = True
-            s.cell = {'cls': cls, 'span': int(a.get('colspan', 1)), 'paras': [[]], 'imgs': []}
+            s.cell = {'cls': cls, 'span': int(a.get('colspan', 1)), 'rows': int(a.get('rowspan', 1)), 'paras': [[]], 'imgs': []}
         elif t == 'div' and 'note' in cls:
             s.in_note = True
+            s.note_first = s.note_first or not s.rows
             s.note.append([])
         elif t == 'li' and s.in_note:
             s.note.append([('• ', '')])
@@ -109,6 +110,9 @@ class Parse(HTMLParser):
                 s.fmt.append('')
             elif 'wang' in cls:
                 s.fmt.append('wang')
+            elif 'wtag' in cls:  # 교수님별 표의 26Pま·25ま 배지(앞에 띄우고 빨간 바탕)
+                s.para()[-1].append((' ', '')) if s.para() else None
+                s.fmt.append('wtag')
             elif 'src' in cls:
                 s.fmt.append('small')
             else:
@@ -158,6 +162,8 @@ def tprops(st, base_px, color=INK, bold=False):
         col, wt = WANG, True
     if 'yg' in st:
         px, col, wt, bg = 10.5, '#ffffff', True, YG
+    if 'wtag' in st:
+        px, col, wt, bg = 10.5, '#ffffff', True, WANG
     s = f'fo:font-size="{pt(px)}" style:font-size-asian="{pt(px)}" fo:color="{col}"'
     w = 'bold' if wt else 'normal'
     s += f' fo:font-weight="{w}" style:font-weight-asian="{w}"'
@@ -217,6 +223,7 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
         return d.style('table-cell', f'<style:table-cell-properties fo:padding-top="{5 * PT:.2f}pt" fo:padding-bottom="{5 * PT:.2f}pt" fo:padding-left="{7 * PT:.2f}pt" fo:padding-right="{7 * PT:.2f}pt" fo:border="{bd}" style:vertical-align="top"{bgp}/>')
 
     rows_x, head_x = [], []
+    held = {}  # 열 번호 → 위 칸(rowspan)이 아직 차지하는 줄 수
     for r in p.rows:
         cells = []
         if r['grp']:
@@ -226,11 +233,21 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
             cells += ['<table:covered-table-cell/>'] * (ncol - 1)
         else:
             ci = 0
+
+            def skip_held():
+                nonlocal ci
+                while held.get(ci):
+                    held[ci] -= 1
+                    cells.append('<table:covered-table-cell/>')
+                    ci += 1
             for c in r['cells']:
+                skip_held()
                 if r['head']:
                     bg, col, bold, px = HEAD_BG, NAVY, True, 13
                 elif 'pt' in c['cls']:
                     bg, col, bold, px = PT_BG, INK, False, 13
+                elif 'loc' in c['cls']:
+                    bg, col, bold, px = HEAD_BG, INK, True, 13
                 else:
                     bg, col, bold, px = None, INK, 'name' in c['cls'], 13
                 ps = []
@@ -246,26 +263,32 @@ def build_fodt(slug, it, p, page_h=None, repeat_head=True):
                         iw, ih = Image.open(f).size
                         sc = min(cw / iw, 110 * PT / ih)
                         gst = d.style('graphic', '<style:graphic-properties style:wrap="none" style:vertical-pos="top" style:vertical-rel="baseline" fo:border="none" fo:padding="0pt" draw:stroke="none" draw:fill="none"/>')
-                        ps.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}"><draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{iw * sc:.2f}pt" svg:height="{ih * sc:.2f}pt" draw:z-index="0"><draw:image xlink:href="file://{X(str(f))}" xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"/></draw:frame></text:p>')
+                        ps.append(f'<text:p text:style-name="{d.p_style(mt=6 * PT)}"><draw:frame draw:style-name="{gst}" text:anchor-type="as-char" svg:width="{iw * sc:.2f}pt" svg:height="{ih * sc:.2f}pt" draw:z-index="0"><draw:image><office:binary-data>{base64.b64encode(f.read_bytes()).decode()}</office:binary-data></draw:image></draw:frame></text:p>')
                     if cap.strip():
                         ps.append(f'<text:p text:style-name="{d.p_style(mt=2 * PT)}">{d.runs([(cap.strip(), "")], 10.5, MUTE)}</text:p>')
                 if not ps:
                     ps.append(f'<text:p text:style-name="{d.p_style()}"/>')
                 attr = f' table:number-columns-spanned="{c["span"]}"' if c['span'] > 1 else ''
+                if c['rows'] > 1:
+                    attr = f' table:number-columns-spanned="{c["span"]}" table:number-rows-spanned="{c["rows"]}"'
+                    held.update({k: c['rows'] - 1 for k in range(ci, ci + c['span'])})
                 cells.append(f'<table:table-cell table:style-name="{cell_style(bg)}"{attr} office:value-type="string">{"".join(ps)}</table:table-cell>')
                 cells += ['<table:covered-table-cell/>'] * (c['span'] - 1)
                 ci += c['span']
+            skip_held()
         row = f'<table:table-row table:style-name="{rowst}">{"".join(cells)}</table:table-row>'
         (head_x if r['head'] else rows_x).append(row)
     cols = ''.join(f'<table:table-column table:style-name="{c}"/>' for c in colst)
     hx = f'<table:table-header-rows>{"".join(head_x)}</table:table-header-rows>' if repeat_head else ''.join(head_x)
-    body.append(f'<table:table table:name="T" table:style-name="{tbl}">{cols}{hx}{"".join(rows_x)}</table:table>')
-    # 아래 설명(.note)
+    # 설명(.note): 표보다 앞에 있으면 표 위, 아니면 표 아래
+    note_x = []
     nst = d.style('paragraph', f'<style:paragraph-properties fo:background-color="{NOTE_BG}" fo:padding="{8 * PT:.2f}pt" fo:border="{0.75 * PT:.2f}pt solid #d8dce4" fo:line-height="105%" style:text-autospace="none"/>',
                   'style:parent-style-name="Std"')
     for par in p.note:
         if any(t.strip() for t, _ in par):
-            body.append(f'<text:p text:style-name="{nst}">{d.runs(par, 13.5, INK)}</text:p>')
+            note_x.append(f'<text:p text:style-name="{nst}">{d.runs(par, 13.5, INK)}</text:p>')
+    tbl_x = [f'<table:table table:name="T" table:style-name="{tbl}">{cols}{hx}{"".join(rows_x)}</table:table>']
+    body += note_x + tbl_x if p.note_first else tbl_x + note_x
     ph = page_h or PH
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
