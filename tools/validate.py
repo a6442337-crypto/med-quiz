@@ -42,7 +42,7 @@ def check(slug):
         ids.add(x.get('id'))
         o = x.get('o', [])
         if x.get('t') == 's':  # 주관식: o=[], a=-1, A=모범답, acc=자동 채점 인정 답(빈 목록이면 스스로 채점)
-            if x.get('v') and not x.get('pred'): errs.append(f'{tag} 변형 문항은 주관식 불가(사용자 요청 예상 주관식은 pred:true)')
+            if x.get('v') and not x.get('pred') and not x.get('fa'): errs.append(f'{tag} 변형 문항은 주관식 불가(사용자 요청 예상 주관식은 pred:true)')
             if o or x.get('a') != -1: errs.append(f'{tag} 주관식인데 o/a가 있음')
             if not str(x.get('A', '')).strip(): errs.append(f'{tag} 주관식 답(A) 비어 있음')
             if not isinstance(x.get('acc'), list): errs.append(f'{tag} 주관식 acc 없음')

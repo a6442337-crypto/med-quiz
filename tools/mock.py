@@ -104,18 +104,35 @@ def plan(slug, meta, qs):
                 cnt[(chp[x['ch']], x.get('t') == 's')] += 1
     tot_s = sum(v for (p, s), v in cnt.items() if s); tot_all = sum(cnt.values())
     subj_ratio = tot_s / tot_all if tot_all else 0
+    # 시험 출제 안내로 교수님별 문항 수·주관식 수·배점이 정해졌으면 그대로 쓴다(meta.mock.plan, 근골격학 2026-12-22).
+    fixed = {r['prof']: r for r in cfgm.get('plan', [])}
+    if fixed:
+        miss = [p for p in fixed if p not in by_prof]
+        if miss:
+            raise SystemExit(f'{slug} 모의시험: plan 교수 {miss}가 meta.ch에 없습니다')
+        profs = [p for p in by_prof if p in fixed]
+        n = {p: int(fixed[p]['n']) for p in profs}
+        extra = set()
+        total = sum(n.values())
     rows = []
     for p in profs:
         cs, cm = cnt[(p, True)], cnt[(p, False)]
         ratio = cs / (cs + cm) if cs + cm else subj_ratio
         ns = min(n[p], int(n[p] * ratio + 0.5))
+        if p in fixed:
+            ns = int(fixed[p].get('ns', 0))
         vs, pairs = vshare(by_prof[p])
         rows.append({'prof': p, 'ch': [c['id'] for c in by_prof[p]], 'mode': by_prof[p][0]['mode'],
                      'hours': hours[p]['hours'], 'lectures': hours[p]['lectures'], 'n': n[p], 'extra': p in extra,
                      'ns': ns, 'nm': n[p] - ns, 'sratio': round(ratio, 2), 'sbase': [cs, cm] if cs + cm else None,
                      'vshare': vs, 'pairs': pairs})
-    return {'total': total, 'per_hour': ph, 'hours': H, 'timetable': tt_ver,
+        if p in fixed:
+            rows[-1].update({'pts': fixed[p]['pts'], 'how': fixed[p].get('how', '')})
+    out = {'total': total, 'per_hour': ph, 'hours': H, 'timetable': tt_ver,
             's_years': sorted(s_years, reverse=True), 'subj_sratio': round(subj_ratio, 2), 'profs': rows}
+    if fixed:
+        out.update({'fixed': True, 'points': sum(r['pts'] for r in rows), 'src': cfgm.get('src', ''), 'minutes': cfgm.get('minutes', 0)})
+    return out
 
 
 if __name__ == '__main__':

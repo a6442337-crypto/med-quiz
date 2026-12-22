@@ -410,7 +410,7 @@ const cirOf=(x,P,v)=>{const L=v===undefined?(isM(x)?x.a:[x.a]):(Array.isArray(v)
 const togA=(a,i)=>{const s=Array.isArray(a)?a.slice():[];const k=s.indexOf(i);if(k<0)s.push(i);else s.splice(k,1);s.sort((p,q)=>p-q);return s.length?s:undefined};
 const KIND=x=>x.fa?'형성평가':(x.v?(x.pred?'예상 문제':'변형'):'');
 const NRM=t=>String(t).toLowerCase().normalize('NFC').replace(/[\s\-–·.,'’"()\/_~:;]/g,'');
-const autoGrade=(x,t)=>{if(!(x.acc||[]).length)return null;const n=NRM(t);return !!n&&x.acc.some(a=>{const m=NRM(a);return m&&n.includes(m)})};
+const autoGrade=(x,t)=>{if(!(x.acc||[]).length)return null;const n=NRM(t);return !!n&&x.acc.some(a=>{const ex=a[0]==='=',m=NRM(ex?a.slice(1):a);return m&&(ex?n===m:n.includes(m))})};
 const right=(x,a)=>isS(x)?!!(a&&a.ok):eqA(x,a);
 const nS=D.q.filter(isS).length;
 /* 시험일 D-day */
@@ -421,7 +421,7 @@ const yrsOf=x=>x.v?((byId[x.base]||{}).y||[]):(x.y||[]);
 function pool(){let q=D.q.filter(x=>st.chs.has(x.ch));
  if(st.yrs.size<YEARS.length)q=q.filter(x=>yrsOf(x).some(y=>st.yrs.has(y)));
  if(st.fmt==='mc')q=q.filter(x=>!isS(x));if(st.fmt==='s')q=q.filter(isS);
- if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);
+ if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);if(st.kind==='pred')q=q.filter(x=>x.pred||x.fa);
  if(st.kind==='bm')q=q.filter(x=>bm.has(x.id));
  if(st.kind==='wrong')q=q.filter(x=>wrong.has(x.id)).concat(Object.values(wdyn).filter(x=>st.chs.has(x.ch)));return q}
 const varyChs=()=>new Set([...st.chs].filter(c=>isVary(MODE[c])));
@@ -475,7 +475,7 @@ function study(){
  <div class="form">
  ${frow('교수님 · 파트',`${st.chs.size}/${M.ch.length} 선택`,`<div class="pc" id="chs"><button class="chip all ${allC?'on':''}" data-all>전체 선택</button>${M.ch.map(c=>`<button class="chip ${st.chs.has(c.id)&&!allC?'on':''}" data-c="${c.id}" title="${esc(c.why||'')}"><b>${esc(c.prof)} <span class="md ${isVary(c.mode)?'vary':''}">${MODEL[c.mode]||c.mode}</span>${TAGH(c)}</b><small>${esc(c.title.replace(/^[^.]+\.\s*/,''))}</small></button>`).join('')}</div>`)}
  ${YEARS.length>1?frow('출제 연도','',YEARS.map(y=>`<button class="chip ${st.yrs.has(y)?'on':''}" data-y="${y}">${y}</button>`).join('')):''}
- ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),...(D.q.some(x=>x.fa)?[['fa',`형성평가 ${D.q.filter(x=>x.fa).length}`]]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
+ ${frow('문제 종류','',[['all','기출+변형'],['past','기출(원본)만'],...(nv||hasGen?[['var','변형만']]:[]),...(D.q.some(x=>x.pred)?[['pred',`예상 문제 ${D.q.filter(x=>x.pred||x.fa).length}`]]:[]),...(D.q.some(x=>x.fa)?[['fa',`형성평가 ${D.q.filter(x=>x.fa).length}`]]:[]),['wrong',`오답노트 ${wrong.size+Object.keys(wdyn).length}`],['bm',`북마크 ${bm.size}`]].map(([k,t])=>`<button class="chip ${st.kind===k?'on':''}" data-k="${k}">${t}</button>`).join(''))}
  ${nS?frow('문제 형식','',[['all','전체'],['mc','객관식만'],['s',`주관식만 ${nS}`]].map(([k,t])=>`<button class="chip ${st.fmt===k?'on':''}" data-f="${k}">${t}</button>`).join('')):''}
  ${frow('순서 · 문항 수','',[['shuffle','무작위'],['seq','문제집 순서']].map(([k,t])=>`<button class="chip ${st.order===k?'on':''}" data-o="${k}">${t}</button>`).join('')+'<span style="width:10px"></span>'+[10,20,50,0].map(n=>`<button class="chip ${st.n===n?'on':''}" data-n="${n}">${n||'전부'}</button>`).join(''))}
  ${frow('선지 순서','',[[true,'섞기'],[false,'원래 순서']].map(([k,t])=>`<button class="chip ${st.mix===k?'on':''}" data-m="${k}">${t}</button>`).join(''))}
@@ -639,8 +639,16 @@ function mockBuild(){const used=new Set(),out=[];
  return out}
 const LIM=()=>D.mock&&D.mock.minutes||0;
 function mockStart(){startRun(mockBuild(),{exam:true,mock:true,lim:LIM(),title:`${M.name} 실전 모의시험`})}
+function mockPanelFixed(P,sv,nm,ns){const f1=v=>Math.round(v*10)/10;
+ return `<div class="box mock"><h3>모의시험 ${P.total}문항 · ${f1(P.points)}점 만점</h3><div class="small">${esc(P.src||'시험 출제 안내')}대로 교수님별 문항 수·주관식 수·배점을 맞췄습니다. 점수는 교수님 배점을 그 교수님 문항 수로 똑같이 나눠 계산합니다(문제마다 배점이 다른 파트도 같게 나눔). 주관식은 대소문자·띄어쓰기·약자를 너그럽게 자동 채점하고, 결과 화면에서 맞음/틀림을 바꿀 수 있습니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
+ <details open><summary>교수님별 구성 (객관식 ${nm} · 주관식 ${ns})</summary><table class="pt"><tr><th>교수님 (강의)</th><th>배점</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
+ ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${f1(r.pts)}점</td><td><b>${r.n}</b></td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table>
+ <div class="small">${P.profs.filter(r=>r.how).map(r=>`${esc(r.prof)}: ${esc(r.how)}`).join(' · ')}</div>
+ <div class="small">변형 %는 목표치입니다. 그 교수님의 변형·예상 문항이 모자라면 기출로 채웁니다.</div></details>
+ <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
 function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',null);
  const nm=P.profs.reduce((s,r)=>s+r.nm,0),ns=P.profs.reduce((s,r)=>s+r.ns,0);
+ if(P.fixed)return mockPanelFixed(P,sv,nm,ns);
  const ex=P.profs.filter(r=>r.extra).map(r=>r.prof);
  return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. 기본은 시간당 ${P.per_hour}문항${P.total!==P.hours*P.per_hour?`이고, 남는 ${P.total-P.hours*P.per_hour}문항은 수업이 많은 교수님(${esc(ex.join('·'))})께 1문항씩 더했습니다`:'입니다'}. 객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
  <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
@@ -699,13 +707,14 @@ function submitMock(){run.t1=Date.now();
  run.rt=0;run.rw=false;mockResult();top0()}
 function profGroups(){if(run.mock&&D.mock)return D.mock.profs.map(p=>({prof:p.prof,ch:p.ch}));
  const g={};M.ch.forEach(c=>{(g[c.prof]=g[c.prof]||{prof:c.prof,ch:[]}).ch.push(c.id)});return Object.values(g)}
+function mockPts(R){const per={};D.mock.profs.forEach(p=>{const n=R.filter(r=>p.ch.includes(r.x.ch)).length;p.ch.forEach(c=>per[c]=n?p.pts/n:0)});return Math.round(R.filter(r=>r.ok).reduce((s,r)=>s+(per[r.x.ch]||0),0)*10)/10}
 function mockResult(){const R=run.q.map((x,j)=>({x,j,ok:right(x,run.ans[x.id])}));const ok=R.filter(r=>r.ok).length,N=R.length;
  const ms=R.filter(r=>!isS(r.x)),ss=R.filter(r=>isS(r.x)),sAuto=ss.filter(r=>run.ans[r.x.id].auto===null).length,nv=R.filter(r=>r.x.v).length;
  const G=profGroups().map(p=>{const qs=R.filter(r=>p.ch.includes(r.x.ch));return {...p,n:qs.length,ok:qs.filter(r=>r.ok).length}}).filter(p=>p.n).sort((a,b)=>a.ok/a.n-b.ok/b.n);
  const rows=(run.rw?R.filter(r=>!r.ok):R);
  const myA=r=>{const a=run.ans[r.x.id];if(isS(r.x))return esc((a&&a.txt)||'(빈칸)').slice(0,40);const P=run.perm&&run.perm[r.x.id]||r.x.o.map((_,i)=>i);return `${a===-1||a===undefined?'—':cirOf(r.x,P,a)} / ${cirOf(r.x,P)}`};
  app.innerHTML=`<div class="mock"><div class="rh"><h1>시험 결과</h1><button class="btn sm" id="home">처음으로</button>${N>ok?'<button class="btn sm soft" id="retry">틀린 문제 다시 풀기</button>':''}<button class="btn sm soft" id="rv">1번부터 해설 보기</button><button class="btn sm pri" id="again">${run.mock?'새 모의시험':'같은 설정으로 새 시험'}</button></div>
- <div class="sum"><div><span>시험</span><b>${esc(run.title||M.name+' 셀프 시험')}</b></div><div><span>내 점수</span><b class="score">${ok} / ${N} <span class="small">(${Math.round(ok/N*100)}점 환산)</span></b></div><div><span>객관식 · 주관식</span><b>${ms.filter(r=>r.ok).length}/${ms.length}${ss.length?` · ${ss.filter(r=>r.ok).length}/${ss.length}`:''}</b></div><div><span>걸린 시간</span><b>${fmtT((run.t1||Date.now())-run.t0)}${run.lim?` / ${run.lim}분`:''}</b></div></div>
+ <div class="sum"><div><span>시험</span><b>${esc(run.title||M.name+' 셀프 시험')}</b></div><div><span>내 점수</span><b class="score">${ok} / ${N} <span class="small">(${run.mock&&D.mock&&D.mock.fixed?`배점 환산 ${mockPts(R)}점 / ${Math.round(D.mock.points)}점`:Math.round(ok/N*100)+'점 환산'})</span></b></div><div><span>객관식 · 주관식</span><b>${ms.filter(r=>r.ok).length}/${ms.length}${ss.length?` · ${ss.filter(r=>r.ok).length}/${ss.length}`:''}</b></div><div><span>걸린 시간</span><b>${fmtT((run.t1||Date.now())-run.t0)}${run.lim?` / ${run.lim}분`:''}</b></div></div>
  <div class="small">변형 문항 ${nv}개 포함${ss.length?` · 주관식은 자동 채점이라 철자·표현 차이로 틀림 처리될 수 있습니다${sAuto?` (여러 항목을 쓰는 ${sAuto}문항은 직접 채점해 주세요)`:''}. 번호를 눌러 해설을 보고 맞음/틀림을 바꾸면 점수에 반영됩니다`:''}.</div>
  <div class="rtabs" role="tablist"><button role="tab" data-rt="0" class="${run.rt?'':'on'}" aria-selected="${!run.rt}">문항별 분석</button><button role="tab" data-rt="1" class="${run.rt?'on':''}" aria-selected="${!!run.rt}">교수님별 분석</button></div>
  ${run.rt?`<div class="box"><div class="small" style="margin-bottom:12px">정답률 낮은 순${run.mock?' · 문항 수는 수업 시간 기준':''}</div><div class="bars">${G.map(p=>{const pc=Math.round(p.ok/p.n*100);return `<div class="bar2 ${pc<70?'low':''}"><b>${esc(p.prof)}</b><div class="t"><i style="width:${pc}%"></i></div><span class="v">${p.ok}/${p.n} · ${pc}%</span></div>`}).join('')}</div>${SUMM?'<div class="rel" style="margin-top:16px"><a href="summary.html">교수님별 정리표 보러 가기 →</a></div>':''}</div>`
