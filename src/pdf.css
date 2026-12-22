@@ -31,6 +31,7 @@ ol.opts li { margin: 0.6pt 0; } ol.opts li span.c { display: inline-block; width
 .ans .h { color: #2e7d4f; font-weight: 700; } .ans .src { color: #888; font-size: 8pt; margin-top: 1pt; }
 .ans .note { color: #c0392b; font-size: 8.5pt; } .ans .lv { color: #7a4bb3; font-size: 8.5pt; }
 .img { text-align: center; margin: 2pt 0; } .img img { max-width: 70%; max-height: 62mm; }
+.img.big img { max-width: 88%; max-height: 106mm; }
 .lab { display: block; background: #f6f7f9; border: 0.6pt solid #e3e6ee; padding: 3pt 7pt; margin: 2pt 0; font-size: 9pt; }
 .lab span { display: inline-block; width: 48%; }
 table.dt { border-collapse: collapse; margin: 3pt auto; font-size: 8.6pt; }
