@@ -185,7 +185,7 @@ def build_subject(slug):
     if not cver and (R / slug / 'concepts.json').exists():
         (R / slug / 'concepts.json').unlink()
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes()).hexdigest()[:8] if summary else None, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': hashlib.sha1(sm.read_bytes() + b''.join(f.read_bytes() for f in sorted((R / 'data' / slug / 'summary').glob('*.html')))).hexdigest()[:8] if summary else None, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
