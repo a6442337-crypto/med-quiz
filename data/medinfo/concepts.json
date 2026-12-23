@@ -371,6 +371,239 @@
    "r": [],
    "n": "- mHealth(mobile health): 휴대폰·태블릿 같은 모바일 기기를 이용한 의료\n- 활용 분야: 환자와의 소통(patient communication), 교육(education programs), 의료인 간 소통(professional communication), 공중보건(public health), 자료 접근, 진료 현장 기록, 만성질환 관리, 행정·재무, 응급 이송, 임상시험, body area network\n- 예: 백신 맞는 날을 문자(SMS)로 알려 주기",
    "nb": "22 학습부 05번(검안) · 의료정보시스템과 전자의무기록시스템 — 26 학습부에는 없음"
+  },
+  "P01": {
+   "r": [
+    "jeong-law-security#l-다양성",
+    "jeong-law-security#k-익명성"
+   ]
+  },
+  "P02": {
+   "r": [
+    "jeong-law-security#k-익명성"
+   ]
+  },
+  "P03": {
+   "r": [
+    "jeong-law-security#데이터 3법"
+   ]
+  },
+  "P04": {
+   "r": [
+    "jeong-law-security#의료법 제19조 비밀누설 금지"
+   ]
+  },
+  "P05": {
+   "r": [
+    "jeong-law-security#환자의 권리"
+   ]
+  },
+  "P06": {
+   "r": [
+    "jeong-law-security#개인정보 동의 예외"
+   ]
+  },
+  "P07": {
+   "r": [
+    "jeong-law-security#HIPAA와 GDPR",
+    "jeong-law-security#개인정보·민감정보·PHI"
+   ]
+  },
+  "P08": {
+   "r": [
+    "jeong-law-security#유출 사고 대응"
+   ]
+  },
+  "P09": {
+   "r": [
+    "jeong-law-security#DLP",
+    "jeong-law-security#기술적 보안 조치"
+   ]
+  },
+  "P10": {
+   "r": [
+    "jeong-law-security#DUR 의약품안전사용서비스",
+    "jeong-overview#국내 상호운용성 사례"
+   ]
+  },
+  "P11": {
+   "r": [
+    "jeong-overview#QI와 PDSA cycle"
+   ]
+  },
+  "P12": {
+   "r": [
+    "jeong-overview#강화학습",
+    "jeong-overview#지도학습과 비지도학습"
+   ]
+  },
+  "P13": {
+   "r": [
+    "jeong-overview#재학습과 성능 저하",
+    "jeong-overview#Ensemble 모델",
+    "jeong-overview#의료 AI 파이프라인 4단계"
+   ]
+  },
+  "P14": {
+   "r": [
+    "jeong-overview#외부 검증과 코호트"
+   ]
+  },
+  "P15": {
+   "r": [
+    "jeong-overview#CDSS와 성능 지표"
+   ]
+  },
+  "P16": {
+   "r": [
+    "jeong-overview#XAI와 SHAP"
+   ]
+  },
+  "P17": {
+   "r": [
+    "jeong-overview#알고리즘 편향"
+   ]
+  },
+  "P18": {
+   "r": [
+    "jeong-overview#데이터 편향과 레이블 문제"
+   ]
+  },
+  "P19": {
+   "r": [
+    "jeong-overview#상호운용성 표준"
+   ]
+  },
+  "P20": {
+   "r": [
+    "jeong-overview#HL7 v2와 FHIR"
+   ]
+  },
+  "P21": {
+   "r": [
+    "jeong-overview#저장 장치와 클라우드"
+   ]
+  },
+  "P22": {
+   "r": [
+    "jeong-digital-health#메타데이터와 Audit Trail"
+   ]
+  },
+  "P23": {
+   "r": [
+    "jeong-digital-health#SOAP 기록"
+   ]
+  },
+  "P24": {
+   "r": [
+    "jeong-digital-health#설명과 고지 의무"
+   ]
+  },
+  "P25": {
+   "r": [
+    "jeong-digital-health#Copy & Paste의 함정",
+    "jeong-digital-health#CPOE의 한계와 안전 확인",
+    "jeong-digital-health#EHR 오류 유형"
+   ]
+  },
+  "P26": {
+   "r": [
+    "jeong-intro-ai#vibe coding",
+    "jeong-intro-ai#flow state"
+   ]
+  },
+  "P27": {
+   "r": [
+    "jeong-intro-ai#AlphaFold"
+   ]
+  },
+  "P28": {
+   "r": [
+    "park-bayes#exclusion test는 음성예측도",
+    "park-bayes#양성예측도와 음성예측도"
+   ]
+  },
+  "P29": {
+   "r": [
+    "park-bayes#예제 에이즈 검사",
+    "park-bayes#유병률과 예측도"
+   ]
+  },
+  "P30": {
+   "r": [
+    "park-cdss#의학에서 증거의 정의"
+   ]
+  },
+  "P31": {
+   "r": [
+    "park-cdss#신념의 갱신",
+    "park-cdss#통계적 추론과 베이즈 추론"
+   ]
+  },
+  "P32": {
+   "r": [
+    "park-cdss#4단계 인공지능",
+    "park-cdss#3단계 추론"
+   ]
+  },
+  "P33": {
+   "r": [
+    "park-smart-learning#AI가 고용에 미치는 영향"
+   ]
+  },
+  "P34": {
+   "r": [
+    "park-smart-learning#의과대학의 교육 목표",
+    "park-smart-learning#Educare와 Educere",
+    "park-smart-learning#에듀테크"
+   ]
+  },
+  "P35": {
+   "r": [
+    "park-smart-learning#스마트패드"
+   ]
+  },
+  "P36": {
+   "r": [
+    "kim-healthcare-db#이질성·복잡성·고차원성",
+    "kim-healthcare-db#부정확성·오류·불완전성·중복",
+    "kim-healthcare-db#윤리적·법적 문제"
+   ]
+  },
+  "P37": {
+   "r": [
+    "kim-healthcare-db#청구 데이터"
+   ]
+  },
+  "P38": {
+   "r": [
+    "kim-healthcare-db#레지스트리 데이터"
+   ]
+  },
+  "P39": {
+   "r": [
+    "kim-healthcare-db#건강보험공단과 심평원 자료"
+   ]
+  },
+  "P40": {
+   "r": [
+    "kim-his#HIS의 구성"
+   ]
+  },
+  "P41": {
+   "r": [
+    "kim-his#EMR·EHR·PHR 구분"
+   ]
+  },
+  "P42": {
+   "r": [
+    "kim-his#영상정보시스템 PACS"
+   ]
+  },
+  "P43": {
+   "r": [
+    "kim-his#데이터웨어하우스 CDW와 EDW"
+   ]
   }
  }
 }
