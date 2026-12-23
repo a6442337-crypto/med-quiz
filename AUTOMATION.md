@@ -33,6 +33,7 @@ mkdir -p /tmp/work
 - - `git push`가 권한 오류로 실패하면 커밋을 남긴 채 멈추고, 실패 메시지를 6단계 보고에 그대로 적는다.
 - `tools/setup_env.sh`가 하는 일: 파이썬 패키지(weasyprint 70·Pillow·pyyaml·openpyxl·pypdf) 검사 → 안 되면 `--break-system-packages`로 설치, 그래도 안 되면 강제 재설치 / pango 라이브러리 / 한글 글꼴(apt → 안 되면 저장소의 `tools/fonts` 예비 글꼴) / 한글 PDF 한 장을 만들어 글꼴이 들어갔는지 확인. **pip·apt를 손으로 다시 돌리지 말고 이 스크립트만 쓴다.** "환경 실패"가 나오면 PDF를 만들지 않고(데이터·페이지 작업은 계속 가능) 출력 내용을 6단계 보고에 적는다.
 - `tools/pdf.py`는 한글 글꼴이 PDF에 실제로 들어가지 않으면 기존 PDF를 지우지 않고 중단한다.
+- **PDF는 Chrome·pdftoppm으로 멀쩡해 보여도 다른 프로그램에서 한글이 모두 사라질 수 있다**(2026-12-23 의료정보·순환기·신경계 문제집). 예비 글꼴의 CID 번호가 글리프 순서와 어긋난 탓이라 글꼴을 고쳤고, `tools/validate.py`가 모든 PDF를 검사한다. 오류가 나오면 `python3 tools/font_cid.py fix <파일.pdf>`.
 - `tools/setup_env.sh`는 HWP 도구(hwp-edit-pdf 스킬의 rhwp 엔진)도 `~/hwp-tool`에 준비한다(사용자 요청 2026-12-10). 사용자가 .hwp/.hwpx를 첨부하거나 드라이브 hwpx가 "HWPX(ZIP) 형식이 아닙니다"로 안 열릴 때(실제로는 HWP 5.0인 파일) `node ~/hwp-tool/hwp_tool.mjs text|dump <파일>`로 읽는다. 'HWP 도구 실패'가 나오면 보고에 적는다.
 - **사이트 검사는 테스트용 브라우저를 설치해 직접 열어 보기까지 한다(사용자 요청 2026-12-17).** 검사할 때마다 `npx playwright install chromium`으로 Chromium을 설치하고 `node tools/smoke.js`를 돌린 뒤, 바뀐 과목 페이지를 브라우저로 열어 화면(첫 문항 풀기·요약자료·홍렌AI)을 눈으로 확인한다. 환경이 브라우저 내려받기를 막으면(예: `PLAYWRIGHT_DOWNLOAD_HOST`가 127.0.0.1로 막혀 ECONNREFUSED) 돌아가는 길을 찾지 말고, 머지·배포 뒤 원격 브라우저 도구로 배포된 GitHub Pages 페이지를 직접 열어 확인하고 그 사실을 보고에 적는다.
 
