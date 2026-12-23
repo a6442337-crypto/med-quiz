@@ -546,12 +546,6 @@
     "kim-neurogenic-shock#해부(23·25Pま)"
    ]
   },
-  "25-23": {
-   "r": [
-    "kim-neurogenic-shock#강의 증례(23ま)",
-    "kim-neurogenic-shock#징후"
-   ]
-  },
   "25-24": {
    "r": [
     "kim-neurogenic-shock#징후",
@@ -561,7 +555,7 @@
   "25-33": {
    "r": [
     "kim-neurogenic-shock#징후",
-    "kim-neurogenic-shock#기전 ⭐"
+    "mun-simman#신경성(흉추 골절)"
    ]
   },
   "23-20": {
