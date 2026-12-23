@@ -638,7 +638,7 @@ function mockBuild(){const used=new Set(),out=[],fam={};(D.mock.same||[]).forEac
    sel=sel.concat(D.mock.same?one(wpick(pool,pool.length)).slice(0,k-sel.length):wpick(pool,k-sel.length));
    if(sel.length<k)sel=sel.concat(vars.filter(x=>!sel.includes(x)).slice(0,k-sel.length));
    if(sel.length<k)sel=sel.concat(wpick(past.filter(x=>!sel.includes(x)),k-sel.length));
-   sel.forEach(x=>used.add(x.id));return sel};
+   sel.forEach(x=>used.add(x.id));return np?shuffle(sel):sel}; // 예상 문제가 앞에 몰리지 않게 교수님 안에서 섞는다
   let m=take(false,r.nm),s=take(true,r.ns);
   if(m.length<r.nm)s=s.concat(take(true,r.nm-m.length));if(s.length<r.ns)m=m.concat(take(false,r.ns-s.length));
   out.push(...m,...s)}
