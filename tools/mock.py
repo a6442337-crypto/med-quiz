@@ -122,6 +122,7 @@ def plan(slug, meta, qs):
         if p in fixed:
             ns = int(fixed[p].get('ns', 0))
         vs, pairs = vshare(by_prof[p])
+        vs = cfgm.get('vshare', {}).get(p, vs)  # 변형 문항이 적은 과목은 meta.mock.vshare로 줄인다(의료정보학 2026-12-23)
         rows.append({'prof': p, 'ch': [c['id'] for c in by_prof[p]], 'mode': by_prof[p][0]['mode'],
                      'hours': hours[p]['hours'], 'lectures': hours[p]['lectures'], 'n': n[p], 'extra': p in extra,
                      'ns': ns, 'nm': n[p] - ns, 'sratio': round(ratio, 2), 'sbase': [cs, cm] if cs + cm else None,
@@ -130,6 +131,14 @@ def plan(slug, meta, qs):
             rows[-1].update({'pts': fixed[p]['pts'], 'how': fixed[p].get('how', '')})
     out = {'total': total, 'per_hour': ph, 'hours': H, 'timetable': tt_ver,
             's_years': sorted(s_years, reverse=True), 'subj_sratio': round(subj_ratio, 2), 'profs': rows}
+    if cfgm.get('note'):  # 교수님별 배분이 추정이라는 안내(수업 시간으로 나눈 모의시험 패널에 그대로 보인다)
+        out['note'] = cfgm['note']
+    if cfgm.get('same'):  # 같은 문항 묶음: 한 시험에 하나만 뽑는다(모자라면 허용)
+        ids = {x['id'] for x in qs} | {x['id'] for x in jload(f'data/{slug}/variants.json', [])}
+        bad = [i for g in cfgm['same'] for i in g if i not in ids]
+        if bad:
+            raise SystemExit(f'{slug} 모의시험: same에 없는 문항 {bad}')
+        out['same'] = cfgm['same']
     if fixed:
         out.update({'fixed': True, 'points': sum(r['pts'] for r in rows), 'src': cfgm.get('src', ''), 'minutes': cfgm.get('minutes', 0)})
     return out
