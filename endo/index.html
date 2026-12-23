@@ -627,12 +627,14 @@ function result(){
 const fmtT=ms=>{const s=Math.max(0,Math.floor(ms/1000)),m=Math.floor(s/60);return `${m}:${String(s%60).padStart(2,'0')}`};
 function wpick(a,k){a=a.slice();const out=[];const w=x=>1+(Math.max(2019,...(x.y||[]))-2019)/2+.5*((x.y||[]).length-1);
  while(out.length<k&&a.length){let t=a.reduce((s,x)=>s+w(x),0)*Math.random(),i=0;for(;i<a.length-1;i++){t-=w(a[i]);if(t<=0)break}out.push(a.splice(i,1)[0])}return out}
-function mockBuild(){const used=new Set(),out=[];
+function mockBuild(){const used=new Set(),out=[],fam={};(D.mock.same||[]).forEach(g=>g.forEach(i=>fam[i]=g)); // same: 같은 문항 묶음은 한 시험에 하나만
+ const one=a=>{const s=new Set();return a.filter(x=>{const g=fam[x.id];if(!g)return true;if(s.has(g)||g.some(i=>used.has(i)))return false;s.add(g);return true})};
  for(const r of D.mock.profs){const chs=new Set(r.ch);
   const take=(s,k)=>{if(k<=0)return[];const f=x=>chs.has(x.ch)&&isS(x)===s&&!used.has(x.id)&&!x.dyn;
-   const vars=shuffle(D.q.filter(x=>x.v&&f(x))),past=D.q.filter(x=>!x.v&&f(x));
+   const vars=one(shuffle(D.q.filter(x=>x.v&&f(x)))),past=D.q.filter(x=>!x.v&&f(x));
    let sel=vars.slice(0,Math.min(vars.length,Math.round(k*r.vshare)));const bases=new Set(sel.map(x=>x.base));
-   sel=sel.concat(wpick(past.filter(x=>!bases.has(x.id)),k-sel.length));
+   const sg=new Set(sel.map(x=>fam[x.id]).filter(Boolean)),pool=past.filter(x=>!bases.has(x.id)&&!sg.has(fam[x.id]));
+   sel=sel.concat(D.mock.same?one(wpick(pool,pool.length)).slice(0,k-sel.length):wpick(pool,k-sel.length));
    if(sel.length<k)sel=sel.concat(vars.filter(x=>!sel.includes(x)).slice(0,k-sel.length));
    if(sel.length<k)sel=sel.concat(wpick(past.filter(x=>!sel.includes(x)),k-sel.length));
    sel.forEach(x=>used.add(x.id));return sel};
@@ -653,7 +655,7 @@ function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',nu
  const nm=P.profs.reduce((s,r)=>s+r.nm,0),ns=P.profs.reduce((s,r)=>s+r.ns,0);
  if(P.fixed)return mockPanelFixed(P,sv,nm,ns);
  const ex=P.profs.filter(r=>r.extra).map(r=>r.prof);
- return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. ${ex.length?`시간에 비례해 나누고 남은 ${ex.length}문항은 ${esc(ex.join('·'))} 교수님께 1문항씩 더했습니다. `:''}${P.s_years.length?`객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형`:'변형'} 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.</div>
+ return `<div class="box mock"><h3>모의시험 ${P.total}문항</h3><div class="small">${P.note?esc(P.note)+' 정답은 제출한 뒤 한꺼번에 확인합니다.':`올해 시험 문항 수(${P.total})를 시간표의 수업 시간(${P.hours}시간)에 맞춰 교수님별로 나눴습니다. ${ex.length?`시간에 비례해 나누고 남은 ${ex.length}문항은 ${esc(ex.join('·'))} 교수님께 1문항씩 더했습니다. `:''}${P.s_years.length?`객관식·주관식 수는 교수님별 기출(${P.s_years.join('·')})의 주관식 비율을, 변형`:'변형'} 문항 비율은 교수님별 기출 변형 정도를 따릅니다. 정답은 제출한 뒤 한꺼번에 확인합니다.`}</div>
  <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><div class="ptw"><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th></tr>
  ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table></div>
  <div class="small">변형 %는 목표치입니다. 그 교수님의 변형 문항이 모자라면 기출로 채웁니다(특히 객관식 변형은 아직 적습니다). 시간표: ${esc(P.timetable||'')}</div></details>
