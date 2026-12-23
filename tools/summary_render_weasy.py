@@ -6,6 +6,7 @@ JPEG는 PDF와 같은 내용을 한 장짜리 긴 쪽으로 만든 뒤 pdftoppm�
 import json, re, subprocess, sys, tempfile
 from pathlib import Path
 from weasyprint import HTML
+import font_cid
 
 R = Path(__file__).resolve().parent.parent
 CSS = '\n'.join(l.replace(':is(#smv,#zv) ', '') for l in (R / 'src/summary.js').read_text().split('\n') if l.startswith(':is(#smv,#zv)'))
@@ -46,6 +47,7 @@ def main(slug, names):
         # PDF: A4 가로 — 1272px 폭 쪽을 zoom으로 297mm(1123px)에 맞춰 줄이고, 길면 여러 장
         a4 = f'@page{{size:{W}px {W * 210 / 297:.1f}px;margin:0}}'
         HTML(string=page(slug, it, frag, a4), base_url=base).write_pdf(outd / f'{n}.pdf', zoom=1123 / W)
+        font_cid.fix_pdf(outd / f'{n}.pdf')  # 한글 글꼴 번호 바로잡기
         # JPEG: 폭 1272px 한 장짜리 긴 쪽 → 높이 재서 다시 → 그림
         doc = HTML(string=page(slug, it, frag, f'@page{{size:{W}px 30000px;margin:0}}'), base_url=base).render()
         def find(b):

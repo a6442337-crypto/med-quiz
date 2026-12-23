@@ -186,6 +186,7 @@ def main():
         # Chrome이 없는 환경(클라우드 세션 등): weasyprint로 만든다(tools/setup_env.sh가 준비)
         from weasyprint import HTML
         HTML(string=page, base_url=str(R / a.slug) + '/').write_pdf(str(out))
+        import font_cid; font_cid.fix_pdf(out)  # 한글 글꼴 번호 바로잡기
         print(f'{out.relative_to(R)} · {total}문항 (weasyprint)')
         return
     with tempfile.TemporaryDirectory() as td:

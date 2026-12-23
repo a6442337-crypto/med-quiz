@@ -9,6 +9,7 @@ import argparse, html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import R
 from build import load_subject, pdf_name, verify_status
+import font_cid
 
 CIR = '①②③④⑤⑥⑦'
 MODE = {'repeat': '반복 출제', 'minor': '소폭 변형', 'major': '대폭 변형'}
@@ -156,6 +157,7 @@ def main():
     # (글꼴이 없는 환경에서 만든 PDF는 한글이 □로 나온다 → 그런 PDF는 올리지 않는다)
     tmp = out.with_suffix('.tmp.pdf')
     HTML(string=doc, base_url=str(R / a.slug)).write_pdf(tmp)
+    font_cid.fix_pdf(tmp)  # 한글 글꼴 번호가 어긋난 환경이면 바로잡는다(Acrobat·Edge에서 한글이 사라지는 문제)
     fonts = set(re.findall(rb'/BaseFont\s*/([A-Za-z0-9+\-]+)', HTML(string='<style>' + (R / 'src/pdf.css').read_text() + '</style><p>한글 검사</p>').write_pdf(uncompressed_pdf=True)))
     if not any(b'Noto-Sans-CJK-KR' in f for f in fonts):
         tmp.unlink(missing_ok=True)

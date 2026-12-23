@@ -153,6 +153,11 @@ def main():
                 if f.suffix in ('.json', '.txt', '.html', '.js') and f.is_file():
                     t = f.read_text(errors='ignore'); m = OLD_HANGUL_RE.search(t)
                     if m: allerr.append(f'{f.relative_to(R)}: 옛한글로 깨진 글자 ({t[max(0, m.start() - 8):m.end() + 8]!r}) — tools/common.py fix_old_hangul로 고칠 것')
+    # PDF 안 한글 글꼴 번호(CID) — 어긋나면 Chrome에서는 멀쩡하지만 Acrobat·Edge 등에서 한글이 사라진다(2026-12-23, tools/font_cid.py)
+    import font_cid
+    for s in slugs:
+        for f in sorted((R / s).rglob('*.pdf')):
+            if font_cid.check_pdf(f): allerr.append(f'{f.relative_to(R)}: PDF 글꼴 번호가 어긋나 한글이 사라져 보임 — python3 tools/font_cid.py fix 로 고칠 것')
     for x in allerr: print('오류:', x)
     print(f'검사 {len(slugs)}과목 · 오류 {len(allerr)}개')
     sys.exit(1 if allerr else 0)

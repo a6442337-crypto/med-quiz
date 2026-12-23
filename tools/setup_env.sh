@@ -63,6 +63,12 @@ if ! has_font; then
   mkdir -p ~/.local/share/fonts && cp tools/fonts/*.otf ~/.local/share/fonts/ && fc-cache -f >/dev/null 2>&1
 fi
 
+# 예전에 복사해 둔 예비 글꼴이 저장소 것과 다르면 새로 복사(2026-12-23: 글꼴 번호를 바로잡은 판)
+for f in tools/fonts/*.otf; do
+  o=~/.local/share/fonts/$(basename "$f")
+  if [ -f "$o" ] && ! cmp -s "$f" "$o"; then cp "$f" "$o" && fc-cache -f >/dev/null 2>&1; fi
+done
+
 # 4) 최종 검사: 한글 PDF 한 장을 만들어 글꼴이 들어갔는지 본다
 fail=0
 py_ok || { echo "[setup] 실패: 파이썬 패키지 — $(tail -3 /tmp/setup_py.err | tr '\n' ' ')"; fail=1; }
