@@ -583,7 +583,7 @@ function profGroups(){if(run.mock&&D.mock)return D.mock.profs.map(p=>({prof:p.pr
  const g={};M.ch.forEach(c=>{(g[c.prof]=g[c.prof]||{prof:c.prof,ch:[]}).ch.push(c.id)});return Object.values(g)}
 function mockPts(R){const per={};D.mock.profs.forEach(p=>{const n=R.filter(r=>p.ch.includes(r.x.ch)).length;p.ch.forEach(c=>per[c]=n?p.pts/n:0)});return Math.round(R.filter(r=>r.ok).reduce((s,r)=>s+(per[r.x.ch]||0),0)*10)/10}
 function mockResult(){const R=run.q.map((x,j)=>({x,j,ok:right(x,run.ans[x.id])}));const ok=R.filter(r=>r.ok).length,N=R.length;
- const ms=R.filter(r=>!isS(r.x)),ss=R.filter(r=>isS(r.x)),sAuto=ss.filter(r=>run.ans[r.x.id].auto===null).length,nv=R.filter(r=>r.x.v).length;
+ const ms=R.filter(r=>!isS(r.x)),ss=R.filter(r=>isS(r.x)),sAuto=ss.filter(r=>run.ans[r.x.id].auto===null).length,nv=R.filter(r=>r.x.v).length,np=R.filter(r=>r.x.pred).length;
  const G=profGroups().map(p=>{const qs=R.filter(r=>p.ch.includes(r.x.ch));return {...p,n:qs.length,ok:qs.filter(r=>r.ok).length}}).filter(p=>p.n).sort((a,b)=>a.ok/a.n-b.ok/b.n);
  const rows=(run.rw?R.filter(r=>!r.ok):R);
  const myA=r=>{const a=run.ans[r.x.id];if(isS(r.x))return esc((a&&a.txt)||'(빈칸)').slice(0,40);const P=run.perm&&run.perm[r.x.id]||r.x.o.map((_,i)=>i);return `${a===-1||a===undefined?'—':cirOf(r.x,P,a)} / ${cirOf(r.x,P)}`};
