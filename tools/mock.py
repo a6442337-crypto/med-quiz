@@ -14,6 +14,8 @@ meta.json에 {"mock": {"total": 92, "per_hour": 2}} 이 있으면 build.py가 �
   그 교수님 기출이 없으면 과목 전체 비율.
 - 변형 비율: 파트 why의 연도 비교 쌍(거의 그대로 a, 보기·수치·발문만 변경 b, 다른 증례·형식 c) → (b+c)/(a+b+c).
   repeat 파트는 0(변형 문항을 넣지 않음). 쌍이 없으면 minor 0.5 · major 0.8.
+- 예상 문제: meta.mock.pred = {"교수": 문항 수}가 있으면 그 수만큼 예상 문제(pred)를 먼저 뽑고 나머지를 변형·기출로 채운다.
+  설정이 없으면 예상 문제는 변형 문항과 함께 뽑힌다(전과 같음).
 """
 import collections, json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -127,6 +129,9 @@ def plan(slug, meta, qs):
                      'hours': hours[p]['hours'], 'lectures': hours[p]['lectures'], 'n': n[p], 'extra': p in extra,
                      'ns': ns, 'nm': n[p] - ns, 'sratio': round(ratio, 2), 'sbase': [cs, cm] if cs + cm else None,
                      'vshare': vs, 'pairs': pairs})
+        if cfgm.get('pred', {}).get(p):  # 예상 문제(pred)를 섞을 문항 수 — 변형 비율과 따로 센다(의료정보학 2026-12-23)
+            have = sum(1 for x in qs if x.get('pred') and x.get('t') != 's' and chp.get(x['ch']) == p)
+            rows[-1]['npred'] = min(int(cfgm['pred'][p]), have, n[p] - ns)
         if p in fixed:
             rows[-1].update({'pts': fixed[p]['pts'], 'how': fixed[p].get('how', '')})
     out = {'total': total, 'per_hour': ph, 'hours': H, 'timetable': tt_ver,
@@ -148,12 +153,12 @@ if __name__ == '__main__':
     slug = sys.argv[1]
     d = R / 'data' / slug
     meta = json.loads((d / 'meta.json').read_text())
-    qs = json.loads((d / 'past.json').read_text())
+    qs = json.loads((d / 'past.json').read_text()) + jload(f'data/{slug}/variants.json', [])
     pl = plan(slug, meta, qs)
     if not pl:
         sys.exit('meta.json에 mock 설정이 없습니다')
     print(f"총 {pl['total']}문항 · 수업 {pl['hours']}시간 · 주관식 비율 기준 연도 {pl['s_years']} · 시간표 {pl['timetable']}")
     for r in pl['profs']:
         print(f"{r['prof']:4} {r['hours']}시간 → {r['n']:2}문항{'(+1)' if r['extra'] else '    '} 객관식 {r['nm']:2} · 주관식 {r['ns']:2} "
-              f"(주관식 {r['sratio']:.0%}) · 변형 {r['vshare']:.0%} {r['mode']}")
+              f"(주관식 {r['sratio']:.0%}) · 변형 {r['vshare']:.0%} {r['mode']}" + (f" · 예상 {r['npred']}" if r.get('npred') else ''))
     print('합계', sum(r['n'] for r in pl['profs']), '· 객관식', sum(r['nm'] for r in pl['profs']), '· 주관식', sum(r['ns'] for r in pl['profs']))
