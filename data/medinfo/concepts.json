@@ -604,6 +604,65 @@
    "r": [
     "kim-his#데이터웨어하우스 CDW와 EDW"
    ]
+  },
+  "FA-01": {
+   "r": [
+    "kim-healthcare-db#이질성·복잡성·고차원성",
+    "kim-healthcare-db#부정확성·오류·불완전성·중복",
+    "kim-healthcare-db#윤리적·법적 문제"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "kim-healthcare-db#청구 데이터"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "kim-healthcare-db#CDW 임상데이터웨어하우스",
+    "kim-his#데이터웨어하우스 CDW와 EDW"
+   ]
+  },
+  "FA-04": {
+   "r": [
+    "kim-his#처방전달시스템 OCS",
+    "kim-his#전자의무기록 EMR"
+   ]
+  },
+  "FA-05": {
+   "r": [
+    "kim-his#HIS와 AI",
+    "kim-his#처방전달시스템 OCS",
+    "kim-his#영상정보시스템 PACS"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "kim-healthcare-db#AI가 할 수 없는 것"
+   ]
+  },
+  "FA-07": {
+   "r": [
+    "park-cdss#감·경험이 아닌 증거"
+   ]
+  },
+  "FA-08": {
+   "r": [
+    "park-cdss#최대후회 극소화",
+    "park-cdss#최소이익 극대화",
+    "park-cdss#최대이익 극대화"
+   ]
+  },
+  "FA-09": {
+   "r": [
+    "park-bayes#베이즈 공식과 사후확률"
+   ]
+  },
+  "FA-10": {
+   "r": [
+    "park-bayes#예제 바이러스 검사",
+    "park-bayes#유병률과 예측도"
+   ]
   }
  }
 }
