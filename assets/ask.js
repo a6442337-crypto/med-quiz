@@ -1,10 +1,21 @@
 // 「홍렌AI」 (학습부 Q&A) 패널·페이지 — 버튼을 누를 때만 불러온다(build.py가 assets/ask.js로 복사)
 // D.ask = {worker, n}. worker가 비었거나 실패하면 같은 사이트의 <slug>/ask/ 색인으로 구절만 찾아 보여 준다.
 // open(D, {q, sel, ctx, lecs}) — 드래그 선택 질문 등에서 문맥을 넘겨 열 수 있게 열어 둔다.
-import { search } from './ask-core.js?v=864a2fd4';
+import { search } from './ask-core.js?v=759c4de9';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // 간단한 마크다운(굵게·기울임·코드·제목·목록·표·인용) — 먼저 이스케이프한 뒤 바꾸므로 HTML이 들어가지 않는다
+// 모델이 가끔 LaTeX 수식($\frac{a}{a+c}$)을 섞어 쓴다. 패널에는 수식 엔진이 없으므로 읽을 수 있는 글자로 바꾼다
+export function texs(t) {
+  const one = e => {
+    let x = e, p;
+    do { p = x; x = x.replace(/\\(?:text|mathrm|mathbf|textbf|operatorname)\{([^{}]*)\}/g, '$1').replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, (_, a, b) => `${/^\w+$/.test(a) ? a : '(' + a + ')'}/${/^\w+$/.test(b) ? b : '(' + b + ')'}`); } while (x !== p);
+    return x.replace(/\\left|\\right/g, '').replace(/\\mid/g, '∣').replace(/\\times/g, '×').replace(/\\cdot/g, '·').replace(/\\(?:le|leq)\b/g, '≤').replace(/\\(?:ge|geq)\b/g, '≥').replace(/\\(?:ne|neq)\b/g, '≠').replace(/\\approx/g, '≈').replace(/\\(?:to|rightarrow)\b/g, '→')
+      .replace(/\\%/g, '%').replace(/\\[,;! ]/g, ' ').replace(/\^\{([^{}]*)\}/g, '^$1').replace(/_\{([^{}]*)\}/g, '_$1').replace(/[{}]/g, '').replace(/\\([A-Za-z]+)/g, '$1').replace(/\s+/g, ' ').trim();
+  };
+  return t.replace(/\$\$([^$]+)\$\$/g, (_, e) => one(e)).replace(/\$([^$\n]*?\\[^$\n]*?)\$/g, (_, e) => one(e))
+    .replace(/\$([A-Za-z0-9][A-Za-z0-9+\-*/^_().=, ]{0,40}?)\$/g, (_, e) => one(e));
+}
 function inline(t) {
   return t.replace(/&lt;br\s*\/?&gt;/gi, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>')
     .replace(/\[(\d{1,2})\]/g, '<sup data-i="$1">[$1]</sup>');
@@ -18,7 +29,7 @@ export function cites(t) {
     .replace(/【\s*(\d{1,2})\s*】/g, '[$1]');
 }
 export function md(src) {
-  const L = esc(cites(src)).split('\n'), out = [];
+  const L = esc(texs(cites(src))).split('\n'), out = [];
   let list = null, tbl = null;
   const close = () => { if (list) { out.push(`</${list}>`); list = null; } if (tbl) { out.push('</table>'); tbl = null; } };
   for (const raw of L) {
@@ -39,7 +50,7 @@ export function md(src) {
       continue;
     }
     close();
-    if (!l.trim()) continue;
+    if (!l.trim() || /^\s*([-*_])(\s*\1){2,}\s*$/.test(l)) continue; // 빈 줄·구분선(---)
     if ((m = l.match(/^#{1,4}\s+(.*)$/))) out.push(`<h4>${inline(m[1])}</h4>`);
     else if ((m = l.match(/^&gt;\s?(.*)$/))) out.push(`<blockquote>${inline(m[1])}</blockquote>`);
     else out.push(`<p>${inline(l)}</p>`);
