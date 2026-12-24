@@ -1,0 +1,1036 @@
+알레 류마 – 문도식 교수님 08번
+약물알레르기 (2026/11/04)
+강의 마지막에 짧은 공지를 하셨는데 다음과 같습니다.
+시험은 월요일, 90문항 출제. / 족보를 많이 안 탔다. 쉽게 냈다.
+알레류마 시험은 선배들도 항상 잘 보더라.
+족보를 많이 안타셨는데 쉽게 냈다는 것이 무슨 말씀일까요? 어쨌든 모두 파이팅합시다.
+p.5, 13, 24, 25, 30, 33, 37, 40, 47, 52 내용추가
+p.18, 41, 52 글씨 색 변경
+p.7, 48 내용수정
+- p.7: 즉시형 1~2시간(길게는 6시간)
+- p.48: 조영제 과민반응이 심하면 아나필락토이드 쇼크가 발생하여 심정지까지 이어질 수 있다.
+26Pま추가
+- p.20: DRESS는 초기 호산구가 정상이어도 입원 중 계속 추적관찰 필요
+p.29: R1 side chain이 교차반응에 가장 큰 영향
+p.48: 중증 조영제 반응은 아나필락시스에 준해 처치하고 에피네프린 사용
+p.53: 교수님께서 마지막으로 찝어주신 포인트에 함께 알아두어야 할 내용을 정리해두었습니다.
+기존 페이지에 내용을 추가하면 너무 혼잡해질 것 같아 추가 페이지로 빼두었으며,
+모두 수업 내용 기반으로 작성했으니 본 학습부를 모두 읽으셨다면 보지 않으셔도 무관합니다.
+학습부를 읽기 전 큰 흐름을 잡거나, 읽은 후 최종 정리 용도로 활용하시면 좋을 것 같습니다.
+목차
+1. Approach to drug allergy
+1) 약물이상반응의 정의 및 분류
+(1) 정의
+(2) 분류
+2) 약물 알레르기와 기간
+(1) Based on timing of symptom onset
+(2) 기간과 Type에 따른 알레르기 반응과 적절한 검사
+(3) Time requirement for allergic-immune reaction
+3) 약물 알레르기의 위험인자
+(1) 약물은 어떻게 면역계에 인식되는가
+(2) Genetic risk factors of DRH
+(3) Risk factors of DHR
+4) 임상 양상
+(1) 두드러기와 반점구진발진
+(2) 고정약진(fixed drug eruption)과 AGEP
+(3) 박탈 피부염 (Exfoliative dermatitis)
+(4) Stevens-Johnson syndrome
+(5) DRESS syndrome
+(6) Mortality in severe, delayed drug hypersensitivity reactions
+5) 진단 접근
+(1) 인과성 (TREND)
+(2) 검사의 선택
+(3) 약물 피부시험
+(4) 약물 알레르기의 관리
+2. Drug allergy of β-lactams & Cephalosporin antibiotics
+1) 구조적 특징
+(1) Structure
+(2) Cross-reactivity
+(3) Groups of β-lactam antibiotics with identical or similar R1-side chains
+(4) Penicillin 알레르기 환자의 항생제 선택
+(5) PEN-FAST
+(6) PALACE
+2) 환자에 대한 접근
+(1) Routine skin test of antibiotics
+(2) Penicillin allergy 환자에서의 cephalosporin 사용
+(3) Penicillin · cephalosporin 피부시험의 실제
+(4) Penicillin 피부시험은 얼마나 유용한가
+(5) 대체 항생제
+(6) 탈감작의 기전
+(7) 연습 증례
+(8) Graded challenge
+(9) 도입 증례의 해석
+3. NSAIDs
+(1) NSAID 과민반응
+(2) NSAID 과민반응의 다섯가지 유형
+(3) 교차반응의 정도
+(4) 교차반응 그룹과 COX 선택성
+(5) NSAID 과민반응의 진단 알고리즘
+(6) N-ERD
+(7) 증례: 아세클로페낙에만 반응한 27세 남자
+(8) NSAID의 화학적 분류
+4. Contrast media hypersensitivity: Anaphylactoid reaction
+(1) 조영제 종류와 반응의 기전
+(2) 즉시형과 비즉시형
+(3) 급성 조영제 반응의 치료
+(4) 재노출 전략
+(5) 방사선 조영제 피부시험
+(6) 조영제 반응 병력 환자의 실제 진료 흐름
+5. 정리 – 학생이 설명할 수 있어야 할 다섯 문장
+1. Approach to drug allergy
+정상적으로 투여했음에도 불구하고 예상하지 못한 면역 반응(immune reaction)으로 발생하는 알레르기 반응. 항생제·NSAID 알레르기가 대표적. 우리나라는 약물 접근성이 좋아 굉장히 흔하다.
+VDRL·TPHA 양성 매독 → 1차 선택은 benzathine penicillin G(다른 약제는 효과가 떨어짐). 그런데 예전에 amoxicillin을 먹고 두드러기가 나고 입이 부었던 것 같아 이후 β-lactam을 다 안 맞고 있다 → 어떻게 해야 할까?
+1) 약물이상반응의 정의 및 분류
+(1) 정의
+부작용 (side effect) ex) 항히스타민제로 인한 졸음
+: 의약품 등을 정상적인 용량에 따라 투여할 경우 발생하는 모든 의도되지 않은 효과
+이상사례 (Adverse Effect)
+: 의약품 등의 투여&사용 중 발생한 바람직하지 않고 의도되지 아니한 징후, 증상 또는 질병
+: 의도치 않게 발생하는 약물의 이상 작용
+: 과량투여, 오남용 등을 포함 ex) 마약 과다에 의한 환각
+약물이상반응 (Adverse Drug Reaction), ADR
+: 의약품 등을 정상적으로 투여&사용하여 발생한 유해하고 의도하지 아니한 반응으로서 해당 의약품 등과의 인과관계를 배제할 수 없는 경우
+: 우리가 흔히 의미를 두고 보는 것은 약물이상반응이다.
+: 진단 및 치료를 위해 적절한 투여 경로로 상용량의 약물을 투여 하였을 때, 해롭고 예상하지 못한 반응 (ex: 항생제로 인한 아나필락시스)
+(2) 분류
+Type A
+: 이미 알려진 약물의 부작용
+: ex) 리팜핀, pyrazinamide, warfarin 투여 시
+Type B
+: type I~IV hypersensitivity에 의해 생기는 부작용
+: 갑자기, 의도치 않게 발생하는 경우가 많다.
+IgE-mediated(immediate) – Anaphylaxis, Angioedema, Urticaria, Bronchospasm
+T cell-mediated(delayed)
+Other (약제 관련)
+약물이상반응 분류: A형 ~80% – 약리작용·용량 의존·예측 가능
+B형 10–15% – 예측 불가 과민반응(hypersensitivity)
+cf) type B 약물이상반응은 아래 제시된 것처럼 크게 면역학적 기전과 비면역학적 기전으로 나뉩니다.
+여기서 말하는 type1~4 과민반응에 의해 생기는 부작용은 그 중 면역학적 기전에 대한 내용입니다.
+Type B 과민반응
+면역 매개(immune-mediated) vs 비면역(non-immune)
+면역 매개(immune-mediated)
+약물은 그 자체가 항원으로 작용해 아나필락시스를 유발하기도 하고, 지연형(delayed type) 면역 반응을 일으키기도 함.
+비면역(non-immune)
+약물 자체가 가진 pathway 차단 때문
+위알레르기(Pseudoallergy) : 알레르기와 임상적으로 유사하게 나타나는 반응
+ex) ACE 억제제에 의한 혈관부종(angioedema) → 위알레르기(pseudoallergy).
+IgE 매개 : 반복 노출로 감작(sensitization)된 약에 재노출되었을 때 발생
+→ 첫 노출 시에는 발생할 수 없고, 피부단자시험(skin prick test)으로 어느 정도 예측 가능
+교차반응(cross-reactivity)도 발생할 수 있다.
+위알레르기(pseudoallergy) : 약물의 경로(pathway)나 구조 문제로 발생
+→ 감작 없이 처음 쓰는데도 사고가 날 수 있다. CT 조영제가 대표적
+– 예전에 CT를 찍어 봤는지·부작용이 있었는지 항상 묻지만, 처음 찍는 환자는 예측할 수 없음
+→ 즉, 완전히 차단할 수는 없다.
+Quinolone·vancomycin은 비만세포에 직접(direct) 작용, ACE 억제제는 bradykinin 경로 항진, NSAID는 COX-1·COX-2 차단으로 반대쪽 경로가 진행되며 부작용 발생.
+2) 약물 알레르기와 기간
+(1) Based on timing of symptom onset
+-Immediate reaction (m/c)
+: 주로 IgE mediated (Type 1 hypersensitivity)
+1~2시간 내(길게는 6시간) 두드러기·혈관부종·아나필락시스·기관지수축이 발생
+투여·복용과 증상 발현의 상관관계가 굉장히 잘 맞아 진단이 어렵지 않음
+다만 먹는 약은 하나만 먹지 않으므로(감기 걸리면 몽땅 털어 넣듯) 성분별로 정말 원인 약제인지 감별이 필요.
+26pf) 즉시형은 대부분 감작되어 있어 과거에도 비슷한 경험이 많다(“진통소염제 먹으면 두드러기가 난다”, “항생제 먹고 탈이 난 적 있다”) → 약물 투여 전 항상 약물 과거력을 묻는 이유.
+-Non-immediate reaction
+: 주로 T-cell mediated
+시간이 좀 더 걸림.
+특히 Type4는 약물 투여 후 짧게는 3~5일 이상 혹은 수 주가 지난 후 발생할 수 있음
+원인 찾기 어렵고 항상 염두에 둘 것.
+(2) 기간과 Type에 따른 알레르기 반응과 적절한 검사
+type I : 아나필락시스를 어떻게 잘 처치하는가가 중요
+type IV : DRESS·SJS처럼 생명을 위협하는(life-threatening) 약물 알레르기라 더 지켜봐야 함
+즉시형 : 피부단자시험·피내시험을 통해 진단하거나,
+IgE 관련이므로 특이 IgE(ImmunoCAP) 검사로 예측 – ex) cefaclor
+26pf) cefaclor처럼 흔한 항생제는 상업용 kit가 있어 혈액으로 쉽게 확인 가능합니다
+지연형 : 첩포시험(patch test)
+26pf) 아나필락시스·SJS·DRESS처럼 사망할 수 있는 중증 반응이 있었던 환자의 유발시험(provocation test)은 굉장히 주의. 25ま
+- 약물 부작용에 대해서 평가를 할 때 가장 중요한 것은 약물 history와 환자의 증상에 관한 history taking이다. 증상이 나타나는 시간에 따라 확연한 차이가 있기 때문 21Pま,23Pま,25Pま
+시간적 연관성을 평가하는 것도 중요하며, 특히 delayed type은 좀 더 꼼꼼한 평가가 필요하다.
+(3) Time requirement for allergic-immune reaction. 25Pま
+To form the hapten-protein complex
+To process the hapten-protein and present the hapten-peptides on HLA molecules
+T, Bcell 이 약제를 인지하고 증식하는데 일정시간이 필요.
+대부분의 immune reaction은 antigen에 노출력이 있어야 한다.
+A- Immediate라고 해서 약을 처음 한 번 먹고 증상이 바로 나타나는 것은 아니고, 첫 노출로 인해
+감작 후 재노출이 되면 증상이 바로 나타나는 것.
+B- acute reaction, 8-24시간 후에 한 번 더 secondary shock이 올 수 있음.
+오른쪽 그림- 반응이 나오는 기간이 질환의 clue가 될 수 있음. (Ex. Dress는 2~8주 후에 발생)
+이러한 시간과 관련된 것들이 질환을 감별하는데 굉장히 중요하다. 이제 의사들이 이런 것에 둔감해지기 시작했는데 History taking이 굉장히 중요한 역할로 남아있다. 25Pま
+3) 약물 알레르기의 위험인자
+(1) 약물은 어떻게 면역계에 인식되는가
+① Type of Drug : 고분자 약물일수록 항원성을 가질 가능성이 높음
+- 베타락탐(β-lactam) 계열: 락탐 고리와 R 측쇄가 항원성에 관여
+- 합텐(Hapten) 약물: 단백질과 결합하여 복합체를 형성하면서 항원성을 나타낼 수 있음
+ㄴ고분자, 합텐을 잘 만드는 약제들이 좀 더 항원성(antigenicity)을 가지고 있는 약제
+② Mode of administration 23Pま
+- 고용량 > 저용량
+- 간헐적 투여 > 지속적 투여
+- multiple (빈번히, 긴 투여 기간) > single dose
+- Topical > parenteral (IM > IV) > Oral
+26pf) 노출 시간이 길어 더 감작이 잘 됨
+③ Cross-reactive epitopes
+- Structural vs Functional
+⇒ 비슷한 약물 구조를 가진 경우에는 cross-reaction을 해서, 비슷한 계열의 약물에서 다 반응이
+일어날 수 있다.
+(2) Genetic risk factors of DRH
+환자에게 유전적인 risk factor가 있으면 알레르기 발생률이 높아질 수 있음
+특정한 HLA 대립유전자를 가진 사람에게 투여 시 알레르기 반응이 증가 22,23,25Pま
+Allopurinol – HLA-B*58:01 ; SJS·DRESS
+Carbamazepine - HLA-B*15:02나 A*31:01
+- Allopurinol을 장기간 사용해야 하는 환자면 HLA-B5801을 KIT로 혈액검사하도록 하고 있다.
+(3) Risk Factors of DHR - 환자의 과거력을 확인하는 것이 중요 25Pま
+- Patients
+• female > male
+• 아토피 for NSAID & 조영제
+• 약물알레르기 과거력
+• HIV, EBV
+26초안) 이정도만 읽으셨습니다
+4) 임상 양상
+1. 주요 임상 양상 (중증도별)
+1) 경증 ~ 중등도
+-두드러기 (Urticaria)
+-반점구진발진 (MPE)
+-아나필락시스 발생 시 혈관부종
+2) 중증
+SJS·TEN
+: 전신 피부 및 점막 전체 층의 탈락(껍질이 벗겨짐) → 온몸에서 진물이 남 → 화상에 준하는 중증 감염 노출 → 2차 감염으로 인한 사망 위험
+3) 장기 침범 및 특정 약제 부작용
+DRESS 증후군: 전신적으로 간기능검사(LFT) 수치 상승, 림프절 비대 발생
+약물 유발 폐렴 (Pneumonitis) : ILD 원인을 찾을 때 중요, PD-L1 억제제(면역 반응 억제를 차단하는 약제)의 대표적인 부작용
+2. 주의가 필요한 위험 신호 (Red Signs) → 즉시 원인 약 중단
+발열 및 심한 근육통
+호산구 수치 증가
+점막의 탈락 (껍질이 벗겨짐)
+(1) 두드러기와 반점구진발진
+-
+1. 두드러기(urticaria) m/c
+-환자들이 소양감을 호소
+-금방 좋아지기 때문에 큰 문제는 아님
+2. 홍역모양(morbilliform)의 반점구진발진(MPE)
+-적어도 1주 뒤 발생
+-병력상(history) 바로 발생하는 것이 아니기 때문에 바이러스 감염(viral infection) 과 D/Dx.해야함.
+(2) 고정약진(fixed drug eruption)과 AGEP
+1. 고정약진 (Fixed Drug Eruption, FDE)
+Type 4 hypersensitivity
+-발생 양상: 약물 복용 시 항상 동일한 위치에 동일한 크기로 발진이 반복적으로 발생
+-두드러기와의 차이점: 두드러기(Urticaria)는 전신의 여러 부위에 돌아가며 발생하지만,
+고정약진은 특정 부위에만 국소적으로 발생
+-경과: 발진이 사라진 후 때에 따라 색소 침착이 남아 유지될 수 있음
+2. 급성 전신성 Exanthematous 농포증 (AGEP)
+-발생 양상: 약물 노출 1~5일에 발생, 농포(Pustule)가 형성
+-병리적 특징: 혈관염과는 다르게 모낭과 상관없는 부위에 호중구(Neutrophil)가 침착되면서 발생
+-주요 원인 약제:
+항균제: 페니실린 계열 (Penicillin), 퀴놀론 계열 (Quinolone)
+항고혈압제: 딜티아젬 (Diltiazem)
+(3) 박탈 피부염 (Exfoliative dermatitis)
+질환의 중증도: 환자가 사망에 이를 수 있는 매우 심각한(severe) 반응
+발현 시기 및 발병 기전: 지연형 반응, 약물 노출 후 최소 2~3주 이상 지나서 발생
+피부 병변 특징: 피부 표층(superficial)뿐만 아니라 표피(epidermis) 전체가 벗겨짐
+화상에 준한 치료가 필요
+재발 및 악화 시 치명적일 수 있으므로 유발시험(Provocation test)은 절대 금기! 26Pま
+증례 1) 카바마제핀 복용 3주 후 발열, 점막 미란, 피부 발진
+26pf) 증례1의 환자는 3주 전부터 카바마제핀(대표 약제, 그 외 dapsone·알로퓨리놀) 복용
+증상 : 발진, 발열, 인후통
+Lab : 호산구는 별로 올라가있지 않지만, 피부가 벗겨지고 미란이 발생
+-> 혹시 스티븐스-존슨(SJS)이나 TEN이 아닐까?
+(4) Stevens-Johnson syndrome 22ま
+-지연형 면역 반응
+-Surface area 침범 정도에 따라 분류
+(a) 10% 이내로 진행 시
+: stevens-johnson syndrome
+(b) 30% 이상으로 심하게 진행 시
+: toxic epidermal necrolysis(TEN) : 피하가 아니라 표피(epidermis)까지 다 벗겨지는 질환
+주요 원인 약물 : 알로퓨리놀·카바마제핀·페니토인, TMP-SMX, oxicam 계열 NSAID 22Pま,25Pま
+[임상 경과]
+-2–3주가 지나서 발병
+-근육통·열·인후통 → Nikolsky sign(피부를 손으로 문지르면 벗겨짐) → 점막 침범, 통증이 심함(painful), 전층 표피 괴사. 전신 진물 → 2차 감염·패혈증 또는 체액 손실(volume loss)로 사망.
+-약물 중단 + 중증 화상에 준한 치료, 눈을 침범하면 실명
+26pf) 이 질병을 모르면 병력 청취 때 ‘한 달 정도 먹었으면 문제없다’고 생각해 버리기 쉽다.
+병태생리를 생각하면 가능성 있는 약들은 항상 고민해야 한다.‘
+26pf)　피부가 다 벗겨져 라인 잡을 데도 없고, 매일 드레싱, 감염에 굉장히 주의(피부과 전공의가 가장 보기 싫어하는, 곤란한 질환).
+26초안) 별 말씀 없이 넘어가셨습니다
+26pf) 중증도가 높으면 중환자실이나 화상 센터에 준한 케어를 해야 한다는 것만 알면 됨.
+스코어링을 물어보지는 않죠.
+[치료]
+-지지 치료(supportive care) – 화상에 준한 치료
+-2차 감염(secondary infection)에 굉장히 주의
+-안과 문제는 치명적인 후유증을 남길 수 있어 항상 모니터링
+-기도(airway)를 침범할 수 있음(필요하면 기계환기)
+-스테로이드·cyclosporine의 근거는 아직 부족
+[후유증]
+1. 주요 장기 합병증 (Complications)
+-안과적 합병증: 결막 유착 및 각막 반흔 발생 → 심각한 시각 장애/시력 문제 유발
+-호흡기계 합병증: 기도 침범 발생 시 폐쇄성 세기관지염으로 진행 가능
+2. 재발 방지 및 진단 시 금기사항
+유발시험(Provocation test) 절대 금기 26Pま
+3. HLA 표지자 및 가족 관리 교육
+유전적 관련성: 특정 HLA 표지자(HLA marker)를 보유한 환자에게서 잘 발생함
+가족 대상 HLA 검사 고려 필요
+동일한 HLA 타입을 가진 가족에게는 해당 유발 약제를 절대 피하도록 교육
+증례 2) 라모트리진 2주 후 발열, 얼굴 부종, 림프절 비대
+26pf) 라모트리진은 흔한 뇌전증 약·기분조절제.
+2일 전부터 발진·얼굴 부종·림프절 종대· 특히 심한 근육통,
+Lab : CRP·AST/ALT 상승.
+호산구는 처음엔 괜찮았는데 입원 기간 동안 점진적으로 올라가는 특징
+→ 호산구와 관련된 전신적(systemic) 문제를 생각해야 한다.
+(5) DRESS syndrome 21,22,23,25ま
+전신적 타입·지연형의 대표적인 약물 알레르기.
+짧게는 2주, 길게는 8주까지 복용한 약물력 + 발진·구진 + 근육통·림프절 비대
+가장 흔한 건 LFT 상승, 때로 creatinine 상승.
+26pf) 초창기에는 호산구가 안 올라가 있는 경우가 많아 호산구·비정형 림프구는 입원 기간 동안 계속 추적해야 한다. 26Pま
+26pf) 가장 중요한 것은 원인 약제 중단 26Pま → 필요하면 스테로이드를 쓰며 점진적으로 감량. 일부는 AKI·간부전으로 진행해 사망, 사망률 약 10%, 간부전이 오면 예후가 좋지 않음.
+발열, 림프절 비대, 호산구증가증, 발진, 알 수 없는 장기 손상 + 약물력 확인
+carbamazepine, phenytoin, lamotrigine, allopurinol 23ま, dapsone(피부과 약물)
+sulfasalazine, cotrimoxazole (SMX), minocycline, vancomycin, abacavir
+→ 이런 약을 장기 복용 중이면 항상 DRESS를 의심.
+26pf) 스코어링이 중요한 게 아니라 뭘 보는지를 보면 됩니다.
+26pf) 응급실·외래에서 DRESS를 떠올리기는 항상 어렵다. 원인 미상의 계속되는 근육통·발열·림프절 비대가 있으면 다시 돌아가 병력 청취. 감염내과에서도 원인 미상 발열로 항생제·스테로이드를 써도 계속 안 좋다가, 호산구가 오르고서야 약물 리뷰로 DRESS로 진단되는 경우가 많다
+→ 처음부터 약물력을 항상 의심. 대부분의 약물 부작용·알레르기 반응은 보고되어 있으므로 처방 화면(OCS) 등에서 찾아볼 것.
+의심 약물 중단 + 스테로이드, 2차 감염 주의, 좋아지더라도 교차반응이 생길 수 있어 교육이 중요.
+26pf) 중증의 SCAR, 즉 SJS/TEN과 DRESS는 지연형 면역 반응
+(6) Mortality in severe, delayed drug hypersensitivity reactions 22Pま
+약물유발시험(DPT): 약물 알레르기 진단의 Gold standard이지만 사망 위험이 있어 신중해야 함.
+절대 금기: SJS, DRESS 등 중증 피부 약물 부작용(SCAR) 기왕력이 있는 환자.
+중증 아나필락시스(Anaphylaxis)는 상대 금기(피부시험 먼저). 25ま 26Pま
+대체 검사법: AGEP 등에 유용한 첩포시험(Patch test), 지연 판독 피내시험(Intradermal test), SJS 등에서 시행하는 HLA 표지자 유전자 검사.
+AGEP, DRESS, SJS, TEN은 사망률이 높은 질환이므로 신중한 history taking이 중요하다.
+평상시 먹는 약, 지금 먹고 있는 약만 물어봐서 놓치는 경우가 많은데
+delay 반응은 한달 전 복용약까지 확인해야 한다.
+5) 진단 접근
+26pf) 진단 접근은 병력 청취(history taking)가 절반 이상 – 여기서 단서(clue)를 못 잡으면 진단까지 못 가고 오만 검사를 다 하며 헤맨다. 그런데 의사들이 가장 등한시하는 게 이것. 검사의 민감도·특이도가 높아도 그 검사의 양성예측도(PPV)를 올리는 것은 병력 청취다.
+(1) 인과성
+“지금 투여중인 약물 때문에 발생한 것이 아닐까?”
+① TREND 22,25Pま26Pま
+중요하다는 말을 굉장히 많이 반복하셨습니다. 가장 중요하다 하셨습니다.
+Temporal relationship : 약물 투여와 증상 발현의 상관관계(correlation)가 되는가?
+대부분 즉시형은 투여 후 바로 발생하나, 지연형은 길게는 8주 이내 발생함
+(노출 기간이 8주를 넘어가면 해당 약물 때문이 아닐 가능성이 높음).
+Rechallenge : 재투여 시 재악화 여부를 확인
+단, SJS·DRESS 같은 SCAR 기왕력 환자는 유발시험 절대 금기
+"이전엔 괜찮다가 이번에 발생" 또는 "이전에 문제 있었으나 이번엔 괜찮음"이면 원인 약이 아닐 가능성이 높음.
+Exclusion : 약제 이외의 다른 원인 배제(ex. 감염)
+Novelty : 보고된 문헌 사례 검색. 보고된 적이 없는 약물이면 알레르기가 아닐 가능성이 높음
+cf) 교수님께서 기존에 보고된 적이 없는 경우엔 알레르기가 아닐 가능성이 높지만, 새로운 반응일 가능성도 있다고 언급하셨습니다.
+Dechallenge : 약물을 중단하면 대부분 호전되나, SJS와 DRESS는 약을 끊어도 회복에 매우 긴 시간이 소요됨.
+⇒ 약물 history taking에서 가장 중요한 부분.
+(2) 검사의 선택
+1. History taking
+: 약제를 증명하고 연관성을 임상적으로 밝히는 것이 가장 중요. 22,23,25,26Pま
+26pf) 이것만으로도 충분한 경우가 많고, 대안 약제가 있다면 굳이 무리해서 검사하지 않고 대안을 주면 되겠죠?
+2. History만으로 판단하기에 모호하다면 검사 진행
+-약물유발시험(Drug provocation test) : Mislabeling*을 지워주거나,
+고령 환자처럼 진통소염제 등 먹을 수 있는 대체 약제를 반드시 찾아줘야 할 때 시행
+-트립타제(Tryptase): 아나필락시스(Anaphylaxis) 22Pま
+-HLA 검사: DRESS or SJS
+*Mislabeling? 실제로는 그 약에 알레르기가 없는데, 차트나 환자 기록에 '알레르기 환자'로 잘못 등록(라벨링)되어 있는 상태
+(3) 약물 피부시험
+① Skin test (prick/intradermal test)
+• 급성기(acute phase)에는 시행하지 않고, 증상이 소실되고 환자가 안정된 상태에서 시행
+Immediate type: 피부단자시험(Skin prick test)
+- 피부단자시험 음성이지만 강력히 의심되는 경우 → 피내시험(Intradermal test) 추가 가능
+- 약 20분 이내 팽진(Wheal)을 측정(발적이 아님)
+Delayed type: 첩포시험(Patch test)
+• A positive result: indicative of allergy (알러지를 강하게 시사한다.)
+- 감작(Sensitization)을 의미하지만, 실제 증상과 반드시 상관관계가 있는 것은 아님
+따라서 병력상 재노출 시 증상의 재현성도 함께 확인
+• A negative result: not exclude allergy (음성이라고 반드시 배제할 순 없다.) 25Pま
+- 음성이어도 강력히 의심되면 추가 평가가 필요
+#Intradermal test
+prick test보다 민감하다.
+위양성 가능
+systemic reaction을 유발할 수 있다. (과거에 단순 두드러기가 아닌 systemic reaction이 있었을 경우 intradermal test 시행시 주의 요함)
+limited to drugs available in liquid sterile formulations
+should be done if prick test is negative & allergen is highly suspect
+②Patch test
+- Delayed type 진단시 사용
+- 약제들이 담긴 patch를 등에 붙이고 48시간(D2)과 72–96시간(D3/D4)에 판독, 홍반·침윤·구진·소수포가 생기면 양성반응
+26pf) 특히 DRESS·SJS는 유발시험을 할 수 없으므로 첩포시험으로 진행해 볼 수 있다.
+③ Drug provocation test- 가장 정확 25pf) golden standard이지만 잘 하지 않음
+-TREND중 rechallenge 알 수 있는 test
+-알러지를 진단하거나 안전한 약물을 찾기 위해 사용
+-저농도부터 점진적으로 레벨을 올리며 먹이거나 적용(예: aspirin을 캡슐에 넣어 단계적으로 증량)
+-저위험군은 1–2단계로 진행하기도 함
+-지연형은 수일–수 주 지켜봐야 하고 중증 아나필락시스도 생길 수 있어 응급처치가 가능한 의료진이 있는 곳에서 시행
+-통상적으로는 alternative drug가 있으면 문제가 되는 약제를 쓰지 않고 alternative drug를 쓰는 것을 권고, 굳이 provocation test를 하지 않음
+금기증 22,23Pま,25ま
+• Exfoliative dermatitis syndromes
+• Dermatoses with mucous membrane lesions
+(Stevens–Johnson syndrome, Toxic epidermal necrolysis)
+• DRESS syndrome
+• AGEP
+• 약물 유발 혈관염 · 장기 침범
+• Anaphylaxis – 상대 금기 (반드시 필요하면 피부시험 먼저 하고 시행하기도 함)
+④ In vitro test
+(4) 약물 알레르기의 관리
+- 아예 다른 계열이나, 안전한 대체 약 복용이 가장 좋음. 22Pま
+26pf) 의심되더라도 구조적으로 다른 대체약이 가능하면 굳이 유발시험·검사 없이 대체약을 쓰고,
+그렇지 못하면 검사로 확인.
+ex) PCI 때문에 aspirin을 먹어야 하는데 기존에 aspirin·진통소염제에 문제가 있었다면?
+→ mislabeling 확인 위해 provocation test, 반드시 먹어야 하면 탈감작(desensitization).
+2. Drug allergy of β-lactams & Cephalosporin antibiotics
+β-lactam 항생제 알레르기와 Mislabeling
+-β-lactam: 임상에서 가장 많이 사용되는 항생제 (전체 항생제의 80% 이상)
+-미국 인구의 약 10%가 Penicillin allergy를 보고하지만, 검사 시 90% 이상은 실제 알레르기가 아님.
+-항생제 알레르기는 흔한 약물 알레르기이며, Mislabeling이 많아 지속적인 재평가가 필요함.
+Mislabeling의 문제점
+- 사용 가능한 항생제 제한 → 불필요한 Carbapenem 사용 증가 → 항생제 내성 문제
+→ 입원 기간 및 의료비용 증가
+Mislabeling의 원인
+- 약물 자체의 부작용을 알레르기로 오인
+- 기저 질환 악화로 발생한 증상을 알레르기로 오인
+- 가족력만으로 알레르기라고 판단
+→ Penicillin 관련 실제 알레르기인지 반드시 재평가해야 함.
+1) 구조적 특징
+(1) Structure
+(1) Penicillin – Cephalosporin
+- β-lactam ring: Penicillin, Cephalosporin, Carbapenem은 구조적으로 유사
+- Benzylpenicilloyl: Penicillin 알레르기의 주요 결정기(determinant)
+- R1 side chain: 교차반응(cross-reactivity)에 가장 큰 영향 26Pま
+- R1 side chain의 구조가 유사하면 교차반응 발생 가능
+- Penicillin ↔ Cephalosporin 간 교차반응 가능
+→ β-lactam ring뿐 아니라 R1 side chain의 구조적 유사성이 교차반응에 중요함.
+(2) R1 side chain에 따른 Cross-reactivity
+① Shared side chains, Penicillins & Cephalosporins
+- Amoxicillin -> Cefatrizine, Cefprozil과 교차반응 가능
+- Ampicillin -> Cefaclor, Cephalexin과 교차반응 가능
+→ R1 side chain의 구조적 유사성이 Penicillin과 Cephalosporin 간 교차반응의 주요 원인임.
+26pf) 대표적인 항생제인 Cefaclor, Amoxicillin, Ampicillin 등이 교차반응할 수 있다는 점을 알아둘 것. 26Pま
+② Shared side chains, Cephalosporins
+1·2세대 그룹
+- Cefaclor, Cephalexin
+- 서로 교차반응 가능
+3·4세대 그룹
+- Cefepime, Ceftriaxone, Cefotaxime 등
+- 서로 유사한 R1 side chain을 공유하여 교차반응 가능
+1·2세대 그룹 vs 3·4세대 그룹
+- R1 side chain이 달라 교차반응이 적음.
+- 알레르기 측면에서 대체약 선택 시 고려사항
+- 1·2세대 항생제를 사용하지 못하면 3·4세대를 대체약으로 고려할 수 있음.
+- 하지만, 3·4세대가 필요한 환자는 1·2세대로 대체하기 어려울 수 있음. (항균 범위 차이)
+→ 교차반응이 적더라도 항균 범위가 달라 무조건 대체할 수 있는 것은 아님.
+③ Cefazolin
+- 독립적인 R1 side chain을 가지고 있어 다른 β-lactam 항생제와 교차반응이 적고, 수술 예방적 항생제로 많이 사용됨. → 다른 β-lactam 항생제에 알레르기가 있어도 대체약으로 고려 가능
+(2) Cross-reactivity 25Pま
+Cefaclor : 워낙 많이 쓰는 경구 약제라 ImmunoCAP 혈액 검사 kit가 있음
+Ceftazidime : aztreonam과 구조가 비슷해 교차반응 가능.
+3·4세대(Cefepime·ceftriaxone·cefotaxime)는 서로 교차반응할 수 있지만, 앞의 1·2세대 그룹과는 교차반응 하지 않음
+cf) 교수님께서 단순히 1·2세대 그룹과 3·4세대 그룹이 교차반응하지 않는다고 설명하셨으나, 추가로 찾아본 결과 두 약물군 전체가 서로 교차반응하지 않는 것은 아닙니다. 세대 자체보다는 개별 약물 간 R1 측쇄(side chain)의 구조적 유사성이 교차반응을 판단하는 중요한 기준이라는 점을 기억하시는 편이 좋을 것 같습니다.
+(3) Groups of β-lactam antibiotics with identical or similar R1-side chains 21Pま
+교차반응이 우려되는 경우 다른 계열의 항생제 사용 가능
+- Quinolone, Carbapenem 등
+다른 계열 사용이 어렵다면 R1 side chain이 다른 Cephalosporin 고려
+- ex) Cefaclor 알레르기 → 3·4세대 Cephalosporin 고려
+#교차 측쇄로 문제가 되는 항생제가 있으면...
+1. 가능하면 다른 계열의 항생제를 우선 사용
+2. 대안이 없다면 R1 side chain이 다른 약제를 고려
+3. 피부단자시험(Skin prick test) 등으로 알레르기 여부를 확인함.
+4. 안전성이 확인되면 점진적 투여(Graded challenge)를 통해 단계적으로 투여량을 증가시킴.
+26pf) 이런 것들도 물어보기가 되게 좋죠. 26Pま
+(4) Penicillin 알레르기 환자의 항생제 선택
+-Penicillin은 항상 mislabelling이 문제
+-당시 반응이 중증 아나필락시스·쇼크·DRESS급이었다면, 대안을 우선하지만
+단순 발진·붓기·가려움이었다면 mislabelling인지 항상 고민할 것.
+(5) PEN-FAST 26Pま
+병력이 5년 이상(10년, 15년) 됐다면 정말 잘못된 라벨인지 다시 고민
+PEN-FAST: 5년 넘었으면 점수 없음, 아나필락시스·중증이면 점수, 치료가 필요했는지
+→ 점수가 낮으면 알레르기가 아닐 수 있어 유발시험이나 피부단자시험으로 trial 권고
+(6) PALACE
+중증도 없었고 5년도 넘은 저위험 환자에게 피부시험 없이 바로 경구 유발시험
+→ 거의 대다수 문제없었음 → 저위험 환자는 라벨링을 제거하고 투약을 시도해 볼 수 있음
+cf) 즉, 저위험 환자는 피부시험 없이 경구유발을 시행하고, 반응이 없으면 알레르기 라벨 제거 가능
+2) 환자에 대한 접근
+(1) Routine skin test of antibiotics
+- 과거력이 없는 환자에게 일상적인 피부시험은 권장되지 않음. 26Pま
+- 피부시험 양성이라도 대부분 실제 알레르기가 아닌 위양성(False positive)인 경우가 많음.
+- 실제 유발시험에서 대부분 문제가 없었으며, 약 2~3%만 실제 반응을 보임.
+→ 과거력이 없는 환자에게 무조건 피부시험을 시행할 필요는 없음.
+(2) penicillin allergy 환자에서의 cephalosporin 사용23,22,21Pま
+이전에 β-lactam 항생제에 과민반응 병력이 있는 환자는 꼭 skin test를 시행해야 한다.
+페니실린 skin test ┳ 음성 → 세팔로스포린 사용 가능
+┗ 양성 → 세팔로스포린 skin test 시행
+┣ 음성 → 점진적으로 용량을 늘려가며 투여
+┗ 양성 → 다른 계열의 항생제 사용
+→ 피부시험은 약물 알레르기 과거력이 있는 환자에게 의미가 있음.
+※ 반드시 Penicillin을 사용해야 하고 대체약이 없다면 탈감작(Desensitization)을 고려함.
+(3) Penicillin cephalosporin 피부시험의 실제
+26pf) 이렇게 점진적(graded)으로 진행을 하고 있고, 많이 쓰는 항생제에 대해서 하고 있습니다...
+(4) Penicillin 피부시험은 얼마나 유용한가
+- 피부시험은 특히 음성 결과를 통한 알레르기 배제에 유용
+- 음성(-): 대부분 안전하게 투여 가능
+- 양성(+): 일부 환자에서 아나필락시스 등 심각한 반응이 발생할 수 있으므로 대체약 고려가 필요
+<Quiz> 22,21ま22,25Pま
+치과 치료(발치·잇몸·충치) 후 항생제·NSAID를 먹은 지 30분 뒤 얼굴 부종·두드러기
+→ 시간적 연관성상 약물에 의한 가능성이 높음.
+cefaclor는 혈청 특이 IgE kit가 있어 양성이면 의심할 수 있지만, 함께 먹은 록소프로펜은 대표적인 NSAID → NSAID에 의한 것은 아닌지 항상 함께 고민
+cefaclor와 R1 측쇄가 같은 계열(ampicillin, cefadroxil, cephalexin – cephalexin도 많이 쓰는 경구 항생제)은 쓰기 어렵다 → 퀴놀론 또는 3·4세대 항생제를 써볼 수 있음. (단 3·4세대는 먹는 약이 없어 주사를 맞아야 하는 단점이 있다.) (※ 실제로는 cefixime·cefdinir 등 경구 3세대도 있음)
+(5) 대체 항생제
+항상 mislabeling이 아닌지 고민하고, 아나필락시스가 동반됐던 약제는 굉장히 조심해서 접근
+피해야 할 약제와 대체할 수 있는 약제를 꼭 확인
+SCAR에서는 비β-lactam 계열 사용
+26초안) “Cephalosporin도 같은 이야기겠고요~“ 하시고 넘어가셨습니다
+mislabeling이 의심되면 경구 유발 · 유발시험으로 delabeling를 하는 것이 굉장히 중요 26Pま
+중요한 합병증이 있었던 환자는 다른 계열의 항생제를 쓰고, 꼭 필요하면 탈감작.
+pf) 단, SJS/TEN, DRESS, AGEP 등 SCAR에서는 원인약 탈감작 금기
+26초안) 넘어가셨습니다
+(6) 탈감작의 기전
+- 즉시형 과민반응 : 호염기구·비만세포에서 사이토카인이 분비되는 것
+- 아주 저용량부터 계속 증량하면 이 세포들이 다 탈진해 더 이상 분비할 사이토카인이 없는 상태가 되고, 약제를 쓸 수 있게 된다.
+- Benzathine penicillin, 매일 먹어야 하는 Aspirin처럼 반드시 필요한 약제에 사용.
+48 시간 이상 약제 투여를 중단하면 리셋되어 반응이 일어남
+탈감작을 할거면 반드시 daily로 계속 복용해야함.
+26초안) 넘어가셨습니다
+(7) 연습 증례
+① 65세 인공관절 수술, 30년 전 penicillin 아나필락시스, 하지만 예방적 항생제 cefazolin은 고유 R1 측쇄라 다른 약과 교차반응이 없어 사용 가능(그 전에 피부단자시험으로 확인할 수 있음).
+② 소아 중이염, amoxicillin 후 발진 → 경구 유발로 라벨 제거 또는 다른 계열의 항생제 사용
+소아에게 퀴놀론은 부담되기 때문에 챌린지로 라벨을 확인해 보는 것도 도움.
+③ 폐렴, ceftriaxone 후 아나필락시스 → 중대한 합병증이므로 유발시험보다 carbapenem·퀴놀론 우선. 측쇄와 상관없는 계열을 피부시험으로 써 볼 수는 있지만, 입원해서 3세대 세파가 필요한 환자에서 그 이상의 세파로 대체하기는 어려워 결국 다른 계열이 도움.
+④녹농균·중환자실, ceftazidime 후 두드러기 → aztreonam 피함(동일 R1),
+carbapenem·pip-tazo·cefepime 단계적
+26초안) 슬라이드 정리
+① cefazolin 검사 없이(고유 측쇄)
+② amoxicillin 5일째 MPE(점막·발열 X) → 직접 경구유발로 라벨 제거
+③ 1년 전 ceftriaxone 아나필락시스 → B 그룹 회피, penicillin은 피부시험 + 유발 후, 급하면 carbapenem
+(8) Graded challenge 25Pま
+탈감작과 마찬가지로, 저용량부터 시작하여 단계적으로 용량을 증가시키면서 약제를 투여하는 방법.
+과거 주요 합병증이 있었거나 약물 투여에 부담이 있는 환자에서 신중하게 시도할 수 있음.
+cf) 교수님께서 탈감작과 연결지어 설명하셔서 추가적으로 찾아본 내용입니다.
+구분
+Graded challenge
+desensitization(탈감작)
+목적
+약물 내약성 확인
+일시적인 약물 내성 유도
+면역반응
+반응을 변화시키려는 목적 없음
+반응 일시적으로 억제
+결과
+문제가 없으면 정상 용량 투여
+지속적인 투여 필요
+이용 상황
+알레르기 가능성이 낮거나
+불확실한 경우
+알레르기가 확인됐지만,
+해당 약물이 꼭 필요한 경우
+(9) 도입 증례의 해석
+Penicillin 병력이 있지만 이미 5년이 넘었고 병력이 애매하다면
+→ 라벨 제거 시도, 점진적 투여로 제거, 피부시험 양성이면 탈감작 요법으로 사용.
+26pf) 의무기록에 ADR을 잘 남겨 놓는 것이 중요 – 약물 알레르기는 반복적으로 발생하고 재노출 시 악화될 수 있으며 법적으로도 문제가 될 수 있음. 병원에서는 시점·투여 약물을 기록해 보관하고 약물위원회가 다각적으로 평가해 남김. 특히 아나필락시스·SCAR는 환자 교육 + 카드 제공으로 재노출되지 않게 하는 것이 중요
+3. NSAIDs
+-위알레르기(pseudoallergy)
+-Arachidonic acid가 COX에 의해 PG를 만들어 통증·발열 등을 유발 → 이를 차단하는 것이 NSAID. -대다수 NSAID는 COX-1·COX-2를 모두 차단
+→COX-1은 위 점막 보호 역할이라 속쓰림
+→장기 복용 시 궤양이 생기고, 약물 알레르기도 발생할 수 있음
+-유전적 소인이 있으면 류코트리엔(LT) 쪽으로 치우쳐 문제가 발생.
+[약물]
+-Aspirin
+-Naproxen·Diclofenac·Ibuprofen
+Diclofenac : 정형외과에서 골절·수술 후 IM으로 많이 씀. 바로 아나필락시스가 오는 대표 약제.
+-Acetaminophen
+-Celecoxib : 대표적인 COX-2 선택적 억제제 → PG 경로가 남으므로,
+NSAID 알레르기 환자에게 가장 안전하게 쓸 수 있는 약제.
+비선택적 NSAID는 COX-1과 COX-2를 모두 억제하며,
+특히 COX-1 억제로 인해 과민반응이 발생할 수 있음.
+Aspirin, Ibuprofen, Naproxen 등 COX-1 억제제에 과민반응이 있는 환자에게는
+Celecoxib와 같은 선택적 COX-2 억제제가 상대적으로 안전한 대체 약제 21,22,23ま25,26Pま
+대체 약제의 사용 가능 여부를 확인해야 하는 경우 Drug provocation test(약물 유발시험) 시행.
+(1) NSAID 과민반응
+대부분 교차반응: COX-1 차단 → LT 반응 증가 → 위알레르기
+알레르기 반응이 아니므로 감작이 되지 않아도 첫 복용 시에도 문제가 생길 수 있음
+두드러기, 혈관부종, 기관지수축으로 천식 발작
+→ 천식 환자가 NSAID 먹고 악화되는 경우가 많다(N-ERD),
+대부분은 NSAID 계열 전체에 반응(경로에 의한 것)하지만,
+일부 환자는 단일 약제에만 반응 → 순수한 알레르기 반응. 기전이 다르다.
+(2) NSAID 과민반응의 다섯가지 유형
+-천식 환자들도 NSAID를 먹으면 천식 악화(asthma exacerbation)가 많이 발생
+-혈관부종(angioedema)이 동반되는 두드러기(urticaria) 환자들도 NSAID에서 악화.
+-단일(single) 약제 반응 같은 경우에는 약제 자체가 문제가 되는 경우
+(3) 교차반응의 정도
+A : COX-1 차단이 강한 ibuprofen·naproxen·flurbiprofen·ketorolac·piroxicam은 교차과민 양성 환자 대부분이 교차반응을 나타냄
+B : 일부 환자는 acetaminophen이나 저용량은 먹어도 문제없을 수 있음.
+C : Celecoxib는 대부분 교차반응하지 않아 NSAID를 못 먹는 환자의 대안
+(4) 교차반응 그룹과 COX 선택성
+Group A의 왼쪽 계열 약제를 못 먹는 환자는 오른쪽 계열 약제도 못 먹음
+>즉, Group A 내에서는 교차반응이 흔하게 나타남
+때에 따라서는 Group A, B 둘 다 못 먹기도 하고
+일부 환자는 Group A는 복용할 수 없지만 Group B는 복용할 수 있음
+환자마다 어떤 약제에 과민반응이 나타나고, 어떤 약제는 사용할 수 있는지 확인하는 것이 중요
+(5) NSAID 과민반응의 진단 알고리즘
+진단 : TREND
+-약물력, 발현 시간과 재현성, 동반된 천식·두드러기가 있는 환자에서 훨씬 더 흔함.
+-하나의 약뿐 아니라 다른 계열도 다 못 먹는 경우가 대다수
+-Aspirin을 통해 유발시험(provocation test) -> 진단 가능 26Pま
+(6) N-ERD
+천식 환자는 NSAIDs를 먹고 악화되는 경우가 많음
+26pf) 진단은 원래 유발시험이지만 굳이... 그냥 안 먹으면 된다.
+(7) 증례 : 아세클로페낙에만 반응한 27세 남자
+1) 감기에 페니라민 IM + 항생제 + NSAID + 항히스타민을 다 준 경우
+약물 사용 이후 10분 만에 실신
+2) 요통으로 tramadol·acetaminophen을 먹었을 땐 문제없다가,
+3) 그날 저녁 aceclofenac 등을 먹고 전신 가려움·부종으로 내원.
+[검사]
+aspirin 유발 음성·acetaminophen 챌린지 음성 → NSAID 교차 가능성 낮음,
+aceclofenac 양성 → arylacetic acid(diclofenac) 계열에만 부작용
+→ 이 계열을 제외한 tramadol·acetaminophen 계열은 복용해도 괜찮은 환자.
+진통소염제를 먹어야 하는 경우가 많고, 재현성이 있으므로(실신까지 했음)
+유발시험으로 확인해 대체 약제를 미리 찾아 주는 것이 중요.
+(8) NSAID의 화학적 분류
+대부분은 다중 과민반응이지만 단일 약제만 있을 수 있음
+tramadol·acetaminophen로 유발시험을 해서 대체 약제를 찾아주거나
+안 되면 celecoxib을 사용
+4. Contrast media hypersensitivity: Anaphylactoid reaction
+조영제도 pseudoallergy
+26pf) 현대 의학에서 CT는 어쩔 수 없이 많이 찍게 되고, 조영제 사용 증가로 사고도 많다
+병원에서 아나필락시스로 코드 블루 원내 방송이 심심치 않게 나온다.
+(1) 조영제 종류와 반응의 기전 23ま
+약물 자체가 mast cell receptor에 직접적으로 작용.
+약물 자체가 antigen으로 작용하여 FC receptor에 붙어 pseudoallergy를 유발
+감작 여부가 아니라, 약제 자체가 비만세포를 자극하므로, 예측할 수 없음 26Pま
+-> 감작 없이 첫 투여에도 과민반응 발생 가능
+부작용 : High-osmolar >Low-osmolar RCM
+: ionic > non-ionic RCM
+이온성일수록 삼투성 및 화학적 독성이 높아서 신장 및 심장 등에 직접적인 독성 효과를 유발하고, 직접적 mast cell을 자극
+- 요즘은 부작용이 덜한 비이온성 저삼투성 조영제 사용한다.
+(2) 즉시형과 비즉시형
+대부분 즉시형 : 두드러기·부종, 때로 Anaphylactoid shock
+진짜 알레르기 반응이 아니므로 심정지가 발생하기도 함
+cf) 교수님께서 설명을 애매하게 하셔서 찾아본 결과, ‘진짜 알레르기 반응이 아니어서 심정지가 발생한다’기보다는 조영제 과민반응이 심하면 아나필락토이드 쇼크가 발생하여 심정지까지 이어질 수 있다는 의미인 것 같습니다...
+조영제가 요오드로 만들어져 요오드 알레르기로 오인하기도 하지만,
+요오드 자체가 아니라 분자 구조에 의한 직접 반응
+(3) 급성 조영제 반응의 치료
+중증 : 아나필락시스에 준한 처치 – 에피네프린은 반드시 사용 26Pま
+기도 문제 시 기관삽관·산소
+혈압이 떨어지면 라인 확보
+가벼운 두드러기는 항히스타민제로 조절 25ま
+(4) 재노출 전략
+조영제는 저분자·고분자, 고·저삼투압, 이온성·비이온성 등 여러 가지
+→ 기존에 문제가 있었다면 기록해 두고 가능하면 다른 계열의 조영제를 쓰는 것이 중요
+전처치: 가벼운 알레르기면 항히스타민제를 먼저.
+아나필락토이드 쇼크 등 중증 합병증이 있었다면 가능하면 CT를 안 찍거나 조영제를 안 쓰는 게 가장 안전하지만, 응급(뇌졸중·출혈·급성 복증)으로 꼭 찍어야 하면 스테로이드를 trial.
+스테로이드는 중증 환자에서만 유의
+→ 최근 트렌드는 스테로이드도 근거가 부족해져, 가능하면 안 찍거나 조영제를 다른 계열로 교체하는 것을 권고.
+-Severe 한 history가 있을수록 다시 노출되면 다시 severe.
+-환자에게 숙지시켜야함 25Pま
+-과거력을 매우 주의하고, 전처치와 사전교육이 필요
+- steroid, 항히스타민제, hydration의 전처치로 과민반응을 줄이려고 노력하지만,
+완벽히 예방할 수는 없음을 환자에게 설명해야 한다. 21ま22Pま22ま
+우리나라는 현재까지 스테로이드 + 항히스타민 전처치 후 사용을 권고
+미국·캐나다 가이드라인은 스테로이드 전처치도 효과가 별로 없는 것 같다고 함
+조영제의 종류를 바꾸는 것이 중요! 26Pま
+(5) 방사선 조영제 피부시험
+조영제는 감작이 아닌, 직접 자극이라 예측할 수 없다
+26pf) 발생하면 처치를 잘하고, 기록과 연관성을 잘 남겨 재촬영 시 가능하면 다른 계열을 사용
++ 필요하면 전처치
+선별 검사(피부단자·피내시험)는 의미가 없음
+과거력이 있었던 환자에 한해 피부시험 – 다른 계열을 쓰더라도 교차반응이 생길 수 있으므로.
+(6) 조영제 반응 병력 환자의 실제 진료 흐름
+가능하면 안 찍기.
+요즘은 조영제를 안 쓰고도 그만큼 효과를 보는 MRI 기기 등이 있으므로 대체 방법을 고민해보기
+즉시형·경증 → 다른 계열 + 항히스타민
+즉시형·중증 → 다른 영상 먼저, 반드시 필요하면 전처치(스테로이드·항히스타민)
++ 기존 대신 다른 계열, 가능하면 피부시험 음성인 조영제 선택. 지연형도 가능
+지연형 : 교수님은 조영제로 SJS·DRESS를 경험하지 못하셨지만, 문헌상 가능하므로 회피하는 것이 좋다.
+5. 정리 – 학생이 설명할 수 있어야 할 다섯 문장 26Pま
+26pf) 오늘은 약물 부작용 중 과민반응(hypersensitivity)과 관련된 분야를 공부한 것.
+1. TREND
+2. 대부분의 항생제는 mislabelling → PEN-FAST 등으로 라벨 제거(delabeling)가 굉장히 중요.
+3. 항생제 피부시험은 무조건 하는 게 아니라 반드시 과거력이 있는 환자에서만 시행
+음성이면 더 안정적으로 써 볼 수 있고, 양성이면 대안
+– R1 측쇄가 다른 약제나 아예 다른 계열 항생제. 투여 시 항상 응급처치 준비.
+4. NSAID·조영제는 알레르기보다 위알레르기 반응.
+NSAID는 COX 억제로 대체 경로가 악화되어 발생,
+대부분 여러 약제에 교차하지만 일부는 아니다
+→ aspirin 유발시험으로 진단, 다른 계열(acetaminophen·tramadol)로 유발시험,
+그래도 못 쓰면 안전하게 쓸 수 있는 celecoxib(COX-2 선택적 억제제).
+5. 조영제는 비만세포를 직접 자극, 예측할 수 없다
+→ 발생 시 적절한 처치가 중요, 중증 부작용 병력이면 대안 우선
+그래도 해야 하면 다른 계열 조영제(비이온성·저삼투압이 더 안전)
+조영제 반응 병력이 있는 환자는 피부시험으로 예상(대체 조영제를 평가)하고 전처치.
+26pf) 약물 알레르기는 재현성이 있는 부작용 → 의료진은 ADR을 항상 잘 기록하고, 환자를 잘 교육해 같은 약제 노출 시의 부작용을 피하게 하는 것이 굉장히 중요.
+정리 - 학생이 설명할 수 있어야 할 다섯 문장
+1. TREND 병력 청취가 중요하다!
+- temporal relationship(시간적 연관성): 약물 투여 시점과 증상 발생 시점이 맞는가?
+- rechallenge(재투여 시 재현성): 같은 약에 재노출 시, 유사한 증상이 반복되는가?
+: 단, SCAR에서는 이를 확인하려고 원인약 유발시험을 하면 안 됨.
+exclusion(다른 원인 배제): 감염, 기저 질환, 다른 병용약에 의한 것은 아닌가?
+novelty(기존 보고 확인): 해당 약물이 이런 반응을 일으킨다는 보고가 있는가?
+dechallenge(약물 중단 후 경과): 약을 끊으면 호전되는가?
+: 단, SJS, DRESS 등은 중단해도 회복까지 오래 걸릴 수 있음.
+2. 대부분의 항생제는 mislabelling → PEN-FAST 등으로 라벨 제거(delabeling)가 굉장히 중요.
+미국에서는 약 10%가 penicillin 알레르기가 있다고 보고하지만, 평가하면 그중 90% 이상은 실제 알레르기가 아닌 것으로 알려져 있음. (mislabeling)
+재평가를 통해 잘못된 알레르기 표시를 제거하는 것이 중요함. (delabeling)
+PEN-FAST: 병력(5년), 아나필락시스/중증 여부, 치료 필요 여부 평가
+→ 3점 미만이면 저위험군으로 분류 → 경구유발시험에서 반응 없음 → 알레르기 라벨 제거
+3. 항생제 피부시험은 무조건 하는 게 아니라 반드시 과거력이 있는 환자에서만 시행
+음성이면 더 안정적으로 써 볼 수 있고, 양성이면 대안
+– R1 측쇄가 다른 약제나 아예 다른 계열 항생제. 투여 시 항상 응급처치 준비.
+위양성 가능성을 우려하여, 과거력 있는 환자만을 대상으로 피부단자시험 시행
+피부단자시험(+): 감작을 의미하지만, 실제 증상과 일치하지 않을 수 있으므로 재현성도 함께 확인
+: 대체 항생제를 고를 때는 R1 측쇄의 유사성이 중요함.
+피부단자시험(-): 대부분 안전하게 투여 가능하지만, 알레르기가 완전히 배제되는 것은 아님.
+: 병력상 강하게 의심되면, 더 민감한 피내시험을 추가로 고려함.
+4. NSAID·조영제는 알레르기보다 위알레르기 반응.
+NSAID는 COX 억제로 대체 경로가 악화되어 발생,
+대부분 여러 약제에 교차하지만 일부는 아니다
+→ aspirin 유발시험으로 진단, 다른 계열(acetaminophen·tramadol)로 유발시험,
+그래도 못 쓰면 안전하게 쓸 수 있는 celecoxib(COX-2 선택적 억제제).
+• NSAID 과민반응 = 대부분 위알레르기 반응
+COX-1 억제에 따른 leukotriene 경로의 증가 → 두드러기, 혈관부종, 기관지수축
+감작 없이 첫 복용에도 발생 가능
+대부분 여러 NSAID에 반응하지만, 일부는 특정 약물에만 반응하므로 모든 진통제를 금지하기보다는 피해야 할 약과 사용할 수 있는 약을 구분하는 것이 중요
+5. 조영제는 비만세포를 직접 자극, 예측할 수 없다
+→ 발생 시 적절한 처치가 중요, 중증 부작용 병력이면 대안 우선
+그래도 해야 하면 다른 계열 조영제(비이온성·저삼투압이 더 안전)
+조영제 반응 병력이 있는 환자는 피부시험으로 예상(대체 조영제를 평가)하고 전처치.
+• 조영제 과민반응 = 위알레르기 반응
+감작 없이 첫 투여에도 발생 가능
+반응 병력이 없는 사람의 일상적 피부 선별검사는 의미가 낮음.
+중증 조영제 반응 병력이 있으면 대체 영상 우선, 꼭 필요하면 피부시험으로 대체 조영제 평가
+26pf) 약물 알레르기는 재현성이 있는 부작용 → 의료진은 ADR을 항상 잘 기록하고, 환자를 잘 교육해 같은 약제 노출 시의 부작용을 피하게 하는 것이 굉장히 중요.
+25 기출문제
+52
+만성 두드러기 치료 중인 30세 여성. 감기약 먹고 1시간 후 호흡곤란과 두드러기가 나타나 내원하였다. 이전에도 진통제를 먹고 증상이 나타난 적이 있어 최대한 진통제를 복용하지 않았다. 이러한 약물알레르기를 가진 환자에서 유발검사를 시행할 수 있는 질환은?
+① Anaphylaxis
+② Drug fever
+③ DRESS SD
+④ Steven-Johnson SD
+⑤ Angioedema
+답: ②
+Drug provocation test의 금기증을 알아야합니다. 약제열의 경우 발영 이외의 치명적인 증상이 거의 나타나지 않기 때문에 가능합니다. 혈관부종의 경우 심하면 후두 부종에 의한 호흡곤란으로 인해 사망할 수 있기 때문에 아나필락시스가 동반된 혈관부종 시에는 금기입니다.
+(5) Drug provocation test
+위험성이 있어 피부반응검사에서 음성이더라도 반드시 원인 약제를 밝혀야 하는 경우 환자에게 실제로 먹여 시행. 양성이면 그 약제를 배제하고 사용할 수 있다. ex) 임산부
+(ex. Oral challenge test)
+※ drug provocation test 금기증
+Exfoliative dermatitis syndrome
+Dermatoses with mucous membrane lesions (Stevens-Johnson syndrome, Toxic epidermal necrolysis)
+DRESS syndrome
+Anaphylaxis
+*Aspirin oral challenge test
+aspirin에 양성이면 multiple hypersensitivity인 경우가 흔하다.
+- 저용량부터 양을 늘려가면서 확인한다.
+*Cross-reactive type of aspirin hypersensitivity
+계열별로 약제 반응성이 있기 때문에, group A에 sensitivity가 있다면 group B, C로 시도
+aspirin에 hypersensitivity가 있으면 대부분의 NSAIDs를 못먹는 경우도 있다.
+cross-reaction이 있기 때문에 aspirin 먹어보고 괜찮으면 그다음엔 acetaminophen 먹어보고 괜찮으면 ibuprofen 이런 계열의 약을 먹이는 등 그룹을 나눠서 provocation을 해본다.
+dress syndrome은 2주 - 6주 이상의 잠복기 후 발현됩니다. valsartan은 고혈압 관리를 위해 먹어왔던 약이므로 갑자기 dress syndrome을 일으켰을 가능성은 적습니다. allopurinol은 흔한 원인 약제이지만 증상의 시작과 동시에 복용을 시작했으므로 역시 답이 아닙니다. 가장 가능성이 높은 약제는 결핵약 isoniazide입니다.
+아래 관련이론에 isoniazide가 없어서 의문일 수 있습니다. 하지만 isoniazide도 DRESS syndrome의 원인 약제입니다. 잠복기가 긴 편인 DRESS syndrome은 수개월 내 복용한 모든 약제에 대한 history를 조사해야 한다고 수업 중 강조하신 바가 있고 또 답치기를 하지 말라고 이야기 하셨기 때문에 재론의 여지 없이 답은 isoniazide입니다.
+(6) DRESS syndrome 21ま22ま23ま25Pま
+<증례>
+• 24세 여자,
+• 2일 전 발생한 전신의 피부발진을 주소로 내원
+• 동반증상/증후: 발열, 안면부 부종, 경부 림프절종대
+• 환자는 식이장애로 외부병원에서 최근 2주간 Lamotrigine 복용해 옴
+• 검사실 검사 소견
+- CBC: 9370-14.0-187k (seg 84.4%, eos: 1.6%) (admission)
+9840-11.7-167k (seg 45%, eos 7%, atypical lympho 9%) (HD7)
+18140-12.5-224k (seg 32%, eos 17%, atypical lympho 8%) (HD12)
+- AST/ALT: 158/129
+- CRP: 10.17
+- EBV VCA IgM(-), measle IgM(-), CMV IgM(-), mump IgM(-) viral infection (-)
+->호산구 증가, hepatitis 소견 (AST/ALT ↑)
+• Drug Rash with Eosinophilia and Systemic Symptoms
+• Drug-induced delayed multi-organ hypersensitivity syndrome(DIDMOHS)
+유발 원인 : carbamazepine, phenytoin, lamotrigine, allopurinol23ま, dapsone, sulfasalazine, cotrimoxazole (SMX), minocycline, vancomycin, abacavir
+widespread cutaneous eruption mobilliform rash가 얼굴, 등, 팔, 다리에까지 나타남
+전신 증상 (1개 이상 장기 침범-간이면 간수치, 신장이면 크레아틴 수치 증가,심하면 심장까지) : 림프절종대, 발열, 폐렴, pericarditis, 신장염
+eosinophil ↑
+DRESS는 type IV hypersensitivity와 관련되어 있고, 환자가 symptom onset이 적어도 10일 이상 걸려 진단하기 어려움 (Delayed type)
+⇒ 약 사용 2-6주 후 eosinophil이 증가하면서 전신에 발진, 몸살이 생기고 발열 및 림프절이 커지면서 주요 장기 하나라도 침범한 흔적이 있으면 DRESS syndrome
+*Major findings in DRESS- 대략 이런 증상들이 나온다. 즉, 진단기준이다.
+조영제에 대한 mild reaction 예방을 위해선 항히스타민제 전처치를 합니다.
+⑦ 조영제 검사 전 전처치
+전처치로 risk를 줄일 순 있지만, 완전히 막을 순 없다.
+mild reaction : clorphniramine 같은 항히스타민제를 처방
+severe type : skin test 해보고 양성이면 steroid와 항히스타민제를 사용
+delayed reaction도 발생할 수 있기 때문에 모니터링 하는 것도 중요
+2020 나용섭 교수님 문제입니다.
+감기약 복용 후 위와 같은 증상이 나타난 것으로 보아 NSAIDs로 인한 hypersensitivity입니다.
+Aspirin/NSAIDs는 COX-1&COX-2 모두 억제하므로 LT가 증가하면서 알레르기 반응이 일어납니다.
+따라서 위와 같이 COX-1을 inhibition하는 약제들에 부작용이 있는 환자들에게는 COX-2만 selective하게 억제하는 COX-2 inhibitor인 Celecoxib과 같은 약물이 안전하게 사용할 수 있는 약제입니다.
+3. NSAIDs
+1)Hypersensitivity reaction
+- NERD: aspirin, NSAID에 의해 천식 악화가 일어나는 것, immediate, multi-drug이 특징이다.
+- NECD: cutaneous하게 발생하는 것, multi-drug induced
+- SNIUAA: single drug induced
+- NERD / NECD / MNSAID-UA (대부분) : COX-1 inhibition 과정에 의해 발생
+- Single NSAID에 대해서만 과민반응 : IgE or T cell mediated allergy 나타낼 수 있다.
+(2) pseudoallergy
+- NSAID로 인한 allergy reaction 대부분은 pseudoallergy이다.
+Shock after radiocontrast media도 pseudoallergy 이다.
+임상 표현형은 anaphylaxis나 urticaria같이 Type 1 IgE relative hypersensitivity로 보이지만, pathway에 차이가 있다.
+한 가지 약에 allergy가 있으면 IgE allergy, 여러 약에 allergy가 있으면 Pseudoallergy
+(3) 기전
+Aspirin/NSAIDs는 COX-1(Physiologic stimuli) & COX-2(Inflammatory stimuli) 모두 억제
+Arachidonic acid가 PG로 진행을 못하게 하면, LT(Leukotriene) 쪽으로 진행한다.
+LT가 증가하면서 여러 알레르기 반응이 나타난다.
+→ Anaphylaxis나 angioedema 초래 가능/vascular permeability 증가/bronchospasm/소양감 유발
+(4) Classification of NSAIDs
+- NSAID는 다양한 그룹을 가지고 있어서, 여러 그룹에 동시에 민감성을 가질 수 있다.
+특징적으로 aspirin에 민감성을 가지면 대부분의 다른 그룹에도 가지고 있다.
+- COX를 차단하는 약제들에서는 알레르기 반응이 나타날 수 있다.
+- 대부분 multiple hypersenstivity를 갖고 있어서 여러 약제에서 과민반응이 나타날 수 있다.
+- multiple hypersensitivity : 2개 이상의 계열에서 과민반응이 생기는 것을 의미
+- 진통소염제를 사용하기 위해서 안전한 약제를 찾는 검사가 필요하다.
+aspirin, acetaminophen, arilpropionic acid, enolic acid 언급하셨습니다.
+* 환자의 증상에 따른 약제 선택
+(올해는 설명을 하지 않고 넘어가셨으나, 22년도 출제된 부분이니 한번 읽어 보시길 바랍니다)
+- airway 침범하는 NERD의 경우 급격한 천식 악화 등이 일어나므로 skin test 권장하지 않음
+- single group에 history가 있는 경우에서만 skin test 사용
+* Celecoxib 21Pま21ま22Pま22ま 23검) 33page 증례에서 언급하십니다.
+COX-2 inhibitor
+aspirin, acetaminophen, NSAID같이 COX-1을 inhibition 하는 약제들에 부작용이 있는 환자들이 가장 안전하게 사용할 수 있는 약제이다. 22Pま
+- 대체안이 없을 경우 Drug provocation test
+8. 54세 여자가 관절통으로 아스피린을 복용한 후 전신 두드러기, 의식소실이 있어서 응급실에 왔다.
+혈압은 70/50 mmHg 이었다. 향후 곤절통증을 완화시키기 위해 다음중 가장 안전하게 사용할수 있는 약제는?
+① mefenamic acid
+② acetaminophen
+③ salsalate
+④ piroxicam
+⑤ celecoxib
+26
+50세 남자가 고혈압으로 Valsartan을 복용 중이었다. 3주전 통풍 진단받아 allopurinol을 복용하였다. 1주 전 피로감과 몸살기운, 발열이 있었고 3일전 두드러기, 부종이 있어 동네 의원에서 acetaminophen, amoxicillin/clavulanate, cetirizine 복용했으나 발열이 지속되어 응급실에 내원하였다. 원인 약제는?
+혈압 100/60 맥박 100회/분 체온 38도
+혈액: 백혈구 12000 (호산구 10.3%)
+AST/ALT : 120/101 IU/L (정상<40) ALP 상승 CRP상승
+① Valsartan
+② Allopurinol
+③ Acetaminophen
+④ Amoxicillin/clavulanate
+⑤ Levocetrizine
+답: ②
+약물 복용 후 나타난 두드러기, 부종, 발열, 호산구 증가, 간수치 상승을 바탕으로 DRESS sydrome일 것이라 생각할 수 있습니다. DRESS syndrome의 원인 약제는 carbamazepine, phenytoin, lamotrigine, allopurinol, dapson 등이 있습니다. 환자가 복용한 약물 중 이에 해당하는 것은 allopurinol입니다.
+(6) DRESS syndrome 21ま22ま
+<증례>
+• 24세 여자,
+• 2일 전 발생한 전신의 피부발진을 주소로 내원
+• 동반증상/증후: 발열, 안면부 부종, 경부 림프절종대
+• 환자는 식이장애로 외부병원에서 최근 2주간 lamotrigine 복용해 옴
+• 검사실 검사 소견
+- CBC: 9370-14.0-187k (seg 84.4%, eos: 1.6%) (admission)
+9840-11.7-167k (seg 45%, eos 7%, atypical lympho 9%) (HD7)
+18140-12.5-224k (seg 32%, eos 17%, atypical lympho 8%) (HD12)
+- AST/ALT: 158/129
+- CRP: 10.17
+- EBV VCA IgM(-), measle IgM(-), CMV IgM(-), mump IgM(-)
+->호산구 증가
+->hepatitis 소견 (AST/ALT ↑)
+• Drug Rash with Eosinophilia and Systemic Symptoms
+• Drug-induced delayed multi-organ hypersensitivity syndrome(DIDMOHS)
+유발 원인 : carbamazepine, phenytoin, lamotrigine, allopurinol, dapsone, sulfasalazine, cotrimoxazole (SMX), minocycline, vancomycin, abacavir
+widespread cutaneous eruption mobilliform rash가 얼굴, 등, 팔, 다리에까지 나타남
+전신 증상 (1개 이상 장기 침범-간이면 간수치, 신장이면 크레아틴 수치 증가,심하면 심장까지) : 림프절종대, 발열, 폐렴, pericarditis, 신장염
+eosinophil ↑
+DRESS는 type IV hypersensitivity와 관련되어 있고, 환자가 symptom onset이 적어도 10일 이상 걸려 진단하기 어려움
+⇒ 약 사용 2-6주 후 eosinophil이 증가하면서 전신에 발진, 몸살이 생기고 발열 및 림프절이 커지면서 주요 장기 하나라도 침범한 흔적이 있으면 DRESS syndrome
+* Major findings in DRESS- 대략 이런 증상들이 나온다. 즉, 진단기준이다.
+23검) lymphadenopathy, fever, 몸살, 다양한 systemic involvement(특히 hepatitis, pericarditis, renal failure까지)있어 치사율이 10%에 달하는 심각한 allergy reaction이다. 혈액학적으로 eosinophilia와 원인모를 infection이 있으며 감염이나 염증이 없어도 CRP수치가 증가하는 것이 특징이다. 2주이상의 약물 history talking이 필요하다.
+<20 기출>
+59
+48세 여자가 다리 사이 피부 발진으로 왔다. 체온은 38.5도였다. 1개월 전부터 통풍 치료로 인해 carbamazepine 복용했다고 한다. 혈압 110/80 심박 80회/분 체온 38.5도였다. 검사 상 소견이 다음과 같을 때 진단은?
+혈액 : 백혈구 9370 (중성구 40% 림프구 30% 호산구 30%), AST/ALT 445/491
+① Exfoliative dermatitis
+② Stevens Johnson 증후군
+③ Henoch Schonlein purpura
+④ DRESS
+⑤ Acute maculopapular eruption
+<19 기출>
+62
+45세 남자가 7일간 지속되는 고열과 전신 발진으로 응급실을 방문하였다. 발진이 체간부 전체와 사지에 퍼져있었다. 환자는 2달 전부터 통풍에 대해 Allopurinol을 사용하고 있었으며, 2주 전부터 아스피린을 복용하고 있었다. 10일 전 결핵으로 진단받고 HERZ 4제 요법을 시작했다. 눈 주위를 비롯한 안면이 많이 부어 있었으며, 입안 점막의 미란이 관찰되었다. 체온은 39℃, WBC 10,800/mm3 (Segment 41%, Lymphocyte 28%, Eosinophil 27%)였고, ALT 380 IU/L였다. 환자는 만성신부전으로 진단받고 신장내과에서 경과 관찰 중이었다. 이 환자의 진단은?
+보기 미복원
+답 : DRESS syndrome
+<19 기출> # 18 기출 동일
+56
+27세 여자가 폐결핵 진단을 받고 1달 전부터 isoniazid, rifampin, ethambutol, pyrazinamide 복용 중으로 최근 4일 전부터 발생한 전신 피부발진, 무기력감, 38도 이상의 발열로 왔다. 내원 시 체온은 38.6℃ 이었고 혈액 검사는 다음과 같다. 내원 시 피부 병변 사진이다. 진단은?
+[검사 소견]
+WBC : 8,800/mm3 (eosinophil 27%)
+Hb : 11.8g/dL, Platelet : 284,000/mm3
+LDH : 612 IU/L (정상 270~500)
+AST/ALT : 151/357 IU/L, BUN/Cr 27/1.08 mg/dL
+① 고정약진
+② 다형홍반
+③ 스티븐존슨
+④ 중독성 표피 괴사융해증
+⑤ 약물과민증후군
+답 : ⑤
+<17-3Q 기출>
+17. 27세 여자가 폐결핵 진단을 받고 1달 전부터 isoniazid, rifampin, ethambutol, pyrazinamide 복용 중으로 최근 4일 전부터 발생한 전신 피부발진, 무기력감, 38도 이상의 발열로 왔다. 내원 시 체온은 38.6℃ 이었고 혈액 검사는 다음과 같다. 내원 시 피부 병변 사진이다. 진단은?
+WBC : 8,800/mm3 (eosinophil 27%)
+Hb : 11.8g/dL, Platelet : 284,000/mm3
+LDH : 612 IU/L (정상 270~500)
+AST/ALT : 151/357 IU/L,
+BUN/Cr 27/1.08 mg/dL
+① 약물과민반응증후군
+② 급성전신발진성농포증
+③ 중독성표피괴사융해증
+④ 박탈성피부염
+⑤ 혈관성자반증 정답 : ① 약물과민반응증후군
+53
+55세 남자가 방사선 조영제를 이용한 가슴 컴퓨터 단층 촬영술 후 현기증이 나면서 전신 두드러기와 호흡곤란이 발생하였다. 혈압 80/50mmHg, 호흡수 32회/분, 맥박 130회/분, 체온 36.2도 이다. 발생기전에 관여하는 주요세포는?
+① 호산구
+② 호중구
+③ B 림프구
+④ T 림프구
+⑤ 비만세포
+답: ⑤
+방사선 조영제와 관련된 anaphylactoid reaction에 관한 문제입니다. 이것은 pseudoallergy 반응이며 약물이 직접 mast cell을 자극하는 Ig E mediated 반응입니다.
+23년도 알레류마 11번 <약물알레르기> 학습부
+4. Contrast media hypersensitivity: Anaphylactoid reaction
+- Contrast media 사용량이 늘어나고 있다. 예측하기 어렵기 때문에 조심해야 한다.
+- pseudoallergy
+1) 조영제 종류(이온성/비이온성)
+이온성일수록 삼투성 및 화학적 독성이 높아서 신장 및 심장 등에 직접적인 독성 효과를 유발하고, 직접적으로 mast cell을 자극한다.
+- Osmolarity ↑ ∝ 부작용 ↑
+- 요즘은 부작용이 덜한 비이온성 저삼투성 조영제 사용한다. (주사 통증은 더 심하다)
+- ionic (독성 큼) 보다는 non-ionic RCM이 좋다.
+- High-osmolar 보다는 Low-osmolar RCM이 좋다.
+2) pathophysiology of RCM reactions
+- 옛날 개념: Direct activation of mast cell
+-> pseudoallergy
+: 처음 사용할 때도 생길 수 있다. 22ま
+: 주된 기전. 약물 자체가 mast cell receptor에 직접적으로
+작용한다. 일부는 hypersensitivity와 연관
+- recent concept: IgE-mediated reaction (Type I hypersensitivity) 기전으로 인해 RCM(radiographic contrast media) 과민반응이 나타나는 것이 발견됨
+22기출
+<20 기출>
+55
+65세 환자가 이전 조영제 컴퓨터단층촬영술에서 두드러기와 혈압저하를 보였다. 치료로 올바른것은?
+① LTRA
+② 조영제 저용량투여
+③ 항히스타민제와 전신 코르티코스테로이드로 전처치
+④ 조영제 탈감작
+⑤ 조영제 감소
+9. 65세 여자가 폐결절이 의심되어 조영제를 사용한 흉부 방사선 컴퓨터 단층 촬영이 예정이다. 환자 과거력 상 3년전 조영제 사용 후 실신 및 호흡곤란의 과거력이 있었다. 이 환자에게 조영제를 사용해야 하는 경우 꼭 팔요한 전처치가 아닌 것은?
+① 조영제 사용 1시간 전 에페네프린 피하 주사
+② 조영제 사용 1시간 전 전신 스테로이드 투여
+③ 조영제 사용 1시간 전 H1-항히스타민제 투여
+④ 조영제 사용 1시간 전 H2-항히스타민제 투여
+⑤ 조영제 사용 1시간 전 beta2-항진제 투여
+에피네프린은 아낙필락시스 응급시 투여.
+11. 조영제에 대하여 과민반응을 보였던 환자가 다시 조영제를 사용해야 하는 경우 과민반응을 줄이거나
+예방하기 위한 처치로 적절하지 않은 것은?
+① 되도록 고삼투압을 가진 주영제로 대처하여 사용한다
+② Diphenhydramine 과 같은 H1-antagonist를 전처치한다
+③ Ranitidine과 같은 H2-antagonist를 전처치한다
+④ 전신 스테로이드를 조영제 사용 전 경구 투여한다
+⑤ 호흡곤란의 경혐이 있었던 경우에는 속효성 기관지확장제를 조영제 투여 직전 흡입한다.
+비이온성 저삼투압성 조영제 쓴다.
+(08) 방사선 조영제를 사용 후 전신 아나필락시스양 반응을 경험하였던 과거력이 있는 환자에게 다시 방사선 조영제를 사용해야 하는 경우 전 처치로 꼭 필요한 약제들의 조합을 고르시오.
+가. H1-antagonist
+나. H2-antagonist
+다. Systemic steroid
+라. Theophylline
+① 가, 나, 다
+② 가, 다
+③ 나, 라
+④ 라
+⑤ 가, 나, 다, 라
+답:5ー＞２번(17년도 기준)
+※ 해설 : Premedication - Anti-Histamine(가, 나) / Prednisone(다) / β-Agonist(라)
+이지만, 꼭! 필요한 약제는 H1-antagonist, systemic steroid라고 수업시간에 강조하셨습니다.
+22기출
+37
+72세 남자가 1개월 전 결핵을 진단 받고 HERZ로 표준 약물로 치료를 시작하였다. 최근 3-4일 전부터 전신발진, 무기력감, 38도 이상 발열이 발생하여 입원하였다.
+다음 중 진단으로 오른 것은?
+체온 38.8도
+WBC 8800 (Eosinophil % 27.00)
+AST/ALT 151/357 U/L, BUN/Cr 27.7/1.08 mg/dL
+① DRESS syndrome
+② Erythema multiforme
+③ Steven-Johnson syndrome
+④ Toxic epidermal necrolysis
+⑤ Acute generlized exanthematous pustulosis
+답: ①
+문도식P - 약물알레르기
+자주 나오는 주제입니다.
+1) 임상증상 : 3-4일전부터의 전신발진, 38도 이상의 발열, 1개월 전부터 항결핵 약 복용
+2) LAB : 호산구 증가, hepatitis 소견(AST/ALT 증가)
+1),2)로 보았을 때, DRESS syndrome임을 알 수 있습니다.
+→ 약 사용 2-6주 후 eosinophil이 증가하면서 전신에 발진이 생기고 발열 및 림프절이 커지면서 주요 장기 하나라도 침범한 흔적(hepatitis)이 있으면 진단 가능
+(6) DRESS syndrome 21ま
+<증례>
+• 24세 여자,
+• 2일 전 발생한 전신의 피부발진을 주소로 내원
+• 동반증상/증후: 발열, 안면부 부종, 경부 림프절종대
+• 환자는 식이장애로 외부병원에서 최근 2주간 lamotrigine 복용해 옴
+• 검사실 검사 소견
+- CBC: 9370-14.0-187k (seg 84.4%, eos: 1.6%) (admission)
+9840-11.7-167k (seg 45%, eos 7%, atypical lympho 9%) (HD7)
+18140-12.5-224k (seg 32%, eos 17%, atypical lympho 8%) (HD12)
+- AST/ALT: 158/129
+- CRP: 10.17
+- EBV VCA IgM(-), measle IgM(-), CMV IgM(-), mump IgM(-)
+->호산구 증가
+->hepatitis 소견 (AST/ALT ↑)
+• Drug Rash with Eosinophilia and Systemic Symptoms
+• Drug-induced delayed multi-organ hypersensitivity syndrome(DIDMOHS)
+유발 원인 : carbamazepine, phenytoin, lamotrigine, allopurinol, dapsone, sulfasalazine, cotrimoxazole (SMX), minocycline, vancomycin, abacavir
+widespread cutaneous eruption mobilliform rash가 얼굴, 등, 팔, 다리에까지 나타남
+전신 증상 (1개 이상 장기 침범-간이면 간수치, 신장이면 크레아틴 수치 증가,심하면 심장까지) : 림프절종대, 발열, 폐렴, pericarditis, 신장염
+eosinophil ↑
+⇒ 약 사용 2-6주 후 eosinophil이 증가하면서 전신에 발진이 생기고 발열 및 림프절이 커지면서 주요 장기 하나라도 침범한 흔적이 있으면 DRESS syndrome
+*Major findings in DRESS- 대략 이런 증상들이 나온다. 즉, 진단기준이다.
+<20 기출>
+59
+48세 여자가 다리 사이 피부 발진으로 왔다. 체온은 38.5도였다. 1개월 전부터 통풍 치료로 인해 carbamazepine 복용했다고 한다. 혈압 110/80 심박 80회/분 체온 38.5도였다. 검사 상 소견이 다음과 같을 때 진단은?
+혈액 : 백혈구 9370 (중성구 40% 림프구 30% 호산구 30%), AST/ALT 445/491
+① Exfoliative dermatitis
+② Stevens Johnson 증후군
+③ Henoch Schonlein purpura
+④ DRESS
+⑤ Acute maculopapular eruption
+<19 기출>
+62
+45세 남자가 7일간 지속되는 고열과 전신 발진으로 응급실을 방문하였다. 발진이 체간부 전체와 사지에 퍼져있었다. 환자는 2달 전부터 통풍에 대해 Allopurinol을 사용하고 있었으며, 2주 전부터 아스피린을 복용하고 있었다. 10일 전 결핵으로 진단받고 HERZ 4제 요법을 시작했다. 눈 주위를 비롯한 안면이 많이 부어 있었으며, 입안 점막의 미란이 관찰되었다. 체온은 39℃, WBC 10,800/mm3 (Segment 41%, Lymphocyte 28%, Eosinophil 27%)였고, ALT 380 IU/L였다. 환자는 만성신부전으로 진단받고 신장내과에서 경과 관찰 중이었다. 이 환자의 진단은?
+보기 미복원
+답 : DRESS syndrome
+<19 기출> # 18 기출 동일
+56
+27세 여자가 폐결핵 진단을 받고 1달 전부터 isoniazid, rifampin, ethambutol, pyrazinamide 복용 중으로 최근 4일 전부터 발생한 전신 피부발진, 무기력감, 38도 이상의 발열로 왔다. 내원 시 체온은 38.6℃ 이었고 혈액 검사는 다음과 같다. 내원 시 피부 병변 사진이다. 진단은?
+[검사 소견]
+WBC : 8,800/mm3 (eosinophil 27%)
+Hb : 11.8g/dL, Platelet : 284,000/mm3
+LDH : 612 IU/L (정상 270~500)
+AST/ALT : 151/357 IU/L, BUN/Cr 27/1.08 mg/dL
+① 고정약진
+② 다형홍반
+③ 스티븐존슨
+④ 중독성 표피 괴사융해증
+⑤ 약물과민증후군
+답 : ⑤
+<17-3Q 기출>
+17. 27세 여자가 폐결핵 진단을 받고 1달 전부터 isoniazid, rifampin, ethambutol, pyrazinamide 복용 중으로 최근 4일 전부터 발생한 전신 피부발진, 무기력감, 38도 이상의 발열로 왔다. 내원 시 체온은 38.6℃ 이었고 혈액 검사는 다음과 같다. 내원 시 피부 병변 사진이다. 진단은?
+WBC : 8,800/mm3 (eosinophil 27%)
+Hb : 11.8g/dL, Platelet : 284,000/mm3
+LDH : 612 IU/L (정상 270~500)
+AST/ALT : 151/357 IU/L,
+BUN/Cr 27/1.08 mg/dL
+① 약물과민반응증후군
+② 급성전신발진성농포증
+③ 중독성표피괴사융해증
+④ 박탈성피부염
+⑤ 혈관성자반증 정답 : ① 약물과민반응증후군
+38
+54세 남자가 조영 중강 CT 직후 혈압 저하 소견을 보이며 의식 소실되면서 심정지가 발생하여 심폐소생 술 후 심정지에서 회복되어 중환자실로 이실하였다.
+이 환자의 대한 설명 중 옳은 것은?
+① 예방적 처치를 한다면 재발하지 않는다.
+② 퇴원 후 자가 에피네프린 소지가 필요하다.
+③ 조영제 투여 전 피부반응 검사를 했어야 했다.
+④ 추후 CT 촬영 시 항히스타민제와 스테로이드를 예방적으로 사용한다.
+⑤ 과거력에 조영제 노출 가능성이 높으며, 첫 노출에는 발생하지 않는다.
+답: ④
+문도식P - 약물알레르기
+21년도와 동일하게 출제된 문제입니다.
+조영증강 CT 직후 이상증세로 보아 Contrast media hypersensitivity임을 알 수 있습니다.
+조영제 과민반응 시 steroid, 항히스타민제, hydration의 전처치를 할 수 있으나, 완벽히 예방할 수 없음을 환자에게 설명해야 합니다.
+4. Contrast media hypersensitivity: Anaphylactoid reaction
+-Contrast media 사용량이 늘어나고 있다. 예측하기 어렵기 때문에 조심해야 한다.
+-pseudoallergy
+1) 조영제 종류( 이온성/비이온성)
+이온성일수록 삼투성 및 화학적 독성이 높아서 신장 및 심장 등에 직접적인 독성 효과를 유발하고, 직접적으로 mast cell을 자극한다.
+- Osmolarity ↑ ∝ 부작용 ↑
+- 요즘은 부작용이 덜한 비이온성 저삼투성 조영제 사용한다. (주사 통증은 더 심하다)
+- ionic (독성 큼) 보다는 non-ionic RCM이 좋다.
+- High-osmolar 보다는 Low-osmolar RCM이 좋다.
+2) pathophysiology of RCM reactions
+- 옛날 개념: Direct activation of mast cell
+-> pseudoallergy
+: 처음 사용할 때도 생길 수 있다.
+: 주된 기전. 약물 자체가 mast cell receptor에 직접적으
