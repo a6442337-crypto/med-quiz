@@ -16,6 +16,7 @@ MODE = {'repeat': '반복 출제', 'minor': '소폭 변형', 'major': '대폭 �
 LV = {'minor': '소폭', 'major': '대폭'}
 e = html.escape
 BIG = set()
+FINAL25 = False  # meta.final25 → 25 학습부가 최종 자료인 강의(올해 새 학습부가 나오지 않음)
 RESOLVED = False  # meta.answer_basis == '교과서' → 미검증 문항도 복원 답이 아니라 교과서로 다시 푼 답
 
 
@@ -59,7 +60,7 @@ def q_html(n, x, by_id, band=''):
     elif x.get('vb') == '초안':
         extra += '<div class="src">초안으로 검증됨 · 검안본이 올라오면 다시 확인합니다.</div>'
     elif x.get('vb') == '25학습부':
-        extra += '<div class="src">올해(26) 학습부가 없어 2025 학습부 기준으로 검증함</div>'
+        extra += '<div class="src">' + ('올해 새 학습부에 없는 내용이라 최종 자료인 2025 학습부로 검증함' if FINAL25 else '올해(26) 학습부가 없어 2025 학습부 기준으로 검증함') + '</div>'
     elif x.get('vb') == '강의안':
         extra += '<div class="src">26 학습부가 나오지 않는 강의라 올해(2026) 강의안으로 검증함</div>'
     elif x.get('vb') == '피드백':
@@ -79,10 +80,11 @@ def q_html(n, x, by_id, band=''):
 
 
 def render(slug):
-    global RESOLVED, BIG
+    global RESOLVED, BIG, FINAL25
     meta, qs = load_subject(slug)
     BIG = set(meta.get('pdf_big', []))
     RESOLVED = meta.get('answer_basis') == '교과서'
+    FINAL25 = bool(meta.get('final25'))
     for x in qs:
         x['_slug'] = slug
     by_id = {x['id']: x for x in qs}
@@ -99,11 +101,12 @@ def render(slug):
                    for c in meta['ch'])
     notes = ''.join(f'<li>{n}</li>' for n in meta.get('notes', []))
     out = [f'<h1>{e(meta["title"])}</h1><div class="sub">{e(sub)}</div>']
-    label, vc = verify_status(qs)
+    label, vc = verify_status(qs, meta.get('final25'))
     if label != '미검증':
         lv = {'검안 검증': ' 모든 문항을 <b>검안</b>으로 검증했습니다.' + (f" 다만 강의 자료에 근거가 없는 {vc['교과서']}문항은 교과서·진료지침으로 확인했습니다(문항마다 표시)." if vc.get('교과서') else ''),
               '초안 검증': f" <b>초안으로 검증됨</b>(초안 {vc['초안']} · 검안 {vc['검안']}문항) — 검안본이 올라오면 다시 확인해 새 판을 올립니다.",
               '25 학습부 검증': f" 올해(26) 학습부가 없는 강의는 <b>2025년 학습부</b> 기준으로 검증했습니다(26 검안 {vc['검안']} · 25 학습부 {vc['25학습부']}문항, 문항마다 표시).",
+              '검증 완료': f" 모든 문항의 검증을 마쳤습니다(26 검안 {vc['검안']} · 25 학습부 {vc['25학습부']}" + (f" · 교과서 {vc['교과서']}" if vc.get('교과서') else '') + f"문항, 문항마다 표시). {meta.get('final25', '')}",
               '일부 검증': f" <b>일부 검증</b> — 검안 {vc['검안']} · 초안 {vc['초안']} · 미검증 {vc['미검증']}문항(문항마다 표시). 강의 자료가 올라오는 대로 새 판을 올립니다.",
               '검증': ''}[label]
         if vc.get('강의안'):

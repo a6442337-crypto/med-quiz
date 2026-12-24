@@ -174,11 +174,18 @@
      "src": "26 학습부 12번(검안) · 심혈관계 영상의학 I"
     },
     {
-     "title": "심혈관계 영상의학 Ⅱ — 관상동맥 CT(CCTA)의 적응증과 준비",
+     "title": "심혈관계 영상의학 Ⅱ — 선천성 심질환의 분절 분석과 CT",
+     "html": "summary/leeje-chd.html",
+     "img": "summary/leeje-chd.jpg",
+     "pdf": "summary/leeje-chd.pdf",
+     "src": "26 학습부 13번(검안) · 심혈관계 영상의학 II"
+    },
+    {
+     "title": "심혈관계 영상의학 Ⅱ — 관상동맥의 해부와 CT(CCTA)",
      "html": "summary/leeje-ccta.html",
      "img": "summary/leeje-ccta.jpg",
      "pdf": "summary/leeje-ccta.pdf",
-     "src": "25 학습부 13번(25 검안) · 영상의학 II"
+     "src": "26 학습부 13번(검안) · 심혈관계 영상의학 II (일부 25 학습부)"
     },
     {
      "title": "심혈관계 영상의학 Ⅲ — CAD-RADS, 대동맥 박리·벽내혈종·동맥류",

@@ -1,7 +1,7 @@
 {
  "status": "done",
  "verified": true,
- "level": "초안",
+ "level": "검안",
  "years": [
   2026,
   2025,
@@ -12,5 +12,5 @@
  "missing_years": [
   2024
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-24"
 }
