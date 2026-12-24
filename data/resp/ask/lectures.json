@@ -1,0 +1,100 @@
+[
+ {
+  "lec": 1,
+  "title": "폐결핵",
+  "prof": "정은지",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "늑막질환의 외과적 처치",
+  "prof": "서홍주",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "천식·기계환기",
+  "prof": "문도식",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "호흡기 생리와 검사법",
+  "prof": "윤성호",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "상기도질환",
+  "prof": "최지윤",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 9,
+  "title": "만성폐쇄성폐질환",
+  "prof": "윤성호",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "폐종양",
+  "prof": "윤성호",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "소아 호흡기질환 1",
+  "prof": "양은석",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 13,
+  "title": "폐혈관질환",
+  "prof": "문도식",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "종격동 및 흉벽질환",
+  "prof": "이석기",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "호흡기 영상진단 2",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "간질성 폐질환",
+  "prof": "나용섭",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "호흡곤란",
+  "prof": "윤성호",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "인후두질환",
+  "prof": "도남용",
+  "ver": "검안",
+  "file": "lec18.txt"
+ }
+]

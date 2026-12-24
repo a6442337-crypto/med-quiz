@@ -361,12 +361,12 @@ function study(){
 }
 
 /* ── 문항 공통 ── */
-function baseTag(x){const b=byId[x.base];return b?`원본 ${b.keys.map(k=>`20${k.slice(0,2)} #${k.slice(3).replace('-1','')}`).join(', ')}`:(x.N||'')}
+function baseTag(x){const b=byId[x.base];return b?`원본 ${b.keys.map(k=>`20${k.slice(0,2)} #${k.slice(3).replace(/(\d)-1$/,'$1')}`).join(', ')}`:(x.N||'')}
 /* 검증 표시: ok=false → 미검증, vb='초안'|'검안' → 그 자료로 검증, vb='교과서' → 강의 근거 없어 교과서·진료지침으로 확인, vb 없음(옛 데이터) → 검증 */
 const VL=x=>x.ok===false?'미검증':(x.vb==='교과서'?'교과서로 확인함':x.vb==='피드백'?'문제 피드백 강의로 확인함':(x.vb==='25학습부'?'2025 학습부로 검증됨':(x.vb?x.vb+'으로 검증됨':'검증됨')));
 function tags(x){const u=`<span class="${x.ok===false?'u':(x.vb==='초안'||x.vb==='25학습부'?'k1':'k2')}">${x.ok===false?'미검증':(x.vb==='교과서'?'교과서 확인':x.vb==='피드백'?'피드백 강의 확인':(x.vb==='25학습부'?'25 학습부 검증':(x.vb?x.vb+' 검증':'검증')))}</span>`;
  if(x.v)return `<span class="v">${x.fa?'형성평가':x.pred?(isS(x)?'예상 주관식':'예상 문제'):'변형'+(x.lv?' · '+(LVL[x.lv]||x.lv):'')}</span>${u}<span class="g">${esc(x.dyn?x.N:baseTag(x))}</span>`;
- return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace('-1','')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+(isM(x)?'<span class="s">복수 정답</span>':'')+(isLow(x)?`<span class="lo" title="${esc(x.low.map(k=>`20${k.slice(0,2)} #${k.slice(3)}`).join(', '))}">정답률 낮음</span>`:'')+u+`<span class="g">${esc(x.g)}</span>`}
+ return x.keys.map(k=>`<span class="y">20${k.slice(0,2)} #${k.slice(3).replace(/(\d)-1$/,'$1')}</span>`).join('')+(isS(x)?'<span class="s">주관식</span>':'')+(isM(x)?'<span class="s">복수 정답</span>':'')+(isLow(x)?`<span class="lo" title="${esc(x.low.map(k=>`20${k.slice(0,2)} #${k.slice(3)}`).join(', '))}">정답률 낮음</span>`:'')+u+`<span class="g">${esc(x.g)}</span>`}
 const H=x=>hist[x.id]||[0,0];
 function rec(x,ok){const h=H(x);hist[x.id]=[h[0]+1,h[1]+(ok?1:0)];LS.set('hist',hist)}
 function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('wrong_dyn',wdyn)}else{if(ok)wrong.delete(x.id);else wrong.add(x.id);LS.set('wrong',[...wrong])}}

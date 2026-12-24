@@ -21,7 +21,7 @@ RESOLVED = False  # meta.answer_basis == '교과서' → 미검증 문항도 복
 
 
 def ytag(k):
-    return f'<span class="tag">20{k[:2]} #{k[3:].replace("-1", "")}</span>'
+    return f'<span class="tag">20{k[:2]} #{re.sub(r"(?<=\d)-1$", "", k[3:])}</span>'
 
 
 def q_html(n, x, by_id, band=''):
@@ -30,7 +30,7 @@ def q_html(n, x, by_id, band=''):
         b = by_id.get(x.get('base'))
         tags += '<span class="tag v">형성평가</span>' if x.get('fa') else f'<span class="tag v">{"예상 주관식" if x.get("t") == "s" else "예상 문제"}</span>' if x.get('pred') else f'<span class="tag v">변형 · {LV.get(x.get("lv"), "")}</span>'
         if b:
-            tags += '<span class="tag o">원본 ' + ', '.join(f'20{k[:2]} #{k[3:].replace("-1", "")}' for k in b['keys']) + '</span>'
+            tags += '<span class="tag o">원본 ' + ', '.join(f'20{k[:2]} #{re.sub(r"(?<=\d)-1$", "", k[3:])}' for k in b['keys']) + '</span>'
     else:
         tags += ''.join(ytag(k) for k in x['keys'])
     if x.get('ok') is False:
