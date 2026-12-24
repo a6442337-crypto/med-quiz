@@ -1,0 +1,2275 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "26-01": {
+   "r": [
+    "kim-peds-rheum#소수관절형 ⭐"
+   ]
+  },
+  "25-56": {
+   "r": [
+    "kim-peds-rheum#전신형 ⭐",
+    "kim-peds-rheum#치료 순서 ⭐"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "kim-peds-rheum#전신형 ⭐"
+   ]
+  },
+  "20-76": {
+   "r": [
+    "kim-peds-rheum#전신형 ⭐",
+    "kim-peds-rheum#치료 순서 ⭐"
+   ]
+  },
+  "26-02": {
+   "r": [
+    "kim-peds-rheum#IVIG 뒤 예방접종 ⭐"
+   ]
+  },
+  "26-73": {
+   "r": [
+    "kim-peds-rheum#진단기준 ⭐"
+   ]
+  },
+  "25-55": {
+   "r": [
+    "kim-peds-rheum#경과 그래프 ⭐"
+   ]
+  },
+  "25-57": {
+   "r": [
+    "kim-peds-rheum#진단기준 ⭐"
+   ]
+  },
+  "23-63": {
+   "r": [
+    "kim-peds-rheum#합병증과 예후인자 ⭐"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "kim-peds-rheum#진단기준 ⭐",
+    "kim-peds-rheum#가와사키병 치료 ⭐"
+   ]
+  },
+  "21-77": {
+   "r": [
+    "kim-peds-rheum#경과 그래프 ⭐"
+   ]
+  },
+  "21-78": {
+   "r": [
+    "kim-peds-rheum#합병증과 예후인자 ⭐"
+   ]
+  },
+  "20-75": {
+   "r": [
+    "kim-peds-rheum#경과 그래프 ⭐"
+   ]
+  },
+  "26-03": {
+   "r": [
+    "kim-peds-rheum#HSP 진단 ⭐",
+    "kim-peds-rheum#HSP 치료 ⭐"
+   ]
+  },
+  "23-65": {
+   "r": [
+    "kim-peds-rheum#HSP 치료 ⭐"
+   ]
+  },
+  "20-77": {
+   "r": [
+    "kim-peds-rheum#HSP 치료 ⭐"
+   ]
+  },
+  "23-64": {
+   "r": [
+    "kim-peds-rheum#소아 피부근염 ⭐"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "26-58": {
+   "r": [
+    "moon-allergy-reaction#비아토피성 2형 염증"
+   ]
+  },
+  "26-85": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "25-47": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "25-60": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "25-64": {
+   "r": [
+    "moon-allergy-reaction#4형의 세부 ⭐"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "moon-allergy-reaction#4형의 세부 ⭐"
+   ]
+  },
+  "25-66": {
+   "r": [
+    "moon-allergy-reaction#2형 (항체) ⭐"
+   ]
+  },
+  "23-32": {
+   "r": [
+    "moon-allergy-reaction#3형 (면역복합체) ⭐"
+   ]
+  },
+  "23-58": {
+   "r": [
+    "moon-allergy-reaction#2형 (항체) ⭐"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "23-62": {
+   "r": [
+    "moon-allergy-reaction#4형 (T세포) ⭐"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "moon-allergy-reaction#2형 (항체) ⭐"
+   ]
+  },
+  "21-45": {
+   "r": [
+    "moon-allergy-reaction#4형 (T세포) ⭐"
+   ]
+  },
+  "20-33": {
+   "r": [
+    "moon-allergy-reaction#첩포검사를 고르는 때 ⭐"
+   ]
+  },
+  "26-55": {
+   "r": [
+    "moon-allergy-reaction#감작과 알레르기 ⭐"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "26-60": {
+   "r": [
+    "moon-allergy-reaction#성분 항원 검사"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "25-61": {
+   "r": [
+    "moon-allergy-reaction#혈청 특이 IgE를 고르는 때 ⭐"
+   ]
+  },
+  "25-62": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "25-71": {
+   "r": [
+    "moon-allergy-reaction#1형 (IgE) ⭐"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "moon-allergy-reaction#감작과 알레르기 ⭐"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "moon-allergy-reaction#혈청 특이 IgE를 고르는 때 ⭐"
+   ]
+  },
+  "23-57": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "moon-allergy-reaction#1형 (IgE) ⭐"
+   ]
+  },
+  "22-44": {
+   "r": [
+    "moon-allergy-reaction#감작과 알레르기 ⭐"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "20-28": {
+   "r": [
+    "moon-allergy-reaction#혈청 특이 IgE를 고르는 때 ⭐"
+   ]
+  },
+  "20-46": {
+   "r": [
+    "moon-allergy-reaction#1형 (IgE) ⭐"
+   ]
+  },
+  "25-58": {
+   "r": [
+    "moon-allergy-reaction#꽃가루 달력 ⭐"
+   ]
+  },
+  "23-59": {
+   "r": [
+    "moon-allergy-reaction#꽃가루 달력 ⭐"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "moon-allergy-reaction#꽃가루 달력 ⭐"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "moon-allergy-reaction#직업성 천식"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "moon-allergy-reaction#꽃가루 달력 ⭐"
+   ]
+  },
+  "20-29": {
+   "r": [
+    "moon-allergy-reaction#꽃가루 달력 ⭐"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "moon-treatment-food#omalizumab(항IgE) ⭐"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "moon-treatment-food#면역 지표의 변화 ⭐"
+   ]
+  },
+  "25-63": {
+   "r": [
+    "moon-treatment-food#대상과 금기 ⭐"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "moon-treatment-food#면역 지표의 변화 ⭐"
+   ]
+  },
+  "23-50": {
+   "r": [
+    "moon-treatment-food#항원 회피"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "moon-treatment-food#넣을 항원 고르기 ⭐"
+   ]
+  },
+  "22-25": {
+   "r": [
+    "moon-treatment-food#면역 지표의 변화 ⭐"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "moon-treatment-food#넣을 항원 고르기 ⭐"
+   ]
+  },
+  "21-44": {
+   "r": [
+    "moon-treatment-food#넣을 항원 고르기 ⭐"
+   ]
+  },
+  "21-46": {
+   "r": [
+    "moon-treatment-food#면역 지표의 변화 ⭐"
+   ]
+  },
+  "21-48": {
+   "r": [
+    "moon-treatment-food#대상과 금기 ⭐"
+   ]
+  },
+  "20-30": {
+   "r": [
+    "moon-treatment-food#넣을 항원 고르기 ⭐"
+   ]
+  },
+  "20-32": {
+   "r": [
+    "moon-treatment-food#면역 지표의 변화 ⭐"
+   ]
+  },
+  "20-34": {
+   "r": [
+    "moon-treatment-food#대상과 금기 ⭐"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "moon-treatment-food#2세대 항히스타민제 ⭐",
+    "moon-treatment-food#1세대 항히스타민제 ⭐"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "moon-treatment-food#2세대 항히스타민제 ⭐"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "moon-treatment-food#2세대 항히스타민제 ⭐"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "yang-peds-asthma#급성 악화 치료 ⭐"
+   ]
+  },
+  "22-27": {
+   "r": [
+    "moon-treatment-food#2세대 항히스타민제 ⭐"
+   ]
+  },
+  "21-49": {
+   "r": [
+    "moon-treatment-food#2세대 항히스타민제 ⭐"
+   ]
+  },
+  "21-74": {
+   "r": [
+    "moon-treatment-food#임신부의 항히스타민제"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "moon-treatment-food#예방과 관리 ⭐"
+   ]
+  },
+  "26-74": {
+   "r": [
+    "moon-treatment-food#교차감작과 교차반응 ⭐"
+   ]
+  },
+  "26-83": {
+   "r": [
+    "moon-treatment-food#확진 검사 ⭐"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "moon-treatment-food#식품 아나필락시스 치료 ⭐"
+   ]
+  },
+  "25-50": {
+   "r": [
+    "moon-treatment-food#확진 검사 ⭐"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "moon-treatment-food#alpha-gal 증후군 ⭐"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "moon-treatment-food#구강알레르기증후군 ⭐"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "moon-treatment-food#확진 검사 ⭐"
+   ]
+  },
+  "22-43": {
+   "r": [
+    "moon-treatment-food#구강알레르기증후군 ⭐"
+   ]
+  },
+  "22-45": {
+   "r": [
+    "moon-treatment-food#alpha-gal 증후군 ⭐"
+   ]
+  },
+  "21-70": {
+   "r": [
+    "moon-treatment-food#구강알레르기증후군 ⭐"
+   ]
+  },
+  "21-71": {
+   "r": [
+    "moon-treatment-food#예방과 관리 ⭐"
+   ]
+  },
+  "20-42": {
+   "r": [
+    "moon-treatment-food#구강알레르기증후군 ⭐"
+   ]
+  },
+  "20-44": {
+   "r": [
+    "moon-treatment-food#음식 의존 운동유발 아나필락시스 ⭐"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "moon-urticaria-angioedema#한랭 ⭐"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐",
+    "moon-urticaria-angioedema#자가면역 만성 두드러기 ⭐"
+   ]
+  },
+  "26-81": {
+   "r": [
+    "moon-urticaria-angioedema#활성도와 예후 ⭐"
+   ]
+  },
+  "26-82": {
+   "r": [
+    "moon-urticaria-angioedema#NSAID로 악화 ⭐"
+   ]
+  },
+  "26-84": {
+   "r": [
+    "moon-urticaria-angioedema#수인성"
+   ]
+  },
+  "26-90": {
+   "r": [
+    "moon-urticaria-angioedema#급성과 만성 ⭐"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "moon-urticaria-angioedema#콜린성 ⭐"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "moon-urticaria-angioedema#콜린성 ⭐"
+   ]
+  },
+  "22-47": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "22-48": {
+   "r": [
+    "moon-urticaria-angioedema#자가면역 만성 두드러기 ⭐"
+   ]
+  },
+  "21-51": {
+   "r": [
+    "moon-urticaria-angioedema#급성과 만성 ⭐"
+   ]
+  },
+  "21-68": {
+   "r": [
+    "moon-urticaria-angioedema#급성과 만성 ⭐"
+   ]
+  },
+  "21-73": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "20-38": {
+   "r": [
+    "moon-urticaria-angioedema#한랭 ⭐"
+   ]
+  },
+  "20-39": {
+   "r": [
+    "moon-urticaria-angioedema#피부묘기증 ⭐"
+   ]
+  },
+  "20-40": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "20-43": {
+   "r": [
+    "moon-urticaria-angioedema#만성 두드러기 치료 순서 ⭐"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "moon-urticaria-angioedema#ACE 억제제 혈관부종 ⭐"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "moon-urticaria-angioedema#시술 전 예방 ⭐"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "moon-urticaria-angioedema#유전성 혈관부종 급성 발작 치료 ⭐"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "moon-urticaria-angioedema#유형 나누기 ⭐"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "moon-urticaria-angioedema#두 가지 기전 ⭐"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "moon-urticaria-angioedema#유전성 혈관부종 급성 발작 치료 ⭐"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "moon-urticaria-angioedema#유형 나누기 ⭐"
+   ]
+  },
+  "22-46": {
+   "r": [
+    "moon-urticaria-angioedema#유전성 혈관부종 급성 발작 치료 ⭐"
+   ]
+  },
+  "21-72": {
+   "r": [
+    "moon-urticaria-angioedema#의심과 진단 ⭐"
+   ]
+  },
+  "21-75": {
+   "r": [
+    "moon-urticaria-angioedema#두 가지 기전 ⭐"
+   ]
+  },
+  "20-37": {
+   "r": [
+    "moon-urticaria-angioedema#의심과 진단 ⭐"
+   ]
+  },
+  "20-41": {
+   "r": [
+    "moon-urticaria-angioedema#의심과 진단 ⭐"
+   ]
+  },
+  "26-59": {
+   "r": [
+    "moon-drug-allergy#약물유발시험과 금기 ⭐"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "moon-drug-allergy#PEN-FAST ⭐"
+   ]
+  },
+  "26-86": {
+   "r": [
+    "moon-drug-allergy#전신마취 중 아나필락시스 ⭐"
+   ]
+  },
+  "26-87": {
+   "r": [
+    "moon-drug-allergy#곁사슬 교차반응 ⭐"
+   ]
+  },
+  "25-52": {
+   "r": [
+    "moon-drug-allergy#약물유발시험과 금기 ⭐"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "moon-drug-allergy#안전한 약 ⭐"
+   ]
+  },
+  "23-80": {
+   "r": [
+    "moon-drug-allergy#한 가지에만 반응 ⭐"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "moon-drug-allergy#안전한 약 ⭐"
+   ]
+  },
+  "22-41": {
+   "r": [
+    "moon-drug-allergy#곁사슬 교차반응 ⭐"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "moon-drug-allergy#원인 약 찾기 ⭐"
+   ]
+  },
+  "22-49": {
+   "r": [
+    "moon-drug-allergy#거짓알레르기(교차형) ⭐"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "moon-drug-allergy#안전한 약 ⭐"
+   ]
+  },
+  "21-63": {
+   "r": [
+    "moon-drug-allergy#안전한 약 ⭐"
+   ]
+  },
+  "21-64": {
+   "r": [
+    "moon-drug-allergy#곁사슬 교차반응 ⭐"
+   ]
+  },
+  "21-65": {
+   "r": [
+    "moon-drug-allergy#전신마취 중 아나필락시스 ⭐"
+   ]
+  },
+  "20-36": {
+   "r": [
+    "moon-drug-allergy#거짓알레르기(교차형) ⭐"
+   ]
+  },
+  "20-54": {
+   "r": [
+    "moon-drug-allergy#피부시험 ⭐"
+   ]
+  },
+  "20-56": {
+   "r": [
+    "moon-drug-allergy#약물유발시험과 금기 ⭐"
+   ]
+  },
+  "20-57": {
+   "r": [
+    "moon-drug-allergy#피부시험 ⭐"
+   ]
+  },
+  "20-58": {
+   "r": [
+    "moon-drug-allergy#거짓알레르기(교차형) ⭐"
+   ]
+  },
+  "26-88": {
+   "r": [
+    "moon-drug-allergy#SJS/TEN ⭐"
+   ]
+  },
+  "26-89": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "25-53": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "moon-drug-allergy#반구진 발진과 AGEP ⭐"
+   ]
+  },
+  "21-66": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "20-59": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "moon-drug-allergy#전처치 ⭐"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "moon-drug-allergy#기전 ⭐"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "moon-drug-allergy#전처치 ⭐"
+   ]
+  },
+  "21-67": {
+   "r": [
+    "moon-drug-allergy#전처치 ⭐"
+   ]
+  },
+  "20-55": {
+   "r": [
+    "moon-drug-allergy#전처치 ⭐"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "jung-anaphylaxis#혈청 tryptase ⭐"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "jung-anaphylaxis#진단기준 ⭐"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "jung-anaphylaxis#음식 의존성(FDEIA) ⭐"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "jung-anaphylaxis#원인 찾기 ⭐"
+   ]
+  },
+  "23-54": {
+   "r": [
+    "jung-anaphylaxis#혈청 tryptase ⭐"
+   ]
+  },
+  "22-51": {
+   "r": [
+    "jung-anaphylaxis#진단기준 ⭐"
+   ]
+  },
+  "21-52": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐"
+   ]
+  },
+  "26-64": {
+   "r": [
+    "kimsm-immuno-tests#전신경화증 ⭐"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "kimsm-immuno-tests#쇼그렌병 ⭐"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "kimsm-immuno-tests#류마티스 관절염 ⭐"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "kimsm-immuno-tests#류마티스 관절염 ⭐"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "kimsm-immuno-tests#SLE의 활성도 ⭐"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "kimsm-immuno-tests#류마티스 관절염 ⭐"
+   ]
+  },
+  "26-67": {
+   "r": [
+    "kimsm-immuno-tests#결과 해석 ⭐"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "kimsm-immuno-tests#특이 IgE 검사(MAST) ⭐"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "kimsm-immuno-tests#특이 IgE 검사(MAST) ⭐"
+   ]
+  },
+  "22-78": {
+   "r": [
+    "kimsm-immuno-tests#결과 해석 ⭐"
+   ]
+  },
+  "22-79": {
+   "r": [
+    "kimsm-immuno-tests#결과 해석 ⭐"
+   ]
+  },
+  "22-80": {
+   "r": [
+    "kimsm-immuno-tests#체내 검사와 체외 검사"
+   ]
+  },
+  "25-76": {
+   "r": [
+    "kimsm-immuno-tests#신속검사 ⭐"
+   ]
+  },
+  "25-80": {
+   "r": [
+    "kimsm-immuno-tests#HIV 검사"
+   ]
+  },
+  "23-31": {
+   "r": [
+    "kimsm-immuno-tests#신속검사 ⭐"
+   ]
+  },
+  "21-62": {
+   "r": [
+    "kimsm-immuno-tests#B세포 기능"
+   ]
+  },
+  "20-79": {
+   "r": [
+    "kimsm-immuno-tests#T세포 기능"
+   ]
+  },
+  "20-80": {
+   "r": [
+    "kimsm-immuno-tests#B세포 기능"
+   ]
+  },
+  "26-05": {
+   "r": [
+    "kimys-sle-aps#활성도: anti-dsDNA와 보체 ⭐"
+   ]
+  },
+  "26-06": {
+   "r": [
+    "kimys-sle-aps#belimumab ⭐",
+    "kimys-sle-aps#루푸스신염 유도 치료"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "kimys-sle-aps#고용량 스테로이드 적응증 ⭐"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "kimys-sle-aps#항체와 질환의 짝 ⭐"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "kimsm-immuno-tests#SLE의 선별과 진단 ⭐"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "kimys-sle-aps#ANA ⭐"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "kimys-sle-aps#활성도: anti-dsDNA와 보체 ⭐"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "kimys-sle-aps#고용량 스테로이드 적응증 ⭐"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "kimsm-immuno-tests#SLE의 활성도 ⭐"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "kimys-sle-aps#활성도: anti-dsDNA와 보체 ⭐"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "kimys-sle-aps#역학과 피부·점막 ⭐",
+    "kimys-sle-aps#ANA ⭐"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "kimys-sle-aps#belimumab ⭐"
+   ]
+  },
+  "22-70": {
+   "r": [
+    "kimys-sle-aps#역학과 피부·점막 ⭐"
+   ]
+  },
+  "21-02": {
+   "r": [
+    "kimys-sle-aps#ANA ⭐"
+   ]
+  },
+  "21-03": {
+   "r": [
+    "kimys-sle-aps#활성도: anti-dsDNA와 보체 ⭐"
+   ]
+  },
+  "20-02": {
+   "r": [
+    "kimys-sle-aps#hydroxychloroquine ⭐"
+   ]
+  },
+  "20-05": {
+   "r": [
+    "kimys-sle-aps#고용량 스테로이드 적응증 ⭐"
+   ]
+  },
+  "20-18": {
+   "r": [
+    "kimys-sle-aps#Coombs 검사"
+   ]
+  },
+  "26-07": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 치료 ⭐"
+   ]
+  },
+  "22-69": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "22-72": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 치료 ⭐"
+   ]
+  },
+  "21-04": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "20-04": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "26-04": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "kimys-ra-sjogren#침범 관절 ⭐"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "kimys-ra-sjogren#침범 관절 ⭐"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "kimys-ra-sjogren#RF와 anti-CCP ⭐"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "kimys-ra-sjogren#사망원인 ⭐"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "kimys-ra-sjogren#급성 단관절염 ⭐"
+   ]
+  },
+  "23-77": {
+   "r": [
+    "kimys-ra-sjogren#DAS28 ⭐"
+   ]
+  },
+  "23-78": {
+   "r": [
+    "kimys-ra-sjogren#RF와 anti-CCP ⭐"
+   ]
+  },
+  "23-79": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "22-52": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "22-53": {
+   "r": [
+    "kimys-ra-sjogren#RF와 anti-CCP ⭐"
+   ]
+  },
+  "22-62": {
+   "r": [
+    "kimys-ra-sjogren#급성 단관절염 ⭐"
+   ]
+  },
+  "21-06": {
+   "r": [
+    "kimys-ra-sjogren#침범 관절 ⭐"
+   ]
+  },
+  "21-16": {
+   "r": [
+    "kimys-ra-sjogren#사망원인 ⭐"
+   ]
+  },
+  "20-01": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "20-06": {
+   "r": [
+    "kimys-ra-sjogren#침범 관절 ⭐"
+   ]
+  },
+  "20-09": {
+   "r": [
+    "kimys-ra-sjogren#DAS28 ⭐"
+   ]
+  },
+  "20-24": {
+   "r": [
+    "kimys-ra-sjogren#급성 단관절염 ⭐"
+   ]
+  },
+  "26-09": {
+   "r": [
+    "kimys-ra-sjogren#methotrexate ⭐"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "kimys-ra-sjogren#TNF-α 차단제 ⭐"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "kimys-ra-sjogren#다른 표적 약 ⭐"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "kimys-ra-sjogren#NSAID와 스테로이드 ⭐"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "kimys-ra-sjogren#TNF-α 차단제 ⭐"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "kimys-ra-sjogren#NSAID와 스테로이드 ⭐"
+   ]
+  },
+  "23-75": {
+   "r": [
+    "kimys-ra-sjogren#TNF-α 차단제 ⭐"
+   ]
+  },
+  "23-76": {
+   "r": [
+    "kimys-ra-sjogren#다른 csDMARD ⭐"
+   ]
+  },
+  "22-54": {
+   "r": [
+    "kimys-ra-sjogren#다른 표적 약 ⭐"
+   ]
+  },
+  "22-55": {
+   "r": [
+    "kimys-ra-sjogren#methotrexate ⭐"
+   ]
+  },
+  "21-07": {
+   "r": [
+    "kimys-ra-sjogren#다른 표적 약 ⭐"
+   ]
+  },
+  "20-07": {
+   "r": [
+    "kimys-ra-sjogren#다른 표적 약 ⭐"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "kimys-ra-sjogren#쇼그렌병 진단 ⭐"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "kimys-ra-sjogren#쇼그렌병 진단 ⭐"
+   ]
+  },
+  "23-74": {
+   "r": [
+    "kimys-ra-sjogren#쇼그렌병 치료 ⭐"
+   ]
+  },
+  "22-61": {
+   "r": [
+    "kimys-ra-sjogren#쇼그렌병 진단 ⭐"
+   ]
+  },
+  "20-12": {
+   "r": [
+    "kimys-ra-sjogren#쇼그렌병 진단 ⭐"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "kimys-spa-gout#염증성 요통 ⭐"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "kimys-spa-gout#강직척추염 진단 ⭐"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "kimys-spa-gout#염증성 요통 ⭐"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "kimys-spa-gout#강직척추염 진단 ⭐"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "kimys-spa-gout#반응성 관절염 진단과 치료 ⭐"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "23-71": {
+   "r": [
+    "kimys-spa-gout#강직척추염 치료 ⭐"
+   ]
+  },
+  "23-72": {
+   "r": [
+    "kimys-spa-gout#활성도 지표 ⭐"
+   ]
+  },
+  "23-73": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "22-56": {
+   "r": [
+    "kimys-spa-gout#활성도 지표 ⭐"
+   ]
+  },
+  "22-57": {
+   "r": [
+    "kimys-spa-gout#HLA-B27 ⭐"
+   ]
+  },
+  "22-58": {
+   "r": [
+    "kimys-spa-gout#강직척추염 진단 ⭐"
+   ]
+  },
+  "21-13": {
+   "r": [
+    "kimys-spa-gout#강직척추염 진단 ⭐"
+   ]
+  },
+  "21-14": {
+   "r": [
+    "kimys-spa-gout#반응성 관절염 진단과 치료 ⭐"
+   ]
+  },
+  "21-15": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "20-08": {
+   "r": [
+    "kimys-spa-gout#염증성 요통 ⭐"
+   ]
+  },
+  "20-13": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "20-14": {
+   "r": [
+    "kimys-spa-gout#반응성 관절염 진단과 치료 ⭐"
+   ]
+  },
+  "20-15": {
+   "r": [
+    "kimys-spa-gout#공통 소견(SpA feature) ⭐"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "kimys-spa-gout#통풍 특징 ⭐"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "kimys-spa-gout#가성통풍 진단 ⭐"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "kimys-spa-gout#요산 생성 억제제 ⭐"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "kimys-spa-gout#요산 배설 촉진제 ⭐"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "kimys-spa-gout#결정과 영상 ⭐"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "kimys-spa-gout#통풍 급성 발작 치료 ⭐"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "kimys-spa-gout#가성통풍 진단 ⭐"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "kimys-spa-gout#결정과 영상 ⭐"
+   ]
+  },
+  "23-69": {
+   "r": [
+    "kimys-spa-gout#요산 생성 억제제 ⭐"
+   ]
+  },
+  "22-59": {
+   "r": [
+    "kimys-spa-gout#요산 생성 억제제 ⭐"
+   ]
+  },
+  "22-60": {
+   "r": [
+    "kimys-spa-gout#통풍 특징 ⭐"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "kimys-spa-gout#요산 생성 억제제 ⭐"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "kimys-spa-gout#가성통풍 진단 ⭐"
+   ]
+  },
+  "21-25": {
+   "r": [
+    "kimys-spa-gout#통풍 특징 ⭐"
+   ]
+  },
+  "20-10": {
+   "r": [
+    "kimys-spa-gout#통풍 급성 발작 치료 ⭐"
+   ]
+  },
+  "20-25": {
+   "r": [
+    "kimys-spa-gout#통풍 특징 ⭐",
+    "kimys-spa-gout#요산 배설 촉진제 ⭐"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "kimys-myositis-vasculitis#항합성효소증후군 ⭐"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "kimys-myositis-vasculitis#암과 치료 ⭐"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "kimys-myositis-vasculitis#항합성효소증후군 ⭐"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "kimys-myositis-vasculitis#피부근염의 진단 ⭐"
+   ]
+  },
+  "22-67": {
+   "r": [
+    "kimys-myositis-vasculitis#항합성효소증후군 ⭐"
+   ]
+  },
+  "21-19": {
+   "r": [
+    "kimys-myositis-vasculitis#피부근염의 진단 ⭐"
+   ]
+  },
+  "20-19": {
+   "r": [
+    "kimys-myositis-vasculitis#암과 치료 ⭐"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "kimys-myositis-vasculitis#호산구 육아종증다발혈관염(EGPA) ⭐"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "kimys-myositis-vasculitis#타카야수 동맥염 ⭐"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "kimys-myositis-vasculitis#호산구 육아종증다발혈관염(EGPA) ⭐"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "kimys-myositis-vasculitis#타카야수 동맥염 ⭐"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "kimys-myositis-vasculitis#결절다발동맥염(PAN) ⭐"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "kimys-myositis-vasculitis#호산구 육아종증다발혈관염(EGPA) ⭐"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "kimys-myositis-vasculitis#육아종증다발혈관염(GPA) ⭐"
+   ]
+  },
+  "20-27": {
+   "r": [
+    "kimys-myositis-vasculitis#타카야수 동맥염 ⭐"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "kimys-myositis-vasculitis#베체트병 진단 ⭐"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "kimys-myositis-vasculitis#눈 침범 ⭐"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "kimys-myositis-vasculitis#눈 침범 ⭐"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "kimys-myositis-vasculitis#베체트병 진단 ⭐"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "kimys-myositis-vasculitis#베체트병 진단 ⭐"
+   ]
+  },
+  "20-22": {
+   "r": [
+    "kimys-myositis-vasculitis#장·혈관·신경 ⭐"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "kimys-ssc-fm#endothelin 수용체 차단제 ⭐"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "kimys-ssc-fm#제한형과 미만형 ⭐",
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "kimys-ssc-fm#제한형과 미만형 ⭐",
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "kimys-ssc-fm#제한형과 미만형 ⭐",
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "23-66": {
+   "r": [
+    "kimys-ssc-fm#제한형과 미만형 ⭐",
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "23-67": {
+   "r": [
+    "kimys-ssc-fm#endothelin 수용체 차단제 ⭐"
+   ]
+  },
+  "22-64": {
+   "r": [
+    "kimys-ssc-fm#일차성과 이차성",
+    "kimys-ssc-fm#레이노현상 치료 ⭐"
+   ]
+  },
+  "22-65": {
+   "r": [
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "21-21": {
+   "r": [
+    "kimys-ssc-fm#endothelin 수용체 차단제 ⭐"
+   ]
+  },
+  "20-17": {
+   "r": [
+    "kimys-ssc-fm#나머지 경로 ⭐"
+   ]
+  },
+  "20-23": {
+   "r": [
+    "kimys-ssc-fm#일차성과 이차성",
+    "kimys-ssc-fm#레이노현상 치료 ⭐"
+   ]
+  },
+  "20-26": {
+   "r": [
+    "kimys-ssc-fm#조기 진단 ⭐"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "kimys-ssc-fm#섬유근통 치료 ⭐"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "kimys-ssc-fm#섬유근통 치료 ⭐"
+   ]
+  },
+  "23-68": {
+   "r": [
+    "kimys-ssc-fm#병태와 진단 ⭐"
+   ]
+  },
+  "22-63": {
+   "r": [
+    "kimys-ssc-fm#섬유근통 치료 ⭐"
+   ]
+  },
+  "21-20": {
+   "r": [
+    "kimys-ssc-fm#섬유근통 치료 ⭐"
+   ]
+  },
+  "20-20": {
+   "r": [
+    "kimys-ssc-fm#병태와 진단 ⭐",
+    "kimys-ssc-fm#섬유근통 치료 ⭐"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "yang-pid#IgG 아형과 IgA ⭐"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐",
+    "yang-pid#XLA의 검사와 치료 ⭐"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "yang-pid#Wiskott-Aldrich 증후군 ⭐",
+    "yang-pid#만성육아종질환 ⭐",
+    "yang-pid#나머지 짝 ⭐"
+   ]
+  },
+  "25-01": {
+   "r": [
+    "yang-pid#모체 IgG ⭐"
+   ]
+  },
+  "25-02": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐"
+   ]
+  },
+  "25-03": {
+   "r": [
+    "yang-pid#Wiskott-Aldrich 증후군 ⭐",
+    "yang-pid#나머지 짝 ⭐"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "yang-pid#DiGeorge 증후군 ⭐"
+   ]
+  },
+  "22-01": {
+   "r": [
+    "yang-pid#모체 IgG ⭐",
+    "yang-pid#IgM ⭐"
+   ]
+  },
+  "22-02": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐",
+    "yang-pid#XLA의 검사와 치료 ⭐"
+   ]
+  },
+  "22-03": {
+   "r": [
+    "yang-pid#만성육아종질환 ⭐",
+    "yang-pid#나머지 짝 ⭐"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐",
+    "yang-pid#XLA의 검사와 치료 ⭐"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "yang-pid#모체 IgG ⭐",
+    "yang-pid#IgM ⭐"
+   ]
+  },
+  "21-29": {
+   "r": [
+    "yang-pid#DiGeorge 증후군 ⭐"
+   ]
+  },
+  "20-60": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐"
+   ]
+  },
+  "20-61": {
+   "r": [
+    "yang-pid#DiGeorge 증후군 ⭐"
+   ]
+  },
+  "20-62": {
+   "r": [
+    "yang-pid#Wiskott-Aldrich 증후군 ⭐",
+    "yang-pid#나머지 짝 ⭐"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "yang-peds-asthma#조기 반응과 지연 반응 ⭐"
+   ]
+  },
+  "26-44": {
+   "r": [
+    "yang-peds-asthma#천식 예측 인자 ⭐"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "yang-peds-asthma#환경 관리 ⭐"
+   ]
+  },
+  "25-04": {
+   "r": [
+    "yang-peds-asthma#천식 예측 인자 ⭐"
+   ]
+  },
+  "25-05": {
+   "r": [
+    "yang-peds-asthma#소아 알레르기 검사 ⭐"
+   ]
+  },
+  "25-07": {
+   "r": [
+    "yang-peds-asthma#환경 관리 ⭐"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "yang-peds-asthma#영유아 천명 ⭐"
+   ]
+  },
+  "22-04": {
+   "r": [
+    "yang-peds-asthma#천식 예측 인자 ⭐"
+   ]
+  },
+  "22-05": {
+   "r": [
+    "yang-peds-asthma#환경 관리 ⭐"
+   ]
+  },
+  "22-06": {
+   "r": [
+    "yang-peds-asthma#소아 알레르기 검사 ⭐"
+   ]
+  },
+  "21-30": {
+   "r": [
+    "yang-peds-asthma#천식 예측 인자 ⭐"
+   ]
+  },
+  "20-63": {
+   "r": [
+    "yang-peds-asthma#소아 알레르기 검사 ⭐"
+   ]
+  },
+  "26-45": {
+   "r": [
+    "yang-peds-asthma#소아천식의 수치 ⭐"
+   ]
+  },
+  "25-06": {
+   "r": [
+    "yang-peds-asthma#소아천식의 수치 ⭐"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "yang-peds-asthma#소아천식의 수치 ⭐"
+   ]
+  },
+  "20-65": {
+   "r": [
+    "yang-peds-asthma#소아천식의 수치 ⭐"
+   ]
+  },
+  "26-47": {
+   "r": [
+    "yang-peds-asthma#LABA와 류코트리엔 조절제 ⭐"
+   ]
+  },
+  "26-48": {
+   "r": [
+    "yang-peds-asthma#흡입 스테로이드 ⭐"
+   ]
+  },
+  "26-49": {
+   "r": [
+    "yang-peds-asthma#중등증 소견 ⭐"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "yang-peds-asthma#나이별 흡입기 ⭐"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "yang-peds-asthma#조기 반응과 지연 반응 ⭐"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "yang-peds-asthma#급성 악화 치료 ⭐"
+   ]
+  },
+  "23-08": {
+   "r": [
+    "yang-peds-asthma#LABA와 류코트리엔 조절제 ⭐"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "yang-peds-asthma#LABA와 류코트리엔 조절제 ⭐"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "yang-peds-asthma#흡입 스테로이드 ⭐"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "yang-peds-asthma#급성 악화 치료 ⭐"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "yang-peds-asthma#단계 조절 ⭐"
+   ]
+  },
+  "21-34": {
+   "r": [
+    "yang-peds-asthma#흡입 스테로이드 ⭐"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "yang-peds-asthma#급성 악화 치료 ⭐"
+   ]
+  },
+  "20-64": {
+   "r": [
+    "yang-peds-asthma#조기 반응과 지연 반응 ⭐"
+   ]
+  },
+  "20-67": {
+   "r": [
+    "yang-peds-asthma#흡입 스테로이드 ⭐"
+   ]
+  },
+  "20-68": {
+   "r": [
+    "yang-peds-asthma#중등증 소견 ⭐"
+   ]
+  },
+  "20-70": {
+   "r": [
+    "yang-peds-asthma#단계 조절 ⭐"
+   ]
+  },
+  "26-50": {
+   "r": [
+    "yang-atopic-food#목욕과 피부 관리 ⭐"
+   ]
+  },
+  "26-51": {
+   "r": [
+    "yang-atopic-food#국소 스테로이드 ⭐"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "yang-atopic-food#나쁜 예후 인자 ⭐"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "yang-atopic-food#목욕과 피부 관리 ⭐"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "yang-atopic-food#국소 면역조절제 ⭐"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "yang-atopic-food#병태생리 ⭐"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "yang-atopic-food#목욕과 피부 관리 ⭐"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "yang-atopic-food#주증상과 부증상 ⭐"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "yang-atopic-food#항히스타민제와 그 밖"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "yang-atopic-food#국소 스테로이드 ⭐"
+   ]
+  },
+  "20-71": {
+   "r": [
+    "yang-atopic-food#나이와 시기에 따른 병변 ⭐"
+   ]
+  },
+  "20-72": {
+   "r": [
+    "yang-atopic-food#목욕과 피부 관리 ⭐"
+   ]
+  },
+  "20-73": {
+   "r": [
+    "yang-atopic-food#나쁜 예후 인자 ⭐"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "yang-atopic-food#첫 약 ⭐"
+   ]
+  },
+  "26-54": {
+   "r": [
+    "yang-atopic-food#고위험 영아의 예방 ⭐"
+   ]
+  },
+  "26-75": {
+   "r": [
+    "yang-atopic-food#자연 경과 ⭐"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "yang-atopic-food#저혈압 기준 ⭐"
+   ]
+  },
+  "22-15": {
+   "r": [
+    "yang-atopic-food#특징과 치료 ⭐"
+   ]
+  },
+  "20-74": {
+   "r": [
+    "yang-atopic-food#특징과 치료 ⭐"
+   ]
+  },
+  "26-31": {
+   "r": [
+    "jung-immune-lung#노출과 임상 ⭐",
+    "jung-immune-lung#과민성 폐렴 검사 ⭐"
+   ]
+  },
+  "26-32": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐"
+   ]
+  },
+  "25-72": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 검사 ⭐"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐"
+   ]
+  },
+  "21-54": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐"
+   ]
+  },
+  "20-48": {
+   "r": [
+    "jung-immune-lung#노출과 임상 ⭐",
+    "jung-immune-lung#과민성 폐렴 검사 ⭐"
+   ]
+  },
+  "20-52": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "jung-immune-lung#급성(AEP) ⭐"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "jung-immune-lung#만성(CEP) ⭐"
+   ]
+  },
+  "25-59": {
+   "r": [
+    "jung-immune-lung#ABPA 진단 ⭐"
+   ]
+  },
+  "25-73": {
+   "r": [
+    "jung-immune-lung#급성(AEP) ⭐"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "jung-immune-lung#폐흡충증 ⭐"
+   ]
+  },
+  "25-75": {
+   "r": [
+    "jung-immune-lung#급성(AEP) ⭐"
+   ]
+  },
+  "23-46": {
+   "r": [
+    "jung-immune-lung#개회충증 ⭐"
+   ]
+  },
+  "23-47": {
+   "r": [
+    "jung-immune-lung#EGPA 진단 ⭐"
+   ]
+  },
+  "23-48": {
+   "r": [
+    "jung-immune-lung#ABPA 진단 ⭐"
+   ]
+  },
+  "23-49": {
+   "r": [
+    "jung-immune-lung#급성의 치료 ⭐"
+   ]
+  },
+  "22-32": {
+   "r": [
+    "jung-immune-lung#급성(AEP) ⭐"
+   ]
+  },
+  "22-33": {
+   "r": [
+    "jung-immune-lung#치료와 추적 ⭐"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "jung-immune-lung#EGPA 치료 ⭐"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "jung-immune-lung#만성(CEP) ⭐"
+   ]
+  },
+  "21-55": {
+   "r": [
+    "jung-immune-lung#급성(AEP) ⭐"
+   ]
+  },
+  "21-56": {
+   "r": [
+    "jung-immune-lung#치료와 추적 ⭐"
+   ]
+  },
+  "21-57": {
+   "r": [
+    "jung-immune-lung#EGPA 진단 ⭐"
+   ]
+  },
+  "20-49": {
+   "r": [
+    "jung-immune-lung#급성의 치료 ⭐"
+   ]
+  },
+  "20-50": {
+   "r": [
+    "jung-immune-lung#ABPA 진단 ⭐"
+   ]
+  },
+  "20-51": {
+   "r": [
+    "jung-immune-lung#EGPA 진단 ⭐"
+   ]
+  },
+  "20-53": {
+   "r": [
+    "jung-immune-lung#만성(CEP) ⭐"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "jung-anaphylaxis#벌독 면역치료 ⭐"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐"
+   ]
+  },
+  "26-76": {
+   "r": [
+    "jung-anaphylaxis#반응하지 않을 때 ⭐"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "jung-anaphylaxis#반응하지 않을 때 ⭐"
+   ]
+  },
+  "25-70": {
+   "r": [
+    "jung-anaphylaxis#운동유발 아나필락시스 ⭐"
+   ]
+  },
+  "23-52": {
+   "r": [
+    "jung-anaphylaxis#음식 의존성(FDEIA) ⭐"
+   ]
+  },
+  "23-60": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐",
+    "jung-anaphylaxis#음식 의존성(FDEIA) ⭐"
+   ]
+  },
+  "22-29": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "jung-anaphylaxis#운동유발 아나필락시스 ⭐"
+   ]
+  },
+  "20-45": {
+   "r": [
+    "jung-anaphylaxis#에피네프린 근육주사 ⭐"
+   ]
+  },
+  "20-47": {
+   "r": [
+    "jung-anaphylaxis#자가주사 에피네프린 ⭐"
+   ]
+  },
+  "V01": {
+   "r": [
+    "kim-peds-rheum#소수관절형 ⭐"
+   ]
+  },
+  "V02": {
+   "r": [
+    "kim-peds-rheum#IVIG 뒤 예방접종 ⭐"
+   ]
+  },
+  "V03": {
+   "r": [
+    "kim-peds-rheum#HSP 진단 ⭐",
+    "kim-peds-rheum#HSP 치료 ⭐"
+   ]
+  },
+  "V04": {
+   "r": [
+    "moon-allergy-reaction#피부단자시험 ⭐"
+   ]
+  },
+  "V05": {
+   "r": [
+    "moon-urticaria-angioedema#ACE 억제제 혈관부종 ⭐"
+   ]
+  },
+  "V06": {
+   "r": [
+    "moon-drug-allergy#PEN-FAST ⭐"
+   ]
+  },
+  "V07": {
+   "r": [
+    "moon-drug-allergy#DRESS ⭐"
+   ]
+  },
+  "V08": {
+   "r": [
+    "kimsm-immuno-tests#전신경화증 ⭐",
+    "kimys-ssc-fm#제한형과 미만형 ⭐"
+   ]
+  },
+  "V09": {
+   "r": [
+    "kimsm-immuno-tests#류마티스 관절염 ⭐"
+   ]
+  },
+  "V10": {
+   "r": [
+    "kimsm-immuno-tests#결과 해석 ⭐"
+   ]
+  },
+  "V11": {
+   "r": [
+    "kimys-ra-sjogren#2010 분류기준 점수 ⭐"
+   ]
+  },
+  "V12": {
+   "r": [
+    "kimys-spa-gout#통풍 급성 발작 치료 ⭐"
+   ]
+  },
+  "V13": {
+   "r": [
+    "kimys-sle-aps#항인지질항체증후군 진단 ⭐"
+   ]
+  },
+  "V14": {
+   "r": [
+    "kimys-ra-sjogren#다른 표적 약 ⭐"
+   ]
+  },
+  "V15": {
+   "r": [
+    "yang-pid#범저감마글로불린혈증(XLA) ⭐",
+    "yang-pid#XLA의 검사와 치료 ⭐"
+   ]
+  },
+  "V16": {
+   "r": [
+    "yang-pid#Wiskott-Aldrich 증후군 ⭐",
+    "yang-pid#만성육아종질환 ⭐",
+    "yang-pid#나머지 짝 ⭐"
+   ]
+  },
+  "V17": {
+   "r": [
+    "yang-peds-asthma#천식 예측 인자 ⭐"
+   ]
+  },
+  "V18": {
+   "r": [
+    "yang-peds-asthma#중등증 소견 ⭐"
+   ]
+  },
+  "V19": {
+   "r": [
+    "jung-immune-lung#과민성 폐렴 치료 ⭐",
+    "jung-immune-lung#과민성 폐렴 검사 ⭐"
+   ]
+  },
+  "V20": {
+   "r": [
+    "jung-immune-lung#만성(CEP) ⭐"
+   ]
+  },
+  "V21": {
+   "r": [
+    "jung-anaphylaxis#벌독 면역치료 ⭐"
+   ]
+  },
+  "V22": {
+   "r": [
+    "jung-anaphylaxis#반응하지 않을 때 ⭐"
+   ]
+  }
+ }
+}

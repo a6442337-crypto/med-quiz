@@ -1,0 +1,148 @@
+{
+ "updated": "2026-12-24",
+ "note": "2026년 알레르기-류마티스학 학습부 검안본으로 강의마다 만든 정리표 16개입니다(14번 강의는 2개). 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021·2020년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되거나 올해 나온 항목입니다. 마지막 칸에는 기출에서 어떻게 물었는지와 문항 번호, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김가희",
+   "items": [
+    {
+     "title": "소아 류마티스질환 — JIA 아형과 포도막염, 가와사키병, 헤노흐-쇤라인 자반증",
+     "html": "summary/kim-peds-rheum.html",
+     "img": "summary/kim-peds-rheum.jpg",
+     "pdf": "summary/kim-peds-rheum.pdf",
+     "src": "26 학습부 01번(검안) · 소아 류마티스질환"
+    }
+   ]
+  },
+  {
+   "prof": "문도식",
+   "items": [
+    {
+     "title": "알레르기 반응 — 과민반응 4가지, 피부시험·특이 IgE 고르기, 꽃가루 달력",
+     "html": "summary/moon-allergy-reaction.html",
+     "img": "summary/moon-allergy-reaction.jpg",
+     "pdf": "summary/moon-allergy-reaction.pdf",
+     "src": "26 학습부 02번(검안) · 알레르기 반응"
+    },
+    {
+     "title": "알레르기 반응의 치료, 식품알레르기 — 항히스타민제, 면역요법, 구강알레르기증후군, alpha-gal",
+     "html": "summary/moon-treatment-food.html",
+     "img": "summary/moon-treatment-food.jpg",
+     "pdf": "summary/moon-treatment-food.pdf",
+     "src": "26 학습부 03번(검안) · 알레르기 반응의 치료, 식품알레르기"
+    },
+    {
+     "title": "두드러기, 혈관부종 — 만성 두드러기 치료 단계, 유발성 두드러기, 유전성 혈관부종 1·2·3형",
+     "html": "summary/moon-urticaria-angioedema.html",
+     "img": "summary/moon-urticaria-angioedema.jpg",
+     "pdf": "summary/moon-urticaria-angioedema.pdf",
+     "src": "26 학습부 07번(검안) · 두드러기, 혈관부종"
+    },
+    {
+     "title": "약물알레르기 — PEN-FAST, 베타락탐 곁사슬, NSAID와 celecoxib, DRESS·SJS/TEN, 조영제",
+     "html": "summary/moon-drug-allergy.html",
+     "img": "summary/moon-drug-allergy.jpg",
+     "pdf": "summary/moon-drug-allergy.pdf",
+     "src": "26 학습부 08번(검안) · 약물알레르기"
+    }
+   ]
+  },
+  {
+   "prof": "김상미",
+   "items": [
+    {
+     "title": "면역학적 검사 — 질환마다 고를 자가항체, FANA 무늬, 특이 IgE 해석, 신속검사 원리",
+     "html": "summary/kimsm-immuno-tests.html",
+     "img": "summary/kimsm-immuno-tests.jpg",
+     "pdf": "summary/kimsm-immuno-tests.pdf",
+     "src": "26 학습부 04번(검안) · 면역학적 검사"
+    }
+   ]
+  },
+  {
+   "prof": "김윤성",
+   "items": [
+    {
+     "title": "전신홍반루푸스, 항인지질항체증후군 — 자가항체 짝, 활성도, 고용량 스테로이드 적응증",
+     "html": "summary/kimys-sle-aps.html",
+     "img": "summary/kimys-sle-aps.jpg",
+     "pdf": "summary/kimys-sle-aps.pdf",
+     "src": "26 학습부 05번(검안) · 전신홍반루푸스, 항인지질항체증후군"
+    },
+    {
+     "title": "관절염의 접근, 류마티스관절염, 쇼그렌병 — 2010 분류기준 점수, DAS28, DMARD와 생물학적 제제",
+     "html": "summary/kimys-ra-sjogren.html",
+     "img": "summary/kimys-ra-sjogren.jpg",
+     "pdf": "summary/kimys-ra-sjogren.pdf",
+     "src": "26 학습부 06번(검안) · 관절통과 관절염, 류마티스관절염, 쇼그렌병"
+    },
+    {
+     "title": "척추관절염, 통풍 — 염증성 요통, 강직척추염 치료, 반응성 관절염, 요산강하제 고르기, 가성통풍",
+     "html": "summary/kimys-spa-gout.html",
+     "img": "summary/kimys-spa-gout.jpg",
+     "pdf": "summary/kimys-spa-gout.pdf",
+     "src": "26 학습부 12번(검안) · 척추관절염, 통풍"
+    },
+    {
+     "title": "근육염, 혈관염, 베체트병 — 피부근염과 anti-Jo-1, 혈관 크기별 혈관염, pathergy",
+     "html": "summary/kimys-myositis-vasculitis.html",
+     "img": "summary/kimys-myositis-vasculitis.jpg",
+     "pdf": "summary/kimys-myositis-vasculitis.pdf",
+     "src": "26 학습부 13번(검안) · 근육염, 혈관염, 베체트병"
+    },
+    {
+     "title": "전신경화증, 레이노현상, 섬유근통 — 손톱주름 모세혈관, bosentan, 압통점과 치료약",
+     "html": "summary/kimys-ssc-fm.html",
+     "img": "summary/kimys-ssc-fm.jpg",
+     "pdf": "summary/kimys-ssc-fm.pdf",
+     "src": "26 학습부 15번(검안) · 전신경화증, 레이노현상, 섬유근통"
+    }
+   ]
+  },
+  {
+   "prof": "양은석",
+   "items": [
+    {
+     "title": "선천면역결핍질환 — 신생아 면역글로불린, 범저감마글로불린혈증, DiGeorge, 증후군 짝짓기",
+     "html": "summary/yang-pid.html",
+     "img": "summary/yang-pid.jpg",
+     "pdf": "summary/yang-pid.pdf",
+     "src": "26 학습부 09번(검안) · 선천면역결핍질환"
+    },
+    {
+     "title": "소아 알레르기의 특징과 소아천식 — 천식 예측 인자, 환경 관리, 진단 수치, 나이별 흡입기",
+     "html": "summary/yang-peds-asthma.html",
+     "img": "summary/yang-peds-asthma.jpg",
+     "pdf": "summary/yang-peds-asthma.pdf",
+     "src": "26 학습부 10번(검안) · 소아알레르기 질환의 특징과 천식"
+    },
+    {
+     "title": "아토피피부염, 식품알레르기와 아나필락시스(소아) — 목욕·국소 약·예후 인자·분유",
+     "html": "summary/yang-atopic-food.html",
+     "img": "summary/yang-atopic-food.jpg",
+     "pdf": "summary/yang-atopic-food.pdf",
+     "src": "26 학습부 11번(검안) · 아토피피부염, 아나필락시스, 식품알레르기"
+    }
+   ]
+  },
+  {
+   "prof": "정은지",
+   "items": [
+    {
+     "title": "면역성 폐질환 — 과민성 폐렴, 급성·만성 호산구성 폐렴, ABPA, EGPA, 기생충",
+     "html": "summary/jung-immune-lung.html",
+     "img": "summary/jung-immune-lung.jpg",
+     "pdf": "summary/jung-immune-lung.pdf",
+     "src": "26 학습부 14번(검안) · 면역성 폐질환, 아나필락시스"
+    },
+    {
+     "title": "아나필락시스 — 진단기준, tryptase, 에피네프린 근육주사, 운동·음식 의존성",
+     "html": "summary/jung-anaphylaxis.html",
+     "img": "summary/jung-anaphylaxis.jpg",
+     "pdf": "summary/jung-anaphylaxis.pdf",
+     "src": "26 학습부 14번(검안) · 면역성 폐질환, 아나필락시스"
+    }
+   ]
+  }
+ ]
+}

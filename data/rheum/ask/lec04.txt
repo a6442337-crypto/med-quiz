@@ -1,0 +1,2134 @@
+면역학적검사 (2026/11/03)
+작년 학습부가 강의안을 캡처하고 아래에 첨언을 덧붙이는 형식으로 작성되어 있었는데, 가독성이 떨어질 것 같다는 생각이 들어 올해 강의안 내용을 전부 텍스트로 옮겨 다시 작성했습니다.
+순환기학 때도 제가 김상미P 학습부를 작성했었는데, 이번에도 순환기학 때와 결이 비슷하게 수업해주셨습니다. 강의안 내용은 작년과 미묘하게 다르거나 추가된 부분들이 있고, 25년도 시험의 경우 강조점 위주로 학습하면 쉽게 풀리는 정도의 난이도입니다. 이번에도 이 파트에서 점수 잘 챙겨가시면 좋을 것 같습니다. ^_^
+작년과 크게 달라진 점은 ‘면역학적 검사의 기본 원리’를 설명하는 파트가 사라지고, 대신 ‘원발성 면역결핍증’에 대해 짧게 다룬 소단원이 추가되었습니다. 따라서 작년 야마 중 본 학습부 파트가 아니게 된 부분도 있습니다! 참고해주세요. 원리 파트는 참고용으로 회색글씨 처리해두었고, 올해 수업 파트부터 보시려면 9p로 바로 가시면 됩니다.
+김상미P께서 출제하신 문제는 25년도 기출 5문제뿐이고, 이전 문제들은 전부 다른 교수님들께서 출제하신 것들입니다. (작년 학습부 코멘트: ~22년도까지 장숙진P, 23년도에 이희라P께서 담당하셨다고 합니다.)
+류마티스학의 질환들을 쭉 다루고 지나가셨는데, 학습부 볼륨이 너무 커지는 것을 방지하고자 25년도 관련 기출은 김상미P가 출제하신 문제만 붙여두었습니다. 개인적인 생각으로는, 이번 강의에서 류마티스학에서 다뤄지는 질환들을 틀을 잡아두듯이 학습하고 지나가신다면 김윤성P 파트에서 이해에 어느 정도 도움이 되지 않을까 싶습니다...!
+이번 수업에서 다뤄진 PPT는 총 두 개였는데, 첫 번째 PPT를 보다 길게 수업해주셨습니다. 교수님께서 수업 중, 그리고 수업 마지막에서도 “전형적인 임상 양상과 거기에 따른 검사를 매치하는 것”을 강조하셨습니다. 작년 선배님께서 깔끔하게 정리해주신 표도 있으니 참고해 학습하시면 좋을 것 같습니다.
+외에 올해 강조하신 부분은 26Pま, 강의안 내의 별표는 26Pま★로 강조해두었습니다.
+김상미 교수님의 기출문제는 25년도 자료만 있지만, 이전 이희라 교수님의 기출문제도 출제 경향이 비슷하다고 생각되어 시간적 여유가 있으신 분들은 함께 풀어보셔도 좋을 것 같습니다.
+<검안사항>
+12p. RA 특징적인 손의 소견 26Pま,pf) 추가
+14p. 26검안) 추가, 25ま추가
+17p. 26검안) 추가
+18p. 내용 수정
+20p. 25검안 회색글씨 -> 검은글씨, 25ま추가
+25p. 26검안) 추가
+27p. PM, DM 내용 추가
+35p. Behcet's syndrome 임상증상 26Pま, HLA-B*51 회색글씨 -> 검은글씨, 내용 추가, 26Pま 추가
+36p.Pathergy test 내용 추가
+37p.Polarized microscopy (편광현미경) 26Pま추가
+42p. 아토피피부염, 피부묘기증, 광범위 피부질환이 있는 환자에게도 시행 가능 26Pま 추가
+목차
+1. 면역측정법 (Immunoassay)의 원리
+2. 자가면역질환에서의 진단검사
+1. Rheumatoid Arthritis
+2. Systemic Lupus Erythematosus
+3. Systemic Sclerosis
+4. Sjögren Syndrome
+5. Immune-mediated Inflammatory Myopathy
+6. Axial Spondyloarthritis
+7. Systemic Vasculitides
+8. Crystalline Arthropathies
+3. 알레르기질환에서의 진단검사
+4. 원발성 면역결핍증에서의 진단검사
+학습목표
+면역기능이상 질환의 진단 또는 모니터링에 적절한 검사를 처방하여 결과를 해석할 수 있다
+- 자가면역질환
+- 알레르기질환
+- 원발성 면역결핍증
+강의안 글씨
+- bold : 알면 좋다.
+- red : 반드시 알아야한다.
+해당 파트 26년도에는 수업하지 않았습니다!
+1. 면역측정법의 원리
+25ま
+면역 측정법 : 항원-항체반응(면역반응)에 기초해 우리 몸의 물질을 측정하는 것 25Pま
+정성검사는 물질의 유무(qualitative)만 측정하는 방법이고 정량검사는 얼마나 있는지
+양(quantitative)까지 측정하는 방법이다. pf) 교양으로만 알아두세요
+임상검사에서 절반 이상이 이러한 항원항체 반응을 이용한 immunoassay이다.
+<그림설명>
+- 위) plate에 capture antibody를 붙여 viral antigen을 검출하는 모습
+- 아래) plate에 viral antigen을 붙여 antibody를 검출하는 모습
+즉, 면역측정법으로 antibody와 antigen 모두 확인할 수 있다.
+- 면역측정법은 검출원리에 따라 4개의 type으로 나뉘어지고, 검출 표지자에 따라서는 아주 많은 종류로 나눌 수 있다.
+pf) 많은 교수님들이 문의를 하는만큼 임상의사들이 type에 대해 알았으면 한다.
+들어가기 전, 진단검사의학에서의 민감도와 특이도를 이해해야한다. - analytical (분석적)
+우리가 일반적으로 생각하는 코로나검사의 민감도와 특이도 - diagnostic (진단적)
+분석적 민감도 : 적은 양을 얼마나 sensitive하게 검출해낼 수 있는가
+분석적 특이도 : 많은 물질들 중에 보고자하는 물질(표적물질)만 특이적으로 검출해낼 수 있는가
+ex) 테스토스테론을 검출하고자하는 검사에서 비슷하게 생긴 다른 물질들도 테스토스테론으로 검출한다면 분석적 특이도가 낮은 것 (진단적 특이도의 개념과 다름. 앞으로 나올 것들도 마찬가지)
+pf) 교양으로 알아두세요 외울 필요 없습니다~
+direct immunoassay : 우리가 보고자하는 물질에 표지된 primary antibody가 붙는다.
+- 한 단계이기 때문에 짧고 간단함
+- 교차반응 가능성이 낮아서 특이도가 높음
+- 비싸다 (primary antibody를 만드는 것이 비싸기 때문)
+indirect immunoassay : 우리가 보고자하는 물질의 primary antibody에는 표지(labeling)가 되어있지 않고, secondary antibody에 표지가 되어있다. 표지된 2차항체가 1차항체에 결합하는 것
+- 이렇게 한 단계를 추가하는 이유는 2차항체가 다수 결합할 수 있어 적은 양이라도 신호 증폭(amplification)이 가능하기 때문이다. (맨위 그림)
+- 두 단계이기 때문에 교차반응 가능성이 높음
+- 저렴하다 (secondary antibody는 동일한 종류 사용이 가능하기 때문)
+* 교차반응 (간섭, cross reaction) : 위에서 예시로 든 테스토스테론 검사처럼 특정 물질만 인식하지 않고 구조가 비슷한 다른 물질에도 붙어버리는 현상.
+sandwich Immunoassay : 양쪽에서 항체가 결합하는 것. 1개보다 2개가 결합하기 때문에 특이도가 더 높다.
+- 임상에서 사용하는 검사들은 특이도가 높아야 하기 때문에 대부분 sandwich IA를 사용한다.
+- (그림설명) 보고자 하는 물질(파란색)에 matched pair antibody가 결합한 모습. 두 개의 항체가 짝으로 모두 결합해야 검출이 됨.
+sandwich IA의 두 종류 pf) 이런게 있다~ 알면 됩니다
+(1) direct : matched antibody 자체에 primary하게 labeling되어 있는 것
+(2) indirect : matched antibody 자체에는 labeling이 없고 secondary antibody에 labeling을 해서 신호 증폭을 이용하는 것
+25Pま
+앞의 검사들은 내가 보고자하는 물질의 양과 비례해서 신호가 나온다. (noncompetitive)
+competitive IA는 기전이 다르다!
+competitive IA
+- 항체에 결합하여 signal을 내는 물질은 우리가 검출하고자 하는 물질이 아니라 경쟁적으로 항체에 결합하는 물질이다. 그래서 signal이 많을수록 우리가 검출하고자 하는 물질은 적은 것
+= 신호의 크기와 물질의 양이 반비례 25Pま
+sandwich IA와의 차이점
+- sandwich IA는 양쪽에서 항체가 결합해야 하기 때문에 검출하고자 하는 물질의 크기가 충분히 커야한다. 그렇기 때문에 검출하고자 하는 분자의 크기가 작거나 양이 적을 때는 competitive 방식을 사용한다.
+- anti-HBe antibody에서 참고치가 1.00보다 커야 음성이다. competitive IA에서는 검출하고자 하는 물질의 양과 신호가 반비례한다. 따라서 위 표의 anti-HBe에서는 신호가 클수록 음성
+pf) 실제로 교수님들이 많이 문의하는 내용. 선생님들은 꼭 잘 알고 계세요~
+direct, indirect, sandwich IA는 신호의 크기와 물질의 양이 비례하고, competitive IA는 신호의 크기와 물질의 양이 반비례한다는 것 알아두세요! 25Pま
+- 면역측정법은 검출표지자(label)의 종류에 따라서 나뉘어진다. 무엇으로 signal을 내서 확인할 것인지에 대한 개념. 앞으로 개발이 된다면 종류는 더욱 다양해질 것이다.
+RIA : 방사성 동위원소 사용. 방사선의 양을 측정
+EIA : enzyme 사용. substrate가 얼마나 반응하여 반응후물질이 나오는지 측정
+FIA : 형광물질 사용
+CLIA : 화학발광물질 사용
+25Pま25ま
+신속면역검사
+- 코로나검사, 독감검사, 임신반응검사 키트 등 일상 속에서도 많이 사용
+원리 : lateral flow immunoassay (LFIA, LFA) = immunochromatography
+- lateral flow라는 말 그대로 urine이나 serum을 떨어뜨렸을 때 chromatography의 원리로 옆으로 흐른다.
+pf) ‘lateral flow’ 이름을 잘 기억하세요
+<그림설명>
+- 보고자 하는 물질(빨간색)이 들어있는 serum을 넣어줬을 때, serum이 형광물질이 붙은 antibody가 있는 패드를 지나면서 옆으로 흐른다.
+- test line (T line) : 반응을 하면 antibody와 결합하여 색깔이 나타남
+- control line (C line) : 항상 색깔이 나타나야 하는 대조선
+- C line만 나오면 음성, C line T line 둘 다 나오면 양성 (검사가 정상)
+- T line만 나오고 C line은 안나오면 검사가 잘못된 것. 키트에 문제가 있거나 샘플이 잘 흘러가지 않았거나, 검출하려는 물질의 농도가 너무 높아서 (너무 양성이어서) C line까지 흐르지 않은 경우
+<동영상>
+- T line 2개, C line 1개 : 검사실 검사는 하나의 키트로 두 가지 이상을 동시에 검사한다.
+ex) 인플루엔자A+인플루엔자B+코로나 동시 진단
+- colloidal gold : 색깔을 내는 특징을 가진 물질
+25Pま
+저비용이라 많이 사용되고 있다.
+소변, 객담, 땀, 혈액 등 다양한 검체를 사용할 수 있다.
+- 아프리카처럼 장비 사용이 쉽지 않은 곳에서 HIV검사를 할 수 있도록 키트가 개발되어있음
+빌리루빈이나 혈색소 등 간섭요인에 의해서 위양성이 많이 나타난다는 단점
+- 따라서 선별검사이다. 확진검사가 아니다! 확진을 위해 다음 단계 검사를 해야한다.
+- 원내에 있는 검사들. virus antibody, tumor marker, hormone, vitamine 등 많은 검사들이 immunoassay로 이루어지고 있다.
+- 뒤에 나올 자가면역질환들과 알레르기질환들의 진단에 사용되는 검사들 또한 대부분 immunoassay로 이루어진다. (빨간색 글씨 검사명)
+2. 자가면역질환에서의 진단검사
+pf) 검사들에 대해 알기 위해서는 각 질환의 특징을 알아야 한다.
+국시 등 시험 문제는 임상 양상을 주고 필요한 검사를 묻는다. 임상에 나가서도 그렇게 알고 있어야 함.
+- 면역 기능이상 질환은 크게 2가지. (①자가면역질환 ②알레르기질환)
+- 자가면역질환: 공격하지 않아야 할 나 스스로를 공격하는 질환
+- 알레르기질환: 정상적으로 일어나야 할 면역 반응보다 더 과하게 면역 반응이 일어남
+- PRD (원발성 면역결핍증): 드물다. 대부분 유전적인 결함으로 인해 발생 (태어날 때부터 면역 결핍)
+cf) AIDS (후천성 면역결핍증): 감염성 질환
+- 루푸스의 특징적인 나비 모양 발진 malar rash
+● Rheumatic & Musculoskeletal Diseases (RMDs, 류마티스성 골관절질환)
+- Definition by European League Against Rheumatism (EULAR, 유럽 학회) & American College of Rheumatology (ACR, 미국 학회)
+pf) 두 학회가 양대 산맥. 항상 함께 진단 기준 만든다.
+류마티스 질환은 임상 양상이 다양하기 때문에 진단이 쉽지 않음. 따라서 어떤 진단 기준을 가지고 진단/치료를 할 것인지가 중요하다.
+- RMDs: 면역반응, 염증반응의 문제로 인한 전신질환으로 주로 관절을 침범하는 질환들
+- Diverse group of diseases that commonly affect the joints, but can affect any organ of the body.
+- Caused by problems of the immune system, inflammation, infections or gradual deterioration of joints, muscles and bones.
+- More than 200 different RMDs : 200개 이상 알려져 있다
+- Affects both children & adults. : 소아, 성인 모두 발생
+- Long term & worsen over time (chronicity) : 만성 질환, 장기간 & 시간에 따라 점점 악화되는 소견 // cure가 아니라 manage 하는 질환
+- Typically painful and limit function. : Rheumatic이라는 게 통증이란 뜻. 통증과 기능에 있어 제한 발생
+█ Pathophysiology
+2021년도에 EULAR와 ACR에서 RMD에 대해 정의한 것. 현재의 모델.
+현재는 이렇게 정의하고 있으나 아마 점점 발전해갈 것이다.
+RMDs form a continuum between classical autoimmune and autoinflammatory conditions
+: 자가면역, 자가 염증 반응의 이상으로 인해 발생하는 질환의 continuum (연속선)
+- Autoimmune diseases: mainly activation of adaptive immunity
+(B, T cells & immune complexes) → SLE, SSc, Sjogren, IIM
+- Autoinflammatory diseases: mainly activation of innate immunity
+(macrophage, NK cell, neutrophil, etc.) → Gout
+- Mixed: RA, ANCA-associated vasculitis, axSpA, Behcet's disease
+pf) 우리가 오늘 배울 질환들은 주로 자가면역반응 (Autoimmune)
+adaptive system이 비정상적으로 활성화되어서 발생하는 RMD들을 주로 다룬다.
++ Gout (자가 염증 반응이 주요 기전으로 발생하는 질환)
+- EULAR와 ACR에서 RMD로 분류하는 질환들
+█ Autoimmune RMDs
+- 외부로부터 스스로를 지키는 면역계의 이상으로 오히려 자신의 인체를 스스로 공격하는
+자가항체에 의한 면역계이상질환
+- 자가항체(auto-antibody): 자신의 세포(self)를 공격하는 항체
+: 대부분 세포의 핵(anti-nuclear Ab) / 세포질(anti-cytoplasmic Ab) / 세포막을 공격함
+- 세포를 공격하기 때문에 전신질환으로 나타남
+- 하나 또는 두 종류 이상의 항체를 생성 (대부분 두 종류 이상의 자가항체)
+█ Diagnostic tests for...
+Well-known & Prevalent Autoimmune RMD
+1. Rheumatoid arthritis (RA) - 류마티스성 관절염
+2. SLE - 전신성 홍반성 루푸스
+3. Systemic sclerosis - 전신성 경화증
+4. Sjogren's syndrome - 쇼그렌증후군
+5. Immune-mediated infl. myopathy - 염증성 근육병증
+6. Axial spondyloarthritis (axSpA) - 축성 척추관절염
+7. Systemic vasculitis - 전신성 혈관염
+(ANCA-associated vasculitis, Behcet's disease)
+& Crystalline arthropathy - 결정 유발성 관절염
+(autoinflammatory RMD)
+pf) 오늘 배울 8가지 질환.
+위의 7가지 질환은 autoimmune RMD에 좀 더 가 있음 (mixed type 포함)
+아래는 autoinflammatory RMD에 포함되는 결절 유발성 관절염
+질환의 전형적인 양상을 제시하고 어떤 검사를 할거니? 식으로 문제를 내실 거라 하셨으니 각 질환별 전형적인 증상도 함께 알고 있어야 할 것 같습니다.
+1) Rheumatoid arthritis (RA) 26Pま★ 25ま
+pf) 신장기능검사에서는 근육이나 성별에 따른 이상 등 머리를 쓰는 게 많았다.
+알레류마 강의에서는 typical한 임상 양상 + 그에 따른 검사만 매치해서 외우면 됨.
+- RA: 만성, 다발성, 대칭성, 말초 관절의 미란성 관절염(erosive arthritis)
+- Erosion: partial loss of epithelium with intact basement membrane
+- 주 증상: joint pain, stiffness, swelling, decreased flexibility of the joints
+: 관절 – 통증, 뻣뻣해짐, 부음, 유연성 감소
+- 주로 손목, 손, 발과 같은 작은 관절 침범하나 큰 관절을 침범하기도 함
+- DDx with OA
+: OA는 많이 사용해서 발생하는 관절염, RA는 사용과 관계없이 자가 면역 반응에 의함
+Rheumatoid Arthritis (RA)
+Osteoarthritis (OA)
+전신 질환, 대칭적으로 발생
+사용과 상관없이 아침부터 뻣뻣한 증상
+손가락의 PIP joint를 침범
+많이 사용하는 쪽에서 발생
+비대칭적, 한쪽에서만 발생 가능
+사용할수록 아파짐
+손가락의 DIP joint를 침범
+26Pま
+RA인지 OA인지 감별하는 문제가 보통 많이 나온다.
+특징적인 임상 소견, 그것에 따른 진단, 맞는 검사 고르기
+특징적인 손의 소견 26Pま
+① 엄지 끝의 hyperextention (boutonniere deformity)
+② swan neck deformity
+③ MCP joint의 ulnar deviation
+pf) 실제로 실습 나가서 외래 보면 이런 손 모양을 가진 할머니들을 많이 볼 것
+pf) 문제에서 이 소견을 주고 진단, 검사를 고르게 함
+- 전신성 자가면역 질환: 관절 외 증상 동반(눈, 폐)
+- 75%가 여성 (자가면역질환은 여성의 유병률이 높음)
+- No cure → symptom control (소염제, 면역억제제)
+█ Diagnostic criteria for RA 26Pま★
+현재 가장 up-to-date 한 진단 기준:
+2010 ACR/EULAR RA classification criteria
+진단 기준에 맞춰서만 진단하지 않음.
+가장 중요한 건 임상 양상!!! 26Pま
+임상적으로 보았을 때 RMD 의심, but 진단 기준은 score 만족하지 못하는 경우 있음
+→ 이러한 경우에도 의심, 치료해야 함
+(다양한 임상 양상 보이는 것이 특징이니까)
+① 침범된 관절의 개수 (A)
+② 증상의 발현 기간 (D)
+③ 검사실 소견 (B,C)
+어떤 검사를 해야 하는지 반드시 알아야!! 26Pま
+RA 진단을 위해 필요한 검사 4가지 25Pま 26Pま
+pf) 이 4가지를 꼭!!! 기억해야합니다. RA와 SLE 검사에 대해 잘 알고 있어야!
+(1) RF (rheumatoid factor)
+(2) ACPA (anti-citrullinated protein Ab)
+- Anti-CCP (cyclic citrullinated protein) Ab
+- ACPA에는 여러 개가 있는데 그 중에서 Anti-CCP을 사용한다.
+(3) Acute phase reactant
+- CRP
+- ESR
+● Diagnostic tests for RA:
+(1) Rheumatoid factor (류마티스인자)
+- IgG의 Fc portion에 대한 비특이적으로 결합하는 자가항체
+→ 하나의 특정 장기가 아니라 전신을 침범하게 된다
+정상적으로는 내가 가지고 있는 IgG에 대한 항체가 없어야 함.
+- IgM RF (m/c, 그림에서 핑크색), IgA, IgG, IgE RF 존재
+- 진단 특이도 낮음 25Pま
+- IgG 외 다른 성분에도 반응하는 다반응성 물질
+- RA 이외의 만성 염증성 질환에서도 증가
+- RF 증가가 RA 진단에 도움은 되지만 특이도가 낮기 때문에 RF 양성이라고 해서 무조건 RA는 아니다.
+- RA 질병활성도 반영 X
+(2) ACPA (anti-citrullinated protein Ab) 25ま
+- citrulliin은 아미노산 중 하나로, 이를 포함하는 단백질을 citrullinated protein이라 함
+- RA 환자들이 Citrullinated protein에 대한 자가항체가 있음을 확인 → RA 진단에 사용
+- RF보다 RA에 대한 특이도가 높음 25Pま
+- 특이도: 검사 결과가 (+)일 때 실제로 환자가 양성인 가능성
+민감도: 검사 결과가 (-)일 때 실제로 환자가 음성인 가능성
+→ ACPA (anti-CCP Ab)가 양성이라면 RA인 가능성이 높다고 생각할 수 있다!
+26검안) 교수님께서 민감도와 특이도의 정의를 양성예측도 및 음성예측도의 정의와 혼동하여 설명하셨습니다. 민감도는 실제 질병이 있는 환자 중 검사 결과가 양성(+)으로 나올 확률이며, 특이도는 실제 질병이 없는 사람 중 검사 결과가 음성(-)으로 나올 확률입니다. 교수님께서는 “특이도가 높은 검사에서 양성(+) 결과가 나오면 질병의 확진에 유리하고, 민감도가 높은 검사에서 음성(-) 결과가 나오면 질병의 배제에 유리하다”는 취지로 말씀하신 것으로 생각됩니다.
+- 높을수록 more aggressive disease
+- 진단뿐만 아니라 질환활성도와 비례 (ACPA가 많을수록 RA가 심하다)
+- 대표적으로 Anti-CCP Ab (cyclic citrullinated peptide)
+pf) 이외에는 ACPA는 거의 없다. 임상에 나왔을 때 anti-CCP 검사를 RA의심 환자에게 시행하면 됨
+[ RA에서 확인되는 다른 자가 항체 ]
+RF, anti-CCP 외에도 Anti-CarP 등이 있음.
+나머지는 연구 단계 수준,
+임상에서는 사용되지 않는다.
+(3) acute phase reactant (ESR, CRP)
+- 전신성 염증 정도 반영, RA 질병활성도 반영
+: RA는 자가면역으로 인해 염증이 발생.
+염증 정도를 반영하는 ESR, CRP가 진단에도, 질병활성도 반영에도 활용된다
+- CRP (C-reactive protein)
+- IL-6에 의해 간에서 pentamer로 생성 (pro-inflammatory function 없음, inactive)
+→ 호중구 등에 의해 면역기능을 갖는 monomeric CRP (active form)로 분해됨
+- ESR (적혈구 침강속도)
+- 항응고제가 들어간 혈액 튜브가 수직으로 놓여진 상태에서 RBC가 침강하는 속도
+: 염증이 많을수록 침강 속도가 빨라진다
+- OA에서는 대부분 증가 X → 감별진단에 유용
+☑ 4가지 검사를 잘 기억하자! 26Pま
+RA가 의심된다 (특징적 손가락 모양 – swan neck deformity, Boutonniere, ulnar deviation)
+어떤 검사를 시행?
+→ ①RF ②Anti-CCP ③ESR ④CRP
+2) systemic lupus erythematosus (SLE) 25ま
+- 특징적인 malar rash
+- Systemic autoimmune disease with multisystemic involvement caused by
+Varying clinical presentations
+- mild mucocutaneous manifestations (rash) to multiorgan and severe CNS involvement.
+- Etiology: unknown (Genetic, immunological, endocrine, environmental)
+- Epidemiology
+- 가임기 여성 (남:여 = 1:9)
+- 남성, 어린 나이에 발병할수록 more severe clinical course
+- African-American > Asian, Hispanic > Caucasian
+- 폐경 이후 감소
+- autoantibodies including antinuclear antibodies (ANAs, 95-98%)
+- ANA가 95% 이상에서 양성이다. 즉, 루푸스지만 ANA가 양성이 아닌 경우도 있다. 25Pま
+malar rash 특징적
+입: 궤양이 생기기도 함
+폐: 침범 多, pleuritis, pneumonitis
+심장, 복부 통증, 신장 침범
+→ multiorgan disorder
+(
+[ Every Time It's Not Lupus! | House M.D. ]
+루푸스를 rule out 하는 영상
+영상 시청 뒤에 문자 퀴즈 진행했습니다.
+Q. 검사 결과를 말하면서 ‘얘가 이렇기 때문에 이건 lupus가 아니야!’라고 하는 검사가 있었다.
+검사의 이름은?
+→ ANA 검사 (선별 검사)
+█ Diagnostic tests for SLE 26Pま★
+<2019 EULAR/ACR classification criteria for SLE>
+SLE 진단을 위해 필요한 검사 4가지
+25Pま26Pま
+1. Fluorescent ANA (FANA) test: ANA titer ≥1:80
+- Entry criteria
+- 1:80보다 낮으면 SLE라고 볼 수 없어! 라는 것이 2019년의 진단 기준. but ANA가 음성인 루푸스도 있다. 임상 양상이 가장 중요!
+- 선별 검사로 ANA가 중요하다.
+2. SLE-specific Ab test (+):
+- Anti-dsDNA Ab, Anti-Smith (Sm) Ab
+- 루푸스에서 진단 특이도가 가장 높은 두 개의 자가 항체
+pf) 이 정도는 꼭 외우셔야 해요!! 26Pま
+- Anti-SS-A/Ro, SS-B/La
+3. Antiphospholipid Ab (+):
+- Anti-cardiolipin Ab, Anti-β2GP1 Ab, Lupus anticoagulant
+- 산부인과 질환에서 배운 것. 루푸스에서도 증가하는 경우가 많다
+4. Complement test: C3, C4 감소
+- 항원항체 반응으로 immune complex가 생성 多
+- classical pathway의 C3, C4를 소비해서 고갈됨
+- ANA검사가 항핵항체의 유무에 대한 검사라면 specific ANA test는 항체가 세포의 어느 성분에 존재하는지 검사
+- FANA에서 양성이면 anti-dsDNA 그 다음 항인지질항체검사, 마지막으로 보체검사 순서대로 진행
+- FANA와 Anti-dsDNA Ab 검사를 동시에 할 수 있음
+26검안) ANA (Antinuclear antibody)는 세포핵의 DNA, histone, 핵단백질 등에 반응하는 자가항체를 총칭하는 말입니다. ANA의 진단검사는 FANA, (각 질환별) Specific ANA antibody test 가 있습니다.
+FANA: ANA의 존재 여부를 선별하고, 항체 역가(titer)와 형광 패턴(pattern)을 확인하는 검사.
+Specific ANA antibody test: 특정 항원에 대한 자가항체를 확인하여 자가면역질환의 감별진단에 활용.
+앞으로 나올 SLE (anti-dsDNA, anti-Sm), Systemic sclerosis (anti-centromere), Sjögren syndrome (anti-SSA/Ro, anti-SSB/La), IIM (anti-Jo-1) 모두 FANA, specific ANA antibody test를 사용합니다.
+(1) Fluorescent ANA test (FANA) 25Pま 26Pま★
+- ANA검사 : 세포를 형광염색하기 때문에 FANA라고 함 (fluorescent), 파나라고도 부른다.
+- 평가의 첫 단계: 반드시 한 번이라도 1:80 이상의 역가(titer)를 보여야 SLE로 진단 가능
+- 세포핵 및 세포질 구성성분에 대한 자가항체 확인
+- 표준검사법: HEp-2세포를 이용한 간접면역형광법 (HEp2-IIFA)
+- 인간의 자궁경부암세포(cervical adenoca.)에서 유래된 HEp-2 세포가 전 세계적으로 널리 사용됨
+- 인공 배양된 세포(cultured cell substrate)에 환자의 혈청(ANA 포함)을 반응
+→ 형광물질이 연결된 anti-IgG와 반응 → 형광 패턴 및 형광강도 확인
+- 형광패턴에 따라 연관된 자가항체 및 자가면역질환 예측 (titer 높을수록 항체 많이 있는 것)
+- 슬라이드(10개 정도 well이 있음)의 세포는 HEp-2 (자궁경부암 세포 유래)
+HEp-2는 배양, 증식이 잘 됨
+- 환자 혈청 속에 ANA(항핵항체)가 있으면 슬라이드의 세포핵에 결합하여 염색이 됨
+- 자가항체가 없으면 아무 색도 나타나지 않음
+- 형광 염색을 가지고 있는 IgG가 붙으며 형광 패턴이 나타나고, 결합을 확인할 수 있다.
+동글동글한 것들이 세포 핵.
+세포질이 염색되는 자가항체가 있다면 세포질이 염색될 것이다.
+- 형광패턴에 따라 연관된 자가항체를 알 수 있다.
+모양에 따라 공격하는 antigen이 다름
+(DNA, histon, Lo-Ra 등... 어떤 protein인지)
+임상에서는 질병 예측까지 하기도 하고, 대부분 양성이 나오면 그에 따라 다음 검사를 한다.
+ex) 형광패턴이 homogeneous (균질형)이면 Anti-dsDNA Ab일 가능성이 높다.
+homogenous, diffuse 등 여러 소견이 있는데 원래는 전세계적으로 다른 말을 썼음.
+이 용어를 통일해서 분류했다.
+패턴별로 어떤 자가항체인지 예측, 관련 질환도 재확인할 수 있음
+25초) 어떤 패턴이 어떤 질환인지 자세하게 언급하지 않으셨습니다. 형광염색패턴에 따라 항핵항체의 종류와 그에따른 질환을 예측해볼 수 있다. 염색 결과 homogenous하게 균질하게 보이면 Anti-dsDNA Ab이고 루푸스임을 예측할 수 있다. 정도로 기억해주시면 될 것 같습니다.
+(2) SLE-Specific Ab test - anti-dsDNA, anti-sm (smith)
+: FANA (+)일 때 시행 (SLE가 강력히 의심될 땐 동시에)
+루푸스는 ANA에서 특징적인 homogenous한 패턴을 보이게 됨 (위의 핵 사진 참고)
+: 루푸스에 dsDNA에 대한 자가항체 (Anti-dsDNA Ab)가 있기 때문.
+- Anti-dsDNA Ab
+- SLE에서 가장 흔히 발견되는 자가항체 (SLE 환자의 70-98%에서 양성)
+- SLE의 진단 및 질병활성도 반영: 높은 진단 특이도(89-99%)
+- Lupus nephritis 발생과 관련됨
+- IgG, IgM, IgA있지만 SLE 발생과 가장 관련된 것: anti-dsDNA IgG
+- Method
+pf) 기억할 필요는 없고, 진단검사의학과라 말씀드리는 것
+- Crithidia luciliae indirect immunofluorescence (CLIF) test
+- Crithidia luciliae: 단세포 원생동물, interlocking circular dsDNA molecule인 kinetoplast를 지님
+- 특이도가 높아 표준 검사법으로 여겨짐
+- 단, 검사 시간이 길고, 수작업이 많고, 정성 검사라는 단점
+- Immunoassay : 매우 간단, 장비에 넣기만 하면 됨
+- ELISA, CLIA, FIA (SLE 진단 특이도가 ≥90%으로 입증된 immunoassay 사용)
+< CLIF test >
+아까처럼 슬라이드에 10개의 well
+이번에는 HEp-2 세포가 아니라 원생 동물인 Crithidia luciliae가 들어있다.
+Kinetoplast를 가지고 있음 (interlocking circular dsDNA)
+: dsDNA 뭉치같은 것
+환자의 혈청을 반응시킴 → anti-dsDNA가 환자 혈청에 있다면 kinetoplast가 진하게 확인되게 됨
+검사 오래 걸림, 수작업 많음
+양성/음성 (있는지/없는지)만 알고, 농도는 알 수 없음
+→ 질병 활성도 평가에 단점
+: 두 가지 검사를 함께 사용하는 경우가 있다.
+- ENA testing (Extractable nuclear antigen)
+- dsDNA외에 sm(smith)를 확인하는 검사
+- Extractable nuclear Ag (extractable with saline solution)이 코팅된 plate, strip에 환자 혈청을 넣어 해당 항원에 대한 자가항체가 있는 경우 양성 결과를 나타냄
+: anti-Sm, anti-ribonucleoprotein (RNP), anti-SS-A and SS-B (Ro and La), anti-Jo-1, anti-topoisomerase I (Scl70), anti-DNA-histone complex (chromatin) → Panel (profile) test
+- dsDNA: technically, not an ENA but most automated test systems routinely include this in the ENA profile (포함되지 않지만 dsDNA와 smith 같이 확인하기 위해 통상적으로 같이 포함)
+: dsDNA Ab는 형광염색을 하지 않고 ENA검사로도 확인할 수 있다.
+- Anti-Sm: 특이도 높지만 민감도 낮음 (Sm이 양성이면 루푸스일 가능성 높음, 하지만 루푸스여도 Sm이 음성인 경우가 많음) - Anti-Sm for SLE: 특이도 98-99%
+bead에 (ex. smith) antigen을 붙여서 반응하는 antibody가 있는지 확인
+ANA와 같이 처방하기도 하고,
+ANA가 (+)일 때 ENA나 dsDNA Ab 검사를 추가로 처방하기도 한다.
+검체를 장비에 넣기만 하면 되므로 직접 손으로 염색해서 하나하나 현미경으로 보는 것보다 훨씬 간편하기 때문에 ENA검사를 주로 한다.
+(3) Antiphospholipid Ab test
+- 세포막 구성성분인 인지질, 인지질결합단백, 인지질-단백결합체에 대한 자가항체
+- Anti-cardiolipin Ab
+- Anti-b2GP1 Ab
+- Lupus anticoagulant : prothrombin, β2GP1 등 인지질결합단백에 결합하는 heterogeneous class of autoAbs
+- SLE 환자의 50%에서 양성: SLE 진단 특이도/민감도 낮음
+: 특이도, 민감도 높지 않지만 50% 정도 양성 나오기 때문에 진단 기준에 포함됨
+- APA(+) SLE: 혈전증 경험 확률 높음
+- APA(+) 혈전증, 반복유산, 혈소판 감소증 ± SLE → APS (항인지질항체 증후군)
+pf) 기전은 몰라도 됩니다.
+(4) C3, C4 : 보체 검사 25ま
+- SLE → 대량의 면역복합체 형성 → C3, C4 consumption & depletion → 감소
+- 2012 Systemic Lupus International Collaborating Clinics classification (SLICC) criteria: C3, C4, or CH50 (total hemolytic complement)
+- C3, C4: classical pathway 반영 → more important finding
+: 2012년도 기준에는 CH50도 진단 기준에 포함되어 있었지만, 2016년도에는 classical pathway가 가장 중요하다는 것을 반영해 C3, C4만 진단 기준에 포함됨
+pf) 임상에 나가면 CH50을 같이 처방하는 선생님들이 계실 건데, 예전 기준에 포함되어서 계속 이렇게 쓰고 있는 거구나~ 하고 알면 됨
+- SLE 진단 시 50-89%에서 양성
+- 질병활성도 반영 (But not always)
+█ Tests for SLE disease activity monitoring 26Pま★
+- Disease activity monitoring: SLEDAI (SLE disease activity index)
+- most widely used:
+- Anti-dsDNA Ab
+- Complement (C3, C4)
+<루푸스의 질병 활성도를 보는 검사>
+- ANA – 반영 x (높다고 활성도 높은 게 아님)
+- Antiphospholipid Ab – 반영 x
+(혈전증 발생 위험률은 보임, 활성도는 관련 x)
+- 질병이 잘 치료되고 있는지 질병활성도를 모니터링 할 때 Anti-dsDNA Ab와 보체(C3, C4)를 이용한다. FANA검사로는 질병활성도를 모니터링하지 않는다. 25Pま
+25검안) anti-dsDNA ab는 증가할수록, complement는 감소할수록 질병의 활성도가 증가합니다.
+진단 : FANA, specific ANA, APA, 보체(C3, C4)
+█ QUIZ 26Pま
+50세 여자가 4년 전부터 양쪽 손이 아파서 병원에 왔다. 아침에 손이 뻣뻣하다고 한다. 양쪽 첫 번째와 두 번째 근위수지관절(PIP)에 압통과 부종이 있다. 진단을 위한 적절한 검사는?
+25, 26 동일 QUIZ 25ま(유사)
+1. 항핵항체검사(ANA)
+2. 특이항원검사(ENA)
+3. 항중성구세포질항체검사(ANCA)
+4. 사람백혈구항원-B27(HLA-B27)
+5. 항고리시트룰린펩타이드항체(anti-CCP antibody)
+답) 5번
+RA가 의심되므로 anti-CCP Ab 검사를 해야한다.
+이외에도 RF, ESR, CRP 검사를 할 수 있다.
+22세 여자가 한 달 전부터 뺨에 발진이 생겨 병원에 왔다. 점심시간에 산책을 시작한 이후로 더욱 심해졌다고 한다. 입 안에 궤양이 생겼다. 손목과 무릎에 부종이나 열감은 없다. 진단을 위해 적절한 검사가 아닌 것은?
+1. C3, C4 검사
+2. 항핵항체 검사
+3. 항sm 항체 검사
+4. 적혈구 침강 속도
+5. 항dsDNA 항체 검사
+답) 4번
+SLE가 의심되는 상황이다.
+25 QUIZ
+답) 4번
+루푸스가 의심되므로 항dsDNA항체를 검사할 수 있다.
+이 환자는 이미 C3, C4, FANA검사는 완료한 상태
+3) Systemic sclerosis (SSc, 전신성 경화증)
+- Skin 및 다양한 장기의 sclerosis (경화=섬유화)를 특징으로 하는 heterogenous disease
+- 다음 세 가지 hallmark (특징적 소견)을 보임
+1. Small vessel vasculopathy (소혈관병증)
+- Raynaud syndrome: 추위나 스트레스에 노출됐을 때 소혈관 반응 이상으로 손 끝, 발의 혈액 순환 감소로 창백해지면서 저리고 아픈 느낌이 발생되는 현상
+: 손이 차다고 느끼는 정도가 아님. 병적으로 아프고 저림. 색도 달라진다.
+- Fibroblast dysfunction leading to increased deposition of extracellular matrix (피부경화)
+: 피부가 섬유화로 인해 미끌미끌, 짧아짐, 비늘처럼 됨
+- Autoantibodies (자가항체)
+- Subsets: 침범되어 있는 피부의 범위에 따라
+- Diffuse cutaneous SSc : 팔꿈치, 무릎의 proximal portion, 얼굴 and/or trunk 침범
+- Limited cutaneous SSc : 팔꿈치, 무릎의 distal portion and/or 얼굴만 침범, trunk 침범 X
+- SSc without skin involvement : internal organ fibrosis, vascular changes, autoAb w/o scleroderma (내부 장기의 sclerosis)
+전신 경화증: 피부가 딱딱해지는 병
+병이 심각해지는 계기 (혈관병증)
+: 모세혈관 이상, 레이노 현상
+→ 대부분 미세 혈관에 생기는 혈관병
+면역학적 이상이 결국 장기, 피부의 섬유화
+(
+< 손발이 시리고 색이 변하는 레이노 증상의 원인이 되는 질병 – 생로병사의 비밀 >
+전신경화증 환자: 궤양, 피부 굳는 병, 레이노 현상 동반, 악화 시 생명도 위험
+기온이 내려가면 한기, 몸 상태 좋지 x
+남들은 추위 안 느끼는 가을부터 보일러 켜야 함
+손발 시퍼래지고 혈액 순환 안 됨
+→ 컨디션, 기분도 다운된다
+손가락이 짧아지고 여기저기 굳음 (주변도 땡김)
+군대에서 야간 훈련 시에는 손목까지 까매졌음
+처음 진단 시 폐 섬유화가 시작되면 예후 5년 정도라는 비관적인 진단,
+당시에는 뚜렷한 치료법 없었는데 30년간 투병하는 동안 악화 막는 약이 많이 개발됨
+1달에 1번 맞는 주사 치료 (면역 글로불린 주사)
+: 반복적으로 수지 궤양 생기면 손가락이 짧아짐, 자가 절단 될 수 있어 면역 조절함
+(
+<Stanford SCLERODERMA Rheumatologist Real Patient Exam>
+- 피부를 꼬집어도 잡히지 않고 미끄러지는 피부경화증의 증상 (비늘처럼)
+- 피부가 광택나게 보이는 shiny appearance
+█ Diagnostic tests for SSc (2013 ACR/EULAR criteria) 26Pま★
+pf) 전신경화증, 특징적인 레이노 현상, 손가락 짧아짐, 궤양인 환자가 왔다면 진단을 위해 나는 어떤 검사를 해야 할까?
+- 양 손에서 MCP 쪽으로 퍼져나가는 피부경화증만으로도 SSc 진단 가능
+- SSc-Specific AutoAb test:
+- FANA test: ~90% 양성, anti-centromere pattern
+- ENA test : Anti-centromere, Anti-topoisomerase 1 (Scl-70), Anti-RNA polymerase III
+AutoAb 확인하는 것이 진단 기준에 포함
+가장 잘 알려진 것: Anti-centromere Ab
+(ANA 검사에서 특징적인 패턴)
+혈액 검사로도 Anti-centromere Ab 확인 가능
+Anti-centromere Ab의 특징적인 소견!!
+이런 모양이 나타난다는 것 기억 26Pま
+26검안) centromere는 염색체의 잘록한 부분으로 세포분열 때 방추사가 붙는 곳입니다. 간기 세포핵에서는 수십개의 균일한 점, 분열기 세포핵에서는 정렬된 점들의 띠로 보입니다.
+pf) specific ANA testing 종류 세가지는 알면 좋지만 외울 필요 없어요. 그냥 SSc 의심된다면 ANA, ENA 검사한다는 걸 알면 됩니다.
+4) Sjögren syndrome – 건조 증상 26Pま★
+- 안구(keratoconjunctivitis sicca), 구강(xerostomia), 기타 다른 점막조직의 점진적 건조증상을 특징으로 하는 만성 류마티스질환
+- RA, SLE 등과 잘 동반됨, 관절 통증도 동반 多
+쇼그렌 증후군: 자가면역 질환
+침샘, 눈물샘 등의 부위 공격해 건조 증상
+(
+<오늘 아침 '힐링 건강주치의' - 내 몸을 공격하는 '쇼그렌 증후군!'>
+물 자주 마심, 식사도 국에 밥 말아 먹음
+(침샘이 말라 마른 음식이 잘 안 들어간다)
+가슴 타들어가는 기분, 입 안 벌어짐, 입냄새, 충치
+안구 건조증으로 수시로 안약 넣어야 함
+손가락 관절, 무릎 관절 통증
+눈물 분비량 측정(Schirmer test)
+: 정상 수치인 10mm에 미달
+pf) 침샘에 대해서도 검사한다. 5분동안 15ml 미만
+26초) 이라고 하셨는데 검색해보니 15분 1.5ml가 기준이라고 합니다...
+<2016 ACR/EULAR criteria>
+- Lab test:
+- Anti-SS-A (Ro) Ab 26Pま★
+- (ENA test)
+- 쇼그렌증후군의 60-75%에서 양성
+- Anti-SS-B/La Ab
+: 쇼그렌증후군의 25-50%에서 양성
+(2016 진단기준에서는 제외됨: 낮은 진단능)
+pf) 외래에서 검사할 수는 있겠지만 진단 기준에서는 빠짐
+- ANA(+), RF(+)
+– 2016 진단기준에서 제외됨
+- FANA test, ENA test 25Pま
+- FANA: ANA 1:80 이상 (speckled pattern)
+• RF: 약 50%에서 양성
+- 진단 기준에 들어가 있는 것은 SS-A 뿐이지만, 환자를 보게 되면 4가지 검사를 다 하게 될 것
+pf) RA에서는 ANA 검사 안한다! 시험에서 헷갈리지 마세요.
+5) Immune-mediated inflammatory myopathy (IIM) 26Pま★
+- 근육의 염증 및 위약감(weakness)을 특징으로 하는 자가항체(anti-Jo 1 등)에 의한 만성 근육염
+- Symmetric proximal muscle weakness (상완, 허벅지, 목)
+- Elevated serum muscle enzymes (CK, LDH, AST/ALT)
+- +/- Typical rash of dermatomyositis
+- 주로 50세 이상에서 발생 : 이러한 소견이 진단 기준에 포함되어 있음
+- Anti-Jo1 (+) : 가장 흔한 원인 (자가 항체)
+Alias: Idiopathic inflammatory myopathies
+pf) RMD의 진단명은 계속 바뀐다. 교수님이 학생이었을 때는 DMPM (Dermatomyositis, Polymyositis) 이라 했는데 지금은 IIM.
+- Subtypes:
+Polymyositis (PM): 근육염 only – 가장 흔함
+Dermatomyositis (DM): 근육염 + typical rash (눈두덩이 또는 손가락) - 두 번째로 흔함
+Inclusion body myositis (IBM)
+Juvenile dermatomyositis (JDM)
+Immune-mediated necrotizing myopathy
+Amyopathic dermatomyositis (ADM): 피부증상만 있음
+Heliotrope Rash: 눈 주변 발진
+Gottron's papule
+: Erythematous to violaceous papules(구진) over the extensor surfaces of joints, which are sometimes scaly.
+May occur over the finger joints, elbows, knees, malleoli and toes
+Gottron's sign:
+Erythematous to violaceous macules (자줏빛 반점) over the extensor surfaces of joints, which are not palpable.
+튀어나오지 않았음 (papule과 차이)
+- macule, papule 차이 참고
+█ Dx tests for IIM 26Pま★
+1. IIM-specific autoAb test (ENA test):
+- Anti-Jo-1: IIM 환자의 23-36%에서 양성 (특이도 90%)
+- Strong association w/ IIM: Anti-Mi2, Anti-SRP, Anti-PL7, Anti-PL12 (임상에서는 거의 x)
+- Anti-Mi2, anti-PM SCL, anti-SS-A/Ro, anti-SS-B/La, anti-Ku, anti-U1 RNP
+: 이처럼 다른 항체가 같이 양성으로 나올 수도 있다. 25Pま pf) 잘 알고 계셔야 합니다.
+2. Elevated muscle enzyme: CK, LDH, AST/ALT
+☑ IIM 의심 환자에서는 : Anti-Jo-1 검사와 muscle enzyme 검사!
+- 눈 위에 rash, 손가락의 papule이 있고 muscle weakness가 확인되는 환자에서 IIM이 의심이 될 때 제일 먼저 FANA검사를 하고, 양성이면 muscle enzyme과 함께 ENA검사로 Anti Jo-1 검사를 하면 된다.
+█ QUIZ 26Pま (26 추가)
+47세 남자가 수년 전부터 추운 곳에 가면 손가락 끝이 파랗게 변하고 저리다고 한다. 최근 손가락 피부가 두꺼워지고 단단해졌으며, 피부도 당기는 느낌이 있다. FANA 검사 결과는 그림1과 같았다. 이 환자에서 양성일 가능성이 가장 높은 자가항체는?
+1. Anti-centromere
+2. Anti-Jo-1
+3. Anti-dsDNA
+4. Anti-SS-A
+5. Anti-SS-B
+답) 1번
+anti-centromere 소견의 사진이다.
+56세 여자가 1년 전부터 눈에 모래가 들어간 듯 뻑뻑하고, 입이 말라 물컵을 손에서 놓지 못한다고 한다. 최근 충치가 많이 생겼고 입냄새가 심해졌다고 한다. Schirmer 검사는 양안 모두 4mm/5분이었다(정상 >15mm/5분). 2016 ACR/EULAR에 따라 이 환자를 진단할 때, 가장 적절한 검사는?
+1. RF
+2. Anti-Jo-1
+3. ANA
+4. Anti-SS-A
+5. Anti-SS-B
+답) 4번
+쇼그렌 증후군이 의심된다. 가장 중요한 검사는 Anti-SS-A(Ro)
+6) axial spondyloarthritis - 요통 26Pま★
+pf) 예전에는 강직성 척추염이라고도 불렸다.
+- Chronic inflammatory rheumatic musculoskeletal disease with a predilection for the axial skeleton (척추 & SI joint 천장관절)
+- Entry criteria: Back pain for ≥3 mths w/ onset before age 45
+pf) 워낙 흔한 증상이라 진단이 어려움.
+1. Chronic inflammatory back pain
+- ASAS criteria for inflammatory back pain criteria include 4 of the 5 following:
+improvement with exercise, pain at night, insidious onset, age at onset<40 years,
+no improvement with rest
+2. Excess spinal bone formation (척추뼈 과형성)
+3. ± Radiographic sacroiliitis (천장관절염)
+4. ± 말초 증상 (arthritis, enthesitis 부착부염, dactylitis 손발가락염) 및 근골격계 외 증상 (acute anterior uveitis, inflammatory bowel disease, psoriasis (건선))
+: 어깨 통증, 발뒤꿈치 통증, 무릎 통증 등 관절염, 눈의 포도막염도 흔히 발생
+부착부염 = ligament, tendon의 염증
+반복적인 염증으로 인해 디스크가 있어야 할 곳에 척추뼈가 형성
+→ 새우 등처럼 굽어지는 특징적 소견
+Sacroiliitis: 척추관절염에서 가장 먼저 침범
+: 특징적인 소견이나, 천장관절염이 나타나지 않은 축성 척추관절염도 존재.
+sacroiliitis가 없다고 축성 척추 관절염을 배제할 수는 없음
+초기 증상: 척추, 골반 고관절의 통증
+어깨 관절, 엉덩이, 무릎 관절, 발뒤꿈치까지도 생김 (좀 큰 관절, 중심축의 관절염)
+→ 증상 심각해지면 척추에 염증 반복되며 척추뼈가 합쳐지고 굳음, 움직임 불편해짐
+천장관절 (척추의 천골+골반뼈 장골 만나는 곳) 염증은 거의 모든 환자에게 나타나는 현상
+(
+<류마티스 질환과 싸우는 청춘 특집 2편 강직척추염>
+척추에는 큰 문제 없었으나, 골반 CT에 하얀 부분이 보임: 굳어가기 시작하는 초기
+천장 관절은 강직성 척추염에서 가장 빨리 침범하는 관절.
+굳어가는 시기가 보였지만 바로 치료하지 않음 (당시에는 삶의 질이 조금 정도)
+→ 이후 통증 심해짐. 송곳으로 견갑골, 허리 찌르는 느낌
+말이 강직성 척추염이지, 척추 외에 무릎, 발목, 손목 등 통증이 여러 곳에 발생
+pf) 척추 중심, 천장 관절염이 특징, 외에도 다발성 관절염 증상
+예전에는 강직성 척추염이라고 불렀는데 질환명이 바뀌었다.
+● 2009 ASAS: Radiographic sacroiliitis 유무에 따라
+1. Radiographic axial spondyloarthritis (r-axSpA) = Ankylosing spondylitis (강직성 척추염, AS)
+2. Non-radiographic axial spondyloarthritis (nr-axSpA)
+- WITHOUT radiographic sacroiliitis
+- 임상 양상, 동반 질환, 치료 방법 및 치료 반응 측면에서 두 환자군이 매우 유사
+→ 동일한 질환 스펙트럼의 일부로 보고 있음
+- 다른 질환과 공통된 증상(요통)을 보이기 때문에, 특히 방사선학적 천장관절염이 없거나 HLA-B27(-) 경우 진단이 늦어질 수 있음
+→ 류마티스 질환 중 진단 지연이 가장 긴 질환 중 하나 (>7년)
+: 정확하고 신속한 진단이 최적의 치료 결과에 매우 중요
+pf) 위의 영상에서 여러 환자들이 나오는데, 여러 병원을 전전하다 (정형외과, 마취통증외과) 겨우 진단이 된 환자들도 있다.
+█ Diagnostic tests for AxSpA 26Pま★
+- 2009 ASAS classification: 진단 민감도 83%, 특이도 84%
+→ 더 높은 특이도가 요구됨 → 2025 ASAS/SPARTAN revised classification (Sn/Sp ~77%/~91%)
+1. HLA-B27 (+)
+- B*27 (+) 인구에서 axSpA 유병율: 5-6% (전체 0.1-0.5%의 10배)
+pf) 진단면역 검사 총론에서 배웠다. 개개인이 나타내는 유전자가 HLA
+사람 간 다르게 생기는 polymorphism을 가장 잘 반영.
+2. CRP 증가 (>0.5 mg/dL) - 염증 질환이기 때문
+이전에는 영상 소견에서 sacroiliiatis 확인되었을 때로 정의.
+2025년에는 MRI에는 1점을 더 줌
+(가장 좋은 검사, 일차적인 검사를 지정)
+2009년 ASAS에도 포함되었던 것:
+HLA-B27, CRP 증가
+* HLA: 개인 식별 마커로 사용되는 유전자, 다형성을 반영
+HLA의 다양한 유형 중 HLA-B27을 가진 사람은 축성척추관절염을 동반할 가능성이 높다는 것
+→ Axial spondyloarthritis 의심 환자에서 HLA-B27 검사를 시행
+- ANA 검사를 하지 않는다. HLA-B27과 CRP 검사 두 가지를 한다.
+Disease activity: ASDAS
+- ESR, CRP
+질병 활성도가 ESR, CRP (염증 정도)에 따라 정해진다.
+26) 아래는 올해와 조금 다른 슬라이드라 참고용으로 남겨둡니다.
+High prevalence of HLA-B*27(human leukocyte Ag)
+➔ Lab test: CRP , HLA-B*27 유전형 검사
+Diagnosis
+- HLA-B*27 유전형 검사
+- CRP
+Disease activity: ASDA
+- ESR, CRP
+- HLA-B27은 진단을 위한 검사, 질병 활성도를 보기 위해서는 ESR, CRP
+7. systemic vasculitides (noninfectious)
+pf) 혈관염은 조금 어렵다. 특징적으로 다리에 papule과 같은 소견, 다발성으로 여러 장기 침범
+베체트 병은 특징적인 그림 소견이 중요하다!
+- 자가면역 및 자가염증반응에 의한 비감염성 전신성 혈관염
+: 혈관벽의 염증과 그로 인한 조직손상을 공통적인 특징으로 하는 이질적인 질환들의 집합
+- 침범하는 조직 또는 장기에 따라 증상과 징후가 매우 다양 (진단이 어려움)
+- 정확한 분류 및 진단: 치료 및 예후에 매우 중요
+CHCC 2012년 criteria:
+- 현재로서 vascuitides를 가장 잘 분류
+- 가장 잘 알려진 classification
+- 혈관을 크기에 따라서 분류
+ANCA-Associated vasculitis
+Small vessel vasculitis (small intraparenchymal arteries, arterioles, capillaries, and venules. Medium arteries and veins may be affected)
+Behçet’s syndrome
+Variable vessel vasculitis (no predominant type of vessel involved that can affect vessels of any size (small, medium, and large) and type (arteries, veins, and capillaries)
+모든 크기의 artery, vein을 침범
+(1) ANCA-associated vasculitis (AAV)
+- ANCA: anti-neutrophil cytoplasmic Ab
+- Neutrophil, monocyte의 cytoplasmic granule에 존재하는 항원인 PR3, MPO에 대한 AutoAb
+→ Neutrophil, monocyte activation
+→ Small vessel wall inflammation/injury
+PR3 (+)
+Granulomatosis with polyangiitis (GPA, Wegener's granulomatosis)
+: GPA의 80-90%에서 PR3 +
+granuloma 형성하는 게 특징
+MPO (+)
+Eosinophilic granulomatosis with polyangiitis (EGPA, Churg-Strauss syndrome) : ~40%에서 MPO+
+(GPA + eosinophilia & asthma)
+Microscopic polyangiitis (MPA): MPA의 60~85%에서 MPO +
+polyangiitis : 여러 개의 혈관을 침범
+PR3, MPO 양성인 질환들 알고 있으면 됨
+- Non-specific symptoms associated with inflammation:
+fever, fatigue, muscle and joint pain, weight loss
+- Specific type is classified based on:
+Pattern of organ involvement, AutoAb
+vasculitis는 임상 양상이 모호함.
+쇼그렌 증후군 등은 특징적인 임상 양상이 있었지만, 혈관염은 침범 장기에 따라 다름.
+어떠한 소견이 특징이라 말하기 쉽지 x
+GPA: lung, kidney 침범.
+다른 장기 침범하면 그에 따른 다른 증상
+어떤 자가항체가 양성인지,
+혈액 검사에서 eosinophilia 있는지
+Dx for AAV: 26Pま★
+1. ANCA,
+2. Eosinophil count
+● ANCA test
+- Indirect immunofluorescence (IIF), immunoassay
+- PR3(+): GPA
+- MPO(+): MPA, EGPA
+cytoplasm이 진하게 염색: C-ANCA
+nucleus 주변이 염색: P-ANCA
+1. Indirect immunofluorescence (IIF)
+- PR3: C (cytoplasmic)-ANCA → GPA
+- MPO: P (peri-nuclear)-ANCA → MPA, EGPA
+- MPA일 가능성이 CSS일 가능성보다 높다.
+pf) 흔한 질환이 아닙니다. 이런 검사가 있구나 정도로 알아두세요.
+dsDNA 검사와 비슷함. (슬라이드에 염색하는 법, 장비에 넣는 ELISA 방법)
+(HEp-2 cell – ANA, 원생동물 – dsDNA)
+ANCA도 슬라이드로 보는 법, 장비로 immunoassay하는 법이 있다.
+지금 슬라이드에 염색하는 건 neutrophil
+pf) 각각의 패턴이 어떤 antigen이랑 연관되는지 외워야 하는데, 저는 안 낼 거예요~
+C-ANCA가 나오면 GPA를 의심, P-ANCA가 나오면 MPA나 eGPA 의심하는 식으로 진단에 활용.
+실제 혈관염 의심 환자에서 많이 처방하는 검사. 알고는 있어야 함.
+2. Anti-PR3, anti-MPO Ab (Immunoassay)
+26Pま★
+장비에 넣어서 하는 검사.
+예전에는 1번(형광 염색) 검사 많이 사용, 하지만 슬라이드 검사는 판독에 주관성 들어감, 염색 등 검사자의 능력에 따라 양성/음성이 차이남
+→ immunoassay를 1차적으로 권유하고 있다
+(2022 recommendations for AAV:
+IIFA의 검사법간 성능 차이 및 주관적 판독 문제)
+→ 1차 검사: Immunoassay (IA)
+→2차 검사: another IA or IIF
+- Eosinophil count ≥1000/μL → EGPA
+pf) 혈관염(증상 모호) 의심 환자, small vessel 침범하는 것 같을 때 두 가지 검사 가능
+pf) ANCA associated vasculitis에서 PR3와 MPO를 확인하는 검사를 한다. 정도 알면 됩니다.
+(2) Behçet's syndrome 26Pま★
+- A primary systemic vasculitis affecting veins and arteries of any size (variable vessel vasculitis)
+- Historically, occurred in regions along the ancient Silk Road :한국도 포함 (중국, 몽골, 러시아)
+- Highest prevalence is found in Turkey (42/10,000)
+- Mean age at diagnosis: ~30 years (majority 15-45 years)
+- 임상 증상 다양함
+- Heterogeneous clinical manifestation:
+- Recurrent mucocutaneous lesions: Recurrent aphthous(작고 둥근) oral ulcers (hallmark, m/c), genital ulcers, and uveitis 26Pま
+- Major organ involvement: ocular, neurologic, vascular, & gastrointestinal manifestations
+- 구강궤양과 genital ulcer, 포도막염을 특징으로 한다.
+- HLA-B*51: 50-80%에서 양성
+- But, 일반인구의 15%도 양성→ 진단적 가치 낮아 진단 기준에 포함하지 않음 26Pま
+- FANA, ENA 검사 아니다!
+26Pま
+pf) 특징적인 그림 소견. 나오면 배체트 병 의심해야 함!
+- The two m/c used classification: ISG 1990, ICBD 2014
+- Dx: largely based on clinical presentation
+- Lacks pathognomonic biologic or histologic diagnostic features (특징적인 검사/조직 소견 X)
+: 진단 검사 따로 없음, 혈액 검사 등 진검에서 하는 검사가 포함 x
+- Pathergy test: hypersensitivity skin reaction induced by needle prick
+- 눈, 뇌, 폐와 같은 major한 공간도 침범 가능함
+pf) Pathergy test: 배체트병의 특징적 소견. 바늘로 찔렀을 때, 24~48시간 이내에 구진 또는 농포가 발생 (과민반응)
+- HLA-B51
+: BS의 50-80%에서 양성이지만 (Silk road쪽의 사람에게 많은 HLA type)
+일반인구에서도 발생빈도 높아(15%) 진단적 가치 낮음
+→ 관련은 있으나 진단 기준에는 포함 X 26Pま
+8. crystalline arthropathies 26Pま★
+- 관절에 crystal이 침착되며 염증 유발 (자가 염증 질환)
+- MSU (monosodium urate monohydrate) crystal: Gout (통풍)
+: 바람만 스쳐도 아프다고 해서 통풍
+- 고요산혈증(uric acid) → 관절에 요산 결정(tophi) 침착 → 재발성 발작성 통증
+- 요산: purine 대사산물
+– 고퓨린식이(고기 및 고기의 내장류, 해산물, 맥주 등 알코올 섭취) 26Pま
+- 엄지 발가락 관절(1st MTP joint, m/c), 손가락 관절 등
+- 맥주, 고기를 먹거나 운동할 때 purine의 대사산물인 요산이 많아지면 관절에 요산결정이 침착되면서 급성 염증을 일으켜 통풍을 일으킴. 가장 잘 침범하는 부위가 엄지발가락 관절
+ex) 맥주, 삼겹살 먹었는데 다음 날 엄지발가락이 너무 아팠다
+- CPPD (calcium pyrophosphate dihydrate deposition) disease: pseudogout (가성통풍)
+- knee joint 多
+- BCP (basic calcium phosphate (hydroxyapatite)) crystal
+- 세 종류의 calcium phosphate 결정에 의한 관절 또는 관절 주위 염증
+- carbonate substituted hydroxyapatite, octa-calcium phosphate, tri-calcium phosphate
+pf) CPPD, BCP는 있다는 것만 알고 Gout를 알면 돼요
+25Pま
+- Polarized microscopy (편광현미경) 26Pま
+- 정형외과, 류마티스 내과에서 통풍 의심 환자에게 반드시!! 시행하는 검사
+- 관절강 내 윤활액(synovial fluid)을 뽑아서 편광현미경으로 결정을 확인 – needle 모양
+- Shape, birefringence 로 결정 구별
+- MSUM (통풍): rod, needle shape.
+- Strong (very bright) negative birefringent (yellow when parallel to the light ray)
+- CPPD (가성통풍): rectangle, rhomboid, rod shape.
+- Weakly positive birefringent (blue when parallel to the light ray)
+pf) needle 모양 소견 사진 보여주고 의심 질환 묻는 게 USMLE 문제
+Alizarin red S 염색
+- BCP crystal은 편광현미경으로 확인할 수 없어서 Alizarin red S 염색을 해서 본다.
+통풍이 의심되면 해야하는 검사는 편광현미경 검사이다. 25Pま 26Pま
+█ QUIZ 26Pま (26 추가)
+55세 남자가 3개월 전부터 계단을 오르기 힘들고 머리를 빗을 때 팔을 들기 어렵다고 한다. 진찰에서 양쪽 윗눈꺼풀에 보랏빛 홍반이 있고, 손가락 관절 신전부에 붉은 구진이 있다(그림1). 혈청 CK 3,200 U/L (참고구간 20-200 U/L)이다. 이 환자에서 양성이 예상되는 자가항체는?
+1. Anti-Jo-1
+2. Anti-PR3
+3. Anti-MPO
+4. Anti-SS-A
+5. Anti-dsDNA
+답) 1번
+IIM을 의심. IIM의 가장 흔한 원인이 되는 항체가 Jo-1
+23세 남자가 1년 전부터 서서히 시작된 허리 통증으로 왔다. Pelvic MRI에서 양측 천장관절 주변 장골과 천골에 연골하 골수부종(subchondral bone marrow edema)이 관찰되었다(그림1). 진단을 위해 시행해야 할 가장 적절한 검사는?
+1. RF
+2. ANA
+3. Anti-SS-A
+4. HLA-B27
+5. HLA-B51
+답) 4번
+축성 척추 관절염을 의심. 가장 연관된 항체가 HLA-B27
+30세 남자가 1년에 5–6회 재발하는 통증성 구강궤양으로 내원하였다(그림1). 최근 시야가 흐려지고 눈이 충혈되었으며 안과에서 전방포도막염(전방축농)을 진단받았다. 정맥 채혈 부위에 48시간 후 농포가 생겼다(그림2). 이 질환에 대한 설명으로 적절한 것은?
+1. ANCA 검사가 진단에 필수적이다.
+2. HLA-B51 검사가 진단에 필수적이다.
+3. 진단은 주로 임상양상에 근거한다.
+4. ESR, CRP가 질병활성도를 반영한다.
+5. 조직검사에서 특징적인 육아종이 관찰된다.
+답) 3번
+배체트 병을 의심. ANCA나 B51 검사가 필수적이지는 않다.
+진단은 주로 임상 양상에 근거
+40세 남자가 회식에서 삼겹살에 맥주를 마신 다음 날 새벽, 오른쪽 엄지발가락 관절이 갑자기 붉게 붓고 이불만 스쳐도 아파서 왔다. 진단을 위해 시행해야 할 검사는?
+1. 항핵항체
+2. 류마티스인자
+3. Anti-CCP Ab
+4. ESR, CRP
+5. 관절강액 편광현미경 검사
+답) 5번
+gout를 의심. 편광현미경 검사해야 함
+pf) 쉽다. antibody 종류만 안 헷갈리면 됨!
+3. 알레르기질환에서의 진단검사
+pf) 알레르기 질환은 공격해야 할 외부 물질을 공격하긴 하지만, 과하게 공격하는 것
+불필요한 과한 면역 반응이 특징
+- 면역체계의 과민성 반응(hypersensitivity)으로 대부분의 사람에게 문제가 되지 않는 물질 (항원, 알레르겐)이 특정인에게 불필요한 면역반응을 일으키는 것
+- 천식, 알레르기비염/결막염, 아토피피부염
+- 식품/약물알레르기, 두드러기, 아나필락시스
+- 병태생리: Complex interaction between genetic & environmental factors
+- 최근 전세계적으로 유병율 증가
+- 알레르기 질환의 원인= Allergen (알레르기항원) : IgE와 반응하여 알레르기 반응을 유발하는 항원 25Pま - 다양한 물질이 작용할 수 있음
+- 대부분의 알레르기 유발물질은 여러 allergen의 복합체
+- allergen에 대한 IgE: 여러 종류의 allergen에 동시에 반응하는 polyclonality(다클론성)을 보임
+→ 알러젠 검사에서 여러 종류의 알러젠에 동시 양성
+- physical exam 중요
+IgE dependent mast cell activation & eosinophil infiltration
+➢ Immediate response (type 1 hypersensitivity, 항원 재유입 수 분내) : allergen → IgE → mast cell, basophil activation: histamine, prostaglandin, leukotriene 분비
+➢ Late response (항원 노출 1-2시간 후 시작) : 즉시형 반응에 의해 eosinophil 을 비롯한 여러 염증세포 및 mast cell에 의한 염증반응
+█ 알레르기 질환의 진단검사
+: 환자 자체에게 시행하는 체내검사(in vivo)가 있고 혈액으로 하는 체외검사(in vitro)가 있다. (자가면역질환에서는 체내검사가 없다는 차이점)
+pf) 체내검사는 중요하지 않지만 간단히 다루고 넘어갈게요.
+pf) 진단검사 분야는 아니지만, 몸에 직접 하는 검사의 한계로 최근에는 검체 검사를 많이 함
+- 체내검사(in vivo)
+- 알레르기 피부시험
+: 피부에 주사로 직접 소량의 allergen을 주입하여 알레르기 반응 관찰
+- 한계) 피부묘기증, 아토피피부염, 피부질환 환자에서 시행 & 판독 어려움
+피부묘기증: 그리는 대로 부어 오르는 모양
+- 항원유발시험
+: 식품 (Food allergy), 호흡기 알러지(알레르기성비염, Asthma)
+- Allergen으로 의심되는 항원에 소량 노출시키고 그 양을 점차 늘려가며 임상적 증상이 나타나는지 모니터링 → 환자 위험 요소 있음 (아나필락시스 환자 검사 불가)
+- 피부 첩포검사 : 접촉성 피부염을 진단하기 위한 검사이지만 역시나 위험하고 불편하다.
+- 체외검사 (in vitro) - 체내검사의 한계를 극복
+- allergen 특이 IgE Ab test
+- allergen에 대한 감작된 IgE를 가지고 있는지 검사하는 방법
+- Total IgE, eosinophil count, etc. (보조적으로 시행)
+█ 알레르기 항원 특이 IgE 항체 검사 25Pま 26Pま★
+: 항체 항원 반응을 이용하여 환자의 혈청에서 알레르기항원 특이 IgE를 측정
+- 혈액을 알레르겐이 포함된 시약과 반응시키고 반응하는지를 보는 검사
+알레르기 질환의 1차 선별검사
+체내검사와 동시에 시행하기도 한다.
+- 검사 튜브에 108종 이상의 알레르기항원이 붙어있음
+- 양성이 나온다고 그 항원에 대해 무조건 증상이 나타나는 것은 아니다. (선별검사이다.)
+장점)
+- 환자 위험 요인이 없음.
+- 아토피피부염, 피부묘기증, 광범위 피부질환이 있는 환자에게도 시행 가능 26Pま
+- 객관적인 정량 검사 결과를 얻을 수 있음. (질환 얼마나 심한지 확인 가능) 25Pま
+- 약물치료에 영향 받지 않음(anti-histamine, corticosteroid, etc).
+: 피부나 조직에서 일어나는 실시간 면역 반응을 평가하는 것이 아니라, 검사실에서 혈액 검체 내 순환 항체를 직접 측정하기 때문에 약물 치료의 영향 받지 않음.
+cf) 피부 검사나 항원 유발 검사 할 경우에는 약물 치료하고 있으면 반응 x
+<결과해석 시 주의사항> 26Pま★
+아무 증상 없는 환자에서 양성으로 나오는 물질들이 많을 수 있음.
+- 알레르기항원 특이 IgE 양성: 혈액이나 피부에서 감작을 확인하는 것이지 알레르기 질환을 확진하는 것 X.
+- 병력과 부합해야 알레르기 원인항원으로 진단 가능. 25Pま
+- 확진을 위해 필요한 경우 유발시험 시행.
+- 무증상 환자에서 특이 IgE 양성: 무증상 감작 상태로서 향후 알레르기질환으로 발전할 가능성 있는 것으로 해석
+- IgE 항체 수치가 높을수록 임상적으로 의미 있는 감작 또는 알레르기질환일 가능성이 높아짐.
+- 증상과 비례의 정도는 알레르기항원마다 차이가 있음.
+: 호흡기 알레르겐 특이 IgE 검사는 환자의 증상과 높은 일치율을 보이지만, 식품 알레르겐의 경우 '위양성(무증상 감작)＇이 흔함. (비례하지 않는 경우가 많다)
+- 알레르겐, 표적장기(피부, 호흡기계, 소화기계), 환자 연령, 지리적 위치, 질환 중증도, 항원 노출 후 검사까지 경과 시간에 따라 검사의 민감도 및 특이도 달라짐
+➔ 해당 임상 상황에 유용성이 높은 항원을 골라서 검사!
+<검사 시 고려사항>
+- 소아:
+- 알레르기 질환의 초기 임상증상(습진, 쌕쌕거림, 비염, 위장관증상)을 보이는 경우
+→ 초기에 검사하여 회피요법 및 약물 요법을 시행함으로써 알레르기질환으로의 진행을 막도록
+- 소아에서는 증상이 명확하지 않은 경우, 식품 알레르겐은 생략할 수 있음.
+- 식품에 대한 감작 상태인 경우가 많아 많은 양성 결과를 보임.
+- 소아는 장관 면역계가 아직 미성숙하여 식품 항원에 자주 노출되면서 알레르기 반응이 없음에도 allergen-specific IgE만 양성으로 나오는 감작(Sensitization) 상태가 흔함.
+- IgE 수치를 함께 보고: 수치가 높은 경우 감작 및 알레르기 질환으로의 진행 예측이 가능하도록 함.
+- 처음에 의심될 때 초기에 검사하여 회피요법 및 약물 요법을 시행해서 알레르기 질환으로의 진행을 막는 것이 좋다.
+● 알레르기항원 특이 IgE 항체 검사하는 두 가지 방법 : (1) 다중 동시검사 (2) 개별 정량검사
+다중 동시검사 (multiple allergen simultaneous test, MAST) 25ま
+: 알레르기병력이 모호하여 개별 정량검사 선택이 어려울 경우, 여러가지 알레르기항원이 부착된 스트립에 환자 혈청을 반응시켜서 반정량적으로 가능성이 있는 알레르기항원을 확인하는 선별 검사
+- 선별검사로 이용 : 알레르기병력이 모호하여 개별 정량검사 선택이 어려울 경우
+- 한 번에 90~100개 정도의 여러가지 항원이 부착된 스트립에 환자 혈청을 반응시켜서 반정량적(semi-quantative)으로 확인 (e.g – 알레르겐 108종. 어떤 경우에는 150개까지도 함)
+- 정확한 양이 아니라 대략적인 신호의 양을 확인하는 검사
+- 여기서 높게 나온 항원이 있다면 그 항원에 대한 개별 정량검사를 시행
+- Allergen-coated strip → Ag-IgE Ab reaction → color → semiquantitative analysis
+- 발색 정도를 보고 양성/음성 판단
+- 조선대병원에서 시행하고있는 108개 항원에 대한 다중동시검사
+- 꽃가루, 곤충, 진드기 등
+2. 개별 정량검사 (Specific IgE test)
+임상상과 맞아서 정말 의심되는 항원이 있을 때 정량적으로 정확한 농도 값을 확인
+MAST 검사를 시행한 후 가장 의심되는 질환을 Specific IgE test로 확인)
+- 의심되는 알레르기항원을 골라 allergen 특이 IgE의 정량값을 확인할 수 있는 검사 26Pま
+- 개별 항원에 대한 특이 IgE 정량(quantitative)측정
+- immunocap에 보고자하는 allergen이 들어있고 환자의 혈청을 넣었을 때 IgE가 반응하면 색깔이 나타난다. 이 색깔의 양을 통해 정량 측정하는 방법
+항원 항체 반응을 이용.
+█ 알레르기 질환의 진단보조검사
+pf) 알레르기 질환 의심 될 때 보조적으로 사용: total IgE, eosinophil 검사
+하지만 다른 질환에서도 증가할 수 있다. 알레르기 질환 진단은 불가
+- serum total IgE
+- 성별, 연령, 인종, 유전소인, 특정 질환, 흡연, 알레르기항원 노출 등 여러 요소에 의해 영향 받음
+- IgE 농도가 정상이라고 알레르기 질환의 진단 및 향후 발생 가능성을 배제할 수 없음.
+- 면역결핍질환(감소), 기생충 감염, 알레르기 기관지 폐 아스페르길루스증(ABPA) 진단에도 이용 - 임상적 유용성
+: 무증상 영아, 소아에서 알레르기 질환 발생 가능성 예측 지표
+: 성인 만성 알레르기 질환의 특정 유형에서 예후 인자
+- Eosinophil count
+- 히스타민, 트립신분해효소(tryptase), 호산구양이온단백 (eosinophil cationic protein, ECP), 류코트리엔(leukotrienes)
+pf) 소아에서 아토피, 알레르기 비염이 의심된다면? 바로 알레르기항원 특이 IgE 항체 검사를 하셔야합니다~
+4. 원발성 면역결핍증에서의 진단검사
+- Heterogeneous group of disorders that result from defects in immune system development and/or function
+- >250 different disorders identified
+: New disorders continually being recognized
+- Most results from inherited defects (유전적 결함)
+: 최근에는 자가항체에 의한 후천성 형태(acquired form)도 보고된 바 있음(anti-IFNr autoAb)
+- 유병율: very rare
+- Worldwide: 1/10,000-50,000
+- Korea: 2.2/100,000 (XLA, CGD, etc)
+- 진단적 한계로 저평가되었을 가능성 (유전 검사 등 검사가 많음)
+희귀병, 소아에서 발생하는 질환이기에 특정 한두개 병원에 몰려있음. + 진단 어려움
+2021년도 한국 데이터.
+XLA가 국내에서 가장 흔한 PID
+(X 염색체에 유전적 결함이 있어 immunoglobulin이 없는 질환)
+많은 단계와 많은 매개물 포함하고 있음.
+26) 그냥 이렇게만 보시고 지나가셨습니다
+300여개 이상 질환.
+계속해서 PID 발견되고, 새롭게 정의됨
+이런 표가 10개 정도 있다
+█ PID의 임상양상
+- B cell & antibody
+: Pneumococcus, H. influenzae 와 같은 encapsulated bacteria에 의한 호흡기계 감염 및 패혈증
+- T cell: Virus, Mycobacteria, Fungus
+반복적으로 자주 감염되는 병원체의 양상에 따라 B cell & antibody, T cell 감별할 수 있음
+PID 검사를 도식화해 간단히 표현한 알고리즘
+반복 감염 있는 환자(소아)에서 PID 의심
+→ CBC 검사
+→ 알고리즘 따라 단계적 검사 시행
+→ 유전 검사 = 확진 검사
+█ QUIZ 26Pま 26, 25 동일
+10세 남아가 쌕쌕거림, 전신 가려움증과 피부 발진으로 병원에 왔다. 증상은 생겼다 없어졌다 하는데 환절기에 더 심한 것 같다고 한다. 어머니는 알레르기 비염이 있고, 아버지는 천식으로 흡입제를 사용하고 있다. 피부를 긁으면 긁은 모양을 따라 두드러기처럼 가렵고 붉게 변하면서 부어오른다. 진단을 위한 적절한 검사는? 25ま
+1. 호염기구수
+2. 알레르기 피부 시험
+3. 인터페론감마 분비 검사
+4. 호흡기 알레르겐 유발검사
+5. 다중 알레르기항원 특이 IgE 동시 검사
+답) 5번
+‘피부를 긁으면 긁은 모양을 따라 두드러기처럼 가렵고 붉게 변하면서 부어오른다’
+: 피부묘기증 환자이기 때문에 피부단자검사에서는 판독이 어렵다.
+pf) 임상 양상에 따라 검사 매치하는 게 중요!! 26Pま
+질환
+진단 검사
+질병활성도
+특징
+RA
+RF (+); 특이도 낮음
+anti-CCP ab (+)
+ESR,CRP 증가
+ESR, CRP 증가
+RF보다 ACPA의 특이도가 높고, ACPA는 예후와 강한 연관성
+OA와 감별진단 필요
+SLE
+FANA test (+)
+specific ANA test (+)
+Anti-dsDNA Ab
+Anti-Sm Ab
+Anti-SS-A/Ro, SS-B/La
+U1-RNP
+Antiphospholipid Ab (+)
+Anti-cardiolipin Ab
+Anti-b2GP1 Ab
+Lupus anticoagulant
+Complement test: C3, C4 감소
+anti-dsDNA Ab 증가
+C3, C4 감소
+Systemic sclerosis
+FANA test (+)
+Specific ANA testing (+)
+(ENA testing)
+Anti-centromere
+Anti-topo1 (Scl-70)
+Anti-RNA polymerase III
+세 가지 hallmark를 지닌다.
+1. Small vessel vasculopathy(Raynaud syndrome)
+2. Autoantibodies (자가항체)
+3. Fibroblast dysfunction leading to increased deposition of extracellular matrix (피부경화)
+Sjögren syndrome
+FANA test, ENA test;
+FANA: ANA 1:80 이상(speckled pattern)
+Anti-SS-A/Ro Ab (진단 기준에 포함)
+Anti-SS-B/La Ab
+RF: 약 50%에서 양성
+안구(keratoconjunctivitis sicca), 구강(xerostomia), 기타 다른 점막조직의 점진적 건조증상
+IIM
+FANA test, ENA test;
+Anti-Jo-1
+Elevated serum muscle enzymes
+(CK, LDH, AST/ALT)
+Symmetric proximal muscle weakness
+Typical rash of dermatomyositis; heliotrope rash, Gottron;s sign
+주로 50 세 이상
+AS
+HLA-B*27 유전형 검사
+CRP
+ESR, CRP
+Radiographic sacroiliitis가 없으면?
+Non-radiographic axial spondyloarthritis
+(AS 전단계)
+AAV
+GPA : PR3 (C-ANCA)
+EGPA : MPO (P-ANCA)
+MPA : MPO (P-ANCA)
+1차 검사로 염색법보다 Immunoassay를 권고
+PR3: C(cytoplasmic)-ANCA → WG (GPA)
+MPO: P(perinuclear)-ANCA → MPA > CSS
+Behçet’s syndrome
+HLA-B*51: 50-80%에서 양성
+HLA-B51은 일반인구 15% 양성으로 진단적 가치는 낮다.
+oral ulcers, genital ulcers, and uveitis:
+recurrent mucocutaneous lesions
+Crystalline arthropathies
+Polarized microscopy (편광현미경)
+MSUM : rod, needle
+CPPD : rectangle, rhomboid, rod
+BCP : Alizarin red S 염색
+MSUM : 고요산혈증(uric acid) → 관절에 요산 결정(tophi) 침착 → 재발성 발작
+CPPD : pseudogout
+25 검안) 작성은 김상미 교수님 ppt 기준입니다. 증상도 따로 기억해주세요!
+<2025 기출문제> - 25년도만 김상미P 기출입니다.
+76
+다음 중 면역학적 검사 중 가정용 간이 임신검사키트(hCG) 검사와 COVID-19 신속항원검사에 공통적으로 사용되는 검사 원리는 무엇인가?
+① LFIA (Lateral Flow Immunoassay)
+② CLIA (Chemiluminescent Immunoassay)
+③ ELISA (Enzyme-Linked Immunosorbent Assay)
+④ ECLIA (Electrochemiluminescent Immunoassay)
+⑤ CLEIA (Chemiluminescent Enzyme Immunoassay)
+답:①
+교수님께서 수업 시간에 강조하신 내용이었습니다. 신속면역검사로 코로나검사, 독감 검사, 임신반응 검사에 사용되며 chromatography의 원리로 옆으로 (lateral)로 흘러 test line과 control line의 색을 통해서 진단을 하게 됩니다.
+26초) 올해 다루지 않은 내용입니다.
+<08번 알레류마 김상미 P>
+25Pま
+신속면역검사
+- 코로나검사, 독감검사, 임신반응검사 키트 등 일상 속에서도 많이 사용
+원리 : lateral flow immunoassay (LFIA, LFA) = immunochromatography
+- lateral flow라는 말 그대로 urine이나 serum을 떨어뜨렸을 때 chromatography의 원리로 옆으로 흐른다.
+pf) ‘lateral flow’ 이름을 잘 기억하세요
+<그림설명>
+- 보고자 하는 물질(빨간색)이 들어있는 serum을 넣어줬을 때, serum이 형광물질이 붙은 antibody가 있는 패드를 지나면서 옆으로 흐른다.
+- test line (T line) : 반응을 하면 antibody와 결합하여 색깔이 나타남
+- control line (C line) : 항상 색깔이 나타나야 하는 대조선
+- C line만 나오면 음성, C line T line 둘 다 나오면 양성 (검사가 정상)
+- T line만 나오고 C line은 안나오면 검사가 잘못된 것. 키트에 문제가 있거나 샘플이 잘 흘러가지 않았거나, 검출하려는 물질의 농도가 너무 높아서 (너무 양성이어서) C line까지 흐르지 않은 경우
+<동영상>
+- T line 2개, C line 1개 : 검사실 검사는 하나의 키트로 두 가지 이상을 동시에 검사한다.
+ex) 인플루엔자A+인플루엔자B+코로나 동시 진단
+- colloidal gold : 색깔을 내는 특징을 가진 물질
+25Pま
+저비용이라 많이 사용되고 있다.
+소변, 객담, 땀, 혈액 등 다양한 검체를 사용할 수 있다.
+- 아프리카처럼 장비 사용이 쉽지 않은 곳에서 HIV검사를 할 수 있도록 키트가 개발되어있음
+빌리루빈이나 혈색소 등 간섭요인에 의해서 위양성이 많이 나타난다는 단점
+- 따라서 선별검사이다. 확진검사가 아니다! 확진을 위해 다음 단계 검사를 해야한다.
+- 원내에 있는 검사들. virus antibody, tumor marker, hormone, vitamine 등 많은 검사들이 immunoassay로 이루어지고 있다.
+- 뒤에 나올 자가면역질환들과 알레르기질환들의 진단에 사용되는 검사들 또한 대부분 immunoassay로
+이루어진다. (빨간색 글씨 검사명)
+② 호염기구수: 알레르기의 원인을 파악할 수 없습니다.
+③ 림프구아형검사(lymphocyte subset analysis): 면역 결핍 질환이나 특정 자가면역 질환에서 불균형을 확인하기 위한 검사입니다. (배운 내용이 아니라서 검색 했습니다)
+④ 호흡기 알레르겐 유발검사: 천식이나 알레르기성 비염에서 확진을 하기 위한 검사입니다.
+⑤ 다중 알레르기항원 특이 IgE 동시 검사(MAST): 정답
+<08번 알레류마 김상미 P>
+3. 알레르기질환에서의 진단검사
+면역체계의 과민성 반응(hypersensitivity)으로 대부분의 사람에게 문제가 되지 않는 물질 (항원, 알레르겐)이 특정인에게 불필요한 면역반응을 일으키는 것
+천식, 알레르기비염/결막염, 아토피피부염
+• 식품/약물알레르기, 두드러기, 아나필락시스
+• Complex interaction between genetic & environmental factors
+• 최근 전세계적으로 유병율 증가
+알레르기질환의 원인은 Allergen (알레르기항원) : IgE와 반응하는 항원 25Pま
+대부분의 알레르기 유발물질은 여러 allergen의 복합체이기 때문에 검사를 하면 여러 종류의 allergen에 동시에 양성을 보인다. (polyclonality)
+IgE dependent mast cell activation & eosinophil infiltration
+➢ Immediate response (type 1 hypersensitivity, 항원 재유입 수 분내) : allergen → IgE → mast cell, basophil activation: histamine, prostaglandin, leukotriene 분비
+➢ Late response (항원 노출 1-2시간 후 시작) : 즉시형 반응에 의해 eosinophil 을 비롯한 여러 염증세포 및 mast cell에 의한 염증반응
+- 알레르기 질환의 진단검사에는 환자 자체에게 시행하는 체내검사(in vivo)가 있고 혈액으로 하는 체외검사(in vitro)가 있다. (자가면역질환에서는 체내검사가 없다는 차이점)
+pf) 체내검사는 중요하지 않지만 간단히 다루고 넘어갈게요.
+알레르기 피부시험
+- 피부묘기증이나 아토피 피부염 환자에서는 판독이 어렵고 환자에게 위험하다.
+항원유발시험
+- 역시 환자에게 위험하다.
+피부 첩포검사
+- 접촉성 피부염을 진단하기 위한 검사이지만 역시나 위험하고 불편하다.
+체외검사 - 체내검사의 한계를 극복
+- allergen 특이 IgE Ab검사
+- allergen에 대한 감작된 IgE를 가지고 있는지 검사하는 방법
+25Pま
+항체 항원 반응을 이용하여 환자의 혈청에서 알레르기항원 특이 IgE를 측정한다.
+알레르기 질환의 1차 선별검사
+체내검사와 동시에 시행하기도 한다.
+- 검사 튜브에 110종 이상의 알레르기항원이 붙어있음
+- 양성이 나온다고 그 항원에 대해 무조건 증상이 나타나는 것은 아니다. (선별검사이다.)
+장점
+- 환자 위험 요인이 없다.
+- 피부질환이 있는 환자에게도 적용가능
+- 객관적인 정량검사 : quantitative 25Pま
+- 항히스타민제나 corticosteroid 등의 약물치료에 영향을 받지 않는다.
+<결과해석 시 주의사항> pf) 외울 필요 없어요.
+• 알레르기항원 특이 IgE 양성: 혈액이나 피부에서 감작을 확인하는 것이지 알레르기 질환을 확진하는 것 X.
+• 병력과 부합해야 알레르기 원인항원으로 진단 가능. 25Pま
+• 확진을 위해 필요한 경우 유발시험 시행.
+• 무증상 환자에서 특이 IgE 양성: 무증상 감작 상태로서 향후 알레르기질환으로 발전할 가능성 있는 것으로 해석
+- IgE 항체 수치가 높을수록 임상적으로 의미 있는 감작 또는 알레르기질환일 가능성이 높아짐.
+- 단, 증상과 비례의 정도는 알레르기항원마다 차이가 있음.
+- 호흡기알레르겐은 증상과 잘 일치하는데 반면 식품알레르겐은 증상과 일치하지 않는 경우가 흔함.
+• 알레르겐, 표적장기(피부, 호흡기계, 소화기계), 환자 연령, 지리적 위치, 질환 중증도, 항원 노출 후 검사까지 경과 시간에 따라 검사의 민감도 및 특이도 달라짐
+➔ 해당 임상 상황에 유용성이 높은 항원을 골라서 검사!
+<검사 시 고려사항>
+소아 : 처음에 의심될 때 초기에 검사하여 회피요법 및 약물 요법을 시행해서 알레르기 질환으로의 진행을 막는 것이 좋다.
+- 소아에서 식품 알레르겐은 위양성이 너무 많아 진단적 의미가 없으므로 생략할 수 있다.
+두 가지 방법 : (1) 개별 정량검사 (2) 다중 동시검사
+(1) 개별 정량검사
+- 개별 항원에 대한 특이 IgE 정량(quantitative)측정
+- immunocap에 보고자하는 allergen이 들어있고 환자의 혈청을 넣었을 때 IgE가 반응하면 색깔이 나타난다. 이 색깔의 양을 통해 정량 측정하는 방법
+(2) 다중 동시 검사
+- 한 번에 90~100개 정도의 여러가지 항원이 부착된 스트립에 환자 혈청을 반응시켜서 반정량적(semi-quantative)으로 확인
+- 정확한 양이 아니라 대략적인 신호의 양을 확인하는 검사
+- 선별검사로 이용 : 알레르기병력이 모호하여 개별 정량검사 선택이 어려울 경우
+- 여기서 높게 나온 항원이 있다면 그 항원에 대한 개별 정량검사를 시행
+- 조선대병원에서 시행하고있는 109개 항원에 대한 다중동시검사
+- 꽃가루, 곤충, 진드기 등
+serum total IgE
+- total IgE가 얼마나 있는지 검사하는 방법
+- 흡연 등 여러 요소에 의해 영향 받음
+- 면역결핍질환, 기생충 감염, 알레르기 기관지 폐 아스페르길루스증(ABPA) 진단에도 이용
+➢ 알레르기 질환의 진단적 검사로서는 제한적:
+➢ IgE의 증가가 알레르기 질환의 진단에 도움이 되는 소견이지만
+➢ IgE 농도가 정상이라고 알레르기 질환의 진단 및 향후 발생 가능성을 배제할 수 없음.
+- 무증상 영아, 소아에서 알레르기 질환 발생 가능성 예측 지표
+- 성인 만성 알레르기 질환의 특정 유형에서 예후 인자
+Eosinophil count
+• 히스타민, 트립신분해효소(tryptase)
+- 모두 진단적 검사보다는 보조적 검사로 사용.
+pf) 소아에서 아토피, 알레르기 비염이 의심된다면? 바로 알레르기항원 특이 IgE 항체 검사를 하셔야합니다~
+<Quiz>
+답) 5번
+‘피부를 긁으면 긁은 모양을 따라 두드러기처럼 가렵고 붉게 변하면서 부어오른다’
+: 피부묘기증 환자이기 때문에 피부단자검사에서는 판독이 어렵다.
+② anti-dsDNA Ab: SLE
+③ anti cardiolipin Ab: 항인지질항체 증후군
+④ 항고리시트룰린펩타이드항체(anti-CCP antibody): 정답
+⑤ 항중성구세포질항체검사(ANCA): 혈관염
+1) Rheumatoid arthritis (RA)
+RA : 만성, 다발성, 대칭성, 말초 관절의 미란성 관절염 (erosive arthritis)
+- erosion (미란) : epithelium이 일부 없어지는 것
+관절통이 있고 딱딱해져서 잘 움직여지지 않고 붓는다.
+RA는 morning stiffness (아침부터 아픔), 주로 PIP joint를 침범
+(OA는 사용할수록 아프고 DIP joint 침범)
+boutonniere deformity, swan neck deformity와 같은 특징적인 손의 소견
+눈, 폐 등의 관절 외 증상 동반
+75%가 여성 (자가면역질환은 여성의 유병률이 높음)
+cure는 없고 소염제나 면역억제제로 symtom control을 한다.
+RA 진단을 위해 필요한 검사 4가지 25Pま
+pf) 이 4가지를 꼭!!! 기억해야합니다.
+(1) RF (rheumatoid factor)
+(2) ACPA (anti-citrullinated protein Ab)
+- Anti-CCP (cyclic citrullinated protein)
+- ACPA에는 여러 개가 있는데 그 중에서 Anti-CCP을 사용한다.
+(3) CRP
+(4) ESR - CRP와 ESR은 acute phase reactant
+(1) RF (rheumatoid factor)
+IgG의 Fc portion에 비특이적으로 결합하는 항체
+- 정상적으로는 내가 가지고 있는 IgG에 대한 항체가 없어야 함.
+IgM, IgG 등으로 존재할 수 있지만 대부분이 IgM형태로 존재 (그림에서 핑크색)
+특이도 낮음 25Pま
+- IgG외 다른 성분에도 결합하는 다반응성 물질
+- RA 이외의 만성 염증성 질환에서도 증가 가능
+- RF 증가가 RA 진단에 도움은 되지만 특이도가 낮기 때문에 RF 양성이라고 해서 무조건 RA는 아니다.
+(2) ACPA (anti-citrullinated protein Ab)
+citrulliin은 아미노산 중 하나로, RA 환자들이 citrullinated protein에 대한 자가항체가 있음을 확인
+높을수록 more aggressive disease
+- 진단뿐만 아니라 질환활성도와 비례 (ACPA가 많을수록 RA가 심하다)
+RF보다 RA에 대한 특이도가 높음 25Pま
+대표적으로 Anti-CCP Ab
+- (오른쪽) RA에서의 다른 자가항체 : 몰라도 돼요
+(3) acute phase reactant (ESR, CRP)
+염증수치를 나타냄 - RA 질병활성도 반영
+CRP : IL-6에 의해 간에서 pentamer로 생성되는 protein으로, 호중구 등에 의해 면역기능을 갖는 monomeric CRP로 분해됨
+ESR : 염증 지표 중 하나
+- ESR, CRP는 진단에도 이용되고, 질병활성도를 확인하는 데에도 이용된다.
+② Creatine kinase (CK): 염증성 근육염을 진단하기 위한 검사입니다.
+③ HLA-B51: 베체트병 진단에 유용합니다.
+④ Rheumatoid factor: 류마티스 관절염에서 진단에 사용합니다
+⑤ ANCA: 혈관염 진단에 사용됩니다.
+<08번 알레류마 김상미 P>
+2) systemic lupus erythematosus (SLE)
+<드라마 House M.D.> 시청 후 quiz - 루푸스가 의심되면? ANA검사를 한다!
+전신성으로 나타나는 자가면역질환
+여러기관을 침범
+autoantibodies including antinuclear antibodies (ANAs, 95-98%)
+- ANA가 95% 이상에서 양성이다. 즉, 루푸스지만 ANA가 양성이 아닌 경우도 있다. 25Pま
+varying clinical presentation
+- mild한 증상부터 multiorgan, severe 증상까지 가능
+유전, 면역, 호르몬, 환경적 요인
+여성에게 1:9로 훨씬 많이 발생한다. 하지만 남성에게 발생한다면 예후가 매우 좋지 않다.
+African-American>Asian>Caucasian
+SLE 진단을 위해 필요한 검사 4가지 25Pま
+(1) Fluorescent ANA (FANA) test titer ≥ 1:80
+(2) specific ANA test
+Anti-dsDNA Ab
+Anti-Sm Ab
+Anti-SS-A/Ro, SS-B/La
+(3) antiphospholipid Ab : 항인지질항체검사
+Anti-cardiolipin Ab
+Anti-b2GP1 Ab
+Lupus anticoagulant
+(4) complement test (보체검사) : C3, C4 감소
+- ANA검사 : 세포를 형광염색하기 때문에 FANA라고 함 (fluorescent),
+- 1:80 이상이면 SLE 의심 가능
+- ANA검사는 Entry criteria이지만 음성인 SLE도 존재한다.
+- ANA검사가 항핵항체의 유무에 대한 검사라면 specific ANA test는 항체가 세포의 어느 성분에 존재하는지 검사
+- FANA에서 양성이면 anti-dsDNA 그 다음 항인지질항체검사, 마지막으로 보체검사 순서대로 진행
+- FANA와 Anti-dsDNA Ab 검사를 동시에 할 수 있음
+(1) FANA test (Fluorescent ANA) 25Pま
+<그림설명>
+- 슬라이드의 세포는 인간 후두암에서 유래된 HEp-2 세포를 사용한다.
+- 환자 혈청 속에 ANA(항핵항체)가 있으면 슬라이드의 세포핵에 결합하여 염색이 된다.
+- 형광물질을 넣어주면 형광 패턴이 나타나며 결합이 확인할 수 있다.
+- 형광패턴(homogeneous, speckled, nucleolar, centromere)에 따라 연관된 자가항체를 알 수 있다.
+ex) 형광패턴이 homogeneous (균질형)이면 Anti-dsDNA Ab일 가능성이 높다.
+평가의 첫 단계: 반드시 한 번이라도 1:80 이상의 역가를 보여야 SLE로 진단 가능
+세포핵 및 세포질 구성성분에 대한 자가항체 확인
+표준검사법 : HEp-2세포를 이용한 간접면역형광법(HEp2-IIFA)
+인간의 인간의 후두암에서 유래된 HEp-2 세포가 전 세계
+적으로 널리 사용됨
+인공 배양된 세포(cultured cell substrate)에 환자.
+의 혈청(ANA 포함)을 반응 → 형광물질이 연 결된anti-IgG와 반응 → 형광 패턴 및 형광강도
+형광패턴에 따라 연관된 자가항체 및 자가면역질환 예측확인
+- 세포의 어떤 성분에 대한 자가항체냐에 따라 여러 형광패턴이 나오고 그 패턴에 따라 질환 매칭이 가능하다.
+- 진단검사학자들이 형광패턴, 항체, 질환을 정형화하여 만든 표
+25초) 어떤 패턴이 어떤 질환인지 자세하게 언급하지 않으셨습니다. 형광염색패턴에 따라 항핵항체의 종류와 그에따른 질환을 예측해볼 수 있다. 염색 결과 homogenous하게 균질하게 보이면 Anti-dsDNA Ab이고 루푸스임을 예측할 수 있다. 정도로 기억해주시면 될 것 같습니다.
+(2) SLE - specific Ab confirmation : FANA 양성일 때 시행 (SLE가 강력히 의심될 땐 동시에)
+Anti-dsDNA Ab testing
+- SLE에서 가장 흔하게 나타나는 항핵항체
+• SLE의 진단 및 질병활성도 반영
+- 양성일 경우 Lupus nephritis가 발생할 가능성이 있다.
+crithidia luciliae라는 꼬리를 가진 원생동물을 사용
+- 이 원생동물의 소기관 중 kinetoplast는 dsDNA덩어리이기 때문에 환자의 혈청 속에 Anti-dsDNA Ab와 반응하면 kinetoplast 부분이 형광염색된다. (사진참고)
+(2) SLE - specific Ab confirmation
+(Anti-dsDNA Ab, anti-sm)
+② ENA testing (extractable nuclear antigen)
+- dsDNA Ab는 형광염색을 하지 않고 ENA검사로도 확인할 수 있다.
+• 면역측정법(immunoassay)
+• 다양한 조직에서 추출된 nuclear antigen (dsDNA, SS-A, SS-B, Sm, Sm/RNP, Jo-1, SCL-70)이 코팅된 plate에 환자 혈청을 넣으면 해당 ‘항원’에 대한 자가항체가 있는 경우 항원에 결합하여 양성 결과를 나타냄
+- 검체를 장비에 넣기만 하면 되므로 직접 손으로 염색해서 하나하나 현미경으로 보는 것보다 훨씬 간편하기 때문에 ENA검사를 주로 한다.
+(3) Antiphospholipid Ab test
+세포막 구성성분인 인지질, 인지질결합단백, 인지질-단백결합체에 대한 자가항체
+SLE 환자의 50%에서 양성
+Anti-cardiolipin Ab
+Anti-b2GP1 Ab
+Lupus anticoagulant
+APA(+)인 SLE환자의 50%가 혈전증 경험
+pf) 기전은 몰라도 됩니다.
+(4) C3, C4 : 보체 검사
+대량의 면역복합체를 형성 → C3, C4 consumption & depletion → 감소
+질병활성도 반영
+진단 : FANA, specific ANA, APA, 보체(C3, C4)
+Disease activity monitoring : SLEDAI (SLE disease activity index)
+- most widely used:
+• Anti-dsDNA Ab
+• Complement (C3, C4)
+검안) anti-dsDNA ab는 증가할수록, complement는 감소할수록 질병의 활성도가 증가합니다.
+- 질병이 잘 치료되고 있는지 질병활성도를 모니터링 할 때 Anti-dsDNA Ab와 보체(C3, C4)를 이용한다. FANA검사로는 질병활성도를 모니터링하지 않는다. 25Pま
+<김윤성 교수님>
+24
+28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비 모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과이다. 의심되는 질환에서 활성도와 연관성이 있는 검사는?
+[검사결과]
+HCT 27% 백혈구 2,600/mm3 혈소판 60,000/mm3 소변검사에서 단백뇨 3+ 적혈구 30/HPF 과립원주가 관찰
+① Low complement
+② Anti SS-B Ab
+③ Anti Ribosomal P Ab
+④ Direct coomb's test
+⑤ Anti Sm Ab
+답 : ①
+19
+28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과이다. 의심되는 질환에서 활성도와 연관성이 있는 검사는?
+HCT 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+,
+적혈구 30/HPF, 과립원주(granular cast)가 관찰
+① Low complement
+② Anti SS-B Ab
+③ Anti Ribosomal P Ab
+④ Direct coomb's test
+⑤ Anti Sm Ab
+답 : ①
+80
+31세 남성이 HIV 검사를 원한다. 4개월전 동남아 여행을 가 콘돔 없이 성접촉을 하고 왔다. 여행 직후 몸살감기를 앓았으며 3개월전 실시한 HIV 항체검사결과는 음성이었다. 다음으로 진행해야 할 검사는?
+① 증상이 나타날 때까지 경과관찰
+② p24 항원중화반응 검사
+③ HIV RNA 정량검사
+④ HIV Western blot
+⑤ HIV 항원·항체 동시검사
+답:⑤
+교수님께서 수업 시간에 강조를 하지 않은 내용이라서 문제를 풀면서 살짝 당황했지만 HIV 항체 검사결과가 음성인 것을 통해서 실제로 감염이 되었지만 위음성이 나온 것일 수도 있습니다. 따라서 적은량이어도 검출할 수 있는 항원항체 동시 검사를 진행해야합니다. 그리고 나머지 선지는 사실 배우지 않아서 5번으로 쉽게 답을 고를 수 있었던 것 같습니다.
+(아래 오답은 제미나이의 도움을 받았습니다 :) )
+① 증상이 나타날 때까지 경과관찰: 이미 노출이 4개월이 지났고 증상이 있으므로 경과관찰은 적절하지 않습니다.
+② p24 항원중화반응 검사: 선별검사로 이용이 되지만 전문적인 검사로 일반적인 선별검사로 적절하지 않습니다.
+③ HIV RNA 정량검사: 선별 검사에서 양성이 나왔거나 급성 감염이 강력하게 의심 될 떄 사용됩니다.
+④ HIV Western blot: 선별 검사가 아니라 확진 검사로 사용됩니다.
+26초) 올해 다루지 않은 내용입니다.
+<08번 알레류마 김상미 P>
+1. 면역측정법의 원리
+면역 측정법 : 항원-항체반응(면역반응)에 기초해 우리 몸의 물질을 측정하는 것 25Pま
+정성검사는 물질의 유무(qualitative)만 측정하는 방법이고 정량검사는 얼마나 있는지
+양(quantitative)까지 측정하는 방법이다. pf) 교양으로만 알아두세요
+임상검사에서 절반 이상이 이러한 항원항체 반응을 이용한 immunoassay이다.
+<그림설명>
+- 위) plate에 capture antibody를 붙여 viral antigen을 검출하는 모습
+- 아래) plate에 viral antigen을 붙여 antibody를 검출하는 모습
+즉, 면역측정법으로 antibody와 antigen 모두 확인할 수 있다.
+- 면역측정법은 검출원리에 따라 4개의 type으로 나뉘어지고, 검출 표지자에 따라서는 아주 많은 종류로 나눌 수 있다.
+pf) 많은 교수님들이 문의를 하는만큼 임상의사들이 type에 대해 알았으면 한다.
+들어가기 전, 진단검사의학에서의 민감도와 특이도를 이해해야한다. - analytical (분석적)
+우리가 일반적으로 생각하는 코로나검사의 민감도와 특이도 - diagnostic (진단적)
+분석적 민감도 : 적은 양을 얼마나 sensitive하게 검출해낼 수 있는가
+분석적 특이도 : 많은 물질들 중에 보고자하는 물질(표적물질)만 특이적으로 검출해낼 수 있는가
+ex) 테스토스테론을 검출하고자하는 검사에서 비슷하게 생긴 다른 물질들도 테스토스테론으로 검출한다면 분석적 특이도가 낮은 것 (진단적 특이도의 개념과 다름. 앞으로 나올 것들도 마찬가지)
+pf) 교양으로 알아두세요 외울 필요 없습니다~
+direct immunoassay : 우리가 보고자하는 물질에 표지된 primary antibody가 붙는다.
+- 한 단계이기 때문에 짧고 간단함
+- 교차반응 가능성이 낮아서 특이도가 높음
+- 비싸다 (primary antibody를 만드는 것이 비싸기 때문)
+indirect immunoassay : 우리가 보고자하는 물질의 primary antibody에는 표지(labeling)가 되어있지 않고, secondary antibody에 표지가 되어있다. 표지된 2차항체가 1차항체에 결합하는 것
+- 이렇게 한 단계를 추가하는 이유는 2차항체가 다수 결합할 수 있어 적은 양이라도 신호 증폭(amplification)이 가능하기 때문이다. (맨위 그림)
+- 두 단계이기 때문에 교차반응 가능성이 높음
+- 저렴하다 (secondary antibody는 동일한 종류 사용이 가능하기 때문)
+* 교차반응 (간섭, cross reaction) : 위에서 예시로 든 테스토스테론 검사처럼 특정 물질만 인식하지 않고 구조가 비슷한 다른 물질에도 붙어버리는 현상.
+sandwich Immunoassay : 양쪽에서 항체가 결합하는 것. 1개보다 2개가 결합하기 때문에 특이도가 더 높다.
+- 임상에서 사용하는 검사들은 특이도가 높아야 하기 때문에 대부분 sandwich IA를 사용한다.
+- (그림설명) 보고자 하는 물질(파란색)에 matched pair antibody가 결합한 모습. 두 개의 항체가 짝으로 모두 결합해야 검출이 됨.
+sandwich IA의 두 종류 pf) 이런게 있다~ 알면 됩니다
+(1) direct : matched antibody 자체에 primary하게 labeling되어 있는 것
+(2) indirect : matched antibody 자체에는 labeling이 없고 secondary antibody에 labeling을 해서 신호 증폭을 이용하는 것
+25Pま
+앞의 검사들은 내가 보고자하는 물질의 양과 비례해서 신호가 나온다. (noncompetitive)
+competitive IA는 기전이 다르다!
+competitive IA
+- 항체에 결합하여 signal을 내는 물질은 우리가 검출하고자 하는 물질이 아니라 경쟁적으로 항체에 결합하는 물질이다. 그래서 signal이 많을수록 우리가 검출하고자 하는 물질은 적은 것
+= 신호의 크기와 물질의 양이 반비례 25Pま
+sandwich IA와의 차이점
+- sandwich IA는 양쪽에서 항체가 결합해야 하기 때문에 검출하고자 하는 물질의 크기가 충분히 커야한다. 그렇기 때문에 검출하고자 하는 분자의 크기가 작거나 양이 적을 때는 competitive 방식을 사용한다.
+- anti-HBe antibody에서 참고치가 1.00보다 커야 음성이다. competitive IA에서는 검출하고자 하는 물질의 양과 신호가 반비례한다. 따라서 위 표의 anti-HBe에서는 신호가 클수록 음성
+pf) 실제로 교수님들이 많이 문의하는 내용. 선생님들은 꼭 잘 알고 계세요~
+direct, indirect, sandwich IA는 신호의 크기와 물질의 양이 비례하고, competitive IA는 신호의 크기와 물질의 양이 반비례한다는 것 알아두세요! 25Pま
+1) 류마티스관절염, Rheumatoid Arthritis
+- 젊은 여성에서 호발을 하게 되고 굉장히 많은 수의 작은 관절들에 synovitis가 생기고 이게 진행되면 deformity가 생기게 됨
+- 진단기준에 위 4가지(joint involvement, serology, acute-phase reactants, duration of symptoms)가 있고 점수의 합이 6점을 넘어가면 RA로 진단함
+- joint involvement 항목은 침범한 관절의 개수, 크기에 따라 점수가 다름
+- serology 항목은 RF와 ACPA가 있는지 없는지가 중요하고 정도(정상치의 3배를 넘느냐 넘지 않느냐)에 따라 약양성, 강양성을 띄며 점수가 다름 23Pま
+- acute-phase reactants 항목에는 CRP와 ESR이 기준임
+- serology와 acute-phase reactant에서 최대 4점을 채울 수 있으므로 진단 기준(6점)의 6분의 4 비율을 차지함
+• elevated nonspecific inflammatory markers (ESR or CRP)
+• 활성도 추정 RA follow up할 때
+- nonspecific 하므로 RA 뿐만 아니라 어떤 염증 질환에서도 증가할 수 있음
+- 이것만으로 RA 진단은 못하지만 염증이 있다는 근거로 사용 가능
+• 류마티스인자, rheumatoid factor, RF
+• 항CCP항체, 항고리시트룰린펩타이드항체, anti-cyclic citrullinated peptide antibody, anti-CCP
+Ab
+• ACPA
+- 학생들 수준에서는 anti-CCP=ACPA으로 생각
+이희라 교수님께서는 올해 처음 출제하셨습니다.
+(5) 신속면역검사 Immunochromatographic test
+• 가정용 검사, 간이 검사, 현장검사
+- conjugate에 항원(파란네모)이 붙으면 이동하여 Y자 모양 항체에 붙게 되고 색깔이 생김
+위 방법을 사용한 소변 간이임신 검사, 코로나 virus 항원신속검사
+(5) 루프스의 진단 기준 (Dopaminrash, 어떤 부분 평가해야하는지(진단 or 질환의 활성도 평가)가 중요) 22ま
+⓵ 1982 ACR criteria
+⓶ 1997 Revised ACR criteria
+⓷ 2012 SLICC criteria
+⓸ 2019 ACR/EULAR criteria
+⓵ 1997 Revised ACR criteria (아래 11가지 중 4가지 이상 만족 시 진단가능) 22Pま,23Pま
+21王Pま20王Pま
+교수님 말씀：다 외우세요 그냥!
+보통은 특정 검사를 통해 질환을 진단하게 되지만 류마티스 질환은 몇 가지 중에 몇가지의 임상양상이 보이면 A라는 질환이라고 분류하자는 식이라는 것을 알아두자
+11가지 중 discoid rash, photosensitivity, orla ulcer을 한 번 더 언급하셨습니다.
+진단기준
+진단 근거
+1. 안면 홍반
+Malar rash, 뺨부위
+2. 원판상홍반
+Discoid rash, 일광과민성 피부증상(photo sensitivity), 적색의 피부반점, chronic rash
+3. 광과민성
+자외선에 노출 시 과민한 피부발진
+4. 구강궤양
+코나 구강내 궤양(대개 no pain)
+5. 관절염
+2-3개 이상의 말초 관절을 침범, 비미란성 관절염 21Pま19Pま(관절주위 골은 파괴되지 않음) Rheumatoid arthritis는 미란성 관절염인데, 루프스에서는 반대입니다.
+6. 장막염(serositis)
+복막염, 흉막염, 심낭염
+우리 몸의 3군데 serosa: pericardium, peritoneum, pleura
+루푸스에서는 복막(peritoneum)은 드물게 침범하고, 주로 pleuritis와 pericarditis를 일으킴.
+7. 신장 질환
+소변 검사 상 3+이상 단백뇨 or 일일 단백뇨 500mg이상이고, 요침사(urinary cast) 출현
+신장은 호발하는 장기이며, 신장질환이 일어날 경우, 예후가 안 좋습니다.
+Urinary cast가 나왔다는 것은, glomerulus와 연관된 질환이라는 의미입니다.
+8. 신경계 질환
+관련 약물, 대사성 장애 없이 경련 발작이나 정신 질환 ex) 인지장애, Psychosis
+9. 혈액 질환
+용혈성 빈혈, 백혈구 감소증 (4000/mm3이하), 림프구 감소증 (1500/mm3이하)
+혈소판 감소증 (100,000/mm3이하). 단, 관련 약물 복용은 없어야 함.
+** 수치 암기 해 주세요. 21Pま19Pま
+10. 면역계 질환
+항DNA검사(+), 항SM항체 검사(+), 항인지질(APS) 항체(+)
+이 3가지는 루푸스에서 잘 나오는 항체이다19Pま
+매독 반응 검사(위양성)
+항카디오리핀 항체(+) (2회 이상), 루푸스 항응고인자(+)
+11. 항핵항체(ANA)
+관련 약물 복용이 없는 상태에서, 항핵항체 검사 반드시(+)
+Discoid rash 설명해주셨습니다. Malar rash는 acute, Discoid rash는 chronic하게 pigmentation도 있고
+scarring도 있다.
+1~4번까지 피부질환 4가지만 있어도 Lupus라고 진단할 수 있는 것이 문제점
+암기 tip! DOPAMIN RASH
+Discoid rash
+Oral ulcer
+Photosensitivity
+Arthritis
+Malar rash
+Immunologic disorder
+Neurologic disorder
+Renal disorder
+Anti neuclear Ab
+Serositis
+Hematologic disorder
+⓷ 2012 SLICC criteria : 루푸스 조기진단을 위해 제시됨 22Pま,23Pま
+-clinical criteria와 immunologic criteria 각각 한 가지 이상을 만족하면서 총 4개 이상을 만족하거나, ANA or Anti-DNA가 양성이면서 lupus nephritis가 조직학적으로 증명되었을 때 진단 가능
+23 : 도파민 래쉬를 알고 있으면.. 그것과 크게 다르지 않다.
+21王Pま20Pま
+-->3가지 종류가
+각각 분리됨
+clinical criteria↑
+1997 revised ACR criterua (과거 기준)
+2012 SLICC criteria (새로운 기준)
+Clinical Criteria
+malar rash
+discoid rash
+photosensitivity
+oral ulcer
+1. Acute or subacute cutaneous lupus
+lupus malar rash
+photosensitive lupus rash
+2. Chronic cutaneous lupus
+discoid rash
+3. Oral/nasal ulcer
+4. Non-scarring alopecia (hair loss)
+(hair loss는 reversible한 증상)
+5. Arthritis(non-erosive)
+5. Inflammatory synovitis (>2 or more)
+6. Serositis
+6. Serositis
+7. Renal disorder
+7. Renal disorder
+단백뇨 > 0.5g/d or RBC cast
+spot urine protein/Cr ratio > 0.5g/d
+8. Neurologic disorder
+8. Neurologic disorder
+9. Hematologic disorder
+9. Hemolytic anemia
+10. Leucopenia(<4,000), lymphopenia(<1,000)
+11. Thrombocytopenia(100,000)
+10. Immunologic disorder
+- Anti ds DNA Ab
+Anti Sm Ab
+Anti phospholipid Ab
+VDRL false positive
+11. Anti neuclear Ab (ANA)
+Immunologic criteria21王Pま20,19,18,16ま
+1. ANA
+2. Anti ds DNA Ab
+3. Anti Sm Ab
+4. Anti phospholipid Ab 21P王ま19,18ま
+뒤에 바로 다시 나옵니다! 시험 출제!!
+- lupus anticoagulant Ab
+- false (+) syphilis (VDRL)
+- Anti cardiolipin Ab (IgG/M)
+- β2 GP-1(glycoprotein-1) Ab
+5. low complement(↓ C3, C4, C50)20Pま
+다시 한번 언급! Complement와 dsDNA는 활성도!!!
+6. Direct coomb’ test 양성 17, 15ま
+(abscence of hemolytic anemia)
+Any 4 or more in 11 Criteria
+(at least 6 weeks)
+21,23P王ま
+1) Biopsy proven lupus nephritis with ANA or Anti ds DNA Ab
+or
+2) 4 of criteria (최소한 clinical criteria 1개
+항목과 immunologic clinic 1개 항목을 포함)
+2012년도에 추가된 내용(위 표에서 파란색으로 표시) : 탈모, 면역학적 진단 criteria에서 low complement, direct coomb’ test 양성 추가됨 22Pま
+⓸ 2019 ACR/EULAR criteria 22,23Pま22ま classfication criteria로 어떤 질환인지 분류하는 기준
+Entry criterion이 추가 ; pANA가 양성이 아닐 경우에는 SLE가 아니다.
+ANA가 1:80 이상의 titer를 만족한다는 것이 추가되었고, 점수가 10점 이상일 경우에 진단 가능하다.
+- 각 항목에 가중치를 두기 위해 점수화한 것(원래는 개수가 진단기준이었음)
+Renal 항목을 보았을 때, pANA가 양성이면서 renal biopsy결과 class3 or 4 lupus nephritis일 경우, 바로 SLE로 진단 가능하다.
+23 : “모든 것을 외우기는 힘들지만 DOPAMINRASH 정도는 알고 있으면 좋고, 또 어느 것을 평가하는지 정도는 알고 있어야 한다”
+<루프스에서 나타나는 자가 항체들> 21王Pま시험 출제!! 20王Pま 21-15ま
+전체적으로 다 잘 외워두셔야 기출 푸실 수 있습니다 5가지 각각 짝지어놓고 맞는 것을
+찾는 문제가 기출되었습니다.
+22) 김조아 교수님 강의안에는 없고 교수님이 언급도 안 하셨지만, 내용을 정리하는 데 도움이 될 것 같아 남겨놓았습니다.
+23) 과거 기출을 참고하신 듯한 문제가 나와서 남겨놓긴 했습니다만 답만 맞추는 건 표시에서 해결 가능합니다.
+Antibodies
+빈도
+임상양상
+ANA 20ま ★
+98%
+Best screening test (의심될 때 하는 것) 21王Pま
+- 민감도(sensitivity)가 높은 검사 19王Pま
+- ANA에서 음성이 나오면 lupus는 아닌 것
+anti-dsDNA 20ま ★
+70%
+LUPUS + nephritis, vasculitis,
+- 특이도(specificity)가 높은 검사 21王Pま20Pま
+- 확진 검사
+disease activity를 평가하는 중요한 tool 20ま
+antiHistone ★
+70%
+DILE – drug induced LE(95%)
+anti-Sm(스미스) ★
+25%
+LUPUS / syphillis specific
+anti-RNP
+40%
+MCTD (Mixed Connective tissue disease)
+anti-Ro(SS-A) S쇼그렌S신드롬 ★
+30%
+Neonatal LUPUS + heart block,
+Sjogren’s syndrome(쇼그렌), SCLE, ANA(-) lupus, inherited C deficiency
+Sjogren SD에서 잘 나오는 항체 (이에 specificity가 더 높다)
+루푸스, 쇼그렘, 류마티스 등의 질환은 overlap되서도 많이 나타난다. =MCTD(mixed connective tissue disorder)=overlap syndrome
+anti-La(SS-B) ★
+10%
+Sjogren’s syndrome, ass. w/anti-Ro, low nephritis
+anti-Ribosomal P ★
+20%
+psychosis or depression (CNS lupus)
+루프스가 CNS 침범시 특이적으로 나타난다.
+anti-Phospholipid ★
+(4가지 21王Pま)
+50%
+APS(anti-phospholipid syndrome)
+thrombosis, fetal loss, thrombocytopenia
+anti-Erythrocyte
+60%
+hemolysis
+anti-Platelet
+variable
+thrombocytopenia
+anti-Lymphocyte
+70%
+Leukopenia
+anti-Neuronal
+60%
+diffuse CNS LUPUS
+19ま
+루푸스가 의심되는 환자에서 민감도가 높은 검사 혹은 선별검사는 무엇인가? ANA
+루푸스가 의심되는 환자에서 활성도를 측정하는 검사는 무엇인가? Low Complement
+dsDNA
+44. 20세 여자가 3개월 전부터 시작된 얼굴 및 전신 발진을 주소로 내원하였다. 특히 햇빛을 받으면 발진이 심해졌다. 2주 전부터는 피로감과 함께 발열, 관절통, 구강궤양이 발생하였다. 의심되는 질환의 활성도를 평가하는데 가장 적절한 검사는?
+① ANA (항핵항체검사)
+② Antiphospholipid Ab. (항인지질항체)
+③ Anti Sm Ab
+④ Anti dsDNA Ab
+⑤ Direct Coomb’s test
+정답 : ④ Anti dsDNA Ab
+<16-3Q 기출> * 김윤성P
+6. 28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과이다. 의심되는 질환에서 활성도와 연관성이 있는 검사는?
+HCT 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+,
+적혈구 30/HPF, 과립원주(granular cast)가 관찰
+① Low complement
+② Anti SS-B Ab
+③ Anti Ribosomal P Ab
+④ Direct coomb's test
+⑤ Anti Sm Ab
+[정답] ①
+<16-4Q 기출> * 김윤성P
+21. 28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과 HCT 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+, 적혈구 30/HPF, 과립원주(granular cast)가 관찰되었다. 의심되는 질환에서 활성도와 연관성이 있는 검사 소견은?
+① ANA
+② Anti topoisomerase 1 Ab
+③ Anti dsDNA Ab
+④ Anti SS-A Ab
+⑤ Anti Sm Ab
+[정답] ③
+<14 기출> * 김윤성P
+34. 20세 여자가 3개월 전부터 시작된 얼굴 및 전신의 발진을 주소로 내원하였다. 특히 햇빛을 받으면 발진이 심해졌다. 이틀 전부터는 피로감과 함께 발열, 관절통, 구강궤양이 발생하였다. 의심되는 질환의 활성도를 평가하는 데 가장 적절한 검사는?
+① ANA(항핵항체검사)
+② Anti phospholipid Ab(항인지질항체)
+③ Anti Sm Ab
+④ Anti dsDNA Ab
+⑤ Direct coomb's test
+정답: ④
+33
+2번 자연유산한 경험이 있는 32세 여자 환자가 임신 5주에 내원하였다. 4년 전과 2년 전 각각 12주와 10주에 자연유산하였으며 내원 1년 전 왼쪽 하지의 deep vein thrombosis로 항응고 치료를 받은 과거력이 있다. 다음 중 의심되는 질환을 확인하기 위해 가장 적절한 검사는?
+⓵ Anti Ro Ab
+⓶ Anti Jo-1 Ab
+⓷ Anti-dsDNA Ab
+⓸ Anti-histone Ab
+⓹ Anto-B2 GP I Ab
+王Pま입니다. 1회 이상의 혈전증 병력, 10주 이후 자연유산 2회로 APS의 임상적 기준을 충족합니다. APS는 임상적 기준과 실험실적 기준이 각각 1개 이상일 때 진단할 수 있습니다. 따라서 진단을 위해 확인할 실험실 기준에는 lupus anticoagulant, anti-cardiolipin Ab(IgG/M), anti-β2 GPⅠ Ab가 있습니다.
+3. 항인지질항체 증후군 (Antiphospholipid syndrome, APS) - Lupus 환자에게 많다.
+1) 정의 : ① 반복적 유산
+② 동맥이나 정맥의 혈전증
+③ 혈소판 감소
+④ lupus anticoagulant나, antiphospholipid antibody가 양성인 임상 증후군
+(루푸스에서 강조했던 그 항체들!)
+▶Antiphospholipid 특이 항체가 있으면서 혈관 coagulation & 태반의 무수한 혈관들을 막는 증상 (acclusion) => 유산가능성이 높아짐
+2) 1차성(primary APS) 혹은 2차성(루프스나 악성종양, 약물등에 의해서 발생)
+3) 임상증상 : 반복적 유산, 동맥이나 정맥의 혈전증, 심장판막 혈전증, 뇌경색, 심근 경색
+4) 검사소견 : thrombocytopenia, aPTT증가, 항인지질 항체 양성
+5) 항인지질 항체가 12주 이상 간격으로 2회 이상 양성
+anticoagulant Ab가 prothrombin에서 thrombin으로 가는 단계를 막기 때문에 aPTT가 증가한다.
+Major types of antiphospholipid antibody 21Pま20Pま
+<SLE 진단에서 항인지질 항체를 조사할 수 있는 검사법 3가지> : 12주 이상 간격으로 2회 이상 양성
+▪ Lupus anticoagulant : positive in 30% of lupus
+▪ Anticardiolipin antibody(aCL) IgG/IgM isotype의 medium or high titer
+: positive in 40-47% of lupus
+▪ Anti-β2-glycoprotein GPI antibody
+▪ False positive serologic test for syphilis(VDRL)
+(1) 진단기준 20,21,22,23王Pま 22, 20, 19, 18, 16ま
+임상적 기준과 실험실적 기준이 각각 1개 이상일 때 진단
+임상적 기준 - ⓵ 혈전증 : 1회 이상의 혈전증 병력(DVT, 심근경색, 유산 등)
+- ⓶ 반복되는 유산 (태반 이상)
+: 재태연령 10주 이후 정상태아의 사망 (1회 이상)
+: 심한 전자간증 혹은 자간증으로 인한 34주 이전 조산 (1회 이상)
+: 재태연령 10주 이전의 자연유산이 3회 이상 연속될 때
+(10주 이전에 유산되는 경우는 염색체 이상으로 인한 것이 더 많기 때문에)
+pf) 10주 이전의 유산이 2회일 때 반복되는 유산이 아니라고 판단하기 어렵기 때문에 의사의 재량으로 판단가능하다.
+실험실 기준 22Pま21ま – 12주 이상의 간격을 두고 다음 항목을 2회 측정하였을 때 두 번 모두 중등도 이상의 역가 검출 시(위양성을 고려하여 꼭 3개월 이상 간격을 두고 검사한다!)
+① lupus anticoagulant
+② Anti-cardiolipin Ab(IgG/M)
+③ anti-β₂ GPI Ab
+④ False positive VDRL
+(2) 임상 양상
+vein의 대표적 혈전증 : DVT
+artery를 침범 : Stroke
+<22기출>
+46. 3번 자연유산한 경험이 있는 28세 여자가 임신 5주에 내원하였다. 환자는 4년 전과 2년 전 각각 12주와 18주에 원인 미상의 자연유산 과거력이 있다. 3년 전 오른쪽 하지에 Deep vein thrombosis로 항응고치료를 받은 과거력도 있다. 다음 중 의심되는 질환을 확인하기 위해 가장 적절한 검사는?
+① Anti Sm Ab
+② Anti cardiolipin Ab
+③ Anti Ribosomal P Ab
+④ Anti Ro Ab
+⑤ Anti Mi-2 Ab
+정답 : ②
+<16-3Q 기출> * 김윤성P
+8. 임신 10주의 산모가 내원하였다. 과거 자연유산 병력이 두 차례(각각 14주, 16주) 있었고, lupus anticoagulant 및 Anti cardiolipin Ab가 과거 임신 검사 시마다 양성이었다고 한다. 적절한 조치는?
+① 와파린(warfarin) 치료를 시작하여 출산예정 4주 전까지 복용하게 한다.
+② 즉시 유산을 권유한다.
+③ 저분자량 헤파린(heparin)과 저용량 아스피린(aspirin)을 시작한다.
+④ 고용량 스테로이드 치료를 시행한다.
+⑤ 임신초기이므로 약물 투여 없이 경과 관찰하면서 12주 간격으로 혈액검사를 시행한다.
+[정답] ③
+<16-4Q 기출> * 김윤성P
+22. 임신 10주의 32세 산모가 내원하였다. 과거 자연유산 병력이 세 차례(각각 12주, 14주, 20주경) 있었고, 심부정맥혈전증(Deep vein thrombosis)으로 2차례 치료받았다고 한다. 이 산모에 확인해 보아야 할 혈액검사가 아닌 것은?
+① Lupus anticoagulant
+② Anti beta 2-glycoprotein Ⅰ Ab (Anti β₂-GPI Ab)
+③ Anti cardiolipin Ab IgG
+④ Anti cardiolipin Ab IgM
+⑤ Direct coomb's test
+[정답] ⑤
+<14 기출> * 김윤성P
+36. 3번 자연유산한 경험이 있는 28세 여자가 임신 5주에 내원하였다. 환자는 4년 전과 2년 전 각각 12주와 18주에 원인 미상의 자연유산 과거력이 있다. 3년 전 오른쪽 하지에 deep vein thrombosis로 항응고치료를 받은 과거력도 있다. 다음 중 의심되는 질환을 확인하기 위해 가장 적절한 검사는?
+① Anti Sm Ab
+② Anti cardiolipin Ab
+③ Anti Ribosomal P Ab
+④ Anti Ro Ab
+⑤ Anti Mi-2 Ab
+정답 : ②
+<13 기출> * 김윤성P
+주17. APS(anti-cardiolipin Ab Syndrome)에서 발견되는 항체는?
+정답: anti-cardiolipin Ab
+34
+20세 여자가 2개월 전부터 시작된 얼굴 및 전신 발진을 주소로 왔다. 특히 햇빛에 노출되면 증상이 악화되었다. 2주 전부터 구강궤양 및 탈모가 생겼다. 혈액검사는 다음과 같다. 질환의 활성도를 반영하는 것은?
+혈액 혈색소 9.0g/dL
+백혈구 3,500/mm3
+혈소판 58,000/mm3
+ANA 1:640
+nuclear speckeld C3 44mm/dL (65-135)
+C4 12mg/dL (13-35)
+⓵ ANA
+⓶ Anti dsDNA Ab
+⓷ Anti histone Ab
+⓸ Anti cardiolipin Ab
+⓹ Anti centromere Ab
+王Pま입니다. 얼굴 및 전신 발진, 햇빛에 악화, 구강궤양 및 탈모, ANA titer≥1:80, hemolysis, leukopenia, thrombocytopenia, low C3&C4가 나타나므로 SLE입니다. SLE의 활성도를 반영하는 것에는 anti-dsDNA Ab titer, complement level, SLEDAI, SELENA 등이 있습니다.
+<루프스에서 나타나는 자가 항체들> 21王Pま시험 출제!! 20王Pま 21-15ま
+전체적으로 다 잘 외워두셔야 기출 푸실 수 있습니다 5가지 각각 짝지어놓고 맞는 것을
+찾는 문제가 기출되었습니다.
+22) 김조아 교수님 강의안에는 없고 교수님이 언급도 안 하셨지만, 내용을 정리하는 데 도움이 될 것 같아 남겨놓았습니다.
+23) 과거 기출을 참고하신 듯한 문제가 나와서 남겨놓긴 했습니다만 답만 맞추는 건 표시에서 해결 가능합니다.
+Antibodies
+빈도
+임상양상
+ANA 20ま ★
+98%
+Best screening test (의심될 때 하는 것) 21王Pま
+- 민감도(sensitivity)가 높은 검사 19王Pま
+- ANA에서 음성이 나오면 lupus는 아닌 것
+anti-dsDNA 20ま ★
+70%
+LUPUS + nephritis, vasculitis,
+- 특이도(specificity)가 높은 검사 21王Pま20Pま
+- 확진 검사
+disease activity를 평가하는 중요한 tool 20ま
+antiHistone ★
+70%
+DILE – drug induced LE(95%)
+anti-Sm(스미스) ★
+25%
+LUPUS / syphillis specific
+anti-RNP
+40%
+MCTD (Mixed Connective tissue disease)
+anti-Ro(SS-A) S쇼그렌S신드롬 ★
+30%
+Neonatal LUPUS + heart block,
+Sjogren’s syndrome(쇼그렌), SCLE, ANA(-) lupus, inherited C deficiency
+Sjogren SD에서 잘 나오는 항체 (이에 specificity가 더 높다)
+루푸스, 쇼그렘, 류마티스 등의 질환은 overlap되서도 많이 나타난다. =MCTD(mixed connective tissue disorder)=overlap syndrome
+anti-La(SS-B) ★
+10%
+Sjogren’s syndrome, ass. w/anti-Ro, low nephritis
+anti-Ribosomal P ★
+20%
+psychosis or depression (CNS lupus)
+루프스가 CNS 침범시 특이적으로 나타난다.
+anti-Phospholipid ★
+(4가지 21王Pま)
+50%
+APS(anti-phospholipid syndrome)
+thrombosis, fetal loss, thrombocytopenia
+anti-Erythrocyte
+60%
+hemolysis
+anti-Platelet
+variable
+thrombocytopenia
+anti-Lymphocyte
+70%
+Leukopenia
+anti-Neuronal
+60%
+diffuse CNS LUPUS
+19ま
+루푸스가 의심되는 환자에서 민감도가 높은 검사 혹은 선별검사는 무엇인가? ANA
+루푸스가 의심되는 환자에서 활성도를 측정하는 검사는 무엇인가? Low Complement
+dsDNA
+<22기출>
+44. 20세 여자가 3개월 전부터 시작된 얼굴 및 전신 발진을 주소로 내원하였다. 특히 햇빛을 받으면 발진이 심해졌다. 2주 전부터는 피로감과 함께 발열, 관절통, 구강궤양이 발생하였다. 의심되는 질환의 활성도를 평가하는데 가장 적절한 검사는?
+① ANA (항핵항체검사)
+② Antiphospholipid Ab. (항인지질항체)
+③ Anti Sm Ab
+④ Anti dsDNA Ab
+⑤ Direct Coomb’s test
+정답 : ④ Anti dsDNA Ab
+<16-3Q 기출> * 김윤성P
+6. 28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과이다. 의심되는 질환에서 활성도와 연관성이 있는 검사는?
+HCT 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+,
+적혈구 30/HPF, 과립원주(granular cast)가 관찰
+① Low complement
+② Anti SS-B Ab
+③ Anti Ribosomal P Ab
+④ Direct coomb's test
+⑤ Anti Sm Ab
+[정답] ①
+<16-4Q 기출> * 김윤성P
+21. 28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사 결과 HCT 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+, 적혈구 30/HPF, 과립원주(granular cast)가 관찰되었다. 의심되는 질환에서 활성도와 연관성이 있는 검사 소견은?
+① ANA
+② Anti topoisomerase 1 Ab
+③ Anti dsDNA Ab
+④ Anti SS-A Ab
+⑤ Anti Sm Ab
+[정답] ③
+<14 기출> * 김윤성P
+34. 20세 여자가 3개월 전부터 시작된 얼굴 및 전신의 발진을 주소로 내원하였다. 특히 햇빛을 받으면 발진이 심해졌다. 이틀 전부터는 피로감과 함께 발열, 관절통, 구강궤양이 발생하였다. 의심되는 질환의 활성도를 평가하는 데 가장 적절한 검사는?
+① ANA(항핵항체검사)
+② Anti phospholipid Ab(항인지질항체)
+③ Anti Sm Ab
+④ Anti dsDNA Ab
+⑤ Direct coomb's test
+정답: ④
+35
+얼굴에 나비모양의 홍반이 있는 22세 여자가 내원하였다. 4개월 전부터 다발 관절통이 있고 머리카락이 많이 빠진다고 한다. 검사 소견은 다음과 같다. 의심되는 질환에 대한 설명 중 옳은 것은?
+혈액 혈색소 8.2g/dL 적혈구 용적률 28% 백혈구 2,300/mm3 혈소판 78,000/mm3 소변 단백뇨 2+
+⓵ 탈모는 비가역적이다
+⓶ 구강궤양시 통증이 심하다
+⓷ 여성보다 남성에서 더 많이 발생한다
+⓸ ANA가 중요한 선별검사이다.
+⓹ 관절염이 발생할 경우 미란이 발생하는 것이 특징이다.
+나비 모양의 홍반, 다발 관절통, 탈모, hemolysis, leukopenia, thrombocytopenia, proteinuria가 나타나므로 SLE입니다. SLE의 역학과 증상, 선별검사에 대해 물어보고 있습니다.
+① 탈모는 가역적이다.
+② 구강궤양 발생 시 무통성이며 저절로 호전된다.
+③ 남성보다 여성에서 더 많이 발생한다.
+④ ANA(anti nuclear antibody)가 가장 중요한 선별검사(initial screen)이다.
+⑤ 비미란성 관절염이 발생한다.
+2. 전신 루프스 홍반증 (Systemic Lupus Erythematosus, SLE)
+(1) 루프스의 정의
+① 원인이 명확히 밝혀지지 않은 결체조직 질환의 일종
+② 자가 항체(ANA) 및 면역 복합체(immune complex)에 의한 세포 및 조직의 만성 염증성 자가 면역 질환(autoimmune disease) 전신을 공격하는 자가면역질환
+③ 면역 복합체가 신체의 여러 부분 즉, 피부, 관절, 혈액, 신장, 심장과 폐 등 각 기관과 조직에 축적
+④ 만성적인 염증과, 조직손상, 통증 등을 유발
+hypersensitivity type Ⅲ 와 비슷하다고 생각하면 됩니다.
+Malar rash(협부 발진) 잠깐 언급하셨습니다. 코하고 입술 사이는 침범하지 않고 양볼에 빨갛게 생긴 rash.
+주로 나비모양이라고 지문에 주어지는 것 같습니다.
+⑤ ”Lupus”
+▪ Latin for “wolf” (루프스는 늑대라는 뜻)
+▪ Erosive skin lesions that ate away the
+flesh and were evocative of a wolf’s bite.
+(늑대가 문 것처럼 연상되는 피부 병변 때문)
+(2) 루프스의 역학(Epidemiology) 22ま
+1) 미국 : 10-50명/ 인구 10만명 많지는 않다
+2) 19PまFemale : Male = 10-15 : 1 in adult, 3:1 in children, 8:1 in old ages, 전체 남 : 여 = 1:9
+Onset age : 16~55 years (가임기 여성) 22,23Pま- 비교적 젊은 나이에 호발한다.
+가임기 여성에게 호발하는 것으로 보아 estrogen과의 연관성을 알 수 있다. 남자에게 많은지 여자에게 많은지 시험에 내셨다고
+하셨습니다! 앞으로 나오는 질병들에서 잘 체크하면서 넘어가주세요. 남자환자가 왔는데 볼이 빨갛다고 루푸스라고 하면 안된다!
+(3) 루프스의 발병 원인(Etiology) 원인이 뚜렷하게 안 밝혀져서 치료하기 어려운 질환이다.
+: 여러 가지 환경적인 요인과 유전적인 인자가 복잡하게 관여. 즉, 유전적으로 감수성이 높은 유전자를 가진 환자에게 환경적인 요인이 동반될 때 자기 몸의 세포를 공격하는 자가 항체가 형성된다.
+1) 호르몬 (hormonal factors) 21,23Pま
+- 환자의 90% 이상이 가임기 여성에서 나타남
+- Abnormalities of estrogen metabolism in men and women with lupus
+- Estrogen promote B cell hyperactivity
+- Estrogen-containing oral contraceptives / HRT increase risk of developing SLE. (>2 folds)
+lupus 환자에서 estrogen 대사에 문제가 생기는데, estrogen이 B cell의 hyperactivity를 촉진시키기 때문에, estrogen을 포함하는 피임제 또는 호르몬대체재를 복용중인 경우에는 SLE의 위험도가 증가한다.
+2) 환경적 요인 (enviromental factors) 21Pま
+과다한 광선 노출 (UV light), 스트레스, 바이러스 감염, 항생제의 복용, 특정 약물의 복용
+➀ UV 영향(광과민성 반응) : ✓ Exposure to UV light causes SLE flares in 70%
+UV light가 dna를 보호하고 있는 methylation을 파괴함 -> dna 노출 -> 이에 대한 항체 달라붙음
+➁ Infection : C ross-reactivity (molecular mimicry) - viral infection시 virus의 epitope(항원)과
+우리 인체의 epitope(항원)과 염기서열이 비슷하면 항체가 만들어져 우리 신체도 공격
+ex: EBV, Retro virus, CMV, Parvo
+③ Drug: 항생제(페니실린제와 설파제)나 심장약, 항결핵제
+✓ Procainamide, INH, d-penicillamin, methyl-dopa
+✓ Sulfa-계열, penicillin
+④ emotional stress
+환경적 요인으로 자외선이 가장 중요하고 그 외 바이러스 감염, 약제, 감정적 스트레스 등이 루푸스의 원인이 될 수 있다고만 언급하시고 넘어가셨습니다.
+3) 유전적인 요인 (genetic factors) – multigenic disease (여러 유전자가 관여)
+- high concordace rate : 24-58% in monozygotic twin(일란성), 0-6% in dizygotic twin
+이란성 쌍둥이에 비해 일란성 쌍둥이의 유병율이 높다.
+- Increased frequency in first-degree relatives : 10-15% (부모가 루프스일 때 자식이 루프스에 걸릴 확률)
+유전적 요인이 있음을 생각할 수 있다.
+- increased frequency of particular genes and halotype
+: C2, C4(C4A), CR1 deficiency, B8.DR3.DQw2.C4aQ0
+- Association of HLA and autoantibody
+일란성에서 50%의 연관성, 이란성에선 연관성 높지 않음, 직계가족 연관성은 정상과 비교했을 때 수십 배이다.
+4) 면역학적 요인(immunologic factors)
+치료제 개발하기 위해서는 이게 중요하다..
+a) Innate
+- Toll like receptor
+: TLR7, TLR9이 RNA, DNA 와 반응하는 수용체
+TLR7, TLR9 이상이 질환의 발생과 관련
+- Cytokine
+: IFN-α가 중요한 역할
+- Complement
+: C1q 에 대한 자가항체가 발견
+보체수를 감소시키며 면역복합체와 결합하여 항DNA항체 생성에 관여.
+b) Adaptive
+- B cell
+: 수는 적으나 활성화는 증가
+B-cell activating factor (BAFF) 증가→ B cell 생존 증가
+- T cell
+: B cell 에 대한 과도한 조력자 역할
+루푸스 환자는 심한 염증 반응에 비해 IL-2의 생성이 부족 → 세포독성 능력 감소, activation-induced cell death 감소
+(4) 루프스의 면역학적 측면과 관련된 다장기 침범 양상
+1) 루프스 신염(Lupus nephritis)
+a) circulating IC formation : preformed IC deposition in GBM
+Immune Complex가 Glomerular Basement Membrane에 침착되어서 만성 염증을 일으킨 것이다.
+b) cross-reactivity : anionic constituent of GBM (Heparan sulfate, Laminin)
+cross-reactivity가 일어난 것이다
+c) in situ IC formation
+기존의 항원 항체가 inflmmation을 일으킨 것이다.
+2) Hemolytic anemia, leukopenia, thrombocytopenia
+- RBC, white cell, platelet 에 대한 항체 형성
+- FcR, complement cytolysis 의해 제거
+RBC에 대한 항체 형성 시, RBC 파괴: hemolytic anemia
+white cell에 대한 항체 형성 시, 백혈구가 파괴: leukopenia
+platelet에 대한 항체 형성 시, 혈소판 파괴: thrombocytopenia
+3) Vasculitis – antiendothelial cell antibody endothelial cell을 공격
+4) Neuropsychiatric lupus – Ab to neuronal cell (CNS 침범)
+5) Thrombosis of artery and vein – Ab to phospholipid-beta2-GPI complex
+면역복합체에 의해서도 발생을 하기도 하지만 나머지들은 직접 항원으로 인지해 공격하는 경우도 있다!
+(5) 루프스의 진단 기준 (Dopaminrash, 어떤 부분 평가해야하는지(진단 or 질환의 활성도 평가)가 중요) 22ま
+⓵ 1982 ACR criteria
+⓶ 1997 Revised ACR criteria
+⓷ 2012 SLICC criteria
+⓸ 2019 ACR/EULAR criteria
+⓵ 1997 Revised ACR criteria (아래 11가지 중 4가지 이상 만족 시 진단가능) 22Pま,23Pま
+21王Pま20王Pま
+교수님 말씀：다 외우세요 그냥!
+보통은 특정 검사를 통해 질환을 진단하게 되지만 류마티스 질환은 몇 가지 중에 몇가지의 임상양상이 보이면 A라는 질환이라고 분류하자는 식이라는 것을 알아두자
+11가지 중 discoid rash, photosensitivity, orla ulcer을 한 번 더 언급하셨습니다.
+진단기준
+진단 근거
+1. 안면 홍반
+Malar rash, 뺨부위
+2. 원판상홍반
+Discoid rash, 일광과민성 피부증상(photo sensitivity), 적색의 피부반점, chronic rash
+3. 광과민성
+자외선에 노출 시 과민한 피부발진
+4. 구강궤양
+코나 구강내 궤양(대개 no pain)
+5. 관절염
+2-3개 이상의 말초 관절을 침범, 비미란성 관절염 21Pま19Pま(관절주위 골은 파괴되지 않음) Rheumatoid arthritis는 미란성 관절염인데, 루프스에서는 반대입니다.
+6. 장막염(serositis)
+복막염, 흉막염, 심낭염
+우리 몸의 3군데 serosa: pericardium, peritoneum, pleura
+루푸스에서는 복막(peritoneum)은 드물게 침범하고, 주로 pleuritis와 pericarditis를 일으킴.
+7. 신장 질환
+소변 검사 상 3+이상 단백뇨 or 일일 단백뇨 500mg이상이고, 요침사(urinary cast) 출현
+신장은 호발하는 장기이며, 신장질환이 일어날 경우, 예후가 안 좋습니다.
+Urinary cast가 나왔다는 것은, glomerulus와 연관된 질환이라는 의미입니다.
+8. 신경계 질환
+관련 약물, 대사성 장애 없이 경련 발작이나 정신 질환 ex) 인지장애, Psychosis
+9. 혈액 질환
+용혈성 빈혈, 백혈구 감소증 (4000/mm3이하), 림프구 감소증 (1500/mm3이하)
+혈소판 감소증 (100,000/mm3이하). 단, 관련 약물 복용은 없어야 함.
+** 수치 암기 해 주세요. 21Pま19Pま
+10. 면역계 질환
+항DNA검사(+), 항SM항체 검사(+), 항인지질(APS) 항체(+)
+이 3가지는 루푸스에서 잘 나오는 항체이다19Pま
+매독 반응 검사(위양성)
+항카디오리핀 항체(+) (2회 이상), 루푸스 항응고인자(+)
+11. 항핵항체(ANA)
+관련 약물 복용이 없는 상태에서, 항핵항체 검사 반드시(+)
+Discoid rash 설명해주셨습니다. Malar rash는 acute, Discoid rash는 chronic하게 pigmentation도 있고
+scarring도 있다.
+1~4번까지 피부질환 4가지만 있어도 Lupus라고 진단할 수 있는 것이 문제점
+암기 tip! DOPAMIN RASH
+Discoid rash
+Oral ulcer
+Photosensitivity
+Arthritis
+Malar rash
+Immunologic disorder
+Neurologic disorder
+Renal disorder
+Anti neuclear Ab
+Serositis
+Hematologic disorder
+⓷ 2012 SLICC criteria : 루푸스 조기진단을 위해 제시됨 22Pま,23Pま
+-clinical criteria와 immunologic criteria 각각 한 가지 이상을 만족하면서 총 4개 이상을 만족하거나, ANA or Anti-DNA가 양성이면서 lupus nephritis가 조직학적으로 증명되었을 때 진단 가능
+23 : 도파민 래쉬를 알고 있으면.. 그것과 크게 다르지 않다.
+21王Pま20Pま
+-->3가지 종류가
+각각 분리됨
+clinical criteria↑
+1997 revised ACR criterua (과거 기준)
+2012 SLICC criteria (새로운 기준)
+Clinical Criteria
+malar rash
+discoid rash
+photosensitivity
+oral ulcer
+1. Acute or subacute cutaneous lupus
+lupus malar rash
+photosensitive lupus rash
+2. Chronic cutaneous lupus
+discoid rash
+3. Oral/nasal ulcer
+4. Non-scarring alopecia (hair loss)
+(hair loss는 reversible한 증상)
+5. Arthritis(non-erosive)
+5. Inflammatory synovitis (>2 or more)
+6. Serositis
+6. Serositis
+7. Renal disorder
+7. Renal disorder
+단백뇨 > 0.5g/d or RBC cast
+spot urine protein/Cr ratio > 0.5g/d
+8. Neurologic disorder
+8. Neurologic disorder
+9. Hematologic disorder
+9. Hemolytic anemia
+10. Leucopenia(<4,000), lymphopenia(<1,000)
+11. Thrombocytopenia(100,000)
+10. Immunologic disorder
+- Anti ds DNA Ab
+Anti Sm Ab
+Anti phospholipid Ab
+VDRL false positive
+11. Anti neuclear Ab (ANA)
+Immunologic criteria21王Pま20,19,18,16ま
+1. ANA
+2. Anti ds DNA Ab
+3. Anti Sm Ab
+4. Anti phospholipid Ab 21P王ま19,18ま
+뒤에 바로 다시 나옵니다! 시험 출제!!
+- lupus anticoagulant Ab
+- false (+) syphilis (VDRL)
+- Anti cardiolipin Ab (IgG/M)
+- β2 GP-1(glycoprotein-1) Ab
+5. low complement(↓ C3, C4, C50)20Pま
+다시 한번 언급! Complement와 dsDNA는 활성도!!!
+6. Direct coomb’ test 양성 17, 15ま
+(abscence of hemolytic anemia)
+Any 4 or more in 11 Criteria
+(at least 6 weeks)
+21,23P王ま
+1) Biopsy proven lupus nephritis with ANA or Anti ds DNA Ab
+or
+2) 4 of criteria (최소한 clinical criteria 1개
+항목과 immunologic clinic 1개 항목을 포함)
+2012년도에 추가된 내용(위 표에서 파란색으로 표시) : 탈모, 면역학적 진단 criteria에서 low complement, direct coomb’ test 양성 추가됨 22Pま
+⓸ 2019 ACR/EULAR criteria 22,23Pま22ま classfication criteria로 어떤 질환인지 분류하는 기준
+Entry criterion이 추가 ; pANA가 양성이 아닐 경우에는 SLE가 아니다.
+ANA가 1:80 이상의 titer를 만족한다는 것이 추가되었고, 점수가 10점 이상일 경우에 진단 가능하다.
+- 각 항목에 가중치를 두기 위해 점수화한 것(원래는 개수가 진단기준이었음)
+Renal 항목을 보았을 때, pANA가 양성이면서 renal biopsy결과 class3 or 4 lupus nephritis일 경우, 바로 SLE로 진단 가능하다.
+23 : “모든 것을 외우기는 힘들지만 DOPAMINRASH 정도는 알고 있으면 좋고, 또 어느 것을 평가하는지 정도는 알고 있어야 한다”
+<22기출>
+45. 28세 여자가 3개월 전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사결과 Hct 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+, 적혈구 30/HPF, 과립원주(granular cast)가 관찰되었다. 의심되는 질환에서 관찰될 수 있는 증상이 아닌 것은?
+① 심막염
+② 구강궤양
+③ 흉막염
+④ 탈모
+⑤ 미란성 관절염(erosive arthritis)
+답 : ⑤
+<15 기출> * 김윤성P
+5. 28세 여자가 3개월전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사결과 Hct 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+, 적혈구 30/HPF, 과립원주(granular cast)가 관찰되었다. 의심되는 질환에서 관찰될 수 있는 증상이 아닌 것은?
+① 미란성 관절염(erosive arthritis)
+② 구강궤양 (oral ulcer)
+③ 흉막염 (pleuritis)
+④ 탈모 (hair loss)
+⑤ 원판성 발진 (Discoid rash)
+답: ①
+<14 기출> * 김윤성P
+35. 28세 여자가 3개월전부터 시작된 발열, 관절통과 하지 부종으로 내원하였다. 뺨에 나비모양 홍반이 있었고, 양쪽 손관절에 부종 및 열감이 있었다. 혈액검사결과 Hct 27%, 백혈구 2,600/mm3, 혈소판 60,000/mm3, 소변검사에서 단백뇨 3+, 적혈구 30/HPF, 과립원주(granular cast)가 관찰되었다. 의심되는 질환에서 관찰될 수 있는 증상이 아닌 것은?
+① 심막염
+② 구강궤양
+③ 흉막염
+④ 탈모
+⑤ 미란성 관절염(erosive arthritis)
+답 : ⑤
+39
+36세 여성이 하루 전 호흡곤란이 발생하여 내원하였다. 3달 전부터 관절통, 추우면 손가락 색깔이 변하였다. 일주일 전부터 계단 오르기가 힘들었고 손등, 머리, 목, 팔 꿈치 등 다른 부위 발진은 없었다. 양쪽 손등은 다음과 같았다. 진단을 위해 필요한 항체검사는?
+⓵ Anti ds DNA Ab
+⓶ Anti centromere Ab
+⓷ Anti cardiolipin Ab
+⓸ Anti Ro Ab
+⓹ Anti-synthetase antibody (anti-Jo-1)
+王Pま입니다. 2년째 기출되고 있는 강의안의 사진이니 꼭 기억하시면 좋겠습니다.
+관절통, mechanic‘s hand + 계단 오르기가 힘들다는 염증성 근질환 중 항합성효소증후군의 특징적 임상양상입니다. 관련 항체는 anti synthetase Ab(anti Jo-1 Ab)입니다.
+참고로 mechanic‘s hand가 나타나는 질환으로 전신성 경피증이 있지만, ’계단 오르기가 힘들다‘에서 염증성 근질환임을 감별할 수 있습니다
+Clinical manifestations : Skin
+- mechanic’s hand 22ま22Pま, scalp rash, calcinosis 22ま(여러 장기에서 관찰 가능)
+(첫 번째 그림이 22기출에 출제되었습니다.)
+Clinical manifestations : Pulmonary involvement
+- 폐 침범할 수 있고 특히 ILD 잘 발생할 수 있다. 23Pま(표 언급은 안 하심)
+Clinical manifestations : Articular involvement
+- 관절 침범 할 수 있고, 특히 arthritis는 anti synthetase Ab, Anti Jo-1 Ab와 관련 있다.
+· Polyarthralgia or polyarthritis
+· ‘Pseudorheumatoid’ change
+· Anti-Jo1 Ab(+)
+- associated with chronic and deforming arthritis
+Association with malignancy
+- Myositis와 malignancy는 상당히 관련이 깊다.
+- IIM으로 진단되는 경우는 malignancy에 대한 평가를 하라고 권고한다.
+· 15% in patients with DM, not in PM or IBM
+· Malignancy may antedate or postdate the onset of myositis
+· Pathogenesis – unclear
+- Cross-reactivity
+(23 그림 언급 안하심)
+- Loss of heterozygosity
+- Check point inhibitor pathway
+→ Tumor infiltrating lymphocytes
+- 기전이 밝혀지진 않았지만, cross reactivity, heterozygosity의 소실, check point inhibitor pathway 등으로 설명됨
+- PD1과 PDL1 관련 문제가 myositis 환자에서 많이 발견됨
+-malignancy evaluation을 위해 CT, colonoscopy, 초음파 등을 해볼 수 있다.
+· Increased risk of malignancy
+· Older age 나이가 많을수록 이제 악성 질환이 더 많이 동반
+· Evidence of capillary damage on muscle biopsy
+· DM complicated by cutaneous necrosis on the trunk
+· Cutaneous leukocytoclastic vasculitis
+· The sites or types of malignancy are those expected for the patient’s age and gender. 그 나이대에 가장 흔하게 발생하는 암이 나타날 수 있으니, 그에 맞게 평가
+· Ovarian, Breast, melanoma, colon, non-Hodgkin lymphoma 모든 종류의 암들이 관련
+Diagnosis : 1975 Bohan & Peter 16,17ま21Pま22Pま
+- 처음 발표된 Bohan Peter criteria 따르고 있고 5개의 기준으로 평가
+- 대칭적인 근 위축, 조직 소견에서 근육염 소견, 근 효소 수치 상승, emg에서 특이 소견이 있는지 - DM은 특이적인 피부소견이 있는지
+- 기준은 계속 발전하고 있다.
+Diagnosis : 2017 ACR/EULAR
+- 조직 검사를 하지 않더라도 IIM을 진단할 수 있다. 따라서 조직 검사를 한 경우와 안 한 경우에 따라 점수를 다르게 매긴다.
+- 나이, 근위축 여부, skin manifestations 여부, 임상적 특징으로 dysphagia, esophageal dysmotility 있는지, 혈액검사에서 Jo-1 Ab나 muscle enzyme 증가 그리고 biopsy 소견에 따라서 점수를 매긴다.
+- 점수에 따라 definite, probable, rule out으로 나눈다.
+- 위 criteria를 만족하는 경우에 나이에 따라, 나이가 18세 이상일 경우에는 피부 침범 여부에 따라 DM or ADM, 피부 침범을 안 했을 경우에 IBM or PM으로 분류
+- 18세 미만이면 JDM or JDM 제외한 다른 myositis로 분류
+Diagnosis : Muscle enzymes
+· CK 22Pま23Pま 진단에서 중요한 검사가 CK
+- most sensitive and reliable enzyme 가장 sensitivity가 높은 검사
+- usually parallels disease activity
+- always elevated in patients with active PM
+- normal in some patients with active IBM or DM
+· AST/ALT, LDH, aldolase, myoglobin CK 이외에
+· Myoglobinuria
+Diagnosis : Electromyogram
+- emg에서 특이적인 소견들이 발생하는데, myopathy를 시사하는 소견이 있으면 점수 부과
+· Characteristic myopathic findings (Non-specific)
+- short-duration, low-amplitude polyphasic motor units
+- ↑insertional activity, fibrillations, sharp positive waves
+- spontaneous, bizarre high frequency discharges
+· 10-15% of patients may have normal EMG.
+· Useful to identify the presence of active/chronic myopathy, exclude neurogenic disorders, guide the location of the muscle biopsy
+Diagnosis : MRI
+· Demonstrate areas of muscle inflammation, edema with active myositis, fibrosis,and calcification and, can assess large areas of muscle, thereby avoiding problems with sampling error.
+· Because MRI is noninvasive, it can be repeated serially to assess the course and response to therapy.
+- 대부분 crteria가 MRI를 포함, 진단에 큰 도움 주는 검사 23Pま
+- MRI에서 양쪽 일부 근육을 침범하는 염증 소견을 관찰
+- 생검은 근육을 많이 뜯어내는 검사로 정확하게 염증이 있는 부위를 생검해야 하기에 MRI를 찍어서 조직 검사를 할 부위를 찾는다.
+Characteristic MRI findings
+Structures
+Subcutaneous adipose tissue
+Fascia
+Muscle
+Distributions
+Diffuse
+Patchy
+Peripheral
+Patterns
+honeycomb
+Foggy
+Strong HSI
+- 특징적 : 허니콤 양상, T2WI 영상에서 하얗게 보임, muscle이나 fascia 침범해서 hypersensitivity
+Diagnosis : Muscle biopsy
+- 가장 도움이 되는 검사: muscle biopsy 무조건 시행하라라고 되어 있다. 23Pま
+- (그림) 구조물 보면 epimysium, perimysium, endomysium로 나뉜다.
+- 어떤 부분들에 염증이 있는지에 따라서 질환 분류
+- perimysial inflammation, endomysial inflammation, necrosis 언급하심
+- IBM은 가장 특징적인 게 inclusion body 여부 23Pま
+- endomysium 침범 시, PM이나 IBM을 의심을 해볼 수 있다.
+- necrosis 있는 경우에는 IMNM이나 ASS
+<22 기출>
+쇼그렌 증후군 치료는 대증치료/ 고용량 steroid, cyclophophamide/ pilocaprine입니다.
+이 중 ② Pilocarpine 이 답입니다.
+25 검안) 아래 관련 문제들이 범위에 있어 가져왔습니다. 아래로 내려주세요!
+Ⅱ. 쇼그렌 증후군 (Sjögren's syndrome)
+exocrine gland(침샘, 눈물샘, 생식기쪽 샘)를 침범해서 발생하는 autoimmune disease이다.
+드물다.
+쇼그렌 증후군의 정의
+- Chronic, slowly progressive autoimmune disease affecting primarily the exocrine glands
+┗(Lacrimal gl., Salivary gl, Vaginal gl.)
+- Lymphocytic infiltrates replace functional epithelium leading to decreased exocrine secretions (exocrinopahty)
+Anti-Ro(SS-A)&Anti-La(SS-B)23pま antibodies are produced
+┗SS는 Sjögren's syndrome을 의미함
+Classification
+Primary SS (2/3 of all SS) : 동반된 질환 없음.
+Secondary SS (1/3 of all SS) 이 경우를 기억해 놔야한다. 18ま
+: Associated with other rheumatic disease, such a
