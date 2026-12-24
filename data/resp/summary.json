@@ -1,0 +1,182 @@
+{
+ "updated": "2026-12-24",
+ "note": "2026년 호흡기학 학습부 검안본으로 강의마다 만든 정리표 18개입니다(06번 강의와 소아 호흡기질환은 둘로 나누고, 영상진단 1·2는 하나로 묶음). 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021·2020년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되거나 올해 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 사진을 함께 넣었습니다. 2차는 그해 두 번째 시험입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "정은지",
+   "items": [
+    {
+     "title": "폐결핵 — 진단 검사, 4제 요법과 부작용, 잠복결핵, 폐외결핵, 비결핵항산균",
+     "html": "summary/jung-tb.html",
+     "img": "summary/jung-tb.jpg",
+     "pdf": "summary/jung-tb.pdf",
+     "src": "26 학습부 01번(검안) · 폐결핵"
+    }
+   ]
+  },
+  {
+   "prof": "서홍주",
+   "items": [
+    {
+     "title": "늑막질환의 외과적 처치 — 기흉, 농흉과 부폐렴삼출, 유미흉, 흉부 절개와 폐절제",
+     "html": "summary/seo-pleura.html",
+     "img": "summary/seo-pleura.jpg",
+     "pdf": "summary/seo-pleura.pdf",
+     "src": "26 학습부 02번(검안) · 늑막질환의 외과적 처치"
+    }
+   ]
+  },
+  {
+   "prof": "문도식",
+   "items": [
+    {
+     "title": "천식 — 진단과 유발검사, 단계별 치료, 급성악화, 생물학적 제제, 만성기침",
+     "html": "summary/moon-asthma.html",
+     "img": "summary/moon-asthma.jpg",
+     "pdf": "summary/moon-asthma.pdf",
+     "src": "26 학습부 03번(검안) · 천식·기계환기"
+    },
+    {
+     "title": "호흡부전과 기계환기 — 분류, 산소요법, 비침습 환기, 삽관 기준, ARDS, 기계환기 모니터링",
+     "html": "summary/moon-resp-failure.html",
+     "img": "summary/moon-resp-failure.jpg",
+     "pdf": "summary/moon-resp-failure.pdf",
+     "src": "26 학습부 06번(검안) · 호흡부전·ARDS·수면무호흡·객혈"
+    },
+    {
+     "title": "수면무호흡·저환기와 객혈 — 수면다원검사, AHI, 대량 객혈의 처치, 기관지확장증",
+     "html": "summary/moon-osa-hemoptysis.html",
+     "img": "summary/moon-osa-hemoptysis.jpg",
+     "pdf": "summary/moon-osa-hemoptysis.pdf",
+     "src": "26 학습부 06번(검안) · 호흡부전·ARDS·수면무호흡·객혈"
+    },
+    {
+     "title": "폐혈관질환 — 폐색전증의 진단 흐름과 치료, 폐고혈압, 혈관염과 폐포출혈",
+     "html": "summary/moon-vascular.html",
+     "img": "summary/moon-vascular.jpg",
+     "pdf": "summary/moon-vascular.pdf",
+     "src": "26 학습부 13번(검안) · 폐혈관질환"
+    }
+   ]
+  },
+  {
+   "prof": "윤성호",
+   "items": [
+    {
+     "title": "호흡기 생리와 검사법 — 폐기능검사 해석 흐름도, 기류용적곡선, 저산소혈증의 기전, 기관지내시경",
+     "html": "summary/yoon-pft.html",
+     "img": "summary/yoon-pft.jpg",
+     "pdf": "summary/yoon-pft.pdf",
+     "src": "26 학습부 04번(검안) · 호흡기 생리와 검사법"
+    },
+    {
+     "title": "호흡곤란 — mMRC 단계, 병력에서 얻는 단서, 단계별 검사",
+     "html": "summary/yoon-dyspnea.html",
+     "img": "summary/yoon-dyspnea.jpg",
+     "pdf": "summary/yoon-dyspnea.pdf",
+     "src": "26 학습부 17번(검안) · 호흡곤란"
+    },
+    {
+     "title": "감염성 폐질환 — 원인균 단서, 약제내성균 위험, 항생제 고르기, 폐농양과 삼출, 병원폐렴",
+     "html": "summary/yoon-pneumonia.html",
+     "img": "summary/yoon-pneumonia.jpg",
+     "pdf": "summary/yoon-pneumonia.pdf",
+     "src": "26 학습부 08번(검안) · 감염성 폐질환"
+    },
+    {
+     "title": "만성폐쇄성폐질환 — 진단, GOLD ABE와 흡입제 고르기, 급성악화의 단계별 처치",
+     "html": "summary/yoon-copd.html",
+     "img": "summary/yoon-copd.jpg",
+     "pdf": "summary/yoon-copd.pdf",
+     "src": "26 학습부 09번(검안) · 만성폐쇄성폐질환"
+    },
+    {
+     "title": "폐종양 — 결절 평가, 조직검사, TNM과 수술 금기, 소세포폐암, 표적치료, SVC·판코스트 증후군",
+     "html": "summary/yoon-lungca.html",
+     "img": "summary/yoon-lungca.jpg",
+     "pdf": "summary/yoon-lungca.pdf",
+     "src": "26 학습부 10번(검안) · 폐종양"
+    }
+   ]
+  },
+  {
+   "prof": "최지윤",
+   "items": [
+    {
+     "title": "상기도질환(코) — 외비와 비강 해부, 비판과 비주기, 비출혈, 부비동염과 후각장애",
+     "html": "summary/choi-nose.html",
+     "img": "summary/choi-nose.jpg",
+     "pdf": "summary/choi-nose.pdf",
+     "src": "26 학습부 05번(검안) · 상기도질환"
+    }
+   ]
+  },
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "호흡기 영상진단 — 병변 위치, 무기폐와 폐렴, 결절 분포, 간질성 음영, 종격동·흉막, 영상유도 생검",
+     "html": "summary/hong-imaging.html",
+     "img": "summary/hong-imaging.jpg",
+     "pdf": "summary/hong-imaging.pdf",
+     "src": "26 학습부 07·15번(검안) · 호흡기 영상진단 1 · 영상진단 2"
+    }
+   ]
+  },
+  {
+   "prof": "양은석",
+   "items": [
+    {
+     "title": "소아 호흡기질환 ① — 영유아 호흡 생리, 산소요법과 ARDS, 상기도 감염, 중이염, 크룹과 후두개염",
+     "html": "summary/yang-peds-1.html",
+     "img": "summary/yang-peds-1.jpg",
+     "pdf": "summary/yang-peds-1.pdf",
+     "src": "26 학습부 11번(검안) · 소아 호흡기질환 1"
+    },
+    {
+     "title": "소아 호흡기질환 ② — 병력과 진찰, 세기관지염, 소아 폐렴의 원인균, 이물과 기흉",
+     "html": "summary/yang-peds-2.html",
+     "img": "summary/yang-peds-2.jpg",
+     "pdf": "summary/yang-peds-2.pdf",
+     "src": "26 학습부 11·12번(검안) · 소아 호흡기질환 1·2"
+    }
+   ]
+  },
+  {
+   "prof": "이석기",
+   "items": [
+    {
+     "title": "종격동 및 흉벽질환 — 해부, 오목가슴, 흉벽 종양, 흉선종과 근무력증, 종격동염과 종격동기종",
+     "html": "summary/lee-mediastinum.html",
+     "img": "summary/lee-mediastinum.jpg",
+     "pdf": "summary/lee-mediastinum.pdf",
+     "src": "26 학습부 14번(검안) · 종격동 및 흉벽질환"
+    }
+   ]
+  },
+  {
+   "prof": "나용섭",
+   "items": [
+    {
+     "title": "간질성 폐질환 — 의심 단서와 검사 순서, 특발폐섬유증, 기타 특발간질폐렴, 과민성·호산구성, 유육종증",
+     "html": "summary/na-ild.html",
+     "img": "summary/na-ild.jpg",
+     "pdf": "summary/na-ild.pdf",
+     "src": "26 학습부 16번(검안) · 간질성 폐질환"
+    }
+   ]
+  },
+  {
+   "prof": "도남용",
+   "items": [
+    {
+     "title": "인후두질환 — 인두와 편도, 이글 증후군, 후두 해부, 성대 양성 병변, 후두암, 소아 후두",
+     "html": "summary/do-larynx.html",
+     "img": "summary/do-larynx.jpg",
+     "pdf": "summary/do-larynx.pdf",
+     "src": "26 학습부 18번(검안) · 인후두질환"
+    }
+   ]
+  }
+ ]
+}
