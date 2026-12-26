@@ -1,0 +1,220 @@
+{
+ "updated": "2026-12-26",
+ "note": "2026년 혈액종양학 학습부 검안본으로 강의마다 만든 정리표 22개입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021·2020년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되거나 올해 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "한미아",
+   "items": [
+    {
+     "title": "종양의 이해 — 국내외 암 통계, 암등록 지표, 예방과 검진",
+     "html": "summary/canc-ep.html",
+     "img": "summary/canc-ep.jpg",
+     "pdf": "summary/canc-ep.pdf",
+     "src": "26 학습부 01번(검안) · 종양의 이해"
+    }
+   ]
+  },
+  {
+   "prof": "류성엽",
+   "items": [
+    {
+     "title": "종양의 병기 — TNM 접두어, 절제 정도, RECIST, 전신상태",
+     "html": "summary/canc-stage.html",
+     "img": "summary/canc-stage.jpg",
+     "pdf": "summary/canc-stage.pdf",
+     "src": "26 학습부 02번(검안) · 종양의 병기"
+    }
+   ]
+  },
+  {
+   "prof": "강성호",
+   "items": [
+    {
+     "title": "조혈과 골수, 혈액종양 진단검사의 기초 — 조혈인자, 적혈구 지수, 혈구 형태, ESR",
+     "html": "summary/lab-basic.html",
+     "img": "summary/lab-basic.jpg",
+     "pdf": "summary/lab-basic.pdf",
+     "src": "26 학습부 03번(검안) · 조혈과 골수, 혈액종양에서 진단 기초"
+    },
+    {
+     "title": "적혈구질환의 진단검사 — 빈혈 분류, 철 검사, 용혈, PNH, AML",
+     "html": "summary/lab-rbc.html",
+     "img": "summary/lab-rbc.jpg",
+     "pdf": "summary/lab-rbc.pdf",
+     "src": "26 학습부 04번(검안) · 적혈구질환의 진단검사"
+    },
+    {
+     "title": "백혈구질환의 진단검사 — 골수증식종양, ALL, CLL, 형질세포",
+     "html": "summary/lab-wbc.html",
+     "img": "summary/lab-wbc.jpg",
+     "pdf": "summary/lab-wbc.pdf",
+     "src": "26 학습부 09번(검안) · 백혈구질환의 진단검사"
+    },
+    {
+     "title": "혈액응고의 기초와 검사 — 혈소판 기능, PT·aPTT, D-dimer",
+     "html": "summary/lab-coag.html",
+     "img": "summary/lab-coag.jpg",
+     "pdf": "summary/lab-coag.pdf",
+     "src": "26 학습부 18번(검안) · 혈액응고의 기초와 검사"
+    }
+   ]
+  },
+  {
+   "prof": "김경종",
+   "items": [
+    {
+     "title": "유전성 종양 — 증후군과 원인 유전자, FAP 수술",
+     "html": "summary/canc-gene.html",
+     "img": "summary/canc-gene.jpg",
+     "pdf": "summary/canc-gene.pdf",
+     "src": "26 학습부 05번(검안) · 유전성 종양"
+    }
+   ]
+  },
+  {
+   "prof": "박치영",
+   "items": [
+    {
+     "title": "적혈구 질환 — 철결핍, 거대적모구, 만성질환, 용혈성 빈혈",
+     "html": "summary/anemia.html",
+     "img": "summary/anemia.jpg",
+     "pdf": "summary/anemia.pdf",
+     "src": "26 학습부 06번(검안) · 적혈구 질환"
+    },
+    {
+     "title": "재생불량성빈혈, 골수형성이상증후군, 골수증식종양, 암 환자의 심리",
+     "html": "summary/marrow.html",
+     "img": "summary/marrow.jpg",
+     "pdf": "summary/marrow.pdf",
+     "src": "26 학습부 08번(검안) · 재생불량성빈혈·골수형성이상·골수증식질환·암 환자의 심리"
+    }
+   ]
+  },
+  {
+   "prof": "박상곤",
+   "items": [
+    {
+     "title": "종양의 진단과 치료 — 암세포의 특징, 반응 평가, 표적·면역치료, 종양 응급",
+     "html": "summary/onco.html",
+     "img": "summary/onco.jpg",
+     "pdf": "summary/onco.pdf",
+     "src": "26 학습부 07번(검안) · 종양의 진단과 치료, 종양학각론"
+    },
+    {
+     "title": "자반증, 후천성 혈액응고장애 — ITP, TTP·HUS, DIC",
+     "html": "summary/bleed.html",
+     "img": "summary/bleed.jpg",
+     "pdf": "summary/bleed.pdf",
+     "src": "26 학습부 11번(검안) · 자반증, 후천성 혈액응고장애"
+    }
+   ]
+  },
+  {
+   "prof": "고영권",
+   "items": [
+    {
+     "title": "소아혈액학 — 소아 빈혈, 유전구형적혈구증, ITP, 혈우병",
+     "html": "summary/ped-heme.html",
+     "img": "summary/ped-heme.jpg",
+     "pdf": "summary/ped-heme.pdf",
+     "src": "26 학습부 10번(검안) · 소아혈액학"
+    },
+    {
+     "title": "소아암 서론, 소아 백혈병과 림프종, 종양 응급",
+     "html": "summary/ped-leuk.html",
+     "img": "summary/ped-leuk.jpg",
+     "pdf": "summary/ped-leuk.pdf",
+     "src": "26 학습부 14번(검안) · 소아암 서론과 소아혈액암"
+    },
+    {
+     "title": "소아고형암 — 신경모세포종, 윌름스종양, 골육종, HLH",
+     "html": "summary/ped-solid.html",
+     "img": "summary/ped-solid.jpg",
+     "pdf": "summary/ped-solid.pdf",
+     "src": "26 학습부 15번(검안) · 소아고형암"
+    }
+   ]
+  },
+  {
+   "prof": "박건",
+   "items": [
+    {
+     "title": "수혈의학 — 혈액형과 비예기항체, 혈액제제, 안전한 수혈, 부작용",
+     "html": "summary/transfusion.html",
+     "img": "summary/transfusion.jpg",
+     "pdf": "summary/transfusion.pdf",
+     "src": "26 학습부 12번(검안) · 수혈의학"
+    }
+   ]
+  },
+  {
+   "prof": "이희정",
+   "items": [
+    {
+     "title": "급만성백혈병 — AML, APL, CML, ALL",
+     "html": "summary/leuk.html",
+     "img": "summary/leuk.jpg",
+     "pdf": "summary/leuk.pdf",
+     "src": "26 학습부 16번(검안) · 급만성백혈병"
+    },
+    {
+     "title": "형질세포질환과 조혈모세포이식",
+     "html": "summary/myeloma.html",
+     "img": "summary/myeloma.jpg",
+     "pdf": "summary/myeloma.pdf",
+     "src": "26 학습부 13번(검안) · 형질세포질환"
+    },
+    {
+     "title": "비호지킨림프종과 호지킨림프종, 비장, 림프절비대",
+     "html": "summary/lymphoma.html",
+     "img": "summary/lymphoma.jpg",
+     "pdf": "summary/lymphoma.pdf",
+     "src": "26 학습부 20번(검안) · 비호지킨림프종"
+    }
+   ]
+  },
+  {
+   "prof": "홍란",
+   "items": [
+    {
+     "title": "림프계병리 — 양성 림프절 병변, 림프종의 분류와 면역표지",
+     "html": "summary/lymph-path.html",
+     "img": "summary/lymph-path.jpg",
+     "pdf": "summary/lymph-path.pdf",
+     "src": "26 학습부 17번(검안) · 림프계 병리"
+    }
+   ]
+  },
+  {
+   "prof": "신주현",
+   "items": [
+    {
+     "title": "혈액종양에서의 분자진단 — 질환별 유전자 이상, 검사 기법",
+     "html": "summary/molec.html",
+     "img": "summary/molec.jpg",
+     "pdf": "summary/molec.pdf",
+     "src": "26 학습부 19번(검안) · 혈액종양의 분자진단"
+    }
+   ]
+  },
+  {
+   "prof": "장지영",
+   "items": [
+    {
+     "title": "방사선 물리학과 생물학 — 전자기선, 단위, 시간 단계, 4R",
+     "html": "summary/rad-bio.html",
+     "img": "summary/rad-bio.jpg",
+     "pdf": "summary/rad-bio.pdf",
+     "src": "26 학습부 21번(검안) · 방사선 생물학"
+    },
+    {
+     "title": "방사선 치료 — 치료 결정, 수술 전후 방사선, 유방암과 전립샘암",
+     "html": "summary/rad-tx.html",
+     "img": "summary/rad-tx.jpg",
+     "pdf": "summary/rad-tx.pdf",
+     "src": "26 학습부 22번(검안) · 방사선 치료"
+    }
+   ]
+  }
+ ]
+}

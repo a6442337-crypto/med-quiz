@@ -1,0 +1,1164 @@
+혈액종양학 – 강성호 교수님 18번
+혈액 응고의 기초와 검사 (2026/09/09)
+특별히, 학습부 내용을 구성함에 있어, 학습의 이해도 및 편의성 향상, 내용의 전반적인 연결성 및 흐름, 과거 학습부 회색 본문과의 배치 등을 고려하여, 교수님 강의안 슬라이드 순서와 다르게 일부 순서를 조정 및 재구성한 부분이 있습니다. 학습에 혼란을 드리려 한 것은 아니니, 강의안 슬라이드 순서와 다소 차이가 있더라도, 내용 흐름을 잘 확인하시며 학습하시면 좋겠습니다. (누락된 슬라이드는 없습니다.)
+4p 표 삽입
+5p 26pf 추가)
+9p 회색글씨 추가
+10p 오타 수정
+11p 회색글씨 추가
+12p 회색글씨 추가
+22p 26초 추가 (Factor I)
+1. 정맥 지혈 작용에 대한 이해
+[1] 지혈 작용
+[2] 지혈 작용의 항상성
+[3] 지혈 조절 작용
+[4] 혈전 지혈 검사
+[5] 응고 검사의 목적
+[6] 출혈 성향 관련 검사
+2. 일차 지혈 작용: 혈소판 & 혈소판 억제 인자
+[1] 혈소판의 생리와 기능
+[2] 혈소판 응집능 검사
+[3] 전혈을 직접 이용한 신속 혈소판 기능 검사법
+3. 이차 지혈 작용: 응고 인자 & 응고 인자 억제 인자
+[1] 응고 인자의 생리
+[2] 응고 검사의 원리
+[3] 응고 검사(PT & aPTT) 결과상 연장
+4. 섬유소 용해
+[1] 섬유소 용해계
+[2] 섬유소 용해계 검사
+<기출문제>
+1. 정맥 지혈 작용에 대한 이해
+[1] 지혈 작용
+- 지혈 작용(Hemostasis) : 구멍 난 혈관벽을 혈소판과 응고 인자를 이용하여 막는 과정
+① 혈관벽이 손상되면,
+→ ② vasoconstrictor의 작용으로 혈관이 수축됨.
+→ ③ 일차 지혈로 혈소판이 작용,
+→ ④ 이차 지혈로 응고 인자의 작용으로 응고가
+일어남. (여기까지 응고 및 지혈의 과정)
+→ ⑤ 이후 너무 많이 응고되는 것을 막기 위해
+섬유소 용해 인자가 용해시킴.
+26pf) 각 단계별로 억제 인자가 있음; 혈소판 억제 인자, 응고 억제 인자, 섬유소 용해 억제 인자
+⇒ 억제 인자를 통해 과도한 용해를 막아, 응고와 용해 간의 balance, ‘Homeostasis’를 유지함.
+[2] 지혈 작용의 항상성
+1) Hemostasis 26Pま
+: Coagulation factors과 Anticoagulation factors 간의 Dynamic balance에 의한 homeostasis
+26pf) 혈액 응고에 관여하는 인자(혈소판, 응고 인자)들이 있고, 섬유성 응고에 관여하는 인자(섬유소 용해 인자)들이 있음. 억제 인자가 있어서 이것들의 밸런스를 맞추는 과정이 됨.
+26검)학습하실 때 표 참고만 하시면 좋을 것 같습니다.
+2) DIC (Disseminate intravascular coagulation)
+- DIC는 (너무 과하게 응고되어) Dynamic balance가 깨진 모든 상황에서 유발될 수 있음.
+ex) AML, M3
+; ‘Promyelocytic leukemia’ ⇒ procoagulant가 많이 나와 응고 촉진함 = 너무 과도한 응고
+ex) Snake venome (뱀독)
+• APL(=AML, M3)
+- DIC를 일으키는 대표적인 질환.
+- APL은 promyelocyte가 증식하는데, 이 세포에서 응고촉진제로 procoagulant(M3)를
+너무 많이 release 하여 DIC를 자주 일으킴
+• Snake bite
+- DIC가 나타나는 대표적인 예
+- 뱀에 물리면 뱀독(Venom)에 의해 hemorrhage, hemolysis, fibrinolysis가 일어남.
+- habdomyolysis, myoglobinuria 와 같은 근육 이상도 나타남.
+< DIC 메커니즘 >
+26pf)
+coagulation이 많이 일어남. (→ precipitating event 이후 많은 tissue factor가 방출됨.)
+→ cascade를 거치며 thrombin이 과다하게 생김. (= prothrombin → thrombin)
+→ clotting factor들이 소모되며 과도한 clotting이 생김.
+→ 이때, coagulation factor들을 다 소모하면, 결국 과도한 bleeding이 일어나게 됨.
+(너무 많이 사용되었기 때문에 억제할 수 없어짐.)
+→ end-organ damage, ischemia(clotting에 의한 문제)와 hypotension, shock(bleeding에 의한 문제)가 동시에 발생하는 것 = DIC
+26pf 추가) Plasmin이 과도하게 활성화되어 fibrin이 분해되고, FDP가 너무 많이 생겨서 bleeding
+Excess protein and Excess bleeding이 있는 ischemia and shock이 DIC이다.
+: 혈관(vessel), 혈액 속의 단백질(blood protein), platelets이 관여하여 balance를 맞추고 있는 상태
+= Hemostasis
+26초) 아래 그림과 설명은 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+Normal hemostasis (지혈 작용)
+→ vessel injury되면 cascade를 거쳐 platelet aggregation됨.
+→ platelet의 fusion과 동시에 tissue에서 thromboplastin이 releasing 되면서 coagulation factor들이 합쳐져,
+결과적으로 prothrombin이 thrombin이 되고 fibrin이 붙음.
+→ platelet에 fibrin이 붙어있는 상태가 됨.
+[3] 지혈 조절 작용
+- 혈관, 혈소판, 응고 인자, 항응고 인자, 섬유소 용해
+인자, 섬유소 용해 억제 인자들의 조절이 실패
+(; 양 또는 기능의 변화)할 경우
+⇒ 출혈 또는 혈전 발생
+26초) 아래 그림과 설명은 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+- 혈전 지혈 관련 환자 내원 시
+출혈성인지 / 혈전성인지 먼저 파악
+• 혈관이 이상 있는 경우
+⇒ HSP(소아과에서 배움), 노인성 자반증
+• 혈소판 이상 있는 경우
+⇒ ITP, HUS, 혈소판 기능 장애
+• 응고인자 이상 있는 경우
+⇒ 혈우병(factor 8/9 deficiency), vWD, 간질환,
+warfarin heparin 부작용
+• 섬유소 용해계 이상 있는 경우
+⇒ 혈전 용해제 부작용
+- 혈소 / 혈소판 이상인지, 응고인자 이상인지에 따라 차이가 있음.
+- 혈관 / 혈소판이상은 표층부 출혈, 점출혈, 반상출혈로 나타나고 (피부에 petechia)
+가족력이 드물고 치료 시 즉시 반응.
+- 반면 응고인자 장애 시 심부출혈이 발생하고 근육내 출혈, 관절강내 출혈(hemarthrosis),
+후복막 출혈 등느로 발생하며 가족력 흔하며 (예, hemophilia A, factor VIII), 지속적인 치료 필요.
+[4] 혈전 지혈 검사
+26pf) 내인계와 외인계로 통합계(common pathway)가 일어나게 됨.
+- 내인계 : 12,11,9,8 ⇒ aPTT를 통해 검사
+- 외인계 : 3,7,4,5 ⇒ PT를 통해 측정 (tissue factor부터 시작한 pathway를 통해 통합)
+26초) 아래 그림과 설명은 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+내인계 : 12,11,9,8/ 외인계 : 3,7,4,5 / 통합계 :10,2,1
+혈전 지혈 검사 (응고 검사)는 내인계, 외인계, 통합계를 검사하는 것이 있음.
+주로 많이 검사하는 검사는 aPTT(내인계 검사), PT(외인계 검사)임.
+Bleeding time (혈소판의 기능 검사), Platelet count (CBC), platelet function을 보는 검사가 있음.
+그 외, Tournique test (모세혈관의 function을 검사하는 것)
+Pま王ま
+인자
+검사법
+모세혈관(C)
+Tourniquet test (최근에는 많이 안함)
+*BP cuff(표준화를 위해)를 감아 venous return을 억제한 후 나타나는 petechiae를 보는 것으로 환자의 모세혈관 취약성을 검사 (bleeding time을 본다.)
+혈소판(P)
+Bleeding time (BT)
+내인계(12, 11, 9, 8)
+aPTT(가장 기본적인 검사), ACT
+외인계(3, 7, 4, 5)
+PT (가장 기본적인 검사)
+통합계(10, 2, 1)
+TT
+혈전(13)
+FDP, D-dimer
+[5] 응고 검사의 목적 18Pま 26초) 강의안 본문과 동일하게 읽고 지나가셨습니다.
+1) 수술 전 환자 Screening 26Pま
+– PT(외인계 검사), aPTT(외인계 검사)는 2가지(내인계, 외인계) 경로의 응고 factor의 결핍 유무와 제 기능을 발휘하는지의 여부를 검사.
+– 응고 인자의 결손은 수술 시 환자에게 출혈의 위험을 가져올 수 있기 때문이다.
+2) 항응고 치료요법의 모니터링 26Pま
+– 환자에 대하여 출혈의 위험 없이 thrombotic과 관련한 일련의 사건에서 적절하게 환자 보호를 하기 위함이다.
+– 환자에 대한 항응고 약제(Heparin, Coumadin, Wafarin 등)의 투여량이 적절한지를 모니터링할 때, 투여량을 결정할 때 지표로 사용.
+3) 각종 응고계 질환의 진단
+– 선천적으로 각 Factor 및 응고 관여 물질들의 결핍 질환(혈우병, VWD, 등), Lupus,
+응고 Inhibitors 결핍 및 과다 보유 질환, 섬유소 용해계 질환(DIC, DVT, 등) 등
+[6] 출혈 성향 관련 검사
+1) 병력 청취
+2) 진찰 pf) 심층부인지 표층부인지 확인
+3) 검사실 검사: 혈소판 수 (CBC), PT, aPTT (1st!)
+19Pま20Pま 혈소판 수, PT, aPTT 이 3가지를 기본적, 우선적으로 시행합니다!
+26pf) CBC로 혈소판 수를 (적당하게 있는지) 가장 먼저 확인한 후, PT,a PTT를 측정한다. 26Pま
+4) 이후 (필요에 따른) 추가적인 검사
+- CBC(PLT count) 및 말초혈액도말검사(pseudothrombocytopenia 확인)
+- 혈소판응집검사, 혈소판유리검사
+- Bleeding Time (BT)
+- Prothrombin Time (PT)
+- activated Partial Thromboplastin Time (aPTT)
+- Thrombin Time (TT)
+- 응고인자활성도 및 항체 측정 그리고 혼합검사
+- 섬유소용해 측정 검사
+- vWF RCoF 활성도검사, vWF 항원량검사
+* 정상범위: PT (12~14 초), aPTT (32~36초)
+2. 일차 지혈 작용: 혈소판 & 혈소판 억제 인자
+[1] 혈소판의 생리와 기능 20ま
+1) 혈소판의 생리 26초) 왼쪽 그림 참고
+- 혈소판은 vessel이 injury를 받아서 혈소판이 활성화되어 붙고(= 1차 지혈),
+coagulation factor들이 붙어서 fibrinogen이 fibrin이 되며 지혈 작용이 발생(= 2차 지혈).
+2) 혈소판의 기능 22Pま21Pま19Pま18Pま26Pま 26초) 오른쪽 그림 참고
+: Adhesion, Secretion, Aggregation
+- 부착(Adhesion) 26Pま
+: 혈관(endothelial cell)에 vWF가 있고, 혈소판에 GpⅠB/Ⅸa가 붙음.
+이것이 혈관 내피와 혈소판을 붙여줌. (= ’혈관-혈소판’)
+(세포의 상처 부위에 collagen이 노출되면 vWF가 붙고, vWF에 Gp Ib/IXa가 붙고,
+거기에 platelet가 부착함 -> 혈관에 PLT 붙을 때 관여함.)
+(그래서 이런 Gp들이 문제가 있으면 부착이나 응집에 문제가 생기는 질병이 생기게 됨.)
+- 응집(Aggregation) 26Pま
+: GPⅡb/Ⅲa (GPⅡb : CD41, GPⅢa : CD61)가 관여하고 (fibrinogen의 receptor)
+fibrinogen이 혈소판과 혈소판을 연결하는 bridge 역할을 함. (= ’혈소판-혈소판’)
+3) 혈소판의 생성과 수명
+- 골수(bone marrow)에서 생성됨; 혈소판 생산 1 x 1011개/day, 성숙 시간 : 5일
+- 말초 혈액(peripheral blood) : 평균 수명 10일, 정상범위 150,000 – 400,000/µL
+: megakaryocyte에서 cytoplasm이 떨어져 나가면서 혈소판 생성
+4) 혈소판의 구조
+: Discoid (원반), small (지름 3.0 x 0.5 μm, 부피 7-10fL)
+- 혈구 중에서 가장 작은 구조물이 혈소판
+- megakaryocyte의 cytoplasm이지만 다양한 System이 있음.
+26pf) Dense tubular system, Open canalicular system 같은 복잡한 시스템이 있고, 혈소판의 granule에서 coagulation factor를 분비함.
+- a-granules : Fibrinogen, vWF, Factor V, Platelet factor 4, p-selectin, Platelet-derived growth factor
+- Dense granules : Ca++, ADP (coagulation pathway에 관여)
+5) Platelet 활성화 인자 21Pま
+- strong activation : Collagen, Thrombin
+- weak activation : ADP, Epinephrine, Thromboxane A2 등
+▶ 휴지기 상태에는 platelet 표면에 어떤 projection도 없지만,
+→ 활성화되면서 projection이 늘어나는 것을 볼 수 있음.
+6) Von Willebrand Factor (vWF) 20ま22Pま25ま26Pま
+- 혈관 내피세포와 혈소판의 부착에 관여하는 glycoprotein (GpⅠB/Ⅸa와 결합, vessel에 존재)
+- Multimer로 존재
+- 혈관내피세포, megakaryocyte에서 합성
+- 기능 : 혈소판 부착, Factor VIII 안정화 25ま (Factor VIII과 vWF가 붙어있기 때문에)
+7) 혈소판 플러그 형성 과정 19Pま 26Pま
+26pf) 혈소판 플러그 형성 과정에서 adhesion이 일어나게 되고, adhesion 다음에 secretion, 각종 granule들이 분비되면서 aggregation이 일어남. 각 단계별로 이상을 보이는 질환들이 있음.
+- adhesion 이상 : Von Willebrand‘s disease (vWF defect), Bernard-Soulier syndrome (GPIb/IX defect)
+- aggregation 이상 : Glanzman‘s thrombasthenia (GPIIb/IIIa defect)
+26초) secretion 관련 질환은 언급 X, adhesion과 aggregation 질환만 읽고 지나가셨습니다.
+8) 혈소판 기능 검사
+(1) 선별 검사
+- 혈소판 수
+- BT (Bleeding Time)
+26pf) 먼저 CBC로 혈소판 수를 확인. bleeding time 검사도 예전에는 기본적으로 했었지만, 최근에는 거의 시행하지 않음. 인위적으로 혈관을 니들로 찔러서, 출혈 진단까지 걸리는 시간을 말하는 것.
+(2) 특수 검사
+- 혈소판응집능검사 (optical, WB, Ultegra, Plateletworks)
+- 혈소판기능분석기 (Verify-now, PFA-100)
+- 혈소판부착능검사 (Impact)
+↳ 혈소판응집능검사는 시간이 많이 걸리고, labor-intensive하기 때문에, 시행하는 기관이 많이 없음. 대신 더 간편한 혈소판기능분석기를 이용함.
+(3) 혈소판 활성화 표지자
+(4) 혈소판 분비능 검사
+↳ 혈소판 활성화 표지자, 혈소판 분비능 검사는 유세포 계측/분석에 의함.
+9) BT (Bleeding Test)
+↳ “In Vivo Platelet Action Test” 19Pま (사람에서 혈소판 기능 시험)
+- 정의 : 인위적인 혈관손상에 의한 출혈부터 platelet plug 형성에 의한 출혈 중단까지 걸리는 시간
+- 목적 : 혈소판 기능 검사 (primary hemostasis 평가)
+그 외 혈소판 수, 모세혈관 기능, vWF 등에 영향을 받음. (따라서 부정확할 수 있음.)
+- 적응증 :
+• 출혈 경력이 있는 환자에게서 지혈 기능 평가
+• 신장기능이상 환자, vWD, 간질환, 아스피린 복용, 항생제 등에 의한 지혈 기능 변화를 관찰
+• 수술 전 출혈 예측을 위해서는 별 도움이 되지 않는다.
+• BT 연장된 환자들 중에 실제 출혈경향을 보이지 않는 경우가 많다.
+- 검사법 (2가지) :
+• Duke법 (귀볼 이용)
+• Ivy법 (상박, 압력대 이용)
+26pf) 요즘에는 별로 시행하지 않지만 옛날에 했던 방법을 보게 되면, Duke법은 귓불을 찔러 출혈이 멈추는 시간을 측정, Ivy법은 상박에 압력대를 이용해 needle을 찔러서 출혈이 멈추기까지의 시간을 측정하는 방법.
+- 수술 전 Bleeding test의 불필요성
+· 출혈력 없는 경우 BT는 수술 중 출혈을 예측하는 지표가 아님
+· BT가 정상이어도 출혈의 가능성 배제할 수 없음
+· BT는 혈소판억제약물복용의 신뢰할만한 정보를 주지 못함 --> 수술 전 잘 사용하지 않음
+* 출혈성 경향을 가진 환자에서 혈소판기능장애 진단 시 보조적으로 사용
+(과거에는 혈소판이 기능을 잘 하는지 보기 위해 실시했지만 요즘 잘 사용하지 않음)
+[2] 혈소판 응집능 검사
+1) 혈소판 응집
+agonist가 혈소판 자극 (strong / weak activator)
+⇩
+혈소판 활성화 (adehesion)
+⇩
+혈소판 당단백 IIb/IIIa와 섬유소원(fibrinogen) 및 당단백 Ib/IX과 vWF와 결합
+⇩
+혈소판 응집
+⇩
+응집 시간 및 과정 측정
+2) 혈소판 응집능 검사법
+(1) Light Transmission Aggregometry (LTA)
+: 표준 방법 (가장 많이 쓰이는 방법), PLT function 이상 유무 확인
+혈소판 agonist + 혈소판 풍부 혈장 (PRP)
+(혈소판 풍부 혈장에 agonist를 첨가)
+⇩
+혈소판 응집
+⇩
+광투과성 증가
+⇩
+광투과성 증가 정도 및 증가 속도 측정
+< 혈소판 풍부 혈장(PRP, Platelet-Rich Plasma) 제조 >
+26pf) sodium citrate tube에 채혈함. 천천히 250g에서 15분간 원심 분리 (= 저속 분리)로 돌리고, 상층을 채취한 다음에 혈소판 수를 조정해서, platelet이 많은 혈소판 풍부 혈장(PRP)을 얻음.
+- 보통 CBC에서는 EDTA를 사용하지만, 응고검사 시에는 sodium citrate tube를 이용함.
+(항응고 역할 / PT, aPTT, fibrinogen, D-dimer 등은 이 튜브를 사용)
+- PPP(Platelet-Poor Plasma) 는 coagulation factor를 볼 때 사용함.
+- Light Transmission Aggregometry (LTA) 검사의 해석
+• 정상 응집능
+: agonist 주고 시간이 지나면 혈소판이 응집되어 가라앉아 투과도(transmittance) 증가
+• 응집능 감소
+: agonist를 줘도 혈소판이 응집되지 않아 투과도(transmittance) 일정하게 유지 (증가 X)
+26pf) 응집이 일어나지 않아 떠다니는 혈소판들을 볼 수 있음.
+(2) Impedance Platelet Aggregometry
+혈소판 agonist + 혈소판 풍부 혈장 (PRP)
+(혈소판 풍부 혈장에 agonist를 첨가)
+⇩
+혈소판 응집
+⇩
+전기 저항 증가
+⇩
+전기 저항 증가 정도 및 증가 속도 측정
+26pf) Impedance Platelet Aggregometry도 LTA와 거의 비슷한 방식으로, ‘전기 저항’의 증가 정도와 증가 속도를 측정한다는 점이 다름. (LTA는 ‘광투과성’ 측정)
+- 전혈로 검사 가능 : PRP 제조 불필요, 혈소판 과립의 분비기능을 동시에 측정
+But, 다른 인자에 간섭 받을 수 있음
+- Multiplate라는 장비를 이용한 검사로, 혈소판 활성물질을 첨가했을 때 혈소판은 두 개의 전 극표면에 부착하거나 응집이 일어나는데, 이 때 두 전극 사이에 올라가는 전기 저항을 측정하는 것
+< 혈소판 Agonist의 종류 및 농도 (Activators) >
+Agonist
+농도
+광투과도
+ADP 19Pま
+1 ~ 10 uM
+1차파 & 2차파
+Epinephrine
+1 ~ 10 uM
+Collagen
+50 ~ 100 ug/mL
+single wave
+Arachidonic acid
+0.5 mM
+Ristocetin
+1.2 ~ 2.0 mg/mL
+Thrombin
+0.1 ~ 0.5 U/mL,
+* Epinephrine 용액은 신선하게 제조하여 쓰고, 만든 용액은 얼음에 채워 암소에 보관
+* Thrombin 사용시 세척 혈소판이나 gel-filtered 혈소판 사용
+* ADP : PLT의 dense granule → release 되면 agonist로써 PLT를 응집시킴
+* Ristocetin : Gp Ib/IXa와 결합하는 agonist
+26pf) ADP와 epinephrine이 가장 많이 쓰이고, 그 외에도 Collagen, Arachidonic acid, Ristocetin, Thrombin 등이 혈소판 응집시키는 데에 agonist로 사용됨.
+3) 정상 혈소판 응집능 양상 및 검사 결과 해석 19Pま26Pま
+• agonist 종류에 따라 응집 양상이 달라짐.
+- ADP, Epinephrine : 1차파 & 2차파 존재 26Pま
+• 1차파 (왼쪽 화살표) : 혈소판이 agonist에 대해 일차적으로 반응하여 응집을 일으키는 과정
+• 2차파 (가운데 화살표) : agonist에 의해 자극되어 혈소판 자체에서 분비되는 ADP 등에 의해
+혈소판이 추가적으로 응집하는 과정
+- Collagen, Arachidonic acid, Ristocetin : single wave만 등장 26Pま
+• Collagen (오른쪽 아래 화살표) : single wave 전에 2분 동안 lag phase 및 혈소판 모양 변화
+→ 이후에 coagulation이 일어나 single wave 등장
+4) 혈소판 기능 이상 질환의 응집능 양상 21Pま18Pま26Pま
+(1) Glanzmann Thrombasthenia (GT) 26Pま
+- 혈소판막 당단백 GP IIb/IIIa 결핍
+- 혈소판 수 정상, 출혈 시간 연장
+- 혈소판 응집능 검사 소견 :
+• 모든 agonist (Collagen, ADP, Epinephrine, Arachidonic acid, Thrombin 등) : 응집 X
+• Ristocetin (GP1b/IX 와 vWF가 결합하여 응집반응을 일으키게 하는 약제) : 정상 응집능 19ま
+• GT : 응집 X (선천적인 PLT 기능 장애)
+• IIb/IIIa가 결핍, Ib/IXa는 정상 ⇒ Ristocetin에 의해 정상 응집 일어남
+26pf) adhesion은 일어나는데, aggregation은 일어나지 않음.
+(2) Bernard-Soulier Syndrome (BSS) 26Pま
+- 혈소판막 당단백 Ib/IXa 결핍 19Pま
+- 출혈 시간 연장
+- 혈소판 응집능 검사 소견 :
+• ADP, collagen, epinephrine 등 : 정상 응집능
+• Ristocetin : 응집능 감소
+• BSS : 응집 O But 지혈 X!
+• Ib/IXa가 결핍, IIb/IIIa는 정상 ⇒ Ristocetin에서만 감소됨
+(3) Storage Pool Disease (SPD)
+- Dense body나 α과립 결핍으로 혈소판의 분비 작용 저하
+- 혈소판 응집능 검사 소견 :
+• ADP, epinephrine : 2차파 소실 (single wave 소실)
+• Collagen : 비정상 응집능
+그래프 보고 질환 구별 26Pま 25Pま 23ま 21Pま
+• GT와 BSS의 D/Dx가 중요!!! 19Pま18Pま王ま
+* SPD = (3)번
+- ADP, epinephrine 첨가시 2차파 소실됨.
+= secondary phase 없음.
+- storage granule의 이상
+: 과립에서 분비되는 물질이 감소한 질환이기 때문에 2차파가 소실되는 것
+- collagen에서도 반응 없음.
+* GT = (1)번
+- GP IIb/IIIa 결핍
+⇒ ADP, ephinephrine, collagen, arachidonic acid에서 응집능 감소
+- GP Ib/IXa 정상 ⇒ Ristocetin에만 응집능 정상
+* BSS = (2)번
+- GP Ib/IXa가 이상, 나머지는 정상
+⇒ Ristocetin에만 응집능 감소
+[3] 전혈을 직접 이용한 신속 혈소판 기능 검사법
+• 전혈을 직접 이용한 검사는 신속하게 검사할 수 있는 혈소판 기능 검사법임.
+- PRP가 아닌 전혈을 직접 이용해 신속한 혈소판 기능 검사를 수행하는 것으로, 응급 수술 전에 출혈 경향 판단이나 혈소판 억제 약물 복용 환자의 약물 효과를 평가하기 위해 신속한 검사가 필요시에 사용함.
+예를 들어 아스피린을 평상 시 복용하는 환자가 응급 수술이 필요할 때, 복용한 아스피린이 실제로 출혈 가능성을 높였는지를 알아야 할 때 Verify now 또는 PFA100 사용.
+1) VerifyNow™ 검사
+- 전혈을 이용하는 대표적인 검사법으로, 약제에 따라 3가지 종류가 있음.
+- 검사 원리 (LTA와 유사) : 빛의 투과도를 측정. (transmittance의 이상 여부를 판단)
+- 검사 과정 : ① 카트리지 삽입 → ② 혈액 검체 장착 → ③ 결과 보고 (~ 3분 이내)
+26pf) VerifyNow의 검사 원리는 LTA와 유사함. 카트리지를 꽂으면 chamber를 통해 반응이 일어나게 되고, 투과도 변화를 측정함. LTA와 달리 PRP를 만들 필요 없고, 3분이라는 짧은 시간 안에 할 수 있는 것이 장점.
+- 카트리지 카트리지 끼워서 각종 agonist 넣어주며 검사.
+- 카트리지 종류 : VerifyNow™ Aspirin, VerifyNow™ IIb/IIIa, VerifyNow™ P2Y12
+- 전혈에 agonist 투여 후 fibrinogen이 코팅된 bead에 혈소판이 부착되어 나타나는 투과도 변화 측정하여 platelet의 기능을 측정함.
+↳ 약제별로 따로 측정 가능함
+↳ 전혈을 꽂아 mixing chambers / detection well의 반응 측정 ⇒혈소판 약제가 잘 반응하고 있는지 파악
+↳ Platelet aggregation 되면 투과도 낮아짐
+2) PFA®–100
+- 카트리지 (2가지)
+• Collagen/Epinephrine 카트리지 : Routine screening / High sensitivity /
+Detects Aspirin (like) effects, vWD / Thrombocytopathies etc.
+• Collagen/ADP 카트리지 : ASA confirmation / Detection of vWD, Thrombocytopathies etc.
+26pf) VerifyNow와 비슷한 목적으로 빠르게 검사할 수 있는 방법. 전하를 이용해서 측정하며, 카트리지는 agonist에 따라서 Collagen/Epinephrine, Collagen/ADP 이렇게 구분되는데, 우리 조선대 병원에서 사용하고 있는 것은 Collagen/Epinephrine.
+- 검사 과정 : ① 전혈 검체 주입 (800μL) → ② 카트리지 장착 → ③ 검사 시작
+- 검사 원리 (생체 내 지혈과 유사)
+: 전혈을 흘려주고 혈소판 활성화 인자(ADP, 콜라겐 등)를 넣어, vWF와 작용해 플러그의 형성 및 미세 구멍이 막히는 데 걸리는 시간인 closure time / occlusion time을 측정함.
+(reference range보다 증가되었는지, 감소되었는지 보면서 판단)
+26pf) PFA-100의 검사 원리는 In vivo hemostasis와 비슷. In vivo에서는 vWF가 붙고 fibrinogen 등이 붙으면서 응고가 되는데, PFA–100에서는 shear rate를 높게 해주면서 응고되는 시간을 측정함.
+혈액을 주입하면 shear force가 생기면서 collagen/epi, collagen/ADP가 붙어있는 agonist가 붙고, vWF의 작용으로 adhesion → aggregation 되는 과정의 시간을 측정함.
+3) 혈소판 기능 검사 비교
+Bleeding time
+Platelet aggregation test
+VerifyNow™, PFA®–100
+장
+점
+- 혈소판 기능 검사의 표준법
+- 신속, 전혈 사용 25Pま
+- 빠른 유속으로 혈소판 부착과 응집능 검사
+- vWF와 중증 혈소판기능장애 민감하게 검출
+단
+점
+- 낮은 민감도와 재현성
+⇒ 사라져가는 검사
+- 낮은 재현성, 신속검사 불가능
+- 여러 가지 변수(혈소판 수, Hct, 혈액형)에 영향
+- 경증 혈소판기능장애에 민감도 낮음
+(중증에만 주로 검출)
+3. 이차 지혈 작용: 응고 인자 & 응고 인자 억제 인자
+[1] 응고 인자의 생리
+1) 시험관내 반응(In vitro) vs 생체내 반응(In vivo)
+26초) 강의안 이미지의 화살표를 쭉 따라가며 읽어주시고 넘어가셨습니다.
+In Vitro coagulation pathway
+In Vivo coagulation pathway
+• In Vitro coagulation pathway
+- Intrinsic pathway : XII → XIIa → HMWK와 반응해서 XI 활성화 → IX → X → Common pathway
+- Extrinsic pathway : factor VIIa과 TF(tissue factor)가 factor X을 활성화 → Common pathway
+- Common pathway : Xa가 prothrombin → thrombin으로,
+thrombin이 fibrinogen → fibrin(crosslinked)을 활성화시킴
+→ fibrin이 clot이 되면서 2차 지혈 작용
+• In Vivo coagulation pathway” ま 23Pま
+- Factor XII부터 시작하는 것이 아니라, 9과 7이 activation 되면서 시작
+- 주로 tissue factor와 factor VIIa가 factor IX과 X을 activation시킴.
+- 활성화된 factor X이 prothrombin(factor II)를 thrombin으로 활성화하여 fibrinogen을 fibrin으로 전환시킴.
+• 생체내 반응과 시험관내 반응의 차이점 22Pま26Pま
+1. 12번 응고인자가 생체내 응고 과정에는 포함되어 있지 않다.
+실제 12번 응고인자가 부족한 사람은 지혈 작용에 문제가 없다.
+2. 생체내 응고 과정은 외인계(extrinsic pathway)가 시발체 역할을 한다.
+3. 정상 비혈관내피세포는 세포막에 트롬보플라스틴을 가지고 있어서 7번 응고인자와 결합하여
+작용한다. 트롬보플라스틴의 농도가 낮을 때는 9번 응고인자를 활성화시키고 농도가 높을 때는
+바로 10번 응고인자를 활성화시킨다.
+4. 이러한 과정을 통하여 소량의 트롬빈이 형성되면 공통계(common pathway)가 활성화되면서
+그 신호가 증폭된다. 또한 이와 동시에 활성화된 Xa 인자에 의해 조직인자계억제인자(TFPI;
+tissue factor pathway inhibitor)를 활성화시켜 음성되먹이과정(negative feedback)을 가하게 된다.
+26pf) In vivo에서는 factor XII가 포함되어 있지 않고, extrinsic pathway가 시발체 역할을 한다는 것이 특징. tissue factor와 factor VII, IX가 중요함. 26Pま25Pま23Pま18Pま
+2) 응고 인자의 종류
+26초) ‘다 외울 필요는 없다’고 하셨고, 대표적으로 중요한 것들만 몇 가지 언급하고 넘어가셨습니다.
+- Factor I : Fibrinogen
+- Factor II : prothrombin
+- Factor VIII, IX : 혈우병 관련
+- 2, 7, 9, 10 : vitamin-K dependent coagulation factors ⇒ liver dx. 강조 가능 21Pま23Pま
+* factor I, II, III는 ‘factor #’ 가 아니라 각자의 명칭으로 불린다.
+3) 지혈 조절계에 대한 이해
+26pf) 혈액 응고 과정은 혈관의 내인계가 상처를 통해 혈관 상피 세포의 외인계와 만나면서 시작됨. 내인계는 HMKN이 작용, 응고인자 12, 11, 9, (8) 10 이, 외인계는 7, tissue factor이 activation되어 공통계로 들어가 섬유소 중합체를 형성함. 공통계는 10, (5), 2(프로트롬빈), 1(피브리노겐)이 작용함.
+- 외인계는 tissue factor가 작용하여 공통계로 가게 되어 fibrin이 dimer가 되어 지혈 작용이 일어남.
+- In Vivo : 12번 응고인자는 생체내 응고 과정에 포함되지 않으며, 응고인자 7번과 9번이 주로 작용하게 된다. 결국 피브린이 생성되고 polymer를 형성하게 된다.
+- 7번 응고인자는 외인계이면서 동시에 내인계이다.
+4) 항혈전계 (Anti-Thrombotic Pathways)
+• thrombosis를 방해하는 항혈전계 pathway
+• Antithrombin (ATIII)
+• 응고인자 12, 11, 9, 10, 2를 저해 (헤파린에 의해 작용)
+• Protein C/S (PC/S)
+• 응고인자 8, 5를 저해 (응고인자 2의 음성피드백에 의함 ⇒ 결과적으로 응고과정 억제) 22ま
+• Tissue factor pathway inhibitor(TFPI)
+• factor X이 활성화되어 TFPI를 활성화. 활성화된 TFPI가 factor III를 억제 ⇒ 혈액응고 억제
+• Fibrinolytic system (FL)
+• 형성된 피브린을 FDP와 D-dimer로 용해
+1. ATIII
+: factor 10과 prothrombin, thrombin이 되는 과정을 억제
+(너무 많이 일어나면 되돌리는 과정)
+2. Protein C/S
+: factor 8, 5를 억제하는 과정에 관여 23ま
+3. Tissue factor pathway inhibitor (TFPI)
+: tissue factor를 억제하는 과정에 관여
+factor 10에서 나오는 것은 TFPI로 tissue factor pathway 조절
+[2] 응고 검사의 원리
+1) 기기의 원리 (2가지)
+- Mechanical detection
+: 응고된 혈장과 쇠구슬을 이용
+⇒ 응고되면 쇠구슬의 움직임이 멈춤. 쇠구슬이 멈췄을 때 시간을 측정.
+- Kinetic detection
+: 응고가 일어나면서 투과되는 빛을 이용해 Turbidimetry나 Nephelometry 등을 검사
+혈액 응고시 곡선 보임
+응고 전 혈장을 통과하는 빛
+응고 후 혈장을 통과하는 빛
+→ 혈장 내 단백질 등에 의해 빛의 투과율이 감소
+→ 응고가 되면 혈장 단백질이 덩어리를 이루므로
+빛 투과율이 응고 전에 비해 증가
+2) PT (Prothrombin Time) 19Pま18Pま王ま21ま23Pま26Pま
+- PT 검사 시 환자 검체로는 3.2% sodium citrate가 첨가된 platelet poor plasma를 이용하고,
+시약은 ① tissue factor와 ② phospholipid 그리고 ③ CaCl2를 이용 王ま
+- factor VII을 활성화시켜서 clot이 형성될 때 까지의 시간(extrinsic pathway)을 측정
+- 환자 검체(PPP)를 시약과 섞어 응고시간을 Mechanical 또는 Kinetic detection으로 측정
+26pf) extrinsic pathway를 검사하기 위한 것, 가장 많이 하는 검사.
+(1) PT는 Warfarin 추적을 위해 사용 22ま25Pま26Pま
+26초) 왼쪽 그림은 올해 강의안에는 없는 내용입니다.
+- Warfarin의 작용기전은 비타민 K에 길항하여, 비타민 K 의존성 응고인자인
+프로트롬빈, 제 Ⅶ, Ⅸ, Ⅹ인자의 합성을 억제한다.
+- cerebral infarction에 항응고 작용으로 heparin을 쓰다가, warfarin으로 바꿔서 약인데, Warfarin을 너무 많이 쓰게 되면, cerebral hemorrhage가 일어날 수 있어서, Warfarin monitoring을 해 주의해서 사용한다.
+이때 Warfarin 용량 조절에 PT 검사가 쓰인다.
+(2) INR (International Normalized Ratio)을 이용하여 전세계 병원에서 Warfarin 용량 조절 표준화
+* “ISI (international sensitivity index)”
+1. WHO Reference Standard (IRP67/70)와 비교 민감도
+2. 상품화된 thromboplastin 시약의 활성도를 나타냄.
+3. ISI 값이 낮을수록 민감도 높음.
+4. ISI 값이 0.9-1.7인 시약 권장 (NCCLS, CAP)
+(3) INR은 Warfarin 모니터링 목적으로만 사용해야 함. 王ま21Pま
+• 와파린의 용량은 사람마다 다릅니다. 그래서 PT(Prothrombin Time)나 INR(International Normalized Ratio)을 모니터링하여야 합니다. INR의 결과에 따라서 와파린의 용량을 결정합니다. PT는 피가 굳는 시간을 측정하는 검사법이고 이를 보고하는 방법의 하나가 INR로 와파린 사용의 반응을 보기 위해 많이 사용되는 방법입니다. 와파린을 복용하기 전 사람들의 평균 INR은 1.0 정도이고 와파린 복용 후 질환에 따라 INR을 2.0과 3.0 사이에서 조정합니다. 혈전 발생의 위험도가 더 높다면 INR을 더 높게 유지하기도 합니다. 일반적으로 INR이 2.0이 되지 않으면 혈전생성의 위험도가 높아지고 INR이 3.0 이상이 되면 출혈의 위험도가 높아집니다.
+(4) Warfarin 내성과 관련된 유전자 : 와파린 치료는 적정 약물농도 유지가 중요한데,
+유전자형도 이에 영향을 미치므로 관련 유전자도 검사
+3) aPTT (activated Partial Thromboplastin Time) 18Pま20ま26Pま
+- aPTT 검사 시 환자 검체로는 3.2% sodium citrate가 첨가된 platelet poor plasma를 이용하고,
+시약은 ① contact activator와 ② phospholipid(tissue factor와 thromboplastin이 없는) 그리고
+③ CaCl2를 이용 18Pま20ま
+- factor 12부터 활성되어 clot이 형성될 때까지의 시간을 측정
+(aPTT는 factor 12,11,10,9,8과 관련됨.)
+- Hemophilia -> factor 8, 9 이 intrinsic pathway에서 중요한 역할을 한다.
+이 두 인자에 이상이 있는 경우에는 aPTT는 상승, PT는 정상.
+26pf) intrinsic pathway를 검사 위한 것. PT와 aPTT 구분 중요 26Pま
+↳ Contact pathway activators는 이렇게 다양하게 있고, platelet substitute도 있으며,
+Activator에는 aluminum, Mg 등이 있음.
+(1) aPTT는 Heparin 모니터링에 사용 25Pま26Pま
+- 헤파린 : 다당류 (glycosaminoglycan) 사슬 (MW 3,000-30,000)
+* 헤파린 작용기전
+: 헤파린 분자는 매우 강한 음전기를 띤 복합다당질(glycosaminoglycan 사슬, MW 3,000-30,000)로 헤파린 자체는 항응고작용이 거의 없으나 항트롬빈 III와 결합하면 아주 강한 항응고작용을 갖게 됩니다. heparin - antithrombin Ⅲ결합체는 Thrombin을 순환계에서 제거하는 역할을 하며, 그 외 활성화된 응고인자 제 XII, XI, IX, X인자를 제거하여 응고가 일어나지 않도록 합니다.
+- [왼쪽 그림] Heparin sulfate는 체내에 있으며, antithrombin과 thrombin이 붙을 때 안정화시키는 물질로 thrombin이 작용하게 해서 응고가 일어나지 않게 함.
+- [오른쪽 그림] Heparin이 thrombin과 antithrombin을 안정화시켜 응고를 지연시킴.
+(2) Heparin 치료 모니터링 지표
+- Activated partial thromboplastin time (aPTT) 26Pま 가장 대표적
+- Activated clotting time (ACT)
+- Heparin assay (anti-Xa or anti-IIa)
+- Thrombin time
+- Lee-White clotting time
+(3) Heparin 모니터링을 위한 aPTT 치료 범위 18Pま
+- aPTT : 정상의 1.5-2.5배
+- anti-Xa assay : 0.35-0.7 IU/ml
+- protamine titration : 0.2-0.4IU/ml
+26초) 하단 전체는 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+(과거 LMWH 모니터링 방식으로 anti-Xa assay를 매칭하는 기출 문제가 빈출된 바 있음.)
+4) LMWH (Low Molecular weight Heparin) 20ま22ま 23ま
+(1) 특징
+- unfractioned heparin (3k-30k dalton)에 비해 fractioned된 5 kd 정도의 heparin
+- 일반 heparin처럼 antithrombin III (ATIII)를 활성화함
+- 따라서 anti-Xa, anti-IIa 효과를 얻음
+- 하지만 일반 heparin과 다르게 thrombin 자체 억제 효과는 약해서 결과적으로 anti-Ila 효과 약함
+둘의 작용 위치에 차이가 있는 점 확인해주세요. LMWH는 AT에만 붙습니다. 18Pま
+↳ LMWH에는 이렇게 다양한 것들이 있습니다. (빨간 박스 언급)
+(2) 헤파린에 비해 장점
+- LMWH은 비항응고성 혈장단백질과 결합이 적으므로 헤파린 내성 발성이 적다
+- 대개의 경우 모니터링 목적으로 검사가 필요치 않다
+(체중에 맞게 투여되는 경우 항응고 효과가 예측 범위 내에 있기 때문)
+- 생체 이용률이 높다 (90% vs 30%)
+- 혈장내 반감기가 더 길다(4~6 hrs vs 0.5~1hr) (대사율이 낮은 신장에서 대사되기 때문. Kidney vs Liver)
+- 혈소판 기능에 미치는 영향이 적다 (혈소판 기능 이상을 초래하여 출혈 가능성은 있으나 거의 나타나지 않음)
+- HIT(heparin-induced thrombocytopenia)발생이 더 적다
+↳ 혈소판 기능에 미치는 영향이 적어서 더 안전하게 사용 가능
+(platelet factor 4와 상호작용이 덜 하고 헤파린 의존성 IgG 항체가 더 적게 생기기 때문)
+* 대개의 경우 모니터링이 필요 없는데 특별한 경우 anti-Xa assay 시행 19Pま 20ま 21ま
+• 신장기능이상 (creatinine >2.0 mg/dl)
+• 비만으로 약동학적 상태 변화 예상되는 경우
+• major bleeding risk factors
+↳ 보통 LMWH는 모니터링 하지는 않지만, 이러한 경우에는 anti-Xa assay를 이용함
+* aPTT는 thrombin에 대한 억제 효과가 약하므로 사용되지 않는다.
+[3] 응고 검사(PT, aPTT) 결과상 연장
+1) Mixing test (혼합검사) 18Pま19Pま19ま21ま25Pま26Pま
+- 목적 : 혈액응고선별검사(aPTT)에서 연장소견이 있을 때 혈액응고인자 결핍과 혈액응고인자에 대한 항체 또는 항인지질항체와 같은 억제인자의 존재를 감별하기 위해서 19ま
+- 정상인의 혈장(PNP)과 환자의 혈장을 1:1로 혼합한 후 교정 여부를 확인
+- 응고인자의 소량 투여로 교정되면 응고인자 결핍(factor deficiency)을 의미,
+교정되지 않으면 (혈액응고인자에 대한 항체) 억제인자의 존재를 시사
+↳ 응고인자 소량 투여로 교정된 경우는 정상인의 혈장의 응고인자가 있어 교정이 된 것임
+- 대부분 항체 혹은 억제인자는 37°C incubation이 필요
+26pf) aPTT 연장 시 처음 시행하는 것은 mixing test. 26Pま
+(PT 연장 시에는 mixing test보다, 환자의 정보를 파악하는 것이 먼저임.)
+PT 단독 연장시 시행한 mixing test 해석
+aPTT 단독 연장시 시행한 mixing test의 해석
+• Factor VII 결핍과 factor VII에 대한 항체는 매우 드물기 때문에, PT 연장시 mixing test를 하기보다는 환자 정보를 파악한다.
+• 와파린 복용 여부, 간기능 이상, 비타민K 결핍, DIC를 배제한 후 검사 시행
+• 참고치로 교정이 되지 않는 경우, 억제인자 존재 시사 (매우 드묾)
+• 결과 해석은 각 병원, 각 나라마다 방법과 해석 기준 등에 차이가 있을 수 있으므로, 임상의의 의견과 환자의 history, 다른 검사 소견 등을 종합하여 판단한다.
+• 헤파린 치료 중인지, indwelling catheter를 삽입하고 있는 지를 확인한 후, heparin flushing 등을 시행한 후 채혈한 경우는 polybrene이나 heparinase 등으로 처리하여 헤파린의 효과를 배제하고 mixing test를 실시한다.
+• 참고치로 교정시 응고인자 결핍으로, 교정이 되지 않는 경우 억제인자 존재 시사
+26초) 하단 전체는 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+* Lupus anticoagulant (LA,, 대표 억제 인자) 결핍 Mixing test
+↳ 첫 번째로 하는 것이 대부분 mixing test. mixing test에서 교정을 하고, 37도씨에서도 incubation해서 교정이 되지 않으면 억제인자(phospholipid dependence) 확인 하여 lupus anticoagulant가 있는 것을 확인.
+교정이 되게 되면 factor assay를 해서 응고인자가 결핍된 것을 확인.
+(잘 안 나오는 경우도 있기 때문에 incubated mixing test도 한다)
+2) 항인지질증후군 (antiphospholipid syndrome, APS) 18Pま
+↳mixing test에서 교정이 되지 않는 대표적인 Syndrome
+(1) 정의
+- Autoimmune disorder : 자신의 phospholipid에 대한 자가 항체를 가지는 질환
+- In vitro : 응고 지연 (응고과정에 필수적인 인지질에 대한 억제로 인한) 22Pま
+↳ mixing test를 해도 교정이 안된다
+- In vivo : 혈전 경향 증가 (동정맥 혈전증, 산과적 합병증 유발 → 임산부에서 많음) 22Pま
+↳ in vitro와 in vivo가 다르다
+• Negative charged phospholipids (cardiolipin, phosphatidylserine, phosphatidylinositol)에 대 한 자가 항체가 존재하는 자가면역질환
+• 또한 phospholipids-binding protein에 대한 자가 항체도 포함
+(β2-glycoprotein I, prothrombin, protein S, annexin V)
+• 동정맥혈전증이나 산과적 합병증 유발 22Pま
+• 통상적으로 antiphospholipid antibody라고 하면
+1) 응고법으로 측정하는 lupus anticoagulant와
+2) 효소면역법으로 측정하는 anticardiolipin, anti-β2GP1, anti-prothrombin을 지칭함.
+(2) 특징
+- 항응고 효과 : 인자 Ⅸ, Ⅹ의 활성화를 억제하고, 프로트롬빈이 트롬빈이 되는 과정 억제
+- 용혈촉진 효과 : protein C활성화 저해
+※ (작년 학습부 내용 추가)
+- PT 와 APTT 검사 시 인지질에 작용하여 트롬빈의 형성을 방해, 응고시간을 연장시킴
+- 검사법 : Platelet neutralization procedure (PNP)
+-> phospholipid dependent에 의한 inhibitor를 줄이기 위하여 혈소판의 phospholipid를 환자 plasma 에 첨가하여 anti-phospholipid antibody 역할을 중화하는 과정.
+↳ 왼쪽 ppt: anitphospholipids는 다양하게 영향을 줘서 procoagulant effect를 주게 됩니다.
+오른쪽 ppt: 붉은색 박스 언급
+Antiphospholipid antibodies는 이렇게 다양한 것들을 통칭.
+4. 섬유소 용해
+[1] 섬유소 용해계
+- Fibrinolytic system
+- 응고 과정의 결과물인 섬유소를 분해하여 응고과정을 조절하는 시스템
+- 섬유소 용해계에는 섬유소 용해 인자와 섬유소 용해 억제인자로 구성되어 있다.
+- 염증, 창상 치유, 혈관 생성, 종양 증식, 전이 등의 기전과 관련 있다.
+26pf) intrinsic / extrinsic pathway는 common pathway로 통하면서, fibrinogen이 fibrin이 되고, fibrin이 fibrin multimer가 되면서 fiber를 만듦. fiber를 lysis시키는 것이 Fibrinolytic system.
+⇒ fibrin multimer를 FDP/D-dimer로 전환하는 것이 Fibrinolytic system (섬유소 용해계). 26Pま
+1) 섬유소 용해계의 구성
+26pf) plasminogen이 plasmin이 되면서 fibrinolysis시키는데, plasminogen을 activation시키는 것이 tPA, uPA. inhibitor는 α2-plasmin inhibitor, α2-macroglobulin이 대표적임. / plasmin, tPA, uPA
+2) 섬유소 중합체 생성 과정
+- fibrinogen 구성 : E domain 1개 + D domain 2개
+- Thrombin에 의해 monomer가 되고, 반데르발스 힘에 의해 polymer 형성함 → factor XIIIa
+(fibrin stabilizing factor)에 의해 더 안정화됨 → 인지질에 의해 더 굳건해짐
+26pf) Fibrinogen의 E domain에는 Aα, Bβ와 같은 구조물들이 있는데, Thrombin에 의해 떨어져 매끈해지고, monomer가 되면 서로 잘 붙어서 Fibrin polymer를 형성함. Fibrin polymer는 factor XIIIa에 의해 stabilized fibrin polymer가 됨.
+3) 섬유소원의 구조
+4) D-dimer 생성 26Pま
+- D-dimer는 활성화된 응고인자 XIII에 의해 인접한 섬유소 단량체(fibrin monomer)
+D 도메인의 γ-chain끼리 공유결합으로 묶인 이량체이다. 19ま
+→ Cross-linked fibrin fragments → D domain끼리 결합한 Fibrin Dimer 18Pま
+26pf) D-dimer는 DED 도메인 중에 D 도메인의 γ-chain끼리 공유결합으로 묶인 이량체.
+5) 섬유소 용해계 모식도
+- tPA(tissue Plasminogen Activator) / urokinase가
+plasminogen을 plasmin으로 활성화시켜 FDP를 만듦.
+- PAI-1(plasminogen activation inhibitor-1)이 tPA를 억제 → 또 Plasmin을 α2-AP, α2-MG가 억제
+⇒ 이렇게 항상성을 유지
+6) 섬유소원 용해과정 (Fibrinogenolysis) vs 섬유소 용해과정 (Fibrinolysis) 18Pま26Pま
+- 섬유소원 용해과정 (Fibrinogenolysis) ⇒ FgDP: Fibrinogen Degradation Products 26Pま
+: plasmin에 의해 원래 있던 Fibrinogen을 lysis시키는 과정. ⇒ 다 잘리고 D, E fragment 형성됨
+(D-D가 안 붙어 있는 것을 lysis 시키는 것)
+- 섬유소 용해과정 (Fibrinolysis) ⇒ FbDP: Fibrin Degradation Products = D-dimer 26Pま
+: plasmin에 의해 Fibrin polymer(결합체)를 lysis시키는 과정. ⇒ D-dimer 형성됨
+- FgDP vs FbDP
+FgDP = Fibrinogen Degradation Products
+FbDP = Fibrin Degradation Products
+* FgDP(피브리노겐 분해물)과 FbDP(피브린 분해물)로 구분하여 부르는 경우도 있으나,
+이를 통칭해서 FDP로 부르는 것이 일반적임.
+[2] 섬유소 용해계 검사
+1) 섬유소 용해계 검사의 목적
+: 응고 기능 평가, 섬유소 용해 기능 평가, 혈전 유무 평가 (주 목적) 19ま
+26초) 하단 전체는 올해 강의안에는 없는 내용입니다. 참고를 위해 회색 처리하여 남겨둡니다.
+2) 섬유소 용해계 검사의 임상적 활용
+- 진단용 : 섬유소 용해 능력 평가, 응고 능력 평가, 응고의 결과물인 혈전 존재 확인
+- 치료용 : 혈전용해제
+- 치료반응 평가 : 혈전용해제, 항응고요법
+- 약물 모니터링
+3) 섬유소 용해계 검사의 분류
+(1) 섬유소 용해계 전체의 기능을 평가하는 검사
+⇒ Clot lysis test 현재 잘 사용 안함
+- Whole blood clot lysis test
+- Diluted whole blood clot lysis test
+- Euglobulin clot lysis time (ECT) 최근 임상적으로 사용하지 않는다 18Pま
+• 기준 : 정상인의 경우 90분, 60분 이하 경우 출혈 경향성 높다.
+• 적응증 : pathologic fibrinolyti cactivity평가, 혈전용해제 모니터링. 심혈관 수술 중 용해
+상태 평가
+• 제한점 : 섬유소 용해계 뿐만 아니라 fibrinogen의 양과 기능에 의해서도 영향이 있고
+DIC경우 plasminogen이 감소하여 ECT가 정상으로 나오는 경우가 있고
+비특이적이다.
+(2) 섬유소 용해계를 구성하는 성분 각각을 평가하는 검사 19ま
+✱ 활성검사와 정량검사
+• 활성검사는 검사하고자 하는 효소의 능력을 측정하는 검사이고
+정량검사는 효소의 능력과 상관없이 양을 측정하는 검사이다.
+• 일반적으로 활성검사를 먼저 실시하는 것이 더 유리한데 이는 활성검사는 효소의 기능과 양에 대한 두 가지 정보를 가지고 있기 때문이다.
+• 활성검사에서 정상이 아닌 경우에 정량검사를 실시하면 원인이 기능의 문제인지, 양의 문제인지를 쉽게 구분할 수 있다.
+(3) FDP 검사와 D-dimer 검사의 특징 및 비교 25ま26Pま
+26pf) FDP 검사와 D-dimer 검사는 일반적으로 항원-항체 반응. 즉, 면역반응을 이용하여 측정함.
+26Pま25Pま
+FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?” 이다. 19Pま18Pま
+FDP 검사
+D-dimer 검사 25ま
+검사
+기법
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, etc…)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. 방사선면역법(RIA)
+6. 기타: tanned RBC hemagglutination inhibition, staphylococcal clumping test
+* 혈청을 이용하는 FDP 검사
+- 혈청을 이용하는 FDP 검사에 사용되는 항체는 FDP와
+함께 fibrinogen에도 결합을 하기 때문에 fibrinogen 제거 과정이 필요하고 이를 위해 혈청을 이용한다.
+- FDP 검사에 혈청을 이용하는 경우 섬유소원(fibrinogen)에 의해 오염될 수 있으며 FDP가 침전되는 문제가 있다.
+* 혈장을 이용하는 FDP 검사 (많이쓰임)
+Fibrinogen과 결합하지 않고 FDP에만 결합되는 항체가 개발된 이후 상기 문제를 해결하였으며 citrate 처리된 혈장을 이용할 수 있게 되어 검사의 연속성이 더 좋아졌으며 더 넓은 직선성을 가지는 검사 키트가 개발되고 있다.
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, ELFA, MEIA)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. Point-of-care
+검사
+항체
+18Pま
+FDP(포괄적으로 인식) 시약의 항체는 FgDP와 FbDP 를 모두 인식.
+• D-dimer 시약의 항체는 D=D(FbDP)만 인식.
+여기서 D-dimer는 FbDP를 지칭한다.
+• 따라서 D-dimer(길이단위를 인식) 검사가 활성화된 19ま22ま섬유소분해를 더 특이적으로 반영
+• 회사마다 사용하는 단클론항체가 다양
+• D-dimer 검사 키트 마다 서로 다른 단클론항체 이용, 측정원리의 차이 등에 의한 서로 다른 참고범위와 농도단위로 인해 D-dimer 검사 장비간 비교가 어렵다
+FgDP, FbDP를 검사하는 방법은 서로 다르다
+•D-dimer 검사가 FDP 검사 보다 더 활성화된 섬유소 분해를 더 특이적으로 반영하므로 심부전정맥혈전증(DVT) 또는 폐색전증(PE)을 배제하는 특이도가 높은 검사로 이용가능하다.
+–> 즉 D-dimer 검사음성이면 DVT ,폐색전증이 아님.
+--> D-dimer exclusion test가 도입되어 사용되고 있음 19Pま18Pま王ま22Pま
+검사의
+임상적
+적용
+26Pま
+25ま
+1. DIC 진단(증가), 경과관찰 및 치료 반응 평가
+2. 혈전증 선별검사
+3. 출혈경향을 수반하는 질환의 진단
+4. 암 표지자
+5. 혈전용해제 치료 후 경과 관찰
+1. DIC 진단(증가), 경과관찰 및 치료 반응 평가 23ま25ま
+2. 혈전증 선별검사
+3. 정맥 혈전 색전증 배제 25ま
+4. 출혈경향을 수반하는 질환의 진단
+4. 암 표지자
+5. 혈전용해제 치료 후 경과 관찰
+<2025 기출문제>
+48
+vWF가 부착하여 안정화하는 혈액응고인자는?
+Factor X
+Factor V
+Factor VIII
+Factor IX
+Factor VII
+답: ③
+vWF의 기능은 혈소판 부착과 FactorVIII 안정화입니다.
+2. 일차 지혈작용 : 혈소판과 혈소판 억제인자
+1) 혈소판 생리와 기능 20ま
+왼) 혈소판은 vessel이 injury를 받아서 혈소판이 활성화되어 붙고(1차 지혈),
+coagulation factor들이 붙어서 오고 fibrinogen이 fibrin이 되면서 지혈작용이 발생 (2차 지혈)
+오) 응집(aggregation) 및 부착(adhesion) 21Pま19Pま18Pま(오른쪽 그림 참고)
+① adhesion(혈관-혈소판): 혈관(endothelial cell)에서 vWF가 있고, 혈소판에서 GpⅠB/Ⅸa가 붙음.
+이것이 혈관내피와 혈소판을 붙여줌.
+② aggression(혈소판끼리): fibrinogen과 GPⅡb/Ⅲa
+GPⅡb/Ⅲa (GPⅡb : CD41, GPⅢa : CD61)가 혈소판끼리 붙는데 관여함
+Fbrinogen은 혈소판끼리 붙는데 bridge 역할 함. 22Pま
+➀ 기능 : Adhesion, Secretion, Aggregation
+➁ 응집(aggregation) 및 부착(adhesion) 21Pま19Pま18Pま(오른쪽 그림 참고)
+- 응집(aggregation) : Fibrinogen, (platelet와 platelet를 연결하는 가교역할)
+GP IIb/IIIa가 관여 (fibrinogen의 receptor)
+- 부착(adhesion) : 혈관벽에 붙는 데에는 vWF와 Gp Ib/IXa가 관여
+(세포의 상처부위에 collagen이 노출되면 vWF가 붙고, vWF에 Gp Ib/IXa가 붙고
+거기에 platelet가 부착함 -> 혈관에 PLT 붙을 때 관여)
+그래서 이런 Gp들이 문제가 있으면 부착이나 응집에 문제가 생기는 질병이 생기게 된다 설명할거다
+➂ 혈소판 생성장소
+: megakaryocyte에서 cytoplasm이 떨어져 나가면서 혈소판 생성.
+- 골수(Bone marrow)에서 생성됨. 혈소판 생산 1일 1 x 1011개/day, 성숙시간 : 5일
+- 말초혈액 (Peripheral blood) : 평균 수명 10일, 정상범위 150,000 – 400,000/µL
+➃ 혈소판의 구조 : Discoid(원반), small (지름 3.0 x 0.5 μm, 부피 7-10fL)
+- 혈소판은 혈구 중에서 가장 작은 구조물이 혈소판
+- megakaryocyte의 cytoplasm이지만 다양한 System이 있음
+- Dense tubular system, Open canalicular system 같은 것들이 있어서,
+혈소판의 granule에서 coagulation factor를 분비.
+- a-granules : Fibrinogen, vWF, Factor V, Platelet factor 4, p-selectin,
+Platelet-derived growth factor
+- Dense granules : Ca++,ADP (coagulation pathway에 관여)
+➄ Platelet 활성화 인자 21Pま
+- Strong activation : collagen, Thrombin
+- Weak activation : ADP , epinephrine, Thromboxane A2 등
+- (위 오른쪽 사진) 휴지기 상태에는 platelet 표면에 어떤 projection도 없지만
+→활성화되면서 projection이 늘어나는 것을 볼 수 있음.
+➅ Von Willebrand Factor (vWF) 20ま 22Pま
+- 혈관 내피세포와 혈소판의 부착에 관여하는 glycoprotein (GpⅠB/Ⅸa와 결합, vessel에 존재)
+- Multimer로 존재
+- 혈관내피세포, megakaryocyte 에서 합성
+- 기능 : 혈소판 부착, FactorVIII 안정화 (내인계) (Factor VIII과 vWF가 붙어있기 때문에)
+1) contact activator 2) calcium chloride 3)phospholipid
+① TT
+② PT
+③ aPTT
+④D-dimer
+⑤ anti-Xa assay
+63
+다음 보기의 시약은 어떤 검사를 위한 것인가?
+1) Contact activator 2) Calcium Chloride 3) Phospholipid
+①TT
+②PT
+③aPTT
+④D-dimer
+⑤anti-Xa assay
+88
+aPTT가 연장된 환자에게 mixing test를 진행하였는데 수치가 교정되었다. 다음으로 할 검사는?
+① Plasma mixing test
+② 골수 검사
+③ 말초혈액도말검사
+④ 응고인자정량
+⑤ 루프스항응고물질 등의 항응고항체검사
+답 : ④ 응고인자정량
+64
+DIC, 정맥혈전증, 폐색전증에서 증가하며 활성화된 섬유소 분해를 가장 잘 반영하는 것은?
+① D-dimer
+② aPTT
+③ platelet count
+④ PT
+⑤ fibrinogen
+답: ①
+D-dimer 검사는 활성화된 섬유소 분해를 더 특이적으로 반영하여 DVT, PE를 배제하는 특이도가 높은 검사입니다. 섬유소원은 FgDP, 섬유소는 FbDP(=D-dimer) 두 가지를 잘 구분해주세요!
+4. 섬유소 용해
+1) 섬유소 용해계
+- Fibrinolytic system, 응고과정의 결과물인 섬유소를 분해하여 응고과정을 조절하는 시스템
+- 19ま 교수님이 직접적으로 언급하시진 않으시지만 섬유소 용해계 즉, FDP/D-dimer 를 형성하는
+것은 이미 체 내에서 응고가 일어나 fibrin을 형성한 후 일어나는 과정입니다
+- 섬유소용해계에는 섬유소 용해 인자와 섬유소 용해 억제인자로 구성되어 있음.
+- 염증, 창상치유, 혈관 생성, 종양 증식, 전이 등의 기전과 관련있다.
+↳ intrinsic & extrinsic pathway는 common pathway로 통하면서, fibrinogen이 fibrin이 되고
+fibrin이 fibrin multimer가 되면서 fiber를 만든다. fiber를 lysis시키는 것이 fibrinolytic system.
+fibrin multimer를 FDP/D-dimer로 전환하는 것이 Fibrinolytic system (섬유소용해계)
+➀ 섬유소용해계 구성
+- plasmin, tPA, uPA가 대표적 19Pま
+<섬유소 용해계의 구성>
+↳ plasminogen이 plasmin이 되면서 fibrinolysis 시키는데,
+plasminogen을 activation시키는 것이 tPA, uPA.
+inhibitor는 α2-plasmin inhibitor, α2-macroglobulin이 대표적이다.
+➁ 섬유소중합체 생성 과정
+- fibrinogen 구성 : E domain 1개 + D domain 2개
+- Thrombin에 의해 monomer가 되고, 반데르발스힘에 의해 polymer 형성 → factor XIIIa
+(fibrin stabilizing factor) 에 의해 더 안정화 되고 → 인지질에 의해 더 굳건해집니다.
+Fibrinogen의 E domain에는 A,B와 같은 구조물(수염)들이 있는데 Thrombin에 의해 떨어져 매끈해지고 monomer가 되면 서로 잘 붙어서 Fibrin polymer를 형성.
+Fibrin polymer는 factor XIIIa에 의해 Stabilized fibrin polymer가 됨. (강화)
+Aα, Bβ 같은 수염 같은 구조물이 fibrinogen이 서로 안붙게 만들다가 Thrombin에 의해 떨어져 나가게 되면 Fibrin들이 잘 붙게 됨.
+➂ 섬유소원의 구조
+➃ D-dimer 생성
+- D-dimer는 DED 도메인 중에 D도메인의 γ-chain끼리 공유결합으로 묶인 이량체다.
+- D-dimer는 활성화된 응고인자 XIII에 의해 인접한 섬유소단량체(fibrin monomer)
+19ま D 도메인의 γ-chain끼리 공유결합으로 묶인 이량체다.
+-> Cross-linked fibrin fragments
+-> D domain끼리 결합한 Fibrin Dimer 18Pま
+➄ 섬유소용해계 모식도
+tPA(tissue plasminogen activator) or urokinase가 plasminogen을 plasmin으로 활성화시켜서 FDP를 만듬.
+PAI-1(plasminogen activation inhibitor-1)이 tPA를 억제
+또 Plasmin을 α2-AP, α2-MG가 억제
+그래서 이렇게 항상성을 유지한다.
+➅ 섬유소원용해과정 (Fibrinogenolysis) vs 섬유소용해과정 (Fibrinolysis) 18Pま
+- 섬유소원용해과정 (Fibrinogenolysis) ⇒ FgDP: Fibrinogen Degradation Products
+: plasmin에 의해 원래있던 Fibrinogen을 lysis시키는 과정, 다 잘리고 D, E fragment 형성
+(D-D가 안붙어 있는 것을 lysis 시키는 것)
+- 섬유소용해과정 (Fibrinolysis) ⇒ FbDP: Fibrin Degradation Products = D-dimer
+: plasmin에 의해 Fibrin polymer(결합체)를 lysis시키는 과정, D-dimer가 형성됨
+- FgDP vs FbDP
+FgDP = Fibrinogen Degradation Products
+FbDP = Fibrin Degradation Products
+- FgDP(피브리노겐 분해물)과 FbDP(피브린 분해물)로 구분하여 부름. 경우도 있으나
+이를 통칭해서 FDP로 부르는 것이 일반적
+↳ FbDP를 통칭해서 D-dimer 라고 함
+2) 섬유소 용해계 검사
+➀ 섬유소 용해계의 임상적 활용
+- 진단용 : 섬유소 용해 능력 평가, 응고 능력 평가, 응고의 결과물인 혈전 존재 확인
+- 치료용 : 혈전용해제
+- 치료반응평가 : 혈전용해제, 항응고요법
+- 약물모니터링
+➁ 검사 목적 : 응고기능 평가, 섬유소용해 기능 평가, 혈전유무 평가 (주 목적) 19ま
+즉, D-dimer와 FDP 존재는 clotting이 있다는 것을 의미합니다!!
+“FDP 검사와 D-dimer 검사는 일반적으로 항원-항체 반응. 즉, 면역반응을 이용하여 측정한다” 25Pま
+➂ 섬유소용해계 검사의 분류
+(1) 섬유소용해계 전체의 기능을 평가하는 검사
+⇒ Clot lysis test 현재 잘 사용 안함
+- Whole blood clot lysis test
+- Diluted whole blood clot lysis test
+- Euglobulin clot lysis time (ECT) 최근 임상적으로 사용하지 않는다 18Pま
+• 기준 : 정상인의 경우 90분, 60분 이하 경우 출혈 경향성 높다.
+• 적응증 : pathologic fibrinolyti cactivity평가, 혈전용해제 모니터링. 심혈관 수술 중 용해
+상태 평가
+• 제한점 : 섬유소 용해계 뿐만 아니라 fibrinogen의 양과 기능에 의해서도 영향이 있고
+DIC경우 plasminogen이 감소하여 ECT가 정상으로 나오는 경우가 있고
+비특이적이다.
+(2) 섬유소용해계를 구성하는 성분 각각을 평가하는 검사 19ま
+✱ 활성검사와 정량검사
+• 활성검사는 검사하고자 하는 효소의 능력을 측정하는 검사이고
+정량검사는 효소의 능력과 상관없이 양을 측정하는 검사이다.
+• 일반적으로 활성검사를 먼저 실시하는 것이 더 유리한데 이는 활성검사는 효소의 기능과 양에 대한 두 가지 정보를 가지고 있기 때문이다.
+• 활성검사에서 정상이 아닌 경우에 정량검사를 실시하면 원인이 기능의 문제인지, 양의 문제인지를 쉽게 구분할 수 있다.
+• FDP 검사와 D-dimer 검사는 일반적으로 항원-항체 반응 즉, 면역반응을 이용하여 측정한다.
+(3) D-dimer 검사 및 FDP 검사 비교
+--> FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?” 이다. 19Pま18Pま
+D-dimer 검사
+FDP 검사
+검사
+기법
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, ELFA, MEIA)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. Point-of-care
+25pf) “fibrin에서 생긴 FbDP를 D-dimer라고 한다”
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, etc…)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. 방사선면역법(RIA)
+6. 기타: tanned RBC hemagglutination inhibition, staphylococcal clumping test
+FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?”이다.
+* 혈청을 이용하는 FDP 검사
+- 혈청을 이용하는 FDP 검사에 사용되는 항체는 FDP와
+함께 fibrinogen에도 결합을 하기 때문에 fibrinogen 제거 과정이 필요하고 이를 위해 혈청을 이용한다.
+- FDP 검사에 혈청을 이용하는 경우 섬유소원(fibrinogen)에 의해 오염될 수 있으며 FDP가 침전되는 문제가 있다.
+* 혈장을 이용하는 FDP 검사 (많이쓰임)
+Fibrinogen과 결합하지 않고 FDP에만 결합되는 항체가 개발된 이후 상기 문제를 해결하였으며 citrate 처리된 혈장을 이용할 수 있게 되어 검사의 연속성이 더 좋아졌으며 더 넓은 직선성을 가지는 검사 키트가 개발되고 있다.
+검사
+항체
+• D-dimer 시약의 항체는 D=D(FbDP)만 인식.
+여기서 D-dimer는 FbDP를 지칭한다.
+• 따라서 D-dimer(길이단위를 인식) 검사가 활성화 된 19ま22ま섬유소분해를 더 특이적으로 반영함
+• 회사마다 사용하는 단클론항체가 다양
+• D-dimer 검사 키트 마다 서로 다른 단클론항체 이용, 측정원리의 차이 등에 의한 서로 다른 참고범위와 농도단위로 인해 D-dimer 검사 장비간 비교가 어렵다
+FgDP, FbDP를 검사하는 방법은 서로 다르다
+•D-dimer 검사가 FDP 검사 보다 더 활성화된 섬유소 분해를 더 특이적으로 반영하므로 심부전정맥혈전증(DVT) 또는 폐색전증(PE)을 배제하는 특이도가 높은 검사로 이용가능하다.
+–> 즉 D-dimer 검사음성이면 DVT ,폐색전증이 아님.
+--> D-dimer exclusion test가 도입되어 사용되고 있음 19Pま18Pま王ま22Pま
+18Pま
+FDP(포괄적으로 인식) 시약의 항체는 FgDP와 FbDP 를 모두 인식.
+검사의
+임상적
+적용
+1. DIC 진단(증가), 경과관찰 및 치료 반응 평가 23ま
+2. 혈전증 선별검사
+3. 정맥혈전색전증 배제
+4. 출혈경향을 수반하는 질환의 진단
+1. DIC 진단(증가), 경과관찰 및 치료 반응 평가
+2. 혈전증 선별검사
+3.출혈경향을 수반하는 질환의 진단 → 주로 thrombus가 생겼는지 여부를 판단
+4. 암표지자
+5. 혈전용해제 치료 후 경과 관찰
+<19 기출>
+28
+D-Dimer에 관련한 내용 중 틀린 것은?
+①DIC, 폐색전증, 정맥혈전증 발생 시 증가한다.
+②D-dimer 검출 방법 중, 반정량법이 라텍스 응집법이고 정량법이 EIA이다.
+③D-dimer 발견 시, 체 내에서 응고가 일어났다고 해석할 수 있다.
+④섬유소, 섬유소원 분해 인자를 모두 검출해낼 수 있다.
+⑤D 입자들끼리 교차 결합한 것이 끊어지지 않으므로 D-dimer 형태로 발견된다.
+답 : ④
+<13 기출>
+<12기출>
+<2023 기출문제>
+31
+DIC, 정맥혈전증, 폐색전증에서 증가하며 활성화된 섬유소 분해를 가장 잘 반영하는 것은?
+1.PT
+2.aPTT
+3.Fibronogen
+4.FDP
+5.D-dimer
+작년 기출과 동일한 문제가 출제되었습니다. 왕마입니다. D-dimer 검사에서 활성화된 섬유소 분해를 더 특이적으로 반영하여 DVT, PE를 배제하는 특이도가 높은 검사로 이용가능합니다.
+3) D-dimer 검사 및 FDP 검사 비교
+--> FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?” 이다. 19Pま18Pま
+D-dimer 검사
+FDP 검사
+검사
+기법
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, ELFA, MEIA)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. Point-of-care
+1. 라텍스 응집법(latex agglutination) -예전에사용
+2. 효소면역법(EIA; ELISA, etc…) - 요즘사용
+3. 면역혼탁법(immunoturbidimetry; LTIA) - 요즘
+4. Nephelometry
+5. 방사선면역법(RIA)
+6. 기타: tanned RBC hemagglutination inhibition, staphylococcal clumping test
+FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?”이다.
+* 혈청을 이용하는 FDP 검사
+- 혈청을 이용하는 FDP 검사에 사용되는 항체는 FDP와
+함께 fibrinogen에도 결합을 하기 때문에 fibrinogen 제거 과정이 필요하고 이를 위해 혈청을 이용한다.
+- FDP 검사에 혈청을 이용하는 경우 섬유소원(fibrinogen)에 의해 오염될 수 있으며 FDP가 침전되는 문제가 있다.
+* 혈장을 이용하는 FDP 검사 (많이쓰임)
+Fibrinogen과 결합하지 않고 FDP에만 결합되는 항체가 개발된 이후 상기 문제를 해결하였으며 citrate 처리된 혈장을 이용할 수 있게 되어 검사의 연속성이 더 좋아졌으며 더 넓은 직선성을 가지는 검사 키트가 개발되고 있다.
+검사
+항체
+• D-dimer 시약의 항체는 D=D(FbDP)만 인식.
+여기서 D-dimer는 FbDP를 지칭한다.
+• 따라서 D-dimer(길이단위를 인식) 검사가 활성화 된 19ま22ま섬유소분해를 더 특이적으로 반영함
+• 회사마다 사용하는 단클론항체가 다양
+- ACL TOP: MA8D3
+- Nycocard: S4H9
+- Triage: 3B6
+• D-dimer 검사 키트 마다 서로 다른 단클론항체 이용, 측정원리의 차이 등에 의한 서로 다른 참고범위와 농도단위로 인해 D-dimer 검사 장비간 비교가 어렵다
+FgDP, FbDP를 검사하는 방법은 서로 다르다
+•D-dimer 검사가 FDP 검사 보다 더 활성화된 섬유소 분해를 더 특이적으로 반영하므로 심부전정맥혈전증(DVT) 또는 폐색전증(PE)을 배제하는 특이도가 높은 검사로 이용가능하다.
+–> 즉 D-dimer 검사음성이면 DVT ,폐색전증이 아님.
+--> D-dimer exclusion test가 도입되어 사용되고 있음 19Pま18Pま王ま22Pま
+(LOW PTP 환자에서 D-dimer exclusion 검사는 VTE(정맥 혈전색전증)를 안전하게 배제하기 위한 가장 중요한 단일검사이다.-VTE가 의심되는 응급상황에서 VTE 를 배제하는 기준으로 이용가능하다.)
+18Pま
+FDP(포괄적으로 인식) 시약의 항체는 FgDP와 FbDP 를 모두 인식.
+검사의
+임상적
+적용
+1. DIC 진단, 경과관찰 및 치료 반응 평가
+2. 혈전증 선별검사
+3. 정맥혈전색전증 배제
+4. 출혈경향을 수반하는 질환의 진단
+5. 암표지자
+6. 혈전용해제 치료 후 경과 관찰
+1. DIC 진단, 경과관찰 및 치료 반응 평가
+2. 혈전증 선별검사
+3. 출혈경향을 수반하는 질환의 진단
+4. 암표지자
+5. 혈전용해제 치료 후 경과 관찰
+<22 기출>
+<19 기출>
+28
+D-Dimer에 관련한 내용 중 틀린 것은?
+①DIC, 폐색전증, 정맥혈전증 발생 시 증가한다.
+②D-dimer 검출 방법 중, 반정량법이 라텍스 응집법이고 정량법이 EIA이다.
+③D-dimer 발견 시, 체 내에서 응고가 일어났다고 해석할 수 있다.
+④섬유소, 섬유소원 분해 인자를 모두 검출해낼 수 있다.
+⑤D 입자들끼리 교차 결합한 것이 끊어지지 않으므로 D-dimer 형태로 발견된다.
+답 : ④
+<13 기출>
+<12기출>
+32
+그림은 Glanzmann thrombasthenia에서 혈소판 응집능 검사 결과이다. 화살표로 표시된 반응은 어떤 agonist에 의한 것인가?
+1.ADP
+2.Epinephrine
+3.Collagen
+4.Ristocetin
+5.Arachidonic acid
+21 기출과 동일합니다. 그래프 왕마입니다. GT에서 agonist에 따른 응집양상 그래프를 강조하셨는데 표시된 반응은 Risocetin입니다.
+➂ 혈소판 기능 이상 질환 및 응집능 양상 21Pま 18Pま 그래프 보고 질환 구별하기
+(1) Glanzmann Thrombasthenia (GT) : 응집 안됨 (선천적인 PLT 기능 장애)
+- 혈소판막 당단백 IIb/IIIa결핍 (fibrinogen과 결합하는 glycoprotein)
+- 혈소판 수 정상, 출혈시간 연장
+- 혈소판 응집능 검사소견 :
+• 모든 agonist (Collagen, ADP, Epinephrine, Arachidonic acid, Thrombin 등)에 대해 응집 (X)
+• Ristocetin (GP1b/IX 와 vWF가 결합하여 응집반응을 일으키게 하는 약제) : 정상 응집능 19ま
+↳ GT는 GpIIb/IIIa가 이상이 있고 Gp1b/IX는 정상이기에 Ristocetin에 의해 정상응집 일어남
+(2) Bernard-Soulier Syndrome (BSS) : 응집은 되나 지혈은 안됨!
+- 혈소판막 당단백 Ib/IXa가 결핍 19Pま
+- 출혈시간 연장
+- 혈소판 응집능 검사 소견 :
+• ADP, collagen, epinephrine 등: 정상 응집능 (glycoprotein IIb/IIIa는 정상)
+• Ristocetin: 응집능 감소
+↳ 당단백 Ib/IXa가 결핍이기 때문에 Ristocetin에서 만 감소됨
+(3) Storage Pool Disease (SPD)
+- Dense body나 α과립 결핍으로 혈소판의 분비 작용 저하
+- 혈소판 응집능 검사소견 :
+• ADP, epinephrine : 2차파 소실 (single wave 소실)
+• Collagen : 비정상 응집능
+23Pま 21Pま 19Pま18Pま王ま
+• SPD
+- ADP, epinephrine 첨가 시 2차파 소실됨
+(secondary phase가 없다)
+- collagen에서도 반응 없음
+⇒ storage granule의 이상
+• GT
+- GPIb/IXa 정상이기에 Ristocetin에 만 정상.
+- GPIIb/IIIa가 결핍되어서 ADP ephinephrine, collagen, arachidonic acid에서 응집능 감소
+• BSS
+- Ristocetin에만 응집능 감소
+- GPIb/IXa가 이상, 나머지는 정상.
+→ GT와 BSS의 D/Dx가 중요!!! 王ま
+<21 기출>
+<18 기출>
+01
+그림은 Glanzmann thrombasthenia에서 혈소판 응집능 검사 결과이다. 화살표로 표시된 반응은 어떤 agonist에 의한 것인가?
+① ADP
+② Epinephrine
+③ Collagen
+④ Ristocetin
+⑤ Arachidonic acid
+68
+Gp 1b/IXa와 결합하는 응고관련 물질
+①vWF
+②factor XIII
+③factor IX
+④fibrinogen
+⑤Gp IIb/
+<14 기출> 13 동일
+① ADP
+② Epinephrine
+③ Collagen
+④ Ristocetin
+⑤ Arachidonic acid
+<12 중간 기출>
+답: ➃
+해설： 아래 표를 보시면, A는 정상, B는 SPD, C는 GT, D는 BSS입니다.
+<12 기말 기출>
+해설 : BSS는 Ristocetin에만 응집 감소
+33
+Protein C/S 항응고 체계가 억제하는 것은?
+1.Factor V
+2.Factor Vll
+3.Factor lX
+4.Factor X
+5.Factor Xl
+작년 기출과 동일합니다. Protein C/S의 경우 응고인자 8과 5를 저해해 응고과정을 억제합니다.
+➃ 항혈전계(Anti-Thrombotic Pathways) 이런 지혈작용을 조절하는 인자들이 있다–지혈과 반대작용18Pま
+1. Antithrombin (ATIII) :
+응고인자 12, 11, 9, 10, 2를 저해
+(헤파린에 의해 작용)
+2. Protein C/S (PC/S) : 응고인자 8과 5를 저해 (응고인자 2의 음성피드백에 의함)22ま
+결과적으로 응고과정 억제
+3. Tissue factor pathway inhibitor(TFPI) :
+factor X이 활성화되어 TFPI를 활성화.
+활성화된 TFPI가 factor III를 억제->혈액응고억제
+4. Fibrinolytic system (FL) : 형성된 피브린을 FDP와 D-dimer로 용해
+각 화살표가 도달하는 인자들 알아두시면 될 것 같습니다
+1. ATIII는 prothrombin, thrombin이 되는 과정을 억제 (너무 많이 일어나면 되돌리는 과정)
+2. PC/S는 Facter 5와 8를 억제하는 과정에 관여.
+Tissue factor pathway inhibitor (TFPI)는 tissue factor 억제에 관여.
+Fator10에서 나오는 것은 TFPI로 tissue factor pathway 조절
+3. Tissue factor pathway inhibitor (TFPI)는 tissue factor를 억제하는 과정에 관여
+TFPI 작용위치와 기능에 대해서 설명해주셨습니다.
+- 활성화된 factor X이 있어야 TFPI가 활성화 되어서
+VIIa와 Xa에 붙어 inactive complex를 형성하여
+negative feedback 작용을 함
+→ TFPI를 통해 Tissue factor에 노출을 막아
+응고 지혈 과정을 조절
+<22 기출>
+➃ LMWH (Low Molecular weight Heparin) 20ま22ま
+(1) 특징
+- unfractioned heparin (3k-30k dalton)에 비해 fractioned된 5 kd 정도의 heparin
+- 일반 heparin처럼 antithrombin III (ATIII)를 활성화함
+- 따라서 anti-Xa, anti-IIa 효과를 얻음
+- 하지만 일반 heparin과 다르게 thrombin 자체 억제 효과는 약해서 결과적으로 anti-Ila 효과 약함
+둘의 작용 위치에 차이가 있는 점 확인해주세요. LMWH는 AT에만 붙습니다. 18Pま
+↳ LMWH에는 이렇게 다양한 것들이 있습니다. (빨간 박스 언급)
+(2) 헤파린에 비해 장점
+- LMWH은 비항응고성 혈장단백질과 결합이 적으므로 헤파린 내성 발성이 적다
+- 대개의 경우 모니터링 목적으로 검사가 필요치 않다
+(체중에 맞게 투여되는 경우 항응고 효과가 예측 범위 내에 있기 때문)
+- 생체 이용률이 높다 (90% vs 30%)
+- 혈장내 반감기가 더 길다(4~6 hrs vs 0.5~1hr) (대사율이 낮은 신장에서 대사되기 때문. Kidney vs Liver)
+- 혈소판 기능에 미치는 영향이 적다 (혈소판 기능 이상을 초래하여 출혈 가능성은 있으나 거의 나타나지 않음)
+- HIT(heparin-induced thrombocytopenia)발생이 더 적다
+↳ 혈소판 기능에 미치는 영향이 적어서 더 안전하게 사용 가능
+(platelet factor 4와 상호작용이 덜 하고 헤파린 의존성 IgG 항체가 더 적게 생기기 때문)
+* 대개의 경우 모니터링이 필요 없는데 특별한 경우 anti-Xa assay 시행 19Pま 20ま 21ま
+• 신장기능이상 (creatinine >2.0 mg/dl)
+• 비만으로 약동학적 상태 변화 예상되는 경우
+• major bleeding risk factors
+↳ 보통 LMWH는 모니터링 하지는 않지만, 이러한 경우에는 anti-Xa assay를 이용함
+* aPTT는 thrombin에 대한 억제 효과가 약하므로 사용되지 않는다.
+<22 기출>
+(21 기출의 경우 똑같은 문제라서 따로 첨부하지 않았습니다.)
+<2022 기출문제>
+79
+DIC, 정맥혈전증, 폐색전증에서 증가하며 활성화된 섬유소 분해를 가자 잘 반영하는 것은?
+① PT
+② aPTT
+③ Fibrinogen
+④ FDP
+⑤ D-dimer
+답:➄
+D-dimer 검사가 FDP 검사보다 더 활성화된 섬유소 분해를 더 특이적으로 반영하므로 심부전혈전증(DVT) 또는 폐색전증(PE)을 배제하는 특이도가 높은검사로 이용가능하다.
+(3) D-dimer 검사 및 FDP 검사 비교
+--> FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?” 이다. 19Pま18Pま
+“표가.. 잘리는데 관련 학습부 참고해주세요..”
+D-dimer 검사
+FDP 검사
+검사
+기법
+1. 라텍스 응집법(latex agglutination)
+2. 효소면역법(EIA; ELISA, ELFA, MEIA)
+3. 면역혼탁법(immunoturbidimetry; LTIA)
+4. Nephelometry
+5. Point-of-care
+1.라텍스 응집법(latex agglutination) -예전에사용
+2.효소면역법(EIA; ELISA, etc…) - 요즘사용
+3.면역혼탁법(immunoturbidimetry; LTIA) - 요즘
+4.Nephelometry
+5.방사선면역법(RIA)
+6.기타: tanned RBC hemagglutination inhibition, staphylococcal clumping test
+FDP 검사법과 D-dimer 검사법간 핵심적 차이는 “어떤 항체를 사용하였는가?”이다.
+* 혈청을 이용하는 FDP 검사
+- 혈청을 이용하는 FDP 검사에 사용되는 항체는 FDP와
+함께 fibrinogen에도 결합을 하기 때문에 fibrinogen 제거 과정이 필요하고 이를 위해 혈청을 이용한다.
+- FDP 검사에 혈청을 이용하는 경우 섬유소원(fibrinogen)에 의해 오염될 수 있으며 FDP가 침전되는 문제가 있다.
+* 혈장을 이용하는 FDP 검사 (많이쓰임)
+Fibrinogen과 결합하지 않고 FDP에만 결합되는 항체가 개발된 이후 상기 문제를 해결하였으며 citrate 처리된 혈장을 이용할 수 있게 되어 검사의 연속성이 더 좋아졌으며 더 넓은 직선성을 가지는 검사 키트가 개발되고 있다.
+검사
+항체
+• D-dimer 시약의 항체는 D=D(FbDP)를 인식한다.
+여기서 D-dimer는 FbDP를 지칭한다.
+• 따라서 D-dimer(길이단위를 인식) 검사가 활성화 된 19ま섬유소분해를 더 특이적으로 반영한다.
+• 회사마다 사용하는 단클론항체가 다양
+- ACL TOP: MA8D3
+- Nycocard: S4H9
+- Triage: 3B6
+• D-dimer 검사 키트 마다 서로 다른 단클론항체 이용, 측정원리의 차이 등에 의한 서로 다른 참고범위와 농도단위로 인해 D-dimer 검사 장비간 비교가 어렵다
+FgDP, FbDP를 검사하는 방법은 서로 다르다
+•D-dimer 검사가 FDP 검사 보다 더 활성화된 섬유소 분해를 더 특이적으로 반영하므로 심부전

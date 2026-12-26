@@ -1,0 +1,156 @@
+[
+ {
+  "lec": 1,
+  "title": "종양의 이해",
+  "prof": "한미아",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "종양의 병기",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "조혈과 골수, 혈액종양 진단검사의 기초",
+  "prof": "강성호",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "적혈구질환의 진단검사",
+  "prof": "강성호",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "유전성 종양",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "적혈구 질환",
+  "prof": "박치영",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "종양의 진단과 치료, 종양학각론",
+  "prof": "박상곤",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "재생불량성빈혈, 골수형성이상증후군, 골수증식종양, 암 환자의 심리",
+  "prof": "박치영",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "백혈구질환의 진단검사",
+  "prof": "강성호",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "소아 혈액질환",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "자반증, 후천성 혈액응고장애",
+  "prof": "박상곤",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "수혈의학",
+  "prof": "박건",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "형질세포질환, 조혈모세포이식",
+  "prof": "이희정",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "소아암 서론, 소아 혈액암",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "소아 고형암, 기타 암",
+  "prof": "고영권",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "급성·만성 백혈병",
+  "prof": "이희정",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "림프계 병리, 악성림프종의 분류",
+  "prof": "홍란",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "혈액응고의 기초와 검사",
+  "prof": "강성호",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "혈액종양의 분자진단",
+  "prof": "신주현",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "림프종",
+  "prof": "이희정",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "방사선 물리학, 방사선 생물학",
+  "prof": "장지영",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "방사선 치료",
+  "prof": "장지영",
+  "ver": "검안",
+  "file": "lec22.txt"
+ }
+]
