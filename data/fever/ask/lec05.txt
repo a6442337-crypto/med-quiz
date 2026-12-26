@@ -1,0 +1,315 @@
+발열 – 김가희 교수님 05번
+소아 무병소 발열 및 패혈증 (2026/12/23)
+0. 서론
+1) Outline
+2) Fever definition and physiology
+3) Choosing empiric antibiotics
+Part 1. Fever without a focus: 0–90 days
+1) Case 1 : a 21-day-old with a fever
+2) FWF 정의, SBI 빈도, 원인균
+3) Evaluation and management: appearance first, then age
+4) FWF 29–90 days: low-risk criteria
+5) FWF 0–90 days: empiric antibiotics
+6) Neonatal HSV infection
+Part 2. Fever without a focus: after 3 months
+1) Case 2 : a 9-month-old with a fever
+2) FWF after 3 months: what changes
+3) FWF after 3 months: history and exam give the diagnosis
+4) Occult bacteremia, occult UTI, stepwise approach
+Part 3. Fever with neutropenia
+1) Case 3 : a 5-year-old on chemotherapy with a fever
+2) Fever with neutropenia: why it is an emergency
+3) Fever with neutropenia: what to check
+4) Fever with neutropenia: urine tests
+5) Fever with neutropenia: empiric antibiotics
+Part 4. Neonatal sepsis
+1) Case 4 : a 10-day-old preterm infant in the NICU
+2) Sepsis 정의, 임상양상
+3) Neonatal sepsis: early-onset vs late-onset
+4) GBS vs E. coli, intrapartum prophylaxis, 위험인자
+5) Neonatal sepsis: empiric antibiotics
+Part 5. Sepsis and septic shock
+1) Case 5 : a 2-year-old with influenza
+2) Sepsis definition: 2005 vs Phoenix 2024
+3) Sepsis in children vs adults
+4) Sepsis: what to check
+5) Septic shock: the first hour (SSC 2026)
+6) Sepsis: empiric antibiotics
+6. 결론
+1) 함께 생각해 볼 문제
+2) Take-home messages
+3) Summary
+[김가희P 감염학 기출문제]
+0. 서론
+1) Outline
+26pf) 오늘은 생후 90일 이내 아이와 3개월이 지난 아이를 나눠서 보고, 세 번째로 항암 치료 중 neutropenia가 동반된 발열, 그다음 neonatal sepsis, 마지막으로 소아 sepsis와 septic shock을 다룰 것임. 생후 90일 이내 무병소 발열은 소아감염학 시간에도 다뤘지만 리뷰한다는 생각으로 종합적으로 한번 더 볼 것임.
+보통 두 시간 수업에서 최소 두 문제 이상 나오는데, 이번에도 여기서 두 문제 이상 출제할 예정이라고 말씀하셨습니다.
+2) Fever definition and physiology
+Definition: temperature≥38.0°C
+Physiology: pyrogen에 의해 hypothalamic set point가 올라감
+Antipyretics(해열제): 편안하게 해 주려고(comfort) 쓰는 것.
+열이 떨어져도 원인이 치료된 것이 아니고, 원인도 알 수 없음
+26pf) 해열제를 먹고 열이 떨어졌다고 원인이 치료된 건가?
+→ 열이 왜 났는지 그것만으로는 알 수 없으며, 우리는 열의 원인이 무엇인지를 알고 거기에 맞춰서 치료를 해야 한다.
+3) Choosing empiric antibiotics
+26pf) 원인균이 확인되기 전에 항생제를 써야 하면 제일 먼저 host를 본다. 연령이 어떻게 되는지, 예방접종은 했는지, 기저질환 혹은 면역저하가 있는지 등을 파악하고 다음으로 병력 청취 및 신체 검사로 "폐렴이 있겠다", "UTI가 의심된다" 하는 임상 진단을 내린다. 그 후 이 아이에게 이 감염을 일으키는 병원체는 무엇일까 고민한 후 경험적 항생제를 사용하게 된다.
+그러다가 배양 결과가 나오면(원인균이 확인되면) 범위를 좁혀 항생제를 사용한다.
+같은 발열이라도 아이의 나이, 기저질환, 겉으로 보이는 상태에 따라 판단이 달라지는 것이 중요하며, sepsis에서는 organ dysfunction이 있는지도 봐야 한다.
+Part 1. Fever without a focus (FWF): 0–90 days
+1) Case 1 : a 21-day-old with a fever
+생후 21일 여아, 응급실 내원 3시간 전 발열, 만삭아, 산전/산후 특이병력 없음.
+Alert, well looking appearance, oral intake는 mild decreased.
+BT 38.4°C(rectal), HR 165, RR 44, SpO2 99%, 동반 증상·신체검진 특이소견 없음.
+Q. Lumbar puncture(CSF) 필요? IV antibiotics 필요?
+cf) 각 파트마다 case를 제시하며 각 case마다 세부 처치를 해야 할지 저희에게 QR코드로 답안을 제출하도록 하셨습니다. 질문에 대한 답안은 케이스마다 가장 마지막에 알려주셨습니다.
+2) FWF 정의, SBI 빈도, 원인균
+(1) Fever without a focus: definition
+FWF(= without localizing signs): 병력과 진찰 후에도 다른 증상·징후가 없는 38.0°C 이상의 발열이 7일 미만 지속되는 발열
+serious bacterial infection과 가벼운 viral illness가 똑같아 보일 수 있어서 중요함.
+연령군: 3개월 미만(0–28 days, 29–90 days), 3–36 months
+FUO(fever of unknown origin)와 구분: 원인을 못 찾은 채 7일 이상 지속되는 발열
+(2) FWF 0–60 days: how common is serious infection?
+겉보기 상태가 좋은 febrile infant에서는 viral illness가 훨씬 흔함.
+SBI 7–13%: UTI(5–13%) > bacteremia 1–2% > bacterial meningitis 0.2–0.5%
+(3) Etiology: leading organisms
+Gram-negative: E. coli(m/c; 주로 UTI, ampicillin 내성 흔함), 드물게 Klebsiella, N. meningitidis
+Gram-positive: GBS, 드물게 Listeria, Enterococcus, S. pneumoniae, S. aureus
+Virus: HSV(febrile neonate의 0.2–0.3%)는 드물지만 치명적 → 생후 28일 이내에 꼭 생각
+26pf) GBS의 학명은 Streptococcus agalactiae이다. GBS는 분만 과정에서 주로 산모로부터 전파되고 어린 영아에서 bacteremia와 meningitis의 주요 원인균이다. Listeria와 Enterococcus는 cephalosporin이 잘 듣지 않는다는 특징이 있다.
+3) Evaluation and management: appearance first, then age 26Pま
+Look first: toxic-appearing infant → blood, urine, CSF culture, IV antibiotics, admit 26Pま
+≤28 days(highest risk, 아파도 멀쩡해 보일 수 있음): blood culture, UA/urine culture, CSF analysis/culture(± EV, HSV PCR), IV antibiotics, admit 26Pま
+29 days–3 months: blood culture, UA/urine culture, inflammatory markers → low risk(UA·marker 정상)면 lumbar puncture·antibiotics 없이 24–36시간 내 f/u
+26pf) 생후 90일 이내 아이가 열이 나서 오면 일단 아이 얼굴을 봄.
+1. 끙끙거리고 평소보다 많이 처져 있으면, 국소 증상이 없어도 나이와 관계없이 full workup + IV antibiotics + 입원
+2. 아이가 좋아 보이면 그때 나이를 확인하는데, 나이 자체가 굉장히 중요한 위험인자이다. 어릴수록 중증 감염 가능성이 높고 겉모습만으로 구별하기 어려워진다. 그래서 나이를 확인했더니
+생후 28일 이내라면 잘 먹고 멀쩡해 보여도 고위험군이기에 full workup + IV antibiotics + 입원
+cf) full workup: blood, urine, CSF culture를 전부 시행하는 것
+26pf) 홍창의 소아과학 기준으로는 3개월(90일)까지, Nelson 22판 기준으로는 60일이다. 국시는 홍창의 소아과학 기준으로 출제되기에 우리는 3개월(90일) 기준으로 공부하면 된다.
+생후 22–28일 중 저위험 기준을 모두 만족하면 입원 관찰을 전제로 LP를 생략할 수 있다는 예외도 있으나 수업에서는 28일을 기준으로 나눌 것이며 이렇게 혼란스러운 경계 연령은 아마 시험에 내지 않을 것이다.
+4) FWF 29–90 days: low-risk criteria
+Low risk = history, physical examination, laboratory studies 모두에서 특별한 이상 소견 X
+cf) 강의안 슬라이드에는 전부 60일로 나와있는데, 모두 90일로 수정하라고 말씀하셨습니다.
+5) FWF 0–90 days: empiric antibiotics 26Pま
+0–28 days: ampicillin + aminoglycoside(gentamicin), 또는 ampicillin + cefotaxime 26Pま
+29–90 days: 3세대 cephalosporin(ceftriaxone) 단독 가능. UTI + marker 정상이면 oral antibiotics, 귀가, 12–24시간 내 f/u
+toxic-appearing 또는 meningitis 의심(CSF Gram stain 양성, pleocytosis): vancomycin 추가
+신생아 HSV 의심: acyclovir 60mg/kg/day 추가
+26pf) ampicillin을 기본으로 하는 이유는 28일 이내에는 GBS가 중요하고 Listeria, Enterococcus도 고려해야 하기 때문이다. GBS에는 ampicillin이 가장 효과적이며, Listeria·Enterococcus는 cephalosporin만으로 치료하기 어렵기에 ampicillin을 메인으로 처방한다. 여기에 E. coli 같은 gram-negative를 위해 gentamicin을 함께 쓰기도 한다.
+만약 CSF에서 WBC가 증가해 meningitis가 의심된다면 ampicillin + cefotaxime으로 치료한다. gentamicin은 CSF로 잘 들어가지 못하는 특징이 있기 때문이다.
+아이가 28일이 지나면 Listeria 가능성이 낮아지기에 3세대 ceftriaxone 단독으로 치료한다.
+6) Neonatal HSV infection
+Timing - disseminated: days 5–12, CNS disease: days 16–19
+의심: seizures, vesicles, 산모의 primary infection, ill appearance, apnea, hypothermia, ALT 상승·liver failure
+Test: HSV PCR via surface swab, blood and CSF
+disseminated disease mortality: 27–31%, CNS disease 후 1년에 정상 발달: 31%
+26pf) 신생아에서 피부 수포, 경련, 산모가 분만 무렵 HSV 감염 병력이 있으면 acyclovir 추가를 생각해야 한다. 뚜렷한 원인 없이 ALT가 크게 오른 경우도 단서가 될 수 있다.
+신생아 HSV는 성인 입술에 물집 생기는 정도로 생각하면 안 된다. 사망이나 발달 후유증 위험이 매우 크다.
+<Case 1 해설>
+Both Yes: full sepsis workup, Day 21은 ≤28 days이므로 멀쩡해 보여도 바뀌지 않음
+Blood, urine, CSF culture + IV ampicillin + aminoglycoside + admit(입원)
+26pf) 해당 여아는 생후 21일, 28일 이내이므로 혈액·소변·CSF 검사를 하고 입원시켜 ampicillin과 gentamicin을 정맥으로 투여해야 한다.
+Part 2. Fever without a focus: after 3 months (especially 3–36 months)
+1) Case 2 : a 9-month-old with a fever
+생후 9개월 남아, 내원 1일 전 발열, febrile UTI 1회 과거력, Hib·PCV 포함 예방접종 완료.
+Alert, well looking appearance, BT 39.6°C, HR 150, RR 32, SpO2 99%. 콧물·기침·설사 없음, 신체검진 특이소견 없음.
+Q. CSF tapping 필요? UA, urine culture 필요?
+2) FWF after 3 months: what changes
+대부분 benign viral illness, 어린 영아와 달리 증상·징후로 진단이 나오는 경우가 많음, 검사는 routine이 아님(불확실하거나 critically ill일 때)
+Occult infection을 찾을 것: UTI(2–24개월에서 5–10%), bacteremia(<1%)
+원인: viral(여름 enterovirus, 겨울 RSV·influenza), focal bacterial(otitis media, strep pharyngitis, pneumonia, 피부·연조직, 뼈·관절), occult bacterial, invasive bacterial(sepsis, meningitis; 아파 보임)
+26pf) 3개월이 지나면 발열과 함께 병소를 짐작할 만한 증상이 좀 더 잘 나타난다. 대부분 저절로 좋아지는 바이러스 질환이고, 여름엔 enterovirus, 겨울엔 RSV/influenza가 열만으로 시작하기도 한다.
+그래서 90일 미만 영아처럼 일률적으로 검사하지 않고, 진찰로도 드러나지 않는 occult infection을 누구에게서 찾아야 할지 판단해야 한다.
+3) FWF after 3 months: history and exam give the diagnosis
+First: appearance, vital signs. ill-looking, tachycardia, hypotension → invasive bacterial infection 평가
+History: 어떻게 쟀는지, 얼마나 높았는지, 며칠 동안 / prolonged fever → Kawasaki disease, occult infection, inflammation, malignancy / weight loss·night sweats → leukemia, lymphoma, TB / daycare, travel, sick contacts
+Exam: neck stiffness → meningitis / palatal petechiae → strep pharyngitis / skin petechiae → meningococcus / RLQ → appendicitis, suprapubic → cystitis / bone tenderness, 관절 부종, limp → bone·joint infection
+26pf) 그래도 가장 먼저 보는 건 전신 상태와 활력징후이다. 많이 아파 보이면 혈액검사를 하고, 나이와 진찰에 따라 소변, CSF까지 평가한다. 만약 sepsis 의심 시 IV antibiotics와 수액을 준다. 아이가 5일 이상 열이 지속되면 Kawasaki disease도 생각해야 한다.
+아이에게 점상출혈이 보인다면 위치를 잘 봐야 한다. pharynx나 구강 내 발적일 경우에는 streptococcal pharyngitis를 의심하며 피부 + 열이 난다면 수막구균 침습성 감염을 생각한다.
+RLQ tenderness일 경우엔 appendicitis, bone에 이상 소견 시 bone/joint infection을 고려한다.
+4) Occult bacteremia, occult UTI, stepwise approach
+(1) Occult bacteremia: immunized and well, no routine blood culture
+Hib, S.pneumoniae 백신 도입 전 ≤5% → 현재 접종 완료, well-appearing febrile child에서 <1%
+Fully immunized: well child의 FWF에서 routine blood culture X 26Pま
+Unimmunized, <2 years: blood culture 실시, WBC ≥15,000, ANC ≥10,000, PCT >0.5 ng/mL이면 ceftriaxone
+Hib, N. meningitidis bacteremia는 빠르게 invasive로 진행 → can turn invasive fast
+26pf) 접종을 마치고 전신 상태가 좋으면 발열만으로 CBC나 혈액 배양을 일률적으로 하지 않는다. 반대로 보호자가 접종을 원하지 않아 백신을 안 맞은 아이도 있으니 FWF 환자에서 접종력을 꼭 확인해야 한다. 참고로 Hib 혹은 N. meningitidis 균혈증 시 아침에 멀쩡해 보이던 아이가 저녁에는 중환자실에 갈 정도로 악화될 수 있다.
+(2) Occult UTI
+2–24개월 FWF의 5–10%가 UTI
+Risk factors: age <12 months, temperature ≥39°C, prior UTI 26Pま
+2세 미만 + 발열 원인 없음 → UA, urine culture 고려
+Bag urine은 screening, catheter specimen으로 확진
+(3) FWF after 3 months: stepwise approach
+3개월 이후의 영아 FWF 환자에서 각 경우마다 어떠한 접근을 해야 하는지 전부 읽으셨습니다.
+<Case 2 해설>
+Test the urine: UTI risk factors(<12 months, ≥39°C, prior UTI)
+Fully immunized and well: occult bacteremia <1% → routine CBC, blood culture 하지 않음
+26pf) 해당 아이는 9개월, 39.6°C, UTI 과거력까지 세 가지 risk factor가 모두 있다. 그러므로 UA와 urine culture을 실시해야 한다. 하지만 예방접종을 마쳤고 전신 상태도 괜찮으니 CSF tapping을 할 필요는 없다.
+Part 3. Fever with neutropenia (children on chemotherapy)
+1) Case 3 : a 5-year-old on chemotherapy with a fever
+5세 남아, ALL, 관해유도(induction) day 15, CVC 있음, 내원 2시간 전 발열
+Alert, mildly ill looking, BT 38.7°C, HR 130, BP 98/60, RR 24, SpO2 98%, WBC 400/mm³, ANC 50/mm³
+경미한 구강 점막염 외 특이소견 없음, CVC 삽입부 깨끗함
+Q. CSF tapping 필요? IV antibiotics 필요?
+2) Fever with neutropenia: why it is an emergency
+정의(항암 치료 또는 조혈모세포 이식 후): fever ≥38.3°C (또는 ≥38.0°C 1시간 이상) + ANC <500/mm³ 또는 500 미만으로 떨어질 것으로 예상
+호중구가 적어 염증반응이 적음 → focus가 없는 경우가 많고 열이 유일한 징후일 수 있음
+→ treat the fever
+ANC가 낮을수록(<100), 기간이 길수록 위험 증가
+leukemia 소아의 약 20%에서 bacteremia
+Etiology: gram-positive 42.1%(m/c), CoNS
+→ S. aureus & S. pneumoniae는 fulminant 가능
+→ gram-negative 34.3%(P. aeruginosa, E. coli, Klebsiella; 생명을 위협 → 항상 커버)
+26pf) 원래 감염이 생기면 그 부위로 호중구가 모여 염증반응이 나타나는데, neutropenia인 아이는 호중구가 거의 없다. 그래서 균이 들어와도 국소 염증 소견이 뚜렷하지 않아 열이 유일한 증상일 수 있다.
+3) Fever with neutropenia: what to check
+1. P/E 먼저: 입안, 폐, 회음부·항문, 피부, catheter site
+2. 항생제 전 blood culture: CVC의 모든 port + peripheral vein, 열이 지속되면 반복 26Pま
+3. UA, UCx(clean-catch sample 가능 시)
+4. CBC, creatinine, BUN, liver enzyme
+5. 증상에 따라 호흡기 바이러스, 대변, 피부 병변 배양
+6. Chest X-ray는 호흡기 징후가 있을 때만
+4) Fever with neutropenia: urine tests
+Clean-catch midstream 검체를 받을 수 있으면 UA, UCx 고려
+Neutropenia에서는 UTI가 증상 없이 올 수 있음(호중구가 감소해 있기에)
+empiric antibiotics가 놓친 UTI도 대개 치료함
+소변을 받으려고 항생제를 늦추면 안 됨
+5) Fever with neutropenia: empiric antibiotics
+Cultures, then antibiotics fast (불안정하면 1시간 이내)
+→ high risk이면서 stable한 경우에는 녹농균을 커버하기 위해 cefepime 혹은 piperacillin-tazobactam을 준다. carbapenem도 가능하지만, 다제내성 관련 문제가 있기에 unstable 환자에게 사용하기 위해서 reserve하도록 한다. 26Pま
+→ 만약 아이가 vital sign이 unstable하거나 내성균이 확인된 아이의 경우에는 vancomycin 추가를 고려해야 한다.
+→ 2-3일 정도가 지나면 blood culture 등 아이의 clinical symptom이 호전되는지 평가할 수 있는 충분한 시간이 지난 것이므로 이때 재평가를 실시한다. 만약 unstable한 것이 더 오래 지속된다면 fungus까지 커버 가능한 broad한 약을 고려해야 한다.
+<Case 3 해설>
+High risk: ALL induction, ANC <100 → cultures, then antibiotics fast
+모든 CVC lumen + peripheral vein에서 BCx, 가능하면 UA·UCx → 입원, cefepime 또는 piperacillin-tazobactam 단독. 안정적이므로 vancomycin·aminoglycoside는 불필요
+26pf) chemotherapy를 하던 와중에 neutropenia가 온 아이니까 blood culture 및 UA를 한 후 cefepime이나 piperacillin-tazobactam같은 항생제를 사용한다.
+Part 4. Neonatal sepsis (early- vs late-onset)
+1) Case 4 : a 10-day-old preterm infant in the NICU
+생후 10일 여아, 재태 29주, 1,250g
+NICU 입원 중 PICC로 TPN, 6시간 전부터 처짐, 무호흡 증가
+Lethargic, ill looking, BT 36.1°C(발열 X), HR 182, RR 64, SpO2 90%, CRT 3초.
+수유 불내성(위 잔류량 증가), 복부 팽만 없음, PICC 삽입부 발적 없음
+Q. CSF tapping 필요? IV antibiotics 필요?
+26pf) 열이 없으며, 하나하나 보면 애매할 수 있지만 전부 정상이라고 하기도 어려운 아이이다.
+2) Sepsis 정의, 임상양상
+(1) What is sepsis in children?
+Sepsis: suspected infection + potentially life-threatening organ dysfunction 26Pま
+Bacteremia: 혈액에서 세균이 확인된 것(배양 결과), organ dysfunction 없이도 가능, Fever alone은 organ dysfunction X
+Neonatal sepsis(0–28일, NICU·미숙아 포함): 단일 합의된 정의 X, 보통 감염 징후 + 무균 부위(혈액, CSF) 배양 양성
+Phoenix sepsis(≥37주, 출생 입원 이후, 18세까지): suspected infection + organ dysfunction
+26pf) 혈액배양에서 균이 자라도 organ dysfunction이 없다면 bacteremia만 있을 수 있다. 감염이 있다는 것만으로 sepsis라고 하지 않으며, 반드시 organ dysfunction이 동반되어야 한다.
+(2) "FWF in neonate" vs "neonatal sepsis"
+FWF(0–28일): 집에서 온 febrile infant(term infant), 출발점은 fever, 핵심 질문은 LP·antibiotics·입원 여부
+Neonatal sepsis: 감염된 모든 신생아(term·preterm, 집·NICU), 출발점은 infection(약 50%만 fever), 핵심 질문은 early/late-onset과 원인균·항생제
+(3) Neonatal sepsis: clinical manifestations
+General: fever 또는 hypothermia, 체온 불안정, poor feeding, "not doing well"
+Respiratory: apnea, tachypnea, retractions, grunting, cyanosis
+CV: pallor, mottling, tachy·bradycardia, hypotension
+CNS: irritability, lethargy, hypotonia, seizures, full fontanel
+GI: 복부 팽만, 구토, 설사, hepatomegaly
+Hematologic: jaundice, petechiae, purpura, bleeding / Renal: oliguria
+→ 감염된 신생아의 약 50%만 >37.8°C, 징후가 미묘하고 비특이적이므로 열이 없다고 sepsis를
+배제할 수 없음 26Pま
+26pf) neonatal sepsis인 아이의 경우에는 오히려 저체온이거나, 먹는 양이 줄고 처지기도 한다. 무호흡, 호흡곤란, 빈맥, 저혈압을 보이거나 심하게 보채거나 수유를 못 견딜 수도 있다. 또한 황달, 점상출혈, 소변량 감소도 단서가 될 수 있다. 이렇게 비특이적인 변화만 있어도 sepsis를 의심해야 한다.
+3) Neonatal sepsis: early-onset vs late-onset 26Pま
+EOS: 생후 72시간(3일) 이내, 산모에게서(상행 감염 또는 산도), GBS(term)랑 E. coli(preterm), bacteremia를 보이며 호흡곤란(pneumonia), apnea, shock, 대부분 24시간 이내
+→ 치료 by ampicillin + aminoglycoside(gentamicin) 26Pま
+LOS: 72시간 이후, 집에서 온 경우: E.coli, GBS / NICU: CoNS, S. aureus, gram-negative(E. coli, Klebsiella), Candida, bacteremia가 주로 보이나 meningitis와 국소 감염(UTI, 뼈, 관절)이 더 흔함
+→ 집에서 온 경우 FWF 28일 이내와 같음(ampicillin 기반)
+→ NICU는 vancomycin + aminoglycoside(또는 cefotaxime)
+GBS disease의 early-onset은 생후 첫 7일(0–6일)로 정의 (↔neonatal sepsis의 EOS: 3일)
+4) GBS vs E. coli, intrapartum prophylaxis, 위험인자
+(1) Neonatal sepsis: sources of infection
+EOS(72시간 이내): in utero(transplacental; Listeria, syphilis), ascending infection(PROM 지속, chorioamnionitis), 분만 시 산도(GBS, E. coli 집락·흡인) 등
+LOS(72시간 이후): hands(의료진, 엄마, 가족), devices·surfaces(catheter, tube), breast milk, community(HIV, CMV) 등
+Late-onset GBS는 vertical(엄마)·horizontal(신생아실, 가족, 의료진) 둘 다 가능
+(2) Neonatal sepsis: GBS vs E. coli
+26pf) GBS(S. agalactiae)는 그람양성알균으로, term EOS의 주요 원인균이다. 산모에서 약 30% 정도가 보균자로 비뇨생식기나 위장관에 집락하고 있다. 만약 분만 중 예방적 항생제 치료를 하지 않는다면 그 아기의 1–2%에서 EOS를 보일 수 있다. 그래서 산모의 분만 전 검사 및 예방적 항생제 치료가 매우 중요하다고 할 수 있다. GBS의 prophylaxis에선 ampicillin이 drug of choice이다. 26Pま
+E. coli의 경우에는 그람음성간균으로, preterm EOS의 주요 원인균이다. 산모 혹은 주변 환경과의 접촉에 의하여 감염이 일어나는, GBS와 쌍벽을 이루는 균이다. GBS가 incidence가 좀 낮아진 것에 비해, E. coli는 아직도 주요한 원인균이라고 할 수 있다. 또한 아직 prophylaxis가 없기에 화두가 되는 균이다.
+(3) GBS disease: intrapartum prophylaxis
+EOS GBS: 1.7 → 0.19 per 1,000 live births(미국, IAP 전후)
+LOS GBS: 0.3–0.4 per 1,000, IAP로 변화 없음
+임신 36 0/7–37 6/7주에 universal vaginal-rectal screening
+분만 ≥4시간 전 intrapartum penicillin
+Ill-appearing newborn은 산모 screening 결과와 관계없이 empiric antibiotics
+26pf) 산모의 출생 전에 스크리닝 검사를 진행하여 양성이 나온 경우 penicillin을 투여하는 예방적 치료가 GBS disease에서 매우 드라마틱한 효과를 불러일으켰다. 이렇게 해서 EOS가 크게 줄었다.
+(4) Neonatal sepsis: risk factors
+26pf) neonatal sepsis의 증상을 보이는 아이에게는 risk factor가 중요하다. 가장 먼저 아이가 미숙아인지 확인해야 한다. 또한 산모에서 양막 파수 후 출생까지 18시간 이상 지속, 즉 상행 감염이 일어나 아이가 균에 노출될 위험이 커질 정도로 파수 상태가 오래 지속되었는지 확인해야 한다.
+산모가 분만 무렵 열이 동반되었거나, 융모양막염이 의심되는 경우에도 위험이 증가할 수 있다. 이런 위험인자가 있는 아이라면 뚜렷한 증상 전부터 경험적 항생제를 투여하고 경과를 보는 경우도 있다.
+5) Neonatal sepsis: empiric antibiotics
+Early-onset: ampicillin + aminoglycoside (GBS, E. coli + Listeria, Enterococcus)
+집에서 온 late-onset: FWF ≤28일과 같음
+→ meningitis 혹은 내성 E. coli 우려 시 ampicillin + cefotaxime
+NICU late-onset: vancomycin + aminoglycoside
+→ meningitis 의심 시 cephalosporin 추가
+HSV 의심: acyclovir 60mg/kg/day
+신생아에서 ceftriaxone은 피함: IV calcium과 침전, albumin에서 bilirubin을 밀어냄
+1시간 이내 시작, 빨리 쓰면 쓸수록 좋음
+세 가지 상황을 구분 26Pま
+1) EOS → ampicillin + aminoglycoside
+2) LOS(from home) → 28일 이내 FWF와 동일
+3) LOS(from NICU) → S.aureu 등을 고려하여 vancomycin + aminoglycoside
+<Summary: where FWF and neonatal sepsis overlap>
+26pf) 두 부분이 겹치지만 출발점이 다르다. FWF에서는 열이 있으면서 병소가 없는 아이를 봤고, neonatal sepsis에선 열이 없어도 숨이 가빠지고 처지거나 수유가 잘 안 되는 신생아를 봤다. 또한 미숙아인지, NICU에 입원해 있는지도 함께 고려하여 항생제 선택에 영향을 미친다.
+<Case 4 해설>
+Late-onset sepsis(NICU): 열이 없어도 됨(apnea, lethargy, poor feeding, low temperature)
+W/U: blood culture(PICC + peripheral), catheter urine culture, 안정되면 CSF
+Antibiotics: vancomycin + aminoglycoside(gentamicin, amikacin 등)
+26pf) CSF 검사도 필요하지만 이 정도 미숙아가 불안정할 때는 당장 시행하기 어렵다.
+안정되면 lumbar puncture를 하고, 그동안 항생제 투여를 늦추지 않는다.
+Part 5. Sepsis and septic shock
+1) Case 5 : a 2-year-old with influenza
+Influenza A인지 3일째, 갑자기 sleepy, GCS 12로 정상, HR 178, BP 82/44(MAP 57), high flow에서 SpO2 92%(FiO2 0.40), Lactate 5.4, platelets 84,000, INR 1.2 등
+Q: Sepsis인가? Septic shock인가?
+26pf) 감염이 있는 상황(influenza A)에서 organ dysfunction을 보이는지가 문제다. 산소를 주는데도 산소포화도가 낮고 혈소판도 감소되어 있다. 그러므로 sepsis라고 할 수 있는데 그렇다면 septic shock에 해당하는지는 무엇으로 판단할까?
+2) Sepsis definitions: 2005 vs Phoenix 2024 26Pま
+26pf) 2005 consensus에서 SIRS(체온 이상, WBC 수 이상, 빈맥, 빈호흡 중에서 2가지 이상; 하나는 체온 또는 WBC)를 정의했다. 또한 SIRS가 있으면서 infection이 동반되었을 때를 sepsis라고 정의하였다. 하지만 2024년 Phoenix criteria에서 SIRS라는 용어를 더 이상 사용하지 않게 되며 sepsis의 정의는 suspected infection + Phoenix score ≥2로 바뀌었다.
+septic shock의 경우에는 sepsis + ≥1 cardiovascular point이 있는 경우로 정의하였다.
+<Sepsis definition: Phoenix criteria (2024)> 26Pま
+4개 영역: respiratory(0–3), cardiovascular(0–6), coagulation(0–2), neurologic(0–2)
+Sepsis = suspected infection + Phoenix score ≥2 26Pま
+Septic shock = sepsis + cardiovascular ≥1점 26Pま
+26pf) 각각 어떤 수치에서 1·2·3점이 되는지 외울 필요는 없고 호흡기, 심혈관, 혈액응고, 신경계 네 영역을 본다는 것만 이해하면 된다.
+3) Sepsis in children vs adults
+소아 sepsis(Phoenix): 4개 장기(앞서 확인한)
+↔ 성인 sepsis(Sepsis-3; SOFA ≥2): 6개 장기(간 bilirubin, 신장 creatinine·소변량 추가)
+소아 septic shock: sepsis + vasoactive drug, lactate ≥5mmol/L, low MAP for age 중 하나
+↔ 성인: 충분한 수액 후에도 MAP ≥65 유지에 vasopressor 필요 + lactate >2 (둘 다)
+→ Hypotension은 소아에서 필수 X: tachycardia와 vasoconstriction으로 혈압을 유지하므로 저혈압은 decompensated shock(이미 쇼크가 상당히 진행된) 26Pま
+<Case 5 해설: septic shock without hypotension>
+Respiratory 1점: SpO2/FiO2 = 92/0.40 = 230 (<292, 호흡 보조 중)
+Cardiovascular 1점: MAP 57은 2–5세 정상(>44), lactate 5.4(5–10.9)로 1점
+Coagulation 1점: platelets 84,000(<100k), INR 1.2 정상
+Neurologic 0점: GCS 12, 동공 반응 있음
+- 총 3점 → sepsis, cardiovascular 1점 → septic shock
+→ 그러므로 해당 아이는 sepsis이면서 septic shock
+4) Sepsis: what to check
+Bedside: HR, RR, 체온, SpO2·FiO2, BP(연령별 MAP), CRT, 소변량, 의식(GCS, 동공)
+Lab: 항생제 전 blood culture, 첫 평가 때 lactate(≥5면 Phoenix 1점), CBC·platelets, INR·D-dimer·fibrinogen, blood gas, glucose, electrolytes
+→ CRP, PCT는 진단을 돕지만 정의는 X
+5) Septic shock: the first hour (SSC 2026)
+Suspected septic shock(cardiovascular involve O): 1시간 이내 antibiotics 26Pま
+probable sepsis, shock은 X: 신속 평가 후 3시간 이내 26Pま
+Lactate 측정, 지연이 없으면 blood culture 먼저
+Fluids: balanced crystalloid 10–20mL/kg씩, bolus마다 재평가
+ICU가 없고 저혈압도 없으면 fluid bolus X
+Vasoactives: epinephrine 또는 norepinephrine, 말초로 시작
+<Why antibiotics within 1 hour?>
+26pf) 빨리 주면 줄수록 사망률이 낮아지기 때문에 항생제를 빠르게 투여하는 것이 중요하다. 하지만 항생제를 빨리 주는 것뿐만이 아니라 혈액 배양이나 다른 적절한 검사를 같이 하면서 항생제를 주는 것이 훨씬 더 효과적으로 사망률을 낮출 수 있다.
+6) Sepsis: empiric antibiotics
+≤28 days: ampicillin + aminoglycoside 또는 ampicillin + cefotaxime
+지역사회에서 온 큰 아이: ceftriaxone(3세대 cephalosporin)
+Vancomycin 추가: shock, meningitis 의심, S. aureus 위험(예: influenza 후)
+toxic shock: clindamycin 추가
+면역저하·다제내성 위험: broad한 antibiotics가 필요
+이후 균에 맞춰 narrow, 배양 음성이면 중단
+6. 결론
+1) 함께 생각해 볼 문제
+Q1. 건강한 생후 45일, 발열, 상태 양호, UA 정상, PCT·CRP·ANC 저위험, 추가 W/U? 항생제?
+26pf) 생후 3개월 미만인 아이이지만 30일 이후의 아이이며, 기본 배양을 포함한 평가에서 결과가 양호하므로 추가 W/U X. LP와 경험적 항생제 없이 24–36시간 내 재확인
+Q2. ALL 유지요법 중인 5세, port 있음, 발열, 상태 양호, ANC 200, 항생제 전 필요한 W/U?
+26pf) fever with neutropenia인 아이다. 항생제 전 CVC의 모든 port + peripheral vein의 blood culture 시행, 가능하면 UA·소변배양, 이때 소변 때문에 늦추지 말고 녹농균 커버 항생제 신속 투여
+Q3. 생후 2일 만삭아, 발열 X(36.2°C), lethargic(처짐), 잘 먹지 않음
+26pf) 열은 없는 아이지만 일단 처지고, 잘 먹지 않기에 sepsis를 의심해야 한다. 72시간 이내이므로 EOS를 의심하여 맞춤 항생제를 투여해야 한다.
+2) Take-home messages
+3) Summary: empiric antibiotics
+Take home messages와 summary는 따로 언급하지 않으셨습니다.

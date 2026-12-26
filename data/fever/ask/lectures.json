@@ -26,5 +26,33 @@
   "prof": "최우영",
   "ver": "검안",
   "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "소아 무병소 발열 및 패혈증",
+  "prof": "김가희",
+  "ver": "초안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "발열과 류마티스질환",
+  "prof": "김윤성",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "발열과 흔한 감염증의 항생제 요법",
+  "prof": "김동민",
+  "ver": "초안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "발열의 인문학",
+  "prof": "김윤신",
+  "ver": "초안",
+  "file": "lec08.txt"
  }
 ]
