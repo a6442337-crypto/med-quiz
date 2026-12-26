@@ -3,6 +3,7 @@
  "verified": true,
  "level": "검안",
  "years": [
+  2026,
   2025,
   2023,
   2022,
@@ -12,5 +13,5 @@
  "missing_years": [
   2024
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-26"
 }
