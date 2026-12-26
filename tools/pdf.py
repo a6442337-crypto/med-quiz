@@ -16,6 +16,7 @@ MODE = {'repeat': '반복 출제', 'minor': '소폭 변형', 'major': '대폭 �
 LV = {'minor': '소폭', 'major': '대폭'}
 e = html.escape
 BIG = set()
+FIT = {}  # 문항 번호 → 그림 줄이는 단계(1~5). 한 쪽을 넘어 문제와 정답이 갈리는 문항만 one_page()가 채운다
 FINAL25 = False  # meta.final25 → 25 학습부가 최종 자료인 강의(올해 새 학습부가 나오지 않음)
 RESOLVED = False  # meta.answer_basis == '교과서' → 미검증 문항도 복원 답이 아니라 교과서로 다시 푼 답
 
@@ -39,6 +40,8 @@ def q_html(n, x, by_id, band=''):
         tags += f'<span class="tag {"k1" if x["vb"] in ("초안", "25학습부") else "k2"}">{"25 학습부" if x["vb"] == "25학습부" else "피드백 강의" if x["vb"] == "피드백" else x["vb"]} 검증</span>'
     big = ' big' if x['id'] in BIG else ''  # meta.pdf_big: 심전도 여러 장을 세로로 붙인 그림처럼 크게 실을 문항
     imgs = ''.join(f'<div class="img{big}"><img src="{(R / x["_slug"] / s).as_uri()}"></div>' for s in x.get('img', []))
+    if imgs:
+        imgs = f'<div class="imgs">{imgs}</div>'
     if x.get('t') == 's':  # 주관식: 선지 대신 답 쓰는 칸
         tags += '<span class="tag s">주관식</span>'
         opts = '<div class="blank">답: </div>'
@@ -74,9 +77,9 @@ def q_html(n, x, by_id, band=''):
     if x.get('v') and x.get('vn'):
         extra += f'<div class="lv">{"출제 형식" if x.get("pred") else "변형 내용"}: {e(x["vn"])}</div>'
     src = f'<div class="src">근거: {e(x["B"])}</div>' if x.get('B') else ''
-    return (f'<div class="q" id="q{n}">{band}<div class="qh"><b>{n}.</b>{tags}</div><div class="stem">{x["stem"]}</div>{imgs}'
+    return (f'<div class="q{f" fit f{FIT[n]}" if n in FIT else ""}" id="q{n}">{band}<div class="qh"><b>{n}.</b>{tags}</div><div class="stem">{x["stem"]}</div>{imgs}'
             f'{opts}<div class="ans"><div class="h">정답 {e(A)}</div>'
-            f'<div>{e(x["E"])}</div>{src}{extra}</div></div>')
+            f'<div>{e(x["E"])}</div>{src}{extra}<div id="z{n}"></div></div></div>')
 
 
 def render(slug):
@@ -145,12 +148,43 @@ def render(slug):
     return f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(out)}</body></html>'
 
 
+def one_page(slug):
+    """문제와 정답이 다른 쪽으로 갈리지 않게 한 문서. 그림을 세로로 쌓아 한 쪽을 넘는 문항은
+    그림을 옆으로 나란히 놓고, 그 문항 하나가 한 쪽에 들어갈 때까지 단계를 올려 줄인다."""
+    from weasyprint import HTML
+    FIT.clear()
+    base = str(R / slug)
+    for _ in range(3):
+        src = render(slug)
+        doc = HTML(string=src, base_url=base).render()
+        at = {}
+        for i, p in enumerate(doc.pages):
+            for k in p.anchors:
+                at.setdefault(k, i)  # 갈린 문항의 q 표시는 여러 쪽에 나오므로 첫 쪽을 쓴다
+        split = [int(k[1:]) for k in at if re.fullmatch(r'q\d+', k) and at.get('z' + k[1:]) != at[k]]
+        if not split:
+            break
+        head = src[:src.index('<body>') + 6]
+        for n in split:
+            q = src[src.index(f'<div class="q', src.rindex('<div class="q', 0, src.index(f'id="q{n}">'))):]
+            q = q[:q.index(f'<div id="z{n}"></div></div></div>')] + '</div></div>'
+            for lv in range(FIT.get(n, 0) + 1, 6):
+                FIT[n] = lv
+                one = re.sub(r'^<div class="q[^"]*"', f'<div class="q fit f{lv}"', q)
+                if len(HTML(string=head + one + '</body></html>', base_url=base).render().pages) == 1:
+                    break
+        print('한 쪽에 맞춘 문항:', {n: FIT[n] for n in split}, flush=True)
+    else:
+        print('아직 갈린 문항:', split)
+    return src, doc
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('slug'); ap.add_argument('--html')
     a = ap.parse_args()
-    doc = render(a.slug)
+    src, doc = one_page(a.slug)
     if a.html:
-        pathlib.Path(a.html).write_text(doc)
+        pathlib.Path(a.html).write_text(src)
     from weasyprint import HTML
     meta, _ = load_subject(a.slug)
     (R / a.slug).mkdir(exist_ok=True)
@@ -158,7 +192,7 @@ def main():
     # 먼저 임시 파일로 만들고, 한글 글꼴이 실제로 들어갔는지 확인한 뒤에만 기존 PDF를 바꾼다.
     # (글꼴이 없는 환경에서 만든 PDF는 한글이 □로 나온다 → 그런 PDF는 올리지 않는다)
     tmp = out.with_suffix('.tmp.pdf')
-    HTML(string=doc, base_url=str(R / a.slug)).write_pdf(tmp)
+    doc.write_pdf(tmp)
     font_cid.fix_pdf(tmp)  # 한글 글꼴 번호가 어긋난 환경이면 바로잡는다(Acrobat·Edge에서 한글이 사라지는 문제)
     fonts = set(re.findall(rb'/BaseFont\s*/([A-Za-z0-9+\-]+)', HTML(string='<style>' + (R / 'src/pdf.css').read_text() + '</style><p>한글 검사</p>').write_pdf(uncompressed_pdf=True)))
     if not any(b'Noto-Sans-CJK-KR' in f for f in fonts):
