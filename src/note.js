@@ -77,7 +77,7 @@
 <div class="stem">${q.stem || ''}</div>${(q.img || []).map(s => `<a class="im" href="${esc(s)}" target="_blank" rel="noopener" title="누르면 원래 크기로 보기"><img src="${esc(s)}" alt="문항 그림" loading="lazy"></a>`).join('')}
 ${isS ? '' : `<ol>${q.o.map((o, i) => `<li>${CIR[i]} ${esc(o)}</li>`).join('')}</ol>`}
 <details><summary>정답·해설 보기</summary>${isS ? `<div class="ex"><b>모범답</b> ${esc(q.A)}</div>` : `<ol class="ans">${q.o.map((o, i) => `<li class="${okA(q, i) ? 'ok' : ''}">${CIR[i]} ${esc(o)}${okA(q, i) ? ' ✓' : ''}</li>`).join('')}</ol>`}
-${q.E ? `<div class="ex">${esc(q.E)}</div>` : ''}</details>
+${q.E ? `<div class="ex">${esc(q.E)}</div>` : ''}${[...(q.cr || []).map(r => ['사진 출처: ' + r.t, r.u]), ...(q.orig || []).map(r => ['원본 사진 보기: ' + r.t, r.u])].map(([t, u]) => `<div class="ex"><a href="${esc(u)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">${esc(t)}</a></div>`).join('')}</details>
 ${x.memo ? `<div class="memo">${esc(x.memo)}</div>` : ''}
 <div class="lnk"><a href="${x.r.c.slug}/#note">${esc(x.r.c.name)} 마이노트에서 풀기 →</a></div></article>`;
   };

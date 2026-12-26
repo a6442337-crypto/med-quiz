@@ -77,6 +77,10 @@ def q_html(n, x, by_id, band=''):
     if x.get('v') and x.get('vn'):
         extra += f'<div class="lv">{"출제 형식" if x.get("pred") else "변형 내용"}: {e(x["vn"])}</div>'
     src = f'<div class="src">근거: {e(x["B"])}</div>' if x.get('B') else ''
+    for r in x.get('cr', []):  # 공개 자료 사진의 출처·라이선스
+        src += f'<div class="src">사진: <a href="{e(r["u"])}">{e(r["t"])}</a></div>'
+    if x.get('orig'):  # 학과 드라이브 원본(권한이 있는 계정만 열림)
+        src += '<div class="src">원본 사진(학과 드라이브): ' + ', '.join(f'<a href="{e(r["u"])}">{e(r["t"])}</a>' for r in x['orig']) + '</div>'
     return (f'<div class="q{f" fit f{FIT[n]}" if n in FIT else ""}" id="q{n}">{band}<div class="qh"><b>{n}.</b>{tags}</div><div class="stem">{x["stem"]}</div>{imgs}'
             f'{opts}<div class="ans"><div class="h">정답 {e(A)}</div>'
             f'<div>{e(x["E"])}</div>{src}{extra}<div id="z{n}"></div></div></div>')
