@@ -250,7 +250,7 @@ def build_subject(slug):
         sdata = json.dumps({'meta': {'name': meta['name'], 'ch': meta['ch'], 'exam': meta.get('exam')}, 'summary': summary}, ensure_ascii=False)
         (R / slug / 'summary-data.json').write_text(sdata)
         # 예전 주소(<slug>/summary.html)는 과목 페이지의 요약자료 탭으로 보낸다
-        sp.write_text('<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./#summary">'
+        sp.write_text('<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive,noimageindex"><meta http-equiv="refresh" content="0;url=./#summary">'
                       '<title>요약자료</title><script>location.replace("./#summary")</script></head><body><a href="./#summary">요약자료로 이동</a></body></html>\n')
     else:
         for f in (sp, R / slug / 'summary-data.json'):
