@@ -1,0 +1,163 @@
+[
+ {
+  "lec": 1,
+  "title": "임신초기관리",
+  "prof": "유현주",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "부인과개요",
+  "prof": "안태규",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "부인과 검사 및 자궁경부종양",
+  "prof": "안태규",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "산욕기와 신생아",
+  "prof": "최지현",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "일반부인과학 및 감염",
+  "prof": "허수민",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "생식생리",
+  "prof": "김수아",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "임신중기관리",
+  "prof": "유현주",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "가족계획 및 성폭행",
+  "prof": "허수민",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "생식기계 영상의학",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "임신말기관리",
+  "prof": "유현주",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "비정상자궁출혈",
+  "prof": "허수민",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "무월경·고프로락틴혈증",
+  "prof": "김수아",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "폐경",
+  "prof": "김수아",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "자궁경부암·난소암",
+  "prof": "안태규",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "남성불임·성기능장애",
+  "prof": "김민석",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "유방질환 1, 2",
+  "prof": "김유석",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "유방질환 3, 4",
+  "prof": "김유석",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "자궁내막증식증·내막암·임신성융모막질환",
+  "prof": "안태규",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "정상분만",
+  "prof": "최지현",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "임신중 내과질환",
+  "prof": "유현주",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "난산",
+  "prof": "최지현",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "불임",
+  "prof": "김수아",
+  "ver": "검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "유방성형",
+  "prof": "천지선",
+  "ver": "검안",
+  "file": "lec23.txt"
+ }
+]
