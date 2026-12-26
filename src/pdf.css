@@ -17,7 +17,7 @@ ul.notes li { margin: 0 0 3mm; } ul.notes li::before { content: '• '; }
 section.ch { page-break-before: always; }
 h2 { color: #1d3c6e; font-size: 16pt; margin: 0; padding-bottom: 2pt; border-bottom: 1.6pt solid #1d3c6e; }
 .chsub { font-size: 8.8pt; color: #666; margin: 2pt 0 4mm; }
-/* 문항(번호·지문·그림·선지·정답 상자)을 한 페이지에 둔다. 한 페이지보다 긴 문항만 어쩔 수 없이 나뉜다 */
+/* 문항(번호·지문·그림·선지·정답 상자)을 한 페이지에 둔다. 한 페이지보다 긴 문항은 tools/pdf.py가 .fit f1~f5를 붙여 그림을 나란히 놓고 줄인다 */
 .q { margin: 0 0 4mm; break-inside: avoid; page-break-inside: avoid; }
 .band, .qh { break-after: avoid; page-break-after: avoid; }
 .qh { margin-bottom: 1pt; } .qh b { font-size: 10.5pt; margin-right: 3pt; }
@@ -32,6 +32,11 @@ ol.opts li { margin: 0.6pt 0; } ol.opts li span.c { display: inline-block; width
 .ans .note { color: #c0392b; font-size: 8.5pt; } .ans .lv { color: #7a4bb3; font-size: 8.5pt; }
 .img { text-align: center; margin: 2pt 0; } .img img { max-width: 70%; max-height: 62mm; }
 .img.big img { max-width: 88%; max-height: 106mm; }
+.q.fit .imgs { text-align: center; }
+.q.fit .img { display: inline-block; margin: 1pt; vertical-align: middle; }
+.q.f1 .img img { max-width: 86mm; max-height: 62mm; } .q.f2 .img img { max-width: 86mm; max-height: 50mm; }
+.q.f3 .img img { max-width: 58mm; max-height: 42mm; } .q.f4 .img img { max-width: 58mm; max-height: 33mm; }
+.q.f5 .img img { max-width: 58mm; max-height: 26mm; }
 .lab { display: block; background: #f6f7f9; border: 0.6pt solid #e3e6ee; padding: 3pt 7pt; margin: 2pt 0; font-size: 9pt; }
 .lab span { display: inline-block; width: 48%; }
 table.dt { border-collapse: collapse; margin: 3pt auto; font-size: 8.6pt; }
