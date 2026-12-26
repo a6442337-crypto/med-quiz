@@ -1,6 +1,18 @@
 {
  "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
  "q": {
+  "26-58": {
+   "r": [
+    "na-mycosis-ntm#공통 진단 · 약"
+   ],
+   "n": "- Trichophyton indotineae: 인도에서 퍼진 내성 피부사상균(26년 새 내용), 증상이 심하고 우리나라에서도 늘고 있음\n- SQLE(스쿠알렌 에폭시다아제) 유전자 변이 → terbinafine이 듣지 않음",
+   "nb": "26 학습부 01번 · 피부진균증, 미코박테리움질환 (SQLE 변이는 문항 발문)"
+  },
+  "26-59": {
+   "r": [
+    "na-mycosis-ntm#손발톱백선"
+   ]
+  },
   "25-65": {
    "r": [
     "na-mycosis-ntm#몸백선"
@@ -74,6 +86,27 @@
    "r": [
     "na-mycosis-ntm#두부백선",
     "na-mycosis-ntm#칸디다 간찰진"
+   ]
+  },
+  "26-55": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "na-eczema-drug-urticaria#SJS · TEN",
+    "na-eczema-drug-urticaria#약물발진"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "26-60": {
+   "r": [
+    "na-eczema-drug-urticaria#알레르기접촉피부염"
    ]
   },
   "25-63": {
@@ -181,6 +214,11 @@
     "na-eczema-drug-urticaria#다형홍반"
    ]
   },
+  "26-62": {
+   "r": [
+    "na-hair-nail-systemic#원형탈모"
+   ]
+  },
   "25-78": {
    "r": [
     "na-hair-nail-systemic#원형탈모"
@@ -215,6 +253,17 @@
   "20-27": {
    "r": [
     "choi-adnexa-treatment#보통 여드름"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "na-hair-nail-systemic#편평황색종",
+    "na-hair-nail-systemic#건황색종"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "na-hair-nail-systemic#흑색가시세포증"
    ]
   },
   "25-69": {
@@ -254,6 +303,31 @@
   "20-25": {
    "r": [
     "na-hair-nail-systemic#흑색가시세포증"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "shin-immunology-papulosquamous#전신 · 생물학 제제"
+   ],
+   "n": "- 단클론항체는 IgG 구조로 약 150 kDa → 바르는 약으로 쓸 수 없고 주사로 투여(피부 흡수는 500 Da 이하만 잘 됨)\n- IL-17 억제: secukinumab·ixekizumab·bimekizumab",
+   "nb": "26 학습부 22번 · 피부면역학, 구진인설성 질환"
+  },
+  "26-42": {
+   "r": [
+    "shin-immunology-papulosquamous#형태"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "shin-immunology-papulosquamous#임상 · 특징 소견",
+    "shin-immunology-papulosquamous#형태"
+   ],
+   "n": "- 손발톱건선: 손톱 뿌리가 관절과 이어져 건선관절염 위험이 높음\n- 두피건선이 있으면 손발톱건선도 잘 동반\n- 두피건선과 건선관절염의 직접 관련은 강의에 나오지 않아 근거가 약함",
+   "nb": "26 학습부 22번 · 피부면역학, 구진인설성 질환"
+  },
+  "26-44": {
+   "r": [
+    "shin-immunology-papulosquamous#편평태선"
    ]
   },
   "25-83": {
@@ -317,6 +391,17 @@
     "shin-immunology-papulosquamous#편평태선"
    ]
   },
+  "26-45": {
+   "r": [
+    "shin-pigment-vascular#부분백색증",
+    "shin-pigment-vascular#백색증"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "shin-pigment-vascular#백반증"
+   ]
+  },
   "21-36": {
    "r": [
     "shin-pigment-vascular#백반증"
@@ -355,6 +440,28 @@
   "22-26": {
    "r": [
     "shin-pigment-vascular#괴저고름피부증"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "shin-skin-structure#랑게르한스세포"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "shin-skin-structure#멜라닌세포",
+    "shin-skin-structure#각질형성세포"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "shin-skin-structure#모발 주기"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "shin-skin-structure#KOH 도말",
+    "na-mycosis-ntm#공통 진단 · 약"
    ]
   },
   "21-31": {
@@ -466,10 +573,41 @@
     "shin-skin-structure#옴 · 매독 · 피부검사"
    ]
   },
+  "26-108": {
+   "r": [
+    "yang-trauma-systemic#안와골절"
+   ]
+  },
   "22-2Q-21": {
    "r": [
     "yang-trauma-systemic#눈꺼풀 열상",
     "yang-trauma-systemic#각막 이물 · 찰과상"
+   ]
+  },
+  "26-101": {
+   "r": [
+    "yang-eyelid-orbit#다래끼",
+    "yang-eyelid-orbit#특발 안와염증 · 연조직염"
+   ]
+  },
+  "26-102": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀속말림"
+   ]
+  },
+  "26-103": {
+   "r": [
+    "yang-eyelid-orbit#눈꺼풀처짐"
+   ]
+  },
+  "26-104": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "26-105": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
    ]
   },
   "25-100": {
@@ -671,15 +809,60 @@
     "yang-eyelid-orbit#바닥세포암"
    ]
   },
+  "26-97": {
+   "r": [
+    "yang-eye-structure-exam#홍채 · 섬모체",
+    "yang-eye-structure-exam#황반 · 시신경유두"
+   ]
+  },
+  "26-98": {
+   "r": [
+    "yang-eye-structure-exam#안저 · 영상",
+    "yang-eye-structure-exam#세극등현미경"
+   ]
+  },
+  "26-99": {
+   "r": [
+    "yang-eye-structure-exam#유리체 · 방수",
+    "ko-cataract#해부 · 투명 구조물"
+   ],
+   "n": "- 수정체의 노화: 탄력성·수분·결정단백질 감소, 불용성 단백질 증가 → 딱딱하고 노랗게 변함\n- 노안: 40~45세 이후 섬모체근이 약해지고 수정체가 딱딱해져 조절이 안 됨\n- 유리체의 노화: 젤리가 물처럼 액화되고 쭈그러들어 망막에서 떨어짐(후유리체박리)",
+   "nb": "26 학습부 04번 · 눈의 구조와 기능, 안과검사"
+  },
+  "26-100": {
+   "r": [
+    "yang-eye-structure-exam#시력 · 시야"
+   ]
+  },
   "20-49": {
    "r": [
     "yang-eye-structure-exam#안와 꼭대기 3구멍"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#위치 분류"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#정의 · 진단"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#급성 폐쇄각녹내장"
    ]
   },
   "23-43": {
    "r": [
     "kimst-retina#노년성 황반변성",
     "kimst-uvea-vitreous-glaucoma#감별: 황반변성 · 동맥폐쇄"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "kimst-retina#고혈압 · 당뇨망막병증"
    ]
   },
   "23-45": {
@@ -745,6 +928,28 @@
   "21-2Q-38": {
    "r": [
     "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "nam-vestibular-external-ear#후반고리관 BPPV",
+    "nam-vestibular-external-ear#진단 흐름 · 반고리관별 요약"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "nam-vestibular-external-ear#메니에르병"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염",
+    "nam-vestibular-external-ear#소뇌경색 (중추성)"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "nam-vestibular-external-ear#외이도염 · 악성 외이도염"
    ]
   },
   "22-15": {
@@ -838,6 +1043,28 @@
     "nam-vestibular-external-ear#소뇌경색 (중추성)"
    ]
   },
+  "26-09": {
+   "r": [
+    "nam-auditory-vestibular#음차 · 순음청력"
+   ],
+   "n": "- 음압레벨(dB SPL) = 20 × log₁₀(P/P₀), 기준 음압 P₀ = 20 μPa\n- 음압 10배 → 20 dB, 100배 → 40 dB · 세기(에너지) 10배 → 10 dB\n- 주파수(Hz)는 소리의 높낮이로, 음압이 변해도 그대로",
+   "nb": "26 학습부 07번 · 청각기관 및 전정계의 구조와 기능"
+  },
+  "26-10": {
+   "r": [
+    "nam-auditory-vestibular#임피던스 정합"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "nam-auditory-vestibular#전정안반사 · 검사"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "nam-auditory-vestibular#전기적 변환"
+   ]
+  },
   "22-13": {
    "r": [
     "nam-auditory-vestibular#임피던스 정합"
@@ -903,6 +1130,27 @@
     "nam-auditory-vestibular#Tonotopy · 청각 경로"
    ]
   },
+  "26-29": {
+   "r": [
+    "choi-bacterial-viral#사마귀 · 발진성 질환"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "choi-bacterial-viral#대상포진",
+    "nam-vestibular-external-ear#이성대상포진 · 이진균증 · 기타"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "choi-bacterial-viral#단독 · 연조직염"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "choi-bacterial-viral#녹농균 감염"
+   ]
+  },
   "22-37": {
    "r": [
     "choi-bacterial-viral#대상포진"
@@ -916,6 +1164,31 @@
   "25-91": {
    "r": [
     "choi-bacterial-viral#포도알균화상피부증후군"
+   ]
+  },
+  "26-31": {
+   "r": [
+    "shin-pigment-vascular#기미",
+    "kimms-skin-tumors#자외선"
+   ],
+   "n": "- 유색(틴티드) 자외선 차단제의 성분 = 산화철(iron oxide): 가시광선(특히 청색광)까지 막음\n- 일반 자외선 차단제는 자외선 A·B만 막아 기미 같은 색소 질환에는 부족할 수 있음",
+   "nb": "26 학습부 14번 · 피부부속기 질환, 피부 질환의 치료"
+  },
+  "26-32": {
+   "r": [
+    "choi-adnexa-treatment#그람음성 모낭염 · 주사"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "shin-immunology-papulosquamous#전신 · 생물학 제제",
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장",
+    "kimms-skin-tumors#진피 멜라닌세포"
    ]
   },
   "25-94": {
@@ -1064,6 +1337,11 @@
     "choi-adnexa-treatment#보통 여드름"
    ]
   },
+  "26-90": {
+   "r": [
+    "choijy-sinus-sleep#각 부비동"
+   ]
+  },
   "25-19": {
    "r": [
     "choijy-sinus-sleep#점액낭종 · 술후성 협부낭종"
@@ -1126,6 +1404,36 @@
    "r": [],
    "n": "- 외상 환자는 원인과 관계없이 1차 평가(ABC: 기도 확보·호흡·순환/출혈 조절)를 가장 먼저 함\n- 하악·안면 골절: 혀가 뒤로 처지거나 출혈·분비물로 기도가 막힐 수 있어 기도 확보가 최우선\n- 영상 검사(CT)와 골절 정복·고정은 생명 징후가 안정된 뒤에 시행",
    "nb": "강의 자료에 없음 — 외상 1차 평가 원칙(ATLS)·교과서"
+  },
+  "26-89": {
+   "r": [
+    "choijy-nasal-rhinitis#비밸브 평가"
+   ]
+  },
+  "26-92": {
+   "r": [
+    "choijy-nasal-rhinitis#환경요법"
+   ]
+  },
+  "26-93": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "26-94": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염"
+   ]
+  },
+  "26-95": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염"
+   ]
+  },
+  "26-96": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
   },
   "25-17": {
    "r": [
@@ -1264,6 +1572,11 @@
     "choijy-nasal-rhinitis#비인두 혈관섬유종"
    ]
   },
+  "26-17": {
+   "r": [
+    "do-oral-pharynx-esophagus#혀의 신경지배"
+   ]
+  },
   "20-13": {
    "r": [
     "do-oral-pharynx-esophagus#혀의 신경지배"
@@ -1315,6 +1628,11 @@
     "do-salivary-larynx#양성 종양"
    ]
   },
+  "26-28": {
+   "r": [
+    "do-neck#기관절개술"
+   ]
+  },
   "20-2Q-17": {
    "r": [
     "do-neck#갑상설관 낭종"
@@ -1325,9 +1643,51 @@
     "do-neck#결핵성 림프절염"
    ]
   },
+  "26-07": {
+   "r": [
+    "cho-inner-ear-facial#이경화증"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "cho-inner-ear-facial#이독성 · 소음성 · 면역성 · 외림프누공"
+   ]
+  },
   "25-01": {
    "r": [
     "cho-otitis-media#종골절 vs 횡골절"
+   ]
+  },
+  "26-01": {
+   "r": [
+    "cho-otitis-media#외상성 고막천공",
+    "cho-inner-ear-facial#외상성 고막천공"
+   ]
+  },
+  "26-02": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "26-03": {
+   "r": [
+    "cho-otitis-media#급성 중이염"
+   ]
+  },
+  "26-04": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "26-05": {
+   "r": [
+    "cho-otitis-media#만성 중이염 · 후천 진주종"
+   ]
+  },
+  "26-06": {
+   "r": [
+    "cho-otitis-media#합병증",
+    "cho-otitis-media#만성 중이염 · 후천 진주종"
    ]
   },
   "25-05": {
@@ -1574,6 +1934,16 @@
     "cho-otitis-media#외이도염 · 이성 대상포진"
    ]
   },
+  "26-82": {
+   "r": [
+    "ko-cataract#증상"
+   ]
+  },
+  "26-84": {
+   "r": [
+    "ko-cataract#치료 · 초음파유화술"
+   ]
+  },
   "22-2Q-12": {
    "r": [
     "ko-cataract#치료 · 초음파유화술"
@@ -1670,6 +2040,18 @@
    "r": [
     "yang-eye-structure-exam#유리체 · 방수",
     "kimst-uvea-vitreous-glaucoma#개방각녹내장"
+   ]
+  },
+  "26-85": {
+   "r": [
+    "ko-cornea-conjunctiva#세균 각막궤양",
+    "ko-cornea-conjunctiva#진균 각막염"
+   ]
+  },
+  "26-88": {
+   "r": [
+    "yang-trauma-systemic#눈물흘림 검사",
+    "yang-eyelid-orbit#눈물흘림 검사"
    ]
   },
   "23-2Q-48": {
@@ -1790,6 +2172,28 @@
     "ko-cornea-conjunctiva#가시아메바 · 바이러스"
    ]
   },
+  "26-74": {
+   "r": [
+    "kimdh-eom-strabismus#굴절 · 조절",
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "26-75": {
+   "r": [
+    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
+   ]
+  },
+  "26-76": {
+   "r": [
+    "kimdh-eom-strabismus#마비 사시",
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
   "25-38": {
    "r": [
     "kimdh-eom-strabismus#해부 · 신경"
@@ -1894,6 +2298,28 @@
    "r": [
     "kimdh-eom-strabismus#영아 내사시",
     "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "26-73": {
+   "r": [
+    "kimdh-neuro-ophthalmology#병변 위치별 시야결손"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "kimdh-neuro-ophthalmology#허혈시신경병증"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "kimdh-neuro-ophthalmology#긴장동공 · Argyll-Robertson",
+    "kimdh-neuro-ophthalmology#호르너 · Ⅲ 동맥류"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "kimdh-neuro-ophthalmology#PPRF · MLF",
+    "kimdh-neuro-ophthalmology#뇌신경 마비"
    ]
   },
   "25-47": {
@@ -2077,6 +2503,22 @@
     "kimdh-neuro-ophthalmology#뇌신경 마비"
    ]
   },
+  "26-52": {
+   "r": [
+    "kimms-skin-tumors#광선각화증"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "kimms-skin-tumors#적응증 · 과정",
+    "kimms-skin-tumors#기저세포암"
+   ]
+  },
+  "26-54": {
+   "r": [
+    "kimms-skin-tumors#4가지 유형 · ABCDE"
+   ]
+  },
   "22-2Q-36": {
    "r": [
     "kimms-skin-tumors#4가지 유형 · ABCDE"
@@ -2138,6 +2580,17 @@
    "r": [
     "kimms-skin-tumors#기저세포암",
     "kimms-skin-tumors#적응증 · 과정"
+   ]
+  },
+  "26-48": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#옴"
+   ]
+  },
+  "26-49": {
+   "r": [
+    "kimms-pruritus-genetic-bullous#신경섬유종증",
+    "kimms-skin-tumors#NF1"
    ]
   },
   "22-2Q-35": {
@@ -2245,181 +2698,6 @@
   "20-34": {
    "r": [
     "kimms-pruritus-genetic-bullous#보통천포창"
-   ]
-  },
-  "V01": {
-   "r": [
-    "na-mycosis-ntm#스포로트릭스증"
-   ]
-  },
-  "V02": {
-   "r": [
-    "na-eczema-drug-urticaria#아토피피부염"
-   ]
-  },
-  "V03": {
-   "r": [
-    "na-eczema-drug-urticaria#다형홍반",
-    "na-eczema-drug-urticaria#SJS · TEN"
-   ]
-  },
-  "V04": {
-   "r": [
-    "shin-immunology-papulosquamous#T 세포 분화"
-   ]
-  },
-  "V05": {
-   "r": [
-    "shin-immunology-papulosquamous#장미색잔비늘증"
-   ]
-  },
-  "V06": {
-   "r": [
-    "yang-eyelid-orbit#갑상샘눈병증"
-   ]
-  },
-  "V07": {
-   "r": [
-    "yang-eyelid-orbit#피지샘암",
-    "yang-eyelid-orbit#콩다래끼"
-   ]
-  },
-  "V08": {
-   "r": [
-    "kimst-retina#노년성 황반변성"
-   ]
-  },
-  "V09": {
-   "r": [
-    "kimst-retina#망막동맥폐쇄"
-   ]
-  },
-  "V10": {
-   "r": [
-    "nam-vestibular-external-ear#후반고리관 BPPV",
-    "nam-vestibular-external-ear#수평반고리관 BPPV"
-   ]
-  },
-  "V11": {
-   "r": [
-    "nam-vestibular-external-ear#소뇌경색 (중추성)",
-    "nam-vestibular-external-ear#전정신경염"
-   ]
-  },
-  "V12": {
-   "r": [
-    "nam-vestibular-external-ear#이개혈종"
-   ]
-  },
-  "V13": {
-   "r": [
-    "choi-adnexa-treatment#레이저 파장"
-   ]
-  },
-  "V14": {
-   "r": [
-    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드",
-    "choi-adnexa-treatment#국소제 원리"
-   ]
-  },
-  "V15": {
-   "r": [
-    "choijy-nasal-rhinitis#약물 · 면역요법"
-   ]
-  },
-  "V16": {
-   "r": [
-    "choijy-nasal-rhinitis#술식",
-    "choijy-nasal-rhinitis#비밸브 평가"
-   ]
-  },
-  "V17": {
-   "r": [
-    "do-oral-pharynx-esophagus#편도주위농양"
-   ]
-  },
-  "V18": {
-   "r": [
-    "do-oral-pharynx-esophagus#비인두암"
-   ]
-  },
-  "V19": {
-   "r": [
-    "cho-inner-ear-facial#돌발성 난청"
-   ]
-  },
-  "V20": {
-   "r": [
-    "cho-inner-ear-facial#미로염 장액성 vs 화농성"
-   ]
-  },
-  "V21": {
-   "r": [
-    "cho-otitis-media#외상성 안면마비",
-    "cho-inner-ear-facial#평가 · 전기검사"
-   ]
-  },
-  "V22": {
-   "r": [
-    "ko-cornea-conjunctiva#노인환 · 기타"
-   ]
-  },
-  "V23": {
-   "r": [
-    "ko-cataract#수술 후 · 후발 백내장"
-   ]
-  },
-  "V24": {
-   "r": [
-    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
-   ]
-  },
-  "V25": {
-   "r": [
-    "kimdh-eom-strabismus#조절 내사시"
-   ]
-  },
-  "V26": {
-   "r": [
-    "kimdh-eom-strabismus#해부 · 신경"
-   ]
-  },
-  "V27": {
-   "r": [
-    "kimms-skin-tumors#NF1",
-    "kimms-pruritus-genetic-bullous#신경섬유종증"
-   ]
-  },
-  "V28": {
-   "r": [
-    "kimms-skin-tumors#절제연 · 감시림프절",
-    "kimms-skin-tumors#4가지 유형 · ABCDE"
-   ]
-  },
-  "P001": {
-   "r": [
-    "yang-eye-structure-exam#각막"
-   ]
-  },
-  "P002": {
-   "r": [
-    "yang-eye-structure-exam#망막 10층"
-   ]
-  },
-  "P003": {
-   "r": [
-    "yang-eye-structure-exam#유리체 · 방수"
-   ]
-  },
-  "P004": {
-   "r": [
-    "yang-eye-structure-exam#황반 · 시신경유두",
-    "yang-eye-structure-exam#맥락막"
-   ]
-  },
-  "P005": {
-   "r": [
-    "yang-eye-structure-exam#각막"
    ]
   },
   "21-13": {
@@ -2626,6 +2904,234 @@
   "25-36": {
    "n": "- 갑상선: 좌우 측엽 + 협부. 상후두신경 외측분지는 상갑상동맥과 함께 주행\n- 반회후두신경: 좌측은 대동맥궁, 우측은 쇄골하동맥을 감아 올라감. 하부 부갑상선은 반회후두신경·하갑상동맥 교차 부근\n- 부갑상선: 보통 4개(수는 다양), 실질 대부분이 PTH를 분비하는 주세포\n- 2026 강의에서는 갑상선·부갑상선 파트를 다루지 않음",
    "nb": "교과서(이비인후과학) · 26 학습부 25번(검안) 2023 기출 해설"
+  },
+  "V01": {
+   "r": [
+    "na-mycosis-ntm#스포로트릭스증"
+   ]
+  },
+  "V02": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "V03": {
+   "r": [
+    "na-eczema-drug-urticaria#다형홍반",
+    "na-eczema-drug-urticaria#SJS · TEN"
+   ]
+  },
+  "V04": {
+   "r": [
+    "shin-immunology-papulosquamous#T 세포 분화"
+   ]
+  },
+  "V05": {
+   "r": [
+    "shin-immunology-papulosquamous#장미색잔비늘증"
+   ]
+  },
+  "V06": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "V07": {
+   "r": [
+    "yang-eyelid-orbit#피지샘암",
+    "yang-eyelid-orbit#콩다래끼"
+   ]
+  },
+  "V08": {
+   "r": [
+    "kimst-retina#노년성 황반변성"
+   ]
+  },
+  "V09": {
+   "r": [
+    "kimst-retina#망막동맥폐쇄"
+   ]
+  },
+  "V10": {
+   "r": [
+    "nam-vestibular-external-ear#후반고리관 BPPV",
+    "nam-vestibular-external-ear#수평반고리관 BPPV"
+   ]
+  },
+  "V11": {
+   "r": [
+    "nam-vestibular-external-ear#소뇌경색 (중추성)",
+    "nam-vestibular-external-ear#전정신경염"
+   ]
+  },
+  "V12": {
+   "r": [
+    "nam-vestibular-external-ear#이개혈종"
+   ]
+  },
+  "V13": {
+   "r": [
+    "choi-adnexa-treatment#레이저 파장"
+   ]
+  },
+  "V14": {
+   "r": [
+    "choi-adnexa-treatment#국소 스테로이드 · 레티노이드",
+    "choi-adnexa-treatment#국소제 원리"
+   ]
+  },
+  "V15": {
+   "r": [
+    "choijy-nasal-rhinitis#약물 · 면역요법"
+   ]
+  },
+  "V16": {
+   "r": [
+    "choijy-nasal-rhinitis#술식",
+    "choijy-nasal-rhinitis#비밸브 평가"
+   ]
+  },
+  "V17": {
+   "r": [
+    "do-oral-pharynx-esophagus#편도주위농양"
+   ]
+  },
+  "V18": {
+   "r": [
+    "do-oral-pharynx-esophagus#비인두암"
+   ]
+  },
+  "V19": {
+   "r": [
+    "cho-inner-ear-facial#돌발성 난청"
+   ]
+  },
+  "V20": {
+   "r": [
+    "cho-inner-ear-facial#미로염 장액성 vs 화농성"
+   ]
+  },
+  "V21": {
+   "r": [
+    "cho-otitis-media#외상성 안면마비",
+    "cho-inner-ear-facial#평가 · 전기검사"
+   ]
+  },
+  "V22": {
+   "r": [
+    "ko-cornea-conjunctiva#노인환 · 기타"
+   ]
+  },
+  "V23": {
+   "r": [
+    "ko-cataract#수술 후 · 후발 백내장"
+   ]
+  },
+  "V24": {
+   "r": [
+    "kimdh-eom-strabismus#두 눈 운동 · 법칙"
+   ]
+  },
+  "V25": {
+   "r": [
+    "kimdh-eom-strabismus#조절 내사시"
+   ]
+  },
+  "V26": {
+   "r": [
+    "kimdh-eom-strabismus#해부 · 신경"
+   ]
+  },
+  "V27": {
+   "r": [
+    "kimms-skin-tumors#NF1",
+    "kimms-pruritus-genetic-bullous#신경섬유종증"
+   ]
+  },
+  "V28": {
+   "r": [
+    "kimms-skin-tumors#절제연 · 감시림프절",
+    "kimms-skin-tumors#4가지 유형 · ABCDE"
+   ]
+  },
+  "V29": {
+   "r": [
+    "cho-otitis-media#삼출성 중이염"
+   ]
+  },
+  "V30": {
+   "r": [
+    "cho-otitis-media#합병증"
+   ]
+  },
+  "V31": {
+   "r": [
+    "nam-vestibular-external-ear#전정신경염",
+    "nam-vestibular-external-ear#소뇌경색 (중추성)"
+   ]
+  },
+  "V32": {
+   "r": [
+    "choi-bacterial-viral#녹농균 감염"
+   ]
+  },
+  "V33": {
+   "r": [
+    "kimst-uvea-vitreous-glaucoma#급성 폐쇄각녹내장"
+   ]
+  },
+  "V34": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증",
+    "kimdh-eom-strabismus#마비 사시"
+   ]
+  },
+  "V35": {
+   "r": [
+    "na-eczema-drug-urticaria#아토피피부염"
+   ]
+  },
+  "V36": {
+   "r": [
+    "choijy-nasal-rhinitis#비알레르기 비염"
+   ]
+  },
+  "V37": {
+   "r": [
+    "yang-eyelid-orbit#갑상샘눈병증"
+   ]
+  },
+  "V38": {
+   "r": [
+    "kimms-skin-tumors#적응증 · 과정",
+    "kimms-skin-tumors#기저세포암"
+   ]
+  },
+  "P001": {
+   "r": [
+    "yang-eye-structure-exam#각막"
+   ]
+  },
+  "P002": {
+   "r": [
+    "yang-eye-structure-exam#망막 10층"
+   ]
+  },
+  "P003": {
+   "r": [
+    "yang-eye-structure-exam#유리체 · 방수"
+   ]
+  },
+  "P004": {
+   "r": [
+    "yang-eye-structure-exam#황반 · 시신경유두",
+    "yang-eye-structure-exam#맥락막"
+   ]
+  },
+  "P005": {
+   "r": [
+    "yang-eye-structure-exam#각막"
+   ]
   }
  }
 }
