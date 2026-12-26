@@ -1,0 +1,3862 @@
+종양혈액에서의 진단검사 기초 (2026/8/31)
+혈액종양학 – 강성호 교수님 03번
+25~19년, 14~12년이 강성호 교수님 기출입니다.
+검안사항 : 4p, 10p 교수님께서 언급하신 사항 추가 / 12p 검안 추가 / 전반적인 가독성 향상 및 오타수정
+< 목차 >
+9장 혈구수, 망상적혈구수 측정 및 적혈구 침강속도검사
+<1> 혈구수 측정
+1. 자동혈구분석기
+1) 자동혈구분석기의 원리
+2) 히스토그램
+2. 수기법
+3. 적혈구
+1) 혈색소
+2) 헤마토크리트
+3) 적혈구 지수
+4. 백혈구
+1) 백혈구수
+2) 백혈구 감별계산
+5. 혈소판
+1) 혈소판수
+2) MPV
+3) 망상혈소판
+6. 혈구수치의 생리적 변동
+1) 적혈구의 생리적 변동
+2) 백혈구의 생리적 변동
+3) 혈소판의 생리적 변동
+<2> 망사적혈구수 측정
+1. 망상적혈구
+2. 망상적혈구 측정
+1)검사법
+2)교정망상적혈구수 및 망상적혈구 생산지수
+<3>적혈구침강속도
+1. 정의
+2. 적혈구 침강의 3단계
+3. 측정방법
+1) Westergren법
+2) 변형Westergren법
+3) 오차의 원인
+4) 기타 ESR 측정법
+4. 정도관리
+5. 해석
+1) ESR 증가
+2) ESR 감소
+3) ESR 정상
+4) ESR 임상적 활용
+6. 검사 결과에 영향을 미칠 수 있는 사항
+1장 조혈과 조혈기관 (Hematopoiesis and Hematopoietic organ)
+1. 조혈과 조혈기관 (Hematopoiesis and Hematopoietic organ)
+(1) 조혈장소
+(2) 조혈모세포(hematopoietic stem cells)
+(3) 조혈모세포의 분화 과정
+(4) 골수의 조혈 환경
+(5) 조혈 인자(hemopoietic growth factors)의 종류와 작용
+(6) 림프조직과 림프구의 생성
+(7) 각 혈구 세포 별 분화 과정
+2. Heme 대사
+(1) Heme 생합성
+(2) Heme 생합성의 단계
+(3) Heme 생합성의 조절
+(4) 포르피린증 (porphyria)
+3. 글로빈 합성
+(1) 글로빈 합성
+(2) 글로빈 이상에 따른 용혈 질환
+4. 말초혈액도말 (peripehral blood smear)
+(1) preparation of blood smear (혈액도말 표본 만드는 법)
+(2) Morphology of RBC
+(3) Erythrocyte incusions
+<기출문제>
+제9장 혈구수, 망상적혈구수 측정 및 적혈구 침강속도검사
+• blood cell, reticulocyte count and erythrocyte sedimentation rate (ESR)
+9.1 혈구수 측정 Blood cell count ( CBC = complete blood cell count )
+◉ 다양한 임상적응증을 가지고 가장 흔하게 시행되는 혈액검사 중의 하나이다.
+◉ 적혈구, 백혈구, 그리고 혈소판의 양적 및 질적인 정보 파악, 수치와 참고치의 비교
+◉ 자동혈구분석기(automatic hematology analyzer) vs 수기법(보완적 방법, 6-70년대 사용, 최근엔 거의 사용 안 함)
+1. 자동혈구분석기 (Automatic hematology analyzer) → 혈구개수 및 성질 파악
+1) 자동혈구분석기의 원리
+- 전기저항(electrical impedence)와 광산란(light scatter) 원리를 주로 이용
+- 측정된 결과는 수치와 히스토그램(histogram/그래프)으로 나타냄
+- 비정상적인 소견은 주의를 요하라는 “flag”로 띄워져 필요하면 수기법으로 확인하는 단계를 거쳐
+임상에 보고됨
+neutrophil, lymphocyte, monocyte, eosinophil, basophil에서 비정상적 소견의 마커가 보일 경우 flag를 띄우고 flag를 보아 실제로 다른 비정상적 혈구가 나타나는지 보게 됨.
+→ RBC를 깨고(lysis) 헤모글로빈 측정하여 anemia 있는지 확인
+→ 광산란 이용해 어떤 cell인지 본다.
+→ neutrophil differentiation하여 count 하게 됨
+→ 기본적으로 다섯 가지 cell로 구별
+: segmentary neutrophil, lymphocyte, monocyte, eosinophil, basophil.
+→ RBC count, platelet count, WBC count, 헤모글로빈 정보들을 수치화해서 보여준다.
+cell size에 따라 구분을 한다.
+1. platelet은 크기가 작아 2-20fL
+2. RBC를 lysis한 다음 flow cytometry를 통해 WBC count
+WBC – cell volume, granule에 따라 다섯가지 종류로 분류
+3. 나머지 중 가장 많은 것이 RBC고 크기는 36-360fL, count, MCV 측정 가능
+2) 히스토그램(Histogram) → size별로 구분
+- 적혈구, 백혈구, 혈소판 등의 크기(x축)와 상대적인 숫자(y축)를 나타내는 분포도
+(그래프상 위치에 따라 혈구의 종류에 차이가 있어 어떤 혈구세포인지 파악 할 수 있음)
+- 세포화학적 성질과 광산란의 원리가 더 첨가되어 백혈구 감별계산이 가능하도록 함
+(neutrophil, lymphocyte, monocyte, basophil, eosinophil 5가지가 기본적인 WBC인데 이것들을 감별할 때 가장 많이 사용)
+- 검사의 정도관리, 질병의 진단과 치료효과의 판단에 유용
+↳ abnormal한 lymphocyte나 blast가 있는지 확인함으로써 질병 진단
+WBC의 종류에 따라 histogram 상에서 서로 다른 위치에 나타나 각각의 세포 수를 계산할 수 있다.
+왼쪽 그래프(WDF channel)은 SSC * SFL / 오른쪽 그래프(WNR channel)은 SFL＊FSC
+26) 올해 새로 바뀐 그림입니다.
+2. 수기법 19ま
+혈구계(hemocytometer)를 이용하여 혈액을 적절히 희석하여 혈구수를 측정한다. 대부분의 경우 자동화 기계를 이용하여 혈구수 측정결과를 얻을 수 있지만,
+(1) 기계의 조정(calibration)을 점검하거나,
+(2) 심한 백혈구감소증 혹은 혈소판감소증시,
+↳ 실질적인 백혈구, 혈소판 수가 너무 떨어진 경우 수기법을 통해 확진할 수 있음
+(3) 혈소판수 계산에 간섭이 될 만한 소적혈구가 많을 때, 그리고
+(4) 보조 장치로서 수기법이 언제나 가능해야 한다.
+1칸당 가로 세로 1mm, 높이 0.1mm
+3번 그림의 한 칸 volume이 0.1μL인데 이 한 칸에 몇 개가 있는지를 세어 WBC count
+3. 적혈구 정상치기억해두세요~ 13Pま 14Pま(21, 20 숫자언급 x 이런 정보를 활용하는게 우리 과가 하는 일이다)
+◉ 실제 측정: 적혈구수, MCV, Hb
+◉ 계산 : Hct, MCH, MCHC
+- CBC통해 Hct, Hb, RBC count, MCV, MCH, MCHC, WBC differential count 등 알 수 있다.
+- WBC는 4000~10000μL가 정상 수치이고 이를 넘어가면 leukocytosis, 이보다 작으면 leukocytopenia
+- Hematocrit과 hemoglobin의 경우 정상에서 남자의 수치가 더 높다.
+- RBC index인 MCV, MCH, MCHC 도 확인 가능 (아래에서 바로 설명).
+WBC differential count에서 많은 것이 segmented neutrophils, 그 다음으로 lymphocytes,
+monocytes, eosinophils, basophils
+1) 혈색소(hemoglobin, Hb) :
+적혈구에대한 parameter. Hb가 적으면 anemia(빈혈), 많으면 polycythemia(적혈구증가증)
+(1) 혈색소 농도 측정
+- 시안메트헤모글로빈(cyanmethemoglobin, HiCN) 방법
+- 혈액을 potassium fenicyanide 와 potassium cyanide용액에 희석하면 최종적 산물로서 안정적인 HiCN이 생성되는데 분광광도계 540nm에서 흡광도를 측정해 표준 HiCN용액의 흡광도와 비교하여 농도를 환산한다.
+(2) 혈색소 측정 시 발생할 수 있는 오류의 원인 (흡광도에 영향을 주는 요인들)
+① 비정상 혈장 단백 존재 ② 고지혈증 ③ 백혈구수 증가증( > 30 X 109/L)
+④ 정맥채혈이 제대로 되지 않았을 때
+==> 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒① ~ ③은 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒④는 혈액을 농축시켜 혈색소 농도와 세포수가 실제보다 높게 측정될 수 있음
+이렇게 측정되어 나온 Hb 값에 따라 anemia인지 판단
+2) 헤마토크리트(Hematocrit, Hct) ‘MCV X 적혈구수’의 계산에 의해 간접적으로 측정 or 수기법으로 직접 측정
+◉ 혈액 전체 부피에 대한 적혈구 부피의 비 (% or L/L) 王ま Hb X 3 = Hct으로 계산
+◉ 4℃에서 24시간 안정
+◉ 실온에서 6시간 이상 방치 시 Hct와 MCV 증가
+◉ 정상치: 41~51%(남자), 36~45%(여자) (여자가 상대적으로 낮다, 남성의 경우 45%면 정상)
+남성 여성 정상치 기억 22Pま23Pま
+◉ Hct는 혈액내 적혈구 농도 반영, 총 적혈구용량은 반영하지 않는다
+ex) 임산부: Hct 감소, 총 순환적혈구 수 유지
+◉ 헤마토크리트 측정
+- 자동화 기계에서 ‘MCV X (적혈구수)’ 의 계산에 의해 간접적으로 측정된다.
+- Microhematocrit capillary tube 이용한 수기법 (capillary tube에 혈액을 넣고 centrifuge를 해서
+돌리게 되면 혈구층이 나타나는데 이 길이를 직접적으로 측정)
+3) 적혈구 지수(Red blood cell indices): MCV, MCH, MCHC 22,21,20,18Pま13,14,18,20, 23ま
+(1) MCV (Mean corpuscular volume)
+: 적혈구의 평균 용적(volume)을 나타내는 지수 20Pま
+: 적혈구와 헤마토크리트로 계산 가능하나 보통 자동화기기에서 직접 측정
+: MCV = hematocrit(L/L) X 1,000/red cell count(X1012/L)
+: 단위= fL(10-15L)
+: 정상치= 80~96 fL 20Pま19Pま cf) 80미만: microcytic, 96이상: macrocytic 정상: normocytic
+: MCV 오류 원인 – 한랭응집질환(cold agglutinin disease)
+• 정상 MCV histogram (80~96fl) • IDA(철결핍빈혈) 환자 MCV histogram : Hb만드는데 중요한 철이 결핍되어 적혈구용적이 작아져 MCV값 감소
+• RBC volume이 낮아진 것 확인 (79정도) left shift
+철 복용후 IDA 환자 MCV histogram =>Dimorphism (20,21,23 :X)
+(2) MCH (Mean corpuscular hemoglobin) 20Pま
+: 적혈구 한 개당 혈색소량 20ま
+: MCH = hemoglobin(g/L)/red cell count(X10-12/L)
+: 단위= pg(10-12/L)
+: 정상치= 27~33 pg 20Pま19Pま
+: MCH 감소 원인
+hemoglobinopath(혈색소합성 장애)-thalassemia, IDA(철 결핍성 빈혈) → MCV와 MCH 둘다 감소
+: MCH 오류 원인
+혈장의 혼탁도 증가(고지혈증, 백혈구증가증) 때는 혈색소 측정에 오류가 발생하여
+MCH 값에도 오류 발생
+(3) MCHC (Mean corpuscular hemoglobin concentration) 22ま
+: 적혈구 한 개당 평균 혈색소 농도 20Pま 20ま
+: MCHC = hemoglobin (g/dL)/hematocrit (L/L)
+: 정상치= 33~36 g/dL 20Pま
+: 혈색소합성의 감소가 적혈구 크기의 감소보다 더 심한 빈혈 → MCHC 감소
+iron deficiency anemia의 경우 MCHC의 감소를 보고 많이 판단
+: MCHC 오류 원인
+헤마토크리트나 혈색소 측정에 영향을 주는 요소들
+고지혈증, 백혈구증가증, plasma trapping, 비정상 적혈구
+: MCHC 비정상적 증가
+유전구상적혈구증(hereditary spherocytosis): 선천적으로 구상적혈구가 증가되어있음.
+혈색소C질환(HbC disease)
+동형 겸상적혈구빈혈,
+cf. MCHC가 37 g/dL 이상➜ 결정화(crystallization)
+MCH는 적혈구 대비 혈색소의 양을 MCHC는 적혈구 대비 혈색소의 농도를 나타내는 지표
+(4) RDW (Red cell distribution width) 23ま
+① 정의 25ま
+① 적혈구 크기 다양성의 범위 (크기가 제각각이면 값 증가) 20ま 25ま
+② 개개 적혈구 크기의 분포 CV값 (아래 표에서 설명) 25ま
+③ 정상치 : 11.6~14.6%
+② 측정 원리
+: 자동화장비를 이용하여 개개 적혈구의 MCV를 측정하고 MCV의 분포 분석
+: RDW = (Standard deviation of MCV ÷ mean of MCV) × 100.
+RDW = (MCV 표준편차)/(MCV 평균) X 100
+RDW가 크다는 것은 적혈구 크기가 다양하다는 것을 의미한다.
+③ 임상적 의의
+: 철결핍빈혈 시 다른 적혈구 측정치보다 조기에 비정상(높다) cf) 14.5 정상
+IDA의 경우 CV값의 분포가 다양하고 RBC 크기 차이가 많이 나서 RDW가 크다
+: 적혈구 분절, 응집(agglutination), 이형집단(dimorphic cell population) 시 유용
+: 한랭응집질환이나 수혈 받은 직후 환자의 적혈구는 bimodal population
+(두 개의 봉우리같이 보인다)
+CV (Coefficient of Variation) 변동계수 ==> 분산(variance)의 단점 보완
+A집합: 100, 200, 300, 400, 500 ==> 분산: 20,000
+B집합: 10, 20, 30, 40, 50 ==> 분산: 200
+==> 표준편차를 평균으로 나누어 숫자 크기에 차이가 있어 평균값이 서로 차이가 나는 경우와 서로 다른 측정단위를 사용한 경우에 분산(표준편차)의 단점을 보완할 수 있으며 평균을 기점으로 퍼져있는 정도를 위와 같은 상황에서도 파악할 수 있다.
+RDW 증가상태 (정상14.5) -IDA시 주로 높게 측정
+21, 22, 23, 25, 26) 위 그래프 및 설명 X, 강의안X
+4. 백혈구(White blood cell, WBC, Leukocyte): 적혈구 용해 후 분석 및 측정
+1) 백혈구수(WBC count)
+: 자동혈구분석기 (1~3% CV, CV 값이 낮게 정확하게 측정 가능)
+: 오류 원인 – 22) 이런 것들이 있다 라고만 하심
+① 한랭글로불린 – 응고 증가
+② 혈소판의 비정상적 응괴
+③ 적혈구가 완전히 용해되지 않는 경우
+=> 자동혈구분석기에서의 수치가 실제보다 낮거나 높을 수 있으므로,
+수기법으로 확인하는 단계를 필요로 한다.
+2) 백혈구 감별계산(WBC differential count)
+: 서로 다른 백혈구의 감별계산 아래의 5가지를 구분해서 계산
+호중구(neutrophil)> 림프구(lymphocyte)> 단구(monocyte)> 호산구(eosinophil)> 호염기구(basophil)
+(위 나열은 수가 많은 것부터 순서대로)
+장비마다 어느 구획에 어느 세포가 있는지 알 수 있어 수를 세기에 유용하다
+5. 혈소판(Platelet)
+: 일정한 부피의 범위(예를 들어 2~20 fL) 내에 들어오는 입자를 전기적으로 검출하여 그 수를 계산하고 전기저항이나 광산란을 이용하여 크기를 측정하게 된다.
+* 오류 원인
+1. 부적절한 항응고상태
+2. 혈소판 응괴의 존재
+3. 적혈구나 백혈구의 병적인 상태(예를 들어 조각적혈구 혹은 백혈구)
+위 오류 원인에 대한 내용은 강의안에 없지만 12년도 기출문제 내용이라 하여 남겨 둡니다.
+1) 혈소판수 ま: 자동화기기를 이용해 계수함, 15~40만이 정상
+EDTA = CBC때 사용하는 항응고제
+* EDTA-induced pseudothrombocytopenia
+: EDTA 항응고처리가 된 혈액에서 유의한 혈소판 응괴가 일어나 실제보다 낮게 측정되는 현상
+: 수기법(말초혈액도말검사)으로 혈소판응괴를 육안으로 확인할 필요가 있음
+: 해결방법 - citrate(구연산) 항응고제가 들어간 채혈관에 혈액을 다시 채취
+2) MPV (Mean platelet volume)와 PDW (Platelet distribution width) (MPV는 RBC에서 MCV와 같은 개념, PDW는 RBC에서 RDW와 같은 개념)
+● 자동혈구분석기에서 측정되는 혈소판 지수
+● 시험관내에서 시간이 지남에 따라 혈소판의 형태가 변화하여 검사결과가 영향
+(1) MPV
+: 혈소판들의 평균적인 부피
+: 혈소판 감소증 감별진단 ex) Wiskott-Aldrich syndrome(MPV가 낮음) (혈소판 감소증이 생기면 대부분 MPV 증가하나 위 syndrome 같은 특정 유정 질환은 MPV가 감소하여 감별할 때 사용)
+(2) PDW (RDW와 유사)
+: 혈소판 부피의 분포
+6. 혈구수치의 생리적 변동
+병적 상태 뿐 아니라 정상상태에서도 생리적변동 나타날 수 있다.
+1) 적혈구의 생리적 변동 그냥 쭉 읽으셨습니다
+(1) 적혈구수 및 유핵적혈구(Nucleated RBC)수
+● 생후 첫 몇 주 동안 적혈구의 변화가 가장 큼
+● 제대결찰 지연된 경우 (제대혈 : 신생아가 태어날 때 탯줄과 태반에 남은 혈액)
+● 모세혈(체액유출로 RBC수 감소) vs 정맥혈(더 정확) - 생후 1일째 모세혈의 혈색소농도 더 높음
+● 유핵적혈구 (생후 첫 몇 주 동안 많다, 핵이 있어 MCV가 크고 이로 인한 변화도 크다)
+(2) 혈색소 및 헤마토크리트 모세혈에서 혈색소농도와 헤마토크리트 모두 제대혈 보다 높다!
+● 생후 1일째 모세혈의 혈색소농도는 19.0 g/dL이고, 정상범위는 14.6~23.4 g/dL
+● 제대혈에서 평균혈색소농도는 16.8 g/dL이고, 정상 범위는 13.5~20.0 g/dL
+● 정맥혈의 혈색소는 제대혈에 비하여 생후 24시간에 더 높고
+생후 일주일에는 정맥혈의 혈색소가 저하되기 시작하여 제대혈 혈색소와 동일
+● 생후 첫 2주 동안에 모세혈 혈색소의 정상 하한선은 14.5 g/dL
+(영아들은 발바닥에서 채혈하기 때문에 모세혈 측정을 해서 anemia 판단을 위해
+정상 혈색소 하한선이 있음)
+● 생후 첫 2주 동안에 정맥혈 혈색소의 하한선은 13.0 g/dL
+● 생후 1일째 모세혈의 평균 헤마토크리트는 0.61이고 정상범위는 0.46~0.76
+● 생후 1일째 제대혈의 평균 헤마토크리트는 0.53
+● 출생 시 평균적혈구용적 104~118 fL → 출생 시 immature form(nRBC)와 reticulocyte가 많기 때문에 성인보다 MCV가 더 크다 23Pま25Pま
+● 정상 성인의 평균적혈구용적 80~96 fL
+● 출생 후 서서히 혈색소와 헤마토크리트는 저하되지만 적혈구수는 저하되지 않기 때문에 MCV는 급격히 저하되어 생후 1년에 가장 낮은 값에 도달
+● 정상 성인에서 혈색소는 남자가 여자보다 1~2 g/dL 정도 높다 (여성은 생리를 하기 때문)
+● 자세와 근육 활동량이 혈색소, 헤마토크리트, 적혈구수에 영향
+● 고지대, 흡연이면 산소요구량이 높아져서 혈색소가 높아짐
+정확한 수치보다 대소관계를 아는 것이 중요해보입니다.
+Hb, Hct: 모세혈>제대혈 / MCV: 신생아>성인 / Hb: 남자>여자
+Hb는 혈색소의 양, Hct는 혈액 전체 부피에서 RBC가 차지하는 비율, MCV는 적혈구 1개의 평균 부피
+2) 백혈구의 생리적 변동
+● 출생 후 24시간 동안에는 백혈구수의 변동이 크다.
+● 백혈구 중 호중구가 가장 많은 부분을 차지하고 범위는 6~28 x 109/L
+● 이 중 약 15%가 대상(band) 호중구(immature form)이며 소수의 골수구(myelocyte)가 존재할 수 있다(myelocyte가 나타나는 것을 left shift 현상이라고 한다).
+● 생후 1주일이 지나면 호중구수는 5 x 109/L로 저하되어 그 후 이 수치 유지
+● 림프구는 출생 시 5.5 x 109/L이고 생후 1주일에는 거의 변화가 없다.
+● 생후 1주부터 7세까지 백혈구 중 림프구가 감별계산에서 가장 많은 부분을 차지 22ま25Pま
+● 7세가 지나면서 호중구가 다시 증가하기 시작하여 림프구보다 더 많은 부분을 차지한다.
+⇒ 소아에서는 림프구가 호중구보다 더 많다 (성인은 호중구가 많음). 20Pま23Pま26Pま
+림프구에 대한 정상 상한선은 생후 6개월에 13.5 x 109/L이고,
+1세에 10.5 x 109/L, 2세에 9.5 x 109/L, 6세 7.0 x 109/L, 12세에 6.0 x 109/L
+↳ 진단검사에서는 보통 µL로 표시하므로 ‘1세에 림프구 10000/µL (만개 정도)’로 표현함
+동일한 연령에서 호중구에 대한 정상 상한선은 생후 6개월에 8.5 x 109/L, 1세에 8.5 x 109/L, 2세에 x 109/L, 6세에 8.0 x 109/L, 그리고 12세에 8.0 x 109/L
+위 2세 부분에 강의안에도 숫자가 빠져있는데, 그냥 점점 낮아진다고 하셨습니다
+● 호중구수의 일간변동은 오후에 가장 높고 아침에 가장 낮다.
+● 이러한 호중구의 일간변동은 개체마다 다양하여 어떤 경우에는 거의 일간변동이 없는 사람도 있다.
+● 운동 시에는 백혈구수가 증가하는데 marginal pool에 있던 백혈구가 circulating pool로 이동하기때문
+● 림프관에 있던 림프구가 혈액 내로 유입되기 때문에 백혈구 수 상승의 원인이 된다.
+3) 혈소판의 생리적 변동
+● 출생 시 평균 혈소판수는 성인에 비하여 낮고 범위는 84~478 x 109/L이다. (성인 : 140~400)
+● 생후 1주 후에는 혈소판수가 성인의 정상치에 도달한다.
+● 성별 차이는 분명하지 않고
+● 여자의 경우 월경 시 혈소판이 저하될 수 있다.
+10.2 망상적혈구수 측정 Reticulocyte count
+1. 망상적혈구(Reticulocyte) 19ま14ま12ま anemia의 원인을 알 수 있다.
+● 망상적혈구는 골수에서 적혈모세포(erythroblast)로부터 성숙, 분화되는 과정 중 정염적모세포
+(orthochromatophilic normoblast) 바로 다음 단계의 세포
+● 핵이 빠져나간 직후부터 성숙적혈구 전단계의 적혈구 – RBC 바로 전단계
+● 성숙적혈구보다 크고, 세포질내에 RNA가 풍부 - 염색상 푸르게 보임, Golgi, Mitochondria등 소유
+● 비중은 성숙 적혈구보다 가볍고 혈액 내에서 느리게 움직인다.
+● 다염색성(polychromasia, polychromatophilia) 19Pま19ま14ま
+: residual ribosomal RNA ⇒ Wright 염색 상 푸른색으로 염색 (erythrocyte라면 빨갛게 보이겠지만 그보다 어린 세포들이 많아 푸른색으로 보이거나 다양한 색으로 보이는 것)
+26검) 교수님께서 망상적혈구가 polychromasia의 성질을 가져서 빨간색으로 염색된다고 설명하셨는데 잘못 설명하신 것 같습니다. 따로 찾아본 결과도 푸른색 염색이 맞다고 합니다.
+: 다염색성(plychromasia)이 많이 보이면 reticulocyte증가 (골수에서 RBC를 많이 만드는 중)로 봄
+● 좀 더 성숙하면 적혈구와 같은 원반형의 모양이 된다.
+● 골수의 적혈구 생성능력 반영, 골수의 빈혈에 대한 보상능력 반영 (anemia시 reticulocyte가 증가하는게 정상 반응)
+● 정상치: 0.5~1.5% (성인), 2.5~6% (신생아: 유핵세포-nRBC가 많아서 reticulocyte가 높게 측정됨)
+생후 2주말부터 정상 성인치
+● 망상적혈구 증가 19Pま
+: 출혈, 용혈, 임신 (blood loss or hemolytic anemia) 19Pま
+Peripheral blood에서 RBC가 깨져 어린 RBC(Reticulocyte)가 증가함.
+● 망상적혈구 감소
+: 골수기능부전- Aplastic anemia(골수에서 혈구를 만들어내지 못하는 경우), 악성혈액질환, 결핵, 철, 비타민 B12 또는 엽산결핍, 만성질환의 빈혈, erythropoietin 자극이 없는 경우(신 질환), 조직 O2 소모 감소(myxedema, 단백질 결핍), leukemia, 골수형성이상증후군에서와 같이 무효조혈(ineffective erythropoiesis), 골수섬유증(myelofibrosis), 선천 적혈구형성이상빈혈(congenital dyserythropoietic anemia) 등
+2. 망상적혈구 측정
+1) 검사법
+● 수기법: new methylene blue나 brilliant cresyl blue 초생체염색 적혈구 1,000개당 망상적혈구수를 세어 %로 나타낸다.
+● 최근에 나온 자동혈구분석기들은 RNA와 결합하는 형광색소로 염색한 후 형광양성 세포수를 측정함으로써 망상적혈구를 측정한다. 이용되는 형광색소는 acridine orange, pyronin Y, DiOC-1, thioflavin T, thiazole orange 등이 있다.
+2) 교정망상적혈구수 및 망상적혈구 생산지수
+(Corrected reticulocyte count & reticulocyte production index, RPI)
+● 적혈구 생성이 적절하게 일어나는지를 판별하는 지표
+● 심한 빈혈에서는 절대 적혈구수가 적어 망상적혈구의 절대치도 감소하므로, 측정된 망상적혈구백분율을 교정
+● 빈혈의 경우 골수에서 미처 성숙하지 못한 망상적혈구가 말초혈액으로 나오고 또 이들은 하루 이상 말초혈액에 존재하므로 말초혈액의 망상적혈구 계산시 실제 적혈구 생산능력보다 높게 산정된다. 그러므로 망상적혈구 성숙시간으로 나누어 교정한다.
+● RPI가 2라면 이는 정상에 비해 적혈구 생산이 2배 증가했음을 의미한다. 14Pま
+● RPI 결과 해석 13Pま
+골수 적혈구 생성능력 정상: 1.0 < RI < 2.0
+골수 적혈구 생성능력 감소: RI < 1.0
+골수 적혈구 생성능력 증가: RI > 2.0
+다음에 더 자세히 설명해주신다하고 넘어가셨습니다.
+10.3 적혈구침강속도 Erythrocyte sedimentation rate, ESR 13,14Pま
+↳감염질환이 있을 경우 검사를 하게 된다.
+1. 정의 20Pま
+● 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간(1h)동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리를 ESR이라고 한다.
+● 적혈구침강속도(erythrocyte sedimentation rate, ESR)는 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사이다.
+2. 적혈구 침강의 3단계 – 1시간 후 거리를 측정, 혈액과 시간이 많이 필요한 것이 단점. 최근에는 장치로 측정
+① 1단계(초기 10분): 연전 형성(Rouleaux formation)
+② 2단계(다음 40분): 적혈구 침강(settling)
+③ 3단계(최종 10분): 적혈구 적층(packing)
+3. 측정방법 23Pま
+→ 전통적인 방법 - 위에서 얼마나 내려왔는지를 측정
+1) Westergren법
+: 표준방법 – 구연산 나트륨을 이용
+2) 변형Westergren법
+: 변형 Westergren법은 구연산 나트륨 대신에 EDTA를 항응고제로 사용
+(CBC검사와 동시에 ESR측정)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+↳ 시간, 인력이 많이 들고 채혈량이 많이 필요하여 부담되므로 최근에는 자동화 기기를 이용함
+4) 기타 ESR 측정법 (자동화 기기: Test-1 series) 22ま
+: Test-1 series, Ves-matic 20 instrument, SEDISYSTEM 등
+: 온도, 기울기, 진동 및 기압 등의 영향 없이 안정된 결과
+● Test-1 series
+① 최소량의 검체(150 μL)로 동시에 60검체
+- 빠르게 다량의 검체를 측정 할 수 있다는 장점
+② 검체 당 20초의 속도로 분석
+5. 정도관리 제대로 검사되고 있는지..
+① 정도관리물질을 이용해서 측정
+② 환자검체를 이용: 통계, 무작위 이중검체
+5. 해석 13ま22ま23ま25ま, 14Pま21Pま23Pま (수업 중 이게 중요하다고 언급)
+1) ESR 증가 25 22 21 20 19 Pま
+: 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+→ RBC에 달라붙어 ESR증가, 세균감염은 neutrophilia 소견 보임
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈, collagen vascular disease
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+↳ 비특이적으로 많이 증가되므로 특이성은 떨어진다고 볼 수 있다. 어떤 세균에 감염되어도 증가
+2) ESR 감소 23Pま21,20 Pま (12ま - 비정상모양의 적혈구)
+: 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+3) ESR 정상 25ま 23ま 23Pま바이러스
+: 전염성 단핵구증 (바이러스질환 ESR 정상), 국소적인 감염, 양성 신생물
+4) ESR 임상적 활용
+: 민감도는 높으나 특이도가 낮다 - 단점 웬만하면 다 증가하기 때문
+: 진단 및 추적관찰(면역질환, 감염, 염증질환, 악성질환, 외상질환)
+: 임신(10~12주 중등도 상승 → 분만 후 1개월 정상)
+: 현저한 상승 (다발성골수종, 마크로글로불린혈증)
+: 상승 (다클론글로불린혈증, 고섬유소원혈증) →글로블린이 나오면 상승
+: 진단적 가치(측두동맥염, 류마티스다발성근육통, 골반염, 충수돌기염) ⇒ 진단 criteria에 ESR이 포함됨
+: 질환의 활동성 평가, 경과 관찰(류마티스관절염, 만성감염질환, 교원질환, 종양)
+: 예후 지표(호지킨병) ま
+6. 검사 결과에 영향을 미칠 수 있는 사항 : 최근엔 자동화 되어 중요하지 않음
+1) ESR 시험관은 깨끗하여야 하며 정확히 수직으로 세워져야 한다. 왜냐하면 3°의 경사는 30%의 오차를 가져온다.
+2) 온도가 상승하면 ESR도 증가하므로 실내 온도(20-25℃)가 크게 변하지 않도록 한다.
+3) ESR 시험관의 길이가 길고 내경이 넓을수록 침강 속도 빨라진다. →일정한 내경을 가진 시험관 사용
+4) 2시간이 지나면 ESR은 감소하므로 채혈 후 실온 방치 시 2시간 이내에 검사해야 한다.
+5) Heparin은 적혈구막의 음이온을 변화시킬수 있으므로 결과에 영향을 줄 수 있다. ->heparin tube는 쓰지 않고 EDTA tube를 사용
+Pま마 정리~ 수업내용은 아니고 13년도에 선배님이 정리하신 내용입니다.
+* 3쪽 적혈구 정상치 확인해 두세요.
+* 적혈구 지수(Red blood cell indices):
+MCV- 적혈구의 평균 용적을 나타내는 지수
+MCH- 적혈구 한 개당 혈색소량
+MCHC- 적혈구 한 개당 평균 혈색소 농도
+RDW- 적혈구 크기 다양성의 범위(MCV의 다양성의 정도), 개개 적혈구 크기의 분포 CV(변동계수)값
+*적혈구침강속도 Erythrocyte sedimentation rate, ESR : 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간 동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리. 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사.
+1) 혈장 요인
+① ESR 증가 요인 : 섬유소원, alpha2-, beta-, gamma글로불린, 콜레스테롤
+② ESR 감소 요인 : 알부민, 레시틴
+2) 적혈구 요인
+① ESR 증가 요인 : 빈혈, 대구성 적혈구
+② ESR 감소 요인 : 소구성 적혈구, 적혈구 모양 이상(겸상 및 구상적혈구)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+4) ESR 증가 : 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+5) ESR 감소 : 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+여기까지 9장 내용이고, 다음은 1장 내용입니다.
+1. 조혈과 조혈기관 (Hematopoiesis and Hematopoietic organ)
+(1) 조혈장소 21ま15ま14ま13ま12ま22Pま23Pま 조혈장소: 혈구들이 만들어지는 장소
+- 배아가 수정되어 자궁에 착상된 후 2개월까지 : 난황낭(Yolk sac)에서 조혈
+- 태아 6주부터 6-7월까지 : 간과 비장에서 조혈, 간과 비장의 조혈은 출생 2주 후까지 지속
+- 태아 6-7월 : 골수가 가장 중요한 조혈 기관
+- 소아, 성인을 거치는 정상인의 일생동안 정상적인 사람에서는 골수가 유일한 혈구 생성 기관
+- 유아기 : 대부분의 골수에서 조혈 (작은 뼈부터 전체 뼈)
+- 소아기 : 긴뼈(Long bones)의 조혈 부위가 점차 지방으로 채워지기 시작
+- 성인 : 중심 골격계 (Central skeleton: spine, pelvis, iliac bone)와
+Femur와 Humerus의 전단부 (Proximal end)에만 조혈골수 있음
+(조혈골수는 약 50%는 지방, 이 지방골수도 필요하면 조혈 골수로 전환가능)
+- 지방 골수라 해도 필요하면 조혈 골수로 전환될 수 있음
+* 골수외 조혈(Extramedullary hemopoiesis) : 질환에 따라서는 긴뼈 까지도 조혈에 다시 참여하고 태아기 조혈 기관인 비장과 간에서도 다시 조혈이 일어나는데 이를 골수외 조혈이라 함
+* 조혈 장소의 변화 23Pま25Pま
+- 출생 전 : yolk sac → 간과 비장 → 골수(6-7월부터)
+- 출생 후 : 골수(전체 뼈→ 긴 뼈→ vertebral and pelvis) 에서 가장 많음
+- 성인: 주로 pelvis와 central skeleton에서만 조혈,
+나머지 long bone은 지방으로 대체되며 조혈이 일어나지 않음
+- 나중에 골수 검사를 할 때도 주로 iliac crest에서 함
+참고) 그림의 수치는 정확하지 않으므로 위의 내용을 참고하세요!
+(2) 조혈모세포(Hematopoietic stem cells) 23Pま 조혈모세포: 혈구를 만드는 가장 어린 세포
+- 조혈모세포: ①자기복제(self-renewal) → ②증식(proliferation) → ③분화(differentiation) 과정을 거침
+1개의 세포가 20회 분열하여 백만 개 이상의 성숙한 혈구로 될 수 있는 pleuripotent stem cell 임
+가장 Immature한 pleuripotent stem cell인 Hematopoietic stem cells이 만들어진다.
+- 조혈모세포 존재 확인 방법 : 방사선 조사한 쥐에 다른 쥐의 골수 세포를 주입 후
+비장에 조혈세포 군락을 형성했는지 Colony forming unit spleen (CFUs) 수치를 통해, 시험 관내에
+조혈세포 군락을 형성했는지 Colony forming unit culture (CFUc) 수치를 통해 조혈모세포의 존재를
+확인할 수 있다.
+- 조혈모세포가 있는 곳 : 골수(m/c), 말초혈액, 제대혈액, 태아 간, 태반(placenta derived cell),
+난황낭(yolk sac) 등
+- 조혈모세포 성상 : 면역학적 검사에서 두 가지 대표적인 Marker CD34+, CD38-이고,
+중간크기의 림프구 모양이라는 것 이외는 정확히 정의되어 있지 않음 17ま18ま20ま
+- 조혈모세포의 대표적인 Marker인 CD34+수를 세어 조혈모세포의 존재를 확인할 수 있고, 23ま 26Pま
+CD34+인 조혈모세포는 골수단핵세포의 5.66%, 말초혈액 단핵세포의 1.9%, 제대혈액 단핵세포의 1.7%
+로 존재
+- CD34+이면서 CD13+ 또는 CD19+인 세포는 각각 골수구 계열이나 림프구 계열로 분화를 시작한 세포
+• CD34+, CD13+ : 골수구(myeloid) 계열로 분화를 시작한 세포(neutrophil 같은 granulocyte를 만들어내는 세포) 22ま
+• CD34+, CD19+ : 림프구(lymphoid) 계열로 분화를 시작한 세포(특히 B cell 같은 것을 만들어내는 세포)
+(3) 조혈모세포의 분화 과정 ま 23Pま 26Pま
+① 조혈모세포의 progenitor cell이 어떤 종류의 혈구로 분화되느냐는 생체 외 배양(in vitro culture)으로 확인할 수 있다.
+- 림프구의 일차적 발생장소는 골수 : Pleuripotent hematopoietin stem cell에서 크게
+골수구계열(Common myeloid progenitor), 림프구계열(Common lymphoid progenitor)로 분화됨
+- progenitor cell의 명칭을 CFU (colony-forming unit in agar culture medium)로 표시함
+- Common myeloid progenitor(CFU-GEMM) : 과립구(Granulocyte: 중성구, 호산구, 호염기구),
+적혈구(Erythrocyte), 단구(Monocyte), 거핵구(Megakaryocyte) 등으로 분화
+- Common lymphoid progenitor : T세포, B세포, NK세포로 분화
+- 림프구계열과 골수구계열의 공통 precursor cell이 골수에서 관찰됨
+=> 림프구의 일차적인 발생장소가 골수라는 의미이다.
+빨간색 박스와 처음에 분화하는 ~blast, myeloid와 lymphoid 구분 23Pま해서 읽으셨습니다
+Common myeloid progenitor(CFU-GEMM)는 WBC, RBC, platelet으로 분화하고
+Common lymphoiprogenitors는 lymphoid cell로 분화합니다. 박스친 부분 강조하셨습니다.
+② 골수의 구조
+- 골수 : 피질 골(cortical bone)이 둘러싼 속에 잔가지 골(trabeculae bone)들 사이의 조혈 공간
+- 골수의 주요 구조
+· 잔가지 골과 혈관, 조혈세포, 조혈세포를 둘러싸고 있는 간질세포 (stromal cell) 등
+많은 종류의 세포가 규칙 없이 배열 → 잔가지 골과 혈관을 기준으로 골 주위(paratrabecular),
+혈관 주위(perivascular)로 위치를 표시한다.
+(4) 골수의 조혈 환경
+- 미세환경 (Microenvironment)은 골수에서 조혈모세포를 둘러싸고 있는 환경
+- 미세환경 : 간질세포(stromal cell), 세포간질(extracellular matrix), 조혈인자(hemopoietic growth factor)
+- 간질세포(Stromal cells) : 대식세포(Macrophage), 섬유모세포(Fibroblast), 혈관내피세포(Endothelial cell), 지방세포(Fat cell), 수상세포(Dendritic cell) 등)
+↳ Stem cell이 혼자 성장하는 것이 아닌, 미세환경 안에서 여러 가지 endothelial cell, macrophage,
+fat cell 등의 작용을 받아 성장함을 보여주는 그림
+(5) 조혈 인자(Hemopoietic growth factors)의 종류와 작용
+① 조혈인자
+- 조혈모세포의 분화와 성숙을 자극하는 물질 (성장인자를 의미)
+- 골수 간질세포, 혈관내피세포, 림프구, 섬유아세포, 대식세포 등에서 생산 (위 그림에서 growth factor 참고)
+- 최근 재조합 조혈인자(recombinant growth factor)를 인공적으로 대량 생산 (치료에 이용)
+- 리간드(ligand)나 수용체(receptor)의 종류에 따라 분류 – 20여종이 있다
+· Cytokine Type Receptor : EPO, TPO, G-CSF
+· Receptors of Tyrosine Kinase (RTK) Superfamily : TGF-α, IGF-1
+- 주로 작용하는 조혈모세포에 따라 분류
+표1. 조혈인자와 작용하는 세포 군
+작용하는 세포군
+조혈인자
+Multipotent stem cells
+IL-3, SCF, IL-1
+Myeloid progenitors
+GM-CSF, G-CSF, M-CSF, 17まEpo,
+SCF, IL-3,-4,-5,-6,-9,-11, TPO
+T-Lymphoid progenitors
+IL-2,-4,-6,-7,
+B-Lymphoid progenitors
+IL-2,-3,-5,-6,-7,-11
+참고) SCF=Stem Cell Factor / GM-CSF=Granulocyte Monocyte-Colony Stimulating Factor
+G-CSF = Granulocyte Colony Stimulating Factor, M-CSF = Monocyte Colony Stimulating Factor
+Epo = Erythropoietin (RBC합성에 도움) / TPO = thrombopoietin (platelet 성장시킴)
+T lymphoid progenitors와 B lymphoid progenitors는 면역학 때 배웠을 것이라 하심
+- 각 조혈인자에 대한 수용체는 조혈인자마다 다르다.
+예) M-CSF에 대한 수용체 : M-CSFR(c-fm) / SCF에 대한 수용체 : SCFR(c-kit) 등
+② 조혈 인자의 작용
+- 세포분열(Cell division),
+- 세포 분화결정(Differentiation commitment),
+- 세포성숙유도(Maturation induction),
+- 과립 와 대식구의 기능(Functional activity of mature granulocytes and macrophages).
+- 세포막의 수송능 유지(maintaining membrane transport integrity)
+- 자연살해 방지(preventing cell death by apoptosis) 등
+③ 조혈인자의 임상적 사용 21ま,22Pま23Pま25Pま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을 넣어주어 RBC를 더 생산하게 함 20,17ま (EPO: 신장에서 만들어지는 RBC 성장인자)
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 12ま
+→ 항암 시, Granulocyte, monocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용 22ま
+- 암환자 : 화학요법 후 오는 혈구감소(Neutropenia)를 빨리 회복시키기 위해
+G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell -PBSC- collection) : 조혈모세포이식에 쓸 조혈모세포를 말초혈액에서 다량으로 얻기 위해 G-CSF 투여 후 CD34를 count하고 CD34를 이용해 조혈모세포 채집 14ま, 21ま, 23ま, 25ま
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+- 조혈모세포 이식 시 요즘엔 donor에게 G-CSF를 주입해 peripheral blood에서 stem cell을 얻는다.
+(6) 림프조직과 림프구의 생성
+① 림프조직
+- 일차 림프기관에서 생성 후 이차 림프기관으로 가서 성숙
+일차 림프생성기관
+이차(반응성) 림프생성기관
+태생기 : 난황낭(Yolk sac), 간, 비장
+출생 후 : 골수, 흉선
+림프절, 비장, 소화관 및 호흡기도의 림프조직
+항원 자극 없이 cytokine의 자극만으로 림프조혈모세포가 분열되어 림프구를 형성
+항원 자극으로 림프구 형성
+② 림프구
+1) B-림프구의 생성
+- 골수(일차 림프기관) : 조혈모세포 → Pro-B림프구 → Pre-B림프구 → Mature(성숙) B림프구
+· Pro-B림프구 : CD19(B 림프구 marker)와 TdT(어린세포 marker)가 표현,
+세표표면과 세포질 내에는 면역글로불린(immunoglobulin)이 검출되지 않음
+· Pre-B림프구 : 세포질 내 μ 중쇄(heavy chain) 있음, 세포표면에 면역글로불린은 없음
+· Mature(성숙) B림프구 : 면역글로불린이 세포표면에 나타남
+- 면역글로불린 유전자 재배열이 일어나 다양한 항원에 반응할 수 있는 B림프구가 생성됨.
+- 림프절 등 이차림프기관으로 유주
+- 성숙 림프구가 항원 자극에 의해 최종 분화과정을 거쳐 형질세포(Plasma cell)와 기억 B-림프구 (Memory cell)로 분화
+2) T-림프구의 생산
+- T-림프구는 CD7+인 전흉선세포(Prothymocyte)단계에서 흉선으로 유주하여 흉선의 피막 하 피질에서 분화됨
+- 골수의 조혈모세포 → CD7+ 전흉선세포(Prothymocyte) 단계에서 흉선으로 이동→ Large cortical thymocyte → Small cortical thymocyte → Medullary thymocyte 로 분화 → 이차림프기관으로 이동
+- 분화과정 중 T-cell receptor(TCR) gene rearrangement가 일어나서 1012개 이상의 다양한 T-림프구가 생성됨
+- 성숙된 T-림프구의 항원 Marker : CD2, CD3, CD4, CD8 등
+- T-림프구 항원 수용체(T-cell receptor, TCR) : αβ나 γδ 둘 중 하나
+↳ 대부분 αβ T-림프구
+드물게 γδ T-림프구 : T 림프구중 5% 미만이며, 원시적인 면역반응에만 관여
+비장 적색수질(red pulp), 장관 상피 등 제한된 분포를 보임
+- 이차림프기관 : 림프절의 부피질역(paracortical area)이나 비장의 동맥주위림프초에 분포함
+여기에서 항원 자극으로 세포분열을 일으켜 증식한다.
+③ 림프구의 귀향(Homing)과 재순환(Recirculation)
+- 림프구가 분화된 다음에 이차림프조직으로 유주 하거나 이차 림프조직을 나와 림프관을 통해 순환하다가 다시 림프절로 돌아오는 것
+- 초당 500백만개의 림프구가 혈액을 빠져나가 림프절 등 이차림프조직으로 감
+- 통과하는 관문이 High endothelial venule(HEV) : 림프절 뿐만 아니라 각 림프조직에 분포
+- 비장에서는 정맥동(sinus)을 통해 빠져나감
+- HEV를 통과하는데 이런 순환 때문에 각 림프구가 여러 항원과 접촉할 기회가 많아짐 ->림프구 성숙
+세포성숙에 따른 형태변화
+- 세포크기: 작아진다 (세포크기가 큰 myeloblast, erythroblast, megakaryoblast가 성숙하면 크기가 작아짐)
+- 핵 크기: 작아진다 (핵의 역할이 줄어듦)
+- 핵 진하기: 진해진다 (성숙하면서 핵보다 세포질에서 역할이 많아져서 풀려진 DNA가 점점 응축해서 진해짐)
+DNA가 풀려있는 euchromatin 상태에서 DNA가 뭉친 heterochromatin 상태로 변화하면서 핵이 진해진다.
+⇒ 핵이 빠지고 난 직후인 Reticulocyte가 많은 신생아는 성인보다 MCV값이 크다
+(7) 각 혈구 세포 별 분화 과정
+① Granulocyte 분화과정 ま18,20,21Pま 각 과정의 이름, 특징, 사진 22ま23Pま25Pま26Pま
+Myeloblast→ Promyelocyte→ Myelocyte→ Metamyelocyte→ Band neutrophil→ Segment neutrophil
+분화할수록 핵(Nucleus)이 작아지고 세포질이 대부분을 차지하면서 N/C ratio가 작아진다.
+· 가장 어린 세포
+· ~ blast의 특징 : 핵이 크고(N/C ratio↑), Cytoplasm 역할이 적다. → 대부분이 핵으로 구성됨
+· Chromatin이 곱게 염색됨 (Fine chromatin)
+· 세포질에 RNA가 많아 파란색 염색(basophilic cytoplasm)
+· Nucleoli 보임, granule 이 없다
+· Clumping (뭉쳐짐)
+· 대부분 핵이 한쪽으로 치우쳐 지면서 heavy granule을 갖게 됨
+· Primary granule이 생성되기 시작
+(granule이 30개 이상으로 많아짐)
+· N/C ratio가 감소
+· RNA가 감소하고 protein이 많아지면서 덜 파란색(붉게)을 띰
+· 세포질이 파란색에서 빨간색으로 변함
+· 핵이 한 쪽으로 치우쳐짐
+· N/C ratio 감소
+· 핵이 한쪽으로 들어가기 시작하는 단계
+· 핵이 길쭉해짐
+· band 모양
+· 핵이 더 잘록해지면서 Segment를 가짐
+(=Segment Neutrophil 입니다)
+· pheripheral blood에선 segmented neutrophil이 가장 많다.
+• Clump chromatin 패턴
+- 두 세포의 차이점 15ま14ま13ま12ま 22ま23Pま
+26) 수업때 직접 다루진 않으셨지만 표에서 확인할 수 있는 내용입니다.
+Blast (=Myeloblast)
+(가장 어린세포)
+Segmented neutrophil
+(가장 성숙한 세포)
+N/C ratio ↑ (대부분 핵으로 구성)
+N/C ratio ↓ (세포의 크기도 작아짐)
+No granule
+Specific Granule 존재
+Nucleoli(핵소체) 보이는 경우 많음
+Nucleoli(핵소체) 없음
+Fine chromatin 패턴 (곱게 염색됨)
+Clump chromatin 패턴
+Basophilic cytoplasm (파란 세포질)
+Eosinophilic cytoplasm (붉은 세포질)
+23)앞으로 나오는 사진들 모두 이름, 순서 위주로 보자고 하셨습니다
+② Erythroid maturation 23Pま이름, 순서
+pronormoblast=proerythroblast → basophilic normoblast → polychromatic normoblast
+→ orthochromic normoblast → reticulocyte/erythrocyte
+핵 더 작아지고 Clumping생김
+핵 더작아짐
+erythrocyte와 세포질 색 비슷
+핵이 빠져나감
+파란 cytoplasm을 가짐
+• 가장 어린 세포
+• N/C ratio↑, Fine chromatin 패턴,
+• Basophilic cytoplasm(파란색) 가짐
+orthochromic normoblast에서 ortho= 정통, RBC와 비슷한 색깔의 cytoplasm을 가짐을 의미
+- Pronormoblast는 가장 어린세포로 핵이 튀어나와 있는 Bleb의 형태 띤다.
+Myeloblast와 거의 비슷하나 Reticulocyte는 RNA가 그래도 많이 남아있어 세포질이 더 파랗게 염색되고 핵이 더
+붕 뜬 것 같이 보인다. (색이 다양하게 보여 polychromasia라는 표현을 사용)
+- 성숙할수록 핵이 작아지고 세포질비율이 커지게 된다.
+- Orthochromic normoblast는 핵이 점같이 보이고 RBC로 거의 다 성숙된 상태이다.
+- 핵이 빠져나가면서 Reticulocyte, RBC가 된다.
+③ Monocyte & Lymphocyte maturation 23Pま
+1) Monocyte maturation
+- Monoblast → Promonocyte → Monocyte (Peripheral blood 세포 중 가장 큼)
+→ 조직으로 나오면 Macrophage (or Histiocyte)
+- Monoblast : 가장 어려서 N/C ratio가 높고 fine chromatin 패턴을 가지며,
+Basophilic cytoplasm 특징을 가짐
+- 조직에서는 macrophage, peripheral blood에서는 monocyte라고 불림
+2) Lymphocyte maturation
+- Lymphoblast → Prolymphocyte → Lymphocyte → Plasma cell, Atypical lymphocyte
+- Lymphocyte: 핵이 대부분을 차지하고 Cytoplasm이 작음
+- Plasma cell의 3가지 특징 26Pま 22Pま18Pま 아래 그림 빨간색 네모 plasma cell에서 확인
+① 핵이 한쪽으로 치우침
+② Basophilic한 세포질(파랗게 염색된 세포질)
+③ 핵주위가 하얗게, Perinuclear hollow
+plasma cell 모양은 잘 봐두고요~ 라고 언급하셨습니다. 21Pま
+- Multiple myeloma(다발성 골수종)가 Plasma cell이 증가해서 생기는 질환
+20Pま가장 어림
+핵이 조금 들어감
+fine chromatin 패턴
+clumped
+chromatin 패턴
+20Pま가장 어림
+자세한 설명보다는, 이름과 사진, 순서 위주로 공부하면 좋을 것 같습니다
+④ Megakaryocyte maturation (거대핵세포)
+- Megakaryoblast → Promegakaryocyte → Megakaryocyte → Platelet
+- Megakaryoblast는 가장 어린세포이고 핵이 커서 N/C ratio가 높고 20Pま
+파랗게 염색되는 Basophilic cytoplasm을 가지고 Nucleoli가 관찰되는 특징을 가짐
+- Cytoplasm이 떨어져나가면서 Platelet이 된다. 23Pま
+- platelet 수를 세어 thromocytopenia가 있는지 thrombocytosis가 있는지 보게 됨
+→ Megakaryoblast의 다른 blast와 감별점 : Cytoplasm이 떨어져 나가면서 Platelet이 되므로
+삐죽한 모양이 보임(Cytoplasm projection있음)
+- N number는 증가(n→2n→4n) 하지만 Cell division(Mitosis)은 일어나지 않아 Cell의 크기가 커진다. 26Pま
+- 골수 검사를 해서 보면 가장 크게 보이는 세포
+- Platelet : 핵이 없는 것이 특징적이며 지혈작용 관여한다. RBC보다 작고, 파랗게 염색됨
+2. Heme 대사 heme의 대사부분은 빠르게 진행하셨습니다.
+(1) Heme 생합성
+- Heme은 Porphyrin의 iron chelate 복합체
+- Heme 합성장소 : 대부분 골수, 그 다음으로 간 등 거의 모든 조직
+- Heme+Globin=Hemoglobin → Hb+RBC: Oxygen transport
+(2) Heme 생합성의 단계
+① δ-aminolevulinic acid(ALA)의 합성
+② Porphobilinogen(PBG)의 생성
+③ Uroporphyrinogen III의 형성
+④ Coproporphyrinogen III의 형성
+⑤ Protoporphyrinogen III의 형성
+⑥ Protoprophyrin III의 형성
+⑦ Heme의 형성
+TCA cycle에서 succinyl coenzyme A에서 glycine이 나오게 되고 단계를 거쳐서 prophobilinogen이
+되고 철 (Fe2+)이 붙게 되어 HEME이 됨
+(1~6 순서만 빠르게 훑고 heme 가운데 철이 들어간다는 점만 언급하고 넘어가셨습니다.)
+2
+1
+3
+4
+5
+6
+7
+(3) Heme 생합성의 조절
+- Heme 합성의 Rate-limiting step(조절단계): Glycine + Succuinyl CoA → ALA (ALA synthase의해 촉매)
+- Heme 합성에 관여하는 여러 가지 효소 중 ALA synthase(촉매)의 활성이 가장 낮음
+→ 이 효소가 속도조절 효소 (rate limiting enzyme)
+(4) 포르피린증 (Porphyria)
+: Porphyrin 또는 그 전구체의 과잉생산 (heme 합성이상)으로 그 배설이 증가하는 질환
+어떤 Porphyria는 유전성이나 후천적으로 생기기도 한다
+1) 급성 포르피린증 : 18Pま 주로 신경내장발작
+- Acute intermittent porphyria, Hereditary coproporphyria, Varigate porphyria가 속함
+- 자율신경계, 말초신경계, 중추신경계 기능장애
+- 신경병증 기전: 포르피린과 전구물질의 축적, 신경조직의 heme 결핍
+- 다른 경로로 생성된 비정상 산물의 축적 → 신경계의 기능장애
+2) 비급성(피부성) 포르피린 : 18Pま 피부의 광과민
+- Porophyira cutanea tarda, Congenital erythropoietic porphyria,
+Erythropoietic protoporphyira가 속함
+3. 글로빈 합성
+(1) 글로빈 합성 21ま
+- 장소: 적혈모구와 망상적혈구의 세포질 내 리보솜에서 합성
+- 4개의 폴리펩티드가 모여 혈색소를 형성
+- 태아 α2γ2 (HbF) -> 성인 α2β2 (HbA)
+- HbF는 태아에서 전 혈색소의 90% 차지하지만 성인에서는 1%미만으로 존재21,20,18,17ま 23,25Pま
+· 성인의 혈색소 : 97%의 HbA(α2β2), 1.5-3.5%의 HbA2(α2δ2), 1% 미만의 HbF(α2γ2)
+- α-chain : 태아 때부터 성인까지 나옴
+γ-chain : 주로 fetus 때 나옴
+β-chain : 주로 adult 때 나옴
+아래의 표 : 빨간색만 읽으심
+- 태아와 성인 Hb 및 구성성분 비교 20Pま
+태아
+성인
+주요 Hb : HbF(α2γ2) 18ま20ま
+주요 Hb : HbA(α2β2)
+→ HbA2(α2δ2) : 소량, HbF(α2γ2) : 극소량
+α-chain, γ-chain이 많음
+α-chain, β-chain이 많음
+(그 다음으로 δ-chain이 많음)
+- 표2. Normal hemoglobins 21ま
+Name
+Designation
+Molecular Structure
+Proportion
+Adult(%)
+Newborn(%)
+Adult hemoglobin
+Hemoglobin A2
+Fetal hemoglobin
+Portland
+Gower - 1
+Gower - 2
+A
+A2
+F
+-
+-
+-
+α2β2
+α2δ2
+α2γ2
+ζ2γ2
+ζ2ε2
+α2ε2
+97.0
+2.5
+<1.0
+0
+0
+0
+20.0
+0.5
+80.0
+0
+0
+0
+26) 빨간색 글씨 언급하셨습니다
+(2) Hemoglobin 형성과정 (간단하게 하심)
+↳ glycine과 Succcinyl CoA가 합쳐져서 δ-ALA가 되고 이것이 porphobilinogen, protoporphyrin이 됨. 여기에 장에서 섭취된 철이 들어와 heme synthase에 의해 Heme 형성됨.
+mitochondria를 나간 Heme이 globin과 결합해 Hb형성
+(3) 글로빈 이상에 따른 용혈 질환
+- 글로빈을 구성하는 폴리펩티드사슬 구조이상 : 혈색소병(Hemoglobinopathy)
+- 글로빈 폴리펩티드사슬의 합성장애 : 지중해빈혈(Thalassemia) (우리나라엔 드물지만 외국사람들이 들어오면서 최근에 좀 보임) → α-chain 또는 β-chain이 안 만들어짐
+- 두 질환은 상당수에서 겹치는데, 많은 수의 혈색소구조이상에서 혈색소 합성장애도 동반
+4. 말초혈액도말 (peripehral blood smear)
+: Blood cell 형태 (RBC, WBC, Platelet morphology)를 보기 위해 가장 많이 시행하는 검사이고
+진단검사의학과에서 판독한다. 형태변화를 통해서 많은 질병 정보를 획득
+→ CBC에 이상이 있는 경우 혈구모양을 보기 위해 시행
+(1) preparation of blood smear (혈액도말 표본 만드는 법)
+- Slide wedge method(가장 많이 사용)
+① 말초혈액을 유리슬라이드에 한 방울 떨어뜨린 후 다른 슬라이드로 쭉 밀어 혈액도말을 만듬
+② Wright (Gimsa) stain을 시행하여 혈구들이 가장 잘 퍼져있는 부분을 현미경으로 관찰하여
+혈구들의 형태의 이상을 관찰 (염색방법: Wright stain)
+참고) 진단검사의학과에선 Wright stain을 병리과에서는 H&E stain을 주로 사용
+- ideal zone: RBC가 가장 안 겹친 곳, 이곳에서 부터 안쪽으로 올라가면서 관찰
+(2) Morphology of RBC
+- 정상 RBC는 전자현미경사진에서 움푹 들어간(concave한) 형태를 띠고
+이 형태는 일반광학현미경에서 가운데가 하얗게 보이게 되는데
+이를 Central pallor라고 한다.
+- 정상 RBC : ① 모두 모양 비슷 + ② central pallor(전체 직경의 1/2~1/3)
+① Size
+- 림프구와 크기 비교 : Microcytic(LΦ보다 작음) < Normocytic(정상) < Macrocytic(LΦ보다 큼)
+- 정상크기 : 7~8um (정상 RBC는 성숙림프구보다 약간 작은 비슷한 정도)
+→ 그래서 크기를 Lymphocyte를 기준으로 비교해 비슷하면 Normocytic이라고 한다.
+구분
+Microcytic RBC
+Normocytic RBC (정상)
+Macrocytic
+MCV
+79보다 작을때
+80~96
+97보다 클 때
+형태
+림프구보다 작음
+central pallor가 넓어져 있음
+IDA 23Pま 26Pま
+림프구와 같음
+(비슷)
+일정한 크기의 세포들
+림프구보다 큼
+central pallor가 거의 없음
+- Anisocytosis(세포 부동증) : RDW>14.5 이상 시 다양한 크기의 적혈구가 나타나는 경우, RDW가 커짐 ‘적혈구 크기 다양성’ 참고) RDW = standard deviation / MCV
+- Iron deficiency anemia(IDA): 림프구보다 작은 세포 보임(Microcytic RBC) + Anisocytosis
+② Poikilocytosis 18,20,21Pま23Pま25Pま 26Pま - 25검)적혈구 크기가 다양한 Aniocytosis와 구별
+: 모양이 다양하게 출현한 경우 변형적혈구증가증
+- Target cell : 표적적혈구 (과녁 모양)
+· 과녁모양의 Central pallor가 존재하고 정상 적혈구보다
+얇으며 가운데와 주위부분만 염색되어 표적모양을 보임
+· Obstructive jaundice, Hypochromic anemia (Thalassemia),
+Post-splenectomy 시 주로 나타남
+- Schistocyte(Fragmented RBC) : 분열적혈구 (찢어진 모양)
+· RBC가 깨지거나 찢어져 보임. Helmet cell, 삼각형 세포 등
+형태를 규정할 수 없는 모양의 세포가 여기에 속함
+· 용혈이 발생했다는 증거
+· Microangiopathic hemolytic anemia(MAHA)에서 주로 관찰 21ま18ま
+→ RBC가 비정상적인 Microvessel(thrombus가 있는...)을
+통과하면서 찢어지기 때문
+- Schistocyte = anemia시 관찰가능
+- Tear drop cell : 누적적혈구 (눈물방울 모양)
+· 눈물방울 모양
+· Myelofibrosis (골수섬유화증)에서 관찰 됨.
+→ 골수가 섬유화되면 RBC가 제대로 안 만들어짐
+- Elliptocyte : 타원형적혈구
+· 긴 타원형의 적혈구
+· Hereditary elliptocytosis (선천적 질환), Iron deficiency anemia(IDA),
+Sickle cell anemia에서 관찰 됨.
+- Spherocyte : 구상적혈구 20Pま: 모양을 잘 봐두세요, 23Pま
+· 가운데의 엷은 부분이 사라지고 진한 빨간색을 띄며
+직경이 감소하여 작게 보임.
+↳ central pallor 없음 즉, concave(오목함) 없기 때문
+→ 구모양 으로 변함
+· Hereditary spherocytosis(선천적 질환), Acquired hemolytic anemia, Directy physical injury (burn)에서 관찰 됨.
+Acquired hemolytic anemia는 RBC에 대한 항체가 생성되는 질환입니다.
+- Stomatocyte : 구(口)상적혈구 (입모양 적혈구)
+- Acanthocyte : 유극적혈구 (핵이 뾰족뾰족 나와 있음)
+(3) Erythrocyte incusions 20,21Pま
+19ま
+Basophilic stippling
+푸른 점 여러 개
+· 성분 : Ribosome Aggulutination
+(리보솜이 뭉쳐있는 모양)
+· 형태 : fine to coarse granule로 deep blue나타남
+RBC내 푸른 점이 많이 보임,
+RBC내 inclusion body가 존재
+· 질환 : 주로 납중독(1~10%),
+Severe anemia,
+Megaloblastic anemia
+Howell-Jolly bodies
+푸른 점 하나
+· 성분 : Nuclear remnant
+( 핵 잔존물 : 원래 spleen에서 제거되어야 하는데 splenectomy 후 제거되지 못해 말초혈액에 남게 됨)
+· 형태 : 진하게 염색된 점
+RBC내 푸른 점이 한개 보임!
+· 원인 : Abnormal erythoropoiesis
+· 질환 : After splenectomy,
+Pernicious anemia (megaloblastic anemia), Hemolytic anemia
+모두 기출에 나온 선지
+Rouleaux formation
+(룰로 포메이션, 연전현상)
+18Pま
+발음 - 롤렉스x 룰로O
+· 형태 : 적혈구들이 동전 쌓아놓은
+모양으로 줄지어 배열
+· 혈장에 fibrin, globulin(protein)이
+증가한 경우 잘 발생!
+RBC가 잘 뭉치게 되고 ESR도 증가
+· 질환 : Multiple myeloma (Plasma cell 증가), Macroglobulinemia (Ig가 증가된 경우, IgM Ab있을때) 등 paraproteinemia가 심한질병에서 잘 나타남
+→ Abnormal ptn. 증가
+<기출문제>
+<2025 기출문제>
+07
+다음 중 peripheral stem cell collection을 위해 사용되는 조혈인자는?
+① erythropoietin(EPO)
+② G-CSF
+③ IL-2
+④ IL-4
+⑤ thrombopoietin(TPO)
+답 : ②
+peripheral stem cell collection을 위해 사용하는 것은 G-CSF입니다. 교수님께서 수업때 다루시진 않았지만 stem cell 자체를 증식시키는 것은 SCF등의 인자들이지만 이는 부작용 위험이 높아 stem cell collection을 위해 쓰이지는 않고 G-CSF를 이용해 stem cell을 peripheral로 mobilization시키는 원리라고 합니다.
+(5) 조혈 인자(Hemopoietic growth factors)의 종류와 작용
+① 조혈인자
+- 조혈모세포의 분화와 성숙을 자극하는 물질 (성장인자를 의미)
+- 골수 간질세포, 혈관내피세포, 림프구, 섬유아세포, 대식세포 등에서 생산 (위 그림에서 growth factor 참고)
+- 최근 재조합 조혈인자(recombinant growth factor)를 인공적으로 대량 생산 (치료에 이용)
+- 리간드(ligand)나 수용체(receptor)의 종류에 따라 분류 – 20여종이 있다
+· Cytokine Type Receptor : EPO, TPO, G-CSF
+· Receptors of Tyrosine Kinase (RTK) Superfamily : TGF-α, IGF-1
+- 주로 작용하는 조혈모세포에 따라 분류
+표1. 조혈인자와 작용하는 세포 군
+작용하는 세포군
+조혈인자
+Multipotent stem cells
+IL-3, SCF, IL-1
+Myeloid progenitors
+GM-CSF, G-CSF, M-CSF, 17まEpo,
+SCF, IL-3,-4,-5,-6,-9,-11, TPO
+T-Lymphoid progenitors
+IL-2,-4,-6,-7,
+B-Lymphoid progenitors
+IL-2,-3,-5,-6,-7,-11
+참고) SCF=Stem Cell Factor / GM-CSF=Granulocyte Monocyte-Colony Stimulating Factor
+G-CSF = Granulocyte Colony Stimulating Factor, M-CSF = Monocyte Colony Stimulating Factor
+Epo = Erythropoietin (RBC합성에 도움) / TPO = thrombopoietin (platelet 성장시킴)
+T lymphoid progenitors와 B lymphoid progenitors는 면역학 때 배웠을 것이라 하심
+- 각 조혈인자에 대한 수용체는 조혈인자마다 다르다.
+예) M-CSF에 대한 수용체 : M-CSFR(c-fm) / SCF에 대한 수용체 : SCFR(c-kit) 등
+② 조혈 인자의 작용
+- 세포분열(Cell division),
+- 세포 분화결정(Differentiation commitment),
+- 세포성숙유도(Maturation induction),
+- 과립 와 대식구의 기능(Functional activity of mature granulocytes and macrophages).
+- 세포막의 수송능 유지(maintaining membrane transport integrity)
+- 자연살해 방지(preventing cell death by apoptosis) 등
+③ 조혈인자의 임상적 사용 21ま,22Pま23Pま25Pま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을 넣어주어 RBC를 더 생산하게 함 20,17ま (EPO: 신장에서 만들어지는 RBC 성장인자)
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 12ま
+→ 항암 시, Granulocyte, monocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용 22ま
+- 암환자 : 화학요법 후 오는 혈구감소(Neutropenia)를 빨리 회복시키기 위해
+G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell -PBSC- collection) : 조혈모세포이식에 쓸 조혈모세포를 말초혈액에서 다량으로 얻기 위해 G-CSF 투여 후 CD34를 count하고 CD34를 이용해 조혈모세포 채집 14ま, 21ま, 23ま
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+- 조혈모세포 이식 시 요즘엔 donor에게 G-CSF를 주입해 peripheral blood에서 stem cell을 얻는다.
+<2023년도>
+66. 다음 중 적혈구 증가목적으로 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin (TPO)
+④ IL-4
+⑤ IL-2
+답: ②
+[풀이] EPO는 RBC합성 증가 목적으로 사용되는 조혈인자입니다.
+26. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+6. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO)
+3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설> 답: ① (2014년 26번동일)
+08
+적혈구 크기 다양성의 범위로써, 개개 적혈구 크기의 분포 CV값은?
+① Hematocrit
+② MCV
+③ MCH
+④ MCHC
+⑤ RDW
+답 : ⑤
+적혈구 크기 다양성을 나타내는 수치는 RDW입니다.
+다음 개념들의 정의는 빈출되는 주제이니 반드시 기억하셔야 합니다.
+- Hct : 혈액 전체 부피에 대한 적혈구 부피의 비
+- MCV : 적혈구의 평균 용적을 나타내는 지수
+- MCH : 적혈구 한 개당 혈색소량
+- MCHC : 적혈구 한 개당 평균 혈색소 농도
+- RDW : 적혈구 크기 다양성의 범위(MCV 다양성의 정도) / 개개 적혈구 크기의 분포 CV(변동계수)값
+- RPI : 적혈구 생성이 적절하게 일어나는지를 판별하는 지표
+3. 적혈구 정상치기억해두세요~ 13Pま 14Pま(21, 20 숫자언급 x 이런 정보를 활용하는게 우리 과가 하는 일이다)
+◉ 실제 측정: 적혈구수, MCV, Hb
+◉ 계산 : Hct, MCH, MCHC
+- CBC통해 Hct, Hb, RBC count, MCV, MCH, MCHC, WBC differential count 등 알 수 있다.
+- WBC는 4000~10000μL가 정상 수치이고 이를 넘어가면 leukocytosis, 이보다 작으면 leukocytopenia
+- Hematocrit과 hemoglobin의 경우 정상에서 남자의 수치가 더 높다.
+- RBC index인 MCV, MCH, MCHC 도 확인 가능 (아래에서 바로 설명).
+WBC differential count에서 많은 것이 segmented neutrophils, 그 다음으로 lymphocytes,
+monocytes, eosinophils, basophils
+1) 혈색소(hemoglobin, Hb) :
+적혈구에대한 parameter. Hb가 적으면 anemia(빈혈), 많으면 polycythemia(적혈구증가증)
+(1) 혈색소 농도 측정
+- 시안메트헤모글로빈(cyanmethemoglobin, HiCN) 방법
+- 혈액을 potassium fenicyanide 와 potassium cyanide용액에 희석하면 최종적 산물로서 안정적인 HiCN이 생성되는데 분광광도계 540nm에서 흡광도를 측정해 표준 HiCN용액의 흡광도와 비교하여 농도를 환산한다.
+(2) 혈색소 측정 시 발생할 수 있는 오류의 원인 (흡광도에 영향을 주는 요인들)
+① 비정상 혈장 단백 존재 ② 고지혈증 ③ 백혈구수 증가증( > 30 X 109/L)
+④ 정맥채혈이 제대로 되지 않았을 때
+==> 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒① ~ ③은 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒④는 혈액을 농축시켜 혈색소 농도와 세포수가 실제보다 높게 측정될 수 있음
+이렇게 측정되어 나온 Hb 값에 따라 anemia인지 판단
+2) 헤마토크리트(Hematocrit, Hct) ‘MCV X 적혈구수’의 계산에 의해 간접적으로 측정 or 수기법으로 직접 측정
+◉ 혈액 전체 부피에 대한 적혈구 부피의 비 (% or L/L) 王まHb X 3 = Hct
+◉ 4℃에서 24시간 안정
+◉ 실온에서 6시간 이상 방치 시 Hct와 MCV 증가
+◉ 정상치: 0.41~0.51(남자), 0.36~0.45(여자) (여자가 상대적으로 낮다, 남성의 경우 45%면 정상)
+남성 여성 정상치 기억 22Pま23Pま
+◉ Hct는 혈액내 적혈구 농도 반영, 총 적혈구용량은 반영하지 않는다
+ex) 임산부: Hct 감소, 총 순환적혈구 수 유지
+◉ 헤마토크리트 측정
+- 자동화 기계에서 ‘MCV X (적혈구수)’ 의 계산에 의해 간접적으로 측정된다.
+- Microhematocrit capillary tube 이용한 수기법 (capillary tube에 혈액을 넣고 centrifuge를 해서
+돌리게 되면 혈구층이 나타나는데 이 길이를 직접적으로 측정)
+3) 적혈구 지수(Red blood cell indices): MCV, MCH, MCHC 22,21,20,18Pま13,14,18,20, 23ま
+(1) MCV (Mean corpuscular volume)
+: 적혈구의 평균 용적(volume)을 나타내는 지수 20Pま
+: 적혈구와 헤마토크리트로 계산 가능하나 보통 자동화기기에서 직접 측정
+: MCV = hematocrit(L/L) X 1,000/red cell count(X1012/L)
+: 단위= fL(10-15L)
+: 정상치= 80~96 fL 20Pま19Pま cf) 80미만: microcytic, 96이상: macrocytic 정상: normocytic
+: MCV 오류 원인 – 한랭응집질환(cold agglutinin disease)
+• 정상 MCV histogram (80~96fl) • IDA(철결핍빈혈) 환자 MCV histogram : Hb만드는데 중요한 철이 결핍되어 적혈구용적이 작아져 MCV값 감소
+• RBC volume이 낮아진 것 확인 (79정도) left shift
+철 복용후 IDA 환자 MCV histogram =>Dimorphism (20,21,23 :X)
+(2) MCH (Mean corpuscular hemoglobin) 20Pま
+: 적혈구 한 개당 혈색소량 20ま
+: MCH = hemoglobin(g/L)/red cell count(X10-12/L)
+: 단위= pg(10-12/L)
+: 정상치= 27~33 pg 20Pま19Pま
+: MCH 감소 원인
+혈색소합성 장애-thalassemia, IDA(철 결핍성 빈혈) → MCV와 MCH 둘다 감소
+: MCH 오류 원인
+혈장의 혼탁도 증가(고지혈증, 백혈구증가증) 때는 혈색소 측정에 오류가 발생하여
+MCH 값에도 오류 발생
+(3) MCHC (Mean corpuscular hemoglobin concentration) 22ま
+: 적혈구 한 개당 평균 혈색소 농도 20Pま 20ま
+: MCHC = hemoglobin (g/dL)/hematocrit (L/L)
+: 정상치= 33~36 g/dL 20Pま
+: 혈색소합성의 감소가 적혈구 크기의 감소보다 더 심한 빈혈 → MCHC 감소
+iron deficiency anemia의 경우 MCHC의 감소를 보고 많이 판단
+: MCHC 오류 원인
+헤마토크리트나 혈색소 측정에 영향을 주는 요소들
+고지혈증, 백혈구증가증, plasma trapping, 비정상 적혈구
+: MCHC 비정상적 증가
+유전구상적혈구증(hereditary spherocytosis): 선천적으로 구상적혈구가 증가되어있음.
+혈색소C질환(HbC disease)
+동형 겸상적혈구빈혈,
+cf. MCHC가 37 g/dL 이상➜ 결정화(crystallization)
+MCHC의 오류, 증가의 원인엔 이런 것들이 나와 있다 하고 넘어가셨습니다
+(4) RDW (Red cell distribution width) 23ま
+① 정의
+① 적혈구 크기 다양성의 범위 (크기가 제각각이면 값 증가) 20ま
+② 개개 적혈구 크기의 분포 CV값
+③ 정상치 : 11.6~14.6%
+② 측정 원리
+: 자동화장비를 이용하여 개개 적혈구의 MCV를 측정하고 MCV의 분포 분석
+: RDW = (Standard deviation of MCV ÷ mean of MCV) × 100.
+RDW가 크다는 것은 적혈구 크기가 다양하다는 것을 의미한다.
+③ 임상적 의의
+: 철결핍빈혈 시 다른 적혈구 측정치보다 조기에 비정상(높다) cf) 14.5 정상
+IDA의 경우 CV값의 분포가 다양하고 RBC 크기 차이가 많이 나서 RDW가 크다
+: 적혈구 분절, 응집(agglutination), 이형집단(dimorphic cell population) 시 유용
+: 한랭응집질환이나 수혈 받은 직후 환자의 적혈구는 bimodal population
+(두 개의 봉우리같이 보인다)
+CV (Coefficient of Variation) 변동계수 ==> 분산(variance)의 단점 보완
+A집합: 100, 200, 300, 400, 500 ==> 분산: 20,000
+B집합: 10, 20, 30, 40, 50 ==> 분산: 200
+==> 표준편차를 평균으로 나누어 숫자 크기에 차이가 있어 평균값이 서로 차이가 나는 경우와 서로 다른 측정단위를 사용한 경우에 분산(표준편차)의 단점을 보완할 수 있으며 평균을 기점으로 퍼져있는 정도를 위와 같은 상황에서도 파악할 수 있다.
+RDW 증가상태 (정상14.5) -IDA시 주로 높게 측정
+21, 22, 23, 25) 위 그래프 및 설명 X, 강의안X
+17. 다음 각 적혈구 지수에 대한 설명으로 옳은 것은? (2014년)
+➀ MCV는 적혈구의 평균 면적을 나타내는 지수이다.
+➁ Hematocrit는 혈액 전체 부피에 대한 적혈구 면적의 비를 나타낸다.
+➂ MCH는 적혈구 한 개당 평균 혈색소 농도를 나타내는 지수이다.
+➃ MCHC는 적혈구 한 개당 혈색소량을 나타내는 지수이다.
+➄ RDW는 적혈구의 크기의 범위를 나타내는 지수이다.
+[정답] ➄
+38
+54세 여자가 창백함을 주소로 내원하였다. CBC 검사에서 Hb 9.3 g/dL, WBC 5,800/uL, Platelet 410,000/uL, MCV 75fL, MCH 25pg, MCHC 28g/dL이었고 Cr 2.5 mg/dL, BUN 40mh/dL, serum iron 20 ug/dL(참고치: 60-150 ug/dL), TIBC 380(참고치: 280-360 ug/mL), fertitin 10ng/mL(참고치: 15-200 ng/mL)이다. 가장 적절한 진단은?
+① Paroxysmalnocturnalhemoglobinuria(PNH)
+② Thalassemia
+③ Iron deficiency anemia
+④ megaloblastic anemia
+⑤ anemia of chronic disease
+답: ③
+본 학습부 내용만으로 답을 낼 순 없지만 제시된 조건을 보고 IDA가 MCV, MCH가 모두 감소하는 질환임을 확인할 수 있습니다.
+먼저 serum iron이 감소한 것을 보아 IDA(iron deficiency anemia) 또는 ACD(anemia od chronic disease)
+를 의심해 볼 수 있습니다. 이 둘을 감별하기 위해서는 페리틴(저장철)과 철결합능(TIBC)를 보면 됩니다.
+IDA의 경우 페리틴(저장철)이 적어 보상적으로 TIBC가 증가되어 있지만 ACD의 경우 페리틴은 많으나 만
+성질환으로 인해 TIBC가 감소한 것입니다. 따라서 이 문제에서는 페리틴이 낮고 TIBC가 높기 때문에 IDA
+임을 알 수 있습니다.
+4) 철결핍성 빈혈 (Iron deficiency anemia, IDA) 王ま21ま/ 18,19,21,22,25Pま/ 국시왕마
+: 철 결핍으로 Hb 생산이 되지 않아 anemia가 나타남
+: MCV, MCH, MCHC 모두 감소, RDW 증가 ⇒ IDA 대표적인 검사소견
+(cell distribution 증가 → 큰 것 작은 것 골고루)
+(1) 말초혈액 소견 18Pま
+RBC도말소견 (특징 3가지)
+①microcytic hypochromic appearance
+(크기가 작고 central pallor)
+②anisocytosis (=RDW↑: RBC 크기 다양) ③poikilocytosis (이상한 모양의 RBC가 많음)
+←대표적인 그림!
+IDA의 대표적인 말초혈액 소견을 쓰라고 하면 3가지를 기술 할 수 있어야 함
+-lymphocyte와 비교했을 때 cell size가 작음 (microcytic; MCV↓)
+-가운데가 뚫려 있는 형태, central pallor가 넓어짐 (hypochromic; MCH↓, MCHC↓)
+-size가 다양함 (anisocytosis; RDW↑)
+-이상한 모양의 RBC가 많음 (poikilocytosis)
+(2) 골수검사 소견 ⇒ 확진 검사 (iron 검사)
+- 골수의 Macrophage내에 stored iron(파란 염색 과립)이 감소.
+- BM aspiration smear에서 Iron stain→ marrow particle의 macrophages 내에 Iron granules
+(파란 과립) 출현을 확인시, 철결핍성 빈혈에서는 파란 과립이 보이지 않음
+Iron stain : Decreased
+Iron stain : Normal
+파랗게 철 보임
+ま 원인규명에 필요한 검사?
+- MCV, MCH, MCHC 모두 감소, RDW 증가 + 골수검사(iron검사: 확진검사)
+< Laboratory features in microcytic hypochromic anemia> 王ま/18,20,21,22,25Pま/ 20,21ま
+Iron deficiency
+ACD
+thalassemia
+sideroblastic anemia(드물다)
+Serum iron
+↓
+↓
+N(↑)
+↑
+Serum TIBC
+↑
+N-↓
+N
+↓
+Serum ferritin
+↓
+N-↑
+N-↑
+↑
+Iron stores
+↓
+N-↑
+N-↑
+↑
+% sideroblast
+↓
+↓
+N
+↑
+iron deficiency와 ACD 감별 중요.
+- serum ferritin은 iron의 storage를 반영, TIBC(total iron binding capacity)
+- IDA : serum iron↓-> iron storage↓(serum ferritin↓) ->보상적으로 iron과 결합하려는
+TIBC(total iron binding capacity)↑
+: 골수에 저장 철이 없기 때문에 골수에서 Hb가 감소해 적혈구 감소, iron stores도 감소
+- ACD : 여러 만성질환으로 TIBC↓or normal-> serum iron ↓
+: 저장되있는 철은 많으나 실제 철을 활용하지 못하는 경우라서 serum ferritin 증가
+- Thalassemia : iron 합성, 사용하는데 별 문제가 없어 철 관련 검사 결과 정상
+- Sideroblastic anemia : serum ferritin ↑ (나중에 설명) 언급x
+38. 54세 여자가 창백함을 주소로 내원하였다. CBC검사에서 Hb 9.3 g/dL, WBC 5800/μL, PLT 410000/μL, MCV 75 fL, MCH 25 pg, MCHC 28 g/dL 었고 creatine 2.5 mg/dL, BUN 40mg/dL , serum iron 20μg/dL (참고치 60-150μg/dL), TIBC 380μg/mL (참고치 280-360 μg/mL), Ferritin 10ng/mL (참고치 15-200 ng/mL). 가장 적절한 진단은?
+1) Megaloblastic anemia
+2) Paroxysmal nocturnal hemoglobinuria(PNH)
+3) Thalassemia
+4) Iron deficiency anemia
+5) Anemia of chronic disease
+답: ➃
+29. 54세 여자가 창백함을 주소로 내원하였다. CBC 검사에서 Hb 9.3 g/dL, WBC 5,800/µL, Platelet 410,000/µL, MCV 75 fL, MCH 25 pg, MCHC 28 g/dL였고, Creatinine 2.5 mg/dL, BUN 40 mg/dL, serum iron 20 µg/dL (참고치 60-150 µg/dL), TIBC 380 µg/mL (참고치 280-360 µg/mL), Ferritin 10 ng/mL
+(참고치 15-200 ng/mL). 가장 적절한 진단은?
+1) Megaloblastic anemia
+2) Paroxysmal nocturnal hemoglobinuria(PNH)
+3) Thalassemia
+4) Iron deficiency anemia
+5) Anemia of chronic disease
+<해설> 답: ➃ (2015년 38번 동일)
+68
+다음 중 ESR이 정상인 것은?
+① 마크로글로불린혈증
+② 다발성골수종
+③ 류마티스 관절염
+④ 전염성 단핵구증
+⑤ 교원질환
+답: ④
+전염성 단핵구증을 제외한 나머지 보기는 ESR이 증가하는 질환입니다.
+10.3 적혈구침강속도 Erythrocyte sedimentation rate, ESR 13 14Pま
+↳감염질환이 있을 경우 검사를 하게 된다.
+1. 정의 20Pま
+● 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간(1h)동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리를 ESR이라고 한다.
+● 적혈구침강속도(erythrocyte sedimentation rate, ESR)는 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사이다.
+2. 적혈구 침강의 3단계 - 거리를 측정, 최근에는 장치로 측정
+① 1단계(초기 10분): 연전 형성(Rouleaux formation)
+② 2단계(다음 40분): 적혈구 침강(settling)
+③ 3단계(최종 10분): 적혈구 적층(packing)
+3. 측정방법 23Pま
+→ 전통적인 방법 - 위에서 얼마나 내려왔는지를 측정
+1) Westergren법
+: 표준방법 – 구연산 나트륨을 이용
+2) 변형Westergren법
+: 변형 Westergren법은 구연산 나트륨 대신에 EDTA를 항응고제로 사용
+(CBC검사와 동시에 ESR측정)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+↳ 시간, 인력이 많이 들고 채혈량이 많이 필요하여 부담되므로 최근에는 자동화 기기를 이용함
+4) 기타 ESR 측정법 (자동화 기기: Test-1 series) 22ま
+: Test-1 series, Ves-matic 20 instrument, SEDISYSTEM 등
+: 온도, 기울기, 진동 및 기압 등의 영향 없이 안정된 결과
+● Test-1 series
+① 최소량의 검체(150 μL)로 동시에 60검체
+- 빠르게 다량의 검체를 측정 할 수 있다는 장점
+② 검체 당 20초의 속도로 분석
+5. 정도관리 제대로 검사되고 있는지..
+① 정도관리물질을 이용해서 측정
+② 환자검체를 이용: 통계, 무작위 이중검체
+5. 해석 13ま22ま23ま, 14Pま21Pま23Pま (수업 중 이게 중요하다고 언급)
+1) ESR 증가 22 21 20 19 Pま
+: 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+→ RBC에 달라붙어 ESR증가, 세균감염은 neutrophilia 소견 보임
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈, collagen vascular disease
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+↳ 비특이적으로 많이 증가되므로 특이성은 떨어진다고 볼 수 있다. 어떤 세균에 감염되어도 증가
+2) ESR 감소 23Pま21,20 Pま (12ま - 비정상모양의 적혈구)
+: 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+3) ESR 정상 23ま 23Pま바이러스
+: 전염성 단핵구증 (바이러스질환 ESR 정상), 국소적인 감염, 양성 신생물
+4) ESR 임상적 활용
+: 민감도는 높으나 특이도가 낮다 - 단점 웬만하면 다 증가하기 때문
+: 진단 및 추적관찰(면역질환, 감염, 염증질환, 악성질환, 외상질환)
+: 임신(10~12주 중등도 상승 → 분만 후 1개월 정상)
+: 현저한 상승 (다발성골수종, 마크로글로불린혈증)
+: 상승 (다클론글로불린혈증, 고섬유소원혈증) →글로블린이 나오면 상승
+: 진단적 가치(측두동맥염, 류마티스다발성근육통, 골반염, 충수돌기염) ⇒ 진단 criteria에 ESR이 포함됨
+: 질환의 활동성 평가, 경과 관찰(류마티스관절염, 만성감염질환, 교원질환, 종양)
+: 예후 지표(호지킨병) ま
+6. 검사 결과에 영향을 미칠 수 있는 사항 : 최근엔 자동화 되어 중요하지 않음
+1) ESR 시험관은 깨끗하여야 하며 정확히 수직으로 세워져야 한다. 왜냐하면 3°의 경사는 30%의 오차를 가져온다.
+2) 온도가 상승하면 ESR도 증가하므로 실내 온도(20-25℃)가 크게 변하지 않도록 한다.
+3) ESR 시험관의 길이가 길고 내경이 넓을수록 침강 속도 빨라진다. →일정한 내경을 가진 시험관 사용
+4) 2시간이 지나면 ESR은 감소하므로 채혈 후 실온 방치 시 2시간 이내에 검사해야 한다.
+5) Heparin은 적혈구막의 음이온을 변화시킬수 있으므로 결과에 영향을 줄 수 있다. ->heparin tube는 쓰지 않고 EDTA tube를 사용
+32. 적혈구 침강속도(ESR)가 증가하는 질환을 모두 고르시오. (2013년)
+77
+ESR을 측정하는 장비는?
+① VerifyNow
+② PFA-100
+③ Light transmission aggregometry
+④ Impedence aggregometry
+⑤ Test-1
+답: ⑤
+가. 다발성 골수종 나. 결핵 다. 만성 간질환 라. 국소적인 감염
+①가,다 ②나,라 ③가,나,다 ④라 ⑤가,나,다,라
+[정답] ⑤☞③ 기존 답은 5였으나 확인결과 3입니다. 국소 감염은 ESR 정상입니다.
+94
+ESR에 대한 설명으로 맞는 것은?
+1) 전신성 염증 정도 평가에서 CRP보다 우수하다.
+2) 콜레스테롤이 증가하면 ESR이 감소한다.
+3) 표준 검사에서 10분이면 충분하다.
+4) 표준 검사에서 항응고제로 헤파린을 사용한다.
+5) 호지킨병 예후에 중요한 지표이다. 답:5
+<2023 기출문제>
+19
+다음의 면역 표지 중 조혈모세포에서 특징적으로 양성을 나타내는 것은?
+① CD3
+② CD10
+③ CD19
+④ CD34
+⑤ CD45
+강성호 교수님 문제입니다.
+조혈모 세포에서 양성을 나타내는 단백질은 CD34입니다.
+M0
+M1
+M2
+M3
+M4
+M5
+M6
+M7
+Precursor
+Cell
+marker
+Tdt
+-
+-
+HLA-DR
++
++
++
+-
++
++
+±
+CD 34
++
+++
++
++
++
+±
+++
+Myeloid
+marker
+CD 13
+++
+++
++
++
+++
+±
+++
+CD 33
+±
++
++
++
++
++
+±
+-
+CD 15
+±
++
++
+±
++
++
+-
+Monocyte
+marker
+CD 11b
+-
+±
+±
+-
++
++
+±
+CD 14
+-
+-
+-
+-
++
++
+-
+- 표에 나오지 않았지만 peroxidase (+)
+- M1,2,3,4는 blast의 mark
+- M1,2: CD 34(+), CD 13(+)
+- stem cell marker (blast marker) : CD34 (+) : 어린 세포들 M0, M1, M2
+- myeloid marker : CD13 (+) CD33 (+) : myeloid marker 22ま AML의 특징
+- monocyte marker인 CD11b와 CD14
+- Tdt는 ALL marker
+- M3는 promyelocytic leukemia(PML) : blast marker인 CD 34 (-), CD13(+), CD33(+)
+- Myeloid lineage에서 differentiation이 좀 된 것들은 CD13(+), CD33(+)
+<multipotent hematopoietic cell부터 시작해서 아주 mature한 B cell, T cell까지 발현하는 과정 중에 표면에 발현된 단백질을 정리한 표>
+CD20 : 기본적인 B cell marker = pan-B cell marker
+CD3 : Helper T cell, Cytotoxic T cell 모두에 발현하는 pan-T cell marker
+CD4 : helper T cell
+CD8 : cytotoxic T cell
+CD16 , CD56 : NK cell
+CD45 : 모든 림프구에 공통적으로 나타나는 marker
+(1차의료 담당의로써 빨간글씨로 적혀있는 것은 모두 알아야 함) 22ま 21ま, 22pま, 23pま
+③ 조혈인자의 임상적 사용 21ま,22Pま23Pま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을 넣어주어 RBC를 더 생산하게 함 20,17ま (EPO: 신장에서 만들어지는 RBC 성장인자)
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 12ま
+→ 항암 시, Granulocyte, monocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용 22ま
+- 암환자 : 화학요법 후 오는 혈구감소(Neutropenia)를 빨리 회복시키기 위해
+G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell -PBSC- collection) : 조혈모세포이식에 쓸 조혈모세포를 말초혈액에서 다량으로 얻기 위해 G-CSF 투여 후 CD34를 count하고 CD34를 이용해 조혈모세포 채집 21ま,14ま
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+- 조혈모세포 이식 시 요즘엔 donor에게 G-CSF를 주입해 peripheral blood에서 stem cell을 얻는다.
+66. 다음 중 적혈구 증가목적으로 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin (TPO)
+④ IL-4
+⑤ IL-2
+답: ②
+[풀이] EPO는 RBC합성 증가 목적으로 사용되는 조혈인자입니다.
+26. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+6. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO)
+3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설> 답: ① (2014년 26번동일)
+28
+Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은?
+Blast는 nucleus/cytoplasm (N/C) ratio가 높다.
+Segmented neutrophil은 nucleoli가 관찰된다.
+Blast는 specific protein을 갖고 있다.
+Blast는 specific granule을 갖고 있다.
+Blast는 clumped chromatin pattern을 보인다.
+정말 오래전 기출이 조금 변형되어 출제되었습니다. chormatin pattern의 6가지 경우도 (자세한 설명을 찾을 수 없 어) 참고하셔도 괜찮을 것 같습니다. 관련이론의 blast와 segmented neutrophil을 비교한 표도 참고하시면 이론 정리 에 도움이 될 것 같습니다.
+1 : 분화할수록 핵이 작아지고 세포질이 대부분을 차지하면서 N/C ratio가 작아집니다. -> Blast는 segmented neutrophil보다 상대적으로 N/C ratio가 큽니다. (o)
+2 : nucleoli(핵소체)를 가지는 Blast와는 달리 segmented neutrophil은 nucleoli를 가지고 있지 않습니다.
+3 : Blast는 RNA가 상대적으로 많아 파란색으로 염색되고 분화과정에서 RNA가 줄어들고 protein이 늘 서 점차 붉은색으로 염색됩니다. (X)
+4 : segmented neutrophil이 specific granule을 가지고 있습니다. granule은 Blast promyelocyte부터 생성되기 시작합니다. (X)
+5 : Blast는 fine chromatin pattern을 segmented neutrophil은 clumped chromatin pattern을 보입니다(X)
+2023 혈액과 종양 학습부 3번 강성호 교수님
+(7) 각 혈구 세포 별 분화 과정
+① Granulocyte 분화과정 ま18,20,21Pま 각 과정의 이름, 특징, 사진 22ま23Pま
+Myeloblast→ Promyelocyte→ Myelocyte→ Metamyelocyte→ Band neutrophil→ Segment neutrophil
+분화할수록 핵(Nucleus)이 작아지고 세포질이 대부분을 차지하면서 N/C ratio가 작아진다.
+· 가장 어린 세포
+· ~ blast의 특징 : 핵이 크고(N/C ratio↑), Cytoplasm 역할이 적다. → 대부분이 핵으로 구성됨
+· Chromatin이 곱게 염색됨 (Fine chromatin)
+· 세포질에 RNA가 많아 파란색 염색(basophilic cytoplasm)
+· Nucleoli 보임, granule 이 없다
+· Clumping (뭉쳐짐)
+· 대부분 핵이 한쪽으로 치우쳐 지면서 heavy granule을 갖게 됨
+· Primary granule이 생성되기 시작
+(granule이 30개 이상으로 많아짐)
+· N/C ratio가 감소
+· RNA가 감소하고 protein이 많아지면서 덜 파란색(붉게)을 띰
+· 세포질색이 파란색에서 빨간색으로 변함
+· 핵이 한 쪽으로 치우쳐짐
+· N/C ratio 감소
+· 핵이 한쪽으로 들어가기 시작하는 단계
+· 핵이 길쭉해짐
+· band 모양
+· 핵이 더 잘록해지면서 Segment를 가짐
+(=Segment Neutrophil 입니다)
+· pheripheral blood에선 segmented neutrophil이 가장 많다.
+• Clump chromatin 패턴
+- Left Shift : 원래 Peripheral blood에 Band와 Segment neutrophil만 있어야 하는데
+전단계인 myelocyte와 metamyelocyte가 나오는 것은 말함
+Left Shift가 있으면 Infection sign이 있거나 골수에 이상이 있음을 의미
+- 두 세포의 차이점 15ま14ま13ま12ま 22ま23Pま
+36. Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은? (2015년)
+Blast (=Myeloblast)
+(가장 어린세포)
+Segmented neutrophil
+(가장 성숙한 세포)
+N/C ratio ↑ (대부분 핵으로 구성)
+N/C ratio ↓ (세포의 크기도 작아짐)
+No granule
+Specific Granule 존재
+Nucleoli(핵소체) 보이는 경우 많음
+Nucleoli(핵소체) 없음
+Fine chromatin 패턴 (곱게 염색됨)
+Clump chromatin 패턴
+Basophilic cytoplasm (파란 세포질)
+Eosinophilic cytoplasm (붉은 세포질)
+1) Blast는 nucleus/cytoplasm (N/C) ratio가 낮다.
+2) Segmented neutrophil은 nucleoli가 관찰된다.
+3) Blast는 specific protein을 갖고 있다.
+4) Blast는 specific granule을 갖고 있다.
+5) Blast는 fine chromatin pattern을 보인다.
+<해설>
+답: ⑤
+29
+적혈구 크기 다양성 범위를 나타내는 적혈구 지수는?
+Hematocrit
+MCV
+MCH
+MCHC
+RDW
+- MCV : 적혈구의 평균 용적을 나타내는 지수
+- MCH : 적혈구 한 개당 혈색소량
+- MCHC : 적혈구 한 개당 평균 혈색소 농도
+- RDW : 적혈구 크기 다양성의 범위(MCV 다양성의 정도) / 개개 적혈구 크기의 분포 CV(변동계수)값
+- RPI : 적혈구 생성이 적절하게 일어나는지를 판별하는 지표
+2023 혈액과 종양 학습부 3번 강성호 교수님
+3. 적혈구 정상치기억해두세요~ 13Pま 14Pま(21, 20 숫자언급 x 이런 정보를 활용하는게 우리 과가 하는 일이다)
+- CBC통해 Hct, Hb, RBC count, MCV, MCH, MCHC, WBC differential count 등 알 수 있다.
+- WBC는 4000~10000μL가 정상 수치이고 이를 넘어가면 leukocytosis, 이보다 작으면 leukocytopenia
+- Hematocrit과 hemoglobin의 경우 정상에서 남자의 수치가 더 높다.
+- RBC index인 MCV, MCH, MCHC 도 확인 가능 (아래에서 바로 설명).
+WBC differential count에서 많은 것이 segmented neutrophils, 그 다음으로 lymphocytes,
+monocytes, eosinophils, basophils
+◉ 실제 측정: 적혈구수, MCV, Hb
+◉ 계산 : Hct, MCH, MCHC
+1) 혈색소(hemoglobin, Hb) : anemia환자 감별위해 많이 측정 한다
+(1) 혈색소 농도 측정
+- 시안메트헤모글로빈(cyanmethemoglobin, HiCN) 방법
+- 혈액을 potassium fenicyanide 와 potassium cyanide용액에 희석하면 최종적 산물로서 안정적인 HiCN이 생성되는데 분광광도계 540nm에서 흡광도를 측정해 표준 HiCN용액의 흡광도와 비교하여 농도를 환산한다. 그냥 쭉 읽으셨습니다
+(2) 혈색소 측정 시 발생할 수 있는 오류의 원인 (흡광도에 영향을 주는 요인들)
+① 비정상 혈장 단백 존재 ② 고지혈증 ③ 백혈구수 증가증( > 30 X 109/L)
+④ 정맥채혈이 제대로 되지 않았을 때
+==> 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒① ~ ③은 흡광도가 증가하여 실제보다 높은 혈색소를 보일 수 있음
+⇒④는 혈액을 농축시켜 혈색소 농도와 세포수가 실제보다 높게 측정될 수 있음
+오류가 있다고만 언급하시고 자세한 증감은 언급하지 않으셨습니다
+이렇게 측정되어 나온 Hb 값에 따라 anemia인지 판단
+2) 헤마토크리트(Hematocrit, Hct) ‘MCV X 적혈구수’의 계산에 의해 간접적으로 측정 or 수기법으로 직접 측정
+◉ 혈액 전체 부피에 대한 적혈구 부피의 비 (% or L/L) 王まHb X 3 = Hct
+◉ 4℃에서 24시간 안정
+◉ 실온에서 6시간 이상 방치 시 Hct와 MCV 증가
+◉ 정상치: 0.41~0.51(남자), 0.36~0.45(여자) (여자가 상대적으로 낮다, 남성의 경우 45%면 정상)
+45%라는 수치를 두 세 번 언급 22Pま23Pま
+◉ Hct는 혈액내 적혈구 농도 반영, 총 적혈구용량은 반영하지 않는다
+ex) 임산부: Hct 감소, 총 순환적혈구 수 유지
+◉ 헤마토크리트 측정
+- 자동화 기계에서 ‘MCV X 적혈구수’의 계산에 의해 간접적으로 측정된다.
+- Microhematocrit capillary tube 이용한 수기법 (capillary tube에 혈액을 넣고 centrifuge를 해서
+돌리게 되면 혈구층이 나타나는데 이 길이를 직접적으로 측정)
+3) 적혈구 지수(Red blood cell indices): MCV, MCH, MCHC 22,21,20,18Pま13,14,18,20ま
+(1) MCV (Mean corpuscular volume)
+: 적혈구의 평균 용적(volume)을 나타내는 지수 20Pま
+: 적혈구와 헤마토크리트로 계산 가능하나 보통 자동화기기에서 직접 측정
+: MCV = hematocrit(L/L) X 1,000/red cell count(X1012/L)
+: 단위= fL(10-15L)
+: 정상치= 80~96 fL 20Pま19Pま cf) 80미만: microcytic, 96이상: macrocytic 정상: normocytic
+: MCV 오류 원인 – 한랭응집질환(cold agglutinin disease)
+• 정상 MCV histogram (80~96fl) • IDA(철결핍빈혈) 환자 MCV histogram : Hb만드는데 중요한 철이 결핍되어 적혈구용적이 작아져 MCV값 감소
+• RBC volume이 낮아진 것 확인 (79정도) left shift
+철 복용후 IDA 환자 MCV histogram =>Dimorphism (20,21,23 :X)
+(2) MCH (Mean corpuscular hemoglobin) 20Pま
+: 적혈구 한 개당 혈색소량 20ま
+: MCH = hemoglobin(g/L)/red cell count(X10-12/L)
+: 단위= pg(10-12/L)
+: 정상치= 27~33 pg 20Pま19Pま
+: MCH 감소 원인
+혈색소합성 장애-thalassemia, IDA(철 결핍성 빈혈) → MCV와 MCH 둘다 감소
+: MCH 오류 원인
+혈장의 혼탁도 증가(고지혈증, 백혈구증가증) 때는 혈색소 측정에 오류가 발생하여
+MCH 값에도 오류 발생
+(3) MCHC (Mean corpuscular hemoglobin concentration) 22ま
+: 적혈구 한 개당 평균 혈색소 농도 20Pま 20ま
+: MCHC = hemoglobin (g/dL)/hematocrit (L/L)
+: 정상치= 33~36 g/dL 20Pま
+: 혈색소합성의 감소가 적혈구 크기의 감소보다 더 심한 빈혈 → MCHC 감소
+iron deficiency anemia의 경우 MCHC의 감소를 보고 많이 판단
+: MCHC 오류 원인
+헤마토크리트나 혈색소 측정에 영향을 주는 요소들
+고지혈증, 백혈구증가증, plasma trapping, 비정상 적혈구
+: MCHC 비정상적 증가
+유전구상적혈구증(hereditary spherocytosis): 선천적으로 구상적혈구가 증가되어있음.
+동형 겸상적혈구빈혈,
+혈색소C질환(HbC disease)
+cf. MCHC가 37 g/dL 이상➜ 결정화(crystallization)
+MCHC의 오류, 증가의 원인엔 이런 것들이 나와 있다 하고 넘어가셨습니다
+(4) RDW (Red cell distribution width)
+① 정의
+① 적혈구 크기 다양성의 범위 (크기가 제각각이면 값 증가) 20ま
+② 개개 적혈구 크기의 분포 CV값
+③ 정상치 : 11.6~14.6%
+② 측정 원리
+: 자동화장비를 이용하여 개개 적혈구의 MCV를 측정하고 MCV의 분포 분석
+: RDW = (Standard deviation of MCV ÷ mean of MCV) × 100.
+③ 임상적 의의
+: 철결핍빈혈 시 다른 적혈구 측정치보다 조기에 비정상(높다) cf) 14.5 정상
+IDA의 경우 CV값의 분포가 다양하고 RBC 크기 차이가 많이 나서 RDW가 크다
+: 적혈구 분절, 응집(agglutination), 이형집단(dimorphic cell population) 시 유용
+: 한랭응집질환이나 수혈 받은 직후 환자의 적혈구는 bimodal population
+(두 개의 봉우리같이 보인다)
+CV (Coefficient of Variation) 변동계수 ==> 분산(variance)의 단점 보완
+A집합: 100, 200, 300, 400, 500 ==> 분산: 20,000
+B집합: 10, 20, 30, 40, 50 ==> 분산: 200
+==> 표준편차를 평균으로 나누어 숫자 크기에 차이가 있어 평균값이 서로 차이가 나는 경우와 서로 다른 측정단위를 사용한 경우에 분산(표준편차)의 단점을 보완할 수 있으며 평균을 기점으로 퍼져있는 정도를 위와 같은 상황에서도 파악할 수 있다.
+RDW 증가상태 (정상14.5) -IDA시 주로 높게 측정
+21, 22, 23) 위 그래프 및 설명 X, 강의안X
+17. 다음 각 적혈구 지수에 대한 설명으로 옳은 것은? (2014년)
+➀ MCV는 적혈구의 평균 면적을 나타내는 지수이다.
+➁ Hematocrit는 혈액 전체 부피에 대한 적혈구 면적의 비를 나타낸다.
+➂ MCH는 적혈구 한 개당 평균 혈색소 농도를 나타내는 지수이다.
+➃ MCHC는 적혈구 한 개당 혈색소량을 나타내는 지수이다.
+➄ RDW는 적혈구의 크기의 범위를 나타내는 지수이다.
+[정답] ➄
+30
+다음 중 ESR이 정상인 질환은?
+다발성 골수종
+마크로글로불린혈증
+류마티스 관절염
+교원 질환
+전염성 단핵구증
+다발성 골수종 : 증가
+마크로글로불린혈증 : 현저한 상승
+류마티스 관절염 : 증가
+교원 질환 : 증가
+전염성 단핵구증 : 정상
+수업 중에 중요하다고 언급하신 부분이며 역대 피마였습니다. 전염성 단핵구증은 바이러스 질환으로, 바이러스 질환은 ESR이 정상이라고 언급하셨습니다.
+2023 혈액과 종양 학습부 3번 강성호 교수님
+10.3 적혈구침강속도 Erythrocyte sedimentation rate, ESR 13 14Pま
+1. 정의 20Pま
+● 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간(1h)동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리를 ESR이라고 한다.
+● 적혈구침강속도(erythrocyte sedimentation rate, ESR)는 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사이다.
+2. 적혈구 침강의 3단계 - 거리를 측정, 최근에는 장치로 측정
+① 1단계(초기 10분): 연전 형성(Rouleaux formation)
+② 2단계(다음 40분): 적혈구 침강(settling)
+③ 3단계(최종 10분): 적혈구 적층(packing)
+3. 측정방법 23Pま
+→ 전통적인 방법
+1) Westergren법
+: 표준방법 – 구연산 나트륨을 이용
+2) 변형Westergren법
+: 변형 Westergren법은 구연산 나트륨 대신에 EDTA를 항응고제로 사용
+(CBC검사와 동시에 ESR측정)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+↳ 시간, 인력이 많이 들고 채혈량이 많이 필요하여 부담되므로 최근에는 자동화 기기를 이용함
+4) 기타 ESR 측정법 (자동화 기기: Test-1 series) 22ま
+: Test-1 series, Ves-matic 20 instrument, SEDISYSTEM 등
+: 온도, 기울기, 진동 및 기압 등의 영향 없이 안정된 결과
+● Test-1 series
+① 최소량의 검체(150 μL)로 동시에 60검체
+- 빠르게 다량의 검체를 측정 할 수 있다는 장점
+② 검체 당 20초의 속도로 분석
+5. 정도관리 제대로 검사되고 있는지..
+① 정도관리물질을 이용해서 측정
+② 환자검체를 이용: 통계, 무작위 이중검체
+5. 해석 22, 21Pま 14Pま13ま (수업 중 이게 중요하다고 언급) 23Pま
+1) ESR 증가 22 21 20 19 Pま
+: 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+→ RBC에 달라붙어 ESR증가, 세균감염은 neutrophilia 소견 보임
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈, collagen vascular disease
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+↳ 비특이적으로 많이 증가되므로 특이성은 떨어진다고 볼 수 있다.
+2) ESR 감소 23Pま21,20 Pま (12ま - 비정상모양의 적혈구)
+: 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+3) ESR 정상 23Pま바이러스
+: 전염성 단핵구증 (바이러스질환 ESR 정상), 국소적인 감염, 양성 신생물
+4) ESR 임상적 활용
+: 민감도는 높으나 특이도가 낮다 - 단점 웬만하면 다 증가하기 때문
+: 진단 및 추적관찰(면역질환, 감염, 염증질환, 악성질환, 외상질환)
+: 임신(10~12주 중등도 상승 → 분만 후 1개월 정상)
+: 현저한 상승 (다발성골수종, 마크로글로불린혈증)
+: 상승 (다클론글로불린혈증, 고섬유소원혈증) →글로블린이 나오면 상승
+: 진단적 가치(측두동맥염, 류마티스다발성근육통, 골반염, 충수돌기염) ⇒ 진단 criteria에 ESR이 포함됨
+: 질환의 활동성 평가, 경과 관찰(류마티스관절염, 만성감염질환, 교원질환, 종양)
+: 예후 지표(호지킨병) ま
+6. 검사 결과에 영향을 미칠 수 있는 사항 : 최근엔 자동화 되어 중요하지 않음
+1) ESR 시험관은 깨끗하여야 하며 정확히 수직으로 세워져야 한다. 왜냐하면 3°의 경사는 30%의 오차를 가져온다.
+2) 온도가 상승하면 ESR도 증가하므로 실내 온도(20-25℃)가 크게 변하지 않도록 한다.
+3) ESR 시험관의 길이가 길고 내경이 넓을수록 침강 속도 빨라진다. →일정한 내경을 가진 시험관 사용
+4) 2시간이 지나면 ESR은 감소하므로 채혈 후 실온 방치 시 2시간 이내에 검사해야 한다.
+5) Heparin은 적혈구막의 음이온을 변화시킬수 있으므로 결과에 영향을 줄 수 있다. ->heparin tube는 쓰지 않고 EDTA tube를 사용
+Pま마 정리~ 이건 꼭 보세요!! (13년 선배님 학습부내용입니다.)
+* 3쪽 적혈구 정상치 확인해 두세요.
+* 적혈구 지수(Red blood cell indices):
+MCV- 적혈구의 평균 용적을 나타내는 지수
+MCH- 적혈구 한 개당 혈색소량
+MCHC- 적혈구 한 개당 평균 혈색소 농도
+RDW- 적혈구 크기 다양성의 범위(MCV의 다양성의 정도), 개개 적혈구 크기의 분포 CV(변동계수)값
+*적혈구침강속도 Erythrocyte sedimentation rate, ESR : 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간 동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리. 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사.
+1) 혈장 요인
+① ESR 증가 요인 : 섬유소원, alpha2-, beta-, gamma글로불린, 콜레스테롤
+② ESR 감소 요인 : 알부민, 레시틴
+2) 적혈구 요인
+① ESR 증가 요인 : 빈혈, 대구성 적혈구
+② ESR 감소 요인 : 소구성 적혈구, 적혈구 모양 이상(겸상 및 구상적혈구)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+4) ESR 증가 : 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+5) ESR 감소 : 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+32. 적혈구 침강속도(ESR)가 증가하는 질환을 모두 고르시오. (2013년)
+1) 전신성 염증 정도 평가에서 CRP보다 우수하다.
+2) 콜레스테롤이 증가하면 ESR이 감소한다.
+3) 표준 검사에서 10분이면 충분하다.
+4) 표준 검사에서 항응고제로 헤파린을 사용한다.
+5) 호지킨병 예후에 중요한 지표이다. 답:5
+<2022 기출문제>
+67
+다음 중 생후 1주부터 7세까지 백혈구 감별계산에서 가장 많은 세포는?
+① 호중구
+② 호산구
+③ 호염기구
+④ 단핵구
+⑤ 림프구
+답: ⑤
+영아, 소아의 적혈구, 백혈구 정상치와 시기별 주요 조혈기관을 물어봤습니다. 모두 정확하게 외워주세요!
+출생 직후 호중구가 약 61%정도 차지하다가 3개월쯤 30%정도까지 감소합니다. 2주부터는 림프구가 m/c해지며, 6-7세부터 성인과 근접한 림프구값을 유지합니다. (35- 38 %)
+<13-1번 혈액종양학 220822 이재희P (소아혈액학)>
+[표 16-1] 영아와 소아의 말초혈액 정상치 – 백혈구 ま
+백혈구
+- 출생 직후 leukocytosis (평균 백혈구값 범위가 9000~30000/uL)
+- 이후 점점 감소해 6개월~6세 (5000~10000/uL)
+호중구, 림프구
+- 출생 직후 호중구 약 61%정도 차지
+- 3개월쯤 30%정도까지 감소
+- 6-7세부터 성인과 근접한 림프구값 유지 (35- 38 %)
+<2018>
+45
+1주부터 7세까지 가장 많은 비율을 차지하는 WBC는?
+① 호중구
+② 호염구
+③ 호산구
+④ 림프구
+⑤ 단핵구
+답 : ④
+68
+다음 면역 표지자 중 Acute myeloid leukemia의 진단에 가장 도움이 되는 것은?
+① CD3
+② CD10
+③ CD13
+④ CD19
+⑤ CD20
+답: ③
+올해 처음 출제된 문제로, 각 면역 표지자가 어떤 세포에서 발현하는지를 알아야 하는 문제입니다. 혈액종양학 과목의 특성상 같은 주제를 여러 교수님께서 계속 설명해주시는데, 한번에 정리된 표로 나오는 홍란 교수님과 강성호 교수님의 학습부를 참고하여 해설을 작성했습니다. CD13과 CD33은 myeloid marker로 AML의 진단에 가장 도움이 됩니다. 아래는 각 면역표지자에 대한 설명입니다.
+① CD3 : Helper T cell, Cytotoxic T cell 모두에 발현하는 pan-T cell marker
+② CD10 : Pre-B cell and germinal center B cell
+③ CD13 : Immature and mature monocyte and granulocyte
+④ CD19 : Pre-B cell and mature B cell but not plasma cell
+⑤ CD20 : 기본적인 B cell marker = pan-B cell marker
+<16번 혈액종양학 220823 홍란P (림프계병리)>
+<multipotent hematopoietic cell부터 시작해서 아주 mature한 B cell, T cell까지 발현하는 과정 중에 표면에 발현된 단백질을 정리한 표>
+21ま
+22pま
+CD20 : 기본적인 B cell marker = pan-B cell marker
+CD3 : Helper T cell, Cytotoxic T cell 모두에 발현하는 pan-T cell marker
+CD4 : T cell
+CD8 : T cell
+CD16 , CD56 : NK cell
+CD45 : 모든 림프구에 공통적으로 나타나는 marker
+(2) 면역조직화학염색(면역표현형검사) : CD series에 대한 검사(각 세포 표면의 특이적 항원) 19pま
+- 각각의 시기에서 발현하는 marker(면역표현형)가 다르다는 점을 이용
+- CD (cluster of designation) 王ま (빨간색 마커는 기본적으로 알아야 할 것) 21pま
+① T cell associated: CD 1, 3(Thymocyte, mature T cell), 4(helper T cell), 5, 8(cytotoxic T cell)
+② B cell associated: CD 10, 19, 20, 21, 23, 79a
+③ NK cell associated: CD 16, 56
+④ all leukocytes : CD 45
+- lymphoma에서 T cell 혹은 B cell 중 어느 세포가 늘어났는지 알 수 있음
+- 모든 T cell에는 CD3 / 모든 B cell에는 CD20
+<04번 혈액종양학 220817 강성호P (적혈구 질환에서의 진단검사 의학적 기초)>
+AML, immunophenotyping
+M0
+M1
+M2
+M3
+M4
+M5
+M6
+M7
+Precursor
+Cell
+marker
+Tdt
+-
+-
+HLA-DR
++
++
++
+-
++
++
+±
+CD 34
++
+++
++
++
++
+±
+++
+Myeloid
+marker
+CD 13
+++
+++
++
++
+++
+±
+++
+CD 33
+±
++
++
++
++
++
+±
+-
+CD 15
+±
++
++
+±
++
++
+-
+Monocyte
+marker
+CD 11b
+-
+±
+±
+-
++
++
+±
+CD 14
+-
+-
+-
+-
++
++
+-
+- 표에 나오지 않았지만 peroxidase (+)
+- stem cell marker (blast marker) : CD34 (+) : 어린 세포들 M0, M1, M2
+- myeloid marker : CD13 (+) CD33 (+) : myeloid marker 22Pま AML의 특징
+- monocyte marker : CD14 (+)
+- monocyte marker인 CD11b와 CD14는 M4, M5에서 (+)
+- Tdt는 ALL marker
+- M3는 promyelocytic leukemia(PML) : blast marker인 CD 34 (-), CD13(+), CD33(+)
+- Myeloid lineage에서 differentiation이 좀 된 것들은 CD13(+), CD33(+)
+acute leukemia인데 CD13, CD3３이 나온다 -> AML
+올해 처음 출제된 문제입니다
+<3-2번 혈액종양학 220816 강성호p (조혈과 골수)>
+③ 조혈인자의 임상적 사용 21ま,22Pま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을
+넣어주어 RBC를 더 생산하게 함 20,17ま (EPO; 신장에서 만들어짐)
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 12ま → Granulocyte, monocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용
+- 암환자 : 화학요법 후 오는 혈구감소(Neutropenia)를 빨리 회복시키기 위해
+G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell-PBSC- collection) : 조혈모세포이식에 쓸
+조혈모를 말초혈액에서 stem cell을 다량으로 얻기 위해 G-CSF 투여 후 CD34를 count하고 CD34를 이용해 조혈모세포 채집 21ま,14ま
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+66. 다음 중 적혈구 증가목적으로 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin (TPO)
+④ IL-4
+⑤ IL-2
+답: ②
+26. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+6. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설> 답: ① (2014년 26번동일)
+74
+세포질에 짙은 자주색의 비교적 큰 과립이 가득 차 있어 통상적으로 핵의 형태를 구별할 수 없는 경우가 많은 세포의 이름은? (그림참조)
+① 호중구
+② 호산구
+③ 호염기구
+④ 단핵구
+⑤ 림프구
+답: ③
+강성호P
+짙은 자주색(검붉은 색)의 비교적 큰 과립이 세포질에 가득 차 있어 핵의 형태를 구별하기 힘든 것은 호염기구입니다.
+23검안) 작년에는 이번차시에 배웠지만 올해 다음차시로 넘어간 부분입니다. 내용은 다음 학습부 참고해주세요.
+(4) 백혈구 21ま 18 20 21Pま 각 세포별 특징 王ま
+말초혈액에서의 숫자 : Neutrophil > Lymphocyte > Monocyte > Eosinophil > Basophil
+<2021년 기출>
+<2020년 기출>
+호중구(Neutrophil)
+Graule
+Segmented
+· N/C ratio↓, 평균 12um
+· 핵: 진하게 염색, 2-5분엽.
+각 핵분엽은 가느다란 filament 로 연결
+· 세포질 : Eosinophilic, 작은 적갈색
+또는 핑크색 과립
+· 정상말초혈액 : segmented neutrophil(가장
+많음! 평균3분엽~5분엽)과 band neutrphil
+· 6분엽 이상 : hypersegmented neutrophil(한개라도 존재시에) → megaloblastic anemia
+림프구(Lymphocyte)
+파란색의 세포질
+· 직경이 6-10um이며, N/C ratio↑
+· 핵 : 단핵구, 원형 또는 약간의 만곡, 암청색
+핵염색질, 핵이 대부분 차지, 세포질이 적다.
+· 세포질 : 특별한 세포질 내 과립 없음
+파랗게 염색됨
+→ 형태로 T, B세포 구분 불가능
+· RBC와 크기 비슷
+21ま17ま14ま12ま
+단구(Monocyte)
+크면서 다양한 형태
+· 정상 말초 혈액에서 가장 큰 세포
+→ 조직으로 나오면 Macrophage(Histiocyte)라 함
+· Pseudopod formation으로 탐식작용
+· 핵 : 깊이 파여 들어간 핵, 말발굽모양
+원형 또는 난형의 다양한 형태
+· 세포질 : 청회색, basophilic, 크기가 아주 작은 적색 또는 자주색 과립을 함유하거나 간혹 청색 과립을 가짐
+18ま 20ま
+호산구(Eosinophil)
+빨간색 과립
+· 핵 : 대부분 2분엽
+· 세포질 : 밝은 빨간색계통의 큰 과립 풍부
+(강의안에는 주황색계통)
+· 알러지, 기생충 감염시 증가
+19ま
+호염기구(Basophil)
+짙은 자주색 과립
+· 핵 : 통상 핵의 형태를 구별 불가
+· 세포질: 짙은 자주색(검붉은 색)의
+비교적 큰 과립이 가득
+· CML에서 나타남
+<2019년 기출>
+18
+이 세포의 이름은? (영어/한글 둘다 가능)
+답 : 호염기구 (Basophil)
+<2018년 기출>
+25
+다음 사진에 해당하는 세포는 무엇인가?
+① Eosinophil
+② Monocyte
+③ Neutrophil
+④ Basophil
+⑤ Lymphocyte
+답 : ① Eosinophil
+<2017년 기출>
+65. 다음 세포의 이름은?
+① 호중구(neutrophile)
+② 단구(monocyte)
+③ 림프구(lymphocyte)
+④ 호산구(eosinophil)
+⑤ 호염기구(basophil)
+답:②
+75
+Blast와 segmented neutrophil 사이의 형태학적 차이를 기술한 것이다. 옳은 것은?
+① Blast는 nucleus/cytoplasm(N/C) ratio가 높다.
+② Segmented neutrophil은 nucleoli가 관찰된다.
+③ Blast는 specific protein을 갖고 있다.
+④ Blast는 specific granule을 갖고 있다.
+⑤ Blast는 coarse chromatin pattern을 보인다.
+답: ①
+정말 오래전 기출이 조금 변형되어 출제되었습니다. chormatin pattern의 6가지 경우도 (자세한 설명을 찾을 수 없어) 참고하셔도 괜찮을 것 같습니다. 관련이론의 blast와 segmented neutrophil을 비교한 표도 참고하시면 이론 정리에 도움이 될 것 같습니다.
+① 분화할수록 핵이 작아지고 세포질이 대부분을 차지하면서 N/C ratio가 작아집니다. -> Blast는 segmented neutrophil보다 상대적으로 N/C ratio가 큽니다. (o)
+② nucleoli(핵소체)를 가지는 Blast와는 달리 segmented neutrophil은 nucleoli를 가지고 있지 않습니다. (X)
+③ Blast는 RNA가 상대적으로 많아 파란색으로 염색되고 분화과정에서 RNA가 줄어들고 protein이 늘 어나면서 점차 붉은색으로 염색됩니다. (X)
+④ segmented neutrophil이 specific granule을 가지고 있습니다. granule은 Blast 다음단계인 promyelocyte부터 생성되기 시작합니다. (X)
+⑤ Blast는 fine chromatin pattern을 segmented neutrophil은 clumped chromatin pattern을 보입니 다. (X)
+chromatin pattern
+(7) 각 혈구 세포 별 분화 과정
+① Granulocyte 분화과정 ま 18 20 21Pま 각 과정의 이름, 특징, 사진
+Myeloblast → Promyelocyte → Myelocyte → Metamyelocyte → Band → Segment
+분화할수록 핵(Nucleus)이 작아지고 세포질이 대부분을 차지하면서 N/C ratio가 작아진다.
+· 가장 어린 세포
+· ~blast의 특징 : 핵이 크고(N/C ratio↑), Cytoplasm 역할이 적다.
+· Chromatin이 곱게 염색됨(Fine chromatin)
+· 세포질에 RNA가 많아 파란색 염색(basophilic cytoplasm)
+· Nucleoli 보임
+· Clumping (뭉쳐짐)
+· Primary granule이 생성되기 시작 (granule이 30개 이상으로 많아짐)
+· N/C ratio가 감소
+· RNA가 감소하고 protein이 많아지면서 덜 파란색(붉게)을 띰
+· 세포질색이 빨간색으로 변함
+· 핵이 한 쪽으로 치우쳐짐
+· N/C ratio 감소
+· 핵이 들어가기 시작하는 단계
+· 핵이 길쭉해짐
+· band 모양
+· 핵이 더 잘록해지면서 Segment를 가짐
+· pheripheral blood에선 segmented neutrophil이 가장 많다.
+- Left Shift : 원래 Peripheral blood에 Band와 Segment neutrophil만 있어야 하는데
+전단계인 myelocyte와 metamyelocyte가 나오는 것은 말함
+Left Shift가 있으면 Infection sign이 있거나 골수에 이상이 있음을 의미
+- 두 세포의 차이점 Pま 15ま14ま13ま12ま
+Blast (=Myeloblast)
+(가장 어린세포)
+Segmented neutrophil
+(가장 성숙한 세포)
+N/C ratio ↑ (대부분 핵으로 구성)
+N/C ratio ↓ (세포의 크기도 작아짐)
+No granule
+Specific Granule 존재
+Nucleoli(핵소체) 보이는 경우 많음
+Nucleoli(핵소체) 없음
+Fine chromatin 패턴 (곱게 염색됨)
+Clump chromatin 패턴
+Basophilic cytoplasm (파란 세포질)
+Eosinophilic cytoplasm (붉은 세포질)
+36. Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은? (2015년)
+1) Blast는 nucleus/cytoplasm (N/C) ratio가 낮다.
+2) Segmented neutrophil은 nucleoli가 관찰된다.
+3) Blast는 specific protein을 갖고 있다.
+4) Blast는 specific granule을 갖고 있다.
+5) Blast는 fine chromatin pattern을 보인다.
+<해설>
+답: ⑤
+76
+적혈구 한 개당 평균 혈색소 농도를 나타내는 것은?
+① hematocrit
+② MCV
+③ MCH
+④ MCHC
+⑤ RDW
+답: ④
+① hematocrit: 혈액에서 적혈구가 차지하고 있는 용적의 비율 (남: 42~52, 여: 37~48)
+② MCV: mean corpuscular volume, 적혈구의 평균 용적을 나타내는 지수(80~96fl)
+③ MCH: 적혈구 한 개당 혈색소량(27~33)
+④ MCHC: 적혈구 한 개당 평균 혈색소 농도(33~36)
+⑤ RDW: 적혈구의 크기 분포에 대한 항목, 수치가 클수록 다양한 크기의 혈구들이 분포(11.6~14.6%)
+용어의 정의에 대한 문제입니다. MCH와 MCHC가 비슷하니까 이 둘만 주의해서 외워주면 될 것 같습니 다. 가로 뒤의 정상치도 알아두면 도움될 수도 있을 것 같습니다.
+3) 적혈구 지수(Red blood cell indices): MCV, MCH, MCHC 22,21,20,18Pま13 14 18 20ま
+(1) MCV (Mean corpuscular volume)
+: 적혈구의 평균 용적을 나타내는 지수 20Pま
+: 적혈구와 헤마토크리트로 계산 가능하나 보통 자동화기기에서 직접 측정
+: MCV = hematocrit(L/L) X 1,000/red cell count(X1012/L)
+: 단위: fL(10-15L)
+: 정상치: 80~96 fL 20Pま19Pま cf) 80미만: microcytic, 96이상: macrocytic 정상: normocytic
+: MCV 오류 원인 – 한랭응집질환(cold agglutinin disease)
+정상 MCV histogram (80~96) IDA(철결핍빈혈) 환자 MCV histogram
+RBC volume이 낮아진 것 확인 (79정도) left shift
+철 복용후 IDA 환자 MCV histogram =>Dimorphism (20,21 :X)
+(2) MCH (Mean corpuscular hemoglobin) 20Pま
+: 적혈구 한 개당 혈색소량 20ま
+: MCH = hemoglobin(g/L)/red cell count(X10-12/L)
+: 단위: pg(10-12/L)
+: 정상치: 27~33 pg 20Pま 19Pま
+: MCH 감소 원인
+혈색소합성 장애-thalassemia, IDA(철 결핍성 빈혈)
+: MCH 오류 원인
+혈장의 혼탁도 증가(고지혈증, 백혈구증가증) 때는 혈색소 측정에 오류가 발생하여 MCH 값에도 오류 발생
+(3) MCHC (Mean corpuscular hemoglobin concentration)
+: 적혈구 한 개당 평균 혈색소 농도 20Pま 20ま
+: MCHC = hemoglobin (g/dL)/hematocrit (L/L)
+: 정상치: 33~36 g/dL 20Pま
+: 혈색소합성의 감소가 적혈구 크기의 감소보다 더 심한 빈혈 --> MCHC 감소
+iron deficiency anemia의 경우 MCHC의 감소를 보고 많이 판단
+: MCHC 오류 원인
+헤마토크리트나 혈색소 측정에 영향을 주는 요소들
+고지혈증, 백혈구증가증, plasma trapping, 비정상 적혈구
+: MCHC 비정상적 증가
+유전구상적혈구증(hereditary spherocytosis): 선천적으로 구상적혈구가 증가되어있음.
+동형 겸상적혈구빈혈,
+혈색소C질환(HbC disease)
+cf. MCHC가 37 g/dL 이상➜ 결정화(crystallization)
+MCH, MCHC를 통해 혈색소 농도가 얼마정도 되는지를 파악
+(4) RDW (Red cell distribution width) 정상치 11.6~14.6%
+① 정의
+① 적혈구 크기 다양성의 범위 (크기가 제각각이면 값 증가) 20ま
+② 개개 적혈구 크기의 분포 CV값
+③ 정상치 : 11.6~14.6%
+② 측정 원리
+: 자동화장비를 이용하여 개개 적혈구의 MCV를 측정하고 MCV의 분포 분석
+: RDW = (Standard deviation of MCV ÷ mean of MCV) × 100.
+③ 임상적 의의
+: 철결핍빈혈 시 다른 적혈구 측정치보다 조기에 비정상(높다) cf) 14.5 정상
+: 적혈구 분절, 응집(agglutination), 이형집단(dimorphic cell population) 시 유용
+: 한랭응집질환이나 수혈 받은 직후 환자의 적혈구는 bimodal population (두 개의 봉우리같이 보인다)
+CV (Coefficient of Variation) 변동계수 ==> 분산(variance)의 단점 보완
+A집합: 100, 200, 300, 400, 500 ==> 분산: 20,000
+B집합: 10, 20, 30, 40, 50 ==> 분산: 200
+==> 표준편차를 평균으로 나누어 숫자 크기에 차이가 있어 평균값이 서로 차이가 나는 경우와 서로 다른 측정단위를 사용한 경우에 분산(표준편차)의 단점을 보완할 수 있으며 평균을 기점으로 퍼져있는 정도를 위와 같은 상황에서도 파악할 수 있다.
+RDW증가상태(정상14.5)-IDA시 주로 높게 측정
+21, 22) 위 그래프 및 설명 X, 강의안X
+17. 다음 각 적혈구 지수에 대한 설명으로 옳은 것은? (2014년)
+➀ MCV는 적혈구의 평균 면적을 나타내는 지수이다.
+➁ Hematocrit는 혈액 전체 부피에 대한 적혈구 면적의 비를 나타낸다.
+➂ MCH는 적혈구 한 개당 평균 혈색소 농도를 나타내는 지수이다.
+➃ MCHC는 적혈구 한 개당 혈색소량을 나타내는 지수이다.
+➄ RDW는 적혈구의 크기의 범위를 나타내는 지수이다.
+[정답] ➄
+77
+ESR을 측정하는 장비는?
+① VerifyNow
+② PFA-100
+③ Light transmission aggregometry
+④ Impedence aggregometry
+⑤ Test-1
+답: ⑤
+① VerifyNow: 혈소판 약물반응 검사, 특정 항혈소판 약제에 대한 반응을 검사할 수 있음
+② PFA-100: 혈소판 기능검사, 체외에서 유속을 이용해 혈소판의 부착 및 응집기능을 측정할 수 있음
+③ Light transmission aggregometry: 광투과 혈소판 응집검사, 혈재까지 일차지혈이상 진단의 가장 중요 한 검사법
+④ Impedence aggregometry: 교류저항 혈소판 응집검사, 전극에 혈소판이 붙으면서 전기적 저항이 증가 하는 것을 이용한 검사 방법
+⑤ Test-1: ESR 측정장비
+아마도 이번에 처음 출제된 유형인 것 같습니다. 측정장비나 검사법에 대한 부분도 앞으로 더 중요해질 것 같습니다. 정답이 아닌 나머지 4개는 혈소판 관련 검사기법인데 역시 강성호 교수님 혈소판 강의안에 설명이 되어 있으니 참고하면 될 것 같습니다.
+10.3 적혈구침강속도 Erythrocyte sedimentation rate, ESR 13 14Pま
+1. 정의 20Pま
+● 항응고제가 혼합된 정맥혈을 시험관에 넣고 일정시간 동안 수직으로 놓아 두었을 때 적혈구가 혈장으로부터 분리되어 시험관 아래로 가라앉게 되는데 이렇게 이동한 적혈구의 침강선까지의 거리를 ESR이라고 한다.
+● 적혈구침강속도(erythrocyte sedimentation rate, ESR)는 염증, 외상, 암 등에 널리 이용되는 비특이적인 검사이다.
+2. 적혈구 침강의 3단계-거리를 측정, 최근에는 장치로 측정
+① 1단계(초기 10분): 연전 형성(Rouleaux formation)
+② 2단계(다음 40분): 적혈구 침강(settling)
+③ 3단계(최종 10분): 적혈구 적층(packing)
+3. 측정방법
+1) Westergren법
+: 표준방법 – 구연산 나트륨을 이용
+2) 변형Westergren법
+: 변형 Westergren법은 구연산 나트륨 대신에 EDTA를 항응고제로 사용
+(CBC검사와 동시에 ESR측정)
+3) 오차의 원인
+① 혈액: 항응고제(농도, 헤파린), 용혈된 혈액
+② 시험관: 기울기, 공기, 재질(유리 vs 플라스틱)
+③ 검사 환경: 검사 온도, 보관 기간(채혈 2시간 이내, 지연시 냉장보관 12시간 이내)
+4) 기타 ESR 측정법 (자동화 기기)
+: Test-1 series, Ves-matic 20 instrument, SEDISYSTEM 등
+: 온도, 기울기, 진동 및 기압 등의 영향 없이 안정된 결과
+● Test-1 series
+① 최소량의 검체(150 μL)로 동시에 60검체
+- 빠르게 다량의 검체를 측정 할 수 있다는 장점
+② 검체 당 20초의 속도로 분석
+5. 정도관리 제대로 검사되고 있는지..
+① 정도관리물질을 이용해서 측정
+② 환자검체를 이용: 통계, 무작위 이중검체
+5. 해석 22, 21Pま 14Pま13ま (수업 중 이게 중요하다고 언급)
+1) ESR 증가 22 21 20 19 Pま
+: 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미 ->RBC에 달라붙어 ESR증가
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환,
+다발성 골수종, Cooms test 양성 용혈성 빈혈, collagen vascular disease
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신
+약제과민반응, 만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+: 비특이적으로 많이 증가되므로 특이성은 떨어진다고 볼 수 있다.
+2) ESR 감소 21 20 Pま (12ま - 비정상모양의 적혈구)
+: 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+3) ESR 정상 바이러스
+: 전염성 단핵구증, 국소적인 감염, 양성 신생물
+4) ESR 임상적 활용
+: 민감도는 높으나 특이도가 낮다 -단점 웬만하면 다 증가하기때문
+: 진단 및 추적관찰(면역질환, 감염, 염증질환, 악성질환, 외상질환)
+: 임신(10~12주 중등도 상승 --> 분만후 1개월 정상)
+: 현저한 상승(다발성골수종, 마크로글로불린혈증)
+: 상승(다클론글로불린혈증, 고섬유소원혈증)
+: 진단적 가치(측두동맥염, 류마티스다발성근육통, 골반염, 충수돌기염) ☞ 진단 criteria에 ESR이 포함되는 경우
+: 질환의 활동성 평가, 경과 관찰(류마티스관절염, 만성감염질환, 교원질환, 종양)
+: 예후 지표(호지킨병)
+6. 검사 결과에 영향을 미칠 수 있는 사항
+1) ESR 시험관은 깨끗하여야 하며 정확히 수직으로 세워져야 한다. 왜냐하면 3°의 경사는 30%의 오차를 가져온다.(최근엔 자동화 되어 중요하지 않음)
+2) 온도가 상승하면 ESR도 증가하므로 실내 온도(20-25℃)가 크게 변하지 않도록 한다.
+3) ESR 시험관의 길이가 길고 내경이 넓을수록 침강 속도 빨라진다. ->일정한 내경을 가진 시험관 사용
+4) 2시간이 지나면 ESR은 감소하므로 채혈 후 실온 방치시 2시간 이내에 검사해야 한다.
+5) Heparin은 적혈구막의 음이온을 변화시킬수 있으므로 결과에 영향을 줄 수 있다. ->heparin tube는 쓰지 않고 EDTA tube를 사용
+32. 적혈구 침강속도(ESR)가 증가하는 질환을 모두 고르시오. (2013년)
+1) 전신성 염증 정도 평가에서 CRP보다 우수하다.
+2) 콜레스테롤이 증가하면 ESR이 감소한다.
+3) 표준 검사에서 10분이면 충분하다.
+4) 표준 검사에서 항응고제로 헤파린을 사용한다.
+5) 호지킨병 예후에 중요한 지표이다. 답:5
+2021 기출 ( 1장 )
+<문제 해설>
+① 정답
+13
+배아기 부터의 조혈장소에 대한 다음 설명 중 옳은 것은?
+① 배아가 수정되어 자궁에 착상된 후 2개월까지는 yolk sac에서 조혈이 일어난다.
+② 태아 6주부터 6-7월까지는 간과 골수에서 조혈한다.
+③ 태아 6-7월에는 간이 가장 중요한 조혈기관이 된다.
+④ 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성 기관이다.
+⑤ 유아기에는 주로 중심골격계의 골수에서 조혈이 일어난다.
+답 : ①
+② 간과 골수 → 간과 비장
+③ 간 → 골수
+④ 비장 → 골수
+⑤ 중심골격계 → 작은뼈~전체뼈 / 중심골격계의 골수에서 조혈이 일어나는 것은 성인에서 이다.
+1. 조혈과 조혈기관 (Hematopoiesis and Hematopoietic organ)
+(1) 조혈장소 15ま14ま13ま12ま 20Pま
+- 배아가 수정되어 자궁에 착상된 후 2개월까지 : 난황낭(Yolk sac)에서 조혈
+- 태아 6주부터 6-7월까지 : 간과 비장에서 조혈, 간과 비장의 조혈은 출생 2주 후까지 지속
+- 태아 6-7월 : 골수가 가장 중요한 조혈 기관
+- 소아, 성인을 거치는 정상인의 일생동안 : 골수가 유일한 혈구 생성 기관
+- 유아기 : 대부분의 골수에서 조혈 (작은 뼈부터 전체 뼈)
+- 소아기부터 긴뼈(Long bones)의 조혈 부위가 점차 지방으로 채워짐
+- 성인 : 중심 골격계( Central skeleton: spine, pelvis, iliac bone)와
+Femur와 Humerus의 전단부(Proximal end)에만 조혈골수 있음
+(조혈골수는 약 50%는 지방, 이 지방골수도 필요하면 조혈 골수로 전환가능)
+- 지방 골수라 해도 필요하면 조혈 골수로 전환될 수 있음
+* 골수외 조혈(Extramedullary hemopoiesis) : 특정 질환에서(CML 등) 과거 조혈기관이었던
+긴뼈, 비장과 간에서도 다시 조혈
+*조혈장소의변화
+- 출생 전 : yolk sac → 간과 비장 → 골수
+- 출생 후 : 골수(전체 뼈→ 긴 뼈) vertebral and pelvis에서 가장 많음
+참고) 그림의 수치는 정확하지 않으므로 위의 내용을 참고하세요!
+[2015년 기출문제]
+34. 배아기 부터의 조혈장소에 대한 다음 설명 중 옳은 것은 ?
+① 배아가 수정되어 자궁에 착상된 후 2개월까지는 yolk sac에서 조혈이 일어난다.
+② 태아 6주부터 6-7월까지는 간과 골수에서 조혈한다.
+③ 태아 6-7월에는 간이 가장 중요한 조혈기관이 된다.
+④ 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다.
+⑤ 유아기에는 주로 중심 골격계의 골수에서 조혈이 일어난다.
+<해설> 답: ①
+② 6주부터 6-7월까지는 간과 비장에서 조혈
+③ 태아 6-7월에는 골수가 가장 중요한 조혈기관이다.
+④ 소아, 성인을 거치는 일생동안 골수가 유일한 혈구 생성기관이다.
+⑤ 유아기에는 모든 골수에서 조혈이 일어난다. 중심골격계는 성인의 조혈장소이다.
+2５. 배아기부터의 조혈장소에 대한 다음 설명 중 옳은 것은?
+1) 배아가 수정되어 자궁에 착상된 후 2개월 까지는 간에서 조혈이 일어난다
+2) 태아 6주부터 6~7개월까지는 yolk sac에서 조혈이 일어난다
+3) 유아기에는 주로 중심골격계의 골수에서 조혈이 일어난다
+4) 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다
+5) 태아 6~7개월에는 골수가 가장 중요한 조혈기관이 된다.
+<해설> 답: ➄ (2015년 34번 동일 -보기가 조금 바뀜)
+1) 배아가 착상 후 2개월 까지는 yolk sac에서 조혈,
+2) 6-7개월 까지는 간과 비장
+3) 중심골격계는 성인의 조혈 장소입니다.
+4) 비장이 아닌 골수입니다.
+2. 배아기부터의 조혈장소에 대한 다음 설명 중 옳은 것은?
+1) 배아가 수정되어 자궁에 착상된 후 2개월 까지는 간에서 조혈이 일어난다
+2) 태아 6주부터 6~7개월까지는 yolk sac에서 조혈이 일어난다
+3) 유아기에는 주로 중심골격계의 골수에서 조혈이 일어난다
+4) 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다
+5) 태아 6~7개월에는 골수가 가장 중요한 조혈기관이 된다.
+<해설> 답: ➄ (2015년 34번, 2014년 25번동일 - 보기가 조금 바뀜)
+14
+그림에서 보이는 혈구의 이름은?
+① 호중구
+② 호산구
+③ 호염기구
+④ 단핵구
+⑤ 림프구
+답 : ④
+<문제 해설>
+핵이 말발굽모양인 혈구는 단핵구이다.
+23검안) 작년에는 이번차시에 배웠지만 올해 다음차시로 넘어간 부분입니다. 내용은 다음 학습부 참고해주세요.
+#강성호P
+뚜렷한 2분엽의 핵이 있으므로 호산구(eosinophil)입니다.
+(원래 호산구의 경우 특징적으로 밝은 빨간색의 과립을 갖는데, 복원된 사진에서는 빨간색 과립이 잘 보이지 않네요... 실제 시험문제 사진에서는 확실히 빨간색으로 나왔던 것으로 기억합니다.)
+사진을 보고 백혈구 종류를 맞추는 문제는 매년 빈출되는 내용이므로 꼭 알아두셔야 합니다.
+18
+이 세포의 이름은? (영어/한글 둘다 가능)
+답 : 호염기구 (Basophil)
+호염기구(Basophil)은 짙은 자주색의 큰 과립을 갖습니다. 핵의 형태가 잘 구별되지 않습니다. CML에서 나타납니다.
+<18 기출>
+다음 사진에 해당하는 세포는 무엇인가?
+① Eosinophil
+② Monocyte
+③ Neutrophil
+④ Basophil
+⑤ Lymphocyte
+답) ① Eosinophil
+<17 기출>
+65. 다음 세포의 이름은?
+① 호중구(neutrophile)
+② 단구(monocyte)
+③ 림프구(lymphocyte)
+④ 호산구(eosinophil)
+⑤ 호염기구(basophil)
+답:②
+25
+다음 사진에 해당하는 세포는 무엇인가?
+① Eosinophil
+② Monocyte
+③ Neutrophil
+④ Basophil
+⑤ Lymphocyte
+답 : ① Eosinophil
+말초혈액 도말 사진을 주고 세포 종류를 맞추는 강성호 교수님의 왕마 문제입니다. 그동안에는 주로 간단한 설명과 함께 Monocyte와 Lymphocyte 사진을 제시하셨는데, 올해는 처음으로 Eosinophil을 출제하셨습니다.
+각 세포의 도말 사진을 특징을 잡아 땡시 준비하듯 외워주세요
+본 사진은 핵이 2분엽으로 갈라져있고, 빨간색의 과립이 풍부하므로 Eosinophil의 사진입니다.
+65. 다음 세포의 이름은?
+① 호중구(neutrophile)
+② 단구(monocyte)
+③ 림프구(lymphocyte)
+④ 호산구(eosinophil)
+⑤ 호염기구(basophil)
+답:②
+[풀이] 왕마입니다. 원래 림프구를 주로 내셨는데 이번엔 단구를 출제하셨습니다. 표를 숙지해주세요!
+15
+다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin(TPO)
+④ IL-4
+⑤ IL-2
+답 : ①
+<문제 해설>
+peripheral stem cell collection을 위해 사용되는 조혈인자는 G-CSF이다.
+③ 조혈인자의 임상적 사용 ま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을
+넣어주어 RBC를 더 생산하게 함 20,17ま (EPO; 신장에서 만들어짐)
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 12ま → Granulocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용
+- 암환자 : 화학요법 후 오는 혈구감소를 빨리 회복시키기 위해 G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell-PBSC- collection) : 조혈모세포이식에 쓸
+조혈모를 말초혈액에서 다량 얻기 위해 G-CSF 투여 14ま
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+#강성호P
+신질환성 빈혈(anemia of chronic renal failure)의 경우 RBC 합성에 도움을 주는 Erythropoietin(EPO)을 투여합니다. 관련 이론에서 어떤 경우에 어떤 조혈인자를 투여하는지 알아두세요!
+66. 다음 중 적혈구 증가목적으로 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin (TPO)
+④ IL-4
+⑤ IL-2
+답: ②
+[풀이] EPO는 RBC합성 증가 목적으로 사용되는 조혈인자입니다.
+26. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+6. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO)
+3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설> 답: ① (2014년 26번동일)
+16
+다음 중 태아에서 가장 많이 발견되는 헤모글로빈 구조는?
+①
+②
+③
+④
+⑤
+답 : ③
+<문제 해설>
+태아
+성인
+주요 Hb : HbF(α2γ2)18ま20ま
+주요 Hb : HbA(α2β2)
+→ HbA2(α2δ2) : 소량, HbF(α2γ2) : 극소량
+α-chain, γ-chain이 많음
+α-chain, β-chain이 많음
+(그 다음으로 δ-chain이 많음)
+3. 글로빈 합성
+(1) 글로빈 합성
+- 장소: 적혈모구와 망상적혈구의 세포질 내 리보솜에서 합성
+- 4개의 폴리펩티드가 모여 혈색소를 형성
+- 태아 α2δ2 -> 성인 α2β2
+- HbF는 태아에서 전 혈색소의 90% 차지하지만 성인에서는 1%미만으로 존재 20ま18ま17ま
+· 성인의 혈색소 : 97%의 HbA(α2β2), 1.5-3.5%의 HbA2(α2δ2), 1% 미만의 HbF(α2γ2)
+- α-chain : 태아 때부터 성인까지 나옴
+γ-chain : 주로 fetus 때 나옴
+β-chain : 주로 adult 때 나옴
+아래의 표 : 빨간색만 읽으심
+- 태아와 성인 Hb 및 구성성분 비교 20Pま
+태아
+성인
+주요 Hb : HbF(α2γ2)18ま20ま
+주요 Hb : HbA(α2β2)
+→ HbA2(α2δ2) : 소량, HbF(α2γ2) : 극소량
+α-chain, γ-chain이 많음
+α-chain, β-chain이 많음
+(그 다음으로 δ-chain이 많음)
+- 표2. Normal hemoglobins
+Name
+Designation
+Molecular Structure
+Proportion
+Adult(%)
+Newborn(%)
+Adult hemoglobin
+Hemoglobin A2
+Fetal hemoglobin
+Portland
+Gower - 1
+Gower - 2
+A
+A2
+F
+-
+-
+-
+α2β2
+α2δ2
+α2γ2
+ζ2γ2
+ζ2ε2
+α2ε2
+97.0
+2.5
+<1.0
+0
+0
+0
+20.0
+0.5
+80.0
+0
+0
+0
+#강성호P
+태아에서 가장 많이 관찰되는 헤모글로빈은 HbF (α2γ2)이고, 성인에서 가장 많이 관찰되는 헤모글로빈은 HbA (α2β2)입니다.
+23
+다음 중 태아에서 가장 많이 관찰되는 헤모글로빈은?
+① α2β2
+② α2δ2
+③ α2γ2
+④ ζ2γ2
+⑤ ζ2ε2
+답 : ③ α2γ2
+작년에는 성인의 대표 헤모글로빈 구성을 출제하셨는데 올해는 태아의 구성을 물어보셨습니다.
+각각의 구성성분이 다르니 구분하여 외워주세요
+태아
+성인
+주요 Hb : HbF(α2γ2)
+주요 Hb : HbA(α2β2)
+→ HbA2(α2δ2) : 소량, HbF(α2γ2) : 극소량
+α-chain, γ-chain이 많음
+α-chain, β-chain이 많음
+(그 다음으로 δ-chain이 많음)
+64. 다음 중 성인에서 가장 많이 관찰되는 헤모글로빈은?
+① α2β2
+② α2δ2
+③ α2γ2
+④ ζ2γ2
+⑤ ζ2ε2
+답: ①
+[풀이] 성인의 주요 Hb은 HbA(α2β2)입니다.
+26
+다음 그림(26)은 빈혈을 진단받은 환자의 말초혈액 펴바른 표본검사소견이다. 다음 중 이와 같은 소견을 보일 수 있는 질환은?
+① hypersplenism
+② Cold-Ab hemolytic anemia
+③ Warm-Ab hemolytic anemia
+④ MAHA (microangiopathic hemolytic anemia)
+⑤ PNH (paroxysmal ncturnal hemoglobinuria)
+<문제 해설>아래 이론에서 노란색 형광펜 참고해주세요
+강성호교수님-Microangiopathic hemolytic anemia(MAHA)
+그림이 복원되지 않았지만 MAHA의 말초혈액 소견은 피마였고 교수님이 여러 수업에 걸쳐 설명하셨기 때문에 꼭 알아두시기바랍니다.
+(1) Microangiopathic hemolytic anemia(MAHA)
+가) Hemolytic uremic syndrome
+E. coli serotype O157:H7 에 의해 발생되는 경우가 많음
+(대표적 원인이 E.coli infection이며, creatine과 urea가 증가하는 경우에 발생.)
+나) Thrombotic thrombocytopenic purpura(TTP) 20Pま
+Symptom triad : hemolytic anemia, thrombocytopenia, neurologic symptom
+fever, renal disease가 동반되기도
+ADAMTS 13 activity 가 감소됨 18Pま
+(A distegrin and metalloprotease with eight thrombspondin-1-like domain)
+→
+혈관내 microclot 생겨 → MAHA 발생
+20) ADAMTS 13가 Von willebrand Factor를 자르므로 thrombus가 깨지고 없어진다.
+하지만 ADAMTS 13가 결핍되면 vessel 사이 plug(blood clot)가 끼이며 schistocyte가 생긴다.
+21) ADAMTS13이 없어 혈전을 못 깨주고 microthrombus가 생겨 이곳을 지나는 RBC가 깨지게 된다.
+정상이면 응집 후에 ADAMTS13가 microthrombus를 깨줌.
+ADAMTS13 결핍시 혈전 깨주는 것이 없으니 thrombus 가 남아있고 그 혈관을 지나면서 RBC 들이 꺠져서 thrombocytopenia 생긴다.
+말초혈액 소견 18Pま 21Pま찢겨진모양, 헬멧모양
+TTP의 가장 특징적 소견 : Schistocyte
+RBC : Normocytic normochromic anemia
+with anisocytosis, poikylocytosis,
+schistocytes (count해서 심각도판단)
+spherocyte
+Nucleated RBC (hemolysis 많이 일어나 어린 RBC가 많음을 의미) : 3-6/100 WBC
+WBC : Increased in number with shift to the left pattern
+PLT : Decreased in number
+쪼개진 것 같이 불규칙한 애들(schistocyte)
+- Schistocyte(Fragmented RBC) : 분열적혈구 (찢어진 모양)
+18ま
+· RBC가 깨지거나 찢어져 보임. Helmet cell, 삼각형 세포 등
+형태를 규정할 수 없는 모양의 세포가 여기에 속함
+· 용혈이 발생했다는 증거
+· Microangiopathic hemolytic anemia (MAHA)에서 주로 관찰
+→ RBC가 비정상적인 Microvessel(thrombus가 있는...)을 통과하면서 찢어지기 때문
+- Schistocyte + anemia시 관찰가능
+Schistocyte가 관찰되는 것으로 보아 RBC가 기계적 손상을 받았다고 생각해 답을 ①로 하겠습니다.
+#강성호P
+- MCV : 적혈구의 평균 용적을 나타내는 지수
+- MCH : 적혈구 한 개당 혈색소량
+- MCHC : 적혈구 한 개당 평균 혈색소 농도
+- RDW : 적혈구 크기 다양성의 범위(MCV 다양성의 정도) / 개개 적혈구 크기의 분포 CV(변동계수)값
+- RPI : 적혈구 생성이 적절하게 일어나는지를 판별하는 지표
+3) 적혈구 지수(Red blood cell indices): MCV, MCH, MCHC 20Pま18Pま13 14 18ま
+(1) MCV (Mean corpuscular volume)
+: 적혈구의 평균 용적을 나타내는 지수 Pま
+: 적혈구와 헤마토크리트로 계산 가능하나 보통 자동화기기에서 직접 측정
+: MCV = hematocrit(L/L) X 1,000/red cell count(X1012/L)
+: 단위: fL(10-15L)
+: 정상치: 80~96 fL Pま19Pま cf) 80미만: microcytic, 96이상: macrocytic 정상: normocytic
+: MCV 오류 원인 - 한랭응집질환(cold agglutinin disease)
+정상 MCV histogram IDA(철결핍빈혈) 환자 MCV histogram
+RBC volume이 낮아진 것 확인 (79정도)
+철 복용후 IDA 환자 MCV histogram =>Dimorphism (20:올해x)
+16
+기계의 조정(callibration)을 점검하거나, 심한 백혈구 감소증 혹은 혈소판 감소증시 혈소판 수 계산에 간섭이 될 만한 소적혈구가 많을 때, 보조장치로서 사용되는 수기법에서 다음 도구의 이름은? (영어로)
+답 : hemocytometer
+기계가 아닌 손으로 직접 혈구들의 수를 계산하는 도구입니다. 혈구수를 세는 기계가 잘 작동하고 있는지 확인하기 위해, 기계로 측정이 불가할 정도로 심한 혈구 감소증의 경우, 혈소판 등이 뭉쳐서 기계가 큰 혈구로 잘못 판독하는 경우 등에 사용합니다. 검체를 희석한 후 단위 용적 당 혈구의 수를 현미경으로 보면서 세어 계산식을 통해 검체의 혈구수를 추정합니다. 동그라미 친 부분의 사각형 한 변의 길이는 0.25mm 입니다. 깊이는 0.1mm 입니다.
+2. 수기법
+혈구계(hemocytometer)와 unopettes를 이용하여 혈액을 적절히 희석하여 혈구수를 측정한다. 대부분의 경우 자동화 기계를 이용하여 혈구수 측정결과를 얻을 수 있지만
+(1) 기계의 조정(calibration)을 점검하거나,
+(2) 심한 백혈구감소증 혹은 혈소판감소증시,
+(3) 혈소판수 계산에 간섭이 될 만한 소적혈구가 많을 때, 그리고
+(4) 보조 장치로서 수기법이 언제나 가능해야 한다.
+미성숙 적혈구인 망상적혈구가 말초혈액에서 관찰될 경우 Wright 염색을 했을 때 푸른색으로 보입니다. 이는 망상적혈구에 아직 남아있는 RNA들이 염색된 것입니다. 이를 다염색성(polychromasia, polychromatophilia)라고 합니다.
+10.2 망상적혈구수 측정Reticulocyte count
+1. 망상적혈구(Reticulocyte) 14Pま14まanemia의 원인을 알 수 있다,
+● 망상적혈구는 골수에서 적혈모세포로부터 성숙, 분화되는 과정 중 정염적혈모세포 (orthochromatophilic normoblast) 바로 다음 단계의 세포
+● 핵이 빠져나간 직후부터 성숙적혈구 전단계의 적혈구
+● 성숙적혈구보다 크고, 세포질내에 RNA가 풍부- 염색상 푸르게 보임, golgi, mitochondria 등을 소유
+● 비중은 성숙 적혈구보다 가볍고 혈액 내에서 느리게 움직인다.
+● 다염색성(polychromasia, polychromatophilia) 19Pま
+: residual ribosomal RNA --> Wright 염색 상 푸른색으로 염색
+● 좀 더 성숙하
+면 적혈구와 같은 원반형의 모양이 된다.
+● 골수의 적혈구 생성능력 반영, 골수의 빈혈에 대한 보상능력 반영
+● 정상치: 0.5~1.5% (성인), 2.5~6% (신생아-유핵세포가 많아서 높게 측정됨), 생후 2주말부터 정상 성인치
+● 망상적혈구 증가 19Pま
+: 출혈, 용혈, 임신 19Pま
+● 망상적혈구 감소
+: 골수기능부전, 악성혈액질환, 결핵, 철, 비타민 B12 또는 엽산결핍, 만성질환의 빈혈, erythropoietin 자극이 없는 경우(신 질환), 조직 O2 소모 감소(myxedema, 단백질 결핍), 골수형성이상증후군에서와 같이 무효조혈(ineffective erythropoiesis), 골수섬유증, 선천 적혈구형성이상빈혈(congenital dyserythropoietic anemia) 등
+<14 기출>
+18. 다음 중 reticulocyte가 증가하여 Wright 염색에서 푸른색으로 나타나는 경우를 일컫는 용어?
+➀ Duchter body
+➁ Polychromasia
+➂ Russel body
+➃ Pseudo Pelger Huet anomaly
+➄ Dohle body
+답 : ➁
+21
+다음 설명에 해당하는 지수를 고르시오
+-적혈구 크기 다양성의 범위, 개개 적혈구 크기의 분포 CV값
+① MCV
+② Hct
+③ MCH
+④ MCHC
+⑤ RDW
+답 : ⑤ RDW
+매년 같은 형식의 문제가 반복 출제되고 있습니다. 아래 5가지 적혈구 지수만 알고 있다면 해당 유형은 쉽게 맞추실 수 있습니다. 문장 속 키워드를 조금 씩 바꾸실 때도 있으니 (평균용적☞평균면적 등) 꼼꼼히 외어주세요.
+★적혈구 지수 (Red blood cell indices)★
+MCV- 적혈구의 평균 용적을 나타내는 지수
+Hematocrit- 혈액 전체 부피에 대한 적혈구 부피의 비 (% or L/L)
+MCH- 적혈구 한 개당 혈색소량
+MCHC- 적혈구 한 개당 평균 혈색소 농도
+RDW- 적혈구 크기 다양성의 범위(MCV의 다양성의 정도), 개개 적혈구 크기의 분포 CV(변동계수)값
+② Hct 이 아닌 PDW (혈소판 부피의 분포)로 출제되었다는 제보도 있었습니다만...이와 상관없이 답은 ⑤입니다
+강성호 교수님 파트는 2014, 2013입니다. 강성호 교수님 기출을 먼저, 다른 교수님 기출은 뒤에 편집했습니다.
+●2014년 기출 (강성호 교수님 출제)
+17. 다음 각 적혈구 지수에 대한 설명으로 옳은 것은?
+➀ MCV는 적혈구의 평균 면적을 나타내는 지수이다.
+➁ Hematocrit는 혈액 전체 부피에 대한 적혈구 면적의 비를 나타낸다.
+➂ MCH는 적혈구 한 개당 평균 혈색소 농도를 나타내는 지수이다.
+➃ MCHC는 적혈구 한 개당 혈색소량을 나타내는 지수이다.
+➄ RDW는 적혈구의 크기의 범위를 나타내는 지수이다.
+[정답] ➄
+[풀이]
+적혈구 지수(Red blood cell indices):
+MCV- 적혈구의 평균 용적을 나타내는 지수
+Hematocrit- 혈액 전체 부피에 대한 적혈구 부피의 비 (% or L/L)
+MCH- 적혈구 한 개당 혈색소량
+MCHC- 적혈구 한 개당 평균 혈색소 농도
+RDW- 적혈구 크기 다양성의 범위(MCV의 다양성의 정도), 개개 적혈구 크기의 분포 CV(변동계수)값
+18. 다음 중 reticulocyte가 증가하여 Wright 염색에서 푸른색으로 나타나는 경우를 일컫는 용어?
+➀ Duchter body
+➁ Polychromasia
+➂ Russel body
+➃ Pseudo Pelger Huet anomaly
+➄ Dohle body
+[정답] ➁
+[풀이]
+Reticulocyte
+다염색성(polychromasia, polychromatophilia)
+: residual ribosomal RNA --> Wright 염색 상 푸른색으로 염색
+19. 다음 중 간접 항글로불린 검사가 유용한 임상적 상황은? (박건 교수님 문제)
+➀ Autoimmune hemolytic anemia
+➁ Irregular antibody screening test
+➂ Hemolytic transfusion reaction
+➃ Hemolytic disease of the new born
+➄ Drug-induced hemolysis
+[정답] ➁
+[풀이]
+직접 항글로불린 검사가 유용한 임상적 상황
+간접 항글로불린 검사가 유용한 임상적 상황
+1)Autoimmune hemolytic anemia
+2)Hemolytic transfusion reaction
+3) Hemolytic disease of the new born
+4) Drug-induced hemolysis
+1) Antibody screening & identification test
+2) Crossmatching
+●2013년 기출 (강성호 교수님 출제)
+31. 다음 각 적혈구 지수에 대한 설명으로 옳은 것은?
+① MCV는 적혈구의 평균 용적을 나타내는 지수이다.
+② Hematocrit는 혈액 전체 부피에 대한 적혈구 면적의 비를 나타낸다.
+③ MCH는 적혈구 한 개당 평균 혈색소 농도를 나타내는 지수이다.
+④ MCHC는 적혈구 한 개당 혈색소량을 나타내는 지수이다.
+⑤ RDW는 적혈구 모양의 다양성의 범위를 나타내는 지수이다.
+[정답] ①
+[해설]
+①OK
+②혈액 전체 부피에 대한 적혈구의 부피의 비
+③적혈구 한 개당 혈색소량
+④적혈구 한 개당 평균 혈색소 농도
+⑤적혈구 크기의 다양성의 범위
+32. 적혈구 침강속도(ESR)가 증가하는 질환을 모두 고르시오.
+가. 다발성 골수종 나. 결핵 다. 만성 간질환 라. 국소적인 감염
+①가,다 ②나,라 ③가,나,다 ④라 ⑤가,나,다,라
+[정답] ⑤☞③ 기존 답은 5였으나 확인결과 3입니다. 국소 감염은 ESR 정상입니다.
+[해설]
+ESR 증가 : 염증, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+① 감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+② 혈액질환 또는 종양 : 심한 빈혈, 백혈병, 림프종, 전이암, 만성육아종성 질환, 다발성 골수종,
+Cooms test 양성 용혈성 빈혈
+③ 위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+④ 교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+⑤ 신장질환: 사구체 신염, 신증, 신우 신염, 용혈, 요독증후군
+⑥ 기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신, 약제 과민반응,
+만성 간질환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+ESR 감소 : 적혈구 증다증, 진성다혈구증, 구상적혈구혈증, 겸상적혈구빈혈, 미만성 혈관내 응고( DIC ), 악액질( Cachexia )
+ESR 정상 : 전염성 단핵구증, 국소적인 감염, 양성 신생물
+●2012년 중간고사 기출 (강성호 교수님 출제)
+73. 다음 각 적혈구 지수에 대한 설명으로 옭은 것은?
+① MCV: 적혈구의 평균 넓이를 나타내는 지수이다.
+② MCH: 적혈구 한 개의 혈색소량을 나타내는 지수이다.
+③ MCHC: 적혈구 한 개의 부피를 나타내는 지수이다.
+④ RDW: 적혈구 모양의 다양성을 나타내는 지수이다.
+⑤ 상기 답가지 중 답없음
+[정답] ➁
+[풀이]
+MCV- 적혈구의 평균 용적을 나타내는 지수
+MCH- 적혈구 한 개당 혈색소량
+MCHC- 적혈구 한 개당 평균 혈색소 농도
+RDW- 적혈구 크기 다양성의 범위(MCV의 다양성의 정도), 개개 적혈구 크기의 분포 CV(변동계수)값
+74. 다음은 망상적혈구에 대한 설명이다. 옳은 것은?
+① 세포질내 DNA가 풍부하다.
+② 라이트 염색상 더 붉은색으로 염색되는 특징이 있다.
+③ 골수에서 적혈구를 생성하는 능력을 반영한다.
+④ 용혈성 빈혈과 같은 질환에서 감소한다.
+⑤ 골수섬유증과 같은 질환에서 증가한다.
+[정답] ③
+[풀이]
+① 세포질내에 RNA가 풍부
+② 라이트 염색상 푸르게 보임(세포질내 RNA가 풍부해서)
+③ 골수의 적혈구 생성능력을 반영한다.
+▶망상적혈구 증가: 출혈, 용혈, 임신
+▶망상적혈구 감소:
+골수기능부전, 악성혈액질환(Aplastic anemia), 결핵, 철, 비타민B12 또는 엽산 결핍, 만성질환의 빈혈, erythropoietin 자극이 없는 경우(신 질환), 조직O2 소모 감소(myxedema, 단백질 결핍), 골수형성이상증후군 에서와 같이 무효조혈(ineffective erythropoiesis), 골수섬유증, 선천 적혈구형성이상빈혈(congenital dyserythropoietic anemia) 등
+75. 적혈구침강속도가 증가하는 경우를 고르시오.
+① 염증 ② 저콜레스테롤혈증 ③ 소구성 적혈구(microcytic RBC)
+④ 비정상 모양의 적혈구 ⑤ 고알부민혈증
+[정답] ①
+[풀이]
+▶ESR증가: 염증, 콜레스테롤, 조직손상으로 인한 α-2, β, γ글로불린, 섬유소의 증가 의미
+-감염: 대부분의 세균성 감염, 간염, 결핵, 2차 매독, 렙토스피라증, 전신성 진균증 등
+-혈액질환 또는 종양: 심한 빈혈, 백혈병, 림프종(ESR이 예후와 관련), 전이암, 만성육아종성 질환, 다발성 골수 종, Cooms test 양성, 용혈성 빈혈
+-위장관 질환: 궤양성 대장염, 국한성 회장염, 급성췌장염, 담낭염, 복막염
+-교원병: 류마치양 관절염, 전신성 홍반성 낭창, 피부진균증, 경피증, 혈관염
+-신장질환: 사구체 신염, 신증, 신우신염, 용혈, 요독증후군
+-기타: 갑상선기능 저하증, 갑상선염, 유육종(sarcoidosis), 수술 후, 화상, 월경, 임신, 약제과민반응, 만성 간질 환, 한냉글로브린증, 거대 글로브린증, 심근경색증
+▶ESR감소: 알부민, 레시틴, 소구성 적혈구, 적혈구 모양 이상(겸상 및 구상적혈구), 적혈구 증가증, 진성다혈구 증, 미만성 혈관내응고(DIC), 악액질(Cachexia)
+76. 다음은 자동혈구장비를 이용하여 혈소판수를 측정하는데 있어서 오류의 원인들이다. 아닌 것을 고르시오.
+① 혈소판 응괴의 존재 ② 검체의 부적절한 항응고상태 ③ 조각혈구의 존재
+④ pseudothrombocytopenia ⑤ 답없음
+[정답] ⑤
+[풀이]
+▶오류원인
+-검체의 부적절한 항응고상태
+-혈소판 응괴의 존재
+-적혈구나 백혈구의 병적인 상태(예를 들어 조각 적혈구 혹은 백혈구)
+-EDTA-induced pesudothrombocytopenia가 의심시,
+①수기법(말초혈액도말검사)으로 혈소판응괴를 육안으로 확인하고, 혼합하여 응괴를 풀어서 수기법으로 측정 하여야 한다.
+②citrate 항응고제가 들어간 채혈관에 혈액을 다시 채취하여 자동혈구분석기나 수기법으로 다시 검사
+●2012년 기말고사 기출 (강성호 교수님 출제)
+11. 다음 각 적혈구 지수에 대한 설명으로 옭은 것은?
+① MCV: 적혈구의 평균 넓이를 나타내는 지수이다.
+② MCH: 적혈구 한 개의 혈색소량을 나타내는 지수이다.
+③ MCHC: 적혈구 한 개의 부피를 나타내는 지수이다.
+④ RDW: 적혈구 모양의 다양성을 나타내는 지수이다.
+⑤ 상기 답가지 중 답없음
+[정답] ②
+[풀이]
+①MCV(Mean Corpuscular Volume) : RBC의 크기를 반영
+②MCH(Mean Corpuscular Hemoglobin) : RBC 한 개의 혈색소량
+③MCHC(Mean Corpuscular Hemoglobin Concentration) : 평균혈구혈색소농도. RBC의 색소성을 반영
+④RDW(Red cell Distribution Width) : RBC 크기의 다양성 반영
+12. 다음은 망상적혈구에 대한 설명이다. 옳은 것은?
+① 골수섬유증과 같은 질환에서 증가한다.
+② 라이트 염색상 더 붉은색으로 염색되는 특징이 있다.
+③ 용혈성 빈혈과 같은 질환에서 증가한다.
+④ 골수에서 백혈구를 생성하는 능력을 반영한다.
+⑤ 세포질내 DNA가 풍부하다.
+[정답] ③
+[풀이]
+▶Reticulocyte index 증가
+: 용혈성 빈혈, 급성 실혈, thalassemia, sideroblastic anemia → 골수에서 제대로 만들어냄.
+▶Reticulocyte index 감소
+: 재생불량성 빈혈, 악성빈혈, 방사선 또는 약물로 인한 골수 장애 → 골수에서 제대로 못 만들어냄.
+②write염색상 푸른색으로 염색
+④골수의 적혈구 생산능력 반영
+⑤세포질내 RNA가 풍부
+13. 적혈구침강속도가 감소하는 경우를 고르시오.
+① 국소부위의 염증 ② 고콜레스테롤혈증
+③ 정구성 적혈구(normocytic RBC) ④ 비정상 모양의 적혈구
+⑤ 저알부민혈증
+[정답] ④
+[풀이]
+중간고사 75번문제 변형 입니다
+▶ESR증가 요인 : 섬유소원, gamma글로블린, 콜레스테롤, 빈혈, 대구성 적혈구, 염증
+▶ESR감소 요인 : 고알부민, 레시틴, 소구성 적혈구, 저콜레스테롤혈증 적혈구 모양이상(겸상 및 구상적혈구)
+14. 다음은 자동혈구장비를 이용하여 혈소판수를 측정하는데 있어서 오류의 원인들이다.
+아닌 것을 고르시오.
+① 혈소판 응괴의 존재 ② 검체의 부적절한 항응고상태
+③ Schistocyte 존재 ④ EDTA에 의한 혈소판 응집 ⑤ 500,000/㎕ 정도의 혈소판 증가증
+[정답] ⑤
+[풀이]
+*오류 원인
+① 부적절한 항응고상태
+② 혈소판 응괴의 존재
+③ 적혈구나 백혈구의 병적인 상태(예를 들어 조각 적혈구 혹은 백혈구)
+*Schistocyte: 분열적혈구
+*EDTA-induced pseudothrombocytopenia - 항응고물질로 인해서 혈소판수가 비정상으로 나타난 상태
+-혈소판은 자동혈구 분석기에서 일정한 부피의 구멍 내에 들어오는 입자를 전기적으로 검출해 그 수를 계산하 고, 전기저항이나 광산란을 이용해 크기를 측정합니다!
+-혈소판 수를 측정할 때 검체의 부적절한 항응고 상태, 혈소판 응괴, 적혈구나 백혈구의 병적인 상태(예를 들어 조각난 적혈구나 백혈구) 등 다양한 원인으로 혈소판 수가 실제보다 더 높게 측정되거나 낮게 측정되는 경우 가 잦습니다. 혈소판 수가 환자의 임상 상태와 맞지 않는다면 그 원인을 밝히고 수기법으로 확인하는 단계가 필요합니다. 특히 ‘EDTA-induced thrombocytopenia’의 경우 병은 아니면서도 EDTA로 항응고 처리가 된 피에 서 유의한 혈소판 응괴가 일어나 실제보다 혈소판 수가 낮게 측정됩니다.
+●2013년 기출 (박건 교수님 출제)
+93
+다음 CBC검사 이후에 해야 할 조치는? (CBC수치 다 정상이고, 혈소판 수치만 높음)
+1) 말초도말염색검사
+2) 골수검사
+3) 항혈소판 항체검사
+4) 항 cardiolipin 검사
+5) 컴퓨터 단층촬영
+답: 1)
+[풀이]
+[관련내용]
+10.3 혈소판
+혈소판 위성현상 : 혈소판이 neutrophil을 둘러 쌈
+혈소판 위성현상과 혈소판응집 현상이 보이는 이유 : EDTA 때문(citrate로 다시 채혈)
+“EDTA induced pseudothrombocytopenia”
+CBC상 thrombocytopenia가 의심되는경우 말초혈액검사를 해봐서 실제 혈소판수 감소가 맞는지 확인해야함
+94
+ESR에 대한 설명으로 맞는 것은?
+1) 전신성 염증 정도 평가에서 CRP보다 우수하다.
+2) 콜레스테롤이 증가하면 ESR이 감소한다.
+3) 표준 검사에서 10분이면 충분하다.
+4) 표준 검사에서 항응고제로 헤파린을 사용한다.
+5) 호지킨병 예후에 중요한 지표이다.
+답: 5)
+[풀이]
+1) ESR은 질병에 대한 특이도가 낮은 편이라 CRP보다 우수하다고 할 수 없다.
+2) 콜레스테롤이 증가하면 ESR도 증가한다.
+3) ESR검사는 자동화기기를 이용하여 검사 시 30분, 웨스턴 그렌법으로 검사결과 도출 시 60분 소요된다.
+4) 표준검사에서 항응고제로 EDTA사용한다.
+5) 호지킨병에서 ESR이 중등도 증가하고 이것은 질환의 활동성 평가, 경과 관찰, 예후 평가하는 데에 유용하다.
+[관련내용]
+9.3 적혈구침강속도( ESR: erythrocyte sedimentation rate )
+ESR
+염증,외상, 암 등에 널리 이용되는 비특이적인 검사
+염증 외상 암 진단에 도움 예후보기에도 좋음
+① ESR증가 RBC크면 N/Cratio감소해서 빨리 침강
+- 증가요인 혈장요인 적혈구요인
+② ESR감소 RBC작음 적혈구 천천히 침강
+ESR은 질병에대한 특이도가 낮음에도 불구하고 비교적 검사가 간단하고 종합적인 정보를 제공한다는 점에서 사용되는 중
+CRP같은 다른 지표가 사용되기도 함.
+ex)CRP도 ESR과 같이 호지킨예후와 관련
+●2016년 기출 (박건 교수님 출제)
+15
+다음은 총혈구계산(complete blood cell count, CBC)에 대한 설명이다. 맞는 것은?
+① 총혈구계산의 정상치(참고범위)는 나이, 성별, 지역, 장비 및 시약 등에 상관없이 동일하다
+② 총혈구계산 자동화 장비에서 제공되는 혈색소분포다양성(hemoglobin distribution width, HDW)는 적혈구의 크기의 다양성을 나타낸다.
+③ 총혈구계산 자동화 장비는 변형적혈구증(poikylocytosis)을 진단하는데 유용하다.
+④ 혈색소(hemoglobin)만으로는 빈혈 여부를 진단 할 수 없다.
+⑤ 혈소판감소증이 있는 경우 혈소판응집에 의한 위혈소판감소증(pseudo-thrombocytopenia)을 감별하여야 한다.
+[정답] : 5
+[풀이]
+① 총혈구계산의 정상치(참고범위)는 나이, 성별, 지역, 장비 및 시약 등에 상관없이 동일하다
+- > 나이/성별/지역/장비/시약에 따라 다르다
+② 총혈구계산 자동화 장비에서 제공되는 혈색소분포다양성(hemoglobin distribution width, HDW)는 적혈구의 크 기의 다양성을 나타낸다.
+-> 혈색소 분포 다양성 : 적혈구 색 다양성에 대한 정보
+③ 총혈구계산 자동화 장비는 변형적혈구증(poikylocytosis)을 진단하는데 유용하다.
+-> 모양 shape : 측정 못 함 ⇒ 말초혈액도말검사 시행
+④ 혈색소(hemoglobin)만으로는 빈혈 여부를 진단 할 수 없다.
+WHO의 빈혈 진단기준
+-> 빈혈여부는 혈색소로 ‘진단’하며 크기나 빈혈의 원인으로 ‘분류‘ 합니다.
+⑤ 혈소판감소증이 있는 경우 혈소판응집에 의한 위혈소판감소증(pseudo-thrombocytopenia)을 감별하여야 한다.
+-> Pseudothrombocytopenia:
+platelet이 감소한 경우, 진짜인지 확인하기 위해 말초혈액도말을 봐야 한다
+: platelet이 엉겨 붙으면 WBC로 count되는데 이것이 pseudothrombocytopenia
+: EDTA에 의한 경우가 많음 → sodium citrate tube로 채혈하여 CBC 시행
+16
+다음 중 국문용어와 영문용어가 일치하는 것을 고르시오.
+① 혈소판감소증 - thrombocytosis
+② 중성구감소증 - neutrophenia
+③ 연전현상 - rouleaus formation
+④ 지중해성 빈혈 - thalasemia
+⑤ 답 없음
+[정답] : 5
+[풀이] ① 혈소판 증가증 - thrombocytosis, 혈소판 감소증 - thrombocytopenia
+② 중성구 감소증 - neutropenia (0) neutrophenia 는 철자가 틀렸습니다.
+③ 연전현상 - rouleaux formation 역시 철자가 틀렸습니다.
+④ 지중해성 빈혈 - thalassemia 철자가 틀렸습니다.
+종양혈액에서의 진단검사 기초 (2018/08/30)
+17
+17. 다음 그림에서 화살표된 적혈구가 자주 관찰되는 질환을 보기중에 고르시오.
+① 면역성용혈성빈혈(immune hemolytic anemia)
+② 폐쇄성 황달(obstructive jaundice)
+③ 신장 이식 후(after kidney transplantation)
+④ 화상(burn)
+⑤ 골수섬유증(myelofibrosis)
+[정답] : 2번
+[풀이] 그림은 target cell을 지칭합니다.
+target cell이 관찰되는 관련질환으로는 폐쇄성황달, 지중해빈혈증, HbC질환, 철결핍빈혈이 있습니다.
+●2015년 기출 (박건 교수님 출제)
+26. 다음은 CBC 및 ESR에 대한 설명이다. 옳은 것은?
+①CBC 검사를 위한 항응고제로 lithium heparin을 주로 사용한다.
+②MCV가 감소된 빈혈은 엽산결핍성빈혈이 흔하다.
+③철결핍성빈혈에서는 RDW가 증가하는 경우가 흔하다.
+④호지킨병 환자에서 ESR이 증가하면 예후가 좋다.
+⑤비대칭성 거대 단백 분자는 ESR를 감소시킨다.
+[정답] : 3
+[풀이]
+①CBC 검사에는 EDTA 항응고혈액을 검체로 이용한다.
+②MCV 감소 빈혈 : 철결핍빈혈, 만성질환, 지중해빈혈증 등 (14번 학습부 p.7)
+③RDW : 적혈구 크기의 다양성을 나타내는 지표
+RDW 증가하는 질병 : 코발아민결핍, 엽산결핍, 철결핍성 빈혈, Thalassemia
+④호지킨병에서 ESR이 중등도 증가하고 이것은 질환의 활동성 평가, 경과 관찰, 예후 평가하는데에 유용
+하다. 정확히 예후가 좋아지는지 나빠지는지는 잘 모르겠습니다. (14번 학습부 p.)
+⑤비대칭성 거대 단백 분자 → zeta potential → 반발력 → 연전 → 침강 이므로 ESR을 증가시킨다 일 것
+같습니다. (14번 학습부 p.21)
+27. 다음 화살표 된 말초혈액도말의 적혈구의 명칭을 답가지에서 선택하시오.
+①spherocyte ②target cells ③elliptocyte ④ovalocyte ⑤schistocyte
+[정답] : 5
+[풀이]
+다음 페이지 그림 참조.
+<2020 기출>
+07
+조혈모세포의 면역학적 형태학적 소견과 일치하는 것은?
+① CD34+ CD38+ 골수세포 모양
+② CD34+ CD38- 골수세포 모양
+③ CD34+ CD38- 림프구 모양
+④ CD34+ CD38+ 림프구 모양
+⑤ CD34+ CD10+ 림프구 모양
+#강성호P
+조혈모세포는 면역학적 검사에서 CD34+, CD38- 이고, 형태학적으로 중간크기의 림프구 모양입니다.
+빈출되는 내용이므로 꼭 암기해주세요!
+(2) 조혈모세포(Hematopoietic stem cells)
+- 조혈모세포 성상 : 면역학적 검사에서 두 가지 대표적인 Marker 17ま18まCD34+, CD38-이고
+중간크기의 림프구 모양
+- Pま조혈모세포의 대표적인 Marker인 CD34+수를 세어 조혈모세포의 존재를 확인할 수 있고
+CD34+인 조혈모세포는 골수단핵세포의 5.66%, 말초혈액 단핵세포의 1.9%,
+제대혈액 단핵세포의 1.7%로 존재
+- CD34+, CD13+ : 골수구(myeloid) 계열로 분화를 시작한 세포
+- CD34+, CD19+ : 림프구(lymphoid) 계열로 분화를 시작한 세포(특히 B cell)
+09
+신질환성 빈혈시 RBC를 생성하게 하기 위해 투여하는 인자는?
+① G-CSF
+② EPO
+③ TPO
+④ IL-4
+⑤ IL-2
+#강성호P
+신질환성 빈혈(anemia of chronic renal failure)의 경우 RBC 합성에 도움을 주는 Erythropoietin(EPO)을 투여합니다. 관련 이론에서 어떤 경우에 어떤 조혈인자를 투여하는지 알아두세요!
+(5) 조혈 인자(Hemopoietic growth factors)의 종류와 작용
+① 조혈인자
+- 조혈모세포의 분화와 성숙을 자극하는 물질
+- 골수 간질세포, 혈관내피세포, 림프구, 섬유아세포, 대식세포 등에서 생산
+- 최근 재조합 조혈인자(recombinant growth factor)를 인공적으로 대량 생산 (치료에 이용)
+- 리간드(ligand)나 수용체(receptor)의 종류에 따라 분류
+· Cytokine Type Receptor : EPO, TPO, G-CSF
+· Receptors of Tyrosine Kinase (RTK) Superfamily : TGF-α, IGF-1
+- 주로 작용하는 조혈모세포에 따라 분류
+표1. 조혈인자와 작용하는 세포 군
+작용하는 세포군
+조혈인자
+Multipotent stem cells
+IL-3, SCF, IL-1
+Myeloid progenitors
+GM-CSF, G-CSF, M-CSF, 17まEpo,
+SCF, IL-3,-4,-5,-6,-9,-11, TPO
+T-Lymphoid progenitors
+IL-2,-4,-6,-7,
+B-Lymphoid progenitors
+IL-2,-3,-5,-6,-7,-11
+참고) SCF=Stem Cell Factor / GM-CSF=Granulocyte Monocyte-Colony Stimulating Factor
+Epo = Erythropoietin(RBC합성에 도움) / TPO = thrombopoietin(platelet 성장시킴)
+- 각 조혈인자에 대한 수용체는 조혈인자마다 다르다.
+예) M-CSF에 대한 수용체 : M-CSFR(c-fm) / SCF에 대한 수용체 : SCFR(c-kit) 등
+② 조혈 인자의 작용
+-세포분열(Cell division),
+-세포 분화결정(Differentiation commitment),
+-세포성숙유도(Maturation induction),
+-과립구 와 대식구의 기능(Functional activity of mature granulocytes and macrophages).
+-세포막의 수송능 유지(maintaining membrane transport integrity), 자연살해 방지(preventing cell
+death by apoptosis) 등
+③ 조혈인자의 임상적 사용 ま
+- 만성신질환 환자의 신성빈혈(anemia of chronic renal failure) : 부족한 Erythropoietin(EPO)을
+넣어주어 RBC를 더 생산하게 함
+- 중성구감소증(neutropenia) : G-CSF/GM-CSF(cytokine)투여 → Granulocyte 많이 만들어 감염 예방
+- 혈소판감소증(thrombocytopenia) : Thrombopoietin(TPO)등 사용
+- 암환자 : 화학요법 후 오는 혈구감소를 빨리 회복시키기 위해 G-CSF/GM-CSF(cytokine) 투여
+- 말초혈액조혈모세포 채집(peripheral blood stem cell-PBSC- collection) : 조혈모세포이식에 쓸
+조혈모를 말초혈액에서 다량 얻기 위해 G-CSF 투여
+참고) 예전에는 Spine을 찔려서 골수를 얻었지만 최근에는 말초혈액에서 Growth factor를 이용해
+조혈모세포를 성장시켜 조혈모세포를 채집한다.
+- 조혈모세포를 생체 외에서 증식 시키는 경우(ex. vivo BM exparsion)에 조혈인자를 사용
+10
+다음 중 태아에서 가장 많이 관찰되는 헤모글로빈은?
+① α2β2
+② α2δ2
+③ α2γ2
+④ ζ2γ2
+⑤ ζ2ε2
+#강성호P
+태아에서 가장 많이 관찰되는 헤모글로빈은 HbF (α2γ2)이고, 성인에서 가장 많이 관찰되는 헤모글로빈은 HbA (α2β2)입니다.
+3. 글로빈 합성
+(1) 글로빈 합성
+- 장소: 적혈모구와 망상적혈구의 세포질 내 리보솜에서 합성
+- 4개의 폴리펩티드가 모여 혈색소를 형성
+- 태아 α2δ2 -> 성인 α2β2
+- HbF는 태아에서 전 혈색소의 90% 차지하지만 성인에서는 1%미만으로 존재
+· 17ま 성인의 혈색소 : 97%의 HbA(α2β2), 1.5-3.5%의 HbA2(α2δ2), 1% 미만의 HbF(α2γ2)
+- α-chain : 태아 때부터 성인까지 나옴
+γ-chain : 주로 fetus 때 나옴
+β-chain : 주로 adult 때 나옴
+아래의 표 : 빨간색만 읽으심
+- 태아와 성인 Hb 및 구성성분 비교 Pま
+태아
+성인
+주요 Hb : HbF(α2γ2)18ま
+주요 Hb : HbA(α2β2)
+→ HbA2(α2δ2) : 소량, HbF(α2γ2) : 극소량
+α-chain, γ-chain이 많음
+α-chain, β-chain이 많음
+(그 다음으로 δ-chain이 많음)
+- 표2. Normal hemoglobins
+Name
+Designation
+Molecular Structure
+Proportion
+Adult(%)
+Newborn(%)
+Adult hemoglobin
+Hemoglobin A2
+Fetal hemoglobin
+Portland
+Gower - 1
+Gower - 2
+A
+A2
+F
+-
+-
+-
+α2β2
+α2δ2
+α2γ2
+ζ2γ2
+ζ2ε2
+α2ε2
+97.0
+2.5
+<1.0
+0
+0
+0
+20.0
+0.5
+80.0
+0
+0
+0
+11
+다음 사진에 해당하는 세포는 무엇인가?
+① eosinophil
+② monocyte
+③ neutrophil
+④ basophil
+⑤ lymphocyte
+#강성호P
+뚜렷한 2분엽의 핵이 있으므로 호산구(eosinophil)입니다.
+(원래 호산구의 경우 특징적으로 밝은 빨간색의 과립을 갖는데, 복원된 사진에서는 빨간색 과립이 잘 보이지 않네요... 실제 시험문제 사진에서는 확실히 빨간색으로 나왔던 것으로 기억합니다.)
+사진을 보고 백혈구 종류를 맞추는 문제는 매년 빈출되는 내용이므로 꼭 알아두셔야 합니다.
+2019
+17
+해당되지 않는 질환은?
+① pernicious anemia
+② after splenectomy
+③ sideroblastic anemia
+④ megaloblastic anemia
+⑤ hemolytic anemia
+답 : ③
+위에 보이는 푸른 점은 Howell-Jolly body입니다. 이것은 핵 잔존물입니다. 원래는 비장에서 제거돼야 하는데 제거 되지 못 할 경우 말초 혈액에 남게 됩니다. 비정상적인 조혈(Abnormal erythropoiesis)의 증거입니다.
+관련 질환은 After splenectomy, Pernicious anemia(megaloblastic anemia), Hemolytic anemia가 있습니다.
+조혈모세포는 면역학적 검사에서 대표적인 Marker CD34+, CD38-이며, 중간크기의 림프구 모양의 소견을 보입니다.
+2018,2017,2015,2014,2013,2012 5년 연속 동일문제 출제
+[2017년 기출문제]
+63. 조혈모세포의 면역학적 형태학적 소견과 일치하는 것은?
+① CD34 + CD38+ 골수세포(myeloid cell) 모양
+② CD34 + CD38- 골수세포(myeloid cell)
+③ CD34 + CD38- 림프구 모양
+④ CD34 + CD38+ 림프구 모양
+⑤ CD34 + CD10+ 림프구 모양
+답: ③
+[풀이] 조혈모세포는 CD34+, CD38-이며, 중간크기의 림프구 모양의 소견을 보입니다.
+64. 다음 중 성인에서 가장 많이 관찰되는 헤모글로빈은?
+① α2β2
+② α2δ2
+③ α2γ2
+④ ζ2γ2
+⑤ ζ2ε2
+답: ①
+[풀이] 성인의 주요 Hb은 HbA(α2β2)입니다.
+65. 다음 세포의 이름은?
+① 호중구(neutrophile)
+② 단구(monocyte)
+③ 림프구(lymphocyte)
+④ 호산구(eosinophil)
+⑤ 호염기구(basophil)
+답:②
+[풀이] 왕마입니다. 원래 림프구를 주로 내셨는데 이번엔 단구를 출제하셨습니다. 표를 숙지해주세요!
+66. 다음 중 적혈구 증가목적으로 사용되는 조혈인자는?
+① G-CSF
+② erythropoietin(EPO)
+③ thrombopoietin (TPO)
+④ IL-4
+⑤ IL-2
+답: ②
+[풀이] EPO는 RBC합성 증가 목적으로 사용되는 조혈인자입니다.
+[2016년 기출문제]
+*작년은 박건 교수님께서 이 파트를 수업하셨고 시험문제를 내셨다고 하셨는데 이 부분에 꼭 맞는 시험문제를 찾지 못했습니다. 수업내용이 많이 다른 듯 합니다. 강성호 교수님께서는 시험 문제 스타일이 매우 마를 많이 타고 보기가 조금씩만 바뀌는 형태이므로 우선 기출문제와 그에 해당하는 해설을 중심적으로 공부하시고 다른 부분을 보시는 것이 나을거라 생각 됩니다.
+15, 다음은 총혈구계산(complete blood cell count, CBC)에 대한 설명이다. 맞는 것은?
+① 총혈구계산의 정상치(참고범위)는 나이, 성별, 지역, 장비 및 시약 등에 상관없이 동일 하다
+② 총혈구계산 자동화 장비에서 제공되는 혈색소분포다양성(hemoglobin distribution width, HDW)는 적혈구의 크기의 다양성을 나타낸다.
+③ 총혈구계산 자동화 장비는 변형적혈구증(poikylocytosis)을 진단하는데 유용하다.
+④ 혈색소(hemoglobin)만으로는 빈혈 여부를 진단 할 수 없다.
+⑤ 혈소판감소증이 있는 경우 혈소판응집에 의한 위혈소판감소증 (pseudo-thrombocytopenia)을 감별하여야 한다.
+<해설> 답: ⑤
+① 총혈구계산의 정상치(참고범위)는 나이, 성별, 지역, 장비 및 시약 등에 상관없이 동일하다
+-> 나이/성별/지역/장비/시약에 따라 다르다
+② 총혈구계산 자동화 장비에서 제공되는 혈색소분포다양성(hemoglobin distribution width, HDW)는
+적혈구의 크기의 다양성을 나타낸다. -> 혈색소 분포 다양성 : 적혈구 색 다양성에 대한 정보
+③ 총혈구계산 자동화 장비는 변형적혈구증(poikylocytosis)을 진단하는데 유용하다.
+-> 모양 shape : 측정 못 함 ⇒ 말초혈액도말검사 시행
+④ 혈색소(hemoglobin)만으로는 빈혈 여부를 진단 할 수 없다. WHO의 빈혈 진단기준
+-> 빈혈여부는 혈색소로 ‘진단’하며 크기나 빈혈의 원인으로 ‘분류‘ 합니다.
+⑤ 혈소판감소증이 있는 경우 혈소판응집에 의한 위혈소판감소증(pseudo-thrombocytopenia)을
+감별하여야 한다.
+-> Pseudothrombocytopenia: platelet이 감소한 경우, 진짜인지 확인하기 위해 말초혈액도말을
+봐야 한다 : platelet이 엉겨 붙으면 WBC로 count되는데 이것이 pseudothrombocytopenia :
+EDTA에 의한 경우가 많음 → sodium citrate tube로 채혈하여 CBC 시행
+16. 다음 중 국문용어와 영문용어가 일치하는 것을 고르시오.
+① 혈소판감소증 - thrombocytosis
+② 중성구감소증 - neutrophenia
+③ 연전현상 - rouleaus formation
+④ 지중해성 빈혈 - thalasemia
+⑤ 답 없음
+<해설> 답: ⑤
+박 건 교수님, 내기로 약속하신 의학용어문제입니다. 전체범위입니다.
+① 혈소판 증가증 - thrombocytosis, 혈소판 감소증 - thrombocytopenia
+② 중성구 감소증 - neutropenia (0) neutrophenia 는 철자가 틀렸습니다.
+③ 연전현상 - rouleaux formation 역시 철자가 틀렸습니다.
+④ 지중해성 빈혈 - thalassemia 철자가 틀렸습니다.
+17. 다음 그림에서 화살표된 적혈구가 자주 관찰되는 질환을 보기중에 고르시오 .
+① 면역성용혈성빈혈(immune hemolytic anemia)
+② 폐쇄성 황달(obstructive jaundice)
+③ 신장 이식 후(after kidney transplantation)
+④ 화상(burn)
+⑤ 골수섬유증(myelofibrosis)
+<해설> 답: ②
+그림은 target cell을 지칭합니다. target cell이 관찰되는 관련질환으로는 폐쇄성황달, 지중해빈혈증, HbC질환, 철결핍빈혈이 있습니다.
+18. 다음은 피곤과 심계항진 (palpitation) 을 주소로 내원한 24 세 여자환자의 총혈구계산 (complete blood cell count, CBC) 결과이다 . 혈색소 (hemoglobin, Hb) 9.0g/dL, 평균적혈구용적 (mean corpuscular volume, MCV) 72 fL, 평균적혈구혈색소농도 (mean sorpuscular hemoglobin concentration, MCHC) 28%, 백혈구 5,200/mm 3 , 혈소판 450,000mm 3 였다 . 의심되는 질환 ( 들 ) 에 대한 설명으로 맞는 것을 고르시오 . 정상범위는 강의시간에 제시한 기준을 이용하십시오 .
+① 소구성 정색소성 빈혈이 있다.
+② 원인을 교정하였을 때 제일 빠르게 나타나는 지표 중 하나는 망상적혈구의 감소이다.
+③ 직접항글로불린검사가 진단 및 감별진단에 도움이 된다.
+④ 엽산 섭취 감소가 원인일 수 있다.
+⑤ 철관련 검사(iron panel study)를 하면 진단 및 감별진단에 도움이 된다.
+<해설> 답: ⑤
+*정상수치 Hgb: 13~16(male), 12~15(female) g/dL, MCV: 80~100fL, MCHC: 32~36%
+*문제에 주어진 Hb, 평균적혈구용적, 평균적혈구혈색소 농도는 정상수치에 비해 감소된
+Hypochromic-microcytic한 상태입니다. 이 형태의 대표적인 질환인 Iron deficiency anemia로 추정해
+볼 수 있습니다.
+① 소구성 저색소성 빈혈입니다.
+② 망상적혈구의 증가입니다.
+③ 직접항글로불린검사는 면역질환과 관련된 검사이므로 오답.
+직접 항글로불린 검사가 유용한 상황
+1)Autoimmune hemolytic anemia
+2)Hemolytic transfusion reaction
+3) Hemolytic disease of the new born
+4) Drug-induced hemolysis
+④ 엽산 섭취 감소로 일어날 수 있는 빈혈은 Pernicious anemia로 Macrocytic한 형태를 갖습니다.
+⑤ Iron deficiency anemia는 Iron을 검사하여 진단 및 감별진단합니다.
+빈혈의 형태학적 분류
+Morphologic type/Underlying abnormality; clinical syndrome
+I. Hypochromic-microcytic (MCV<80, MCHC<31) -> MCV↓, MCHC↓
+1. Iron deficiency (대표적)
+Chronic loss of blood, inadequate diet, impaired absroption, increased demands
+2. Disorders of globin synthesis
+Thalassemia, hemoglobinopathy
+3. Disorders of heme synthesis
+Sideroblastis anemia
+4. Other disorders of iron metabolism
+Anemia of chronic disorders
+II. Normocytic-normochromic (MCV 80-100, MCHC>32-36)
+1. Recent blood loss
+Various
+2. Overexpansion of plasma volume
+Pregnancy, overhydration
+3. Hemolytic disease
+Hemolytic anemia
+4. Hypoplastic bone marrow
+Aplastic anemia(대표적), pure red cell aplasia
+5. Infiltrated bone marrow
+Leukemia, multiple myeloma, myelofibrosis
+6. Endocrine abnormality
+Hypothyroidism, adrenal insufficiency,,
+7. Chronic disorders
+8. Renal disease
+Renal disease
+9. Liver disease
+Cirrhosis
+III. Macrocytic (MCV>100)
+A. megaloblastic (대표적)
+1. Vitamin B12 deficiency
+(위절제술, chronic alcoholism)
+Pernicious anemia, etc
+2. Folic acid deficiency(임산부)
+Nutritional megaloblastic anemias, sprue & other malabsorption syndromes, etc
+3.Inherited disorders of DNA synthesis
+Orotic aciduria, etc
+4. Drug induced disorders of DNA synthesis
+Chemotherapeutic agents
+B. Nonmegaloblastic
+1. Accelerated erythropoiesis
+Hemolytic anemia respnose to hemorrhage
+2. Increased membrane surface area
+Hepatic disease, obstructive jaundice, postsplenectomy
+3. Obscure
+Myxedema, hypo-& aplastic anemia
+* 각 형태별 대표 질환
+- Hypochromic-microcytic (MCV<80, MCHC<31) : Iron deficiency anemia
+- Normocytic-normochromic (MCV 80-100, MCHC>32-36) : Aplastic anemia
+- Macrocytic (MCV>100) : megaloblastic(대표적: 악성빈혈, 흡수장애 등), hemorrhage로 reticulocyte 증가 시 Nonmegaloblastic(용혈성 빈혈) 유발
+19. 다음은 1년 전 위암으로 위전절제술을 받은 56세 남자 환자의 초혈액도말표본(말초혈액펴바른표본,
+peripheral blood smear) 소견이다. 이 환자는 최근 피로감과 혀(tongue)의 통증을 주소로 내원하였다. 이환자에서 의심되는 질환에 대해 적절히 설명한 것은?
+① 말초혈액에서 거대적혈모세포(megaloblast)의 관찰이 흔하다.
+② 비타민 B12를 투여한 경우 증상의 회복을 기대할 수 있다.
+③ 중성구(호중구, neutrophil)의 핵의 분엽이 증가한 일차적인 이유는 단백질합성장애로 인한 것이다.
+④ 이 질환에서 일반적으로 평균적혈구용적(Mean corpuscular volumem, MCV)이 정상보다 적어진다.
+⑤ 이 질환의 경우 대게 적혈구크기다양성(Red cell distribution width, RDW)이 정상이다.
+<해설> 답: ②
+* 위 절제술을 받은 환자입니다. 환자의 상황을 고려해 볼 때 우선적으로 18번 문제의 빈혈의 형태학적 분류의 표 에서 공부한(할) Megaloblastic의 Vitamin B12 deficiency로 인한 Pernicious anemia를 생각해볼 수 있습니다.
+* 그림을 보면 Hypersegmented WBC를 확인할 수 있습니다. 이를 확인하면 Megaloblastic Anemina로 진단가능하 다고 합니다.
+*참고)Megaloblastic Anemia 원인 3가지.
+1. Folic acid 부족
+2. cobalamin(vit B12) 부족
+3. DNA 합성 방해하는 항암제
+①Megaloblast는 골수에서 관찰이 흔하다고 합니다.
+②맞습니다.
+③거대적혈구모세포성 큰적혈구증은 DNA 합성이 감소하여 핵의 성숙이 늦어지고 이로 인해 세포 크기에 비해 핵 의 크기가 증가하여 거대적혈모세포가 발생하고 이 전구세포에서 발생한 적혈구는 큰 크기(macrocyte)를 가지게 된다고 합니다.
+④Megaloblastic이므로 MCV는 정상보다 증가합니다. ⑤대적혈구에서 RDW는 정상 또는 증가한다고 합니다.
+20. 다음 그림은 전신홍반루푸스 (systemic lupus erythromatosus) 으로 진단된 35 세 여자환자의 말초혈액도 말표본 ( 말초혈액펴바른표본 , peripheral blood smear) 소견이다 . 적절히 설명한 것을 고르시오 .
+① 화살표 머리로 지시된 큰 적혈구는 거대적혈모세포(megaloblast)이다.
+② 작은 화살표 머리를 가진 화살표로 지시된 적혈구는 분열적혈구의 한 형태이다.
+③ 선천성 타원적혈구증가증(hereditary elliptocytosis)와 감별하여야 한다.
+④ 감별진단을 위하여 삼투압취약성검사(osmotic fragility test)를 실시할 수 있다.
+⑤ 세포매개성 용혈성 빈혈을 의심하여야 한다.
+<해설> 답: ④
+* 화살표가 지시하는 것은 spherocyte인 것 같습니다.
+* 17번 문제의 적혈구 형태 표를 보면 spherocyte는 유전면역용혈, 면역용혈빈혈 등에서 관찰될 수 있다고 합니다. 이 문제에서는 자가면역질환인 루푸스가 언급된 것을 보니 자가면역에 의한 용혈빈혈인 것 같습니다.
+hereditary는 - > osmotic fragilty test autoimmune는 -> direct coombs test 로 진단할 수 있다고 합니다.
+① 정확한 세포의 이름은 강의안, 학습부에서 찾을 수 없었습니다. 용혈성적혈구 질환은 대부분 Normocytic임을 생각해 볼 때 틀린 지문이라고 생각합니다.
+② 구상적혈구입니다.
+③ Hereditary spherocytosis와 감별해야지 맞는 지문인 것 같습니다.
+주어진 사진자료에서도 Elliptocyte는 관찰되지 않습니다.
+④ 유전적 요인을 감별진단하기위해 삼투압취약성검사를 할 수 있을 것 같습니다.
+⑤ 항체로 인한 용혈이므로 세포매개성이 아닌 체액매개성입니다.
+22. 다음은 망상적혈구에 대한 설명이다. 맞는 것을 고르시오.
+① Wright 염색에서 관찰되는 적혈구이다.
+② 망상적혈구의 증가는 적혈구생성(erythropoiesis)의 감소를 지시한다.
+③ 비효율적 적혈구생성(ineffective erythropoiesis)와 골수부전증후군(bone marrow failure syndrome)을 감별할 수 있다.
+④ 망상적혈구생산지수(reticulocyte production index)는 빈혈에 따른 적혈구 성숙 시간의 변화를 보정한 다.
+⑤ 모두 옳음
+<해설> 답: ④
+Reticulocyte
+*Reticulocyte -뉴메틸렌블루로 염색 시,peripheral blood 에서는 좀 더 진한 blue 색으로 보이는 polychromatic cell이 보임. 이것은 reticulocyte로, mRNA가 염색되어 그물처럼 보임.
+*RBC형성과정에서 핵이 빠져나가면 spleen으로 가서 성숙된 후 나오게 되는데, 혈액이 과다 소모되어 RBC가 필요량 보다 적어져 빈혈이 오게 되면 이 reticulocyte가 peripheral로 바로 나오게 됨. (reticulocytosis)
+*따라서, reticulocyte는 조혈과정인erythropoiesis를 나타내는 지표가 된다.
+① Wright 염색에서 관찰되는 미성숙 적혈구이다.
+② 망상적혈구의 증가는 적혈구생성(erythropoiesis)의 증가를 지시한다.
+③ 비효율적 적혈구생성(ineffective erythropoiesis)와 골수부전증후군(bone marrow failure syndrome)을 감별할 수 없다. (둘 다 reticulocyte index 감소)
+④ 망상적혈구생산지수(reticulocyte production index)는 빈혈에 따른 적혈구 성숙 시간의 변화를 보정한다. (O)
+망상적혈구지수 (reticulocyte index)
+- reticulocyte : 세포질 내에 핵의 잔해인 RNA를 가짐 (->RBC가 파랗게 보임)
+- 말초혈액에서 reticulocyte의 수는 적혈구 조혈상태를 효과적으로 평가
+예) 빈혈 환자의 reticulocyte 9%, Hb 7.5g/dL, Hct 23% 로 계산해 보기
+1) anemia의 교정
+: 같은 reticulocyte %라도 빈혈이 있다면 절대 적혈구수가 적으므로 reticulocyte의 절대치도 감소하므로 이를 측정한 Hb 또는 Hct를 이용하여 보정
+corrected reticulocyte %= patient's Hct/ normal Hct (0.45) x patient's reticulocyte %
+= 7.5/15 (또는 23/45) X 9
+= 4.5%
+2) shift의 교정 (표는 주어짐)
+: 빈혈이 있는 경우, 골수에서 미처 성숙하지 못한 적혈구가 말초혈액으로 이동하는 경우가 높아져 성숙에 걸리는 시간이 증가, 이는 Hct와 어느 정도 비례.
+Hematocrit (%)
+reticulocyte matuaration time (days)
+45
+1.0
+35
+1.5
+25
+2.0
+15
+2.5
+reticulocyte index = corrected reticulocyte % / maturation time
+= 4.5/2
+= 2.25
+결론: reticulocyte index = 2.25 : 정상에 비해 적혈구 생산이 2.25배 증가했음을 의미.
+결과 해석: reticulocyte index 감소 : 재생불량성 빈혈, 악성 빈혈, 방사선 또는 약물로 인한 골수
+장애 -> 골수생산 저하
+reticulocyte index 증가: 용혈성 빈혈, 급성 실혈, thalassemia, sideroblastic anemia
+->골수생성 정상
+[2015년 기출문제]
+34. 배아기 부터의 조혈장소에 대한 다음 설명 중 옳은 것은 ?
+① 배아가 수정되어 자궁에 착상된 후 2개월까지는 yolk sac에서 조혈이 일어난다.
+② 태아 6주부터 6-7월까지는 간과 골수에서 조혈한다.
+③ 태아 6-7월에는 간이 가장 중요한 조혈기관이 된다.
+④ 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다.
+⑤ 유아기에는 주로 중심 골격계의 골수에서 조혈이 일어난다.
+<해설> 답: ①
+② 6주부터 6-7월까지는 간과 비장에서 조혈
+③ 태아 6-7월에는 골수가 가장 중요한 조혈기관이다.
+④ 소아, 성인을 거치는 일생동안 골수가 유일한 혈구 생성기관이다.
+⑤ 유아기에는 모든 골수에서 조혈이 일어난다. 중심골격계는 성인의 조혈장소이다.
+<조혈장소>
+- 수정된 배아가 자궁에 착상된 후 2개월 까지 : yolk sac
+- 태아 6주부터 6-7월까지 : 간과 비장 (출생 2주 후 까지 지속)
+- 태아 6-7월 : 골수가 가장 중요한 조혈 기관
+- 소아, 성인을 거치는 일생동안 : 골수가 유일한 혈구 생성 기관(정상적인 사람에서)
+- 유아기 : 대부분의 골수에서 조혈 (작은뼈부터 전체뼈)
+- 소아기부터 : 긴뼈(long bones)의 조혈 부위가 점차 지방으로 채워짐
+- 성인 : 중심 골격계(central skeleton: spine) & femur와 humerus의 전단부(proximal end)에만 조혈 골수 있음
+(약 50%는 지방, 필요하면 조혈 골수로 전환가능)
+￭ 골수외 조혈(extramedullary hemopoiesis) : 특정 질환시 긴뼈, 비장과 간에서도 다시 조혈
+35. 다음 면역 표지자 중 조혈모세포가 특징적으로 양성인 것은?
+1) CD3 2) CD10 3) CD19 4) CD34 5) CD45
+답 :　④
+36. Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은?
+1) Blast는 nucleus/cytoplasm (N/C) ratio가 낮다.
+2) Segmented neutrophil은 nucleoli가 관찰된다.
+3) Blast는 specific protein을 갖고 있다.
+4) Blast는 specific granule을 갖고 있다.
+5) Blast는 fine chromatin pattern을 보인다.
+<해설>
+답: ⑤
+myeloblast
+성 숙
+N/C ratio 높다
+N/C ratio 낮아짐
+basophilic cytoplasm
+eosinophilic cytoplasm
+fine chromatin
+clump chromatin 패턴
+미성숙 핵소체,
+no granule
+granule 존재, 핵이 더 진해짐
+37. 36세 남자가 쉽게 피곤함을 주소로 내원하였다. CBC 검사에서 Hb 7.3 g/dL, WBC 4,800/µL, Platelet 230,000/µL, MCV 105 fL, MCH 32 pg, MCHC 34 g/dL였다. 말초혈액도말검사 소견은 아래와 같다. 원인을밝히기 위해서 필요한 검사는?
+가. Vit B12 나. methylmalonic acid
+다. folate 라. serum iron
+1) 가,다 2) 나,라 3)가,나,다 4)라 5)가,나,다,라
+<해설> 답: ➂
+* MCV > 100, 혈액도말 검사에서는 커져있는 RBC와 6개이상의 분엽을 가진 hypersegmented neutrophil가 보여서 megaloblastic anemia로 진단 내릴 수 있다.
+-Vit. B12, folate, methylmalonic acid, homocysteine 검사해야 합니다.
+* 그림 (WBC)hypersegmented neutrophil 보임 → Megaloblastic anemia!
+(RBC)Macrocytic normochromic anemia, anisocytosis&poikilocytosis → Megaloblastic anemia!
+* Megaloblastic anemia는 요리를 할 때, 주재료 보다는 조미료(vitB12, folate)가 부족한 상황입니다. 이 경우 요리가 맛이 없으니 양이라도 많이 만들자! 해서 크기가 큰 세포들이 출현한다고 떠올리면 쉽습니다!
+* megaloblastic anemia 원인규명에 필요한 검사?
+- MCV(>100)
+- 확진검사 : Vit B12, folate 농도
+- 추가검사 : 혈청 내 methylmalonic acid와 homocysteine을 측정
+38. 54세 여자가 창백함을 주소로 내원하였다. CBC검사에서 Hb 9.3 g/dL, WBC 5800/μL, PLT 410000/μL, MCV 75 fL, MCH 25 pg, MCHC 28 g/dL 었고 creatine 2.5 mg/dL, BUN 40mg/dL , serum iron 20μg/dL (참고치 60-150μg/dL), TIBC 380μg/mL (참고치 280-360 μg/mL), Ferritin 10ng/mL (참고치 15-200 ng/mL). 가장 적절한 진단은?
+1) Megaloblastic anemia
+2) Paroxysmal nocturnal hemoglobinuria(PNH)
+3) Thalassemia
+4) Iron deficiency anemia
+5) Anemia of chronic disease
+<해설> 답: ➃
+serim iron이 20으로 굉장히 낮습니다. IDA와 ACD를 감별해야 하는데, ferritin 농도가 10으로 굉장히 낮습니다. 저장된 거 싹 쓰고 있다는 의미로, IDA라고 생각됩니다. ACD의 경우 ferritin 농도가 정상입니다.
+참고< Laboratory features in microcytic hypochromic anemia>
+Iron deficiency
+ACD
+thalassemia
+sideroblastic anemia(드물다)
+Serum iron
+↓
+↓
+N(↑)
+↑
+Serum TIBC
+↑
+N-↓
+N
+↓
+Serum ferritin
+↓
+N-↑
+N-↑
+↑
+Iron stores
+↓
+N-↑
+N-↑
+↑
+% sideroblast
+↓
+↓
+N
+↑
+iron deficiency와 ACD 감별 중요!
+- ferritin은 저장철 반영, TIBC(total iron binding capacity)는 철이 없을 때 증가
+- ACD는 저장철은 많지만 여러 이유로 인해 이용하지 못하는 것
+[2014년 기출문제]
+23. 다음 면역 표지자 중 조혈모세포가 특징적으로 양성인 것은?
+1) CD3 2) CD10 3) CD19 4) CD34 5) CD45
+<해설> 답 :　④ (2015년 35번 동일)
+24. Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은?
+1) Blast는 nucleus/cytoplasm (N/C) ratio가 낮다.
+2) Segmented neutrophil은 nucleoli가 관찰된다.
+3) Blast는 specific protein을 갖고 있다.
+4) Blast는 specific granule을 갖고 있다.
+5) Blast는 fine chromatin pattern을 보인다.
+<해설> 답: ⑤ (2015년 36번 동일)
+2５. 배아기부터의 조혈장소에 대한 다음 설명 중 옳은 것은?
+1) 배아가 수정되어 자궁에 착상된 후 2개월 까지는 간에서 조혈이 일어난다
+2) 태아 6주부터 6~7개월까지는 yolk sac에서 조혈이 일어난다
+3) 유아기에는 주로 중심골격계의 골수에서 조혈이 일어난다
+4) 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다
+5) 태아 6~7개월에는 골수가 가장 중요한 조혈기관이 된다.
+<해설> 답: ➄ (2015년 34번 동일 -보기가 조금 바뀜)
+1) 배아가 착상 후 2개월 까지는 yolk sac에서 조혈,
+2) 6-7개월 까지는 간과 비장
+3) 중심골격계는 성인의 조혈 장소입니다.
+4) 비장이 아닌 골수입니다.
+26. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO) 3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설>
+답: ①
+chemomobilization의 개념으로 골수세포가 거의 없는 말초혈액에 G-CSF를 3일 정도 투여하면 여러
+혈구세포가 생성되면서 stem cell이 튀어나온다고 합니다.
+27. 다음 설명과 아래 그림에 합당하는 세포는?
+설명 : 단핵구로서 특별한 세포질내 과립은 없다. 6-10um의 직경을 가지며, 핵은 원형 또는 약간의 만곡이 있으며 암청색으로 염색되는 핵 염색질을 가지고 있음
+① 호중구(neutrophile) ② 단구(monocyte) ③ 림프구(lymphocyte)
+④ 호산구(eosinophil) ⑤ 호염기구(basophil)
+답 :　③
+28. 36세 남자가 쉽게 피곤함을 주소로 내원하였다. CBC 검사에서 Hb 7.3 g/dL, WBC 4,800/µL, Platelet 230,000/µL, MCV 105 fL, MCH 32 pg, MCHC 34 g/dL였다. 말초혈액도말검사 소견은 아래와 같다. 원인을 밝히기 위해서 필요한 검사는?
+가. Vit B12 나. methylmalonic acid
+다. folate 라. serum iron
+1) 가,다 2) 나,라 3)가,나,다 4)라 5)가,나,다,라
+<해설> 답: ➂ (2015년 37번 동일)
+29. 54세 여자가 창백함을 주소로 내원하였다. CBC 검사에서 Hb 9.3 g/dL, WBC 5,800/µL, Platelet 410,000/µL, MCV 75 fL, MCH 25 pg, MCHC 28 g/dL였고, Creatinine 2.5 mg/dL, BUN 40 mg/dL, serum iron 20 µg/dL (참고치 60-150 µg/dL), TIBC 380 µg/mL (참고치 280-360 µg/mL), Ferritin 10 ng/mL
+(참고치 15-200 ng/mL). 가장 적절한 진단은?
+1) Megaloblastic anemia
+2) Paroxysmal nocturnal hemoglobinuria(PNH)
+3) Thalassemia
+4) Iron deficiency anemia
+5) Anemia of chronic disease
+<해설> 답: ➃ (2015년 38번 동일)
+[2013년 기출문제]
+1. 다음 면역 표지자 중 조혈모세포가 특징적으로 양성인 것은?
+1) CD3 2) CD10 3) CD19 4) CD34 5) CD45
+<해설> 답: ➃ (2015년 35번, 2014년 23번동일)
+2. 배아기부터의 조혈장소에 대한 다음 설명 중 옳은 것은?
+1) 배아가 수정되어 자궁에 착상된 후 2개월 까지는 간에서 조혈이 일어난다
+2) 태아 6주부터 6~7개월까지는 yolk sac에서 조혈이 일어난다
+3) 유아기에는 주로 중심골격계의 골수에서 조혈이 일어난다
+4) 소아, 성인을 거치는 일생동안 비장이 유일한 혈구 생성기관이다
+5) 태아 6~7개월에는 골수가 가장 중요한 조혈기관이 된다.
+<해설> 답: ➄ (2015년 34번, 2014년 25번동일 - 보기가 조금 바뀜)
+3. Blast와 segmented neutrophil의 형태학적 차이를 기술한 것이다. 옳은 것은?
+1) Blast는 nucleus/cytoplasm (N/C) ratio가 높다.
+2) Segmented neutrophil은 nucleoli가 관찰된다.
+3) Blast는 specific protein을 갖고 있다.
+4) Blast는 specific granule을 갖고 있다.
+5) Blast는 clumped chromatin pattern을 보인다.
+답: ① (2015년 36번, 2014년 24번 동일 - 보기가 조금 바뀜 해설은 같음.)
+4. 36세 남자가 쉽게 피곤함을 주소로 내원하였다. CBC 검사에서 Hb 7.3 g/dL, WBC 4,800/µL, Platelet 230,000/µL, MCV 105 fL, MCH 32 pg, MCHC 34 g/dL였다. 말초혈액도말검사 소견은 아래와 같다. 원인을 밝히기 위해서 필요한 검사는?
+가. Vit B12 나. methylmalonic acid
+다. folate 라. serum iron
+1) 가,다 2) 나,라 3)가,나,다 4)라 5)가,나,다,라
+<해설> 답: ➂ (2015년 37번, 2014년 28번 동일)
+5. 54세 여자가 창백함을 주소로 내원하였다. CBC 검사에서 Hb 9.3 g/dL, WBC 5,800/µL, Platelet 410,000/µL, MCV 75 fL, MCH 25 pg, MCHC 28 g/dL였고, Creatinine 2.5 mg/dL, BUN 40 mg/dL, serum iron 20 µg/dL (참고치 60-150 µg/dL), TIBC 380 µg/mL (참고치 280-360 µg/mL), Ferritin 10 ng/mL
+(참고치 15-200 ng/mL). 가장 적절한 진단은?
+1) Megaloblastic anemia
+2) Paroxysmal nocturnal hemoglobinuria(PNH)
+3) Thalassemia
+4) Iron deficiency anemia
+5) Anemia of chronic disease
+<해설> 답: ➃ (2015년 38번, 2014년 29번 동일)
+6. 다음 중 peripheral stem cell collection을 위해서 사용되는 조혈인자는?
+1) G-CSF 2) erythropoietin (EPO)
+3) thrombopoietin (TPO) 4) IL-4 5) IL-2
+<해설> 답: ① (2014년 26번동일)
+[2012년 중간기출문제]
+답: ①
+<해설> 답: ➄
+Granulocyte 분화과정
+Blast (=Myeloblast)
+(가장 어린세포)
+Segmented neutrophil
+(가장 성숙한 세포)
+N/C ratio ↑ (대부분 핵으로 구성)
+N/C ratio ↓ (세포의 크기도 작아짐)
+No granule
+specific한 Granule 존재
+Nucleoli(핵소체) 보이는 경우 많음
+Nucleoli(핵소체) 없음
+fine chromatin 패턴 (곱게 염색됨)
+clump chromatin 패턴
+basophilic cytoplasm (파란 세포질)
+eosinophilic cytoplasm (붉은 세포질)
+답: ➂ (가,나,다)
+<해설> 답: ➃ (라)
+- 혈액도말 소견상 철결핍성 빈혈 (IDA) : microcytic hypochromic, anisocytosis(RDW↑), poikilocytosis
+- MCV, MCH, MCHC 모두 감소, RDW 증가
+- 원인규명에 필요한 검사? 골수검사(iron검사: 확진검사)
+* 철결핍성 빈혈 (Iron deficiency anemia, IDA)
+: MCV, MCH, MCHC 모두 감소, RDW 증가 ⇒ 기본검사!!
+1) 말초혈액 소견
+답: ①
+<해설>
+* 조혈모세포의 분화 과정
+-림프구의 일차적 발생장소는 골수 : pleuripotent hematopoietin stem cell에서 크게 림프구계열(lymphoid)과 골수구계열(myeloid)로 분화됨
+--> myeloid전구체(CFU-GEMM) : 과립구(granulocyte: 중성구, 호산구, 호염기구), 적혈구(erythrocyte), 단구(monocyte), 거핵구(megakaryocyte) 등으로 분화
+--> lymphoid전구체 : T세포, B세포, NK세포로 분화
+답: ➄ a,d,g
+답: 양성표지자 CD34, 음성표지자 CD38
+[2012년 기말기출문제]
+지난 학습부 범위 문제!
+<해설> 조혈모세포 표지는 CD34죠...^^ 답: ➃
+답: ➄
+<해설>답: ①
+peripheral blood harvesting(수확)
+말초혈액에는 골수세포가 거의 없는데 말초혈액에서 골수를 얻는 방법은?
+- G-CSF라는 골수촉진 인자를 3일 정도 투여하면 3~4일 정도 골수세포가 나오게 되는데 갑자기 골수를 촉진시키면 경계선상에서 immature되어있던 여러 가지 neutrophil, myelocyte가 튀어나오면서 stem cell이 같이 튀어나온다. => chemomobilization이라함
+- 항암 치료 후 골수가 최하점으로 내려가 있다가 골수가 생성될 때 골수가 순간적으로 움직이면서 확장될 때 말초에서 stem cell이 나온다. CD34 marker를 붙여 뽑는다.
+<해설> 답: ②
+단구(monocyte)
+• 정상 말초 혈액에서 가장 큰 세포 -> 조직으로 나오면 macrophage라 함
+• 핵: 깊이 파여 들어간 핵, 원형 또는 난형의 다양한 형태
+• 세포질: 청회색, basophilic, 크기가 아주 작은 적색 또는 자주색 과립, 간혹 청색 과립을 가짐
+<해설> 답: ➂
+MCV > 100, 혈액도말 검사에서는 커져있는 RBC와 6개이상의 분엽을 가진
+hypersegmented neutrophil가 보여서 megaloblastic anemia로 진단 내릴 수 있다.
+-Vit. B12, folate, methylmalonic acid, homocysteine 검사해야 합니다.
+* megaloblastic anemia 원인규명에 필요한 검사?
+- MCV(>100)
+- 확진검사 : Vit B12, folate 농도
+- 추가검사 : 혈청 내 methylmalonic acid와 homocysteine을 측정
+<해설> Laboratory features in microcytic hypochromic anemia
+Iron deficiency
+ACD
+thalassemia
+sideroblastic anemia(드물다)
+Serum iron
+↓
+↓
+N(↑)
+↑
+Serum TIBC
+↑
+N-↓
+N
+↓
+Serum ferritin
+↓
+N-↑
+N-↑
+↑
+Iron stores
+↓
+N-↑
+N-↑
+↑
+% sideroblast
+↓
+↓
+N
+↑
+iron deficiency와 ACD 감별 중요!
+- ferritin은 저장철 반영, TIBC(total iron binding capacity)는 철이 없을 때 증가
+- ACD는 저장철은 많지만 여러 이유로 인해 이용하지 못하는 것
+답: ➄ Serum iron감소, Serum TIBC 정상, Serum ferritin 증가라서 ACD이다!!
+[2011년 이전 기출문제] - 강성호 교수님 x
+작년선배님 코멘트) 강성호 교수님 기출문제는 12년, 13년도만입니다. 이전 기출문제는 참고로만 풀어보시면 될 것 같습니다. 이전 기출문제는 제 범위가 아닌 것도 포함되어 있지만 문제소실방지를 위해서 첨부 하였습니다.
+-----------------------------------------------------------------------------
+2011 3학년 1학기 중간고사
+-----------------------------------------------------------------------------
+1.다음 중 소구성 저색소성 빈혈에 해당하는 것은?
+1) 철 결핍성 빈혈
+2) 비타민 B12 결핍 빈혈
+3) 용혈성 빈혈
+4) 실혈에 의한 빈혈
+5) 엽산 결핍 빈혈
+Morphologic type/Underlying abnormality; clinical syndrome
+I. Hypochromic-microcytic (MCV<80, MCHC<31)
+1. Iron deficiency
+Chronic loss of blood, inadequate diet, impaired absroption, increased demands
+2. Disorders of globin synthesis
+Thalassemia, hemoglobinopathy
+3. Disorders of heme synthesis
+Sideroblastis anemia
+4. Other disorders of iron metabolism
+Anemia of chronic disorders
+II. Normocytic-normochromic (MCV 80-100, MCHC>32-36)
+1. Recent blood loss
+Various
+2. Overexpansion of plasma volume
+Pregnancy, overhydration
+3. Hemolytic disease
+Hemolytic anemia
+4. Hypoplastic bone marrow
+Aplastic anemia, pure red cell aplasia
+5. Infiltrated bone marrow
+Leukemia, multiple myeloma, myelofibrosis
+6. Endocrine abnormality
+Hypothyroidism, adrenal insufficiency,,
+7. Chronic disorders
+8. Renal disease
+Renal disease
+9. Liver disease
+Cirrhosis
+III. Macrocytic (MCV>100)
+A. megaloblastic ☞핵모양 더 커짐
+1. Vitamin B12 deficiency
+Pernicious anemia, etc
+2. Folic acid deficiency
+Nutritional megaloblastic anemias, sprue & other malabsorption syndromes, etc
+3.Inherited disorders of DNA synthesis
+Orotic aciduria, etc
+4. Drug induced disorders of DNA synthesis
+Chemotherapeutic agents
+B. Nonmegaloblastic
+1. Accelerated erythropoiesis
+Hemolytic anemia respnose to hemorrhage
+2. Increased membrane surface area
+Hepatic disease, obstructive jaundice, postsplenectomy
+3. Obscure
+Myxedema, hypo-& aplastic anemia
+-----------------------------------------------------------------------------
+2. 망상적혈구증가증이 나타나지 않는 것은?
+1) 용혈성 빈혈
+2) 실혈
+3) megaloblastic anemia치료
+4) 철 결핍성 빈혈 치료
+5) 재생불량 빈혈
+◦ reticulocyte index 감소 : 재생불량성 빈혈, 악성 빈혈, 방사선 또는 약물로 인한 골수 장애
+◦ reticulocyte index 증가: 용혈성 빈혈, 급성 실혈, thalassemia, sideroblastic anemia
+-----------------------------------------------------------------------------
+2011 2학년 2학기 혈액종양학 시험
+-----------------------------------------------------------------------------
+주8. 철 결핍 빈혈 진단에 필수적인 3가지 검사법을 쓰시오
+혈청 ferritin, transferrin sturation, FEP
+-----------------------------------------------------------------------------
+조혈과 조혈기관 (Hematopoiesis and Hematopoietic organ)
+-----------------------------------------------------------------------------
+(?년)13. 골수혈액내에 있는 stem cell은 성숙해가는 데 있어 몇 단계가 있다. 그런데 성숙된 조혈세포인 RBC, WBC, Platelet들만이 이 stem cell로부터 파생되어 자란 것이 다. 다음 중 어느 것인가? 하나만 고르시오.
+1) Pluripotential stem cell
+2) CFU-GEMM
+3) BFU
+4) CFU-Meg
+5) CFU-LM
+-----------------------------------------------------------------------------
+(?년)14. aplastic anemia와 CMPD 질환 발생과 밀접한 관계가 있는 stem cell은 다음 중 어느 것인가?
+1) Pluripotential stem cell
+2) CFU-GEMM
+3) BFU
+4) CFU-Meg
+5) CFU-LM
+GEMM이 외부자극에 의해 이상이 생겨 과다증식하게 되면 그 아랫단계의 세포들이 과다증식하게 되고 그 결과 조혈 3대 세포가 모두 증식→polycythemia β
+GEMM이 죽어버렸다면 조혈 3대 세포가 모두 전멸→aplastic anemia
+-----------------------------------------------------------------------------
+(?년)5. 다음 그림은 골수 내의 변화를 보고자 수집한 것이다. 본 그림의 내용과 관계되는 것2개를 고르시오.
+1) bone marrow aspiration
+2) bone marrow biopsy
+3) hypercellularity
+4) hypocellularity
+5) marrow particels
+답:2,4
+그림이 없어 강의안 hypocelluar의 그림을 첨부합니다.
+-----------------------------------------------------------------------------
+(?년)8~10.그림은 21세 여자환자를 골수천자 후에 골수혈액 바른 표본하여 철염색을 실시한 것이다. (그림이 없음, 철결핍성빈혈관련 문제 같음)
+8. 그림은 1)골수의 어느 부분이며 2)그 소견을 기술하시오.
+답: 1)marrow particle 2)철과립 없음
+9. 본 환자는 철대사와 관련하여 어떤 상태에 있겠는가? 옳은 조합은?
+가. 혈청 ferritin 정상범위 유지
+나. 저장철 감소
+다. TIBC 감소
+라. 저장철 결핍
+답: 나, 라
+Iron deficiency
+Serum iron
+↓
+Serum TIBC
+↑
+Serum ferritin
+↓(12이하)
+Iron stores
+↓
+% sideroblast
+↓
+10. 본 환자의 혈색소가 9.5gm였다면 말초혈액의 적혈구 형태학적 소견을 기술하시오.
+답: microcytic hypochromic appearance with anisocytosis & poikilocytosis
+빈혈의 진단기준
+남자
+여자
+6개월 ~ 6세
+Hb < 11 g/dL
+6세 ~ 14세
+Hb < 12 g/dL
+성인
+Hb < 13 g/dL
+Hb < 12 g/dL
+Hct < 39 %
+Hct < 36 %
+임산부
+Hb < 11 g/dL
+-----------------------------------------------------------------------------
+(10년)1~6,주1. 52세 남자환자가 창백감과 허약감으로 응급실로 내원하였다. 이 때의 말초혈액검사는 자동혈액분석기로 아리와 같이 출현되었고 골수검사도 시행하였다.(그림없음)
+혈색소
+6.0 gm/dL
+백혈구
+101.0 × 103 /uL
+혈소판
+980.0 × 103 /uL
+RDW
+19.0
+differential
+60 % neutrophils
+5 % lymphocytes
+3 % monocytes
+10 % eosinophils
+2 % basophils
+20 % unknown cells
+골수검사로는 aspiration smear(그림1,2)와 biopsy(그림3)를 실시하였는데 여기에서 blast는 2.4% 출현을 보였다.
+객1. 본 환자는 hematopoietic cells의 a benign proliferation이라기 보다는 어떤 단계의 stem cell에서 clonal proliferation되어서 발생된 질환을 갖게된 것으로 여긴다. 여기에서 어떤 단계는 다음 중 어떤 항이겠는가?(옳은 것 하나 고르시오)
+1) Pluripotential stem cell
+2) CFU-GEMM
+3) CFU-GM
+4) CFU-M
+5) BFU-E
+모르겠습니다. 전년도 학습부에 소견이 MPN 일부인 CML이니까 1번이 답이라고 합니다. 보기가 제 부분이지만 내용은 제 파트가 아닌 것 같습니다.
+객3. 본 환자의 골수의 cellularity는 대체로 어느 정도 되겠는가?(옳은 것 하나 고르시오)
+1) 30%
+2) 50%
+3) 70%
+4) 90%
+5) 120%
+Normal cellularity : Infant 95%, childhood 60-75%, Adult 40-50%, old age 25-40%
+Hypercellular marrow : 자신의 Age에 비하여 cellulatity가 높은 경우 ☞leukemia
+객4. 본 환자의 말초혈액 변화상(소견)을 의학적인 용어로 기술할 수 있다. 다음 중 어느 항이 가장 타당하겠는가?(옳은 것 하나 고르시오)
+1) shift to the left pattern
+2) leukoerythroblastic reaction
+3) dysplastic pattern
+4) dysmorphic pattern
+5) myeloid metaplasia
+-----------------------------------------------------------------------------
+말초혈액도말 (peripehral blood smear)
+-----------------------------------------------------------------------------
+(10년)122~123. 13세 남아가 창백한 얼굴을 주소로 내원하였다. 그림5는 내원 당시 환아의 말초혈액도말소견이고, 그림 6은 삼투압 취약성검사 결과이다.(그림 불량)
+객122. 화살표된 적혈구를 무엇이라고 하는가?
+1) 구상적혈구 (spherocyte)
+2) 가시적혈구 (acanthocyte)
+3) 분열적혈구 (schistocyte)
+4) 타원적혈구 (elliptocyte)
+5) 입모양적혈구 (stomatocyte)
+그림이 불량하여 강의안의 구상적혈구 사진을 첨부합니다.
+①spherocyte (위 사진)
+②가운데의 엷은 부분이 사라짐
+② hereditary spherocytosis, acquired hemolytic anemia, directy physical injury (burn)
+-----------------------------------------------------------------------------
+(10년)객105. 상기환자의 내원당시 말초혈액도말 소견(그림1)이다. 그림 1에 화살표로 변형된 적혈구를 무엇이라고 명명하는가?
+1) 구상적혈구 (spherocyte)
+2) 가시적혈구 (acanthocyte)
+3) 분열적혈구 (schistocyte)
+4) 타원적혈구 (elliptocyte)
+5) 입모양적혈구 (stomatocyte)
+-----------------------------------------------------------------------------
+(07년)32~33. 산부인과 완자가 myotomy 치료를 위해 수술을 하였다. 그런데 수술 중과 수술 후에 계속되는 uncontrolled bleeding이 있었다.
+32. 본 환자의 말초혈액도말이 그림 16과 같이 나왔다. 그림 16에서 보이지 않는 것 하나를 고르시오.
+1) poikylocytosis
+2) fragmented RBC
+3) acantocytes
+4) spherocytes
+5) anisocytosis
+acanthocyte는 뽀족뾰족 나와있음
+-----------------------------------------------------------------------------
+적혈구 질환(Erythrocytic disorders)
+-----------------------------------------------------------------------------
+(10년)주4,객7,8, 42세 남자환자가 쇠약감과 호흡곤란으로 내원하였다. 내원 당일에 혈액검사는 아래와 같이 출현되었다.
+혈색소
+8.3 gm/dL
+백혈구
+7.2 × 103 /uL
+혈소판
+180.7 × 103 /uL
+MCV
+86 fL
+MCH
+30 pg
+MCHC
+34 g/dL
+망상적혈구
+0.8 %
+혈청철
+46 ug/dL
+총철결합능(TIBC)
+280 ug/dL
+혈청 페리틴
+707 ug/dL
+<정상범위>
+혈청철
+50-160 ug/dL
+총철결합능(TIBC)
+250-400 ug/dL
+주4. 본 환자의 CBC의 말초혈액소견 중 RBC 소견을 기술하시오. (RBC 지수를 이용할 것)
+답: normocystic normochromic anemia
+Hypochromic-microcytic (MCV<80, MCHC<31)
+Normocytic-normochromic (MCV 80-100, MCHC>32-36)
+Macrocytic (MCV>100)
+빈혈의 진단기준: 성인 남자 Hb < 13 g/dL
+객7. 본 환자에게 위와 같은 진단검사들이 나타나게 한 원인이 있을 것이다. 다음 중 가장 타당한 것 하나를 고르시오
+1) autoantibody 생성으로 2) RBC 생성불량으로3) 철결핍성으로4) 암성질환으로 5) Vitamin 결핍으로
+● 만성질환빈혈(anemia of chronic disease, ACD)
+• 전신 염증을 유발하는 다양한 조건에서 빈혈이 동반
+• 만성질환빈혈은 면역기전으로 발생
+II. Normocytic-normochromic (MCV 80-100, MCHC>32-36)
+1. Recent blood loss
+Various
+2. Overexpansion of plasma volume
+Pregnancy, overhydration
+3. Hemolytic disease
+Hemolytic anemia
+4. Hypoplastic bone marrow
+Aplastic anemia, pure red cell aplasia
+5. Infiltrated bone marrow
+Leukemia, multiple myeloma, myelofibrosis
+6. Endocrine abnormality
+Hypothyroidism, adrenal insufficiency,,
+7. Chronic disorders
+8. Renal disease
+Renal disease
+9. Liver disease
+Cirrhosis
+객8. 본 환자의 혈청 페리틴 결과를 이용하여 임상적 진단 혹은 상태를 아는데 도움이 될 수 있다. 어떻게 해석할 수 있겠는가. 다음 중 가장 타당한 것 하나를 고르시오.
+1) 골수에 페리틴 감소
+2) 골수에 저장철 증가
+3) 철대사 작용 증가
+4) 체내 hemosiderin 감소
+5) 체내 철분 부족
+Iron deficiency
+ACD
+thalassemia
+sideroblastic anemia(드물다)
+Serum iron
+↓
+↓
+N(↑)
+↑
+Serum TIBC
+↑
+N-↓
+N
+↓
+Serum ferritin
+↓
+N-↑
+N-↑
+↑
+Iron stores
+↓
+N-↑
+N-↑
+↑
+% sideroblast
+↓
+↓
+N
+↑
+☞ferritin은 저장철 반영
+주8. 혈 중 haptoglobin이 나타나는 이유?
+답: 용혈로 인해 분리된 Hb을 중화시키기 위해서
+-----------------------------------------------------------------------------
+주9. 22세 여자환자에서 말초혈액의 CBC에서으로 나왔다. 그런데 본 환자의 골수 천자를 실시하여 골수파편에 철염색을 하였더니 그림3으로 나왔다. 어떨게 진단을 내리겠는가?(11쪽 철 염색 음성 그림)
+Hb
+13.8 gm/dL
+WBC
+5.3 × 103 /uL
+Platelet
+250.6 × 103 /uL
+답: iron deficiency state
+anemia는 아니라는 것이 중요합니다.
+------------------------------------------------------------------
+(08,09년)42세 남자 환자가 쇠약감과 운동성 호흡곤란으로 내원하였다. 위함으로 진단이 되었고 내원당일에 혈액검사는 아래와 같이 출현하였다.
+혈색소
+10.0 gm/dL
+백혈구
+6,600 /uL
+혈소판
+170,000 /uL
+망상적혈구
+0.8 %
+MCV
+82 fL
+혈청철
+45 ug/dL
+총철결합능(TIBC)
+280 ug/dL
+혈청 페리틴
+707 ug/dL
+<정상소견>
+혈청철
+50-160 ug/dL
+총철결합능(TIBC)
+250-400 ug/dL
+혈청 페리틴
+12-300 ug/dL
+문제1. 위의 검사 자료로 본 환자에게 혈액질환기 있는지를 알 수 있는데 다음 중 어느 것이 생각 되겠는가?
+1) 백혈병초기의 빈혈
+2) 자가면역성 빈혈
+3) 만성질환의 빈혈
+4) 재생불량성 빈혈
+5) 철결핍성 빈혈
+Iron deficiency
+ACD
+Serum iron
+↓
+↓
+Serum TIBC
+↑
+N-↓
+Serum ferritin
+↓
+N-↑
+Iron stores
+↓
+N-↑
+% sideroblast
+↓
+↓
+주1. 위 환자에게 철분제제를 투여해도 되는가? 또한 그 이유는 무엇인가?
+답: 1)투여해도 되는가? 아니오 2) 그 이유는? 혈청 페리틴 수치를 보면 저장철이 골수에 충분하기 때문에
+-----------------------------------------------------------------------------
+객관식19. 본 환자에게 불청객처럼 나타난 이 antibody 는 다음 중 어느 것으로 생각될 수 있나? 하나를 고르시오.
+1) alloantibody
+2) autoantibody
+3) polyspecific antibody
+4) monospecific antibody
+5) antiglobulin antibody
+● Autoimmune hemolytic anemia
+• RBC 표면에 Antibodies and/or complement가 부착되어 이로 인해 RBC 파괴가 발생
+(?년)객17-20. 55세 남자 환자가 lung cancer로 진단되었는데 그 후 2개월쯤에 Hb 10.4 gm/dL, reticulocyte count 1.4 %가 있었고 수 개월 후에는 Hb 7.2 gm/dL, reticulocyte count 4.6 %로 되었다. 이 때의 말초혈액도말표본 소견은 schistocyte(∓ 혹은 +), reticulocytosis가 있었고 direct Coombs’ test(+)이었다. 그리고 수혈력은 없었으며 추가로 여러 가지 검사를 하였으나 별다른 이상은 없었다. 아래 물음에 답하시오.
+객관식17. 본 환자에게 Hb 10.4 gm/dL, reticulocyte count 1.4 % 가 있었을 때늬 빈혈은 다음 중 어느 것인가? 하나를 고르시오.
+1) hemolytic anemia
+2) anemia of chronic disease
+3) sideroblastic anemia
+4) mechanical anemia
+5) aplastic anemia
+☞Hb증가, reticulocyte 증가는 hemolytic anemia 가르킴
+-----------------------------------------------------------------------------
+조혈기관 추가
+-----------------------------------------------------------------------------
+(09년1학기말)주8. 다음은 출생 전후 조혈계의 발달을 나타낸 것이다.. 각 항에 해당기관을 쓰시오.
+답: 가: yolk sac, 나: liver, 다: tibial bone, 라: sternum
+기출 문제
+12년에는 박건 교수님께서 출제. 그 전 문제는 박영진 교수님께서 출제. 14년부터 강성호 교수님께서 수업하셨습니다. 이 부분 기출 문제는 박영진 교수님 기출문제 인 것 같아요. 참고하실분만 풀어 보세요. (선배님 말씀)
+해설: MCV 정상 – normocytic (정상: 80~100)
+MCHC 정상 –normochromic (정상: 32~35)
+여기에 Hb수치가 남자에서 anemia기준인 <13이므로 전체적으로 Normocytic normchromic anemia입니다.
+정답:
+(주7) MCV: normocytic (정상: 80~100)
+MCHC: hypochromic (정상:32~35)
+MCH: hypochromic (정상: 27~33)
+(객12) 1번 Hb
+해설:Hb이 낮으므로 출혈,용혈을 의심할 수 있고 이는 reticulocyte count를 실제보다 증가하게함.
+(객13) 1번?
+해설: RPI가 답이 되어야 할 것 같은데 없네요. 작년기출엔 5번으로 되어있는데 이게 RPI랑 같은 뜻은 아닌 것 같아서 RI인 1번을 답으로 할게요
+(객14) 4번
+해설: 작년 설명을 빌려서 추가하면,
+정상범위는 0.5%~1.5%내외이다. 즉, reticulocyte가 말초혈액내 RBC의 1%내외를 차지한다는 이야기다.여기서 이 수치가 증가이고 이것이 증가하는 경우는 hemorrage, hemolysis 시 이다. 또한 reticulocyte의 증가는 골수에서의 RBC 생성이 증가했음을 의미하는 것으로 골수에서 reticulocyte의 전단계인 normoblast 생성이 증가하였다(normoblast hyperplasia)는 것을 알려주지만 anemia여부는 알 수 없다.
+해설: hypochromic이려면 MCHC 감소
+MCV의 감소는 hypocytic
+해설: 안배운 것도 있지만, ESR증가는 임신, tissue necrosis, CRP증가시 등에 증가하고 단위는 mm/hr이 맞습니다
+(객9) 3번
+해설: ESR은 섬유소원(fibrinogen), 글로불린, 콜레스테롤, CRP(C-reactive protein)등에 의해 증가합니다.
+*참고: 레시틴, 알부민은 ESR 감소요인
+(객10) 4번
+해설: 다발성골수종(multiple myeloma), 임신, 염증, tissue necrosis때는 ESR이 증가합니다.
+(09년) 28세 여자 환자가 안면창백, 피로감이 있어 병원에 내원하였다. 자동혈액계산기로 말초혈액 CBC검사를 하였더니 아래와 같이 나타났다.
+Hb = 4.0 gm/dL
+WBC = 1.2 X 103/μL
+PLT = 30.6 X 103/μL
+WBC differential count:
+neutrophil 31%, lymphocyte 63%
+monocyte 4%, eosinophil 2%
+basophil 0%
+(주관식2) 본 환자의 말초혈액 소견중 WBC 소견을 쓰시오.
+: leukopenia (WBC < 5000), neutropenia(정상: 45~74%), lymphocytosis(정상: 16~45%)
+(주관식3) 본 환자의 말초혈액소견중 Platelet 소견을 쓰시오.
+: Platelet 개수의 감소 (정상: 20만개)
+(10년) [객101]
+58세 여자환자가 쉽게 피로해지는 문제로 내원하였다. 이 때 자동혈액분석기로 검사된 말초혈액검사 소견은 다음과 같았다.
+혈색소 7.2 g/dL
+백혈구 8.6 x 103/μL
+혈소판 320.0 x 103/μL
+MCV 76 fL
+MCHC 28 g/dL
+RDW 19.0%
+(객101) 상기 검사 소견을 적절히 기술한 것을 고르시오.
+1) 소구성 저색소성 빈혈 2) 대구성 저색소성 빈혈 3) 백혈구 증가증 4) 혈소판 감소증 5) 정상 말초혈액 소견
+답: 1)
+해설: MCV(N:80~100)는 소구성(normocytic), MCHC(N:32~35)는 저색소성(hypochromic), Hb은 여자인데 <11이므로 anemia. 따라서, 소구성 저색소성 빈혈
+(10년 주19-정춘해pf.문제) reticulocyte count 증가 경우?
+: 출혈, 용혈, 임신 (강의안 기준)
+(객관식24) 답: 2)
+WBC수치 중 오른쪽에 normal range에 없는 것은,
+Neutrophil band 0~4%이므로, WBC수치가

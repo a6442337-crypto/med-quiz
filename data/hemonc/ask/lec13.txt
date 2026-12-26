@@ -1,0 +1,2523 @@
+혈액종양학 – 이슬비 교수님 08번
+Plasma cell disorder (2022/8/23)
+혈액종양학 – 이희정 교수님 16번
+Plasma cell disorder,
+Hematopoietic stem cell transplantation (2026/9/8)
+해당 파트는 올해 이희정 교수님이 처음 맡으신 파트입니다. 2025년에는 박상곤p, 2022~2023년에는 이슬비p, 2021년 이전에는 다시 박상곤p가 담당하셨습니다.
+형질세포질환 파트는 강의안 자체는 작년과 20-30% 정도만 달랐으나, 박상곤p와 달리 강의안의 거의 모든 내용을 읽으시고 강조하신 부분도 많이 달랐으며 첨언하신 내용이 매우 많아, 학습부 내용상으로는 작년과 아예 다르다고 보셔도 될 것 같습니다. (목차상 4-7번은 거의 새로 강의하신 내용입니다.)
+조혈모세포이식술 파트는 강의안을 아예 새로 만들어 오셔서 전면 새로 작성했습니다.
+따로 크게 강조하시는 부분 없이 빠르게 진행되는 데다 내용도 많고 어려워 듣기 쉽지 않은 수업이었을 것 같아, 최선을 다해 정리했습니다.
+교수님께서 언급하신 부분은 26pf, 제 보충설명은 26초), 따로 강조한 부분이 거의 없으셨지만 중요하다 하신 부분에 26Pま, 슬라이드에 별표 해놓은 곳은 ☆ 및 26Pま 표시. 수업 막바지에 학습 방법에 대해 언급하신 부분도 마지막에 정리해 놓았으니 학습에 참고 바랍니다. 기출문제는 이희정p가 직접 출제하신 부분은 아예 없어 참고만 하시고 이왕이면 별표 위주로 학습하셔야 될 것 같습니다..! (25년도엔 4문제 출제되었습니다.)
+해당 학습부 내용은 깊이 공부하려 하면 매우 양도 많고 복잡한 것 같지만, 중요한 피마 위주로 본다면 생각보다 금방 읽으실 수 있습니다. 전체적인 개념과 MM(다발성 골수종)의 증상, 진단기준, staging, 각 증상에 대한 보존 치료방법, MM 치료의 기본 뼈대정도 잡으시고 조혈모세포 이식은 교수님이 넘기신 부분은 진짜 버리고 읽으시길 추천드립니다 :)
+14p, 15p, 22p, 26p, 38p 26검 코멘트 추가
+17p 글씨색 변경, 내용 수정 및 추가
+19p MM poor prognosis 염색체 이상 26Pま추가
+30p melphalan 26pま추가
+32p lenalidomide + bortezomib + dexamethasone (VRd) 26pま 추가
+38p 글씨색 변경
+51p 사진 교체
+92p 기출 답 추가
+<목차>
+[PLASMA CELL DISORDERS]
+Ⅰ. Overview of hematologic malignancies
+Ⅱ. Monoclonal gammopathy
+Ⅲ. Multiple myeloma(MM)
+Ⅳ. Minimal residual disease
+Ⅴ. Waldenstrom’s macroglobulinemia
+Ⅵ. Amyloidosis
+Ⅶ. POEMS 증후군
+[ Stem cell transplantation ]
+Ⅰ. Overview
+Ⅱ. Allogeneic hematopoietic stem cell transplantation (alloSCT)
+Ⅲ. Preparative conditioning for autologous stem cell transplantations (autoSCT)
+Ⅳ. Mobilization
+[PLASMA CELL DISORDERS]
+Ⅰ. Overview of hematologic malignancies
+* Myeloid 계통
+Immature: AML
+Mature / maturing: MDS, CML을 포함한 MPN, MPN/MDS
+* Lymphoid 계통
+Lymphoid는 immature와 mature로 나뉘고, 각각 다시 B cell과 T cell(또는 T-/NK-cell) 계열로 구분된다.
+Immature (B-cell, T-cell): ALL
+Mature B-cell: NHL, Hodgkin lymphoma, plasma cell neoplasm
+Mature T-/NK-cell: NHL
+*Plasma cell 질환의 위치
+Hodgkin lymphoma는 B cell을 기원으로 한다. B cell이 분화·증식하여 도달하는 세포가 plasma cell이며, 따라서 plasma cell neoplasm 역시 mature B-cell 계열에 속한다. 이번 강의에서 다룰 형질세포질환이 이 위치에 해당한다.
+Non-Hodgkin lymphoma는 B cell에서 기원하는 것과 T cell 또는 NK/T cell에서 기원하는 것으로 나뉜다.
+26검) 왼쪽이 B cell 오른쪽이 T cell
+* 림프절의 구조
+1.Capsule
+2.Cortex
+> Inner cortex (paracortex) : T-cell layer
+> Outer cortex : B-cell layer
+consists mainly of B-cells arranged into follicles
+immature B-cells develop into a germinal center when challenged with an antigen
+→ resting B-cell and dendritic cells surround the germinal center to form a mantle zone.
+3. Medulla
+> Ab-secreting plasma cells, B-cells, macrophages를 포함
+26pf)
+Bone marrow: precursor B cell과 precursor T cell이 만들어져 각각의 lineage를 따라감.
+Blood → LN: blood로 나온 B cell이 lymph node의 outer cortex에 follicle 형태로 정착.
+Germinal center: B lymphocyte가 antigen의 공격을 받으면 proliferation이 일어나 형성됨.
+→ Diffuse large B-cell lymphoma , follicular lymphoma
+Mantle zone: germinal center 주변을 antigen의 공격을 막기 위해 dendritic cell과 B cell이 둘러싸며 형성됨.
+→ mantle cell lymphoma
+Marginal zone: mantle zone 바깥 → Burkitt lymphoma, MALT lymphoma 등
+Paracortex: T cell lineage가 자리하는 부위 → peripheral T-cell lymphoma
+Medulla: antibody-secreting plasma cell, B cell, macrophage를 포함
+→ 이 plasma cell 단계에서 myeloma(multiple myeloma) 발생.
+이번 강의에서 다룰 plasma cell disorder가 이 지점에 해당.
+26초) 검색해본 결과 Burkitt lymphoma는 germinal center 기원 B cell lymphoma라고 합니다.
+따라서 marginal zone에서 발생한다고 보긴 어려울 것 같습니다. 교수님께서 잘못 언급하신 것 같습니다..
+Plasma cell이란?
+- B cell type의 lymphoid cell이 bone marrow에서 나와서 LN에서 성숙된 것
+- Plasma cell은 Ig을 생산하고, Ig는 면역반응에서 중요한 역할을 하게 됨.
+- 이러한 plasma cell이 유전자 변이로 인해 myeloma cell이 되기도 함.
+- Ig를 생산하는 plasma cell이 cancer로 바뀌면서 문제가 발생하는 것이 plasma cell disorder
+- BM origin cell이 LN에서 cancer이 되면 lymphoma, LN에서 나가는 과정에서 cancer가 발생하면 myeloma가 됨.
+1. Definition
+Monoclonal neoplasm related to each other by virtue of their development from common progenitors in the B lymphocyte lineage
+B cell lineage에서 발생하는 monoclonal neoplasm임.
+Plasma cell disorder들은 B cell lineage의 progenitor에서 만들어진 neoplastic transformation을 거쳐서 생긴 특정한 질환들을 통틀어서 말한다.
+B lymphocyte lineage로부터 생긴 immunoglobulin-secreting plasma cell의 single clone이 proliferation 된 것
+단일 클론 → 만들어지는 단백도 한 종류
+다른 명칭: monoclonal gammopathy, paraprotein, plasma cell dyscrasia, dysproteinemia
+Monoclonal gammopathy = 단일클론 Ig 또는 단일클론 light chain 분비를 특징으로 하는 질병
+B cell의 역할은 immunoglobulin을 만들어 내는 것. Immunoglobulin-secreting plasma cell의 single clone이 proliferation 된 질환들. 원래 plasma cell은 다양한 lg을 내뿜음(IgG, IgA...). 하지만 myeloma cell은 특정한 Ig만 대량 방출.
+Characterized by the secretion of electrophoretically and immunologically homogenous (monoclonal) proteins.
+26초) 단일 클론이 만든 단백이라 모두 동일한 분자 → 전기영동에서 한 지점에 몰려 뾰족한 M spike를 형성하고, immunologic하게도 한 가지 종류(예: IgG-kappa)로만 검출됨.
+Electrophoresis(EP)로 protein을 분석하면 특정 Ig만 다량 관찰되는 것을 확인할 수 있음.
+⇒ Plasma cell disorder란 B cell에서 만들어진 악성질환들이 immunoglobulin 관련 protein을 만들어서 발생하는 질환이며 특정한 방법(electrophoroesis)을 통해 detection해서 진단한다.
+25검) 유전학적으로 돌연변이가 많아질수록 예후가 안 좋아진다
+II. Monoclonal gammopathy
+- 일반적으로 단클론 면역글로불린 또는 단클론 유리경쇄의 분비를 특징으로 하는 질병군
+- 대표 질환: Multiple myeloma, Waldenstrom’s macrogloullinemia, plasma cell leukemia, amyloid light chain amyloidosis, light chain deposition disease, POEMS syndrome, smoldering MM, MGUS(monoclonal gammopathy of undetermined significance)
+26검) 밑줄 친 부분 읽으셨습니다.
+- antibody secreting plasma cell이 성숙하여 Ab생산
+- single clone이 자라면(proliferation되면) 해당 clone과 연관된 Ig가 많이 나오는 것
+- clinical manifestation
+① neoplastic cell이 expansion(progression) : BM에서 튀어나와 bone에 붙어 증식, 뼈 깨뜨려 증상 발현
+② BM에 involve 해 plasma cell이 늘면 정상세포가 줄어 cytopenia 발생 (ex: 빈혈)
+③ Ig이 많이 분비되면 kidney 손상에 의해 creatine 올라감
+1. Overview
+germinal center B cell에서 시작. Follicle 내에서 antigen 공격을 받아 germinal center를 형성한 세포에서 시작.
+시간 경과에 따른 진행: MGUS → smoldering myeloma → intramedullary myeloma
+→ extramedullary myeloma → myeloma cell line
+(왼쪽 그림)
+MGUS & smoldering myeloma는 무증상, intramedullary myeloma부터 증상 발현
+- Intramedullary = BM 내에서 생기는 것
+- Extramedullary = BM 밖에 종괴를 형성하는 것
+진행할수록 angiogenesis가 일어남.
+Extramedullary myeloma는 symptomatic myeloma이므로 bone destruction 발생.
+진행할수록 유전학적 변화 (DNA 변화 축적) 일어남
+- MGUS로 진행할 때 primary Ig translocation 발생
+- 병이 진행할수록 secondary Ig translocation 및 추가 유전 변화 발생
+(오른쪽 그림)
+정상 vs MM의 antibody 형성
+- 정상 : blood 내 B cell이 antigen의 공격을 받아 정상 antibody 형성
+- MM : DNA damage를 받은 clone에서는 antigen 공격 없이도 비정상 antibody 형성
+26초) 강의안에 표 내용은 없었습니다.
+(1) MGUS 치료할 필요 없음 (무증상)
+┌ M protein < 3g/dL in serum
+├ BM plasma cell < 10%
+└ Organ involvement X
+(2) Smoldering CRAB(증상)이 없기 때문에 치료는 안하지만 자주 검사 필요
+┌ M protein ≥ 3g/dL in serum
+├ BM plasma cell ≥ 10%
+└ Organ involvement X
+(3) Nonsecretory 25 검) organ involvement 유무에 따라 치료
+┌ M protein 전혀 detect되지 않음 25검) electrophoresis로 발견 X 다른 검사 필요
+├ BM plasma cell ≥ 10%
+or Plasmacytoma (plasma cell이 골수에서 빠져나와서 다른 조직에 덩어리를 만든 형태)
+└ Organ involvement 징후 보임
+(4) Symptomatic = Multiple myeloma
+┌ M protein detect
+├ BM plasma cell ≥ 10%
+or Plasmacytoma (plasma cell이 골수에서 빠져나와서 다른 조직에 덩어리를 만든 형태)
+└ Organ involvement 징후 보임
+2. Structural variation of Ig molecules
+Three categories of structural variation among Ig molecules:
+1) Isotype heavy chain 불변 부위의 종류 차이. 정상인이면 누구나 5종을 다 가짐.
+- Five heavy chain isotypes (M,G,A,D,E)
+- Two light chain isotypes (kappa, lambda)
+2) Allotype 같은 isotype 내에서 개인마다 다른 미세한 아미노산 차이
+3) Idiotype 항원 결합 부위 차이
+26pf)
+Ig 분자 간 구조적 차이는 isotype, allotype, idiotype 세 가지로 구분
+Multiple myeloma에서 문제가 되는 것은 isotype
+- Heavy chain isotype 5종: IgM, IgG, IgA, IgD, IgE
+- Light chain isotype 2종: kappa, lambda
+→ 단일 클론이 만든 M protein이 어떤 isotype 조합인지(예: IgG-kappa)를 확인.
+3. Classification of plasma cell dyscrasias
+: 점점 증가하는 추세
+(A)
+- monoclonal serum protein은 IgG > M > A 순으로 존재, light chain인 경우(카파, 람다)도 존재.
+- Biclonal: IgG 단독이 아니라 IgM과 IgA가 동반되는 경우도 있음
+(B)
+- monoclonal gammopathy : MGUS > multiple myeloma > amyloidosis 순서
+Amyloidosis도 예후가 좋지 않으나 적지 않은 비율로 관찰됨.
+- MGUS는 증상 X ,사는데 지장 X, Ig만 많은 상태, 건강검진으로 electrophoresis하다가 발견하기도 함
+- 증상 나타나지 않으면 치료하지 않고 지켜본다.
+- 증상 발현하는 것을 malignant monoclonal gammopathies라고 함.
+(1) Monoclonal gammopathy of unknown significance (MGUS) 55-60% m/c
+다발 골수종의 전단계에 해당하는 상태. 증상도 없어 치료가 중요치 않아 의미가 없음.
+(2) Malignant monoclonal gammopathies
+- Multiple myeloma 18-22% 2nd
+- Plasmacytoma 형질세포종. 혈액암이지만 고형암처럼 종괴를 형성하는 경우 2%
+- Plasma cell leukemia abnormal plasma cell이 엄청나게 증식한 경우
+- POEMS syndrome 특정한 증상이 동반되었을 때
+- Waldenstrom's macroglobulinemia (=lymphoplasmacytic lymphoma) 2.5%
+(3) Heavy chain disease
+(4) Immunoglobin deposition diseases (amyloidosis, LCDD…) 9%
+3. Introduction
+1) monoclonal gammoprotein을 분비
+2) 분비되는 protein : Five heavy chain isotypes (M, G, A, D, E)
+Two light chain isotypes (kappa, lambda)
+-보통은 G와 kappa, G와 lambda 처럼 엮여서 같이 들어감
+Ig G,M,A가 안나오고 light chain만 나오는 경우가 있는데 이를 light chain disease라고 함
+4. Analysis of serum for protein 22Pま
+① Serum protein Electrophoresis (PEP) - 왼쪽 위
+M spike 양상을 보임 → monoclonal Ig protein의 양을 나타냄
+26검) spike 아래 면적을 적분해 양을 구합니다.
+(국시 문제에 위 electrophoresis 그래프 나오면 거의 MM)
+② Serum immunofixation(IF) or immunoelelctrophoresis(IEP) - 오른쪽 위
+M protein의 subtype을 알 수 있음.
+예시 그림: IgA + kappa type의 monoclonal Ig임을 확인.
+26검) 여기서 확인하는 것이 p.7에 나왔던 isotype (중쇄, 경쇄)입니다.
+immunoglobulin의 class 와 light-chain이 어떤 type인지를 구별 가능.
+(light chain은 electrophoresis에서는 잘 나타나지 않음)
+③ Serum free light chain assays – 왼쪽 아래
+Plasma cell은 heavy chain뿐 아니라 light chain도 함께 만듦.
+이때 heavy chain과 pair를 이루지 못한 light chain이 생기며, 이를 free light chain이라 함.
+④ FLC ratio : Kappa/Lambda – 오른쪽 아래
+정상 ratio: 0.26~1.65
+MM에서는 이 ratio가 비정상적으로 깨져 있음.
+26검) plasma cell에 이상이 생기면 kappa/lambda중 하나만 만들게 되고, 그런 경우 FLC ratio가 상승할수도(Lambda만 생성), 감소할수도(kappa만 생성) 있습니다.
+26pf) M protein은 이처럼 혈청에서 측정할 수도 있고, urine에서도 측정할 수 있음.
+(1) M protein을 검출하는 검사법 26Pま☆
+- 단백전기영동검사법 (protein electrophoresis)
+혈청유리경쇄검사 (serum free light chain assay)
+면역고정전기영동 (immunofixation electrophoresis)
+26pf)
+각 검사의 역할
+- Protein EP: M 단백의 양을 봄.
+- Free light chain assay: kappa인지 lambda인지 확인.
+- Immunofixation: M protein의 subtype을 확인.
+(2) Recognition of monoclonal protein 20王Pま 21Pま25Pま26Pま☆
+1) serum이나 urine의 Electrophoresis (EP)를 통해 확인. screening test임.
+내과에서는 myeloma에서만 EP를 낸다.
+→ High-resolution agarose gel elecrophoresis : more sensitive
+2) Immunoelectrophoresis (IEP) 나 Immunofixation (IF)를 이용하면 더 자세히 검사 가능
+- monoclonal protein의 존재를 확인
+- immunoglobulin의 class 와 light-chain이 어떤 type인지를 구별
+IF negative면 monoclonal gammopathy가 없다고 말할 수 있다.
+26pf)
+Screening인 EP에서 M 단백이 검출되면, IFE(Immunofixation electrophoresis)로 monoclonal protein의 존재를 confirm.
+이어서 Ig의 subtype과 light chain type을 confirm.
+(3) Analysis of Serum for Protein 20王Pま (1,2번 항목) 21Pま
+1) M component (M-protein) : 특정한 monoclonal immunoglobulin이 자란 것
+- electrophoresis(EP)상 homogenous하게 immunoglobulin 이 β- or γ-globulin zone에 sharp(high) peak or spike 형태로 나타난 것.
+26검) 아래 축의 β, γ 말씀하신 것 같습니다.
+- 예를 들면, IgG를 내뿜는 plasma cell의 과다증식 → IgG 과다 방출 & 다른 Ig 감소
+→ EP 시 정상보다 높게 나오는 type(예: IgG)을 M-protein이라고 함
+2) M-protein이 나타나는 질병 25ま: plasma cell이 많이 자라는 경우
+(M-protein이 나타나지 않는 질환은? 문제출제)
+① MGUS
+② MM(Multiple myeloma)
+③ Primary amyloidosis : amyloid를 만드는 세포에서도 kappa나 lambda-chain을 방출함
+(light chain disease에 속함)
+④ Waldenstom's macroglobulinemia : Lymphoma의 일종으로 lymphoma에서 plasma cell로 나가는
+직전에 암으로 바뀐 것. Plasma cell로 거의 넘어가는 과정의 세포가 바뀐 것이므로 lymphadenopathy도 생기고, M-protein도 생김
+⑤ Other lymphoproliferative disorder(CLL, SLL) : 다양한 lymphoid cell 중 (M-protein) plasma cell이 나올 수도 있음
+⑥ rarely free hemoglobin-haptoglobin complexes from hemolysis large amount
+of transferrin in iron deficiency anemia presence of fibrinogen 때도 보인다.
+3) Immunoelectrophoresis(IEP)
+- cellulose acetate tracing에서 peak or band 보일 때
+- MM or related disorder가 suspect 될 때 시행
+4) Immunofixation(IF)(more sensitive) : 가장 정확한 검사
+- sensitive해서 Ig class, light-chain type을 알 수 있음.
+- immunoelectrophoresis 결과가 모호할 때
+- Small M-protein을 찾고자 할 때
+(4) sPEP(serum protein electrophoresis) 26Pま☆
+↳ Electrophoresis 결과지. 해당 환자는 gamma globulin 증가로 monoclonal peak를 보임.
+sPEP는 M protein의 유무와 양을 보는 검사
+26초) sPEP은 screening test이므로 이 단계에서는 peak를 확인해 monoclonal gammopathy가 확인된 환자라는 정보를 얻을 수 있습니다. 어떤 type인지와 어떤 진행도인지는 추후 검사로 확인됩니다.
+(5) sIEP (serum immunoelectrophoresis)
+sIFE (serum immunofixation electrophoresis) 26Pま☆
+같은 것이지만 sIFE가 더 sensitive
+sIEP는 M protein의 유무 detect / sIFE는 M protein의 종류가 무엇인지 detect
+- 실제 결과: IFE에서 IgG + kappa type의 monoclonal gammopathy 라는 것 확인.
+- serum과 urine 모두에서 시행 가능.
+26초) sPEP(screening test)에서 M protein이 확인되면, sIFE로 subtype을 confirm하는 과정입니다. 찾아보니 sIEP는 sIFE의 구형 방식으로 현재는 sIFE가 표준이라고 합니다.
+원래는 sIEP로 M protein이 확인되면 sIFE로 M protein의 종류가 무엇인지 알아보는 것이 원칙적인 진단순서이나, 우리나라는 질환이 의심되면 sIEP, sIFE 동시에 처방
+- sIEP : cellulose acetate tracing에서 peak or band 보일 때, MM or related disorder가 suspect 될 때 시행
+- sIFE : 가장 정확한 검사 / immunoelectrophoresis 결과가 모호할 때 / small M-protein을 찾고자 할 때
+(5) Analysis of Urine
+1) Bence-Jones proteinuria (monoclonal light chain in the urine)
+- L chain(kappa, lambda type)의 monoclonal gammopathy 에서는 Bence-Jones protein이
+serum이 아닌, urine에서 나오게 됨.
+- Neoplastic clone에서 H and L chain biosynthesis 과정 중 free L chain 형성이 더 많은 경우
+glomerular filtration이 되는 과정에서 urine에 monoclonal L chain 이 과량 나오는 것
+- 따라서, serum과 urine 모두에서, IEP or IF를 시행하는 것이 좋다. (24시간)
+Filtration 된 free light chain이 tubule에서 재흡수되는 양보다 많을 때 urine으로 나오게 되며, 이것이 Bence Jones protein
+2) Unknown cause nephrotic syndrome 발생한 40세 이상 환자 -> urine IEP or IF 을 시행
+원인 불명의 nephrotic syndrome이 발생한 40세 이상 환자에서는 반드시 uPEP -> uIFE(uIEP)를 시행하여 Bence Jones protein(light chain)의 유무를 확인.
+3) Nephrotic urine에서 monoclonal light chain 존재한다면, primary amyloidosis를 강력히 암시
+Ⅲ. Multiple myeloma(MM) 20ま 26Pま
+전두환이 걸린 질병
+1. Definition 26Pま☆
+- a malignant proliferation of plasma cells derived from a single clone.
+- transformed plasma cell의 one clone이 bone marrow 내에서 proliferation 하는 malignant disease
+- 골수의 normal function이 소실되고 adjacent(주변) bone으로 invasion 하여 여러 증상을 나타냄
+증상이 있어야 하는 것을 강조!
+증상이 없다면 nonsymptomatic MM으로, 치료 X, 그런 의미에서 symptomatic myeloma 라고도 함
+2. 특징 25Pま26Pま☆ (CRAB) ま
+① organ dysfunction and symptom of bone pain or fracture : myeloma cell이 bone에 달라붙어 bone destruction
+② renal failure : 너무 많은 light chain이 kidney로 secretion되면 renal failure가 쉽게 발생
+bone의 파괴로 인해 고칼슘혈증이 나타나면서 renal failure가 같이 오게 됨
+③ susceptibility to infection : Ig가 하나만 너무 증가해 막상 필요한 항체생성은 저조(hypo)
+④ anemia : plasma cell이 늘어나면서 동시에 BM을 침범하게 되고, BM 안에서 plasma cell이 증식.
+그 결과 BM에서 조혈작용이 감소되어 anemia가 생김
+⑤ hypercalcemia : 골 흡수로 혈청 칼슘 상승
+⑥ occasionally clotting abnormality : 혈액 응고기능에 영향을 줌
+여러 Ig때문
+⑦ neurogic symptoms : amyloid등에 의해
+⑧vascular manifestation of hyperviscosity : M-protein이 너무 많아지기 때문에 leukemia의 hyperleukocytosis에서 혈액의 점도가 올라가는 것처럼 hyperviscosity 발생
+26검) 앞으로 계속해서 이 특징들의 원인과 기전, 치료에 대해 배우게 됩니다.
+1~5번 + hyperviscosity는 숙지하시고 이어서 읽으시면 좋을 것 같습니다.
+★ CRAB(25Pま)
+: hyperCalcemia, Renal failure, Anemia, Bone lesion(pain)
+- 위의 4가지 증상이 있어야 (symptomatic) MM이라고 할 수 있음
+- CRAB이 없으면 치료하지 않는다!
+26초) 언급은 딱히 안하셨지만 외우기엔 좋아 남겨놓겠습니다.
+3. Etiology
+→ Unknown
+- Exposure to radiation of nuclear warhead in World War II after 20 year latency
+- More common : farmers, wood workers, leather workers, exposed petroleum products
+- Hyperdiploidy, 13q14 deletions, translocations t(11;14)(q13;q32), t(4;14)(p16;q32), and t(14;16) and 17p13 deletions -> However no common molecular pathogenetic pathway has yet emerged.
+위 사항들이 관찰되나, 정확하게 pathway는 알 수 없다. (쭉 읽으심)
+- The neoplastic event in myeloma may involve cells earlier in B cell differentiation than the plasma cell
+- Interleukin (IL)-6 may play a role in driving myeloma cell proliferation
+plasma cell보다 앞선 단계의 B cell에 문제가 생겼을 때 myeloma가 발생.
+IL-6가 myeloma cell proliferation에 관여함.
+4. BM finding 22Pま
+- The cells bear characteristic morphologic features of plasma cells, round or oval cells with an eccentric nucleus composed of coarsely clumped chromatin, a densely basophilic cytoplasm, and a perinuclear clear zone containing the Golgi apparatus
+cytoplasm이 basophilic으로 꽉 차게 염색되고(푸른색), 핵이 한쪽으로 치우쳐져 있는 것이 plasma cell의 특징!
+26검) 위 사진의 세포 자체는 성숙 형질세포의 정상적인 모습입니다.
+정상 골수에서는 5% 미만으로 드물게 흩어져 있어야 하지만, 사진처럼 형질세포(plasma cell)가 비정상적으로 밀집·증식해 있는 형태가 다발성 골수종(MM)의 대표적인 골수 소견입니다.
+- Binucleated and multinucleated malignant plasma cells can be seen
+핵을 2개 이상 가진 plasma cell이 관찰되면 malignant임.
+MM을 나타나는 3가지 ① 조직 사진에 blue (동그랗고 파랗다) ② skull에 구멍 ③ electrophoresis (-> 잘 나오지 않아서 나오면 MM)
+5. Clinical manifestation ★25ま
+Bone lesion, osteoporosis, pathologic fracture, hypercalcemia(d/t bone resorption)
+- Tumor expansion
+- Production of osteoclast activating factor, osteoblast inhibitory factor
+Tumor expansion, Production of osteoclast activating factor, osteoblast inhibitory factor로 인해 bone 안에서 조골세포의 영향보다 파골세포의 영향이 커지면서 osteolytic한 변화가 생기게 된다. 그 결과 peripheral blood로 칼슘이 방출되어 hypercalcemia
+Renal failure
+- Hypercalcemia
+- Light chain deposition
+Hypercalcemia, Light chain deposition가 tubule에 영향을 줘 renal failure 발생
+EPO를 생성하지 못해 anemia로도 이어짐
+Anemia
+- Normocytic and normochromic
+- Replacement of normal marrow by expanding tumor cells
+26pf) tumor cell이 정상적인 marrow를 대체해 골수 기능의 부전으로 인해 anemia가 발생
+신장 기능이 떨어지면서 anemia가 발생
+Recurrent infection
+- Hypogammaglobulinemia
+Infection에 매우 취약해지기 때문에 감염이 자주 발생함
+Neurologic symptoms
+- Hyperviscosity
+M protein(특히 IgM 같은 heavy chain)이 혈액 내 많아지면 혈액 내 점도가 올라가면 Neurologyic symptom 유발
+Cryoglobulinemia
+Bleeding/Clotting disorder
+6. Symptom at diagnosis
+Bone pain, fractures, osteolytic lesions – 58% m/c
+Fatigue – 32%
+Weight loss – 24%
+Paresthesia – 5%
+Asymptomatic – 11%
+1) MM의 경우 전체 종양(혈액암, 고형암 모두 포함)의 1%를 차지, 혈액종양 중 NHL에 이어 2번째로 흔한 악성 혈액종양
+2) 국가암통계에 따르면 지난 10년간 연령표준화 발생률이 2배 증가 특히 고령에서 증가
+3) M protein을 검출하는 검사법의 발전 & 노인인구의 증가로 설명
+4) 일부 환자는 진단 후 수 주 이내 사망, 어떤 환자는 수년간 무증상일 수 있음
+5) 뼈통증, 극심한 피로감, 빈혈, 신장기능저하, 급,만성 감염을 통반 또는 형질세포종에 의한 뼈나 연조직 침범이 발생할 수 있음
+정리)
+Multiple Myeloma란? 형질세포의 종양학적 증식으로 인해서 뼈를 침범하고 빈혈이 생기고 콩팥이 나빠지고 감염이 취약해질 수 있는 혈액암의 일종.
+MM도 과거에는 진단받으면 죽는 병이었으나 약만 잘 쓰면 남은 여생을 잘 누릴 수 있는 병이 되었다.
+7. Diagnosis 26Pま☆
+26초) 교수님 언급 내용을 체계적으로 정리했습니다.
+MGUS, smoldering MM, symptomatic MM, myeloma variant를 모두 구분할 수 있는 진단 criteria
+- Smoldering MM = 증상이 없어 asymptomatic myeloma
+- 우리가 말하는 multiple myeloma = symptomatic
+- Solitary plasmacytoma = 고형암처럼 종괴를 형성하는 경우
+< Symptomatic MM 진단 > 26Pま
+: 다음 중 하나 & myeloma defining event(MDE) 1개 이상
+1) Clonal BM plasma cell (BMPCs) ≥ 10%
+2) Biopsy로 확진된 extramedullary plasmacytoma
+▶ Myeloma defining event (MDE)
+① End organ damage = CRAB
+- C hyperCalcemia : Ca ≥ 11 mg/dL (2.75 mmol/L)
+- R Renal insufficiency : creatinine ≥2 mg/dL
+- A Anemia : Hb < 10 g/dL
+- B Bone lesion : osteolytic lesion 1개 이상 (X-ray, CT, PET-CT, MRI로 확인)
+② Biomarkers of Malignancy = SLiM (장기 손상 없어도 여기 해당되면 확진.)
+- Clonal BM plasma cell ≥ 60% (S Sixty)
+- Free light chain (FLC) ratio ≥ 100 (정상 0.26~1.65) (Li Light chain)
+- MRI에서 focal lesion 1개 이상 (M MRI)
+(CT/PET-CT에서 osteolytic lesion을 발견하지 못한 경우 시행)
+26검) 표에는 focal lesion >1이라고 되어 있습니다. 2개 이상을 잘못 말씀하신 것 같습니다.
+22Pま
+symptomatic multiple myeloma의 definition을 잘 알고 있자
+MM에서는 M protein과 BM에서 plasma cell이 많이 나타나고, organ damage와 CRAB 증상이 나타남
+-> 치료!
+20王Pま25Pま[표 설명] 같은 내용이 있으나, 가독성이 좋아서 첨부하였습니다. 표 안의 내용을 한번 쭉 읽고 가시면 좋을 것 같습니다. 아래 설명도 동일한 내용이지만 이해를 위해 첨부하였습니다.
+① MGUS
+monoclonal gammopathy가 많이 나오지 않고, BM aspiration시 동일한(plasma cell)을 찾는 것이
+중요한데 MGUS에서는 거의 발견되지 않으며, 다른 증상이 없는 mild한 질병입니다. 대개 피검사를 하다 우연히 protein이 많은 것이 발견되어 EP등을 더 검사해 보면 나타나는데, 이 환자들을 치료할 필요가 없어요. 앞으로 multiple myeloma로 진행되는지 관찰만 하면 되고, 재수 좋으면 정상인처럼 살수도 있습니다. 따라서 SMM과 MM의 2개를 구분하는 것이 중요해요.
+② SMM은 BM에 plasma cell 과 M-protein이 보이지만, CRAB 증상이 없습니다. (asymptomatic)
+③ MM은 BM에 plasma cell 과 M-protein이 보이며, CRAB 증상이 있습니다. (symptomatic)
+→즉, SMM은 증상이 없고 MM은 증상이 있습니다.
+치료는 증상이 있는 MM의 경우만 함!! 계속 강조되는 내용입니다.
+CRAB 없으면서 monoclonal gammopathy만 있으면 MGUS로 진단(양 적음)
+26초) 해당 그림 및 내용 슬라이드에 없습니다.
+NCCN guideline – Diagnosis 25Pま
+26pf)
+Initial diagnostic workup
+- 병력 청취 및 신체 검사, 일반 혈액 검사
+- LDH, beta-2 microglobulin 포함 혈액 검사
+- Serum protein EP: Ig의 양 확인 / Immunofixation: type 확인 (확진 검사)
+- Urine 검사
+- Free light chain assay
+- Bone lesion 확인: PET-CT 또는 low-dose CT
+- 골수 검사: immunohistochemistry, flow cytometry
+- Cytogenetics + FISH: chromosome 이상과 translocation 확인
+→ Leukemia에서와 마찬가지로 molecular level의 mutation 확인이 중요
+Useful in certain circumstances
+- CT/PET-CT가 negative인데 임상적으로 강력히 의심되면 → MRI로 bone lesion 확인
+- Solitary plasmacytoma 의심 시 → biopsy로 확진
+- Amyloidosis 동반 여부 확인
+예후 관련 염색체 이상 (poor prognosis)
+- t(4;14), t(14;16), del(17p13) 26Pま
+26pf) 실질적으로 영상학적 검사에서 PET-CT나 CT에서 negative를 보였을 때 MRI를 보면 multiple osteolytic lesion이 있는 것을 확인할 수 있다.
+- solitary plasmacytoma : plasma cell이 뭉쳐서 mass 형성. stage가 낮아서 스테로이드나 방사선 치료만 해도 됨.
+smoldering은 지켜보기
+active(sympyomatic)은 치료
+MM도 Solid cancer와 Leukemia와 마찬가지로 International staging을 활용하여 예후를 판단하는데 이때 serum beta-2 microblobulin level과 serum albumin level이 가장 중요함. serum beta-2 microblobulin이 3.5미만이면 stage 1, 5.5이상이면 stage 3, stage 1과 3가 아니면 stage 2.
+Revised-ISS는 serum의 LDH level과 standard-risk 또는 high-risk chromosomal abnormality가 FISH로 확인이 되었을 때 계산 가능
+NCCN guideline – Follow up
+K/
+26pf) Follow-up / surveillance
+기본 혈액 검사(CBC, metabolic panel)
+Protein EP로 M protein의 양, immunofixation electrophoresis로 M protein 검출 여부와 type 확인
+- Serum과 Urine 모두에서 시행
+Free light chain assay로 ratio 확인
+진단 당시 bone lesion이 있었다면, 그때 사용한 동일한 영상 검사를 재시행하여 호전 여부 확인
+필요시 골수 검사
+26검) 여기서부터 증상들에 대한 자세한 설명이 이어집니다. 교수님께서 증상에 따른 치료를 수업 마지막에 언급하셨으니 치료 위주로 공부하시면 좋을 것 같습니다.
+1) Bone involvement 王ま22Pま
+① Symptom
+- Bone pain (70%) Most common symptom
+: Worse at night, the pain of myeloma is precipitated by movement
+밤에 악화되고 움직일 때 심해지는 것이 특징
+Back, Rib에 생김, 움직임에 악화되고 밤에 덜하다(전이성 암은 밤에 심해짐).
+라고 말씀하셨지만, 어느때 심해진다는 것 보다 bone pain 자체가 중요한 거라 하심.
+bone이 깨져서 아픈건 밤이든 낮이든 상관없다
+- Pathological fracture : persistent localized pain 한 곳의 통증을 지속적으로 호소
+25검) →osteoporosis와 구분이 어렵
+- Lytic bone lesion : skull x-ray상 갉아먹은 듯한 punched out 소견osteolytic bone lesion이 주 형태
+- Cord compression (oncologic emergency) : 원인에 따라 수술/방사선/Chemotherapy
+spine/vertebra에 osteolytic lesion이 생겨 뼈가 약해지면 compression fx.가 발생하고, 이는 vertebra 뒤쪽을 지나는 신경 다발을 압박해 cord compression으로 이어짐.
+하지 motor 마비, sensory 떨어짐, cauda equina syndrome (배변 배뇨에 대한 느낌이 없음), 항문 괄약근 tone 감소 → 응급
+- Osteoporosis 유발
+- Hypercalcemia : bisphosphonate로 치료 26Pま
+→ The bony lysis results in substantial mobilization of calcium from bone, and serious acute and chronic complications of hypercalcemia may dominate the clinical picture
+osteolytic lesion으로 뼈가 녹으면서 hypercalcemia 발생.
+hypercalcemia의 급성 합병증으로 confusion 등 의식 저하되거나 Renal impairment 일으켜 콩팥에도 영향을 줄 수 있어 중요.
+王ま 22Pま, 21ま, 23ま 25Pま
+- The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma.
+- The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+특징적인 소견이기 때문에 시험에 잘 나옴 !
+두개골에 구멍 뚫린 사진과 골수 형질세포 사진이 같이 나오면 무조건 MM!
+② Osteolytic bone lesions 기전 20王Pま 25Pま26Pま☆
+정상 상태
+- Bone remodeling은 osteoclast activation → bone resorption → osteoblast activation → bone formation의 순환 구조
+골대사는 osteoclast(파골세포)와 osteoblast(조골세포) 간의 균형에 의해 유지됨
+MM에서는 이 balance가 깨져 osteolytic lesion이 발생.
+Proliferation of tumor cell (tumor expansion) 21ま
+Tumor 자체가 proliferation하면서도 osteolytic lesion이 발생하나, 가장 큰 원인은 osteoclast activity 증가와 osteoblast 기능 억제
+Osteoclast activity 증가 : mediated by osteoclast activation factors(OAFs) produced by the myeloma cells
+Mediated by cytokines(IL-1, lymphotoxin, VEGF, receptor activator of NF-kB[RANK] ligand, macrophage inhibitory factor[MIP]-1α, tumor necrosis factor (TNF))
+osteoblast 기능의 억제
+Stops following administration of glucorcorticoids or IFN-γ
+26pf)
+- Osteoclast activating factor가 myeloma cell에 의해 분비 증가 → osteoclast activity 증가
+- Osteoblast 기능 역시 myeloma cell에 의해 억제됨.
+- 때때로 cytokine에 의해서도 osteolytic lesion 발생.
+- myeloma cell에 의한 osteoclast activation factors(OAFs)의 생산으로 인해
+-> IL-1, TNF 등이 생산되어 생긴다! 정도만 알면 된답니다.
+③ 대개 MM에서의 bone lesion은 Osteolytic lesion이며 osteoblastic(-)
+- Bone scan은 진단적 가치가 적으며 26Pま(보통은 negative) serum alkaline phosphatase도 대개 정상임. → plain radiography (simple X-ray), MRI, PET-CT로 진단
+26검) bone scan은 Osteoblastic한 lesion에서 진단적 가치가 있습니다.
+다발골수종
+- Osteoclast 활성이 증가
+- Osteoblast 기능은 억제
+→ 결국 골용해성 병변(lytic lesion)이 발생합니다.
+26초) osteoclast 활성이 왜 증가하는지, osteoblast 기능이 왜 억제되는지 세부 기전은 그냥 읽어보라고 하셨습니다.
+④ Osteoclast 활성 증가
+(1) RANKL (Receptor Activator of Nuclear Factor κB Ligand)
+- 골수종 세포와 bone marrow stromal cells (BMSCs)에서 분비 증가
+- RANK (파골전구세포 수용체)와 결합 → 파골세포 분화 및 활성화
+- OPG (osteoprotegerin): 정상적으로 RANKL을 중화하지만,
+* MM에서는 OPG 감소 → RANKL 효과가 더욱 강해짐
+(2) Macrophage Inflammatory Protein-1α (MIP-1α)
+- 골수종 세포에서 분비
+- RANKL을 상향 조절하고 직접적으로 파골세포를 자극
+(3) IL-3, IL-6, TNF-α 등
+- bone marrow microenvironment에서 면역세포와 종양세포가 생성
+- Osteoclast 생성과 활성을 증가
+⑤ Osteoblast 기능의 억제
+(1) DKK1 (Dickkopf-1)
+- Wnt signaling을 억제하여 조골세포의 분화를 저해
+- MM 세포에서 많이 분비됨
+(2) sFRP (secreted Frizzled-Related Proteins)
+- 역시 Wnt signaling pathway 억제 → osteoblast 활성 억제
+(3) 기타 인자: TGF-β, IL-7 등도 조골세포 기능 억제에 관여
+뼈는 osteoclast와 osteoblast가 dynamic하게 상호작용하는 조직.
+MM은 이러한 과정에 관여하는 cytokine, inhibitory factor 등에 영향을 주어서 osteoclast activity를 높여서 뼈를 파괴한다 (= MM의 lesion은 대부분 osteolytic)
+그렇기 때문에 bone scan을 통해 osteoblast activity를 보는 진단방법은 MM에서의 뼈의 병변을 확인하기 어렵다.
+: MM에서 bone lesion을 보기 위해 Bone scan은 하는 것은 틀림 22Pま
+대부분 일반적인 X-ray, CT, MRI가 가장 좋은 진단 방법
+bone scan을 해도 잘 나타나지 않음
+제일 많이 찍는 곳은 skull, spine. 목적은 compression fracture 확인.
+깨지기만 하고 만들지 못함.
+2) Infection 26Pま☆
+MM의 주된 사망의 이유는 infection 때문
+① Common infection and pathogen
+Pneumonia: S. pneumoniae, S. aureus, K. pneumoniae
+UTI(pyelonephritis) : E. coli and other G(-) bacilli
+- MM 환자에서 가장 흔한 감염은 pneumonia와 UTI
+- UTI는 pyelonephritis뿐 아니라 단순 UTI 형태로도 발생
+② 25% -> recurrent infection
+③ 75% of patients -> a serious infection at some time in their course
+25%는 반복적인 감염, 75%는 질병 경과 중 심각한 감염을 한번은 경험
+④ 감염 기전 26Pま☆
+Diffuse hypogammaglobulinemia ま　m/c 원인 26Pま
+감염 기전 중 가장 중요한 원인. Ig 생성 감소 또는 정상 Ig의 catabolism 증가로 발생.
+- Decreased production : myeloma cell 에서 inhibitory substance를 생산, macrophage mediated suppression of proliferation of normal Ab producing B cell clone
+Myeloma cell이 inhibitory substance를 생성 or
+macrophage가 정상 항체를 만드는 B cell을 억제 → 정상 Ig 생성이 감소
+- Increased catabolism of normal Ig : Ig의 catabolic rate 가 serum concentration 에 비례해서 증가, 즉 정상의 경우 fractional catabolic rate 가 2% 이나 large M component 가 있는 경우 8-16%로 증가 -> 기능을 하는 Ig은 점점 없어짐
+MM에서는 M protein 때문에 serum concentration 증가 → catabolic rate도 증가 (비례관계)
+→ 정상 Ig의 catabolism 증가
+Granulocytopenia : disease 자체나 chemotherapy 결과.
+정상 세포가 myeloma cell로 대체되어 발생하거나, 치료 목적의 chemotherapy에 의해 발생
+앞에서 BM에 plasma cell이 10% 이상 있어야 MM이라고 했지만 사실은 증상 나타나기 시작하면 30~40%를 차지하게 됨, 그 결과 pancytopenia anemia가 쉽게 발생하고 glanulocyte도 줄어들면서 infection 증가
+Granulocyte dysfunction
+- Lysozyme content↓.
+- Granulocyte migration 장애.
+- Opsonization과 phagocytosis 장애 (M component 때문)
+Granulocyte 수는 있어도 기능이 억제되어 제 역할을 못 함.
+감염 부위로의 migration 장애, M component에 의한 opsonization/phagocytosis 장애
+Complement function 장애
+3) Renal failure (25%) 26Pま☆
+① 원인
+Hypercalcemia: m/c원인 bone lesion 때문이죠 - EP, IF해야함
+Glomerular deposit to amyloid: MM은 secondary로 amyloid를 생성하는데 이것이 축적됨
+Hyperuricemia
+Recurrent infection
+Frequent use of NSAIDs for pain control
+Use of iodinated contrast dye for imaging
+Bisphosphonate use
+26pf) 이 세 가지가 iatrogenic하게 콩팥을 손상시키는 요인.
+NSAIDs: bone pain에 가장 효과적인 진통제이나 kidney에 영향
+Iodinated contrast: 초기에 질환을 모르는 상태에서 조영 imaging 시행할 때 사용
+Bisphosphonate: bone disease 교정 목적으로 사용하나 콩팥에 영향
+Occasional infiltration of the kidney by myeloma cells
+간혹 kidney에 myeloma cell이 침윤해 renal failure를 일으킬 수도 있음
+② 임상양상
+대개 glomerulus 는 정상 (ie. Very little albumin in urine) ま
+Light chain이 glomerulus를 그대로 통과하기 때문에 glomerulus는 정상
+Acute and chronic renal failure (ARF : if they become dehydrated)
+대개 만성이나, dehydration 시 acute한 양상으로 발현
+Tubular damage associated with the excretion of light chains is almost always present ま
+Light chain이 분비되면서 tubular damage 발생
+26검) 추가로 찾아본 내용으로, 정상 상태에서는 사구체를 빠져나온 소량의 light chain이 근위세관에서 재흡수된 뒤 리소좀에서 완전하게 분해되어야 합니다. 하지만 골수종에 의해 light chain이 폭발적으로 형성되는 경우 light chain이 근위세관 세포의 리소좀을 파괴하고 사이토카인 반응도 유도해 ATN을 유발한다고 합니다.
+Acidification and concentration defect
+- Adult Fanconi syndrome (a type 2 proximal RTA)
+- Earliest manifestation of tubular damage with loss of Glu.
+AA and acidifying and concentration defects
+Decreased anion gap (pseudohyponatremia)
+Because M component is cationic resulting in retention of chloride
+-> acidosis 유발, electrolyte imbalance
+Proteinuria is not accompanied by hypertension and the protein is nearly all light chains
+26초) 쭉 읽으셨습니다.
+Myeloma가 치료된 후에 kidney가 정상화되는 경우가 많다.
+glomerulus는 정상이고 tubular damage가 발생한다는 것을 기억하자!
+- RF는 hypercalcemia와 immunoglobulin이 과도하게 축적돼서 발생.
+4) Anemia 26Pま☆
+가장 흔함. 대부분의 환자에게 관찰됨.
+① normochromic, normocytic
+② 빈혈 기전
+- 확장하는 tumor cell이 정상 bone marrow을 replacement하기 때문에 발생.
+- tumor cell에 만드는 factor에 의해 hematopoisis가 억제됨 (inhibition)
+- tumor cell에 의한 Ab 때문에 mild한 hemolysis가 있다.
+- 주로 bone lesion과 anemia가 오고, 심한 경우에 renal failure
+③ Megaloblastic anemia d/t folate or Vit B12 deficiency
+④ Granulocytopenia and thrombocytopenia: very rare
+- 암세포에 의해 정상세포가 대체되면서 발생
+- 흔치 않으나, thrombocytopenia나 leukopenia가 동반되면 예후가 더 나쁨.
+26초) 쭉 읽으셨습니다.
+5) M-component (paraprotein) associated syndrome 26Pま☆
+M protein이 많아져서 문제
+① hyperviscosity syndrome: headache, fatigue, visual disturbance
+M protein이 과다해 혈액이 끈적해지며 headache, visual disturbance 등 발생
+- 안구를 지나가는 혈관은 굉장히 작은데 M protein이 혈관에 꽉차 blood flow가 줄어든다.
+- Ig이 극단적으로 많아지면 혈액 순환 시 피가 찐득찐득해짐 → 말초 blood flow가 줄어든다.
+: brain이나 말초혈관에서 심해지면 피곤, retinal vessel에 문제, 심한 두통
+(1) Relative serum viscosity ( serum : water) N: 1.8 정상보다 훨씬 상승함.
+(2) Hyperviscosity syndorme : 대개 5-6부터 나타남 (작은 혈관에 문제가 생긴다. ex)눈)
+IgM : 4g/dl, IgG3 : 5g/dl, IgA : 7g/dl (IgM 크기가 제일 크다)
+② cryoglobulin: Raynaud’s phenomenon and impaired circulation
+Cryoglobulin에 의해 Raynaud phenomenon과 circulation 손상 발생
+③ clotting abnormality
+- Failure of antibody coated platelet to function properly interaction of M component with clotting factor I, II, V, VII, VIII
+M protein이 platelet을 coating하고, antibody와 clotting factor 사이에 작용하면서 clotting abnormality 발생
+④ high ESR, rouleaux formation
+ESR 증가, 말초 혈액에서 특징적으로 rouleaux formation 관찰
+26검) rouleaux formation : 적혈구들이 동전더미처럼 차곡차곡 겹쳐서 붙어 있는 모양
+⑤ hyperlipoproteinemia
+6) Neurologic symptoms 원인 20Pま21Pま26Pま☆
+① Hyperviscosity : blood flow 장애 m/c
+→ headache, fatigue, visual disturbance, & retinopathy (눈의 retinol v.이 깨지므로), 코피
+② Hypercalcemia : 치료는 massive hydration, bisphosphonate, calcitonin (mental change 생김)
+→ lethargy, weakness, depression and confusion 등의 신경학적 소견
+25검) oncologic emergency에 해당: 빠르게 massive hydration이나 steroid 처방
+③ Cryoglobulinemia
+④ Amyloid deposit: carpal tunnel syndrome 나타날 수 있음
+⑤ Spinal cord compression d/t bony damage and collapse
+bone이 compression되면서 cord compression 발생
+25검) oncologic emergency에 해당: 마비나 감각저하가 생기면 MRI를 통해 병변을 검진하고 MM인 경우 high dose steroid lesion이 있는 경우 decompression surgrey 진행
+7) Staging of MM 王ま 23ま★25ま26Pま☆
+International Staging System (ISS)
+pf) 고형암에서 stage가 예후를 평가하듯 MM에서도 중요함.
+ISS에서 가장 중요한 인자: Serum β2-microglobulin 26Pま serum albumin
+① Stage I
+Serum β2-microglobulin <3.5mg/L, serum albumin ≥3.5g/dL 둘다 동시 만족 시
+② Stage II stage 1&3 둘 다 아닌 것.
+Serum β2-microglobulin, <3.5mg/L plus serum albumin <3.5g/dL
+Serum β2-microglobulin 3.5-5.5 mg/L regardless of serum albumin level
+③ Stage III
+Serum β2-microglobulin ≥5.5 mg/L
+26검) Serum β2-microglobulindl 3.5 미만이면 stage 1, 5.5 이상이면 stage 3, 그 사이면 stage 2라고 생각하시면 됩니다. 과거 다른 교수님 기출에서 병기를 묻는 문제가 매우 자주 출제되었습니다.
+- serum β2 microglobulin level (4μg/ml 기준): single most powerful predictor of survival 26Pま
+26pf)
+R-ISS
+Stage I: ISS I + LDH 정상 + chromosomal abnormality가 standard risk
+Stage III: ISS III + LDH 상승 or high-risk chromosomal abnormality
+(t(4;14), t(14;16), del(17p13) 26Pま)
+26검) 앞서 봤던 poor 예후를 보이는 factor입니다.
+Stage II: I도 III도 아닌 경우
+26pf)
+A: 비이식(chemotherapy) / B: 이식 / C: immunomodulatory drug / D: proteasome inhibitor 기반 regimen
+A (비이식): 72개월 시점 생존율 약 50%. Stage와 무관하게 72개월을 넘기기 어려움
+B (이식): Stage I은 median OS에 도달하지 않음(NR), StageII 88개월, StageIII 42개월로 현저히 증가.
+C, D (신약): immunomodulatory drug와 proteasome inhibitor 모두 기존 약제보다 생존 향상. Stage I은 median OS 미도달로 50% 이상이 계속 생존.
+8) Prognostic factors 25pま
+1) Hb, serum calcium level quantity of M component secretion => 높으면 안 좋다.
+2) degree of skeletal involvement on x – ray
+3) serum creatinine level (2mg/dl 기준)
+4) serum β2 microglobulin level ( 4μg/ml 기준) :
+-> single most powerful predictor of survival 21ま, 22Pま
+4 넘으면 굉장히 예후 안좋음.
+진단받은지 얼마 지나지 않아 손쓰지도 못하고 사망하는 경우 serum β2 microglobulin level이 높은 경우가 많다.
+9) Treatment 25ま26Pま☆
+1) MGUS → serial check 치료X (증상이 없으므로 경과 관찰)
+2) Solitary plasmacytoma
+→ Highly responsive to local radiation therapy : RT에도 잘 듣기 때문에 local RT 시행
+→ prolonged disease free survival after local radiation therapy
+3) Asymptomatic myeloma(Smoldering myeloma) : 증상이 없으므로 치료 X, 경과 관찰
+4) Symptomaic multiple myeloma (CRAB)이 있는 경우 반드시 치료! 하나만 있어도!
+Aim 치료 목적 25pま26Pま☆
+- Systemic therapy : myeloma의 진행을 막기 위해
+- Symptomatic supportive care : 빈혈이나 bone pain, renal failure 같은 증상에 대해 실행
+→ significantly prolong survival
+→ improve the quality of life for myeloma patients. (완치가 잘 안됨)
+supportive care는 질병의 증상 뿐만 아니라, 그 증상으로 발생한 complication과 치료의 adverse effect까지 함께 치료하는 것.
+① 새롭게 MM이 진단이 되면 BMT 가능한지 아닌지 확인
+Myeloma-defining event (CRAB 등)이 있으면 치료 시작하고, transplant eligible/ineligible로 구분. MDE가 없으면 serial follow-up만 진행.
+이식이 중요한 이유는 처음엔 Chemtherapy를 한 후 자가조혈모세포 이식을 해서 완치하도록 해야 함.
+② 이식치료가 불가능하다면 (고령, comorbidity, condition 등) transplant ineligible이라고 분류한 후 induction therapy로 항암치료 후 유지요법 진행.
+induction therapy는 동일하게 시행하나 이식은 안하므로 바로 maintenance therapy 진행.
+불가능하다면 myelotoxic therapy를 먼저 하라 되어있음 → melphalan(alkylating agent) 쓴다!
+③ 이식치료가 가능하다면 induction therapy로 두 번이나 세 번 정도의 항암치료 후 자가조혈모세포 이식 진행 후 유지요법.
+Induction therapy → high-dose chemotherapy + autologous SCT로 consolidation → maintenance therapy
+나이(우리나라 보험 규정 70세) & 환자의 condition 등을 고려하여 가능하면 자가조혈모세포이식 하는 것이 기본
+autoBMT를 하는 이유?
+- 고용량 항암치료를 하면 효과가 좋지만 골수가 상한다는 문제점이 있음. 그래서, BM를 치료 전 빼서 모아놓다가 치료 후에 다시 reinfusion하여 큰 문제없이 고용량 항암치료를 가능하게 함.
+자가조혈모세포이식이 가능하다면 melphalan 쓰지 말고 non-myelotoxic agent를 쓴다.
+( melphalan은 골수를 상하게 하는 항암제이므로 자가골수를 미리 보관할 수 없음)
+- MM은 완전한 완치의 개념이 없음 = 대부분 재발
+자가조혈모세포 이식 후 3-4년 후에 재발하는 경우도, 1-2년 이내에 재발하는 경우도 있지만 그 기간동안 항암치료를 하지 않아도 되기 때문에 여전히 진행한다.
+- 환자의 general condition이 좋고 기저질환이 없다면 선별급여를 통해 개인부담을 더 지우더라도 이식을 진행하는 경우도 있다.
+5) Initial standard treatment is dependent on whether or not the patient is candidate for autologous stem cell transplant 25pま
+Patient who are candidate for transplantation : Alkylating agent such as melphalan should be avoided since they damage stem cells 22Pま, 21ま 26pま
+골수이식을 하는 환자에게 melphalan을 사용하면 안되는데, 앞선 항암치료를 모두 마친 후 자가조혈모세포이식을 위해 melphalan을 사용한다. ま
+26pf)
+Transplant candidate 여부에 따라 치료 방법이 달라지므로 처음부터 이식 가능 여부를 판단해야 함.
+Melphalan 등 alkylating agent는 stem cell damage를 일으키므로 candidate에서는 사용 금지 26pま
+-> 골수이식 환자에게 나중에 melphalan을 사용하기 위해서 처음부터 항암치료로는 이용하지 않는다.
+26pf) Primary treatment [NCCN guideline]
+- Myeloma therapy와 함께 bone-targeting treatment를 같이 시행 (대개 bone lesion이 동반되므로)
+- Symptom management가 필요하면 supportive care도 병행
+- 첫 치료 시 transplant indication 여부를 평가하고, 치료 후 performance status가 개선되었는지 재평가
+- Candidate에 해당하면 조혈모세포이식(HCT) 센터로 의뢰
+치료 약제
+① Proteasome inhibitor (Proteasome : key regulators of protein degradation)
+증식을 억제해야 하기 때문에 proteasome을 억제하는 약제를 사용
+- Bortezomib (Velcade®) 가장 많이 쓰임
+- Carfilzomib (Kyprolis®)
+- Ixazomib (Ninlaro®)
+② Immunomodulatory drug (Imid)
+면역작용 조절하는 약제
+- Thalidomide -> 거의 사장된 약인데 MM에 이러한 효과가 있더라
+- Lenalidomide (Revlimid®)
+- Pomalidomide (Pomalyst®)
+- 면역조절기능, 혈관형성억제, 항염증, 증식억제와 같은 효과
+③ Anti-CD38 antibody
+MM세포 표면에 주료 발현하는 CD molecule에 대한 antibody
+- Isatuximab (Sarclisa®)
+- Daratumumab (Darzalex®)
+④ CAR(Chimeric antigen receptor)- T cell therapy 요새 가장 핫한 약제
+- Idecabtagene vicleucel (Abecma®)
+- Citacabtagene autoleucel
+안 본 사이에 새로운 약이 엄청 나왔다. 어떻게 보면 BMC는 필요 없다고 느낄 수도 있지만 골수이식 시 상당 기간 chemo-free 기간을 얻을 수 있어 여전히 중요한 옵션임.
+26pf)
+Primary therapy (HCT candidate 이식 가능한 경우)
+선호 regimen의 근간은 lenalidomide + bortezomib + dexamethasone (VRd) ま 26pま
+- Lenalidomide = immunomodulatory drug
+- bortezomib = proteasome inhibitor
+여기에 anti-CD38 antibody인 daratumumab을 add 할 수 있음
+Other recommended 역시 bortezomib + lenalidomide + dexamethasone (VRd) 이 근간
+Maintenance therapy
+Lenalidomide가 most common하게 사용되는 maintenance 약제
+26pf)
+High-dose chemotherapy가 indication 되지 않는 환자라도, 80세 미만이고 frail 하지 않다면 이식 가능 환자와 동일한 regimen으로 치료
+- 즉 bortezomib + lenalidomide + dexamethasone (VRd)
+결국 첫 치료의 근간은 이식 여부와 무관하게 동일
+Regimen
+26pf)
+1. Transplantation eligible (<70세, 국내 보험 기준)
+Induction: 종양 부담 줄이는 단계. VRD(bortezomib + lenalidomide + dexamethasone) 3~4 cycle
+- CD38 양성이면 daratumumab을 add
+Mobilization: 이식에 쓸 stem cell을 모으는 과정
+- G-CSF : CD34를 activation 시키는 약제
+- ① cyclophosphamide + G-CSF ② G-CSF 단독 ③ Mozobil(plerixafor)
+ASCT: 모은 세포를 다시 환자에게 주입하는데, 이때 conditioning chemotherapy를 함께 시행
+Maintenance: Lenalidomide
+2. Transplantation ineligible (≥70세)
+Rd(lenalidomide + dexamethasone) 또는 VRD 사용
+이식을 하지 않으므로 melphalan을 포함한 regimen도 사용 가능 ま
+- 기본 : 70세 미만의 이식이 가능한 사람은 induction으로 항암을 하고 이식 준비를 한다.
+말초혈액에는 stem cell이 없는데 stem cell이 나오게 하기 위해 G-CSF 투여를 하면 5-7일 뒤에 peripheral로 튀어나온 것을 채집해서 얼려놓는다. 고용량 항암치료를 해서 암을 싹 제거한다. 다시 자가조혈모세포를 이식한다.
+- 이식 불가능 : 여러 가지 방법으로 항암치료
+1. Induction
+- V(velcade) + R(revlimid) + D(dexametasone)
+-> 이 조합으로 항암을 했다니 효과가 가장 좋아서 개발한 regimen
+그러나 우리나라에서는 최근까지 급여가 되지 않아서 VMP(velcade, melphalan, prednisolon)을 사용했고 최근 VRD가 급여가 되어 사용 20ま
+- 이 방법으로 항암을 3차례 정도 진행
+2. Mobilization
+- MM이 조절이 되었으면 자가조혈모세포를 많이 만들어지게끔 growth factor 처방 + 아니면 항암제 다시 처방
+- 골수가 자극을 받아서 조혈모세포가 말초혈액내로 빠져나오게 되면 pheresis와 같은 방법으로 빼내서 얼려두었다가
+3. ASCT
+- 이식일정을 잡아서 conditioning이라고 하는 골수를 모두 없앤 다음, 미리 모아둔 자가조혈모세포를 이식 -> 골수회복
+4. Maintenance
+비보험
+10) Standard response criteria-1
+Response 평가의 핵심은 M protein이 얼마나 줄었는지, 검출되는지 여부 ま 26pま
+26pf)
+Complete response (CR)
+- Serum·urine IFE에서 검출되지 않음
+(EP는 양을 보는 screening, IFE는 type을 확인하는 confirm test → confirm 검사에서 음성)
+- Plasmacytoma가 있었다면 소실
+- BM plasma cell <5%
+VGPR
+- M protein 90% 이상 감소 (serum, urine 모두)
+- 또는 IFE로는 검출되나 PEP로는 검출되지 않는 경우
+PR: M protein 50% 이상 감소
+Minimal response: 25% 이상 감소하였으나 50% 미만
+Progressive disease
+- M protein 25% 이상 증가
+- 단, nadir level이 매우 낮으면 25%도 작은 값이 되므로 절대 기준 0.5 g/dL 이상 증가를 함께 만족해야 함.
+- Nadir M protein이 5g/dL 이상이었던 경우에는 절대 기준이 1g/dL 이상 증가
+중요한 것은 M-protein의 증감를 통해 치료 반응 유추! 19ま25Pま26Pま
+- Response를 가진다면 M protein과 free light chain assay를 본다. 첫 진단때보다 protein이 얼마나 줄었는지, free light chain ratio가 어느 정도 교정이 되었는지에 따라서 구분
+- partial response 이상의 반응을 보여야 이식이 가능
+- The fall in M component depends on the rate of tumor kill and the fractional catabolic rate of immunoglobulin, which in turn depends on the serum concentration (for IgG).
+효과가 있으면 세포가 줄면서 M protein이 줄어든다. 이것만 확인하면 된다.
+완전히 줄어들면 CR, 90% 이상 줄어들면 VGPR, 50% 이상 줄어들면 PR
+- BM까지 볼 필요는 없다
+11) Standard response criteria-2
+환자가 치료를 했음에도 질병이 progression 되거나 재발되었을 때의 기준
+1. Progressive disease
+Nadir(최저치) 대비 M protein 25% 이상 증가
+단, nadir가 매우 낮으면 25%도 작은 값이 되므로 절대 증가량 기준을 함께 만족해야 함
+- Serum M protein 0.5 g/dL 이상 증가
+- Nadir가 5 g/dL 이상이었던 경우에는 1 g/dL 이상 증가
+2. Clinical relapse
+- CR 상태에서 병이 다시 확인되었을 때
+- plasmacytoma가 영상검사로 다시 확인된 경우
+The fall in M component(M protein) depends on the rate of tumor kill and the fractional catabolic rate of immunoglobulin which in turn depends on the serum concentration (for IgG)
+M protein이 줄어드는 것은 항암을 통해서 cancer cell 이 줄어들면서 m protein 양이 줄어드는 것
+Light chain excretion may fall within the first week of treatment. Since urine light chain levels may relate to renal tubular function
+Light chain도 치료를 시작하면 수주 이내에 줄어든다
+Although patients may not achieve complete remission, clinical responses may last long periods of time.
+The important feature of the level of the M protein is not how far or how fast it falls but the rate of its increase after therapy
+얼마나 빨리, 많이 줄어드는 것보다 치료 후 다시 증가하는 rate가 있는지 확인하는 것이 중요
+12) Supportive care of Multiple myeloma 26Pま☆
+(1) Hypercalcemia : oncologic emergency
+26pf) MM 환자에서 발생가능한 oncologic emergency는 hypercalcemia와 cord compression 두 가지
+- 보통 MM이 원인(그 외 Squamous lung ca., prostate ca.+ breast ca.(bone meta많음)) -bone이 깨지는 질환에서 많이 나타남
+- Glucocorticoid therapy, hydration, natriuresis : MM에서는 스테로이드 26Pま,
+일반적인 hypercalcemia의 경우는 massive hydration + diuretics
+- Calcitonin 26Pま - inhibitory effects of steroids on bone resorption
+bone resorption 억제
+- Bisphosphonates 26Pま (pamidronate and zoledronic acid)
+> Reduce osteoclastic bone resorption
+> Preserve performance status and quality of life
+> Decrease bone-related complication
+Osteoclast의 역할을 억제하고 performance status를 유지시키며, bone 관련 합병증(skeletal-related event)을 감소시킴
+- Denosumab
+- Fluorides, calcium, and vitamin D, s/c androgens - strengthening the skeleton
+보충제로 칼슘, vitD 사용 가능
+(2) Bone Disease
+26pf)
+Primary myeloma therapy를 받는 모든 환자는 반드시 bone-targeting treatment 시행
+- Bisphosphonate 또는 denosumab 사용
+DEXA scan은 myeloma bone disease 평가에 유용하지 않음 → CT, MRI, PET-CT 사용
+(MM은 국소 osteolytic lesion으로, 넓은 부위의 평균 골밀도를 나타내는 DEXA는 부적절함)
+다음의 경우 반드시 정형외과 consultation
+- Impending fracture 또는 long bone의 실제 fracture
+- Spinal cord compression
+① Bisphoshonate (pamidronate and zoledronic acid)
+- renal dysfunction을 유발할 수 있기 때문에 잘 체크해야한다.
+- mandible과 같은 곳에 osteonecrosis가 잘 발생하기 때문에 치과검진을 미리 받는 것을 권고
+② RT
+- 일시적으로 증상 완화
+- 질병의 경과 완화
+③ pathologic fracture 발생 시 OS consult
+(3) Bone pain 진통제로 통증조절 26Pま☆
+- Analgesics and chemotherapy
+- Local radiotherapy (2000-3000 rad) : chemotherapy에 반응 없는 경우
+진통제와 chemotherapy로 대개 잘 조절되며, 통증으로 걷지 못하던 환자도 chemotherapy 후 ECOG가 개선되는 경우가 많음. Chemotherapy에도 통증이 남는 부위에 radiation 시행
+(4) Chronic anemia
+- Iron, folate, cobalamin, EPO
+부족한 인자를 보충하며, RBC 생성 인자가 잘 만들어지지 않으므로 EPO를 외부에서 투여할 수 있음
+(5) Infection
+- Pneumococcal polysaccharide vaccination
+- Administration of IV gamma globulin
+- Chronic oral antibiotic or antiviral prophylaxis
+Hypogammaglobulinemia가 감염의 원인이므로 IVIG를 투여하며, 때때로 antibiotics/antiviral을 예방적으로 사용
+(6) Spinal cord compression: oncologic emergency ★25ま26Pま☆
+osteolytic 작용으로 인해 뼈가 약해지고, compression fracture가 생겨 spinal cord를 누르는 경우
+- 원인이 MM이나 lymphoma일 경우 치료 : High dose steroid & emergency radiation ま
+(oncolgy의 경우에는 RT보다는 emergency OP를 해야함)
+- High dose steroid & emergency radiation
+- Emergency myelopathy 또는 radiation for palliation 대상
+① Neurologic symptoms in lower extremity
+② Severe localized back pain
+③ problem bowel & bladder control
+환자가 오면 motor 저하, sensory 저하, 대소변 조절 여부를 반드시 확인해야 하며, 이 증상들을 가지고 있다면 emergency에 해당하며 radiation high-dose steroid를 동시에 시행.
+(7) Renal insufficiency 20Pま26Pま☆:원발질환을 해결하는 것이 가장 중요하지만 급하면 투석
+- Iatrogenic worsening of renal function 예방 방법
+- Allopurinol duing chemotherapy to avoid urate nephropathy
+- maintaining a high fluid intake to prevent dehydration and to help excrete light chain and calcium.
+Plasmapheresis
+26pf)
+진통제, bisphosphonate, chemotherapy에 의해 iatrogenic하게 악화될 수 있어 이를 예방하는 것.
+고용량 fluid로 dehydration을 막고 light chain과 calcium의 배설을 돕는 것.
+이런 치료에도 creatinine이 호전되지 않으면 투석 시행
+26검) 교수님은 투석이라고 하셨지만, 강의안에는 Plasmapheresis라고 적혀있어 검색해본 내용입니다. 크게 중요하지 않으니 읽으실 분만 읽어보시면 됩니다.
+투석은 Hemodialysis이며 Plasmapheresis는 정확히는 혈장교환술/혈장반출술입니다.
+- 혈액투석 : 반투과성 막을 두고 환자의 혈액과 투석액을 통과시켜 요독물질, 전해질, 수분만을 걸러내는 방식
+- 혈장교환술 : 혈구를 제외한 혈장을 분리해 버리고, 알부민이나 FFP(신선동결혈장) 같은 대체액을 빈곳에 채워넣는 방식. 즉 분자량이 큰 M protein, light chain, 자가항체 등의 단백질을 혈장 통째로 몸 밖으로 빼내는 치료.
+강의안에 적힌 혈장교환술은 초기/급성기에, 신장 기능이 완전히 망가지기 전 물리적으로 혈중에 넘쳐나는 free light chain을 뽑아내 세뇨관의 추가적인 손상을 막는 것을 목적으로 하는 것 같습니다.
+교수님께서 말씀하신 투석은 최최최종 조치로, 항암치료, 수액요법, 혈장교환술 등 모든 보존적 치료를 했음에도 신부전이 진행된 경우 하는 조치를 의미합니다.
+(8) Hyperviscosity syndrome 26Pま☆
+- Tx of choice : plasmapheresis (TTP에서도 쓰임)
+Hyperviscosity syndrome이 있으면 plasmapheresis(혈장교환)를 반드시 시행
+증상이 너무 심하면, plasmapheresis를 통해 serum 내 plasma cell을 씻어낸다 Protein을 낮춘다
+13) Course and prognosis of MM 20Pま, 25Pま, 26Pま☆
+- 평균 생존기간은 5-6년 정도, 10년 더 사는 사람 있기도 함.
+slow-growing 하면서 사람을 말려죽이며 cure가 안 되는 질병
+- 사망원인: progressive myeloma (16%), renal failure (10%), sepsis (14%) → 대부분 infection로 사망
+14) Age related undercurrent illness : 23% 26Pま☆
+- Myocardial infarction
+- Chronic lung disease
+- Diabetes or stroke
+26pf) MM 환자에게 기저질환으로 흔히 동반되는 질환들
+Ⅳ. Minimal residual disease (MRD)
+26pf)
+Asymptomatic: MGUS 또는 smoldering myeloma 단계
+질병 burden이 올라가 종양세포가 대개 10^11 이상이 되면 symptomatic하게 발현 → first-line chemotherapy 시행
+Remission: IFE에서 관찰되지 않는 상태로 진단 기준은 충족하나, 암세포가 아예 없는 것은 아님.
+Relapse 시: 다시 chemotherapy를 시행하며, 치료를 반복할수록 remission duration이 점점 짧아지고 refractory 상태로 진행
+치료를 할 때 우리 몸의 암세포가 0이 되는 것이 아니고 질병이 detection이 되지 않는 수준까지 세포의 수를 낮추는 것
+1. MGUS or Indolent myeloma
+2. Active myeloma
+MGUS에서 disease burden이 올라가서 symptom 발현
+3. Remission
+Fron-line therapy 후 질병이 떨어져서 detection이 안되는 상태
+4. Refractory
+다시 tumor burden이 올라가서 조절이 안되는 상태
+26pf)
+MRD는 next-generation flow(NGF)나 next-generation sequencing(NGS) 등 분자적 방법으로 잔존 병변을 확인하는 것.
+이런 방법으로 검출되지 않으면 MRD negative라고 하지만, 암세포가 완전히 없어진 것은 아님.
+- 즉 CR도 진짜 complete remission은 아님 → minimal residual tumor cell을 확인하는 것이 중요
+종양세포가 10^9 이상이 되면 relapse
+MRD burden이 작을수록 time to progression이 길어지고, MRD가 많이 확인될수록 progression까지의 시간이 짧아짐.
+Ⅴ. Waldenström‘s macroglobulinemia
+lymphoma의 일종인데 Ig M을 분비하며, 림프절 종대와 간 및 비장종대를 동반
+- l, B cell lymphoma가 plasma cell 질병으로 가는 직전단계에서 나타나는 형태로 lymphanopathy를 동반하는데 monoclonal gammopathy 있음. low grade indulent lymphoma에 준해 치료. 골병변이나 고칼슘혈증을 일으키지 않으며 증상이 나타나면 치료한다
+1948년 발덴스트롬씨에 의해 기술되었고 IgM을 분비하며 다발성 골수종과 달리 림프절 종대와 간 및 비장종대를 동반하며 임상적으로 고점도증을 동반하는 질환을 말한다.
+IgM 골수종과는 달리 골병변이나 고칼슘혈증을 일으키지 않는다.
+- MM에서는 lymph node 종대나 organomegaly 없이 M protein만 증가하는데,
+CT에서 lymph node 종대와 hepatosplenomegaly가 확인되면 Waldenström을 의심.
+- MM과 달리 bone lesion이 흔하지 않아 hypercalcemia를 잘 일으키지 않음.
+- Hyperviscosity를 동반하는 경우가 더 많음.
+증상
+26pf) 비특이적 증상이 나타나며, hyperviscosity에 의한 출혈, 시각장애, 어지러움, 두통 등이 MM보다 흔함.
+- 허약, 피로감, 재발성 감염이 다발성 골수종에서와 같음
+- 비출혈, 시각장애, 말초신경증이나 어지러움, 두통 및 일시적 마비 등 신경증상이 다발성 골수종보다 더 흔하게 나타남
+- IgM 단백은 80%가 혈관내에 존재하므로 의식의 변화나 마비와 같은 중증 고점도증을 조절하기 위하여는 혈장 반출법이 가장 효과적 (plasmaphresis)
+- ophthalmoscopic examination may reveal vascular segmentation and dilation of the retinal veins characteristic of hyperviscosity states.
+26pf) 안저검사에서 retinal v.의 dilation과 vascular segmentation 확인 가능
+치료
+- many individuals with Waldenström's macroglobulinemia have indolent disease that does not require therapy.
+- Pretreatment parameters including older age, male sex, general symptoms, and cytopenias define a high-risk population.
+- Bortezomib and bendamustine are two agents with significant efficacy in WM.
+- Rituximab (anti-CD20) can produce responses, alone or combined with either of these two agents.
+- Fludarabine (25 mg/m2 per day for 5 days every 4 weeks) or cladribine (0.1 mg/kg per day for 7 days every 4 weeks) are highly effective single agents. About 80% of patients respond to chemotherapy, and their median survival is >3 years.
+- 대개 무증상의 indolent 질환이므로 치료가 필요하지 않음
+- 고령, 남성, symptom 동반, cytopenia가 확인된 경우 치료 시행
+- 사용 약제: cyclophosphamide, bendamustine, rituximab, fludarabine, cladribine
+- Indolent한 질환이라 치료 반응은 좋은 편
+Ig이 많이 나와서 MM인줄 알았는데 lymphadenopathy 동반. 즉 lymphoma인데 M protein 분비하는 특이한 질환
+Ⅵ. Amyloidosis
+임상양상 :
+- 환자의 증상은 침범 장기에 따라 다양하게 나타남. 신증후군, 좌심실비대, 심부전, 간종대, 말초신경병증이나 자율신경 이상, 안구주위자반, 설비대 원인을 찾기 어려운 전신증상….
+- 심부전, 특히 심근 비대, 심전도상 low limb lead voltage, 당뇨가 없는 환자에서 신증후군이나 말초신경병증, 자반증, 혀의 비대, 수근건증후군 등의 증상이 있을 때 아밀로이드증을 꼭 감별
+진단
+- 단클론면역단백을 검사
+- 원칙적으로 침범된 기관이나 지방 또는 골수조직을 콩고레드 염색 후 편광현미경으로 관찰 혹은 전자현미경으로 관찰
+- 아밀로이드 타입을 결정하기 위한 검사로 면역조직화학염색
+- 장기침범여부 확인을 위한 검사 : echo, 24시간 요단백, Cr level, cardiac marker, cardiac MRI
+26pf)
+- 지방 또는 골수 조직을 Congo red 염색 후 편광현미경으로 관찰하는 것이 원칙적 진단법
+- 심장 침범 확인에는 echo와 cardiac MRI, 콩팥 침범 시 요단백/creatinine level 확인
+- 확진은 biopsy
+예후
+- 가장 중요한 인자는 심장 침범 여부와 정도
+치료
+- 항암
+치료가 거의 유일한 치료
+- 자가조혈모세포이식
+26pf) 항암 치료가 거의 유일한 치료이며, symptomatic amyloidosis에서 자가조혈모세포이식을 시행해 볼 수 있음.
+Ⅶ. POEMS 증후군
+특징적인 임상양상 (Polyneuropathy, Organomegaly, Endocrinopathy, M protein, Skin change)의 머리글자를 따서 명명
+병태생리는 잘 알려져 있지 않지만 VEGF 가 질병과 밀접한 관계가 있는 것으로 보고
+예후 및 치료 : 보고에 따라 중앙생존기간이 33개월에서 14년까지 다양하게 보고, 병의 진행은 MM에 비해 만성적이고 생존기간도 더 긴 것으로 생각, 호흡기 증상이 있는 경우 예후가 나쁨
+치료의 경우 골병변이 1-3개로 국한되어 있으면 RT, 병변이 퍼져 있는 경우 항암치료26초) 진단방법 참고하라고 하셨습니다.
+[ Stem cell transplantation ]
+26초) 새로 강의안 만드셔서 가져오셨습니다. 이전 내용과 아예 달라 삭제 후 작성하였습니다.
+Ⅰ. Overview
+1) Introduction to blood cancers
+26pf)
+Lymphoid 계통
+- B cell, T cell, NK/T cell로 구성
+- B cell에 문제가 생기면 leukemia(ALL, CLL)
+- Maturation이 진행됨에 따라 lymphoma, myeloma 발생
+Myeloid 계통
+- 적혈구: polycythemia vera
+- 혈소판: essential thrombocythemia
+- Granulocyte(WBC): AML, CML, MDS
+- MDS/MPN을 거쳐 AML로 진행할 수 있음
+2) How HSCT is different from other transplants
+26pf)
+일반 장기이식(좌): 이식된 장기를 수혜자의 면역세포가 antigen으로 인식하여 공격 → rejection
+HSCT(우): 이식된 donor stem cell이 수혜자의 여러 장기를 antigen으로 인식하여 공격 → GVHD
+공격의 방향이 반대인 것이 가장 큰 차이
+3) Types of HSCT-1
+Donors
+- Autologous
+- Allogeneic
+1) Sibling
+2) Unrelated
+3) Syngenic
+Origins
+- Bone Marrow
+- Peripheral blood
+Cord blood
+Donor에 따라: 자기 것을 받는 autologous, 타인에게 받는 allogeneic으로 구분
+- Sibling(형제자매), Unrelated(비혈연), Syngenic(일란성 쌍둥이)
+Origin에 따라: bone marrow, peripheral blood, cord blood
+예전에는 주로 bone marrow를 사용했으나 최근에는 peripheral blood를 많이 사용.
+c.f. BM vs PB
+@PB: less graft rejection & faster hematological recovery
+@BM: less cGVHD (and aGVHD)
+따라서 교과서적으로 non-malignant disease (AA)에서는 BM하는게 prefer 됨.
+26초) peripheral blood는 BM에 비해 GVHD가 많으나 그만큼 GVT(graft-versus-tumor)도 높아 donor 면역세포가 악성 잔존 세포를 처리해주는 효과가 있어 악성질환에는 PB를 많이 사용한다고 합니다.
+악성이 아닌 질환에서는 GVT 효과가 없고 GVHD 위험만 있으므로 GVHD가 낮은 BM을 사용합니다.
+Autologous vs Allogeneic
+Autologous
+- 적응증: myeloma, lymphoma
+- 환자 본인에게서 얻으므로 rejection이 문제되지 않고 회복이 빠름.
+Allogeneic
+- 적응증: acute leukemia, myelodysplastic syndrome(MDS), aplastic anemia(AA)
+ㄴ 급성이고 예후가 나쁜 질환
+- selected cases of myelomas & lymphomas
+: autologous SCT 후 progression 했으나 컨디션이 좋고 젊은 환자에서도 시행 가능
+- 타인에게서 받으므로 GVHD와 rejection이 문제가 되며, 면역 회복에 시간이 오래 걸림.
+4) Donor selection algorithm for adult patients
+26pf)
+가장 중요한 것은 HLA type. HLA는 10개를 보며, 우선순위는 다음과 같음
+① HLA 일치하는 sibling donor(형제자매)
+② 형제자매가 없으면 10/10 matched unrelated donor
+③ 10개가 다 맞지 않으면, 최대한 많이 match 되는 unrelated donor 선택
+HLA가 일치한 이후 추가로 고려할 인자
+- Donor 연령: 젊을수록 유리
+- CMV matching: CMV infection이 문제가 되므로
+- Sex matching
+- ABO matching: 맞지 않아도 이식은 가능하나, 맞으면 GVHD가 덜 생겨 유리
+5) HSCT overview
+26pf)
+- Radiation therapy와 chemotherapy로 질병 자체를 억제한 뒤 stem cell transplantation을 시행
+- 세포를 단순히 주입하는 것이 아니라, 이때 conditioning이라는 항암 치료를 함께 시행
+<Conditioning CTx을 하는 목적>
+To eradicate the hematologic malignancy
+남아 있는 hematologic malignant cell을 죽이기 위함.
+To provide sufficient immunosuppression to ensure engraftment and to prevent both rejection and GVHD
+환자에게 immunosuppression을 유도하여 주입한 세포가 잘 engraftment되고 rejection·GVHD가 생기지 않도록 함.
+To provide stem cell niches in the host bone marrow for the new stem cells
+주입된 stem cell이 자리 잡을 수 있는 공간을 만들어 줌.
+6) Principles of conditioning –1 26Pま☆
+1. Myelo-depletion which targets the host stem cells
+: busulfan, melphalan, BCNU, thiotepa, TBI (≥ 12 Gy)
+2. Lympho-depletion which targets the host lymphoid system
+: cyclophosphamide, fludarabine, etoposide, TBI (2-3 Gy)
+e.g. BuCy: Bu (myeloablative) + Cy (lymphodepletion)
+Conditioning depends on
+- Donor
+- Underlying disease
+- Co-morbidities, age, performance, organ functions…
+26초) 쭉 읽으셨습니다.
+26검) 읽으신 약제만 밑줄 표시했습니다.
+7) Principles of conditioning –2 26Pま☆
+Historically, all conditioning protocols were myeloablative (MAC) in nature
+- Consists of a single agent or combination of agents expected to destroy the hematopoietic cells in the bone marrow and result in profound pancytopenia : irreversible unless hematopoiesis is restored by infusion of hematopoietic stem cells
+- Total body irradiation (TBI) combination vs chemotherapy only
+- Examples: Cy/TBI, BuCy, FluBu4 (Bu ≥12mg/kg), BEAM
+- Associated with significant organ- and transplant-related toxicity
+→ thus, traditionally HSCT only indicated in young, fit patients
+26pf)
+고식적 conditioning은 모두 myeloablative(MAC)였음. 골수 내 hematopoietic stem cell이 모두 파괴되어 심각한 pancytopenia가 발생해 외부에서 stem cell을 주입하지 않으면 회복되지 않음.
+→ 이식 동반 필수.
+TBI + chemotherapy 병용, 또는 chemotherapy 단독으로 시행.
+Organ toxicity와 transplant-related toxicity가 커서 이를 견딜 수 있는 젊은 환자에게만 시행
+→ 이식 가능 대상이 제한적 (RIC/NMC 개발 배경)
+8) Principles of conditioning –3 26Pま☆
+* Emergence of less toxic and tolerable regimens
+NMC (non-MAC) : cause minimal cytopenia (but significant lymphopenia) and may not require stem cell support
+RIC (reduced intensity) : intermediate category of regimens that do not fit the definition of myeloablative or nonmyeloablative
+- Examples:
+NMC: Flu-TBI (TBI 2 Gy)
+RIC: FluMel, FluCy, FluBu2,3 (Bu 8-10 mg/kg)
+26pf)
+독성 때문에 덜 독하고 견딜 만한 regimen을 찾게 되어 NMC와 RIC가 개발됨.
+Cytopenia가 minimal하고 stem cell support가 필요하지 않을 수 있음.
+→ 그 결과 기존보다 더 많은 환자에게 이식이 가능해짐.
+26pf)
+(좌측 그래프)
+그래프의 빨간 선은 환자의 lymphocyte, 파란 선은 donor의 lymphocyte(면역 시스템)
+MAC : cell 주입 전에 환자의 면역세포를 모두 죽인 뒤 donor 것을 받아들임.
+NMC/RIC : chemotherapy로 어느 정도만 죽이고 주입 시점에는 환자 면역세포가 남아 있다가, 이후 서서히 사라지면서 donor의 면역 시스템이 활성화됨.
+(우측 그래프)
+Myeloablative 할수록, TBI intensity가 높을수록 toxicity 증가
+GVT(graft-versus-tumor): 이식된 면역 시스템이 tumor cell을 죽이는 효과
+Conditioning 강도가 약할수록 GVT 효과가 커짐.
+26초) 우측 위로 갈수록 고강도 치료로, 항암제 자체로 종양을 거의 다 죽여 GVT 의존도가 낮으나 독성이 크고 (ex. MAC), 좌측 아래로 갈수록 항암제가 약해 독성이 낮아 비교적 이식 가능 범위가 넓고, 대신 GVT 의존도가 높아집니다. (ex. RIC/NMC)
+Summary
+26pf)
+Intensive(MAC)는 TBI-based / chemo-only로, non-intensive는 RIC / NMC로 나뉨
+ATG(anti-thymocyte globulin)는 GVHD prophylaxis (예방) 목적으로 사용/ 대신 GVT 효과도 감소
+pf) 개별 약제와 용량까지 외울 필요는 없고, intensive와 non-intensive conditioning의 개념 차이만 알면 된다고 하셨습니다.
+Ⅱ. Allogeneic hematopoietic stem cell transplantation (alloSCT)
+1) MAC regimens
+26pf)
+- Allogeneic transplantation은 환자의 질병 상태를 완전히 없애야 하므로 MAC regimen을 사용하는 경우가 많음.
+TBI-based: cyclophosphamide + TBI (Cy/TBI)
+Chemotherapy only: busulfan + cyclophosphamide (Bu4/Cy), fludarabine + busulfan (Flu/Bu4)
+26검) 이런게 있다는 것만 알면 될 것 같다고 하셨습니다.
+2) TBI
+Advantages
+- No sparing of sanctuary sites (testis, brain)
+- No cross resistance
+- No alteration of dose
+- Dose homogeneity regardless of blood supply
+- Independent of hepatic & renal functions
+- No problems with excretion or detoxification
+- Ability to tailor the dose distribution by shielding or boosting sites
+26pf)
+- Whole body를 모두 irradiation 하므로 약제가 도달하지 못하는 sanctuary site 없이 전신에 작용.
+- Resistance가 생기지 않음
+- Dose의 alteration 없이 전체가 균일하게 조사되며, 혈류 공급과 무관하게 일정한 dose가 들어감.
+- Excretion이나 detoxification 과정에 영향을 받지 않음.
+Disadvantages
+- Potential late side effects (sterility, cataract, second malignancies, neurological toxicity.. )
+- Patient body contour irregularities causes adding of compensators
+26pf) Secondary malignancy, cataract 등의 late side effect가 발생할 수 있으며, 환자 체형에 따라 보정이 필요할 수 있음.
+<TBI>
+3) Toxicities of commonly used drugs for conditioning 26Pま
+26pf) 약제별 대표 부작용은 알아두는 것이 좋다고 강조하셨습니다.
+Busulfan → pulmonary toxicity
+Cyclophosphamide → hemorrhagic cystitis
+Cytarabine → cerebellar toxicity
+Cisplatin → renal impairment
+Melphalan → mucositis
+4) BuCy vs TBI-based regimens
+26pf)
+BuCy(chemotherapy only)와 Cy/TBI(TBI-based) 중 어느 쪽이 나은지를 비교한 데이터
+ALL: Cy/TBI가 overall survival에서 확실히 우월 → TBI를 함께 시행하는 것이 좋음.
+AML: 연구마다 결과가 엇갈려 큰 차이가 없어 보임 → 아직 consensus가 이루어지지 않았으며 TBI와 chemotherapy only가 거의 비슷
+5) Non-myeloblative/ Reduced intensity
+26pf) RIC와 NMC에 해당하는 regimen들이 이런 것들이 있다는 정도만 알면 된다고 하셨습니다.
+Ⅲ. Preparative conditioning for autologous stem cell transplantations (autoSCT)
+1) AutoSCT: it’s a slightly different story
+In autologous SCT setting, the preparative regimen is used to treat the underlying disease is referred as conditioning!
+→ MAC in nature
+26pf)
+AutoSCT의 conditioning regimen은 underlying disease를 치료하는 것 자체가 목적 → 그래서 MAC의 성격을 가짐.
+대표적 적응증은 multiple myeloma와 lymphoma.
+26pf)
+- Allogeneic은 MAC regimen을 쓰므로 과거(~2006)에는 20세 미만, 20~40세 등 젊은 연령이 주를 이루었고 60세 이상은 적었음.
+- 이후(2007~2011)에는 고령에서도 allogeneic transplantation을 시행하게 됨.
+- Autologous는 훨씬 더 많은 환자에서 시행되고 있음.
+26pf)
+자가 이식은 자기 골수를 그대로 받는데 그 골수 안에 병이 있으므로, 비교적 강한 고용량 항암 치료를 시행하여 암세포를 죽인 뒤 조혈모세포를 이식함. 주입된 조혈모세포가 새로 자란 골수 세포가 됨.
+2) Conditioning regimen for lymphomas – 1
+No clearly superior regimen compared to BEAM regimen
+No prospective comparative data, and limited pooled comparative analyses
+- Variable disease status
+- Variable induction, salvage and stem cell mobilization
+- Variable stem cell sources
+26pf)
+BEAM이 OS 76개월, RFS 56개월로 가장 좋으며, 그다음이 BuCy(OS 65개월, RFS 48개월) 정도
+다만 study 자체의 수가 많지 않고 pooled analysis가 어려워 해석에 제한이 있음.
+- Disease status, induction regimen, salvage chemotherapy 시행 여부, stem cell mobilization 약제, stem cell source가 모두 달라 객관적 비교가 어려움
+CNS 침범을 고려하는 경우 thiotepa를 추가한 ThioBuCy를 conditioning으로 사용하기도 함.
+3) Conditioning regimen for lymphomas – 2
+Problems with current regimens
+- BCNU supply limited in Korea → ThioBuCy
+- TBI conditioning : only available in some centers, increased risk of secondary AML/MDS, increase risk of pulmonary toxicity with previous hx of RT
+- Cyclophosphamide : cardiac toxicity in NHL patients previously treated with anthracyclines
+- Multiple alkylating agents: liver and long term toxicity
+Information on the utility of RIC is slowly evolving
+26pf) 현재 regimen들의 문제점
+BCNU: 국내 공급이 제한되어 ThioBuCy로 대체
+TBI conditioning : secondary AML/MDS 위험 증가, 이전 방사선 치료력이 있으면 pulmonary toxicity 위험 증가. 시행 가능한 센터가 대형 병원으로 제한됨
+Cyclophosphamide: 이전에 anthracycline 치료를 받은 환자에서 cardiac toxicity 유발
+Alkylating agent: liver toxicity
+-> 이러한 독성 문제로 RIC의 필요성이 대두
+4) Conditioning regimen for multiple myeloma – 1
+Almost universal use of high dose melphalan (200 mg/m2)
+- Known anti-myeloma activity
+- Steep dose response curve
+- Limited extra medullary toxicity
+- Extensive experience with older and debilitated myeloma patients
+26pf) Melphalan을 사용하는 이유
+Anti-myeloma activity가 있음 (고령 환자에서 VMP = 벨케이드 + melphalan + prednisone으로도 사용)
+Dose response curve가 가팔라 반응이 빠름.
+Extramedullary toxicity가 적어 myeloma 환자가 대개 잘 견딤.
+5) Conditioning regimen for multiple myeloma – 2
+Dose of melphalan
+26pf)
+용량별로 OS(생존, 개월)와 CR(완전관해)을 비교한 결과 200 mg/m²에서 overall survival이 가장 좋아 이 용량을 사용.
+220 mg/m²는 grade 4 mucositis, delayed platelet recovery, cardiac arrhythmia 등 독성이 증가해 치료는 더 잘되나 오히려 OS는 감소함.
+Ⅳ. Mobilization
+1) Consideration for mobilization
+Reliable: can collect sufficient number of cells 충분한 세포 수를 얻을 수 있을 것
+Predictable: able to predict day of collection Collection 날짜를 예측할 수 있을 것
+Low failure rate and limited toxicity
+Cost effective
+실패율이 낮고, Toxicity가 적고 cost-effective할 것
+Low tumor contamination Tumor cell contamination이 없을 것
+2) CD34+ cells are heterogeneous
+26pf)
+CD34가 hematopoietic stem cell의 marker이며, CD38·CD133·HLA-DR 등 여러 marker 조합이 존재
+- 이 중 CD34+ / CD38−가 가장 primitive stem cell이며, 이 세포를 주입.
+3) Cell dose
+26pf) NHL, multiple myeloma 환자에서 CD34 cell 주입량에 따른 12개월 생존율을 비교
+NHL은 주입량이 많을수록 생존율이 높아짐 (56% → 81% → 83%)
+Multiple myeloma는 주입량에 따른 차이가 뚜렷하지 않음
+Generally accepted
+(1) ≥2 ensures a threshold for neutrophil engraftment
+(2) 5 ensures a threshold for platelet engraftment
+(3) >5 may be associated with improved outcome, but unclear on faster engraftment
+≥2 × 10⁶/kg: neutrophil engraftment의 최소 기준
+≥5 × 10⁶/kg: platelet engraftment의 기준이며, outcome 개선에도 이 이상이 권장됨.
+4) Mobilization
+Chemo-mobilization
+- Integrates collection into disease management
+- Improves CD34 yield
+- Pitfall: complications and cannot predict date of collection
+- Cyclophosphamide, etoposide, cytarabine
+- Integrates collection into disease management
+- Improves CD34 yield
+- Pitfall: complications and cannot predict date of collection
+- Cyclophosphamide, etoposide, cytarabine
+26pf) Chemotherapy를 통해 환자의 disease를 control 하면서 동시에 CD34 stem cell을 더 증식시킬 수 있음.
+단점: chemotherapy로 인한 complication이 생길 수 있고, CD34 세포가 언제 활성화될지 예측하기 어려워 collection 날짜를 정할 수 없음.
+Growth factor mobilization
+- Simple, efficient and can schedule
+- G-CSF, plerixafor(모조빌)
+26pf) G-CSF만 투여하면 되므로 simple하며, CD34 수확량이 부족하면 plerixafor(Mozobil)를 사용할 수도 있음. 대신 chemotherapy처럼 disease control은 불가능하고, 비교적 CD34 수확량이 적음.
+5) 동종이식 스케줄 예시
+26pf) Multiple myeloma 환자에서 autologous SCT를 시행하는 실제 경과
+Conditioning chemotherapy 시행 → 조혈모세포 주입(D0)
+이후 백혈구가 떨어지기 시작하여 다음 주에는 거의 없는 시기를 거침
+회복 후 골수 검사에서 생착이 확인되면 퇴원. 대개 한 달 정도 소요
+6) 합병증
+골수억제에 의한 합병증
+- 감염, 출혈
+26pf) Thrombocytopenia로 출혈, neutropenia로 감염 발생
+고용량항암 치료의 부작용
+- 정맥폐쇄질환, 구내염, 설사
+장기적 면역학적 부작용
+- 이식편대 숙주반응
+26pf) GVHD로 skin rash, 간에서 bilirubin 상승 등이 발생
+26pf) 시기에 따라 흔히 발생하는 합병증이 다름
+초기(~Day 30): 면역세포, 특히 T cell이 모두 죽어 감염에 취약
+→ viral infection, 진균, coagulase-negative staphylococcus
+- Chemotherapy에 의한 mucositis, 골수 기능 저하로 neutropenia / thrombocytopenia
+- Day 30 전후로 acute GVHD 발생
+후기: varicella zoster 같은 viral infection, CMV, encapsulated bacteria
+- Chronic GVHD
+7) aGVHD vs Rejection
+aGVHD results from complex interaction between donor T cells and host tissues in an inflammatory milieu.
+1) tissue damage in the recipient by the conditioning regimen
+2) donor T-cell activation and clonal expansion
+3) Target Cell Apoptosis
+1’st treatment : steroid
+26pf)
+aGVHD (조혈모세포이식)
+Conditioning regimen → tissue damage 발생
+환자(host)의 APC, macrophage, NK cell, neutrophil이 activation
+-> 이들이 donor T cell을 activation 시킴
+Activation된 donor T cell이 환자의 end organ damage 유발
+- GI tract → 설명되지 않는 지속적 설사
+- Liver → 간 수치·bilirubin 상승
+- Skin → rash, 각질 탈락
+- Lung → 호흡 곤란
+첫 번째 치료는 steroid
+Rejection (장기이식)
+APC가 activation → 수혜자의 T cell을 activation
+수혜자 T cell이 이식된 장기를 항원으로 인식하여 직접 공격하거나, cytokine을 분비해 다시 면역세포를 활성화시켜 장기 손상
+즉 공격 주체가 donor T cell(GVHD)이냐 수혜자 T cell(rejection)이냐가 가장 큰 차이
+8) 정맥폐쇄질환
+- 이식 이후 30일 이내에 특별한 징후 없이 발생 가능
+- 뚜렷한 원인 없이 체중증가, 복수, 황달 등이 발생 시 의심.
+- 고용량의 전처치 항암요법에 의해 간에 분포하는 정맥에 혈전으로 인한 조직손상이 원인
+- 예방요법 – LMWH 투여
+- 치료 – supportive care (fluid restriction, diuretics….), defibrotide ま
+26pf) 치료에 특별한 방법이 없고 supportive care만 가능하므로, 예방이 중요
+마지막에 짚어주신 학습 방향입니다.
+26Pま
+조혈모세포이식
+개념 자체가 어려우니 세부까지 파지 말고 큰 흐름만 보라고 하셨습니다. 앞서 개별 슬라이드에서도 "약제까지는 다 알 필요 없다", "intensive와 non-intensive의 개념 차이만 알면 된다", "RIC/NMC regimen은 이런 것들이 있다는 정도만"으로 반복해서 범위를 좁히셨습니다.
+다발성 골수종 (MM)
+여기가 중심입니다. 고령 환자가 많아 실제로 자주 접하게 되는 질환이라고 하셨습니다. 네 가지를 짚으셨습니다.
+어떤 질환인가 (plasma cell의 malignant proliferation, M protein 생성)
+진단은 어떻게 하는가 (SPEP → IFE, FLC, 골수검사, 영상, CRAB과 myeloma defining event)
+증상이 무엇인가 (CRAB, infection, hyperviscosity, neurologic symptom)
+각 증상별 치료는 무엇인가 (supportive care 파트 전체)
+출제 형태
+요즘은 모두 case로 나오므로, 환자 증례를 보고 어떤 질환인지 진단할 수 있어야 한다고 하셨습니다. 다음 시간 lymphoma도 마찬가지입니다.
+정리하면 이식은 흐름만, MM은 정의·진단·증상·증상별 치료를 케이스 진단이 가능한 수준까지 보라는 것입니다.
+<기출 문제> - 이희정p는 출제하신 적 없습니다!
+2025 – 박상곤p 기출문제
+09
+다발성 골수종에서 즉각적인 치료가 필요한 상황이 아닌 것은?
+① 두개골 x-ray 상에서 발견된 osteolytic 병변
+② BUN/Cr 56/4.9mg/dL로 갑자기 상승한 creatine
+③ Hgb 7.0 g/dL로 심한 빈혈
+④ 면역 저하로 인한 폐렴으로 염증수치 상승
+⑤ 기면으로 시행한 검사상 칼슘수치 상승
+답 : ① ④
+증상이 없는 다발성 골수종은 치료의 적응증이 아닙니다. 다발성 골수종의 다양한 증상을 알고 있어야 합니다. MM의 대표적인 증상 CRAB : hyperCalcemia, Renal failure, Anemia, Bone lesion(pain)이 있어야 symptomatic MM이며, 이 증상이 없다면 치료의 적응증이 아니라고 교수님께서 수업 시간에 말씀하셨습니다.
+이를 염두에 두고 문제를 푼다면 4번이 CRAB에 해당하지 않는 증상인 ‘감염취약성’이라 4번이랑 헷갈리실 수 있겠지만. 문제에서는 즉각적인 치료가 필요한 상황을 묻고 있습니다. 1번 x-ray에서 발견된 osteolytic 병변은 반드시 즉각적인 치료가 필요한 응급 상황은 아닙니다. 골절 위험이 높거나 통증이 심한 경우 등에는 치료가 필요하지만, 발견 즉시 응급 치료를 요하는 경우는 드뭅니다.
+‘즉각적인 치료’라는 어휘가 굳이 들어가 있고, 감염취약성 또한 다발성 골수종의 증상이니 1번이 가장 적절한 선지 인 것 같습니다.
+26초) 올해 교수님이 myeloma defining event(CRAB 등)가 있으면 치료를 시작하고, 없으면 asymptomatic이므로 경과관찰만 한다고 강조하셨습니다. 따라서 이 문제는 “즉각적인”이라는 단어에 포커싱 할 것이 아니라, MM을 define하는 CRAB을 그대로 물어본 문제로 보는 것이 더 적절해 보입니다.
+⑤가 C(hypercalcemia), ②가 R(renal failure), ③이 A(anemia), ①이 B(bone lesion)에 해당합니다. 폐렴에 의한 염증수치 상승은 MM 환자에서 흔한 합병증이기는 하나 CRAB에 포함되지 않아 MM 치료 개시의 근거가 되지 않으므로, ④가 답입니다.
+① 가장 흔한 증상인 Bone lesion에 해당
+② Renal failiure에 해당 ; (BUN정상범위는 7~20mg/dL, Cr정상범위는 0.6~1.2mg/dL). tubular damage가 발생하면 사구체에서 크레아틴을 잘 여과하지 못하지 못해 수치가 상승할 수 있습니다.
+③ Anemia에 해당
+⑤ Hypercalcemia에 해당
+④ susceptibility to infection(CRAB에는 해당X)
+Ⅲ. Multiple myeloma(MM) 20ま
+1. Definition
+- a malignant proliferation of plasma cells derived from a single clone.
+- transformed plasma cell의 one clone이 bone marrow 내에서 proliferation 하는 malignant disease
+- 골수의 normal function이 소실되고 adjacent bone으로 invasion 하여 여러 증상을 나타냄
+증상이 있어야 하는 것을 강조!
+증상이 없다면 nonsymptomatic MM으로, 치료 X, 그런 의미에서 symptomatic myeloma 라고도 함
+2. 특징 ★25Pま (CRAB)
+① organ dysfunction and symptom of bone pain or fracture : myeloma cell이 bone에 달라붙어 bone destruction
+② renal failure : 너무 많은 light chain이 kidney로 secretion되면 renal failure가 쉽게 발생
+bone의 파괴로 인해 고칼슘혈증이 나타나면서 renal failure가 같이 오게 됨
+③ susceptibility to infection : Ig가 하나만 너무 증가해 막상 필요한 항체생성은 저조(hypo)
+④ anemia : plasma cell이 늘어나면서 동시에 BM을 침범하게 되고, BM 안에서 plasma cell이 증식.
+그 결과 BM에서 조혈작용이 감소되어 anemia가 생김
+⑤ hypercalcemia : 골 흡수로 혈청 칼슘 상승
+⑥ occasionally clotting abnormality : 혈액 응고기능에 영향을 줌
+여러 Ig때문
+⑦ neurogic symptoms : amyloid등에 의해
+⑧ vascular manifestation of hyperviscosity : M-protein이 너무 많아지기 때문에 leukemia의 hyperleukocytosis에서 혈액의 점도가 올라가는 것처럼 hyperviscosity 발생
+★ CRAB(25Pま)
+: hyperCalcemia, Renal failure, Anemia, Bone lesion(pain)
+- 위의 4가지 증상이 있어야 (symptomatic) MM이라고 할 수 있음
+- CRAB이 없으면 치료하지 않는다!
+3. Etiology
+→ Unknown (모른다 하고 넘어가심)
+- Exposure to radiation of nuclear warhead in World War II after 20 year latency
+- More common : farmers, wood workers, leather workers, exposed petroleum products
+- Hyperdiploidy, 13q14 deletions, translocations t(11;14)(q13;q32), t(4;14)(p16;q32), and t(14;16) and 17p13 deletions -> However no common molecular pathogenetic pathway has yet emerged.
+- The neoplastic event in myeloma may involve cells earlier in B cell differentiation than the plasma cell
+- Interleukin (IL)-6 may play a role in driving myeloma cell proliferation
+4. BM finding 22Pま
+- The cells bear characteristic morphologic features of plasma cells, round or oval cells with an eccentric nucleus composed of coarsely clumped chromatin, a densely basophilic cytoplasm, and a perinuclear clear zone containing the Golgi apparatus
+염색질이 풍부하며 푸른색이고 상대적으로 큰 핵이 한쪽을 쏠려있는 사진→ plasma cell의 특징적 소견!
+- Binucleated and multinucleated malignant plasma cells can be seen
+25검안) MM을 나타나는 3가지 ① 조직 사진에 blue (동그랗고 파랗다) ② skull에 구멍 ③ electrophoresis (-> 잘 나오지 않아서 나오면 MM)
+5. Clinical manifestation ★25Pま
+Bone lesion, osteoporosis, pathologic fracture, hypercalcemia
+- Tumor expansion
+- Production of osteoclast activating factor, osteoblast inhibitory factor
+Tumor expansion, Production of osteoclast activating factor, osteoblast inhibitory factor로 인해 bone 안에서 조골세포의 영향보다 파골세포의 영향이 커지면서 osteolytic한 변화가 생기게 된다. 그 결과 peripheral blood로 칼슘이 방출되어 hypercalcemia
+Renal failure
+- Hypercalcemia
+- Light chain deposition
+Hypercalcemia, Light chain deposition가 tubule에 영향을 줘 renal failure 발생
+EPO를 생성하지 못해 anemia로도 이어짐
+Anemia
+- Normocytic and normochromic
+- Replacement of normal marrow by expanding tumor cells
+tumor cell이 BM 차지해 골수 기능의 부전으로 인해 anemia가 발생
+신장 기능이 떨어지면서 anemia가 발생
+Recurrent infection
+- Hypogammaglobulinemia
+Infection에 매우 취약해지기 때문에 감염이 자주 발생함
+Neurologic symptoms
+- Hyperviscosity
+M protein(특히 IgM 같은 heavy chain)이 혈액 내 많아지면 혈액 내 점도가 올라가면 Neurologyic symptom 유발
+Bleeding/Clotting disorder
+6. Symptom at diagnosis
+Bone pain, fractures, osteolytic lesions – 58%
+Fatigue – 32%
+Weight loss – 24%
+Paresthesia – 5%
+Asymptomatic – 11%
+처음 나온 형태의 문제였지만 출제하시겠다고 했던 피마에서 그대로 나온 문제였습니다. M-protein이 나타나지 않는 질환은 AML입니다.
+2) M-protein이 나타나는 질병 ★25Pま : plasma cell이 많이 자라는 경우
+(M-protein이 나타나지 않는 질환은? 문제출제)
+① MGUS
+② MM(Multiple myeloma)
+③ Primary amyloidosis : amyloid를 만드는 세포에서도 kappa나 lambda-chain을 방출함
+(light chain disease에 속함)
+④ Waldenstom's macroglobulinemia : Lymphoma의 일종으로 lymphoma에서 plasma cell로 나가는
+직전에 암으로 바뀐 것. Plasma cell로 거의 넘어가는 과정의 세포가 바뀐 것이므로 lymphadenopathy도 생기고, M-protein도 생김
+⑤ Other lymphoproliferative disorder(CLL, SLL) : 다양한 lymphoid cell 중 (M-protein) plasma cell이 나올 수도 있음
+⑥ rarely free hemoglobin-haptoglobin complexes from hemolysis large amount
+of transferrin in iron deficiency anemia presence of fibrinogen 때도 보인다.
+질환별 M-protein 유무를 묻는 문제는 처음 출제되었습니다.
+7) Staging of MM 王ま 23ま ★25ま
+International Staging System (ISS)
+Staging은 Serum β2-microglobulin과 serum albumin level로 결정
+① Stage I
+Serum β2-microglobulin <3.5mg/L, serum albumin ≥3.5g/dL
+② Stage II
+Serum β2-microglobulin, <3.5mg/L plus serum albumin <3.5g/dL
+Serum β2-microglobulin 3.5-5.5 mg/L regardless of serum albumin level
+③ Stage III
+Serum β2-microglobulin ≥5.5 mg/L
+[표 설명]
+International staging system을 따름 : β₂M 와 albumin 수치로 판단! 기준은 각각 3.5, 5.5
+- MM staging 에 사용되는 두 가지 요소 : β₂-microglobulin과 알부민
+- Ⅰ, Ⅱ, Ⅲ로 stage를 각 수치를 보고 구분할 수 있어야 함!
+(하나가3.5보다 낮고 하나는 높으면 stage I, β₂-M이 5.5보다 높으면 stage 3, 나머지 stage 2)
+- single most powerful predictor of survival는 β₂M
+2) 요즘에는 FISH를 통해 Standard risk와 high risk를 나누려는 경항 있긴 함
+- 표의 내용을 다 외울 필요는 없지만 genetic mutation에 따라 risk를 분류한다는 사실을 보여주심
+-MM- serum protein상승->알부민 감소
+-낼 수 있는문제들 - stage 몇인지
+- stage 기준은 얼마인지
+-가장 powerful predictor of survival은?
+61. 68세 남자환자로 빈혈을 주소로 내원하였다. 평소 조금 피곤한 것 이외에는 일상생활에는 특이한 점이 없었고 최근 6개월간 체중이 60kg에서 10kg이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 9.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 22/1.5mg/dL, Serum albumin은 3.6g/dL, SERUM B2-microglobulin은 2.3 mg/dL serum LDH 480이었다. 복부 및 흉부 CT상 특이소견 없었다. 골수검사소견은 다음과 같다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : ①
+-15년도
+62. 67세 여자 환자로 다발성 골수종 진단을 받았다. 혈색소 8.2g/dL WBC 5400/mm3 platelet 164000/mm3 BUN/Cr 21/1.7mg/dL Serum albumin 3.2g/dL serum B2-microglobulin 4.2mg/dL였다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING은?
+① 1기 ② 2기 ③ 3기 ④ 4기 ⑤ 5기
+[정답] : 2
+-14년도
+79. 77세 여자 환자로 다발성 골수종 진단 받았다. 최근 6개월간 체중이 60kg에서 10kg 이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL , 백혈구 5600/mm³ , 혈소판 146,00/mm³ , BUN/Cr은 21/1.7mg/dL , serum albumin은 3.2g/dL , SERUM B2-microglobulin은 7.0mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : 3
+65
+64세 남자 다발성골수종 환자가 항암치료 중단 후 외래 정기적 관찰 중 갑자기 발생된 배뇨장애 및 하지 감각이상을 주소로 내원하였다. mri 시행하였고 L4 LESION에 이전에 없던 척수 압박종괴가 관찰되었다. 현재 시행할 수 있는 가장 적절한 치료는?
+① a-blocker를 쓰면서 배뇨기능 호전을 기다린다.
+② high dose steroid 사용한다.
+③ biphosphonate 등을 사용해 calcium 수치를 낮추는 것이 우선이다.
+④ plasmapheresis를 시행하여 신경학적 증상을 호전시킨다.
+⑤ 현재 심각한 위험은 아니므로 경과 관찰한다.
+답: ②
+문제에서 다발성골수종임이 제시되었고, 배뇨장애 및 하지 감각이상, 척수 압박종괴를 나타내는 상황입니다. High dose steroid를 써서 염증과 부종을 가라앉히고 증상을 완화시켜야 합니다.
+오답 풀이
+①척수 압박이 가장 문제되는 상황이므로 a-blocker(방광 기능 개선)로 해결할 수 없습니다.
+③고칼슘혈증(hypercalcemia) 치료에 사용되는 약물입니다.
+다발성골수종 환자에게서 척수 압박은 척추에 발생한 형질세포종(plasmacytoma)이 척수를 직접 압박하여 발생할 수 있습니다.
+④plasmapheresis는 MM의 합병증 중 하나인 Hyperviscosity Syndrome에 사용한다고 합니다.
+⑤척수를 압박하면 하지 마비를 일으키기도 하기 때문에 치료해야 합니다.
+이때까지 척수 압박종괴의 치료에 대해 물어본 문제는 없었지만, 25Pま였기 때문에 고르는 데 어려움은 없었습니다.
+1) Bone involvement 王ま22Pま
+① Symptom
+- Bone pain (70%) Most common symptom
+: Back, Rib에 생김, 움직임에 악화되고 밤에 덜하다(전이성 암은 밤에 심해짐).
+라고 말씀하셨지만, 어느때 심해진다는 것 보다 bone pain 자체가 중요한 거라 하심.
+bone이 깨져서 아픈건 밤이든 낮이든 상관없다
+- Pathological fracture : persistent localized pain 25검) →osteoporosis와 구분이 어렵
+- Lytic bone lesion : skull x-ray상 갉아먹은 듯한 punched out 소견
+- Cord compression (oncologic emergency) : 원인에 따라 수술/방사선/Chemotherapy
+하지 motor 마비, sensory 떨어짐, cauda equina syndrome (배변 배뇨에 대한 느낌이 없음), 항문 괄약근 tone 감소 → 응급
+- Osteoporosis 유발함
+- Hypercalcemia : bisphosphonate로 치료
+- The bony lysis results in substantial mobilization of calcium from bone, and serious acute and chronic complications of hypercalcemia may dominate the clinical picture
+王ま 22Pま, 21ま, 23ま 25Pま
+- The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma.
+- The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+특징적인 소견이기 때문에 시험에 잘 나옴 !
+두개골에 구멍 뚫린 사진과 골수 형질세포 사진이 같이 나오면 무조건 MM!
+----------------------------------------------------------------------------------------------------------
+(5) Spinal cord compression : oncologic emergency ★25Pま
+osteolytic 작용으로 인해 뼈가 약해지고, compression fracture가 생겨 spinal cord를 누르는 경우
+- 원인이 MM이나 lymphoma일 경우 치료 : High dose steroid & emergency radiation ま
+(oncolgy의 경우에는 RT보다는 emergency OP를 해야함)
+- Emergency myelography 또는 radiation for palliation 대상이 되는 경우
+① Neurologic symptoms in lower extremity
+② Severe localized back pain
+③ problem bowel & bladder control
+전기영동과 bone lesion을 통해 MM을 알 수 있습니다.
+★CRAB : hypercalcemia, renal failure, anemia, bone lesion(pain)
+⓵ CRAB가 있으므로 symptomatic multiple myeloma로 진단된다.
+⓶ 주요 증상이며 치료의 적응증에 해당하는 것은 CRAB입니다.
+⓷ 보이는 두개골의 Osteolytic bone lesion 병변의 기전은 tumor cell의 expansion이다.
+⓸ 병기는 3기입니다.
+⓹ 발생하는 신부전의 원인은 대개 glomerulus가 아닌 tubular damage가 파괴되는 기전이다
+이번에도 과거 기출 문제들과 Pま에서 나왔습니다. 특히 ⓷은 시험 출제 징조 이야기 하신 보기입니다.
+3, 5번 선지가 올해 바뀌었는데 올해 설명대로면 3번은 tumor cell의 cytokine 분비에 의해 osteolytic lesion이 생기므로 tumor cell의 뼈 파괴라는 말도 맞는 말 같고 5번의 경우 올해 glomerulus에 amyloid가 축적되어 renal failure가 온다는 언급이 있으므로 틀린 말 같습니다.
+25검안) 답은 5번인 것 같습니다 MM의 renal failure의 경우 대개 glomerulus는 정상이고 tubular damage가 주를 이룹니다. 그리고 osteolytic bone lesion은 proliferation of tumor cell과 osteoclast osteoblast의 imbalance로부터 초래됩니다.
+1) Bone involvement 王ま22Pま23Pま
+① Symptom
+- Bone pain (70%) Most common symptom
+: Back, Rib에 생김, 움직임에 악화되고 밤에 더하다(전이성 암은 밤에 심해짐).
+- Pathological fracture : persistent localized pain
+- Lytic bone lesion : skull x-ray상 갉아먹은 듯한 punched out 소견
+- Cord compression (oncologic emergency) : 원인에 따라 수술/방사선/Chemotherapy
+하지 motor 마비, sensory 떨어짐, cauda equina syndrome (배변 배뇨에 대한 느낌이 없음), 항문 괄약근 tone 감소 → 응급
+- Osteoporosis 유발함
+- Hypercalcemia : bisphosphonate로 치료
+- The bony lysis results in substantial mobilization of calcium from bone, and serious acute and chronic complications of hypercalcemia may dominate the clinical picture
+王ま 22Pま, 21ま22ま23Pま(23검: 사진 특히나 강조하심)
+- The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma.
+- The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+② Osteolytic bone lesions 기전 ★
+-osteolytic lesion은 osteoblastic lesion이 아니어서 뼈스캔 같은 방법은 진단적 가치가 없고 20ま,
+X-ray나 CT로 진단한다고 한다.
+-tumor cell에서 나오는 cytokine 때문에 osteolytic lesion이 생기는구나 정도만 이해.
+Proliferation of tumor cell(tumor expansion) 21ま
+Production of osteoclast activation factors(OAFs) by the myeloma cells
+Mediated by cytokines(IL-1, lymphotoxin, VEGF, receptor activator of NF-kB[RANK] ligand, macrophage inhibitory factor[MIP]-1α, tumor necrosis factor (TNF))
+Stops following administration of glucorcorticoids or IFN-γ
+- myeloma cell에 의한 osteoclast activation factors(OAFs)의 생산으로 인해
+-> IL-1, TNF 등이 생산되어 생긴다! 정도만 알면 된답니다.
+: MM에서 bone lesion을 보기 위해 Bone scan은 하는 것은 틀림. 20ま22Pま
+대부분 일반적인 X-ray, CT, MRI가 가장 좋은 진단 방법
+제일 많이 찍는 곳은 skull, spine. 목적은 compression fracture 확인.
+3) Renal failure (25%) ★
+① 원인
+Hypercalcemia: m/c원인! bone lesion 때문이죠 - EP, IF해야함
+Glomerular에 amyloid 가 축적 : MM은 secondary로 amyloid를 생성하는데 이것이 축적됨
+Hyperuricemia
+Recurrent infection
+Frequent use of NSAIDs for pain control
+Use of iodinated contrast dye for imaging
+Bisphosphonate use
+Occasional infiltration of the kidney by myeloma cells
+② 임상양상 ★
+대개 glomerulus 는 정상 (ie. Very little albumin in urine)
+Acute and chronic renal failure (ARF : if they become dehydrated)
+Tubular damage associated with the excretion of light chains is almost always present
+Acidification and concentration defect
+Adult Fanconi syndrome (a type 2 proximal RTA)
+Earliest manifestation of tubular damage with loss of Glu.
+AA and acidifying and concentration defects
+Decreased anion gap (pseudohyponatremia)
+Because M component is cationic resulting in retention of chloride
+-> acidosis 유발, electrolyte imbalance
+Proteinuria is not accompanied by hypertension and the protein is nearly all light chains
+Myeloma가 치료된 후에 kidney가 정상화되는 경우가 많다.
+glomerulus는 정상이고 tubular damage가 발생한다는 것을 기억하자!
+- RF는 hypercalcemia와 immunoglobulin이 과도하게 축적돼서 발생.
+7) Staging of MM ★ 王ま 20ま앞에서 했던 내용
+International Staging System (ISS)
+Staging은 Serum β2-microglobulin과 serum albumin level로 결정
+① Stage I
+Serum β2-microglobulin <3.5mg/L, serum albumin ≥3.5g/dL
+② Stage II
+Serum β2-microglobulin, <3.5mg/L plus serum albumin <3.5g/dL
+Serum β2-microglobulin 3.5-5.5 mg/L regardless of serum albumin level
+③ Stage III
+Serum β2-microglobulin ≥5.5 mg/L
+Revised ISS에서는 karyotype이나 FISH를 통해 확인된 염색체 abnormality가 standard risk인지 high risk인지에 따라서 달라진다. 혈청 내 LDH level도 중요하다.
+1) International staging system을 따름 : β₂M 와 albumin 수치로 stage 결정! 기준은 각각 3.5, 5.5
+- MM 환자 : serum protein 증가 → albumin의 생성이 감소(반비례) ∴ 예후와 관련 있음
+- 두 가지 기준 중 더 powerful한 indicator는 β₂-microglobulin 21ま
+★ 교수님이 집어주신 예상문제!!!
+- single most powerful predictor of survival는 β₂M
+international staging system의 기준이 되는 것은? β₂M 와 albumin
+Ⅰ, Ⅱ, Ⅲ로 stage를 각 수치를 보고 구분할 수 있어야 함! stage가 높을수록 예후가 안 좋다.
+(ex : β₂-microglobulin 이 6이다! → stage Ⅲ)
+2) 요즘에는 FISH를 통해 Standard risk와 high risk를 나누려는 경항 있긴 함
+22, 21년도 선지까지 그대로 출제
+① alkylating agent인 melphalan을 induction단계에는 사용하면 안 된다는 말이 있습니다. 올해는 이식 전처치 단계에서는 melphalan을 사용한다는 말이 있어 애매하긴 하지만 박상곤 교수님 문제를 그대로 낸 문제라서 과거 해설을 따라가는 게 맞을 것 같습니다.
+② 맞는 말입니다. 자가조혈모세포이식은 골수 세포가 거의 없어질 정도로 빡센 항암 치료를 하다가 환자가 죽을 수도 있기 때문에 미리 자기 조혈모세포를 빼뒀다가 다시 넣어주는 방법입니다.
+③ GVHD는 이식한 세포가 숙주를 공격하는 질환입니다. 자기 세포를 이식 했는데 숙주를 공격할 리는 없겠죠?
+④ 맞는 말입니다. 타인조혈모이식은 자가 이식때와 마찬가지로 고용량 항암치료를 할 수 있는 것과 더불어 이식된 타인의 세포가 수혜자의 암세포를 공격해 증식을 막는 graft versus tumor effect까지 있습니다.
+⑤ 맞는 말입니다. HLA 유전자가 다를수록 이식거부반응이 강해지는데 부모 자식간의 경우 염색체 1개 씩을 물려 받으므로 염색체의 절반이 같고, 형제의 경우 25%의 확률로 다 같거나 50% 확률로 염색체 1개가 같습니다. (임용 교수님 면역학 시간에 배우는 내용이기도 합니다.)
+5) Initial standard treatment is dependent on whether or not the patient is candidate for autologous stem cell transplant
+Patient who are candidate for transplantation : Alkylating agent such as melphalan should be avoided since they damage stem cells 21ま22Pま22ま23Pま
+골수이식을 하는 환자에게 melphalan을 사용하면 안 되는데, 이식을 위한 전저치 단계에서는 melphalan을 사용한다. 23Pま (강의 중 실습생들이 자주 물어보는 질문이라며 2번이나 언급)
+이식 적합 환자의 경우 induction 시 melphalan 사용 X, conditioning에서는 melphalan 사용한다는 의미 같습니다.
+[ Stem cell transplantation ]
+I. Overview
+골수이식은 헌혈하듯이 할 수 있어서 예전보다 접근성이 좋다. 골수이식을 하게 되면 공여자의 혈액형으로 바뀐다.
+서론
+Q. 골수검사는 몸의 어디에서 시행하는가?
+A. 뼈가 크고 skin이 얇은 곳에서 행해진다. 소아는 sternum, 성인은 iliac bone(엉덩이 뒤편)
+실제로 초창기의 골수이식은 여기서 뽑아서 bone particle 및 섬유소, 지방질 등 을 걸러내고 남은 것만
+주입하는 식으로 진행됨. 요즘은 조혈모세포이식으로 이름이 바뀜. 뒤에서 다시 설명
+cf) Spinal cord tapping과는 행해지는 곳이 다르다. 헷갈리지 말 것!
+1. Introduction to blood cancers
+항암이나 특정한 치료를 통해 완치할 수 있는 질병이 몇 개 안되는데 그중 하나가 혈액암
+-> 완치를 유도하는 유일한 방법은
+조혈모세포 이식
+2. How HSCT is different from other transplants 王ま
+- 장기이식 : 고형장기는 이식받으면 나의 면역체계가 이식받은 장기를 공격. 면역 억제제를 평생 복용해야함.
+- 조혈모세포이식 : 골수이식은 다른 사람의 골수세포가 들어오면 그 골수세포가 내 몸의 다른 부분을 공격
+① To replace an abnormal but not malignant marrow that has been purposefully destroyed with either radiation or chemotherapy
+골수에 병이 있는 환자에서 골수를 다른 사람의 것으로 교환을 통해 완치를 시킨다.
+Leukemia는 BM에 생기는 병인데, 방사선이나 화학요법 통해 BM을 싹 없애면 cancer가 다 죽지만
+그 후에 혈구세포를 만들지 못하므로 aplastic anemia가 생김, 그러므로 그 전에 stem cell을 주는 것!
+② to allow for the administration of higher than usual doses of myelotoxic chemotherapy and/or radiation therapy to treat a malignancy
+항암치료를 세게 하면 BM이 파괴된다 → 세게 하면 할수록 효과는 좋지만 골수가 상함
+이때, 골수를 보존하기 위해 남의 골수를 받는다는 개념
+③ Graft versus tumor effect(이식편 대 종양반응) 21Pま 21ま 22ま (23: 언급 X, 기출되어 남겨둡니다)
+- 자가골수가 아닌 경우, 즉 타인의 골수를 이식한 경우, 면역체계가 공여자의 것으로 바뀜
+(ex : B형인 사람이 A형 사람 골수 이식받으면 A형이 된다, 남자가 여자한테 받으면 XX가 됨)
+- 재발하려 해도, 이미 이식받은 골수가 생착되어있다면, MM의 성질을 지닌 host cell을 foreign으로
+인식하여 죽임 : Graft가 tumor에 대항하는 효과 (graft versus tumor)
+* 암은 신체의 세포 중 single clone이 멈추지 않고 계속 자라면서 invasive proliferation을 하게된다. 유전적으로 되면 내 몸의 유전자. 만일 내 암세포가 타인에게 들어간다면 타인의 면역체계는 이것을 foreign body로 인식하여 간단하게 죽일 수 있다. 우리 몸이 생각하기에는 암세포도 내 세포이기 때문에 죽이지 못해서 문제인 것. 그렇기 때문에 타인의 골수가 내 신체에서 생착한다면 내 세포에서 유래한 암세포를 이물질로 인식하여 죽일 수 있다.
+Graft versus host effect: 내몸의 장기를 항원으로 인식해서 정상장기를 공격하는 경우
+3. Types of HSCT - 1
+1) 이식 기부자의 형태 王ま
+[ Donors ]
+[ Origins ]
+Autologous
+Allogenic
+Sibling (가족)
+Unrelated
+Syngenic
+Bone marrow
+Peripheral blood
+Cord blood
+- Autologous : 내가 내것을 받는 것
+- Allogenic : 내가 남의 것을 받는 것 (형제자매, 전혀 관계가 없는 사람)
+Synergic : 쌍둥이
+-Cord blood (제대혈) : 산부인과에서 출산 후 미리 제대혈을 모아놨다가 아이가 자라는 도중에 병이 생겼을 때 제대혈을 사용할 수 있도록 많이 권유함. 나중에 쓸 일이 없어지면 다른 사람에게 기증함
+그러나 양이 매우 적기 때문에 한 아이에게서가 아니라 두 아이에서 나오는 제대혈을 사용해야 함
+-숙주반응이 BM이 PB보다 적은데 임상에선 PB로 많이한다.
+<아래 내용 22ま>
+1) 동종조혈모세포 이식 (allo stem cell transplantation) : 타인의 것을 받는 것 19Pま
+① Matched related donors (matched sibling donors) : 형제 간 이식
+※ 형제와 HLA typing이 맞을 확률은? 25% (부모에게 하나씩 받기 때문)
+② Matched unrelated donors
+- 비혈연간 골수이식 서로 다른 일반인이 골수가 맞을 확률은 1만분의 1
+: 조혈모세포은행에는 KMDP, JMDP, NMDP, CMDP 등이 있음
+- 제대혈 이식(Cord blood stem cell transplantation)
+: 제대혈은 구하기 쉽고 거부반응이 적으며 생착이 빠르지만,
+placenta에서 뽑은 cell의 양이 너무 적은 것이 단점! 그래서 주로 소아에서 사용함
+③ Haploidentical donors : 가족 중 절반이 맞는 경우 요즘 유행. 22ま
+- half matched donors
+골수가 안 맞는 경우에는 타인의 것을 이식 받아야함 → 이식거부가 많음
+생물학적 부모나 자식, 형제간에 HLA type이 절반 맞을 확률은 50%로 매우 높음 → 이식하기 좋음
+그러나 위의 경우 HLA type이 맞을 확률이 50%인데 과연 이게 성공할까에 대한 의문 때문에 과거에는 개념적으로만 있었음
+요즘에는 그래도 최소 50%는 확실하다는 것과, 나머지 typing이 몇 개 틀릴 경우와 거의 비슷한 효과가 있다는 이유로 다시 인기를 끌고 있음
+2) Syngeneic : 공여자가 유전적으로 완전히 동일한 일란썽 쌍둥이인 경우
+3) 자가조혈모세포이식(Auto stem cell transplantation)
+2) 조혈모세포 채취 방법
+- PB : 말초혈액에서 기원한 조혈모세포로 이식하면 graft rejection이 적고 빠르게 hematological recovery가 이뤄짐
+- BM : 공여자에게서 골수를 직접 뽑아서 이식하면 graft versus host disease (숙주반응 ; 이식해준 골수세포가 나의 몸을 공격하는 것) 덜 발생하는 것으로 알려져 있음
+cf) malignanacy가 아닌 혈액 질환 중 이식을 치료로 하는 질환에는 aplastic anemia가 있는데 여기서 GVHD가 조금 더 적은 BM에서 직접 뽑는 것을 이용한다.
+(그러나 요새는 PB에서 거의 뽑음. 임상에서 아무도 골수 이용하지 않음)
+1) 골수조혈모세포이식(Bone marrow stem cell transplantation) 요즘엔 거의 안함
+: 골수에서 직접 채취
+: 골수는 우리 몸 곳곳에 있지만 장골이 많은 부피를 차지하기 때문에 주로 엉덩이뼈에서 직접 채취
+요즘엔 거의 안하는 이유 ?
+- 장점 : 거부반응은 주로 lymphocyte에 의해 일어나는데, 골수 내에 lymphocyte가 별로 없고
+순수한 stem cell을 얻을 수 있어서 거부반응이 다소 적음
+- 단점 : 골수는 한번에 5cc이상 뽑게 되면 출혈로 인해 말초혈액이 나오기 때문에, 최대 5cc까지 가능. 그러나 골수이식에 적절한 용량은 약 1000cc로 200번의 채취과정을 거쳐야 하는 불편함이 있음. 또한 생착의 문제도 존재
+즉, 거부반응이 다소 적다는 장점에 비해 단점이 더 많으므로 요즘에는 거의 사용하지 않음
+실제로는 aplastic anemia 환자에 가끔 사용
+2) 말초조혈모세포이식(Peripheral stem cell transplantation) 대부분 이 방법을 사용
+: 말초혈액에서 채취
+: 골수촉진 인자를 투여하면 3~5일간 골수에 있던 조혈모세포가 말초로 나오게 되는데 이걸 채집.
+4. Types of HSCT - 2 22ま
+[ Autologous HSCT ]
+[ Allogeneic HSCT ]
+Stem cells obtained from the patients
+Rejection is never a problem
+Rapid recovery
+For myeloma and lymphoma
+Stem cells from a donor
+Rejections and graft-versus-host disease (GVHD) is a big problem 21ま
+Takes longer for immune system to recover
+For acute leukemias, myelodysplastic syndrome (MDS), aplastic anemia (AA), selected cases of myelomas & lymphomas
+Autologous : 내 것을 받는 것
+-> 이 병을 몰아내기 위해서는 센 항암을 해야 하는데 치료 때문에 죽을 것 같으면, 나의 조혈모세포를 모아놨다가 회복시키는 것
+Allogenic : 남의 것을 받는 것
+-> 내 골수의 나쁜 질환을 모두 치우고 새로운 골수로 치환해서 병을 몸 안에서 몰아내는 것
+aplastic anemia (AA) : 골수의 모든 lineage가 억제가 되면서 모든 혈구세포가 만들어지지 않는 병
+-> Allogenic transplantation시 남의 골수세포가 내 골수에 붙어서 자라면서 혈구세포를 만들어낸다.
+-> 센 항암을 해서 암세포를 열심히 치우더라도 암세포의 개수가 0이 되는 것은 아니다
+-> 이식해준 골수가 다른 장기이식과는 다르게 내 몸을 남의 것으로 인식하고 공격 한다. 그러나 이 과정에서 암세포나 백혈병 세포도 남이라고 생각하고 죽이기 때문에 이러한 효과도 보기 위해서 allogenic transplantation을 진행한다.
+60. 다음은 조혈모세포이식에 대한 설명이다. 적절한 것은?
+① 타인조혈모세포이식은 ABO typing이 필수적이다
+② Haploidentical donor에게서 받는 이식은 가족에게서 받으므로 GVHD가 적다.
+③ 자가조혈모세포 이식의 주된 효과는 GRAFT VERSUS TUMOR EFFECT이다
+④ 자가조혈모세포 이식은 타인조혈모세포이식보다 생착이 빠르다.
+⑤ Non myeloalbating stem cell transplantation(NST)는 myeloalbating stem cell transplantation보다
+toxicity가 크다.
+답④
+65
+23세 남자가 하루에 6Kg의 체중증가와 복부 팽만, 황달이 발생하였다. 급성림프모구백혈병으로 방사선조사 전처치 후 10일 전 동종조혈모세포이식 시행하였다. 원인과 적절한 치료를 고르시오.
+WBC 1200/uL, Hb 8.4 g/dL, Platelet 54,000/uL
+LDL 404 IU/L, total bilirubin/direct bilirubin 6.5/4.9 mg/dL
+AST/ALT 213/234
+① 급성이식거부반응 - 면역억제제
+② 급성정맥폐쇄질환 - Defibrotide
+③ 급성세균감염 - 항생제
+④ 급성바이러스 감염 - 항생제
+⑤ 급성림프모구성백혈병재발 - 항생제
+답: ②
+작년 문제는 치료만 물어봤는데 올해는 진단과 치료를 같이 물어보셨네요 특별한 원인 없이 체중증가, 복부 팽만, 황달 등을 보이므로 항암치료에 의한 정맥폐쇄질환을 의심할 수 있고 치료제는 defibrotide입니다.
+정맥폐쇄질환 고용량의 항암치료로 인해 정맥이 손상된 것 22ま23Pま (간혹 국시/임종평 출제)
+■ 이식 이후 30일 이내에 특별한 징후 없이 발생 가능
+■ 뚜렷한 원인 없이 체중증가, 복수, 황달 등이 발생 시 의심.
+■ 고용량의 전처치 항암요법에 의해 간에 분포하는 정맥에 혈전으로 인한 조직손상이 원인
+■ 예방요법 – LMWH(heparin) 투여
+■ 치료 - supportive care (fluid restriction, diuretics….), defibrotide 22ま23Pま
+Bleeding tendency가 있는 환자에게 heparin을 투여하기 어렵기 때문에 확인 후 supportive care를 중점적으로 함
+23) 이런 상황이 주어지고, 답가지에 fluid restriction, diuretics, defibrotide가 있으면 그게 답이 되겠죠?
+<기출문제>
+2022 – 이슬비p 기출문제
+16
+80세 남자 환자이다. 호흡곤란으로 내원하였다. 혈색소 5.8g/dL, 백혈구 4,300/㎣, 혈소판 123,000/㎣, PT 13.2sec, aPTT 34sec, BUN/Cr은 31/2.8mg/dL, serum calcium level은 10.9g/dL 였다. Serum albumin은 2.4g/dL, Serum β2-microglobulin은 8.2mg/dL이었고 추가로 시행한 검사는 아래와 같다. 본 질환에 대한 설명으로 옳은 것은?
+① Asymptomatic multiple myeloma로 진단된다.
+② Thrombocytopenia는 주요 증상중의 하나로 치료의 적응증이 된다.
+③ 보이는 두개골 Osteolytic bone lesion 병변의 기전은 tumor cell의 expansion이다.
+④ 병기는 2기이다.
+⑤ 발생하는 신부전의 원인은 대개 tubular damage 가 아닌 glomerulus가 파괴되는 기전이다.
+답: ③
+23) 해설이 없어서 과거 박상곤p 동일 문제의 해설을 첨부합니다
+전기영동과 bone lesion을 통해 MM을 알 수 있습니다.
+★CRAB : hypercalcemia, renal failure, anemia, bone lesion(pain)
+⓵ CRAB가 있으므로 symptomatic multiple myeloma로 진단된다.
+⓶ 주요 증상이며 치료의 적응증에 해당하는 것은 CRAB입니다.
+⓷ 보이는 두개골의 Osteolytic bone lesion 병변의 기전은 tumor cell의 expansion이다.
+⓸ 병기는 3기입니다.
+⓹ 발생하는 신부전의 원인은 대개 glomerulus가 아닌 tubular damage가 파괴되는 기전이다
+이번에도 과거 기출 문제들과 Pま에서 나왔습니다. 특히 ⓷은 시험 출제 징조 이야기 하신 보기입니다.
+복원장) 박상곤 교수님의 MM 이론을 참고하시길 바랍니다.
+다발골수종에서 생존 기간의 예후판정에 가장 중요한 biomarker는 serum beta-2 microblobulin level과 serum albumin level입니다. 답가지 중에는 beta-2 microblobulin level이 있습니다.
+주의할 점은 multiple myeloma 전의 단계인 MGUS, smoldering 등의 단계를 구분하는 데 M-protein이 사용되기 때문에 문제가 예후 판정을 물어보는지, 단계 구분을 물어보는지 잘 살펴보아야 합니다.
+Ⅲ. Multiple myeloma(MM) ★ 20ま
+NCCN guideline - Diagnosis
+언급하신 부분
+History, physical exam
+CBC
+Electrophoresis, Immunofixation
+Free light chain 분석, 골수검사
+유전자 translocation 확인
+bone lesion 확인하기 위한 MRI·X-ray·CT
+whole body MRI
+MM도 Solid cancer와 Leukemia와 마찬가지로 International staging을 활용하여 예후를 판단하는데 이때 serum beta-2 microblobulin level과 serum albumin level이 가장 중요함. serum beta-2 microblobulin이 3.5미만이면 stage 1, 5.5이상이면 stage 3, stage 1과 3가 아니면 stage 2.
+Revised-ISS는 serum의 LDH level과 standard-risk 또는 high-risk chromosomal abnormality가 FISH로 확인이 되었을 때 계산 가능
+이슬비 교수님께서 2022년에 새로 들어오셔서 관련 기출은 박상곤 교수님 기출이지만 문제를 내실 때 박상곤 교수님 기출도 참고하셨습니다.
+복원이 잘못되지는 않았고 문제에 오류가 있는 것 같습니다.
+① 자가조혈모세포 이식 대상자인 다발골수종 환자에게는 골수를 파괴하는 항암제인 Melaphan을 사용하지 못하도록 되어 있습니다.(o)
+② 자가조혈모세포 이식인데 자신 혹은 타인의 골수라고 서술되어 있어 틀린 선지입니다.(x)
+③ 올바른 선지입니다.(o)
+④ 자가조혈모세포 이식에서는 GVHD가 일어나지 않습니다.(x)
+⑤ 작년 선지에서는 타인공여자만 써져 있어서 문장에 오류가 있어 정답처리가 되었지만 올해는 타인 및 가족 중이라고 되어 있어 올바른 선지입니다.(o)
+[ Stem cell transplantation ]
+I. Overview
+서론
+Q. 골수검사는 몸의 어디에서 시행하는가?
+A. 뼈가 크고 skin이 얇은 곳에서 행해진다. 소아는 sternum, 성인은 iliac bone(엉덩이 뒤편)
+실제로 초창기의 골수이식은 여기서 뽑아서 bone particle 및 섬유소, 지방질 등 을 걸러내고 남은 것만
+주입하는 식으로 진행됨. 요즘은 조혈모세포이식으로 이름이 바뀜. 뒤에서 다시 설명
+cf) Spinal cord tapping과는 행해지는 곳이 다르다. 헷갈리지 말 것!
+1. Introduction to blood cancers
+항암이나 특정한 치료를 통해 완치할 수 있는 질병이 몇 개 안되는데 그중 하나가 혈액암
+-> 완치를 유도하는 유일한 방법은
+조혈모세포 이식
+2. How HSCT is different from other transplants 王ま
+- 장기이식 : 고형장기는 이식받으면 나의 면역체계가 이식받은 장기를 공격
+- 조혈모세포이식 : 골수이식은 다른 사람의 골수세포가 들어오면 그 골수세포가 내 몸의 다른 부분을 공격
+① To replace an abnormal but not malignant marrow that has been purposefully destroyed with either radiation or chemotherapy
+골수에 병이 있는 환자에서 골수를 다른 사람의 것으로 교환을 통해 완치를 시킨다.
+Leukemia는 BM에 생기는 병인데, 방사선이나 화학요법 통해 BM을 싹 없애면 cancer가 다 죽지만
+그 후에 혈구세포를 만들지 못하므로 aplastic anemia가 생김, 그러므로 그 전에 stem cell을 주는 것!
+② to allow for the administration of higher than usual doses of myelotoxic chemotherapy and/or radiation therapy to treat a malignancy
+항암치료를 세게 하면 BM이 파괴된다 → 세게 하면 할수록 효과는 좋지만 골수가 상함
+이때, 골수를 보존하기 위해 남의 골수를 받는다는 개념
+③ Graft versus tumor effect(이식편 대 종양반응) 21Pま 21ま
+- 자가골수가 아닌 경우, 즉 타인의 골수를 이식한 경우, 면역체계가 공여자의 것으로 바뀜
+(ex : B형인 사람이 A형 사람 골수 이식받으면 A형이 된다, 남자가 여자한테 받으면 XX가 됨)
+- 재발하려 해도, 이미 이식받은 골수가 생착되어있다면, MM의 성질을 지닌 host cell을 foreign으로
+인식하여 죽임 : Graft가 tumor에 대항하는 효과 (graft versus tumor)
+* 암은 신체의 세포 중 single clone이 멈추지 않고 계속 자라면서 invasive proliferation을 하게된다. 유전적으로 되면 내 몸의 유전자. 만일 내 암세포가 타인에게 들어간다면 타인의 면역체계는 이것을 foreign body로 인식하여 간단하게 죽일 수 있다. 우리 몸이 생각하기에는 암세포도 내 세포이기 때문에 죽이지 못해서 문제인 것. 그렇기 때문에 타인의 골수가 내 신체에서 생착한다면 내 세포에서 유래한 암세포를 이물질로 인식하여 죽일 수 있다.
+Graft versus host effect: 내몸의 장기를 항원으로 인식해서 정상장기를 공격하는 경우
+3. Types of HSCT - 1
+1) 이식 기부자의 형태 王ま
+[ Donors ]
+[ Origins ]
+Autologous
+Allogenic
+Sibling
+Unrelated
+Syngenic
+Bone marrow
+Peripheral blood
+Cord blood
+- Autologous : 내가 내것을 받는 것
+- Allogenic : 내가 남의 것을 받는 것 (형제자매, 전혀 관계가 없는 사람, 쌍둥이)
+Cord blood (제대혈) : 산부인과에서 출산 후 미리 제대혈을 모아놨다가 아이가 자라는 도중에 병이 생겼을 때 제대혈을 사용할 수 있도록 많이 권유함. 나중에 쓸 일이 없어지면 다른사람에게 기증함
+그러나 양이 매우 적기 때문에 한 아이에게서가 아니라 두 아이에서 나오는 제대혈을 사용해야 함
+1) 동종조혈모세포 이식 (allo stem cell transplantation) : 타인의 것을 받는 것 19Pま
+① Matched related donors (matched sibling donors) : 형제 간 이식
+※ 형제와 HLA typing이 맞을 확률은? 25% (부모에게 하나씩 받기 때문)
+② Matched unrelated donors
+- 비혈연간 골수이식 서로 다른 일반인이 골수가 맞을 확률은 1만분의 1
+: 조혈모세포은행에는 KMDP, JMDP, NMDP, CMDP 등이 있음
+- 제대혈 이식(Cord blood stem cell transplantation)
+: 제대혈은 구하기 쉽고 거부반응이 적으며 생착이 빠르지만,
+placenta에서 뽑은 cell의 양이 너무 적은 것이 단점! 그래서 주로 소아에서 사용함
+③ Haploidentical donors : 가족 중 절반이 맞는 경우 요즘 유행.
+- half matched donors
+골수가 안 맞는 경우에는 타인의 것을 이식 받아야함 → 이식거부가 많음
+생물학적 부모나 자식, 형제간에 HLA type이 절반 맞을 확률은 50%로 매우 높음 → 이식하기 좋음
+그러나 위의 경우 HLA type이 맞을 확률이 50%인데 과연 이게 성공할까에 대한 의문 때문에 과거에는 개념적으로만 있었음
+요즘에는 그래도 최소 50%는 확실하다는 것과, 나머지 typing이 몇 개 틀릴 경우와 거의 비슷한 효과가 있다는 이유로 다시 인기를 끌고 있음
+2) Syngeneic : 공여자가 유전적으로 완전히 동일한 일란썽 쌍둥이인 경우
+3) 자가조혈모세포이식(Auto stem cell transplantation)
+2) 조혈모세포 채취 방법
+- PB : 말초혈액에서 기원한 조혈모세포로 이식하면 graft rejection이 적고 빠르게 hematological recovery가 이뤄짐
+- BM : 공여자에게서 골수를 직접 뽑아서 이식하면 graft versus host disease (숙주반응 ; 이식해준 골수세포가 나의 몸을 공격하는 것) 덜 발생하는 것으로 알려져 있음
+cf) malignanacy가 아닌 혈액 질환 중 이식을 치료로 하는 질환에는 aplastic anemia가 있는데 여기서 GVHD가 조금 더 적은 BM에서 직접 뽑는 것을 이용한다.
+(그러나 요새는 PB에서 거의 뽑음)
+1) 골수조혈모세포이식(Bone marrow stem cell transplantation) 요즘엔 거의 안함
+: 골수에서 직접 채취
+: 골수는 우리 몸 곳곳에 있지만 장골이 많은 부피를 차지하기 때문에 주로 엉덩이뼈에서 직접 채취
+요즘엔 거의 안하는 이유 ?
+- 장점 : 거부반응은 주로 lymphocyte에 의해 일어나는데, 골수 내에 lymphocyte가 별로 없고
+순수한 stem cell을 얻을 수 있어서 거부반응이 다소 적음
+- 단점 : 골수는 한번에 5cc이상 뽑게 되면 출혈로 인해 말초혈액이 나오기 때문에, 최대 5cc까지 가능. 그러나 골수이식에 적절한 용량은 약 1000cc로 200번의 채취과정을 거쳐야 하는 불편함이 있음. 또한 생착의 문제도 존재
+즉, 거부반응이 다소 적다는 장점에 비해 단점이 더 많으므로 요즘에는 거의 사용하지 않음
+실제로는 aplastic anemia 환자에 가끔 사용
+2) 말초조혈모세포이식(Peripheral stem cell transplantation) 대부분 이 방법을 사용
+: 말초혈액에서 채취
+: 골수촉진 인자를 투여하면 3~5일간 골수에 있던 조혈모세포가 말초로 나오게 되는데 이걸 채집.
+4. Types of HSCT - 2
+[ Autologous HSCT ]
+[ Allogeneic HSCT ]
+Stem cells obtained from the patients
+Rejection is never a problem
+Rapid recovery
+For myeloma and lymphoma
+Stem cells from a donor
+Rejections and graft-versus-host disease (GVHD) is a big problem 21ま
+Takes longer for immune system to recover
+For acute leukemias, myelodysplastic syndrome (MDS), aplastic anemia (AA), selected cases of myelomas & lymphomas
+Autologous : 내 것을 받는 것
+-> 이 병을 몰아내기 위해서는 센 항암을 해야 하는데 치료 때문에 죽을 것 같으면, 나의 조혈모세포를 모아놨다가 회복시키는 것
+Allogenic : 남의 것을 받는 것
+-> 내 골수의 나쁜 질환을 모두 치우고 새로운 골수로 치환해서 병을 몸 안에서 몰아내는 것
+aplastic anemia (AA) : 골수의 모든 lineage가 억제가 되면서 모든 혈구세포가 만들어지지 않는 병
+-> Allogenic transplantation시 남의 골수세포가 내 골수에 붙어서 자라면서 혈구세포를 만들어낸다.
+-> 센 항암을 해서 암세포를 열심히 치우더라도 암세포의 개수가 0이 되는 것은 아니다
+-> 이식해준 골수가 다른 장기이식과는 다르게 내 몸을 남의 것으로 인식하고 공격 한다. 그러나 이 과정에서 암세포나 백혈병 세포도 남이라고 생각하고 죽이기 때문에 이러한 효과도 보기 위해서 allogenic transplantation을 진행한다.
+이슬비 교수님께서 2022년에 새로 들어오셔서 관련 기출은 박상곤 교수님 기출이지만 문제를 내실 때 박상곤 교수님 기출도 참고하셨습니다.
+60. 다음은 조혈모세포이식에 대한 설명이다. 적절한 것은?
+① 타인조혈모세포이식은 ABO typing이 필수적이다
+② Haploidentical donor에게서 받는 이식은 가족에게서 받으므로 GVHD가 적다.
+③ 자가조혈모세포 이식의 주된 효과는 GRAFT VERSUS TUMOR EFFECT이다
+④ 자가조혈모세포 이식은 타인조혈모세포이식보다 생착이 빠르다.
+⑤ Non myeloalbating stem cell transplantation(NST)는 myeloalbating stem cell transplantation보다
+toxicity가 크다.
+답④
+19
+23세 남자가 하루에 6Kg의 체중증가와 복부 팽만, 황달이 발생하였다. 급성림프모구백혈병으로 방사선조사 전처치 후 10일 전 동종조혈모세포이식 시행하였다. 적절한 치료를 고르시오.
+WBC 1200/uL, Hb 8.4 g/dL, Platelet 54,000/uL
+LDL 404 IU/L, total bilirubin/direct bilirubin 6.5/4.9 mg/dL
+AST/ALT 213/234
+복부 도플러 초음파 : 간종대, 중등도 복수, 간정맥 혈류량 감소
+① Hydration
+② Defibrotide
+③ Plasma exchange
+④ Methylprednisolone
+⑤ Antithymocyte globulin
+답: ② or ④
+#이슬비 교수님-조혈모세포 이식
+ALL치료로 동종 조혈모세포 이식을 한 후 나타난 부작용으로 보입니다. 특히 GVHD는 skin, GI tract, liver에 주로 침범하는데 이 경우 liver에 침범한 것입니다. 숙주 반응에 대한 1차 치료제는 steroid입니다.
+methylprednisolone은 합성 글루티코이드의 일종이라고 합니다.
+해설 검안) 체중증가 & 복부 팽만 (복수) & 황달이 발생 / 복부 초음파에서 간정맥 혈류량 감소 소견을 보았을 때 고용량의 전처치 항암요법에 의해 간 정맥에 혈전이 발생하여 정맥폐쇄질환이 발생한 것 같습니다. 이 경우 치료는 supportive care(fluid resctriction, diuretics...), defibrotide 가 해당됩니다.
+5. 합병증 王ま 21ま
+이식치료만으로 인한 사망률이 10명 중 2명 이상
+그럼에도 이식치료를 하는 이유는 이식으로 인한 사망률보다 질병자체로 인한 사망률이 높기 때문
+1) 골수억제에 의한 합병증
+감염, 출혈
+2) 고용량항암 치료의 부작용
+정맥폐쇄질환, 구내염, 설사
+3) 장기적 면역학적 부작용
+이식편대 숙주반응
+이식받은 골수가 나의 몸을 남의
+것으로 인식하고 공격
+보통은 이러한 질환이 만성적으로 발생 -> 류마티스 질환과 같은 양상을 보임
+만일 급성으로 발생 (3개월 이내 숙주반응) -> GI tract이나 피부를 침범
+이식한 시기에 따라 infection이 잘 되는 pathogen이 달라지게 된다.
+neutropenia에 의해
+HSV, Candida, Aspergillus,
+coagulase-negative staphylococcus 감염 주의
+-> viral infection들이 문제
+-> encapsulated bacteria infection에 주의
+시기별로 발생할 수 있는 감염을 예방하기 위해 시기별로 약제를 prophylactic하게 투여하기도 함
+숙주반응이 왜 생기는지에 대한 mechanism
+Conditioning, 고용량의 항암제 투여
+-> 우리 몸에 tissue damage
+-> Inflammatory change
+-> 여러 면역세포들이 활성화
+-> 면역세포에서 cytokine 분비 -> 이식받은 세포를 자극
+-> 면역반응(숙주반응)
+aGVHD results from complex interaction between donor T cells and host tissues in an inflammatory milieu.
+1) tissue damage in the recipient by the conditioning regimen
+2) donor T-cell activation and clonal expansion
+3) Target Cell Apoptosis
+숙주반응에 대한 1st treatment : steroid (면역억제)
+정맥폐쇄질환 고용량의 항암치료로 인해 정맥이 손상된 것
+■ 이식 이후 30일 이내에 특별한 징후 없이 발생 가능
+■ 뚜렷한 원인 없이 체중증가, 복수, 황달 등이 발생 시 의심.
+■ 고용량의 전처치 항암요법에 의해 간에 분포하는 정맥에 혈전으로 인한 조직손상이 원인
+■ 예방요법 – LMWH(heparin) 투여
+■ 치료 - supportive care (fluid restriction, diuretics….), defibrotide
+Bleeding tendency가 있는 환자에게 heparin을 투여하기 어렵기 때문에 확인 후 supportive care를 중점적으로 함
+이슬비 교수님께서 2022년에 새로 들어오셔서 관련 기출은 박상곤 교수님 기출이지만 문제를 내실 때 박상곤 교수님 기출도 참고하셨습니다. 해당 기출은 새로 내신 문제라 과거 GVHD에 관한 문제를 수록합니다.
+전기영동과 bone lesion을 통해 MM을 알 수 있습니다.
+★CRAB : hypercalcemia, renal failure, anemia, bone lesion(pain)
+⓵ CRAB가 있으므로 symptomatic multiple myeloma로 진단된다.
+⓶ 주요 증상이며 치료의 적응증에 해당하는 것은 CRAB입니다.
+⓷ 보이는 두개골의 Osteolytic bone lesion 병변의 기전은 tumor cell의 expansion이다.
+⓸ 병기는 3기입니다.
+⓹ 발생하는 신부전의 원인은 대개 glomerulus가 아닌 tubular damage가 파괴되는 기전이다
+이번에도 과거 기출 문제들과 Pま에서 나왔습니다. 특히 ⓷은 시험 출제 징조 이야기 하신 보기입니다.
+페이지 수가 너무 많아 관련 없는 회색 글씨는 삭제하였습니다.
+3. Multiple myeloma(MM) ★20王Pま 20ま 21Pま
+(1) Definition 20王Pま
+- a malignant proliferation of plasma cells derived from a single clone.
+- 즉, transformed plasma cell의 one clone이 bone marrow 내에서 proliferation 하는
+malignant disease로서 normal function이 소실되고 adjacent bone으로 invasion 하여
+여러 증상을 나타냄 20王Pま 증상이 있어야 하는 것을 강조!
+증상이 없다면 nonsymptomatic MM으로, 치료 X
+- 그런 의미에서 symptomatic myeloma 라고도 함
+(2) 특징 20王Pま (CRAB) 21Pま
+① organ dysfunction and symptom of bone pain or fracture : myeloma cell이 bone에 달라붙어 bone destruction
+② renal failure : 너무 많은 Ig가 나오면 kidney가 감당을 못해 damage를 일으키거나,
+bone의 파괴로 인해 고칼슘혈증이 나타나면서 renal failure가 같이 오게 됨
+③ susceptibility to infection : Ig가 하나만 너무 증가해 막상 필요한 항체생성은 저조(hypo)
+④ anemia : plasma cell이 늘어나면서 동시에 BM을 침범하게 되고, BM 안에서 plasma cell이 증식.
+그 결과 BM에서 조혈작용이 감소되어 anemia가 생김
+⑤ hypercalcemia : 골 흡수로 혈청칼슘 상승
+⑥ occasionally clotting abnormality : 여러 Ig때문
+⑦ neurogic symptoms : amyloid등에 의해
+⑧ vascular manifestation of hyperviscosity
+★CRAB : hypercalcemia, renal failure, anemia,
+bone lesion(pain) 21王Pま
+- 위의 4가지 증상이 있어야 (symptomatic) MM이라고 할 수 있음
+- CRAB이 없으면 치료하지 않는다!
+(3) Etiology
+-unknown. 최근에는 많은 유전적 문제가 연관되고 예후에 영향을 미칠 것이라 생각하지만, 특정 유전자를 확인하진 못함
+(4) BM finding ★20王Pま, 21Pま (+ 사진 단독 x. punch out 등의 소견과 같이 출제될 것임)
+- 염색질이 풍부하며 푸른색이고 상대적으로 큰 핵이 한쪽을 쏠려있는 사진→ MM의 특징적 소견!
+- round, oval cell의 핵이 한쪽으로 치우쳐 있으며, 푸른색은 basophilic
+(5) Pathogenesis
+별 설명 없이 넘어가셨습니다
+(6) Diagnosis ★20王Pま ( Table 3가지 전부 다 동일한 내용으로 王Pま)
+[표 설명] 21Pま
+1) MGUS는 M-protein이 적음. 거의 안 나타난 수준. plasma cell이 많이 자라지 않아서 증상이 관찰되지 않음.
+2) SMM은 생각보다 M-protein도 많고 plasma cell이 BM을 침범하기 시작함, 그러나 아직 증상이 없음 (CRAB 없음). 치료 시 이득이 불분명하다(교수님은 치료안하신다고 하심).
+3) MM은 M-protein, BM 침범 다 있고, 증상 4가지도 있음 (CRAB 있음)
+4) nonsecretory myeloma는 드물다
+5) plasmacytoma는 bone에 plasma cell이 붙거나 뭉쳐서 자람
+하지만 MGUS처럼 M protein을 분비하지 않음
+다른 곳에 MM이 있는지 확인 후 방사선 치료만 하면 완치
+*MGUS, SMM, MM을 잘 구분하면 됨
+MM 확진 기준 세 가지 21王Pま
+monoclonal gammopathy
+BM의 plasma cell expansion
+증상 (9p 참고)
+MM은 증상이 반드시 필요하다.
+★20王Pま[표 설명]
+① MGUS
+monoclonal gammopathy가 관찰되기는 하지만, BM aspiration시 동일한(plasma cell)을 찾는 것이
+중요한데 MGUS에서는 거의 발견되지 않으며, 다른 증상이 없는 mild한 질병입니다. 대개 피검사를 하다 우연히 protein이 많은 것이 발견되어 EP등을 더 검사해 보면 나타나는데, 이 환자들을 치료할 필요가 없어요. 앞으로 multiple myeloma로 진행되는지 관찰만 하면 되고, 재수 좋으면 정상인처럼 살수도 있습니다. 따라서 SMM과 MM의 2개를 구분하는 것이 중요해요.
+② SMM(smoldering multiple myeloma)은 BM에 plasma cell과 M-protein이 보이지만, CRAB 증상이 없습니다. (asymptomatic)
+③ MM은 BM에 plasma cell과 M-protein이 보이며, CRAB 증상이 있습니다. (symptomatic)
+→즉, SMM은 증상이 없고 MM은 증상이 있습니다.
+치료는 증상이 있는 MM의 경우만 함!! 계속 강조되는 내용입니다.
+CRAB 없으면서 monoclonal gammopathy만 있으면 MGUS로 진단 (양 적음)
+(7) Clinical manifestations of MM 20王Pま, 21Pま (4가지 증상-CRAB확인!!)
+주요 4대 증상 = CRAB
+20王Pま CRAB은 강조했지만 생각보다 작음, 주된 증상은 skeletal involvement와 anemia
+빨간색으로 밑줄친 부분 다 읽으심. 하지만 중요한 건 CRAB!
+1) Bone involvement
+① Symptom
+- Bone pain (80%) Most common symptom
+: Back, Rib에 생김, 움직임에 악화되고 밤에 덜하다(전이성 암은 밤에 심해짐).
+라고 말씀하셨지만, 어느 때 심해진다는 것보다 bone pain 자체가 중요한 거라 하심.
+- Pathological fracture : persistent localized pain
+- Lytic bone lesion : skull x-ray상 갉아먹은 듯한 punched out 소견
+- Hypercalcemia : bisphosphonate로 치료
+- Cord compression(oncologic emergency) : 원인에 따라 수술/방사선/Chemotherapy
+- Osteoporosis 유발함
+★20王Pま21王Pま
+갑자기 두개골 사진(punched out leison)이 나온다면 무조건 MM!
+- The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma. The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+- 두개골에 구멍 뚫린 사진과 골수 형질세포 사진이 같이 나오면 무조건 MM!
+② Osteolytic bone lesions 기전 21Pま 설명 중에 번개가 쳐서 시험에 나올 징조라고 했는데 진심인지 농담인지 ㅜ
+- tumor cell의 증식과 확장 (tumor expansion)
+- myeloma cell에 의한 osteoclast activation factors(OAFs)의 생산으로 인해
+-> IL-1, TNF 등이 생산되어 생긴다! 정도만 알면 된답니다.
+③ 대개 MM에서의 bone lesion은 Osteolytic lesion이며 osteoblastic이 아니기 때문에 Bone scan은 진단적 가치가 적으며(보통은 negative) serum alkaline phosphatase도 대개는 정상임.
+→ plain radiography ( simple X-ray )가 진단에는 더 좋을 수 있음
+: MM에서 bone lesion을 보기 위해 Bone scan은 하는 것은 틀린 말이라고 하셨습니다.
+제일 많이 찍는 곳은 skull, spine. 목적은 compression fracture 확인.
+2) Infection 20Pま 21Pま
+MM의 주된 사망의 이유는 infection
+② 감염 기전 20Pま
+- Diffuse hypogammaglobulinemia　m/c 원인
+: Decreased production Ig이 한 종류만 많이 생성되면 나머지는 억제됨
+：Increased catabolism of normal Ig:Large M protein 있는 경우 fractional catabolic rate 증가
+- Granulocytopenia : disease 자체나 chemotherapy 결과.
+3) Renal failure (25%) 20Pま21Pま 원인 모를 RF일때는 EP를 보고 skull series를 확인해야 한다
+① 원인
+- Hypercalcemia: m/c원인! bone lesion 때문이죠 - EP, IF해야함
+- Glomerular에 amyloid 가 축적 : MM은 secondary로 amyloid를 생성하는데 이것이 축적됨
+- Hyperuricemia
+- Recurrent infection
+- NSAID의 잦은 사용
+- iodinated 조영제 사용
+- bisphosphonate 사용
+- kidney까지 myeloma cell이 infiltration
+② 임상양상: 대개 glomerulus는 정상 (기능 정상)
+Tubular에 damage 발생 → light chain excretion과 관련됨
+Acute와 chronic renal failure 모두 동반 가능
+Myeloma가 치료된 후에 kidney가 정상화되는 경우가 많다.
+glomerulus는 정상이고 tubular damage가 발생한다는 것을 기억하자! 21Pま
+- RF는 hypercalcemia와 immunoglobulin이 과도하게 축적돼서 발생.
+4) Anemia (80%) 20Pま21Pま 교수님 기준 HB<12. 임상적으로는 10 정도로 본다.
+가장 흔함. 대부분의 환자에게 관찰됨
+② 빈혈 기전
+- 확장하는 tumor cell이 정상 bone marrow을 replacement하기 때문에 발생
+- tumor cell에 만드는 factor에 의해 hematopoisis가 억제됨
+5) M-component (paraprotein) associated syndrome 20Pま 21Pま
+① hyperviscosity syndrome
+- Ig 중 특히 가장 큰 M protein이 증가했을 때 발생.
+- 점성이 강한 Ig가 극단적 증가 시 혈액 순환 시 피가 찐득찐득해짐 → 말초 blood flow 급감
+: 작은 혈관에 문제가 생겨서 headache, fatigue, visual disturbance가 생길 수 있음.
+6) Neurologic symptoms 원인 20Pま
+① Hyperviscosity : blood flow 장애 m/c
+→ headache, fatigue, visual disturbance, & retinopathy(눈의 retinol v.이 깨지므로), 코피
+② Hypercalcemia : 치료는 hydration, bisphosphonate, calcitonin (mental change 생김)
+→ lethargy, weakness, depression and confusion 등의 신경학적 소견
+③ Cryoglobulinemia,
+④ Amyloid deposit이 있으면 carpal tunnel syndrome 나타날 수 있음
+⑤ Spinal cord compression d/t bony damage and collapse
+(8) Staging of MM ★20王Pま, 20ま, 21王Pま
+1) International staging system을 따름 : β₂M 와 albumin 수치로 stage 결정! 기준은 각각 3.5, 3.5
+- MM 환자 : serum protein 증가 → albumin의 생성이 감소(반비례) ∴ 예후와 관련 있음
+- 21王Pま두 가지 기준 중 더 powerful한 indicator는 β₂-microglobulin
+★ 교수님이 집어주신 예상문제!!!
+- single most powerful predictor of survival는 β₂M
+international staging system의 기준이 되는 것은? β₂M 와 albumin
+Ⅰ, Ⅱ, Ⅲ로 stage를 각 수치를 보고 구분할 수 있어야 함! stage가 높을수록 예후가 안 좋다.
+(ex : β₂-microglobulin 이 6이다! → stage Ⅲ)
+2) 요즘에는 FISH를 통해 Standard risk와 high risk를 나누려는 경항 있긴 함
+(9) Prognostic factors 20王Pま21Pま???
+1) Hb, serum calcium level quantity of M component secretion => 높으면 안 좋다.
+2) degree of skeletal involvement on x – ray
+3) serum creatinine level (2mg/dl 기준)
+4) serum β2 microglobulin level ( 4μg/ml 기준) :
+-> single most powerful predictor of survival
+5) histologic features of atypia
+6) IL-6 level : autocrine and / or paracrine growth factor for myeloma cell
+7) high labeling index and high level of LDH and thymc kinase : poor prognosis
+(10) Treatment ★20王Pま 21Pま
+1) MGUS → serial check (증상이 없으므로 치료할 필요는 없다)
+2) Solitary plasmacytoma
+→ Highly responsive to local radiation therapy : 그냥 (국소)방사선 치료만 한다. RT sensitive
+→ prolonged disease free survival after local radiation therapy
+3) Asymptomatic myeloma(Smoldering myeloma) : 증상이 없으므로 경과 관찰. CRAB X
+4) Symptomatic multiple myeloma (CRAB)이 있는 경우 반드시 치료!
+Aim 20王Pま 21Pま
+- Systemic therapy : myeloma가 더 진행되는 것을 막기 위해
+- Symptomatic supportive care : 빈혈이나 bone pain, renal failure 같은 증상에 대해 실행
+→significantly prolong survival and improve the quality of life for myeloma patients.
+두 가지를 동시에 시행!
+- 환자가 최대한 오래 살게 하고, Quality of Life를 높이는 것이 치료의 목표!(3기여도 최소 2~3년산다)
+<20 기출>
+<19 기출>
+09
+50세 남자환자가 호흡곤란으로 내원했다. Hb 6.7 wbc 11000 plt 380000 Bun/Cr 31/2.1 serum calcium 12.6 albumin 3.2 serum microglobulin 3.2
+다음 설명 중 틀린 것은?
+① 병명은 multiple myeloma이다
+② 주로 발생하는 감염의 원인은 hypogammaglobulinemia 이다.
+③ stage는 2기이다.
+④ 발생하는 신부전이 glomerulus 파괴의 기전이다.
+⑤ 자가골수이식이 가능하다.
+답 : ④
+11
+다발골수종에서 생존기간의 예후 판정에 가장 중요한 biomarker는?
+① CEA
+② β2 microglobulin level
+③ Hemoglobin
+④ LDH
+⑤ M-protein level
+β2 microglobulin level은 다발골수종에서 생존기간의 예후 판정에 가장 중요한 biomarker입니다.
+교수님 예상문제입니다.
+박상곤p – MM(형질세포질환)
+MM에 대해 광범위하게 물어보는 문제였습니다.
+① MM의 정의 그대로 선지로 나왔고 맞는 내용입니다.
+② MM사망의 주된 이유는 infection 때문입니다
+③ thrombocytopenia는 very rare하다고 합니다(올해 수업때 언급 안하심 ㅠㅠ)
+④ Bone lesion 관찰시 bone scan은 진단적 가치가 적다고 교수님께서 설명하셨습니다.
+⑤ Infection 발생시 pneumococcus에 대한 vaccination이 필요합니다.
+MM에 관한 모든 이론을 실을 수 없어서 선지 관련 이론만 추려서 붙였습니다.
+3. Multiple myeloma(MM) ★20王Pま
+(1) Definition 20王Pま
+- a malignant proliferation of plasma cells derived from a single clone.
+- 즉, transformed plasma cell의 one clone이 bone marrow 내에서 proliferation 하는
+malignant disease로서 normal function이 소실되고 adjacent bone으로 invasion 하여
+여러 증상을 나타냄 20王Pま 증상이 있어야 하는 것을 강조!
+증상이 없다면 nonsymptomatic MM으로, 치료 X
+- 그런 의미에서 symptomatic myeloma 라고도 함-①
+2) Infection 20Pま
+MM의 주된 사망의 이유는 infection 때문-②
+4) Anemia (80%) 20Pま (진단검사에 있어서 정상수치 정도는 암기해라고 하셨습니다)
+가장 흔함.
+① normochromic, normocytic
+② 빈혈기전
+- 확장하는 tumor cell이 정상 bone marrow을 replacement 해버리기 때문에 발생
+- tumor cell에 만드는 factor에 의해 hematopoisis가 억제됨
+- tumor cell에 의한 Ab 때문에 mild한 hemolysis가 있다.
+- 주로 bone lesion과 anemia가 오고, 심한 경우에 renal failure
+③ Megaloblastic anemia d/t folate or Vit B12 deficiency
+④ Granulocytopenia and thrombocytopenia: very rare -③
+-대개 bone lesion은 Osteolytic 이며 osteoblastic 이 아니기 때문에 Bone scan은 진단적 가치가
+적으며(보통은 negative가 많음) serum alkaline phosphatase도 대개는 정상임.
+→ plain radiography ( simple X-ray )가 진단에는 더 좋을 수 있음-④
+4) Infection
+- pneumococcus에 대한 vaccination이 필요하기도 함. 제일 많은 감염이므로-⑤
+#박상곤P – 형질세포질환
+anemia증상이 있고, monoclonal gammopathy가 있는 것으로 보아 MM이 의심됩니다.
+MM의 네가지 증상인 CRAB중 anemia가 있기 때문에 치료를 해야하는데,(증상 없을시 관찰)
+65세 이하는 melphalan을 쓰지 않고 스테로이드와 Thalidominde/Bortezomib/LENALIDOMIDE 등을 조합하여 치료하므로 답은 2번이 되겠습니다.
+- 현재 우리나라에서는 인정되는 것이 한계가 있음
+→ 그래서 1차 치료로 : Thalidomide, Bortezomib, Dexamethasone 사용
+이전까지 가장 효과 있어 보이던 Mephalan 같은 cytotoxic chemotherapy도 하는 것으로 되어있지만, 효과가 좋은 대신 BMT를 못하기 때문에, BMT를 하는 사람에게는 Mephalan 과 Cyclophosphamide 같은 alkylating agent를 사용하지 말라고 되어있음
+① myeloma 진단 : monoclonal gammopathy가 있는지 EP로 확인 or BM사진에서 plasma cell 확인
+② 증상여부를 CRAB로 판단하여
+③ 증상이 없으면 관찰
+④ 증상이 있으면 자가조혈모세포이식(auto BMT)의 적응증이 되는지 판단
+- 우리나라 기준 70세 & 환자의 condition 고려하여 가능하면 자가조혈모세포이식 하는 것이 기본
+⑤ 자가조혈모세포이식이 가능하다면 melphalan 쓰지 말고 non-myelotoxic agent를 쓴다.
+( melphalan은 골수를 상하게 하는 항암제이므로 자가골수를 미리 보관할 수 없음)
+⑥ 불가능 하다면 myelotoxic therapy를 먼저 하라 되어있음 → melphalan 쓴다
+61. 50세 남자가 요통을 주소로 내원했다. 혈청단백이 상승되어있고 A/G Ratio 가 역전되어 있어서 검사를 시행하였다. 혈색소 8.7g/dL 백혈구 5300/mm3 platelet 323000/mm3 BUN/Cr 31/1.2mg/dL serum caldium level 12.9g/dL였다. serum protein electrophoresis 상 Monoclonal gammopathy가 관찰되고 있었고 골수검사상 plasmacell 15% 관찰되었다. 추천되는 치료요법은?
+36
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr 37/2.8mg/dL, serum albumin은 2.9g/dL, serum b-2 microglobulin 8.4mg/dL였다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+① 맞는 HLA donor를 찾는다.
+② Bortezomib + Dexmethasone (+/-) thalidomide
+③ 경과 관찰
+④ melphalan을 포함한 치료
+⑤
+①R-CHOP
+②Close observation
+③ idarubicin + Ara-C
+④ Thalidomide + dexametasone
+⑤ Velcade + Melphalan + prednisone
+[정답] : 4
+42
+70세 남자환자로 피곤함을 주소로 내원하였다. 혈색소 9.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 22/1.5mg/dL, Serum albumin은 2.8g/dL, SERUM B2-microglobulin은 6.0mg/dL serum LDH 480이었다. 복부 및 흉부 CT상 특이소견 없었다. 골수검사소견은 다음과 같다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 4기
+⑤ 알 수 없음
+#박상곤P – Staging of MM(형질세포질환)
+20년도 피마에서 그대로 출제되었고 야마에서도 여러 차례 반복된 내용입니다.
+Staging기준에 부합하는 수치만 외우고 있다면 쉽게 풀이 가능했습니다
+혈액종양학 11-1번 학습부 13p
+(8) Staging of MM(staging 중요) ★20王Pま
+[표 설명]
+1) International staging system을 따름 : β₂M 와 albumin 수치로 판단! 기준은 각각 3.5, 3.5
+- MM staging 에 사용되는 두 가지 요소 : β₂-microglobulin과 알부민
+- Ⅰ, Ⅱ, Ⅲ로 stage를 각 수치를 보고 구분할 수 있어야 함!
+(ex : β₂-microglobulin 이 6이다! → stage Ⅲ)
+- single most powerful predictor of survival는 β₂M
+2) 요즘에는 FISH를 통해 Standard risk와 high risk를 나누려는 경항 있긴 함
+- 표의 내용을 다 외울 필요는 없지만 genetic mutation에 따라 risk를 분류한다는 사실을 보여주심
+61. 68세 남자환자로 빈혈을 주소로 내원하였다. 평소 조금 피곤한 것 이외에는 일상생활에는 특이한 점이 없었고 최근 6개월간 체중이 60kg에서 10kg이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 9.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 22/1.5mg/dL, Serum albumin은 3.6g/dL, SERUM B2-microglobulin은 2.3 mg/dL serum LDH 480이었다. 복부 및 흉부 CT상 특이소견 없었다. 골수검사소견은 다음과 같다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : ①
+-15년도
+62. 67세 여자 환자로 다발성 골수종 진단을 받았다. 혈색소 8.2g/dL WBC 5400/mm3 platelet 164000/mm3 BUN/Cr 21/1.7mg/dL Serum albumin 3.2g/dL serum B2-microglobulin 4.2mg/dL였다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING은?
+① 1기 ② 2기 ③ 3기 ④ 4기 ⑤ 5기
+[정답] : 2
+-14년도
+79. 77세 여자 환자로 다발성 골수종 진단 받았다. 최근 6개월간 체중이 60kg에서 10kg 이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL , 백혈구 5600/mm³ , 혈소판 146,00/mm³ , BUN/Cr은 21/1.7mg/dL , serum albumin은 3.2g/dL , SERUM B2-microglobulin은 7.0mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : 3
+2019
+08
+혈액 검사결과 monoclonal gammopathy 과 골병변 및 빈혈 그리고 골수에 plasma cell이 40%이상인 다발골수종환자에게 항종양치료를 하였다. 치료 반응을 보기위한 검사는?
+①B2 microglobulin 변화량
+②M protein 감소
+③빈혈수치 개선
+④골수검사에서 plasma cell 양 감소된 것 확인
+⑤CT에서 골병변 감소량 확인
+답 : ②
+다발골수종 환자의 치료반응평가는 M-protein의 감소를 통해 판단하므로, 답은 ②M protein 감소입니다.
+①B2 microglobulin 변화량은 다발골수종의 병기 설정에 사용되는 지표입니다.
+Respose of Tx. 19王Pま
+- The fall in M component depends on the rate of tumor kill and the fractional catabolic rate of immunoglobulin, which in turn depends on the serum concentration (for IgG).
+50% 이상 줄어들면 partial response, IF 또는 EP 정상이면 complete response
+중요한 것은 M-protein의 감소를 통해 치료 반응 평가를 한다는 것!
+① 환자는 현재 Hb 수치가 낮고(정상 12g/dL 이하), serum calcium 수치가 높습니다.(정상 11mg/dL 이상). 또한 MM의 staging의 두 가지 요소인 albumin과 serum microglobulin 수치가 각각 3.2로 주어진 것으로 보아 multiple myeloma(MM)를 의심할 수 있습니다.
+② MM에서 감염의 주된 원인은 diffuse hypogammaglobulinemia 입니다. 한 종류의 Ig가 다량으로 생성되면 상대적으로 나머지 type의 Ig 생성은 억제되므로 감염에 취약한 상태가 됩니다.
+③ MM의 stage는 β₂M 와 albumin 수치로 판단합니다. 그 중 stage 2가 되는 기준은 β₂M<3.5, albumin<3.5 or β₂M = 3.5-5.5 의 경우인데, 환자는 β₂M와 albumin 수치가 각각 3.2 로 stage 2 에 속합니다.
+④ MM에서 renal failure의 임상 양상은 주로 tubular damage에 의해 발생하며, 대개 glomerulus는 정상이므로 틀린 보기입니다.
+⑤ 자가골수이식 가능여부는 나이와 환자의 상태에 따라 결정됩니다. 나이는 수술 시 만 70세 미만이어야하며, 환자의 상태는 교수님의 설명이 부족해 구글링 해본 결과 Karnofsky scale 90 이상이나 ECOG scale을 보고 판단한다고 합니다.
+위의 환자는 50세로 만 70세 미만을 만족하고, 주어진 조건으로 봤을 때 환자 상태가 자가골수이식이 가능한 정도라고 판단되어 맞는 보기라고 보았습니다.
+문제를 통합적으로 내셔서 관련 이론이 많습니다. 언급된 부분만 첨부하였으니 자세한 부분은 학습부 전체 내용을 참고하시길 바랍니다.
+(7) Clinical manifestations of MM 19王Pま (4가지 증상-CRAB확인!!)
+2) Infection 19Pま
+MM의 주된 사망의 이유는 infection 때문
+② 감염 기전 19Pま
+- Diffuse hypogammaglobulinemia　m/c 원인
+: Decreased production Ig이 한 종류만 많이 생성되면 나머지는 억제됨
+： Increased catabolism of normal Ig : Large M protein 있는 경우 fractional catabolic rate 증가
+3) Renal failure (25%) 19Pま
+② 임상양상: 대개 glomerulus 는 정상
+Tubular에 damage 발생 → light chain excretion과 관련됨
+Acute와 chronic renal failure 모두 동반 가능
+(8) Staging of MM(staging 중요) ★19王Pま
+(10) Treatment ★19王Pま
+Transplant candidate ★19王Pま
+① 자가골수이식 가능한 환자 : 우리나라의 기준으로 최소 70세 이하 & 환자의 condition이 좋을 때
+Ex) 58세 M 컨디션 good : 자가조혈모세포 이식(자가골수이식)
+73세 M 컨디션 good : 항암치료
+자가골수이식 시 melphalan 같은 alkylating agent는 쓰지 않는다!!
+- Thalidomide / Bortezomib / Lenalidomide / Steroid (prednisone or dexamethasone) 등을 조합
+② 자가골수이식 불가능한 고령의 환자 :
+현재 우리나라 보험에서 인정하고 있는 치료 요법은
+- Bortezomib(V), Melphalan(M), Prednisone(P)을 섞는 VMP 요법을 쓰거나,
+또는 induction therapy로 Bortezomib, lenalidomide, dexamethasone를 쓰고 autologous BMT를
+준비하여 시행할 수 있다.
+<18 기출>
+36
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr 37/2.8mg/dL, serum albumin은 2.9g/dL, serum b-2 microglobulin 8.4mg/dL였다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+① 맞는 HLA donor를 찾는다.
+② Bortezomib + Dexmethasone (+/-) thalidomide
+③ 경과 관찰
+④ melphalan을 포함한 치료
+⑤
+매해 출제되는 MM(multiple myeloma)의 특징적 2가지 왕마 그림입니다. 그림을 보고 바로 MM인줄 알아야합니다!
+그리고 MM이라는 것을 진단했으면 MM에서의 큰 줄기에 있는 2가지 topic을 알고 있어야합니다.
+1) MM의 치료법!(바로 이 36번)
+2) MM의 staging(바로 뒤 37번에 역시나 단골처럼 올해도 출제되었습니다)
+- 치료법은 자가골수이식인데, 해줄 수 있느냐 없느냐가 관건입니다. 그 point는 나이입니다!
+- 나이가 60-65세 이하라면(일상생활 큰 문제 없음) melpalan을 쓰지 않고! 스테로이드 + Thalidomide or Bortezomib or Lenalidomide을 써줍니다.
+- 만약 나이가 65세 이상이라면 자가골수이식이 불가능하며 치료약으로 alkyating agent인 melphalna을 써줍니다.
+p.s)단골문제인만큼, 관련이론 한번 제대로 보는 게 좋을 듯합니다. 관련기출도 충분히 추가해놨으니 연습해보세요.
+(2019년) Auto BMT 시행여부를 70세 기준으로 말씀하셨음
+37
+77세 여자 환자로 다발성 골수종 진단을 받았다. 최근 6개월간 체중이 60kg에서 10kg이상 빠지고, 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 21/1.7mg/dL, Serum albumin은 3.7g/dL, SERUM B2-microglobulin은 6.7mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+앞선 문제에서 해설달았듯, MM의 2가지 큰 줄기는
+1) MM의 치료법
+2) MM의 staging
+입니다. 2번째 staging풀이의 point는 B2-microglobulin와 알부민의 수치입니다.
+B2-microglobulin 3.5 이하 & 알부민 3.5 이상 이면 -> 1기
+B2-microglobulin 5.5 이상이면 -> 3기
+그게 아니면 2기라고 저는 이렇게 외웠습니다(3.5 / 5.5 수치 기억하세요!)
+그렇게 문제에 접근하면 B2-microglobulin이 6.7이므로 바로 3기로 되겠죠!
+<17 기출>
+48
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소의 어지러움은 있으나 일상생활에 큰 문제는 없었다, 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr은 37/2.8 mg/dL, Serum albumin은 2.9 g/dL, Serum B2-microglobulin 은 8.4 mg/dL 이었다. Skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+①치료는 혈장반출술(Plasmapheresis)
+②International staging system에 의한 stage II 이다.
+③본 질환의 Bone Lesion은 Osteoblatic Lesion 이어서 bone scan은 진단적 가치가 높다.
+④감염이 자주 발생하는데 이유는 diffuse hypogammaglobulinemia이다.
+⑤증상이 있으므로 alkylating agent(melphalan)을 포함한 항암치료를 시작한다.
+답: ④
+[풀이]특징적 사진을 통해 MM을 진단할 수 있다. 보기와 관련된 학습부 내용만 실었으며, MM에 대해 전반적으로 물어보므로 자세한 내용은 해당 학습부 내용 참조.
+49
+다발성 다발골수종을 진단 과정 중 혈중 M 단백측정 및 골수검사에서 plasma cell 이 10% 이상 보였을 때 증상이 있는 다발골수종을 확진하기 위하여 필요한 myeloma와 연관된 증상이 아닌 것은?
+①Hypercalcemia
+②Anemia
+③Renal insufficiency
+④1개 이상의 osteolytic lesion
+⑤pneumonia
+답: ⑤
+[풀이]Pneumonia는 MM의 특징이 아니다.
+<16 기출>
+59. 58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소의 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dl, 백혈구 2,700/mm³, 혈소판 136,000/mm³, BUN/Cr은 37/2.8 mg/dl, Serum albumin은 2.9g/dl, Serum B2-microglobulin은 8.4mg/dl이었다. Skull 사진 및 골수검사 사진은 다음과 같다. 본 환자의 가장 적절한 치료는?
+① 혈장반출술(Plasmapheresis)
+② 특별한 치료 필요 없다. (Observation)
+③ 예후 안 좋은 타인골수이식 대상자로 형제, 자매간 HLA typing부터 시행한다.
+④ 자가골수이식 대상 가능자로 Dexamethasone이나 non-myelotoxic drug으로 치료를 시작한다.
+⑤ 증상이 있으므로 Alkylating agent(melphalan)을 포함한 항암치료를 시작한다.
+[정답] : ④
+[풀이]
+*좌측 X-ray : 머리에 구멍 뚫린 듯 보이면 MM - 이 사진만으로 진단하셔야해요..
+-The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma.
+-The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+*우측 세포 염색: 염색질이 청색이고 핵이 한쪽에 쏠려있는 plasma cell
+61. 68세 남자환자로 빈혈을 주소로 내원하였다. 평소 조금 피곤한 것 이외에는 일상생활에는 특이한 점이 없었고 최근 6개월간 체중이 60kg에서 10kg이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 9.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 22/1.5mg/dL, Serum albumin은 3.6g/dL, SERUM B2-microglobulin은 2.3 mg/dL serum LDH 480이었다. 복부 및 흉부 CT상 특이소견 없었다. 골수검사소견은 다음과 같다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : ①
+[풀이]
+Staging of MM(staging 중요)
+※ international staging system
+→ 진단 수치 3.5, 5.5 외우세요 !
+SERUM B2-microglobulin은 2.3 mg/dL < 3.5
+Serum albumin은 3.6g/dL > 3.5
+이므로 1기입니다.
+10
+73세 남자이다. 어지러움을 주소로 내원하였다. 혈색소 6.4g.dL, 백혈구 5,200mm3, 혈소판 121,000/mm3, PT 10.3sec 와 aPTT 34sec, BUN/Cr 은 28/1.7 mg/dL, Serum protein electrophoresis 상 Monoclonal gammopathy관찰되고 있었다. 골수흡인액 검사는 아래와 같았고 허리의 압박골절은 있었지만 신경학적 증상은 없었다. 초치료로 가장 적합한 것은?
+① 고용량스테로이드 및 응급방사선 치료
+② 자가골수이식을 시행하기 위한 준비를 시작한다.
+③ Bortezomib + melphalan + prednison
+④ observation
+⑤ ABVD
+답 : ③
+현재 환자는 anemia 증상이 있고, monoclonal gammopathy가 있는 것으로 보아 multiple myeloma가 의심됩니다.
+MM의 대표적인 증상(CRAB) 중 Anemia가 있으니 치료를 해야 하는데, 먼저 골수이식의 적응증이 되는지 판단해야 합니다. 환자의 나이가 73세 이므로 자가골수이식은 불가능합니다. 자가골수이식이 불가능한 경우에는 melphalan을 포함한 항암치료를 해야하므로 ③이 옳은 보기가 됩니다.
+Treatment 방법 ★19王Pま
+① myeloma 진단 : monoclonal gammopathy가 있는지 EP로 확인 or BM사진에서 plasma cell 확인
+② 증상여부를 CRAB로 판단하여
+③ 증상이 없으면 관찰
+④ 증상이 있으면 골수이식의 적응증이 되는지 판단
+- 우리나라 기준 70세 & 환자의 condition 고려하여 가능하면 골수이식 하는 것을 기본으로 함
+⑤ 자가골수이식이 가능하다면 melphalan 쓰지 말고
+( melphalan은 골수를 상하게 하는 항암제이므로 자가골수를 미리 보관할 수 없음)
+⑥ 불가능 하다면 melphalan 쓴다!
+Transplant candidate ★19王Pま
+① 자가골수이식 가능한 환자 : 우리나라의 기준으로 최소 70세 이하 & 환자의 condition이 좋을 때
+Ex) 58세 M 컨디션 good : 자가조혈모세포 이식(자가골수이식)
+73세 M 컨디션 good : 항암치료
+자가골수이식 시 melphalan 같은 alkylating agent는 쓰지 않는다!!
+- Thalidomide / Bortezomib / Lenalidomide / Steroid (prednisone or dexamethasone) 등을 조합
+- Highdose therapy supported by ASCT (autologos stem cell therapy)
+- improve RR, PFS, OS
+- compared with conventional-dose chemotheray
+② 자가골수이식 불가능한 고령의 환자 :
+현재 우리나라 보험에서 인정하고 있는 치료 요법은
+- Bortezomib(V), Melphalan(M), Prednisone(P)을 섞는 VMP 요법을 쓰거나,
+또는 induction therapy로 Bortezomib, lenalidomide, dexamethasone를 쓰고 autologous BMT를
+준비하여 시행할 수 있다.
+<18 기출>
+36
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr 37/2.8mg/dL, serum albumin은 2.9g/dL, serum b-2 microglobulin 8.4mg/dL였다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+① 맞는 HLA donor를 찾는다.
+② Bortezomib + Dexmethasone (+/-) thalidomide
+③ 경과 관찰
+④ melphalan을 포함한 치료
+⑤
+매해 출제되는 MM(multiple myeloma)의 특징적 2가지 왕마 그림입니다. 그림을 보고 바로 MM인줄 알아야합니다!
+그리고 MM이라는 것을 진단했으면 MM에서의 큰 줄기에 있는 2가지 topic을 알고 있어야합니다.
+1) MM의 치료법!(바로 이 36번)
+2) MM의 staging(바로 뒤 37번에 역시나 단골처럼 올해도 출제되었습니다)
+- 치료법은 자가골수이식인데, 해줄 수 있느냐 없느냐가 관건입니다. 그 point는 나이입니다!
+- 나이가 60-65세 이하라면(일상생활 큰 문제 없음) melpalan을 쓰지 않고! 스테로이드 + Thalidomide or Bortezomib or Lenalidomide을 써줍니다.
+- 만약 나이가 65세 이상이라면 자가골수이식이 불가능하며 치료약으로 alkyating agent인 melphalna을 써줍니다.
+p.s)단골문제인만큼, 관련이론 한번 제대로 보는 게 좋을 듯합니다. 관련기출도 충분히 추가해놨으니 연습해보세요. (2019년) Auto BMT 시행여부를 70세 기준으로 말씀하셨음
+<15 기출>
+61. 50세 남자가 요통을 주소로 내원했다. 혈청단백이 상승되어있고 A/G Ratio 가 역전되어 있어서 검사를 시행하였다. 혈색소 8.7g/dL 백혈구 5300/mm3 platelet 323000/mm3 BUN/Cr 31/1.2mg/dL serum caldium level 12.9g/dL였다. serum protein electrophoresis 상 Monoclonal gammopathy가 관찰되고 있었고 골수검사상 plasmacell 15% 관찰되었다. 추천되는 치료요법은?
+①R-CHOP
+②Close observation
+③ idarubicin + Ara-C
+④ Thalidomide + dexametasone
+⑤ Velcade + Melphalan + prednisone
+[정답] : 4
+[풀이] BM에 plasma cell이 10%이상 & serum에서 monoclonal gammapathy관찰 되므로 MM가능성 있고 CRAB (anemia, renal failure, hypercalcemia, lytic bone lesion)이라고 하는 4가지 특징적인 MM의 증상중 빈혈과 hypercalcemia가 있으므로 MM -> 65세이하이므로 자가골수 이식 대상자에 해당, 자가골수이식시는 melphalan 사용안함
+lenalidomide + dexamethasone 이있는데
+lenalidomide가 thalidomide 대체하는 신약이라 함.
+<14 기출>
+71. 72세 남자 환자이다. 어지러움을 주소로 내원하였다. 혈색소 6.3g/dL, 백혈구 3,700/mm3, 혈소판 126,000/mm3, BUN/Cr은 23/2.2mg/dL, Serum albumin은 2.7g/dL, Serum β2-microglobulin은 6.2mg/dL이었다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자의 가장 적절한 치료는?
+➀ 혈장반출술(Plasmapheresis)
+➁ 특별히 치료할 필요 없다(Observation)
+➂ 예후 안 좋은 타인골수이식 대상자로 형제, 자매간 HLA typing부터 시행한다.
+➃ 자가골수이식 가능자로 Dexametasone이나 nonmyelotoxic drug으로 치료를 시작한다.
+➄ 증상이 있으므로 Alkylating agent (melphalan)을 포함한 항암치료를 시작한다.
+[정답] : 5
+[풀이]
+첫 번째 skull사진에서 머리에 구멍 뚫린 듯 보이는 것이 CRAB증상 중 bone involvement를 보여주고 있는 것입니다. 따라서 Multiple myeloma(MM)임을 알 수 있습니다.
+두 번째 골수 검사 사진에서 파랑 세포질의 plasma cell이 보이면 MM을 의미합니다.
+MM에서 65세 이상은 자가골수이식이 불가능하므로 Melphalan을 포함한 신약들을 섞어서 치료합니다.
+2018
+36
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr 37/2.8mg/dL, serum albumin은 2.9g/dL, serum b-2 microglobulin 8.4mg/dL였다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+① 맞는 HLA donor를 찾는다.
+② Bortezomib + Dexmethasone (+/-) thalidomide
+③ 경과 관찰
+④ melphalan을 포함한 치료
+⑤
+매해 출제되는 MM(multiple myeloma)의 특징적 2가지 왕마 그림입니다. 그림을 보고 바로 MM인줄 알아야합니다!
+그리고 MM이라는 것을 진단했으면 MM에서의 큰 줄기에 있는 2가지 topic을 알고 있어야합니다.
+1) MM의 치료법!(바로 이 36번)
+2) MM의 staging(바로 뒤 37번에 역시나 단골처럼 올해도 출제되었습니다)
+- 치료법은 자가골수이식인데, 해줄 수 있느냐 없느냐가 관건입니다. 그 point는 나이입니다!
+- 나이가 60-65세 이하라면(일상생활 큰 문제 없음) melpalan을 쓰지 않고! 스테로이드 + Thalidomide or Bortezomib or Lenalidomide을 써줍니다.
+- 만약 나이가 65세 이상이라면 자가골수이식이 불가능하며 치료약으로 alkyating agent인 melphalna을 써줍니다.
+p.s)단골문제인만큼, 관련이론 한번 제대로 보는 게 좋을 듯합니다. 관련기출도 충분히 추가해놨으니 연습해보세요.
+(2019년) Auto BMT 시행여부를 70세 기준으로 말씀하셨음
+37
+77세 여자 환자로 다발성 골수종 진단을 받았다. 최근 6개월간 체중이 60kg에서 10kg이상 빠지고, 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 21/1.7mg/dL, Serum albumin은 3.7g/dL, SERUM B2-microglobulin은 6.7mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+앞선 문제에서 해설달았듯, MM의 2가지 큰 줄기는
+1) MM의 치료법
+2) MM의 staging
+입니다. 2번째 staging풀이의 point는 B2-microglobulin와 알부민의 수치입니다.
+B2-microglobulin 3.5 이하 & 알부민 3.5 이상 이면 -> 1기
+B2-microglobulin 5.5 이상이면 -> 3기
+그게 아니면 2기라고 저는 이렇게 외웠습니다(3.5 / 5.5 수치 기억하세요!)
+그렇게 문제에 접근하면 B2-microglobulin이 6.7이므로 바로 3기로 되겠죠!
+86
+Multiple myeloma에 대한 설명으로 옳은 것은? (보기 미복원)
+답 : 답이 없었음
+시험 중간에 박상곤 교수님께서 “문제를 어렵게 내려고 꼬다 보니 답이 없어져 버렸다”고 말씀하신 문제였습니다.
+그 동안에는 MM에 대한 치료와 ISS staging에 대한 문제가 대부분이였는데, 이번엔 정의와 특징을 물어보는 문제였습니다.
+보기 중에 MM의 정의에 대한 보기가 있었습니다.
+2017
+답: ④
+48
+58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소의 어지러움은 있으나 일상생활에 큰 문제는 없었다, 혈색소 7.3g/dL, 백혈구 2,700/mm3, 혈소판 136,000/mm3, BUN/Cr은 37/2.8 mg/dL, Serum albumin은 2.9 g/dL, Serum B2-microglobulin 은 8.4 mg/dL 이었다. Skull 사진 및 골수검사 사진은 다음과 같다. 본 환자에 대한 옳은 설명은?
+①치료는 혈장반출술(Plasmapheresis)
+②International staging system에 의한 stage II 이다.
+③본 질환의 Bone Lesion은 Osteoblatic Lesion 이어서 bone scan은 진단적 가치가 높다.
+④감염이 자주 발생하는데 이유는 diffuse hypogammaglobulinemia이다.
+⑤증상이 있으므로 alkylating agent(melphalan)을 포함한 항암치료를 시작한다.
+[풀이]특징적 사진을 통해 MM을 진단할 수 있다. 보기와 관련된 학습부 내용만 실었으며, MM에 대해 전반적으로 물어보므로 자세한 내용은 해당 학습부 내용 참조.
+49
+다발성 다발골수종을 진단 과정 중 혈중 M 단백측정 및 골수검사에서 plasma cell 이 10% 이상 보였을 때 증상이 있는 다발골수종을 확진하기 위하여 필요한 myeloma와 연관된 증상이 아닌 것은?
+①Hypercalcemia
+②Anemia
+③Renal insufficiency
+④1개 이상의 osteolytic lesion
+⑤pneumonia
+답: ⑤
+[풀이]Pneumonia는 MM의 특징이 아니다.
+(2) MM 특징 17P王ま (CRAB)
+① organ dysfunction and symptom of bone pain(Osteolytic bone lesions) or fracture
+② renal failure => 고칼슘혈증으로 인한 손상
+③ susceptibility to infection => Ig가 하나만 너무 증가해 막상 필요한 항체생성은 저조
+④ anemia => bone marrow를 plasma cell이 너무 차지함
+⑤ hypercalcemia => 골흡수로 혈청칼슘 상승
+⑥ occasionally clotting abnormality => 여러 Ig때문
+⑦ neurogic symptoms => amyloid등에 의해
+⑧ vascular manifestation of hyperviscosity
+★CRAB : hypercalcemia, renal failure, anemia, bone lesion
+2016
+59. 58세 남자 환자이다. 어지러움을 주소로 내원하였다. 다소의 어지러움은 있으나 일상생활에 큰 문제는 없었다. 혈색소 7.3g/dl, 백혈구 2,700/mm³, 혈소판 136,000/mm³, BUN/Cr은 37/2.8 mg/dl, Serum albumin은 2.9g/dl, Serum B2-microglobulin은 8.4mg/dl이었다. Skull 사진 및 골수검사 사진은 다음과 같다. 본 환자의 가장 적절한 치료는?
+① 혈장반출술(Plasmapheresis)
+② 특별한 치료 필요 없다. (Observation)
+③ 예후 안 좋은 타인골수이식 대상자로 형제, 자매간 HLA typing부터 시행한다.
+④ 자가골수이식 대상 가능자로 Dexamethasone이나 non-myelotoxic drug으로 치료를 시작한다.
+⑤ 증상이 있으므로 Alkylating agent(melphalan)을 포함한 항암치료를 시작한다.
+[정답] : ④
+[풀이]
+*좌측 X-ray : 머리에 구멍 뚫린 듯 보이면 MM - 이 사진만으로 진단하셔야해요..
+-The skull demonstrates the typical "punched out" lesions characteristic of multiple myeloma.
+-The lesion represents a purely osteolytic lesion with little or no osteoblastic activity.
+*우측 세포 염색: 염색질이 청색이고 핵이 한쪽에 쏠려있는 plasma cell
+<Multiple Myeloma>
+: Bone marrow에 plasma cell 10%이상, serum에서 monoclonal gammapathy가 있으면 MM일 수 있다.
+(1)Clinical manifestations(CRAB)
+① Hypercalcemia: hypercalcemia는 skeletal destruction 때문이고, skeletal destruction은 tumor expansion이나 osteoclast를 활성화시키는 인자에 의해 일어난다. 이로 인해 Bone lysis가 일어나, bone scan에 나타나지 않는 lytic bone lesion이 hypercalcemia와 함께 나타난다.
+② Renal failure: Hypercalcemia(bone lesion 때문), Glomerulus에 amyloid 축적
+③ Anemia : 확장하는 tumor cell이 정상 marrow을 replacement 해버림, tumor cell에 만드는 factor에 의해 hematopoiesis가 억제됨. tumor cell에 의한 Ab 때문에 mild한 hemolysis가 있다.
+④ Infection : Diffuse hypogammaglobulinemia(Decreased production : myeloma cell의 억제 물질 생산, Increased catabolism of normal Ig : Large M protein이 있는 경우 fractional catabolic rate 증가)
+⑤ Neurologic symptom : Hyperviscosity(blood flow 장애), headache, fatigue, visual disturbance, retinopathy, Spinal cord compression d/t bone damage and collapse
+⑥ Bleeding : tumor로 인한 protein factor의 이상
+(2)Treatment: CRAB 중 하나만 있으면 치료시작
+① Steroid(Glucocorticoid)는 tumor mass를 줄여주고, bone 파괴를 줄일 수 있어 Hypercalcemia에 효과가 있다
+② Transplant candidate
+-이식이 가능한 경우는 60~65세 이하, performance state가 좋은 경우
+-Highdose therapy supported by autologous stem cell therapy (자가골수이식)
+-Melphalan은 강한 myelotoxic효과로 본인 세포를 모을 수 없으므로 melphalan 등 alkyating 항암제는 쓰면 안됨.
+③ Non transplant candidate
+-Intermittent pulses of an alkylating agent (melphalan, cyclophosphamide) + prednisone administered for 4 to 7 days every 4 to 6 weeks
+(-> 원래 MPT(Melphalan, Prednisone, thalidomide)가 표준이었으나 thalidomide가 보험이 안되는 관계로 우리나라는 BMP(Bortezomib, Melphalan, Prednisone)사용)
+61. 68세 남자환자로 빈혈을 주소로 내원하였다. 평소 조금 피곤한 것 이외에는 일상생활에는 특이한 점이 없었고 최근 6개월간 체중이 60kg에서 10kg이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 9.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 22/1.5mg/dL, Serum albumin은 3.6g/dL, SERUM B2-microglobulin은 2.3 mg/dL serum LDH 480이었다. 복부 및 흉부 CT상 특이소견 없었다. 골수검사소견은 다음과 같다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : ①
+[풀이]
+Staging of MM(staging 중요)
+※ international staging system
+→ 진단 수치 3.5, 5.5 외우세요 !
+SERUM B2-microglobulin은 2.3 mg/dL < 3.5
+Serum albumin은 3.6g/dL > 3.5
+이므로 1기입니다.
+Plasma cell disorder (2022/08/23)
+혈액종양학 – 이슬비교수님 15-1번
+2015 기출
+61. 50세 남자가 요통을 주소로 내원했다. 혈청단백이 상승되어있고 A/G Ratio 가 역전되어 있어서 검사를 시행하였다. 혈색소 8.7g/dL 백혈구 5300/mm3 platelet 323000/mm3 BUN/Cr 31/1.2mg/dL serum caldium level 12.9g/dL였다. serum protein electrophoresis 상 Monoclonal gammopathy가 관찰되고 있었고 골수검사상 plasmacell 15% 관찰되었다. 추천되는 치료요법은?
+①R-CHOP
+②Close observation
+③ idarubicin + Ara-C
+④ Thalidomide + dexametasone
+⑤ Velcade + Melphalan + prednisone
+[정답] : 4
+[풀이] BM에 plasma cell이 10%이상 & serum에서 monoclonal gammapathy관찰 되므로 MM가능성 있고 CRAB (anemia, renal failure, hypercalcemia, lytic bone lesion)이라고 하는 4가지 특징적인 MM의 증상중 빈혈과 hypercalcemia가 있으므로 MM -> 65세이하이므로 자가골수 이식 대상자에 해당, 자가골수이식시는 melphalan 사용안함
+lenalidomide + dexamethasone 이있는데
+lenalidomide가 thalidomide 대체하는 신약이라 함.
+62. 67세 여자 환자로 다발성 골수종 진단을 받았다. 혈색소 8.2g/dL WBC 5400/mm3 platelet 164000/mm3 BUN/Cr 21/1.7mg/dL Serum albumin 3.2g/dL serum B2-microglobulin 4.2mg/dL였다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING은?
+① 1기 ② 2기 ③ 3기 ④ 4기 ⑤ 5기
+[정답] : 2
+[풀이]
+다발성 골수종(MM)의 Staging & 예후인자
+① 예전 staging : Durie-salmon staging system
+→ 예후와 연관성 적음
+→ symptomatic MM, asymptomatic MM 둘다에 적용가능
+② 최근 staging : ISS(International Staging System)
+→ 혈청 내 M ptn 과 albumin level에 따라 병기를 나눔
+→ 예후와 연관성이 커서 현재는 이것을 사용한다.
+(15Pま중요예후인자 : serum M ptn (=γ-immunoglobulin) level )
+→ 그러나 오직 symptomatic MM에 대해서만 적용가능하다.
+-M ptn 이 3.5미만이고 albumin이 3.5이상이면 stage Ⅰ이고 생존기간은 62개월
+-M ptn 이 3.5이상이고 albumin이 3.5미만 또는 혈청 내 M ptn 이 3.5~5.5이면 stage Ⅱ이고 생존기간은 44개월
+-M ptn이 5.5이상이면 stage Ⅲ이고 생존기간은 29개월
+15Pま가장 중요한 예후인자는 serum M ptn (=γ-immunoglobulin) level !!
+2014 기출
+71. 72세 남자 환자이다. 어지러움을 주소로 내원하였다. 혈색소 6.3g/dL, 백혈구 3,700/mm3, 혈소판 126,000/mm3, BUN/Cr은 23/2.2mg/dL, Serum albumin은 2.7g/dL, Serum β2-microglobulin은 6.2mg/dL이었다. skull 사진 및 골수검사 사진은 다음과 같다. 본 환자의 가장 적절한 치료는?
+➀ 혈장반출술(Plasmapheresis)
+➁ 특별히 치료할 필요 없다(Observation)
+➂ 예후 안 좋은 타인골수이식 대상자로 형제, 자매간 HLA typing부터 시행한다.
+➃ 자가골수이식 가능자로 Dexametasone이나 nonmyelotoxic drug으로 치료를 시작한다.
+➄ 증상이 있으므로 Alkylating agent (melphalan)을 포함한 항암치료를 시작한다.
+[정답] : 5
+[풀이]
+첫 번째 skull사진에서 머리에 구멍 뚫린 듯 보이는 것이 CRAB증상 중 bone involvement를 보여주고 있는 것입니다. 따라서 Multiple myeloma(MM)임을 알 수 있습니다.
+두 번째 골수 검사 사진에서 파랑 세포질의 plasma cell이 보이면 MM을 의미합니다.
+MM에서 65세 이상은 자가골수이식이 불가능하므로 Melphalan을 포함한 신약들을 섞어서 치료합니다.
+79. 77세 여자 환자로 다발성 골수종 진단 받았다. 최근 6개월간 체중이 60kg에서 10kg 이상 빠지고 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL , 백혈구 5600/mm³ , 혈소판 146,00/mm³ , BUN/Cr은 21/1.7mg/dL , serum albumin은 3.2g/dL , SERUM B2-microglobulin은 7.0mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기
+② 2기
+③ 3기
+④ 2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : 3
+[풀이]
+Staging of MM(staging 중요) 14P王ま
+※ international staging system
+→ 진단 수치 3.5, 5.5 외우세요 !
+- MM staging 에 사용되는 두가지 요소
+: β₂-microglobulin과 알부민
+- Ⅰ, Ⅱ, Ⅲ로 stage를 구분
+- single most powerful predictor of survival : β₂M
+2013 기출
+19. 50세 남자환자이다. 피검사 이상으로 혈액종양내과에 내원하였다. serum protein이 상승되어 있고 A/G ratio 역전되어 있어서 검사를 시행하였다. 혈색소 8.7g/dl, 백혈구 5,300/mm3, 혈소판 323,000/mm3, PT 11.2sec와 aPTT 32sec, BUN/Cr은 32/2.1mg/dl, serum calcium level은 12.9g/dl, simple X-ray 상 lytic bone lesion은 관찰되지 않았다. Serum protein electophoresis 상 Monoclonal gammapathy 관찰되고 있었고 골수검사상 plasma cell 15% 관찰되고 있었다. 본 환자에게 첫 번째로 추천되는 치료요법은?
+①R-CHOP
+②Velcade + Melphalan + Prednisone
+③Plasmapheresis
+④Thalidomide + Dexametasone
+⑤Close observation
+[정답] : 4
+[풀이]
+BM에 plasma cell이 10%이상 & serum에서 monoclonal gammapathy관찰 되므로 MM가능성 있고 CRAB (anemia, renal failure, hypercalcemia, lytic bone lesion)이라고 하는 4가지 특징적인 MM의 증상중 빈혈과 hypercalcemia가 있으므로 MM -> 65세이하이므로 자가골수 이식 대상자에 해당, 자가골수이식시는 melphalan 사용안함
+p36에 알고리즘보면 lenalidomide + dexamethasone 이있는데 lenalidomide가 thalidomide 대체하는 신약이라함.
+20. 77세 여자 환자로 다발성 골수종 진단을 받았다. 최근 6개월간 체중이 60kg에서 10kg이상 빠지고, 최근 들어 식은땀을 많이 흘린 과거력이 있다. 혈색소 7.8g/dL, 백혈구 5600/mm3, 혈소판 146,000/mm3, BUN/Cr은 21/1.7mg/dL, Serum albumin은 3.2g/dL, SERUM B2-microglobulin은 4.0mg/dL 이었다. 본 환자의 INTERNATIONAL STAGING SYSTEM에 의한 STAGING을 시행하세요.
+① 1기 ② 2기 ③ 3기 ④2B기
+⑤ 현재 검사로는 판정할 수 없다.
+[정답] : 4 → 2
+[풀이]
+▶MM의 STAGING입니다. 우선 GRADE를 확인해야 합니다.
+위에서 주어진 수치를 가지고 비교하면, B2-Microglobulin이 4.0 이므로 grade Ⅱ가 됩니다. 추가적으로 최근 6개월 동안 체중의 10kg! 즉 10%이상의 체중 감량이 있었으므로 B SYMPTOM이 있었다고 할 수 있습니다. B SYMPTOM은 아래 내용 참고해주세요!
+★ B SYMPTOM Pま
+-Fever: 감기, 폐렴도 없는데 열이 나면 그땐 lymphoma를 생각해봐야 하는데, 검사 전 1개월 동안 원인 없이38oC이상의 열이 지속되거나 반복되는 경우
+-Night sweat: 검사 전 1개월 동안 속옷이 젖을 정도의 Night sweat이 반복되는 경우
+-Weight loss: 검사 전 6개월 동안 원래 체중의 10% 이상이 특별한 원인 없이 감소한 경우
+*이 중 한 가지라도 있으면 up staging됩니다.
+25. 69세 남자이다. 어지러움을 주소로 내원하였다. 혈색소 6.4g/dL, 백혈구 5,200/mm3, 혈소판 131,000/mm3, PT 10.3sec와 aPTT 34sec, BUN/Cr은 28/1.8mg/dL, Serum protein electrophoresis 상 Monoclonal gammopathy가 관찰되고 있었다. 골수흡인액 검사는 아래와 같았고, 허리 MRI 소견은 L4, 5부위에 압박 골정 소견이 보이고 있었다. 환자는 입원 중 갑자기 발생된 허리통증 및 하지 감각저하를 호소하였다. 현재 본 환자에서 시
