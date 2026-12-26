@@ -106,3 +106,5 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
 - 색인: `data/<slug>/ask/lectures.json`(강의 번호·제목·교수·판)과 `lecNN.txt`(정리본) → build가 `<slug>/ask/meta.json · t/NN.json(역색인, 한글 두 글자·영문 단어 BM25) · c/NN.json(조각 [강의, 소제목, 본문])`을 만든다.
 - 페이지: 색인이 있는 과목만 상단 메뉴 「홍렌AI」 탭(#ai, 큰 화면 대화)과 오른쪽 아래 「홍렌AI」 버튼(시험 중에는 숨김). 누를 때 `assets/ask.js`를 불러온다.
 - AI 답변: `config/ask.json`의 `worker`가 있으면 `POST <worker>/ask {slug,name,q,sel,ctx,lecs}` → Worker가 같은 색인으로 구절을 찾아 Gemini → Groq → OpenRouter 순으로 답한다. 없거나 실패하면 구절만 보여 준다. 배포: `cloudflare/README.md`.
+
+- `cr`(선택): 공개 자료 사진의 출처·라이선스 `[{t,u}]`, `orig`(선택): 해설의 「원본 사진 보기」 버튼 `[{t:"2025년 복원해설 PDF 156쪽",u:드라이브 /view 주소}]`. orig는 로그인해야 열리는 학과 드라이브 파일만 쓰고, 둘 다 답을 확인한 뒤에만 보인다.

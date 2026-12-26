@@ -63,6 +63,10 @@ def check(slug):
         if 'low' in x and (x.get('v') or not isinstance(x['low'], list) or not x['low'] or not set(x['low']) <= set(x.get('keys', []))): errs.append(f"{tag} low={x['low']} (정답률이 낮았던 기출 번호를 keys에서 골라 목록으로)")
         if x.get('ok') is False and x.get('vb'): errs.append(f'{tag} 미검증(ok:false)인데 vb가 있음')
         if x.get('ok') is True and not x.get('vb') and slug != 'endo': warns.append(f'{tag} 검증됨인데 vb(초안|검안) 없음')
+        for r in x.get('orig', []):  # 「원본 사진 보기」 버튼: 로그인해야 열리는 학과 드라이브 파일만
+            if not re.fullmatch(r'https://drive\.google\.com/file/d/[\w-]+/view', r.get('u', '')) or not re.search(r'\d+쪽$', r.get('t', '')): errs.append(f'{tag} orig {r}')
+        for r in x.get('cr', []):
+            if not r.get('u', '').startswith('https://') or not r.get('t'): errs.append(f'{tag} cr {r}')
         for s in x.get('img', []):
             if not (R / slug / s).exists(): errs.append(f'{tag} 그림 없음 {s}')
         if not x.get('v'):
