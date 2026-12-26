@@ -1,0 +1,212 @@
+{
+ "updated": "2026-12-26",
+ "note": "2026년 생식의학 학습부 검안본으로 강의마다 만든 정리표 23개입니다. 올해 교수님 강조(26Pま)와 2025·2023·2022·2021·2020년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되어 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "김수아",
+   "items": [
+    {
+     "title": "생식생리",
+     "html": "summary/repro-phys.html",
+     "img": "summary/repro-phys.jpg",
+     "pdf": "summary/repro-phys.pdf",
+     "src": "26 학습부 06번(검안) · 생식생리"
+    },
+    {
+     "title": "무월경과 고프로락틴혈증",
+     "html": "summary/amenorrhea.html",
+     "img": "summary/amenorrhea.jpg",
+     "pdf": "summary/amenorrhea.pdf",
+     "src": "26 학습부 12번(검안) · 무월경·고프로락틴혈증"
+    },
+    {
+     "title": "폐경",
+     "html": "summary/menopause.html",
+     "img": "summary/menopause.jpg",
+     "pdf": "summary/menopause.pdf",
+     "src": "26 학습부 13번(검안) · 폐경"
+    },
+    {
+     "title": "불임",
+     "html": "summary/infertility.html",
+     "img": "summary/infertility.jpg",
+     "pdf": "summary/infertility.pdf",
+     "src": "26 학습부 22번(검안) · 불임"
+    }
+   ]
+  },
+  {
+   "prof": "유현주",
+   "items": [
+    {
+     "title": "임신 초기 관리",
+     "html": "summary/early-preg.html",
+     "img": "summary/early-preg.jpg",
+     "pdf": "summary/early-preg.pdf",
+     "src": "26 학습부 01번(검안) · 임신초기관리"
+    },
+    {
+     "title": "임신 중기 관리",
+     "html": "summary/mid-preg.html",
+     "img": "summary/mid-preg.jpg",
+     "pdf": "summary/mid-preg.pdf",
+     "src": "26 학습부 07번(검안) · 임신중기관리"
+    },
+    {
+     "title": "임신 말기 관리",
+     "html": "summary/late-preg.html",
+     "img": "summary/late-preg.jpg",
+     "pdf": "summary/late-preg.pdf",
+     "src": "26 학습부 10번(검안) · 임신말기관리"
+    },
+    {
+     "title": "임신 중 내과 질환",
+     "html": "summary/preg-disease.html",
+     "img": "summary/preg-disease.jpg",
+     "pdf": "summary/preg-disease.pdf",
+     "src": "26 학습부 20번(검안) · 임신중 내과질환"
+    }
+   ]
+  },
+  {
+   "prof": "최지현",
+   "items": [
+    {
+     "title": "산욕기와 신생아",
+     "html": "summary/puerperium.html",
+     "img": "summary/puerperium.jpg",
+     "pdf": "summary/puerperium.pdf",
+     "src": "26 학습부 04번(검안) · 산욕기와 신생아"
+    },
+    {
+     "title": "정상분만",
+     "html": "summary/normal-labor.html",
+     "img": "summary/normal-labor.jpg",
+     "pdf": "summary/normal-labor.pdf",
+     "src": "26 학습부 19번(검안) · 정상분만"
+    },
+    {
+     "title": "난산",
+     "html": "summary/dystocia.html",
+     "img": "summary/dystocia.jpg",
+     "pdf": "summary/dystocia.pdf",
+     "src": "26 학습부 21번(검안) · 난산"
+    }
+   ]
+  },
+  {
+   "prof": "안태규",
+   "items": [
+    {
+     "title": "부인과 개요 — 골반의 뼈와 근육, 혈관, 자궁의 인대와 부속기",
+     "html": "summary/gyn-anat.html",
+     "img": "summary/gyn-anat.jpg",
+     "pdf": "summary/gyn-anat.pdf",
+     "src": "26 학습부 02번(검안) · 부인과개요"
+    },
+    {
+     "title": "부인과 검사와 자궁경부종양 — 세포진, 질확대경, CIN",
+     "html": "summary/cx-pap.html",
+     "img": "summary/cx-pap.jpg",
+     "pdf": "summary/cx-pap.pdf",
+     "src": "26 학습부 03번(검안) · 부인과 검사 및 자궁경부종양"
+    },
+    {
+     "title": "자궁경부암, 난소암 — 병기와 치료, 난소종양의 분류",
+     "html": "summary/cx-ov-ca.html",
+     "img": "summary/cx-ov-ca.jpg",
+     "pdf": "summary/cx-ov-ca.pdf",
+     "src": "26 학습부 14번(검안) · 자궁경부암·난소암"
+    },
+    {
+     "title": "자궁내막증식증, 자궁내막암, 임신성 융모질환",
+     "html": "summary/em-gtd.html",
+     "img": "summary/em-gtd.jpg",
+     "pdf": "summary/em-gtd.pdf",
+     "src": "26 학습부 18번(검안) · 자궁내막증식증·내막암·임신성융모막질환"
+    }
+   ]
+  },
+  {
+   "prof": "허수민",
+   "items": [
+    {
+     "title": "일반부인과학과 감염 — 자궁외임신, 근종, 자궁내막증, 성매개병",
+     "html": "summary/gyn-gen.html",
+     "img": "summary/gyn-gen.jpg",
+     "pdf": "summary/gyn-gen.pdf",
+     "src": "26 학습부 05번(검안) · 일반부인과학 및 감염"
+    },
+    {
+     "title": "가족계획과 성폭력",
+     "html": "summary/contraception.html",
+     "img": "summary/contraception.jpg",
+     "pdf": "summary/contraception.pdf",
+     "src": "26 학습부 08번(검안) · 가족계획 및 성폭행"
+    },
+    {
+     "title": "비정상 자궁출혈",
+     "html": "summary/aub.html",
+     "img": "summary/aub.jpg",
+     "pdf": "summary/aub.pdf",
+     "src": "26 학습부 11번(검안) · 비정상자궁출혈"
+    }
+   ]
+  },
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "생식기계 영상의학 — 자궁과 난소의 MRI, 자궁난관조영술, 전립선과 고환",
+     "html": "summary/gu-image.html",
+     "img": "summary/gu-image.jpg",
+     "pdf": "summary/gu-image.pdf",
+     "src": "26 학습부 09번(검안) · 생식기계 영상의학"
+    }
+   ]
+  },
+  {
+   "prof": "김민석",
+   "items": [
+    {
+     "title": "남성불임, 성기능장애 — 발기와 발기부전, 정계정맥류, 정액검사",
+     "html": "summary/andro.html",
+     "img": "summary/andro.jpg",
+     "pdf": "summary/andro.pdf",
+     "src": "26 학습부 15번(검안) · 남성불임·성기능장애"
+    }
+   ]
+  },
+  {
+   "prof": "김유석",
+   "items": [
+    {
+     "title": "유방질환 1,2 — 구조, 양성질환, 염증, 영상과 조직검사",
+     "html": "summary/breast-benign.html",
+     "img": "summary/breast-benign.jpg",
+     "pdf": "summary/breast-benign.pdf",
+     "src": "26 학습부 16번(검안) · 유방질환 1, 2"
+    },
+    {
+     "title": "유방질환 3,4 — 병기, 수술, 방사선과 전신치료, 드문 종양",
+     "html": "summary/breast-ca.html",
+     "img": "summary/breast-ca.jpg",
+     "pdf": "summary/breast-ca.pdf",
+     "src": "26 학습부 17번(검안) · 유방질환 3, 4"
+    }
+   ]
+  },
+  {
+   "prof": "천지선",
+   "items": [
+    {
+     "title": "유방성형 — 재건 방법, 피판의 혈관경, 보형물",
+     "html": "summary/breast-recon.html",
+     "img": "summary/breast-recon.jpg",
+     "pdf": "summary/breast-recon.pdf",
+     "src": "26 학습부 23번(검안) · 유방성형"
+    }
+   ]
+  }
+ ]
+}
