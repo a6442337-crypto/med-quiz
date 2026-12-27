@@ -1,0 +1,1210 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "26-18": {
+   "r": [
+    "lhj-fever#Drug fever",
+    "lhj-fever#발열과 고체온 구분"
+   ]
+  },
+  "25-78": {
+   "r": [
+    "lhj-fever#Drug fever",
+    "lhj-fever#발열과 고체온 구분"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "lhj-fuo-sepsis#병원성 불명열의 원인",
+    "lhj-fuo-sepsis#병원성 불명열의 정의"
+   ]
+  },
+  "25-79": {
+   "r": [
+    "lhj-fuo-sepsis#병원성 불명열의 원인",
+    "lhj-fuo-sepsis#병원성 불명열의 정의"
+   ]
+  },
+  "21-80": {
+   "r": [
+    "lhj-fuo-sepsis#병원성 불명열의 원인",
+    "lhj-fuo-sepsis#병원성 불명열의 정의"
+   ]
+  },
+  "18-09": {
+   "r": [
+    "lhj-fuo-sepsis#병원성 불명열의 원인",
+    "lhj-fuo-sepsis#병원성 불명열의 정의"
+   ]
+  },
+  "17-40": {
+   "r": [
+    "lhj-fuo-sepsis#병원성 불명열의 정의"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "lhj-fuo-sepsis#1-hour bundle"
+   ]
+  },
+  "25-80": {
+   "r": [
+    "lhj-fuo-sepsis#1-hour bundle"
+   ]
+  },
+  "23-04": {
+   "r": [
+    "lhj-fuo-sepsis#1-hour bundle"
+   ]
+  },
+  "23-02": {
+   "r": [
+    "lhj-fuo-sepsis#SOFA"
+   ]
+  },
+  "23-03": {
+   "r": [
+    "lhj-fuo-sepsis#qSOFA"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "lhj-fuo-sepsis#qSOFA"
+   ]
+  },
+  "22-41": {
+   "r": [
+    "lhj-fuo-sepsis#승압제",
+    "lhj-fuo-sepsis#qSOFA"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "lhj-fuo-sepsis#1-hour bundle",
+    "lhj-fuo-sepsis#qSOFA"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "lhj-fuo-sepsis#고전적 불명열"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "lhj-fever#발열 기전"
+   ]
+  },
+  "25-77": {
+   "r": [
+    "lhj-fever#적극적 해열이 필요한 경우"
+   ]
+  },
+  "23-01": {
+   "r": [
+    "lhj-fever#적극적 해열이 필요한 경우"
+   ]
+  },
+  "21-59": {
+   "r": [
+    "lhj-fever#적극적 해열이 필요한 경우"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "lhj-neutro#HLH"
+   ]
+  },
+  "26-05": {
+   "r": [
+    "lhj-neutro#Vancomycin을 더하는 경우",
+    "lhj-neutro#저위험군과 고위험군"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "lhj-neutro#침습성 아스페르길루스증",
+    "lhj-neutro#열이 계속될 때"
+   ]
+  },
+  "25-65": {
+   "r": [
+    "lhj-neutro#Vancomycin을 더하는 경우",
+    "lhj-neutro#열이 계속될 때"
+   ]
+  },
+  "26-03": {
+   "r": [
+    "ssh-prr#TLR과 리간드",
+    "ssh-prr#LPS가 TLR4로 가는 길"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "ssh-prr#PRR·PAMP·DAMP"
+   ]
+  },
+  "26-18-2": {
+   "r": [
+    "ssh-pyrogen#C5a와 C3a"
+   ]
+  },
+  "26-20-2": {
+   "r": [
+    "ssh-pyrogen#만성육아종병(CGD)",
+    "ssh-pyrogen#호흡폭발 효소 순서"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "ssh-prr#NLRP3 염증소체"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "ssh-pyrogen#NSAID 부작용",
+    "ssh-pyrogen#COX-1과 COX-2"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "ssh-pyrogen#Phagolysosome 산성화"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "ssh-pyrogen#Bradykinin과 접촉계"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "ssh-prr#RIG-I와 MDA-5"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "ssh-prr#LPS가 TLR4로 가는 길"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "ssh-prr#cGAS–STING"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "ssh-pyrogen#식세포 수용체"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "ssh-pyrogen#TNF-α와 패혈성 쇼크"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "ssh-pyrogen#PGE₂가 설정점을 올리는 과정",
+    "ssh-pyrogen#내인성 발열원 순서",
+    "ssh-pyrogen#열 생산과 보존"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "ssh-pyrogen#초항원"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "ssh-prr#TLR과 리간드"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "ssh-prr#TLR과 리간드"
+   ]
+  },
+  "18-30": {
+   "r": [
+    "ssh-prr#TLR 신호 어댑터"
+   ]
+  },
+  "20-15": {
+   "r": [
+    "ssh-prr#Death effector domain",
+    "ssh-prr#TLR 신호 어댑터",
+    "ssh-prr#Pyroptosis"
+   ]
+  },
+  "19-19": {
+   "r": [
+    "ssh-prr#TLR 신호 어댑터"
+   ]
+  },
+  "18-28": {
+   "r": [
+    "ssh-prr#ASC와 도메인"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "ssh-prr#Pyroptosis"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "ssh-pyrogen#C5a와 C3a"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "ssh-prr#ASC와 도메인"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "ssh-prr#세포질 DNA 센서",
+    "ssh-prr#cGAS–STING"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "ssh-pyrogen#호흡폭발 효소 순서"
+   ]
+  },
+  "25-32": {
+   "r": [
+    "ssh-prr#LRR 도메인"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "ssh-pyrogen#급성기 단백질"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "ssh-prr#NLRP3 염증소체"
+   ]
+  },
+  "25-44": {
+   "r": [
+    "ssh-pyrogen#급성기 단백질"
+   ]
+  },
+  "25-111": {
+   "r": [
+    "ssh-pyrogen#초항원"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "ssh-pyrogen#C5a와 C3a"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "ssh-prr#NLR과 RLR의 차이",
+    "ssh-prr#Pyroptosis"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "ssh-prr#Pyrin"
+   ]
+  },
+  "19-23": {
+   "r": [
+    "ssh-prr#NLRP3 염증소체"
+   ]
+  },
+  "18-06": {
+   "r": [
+    "ssh-pyrogen#만성육아종병(CGD)"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "ssh-prr#NLRP3 관련 질환"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "ssh-prr#센서 이상 질환",
+    "ssh-prr#cGAS–STING"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "ssh-prr#세포질 DNA 센서"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "ssh-prr#세포질 DNA 센서"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "ssh-prr#LRR 도메인"
+   ]
+  },
+  "23-37": {
+   "r": [
+    "ssh-pyrogen#내인성 발열원 순서",
+    "ssh-pyrogen#PGE₂가 설정점을 올리는 과정"
+   ]
+  },
+  "18-13": {
+   "r": [
+    "ssh-pyrogen#혈관 투과성을 높이는 물질",
+    "ssh-pyrogen#C5a와 C3a"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "ssh-prr#Pyroptosis"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "ssh-pyrogen#급성기 단백질"
+   ]
+  },
+  "26-08": {
+   "r": [
+    "ynr-focus#복강 내 농양과 혐기균",
+    "ynr-focus#부위별 경험적 항생제"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "ynr-focus#단독과 봉와직염"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "ynr-focus#단독과 봉와직염"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "ynr-focus#염증성 설사"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "ynr-focus#성홍열"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "ynr-outdoor#쯔쯔가무시병"
+   ]
+  },
+  "26-65-3": {
+   "r": [
+    "ynr-focus#교상"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "ynr-outdoor#다섯 질환 감별",
+    "ynr-outdoor#렙토스피라증"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "ynr-outdoor#신증후군출혈열(HFRS)"
+   ]
+  },
+  "25-09": {
+   "r": [
+    "ynr-focus#EBV 전염단핵구증"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "25-42-3": {
+   "r": [
+    "ynr-focus#부위별 원인균"
+   ]
+  },
+  "25-44-3": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "25-46": {
+   "r": [
+    "ynr-focus#V. vulnificus"
+   ]
+  },
+  "25-48": {
+   "r": [
+    "ynr-focus#연쇄알균 인두염"
+   ]
+  },
+  "25-49": {
+   "r": [
+    "ynr-focus#C. difficile 감염"
+   ]
+  },
+  "25-51": {
+   "r": [
+    "ynr-focus#부위별 원인균"
+   ]
+  },
+  "25-53": {
+   "r": [
+    "ynr-focus#장티푸스"
+   ]
+  },
+  "25-54": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "25-67": {
+   "r": [
+    "ynr-focus#장티푸스"
+   ]
+  },
+  "25-74": {
+   "r": [
+    "ynr-outdoor#쯔쯔가무시병"
+   ]
+  },
+  "25-86": {
+   "r": [
+    "ynr-focus#부위별 원인균"
+   ]
+  },
+  "25-102": {
+   "r": [
+    "ynr-outdoor#쯔쯔가무시병"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "ynr-focus#C. difficile 감염"
+   ]
+  },
+  "23-2Q-13": {
+   "r": [
+    "ynr-focus#C. difficile 감염"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "23-16-3": {
+   "r": [
+    "ynr-focus#염증성 설사"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "ynr-focus#V. vulnificus"
+   ]
+  },
+  "23-18-3": {
+   "r": [
+    "ynr-focus#연쇄알균 인두염"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "ynr-focus#단독과 봉와직염"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "ynr-focus#복강 내 농양과 혐기균"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "ynr-outdoor#Mite와 tick"
+   ]
+  },
+  "23-38-3": {
+   "r": [
+    "ynr-outdoor#진드기 제거"
+   ]
+  },
+  "23-2Q-44": {
+   "r": [
+    "ynr-focus#성홍열"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "ynr-focus#EBV 전염단핵구증"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "23-54": {
+   "r": [
+    "ynr-focus#항생제를 쓰는 이유",
+    "ynr-focus#성홍열"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "23-70": {
+   "r": [
+    "ynr-focus#염증성 설사"
+   ]
+  },
+  "23-73": {
+   "r": [
+    "ynr-focus#연쇄알균 인두염"
+   ]
+  },
+  "23-88": {
+   "r": [
+    "ynr-outdoor#쯔쯔가무시병"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "kgh-ped#0–28일 항생제",
+    "kgh-ped#겉모습 먼저, 그다음 나이",
+    "kgh-ped#신생아 HSV"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "kgh-ped#겉모습 먼저, 그다음 나이"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "kgh-ped#소아 불명열"
+   ]
+  },
+  "17-48": {
+   "r": [
+    "kgh-ped#소아 불명열"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "kdm-abx#세포 내 감염균"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "kdm-abx#시간 의존형",
+    "kdm-abx#농도 의존형"
+   ]
+  },
+  "26-67": {
+   "r": [
+    "kdm-case#렙토스피라 역학과 진단"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "kdm-case#대상포진"
+   ]
+  },
+  "25-68": {
+   "r": [
+    "kdm-abx#시간 의존형"
+   ]
+  },
+  "25-69": {
+   "r": [
+    "kdm-abx#농도 의존형"
+   ]
+  },
+  "25-75-7": {
+   "r": [
+    "kdm-abx#항생제 부작용과 경구 흡수"
+   ]
+  },
+  "23-37-7": {
+   "r": [
+    "kdm-abx#신기능에 따른 감량"
+   ]
+  },
+  "22-07": {
+   "r": [
+    "kdm-case#털진드기 매개 리케치아"
+   ]
+  },
+  "22-08": {
+   "r": [
+    "kdm-case#Q열"
+   ]
+  },
+  "22-09": {
+   "r": [
+    "kdm-abx#시간 의존형"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "kdm-case#SFTS와 진드기 예방"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "kdm-case#SFTS와 진드기 예방"
+   ]
+  },
+  "22-65": {
+   "r": [
+    "kdm-abx#항생제 부작용과 경구 흡수"
+   ]
+  },
+  "21-66": {
+   "r": [
+    "kdm-abx#혼합감염과 혐기균",
+    "kdm-abx#혐기균 항균력"
+   ]
+  },
+  "21-72": {
+   "r": [
+    "kdm-case#털진드기 매개 리케치아"
+   ]
+  },
+  "21-73": {
+   "r": [
+    "kdm-case#렙토스피라 역학과 진단"
+   ]
+  },
+  "21-74": {
+   "r": [
+    "kdm-abx#농도 의존형"
+   ]
+  },
+  "21-78": {
+   "r": [
+    "kdm-case#대상포진"
+   ]
+  },
+  "21-87": {
+   "r": [
+    "kdm-abx#장구균 심내막염"
+   ]
+  },
+  "20-69": {
+   "r": [
+    "kdm-case#치료와 임신"
+   ]
+  },
+  "19-09": {
+   "r": [
+    "kdm-case#치료와 임신"
+   ]
+  },
+  "20-70": {
+   "r": [
+    "kdm-abx#무증상 세균뇨"
+   ]
+  },
+  "20-72": {
+   "r": [
+    "kdm-case#HFRS 경과와 치료",
+    "kdm-case#HFRS 진단 단서"
+   ]
+  },
+  "20-77": {
+   "r": [
+    "kdm-abx#장티푸스 항생제"
+   ]
+  },
+  "20-78": {
+   "r": [
+    "kdm-case#Q열"
+   ]
+  },
+  "20-81": {
+   "r": [
+    "kdm-abx#혼합감염과 혐기균"
+   ]
+  },
+  "20-82": {
+   "r": [
+    "kdm-abx#신기능에 따른 감량"
+   ]
+  },
+  "20-85": {
+   "r": [
+    "kdm-abx#시간 의존형",
+    "kdm-abx#농도 의존형"
+   ]
+  },
+  "20-86": {
+   "r": [
+    "kdm-abx#MRSA"
+   ]
+  },
+  "19-10": {
+   "r": [
+    "kdm-abx#무증상 세균뇨",
+    "kdm-abx#임산부 항생제"
+   ]
+  },
+  "19-12": {
+   "r": [
+    "kdm-case#Q열"
+   ]
+  },
+  "18-24": {
+   "r": [
+    "kdm-case#HFRS 진단 단서"
+   ]
+  },
+  "18-12": {
+   "r": [
+    "kdm-abx#임산부 항생제"
+   ]
+  },
+  "18-15": {
+   "r": [
+    "kdm-case#렙토스피라 역학과 진단"
+   ]
+  },
+  "18-18": {
+   "r": [
+    "kdm-case#치료와 임신"
+   ]
+  },
+  "18-52": {
+   "r": [
+    "kdm-abx#혼합감염과 혐기균",
+    "kdm-abx#혐기균 항균력"
+   ]
+  },
+  "17-08": {
+   "r": [
+    "kdm-case#HFRS 경과와 치료"
+   ]
+  },
+  "17-31": {
+   "r": [
+    "kdm-case#렙토스피라 역학과 진단"
+   ]
+  },
+  "17-41": {
+   "r": [
+    "kdm-abx#MSSA"
+   ]
+  },
+  "17-43": {
+   "r": [
+    "kdm-case#SFTS와 진드기 예방"
+   ]
+  },
+  "17-45": {
+   "r": [
+    "kdm-abx#병합 요법"
+   ]
+  },
+  "17-47": {
+   "r": [
+    "kdm-case#HFRS 경과와 치료",
+    "kdm-case#HFRS 진단 단서"
+   ]
+  },
+  "V01": {
+   "r": [
+    "lhj-fever#발열과 고체온 구분"
+   ]
+  },
+  "V02": {
+   "r": [
+    "lhj-neutro#호중구감소성 발열 정의",
+    "lhj-neutro#첫 처치"
+   ]
+  },
+  "V03": {
+   "r": [
+    "lhj-neutro#종양열의 특징",
+    "lhj-neutro#Naproxen test"
+   ]
+  },
+  "V04": {
+   "r": [
+    "lhj-fuo-sepsis#승압제"
+   ]
+  },
+  "V05": {
+   "r": [
+    "ssh-pyrogen#PGE₂가 설정점을 올리는 과정",
+    "ssh-pyrogen#열 생산과 보존"
+   ]
+  },
+  "V06": {
+   "r": [
+    "ssh-pyrogen#호흡폭발 효소 순서"
+   ]
+  },
+  "V07": {
+   "r": [
+    "ssh-pyrogen#내인성 발열원 순서",
+    "ssh-pyrogen#TNF-α와 패혈성 쇼크"
+   ]
+  },
+  "V08": {
+   "r": [
+    "cwy-wound#예방적 항생제",
+    "cwy-wound#수술 전후 관리"
+   ]
+  },
+  "V09": {
+   "r": [
+    "cwy-wound#국소 감염 징후",
+    "cwy-wound#집락화와 진성 감염"
+   ]
+  },
+  "V10": {
+   "r": [
+    "cwy-wound#바이오필름",
+    "cwy-wound#만성 상처 처치"
+   ]
+  },
+  "F02-01": {
+   "r": [
+    "ssh-pyrogen#발열은 방어기전"
+   ]
+  },
+  "F02-02": {
+   "r": [
+    "ssh-pyrogen#Hepcidin"
+   ]
+  },
+  "F02-03": {
+   "r": [
+    "ssh-pyrogen#초항원"
+   ]
+  },
+  "F02-04": {
+   "r": [
+    "ssh-pyrogen#호흡폭발 효소 순서"
+   ]
+  },
+  "F02-05": {
+   "r": [
+    "ssh-prr#LPS가 TLR4로 가는 길"
+   ]
+  },
+  "F02-06": {
+   "r": [
+    "ssh-prr#NLRP3 염증소체"
+   ]
+  },
+  "F02-07": {
+   "r": [
+    "ssh-prr#cGAS–STING"
+   ]
+  },
+  "F02-08": {
+   "r": [
+    "ssh-pyrogen#NSAID 부작용",
+    "ssh-pyrogen#COX-1과 COX-2"
+   ]
+  },
+  "F02-09": {
+   "r": [
+    "ssh-pyrogen#내인성 발열원 순서"
+   ]
+  },
+  "F02-10": {
+   "r": [
+    "ssh-pyrogen#PGE₂가 설정점을 올리는 과정"
+   ]
+  },
+  "F03-01": {
+   "r": [
+    "ynr-outdoor#SFTS",
+    "ynr-outdoor#다섯 질환 감별"
+   ]
+  },
+  "F03-02": {
+   "r": [
+    "ynr-outdoor#Mite와 tick",
+    "ynr-outdoor#치료 구분"
+   ]
+  },
+  "F03-03": {
+   "r": [
+    "ynr-outdoor#진드기 제거"
+   ]
+  },
+  "F03-04": {
+   "r": [
+    "ynr-focus#간농양"
+   ]
+  },
+  "V11": {
+   "r": [
+    "ynr-focus#비염증성 설사와 잠복기"
+   ]
+  },
+  "V12": {
+   "r": [
+    "ynr-outdoor#다섯 질환 감별",
+    "ynr-outdoor#렙토스피라증"
+   ]
+  },
+  "V13": {
+   "r": [
+    "ynr-focus#단독과 봉와직염"
+   ]
+  },
+  "F07-01": {
+   "r": [
+    "kdm-abx#S. pyogenes 봉와직염"
+   ]
+  },
+  "F07-02": {
+   "r": [
+    "kdm-abx#MSSA"
+   ]
+  },
+  "F07-03": {
+   "r": [
+    "kdm-abx#혼합감염과 혐기균"
+   ]
+  },
+  "F07-04": {
+   "r": [
+    "kdm-abx#가스 괴저"
+   ]
+  },
+  "F07-05": {
+   "r": [
+    "kdm-abx#임산부 항생제",
+    "kdm-abx#무증상 세균뇨"
+   ]
+  },
+  "F07-06": {
+   "r": [
+    "kdm-abx#MRSA"
+   ]
+  },
+  "F07-07": {
+   "r": [
+    "kdm-abx#ESBL"
+   ]
+  },
+  "F07-08": {
+   "r": [
+    "kdm-abx#장티푸스 항생제"
+   ]
+  },
+  "F07-09": {
+   "r": [
+    "kdm-case#폐흡충증"
+   ]
+  },
+  "F08-01": {
+   "r": [
+    "kys-human#More Than Hot 핵심 다섯 줄"
+   ]
+  },
+  "V14": {
+   "r": [
+    "kgh-ped#겉모습 먼저, 그다음 나이",
+    "kgh-ped#29–90일 저위험 기준"
+   ]
+  },
+  "V15": {
+   "r": [
+    "kgh-ped#신생아 HSV"
+   ]
+  },
+  "V16": {
+   "r": [
+    "kgh-ped#숨은 감염 찾기"
+   ]
+  },
+  "V17": {
+   "r": [
+    "kgh-ped#소아 호중구감소성 발열"
+   ]
+  },
+  "V18": {
+   "r": [
+    "kgh-ped#열이 없어도 패혈증",
+    "kgh-ped#후기 패혈증(LOS)"
+   ]
+  },
+  "V19": {
+   "r": [
+    "kgh-ped#열이 없어도 패혈증",
+    "kgh-ped#조기 패혈증(EOS)"
+   ]
+  },
+  "V20": {
+   "r": [
+    "kgh-ped#Phoenix 기준(2024)",
+    "kgh-ped#소아 패혈성 쇼크"
+   ]
+  },
+  "V21": {
+   "r": [
+    "kgh-ped#Phoenix 기준(2024)",
+    "kgh-ped#소아 패혈성 쇼크"
+   ]
+  },
+  "V22": {
+   "r": [
+    "kgh-ped#첫 1시간 처치"
+   ]
+  },
+  "V23": {
+   "r": [
+    "kys-rheum#AOSD 임상 양상",
+    "kys-rheum#AOSD 검사",
+    "kys-rheum#Yamaguchi 기준(1992)"
+   ]
+  },
+  "V24": {
+   "r": [
+    "kys-rheum#Yamaguchi 기준(1992)",
+    "kys-rheum#Fautrel 기준(2002)"
+   ]
+  },
+  "V25": {
+   "r": [
+    "kys-rheum#AOSD 검사",
+    "kys-rheum#AOSD 치료"
+   ]
+  },
+  "V26": {
+   "r": [
+    "kys-rheum#개정 Jones 주기준(2015)",
+    "kys-rheum#Jones 부기준과 진단"
+   ]
+  },
+  "V27": {
+   "r": [
+    "kys-rheum#류마티스열 병인과 증상",
+    "kys-rheum#Jones 부기준과 진단",
+    "kys-rheum#류마티스열 치료"
+   ]
+  },
+  "V28": {
+   "r": [
+    "kys-rheum#이차 예방 기간"
+   ]
+  },
+  "V29": {
+   "r": [
+    "kys-rheum#PMR 임상 양상",
+    "kys-rheum#PMR 분류 기준(2012)",
+    "kys-rheum#PMR 치료"
+   ]
+  },
+  "V30": {
+   "r": [
+    "kys-rheum#PMR 임상 양상",
+    "kys-rheum#거대세포동맥염과의 관계",
+    "kys-rheum#PMR 치료"
+   ]
+  },
+  "V31": {
+   "r": [
+    "kdm-abx#무증상 세균뇨"
+   ]
+  },
+  "V32": {
+   "r": [
+    "kdm-abx#Nalidixic acid 내성 장티푸스"
+   ]
+  },
+  "V33": {
+   "r": [
+    "kdm-case#렙토스피라 폐출혈"
+   ]
+  },
+  "V34": {
+   "r": [
+    "kdm-case#HFRS 진단 단서"
+   ]
+  },
+  "V35": {
+   "r": [
+    "kdm-case#Centor criteria"
+   ]
+  },
+  "V36": {
+   "r": [
+    "kdm-case#말라리아"
+   ]
+  },
+  "V37": {
+   "r": [
+    "kdm-case#가피 PCR"
+   ]
+  },
+  "V38": {
+   "r": [
+    "kdm-abx#전형·비전형 폐렴 항생제",
+    "kdm-case#균이 아니라 환자를 치료"
+   ]
+  },
+  "V46": {
+   "r": [
+    "kdm-case#폐침범"
+   ]
+  },
+  "V39": {
+   "r": [
+    "kys-human#치료와 치유"
+   ]
+  },
+  "V40": {
+   "r": [
+    "kys-human#임상표현에서 의료인문학까지",
+    "kys-human#서사의학"
+   ]
+  },
+  "V41": {
+   "r": [
+    "kys-human#시대별 발열"
+   ]
+  },
+  "V42": {
+   "r": [
+    "kys-human#질병별 열 양상과 이름"
+   ]
+  },
+  "V43": {
+   "r": [
+    "kys-human#열이 안 나는 노인 폐렴"
+   ]
+  },
+  "V44": {
+   "r": [
+    "kys-human#은유로서의 질병"
+   ]
+  },
+  "V45": {
+   "r": [
+    "kys-human#바이탈 체크의 의미"
+   ]
+  }
+ }
+}

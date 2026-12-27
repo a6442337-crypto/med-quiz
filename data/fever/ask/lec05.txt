@@ -88,7 +88,9 @@ cf) full workup: blood, urine, CSF culture를 전부 시행하는 것
 26pf) 홍창의 소아과학 기준으로는 3개월(90일)까지, Nelson 22판 기준으로는 60일이다. 국시는 홍창의 소아과학 기준으로 출제되기에 우리는 3개월(90일) 기준으로 공부하면 된다.
 생후 22–28일 중 저위험 기준을 모두 만족하면 입원 관찰을 전제로 LP를 생략할 수 있다는 예외도 있으나 수업에서는 28일을 기준으로 나눌 것이며 이렇게 혼란스러운 경계 연령은 아마 시험에 내지 않을 것이다.
 4) FWF 29–90 days: low-risk criteria
-Low risk = history, physical examination, laboratory studies 모두에서 특별한 이상 소견 X
+Low risk = history, physical examination, laboratory studies 모두에서 특별한 이상 소견 X (세 가지를 모두 만족해야 함)
+History: 특이 병력 없음 / Physical examination: well-appearing, 국소 감염 없음, 체온 38.5°C 이하
+Laboratory: urine LE·nitrite 음성, WBC 5/hpf 이하 / PCT 0.5 ng/mL 이하, CRP 2.0 mg/dL 이하, ANC 4,000–5,200/mm³ 이하
 cf) 강의안 슬라이드에는 전부 60일로 나와있는데, 모두 90일로 수정하라고 말씀하셨습니다.
 5) FWF 0–90 days: empiric antibiotics 26Pま
 0–28 days: ampicillin + aminoglycoside(gentamicin), 또는 ampicillin + cefotaxime 26Pま
@@ -123,7 +125,7 @@ Occult infection을 찾을 것: UTI(2–24개월에서 5–10%), bacteremia(<1%)
 3) FWF after 3 months: history and exam give the diagnosis
 First: appearance, vital signs. ill-looking, tachycardia, hypotension → invasive bacterial infection 평가
 History: 어떻게 쟀는지, 얼마나 높았는지, 며칠 동안 / prolonged fever → Kawasaki disease, occult infection, inflammation, malignancy / weight loss·night sweats → leukemia, lymphoma, TB / daycare, travel, sick contacts
-Exam: neck stiffness → meningitis / palatal petechiae → strep pharyngitis / skin petechiae → meningococcus / RLQ → appendicitis, suprapubic → cystitis / bone tenderness, 관절 부종, limp → bone·joint infection
+Exam: neck stiffness → meningitis / palatal petechiae(입천장 점상출혈), pharynx·구강 발적 → strep pharyngitis / skin petechiae → meningococcus / RLQ → appendicitis, suprapubic → cystitis / bone tenderness, 관절 부종, limp → bone·joint infection
 26pf) 그래도 가장 먼저 보는 건 전신 상태와 활력징후이다. 많이 아파 보이면 혈액검사를 하고, 나이와 진찰에 따라 소변, CSF까지 평가한다. 만약 sepsis 의심 시 IV antibiotics와 수액을 준다. 아이가 5일 이상 열이 지속되면 Kawasaki disease도 생각해야 한다.
 아이에게 점상출혈이 보인다면 위치를 잘 봐야 한다. pharynx나 구강 내 발적일 경우에는 streptococcal pharyngitis를 의심하며 피부 + 열이 난다면 수막구균 침습성 감염을 생각한다.
 RLQ tenderness일 경우엔 appendicitis, bone에 이상 소견 시 bone/joint infection을 고려한다.
@@ -131,7 +133,7 @@ RLQ tenderness일 경우엔 appendicitis, bone에 이상 소견 시 bone/joint i
 (1) Occult bacteremia: immunized and well, no routine blood culture
 Hib, S.pneumoniae 백신 도입 전 ≤5% → 현재 접종 완료, well-appearing febrile child에서 <1%
 Fully immunized: well child의 FWF에서 routine blood culture X 26Pま
-Unimmunized, <2 years: blood culture 실시, WBC ≥15,000, ANC ≥10,000, PCT >0.5 ng/mL이면 ceftriaxone
+Unimmunized, <2 years: blood culture 실시, WBC ≥15,000, ANC ≥10,000, PCT >0.5 ng/mL 중 하나라도 해당하면 ceftriaxone
 Hib, N. meningitidis bacteremia는 빠르게 invasive로 진행 → can turn invasive fast
 26pf) 접종을 마치고 전신 상태가 좋으면 발열만으로 CBC나 혈액 배양을 일률적으로 하지 않는다. 반대로 보호자가 접종을 원하지 않아 백신을 안 맞은 아이도 있으니 FWF 환자에서 접종력을 꼭 확인해야 한다. 참고로 Hib 혹은 N. meningitidis 균혈증 시 아침에 멀쩡해 보이던 아이가 저녁에는 중환자실에 갈 정도로 악화될 수 있다.
 (2) Occult UTI
@@ -176,7 +178,10 @@ empiric antibiotics가 놓친 UTI도 대개 치료함
 5) Fever with neutropenia: empiric antibiotics
 Cultures, then antibiotics fast (불안정하면 1시간 이내)
 → high risk이면서 stable한 경우에는 녹농균을 커버하기 위해 cefepime 혹은 piperacillin-tazobactam을 준다. carbapenem도 가능하지만, 다제내성 관련 문제가 있기에 unstable 환자에게 사용하기 위해서 reserve하도록 한다. 26Pま
-→ 만약 아이가 vital sign이 unstable하거나 내성균이 확인된 아이의 경우에는 vancomycin 추가를 고려해야 한다.
+→ 만약 아이가 vital sign이 unstable하거나 내성균이 확인된 아이의 경우에는 vancomycin and/or aminoglycoside 추가를 고려해야 한다.
+cf) 24–72시간에 재평가: 호전되면 추가한 약을 중단, 열이 지속된다는 이유만으로 넓히지 않음. 불안정하거나 96시간 넘게 열이 지속되면 broaden + 진균 검사와 치료(chest CT, caspofungin 또는 liposomal amphotericin B)
+cf) 중단 기준: 48시간 배양 음성 + 24시간 이상 해열 + 골수 회복 소견
+cf) low risk(7일 이내 회복 예상, 동반질환 없음) → 외래 또는 경구 항생제 가능 / high risk: 관해유도·HSCT, ANC 100 이하가 7일 넘게 예상, 동반질환 가운데 하나라도 해당
 → 2-3일 정도가 지나면 blood culture 등 아이의 clinical symptom이 호전되는지 평가할 수 있는 충분한 시간이 지난 것이므로 이때 재평가를 실시한다. 만약 unstable한 것이 더 오래 지속된다면 fungus까지 커버 가능한 broad한 약을 고려해야 한다.
 <Case 3 해설>
 High risk: ALL induction, ANC <100 → cultures, then antibiotics fast
@@ -213,17 +218,19 @@ Hematologic: jaundice, petechiae, purpura, bleeding / Renal: oliguria
 3) Neonatal sepsis: early-onset vs late-onset 26Pま
 EOS: 생후 72시간(3일) 이내, 산모에게서(상행 감염 또는 산도), GBS(term)랑 E. coli(preterm), bacteremia를 보이며 호흡곤란(pneumonia), apnea, shock, 대부분 24시간 이내
 → 치료 by ampicillin + aminoglycoside(gentamicin) 26Pま
-LOS: 72시간 이후, 집에서 온 경우: E.coli, GBS / NICU: CoNS, S. aureus, gram-negative(E. coli, Klebsiella), Candida, bacteremia가 주로 보이나 meningitis와 국소 감염(UTI, 뼈, 관절)이 더 흔함
+LOS: 72시간 이후, 집에서 온 경우: E.coli, GBS / NICU: CoNS, S. aureus, gram-negative(E. coli, Klebsiella), Candida, bacteremia가 가장 많지만 EOS보다 meningitis와 국소 감염(UTI, 뼈, 관절)이 더 흔함
 → 집에서 온 경우 FWF 28일 이내와 같음(ampicillin 기반)
 → NICU는 vancomycin + aminoglycoside(또는 cefotaxime)
 GBS disease의 early-onset은 생후 첫 7일(0–6일)로 정의 (↔neonatal sepsis의 EOS: 3일)
 4) GBS vs E. coli, intrapartum prophylaxis, 위험인자
 (1) Neonatal sepsis: sources of infection
 EOS(72시간 이내): in utero(transplacental; Listeria, syphilis), ascending infection(PROM 지속, chorioamnionitis), 분만 시 산도(GBS, E. coli 집락·흡인) 등
-LOS(72시간 이후): hands(의료진, 엄마, 가족), devices·surfaces(catheter, tube), breast milk, community(HIV, CMV) 등
+LOS(72시간 이후): hands(의료진, 엄마, 가족), devices·surfaces(catheter, tube), breast milk(HIV, CMV), community(가족과의 접촉) 등
 Late-onset GBS는 vertical(엄마)·horizontal(신생아실, 가족, 의료진) 둘 다 가능
 (2) Neonatal sepsis: GBS vs E. coli
-26pf) GBS(S. agalactiae)는 그람양성알균으로, term EOS의 주요 원인균이다. 산모에서 약 30% 정도가 보균자로 비뇨생식기나 위장관에 집락하고 있다. 만약 분만 중 예방적 항생제 치료를 하지 않는다면 그 아기의 1–2%에서 EOS를 보일 수 있다. 그래서 산모의 분만 전 검사 및 예방적 항생제 치료가 매우 중요하다고 할 수 있다. GBS의 prophylaxis에선 ampicillin이 drug of choice이다. 26Pま
+26pf) GBS(S. agalactiae)는 그람양성알균으로, term EOS의 주요 원인균이다. 산모에서 약 30% 정도가 보균자로 비뇨생식기나 위장관에 집락하고 있다. 만약 분만 중 예방적 항생제 치료를 하지 않는다면 그 아기의 1–2%에서 EOS를 보일 수 있다. 그래서 산모의 분만 전 검사 및 예방적 항생제 치료가 매우 중요하다고 할 수 있다. GBS의 치료는 ampicillin(또는 penicillin G)이 drug of choice이고 26Pま, 산모의 분만 중 예방에는 penicillin을 쓴다.
+cf) GBS LOS: bacteremia 45–65%, meningitis 25–35%. 분만 중 예방(IAP)은 EOS만 예방한다.
+cf) E. coli의 약 10%는 ampicillin과 gentamicin 둘 다에 내성 → meningitis가 의심되면 cefotaxime(또는 cefepime)
 E. coli의 경우에는 그람음성간균으로, preterm EOS의 주요 원인균이다. 산모 혹은 주변 환경과의 접촉에 의하여 감염이 일어나는, GBS와 쌍벽을 이루는 균이다. GBS가 incidence가 좀 낮아진 것에 비해, E. coli는 아직도 주요한 원인균이라고 할 수 있다. 또한 아직 prophylaxis가 없기에 화두가 되는 균이다.
 (3) GBS disease: intrapartum prophylaxis
 EOS GBS: 1.7 → 0.19 per 1,000 live births(미국, IAP 전후)
@@ -244,6 +251,7 @@ NICU late-onset: vancomycin + aminoglycoside
 HSV 의심: acyclovir 60mg/kg/day
 신생아에서 ceftriaxone은 피함: IV calcium과 침전, albumin에서 bilirubin을 밀어냄
 1시간 이내 시작, 빨리 쓰면 쓸수록 좋음
+cf) 균이 나오면 가장 좁은 약으로 바꾸고 culture-proven sepsis는 7–10일 치료, 48시간 배양 음성이면 sepsis 가능성이 낮음
 세 가지 상황을 구분 26Pま
 1) EOS → ampicillin + aminoglycoside
 2) LOS(from home) → 28일 이내 FWF와 동일
@@ -262,7 +270,7 @@ Influenza A인지 3일째, 갑자기 sleepy, GCS 12로 정상, HR 178, BP 82/44(
 Q: Sepsis인가? Septic shock인가?
 26pf) 감염이 있는 상황(influenza A)에서 organ dysfunction을 보이는지가 문제다. 산소를 주는데도 산소포화도가 낮고 혈소판도 감소되어 있다. 그러므로 sepsis라고 할 수 있는데 그렇다면 septic shock에 해당하는지는 무엇으로 판단할까?
 2) Sepsis definitions: 2005 vs Phoenix 2024 26Pま
-26pf) 2005 consensus에서 SIRS(체온 이상, WBC 수 이상, 빈맥, 빈호흡 중에서 2가지 이상; 하나는 체온 또는 WBC)를 정의했다. 또한 SIRS가 있으면서 infection이 동반되었을 때를 sepsis라고 정의하였다. 하지만 2024년 Phoenix criteria에서 SIRS라는 용어를 더 이상 사용하지 않게 되며 sepsis의 정의는 suspected infection + Phoenix score ≥2로 바뀌었다.
+26pf) 2005 consensus에서 SIRS(체온 이상, WBC 수 이상, 빈맥, 빈호흡 중에서 2가지 이상; 하나는 체온 또는 WBC)를 정의했다. 또한 SIRS가 있으면서 infection이 동반되었을 때를 sepsis라고 정의하였다. 하지만 2024년 Phoenix criteria에서 SIRS라는 용어를 더 이상 사용하지 않게 되며 sepsis의 정의는 suspected infection + Phoenix score ≥2로 바뀌었다. (SIRS는 감염이 아닌 염증에서도 흔해 더 이상 쓰지 않음)
 septic shock의 경우에는 sepsis + ≥1 cardiovascular point이 있는 경우로 정의하였다.
 <Sepsis definition: Phoenix criteria (2024)> 26Pま
 4개 영역: respiratory(0–3), cardiovascular(0–6), coagulation(0–2), neurologic(0–2)
@@ -298,7 +306,7 @@ Vasoactives: epinephrine 또는 norepinephrine, 말초로 시작
 6) Sepsis: empiric antibiotics
 ≤28 days: ampicillin + aminoglycoside 또는 ampicillin + cefotaxime
 지역사회에서 온 큰 아이: ceftriaxone(3세대 cephalosporin)
-Vancomycin 추가: shock, meningitis 의심, S. aureus 위험(예: influenza 후)
+Vancomycin 추가: shock, meningitis 의심, S. aureus 위험(예: influenza가 갑자기 나빠지면 S. aureus(MRSA)·pneumococcus 동반 감염 의심)
 toxic shock: clindamycin 추가
 면역저하·다제내성 위험: broad한 antibiotics가 필요
 이후 균에 맞춰 narrow, 배양 음성이면 중단

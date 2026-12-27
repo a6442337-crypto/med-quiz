@@ -1,5 +1,5 @@
 발열 – 김동민 교수님 07번
-발열과 흔한 감염증의 항생제 요법 (2026/12/24)
+흔한 감염증의 항생제 요법 (2026/12/24)
 케이스마다 강의안 원문(문제와 선지) 아래에 정답을 빨간 굵은 글씨로, 교수님 해설을 파란색으로 적었습니다. 짧게 덧붙이신 말씀은 pf)로 표시했습니다. 강조하신 부분은 26Pま, 투표 결과와 수업 상황은 초록색 작은 글씨로 남겼습니다. 교수님께서 정답을 말씀하지 않으신 문제나 설명하지 않으신 선지는 제가 따로 찾아서 26초)로 따로 적었는데 참고만 해주세요.
 목차
 Case 1. Cellulitis d/t S. pyogenes
@@ -19,12 +19,13 @@ Case 13. Mucormycosis
 Case 14-1. Invasive aspergillosis
 Case 14-2. Infectious mononucleosis
 Case 15. Leptospirosis (폐출혈)
-Case 16
+Case 16. 쯔쯔가무시증 (Scrub typhus) 폐침범
 Case 17. 신증후군출혈열 (HFRS)
 Case 18. 쯔쯔가무시증 (Scrub typhus)
 Case 19. 균을 치료하는가, 환자를 치료하는가
-발열과 흔한 감염증의 항생제 요법
+흔한 감염증의 항생제 요법
 발열로 내원한 환자를 어떻게 evaluation하고 치료하는지 같이 생각해 보고 문제도 풀어보는 시간
+(수업은 케이스 문제마다 카톡 공지방에 올라온 실시간 투표로 진행되었습니다)
 Case 1. Cellulitis d/t S. pyogenes
 - 발열주소로 내원한 55세 간경화 남자
 - Malignant histiocytoma로 우측 하지 방사선 치료
@@ -36,13 +37,13 @@ Case 1. Cellulitis d/t S. pyogenes
 많은 학생들이 tetracycline을 고른 이유는 seafood intake 때문. 그런데 seafood intake는 3일 전, 증상은 5일 전부터 있다. 즉 seafood 먹기 전부터 증상이 있었던 것.
 본 환자의 진단은?
 ASO 48.8 → 604 IU/mL로 상승, CRP 5.94 mg/dL
-Cellulitis d/t S. pyogens
+Cellulitis d/t S. pyogenes
 정답: ③ penicillin
 26초) 교수님은 진단(S. pyogenes cellulitis)까지 말씀하시고 정답이 어떤 건지에 대한 설명 없이 넘어가셨습니다. S. pyogenes는 penicillin에 감수성이 있어 penicillin이 정답이 되겠습니다.
 이 환자에서 중요한 history
 - 간경화 + seafood intake → Vibrio 생각한 것은 잘한 것 (그럴 경우 tetracycline가 답이 될 수 있음)
 - 그런데 이 환자는 malignant histiocytoma로 RT를 받은 사람
-RT를 받거나(cervical cancer 방사선 치료 등), breast cancer로 팔에 평소 lymphedema가 있는 사람 → 부어 있는 피부의 틈으로 streptococcus (피부 상재 연쇄구균)이 쉽게 들어감 → S. pyogenes에 의한 cellulitis가 잘 생김
+RT를 받거나(cervical cancer 방사선 치료 등), breast cancer로 팔에 평소 lymphedema가 있는 사람 → 부어 있는 피부의 틈으로 streptococcus (피부에 있는 연쇄구균)이 쉽게 들어감 → S. pyogenes에 의한 cellulitis가 잘 생김
 → lymphedema가 있는 사람에서 cellulitis가 생기면 항상 S. pyogenes를 생각 26Pま
 V. vulnificus
 Vibrio는 이렇게 hemorrhagic bullae 형태로 생김 (앞의 cellulitis와 양상이 다름)
@@ -63,11 +64,10 @@ Oxacillin S, Cefoxitin screen NEG → MSSA / Benzylpenicillin R
 - oxacillin을 가장 먼저 봄 → oxacillin S = MSSA
 - 그런데 penicillin에 대한 내성이 95% 정도 (penicillinase를 내서 penicillin이 깨져서 내성 생기는 것) → S. aureus는 그냥 penicillin 내성이라 생각하고 접근
 정답: ② cefazoline
-MSSA 감염증의 적절한 항생제?
+MSSA 감염증의 적절한 항생제? 26Pま
 1. 1세대 세파 (cefazolin)
 2. b-lactam/b-lactamase inhibitor (amoxicillin/clavulanate, ampicillin/sulbactam)
 3. Penicillinase resistant penicillin (nafcillin, oxacillin)
-26Pま
 penicillin은 gram positive에만 들음
 - gram negative는 cell wall 밖에 outer membrane이 하나 더 있음 → penicillin이 cell wall에 접근하려면 outer membrane을 투과해야 하는데 못 함 → gram negative에는 전혀 효과 없음
 - 그런데 penicillin에 아미노기를 붙여 solubility를 높여 막을 투과하게 만든 것 = ampicillin, amoxicillin → gram negative까지 커버 가능
@@ -90,12 +90,12 @@ X-ray상 뭔가 이상한 게 있음 → CT를 찍으니 명확히 보임, gas�
 gram stain: 빨간색도 보이고 바이올렛도 보임, cocci처럼 보이는 것도 rod처럼 보이는 것도 있음 (gram positive cocci·rod, gram negative cocci·rod가 다 보임)
 → polymicrobial infection (여러 균들이 같이 있다는 것)
 배양: Streptococcus anginosus, Streptococcus gordonii만 확인됨 (둘 다 gram positive cocci)
-이름에 coccus가 붙어 있으면 무조건 gram positive cocci
+*이름에 coccus가 붙어 있으면 무조건 gram positive cocci
 - 예외: Neisseria meningitidis, Moraxella catarrhalis는 이름에 coccus를 못 받아 이 두 개만 gram negative cocci
 검체를 수합해서 보내면 금방 공기 중에 노출되므로 혐기균은 배양이 안 됨
 → 배양된 두 개만 치료하면 되는 게 아니라 gram positive, gram negative은 물론 혐기균까지 다 치료해야 함 26Pま
 선지별로 보면
-- ① vancomycin(glycopeptide, teicoplanin): 분자량이 상당히 커서 outer membrane 투과 못 하므로 gram positive만 커버 → X
+- ① glycopeptide(vancomycin, teicoplanin): 분자량이 상당히 커서 outer membrane 투과 못 하므로 gram positive만 커버 → X
 - ③④ penicillin + clindamycin: gram positive 커버, clindamycin은 혐기균까지 커버 → 다 좋은데 gram negative rod 커버가 안 됨 → X
 - ⑤ cefazolin(1세대): gram negative에 약함 + aminoglycoside는 gram negative에 강함 → 그런데 혐기균 커버가 안 됨 → X
 - ② ampicillin에 β-lactamase inhibitor를 붙이면 gram negative도 커버하면서 혐기균까지 커버
@@ -117,7 +117,7 @@ gram positive rod 중 이렇게 보이면서 gas gangrene을 만드는 감염
 → Clostridial gas gangrene (C. perfringens)
 치료: 일단 debridement가 상당히 중요
 항생제는 penicillin(혐기균 커버 잘 됨)도 되지만 clindamycin도 많이 쓰는 이유:
-- C. perfringens의 주요 원인은 toxin: alpha toxin은 RBC를 깨버리고, theta toxin은 WBC를 깨버림
+- C. perfringens 감염 증상의 주요 원인은 toxin: alpha toxin은 RBC를 깨버리고, theta toxin은 WBC를 깨버림
 - 그래서 조직을 aspiration한 gram stain을 보면 WBC가 전혀 안 보이고 균만 보임
 → myositis가 아니라 myonecrosis라고 표현
 - 단백질 합성을 차단하는 clindamycin도 씀으로써 toxin 합성 자체를 차단 26Pま
@@ -139,8 +139,7 @@ Case 4. 급성 인두염 (GABHS)
 진찰소견: 결막염, 앞쪽 입안에 염증, 경계가 뚜렷한 궤양
 pf) 감기 다 걸려봤으니 알겠지만 콧물, 기침, 설사, 목 쉬는 것, 결막염(adenovirus 등), 입안 염증·궤양은 바이러스를 시사
 S. pyogenes 때는 인후통이 심하면서 발열, exudate가 노랗게 또는 하얗게 낌, LN이 생겨 누르면 아픔, 연구개 점상출혈, 성홍열 같은 발진
-급성 인두염의 진단: Centor criteria
-26Pま
+급성 인두염의 진단: Centor criteria 26Pま
 열(체온 38도 이상), 편도 삼출, 목의 림프절이 붓고 아프다, 기침은 안 난다 → 3개 이상?
 YES → GABHS 인두염(+) 예민도: 75% / NO → GABHS 인두염(-) 특이도: 75%
 - 열이 있으면 세균, exudate가 있으면 세균, 목에 림프절이 있으면 세균
@@ -153,8 +152,7 @@ Penicillin 알레르기: 1세대 cephalosporin 10일 / Erythromycin 10일 / Clin
 쓸 때는 penicillin, amoxicillin을 쓰고 10일 정도 충분한 기간을 씀
 26초) 발열(+), 기침(-)이고 사진상 편도 삼출물이 보여 Centor criteria에서 3개 이상 해당되므로 GABHS 인두염으로 보고 penicillin/amoxicillin 10일 처방하면 되겠습니다.
 Case 5. 임산부의 무증상 세균뇨
-35세 여자, 임산부.
-소변 검사 이상 소견으로 내원
+35세 여자, 임산부, 소변 검사 이상 소견으로 내원
 5년전 당뇨 진단,
 배뇨곤란, 빈뇨, 발열 (-)
 치골 상부 압통 (-)
@@ -171,7 +169,7 @@ Case 5. 임산부의 무증상 세균뇨
 (투표: 이 문제는 대부분 잘 맞힘)
 당뇨병 환자의 무증상 세균뇨
 Prospective randomized trial: 무증상 세균뇨 동반된 당뇨병 환자 50 : placebo / 55: antimicrobial
-3 년 추적 관찰 → Placebo : 40% / Antibiotics: 42%
+3년 추적 관찰 → Placebo : 40% / Antibiotics: 42%
 2002년 이전까지 당뇨 환자의 무증상 세균뇨 치료는 controversy가 있었는데 종지부를 찍은 논문 : 3년간 추적 관찰했지만 symptomatic UTI 생기는 것에 차이가 없음
 → 당뇨 환자 무증상 세균뇨는 치료 X
 임산부의 무증상 세균뇨 26Pま
@@ -193,8 +191,7 @@ Dosage ?
 원외 폐렴의 원인 병원체
 community에서 온 pneumonia 중 가장 흔한 것 = Streptococcus pneumoniae. S. aureus, Klebsiella 등도 흔함
 그런데 이런 것만 원인이 아니라 Mycoplasma, Chlamydia, Legionella, virus도 원인이 될 수 있음
-전형 vs 비전형 폐렴
-26Pま
+전형 vs 비전형 폐렴 26Pま
 typical: 갑자기 발생, productive cough, pleuritic pain, X-ray consolidation, WBC 상승
 atypical: nonpurulent, fever가 별로 높지 않고, consolidation이 저명하지 않고, WBC도 normal
 Clinical differentiation between typical bacterial pneumonia and atypical pneumonia: usually impossible
@@ -221,7 +218,7 @@ killing effect가 좋으려면 time above MIC가 40% 이상이어야 함
 - Drug A: 전체 투여 기간 중 약 50%가 MIC 이상 / Drug B: 30% → A drug이 좋음
 - MIC 2인 균이라도 dose를 더 주거나 농도를 높이거나 투여 간격을 나눠서 주면 time above MIC가 올라감 26Pま
 약동/약력학에 기초한 적절한 항생제
-- penicillin을 쓰면 내성인 균이어도 T>MIC 40% 이상 유지되는 게 80% 이상
+- penicillin G를 쓰면 T>MIC가 susceptible 균에서는 80% 이상, 내성균(MIC 4)이어도 41%로 40% 이상 유지됨
 - penicillin G, ceftriaxone은 I나 R이라도 우리나라 S. pneumoniae 균주는 대부분 MIC가 2~4로 많이 안 높음
 → 농도를 높게 주거나 투여 간격을 자주 주면 T>MIC 40% 이상 유지 가능. I나 R이어도 아주 잘 들음 26Pま
 Beta-lactam options: outpatients / hospitalized patients
@@ -269,7 +266,7 @@ Case 8. ESBL 생성 Klebsiella pneumoniae 26Pま
 (투표: 5번 cefazoline + tobramycin + metronidazole이 많음 → "gram positive, gram negative, 혐기균까지 다 커버하겠다는 강한 의지가 보이네요~")
 병합 요법이 정말 효과적인가?
 병합요법이 정말 효과적인지 bacteremia 환자들의 prospective 연구를 모은 것. 1을 기준으로 confidence interval을 봄
-- combined: 1에 걸쳐 있음 → combination이나 하나 단독이나 큰 차이 없음26Pま
+- combined: 1에 걸쳐 있음 → combination이나 하나 단독이나 큰 차이 없음 26Pま
 - subgroup analysis(Pseudomonas bacteremia)에서는 combination을 써볼 수 있겠다는 데이터를 보여줌
 Cefazolin R, Cefotaxime R, Ceftazidime S, Aztreonam S, Cefepime S, ESBL POS / Imipenem S, Meropenem S
 적절한 항생제?
@@ -285,12 +282,12 @@ Drug of choice : carbapenem 26Pま
 - 3세대, 4세대 세파를 깨부수는 효소를 가지고 있음
 - 위 4가지 중 하나라도 R 또는 I이면 ESBL을 의심해야 함
 - 임상적 의미: 3세대, 4세대 세파가 S로 나와서 쓰면 치료가 잘 될 것 같지만 써보면 치료 실패할 가능성이 매우 높음
-→ ESBL이면 3세대 세파는 susceptible로 나와도 쓰면 안 됨
+→ ESBL이면 3세대 세파는 susceptible로 나와도 쓰면 안 됨 26Pま
 → imipenem, meropenem, ertapenem 같은 carbapenem을 쓰는 것이 가장 좋음
 정답: ③ imipenem
 26초) ④ aztreonam과 ⑤ cefepime은 감수성상 S로 나왔지만 ESBL에서는 치료 실패 가능성이 높아 쓰지 않는 것입니다.
 Case 9. 장티푸스 (S. Typhi)
-- 7일간 발열과 설사를 주소로 내원한 46세 여자
+- 7일간 설사를 주소로 내원한 46세 여자
 - 개인 병원에서 항생제 투여 → 치료에 반응 (-)
 - 우하복부 압통
 - 발열 39.5 ℃
@@ -351,7 +348,7 @@ pf) 이 환자는 pleura를 뚫고 들어갈 때 기흉이 생긴 것. 만약 �
 → 두세 마리가 아니라 대여섯 개 있으면 비눗방울처럼 보임 → 이런 소견이 있으면 늘 생각해야 함
 pf) life cycle을 배우는 이유가 이것 때문이다. 쓸데없어 보여도 알아야 진단하는 데 도움이 많이 된다
 Pleural cavity → Perijugular connective tissue → Jugular foramen → Intracranial cavity → Brain parenchyma
-- 뇌로 가면 뇌에 soap bubble 모양 (이 환자는 오래돼서 calcification으로 다 바뀌어 있음)
+- 뇌로 가면 뇌에 soap bubble 모양, 오래돼서 calcification으로 다 바뀌어 있음)
 - 흉막강에서 쭉 올라가서 jugular foramen을 통해 올라옴 26Pま
 → 주로 temporal lobe이나 occipital lobe에 soap bubble appearance가 있으면 항상 생각
 pf) 사람도 다 자기 길을 잘 찾아가지 않듯 기생충도 잘못 올라가서 엉뚱한 곳(이소성)으로 가는 경우가 있다...
@@ -370,10 +367,10 @@ pf) 시험엔 "군 복무 제대 후 23세"라고 나오지만, 환자는 물어
 banana 모양 gametocyte가 없을 때 감별법
 - P. falciparum은 virulence가 상당히 높고, P. vivax는 virulence가 낮아 어린 RBC만 침범
 - RBC는 골수에서 만들어질 때 핵도 있고 크다가 점점 핵이 빠지고 줄어듦 → 어린 RBC는 크기가 큼
-- vivax: 크고 어린 RBC를 공격 → 감염된 RBC가 주위 RBC보다 큼
+- vivax: 크고 어린 RBC를 공격 → 감염된 RBC가 주위 RBC보다 큼 (이 환자 smear도 감염된 RBC가 주위보다 크고 trophozoite가 관찰됨)
 - falciparum: 모든 RBC를 다 공격 → 감염된 RBC가 주위와 크기 차이가 없음 + parasitemia가 높아 한 RBC에 2개 이상씩 침범하면 falciparum 생각 26Pま
 정답: 말라리아 (철원 군복무 → P. vivax 가능성, falciparum인지 반드시 감별) 26Pま
-26초) 철원 등 휴전선 인근 경기·강원 북부는 국내 삼일열 말라리아(P. vivax) 유행 지역이라고 합니다.
+26초) 철원 등 휴전선 인근 경기·강원 북부는 국내 삼일열 말라리아(P. vivax) 유행지역이라고 합니다.
 Case 13. Mucormycosis
 50세 / 여자 환자
 C/C : Rt paraorbital swelling, onset : 7 day ago
@@ -393,7 +390,7 @@ pleura를 base에 두고 병변들이 생김 → 전형적인 aspergillosis
 정답: Invasive (pulmonary) aspergillosis
 Case 14-2. Infectious mononucleosis
 23세 여자 대학생
-2일전부터 전신 근육통이 있은 후 발열과 함께 목이 아프다고 외래를 방문하였다.
+2일전부터 전신 근육통이 있은 후 함께 목이 아프다고 외래를 방문하였다.
 입 천정에 사진과 같은 병변이 있었다.
 2주 후 다시 외래를 방문하였는 데 입 안이 사진과 같이 악화되었고 비장이 만져졌다.
 PB smear: atypical lymphocyte → 주위 RBC에 의해 찌그러지는 듯한 형상
@@ -413,9 +410,9 @@ P/Ex.: Rash (-), Diastolic murmur, Coarse BS on whole chest
 - 폐렴이 4시간 만에 이렇게 변할 수 없음 → 4시간 만에 X-ray가 악화됐다 = 물이 찼거나 피가 찬 것 26Pま
 CT를 찍어 HU를 확인 → 70 (0이면 물) → 피
 반대로 pneumonia가 이틀 만에 좋아졌다 → 이것도 피 아니면 물이 찬 것 → 이틀 만에 이렇게 깨끗해질 수 없음 (2004/9/30 → 10/2)
-→ 가을철 출혈성 폐렴(폐출혈) → 항상 leptospirosis를 생각 26Pま
+→ 가을철 출혈성 폐렴(폐출혈) → 야외 활동력이 있는 사람이 가을철에 폐출혈이 있으면 항상 leptospirosis를 생각 26Pま
 정답: Leptospirosis (폐출혈형)
-Case 16
+Case 16. 쯔쯔가무시증 (Scrub typhus) 폐침범
 79세 여자
 C/C : dyspnea
 P/I : 10년전 부터 intermittent claudication
@@ -425,7 +422,7 @@ P/I : 10년전 부터 intermittent claudication
 X-ray가 이렇게 보이면 옆으로 뉘어보고 싶음 → lateral decubitus로 찍어보니 흘러내리는 것(effusion)까지 보임
 CT: interlobular septal thickening, pleural effusion, 주위 lymphadenopathy
 가을철 + interstitial pneumonia + lymphadenopathy가 생겨 있는 질환은?
-("너무 어려워요?" 하시고 정답은 말씀하지 않은 채 다음 케이스로 넘어가셨습니다...)
+정답: 쯔쯔가무시증 (Scrub typhus)
 26초) 찾아보니 가을철 발열 + interlobular septal thickening + pleural effusion + lymphadenopathy 조합은 쯔쯔가무시증(scrub typhus) 폐침범의 대표적인 CT 소견이라네요... 다른 의견 있다면 조언 부탁드립니다...
 Case 17. 신증후군출혈열 (HFRS) 26Pま
 나이 : 54 / M
@@ -455,7 +452,7 @@ P/E : 반점 구진상 발진 (몸통에서 시작 → 사지)
 압통을 동반한 우측 경부 림프절 비대
 pf) 처음에 소아과에서 봐서 홍역 아닌가 생각(홍역 때 이런 양상). 그런데 fever가 있고 숨이 차서 점점 악화 → 우연히 머리 쪽 병변을 확인
 전두부
-보호자(어머니)에게 물어보니 동생이랑 놀다 머리 정수리에 구두에 긁혀 생긴 상처라고 함
+보호자(어머니)에게 물어보니 동생이랑 놀다 머리를 찬장에 부딪혀 생긴 상처라고 함
 → 그런데 eschar(가피)가 의심됨
 Eschar 의심 ?
 "증상 발생 7일 전 광주 광역시 시내 공원 잔디밭에서 뒹굴며 놀았다" 26Pま
@@ -503,10 +500,11 @@ CT를 찍으니 더 정확하게 보임 → air bronchogram도 보임 → pneumo
 → 처음 내원했을 때 검체가 정말 pathogen이었을까? 잘 생각해야 함
 - 항생제 투여하기 전 검체인지, 적절하게 뱉어진 검체인지 확인
 - pathogen이면 gram stain에서 균이 많이 보여야 함
-→ 이 환자는 gram stain에서 균은 전혀 보이지 않고 효모만 보였음
-→ 이런 것을 보고 pathogen인지 아닌지 항상 구별하려고 노력해야 함
+→ 이 환자는 gram stain에서 균은 전혀 보이지 않고 배양만 됐음
+→ 이런 것을 보고 pathogen인지 아닌지 항상 구별하려고 노력해야 함 26Pま
 세파와 quinolone을 같이 쓸 때의 큰 단점 :
 이 환자에서 M. tuberculosis가 나옴
 - levofloxacin을 처음 쓰니 결핵이 일부 치료돼 환자 증상이 좋아지는 것처럼 보임 26Pま
 → 결국 병원 내 내성균만 계속 치료하다 적절한 치료 시점을 놓쳐 사망
+마지막에 한 번 더 강조: 내가 균을 치료하고 있는지, 환자를 치료하고 있는지 항상 생각하면서 치료할 것 26Pま
 26초) 정리: 4/10 첫 객담에서 나온 MSSA는 pathogen이 아니었을 가능성이 큽니다. 실제 원인은 결핵이었고, 첫 치료에 넣은 levofloxacin이 결핵 증상을 일시적으로 가려 진단이 늦어진 것입니다..

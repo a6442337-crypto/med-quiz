@@ -1,0 +1,137 @@
+{
+ "updated": "2026-12-28",
+ "note": "2026년 발열 학습부 검안본(강의 01~08)으로 만든 정리표 13개입니다. 올해 교수님 강조(26Pま)와 학습부에 관련 기출로 실린 감염학·면역학·혈액종양학 기출(ま), 강의 형성평가가 나온 곳을 표시했고, 별표는 여러 해 되풀이되거나 올해 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "이희정",
+   "items": [
+    {
+     "title": "발열 총론 — 체온, 발열과 고체온, 기전, 접근, 해열제",
+     "html": "summary/lhj-fever.html",
+     "img": "summary/lhj-fever.jpg",
+     "pdf": "summary/lhj-fever.pdf",
+     "src": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열"
+    },
+    {
+     "title": "종양열과 호중구감소성 발열 — 배제 진단, naproxen test, HLH, 항생제 선택",
+     "html": "summary/lhj-neutro.html",
+     "img": "summary/lhj-neutro.jpg",
+     "pdf": "summary/lhj-neutro.pdf",
+     "src": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열"
+    },
+    {
+     "title": "불명열과 패혈증 — 병원성 불명열, 1-hour bundle, SOFA와 qSOFA (관련 기출)",
+     "html": "summary/lhj-fuo-sepsis.html",
+     "img": "summary/lhj-fuo-sepsis.jpg",
+     "pdf": "summary/lhj-fuo-sepsis.pdf",
+     "src": "26 학습부 01번(검안) · 종양열, 호중구감소성 발열 (첨부된 감염학 이론)"
+    }
+   ]
+  },
+  {
+   "prof": "신성희",
+   "items": [
+    {
+     "title": "선천면역 센서 — PRR과 리간드, TLR 신호, 염증소체, 세포질 핵산 센서",
+     "html": "summary/ssh-prr.html",
+     "img": "summary/ssh-prr.jpg",
+     "pdf": "summary/ssh-prr.pdf",
+     "src": "26 학습부 02번(검안) · 미생물과 발열"
+    },
+    {
+     "title": "발열원과 염증 매개체 — 발열 기전, 식세포작용, 보체, NSAID, 초항원",
+     "html": "summary/ssh-pyrogen.html",
+     "img": "summary/ssh-pyrogen.jpg",
+     "pdf": "summary/ssh-pyrogen.pdf",
+     "src": "26 학습부 02번(검안) · 미생물과 발열"
+    }
+   ]
+  },
+  {
+   "prof": "윤나라",
+   "items": [
+    {
+     "title": "발열 환자 접근과 가을철 열성질환 — OPATADO, 쯔쯔가무시, 렙토스피라, HFRS, 진드기",
+     "html": "summary/ynr-outdoor.html",
+     "img": "summary/ynr-outdoor.jpg",
+     "pdf": "summary/ynr-outdoor.pdf",
+     "src": "26 학습부 03번(검안) · 열이 나는 환자에 대한 진단과 치료"
+    },
+    {
+     "title": "감염 부위별 진단과 항생제 — 피부·연조직, 설사, 인후염, 경험적 항생제, 입원 중 발열",
+     "html": "summary/ynr-focus.html",
+     "img": "summary/ynr-focus.jpg",
+     "pdf": "summary/ynr-focus.pdf",
+     "src": "26 학습부 03번(검안) · 열이 나는 환자에 대한 진단과 치료"
+    }
+   ]
+  },
+  {
+   "prof": "최우영",
+   "items": [
+    {
+     "title": "상처 감염과 수술부위감염 — 국소 감염 징후, 변연절제술, SSI 예방, 집락화, 바이오필름",
+     "html": "summary/cwy-wound.html",
+     "img": "summary/cwy-wound.jpg",
+     "pdf": "summary/cwy-wound.pdf",
+     "src": "26 학습부 04번(검안) · 발열과 연부조직 감염의 이해"
+    }
+   ]
+  },
+  {
+   "prof": "김가희",
+   "items": [
+    {
+     "title": "소아 무병소 발열과 패혈증 — 나이별 접근, 호중구감소성 발열, 신생아 패혈증, Phoenix",
+     "html": "summary/kgh-ped.html",
+     "img": "summary/kgh-ped.jpg",
+     "pdf": "summary/kgh-ped.pdf",
+     "src": "26 학습부 05번(검안) · 소아 무병소 발열 및 패혈증"
+    }
+   ]
+  },
+  {
+   "prof": "김윤성",
+   "items": [
+    {
+     "title": "발열과 류마티스질환 — 성인형 스틸병, 급성 류마티스열, 류마티스다발근육통",
+     "html": "summary/kys-rheum.html",
+     "img": "summary/kys-rheum.jpg",
+     "pdf": "summary/kys-rheum.pdf",
+     "src": "26 학습부 06번(검안) · 발열과 류마티스질환"
+    }
+   ]
+  },
+  {
+   "prof": "김동민",
+   "items": [
+    {
+     "title": "항생제 선택과 약력학 — MSSA·MRSA·ESBL, 혼합감염, 장티푸스, 요로감염, PK/PD",
+     "html": "summary/kdm-abx.html",
+     "img": "summary/kdm-abx.jpg",
+     "pdf": "summary/kdm-abx.pdf",
+     "src": "26 학습부 07번(검안) · 발열과 흔한 감염증의 항생제 요법"
+    },
+    {
+     "title": "증례로 보는 발열 — 쯔쯔가무시, 렙토스피라, HFRS, Q열, 기생충, 진균, 결핵",
+     "html": "summary/kdm-case.html",
+     "img": "summary/kdm-case.jpg",
+     "pdf": "summary/kdm-case.pdf",
+     "src": "26 학습부 07번(검안) · 발열과 흔한 감염증의 항생제 요법"
+    }
+   ]
+  },
+  {
+   "prof": "김윤신",
+   "items": [
+    {
+     "title": "발열의 인문학 — 핵심 요약, 치료와 치유, 발열의 역사, 은유, 서사의학",
+     "html": "summary/kys-human.html",
+     "img": "summary/kys-human.jpg",
+     "pdf": "summary/kys-human.pdf",
+     "src": "26 학습부 08번(검안) · 발열의 인문학"
+    }
+   ]
+  }
+ ]
+}
