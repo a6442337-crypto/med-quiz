@@ -1,0 +1,281 @@
+{
+ "updated": "2026-12-28",
+ "note": "2026년 내분비학 학습부 검안본으로 강의마다 만든 정리표 30개입니다. 올해 교수님 강조(26Pま)와 2025·2023·2022·2021·2020년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되어 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 그림을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "전제열",
+   "items": [
+    {
+     "title": "내분비계 총론 — 호르몬 종류와 수용체, 이차전령계, 되먹임, 반응도와 민감도, 뇌하수체",
+     "html": "summary/jjy-endo.html",
+     "img": "summary/jjy-endo.jpg",
+     "pdf": "summary/jjy-endo.pdf",
+     "src": "26 학습부 01번(검안) · 내분비계 기능과 생리"
+    }
+   ]
+  },
+  {
+   "prof": "박정희",
+   "items": [
+    {
+     "title": "당뇨병과 대사 — 인슐린 저항성, 포도당 수송체, 식이섬유와 GI, incretin, DKA",
+     "html": "summary/pjh-dm.html",
+     "img": "summary/pjh-dm.jpg",
+     "pdf": "summary/pjh-dm.pdf",
+     "src": "26 학습부 02번(검안) · 당뇨병과 대사"
+    }
+   ]
+  },
+  {
+   "prof": "김진화",
+   "items": [
+    {
+     "title": "갑상선 기능검사와 기능저하증 — TFT 해석, 하시모토, 레보티록신 복용법, 점액부종 혼수",
+     "html": "summary/kjh-tft.html",
+     "img": "summary/kjh-tft.jpg",
+     "pdf": "summary/kjh-tft.pdf",
+     "src": "26 학습부 03번(검안) · 갑상선기능검사, 갑상선기능이상질환"
+    },
+    {
+     "title": "갑상선중독증 — Graves병, 항갑상선제와 무과립구증, 갑상선염 감별, 주기성 마비",
+     "html": "summary/kjh-hyper.html",
+     "img": "summary/kjh-hyper.jpg",
+     "pdf": "summary/kjh-hyper.pdf",
+     "src": "26 학습부 03번(검안) · 갑상선기능검사, 갑상선기능이상질환"
+    },
+    {
+     "title": "갑상선염 — 종류와 감별, 경과, 치료",
+     "html": "summary/kjh-thyroiditis.html",
+     "img": "summary/kjh-thyroiditis.jpg",
+     "pdf": "summary/kjh-thyroiditis.pdf",
+     "src": "26 학습부 04번(검안) · 갑상선염 및 갑상선암"
+    },
+    {
+     "title": "갑상선 결절과 갑상선암 — 초음파 소견, FNA와 BRAF, 수술 범위, TSH 억제, 재발 감시",
+     "html": "summary/kjh-ca.html",
+     "img": "summary/kjh-ca.jpg",
+     "pdf": "summary/kjh-ca.pdf",
+     "src": "26 학습부 04번(검안) · 갑상선염 및 갑상선암"
+    },
+    {
+     "title": "대사증후군과 제2형 당뇨병의 병태생리",
+     "html": "summary/kjh-mets.html",
+     "img": "summary/kjh-mets.jpg",
+     "pdf": "summary/kjh-mets.pdf",
+     "src": "26 학습부 07번(검안) · 대사증후군 및 제2형 당뇨병의 병태생리, 부신질환"
+    },
+    {
+     "title": "부신질환 — 쿠싱증후군, 일차성 알도스테론증, 갈색세포종, 부신부전, 부신우연종",
+     "html": "summary/kjh-adrenal.html",
+     "img": "summary/kjh-adrenal.jpg",
+     "pdf": "summary/kjh-adrenal.pdf",
+     "src": "26 학습부 07번(검안) · 대사증후군 및 제2형 당뇨병의 병태생리, 부신질환"
+    }
+   ]
+  },
+  {
+   "prof": "김민석",
+   "items": [
+    {
+     "title": "부신의 외과적 치료 — 어떤 질환을 수술하고, 무엇을 먼저 묶는가",
+     "html": "summary/kms-adr.html",
+     "img": "summary/kms-adr.jpg",
+     "pdf": "summary/kms-adr.pdf",
+     "src": "26 학습부 08번(검안) · 부신의 외과적 치료"
+    }
+   ]
+  },
+  {
+   "prof": "류영상",
+   "items": [
+    {
+     "title": "뇌하수체 — 호르몬 4분면 해석, 기능저하증과 자극검사, 고프로락틴혈증, 말단비대증",
+     "html": "summary/rys-pit.html",
+     "img": "summary/rys-pit.jpg",
+     "pdf": "summary/rys-pit.pdf",
+     "src": "26 학습부 05번(검안) · 뇌하수체, 칼슘대사, 골다공증"
+    },
+    {
+     "title": "요붕증과 칼슘대사 — 수분제한검사, 일차성 부갑상선기능항진증 수술 적응증, 고칼슘혈증, BMD 판독",
+     "html": "summary/rys-ca.html",
+     "img": "summary/rys-ca.jpg",
+     "pdf": "summary/rys-ca.pdf",
+     "src": "26 학습부 05번(검안) · 뇌하수체, 칼슘대사, 골다공증"
+    },
+    {
+     "title": "골다공증 약제와 다발내분비종양(MEN)",
+     "html": "summary/rys-bone-men.html",
+     "img": "summary/rys-bone-men.jpg",
+     "pdf": "summary/rys-bone-men.pdf",
+     "src": "26 학습부 15번(검안) · 골다공증, 기타내분비질환, 지질대사"
+    },
+    {
+     "title": "지질대사 — 가족성 고콜레스테롤혈증, LDL 목표, 약 순서",
+     "html": "summary/rys-lipid.html",
+     "img": "summary/rys-lipid.jpg",
+     "pdf": "summary/rys-lipid.pdf",
+     "src": "26 학습부 15번(검안) · 골다공증, 기타내분비질환, 지질대사"
+    }
+   ]
+  },
+  {
+   "prof": "김은영",
+   "items": [
+    {
+     "title": "저신장 — 골연령과 성장속도로 가르기, 성장호르몬 결핍 진단, 치료 적응증",
+     "html": "summary/key-growth.html",
+     "img": "summary/key-growth.jpg",
+     "pdf": "summary/key-growth.pdf",
+     "src": "26 학습부 06번(검안) · 소아내분비질환1"
+    },
+    {
+     "title": "소아 갑상샘 — TBG 결핍, 선천 갑상샘저하증, 하시모토와 그레이브스",
+     "html": "summary/key-thy.html",
+     "img": "summary/key-thy.jpg",
+     "pdf": "summary/key-thy.pdf",
+     "src": "26 학습부 06번(검안) · 소아내분비질환1"
+    },
+    {
+     "title": "소아 부신과 저혈당 — 선천 부신 과다형성, 케톤성 저혈당증, 1형 당뇨병",
+     "html": "summary/key-cah.html",
+     "img": "summary/key-cah.jpg",
+     "pdf": "summary/key-cah.pdf",
+     "src": "26 학습부 10번(검안) · 소아내분비질환2"
+    },
+    {
+     "title": "사춘기 질환 — 진성 성조숙증과 변이형 가르기, 사춘기 지연",
+     "html": "summary/key-pub.html",
+     "img": "summary/key-pub.jpg",
+     "pdf": "summary/key-pub.pdf",
+     "src": "26 학습부 10번(검안) · 소아내분비질환2"
+    }
+   ]
+  },
+  {
+   "prof": "신병철",
+   "items": [
+    {
+     "title": "당뇨병성 콩팥병 — 자연경과, 생검이 필요한 경우, 단계별 치료",
+     "html": "summary/sbc-dkd.html",
+     "img": "summary/sbc-dkd.jpg",
+     "pdf": "summary/sbc-dkd.pdf",
+     "src": "26 학습부 09번(검안) · 당뇨병성 콩팥병"
+    }
+   ]
+  },
+  {
+   "prof": "김상용",
+   "items": [
+    {
+     "title": "당뇨병의 진단 — 진단 기준, 선별검사, 임신성 당뇨병, 조절 목표",
+     "html": "summary/ksy-dx.html",
+     "img": "summary/ksy-dx.jpg",
+     "pdf": "summary/ksy-dx.pdf",
+     "src": "26 학습부 11번(검안) · 당뇨병의 진단"
+    },
+    {
+     "title": "당뇨병의 분류와 병태생리 — 자연경과 그래프, 한국인 당뇨병의 특징",
+     "html": "summary/ksy-patho.html",
+     "img": "summary/ksy-patho.jpg",
+     "pdf": "summary/ksy-patho.pdf",
+     "src": "26 학습부 11번(검안) · 당뇨병의 진단"
+    },
+    {
+     "title": "인슐린 치료 — 종류, 혈당 기록 보고 용량 조절하기, Somogyi와 dawn",
+     "html": "summary/ksy-ins.html",
+     "img": "summary/ksy-ins.jpg",
+     "pdf": "summary/ksy-ins.pdf",
+     "src": "26 학습부 12번(검안) · 당뇨병의 치료, 급성 당뇨 합병증"
+    },
+    {
+     "title": "경구약과 주사약 — 약마다 기전·장점·부작용, 동반질환에 따른 선택",
+     "html": "summary/ksy-oad.html",
+     "img": "summary/ksy-oad.jpg",
+     "pdf": "summary/ksy-oad.pdf",
+     "src": "26 학습부 12번(검안) · 당뇨병의 치료, 급성 당뇨 합병증"
+    },
+    {
+     "title": "DKA와 HHS — 어떻게 다르고, 무엇부터 주는가",
+     "html": "summary/ksy-dkahhs.html",
+     "img": "summary/ksy-dkahhs.jpg",
+     "pdf": "summary/ksy-dkahhs.pdf",
+     "src": "26 학습부 13번(검안) · 당뇨병의 급성합병증 및 저혈당"
+    },
+    {
+     "title": "저혈당 — Whipple 3징후, 원인 감별표, 응급 처치",
+     "html": "summary/ksy-hypo.html",
+     "img": "summary/ksy-hypo.jpg",
+     "pdf": "summary/ksy-hypo.pdf",
+     "src": "26 학습부 13번(검안) · 당뇨병의 급성합병증 및 저혈당"
+    }
+   ]
+  },
+  {
+   "prof": "정아리",
+   "items": [
+    {
+     "title": "핵의학 영상 — 제제와 표적 짝짓기, 갑상선·부갑상선 스캔 읽기",
+     "html": "summary/jal-scan.html",
+     "img": "summary/jal-scan.jpg",
+     "pdf": "summary/jal-scan.pdf",
+     "src": "26 학습부 14번(검안) · 내분비핵의학"
+    },
+    {
+     "title": "방사성요오드 치료 — 전처치에서 되는 것과 안 되는 것",
+     "html": "summary/jal-rai.html",
+     "img": "summary/jal-rai.jpg",
+     "pdf": "summary/jal-rai.pdf",
+     "src": "26 학습부 14번(검안) · 내분비핵의학"
+    }
+   ]
+  },
+  {
+   "prof": "김유석",
+   "items": [
+    {
+     "title": "갑상선·부갑상선 수술 — 수술 범위 정하기, 전처치, 합병증",
+     "html": "summary/kys-surg.html",
+     "img": "summary/kys-surg.jpg",
+     "pdf": "summary/kys-surg.pdf",
+     "src": "26 학습부 16번(검안) · 갑상선, 부갑상선 수술"
+    }
+   ]
+  },
+  {
+   "prof": "홍란",
+   "items": [
+    {
+     "title": "갑상선 병리 — 염증 구분, 종양별 유전자와 현미경 단서",
+     "html": "summary/hr-path.html",
+     "img": "summary/hr-path.jpg",
+     "pdf": "summary/hr-path.pdf",
+     "src": "26 학습부 17번(검안) · 내분비계 병리조직학"
+    }
+   ]
+  },
+  {
+   "prof": "봉정빈",
+   "items": [
+    {
+     "title": "당뇨병성 신경병증 — 가장 흔한 형태, 자율신경 증상, 통증 치료",
+     "html": "summary/bjb-neuro.html",
+     "img": "summary/bjb-neuro.jpg",
+     "pdf": "summary/bjb-neuro.pdf",
+     "src": "26 학습부 18번(검안) · 당뇨병성 신경병증"
+    }
+   ]
+  },
+  {
+   "prof": "양성원",
+   "items": [
+    {
+     "title": "당뇨망막병증 — 신생혈관이 기준, 검진 시기와 레이저 적응증",
+     "html": "summary/ysw-retina.html",
+     "img": "summary/ysw-retina.jpg",
+     "pdf": "summary/ysw-retina.pdf",
+     "src": "26 학습부 19번(검안) · 당뇨병성망막병증"
+    }
+   ]
+  }
+ ]
+}
