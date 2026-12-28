@@ -75,15 +75,21 @@ def check(slug):
             if sorted({2000 + int(k[:2]) for k in x.get('keys', [])}) != x.get('y'): errs.append(f'{tag} y가 keys와 다름')
     pids = {x['id'] for x in past}
     talma = meta.get('talma')  # 탈마 예고 과목: 26Pま 개념 변형(pm) 허용 (AUTOMATION.md 3-7b, 근골격학 2026-12-16)
+    rprofs = meta.get('retake_profs') or []  # 재시 출제 교수님 이름 목록 → 과목 페이지에 「재시」 태그
+    for p in set(rprofs) - {c.get('prof') for c in chs.values()}: errs.append(f'{slug}: retake_profs의 교수 {p}는 파트에 없음')
     for x in var:
         if x.get('pm'):
             if not talma: errs.append(f"{slug}:{x['id']} pm 문항인데 meta.talma 없음")
             if not isinstance(x.get('lec'), int): errs.append(f"{slug}:{x['id']} pm 문항 lec(강의 번호) 없음")
             if x.get('ok') is not True or x.get('vb') not in ('검안', '초안'): errs.append(f"{slug}:{x['id']} pm 문항은 26 학습부로 확인(ok:true, vb 검안|초안)")
-        if (x.get('pred') or x.get('fa') or x.get('pm')) and x.get('base') is None: pass  # 사용자 요청 예상 문항·형성평가·26Pま 개념 문항은 원본 없이 가능
+        if x.get('rt'):  # 재시 대비 문항(docs/variation-rules.md §3-2): 재시 출제 교수님(meta.retake_profs)만, 야마(repeat) 파트도 가능
+            if chs.get(x.get('ch'), {}).get('prof') not in rprofs: errs.append(f"{slug}:{x['id']} rt 문항인데 meta.retake_profs의 교수님이 아님")
+            if not isinstance(x.get('lec'), int): errs.append(f"{slug}:{x['id']} rt 문항 lec(강의 번호) 없음")
+            if x.get('ok') is not True or x.get('vb') != '검안': errs.append(f"{slug}:{x['id']} rt 문항은 26 학습부 검안본으로 확인(ok:true, vb 검안)")
+        if (x.get('pred') or x.get('fa') or x.get('pm') or x.get('rt')) and x.get('base') is None: pass  # 사용자 요청 예상 문항·형성평가·26Pま 개념 문항·재시 대비 문항은 원본 없이 가능
         elif x.get('base') not in pids: errs.append(f"{slug}:{x['id']} 원본 {x.get('base')} 없음")
         if not x.get('fa') and x.get('lv') not in ('minor', 'major'): errs.append(f"{slug}:{x['id']} lv={x.get('lv')}")
-        if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred') and not x.get('fa') and not (talma and x.get('pm')): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
+        if chs.get(x.get('ch'), {}).get('mode') == 'repeat' and not x.get('pred') and not x.get('fa') and not (talma and x.get('pm')) and not x.get('rt'): errs.append(f"{slug}:{x['id']} 반복 파트에 변형 문항")
     if var:  # 정답 위치 쏠림 경고 (변형 규칙: 고르게)
         cnt = [sum(1 for x in var if x['a'] == i) for i in range(5)]
         if max(cnt) > 0.4 * len(var) and len(var) >= 10: warns.append(f'{slug}: 변형 정답 위치 쏠림 {cnt}')

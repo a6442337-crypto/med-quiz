@@ -96,7 +96,7 @@ def render(slug):
         x['_slug'] = slug
     by_id = {x['id']: x for x in qs}
     past = [x for x in qs if not x.get('v')]
-    var = [x for x in qs if x.get('v')]
+    var = [x for x in qs if x.get('v') and not x.get('rt')]  # 재시 대비 문항(rt)은 별도 PDF(tools/retake_pdf.py)에만 싣는다
     cnt = {c['id']: sum(1 for x in past if x['ch'] == c['id']) for c in meta['ch']}
     years = sorted(meta.get('years', []))
     exam = meta.get('exam')
