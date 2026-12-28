@@ -195,7 +195,8 @@ def build_subject(slug):
     years = sorted(meta.get('years', []))
     yr = f"{years[0]}–{years[-1]}" if years else ''
     ns = sum(1 for x in past if x.get('t') == 's')
-    sub = f"{yr} 복원 기출 {len(past)}문항" + (f"(주관식 {ns})" if ns else '') + (f" + 예상 변형 {len(var)}문항" if var else '')
+    nf = sum(1 for x in var if x.get('fa'))  # 형성평가는 변형과 따로 셈
+    sub = f"{yr} 복원 기출 {len(past)}문항" + (f"(주관식 {ns})" if ns else '') + (f" + 예상 변형 {len(var) - nf}문항" if len(var) > nf else '') + (f" + 형성평가 {nf}문항" if nf else '')
     if (R / 'data' / slug / 'gen.js').exists():
         sub += '(일부는 매번 새로 생성)'
     label, vc = verify_status(qs, meta.get('final25'))

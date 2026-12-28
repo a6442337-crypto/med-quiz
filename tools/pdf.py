@@ -103,7 +103,8 @@ def render(slug):
     exam_s = f" · {meta['pdf_for']}" if meta.get('pdf_for') else f" · {meta.get('basis', 2026)} 총괄평가({int(exam[5:7])}/{int(exam[8:])}) 대비" if exam else ''
     sub = f"{' · '.join(map(str, years))} 복원 기출 · 총 {len(past)}문항{exam_s}"
     if var:
-        sub += f" · 예상 변형 {len(var)}문항"
+        nf = sum(1 for x in var if x.get('fa'))  # 형성평가는 변형과 따로 셈
+        sub += (f" · 예상 변형 {len(var) - nf}문항" if len(var) > nf else '') + (f" · 형성평가 {nf}문항" if nf else '')
     rows = ''.join(f'<tr><td>{e(c["title"])}</td><td class="p">{e(c["prof"])}</td><td class="n">{cnt[c["id"]]}</td></tr>'
                    for c in meta['ch'])
     notes = ''.join(f'<li>{n}</li>' for n in meta.get('notes', []))
