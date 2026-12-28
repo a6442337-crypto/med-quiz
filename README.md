@@ -72,6 +72,8 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
 
 `data/<slug>/variants.json` (변형): [docs/variation-rules.md](docs/variation-rules.md) §4
 
+재시 대비(사용자 요청 2026-12-28, 순환기학): meta `retake_profs`(재시험에 문제를 내는 교수님 이름 목록)가 있으면 교수님 이름 옆에 「재시」 태그가 붙고, 그 교수님들의 재시 대비 변형은 `rt:true`·`lec`(강의 번호)로 넣습니다(id `R<강의>-<순번>`). 재시 대비 PDF는 `tools/retake_pdf.py`로 만듭니다.
+
 탈마 예고 과목(meta `talma`, 근골격학 2026-12-16~)은 26 학습부 검안본의 26Pま 개념마다 소폭·대폭 변형을 `pm`(개념 한 줄)·`lec`(강의 번호)와 함께 넣습니다(id `T<강의>-<순번>`, 기출이 없는 개념이면 `base:null`). 개념 목록은 `tools/pima.py`, 규칙은 AUTOMATION.md 3-7b·variation-rules §3-1. 사이트에서는 일반 변형처럼 '변형 · 소폭/대폭'으로 보이고, 원본이 없으면 원본 자리에 `N`이 보입니다.
 
 `data/<slug>/summary.json` (선택, 요약자료): 있으면 과목 페이지 맨 위 「문제집 PDF」 옆에 「요약자료」 버튼이 생기고, 과목 페이지 「요약자료」 탭(`<slug>/#summary`, 열 때만 `summary-data.json`을 불러옴)에 교수님별로 접었다 펴는 정리표를 보여 줍니다(교수님 순서는 파트 순서).
