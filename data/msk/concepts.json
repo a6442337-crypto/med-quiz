@@ -136,9 +136,9 @@
    ]
   },
   "25-28": {
-   "r": [],
-   "n": "- 양성: 정상 세포와 비슷(well differentiated), 천천히 자라고 분열상이 적으며 피막에 싸여 밀어내듯 자람\n- 악성: 역형성(anaplastic), 빨리 자라고 분열상이 많으며 주변을 침윤",
-   "nb": "25 학습부(작년 검안본) · 근골격계 종양"
+   "r": [
+    "cho-tumor#양성 vs 악성"
+   ]
   },
   "25-29": {
    "r": [
@@ -408,13 +408,13 @@
   },
   "23-21": {
    "r": [
-    "son-nerve-vascular#구획증후군 ⭐"
+    "lee-trauma-basics#급성 구획증후군 ⭐ · 강의 18"
    ]
   },
   "23-22": {
-   "r": [],
-   "n": "- 지방 색전증: 대퇴·경골 등 장관골, 다발성 골절 뒤 2~3일에 호흡곤란·빈맥·고열\n- 불안·의식 혼탁, 목·겨드랑이·결막의 점상출혈, 혈압은 정상\n- PaO2 60 mmHg 이하(가장 중요한 검사), 흉부 X-ray 눈보라 모양 침윤\n- 치료: 산소 공급(PaO2 70 mmHg 이상 유지)과 수액",
-   "nb": "26 학습부 06번(검안) · 근골격계 외상 개론"
+   "r": [
+    "lee-trauma-basics#지방 색전증 ⭐ · 강의 18"
+   ]
   },
   "23-24": {
    "r": [
@@ -423,7 +423,7 @@
   },
   "23-28": {
    "r": [
-    "son-nerve-vascular#심부정맥혈전증 ⭐"
+    "lee-trauma-basics#심부정맥 혈전증 · 폐색전증 · 강의 18"
    ]
   },
   "22-47": {
@@ -438,12 +438,12 @@
   },
   "23-67": {
    "r": [
-    "son-nerve-vascular#구획증후군 ⭐"
+    "lee-trauma-basics#급성 구획증후군 ⭐ · 강의 18"
    ]
   },
   "25-55": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "25-56": {
@@ -453,7 +453,7 @@
   },
   "23-26": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "23-27": {
@@ -469,7 +469,7 @@
   },
   "22-50": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#골절 치유 단계 ⭐ · 강의 18"
    ]
   },
   "25-53": {
@@ -1038,7 +1038,7 @@
   },
   "V15": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "V16": {
@@ -3010,7 +3010,7 @@
   },
   "P142": {
    "r": [
-    "cho-tumor#병적 골절 수술 기준"
+    "cho-tumor#Metastatic bone tumor ⭐"
    ]
   },
   "P143": {
@@ -3354,17 +3354,17 @@
   },
   "FA-38": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "FA-39": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "FA-40": {
    "r": [
-    "lee-trauma-basics#골절 치유"
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
    ]
   },
   "FA-41": {
@@ -4698,7 +4698,7 @@
     "cho-tumor#Osteoid osteoma"
    ],
    "n": "- osteoblastoma: osteoid osteoma보다 크고 reactive bone rim이 없는 경우가 많음\n- 척추 posterior element에 흔하고, long bone metaphysis에서는 blastic 또는 lytic\n- aggressive할 수 있어 wide resection",
-   "nb": "2026 강의안 17번 · 근골격계종양학(조용진 교수님, 12/22)"
+   "nb": "26 학습부 17번(검안) · 근골격계종양학"
   },
   "P400": {
    "r": [
@@ -4819,6 +4819,87 @@
   "P422": {
    "r": [
     "cho-peds-congenital#선천성 손 기형 · 뇌성마비"
+   ]
+  },
+  "T18-01": {
+   "r": [
+    "lee-trauma-basics#탈구 · 강의 18"
+   ]
+  },
+  "T18-02": {
+   "r": [
+    "lee-trauma-basics#탈구 · 강의 18"
+   ]
+  },
+  "T18-03": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18"
+   ]
+  },
+  "T18-04": {
+   "r": [
+    "lee-trauma-basics#골절 분류 ⭐ · 강의 18"
+   ]
+  },
+  "T18-05": {
+   "r": [
+    "lee-trauma-basics#골절 치유 단계 ⭐ · 강의 18"
+   ]
+  },
+  "T18-06": {
+   "r": [
+    "lee-trauma-basics#골절 치유 단계 ⭐ · 강의 18"
+   ]
+  },
+  "T18-07": {
+   "r": [
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
+   ]
+  },
+  "T18-08": {
+   "r": [
+    "lee-trauma-basics#일차 vs 이차 치유 수술 ⭐ · 강의 18"
+   ]
+  },
+  "T18-09": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18"
+   ]
+  },
+  "T18-10": {
+   "r": [
+    "lee-trauma-basics#개방성 골절 ⭐ · 강의 18"
+   ]
+  },
+  "T18-11": {
+   "r": [
+    "lee-trauma-basics#압궤 증후군 · 강의 18"
+   ]
+  },
+  "T18-12": {
+   "r": [
+    "lee-trauma-basics#압궤 증후군 · 강의 18"
+   ]
+  },
+  "T18-13": {
+   "r": [
+    "lee-trauma-basics#지방 색전증 ⭐ · 강의 18"
+   ]
+  },
+  "T18-14": {
+   "r": [
+    "lee-trauma-basics#지방 색전증 ⭐ · 강의 18",
+    "lee-trauma-basics#심부정맥 혈전증 · 폐색전증 · 강의 18"
+   ]
+  },
+  "T18-15": {
+   "r": [
+    "lee-trauma-basics#급성 구획증후군 ⭐ · 강의 18"
+   ]
+  },
+  "T18-16": {
+   "r": [
+    "lee-trauma-basics#급성 구획증후군 ⭐ · 강의 18"
    ]
   }
  }
