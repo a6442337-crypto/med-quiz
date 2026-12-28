@@ -1,12 +1,569 @@
-[2025 학습부 기침 07번(검안) · 기침의 원인: 호흡기계 질환(나용섭) — 2026 강의 04(문도식)]
-작년: 조별 문제풀이(iRAT·gRAT) 뒤 30~40분 개념 설명. 2023 기출 3문항. 국시 목표는 일차진료의 — 기침 환자의 진료 접근법.
-강의 핵심은 원인이 감별된 질환(COPD·ILD 등)을 뺀, 흉부 X선이 정상인 기침(22·23Pま): 3주 미만 급성(가장 흔한 원인 급성 호흡기 감염), 3~8주 아급성(감염 후 기침), 8주 이상 만성(천식·기침형 천식, GERD, 상기도기침증후군). 먼저 기간, 다음 경고증상(객혈·호흡곤란·쉰 목소리·발열 등)을 확인하고 있으면 X선·CT 추가.
-급성 기관지염(23ま): 바이러스가 대부분, 2차 세균(10% 미만: Mycoplasma, Chlamydia, Bordetella pertussis 21Pま). X선으로 진단 불가, 증상으로 의심. 치료는 대증치료(진해제 23ま), 항생제는 권고하지 않음(21·22Pま).
-아급성 기침 = 감염 후 기침(20·21ま): 바이러스 상기도 감염 뒤 3~8주. 기도 염증·과민성, 점액 증가, 후비루, 위식도역류 악화. 2주 이상 발작적 기침·기침 후 구토·whooping이면 백일해(소아 주의), PCR. 대부분 자연 호전 — 안심시키고 진해제(codeine, dextromethorphan). Mycoplasma·Chlamydia·Pertussis면 macrolide(21Pま, 국내 Mycoplasma 내성 증가로 quinolone도).
-만성 기침(22·23·25Pま, 가장 많이 출제): 흡연 여부를 가장 먼저 확인(22·23·25Pま), 모든 흡연자에게 적극적 금연 권고(21·23Pま, 20·21ま). 약물: ACE 억제제(3%), DPP4 억제제(21Pま 22ま) → 중단하거나 ACEi를 ARB로 변경(21·23Pま). 기본검사 흉부 X선·부비동 X선(PNS)(21·22·23Pま). 기관지내시경은 진단율 5% 이하로 일반적으로 권고하지 않음(21Pま). 유도객담 호산구 분율(25Pま), FeNO(22Pま).
-기침형 천식: 마른기침(23Pま), 밤·새벽 발작적 일중변동(22·23Pま), 자극에 악화, 젊은 환자 많음. 확진은 메타콜린·만니톨 기관지유발시험 양성(폐기능이 정상인 경우가 많음). 유도객담 호산구 3% 이상, FeNO 40~50 ppb는 도움. 치료는 천식과 같음(흡입 스테로이드, 증상완화 formoterol).
-비천식성 호산구 기관지염(20·22ま): 기침만 있고 가역적 기도폐쇄·기도과민성이 없음(22·23·25Pま), 확진은 유도객담 호산구 3% 초과, FeNO 50 ppb면 스테로이드 반응을 시사하지만 확진은 아님(25Pま). 치료 흡입 스테로이드, 원인 노출 회피.
-기침형 천식 vs 호산구 기관지염(23Pま): 객담 호산구는 둘 다 증가, 기도과민성·기류제한은 기침형 천식에만.
-만성기침 대표 원인은 기침형 천식, 상기도기침증후군, GERD 정도는 꼭 기억(25Pま). 특발성(난치성) 기침은 시험에 안 나옴 — 언어치료, gabapentin.
-치료제: 진해제와 거담제를 구분할 것. 진해제 dextromethorphan(21·23Pま), levodropropizine(C-섬유 억제 21Pま), codeine. 거담제 carbocysteine(가장 흔함 21·23Pま), N-acetylcysteine(21Pま), erdosteine(21Pま). 신경조절제 gabapentin·pregabalin·amitriptyline(21·23Pま), gefapixant(P2X3 수용체 길항제 21·23Pま).
-폐활량 검사 해석 흐름(23Pま, 22·21·20ま): FEV1/FVC 70% 미만이면 폐쇄성 환기장애 → 천식과 COPD 감별을 위해 기관지확장제 반응검사.
+임상표현2– 문도식 교수님 04번
+기침의 원인: 호흡기계 질환(2026/12/28)
+목차 (Table of Contents)
+1. 기침의 기간별 분류 및 급성·아급성 기침
+1) 기침의 기간별 분류 및 감별 질환
+2) 급성기관지염 및 급성기침의 진단과 경고증상
+3) 아급성기침 / 감염후기침의 병태생리·진단·치료
+2. 만성기침의 역학 및 해부학적 진단 프로토콜 (ADP)
+1) 만성기침의 역학 및 자연경과
+2) Anatomic Diagnostic Protocol (ADP) 및 진단적 접근
+3) 흡연 및 약물 유발 만성기침
+4) ADP 주요 3대 원인 개요 및 한계 시사
+3. 만성기침의 주요 3대 원인 질환
+1) 상기도기침증후군 (UACS / PND)
+2) 천식·기침형 천식(CVA) 및 비천식성 호산구성 기관지염(NAEB)
+3) 위식도역류질환 (GERD) 관련 기침
+4. 난치성·원인불명 만성기침 (RUCC) 및 기침 과민성 증후군 (CHS)
+1) 표준 ADP의 한계와 RUCC 역학
+2) 기침 과민성 증후군 (CHS)의 개념·임상양상·병태생리
+3) RUCC 진단 프로세스
+5. 난치성 만성기침의 비약물·약물 치료 및 총정리
+1) 비약물 행동치료: Multimodal Speech Therapy
+2) 진해제 및 중추성 신경조절제 (Opioid, Gabapentin/Pregabalin, Baclofen)
+3) 항염증제(Macrolide) 및 신약(P2X3 길항제: Gefapixant)
+4) 핵심 요약 (Summary) 및 교수님 최종 총정리
+6. [부록] 기침의 치료제 — 진해제 및 거담제 [수업 미언급 / 임상 참고용]
+1) 진해제 및 거담제 전체 분류 총정리
+2) 진해제 세부 약리 (중추성·말초성)
+3) 거담제 세부 약리 (분비촉진제·점액조절제·점액용해제·점액활성제)
+7. 기출문제
+1. 기침의 기간별 분류 및 급성·아급성 기침
+1) 기침의 기간별 분류 및 감별 질환
+• 기침 접근의 최우선 기준은 지속 기간(Duration)에 따른 분류 26Pま
+- 급성기침 (Acute cough): 3주 미만 26Pま — 대부분 바이러스성 URI(감기) 등 감염·흡인 원인으로 3주 이내 자연 호전
+- 아급성기침 (Subacute cough): 3~8주 26Pま — 대부분 감염후기침(Post-infectious cough)으로 시간에 따라 호전
+- 만성기침 (Chronic cough): 8주 이상 26Pま — 다양한 기저 원인 및 기침 과민성에 대한 체계적 접근 필요
+pf) 호흡기내과 외래 및 의사국시 CPX에서 가장 대표적인 임상표현형 항목. 환자가 기침으로 내원하면 가장 먼저 급성(<3주)·아급성(3~8주)·만성(≥8주)으로 나누어 접근 방향을 잡아야 함.
+26) 기침 기간별 분류 타임라인 (<3주 급성 / 3~8주 아급성 / ≥8주 만성)
+■ 표 1. 흉부X선 소견이 정상인 환자에서 고려해야 할 감별 질환
+분류
+주요 원인
+급성기침 (3주 미만)
+• 급성 호흡기 감염
+- 바이러스: RSV, rhinovirus, influenza, parainfluenza, adenovirus, respiratory coronavirus, metapneumovirus
+- 세균
+• 독성 가스 흡인 / 이물질 흡인
+아급성기침 (3~8주)
+• 감염후기침 혹은 호흡기 감염
+만성기침 (8주 이상)
+• 천식, 기침형 천식 / 호산구성 기관지염
+• 위식도역류질환(GERD), 인후두역류
+• 상기도기침증후군(UACS)
+• 흡연
+• 약물: ACE 억제제(ACEi), DPP4 억제제(DPP4i) 26Pま
+• 기타: 폐종양, 심부전, 만성폐쇄성폐질환(COPD)
+2) 급성기관지염 및 급성기침의 진단과 경고증상
+(1) 급성기관지염 (3주 미만)
+• 원인
+- 바이러스(가장 흔함): Influenza virus, parainfluenza virus, RSV, Adenovirus 등
+- 2차적 세균성 감염은 10% 미만에서 발생: Mycoplasma pneumoniae, Chlamydophila pneumoniae, Bordetella pertussis 등
+- 비감염성 원인: 찬 공기, 먼지, 기도 자극물질, 유해가스(화재 현장 흡입 등), 알레르겐(꽃가루 등) 노출
+• 증상: 상기도감염(URI) 후 기침이 발생하고, 진행하면서 객담(또는 화농성 객담) 동반
+• 치료: 대증치료(진해제 등)만으로 충분하며, 항생제 처방은 권고되지 않음 26Pま
+pf) 1차 의료기관에서 주로 진료하며 세균 감염을 제외하면 대부분 보존적·대증요법만으로 자연 호전됨. 따라서 항생제를 남용하지 않되, 2차 세균감염이나 중증 질환을 시사하는 경고증상(Red flag) 감별이 핵심.
+(2) 급성기침의 진단 알고리즘 및 경고증상
+26) 그림 2. 급성기침의 진단 알고리즘
+• 충분한 병력청취와 신체검진을 통한 경고증상(Red flags) 확인이 제일 중요 26Pま
+pf) 경고증상(객혈, 호흡곤란, 청진상 crackle/wheezing, 고령, 화농성 가래 증가 및 발열 지속 등)이 동반되면 흉부 X선뿐 아니라 필요시 흉부 CT·기관지내시경(bronchoscopy) 등 정밀검사 시행. 천명음(wheezing)이 있으면 천식 감별을 위한 폐기능검사 고려.
+표 3. 경고증상 (Red Flags)
+항목
+경고증상 세부 소견
+동반 증상
+• 객혈, 호흡곤란, 쉰 목소리, 전신 증상(발열 지속, 체중감소, 사지부종 동반 체중 증가), 구토, 연하곤란
+진찰 소견
+기포음(crackle) / 천명음(wheezing) / 협착음(stridor)의 청진
+과거력
+기저 폐질환 및 심질환, 잦은 폐렴, 섭식장애, 55세 이상 30갑년 이상 흡연자
+기침 양상
+45세 이상 흡연자에서 새롭게 발생한 기침 또는 기존 기침 양상의 변화
+기침 기간
+2주 이상 지속
+3) 아급성기침 / 감염후기침 (3주 이상 8주 미만)
+• 정의: 바이러스성 상기도감염(URI) 증상 후 기침이 3주 이상 8주 미만 지속되는 기침
+• 기전
+- 기도염증 및 동반된 기도과민증, 객담분비 증가, 점액섬모기능 장애
+- 코와 부비동 염증에 의한 후비루(PND) 및 심한 기침으로 인한 기존 위식도역류(GERD) 악화
+pf) 평소 비염·계절성 알레르기가 있던 환자가 URI 후 부비동염이 악화되면서 후비루·목 자극으로 기침이 오래가는 경우가 가장 흔함.
+• 세균성 원인 및 백일해 감별
+- Mycoplasma, Chlamydia, Bordetella pertussis 등의 비정형 세균감염 가능
+- 뚜렷한 원인 없이 2주 이상의 발작적 기침 + 기침 후 구토 + 흡기 시 Whooping cough 동반 시 백일해(Pertussis) 고려 → 각 세균에 대한 PCR 검사로 진단
+pf) 백일해는 소아에서 흔하지만 성인에서도 간헐적 유행이 있으므로 발작성 기침 시 염두에 둘 것.
+26) 아급성기침(3~8주) 진단 및 치료 알고리즘 (CXR로 결핵·폐렴 감별, PNS X-ray 확인)
+pf) 아급성기침에서는 적극적 치료(항생제 등)가 필요한 질환 감별을 위해 흉부 X선(폐결핵·폐렴 배제)과 PNS X-ray(부비동 air-fluid level 확인)가 중요함.
+• 치료
+- 바이러스성 감염후기침은 자연 호전되므로 항생제 치료 불필요 → 대증치료(중추성 진해제: Codeine, Dextromethorphan 등)
+- M. pneumoniae, C. pneumoniae, B. pertussis → 강의안 표기: Macrolide (단, 국내 임상 적용 주의 26Pま)
+pf) 강의안에는 비정형 세균에 Macrolide로 적혀 있으나, 우리나라에서는 Macrolide 내성률이 매우 높아 실제로 효과가 없음 26Pま. 따라서 국내 임상에서는 Levofloxacin 등 Quinolone계나 Beta-lactam계 항생제 사용이 필요함.
+2. 만성기침의 역학 및 해부학적 진단 프로토콜 (ADP)
+1) 만성기침의 역학 및 자연경과
+• 전 세계 유병률 (Eur Respir J 2015 메타분석: 90개 연구, 576,839명)
+- 전 세계 통합 유병률(Global pooled prevalence): 9.6% (7.6~11.7%) — 전 인구의 약 10%가 평생 최소 한 번은 8주 이상 기침 경험
+- 아시아 유병률: 4.4% (95% CI 1.8~7.4%, 22개 연구) — 서구에 비해 낮음
+pf) 아시아에서 만성기침 유병률이 낮은 주요 이유 중 하나는 서구 대비 낮은 비만도(BMI)로 인해 GERD 등 관련 원인이 적기 때문.
+26) 만성기침의 전 세계 유병률 지도
+• 국내 성인 기침 지속기간 및 자연경과 (KNHANE 2010~2012, Medicine 2017)
+- Dual peak in prevalence (4주 이내 급성기 정점 후 급감, 일부 ≥8주 지속)
+- Frequently self-limiting (대부분 자연 호전) 26Pま, but often persistent
+pf) 경고증상(Red flag)과 중증 기저질환이 배제되었다면, '대부분의 기침은 보존적 치료와 시간 경과만으로 저절로 좋아진다'는 자연경과를 설명해 환자를 안심시키는 것이 CPX 환자교육의 핵심 26Pま.
+cf) CPX 시험은 문진 항목 누락보다 '환자-의사 관계(약 40점, 모의환자 채점)'와 '환자 교육·유창성(fluency)'에서 점수 차가 크게 벌어짐. 뜸 들이지 않고 자신감 있게 자연경과와 안심 교육을 전달하는 것이 유리함.
+26) 국내 성인 기침 지속기간 분포 및 연령별 유병률 (Dual peak & 자연호전)
+• 고령층(≥65세) 만성기침 유병률 증가 추이 (KNHANE & 3차병원 2010~2018)
+- 일반 인구 및 3차병원 데이터 모두에서 고령 환자의 만성기침 비중이 지속적으로 증가
+pf) 고령화 사회 진입과 함께 기저질환·복용 약물 증가, 건강에 대한 우려 증가로 만성기침 진료 및 의료비 부담이 늘어나는 추세.
+26) 고령층(≥65세) 만성기침 비율 증가 추이
+2) Anatomic Diagnostic Protocol (ADP) 및 진단적 접근
+• ADP (Anatomic Diagnostic Protocol) 핵심 원리 26Pま
+- 기침 반사 신경 해부학 경로(neuro-anatomy of cough reflex pathways)에 기반하여 기침의 해부학적 원인을 찾아 순차적·경험적으로 치료·배제(rule-out)하는 접근법
+- 접근 순서: ① 흡연 및 유발 약물(ACEi, DPP4i) 확인·중단 → ② 3대 흔한 원인(UACS → 천식/기침형 천식·EB → GERD) 순차 평가 및 경험적 치료 26Pま
+pf) 교수님 강조: CPX 실기 관점에서는 이 만성기침 진단적 접근 알고리즘(그림 4)만 완벽히 이해하고 문진·접근해도 충분할 만큼 가장 핵심적인 표 26Pま.
+26) 기침 반사 신경 해부학 경로 (ADP 원리)
+26) 그림 4. 만성기침의 진단적 접근 알고리즘 (CPX 핵심)
+3) 흡연 및 약물 유발 만성기침
+(1) 흡연
+• 흡연력(흡연 시작연령, 흡연량[갑년], 흡연기간, 중단 여부 및 기간)을 구체적으로 확인
+• 흡연량은 기침 빈도와 비례하며, 장기 흡연은 만성기관지염을 유발하여 객담을 동반
+• 금연은 기침을 비롯한 호흡기 증상을 감소
+• 기침하는 모든 흡연자에게 적극적 금연 권고
+pf) 주의할 임상 포인트: 금연 후 8주(약 2개월)까지는 점액섬모청소능(mucociliary clearance) 회복 과정에서 오히려 기침과 가래가 일시적으로 증가할 수 있음 26Pま. 어떤 원인의 기침이든 흡연이 자극원으로 작용하므로 금연 교육 필수.
+(2) ACE 억제제 (ACEi) 유발 기침
+• 발생 빈도 및 특징: ACEi 복용 환자의 5~20%에서 발생, 용량 무관(not dose-related), 복용 시작 후 1주~6개월 내 발생, 여성 > 남성 26Pま
+• 기전: ACE 차단 → Bradykinin 분해 억제(축적) → 마른기침 및 혈관부종(angioedema) 유발 26Pま
+pf) 심장내과 심부전(HFrEF) 등에서 ARB보다 ACEi가 1차 약제로 강하게 권고되어 임상에서 흔히 접함. 복용 시작 후 1주~1개월 내 기침이 시작되었다면 원인 약물로 의심하고 ARB, Beta-blocker, CCB 등 대체약물로 변경(단, 10년 전부터 복용 중이던 약물이라면 원인일 가능성 낮음). 중단 즉시 사라지지 않으며 약 1개월 내 호전됨.
+26) ACEi 유발 기침의 병태생리 기전 (Bradykinin 축적)
+(3) 기타 유발 약물: DPP4 억제제 등
+• DPP4 억제제 (Sitagliptin 등) 26Pま — 최근 진료지침에서 반드시 확인하도록 권고
+pf) 당뇨병에서 Metformin 다음으로 매우 흔히 처방되는 약제(신부전·간부전에서도 용량조절 부담이 적고 저혈당 위험이 없어 임상 빈용). 천식 악화 및 만성기침을 유발할 수 있어 복용력 확인 필수.
+• 기타 유발 약물: Methotrexate (MTX), Topiramate, Mycophenolate mofetil (MMF)
+• Cardiac disease: HFrEF, Infective endocarditis, Arrhythmia drugs
+• Related with uncontrolled glucose level, constipation
+26) 심장질환·혈당·변비 항목은 수업 미언급(회색 처리).
+26) 약물 유발 만성기침 진료 권고사항 및 주요 원인 약물
+4) ADP 주요 3대 원인 개요 및 한계 시사
+• 흡연과 약물을 배제하면 상기도(UACS), 하기도(천식/EB), 위식도역류(GERD)가 3대 주요 원인
+• 과거 1990년대~2000년대 초반 연구(Irwin 등)에서는 ADP 적용 시 90% 이상 성공적 치료가 가능하다고 보고했으나, 현재 임상 현장에서는 그만큼의 성공률을 그대로 믿지는 않음(단, 여전히 기본 표준 프로토콜로 유용)
+26) 만성기침 주요 원인 질환별 비율 (UACS, 천식/EB, GERD)
+3. 만성기침의 주요 3대 원인 질환
+1) 상기도기침증후군 (Upper Airway Cough Syndrome, UACS / PND)
+• 원인 질환: 후비루증후군(Postnasal drip syndrome, PND), 알레르기 비염, 혈관운동성 비염, 부비동염, 비용종(nasal polyp)
+• 증상 및 진찰 소견: 콧물(rhinorrhea), 코막힘(nasal stuffiness/congestion), 목뒤로 넘어가는 느낌(PND), 인후두 이물감, 구인두 점막의 Cobblestone appearance
+pf) 감별 핵심: 부비동 개구부(orifice)가 해부학적으로 뒤쪽에 위치하므로, 환자가 자려고 누우면 분비물이 목뒤로 넘어가며 발작적으로 기침이 나와 잠들기 어려운 양상 26Pま (계절성 비염 병력 + URI 후 2~3개월 지속 기침 시 가장 먼저 의심).
+• 진단: PNS X-ray, 비내시경(Endoscope) 등
+• 치료: 2세대 비진정성 항히스타민제(nsH1RA) + 거담제 + 비충혈제거제 + 비강 스테로이드(INS) 스프레이 26Pま (2~3주 내 반응 확인)
+- 1세대 항히스타민제 회피 (Avoid 1st antihistamine) 26Pま
+pf) 1세대 항히스타민제는 BBB를 통과해 CNS 억제(졸림)를 일으킬 뿐 코막힘 조절 효과가 떨어지고, 특히 고령 환자에서 낙상·골절 위험을 높이므로 피하고 2세대 비진정성 항히스타민제(nsH1RA)를 우선 사용함.
+26) 상기도기침증후군(UACS) 구인두 임상 소견 (Cobblestone appearance 등)
+■ 알레르기 비염 약제별 증상 개선 효과 비교 (Adapted ARIA Guideline 2020)
+약제 분류
+재채기
+콧물
+코막힘
+코 가려움
+눈 증상
+항류코트리엔제 (LTRA)
+0
++
+++
+0
+++
+항히스타민 경구제
+++
+++
++
++++
+++
+항히스타민 비스프레이
+++
+++
++
+++
+0
+항히스타민 점안제
+0
+0
+0
+0
++++
+스테로이드제 비스프레이 (INS)
++++
++++
++++
+++
+++
+pf) 비강 스테로이드 스프레이(INS)는 재채기·콧물·코막힘 전반에 가장 효과가 우수하며, 알레르기 비염 환자에서 흔한 눈 안쪽(내안각) 가려움에도 비루관을 통해 개선 효과가 매우 좋음. 항류코트리엔제(LTRA)는 콧물보다 코막힘 개선에 주로 사용.
+• 비진정성 H1 항히스타민제(nsH1RA) 체계적 문헌고찰 (WAO Journal 2021)
+- nsH1RA에 반응이 있다는 것은 비강 질환이 만성기침의 원인임을 시사 (알레르기 비염 연관 기침, 아토피 기침에서 소규모 긍정적 RCT 근거)
+26) 비진정성 H1 항히스타민제(nsH1RA) 기침 점수 개선 효과
+2) 천식·기침형 천식(CVA) 및 비천식성 호산구성 기관지염(NAEB)
+(1) 천식 의심 핵심 문진 및 임상적 특징 (천식 진료지침 2022)
+천식 의심 6가지 핵심 문진 항목
+천식을 시사하는 임상적 특징
+1. 천명 발작이 있거나 반복되는가?
+2. 기침이나 천명으로 잠을 깨는 일이 있는가? (강조)
+3. 운동 후 천명이나 기침이 발생하는가?
+4. 특정 자극에 의해 숨이 차거나 천명이 생기는가?
+5. 감기에 걸리면 증상이 악화되고 오래 가는가? (강조)
+6. 천식치료제로 호전을 경험하였는가?
+1. 천명·호흡곤란·가슴답답함·기침 중 하나 이상, 특히:
+◇ 밤과 이른 아침에 심해짐
+◇ 시간 및 정도에서 가변적 양상
+◇ 운동, 알레르기항원, 찬 공기에 의해 유발
+◇ 아스피린이나 베타차단제 복용 후 발생
+2. 아토피 질환 병력 / 3. 천식·아토피 가족력
+4. 흉부 청진상 광범위한 천명
+5. 설명되지 않는 낮은 FEV1 또는 PEF
+6. 설명되지 않는 말초 혈액 호산구증가증
+pf) UACS vs 천식 야간 기침 감별 핵심: UACS는 '자려고 누우면' 분비물이 넘어가 발작적 기침으로 잠들기 어렵고, 천식(CVA 포함)은 '새벽에 자다가 깨는' 양상이 특징적 26Pま. 기침형 천식(CVA)은 호흡곤란·천명 없이 마른기침만 있으며 기저 FEV1은 정상이라도 기관지확장제 반응(BDR)이 양성으로 나타남.
+(2) NAEB vs Classic Asthma vs Cough Variant Asthma (CVA) 감별
+특징 (Features)
+NAEB
+Classic Asthma
+Cough Variant Asthma (CVA)
+Symptoms
+Cough
+Dyspnea, chest tightness, cough, wheeze
+Cough
+Airway hyperresponsiveness (AHR)
+-
++
++
+Bronchodilator response (BDR)
+-
++
++
+Corticosteroids (ICS) response
++
++
++
+Sputum eosinophilia (≥3%)
+Always
+Usually
+Usually
+Mast cell in ASMC
+-
++
++
+pf) 세 질환 모두 기도의 호산구성 염증(eosinophilic airway inflammation)이 공통 병태생리이므로 진단명은 달라도 공통 1차 치료는 흡입 스테로이드(ICS) 26Pま. NAEB는 AHR(-), BDR(-)이면서 유도객담 호산구 ≥3%로 진단.
+(3) 호기산화질소 (FeNO) 및 천식성 기침 치료 근거
+• FeNO (Fractional concentration of exhaled nitric oxide) 기전 및 진단 성능
+- 제2형(Type 2) 기도 염증 시 IL-4, IL-13 자극 → 기도 상피세포 iNOS 상향조절 → 호기 NO(FeNO) 증가
+- 특이도(Specificity)는 85%로 높고 일관적이나, 민감도(Sensitivity)는 낮고 가변적 / 최적 절단값(Optimal cutoff): ≥30~40 ppb 26Pま (RCT 근거는 부족)
+pf) 임상 현장에서는 유도객담 호산구 검사가 번거로워 거의 시행하지 않고, 간편하게 기도 호산구 침윤을 간접 반영하는 FeNO를 널리 사용함. FeNO ≥30~40 ppb 이상이면 ICS 치료를 시도해 볼 수 있음.
+26) FeNO 생성 기전 (정상 상피 vs Type 2 염증)
+26) FeNO 진단 성능 곡선 (SROC)
+• T2 바이오마커 검사 불가 시 경험적 ICS 치료 및 위약 효과
+- T2 바이오마커로 선별하지 않으면 위약 대비 ICS의 치료 이득은 소~중등도 수준; 경험적 치료 시 중~고용량 ICS를 2~4주 시도 (가능하면 FeNO 등 바이오마커 기반 치료 선호)
+- 메타분석에서 ICS가 통계적으로 유의하게 기침을 감소시키나, 위약군(Placebo)에서도 매우 큰 호전 효과가 관찰됨
+pf) 위약군 효과가 큰 이유는 기침 자체가 자연 호전(regress to the mean)하는 특성을 갖기 때문. 따라서 실제 ICS 덕분이 아니라 자연경과로 호전된 환자도 많음을 인지해야 함.
+26) T2 바이오마커 미선별 시 ICS vs Placebo 치료 효과
+26) 천식성 기침 치료에서 위약(Placebo) 효과 Forest Plot
+• 항류코트리엔제 (LTRA, Montelukast)
+- 기침형 천식(CVA) 성인 대상 2개 양성 RCT(보통 2~4주 내 반응), 아토피 기침에서는 1개 음성 RCT
+pf) UACS에는 효과가 제한적이므로, 천식이 명확하면서 ICS를 사용하기 어려운 환자에 한해 제한적으로 권고.
+26) 만성기침에서 LTRA(Montelukast) 효과 RCT 그래프
+3) 위식도역류질환 (GERD) 관련 기침
+• 역학 및 위험인자
+- 국내 일반인구 GERD 관련 기침: 흡연자 5%, 비흡연자 1.1% — 아시아/한국에서는 서구 대비 비만(BMI)이 적어 유병률이 낮음
+- 주요 위험인자: 비만(높은 BMI), 음주, 흡연, 불량한 식습관, 속쓰림(heartburn) 등 역류 증상
+26) 국내 일반인구 만성기침 원인별 유병률 (GERD 비율)
+• 진단적 주의사항 및 치료 (NEJM 2025 / Chest 2013)
+- 난치성 기침의 흔한 원인 중 하나이며, 위장관 증상 없이 기침만 단독 발현 가능 (Silent reflux disease)
+- 위산 억제 단독만으로는 기침 개선이 어려울 수 있음 → 생활습관 교정(Lifestyle modification) 병행 필수; 위장관 운동촉진제(GI prokinetics) 추가는 지양
+- 후두내시경상 성대·후두 부종 소견만으로 GERD를 진단해서는 안 됨 26Pま
+pf) 임상 함정 주의: 정상 후두도 몇 번만 심하게 기침하면 물리적 자극으로 붓기 때문에, 이비인후과 후두내시경에서 후두가 부어 있다고 무조건 GERD 기침으로 오진하면 안 됨 26Pま. PPI는 명확한 산 역류 증상(속쓰림 등)이나 위험인자(비만·음주·흡연)가 있는 환자에게만 권고하며, 역류 없는 환자에서의 장기 남용 주의.
+- PPI 메타분석(Chest 2013): 산 역류가 동반된 환자에서만 위약 대비 유의한 치료 이득 관찰 (위약 반응 역시 큼)
+26) 기침 자극에 의한 후두 부종 내시경 소견 (NEJM 2025)
+26) 만성기침에서 제산제(PPI) 치료 이득 vs 위약 반응 메타분석
+4. 난치성·원인불명 만성기침 (RUCC) 및 기침 과민성 증후군 (CHS)
+1) 표준 ADP의 한계와 RUCC 역학
+• 표준 ADP의 한계 (The Reality Gap)
+- 최근 3차병원 연구에서 표준 ADP만으로 기침이 해결되는 비율은 60~70%에 불과하며, 복합 원인(Combined etiology)이 약 47%를 차지
+- 용어 정의: 원인불명 만성기침(Unexplained, UCC: 표준 ADP 후에도 원인 미발견) / 난치성 만성기침(Refractory, RCC: 알려진 유발원인에 최적 치료를 해도 지속) → 통칭 RUCC
+• 진료 환경별 RUCC 유병률 (NEJM 2025)
+- 일반 인구: 전 세계 ~10% (아시아/한국 ~4.4%) / 전문의 의뢰(Specialist referral): 최대 40% / 3차병원(Tertiary center): 최대 78% (선택 편향)
+26) 표준 ADP의 한계: 해결률(65%) vs RUCC(35%) 및 복합원인 분포(47%)
+26) 진료 환경별 RUCC 유병률 비교
+2) 기침 과민성 증후군 (Cough Hypersensitivity Syndrome, CHS)
+(1) 개념 및 3가지 관리 접근
+• 정의 (2014 ERS Taskforce): 만성기침을 독립된 임상 증후군(CHS)으로 재정의 26Pま — 미미한 온도·기계적·화학적 자극에도 괴로운 기침이 유발되는 상태
+• 만성기침 관리의 3가지 접근
+- 1. 유발원인/자극 제거 (호산구성 기관지염, 위산 역류 등 기저원인 치료)
+- 2. 기침 반사 회로의 과흥분성 억제 (진해제·신경조절제)
+- 3. 중추 기침 억제 기능 회복 (언어·행동치료, Speech pathology therapy)
+pf) 교수님 핵심 비유 (화재경보기 오작동): CHS는 강의실에서 라이터만 켰는데 화재경보기가 울리는 것과 같은 신경 과민 상태 26Pま. 아주 작은 자극에도 발작적으로 기침이 몰아치며 스스로 멈추기 어려움. 8주 이상 치료에 불응하는 만성기침 환자는 CHS가 동반되어 있다고 보고 환자에게 이 개념을 교육해야 함.
+26) 기침 과민성 증후군(CHS) 진행 경로 도식
+(2) RUCC/CHS의 임상 양상 및 유발 인자
+• RUCC 6년 장기 코호트 임상 특성 (AAIR 2023)
+- 여성: 중년~고령(중앙값 55.1세, 40~69세 정점) / 남성: 젊은 연령(30~39세 정점; 교수님 임상 경험상 20대 젊은 남성도 다수)
+- 기침 지속기간 중앙값 약 24개월, 여러 병원을 전전하는 'Doctor shopper' 비중 매우 높음 (79.7%)
+- 후두 증상(Laryngeal symptoms) 95.9% 보고: 목 이물감(FB sensation), 목 간질거림(itching sensation)
+• 주요 유발 인자 (Triggers, AAIR 2019)
+- 대부분 환경 자극에 과민: 찬 공기, 냄새/향수, 말하기, 침 삼키기, 자려고 눕기 등 사소한 자극에 발작적 기침(Paroxysmal cough) 유발
+pf) 환자들은 '목에 무언가 낀 것 같아 시원하게 긁어낼 때까지 세게 헛기침·기침을 해야 풀린다'고 호소하나, 금방 다시 간질거려 기침이 반복되는 악순환에 빠짐. 예민·불안 경향이 보일 수 있으나 정신병(psychosis)이 아닌 감각 역치 저하 상태.
+26) RUCC 6년 장기 코호트 임상 특성 ('Doctor shopper')
+26) 만성기침 유발 인자(Triggers) 빈도
+(3) 병태생리: 말초 감작 및 중추 감작
+• 신경 가소성 (Neural plasticity): 급성 방어 기침(protective cough)에서 만성 병적 신경성 기침(neurogenic cough)으로 이행
+• 말초 감작 (Peripheral sensitization): 손상된 기도 상피세포에서 ATP 분비 → 미주신경(Vagus n.) 구심성 섬유의 P2X3 및 TRP 수용체 상향조절·자극 → 기침 신호 증폭 26Pま
+• 중추 감작 (Central sensitization): 뇌간(brainstem) 억제 기능 저하 + 중뇌(midbrain, PAG) 활성 증가로 구심성 신호가 증폭되고 억제되지 못함
+26) 기침 과민성(CHS)의 말초·중추 감작 병태생리 도식
+26) 기도 상피세포 구조 및 말초 감작(ATP → P2X3) 도식
+3) RUCC 진단 프로세스
+• 5단계 진단 흐름 (ERS 2020): ① Fidelity Check(ADP 재검토·복합질환·흡연 확인) → ② Red Flags 배제(체중감소·객혈) → ③ Specialist Evaluation(FeNO, 유도객담, 식도 pH 모니터링) → ④ Sensory Test → ⑤ Confirmed RUCC (4~6주 적절 치료 후 배제 진단)
+26) RUCC 진단 프로세스 5단계
+5. 난치성 만성기침의 비약물·약물 치료 및 총정리
+1) 비약물 행동치료: Multimodal Speech Therapy
+• Multimodal Speech Therapy (다중모드 언어·행동치료) 26Pま
+- 환자의 행동 변화를 유도하는 비약물 치료로, 기침 삶의 질(LCQ) 점수 및 기침 빈도를 41% 개선하며 최소 3개월 이상 효과 유지
+pf) CPX 환자교육 최중요 파트: 모의환자(CPX) 시나리오에 만성기침이 자주 출제되므로, 약 처방만 하지 말고 Multimodal Speech Therapy의 3단계(교육·후두 위생·기침 억제 기술)를 구체적으로 설명해 주면 전문성과 신뢰도 점수가 크게 올라감 26Pま.
+26) Multimodal Speech Therapy 4요소
+■ Multimodal Speech Therapy 세부 프로토콜
+단계
+핵심 항목
+구체적 환자 교육 내용
+I. 교육
+(Education)
+1) 기침과민성증후군(CHS) 기전 설명
+2) 악순환 인지
+• 초기 원인(URI·비염 등)은 호전되었어도 과민성이 남아 작은 자극(100→1)에도 발작함 설명
+• '기침이 기침을 부르는 악순환(목 긁기→자극→재기침)'을 환자 노력으로 끊어야 함을 인지
+II. 후두 위생
+(Laryngeal Hygiene)
+• 수분 섭취
+• 자극원 제거
+• 가습
+• 뜨겁거나 찬 물이 아닌 미지근한 물을 자주 마셔 후두 점막 건조 방지
+• 금연, 카페인, 알코올, 구강 호흡 자제
+• 가습기 등으로 적정 습도 유지 (겨울철 건조·찬바람 주의)
+III. 기침 억제 기술
+(Cough Suppression)
+A. 복식 호흡
+B. 침 삼키기
+C. Blow-hole 호흡
+D. 주의 분산
+• 복식 호흡(Abdominal breathing) / 노래 전 목 풀기 운동: 후두 긴장 완화
+• 침 삼키기(Hard swallow): 후두 덮개를 닫아 자극 차단 (사탕·껌 활용)
+• Blow-hole breathing: 입술을 오므리고 가볍게 '후~' 내쉬어 후두 이완
+• Distraction: 주의 분산 및 껌 씹기 등
+2) 진해제 및 중추성 신경조절제
+(1) 진해제의 종류
+대분류
+세부 분류 / 성분
+대표 약제 예
+중추 작용 진해제
+(마약성)
+Codeine
+Dihydrocodeine
+Hydrocodone
+Morphine
+Codeine, Codeine phosphate
+Codaewon forte, Codenal, Cough syrup 등
+Hycodone tab
+MSR SR tab, S-morphine tab 등
+중추 작용 진해제
+(비마약성)
+Dextromethorphan
+Dextromethorphan 함유 제제
+말초 작용 진해제
+Levodropropizine
+Benproperine
+Theobromine
+Dropizin CR, Dropizin, Levotuss, Unicough 등
+Cofrel, Jamopair, Tooren
+Anycough, New cough, Enitura 등
+진해효과가 있는
+다른 약제
+Amitriptyline
+Gabapentin
+Anti-histamines
+Glucocorticoids
+Mucoactive agents
+Enafon, Etravil
+Gabapentin, Neurontin, Garotin, Gabalep 등
+Actifed, Peniramine, Plakon 등
+경구/흡입 스테로이드
+거담제, 점액조절제, 점액용해제 등
+pf) 국내 외래에서는 Morphine 대신 Codeine/Dihydrocodeine 유사체(코대원 포르테, 코프 시럽 등)를 매우 흔히 처방함. CNS 억제로 인한 졸림·변비·배뇨곤란, 특히 고령 환자 낙상 위험에 주의해야 함.
+(2) RUCC에서 RCT 근거가 있는 치료 및 Opioid
+• RCT 근거 치료 요약: 약물(저용량 서방형 Morphine/Codeine, Gabapentin/Pregabalin) + 비약물(Speech pathology therapy)
+• Opioid in RUCC (AJRCCM 2007 RCT)
+- 대상/중재: RUCC 27명 대상 저용량 서방형 Morphine 5mg BID vs 위약 4주 투여 → 기침 특이 삶의 질(LCQ) 및 중증도 유의 개선
+- 부작용 및 제한점: 변비(40%), 졸림(25%) 26Pま, 장기 안전성 및 마약류 규제 문제(다수 국가에서 Codeine만 사용)
+pf) 일부 환자는 반응이 전혀 없으므로 효과 없는 환자에게 장기 복용 권고 금지. 최근 마약류 관리가 엄격해 장기 처방에 제약이 큼.
+26) 저용량 서방형 Morphine (5mg BID) RCT 결과 그래프
+■ Morphine RCT: Leicester Cough Questionnaire (LCQ) 하위영역 결과
+LCQ Domain
+Baseline
+Placebo
+Morphine
+Baseline vs Morphine (95% CI)
+Placebo vs Morphine (95% CI)
+Physical
+4.0
+4.8
+5.3
+-1.8 to -0.8, p < 0.01
+-1.1 to -4.3, p < 0.04
+Psychological
+4.1
+4.6
+5.1
+-1.6 to -0.5, p < 0.01
+-1.1 to -3.9, p < 0.04
+Social
+3.7
+4.2
+5.1
+-2.2 to -0.5, p < 0.01
+-1.7 to -3.0, p < 0.05
+(3) 중추성 신경조절제: Gabapentin, Pregabalin, Amitriptyline, Baclofen
+• Gabapentin & Pregabalin
+- 2개 양성 RCT: Gabapentin (최대 1800mg/day, Lancet 2012), Pregabalin (300mg/day, Chest 2016)
+- 부작용: 어지럼증, 졸림, 시야장애, 인지·의식 저하(mental change), 오심·피로(31%) 26Pま → 고용량 사용 주의
+pf) 원래 신경병증성 통증(허리 통증·말초신경병증)에 쓰는 약제로, 감각 신경을 차단해 난치성 기침에 효과를 보임. 약물 세부 용량까지 암기할 필요는 없으나 부작용(졸림·인지저하)을 반드시 인지할 것.
+26) Gabapentin & Pregabalin RCT 결과 그래프
+26) 중추성 신경조절제 권고안 및 LCQ·VAS 개선 Forest Plot
+■ 약물적 신경조절제 (Pharmacologic Neuromodulation) 비교 (NEJM 2025)
+Agent
+Evidence
+Dosing Strategy
+Major AE
+Gabapentin
+High (RCT +)
+Max 1,800mg/day
+Dizziness, Somnolence
+Pregabalin
+Moderate
+300mg/day
+Confusion, Blurred vision
+Morphine
+Strong (RCT +)
+5–10mg slow release BID
+Constipation, Sedation
+Amitriptyline
+Low (Obs)
+10–25mg at bedtime
+Dry mouth, Weight gain
+- Warning (NEJM 2025): Gabapentinoids increase severe exacerbation risk in COPD patients.
+• Baclofen (Baclan)
+- 기전: GABA-B 수용체 작용제 → 식도 괄약근 작용 및 중뇌(midbrain) 중추성 기침 억제
+- 적응증: GERD 연관 난치성 기침(GER-C) 표적 (허가 외 사용, off-label) / 부작용: 졸림 35%, 어지럼증 23.9%
+pf) 난치성 만성기침 환자 중 상당수가 GERD 동반 환자이며, 약물보다 체중 감량·식습관 교정·금연·탄산 절제 등 생활습관 교정이 가장 어렵기 때문에 치료가 잘 안 되는 경우가 많음.
+26) Baclofen vs Gabapentin vs 집중 다중치료 반응률 비교
+3) 항염증제 (Macrolide) 및 신약 (P2X3 길항제: Gefapixant)
+(1) 항염증제: Macrolide 26) 수업 미언급
+• 면역조절제(Neutrophil pathway): 호중구성 천식, COPD, 기관지확장증, 만성기관지염에서 활용
+• 삶의 질(QoL)은 개선하나 기침 빈도 감소 효과는 일관되지 않음 (inconsistent)
+Study
+Agent
+Outcome
+Yousaf (2010)
+Erythromycin
+Negative — No benefit in pure UCC
+Hodgson (2016)
+Azithromycin
+Positive — Improved LCQ in Asthma subgroup
+Zheng (2023 NMA)
+Azithromycin
+Ranked #2 for QoL (LCQ) improvement
+(2) 신약 파이프라인 및 P2X3 길항제: Gefapixant
+26) 만성기침 신약 개발 파이프라인 및 작용기전
+• Gefapixant (P2X3 수용체 길항제) 26Pま — 미주신경(Vagus n.) 구심성 신경의 P2X3 수용체를 선택적으로 차단
+Trial Feature
+COUGH-1 (12 Weeks)
+COUGH-2 (52 Weeks)
+Population
+730 RCC/UCC Patients
+1,314 RCC/UCC Patients
+Study Design
+Double-blind, Randomized, Parallel Group, Placebo-controlled
+Double-blind, Randomized, Parallel Group, Placebo-controlled
+Treatment Arms
+Placebo vs. Gefapixant 15mg BID vs. Gefapixant 45mg BID
+Placebo vs. Gefapixant 15mg BID vs. Gefapixant 45mg BID
+Primary Endpoint
+24-hour cough frequency (ambulatory device)
+24-hour cough frequency (ambulatory device)
+• 3상 유효성 결과 (Lancet 2022): Gefapixant 45mg BID에서 위약 대비 ~15% 상대 감소 (COUGH-1 18.5% [p=0.041], COUGH-2 14.6% [p=0.031]) / 높은 위약 효과(위약 -53% vs Gefapixant -62%)
+• 대표 부작용: 미각장애(Dysgeusia, 45mg군 58~65% 발생) 26Pま — 미뢰(gustatory papillae)의 P2X2/3 이종이합체(heteromer) 억제로 입맛 소실 및 중도 탈락 증가
+pf) 임상시험 설계에 천식 환자 등이 혼재되어 위약 효과가 크게 나타난 여파로 FDA 승인을 받지 못해 국내 식약처도 미허가 상태(단, 유럽·일본에서는 시판 중). 병태생리상 미주신경 P2X3 선택적 차단제라는 점과 미각장애 부작용을 핵심으로 기억할 것.
+cf) 효과가 확실해 국내 일부 환자들은 일본에 직접 가서 사 오기도 하나, 복용하는 동안 입맛이 완전히 없어지는 불편감이 큼.
+26) Gefapixant COUGH-1 & COUGH-2 유효성 결과 그래프
+26) Gefapixant 부작용: 미각장애(Dysgeusia) 발생률 그래프
+4) 핵심 요약 (Summary) 및 교수님 최종 총정리
+• 패러다임 전환: RUCC는 단순한 '배제 진단'이 아니라 독립된 신경성 질환(Cough Hypersensitivity Syndrome, CHS)
+• 치료 진화: 단순 원인 치료(Treating the cause) → 과민성 치료(Treating the hypersensitivity): 약물치료 + Speech therapy 병행 (단, 신경조절제 부작용 주의)
+pf) 교수님 최종 시험·CPX 총정리 26Pま: ① 기간별 접근(Acute <3주 / Subacute 3~8주 / Chronic ≥8주) 및 자연호전 특성·경고증상(Red flags) 감별, ② 만성기침 원인: 흡연·약물(특히 ACEi, DPP4i) 확인 + 3대 원인(UACS / 천식·CVA·NAEB[공통 치료 ICS] / GERD)의 임상양상 감별 및 치료, ③ CHS 개념 이해 및 CPX 환자교육용 Multimodal Speech Therapy 숙지.
+6. [부록] 기침의 치료제 — 진해제 및 거담제 26) 수업 미언급 (추후 임상 처방 참고용)
+pf) 교수님 코멘트: 약제 세부 분류를 시험에 직접 출제하기보다는, 향후 의사가 되어 진료할 때 누구나 처방해야 하는 약제들이므로 한 번 읽어보고 이해해 두면 도움이 된다고 하심.
+1) 진해제 및 거담제 전체 분류 총정리 26) 수업 미언급
+진해제 — 중추성(마약/비마약)
+진해제 — 말초성
+거담제 — 분비촉진/점액조절
+거담제 — 점액용해/점액활성
+새롭게 시도되는 약제
+[마약성]
+Morphine
+Codeine
+[비마약성]
+Dextromethorphan
+Benzonatate
+Benproperine
+Theobromine
+Levodropropizine
+(강의안 표기: Levoproproxyphene)
+[분비촉진제]
+고장성 식염수
+요오드 포함 복합물
+Guaifenesin
+이온통로조절제
+[점액조절제]
+Carbocysteine
+항콜린제
+글루코코르티코이드
+Macrolide계 항생제
+[점액용해제]
+N-acetylcysteine
+N-acetylin
+Bromhexine, Erdosteine, Fudosteine
+Dornase alpha, Gelsolin, Thymosin β-4
+Dextran, Heparin
+[점액활성제]
+흡입 속효성 베타작용제
+메틸잔틴, 표면활성제
+Ambroxol, Acebrophylline
+Gabapentin
+Pregabalin
+Amitriptyline
+Gefapixant
+26) 진해제 작용 표적(Targets for antitussives) 신경해부학 도식 (수업 미언급)
+26) 중추성 vs 말초성 진해제 작용 부위 및 약물 분류 (수업 미언급)
+2) 진해제 세부 약리 26) 수업 미언급
+• 중추성 진해제: 연수의 기침 중추를 직접 억제하거나 기침 중추의 역치를 증가시켜 기침 억제
+- 마약성 중추성 진해제 — 부작용: 신체적 의존성, 호흡억제, 변비 등
+→ Morphine: 의존성이 매우 강하므로 말기 폐암 등 다른 진해제로 조절되지 않는 심한 기침에만 사용
+→ Codeine: 연수 기침 중추 직접 억제 / 의존성은 덜하나 졸림, 오심, 구토, 변비 등 부작용
+- 비마약성 중추성 진해제 — Dextromethorphan
+→ 임상 및 약국 일반 진해제에서 가장 널리 쓰이는 주성분; Morphine 합성 유도체로 Codeine과 유사 기전
+→ 진통·진정 효과 없고 호흡억제·중독 미유발 / 부작용: 졸림, 구토, 두통
+• 말초성 진해제: 말초 기침 수용체의 구심성 신경 활성도 억제
+- Levodropropizine: 기침 구심성 경로의 C-섬유 억제
+- Benzonatate, Benproperine: 미주신경의 신장수용체(stretch receptor) 억제
+- Theobromine: TRPV-1 차단하여 미주신경 구심신경 활동도 억제
+3) 거담제 세부 약리 26) 수업 미언급
+26) 질환별 기도 구조 및 점액 구성성분 비교 (수업 미언급)
+• 거담제 개요: 기관지 점액 과다분비를 감소시키거나 점액 배출능력을 증가시키는 약제
+• 분비촉진제 (Expectorants): 기도 분비물 수분을 증가시켜 객담 배출 능력 향상
+- 고장성 식염수(연무요법), 요오드 포함 복합물, 이온통로조절제
+- Guaifenesin: 객담 표면장력 감소 및 콜린성 경로 자극 → 점막하선 점액분비 촉진
+• 점액조절제 (Mucoregulators): 점액 분비 직접 조절 또는 DNA-실모양액틴 그물망 형성 방해
+- Carbocysteine: COPD 급성악화 빈도 감소·삶의 질 향상, 항염증·항산화 효과
+- 항콜린제 (Ipratropium, Glycopyrrolate, Tiotropium): 콜린성 부교감신경 차단 → 점액선 분비 감소
+- 스테로이드: 점액섬모 청소능에 영향 / Macrolide계 항생제: 객담 생성 감소(명확한 기전 미상)
+• 점액용해제 (Mucolytics): 점액의 점성도 감소
+- 전형적 점액용해제 (점액 당단백질 분해): N-acetylcysteine(NAC, COPD 흔히 사용), Bromhexine, Erdosteine(항산화·세균 부착성 감소 thiol 복합물), Fudosteine
+- 펩타이드 점액용해제 (DNA-실모양액틴 그물망 분해): Dornase alpha, Gelsolin, Thymosin β-4
+- 비파괴성 점액용해제 (charge shielding으로 다중 올리고당류 점액 그물망 분해): Dextran, Heparin
+• 점액활성제 (Mucokinetics): 기도 섬모에 작용하여 점액섬모 청소능 증가
+- 흡입 속효성 베타작용제(SABA), 메틸잔틴, 표면활성제
+- Ambroxol: 표면활성제 분비 자극 → 객담 배출 용이 / Acebrophylline: ambroxol 유도체

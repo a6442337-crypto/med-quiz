@@ -3,13 +3,13 @@
  "q": {
   "25-07": {
    "r": [
-    "jung-cough-anatomy#늑골을 올리는 근육 ⭐",
+    "jung-cough-anatomy#늑골을 올리는 근육",
     "jung-cough-anatomy#늑골을 내리는 근육"
    ]
   },
   "25-08": {
    "r": [
-    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#인두 근육 신경",
     "jung-cough-anatomy#후두 근육 신경"
    ]
   },
@@ -20,13 +20,13 @@
   },
   "21-05": {
    "r": [
-    "jung-cough-anatomy#늑골을 올리는 근육 ⭐",
+    "jung-cough-anatomy#늑골을 올리는 근육",
     "jung-cough-anatomy#늑골을 내리는 근육"
    ]
   },
   "21-06": {
    "r": [
-    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#인두 근육 신경",
     "jung-cough-anatomy#후두 근육 신경"
    ]
   },
@@ -95,7 +95,8 @@
   "25-09": {
    "r": [
     "yoon-chest-exam#청진",
-    "yoon-chest-exam#타진"
+    "yoon-chest-exam#타진",
+    "yoon-chest-exam#호흡 양상"
    ]
   },
   "25-10": {
@@ -107,7 +108,8 @@
   "23-36": {
    "r": [
     "yoon-chest-exam#촉진 ⭐",
-    "yoon-chest-exam#타진"
+    "yoon-chest-exam#타진",
+    "yoon-chest-exam#호흡 양상"
    ]
   },
   "23-37": {
@@ -169,43 +171,46 @@
   },
   "23-13": {
    "r": [
-    "seo-septic-shock#항생제 중단 판단"
+    "seo-septic-shock#항생제 중단 판단",
+    "seo-infectious-cough#검사 해석(26王Pま)"
    ]
   },
   "25-11": {
    "r": [
-    "seo-infectious-cough#IRPs(25王Pま)"
+    "seo-infectious-cough#IRPs(25·26王Pま)",
+    "seo-infectious-cough#격리·보호구(26Pま)"
    ]
   },
   "25-12": {
    "r": [
-    "seo-infectious-cough#IRPs(25王Pま)"
+    "seo-infectious-cough#IRPs(25·26王Pま)"
    ]
   },
   "23-38": {
    "r": [
-    "seo-infectious-cough#급성 인두염(王Pま)"
+    "seo-infectious-cough#급성 인두염"
    ]
   },
   "23-39": {
    "r": [
     "seo-infectious-cough#급성 상기도 감염·기관지염",
-    "seo-infectious-cough#급성 인두염(王Pま)"
+    "seo-infectious-cough#급성 인두염",
+    "seo-infectious-cough#감염 후 기침(26Pま)"
    ]
   },
   "22-13": {
    "r": [
-    "seo-infectious-cough#COVID-19 경과·치료"
+    "seo-infectious-cough#COVID-19·Long COVID"
    ]
   },
   "21-01": {
    "r": [
-    "seo-infectious-cough#COVID-19 경과·치료"
+    "seo-infectious-cough#COVID-19·Long COVID"
    ]
   },
   "21-02": {
    "r": [
-    "seo-infectious-cough#급성 인두염(王Pま)",
+    "seo-infectious-cough#급성 인두염",
     "seo-infectious-cough#급성 상기도 감염·기관지염"
    ]
   },
@@ -222,7 +227,8 @@
   },
   "25-28": {
    "r": [
-    "mun-respiratory-cough#급성 기관지염(<3주)"
+    "mun-respiratory-cough#급성 기관지염(<3주)",
+    "mun-respiratory-cough#기간·자연 경과 ⭐"
    ]
   },
   "25-29": {
@@ -265,7 +271,8 @@
   "22-03": {
    "r": [
     "choi-upper-airway#상기도기침증후군",
-    "mun-respiratory-cough#호산구 기관지염 ⭐"
+    "mun-respiratory-cough#호산구 기관지염 ⭐",
+    "mun-respiratory-cough#상기도기침증후군(26Pま)"
    ]
   },
   "21-22": {
@@ -287,7 +294,8 @@
   "25-05": {
    "r": [
     "ki-cv-cough#폐부종 기전 ⭐",
-    "ki-cv-cough#심부전 증상·징후"
+    "ki-cv-cough#심부전 증상·징후",
+    "ki-cv-cough#X선 감별(26Pま)"
    ]
   },
   "25-06": {
@@ -310,7 +318,8 @@
   "23-33": {
    "r": [
     "ki-cv-cough#Cardiac asthma(23Pま)",
-    "ki-cv-cough#심부전 증상·징후"
+    "ki-cv-cough#심부전 증상·징후",
+    "ki-cv-cough#X선 감별(26Pま)"
    ]
   },
   "22-11": {
@@ -615,7 +624,7 @@
   },
   "V01": {
    "r": [
-    "jung-cough-anatomy#인두 근육 신경 ⭐",
+    "jung-cough-anatomy#인두 근육 신경",
     "jung-cough-anatomy#후두 근육 신경"
    ]
   },
@@ -649,7 +658,7 @@
   },
   "V07": {
    "r": [
-    "seo-infectious-cough#급성 인두염(王Pま)"
+    "seo-infectious-cough#급성 인두염"
    ]
   },
   "V08": {
@@ -727,6 +736,53 @@
    "r": [
     "kim-neurogenic-shock#징후",
     "kim-neurogenic-shock#기전 ⭐"
+   ]
+  },
+  "FA-01": {
+   "r": [
+    "jung-cough-anatomy#인두 세 부분 ⭐"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "jung-cough-anatomy#기관 ⭐"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "jung-cough-anatomy#전도부분·호흡부분 ⭐"
+   ]
+  },
+  "FA-04": {
+   "r": [
+    "jung-cough-anatomy#코곁동굴 개구부 ⭐"
+   ]
+  },
+  "FA-05": {
+   "r": [
+    "jung-cough-anatomy#허파의 발생 ⭐"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "jung-cough-anatomy#허파꽈리 ⭐"
+   ]
+  },
+  "FA-07": {
+   "r": [
+    "yoon-chest-exam#촉진 ⭐",
+    "yoon-chest-exam#청진"
+   ]
+  },
+  "FA-08": {
+   "r": [
+    "yoon-chest-exam#촉진 ⭐"
+   ]
+  },
+  "FA-09": {
+   "r": [
+    "yoon-chest-exam#질환별 소견 조합 ⭐",
+    "yoon-chest-exam#청진"
    ]
   }
  }
