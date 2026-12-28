@@ -1,10 +1,1060 @@
-[2025 학습부 기침 05번(검안) · 상기도의 해부학적 구조 — 2026 강의 01 기침의 해부학적 구조]
-기침의 기전: 감각(미주신경이 인지해 뇌간으로 전달, "느끼고") → 운동(후두·인두·횡격막·늑골을 올리고 내리는 근육이 한꺼번에 움직임, "움직이고"). 미주신경이 기침의 구심성 감각신경이라는 것이 핵심.
-기침 관련 수용체: C-fiber(nociceptor)와 mechanoreceptor 두 가지. 염증, 자극물질(캡사이신 등), 기계적 자극이 기침을 일으킨다.
-기침에 관여하는 근육(25Pま 출제 예고, 2021·2023 기출): 흡기 보조근 sternocleidomastoid(elevates sternum), scalenes(elevate upper ribs), pectoralis minor. 주 흡기근 external intercostals와 interchondral part of internal intercostals(elevate ribs), diaphragm(dome이 내려가 흉강 수직 길이 증가, 아래 늑골 올림). 조용한 호기는 수동적 탄성 반동. 능동 호기: internal intercostals(interchondral part 제외, pull ribs down), abdominals(pull ribs down, 복부 내용물 압박해 횡격막 올림), quadratus lumborum.
-상기도(URT): 코, 인두, 후두. 하기도(LRT): 기관, 기관지, 세기관지, 폐. 치료가 갈리므로 구분이 임상적으로 중요.
-코: sinus opening(감염 경로), pharyngotympanic tube(중이 압력, 중이염과 연관), Kiesselbach area(출혈), 정맥이 뇌 sinus와 연결. 신경은 CN V1·V2.
-인두: nasopharynx, oropharynx(uvula~epiglottis), laryngopharynx. palatine tonsil이 임상적으로 중요(tonsil bed 주변 구조물 손상). superior·middle·inferior pharyngeal constrictor가 인두를 감싸고, 안쪽 근육은 salpingopharyngeus, palatopharyngeus, stylopharyngeus.
-후두: 연골과 그 사이 인대·막. hyoid bone, thyroid cartilage, cricoid cartilage, thyrohyoid membrane 정도 기억(2021 기출 그림 A = thyrohyoid membrane).
-후두·인두 근육과 신경(25Pま 무어 표 2개에서 근육-지배신경 짝짓기 객관식 출제 예고, 2021·2023 기출): 인두 근육은 대부분 CN X, stylopharyngeus만 CN IX. 후두 근육은 모두 CN X(cricothyroid는 상후두신경 외가지, 나머지는 하후두신경). tensor veli palati는 CN V3.
-기관: carina가 임상적으로 중요한 표지(양쪽 주기관지로 나뉨). 기관 → carina → 주기관지 → 엽기관지 → 구역기관지 → 세기관지. X-ray에서 구조물을 읽을 수 있어야 한다.
+임상표현2 기침 – 정윤영 교수님 01번
+상기도의 해부학적 구조 (2026/12/28)
+목차
+1. Respiratory system의 general organization
+2. Upper Respiratory Tract: 코, 코안, 코곁동굴, 인두, 후두, 발성, Clinical view 2개
+3. Lower Respiratory Tract: 하기도 구조 표, 기관, 기관지나무, 호흡세기관지·허파꽈리, Clinical view 1개
+4. LUNGs 허파: 가슴막, 육안해부, 혈액 공급, 림프 배출, Clinical view 2개
+5. Innervation: 호흡중추의 환기 조절, Clinical view 1개
+6. Aging
+7. Development: Table 25.3, 폐 성숙 4단계, Clinical view 1개
+6문제 중 2문제 출제 예정 26王Pま
+26초) 답과 해설은 알려주지 않으셔서 클로드를 이용해 제가 달았습니다. 틀린 것 있으면 제보 바랍니다.
+문제 1
+호흡계통과 소화계통에 공통으로 있으며, 음료 또는 공기가 이동할 수 있는 통로를 제공하는 부위는?
+1. nasopharynx
+2. trachea
+3. oropharynx
+4. glottis
+5. choanae
+정답: 3
+Oropharynx는 공기와 음식물이 함께 지나는 통로입니다. Laryngopharynx도 공통 통로이지만 보기에 없습니다.
+- 1: 공기만 지나며, 삼킬 때 soft palate가 올라가 막습니다.
+- 2, 4: 기도이며, 삼킬 때 후두가 닫혀 음식물이 들어가지 않습니다.
+- 5: Nasal cavity와 nasopharynx를 잇는 공기 통로입니다.
+문제 2
+다음 중 기관(trachea)를 잘 설명한 것은 무엇인가?
+1. 후두 위쪽에 위치한다
+2. 상부호흡기(상기도)의 구성 부위이다
+3. 비각질화된 중층편평상피로 되어 있다
+4. 복장뼈각(sternal angle) 수준에서 오른, 왼주기관지(main bronchi)로 갈라진다
+5. 기관근(trachealis muscle)은 기관 벽을 보강하고 단단함을 주어 기관이 항상 열린(개방)상태를 유지하게 한다
+6. 유리연골고리는 기침할 때 기관 지름을 줄여 공기의 빠른 배출을 촉진하고 기도의 이물질을 떼어 내는 것을 돕는다
+정답: 4
+Sternal angle은 T4/5 추간판 높이이며 carina가 이 부근에 있습니다. 다만 숨을 들이쉬거나 서 있으면 더 내려갑니다.
+- 1: 후두 아래쪽(C6부터)에 있습니다.
+- 2: 하기도에 속합니다.
+- 3: 거짓중층섬모원주상피입니다.
+- 5, 6: 주어가 서로 바뀐 함정입니다. 열린 상태를 유지하는 것은 유리연골고리(C자형), 기침 때 지름을 줄이는 것은 기관근입니다.
+문제 3
+호흡계통의 전도부분에서 가장 작고 마지막 부분은 무엇인가?
+1. Nasopharynx
+2. Terminal bronchiole
+3. Respiratory bronchiole
+4. Alveolus
+5. Tertiary bronchi
+정답: 2
+Terminal bronchiole까지가 conducting portion입니다.
+- 1, 5: 전도부분이지만 마지막이 아닙니다.
+- 3: Respiratory portion의 첫 부분으로, 가장 헷갈리기 쉬운 보기입니다.
+- 4: Respiratory portion입니다.
+문제 4
+위콧길(sup. nasal meatus) 점막의 부종이 있는 환자는 코곁동굴(paranasal sinus)중 어느 것이 막혔을까요?
+1. 중간벌집(middle ethmoidal air cells)
+2. 위턱굴(maxillary sinus)
+3. 뒤벌집(post. ethmoidal air cells)
+4. 앞벌집(ant. ethmoidal air cells)
+5. 이마굴(frontal sinus)
+정답: 3
+개구부 배출되는 구조
+Superior meatus - Posterior ethmoidal cells
+Middle meatus - Frontal, maxillary, anterior·middle ethmoidal
+Inferior meatus Nasolacrimal duct
+Sphenoethmoidal recess Sphenoid sinus
+보기 1, 2, 4, 5는 모두 middle meatus로 열립니다.
+문제 5
+호흡계통의 전도부분(conducting portion)은 배아/태아 발생 몇 주에 완전히 형성되는가?
+1. 5~6주
+2. 6~16주
+3. 16~28주
+4. 28주~birth
+5. 25~28주
+정답: 2
+Pseudoglandular stage에 해당하며, 이 시기에 terminal bronchiole까지 만들어집니다. 가스교환 부위가 없어 이때 태어나면 생존할 수 없습니다.
+- 1: 폐싹과 초기 기관지가 생기는 시기입니다.
+- 3, 5: Respiratory bronchiole이 생기는 canalicular stage 전후입니다.
+- 4: Terminal sac과 alveoli가 발달하는 시기입니다.
+문제 6
+허파꽈리(alveolus)를 덮는 상피 유형은 무엇인가?
+1. Simple squamous epithelium
+2. Simple cuboidal epithelium
+3. Pseudostratified ciliated columnar epithelium
+4. Nonkeratinized stratified squamous epithelium
+5. Simple ciliated columnar epithelium
+정답: 1
+Type I pneumocyte가 표면적의 약 95%를 덮어 확산 거리를 줄입니다.
+- 2: Type II pneumocyte는 입방형이지만 표면적의 약 5%만 덮습니다.
+(다만 세포 수는 type II가 더 많습니다)
+- 3: Nasal cavity, trachea, 큰 bronchi의 상피입니다.
+- 4: Oropharynx, laryngopharynx, 진성대의 상피입니다.
+- 5: 큰 bronchiole의 상피입니다.
+26pf) 새로 나온 교과서를 바탕으로 정리한 PPT. 내용이 어렵지 않을 것이다.
+Respiratory system
+• respiro = to breathe 숨쉬다
+• Living cells에 필요한 gas exchange 수단을 제공해주는 계통
+• 산소는 끊임없이 공급되어야 하고, 세포에서 생성되는 노폐물인 이산화탄소는 지속적으로 배출되어야 함
+• 호흡계통과 심장혈관계통은 불가분의 관계
+- 호흡계통은 대기와 혈액 사이에서 gas exchange
+- 심장혈관계통은 폐와 인체 세포 사이에서 gas를 운반함
+1. Respiratory system의 general organization
+Learning Objective:
+. Respiratory system의 conducting portion과 respiratory portion의 일반적인 구조를 비교하고 대조
+1) Respiratory system의 해부학적 구성 26Pま
+이게 오늘 배울 것의 전부라고 봐도 된다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Upper Respiratory Tact (URT)
+- nose, nasal cavity, pharynx, larynx
+Lower Respiratory Tact (LRT)
+- trachea, bronchi,
+progressively smaller air passageways in the lungs
+Respiratory system의 기능적 구성
+Conducting portion : transports air
+- nose, nasal cavity, pharynx, larynx (URT)
+- trachea, progressively smaller airways (main bronchi에서
+terminal bronchioles까지) (LRT)
+Respiratoty portion : 혈액과의 가스교환이 일어나는 곳
+- respiratory bronchioles, alveolar ducts,
+alveoli (; air sacs), (LRT)
+즉 Upper Respiratory Tract는 Conduction portion을 구성
+Lower Respiratory Tract는
+윗부분은 기능적으로 Conduction Portion을 구성
+아랫부분은 기능적으로 Respiratory Portion을 구성　26Pま
+26pf)
+오른쪽은 3글자니까 3개의 Lobar Bronchus. 10개의 Segment로 구성.
+왼쪽은 2글자니까 2개의 Lobar Bronchus. 해부학적으로는 8개, 임상적으로는 관점에 따라 8~10개의 Segment로 구성됨.
+그림 전반적으로 읽으셨습니다. 갈라지는 부분들 살펴보시면 될 것 같습니다.
+(1) WHAT DID YOU LEARN?
+• 호흡계통의 전도부분과 호흡부분은 구성하는 해부학적 구조는 무엇인가?
+26초) 위의 구조 그대로입니다.
+2. Upper Respiratory Tact
+Learning Objectives:
+• Nose(코), nasal cavity(코안), paranasal sinuses(코곁동굴)의 구조를 확인하고 설명한다.
+• Pharynx(인두)의 세부분을 비교 설명한다.
+• Larynx(후두)의 구성을 설명한다.
+• 후두가 소리의 높이와 크기를 조절하는데 어떻게 관여하는지 설명한다.
+1) Nose 코 : 흡입된 공기의 주요 통로
+. 위쪽의 지지 구조물:
+코의 bridge(콧대)를 형성하는 한 쌍의 nasal bones (사진 참고)
+. 콧대의 앞아래 –
+fleshy, cartilaginous dorsum nasi (dorsum of nose, 콧등)
+: 한 쌍의 lateral cartilage &
+두 쌍의 (major & minor) alar cartilage
+(발음은 Nasi, 내사이(영어발음)가 아닌 나시. 라틴어 발음 그대로 읽기)
+. 한 쌍의 nostrils (nares)
+Fig. 25.2 상기도 해부학. (a) 코의 지지구조
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+2) Nasal cavity 코안
+. internal nare(s)라 할 수 있는 choana(e)를 통해 nasopharynx와 연결
+. roof of nasal cavity: frontal bone, nasal bones, cribriform plate of ethmoid, sphenoid bone
+26pf) Eth-는 “체”라는 뜻으로, 한자로는 “체 사” 하여 “사” 라고 읽기 때문에 Ethmoid는 “사골”이라 부름
+. floor of nasal cavity: hard palate를 형성
+- palatine process of maxilla, horizontal plate of palatine bone
+. nostril 근처의 코안 앞쪽부위 – vestibule
+구조물 하나하나 다 설명하며 읽으셨습니다.
+(1) Nasal cavity
+. Lined with pseudostratified ciliated columnar epithelium
+- numerous goblet cell (mucin 생성)
+. 상피 바로 깊은쪽에 광범위한 vascular network
+. Vestibule 근처에는 vibrissa(e)가 있어 코안을 통과하기 전에 큰 입자를 걸러내는데 도움
+vibro = to quiver 떨림
+26pf) Vibrissae는 코 내부, 흔들리는 털을 학술적으로 지칭하는 말
+. 코안의 가장 위부분에는 olfactory epithelium이 있음
+; pseudostratified ciliated columnar epithelium & olfactory receptor cell로 구성
+(2) Nasal septum 코중격
+. 코안을 좌우로 나눔
+. 코중격의 앞쪽 구성- septal nasal cartilage(코중격연골)로 형성
+. 코중격의 뒤부분 구성- perpendicular plate of ethmoid bone (위) & vomer (아래)
+(3) Nasal Conchae
+. 코안의 lateral wall을 따라 존재하는 세 쌍의 bony projections
+- superior, middle, inferior nasal chonchae 코선반(비갑개)
+choncha = a shell 조개껍데기
+. 해당 코선반 아래 각각 superior, middle, inferior nasal meatus 콧길
+. 흡입한 공기가 좁은 meatus를 지나면서 turbulent
+- turbulence(난류)가 증가하게되면 공기가 코안에 더 오래 머물러 warm & humidified.
+=> chonchae가 turbulence 생성에 도움이 되니까 26Pま
+chonchae를 “turbinate” bones 코선반뼈(비갑개뼈)라고 함.
+26pf) Meatus는 Concha 아래에 존재하는 구조물이기 때문에 좁아져서 공기의 난류가 발생함.
+난류가 Turbulence임을 생각하면 이름 암기하기 쉬울 것.
+. Nasal cavity는 filtration, conditioning, olfaction 기능외에도
+sound production에 기여하는 resonating chamber이다
+사람해부학(제9판, 메디컬에듀케이션)
+*. sup. meatus로 개구-
+sphenoidal sinus, post. ethmoidal air cells
+*. middle. meatus로 개구-
+maxillary sinus, frontal sinus, ant. ethmoidal air cells
+*. inf. meatus로 개구-
+nasolacrimal duct
+26pf)　Ethomoidal Cell = 사골벌집
+(4) What do you think?
+• 어떤 사람이 “deviated septum”이 있다는 것은 무엇을 의미하는가?
+• “ deviated septum” 으로 인해 어떤 종류의 문제가 일어날 수 있는가?
+A. 중심에서 벗어나 있어 코안의 한쪽이 다른 쪽보다 크다는 뜻. 이는 코를 통한 정상적 공기 흐름을 변화시키고 좁은 쪽이 막히면 nasal congestion 코막힘이나 sinus 문제가 생길 수 있음.
+3) Paranasal sinuses 코곁동굴
+. Para = alongside 옆에, 나란히
+. Skull의 네 뼈 (frontal, ethmoidal, sphenoidal, maxillary bone)에 있는 쌍을 이루는 air spaces.
+. Skull bone weight를 줄임
+. 위치한 뼈 이름을 따서 명명
+. Frontal, ethmoidal, sphenoidal, maxillary sinuses
+. 모든 sinuses는 duct를 통해 코안과 연결
+. 코안과 동일하게 pseudostratified ciliated columnar epithelium로 덮여 있음. (임상적으로 Respiratory Epithelium이라고 부름)
+. Nasal cavity처럼 코곁동굴은 흡입된 공기를 따뜻하게 하고 습도를 높이는 역할을 하며
+목소리에 resonance (deep, tonal quality 깊고 풍부한 음색) 제공
+Fig. 25.3 코곁동굴: 네개의 뼈의 이름을 따서 명명된 air-filled cavities.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+(1) 학습전략 1
+• nasal cavity와 paranasal sinuses는 우리가 들이마시는 공기를 따뜻하게 하고 습도를 높이는 주요 구조
+• 추운 겨울날 입으로 숨을 쉬면 throat (pharynx)과 trachea가 따끔거리고 기침이 날 수 있는데
+이는 입으로 폐에 들어가는 공기가 코와는 달리 제대로 조절되지 않기 때문임
+4) Pharynx 인두
+. 호흡계통과 소화계통이 공통으로 사용하는 공간
+- 흡입하거나 내뿜는 공기와 섭취한 음식의 공통 통로
+. 일반적으로 throat 목구멍이라고 함
+. Mucosa로 덮여있고, 주로 swallowing하는데 사용되는 skeletal m. 포함
+. Flexible lateral wall은 늘어나서 삼킨 음식을 식도로 밀어넣을 수 있음
+. Nasopharynx 코인두, oropharynx 입인두, laryngopharynx 후두인두로 나뉨
+26초)　사진 전체적으로 읽으며 구조물 하나하나 살펴보셨습니다. 추가로 Esophagus 앞의 Trachea, Lingual Tonsil 언급하셨습니다. (마지막 예제 문제를 봤을 때 사진이 출제될 것 같진 않습니다...)
+(1) Nasopharynx 코인두
+. 위치: nasal cavity 바로 뒤쪽, soft palate 물렁입천장의 위쪽
+. lined with pseudostratified ciliated columnar epithelium
+. 코인두에는 정상적으로는 공기만 통과
+- 일반적으로 삼킬 때 올라가는 soft palate에 의해 입안과 입인두의 물질이 코인두로 들어오는 것 차단
+. 때때로 음식이나 음료가 코인두와 코안으로 들어감 (아래에서 위로 역행, 사레들림)
+- 침이나 음식을 삼키면서 동시에 웃을 경우, soft palate이 nasopharynx를 제대로 막지(seal) 못할 수 있어 발생
+; 웃는 힘과 seal 부족으로 인해 일부 물질이 코안으로 들어갈 수 있음 (노화 시에 증가)
+- 심한 vomiting의 경우, 입안과 코안 (Nasal Cavity) 모두를 통해 vomitus를 강하게 배출할 수 있음
+. 코인두 lateral wall에는 한 쌍의 auditory tubes (Eustachian tubes or pharyngotympanic tubes) 있어 nasopharynx와 middle ear를 연결함.
+- 과도한 air pressure를 nasopharynx로 방출하여 가운데귀와 대기 사이의 공기압을 균등하게 함
+. 코인두 뒤벽에는 한 개의 pharyngeal tonsil (인두편도 adenoids: aden=gland, eidos=resemblance) 있음
+26pf) 언급 X
+(2) Oropharynx 입인두
+. 위치: oral cavity 뒤쪽
+. 위쪽으로는 soft palate, 아래쪽으로는 hyoid bone으로 둘러싸임
+. Common respiratory & digestive pathway
+. lined with nonkeratinized stratified squamous epithelium
+; 삼킨 음식물의 마모를 견딜 만큼 강함
+26pf) 사진 전반적으로 읽으셨습니다.
+Epithelium이 바뀜을 강조하셨습니다.
+. Fauces (목구멍, throat) : 입안에서 입인두로 들어가는 문턱을 나타내는 개구부
+. 입안에서 입인두로 들어가는 입구 형성 :
+두 쌍의 muscular arches - ant. palatoglossal arches 입천장혀활
+post. palatopharyngeal arches 입천장인두활
+. 입인두의 림프기관은 섭취하거나 흡입된 이물질에 대한 “first line of defense” 제공
+- palatine tonsils 목구멍편도(입천장편도, 구개편도) : arch사이 lat. wall에 있음
+- 편도선; 가장 크고 염증 발생하여 잘 붓는 곳
+- lingual tonsils 혀편도 : at the base of tongue
+(3) Laryngopharynx 후두인두
+. 위치: 인두의 아래쪽 좁은 부위
+. Hyoid bone의 아래쪽으로 뻗어 후두 및 식도와 연결
+. Esophagus의 sup. border(= larynx의 cricoid cartilage의 inf. border)에서 끝남
+. lined with nonkeratinized stratified squamous epithelium (Oropharynx와 동일)
+; passage of both food & air
+Epithelial Lining의 차이 3가지 강조하셨습니다. 26Pま
+Characteristics는 읽지 않으셨으나, 앞의 내용의 요약이므로 참고하시면 좋을 것 같습니다.
+5) Larynx 후두
+. Larynx 후두는 'voice box'라고도 불림
+. 길이- 평균 약 4 cm(1.6인치)
+. 대략 원통 모양의 기도
+. Laryngopharynx(후두인두)의 앞아래쪽, trachea(기관)의 위쪽에 위치
+Fig. 25.4 후두.
+(a) 앞면, (b) 뒷면, (c) 뒤쪽 비스듬한 면에서 본 후두. 후두는 9개의 연골, 여러 인대, 그리고 뼈대근육으로 이루어져 있다.
+9개의 연골은 extrinsic & intrinsic ligaments와 함께 후두의 유연한 지지 구조를 이룬다.
+Extrinsic m.은 후두를 위로 올리는 데 관여하고, intrinsic m.은 sound production하는 데 작용한다.
+(1) 후두의 기능
+- 공기의 통로 역할
+- 섭취한 물질이 기관과 기관지로 들어가는 것 방지
+- 발성을 위한 소리를 냄;
+성대(vocal cords)라고 부르는 후두 안의 인대는 숨을 내쉴 때 공기가 지나가면서 진동
+- 배안(복강)의 압력을 높이는 데 도움을 줌;
+후두덮개가 후두를 덮어 공기가 빠져나가지 못하게 하고,
+동시에 배근육이 수축하여 복압을 증가시킴. 이 동작을 발살바수기(Valsalva maneuver)라고 함.
+숨을 참은 채로 배근육을 힘껏 수축해 보면, 발살바기법에 따른 복압 상승을 직접 느낄 수 있음.
+- 재채기와 기침 반사에 모두 관여;
+재채기와 기침은 모두 내쉬는 공기가 폭발적으로 분출되는 현상임.
+이는 배근육이 강하게 수축하고 성대가 처음에는 닫혀 있는 상태에서 발생함.
+가슴안(흉강)의 압력이 증가함에 따라 성대가 갑자기 열림.
+재채기는 코안의 자극물질에 의해, 기침은 기관과 기관지의 자극물질에 의해 시작됨.
+26pf) 즉 Carina에는 기침을 일으킬 수 있는 Sensory Receptor이 다수 존재. 26Pま
+(2) 후두의 해부 구조
+- 인두와 후두를 연결하는 입구 : 후두입구 - laryngeal inlet, laryngeal aperture, laryngeal aditus
+- 후두는 인대와 근육에 의해 제자리에 고정되어 있는 9개의 연골로 된 틀(골격)에 의해 형성되고 지지됨.
+. single thyroid(방패), cricoid(반지), & epiglottis(후두덮개) cartilages
+26pf) Epiglottis만 Elastic Cartilage로 구성됨 26Pま
+. paired arytenoid(모뿔, 그리스어로 국자 및 삼각뿔), corniculate(잔뿔), & cuneiform(쐐기) cartilages
+- thyroid cartilage(방패연골) :
+. 후두의 연골 중 가장 크다.
+. 방패 모양이며, 후두의 lat. & ant. wall 형성.
+. 앞쪽으로 거의 V자 모양으로 돌출한 부분을 후두융기(laryngeal prominence) ; 'Adam's apple’
+. 이 돌출부는 일반적으로 남성에서 더 큰데, 그 이유는
+(1) laryngeal inlet이 여성(120도)보다 남성(90도)에서 더 좁고,
+(2) 사춘기에 테스토스테론에 의한 성장으로 커지기 때문
+- cricoid cartilage(반지연골) :
+. 방패연골 아래에 고리모양, 반지 모양 (kridos = a ring)
+- epiglottis(후두덮개) :
+. 크고, 숟가락 또는 나뭇잎 모양
+. 후두덮개(epi = on; glottis = mouth of windpipe)
+. 방패연골의 안쪽 면에 고정되어 있으며, 인두의 뒤위쪽으로 돌출되어 있음
+. 삼킬 때 후두덮개는 laryngeal inlet을 덮어 닫는다.
+26pf) Epiglottis만 Elastic Cartilage로 구성됨
+- arytenoid(모뿔), corniculate(잔뿔), & cuneiform(쐐기) cartilages
+. 후두 안쪽에 위치함
+. corniculate (corniculatus = horned),
+cuneiform (cuneus = wedge)
+- 후두덮개를 제외한 후두의 모든 연골은 hyaline cartilage(유리연골)로 이루어져 있고, 후두덮개는 more flexible elastic cartilage(탄력연골)로 이루어져 있다.
+(3) Ligaments
+- Laryngeal ligaments 후두인대
+. extrinsic ligaments or intrinsic ligaments로 분류
+. Extrinsic ligaments : laryngeal cartilages의 external surface에 부착되어
+hyoid bone(목뿔뼈)과 trachea를 포함한 다른 구조물까지 뻗어 있음.
+cricothyroid ligament(반지방패인대); cricoid에서 thyroid까지
+extending from cricoid C to thyroid cartilage
+thyrohyoid membrane(방패목뿔막);
+extending from thyroid cartilage to hyoid bone
+. Intrinsic ligaments 26Pま (잊어버리면 안된다): 후두 안에 위치하며
+vocal ligaments(성대인대)와
+vestibular ligaments(안뜰인대, 전정인대)를 모두 포함(그림 25.5).
+. Intrinsic ligaments :
+.. Vocal ligaments – 주로 elastic connective tissue로 구성되며,
+thyroid cartilage와 arytenoid cartilages 사이에서 앞쪽에서 뒤쪽으로 뻗어 있다
+이 인대는 mucous membrane으로 덮여 vocal folds 형성
+... Vocal folds(성대주름) :
+그 사이로 공기가 통과할 때 소리를 내기 때문에 true vocal cords(참성대, 진성성대)라고도 함
+성대주름은 혈관이 없고(무혈관성, avascular) 흰색이어서 주변 조직과 구별된다.
+이 주름 사이의 틈을 rima glottidis (성대문틈새, rima= 틈, slit)라고 한다. 가늘고 얇다.
+성대주름과 성문틈을 합쳐 glottis(성대문)이라고 한다.
+.. Vestibular ligaments – thyroid cartilage에서 arytenoid & corniculate cartilages까지 뻗어 있다
+이 인대는 이를 덮는 점막과 함께 vocal folds보다 위쪽에 위치한 vestibular folds(안뜰주름) 형성.
+... Vestibular folds(안뜰주름)
+Vestibular folds 사이의 opening을 rima vestibuli(안뜰틈새)라 함.
+이 주름은 소리 생성에는 아무 기능이 없고
+vocal folds를 보호하는 역할을 하기 때문에
+false vocal cords(거짓성대, 가성대)라고도 한다.
+Skeletal muscles이 후두 벽의 일부를 이루며, extrinsic or intrinsic m.로 분류된다.
+. 후두의 extrinsic m.은 hyoid bone이나 sternum에서 시작하여 thyroid cartilage에 부착함.
+. Extrinsic m.은 일반적으로 후두를 안정시키고, 삼킬 때 후두를 움직이는 데 도움을 줌.
+. 후두의 intrinsic m. 은 후두 안에 위치하며 arytenoid & corniculate cartilages 모두에 붙는다.
+. Intrinsic m.이 수축하면 arytenoid cartilages가 회전(pivot)하여 rima glottidis의 크기가 변한다.
+. Vocal folds가 adducted(모아지면; 내전) opening이 좁아지고 (임상적으론 Closing)
+성대주름이 abducted(벌어지면; 외전) 틈이 넓어진다 (임상적으론 Opening)
+. Voice production기능을 하며, swallowing시 후두를 닫는 데 도움을 줌. (음식물이 넘어가는 것 방지)
+26pf) Adduction 기능은 Lat. Cricoarytenoid m. vs Abduction 기능은 Post. Cricoarytenoid m.
+이런 기본적인 근육은 당연히 알아야 할 것. 26Pま
+가장 오른쪽 사진은 최근 기종평에 나온 사진으로, 매우 잘 찍은 사진이라고 강조하셨습니다. 26Pま
+주의할 점은, 오른쪽 사진에서 가장 아래 구조물 2개 중 사진 상 큰 것이 Cuneiform Cartilage, 작은 것이 Corniculated Cartilage라는 것입니다. (원근법 상 실제 구조와 크기가 반대로 찍혔다고 합니다.)
+Rima Glottidis는 Spelling에 D가 들어감을 언급하셨습니다 (객관식이라 상식으로 말하신 것 같습니다)
+(4) Vocal Folds 성대주름 – 위 사진에 대한 설명
+성대주름(성대, true vocal cords)은 점막으로 덮인 탄력성 인대로, 방패연골과 모뿔연골 사이에 뻗어 있다. 이 주름은 성대문틈새(rima glottidis)를 둘러싸며 소리 생성에 관여한다.
+Adducted [모음(닫힘)] & abducted [벌림(열림)] 성대주름을 보여줌.
+(a) 연골과 인대만 나타낸 위에서 본 모습
+(b) 이 연골과 인대를 덮는 구조물을 도식화한 후두경 모습
+(c) vestibular folds(안뜰주름), 성대주름, 그리고 기관으로 열리는 성대문틈새를 보여 주는 superolateral laryngoscopic view 사진.
+학습전략 2
+• Vocal fold은 하프의 현에 비유할 수 있다. 짧은 현은 높은음 (고음), 긴 현은 낮은 음(저음)을 낸다.
+따라서 짧은 성대주름은 긴 성대주름보다 높은 음을 낸다
+(5) Sound Production 발성(소리 생성) - 생리학에서 배워라
+- 소리는 성대주름이 진동하기 시작하면서 만들어진다.
+- intrinsic laryngeal m.이 rima glottidis의 opening을 좁히고,
+숨을 내쉴 때 공기가 vocal cords(성대)를 통과하면서 밀려 나갈 때 일어남.
+- 소리의 특성에는 range, pitch & loudness(음역, 음높이 & 음량)가 있다.
+- 목소리의 음역(range; 소프라노든 베이스든)은 성대주름의 길이와 두께에 따라 결정된다.
+. 남성은 일반적으로 여성보다 성대주름이 더 길고 두꺼워서 더 낮은 음역의 소리를 낸다.
+. 성대주름은 성장하면서 길이가 늘어나며, 이 때문에 성인이 되면서 목소리가 더 낮아지거나 굵어진다.
+- 음높이(Pitch)는 음파의 진동수(주파수; frequency)를 말한다.
+. 음높이는 주로 intrinsic laryngeal m.이 조절하는 성대주름의 긴장도(장력) 또는 팽팽함의 정도에 따라 결정됨
+. 성대주름의 긴장도가 증가하면 공기가 지나갈 때 성대주름이 더 많이 진동하여 더 높은 소리를 낸다.
+. 반대로 성대주름이 덜 팽팽할수록 덜 진동하여 소리의 음높이가 낮아진다.
+- 소리 크기(Loudness)는 vocal cords를 지나는 공기의 힘에 따라 달라진다.
+. rima glottidis를 통해 많은 공기가 밀려 나가면 큰 소리가 나고, 적은 공기가 통과하면 작은 소리가 남.
+. 속삭일 때는 rima glottidis의 가장 뒤쪽 부분만 열리고 vocal folds(성대주름)은 진동하지 않는다.
+. 성대주름이 진동하지 않으므로 속삭이는 소리는 모두 같은 음높이를 갖는다.
+- 말하기(Speech)에는 소리의 공명실(resonant chambers) 역할을 하는 인두, 코안(비강)과 입안(구강), 코곁동굴(부비동)의 공간과, 다양한 소리를 만드는 데 도움을 주는 입술, 치아, 혀의 구조물도 함께 참여해야 한다.
+. 어린아이는 코곁동굴이 아직 잘 발달하지 않아 큰 공명실이 없기 때문에
+목소리가 높고, 콧소리(nasal-like voice)를 내는 경향이 있다.
+. 코를 막고 말하면 공기가 코안을 통과하지 못하기 때문에 목소리가 상당히 다르게 들린다.
+(6)　Clinical view 임상적 관점
+Laryngitis 후두염
+- 후두의 염증으로, 주변 구조물까지 퍼질 수 있다.
+- 가장 흔한 원인 : Viral or bacterial infection
+- 목소리 과도 사용 후 발생 가능; 축구 경기에서 몇 시간 동안 소리를 지르는 것 (노화 시에 심화됨)
+- Symptoms : hoarse voice, sore throat, sometimes fever
+- 심한 laryngitis 경우 : epiglottis까지 퍼지는 inflammation & swelling
+- 어린이의 airways는 상대적으로 더 작기 때문에,
+붓고 염증이 생긴 후두덮개(epiglottitis; 후두덮개염)는
+갑작스러운 기도 폐쇄를 일으켜 응급 상황이 될 수 있다.
+붉게 Inflamed 된 Vocal Fold 그리고 좁아진 Rima Glottidis
+26검)그림에 있는 글씨들 읽고 넘어가셨습니다
+(7) WHAT DID YOU LEARN?
+• Nasal conchae(코선반, 비갑개)의 기능은 무엇인가?
+• Swallowed food가 nasopharynx(코인두)로 들어가는 것은 어떻게 방지되는가?
+• Larynx(후두)의 기능은 무엇인가?
+• Vocal & vestibular ligaments를 포함하여 laryngeal cartilages(후두연골)의 앞모습과 가쪽 모습을 그리시오.
+26초) 스스로 그림 그려가며 공부해보는 것도 좋다 하시고 넘어가셨습니다.
+(8) Clinical view 임상적 관점
+Aspiration of Foreign Bodies and the Heimlich Maneuver 이물질 흡인과 하임리히법
+- 고기 조각, 사탕, 껌, 포도 등의 이물질 흡입으로 인해 이물질이 laryngeal opening을 통해 후두의 vestibule(안뜰)로 흡인되어 걸릴 수 있다. 그러면 laryngeal muscles이 spasm(연축; 경련)을 일으키고, rima glottides(성대문틈새)가 닫혀 공기가 trachea(기관)로 들어갈 수 없게 된다.
+- 그 결과 질식이 일어나며, 폐쇄물이 빠져나와 제거되지 않으면 산소 부족으로 약 4~5분 안에 사망한다.
+- Heimlich maneuver(하임리히법; abdominal thrusts 복부 밀어내기) :
+허파에는 여전히 공기가 들어 있기 때문에, diaphragm(가로막) 바로 아래 배를 빠르게 밀어 갑자기 압박하면 가로막이 올라가 허파를 압박하고, 공기가 기관을 거쳐 후두로 배출된다는 개념에 기반.
+- 일반적으로 이 방법으로 후두의 이물질이 빠져나오면 입으로 이물질을 밀어냄.
+- 의식이 있는 성인에게 하임리히법을 시행할 때,
+구조자는 환자 뒤에 서서 한 손으로 주먹을 쥐고, 엄지손가락이 질식한 사람을 향하도록 하여 xiphoid process(칼돌기) 아래, 배꼽 위에 댄다.
+구조자는 위쪽 안쪽으로 날카롭고 뚜렷하게 6~10회 연속으로 밀어 올려,
+인공 기침을 일으킬 만큼 충분한 압력을 가하여 이물질을 후두 밖으로 밀어냄.
+- 자신에게 하임리히법을 시행하려면,
+한 손으로 주먹을 쥐고 배꼽 위와 복장뼈 아래의 몸의 중앙에 놓은 다음,
+다른 손으로 주먹을 감싸 쥔 뒤 안쪽 위쪽으로 세게 밀어 올린다.
+이 방법으로 실패하면, 질식하는 사람은 의자 등받이, 테이블 모서리, 현관 난간 또는 이와 비슷한 것에 윗배를 대고, 이물질이 빠져나올 때까지 위쪽 안쪽으로 밀어 올려야 함.
+26pf)　타인에게 하임리히법을 하는 사진.
+스스로에게 하는 방식도 존재한다.
+3. Lower Respiratory Tact
+Learning Objectives:
+• Trachea(기관)의 구조와 기능을 확인하고 설명한다.
+• Bronchial tree(기관지나무), alveolar ducts[허파꽈리관(폐포관)], alveoli[허파꽈리(폐포)]의 구성과 기능을 비교·대조한다
+26pf) 아래로 갈수록 좁아지는 구조. 표 전체적으로 언급하시며 강조하셨습니다. 26Pま
+Bronchi와 Bronchiole은 Cartilage의 유무로 인해 Smooth m 양의 차이가 존재함
+- Epithelial Lining 강조하시며 구조와 기능 (Respiratory)를 연결지어 설명하셨습니다.
+Trachea는 Cough Reflex가 존재, C자로 구성됨 (각론에서 다시 언급)
+Terminal Bronchiole은 Conducting Portion의 마지막 부분, Respiratory Portion의 첫부분은 Respiratory Bronchiole
+Lower respiratory tract
+• conducting airways (trachea, bronchi, bronchioles, and terminal bronchioles)
+• respiratory portion (respiratory bronchioles, alveolar ducts, and alveoli) (table 25.2; figure 25.1).
+• lower respiratory tract infection은 위 구조 중 일부 또는 전부에 영향을 미침.
+2) Trachea 기관
+(1) trachea; rough 거친
+. 유연하면서 약간 단단한 관 모양 기관
+. windpipe
+. mediastinum(세로칸)을 통과하며, 식도 바로 앞, 후두 아래, main bronchi(주기관지) 위에 위치.
+. 평균 지름 약 2.5 cm, 길이 12~14 cm
+. 앞쪽, 가쪽벽은 15~20개의 C자 모양 tracheal cartilages(기관연골)로 지지됨. (그림 25.6a)
+. hyaline cartilage “rings”는 기관 벽을 보강하고 어느 정도의 단단함을 주어 기관이 항상 열린(개방)상태를 유지하게 함.
+- 연골고리들은 anular ligaments(고리인대; anulus = ring)라는 elastic connective tissue sheets로 서로 연결됨.
+- 각 C자 모양 연골의 열린 끝은 trachealis muscle(기관근)과 elastic, ligamentous membrane으로 결합되어 있음. (그림 25.6b)
+(2) trachealis muscle(기관근)
+- 삼킬 때 늘어나서 기관 내강 쪽으로 불룩해지며, 식도가 확장되어 삼킬 수 있도록 큰 덩어리를 수용할 수 있게 함.
+. 기침할 때 기관근은 수축하여 기관 지름을 직선으로 줄여 26Pま 공기의 빠른 배출을 촉진하고, 기도의 물질(이물질이나 음식물)을 떼어 내는 것을 돕는다.
+. mucosa - pseudostratified ciliated columnar epithelium with numerous mucin-secreting goblet cells
+underlying lamina propria (mucin-secreting glands) (그림 25.6d).
+. Cilia(섬모)의 운동은 먼지와 오염 입자가 섞인 점액을 후두와 인두 쪽으로 밀어 내, 삼키게 함.
+. 점막아래 submucosal layer(점막밑층)에는 submucous glands(점막밑샘) 많음.
+. sternal angle(복장뼈각; sternum의 manubrium과 body가 만나는 곳) 높이에서,
+기관은 두 개의 더 작은 관으로 갈라짐
+- right and left main bronchi(오른주기관지와 왼주기관지; bronchos = windpipe)
+또는 primary bronchi(일차기관지)
+. 각 main bronchus는 아래, 가쪽으로 뻗어 허파로 들어감
+. 가장 아래쪽 기관연골은 주기관지가 시작부분을 분리하고, carina(용골, 융기; keel)라고 하는 안쪽 융기를 형성 (그림 25.6c).
+. right main bronchus는 left main bronchus보다 더 수직으로 허파에 들어간다 (figure 25.6a).
+. right bronchus - wider & shorter than the left.
+. 흡인된 이물질이 오른쪽에 걸릴 가능성이 더 크기 때문에 이것은 임상적으로 중요할 수 있다
+26초) 얘기했다며 넘어가셨으나, 해부학 왕마이므로 회색처리 하지 않고 남겼습니다.
+Figure 25.6 Trachea(기관).
+(a) 기관은 위로는 후두, 아래로는 주기관지와 연결된다.
+(b) 기관과 식도의 관계를 보여 주는 cross-sectional Photomicrograph: 기관 벽은 C자 모양의 기관연골 고리로 지지된다.
+(c) 주기관지로 이어지는 기관 사진. 이 갈라지는 지점에 carina (용골)이 있으며, 용골에는 자극물질에 의해 자극을 받으면 기침을 유발하는 sensory receptors(감각수용체)가 있다.
+(d) 기관 벽의 안쪽 표면으로, 점액이 인두 쪽으로 위로 이동하는 모습을 보여 준다.
+26pf) 조직 사진에서 보이듯이, BM, Lamina Propria, Submucosa 등등의 구조물이 Mucosa 층을 생성하여 이물질을 위로 배출할 수 있게 한다 (그림 전부 설명하셨습니다.)
+(3) What do you think ?
+• Chronic smoker(s)의 경우, trachea와 bronchi의 내벽은 pseudostratified ciliated columnar epithelium(거짓중층섬모원주상피)에서 stratified squamous epithelium(중층편평상피)으로 바뀐다. 이러한 변화가 일어나는 이유는 무엇이라고 생각하는가? 기관에 이런 상피가 생기면 어떤 결과가 나타나는가?
+A Stratiifed squamous epithelium은 pseudostratified cilicated columnar epithelium보다 더 sturdy (견고하고) 연기에 대한 보호 기능이 뛰어나기 때문에 상피가 변화한다. 불행히도, stratified squamous epithelium에는 cilia와 goblet cell이 없기 때문에 mucus 생성이 적고, bronchi에서 phaynx로 입자를 밀어내는 섬모가 없다. 따라서 이러한 입자를 제거하는 주요방법이 coughing이며, 이것이 chronic smoker’s coughing이다.
+(4) Clinical view 임상적 관점
+Tracheotomy and Cricothyrotomy 기관절개술과 반지방패연골절개술(윤상갑상연골절개술)
+- Tracheotomy (tome = incision절개) :
+*. 다음 세 가지 적응증 중 하나에 근거하여 환자에게 장기간의 인공호흡 보조가 필요할 때 시행.
+. foreign body, trauma, swelling 등으로 인한 상기도 폐쇄가 있는 경우
+. advanced pneumonia, emphysema, severe chest wall injury로 인한 호흡곤란
+. head injury, polio, tetanus infection 등으로 생길 수 있는 respiratory paralysis
+- Physician은 suprasternal notch(복장뼈위패임)에서 약 1~1.5 cm 위쪽 피부를 절개한다.
+. 때로는 trachea에 접근하기 위해 thyroid를 정중선에서 절개하여 분리해야 한다.
+. Retractor로 subcutaneous tissue를 분리하여 기관을 노출시킨다.
+. 그런 다음 physician은 셋째와 넷째 tracheal rings(기관연골고리) 사이의 기관을 절개하여 tracheotomy tube(기관절개관)을 삽입할 수 있게 한다 ; 이 opening을 tracheostomy라고 한다.
+. Tube가 제자리에 고정되면, 환자의 호흡은 코안(비강)과 후두를 거치지 않게 된다.
+- Cricothyrotomy 반지방패연골절개술(윤상갑상연골절개술)
+: 환자가 스스로 숨을 쉴 수 없는 특정 응급 상황에서 기도를 확보하기 위해
+응급구조사(EMT – Emergency Medical Technician)와 구급대원이 흔히 시행하는 대체 시술.
+. 일반적으로 thyroid cartilage(방패연골) 바로 아래의 앞 목의 피부와 근막과
+cricothyroid ligament(반지방패인대)를 통과하여 vertical incision을 하여 시행한다.
+절개한 뒤 이 구멍에 관을 넣으면 공기 교환이 일어날 수 있다.
+26pf) 최근엔 병원 밖에서 실시할 경우 소송 가능성이 있기 때문에 현재 위축되고 있는 술기이다.
+① suprasternal notch(복장뼈위패임) 위쪽을 절개한다. 갑상샘도 절개해야 할 수 있다.
+(갑상샘을 항상 절개하는 것은 X)
+② retractor로 조직을 분리하고 셋째와 넷째 tracheal rings(기관연골고리)를 지나도록 절개한다.
+③ tracheotomy tube(기관절개관)를 삽입하고 남은 incision부위는 봉합하여 닫는다.
+3)　Bronchial Tree 기관지나무
+(1) bronchial tree
+왼, 오른 main bronchi(주기관지)에서 시작하여, 허파 전체로 퍼져 나가면서 점점 더 좁은 관으로 갈라지는, 고도로 분지된 공기 통로 체계이다(그림 25.7).
+불완전한 hyaline cartilage 고리가 main bronchi 벽을 지지하여 main bronchi가 열린 상태로 유지되게 한다.
+. main bronchi는 pulmonary vessels, lymphatic vessels, nerves와 함께 각 허파의 hilum[허파문(폐문)]으로 들어간다.
+. 각 main bronchus는 lobar bronchi (or secondary bronchi) [엽기관지(이차기관지)]로 갈라진다.
+. left lung(왼허파)는 엽이 두 개이므로 엽기관지가 두 개이고,
+. right lung(오른허파)는 엽이 세 개이므로 엽기관지도 세 개이다.
+. lobar bronchi는 main bronchi 보다 지름이 작다.
+. lobar bronchi는 다시 segmental bronchi(구역기관지)로 나뉜다
+. 오른허파에는 10개의 구역기관지가, 왼허파에는 8~10개의 구역기관지가 분포한다.
+- 개수의 차이는 왼허파의 구역기관지 일부를 합쳐진 하나로 보는지, 별개의 구조로 보는지에 따라 달라진다
+(2) Segmental Bronchus
+각 segmental bronchus(구역기관지)는 tertiary bronchus(삼차기관지)라고도 하며,
+허파의 한 부분인 bronchopulmonary segment(허파구역, 기관지허파구역)에 분포한다.
+. 기관지 분지는 약 9~12개의 단계가 있다(그림 25.7에 모두 표시되어 있지는 않음).
+따라서 main, lobar & segmental bronchi는 각각 기관지의 first, second & third generation이다.
+*. 모든 유형의 기관지는 몇 가지 공통된 특징을 나타낸다 :
+- 벽에 있는 불완전한 연골 고리는 기도가 작을수록 기도를 열린 상태로 유지하는 데 필요한 연골이 적기 때문에 그 수가 줄고 크기가 작아진다. 결국 기관지가 계속 갈라지며 지름이 줄어들면, 연골은 흩어진 조각으로만 남는다.
+- 기관지의 가장 큰 가지는 pseudostratified ciliated columnar epithelium(거짓중층섬모원주상피)로 덮여 있는 반면, 기관지의 더 작은 가지는 ciliated columnar epithelium(섬모원주상피)로 덮여 있다.
+- 기도의 점막과 벽에 있는 연골 지지 구조 사이에는 완전한 민무늬근(평활근) 고리가 있다.
+.
+기관지는 점점 더 작은 세관으로 갈라져 결국 지름이 1 mm 미만에 이른다.
+. Bronchioles(세기관지)라고 하는 이 작은 세관은 더 이상 pseudostratified ciliated columnar epithelium로 덮여 있지 않고, simple columnar(단층원주상피) 또는 simple cuboidal epithelium(단층입방상피)로 덮여 있다.
+벽에 불규칙한 연골판이 있는 가장 작은 기관지와 달리, 세기관지 벽에는 연골이 없다.
+세기관지는 작은 직경만으로도 collapse(허탈; 찌그러짐)이 방지되기 때문이다.
+그 대신 세기관지에는 기관지보다 더 두꺼운 smooth muscle(민무늬근) 층이 있으며,
+이것은 기도의 수축이나 확장을 조절하는 데 도움을 주는 특징이다.
+. 민무늬근이 수축하면 세기관지가 좁아짐(bronchoconstriction; 기관지 수축),
+민무늬근이 이완되면 세기관지가 넓어진다(bronchodilation; 기관지 확장).
+세기관지의 수축 또는 확장은 기관지나무를 지나는 공기의 양을 조절.
+기관지 수축과 기관지 확장은 각각 자율신경계의 부교감신경과 교감신경에 의해 조절됨.
+. terminal bronchioles(종말세기관지)는 conducting pathway의 마지막 부분이고,
+공기를 호흡계통의 respiratory portion으로 전달한다.
+(a) 기관지나무는 주기관지에서 시작하여 종말세기관지(이 그림에서는 보이지 않음)에서 끝나는 전도 통로들로 이루어진다.
+(b) 기관지나무의 기관지들을 색으로 구분하여 나타냈다.
+(3)　What do you think ? 26Pま
+• 여러분의 bronchioles(세기관지)가 수축하기를 바라는 이유가 무엇인지 생각해볼 수 있나요?
+• Bronchioles(세기관지)가 항상 완전히 확장되어 있는 것이 이상적이지 않은 이유는 무엇인가요?
+A. 세기관지가 수축하면 허파에서 공기가 더 강하게 배출된다.
+따라서 축적된 점액이나 흡입된 이물질을 제거하는데 용이하다.
+A. 세기관지가 항상 확장되면 점액이나 흡입된 이물질을 제거하기가 어려워지기 때문이다.
+4) Respiratory Bronchioles, Alveolar Ducts & Alveoli
+호흡세기관지, 허파꽈리관(폐포관), 허파꽈리(폐포)
+. 호흡계통의 respiratory portion(호흡 부위) : 호흡세기관지, 허파꽈리관, 허파꽈리로 구성 (그림 25.8)
+. 호흡 부위에서는 상피가 전도 부위보다 훨씬 얇아서, 허파모세혈관과 호흡 구조물 사이의 가스 확산이 쉬워진다.
+. Terminal bronchioles(종말세기관지)는 분지하여 respiratory bronchioles(호흡세기관지)를 형성.
+호흡세기관지가 이어서 나뉘면 더 작은 호흡세기관지가 만들어진다.
+. 결국 가장 작은 호흡세기관지는 simple squamous epithelium(단층편평상피)로 덮인
+alveolar ducts(허파꽈리관)라고 하는 가는 기도로 나뉘며,
+허파꽈리관의 먼쪽 끝은 확장된 alveolar sac[허파꽈리주머니(폐포낭)]으로 끝난다.
+. 호흡세기관지, 허파꽈리관, 허파꽈리주머니는 모두 alveoli(허파꽈리; 단수형 alveolus = hollow sac 속이 빈 주머니)라고 하는 작은 주머니 모양의 돌출부가 있다.
+Bronchioles와 alveoli는 respiratory passageway의 마지막 끝부분을 이룬다.
+(a) Terminal bronchioles(종말세기관지)는 respiratory bronchioles (호흡세기관지)로 갈라지고, 호흡세기관지는 다시 alveolar ducts(허파꽈리관)과 alveoli(허파꽈리)로 갈라진다. pulmonary vessel은 세기관지와 함께 주행하며, pulmonary capillaries(허파모세혈관)은 가스 교환을 위해 허파꽈리를 감싸고 있다.
+탄력조직도 허파꽈리를 감싸고 있다.
+(b) 현미경 사진은 호흡세기관지, 허파꽈리관, 허파꽈리의 관계를 보여 준다.
+26pf) 보다시피 현미경적으로 Alveoli는 둥글지 않고, 각진 다각형 모양인 것이 정상이다.
+. 허파꽈리 하나의 지름은 약 0.25 ~0.5 mm이다.
+. 허파꽈리의 얇은 벽은 허파꽈리와 허파모세혈관 속 혈액 사이의 가스 확산을 촉진하도록 특수화되어 있다 (그림 25.9).
+. 각 허파에는 약 3억~4억 개의 허파꽈리가 있다.
+. 허파꽈리들은 서로 맞닿아 있어 옆면이 약간 납작해진다.
+. 따라서 cross section에서 허파꽈리는 실제로 원형보다는 육각형이나 다각형에 가깝게 보인다(그림 25.8a 참조).
+. 이웃한 허파꽈리 사이 벽에 있는 작은 구멍을 alveolar pores(꽈리구멍)이라고 하며,
+허파꽈리의 collateral ventilation을 가능하게 한다.
+. 모세혈관이 각 허파꽈리를 둘러싸 가스 교환을 돕는다.
+. interalveolar septum(허파꽈리사이막)에는 탄력섬유가 있어, 들숨 때 허파가 늘어나고 날숨 때 되돌아오는 데 기여한다.
+. 두 종류의 세포가 허파꽈리 벽을 이룬다.
+- 주된 세포는 alveolar type I cell (I형 허파꽈리세포)로, squamous alveolar cell(편평허파꽈리세포)라고도 한다.
+이 simple squamous epithelial cell(단층편평상피세포)는 허파꽈리 벽을 가로지르는 빠른 가스 확산을 촉진한다.
+- alveolar type II cell (II형 허파꽈리세포)는 septal cell(중격세포)라고도 한다.
+허파꽈리 벽 안에서 더 소수의 세포 집단에 속한다.
+이 세포는 대개 cuboidal shape(입방형)에 가까운 모양을 나타낸다.
+II형 허파꽈리세포는 pulmonary surfactant(허파표면활성물질)을 분비한다. 이것은 지질과 단백질로 이루어진 액체로, 허파꽈리 안쪽 표면을 덮어 표면장력을 낮추고 허파꽈리가 허탈되는(찌그러지는) 것을 막는다.
+. Alveolar macrophages(허파꽈리큰포식세포)는 dust cells(먼지세포)라고도 한다.
+고정형일 수도 있고 자유형일 수도 있다.
+fixed alveolar macrophages는 허파꽈리 벽의 결합조직 안에 머무르는 반면,
+free alveolar macrophages는 허파꽈리 안을 계속 기어 다니며 허파꽈리에 도달한 미생물이나 입자 물질을 삼키는(포식하는) 이동성 세포이다.
+Alveolar macrophages는 alveolar lymphatics(허파꽈리 림프관)을 통해 허파를 떠나거나,
+sputum(가래; 호흡기관에서 나온 물질로, 예를 들어 침과 섞인 점액)에 섞여 기침으로 배출되어 허파를 떠날 수 있다.
+. Respiratory membrane(호흡막)은 허파꽈리 내강과 혈액 사이의 얇은 벽이다(그림 25.9).
+호흡막은 alveolar type I cell의 세포막, capillary의 endothelial cell(모세혈관 내피세포)의 세포막, 그리고 이 두 세포의 fused basement membranes(융합된 바닥막)으로 이루어진다.
+산소는 허파꽈리 내강에서 호흡막을 가로질러 허파모세혈관으로 확산되며,
+이로써 혈액 속 적혈구가 다시 산소화 된다.
+반대로 이산화탄소는 모세혈관 속 혈액에서 호흡막을 지나 허파꽈리로 확산된다.
+허파꽈리에 들어온 이산화탄소는 호흡계통을 통해 외부 환경으로 내쉬어지며 배출된다.
+Figure 25.9 Alveoli & Respiratory Membrane(허파꽈리와 호흡막).
+허파꽈리와 허파모세혈관 사이의 가스 교환은 얇은 호흡막을 가로질러 일어난다.
+(a) 이웃한 여러 허파꽈리의 구조적 배열을 보여 주는 도해
+(b) 호흡막은 I형 허파꽈리세포, 모세혈관의 내피세포, 그리고 이 세포들의 융합된 바닥막으로 이루어진다. 산소는 허파꽈리에서 모세혈관 안의 혈액으로 확산되고, 이산화탄소는 반대 방향으로 확산된다.
+(Note: The pulmonary surfactant covering layer is not shown here.)
+26pf) Type 1 Cell이 사진 상 갈색 세포에 표시되어 있는데, 그것이 아닌 사진에 표시한 납작한 보라색 세포! (그림 수정, 그림에 초록색 화살표로 표시해 놓았습니다)
+(2) WHAT DID YOU LEARN?
+• Bronchi(기관지)와 bronchioles(세기관지)의 해부학적 차이점은 무엇인가요?
+• Terminal bronchioles(종말세기관지)와 respiratory bronchioles(호흡세기관지)는 구조와 기능이 어떻게 다른가요?
+26초)　설명하지 않고 넘어가셨습니다.
+이 아래부터는 수업하지 않으셨고, 강의안 그대로 첨부했습니다.
+내년 학습부를 위해 회색글씨 처리는 하지 않았습니다.
+2026년 공부하시는 분들은 35쪽으로 가시면 됩니다.
+4. LUNGs 허파
+허파는 기관지나무와 호흡계통의 respiratory portion을 포함하고 있다.
+허파는 가슴안(흉강)의 양 가쪽에 위치하며, mediastinum[세로칸(종격)]에 의해 서로 분리되어 있다.
+Learning Objectives:
+• Pleura(가슴막)의 구조를 확인하고 기능을 설명한다.
+• 허파의 blood supply와 lymphatic drainage를 포함한 허파의 해부 구조를 확인하고 설명한다.
+What do you think ?
+Left lung이 right lung보다 물리적으로 작다.
+Left lung이 더 작은 이유는 무엇인가요?
+Pleura and Pleural Cavities 가슴막(흉막)과 가슴막안(흉막강)
+. 허파의 바깥 표면과 인접한 thoracic wall 안쪽 면은 pleura(가슴막)이라는 serous membrane(장막)으로 덮여 있으며, 가슴막은 mesothelium(중피)라는 simple squamous epithelium(단층편평상피)으로 이루어진다.
+. 중피는 얇은 areolar connective tissue(성긴결합조직) 층에 붙어 있다.
+. 각 허파의 바깥 표면은 visceral pleura(내장쪽가슴막)로 덮여 있고,
+가슴벽 안쪽 면, 세로칸의 가쪽 면, 가로막의 위쪽 면은 parietal pleura(벽쪽가슴막)로 덮여 있다(그림 25.10).
+. 내장쪽가슴막과 벽쪽 가슴막 층은 각 허파의 hilum(허파문)에서 만난다.
+. Pleural cavity(가슴막안)는 내장쪽장막층과 벽쪽장막층 사이에 위치한 공간이다.
+. 허파가 완전히 팽창하면 내장쪽 가슴막과 벽쪽 가슴막은 거의 맞닿아 있기 때문에, 가슴막안은 potential space로 여겨진다.
+. Serous membrane은 기름기 있는 serous fluid(장액)을 만들어 가슴막안 안쪽 표면을 덮는다.
+. 장액은 윤활제 역할을 하여, 호흡하는 동안 가슴막 표면이 최소한의 마찰로 서로 미끄러지게 한다.
+. 장액은 가슴막 사이에 장력을 생성 ; chest wall이 확장하면서 벽쪽가슴막을 함께 잡아당기면 장액이 장력을 만들어 내장쪽가슴막도 함께 끌어당긴다.
+Figure 25.10 Pleural Membranes 가슴막.
+허파와 관련된 serous membranes(장막)을 pleura[가슴막(흉막)]이라고 한다.
+parietal pleura(벽쪽가슴막)은 thoracic cavity(가슴안(흉강)]의 안쪽 면을 덮고, visceral pleura(내장쪽가슴막)은 허파의 바깥 표면을 덮는다.
+이 두 층 사이의 얇은 공간을 pleural cavity [가슴막안(흉막강)]이라고 한다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Clinical view 임상적 관점
+Pneumothorax 기흉
+- pneuma = air 공기
+- parietal & visceral pleura 사이 공간인 pleural cavity에 자유 공기가 들어간 상태.
+- 기흉은 두 가지 방식으로 생길 수 있다.
+. 칼에 찔리거나 총상처럼 흉부 관통 손상으로 외부에서 공기가 들어오거나,
+. 부러진 갈비뼈(늑골)가 허파 표면을 찢는 경우처럼 내부에서 공기가 유입될 수 있다.
+- 가슴막 공간에 자유 공기가 있으면 때로 영향을 받은 허파 전체나 그 일부가 쭈그러들기도 하는 atelectasis(무기폐; ateles = incomplete, ektasis = extension 확장) 발생.
+- 허파(또는 허파의 일부)는 가슴막 공간에서 공기가 제거될 때까지 허탈된 상태로 남는다.
+- 기흉이 작으면 공기는 며칠 안에 자연히 빠져나간다.
+- 큰 기흉은 응급 상황으로, 가슴막 공간에 관을 삽입하여 자유 공기를 빨아내야 한다.
+- 공기를 제거한 뒤에는 공기가 가슴막 공간으로 다시 들어가지 않도록 삽입 부위에 airtight bandage를 붙인다.
+- 특히 위험한 상태는 tension pneumothorax(긴장기흉)으로, 가슴이나 허파에 구멍이 생겨 구멍으로 공기가 들어가 one-way valve처럼 작용하는 상태
+. 환자가 숨쉬려고 애쓸수록 공기는 상처를 통해 안으로 빨려 들어오지만 빠져나가지 못한다.
+. 가슴막 공간의 공기 압력이 커져 허파의 무기폐(허탈)를 일으키고, 결국 심장과 세로칸 구조물을 밀어낸다.
+. 그러면 양쪽 허파가 모두 압박되고, 긴장기흉을 즉시 치료하지 않으면 호흡곤란과 사망에 이르게 된다.
+- 가슴막 공간에는 액체도 고일 수 있다.
+. Hemothorax(혈액가슴, 혈흉) : 찢어진 동맥이나, 수술·심부전·특정 종양으로 인해 혈관에서 새는 혈액이 고인 것
+. Hydrothorax(물가슴증, 수흉증) : 가슴막안에 장액이 고인 것
+. Empyema(고름집, 농흉 ; en = in, pyon = pus 고름) : 폐렴에서 일어나는 것처럼 고름이 고인 것
+Gross Anatomy of Lungs 허파의 육안해부
+. 허파는 한 쌍의 스펀지 같은 주요 호흡 기관.
+. 각 허파는 원뿔 모양.
+. 넓고 오목한 base(허파바닥)은 아래쪽에서 근육성 가로막(횡격막) 위에 놓여 있고,
+비교적 뭉툭한 위쪽 부분인 apex(허파꼭대기), 또는 cupola( 둥근지붕, 돔)는
+clavicle(빗장뼈)보다 약간 위쪽 및 뒤쪽 지점까지 위로 돌출됨.
+(그림 25.11).
+. 양쪽 허파는 앞쪽, 가쪽, 뒤쪽으로 thoracic wall(가슴벽)과 접하며, rib cage[갈비우리(흉곽)]에 의해 지지된다.
+정중선 쪽에서 허파는 mediastinum[세로칸(종격)]에 의해 서로 분리된다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Figure 25.11 Gross anatomy of lungs 허파의 육안해부학
+허파는 lobe(엽)로 구성되어 있으며, 엽은 뚜렷한 틈새인 Fissure에 의해 분리된다.
+(a) 오른허파의 세 엽과 왼허파의 두 엽을 보여주는 가쪽 모습.
+(b) 각 허파의 hilum(허파문)을 보여주는 안쪽 모습으로 pulmonary vessel과 bronchi가 이 곳을 통해 들어가고 나가는 곳이다.
+Gross Anatomy of Lungs 허파의 육안해부
+. costal surface(갈비면) of lung : 가슴벽과 맞닿는 비교적 넓고 둥근 면.
+. mediastinal surface(세로칸면) of lung : 안쪽(세로칸 쪽)을 향하며 약간 오목하다.
+이 면에는 수직으로 움푹 들어간 hilum[허파문(폐문)]이 있음
+- 주기관지(일차기관지), 허파 혈관, 림프관 및 신경이 이곳을 지나감.
+허파문을 지나는 모든 구조물을 통틀어 root(허파뿌리) of lung라고 함.
+. 오른허파와 왼허파에는 몇 가지 뚜렷한 구조적 차이가 있다.
+- 심장이 thoracic cavity의 왼쪽으로 치우쳐 돌출되어 있기 때문에, 왼허파는 오른허파보다 약간 작다.
+왼허파에는 심장에 의해 형성된 안쪽 면의 움푹한 자국인 cardiac impression(심장자국)이 있다.
+왼허파에는 또한 cardiac notch(심장패임)라는 앞쪽의 함몰 부위가 있다.
+descending thoracic aorta(내림가슴대동맥) 왼허파의 안쪽 면에 고랑 모양의 자국을 만든다.
+Gross Anatomy of Lungs 허파의 육안해부
+. 오른허파는 두 개의 fissure(틈새)에 의해 superior (upper), middle & inferior (lower) lobes/위엽, 중간엽, 아래엽으로 나뉨.
+. horizontal fissure(수평틈새)는 위엽과 중간엽을 나누고, oblique fissure(빗틈새)는 중간엽과 아래엽을 나눔.
+. 왼허파에는 위엽과 아래엽 두 개의 엽만 있으며, 이 둘은 빗틈새로 나뉨.
+. Lingula of left lung(왼허파혀)는 위엽에 위치하는데, 오른허파의 middle lobe와 상동 구조.
+. 왼허파와 오른허파는 bronchopulmonary segments(허파구역,기관지허파구역)으로 나눌 수 있음.
+- 오른허파에는 10개, 왼허파에는 보통 8~10개(그림 25.12)
+- 왼허파의 기관지허파구역 수가 다른 것은 일부 해부학자들이 왼허파의 몇몇 기관지허파구역을 합쳐 하나로 병합했기 때문.
+- 각 기관지허파구역에는 고유한 segmental bronchus(구역기관지)와 pulmonary artery & vein(허파동•정맥)의 가지가 분포.
+- 각 구역은 결합조직으로 둘러싸여 있어 구역끼리 서로 분리되며, 각 기관지허파구역이 독립된 단위가 되게 함.
+- 따라서 허파의 일부에 질병이 생기면 외과의사는 병든 기관지허파구역 전체를 제거할 수 있고, 남은 건강한 기관지허파구역은 이전처럼 계속 기능함.
+Figure 25.12 Bronchopulmonary segments(허파구역,기관지허파구역) of Lungs
+각 segmental bronchus(구역기관지)가 분포하는 각 허파의 부분(서로 다른 색으로 표시)이 하나의 Bronchopulmonary segment이다.
+(medial basal bronchopulmonary segment(안쪽바닥 기관지허파구역)은 이 방향에서는 보이지 않는다.)
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Blood Supply to & from Lungs 허파로 들어가고 나오는 혈액 공급
+. pulmonary circulation(허파순환)과 bronchial circulation(기관지순환) 모두가 허파에 혈액을 공급한다.
+. pulmonary circulation(허파순환)은 허파의 가스 교환 표면으로 혈액을 운반하여 부족해진 산소를 보충하고 과도한 이산화탄소를 제거한다.
+- 산소가 부족한 혈액(탈산소화 혈액)은 오른심실에서 허파동맥줄기를 통해 허파로 들어가는 허파동맥으로 펌프됨
+- 그 후 이 혈관들이 계속 갈라져 모든 허파꽈리를 둘러싸는 pulmonary capillaries(허파모세혈관)으로 이어진다.
+- 이 모세혈관으로 들어간 deoxygenated blood는 일련의 pulmonary venules & veins(허파세정맥과 허파정맥)을 거쳐 왼심방으로 돌아가기 전에 oxygenated 됨.
+Blood Supply to & from Lungs
+. bronchial circulation(기관지순환)은 systemic circulation(온몸순환, 전신순환)의 한 부분이다.
+- 기관지순환은 허파의 기관지와 세기관지에 혈액을 공급하는 미세한 bronchial arteries & veins(기관지동맥과 기관지정맥)으로 이루어진다.
+- 이 부분의 circulatory system은 pulmonary system보다 훨씬 작은데, 대부분의 미세한 respiratory structures인 alveoli & alveolar ducts는 들이마신 공기와 직접 respiratory gases(호흡 가스)를 교환하기 때문이다.
+- 3~4개의 작은 bronchial arteries(기관지동맥)이 descending thoracic aorta(내림가슴대동맥)의 앞벽에서 갈라져 나와 나뉘면서 모세혈관층을 이루어 기관지나무의 구조에 혈액을 공급한다.
+- 점점 더 커지는 bronchial veins(기관지정맥)이 정맥혈을 모아 azygos & hemiazygos(u)s system(홀정맥계와 반홀정맥)계통으로 배출된다.
+Lymphatic Drainage 림프 배출
+. 림프절과 림프관은 허파의 결합조직 안과 기관지 및 가슴막 주변에 위치한다(그림 25.13).
+. 림프절은 pseudostratified ciliated columnar epithelium(거짓중층섬모원주상피)에 의해 걸러지지 않은 탄소, 먼지 입자, 오염물질을 모은다.
+. 허파의 림프는 먼저 허파 안의 pulmonary lymph nodes(허파림프절)로 간다.
+. 림프관은 이 림프절에서 나와 허파문에 있는 bronchopulmonary lymph nodes(기관지허파림프절)로 림프를 운반한다.
+. 이 림프관은 먼저 tracheobronchial lymph nodes(기관기관지림프절)로 들어간 다음,
+left & right bronchomediastinal trunks(왼쪽과 오른쪽 기관지세로칸림프줄기)로 들어간다
+. right bronchomediastinal trunk(오른기관지세로칸림프줄기)는 right lymphatic duct(오른림프관)로 배출되고, left bronchomediastinal trunk(왼기관지세로칸림프줄기)는 thoracic duct(가슴림프관)로 배출된다.
+Figure 25.13 Lung Lymphatic Drainage 허파의 림프 배출.
+Lymph vessels은 lymph를 pulmonary, bronchopulmonary, & tracheobronchial lymph nodes로 운반한다.
+-> Lymph는 bronchomediastinal trunks를 통해 right lymphatic duct 또는 thoracic duct로 배출된다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+What do you think ?
+흡연자와 비흡연자 모두에서 허파의 림프절은 시간이 지나면서 검고 어둡게 변한다.
+허파 림프절들이 검게 변하는 이유는 무엇일까요?
+WHAT DID YOU LEARN?
+왼허파와 오른허파의 lateral views(가쪽 모습)과 medial views(안쪽 모습)을 그려보세요.
+각 허파의 엽, 틈새, 허파문을 표시하세요.
+Clinical view 임상적 관점
+Pneumonia 폐렴
+- 허파의 alveoli의 infection
+- Common causative agents : viruses & bacteria, sometimes fungi
+- 감염은 허파 전체에 미칠 수도 있고, 한 엽에만 국한될 수도 있다.
+- 폐렴이 생기면 tissue swelling과 허파꽈리에 fluid & leukocytes가 축적되어 가스 교환 능력이 크게 떨어진다.
+- 폐렴은 대개 respiratory droplets(호흡기 비말; 침방울)로 전파되는 전염성 질환
+- Symptoms : cough, fever, rapid breathing.
+기관지에서 sputum(가래; 점액과 기타 물질)이 만들어져 배출되며,
+가래는 rust- or green-tinged(녹슨 색이나 녹색)을 띨 수 있다.
+- 폐렴의 진단은 증상과 가슴 X선 사진에서 보이는 특징적인 변화에 따라 달라진다.
+- sputum culture는 특정 원인 미생물을 확인하는 데 도움이 된다.
+- 치료에는 항생제, 호흡 보조, 증상을 완화하는 약물이 포함될 수 있다.
+- chronic bronchitis(만성 기관지염) 또는 emphysema(폐기종) 같은 허파 질환을 함께 가진 중증 폐렴 환자는 산소 보충이 필요할 수 있다.
+왼허파 아래엽에 폐렴이 있는 환자의 가슴 X선 사진. 정상 허파는 해면 같은 구조가 치밀하지 않기 때문에 X선 사진에서 더 어둡게 보인다.
+이와 달리 폐렴에 걸린 허파 부분은 액체와 세포가 축적되어 X선 사진에서 하얗거나 불투명하게 보인다(화살표). Anthony Ricci/Shutterstock
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Blood culture혈액 배양에서 자란 streptococcus pneumoniae폐렴사슬알균(폐렴구균)(파란 화살표)의 현미경 사진. 이 세균은 세균성 폐렴의 흔한 원인이다. Centers for Disease Control and Prevention (CDC)
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+5. Innervation of Respiratory System 호흡계통의 신경분포
+Learning Objective :
+. 호흡을 조절하는 autonomic nervous system(자율신경계통)의 구성 요소를 설명한다.
+. 호흡계통은 somatic & autonomic motor nerves 모두의 지배를 받음.
+. Cerebral cortex의 중추는
+pons와 medulla oblongata의 respiratory centers(호흡중추)와
+호흡근을 조절하는 motor neurons에 영향을 미칠 수 있다.
+. 의식적인 조절은 주로 CN X (vagus)에서 나오는 somatic motor innervation을 통해 이루어지며, 인두와 후두의 근육을 움직인다
+. Phrenic nerve(가로막신경) - diaphragm(가로막)에 분포
+. Larynx, trachea, bronchial tree & lungs – ANS 지배 받음
+. 심장에 분포하는 자율신경은 이 호흡 구조물에도 가지를 낸다.
+. Vagus n.(미주신경)는 후두에 분포하는 주된 신경이다.
+후두로 가는 미주신경 가지 중 하나가 손상되면 목소리가 단조로워지거나 영구적으로 쉰 목소리가 될 수 있다.
+. 허파로 가는 Sympathetic innervation : 척수의 T1–T5 (or occasionally T2–T5) segments에서 시작.
+. 이 preganglionic fibers는 sympathetic trunk로 들어가 ganglionic neurons와 연접 형성.
+. postganglionic sympathetic fibers (called cardiac nerves)는 심장과 허파 모두에 분포한다.
+. 교감신경분포의 주된 기능은 bronchioles(세기관지)를 열거나 확장시키는 것(bronchodilation ;기관지확장)이다.
+. 허파로 가는 부교감신경분포는 왼쪽과 오른쪽 vagus n. (CN X)에서 온다.
+. 부교감신경분포의 주된 기능은 bronchioles의 직경을 줄이는 것(bronchoconstriction ; 기관지수축)이다.
+. 교감신경과 부교감신경의 축삭은 함께 pulmonary plexus(허파신경얼기)를 형성
+: main bronchi를 둘러싸고 hilum에서 허파로 들어가는 그물 모양의 축삭 망이다.
+. bronchial tree 주변의 smooth muscle의 ‘stretch’에 관한 감각 정보는 대개 vagus n.를 통해 brain stem으로 전달된 다음, 외부 호흡과 관련된 중추 및 coughing & sneezing과 관련된 다른 반사 중추로 전달된다.
+What do you think ?
+Asthma inhaler(천식 흡입기)가 bronchoconstriction(기관지수축)을 완화해 줄 때, 이는 교감신경 자극을 흉내 내는 것인가, 부교감신경 자극을 흉내 내는 것인가?
+Ventilation Control by Respiratory Centers of Brain 뇌의 호흡중추에 의한 환기 조절
+. 호흡 가스를 전달하고 제거하는 불수의적이고 규칙적인 활동은 brainstem에서 조절된다(그림 25.16).
+. 호흡을 조절하는 중추는 숨뇌와 다리뇌 전체에 걸쳐 reticular formation(그물체, 망상체)에 위치한다.
+. 호흡에 관여하는 skeletal muscles은 뇌줄기 안의 신경핵들에 의해 조정된다.
+. 이 신경핵들은 구체적으로 medulla oblongata의 medullary respiratory center(숨뇌호흡중추)와 pons 안의 pontine respiratory center(다리뇌호흡중추); pneumotaxic center(호흡조절중추)라고도 함
+이 두 중추를 통틀어 respiratory center(호흡중추)라고 한다.
+. 숨뇌호흡중추에는 두 개의 뚜렷한 신경핵 무리가 있다.
+- ventral respiratory group (VRG)는 숨뇌의 ventrolateral region에 위치하며,
+들숨과 날숨을 모두 조절하는 신경세포를 포함한다.
+- dorsal respiratory group (DRG)는 VRG의 뒤쪽, 숨뇌의 dorsomedial region에 위치하며, DRG는 자신이 받은 입력을 VRG로 전달한다.
+- VRG는 들숨과 날숨을 위한 신경 자극을 시작한다.
+이전에 생리학자들은 DRG가 이 활동을 조절한다고 생각했다.
+upper motor neurons의 축삭은 VRG에서 척수로 뻗어 있다.
+lower motor neurons의 축삭은 척수에서 뻗어 나와, 가로막에 분포하는 phrenic nerves(가로막신경)와 intercostal muscles(갈비사이근)에 분포하는 intercostal nerves(갈비사이신경)을 모두 형성한다.
+. pontine respiratory center(다리뇌호흡중추)는 다리뇌 안에 위치하며 숨뇌 신경핵의 활동을 조절한다.
+. 특히, 이 중추는 VRG로 자극을 보내 들숨과 날숨 사이의 부드러운 전환을 가능하게 하는 것으로 보인다.
+이 부위가 손상되면 불규칙한 호흡이 나타난다.
+. 예를 들어, 2초 동안 숨을 들이쉬고 이어서 3초 동안 숨을 내쉬는 호흡 리듬은 평균 호흡수가 1분에 12회가 된다.
+quiet breathing(조용한 호흡)의 평균 호흡수 범위는 일반적으로 1분에 12~15회이며,
+이 호흡수를 eupnea(정상호흡)라고 한다.
+그림 25.16 Respiratory Centers 호흡중추
+Pontine & medullary respiratory centers는 호흡에 필요한 skeletal muscles 수축을 조절한다.
+Medullary respiratory center는 VRG(배쪽호흡무리)와 DRG(등쪽호흡무리)로 이루어진다.
+DRG는 여러 곳에서 감각 입력을 받아 이 정보를 VRG로 전달한다. 그런 다음 VRG는 척수를 통해 respiratory m.(호흡근)으로 motor impulses를 전달한다
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+WHAT DID YOU LEARN?
+. 허파로 가는 sympathetic innervation의 주요 기능은 무엇인가요?
+. 뇌의 respiratory centers(호흡중추)에서 DRG와 VRG의 작용을 비교하세요.
+Clinical View 임상적 관점
+Asthma 천식
+. 천식은 다음을 특징으로 하는 만성질환이다
+- bronchoconstriction and wheezing(쌕쌕거림), coughing, shortness of breath(호흡곤란, 숨참), excess pulmonary mucus
+. 젊은이들 사이에서 천식의 발병률 증가하고 있다
+- 특히 공기 중 산업 오염물질과 담배 연기가 많은 도시 지역에 사는 사람들에서 증가하고 있다.
+- 대부분의 경우, 환자는 꽃가루, 연기, 곰팡이 포자, 집먼지 진드기, 미세 입자 같은 공기 중 물질에 대한 민감성을 보임.
+이 유발 물질에 다시 노출되면 기관지와 세기관지에서 국소 면역 반응이 일어나,
+기관지수축, submucosa의 부종, 점액 생성 증가 초래.
+. 발작은 대개 한두 시간 지속된다. 유발 물질에 계속 노출되면 천식 발작의 정도와 빈도가 증가한다.
+결국 기관지와 세기관지의 벽이 영구적으로 두꺼워져, 만성적이고 지속적인 기도 협착과 호흡곤란이 생길 수 있다.
+심한 천식 발작 중 기도가 극도로 좁아지면 사망에 이를 수 있다.
+. 오늘날 천식의 주요 치료법은 염증 반응을 줄이기 위해 inhaled steroids (cortisone-related compounds)을 투여하고, 여기에 기관지수축을 완화하는 bronchodilators(기관지확장제)를 병용하는 것이다.
+심한 경우에는 경구 스테로이드가 알레르기성 과민 반응을 조절하고 염증을 줄일 수 있다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Individuals suffering from asthma may need to use inhaled medications to dilate their constricted bronchioles.
+천식 환자는 좁아진 세기관지를 확장하기 위해 흡입약물을 사용해야 할 수 있다.
+sirtravelalot/Shutterstock Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+6. Aging and Respiratory System 노화와 호흡계통
+Learning Objective
+: 나이에 따른 호흡계통의 변화를 나열하고 설명한다.
+. 호흡계통은 몇 가지 구조적 변화로 인해 나이가 들면서 효율이 떨어진다.
+- 첫째, 노화로 허파와 thoracic cavity wall의 elastic connective tissue(탄력결합조직)이 줄어든다.
+이렇게 탄력성이 줄면 매 호흡마다 교환할 수 있는 가스의 양이 줄어, ventilation rate(환기율)가 감소한다.
+또한 emphysema(폐기종) 같은 질환은 허파꽈리의 소실이나 허파꽈리 기능의 감소를 일으킬 수 있다.
+그 결과 가스 교환 능력이 줄어들어, 운동시 노인은 ‘숨참’을 느낄 수 있다.
+- 마지막으로, 나이가 들면서 탄소, 먼지, 오염 물질이 림프절과 허파에 점차 쌓인다.
+규칙적으로 담배까지 피우면, 세포 안에 탄소 입자가 침착되기 때문에 허파 전체가 훨씬 더 어둡고 검게 변한다.
+. 두 가지 별개의 질환인 emphysema(폐기종)와 chronic bronchitis(만성 기관지염)은 함께 더 일반적인 질병 분류인 chronic obstructive pulmonary disease[COPD(만성 폐쇄성 폐질환)]을 이룬다.
+COPD는 염증으로 생긴 허파의 구조적 이상이 특징이다.
+그 결과 발생한 공기 흐름의 폐쇄 때문에 환자는 숨을 내쉬기가 어려워진다.
+COPD는 흔히 흡연에 의해 발생한다.
+WHAT DID YOU LEARN?
+. 노화가 respiratory system에 영향을 미치는 몇 가지 방법은 무엇인가요?
+7. Development of Respiratory System 호흡계통의 발생
+Learning Objective
+: 배아와 태아에서 호흡계통이 어떻게 형성되는지 설명한다.
+. 발생 4주 초에 발생 중인 인두에서 배쪽으로 돌출물이 뻗어 나온다.
+이 endodermal outgrowth를 respiratory diverticulum(호흡곁주머니; byroad 옆길, 샛길) 또는 lung bud(허파싹)라고 하며, 처음에는 인두와 연결되어 있다(그림 25.17a).
+. 4주 말이 되면, 인두와 respiratory diverticulum 사이에 septum(사이막)이 생겨 이 둘을 두 개의 분리된 관으로 나눔.
+내배엽에서 형성된 respiratory diverticulum은 복잡하게 가지를 쳐서 respiratory tree를 형성함.
+respiratory diverticulum을 둘러싸는 것은 중배엽이며, 중배엽은 나중에 각 허파의 혈관, 근육, 연골로 분화한다.
+. respiratory diverticulum은 아래쪽으로 자라 장차 trachea(기관)이 될 부분을 형성한다.
+4주 말에 respiratory diverticulum은 left & right primary bronchial bud(왼쪽과 오른쪽 일차기관지싹)로 분지됨.
+각 싹은 각각 left & right main bronchi(왼주기관지와 오른주기관지)의 원기를 형성함.
+자라나는 pulmonary arteries & veins의 가지가 이 발생 중인 기관지싹과 함께 주행한다.
+발생 5주가 되면 primary bronchial buds(일차기관지싹)은 secondary bronchial buds(이차기관지싹)로 분지됨.
+(그림 25.17b)
+. secondary bronchial buds(이차기관지싹)은 각 허파의 lobar bronchi(엽기관지)를 형성함.
+- left primary bronchial bud(왼일차기관지싹)은 두 개의 secondary bronchial buds(이차기관지싹)으로 갈라짐.
+(왼허파에는 두 개의 엽기관지가 있기 때문),
+- right primary bronchial bud(오른일차기관지싹)은 세 개의 secondary bronchial buds(이차기관지싹)으로 갈라짐.
+(오른허파의 세 개의 엽기관지를 위해).
+. 그 다음 몇 주 동안 secondary bronchial buds(이차기관지싹)은 더 분지됨.
+. 발생 6주에는 segmental bronchi(구역기관지)와 bronchopulmonary segments(기관지허파구역) 원기가 발생 (그림 25.17c).
+. 6주부터 16주까지 respiratory tree는 더 작은 가지를 형성하여
+마침내 terminal bronchioles(종말세기관지)가 형성됨.
+따라서 발생 16주까지 respiratory system의 conducting portion(전도부분)이 발생한다.
+. 16~28주에는 terminal bronchioles(종말세기관지)에서 respiratory bronchioles(호흡세기관지)가 분지되고 발생.
+. 발생 28주부터 출생까지는 primitive alveoli [원시허파꽈리(terminal sacs, 종말주머니라고도 함)]가 더 풍부하게 많이 발생한다.
+이 원시허파꽈리는 상피 내벽이 두꺼우며, 허파꽈리가 기능하려면 이 상피가 얇아져 simple squamous epithelium (단층편평상피)이 되어야 한다.
+이 상피가 호흡에 충분할 정도로 얇아지는 것은 28주 이후이다.
+또한 약 28주가 되면 alveolar type II cells (II형 허파꽈리세포)가 pulmonary surfactant(허파표면활성물질)을 분비하기 시작하며, 이 물질은 허파꽈리를 열린 상태로 유지하는 것을 돕고, 부풀기 쉽게 해준다.
+표면활성물질이 충분하지 않으면 날숨 시 허파꽈리가 허탈되어(찌그러져) 다시 부풀리기 어려워진다.
+미숙아는 표면활성물질 생성이 부족하여 때때로 호흡곤란을 겪는다.
+. 출생 전에는 태아 혈액과 모체 혈액 사이의 가스 교환이 태반에서 일어나므로 호흡계통은 기능하지 않는다.
+태아의 허파와 pulmonary vessels은 허탈되어 있으므로, 대부분의 혈액은 허파를 우회하여 태아의 systemic circulation(온몸순환)으로 보내진다.
+출생 시 external intercostal muscles(바깥갈비사이근)과 diaphragm(가로막)의 첫 수축으로 허파에 공기가 채워짐.
+(thoracic cavity의 압력 변화가 pulmonary circulation(허파순환)의 시작을 유도함.)
+혈액은 허파로 보내져 그곳에서 가스 교환이 일어나며, 신생아는 호흡 가스 교환을 (어머니의 태반 대신) 자신의 허파에 의존하게 된다.
+. 태어난 뒤에도 허파는 계속 추가로 primitive alveoli(원시허파꽈리)를 만든다.
+연구에 따르면 허파꽈리는 약 8세가 될 때까지 계속 발생하며, 이때가 되면 각 허파에 약 3억~4억 개의 허파꽈리가 있다.
+. 표 25.3은 호흡계통 발생 과정을 요약하였다.
+그림 25.17 Development of Respiratory System 호흡계통의 발생.
+호흡계통은 4주부터 발생 중인 인두에서 돌출물(respiratory diverticulum; 호흡곁주머니)로 형성된다.
+(a) Primary bronchial buds(일차기관지싹)은 4주 후반에 나타난다.
+(b) Secondary bronchial buds(이차기관지싹)은 5주 동안 main bronchi(주기관지)에서 갈라져 나와 주변 중배엽으로 자라 들어간다.
+(c) 6주가 되면 왼허파와 오른허파의 segmental bronchi(구역기관지)가 형성된다.
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+Table 25.3 Major Events of Respiratory System Development
+Week of Development/Age
+Respiratory System Structure Formed 형성되는 호흡계통 구조
+Early week 4
+Respiratory diverticulum forms
+Late week 4
+Primary bronchial buds form (each is the rudiment of the main bronchi)
+Week 5
+Lobar bronchial buds form
+Week 6
+Segmental bronchial buds form
+Week 6–week 16
+Successive branching of segmental bronchial buds forms smaller bronchi and bronchioles; eventually, terminal bronchioles form; conducting portion of respiratory system is complete
+호흡계통의 전도 부위가 완성됨
+Week 16–week 28
+Terminal bronchioles branch into respiratory bronchioles (24주경 in embryology)
+Week 28–birth
+Primitive alveoli form; pulmonary surfactant begins to be produced
+Birth–8 years (출생~8세)
+Alveoli continue to develop; eventually, adult number of alveoli (300–400 million per lung)
+is attained
+허파꽈리가 계속 발생함; 결국 성인의 허파꽈리 수(허파 하나당 3억~4억 개)에 도달함
+Maturation of lungs (4 stages) : pseudoglandular period-> canalicular period-> terminal sac period-> alveolar period
+1) Pseudoglandular period(5∼16주) 거짓샘기 : 16 주경에 gas exchange와 관련된 부분을 제외한 허파의 주요 부분이 형성.
+이 시기에 태어나면 생존 불가능
+2) Canalicular period(16∼26주) 세관기 혈관분포가 풍부
+발생 24주경 terminal bronchiole -> 2개 이상의 respiratory bronchioles->3-6개의 alveolar duct 형성
+이 시기 말기에 terminal sac(종말주머니; primitive alveoli, 원시폐포)가 형성 ; 호흡은 가능
+- 발생 20주 이전에 출생하는 미숙아는 생존하는 경우가 (드물다).
+- 발생 25주에 출생하는 미숙아는 생존 가능하지만 (다른 계통들이 성숙하지 않아 대부분 사망).
+3) Terminal sac period(26주∼출생) 종말주머니기: terminal sac의 상피가 더 얇아짐. 두 세포 분화 시작
+. type I alveolar cells (pneumocytes) 호흡상피세포 : 편평상피(squamous ep.)에 의해 lining, 혈액공기장벽(blood-air barrier)형성
+. type II alveolar cells (pneumocytes) 과립폐포세포(granular pneumocyte) : 편평상피 사이사이에 둥근 분비세포(cuboidal ep.)
+- pulmonary surfactant 분비 : 발생 20주 경에 생성이 시작되지만 극소량만이 존재.
+발생 24주에 type II cell에서 생성
+임신 말기에 증가, 특히 full-term의 2주 전에 생성 급격히 증가.
+∴ 수정 후 26-28주경에 태어난 몸무게 1000gm인 미숙아는 terminal sac 충분하고 surfactant가 존재하므로 생존 가능
+=> 미숙아의 생존에 가장 중요한 요소; 충분한 (pulmonary vasculature)과 (pulmonary surfactant)의 존재
+4) Alveolar period (late fetal period ∼ childhood 8세, 태아 나이 32주~8세) 허파꽈리(폐포)기
+. late fetal period에 respiration 가능 ; alveolocapillary membrane (respiratory membrane)이 가스교환 할 만큼 얇아짐
+. respiratory bronchiole & primitive alveoli의 수 증가에 의해 출생 후 허파 성장
+. full-term newborn infant ; 50 million primordial alveoli 5천만 개 (성인의 1/6), 8 세 ; 성인 수준 ; 300 million(3억 개) alveoli 존재
+Clinical View 임상적 관점
+Sudden Infant Death Syndrome (SIDS) 영아돌연사증후군
+. Sudden infant death syndrome(SIDS; 영아돌연사증후군)은 crib death(요람사)라고도 하며, 1세 미만 영아가 갑자기, 원인을 설명할 수 없이 사망하는 것이다.
+대부분의 SIDS 사망은 생후 2~4개월 영아에서 일어난다.
+SIDS 사망으로 집계되려면, 아이가 호흡 정지 외에는 뚜렷한 이유 없이 사망해야 한다.
+SIDS 사망은 사망 현장 조사, 가족력 검토, 아동의 부검을 통해 철저히 평가된다.
+. SIDS의 정확한 원인은 알려져 있지 않지만, 현재의 연구에 따르면 SIDS 아기들은 혈압, 호흡, 체온을 조절하고 유지하는 데 어려움이 있다. 이 세 요인 중 하나 이상과 결합된 어떤 형태의 스트레스가 SIDS 사망과 관련이 있는 것으로 보인다.
+현재는 엎드려 자는 아기가 바로 누워 자는 아기보다 SIDS 위험이 더 크다는 것이 알려져 있다.
+미국의 국가 안전 수면 캠페인(Safe to Sleep Campaign; 이전 명칭 - Back to Sleep Campaign)은 미국의 SIDS 사망자 수를 크게 줄였다.
+An infant should sleep on its back, and not the stomach,
+to reduce the risk of SIDS.
+영아는 SIDS 위험을 줄이기 위해 엎드려 자지 말고
+바로 누워서(등을 대고) 자야 한다.
+Lucy von Held/Blend Images/Getty Images
+Human Anatomy, 6th Ed., McKinley O'Loughlin, Pennefather-O'Brien., Mc Graw Hill
+26PF)지금부터 나오는 문제들은 학생들이 이 케이스를 기억했으면 해서
+비판적 사고력 개발 1 26Pま
+문제
+대학 강사인 정의는 지난 며칠동안 심한 감기에 걸렸습니다.
+정의는 스피치 수업을 하기 위해 나중에 자신이 한 말을 평가할 수 있도록 녹음하였습니다.
+녹음한 것을 확인하기 위해 다시 듣고 있을 때 그녀의 어린 딸이 “엄마, 엄마 목소리 같지 않아.
+엄마 목소리에 무슨 일이 있었어?”라고 묻습니다.
+정의의 감기는 목소리 변화와 어떤 관련이 있을까요?
+답안
+정의의 감기는 목소리 변화를 일으키는 데 몇 가지 영향을 미쳤을 것이다.
+Nasal cavity의 inflammation은 sound resonance에 사용할 수 있는 공간의 volume을 변화시킬 것이다.
+또한 감기로 인해 paranasal sinus에 mucus와 fluid가 축적되면, 발성 시 sound resonance를 변화시킨다.
+마지막으로 larynx의 inflammation은 vocal fold에 영향을 미쳐 쉰 소리가 나고 목소리가 낮고 거친, 걸걸한 소리가 나게 된다.
+비판적 사고력 개발 2 26Pま
+문제
+나의 가장 친한 친구 동제는 운동을 좋아하는 25세 청년으로 담배를 규칙적으로 피웁니다.
+동제는 늘 내게 "담배는 나에게 영향을 미치지 않아. 나는 여전히 달릴 수 있고, 좋아하는 운동을 할 수 있어. 담배가 위험하다는 말은 나에게 해당되지 않아."라고 말합니다.
+여러분은 동제의 말에 동의합니까?
+흡연의 위험성과 그가 나중에 겪을 수 있는 질병에 대해 그에게 무엇이라고 말해줄 수 있을까요?
+답안
+흡연은 항상 위험하다.
+Atherosclerosis의 위험과 심각성을 크게 증가시키며, lung, esophagus, stomach의 cancer발생에 직접적인 관련이 있다.
+가장 흔한 흡연관련 질환은 emphysema와 cancer이다.
+- Emphysema는 terminal bronchioles과 alveoli의 inflammation으로 인해 pulmonary elastic connective tissue의 광범위한 파괴와 함께 pulmonary gas exchange area가 비가역적으로 소실(irreversible loss)되는 질환이다. 적절한 exhalations날숨이 실패하고 이러한 허파 구조가 파괴되면 재생이 불가능하다.
+- 흡연은 모든 lung cancer 원인의 80~85%를 차지한다. 암세포가 다른 조직으로 퍼지는 metastasis가 질병 초기에 발생하여 수술적 치료가 어려울 수 있다. 폐 증상으로는 c
+hronic cough, 객혈, 과도한 폐 점액 생성, 폐 감염 가능성 증가 등이 있다. 어떤 사람의 경우, 폐암이 원격부위로 전이된 후에야 진단을 받는 경우도 있다.
+비판적 사고력 개발 3　26Pま
+문제
+해인이는 첫 아이를 임신중이며 조산위험이 있습니다.
+의사는 그녀에게 발생 28주 이후에 태어난 미숙아가 그 이전에 태어난 미숙아보다 생존 가능성이 더 높다고 말했습니다.
+만약 해인이가 당신에게 그 이유를 묻는다면 당신은 어떻게 설명해줄 것입니까?
+답안
+허파는 발생 전과정으로 보면 마지막에 완전히 발달이 이루어지는 장기에 속한다.
+조산으로 인한 즉각적인 위험은 허파가 아직 미성숙하기때문에 생기는 respiratory failure이다.
+호흡계통의 respiratory portion의 첫 부분인 respiratory bronchioles는 28주가 되어야 형성되며, 이 시기에 alveolar type II cells가 pulmonary surfactant를 생성하기 시작하는데 이는 허파꽈리를 열린 상태로 유지하고 inflation(팽창)을 촉진한다.
+따라서 임신 28주 이후에 태어난 아이들은 열린 상태를 유지할 수 있는 허파꽈리를 가지고 있을 가능성이 높기때문에 스스로 호흡할 수 있는 확률이 더 크다.
+26pf) 보통 24w를 기준으로 배우지만, 이 문제는 수정 24w가 아닌 임신 28w를 물어보기에 숫자가 일반적으로 아는 것 보다 큰 상황. 수정 기준으로는 26w 정도로 대략적으로 생각하면 된다.
+26PF)해인이는 교수님께서 8살때 되고 싶었던 이름...
+6문제 중 2문제 출제 예정 26王Pま
+문제 해설은 41-42페이지에 있습니다
+문제 1
+호흡계통과 소화계통에 공통으로 있으며, 음료 또는 공기가 이동할 수 있는 통로를 제공하는 부위는?
+1. nasopharynx
+2. trachea
+3. oropharynx
+4. glottis
+5. choanae
+문제 2
+다음 중 기관(trachea)를 잘 설명한 것은 무엇인가?
+1. 후두 위쪽에 위치한다
+2. 상부호흡기(상기도)의 구성 부위이다
+3. 비각질화된 중층편평상피로 되어 있다
+4. 복장뼈각(sternal angle) 수준에서 오른, 왼주기관지(main bronchi)로 갈라진다
+5. 기관근(trachealis muscle)은 기관 벽을 보강하고 단단함을 주어 기관이 항상 열린(개방)상태를 유지하게 한다
+6. 유리연골고리는 기침할 때 기관 지름을 줄여 공기의 빠른 배출을 촉진하고 기도의 이물질을 떼어 내는 것을 돕는다
+문제 3
+호흡계통의 전도부분에서 가장 작고 마지막 부분은 무엇인가?
+1. Nasopharynx
+2. Terminal bronchiole
+3. Respiratory bronchiole
+4. Alveolus
+5. Tertiary bronchi
+문제 4
+위콧길(sup. nasal meatus) 점막의 부종이 있는 환자는 코곁동굴(paranasal sinus)중 어느 것이 막혔을까요?
+1. 중간벌집(middle ethmoidal air cells)
+2. 위턱굴(maxillary sinus)
+3. 뒤벌집(post. ethmoidal air cells)
+4. 앞벌집(ant. ethmoidal air cells)
+5. 이마굴(frontal sinus)
+문제 5
+호흡계통의 전도부분(conducting portion)은 배아/태아 발생 몇 주에 완전히 형성되는가?
+1. 5~6주
+2. 6~16주
+3. 16~28주
+4. 28주~birth
+5. 25~28주
+문제 6
+허파꽈리(alveolus)를 덮는 상피 유형은 무엇인가?
+1. Simple squamous epithelium
+2. Simple cuboidal epithelium
+3. Pseudostratified ciliated columnar epithelium
+4. Nonkeratinized stratified squamous epithelium
+5. Simple ciliated columnar epithelium
+6문제 중 2문제 출제 예정 26王Pま
+문제 1
+호흡계통과 소화계통에 공통으로 있으며, 음료 또는 공기가 이동할 수 있는 통로를 제공하는 부위는?
+1. nasopharynx
+2. trachea
+3. oropharynx
+4. glottis
+5. choanae
+정답: 3
+Oropharynx는 공기와 음식물이 함께 지나는 통로입니다. Laryngopharynx도 공통 통로이지만 보기에 없습니다.
+- 1: 공기만 지나며, 삼킬 때 soft palate가 올라가 막습니다.
+- 2, 4: 기도이며, 삼킬 때 후두가 닫혀 음식물이 들어가지 않습니다.
+- 5: Nasal cavity와 nasopharynx를 잇는 공기 통로입니다.
+문제 2
+다음 중 기관(trachea)를 잘 설명한 것은 무엇인가?
+1. 후두 위쪽에 위치한다
+2. 상부호흡기(상기도)의 구성 부위이다
+3. 비각질화된 중층편평상피로 되어 있다
+4. 복장뼈각(sternal angle) 수준에서 오른, 왼주기관지(main bronchi)로 갈라진다
+5. 기관근(trachealis muscle)은 기관 벽을 보강하고 단단함을 주어 기관이 항상 열린(개방)상태를 유지하게 한다
+6. 유리연골고리는 기침할 때 기관 지름을 줄여 공기의 빠른 배출을 촉진하고 기도의 이물질을 떼어 내는 것을 돕는다
+정답: 4
+Sternal angle은 T4/5 추간판 높이이며 carina가 이 부근에 있습니다. 다만 숨을 들이쉬거나 서 있으면 더 내려갑니다.
+- 1: 후두 아래쪽(C6부터)에 있습니다.
+- 2: 하기도에 속합니다.
+- 3: 거짓중층섬모원주상피입니다.
+- 5, 6: 주어가 서로 바뀐 함정입니다. 열린 상태를 유지하는 것은 유리연골고리(C자형), 기침 때 지름을 줄이는 것은 기관근입니다.
+문제 3
+호흡계통의 전도부분에서 가장 작고 마지막 부분은 무엇인가?
+1. Nasopharynx
+2. Terminal bronchiole
+3. Respiratory bronchiole
+4. Alveolus
+5. Tertiary bronchi
+정답: 2
+Terminal bronchiole까지가 conducting portion입니다.
+- 1, 5: 전도부분이지만 마지막이 아닙니다.
+- 3: Respiratory portion의 첫 부분으로, 가장 헷갈리기 쉬운 보기입니다.
+- 4: Respiratory portion입니다.
+문제 4
+위콧길(sup. nasal meatus) 점막의 부종이 있는 환자는 코곁동굴(paranasal sinus)중 어느 것이 막혔을까요?
+1. 중간벌집(middle ethmoidal air cells)
+2. 위턱굴(maxillary sinus)
+3. 뒤벌집(post. ethmoidal air cells)
+4. 앞벌집(ant. ethmoidal air cells)
+5. 이마굴(frontal sinus)
+정답: 3
+개구부 배출되는 구조
+Superior meatus - Posterior ethmoidal cells
+Middle meatus - Frontal, maxillary, anterior·middle ethmoidal
+Inferior meatus Nasolacrimal duct
+Sphenoethmoidal recess Sphenoid sinus
+보기 1, 2, 4, 5는 모두 middle meatus로 열립니다.
+문제 5
+호흡계통의 전도부분(conducting portion)은 배아/태아 발생 몇 주에 완전히 형성되는가?
+1. 5~6주
+2. 6~16주
+3. 16~28주
+4. 28주~birth
+5. 25~28주
+정답: 2
+Pseudoglandular stage에 해당하며, 이 시기에 terminal bronchiole까지 만들어집니다. 가스교환 부위가 없어 이때 태어나면 생존할 수 없습니다.
+- 1: 폐싹과 초기 기관지가 생기는 시기입니다.
+- 3, 5: Respiratory bronchiole이 생기는 canalicular stage 전후입니다.
+- 4: Terminal sac과 alveoli가 발달하는 시기입니다.
+문제 6
+허파꽈리(alveolus)를 덮는 상피 유형은 무엇인가?
+1. Simple squamous epithelium
+2. Simple cuboidal epithelium
+3. Pseudostratified ciliated columnar epithelium
+4. Nonkeratinized stratified squamous epithelium
+5. Simple ciliated columnar epithelium
+정답: 1
+Type I pneumocyte가 표면적의 약 95%를 덮어 확산 거리를 줄입니다.
+- 2: Type II pneumocyte는 입방형이지만 표면적의 약 5%만 덮습니다. (다만 세포 수는 type II가 더 많습니다)
+- 3: Nasal cavity, trachea, 큰 bronchi의 상피입니다.
+- 4: Oropharynx, laryngopharynx, 진성대의 상피입니다.
+- 5: 큰 bronchiole의 상피입니다.
