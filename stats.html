@@ -9,7 +9,7 @@ html[data-theme=dark] ::selection{background:#34507F}
 #themebtn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:34px;padding:0;border:1px solid var(--line2);border-radius:8px;background:var(--cFFFFFF,#fff);color:var(--sub);cursor:pointer;flex:none}
 #themebtn:hover{background:var(--soft)}#themebtn svg{width:17px;height:17px}#themebtn .sun{display:none}html[data-theme=dark] #themebtn .sun{display:block}html[data-theme=dark] #themebtn .moon{display:none}
 @media(max-width:600px){#themebtn{width:32px;height:30px}}
-.gh #themebtn{margin-left:8px}.gh .acct[hidden]+#themebtn{margin-left:auto}
+.gh #themebtn{margin-left:-4px}.gh .acct[hidden]+#themebtn{margin-left:auto}
 html[data-theme=dark] .hero .acts a:not(.g){background:#E6E8ED;color:#16181D}
 :where(html[data-theme=dark]) :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select){background-color:#1D2027;color:var(--ink)}
 </style><script>(function(){var d=document.documentElement,k='theme',m=matchMedia('(prefers-color-scheme: dark)');function g(){try{return localStorage.getItem(k)}catch(e){}}
@@ -50,7 +50,7 @@ a.subj{font-weight:800;font-size:16px}a.subj:hover{color:var(--pri)}
 details.how{border:1px solid var(--line);border-radius:16px;padding:16px 22px;font-size:14px;color:var(--sub)}details.how summary{cursor:pointer;font-weight:800;font-size:16px;color:var(--ink)}
 .how h3{font-size:14.5px;color:var(--ink);margin:16px 0 4px}.how ul{margin:6px 0 2px;padding-left:20px}.how p{margin:14px 0 0}.how li{margin:6px 0;line-height:1.65}.how .b{font-size:11.5px;padding:1px 6px}
 .gh .acct{font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:13px;font-weight:600;color:var(--sub);border:1px solid var(--line2);border-radius:8px;padding:6px 12px;background:var(--cFFFFFF,#fff);white-space:nowrap;cursor:pointer}.gh .acct[hidden]{display:none}.gh .acct.on{color:var(--pri);border-color:var(--cBFD0F7,#BFD0F7);background:var(--pri-bg)}
-@media(max-width:600px){.gh .acct span{display:none}.gh .acct{padding:5px 8px}}
+@media(max-width:600px){.gh .acct span{display:none}.gh .acct{padding:5px 8px}.gh .acct:not([hidden])+#themebtn{margin-left:-8px}}
 
 .st{max-width:1100px}.st h1{font-size:22px;margin:0 0 2px;color:var(--ink)}.st h2{font-size:16px;margin:0 0 10px;color:var(--ink)}
 #out{display:flex;flex-direction:column;gap:16px}
