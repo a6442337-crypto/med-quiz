@@ -235,7 +235,9 @@ def build_subject(slug):
     if not cver and (R / slug / 'concepts.json').exists():
         (R / slug / 'concepts.json').unlink()
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
-    data = json.dumps({'meta': {k: v for k, v in meta.items() if k != 'notes'}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': sver, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    # 재시 일정은 시간표에서만 온다(state/timetable.json subjects.<slug>.retake) → 과목 페이지는 시간표 PR에서 함께 바뀐다
+    retake = (jload('state/timetable.json', {}).get('subjects', {}).get(slug) or {}).get('retake')
+    data = json.dumps({'meta': {**{k: v for k, v in meta.items() if k != 'notes'}, **({'retake': retake} if retake else {})}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': sver, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
@@ -291,7 +293,8 @@ def build_home():
     cfg = load_config()
     tt = jload('state/timetable.json', {}).get('subjects', {})
     subs = [{'slug': s['slug'], 'name': s['name'], 'start': tt.get(s['slug'], {}).get('start'),
-             'exam': tt.get(s['slug'], {}).get('exam'), 'auto': bool(s.get('auto'))}
+             'exam': tt.get(s['slug'], {}).get('exam'), 'auto': bool(s.get('auto')),
+             **({'retake': tt[s['slug']]['retake']} if tt.get(s['slug'], {}).get('retake') else {})}
             for s in cfg['subjects']]
     data = json.dumps({'subjects': subs, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}}, ensure_ascii=False).replace('</', '<\\/')
     sv = hashlib.sha1((R / 'src/sync.js').read_bytes() + (R / 'src/note.js').read_bytes()).hexdigest()[:8]

@@ -59,6 +59,9 @@ mkdir -p /tmp/work
      3. meta.json `notes`와 trends.json 문장 중 강의 수·강의 번호를 말하는 곳을 손으로 고치고 `updated`를 오늘로, build → validate → smoke → PR(제목 `<과목명> 강의 번호를 시간표 vNNN에 맞춤`, 본문에 대응표) → 3-12 머지. 리포트에 "강의 번호 변경 (날짜)" 절을 더한다. 예: 2026-12-11 근골격학(v281).
      4. 6단계 보고에 경고 줄과 대응을 적는다.
    - `버전 그대로:`이면 커밋하지 않는다.
+   - **재시 일정**(사용자 요청 2026-12-28): 시간표의 「순환기학 재시」처럼 과목 이름과 "재시"가 든 칸을 읽어 `subjects.<slug>.retake`{date, start, end}에 넣는다. 총괄평가 날짜(`exam`)는 그대로 두고, 홈 시험일 칸과 과목 페이지 D-day가 build 때 이 값으로 「재시 D-n」을 함께 보여 준다. 손으로 고치지 않는다.
+     - 제목(버전)이 같아도 재시 칸이 바뀌면 `버전 변경 기록:`이 나온다. 위와 같이 커밋하되, 같은 버전의 브랜치가 원격에 이미 있으니 이름에 날짜를 붙인다(`auto/timetable-<vNNN>-<MMDD>`).
+     - `⚠ 재시 칸이 새 시간표에 없음(전 일정을 그대로 둠)`이 나오면 사이트에는 전 일정이 남는다. 6단계 보고에 적어 사용자에게 확인받는다.
    - `⚠ config/subjects.yaml에 없는 접두어`가 나오면, 그 접두어가 새 과목이면 6단계 보고에 적는다(설정을 마음대로 추가하지 않는다).
 4. `git checkout main && git pull` 후 같은 parse 명령을 한 번 더 실행해 작업 트리에 최신 `state/timetable.json`을 둔다. 이 파일과 `logs/timetable.log`, `index.html`, `timetable.json`은 과목 PR에 넣지 않는다(커밋 전에 `git checkout -- state/timetable.json logs/timetable.log index.html timetable.json`).
 

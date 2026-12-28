@@ -19,6 +19,10 @@ OUT = R / 'state/timetable.json'
 LOG = R / 'logs/timetable.log'
 PERIODS = ['1', '2', '3', '4', '점심', '5', '6', '7', '8', '저녁']
 RED = 'FFFF0000'
+# 교시 시작·끝 시각(시트 B열과 같음). 재시 시각 표시에 쓴다
+CLOCK = {'1': ('09:00', '09:50'), '2': ('10:00', '10:50'), '3': ('11:00', '11:50'), '4': ('12:00', '12:50'), '점심': ('13:00', '14:00'),
+         '5': ('14:00', '14:50'), '6': ('15:00', '15:50'), '7': ('16:00', '16:50'), '8': ('17:00', '17:50'), '저녁': ('18:00', '19:00')}
+RETAKE_RE = re.compile(r'(?<!중)재시(?!술)')   # "순환기학 재시"·"재시험" (강의명 "중재시술"은 아님)
 sys.path.insert(0, str(R / 'tools'))
 from common import load_config, today_kst, strip_time  # noqa: E402
 
@@ -146,14 +150,42 @@ def parse_workbook(path):
     return lectures, exams, sorted(set(holidays)), weeks
 
 
+def retake_of(lectures, s):
+    """과목 재시 칸 "순환기학 재시" → {date, start, end}. 여러 칸이면 가장 이른 것."""
+    c = [l for l in lectures if l['term'] == s['term'] and not l['keys'] and RETAKE_RE.search(l['raw'])
+         and any(n in l['raw'] for n in s['exam_names'])]
+    if not c:
+        return None
+    l = min(c, key=lambda l: (l['date'], PERIODS.index(l['periods'][0])))
+    return {'date': l['date'], 'start': CLOCK[l['periods'][0]][0], 'end': CLOCK[l['periods'][-1]][1]}
+
+
+def keep_retakes(data, prev, cfg):
+    """전에 있던 재시 칸이 새 시트에서 사라지면 그대로 두고 경고한다(사용자가 확인해 준 일정, 2026-12-28).
+    시트는 공식 시간표를 자동으로 다시 옮겨 적으므로, 손으로 적은 "재시" 글자가 지워지거나 "순환기학"만 남을 수 있다.
+    아직 치르지 않은 재시만 해당하고, 날짜가 바뀐 재시(새 시트에 그 과목 재시 칸이 있음)는 새 시트를 따른다."""
+    for s in cfg['subjects']:
+        if retake_of(data['lectures'], s):
+            continue
+        for l in (prev or {}).get('lectures', []):
+            if retake_of([l], s) is None or l['date'] < data['fetched']:   # 이미 지난 재시는 남기지 않는다
+                continue
+            print(f"⚠ 재시 칸이 새 시간표에 없음(전 일정을 그대로 둠): {s['name']} {l['date']} {'·'.join(l['periods'])}교시")
+            data['lectures'] = [x for x in data['lectures']
+                                if not (x['date'] == l['date'] and x['title'] in s['exam_names'] and set(x['periods']) & set(l['periods']))]
+            data['lectures'].append(l)
+            if l['red']:
+                data['exams'].append({'term': l['term'], 'date': l['date'], 'text': re.sub(r'\s+', ' ', l['raw'])})
+
+
 def subjects_summary(data, cfg):
-    """과목별 시작일(그 과목 강의가 처음 나오는 날) · 마지막 강의일 · 시험일."""
+    """과목별 시작일(그 과목 강의가 처음 나오는 날) · 마지막 강의일 · 시험일 · 재시(있을 때만)."""
     res = {}
     for s in cfg['subjects']:
         ls = [l for l in data['lectures'] if l['term'] == s['term'] and not l['red']
               and any(k['prefix'] == s['prefix'] for k in l['keys'])]
         ex = [e for e in data['exams'] if e['term'] == s['term']
-              and any(n in e['text'] for n in s['exam_names'])]
+              and any(n in e['text'] for n in s['exam_names']) and not RETAKE_RE.search(e['text'])]
         res[s['slug']] = {
             'name': s['name'],
             'start': min((l['date'] for l in ls), default=None),
@@ -161,6 +193,9 @@ def subjects_summary(data, cfg):
             'exam': min((e['date'] for e in ex), default=None),
             'lectures': len({k['num'] for l in ls for k in l['keys'] if k['prefix'] == s['prefix']}),
         }
+        rt = retake_of(data['lectures'], s)
+        if rt:
+            res[s['slug']]['retake'] = rt
     return res
 
 
@@ -197,17 +232,25 @@ def main():
         data = {'title': a.title, 'version': int(m.group(1)) if m else None,
                 'fetched': a.today or today_kst().isoformat(),
                 'weeks': weeks, 'holidays': holidays, 'exams': exams, 'lectures': lectures}
-        data['subjects'] = subjects_summary(data, cfg)
         prev = json.loads(OUT.read_text()) if OUT.exists() else None
+        keep_retakes(data, prev, cfg)
+        data['subjects'] = subjects_summary(data, cfg)
+        # 제목(버전)은 그대로인데 재시 칸만 바뀌는 일이 있다(2026-12-28 v295) → 이때도 기록·커밋한다
+        rts = lambda d: {k: v['retake'] for k, v in (d or {}).get('subjects', {}).items() if v.get('retake')}
+        rt_changed = bool(prev) and rts(prev) != rts(data)
         OUT.parent.mkdir(exist_ok=True); LOG.parent.mkdir(exist_ok=True)
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1))
-        if not prev or prev.get('title') != data['title']:
+        if not prev or prev.get('title') != data['title'] or rt_changed:
             changes = []
             if prev:
                 for k, v in data['subjects'].items():
                     o = prev.get('subjects', {}).get(k)
                     if o and (o['start'], o['exam']) != (v['start'], v['exam']):
                         changes.append(f"{v['name']} 시작 {o['start']}→{v['start']} 시험 {o['exam']}→{v['exam']}")
+            if rt_changed:
+                f = lambda r: f"{r['date']} {r['start']}" if r else '없음'
+                a_, b_ = rts(prev), rts(data)
+                changes += [f"{data['subjects'][k]['name']} 재시 {f(a_.get(k))}→{f(b_.get(k))}" for k in data['subjects'] if a_.get(k) != b_.get(k)]
             # 강의 목록(번호 → 강의명·교수)이 바뀐 과목: 사이트 데이터의 강의 번호를 옮겨야 할 수 있다(2026-12-11 근골격학 v281)
             relist = []
             if prev:
@@ -236,7 +279,8 @@ def main():
     elif a.cmd == 'subjects':
         data = json.loads(OUT.read_text())
         for k, v in subjects_summary(data, cfg).items():
-            print(f"{k:9} {v['name']:12} 시작 {v['start']}  마지막강의 {v['last']}  시험 {v['exam']}  강의 {v['lectures']}개")
+            print(f"{k:9} {v['name']:12} 시작 {v['start']}  마지막강의 {v['last']}  시험 {v['exam']}  강의 {v['lectures']}개"
+                  + (f"  재시 {v['retake']['date']} {v['retake']['start']}" if v.get('retake') else ''))
     elif a.cmd == 'lectures':
         data = json.loads(OUT.read_text())
         for l in lectures_of(data, cfg, a.slug):
