@@ -24,7 +24,7 @@ CLOCK = {'1': ('09:00', '09:50'), '2': ('10:00', '10:50'), '3': ('11:00', '11:50
          '5': ('14:00', '14:50'), '6': ('15:00', '15:50'), '7': ('16:00', '16:50'), '8': ('17:00', '17:50'), '저녁': ('18:00', '19:00')}
 RETAKE_RE = re.compile(r'(?<!중)재시(?!술)')   # "순환기학 재시"·"재시험" (강의명 "중재시술"은 아님)
 sys.path.insert(0, str(R / 'tools'))
-from common import load_config, today_kst, strip_time  # noqa: E402
+from common import load_config, today_kst, strip_time, subject_keys, lecture_prof  # noqa: E402
 
 
 def is_red(cell):
@@ -182,8 +182,7 @@ def subjects_summary(data, cfg):
     """과목별 시작일(그 과목 강의가 처음 나오는 날) · 마지막 강의일 · 시험일 · 재시(있을 때만)."""
     res = {}
     for s in cfg['subjects']:
-        ls = [l for l in data['lectures'] if l['term'] == s['term'] and not l['red']
-              and any(k['prefix'] == s['prefix'] for k in l['keys'])]
+        ls = [l for l in data['lectures'] if subject_keys(l, s)]
         ex = [e for e in data['exams'] if e['term'] == s['term']
               and any(n in e['text'] for n in s['exam_names']) and not RETAKE_RE.search(e['text'])]
         res[s['slug']] = {
@@ -191,7 +190,7 @@ def subjects_summary(data, cfg):
             'start': min((l['date'] for l in ls), default=None),
             'last': max((l['date'] for l in ls), default=None),
             'exam': min((e['date'] for e in ex), default=None),
-            'lectures': len({k['num'] for l in ls for k in l['keys'] if k['prefix'] == s['prefix']}),
+            'lectures': len({k['num'] for l in ls for k in subject_keys(l, s)}),
         }
         rt = retake_of(data['lectures'], s)
         if rt:
@@ -203,11 +202,8 @@ def lectures_of(data, cfg, slug):
     s = next(x for x in cfg['subjects'] if x['slug'] == slug)
     out = {}
     for l in data['lectures']:
-        if l['term'] != s['term'] or l['red']:
-            continue
-        for k in l['keys']:
-            if k['prefix'] == s['prefix']:
-                out.setdefault(k['num'], {'num': k['num'], 'date': l['date'], 'title': strip_time(l['title']), 'prof': l['prof']})
+        for k in subject_keys(l, s):
+            out.setdefault(k['num'], {'num': k['num'], 'date': l['date'], 'title': strip_time(l['title']), 'prof': lecture_prof(l, k, s)})
     return [out[k] for k in sorted(out)]
 
 
