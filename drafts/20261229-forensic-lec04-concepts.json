@@ -1,0 +1,110 @@
+{
+  "id": "20261229-forensic-lec04-concepts",
+  "kind": "concepts",
+  "slug": "forensic",
+  "lec": 4,
+  "ids": [
+    "20-22",
+    "21-11",
+    "21-39",
+    "22-16",
+    "22-35",
+    "22-36",
+    "22-39",
+    "23-25",
+    "23-32",
+    "23-33",
+    "25-21",
+    "25-28"
+  ],
+  "links": [
+    {
+      "q": "20-22",
+      "r": [
+        "traffic-injury-interpretation#주사위손상"
+      ],
+      "why": "자동차 안전유리 파편으로 생기는 표재성 열창(주사위손상, dicing injury) 정의"
+    },
+    {
+      "q": "21-11",
+      "r": [
+        "traffic-injury-interpretation#자·타살 감별의 기준"
+      ],
+      "why": "자·타살 감별 기준 5가지와 생전·사후만 가르는 생활반응의 한계"
+    },
+    {
+      "q": "21-39",
+      "r": [
+        "traffic-injury-interpretation#보행자 손상을 정하는 인자"
+      ],
+      "why": "보행자 손상 양상을 결정하는 인자(차량 속도·충돌 부위 성상·브레이크·신체 크기)"
+    },
+    {
+      "q": "22-16",
+      "r": [
+        "injuries#총창의 자·타살 판단",
+        "injuries#사입구와 발사 거리"
+      ],
+      "why": "관자놀이 근접사 소견(박탈륜·화약입자·매부착)에 따른 자살 우선 고려 및 접사 성상형 파열과의 구별"
+    },
+    {
+      "q": "22-35",
+      "r": [
+        "traffic-injury-interpretation#주사위손상",
+        "traffic-injury-interpretation#충돌 형태와 치명성",
+        "traffic-injury-interpretation#보행자 손상의 단계"
+      ],
+      "why": "주사위손상(정답)과 오답 선지인 충돌 형태별 치명성·Messerer 골절(보행자 경·비골)"
+    },
+    {
+      "q": "22-36",
+      "r": [
+        "traffic-injury-interpretation#자·타살 감별의 기준"
+      ],
+      "why": "손상의 성상·부위·치명상 수·배열과 방향성·착의와의 관계 등 자·타살 감별 기준"
+    },
+    {
+      "q": "22-39",
+      "r": [
+        "traffic-injury-interpretation#생활반응의 예"
+      ],
+      "why": "출혈·화상·양수색전증 등 생활반응의 예와 생활반응이 아닌 양수흡인 구별"
+    },
+    {
+      "q": "23-25",
+      "r": [
+        "traffic-injury-interpretation#자살을 시사하는 소견"
+      ],
+      "why": "자살 시사 소견(치명상 한 곳·일정 방향·주저손상·접근 용이 부위)과 타살 의심 혼재 손상 구별"
+    },
+    {
+      "q": "23-32",
+      "r": [
+        "traffic-injury-interpretation#주사위손상"
+      ],
+      "why": "자동차 안전유리 파편으로 생기는 표재성 열상·절창(주사위손상, dicing injury) 용어"
+    },
+    {
+      "q": "23-33",
+      "r": [
+        "traffic-injury-interpretation#생활반응의 정의"
+      ],
+      "why": "외부 자극에 대한 생체의 병태생리학적 반응(생활반응) 정의"
+    },
+    {
+      "q": "25-21",
+      "r": [
+        "traffic-injury-interpretation#자살을 시사하는 소견"
+      ],
+      "why": "자살 시사 소견(단일 치명상·일정 방향·주저손상·접근 용이 부위)과 다양한 손상 혼재 구별"
+    },
+    {
+      "q": "25-28",
+      "r": [
+        "traffic-injury-interpretation#생활반응의 예"
+      ],
+      "why": "출혈·응혈·염증·색전증·기도 내 흡인 등 생활반응의 예와 연매 부착 구별"
+    }
+  ],
+  "none": []
+}
