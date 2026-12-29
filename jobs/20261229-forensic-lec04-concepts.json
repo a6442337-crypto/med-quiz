@@ -19,5 +19,7 @@
  ],
  "blind": true,
  "note": "시험 3: 이미 이어 둔 답과 견주는 시험. data/forensic/concepts.json과 forensic/concepts.json은 열지 말 것. 문항 자료는 'python3 tools/concepts.py sheet forensic --all'로 볼 것",
- "added": "2026-12-29T21:06+09:00"
+ "added": "2026-12-29T21:06+09:00",
+ "done": "2026-12-29T22:27+09:00",
+ "result": "시험: 12문항 모두 핵심 행이 기존 연결과 같음, 틀린 연결 0. 보조 행은 덜 이음. 사이트에는 반영하지 않음"
 }
