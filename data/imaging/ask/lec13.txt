@@ -1,0 +1,788 @@
+Ⅰ. 분자진단을 위한 생물정보학
+1. 유전진단 과정에 필요한 생물정보학 도구
+Ⅱ. 분자진단: 유전 질환
+1. 단일유전자질환의 분자진단
+2. 복합유전질환의 분자진단
+3. Cancer genetics
+4. 개인 식별에서 분자진단의 이용
+Ⅲ. 기출문제
+유전 및 분자진단 (Genetic and Molecular Diagnosis)
+구성
+• 분자진단 “기본”
+• 분자진단 “생물정보학”
+• 분자진단 “유전질환”
+• 분자진단 “종양”
+• 분자진단 “개인의 다양성”
+▶ 유전학이란?
+transcription
+translation
+형질이 사람의 특징을 나타내게 됨
+Change
+Genetics = 선천적으로 유전되는 것들을 과학적으로 연구하는 학문
+↳ DNA 변화가 어떻게 phenotype 변화에 영향을 주는가에 대한 연관성을 연구하는 학문
+▶유전체, 염기변이, 유전자
+① 유전체(Genome) = 인간 세포 내의 전체 DNA(haploid) - 약 30억 bp(base pair)
+↳Human genome project: 2003년도에 완성
+Genome analysis: NGS(Next Generation Sequencing)을 이용해 Genome sequencing하고 있음
+② 인간 유전체의 염기변이 : 0.1% 미만 (1/1000)-사람마다 바뀔 수 있는 범위에 한계가 있음
+pf) SNP라고 설명되는 염기 변이가 0.1%이다.
+25초) 염기 변이의 대부분이 SNP라서 이렇게 말씀하신 듯 하나, 모든 염기변이가 SNP는 아닙니다.
+③ 유전자(Gene) = 유전체 내에서 한 단백질을 생성하는 DNA 부위 – 약 24,000개
+30억 bp 중에서 intron 제외한 exon 부분과 promoter 부분으로 실질적으로 단백질 생성하는 부분
+<핵에서 interphase chromosome이 풀어져 있는 것을 보여주는 그림>
+higher order chromatin folding -> loops of 30nm fiber -> nucleosome
+-> simple sequence DNA -> exon & intron
+Ⅰ. 분자진단을 위한 생물정보학
+1. 유전진단 과정에 필요한 생물정보학 도구
+: 유전자의 구성 및 역할을 물어보는 bioinformatic 도구
+유전질환 데이터베이스
+유전자/유전체/단백질 서열 데이터베이스
+염기순서 변이 데이터베이스
+기타 생물정보학 웹사이트
+- 유전성 질환의 진단 과정
+유전 질환이 어떤 것인지 임상에서 봄
+↓
+원인 유전자가 어떻게 밝혀져 있는지 파악
+↓
+돌연변이의 분포 양상 확인
+(어떤 돌연변이가 있는지,
+어떤 의미를 가지는지)
+↓
+어떤 유전자 검사를 사용할지 결정 후 시행
+각 단계에서 어떤 기법을 사용하는지 왼쪽 박스와 오른쪽을 매칭해서 읽으셨습니다.
+1) 유전질환 데이터베이스(Genetic disease database)
+① OMIM (Online Mendelian Inheritance in Man) 20ま21Pま23Pま25Pま26Pま
+- 유전질환을 정리한 데이터베이스; 유전질환의 특징과 원인 유전자 정보가 있다.
+미국 NIH(미국 보건연구원)에서 만든 NCBI에 있다. Bioinformatics의 중요한 정보들을 제공해줌.
+위와 같은 사이트 사진이 계속 나오지만, 사진을 보고 맞추는 문제가 기출된 적은 없습니다.
+학습에 참고하시길 바랍니다.
+pf) 공적 자금 및 기부금을 받아서 운영되는 회사이다.
+[OMIM 예시]
+질환 Achondroplasia
+TEXT FGFR3(fibroblast growth factor receptor-3)유전자의 mutation에 의해 발생
+Description Short-limb dwarfism, frontal bossing, midface hypoplasia, lumbar lordosis 등
+임상적 특징 autosomal dominant / de novo mutation으로 sporadic하게 발견될 수 있음
+-OMIM은 유전질환과 유전자 이상, 그에 따른 양상을 공유하는 사이트이며 연도별로 연구자들의 연구결과를 설명하는 방식으로 서술한 것이 특징적입니다 19ま
+② Gene Reviews ( OMIM과 거의 비슷함
+- 유전질환, 임상적 양상, 질병을 어떻게 management 하는지 보여줌
+- 워싱턴대학에서 구축한 GeneTests 사이트에 포함된 유전질환 데이터베이스
+- OMIM과 달리 비교적 흔한 유전질환에 대한 정보를 잘 정리하여 제공.
+- 미국 생물정보학센터(National Center for Biotechnology Information, NCBI)에서 온라인도서 제
+공.
+FGFR3에서 heterozygous pathogenic variant가 발견되면 achondroplasia 진단 가능
+[Gene review(Genetests) 예시]
+Disease Characteristics frontal bossing, large head, short arm
+Diagnosis/testing 임상적 특징(영상검사), molecular genetic testing(분자진단)→FGFR3 mutation을 detect
+Management
+Genetic counseling 출산 시 어떻게 해야 하는지에 대한 가이드
+강의안에 없는 내용입니다.
+2) 유전자/유전체/단백질 서열 데이터베이스(Sequence database)
+NCBI(National Center for Biotechnology Information) Entrez Gene 21ま22Pま
+(
+- 유전자 이름, 약자를 검색하면 유전자에 대한 정보 제공
+- 미국 국립보건원에서 구축, 공개된 모든 DNA 서열 정보 축적
+- CoreNucleotide, dbEST(Expressed Sequence Tags), dbGSS(Genome Survey Sequences)로 구성
+- Entrez 브라우저를 이용하여 검색 가능
+- BLAST (Basic Local Alignment Search Tool)
+→ 염기순서분석을 통해 얻은 특정 염기순서 데이터를 GenBank 데이터와 비교 검색 가능
+→ DNA 서열뿐만 아니라 단백질 서열 검색에도 이용됨
+- 표준서열 시스템을 도입하여 모든 유전자 및 단백질의 서열 정보가 중복되지 않도록 관리
+→ RefSeq 시스템 : 각 서열 정보에 고유한 기호와 번호를 부여, 기호는 각 정보의 종류 표시
+3) 염기순서 변이 데이터베이스(Mutation database) 22ま
+① ClinVar 25Pま
+- 검증된 mutation들을 보여주는 database
+- 일반 대중들에게 공개된 public database 25ま
+- 유전자의 염기 변이가 pathogenic인지 보여주는 database로, 변이의 의미를 보여준다.
+- GJB2(선천성 난청 유전자)의 c.235del(p.Leu79fs)을 보여줌 (fs=frameshift로, 뒤에서 언급됩니다)
+- germline mutation: pathogenic한 nucleotide 변화
+- somatic mutation: 알려지지 않음
+②HGMD(Human gene mutation database) 범용 Mutation Database 22ま23ま
+- clinvar와 비슷하게 오픈된 범용 database
+ex) Pathogenic한지 아닌지, 단순히 SNP인지, mutation의 분포, polymorphism이 어떻게 되어있는지
+위 사진과 같이 gene symbol을 검색하면 mutation의 의미를 보여준다.
+Entrez gene (NCBI gene)
+유전자/유전체/단백질 서열 정보
+OMIM
+유전질환-원인 유전자에 대한 정보
+HGMD
+돌연변이 종류, 의미 (pathogenic 한가?)
+Expasy
+단백질 서열
+Genetests (gene reviews)
+유전자검사, 진단에 대한 정보
+Clinvar
+일반 대중에게 공개(무료)
+야마를 기반으로 각 사이트와 특징을 정리한 표입니다.
+Ⅱ. 분자진단: 유전 질환
+1. 단일유전자질환의 분자진단
+가. 유전자의 기본구조
+DNA = Exon + Intron
+↳ Exon: DNA 중 RNA를 만들어내는 부위
+Intron: IVS(intervening sequence) Exon 사이의 coding을 하지 않는 부위
+양 끝에 gt, ag 존재하여 splicing이 일어남
+DNA transcription이 일어나면 IVS(intervening sequence; intron)이 없어져 exon만 남게 된다.
+5’UTR + CDS(coding sequence) + 3’UTR
+- UTR : untranslated region
+Transcription은 되는데 translation이 되지 않아 protein을 만들지 않는 부분
+- ATG(개시코돈)부터 종결코돈까지의 부분이 translation되어 protein이 만들어짐
+RNA는 DNA의 intron들이 splicing 되어 exon들이 붙어있는 형태이며, exon1의 ATG(Start codon) 앞을 5'UTR, 마지막 exon의 stop codon 뒤를 3‘UTR이라 칭한다.
+나. 염기변이
+1) 염기변이 명명법
+- 기준 명명법(HGVS)
+- 유전자 이름, 약자
+- 염기번호 매기기
+- 염기변이 기술
+(1) 기준 명명법(HGVS): Human genome variation society
+- 염기 변이를 기술하는 nomenclature(명명법)
+DNA/RNA/protein level에서 유전자 변이를 기술한다.
+(2) 염기 번호 매기기
+c.1 : Initiation codon ATG의 A
+Intron 건너뛰고 c.77에서 c.78로
+• g. : genomic DNA seq
+• r. : RNA seq
+• c. : coding DNA의 sequence (가장 기본적인 표기법) 21Pま22Pま23Pま
+→ c.이후 숫자가 Start codon을 포함해서 그때로부터 몇 번째 염기인지 가리킵니다.
+intron의 염기를 나타내고 싶을 때는 c.77+1G처럼 앞쪽 exon의 마지막 염기 번호 뒤에 +를 붙여 나타내거나 c.78-1G처럼 뒤쪽 exon의 첫 번째 염기 번호에 –를 붙여 나타냅니다.
+1) Exon
+c.1 : Initiation codon ATG의 A
+coding region 속 : c.1(2), c.27(3), c.40(4)
+coding region 전 : c.-10(1)
+↳ Start codon 전의 5’ UTR은 (-)로 표기
+coding region 후 : c.*10(10)
+↳ Stop codon 후의 3’ UTR은 (*)로 표기
+2) Intron
+exon 끝난 후 : +
+exon 시작 전 : -
+예) c.77+1G(5), c.77+2T(6), c.78-1G(8)
+• p. : Protein seq
+Initiation codon ATG를 codon 1로
+(3) 아미노산 표기
+- 21개의 아미노산을 Full name으로 하면 너무 길기 때문에 3글자 또는 1글자로 표기한다.
+다 외울 필요는 없으며, 올해는 Alanine부터 Aspartic acid까지 4개만 읽고 넘어가셨습니다.
+Genetic code Stop codon 외워두라고 하셨습니다. 25Pま26Pま
+Redundancy가 존재
+여러 가지 nucleotide의 조합이
+하나의 아미노산을 암호화함
+19,20ま
+(4) 염기변이 기술 Mutation description 20ま21ま22ま25Pま
+① DNA level 숫자를 먼저 표기해야함
+염기치환(substitution) : ">" c.76A>C coding region 76번째 염기가 A에서 C로 치환됨
+염기결손(deletion) : "del" c.76_78del coding region의 76부터 78까지가 결손이 일어남
+염기중복(duplication) : "dup" c.77_79dup coding region의 77부터 79까지가 중복이 일어남
+염기삽입(insertion) : "ins" c.76_77insT coding region의 76과 77 사이에 삽입됨
+염기전위(inversion) : "inv"(c.76_83inv)
+염기전환(conversion) : "con"(c.123_678conNM_004006.1:c.123_678)
+② Protein level
+p.아미노산/숫자/아미노산 20ま(순서 암기)
+아미노산 치환 “>” p,Gly27Ala = p.G27A (GGT>GCT) 27번째 코돈이 Gly에서 Ala로
+Stop codon “X” p.Trp26* = p.W26* (TGG>TGA) Stop codon은 *로 표시
+(5) IUB Code
+2개의 nucleotide가 같이 나올 때 표시하는 방법
+ex) A 또는 G인 경우에 R로 표시한다.
+2) 유전체 및 유전자 변이의 성상에 따른 분류 (표91-1)
+(1) 점돌연변이(Point mutation) 19ま25ま : DNA level에서 짧게 발생하는 mutation
+↳ Sanger sequencing은 point mutation을 확인할 수 있음 21ま
+① 과오(missense): 염기변이로 아미노산이 바뀜 22ま
+② 무의미(nonsense): 염기변이로 아미노산이 종결 코돈으로 바뀜 19ま 20ま
+③ 침묵(silent) : 염기변이로 아미노산이 바뀌지 않음
+④ 틀이동(frameshift) : 적은 수의 염기가 결손되거나 중복되어 번역틀이 이동함
+> 3의 배수(o) : in-frame / 3의 배수(x) : out-frame
+⑤ 짜깁기(splicing) : splice site의 염기변이로 전사 과정에 이상이 초래되어, 비정상적인 mRNA가 형성되는 변이
+(2) 결손，삽입(deletion, insertion) 1kb가 deletion 된 것은 sequencing에서는 확인할 수 없음
+(3) 중복(duplication) : 같은 코돈 2번 반복되는 것을 말합니다.
+증폭(amplification) : 같은 코돈이 n번 반복되는 것입니다. 물론 2번 이상!!
+ex) cancer 발생시 myc이란 DNA를 증폭시킨다.
+(4) 반복구조의 증폭(amplification of repetitive sequence) : PCR이 진단하는데 유용한 기법입니다.
+ex) Huntington’s dz. : CAG repeat 개수가 40개 이상이면 Huntington’s dz. 환자.
+(5) 유전체 및 염색체의 대규모 변이 : 전위(translocation), 역전(invertion)등이 있고 이 변이를 관찰하기에는 FISH가 좋은 도구이다. 21ま
+3) 염기변이 종류 25Pま
+(그림 20ま21ま22ま)
+(1) Nonsense mutation 23ま
+염기 변이로 Stop codon으로 바뀐 변이
+ex) c.19C>T / CAG>TAG / p.Gln7*
+(2) Missense mutation (non-synonymous) 22ま
+염기변이로 아미노산이 바뀌는 변이
+ex) c.19C>A / CAG>AAG / p.Gln7Lys
+(3) Silent mutation (synonymous)
+염기변이는 일어났으나 아미노산이 바뀌지 않은 변이
+ex) c.21G>A / CAG>CAA / p.Gln7Gln
+(4) splice 25ま
+exon 바로 다음에 있는 intron에 이상이 있는 변이
+ex) c.30+1G>A
+(5) Frameshift
+deletion이나 insertion이 일어나 번역 틀이 이동되는 변이
+ex) c.16delC
+c.16에 deletion이 일어나면 TGC, AGC, TGA로 묶이기 때문에 premature stop codon이 나타납니다.
+frameshift mutation
+c.16delC
+번역틀이 이동함
+M
+G
+L
+W
+A
+L
+Q
+L
+I
+F
+Wild allele
+ATG
+GGC
+CTA
+TGG
+GCC
+CTG
+CAG
+CTG
+ATC
+TTC
+Mutant allele
+ATG
+GGC
+CTA
+TGG
+GCC
+TGC
+AGC
+TGA
+TCT
+TC
+M
+G
+L
+W
+A
+G
+S
+STOP
+Wild allele
+ATG
+GGC
+CTA
+TGG
+GCC
+CTG
+CAG
+CTG
+ATC
+TTC
+Mutant allele
+ATG
+GGC
+CTA
+TGG
+GCC
+TGC
+AGC
+TGA
+TCT
+TC
+YKS
+MRS
+YKR
+W
+Double peak가 있을 경우 deletion / insertion이 있는 것을 알 수 있음
+- 위 그림이 Sanger sequencing. ddNTP에 형광을 붙여서 표지를 한 뒤 ddNTP가 주형가닥에 결합하게 되면 더는 상보 가닥이 연장되지 못하므로 염기 서열을 결정할 수 있게 된다
+DNA는 두 가닥이기 때문에 wild allele과 mutant allele이 모두 존재하여 double peak가 나타난다.
+- 중간부터 빨간색 T와 파란색 C가 같이 나타나는 등의 double peak가 보인다. 21ま
+변이가 일어난 부분부터 두 가닥의 염기가 달라지기 때문에 double peak가 나타납니다. Sanger sequencing에 double peak가 있다면 deletion이 있음을 알 수 있습니다.
+(5) Splice site mutation 25ま
+ex) c.30+1G>A
+→ gt ag서열을 인식하여 splicing이 일어나도 intron이 빠짐
+→Exon과 붙어있는 Intron 부분에 변이가 일어나 gt가 at가 되어 인식되지 못함
+⇒ Exon2가 손실된 상태의 더 짧은 비정상적인 RNA가 만들어짐
+4) 염기변이의 결과
+(1) 돌연변이 (단일유전자 질환)
+염기변이가 질병과 곧바로 연결되는 것
+ex) 연골 무형성증 – nucleotide 하나의 이상. (FGFR이라는 유전자 하나의 이상)
+(2) SNP (single nucleotide polymorphism) 23Pま25Pま
+변이가 질병으로 바로 연결되지 않고 개개인 별로 나타나는 DNA 변화로, 돌연변이는 아니고 일반인에서도 관찰됨. 정상변이의 의미로 사용된다.
+① 복합 유전자 질환
+; 유전자 이상과 더불어 환경의 영향을 받아 질병을 나타내는 경우
+ex) 당뇨, 알츠하이머, 통풍 등은 특별한 하나의 유전자 이상이라기보다 많은 유전자이상의 총합
+② 정상
+; 여러 가지 변화를 일으키지 않는 단순한 변인
+simple sequence change, within normal variation
+5) 염기변이에 대한 다양한 표현
+염기변이
+- Sequence variation, change, alteration
+다형성
+- Polymorphism (Single nucleotide polymorphism: SNP)
+- Benign seq. alteration
+- Disease associated SNP (elevated risk, susceptible)
+pf) 병을 일으키지 않거나 병의 간접적인 요인이 될 때 SNP라 한다.
+돌연변이 : 유전자의 변화가 실질적으로 phenotype에 중요한 영향을 미치는 경우
+- Mutation, Causative mutation
+- Pathogenic seq. alteration
+미분류 염기변이: SNP인지 mutation인지 확정을 위해 추가적인 연구가 필요한 경우
+- Unclassified variant(UV)
+- Seq. change with unpredictable clinical significance
+다. 돌연변이 양상에 따른 분자진단 기술의 선택
+1) 돌연변이의 분포에 따른 분류
+(1) hot spot (+) : 돌연변이가 집중적으로 특정위치에 몰려있는 경우 25Pま
+- 한 곳에만 돌연변이가 있는 경우: PCR + RFLP 또는 Sanger sequencing
+- 어떤 exon 1&2에 돌연변이가 있는 경우: 돌연변이 패널검사
+(2) hot spot (-) : 원인 돌연변이가 유전자 전체에 퍼져있는 경우
+- 전체 exon을 다 sequencing
+2) 유전자량 검사(deletion, duplication, amplification) : MLPA
+3) 반복구조의 증폭검사(triplet repeat disorders) : 신경 질환에서 이용
+4) 메틸화 검사
+5) 유전체 구조의 변화
+라. 단일유전자질환의 분자진단 증례
+연골무형성증(Achondroplasia) 22ま23ま25Pま
+Phenotype
+Dwarfism
+frontal
+bossing
+짧은 팔다리, 연골이 형성되지 않은 X-ray 사진
+1) 발병 원인: FGFR3(fibroblast growth factor receptor 3) 돌연변이
+- cDNA level에서 1138번째 염기의 G to A(97%)나 G to C(2%) 돌연변이
+→ 380번째 아미노산이 G380R (codon380 Gly > Arg) 치환되어 발생하는 것이 99%
+pf) 한 염기만 확인하면 되기 때문에 PCR RFLP 기법으로 확인
+※ aa380을 cDNA number로 바꾸려면? 380X3 = 1140 → ∴1138, 1139, 1140
+cDNA 1138을 aa(아미노산) number로? 1138/3 = 379.3 → ∴ 380
+1139/3 = 379.6 →380 .. 1140/3 = 380
+1140/3 = 380
+2) NCBI Entrez gene search 21ま
+많은 Review 결과 이 sequence가 확실히 맞다!
+Genomic number / mRNA & Protein number 각각
+NM: mRNA sequence / NP: protein number
+NG: genomic number
+Protein sequence
+(Methionine부터 시작) 시작)
+FGFR 검색 결과 나온 정보로 mRNA, homosapiens, 개시코돈(M)부터 시작하는 서열 정보 언급하셨습니다.
+앞쪽에서 코딩되지 않은 부분은 5‘에 해당하며 뒤쪽의 경우에는 3’에 해당한다.
+- c.1795662 이전은 5’ UTR, c.1808989 이후는 3‘ UTR
+exon과 coding 구조를 확인할 수 있다.
+마. 분자진단검사의 설치부터 결과보고까지 단계별 접근
+1) 질병과 유전자에 대한 정보를 파악
+2) 가계도의 작성과 검체 채취
+3) 유전자 분석(염기 서열 분석)
+4) 검출된 염기변이의 의미해석
+(1) mutation DB 확인 ex) ClinVAr, HGMD
+(2) DB에 없는 novel mutation인 경우 -> 추가 연구를 통해 유전자의 의미를 찾아냄
+바. 단일유전자질환의 유전양식 18ま
+1) 멘델 유전양식
+(1) 상염색체 우성
+(2) 상염색체 열성
+(3) X-연관 우성
+(4) X-연관 열성
+2) 비멘델식, 비전형적 유전양식
+(1) 사립체유전
+사. 단일유전자질환의 종류 23ま25ま
+1) 상염색체 우성: 하나의 유전자 mutation만 나와도 진단 가능
+ex) Marfan 증후군, 연골무형성25ま, 가족성고콜레스테롤혈증
+2) 상염색체 열성: 두 개의 유전자 mutation이 나와야 진단 가능
+- cystic fibrosis(낭성섬유증): CFTR이 원인
+페닐케톤뇨증: PAH가 원인
+3) X-연관 열성
+- 듀센근디스트로피: DMD가 원인
+4) X-연관 우성
+아. 분자진단검사의 목적
+1) 환자의 진단
+환자의 질병 유무를 파악할 때 이용
+2) 환자 가족에서의 예측검사와 윤리적 문제 ex) BRCA
+① 증상전 진단
+: 치료 방법이 알려져 있지 않으면(ex. 헌팅턴 무도병) 치료는 못하는데 낙인 효과만 생기므로 검사할 때 주의해야 함. → 치료법이 명확히 있는 경우에만 시행한다.
+② 보인자 진단 : carrier의 후손들에 대한 정보를 제공하는 것이기 때문에 윤리적 문제가 생김.
+③ 산전진단: 아이를 어떻게 할지 판단하는 윤리적 문제가 생길 수 있음.
+④ 단일유전자질환의 일반인에서의 선별 검사
+2. 복합유전질환의 분자진단
+1) 복합유전질환 ま
+① 복합유전 질환(다인자 질환) : 여러 유전자와 환경의 상호작용 중요
+② 다유전자 질환 : 다수 유전자 이상의 복합작용으로 발병
+③ 정상 표현형도 SNP 나타나 다인자 유전경향을 가질 수 있음.
+④ 복합유전질환의 분석대상은 질환감수성유전자(susceptible gene)의 다형성(polymorphism)
+⓹ 다형성(polymorphism) : 전체 인구의 1% 이상 빈도를 나타내는 대립유전자(allele)
+(1) 복합유전질환의 특징 17,18ま
+① 유전자가 관여하나 단일유전자이상이 아니며 비-멘델식 유전방식.
+② 가계집적성(familial aggregation)을 보인다.
+- 당뇨, 심혈관 질환 등
+③ 유전형과 표현형이 일치하지 않음 (불완전 침투도)
+- 특정 질환 유전자가 있다고 해서 모두 질병이 나타나지 않음
+④ 발단자(proband)와 가까운 친척들에서 발병율 더 높다.
+⑤ 일란성쌍생아에서 발병률이 이란성보다 더 높다.
+⑥ 질환의 발현은 유전자 이상과 환경적 영향이 역치를 넘어설 때 일어난다.
+⑦ 성별에 따라 질환 발생률이 다를 수 있다.
+(2) 복합유전질환에서 질병관련 유전자 연구법
+① 환자-대조군 연구(Case-control study) : 가장 일반적으로 시행
+대조군에 비해 환자군에서 어떤 유전 번이가 더 많이 일어났을 때,
+그것이 통계학적으로 의미가 있다면
+연구를 통해 염기 변이와 질환의 연구성에 대해 연구한다.
+② 코호트 (Cohort)
+③ 연관불균형 검사 (Linkage disequilibrium, Transmission disequilibrium)
+④ 유전자 표지자(Genetic marker) 선택
+- 유전자를 대상으로 한 연구를 바탕으로 marker 분석
+(3) 복합유전질환의 예 21ま22ま23ま25ま
+① 알쯔하이머병 : ApoE4의 이상 19ま
+② 제1형 당뇨
+③ 골다공증
+④ 관상동맥심장질환
+(4) 복합유전질환에서의 유전상담 - 고려해야할 원칙 11ま
+① 재발위험도는 가까운 친척일수록 높다.
+② 비슷한 예를 통한 경험적 위험도를 활용하나 특정 가족 집단에 정확하지 않을 수 있다.
+불완전 침투도로 인해 정확하게 판단할 수 없다.
+③ 재발 위험도는 이환된 환자가 친척 중 한 명 이상, 병증이 심하거나 젊은 나이에 발생한 경우, 근친, 혈연관계인 경우
+④ 단일유전자질환의 가능성 염두
+(5) 유전자 검사의 오남용 18Pま
+① 유전자검사의 상업적 이용
+② 유전자검사의 오남용
+③ 롱다리 , 지능 유전자, 치매 유전자, 장수 유전자
+④ 2007년 복지부 : 일반인을 대상으로 한 치매, 암, 강직성 척추염, 신장, 비만, 우울증, 장수, 지능, 천식 등 20가지 유전자검사에 대해서 제한 또는 금지 조치
+(6) 복합유전질환에서 분자진단과 미래 맞춤의학의 전망
+Molecular diagnosis of complex genetic disorders
+Pharmacogenetics vs Pharmacogenomics
+> pharmacogenetics : 대표적인 맞춤의학으로 유전자 분석을 통해 약물 반응도를 예측
+> comprehensive testing :
+많은 유전자 검사 시 의도하지 않은 질환 위험 정보까지 나올 수 있으므로 주의가 필요함
+ま▶ Pharmacogenetics 11년 38번 기출
+근대의학의 아버지 William Osler. 레지던트 프로그램을 만든 사람
+“인간에서의 다양성이 존재하지 않았다면, 의학은 Art가 아니라 Science가 됐을 것이다.”
+=> 사람들간의 변이가 중요한 차이를 나타낸다.
+ex) 똑같은 질병에서 개인 간 약물 반응성의 차이에 기반하여 치료함
+인구집단이나 개인에서 약물이나 화학물질의
+대사와 반응이 차이가 나타남
+→ 치료에 대해
+일부는 무반응을 보이거나 독성을 나타냄
+이런 것들을 예측하여 맞춤 치료 하는 것이
+Pharmacogenetics (약물유전학)
+① 약물유전학(pharmacogenetics) 23Pま: 일반인구집단이나 개인에서 약물이나 화학물질의 대사와 반응차이를 유전학적으로 분석하여 예측하는 분야
+② 일부개인에서 약물에 대해 예상치 못한 약물반응이 나타나기도 함 (no response나 toxicity)
+③ 이상반응 부작용의 원인
+- 환경적인 요인
+- 유전적 차이 : 약물 대사 관련 효소 유전자의 다형성이 큰 영향을 미침
+④ 약물 대사 효소 유전자 다형성(SNP-single nucleotide polymorphism)은 약물반응에 대한 개인별 차이를 예측하는 중요한 요소
+1) polymorphism(유전자다형성) 16ま18ま25Pま
+- single nucleotide polymorphism(SNP)
+- polymorphism: 인구집단에서 유의한 빈도로 두 개 이상의 변이가 존재하는 현상
+- 개인에게 이상을 유발하지 않는 정상 변이의 의미로 사용됨 22,23,26퀴즈
+- 일반 인구집단에서 1% 이상의 빈도를 보이는 변이 (1% 미만은 pathogenic한 돌연변이)
+(1) 약물 대사과정
+- 간에서 일어나는 약물이 대사되는 과정
+- PhaseⅠ : metabolite를 activation or inactiviation 시켜서 대사하는 단계
+> drug metabolite의 활성을 변화시키거나 inactve metabolite를 만듦
+- PhaseⅡ : conjugation
+- 지용성(lipophilic) → 수용성(hydrophilic) (간에서 수용성으로 바꾸어 신장으로 배설)
+- phaseⅠ과 phaseⅡ의 대사에 관여하는 효소의 유전자 다양성에 의해 대사 이상이 일어나고
+no response나 toxicity가 발생한다.
+(2) More than 80% of Drug Elimination through Metabolism
+① PhaseⅠ
+- CYP2C9
+- CYP2D6
+CYP2C19
+(cyp450 계열)
+② PhaseⅡ
+N-acetyltransferase
+Glutathione S-transferase
+(acetylation, methylation 등 conjugation 시키는 효소들)
+- 약물의 80%이상이 metabolism에 의해 대사된다.
+(3) 유전자변이와 약물농도의 관계 13Pま19ま
+① Poor metabolizer
+: 두 개의 chromosome에서 두 개 다 유전자 변이가 있는 경우
+표준용량 투여 시 더 높은 toxicity가 나타남. Standard dose보다 훨씬 더 적게 투여함
+(대사되지 않아 제거되지 않으므로)
+② Intermediate metabolizer 19ま
+: 두 개의 chromosome에서 하나만 유전자 변이가 있는 경우. Standard dose보다 적게 투여함.
+(Poor보단 낫지만 그래도 대사가 좋지 않음)
+③ Extensive metabolizer(EM)
+: 두 개의 chromosome에서 둘 다 정상 유전자를 가지고 있는 경우
+wild type으로 약물대사 효소가 모두 정상. Standard dose로 원하는 효과 나타남
+④ Ultra rapid metabolizer
+: 유전자가 하나 더 있는 경우. 효소가 더 많이 생성돼서 wild type보다 약물 용량을 많게 투여.
+(4) Clinically important genetic polymorphisms of drug metabolism
+대사 효소와 약물을 나타낸 표로 아래 글에 표시된 약만 읽으셨습니다.
+와파린의 경우 CYP2C9, VKORC1로 인해 hemorrhage가 발생할 수 있습니다.
+<CYP2C9> 19ま
+① CYP2C9가 대사하는 약물
+- Therapeutic index(치료 용량) 이 적은 약물: wafarin, phenytoin, tolbutamide
+- 당뇨병관련 약: glibenclamide, glimepride, glipizide
+- 항고혈압제: losartan, irbesartan(혈압약)
+② CYP2C9의 변이형에서는 효소 활성이 감소하여 warfarin 치료를 할 때 wild type의 경우 하루에 4~6mg 용량이 필요하나 변이형의 경우에는 wild type과 같은 농도에서 과용량이 되어 출혈의 위험성이 높아져 감량 치료가 필요하며 1~1.5mg 용량이 요구됨
+③ 변이형
+- 서양: CYP2C9*1(wild type), CYP2C9*2(c.430C>T 430번째 염기가 c에서 t로),
+CYP2C9*3(c.1075A>C 1075번째 염기가 a에서 c로)가 주로 발견됨
+- 한국: CYP2C9*3가 약 6%의 빈도로 발견됨. CYP2C9*2는 드묾
+*n은 발견된 순서 등의 이유에 의해 번호가 매겨짐
+<CYP2C19> 22ま
+① CYP2C19가 대사하는 약물
+- proton pump inhibitor(PPI) : omeprazole, lansoprazole, rabeprazole
+- 정신과 약물: diazepam, clomipramine, imipramine
+- clopidogrel
+② 한국인의 CYP2C19*1(wild type)의 빈도 : 67%
+CYP2C19*2(c.681G>A)의 빈도 : 21%
+CYP2C19*3(c.636G>A)의 빈도 : 12%
+23) 이 수치는 우리나라에서 의미있는 수치라고 언급하셨습니다.
+③ PPI로 치료 시 CYP2C19 유전형에 따른 위 내부의 pH의 변화가 관찰되고
+상부 위장관 궤양치료율과 CYP2C19 유전형과의 관련성이 알려짐.
+③ 상부 위장관 궤양 치료 시 PM(Poor metabolizer)유전형에서 100%의 완치율을 보임.
+IM(Intermediate metabolizer)유전형에서 65%의 완치율을 보임.
+EM(Extensive metabolizer)유전형에서 25%의 완치율을 보임.
+④ PPI 투여 전에 CYP2C19 유전형을 검사하면 위장관 궤양이나 H.pylori 치료에서 PPI에 대한 약물 반응을 예측할 수 있으며 유전형에 따라서 약물 농도를 변경하여 치료하면 치료율을 더 높일 수 있음.
+☞ 변이형 빈도 (Allele frequency of CYP2C9 and CYP2C19)
+서양인과 한국 사람과의
+변이형 빈도가 다르다.
+한국 사람의 경우 CYP2C9*3과 CYP2C9*2가 서양인보다 적다.
+CYP2C19*2와 CYP2C19*3은 서양인보다 많음
+→CYP2C9, CYP2C19로 대사되는 약물의 경우 주의가 필요
+☞ 유전자형 빈도
+- 변이형이 하나만 다르면 IM,
+두개 다 다르면 PM이다.
+- CYP2C9의 IM&PM은 서양인에 많다.
+- CYP2C19의 IM&PM은 한국인에 많다.
+→ 서양인(Caucasians)과 흑인에서는 PM이 적은 반면, 동양인에서는 빈도가 더 높아 CYP2C19에 의해 대사되는 약물에 주의가 필요함.
+☞ 유전자형 Sanger Sequencing
+genotype:
+- 3번째 sequencing에서 double peak 확인
+G + A로 구성된 Intermediate metabolizer이다.
+☞ 대표적인 CYP2C19에 의해 대사되는 약물인 clopidogrel 18ま26pま
+보통 약물은 대사가 되면 약효가 떨어지지만, clopidogrel은 대사가 되어야만 약효가 나타납니다.
+따라서 유전적으로 대사 능력이 낮은 IM, PM 환자들은 이 약을 먹어도 활성시킬 수 없으므로 약효를 볼 수 없습니다.
+① 일반적으로 약물들은 active form으로 투여되어 간의 대사과정을 통해 inactive form으로 변하지만 clopidogrel같은 약물은 prodrug여서 inactive form에서 대사되어 active form으로 변한다. 18ま
+② CYP2C19의 IM, PM 변이형 환자들은 대사과정에서 active form으로 변하지 않기 때문에 약물 효과가 나타나지 않으므로 약물을 교체하거나 용량을 증가시켜야 함.
+=> cardiovascular event가 발생할 수 있음
+→ Cardiovascular Death, Myocardial Infarction, or Ischemic Stroke by CYP2C19 Genotype
+Hazard Ratio of CYP2C19 Reduced Function Alleles
+- 유전형에 따라 clopidogrel을 투여하고 측정
+- clopidogrel: 혈소판 억제 기능. myocardiac infarction, ischemic stroke시 사용
+- loss of function allele을 가진 경우에는 Ischemic Stroke이 다시 올 확률이 1.57(57%)로 높다.
+- allele 1개만 가지고 있는 경우(IM) 55% hazard ratio 높아짐.
+- allele 2개 가지고 있는 경우(PM) 76% hazard ratio 높아짐.
+(allele를 가질 경우 약물이 active 되지 못하기 때문에 risk가 증가합니다)
+→ 우리나라에서의 검사 결과
+Cumulative risk of cardiovascular death, myocardial infarction, and ischemic stroke
+according to CYP2C19 phenotype metabolizer (A) and genotype (B) (Kaplan-Meier estimates).
+CYP2C19 LOF(lose of function alleles 개수; *2,*3 개수가 늘어날수록 survival rate 감소
+⇒ clopidogrel 이용해 치료 진행 시 CYP2C19 검사를 하여 약물 용량 조절이 필요함
+ま<VKORC1 (vitamin K epoxide reductase complex protein 1)> 21ま23ま 12년 1번 기출
+① VKORC1은 산화된 vitamin K를 환원하여 응고인자 Ⅱ, Ⅶ, Ⅸ, Ⅹ과 protein C, protein S의
+γ-carboxylation을 하는 γ-glutamyl carboxylase의 조효소로 사용 (응고인자 생성을 돕는 효소임)
+② Wafarin은 VKORC1을 억제하여 항응고작용을 나타냄.
+③ VCORC1 변이형인 경우
+: wild type 유전형에 비해서 wafarin 고용량 투여가 필요
+④ 동아시아인 기준으로 AA type에 비해 GA는 50%, GG는 100% 더 높은 용량이 필요
+CYP2C9 변이형은 와파린 대사율이 줄어 출혈 위험이 크기 때문에 와파린 저용량 투여,
+<Wafarin과 관련 유전자>25ま
+- VKORC1 변이형은 wafarin 투여용량을 늘려야 함(VKORC1 변이형은 wild type유전형에 비해 wafarin으로 억제가 잘 되지 않음)
+- CYP2C9 변이형은 wafarin 투여 용량을 줄여야 함(CYP2C9 변이형은 wafarin 대사를 감소시켜 active form 증가, 높은 독성 일으킴)
+VKORC1 변이형은 와파린에 의한 억제율이 줄기 때문에 와파린 고용량 투여입니다.
+<워싱턴대학에서 만든 프로그램>
+성별, 나이, 신장, 체중 등의 인적사항과 본인의 대사효소 변이형을 입력하여 warfarin 투여용량을 확인할 수 있는 사이트
+<TPMT>
+① TPMT는 PhaseⅡ 약물대사효소: mercaptopurine, azathiopurine, thioguanine 등 항암요법에 사용되는 약물을 methylation 하는 효소.
+② TPMT 효소 결핍은 상기 약제의 상용량 투여 시
+: 골수부전으로 재생불량성빈혈(aplastic anemia)이 나타남
+③ 변이형 TPMT*2(238G>C), TPMT*3A(460G>A, 719A>G), TPMT*3C(719A>G)가 효소 활성을 감소시키는 대표적인 유전자 다형성
+④ 서양인: TPMT*3A가 가장 흔한 유전자 변이형
+한국인: TPMT*3C가 대부분. 빈도 1.8%
+- wild type은 standard dose 사용
+- heterozygote의 경우 표준용량의 65% 투여
+- homozygous mutant의 경우 표준용량의 6~10% 투여
+- 한국인: TPMT*3C 가 많음
+- 부작용을 일으킬 수 있기 때문에
+azathiopurine, mercaptopurine등의
+약물투여 전, TPMT 유전자형 검사 필요.
+TPMT 변이형은 정상에 비해 효소 활성이 떨어집니다. 정상 TPMT는 약물을 메틸화시켜 체외로 배설하는데, 변이형의 경우 체내 약물 농도가 높아져 골수를 과억제하게 됩니다. 그래서 TPMT 변이형의 경우엔 표준용량보다 저용량으로 투여해야 합니다.
+3. Cancer genetics
+1) Somatic and Germline Mutation
+돌연변이 종류에 따라 검사하는 방법이 다르다.
+somatic mutation
+germline mutation 20ま22ま
+- mutation이 somatic tissue에서만 나타남(germline tissue에 나타나지 않음)
+- 유전 되지 않음
+- Tumor tissue에서 mutation 검사를 시행
+- egg나 sperm에 mutation이 발생하여
+다음 세대로 유전이 됨.
+- 자손의 모든 세포에서 mutation이 존재
+- cancer family syndrome이 존재
+- 모든 조직에서 mutation이 발견되므로
+채취가 쉬운 peripheral blood로 검사 시행
+2) Hereditary breast and ovarian cancer 20,21,22,23,25ま (BRCA 출제) 26Pま
+대표적인 germline mutation
+① breast cancer의 5~10%, ovarian cancer의 10%, 35세 미만 중 유전형 breast cancer의 25~40%가 hereditary breast and ovarian cancer
+② hereditary breast & ovarian cancer의 80~90%: BRCA1과 BRCA2유전자의 mutation
+③ carrier frequency of BRCA mutation은 1/300~1/800이다.
+④ mode of inheritance: autosomal dominant (상염색체 우성)
+<BRCA1> 18ま
+- Gene symbol - BRCA1: Breast cancer 1 gene
+- 염색체의 위치: 17q21(외울 필요 없음)
+- Protein name - Breast cancer type 1 susceptibility protein
+- Normal gene product: 24exon/22coding exons, 7.8kb transcriipt
+- Pathologic variants: 600개 이상. 각 돌연변이와 암 발생율과의 관계는 명확하지 않을 때도 있다.
+<BRCA2> 18ま
+- Gene symbol-BRCA2: Breast cancer 2 gene
+- 염색체 위치: 13q12.3
+- Protein name: Breast cancer type 2 susceptibility protein
+- Normal gene product: 27exon, 10.4kb transcript
+- Pathologic variants: 450이상(BRCA1보다는 적다)
+→ 암 발생 위험도 22ま
+BRCA1,BRCA2는 50대에 50%정도, 60대에는 60%정도 위험도를 가짐
+연령이 올라갈수록 위험도가 높아짐
+<BRCA1 or BRCA2 유전자를 검사해야 할 경우> Risk factor 13Pま
+① BRCA1 이나 BRCA2의 Family history
+② 본인이나 부모에게서 Breast and ovarian cancer가 둘 다 생긴 history가 있는 경우
+③ breast cancer의 가족력 (2촌 이내의 가족)
+- 1명 이상, 50대 이전에 brest cancer가 있는 경우
+- 1명 이상, 나이 상관없이 양쪽성 brest cancer가 있는 경우
+- 2명 이상, brest cancer가 있는 경우
+- 1명 이상, 나이 상관없이 ovarian cancer가 있는 경우
+④ 가족 중 두 명 이상 ovarian cancer가 있는 경우
+⑤ Breast cancer가 가족 중 2명 있는데 그중 1명이 50대 이전에 진단되거나 bilateral breast cancer인 경우
+⑥ 가족 중 1명이 male breast cancer가 있는 경우
+<Hereditary breast cancer의 예후> 25ま
+① 초기 진단 시 3기나 4기로 진단됨. (이미 진행된 상태에서 발견됨)
+② estrogen과 progesterone의 receptor가 감소되어 치료제에 잘 반응하지 않음
+③ 생존 기간이 짧음.
+④ 전이가 빨리 시작됨
+⑤ 사망률이 높음 (다른 유방암에 비해 예후가 나쁨)
+<Hereditary ovarian cancer의 예후> 25ま, 12년 2번 기출
+① stage와 pathological type에 상관없이 생존 기간이 더 김
+② 5년 생존율이 더 좋음
+③ 재발 없이 생존하는 기간이 더 김 (다른 ovarian cancer에 비해 예후가 좋음)
+<예방적 수술, Prophylactic surgery>
+① 예방적 mastectomy
+- Breast의 예방적 수술에 대한 guide line 없음 21ま22ま
+- brest cancer 발생률 감소
+② 예방적 ovariectomy
+- 가족계획이 끝나거나 35세 미만에서 시행하는 걸 추천
+- 발생 위험을 85~96%정도 감소시킴.
+<증례. 유전성 유방암> 23Pま
+① 검사 보고
+- 7708 C→T로 치환, TGA 종결코돈이 됨.
+- nonsense mutation
+- 가족에서의 검사가 권장된다.
+② BRCA2, sequencing
+TGA로 변이가 일어나 UGA 종결코돈이 되어 pathologic한 nonsense mutation이 발생
+ま3) 고형종양의 분자진단검사 11년 48번/40번 12년 3번
+① biomarker, 예후 결정, 치료제 결정에 사용
+② Somatic mutation: 종양에서 DNA를 추출하여 돌연변이를 검사함
+pf) 유전성이 아니므로 solid tumor 내에서만 변이가 일어남. 종양을 추출하여 검사해야 함
+③ Papillary thyroid cancer : BRAF
+④ Non-small cell lung cancer : KRAS, EGFR ま
+⑤ Colon cancer : KRAS, EGFR
+<BRAF mutation> pf) 가장 대표적인 종양에서 나타나는 유전자 변이
+① T1799A point mutation (1799번째 염기가 T에서 A로 바뀜) - m/c
+- BRAF gene mutation중 90%이상에서 발견됨.
+② Val600Glu (600번째 아미노산이 val에서 glu로 바뀜)amino acid의 변화가 관찰됨.
+③ 예후 인자 : extra-nodal invasion, local recurrence, lymph node metastasis; 해당 경우는 예후 나쁨
+④ 병리과 검사로 암 유무를 판정하기 어려울 때 진단 목적으로 사용
+- 세침흡인(fine needle aspiration)만으로 진단할 수 없을 때 BRAF 검사로 확진 가능
+<Non-small cell lung cancer>
+① KRAS mutation
+- codon 12, 13 mutation: m/c
+- tyrosine kinase inhibitor인 Iressa, Tarceva에 저항성을 보임.
+② EGFR mutation
+- exon 19 결실, Leu858Arg: m/c
+- Iressa therapy에 잘 반응 19,18ま
+4. 개인 식별에서 분자진단의 이용
+pf) 개인의 특징을 보여주는 것으로, 과거에는 지문이나 홍채를 이용했으나 최근에는 여러 marker를 이용함.
+ま<개인식별검사의 활용 분야> 12년 3번
+① 친자 확인 검사
+② 골수 이식 후 생착 평가
+③ 법의학 분야
+<개인 식별 검사에 사용되는 표지자 종류>
+① STR(Short tandem repeat), microsatellite
+- 2~7개 정도의 반복염기 순서(사람마다 반복 수가 달라 개인 식별 가능), 가장 많이 사용.
+② VNTR(Variable numbers of tandem repeat), minisatellite : 8~80개 정도의 반복 염기 순서 19ま
+③ 미토콘드리아 DNA: contral region의 두 개의 hypervariable region
+④ SNP : 개인별로 달리 존재하는 염기변이
+<BMT engraftment monitoring> 06년 8번 12년 3번 23Pま
+① 검사의 원리
+- 사람마다 반복 순서가 다른 STR과 VNTR을 이용
+- 반복서열 앞과 뒤에 primer를 붙여 PCR을 돌려 증식된 유전자의 길이 차이를 측정
+② STR(short tandem repeats)를 이용한 allele typing
+- 알려진 marker를 이용하여 분석
+③ chimerism의 평가
+※ Marker로 vWA 이용했음
+첫 번째 peak
+① Donor에서는 peak이 없지만 Recipient에 peak 있음
+② Post-BMT에서 동그라미 친 부분
+: Recipient에서 나타났던 peak이 나옴. Recipient의 골수가 남아있어서 Donor의 골수가 잘 생착되어 있지 않음을 알 수 있고 재발을 의심할 수 있음
+Donor는 첫 번째 peak가 나타나고, Recipient에서는 2,3번째 peak가 나타남
+첫 번째 post-BMT에는 recipient가 나타나지 않고 donor 것만 보여 생착이 잘되었다고 생각할 수 있으나
+시간이 지난 후 recipient의 peak가 증가함→ 생착이 잘 안되고
+relapse가 됐음을 알 수 있음
+앞서 설명했듯이 반복염기 순서는 사람마다 달라 피크가 다른 양상으로 나타납니다. 장기 이식 후에 수혜자에게 공여자의 피크만 보이면 생착이 잘된 것, 수혜자 본인의 피크가 보인다면 생착이 잘되지 않았음을 의미합니다.
+증례
+<Achondroplasia>
+1138 nt에서 G->C or G->A가 99%를 차지하기 때문에 이 부분만 검사를 해도 된다.
+2) PCR-RFLP : PCR 후에 restriction enzyme으로 잘랐을 때, 환자에게는 추가적인 밴드를 볼 수 있습니다.
+① 숫자는 환자 번호를 의미(proband라고 부름)
+(1번 환자~4번 환자)
+② F: father, M: mother
+→ 가족 검사를 진행한 것
+가족은 돌연변이가 없으나 환자에게서 발생한 경우 “De novo mutation”
+③ □의 잘려있는 밴드를 통해 환자임을 확인
+④ 1, 3, 4, 5번 환자는 SfcⅠ으로 잘렸으므로 G to A 환자이고, 2번 환자는 MspⅠ으로 잘렸으므로 G to C 환자
+(1) 검사의 원리: FGFR3 mutation– cDNA 1138번에 위와 같이 변이가 나타나면
+G to C의 경우엔 MspI라는 효소가 잘라서 57bp, 107bp
+G to A의 경우엔 SfcI라는 효소가 잘라서 55bp, 109bp 크기의 조각들이 나오게 됩니다.
+(2) 검사방법 → PCR-RFLP(restriction fragment length polymorphism) -특정 유전자 확인 시 사용
+<Hearing loss> 23Pま
+① 검사보고
+GJB2 유전자의 exon1,2 & flanking region 검사
+1) Mutation
+. c.235delC, heterozygote
+. c.427C>T, p.R143W, heterozygote
+GJB2 mutation
+- 235번 nt인 C의 deletion으로 인한 frame shift
+427번 nt가 C에서 T로 치환
+- 두 가지의 mutation이 발생하고, autosomal recessive deafness인 DFNB1로 진단된다.
+② GJB2, sequencing 결과
+- deletion이 있기 때문에 각각의 그래프에서 double peak를 확인 할 수 있습니다.
+<Wilson’s disease> 23Pま
+pf) 소아에서 나타나는 간에 이상이 생기는 질환
+① 검사보고
+ATP7B gene의 exon 1-21&flanking region 검사
+1. Mutation
+. c.2333G>T, p.R778L, heterozygote
+. c.3809A>G, p.N1270S, heterozygote
+- ATP7B mutation
+- 두 가지의 mutation이 발생하고, autosomal recessive인 Wilson disease로 확진된다.
+② ATP7B, sequencing
+Mutation 1) c.2333G>T, p.R778L heterozygote (exon 8)
+G & T double peak 확인
+Mutation 2) c.3809A>G, p.N1270S, heterozygote, (ex18)
+- A & G double peak 확인
+<Thalassemia> 23Pま
+① 검사보고
+HBB gene의 exon 1-3 & flanking region 검사
+1. Mutation
+c.364G>T, p.E121*, [codon 121 GAA→TAA]
+-> nonsense mutation & heterozygote
+- HBB mutation
+- 121번째 코돈이 stop코돈으로 바뀌고 autosomal recessive인 β-thalassemia가 진단된다.
+② HBB, sequencing
+- sense strand에 G와 T가 나타나고, antisense strand에 A와 C가 동시에나타나는 것 확인
+pf) 옛날 방식으로 염기를 분석한 것
+sense strand에서 GAA가 TAA가 되어 stop codon이 되는 mutaion이 나타납니다.
+<Duchenne muscular dystrophy>
+① 검사보고
+DMD는 exon deletion이 있는 경우가 많다.
+② DMD, multiplex PCR
+- multiplex PCR은 한 번의 PCR에서 여러 표적 DNA 서열을 동시에 증폭하는 기술입니다. 이를 통해 동그라미 친 부분(48~50번째) exon deletion을 확인할 수 있습니다.
+③ DMD의 산전진단
+C 양상을 통해 성별은 XY이며 DMD가 아님을 확인할 수 있다.(C는 태아, P는 환아를 의미합니다)
+앞과 다른 케이스로, Am fluid와 proband를 통해 50번째 exon 결핍 확인 가능하므로 DMD 확진.
+#22, 23, 26 형성평가)
+개인에게 이상을 유발하지 않는 정상변이를 무엇이라고 하는가? 답 : SNP
+▶ 정리표
+돌연변이 - missense와 silent: missense는 아미노산 하나가 바뀜, silent는 그대로
+돌연변이 - nonsense: 염기가 바뀌어 종결코돈(UAA, UAG, UGA)이 됨
+돌연변이 - frameshift: 3의 배수가 아닌 결손·삽입으로 번역틀이 밀림
+돌연변이 - splice site: 엑손과 인트론 경계(gt-ag)의 변이로 엑손이 빠짐
+돌연변이 - 큰 결손: Sanger로는 찾지 못함. MLPA, FISH, 마이크로어레이
+돌연변이 - HGVS 표기: c.19C>T처럼 위치, 원래 염기, >, 바뀐 염기
+유전질환 - 단일유전자질환: 연골무형성증, Marfan, 가족성 고콜레스테롤혈증, 지중해성 빈혈
+유전질환 - 질환과 유전자: 연골무형성증 FGFR3, Marfan FBN1, 다낭콩팥병 PKD1, 고콜레스테롤혈증 LDLR
+데이터베이스 - ClinVar: 변이의 임상적 의미를 누구나 볼 수 있게 공개
+데이터베이스 - HGMD와 OMIM: HGMD는 돌연변이의 종류, OMIM은 유전질환
+데이터베이스 - Entrez gene: 유전자의 설명과 참고 염기서열
+종양 유전자 - 생식세포 변이: BRCA는 몸의 모든 세포에 있어 말초혈액으로 검사
+종양 유전자 - BRCA의 유전과 판정: 상염색체 우성. 병적 변이가 하나만 있어도 병적
+종양 유전자 - BRCA의 예후와 예방: 유방암의 예후는 나쁜 편, 난소암은 오히려 나은 편
+약물유전학 - 와파린: CYP2C9(대사)와 VKORC1(표적)
+약물유전학 - CYP2C19: clopidogrel을 활성형으로 바꿈. PPI 대사
+약물유전학 - 대사형의 판정: 기능이 없는 대립유전자 두 개면 poor, 하나면 intermediate, 없으면 extensive
+DNA 다형성 - STR과 VNTR: STR은 2~7염기(microsatellite), VNTR은 8~80염기(minisatellite)
+DNA 다형성 - SNP: 염기 하나의 차이로 인구의 1% 이상에서 보임

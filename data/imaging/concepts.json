@@ -1,0 +1,1480 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키). tools/concepts.py 참고.",
+ "q": {
+  "26-1": {
+   "r": [
+    "ct#밝기와 감쇄 ⭐"
+   ]
+  },
+  "26-3": {
+   "r": [
+    "ct#공기·뼈·조영제"
+   ]
+  },
+  "22-60": {
+   "r": [
+    "ct#밝기와 감쇄 ⭐"
+   ]
+  },
+  "26-6": {
+   "r": [
+    "ct#기준값 ⭐"
+   ]
+  },
+  "26-5": {
+   "r": [
+    "ct#급성 출혈의 자리 ⭐"
+   ]
+  },
+  "23-2": {
+   "r": [
+    "ct#급성 출혈의 자리 ⭐"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "ct#조직별 값 ⭐"
+   ]
+  },
+  "23-40": {
+   "r": [
+    "ct#기준값 ⭐"
+   ]
+  },
+  "22-59": {
+   "r": [
+    "ct#조직별 값 ⭐"
+   ]
+  },
+  "21-47": {
+   "r": [
+    "ct#기준값 ⭐"
+   ]
+  },
+  "26-2": {
+   "r": [
+    "ct#CT가 유리한 때 ⭐"
+   ]
+  },
+  "25-45": {
+   "r": [
+    "ct#CT가 유리한 때 ⭐"
+   ]
+  },
+  "26-4": {
+   "r": [
+    "ct#MRI가 유리한 때 ⭐"
+   ]
+  },
+  "21-51": {
+   "r": [
+    "ct#MRI가 유리한 때 ⭐"
+   ]
+  },
+  "22-53": {
+   "r": [
+    "mammography#유방 압박 ⭐"
+   ]
+  },
+  "23-7": {
+   "r": [
+    "mammography#유방 압박 ⭐"
+   ]
+  },
+  "26-7": {
+   "r": [
+    "mammography#밀도 4단계 ⭐"
+   ]
+  },
+  "26-8": {
+   "r": [
+    "mammography#TDLU"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "mammography#유방내 림프절"
+   ]
+  },
+  "26-9": {
+   "r": [
+    "mammography#BI-RADS 3 ⭐"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "mri-principle#수소 양성자 ⭐"
+   ]
+  },
+  "25-35": {
+   "r": [
+    "mri-principle#수소 양성자 ⭐"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "mri-principle#T1과 T2 구분 ⭐"
+   ]
+  },
+  "22-62": {
+   "r": [
+    "mri-principle#T1과 T2 구분 ⭐"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "mri-principle#T1에서 밝은 것 ⭐"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "mri-principle#T1에서 밝은 것 ⭐"
+   ]
+  },
+  "22-63": {
+   "r": [
+    "mri-principle#T1에서 밝은 것 ⭐"
+   ]
+  },
+  "23-41": {
+   "r": [
+    "mri-principle#T1에서 밝은 것 ⭐"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "mri-principle#단점과 금기"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "mri-principle#확산강조영상"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "intervention#가장 흔한 동맥 ⭐"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "intervention#가장 흔한 정맥 ⭐"
+   ]
+  },
+  "23-45": {
+   "r": [
+    "intervention#가장 흔한 정맥 ⭐"
+   ]
+  },
+  "23-53": {
+   "r": [
+    "intervention#Seldinger 방법 ⭐"
+   ]
+  },
+  "23-46": {
+   "r": [
+    "intervention#기본 장비"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "intervention#감산 혈관조영(DSA)"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "intervention#배액술에서 피할 것 ⭐"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "intervention#조직검사 유도"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "intervention#활동성 출혈의 CT 소견"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "intervention#동맥색전술(TAE) ⭐"
+   ]
+  },
+  "23-50": {
+   "r": [
+    "intervention#동맥색전술(TAE) ⭐"
+   ]
+  },
+  "23-51": {
+   "r": [
+    "intervention#경피적 혈관성형술(PTA)"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "radiology-overview#의사의 역할 네 가지 ⭐"
+   ]
+  },
+  "23-38": {
+   "r": [
+    "radiology-overview#의사의 역할 네 가지 ⭐"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "radiology-overview#다루는 장비 ⭐"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "radiology-overview#장점 ⭐"
+   ]
+  },
+  "22-64": {
+   "r": [
+    "radiology-overview#장점 ⭐"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "radiology-overview#TACE와 RFA의 순서"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "radiology-overview#정의"
+   ]
+  },
+  "22-52": {
+   "r": [
+    "xray#피폭 줄이기 ⭐"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "xray#피폭 줄이기 ⭐"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "xray#필터"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "xray#광전효과 ⭐"
+   ]
+  },
+  "23-3": {
+   "r": [
+    "xray#광전효과 ⭐"
+   ]
+  },
+  "22-54": {
+   "r": [
+    "xray#Compton 산란"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "xray#대조도와 선예도"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "xray#mAs"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "xray#다섯 단계 ⭐"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "xray#다섯 단계 ⭐"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "xray#다섯 단계 ⭐"
+   ]
+  },
+  "26-31": {
+   "r": [
+    "mri-clinical#열공성 뇌경색"
+   ]
+  },
+  "26-32": {
+   "r": [
+    "mri-clinical#뇌내출혈(ICH)"
+   ]
+  },
+  "26-33": {
+   "r": [
+    "mri-clinical#지주막하출혈(SAH)"
+   ]
+  },
+  "26-34": {
+   "r": [
+    "mri-clinical#간전이"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "mri-clinical#MR spectroscopy"
+   ]
+  },
+  "26-35": {
+   "r": [
+    "contrast#투시의 특징"
+   ]
+  },
+  "26-36": {
+   "r": [
+    "contrast#투시의 특징"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "contrast#가스트로그라핀"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "contrast#상부위장관조영(UGI) ⭐"
+   ]
+  },
+  "26-37": {
+   "r": [
+    "contrast#식도이완불능증"
+   ]
+  },
+  "26-38": {
+   "r": [
+    "contrast#대장암"
+   ]
+  },
+  "26-39": {
+   "r": [
+    "ultrasound#매질"
+   ]
+  },
+  "26-40": {
+   "r": [
+    "ultrasound#매질"
+   ]
+  },
+  "25-26": {
+   "r": [
+    "ultrasound#특징 ⭐"
+   ]
+  },
+  "22-57": {
+   "r": [
+    "ultrasound#특징 ⭐"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "ultrasound#anechoic"
+   ]
+  },
+  "26-42": {
+   "r": [
+    "ultrasound#hypo·iso·hyperechoic ⭐"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "ultrasound#hypo·iso·hyperechoic ⭐"
+   ]
+  },
+  "26-41": {
+   "r": [
+    "ultrasound#Transmission(투과)"
+   ]
+  },
+  "22-56": {
+   "r": [
+    "ultrasound#Reflection(반사) ⭐"
+   ]
+  },
+  "21-44": {
+   "r": [
+    "ultrasound#Refraction(굴절)"
+   ]
+  },
+  "25-25": {
+   "r": [
+    "ultrasound#Reflection(반사) ⭐"
+   ]
+  },
+  "26-44": {
+   "r": [
+    "ultrasound#Reflection(반사) ⭐"
+   ]
+  },
+  "26-43": {
+   "r": [
+    "ultrasound#간 혈관종"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "ultrasound#결석"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "ultrasound#결석"
+   ]
+  },
+  "26-46": {
+   "r": [
+    "nuclear#F-18과 O-15 ⭐"
+   ]
+  },
+  "23-52": {
+   "r": [
+    "nuclear#F-18과 O-15 ⭐"
+   ]
+  },
+  "23-39": {
+   "r": [
+    "nuclear#무엇을 보는가 ⭐"
+   ]
+  },
+  "22-46": {
+   "r": [
+    "nuclear#무엇을 보는가 ⭐"
+   ]
+  },
+  "21-39": {
+   "r": [
+    "nuclear#무엇을 보는가 ⭐"
+   ]
+  },
+  "23-55": {
+   "r": [
+    "nuclear#FDG ⭐"
+   ]
+  },
+  "22-48": {
+   "r": [
+    "nuclear#검사 준비"
+   ]
+  },
+  "26-45": {
+   "r": [
+    "nuclear#전이의 판독 ⭐"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "nuclear#전이의 판독 ⭐"
+   ]
+  },
+  "26-47": {
+   "r": [
+    "molecular#세 단계 ⭐"
+   ]
+  },
+  "25-40": {
+   "r": [
+    "molecular#세 단계 ⭐"
+   ]
+  },
+  "26-48": {
+   "r": [
+    "molecular#Ct 값 ⭐"
+   ]
+  },
+  "25-41": {
+   "r": [
+    "molecular#실시간 PCR"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "molecular#Ct 값 ⭐"
+   ]
+  },
+  "21-1": {
+   "r": [
+    "molecular#Ct 값 ⭐"
+   ]
+  },
+  "26-49": {
+   "r": [
+    "molecular#균형전위 보인자"
+   ]
+  },
+  "26-50": {
+   "r": [
+    "molecular#FISH"
+   ]
+  },
+  "25-42": {
+   "r": [
+    "molecular#NGS"
+   ]
+  },
+  "25-43": {
+   "r": [
+    "molecular#액체생검"
+   ]
+  },
+  "21-5": {
+   "r": [
+    "molecular#HBV 정량과 치료 ⭐"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "molecular#전기영동"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "molecular#RFLP ⭐"
+   ]
+  },
+  "21-4": {
+   "r": [
+    "molecular#RFLP ⭐"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "molecular#ASO 탐색자 ⭐"
+   ]
+  },
+  "21-2": {
+   "r": [
+    "molecular#ASO 탐색자 ⭐"
+   ]
+  },
+  "23-58": {
+   "r": [
+    "molecular#균주 형별검사 ⭐"
+   ]
+  },
+  "21-3": {
+   "r": [
+    "molecular#균주 형별검사 ⭐"
+   ]
+  },
+  "23-60": {
+   "r": [
+    "molecular#HBV 정량과 치료 ⭐"
+   ]
+  },
+  "23-61": {
+   "r": [
+    "molecular#HBV 약제 내성 ⭐"
+   ]
+  },
+  "21-6": {
+   "r": [
+    "molecular#HBV 약제 내성 ⭐"
+   ]
+  },
+  "21-7": {
+   "r": [
+    "molecular#HBV 약제 내성 ⭐"
+   ]
+  },
+  "22-43": {
+   "r": [
+    "molecular#line probe assay"
+   ]
+  },
+  "26-51": {
+   "r": [
+    "genetics#missense와 silent ⭐"
+   ]
+  },
+  "23-1": {
+   "r": [
+    "genetics#nonsense"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "genetics#splice site"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "genetics#큰 결손"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "genetics#HGVS 표기 ⭐"
+   ]
+  },
+  "26-53": {
+   "r": [
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "25-31": {
+   "r": [
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "22-14": {
+   "r": [
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "23-5": {
+   "r": [
+    "genetics#질환과 유전자"
+   ]
+  },
+  "26-54": {
+   "r": [
+    "genetics#ClinVar ⭐"
+   ]
+  },
+  "23-4": {
+   "r": [
+    "genetics#HGMD와 OMIM ⭐"
+   ]
+  },
+  "21-12": {
+   "r": [
+    "genetics#Entrez gene"
+   ]
+  },
+  "26-52": {
+   "r": [
+    "genetics#생식세포 변이"
+   ]
+  },
+  "25-33": {
+   "r": [
+    "genetics#BRCA의 유전과 판정 ⭐"
+   ]
+  },
+  "23-6": {
+   "r": [
+    "genetics#BRCA의 유전과 판정 ⭐"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "genetics#BRCA의 유전과 판정 ⭐"
+   ]
+  },
+  "21-14": {
+   "r": [
+    "genetics#BRCA의 유전과 판정 ⭐"
+   ]
+  },
+  "25-34": {
+   "r": [
+    "genetics#와파린 ⭐"
+   ]
+  },
+  "23-9": {
+   "r": [
+    "genetics#와파린 ⭐"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "genetics#CYP2C19"
+   ]
+  },
+  "26-55": {
+   "r": [
+    "genetics#대사형의 판정"
+   ]
+  },
+  "26-56": {
+   "r": [
+    "genetics#STR과 VNTR"
+   ]
+  },
+  "26-57": {
+   "r": [
+    "transfusion#목적 ⭐"
+   ]
+  },
+  "25-36": {
+   "r": [
+    "transfusion#목적 ⭐"
+   ]
+  },
+  "22-7": {
+   "r": [
+    "transfusion#목적 ⭐"
+   ]
+  },
+  "23-63": {
+   "r": [
+    "transfusion#목적 ⭐"
+   ]
+  },
+  "22-1": {
+   "r": [
+    "transfusion#혈액형 검사가 필요한 때 ⭐"
+   ]
+  },
+  "21-16": {
+   "r": [
+    "transfusion#혈액형 검사가 필요한 때 ⭐"
+   ]
+  },
+  "25-37": {
+   "r": [
+    "transfusion#응집의 원리 ⭐"
+   ]
+  },
+  "22-8": {
+   "r": [
+    "transfusion#제타전위의 자리"
+   ]
+  },
+  "22-9": {
+   "r": [
+    "transfusion#응집의 원리 ⭐"
+   ]
+  },
+  "22-2": {
+   "r": [
+    "transfusion#ABO 신생아용혈 ⭐"
+   ]
+  },
+  "22-10": {
+   "r": [
+    "transfusion#항원과 유전자"
+   ]
+  },
+  "23-64": {
+   "r": [
+    "transfusion#신생아의 ABO"
+   ]
+  },
+  "26-58": {
+   "r": [
+    "transfusion#weak D 검사 ⭐"
+   ]
+  },
+  "23-65": {
+   "r": [
+    "transfusion#anti-D 시약"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "transfusion#weak D 검사 ⭐"
+   ]
+  },
+  "22-12": {
+   "r": [
+    "transfusion#Rh 유전자"
+   ]
+  },
+  "23-42": {
+   "r": [
+    "transfusion#anti-D 시약"
+   ]
+  },
+  "25-38": {
+   "r": [
+    "transfusion#weak D 검사 ⭐"
+   ]
+  },
+  "22-3": {
+   "r": [
+    "transfusion#간접검사 ⭐"
+   ]
+  },
+  "26-59": {
+   "r": [
+    "transfusion#선별과 동정"
+   ]
+  },
+  "23-43": {
+   "r": [
+    "transfusion#type & screening"
+   ]
+  },
+  "22-4": {
+   "r": [
+    "transfusion#뜻과 임상 의의 ⭐"
+   ]
+  },
+  "22-6": {
+   "r": [
+    "transfusion#직접검사 ⭐"
+   ]
+  },
+  "23-44": {
+   "r": [
+    "transfusion#간접검사 ⭐"
+   ]
+  },
+  "26-60": {
+   "r": [
+    "transfusion#단계와 한계 ⭐"
+   ]
+  },
+  "25-39": {
+   "r": [
+    "transfusion#주교차시험"
+   ]
+  },
+  "26-61": {
+   "r": [
+    "glucose-lipid#고위험군의 경구당부하검사 ⭐"
+   ]
+  },
+  "26-62": {
+   "r": [
+    "glucose-lipid#증상이 있을 때"
+   ]
+  },
+  "25-1": {
+   "r": [
+    "glucose-lipid#고위험군의 경구당부하검사 ⭐"
+   ]
+  },
+  "25-2": {
+   "r": [
+    "glucose-lipid#진단에 쓰는 검체"
+   ]
+  },
+  "26-64": {
+   "r": [
+    "glucose-lipid#원심분리 지연"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "glucose-lipid#진단 기준 ⭐"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "glucose-lipid#진단 기준 ⭐"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "glucose-lipid#저혈당의 원인"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "glucose-lipid#케톤 검사 ⭐"
+   ]
+  },
+  "26-82": {
+   "r": [
+    "glucose-lipid#HbA1c ⭐"
+   ]
+  },
+  "26-63": {
+   "r": [
+    "glucose-lipid#당화알부민 ⭐"
+   ]
+  },
+  "25-3": {
+   "r": [
+    "glucose-lipid#당화알부민 ⭐"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "glucose-lipid#HbA1c ⭐"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "glucose-lipid#당화알부민 ⭐"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "glucose-lipid#당화알부민 ⭐"
+   ]
+  },
+  "25-4": {
+   "r": [
+    "glucose-lipid#비공복 검사 ⭐"
+   ]
+  },
+  "26-67": {
+   "r": [
+    "glucose-lipid#비공복 검사 ⭐"
+   ]
+  },
+  "23-8": {
+   "r": [
+    "glucose-lipid#비공복 검사 ⭐"
+   ]
+  },
+  "26-65": {
+   "r": [
+    "glucose-lipid#Lp(a) ⭐"
+   ]
+  },
+  "22-24": {
+   "r": [
+    "glucose-lipid#Lp(a) ⭐"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "glucose-lipid#고지혈증 유형과 위험"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "glucose-lipid#지단백의 대사"
+   ]
+  },
+  "26-66": {
+   "r": [
+    "protein-gi#다발성 골수종"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "protein-gi#단클론성 피크 ⭐"
+   ]
+  },
+  "21-25": {
+   "r": [
+    "protein-gi#단클론성 피크 ⭐"
+   ]
+  },
+  "22-42": {
+   "r": [
+    "protein-gi#면역고정 전기영동 읽기 ⭐"
+   ]
+  },
+  "23-56": {
+   "r": [
+    "protein-gi#면역고정 전기영동 읽기 ⭐"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "protein-gi#알부민"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "protein-gi#비타민 D 결핍"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "protein-gi#요오드 결핍 ⭐"
+   ]
+  },
+  "26-68": {
+   "r": [
+    "protein-gi#담즙정체 ⭐"
+   ]
+  },
+  "25-5": {
+   "r": [
+    "protein-gi#담즙정체 ⭐"
+   ]
+  },
+  "25-6": {
+   "r": [
+    "protein-gi#알코올성 간질환"
+   ]
+  },
+  "26-69": {
+   "r": [
+    "protein-gi#암모니아 검체"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "protein-gi#간세포 손상 ⭐"
+   ]
+  },
+  "21-31": {
+   "r": [
+    "protein-gi#간세포 손상 ⭐"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "protein-gi#간의 합성능과 예후"
+   ]
+  },
+  "23-48": {
+   "r": [
+    "protein-gi#간세포 손상 ⭐"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "protein-gi#간접 빌리루빈 ⭐"
+   ]
+  },
+  "21-30": {
+   "r": [
+    "protein-gi#직접 빌리루빈"
+   ]
+  },
+  "26-70": {
+   "r": [
+    "protein-gi#급성 췌장염 ⭐"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "protein-gi#급성 췌장염 ⭐"
+   ]
+  },
+  "25-8": {
+   "r": [
+    "protein-gi#염증성 장질환과 과민성 장"
+   ]
+  },
+  "23-33": {
+   "r": [
+    "protein-gi#대변 잠혈검사 ⭐"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "protein-gi#트로포닌 ⭐"
+   ]
+  },
+  "23-49": {
+   "r": [
+    "protein-gi#hsCRP ⭐"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "protein-gi#동맥혈 정상값 ⭐"
+   ]
+  },
+  "26-71": {
+   "r": [
+    "endocrine1#첫 검사 ⭐"
+   ]
+  },
+  "25-9": {
+   "r": [
+    "endocrine1#첫 검사 ⭐"
+   ]
+  },
+  "26-72": {
+   "r": [
+    "endocrine1#그레이브스병"
+   ]
+  },
+  "26-73": {
+   "r": [
+    "endocrine1#일차성 기능저하증"
+   ]
+  },
+  "26-74": {
+   "r": [
+    "endocrine1#신생아 선별검사"
+   ]
+  },
+  "26-75": {
+   "r": [
+    "endocrine1#sick euthyroid"
+   ]
+  },
+  "23-36": {
+   "r": [
+    "endocrine1#첫 검사 ⭐"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "endocrine1#고칼슘혈증의 첫 검사"
+   ]
+  },
+  "23-35": {
+   "r": [
+    "endocrine1#일차성 부갑상샘기능항진증"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "endocrine1#이차성 부갑상샘기능항진증"
+   ]
+  },
+  "26-76": {
+   "r": [
+    "endocrine1#쿠싱증후군 선별"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "endocrine1#코르티솔의 일중변동"
+   ]
+  },
+  "26-77": {
+   "r": [
+    "endocrine1#일차성 알도스테론증"
+   ]
+  },
+  "26-78": {
+   "r": [
+    "endocrine2-immune#갈색세포종"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "endocrine2-immune#검사가 아닌 것 고르기"
+   ]
+  },
+  "23-34": {
+   "r": [
+    "endocrine2-immune#말단비대증 ⭐"
+   ]
+  },
+  "21-29": {
+   "r": [
+    "endocrine2-immune#성조숙증과 성장호르몬 결핍"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "endocrine2-immune#SIADH ⭐"
+   ]
+  },
+  "26-80": {
+   "r": [
+    "endocrine2-immune#DSA"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "endocrine2-immune#HLA 검사의 종류"
+   ]
+  },
+  "26-81": {
+   "r": [
+    "endocrine2-immune#competitive법"
+   ]
+  },
+  "21-32": {
+   "r": [
+    "endocrine2-immune#후크 효과"
+   ]
+  },
+  "23-62": {
+   "r": [
+    "endocrine2-immune#prozone"
+   ]
+  },
+  "23-66": {
+   "r": [
+    "endocrine2-immune#prozone"
+   ]
+  },
+  "26-79": {
+   "r": [
+    "endocrine2-immune#유세포분석의 활용"
+   ]
+  },
+  "21-8": {
+   "r": [
+    "endocrine2-immune#산점도 읽기"
+   ]
+  },
+  "21-9": {
+   "r": [
+    "endocrine2-immune#체액면역 검사 ⭐"
+   ]
+  },
+  "22-45": {
+   "r": [
+    "endocrine2-immune#체액면역 검사 ⭐"
+   ]
+  },
+  "23-59": {
+   "r": [
+    "endocrine2-immune#세포면역 검사 ⭐"
+   ]
+  },
+  "V01": {
+   "r": [
+    "ct#기준값 ⭐",
+    "ct#조직별 값 ⭐"
+   ]
+  },
+  "V02": {
+   "r": [
+    "ct#MRI가 유리한 때 ⭐",
+    "ct#CT가 유리한 때 ⭐"
+   ]
+  },
+  "V03": {
+   "r": [
+    "mammography#BI-RADS 4·5·6",
+    "mammography#BI-RADS 3 ⭐"
+   ]
+  },
+  "V04": {
+   "r": [
+    "mammography#유방 압박 ⭐"
+   ]
+  },
+  "V05": {
+   "r": [
+    "mri-principle#T1에서 밝은 것 ⭐"
+   ]
+  },
+  "V06": {
+   "r": [
+    "mri-principle#단점과 금기",
+    "mri-principle#장점"
+   ]
+  },
+  "V07": {
+   "r": [
+    "intervention#배액술에서 피할 것 ⭐"
+   ]
+  },
+  "V08": {
+   "r": [
+    "intervention#기관지동맥색전술",
+    "intervention#동맥색전술(TAE) ⭐"
+   ]
+  },
+  "V09": {
+   "r": [
+    "radiology-overview#TACE와 RFA의 순서"
+   ]
+  },
+  "V10": {
+   "r": [
+    "xray#광전효과 ⭐",
+    "xray#Compton 산란"
+   ]
+  },
+  "V11": {
+   "r": [
+    "xray#피폭 줄이기 ⭐",
+    "xray#콜리메이터",
+    "xray#Compton 산란"
+   ]
+  },
+  "V12": {
+   "r": [
+    "mri-clinical#DWI와 ADC",
+    "mri-clinical#열공성 뇌경색"
+   ]
+  },
+  "V13": {
+   "r": [
+    "contrast#식도이완불능증",
+    "contrast#식도암과 Boerhaave"
+   ]
+  },
+  "V14": {
+   "r": [
+    "contrast#가스트로그라핀",
+    "contrast#바륨"
+   ]
+  },
+  "V15": {
+   "r": [
+    "ultrasound#결석",
+    "ultrasound#Reflection(반사) ⭐"
+   ]
+  },
+  "V16": {
+   "r": [
+    "ultrasound#anechoic",
+    "ultrasound#Transmission(투과)"
+   ]
+  },
+  "V17": {
+   "r": [
+    "nuclear#I-123과 I-131",
+    "nuclear#I-131 치료"
+   ]
+  },
+  "V18": {
+   "r": [
+    "nuclear#검사 준비",
+    "nuclear#정상 섭취"
+   ]
+  },
+  "V19": {
+   "r": [
+    "molecular#Ct 값 ⭐"
+   ]
+  },
+  "V20": {
+   "r": [
+    "molecular#균형전위 보인자",
+    "molecular#핵형 표기"
+   ]
+  },
+  "V21": {
+   "r": [
+    "molecular#MLPA와 CMA",
+    "molecular#FISH"
+   ]
+  },
+  "V22": {
+   "r": [
+    "molecular#액체생검"
+   ]
+  },
+  "V23": {
+   "r": [
+    "genetics#nonsense",
+    "genetics#HGVS 표기 ⭐"
+   ]
+  },
+  "V24": {
+   "r": [
+    "genetics#질환과 유전자",
+    "genetics#단일유전자질환 ⭐"
+   ]
+  },
+  "V25": {
+   "r": [
+    "genetics#BRCA의 유전과 판정 ⭐",
+    "genetics#생식세포 변이"
+   ]
+  },
+  "V26": {
+   "r": [
+    "genetics#대사형의 판정",
+    "genetics#CYP2C19"
+   ]
+  },
+  "V27": {
+   "r": [
+    "transfusion#weak D 검사 ⭐",
+    "transfusion#partial D"
+   ]
+  },
+  "V28": {
+   "r": [
+    "transfusion#뜻과 임상 의의 ⭐"
+   ]
+  },
+  "V29": {
+   "r": [
+    "transfusion#직접검사 ⭐",
+    "transfusion#간접검사 ⭐"
+   ]
+  },
+  "V30": {
+   "r": [
+    "transfusion#결과 해석",
+    "transfusion#단계와 한계 ⭐"
+   ]
+  },
+  "V31": {
+   "r": [
+    "glucose-lipid#HbA1c가 틀리는 때",
+    "glucose-lipid#당화알부민 ⭐"
+   ]
+  },
+  "V32": {
+   "r": [
+    "endocrine1#일차성 기능저하증"
+   ]
+  },
+  "V33": {
+   "r": [
+    "endocrine1#고칼슘혈증의 첫 검사"
+   ]
+  },
+  "V34": {
+   "r": [
+    "endocrine2-immune#후크 효과",
+    "endocrine2-immune#sandwich법"
+   ]
+  },
+  "FA-01": {
+   "r": [
+    "glucose-lipid#진단에 쓰는 검체",
+    "glucose-lipid#HbA1c ⭐"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "protein-gi#염증성 장질환과 과민성 장"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "endocrine2-immune#갈색세포종",
+    "endocrine2-immune#검사가 아닌 것 고르기"
+   ]
+  },
+  "FA-04": {
+   "r": [
+    "endocrine2-immune#프로락틴선종"
+   ]
+  },
+  "FA-05": {
+   "r": [
+    "endocrine2-immune#말단비대증 ⭐"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "endocrine2-immune#성조숙증과 성장호르몬 결핍"
+   ]
+  },
+  "FA-07": {
+   "r": [
+    "endocrine2-immune#HLA 검사의 종류"
+   ]
+  },
+  "FA-08": {
+   "r": [
+    "endocrine2-immune#competitive법",
+    "endocrine2-immune#sandwich법"
+   ]
+  },
+  "FA-09": {
+   "r": [
+    "endocrine2-immune#sandwich법"
+   ]
+  },
+  "FA-10": {
+   "r": [
+    "endocrine2-immune#갈색세포종"
+   ]
+  },
+  "FA-11": {
+   "r": [
+    "transfusion#type & screening",
+    "transfusion#선별과 동정"
+   ]
+  }
+ }
+}

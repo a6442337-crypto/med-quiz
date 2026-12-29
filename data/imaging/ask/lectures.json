@@ -1,0 +1,121 @@
+[
+ {
+  "lec": 1,
+  "title": "영상검사의 이해",
+  "prof": "김현철",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "X선 촬영의 원리",
+  "prof": "김현철",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "조영검사",
+  "prof": "김진웅",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "전산화단층촬영(CT)",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "유방촬영술",
+  "prof": "홍준형",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "초음파검사",
+  "prof": "김진웅",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "자기공명영상(MRI)",
+  "prof": "송상국",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "MRI의 임상적 활용",
+  "prof": "김현철",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "인터벤션 영상의학",
+  "prof": "송상국",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "탄수화물·지질 검사",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "단백질·비타민·소화기 검사",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "분자진단의 기본적 이해와 활용",
+  "prof": "신주현",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "인간분자유전학",
+  "prof": "강성호",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "내분비계 검사 I",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "핵의학 총론",
+  "prof": "하정민",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "내분비계 검사 II·진단면역검사",
+  "prof": "김상미",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "수혈의학검사 기법의 원리",
+  "prof": "박건",
+  "ver": "검안",
+  "file": "lec17.txt"
+ }
+]
