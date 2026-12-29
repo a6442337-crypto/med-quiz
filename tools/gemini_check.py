@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """Gemini 초안 검사 (docs/gemini-draft.md). 모델 없이 코드로만 근거를 대조한다.
 
-  python3 tools/gemini_check.py drafts/<id>.json              오류·주의 출력 (오류가 있으면 exit 1)
-  python3 tools/gemini_check.py drafts/<id>.json --review     Claude 검토용: 걸린 줄 + 표본(5줄마다 하나)만 근거와 함께 출력
-  python3 tools/gemini_check.py drafts/<id>.json --html 파일  요약표 HTML로 저장(그림 없음)
-  python3 tools/gemini_check.py drafts/<id>.json --compare data/<slug>/summary/<이름>.html   이미 있는 표와 비교
+  python3 tools/gemini_check.py <초안.json>             오류·주의 출력 (오류가 있으면 exit 1)
+  python3 tools/gemini_check.py <초안.json> --review    Claude 검토용: 걸린 것 + 표본(다섯에 하나)을 근거와 함께 출력. 변형문제는 전부
+  python3 tools/gemini_check.py <초안.json> --out 파일  사이트에 넣을 모양으로 저장 (요약표 HTML · 변형문제 JSON · concepts.py apply용 연결표)
+  python3 tools/gemini_check.py <초안.json> --compare data/<slug>/summary/<이름>.html   이미 있는 요약표와 비교
 
-오류: 인용문이 원문에 없음, 근거 없는 줄, 근거에 없는 출제 표시, 형식·금지어.
-주의: 근거에 없는 숫자, 빠진 출제 표시, 표에 들어가지 않은 올해 강조(26Pま) 줄.
-인용문이 맞아도 해석이 틀릴 수 있다. 이 검사를 통과했다고 내용이 맞다는 뜻은 아니다.
+인용문이 원문에 있어도 해석이 틀릴 수 있다. 이 검사를 통과했다고 내용이 맞다는 뜻은 아니다.
+kind: summary(요약표) · variants(변형문제) · concepts(관련 개념 연결) · audit(해설 대조). concepts만 beautifulsoup4·pyyaml이 필요하다.
 """
 import argparse, html, json, pathlib, re, sys, unicodedata
 
@@ -16,6 +15,7 @@ R = pathlib.Path(__file__).resolve().parent.parent  # 기본 파이썬만으로 
 
 HEAD = ['분류', '개념', '핵심 내용', '비교 · 예시', '기출 포인트']
 COLS = [9, 15, 35, 20, 21]
+LONG = 240  # 한 칸 글자 수가 이보다 길면 주의
 NEAR = 2  # 출제 표시는 인용한 줄의 앞뒤 몇 줄까지 근거로 본다(표시만 다음 줄에 있는 경우)
 # 22ま · 21,22,23Pま · 18~20ま · 王ま · Pま
 MARK = re.compile(r'((?:(?:\d{2}|王)(?:\s*[,.~～·]\s*|(?=王)))*(?:\d{2}|王)?)\s*([Pp]?)[まマ]')
@@ -58,6 +58,38 @@ def nums(text):
     return set(re.findall(r'\d+(?:\.\d+)?', plain(text)))
 
 
+def question_text(p):
+    return plain(' '.join([p.get('stem', ''), *p.get('o', []), str(p.get('A', '')), p.get('E', ''), p.get('N', '')]))
+
+
+def cite(x, lines, past, e, w):
+    """근거 하나를 원문과 대조 → (종류, 줄 번호 또는 문항, 근거 글) 또는 None. 오류·주의는 e·w에 더한다."""
+    q = str(x.get('q', ''))
+    if len(flat(q)) < 8:
+        e.append(f'인용이 너무 짧음: "{q}"')
+    elif 'past' in x:
+        p = past.get(x['past'])
+        if not p:
+            e.append(f"없는 문항 {x['past']}")
+        elif flat(q) not in flat(question_text(p)):
+            e.append(f"문항 {x['past']}에 없는 인용: \"{q[:50]}\"")
+        else:
+            return 'past', p, question_text(p) + ' ' + str(x['past'])
+    else:
+        l = x.get('l')
+        if not isinstance(l, int) or not 1 <= l < len(lines):
+            e.append(f'줄 번호가 잘못됨: {l}')
+        elif flat(q) in flat(lines[l]):
+            return 'line', l, lines[l]
+        else:
+            at = [i for i, s in enumerate(lines) if flat(q) in flat(s)]
+            if at:
+                w.append(f'줄 번호가 다름: L{l} → L{at[0]}')
+                return 'line', at[0], lines[at[0]]
+            e.append(f'원문에 없는 인용(L{l}): "{q[:50]}"')
+    return None
+
+
 def load(path):
     d = json.loads(pathlib.Path(path).read_text(encoding='utf-8'))
     if not re.fullmatch(r'[a-z0-9]+', str(d.get('slug', ''))) or not isinstance(d.get('lec'), int):
@@ -71,11 +103,9 @@ def load(path):
     return d, lines, past
 
 
-def check(d, lines, past):
+def check_summary(d, lines, past):
     """→ (표 전체 오류, 표 전체 주의, 줄마다 [오류, 주의])"""
     errs, warns, per = [], [], []
-    if d.get('kind') != 'summary':
-        errs.append(f"모르는 kind: {d.get('kind')}")
     if d.get('head') != HEAD:
         errs.append(f'head는 {HEAD}이어야 함')
     if not str(d.get('title', '')).strip():
@@ -83,8 +113,6 @@ def check(d, lines, past):
     rows = d.get('rows') or []
     if not rows:
         errs.append('rows 없음')
-    if PRIVATE.search(nfc(json.dumps(d, ensure_ascii=False))):
-        errs.append('전화번호 또는 "○○ 학우" 표기가 있음')
     used, names, groups = set(), set(), []
     for r in rows:
         e, w = [], []
@@ -117,38 +145,21 @@ def check(d, lines, past):
             e.append('근거(ev) 없음')
         near, cited, proof = '', '', ''
         for x in ev:
-            q = str(x.get('q', ''))
-            if len(flat(q)) < 8:
-                e.append(f'인용이 너무 짧음: "{q}"')
+            c = cite(x, lines, past, e, w)
+            if not c:
                 continue
-            if 'past' in x:
-                p = past.get(x['past'])
-                if not p:
-                    e.append(f"없는 문항 {x['past']}")
-                    continue
-                src = ' '.join([p.get('stem', ''), *p.get('o', []), str(p.get('A', '')), p.get('E', ''), p.get('N', '')])
-                if flat(q) not in flat(plain(src)):
-                    e.append(f"문항 {x['past']}에 없는 인용: \"{q[:50]}\"")
-                    continue
-                y = {f'{int(v) % 100:02d}ま' for v in p.get('y', [])}
-                near += ' ' + ' '.join(y)
-                proof += ' ' + plain(src) + ' ' + str(x['past'])
-                continue
-            l = x.get('l')
-            if not isinstance(l, int) or not 1 <= l < len(lines):
-                e.append(f'줄 번호가 잘못됨: {l}')
-                continue
-            if flat(q) not in flat(lines[l]):
-                at = [i for i, s in enumerate(lines) if flat(q) in flat(s)]
-                if not at:
-                    e.append(f'원문에 없는 인용(L{l}): "{q[:50]}"')
-                    continue
-                w.append(f'줄 번호가 다름: L{l} → L{at[0]}')
-                l = at[0]
-            used.add(l)
-            cited += ' ' + lines[l]
-            proof += ' ' + lines[l]
-            near += ' ' + ' '.join(lines[max(1, l - NEAR):l + NEAR + 1])
+            proof += ' ' + c[2]
+            if c[0] == 'past':
+                near += ' ' + ' '.join(f'{int(v) % 100:02d}ま' for v in c[1].get('y', []))
+            else:
+                used.add(c[1])
+                cited += ' ' + c[2]
+                near += ' ' + ' '.join(lines[max(1, c[1] - NEAR):c[1] + NEAR + 1])
+        for qid, ans in re.findall(r'(\d\d-(?:2Q-)?\d+)\D{0,3}정답 ?([①-⑤])', plain(' '.join(cells))):
+            if qid in past and ans not in str(past[qid].get('A', '')):
+                e.append(f"{qid} 정답은 {past[qid].get('A')}인데 {ans}로 적음")
+        if any(len(plain(c)) > LONG for c in cells):
+            w.append(f'한 칸이 {LONG}자를 넘음(개념을 나눌 것)')
         given = r.get('marks') if isinstance(r.get('marks'), list) else []
         got = marks(' '.join(map(str, given)))
         odd = [m for m in given if marks(str(m)) != {nfc(m)}]
@@ -166,6 +177,198 @@ def check(d, lines, past):
         if '26Pま' in marks(s) and i not in skipped and not any(abs(i - u) <= NEAR for u in used):
             warns.append(f'표에 없는 26Pま 줄 L{i}: {s.strip()[:60]}')
     return errs, warns, per
+
+
+def bank(slug, lec=None):
+    """과목의 모든 문항 {id: 문항}. lec을 주면 근거(B)나 lec이 그 강의인 것만."""
+    out = {}
+    for f in ('past', 'variants'):
+        p = R / 'data' / slug / f'{f}.json'
+        for q in json.loads(p.read_text(encoding='utf-8')) if p.exists() else []:
+            m = re.search(r'(\d+)번', q.get('B') or '')
+            if not q.get('dyn') and (lec is None or (q.get('lec') or (int(m[1]) if m else 0)) == lec):
+                out[q['id']] = q
+    return out
+
+
+def check_variants(d, lines, past):
+    """변형문제 초안. 선지마다 정답 여부와 까닭·근거를 적게 해 앞뒤가 맞는지 본다. 정답이 하나뿐인지는 사람이(Claude가) 봐야 한다."""
+    errs, warns, per = [], [], []
+    items = d.get('items') or []
+    if not items:
+        errs.append('items 없음')
+    meta = json.loads((R / 'data' / d['slug'] / 'meta.json').read_text(encoding='utf-8'))
+    chs = {c['id']: c for c in meta['ch']}
+    old, ids, stems = bank(d['slug']), set(), set()
+    old_stems = {flat(plain(q.get('stem', ''))): i for i, q in old.items()}
+    for x in items:
+        e, w = [], []
+        per.append((e, w))
+        i, o, why, a = str(x.get('id', '')), x.get('o'), x.get('why'), x.get('a')
+        if not re.fullmatch(r'G\d{2,3}', i) or i in ids:
+            e.append('id는 겹치지 않는 G01 형식이어야 함')
+        ids.add(i)
+        if x.get('base') is not None and x['base'] not in past:
+            e.append(f"원본 {x.get('base')} 없음")
+        if x.get('base') is None and d.get('mode') not in ('pm', 'rt'):
+            e.append('원본(base) 없음')
+        if x.get('lv') not in ('minor', 'major'):
+            e.append('lv는 minor 또는 major')
+        c = chs.get(x.get('ch'))
+        if not c:
+            e.append(f"ch {x.get('ch')} 없음")
+        elif c.get('mode') == 'repeat' and d.get('mode') not in ('pm', 'rt'):
+            e.append('기출을 그대로 내는(repeat) 교수님 파트에는 만들지 않음')
+        st = flat(plain(x.get('stem', '')))
+        if len(st) < 8:
+            e.append('발문 없음')
+        if st in stems or st in old_stems:
+            w.append(f"발문이 다른 문항과 똑같음({old_stems.get(st, '초안 안')})")
+        stems.add(st)
+        for k in ('g', 'E', 'vn'):
+            if not str(x.get(k, '')).strip():
+                e.append(f'{k} 비어 있음')
+        body = ' '.join(map(str, [x.get('stem', ''), x.get('E', ''), *(o if isinstance(o, list) else [])]))
+        if re.search(r'<(?!/?(?:b|br|div)>)[a-zA-Z/]', body):
+            e.append('쓸 수 없는 태그')
+        if not isinstance(o, list) or len(o) != 5 or len({flat(plain(s)) for s in o}) != 5:
+            e.append('선지는 서로 다른 5개여야 함')
+            continue
+        if not isinstance(a, int) or not 0 <= a < 5:
+            e.append('a는 0~4')
+            continue
+        if not isinstance(why, list) or len(why) != 5:
+            e.append('why는 선지마다 하나씩 5개')
+            continue
+        if [k for k, y in enumerate(why) if y.get('key') is True] != [a]:
+            e.append('why의 key가 true인 선지가 정답(a) 하나와 맞지 않음')
+        for k, y in enumerate(why):
+            got = [cite(v, lines, past, e, w) for v in y.get('ev') or []]
+            if not str(y.get('t', '')).strip():
+                e.append(f'{k + 1}번 선지의 까닭이 없음')
+            if not any(got):
+                (e if k == a else w).append(f'{k + 1}번 선지의 근거가 없음')
+    cnt = [sum(x.get('a') == k for x in items) for k in range(5)]
+    if len(items) >= 5 and max(cnt) > .4 * len(items):
+        warns.append(f'정답 위치가 쏠림 {cnt}')
+    return errs, warns, per
+
+
+def check_concepts(d, lines, past):
+    """문항 ↔ 요약표 행 연결 초안."""
+    sys.path.insert(0, str(R / 'tools'))
+    import concepts
+    errs, warns, per = [], [], []
+    idx = concepts.row_index(d['slug'])
+    find = concepts.resolver(idx)
+    qs, seen = bank(d['slug']), set()
+    src = R / 'data' / d['slug'] / 'concepts.json'
+    have = set(json.loads(src.read_text(encoding='utf-8')).get('q', {})) if src.exists() else set()
+    want = set(d.get('ids') or []) or set(bank(d['slug'], d['lec'])) - have
+    word = lambda s: {t[k:k + 2] for t in re.findall(r'[가-힣]{2,}', s) for k in range(len(t) - 1)} | set(re.findall(r'[a-z]{3,}', s.lower()))
+    for x in d.get('links') or []:
+        e, w = [], []
+        per.append((e, w))
+        i, r = x.get('q'), x.get('r')
+        if i not in qs or i in seen:
+            e.append(f'없는 문항이거나 두 번 나옴: {i}')
+            continue
+        seen.add(i)
+        if not isinstance(r, list) or not 1 <= len(r) <= 3:
+            e.append('행은 1~3개')
+            continue
+        bad = [y for y in r if not find(str(y))]
+        if bad:
+            e.append(f'없는 요약표 행 {bad}')
+        if not str(x.get('why', '')).strip():
+            e.append('why 없음')
+        for y in r:
+            if find(str(y)) and len(word(idx[find(y)][2]['text']) & word(question_text(qs[i]))) < 4:
+                w.append(f'문항과 겹치는 낱말이 거의 없음: {y}')
+    seen |= {x.get('q') for x in d.get('none') or [] if str(x.get('why', '')).strip()}
+    if want - seen:
+        errs.append(f'빠진 문항 {len(want - seen)}개: {sorted(want - seen)[:10]}')
+    return errs, warns, per
+
+
+def check_audit(d, lines, past):
+    """이미 있는 해설을 강의 본문과 대조한 결과."""
+    errs, warns, per = [], [], []
+    qs, seen = bank(d['slug']), set()
+    want = set(d.get('ids') or []) or set(bank(d['slug'], d['lec']))
+    for x in d.get('items') or []:
+        e, w = [], []
+        per.append((e, w))
+        i, v = x.get('q'), x.get('verdict')
+        if i not in qs or i in seen:
+            e.append(f'없는 문항이거나 두 번 나옴: {i}')
+            continue
+        seen.add(i)
+        if v not in ('맞음', '다름', '근거없음'):
+            e.append('verdict는 맞음 · 다름 · 근거없음')
+        got = [cite(y, lines, past, e, w) for y in x.get('ev') or []]
+        if v in ('맞음', '다름') and not any(g and g[0] == 'line' for g in got):
+            e.append('강의 본문 근거가 없음')
+        if v in ('다름', '근거없음'):
+            if not str(x.get('note', '')).strip():
+                e.append('note 없음')
+            if len(flat(x.get('claim', ''))) < 4 or flat(x['claim']) not in flat(question_text(qs[i])):
+                e.append('claim이 그 문항에 없는 글임')
+    if want - seen:
+        errs.append(f'빠진 문항 {len(want - seen)}개: {sorted(want - seen)[:10]}')
+    return errs, warns, per
+
+
+CHECK = {'summary': check_summary, 'variants': check_variants, 'concepts': check_concepts, 'audit': check_audit}
+ROWS = {'summary': 'rows', 'variants': 'items', 'concepts': 'links', 'audit': 'items'}
+
+
+def convert(d, past):
+    """사이트에 넣을 모양으로. 변형문제는 ok:false로 두고 Claude가 확인한 뒤 ok·vb·id를 정한다."""
+    if d['kind'] == 'summary':
+        return render(d)
+    if d['kind'] == 'concepts':
+        import concepts
+        rev, find = {v: k for k, v in concepts.codes(d['slug']).items()}, concepts.resolver(concepts.row_index(d['slug']))
+        return ''.join(f"{x['q']} {' '.join(rev[find(r)] for r in x['r'])}\n" for x in d['links'])  # concepts.py apply가 읽는 연결표
+    if d['kind'] == 'variants':
+        lec = json.loads((R / 'data' / d['slug'] / 'ask' / 'lectures.json').read_text(encoding='utf-8'))
+        lec = lec.get('lectures', lec) if isinstance(lec, dict) else lec
+        t = next((l for l in (lec.values() if isinstance(lec, dict) else lec) if int(l.get('lec', l.get('n', 0))) == d['lec']), {})
+        out = []
+        for x in d['items']:
+            b = x.get('base')
+            n = f"20{b[:2]}년 {b.split('-', 1)[1]}번 변형" if b else '기출 없음'
+            stem = nfc(x['stem'])
+            y = {'id': x['id'], 'ch': x['ch'], 'g': x['g'], 'base': b, 'lv': x['lv'], 'stem': stem if stem.startswith('<div>') else f'<div>{stem}</div>',
+                 'o': x['o'], 'a': x['a'], 'E': x['E'], 'B': f"26 학습부 {d['lec']:02d}번({t.get('ver', '')}) · {t.get('title', '')}", 'N': n, 'vn': x['vn'],
+                 'img': [], 'v': True, 'ok': False, 'y': []}
+            if d.get('mode'):
+                y['lec'] = d['lec']
+            out.append(y)
+        return json.dumps(out, ensure_ascii=False, indent=1) + '\n'
+    sys.exit('audit은 바꿀 모양이 없음(--review로 볼 것)')
+
+
+def show(kind, i, r):
+    """검토용 출력"""
+    ev = lambda xs, pad='   ': [print(f"{pad}근거 {x.get('past') or 'L' + str(x.get('l'))}: {x.get('q')}") for x in xs or []]
+    if kind == 'summary':
+        print(f"--- {i}번 「{r.get('name')}」 {' '.join(map(str, r.get('marks') or []))}")
+        for c in r.get('cells') or []:
+            print('   ·', plain(c))
+        ev(r.get('ev'))
+    elif kind == 'variants':
+        print(f"--- {r.get('id')} (원본 {r.get('base')}, {r.get('lv')}) {plain(r.get('stem', ''))}")
+        for k, (o, y) in enumerate(zip(r.get('o') or [], r.get('why') or [])):
+            print(f"   {'★' if k == r.get('a') else ' '}{k + 1}) {plain(o)} — {y.get('t')}")
+            ev(y.get('ev'), '        ')
+        print('   해설:', plain(r.get('E', '')), '\n   바꾼 점:', r.get('vn'))
+    elif kind == 'concepts':
+        print(f"--- {r.get('q')} → {r.get('r')}  {r.get('why')}")
+    else:
+        print(f"--- {r.get('q')} {r.get('verdict')}: “{r.get('claim', '')}” {r.get('note', '')}")
+        ev(r.get('ev'))
 
 
 def render(d):
@@ -214,37 +417,42 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('draft')
     ap.add_argument('--review', action='store_true')
-    ap.add_argument('--html')
+    ap.add_argument('--out')
     ap.add_argument('--compare')
     a = ap.parse_args()
     d, lines, past = load(a.draft)
-    errs, warns, per = check(d, lines, past)
+    kind = d.get('kind')
+    if kind not in CHECK:
+        sys.exit(f'오류: 모르는 kind {kind}')
+    errs, warns, per = CHECK[kind](d, lines, past)
+    if PRIVATE.search(nfc(json.dumps(d, ensure_ascii=False))):
+        errs.append('전화번호 또는 "○○ 학우" 표기가 있음')
     ne = len(errs) + sum(len(e) for e, _ in per)
     nw = len(warns) + sum(len(w) for _, w in per)
     for m in errs:
         print('오류:', m)
     for m in warns:
         print('주의:', m)
-    for i, (r, (e, w)) in enumerate(zip(d.get('rows') or [], per), 1):
+    for i, (r, (e, w)) in enumerate(zip(d.get(ROWS[kind]) or [], per), 1):
+        who = r.get('name') or r.get('id') or r.get('q')
         for m in e:
-            print(f"오류: {i}번 줄 「{r.get('name')}」 {m}")
+            print(f'오류: {i}번 「{who}」 {m}')
         for m in w:
-            print(f"주의: {i}번 줄 「{r.get('name')}」 {m}")
-        if a.review and (e or w or i % 5 == 1):
-            print(f"--- {i}번 「{r.get('name')}」 {' '.join(map(str, r.get('marks') or []))}" + ('' if e or w else ' (표본)'))
-            for c in r.get('cells') or []:
-                print('   ·', plain(c))
-            for x in r.get('ev') or []:
-                print(f"   근거 {x.get('past') or 'L' + str(x.get('l'))}: {x.get('q')}")
+            print(f'주의: {i}번 「{who}」 {m}')
+        # 변형문제는 전부, 나머지는 걸린 것 + 다섯에 하나
+        if a.review and (e or w or i % 5 == 1 or kind == 'variants' or r.get('verdict') in ('다름', '근거없음')):
+            show(kind, i, r)
     if a.review:
         for x in d.get('doubts') or []:
             print(f"의문 L{x.get('l')}: {x.get('why')}")
-    print(f"초안 {d.get('id')} · {len(per)}줄 · 오류 {ne}개 · 주의 {nw}개")
-    if a.html and not ne:
-        pathlib.Path(a.html).write_text(render(d), encoding='utf-8')
-        print('저장:', a.html)
-    elif a.html:
-        print('오류가 있어 HTML을 저장하지 않음')
+        for x in d.get('none') or []:
+            print(f"이을 행 없음 {x.get('q')}: {x.get('why')}")
+    print(f"초안 {d.get('id')} ({kind}) · {len(per)}개 · 오류 {ne}개 · 주의 {nw}개")
+    if a.out and ne:
+        print('오류가 있어 저장하지 않음')
+    elif a.out:
+        pathlib.Path(a.out).write_text(convert(d, past), encoding='utf-8')
+        print('저장:', a.out)
     if a.compare and not ne:
         print()
         compare(d, lines, a.compare)
