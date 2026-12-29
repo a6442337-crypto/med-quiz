@@ -33,7 +33,7 @@ python3 tools/gemini_check.py "$F" --out /tmp/gemini/out    # 사이트에 넣�
 - 종류별 마무리
   - `summary`: 저장된 HTML 앞에 `보는 법` 안내를 넣고 그림을 더해 `data/<slug>/summary/<이름>.html`로 → AUTOMATION.md 5단계 4c 순서. 이미 있는 표를 바꿀 때는 `--compare`로 빠진 개념을 본다.
   - `variants`: **모든 문항을 직접 풀어** 답이 하나인지 확인한다. 저장된 문항은 `ok:false`이니 확인한 것만 `ok:true`·`vb`로 바꾸고, id를 과목의 다음 번호(V·T·R)로 고친다. `mode`가 있으면 `pm` 또는 `rt`도 넣는다. 관련 개념도 잇는다.
-  - `concepts`: `python3 tools/concepts.py apply <slug> /tmp/gemini/out` → `check`. `none`은 노트(`n`·`nb`)를 쓴다.
+  - `concepts`: `python3 tools/concepts.py apply <slug> /tmp/gemini/out` → `check`. `none`은 노트(`n`·`nb`)를 쓴다. 2026-12-29 시험(12문항)에서 핵심 행은 모두 맞았지만 보조 행을 적게 이었고, 모두 추천 1순위가 맞는 쉬운 문항이었다. 처음 한두 과목은 표본을 셋에 하나로 늘려 본다.
   - `audit`: 틀린 해설을 얼마나 잘 찾는지 아직 확인되지 않았다. `맞음`이 나와도 검증한 것으로 보지 않고 `vb`를 바꾸지 않는다. `다름`·`근거없음`만 Claude가 본문을 보고 판정한다. 정답을 바꿔야 하면 기존 규칙(26 학습부 기준, `work/confirmed.json` 존중)을 따른다.
 - 이후 build → validate → smoke → PR → 머지는 평소와 같다. PR 본문에 "Gemini 초안, Claude 검토"라고 적는다. 끝나면 `python3 tools/gemini_queue.py done <id> --result "PR #… · 고친 곳 …"`.
 - 품질이 나빠 못 쓰면 `done <id> --result "버림: 까닭"`으로 닫고 Claude가 직접 한다. 같은 종류를 두 번 이어서 버리면 그 종류는 그만 넘기고 사용자에게 알린다.
