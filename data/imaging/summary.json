@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-29",
+ "note": "2026년 영상및검사총론 학습부 검안본으로 강의마다 만든 정리표 17개입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021년 기출(ま)이 나온 곳을 표시했고, 별표는 여러 해 되풀이되어 나온 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답, 기출 사진을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "전산화단층촬영(CT)",
+     "html": "summary/ct.html",
+     "img": "summary/ct.jpg",
+     "pdf": "summary/ct.pdf",
+     "src": "26 학습부 04번(검안) · 전산화단층촬영(CT)"
+    },
+    {
+     "title": "유방촬영술",
+     "html": "summary/mammography.html",
+     "img": "summary/mammography.jpg",
+     "pdf": "summary/mammography.pdf",
+     "src": "26 학습부 05번(검안) · 유방촬영술"
+    }
+   ]
+  },
+  {
+   "prof": "송상국",
+   "items": [
+    {
+     "title": "MRI의 원리와 신호",
+     "html": "summary/mri-principle.html",
+     "img": "summary/mri-principle.jpg",
+     "pdf": "summary/mri-principle.pdf",
+     "src": "26 학습부 07번(검안) · 자기공명영상(MRI)"
+    },
+    {
+     "title": "인터벤션 영상의학",
+     "html": "summary/intervention.html",
+     "img": "summary/intervention.jpg",
+     "pdf": "summary/intervention.pdf",
+     "src": "26 학습부 09번(검안) · 인터벤션 영상의학"
+    }
+   ]
+  },
+  {
+   "prof": "김현철",
+   "items": [
+    {
+     "title": "영상검사의 이해",
+     "html": "summary/radiology-overview.html",
+     "img": "summary/radiology-overview.jpg",
+     "pdf": "summary/radiology-overview.pdf",
+     "src": "26 학습부 01번(검안) · 영상검사의 이해"
+    },
+    {
+     "title": "X선 촬영의 원리",
+     "html": "summary/xray.html",
+     "img": "summary/xray.jpg",
+     "pdf": "summary/xray.pdf",
+     "src": "26 학습부 02번(검안) · X선 촬영의 원리"
+    },
+    {
+     "title": "MRI의 임상적 활용",
+     "html": "summary/mri-clinical.html",
+     "img": "summary/mri-clinical.jpg",
+     "pdf": "summary/mri-clinical.pdf",
+     "src": "26 학습부 08번(검안) · MRI의 임상적 활용"
+    }
+   ]
+  },
+  {
+   "prof": "김진웅",
+   "items": [
+    {
+     "title": "조영검사",
+     "html": "summary/contrast.html",
+     "img": "summary/contrast.jpg",
+     "pdf": "summary/contrast.pdf",
+     "src": "26 학습부 03번(검안) · 조영검사"
+    },
+    {
+     "title": "초음파검사",
+     "html": "summary/ultrasound.html",
+     "img": "summary/ultrasound.jpg",
+     "pdf": "summary/ultrasound.pdf",
+     "src": "26 학습부 06번(검안) · 초음파검사"
+    }
+   ]
+  },
+  {
+   "prof": "하정민",
+   "items": [
+    {
+     "title": "핵의학 총론",
+     "html": "summary/nuclear.html",
+     "img": "summary/nuclear.jpg",
+     "pdf": "summary/nuclear.pdf",
+     "src": "26 학습부 15번(검안) · 핵의학 총론"
+    }
+   ]
+  },
+  {
+   "prof": "신주현",
+   "items": [
+    {
+     "title": "분자진단의 기본적 이해와 활용",
+     "html": "summary/molecular.html",
+     "img": "summary/molecular.jpg",
+     "pdf": "summary/molecular.pdf",
+     "src": "26 학습부 12번(검안) · 분자진단의 기본적 이해와 활용"
+    }
+   ]
+  },
+  {
+   "prof": "강성호",
+   "items": [
+    {
+     "title": "인간분자유전학",
+     "html": "summary/genetics.html",
+     "img": "summary/genetics.jpg",
+     "pdf": "summary/genetics.pdf",
+     "src": "26 학습부 13번(검안) · 인간분자유전학"
+    }
+   ]
+  },
+  {
+   "prof": "박건",
+   "items": [
+    {
+     "title": "수혈의학검사 기법의 원리",
+     "html": "summary/transfusion.html",
+     "img": "summary/transfusion.jpg",
+     "pdf": "summary/transfusion.pdf",
+     "src": "26 학습부 17번(검안) · 수혈의학검사 기법의 원리"
+    }
+   ]
+  },
+  {
+   "prof": "김상미",
+   "items": [
+    {
+     "title": "탄수화물·지질 검사",
+     "html": "summary/glucose-lipid.html",
+     "img": "summary/glucose-lipid.jpg",
+     "pdf": "summary/glucose-lipid.pdf",
+     "src": "26 학습부 10번(검안) · 탄수화물·지질 검사"
+    },
+    {
+     "title": "단백질·비타민·소화기 검사",
+     "html": "summary/protein-gi.html",
+     "img": "summary/protein-gi.jpg",
+     "pdf": "summary/protein-gi.pdf",
+     "src": "26 학습부 11번(검안) · 단백질·비타민·소화기 검사"
+    },
+    {
+     "title": "내분비계 검사 I",
+     "html": "summary/endocrine1.html",
+     "img": "summary/endocrine1.jpg",
+     "pdf": "summary/endocrine1.pdf",
+     "src": "26 학습부 14번(검안) · 내분비계 검사 I"
+    },
+    {
+     "title": "내분비계 검사 II·진단면역검사",
+     "html": "summary/endocrine2-immune.html",
+     "img": "summary/endocrine2-immune.jpg",
+     "pdf": "summary/endocrine2-immune.pdf",
+     "src": "26 학습부 16번(검안) · 내분비계 검사 II·진단면역검사"
+    }
+   ]
+  }
+ ]
+}
