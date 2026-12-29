@@ -1,0 +1,111 @@
+{
+ "updated": "2026-12-29",
+ "note": "2026년 임상표현과진료 학습부 검안본(01~11번)으로 강의마다 만든 정리표입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021년 등 기출(ま)이 나온 곳을 표시하고, 마지막 칸에 기출에서 어떻게 물었는지 적었습니다. 장경식 교수님은 같은 문항을 거의 그대로 다시 내시므로 마지막 칸의 답까지 외우는 것이 좋습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "유현주",
+   "items": [
+    {
+     "title": "질 분비물 · 질 출혈",
+     "html": "summary/yu-discharge-bleeding.html",
+     "img": "summary/yu-discharge-bleeding.jpg",
+     "pdf": "summary/yu-discharge-bleeding.pdf",
+     "src": "26 학습부 01번(검안) · 질 분비물/질 출혈"
+    }
+   ]
+  },
+  {
+   "prof": "김윤성",
+   "items": [
+    {
+     "title": "관절통 · 관절 부기",
+     "html": "summary/kim-joint.html",
+     "img": "summary/kim-joint.jpg",
+     "pdf": "summary/kim-joint.pdf",
+     "src": "26 학습부 02번(검안) · 관절통/관절부기"
+    }
+   ]
+  },
+  {
+   "prof": "김진호",
+   "items": [
+    {
+     "title": "신경학적 검사",
+     "html": "summary/kimjh-neuro.html",
+     "img": "summary/kimjh-neuro.jpg",
+     "pdf": "summary/kimjh-neuro.pdf",
+     "src": "26 학습부 03번(검안) · 신경학적 검사"
+    }
+   ]
+  },
+  {
+   "prof": "최동현",
+   "items": [
+    {
+     "title": "가슴통증 · 심혈관 신체진찰",
+     "html": "summary/choi-chestpain.html",
+     "img": "summary/choi-chestpain.jpg",
+     "pdf": "summary/choi-chestpain.pdf",
+     "src": "26 학습부 04번(검안) · 가슴통증"
+    }
+   ]
+  },
+  {
+   "prof": "김성중",
+   "items": [
+    {
+     "title": "배변 이상 · 복부 진찰",
+     "html": "summary/kimsj-abdomen.html",
+     "img": "summary/kimsj-abdomen.jpg",
+     "pdf": "summary/kimsj-abdomen.pdf",
+     "src": "26 학습부 05번(검안) · 배변이상"
+    }
+   ]
+  },
+  {
+   "prof": "나용섭",
+   "items": [
+    {
+     "title": "호흡곤란 · 폐 신체진찰",
+     "html": "summary/na-dyspnea.html",
+     "img": "summary/na-dyspnea.jpg",
+     "pdf": "summary/na-dyspnea.pdf",
+     "src": "26 학습부 06번(검안) · 호흡곤란"
+    }
+   ]
+  },
+  {
+   "prof": "장경식",
+   "items": [
+    {
+     "title": "세상 사는 이야기 · 공감 · 좋은 의사",
+     "html": "summary/jang-cinemeducation.html",
+     "img": "summary/jang-cinemeducation.jpg",
+     "pdf": "summary/jang-cinemeducation.pdf",
+     "src": "26 학습부 07번(검안) · 임상표현총론"
+    },
+    {
+     "title": "담론의학 · 경청 · 돈키호테 효과",
+     "html": "summary/jang-narrative.html",
+     "img": "summary/jang-narrative.jpg",
+     "pdf": "summary/jang-narrative.pdf",
+     "src": "26 학습부 08번(검안) · Cinemeducation 2, 진단학 서론"
+    },
+    {
+     "title": "진단학 · 병력 청취 · 의무기록",
+     "html": "summary/jang-diagnosis.html",
+     "img": "summary/jang-diagnosis.jpg",
+     "pdf": "summary/jang-diagnosis.pdf",
+     "src": "26 학습부 09번(검안) · 임상총론 및 진단학"
+    },
+    {
+     "title": "영화 The Doctor · Wit",
+     "html": "summary/jang-doctor-wit.html",
+     "img": "summary/jang-doctor-wit.jpg",
+     "pdf": "summary/jang-doctor-wit.pdf",
+     "src": "26 학습부 10·11번(검안) · 영화 발표 및 질의응답"
+    }
+   ]
+  }
+ ]
+}

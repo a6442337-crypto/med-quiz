@@ -1,0 +1,948 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "26-10": {
+   "r": [
+    "yu-discharge-bleeding#위축성 질염"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "yu-discharge-bleeding#청소년 출혈"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "yu-discharge-bleeding#폐경 후 출혈"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "yu-discharge-bleeding#세균성 질증",
+    "yu-discharge-bleeding#질 분비물 감별 대상"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "yu-discharge-bleeding#골반염"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "yu-discharge-bleeding#성매개감염 고위험군 관리"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "yu-discharge-bleeding#칸디다 질염"
+   ]
+  },
+  "22-13": {
+   "r": [
+    "yu-discharge-bleeding#칸디다 질염"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "yu-discharge-bleeding#질 분비물 감별 대상"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "yu-discharge-bleeding#질 출혈에서 가장 먼저 할 일"
+   ]
+  },
+  "26-4": {
+   "r": [
+    "kim-joint#관절성과 비관절성 통증",
+    "kim-joint#관절통 접근 4단계"
+   ]
+  },
+  "26-5": {
+   "r": [
+    "kim-joint#염증성과 비염증성",
+    "kim-joint#침범 관절 수와 분포"
+   ]
+  },
+  "26-6": {
+   "r": [
+    "kim-joint#급성 통풍관절염",
+    "kim-joint#무릎 관절액 검사법"
+   ]
+  },
+  "23-7": {
+   "r": [
+    "kim-joint#관절 신체진찰 순서",
+    "kim-joint#무릎 관절액 검사법"
+   ]
+  },
+  "23-8": {
+   "r": [
+    "kim-joint#류마티스관절염",
+    "kim-joint#골관절염"
+   ]
+  },
+  "23-9": {
+   "r": [
+    "kim-joint#염증성과 비염증성",
+    "kim-joint#급성과 만성 관절염"
+   ]
+  },
+  "22-39": {
+   "r": [
+    "kim-joint#급성 통풍관절염"
+   ]
+  },
+  "22-40": {
+   "r": [
+    "kim-joint#감염관절염"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "kimjh-neuro#Romberg 검사"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "kimjh-neuro#외안근 신경"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "kimjh-neuro#혀인두 · 미주 · 혀밑신경"
+   ]
+  },
+  "25-7": {
+   "r": [
+    "kimjh-neuro#MRC 근력 등급"
+   ]
+  },
+  "25-8": {
+   "r": [
+    "kimjh-neuro#Romberg 검사"
+   ]
+  },
+  "25-9": {
+   "r": [
+    "kimjh-neuro#안면신경"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "kimjh-neuro#환각과 착각"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "kimjh-neuro#심부건반사 등급"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "kimjh-neuro#소뇌기능 검사"
+   ]
+  },
+  "22-16": {
+   "r": [
+    "kimjh-neuro#의식 수준 분류"
+   ]
+  },
+  "22-17": {
+   "r": [
+    "kimjh-neuro#의식 수준 분류"
+   ]
+  },
+  "22-18": {
+   "r": [
+    "kimjh-neuro#안면신경"
+   ]
+  },
+  "22-19": {
+   "r": [
+    "kimjh-neuro#내림 검사",
+    "kimjh-neuro#MRC 근력 등급"
+   ]
+  },
+  "22-20": {
+   "r": [
+    "kimjh-neuro#심부건반사 등급"
+   ]
+  },
+  "22-21": {
+   "r": [
+    "kimjh-neuro#상위 · 하위 운동신경"
+   ]
+  },
+  "22-22": {
+   "r": [
+    "kimjh-neuro#Romberg 검사",
+    "kimjh-neuro#소뇌기능 검사"
+   ]
+  },
+  "22-23": {
+   "r": [
+    "kimjh-neuro#수막자극 징후"
+   ]
+  },
+  "21-15": {
+   "r": [
+    "kimjh-neuro#실어증"
+   ]
+  },
+  "21-16": {
+   "r": [
+    "kimjh-neuro#혀인두 · 미주 · 혀밑신경",
+    "kimjh-neuro#상위 · 하위 운동신경"
+   ]
+  },
+  "26-7": {
+   "r": [
+    "choi-chestpain#위식도역류"
+   ]
+  },
+  "26-8": {
+   "r": [
+    "choi-chestpain#황색종과 손 소견"
+   ]
+  },
+  "26-9": {
+   "r": [
+    "choi-chestpain#대동맥판협착",
+    "choi-chestpain#판막 청진 위치"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "choi-chestpain#흉통의 지속시간",
+    "choi-chestpain#비심장성 흉통"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "choi-chestpain#심방중격결손"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "choi-chestpain#승모판협착과 역류",
+    "choi-chestpain#Bell과 diaphragm"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "choi-chestpain#허혈성 흉통"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "choi-chestpain#황색종과 손 소견"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "choi-chestpain#판막 청진 위치"
+   ]
+  },
+  "22-11": {
+   "r": [
+    "choi-chestpain#판막 청진 위치"
+   ]
+  },
+  "26-28": {
+   "r": [
+    "kimsj-abdomen#아픈 곳은 마지막에",
+    "kimsj-abdomen#복부 진찰 순서"
+   ]
+  },
+  "26-29": {
+   "r": [
+    "kimsj-abdomen#변비 증례의 감별"
+   ]
+  },
+  "26-30": {
+   "r": [
+    "kimsj-abdomen#간경변 환자의 토혈",
+    "kimsj-abdomen#간경변 신체 소견"
+   ]
+  },
+  "25-1": {
+   "r": [
+    "kimsj-abdomen#환자 자세와 진찰자 위치"
+   ]
+  },
+  "25-2": {
+   "r": [
+    "kimsj-abdomen#담관염과 담낭염의 구분",
+    "kimsj-abdomen#Murphy 징후"
+   ]
+  },
+  "25-3": {
+   "r": [
+    "kimsj-abdomen#간경변 환자의 토혈",
+    "kimsj-abdomen#간경변 신체 소견"
+   ]
+  },
+  "23-4": {
+   "r": [
+    "kimsj-abdomen#환자 자세와 진찰자 위치"
+   ]
+  },
+  "23-5": {
+   "r": [
+    "kimsj-abdomen#복수의 진찰"
+   ]
+  },
+  "23-6": {
+   "r": [
+    "kimsj-abdomen#간경변 신체 소견"
+   ]
+  },
+  "22-4": {
+   "r": [
+    "kimsj-abdomen#복막 자극 징후"
+   ]
+  },
+  "22-5": {
+   "r": [
+    "kimsj-abdomen#장음 청진",
+    "kimsj-abdomen#복부 진찰 순서"
+   ]
+  },
+  "22-6": {
+   "r": [
+    "kimsj-abdomen#아픈 곳은 마지막에"
+   ]
+  },
+  "22-7": {
+   "r": [
+    "kimsj-abdomen#호흡에 따라 움직이는 장기"
+   ]
+  },
+  "22-8": {
+   "r": [
+    "kimsj-abdomen#Murphy 징후"
+   ]
+  },
+  "22-9": {
+   "r": [
+    "kimsj-abdomen#간 · 비장 · 신장 촉진"
+   ]
+  },
+  "21-6": {
+   "r": [
+    "kimsj-abdomen#타진"
+   ]
+  },
+  "26-1": {
+   "r": [
+    "na-dyspnea#정상과 빠른 · 느린 호흡"
+   ]
+  },
+  "26-2": {
+   "r": [
+    "na-dyspnea#흉곽 변형"
+   ]
+  },
+  "26-3": {
+   "r": [
+    "na-dyspnea#협착음"
+   ]
+  },
+  "25-28": {
+   "r": [
+    "na-dyspnea#흉곽 변형"
+   ]
+  },
+  "25-29": {
+   "r": [
+    "na-dyspnea#기흉과 흉수의 구분",
+    "na-dyspnea#타진음"
+   ]
+  },
+  "25-30": {
+   "r": [
+    "na-dyspnea#특수한 호흡 양상"
+   ]
+  },
+  "23-1": {
+   "r": [
+    "na-dyspnea#정상과 빠른 · 느린 호흡"
+   ]
+  },
+  "23-2": {
+   "r": [
+    "na-dyspnea#기흉과 흉수의 구분",
+    "na-dyspnea#타진음"
+   ]
+  },
+  "23-3": {
+   "r": [
+    "na-dyspnea#수포음"
+   ]
+  },
+  "22-1": {
+   "r": [
+    "na-dyspnea#수포음"
+   ]
+  },
+  "22-2": {
+   "r": [
+    "na-dyspnea#기흉과 흉수의 구분",
+    "na-dyspnea#타진음"
+   ]
+  },
+  "22-3": {
+   "r": [
+    "na-dyspnea#응급 신호"
+   ]
+  },
+  "21-7": {
+   "r": [
+    "na-dyspnea#주요 호흡기 증상"
+   ]
+  },
+  "21-8": {
+   "r": [
+    "na-dyspnea#체위와 호흡곤란"
+   ]
+  },
+  "21-9": {
+   "r": [
+    "na-dyspnea#주요 호흡기 증상"
+   ]
+  },
+  "21-10": {
+   "r": [
+    "na-dyspnea#성음진탕과 촉각진탕",
+    "na-dyspnea#수포음"
+   ]
+  },
+  "21-11": {
+   "r": [
+    "na-dyspnea#성음진탕과 촉각진탕",
+    "na-dyspnea#수포음"
+   ]
+  },
+  "21-12": {
+   "r": [
+    "na-dyspnea#천명음"
+   ]
+  },
+  "21-13": {
+   "r": [
+    "na-dyspnea#기흉과 흉수의 구분",
+    "na-dyspnea#타진음"
+   ]
+  },
+  "21-14": {
+   "r": [
+    "na-dyspnea#천명음"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "jang-narrative#돈키호테 효과",
+    "jang-narrative#아비투스"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "jang-cinemeducation#Not doing but being"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "jang-cinemeducation#Not doing but being"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "jang-narrative#Primum non nocere"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "jang-doctor-wit#일라이 블룸필드"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "jang-cinemeducation#Pay it forward"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "jang-doctor-wit#준의 편지"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "jang-doctor-wit#제이슨 포스너"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "jang-narrative#담론의학"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "jang-diagnosis#마이모니데스 선서"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "jang-diagnosis#OLD CHARTS"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "jang-diagnosis#30 inches"
+   ]
+  },
+  "26-27": {
+   "r": [
+    "jang-cinemeducation#Sympathy · Empathy · Compassion"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "jang-diagnosis#면담에서 하지 말 것",
+    "jang-doctor-wit#제이슨 포스너"
+   ]
+  },
+  "25-27": {
+   "r": [
+    "jang-diagnosis#사라지는 청진기"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "jang-cinemeducation#Good doctor의 덕목"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "jang-cinemeducation#Not doing but being"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "jang-cinemeducation#Something the Lord made"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "jang-cinemeducation#Catherine Hamlin"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "jang-narrative#Abraham Verghese의 TED 강의"
+   ]
+  },
+  "23-24": {
+   "r": [
+    "jang-narrative#카타르시스와 거리두기"
+   ]
+  },
+  "23-25": {
+   "r": [
+    "jang-cinemeducation#Sympathy · Empathy · Compassion",
+    "jang-cinemeducation#Empathy의 세 요소"
+   ]
+  },
+  "23-26": {
+   "r": [
+    "jang-doctor-wit#Full code와 No code"
+   ]
+  },
+  "23-27": {
+   "r": [
+    "jang-narrative#경청의 네 단계",
+    "jang-narrative#모모식 들어주기"
+   ]
+  },
+  "23-28": {
+   "r": [
+    "jang-narrative#담론의학"
+   ]
+  },
+  "23-29": {
+   "r": [
+    "jang-diagnosis#진단의 논리형식"
+   ]
+  },
+  "23-30": {
+   "r": [
+    "jang-diagnosis#30 inches"
+   ]
+  },
+  "22-25": {
+   "r": [
+    "jang-cinemeducation#Rogers의 세 태도"
+   ]
+  },
+  "22-26": {
+   "r": [
+    "jang-doctor-wit#준의 편지"
+   ]
+  },
+  "22-28": {
+   "r": [
+    "jang-cinemeducation#심의(心醫)"
+   ]
+  },
+  "22-29": {
+   "r": [
+    "jang-cinemeducation#Empathy의 세 요소"
+   ]
+  },
+  "22-30": {
+   "r": [
+    "jang-cinemeducation#장자의 기(氣)"
+   ]
+  },
+  "22-31": {
+   "r": [
+    "jang-cinemeducation#Peabody의 명언"
+   ]
+  },
+  "22-32": {
+   "r": [
+    "choi-chestpain#협심증의 여러 이름"
+   ]
+  },
+  "22-33": {
+   "r": [
+    "jang-diagnosis#사라지는 청진기"
+   ]
+  },
+  "22-34": {
+   "r": [
+    "jang-diagnosis#Tumulty의 명언"
+   ]
+  },
+  "22-35": {
+   "r": [
+    "jang-diagnosis#30 inches"
+   ]
+  },
+  "22-36": {
+   "r": [
+    "jang-diagnosis#진단의 논리형식"
+   ]
+  },
+  "22-37": {
+   "r": [
+    "jang-diagnosis#SOAP"
+   ]
+  },
+  "22-38": {
+   "r": [
+    "jang-diagnosis#Symptom과 Sign"
+   ]
+  },
+  "21-20": {
+   "r": [
+    "jang-cinemeducation#착한 사마리아인의 법"
+   ]
+  },
+  "21-21": {
+   "r": [
+    "jang-cinemeducation#Pay it forward"
+   ]
+  },
+  "21-22": {
+   "r": [
+    "jang-cinemeducation#Sixth sense"
+   ]
+  },
+  "21-23": {
+   "r": [
+    "jang-cinemeducation#Something the Lord made"
+   ]
+  },
+  "21-24": {
+   "r": [
+    "jang-cinemeducation#Empathy의 세 요소"
+   ]
+  },
+  "21-25": {
+   "r": [
+    "jang-narrative#Talking cures"
+   ]
+  },
+  "21-26": {
+   "r": [
+    "jang-doctor-wit#대안적 이야기"
+   ]
+  },
+  "21-27": {
+   "r": [
+    "jang-doctor-wit#Terminal case"
+   ]
+  },
+  "21-28": {
+   "r": [
+    "jang-doctor-wit#Full code와 No code"
+   ]
+  },
+  "21-29": {
+   "r": [
+    "jang-narrative#히포크라테스"
+   ]
+  },
+  "21-30": {
+   "r": [
+    "jang-diagnosis#30 inches"
+   ]
+  },
+  "21-31": {
+   "r": [
+    "jang-diagnosis#통증 강도"
+   ]
+  },
+  "21-32": {
+   "r": [
+    "jang-diagnosis#OLD CHARTS"
+   ]
+  },
+  "21-33": {
+   "r": [
+    "jang-diagnosis#계통적 문진"
+   ]
+  },
+  "21-34": {
+   "r": [
+    "jang-diagnosis#오진과 의원증"
+   ]
+  },
+  "21-35": {
+   "r": [
+    "jang-diagnosis#목동맥팽대와 실신"
+   ]
+  },
+  "21-36": {
+   "r": [
+    "jang-diagnosis#파행"
+   ]
+  },
+  "21-37": {
+   "r": [
+    "jang-diagnosis#Da Costa 증후군과 가성고혈압"
+   ]
+  },
+  "21-38": {
+   "r": [
+    "na-dyspnea#체위와 호흡곤란"
+   ]
+  },
+  "21-39": {
+   "r": [
+    "jang-diagnosis#Da Costa 증후군과 가성고혈압"
+   ]
+  },
+  "21-40": {
+   "r": [
+    "jang-diagnosis#응급 활력징후"
+   ]
+  },
+  "21-41": {
+   "r": [
+    "jang-diagnosis#목동맥팽대와 실신"
+   ]
+  },
+  "21-42": {
+   "r": [
+    "choi-chestpain#협심증의 여러 이름"
+   ]
+  },
+  "21-43": {
+   "r": [
+    "na-dyspnea#체위와 호흡곤란"
+   ]
+  },
+  "21-44": {
+   "r": [
+    "jang-diagnosis#의무기록의 목적"
+   ]
+  },
+  "21-45": {
+   "r": [
+    "jang-diagnosis#마이모니데스 선서"
+   ]
+  },
+  "21-46": {
+   "r": [
+    "jang-narrative#EBM의 세 요소"
+   ]
+  },
+  "21-47": {
+   "r": [
+    "jang-cinemeducation#의학의 길 3단계"
+   ]
+  },
+  "21-48": {
+   "r": [
+    "jang-cinemeducation#조삼모사의 교훈"
+   ]
+  },
+  "21-49": {
+   "r": [
+    "jang-diagnosis#가계도 그리기"
+   ]
+  },
+  "V01": {
+   "r": [
+    "yu-discharge-bleeding#위축성 질염"
+   ]
+  },
+  "V02": {
+   "r": [
+    "yu-discharge-bleeding#트리코모나스 질염"
+   ]
+  },
+  "V03": {
+   "r": [
+    "kimjh-neuro#외안근 신경"
+   ]
+  },
+  "V04": {
+   "r": [
+    "kimjh-neuro#Romberg 검사"
+   ]
+  },
+  "V05": {
+   "r": [
+    "kimjh-neuro#혀인두 · 미주 · 혀밑신경"
+   ]
+  },
+  "V06": {
+   "r": [
+    "kimjh-neuro#내림 검사",
+    "kimjh-neuro#MRC 근력 등급"
+   ]
+  },
+  "V07": {
+   "r": [
+    "choi-chestpain#승모판협착과 역류",
+    "choi-chestpain#목정맥압과 맥박"
+   ]
+  },
+  "V08": {
+   "r": [
+    "choi-chestpain#대동맥박리"
+   ]
+  },
+  "V09": {
+   "r": [
+    "kimsj-abdomen#환자 자세와 진찰자 위치",
+    "kimsj-abdomen#아픈 곳은 마지막에"
+   ]
+  },
+  "V10": {
+   "r": [
+    "kimsj-abdomen#간경변 환자의 토혈"
+   ]
+  },
+  "V11": {
+   "r": [
+    "kimsj-abdomen#담관염과 담낭염의 구분",
+    "kimsj-abdomen#Murphy 징후"
+   ]
+  },
+  "V12": {
+   "r": [
+    "na-dyspnea#특수한 호흡 양상"
+   ]
+  },
+  "V13": {
+   "r": [
+    "na-dyspnea#수포음"
+   ]
+  },
+  "V14": {
+   "r": [
+    "na-dyspnea#성음진탕과 촉각진탕",
+    "na-dyspnea#수포음"
+   ]
+  },
+  "V15": {
+   "r": [
+    "na-dyspnea#응급 신호"
+   ]
+  },
+  "FA-01": {
+   "r": [
+    "kim-joint#류마티스관절염",
+    "kim-joint#염증성과 비염증성"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "kim-joint#급성 통풍관절염",
+    "kim-joint#무릎 관절액 검사법"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "kimjh-neuro#외안근 신경"
+   ]
+  },
+  "FA-04": {
+   "r": [
+    "choi-chestpain#위식도역류"
+   ]
+  },
+  "FA-05": {
+   "r": [
+    "choi-chestpain#흉통의 지속시간",
+    "choi-chestpain#비심장성 흉통"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "choi-chestpain#대동맥박리"
+   ]
+  },
+  "FA-07": {
+   "r": [
+    "choi-chestpain#허혈성 흉통",
+    "choi-chestpain#흉통의 지속시간"
+   ]
+  },
+  "FA-08": {
+   "r": [
+    "choi-chestpain#급성 심막염"
+   ]
+  },
+  "FA-09": {
+   "r": [
+    "kimsj-abdomen#복부 진찰 순서"
+   ]
+  },
+  "FA-10": {
+   "r": [
+    "kimsj-abdomen#Murphy 징후",
+    "kimsj-abdomen#복부 진찰 순서"
+   ]
+  },
+  "FA-11": {
+   "r": [
+    "kimsj-abdomen#변비 증례의 감별"
+   ]
+  },
+  "FA-12": {
+   "r": [
+    "na-dyspnea#협착음"
+   ]
+  },
+  "FA-13": {
+   "r": [
+    "na-dyspnea#수포음"
+   ]
+  }
+ }
+}

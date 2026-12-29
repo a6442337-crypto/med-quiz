@@ -1,0 +1,79 @@
+[
+ {
+  "lec": 1,
+  "title": "질 분비물/질 출혈",
+  "prof": "유현주",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "관절통/관절부기",
+  "prof": "김윤성",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "신경학적 검사",
+  "prof": "김진호",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "가슴통증",
+  "prof": "최동현",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "배변이상",
+  "prof": "김성중",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "호흡곤란",
+  "prof": "나용섭",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "임상표현총론",
+  "prof": "장경식",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "Cinemeducation 2, 진단학 서론",
+  "prof": "장경식",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "임상총론 및 진단학",
+  "prof": "장경식",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "영화 발표 및 질의응답",
+  "prof": "장경식",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "영화 발표 및 정리 2",
+  "prof": "장경식",
+  "ver": "검안",
+  "file": "lec11.txt"
+ }
+]
