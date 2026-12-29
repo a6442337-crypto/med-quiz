@@ -1,0 +1,883 @@
+임상표현1(소변량감소)- 류영상교수님 1번
+다뇨: 요붕증(2023/07/13).
+원래 2시간 분량 강의라서 1시간에 2문제씩 총 4문제 출제하신다고 하셨고, 다른 교수님들이 야마를 타셔서 변별력을 주는 것이 본인의 역할이라고 하셨습니다. 직접적으로 출제하시겠다고 언급하신 부분은 다뇨 환자 첫 검사인 소변 삼투압(urine osmolarity), Solute diuresis 5종류(glucose, urea, radiocontrast, mannitol, sodium), water deprivation test 감별 문제 총 세 부분으로 학습에 참고 바랍니다. 직접 국시 단골 왕마라고 언급하시거나, 확실히 한 문제 냈다고 하신 부분은 26P王ま, 나머지 암기하라고 하시거나 강조하신 부분은 26Pま로, 교수님께서 따로 언급하신 부분은 26pf)로, 제가 보충설명한 부분은 26초)로 확실히 표시해 놓았으니 학습에 참고 바랍니다.
+11, 12, 16 페이지 내용 추가
+1) 초기검사지표
+: 다뇨증 환자가 왔을 때 가장 먼저 확인해야 할 수치는 ‘소변삼투압(urine osmolality)’
+2) solute diuresis 원인 감별
+① glucose: 조절되지 않는 심한 당뇨병 / SGLT2 inhibitor(Metformin) 복용
+cf) Metformin은 SGLT2 inhibitor와 병용되는 약제로, solute diuresis와 아무런 연관이 없습니다.
+② urea: 조직이화작용(스테로이드, 외상, 과도한 운동), AKI 회복기
+③ sodium: 수액 과다 투여, 이뇨제 사용
+④ mannitol: 고삼투 물질
+⑤ CT: 고삼투 물질
+3) 수분제한검사 (water deprivation test)
+: 검사 결과를 바탕으로 정상 / 원발성 다갈증 / central DI / nephrogenic DI 감별진단
+① 원발성 다갈증: 물을 과도하게 마셔서 발생(조현병 환자); 혈청 삼투압 감소
+: 수분 제한 시, 소변농축 O
+② central DI: 뇌하수체 문제로 ADH 분비 불가; 혈청 삼투압 상승
+: 수분 제한 시, 소변농축 X -> ADH 투여 후 소변농축 O
+②-1. 주요 원인: 뇌하수체 수술 후(m/c)
+③ nephrogenic DI: 신장이 ADH에 반응 불가; 혈청 삼투압 상승
+: 수분 제한 시, 소변농축 X -> ADH 투여 후에도 변화 없음.
+③-1. 주요 원인: 약물(리튬, Demeclocycline, Amphotericin B)
+: 전해질 이상(고칼슘혈증, 저칼륨혈증)
+③-2. 치료: Thiazide(이뇨제; loop diuretics X) 투여
+다뇨 : 요붕증
+0. 서론
+1. Polyuria
+1) Solute diuresis
+● Glucose, Urea, Sodium, Mannitol, Radiocontrast
+2) Water diuresis
+(1) Primary polydipsia
+(2) Diabetes insipidus(DI)
+3. KMLE
+4. 기출문제
+임상표현1(소변량감소) - 류영상 교수님 1번
+다뇨; 요붕증 (2026/02/26)
+0. 서론
+학습 목표
+- 요붕증 환자의 단계적 접근법을 이해하고 설명할 수 있다.
+- 요붕증의 병태생리를 설명할 수 있다.
+- 요붕증 환자의 진단과 치료를 이해하고 설명할 수 있다.
+(1) Polyuria definition (다뇨의 정의) 23Pま
+; 외래로 온 환자가 소변을 많이 본다고 하는데 이 기준을 무엇으로 할 것이냐가 제일 중요
+• The production of 3L of urine in 24 hrs (일반적으로 기준은 3L) 26Pま
+26pf) 24h 기준 소아는 kg당 50mL 정도인데, 출제는 안 한다고 하셨습니다.
+다뇨에서 중요한 건 횟수가 아니라 volume입니다.
+• Urinary frequency - An increased in the number of times a person voids,
+irrespective of the net volume produced
+• Nocturia - Urinary frequency is predominantly confined to night time hours
+(2) Differential diagnosis of polyuria
+• Urinary tract infection - Increased frequency
+; 발열과 같이 infection이 있을 때 나타나는 증상들이 나타나면 충분히 감별 가능
+• Benign prostate hypertrophy(BPH) - Nocturia
+; 밤에 소변을 자주 본다는 환자가 오면 BPH와 nocturia 감별해야 함
+- UTI는 increased frequency를 유발 / BPH는 nocturia를 유발함
+- Nocturia 유무에 따라서 BPH의 약제 여부를 결정함
+- Urinary frequency(소변을 자주 봄)가 상위 개념이고, Polyuria와 Nocturia가 하위개념
+26pf) 소변을 자주 본다고 해서 다 polyuria는 아니다. 짧게 자주 소변을 보는 것(frequency)은 UTI쪽 문제일 가능성이 높다. Nocturia는 prostate 문제(전립선 BPH)일 때가 많다.
+25초) differential diagnosis에 관련된 문제 1개 출제하실 거라고 하셨습니다.
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま25ま
+26pf) 300이 절대적 기준은 아니다. 보통 250-300은 gray zone으로 보고, 250 이하면 water diuresis, 300 이상이면 solute diuresis로 본다. 그러나 학생 수준에서는 300을 기준으로 하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25ま26P王ま
+26초) 한 문제는 꽁짜라고, 출제하실 예정이며 이거 틀리면 따로 연락한다고 하셨습니다..!
+1) Solute diuresis 22ま23Pま25ま26P王ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22ま23ま25ま
+26초) 문항은 조금 바꿀 수 있는데, 이 5가지를 알면 답은 하나 추출할 수 있도록 내시겠다고 하셨습니다. 선지 하나정도는 찝찝하게 내신다고 하셨으니, 5가지는 확실히 알아놓는게 좋겠습니다.
+(1) Glucose -> DM
+25p) 가장 흔하다
+포도당은 워낙 분자량이 작기 때문에 다 여과되어 빠져나가지만, 우리 몸에 워낙 중요한 에너지원이기 때문에 재흡수하는 channel이 2가지 있다.
+: SGLT1과 SGLT2
+; 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+25초) 위의 사진 잘 봐달라고 하셨습니다. 한글 이름까지 잘 봐주세요. 25Pま
+- Glucose를 재흡수하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체) (sodium glucose cotransporter)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1(minor)이 재흡수
+26검) ‘약제 낼까?’라는 뉘앙스로 짧게 언급하셨습니다.
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 160-180 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+26pf) 160-180mg/dL까지 재흡수가 가능하기에 원칙적으로 소변에 당이 나가는 경우는 많지 않다.
+180mg/dL의 초과하는 경우 그 초과분은 소변으로 빠져나간다. glucose는 삼투압 물질이므로 이에 따라 소변량이 많아진다. 일반적인 당뇨 환자는 소변이 많지 않으나 아주 조절이 안 되는 당뇨 환자는 위의 이유로 다뇨가 발생한다.
+따라서 당뇨 환자 중 다뇨 증상을 보이는 경우는 대부분 공복혈당이 아주 높은 경우에 해당한다. 다뇨 증상이 나타나려면 대략 3-400mg/dL은 넘어가야 된다.
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 22ま23Pま25ま26Pま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡요세관)
+26초) 과거 기출한 적이 있으니 참고하라고 하셨습니다.
+SGLT2 inhibitor로 metformin 언급하시고, 암기하라고 하셨습니다.
+26검) Metformin은 SGLT2 inhibitor가 아닙니다.
+SGLT2 inhibitor는 여과된 포도당의 재흡수를 차단하는 약제이고,
+Metformin은 간에서 당신생 자체 억제 및 말초조직에서의 포도당 소모를 증진시키는 약제입니다.
+-> 당뇨병 치료제로서 SGLT2 inhibitor+Metformin 병용요법이 활용됩니다.
+pf) 교수님께서는 당뇨병 치료 방식으로 Metformin을 언급하신 것이고, solute diuresis와 Metformin은 아무런 연관성이 없으니 잊으셔도 괜찮을 것 같습니다.
+25p) Glucose를 흡수하는 채널인 SGLT2는 집합관이나 말초처럼 신장에서 먼 쪽이 아닌, 사구체와 가까운 근위세뇨관에 위치한다.
+• SGLT2 inhibitor 22Pま23Pま25ま26Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 kcal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+25p) SGLT2를 막아서 glucosuria를 조장하는 약물이다. 대략 하루에 밥 한공기 정도, 300kcal(glucose 약 70g)정도가 빠져나간다. 이런 식으로 빠져나가서 glucosuria를 일으키기 때문에 다뇨 증상의 원인이 된다.
+26초) 아주 조절이 안 되는 uncontrolled diabetes, SGLT2 inhibitor 이렇게 2가지가 solute diuresis에서 glucose를 원인으로 일어나는 두 가지 경우라고 하셨습니다.
+25초)
+일반적으로 다뇨는 혈당이 안정되지 않아 glucose 재흡수 임계치를 넘어 소변으로 빠져나오는 상태
+-> 당화혈색소가 6.5%인 환자인데(혈당이 안정적이라는 의미) 다뇨증상이 있다면 이건 당뇨병으로 인한 증상이 아니다. 다른 원인일 것. SGLT2 inhibitor를 복용 중이어서 그럴 수도 있다.
+25p) (시험 문제 냈다고 말씀하신 부분입니다)
+SGLT2 inhibitor의 efficacy는 eGFR dependent하게 떨어진다.
+신장 기능이 떨어지면 glomerulus에서 여과되는 정도가 떨어지고, 이는 여과되는 glucose의 절대량 감소로 이어진다.
+[SGLT2 inhibitor의 역할=’glomerulus에서 여과된 포도당‘의 재흡수를 억제하는 기능]이기에 eGFR dependent하게 efficacy도 떨어지는 것. 따라서 신장 기능이 떨어진 환자들은 SGLT inhibitor의 기능도 떨어진다.
+SGLT2 inhibitor는 eGFR 45 이상에서 당뇨 조절약제로 인정이 되고, 45 미만일때는 혈당 강하 효과는 없고 당뇨 합병증 면에서만(heart failure나 CKD progression 예방하는 기능 있음) 효과가 있다.
+(2) Urea
+: 소변으로 배출되는 물질 중에서 분자량이 꽤 큰 물질.
+Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재.
+• Tissue catabolism (eg. due to glucocorticoid therapy) 22ま
+: steroid를 장기간 복용하게 되면 근육이나 세포가 깨져 단백질의 tissue catabolism → nitrate 증가 → urea 증가
+=> 다뇨 유발
+26pf) Tissue가 깨지는 경우가 흔하진 않다. 가장 흔한 게 trauma로 인한 것이고, 헬스를 많이 한 경우,(근육 손상) malnutrition에 의해서도 일어날 수 있다.
+• Resolution of AKI (드물다)
+: 신장이 망가지면 BUN, Creatinine이 쌓여 그 수치가 증가된다.
+이 환자의 신장 기능이 호전될 때, urea(BUN)가 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+26pf) AKI로 신장 기능이 갑자기 떨어지면 nitrate가 축적되나, 어느순간 갑자기 회복되면서 쌓였던 nitrate가 소변으로 빠져나가며 일시적으로 다뇨가 발생한다.
+23검) urea의 경우 소변으로 빠져나갈 때, 물을 가지고 빠져나가기 때문에 다뇨가 발생합니다.
+• High protein diet
+: urea를 이루는 구성성분 중 N(질소)는 단백질의 성분이다.
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+: Normal saline(0.9% NaCl)과 같은 수액을 쓰다 보면 소변이 많이 나옴.
+26pf) 수액을 많이 투여할 때도 그 수액에 sodium이 들어가 있는 경우에는 다뇨가 발생할 수 있다.
+25초) 단순히 물(Dextrose 5% 등)만 들어가는 것보다, 나트륨이 포함된 수액이 체액량 팽창 효과가 크고 결과적으로 신장을 통한 배설 유도가 훨씬 강력하기 때문.
+• Diuretics(이뇨제) 22ま
+: 몸에서 물을 배출하려면 소변으로 sodium이 나가야 한다.
+환자가 오면 어떤 약을 먹는지 확인해야 함.
+혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+25p) 소변으로 sodium 재흡수를 억제하는 약물. Furosemide, mineralocorticoid receptor antagonist 등 여러 가지가 있다. 이러한 약물들의 기능이 결국 natriuresis(sodium 배설)을 조장하는 것.
+(4) Mannitol 22ま
+• Increased ICP patients
+: 신경외과 환자들이 뇌출혈로 입원 시 뇌압을 낮추기 위해 mannitol 사용
+mannitol을 많이 쓰게 되면 당뇨가 나타날 수 있다
+그러나 mannitol이 재흡수가 안 되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼림
+26pf) 자주 쓰이는 약물은 아니지만, 신경외과에서 뇌출혈 때문에 뇌압이 높아졌을 때 ICP를 낮춰줘야 하는 경우에 사용한다.
+mannitol도 고삼투압 물질이므로 소변에서 물을 끌고 나가며 다뇨를 유발한다.
+분자량이 큰 물질이기 때문에 혈관 내에 남아 수분을 끌어당겨 edema를 줄여주는 역할을 한다.
+문제는 nephrotoxicity가 있다는 점. 다뇨증을 유발하는 물질이다 보니 탈수가 발생하고, 급성 신부전으로 악화되는 경우가 흔하다. 이 부작용으로 인해서 투석까지 가는 경우가 상당히 많다.
+(5) Radiocontrast (조영제)
+: CT 찍을 때, 조영제는 삼투압이 높고 재흡수가 안 되기 때문에 일시적으로 다뇨 유발 가능
+26pf) 조영제도 고분자 물질이기 때문에 하나의 solute로 작용하여 solute diuresis를 유발한다.
+(1)~(5) 총 5종류! 외우는 게 좋을 것 같습니다.
+2) Water diuresis
+: 물만 나가는 경우 (병적인 상태), Urine osmolarity가 300 mmol 이하
+26pf) Primary polydipsia, Central diabetes insipidus, Nephrogenic diabetes inspidus는 암기해라
+• Primary polydipsia (1차성 다음증 = ま: 원발성 다음증) 23ま
+:물을 많이 마시는 경우, 즉 수분 섭취가 증가한 상태로, 조현병과 같은 정신과적 병력이 있는 경우
+- 물을 많이 마시면 소변 내 sodium이 떨어짐 (묽어진 소변)
+-> Posm ↓, Uosm ↓
+- 물만 끊으면 치료가 됨 23ま
+• Central diabetes insipidus 25Pま
+: 뇌하수체에 문제가 있음
+• Nephrogenic diabetes insipidus 23ま25Pま
+: 신장에 문제가 있음
+-> Posm ↑ or - (high normal) , Uosm ↓
+※ Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 혈장이 희석되므로, plasma osm.이 떨어지게 됨
+(주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것 (Plasma osm. 상승)
+우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상적인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이
+high normal인 상태로 오게 된다.
+따라서, plasma osmolality 감소 -> Primary polydipsia
+plasma osmolality 증가 -> DI
+이 차이를 이해하면 된다.
+26pf) primary polydipsia의 경우 수분 과다 섭취로 Posm 하강으로 소변의 수분량이 늘어 Uosm이 하강한다면, DI의 경우 소변 자체에서 문제가 발생해 시작된 것으로 Posm은 free water가 계속 빠져나가 상승하고, Uosm은 하강하는 경향을 띤다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizophrenia 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+26pf) 정상적인 경우에 생길 수 없는 질환. 하루에 수분을 5-10L 정도 섭취할 때 생긴다.
+(2) Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin = AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+25p) 호르몬 명칭은 알아야 한다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+소변의 water를 조절. 이 호르몬에 문제가 생기면 요붕증이 생길 수 있음.
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 cAMP가 매개인자로 작용하여 aquaporin 2 receptor가 발현시키고, free water를 재흡수하게 된다. 이 과정이 정상적으로 작동하면 문제가 없지만, 원활하지 않은 환경에서는 요붕증이 생길 수 있다.
+26pf) 앞서 glucose 부분에서의 SGLT2는 proximal tubule에서 작용하는 반면, ADH는 collecting duct에서 작용한다. 즉, 마지막 단계에서 작용하기 때문에 여기서 문제가 생기면 보상을 할 수가 없다. 그 결과로 요붕증 같은 질환이 발생할 수 있다는 점 이해해 둘 것.
+Central DI의 기전
+- 뇌하수체에서 AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- AVP는 나오지만 kidney에서 작동이 안되는 상태
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI (negative feedback 때문에 vasopressin 농도가 훨씬 올라간다.)
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+26pf) 옛날에는 이걸 진단 기준으로 사용했지만, 요즘은 잘 안쓰고 부정확해서 사용하지 못한다. pg가 너무 미세한 단위다 보니 검사의 오차가 심하다. 요즘은 문제로도 나오지 않는다. DI가 의심될 때 어떤 검사를 할 것인가? 라고 문제가 주어진다면, 기본적으로 정답은 수분제한 검사(water deprivation test)이다. 이가 없을 경우에만 plasma AVP level을 고르면 된다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary post op. (대부분)
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+26pf) 뇌하수체 종양이나 hypophysitis처럼 뇌하수체 수술 후 뇌하수체를 손상시킬 수 있는 모든 상태가 Central DI를 유발할 수 있다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+- 대부분 약물에 의한 경우.
+• Medication : Lithium 26Pま(중요원인)
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま25Pま26Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+26pf) multiple myeloma는 혈액암, hyperparathyrodism은 PTH 과다로 발생하는 것으로 암기
+25p) Hypercalcemia를 유발할 수 있는 질환들도, 결국 hypercalcemia가 cAMP pathway에 영향을 미쳐 이를 둔감하게 만들기 때문에 nephrogenic DI의 원인이 될 수 있다는 점을 알고 있을 것.
+• Hypokalemia 22Pま23ま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용> 22ま23Pま25ま
+① 3L가 넘는지 확인하고 Urine osmolality를 재서 300이 넘는지 안 넘는지 측정한다.
+(이거 제가 5번 말했어요. 틀리면 진짜 쫓아갑니다.)
+② - 300이 넘으면 solute diuresis
+- 300이 안 넘으면 내분비적으로 문제가 있는 DI와 Primary polydipsia를 의심해야 하고
+water deprivation test를 통해 central과 nephrogenic을 구별한다.
+- 그 다음 plasma osmolarity도 떨어져 있는 경우 정신과적 병력이 있음을 짐작한다.
+; primary polydipsia
+26pf) 원인들이 정말 많은데 굳이 전부 외울 필요는 없고, 뇌하수체 기능이 망가질 수 있는 모든 상태가 Central DI를 일으킬 수 있다고 이해하면 된다. Nephrogenic DI의 경우 lithium이 시험 문제에 가장 많이 나오는 원인이다. 그 외에 한번씩 언급되는 약물에는 demeclocycline과 amphotericin B 가 있고 이 정도는 알아두면 좋겠다.
+26초) nephrogenic DI 언급하신 원인 4개: Lithium, demeclocycline, amphotericin B, hypercalcemia, hypokalmeia
+26검) 뒤 표에서는 Amphotericin B까지 기억하라고 언급하셨습니다.
+Q1 (다뇨증으로 내원 시, 주로 야간뇨가 문제가 되어 내원)
+: 15세 남자가 다음, 다뇨증으로 내원하였고. 1개월 전부터 심한 갈증을 느끼며 하루 6L 물을 섭취하고 소변량이 6L/day였다. 증상은 점차 악화되어 수면 장애 (밤사이 5회 정도 배뇨) 및 일상 생활의 불편감을 느껴 내원하였고 검사 결과는 아래와 같다.
+Fasting glucose 86 mg/mL
+BUN/Cr 6.0/0.7, Na/K/Cl 142/3.7/103
+SOsm 296msm/kg, uOsm 74 mosm/kg
+문항1) 이 환자에게 다음으로 시행해야 하는 검사는?
+1) 75 Oral glucose tolerance test 2) Plasma arginine vasopressin
+3) Dynamic pituitary reserve testing 4) Saline loading test
+5) Kidney Doppler sonography
+해설: 소변량이 3L가 넘는지를 확인하여 다뇨를 확정한 뒤 가장 먼저 해야 할 것은 Urine osmolarity를 확인하는 것. 그 뒤 Urine osm이 300을 넘지 않는다면 Plama Osm을 통해 Primary polydipsia와 DI를 구분해야 하는데 주어진 검사 결과에는 Na가 좀 높은 편이고, Plasma osm(=SOsm)이 나와 있으므로 Primary polydipsia는 제외가능하다. 그 뒤 Nephro인지 Central인지를 구별해줄 수 있는 ADH의 level을 확인해야 한다.
+26pf) 원칙은 Water deprivation test이지만 없으면 plasma AVP 25ま
+<Pituitary gland>
+- 뇌하수체는 항상성을 관장하는 중요한 기관
+- 후엽에서 나오는 vasopressin이 중요
+- 시상하부–뇌하수체–장기로 연결되어
+negative feedback으로 조절됨.
+26초) 해당 경로 관련하여 11월 내분비학때 낸다고 하셨습니다.
+ADH
+- 공기놀이 할 때 공깃돌 하나와 비슷한 크기이다.
+<Sella MRI> 23Pま
+25p) 빨간 네모 상자가 뇌하수체. 바로 위에 optic chiasm이 있고 pituitary stalk이 연결되어 있다. 이런 구조들 정도는 알아둘 것. Bitemporal hemianopsia(시야장애)가 생기려면 뇌하수체가 커져서 optic chiasm을 압박해야 생긴다.(두번째 사진 파란선까지 닿아야됨)
+26pf) pituitary 자체가 약 0.8cm인데, MRI는 cut이 0.5cm라 1번 찍힌다. 따라서 0.2cm단위로 cut 하는 Sella MRI로 찍는다. bright spot이 post. pituitary고, lipid 성분 때문에 이런다는 말이 많다.
+- Sella turcica쪽을 찍은 MRI
+- 뇌하수체 MRI를 자세히 보면 어두운 전엽과 밝은 후엽으로 나뉘어져 있음
+; ADH로 인해 후엽이 밝게 보이는 것(bright spot)일 수도 있고 여러 가지 말이 많지만
+후엽이 하얗게 보이는 게 정상 이미지
+-> 만약 후엽이 하얗게 보이지 않고 다 까맣게 보이면 Central DI 의심 가능 22Pま
+hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우 (hypophysitis)
+: Pituiatary stalk의 두께는 보통 2-3mm정도. 3mm이상 되면 두껍다고 함
+* Posterior pituitary disease
+(언급 안하고 넘어가셨습니다)
+<Etiology of DI>23ま25Pま26Pま
+26초) 밑줄친 내용은 암기하라고 하셨습니다. 올해는 pituitary DI에서 pituitary surgery, neoplasm, hypophysitis 3가지 언급하셨고, nephrogenic DI 앞서 언급하신 4가지에 Amphotericin B 추가로 총 5가지 언급하셨습니다. 국시 기출된 적 있다고 암기하라고 하셨습니다.
+25초) 여기서 1문제 출제하겠다고 하셨고, 밑줄 친 부분에서 보기로 해서 낸다고 하셨습니다.
+Primary polydipsia는 정신질환자에게서 호발하는 질환인 것 아셔야 합니다.
+Gestational DI : 임신 태반 호르몬중 ADH를 분해하는 호르몬이 있기 때문이다. (Rare함)
+2-3) DI의 임상적 특징
+26pf) 스스로 읽어보기
+(1) Polyuria ; urine volumes >3L/day
+; inability to reabsorb free water and to concentrate urine
+; The 24-hour urine volume is >50mL/kg body weight
+(2) Thirst ; leads to increased fluid intake (polydipsia)
+(3) Lab. ; dilute urine (<300mosm/Kg, SG<1.005)
+; high normal or slightly elevated plasma osmolality
+(4) hypernatremia and other overt physical or laboratory signs of dehydration do not develop unless the patient also has a defect in thirst or fails to drink for some other reason.
+(5) urine osmolality is very helpful examination to differentiate water diuresis and solute diuresis
+(Solute diuresis(urine osmolarity > 300mosm/Kg) : DM, diuretics, mannitol, contrasting agents)
+- 물이 3L 이상 나와야한다.
+- >50mL/kg는 예전에 중요시했지만 요즘은 그렇지 않다.
+- 피가 농축이 되어서 Thirst를 느끼게 된다.
+- Urine osm이 300이하로 떨어지게 된다.
+- Na는 보통은 high normal로 작용하게 된다.
+<내분비학회에 실린 가이드라인> 22ま
+- uosm이 300이하이므로 DI와 polydipsia를 구별해야하는 환자.
+- AVP 측정해서 1보다 낮으면 central DI, 1보다 높으면 nephrogenic DI
+- Central DI 의심시 MRI 찍어서 bright spot 확인. bright spot 존재 시 primary polydipsia
+- Primary polydipsia 환자는 물을 많이 마시려고 하기 때문에 당연히 AVP 농도도 떨어지게 된다.
+- AVP level도 믿음직스럽지 못하기 때문에 Water deprivation test를 통해 central과 nephro 구분
+26pf) 더 이상 plasma AVP 측정은 사용하지 않고, water deprivation test가 더 main이다. 조금 애매하면 brain MRI를 통해 bright spot 존재 여부로 central DI 추가 감별한다.
+25p) 뇌하수체 질환은 예전과 크게 달라진 점이 없고, 과거의 일부 진단과정들은 의미가 없어졌다. 하지만 brain MRI는 유용하게 사용한다. Brain MRI에서 posterior pituitary bright spot의 여부로 판단. Bright spot이 있으면 뇌하수체 문제가 아닐 것 같다로 판단한다.
+Water deprivation test와 Brain MRI, 2개를 종합해서 최종적으로 DI 여부를 판단한다.
+2-4) Water deprivation test 22ま23Pま25Pま26P王ま 1문제 출제!
+: 수분을 제한한 상태에서 시간마다 plasma & urine osmolarity 변화 관찰
+검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin (AVP) or Desmopressin (DDAVP) 투약
+종료기준 소변농축능이 좋거나(1), 환자상태(2,3,4)에 따라 결정
+- 매시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간동안 시간당 삼투압 증가<30 mosm/kg)
+- 혈장 삼투압>=300mosm/kg
+- 체중 감소 3-5% (60kg 기준 2-3kg 정도)
+- 환자 상태 악화
+Vasopressin test
+- 수분제한검사 종료 시점에 도달하면, aqueous vasopressin (Pitressin) 5unit or desmopressin 2μg IV(5-6유닛 정도 IV 슈팅) 후 1시간, 2시간 뒤 uOsm 측정
+제일 중요한 것은 test 결과 해석해서 Central DI, Nephrogenic DI 구분하는 것!!
+26pf) DI 환자는 시간당 약 3-400mL 정도의 소변을 보게 되고, 2시간에 약 1L 소변을 본다. 그러면 몸에서는 thirst mechanism이 생기는데, 이 보상작용을 강제로 차단하는 것. 수분을 안마시면 혈액이 농축될 것이고, 소변이 농축되는지 pattern을 관찰할 수 있다.
+<Water deprivation test 해석> 22ま23ま25Pま26Pま
+- 정상 : 물을 충분히 안마실 때 소변은 대부분 800이상으로 농축된다.
+- DI : 맹물만 계속 나가기 때문에 300 이하가 된다.
+- 다만 partial의 경우 농축을 시켜도 300에서 800 사이가 된다.
+26pf) Partial은 시험 문제로 내지 않는다.
+보통 Normal / Complete DI / Nephrogenic DI / Primary polydipsia를 감별해야 한다.
+이때 Complete DI와 Nephrogenic DI를 감별하기 위해 desmopressin(oral Vasopressin)을 투여한다.
+- Central (Complete DI) : AVP가 나오지 않기 때문에 AVP 투여시 uOsm이 쭉 올라간다.
+- Nephrogenic : AVP 주더라도 변화가 없다. 농축이 되지 않는다. (kidney 문제)
+- Primary polydipsia는 500 이상 농축되고 AVP 투여에 따른 effect는 없다.
+-위 water deprivation test 결과를 표로 정리한 것 25Pま
+Primary polydipsia는 회복은 되는데 좀 늦다.
+- DI는 Osm이 300이상으로는 안 올라가다가 DDAVP 투여시, central 올라가고 nephrogenic은 유지
+- partial은 정상과 DI의 중간점, 약간 애매한 경우
+25초) 위의 그래프에서 Normal부터 Nephrogenic DI까지 5개를 지우고 문제로 낼 수도 있겠다는 식으로 말씀하셨습니다.
+<Before and during fluid deprivation-hypertonic saline infusion test> 25Pま
+- 옛날에 자주 나오던 문제
+- 색마다 번호 매겨서 polydipsia, central, nephro 중 무엇인지 고르는 문제 22Pま (문제 냈을수도 있고 안 냈을 수도 있음)
+- Vasopressin level이 1 이하면서 uosm 낮으면 central (=pituitary) DI, vasopressin level이 1 이상이면서 uosm 낮으면 nephrogenic DI이다.
+- Vasopressin 증가함에따라 uosm 증가하면 primary polydipsia이다.
+25p) plasma vasopressin이 많이 나올수록 소변 삼투압이 증가하는 것은 당연하고, 선형 관계를 이룬다. 즉, plasma vasopressin 호르몬이 분비되면 물이 재흡수되고 urine osmolality는 증가한다.
+문제는 이 과정이 원활하지 않을 때이다.
+Primary polydipsia는 요붕증과 같은 문제는 아니므로 시간이 지나면 회복된다.
+그러나 vasopressin은 상승하는데 소변이 농축이 되지 않는다면 nephrogenic DI임을 알 수 있다.
+Vasopressin이 거의 나오지 않고, 농축도가 선형관계를 이루지만 vasopressin 수치가 1pg/mL 이상으로 상승하지 않는다면 뇌하수체에 문제가 있음(Central DI)을 알 수 있다.
+본 페이지 넘어가셨습니다.
+<DI 선별 기준>
+- Water deprivation test 해보고 uosm이 800 이상 올라가면 정상 or primary polydipsia를 생각
+- uosm이 300 ~800 나오게 되면 partial, primary polydipsia 생각
+- uosm이 300 이내로 나오면 vasopressin 투여 후 sosm 비교하여 central과 nephro 구분
+-> central은 uosm 오르고, nephro는 오르지 않는다.
+25초) 자습하라고 하고 넘어가셨습니다.
+- Partial DI와 primary polydipsia는 구별하기 어렵기 때문에 정신병 병력 확인해야 한다.
+- MRI 찍어서 bright spot 확인. bright spot 없으면 central DI, 있으면 nephro DI 의심
+- 그래도 분간이 잘 안되면 AVP oral 투여하기도 한다.
+25초) 자습하라고 하고 넘어가셨습니다.
+26초) 자습하라고 하고 넘어가셨습니다.
+2-5) Findings suggestive for primary polydipsia
+• History of psychiatric disease or neurotic personality
+• MRI: normal
+• Therapeutic trial with desmopressin
+• Persistent polydipsia
+• Development of hyponatremia
+- Primary polydipsia는 psychogenic하고 MRI는 정상이기 때문에 정신과로 가야 한다.
+- Primary polydipsia의 경우 Desmopressin 투여 시 물의 재흡수로 인해 sodium level이 떨어짐
+만약 투여해도 소변이 잘 나오면서 sodium level이 올라가지 않는다면 DI를 의심
+26pf) 물 끊으면 좋아진다. (일시적이라, 큰 문제가 아님.)
+2-6) Neurosurgery or trauma
+• Hypothalamic-hypophyseal tract destruction
+• Most cases : not permanent
+• Transient: 20-30% of pituitary surgeries
+Begin 24 to 48 hours after surgery
+Resolve over the first week
+• Permanent: 2-10% of pituitary surgeries
+- 머리 손상이나 수술 후 Central DI 발생 ; 당일은 아니고 보통 다음날 많이 생김
+- 일시적일 수도 있고 영구적일 수도 있다.
+일주일 후 보통 자연스럽게 좋아지는 경우도 있음
+26pf) Central DI가 생기는 여러 가지 원인 중에, 경험한 바로는 neurosurgery가 원인인 경우가 가장 많다. 일시적인 경우가 대부분이고 영구적으로 가는 경우는 드물다. 10명에 1명 정도로 영구적. 그냥 ‘trauma나 뇌하수체 수술하면 요붕증이 생길 수 있다’ 정도로 기억해라.
+2-7) Idiopathic CDI (=Central DI)
+• 25% of disease in adulthood (idiopathic)
+• No clinical evidence of injury or diseases
+• Sellar MRI
+• Absence of the posterior pituitary bright spot
+• Varying degrees of thickening of the pituitary stalk
+- 성인의 25%
+- 원인을 모르는 Central DI -> 현대 의학으로 원인을 찾을 수 없어서 평생 약을 복용해야 함
+- MRI에서 Bright spot 부재
+25검) sellar MRI의 bright spot 부재가 하나의 감별포인트가 된다.
+Q1 (앞 문제와 동일합니다. Plasma AVP, 현재 원칙은 water deprivation test)
+Q2 26P王ま water deprivation test 감별 문제 출제하셨다고 하셨습니다.
+15세 남자가 다음, 다뇨증으로 내원하였고. 1개월 전부터 심한 갈증을 느끼며 하루 6L 물을 섭취하고 소변량이 6L/day였다. 증상은 점차 악화되어 수면 장애 (밤사이 5회 정도 배뇨) 및 일상 생활의 불편감을 느껴 내원하였고 검사 결과는 아래와 같다.
+: 진단은?
+26pf) 애매하지만 Bright spot 안 보이는 소견이다.
+해설: uOsm이 300 아래로 유지되고 있다가 DDAVP 투여 후 158에서 658로 상승함.
+=> complete central DI
+vasopressin을 투여하면 uOsm이 올라가고 pOsm이 떨어진다.
+<치료> 22ま23Pま
+- Central DI: oral형으로 먹을 수 있는 AVP(desmopressin) 사용
+- Nephrogenic DI: thiazide 사용, prostaglandin synthetase inhibitor 사용. NSAID도 쓰기도 한다.
+25p) Central DI 환자들의 경우 평생 약을 투여해야 하기에 주사제를 쓰기는 어렵다. 따라서 경구제나 nasal spray를 많이 사용했는데, nasal spray가 단가가 안 맞아서 우리나라에서 수입이 중단되었다. 따라서 경구 약제로 딱 하나 있는데 그걸 사용한다. 이것도 끊기면 그냥 물 많이 마시면서 사는 수밖에 없다.
+p) 교수님께서 thiazide는 이뇨제인데 왜 약으로 쓸까 싶어서 공부해오셨다고 하셨습니다.
+- Thiazide는 distal convoluted tubule에 작용해서 sodium 재흡수를 억제한다.
+이때, 우리 몸은 물이 부족하다고 생각하여 proximal tubule에서 Na와 water 재흡수를 더 증가
+- Lasix(furosemide)와 같은 고리 이뇨제(loop diuretics)를 쓰지 못하는 이유는 이 약물들이 loop of Henle에 작용해서 그렇다. Henle’s loop와 Distal convoluted tubule 사이에 sodium을 재흡수하는 channel이 있어서 dehydration이 오기 힘들기 때문
+- Loop diuretics가 아닌 hydrochlorthiazide가 치료제로 쓰이고 있다는 정도로만 알아두기
+26초) Thiazide는 네프론에서 비교적 원위부(DCT)에 작용하는 이뇨제다. 이 약이 natriuresis를 일으키면 경도의 volume depletion이 발생하고, 이를 보상하기 위해 proximal tubule에서 sodium과 물의 재흡수가 증가한다. 그 결과 원위부로 전달되는 여과액 자체가 줄어들어 최종 소변량이 감소한다.
+→ 즉 이뇨제임에도 요붕증에서는 소변량을 줄이는 역설적 효과를 낸다. ADH가 없거나 듣지 않는 상황에서, 원위부에 도달하는 물의 양 자체를 줄여 버리는 우회 전략이다.
+따라서 kidney 문제로 인해 desmopressin 등이 안통하는 nephrogenic DI의 경우, 특히 thiazide가 효과적인 것이다.
+<형성평가문제>
+Q. 요붕증 환자에서 제일 먼저 시행해야할 검사는?
+A. water deprivation test (답을 안알려주고 가셨기에 확실하지 않습니다.)
+3. KMLE (26 진행 X)
+4. 기출문제
+<25 기출>
+1-1
+47세 여자가 다뇨를 주소로 내원하였다. 환자는 3개월 전부터 일 10회 이상의 소변 횟수 증가와 함께 입이 마르는 증상이 있었다고 한다. 다음 환자에게 가장 먼저 시행해야 할 검사는?
+① 소변 포도당 검사
+② 무로 삼투압 검사 (?)
+③ 소변 삽투압 검사
+④ 8시간 금식 후 공복혈장검사
+⑤ 혈장 ADH 농도 검사
+답: ③
+②번 선지가 복원이 잘못되었습니다. 저런 당황 그러운 선지는 본시에 없었으니 걱정 않으셔도 됩니다.
+다뇨로 내원한 환자에게 일단 시행하는 첫 번째 검사는 소변 삼투압 검사입니다. 수업 때에도 수차례 강조하셨었습니다.
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+<2022기출>
+<KMLE>
+16
+24세 남자가 다음, 다뇨증으로 내원하였다. 2주전부터 심한 갈증을 느끼며 하루 4L 물을 섭취하고 새벽에도 3~4차례 일어나서 소변을 본다고 하였다. 일차적으로 계획 설정에 있어서 제일 선행해야 할 검사는?
+① 항이뇨호르몬
+② 혈청 및 소변 오스몰
+③ 소변검사 및 배양검사
+④ 혈청 혈당
+⑤ 신장 초음파
+답: ②
+1-2
+24세 남자가 다음, 다뇨증으로 내원하였다. 2주 전부터 심한 갈증을 느끼며 하루 4L 물을 섭취하고 새벽에도 3~4차례 일어나서 소변을 본다고 하였다. 일차적으로 계획 설정에 있어서 제일 선행해야 할 검사는?
+① 혈청 혈당
+② 소변검사 및 배양검사
+③ 항이뇨 호르몬
+④ 혈청 및 소변 오스몰
+⑤ 신장 초음파
+답: ④
+과거 기출과 동일하게 복원 된 문제입니다. 다뇨 환자에게 가장 처음 해야 하는 검사는 소변 오스몰 검사입니다.
+1-1과 동일
+1-1과 동일
+참고로 ⑤는 urea, ②는 sodium과 관련된 다뇨입니다.
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま22ま23ま25Pま
+25초) 이 5가지 원인들을 벗어나는 시험문제를 출제하지는 않겠다고 하셨습니다.
+<임상표현1 12번 류영상 다뇨-요붕증>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま22ま23ま25Pま
+25초) 이 5가지 원인들을 벗어나는 시험문제를 출제하지는 않겠다고 하셨습니다.
+(1) Glucose
+25p) 가장 흔하다
+포도당은 워낙 분자량이 작기 때문에 소변으로 그대로 빠져나가지만, 우리 몸에 중요한 에너지원이기 때문에 몸에서 SGLT1과 SGLT2를 통해서 재흡수하려고 한다.
+: 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+25초) 위의 사진 잘 봐달라고 하셨습니다. 한글이름까지 잘 봐주세요.25Pま
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체) (sodium glucose cotransporter)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1(minor)이 재흡수
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 160-180 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+25p) 160-180mg/dL까지 재흡수가 가능하기에 원칙적으로 소변에 당이 나가는 경우는 많지 않다.
+180mg/dL의 초과하는 경우 그 초과분은 소변으로 빠져나간다. 따라서 당뇨 환자 중 다뇨 증상 을 보이는 경우는 대부분 공복혈당이 아주 높은 경우에 해당한다.
+다뇨 증상이 나타나려면 대략 3-400mg/dL은 넘어가야된다.
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 23Pま 22ま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡요세관)
+25p) Glucose를 흡수하는 채널인 SGLT2는 집합관이나 말초처럼 신장에서 먼 쪽이 아닌, 사구체와 가까운 근위세뇨관에 위치한다.
+• SGLT2 inhibitor 22Pま23Pま25Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 kcal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+25p) SGLT2를 막아서 glucosuria를 조장하는 약물이다. 대략 하루에 밥 한공기 정도, 300kcal(glucose 약 70g)정도가 빠져나간다. 이런 식으로 빠져나가서 glucosuria를 일으키기 때문에 다뇨 증상의 원인이 된다.
+25초)
+일반적으로 다뇨는 혈당이 안정되지 않아 glucose 재흡수 임계치를 넘어 소변으로 빠져나오는 상태
+-> 당화혈색소가 6.5%인 환자인데(혈당이 안정적이라는 의미) 다뇨증상이 있다면 이건 당뇨병으로 인한 증상이 아니다. 다른 원인일 것. SGLT2 inhibitor를 복용 중이어서 그럴 수도 있다.
+25p) (시험 문제 냈다고 말씀하신 부분입니다)
+SGLT2 inhibitor의 efficacy는 eGFR dependent하게 떨어진다.
+신장 기능이 떨어지면 glomerulus에서 여과되는 정도가 떨어지고, 이는 여과되는 glucose의 절대량 감소로 이어진다.
+[SGLT2 inhibitor의 역할=’glomerulus에서 여과된 포도당‘의 재흡수를 억제하는 기능]이기에 eGFR dependent하게 efficacy도 떨어지는 것. 따라서 신장 기능이 떨어진 환자들은 SGLT inhibitor의 기능도 떨어진다.
+SGLT2 inhibitor는 eGFR 45 이상에서 당뇨 조절약제로 인정이 되고, 45 미만일때는 혈당 강하 효과는 없고 당뇨 합병증 면에서만(heart failure나 CKD progression 예방하는 기능 있음) 효과가 있다.
+(2) Urea
+: 소변으로 배출되는 물질 중에서 분자량이 꽤 큰 물질.
+Urea로 인한 solute diuresis를 일으킬 수 있는 요인으로 3가지 존재.
+• Tissue catabolism (eg. due to glucocorticoid therapy) 22ま
+: steroid를 장기간 복용하게 되면 근육이 빠지면서 단백질의 tissue catabolism -> urea 증가
+=> 다뇨 유발
+25p) Tissue가 깨지는 경우가 흔하진 않다. 가장 흔한 게 trauma로 인한 것이고, malnutrition에 의해서도 일어날 수 있다.
+• Resolution of AKI (드물다)
+: 신장이 망가지면 BUN, Creatinine이 쌓여 그 수치가 증가된다
+이 환자의 신장 기능이 호전될 때, urea(BUN)가 소변으로 빠져나가서 일시적인 다뇨 발생 가능
+23검) urea의 경우 소변으로 빠져나갈 때, 물을 가지고 빠져나가기 때문에 다뇨가 발생합니다.
+• High protein diet
+: urea를 이루는 구성성분 중 N(질소)는 단백질의 성분이다
+-> 따라서 단백질 보충제를 먹을 시 다뇨 가능
+(3) Sodium
+• Overloading fluid
+: Normal saline과 같은 수액을 쓰다보면 소변이 많이 나옴
+25p) 수액을 많이 투여할때도 그 수액에 sodium이 들어가 있는 경우에는 다뇨가 발생할 수 있다.
+25초) 단순히 물(Dextrose 5% 등)만 들어가는 것보다, 나트륨이 포함된 수액이 체액량 팽창 효과가 크고 결과적으로 신장을 통한 배설 유도가 훨씬 강력하기 때문.
+• Diuretics 22ま
+: 몸에서 물을 배출하려면 소변으로 sodium이 나가야 한다
+환자가 오면 어떤 약을 먹는지 확인해야 함.
+혈압약에도 이뇨제가 있고 붓기를 빼기 위해 이뇨제를 복용하는 경우도 있음
+25p) 소변으로 sodium 재흡수를 억제하는 약물. Furosemide, mineralocorticoid receptor antagonist 등 여러 가지가 있다. 이러한 약물들의 기능이 결국 natriuresis(sodium 배설)을 조장하는 것.
+(4) Mannitol 22ま
+• Increased ICP patients
+: 신경외과 환자들이 뇌출혈로 입원시 뇌압 낮추기 위해 mannitol을 사용한다
+mannitol을 많이 쓰게 되면 당뇨가 나타날 수 있다
+그러나 mannitol이 재흡수가 안 되기 때문에 소변량을 증가시키게 됨, 교수님은 사용하기 꺼림
+25p)
+자주 쓰이는 약물은 아니지만, ICP를 낮춰줘야 하는 경우에 사용하며 분자량이 큰 물질이기 때문에 혈관 내에 남아 수분을 끌어당겨 edema를 줄여주는 역할을 한다.
+문제는 nephrotoxicity가 있다는 점. 다뇨증을 유발하는 물질이다 보니 탈수가 발생하고, 급성 신부전으로 악화되는 경우가 흔하다. 이 부작용으로 인해서 투석까지 가는 경우가 상당히 많다.
+(5) Radiocontrast (조영제)
+: CT 찍을 때, 조영제는 삼투압이 높고 재흡수가 안 되기 때문에 일시적으로 다뇨 유발 가능
+25p) 조영제도 고분자 물질이기 때문에 하나의 solute로 작용하여 solute diuresis를 유발할 수 있다.
+(1)~(5) 총 5종류! 외우는 게 좋을 것 같습니다.
+2) Water diuresis 23Pま
+: 물만 나가는 경우 (병적인 상태), Urine osmolarity가 300 mmol 이하
+25p) Primary polydipsia, Central diabetes insipidus, Nephrogenic diabetes insipidus는 생각하지 말고 외워라.
+• Primary polydipsia (1차성 다음증 = ま: 원발성 다음증) 23Pま23ま
+: 물을 많이 마시는 경우, 즉 수분섭취가 증가한 상태로, 조현병과 같은 정신과적 병력이 있는 경우
+- 물을 많이 마시면 소변 내 sodium이 떨어짐
+-> Posm ↓, Uosm ↓
+- 물만 끊으면 치료가 됨 23ま
+• Central diabetes insipidus 23Pま25Pま
+: 뇌하수체에 문제가 있음
+• Nephrogenic diabetes insipidus 23Pま25Pま23ま
+: 신장에 문제가 있음
+-> Posm ↑ or - (high normal) , Uosm ↓
+※ Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 혈장이 희석되므로, plasma osm.이 떨어지게 됨
+(주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것 (Plasma osm. 상승)
+우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상적인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이
+high normal인 상태로 오게 된다.
+따라서, plasma osmolality 감소 -> Primary polydipsia
+plasma osmolality 증가 -> DI 이 차이를 이해하면 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+25p) 정상적인 경우에 생길 수 없는 질환. 하루에 수분을 5-10L 정도 섭취할 때 생긴다.
+(2) Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin
+= AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+25p) 호르몬 명칭은 알아야 한다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+소변의 water를 조절. 이 호르몬에 문제가 생기면 요붕증이 생길 수 있음.
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 cAMP가 매개인자로 작용하여 aquaporin 2 receptor가 발현시키고, free water를 재흡수하게 된다. 이 과정이 정상적으로 작동하면 문제가 없지만, 원활하지 않은 환경에서는 요붕증이 생길 수 있다.
+25p) 앞서 glucose 부분에서의 SGLT2는 proximal tubule에서 작용하는 반면, ADH는 collecting duct에서 작용한다. 즉, 마지막 단계에서 작용하기 때문에 여기서 문제가 생기면 보상을 할 수가 없다. 그 결과로 요붕증 같은 질환이 발생할 수 있다는 점 이해해 둘 것.
+25초) 저희는 내분비학을 이미 해서 배웠기에 복습 차원에서 다시 말씀해주셨습니다.
+Central DI의 기전
+- 뇌하수체에서 AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- AVP는 나오지만 kidney에서 작동이 안되는 상태
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+25p) 옛날에는 이걸 진단 기준으로 사용했지만 요즘은 잘 안쓰고 부정확해서 사용하지 못한다. pg가 너무 미세한 단위다보니 검사의 오차가 심하다. 요즘은 문제로도 나오지 않는다. DI가 의심될 때 어떤 검사를 할 것인가? 라고 문제가 주어진다면, 선택지에 AVP만 있지 않는 이상은 답이 될 수 없다. 수분제한검사가 선택지에 함께 있다면 답은 수분제한검사가 된다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary postop. (대부분)
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+25p) 뇌하수체 종양이나 hypophysitis처럼 뇌하수체 수술 후 뇌하수체를 손상시킬 수 있는 모든 상태가 Central DI를 유발할 수 있다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+- 대부분 약물에 의한 경우.
+• Medication : Lithium
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま25Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+25p) Hypercalcemia를 유발할 수 있는 질환들도, 결국 hypercalcemia가 cAMP pathway에 영향을 미쳐 이를 둔감하게 만들기 때문에 nephrogenic DI의 원인이 될 수 있다는 점을 알고 있을 것.
+• Hypokalemia 22Pま23ま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용> 23Pま 22ま
+23)
+① 3L가 넘는지 확인하고 Urine osmolality를 재서 300이 넘는지 안 넘는지 측정한다.
+(이거 제가 5번 말했어요. 틀리면 진짜 쫓아갑니다.)
+② - 300이 넘으면 solute diuresis
+- 300이 안 넘으면 내분비적으로 문제가 있는 DI와 Primary polydipsia를 의심해야 하고
+water deprivation test를 통해 central과 nephrogenic을 구별한다.
+- 그 다음 plasma osmolarity도 떨어져 있는 경우 정신과적 병력이 있음을 짐작한다.
+; primary polydipsia
+25p) 원인들이 정말 많은데 굳이 전부 외울 필요는 없고, 뇌하수체 기능이 망가질 수 있는 모든 상태가 Central DI를 일으킬 수 있다고 이해하면 된다. Nephrogenic DI의 경우 lithium이 시험 문제에 가장 많이 나오는 원인이다. 그 외에 한번씩 언급되는 약물에는 demeclocycline과 amphotericin B 가 있고 이 정도는 알아두면 좋겠다.
+25검) nephrogenic DI 언급하신 원인 5개: Lithium, demeclocycline, amphotericin B, hypercalcemia, hypokalmeia (2개 추가 언급)
+<임상표현1 13번 김상용 다뇨-당뇨병 >
+5. 모든 당뇨병 환자는 다뇨를 동반할까?
+아님!!
+당뇨병은 초기에는 증상이 거의 없다. 모르고 있다가 검진 때 우연히 발견하는 경우가 많음.
+다뇨가 나오는 것은 거의 식후 혈당이 300, 400이상 올라갔을 때 나타난다. (공복은 150~200 정도)
+- 삼다증상 : 다음, 다뇨, 다식 증상이 있다면 이미 심해진 상태
+- 전신증상 : glucose 이용 못함(체중감소, 피로감), 식곤증, 치주염, 피부질환, 시야 흐림
+- 위에 설명했듯 처음에는 오히려 glucose를 더 많이 재흡수하기 때문에 무증상인 경우가 훨씬 많다.
+<임상표현1 12번 류영상P 다뇨-요붕증>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+1) Solute diuresis 23Pま22ま
+Solute diuresis 5종류 (Glucose, Urea, Sodium, Mannitol, Radiocontrast) 22Pま23Pま22ま23ま25Pま
+25초) 이 5가지 원인들을 벗어나는 시험문제를 출제하지는 않겠다고 하셨습니다.
+(1) Glucose
+25p) 가장 흔하다
+포도당은 워낙 분자량이 작기 때문에
+소변으로 그대로 빠져나가지만,
+우리 몸에 중요한 에너지원이기 때문에
+몸에서 SGLT1과 SGLT2를 통해서
+재흡수하려고 한다.
+; 정상적으로 glucose는 전부 다 filtration 되고 중간중간마다 reabsorption이 이루어진다.
+25초) 위의 사진 잘 봐달라고 하셨습니다. 한글이름까지 잘 봐주세요.25Pま
+- Glucose를 재흡수 하는 channel은 크게 SGLT1과 SGLT2가 있음 23Pま
+(ま: 나트륨-포도당 공동 수용체) (sodium glucose cotransporter)
+이 channel들을 타겟으로 하는 약제가 있기 때문에 중요!! 22Pま
+- Glucose의 90% 이상은 SGLT2가(main), 나머지는 SGLT1(minor)이 재흡수
+• Uncontrolled diabetes 22ま
+: glucose는 삼투압 물질이기 때문에 물과 함께 빠져나가서 다뇨를 유발
+- 혈청 glucose 농도의 역치는 160-180 mg/dL
+-> 위 역치값을 초과하게 되면 사구체에서 여과되는 glucose의 양이 너무 많아지게 된다
+; 재흡수에는 한계가 있음
+25p) 160-180mg/dL까지 재흡수가 가능하기에 원칙적으로 소변에 당이 나가는 경우는 많지 않다.
+180mg/dL의 초과하는 경우 그 초과분은 소변으로 빠져나간다. 따라서 당뇨 환자 중 다뇨 증상 을 보이는 경우는 대부분 공복혈당이 아주 높은 경우에 해당한다.
+다뇨 증상이 나타나려면 대략 3-400mg/dL은 넘어가야된다.
+- SGLT2는 proximal convoluted tubule (근위꽈리세뇨관) 쪽에 주로 존재함 23Pま 22ま
+(ま: 근위곱슬세관 / = 토리쪽 곱슬세관 = 근위곡요세관)
+25p) Glucose를 흡수하는 채널인 SGLT2는 집합관이나 말초처럼 신장에서 먼 쪽이 아닌, 사구체와 가까운 근위세뇨관에 위치한다.
+• SGLT2 inhibitor 22Pま23Pま25Pま
+: Glucose의 재흡수를 막음으로써 배출을 증가시킴 (소변량이 많아질 수 있음)
+-> 따라서 당뇨병 치료제로 사용 가능
+- 이 약제 사용 시 200 - 300 kcal 정도의 포도당이 빠져나가게 된다.
+당뿐만 아니라 혈압도 떨어뜨리고, 최근 체중 감소와 심혈관 질환에 효과가 있어 각광받는 약제
+- 부작용으로 인해 BPH 환자들이 짜증을 낼 수도 있다.
+25p) SGLT2를 막아서 glucosuria를 조장하는 약물이다. 대략 하루에 밥 한공기 정도, 300kcal(glucose 약 70g)정도가 빠져나간다. 이런 식으로 빠져나가서 glucosuria를 일으키기 때문에 다뇨 증상의 원인이 된다.
+25초)
+일반적으로 다뇨는 혈당이 안정되지 않아 glucose 재흡수 임계치를 넘어 소변으로 빠져나오는 상태
+-> 당화혈색소가 6.5%인 환자인데(혈당이 안정적이라는 의미) 다뇨증상이 있다면 이건 당뇨병으로 인한 증상이 아니다. 다른 원인일 것. SGLT2 inhibitor를 복용 중이어서 그럴 수도 있다.
+25p) (시험 문제 냈다고 말씀하신 부분입니다)
+SGLT2 inhibitor의 efficacy는 eGFR dependent하게 떨어진다.
+신장 기능이 떨어지면 glomerulus에서 여과되는 정도가 떨어지고, 이는 여과되는 glucose의 절대량 감소로 이어진다.
+[SGLT2 inhibitor의 역할=’glomerulus에서 여과된 포도당‘의 재흡수를 억제하는 기능]이기에 eGFR dependent하게 efficacy도 떨어지는 것. 따라서 신장 기능이 떨어진 환자들은 SGLT inhibitor의 기능도 떨어진다.
+SGLT2 inhibitor는 eGFR 45 이상에서 당뇨 조절약제로 인정이 되고, 45 미만일때는 혈당 강하 효과는 없고 당뇨 합병증 면에서만(heart failure나 CKD progression 예방하는 기능 있음) 효과가 있다.
+<임상표현1 12번 류영상P 다뇨-요붕증>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것, 내분비적인 문제)
+-> Urine osmolarity (300 mmol) 22Pま23Pま25Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol. 23ま
+25p) 300이 절대적 기준은 아니다. 250이라고 하는 곳도 있다. 하지만 학생 수준에서는 300으로 기억하면 된다.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま25Pま
+3. KMLE (25 진행 X)
+<임상표현1 13번 김상용P 다뇨-당뇨병>
+3. 다뇨를 보이는 환자에서 가장 먼저 해야 할 검사는? 25王Pま시험!!!
+⇨ Urine osmolarity !! : water diuresis와 solute diuresis를 감별하기 위해 가장 먼저 해야 할 검사.
+(소변 삼투압 측정)
+Water diuresis < 200mosmol (강의안은 250이었지만 수업에선 200이라 하셨습니다)
+Solute diuresis > 300mosmol
+25검) 200~300사이로 애매한 수치가 나오면 환자의 history를 물어본다
+ex. 다뇨 있던 환자가 평소에 물 많이 먹다가 병원 가기 전 안 마셔 버리는 경우
+류영상 교수님 피마였습니다. 문제에서 다뇨라고 상황을 제시해 주었고, 다뇨를 확정한 뒤 가장 먼저 해야 할 것은 urine osmolarity를 확인해야 합니다.
+만약 Urine osmolarity가 300을 넘지 않는다면 plasma osmolarity를 보고 primary polydipsia와 DI를 구분해야 합니다. 혈장 삼투압이 정상범위 (약 285~295)에 해당하기 때문에 primary polydipsia를 배제할 수 있습니다.
+primary polydipsia를 배제했다면 Nephrogenic DI인지 Central DI인지 감별해야 하고 이는 원칙은 수분제한 검사입니다. 하지만 교수님께서 수분제한 검사가 없으면 plamsa AVP를 고르라고 하셨습니다.
+위 문제에서는 수분제한 검사가 있기 때문에 5번이 정답으로 적절합니다.
+2) Water diuresis 23Pま
+: 물만 나가는 경우 (병적인 상태), Urine osmolarity가 300 mmol 이하
+25p) Primary polydipsia, Central diabetes insipidus, Nephrogenic diabetes insipidus는 생각하지 말고 외워라.
+• Primary polydipsia (1차성 다음증 = ま: 원발성 다음증) 23Pま23ま
+: 물을 많이 마시는 경우, 즉 수분섭취가 증가한 상태로, 조현병과 같은 정신과적 병력이 있는 경우
+- 물을 많이 마시면 소변 내 sodium이 떨어짐
+-> Posm ↓, Uosm ↓
+- 물만 끊으면 치료가 됨 23ま
+• Central diabetes insipidus 23Pま25Pま
+: 뇌하수체에 문제가 있음
+• Nephrogenic diabetes insipidus 23Pま25Pま23ま
+: 신장에 문제가 있음
+-> Posm ↑ or - (high normal) , Uosm ↓
+※ Primary polydipsia와 DI 구별하는 법
+- Primary polydipsia는 물을 많이 마시는 것이 원인이기 때문에 혈장이 희석되므로, plasma osm.이 떨어지게 됨
+(주로 hyponatremia로 응급실 입원)
+- DI는 반대로 소변이 맹물만 나오게 되어 피가 진해지는 것 (Plasma osm. 상승)
+우리 몸에서 보상체계를 발동하면서 Thirst를 느끼게 됨
+- DI에서 정상적인 사람들은 다뇨가 있으면 thirst를 느끼고 물을 마시기 때문에 보통은 Posm이
+high normal인 상태로 오게 된다.
+따라서, plasma osmolality 감소 -> Primary polydipsia
+plasma osmolality 증가 -> DI 이 차이를 이해하면 된다.
+(1) Primary polydipsia
+• NP patient
+- 정상적인 사람은 sodium이 떨어질 때까지 물을 마시지 않는다.
+- 보통 sodium이 떨어져서 다뇨증이 온 사람들은 대부분 schizo 환자들이다.
+- NP적인 문제를 가지고 있는 환자들이 대부분
+25p) 정상적인 경우에 생길 수 없는 질환. 하루에 수분을 5-10L 정도 섭취할 때 생긴다.
+(2) Diabetes insipidus 23Pま
+2-1) DI의 기전 23Pま
+Arginine vasopressin
+= AVP
+= ADH(Antidiuretic hormone)
+= Vasopressin
+25p) 호르몬 명칭은 알아야 한다.
+- 우리 몸에서 제일 중요한 호르몬 중 하나
+- 뇌하수체(Pituitary gland)의 후엽에서 나옴
+- 우리 몸에서 free water 재흡수 담당하며 물을 끌어당김으로 인해 혈압이 올라감 ; vasopressin
+소변의 water를 조절. 이 호르몬에 문제가 생기면 요붕증이 생길 수 있음.
+- AVP는 collecting tubule에 위치한 V2 receptor에 작용하게 되면 cAMP가 매개인자로 작용하여 aquaporin 2 receptor가 발현시키고, free water를 재흡수하게 된다. 이 과정이 정상적으로 작동하면 문제가 없지만, 원활하지 않은 환경에서는 요붕증이 생길 수 있다.
+25p) 앞서 glucose 부분에서의 SGLT2는 proximal tubule에서 작용하는 반면, ADH는 collecting duct에서 작용한다. 즉, 마지막 단계에서 작용하기 때문에 여기서 문제가 생기면 보상을 할 수가 없다. 그 결과로 요붕증 같은 질환이 발생할 수 있다는 점 이해해 둘 것.
+25초) 저희는 내분비학을 이미 해서 배웠기에 복습 차원에서 다시 말씀해주셨습니다.
+Central DI의 기전
+- 뇌하수체에서 AVP가 나오지 않음 -> 물의 재흡수가 되지 않아 소변에 맹물만 나오게 됨
+Nephrogenic DI의 기전
+- AVP는 나오지만 kidney에서 작동이 안되는 상태
+- Aquaporin 2 receptor 발현에 문제가 발생 -> 재흡수 channel이 만들어지지 않아 물의 재흡수X
+=> 따라서 혈중 AVP의 농도를 측정함으로써 Central과 Nephrogenic을 구분할 수 있다.
+AVP > 1 pg/mL : Nephrogenic DI
+AVP < 1 pg/mL : Central DI
+-> 1을 기준으로 Nephrogenic과 Central 나눈다는 것 알아두기 23Pま
+25p) 옛날에는 이걸 진단 기준으로 사용했지만 요즘은 잘 안쓰고 부정확해서 사용하지 못한다. pg가 너무 미세한 단위다보니 검사의 오차가 심하다. 요즘은 문제로도 나오지 않는다. DI가 의심될 때 어떤 검사를 할 것인가? 라고 문제가 주어진다면, 선택지에 AVP만 있지 않는 이상은 답이 될 수 없다. 수분제한검사가 선택지에 함께 있다면 답은 수분제한검사가 된다.
+2-2) Diabetes insipidus의 원인
+(1) Central DI의 원인
+: vasopressin 주면 바로 해결되기 때문에 Vasopressin sensitive라고도 함
+- AVP는 뇌하수체 후엽에서 나오기 때문에 뇌에 문제가 생겼을 경우 발생할 수 있다.
+• Pituitary postop. (대부분)
+• Pituitary tumor
+• Hypophysitis : hypothalamus에서 뇌하수체로 내려오는 한 가닥 줄이 두꺼워진 경우
+코로나를 앓고 나서 뇌하수체에 염증이 생기는 경우
+25p) 뇌하수체 종양이나 hypophysitis처럼 뇌하수체 수술 후 뇌하수체를 손상시킬 수 있는 모든 상태가 Central DI를 유발할 수 있다.
+(2) Nephrogenic DI의 원인 23Pま 22ま
+- 대부분 약물에 의한 경우.
+• Medication : Lithium
+- 부작용이 정말 많아서 현재 잘 사용하지는 않음
+- schizo가 거의 극단적 상황까지 간 환자의 경우 한 번씩 사용하기도 함
+- 정신과 환자들이 사용하는 약
+• Medication : Democlocycline (tetracycline 계열), Amphotericin B
+• Hypercalcemia (Multiple myeloma, Primary hyperparathyroidism) 22Pま25Pま
+Calcium이 증가한다면 거의 대부분이 cancer이다.
+ex) non-small cell lung cancer, small cell lung cancer 등 칼슘을 올리는 몇 가지 암이 있음
+- 흔하지는 않음.
+- Calcium이 증가하게 되면 signal에 문제가 발생하여 Nephrogenic DI 발생 가능
+- Multiple myeloma(다발성 골수종)이 m/c
+- 임상에서 놓치기 쉽다
+25p) Hypercalcemia를 유발할 수 있는 질환들도, 결국 hypercalcemia가 cAMP pathway에 영향을 미쳐 이를 둔감하게 만들기 때문에 nephrogenic DI의 원인이 될 수 있다는 점을 알고 있을 것.
+• Hypokalemia 22Pま23ま
+- 칼륨이 떨어지는 경우에도 DI 발생 가능
+<21판 최근 Harrison에서 업데이트된 내용> 23Pま 22ま
+23)
+① 3L가 넘는지 확인하고 Urine osmolality를 재서 300이 넘는지 안 넘는지 측정한다.
+(이거 제가 5번 말했어요. 틀리면 진짜 쫓아갑니다.)
+② - 300이 넘으면 solute diuresis
+- 300이 안 넘으면 내분비적으로 문제가 있는 DI와 Primary polydipsia를 의심해야 하고
+water deprivation test를 통해 central과 nephrogenic을 구별한다.
+- 그 다음 plasma osmolarity도 떨어져 있는 경우 정신과적 병력이 있음을 짐작한다.
+; primary polydipsia
+25p) 원인들이 정말 많은데 굳이 전부 외울 필요는 없고, 뇌하수체 기능이 망가질 수 있는 모든 상태가 Central DI를 일으킬 수 있다고 이해하면 된다. Nephrogenic DI의 경우 lithium이 시험 문제에 가장 많이 나오는 원인이다. 그 외에 한번씩 언급되는 약물에는 demeclocycline과 amphotericin B 가 있고 이 정도는 알아두면 좋겠다.
+25검) nephrogenic DI 언급하신 원인 5개: Lithium, demeclocycline, amphotericin B, hypercalcemia, hypokalmeia (2개 추가 언급)
+Q1
+: 15세 남자가 다음, 다뇨증으로 내원하였고. 1개월 전부터 심한 갈증을 느끼며 하루 6L 물을 섭취하고 소변량이 6L/day였다. 증상은 점차 악화되어 수면 장애 (밤사이 5회 정도 배뇨) 및 일상 생활의 불편감을 느껴 내원하였고 검사 결과는 아래와 같다.
+Fasting glucose 86 mg/mL
+BUN/Cr 6.0/0.7, Na/K/Cl 142/3.7/103
+SOsm 296msm/kg, uOsm 74 mosm/kg
+문항1) 이 환자에게 다음으로 시행해야 하는 검사는?
+1) 75 Oral glucose tolerance test 2) Plasma arginine vasopressin
+3) Dynamic pituitary reserve testing 4) Saline loading test
+5) Kidney Doppler sonography
+해설: 소변량이 3L가 넘는지를 확인하여 다뇨를 확정한 뒤 가장 먼저 해야 할 것은 Urine osmolarity를 확인하는 것. 그 뒤 Urine osm이 300을 넘지 않는다면 Plama Osm을 통해 Primary polydipsia와 DI를 구분해야 하는데 주어진 검사결과에는 Plasma osm(=SOsm)이 나와있으므로 Primary polydipsia는 제외가능하다. 그 뒤 Nephro인지 Central인지를 구별해줄 수 있는 ADH의 level을 확인해야 한다.
+25) 원칙은 Water deprivation test이지만 없으면 plasma AVP
+<23 기출>
+1a
+24세 남자가 다음, 다뇨증으로 내원하였다. 2주전부터 심한 갈증을 느끼며 하루 4L 물을 섭취하고 새벽에도 3~4차례 일어나서 소변을 본다고 하였다. 일차적으로 계획 설정에 있어서 제일 선행해야 할 검사는?
+① 혈청 혈당
+② 소변검사 및 배양검사
+③ 항이뇨 호르몬
+④ 혈청 및 소변 오스몰
+⑤ 신장 초음파
+답: ④
+수업시간에 여러 번 강조하신 부분에서 출제되었습니다. 다뇨증 환자에게 소변 삼투압 검사를 가장 먼저 해야 한다는 점과 300이라는 숫자는 꼭 기억해주세요!!
+다뇨증인 환자에서 제일 선행해야하는 검사는 혈청 및 소변 오스몰 검사입니다. 소변 오스몰이 300 이상이면 solute diuresis, 300 이하라면 water diuresis임을 판단할 수 있습니다. 작년 기출과 동일한 문제입니다.
+<임상표현(소변량 변화) 12번>
+1. Polyuria
+• Solute diuresis (소변에 건더기가 많아서 소변이 많이 나오는 것)
+• Water diuresis (소변에 맹물만 나오는 것)
+-> Urine osmolarity (300 mmol) 22Pま23Pま
+; 위 둘을 구별하는 기준이 소변 삼투압(Urine osmolarity) 300mmol.
+23p) 무조건 암기!! 작년에 문제를 낸다고 했는데 틀린 경우가 있었다, 이번에 틀리면 따로 연락하신다네요.
+- 300 mmol 이상 -> Solute diuresis
+- 300 mmol 이하 -> Water diuresis
+=> 다뇨환자가 왔을 때 가장 먼저하는 검사는 소변 삼투압 검사 22ま
+<2022기출>
+<KMLE>
+16
+24세 남자가 다음, 다뇨증으로 내원하였다. 2주전부터 심한 갈증을 느끼며 하루 4L 물을 섭취하고 새벽에도 3~4차례 일어나서 소변을 본다고 하였다. 일차적으로 계획 설정에 있어서 제일 선행해야 할 검사는?
+① 항이뇨호르몬
+② 혈청 및 소변 오스몰
+③ 소변검사 및 배양검사
+④ 혈청 혈당
+⑤ 신장 초음파
+답: ②
+4
+48세 여자가 다음 다뇨로 인해 증상이 심화되어 내원하였다. 하루에 6L의 물을 마셨고 수분제한 검사를 시행한 결과이다. 처방은?
+① 바소프레신
+② 데메클로사이클린
+③ 바소프레신
+④ 리튬
+⑤ 수분섭취제한
+답: ⑤
+아래 관련이론 표를 참고하여 수분제한 검사를 해석하는 방법은 정확히 알아주세요.
+하루 소변량(6L) > 3L 이므로 다뇨입니다. urine osmolarity가 300mOsm/kg 이상이면 solute diuresis, 300mOsm/kg 이하이면 water diuresis입니다. 위 검사 결과에서 220mOsm/kg이므로 water diuresis입니다. 수분 제한검사에서 primary polydypsia는 500mOsm/kg 이상으로 농축되고, DI는 300mOsm/kg 이하입니다. 위 검사 결과 500mOsm/kg 이상으로 농축되므로 primary polydypsia입니다. 이때 처방은 수분섭취제한입니다.
+<임상표현(소변량 변화) 12번>
+2-4) Water deprivation test 22Pま23Pま 22ま
+: 수분을 제한한 상태에서 시간마다 plasma & urine osmolarity 변화 관찰
+검사방법
+- 시작하기 전 혈장 & 소변 삼투압 측정
+- 수분 제한하며 체중, 혈장 & 소변 삼투압 반복 측정
+- 검사 종료 기준에 해당할 때 Vasopressin (AVP) or Desmopressin (DDAVP) 투약
+종료기준
+- 매시간 측정한 소변 삼투압이 안정치에 도달(연속 3시간동안 시간당 삼투압 증가<30 mosm/kg)
+- 혈장 삼투압>=300mosm/kg
+- 체중 감소 3-5%
+- 환자 상태 악화
+Vasopressin test
+- 수분제한검사 종료 시점에 도달하면, aqueous vasopressin (Pitressin) 5unit or desmopressin 2μg IV 후 1시간, 2시간 뒤 uOsm 측정
+제일 중요한 것은 test 결과 해석해서 Central DI, Nephrogenic DI 구분하는 것!!
+23검) DI환자의 경우 물을 안먹고 6시간정도 지나면 소변을 한시간당 4~500씩 싸기 때문에 2kg도가빠지면서 돌아버린다. 만약 2kg가 안빠진다면 그만큼 hemoconcentration이 된다는 의미이므로 osm.이 팍팍 올라간다.
+23검) 교수님께서 water d

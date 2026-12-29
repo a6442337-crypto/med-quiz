@@ -1,0 +1,181 @@
+{
+ "updated": "2026-12-29",
+ "note": "2026년 임상표현1 학습부 검안본으로 강의마다 만든 정리표 15개입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021년 기출(ま)이 나온 곳을 표시했고, 별표는 2026년에 나왔거나 여러 해 되풀이된 항목입니다. 00번 강의는 기출추가 학습부를 바탕으로 정리했습니다. 마지막 칸에는 기출 번호와 그때의 정답을 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "장인엽",
+   "items": [
+    {
+     "title": "복통의 해부학",
+     "html": "summary/cp1-anatomy.html",
+     "img": "summary/cp1-anatomy.jpg",
+     "pdf": "summary/cp1-anatomy.pdf",
+     "src": "26 학습부 03번(검안) · 복통의 해부학"
+    }
+   ]
+  },
+  {
+   "prof": "문성표",
+   "items": [
+    {
+     "title": "위장관질환의 복통",
+     "html": "summary/cp1-gi.html",
+     "img": "summary/cp1-gi.jpg",
+     "pdf": "summary/cp1-gi.pdf",
+     "src": "26 학습부 04번(검안) · 위장관질환의 복통"
+    },
+    {
+     "title": "복통 CPX",
+     "html": "summary/cp1-cpx.html",
+     "img": "summary/cp1-cpx.jpg",
+     "pdf": "summary/cp1-cpx.pdf",
+     "src": "26 학습부 10번(검안) · 복통 CPX"
+    }
+   ]
+  },
+  {
+   "prof": "김민석",
+   "items": [
+    {
+     "title": "비뇨기과 질환의 복통",
+     "html": "summary/cp1-uro.html",
+     "img": "summary/cp1-uro.jpg",
+     "pdf": "summary/cp1-uro.pdf",
+     "src": "26 학습부 05번(검안) · 비뇨기과 질환의 복통"
+    }
+   ]
+  },
+  {
+   "prof": "이준형",
+   "items": [
+    {
+     "title": "간·담도·췌장질환의 복통",
+     "html": "summary/cp1-hpb.html",
+     "img": "summary/cp1-hpb.jpg",
+     "pdf": "summary/cp1-hpb.pdf",
+     "src": "26 학습부 06번(검안) · 간·담도·췌장질환의 복통"
+    }
+   ]
+  },
+  {
+   "prof": "유현주",
+   "items": [
+    {
+     "title": "산부인과 질환의 복통",
+     "html": "summary/cp1-gyn.html",
+     "img": "summary/cp1-gyn.jpg",
+     "pdf": "summary/cp1-gyn.pdf",
+     "src": "26 학습부 07번(검안) · 산부인과 질환의 복통"
+    }
+   ]
+  },
+  {
+   "prof": "주정연",
+   "items": [
+    {
+     "title": "소아복통",
+     "html": "summary/cp1-ped.html",
+     "img": "summary/cp1-ped.jpg",
+     "pdf": "summary/cp1-ped.pdf",
+     "src": "26 학습부 08번(검안) · 소아복통"
+    }
+   ]
+  },
+  {
+   "prof": "홍준형",
+   "items": [
+    {
+     "title": "복통을 일으키는 질환의 영상",
+     "html": "summary/cp1-img.html",
+     "img": "summary/cp1-img.jpg",
+     "pdf": "summary/cp1-img.pdf",
+     "src": "26 학습부 09번(검안) · 복통을 일으키는 질환의 영상"
+    }
+   ]
+  },
+  {
+   "prof": "김윤신",
+   "items": [
+    {
+     "title": "복통과 소변의 인문학",
+     "html": "summary/cp1-humanities.html",
+     "img": "summary/cp1-humanities.jpg",
+     "pdf": "summary/cp1-humanities.pdf",
+     "src": "26 학습부 02번(검안) · 복통과 소변의 인문학"
+    }
+   ]
+  },
+  {
+   "prof": "최석",
+   "items": [
+    {
+     "title": "소변 생성의 생리와 기전",
+     "html": "summary/cp1-physio.html",
+     "img": "summary/cp1-physio.jpg",
+     "pdf": "summary/cp1-physio.pdf",
+     "src": "26 학습부 00번(검안) · 소변생성의 생리와 기전"
+    }
+   ]
+  },
+  {
+   "prof": "류영상",
+   "items": [
+    {
+     "title": "다뇨와 요붕증",
+     "html": "summary/cp1-di.html",
+     "img": "summary/cp1-di.jpg",
+     "pdf": "summary/cp1-di.pdf",
+     "src": "26 학습부 01번(검안) · 다뇨: 요붕증"
+    }
+   ]
+  },
+  {
+   "prof": "김상용",
+   "items": [
+    {
+     "title": "다뇨와 당뇨병",
+     "html": "summary/cp1-dm.html",
+     "img": "summary/cp1-dm.jpg",
+     "pdf": "summary/cp1-dm.pdf",
+     "src": "26 학습부 11번(검안) · 다뇨: 당뇨병"
+    }
+   ]
+  },
+  {
+   "prof": "고영권",
+   "items": [
+    {
+     "title": "소아청소년의 소변량 변화",
+     "html": "summary/cp1-pedurine.html",
+     "img": "summary/cp1-pedurine.jpg",
+     "pdf": "summary/cp1-pedurine.pdf",
+     "src": "26 학습부 12번(검안) · 소변량변화: 소아청소년질환"
+    }
+   ]
+  },
+  {
+   "prof": "조원진",
+   "items": [
+    {
+     "title": "소변정체와 하부요로증상",
+     "html": "summary/cp1-retention.html",
+     "img": "summary/cp1-retention.jpg",
+     "pdf": "summary/cp1-retention.pdf",
+     "src": "26 학습부 13번(검안) · 핍뇨: 소변정체"
+    }
+   ]
+  },
+  {
+   "prof": "신병철",
+   "items": [
+    {
+     "title": "급성 신손상",
+     "html": "summary/cp1-aki.html",
+     "img": "summary/cp1-aki.jpg",
+     "pdf": "summary/cp1-aki.pdf",
+     "src": "26 학습부 14번(검안) · 핍뇨: 급성신손상"
+    }
+   ]
+  }
+ ]
+}

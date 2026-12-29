@@ -1,0 +1,65 @@
+1. Oliguria
+- 핍뇨는 성인의 경우 24시간 동안 소변량이 500mL 미만이거나 어린이의 경우 시간당 0.5mL/kg 이하인 경우, 신생아는 1mL/kg 이하인 경우.
+oliguria가 위험한 이유는 노폐물 배설이 이루어지지 않기 때문이다. 이 정도 양보다 감소하게 되면 renal failure에 빠질 수 있다.
+(1) 핍뇨의 병인론
+- 신장 전 (혈류관련): 신장에 오기 전, 사구체 여과율은 일정하나 신장 전 혈장량의 감소로 hypovolemia인 경우 가장 큰 문제가 된다.
+- 신장 (내재성 신장질환): 신장 혈관의 이상에 의한 재흡수나 여과의 이상에 의한 핍뇨. pyelonephritis 등
+- 신장 후 (배출구 막힘): 소변이 빠져나가는 길의 obstruction
+(2) 핍뇨의 기전
+신독성 약물 중 aminoglycoside 계열 항생제(중요한 야마)
+신장 전: Decreased renal perfusion
+신장: Intrarenal vasoconstriction, Decreased filtration pressure, Glomerular injury, Tubular injury, Interstitial inflammation (pyelonephritis 등)
+신장 후: Obstruction
+urine 양을 조절하는 약물의 작용(diuretics)과 호르몬의 작용(ADH, aldosterone, ANP)을 알아야 한다고 하셨습니다. Obstruction에 관여하는 micturition과 innervation도 알아야 한다고 하셨습니다.
+(3) Cause of volume depletion
+Extrarenal cause에서 bleeding, burn, sweat, vomiting, diarrhea, sepsis, edema 등
+Renal cause에서 diuretics, endocrine disorder
+Urine concentration: 간질에 urine concentration에 관여하는 용질이 축적되어 있는데, 염증이 생기면 파괴되기 때문에 urine 농축이 안된다.
+2. Innervation of urinary bladder 23Pま
+방광은 배뇨근이다. 자율신경계에 의해 조절되는데, choline성으로 배뇨근을 수축시킨다: pelvic nerve
+방광 출구에 근육이 비대되어 resting 상태에서 방광 출구를 꽉 막고 있는 것이 sphincter이다. sphincter는 평활근인 internal sphincter와 횡문근(골격근)인 external sphincter로 구성되어 있다.
+Internal sphincter는 방광이 수축하면 열리게 되는데, resting 상태에서는 교감신경계에 의해 막혀있다. 교감신경은 thoracolumbar에서 온다: hypogastric nerve. External sphincter는 체성신경계에 의해 작동한다: pudendal nerve
+• Pelvic nerve (부교감 신경) - 평활근 조절: S2-4에서 나온 Parasympathetic N. Detrusor muscle (+) 방광 수축시켜 압력을 올려 소변이 나가도록 함. Internal sphincter (-) 억제
+• Pudendal nerve (체성신경) ま - 골격근 조절: S2-4에서 나온 Somatic N. External sphincter (+) 수축하여 소변 배출 억제. 평상시에는 항상 닫혀있다
+• Hypogastric N (교감 신경) ま - 평활근 조절: L1-3에서 나온 Sympathetic N. Detrusor muscle (-) 수축 억제. Internal sphincter (+) 강하게 수축하여 소변 배출 억제
+3. Micturition (배뇨반사)
+Progressive filling of the bladder until the pressure rises to a critical value
+Micturition reflex : Filling of the bladder → Stretch receptor activation → Sensory signal(Pelvic n.) → Spinal cord → Parasympathetic motor n. → Detrusor muscle contraction
+4. Glomerular filtration rate 25ま
+사구체 여과에는 정수압이 중요하고, 사구체 혈관 안을 돌아다니는 알부민이 중요하다.
+사구체 여과율은 일정하게 유지된다. 일정하게 유지되지 않으면 단시간에 혈장이 빠져나갈 수 있다. Afferent arteriole과 Efferent arteriole의 수축 정도가 변화하는 것에 따라 사구체 여과율은 일정하게 유지되고 있다.
+Tubuloglomerular feedback system: 사구체 여과율을 일정하게 유지하기 위한 혈관의 수축 조절에 관여하는 중요한 작용. Juxtaglomerular cell, Macula densa
+5. Signals that control renal NaCl and water excretion
+Angiotensin II: Potent stimulator on NaCl and water reabsorption in the proximal tubule. A decrease in the effective circulating volume (ECV) activates the renin-angiotensin-aldosterone system 23ま
+Aldosterone: Stimulated NaCl reabsorption and K+ secretion in distal and collecting duct 23Pま23ま. The two most important stimuli for secretion of aldosterone: Angiotensin II, Increase in plasma K+
+Atrial Natriuretic Peptide (ANP): secreted by the cardiac atria. its secretion is stimulated by a rise in blood pressure. enhancing urinary NaCl and water excretion. inhibits NaCl reabsorption by the medullary portion of the collecting duct. inhibits ADH-stimulated water reabsorption. reduces the secretion of ADH from the posterior pituitary. aldosterone과 반대되는 작용을 하는 호르몬
+Dopamine : minor하다. synthesized in proximal tubule. directly inhibits NaCl and water reabsorption in proximal tubule
+Antidiuretic hormone (ADH) 25ま: secreted posterior pituitary, reabsorbs water in collecting duct
+Sympathetic nerve 22ま: stimulates NaCl and water reabsorption by the proximal tubule, the thick ascending limb of Henle’s loop, the distal tubule, and collecting duct. 간과하게 되지만 굉장히 중요한 역할을 한다.
+RAAS (Renin-Angiotensin-Aldosterone System) 23ま: 고혈압 치료제에 쓰이는 단계 중 하나.
+6. Renal clearance
+renal clearance는 신장의 기능을 평가하는 정확한 방법 중 하나이다. 주어진 시간 내에 어느 한 용질이 완전히 제거되는 혈장의 양을 의미한다. inulin이 이상적이지만 임상적으로는 Creatinine을 사용한다.
+Criteria of substance for measure GFR: be freely filtered, not be reabsorbed, not secreted by the nephron, not be metabolized, not produced by the kidney, not alter GFR
+7. Antidiuretic hormone (ADH) 25ま
+Polyuria에서 Diabetes insipidus와 관련돼서 매우 중요하다. 시상하부에서 만들어져 뇌하수체를 거쳐 물의 통로를 끼워넣어서 물의 재흡수를 촉진시킨다. 또한 Urea도 재흡수시킨다.
+the production of hypoosmotic urine: ADH is absent, and the collecting duct is essentially impermeable to water
+the production of hyperosmotic urine: 3 mechanisms operate in the presence of ADH. Countercurrent multiplier (Henle’s loop & collecting duct), Countercurrent exchanger (vasa recta), Recirculation of urea
+Assessment of renal diluting and concentrating ability: Clearance of solute can express as an osmolar clearance. Cosm = Uosm x V / Posm
+Free-water clearance 22ま23ま23Pま: CH2O = V – (Uosm x V / Posm). CH2O is positive, it means excessive water. CH2O is negative, it means excessive solute. Whenever urine osmolarity is greater than plasma osmolarity, free-water clearance will be negative, indicating water conservation. 이를 통해 oliguria인지 polyuria인지 판단할 수 있다.
+9. Response to decreased volume or NaCl loss
+Volume이 감소하면 혈압이 떨어진다. 혈압이 떨어지면 short-term regulation으로 sympathetic activity의 작용이 일어난다. 교감신경은 심장과 혈관에 작용하고 renin을 자극하여 물의 재흡수가 증가한다. Long-term regulation으로 renin-angiotensin-aldosterone system이 작동하여 부족한 체액을 보충한다. 상대적으로 ANP는 감소하게 된다.
+10. Some cause of oliguria
+Prerenal: Hypovolemia (Bleeding, Fluid loss, Inadequate fluid replacement), Low cardiac output (Myocardial infarction, Heart failure, Pulmonary embolism), Decreased systemic vascular resistance (Sepsis)
+Renal: Acute tubular necrosis - Hypoperfusion (prolonged, eg, > 4 hours), X-ray contrast agent, Rhabdomyolysis, Nephrotoxic drugs (aminoglycosides and other antibiotics, nonsteroidal anti-inflammatory drugs)
+Postrenal: Mechanical urinary obstruction (Blocked urinary catheter, Prostatic hypertrophy, Urinary calculi), Bladder or sphincter dysfunction (Anticholinergic drug use, Postoperative urinary retention, Fecal impaction if severe)
+nephrotoxic drugs에 aminoglycoside, tetracycline이 있다. mechanical obstruction에서 많은 것이 prostatic hypertrophy. bladder sphincter dysfunction에서 수술 후의 기능 손상 언급
+11. Evaluation of oliguria
+History: a marked urge to void suggests outlet obstruction, whereas thirst and no urge to void suggest volume depletion. In obtunded and catheterized patients, a sudden decrease in urine flow in a normotensive patient suggests catheter occlusion or displacement, whereas a gradual decrease is more likely due to acute tubular necrosis or a prerenal cause. A severe crush injury, deep electrical burn, or heatstroke suggests rhabdomyolysis.
+Physical examination: hypotension, tachycardia (suggesting hypovolemia or sepsis) and fever (suggesting sepsis). Palpable bladder distention indicates an outlet obstruction. Dark brown urine suggests myoglobinuria.
+Testing: In all catheterized patients patency should be ascertained by irrigation before further testing. In the patient without signs of volume overload, rapidly give a test bolus of IV fluid, 500 mL 0.9% saline (20 mL/kg in children); an increase in output suggests a prerenal cause. A high ratio of serum BUN to creatinine (eg, > 20:1) suggests a prerenal cause.
+FENa = (Urine Na/Plasma Na) / (Urine creatinine/Plasma Creatinine). FENa > 2% usually indicates acute tubular necrosis. FENa < 1% usually indicates a prerenal state such as dehydration. FENa between 1% and 2% are compatible with acute tubular necrosis or a prerenal state. clearance 값을 알고 계산해야 된다고 하셨습니다.
+12. Treatment of oliguria
+Identified causes are treated; outflow obstruction is corrected, volume is replaced, and cardiac output is normalized. Nephrotoxic drugs are stopped, and another drug is substituted. Hypotension should be avoided to prevent further renal insults. Patients with renal failure that cannot be reversed may require renal replacement therapy (continuous venovenous hemofiltration or hemodialysis).
+13. NSAIDs와 ACEi/ARB, SGLT2 억제제가 사구체에 미치는 작용
+Decreased perfusion pressure에서는 afferent a.를 확장(prostaglandins)하고 RAS가 efferent a.를 수축(angiotensin)시켜 GFR을 유지한다. NSAIDs(prostaglandin inhibitor)를 쓰면 확장된 afferent a.가 수축되어 혈액이 덜 들어오고 GFR이 감소하여 혈중 creatinine이 증가한다. ACE-I나 ARB를 쓰면 angiotensin II가 만들어지지 않거나 막혀 수축된 efferent a.가 확장되어 여과가 줄고 GFR이 감소한다.
+SGLT2 억제제는 proximal tubule에서 glucose와 sodium 재흡수를 막아 Na가 macula densa로 더 많이 전달되게 한다. 그 결과 tubuloglomerular feedback이 활성화되어 afferent arteriole이 수축하면서 사구체 내 압력이 감소하고 hyperfiltration이 교정된다. 체액량을 줄일 수 있으므로 AKI 상황에서는 중단해야 한다.
