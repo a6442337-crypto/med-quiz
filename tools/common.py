@@ -48,6 +48,25 @@ def subject(cfg, key):
     raise SystemExit(f'config/subjects.yaml에 없는 과목: {key}')
 
 
+def in_subject(l, s):
+    """시간표 칸 l이 과목 s의 기간 안인지. 학기(term)가 같고, 과목에 from·until이 있으면 그 날짜 안이어야 한다.
+    1학기의 임상표현과진료(4월)와 임상표현1(8월)처럼 접두어(임표)와 학기가 모두 같은 과목을 나눈다(2026-12-29)."""
+    return (l['term'] == s['term'] and str(s.get('from') or '') <= l['date']
+            and l['date'] <= str(s.get('until') or '9999'))
+
+
+def subject_keys(l, s):
+    """시간표 칸 l에서 과목 s의 학습부 키 목록(시험 칸은 빈 목록)."""
+    if l['red'] or not in_subject(l, s):
+        return []
+    return [k for k in l['keys'] if k['prefix'] == s['prefix']]
+
+
+def lecture_prof(l, k, s):
+    """강의 담당 교수. 시트에 이름이 읽히지 않는 칸은 config 과목의 profs(강의 번호 → 이름)로 채운다."""
+    return l.get('prof') or (s.get('profs') or {}).get(k['num'])
+
+
 def jload(path, default):
     p = R / path
     return json.loads(p.read_text()) if p.exists() else default

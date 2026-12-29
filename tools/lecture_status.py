@@ -13,7 +13,7 @@
 학생 이름(시간표의 초안자·검안자)은 결과에 넣지 않는다.
 """
 import difflib, json, re, sys
-from common import R, jload, load_config, subject, strip_time
+from common import R, jload, load_config, subject, strip_time, in_subject, subject_keys, lecture_prof
 
 RANK = {'검안': 4, '초안': 3, '강의안': 2, '25': 1}
 _ROMAN = {'Ⅰ': '1', 'Ⅱ': '2', 'Ⅲ': '3', 'III': '3', 'II': '2', 'I': '1'}
@@ -45,9 +45,16 @@ def title_fix():
     return {k: v for k, v in jload('config/timetable_titles.json', {}).items() if k != '_'}
 
 
-def tt_title(l):
+def tt_title(l, cfg=None):
+    """표시 이름. 접두어를 여러 과목이 함께 쓰면(임표) 키를 '<slug>:<번호>'로 적어 그 과목 칸만 바꾼다(2026-12-29)."""
     fx = title_fix()
-    return next((fx[f"{k['prefix']}{k['num']}"] for k in l['keys'] if f"{k['prefix']}{k['num']}" in fx), strip_time(l['title']))
+    for k in l['keys']:
+        for s in (cfg or load_config())['subjects']:
+            if k in subject_keys(l, s) and f"{s['slug']}:{k['num']}" in fx:
+                return fx[f"{s['slug']}:{k['num']}"]
+        if f"{k['prefix']}{k['num']}" in fx:
+            return fx[f"{k['prefix']}{k['num']}"]
+    return strip_time(l['title'])
 
 
 def tt_lectures(slug):
@@ -56,12 +63,9 @@ def tt_lectures(slug):
     data = jload('state/timetable.json', {})
     out = {}
     for l in data.get('lectures', []):
-        if l['term'] != s['term'] or l['red']:
-            continue
-        for k in l['keys']:
-            if k['prefix'] == s['prefix']:
-                e = out.setdefault(k['num'], {'title': tt_title(l), 'prof': l['prof'], 'dates': []})
-                e['dates'].append(l['date'])
+        for k in subject_keys(l, s):
+            e = out.setdefault(k['num'], {'title': tt_title(l, cfg), 'prof': lecture_prof(l, k, s), 'dates': []})
+            e['dates'].append(l['date'])
     return out
 
 
@@ -156,21 +160,23 @@ def export_timetable():
     """홈 시간표 탭용 timetable.json: 날짜·교시·강의명·교수·과·학습부 키만(초안자·검안자 이름과 raw는 넣지 않음)"""
     data = jload('state/timetable.json', {})
     cfg = load_config()
-    pre = {s['prefix']: s['slug'] for s in cfg['subjects']}
+    # 접두어가 같은 과목이 여럿이면(임표: 임상표현과진료·임상표현1·임상표현2) 학기·기간이 맞는 과목만 잇는다
+    slug_of = lambda l, k: next((s['slug'] for s in cfg['subjects'] if s['prefix'] == k['prefix'] and in_subject(l, s)), None)
+    pf_of = lambda l: next((p for s in cfg['subjects'] for k in subject_keys(l, s) if (p := lecture_prof(l, k, s))), None) or l.get('prof')
     names = {a for l in data.get('lectures', []) for k in l['keys'] for a in k.get('assignees', [])}
     out = []
     for l in data.get('lectures', []):
         m = re.search(r'\(([^()]*?),\s*([A-Za-z][A-Za-z &/]*)\)', l.get('raw') or '')
-        e = {'d': l['date'], 'p': l['periods'], 't': tt_title(l)}
-        if l.get('prof'): e['pf'] = l['prof']
+        e = {'d': l['date'], 'p': l['periods'], 't': tt_title(l, cfg)}
+        if pf_of(l): e['pf'] = pf_of(l)
         if m: e['dp'] = m.group(2).strip()
         if l['red']:
             e['red'] = 1
             extra = [x.strip() for x in (l.get('raw') or '').split('\n')[1:] if x.strip()]
             extra = [x for x in extra if not any(n in x for n in names)]
             if extra: e['x'] = ' '.join(extra)
-        ks = [{'s': pre[k['prefix']], 'n': k['num'], 'k': f"{k['prefix']}{k['num']}"} for k in l['keys']
-              if k['prefix'] in pre and k['prefix'] not in cfg.get('ignore_prefixes', [])]
+        ks = [{'s': slug_of(l, k), 'n': k['num'], 'k': f"{k['prefix']}{k['num']}"} for k in l['keys']
+              if slug_of(l, k) and k['prefix'] not in cfg.get('ignore_prefixes', [])]
         if ks: e['k'] = ks
         if any(n in e['t'] for n in names) and not l.get('prof') == e['t']: e['t'] = ''   # 이름이 섞인 칸은 제목을 비움(안전장치)
         if e['t'] or ks or l['red']:

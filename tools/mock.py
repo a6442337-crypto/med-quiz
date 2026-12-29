@@ -19,7 +19,7 @@ meta.json에 {"mock": {"total": 92, "per_hour": 2}} 이 있으면 build.py가 �
 """
 import collections, json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import R, load_config, jload
+from common import R, load_config, jload, subject_keys, lecture_prof
 
 WHY = re.compile(r'거의 그대로 (\d+).*?발문만 변경 (\d+).*?형식으로 (\d+)')
 DEFAULT_V = {'repeat': 0.0, 'minor': 0.5, 'major': 0.8}
@@ -32,12 +32,9 @@ def lecture_hours(slug):
     tt = jload('state/timetable.json', {})
     per, prof = collections.defaultdict(set), {}
     for l in tt.get('lectures', []):
-        if l['term'] != s['term'] or l['red']:
-            continue
-        for k in l['keys']:
-            if k['prefix'] == s['prefix']:
-                per[k['num']].update((l['date'], p) for p in l['periods'])
-                prof[k['num']] = l['prof']
+        for k in subject_keys(l, s):
+            per[k['num']].update((l['date'], p) for p in l['periods'])
+            prof[k['num']] = lecture_prof(l, k, s)
     # 한 칸에 강의 둘이 함께 적힌 경우(정신4·정신5가 같은 2시간)는 같은 시간을 두 번 세지 않는다(2026-12-15)
     out, slots = {}, collections.defaultdict(set)
     for n in sorted(per):
@@ -45,8 +42,7 @@ def lecture_hours(slug):
         slots[prof[n]] |= per[n]; o['hours'] = len(slots[prof[n]]); o['lectures'].append(n)
     # 학습부 번호가 없는 같은 과목 수업(보강, "5근골격계 종양학(조용진) 13:30~15:30" 같은 칸)도 그 교수님 시간에 더한다
     # (2026-12-11 근골격학 v281). 조건: 과목 강의 기간 안 · 이 과목 강의가 있는 교수 · 강의명에 과목 표기(drive_names)가 있음.
-    days = [l['date'] for l in tt.get('lectures', []) if l['term'] == s['term'] and not l['red']
-            and any(k['prefix'] == s['prefix'] for k in l['keys'])]
+    days = [l['date'] for l in tt.get('lectures', []) if subject_keys(l, s)]
     for l in tt.get('lectures', []):
         if l['term'] != s['term'] or l['red'] or l['keys'] or not days or not (min(days) <= l['date'] <= max(days)):
             continue
