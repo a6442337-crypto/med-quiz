@@ -236,7 +236,11 @@ const LS={get(k,d){try{return JSON.parse(localStorage.getItem(K(k)))??d}catch(e)
 if(M.slug==='endo'){try{for(const k of['wrong','wrong_dyn','mix'])if(localStorage.getItem('endo_'+k)!==null&&localStorage.getItem(K(k))===null)localStorage.setItem(K(k),localStorage.getItem('endo_'+k))}catch(e){}}
 let wrong=new Set(LS.get('wrong',[]));let wdyn=LS.get('wrong_dyn',{});
 /* 마이노트: 북마크·메모·풀이 기록(문항 id → [푼 횟수, 맞힌 횟수])은 이 기기(localStorage)에 저장, 로그인하면 src/sync.js가 계정과 동기화 */
-let bm=new Set(LS.get('bm',[]));let memo=LS.get('memo',{});let hist=LS.get('hist',{});
+let bm=new Set(LS.get('bm',[]));let memo=LS.get('memo',{});
+/* 자동 생성 문항(dyn)은 문제은행에 없어서, 북마크·메모를 남기면 문항 내용도 함께 저장한다 */
+let dkeep=LS.get('dyn_keep',{});
+function keepDyn(x){if(!x.dyn)return;if(bm.has(x.id)||memo[x.id])dkeep[x.id]=x;else delete dkeep[x.id];LS.set('dyn_keep',dkeep)}
+let hist=LS.get('hist',{});
 const YEARS=[...new Set(D.q.flatMap(x=>x.y||[]))].sort((a,b)=>b-a);
 const st={chs:new Set(M.ch.map(c=>c.id)),yrs:new Set(YEARS),kind:'all',fmt:LS.get('fmt','all'),order:'shuffle',n:20,mix:LS.get('mix',true),exam:false,lim:0};
 let run=null;let view='study';
@@ -299,7 +303,7 @@ function pool(){let q=D.q.filter(x=>st.chs.has(x.ch));
  if(st.yrs.size<YEARS.length)q=q.filter(x=>yrsOf(x).some(y=>st.yrs.has(y)));
  if(st.fmt==='mc')q=q.filter(x=>!isS(x));if(st.fmt==='s')q=q.filter(isS);
  if(st.kind==='past')q=q.filter(x=>!x.v);if(st.kind==='var')q=q.filter(x=>x.v&&!x.fa);if(st.kind==='fa')q=q.filter(x=>x.fa);if(st.kind==='pred')q=q.filter(x=>x.pred||x.fa);if(st.kind==='low')q=q.filter(isLow);
- if(st.kind==='bm')q=q.filter(x=>bm.has(x.id));
+ if(st.kind==='bm')q=q.filter(x=>bm.has(x.id)).concat(Object.values(dkeep).filter(x=>bm.has(x.id)&&st.chs.has(x.ch)));
  if(st.kind==='wrong')q=q.filter(x=>wrong.has(x.id)).concat(Object.values(wdyn).filter(x=>st.chs.has(x.ch)));return q}
 const varyChs=()=>new Set([...st.chs].filter(c=>isVary(MODE[c])));
 const hasGen=typeof dynamicQs==='function';
@@ -401,12 +405,12 @@ function qhead(x){const h=H(x);return `<div class="qh"><b>${run.i+1}번</b><span
  <div class="tools"><span class="fzb" role="group" aria-label="글자 크기"><button class="ib fz" data-fz="-1" aria-label="글자 작게" title="글자 작게">가<small>−</small></button><button class="ib fz" data-fz="1" aria-label="글자 크게" title="글자 크게">가<small>+</small></button></span><button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${SUMM&&!run.exam?`<button class="ib" id="smgo" aria-label="요약자료(교수님 정리표)" title="요약자료 — 이 문항 교수님 정리표">${IC.book}</button>`:''}${D.ask&&!run.exam?`<button class="ib aib" id="aiexp" aria-label="홍렌AI 해설" title="홍렌AI에게 이 문항 해설 듣기">${IC.ai}<span>AI 해설</span></button>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
  ${run.mo?`<div class="memo"><label for="mtx">내 메모 · ${SAVEDTXT()}</label><textarea id="mtx" placeholder="헷갈린 포인트를 적어 두세요">${esc(memo[x.id]||'')}</textarea></div>`:''}`}
 function body(x){return `<div class="stem">${x.stem}</div>${(x.img||[]).map(s=>`<div class="img"><img src="${s}" alt="문항 그림"></div>`).join('')}<div class="dv"><i></i></div>`}
-function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm.delete(x.id):bm.add(x.id);LS.set('bm',[...bm]);again()};
+function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm.delete(x.id):bm.add(x.id);LS.set('bm',[...bm]);keepDyn(x);again()};
  $('#mmo').onclick=()=>{run.mo=!run.mo;again();if(run.mo)$('#mtx').focus()};
  const ae=$('#aiexp');if(ae)ae.onclick=()=>{if(window.askExplain)askExplain()};
  const sg=$('#smgo');if(sg)sg.onclick=()=>{window.__smOpen=PROF[x.ch]||null;go('summary')};
  document.querySelectorAll('.ib.fz').forEach(b=>{const i=FZ.indexOf(fz());b.disabled=+b.dataset.fz<0?i<=0:i>=FZ.length-1;b.onclick=()=>{const j=Math.max(0,Math.min(FZ.length-1,FZ.indexOf(fz())+ +b.dataset.fz));setFz(FZ[j]);again()}});
- const t=$('#mtx');if(t)t.oninput=()=>{const v=t.value;if(v.trim())memo[x.id]=v;else delete memo[x.id];LS.set('memo',memo)};
+ const t=$('#mtx');if(t)t.oninput=()=>{const v=t.value;if(v.trim())memo[x.id]=v;else delete memo[x.id];LS.set('memo',memo);keepDyn(x)};
  const s=$('#smode');if(s)s.onclick=()=>{run.sm=!run.sm;again()};
  const f=$('#flag');if(f)f.onclick=()=>{run.flags[x.id]=!run.flags[x.id];saveMock();again()}}
 function navTo(j){run.i=j;(run.exam?examShow:show)();top0()}
@@ -418,9 +422,11 @@ let cptP=null,cptIdx=null;
 const cptLoad=()=>cptP||(cptP=fetch('concepts.json?v='+D.concepts).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(C=>{cptIdx={};for(const[id,e]of Object.entries(C.q))for(const r of e.r||[])(cptIdx[r]=cptIdx[r]||[]).push(id);return C}).catch(()=>{cptP=null;return null}));
 const cptTxt=h=>{const d=document.createElement('div');d.innerHTML=h;d.querySelectorAll('small,.wtag').forEach(n=>n.remove());return d.textContent.replace(/\s+/g,' ').trim()};
 const cptSub=h=>{const d=document.createElement('div');d.innerHTML=h;const m=d.querySelector('small');return m?m.textContent.trim():''};
-function cptBox(x){return D.concepts?`<details class="cpt" id="cpt" data-id="${esc(x.id)}" ${LS.get('cptc',false)?'':'open'}><summary>관련 개념<small id="cpts"></small></summary><div class="ld">불러오는 중…</div></details>`:''}
-function cptSame(C,x){const e=C.q[x.id];if(!e)return[];const s=new Set();for(const r of e.r||[])for(const id of cptIdx[r]||[])if(id!==x.id&&byId[id]&&!byId[id].dyn)s.add(id);return[...s].map(id=>byId[id])}
-function cptBody(C,x){const e=C.q[x.id];if(!e)return null;
+/* 자동 생성 문항은 원본 기출(base)의 관련 개념을 쓴다. 여러 개념을 섞은 '개념 조합'은 원본이 없어 칸을 두지 않는다 */
+const cptId=x=>x.dyn?x.base:x.id;
+function cptBox(x){return D.concepts&&!(x.dyn&&x.base==='개념')?`<details class="cpt" id="cpt" data-id="${esc(x.id)}" ${LS.get('cptc',false)?'':'open'}><summary>관련 개념<small id="cpts"></small></summary><div class="ld">불러오는 중…</div></details>`:''}
+function cptSame(C,x){const e=C.q[cptId(x)];if(!e)return[];const s=new Set();for(const r of e.r||[])for(const id of cptIdx[r]||[])if(id!==x.id&&byId[id]&&!byId[id].dyn)s.add(id);return[...s].map(id=>byId[id])}
+function cptBody(C,x){const e=C.q[cptId(x)];if(!e)return null;
  const rows=(e.r||[]).map(r=>C.rows[r]).filter(Boolean);
  const rh=rows.map(w=>{const grp=w.c.slice(0,w.i).map(cptTxt).filter(Boolean).join(' · ');const sub=cptSub(w.c[w.i]);
   return `<div class="cr"><div class="cm">${esc(w.p)} 교수님 정리표 · ${esc(grp||w.t.split(' — ')[0])}</div><div class="ck">${esc(w.k)}${sub?`<small>${esc(sub)}</small>`:''}</div>
@@ -610,7 +616,7 @@ function mockResult(){const R=run.q.map((x,j)=>({x,j,ok:right(x,run.ans[x.id])})
 
 /* ── 마이노트: 오답·북마크·메모 ── */
 const nst={k:'all',profs:new Set(),modal:false};
-function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=id=>byId[id]||wdyn[id];
+function noteView(){const W=new Set([...wrong,...Object.keys(wdyn)]);const get=id=>byId[id]||wdyn[id]||dkeep[id];
  const ids=[...new Set([...W,...bm,...Object.keys(memo)])].filter(get);
  const cnt={all:ids.length,wrong:ids.filter(i=>W.has(i)).length,bm:ids.filter(i=>bm.has(i)).length,memo:ids.filter(i=>memo[i]).length};
  let list=ids.filter(i=>nst.k==='all'||(nst.k==='wrong'?W.has(i):nst.k==='bm'?bm.has(i):memo[i])).map(get);
@@ -677,4 +683,4 @@ if(D.ask){const ab=document.getElementById('askbtn');ab.hidden=false;
  document.addEventListener('click',e=>{const o=e.target.closest&&e.target.closest('#app .qv .opt');if(!o)return;const s=getSelection();
   if(s&&!s.isCollapsed&&s.toString().trim().length>=2&&o.contains(s.anchorNode)){e.stopImmediatePropagation();e.preventDefault()}},true)}
 </script>
-<script src="../assets/sync.js?v=b470a579" defer></script></body></html>
+<script src="../assets/sync.js?v=bc45d185" defer></script></body></html>

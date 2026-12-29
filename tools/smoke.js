@@ -41,7 +41,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  for(const s of slugs){await pg.goto(`http://localhost:${port}/${s}`);await pg.click('[data-k="all"]');const hasS=await pg.$('[data-f="s"]');if(hasS)await pg.click('[data-f="mc"]');await pg.click('#start');
   await pg.click('.opt >> nth=0');if(await pg.$('.ex'))errs.push(s+' 정답 확인 전 해설 노출');await pg.click('#chk');const ok=await pg.$('.ex');console.log(s,ok?'OK':'해설 없음');if(!ok)errs.push(s+' 해설 표시 실패');
   /* 관련 개념(해설 아래 요약표 발췌): concepts.json이 있는 과목만 */
-  if(await pg.evaluate(()=>!!D.concepts)){const c=await pg.waitForSelector('#cpt .cr',{timeout:8000}).catch(()=>null);const n=c?await pg.$$eval('#cpt dl dd',d=>d.length):0;console.log(s,'관련 개념',c&&n?'OK':'실패',n);if(!(c&&n))errs.push(s+' 관련 개념 표시 실패')
+  if(await pg.evaluate(()=>{const x=run.q[run.i];return !!D.concepts&&x.dyn&&x.base==='개념'})){const b=await pg.$('#cpt');console.log(s,'관련 개념 칸 없음(개념 조합 문항)',b?'실패':'OK');if(b)errs.push(s+' 개념 조합 문항에 관련 개념 칸이 남음')}
+  else if(await pg.evaluate(()=>!!D.concepts)){const c=await pg.waitForSelector('#cpt .cr',{timeout:8000}).catch(()=>null);const n=c?await pg.$$eval('#cpt dl dd',d=>d.length):0;console.log(s,'관련 개념',c&&n?'OK':'실패',n);if(!(c&&n))errs.push(s+' 관련 개념 표시 실패')
    /* 같은 개념 문제로 갔다가 원래 문제로 돌아오기(문제 화면 링크 → 다시 들어가 결과 화면 버튼) */
    if(await pg.$('#cpgo')){const q0=await pg.$eval('#cpt',e=>e.dataset.id);await pg.click('#cpgo');const bk=await pg.waitForSelector('#backo',{timeout:5000}).catch(()=>null);
     if(bk)await bk.click();const q1=await pg.waitForSelector('#cpt',{timeout:5000}).then(e=>e.getAttribute('data-id')).catch(()=>null);
@@ -59,6 +60,16 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    await pg.click('.backq');await pg.waitForSelector('.sbar .pg b');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);
    const ok=after===before&&(op>0||!hasT);console.log(s,'요약자료 버튼 → 돌아가기',ok?'OK':'실패',before,after,'펼친 교수',op);if(!ok)errs.push(s+' 요약자료 버튼 후 문제 복귀 실패')}
   await pg.click('#bmk');await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const nc=await pg.$('.ncard');{const c=await clsClash(pg);if(c.length)errs.push(s+' 클래스 충돌 '+c)}console.log(s,'마이노트',nc?'OK':'실패');if(!nc)errs.push(s+' 마이노트 북마크 없음');
+  /* 자동 생성 문항(gen.js가 있는 과목): 원본 기출의 관련 개념이 나오고, 맞힌 뒤 북마크·메모해도 새로고침한 마이노트에 남는지 */
+  if(await pg.evaluate(()=>typeof dynamicQs==='function')){
+   const all=await pg.evaluate(()=>[...new Set(dynamicQs(varyChs(),800).map(x=>x.base))].filter(b=>b!=='개념'));
+   const miss=await pg.evaluate(async b=>{const C=await cptLoad();return C?b.filter(i=>!cptBody(C,{dyn:true,base:i,id:'G'})):b},all);
+   await pg.evaluate(()=>{const x=dynamicQs(varyChs(),800).find(x=>x.base!=='개념');startRun([x],{title:'자동 생성'})});
+   await pg.click('.opt >> nth=0');await pg.click('#chk');const c=await pg.waitForSelector('#cpt .cr',{timeout:8000}).catch(()=>null);
+   const id=await pg.evaluate(()=>{mark(run.q[0],true);return run.q[0].id});await pg.click('#bmk');
+   await pg.reload();await pg.click('[data-v="note"]');await pg.click('[data-nk="bm"]');const kept=await pg.evaluate(i=>!!dkeep[i]&&bm.has(i)&&[...document.querySelectorAll('.ncard')].length===[...bm].filter(b=>byId[b]||wdyn[b]||dkeep[b]).length,id);
+   await pg.evaluate(i=>startRun([dkeep[i]],{title:'자동 생성'}),id);await pg.click('#bmk');const gone=await pg.evaluate(i=>!dkeep[i]&&!bm.has(i),id);
+   const ok=all.length&&!miss.length&&c&&kept&&gone;console.log(s,'자동 생성 문항 관련 개념·북마크',ok?'OK':'실패',all.length,miss.join(','));if(!ok)errs.push(s+' 자동 생성 문항 관련 개념·북마크 실패')}
   await pg.click('[data-v="study"]');if(await pg.$('.sbar #home'))await pg.click('#home');await pg.click('[data-k="all"]');
   if(hasS){/* 주관식: 답 입력 → 답 확인 → 정답·채점 버튼 → '맞음'으로 바꾸기 */
    await pg.click('[data-f="s"]');await pg.click('#start');await pg.fill('#sa','테스트 답');await pg.click('#chk');
