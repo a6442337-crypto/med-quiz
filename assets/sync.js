@@ -6,7 +6,7 @@
   const btn = document.getElementById('loginbtn');
   if (!W || !btn) return;
   btn.hidden = false;
-  const KEYS = ['wrong', 'wrong_dyn', 'bm', 'memo', 'hist', 'exam_hist'];
+  const KEYS = ['wrong', 'wrong_dyn', 'bm', 'memo', 'dyn_keep', 'hist', 'exam_hist'];
   // 홈(과목 없음)에서는 로그인·로그아웃만, 동기화는 과목 페이지에서
   const slug = (typeof M !== 'undefined' && M.slug) || null, AK = 'mq_auth', MK = 'mq_sync_' + slug;
   const jget = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } };
@@ -35,7 +35,7 @@
       if (k === 'wrong' || k === 'bm') o[k] = [...new Set([...a, ...b])];
       else if (k === 'exam_hist') { const s = new Set(a.map(x => JSON.stringify(x))); o[k] = [...a, ...b.filter(x => !s.has(JSON.stringify(x)))].slice(-100); }
       else if (k === 'hist') { o[k] = { ...a }; for (const [id, v] of Object.entries(b)) { const w = o[k][id]; o[k][id] = w ? w.map((x, i) => Math.max(x, v[i] || 0)) : v; } }
-      else o[k] = { ...a, ...b };  // wrong_dyn, memo
+      else o[k] = { ...a, ...b };  // wrong_dyn, memo, dyn_keep
     }
     return o;
   }

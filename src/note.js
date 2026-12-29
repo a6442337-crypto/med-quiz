@@ -1,5 +1,5 @@
 // 홈 「마이노트」: 과목별 오답·북마크·메모를 한곳에 모아 보기 (note.html)
-// 기록: 이 기기의 localStorage(<slug>_wrong·_wrong_dyn·_bm·_memo). 로그인했으면 과목마다 계정 기록을 받아 최신 것을 보여 준다.
+// 기록: 이 기기의 localStorage(<slug>_wrong·_wrong_dyn·_bm·_memo·_dyn_keep). 로그인했으면 과목마다 계정 기록을 받아 최신 것을 보여 준다.
 // 문항 내용: 과목별 <slug>/qbank.json (build.py가 만든다)
 (async () => {
   const $ = id => document.getElementById(id);
@@ -7,7 +7,7 @@
   const CIR = '①②③④⑤⑥⑦';
   const jget = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } };
   const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
-  const KEYS = ['wrong', 'wrong_dyn', 'bm', 'memo', 'hist', 'exam_hist'];
+  const KEYS = ['wrong', 'wrong_dyn', 'bm', 'memo', 'dyn_keep', 'hist', 'exam_hist'];
   const local = slug => Object.fromEntries(KEYS.map(k => [k, jget(slug + '_' + k, null)]).filter(([, v]) => v != null));
   const S = window.MQS;
   const authed = !!(S && S.authed && S.authed());
@@ -29,9 +29,9 @@
         }
       }
     }
-    const w = new Set(d.wrong || []), wd = d.wrong_dyn || {}, bm = new Set(d.bm || []), memo = d.memo || {};
+    const w = new Set(d.wrong || []), wd = d.wrong_dyn || {}, dk = d.dyn_keep || {}, bm = new Set(d.bm || []), memo = d.memo || {};
     const ids = new Set([...w, ...bm, ...Object.keys(memo)]);
-    return { c, w, wd, bm, memo, ids, n: { w: w.size + Object.keys(wd).length, bm: bm.size, m: Object.keys(memo).length } };
+    return { c, w, wd, dk, bm, memo, ids, n: { w: w.size + Object.keys(wd).length, bm: bm.size, m: Object.keys(memo).length } };
   }));
   const have = recs.filter(r => r.ids.size || Object.keys(r.wd).length);
   if (!have.length) {
@@ -51,10 +51,11 @@
   for (const r of have) {
     const B = banks[r.c.slug] || {};
     for (const id of r.ids) {
-      const q = B[id]; if (!q) continue;
-      items.push({ r, q, w: r.w.has(id), bm: r.bm.has(id), memo: r.memo[id] || '' });
+      // 자동 생성 문항은 문제은행에 없으니 기록에 저장된 내용을 쓴다
+      const dy = r.wd[id] || r.dk[id], q = B[id] || (dy && { ...dy, dyn: true, img: [] }); if (!q) continue;
+      items.push({ r, q, w: r.w.has(id) || !!r.wd[id], bm: r.bm.has(id), memo: r.memo[id] || '' });
     }
-    for (const [id, q] of Object.entries(r.wd)) items.push({ r, q: { ...q, dyn: true, img: [] }, w: true, bm: false, memo: '' });
+    for (const [id, q] of Object.entries(r.wd)) if (!r.ids.has(id)) items.push({ r, q: { ...q, dyn: true, img: [] }, w: true, bm: false, memo: '' });
   }
   const kinds = [['all', '전체', items.length], ['w', '오답', items.filter(x => x.w).length], ['bm', '북마크', items.filter(x => x.bm).length], ['m', '메모', items.filter(x => x.memo).length]];
   let fk = 'all', fs = 'all', shown = 30;
