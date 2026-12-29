@@ -62,7 +62,7 @@ def question_text(p):
     return plain(' '.join([p.get('stem', ''), *p.get('o', []), str(p.get('A', '')), p.get('E', ''), p.get('N', '')]))
 
 
-def cite(x, lines, past, e, w):
+def cite(x, lines, past, e, w, other=None):
     """근거 하나를 원문과 대조 → (종류, 줄 번호 또는 문항, 근거 글) 또는 None. 오류·주의는 e·w에 더한다."""
     q = str(x.get('q', ''))
     if len(flat(q)) < 8:
@@ -77,6 +77,11 @@ def cite(x, lines, past, e, w):
             return 'past', p, question_text(p) + ' ' + str(x['past'])
     else:
         l = x.get('l')
+        if 'lec' in x:  # 같은 과목의 다른 강의 본문(audit만)
+            lines = other.get(x['lec']) if other else None
+            if not lines:
+                e.append(f"다른 강의 근거를 쓸 수 없음: {x['lec']}강")
+                return None
         if not isinstance(l, int) or not 1 <= l < len(lines):
             e.append(f'줄 번호가 잘못됨: {l}')
         elif flat(q) in flat(lines[l]):
@@ -242,6 +247,13 @@ def check_variants(d, lines, past):
             continue
         if [k for k, y in enumerate(why) if y.get('key') is True] != [a]:
             e.append('why의 key가 true인 선지가 정답(a) 하나와 맞지 않음')
+        hard = [k for k, t in enumerate(o) if re.search(r'항상|반드시|절대|언제나|전혀', plain(t))]
+        if hard == [a]:
+            w.append('정답 선지에만 단정하는 말이 있음')
+        if x.get('lv') == 'minor' and x.get('base') in past:
+            old_o = {flat(plain(t)) for t in past[x['base']].get('o', [])}
+            if len(old_o) >= 4 and not old_o & {flat(plain(t)) for t in o}:
+                w.append('선지를 모두 바꿨는데 minor로 적음')
         for k, y in enumerate(why):
             got = [cite(v, lines, past, e, w) for v in y.get('ev') or []]
             if not str(y.get('t', '')).strip():
@@ -293,6 +305,7 @@ def check_concepts(d, lines, past):
 
 def check_audit(d, lines, past):
     """이미 있는 해설을 강의 본문과 대조한 결과."""
+    other = {int(f.stem[3:]): [''] + nfc(f.read_text(encoding='utf-8')).split('\n') for f in (R / 'data' / d['slug'] / 'ask').glob('lec[0-9][0-9].txt')}
     errs, warns, per = [], [], []
     qs, seen = bank(d['slug']), set()
     want = set(d.get('ids') or []) or set(bank(d['slug'], d['lec']))
@@ -306,7 +319,7 @@ def check_audit(d, lines, past):
         seen.add(i)
         if v not in ('맞음', '다름', '근거없음'):
             e.append('verdict는 맞음 · 다름 · 근거없음')
-        got = [cite(y, lines, past, e, w) for y in x.get('ev') or []]
+        got = [cite(y, lines, past, e, w, other) for y in x.get('ev') or []]
         if v in ('맞음', '다름') and not any(g and g[0] == 'line' for g in got):
             e.append('강의 본문 근거가 없음')
         if v in ('다름', '근거없음'):
@@ -352,7 +365,7 @@ def convert(d, past):
 
 def show(kind, i, r):
     """검토용 출력"""
-    ev = lambda xs, pad='   ': [print(f"{pad}근거 {x.get('past') or 'L' + str(x.get('l'))}: {x.get('q')}") for x in xs or []]
+    ev = lambda xs, pad='   ': [print(f"{pad}근거 {x.get('past') or (str(x['lec']) + '강 ' if 'lec' in x else '') + 'L' + str(x.get('l'))}: {x.get('q')}") for x in xs or []]
     if kind == 'summary':
         print(f"--- {i}번 「{r.get('name')}」 {' '.join(map(str, r.get('marks') or []))}")
         for c in r.get('cells') or []:

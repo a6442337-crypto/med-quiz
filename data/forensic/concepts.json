@@ -1149,6 +1149,45 @@
     "traffic-injury-interpretation#주저손상과 방어손상"
    ]
   },
+  "V14": {
+   "r": [
+    "traffic-injury-interpretation#열차 · 항공기 사고",
+    "traffic-injury-interpretation#안전벨트와 에어백 손상",
+    "traffic-injury-interpretation#충돌 형태와 치명성"
+   ]
+  },
+  "V15": {
+   "r": [
+    "traffic-injury-interpretation#고속 충돌을 뜻하는 손상",
+    "traffic-injury-interpretation#보행자 손상을 정하는 인자",
+    "traffic-injury-interpretation#보행자 손상의 단계"
+   ]
+  },
+  "V16": {
+   "r": [
+    "injuries#사입구와 발사 거리",
+    "injuries#총창의 자·타살 판단",
+    "traffic-injury-interpretation#총창 뒤 손의 화약잔사"
+   ]
+  },
+  "V17": {
+   "r": [
+    "traffic-injury-interpretation#보행자 손상의 단계"
+   ]
+  },
+  "V18": {
+   "r": [
+    "traffic-injury-interpretation#생활반응의 예",
+    "traffic-injury-interpretation#자·타살 감별의 기준"
+   ]
+  },
+  "V19": {
+   "r": [
+    "traffic-injury-interpretation#주저손상과 방어손상",
+    "traffic-injury-interpretation#저항손상과 억압손상",
+    "traffic-injury-interpretation#자·타살 감별의 기준"
+   ]
+  },
   "FA-01": {
    "r": [
     "law-death-investigation#검시제도 비교",
