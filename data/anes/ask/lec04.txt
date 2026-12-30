@@ -1,0 +1,404 @@
+마취및외과계총론 – 신다겸 교수님 04번
+상처치유, 최소침습수술 (2026/04/17)
+순서: 상처치유 이론 → 최소침습수술 이론 → 25기출 (상처치유, 최소침습수술)
+→ ~23기출 상처치유 → ~23기출 최소침습수술
+Pま 추가 : 4P, 5P, 19P, 21P
+기출 선지 오타 수정
+<목차>
+1. Tissue Injury and Response
+1) Hemostasis
+2) Inflammatory phase
+3) Proliferative phase
+4) Maturation / Remodeling phase
+2. Abnormal Wound Healing
+1) Hypertrophic Scar
+2) Keloid Scar
+3. Chronic Nonhealing Wounds
+4. Other Causes of Abnormal Wound Healing
+5. Wound Dressings
+6. Other Therapies
+1) Hyperbaric Oxygen Therapy
+2) Negative-Pressure-Assisted Wound Therapy
+Tissue Injury and Response
+<창상 치유의 4단계> 21판까지는 3단계로 분류하였으나, 22판부터 4단계로 바뀌었다.
+1. Hemostasis(지혈) – minutes to hours
+- 즉각적인 지혈 반응
+2. Inflammation(염증기) – hours to days
+- neutrophil, macrophage 등의 세포가 손상부위에 모여 debris 정리 & 증식기 환경 조성
+3. Proliferation(증식기) – days to weeks
+- fibroblast가 활발히 증식
+- granulation tissue 형성
+4. Maturation(성숙기) – months to years
+- collagen remodeling을 통한 상처 부위의 장력 회복
+- 100% 회복되지는 않음
+▶위의 4단계는 분리되지 않고, 서로 overlap 되며 동시에 진행한다.
+1) Hemostasis
+• Immediate vasoconstriction
+- 상처 부위의 즉각적인 혈관 수축 발생
+• Platelet adhesion → activation → aggregation
+• 이후 Coagulation cascade (응고 연쇄반응) 작동 → fibrin clot 형성
+• Key mediators: TXA₂, PDGF, TGF-β
+- fibrin clot이 일시적인 기질 역할을 하며 성장 인자들을 방출 → 염증 단계로 넘어가는 신호를 줌
+• Forms temporary matrix & initiates inflammation
+2) Inflammatory phase 25ま
+• Vasodilation & increased permeability
+- 면역세포가 손상 부위로 들어올 수 있는 환경 마련
+• Neutrophils → macrophages
+- Neutrophil이 가장 먼저 peak를 찍고, 그 이후에 macrophage가 주도함
+- Neutrophils peak: day 1~2 / macrophages peak: day 3
+• Roles – Macrophage가 Wound healing의 핵심 25Pま26Pま
+- Debris & bacteria clearance
+- Cytokine release → transition to proliferation (증식 단계로 전환 유도)
+• Key mediators: IL-1, IL-6, TNF-α, VEGF
+- IL-1, IL-6, TNF-α: Proinflammatory cytokines
+- VEGF: 혈관형성인자
+- neutrophil의 early peak → 3일차를 기점으로 macrophage가 증가
+<inflammatory phase> 23,22ま 25Pま26Pま
+Neutrophil – 1~2일에 early peak. macrophage보다 먼저 도착
+- phagocytosis : debris 제거
+- antimicrobial function : 세균 제거
+Macrophage – 단순 면역세포가 아니라, proliferative phase를 여는 핵심! 25Pま26Pま
+- Wound debridement : phagocytosis를 통한 debris 제거
+- PDGF, EGF, TGF-β등의 성장 인자와 cytokine 분비
+→ fibroblast 활성화 – collagen 합성 촉진 (합성 억제한다가 답으로 나옴)
+→ epithelial cell migration
+→ angiogenesis
+* 23ま선지: 면역세포(B cell, T cell)의 활성화
+- 수업시간에는 언급하지 않으셨습니다. 항상 나오니 익히고 가시면 좋을 것 같습니다.
+3) Proliferative phase 21ま
+• Fibroblast migration & collagen III synthesis
+- wound healing의 중심이 macrophage에서 fibroblast로 변화
+- collagen III : granulation tissue의 뼈대 형성
+• Angiogenesis
+- 새로운 혈관이 granulation tissue 내로 자라남
+• Granulation tissue formation
+• Keratinocyte migration → epithelialization
+• Wound contraction
+- Myofibroblast가 수축 → 상처 크기 감소
+(1) Angiogenesis 25Pま
+• New capillary formation to support healing
+• Hypoxia → HIF-1 → VEGF↑
+- 조직 손상 부위의 hypoxic state → HIF-1 활성화 → VEGF 증가
+• Endothelial activation → basement membrane degradation → migration → tube formation
+- VEGF & FGF2의 자극을 받은 epithelial cell이 basement membrane 분해, wound bed쪽으로 이동하며 새로운 모세혈관 형성
+- 혈관생성으로 인해 상처가 났을 때 granulation tissue가 붉고 축축하게 보임
+• Key growth factors
+- VEGF (most important)
+- FGF-2 (early stimulant)
+- PDGF, TGF-β
+4) Maturation / Remodeling phase
+• Collagen III → I transition
+- collagen III가 더 성숙한 형태인 collagen I으로 변화
+- 조직의 구조적 안정성 확보하며 재배열 됨.
+• Tensile strength increases
+- collagen fiber가 서로 crosslinking 되며 벌어지지 않고 버틸 수 있는 장력을 형성.
+- 회복이 잘 일어나도 원래 피부 강도로 돌아갈 수 없음 (최대 80%정도 강도로 회복) 25Pま
+cf) 수술 상처도 이런 치유 과정을 거침.
+한 번 절개된 부위는 구조적으로 약해서 비만, 과도한 장력 등으로 탈장 등의 합병증 발생 가능
+→ 수술 상처에 Steri-strip 테이프 부착, 복대 착용하여 상처 부위에 가해지는 장력 감소시킴
+• Scar organization
+- matrix turnover가 지속되며 scar가 얇아지고 정돈. 흉터가 부드럽고 평평해짐(들어감)
+2. Abnormal Wound Healing pf) 앞까지는 정상적인 상처회복이고, 지금부터는 비정상적인 회복입니다.
+• Hypertrophic Scars vs Keloid Scars
+- 상처의 경계를 넘는지의 여부가 중요 감별 포인트
+- 두 scar는 육안상으로 비슷하나, 병태생리는 다름
+1) Hypertrophic Scar
+◀갑상선 절제술 후 목에 생긴 hypertrophic scar
+- wound에 Inflammation과 기계적인 tension이 작용하며 Type III collagen이 일시적으로 증가한 상태
+• Within wound edges : 상처 경계를 벗어나지 않음
+• Triggered by inflammation & tension
+- tension이 큰 부위, epithelialization(상피화)가 늦어지는 상처(ex. 화상)에서 잘 나타나는 경향
+EX) 교수님이 겪은 자전거 사고 – 팔꿈치에 비후성 반흔이 크게 남음
+치유 과정에서 조건이 잘 맞으면 → 정상적인 wound healing (흉터가 거의 남지 않음)
+하지만, 치유 과정 중에 infection, 지속적 tension과 같은 stress가 계속 가해지면 → abnormal wound healing
+• Collagen (Type III)↑, relatively organized (비교적 조직화 된 구조)
+• Often regress
+• Reversible when stimulus removed
+- 자극이 사라지면 회복되는 특징을 보임(가역적)
+2) Keloid Scar 25ま
+• Grow beyond original wound borders
+- 상처 경계를 벗어나는 흉터
+• Rarely regress; high recurrence
+- 자연적으로 사라지지 않으며, 수술해도 재발 多
+• More common in Blacks, Asians, Hispanics (15–20%)
+• Strong genetic predisposition
+- 유전적 소인이 강하게 작용
+- 수술시 켈로이드성 피부 확인되면 wound care을 더 신경 써야 함
+• Type I & III collagen, disorganized, thick hyalinized bundles
+• Reduced collagen degradation (MMP-1, MMP-9↓ ; MMP-2↑)
+- collagen의 분해가 저하되고 두껍고 무질서한 축적이 과도하게 발생
+참고) 해당 부분 추가적으로 찾아본 내용입니다. 재미로 보세요
+기본적으로 MMP는 collagen을 분해하는 효소입니다.
+MMP-1: type 1 collagen을 주로 분해
+MMP-2: MMP-1이 분해해놓은 잔해 처리와 얇은 기저막(type IV collagen)의 분해를 담당
+MMP-9: MMP-2와 마찬가지로 잔해 처리
+- 켈로이드성 흉터에서는 MMP-1이 감소해 분해되지 못하는 type 1 collagen이 쌓이게 됩니다.
+- MMP-2는 증가해서 기저막을 녹이고, 이는 collagen을 형성하는 fibroblast의 투과를 증가시켜 결국 collagen을 더욱 증가시킵니다.
+- MMP-9는 MMP-1이 줄어드니 억제된다고 보면 됩니다.
+• Occur commonly at shoulder, chest, upper arm, earlobe, face
+- 장력이 많이 가해지는 부위들
+▶ 과도한 콜라겐 생성+콜라겐 분해 저하+유전적 소인 세 요소가 작용하여 발생하는 비가역적 흉터
+3. Chronic Nonhealing Wounds
+inflammatory phase를 벗어나지 못하고 있는 상처
+(정상적으로는 염증 → 증식 단계로 넘어가야 하지만, 염증이 지속되면서 다음 단계로 진행X)
+염증 지속의 원인: 상처 부위의 감염, 조직의 괴사 등 반복되는 자극
+→ 초기 방어세포인 Neutrophil과 M1 macrophage가 계속 활성화된 상태 유지
+병태생리
+- neutrophil & macrophage(주로 M1)의 소집
+• 정상: M1 → M2 macrophage로 전환되며 proliferative phase가 시작
+• 만성 상처: 위의 자극들로 인해 이 전환이 이루어지지 않음. 염증이 지속됨
+- protease(ex.MMP)의 과도한 증가 + protease inhibitor의 감소
+→ ECM, 성장인자, 세포막 파괴
+→ 상처의 치유를 위한 환경이 형성되지 않음
+- hypoxic state → ROS 증가 → fibroblast, keratinocyte, endothelial cell 기능 저하
+→ 조직 재생 기능 저하, proliferative phase로 넘어가지 못함
+→ 염증 지속
+오래 누워 있는 환자, 만성적 면역 기능 저하 환자, 당뇨 환자들(ex.당뇨발)에서 잘 생김
+▶ 지속적인 염증으로 인해 조직 파괴 & growth factor가 고갈되는 악순환이 발생하여 치유 X
+4. Other Causes of Abnormal Wound Healing 22,21ま 25Pま
+그리 강조하시진 않았으나 오래 설명하시기도 했고, 김권천P 1문제가 항상 여기서 나옵니다. 읽어보시면 아시겠지만 당연한 내용입니다.
+infection : 염증 반응 지속, Chronic nonhealing wounds
+ischemia : fibroblast의 기능 / collagen 합성 감소
+DM : 모세혈관 손상, 신경병증, 면역기능저하 → 상처 회복 능력 감소 ex. 당뇨발
+Ionizing radiation : 혈관 손상, 만성적 저산소증
+Advanced age : 세포 증식 기능, collagen 합성 능력, 면역 반응 감소
+Malnutrition
+- vitamin, mineral : collagen의 합성과 면역 기능에 중요 → 부족 시 상처 치유 지연
+Exogenous drugs
+- doxorubicin(항암제)/glucocorticoid(스테로이드) : 세포 증식과 염증 조절작용 억제 → 치유 방해
+5. Wound Dressings 25Pま
+습윤 환경 조성 25Pま
+과도한 삼출물 제거 25Pま
+세균/이물질은 막고, 통기는 가능한 환경
+적정 온도 유지
+기계적인 자극으로부터의 보호
+세포 독성이 없어야 함
+nontraumatic: 부착력이 과하면 떼어낼 때 상처가 생김. 적당한 부착력 필요
+간편한 사용, 비용 효율적
+pf) 건강한 환자는 수술 후 1~2일 간격으로 드레싱하는데, 대부분 잘 아물어서 간다.
+하지만, 면역 저하자, 당뇨 환자, 고령 환자는 상처 상태를 더 면밀히 관찰해야 함.
+상처에 감염이 생긴 경우, 감염 부위 배액하여 산출물 제거, 베타딘 소독하여 상처가 healing될 수 있는 환경 만들어줘야 한다.
+pf) 자전거 사고로 안면상처를 입었던 교수님의 경험을 예로 들어주셨습니다. dressing을 열심히 했더니 상처없이 잘 회복되었다고 하시며, dressing의 중요성에 대해 설명하셨습니다.
+6. Other Therapies
+wound healing을 보조하는 치료
+1) Hyperbaric Oxygen Therapy
+주로 화상 환자에서 사용
+조직으로의 산소 전달 개선
+– fibroblast 생성과 collagen 합성을 도움
+만성 허혈성 상처에 효과적
+2) Negative-Pressure-Assisted Wound Therapy (음압상처치료, VAC)
+sponge와 음압 형성하는 관으로 구성됨
+wound 부위의 음압 형성
+- 부종 감소, 삼출물 배액
+- wound의 혈류 촉진 → granulation tissue 형성 촉진
+사용
+- 성형외과, 정형외과의 만성적인 wound, 욕창
+- acute를 지나 chronic으로 이행하는 wound
+목차
+1. 최소 침습 수술
+1) 최소 침습 수술의 학습목표
+2) 최소 침습 수술의 정의
+3) 최소 침습 수술의 장단점
+2. 기복
+1) 기복에 의한 생리적 변화
+2) Complications of MIS
+3. Robotic Surgery
+1. 최소 침습 수술 Minimally Invasive Surgery (MIS)
+지난 10년간 수술 분야에서 비약적인 발전들이 있었는데 그 중심에 MIS가 있음
+환자 회복을 빠르게 하고 불필요한 조직 손상을 최소화 하는 등의 중요한 패러다임의 변화를 가져옴
+복강경 수술은 예전부터 하고 있었고, 최근엔 로봇 수술이 다양한 분야에서 점점 표준 치료로 자리 잡는 중
+1) 최소 침습 수술의 학습목표
+① 최소침습수술을 정의한다.
+② 최소침습수술의 장단점을 기술한다. 23ま,25王Pま
+· 개복 수술과 비교하여 알아두기
+③ 기복증에 의한 생리적 변화를 기술한다. 23ま,25Pま
+· 기복 pneumoperitoneum : MIS에서 시야 · 수술 공간 확보를 위해 배에 가스를 주입한 상태
+④ 최소침습수술의 합병증을 열거한다. 25Pま
+2) 최소 침습 수술의 정의
+● 최소침습수술 : 수술 시 절개창을 최소화한 접근으로 환자 손상을 최소화하는 수술법 08ま
+- 전통적인 대량 절개 대신, 5mm, 12mm 정도의 작은 구멍(port)들을 통해 수술
+- Port들을 통해서 수술에 필요한 카메라, 기구들이 진입
+● 특수 카메라와 기구, 장비 이용
+- 최근 이러한 기구들의 발전으로 인해 수술들이 훨씬 용이해짐
+기구/장비명
+주요 역할 및 특징
+사진
+특수 카메라
+복강경 또는 흉강경을 통해 내부 영상을 고화질로 모니터링
+Trocar
+환자의 복벽 등에 구멍을 뚫어 고정한 뒤, 수술 기구가 드나드는 통로 역할
+Needle Driver
+조직을 suture할 때 사용
+Energy Device
+조직 절제 및 지혈시 사용
+● 수술 방법의 분류 25P) 오늘 강의는 편한 마음으로 보세요
+수술
+open surgery 개복 수술
+MIS 최소침습수술
+Laparoscopic 복강경
+Robotic Surgery
+특징
+- 배를 열어서 직접 손으로 수술
+- 작은 절개창을 통해 수술한다는 공통점
+- 기구, 시야, operator가 움직이는 방식에 차이
+● open surgery 개복 수술
+신장 이식 수술에서 하키스틱 모양으로 incision한 사진
+retractor를 걸어 수술 시야를 확보
+장점 : 촉진 가능
+단점 : 절개 범위가 커서 환자 통증이 심하고 회복이 느림
+간담췌 수술에서 L자로 incision한 사진
+pf) 최근 개복 수술 감소로 인해 오히려 개복 수술을 어려워하는 상황이 생기고 있다. 복강경, 로봇 수술을 하다가 대량출혈과 같은 돌발상황이 생기면 개복으로 전환해서 수술을 해야 되기 때문에 개복이 베이스가 되어야 하는데, 개복 경험이 없어 수술을 어려워하는 역전상황이 생기고 있음.
+● Laparoscopic surgery 복강경 수술
+왼쪽 사진 : 2D 시스템으로, 일반적인 TV 방식의 화면을 보며 수술
+카메라에 광원이 있어 배 안을 볼 수 있음
+오른쪽 사진 : 3D 시스템으로, 3D 안경을 착용하고 입체적인 시야 확보가 가능
+여러 개의 Trocar가 뚫려 있고 이를 통해 수술 기구가 들어감
+사진 5시 방향에 가스가 들어가는 line이 있고, 풍선처럼 부풀려 pneumoperitoneum 상태를 만듦
+● Robotic surgery 로봇 수술
+복강경과 마찬가지로 pneumoperitoneum 상태로 만든 뒤 수술
+왼쪽 사진 : Console로, Operator가 머리를 대고 앉아 손으로 조작하는 장치 (3D 게임과 유사한 환경)
+오른쪽 사진 : 로봇 수술방의 전체적인 view. 오른쪽의 로봇 유닛/팔을 trocar에 장착하여(이 과정을 docking이라 함) 실제 수술을 수행하고, assist가 환자 옆에서 기구 교체 및 suction 등의 보조 역할을 수행함
+장점 : 시야가 매우 확대됨, 손 떨림 제거 기능이 있고, 로봇팔의 관절이 자유로워서 복강경보다 섬세한 동작이 가능하고 굉장히 미세한 수술을 할 수 있음 ま
+다빈치 Xi : 로봇 팔이 4개인 구형 모델
+다빈치 SP : 하나의 구멍(single port)을 통해 4개의 팔이 들어가 안에서 조작하는 최신형 모델 (조선대 병원에는 아직 없음)
+pf) 내년 실습때 수업 들었었다고 말씀 드리면 콘솔을 조작해 볼 기회를 주겠다고 말씀하셨어요
+3) 최소 침습 수술의 장단점 26王Pま(표를 잘 알아두세요), 과거, 17, 23, 25ま 26Pま
+구분
+개복 수술
+최소침습수술
+수술 후 통증
+많음
+incision 범위가 큼
+적음
+다음날 잘 걸어다닐 수 있을 정도
+재원기간
+상대적으로 김
+Stitch out에 최소 1주 정도 걸림
+상대적으로 짧음
+수술 후 합병증
+상대적으로 많음
+상처 관련 합병증, 폐 합병증 등 일반적인 합병증의 빈도가 더 높음
+적음
+회복 속도
+느림
+빠름
+수술 시야
+제한적
+육안으로 직접 보지만 확대가 어려워 Loupe(돋보기 안경)를 착용하기도 하며, 여러 명의 술자가 머리를 맞대고 있어 시야 확보가 제한적임
+밝고 확대된 시야
+고화질 카메라를 통해 확대되고 선명한 시야를 공유
+미용 효과
+낮음
+높음
+조직 손상 정도
+큼
+장기를 직접 손으로 만지는 과정에서 필연적으로 조직에 damage가 생기고, 이로 인해 유착이 잘 생김
+작음
+필요한 부위만 정밀하게 조작
+수술 후 유착
+흔함
+적음
+그래서 재수술시 용이함
+위암 수술 후 담낭염이 생기는 경우가 많은데, 이때 담낭 절제술을 하게 되면 개복 수술을 했던 환자에 비해 복강경 수술을 했던 환자들은 수술을 했나 싶을 정도로 유착이 적음
+술기 난이도
+비교적 쉬움
+더 어려움
+도구를 이용한 간접 조작 방식이므로, 숙련도를 쌓기 위한 learning curve가 필요, 훈련 시간이 더 소요
+심폐기능 부담
+적음
+많음
+pneumoperitoneum 유지를 위해 CO₂를 주입하고, 이로 인해 복압이 상승하면 diaphragm이 올라가 폐를 압박하고 심폐기능에 부담을 줄 수 있음
+● 개복 수술의 상처 및 합병증
+- 신장 이식 사례
+- 복강 내로 들어가는 것이 아니라 복막 바깥 공간(후복막 공간)에 이식
+- J자 모양 절개 (J-shaped incision)
+옆구리 부위를 크게 절개하며 staple로 고정된 상태의 큰 흉터가 남음
+시간이 지나면 연해지지만, 절개창 자체의 크기는 매우 큼
+비정상적 상처 치유 (Abnormal Wound Healing)
+healing 중 감염이 동반되면서, 상처 치유가 제대로 이루어지지 않음
+infection 등의 wound complication이 open surgery에서 더 잘 생길 수 있음
+infection 시 장기간 dressing이 필요하며 상처 부위가 말려 들어가 미관상 좋지 않게 치유될 수 있음
+● MIS의 임상 사례
+복강경 휘플 수술 Laparoscopic PPPD
+PPPD (Pylorus-Preserving Pancreaticoduodenectomy)는 간담췌 외과 수술의 정수로 불리는 매우 크고 복잡한 수술로, 복강경으로 시행 시 wound가 매우 작아 환자 회복이 빠름
+로봇으로 담낭 절제술한 상태
+단일공으로 배꼽 부위 하나만 위아래로 살짝 절개하고 로봇으로 담낭을 제거하는 방식으로, 배꼽 성형 효과를 주어 미관상 좋아지기도 함
+로봇수술은 수술 창이 하나뿐이며 흉터가 거의 남지 않지만, 복강경 수술은 여러 개의 포트를 사용한다는 차이가 있음
+과거에는 불가능하다고 생각했던 신장 · 간 이식 분야에서도 최근 로봇 수술 및 최소 침습적 도전이 활발히 이루어지고 있고, 이러한 시도들이 발전하여 10년 후에는 지금과는 완전히 다른 수술 표준이 정립될 수도 있음
+2. 기복
+1) 기복에 의한 생리적 변화 25Pま26Pま 05, 12, 16, 25ま
+(1) 심혈관계 변화 (Cardiovascular)
+● 정맥귀환 감소 (Preload ↓)
+- 배에 gas가 가득 차 복압이 증가하여 IVC 압박 → 심장으로 돌아오는 혈류 감소
+● 심박출량 감소 가능 (CO ↓)
+- Preload 감소가 주된 원인
+- 단, 복강 내 CO₂ 흡수 → 교감신경 활성 ↑ → HR · BP 일시적 상승 가능
+● 전신혈관저항 증가 (SVR ↑)
+- Hypercapnia → 교감신경 활성, catecholamine 분비 증가 → SVR 증가
+(2) 호흡기계 변화 (Respiratory)
+● 횡격막 상승 → 폐 용적 감소
+- FRC · TLC 감소
+- 폐 순응도(compliance) 감소
+pf) 배가 커질수록 폐가 눌려 줄어든다고 볼 수 있다
+● 기도압 증가 (Airway pressure ↑)
+- 특히 Trendelenburg 자세(head-down position)에서 더 증가
+- 한정된 공간 내에서 폐가 팽창하기 어려워지므로 폐순환이 떨어지고, ventilator의 압력이 더 높게 필요
+● 복강내 CO₂ 흡수 → PaCO₂ 증가
+- Hypercapnia 및 호흡성 산증 유발 · 악화
+- 따라서 수술시 보통 11mmHg 정도의 적절한 기복 압력을 유지하는 마취과적 관리가 필요
+(3) 신장 (Renal)
+● 복압 상승으로 인해 신혈류 감소 → GFR 감소
+● Oliguria 발생 가능
+- 이는 환자의 실제 volume 부족이 원인이 아니라, 복압 상승에 의한 기계적 영향에 의한 것
+(4) 그 외 생리적 변화
+● Stress response 증가
+● Catecholamine, vasopressin 상승 → 혈압 유지에 기여
+- 교감신경 활성에 의한 것
+● 저체온증 위험 증가
+Pneumatic Compression 공기압 스타킹
+- 수술 부위 노출, 소독약 사용 등에 의해 저체온증 위험이 있고, 마취과에서 warmer 등으로 예방
+● Deep vein thrombosis (DVT) 위험 증가
+- 복압 상승에 따른 venous return 저해로 DVT 위험이 커지고, 이를 예방하기 위해 장시간 수술시 Pneumatic Compression(공기압 스타킹)을 사용
+2) Complications of MIS 26Pま25ま
+- Open surgery보다 Cx가 적지만, MIS의 특성상 다음과 같은 Cx가 있고 이에 유의해야 함
+(1) Gas related : Subcutaneous emphysema, gas embolism
+● Subcutaneous emphysema 피하기종
+- 가스가 피부 밑으로 새어 들어가 피부가 포장재(에어캡)처럼 바글바글해지는 현상
+- 당장 환자에게 해가 되는 것은 아니지만, 드물게 Gas embolism까지 갈 수 있기 때문에 조심해야함
+- 로봇 PPPD 환자 중 얼굴과 목까지 피하기종이 심하게 발생한 case가 있었는데 기도 압박 위험이 있어 수술 후 즉시 Ex-tubation을 하지 않고 ICU에서 하루 정도 경과 관찰했고, 다행히 괜찮아서 intubation후 일반 병동으로 갔다
+● Gas embolism
+- 가스가 혈관 내로 유입되어 혈류를 막음
+- 아주 드묾
+(2) Access-related injuries : vessel/organ injury during entry (Trocar insertion)
+● vessel/organ injury
+- 포트 형성을 위해 Trocar를 삽입하는 과정에서 발생
+- 첫 Trocar는 카메라 없이 뚫기 때문에 주의하지 않으면 bowel이나 vessel을 손상시킬 수 있음
+- 수술 당시 발견하지 못하면 수술 후 1~2일 후 환자의 V/S가 불안정해지고, 열이 나며 Pan-peritonitis(복막염) 증상이 나타날 수 있음
+(3) Thermal injury
+- Energy Device 사용시 조직을 자르거나 지질 때 발생하는 열이 주변 조직으로 전달되어 의도치 않은 손상을 입히는 것
+- 수술시 target 부위 외에는 기구가 닿지 않도록 세심한 조작 필요
+(4) Hernia (Trocar site)
+- Trocar를 꽂았던 구멍을 통해 장기가 빠져나오는 현상
+- 주로 큰 Trocar를 쓴 부위나 배꼽 쪽에서 호발
+- 비만이나 복압이 높은 환자의 경우 risk가 높고, 나중에 탈장 수술을 해야 할 수도 있으므로 환자들에게 배변 시 수술 부위를 잡고 조심하도록 교육하기도 함
+3. Robotic Surgery
+수술 동영상 3개를 보여주셨습니다.
+(1) 복강경 담낭절제술 Laparoscopic Cholecystectomy
+트로카 삽입 후 카메라 장착 및 렌즈 세척 → 전기소작기(보비)로 담낭 주변 조직 박리
+보비 팁은 고온 → 조직을 태우며 박리
+에너지 사용 시 연기 발생 → 카메라 김 서림 → 반복 세척 필요
+Hem-o-lok으로 cystic duct 결찰 후 절단, cystic artery 결찰 및 절단
+→ 간에 붙은 담낭을 전기소작기로 박리 → 담낭 완전 분리 후 수술 종료
+(2) Robot single port cholecystectomy
+배꼽을 위아래로 미세하게 절개하여 하나의 port로 수술 진행했고, 그 결과 사진
+주변 fat tissue를 걷어내며 cystic duct와 cystic a.를 확보하고, 헤모락 클립으로 잡고 자름 → 작은 분지 혈관에서 출혈 발생 시 추가 클립이나 전기 소작기를 사용하여 지혈 → GB를 liver에서 완전히 떼어내고, 처음 절개했던 배꼽 구멍을 통해 몸 밖으로 빼내며 마무리
+조직을 지지거나 자를 때 monopolar energy device인 hook 사용
+(구글링한 사진) ICG (Indocyanine Green) 형광 유도 수술
+26) 초록색이 뭔지 (스벅 쿠폰을 걸고) 반복해서 물어보셨어요
+ICG를 IV 투여시 담즙으로 배설되며, ICG 감지 가능한 복강경, 로봇 카메라의 적외선 모드를 통해 초록색으로 보임
+biliary anatomy 및 cystic duct의 주행을 실시간으로 확인할 수 있어 해부학적 변이가 있는 환자에서도(영상의 환자는 normal anatomy였음) 안전한 수술을 할 수 있게 해줌
+(3) Robotic distal pancreatectomy
+Postoperative wound : 4개의 로봇 팔 포트 흔적과 나중의 pancreas 추출을 위한 절개창이 남음
+시야 확보를 위해 stomach을 suture하여 위로 들어 올림 → colon 상단, lt. kidney 전방에 위치한 췌장을 박리하여 분리 → 수술 중 초음파를 사용하여 mass의 정확한 위치 확인 → 나일론 테이프 등을 이용, 췌장을 걸어 올려 조직 시야를 확보 → 복강경 스테이플러를 사용하여 췌장 절단. 이때 splenic vessel이 함께 절단되어 지혈 필요 → 로봇의 자유로운 관절 움직임을 이용해 출혈 부위를 정밀하게 suture (복강경 수술에선 정교한 suture가 힘듦)
+췌장은 복강 내 깊숙이 위치하여 시야 확보가 어렵고, BMI 42.6으로 지방 조직이 많아 구조물 파악이 힘들었지만 시야 확보에 강점이 있는 로봇 수술을 통해 안전하게 마무리 할 수 있었음
+Assist 분이 환자 옆에서 헤모락 클립 공급, 기구 교체, suction, 지방 조직 눌러주기 등을 수행함

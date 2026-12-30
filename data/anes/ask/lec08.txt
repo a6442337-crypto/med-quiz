@@ -1,0 +1,42 @@
+<외과적 감염, 항생제>
+1. 감염을 볼 때의 기본
+- 중심정맥관을 2일 이상 가지고 있는 환자가 열이 나면 말초정맥과 중심정맥관에서 동시에 혈액배양을 한다. 중심정맥관 관련 혈류감염(CLABSI)을 확인하기 위해서다. 양성이면 카테터를 뺀다.
+- 수술 부위 털은 면도기로 밀지 않고 clipper로 깎는다.
+- 악취와 공기는 혐기성균을 시사한다. 그람양성균은 주로 피부에, 그람음성균은 주로 몸 안에 있다.
+2. 수술부위감염(surgical site infection, SSI)
+- 얕은 절개부위감염(superficial incisional SSI): 피부와 피하지방. 연조직염, 고름집, 괴사성 연조직염.
+- 깊은 절개부위감염(deep incisional SSI): 근막과 근육. 괴사성 근막염, 근육괴사.
+- 장기와 공간 감염(organ/space SSI): 복강내 고름집이면 피부를 통한 배액과 필요하면 항생제, 전복부 복막염이면 개복수술.
+3. 연조직염과 고름집
+- 연조직염(cellulitis)은 딱딱하게 만져지고 혈관이 살아 있어 항생제가 닿는다. 치료는 항생제 정맥주사다.
+- 고름집(abscess)은 물렁하고 파동(fluctuation)이 만져진다. 항생제가 닿지 않으므로 절개하여 배농한다.
+4. 괴사성 연조직염(necrotizing soft tissue infection)
+- 여러 균이 섞인 감염이 많다. 비빔소리(crepitus), 홍반의 범위를 넘는 부종, 자주색 물집, 피부 소견보다 심한 통증이 특징이다.
+- 신경까지 괴사하면 통증이 사라진다. 통증이 없어지는 것은 나쁜 징후(bad sign)다.
+- CT에서 공기가 근막층에만 있으면 괴사성 근막염, 근육 안에 있으면 근육괴사(Clostridium, Vibrio)다.
+- 치료는 즉시 괴사조직을 절제하고 항생제를 함께 쓰는 것이다.
+5. 복강내 고름집
+- CT에서 벽이 조영되고 안에 공기와 균질한 액체가 보인다. 영상 유도 배농이 먼저이고, 할 수 없으면 수술한다.
+6. 예방
+- 대장절제술 전에는 장청결(bowel preparation)과 함께 경구 neomycin과 metronidazole을 쓴다 26Pま.
+7. 항생제 감수성 26Pま
+- 녹농균(Pseudomonas): cefepime, ceftazidime, 카바페넴 계열(…penem), piperacillin 계열.
+- MRSA: vancomycin을 먼저 쓰고, 안 되면 daptomycin이나 linezolid. linezolid는 VRE에도 쓴다.
+- CRE: ceftazidime-avibactam.
+- tigecycline은 스펙트럼이 가장 넓지만 녹농균에는 듣지 않는다.
+8. 항생제 사용법
+- 예방적(prophylactic): 좁은 범위 항생제를 피부절개 30분 이내에 1회 투여한다 26Pま. 수술이 4시간을 넘거나, 약 반감기의 2배를 넘거나, 대량 출혈이 있으면 한 번 더 준다.
+- 경험적(empirical): 감염으로 진단하면 1시간 이내에 광범위 항생제를 준다. 중증이면 meropenem과 vancomycin.
+- 치료적(therapeutic): 균을 동정한 뒤 그 균에 맞는 항생제로 바꾼다.
+- 진균 감염: Candida, Aspergillus. 베타D글루칸과 갈락토만난 검사로 확인한다.
+9. Clostridium difficile 감염
+- 항생제를 쓴 적이 있고, 하루 3회 이상 설사하며, 백혈구가 심하게 증가한다.
+- 진단은 대변의 toxin A/B 검사, 내시경에서 노란 거짓막(pseudomembrane) 26Pま.
+- 치료는 원인 항생제를 끊고 경구 vancomycin(1차) 또는 metronidazole. fidaxomicin이 1차 선택약이지만 국내에서는 쓸 수 없다.
+10. 중심정맥관 관련 혈류감염(CLABSI)
+- 감염 위험은 넙다리정맥 > 속목정맥 > 쇄골하정맥 순이고, 쇄골하정맥이 가장 안전하다.
+- 카테터에서 뽑은 피가 말초혈액보다 2시간 이상 먼저 배양 양성이 되면 진단한다.
+- 예방은 시술할 때 최대 멸균 차단법(maximal barrier precaution)과 chlorhexidine 피부소독.
+11. 인공호흡기 관련 폐렴(ventilator-associated pneumonia, VAP)
+- 기계호흡을 2일 이상 한 뒤 생긴 폐렴이다 26Pま.
+- 예방: 머리를 30도 이상 올리기, 구강 관리(생리식염수 칫솔질), 성문밑 분비물 흡인, 적절한 커프 압력 유지.

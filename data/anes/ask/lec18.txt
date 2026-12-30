@@ -1,0 +1,494 @@
+마취 및 외과계 총론 - 김상훈 교수님 18-1번
+마취 및 외과계 총론 (2026/04/22)
+[ 목차 ]
+I. 순환 호흡관리
+1. 쇼크의 기본 개념
+2. 쇼크의 종류 및 발현기전
+3. 쇼크의 진단
+4. 쇼크의 치료
+5. 산소요법
+6. 기계환기
+II. 흡입마취
+I. 순환호흡관리
+1. 쇼크의 기본 개념
+<쇼크>
+생명을 위협하는 수준의 혈역학적 불안정 또는 부전 상태
+세포나 조직, 장기의 기능 유지를 위해 요구되는 산소의 양보다 공급되는 산소의 양이 적은 상황이 지속되는 상태
+- 쇼크 상황이 해소되거나 적절한 수액공급 및 승압제의 사용으로 단기간에 부족한 산소요구량이 해소되어 산소공급이 원활해지면 장기 손상 없이 회복 ex) 저혈압성 쇼크
+- 하지만, 산소부족 상황이 장기간 지속되어 비가역적 세포손상이 광범위한 경우에는 산소 공급이 차단된 시간에 비례하는 다발성 장기부전이 발생할 수 있음
+문제 1
+조직 산소공급이 일시적으로 저하되었다가 적절한 수액 및 승압제 치료로 회복된 경우,
+임상적으로 기대되는 결과가 무엇인가?
+A. 산소 소비가 비가역적으로 저하되어 다기관 부전으로 진행된다.
+B. 산소공급 회복과 무관하게 미토콘드리아 기능은 불가역적 손상을 입는다.
+C. 치료 개입 없이도 대부분의 경우 자발적으로 회복된다.
+D. 적절한 산소 공급이 재확립되면 장기 손상 없이 기능 회복이 가능하다.
+E 초기 산소 결핍은 항상 세포자멸사를 유발한다.
+답 D
+<산소운반 기본 개념>
+주요 장기와 조직으로 산소 운반산소 전달에 가장 중요한 장기는은 심장과 폐가 담당
+혈액내로의 산소의 함유량과는 폐가, 함유된 산소의 공급량은 심장이 담당
+Hb에 산소를 붙이는 데에는 외부환경요소가, 목적지에서 붙은 산소를 내려주는 데에는 추후에 나오는 보어 효과, 산소 해리 곡선 등이 관여
+많은 양의 산소를 전달하기 위해서는 Hb 수치가 중요함 23Pま25Pま26Pま
+결국 DO2는 산소가 얼마나 녹아 있느냐와 CO이 중요하다!
+pf) 헤모글로빈의 역할이 중요하며 CO가 HR과 SV를을 관리하고 SV는은 preload, afterload, cardiac function, afterload의 영향을 받는다고 언급하셨습니다.
+DO2(delivery of O2) : 산소전달량
+VO2(volume of oxygen uptake): 산소소모량
+CaO2 : 동맥혈 산소함량
+SaO2 : 산소포화도 (적혈구라는 배달 트럭에 산소가 얼마나 가득 차있는지)
+PaO2 : 동맥혈 산소분압
+이해를 위한 참고사항입니다.(수업X)
+산소소모량 vs. 산소공급량, anaerobic threshold, critical DO2 25Pま26Pま
+왼쪽 그래프:
+supply independent: 이미 공급량이 충분하여 산소의 전달량에 상관없이 O2 소모량이 결정되는 구간
+Anaerobic threshold 에서의 DO2 = Critical DO2, anaerobic threshold는 = 임계 산소공급량.
+이 지점보다 내려가면 supply-dependent! -> 공급이 불충분하므로 delivery에 따라 consumption이 결정!
+& dependent 구간에서는 Oxygen consumption이 줄어드니 Anaerobic metabolism이 활성화
++ (그래프를 읽을 때 x축 기준으로 오른쪽에서 왼쪽으로 읽으면 이해하기 쉽습니다)
+pf) 개개인마다 다르며 개개인에서도 아침, 저녁 등 다르다 -> 환경에 따라 변화
+오른쪽 그래프:
+- supply independent 구간-> O2 Extraction Ratio가 증가하면서 Compensation(보상)
+but, <-> supply dependent 구간-> O2 Extraction Ratio가 감소, 결국 VO2도 감소
+오른쪽 그래프:
+underlying disease가 있는 환자들은 critical DO2가 달라짐. 누군가에겐 별 문제가 없을 수 있지만 누군가에겐 생명을 위협하는 문제가 발생할 수 있음
+pf) 여러 기저 질환을 가질수록 그래프가 오른쪽으로 이동한다(crtitical DO2가 커짐) -> 즉 산소 공급이 조금만 덜 되어도 환자가 바로 안 좋아진다.
+문제 2
+산소소모량(VO2)과 산소공급량(DO2)의 관계에서 DO2가 critical 수준 이하로 떨어졌을 때
+예상되는 생리적
+반응은?
+A. 산소소모량이 유지되면서 조직 대사 효율이 증가한다.
+B. 산소소모량이 감소하고 무산소성 대사가 주를 이루게 된다.
+C. DO2가 감소하더라도 조직 대사는 산화적 인산화 상태를 유지한다.
+D. DO2 감소시, 보상적 산소추출률이 감소한다.
+E. 이산화탄소 생성은 감소하지만 젖산 축적은 일어나지 않는다.
+답 B
+- 결국 Cardiac Output이 중요한 역할을 한다.
+CO의 보존은 곧 세포대사의 보존
+CO이 잘 유지되면 shock이 reversible하게 바뀔 수 있다!
+- 충분히 심박출량이 유지되면 세포대사가 유지된다. CO는 HR와 SV으로 결정되는 것, SV는 preload와 cardiac function(contractility), afterload로 결정되는 것 다시 한번 강조하셨습니다. 23Pま
+<쇼크의 기본 혈역학적 생리>
+- BP는 cardiac output(심박출)과 systemic vascular resistance(혈관저항)에 영향을 받음.
+- cardiac output 23Pま25Pま26Pま
+: stroke volume 과 heart rate에 의해 조절됨. 이 두 요소는 서로 상호관련작용이 있음.(compensation)
+(ex) stroke volume감소 시, heart rate증가 / stroke volume 증가 시, heart rate 감소)= physiologic change
+-> 두 요소소가 보상한계를 넘어의 균형이 깨지면 cardiac output이 증가하거나 감소감소 --> 혈압에 영향을 미침 감소
+--> shock
+stroke volume
+: preload, afterload, myocardial contractility, rhythm이 영향 줌
+pf) 올해는 수업에서 preload는 장기로 들어오는 것, afterload는 나가는 것 정도의 개념으로 간단히 설명하시고 CO에 영향을 주는 4개의 요인들이 적절히 유지(maintenance)되며 CO를 조절하는게 핵심이라는 정도만 말씀하셨습니다! 밑에는 참고하시라고 지우진 않았습니다!
+< Cardiac output 에 영향을 미치는 5가지 factors 18Pま,기출ま,22ま, 23Pま >
+①Preload(전부하)
+: end diastolic pressure. diastole 마지막에 심실에 있는 혈액의 양.
+: vein으로부터 심장으로 들어오는 피의 양이라고 생각하면 쉽다. venous return.
+: hypervolemia, valve에의 문제로 regurgitation이 많이 있는 경우, heart failure 시에 증가.
+②Afterload(후부하)
+: 혈액이 나가는 것을 의미. (=vascular resistance의 증감에 영향을 받음)
+: 혈관지름, 혈관길이, 혈액의 점성에 의해 혈관 저항이 형성됨. ; 혈관 지름이 작을수록, 혈액의 점성이 클수록(찐득거릴수록) 저항이 커짐. 즉 vascular resistance에 영향을 줌.
+: 혈액을 심장이 뿜어 낼 때, LV에서 갖게 되는 저항.
+③Myocardial contractility : Heart의 자체적 원인 (힘) The Frank-Starling law
+④Rhythm : 충분한 filling time이 있어야 심장에 피가 참
+⑤Heart rate : heart rate가 50~100 beat/min 사이의 regular한 normal sinus rhythm을 유지를 해야 SV이 유지됌
+23) 정리: vascular resistance 증가하면 stroke volume 감소, preload 증가하면 stroke volume 증가, contractility 증가하면 stroke volume 증가
+①~④ : stroke volume에 영향을 주는 요인 4가지. 20Pま
+-혈압 저하는 심박출량을 결정하는 요소들의 저하에서 찾을 수 있으며
+-쇼크를 치료하는 전략도 일반적으로 저하된 요소들을 정상화하는 것에서 출발!!
+이 모든 것을 정상 범위 내로 유지하기 위해 노력하 끌어올려 유지하는 는 것이 중요하다Hemodynamic treatment의 개념!
+2. 쇼크의 종류 및 발현기전
+< 발현 기전에 따른 분류 >
+23Pま
+저혈량성 쇼크 (hypovolemic shock)
+-> 전쟁 때 총 맞거나 자동차 사고 등 제일 많이 보는 경우
+심장성 쇼크 (cardiogenic shock)
+-> 길에서 의식 잃고 쓰러진 경우(특히 집에서) MI나 stroke 의심
+폐쇄성 쇼크 (obstructive shock)
+-> perocardium심막에 물이 차 심장이 일 못하는 tamponade, artery폐동맥에 embolism 생겨 oxidation 못하는 경우, +마른 사람의 경우, 오목 가슴 가진 경우 tension pneumothorax에 high risk(교수님 입장판단)
+분포성 쇼크 (distributive shock) -> 염증이나 anaphylaxsis, neurogenic shock과 같은 경우
+- 발현 기전의 이해는 치료방향을 결정하는데 중요한 인자!!
+쇼크는 한가지 기전에 의해 일어날 수도 있지만, 여러 가지 원인이 combination 될 수도 있다!pf) 치료방법 = 원인의 제거 ex) 피가 부족하면 피를, volume이 부족하면 volume을 채워주는 것
++ shock은 single mechanism으로 발생하지 않는다 -> 여러 기전을 다 알고 환자를 진단할 수 있어야 한다.
+회복되지 않는다면, 초기 원인과 관계없이 심장성, 저혈량성, 또는 분포성 쇼크 기전이 동반될 수 있다
+① 저혈량성 쇼크 (hypovolemic shock) 25ま
+- 혈관 내 용적이 줄어들어 심박출량 및 혈압이 유지 x -> 조직으로의 혈류 및 산소 공급 원활하지 않음
+preload가 떨어짐
+- ex. hemorrhage, blood loss, dehydration state 등 -> volume restoration이 근본적 치료
+- volume restoration이 근본적 치료
+② 심장성 쇼크 (cardiogenic shock)
+심근수축력 감소에 따른 심박출량 저하로 발생
+- ex: coronary artery disease, MI, ischemic heart disease, HF, 스트레스성 cardiac myopathy, arrhythmic causes 등
+③ 폐쇄성 쇼크 (obstructive shock)
+직간접적으로 심장으로 들어가거나 나가는 혈류를 막아서 심박출량 저하로 발생한 쇼크
+ex. 긴장기흉(tension pneumothorax)
+심장눌림증(cardiac tamponade)
+폐혈전색전증(pul. thromboembolism)
+④ 분포성 쇼크 (distributive shock) 23Pま
+혈액 volume은 정상, but 전신 혈관 저항이 저하(혈관 확장 이완)되어) 혈압 및 조직, 장기로의 관류가 떨어짐
+일반적으로 cardiac output은 좋음(ex : ejection fraction 70퍼센트 등)다른 쇼크와의 차이점: 전신 혈관 저항이 낮아 오히려 심박출량이 유지되는 경우가 많음, 근데 혈압은 낮아!!
+다른 쇼크: 전신혈관저항이 높아지며 심박출량이 감소
+ex. 급성중증과민반응쇼크(anaphylactic shock), 신경성 쇼크(neurogenic shock), 패혈성 쇼크(septic shock)
+다른 쇼크와의 차이점: 전신 혈관 저항이 낮아 오히려 심박출량이 유지되는 경우가 많음, 근데 혈압은 낮아!!
+다른 쇼크: 전신혈관저항이 높아지며 심박출량이 감소
+3. 쇼크의 진단
+① 혈압
+혈압 -->은 관류를 반영(보장)하지 않는다. pf) 누가 재냐에 따라 다 다르기에 다른 요소들도 봐야한다
+저혈압이라도 심박출량이 유지되어 산소공급량이 조직 및 장기의 산소요구량을 충족할 수 있음
+혈압은 정상범위이나, 전신혈관저항이 증가 하여 조직 관류가 불충분하여 산소공급량이 불충분할 수 있음
+의식저하, 소변 감소, 반상피부 변화(피부의 축축함) 같은 증상도 종합적으로 확인
+결국 shock에서는 ABGA가 중요!-> lactate 확인!(metabolic acidosis)
+② laboratory test(주로 lactate)
+대사산혈증 (metabolic acidosis) 중에서도 특히, 젖산혈증 (lactic acidosis) 25Pま
+무산소대사의 증가를 의미한다
+critical DO2를 벗어나 anaerobic metabolism-> oxygen delivery 충분치 않아 젖산혈증이 생긴 것
+lactic acidosis가 생기면 그 환자는 쇼크 상태이고, 저관류 상태이고, 예후가 안 좋다고 판단 23Pま
+23Pま
+pf) 전신혈관저항이나 중심정맥 산소포화도는 일반적으로 직접 보기 힘들다
+③ 심초음파 진단 –: 최근에 같이 동반해서 하는 검사., 원인이 무엇인지 파악하기 위함.
+pf) 우리가 보는 것은 딱 봤을 때 tamponade가 있다 없다, 판막의 찢어짐 등 빠르게 심장을 평가하는 것
+- 심초음파 진단 표에 표시된 부분 읽으셨습니다. 23Pま
+26) 쇼크의 기전에 따라 심장이이 커지고 작아진다, 심인성 쇼크에서는 크기가 특징적으로 커진다는 정도 언급하셨습니다.
+일반적으로 쇼크가 있으면 진단을 위해 임상적인 증상 (혈압)을 검사해서 확인할 수 있지만, 더 자세히 분류하는 혈액 검사에서 metabolic/lactic acidosis가 있는지 확인해 보아야 하고, 원인을 찾기 위해서는 심초음파 검사가 필요하다.결국 Shock의 정확한 원인 진단을 위해선 초음파, 혈액 검사 등 다양한 검사결과를 총평가해야 한다
+4. 쇼크의 치료 23ま25ま26Pま
+쇼크에 대한 일반적인 반응: 보상 반응!!
+> 혈관 내 용적을 유지하기 위해 ADH의 분비, 레닌-안지오텐신-알도스테론계(RASAS)의 활성화와 항이뇨호르몬분비(ADH) 같은를 통한 혈관 내 용적을 유지하는 방어기전 작동
+> 부신에서 혈관수축을 유발하는도하는 호르몬 분비를 통해 -> 동맥 및 정맥의 긴장도를 높여 주요 장기들로의 혈류와 정맥 환류 증가
+- 불충분한 경우：추가 치료(intervention)가 필요한 상태가 됨
+- 수액 치료 – 23Pま23ま25ま26Pま Initial Treatment Strategy! 모든 쇼크 환자는 수액 치료를 우선으로 한다.
+- 등장성 수액 공급을 통한 혈관내 용적 증가로 전부하, 심박출량 증가-> tissue perfusion 유지
+정질 용액(crystalloid) :하트만 솔루션, normal saline, DW.., 일차적으로 사용
+- 교질 용액(colloid) : 혈액량 단시간에 올릴 때 사용
+pf) crystalloid와 colloid의 차이는 만졌을 때 물 같으면 crystalloid, 끈적이면 colloid!, 뭐가 더 좋은지는 논의가 계속 있지만 최근엔 crystalloid가 더 좋다고 해서 많이 쓴다.
+-* 프랑크 스탈링 곡선- preload가 증가하면 stroke volume이 증가된다.
+preload dependent zone :　preload를 계속 올리면 stroke volume이 계속 올라가는 zone
+preload independent zone : preload를 계속 올려도 stroke volume은 올라가지 않는 zone
+preload dependent zone에 해당되는 환자들의 경우에만 수액 치료에 반응한다.
+pf) 수액을 많이 줬을 때 혈압이 떨어진다면 심장이 뛸수축할 공간이 없는 것, 화장실 가고 싶어도 못가는 경우와 같다(방광이 다 차버려서 수축할 공간이 없기 때문) -> optimal preload가 중요!
++위 그래프에서 contractility 문제 시 inotropices(수축 촉진제)을 쓰는데 너무 볼륨 커지면 diuresis쓰라고 언급하셨습니다.
+위 검사 방법으로 수액 반응성 평가
+- Stroke Volume Variation, Pulse Pressure Variation - A Line, EKG 필요 요새는 다 자동으로 측정된다.
+- PLRT -> 다리 올려서 혈압 높아지면 volume이 부족한 것! -> 다리를 올렸을 때 혈압 그대로면 수액 그만줘도 된다! 다른 것을 해야한다!
+- variation이 10~15% -> 정상, 높으면 fluid 더 투여해야 함
+pf) PLRT(passive leg raise test)는 다리를 들어올려 다리에 있던 volume을 심장으로 보내 이 volume 이동이 혈압에 영향을 주는지 검사하는 것으로, 혈압이 오르지 않는다면 다리를 올리기 전부터 이미 충분한 혈압이 존재했다는 뜻. 즉, 수액공급 외의 처치가 필요하다.
+너무 많이 수액을 주게 되면, independent zone으로 가게 되어 수액을 충분히 공급해도 혈압이 안 올라가고, 폐부종(pulmonary edema)이 생김. 그렇기 때문에 수액 반응 평가 후에 수액 치료를 조정해야 한다. 중심 정맥압, 폐동맥쇄기압, 일회박출량변이, 맥압변이, 수동적 하지거상검사를 통해 혈압이 정상 쪽으로 오르지 않는다는 것을 확인하면 다른 치료를 시도해야 한다.
+preload dependent zone에서는 volume을 줘서 SV 증가시킬 수 있음, contractility가 떨어져 있을 때는 volume을 올리고 inotropics 등을 줘서 정상까지 올려야 함, volume이 너무 많은데 SV 적은 경우에는 이뇨제를 줘서 volume을 떨어뜨려 줘야 함.
+문제 3
+쇼크 환자에서 수액 공급의 1차적 목표는 무엇인가?
+A. 정맥혈 산소분압을 증가시키기 위함
+B. 말초혈관 저항을 감소시키기 위함
+C. 심장 후부하를 증가시키기 위함
+D. 순환 혈류량을 보존하고 조직 관류를 개선하기 위함.
+E. 동맥혈 CO2 농도를 낮추기 위함.
+답: D
+문제 4
+전부하(preload)와 심근 수축력의 관계에서,
+환자가 preload-dependent 상태에 있다는 것은 무엇을 시사하는가?
+A. 수축력은 전부하와 관계없이 일정하게 유지된다.
+B. 심근은 후부아에만 반응하고 전부하에 둔감하다.
+C. 체액 반응성이 낮아 추가 수액은 효과가 없다.
+D. 심장 기능이 전부하 증가에 따라 수축력을 증가시킬 수 있는 상태이다.
+E. Starling 곡선에서 평탄부(flat portion)에 해당하는 기능 상태이다.
+답.: D D
+- 승압제(vasopressor)
+–- 일정 수준 이상의 전신혈관저항 유지!
+- 수액 치료와 함께 수액을 줘도 효과가 없는 경우 승압제 사용을 권장함
+- m/c : Norepinephrine(m/c) –: 혈관의 알파α1 수용체, 심근의 베타β1 수용체에 작용
+-> 혈관수축과 심근수축력을 증가시킴(혈관수축의 알파가 강함)
+- Vasopressin –: Norepinephrine에 반응이 없는 경우
+- Epinephrine –: 부정맥(빈맥)을의 우려가 있어 1차 약제로는 사용하지 않음
+- HR 너무 올릴 수 있어서 주의 필요
+- 아주 critical 극단적인한 경우에 사용하기도 함사용함
+- Dopamine –: 효과 떨어지고, 부작용이 있어 잘 사용하지 않음
+* Dobutamine수축 촉진제 – : myocardial contractility 저하 시-> dobutamine(베타1) 사용
+- 적절한 전부하와 혈압 유지에도 조직 및 장기의 관류저하상태가 이어진다면 고려해봄하는 수축촉진제
+pf) 먼저 노르에피네프린 쓰고 반응 x -> 바소프레신, 이후 극단적일 때 에피네프린 쓴다!
+산소 소모량을 감소시켜줘야 함의 억제
+– 대사산 혈증을 보상하기 위한 호흡일(respiratory work) 증가는 산소 소모량을 증가시킴
+-> 이게 부담된다!이로 인해 공급량을 늘려도 효과가 잘 나타나지 않음
+-> 가장 효과적인 것은 환자를 재우고우고, 기관 내 삽관, 기계 환기, deep sedation을 통해 산소 소모량을 줄, 환자 안 좋을 시 기관내 삽관, 기계 환기, deep sedation이고, 발열, 자극 억제->발열, 자극, O2 consumption 감소시킴
+pf) 먼저 환자 오면 수액 달고 이노트로프 쓰고, 환자가 metabolic acidosis 빠져 호흡으로 compensation 시 산소를 너무 많이 쓰니 더 이상 산소를 못 줘 ventilation을 쓰는 것까지가 한 tract이다.
+- ① 저혈량성 쇼크 (hypovolemic shock) : 원인 찾기과와 치료가 가장 명료
+- 출혈: 수혈과 가장 먼저 수액 정주를 통해 저혈류 교정, 25ま-> 출혈 원인 교정
+- ② 심장성 쇼크 (cardiogenic shock)
+- 폐울혈이 많이 동반되므로 소량의 수액 조심스럽게 공급
+- 승압제, 수축촉진제 사용 (수축촉진제 사용은 심근의 산소소모량을 늘리는 효과가 있어 신중할 것)
+- 호기말 양압을 적용한 기계 환기
+- 필요시, 동맥내 풍선펌프(IABP)나 체외막산소공급(ECMO)와 같은 기계적 보고 권고
+pf) iIabpAB는 혈압을 인위적으로 만들어 주는 것, ECMO는 heart와 lung울 bypass하고 순환시키는 기계
+- ③ 폐쇄성 쇼크 (obstructive shock) 25ま
+- 폐쇄의 원인이 되는 원인 제거가 우선 23Pま -> 혈류 흐름을 회복하는 것이 중요 (우선) - 원인 제거가 우선 23Pま
+- 수액치료와 승압제/ 심장수축촉진제 사용
+- ④ 분포성 쇼크 (distributive shock)
+- 수액치치료 : 최우선 처치이나, 반응이 없다면 바로 항생제 고려
+치료시작 3시간 이내에 30mL/kg 이상의 등장성 결정질 용액(isotonic crystalloid) 정맥 투여
+교질 용액 투여하지 말 것 23Pま
+충분한 등장성 용액 투여 후, 알부민 투여 고려할 수 있음
+목표 평균 동맥압(MAP) : 65mmHg
+- distributive shock 중 가장 흔한 septic shock
+- 항생제 투여 : 쇼크septic shock 인지 후 1시간 이내 항생제 투여
+감염 여부 평가 후에도 감염 을 배제 못하는 경우, shock 인지 3시간 이내 항생제 사용 권장
+항상 culture하고 나서 투여할 것
+항상제는 가능한 한 짧게 유지하는 것을 권장
+- 원인 병소 제거
+pf) 항생제를 많이 썼다면 내성이 생겨 쓸 수 있는 약들이 줄어져 나중에 가면 결국 쓸 수 있는게 없어져서 많이 쓰는 게 좋지 않다.
+문제 5
+다음 중 저혈량성 쇼크의 주된 병태생리 기전은?
+A. 혈관 평활근의 자율신경 반응 저하 B. 말초혈관의 급격한 확장 C. 순환 혈류량의 절대적 감소
+D. 심박출량의 반사적 증가 E. 세포 내 독소에 의한 전신 염증 반응
+답: C
+문제 6
+다음 중 분포성 쇼크의 특징으로 가장 적절한 것은?
+A. 중심정맥압과 폐동맥압이 높다.
+B. 심장 기능은 저하되어 있고, 말초 저항은 증가한다.
+C. 순환 혈액량은 충분하나 말초혈관 확장으로 조직 관류가 저하된다.
+D. 폐포 내 산소분압이 급격히 감소한다.
+E. 쇼크 초기에 피부가 창백하고 식은땀이 난다.
+답: C
+문제 7
+다음 중 폐색성 쇼크(obstructive shock)의 가능성이 가장 높은 임상 상황은?
+A. 위장관 출혈로 인한 저혈압 B. 폐색전증 후 급성 호흡곤란 및 저산소증 C. 심부전으로 인한 폐부종
+D. 심근 경색 후의 빈맥과 저관류 E. 중증 패혈증으로 인한 발열 및 저혈압
+답: B
+5. 산소요법
+< 대기에서 세포까지 산소분압 변화 >
+산소의 높은 반응성으로 인한 손상을 피하기 위해 세포나 조직 수준 산소분압은 낮게 유지됨.
+- 대기 중 O2는 160mmHg 정도. alveolus에선 100mmhg, 동맥혈에선 95mmhg, cellular level에서는 5 이하로 떨어짐. (고농도 산소는 조직독성이 있기 때문)
+-> 공기가 폐포의 압력만큼 공기를 머금던 동맥이 조직에 산소를 공급하며 폐포와 산소분압차 발생
+-= 폐포와 동맥혈의 산소 분압차(Da-AO2)는 5-1~0mmHg가 정상적. 호흡 관리에서 중요
+-폐포-동맥혈 산소분압차는 정상적으로 5-~10
+-나이가 들수록 증가되기 때문에, 나이를 고려해 예상 (A-a)DO2를 계산
+-나이 1세 증가 시마다 0.2 정도 증가한다고 계산하여 (A-a)DO2 값이 정상인지 확인해야 함.
+-나이가 들면 차이가 커짐 -> 정상이니까 주의하기!
+-나중에 hypoxemia, hypoxia가 발생했을 때 원인을 감별하는데 중요한 역할을 함
+문제 8
+정상 성인의 폐포-동맥 산소분압차에 대한 기술로 가장 적절한 것은
+A. 2-6mmHg이며 연령과 무관하다.
+B. 3-8mmHg이며 폐활량에 따라 달라진다.
+C. 5-10mmHg이며 연령 증가에 따라 다소 증가할 수 있다.
+D. 10-15mmHg이며 고산지대에서는 감소한다.
+E. 15-20mmHg이며 환기 과소 시 감소한다.
+답: C
+< 산소 전달 >
+- 산소는 물에 잘 녹지 않아 인체 조직 및 체액에 녹아
+있는 산소의 양은 매우 제한적
+- 혈액을 통해 산소를 대량으로 운반하기 위해서는 산소와
+결합하는 헤모글로빈 존재가 필수 25Pま
+oxygen-hemoglobin dissociation curve 23Pま25Pま26Pま
+결국은 조직에 와서 Hb와 산소가 떨어져야만 산소 전달이 가능함
+곡선이 오른쪽으로 이동 -> 산소의 affinity 감소, 조직 내로 산소 전달이 증가
+- 곡선이 왼쪽으로 이동 -> 산소의 affinity 증가, 조직으로 산소 전달이 감소/ 25p) 왼쪽으로 가면 좋지 않음
+왼쪽 이동 caused by
+: 왼쪽에서는 High pH, Low temperature, Low 2,3-BPG, Fetal Hb, Methemoglobinemia, Carboxyhemoglobinemia
+pf) 오른쪽에서는 Low pH(acidosis), Increased CoO22, High temperature 읽으시며 산소 affinity가 감소함을 언급하셨습니다. -> 결국 우리는 환자들에게 right shift를 만들어줘야 산소 전달을 잘할 수 있다.
+Bohr Effect:
+조직의 대사량이 증가하여 산소 소모가 많아지고, 이산화탄소 생성이 늘면서 조직 내 pH가 낮아지면,
+헤모글로빈의 산소 친화도가 더욱 낮아져 더 많은 산소가 유리되는 효과(right shift)
+문제 9
+산소해리곡선이 오른쪽으로 이동하는 조건으로 옳은 것은?
+A. pH 증가 B. CO2 감소 C. 체온 감소 D. 2,3-DPG 증가 E. 폐포 산소분압 상승
+답: D
+문제 10
+산소해리곡선의 변위에 대한 설명 중, Bohr 효과에 해당하는 것은?
+A. 고산 환경에서 EPO 증가에 의한 헤마토크릿 상승
+B. pH 감소와 CO2 증가로 인한 산소 해리곡선 우측 이동
+C. CO 결합으로 인한 곡선의 왼쪽 이동
+D. 체온 상승으로 인한 해리곡선의 수직 확장
+E. 2,3-DPG 감소로 인한 조직 산소방출 증가
+답: B
+< 저산소증 및 저산소혈증>
+- 저산소증(hypoxia) : 조직에 산소가 부족한 경우, 측정이 어렵다
+- 저산혈증 (hypoxemia) : 동맥혈 내 산소가 적게 포함된 경우
+측정이 쉬워 임상적 용어로 더 많이 사용
+PaO2 60mmHg 이하, or SaO2 90% 이하(산소투여 안한 room air에서)
+pf) 둘의 개념을 구분해야한다고 하시며 위 표 내용 간단히 언급하셨습니다.
+A-a gradient(=DA-aO2 =폐포-동맥산소분압차)
+-정상 : hypoventilation
+-증가 : V/Q mismatch, shunt, diffusion impairment
+-Normal A-a gradient -> Low inspired PO2(ex: 고산지대 올라갔을 때), Hypoventilation(increased Pa CO2)(ex: 비만)
+-PaCO2가 증가해 있으면 숨을 더 강하게 쉬어보라고 함, PaCO2가 정상이 되면 고산지대라는 판단을
+하고 산소를 공급할 수 있음
+-Abnormal A-a gradient -> 100% O2를 주고 반응 확인-> 반응하면 low O2 주고 반응 확인(올라가냐 여부,
+50이상 증가하냐 안하냐 여부를 봐 가지고 진단을 하면 됌)
+A-a gradient가 중요하다!
+문제 11
+다음 중 저산소혈증의 진단에 직접적으로 사용되는 지표는?
+A. 동맥혈 pH B. 중심정맥 산소포화도 C. 폐포-동맥 산소분압차(D(A-a)O2)
+D. 동정맥 산소분압차(A-V O2 difference) E. 폐활량
+답: C
+< 산소공급장치 >
+-High, Low flow device 구분은 줄 수 있는 flow 양에 따라 구분 가능함
+-Reservoir mask, HFNC: FiO2 100% 가능
+-Venturi mask: FiO2 60% 가능
+pf) flow rate가 더 중요하다 제일 편한게 1-6 정도
+1)① 저유량 코삽입관 (nasal cannula)
+- 5L/min 이상 투여 시 불편감만 증가, 보통 3~4로 유지
+- FiO2는 max. 40(%)
+2)② 단순안면마스크 (simple face mask)
+- 5L/min 이상 투여 필요, : 5L 이하로 주면 마스크에 환기 안된 CO2가 고임, 숨을 쉴 때 이산화탄소를 다시 들이마심있어 코 삽입관에 비해 투여 요구량↑
+3)③ 안면 텐트
+- 안면부 쪽으로 넓게 열려 있어서 불편감 현저히 적다
+- 최대 40% 정도까지 흡입산소분압 유지
+4)④ 저장기 마스크 (reservoir mask)
+- 저장기(reservoir bag)가 충분히 부풀어 오른 상태에서 사용
+- 부분재호흡과 비재호흡 마스크
+5)⑤ Venturi mask
+- 좁아진 곳을 지날 때 유속이 빨라지며 압력이 감소하는 벤튜리 밸브를 통해 산소 공급
+- (lamina flow를 이루어) 산소와 대기를 혼합하여 일정한 흡입산소분율 제공
+- 호흡양상에 따른 흡입산소분율 변화가 적다(내가 들어갈 수 있는 양을 사전에 세팅함)
+- 최대 50-60% 흡입산소분율(요즘엔 분율별로 어댑터가 있다)
+6)
+⑥ High flow nasal cannula
+- 환자의 불편감을 줄이기 위해 가습 및 체온에 맞게 가온된 흡입가스를 고유량에 적합하도록 디자인
+- 코삽입관을 통해 40L/min 이상의 유량으로 제공할 수 있음-> High Flow, 가온 가습, FiO2 정확히 조정 가능
+- 중환자실이나 회복실에서 많이 사용하고 있음
+pf) 꼭 한 번 자신이 직접 해봤으면 좋겠다. 불편한 점을 잘 알아야 설명해줄 수 있다.
+< 산소독성 및 적절한 투여 목표 >
+- 산소 자체보다는 대사된 후 발생한 반응성 산소대사산물(ROS)이 위험
+- 산소 중 많게는 5% 정도까지 변화
+1. 세포막 및 단백질, DNA 손상
+내인성 항산화물질에 의해 억제 가능
+2. 감염 등으로 인한 체내 염증 반응에서 중요한 역할
+미생물 파괴 vs. 인체 조직 및 세포 파괴
+pf)40%-60% 정도 산소를 보통 쓰며 득이 없으면 고농도로 쓰면 안된다.
+-100% 산소 장시간 투여(24시간 이상, high(0.5이상)
+-폐섬유화(pulmonary fibrosis) 같은 조직 손상 위험이 있음
+산소 투여 가이드라인 낸 학회들에 따라 치료역치가 다름
+치료역치 : 언제 치료를 시작할까?
+SaO2<90 : 90퍼센트까지는 치료 안한다. 90퍼센트 이상은 교정하려고 하지 않고 지켜보는 것
+(산소의 나쁜 폐단을 받기 때문)
+치료 target을 어디까지로 할거냐? 질환에 따라 다름
+치료 목표 상한선까지 산소 치료 방법이 무제한적 산소 투여보다 안전 25Pま
+- Carbon Monoxide poisoning, pneumothorax, cluster headache – 100%
+- General Case – 96%
+일반적으로, 96%가 상한선
+- acute MI or stroke – 93%
+- COPD or obesity –induced hypoventilation, neuro muscular dz,
+sleep apnea, sedation with drugs – 88-92% 26Pま
+pf) 위 내용 언급하시며 특히 COPD환자의 경우 신체가 이미 저산소 환경에 적응해 있어 일 때 수치인, 굳이 부작용을 감수하거 더 끌어올리지 않고, 원래라면 상당히 낮은 수치인 92% 언급하셨습니다. 까지만 맞춰놓는다.
+26) 질환별 숫자에 집중하기보다 환자의 상황에 따라 치료역치가 general case(96%)와 다르다는 점을 인지하시면 될 것 같습니다.
+문제 12
+다음 중 고농도 산소가 필요한 응급상황에서 가장 적절한 산소공급 기구는?
+A. 비강 캐뉼라 B. 벤츄리 마스크 C. 단순 안면 마스크
+D. 부분 재호흡 마스크 E. 비재호흡 마스크(NRB)
+답 E
+문제 13
+다음 중 산소치료 중 산소독성의 위험이 가장 높아지는 조건은?
+A. 낮은 FiO2와 단시간 노출
+B. FiO2 0.4 이하에서 간헐적 투여
+C. FiO2 0.6 이상으로 24시간 이상 유지
+D. FiO2 0.21에서의 지속 치료
+E. 비강 캐뉼라 사용 시의 산소 누출
+답 C
+6. 기계환기 Mechanical Ventilation
+해당 부분부터는 시간이 없어 살짝 언급하거나 거의 다 넘어가셨습니다. 넘어가신 부분은 회색 처리 해놓았으니 학습에 참고하시길 바랍니다.
+< 기본적인 기계환기 양식 >
+통제변수에 따른 분류
+Volume and Pressure
+의사가 환자에게 전달하려는 것이 공기의 양인지, 압력인지에 따라 결정.
+volume-controlled
+· flow, volume은 정해져있음. setting 값이 flow
+· 정해진 flow를 줘가지고 flow를 촥 올려서 volume까지만 딱 올려줌.
+· airway pressure은 환자 상태에 따라 높을수도/낮을수도 있음
+pressure-controlled
+·압력에 따라 flow, tidal volume 변함
+·pressure을 세팅하고 얼마 기간동안 넣어달라고 하면 그 기간동안 쭉 넣어줌. setting 값이 Pressure
+·thoracic cage에 원래 압력이 많이 걸리는 환자 : 다른 환자와 다른 양상 보임
+-일정한 Volume을 줄 때 압력의 피크값 : Ppeak
+-피크를 찍고 내려온 값: Pplat
+-지속적으로 밑에서 받쳐주는 호기 말 압력: PEEP
+-Pplat-PEEP: Driving Pressure, 호흡기 탄성 반동을 극복해 용적을 제공하는데 필요했던 압력
+위상 변수(phase variable)
+Trigger- 호흡은 어떻게 시작되는지
+Limit- 흡기 동안 무엇을 조절하고 있는지(volume, pressure)
+Cycle- 언제 호기로 넘어가는지
+Trigger: 호흡은 어떻게 시작되는지!
+machine-triggered: 호흡노력과 상관 없이 기계가 정해진 시간 간격에 따라 구동
+patient-triggered: 환자의 호흡노력을 기계환기가 인지하여 이와 동기화해서 구동
+patient triggered- pressure trigger/ flow trigger로 구분 가능
+환자 호흡에 따른 pressure나 flow 변화에 따라 기계가 보조
+Limit: 흡기 동안 무엇을 조절하고 있는지
+volume-controlled: 기류 제한
+pressure-controlled: 압력 제한
+Cycle: 언제 호기로 넘어가는지
+volume-cycled: volume controlled ventilation
+time-cycled: pressure controlled ventilation
+flow-cycled: pressure support ventilation (흡기 기류가 최대 흡기 기류 속도의 일정 %로 떨어지면
+흡기가 종료되고 호기 시작)
+25p) 너무 세부적인 이야기고 이런 것들이 있습니다
+2. 환자의 상호작용에 따른 분류 23ま
+-control mandatory ventilation : 의지와 상관없이 계속 주는것
+-assist control mandatory ventilation : 환자가 뭔가를 하게 되면 도와줘라
+-intermittent mandatory ventilation : 간헐적으로
+-synchronized intermittent mandatory ventilation : 환자의 호흡에 맞춰서
+-pressure controlled ventilation
+-pressure support ventilation : 환자가 호흡을 하면 support 해줘라
+-CPAP : 계속 양압을 유지시켜주는 것, 수면 무호흡증 있는 환자에게 제공
+pf) 각 용어들 개념 간단히 설명하셨습니다.
+22ま23ま
+25검) 25년도에 둘을 명확히 구별하는 방법은 말씀해주신 적이 없지만, 2년간의 야마에선 pressure assist와 pressure support 그래프를 구별하는 문제가 나왔습니다.
+Volume Control에선 볼륨이 고정, Pressure가 높아지고 낮아지고 함.
+Pressure Control에선 압력이 고정, 환자의 상태에 따라 Tidal Volume이 달라질 수 있다.
+3. synchronized vs. non-synchronized
+SIMV: 환자의 호흡에 따라 일정한 간격으로 호흡 보조(일부만 도움)
+25p) 읽어보라 하고 넘어가셨습니다.
+4. pressure support
+25검) pressure support는 환자가 호흡을 할 때마다 계속 짜주는 것(지지해주는 것)
+문제 14
+기계환기 중 Pplat-PEEP 값은 어떤 생리적 의미를 갖는가?
+A. 호기 말 폐압을 반영하며 기도 저항과 무관하다.
+B. 흡기 중 저항을 극복하고 폐를 팽창시키는데 필요한 순압력을 의미한다.
+C. 기계환기의 주기 길이에 따라 자동 조절되는 값이다.
+D. 설정된 호흡수에 비례하여 선형적으로 증가한다.
+E. 순환혈류 저항을 측정하는 지표로 활용된다.
+문제 15
+다음 중 기계환기의 모드 분류에 대한 설명으로 가장 적절한 것은?
+A. Volume cycled ventilation은 압력 기반으로 종료된다.
+B. Time cycled ventilation은 호기 유속 기준으로 종료된다.
+C. Flow cycled ventilation은 유량 변화에 따라 흡기가 종료된다.
+D. Pressure controlled ventilation은 항상 자발 호흡이 필요하다.
+E. Volume controlled ventilation은 시간 종료를 기반으로 작동한다.
+문제 16
+Pressure Support Ventilation에서 흡기 종료 시점은 어떤 생리적 조건에 의해 결정되는가?
+A. 흡기 시간이 사전에 설정된 값에 도달할 때
+B. 설정된 최고 기도압에 도달했을 때
+C. 기류가 최대 유랑의 특정 비율 이하로 감소할 때
+D. 기계가 설정된 환기주기에 맞추어 강제 종료할 때
+E. 총 흡기압력이 흡기 저항을 초과할 때
+문제 17
+다음 중 환자-기계 상호작용에 따른 인공호흡기의 분류로 옳은 것은
+A. Non-synchronized 모드는 흡기 개시를 환자가 조절한다.
+B. Synchronized 모드는 환자의 자발 호흡 패턴을 인식하지 못한다.
+C. Synchronized 모드는 기계 주기와 환자의 흡기 노력을 일치시킨다.
+D. Synchronized 모드는 오직 압력 주기만을 인식한다.
+E. Non-synchronized 모드는 환자의 자발 호흡이 필요한 상태에서 사용된다.
+답: B C C C
+<흡입마취>
+1. 흡입마취제의 특징
+- 의식소실이 빠르고 투여와 제거가 쉽다. 호기말농도로 마취 심도를 조절할 수 있다.
+- 기전은 명확하지 않다. Meyer-Overton 이론은 지질(오일) 용해도가 클수록 역가가 크다고 설명한다. GABA와 glycine 수용체를 항진하고, NMDA(N2O, xenon), 니코틴, 글루탐산 수용체를 억제한다.
+2. 물리적 성질과 CO2 흡수제
+- N2O는 통 안에서 액체로 있어 압력으로 남은 양을 알 수 없고 무게로 잰다.
+- desflurane은 비등점이 실온에 가까워 가온하고 가압하는 특수 기화기를 쓴다. 대사율은 0.02%로 가장 낮다.
+- CO2 흡수제는 soda lime을 쓴다. 건조하면 마취제를 흡수하고 일산화탄소(CO)가 생긴다.
+3. 최소폐포농도(minimum alveolar concentration, MAC)
+- 1기압에서 피부절개를 할 때 50%의 환자가 움직이지 않는 폐포농도다. 1.2~1.3 MAC이면 95%가 움직이지 않는다.
+- MAC이 작을수록 역가가 크다. N2O 105 > desflurane 6.6 > sevoflurane 1.8 > enflurane > isoflurane > halothane 0.75.
+- MAC-BAR 1.5~1.7 > MAC-intubation 1.3 > MAC 1.0 > MAC-awake 0.3~0.5 26Pま.
+- MAC을 높이는 것: 젊은 나이, 고체온, 고나트륨혈증, 중추신경 자극제, 만성 알코올 섭취.
+- MAC을 낮추는 것: 고령, 저체온, 저혈압, PaCO2 95 mmHg 초과, PaO2 40 mmHg 미만, 고칼슘혈증, 저나트륨혈증, 빈혈(Hb 10 미만), 임신, 아편유사제와 barbiturate, 급성 알코올 섭취.
+4. 섭취와 분포
+- 혈액/가스 분배계수가 낮을수록 유도와 각성이 빠르다. desflurane 0.42로 가장 낮다.
+- 심박출량이 늘면 혈액으로 많이 녹아 들어가 폐포농도가 천천히 오르고 유도가 느려진다. 용해도가 낮은 약은 영향을 적게 받는다.
+- 혈관이 풍부한 조직(VRG: 뇌, 심장, 간, 콩팥) → 근육 → 지방 순으로 포화된다.
+- 흡입농도를 빨리 올리는 조건: 신선가스 유량 증가, 호흡회로 용적 감소, 회로에 녹는 양 감소. 재호흡한 호기가스에 희석되면 설정값보다 흡입농도가 낮아진다.
+- 환기를 늘리면 폐포농도가 빨리 오른다. 용해도가 높은 약에서 차이가 크다.
+- 농도효과(concentration effect)는 농축효과와 유입 증가 효과로 이루어진다. 이차가스효과(second gas effect)는 N2O가 많이 흡수되면서 함께 쓴 가스의 폐포농도를 높이는 것이다.
+5. 약제별 특징
+- 지금 쓰는 약은 desflurane과 sevoflurane이다.
+- N2O: 중단하고 5~10분 동안 확산저산소증(diffusion hypoxia)이 생길 수 있어 100% 산소를 준다. 닫힌 공기 공간을 넓히므로 기흉, 장폐색, 공기색전증, 고막성형술에서 금기다. 커프를 팽창시킨다. 비타민 B12를 산화해 methionine synthetase를 억제하고 거대적혈모구빈혈을 일으킬 수 있다. 임신 초기에는 피한다.
+- sevoflurane: 냄새가 좋고 기도를 자극하지 않아 소아의 흡입 유도에 쓴다. 건조한 흡수제, 고온, 고농도, 장시간 저유량 마취에서 compound A가 생긴다 26Pま.
+- desflurane: 유도와 각성이 가장 빠르지만 기도를 자극해 흡입 유도에 쓰지 않는다. 건조한 흡수제에서 CO가 가장 많이 생긴다. 온실효과 때문에 유럽에서 퇴출되고 있다.
+- xenon: 비싸다. NMDA 수용체를 억제하고 혈역학이 안정적이다.
+6. 장기에 미치는 영향
+- 심혈관: 전신혈관저항 감소, QT 연장. isoflurane은 관상동맥 도류(coronary steal) 가능성.
+- 호흡: 빠르고 얕은 호흡, PaCO2 상승, 기관지 확장(desflurane은 예외), 섬모 기능 감소로 가습이 필요하다.
+- 뇌: 뇌혈관을 확장하고 뇌산소대사율(CMRO2)을 낮춘다. 1 MAC을 넘으면 뇌혈류가 늘어난다. N2O는 뇌산소대사율을 높인다.
+- 간: 대사율은 halothane 20% > isoflurane 0.2% > desflurane 0.02%. halothane 간염.
+- 근육: 신경근차단제의 작용을 강하게 한다(desflurane이 뚜렷하다). N2O를 뺀 모든 휘발성 마취제가 악성고열증을 일으킬 수 있다.
