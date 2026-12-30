@@ -1,7 +1,97 @@
-07. 자기공명영상(MRI)
-MRI는 수소 양성자와 라디오파를 이용한다. 자석은 1.5T와 3T이고 RF 코일, gradient 코일, surface 코일을 쓴다. 양성자는 자기장 안에서 Larmor 주파수로 세차운동을 한다. T1은 종축 신호의 회복, T2는 횡축 신호의 감소이다.
-T1 신호는 지방, 백질, 회색질, 뇌척수액 순서로 밝고 T2는 뇌척수액, 회색질, 백질 순서이다. T1 고신호는 지방, 아급성 출혈, 단백질이 많은 액체, gadolinium이다. T2 저신호는 근육, 섬유조직, hemosiderin, flow void, 피질골, 공기, 석회화이다.
-확산강조영상은 급성 뇌경색에 쓰고, 기능영상에는 diffusion, perfusion, BOLD, MRS가 있다. 장점은 연부조직 대조도와 방사선이 없는 것이고, 단점은 금속, 소음, 폐소공포증, 긴 시간과 비용이다.
+07. MRI
+<목차> 1. 자기공명영상진단(MRI) 2. MR machine 3. MRI의 기본 물리학 4. T1WI, T2WI, CET1WI 5. MRI의 장단점
+1. 자기공명영상진단 (MRI)
+학습목표: MRI에서 T1과 T2강조영상을 구분한다. T1과 T2강조영상에서 각 조직의 신호강도를 설명한다.
+(1) 영상의학 ; 방사선을 다루는 학문
+- 영상의학에서 다루는 방사선의 종류 3가지: X선 : Radiography, Fluoroscopy(투시), CT / 초음파 : Ultrasonography / 라디오파 (Radiofrequency) : MRI
+- MRI에서 사용하는 라디오파(radiofrequency) = 방송·통신에서 사용하는 AM/FM 라디오파와 동일
+- 방사선 종양학 (방사선 치료) – 고에너지 방사선으로 암 등 치료 / 핵의학 – 방사선 의약품을 체내 투여 후 방출되는 방사선 이용 (진단·치료). 영상의학·핵의학·방사선종양학은 뿌리가 같은 분야
+- 영상의학 : 방사선을 인체조직과 반응시켜서 나오는 신호들을 이용해서 의료 영상을 만드는 학문. 주로 형태, 해부학적인 정보/ 일부 분자, 생물학적 정보를 얻고 평가하고 해석함. 조직학적 진단을 내리지는 않음. (조직학적 진단은 병리과에서)
+(2) MRI 역사
+- Paul Lauterbur: 1973년 Magnetic Resonance Imaging (MRI)를 공동 발명, 2003년 노벨상 생리의학상 수상. First human scan by MRI (1977) – 흉부 axial 축상 영상
+2. MR machine
+- 갠트리: 원통 모양의 scanner. 안에 여러 개의 코일로 이루어진 거대한 자석이 있음 (전자석). 직경 약 60~70cm. 강력한 자기장을 만들기 위해 코일을 많이 감아놓기 때문에 갠트리가 좁고 긺.
+- CT scanner와의 차이점: scanner(원통)의 길이가 MRI가 더 긺(약 1m40cm~1m80cm). MRI는 scanner 자체가 하나의 거대한 자석으로 이 안에 들어간 상태에서 검사, CT는 기계가 쭉 통과하면서 영상이 얻어짐.
+- 폐소공포증 환자나 예민한 환자들이 많이 힘들어함. 소음이 심함 (코일 전류 초당 수천 번 on/off → 코일 진동 → 큰 소음 발생). 검사시간이 길다 (30분 ~ 1시간 이상)
+(1) Superconducting magnet (초전도 자석)
+- 전자석 : 코일을 감아서 전류를 공급했을 때 자성을 띠는 자석(인공적), 자연계 존재하는 자석보다 자기장의 세기가 훨씬 강함
+- 초전도 전자석 : 코일 온도를 영하 269도(절대온도 근처)로 낮추면 전기 저항이 0이 됨 → 액체 헬륨으로 극저온 상태를 만들어서 전자석의 자력을 극대화한 것
+- 자기장의 세기가 클수록 영상이 정확하고 해상도가 높음. 단위 Tesla(T), 1 Tesla = 10,000 gauss (G). 지구 자기장 = 0.3 ~ 0.7G. MRI는 1.5T & 3.0T를 사용함 (일부는 7T까지도 사용)
+(2) Coils: 여러 coil이 MRI 본체 내 층층이 위치함
+① RF coil : RF pulse 생산(MRI 신호 생성) ② Gradient coil : 위치정보 제공 ③ Surface coil (receiver coil) ; MRI만 있는 코일로, 검사 부위에 직접 붙여서 신호를 받음. 부위마다 형태가 다르다. (무릎용, 머리용, 바디용 등)
+3. MRI의 기본 물리학 = MRI 영상획득의 원리 21ま22ま23ま
+pf) MRI의 기본 물리학은 양자역학의 영역을 다루는데 기본적인 개념만 간단하게 이해하면 충분합니다.
+(1) 영상의 소스 = 수소 원자핵 26Pま
+- 인체의 약 60~70%는 물(H₂O)로 구성. 물 한 분자 = 2개의 수소 원자 → 인체에 수소가 매우 많음
+- MRI는 수소원자핵의 물리화학적 성질을 이용하여 영상을 얻는 기법 21ま22ま23ま25ま
+- 수소 = 핵(양성자 1개) + 전자 1개. ★★수소원자핵 = 양성자(proton) 25ま ; 수소는 중성자가 없어 수소의 핵은 곧 proton
+- 양성자의 성질: 수소 원자핵, 즉 양성자도 축을 가지고 돌고 있다. (+)전하를 가진 입자가 회전하면 자기장이 생기고 자성(Magnetism)을 갖게 된다. => Magnetic moment (자기모멘트) : 자기장의 세기와 방향을 나타내는 vector량. 수소 원자핵 = 인체 내의 하나의 자석
+(2) 외부 자장(MR magnet)의 영향 25Pま : MRI 기기 (외부자기장)에 들어가면 2가지 변화가 일어남.
+① 원자핵이 외부 자장과 순방향 (parallel) 혹은 역방향 (anti-parallel)으로 정렬됨. 26Pま ② 원자핵이 세차운동을 하게 됨. 25Pま
+- 수소 원자핵은 평소 random한 방향으로 돌고 있다가 MRI 기기에 들어가면 외부 자장 방향으로 정렬됨. 이 상태를 종축 자기화(Longitudinal magnetization, Z축)라고 함
+- 세차운동 (Precession) : 팽이가 속도가 줄어들 때 회전축이 이동하며 도는 운동
+- 세차주파수(Larmor frequency) : 세차운동시 갖게되는 특정 주파수. 외부 자장, 즉 MR scanner의 세기 (Tesla)에 비례한다. 라디오파를 쏠 때 세차주파수에 맞춤 = 공명주파수: 핵을 흥분시켜 돌게 만들 수 있는 주파수
+- 종축 자기화는 외부 자장과 같은 방향이기 때문에 수소 원자핵의 자력을 측정하기 어려움 → 횡축 자기화 (Transverse magnetization)로 방향을 바꾸면 측정 가능
+검안) 순방향과 역방향 둘다를 일컬어 같은 방향이라고 표현하셨습니다.
+pf) 비유: 강으로 물을 빼면 물의 양이 얼마나 있는지 알 수 없지만, 양동이로 빼면 양을 알 수 있는 원리
+(3) MRI 기전
+① 자기공명 (Magnetic Resonance) = Excitation (흥분) : 수소 원자핵에서 나오는 신호를 잴 수 있게 밖으로 방향을 바꾸어주는 과정
+- 종축으로 정렬된 수소원자핵에 공명 주파수(90˚ RF pulse)를 주면 90˚로 횡축 방향으로 꺾임 → 이 과정을 ‘excitation(흥분) 혹은 자기공명되었다’고 함. pf) 벡터 각도 조절 가능 (90°, 180° 등)
+② 이완 (relaxation): 공명주파수를 끊어버리면 수소 핵은 원래 정렬 상태로 돌아가게 된다. 이완 과정에서 에너지(신호) 방출 → 이 신호를 수학적 연산(Fourier Transform)을 통해 이미지로 만드는 것이 MRI
+- 조직과 장기마다 수소 핵이 원래대로 돌아가는 속도가 다르기 때문에 이 특성을 이용해서 MRI의 image를 얻는다.
+③ 이완의 종류
+- T2 relaxation : 횡축자기화(Y)가 감소하는 것. 시간이 지날수록 signal이 감소 / T1 relaxation : 종축자기화(Z)가 회복되는 것. 시간이 지날수록 signal이 커짐
+- 21년 학습부) T2 relaxation – 횡축자기화의 signal이 37%까지 떨어지는데 걸리는 시간 (먼저 일어남), T1 relaxation – 종축자기화가 63%까지 회복하는데 걸리는 시간
+- 각 조직마다 T1과 T2의 이완 시간이 다르다 > 특정 시간에 신호를 재면 조직마다 신호의 강도가 다르다! 이 차이(신호강도의 차이)를 이용해 영상을 만든다. T1 이완 속도: fat > brain tissue > water(CSF)
+- T1 relaxation 그래프 : fat이 가장 빨리 이완 → 제일 강한 신호 → 가장 하얗게 나옴. T2 relaxation 그래프 : 이완 속도가 가장 느린 water(CSF) → 가장 강한 신호
+▶ 물(water) : 이완 시간 길다 → T1에서는 신호강도 낮아 어두움 / T2에서는 신호강도 높아 가장 밝음
+4. T1WI, T2WI, CET1WI
+1) T1, T2 강조 영상 원리: 특정 시간(신호 차이가 가장 큰 지점)에 신호를 측정 → 조직 간 대조를 극대화
+- T1-weighted image(T1WI) : T1 이완 시간이 다른 것을 극대화해서 나타낸 image. 신호강도 ∝ 조직 내 수소 원자핵의 T1 이완 속도
+- T2-weighted image(T2WI) : T2 이완 시간이 다른 것을 극대화해서 나타낸 image. 신호강도 ∝ 조직 내 수소 원자핵의 T2 이완 시간
+(2) ★★T1WI / T2WI 구분 26Pま19ま22ま25ま - 주로 Body Fluid의 색을 보고 구분
+① PACS(의료영상정보시스템)상에 technique, TR/TE 표기되어 있음 ② White matter/Gray matter ③ Fluid의 신호 강도(CSF, GB, bladder, joint fluid) 26Pま ; Fluid가 있는 곳을 가장 먼저 보고, 그곳이 어둡게(low signal) 나온다면 T1WI, 하얗게(high signal) 나온다면 T2WI
+▶ 뇌 MRI 22ま : 뇌실의 CSF가 까맣게 보이면 T1, 하얗게 보이면 T2. T1의 신호강도: fat > white matter > gray matter > CSF. T2의 신호강도: CSF > gray matter > white matter
+▶ 척추 MRI : spine의 CSF가 Low signal이면 T1, high signal이면 T2 / 복부 MRI : GB(담낭) 안의 담즙이 까맣게 보이면 T1, 하얗게 보이면 T2 / 골반 MRI: 방광 안쪽 urine이 하얀 것이 T2
+- T2는 TR, TE값 모두 크다. T1은 TR, TE 모두 작다.
+(3) ★<Contrast enhanced T1WI, CE T1WI (조영증강)> 21Pま 22Pま 23Pま
+- CT의 조영제: 아이오딘 제제, 원자번호가 큰 물질로 정맥 내 주입하면 엑스레이가 투과를 못해서 감쇄가 많이 되고 하얗게 보임. (High Attenuation)
+- MRI에서는 기본적으로 연부조직이 잘 보이지만 더 많은 정보를 얻기 위해 조영증강하기도 함. CT, MRI에서 조영증강 원리는 다르지만 효과(혈관, 혈관성 조직을 관찰하기 용이)는 비슷하다.
+- MRI 조영제 : Gadolinium (가돌리늄) – 희토류. Paramagnetic agent (상자성체) : 자연계에서 자력 없음 → MR scanner(외부 자장)에 들어가면 자석 성질 띰
+- T1 & T2 relaxation time을 짧게 해준다. → T1WI에서 신호강도가 증강, T2WI에서는 감소 => 조영제를 투여하면 T1에서 high signal로 보인다. 26Pま (Gadolinium을 10-15cc 주사)
+- blood flow, interstitial fluid에서 작용한다. 혈관성 조직, 염증, 종양 등 진단에 도움. BBB(Blood-Brain Barrier)가 정상인 뇌 실질은 조영증강 안 됨 → tumor는 조영증강 → 경계 확인 가능
+(4) ★<Fat saturation technique (지방억제)> 21Pま22Pま23Pま
+- 대부분 병변은 T2에서 high signal 보임. 지방도 T1, T2 모두에서 high signal로 보임 → 병변 확인에 방해됨. 지방억제 기법(Fat suppression/saturation)을 이용하면 지방 성분만 선택적으로 억제 → 검게 보이게 해서 병변을 더 잘 구분할 수 있게 된다. 조영증강+지방억제 병용 시 더 잘 구분 가능
+23) 이완 그래프에서는 fat이 T2에서 low signal이지만(conventional T2 강조영상), 임상적으로 시간을 단축시키기 위해 변형된 기법을 사용해 T2에서 fat이 high signal로 나온다. T1과 T2 모두 fat은 high signal로 암기하라고 하셨습니다.
+(5)★★★<MR signal intensity on T1-/T2WI> 26Pま 21ま22ま23ま25ま : T1/T2WI 신호강도 요약표. fluid 물은 T1 low/ T2 very high (암기)
+★ T1WI에서 High signal을 보이는 예외적 경우 (반드시 암기) 26Pま : 1. Fat 2. Subacute hemorrhage 3. Proteinaceous fluid + Paramagnetic substances (가돌리늄 조영제 등)
+→ 대부분의 병변은 물을 많이 가지고 있기 때문에 T1에서 low, T2에서 high로 보이는데 이 세 가지는 예외적으로 high signal로 보이므로 반드시 외워야 한다.
+- T2에서 low signal 보이는 경우 (물 성분이 적은 것들= 수소 원자핵이 적다= 신호가 약함): Muscle, Fibrotic tissue – 컴팩트하게 배열되어 물 부족 / Hemosiderin – 만성 출혈 후 생성, 철 성분에 의해 신호 저하 / Blood flow – 흐르는 혈류 → 신호 측정 불가 = Signal void / Cortical bone (피질골), Air (공기), Calcification (석회화) → 물 성분 없음 → 신호 자체가 나오지 않음
+(6) 판독 증례
+① cerebral hemorrhage (subacute): CSF low signal이므로 T1WI, basal ganglia 병변이 T1에서 high signal. fat, proteinaceous fluid, subacute hemorrhage 중 하나인데 뇌에 지방이나 proteinaceous fluid일 확률은 적고, basal ganglia는 원래 hemorrhage가 잘 생기는 부위기 때문에 subacute hemorrhage
+- 23ま 증례: parietal lobe에서 T1 ring 모양의 high signal → subacute hemorrhage. 큰 hemorrhage는 헤모글로빈 상태가 시간에 따라 달라지기 때문에 signal이 불균질(heterogeneous)하고, 바깥쪽은 정상조직 영향으로 산화 빠름, 안쪽은 느려 서로 다른 stage 존재
+② brain tumor (metastasis): 병변은 T1 low, T2 high. CE T1WI에서 ring 모양의 비정상 조영증강 → 혈관성 풍부한 tumor. Ring 안쪽(core)은 조영증강 안됨 → necrotic/cystic portion. Ring 바깥 T1 low, T2 high signal 부위(물 성분) → edema. → Metastasis with surrounding edema
+③ ovarian teratoma (dermoid cyst): T1에서 high signal인 mass가 조영증강(지방억제)에서 검게 보이므로 FAT(지방), T2에서 하얗고 T1에서 검은 mass는 물(cystic portion). Fat portion과 cystic portion을 지닌 Teratoma, dermoid cyst
+④ Shoulder MRI (Rotator cuff): Proton Density Image (PDI) + fat suppression 기법 사용 (근골격계에서 많이 사용). Rotator cuff tendon → 물 성분 없어 까맣게 보임. 골수→ fat suppression으로 까맣게 보임. Articular cartilage (관절 연골) → high signal. Labrum, joint capsule, ligament 등 연부조직 모두 잘 구분됨. CT는 soft tissue의 HU 차이가 거의 없어(40~80 범위) 구분 불가
+⑤ Lumbar spine MRI (Disc herniation): T2WI에서 Nucleus pulposus, Annulus fibrosus, Bone marrow, End plate, CSF 경계 명확히 보임. 디스크 형태 변화(탈출, 파열) 및 신호 변화 모두 확인 가능 → 뇌신경계 · 근골격계 질환에서 MRI가 CT보다 훨씬 우수함
+(7) <functional MRI> 형태·해부학적 이상이 아닌 분자·생물학적 기능적 이상을 영상화하는 기법
+1) Transport of H2O → Diffusion MRI, Diffusion Map (물 분자 확산 정도 영상화) 2) Transport of blood → Perfusion MRI, rCBV Map (Blood flow) 3) Consumption of O2 → Blood Oxygen Level Dependent(BOLD) MRI (산소이용도 영상화) 4) Selection of Metabolites → Chemical Shift Imaging (특정대사물질의 농도 영상화)
+▶ Diffusion MRI (확산강조영상): 가장 많이 쓰인다. 물 분자의 확산 정도를 영상화한 것
+- 정상 조직 : 확산 잘 됨 → 위상차 다양 → 신호들이 상쇄 → Low signal (어둡게). 병적 조직 : 확산 제한됨 → 상쇄 적음 → High signal (밝게)
+- 임상적으로 특히 허혈성 뇌질환, 뇌졸중을 보는 데에 유용하다. 급성 뇌졸중에서 1~2시간 이내에 발생한 병변은 일반 T1,T2 MRI로 알 수 없으나 diffusion MRI로 보면 수분 내에 발생한 병변도 high signal로 보인다. 응급실에서 거의 routine으로 사용하고 있다.
+★ 5. MRI의 장단점 22Pま23Pま25Pま 21ま
+★(1) MRI의 장점 (CT 대비)
+- 방사선에 노출되지 않는다. 라디오파를 이용하므로 인체에 해가 없다.
+- 우수한 연부조직(soft tissue) 대조도 ; CT에서는 연부조직의 HU=20-80으로 아주 좁은 영역이라 조영증강 안 하면 잘 보이질 않는다.
+- 다양한 영상 기법으로 더 많은 정보 얻을 수 있음. 기본: T1WI, T2WI, PDI, FLAIR, GRE, fat sat / functional MRI : Diffusion, perfusion, BOLD
+- 조영제 관련 부작용이 적다. ; 조영제 양이 적다(CT- 요오드 100cc 이상, MRI- 가돌리늄 10cc)
+★(2) MRI의 단점 (CT 대비)
+- 고비용, 검사시간이 길고(보통 30분 이상), 소음이 심하다. 폐소공포증이 있는 환자에서 시행하기 어렵다.
+- 피질골, 석회화 병변의 평가에 제한적 (물성분 없음=proton이 없음 → signal 자체가 안나옴)
+- 자기장을 형성해서 심박동기나 인공와우같은 전자장치에 영향을 준다. → 자장·경사 코일이 전류를 유도해서 오작동 유발 가능
+- 금속성 보형물이 진단을 방해, 영상을 왜곡한다. (틀니, 인공치아, 골고정물, 뇌동맥류 클립, 금속성 이물질) → 위치이탈이 올 수 있음. pf) MRI 시행 전 반드시 금속 의료기기 정보 파악 필요
+Summary
+- MRI 영상획득 원리 (수소 원자핵 → 자기공명 → 이완 → 신호 → 영상) / T1WI & T2WI 구분법 (Fluid 신호 기준 : T1 = dark, T2 = bright) / 정상조직/병변의 신호강도 해석 (대부분 T1 low / T2 high, 예외: fat·subacute hemorrhage·proteinaceous fluid) / MRI 장점 (연부조직 대조도, 다양한 기법, 방사선 없음) & 단점 (고비용, 긴 검사시간, 소음, 금속 제한)
 ▶ 정리표
 MRI의 원리 - 수소 양성자: 몸에 가장 많은 수소(H)의 양성자가 강한 자기장 안에서 라디오파를 받았다가 이완하며 내는 신호로 영상을 만듦
 MRI의 원리 - 장비: 주자석(1.5T, 3T), 경사 코일(위치 정보), RF 코일(자극과 수신)
@@ -14,14 +104,3 @@ MRI의 특징 - 장점: 연부조직 대조도, 여러 방향의 단면, 전리�
 MRI의 특징 - 단점과 금기: 금속에 의한 왜곡과 이동 위험, 큰 소음, 폐소공포증, 긴 검사 시간과 비용
 기능 영상 - 확산강조영상: 물 분자의 확산이 막힌 곳이 밝음. 급성 뇌경색을 수 분 안에 찾음
 기능 영상 - 관류·BOLD·MRS: 관류는 혈류량, BOLD는 뇌 활성 부위의 산소 변화, MRS는 대사물질
-▶ 기출 해설 정리
-MRI는 몸속 물과 지방에 많은 수소의 원자핵, 곧 양성자(proton)를 이용합니다. 강한 자기장 안에서 라디오파(RF)를 주었다가 끊으면 양성자가 이완하면서 신호를 내고, 이것으로 영상을 만듭니다. X선은 X-ray와 CT에 씁니다.
-수소의 원자핵은 중성자 없이 양성자 하나로 되어 있고 몸에 가장 많습니다. MRI는 이 수소 양성자가 자기장 안에서 내는 신호로 영상을 만듭니다.
-물(fluid)은 T1에서 까맣고 T2에서 하얗게 보여 두 영상에서 완전히 반대입니다. 그래서 뇌실의 뇌척수액, 담낭, 방광을 먼저 보면 바로 구분됩니다. 지방은 두 영상에서 모두 밝은 편이고 근육은 모두 어두운 편이라 기준이 되기 어렵습니다.
-뇌실과 뇌고랑의 뇌척수액이 하얗게 보이는 영상이 T2 강조영상입니다. 뇌척수액이 까맣게 보이면 T1 강조영상입니다. T2의 신호 순서는 뇌척수액, 회색질, 백질이고 T1은 그 반대입니다.
-T1에서 밝게 보이는 것은 지방, 아급성 출혈, 단백질이 많은 액체의 세 가지와 gadolinium 같은 상자성 물질입니다. 물은 T1에서 검고, 빠르게 흐르는 혈류는 신호가 비어 보이며(signal void), 공기와 근육도 신호가 낮습니다.
-T1에서 밝은 예외는 지방(fat), 아급성 출혈(subacute hemorrhage), 단백질이 많은 액체(proteinaceous fluid)입니다. 공기, 근육, 물, 혈류는 T1에서 어둡습니다.
-지방, 단백질이 많은 액체, 아급성 출혈이 T1에서 밝게 보이는 세 가지입니다. 대부분의 병변은 물이 많아 T1에서 어둡고 T2에서 밝으므로, 이 세 가지를 예외로 외웁니다.
-T1에서도 밝게 보이는 병변은 지방, 아급성 출혈, 단백질이 많은 액체로 좁혀집니다. 물과 대부분의 종양은 T1에서 어둡습니다. 뇌실질 안에서 T1 고신호를 보이는 병변이므로 출혈(hemorrhage)이 맞습니다.
-금속이 있으면 자기장이 흐트러져 영상이 왜곡되고 위치가 움직일 위험도 있어 검사 전에 꼭 확인합니다. MRI는 라디오파를 쓰므로 전리방사선이 없고, 소음이 크며, 좁은 통 때문에 폐소공포증 환자에게 어렵고, 30분 넘게 걸립니다.
-혈류가 끊기면 물 분자의 확산이 제한되고, 확산강조영상(diffusion MRI)에서 수 분 안에 밝게 보입니다. 일반 T1·T2로는 1~2시간 이내의 병변을 알 수 없습니다. Perfusion은 혈류량, BOLD는 산소 이용, spectroscopy는 대사물질을 봅니다.

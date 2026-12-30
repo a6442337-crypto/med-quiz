@@ -1,10 +1,140 @@
 02. X선 촬영의 원리
-X선은 감마선과 함께 전리방사선이다. 크룩스관에서 시작해 필라멘트를 쓰는 쿨리지관으로 발전했다. 음극 필라멘트에서 나온 전자가 텅스텐 양극에 부딪혀 X선이 나오고, 양극은 돌면서 열을 흩는다. 목표는 좋은 영상과 최소의 피폭이다.
-필터는 알루미늄판으로 저에너지 X선을 없애 환자의 피폭을 줄인다. 콜리메이터는 노출 범위를 좁혀 산란선과 피폭을 줄이고 대조도를 높인다.
-광전효과는 K-shell 전자와 부딪혀 광자가 사라지고 광전자와 특성방사선이 나오는 현상이다. 원자번호가 높을수록 잘 일어나고 에너지가 높을수록 줄어든다. Compton 산란은 바깥 전자와 부딪혀 산란선이 생기는 현상이고 시술자 피폭의 주원인이다.
-기록 방식은 film에서 CR, DR로 바뀌었다. mAs는 전류와 시간의 곱으로 X선량, 대조도, 피폭과 관련 있고, kVp는 최대전압으로 투과도와 선예도에 관련 있다. 대조도를 높이려면 kVp를 낮추고 mAs를 높인다(유방촬영). 흉부는 높은 kVp와 짧은 시간으로 찍는다.
-투과도 다섯 단계는 공기(black), 지방(dark gray), 물과 연부조직(light gray), 뼈(almost white), 금속(white)이다.
-단순촬영에서는 lambdoid 봉합과 골절선의 구별, 상악동염, 신경모세포종의 hair on end, 기복증은 선 자세 촬영, 장폐색, 만성췌장염의 석회화, 압박골절, 대퇴골 골절, 무혈성괴사, 주상골 골절, DIP의 골관절염과 PIP의 류마티스 관절염을 보여 주셨다.
+Ⅰ. X선 촬영의 원리
+pf) X-ray 사진을 simple사진 혹은 plain radiography라는 단어로도 쓰이고 있다
+1) 방사선의 정의
+방사선(Radiation) : 일정한 에너지를 갖는 입자나 파동의 형태를 가진 에너지 흐름
+(1) 입자 방사선 (예 : Proton, Electron, Neutron, α,β-Particle)
+(2) 전자기 방사선 (예 : γ-ray, X-ray, UV, VIS, IR, Micro-wave)
+- 우리가 쓰는 X-ray, 자외선, 적외선, 전자레인지의 micro-wave 모두 전자기 방사선에 해당
+→ 전리 방사선 (Ionizing Radiation) : 중성의 원자나 분자로부터 전자를 이탈, 즉 이온화(ionization)시킬 수 있는 높은 에너지를 갖는 방사선 (인체와 반응했을 때 조직을 피폭시킬 수 있음)
+방사선과학 분야에서는 일반적으로 전리방사선을 간단히 "방사선"이라 함 (예 : γ-ray, X-ray)
+물체가 이온화되는 만큼의 강력한 에너지를 가지고 있음
+2) X선의 발견
+- 1895년 11월 8일, 독일의 뢴트겐이 음극선 실험 중 처음 방사선을 발견함.
+- 당시 약혼녀의 손을 X-ray로 찍은 최초의 사진은 처음에는 음영을 반대로 찍었기 때문에 까맣게 찍힘 (Anna Bertha Ludwig's left hand)
+크룩스관
+- 윌리엄 크룩스가 개발
+- 소량의 기체만 들어있어 거의 진공상태에 가까운 큰 유리 공간에 강력한 전압을 걸게 되면 기화되면서 이온화되어 반대편이 음극이 됨. 음극에서 전자가 나와 양극으로 가서 때린다. 이때 나오는 것이 X-ray이다. 이때 음극의 온도가 오르지 않기 때문에 cold cathode라고 부름
+쿨리지관
+- 크룩스관과 원리가 유사하며 조절하기 더 편하고 표준화 되어있는 것으로, 현대 X-ray 튜브의 원조
+- 음극인 필라멘트에 강한 전류를 걸면 필라멘트가 가열이 되면서 전자가 튀어나와 양극에 부딪치면서 X-ray 발생. 이때 음극의 온도가 오르기 때문에 hot cathode라고 부름
+3) X선의 발생
+- X선의 발생(X선 튜브), filter와 collimator, x선과 인체조직의 반응, 영상이 생성되는 방법
+간단히 말하자면 x선을 만들어 filter와 collimator로 처리 후 인체를 투과시켜 detector에 맺히는 것
+음극(cathode)의 필라멘트에서 전자가 튀어나와 가속 후 회전하는 양극(Anode target)에 충돌함, 텅스텐 원자의 원자핵과 작용하거나 전자의 내각전자를 외부로 튀어 나가게 한 후 외각전자의 천이(결합에너지 차이)에 따라 x-ray 발생.
+음극(Cathode)에서 전자가 나와 텅스텐합금(anode)에 충돌하면서 X선 발생. 내각전자가 튕겨나가고 외각전자가 그 자리에 들어오면서 에너지 차이에 의해 X선 발생
+전자궤도 그려진 첫 번째 사진은 그냥 이런게 있구나만 하라셨습니다.
+angle이 있는 anode에 부딪혀서 x선 튕겨져 나옴. 쿨리지관의 필라멘트 = Cathode. 필라멘트 맞은편은 고속으로 회전하는 텅스텐으로 이루어진 양극으로 회전을 계속하여 열을 분산
+*영상의학에서 중요한 것*
+① 좋은 image ② 환자의 피폭량 최소화 ③ 시술자의 피폭량 최소화
+4) X-ray Filter, Collimator
+X선을 발생시키면 두 절차를 거쳐 인체에 투과함
+(1) Filter : X-ray가 알루미늄으로 된 filter를 통과하면 저에너지 영역의 x-ray는 통과할 수 없게 되고 인체를 잘 투과하거나 흡수가 줄어든 고에너지만 남음. 즉, x선 피폭선량을 대폭 줄일 수 있다.
+(2) Collimator : 내가 보고 싶은 영역에만 X-ray가 통과하도록 커튼 역할을 한다. 영상의 대조도가 좋아져 좀 더 잘 보이게 된다. 또한 다른 부위의 피폭량은 줄여주는 역할도 함
+5) Basic interaction between X-ray and matter
+1) Coherent scattering 2) Photoelectric effect (광전효과) 3) Compton scattering (콤프턴 산란) 4) Pair production 5) Photodisintegration
+- 제목의 matter는 인체와 의료장비 모두 포함
+- 2, 3은 방사선 시험에 나오며 이름정도만 알고 있어라
+25pf) 광전효과가 가장 중요하다는 것만 알고 넘어가도 된다. 25Pま
+(1) Photoelectric effect 21Pま22Pま23Pま(강의안 별표) 21ま22ま23ま 제일 중요한 상호작용
+: X선이 원자의 K-shell 내각 전자에 충돌하여 광전자를 방출하고 x선 photon은 소멸(흡수)된다. 이때 물질은 이온화되고 특성방사선이 발생한다.
+튕겨나가는 전자를 outgoing electron (photoelectron)이라하며 방사선을 만듦 -> photoelectric effect
+- 신체 내 x-ray absorption 및 피폭선량(이온화되니까 주위 조직에 영향)과 관계 -> 진단방사선 영역에서 가장 중요
+X-ray와 CT의 가장 큰 이론: 광전효과가 일어날 확률이 높다 = 흡수가 잘된다
+E(X선의 강도(에너지))가 셀수록 흡수가 안되어 그냥 통과하기 때문에 까맣게 보이고 Z(원자번호)가 클수록 흡수가 많아 하얗게 보임
+pf) 공식은 외울 필요 없고, 원자번호가 높은 물질일수록 흡수가 잘된다 정도는 알 것 26Pま25Pま, 25형성평가
+연조직의 원자번호는 대략 7.4이고 뼈-금속-납으로 갈수록 원자번호가 커짐에 따라 X선 흡수도 점점 많아진다. 납은 흡수가 너무 높아 통과를 할 수 없다. X선 흡수가 많을수록 하얗게 보인다.
+pf) 요즘에는 납중독 때문에 뼈보다 원자번호가 높은 타이타늄(22)을 주로 씀
+- 조영제의 원리 : 조영제의 K각 결합에너지가 진단영역 방사선의 평균에너지(x-ray photon의 E)와 유사하여 감쇠가 늘어남
+(2) Compton scattering 21Pま22Pま23Pま(강의안 별표) 22ま
+: 정통으로 맞는것이 아닌 비껴맞을 때는 온전히 흡수되지 않아 튕겨나오는 산란선이 발생함
+특정 에너지의 x선을 원자를 향해 쏘면, 엑스선은 원자 안에 있는 전자와 상호 작용하여 산란된다. (모두 흡수되거나 통과하는 것이 아니라 일부는 튕겨나간다.)
+불필요한 산란선은 이미지의 질을 떨어뜨릴 뿐만아니라 피폭량도 증가시켜버림 -> 산란을 줄여야 X-ray가 잘 보인다.
+6) X-ray detector
+(1) Conventional Film : 하얀 벽에 필름 껴서 찍는 엑스레이로 비교적 예전 방식이다.
+(2) CR(Computed Radiography) : Image plate를 장착하여 가시화한다. 프린터에 넣어서 변환하는 중간단계가 필요하다. 이동성이 좋아 중환자실에서 쓰기도 함
+(3) DR(Digital radiography) : Screen/Film cassette 대신 digital detector 사용한다. X-ray photon -> 빛으로 전환 -> 전자신호 생성
+- 필름, CR, DR 순으로 점점 편리한 방법으로 발전한다. 현재는 개발도상국을 제외하면 거의 100% DR 사용
+7) X-ray 영상 형성 인자 kVp, mAs 26Pま26형성평가
+x-선 영상의 질(quality)은 1) 인체 조직의 특성(밀도, 두께)과 2) x-선관(kVp, mAs)에서 발생되는 x-선의 특성에 따라 달라진다.
+kVp：kilovoltage peak / mAs : milliampere second
+날씬한 사람은 투과가 잘 되고 거대한 사람은 투과가 잘 안됨.
+(1) X-선관 26Pま25王Pま
+pf) mAs, kVp 단어를 꼭 알아두시길 바랍니다.
+- mAs는 전류x노출시간이므로 노출시간이 증가할수록 피폭선량이 증가함. 대조도와 관련
+- kVp는 최대전압을 의미하며 높을수록 강한 에너지의 x선이 나옴. 투과도, 선예도와 관련 -> pf) 이정도는 알아두기 26Pま25Pま
+- 대조도를 올리려면 kVp는 줄이고 mAs는 올려야 함
+- Low kVp / High mAs: 선예도(Sharpness) 감소, 대조도(Contrast) 향상 : 연조직 구분 용이 ex) mammography
+- High kVp / Low mAs: 선예도(Sharpness) 향상, 대조도(Contrast) 감소 : 두꺼운 조직이나 밀도가 높은 조직, 넓은 영역
+사람의 체형에 따라 kVp와 mAs 값을 조절해야 함
+ex) 흉부X-ray의 경우 kVp가 높다. 흉부는 다른 부위에 비해 비교적 두껍기 때문에 투과성이 좋아야 하기 때문이다. mAs는 노출시간과 관련있다. 노출시간이 길어지면 심장의 systole과 diastole이 동시에 찍혀버리게 되기 때문에 노출시간을 극도로 낮춤
+pf) 표 외울 필요 없음. 위의 숫자에는 각각의 의의가 있다는 것만 알고 넘어가도 된다.
+(2) 인체 22Pま23Pま26Pま
+- 원자번호가 높으면 흡수가 잘 되어 하얗게 보이고 원자번호가 낮으면 흡수가 안되어 투과되기 때문에 까맣게 보임.
+- Air : Attenuation(감쇠) 되지 않음 / Absorption(흡수) 되지 않음 / Penetration(통과) 잘 됨 - radiolucent(까맣게 보임) / hypodensity / low attenuation
+- bone : Attenuation(감쇠) 잘 됨 / Absorption(흡수) 잘 됨 / Penetration(통과) 되지 않음 - radiopaque(하얗게 보임) / hyperdensity / high attenuation
+pf) radiolucent, radiopaque는 시험에 나오지 않지만 기본적 용어이므로 알아두자.
+23) - Air : lung, trachea, bronchus = hypodense하다
+- Soft tissue : muscle, skin, fat, mesenteric layer = hyperdense하다
+- air, soft tissue, bone 순으로 photoelectric effect를 잘 일으키지 않는다
+- photoelectric effect가 일어나면 x-ray가 소멸되고 (감쇠되고, 흡수되고, 통과가 안되고) detector에 검출되지 않아 하얗게 나온다
+- 관련된 표현 모두 문제에 출제할 수 있다고 하셨습니다.
+8) Density effect on X-ray image 26Pま25王Pま 21,22,23Pま 21ま23ま 26형성평가 25ま
+X선 베이스(X-ray, CT)에서 모두 적용되는 가장 중요한 내용으로, 이 표로 다 끝난다. 꼭 알아두기
+pf) gray scale 색깔을 짚어가며 설명하셨습니다.
+- Air：black (흡수가 안됨)
+- Fat：dark gray
+- water : light gray
+- bone : nearly white
+- metal : white
+25Pま - air가 들어있는 폐 실질은 까맣게 보인다.
+- calcium salt, phosphate가 포함된 bone은 흡수가 많아 통과가 안돼서 하얗게 보인다.
+- bone 바깥의 subcutaneous fat, muscle은 air와 bone 중간 정도의 밝기
+total knee replacement 사진: 정상에서는 bone이 하얗게 보이고 뼈 주위 연부조직은 덜 하얗게, bone 주위 fat은 어둡게 보인다. 수술 후에는 bone과 metal의 원자번호 차이로 metal이 매우 하얗게 보이고, joint space 내 hemorrhage나 물이 차서 fat의 밀도가 올라가 하얗게 보인다.
+복부개복수술 후 paralytic ileus 상태: bowel이 늘어나고 내부에 air가 차 있어 까맣게 보인다.
+26, 25 형성평가 25ま 답 : 3번 - mAs는 투과도가 아니라 대조도(contrast)와 관련 있다.
+Ⅱ. Plain Radiogram
+1) Skull & Face
+- 정상사진에서 coronal suture, sagittal suture, lambdoid suture 언급하셨습니다. 혈관들의 caliber(직경)가 작아지고 branching되는것이 포인트
+- suture가 지그재그 모양으로 연결되어 있으며 노화에 따라 suture가 sclerotic해짐
+- ㅅ자 모양의 lambdoid suture가 아닌 x자 모양의 skull fracture. 외상에 의해 skull에 air가 찬 것을 볼 수 있으며 실질손상 확인을 위한 CT 필요
+- 뒤에서 x선을 찍어 maxillary sinus, ethmoid sinus, frontal sinus 등을 관찰. 정상 maxillary sinus에는 공기가 차서 까맣게 보임
+- maxillary sinus가 하얗게 관찰되면 fluid나 soft tissue가 생겼다는 것이며 전형적인 maxillary sinusitis 사진
+- mandible의 angle쪽에 fracture가 발생한 사진. mandible은 ring같은 구조를 가지고 있어 골절 시 반대쪽이나 더 뒤쪽으로도 골절이 발생하거나 dislocation이 발생할 수 있어 반대쪽도 확인해야함
+pf) pelvic bone도 유사한 구조를 가지고 있기 때문에 반대쪽도 확인해야함
+- 소아환자의 hair on end periosteal reaction(골막이 종양에 의해 새로운 뼈를 형성하여 층을 이루는 반응). 소아에서는 주로 원발성 종양보다는 neuroblastoma의 전이가 흔함
+2) Chest
+- 정상 chest 사진은 숨을 들이 마시고 scapula를 젖혀 가슴속 구조물들을 잘 보이게 촬영함
+- 복강에 공기가 없는 것이 정상. GI perforation에 의해 복강에 공기가 찬 pneumoperitoneum은 일어선 상태에서 찍는다면 공기가 위로 떠서 잘 보이지만 누운 상태로 찍으면 관찰이 힘듦
+- lung cancer: 가운데에 necrosis로 인한 cavity가 생김. 종양이 chest wall까지 invasion했기 때문에 위험한 stage임을 알 수 있음
+- rib fracture: vertical line의 연속성이 끊어져 어긋난 것 확인. pf) fracture가 벌어지면 deviated된 것
+- 뇌 CT의 정상사진에서는 ventricle에 CSF가 있기 때문에 까맣게 보이지만 trauma나 aneurysm같은 이유로 하얗게 보임. aneurysm이 터지면 지주막하 출혈이 발생. 의식저하 환자에서는 erect PA chest를 촬영하기 어려워 portable chest AP 촬영을 시행하는 경우가 많음.
+- chest AP사진은 환자의 호흡에 의한 사진인지 아닌지 정확히 판단할 수 없기 때문에 CT 촬영을 통해 진단해야함
+3) Plain abdomen, KUB
+- plain abdomen 촬영은 erect와 supine view를 함께봄. 여기에 KUB를 같이 찍게 되면 liver, spleen, kidney, psoas muscle, ureter, bladder 등 많은 장기를 확인할 수 있음
+- 대장과 소장이 모두 늘어났고 CT에서 obstruction이 없으면 paralytic ileus에 의해 장이 늘어난 것
+- 대장은 거의 안보이지만 소장의 valvulae conniventes(소장이 원형으로 접혀있는 주름)는 잘보이면 mechanical ileus를 의심. CT에서 RLQ의 appendix가 perforation되어 농양이 생겨 ileum의 말단이 막혀 그 전까지의 소장이 늘어난 것
+- alcoholism+DM에 의한 chronic pancreatitis의 전형적인 사진 pf) 시험에는 나오지 않지만 보자마자 chronic pancreatitis를 알 수 있기 때문에 사진 암기 필요
+- 여성환자의 pelvic cavity calcification: 대부분 uterine leiomyoma에 의해 발생하지만 ovary 기원(ovary dermoid cyst)의 calcification도 있기 때문에 추가 검사 필요. x선사진만으로 구별이 힘듦
+- 수술 후 진단목적으로 삼킨 capsule endoscopy
+- RUQ에 보이는 것은 간 drainage를 위한 pigtail catheter로 IHBD(intrahepatic bile duct)와 common bile duct를 거쳐 PTBD(percutaneous transhepatic biliary drainage)관이 있어 이를 통해 drainage가 가능. 관이 빠져있으면 drainage를 못하므로 카테터를 다시 집어넣어야 함
+- renal stone, gall bladder stone, ureter stone을 관찰할 수 있기 때문에 kidney부터 ureter를 따라 pelvic cavity까지 관찰해야함. radiolucent한 stone은 관찰하기 힘들기 때문에 다른 검사 필요함
+4) Spines
+- lumbar AP와 lateral view에서 body와 사이의 IVD, pedicle, spinous process를 보고, 척추뿐만이 아닌 더 밑의 sacroiliac joint까지 확인해야 함
+- L3 body가 찌그러진 압박골절, CT와 MRI에서 L1 body가 찌그러진 압박골절
+pf) 보통은 trauma에 의한 압박이 대부분이지만 여성에서는 골다공증에 의해 발생하기도 하며 가끔 malignant tumor나 metastasis에 의해서도 발생하기에 진단 시 주의
+5) Pelvic bone
+- pubic symphysis가 벌어진 것, 여러 fracture fragment, femur head의 subluxation, SI joint가 벌어진것을 볼 수 있다
+6) Extremities
+- femur의 각 부위와 femur fracture의 종류. 오른쪽 femur의 intertrochanteric fracture
+- 소아에서 femur head의 앞,위가 찌그러져 osteonecrosis(avascular necrosis) 발생. osteonecrosis가 계속되면 arthritis가 이차적으로 발생할 수 있음
+- tibial fracture의 분류: tibia가 사선으로 fracture된것은 42-A1
+- 정상 손의 x선 사진 26Pま (시험에 나올지는 모르겠는데 손 정도는 암기하라고 하셨습니다) carpal bone들 사이의 space들은 일정하고 hook를 뺀 bone들의 density 또한 유사함
+- proximal phalanges가 dislocation된 사진
+- DIP joint가 좁아지고 하얘졌으며 bone spur가 옆으로 튀어나온 것을 통해 osteoarthritis로 진단 가능하며 주로 퇴행성 관절염이 원인. pf) 만약 PIP joint에 arthritis가 생겼다면 주로 류마티스 관절염이 원인
+- scaphoid fracture는 흔하게 발생하는 골절로 distal에서 proximal 방향으로 혈관이 지나가기 때문에 골절시 avascular necrosis 발생 가능
+- 발에서는 carpal bone이 아닌 tarsal bone이라고 함. 1st, 2nd의 metatarsal fracture 사진
+- bone tumor 소견: 대부분은 x선만으로 진단이 가능하지만 CT나 MRI같은 추가 검진을 통해 확진함. 뼈가 cystic nature를 보이면 giant cell tumor, simple bone cyst, aneurysmal bone cyst 등으로 진단할 수 있음
 ▶ 정리표
 X선 장치 - X선 발생: 음극 필라멘트의 전자가 텅스텐 양극에 부딪혀 X선이 나옴
 X선 장치 - 필터: 알루미늄판으로 저에너지 X선을 제거해 환자 피폭을 줄임
@@ -19,15 +149,3 @@ X선 장치 - 콜리메이터: 노출 범위를 좁혀 산란선과 피폭을 �
 단순촬영 소견 - 두부와 부비동: 봉합선과 골절선 구별(골절은 더 검고 곧음), 상악동의 액체층은 부비동염
 단순촬영 소견 - 흉부와 복부: 횡격막 아래 공기는 선 자세에서 잘 보임(천공), 장폐색은 늘어난 장과 계단 모양 액체층
 단순촬영 소견 - 뼈와 관절: 대퇴골두 무혈성괴사, 주상골 골절, 척추 압박골절
-▶ 기출 해설 정리
-X선을 계속 쏘는 continuous mode보다 끊어서 쏘는 pulsed mode가 피폭이 적습니다. 확대는 최소로, 환자와 X선관의 거리는 멀게, frame rate는 낮게, 마지막 영상을 화면에 남기는 last image hold를 쓰는 것이 피폭을 줄이는 방법입니다.
-영상을 확대할수록 선량이 늘어나므로 확대는 최소로 해야 합니다. X선관과 환자의 거리를 멀게 하고, pulsed mode와 last image hold를 쓰며, frame rate를 낮추는 것은 모두 피폭을 줄입니다.
-필터(알루미늄)는 몸을 뚫지 못하고 흡수만 되는 저에너지 X선을 걸러 환자의 피폭을 줄입니다. 콜리메이터는 노출 범위를 좁혀 산란선과 피폭을 줄이고 대조도를 높입니다. 둘 다 관에서 나온 X선을 다듬는 장치이지 발생 효율을 조절하지 않습니다.
-광전효과는 X선 광자가 K-shell 내각 전자와 부딪혀 완전히 흡수되고 광전자가 튀어나오는 현상입니다. 원자번호가 높을수록 잘 일어나고, 광자의 에너지가 커질수록 줄어듭니다. ①②는 Compton 산란의 설명입니다.
-내각 전자를 내보내고 광자가 완전히 흡수되며 특성 방사선이 나오는 것은 광전효과(photoelectric effect)입니다. 진단방사선에서 가장 중요한 상호작용입니다. Compton 산란은 바깥쪽 전자와 부딪혀 방향이 꺾이는 것이고, pair production과 photodisintegration은 진단 영역보다 훨씬 높은 에너지에서 일어납니다.
-Compton 산란은 광자가 바깥쪽 전자에 비껴 맞아 에너지를 일부 잃고 방향이 바뀌는 현상입니다. 이렇게 생긴 산란선이 환자의 몸에서 사방으로 나와 곁에 있는 시술자가 피폭되고 영상의 질도 떨어집니다. 광전효과는 광자가 흡수되어 환자의 선량과 관련됩니다.
-경계선이 얼마나 뚜렷한지는 선예도(sharpness)입니다. 대조도(contrast)는 밝고 어두운 정도의 차이를 말합니다. mAs는 전류와 시간의 곱으로 X선의 양과 피폭을, kVp는 최대전압으로 투과력과 선예도를 좌우합니다.
-투과도는 kVp와 관련이 있고, mAs는 X선의 양, 대조도, 피폭과 관련이 있습니다. 그래서 ③이 틀렸습니다. 원자번호가 높을수록 흡수가 많고, 에너지가 높을수록 잘 투과하며, 진단방사선에서 가장 중요한 상호작용은 광전효과입니다.
-공기는 very radiolucent로 검은색, 지방은 moderately radiolucent로 진한 회색, 물과 연부조직은 intermediate로 연한 회색, 뼈는 moderately radiopaque로 거의 흰색, 금속은 very radiopaque로 흰색입니다. 다섯 단계를 색과 함께 외우면 풀립니다.
-잘 통과할수록 검게 보이고 순서는 공기, 지방, 물과 연부조직, 뼈, 금속입니다. 공기가 가장 radiolucent하고 금속이 가장 radiopaque합니다.
-공기(gas)는 밀도가 가장 낮아 X선이 거의 다 통과하므로 가장 검게 보입니다. 그다음이 지방, 물과 근육, 뼈, 금속 순서입니다.

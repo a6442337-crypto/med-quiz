@@ -1,7 +1,140 @@
 03. 조영검사
-투시는 실시간 동적 영상이고 선량이 일반촬영의 20분의 1쯤으로 낮으며 의사가 직접 시행하고 시술을 유도한다. 단일조영과 이중조영(바륨과 발포제)이 있고, 양성 조영제와 음성 조영제로 나눈다.
-바륨은 물에 녹지 않고 점막에 발리며, 천공과 대장폐색에서 금기이다. 가스트로그라핀은 수용성 요오드 조영제로 천공이 의심될 때 쓰고, 흡인과 설사의 위험이 있다. 2026년 2월 25일에 회수되어 iohexol로 대신한다.
-식도: web, 위식도역류, 식도이완불능증(bird's beak), 미만성 식도연축(corkscrew), 식도암, 평활근종, Boerhaave 증후군(왼쪽 뒤), 열공탈장(미끄럼형은 LES가 함께 올라감, 식도옆형). 위: 위소구 2~3mm, 궤양, 진행위암. 소장: SMA 증후군, Peutz-Jeghers, 크론병(cobblestone, string sign, 누공), 림프종. 대장: apple core, 게실증과 용종증, 궤양성 대장염의 lead pipe. 담도: PTC, ERCP, T-tube, 온쓸개관 8mm(65세 이상 10mm), 재발성 화농성 담관염, 간흡충(too many duct).
+1. 조영 검사의 소개
+(1) 진단 패러다임의 대전환
+과거의 의학: 오감(시진, 촉진, 타진, 청진)에 의존하던 시대 - 의사의 주관적 경험과 감각이 진단의 절대적 기준
+현대의 의학: 데이터와 시각화의 시대 - 진단검사의학과 영상의학 중심의 객관적 근거 기반 진단 -> 인체의 내부를 '열어보지 않고' 검사가 가능해지는 시기가 왔음
+(2) X-ray와 투시, 빛의 발견
+X-ray의 등장: 인체 내부를 비침습적으로 확인하게 된 역사적 도약. 투시와 다르게 정지된 사진
+투시(Fluoroscopy)의 도입: 멈춰진 사진에서 움직임으로. 후에 angiography로 발전. 단순한 해부학적 구조를 넘어 인체의 동적 변화와 기능적 이상을 실시간으로 관찰 가능해진 첫 번째 혁명
+CT의 도입: 인체를 겹침 없이 단면(Cross-section)으로 파악하는 시대 개막
+- 1971년 최초로 얻어진 임상 브레인 CT영상을 시작으로 점점 발전해 해상도가 많이 올라감
+- 현재는 Photon-Counting CT(PCCT)까지 발전함: 초고해상도 구현 가능, 방사선 피폭량의 획기적 감소 및 조직 성분의 미세 분석
+(3) AI시대의 영상의학
+LLM(대형언어모델): 문답이나 텍스트 기반의 의학적 추론은 이미 전문가 수준으로 올라옴
+영상 AI: 영상 판독 능력은 아직까지 많이 실망스러운 상태
+pf) AI가 복잡한 영상 진단을 완벽히 해내는 날이 오면 모든 임상과에서 진단을 내리는 의사의 역할 자체가 사라지는 날일 것이지만, 법적인 책임과 같은 문제 때문에 의사라는 직종은 오랫동안 대체되기는 쉽지 않을 것이다라고 하셨습니다.
+(4) 영상의학과 의사의 진짜 역할
+영상의학과의 소비자는 대부분 동료 의사. 임상의가 수술실이나 진료실에서 마주할 막막함을 해결해 주는 '의사들의 의사(Doctor's Doctor)'
+단순히 '사진을 읽는 것'이 아니라, 임상적 맥락을 이해하고 타 과 전문의와 소통하며 최선의 결정을 이끌어내는 파트너. 필요한 procedure를 진행
+(5) History of fluoroscopy
+- 1933년부터 투시검사 사용이 시작됨. 굉장히 약한 빛이 나와 암순응 과정을 10-20분 정도 한 후 희미하게 나오는 빛을 관찰
+- 1953년 Image intensifier 개발 -> 영상 증폭 장치, 약한 빛을 잘 볼 수 있도록 확대하는 기능
+- 바륨을 넣으면 엑스레이에서 투과가 안되어 하얗게 보임
+(6) 투시조영검사=탁본
+- 조영제를 넣고 GI tract의 사진을 찍는 것. 탁본 뜨는 것처럼 사진이 나옴
+- 경구로 넣는 oral contrast와 혈관으로 넣는 intravenous contrast등이 있음
+- 현재는 내시경과 같은 다른 검사 방법으로 대체되어 거의 사용하지 않음. 전체적인 상황을 봐야할 때, 내시경이 들어가지 않는 경우에는 여전히 투시를 진행
+(7) Radiography vs Fluoroscopy
+투시조영(Fluoroscopy) 26Pま
+- Real-time imaging using low dose X-ray: provide visualization of dynamic processes as they occur. 투시검사는 X-ray보다 훨씬 저선량 사용 (1/20 수준)
+- Diagnosis from live display of patient anatomy 실시간 영상을 보여줌
+- interventional procedure
+- contrast study 투시 검사
+- operated by physician (radiologist) performing the examination 의사가 직접 작동 -> 의료진 피폭이 환자보다 문제 (30년 장기 노출 시 피부암 위험)
+- fluoroscopy는 radiography보다 20분의 1 정도의 저선량. 품질은 떨어지나, 저선량으로 인해 장기간 사용 가능 => 계속 찍을 수 있다는 장점이 있음
+- 가운데 있는 모니터로 실시간으로 볼 수 있음. 약(바륨, barium sulfate)을 먹을 때 찍고, 조영제를 먹고 발포제를 털어 넣고, 고깔 같은 장치로 눌러서 주름을 봄
+(8) Fluoroscopy-imaging chain
+- Flat-panel digital detector 안에서 image intensifier의 과정이 모두 일어남. 지금은 X-ray를 쏘면 바로 electron으로 바뀌는 구조
+- Photon counting은 여기서 전자 수를 센다는 뜻
+(9) digital fluoroscopy - Edge enhancement
+- Edge enhancement image = [original-Blurred] + original
+- 주변의 구조물들을 더 잘 보기 위해 사용하는 기법. 원본 영상을 일부러 블러처리를 하고 이것을 원본 영상에서 빼면 edge영상을 얻을 수 있고, 원본과 합치면 더 선명하게 보임
+(10) 투시조영(fluoroscopy)-소화기계 조영술
+- 식도조영촬영술(Esophagography), 상부위장관촬영술(UGI series), 소장촬영술(Small bowel Series), 대장 촬영술(Colon study)
+- Defecography (Barium과 조영제를 섞어서 대변 정도의 점도로 만들어 직장내 투여, 대변 누는 것을 찍는다. 직장 탈출 관찰 목적)
+(11) 위장관 조영술(upper GI contrast study)
+single contrast study: 바륨과 같은 조영제를 한 가지만 사용하여 검사
+double contrast study: 2가지의 조영제를 동시에 사용하여 검사. 바륨과 발포제를 같이 사용하는 것
+- 바륨, 가스트로그라핀, CT 조영제인 iodinate agents -> 섭취시 밝게 보임 => positive contrast
+- 물, 공기(발포제), oil -> 섭취 시 어둡게 보임 => negative contrast
+(12) 조영제-경구 조영제
+Barium sulfate: 비수용성 결정 분말로서 적절한 점막 도포가 가능해 위장관 검사에 가장 많이 기본으로 사용되는 조영제. 현재는 회사에서 단가가 맞지 않아 생산하지 않고 있음
+Gastrografin: 수용성 경구 조영제로 점막 도포가 잘 안되어 barium을 사용할 수 없는 경우에 사용
+- N-니트로소-메글루민(N-Nitroso-Meglumine)의 생산 가능성이 확인되고 발암성을 입증 받아, 2026년 2월 25일부터 사용이 불가능해지고 전량 회수 됨. 이후 CT 조영제를 대체 조영제로 사용
+(13) 조영제-혈관 조영제
+요오드화 조영제(Iodinate agents); CT 조영제
+- 인체의 혈관 내에 투여한 후 CT를 촬영하면 혈관 및 조직의 음영증가로 조직 분해능 향상(조영증강). 필요에 따라 경구 및 직장 내 투여 가능
+- Gastrografin 사용이 필요한 경우, Iohexol 제제를 대체 조영제로 사용할 수 있음(상품명: Omnipaque, Iobrix 등). 경구투여해도 인체에는 안전하나, 비용 문제 있음
+current status of contrast study: 바륨 사용이 점점 사라지는 이유
+- Replaced with endoscopy, CT & manometry / Labor-intensive(노동의 양 증가) / Less incentive(낮은 수가) / The blind leading the blind -> low quality (인수인계가 잘 이루어지지 않아 품질이 계속 떨어짐)
+(14) 위장관 조영술의 쓰임
+- 좁아져 endoscopy가 지나갈 수 없을 때 투시 검사로 lumen의 폭을 측정하고 여기에 맞는 스텐트를 넣음
+- total gastrectomy와 Esophagojejunostomy 뒤 음식물이 잘 내려가는지, leakage는 없는지 확인. 투시검사의 장점은 peristalsis를 직접적으로 볼 수 있다는 것
+- 수술 부위가 터져 leakage가 발생한 것도 볼 수 있으나 요즘은 더 잘 보이는 CT로 대체되는 중
+2. Esophagus (식도)
+- 정상 esophagus 영상에서 aortic arch, Lt. main bronchus, Lt. atrium 확인
+Esophageal Web 식도막: cervical esophagus에 막이 있는 congenital anomaly. 막 때문에 잘 안내려가서 식도 상부가 늘어남
+Esophageal peristaltic contraction 식도연동수축
+- primary는 음식을 내려보내는 것, secondary는 남은 음식물을 내려보내기위해 일어남. GERD나 노화로 역류가 발생하면 secondary peristalsis가 작동해 다시 내려보냄
+- peristaltic contraction은 투시 검사로 유일하게 볼 수 있음 (MRI로도 확인 가능하지만 비용 문제로 투시 검사로 진행)
+nonperistaltic contraction 비연동 수축: tertiary contraction, uncoordinated nonpropulsive segmental contraction. simultaneous nonperistaltic contraction을 볼 수 있음 (두꺼운 횡단 주름). peristalsis와 상관없이 수축이 일어난 것
+(1) Motility disorder of Esophagus 식도운동장애
+역류성 식도염(Reflux Esophagitis/GERD): 역류 때문에 점막이 부어서 주름이 매끄럽지 않고 노들노들(irregular)해 보이게 됨
+Achalasia(이완불능증): Esophagography 26Pま
+- Achalasia: failure to relax. Characterized by lower esophageal sphincter (LES) dysfunction and aperistalsis
+- a smooth, symmetrically tapered, beak-like appearance of lower end of esophagus
+- 만성적인 LES 이완 실패로 인한 기능적 무이완 상태. 아래는 안늘어나고 위에는 굉장히 많이 늘어나 새 부리 모양(Bird's beak appearance)으로 생김. 주로 고령에서 생김
+Diffuse Esophageal Spasm 광범위 식도경련수축: corkscrew 코르크따개 or rosary bead 염주알 appearance. contraction이 순서대로 이루어지지않고 동시에 전 층에서 일어나서 발생. 환자는 드묾
+(2) Esophageal cancer 식도암
+Early Esophageal cancer 조기식도암: 내시경에서 융기를 확인 가능
+Advanced Esophageal cancer 진행성식도암: 크기가 커지고 전 층을 침범함. 요즘은 다 CT로 진행
+Advanced Esophageal cancer: CT 26Pま - esophagus가 굉장히 두꺼워진 것을 볼 수 있음. 환자들은 좁아진 esophagus 때문에 잘 못 먹음. 스텐트를 넣으면 esophagus가 넓어짐. 금속은 밝게 보임
+pf) 투시 검사 시험에는 나오지 않지만 소화기 파트에서 매우 중요하다고 하셨습니다.
+(3) Benign Esophageal Tumor
+Leiomyoma 평활근종: esophagus는 운동을 많이 해야 해서 serosa가 없고 muscle이 발달되어 있음 -> Leiomyoma가 많이 발생. 툭 튀어 나온 것을 확인할 수 있음
+Esophageal rupture 식도파열: Boerhaave's syndrome. mainly, posterolateral wall of distal Eso., Lt. - 주로 천공은 좌측 후방으로 된다. 오른쪽은 심장이 막고 있어서 특징적으로 왼쪽, 뒤쪽으로 조영제가 새게 됨. 구토 시 찢어지는 기전이 가장 흔함
+Esophageal hiatal hernia: Sliding vs. Paraesophageal 26Pま
+- sliding hiatal hernia는 위-식도 접합부, lower esophageal sphincter (LES)가 같이 빠져나간 것. 가상의 diaphragm 선을 넘어 LES가 빠져나감
+- paraesophageal hernia는 위만 식도 옆으로 탈출. 2가지 타입이 동시에 발생하는 mixed type도 존재
+3. Stomach & duodenum (위와 십이지장)
+Normal: Areae gastricae (위소구): villus structure들 존재. 정상 areae gastricae는 2~3mm 크기의 다각형 융기
+- 정상적으로 위는 lymphoid follicle이 없어야 한다. GI tract에서는 목과 Peyer's patch에 강력한 lymphoid follicle 존재
+Gastric polyp 위폴립: 볼록 튀어나온 폴립
+Gastric ulcer (위궤양): 조영제를 채운 후 촬영하면 주변과 경계되는 ulcer를 확인 가능. 누르고 찍기도 함
+H. pylori gastritis 헬리코박터 위염 vs. Normal
+- H. pylori는 위산에 죽지 않음. 이를 퇴치하기 위해 lymphocyte가 와서 submucosa에 follicle을 만들게 됨 (영상에서 1mm 크기의 작은 둥근 음영들 관찰)
+- multiple로 만들어지고 지속 감염, 만성 시 adenocarcinoma와 lymphoma발생 위험
+Erosive gastritis (미란성 위염): erosion이 생겼을 때 가운데가 pinpoint처럼 됨
+Advanced gastric cancer (AGC): 과거에는 자세를 바꾸고 flow 기법과 compression을 이용해 사진을 찍었음. gastric outlet obstruction이 있으면 스텐트를 넣을 때 투시 검사를 이용
+pT2 Gastric Cancer: endoscopy로 ulcer를 확인하고 CT를 3D로 한 virtual gastroendoscopy로 두꺼워진 곳을 봄. muscle layer까지 침범하면 T2
+- 전 세계의 gastric cancer의 70%가 극동 아시아에서 발생. 위암 검진을 많이 시행해 조기에 발견되어 70-80%가 EGC로 진단됨
+- EGC staging with CT gastrography: 투시 검사 정확도는 떨어져서 endoscopy와 CT검사를 이용해 staging을 함. endoscopy로 cancer를 발견하면 3D virtual gastroendoscopy를 만들고 단면을 보고 tumor staging을 진행
+4. Small Bowel
+상장간막 동맥증후군(SMA Syndrome): 조영제가 duodenum을 넘어가다 끊김. duodenum 3rd part(십이지장 3부)가 SMA 아래로 지나가는데, 너무 얇아져 눌리게 되어 물질 통과가 어려워진 것. 자세를 바꾸면 물질이 넘어가게 됨. CT로도 하지만 투시로 진단을 함
+Peutz-Jeghers syndrome(PJS): 온몸에 hamartoma(과오종)가 생기고 입술에 pigmentation이 생기고 small bowel에 nodule(polyp)들이 생김. small bowel에는 endoscopy가 들어갈 수 없어서 투시로 진단을 함 (or Capsule endoscopy)
+Crohn's disease with enteroenteric fistula: 볼록 튀어나오거나 짧아진 부분, 장끼리 연결된 enteroenteric fistula
+Crohn's disease with Cobblestone appearance: 자갈길과 비슷하게 생김. String sign; 장관 협착과 같은 Crohn's disease의 특징적 소견. 요즘 CT와 MRI로 검사
+Small bowel Lymphoma 26Pま: 갑자기 넓어지고 표면이 거칠어짐. CT에서 가운데 lumen이 확장된 것이 lymphoma의 특징적 소견. 보통 Wall thickening이 일어나면 통로가 좁아지는데 lymphoma는 특징적으로 넓어짐. aorta주변에 lymph node가 많은 것을 볼 수 있음
+대장 조영술(colon study): 바륨(조영제) 또는 발포제를 집어 넣음. 스카우트 사진을 제일 처음 찍고, 조영제를 넣고 자세를 바꿔가며 찍음. 옆으로 누우면 바륨이 무거워 아래로 쏠림. 지금은 colonoscopy로 진행
+colon cancer 대장암 26Pま: apple core appearance
+diverticulosis vs. polyposis (FAP:Familial adenomatous polyposis): diverticulosis는 바깥쪽에 multiple한 outpouching sac, polyposis는 안쪽으로 multiple한 polyp들 (FAP환자)
+Crohn's disease-colon: small bowel 뿐만 아니라 대장에도 생김. active stage에서 cobblestone, terminal stage로 가면 filiform polyps. Pseudopolyp (inflammatory polyp)또한 특징
+Ulcerative colitis 궤양성 대장염: barium enema에서 superficial ulcer들이 많이 생김
+Ulcerative colitis Chronic 26Pま: 볼록한 구조인 colonic haustral markings가 소실되고 매끈해짐 -> Lead pipe appearance
+- 요즘은 CT로 ulcerative colitis를 바로 진단. endoscopy로 biopsy를 해도 애매할 때 CT로 종합해서 판단
+5. 간담도계 검사
+투시조영(fluoroscopy)-간담도계 검사법
+- 경피경간 담도 조영술 (Percutaneous transhepatic cholangiography)
+- 내시경적 역행성 담도 조영술(Endoscopic retrograde cholangiography)
+- 수술적 담낭조영술(Operative cholangiography)
+- T-자관 담관조영술(T-tube cholangiography)
+- 해부학적 경로: Left/Right hepatic duct → Common hepatic duct → Cystic duct 합류 → CBD → Ampulla of Vater
+- pancreatic duct는 2mm를 넘어가면 안되고 CBD는 65세 이하 8mm 이하, 65세 이상 10mm 이하까지 정상
+- 막히면 위쪽이 늘어남. ERCP와 MR cholangiography를 동시에 진행하는 경우가 많음
+pf) clonorchis sinensis(간흡충), Paragonimus westermani(폐흡충)은 광주가 endemic area여서 알아두면 좋을 것 같다고 말씀하셨습니다.
+Recurrent Pyogenic Cholangitis 재발화농성담관염: 정상과 비교해 늘어나 있고 bile duct가 잘 안보임. arborization(나뭇가지 모양)이 특징적
+Severe infection of Clonorchiasis 간흡충증 26Pま
+- ERCP를 확대하면 간흡충이 들어가 있는 것을 볼 수 있음. 우리나라 담관암의 70~100% 연관, 20~30년 후 담관암(Cholangiocarcinoma) 발생
+- 성충 크기: 5mm (진입 시 2~3mm). 민물고기 섭취시 감염 가능. biliary tract를 타고 몸이 걸릴때까지 올라가고 걸린 부분은 늘어나게 됨. 완치 어려움 (기계적 제거 불가)
+- 평상시보다 bile duct가 훨씬 더 많아 보임 -> 'too many duct sign'
+형성 평가 25ま
+- 26pf) 가스트로그라핀은 2월 25일로 전량 회수하여 외울 필요가 없고 시험 문제에는 나오지 않는다고 말씀 하셨습니다. 투시 검사를 단독으로 하는 경우는 현재 거의 없고 계속 줄어들고 있다고 하셨습니다.
+6. 25년 기출 해설에 적힌 조영제 비교
+Barium sulfate 금기 25Pま: 위장관 외부로 노출될 경우(Leakage) 화학적 복막염 및 심한 섬유화를 일으킬 수 있으므로 Large bowel obstruction, GI perforation, 수술환자, 변비환자 경우에 금지. GI perforation은 복강 내 유출로 chemical peritonitis 초래 가능 (절대 사용 금지). 소량 aspiration 되도 상관없음
+Gastrografin: Iodine을 함유하는 수용성 조영제. 위장관 천공이 의심되거나 large bowel obstruction이 의심될 때 사용
+- 금기 Pulmonary aspiration : osmolality가 높은 물질이므로 pulmonary edema 유발 (사레 들린 사람과 tracheoesophageal fistula 있는 신생아 사용x)
+- 금기 Diarrhea : 더 악화시킴 (전해질 불균형 야기)
+- 23추가) high grade bowel obstruction 경우엔 희석되지 못할 것이므로 금기. 수술 후의 환자 (gastrojejunostomy 등)의 leakage evaluation, GI motility확인에 쓰임
 ▶ 정리표
 투시 - 투시의 특징: 낮은 선량의 X선을 이어서 쏘아 움직임을 실시간으로 봄. 중재시술 유도에도 씀
 투시 - 이중조영: 바륨으로 점막을 바르고 발포제의 공기로 부풀려 작은 점막 병변을 봄
@@ -15,10 +148,3 @@
 대장 - 대장암: 사과 속처럼 짧고 갑작스러운 협착(apple core)
 대장 - 궤양성 대장염: 길고 고르게 침범해 주름이 없는 lead pipe 모양
 담도 - 담도조영: PTC, ERCP, T-tube 조영. 온쓸개관은 8mm까지 정상(65세 이상 10mm)
-▶ 기출 해설 정리
-투시(fluoroscopy)는 X선을 낮은 선량으로 이어서 쏘아 움직임을 실시간으로 보는 검사입니다. 삼킴과 장의 연동운동처럼 움직이는 모습 자체가 진단에 쓰이고, 중재시술을 할 때 영상 유도에도 씁니다.
-투시는 연속된 영상으로 시간에 따른 변화를 보고, 일반영상은 한순간의 정지영상을 얻습니다. 중재시술의 유도에는 실시간으로 볼 수 있는 투시가 맞습니다.
-가스트로그라핀은 요오드가 든 수용성 조영제입니다. 점막을 코팅해 자세히 보여 주는 것은 바륨입니다. 가스트로그라핀은 폐로 넘어가면 폐부종을 일으킬 수 있어 흡인 위험이 있으면 쓰지 않습니다. 천공이 의심될 때는 복막염을 일으키는 바륨 대신 수용성 조영제를 고르고, 장폐색에서 금기인 것은 바륨입니다.
-상복부 불편감으로 위와 십이지장을 보는 검사는 UGI series이고, 점막을 자세히 보려고 바륨(Barium sulfate)을 씁니다. 사진에 바륨을 바른 위와 십이지장이 보입니다. 천공이 의심될 때만 수용성 조영제로 바꿉니다.
-아래식도조임근(LES)이 이완되지 않아 식도 아래쪽이 새 부리처럼 좁아지고(bird's beak) 그 위가 늘어나 있으면 식도이완불능증(achalasia)입니다. LES가 이완되지 않는 것이 병의 본질이므로 ③은 반대입니다. 식도암은 불규칙한 점막 파괴와 갑작스러운 협착으로 보입니다.
-대장조영술에서 장 안이 사과를 베어 먹고 남은 속처럼 짧게 좁아지는 소견(apple core)과 CT의 벽 비후는 대장암의 전형적인 모습입니다. 궤양성 대장염은 길고 고르게 침범해 lead pipe처럼 보이고, 크론병은 조약돌 모양과 string sign, 누공이 특징입니다.
