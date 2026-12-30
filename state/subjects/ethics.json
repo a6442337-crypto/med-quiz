@@ -1,0 +1,17 @@
+{
+ "status": "done",
+ "verified": true,
+ "level": "검안",
+ "years": [
+  2026,
+  2025,
+  2023
+ ],
+ "missing_years": [
+  2024,
+  2022,
+  2021,
+  2020
+ ],
+ "updated": "2026-12-30"
+}
