@@ -84,6 +84,7 @@ python3 tools/ask_index.py add <slug> --lec 1 --title 강의명 --prof 교수 --
    "src":"26 학습부 08번 · 소아 경련성 질환"}]}]}
 ```
 - `html`: 표 조각(`<table>…</table>`, 스크립트·`data:` 그림 없이). 파일은 `data/<slug>/summary/`에 두고 빌드 때 페이지에 그대로 들어갑니다 → 글자라서 확대해도 선명하고 가볍습니다. 표 안 그림은 `<img src="summary/….jpg" loading="lazy">`로 `<slug>/summary/`의 파일을 참조합니다. 표 서식은 `src/summary.html`의 `.sheet` CSS(열 5개 표는 `class="w5"`·`wide`(900px), 4개는 `w4`(640px)). 화면이 이 너비보다 좁으면 표를 그 너비로 그린 뒤 화면에 맞게 통째로 줄이고, 누르면 전체 화면 '크게 보기'(두 손가락 확대·끌기, −/+/맞춤 버튼)로 연다. 칸 글자 넘침 방지: 빌드와 `tools/summary_render.js`가 글자 사이 가운뎃점(`a·b·c`) 뒤에 `<wbr>`을 넣고, 칸에 `overflow-wrap:anywhere`를 둬 긴 영문 단어도 옆 칸으로 넘치지 않는다(2026-12-10).
+- 출제 표시(`26Pま`·`23ま`·`王Pま`·`26pf`)는 글자 괄호 `(26Pま)`로 적지 않고 `<span class="wtag">26Pま</span>` 태그로 답니다. 항목 이름이든 칸 안 문장이든 해당 말 바로 뒤에, 연도마다 하나씩 붙입니다(사용자 요청 2026-12-30, 임상표현2). 태그는 행 키에서 빠지므로 `concepts.json` 참조에도 적지 않습니다.
 - 바깥 링크(선택, https 주소만, 새 탭): summary.json 맨 위에 `links: [{"label": "…", "url": "https://…"}]`를 넣으면 요약자료 맨 위 「전체 표 PDF 한 번에 받기」 버튼 바로 오른쪽에 버튼이 생깁니다(감각계학: 안와 3D 시뮬레이터, 2026-12-12). 교수 항목에 같은 형식의 `links`를 넣으면 그 교수님 칸의 「전체 표 PDF 받기」 오른쪽에 생깁니다.
 - 합본 PDF: 빌드가 교수님별 표 PDF(`pdf`)를 파트 순서대로(총정리는 맨 뒤) 이어 붙여 `<slug>/summary/all.pdf`를 만들고, 요약자료 페이지 맨 위에 「전체 표 PDF 한 번에 받기」 버튼을 띄웁니다(책갈피: 교수님 › 표 제목). 교수님마다 펼친 칸 맨 위에도 「○○ 교수님 전체 표 PDF 받기」가 생깁니다(표 2개 이상이면 `<slug>/summary/prof-NN.pdf` 합본, NN은 파트 순서 · 1개면 그 표 PDF). 원본 PDF 해시를 `data/<slug>/summary_merged.json`에 적어 두어 원본이 그대로면 다시 만들지 않습니다.
 - `img`·`pdf`: 받기 링크로 붙습니다(`html`이 없으면 `img`를 사진으로 보여 줌). 파일은 `<slug>/summary/`에 영문·하이픈 이름으로.
