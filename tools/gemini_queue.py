@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Gemini에게 맡길 일 목록. 원격 브랜치 gemini-queue의 jobs/<id>.json 하나가 일 하나다(main과 이어지지 않는 별도 브랜치라 사이트를 다시 배포하지 않는다).
+"""Gemini 초안 받기(fetch). 일 목록은 2026-12-30부터 쓰지 않는다: gemini-runner 커넥터로 바로 맡긴다(docs/gemini-handoff.md).
+
+아래는 옛 방식(매시간 자동화)의 설명이다. 원격 브랜치 gemini-queue의 jobs/<id>.json 하나가 일 하나다(main과 이어지지 않는 별도 브랜치라 사이트를 다시 배포하지 않는다).
 
   python3 tools/gemini_queue.py add --kind summary --slug forensic --lec 4 [--lec 5 …] [--ids 25-21,23-25] [--n 6] [--note "…"] [--blind]
   python3 tools/gemini_queue.py list            상태: 대기 / 초안 도착 / 끝남
@@ -69,6 +71,8 @@ def state(j, rem):
 
 
 def add(a):
+    if not a.old:
+        sys.exit("이 목록은 2026-12-30부터 쓰지 않음. gemini-runner 커넥터의 start_draft로 맡길 것(docs/gemini-handoff.md). 커넥터가 안 되면 Claude가 직접 한다.")
     for l in a.lec:
         if not (R / 'data' / a.slug / 'ask' / f'lec{l:02d}.txt').exists():
             sys.exit(f'강의 본문 없음: data/{a.slug}/ask/lec{l:02d}.txt (학습부를 먼저 색인에 넣을 것)')
@@ -107,6 +111,7 @@ def main():
     p.add_argument('--mode', choices=('pm', 'rt'))
     p.add_argument('--note')
     p.add_argument('--blind', action='store_true')
+    p.add_argument('--old', action='store_true', help='매시간 자동화를 다시 쓰기로 했을 때만')
     sp.add_parser('list')
     sp.add_parser('next')
     for c in ('fetch', 'done'):
