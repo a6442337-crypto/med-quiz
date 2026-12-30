@@ -15,6 +15,8 @@ R = pathlib.Path(__file__).resolve().parent.parent  # 기본 파이썬만으로 
 
 HEAD = ['분류', '개념', '핵심 내용', '비교 · 예시', '기출 포인트']
 COLS = [9, 15, 35, 20, 21]
+MAXROWS = 20  # 요약표 줄 수
+MEMO = re.compile(r'doubts|skipped|\d{2,3}줄|사이트 (?:답|정답)|(?:초안|검안)본|gemini', re.I)  # 학생에게 보이는 칸에 쓰면 안 되는 내부 메모
 LONG = 240  # 한 칸 글자 수가 이보다 길면 주의
 NEAR = 2  # 출제 표시는 인용한 줄의 앞뒤 몇 줄까지 근거로 본다(표시만 다음 줄에 있는 경우)
 # 22ま · 21,22,23Pま · 18~20ま · 王ま · Pま
@@ -163,6 +165,9 @@ def check_summary(d, lines, past):
         for qid, ans in re.findall(r'(\d\d-(?:2Q-)?\d+)\D{0,3}정답 ?([①-⑤])', plain(' '.join(cells))):
             if qid in past and ans not in str(past[qid].get('A', '')):
                 e.append(f"{qid} 정답은 {past[qid].get('A')}인데 {ans}로 적음")
+        memo = MEMO.search(plain(body))
+        if memo:
+            e.append(f'내부 메모가 칸에 들어감: "{memo[0]}"')
         if any(len(plain(c)) > LONG for c in cells):
             w.append(f'한 칸이 {LONG}자를 넘음(개념을 나눌 것)')
         given = r.get('marks') if isinstance(r.get('marks'), list) else []
@@ -177,6 +182,11 @@ def check_summary(d, lines, past):
         lost = nums(' '.join(cells)) - nums(proof)
         if lost:
             w.append(f"근거 줄에 없는 숫자: {' '.join(sorted(lost))}")
+    if len(rows) > MAXROWS:
+        errs.append(f'줄이 {len(rows)}개로 너무 많음(최대 {MAXROWS}줄, 출제 표시와 기출이 없는 내용부터 뺄 것)')
+    bare = [r.get('name') for r in rows if not r.get('marks') and isinstance(r.get('cells'), list) and not plain(str((r['cells'] + [''] * 3)[2])).strip()]
+    if len(bare) > len(rows) / 4:
+        warns.append(f'출제 표시도 기출도 없는 줄이 {len(bare)}개: {bare[:6]}')
     skipped = {x.get('l') for x in d.get('skipped') or [] if str(x.get('why', '')).strip()}
     for i, s in enumerate(lines):
         if '26Pま' in marks(s) and i not in skipped and not any(abs(i - u) <= NEAR for u in used):
