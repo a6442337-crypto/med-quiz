@@ -1,12 +1,280 @@
-[2025 학습부 저혈압 02번(검안) · 부신성 쇼크(김진화) — 2026 강의 09]
-작년 검안 팁: 병력청취(Hx. taking)가 가장 중요, 3차성(의인성) 부신기능저하와 의인성 쿠싱증후군을 챙길 것. 15분 정도의 짧은 수업.
-호르몬은 대사·혈압·호흡·혈당·전해질에 영향을 주므로 균형이 깨지면 쇼크가 온다. 쇼크 환자가 오면 혈당(23ま), 혈압·활력징후, 갑상선을 가장 먼저 확인(25pf).
-내분비 쇼크 원인: 혈당(HHS, DKA, 저혈당), 갑상선(갑상선 폭풍, 점액부종 혼수), 부신(glucocorticoid 부족), 뇌하수체(범뇌하수체기능저하증, 뇌하수체 수술 뒤 호르몬 보충 누락).
-증례(23Pま, 23ま): 길에서 쓰러져 의식이 없는 당뇨약 복용 환자 → 혈당 검사가 최우선(19 mg/dL) → 의식이 없으니 포도당 정맥 투여 → 이후 원인(식사 거름, 약만 먹음, 운동) 평가.
-부신 호르몬 중 쇼크와 직접 관련된 것은 glucocorticoid(25Pま). HPA 축 음성되먹임. cortisol은 아침 8시에 최대(일중 변동), 스트레스 때 증가. 결핍이 의심되면 아침에 측정.
-부신성 쇼크 특징(25Pま): 저나트륨혈증(glucocorticoid가 mineralocorticoid 수용체에도 작용), 수액·승압제에도 오르지 않는 저혈압, 저혈당. 저나트륨 → 구토 → 악화의 악순환.
-종류: 1차성(부신 자체, 자가면역·결핵·전이암, 우리나라에선 드묾, ACTH 증가·색소침착), 2차성(뇌하수체, Sheehan 증후군·단독 ACTH 결핍, ACTH 증가 없음), 3차성=의인성(가장 흔함, 23ま 23·25Pま): 외부 스테로이드로 HPA 축이 억제된 상태에서 갑자기 중단하거나 스트레스가 오면 cortisol을 못 만들어 쇼크.
-의인성 쿠싱증후군(23ま 25Pま): 외부 스테로이드로 생긴 moon face, 중심형 비만, buffalo hump. 스테로이드 투여력(먹는 약·연고·관절주사·피부과 약)을 반드시 물어보고, 의식이 없으면 보호자·목격자 진술임을 기록.
-진단: ACTH 자극검사(Synacthen 주사 후 30·60분 cortisol 18 이상이면 정상, 23Pま), 결과까지 3~5일 걸리므로 강하게 의심되면 스테로이드를 먼저 투여. 무작위 ACTH는 낮게 나옴.
-치료: 가장 생리적인 hydrocortisone(평소 15~25 mg을 2~3회 분할), 쇼크 같은 응급엔 정맥 100 mg. 수술·마취 같은 스트레스에는 stress dose. 너무 강한 스테로이드를 주면 의인성 쿠싱을 유발(25Pま).
-마무리: 승압제·수액에도 혈압이 오르지 않고 Na이 낮으면 부신성 쇼크를 의심하고 외부 스테로이드 이력을 꼭 확인.
+임상표현2 저혈압 – 김진화 교수님 09번
+부신성 쇼크 (2026/12/30)
+< 2026 부신성 쇼크 >
+1. 쇼크와 내분비 질환
+임상표현2 저혈압 – 김진화 교수님 09번
+부신성 쇼크 (2026/12/30)
+2. Adrenal insufficiency의 분류와 삼차성
+3. 일차성 및 이차성 부신기능저하증
+4. Primary vs. Secondary adrenal insufficiency
+5. Case : 교수님께서 소개하신 국시 문제
+6. Adrenal insufficiency의 검사 및 치료
+7. 어떤 경우에 부신성 Shock을 의심할까?
+<기출문제>
+<2026 강의>
+1. 쇼크와 내분비 질환
+임상표현2 저혈압 – 김진화 교수님 09번
+부신성 쇼크 (2026/12/30)
+(1) Shock이란?
+- 조직에 필요한 만큼 산소가 공급되지 않아 장기의 기능이 떨어지는 상태
+- 뇌로 산소가 가지 않으면 의식을 잃고 coma에 빠질 수 있다. 심장도 마찬가지로 산소가 공급되어야 수축할 수 있다.
+- 산소를 운반하는 것은 혈액이므로 각 장기에 혈액이 충분히 공급되어야 한다.
+pf) 그럼 왜 혈압이 떨어질까요?
+① 교통사고, 분만 중 출혈, acute GI bleeding 등으로 피를 많이 흘린 경우 → 순환혈액량 ↓
+② 심장에 문제가 있어 혈액을 충분히 내보내지 못하는 경우 → 심박출량 ↓
+③ 내분비 질환이 있는 경우 → 갑상선호르몬, catecholamine 등 여러 호르몬이 혈압과 연관됨
+(2) 내분비 질환과 관련된 쇼크
+- DKA, HHS : 심한 고혈당 → 삼투성 이뇨 → 탈수 및 체액량 감소 → 저혈압
+- 갑상선호르몬이 과다한 경우(thyroid storm), 부족한 경우(myxedema coma) 모두 가능
+- 부신수질에서는 catecholamine이, 부신피질에서는 아래 세 종류의 호르몬이 분비된다.
+(3) 부신피질에서 분비되는 호르몬
+① Mineralocorticoid (aldosterone) : volume 조절
+- 체액량이 부족해지면 신장의 juxtaglomerular cell에서 renin 분비 ↑ → angiotensin II ↑ → 부신피질에서 aldosterone 분비 ↑
+- Aldosterone은 신장에서 Na+ 재흡수 ↑, K+ 배설 ↑ → Na+을 따라 물도 재흡수되어 체액량 유지
+② Glucocorticoid (cortisol) : 혈관의 tone과 심박출량 유지
+- 혈관이 수축 자극에 반응할 수 있게 하고 심장이 제 기능을 하는 데에도 관여
+- Cortisol 부족 → 혈관의 긴장도 ↓, 심박출량도 감소할 수 있음 → 혈압 ↓
+③ Androgen : 혈압 유지에 미치는 영향은 미미함
+2. Adrenal insufficiency의 분류와 삼차성
+(1) 어디에 문제가 생겼는가?
+- HPA axis : 시상하부(CRH) → 뇌하수체 전엽(ACTH) → 부신피질(cortisol)
+- Cortisol은 시상하부와 뇌하수체에 negative feedback을 한다.
+① Primary : 부신 자체에 문제가 생겨 cortisol을 만들지 못하는 경우
+② Secondary : 뇌하수체에 문제가 생겨 ACTH가 충분히 분비되지 않는 경우
+③ Tertiary : 시상하부 자체의 병변은 매우 드물고 외부에서 투여한 steroid에 의한 HPA axis 억제를 강조하심
+(2) Iatrogenic Cushing syndrome with adrenal insufficiency 25ま
+pf) 밖에서 스테로이드가 계속 들어오는데 내가 왜 굳이 코르티솔을 만들어야 돼요?
+- 경구약이나 주사제로 glucocorticoid를 장기간 투여 → negative feedback에 의해 CRH, ACTH 분비 ↓ → 부신에서 자체적으로 생산하는 cortisol ↓
+- 겉으로는 steroid 과다에 의한 Cushingoid appearance를 보인다. 체중 증가, DM, HTN, osteoporosis 등이 동반될 수 있다.
+- 그런데 정작 본인의 HPA axis는 억제되어 있다. 즉, 외인성 steroid에 의한 쿠싱증후군과 내인성 cortisol 생성 저하가 공존할 수 있다.
+→ 스테로이드 투여력 확인 필요 25ま
+(3) 그러면 이 환자에서 언제 Shock이 올까?
+- 평소에는 몸이 필요로 하는 양만큼 외부에서 steroid가 들어오므로 혈압을 유지할 수 있다.
+- 어느 날 투약을 갑자기 중단하면? → 외부 공급은 당장 끊기지만 부신은 바로 일을 시작하지 못한다.
+- HPA axis가 회복되기까지 시간이 걸린다. 이 사이에 cortisol이 부족해지면 혈압이 떨어지고 shock까지 올 수 있다.
+HPA axis가 억제된 환자에서는 오남용으로 인한 경우라도 steroid를 갑자기 끊지 않는다! 26Pま
+① 허리, 무릎 통증 등으로 장기간 무분별하게 사용한 경우
+- 최종적으로 중단하더라도 HPA axis가 회복될 시간을 주면서 용량을 서서히 감량(tapering)
+② 기저질환의 치료를 위해 장기간 steroid가 필요한 경우
+- 자가면역질환, 중증 천식, 피부과 질환 등으로 약을 중단하면 원질환이 악화될 수 있다.
+- 쿠싱양 변화가 있다고 무조건 끊는 것이 아니라 원질환 치료에 필요한 용량은 유지한다.
+3. 일차성 및 이차성 부신기능저하증
+(1) Primary adrenal insufficiency
+① 부신 자체가 손상되는 경우
+- TA 등 외상으로 양측 부신에 출혈(hemorrhage) 또는 손상이 발생한 경우
+- 부신의 악성 종양, lymphoma, 다른 장기의 암이 부신으로 전이(metastasis)된 경우
+- 감염 : 특히 결핵(TB). 이외에도 세균, 진균 등이 혈행성으로 부신을 침범할 수 있다.
+② 부신에서 steroid hormone을 합성하는 과정에 문제가 있는 경우
+- 갑상선호르몬의 원료가 요오드라면 부신피질호르몬의 공통 전구체는 cholesterol이다.
+- Cholesterol로부터 여러 효소가 작용하여 mineralocorticoid, glucocorticoid, androgen이 만들어진다. 유전자 이상으로 특정 효소가 결핍되면 그 단계 이후의 합성에 문제가 생긴다.
+Ex) 11β-hydroxylase가 관여하는 단계에서 11-deoxycortisol → cortisol로 전환된다. 어느 효소가 결핍되었는지에 따라 부족해지는 호르몬과 전해질 소견은 달라진다.
+- 효소 기능이 거의 없으면 대개 소아기에 발견된다. 일부 기능이 남아 있으면 성인까지 지내다가 stress 상황에서 증상이 나타나기도 한다.
+③ Cortisol이 안 만들어지면 뭐가 올라갈까? → ACTH ↑
+- 뇌하수체는 정상인데 cortisol이 부족 → negative feedback ↓ → ACTH 분비 ↑
+- TA 등으로 급성으로 발생한 경우에는 피부 변화가 뚜렷하지 않다. 반면 부신결핵, 효소 결핍 등으로 ACTH가 장기간 상승하면 멜라닌 생성 ↑ → 피부, 점막의 과색소침착
+- 특히 효소 결핍의 경우 합성 과정은 막혀 있는데 ACTH가 양쪽 부신을 계속 자극한다. → bilateral adrenal hyperplasia
+pf) 거꾸로 성인에서 CT를 찍었는데 양쪽 부신이 다 커져 있다면?
+- ACTH를 확인한다. ACTH가 높고 cortisol이 낮다면 합성 효소의 이상을 의심할 수 있다. 성인까지 잘 지냈다면 부분적인 효소 결핍을 고려하여 유전자검사까지 진행하기도 한다.
+(2) Secondary adrenal insufficiency
+- 뇌하수체의 ACTH 분비 부족 → 부신 자극 ↓ → cortisol ↓
+- Isolated ACTH deficiency는 드물다. 다른 뇌하수체호르몬도 같이 부족한 panhypopituitarism을 더 흔히 볼 수 있다. → 갑상선호르몬, 성호르몬 등도 감소 가능
+- 원인 : 외상, 뇌하수체 종괴(adenoma 등) 내 출혈, 뇌하수체 또는 주변부 수술, Sheehan syndrome
+- Sheehan syndrome : 분만 시 대량 출혈 → 뇌하수체 허혈성 손상 → ACTH를 포함한 여러 호르몬의 분비 감소
+4. Primary vs. Secondary adrenal insufficiency 26Pま
+26pf) 이게 오늘 수업의 하이라이트예요. 일차성과 이차성의 가장 큰 차이가 뭘까요?
+(1) Sheehan syndrome 환자의 예
+- 몸이 좋지 않아 내원한 여자 환자. 병력을 물어보니 “우리 막내가 지금 스무 살인데, 그 애를 낳을 때 피를 굉장히 많이 흘렸어요. 그때 폐경이 왔어요.”
+- 분만 당시 이미 뇌하수체가 손상되었다면 ACTH와 cortisol이 부족했을 텐데, 왜 그동안 조금 허약하기만 하고 shock 없이 지내실 수 있었을까?
+→ Aldosterone 분비가 유지되기 때문! 26Pま
+- Cortisol 분비는 주로 뇌하수체의 ACTH에 의해 조절된다.
+- Aldosterone 분비는 주로 신장에서 시작하는 renin-angiotensin system에 의해 조절된다.
+(2) 일차성 : cortisol ↓, aldosterone ↓
+① 부신피질의 광범위한 손상 → aldosterone ↓ → Na+ 재흡수 ↓ → Na+ 및 수분 소실 → 체액량 ↓
+② 동시에 K+ 배설도 감소 → hyperkalemia
+③ Cortisol까지 부족 → 혈관 tone ↓, 수분 배설 장애 → 저혈압과 저나트륨혈증이 더 심해질 수 있다.
+→ Hyponatremia 25ま + hyperkalemia. 두 호르몬이 모두 부족하여 shock이 더 심하게 올 수 있다.
+(3) 이차성 : cortisol ↓, aldosterone 분비는 대체로 유지
+- ACTH가 부족해도 renin-angiotensin system은 살아 있다. → K+ 배설이 유지되어 보통 혈중 K+은 정상이다.
+pf) 그런데 이차성에서도 hyponatremia가 와요. Aldosterone이 나오는데 왜 그럴까요?
+- Cortisol 부족 → 혈관 tone ↓ → 유효순환혈액량 감소를 감지하고 수분을 붙잡으려 한다 → ADH 분비 ↑
+- Vasopressin(ADH, AVP) ↑ & 신장 집합관에서 AQP2를 통한 물 재흡수 ↑ → Na+에 비해 물이 많아져 혈중 Na+ 농도 ↓ (SIADH와 유사)
+→ Hyponatremia 25ま + 대개 정상 K+. 이차성에서도 심한 stress가 가해지면 shock이 올 수 있다.
+저혈압에 Na+이 낮다면 K+도 같이 보자. K+이 높으면 일차성, 정상이면 이차성도 고려!
+5. Case : 교수님께서 소개하신 국시 문제
+pf) 실제 응급실에서는 시험 문제처럼 누가 검사 결과를 알려 주지 않아요. 오더를 내는 사람이 여러분이에요.
+(1) 응급실에 Shock 상태로 내원한 35세 남자
+- 평소 건강하게 지내던 남자로 BP 70/40 mmHg. 교통사고나 수술을 받은 적도 없고 토혈 등 뚜렷한 출혈 소견도 없다.
+- 저혈압의 원인은 다양하다. 출혈이 있는지, 심장에 문제가 있는지, 호흡곤란이 동반되는지 확인한다. 발열이 동반된다면 sepsis도 생각해야 한다.
+- CBC(Hb, WBC 등), 염증 수치(CRP, ESR 등), electrolyte, 혈당 등을 확인한다. 검사와 병력 청취, 응급처치는 동시에 진행한다.
+검사 결과) Na+ 110 mmol/L, glucose 76 mg/dL
+- 심한 hyponatremia가 있다(기준 : 125 mmol/L). 혈당은 저혈당에 해당하지 않는다(기준 : 70mg/dL).
+추가 Hx. 및 신체진찰)
+① 5년 전 결핵을 진단받았으나 치료를 받다 말다 하였다.
+② 이틀 전 음식을 잘못 먹고 배탈이 나서 구토를 심하게 하였다.
+③ 얼굴을 보니 피부가 좀 더 까만 것 같다.
+Q. 이 환자에서 다음으로 시행할 검사와 처치는? 수액은 무엇을 줄 것인가?
+(2) 왜 부신기능저하증을 의심할까?
+- 결핵 치료를 제대로 받지 않았다. → 결핵의 부신 침범 가능성. 피부 과색소침착도 만성적인 ACTH 상승을 시사한다. → Primary adrenal insufficiency 의심
+- 평상시에는 버틸 수 있었으나 장염, 구토와 같은 stress 상황에서는 cortisol이 더 많이 필요하다. 이때 부신에서 충분히 분비하지 못하여 adrenal crisis로 내원했을 가능성
+pf) Na+이 떨어져서 구토를 했을까요, 구토를 해서 Na+이 더 떨어졌을까요? 아마 둘 다 영향을 줬을 거예요.
+(3) 우선 혈압을 회복시키기 위해 어떤 수액을 줄까?
+① 0.9% Normal saline (NS) : 순환혈액량을 회복시키기 위해 우선 투여
+② 5% D/W : 포도당이 대사되면 자유수(free water)가 남으므로 shock의 초기 혈관 내 용적 보충에 부적절. 혈당 76이 이 환자의 shock을 설명하지는 못한다.
+- 실제 저혈당이 동반되면 포도당을 별도로 보충한다.
+③ 이뇨제 : 이미 체액량이 부족한 환자에서 저혈압을 더 악화시킬 수 있다.
+6. Adrenal insufficiency의 검사 및 치료
+(1) ACTH stimulation test 26Pま
+- 실제로 부신이 자극을 받았을 때 cortisol을 충분히 생산할 수 있는지 확인하는 검사이다.
+- 기저 혈중 cortisol 및 ACTH를 채혈한 후 합성 ACTH인 cosyntropin을 IV로 투여한다.
+pf) 30분 뒤에 뭘 재야 돼요? Cortisol이죠. 30분, 60분에 cortisol을 측정하도록 오더를 내세요.
+- 금식 여부와 관계없이 시행할 수 있다. 투여 후 30분, 60분에 혈중 cortisol을 측정한다.
+- Cortisol 18 μg/dL을 넘는지 확인
+Ex) 최고치가 20 μg/dL이면 충분한 반응, 5 또는 10 μg/dL에 그치면 adrenal insufficiency를 시사한다.
+(2) 원인에 따른 ACTH 자극검사 반응
+① Primary : 부신 자체가 손상되어 있으므로 ACTH를 주어도 cortisol을 충분히 만들지 못한다.
+② Secondary : 뇌하수체에서 ACTH가 오랫동안 분비되지 않아 부신피질이 위축되면 외부에서 ACTH를 주어도 반응이 저하된다.
+③ Tertiary : 외인성 steroid에 의해 HPA axis가 장기간 억제된 경우 역시 반응이 저하될 수 있다.
+→ 따라서 자극 후 cortisol 반응이 떨어졌다는 사실만으로 일차성과 이차성을 구분할 수 없다. 앞서 배운 기저 ACTH 수치와 약물 투여력 등을 같이 확인한다.
+(3) 치료 : Hydrocortisone
+pf) 검사하는 데만 1시간이고 결과 나오려면 또 걸리겠죠. 그동안 환자를 쳐다보고만 있어야 할까요?
+- 검사를 기다리는 동안 환자가 버틸 수 있는지, 부신위기를 강력히 의심할 근거가 있는지, 약제 사용 시 주의할 점은 없는지 신속히 판단한다.
+부신위기가 강력히 의심되면 결과를 기다리지 않고 NS와 IV hydrocortisone 투여! 26Pま
+- 처치가 지연되지 않는다면 투약 전 cortisol, ACTH 채혈 → 즉시 치료 → 안정된 후 필요 시 자극검사로 확인
+- 위 case에서는 수액을 주면서 부신위기에 대한 치료도 바로 시작한다. ACTH 자극검사를 끝내야만 steroid를 줄 수 있는 것은 아니다.
+pf) 단, 강력히 의심이 될 때여야 하겠죠. 나의 의심에 자신이 있고 근거가 충분해야겠죠. 또한 스테로이드는 양날의 칼이에요. 내가 준 스테로이드가 환자를 벼랑으로 밀어버리면 안 돼요. 그래서 치열하게 고민해야죠.
+7. 어떤 경우에 부신성 Shock을 의심할까?
+(1) 수액과 승압제를 사용해도 혈압이 오르지 않는 환자
+- 앞의 국시 문제처럼 결핵, 과색소침착 등 원인을 알려 주는 단서가 항상 있는 것은 아니다.
+<교수님께서 예시로 든 case>
+- 혼자 사시는 85세 어르신. 평소 무릎이 아프면 동네 의원에 가서 주사를 맞고 지내셨다. 감기 증상이 심해져 폐렴, 패혈증으로 진행하였고 의식을 잃어 응급실을 거쳐 중환자실에 입원하였다.
+- 감염에 대해 적절한 항생제 또는 항바이러스제를 사용하고 hydration, 승압제 투여 등 septic shock에 대한 치료를 하는데도 혈압이 계속 올라오지 않는다.
+pf) 할아버지가 깨어나서 “제가 무슨 스테로이드를 얼마나 맞았어요.”라고 말해 줄 수 있는 상황이 아니에요.
+- 혼자 지내시므로 보호자가 약을 모를 수 있고, 본인도 관절 치료를 받았다는 사실만 알 뿐 steroid를 투여받았는지 모르는 경우가 많다.
+- 알고 보니 매주 steroid를 복용하거나 투여받던 환자였다. → HPA axis가 억제된 상태에서 중증 감염으로 cortisol 요구량이 증가했을 가능성
+- Cushingoid appearance가 단서가 될 수 있다. 평소 다니던 의원에 연락하여 경구약과 주사제의 종류, 투여 기간 및 중단 여부를 확인한다.
+- 국내에서 일차성은 상대적으로 드물기 때문에 이차성 및 외인성 steroid에 의한 삼차성도 생각해야 한다.
+어느 과에 있든지 이유를 알 수 없는 저혈압이 지속되면 adrenal insufficiency를 꼭 의심해아 한다!! 26Pま
+(2) 마지막 질문 : 일차성인데 왜 glucocorticoid만 줄까? 26Pま
+pf) 부신결핵으로 혈압도 낮고 Na+도 낮은데 mineralocorticoid도 줘야 하지 않나요?
+① Acute : 부신위기로 내원한 지금
+- 고용량 hydrocortisone은 glucocorticoid 작용뿐만 아니라 mineralocorticoid 수용체에도 작용한다. 따라서 고용량을 투여하는 급성기에는 mineralocorticoid를 따로 보충할 필요가 없다.
+mineralocorticoid는 side effect가 있어서 조심해서 써야 되는 약이다.
+- Hydrocortisone은 IV 투여가 가능하다. 평소 mineralocorticoid 보충에 사용하는 약은 경구제이므로 의식이 없는 환자에서 바로 투여하기도 어렵다.
+② Chronic : 안정된 뒤 외래에서 유지 치료를 할 때
+- Hydrocortisone을 생리적 유지 용량으로 감량하면 mineralocorticoid 작용이 충분하지 않다. Aldosterone이 부족한 일차성 환자에서는 경구 mineralocorticoid도 함께 보충한다.
+1. 서론: 내분비학 = endocrinology and metabolism
+임상표현 저혈압 – 김진화 교수님 02번
+부신성 쇼크 (2025/11/10)
+- 즉 호르몬은 전신에 영향을 미치고 특히 metabolism에 영향을 미치기 때문에 circulatory collapse 관련해 당연히 영향을 미칠 수밖에 없다. 즉 혈압에도 영향을 미치고 호흡에도 영향을 미치고 혈당에도 영향을 미치며 electrolite blance에도 영향을 미치기 때문에 이 균형이 깨진다면 쇼크가 올 수가 있다.
+2. 내분비 질환과 관련된 쇼크
+25pf) 머리부터 발끝까지 내분비 시간에 배웠던 모든 질환이 다 연관될 수가 있다. 쇼크 환자가 내원 시 Glucose 23ま, 혈압, 바이탈, Thyroid 체크가 가장 먼저 이루어져야한다.
+(1) Glucose: HHS, DKA, Hypoglycemia
+- HHS, TK의 경우 혈당이 급격히 올라가면서 acute 하게 상태가 바뀌기 때문에 acidosis가 오고 혈압이 떨어지면 쇼크가 올 수 있다.
+- 반대의 경우 혈당이 급격히 떨어지면 저혈당성 쇼크도 올 수 있다.
+(2) Thyroid: Thyrotoxicosis, Hypothyroidism
+- thyroid는 두 상황 모두가 올 수 있다. (Thyroxicosis, Hypothyroidism)
+thyroid hormone이 굉장히 많이 올라가는 thyroid storm 상황까지 가면 쇼크가 올 수 있다.
+- 반대로 갑상선 호르몬이 떨어지는 hypothyroidism 상황에서 Myxedema Coma 즉 갑상선 호르몬이 부족한데 치료하지 않아 응급실에 실려올 정도의 상황이 되면 발생할 수가 있다.
+(3) 부신
+- 부신에서 분비되는 호르몬 중 특히 glucocorticoid가 부족하게 되면 나타날 수 있다.
+(4) 뇌하수체: Panhypopituitarism
+- ACTH의 저하, 갑상선 관련 호르몬의 분비 저하, pituitary gl.에 hemorrhage가 생기는 등의 문제가 있을 수 있다. 뇌하수체에서 분비되는 호르몬은 대부분의 물질대사를 관장한다. 방금 언급한 갑상선, 부신도 관장을 한다. 뇌하수체 호르몬이 부족하게 되면 쇼크가 올 수가 있다.
+pituitary gland에 mass가 있어서 수술을 했는데, pituitary hormone이 부족 → replacement를 해주어야 하는데 하지 않은 경우 → shock이 올 수 있음
+<교수님께서 예시로 든 case> 23Pま 23ま
+응급실에 당직을 쓰고 있는데 이러고 있는데 환자가 길 가다가 기절했다고 응급실로 실려왔다. 환자는 의식이 없다. 이 상황에서 의사는 어떻게 해야 될까?
+- BP 90/60 이며 환자는 깨어나질 않는다. 환자는 당뇨약을 복용중이라고 보호자를 통해 확인 하였다.
+- 혈당 검사를 최우선으로 실시한다. 혈당 검사를 했더니 19이다.
+- 이 환자는 저혈당이다. 이 환자에 대해서는 저혈당이 문제이며 의식이 없기 때문에 IV로 포도당을 주입을 해야 한다. 23Pま 이후 혈당이 대체 왜 떨어졌을까에 대해서 이제 평가에 들어가야 된다.
+- 가장 간단한 이유부터 확인한다. 가장 흔한 이유는 식사를 안하고 환자가 약만 먹은 경우 또는 약은 먹었는데 식사를 조금 한 경우 또는 평상시보다 운동을 많이 한 경우 이다.
+- 아무 문제가 없음에도 혈당이 떨어졌다 그러면 왜 혈당이 떨어졌을까? 혈당이 떨어질 수 있는 이유에 대해서 다른 이유에 대해서 이제 평가를 시행을 하게 된다. 이후 그 부분에 이제 호르몬에 대한 분석에 들어간다.
+부신
+- 위치: 콩팥 위의 삼각형 모양(원 표시)
+- 분비 호르몬 : Mineralocorticoid, Glucocorticoid, Androgen precursors
+- 셋 중 Shock과 직접적으로 관련된 것은 Glucocorticoid 25Pま
+25pf) Androgen Precursors는 큰 의미가 없습니다
+3. Hypothalamic-Pituitary-Adrenal(HPA) axis
+(1) HPA axis로 보는 Shock이 올 수 있는 기전
+① 부신의 문제(Primary) → Insufficiency → Shock
+② Pituitary의 문제(Secondary) → ACTH가 분비되지 않음 → Shock
+- cortisol은 내분비의 법칙(음성피드백)을 따라 작용
+- HPA axis (Hypothalamus -> Pituitary gland -> Adrenal gland)에 따라 각각의 기관에서 CRH -> ACTH -> Cortisol을 분비하는 것
+(2) 일중 변동을 가지는 Cortisol → 이를 이용하여 어느 부분에 문제가 있는지 검사를 할 수 있음
+- 우리가 활동하는 낮 동안은 분비가 늘고 휴식을 취하는 밤 동안은 분비가 줄어듦. 아침 8시가 최대
+- Stress 상황에는 Glucocorticoid의 분비량 증가
+- Glucocorticoid의 일중 변동을 이용한 검사 - ACTH stimulation test
+: primary/secondary 상관없이 검사 가능
+ex) Glucocorticoid가 부족한 상황을 알고 싶다면 → 가장 Glucocorticoid가 많이 나오는 아침에 체크
+↳ if 문제가 있는 경우 - “가장 많이 나와야 할 시간인데 왜 이렇게 적게 나오지?” -> adrenal insufficiency 의심 가능!
+- 환자가 Shock으로 왔을 때 동시에 처치와 함께 “의식은 왜 없을까?” 동시에 생각을 해보아야 어떤 검사를 해야 할지 정할 수 있다. 그중의 하나의 요인이 부신.
+(3) 부신성 쇼크의 특징 25ま
+1) Hyponatremia
+: Sodium 수치가 낮음 → 부신 쪽 문제 의심
+25pf) glucocorticoid가 mineralocorticoid와 같은 receptor에 작용을 하기 때문에, glucocorticoid가 감소하게 되면 hyponatremia가 올 수가 있다
+2) 조절되지 않는 저혈압
+: 환자가 혈압이 떨어져서 왔음 → 혈압을 올리기 위해 fluid, inotropics 투여 → “그럼에도 불구하고 혈압이 안 올라간다!”
+⇒ glucocorticoid와 관련된 Adrenal insufficiency 의심
+4. Adrenal insufficieny의 종류
+1) Primary adrenal Insufficiency
+: primary, 즉 부신 자체의 문제로 glucocorticoid를 생성을 못하는 경우
+(1) 원인
+- autoimmune, 부신 자체 syndrome, 감염 등의 일환으로 유발 가능
+(2) 빈도
+- 우리나라에서는 primary insufficiency는 굉장히 드묾. (우리나라는 secondary, tertiary인 경우가 多)
+- 암, 결핵, infarct 같은 원인이 가능하지만, 극히 드물다. 우리나라는 더욱 드물다.
+25pf) 의식저하 환자의 경우 glucocorticoid가 적을 때 많이 발생한다.
+2) Secondary adrenal insufficiency
+(1) 원인
+- 부신이 아닌 pituitary gland 문제
+(2) 종류
+{1} Sheehan’s syndrome
+- pituitary hormone 전부 다 안나오는 경우
+- 출산 시 많은 출혈 -> 그로 인한 pituitary infarct -> pituitary gland에서의 모든 호르몬 분비 감소(Panhypopituitarism) -> 그 이후로 mensturation X 등의 history taking
+{2} isolated ACTH deficiency
+3) Tertiary=Iatrogenic adrenal insufficiency 23ま 23, 25ま pf) 가장 흔한 경우
+- 외부에서 들어오는 steroid 때문에 HPA axis가 억제된 상황에서 발생
+- 외부 Steroid를 계속 복용 → HPA axis가 억제가 됨 → adrenal gland에서 cortisol을 생산하지 않게 됨.
+-> 이때 steroid를 갑자기 중단 시 억제가 된 HPA axis가 제대로 작동하지 않아 adrenal insufficiency에 빠지게 됨.
+- cortisol은 glucose level에도 관여를 한다. 그렇기 때문에 환자의 경우 혈당도 떨어질 수가 있고, sodium level도 떨어질 수 있음.
+- 당뇨 환자의 경우 adrenal insufficiency에 의해 glucose level이 정상처럼 보일 수 있다. 혈당 조절이 잘되지 않던 환자가 혈당 정상이고 sodium도 떨어지고 혈압도 살짝 낮으면 의심하여 검사한다.
+- 혈압이 지금 떨어져 있는 환자에서 sodium, glucose level 모두 낮은 경우 adrenal gland에 insufficiency가 의심되기 때문에 history taking, cortisol 검사를 해본다. 23Pま 25Pま
+primary vs secondary insufficiency의 구분
+- primary의 경우 adrenal gland 자체의 문제 ACTH 증가
+- secondary adrenal gland 정상 pituitary 비정상 ACTH 증가 X
+5. 대표적인 증상
+1) 색소 침착
+- ACTH는 색소와 관련되어 있어 ACTH 상승 시 점막에 멜라닌이 침착된다. ACTH가 증가된 환자의 경우 피부가 까맣게 변한다.
+2) 부신성 Shock
+- 부신에서 분비되는 호르몬이 부족해서 쇼크가 올 정도의 상황은 호르몬 분비가 몸에서 요구하는 수준보다 적거나 아예 분비가 안되는 경우 모두 쇼크가 발생할 수 있다.
+3) Iatrogenic cushing syndrome> 23ま 25ま
+가장 흔한 경우이다.
+요약 : 외부에서 들어오는 steroid 때문에 발생하는 cushing syndrome 25Pま
+HPA axis는 억제 상태 -> 생리적인 dose로 HPA axis가 다시 살아나기 전까지는 복용해야한다.
+moon face, trunkal obesity, buffalo hump
+- 만약 환자가 cushing syndrome의 전형적인 모습을 하고 있는 경우 steroid 투여 history taking을 한 뒤 ACTH stimulation test를 시행하여야 한다. basal cortisol level을 측정하고 Cynacten(ACTH stimulation test 약제)를 주사하고 30분 60분 후 cortisol level을 측정하여 18 이상의 경우가 정상이다. 23Pま
+- 위 환자에서 무작위로 ACTH 측정한다면 농도가 낮게 나온다.
+25pf)
+- 스트레스를 받으면 더 많이 cortisol(steroid)이 분비, cortisol이 많이 나오니까 혈당 상승 동반
+ex) 몸이 아픈 경우, 스트레스가 높아진 상태로 cortisol도 더 많이 분비되게 된다.
+- 지속적인 steroid 복용은 외형변화, 당뇨, 고혈압, 골다공증 등의 여러 문제를 야기한다. 이후 steroid를 갑자기 중단하는 경우 HPA axis가 억제되어있기 때문에 체내에서 cortisol 생산이 바로 되지 않아 shock가 발생할 수 있다.
+25초) 아래 예시가 가장 이해하기 쉬운 것 같습니다.
+ex) 지속적인 steroid를 복용으로 HPA axis가 억제되었는데, 하필 갑자기 몸이 많이 아픈 상황이 됨
+→ 몸이 스트레스 상황: cortisol이 올라가주어야 하는데, axis 억제로 올라가지 못해서 Shock이 발생
+<Case> 부신성 Shock
+- 왜 환자는 혈압, Sodium, glucose 모두 낮은지 의심한다.
+→ Low Na, Glucose를 통해 Adrenal insufficiency 의심 가능
+Sodium이 떨어져 있어서 환자가 토함 → 토를 하니 악순환으로 더 떨어짐 → 의식이 더 떨어짐
+- 제일 중요한 것은 history taking! (Medical-Steroid history, Sheehan’s SD 등)
+25pf) steroid라고 하면 모르는 경우가 많으므로, 피부과약이나 연고, 주사 등을 맞은 적이 있는지 물어본다. 환자가 의식이 없어서 history를 이야기하기 어려운 경우라면, chart에 기록할 때 보호자나 목격자가 알려준 것임을 반드시 기록해야 함
+- 환자의 physical exam의 결과에 따라 glucocorticoid deficiency의 종류를 추측할 수 있다.
+- Primary의 경우 metastatic cancer, 결핵 등의 경우가 가능하며, ACTH 검사를 해 secondary인지 primary인지 감별한다.
+- Secondary의 대표 질환인 Sheehan‘s syndrome의 경우 환자들은 전체적인 호르몬이 부족하기 때문에 굉장히 허약한 모습을 보인다.
+Tertiary인 경우 대개 사진3과 같은 양상을 띤다.
+- 상기 환자의 경우 Dexamethasone(가장 강한 steroid) 투여 history가 있었기에, Iatrogenic adrenal insufficiency를 의심하고 HPA axis check를 위해 ACTH stimulation 검사를 한다.
+- 상기 환자의 경우 18을 넘지 않았기 때문에 tertiary adrenal deficiency로 확진되며 환자에게는 steroid를 처방한다. 23Pま(정상 dose 15~25)
+- steroid 투여할 때 가장 생리적으로 유사한 hydrocortisone을 처방하게 된다.
+-> hydrocortisone은 반감기가 짧아 2~3번에 나눠 투여하게 된다. 하지만 case처럼 shock가 올 정도의 상황(acute, 응급)이라면 IV로 초기에는 증상완화를 위해 더 많은 용량(100mg)을 주입하게 된다.
+- p) ACTH stimulation test의 경우 결과가 나오기까지 3~5일이 소요된다. 그렇기 때문에 환자에게 검사를 먼저 시행하고 강력히 임상 상황이 의심된다면 steroid를 먼저 투여하게 된다.
+- p) 수술, 마취를 하는 경우는 우리몸에 stress 상황이다. HPA axis가 정상인 상황이라면 steroid 분비가 늘게 된다. 하지만 환자의 경우 HPA axis 가 정상이 아니기에 더 많은 양의 stress dose steroid를 투여 해야한다.
+환자들에게 생리적으로 적당한 dose를 주어야 하는 이유가 너무 강한 steroid를 줄 경우 Iatrogenic Cushing SD을 유발할 수 있다. 25Pま
+수업 마지막 정리 : Shock 환자 내원 시 여러 원인 중 부신으로 인한 원인을 꼭 의심해라!
+특히 승압제, 수액 투여 후에도 혈압 상승이 이루어지지 않고, Na 수치가 떨어져 있다면 부신성 쇼크를 의심하며 외부 Steroid 이력을 꼭 확인하자!
