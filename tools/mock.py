@@ -78,6 +78,8 @@ def plan(slug, meta, qs):
     by_prof = collections.OrderedDict()
     for ch in meta['ch']:
         by_prof.setdefault(ch['prof'], []).append(ch)
+    # 최근 기출이 없어 파트를 만들지 않은 강의는 meta.mock.no_exam에 교수님을 적어 뺀다(마취및외과계총론 2026-12-30).
+    hours = {p: h for p, h in hours.items() if p not in cfgm.get('no_exam', [])}
     missing = [p for p in hours if p not in by_prof]
     if missing:
         raise SystemExit(f'{slug} 모의시험: 시간표 교수 {missing}가 meta.ch에 없습니다')

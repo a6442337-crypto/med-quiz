@@ -1,0 +1,299 @@
+{
+ "updated": "2026-12-30",
+ "note": "2026년 마취및외과계총론 학습부 검안본으로 강의마다 만든 정리표 29개입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023·2022·2021년 기출(ま)이 나온 곳을 표시했고, 별표는 두 해 이상 기출로 되풀이된 항목입니다. 마지막 칸에는 기출 번호와 그때의 정답을 함께 넣었습니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "천지선",
+   "items": [
+    {
+     "title": "피판",
+     "html": "summary/lec06-flap.html",
+     "img": "summary/lec06-flap.jpg",
+     "pdf": "summary/lec06-flap.pdf",
+     "src": "26 학습부 06번(검안) · 피판(Flap)"
+    },
+    {
+     "title": "피부이식",
+     "html": "summary/lec06-graft.html",
+     "img": "summary/lec06-graft.jpg",
+     "pdf": "summary/lec06-graft.pdf",
+     "src": "26 학습부 06번(검안) · 피부 이식술"
+    },
+    {
+     "title": "창상 봉합과 흉터",
+     "html": "summary/lec06-suture.html",
+     "img": "summary/lec06-suture.jpg",
+     "pdf": "summary/lec06-suture.pdf",
+     "src": "26 학습부 06번(검안) · 성형외과의 일반원칙과 기본수기"
+    },
+    {
+     "title": "안면 노화와 미용수술",
+     "html": "summary/lec09-face.html",
+     "img": "summary/lec09-face.jpg",
+     "pdf": "summary/lec09-face.pdf",
+     "src": "26 학습부 09번(검안) · 미용성형외과의 기초"
+    },
+    {
+     "title": "욕창",
+     "html": "summary/lec09-sore.html",
+     "img": "summary/lec09-sore.jpg",
+     "pdf": "summary/lec09-sore.pdf",
+     "src": "26 학습부 09번(검안) · 욕창관리"
+    }
+   ]
+  },
+  {
+   "prof": "정화성",
+   "items": [
+    {
+     "title": "척추마취와 경막외마취",
+     "html": "summary/lec20-spinal.html",
+     "img": "summary/lec20-spinal.jpg",
+     "pdf": "summary/lec20-spinal.pdf",
+     "src": "26 학습부 20번(검안) · 척추마취와 경막외마취"
+    }
+   ]
+  },
+  {
+   "prof": "류성엽",
+   "items": [
+    {
+     "title": "위장관·간담췌 수술 합병증",
+     "html": "summary/lec05-gi.html",
+     "img": "summary/lec05-gi.jpg",
+     "pdf": "summary/lec05-gi.pdf",
+     "src": "26 학습부 05번(검안) · 수술합병증"
+    },
+    {
+     "title": "수술 후 전신 합병증",
+     "html": "summary/lec05-systemic.html",
+     "img": "summary/lec05-systemic.jpg",
+     "pdf": "summary/lec05-systemic.pdf",
+     "src": "26 학습부 05번(검안) · 수술합병증"
+    }
+   ]
+  },
+  {
+   "prof": "김유석",
+   "items": [
+    {
+     "title": "수술 전 평가와 준비",
+     "html": "summary/lec13-preop.html",
+     "img": "summary/lec13-preop.jpg",
+     "pdf": "summary/lec13-preop.pdf",
+     "src": "26 학습부 13번(검안) · 수술 전후 처치"
+    }
+   ]
+  },
+  {
+   "prof": "유영선",
+   "items": [
+    {
+     "title": "노인환자의 수술",
+     "html": "summary/lec23-elderly.html",
+     "img": "summary/lec23-elderly.jpg",
+     "pdf": "summary/lec23-elderly.pdf",
+     "src": "26 학습부 23번(검안) · 노인환자의 수술"
+    }
+   ]
+  },
+  {
+   "prof": "신다겸",
+   "items": [
+    {
+     "title": "최소침습수술과 기복",
+     "html": "summary/lec04-mis.html",
+     "img": "summary/lec04-mis.jpg",
+     "pdf": "summary/lec04-mis.pdf",
+     "src": "26 학습부 04번(검안) · 최소침습수술"
+    },
+    {
+     "title": "상처치유",
+     "html": "summary/lec04-wound.html",
+     "img": "summary/lec04-wound.jpg",
+     "pdf": "summary/lec04-wound.pdf",
+     "src": "26 학습부 04번(검안) · 상처치유"
+    }
+   ]
+  },
+  {
+   "prof": "임경준",
+   "items": [
+    {
+     "title": "통증관리",
+     "html": "summary/lec14-pain.html",
+     "img": "summary/lec14-pain.jpg",
+     "pdf": "summary/lec14-pain.pdf",
+     "src": "26 학습부 14번(검안) · 통증의학"
+    }
+   ]
+  },
+  {
+   "prof": "조수연",
+   "items": [
+    {
+     "title": "심폐소생술",
+     "html": "summary/lec19-cpr.html",
+     "img": "summary/lec19-cpr.jpg",
+     "pdf": "summary/lec19-cpr.pdf",
+     "src": "26 학습부 19번(검안) · 심폐소생술"
+    }
+   ]
+  },
+  {
+   "prof": "신민호",
+   "items": [
+    {
+     "title": "장기이식 II: 면역억제와 간이식",
+     "html": "summary/lec10-transplant.html",
+     "img": "summary/lec10-transplant.jpg",
+     "pdf": "summary/lec10-transplant.pdf",
+     "src": "26 학습부 10번(검안) · 장기이식 II"
+    }
+   ]
+  },
+  {
+   "prof": "기영준",
+   "items": [
+    {
+     "title": "정맥마취제와 아편유사제",
+     "html": "summary/lec24-iv.html",
+     "img": "summary/lec24-iv.jpg",
+     "pdf": "summary/lec24-iv.pdf",
+     "src": "26 학습부 24번(검안) · 정맥마취제와 아편유사진통제"
+    }
+   ]
+  },
+  {
+   "prof": "정기태",
+   "items": [
+    {
+     "title": "마취 전 평가와 환자감시",
+     "html": "summary/lec12-monitoring.html",
+     "img": "summary/lec12-monitoring.jpg",
+     "pdf": "summary/lec12-monitoring.pdf",
+     "src": "26 학습부 12번(검안) · 마취 전 평가와 감시"
+    }
+   ]
+  },
+  {
+   "prof": "김상훈",
+   "items": [
+    {
+     "title": "흡입마취제",
+     "html": "summary/lec18-gas.html",
+     "img": "summary/lec18-gas.jpg",
+     "pdf": "summary/lec18-gas.pdf",
+     "src": "26 학습부 18번(검안) · 흡입마취제"
+    },
+    {
+     "title": "쇼크, 산소요법, 기계환기",
+     "html": "summary/lec18-shock.html",
+     "img": "summary/lec18-shock.jpg",
+     "pdf": "summary/lec18-shock.pdf",
+     "src": "26 학습부 18번(검안) · 순환호흡관리"
+    }
+   ]
+  },
+  {
+   "prof": "김경종",
+   "items": [
+    {
+     "title": "외과 환자의 대사와 영양",
+     "html": "summary/lec07-nutrition.html",
+     "img": "summary/lec07-nutrition.jpg",
+     "pdf": "summary/lec07-nutrition.pdf",
+     "src": "26 학습부 07번(검안) · 외과 대사와 영양요법"
+    }
+   ]
+  },
+  {
+   "prof": "안태훈",
+   "items": [
+    {
+     "title": "신경근차단제",
+     "html": "summary/lec17-nmb.html",
+     "img": "summary/lec17-nmb.jpg",
+     "pdf": "summary/lec17-nmb.pdf",
+     "src": "26 학습부 17번(검안) · 신경근차단제"
+    }
+   ]
+  },
+  {
+   "prof": "최우영",
+   "items": [
+    {
+     "title": "화상관리",
+     "html": "summary/lec21-burn.html",
+     "img": "summary/lec21-burn.jpg",
+     "pdf": "summary/lec21-burn.pdf",
+     "src": "26 학습부 21번(검안) · 화상"
+    },
+    {
+     "title": "재건과 미세수술",
+     "html": "summary/lec21-micro.html",
+     "img": "summary/lec21-micro.jpg",
+     "pdf": "summary/lec21-micro.pdf",
+     "src": "26 학습부 21번(검안) · 미세수술"
+    }
+   ]
+  },
+  {
+   "prof": "최남규",
+   "items": [
+    {
+     "title": "장기이식 I: 적응증과 합병증",
+     "html": "summary/lec16-transplant.html",
+     "img": "summary/lec16-transplant.jpg",
+     "pdf": "summary/lec16-transplant.pdf",
+     "src": "26 학습부 16번(검안) · 장기이식 I"
+    }
+   ]
+  },
+  {
+   "prof": "문성표",
+   "items": [
+    {
+     "title": "수액과 전해질",
+     "html": "summary/lec02-fluid.html",
+     "img": "summary/lec02-fluid.jpg",
+     "pdf": "summary/lec02-fluid.pdf",
+     "src": "26 학습부 02번(검안) · 수액, 전해질, 쇼크"
+    },
+    {
+     "title": "쇼크와 중환자 관리",
+     "html": "summary/lec02-shock.html",
+     "img": "summary/lec02-shock.jpg",
+     "pdf": "summary/lec02-shock.pdf",
+     "src": "26 학습부 02번(검안) · 수액, 전해질, 쇼크 / 중환자 관리"
+    },
+    {
+     "title": "외상 총론",
+     "html": "summary/lec03-trauma.html",
+     "img": "summary/lec03-trauma.jpg",
+     "pdf": "summary/lec03-trauma.pdf",
+     "src": "26 학습부 03번(검안) · 외상"
+    },
+    {
+     "title": "외과적 감염과 항생제",
+     "html": "summary/lec08-infection.html",
+     "img": "summary/lec08-infection.jpg",
+     "pdf": "summary/lec08-infection.pdf",
+     "src": "26 학습부 08번(검안) · 외과적 감염"
+    }
+   ]
+  },
+  {
+   "prof": "김동준",
+   "items": [
+    {
+     "title": "중환자 관리와 산소요법",
+     "html": "summary/lec15-icu.html",
+     "img": "summary/lec15-icu.jpg",
+     "pdf": "summary/lec15-icu.pdf",
+     "src": "26 학습부 15번(검안) · 중환자 관리"
+    }
+   ]
+  }
+ ]
+}
