@@ -15,6 +15,11 @@ Claude 사용량을 아끼기 위해 **길고 급하지 않은 초안 작업**�
 python3 tools/gemini_queue.py add --kind variants --slug cardio --lec 5 --lec 6 --n 8 --note "재시 대비" --mode rt
 python3 tools/gemini_queue.py list
 ```
+- **목록에 넣기 전에 필요한 파일이 `main`에 있는지 확인한다**(사용자 요청 2026-12-30). Gemini는 `origin/main`에서 시작하므로, 파일을 올리는 PR이 머지된 뒤에 `add`한다. 먼저 넣으면 자동화가 그 일에서 멈춘다.
+  - 모든 일: `data/<slug>/ask/lecNN.txt`, `data/<slug>/past.json`
+  - `variants`: `data/<slug>/meta.json`도 필요하다(교수님 파트와 `mode`. 없으면 `gemini_check.py`도 오류로 끝난다).
+  - `concepts`: 요약자료(`data/<slug>/summary.json`과 `data/<slug>/summary/`)도 필요하다.
+  - 확인: `git fetch origin main && git ls-tree -r --name-only origin/main data/<slug>`
 - `--note`에는 학생·환자 이름이나 비공개 내용을 쓰지 않는다(공개 저장소).
 - 외부에서 Gemini를 바로 실행시킬 수는 없다. 자동화가 정해진 시각에 목록을 확인한다. 급하면 사용자에게 Antigravity에서 수동 실행을 부탁한다.
 - `note`가 `매일 작업`으로 시작하는 일은 새벽 예약 작업의 것이니 다른 대화에서 처리하지 않는다.
