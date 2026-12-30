@@ -24,6 +24,7 @@ subjects:
   # 1학기 지난 과목 (사용자 요청 2026-12-15: 본2 1년 과목 추가, 2020~2026 기출·26 학습부 기준, 수동 실행)
   - {slug: imaging,  name: 영상및검사총론,      term: 1, prefix: 영상, drive_names: [영상및검사총론, 영상 및 검사 총론, 영상의학 및 검사 총론], exam_names: [영상 및 검사 총론, 영상및검사총론], auto: false, daily: false}
   - {slug: clincare, name: 임상표현과진료,      term: 1, prefix: 임표, until: 2026-06-30, profs: {1: 유현주}, drive_names: [임상표현과진료, 임상표현과 진료], exam_names: [임상표현과 진료, 임상표현과진료], auto: false, daily: false}
+  - {slug: ethics,   name: PDS 의사윤리,        term: 1, prefix: PDS, drive_names: [의사윤리, PDS 의사윤리, PDS(의사윤리), PDS], exam_names: [PDS 의사윤리, 의사윤리], auto: false, daily: false}
   - {slug: emerg,    name: 응급및외상의학,      term: 1, prefix: 응급,       drive_names: [응급및외상의학, 응급 및 외상의학], exam_names: [응급 및 외상의학, 응급및외상의학], auto: false, daily: false}
   - {slug: infect,   name: 감염학,              term: 1, prefix: 감염,       drive_names: [감염학],                    exam_names: [감염학],              auto: false, daily: false}
   - {slug: psych,    name: 정신의학,            term: 1, prefix: 정신,       drive_names: [정신의학],                  exam_names: [정신의학],            auto: false, daily: false}

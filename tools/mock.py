@@ -73,6 +73,8 @@ def plan(slug, meta, qs):
         return None
     total, ph = int(cfgm['total']), float(cfgm.get('per_hour', 2))
     hours, tt_ver = lecture_hours(slug)
+    # 한 칸에 두 교수님이 함께 적힌 수업은 시간표에서 한 분만 잡히므로 meta.mock.hours로 정해 준다(의사윤리 2026-12-30).
+    hours.update(cfgm.get('hours', {}))
     by_prof = collections.OrderedDict()
     for ch in meta['ch']:
         by_prof.setdefault(ch['prof'], []).append(ch)
