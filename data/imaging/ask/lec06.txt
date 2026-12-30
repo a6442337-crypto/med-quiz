@@ -1,7 +1,129 @@
 06. 초음파검사
-초음파는 20kHz를 넘는 소리이고 매질이 필요하다. 속도는 연부조직 1,540, 공기 330, 뼈 4,080m/s이다. 고주파는 해상도가 좋고 투과가 얕다. 임피던스는 밀도와 속도의 곱이다.
-Anechoic은 뒤쪽 음향증강이 함께 있고, hypoechoic, isoechoic, hyperechoic으로 나눈다. 밝으면서 뒤가 밝아지면 혈관종, 밝으면서 그림자가 지면 지방이나 공기, 반사와 그림자가 있으면 결석이다. 쓸개 찌꺼기는 그림자가 없다.
-쓸개벽은 3mm, 막창자꼬리는 8mm가 기준이고 장겹침증은 target 모양이다. Linear 탐촉자는 5~20MHz, convex는 1~5MHz이다. 도플러에서 빨강은 다가오는 혈류이다. 치료로는 HIFU가 있고 고주파열치료를 유도한다.
+★ 표시에서 대부분의 문제가 출제되니 26Pま, 별 표시 위주로 먼저 학습
+1. 서론
+1.1 영상의학과 하는 역할
+1) 영상검사의 판독 – 질환의 진단 (X-ray, 초음파, CT, MRI 등) 2) 진단된 질환의 치료계획 상의 – 임상의사의 상담역
+3) 영상 검사의 직접 수행 4) 질환의 치료 – 미세침습적 시술 & Biopsy
+- biopsy로 조직을 얻는 방법: 수술해서 얻는 방법(완전 절제) / 내시경으로 얻는 방법(위, 대장) / 내시경으로도 접근하기 힘든 부분은 영상의학과에서 맡음
+2. 영상 총론 : 초음파검사(Ultrasound)
+- 프로브를 통해서 복부, 갑상선, 근골격계를 관찰하는데 주로 복부를 본다. 통증이 없이 검사를 할 수 있다.
+26검안) 초음파 검사는 치료 현장에서 가장 널리 쓰이는 진단 기기로 현대의 청진기라 불린다.
+2.1 Classification of Elastic wave
+- 가청주파수 : 사람이 들을 수 있는 음파. 20Hz~20kHz / 초음파 : 가청주파수를 넘어간 음파. 20kHz~20MHz
+- 파장이 짧고 주파수가 높은 경우에는 침투력이 낮지만, 해상도가 높다. 파장이 길고 주파수가 낮은 경우 침투력이 높고, 해상도가 낮다.
+- 주파수: 일초 동안에 반복되는 진동수(단위 Hz) / 파장: 한 cycle이 움직이는 거리 / 진폭: 에너지 크기. 1KHz = 1000 cycles/sec, 1MHz = 1000KHz
+26검안) high frequency = 파장이 짧은 경우, low frequency = 파장이 긴 경우
+2.2 초음파의 전달 25Pま 26Pま (별표는 없지만 시험문제 내기 좋다 하셨음)
+- 초음파는 x-ray와 달리 항상 매개물질(전도물질)을 통하여 전달된다. 즉, 진공에서는 사용할 수 없다.
+- 탐촉자는 초음파를 발생시키는 역할과 초음파를 받아들이는 역할을 동시에 한다. 내부의 크리스탈의 진동으로 초음파를 발생시킨다. 초음파 영상은 쏘고 돌아오는 reflected wave를 읽어서 영상으로 나타낸 것이다.
+- 탐촉자(Probe or Transducer)로 돌아오는 초음파의 양이 많을수록 영상은 흰색, 돌아오지 않으면 검은색으로 보인다 (바탕이 검정색이기 때문)
+- 매개물질의 밀도에 따라 속도가 달라지는데, 이를 이용해 돌아오는 초음파의 걸린 시간, 양을 재서 밀도를 파악한다.
+26검안) 탐촉자에 가까운 구조물에서 반사된 초음파는 더 짧은 시간 안에 되돌아오므로 영상의 얕은(가까운) 위치에 표시되고, 더 멀리 있는 구조물에서 반사된 초음파는 되돌아오는 데 더 오랜 시간이 걸리므로 영상의 깊은(먼) 위치에 표시된다.
+- 인체의 경우 공기 (330m/sec)와 뼈 (4,080m/sec)를 제외한 조직에서는 액체와 거의 동일한 전달 속도(1,540m/sec)
+- 탐촉자의 구조: Piezoelectric Elements (Transducer), 내부 크리스탈 진동으로 초음파를 발생시킴 (시험에 나오지는 않습니다). 26검안) Acoustic Matching Layer에 detector가 존재함.
+- 초음파 원리: piezoelectric crystal의 진동으로 초음파 생성 → 생성된 초음파가 각 장기, tissue에 부딪혀 반사되어 돌아옴 → 이를 전기신호로 변환, 그 양을 컴퓨터로 계산하고 처리하여 영상으로 재구성. 실시간으로 관찰 가능
+2.3 Ultrasound/Tissue Interaction at Interface ★21ま22ま23ま23Pま25Pま26Pま
+- 속도의 전파는 밀도가 중요한 요인, 이를 이용해서 영상을 만듦
+- Interface(계면, 경계면) : 밀도가 다른 물질을 만나는 부분(속도가 달라짐) → 반사 및 통과가 발생
+- 초음파 발산 시 x-ray와 유사하게 세기와 양이 정해져 있으며, 돌아온 반사파를 계산. 밀도 차이로 인해 초음파 에너지 일부는 반사, 통과, 굴절되며, 매질에 흡수되거나 조직으로 흩어짐(특히 air)
+- 밀도가 동일한 물질을 만나면 특별한 일 없이 Attenuation 나 absorption이 일어남
+★ 이 사진을 보여주거나 진단사진을 보여주며 어떤 원리를 이용한 것인가 묻는 문제를 낼 수 있다. 22Pま25Pま26Pま
+26검안) Transmission: 투과 / Reflection: 계면에서 초음파가 반사되어 되돌아오는 경우 / Refraction: 초음파가 계면을 비스듬히 통과하면서 진행 방향이 바뀌는 경우, 빛의 굴절 원리와 동일 / Scattering: 지방, 공기 등 불균질한 매질을 통과할 때 초음파가 여러 방향으로 산란되는 경우 / Attenuation: 초음파가 조직에 흡수되어 점차 약해지는 경우 (감쇄, 퇴축)
+2.4 Acoustic Impedance(저항계수) : 저항 = 밀도 X 소리전파속도 26Pま (숫자는 안 외워도 되지만 air와 bone이 다르다는 것은 알 것)
+- Air : 저항계수가 굉장히 낮으나 감쇠가 심함. 산란이 잘 일어나서 관찰하기 어렵다
+- Bone : 저항계수가 굉장히 커서 통과가 안 되고 반사가 강하게 일어나며 감쇠도 심함
+⇒ Air와 Bone이 있는 질환은 투과가 잘 안 됨, 그러나 Air나 Bone을 찾는 것은 쉽다. 그래서 폐 검사할 때에는 US를 쓰지 않는다. 특수한 경우(bone 주변에 fluid가 차있거나, rib fracture를 보는 경우에) 사용하기도 하지만 안 쓴다고 알고 있기
+- Brain은 뼈속에 있어 관찰이 어려우나 신생아는 fontanelle이 열려있어 그곳을 통해 초음파를 이용해 뇌를 관찰할 수 있다.
+26검안) 초음파는 metal도 통과하지 못한다고 언급하셨습니다.
+2.5 Basic Ultrasound Terminology ★ 초음파 용어: “Echogenicity” 메아리 발생, 에코 발생 22ま 25ま 26Pま (Background를 기준으로 색을 판별)
+1) Anechoic(Black) 무에코성 - echo가 없는 것; 굉장히 순수한 fluid(Homogenous fluid)인 경우. 반사, 산란 없이 통과를 많이 해서 뒷부분이 주변보다 echo가 더 하얗게 나옴 → posterior sonic enhancement
+2) Hypoechoic(Darker/Grey) 저에코성 - Homogenous Solid(균질한 고체)
+3) Isoechoic(Similar) 등에코성 - background의 색과 비슷
+4) Hyperechoic(Bright/White) 고에코성 - 반사된 초음파가 많은 경우 →흰색으로 보임
+5) Reflective(reflection) 반사 – Acoustic (posterior sonic) shadowing(Black) - Bone, stone 같이 밀도가 굉장히 크면 반사가 많이 일어나 뒷부분에 초음파가 도달하지 않아 어둡게 보인다.
+2.5-1 초음파와 조직의 상호작용과 임상적 응용
+1) Anechoic, Posterior sonic enhancement: E.g., cyst ★
+- cyst는 물밖에 없어 밀도가 균질(Homogeneous)하여 초음파가 감쇠가 거의 없이 통과됨 → 동일한 깊이에서 주변 조직보다 훨씬 더 많은 초음파가 cyst 후방까지 전달 → cyst 뒤쪽 조직에서 반사되어 돌아오는 에코 신호가 증강되어 하얗게 나타나는데, 이를 Posterior sonic enhancement(=posterior acoustic enhancement 후방음향증강)라고 함
+- posterior sonic enhancement가 보인다면 anechoic cyst라는 것을 진단할 수 있음. Liver에서 보이면 Hepatic cyst(Simple cyst, Bile duct cyst)
+26검안) 우리 몸에서 액체로 채워진 조직 : 방광, 쓸개, 눈
+① Renal cyst 신장낭(종): 초음파에서 Anechoic의 신장낭종이 보이고 그 아래 강한 posterior sonic enhancement. CT에서 균일한 저음영 homogenous hypodensity의 둥근 종괴
+② Gallbladder Polyp(GB polyp, 담낭용종): GB 안에는 담즙이 차 있어서 cystic하게 보인다. 그 안에 cystic하지 않게 보이는 것들은 sludge, polyp, stone이다. 움직이면 stone이고 움직이지 않으면 polyp이다.
+26검안) Summation 기법: 연속적으로 얻은 여러 장의 초음파 영상을 겹쳐서 표시하는 방법. 종괴나 폴립 내부에 실제로 혈류가 존재하는지 확인할 수 있으며, 도플러 초음파를 이용하여 시행한다. 폴립 내부에 혈류가 보이거나 크기가 크면(>10mm) 종양성 폴립이나 암을 의심한다.
+③ Gallbladder Cancer (담낭암): GB 벽이 두꺼워져 있다.(정상 담낭의 벽은 3mm) Epithelial tumor는 mucosa층에서부터 발생하기 때문에 벽 구조가 두꺼워지면 cancer를 의심해야 한다.
+26검안) GB cancer는 GB wall에서 발생한다. Esophagus에는 serosa가 없고 adventitia가 존재한다. GB에는 submucosa가 없다. (알아야 하는 개념이라 하셨습니다.) Epithelial tumor의 T staging은 mucosa부터 wall을 따라 침범한 깊이로 결정되며, 깊이 침범할수록 stage가 높아진다.
+④ Tubo-ovarian abscess (TOA, 자궁관난소농양): 덩어리에 물이 차있는 Anechoic한 부분과 격막같은 hypoechoic한 부분도 보인다. 열이 나고 infection sign이 있으면서 이런 초음파 사진을 보인다면 TOA라고 진단 가능. 여성이 하복부 통증 시 임신 가능성이 있기 때문에 제일 먼저 초음파를 보아야 한다.
+26검안) 정상 자궁관에서는 관찰되지 않는 두꺼운 격막(septum)이 보인다. 완전히 맑은 anechoic fluid가 아니라 echo가 섞인 dirty fluid로 차 있어 abscess 상태임을 알 수 있다.
+2) Hypoechoic – Homogenous solid ★
+- Homogenous solid : soft tissue가 균질하게 덩어리가 차 있는 경우. 밀도가 일정하기 때문에 감쇠가 적게 일어난다. 영상에서는 어둡게 나타나지만, 물에서의 상황(anechoic)과는 구별되는 저에코(hypoechoic) 양상
+- 유방 섬유샘종(Fibroadenoma): solid homogeneous hypoechoic lesion. 갑상선 샘종(Thyroid Adenoma): hypoechoic한 큰 nodule
+- 균일하게 관찰되는 경우 homogenous hypoechoic, 그렇지 않은 경우 heterogenous hypoechoic. solid hypoechoic이라고 해서 모두 homogeneous한 것은 아님
+26검안) Hypoechoic은 anechoic과 달리 내부가 완전한 액체가 아니므로 초음파가 내부에서 일부 반사되고 일부 감쇠된다. 따라서 뚜렷한 posterior enhancement는 나타나지 않는다.
+① Cyst vs hypoechoic solid mass: breast cancer 환자의 간(지방간으로 하얗게 보임)에서 담낭 옆 anechoic한 부분(강한 posterior sonic enhancement)은 물혹(cyst), hypoechoic한 부분(약한 posterior enhancement)은 solid로 전이 암. CT를 찍어보지 않고도 초음파로 cyst와 전이암 구별 가능
+26검안) Hypoechoic lesion은 solid lesion임을 여러 번 강조하셨고, 유방암 환자에서는 가장 먼저 간 전이암을 떠올릴 수 있다고 언급하셨습니다.
+② Breast US. benign: 천천히 성장하여 주변을 밀면서 자라므로 경계가 매끈하다. 비교적 homogeneous하고 posterior sonic enhancement가 관측될 수 있다. cancer: 성장 속도가 빠르고 주변 조직을 침범하면서 자라므로 경계가 매끈하지 않다. 주변 structure가 destruction되거나 distortion되며 주변을 끌어당기는 양상, micropapillary structure
+③ Thyroid US: benign vs malignancy. malignant는 경계가 불분명하며 US가 투과가 잘되지 않아 hypoechoic하고 shadowing(그늘짐)이 보인다. → cancer겠구나 해야 한다.
+④ Pancreatic ductal adenocarcinoma(PDAC) 췌장암종: duct가 늘어나 있고, 경계가 좋지 않고 Hypoechoic → 악성 종양을 의심. heterogenous한 모습도 관측된다. 췌장암은 진행이 빨라 silent killer라 불림. 췌장에는 capsule 구조가 없어서 암 발생시 주변 조직으로 침범이 쉬우며, 췌장 주변에 핵심 혈관이 많이 지나가서 전이가 쉽다.
+3) Isoechoic ★
+- 경계는 자세히 보면 보이지만, 거의 비슷하여 구분하기 어려움. Echogenicity를 판단할 때는 항상 그 주변 organ을 기준으로 할 것!
+- HCC(Hepatocellular carcinoma): cirrhosis가 있고 복수(anechoic)가 많이 차서 liver가 contraction되어있는 상태에서 튀어나와있는 isoechoic한 간암. 주변과 밀도가 비슷하여 초음파에서 구분하기 어려움
+① Cholangiocarcinoma: bile duct가 늘어나 막혀있는 모습이 보이고 담관을 막고 있는 고형 종괴가 isoechoic하게 보여 간실질과 구별이 잘 되지 않는다. CT상 주변 실질보다 조영증강이 덜되어 약한 저음영
+- stone은 반사(reflection)가 확실히 일어나므로 주변 조직과 밝기가 비슷한(isoechoic) 병변은 stone이 아닌 soft tissue tumor라고 진단 의심 가능
+4-1) Hyperechoic + posterior enhancement = Hemangioma ★ (hyperechoic은 두 가지 타입으로 나눠서 설명)
+- 간혈관종 내의 수많은 혈관 벽이 계면으로 작용하여 hyperechoic하게 보이지만 내부의 가득 찬 혈액에 의해 간 실질에 비해 감쇠가 적게 발생하여 혈관종 아래로 약한 posterior sonic enhancement가 보인다.
+26검안) Hemangioma는 hyperechoic하면서 posterior enhancement가 함께 나타나는 것이 특징으로 fat이나 air에 의한 hyperechogenicity와 구분되는 소견임을 반복해서 말씀하셨습니다.
+① Giant Hemangioma. 26검안) Aorta가 조영되면 동맥기이고, 이후 시간이 지나면 문맥기. 대부분의 종양은 동맥기에 밝게 조영된 뒤 시간이 지나면서 washout을 보이는 반면, hemangioma는 시간이 지날수록 조영제가 병변 내부로 점차 차 들어가는 양상을 보이는 것이 특징이다.
+4-2) Hyperechoic(Bright/White) + sonic shadow = Fat, Air ★
+① Renal angiomyolipoma(신혈관근지방종) ★: Hyperechoic 병변 뒤 산란이 일어나 어둡게 보임. 산란은 대표적으로 Air와 Fat에서 일어남. 지방 성분이 중요한 병변이라 밝게 관찰되고, 병변 뒤쪽으로 posterior sonic shadow가 관찰된다.
+② Hyperechoic HCC: Fat. 종양은 hyperechoic하고 표면이 거친 간세포암. 종양 아래쪽 posterior shadowing은 종양 내 지방 성분에 의한 소견. CT에서는 지방 성분을 포함한 암이 low density로 보인다.
+26검안) Fat은 air보다 HU가 커서 덜 어둡게 관찰된다. 간 경화(liver cirrhosis)가 있을 경우 간세포암 발생 위험이 높으며 HCC는 종괴 내에 지방을 포함하는 경우가 많음.
+③ 지방간(fatty liver). 정상 간은 간문맥 정상, 간과 신장의 음영이 비슷. 지방간은 간이 비대해져 간문맥이 좁아져 있고, 간이 Fat이 많아져 신장보다 밝게 보인다.
+26검안) 정상은 간의 끝이 뾰족한 반면, 지방간은 뭉툭하게 보여 hepatomegaly가 있음을 알 수 있다. Right kidney 위쪽의 간 가장자리를 hepatic angle이라 하며, 간이 커질 때 가장 먼저 변화가 나타나는 부위이다.
+④ Focal fat deposition 국소지방침착 26Pま: echogenic하면서 shadow를 동반한 lesion. 전이암은 보통 hypoechoic하므로 전이암으로 보기 어렵고 지방 침착일 가능성이 높다. 호발 부위(GB 주변, IV segment의 posterior portion, falciform ligament 주변, subcapsular area)에서는 지방 침착이 종괴처럼 보여 암으로 오인될 수 있으므로 주의
+pf) 간이 GI Tract에서 흡수된 지방이 가장 먼저 도착하는 곳으로 Fat 침착이 되는 경우가 많다
+26검안) 과도한 당질 섭취로 남는 포도당은 먼저 글리코겐 형태로 저장되지만, 저장 한계를 초과하면 지방으로 전환된다. 장에서 흡수된 영양분은 문맥(portal vein)을 통해 가장 먼저 간으로 이동하므로 지방간이 잘 발생한다.
+⑤ Focal fat sparing in fatty liver: 지방간이 있으면 간이 전반적으로 밝게 보이고, 상대적으로 지방이 적은 부위는 주변보다 어둡게 보여 국소 병변처럼 보일 수 있다. Focal fat deposition이 잘 생기는 위치와 비슷하며, hepatic vein이 아니라 abnormal draining vein으로 혈류가 빠지는 부위에서 흔하게 관찰된다. 26검안) 간은 portal vein과 hepatic artery의 dual supply를 받고, 혈류는 보통 hepatic vein으로 빠져나간다.
+5) Reflective – Acoustic shadowing: Stone or calcification★ 23ま 25ま 26Pま
+- 굉장히 단단한 것들은 초음파가 통과가 안되고 바로 표면에서 반사가 다 일어남. 위쪽 하얀 부분(echogenic arc, stone)에서 반사가 강하게 일어나 뒤쪽으로 통과를 못하기 때문에 검게 보인다. ⇒ (Posterior) Acoustic shadowing 23ま
+- stone이나 calcification, bone, metal 등에서 나타남 ⇒ 담낭 위치에 reflective; GB stone임을 알 수 있음
+① Gallbladder(GB) & Common Bile Duct(CBD) Stones: 밝은 Stone과 shadow. 조영 영상에서는 조영제가 없어서 어둡게 보인다. (26검안: filling defect라 부름). Portal vein은 flow가 있지만 CBD는 flow가 없다
+26검안) echogenic하게 밝게 보이지만 posterior acoustic shadowing없이 밝게 보이면 stone이 아니라 sludge를 의미하며 구분할 줄 알아야 한다고 말씀하셨습니다.
+- Air(Pneumobilia)의 경우 Stone과 비슷하게 밝은 lesion 아래로 shadow가 보여 착각할 수 있다.
+② Ureteral stone (요관 결석): Mid. ureter, UPJ, UVJ에 stone이 막혀있는 경우. kidney에서 ureter로 내려오는 부분이 stone으로 막혀서 물이 차 있고 ureter가 늘어나 있다. hyperechoic echogenic arc가 관찰되므로 stone. arc로 보이지 않아도 뒤쪽으로 약한 acoustic shadowing이 보이면 stone의 일종 (stone 성분에 따라 shadowing 정도가 다를 수 있음)
+- Convex Probe로 관찰 시, 부채꼴 모양으로 영상이 나옴. Linear Probe로 관찰 시, 사각형으로 영상이 나옴
+③ Acute hepatitis: Gallbladder가 swelling. 원인은 Viral, Alcoholic, Drug induced. Hepatomegaly / GB wall thickening / Hepatic periportal lucency / Periportal LN enlargement
+④ Acute Pancreatitis 급성췌장염: 정상 이자에 비해, 붓고 물이 많아져 어두워진(hypoechoic) 이자
+⑤ Pancreaticolith 췌석 of chronic pancreatitis: 췌장의 duct가 정상보다 늘어나 있고 stone이 보인다. 만성 췌장염 환자에게 급성 췌장염이 같이 발생하기도 함
+2.6 Probe selection
+① Linear : 닿는 부분이 평평, 높은 주파수(5~20 MHz). high frequency : superficial organ ⇒ 투과력이 떨어져 깊은 곳은 못 보나 해상도가 좋음, 주로 4cm 이하에서 사용, 갑상선, breast 등
+② Curvilinear(Convex) : 닿는 부분이 휘어있음, 낮은 주파수(1~5 MHz). low frequency : deep organ ⇒ 투과력이 좋아 깊이 있는 것을 볼 수 있음, 주로 15~20cm 정도, 복부에 이용
+- Acute appendicitis 급성충수염 진단기준: Appendix에 돌이 막고 있는 상태 / Dilated appendix > 8mm / Non-compressible (Rebound tenderness; Mcburney sign) / Inflamed perienteric fat. 복막안에 있는 fat에 edema가 생겨 echogenic하고 뒤쪽으로 shadowing 확인 가능. Power Doppler에서 혈류 증가
+- US of Intussusception 장중첩증: 1-3세 소아가 복통 호소하며 온 경우. Pseudokidney sign. CT에서 중첩된 장간막의 혈관, 초음파에서 multi target sign (donut sign). 치료는 최근 잘 압축되지 않는 물로 정복(hydroreduction). CT를 찍어도 잘 안보이고 초음파가 훨씬 잘 보임
+2.7 US Imaging (지금까지 이야기한 것은 모두 B-mode! A-mode, M-mode는 몰라도 됨)
+- A-mode : 깊이에 따라서 그래프로 보여준 것 / M-mode : A-mode를 시간에 따라 움직이는 것을 보여주는 것 – Heart에서 사용 (M=motion), 판막이나 심장벽 / Gray scale(B-mode) : 흑백만 존재
+- Functional US(Doppler effect 이용). Color Doppler : 다가오는 것은 빨간색, 멀어지는 것을 파란색으로 Direction을 볼 수 있는 것 / Power Doppler : 방향 상관 없이 얼마나 빨리 움직이는가를 한 가지 색으로 보여주는 것
+- Elastography : 매질을 통과할 때 얼마나 속도가 달라지는가를 보여주는 것으로 soft tissue간의 경도 차이를 비교. 단단하면 속도 빨라짐. 간경화 시 밀도가 높아짐 ⇒ 초음파가 빨라짐 ⇒ 경화 정도 볼 수 있음. malignant mass는 단단함 ⇒ 잘 안눌림 ⇒ 감별진단 가능. 최근에는 생검 대신 elastography를 통해 degree를 판단한다.
+① Vascular US – Stenosis of common carotid artery: 혈관 초음파검사는 구조, 기능, 혈류역학적인 정보를 쉽게 반복적이며 비침습적으로 얻을 수 있음. color Doppler US는 혈류의 방향에 따라 색을, 속도에 따라 밝기를 정하고, spectral Doppler US는 혈류 속도를 그래프로 측정한 후 수치화
+- 한 부위에 빨간색과 파란색이 섞여 보이면 turbulent flow가 발생한 것이고 주로 혈관이 좁아진 부위에서 관찰된다. 혈류 속도는 peak velocity를 사용한다. 혈관이 막히면 혈류 속도가 감소하고, 혈관이 좁아지면 혈류 속도가 증가한다.
+26검안) Carotid a. US는 경동맥의 협착 여부를 확인하여 뇌로 가는 혈류 감소와 stroke 위험을 평가하기 위해 시행한다.
+② Acute cholecystitis 급성 담낭염: GB Wall이 3mm 이상(mural thickening), 주변 지방에 edema가 발생하여 echogenic, 바닥에 가라앉은 debri, Power Doppler에서 혈류 증가. 26검안) Color Doppler는 염증을 평가하는 secondary sign으로 사용된다.
+③ GB cancer 담낭암: hyperechoic 종괴. Micro Vascular Imaging(MVI) 기법: 조영제를 사용하지 않고 적혈구(RBC)의 미세 혈류를 민감하게 감지한 후, 신호를 합쳐서(Summation) 종괴 내 혈관 분포를 시각화하는 도플러 초음파 기법
+2.8 초음파 조영제
+- 잘 안쓰지만 쓰는 경우도 있음 – 혈관, liver disease에서 많이 씀. 작은 간전이암과 간종양의 감별 진단에 도움. 주로 procedure(시술)에 사용
+- 계속 밝아짐(조영제가 점점 차 들어감) → Hemangioma / 동맥기에서 하얗게 보이고, delayed phase에서 Hypoechoic → HCC, 간전이암
+cf> 조영제가 들어가면 liver의 kupffer cell(macrophage)에 잡아먹혀 하얗게 보임. 전이암에는 kupffer cell이 없어 까맣게 보임.
+- US guide mass biopsy using Sonazoid: 조영제를 사용한 US 이미지와 CT 이미지를 합칠 수 있다. 심장 바로 아래 1.5cm subcapsular HCC처럼 위험한 위치의 병터에도 RFA 치료 가능
+2.9 초음파 영상의 특징 ★ 21ま22ま23ま25ま26Pま
+- 전리방사선을 사용하지 않으므로 인체에 해가 없어 임산부, 영아 등에 사용 가능 (영아에서는 압도적으로 많이 사용됨)
+- 검사 시 통증이 없고 특별한 전 처치는 필요하지 않음 (담낭검사시 금식, 방광검사 시 소변 금지)
+- 횡단면, 관상면, 시상면, 경사면 등 여러 방향으로 스캔이 가능 (CT, MRI는 제한이 있음); biopsy나 시술을 위한 guidance tool(초음파유도)로도 사용
+- 초음파는 air, bone 등을 잘 투과하지 못하고 거의 전부가 반사되기 때문에 lung과 bone disease의 진단에 부적합
+2.10 Role of Ultrasound
+- Diagnosis : 감별진단 / Treatment : High Intensity Focused Ultrasound(HIFU), histotripsy / Guidance tool : biopsy / RFA: 고주파열치료술
+① HIFU: 초음파를 집적시켜 렌즈로 불빛을 모으듯 열을 발생시켜 종양(soft tissue sarcoma 등)을 태워 치료함. 여성 자궁근종 치료에서도 많이 쓰인다. Histotripsy: 순간적인 초음파 집적을 통해 진공 상태를 만들며 조직을 파괴. 혈관 preservation, 면역 시스템 활성화, 아직 널리 상용화되지 않음
+② US-guided Procedure using image fusion: Navigation unit이 CT image와 US image를 matching하여 증강현실처럼 보여줌. 단계별로 맞추어 tuning하고 biopsy를 진행한다.
+③ RFA(Radiofrequency Ablation, 고주파열치료술): Ground pad를 붙이고, Target tissue에 Electrode를 가져간다. 교류전류를 이용해 조직의 전자를 진동시켜 열 발생 → 조직을 태운다. 26검안) 마찰열로 병변의 온도가 약 100℃까지 올라가며 조직이 타듯이 괴사
+- 2~3일 후 퇴원 가능하며 회복도 빠르다. 작은 종양(2~3cm)은 수술보다 RFA를 더 많이 시행함. 바늘 삽입을 위해 가이던스(Guidance)로 초음파를 사용함. Echogenic Cloud가 tumor를 완전히 감싸면 시술을 종료함. 치료 후 CT상 계란프라이처럼 보임
+- TACE는 lipiodol을 이용해 암으로 가는 혈관을 막는 치료이나 재발율이 높다. TACE를 진행한 후에 RFA를 하면 효과가 좋고 큰 덩어리도 태울 수 있다.
 ▶ 정리표
 초음파의 원리 - 매질: 매질이 있어야 전달되는 파동. X선은 전자기파라 진공에서도 나아감
 초음파의 원리 - 특징: 방사선이 없어 임산부와 영아도 안전, 통증 없음, 어느 방향이나 스캔, 시술 유도
@@ -15,19 +137,3 @@ Anechoic은 뒤쪽 음향증강이 함께 있고, hypoechoic, isoechoic, hyperec
 초음파 소견 - 간 혈관종: 경계가 뚜렷하고 고르게 밝은 결절, 뒤가 밝아짐
 초음파 소견 - 복부의 기준값: 쓸개벽 3mm 초과는 두꺼움, 막창자꼬리 8mm 초과는 염증
 초음파 소견 - 도플러: 다가오면 빨강, 멀어지면 파랑
-▶ 기출 해설 정리
-초음파는 물질을 떨게 해서 전해지는 파동이라 매질이 있어야 하고 진공에서는 가지 못합니다. 돌아오는 양이 많을수록 밝게 보이고, 뼈와 공기는 초음파를 거의 반사해 나쁜 매질입니다. 탐촉자의 주파수에 따라 해상도와 투과 깊이가 달라집니다.
-X선은 전자기파라 진공에서도 나아가지만 초음파는 역학적 파동이라 매질이 필요합니다. X선 영상은 투과한 양으로, 초음파 영상은 조직의 경계에서 반사되어 돌아온 양으로 만듭니다.
-초음파는 공기와 뼈를 거의 통과하지 못해 폐와 뼈 질환의 진단에는 맞지 않습니다. 방사선이 없어 임산부와 영아에게도 쓰고, 통증과 특별한 준비가 거의 없으며, 어느 방향으로나 볼 수 있고 조직검사를 유도할 때도 씁니다.
-초음파는 소리의 파동이므로 전리방사선이 전혀 나오지 않습니다. 「일부 나온다」는 말 자체가 틀렸습니다. 2021·2023·
-액체 안에는 반사할 경계가 없어 에코가 없는 까만색(anechoic)으로 보이고, 뒤쪽은 오히려 밝아집니다(posterior enhancement). Hypoechoic은 주변보다 어두운 고형 병변에 쓰는 말입니다.
-에코가 없으면 anechoic, 주변과 같으면 isoechoic, 주변보다 어두우면 hypoechoic, 밝으면 hyperechoic입니다. 그림을 왼쪽부터 이 기준으로 읽으면 anechoic-isoechoic-hypoechoic-hyperechoic입니다.
-주변과 밝기가 같은 isoechoic, 더 어두운 hypoechoic, 더 밝은 hyperechoic, 에코가 없는 anechoic 순서로 놓인 그림입니다.
-까맣고 둥근 것은 액체로 찬 낭종이고, 화살표는 그 뒤쪽이 주변보다 밝아진 후방음향증강(posterior acoustic enhancement)을 가리킵니다. 액체 속에서는 초음파가 거의 약해지지 않고 그대로 통과(transmission)해 뒤쪽 조직까지 많이 도달하기 때문입니다. 반대로 결석은 초음파를 반사(reflection)해 뒤에 검은 그림자가 생깁니다.
-입사한 초음파가 두 조직의 경계에서 되돌아오는 것을 나타낸 그림이므로 반사(reflection)입니다. 일부는 통과(transmission)하지만 그림의 중심은 되돌아오는 파동입니다. 두 조직의 임피던스(밀도×속도) 차이가 클수록 반사가 많습니다.
-속도가 다른 조직으로 비스듬히 들어가면서 진행 방향이 꺾이는 그림이므로 굴절(refraction)입니다. 되돌아오면 반사, 작은 입자에 부딪혀 여러 방향으로 퍼지면 산란입니다.
-화살표는 담석의 표면입니다. 결석은 초음파를 거의 다 반사해 표면이 하얗게 보이고, 뒤쪽은 초음파가 가지 못해 검은 그림자(posterior acoustic shadowing)가 생깁니다. 이 하얀 선을 만드는 상호작용이 반사(reflection)입니다.
-담석은 초음파를 강하게 반사(reflection)하므로 표면이 하얗게 보입니다. 보기에는 CT 용어인 density로 적혀 있지만 뜻은 hyperechoic입니다. 굴절(refraction)은 비스듬히 들어간 초음파의 방향이 꺾이는 현상입니다.
-간 안에 경계가 뚜렷하고 고르게 밝은(hyperechoic) 결절이 있으며 뒤쪽이 어둡지 않고 밝아지면 혈관종(hemangioma)입니다. 낭종은 까맣고, 결석은 뒤에 그림자가 생깁니다.
-담낭 안에서 표면이 하얗게 빛나고 뒤로 검은 그림자가 지는 구조물은 담석(결석)입니다. 낭종은 까맣고 뒤가 밝아지며, 지방종과 혈관종은 하얗더라도 이런 그림자를 만들지 않습니다.
-결석이 초음파를 거의 다 반사해 뒤쪽으로 전해지지 않으므로 결석 뒤가 검게 보입니다. 이것이 후방음영(posterior acoustic shadowing)입니다. 낭종 뒤가 밝아지는 후방음향증강(posterior enhancement)과 반대입니다.

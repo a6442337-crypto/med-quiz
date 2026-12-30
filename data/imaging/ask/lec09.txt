@@ -1,7 +1,97 @@
-09. 인터벤션 영상의학
-혈관조영과 초음파로 유도한다. Seldinger 방법은 needle, wire, catheter 순서이다. 동맥은 common femoral artery, 정맥은 Rt. internal jugular vein을 가장 많이 쓴다. DSA는 mask 영상을 뺀다.
-조직검사는 초음파가 우선이고 폐와 뼈는 CT로 한다. 중심정맥관에는 tunneled hemodialysis catheter, implantable port(감염이 가장 적음), PICC가 있다. 배액술에서 피할 것은 large vessel과 colon이다. 담관은 PTBD, 쓸개는 PTGBD, 콩팥은 PCN이다.
-동맥색전술에는 gelatin sponge, NBCA, coil, plug를 쓴다. TACE는 hepatic artery로 lipiodol과 항암제를 넣는다. 기관지동맥색전술은 24시간 300mL의 객혈에 한다. RFA는 큰 혈관 옆에서 heat sink로 효과가 떨어지므로 TACE를 먼저 하면 좋다. PTA는 balloon과 stent로 넓히고, 대동맥류에는 EVAR를 한다. 형성평가: 직장 출혈의 치료는 TAE이다.
+09. 인터벤션
+<목차> 1) 인터벤션의 개념 2) Seldinger technique 3) Angiography 4) 영상 유도하 조직검사 5) Central venous catheter 6) PCD 7) Transarterial embolization 8) RFA 9) PTA 10) EVAR 11) 형성평가
+1) 인터벤션의 개념
+(1) 인터벤션이란? (구 중재적 방사선학, 중재시술) 26Pま22Pま23ま
+- 내과계의 약물치료와 외과계의 수술치료를 서로 연결시키는 중계시술
+- 일반인 대상 정의: 말초혈관질환, 자궁근종, 정맥류, 간암 등의 질병을 수술을 하지 않고 치료하는 새로운 치료방법
+- 교과서 정의: 영상장비 (혈관조영기, 초음파, CT, MRI) 유도 하에 수술적 노출 없이 목표하는 장기에 의료기구를 삽입하여 비침습적으로 질병을 진단하거나 치료하는 의학분야
+- 수술 없이 고인 물을 빼고, 막힌 곳은 뚫고, 뚫린 곳은 막는 시술
+(2) 인터벤션 영상의학 세부항목
+- 혈관계 : 혈관 조영술, 말초혈관 질환의 경피적 혈관 성형술, 대동맥 질환에서 인조혈관 스텐트 설치술, 심부정맥 혈전증의 치료, 정맥류의 고주파 및 레이저 치료와 경화요법, 만성 골반통의 비수술적 치료 등
+- 비혈관계 : 척추 성형술, 고주파 치료술, 암 관련 인터벤션 등
+★ (3) 인터벤션실 장비 ▶주요 장비는 angiography와 ultrasound이다. 23ま
+- angiography는 x-ray 이용한 투시 기구 중 가장 높은 사양의 기구로, 투시를 이용해서 혈관조영 등의 시술을 하는 장비. 초음파는 보조적으로 사용한다. 인터벤션실에서는 둘을 같이 사용한다.
+(4) 수술 vs 인터벤션
+- Intervention: angiography 등의 장비를 이용하여 detector로 정보를 받아 monitor하는 system. 모니터를 보고 wire, needle, catheter 등의 medical device를 이용해 target에 접근한다. 전신마취가 아닌 국소마취로 진행하고, 통증이 심한 시술의 경우에는 진정 or 통증관리
+★★ (5) 인터벤션 영상의학의 장점 26Pま 23Pま 22ま
+- 개복이나 큰 절개 없는 최소 침습시술 / 전신마취의 생략 / 환자의 손상 및 합병증의 최소화 / 빠른 회복으로 입원기간 단축 / 재시술이 용이 (재시술이 필요없다는 보기로 오답 유도) 22ま
+★★ 2) Seldinger technique 26Pま22ま23ま
+- Seldinger라는 스웨덴 영상의학과 의사가 53년도에 발표한 방법. 인터벤션 의학에서 가장 기본이 되고 중요한 술기
+- 동맥을 경유하는 시술시 가장 많이 사용하는 혈관은 common femoral a.
+- 과거에는 개복을 한 후 혈관을 노출시킨 후 천자를 시행했습니다.
+- 혈관을 주사 바늘로 찌르고, 바늘 속 빈 공간에 guide wire를 넣고, 바늘을 뺀 후에 wire를 지지대 삼아 카테터와 같은 장비들을 삽입해 접근 경로를 만드는 기술입니다. 혈관뿐만 아니라 organ, 병소 등에 안전하게 접근하는 경우에도 사용한다.
+- Needle → Wire → Catheter (순서 중요) 26Pま22ま23ま
+- 단계: needle로 혈관을 천자하면 혈액이 regurge 된다(동맥의 경우 피가 더 잘 남) → needle을 통해서 guide wire를 삽입 → needle을 제거 → wire를 guide 삼아서 catheter를 삽입 → wire 제거 → 접근경로를 안전하게 확보
+(1) Seldinger technique의 구성 요소 3가지
+1. puncture needle: 길이와 내경이 다른 다양한 needle. ① medicut needle: IV 수액 주입용, 2중 구조 ② micro puncture needle: 혈관 천자 ③ Chiba needle: 깊숙이 있는 target, 바깥쪽 needle 안에 내강을 채우는 stylet이 있는 이중 구조. 과거에는 18gauge, 근래는 조직 손상을 줄이기 위해 더 가는 21gauge 니들을 사용한다.
+2. guide wire: 혈관이나 조직의 손상을 최소화하기 위하여 부드러움. 끝이 구부러진 경우가 많음.(J tip) 손으로 모양을 만들 수 있는 것도 있다.
+3. catheter: ① 중심정맥관 잡는 IV infusion 주입용 (C line, 포트가 여러개) ② 배액용: 옆면 구멍을 통해 fluid collection들이 밖으로 배출된다. Pig tail 카테터는 hub에 달려있는 실을 당기면 끝 부분이 돼지 꼬리 모양으로 말리게 되고, 빠지는걸 예방해준다 ③ angiography catheter: 혈관의 종류와 모양에 따라 tip 모양이 다양하며 혈관조영술에 사용
+3) Angiography (혈관 조영술)
+- arteriography – venography : 정맥인지 동맥인지에 따라 구분
+- 진단 목적으로 사용하는 것은 감소하고 있다. 최근에는 CT나 MRI로 3차원 혈관 재구성이 가능하기 때문이다. 인터벤션에서 하는 angiography는 대부분 시술 과정에서 시행한다.
+- 먼저 Seldinger technique로 혈관을 확보하고 introducer sheath를 사용한다. introducer sheath는 일종의 통로로, 카테터나 와이어가 자유롭게 왔다갔다 할 수 있다.
+★(1) Vessel puncture 26Pま22ま23ま25ま
+① artery 22ま: 천자가 가능한 동맥에 제한이 있다. 가급적 superficial하여 촉지가 잘 되고, 지혈이 잘 되는 동맥이 좋다.
+- common femoral a. 22ま : 가장 많이 이용됨. ① 잘 만져지고 ② 직경이 크고 경로가 직선 ③ 뒤에 femoral head가 있어 지혈, 지지가 용이하기 때문
+② vein 23ま25ま: 정맥은 동맥에 비해 지혈이 편하기 때문에 천자가 가능한 혈관이 많다. 깊은 vein도 쓸 수 있다.
+- Rt. internal jugular vein 23ま25ま : 중심 정맥관 삽입에 가장 많이 쓰이는 정맥. ① 심장과 가깝고 ② 심장까지 경로가 직선 ③ superficial해서 천자하기 쉬움 ④ 초음파로 찾기 쉬움 ⑤ 다른 vein에 비해 합병증이 적기 때문
+(2) puncture 방법: 대부분 초음파를 보고 천자를 시행한다.
+① US guided puncture (초음파 유도하 천자) 26pま 23Pま22Pま
+- 리도카인 주사 → 아주 작게 incision → 소독된 비닐로 초음파를 감싸고 초음파 유도 하에 int. jugular vein을 needle puncture (common carotid a. 피해야 한다) → wire 삽입 후에는 angiography를 이용해 시술을 진행
+- needle 주변의 해부학적인 정보를 실시간으로 볼 수 있고, 정확한 천자가 가능하다. 따라서 성공률이 높고 합병증이 적다.
+② Landmark method(blind puncture): 해부학적 지표를 통해 위치를 추정하여 puncture하는 기법. bedside나 응급상황에서 시행한다. 정맥의 해부학적 위치는 변이가 많아 여러번 puncture 할 수 있고 실패율이 높고 합병증이 많이 발생할 수 있다.
+(3) Digital subtraction angiography (DSA) (26 새로 추가)
+- background의 음영을 제거하고 혈관만 깔끔하게 보기 위한 angiography technique. 원래 image에서 조영제 주입 전 image인 mask image를 빼주면 background가 사라져 혈관만 선명하게 관찰할 수 있다. 촬영 중 움직이면 왜곡이 발생할 수 있다.
+4) 영상 유도하 조직검사: 주로 초음파와 CT를 이용한다. MRI는 제한적인 편이다.
+1. 초음파 유도하 조직검사 (가장 많이 사용): 초음파로 안전한 target을 찾아 접근 계획을 세움 → biopsy gun을 넣는다 → shooting 해서 병변 부위의 조직을 뜯어낸다. 여러번 반복한다.
+2. CT 유도하 조직검사: 초음파가 도달하지 못하는 폐나 뼈의 검사에서 시행된다. lung: 병변 위치에 따라 prone position 등으로 접근, 호흡에 따라 움직이면 CT fluoroscopy로 실시간 관찰. bone: bone biopsy needle을 손으로 돌려가며 진행
+5) Central venous catheter (중심정맥관) 26Pま
+- 인터벤션 영상의학에서 가장 많이 하는 시술이다. 들어가는 위치에 관계없이 tip이 심장 근처에 있으면 중심정맥관이라 한다.
+① tunneled hemodialysis catheter(permcath): subcutaneous에 터널을 만들어서 int. jugular vein에 투석관을 puncture해서 rt. atrium까지 들어가 있다. (Seldinger technique 이용) 카테터 내경이 크고 굵어서 투석이 가능하다. 오랫동안 투석을 할 때 쓰임. 커프라는 부품이 존재 > 고정과 감염을 방지하는 역할
+② Implantable port (chemo port): chemotherapy 할 때 많이 사용. 몸 안에 묻혀있는 실리콘 chamber를 통해 항암제나 수액 등을 주입. chamber를 포함한 전체가 몸 안 속에 있기에 감염의 위험이 가장 적음.
+③ peripherally inserted central catheter (PICC): 주입용 카테터로 가장 많이 이용. peripheral vein에서부터 시작해서 right atrium까지 연결. 혈관 잘 나오지 않는 고령, 장기 환자 등의 수액, 약제 주입용
+6) PCD (Percutaneous catheter drainage, 경피적 배액술) 26Pま
+- 체내에 비정상적인 액체저류가 있는 환자에서 영상 유도 하에 카테터를 체외에서 내부로 넣어 내용물을 빼내는 시술. Abscess, seroma, biloma, urinoma, pneumothorax, pleural and pericardial effusion, ascites 등
+★ (1) Access route 26Pま22Pま23ま25ま
+- CT, MRI 보고 접근 계획을 세운다. 최단경로, 쉬운 경로, 최대한 안전한 경로를 선택해야 한다.
+- 반드시 피해야 하는 것: large vessel, colon 25ま23ま ; colon 뚫으면 bacteria에 의해 복막염, 후복막강 감염 생길 수 있음 ; 큰혈관 뚫으면 출혈
+- 장기를 뚫는 경우는 가급적 피하는 것이 좋으나 필요할 시 간과 같은 장기를 뚫기도 한다.
+- liver abscess: 초음파 유도 하에 needle 삽입 → wire → drainage catheter(pigtail catheter)를 넣어서 pus를 빼낸다. 배액을 위해 음압을 걸기도 한다.
+(2) 고유한 이름을 가진 PCD의 종류 (위치와 target organ이 다를 뿐, 방법은 모두 동일)
+① PTBD (경피경간 담도배액술): 내시경 안되는 경우에 초음파 유도하에 Bile duct를 puncture해서 배액한다. PTGBD보다 목표물이 작기 때문에 더 어렵다. stone이나 종양이 생겨 담도가 막혀 황달이나 infection 등이 나타날 때 시행
+② PTGBD (경피경간 담낭배액술): Gall bladder puncture를 통해 담즙을 배출. cholecystitis가 생긴 경우, stone이나 tumor로 cystic duct가 막혀 염증이 생기면 시행한다. (배액 안하면 septic condition 빠질 수 있음)
+③ PCN(percutaneous nephrostomy, 경피적신루술): 요관 결석이나 tumor로 인해 요로계가 폐쇄되어 수신증이 생기고 renal function이 떨어지는 것을 방지하기 위해 소변을 빼준다. Seldinger technique를 이용하여 catheter를 renal pelvis에 위치시키는 시술이다.
+7) Transarterial embolization (TAE, 동맥색전술)
+- 동맥을 막는 시술. 간동맥색전술, 위장관출혈, 객혈, 산후출혈, 외상 및 의인성 동맥 출혈, 동정맥기형 등. supf. 한 출혈은 압박으로 지혈이 가능하지만 심부 출혈은 압박으로는 지혈 불가
+- 목적은 ①tumor 치료(TACE), ②혈관 출혈 막음(TAE), ③동정맥 기형 치료 등
+(1) Embolic material (색전물질)
+- 흡수성(일시적): 자기 혈전(과거)이나 gelatin sponge(현대). 몇 주 후 저절로 분해된다.
+- 비흡수성(영구적): 입자, 액체, 금속 등. 액체성 물질인 NBCA는 순간접착제 같은 역할(혈액과 만나면 즉시 굳어서 cast를 형성), Ethanol은 독성때문에 제한적으로 사용. 기계적 물질인 코일과 플러그
+(2) 종류
+★① TACE(transarterial chemoembolization, 경동맥화학색전술) 26Pま23Pま22Pま
+- 간암 치료 시에 많이 시행한다. (수술 받을 수 있는 condition인 환자 거의 없기 때문)
+- 간은 간문맥(portal v.)과 간동맥(hepatic a.) 두 곳에서 dual supply를 받는데, 간암은 거의 간동맥에서 혈액공급을 받기 때문에 간동맥을 선택적으로 색전술로 막아주게 되면 암종은 괴사(ischemic necrosis)가 된다.
+- 색전물질 겸 조영제로 쓰이는 lipiodol과 chemo를 mix하여 사용하기도 하고, microsphere와 chemo를 섞은 경우처럼 색전 물질에 loading해 쓰기도 한다. 카테터 안으로 더 가는 카테터를 넣어 최대한 distal까지 이동시킨 뒤 주사한다.
+② TAE of GI bleeding 26Pま23ま25ま (Active bleeding – extravasation of contrast media)
+- 소화관 출혈은 upper과 lower로 구분. Ulcer bleeding이 가장 흔함. 내시경으로 치료를 하지만 그럴 수 없을 때 색전술을 사용한다. GI bleeding은 간헐적(intermittent)인 출혈의 특징
+- 색전술을 할지 말지 결정하기 위해 active한 bleeding이 있는지 확인 후 있다면 시행한다. 26Pま active bleeding은 CT를 찍어 확인: 조영제 투입 후 duodenum이 하얗게 되어있으면 조영제가 lumen 안으로 새고 있음
+- angiography로 새고 있는 부분을 확인하고 마이크로 카테터로 찾아 들어가 색전. 최대한 distal part까지 가야 정상 부위에 ischemic injury를 주지 않는다.
+- CASE: 조영 전후 영상과 시간별 양상에 변화가 없던 stomach 안의 high attenuation은 출혈이 아니라 삼킨 치아였다. 조영 전후 영상 비교, 시간별 양상 비교를 해야 오진을 막을 수 있다!
+③ BAE(bronchial artery embolization, 기관지동맥색전술): 주로 TB 환자, 일정 빈도와 일정량을 넘는 객혈(Hemoptysis)을 하게 되면 시행한다. bronchial artery가 커져있고 출혈, Inflammation, pseudoaneurysm을 발견할 수 있다. 요즘은 잘 시행하지 않는다.
+★ 8) RFA(Radiofrequency ablation, 고주파열치료) 25Pま23Pま22Pま
+- 간암과 같은 종양을 수술없이 치료하는 시술이다. 초음파나 CT 유도 하에 바늘을 종양에 삽입한 후 generator에서 고부하의 교류전류를 흐르게 하면 전기 침 주변에 마찰열이 발생(100도 가까이)되어 종양을 괴사시킨다. 주위의 정상조직을 포함해서 충분히 소작한다.
+26) 유럽 간암 학회 간암치료지침: very early stage일 경우 ablation(RFA)를 권고, intermediate stage에서는 chemoembolisation(TACE)을 실시
+- 과정: 초음파를 통해 node 확인 → guide해서 puncture → needle 삽입 → 고주파 전류 발생 → 기포가 생기면서 조직이 탄다. 시술 후 CT에서 조영증강되지 않는 괴사된 병변부위. 수술과 거의 동일한 효과
+9) PTA(Percutaneous transluminal angioplasty, 경피적 혈관성형술) 22Pま23ま
+- 체외에서 카테터를 환자의 혈관으로 넣고 조영제를 주사하여 X-ray상에서 혈관의 좁아진 부위를 찾아 넓혀주는 시술이다.
+- balloon catheter: 확장시키고 카테터를 제거. 제거 후 elastic recoil(다시 좁아짐)이 생길 수 있다.
+- vascular stent: metal로 만들어진 인공 혈관을 넣는 방법. 확장력이 강하지만 thrombus가 잘 생기기 때문에 anti-coagulation을 잘 해야한다. 움직임이 많은 부위에는 fracture가 생길 수 있고 다시 막히는 경우도 있다. 두 가지 방법을 같이 쓰기도 한다.
+- 예: femoral a. 협착에 balloon, lt. common iliac a. 폐쇄에 wire 통과 후 stent
+10) EVAR (Endo Vascular Aneurysm Repair, 혈관 내 스텐트그래프트 삽입술)
+- AAA(abdominal aortic aneurysm, 복부대동맥류)는 복부 대동맥 벽이 약해지면서 풍선처럼 커지는 질환. 높은 사망률을 보여 뱃속의 시한폭탄이라 불린다. 고령에서 잘 발생하기에 수술적 치료를 실시하기 힘들어 EVAR가 각광받고 있다.
+★ stent graft(피복을 둘러싼 stent)를 양쪽 femoral a.를 통해 abdominal aorta로 접근시켜 renal a. 하방에서 펼친 후 반대쪽에서 접근해 나머지 부분을 펴주면 새로운 통로가 형성되어 aneurysm이 터질 위험이 사라진다. PTA가 혈관을 확장시킨다면 이 시술은 넓어진 혈관에 일종의 bypass를 집어넣는 시술
+11) 형성평가
+- 골반 쪽 CT에서 Rectum이 확장되어 있고 조영 전에는 발견되지 않던 high density irregular한 소견이 관찰됨 → active bleeding. common femoral artery를 통해서 혈관 조영술을 실시한 다음 색전 물질을 투입. 답: Transarterial embolization
 ▶ 정리표
 혈관 접근 - 가장 흔한 동맥: 온넓적다리동맥(common femoral artery). 굵고 얕으며 대퇴골두에 눌러 지혈하기 쉬움
 혈관 접근 - 가장 흔한 정맥: 오른쪽 속목정맥(Rt. internal jugular vein). 심장까지 짧고 곧음
@@ -17,16 +107,3 @@
 종양 - 간암 화학색전술(TACE): 간동맥으로 항암제와 lipiodol을 넣고 막음. 간암은 간동맥에서 피를 받음
 종양 - 고주파열치료(RFA): 바늘 전극의 열로 태움. 큰 혈관 옆은 열이 씻겨 나가(heat sink) 효과가 떨어짐
 협착 - 경피적 혈관성형술(PTA): 좁아진 동맥을 풍선이나 스텐트로 넓힘
-▶ 기출 해설 정리
-온넓적다리동맥(common femoral artery)은 얕아서 잘 만져지고, 굵고 곧으며, 뒤에 대퇴골두가 받쳐 주어 눌러 지혈하기 쉽습니다. 상완동맥, 요골동맥, 오금동맥도 쓸 수 있지만 「가장 흔히」가 아닙니다. 정맥 접근은 오른쪽 속목정맥이 답입니다.
-오른쪽 속목정맥(right internal jugular vein)은 심장과 가깝고 길이 곧으며, 얕아서 초음파로 찾기 쉽고 합병증이 적어 중심정맥관을 넣을 때 가장 많이 씁니다.
-보기가 모두 정맥이므로 정맥 접근에 가장 많이 쓰는 오른쪽 속목정맥(right internal jugular vein)을 고릅니다. 동맥을 묻는다면 common femoral artery가 답입니다. 보기의 v.(vein)와 a.(artery)를 꼭 확인하세요.
-바늘(puncture needle)로 혈관을 찌르고, 바늘 속으로 유도철사(guidewire)를 넣은 뒤 바늘을 빼고, 철사를 따라 카테터(catheter)를 밀어 넣습니다. 피부를 열지 않고 안전하게 길을 확보하는 방법입니다.
-인터벤션은 실시간으로 보면서 하는 시술이라 초음파(US)로 찌르고 혈관조영장비(angiography)로 확인합니다. CT는 폐나 뼈처럼 초음파가 닿지 않는 곳을 찌를 때 쓰고, MRI는 연구 목적에 가깝습니다.
-조영제를 넣기 전에 찍은 영상(mask image)을 조영 뒤 영상에서 빼면 뼈 같은 배경이 사라지고 혈관만 남습니다. 이것이 digital subtraction angiography(DSA)입니다. 찍는 동안 움직이면 배경이 맞지 않아 왜곡이 생깁니다. Roadmapping은 혈관 영상을 투시 화면에 겹쳐 길잡이로 쓰는 기능입니다.
-배액술에서 반드시 피할 것은 큰 혈관(large vessel)과 대장(colon)입니다. 혈관을 찌르면 대량 출혈이, 대장을 찌르면 세균이 새어 복막염이 생깁니다. 간 같은 고형장기는 되도록 피하지만 필요하면 지나갈 수 있고, 근육, 근막, 복막은 지나가는 길입니다.
-초음파는 공기를 통과하지 못하므로 폐 속의 결절은 보이지 않아 CT 유도로 조직검사를 합니다. 뼈도 마찬가지로 CT를 씁니다. 목 림프절, 간, 췌장, 흉벽의 덩이는 초음파로 보면서 찌를 수 있습니다.
-활동성 출혈이 있으면 혈관 안에 있어야 할 조영제가 밖으로 새어 나와 하얗게 보입니다(contrast extravasation). 이 소견이 보이면 동맥색전술(TAE)을 합니다. Free air는 천공, 벽 비후는 염증이나 허혈, 팽창은 폐색, 복수는 여러 원인에서 보입니다.
-장 안으로 조영제가 새는 활동성 출혈이 보이므로 출혈 혈관을 찾아 막는 동맥색전술(transarterial embolization)을 합니다. 배액술은 고름이나 체액, 혈관성형술은 협착, 고주파열치료는 종양에 씁니다.
-화살표가 있는 곳에서 조영제가 십이지장 안으로 새고 있어 활동성 위장관 출혈입니다. 출혈 동맥을 찾아 동맥색전술(TAE)로 막습니다. 복원된 보기는 배액술, 기관지동맥색전술, 고주파열치료, 관찰, 혈관성형술뿐이라 맞는 답이 없었습니다. 기관지동맥색전술은 객혈의 치료입니다. 복원된 보기에 정답이 없어 주관식으로 바꾸어 실었습니다.
-사진은 다리 동맥이 화살표 부위에서 좁아졌다가 풍선으로 넓힌 뒤 다시 잘 흐르는 모습입니다. 좁아진 동맥은 풍선이나 스텐트로 넓히는 경피적 혈관성형술(percutaneous transluminal angioplasty, PTA)을 합니다. 색전술은 막는 시술, 배액술은 고름을 빼는 시술입니다. 15번은 장골동맥조영술의 협착으로 나왔습니다.

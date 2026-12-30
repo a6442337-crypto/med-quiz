@@ -1,7 +1,150 @@
 05. 유방촬영술
-유방의 꼬리(tail of Spence)는 겨드랑이로 뻗는다. 속유방동맥이 약 60%를 맡고, 림프의 75~97%는 겨드랑이 림프절로 간다. 구역은 premammary, mammary, retromammary zone으로 나눈다. TDLU는 extralobular terminal duct와 lobule이다. 초음파에서 쿠퍼인대와 치밀한 소엽사이 섬유조직은 hyperechoic이고, 밝기의 기준은 지방이다.
-병변으로 오인되는 구조는 흉골근, 유방내 림프절(상외측, 1cm 이하, BI-RADS 2), 이소성 유방이다. 겨드랑이 림프절의 level은 소흉근을 기준으로 나누고, Rotter 림프절은 대흉근과 소흉근 사이에 있다.
-CC는 안쪽과 바깥쪽, MLO는 위와 아래를 구분한다. 압박하면 선량과 산란선, 움직임이 줄고 대조도와 해상도가 오른다. 밀도는 네 단계이고 치밀유방에서는 민감도가 50%쯤으로 떨어져 초음파를 한다. 그 밖에 DBT, CESM, 탄성초음파(strain, shear-wave), ABUS가 있고, 유방 MRI는 월경 7~14일에 찍는다. BI-RADS는 0부터 6까지이며 3은 추적관찰, 4부터 조직검사이다.
+I. 강의 내용
+- Breast anatomy, Breast imaging (mammography, US, MRI). Breast anatomy를 알아야 영상 image를 알 수 있어서 배움
+II. Breast anatomy
+1. Gross anatomy
+- Sternal margin – axillary line, clavicle 까지 breast는 생각보다 넓은 범위 포함함 26Pま
+- tail of spence: breast의 soft tissue가 axilla까지 확장된 부분, soft tissue density가 높게 나옴
+26검안) tail of spence는 정상 조직으로, 유방암이 이 부분에서도 발생가능하므로 breast를 axilla까지 넓게 포함해 촬영합니다.
+2. Arterial supply
+- internal mammary artery가 60%로 대부분 차지, central portion과 medial portion에 blood supply
+- lateral thoracic artery가 lateral portion에 blood supply. 그 외는 branches of intercostal artery
+3. Venous supply
+- nipple-areolar complex를 통해 axillary vein으로 많이 간다는 것 기억 26Pま
+- arterial supply, venous supply를 배우는 이유는 전이 여부를 알 수 있어서 치료에 도움이 되기 때문
+4. Innervation
+- supraclavicular nerves, thoracic nerves, intercostal nerves 등 다양하게 innervation 받음
+5. Lymphatic drainage: 영상의학에서 중요
+- Axillary nodes: superficial, deep lymphnode의 75~97%가 존재, 수술할 때 axillary lymph nodes를 확인 26Pま
+- Lymphatic congestion: 림프액이 정상적으로 흐르지 못하고 조직에 정체되면 trabeculae(섬유성 격막)과 피부가 두꺼워짐
+6. Layers of breast (zonal anatomy) 26Pま
+- 크게 3 zone으로 되어 있고 가운데는 glandular tissue가 존재하는 mammary zone이 있는데 여기에 superficial fascia의 superficial layer와 deep layer도 존재
+- mammary zone 앞에는 premammary zone이 있고 skin, subcutaneous fat을 포함
+- mammary zone 뒤에는 retromammary zone이 있음. 그 뒤로는 chest wall을 이루는 pectoralis m., rib, pleura이 있음
+- mammography에서 glandular tissue가 하얗게 보이는 곳이 mammary zone. zone을 관통하는 하얀 선은 Cooper's ligament
+6-0). Cooper's ligament 26Pま
+- cooper's ligament는 유방의 모양을 지지하는 구조
+- pectoralis major의 근막에서 시작해서 피부까지 연결되어 여러 zone을 관통함, 가슴 내부의 connective tissue의 network
+- mammography에서는 hyperdense line으로 하얗게 보이는 선으로, ultrasound에서는 hyperechoic line으로 밝은 선으로 보임
+- US에서 가장 위(앞) skin부터 아래(뒤)로 premammary zone, mammary zone, retromammary zone, pectoralis major m. 순
+6-1). Premammary zone: skin, subcutaneous fat, Cooper's ligament, vessel로 구성됨
+- skin은 얇은 유방의 1차적인 지지 구조, 위쪽 안쪽에서 chest wall에 고정됨
+- subcutaneous fat이 어두워서 Cooper's ligament 잘 보임. subcutaneous fat의 양은 사람마다 다름
+- 초음파할 때 gel 바르는 이유: 초음파 probe(transducer)와 skin 사이 공기를 없애기 위함, 공기를 만나면 산란 및 손실됨
+- two echogenic lines: 초음파에서 피부 부위에 보이는 밝은 선 2개. 1st echogenic line: transducer(probe)과 skin 사이, 2nd echogenic line: dermis와 subcutaneous fat 사이
+6-2). Mammary zone 26Pま: branching ductal system, TDLU
+- mammary zone: 대부분의 유방질환 시작됨. parenchymal component, stromal component로 나뉨
+- parenchymal component: 젖이 이동하는 통로인 branching ductal system과 TDLU로 구성
+- TDLU 26Pま: cancer가 시작되는 지점, 젖 생성 일어남
+- stromal component: 지지 구조들로 duct 주변의 loose periductal fibrous tissue, lobule 내부의 loose intralobular fibrous tissue, lobule 사이의 dense interlobular fibrous tissue로 구성
+- Duct: segmental anatomy. 가장 안쪽부터 바깥쪽으로 ductule, terminal duct, subsegmental duct, segmental duct, lactiferous sinus, collecting duct가 위치함. nipple 쪽에서 조영제 주입
+- Terminal ductal lobular unit (TDLU) 26Pま: 유방의 기능적 최소 단위이자 병변 발생의 중심. extralobular terminal duct와 lobule 묶음, lobule(소엽)에는 젖이 생성되는 ductule(acinus)가 있음. 초음파에서 duct와 lobule이 합쳐져 라켓 모양으로 보임 (Racket shaped)
+- Duct wall: 2층 구조로 inner epithelial cells와 바깥의 myoepithelial cells로 구성됨. myoepithelial cells는 수축해서 젖을 배출하고 IDC(invasive ductal carcinoma, 악성)에서 소실됨. 2개 층 잘 이루어지면 benign, 깨지면 cancer
+6-3). Retromammary zone 26Pま
+- retromammary zone은 주로 fat으로 구성. subcutaneous fat처럼 사람마다 두께 다름
+- premammary, mammary, retromammary zone 각각의 zone을 구분하는 것이 중요 26Pま
+6-4). Supporting Structures of Breast: skin, superficial fascia, cooper's ligament와 2종류의 연결 조직이 있음
+6-5). Glandular density on MMG: Glandular tissue는 high density, Fatty tissue는 low density
+6-6). Glandular Echogenicities on US: Fat은 isoechoic (fat이 기준). dense interlobular fibrous tissue와 cooper's ligament는 hyperechoic
+6-7). Pectoralis major muscle
+- CC: craniocaudal, MLO: mediolateral oblique. CC, MLO view 2가지 종류로 찍어야 병변 위치 판단 용이
+26검안) Breast는 nipple을 기준으로 4개의 quadrant (upper outer, upper inner, lower outer, lower inner)로 구분합니다. CC view는 breast를 위에서 아래로 찍으므로 병변의 inner/outer 위치, MLO view는 breast를 비스듬한 각도로 찍으므로 병변의 upper/lower 위치를 판단하는 데 사용됩니다.
+- MLO view 잘 찍은 기준: 중심선 아래쪽 직각으로 pectoralis major m. 잘 보여야 함
+7. 병변으로 오인하기 쉬운 구조 : sternalis m., intramammary lymph nodes, ectopic breast 26Pま
+- sternalis muscle 26Pま: 간혹 한쪽만 찍혀 보이는 경우 병변으로 오인함. 병변이 아니라 muscle의 일부분
+- Intramammary lymph node 26Pま: 대부분은 axillary LN에서 보이지만, 종종 breast 내에 보이기도 함, 크기는 1cm 이내. upper outer quadrant에 흔함. 정상 LN로, benign category에 해당함. 검정 부분 안의 하얀 부분은 hilum(fat과 혈관 구조로 이루어짐)
+- Ectopic breast: accessory breast tissue
+26검안) 배아 시기의 milk line (유선선)이 완전히 퇴화하지 않아 main glandular tissue 외 추가로 존재하는 정상 breast tissue입니다.
+- inguinal region부터 axilla까지 어느 위치든 존재 가능, axilla 쪽에서 가장 흔함. breast tissue이므로 breast와 동일한 pathology 발병 가능함
+8. Axillary lymph node
+- pectoralis minor m. 기준으로 lymph node의 위치를 level 1,2,3으로 구분
+- level 1: pectoralis minor 바깥, 유방의 tail까지 이어짐 / level 2: pectoralis minor 아래 / level 3: pectoralis minor의 안쪽과 위쪽
+- pectoralis major, minor muscle 사이에 Rotter's lymph node가 관찰되기도 함. 수술할 때 주의해야 하므로 반드시 언급해야 한다. 26Pま
+- Axillary lymphadenopathy. MMG: 하얗게 보이고/둥글고/크기 증가/중앙의 hilum 사라짐. US: 정상(긴 축, 타원형) 병적(짧은 축, 원형)/어둡게 보임(hypoechoic)/테두리의 한쪽만 두꺼워짐(malignant lymphadenopathy)/테두리 전체가 균일하게 두꺼워짐(benign, reactive lymphadenopathy)
+9. Internal mammary lymph node (IMLN)
+- US는 probe를 어디에 놓는지 breast를 얼마나 누르는지에 따라서 달라지기 때문에 operator dependent함, dynamic한 것을 관찰 가능
+- IMLN도 간혹 meta가 존재하므로 놓치지 않도록 주의. PET-CT에서 두꺼워지고 굉장히 밝게 보임
+형성평가 26Pま: breast 안의 intramammary LN을 묻는 문제
+- 검정색 cortex 안에 하얀색 hilum이 있는 전형적인 LN임을 확인. 호발 부위는 상외측, BI-RADS category 2(benign)이고 보통 1cm 이내. 둥글거나 타원형 mass로 보이므로 tumor(결절)로 오인될 수 있음
+유방 영상 검사(breast imaging)의 종류: MMG, US, MRI
+- MMG에는 FFDM, DBT, CESM이 있음. FFDM은 예전에 사용했고 요즘은 DBT, CESM 사용. 우리나라에서 초음파, CT, MRI의 보급율이 높기 때문에 CESM을 잘 사용하지 않음
+- US는 thyroid, breast, GB에서 주로 사용하며 HHUS, ABUS, US elastography가 있음
+- MRI는 일반적이지 않으며 cancer detect 후에 수술 범위 등을 결정하기 위해, cancer staging을 위해 사용
+III. 유방촬영술 (Mammography, MMG) : FFDM, DBT, CESM
+- MMG는 저에너지 X-ray를 이용해 유방을 촬영하는 검사. 유방암 조기 발견 또는 mass와 microcalcification 발견이 목적
+- 효과: 사망률 감소(50~69세 여성에서 16~35% 감소)/68~88% 민감도, 82~98% 특이도
+- dense breast에서는 sensitivity가 50%로 낮기 때문에 보조적으로 US 이용을 권고
+26검안) dense breast (치밀유방)은 breast 내 fat보다 fibrous tissue + glandular tissue가 많은 상태로 MMG에서 전체적으로 하얗게 보여 breast cancer 발견이 어렵습니다. 반대로 fatty breast (지방성 유방)은 breast 내 fat이 많은 상태로 breast cancer 발견이 쉽습니다.
+1. Essential requirements for MMG
+- high contrast(높은 대비): 유방은 다 하얗게 보여서 contrast를 높여야 구분됨 -> 종양, 미세석회화 발견에 필요
+- high spatial resolution(높은 공간 해상도): 미세석회화, 1cm 미만 종양 등의 조기 유방암 발견
+- sharpness(선명도), no noise / low radiation dose: 피폭 최소화가 필수
+2. Importance of breast compression
+- 유방이 겹쳐지지 않게 균일하게 노출되도록 잘 눌러서 관찰해야 함 -> contrast 향상, noise 감소. 산란선을 줄여 contrast 향상
+- MLO view는 비스듬한 각도로 안쪽과 바깥쪽을 누름, CC view는 위쪽과 아래쪽을 누름
+3. MMG views
+- 표준촬영(CC view, MLO view)은 기본적으로 찍고 보조촬영은 추가적으로 필요에 따라 찍음
+- pectoralis m.이 잘 나오도록, 접히는 부위(shading) 없도록 주의. dense breast는 sensitivity가 낮아 병변 관찰 어려움. fatty breast는 Cooper's ligament, vascular structure가 많이 보이고 병변 관찰 용이함
+4. Mobile part of breast
+- 유방이 눌렸을 때 병변 부위가 빠져나가지 않도록 찍어야 하며 촬영자는 유방의 움직임을 잘 이해해야 함
+5. MMG-Anatomy 26Pま
+- MLO 사진의 구조물 위치 숙지(형성평가에 있음) 26Pま
+- 잘못된 촬영: 병변이 CC view에서는 안보이고 MLO view에서만 보여 artifact로 오인될 수 있음. 좋은 촬영: 병변이 CC view, MLO view 모두 동일 위치에서 보여 실제 있는 병변임을 확인
+6. MMG – Breast density 25ま26Pま
+- 밀도가 높을수록(dense breast) sensitivity는 낮아지며 MMG로 얻는 정보는 적고 통증은 커짐 -> MMG와 함께 US가 필요
+- almost entirely fat / scattered fibroglandular densities / heterogeneously dense / extremely dense
+- linear calcification은 breast calcification이 아닌 vessel calcification
+- CC, MLO를 모두 찍어야 정확한 위치(quadrant) 파악할 수 있음 (다시 한번 강조) 26Pま
+7. Digital Breast Tomosynthesis (DBT)
+- X ray tube로 여러 번 줘서 overlapping tissue 제거하고(특히 dense breast에서), 민감도 높이고, recall rate 줄임
+8. Contrast enhanced spectral mammography (CESM)
+- 우리나라에서 잘 사용하지 않음. contrast를 주고 low energy X-ray와 high energy X-ray를 사용해 MLO view와 CC view를 얻음. contrast 주고 summation하면 병변이 잘 보임
+IV. US : elastography, ABUS
+1. ACR에서 제시한 유방 초음파 적응증 (ACR: American College of Radiology)
+- 젊은 여성일수록 dense breast일 가능성 높고 임신 가능성이 있으므로 US사용
+- 수유 중, 보형물, breast cancer partial mastectomy한 경우도 MMG 어려워 US사용
+- US guided biopsy, lymph node biopsy
+2. 초음파 검사 전 준비
+- 임상 정보(촉지성 종괴, 유방통증, 유두 분비물 등 증상여부), 유방암 가족력과 이전 수술 결과 확인 필요
+- MMG와 초음파의 비교, 이전 초음파와 새로운 초음파의 비교가 중요. cystic한 병변은 acoustic enhancement로 후방이 밝게 보임
+3. Breast US (Hand-held US)
+- linear probe: thyroid, breast, 손가락, 발가락에 사용. 복부용 probe는 convex probe
+- 주파수 높아질수록 투과력 낮아지고 해상도 높아짐. 복부는 4MHz(깊이 봐야해서), linear probe는 7-12MHz, 최근은 -18MHz
+4. Breast Ultrasound Image 26Pま
+- 형성평가에 retromammary fat의 위치를 주고 해당 부위가 어딘지 맞추는 문제가 나왔으므로 구조물 위치를 알아두기 26Pま
+5. US tissue composition
+- background fat이 많은 경우, homogenous / fibroglandular tissue가 많은 경우(dense breast), homogenous / 얼룩덜룩 섞여 있는 경우, heterogenous
+6. Harmonic Images
+- 원리: probe에서 보낸 기본 주파수가 조직 통과하면서 harmonic wave(배수 주파수)가 생성되는데 이 배수 주파수만 받아서 영상 생성
+- 장점: contrast증가 (noise, artifact 허상 감소) -> solid와 cystic 구분, 지방과 비슷한 isoechoic mass 발견에 도움. posterior effect(shadowing 어두워짐, enhancement 밝아짐)가 더 뚜렷해짐. 요즘은 자동으로 들어감
+7. Doppler US Images
+- 도플러: probe에서 가깝고 먼 걸로 색 표현 -> vascularity 확인. 파워 도플러: flow 정도를 한 색으로 표현. microvascular: slow flow까지 확인 가능 -> tumor 내부 vascularity 확인 가능
+- 혈관 피해서 biopsy하기 위해서 vascularity 확인
+8. Elastography: 조직의 딱딱함을 측정하는 초음파 기법
+- strain: probe로 눌러서 조직의 변형 정도 측정. shear-wave: 초음파로 평행한 shear wave 생성 후 속도 측정(딱딱할수록 파동 빠름), breast, liver에서 사용
+- Strain Elastography: 잘 안 눌리면 hard=strain 작음=파랑색, 잘 눌리면 soft=strain 큼=빨강색. strain_fat/strain_mass ratio가 낮으면 benign(부드러움), 높으면 malignant(딱딱함)
+- Shear-wave elastographic image: 누를 필요 없고 단위는 kPa. 딱딱할수록 속도 커서 kPa 높음. strain과 달리 파랑이 soft, 빨강이 hard. 기기마다 기준이 달라 값으로 비교함
+- B-mode에서 경계 명확, oval, 균일, posterior enhancement = fibroadenoma(양성). 경계 불규칙, 뾰족하게 퍼지는 모양, posterior shadowing = invasive ductal carcinoma(악성)
+- Strain vs Shear Wave: strain은 압박 필요(operator의 숙련도 필요), shear wave는 압박 불필요하고 kPa 수치도 같이 표시됨
+9. Automated breast US (ABUS)
+- Hand-held US의 한계: 검사자에 따라 결과가 달라짐(숙련도 차이), 유방 전체 스캔하는 데 시간 오래 걸림, 검사 방법 일정하지 않음 -> Automated breast US 필요
+- 주로 방사선사가 측정함. breast의 density 등을 고려해 압박 정도를 결정. AP, lateral, medial 3 부위를 얻음
+- mass 경계가 매끈하면 fibroadenoma(benign), 불균질하고 irregular margin을 가지며 뻗어나가듯이 보이면 invasive ductal carcinoma (malignant)
+- 수술 후 ABUS가 적용된 사례가 없음(한계), 수술 전 사용
+V. Breast MRI
+- 월경 시작 후 7일째부터 14일째 사이에 Breast MRI 실시(호르몬 영향 감소로 유방 조직이 덜 자극됨, background enhancement 감소해서 병변 잘보임)
+- CT와 차이: coil로 이미지 획득하므로 coil을 촬영 부위에 놓고 찍음. brain MRI는 진단하기 위해서, breast MRI는 진단 후 치료 방향을 결정하기 위해 찍음
+- 지방층을 어둡게 표시하는 기법, 조영 후 사진에서 조영 전 사진을 빼는 기법
+VI. Breast Imaging Reporting and Data System (BI-RADS) 25ま 26Pま
+- RADS: 유방의 이상 소견의 일관된 판단 기준. 단계 수는 장기별로 다름, breast는 0~6
+- 2까지 양성 / 3은 추적 관찰 필요 / 4부터는 biopsy 필요 / ABUS 사진에서 암으로 보이는 것들이 5 / 6은 biopsy로 암 확진
+26검안) BI-RADS에 0부터 6까지 있고, 4이상이면 검사가 필요하다 정도 알면 된다고 말씀하셨습니다.
+25년 기출 해설에 적힌 BI-RADS와 유방 밀도
+- 0: 추가 검사가 필요하다 / 1: 음성(병변이 확인되지 않는다) / 2: 양성이지만, 암 가능성이 없을 때 / 3: low malignant potential, 악성 가능성이 조금이라도(2%) 있어서 추적 관찰 필요. 보통 2년 동안 6개월 간격 / 4: Biopsy 원칙 / 5: 거의 암이다 (95% 이상 암 가능성) / 6: 조직검사를 통해 암 확진된 경우
+- 유방 내 하얗게 찍힌 조직은 fibroglandular tissue. MLO 사진에서 상단 모서리의 하얀 삼각형은 muscle, 유방 가장자리를 둘러싼 하얀 경계는 skin, skin 안쪽의 dark한 것은 subcutaneous fat
+Q. 치밀 유방이라 MG 뒤 초음파를 해야 하는 환자가 다음엔 초음파만 하면 안되냐고 질문한다면? A. microcalcification을 detect하기 위해서는 MG를 해야한다
+25p) breast 내 병변의 위치는 시계 방향과 nipple로부터의 거리로 표현하는데, MLO view와 CC view 두 가지 view가 있어야 한다. 구조물들이 잘 보이지 않으면 재검한다.
+25p) fatty하고 실질이 거의 없는 경우 병변을 확인하기 쉽다. 우리나라 여성은 만40세부터 mammography 검진을 시행하는데 dense breast가 많은 편이다. 1~4단계 중 보통 3~4단계를 dense breast라고 표현한다.
 ▶ 정리표
 유방의 구조 - TDLU: extralobular terminal duct + lobule. 유방의 기능 단위이고 유방암과 유방 병변 대부분이 여기서 시작
 유방의 구조 - 세 구역: 피부 쪽부터 premammary, mammary(TDLU가 있는 층), retromammary zone
@@ -15,10 +158,3 @@ CC는 안쪽과 바깥쪽, MLO는 위와 아래를 구분한다. 압박하면 �
 판정 - BI-RADS 0·1·2: 0 추가검사 필요, 1 음성, 2 양성 소견
 판정 - BI-RADS 3: 악성 가능성 2% 이하로 짧은 간격 추적관찰
 판정 - BI-RADS 4·5·6: 4 악성 의심(2~95%)으로 조직검사, 5 악성 95% 이상, 6 조직검사로 확진된 암
-▶ 기출 해설 정리
-유방을 누르면 두께가 얇고 고르게 되어 대조도와 해상도가 올라가고, 산란선과 선량, 움직임에 의한 흐림이 줄어듭니다. 그래서 나머지 「증가」는 모두 반대입니다.
-압박하면 유방이 얇아져 산란선이 줄고, 해상도와 대조도는 올라가며, 불선예도와 노출시간, 선량은 줄어듭니다.
-유방 밀도는 거의 모두 지방, 섬유선조직이 산재, 불균질 치밀형, 극히 치밀형의 네 단계입니다. 사진은 검은 지방 배경 위에 흰 섬유선조직이 군데군데 흩어져 있어 「섬유선조직이 산재(scattered)」로 읽습니다. 26 학습부 검안과 치밀할수록 유방촬영술의 민감도가 떨어져 초음파를 함께 합니다.
-TDLU는 extralobular terminal duct와 lobule(intralobular terminal duct와 ductule)로 이루어진 유방의 기능 단위이고, 유방암과 유방 병변이 대부분 여기서 시작합니다. 유관계의 맨 끝에 이어진 구조이며, 초음파에서는 지방과 비슷한 밝기(isoechoic)의 라켓 모양으로 보입니다.
-사진의 구조물은 유방내 림프절(intramammary lymph node)입니다. 상외측에 흔하고 크기는 대개 1 cm 이하이며, 안쪽에 지방으로 된 문(hilum)이 보이는 정상 구조라서 BI-RADS 2입니다. 초음파에서는 가장자리가 어둡고 가운데가 밝은 강낭콩 모양입니다. 둥근 덩어리로 보여 결절로 오인될 수 있습니다. 유방암이 가장 먼저 가는 곳은 겨드랑이 림프절입니다.
-BI-RADS는 0 추가검사 필요, 1 음성, 2 양성, 3 낮은 악성 가능성(2% 미만)으로 추적관찰, 4 악성 의심으로 조직검사, 5 악성 가능성 95% 이상, 6 조직검사로 확진된 암입니다. 3과 4의 경계에서 추적관찰과 조직검사가 갈립니다.
