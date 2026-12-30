@@ -108,6 +108,25 @@ def load(path):
     return d, lines, past
 
 
+QID = re.compile(r'(?<![\d-])(\d\d-(?:2Q-)?\d+)(?![\d])')
+ANS = re.compile(r'(?:정|사이트 |복원 )?답 ?([①-⑤])')
+
+
+def answers_in(cells):
+    """칸에 적힌 기출 답 → [(문항 id, 답)]. 줄(<br>)마다 문항 id 뒤에서 다음 id 앞까지의 첫 '답 ③'·'정답 ③'을 그 문항 답으로 본다.
+    초안은 만든 때의 답을 적으므로, 그 뒤 사용자가 바꾼 답(work/confirmed.json → past.json)과 다르면 여기서 걸린다(2026-12-30 임상표현2 23-37)."""
+    out = []
+    for c in cells:
+        for seg in re.split(r'<br\s*/?>', nfc(c)):
+            t = plain(seg)
+            ms = list(QID.finditer(t))
+            for i, m in enumerate(ms):
+                a = ANS.search(t[m.end():ms[i + 1].start() if i + 1 < len(ms) else len(t)])
+                if a:
+                    out.append((m.group(1), a.group(1)))
+    return out
+
+
 def check_summary(d, lines, past):
     """→ (표 전체 오류, 표 전체 주의, 줄마다 [오류, 주의])"""
     errs, warns, per = [], [], []
@@ -160,7 +179,7 @@ def check_summary(d, lines, past):
                 used.add(c[1])
                 cited += ' ' + c[2]
                 near += ' ' + ' '.join(lines[max(1, c[1] - NEAR):c[1] + NEAR + 1])
-        for qid, ans in re.findall(r'(\d\d-(?:2Q-)?\d+)\D{0,3}정답 ?([①-⑤])', plain(' '.join(cells))):
+        for qid, ans in answers_in(cells):
             if qid in past and ans not in str(past[qid].get('A', '')):
                 e.append(f"{qid} 정답은 {past[qid].get('A')}인데 {ans}로 적음")
         if any(len(plain(c)) > LONG for c in cells):
