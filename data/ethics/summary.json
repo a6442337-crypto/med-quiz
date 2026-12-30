@@ -1,0 +1,99 @@
+{
+ "updated": "2026-12-30",
+ "note": "2026년 PDS(의사윤리) 학습부 검안본(01~08번)으로 만든 정리표입니다. 올해 교수님 강조(26Pま)와 2026·2025·2023년 기출(ま)이 나온 곳을 표시하고, 마지막 칸에 기출에서 어떻게 물었는지 적었습니다. 송한수 교수님은 강의가 셋이고 토론과 발표도 맡으셔서 표가 네 개입니다. 휴대폰에서는 표 전체를 화면에 맞춰 줄여 보여 주고, 표를 누르면 두 손가락으로 확대해 볼 수 있습니다.",
+ "profs": [
+  {
+   "prof": "송한수",
+   "items": [
+    {
+     "title": "의료윤리의 역사",
+     "html": "summary/song-history.html",
+     "img": "summary/song-history.jpg",
+     "pdf": "summary/song-history.pdf",
+     "src": "26 학습부 01번(검안) · 의료윤리의 역사"
+    },
+    {
+     "title": "의료윤리의 원칙",
+     "html": "summary/song-principles.html",
+     "img": "summary/song-principles.jpg",
+     "pdf": "summary/song-principles.pdf",
+     "src": "26 학습부 02번(검안) · 의료윤리의 원칙"
+    },
+    {
+     "title": "전문가윤리와 자기규제",
+     "html": "summary/song-professionalism.html",
+     "img": "summary/song-professionalism.jpg",
+     "pdf": "summary/song-professionalism.pdf",
+     "src": "26 학습부 04번(검안) · 전문가윤리와 자기규제"
+    },
+    {
+     "title": "토론과 발표 주제",
+     "html": "summary/song-debate.html",
+     "img": "summary/song-debate.jpg",
+     "pdf": "summary/song-debate.pdf",
+     "src": "26 학습부 05~08번(검안) · 조별 토론과 발표"
+    }
+   ]
+  },
+  {
+   "prof": "김윤신",
+   "items": [
+    {
+     "title": "판례로 보는 의사 윤리",
+     "html": "summary/kimys-cases.html",
+     "img": "summary/kimys-cases.jpg",
+     "pdf": "summary/kimys-cases.pdf",
+     "src": "26 학습부 01번(검안) · 판례로 보는 의사 윤리"
+    }
+   ]
+  },
+  {
+   "prof": "박치영",
+   "items": [
+    {
+     "title": "연명의료결정제도",
+     "html": "summary/park-lst.html",
+     "img": "summary/park-lst.jpg",
+     "pdf": "summary/park-lst.pdf",
+     "src": "26 학습부 02번(검안) · 연명의료결정제도"
+    }
+   ]
+  },
+  {
+   "prof": "최지현",
+   "items": [
+    {
+     "title": "태아와 여성의 생명윤리",
+     "html": "summary/choi-women.html",
+     "img": "summary/choi-women.jpg",
+     "pdf": "summary/choi-women.pdf",
+     "src": "26 학습부 03번(검안) · 태아와 여성의 생명윤리"
+    }
+   ]
+  },
+  {
+   "prof": "김후원",
+   "items": [
+    {
+     "title": "뇌사와 장기이식",
+     "html": "summary/kimhw-braindeath.html",
+     "img": "summary/kimhw-braindeath.jpg",
+     "pdf": "summary/kimhw-braindeath.pdf",
+     "src": "26 학습부 03번(검안) · 뇌사와 장기기증 및 이식"
+    }
+   ]
+  },
+  {
+   "prof": "조용진",
+   "items": [
+    {
+     "title": "연구 윤리",
+     "html": "summary/choyj-research.html",
+     "img": "summary/choyj-research.jpg",
+     "pdf": "summary/choyj-research.pdf",
+     "src": "26 학습부 04번(검안) · 연구 윤리"
+    }
+   ]
+  }
+ ]
+}

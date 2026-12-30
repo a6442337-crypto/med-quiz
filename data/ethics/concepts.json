@@ -1,0 +1,527 @@
+{
+ "note": "문항별 관련 개념: r = 요약표 행 참조(표 파일#행 키), n = 표에 없는 개념 보충 정리, nb = 노트 근거. tools/concepts.py 참고.",
+ "q": {
+  "26-1": {
+   "r": [
+    "song-principles#자율성 존중의 원칙",
+    "song-principles#진실 말하기"
+   ]
+  },
+  "26-2": {
+   "r": [
+    "song-principles#선행의 원칙",
+    "song-principles#자율성 존중의 원칙"
+   ]
+  },
+  "26-3": {
+   "r": [
+    "song-principles#충분한 설명에 의한 동의",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "26-4": {
+   "r": [
+    "song-principles#의사결정능력"
+   ]
+  },
+  "26-5": {
+   "r": [
+    "song-principles#대리의사결정의 세 기준"
+   ]
+  },
+  "26-6": {
+   "r": [
+    "song-professionalism#임상적 자율",
+    "song-professionalism#전문가 윤리"
+   ]
+  },
+  "26-7": {
+   "r": [
+    "kimys-cases#보라매병원 사건",
+    "kimys-cases#응급의료비 대지급"
+   ]
+  },
+  "26-8": {
+   "r": [
+    "kimys-cases#아동의 수혈 거부"
+   ]
+  },
+  "26-9": {
+   "r": [
+    "choyj-research#취약한 연구대상자",
+    "song-history#뉘른베르크 강령"
+   ]
+  },
+  "26-10": {
+   "r": [
+    "choyj-research#위조·변조·표절"
+   ]
+  },
+  "26-11": {
+   "r": [
+    "choi-women#모자보건법 제14조"
+   ]
+  },
+  "26-12": {
+   "r": [
+    "choi-women#루푸스 산모의 임신 종결",
+    "choi-women#모자보건법 제14조"
+   ]
+  },
+  "26-13": {
+   "r": [
+    "choi-women#양심적 거부"
+   ]
+  },
+  "26-14": {
+   "r": [
+    "park-lst#임종과정 판단"
+   ]
+  },
+  "26-15": {
+   "r": [
+    "park-lst#연명의료의 범위",
+    "park-lst#중단해도 계속하는 것"
+   ]
+  },
+  "26-16": {
+   "r": [
+    "park-lst#환자의 뜻을 추정할 때",
+    "park-lst#환자의 뜻을 알 수 없을 때",
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "26-17": {
+   "r": [
+    "song-debate#옵트인과 옵트아웃"
+   ]
+  },
+  "26-18": {
+   "r": [
+    "song-history#제시 겔싱어 사건",
+    "song-history#황우석 사건"
+   ]
+  },
+  "26-19": {
+   "r": [
+    "kimhw-braindeath#지속적 식물상태",
+    "kimhw-braindeath#뇌사"
+   ]
+  },
+  "26-20": {
+   "r": [
+    "kimhw-braindeath#뇌사판정위원회"
+   ]
+  },
+  "26-21": {
+   "r": [
+    "song-debate#자살시도 환자의 치료 거부",
+    "song-principles#원칙 간의 상충",
+    "song-principles#비밀유지와 예외"
+   ]
+  },
+  "26-22": {
+   "r": [
+    "song-debate#자살시도 환자의 치료 거부",
+    "song-principles#의사결정능력"
+   ]
+  },
+  "26-23": {
+   "r": [
+    "song-principles#온정적 간섭주의",
+    "song-debate#자살시도 환자의 치료 거부"
+   ]
+  },
+  "26-24": {
+   "r": [
+    "song-debate#자살시도 환자의 치료 거부",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "26-25": {
+   "r": [
+    "song-debate#자살시도 환자의 치료 거부",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "26-26": {
+   "r": [
+    "song-history#히포크라테스 선서",
+    "song-history#제네바 선언",
+    "song-history#현대판 선서"
+   ]
+  },
+  "25-1": {
+   "r": [
+    "kimys-cases#사지마비 욕창 환자의 수술"
+   ]
+  },
+  "25-2": {
+   "r": [
+    "kimys-cases#성인의 수혈 거부"
+   ]
+  },
+  "25-3": {
+   "r": [
+    "kimys-cases#세브란스 김할머니 사건",
+    "kimys-cases#연명치료 중단의 요건"
+   ]
+  },
+  "25-4": {
+   "r": [
+    "kimhw-braindeath#지속적 식물상태",
+    "kimhw-braindeath#뇌사"
+   ]
+  },
+  "25-5": {
+   "r": [
+    "kimhw-braindeath#뇌사판정위원회"
+   ]
+  },
+  "25-6": {
+   "r": [
+    "choyj-research#취약한 연구대상자"
+   ]
+  },
+  "25-7": {
+   "r": [
+    "choyj-research#IRB",
+    "choyj-research#임상시험의 단계"
+   ]
+  },
+  "25-8": {
+   "r": [
+    "choyj-research#저자의 요건"
+   ]
+  },
+  "25-9": {
+   "r": [
+    "song-history#뉘른베르크 강령"
+   ]
+  },
+  "25-10": {
+   "r": [
+    "song-principles#정의의 원칙",
+    "song-history#시애틀 인공신장 위원회"
+   ]
+  },
+  "25-11": {
+   "r": [
+    "song-principles#원칙 간의 상충",
+    "song-principles#정의의 원칙"
+   ]
+  },
+  "25-12": {
+   "r": [
+    "song-principles#의사결정능력"
+   ]
+  },
+  "25-13": {
+   "r": [
+    "park-lst#임종과정",
+    "park-lst#중단해도 계속하는 것",
+    "kimhw-braindeath#뇌사"
+   ]
+  },
+  "25-14": {
+   "r": [
+    "park-lst#환자의 뜻을 알 수 없을 때",
+    "park-lst#환자의 뜻을 추정할 때"
+   ]
+  },
+  "25-15": {
+   "r": [
+    "song-professionalism#개인적·집단적 전문직업성"
+   ]
+  },
+  "25-16": {
+   "r": [
+    "song-professionalism#임상적 자율"
+   ]
+  },
+  "25-17": {
+   "r": [
+    "choi-women#생명권과 자기결정권"
+   ]
+  },
+  "25-18": {
+   "r": [
+    "choi-women#양심적 거부"
+   ]
+  },
+  "25-19": {
+   "r": [
+    "choi-women#루푸스 산모의 임신 종결"
+   ]
+  },
+  "25-20": {
+   "r": [
+    "song-principles#이해상충",
+    "song-principles#이해상충의 관리"
+   ]
+  },
+  "25-21": {
+   "r": [
+    "song-principles#진실 말하기",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "25-22": {
+   "r": [
+    "song-principles#진실 말하기",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "25-23": {
+   "r": [
+    "song-principles#진실 말하기",
+    "song-principles#자율성 존중의 원칙"
+   ]
+  },
+  "25-24": {
+   "r": [
+    "song-principles#진실 말하기",
+    "song-principles#충분한 설명에 의한 동의"
+   ]
+  },
+  "23-1": {
+   "r": [
+    "song-principles#원칙 간의 상충",
+    "song-principles#선행의 원칙"
+   ]
+  },
+  "23-2": {
+   "r": [
+    "song-principles#의사결정능력"
+   ]
+  },
+  "23-3": {
+   "r": [
+    "kimys-cases#성인의 수혈 거부"
+   ]
+  },
+  "23-4": {
+   "r": [
+    "kimys-cases#사지마비 욕창 환자의 수술"
+   ]
+  },
+  "23-5": {
+   "r": [
+    "park-lst#임종과정 판단"
+   ]
+  },
+  "23-6": {
+   "r": [
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "23-7": {
+   "r": [
+    "choi-women#모자보건법 제14조"
+   ]
+  },
+  "23-8": {
+   "r": [
+    "choi-women#배우자 동의의 예외",
+    "choi-women#낙태죄 헌법불합치"
+   ]
+  },
+  "23-9": {
+   "r": [
+    "kimys-cases#신생아의 치료",
+    "choi-women#미숙아의 대리결정"
+   ]
+  },
+  "23-10": {
+   "r": [
+    "park-lst#임종과정",
+    "park-lst#연명의료의 범위",
+    "kimhw-braindeath#뇌사"
+   ]
+  },
+  "23-11": {
+   "r": [
+    "park-lst#의사조력자살과 안락사"
+   ]
+  },
+  "23-12": {
+   "r": [
+    "park-lst#의사조력자살과 안락사"
+   ]
+  },
+  "23-13": {
+   "r": [
+    "song-history#헬싱키 선언",
+    "song-history#뉘른베르크 강령"
+   ]
+  },
+  "23-14": {
+   "r": [
+    "choyj-research#IRB"
+   ]
+  },
+  "23-15": {
+   "r": [
+    "choyj-research#취약한 연구대상자",
+    "choyj-research#취약한 대상자의 보호"
+   ]
+  },
+  "23-16": {
+   "r": [
+    "choyj-research#부당한 저자표시",
+    "choyj-research#저자의 요건"
+   ]
+  },
+  "23-17": {
+   "r": [
+    "kimhw-braindeath#기증자의 자발성 확인"
+   ]
+  },
+  "23-18": {
+   "r": [
+    "song-debate#급여화의 원칙",
+    "song-principles#정의의 원칙"
+   ]
+  },
+  "23-19": {
+   "r": [
+    "song-principles#해악금지의 원칙",
+    "song-principles#충분한 설명에 의한 동의"
+   ]
+  },
+  "23-20": {
+   "r": [
+    "song-principles#이해상충",
+    "song-principles#이해상충의 관리"
+   ]
+  },
+  "23-21": {
+   "r": [
+    "song-principles#원칙 간의 상충",
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "23-22": {
+   "r": [
+    "park-lst#중단해도 계속하는 것",
+    "park-lst#연명의료의 범위",
+    "song-principles#원칙 간의 상충"
+   ]
+  },
+  "23-23": {
+   "r": [
+    "song-principles#의사결정능력",
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "V01": {
+   "r": [
+    "song-principles#대리의사결정의 세 기준"
+   ]
+  },
+  "V02": {
+   "r": [
+    "song-professionalism#영국의사회와 영국의학협회",
+    "song-professionalism#자율규제"
+   ]
+  },
+  "V03": {
+   "r": [
+    "song-history#시애틀 인공신장 위원회",
+    "song-principles#정의의 원칙"
+   ]
+  },
+  "V04": {
+   "r": [
+    "song-debate#옵트인과 옵트아웃"
+   ]
+  },
+  "V05": {
+   "r": [
+    "kimys-cases#보라매병원 사건",
+    "kimys-cases#응급의료비 대지급"
+   ]
+  },
+  "V06": {
+   "r": [
+    "kimys-cases#성인의 수혈 거부"
+   ]
+  },
+  "V07": {
+   "r": [
+    "park-lst#환자의 뜻을 추정할 때",
+    "park-lst#환자의 뜻을 알 수 없을 때"
+   ]
+  },
+  "V08": {
+   "r": [
+    "park-lst#두 문서의 비교",
+    "park-lst#의료기관윤리위원회"
+   ]
+  },
+  "V09": {
+   "r": [
+    "choi-women#모자보건법 제14조"
+   ]
+  },
+  "V10": {
+   "r": [
+    "choi-women#루푸스 산모의 임신 종결"
+   ]
+  },
+  "V11": {
+   "r": [
+    "kimhw-braindeath#뇌사",
+    "kimhw-braindeath#지속적 식물상태",
+    "kimhw-braindeath#뇌사 판정의 기준"
+   ]
+  },
+  "V12": {
+   "r": [
+    "choyj-research#부당한 저자표시",
+    "choyj-research#저자의 요건"
+   ]
+  },
+  "V13": {
+   "r": [
+    "choyj-research#취약한 대상자의 보호",
+    "choyj-research#취약한 연구대상자"
+   ]
+  },
+  "FA-01": {
+   "r": [
+    "kimys-cases#성인의 수혈 거부",
+    "kimys-cases#신생아의 치료"
+   ]
+  },
+  "FA-02": {
+   "r": [
+    "song-principles#원칙 간의 상충",
+    "song-principles#선행의 원칙"
+   ]
+  },
+  "FA-03": {
+   "r": [
+    "park-lst#임종과정 판단",
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "FA-04": {
+   "r": [
+    "song-professionalism#전문직업성의 정의"
+   ]
+  },
+  "FA-05": {
+   "r": [
+    "park-lst#임종과정",
+    "park-lst#환자의 뜻이 확인될 때"
+   ]
+  },
+  "FA-06": {
+   "r": [
+    "park-lst#임종과정 판단",
+    "kimys-cases#보라매병원 사건"
+   ]
+  }
+ }
+}
