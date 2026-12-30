@@ -271,7 +271,7 @@
   },
   "22-03": {
    "r": [
-    "choi-upper-airway#상기도기침증후군",
+    "choi-upper-airway#상기도기침증후군(26Pま)",
     "mun-respiratory-cough#호산구 기관지염 ⭐",
     "mun-respiratory-cough#상기도기침증후군(26Pま)"
    ]
@@ -354,13 +354,13 @@
   "25-21": {
    "r": [
     "choi-upper-airway#LPRD ⭐",
-    "choi-upper-airway#상기도기침증후군"
+    "choi-upper-airway#상기도기침증후군(26Pま)"
    ]
   },
   "25-22": {
    "r": [
     "choi-upper-airway#UACS 권고 ⭐",
-    "choi-upper-airway#상기도기침증후군"
+    "choi-upper-airway#상기도기침증후군(26Pま)"
    ]
   },
   "23-26": {
@@ -371,7 +371,7 @@
   "23-27": {
    "r": [
     "choi-upper-airway#UACS 권고 ⭐",
-    "choi-upper-airway#상기도기침증후군"
+    "choi-upper-airway#상기도기침증후군(26Pま)"
    ]
   },
   "22-16": {
@@ -387,7 +387,7 @@
   "22-18": {
    "r": [
     "choi-upper-airway#UACS 권고 ⭐",
-    "choi-upper-airway#상기도기침증후군"
+    "choi-upper-airway#상기도기침증후군(26Pま)"
    ]
   },
   "21-19": {
@@ -599,18 +599,18 @@
   },
   "25-38": {
    "r": [
-    "han-hansen#한센병 계몽(21~25 같은 문항)",
-    "han-hansen#말의 낙인(25Pま)"
+    "han-hansen#1번 한센병 계몽(26Pま)",
+    "han-hansen#말의 낙인(26Pま)"
    ]
   },
   "25-39": {
    "r": [
-    "han-hansen#면역·팬데믹(25Pま)"
+    "han-hansen#2번 면역 · 팬데믹(26Pま)"
    ]
   },
   "25-40": {
    "r": [
-    "han-hansen#쉬운 설명"
+    "han-hansen#3번 쉬운 설명(26Pま)"
    ]
   },
   "23-44": {
@@ -620,7 +620,7 @@
   },
   "23-45": {
    "r": [
-    "han-hansen#쉬운 설명"
+    "han-hansen#3번 쉬운 설명(26Pま)"
    ]
   },
   "V01": {
