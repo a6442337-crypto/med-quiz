@@ -1,0 +1,504 @@
+{
+  "id": "20261230-anes-lec11-summary",
+  "kind": "summary",
+  "slug": "anes",
+  "lec": 11,
+  "title": "열냉손상 (화상)",
+  "head": [
+    "분류",
+    "개념",
+    "핵심 내용",
+    "비교 · 예시",
+    "기출 포인트"
+  ],
+  "rows": [
+    {
+      "group": "Ⅰ. 병태생리와 깊이 분류",
+      "name": "화상의 국소 구역",
+      "sub": "Local change · 세 구역",
+      "marks": ["22ま", "23Pま", "25Pま", "25ま"],
+      "cells": [
+        "<b>zone of coagulation</b>: 접촉 부위, 혈관 죽고 대부분 비가역적 괴사<br><b>zone of stasis</b>: 혈액순환 저하·투과성 매우 증가·혈관수축(2~3일 후 부종), 관리 시 가역적 회복 가능<br><b>zone of hyperemia</b>: 가장자리 발적·혈관확장, 살아있는 부위",
+        "감염·부적절한 치료 시 <b>zone of coagulation</b>에서 <b>stasis·hyperemia</b>로 번져 한 단계 깊어짐(얕은 2도 → 깊은 2도 → 3도).<br>화상 깊이는 원인 인자 온도와 노출시간이 결정.",
+        "25년 출제 포인트로 zone of stasis 강조. 2도 화상 부위 그림이 중요."
+      ],
+      "ev": [
+        {"l": 81, "q": "2. Pathophysiology of burn injuries 25출제!!! 특히 zone of stasis! 25ま(최)"},
+        {"l": 86, "q": "zone of coagulation"},
+        {"l": 89, "q": "→ 대부분 irreversible(비가역적)"},
+        {"l": 91, "q": "zone of stasis 25Pま"},
+        {"l": 94, "q": "→ 투과성 매우 증가. 치료하면 조직이 살아나고 방치하면 괴사될 부분"},
+        {"l": 97, "q": "25) 2~3일 지나면 혈관수축이 발생해 부종이 생기는 부위다."},
+        {"l": 98, "q": "zone of hyperemia"},
+        {"l": 104, "q": "그림: 2도 정도의 화상 부위 22ま23Pま25Pま"},
+        {"l": 107, "q": "superficial second degree 화상 감염시 -> deep second degree, deep second degree 화상 감염시 -> third degree 화상이 될 수 있다."}
+      ]
+    },
+    {
+      "group": "Ⅰ. 병태생리와 깊이 분류",
+      "name": "1도 화상",
+      "sub": "epidermis 국한",
+      "marks": ["21ま", "22ま", "25Pま", "26Pま", "王Pま"],
+      "cells": [
+        "표피(epidermis)만 손상, 말초신경 보존되어 통증 있음. 붉고(erythematous) 누르면 하얘짐(blanch to touch). <b>물집(blister) 없음</b>, 흉터 없음. 약 1주 자연치유.",
+        "원인: sunburn(M/C), 경미한 열탕.<br>치료: 드레싱 불필요, <b>진정 목적 알로에젤·soothing gel</b>(항생제 연고 X) + 경구 NSAIDs.<br><b>TBSA·수액 계산과 입원 기준에서 제외</b>.",
+        "21-72: 안면부 전체 1도 화상은 TBSA 계산에서 제외(답 ②).<br>21-70: 얼굴 전체 1도 화상은 입원 대상 아님(답 ④)."
+      ],
+      "ev": [
+        {"l": 128, "q": "*후술 내용 : 21ま22ま王Pま25Pま26Pま"},
+        {"l": 133, "q": "painful, erythematous(color change, 붉다), blanch to touch"},
+        {"l": 134, "q": "intact epidermal barrier가 그대로 존재하므로 물집생성 X(2도 화상과의 차이점) 25Pま"},
+        {"l": 137, "q": "진통 조절(Oral NSAIDs), support care (알로에 젤과 같은 topical salves)"},
+        {"l": 139, "q": "1도 화상에서 사용하는 연고는 항생제가 아니고, 진정 목적의 soothing gel이나 알로에젤입니다."},
+        {"l": 206, "q": "Burn의 percentage를 결정하는 기준은 second-degree burn부터. (first-degree는 포함하지 않는다.)"},
+        {"past": "21-72", "q": "1도 화상은 계산에 넣지 않으므로 얼굴은 빼고, 몸통 전체 36%만 셉니다."}
+      ]
+    },
+    {
+      "group": "Ⅰ. 병태생리와 깊이 분류",
+      "name": "얕은 2도 화상",
+      "sub": "superficial dermal · 표재성 부분층",
+      "marks": ["20ま", "21ま", "22ま", "23Pま", "25Pま", "25ま", "26Pま", "王Pま"],
+      "cells": [
+        "표피 + 얕은 진피(supf. dermis). 붉고 아프며 <b>누르면 하얘짐(blanch to touch)</b>. <b>물집(blister) 생성</b>(1도와 감별 기준). 1~2주 자연 재상피화, 큰 흉터 없음(약간의 변색 가능).",
+        "원인: 열탕(scald), flash flame burn.<br>1cm 이상 큰 수포는 물을 빼고 건조시켜 감염 예방.<br>치료: 매일 드레싱 + 화상용 국소 항생제 연고, 마른 거즈·탄력 붕대.",
+        "26-12: 홍반·수포·통증·모세혈관 재충만 → 표재성 부분층(답 ②).<br>25-61: 동일 소견 → 부분층 화상(얕은)(답 ②).<br>21-45: 특징 아닌 것 → eschar(답 ⑤)."
+      ],
+      "ev": [
+        {"l": 110, "q": "2) Burn depth 25Pま25출제!!! 25ま26Pま 2도와 3도 화상 구분하기& 1도와 2도 구분"},
+        {"l": 128, "q": "*후술 내용 : 21ま22ま王Pま25Pま26Pま"},
+        {"l": 140, "q": "superficial dermal burn 22ま25Pま"},
+        {"l": 142, "q": "Blister가 1도와 2도 화상의 임상적 기준 21ま20ま"},
+        {"l": 143, "q": "painful, erythematous, blanch to touch (1도 화상과 동일)"},
+        {"l": 146, "q": "1cm이상 큰 수포는 물을 빼고 건조시켜 염증, 감염되지 않도록 주의한다."},
+        {"l": 148, "q": "1-2주 정도에 epidermal structure in the rete ridge, hair follicle, sweat gland가 세포분열 일으켜 1, 2주 정도 지나면 자연적으로 치유된다."},
+        {"l": 198, "q": "23Pま supf. second degree와 deep second degree는 양상과 치료법이 달라 중요하다고 하셨습니다."},
+        {"past": "26-12", "q": "부분층 화상 (표재성)"},
+        {"past": "25-61", "q": "수포와 홍반, 통증이 있고 모세혈관 재충만이 보이므로 얕은 부분층 화상(표재성 2도)입니다."},
+        {"past": "21-45", "q": "Superficial 2도 화상의 특징이 아닌 것은?"}
+      ]
+    },
+    {
+      "group": "Ⅰ. 병태생리와 깊이 분류",
+      "name": "깊은 2도 화상",
+      "sub": "deep dermal · 심부성 부분층",
+      "marks": ["21ま", "22ま", "23Pま", "25Pま", "25ま", "26Pま", "王Pま"],
+      "cells": [
+        "표피 + 깊은 진피(deep dermis). <b>창백·얼룩덜룩(pale, mottled)</b>. <b>눌러도 하얘지지 않음(no blanch)</b>. 바늘로 찌르면 <b>통증 있음(painful to pinprick)</b>, 단 얕은 2도보다 감각 저하.",
+        "모낭·땀샘·각질세포에서 재상피화(2~5주)되나 <b>심한 흉터</b> 남음. 약 50%에서 감염으로 3도로 진행 → 피부이식 필요.<br><b>3도와 감별 포인트: 통증 유무</b>.",
+        "얕은 2도(누르면 하얘짐) vs 깊은 2도(하얘지지 않음) vs 3도(무통·eschar) 감별 출제."
+      ],
+      "ev": [
+        {"l": 110, "q": "2) Burn depth 25Pま25출제!!! 25ま26Pま 2도와 3도 화상 구분하기& 1도와 2도 구분"},
+        {"l": 128, "q": "*후술 내용 : 21ま22ま王Pま25Pま26Pま"},
+        {"l": 153, "q": "pale(창백), mottled(얼룩덜룩)"},
+        {"l": 154, "q": "no blanch to touch (하얗게 변하는 반응 없음), painful to pinprick 23Pま"},
+        {"l": 157, "q": "hair follicle, sweat gland, keratinocyte 로부터 re-epithelialization(2주~5주; 1달 이상 걸리는 경우도 有)"},
+        {"l": 159, "q": "보통 2~5주 후 회복되더라도 심한 scar가 생긴다."},
+        {"l": 160, "q": "50% 정도의 경우에서 deep 2도 화상에 감염이 생겨 3도 화상으로 발전한다."},
+        {"l": 163, "q": "눌렀을 때 하얗게 변한다 = superficial"},
+        {"l": 164, "q": "하얗게 변하지 않는다 = deep"}
+      ]
+    },
+    {
+      "group": "Ⅰ. 병태생리와 깊이 분류",
+      "name": "3도 화상 (전층 화상)",
+      "sub": "full-thickness · 조기 절제·피부이식",
+      "marks": ["21ま", "22ま", "25Pま", "25ま", "26Pま", "王Pま"],
+      "cells": [
+        "표피·진피·피하지방까지 손상. <b>단단하고 가죽 같은 가피(hard, leathery eschar)</b>, 누런 가피·악취. 신경이 죽어 <b>무통(painless)</b>(pinprick에도 무통). 피부 부속기 소실, 자연치유 안 됨.",
+        "<b>치료: 괴사조직·가피 절제 후 피부이식(excision with skin grafting)</b>. 다발성장기부전 예방 위해 48시간 내 죽은 조직 조기 제거(염증 감소).",
+        "23-55: 검고 가죽 같고 바늘 무통·근육 정상 → 3도(답 ④).<br>22-7: 3도 소견 → hard leathery eschar(답 ④).<br>26-14: 안정 후 24~72시간 내 가피절제술(답 ②).<br>25-64: 조기 절제·이식 주된 목적 → 감염 예방·사망률 감소(답 ③)."
+      ],
+      "ev": [
+        {"l": 110, "q": "2) Burn depth 25Pま25출제!!! 25ま26Pま 2도와 3도 화상 구분하기& 1도와 2도 구분"},
+        {"l": 128, "q": "*후술 내용 : 21ま22ま王Pま25Pま26Pま"},
+        {"l": 172, "q": "단단하고 가죽 같은(hard, leathery) Eschar(괴사딱지)가 형성"},
+        {"l": 174, "q": "신경 자체가 죽어있기 때문에 painless 25Pま, 주삿바늘로 화상부위 찔러도 통증 못 느낌(pinprick test),"},
+        {"l": 177, "q": "② no epidermal or dermal appendages remain ま"},
+        {"l": 179, "q": "→ Eschar 부위 절제, 피부이식 필요, 자연치유 x"},
+        {"l": 180, "q": "debris(죽은 조직, 괴사 조직)를 없애주는 시술을 하거나 범위가 큰 경우 skin graft 필요. 25ま"},
+        {"l": 560, "q": "① 48시간 내에 이미 죽은 조직을 빨리 없애 줘야 함 (inflammation을 감소시킴)"},
+        {"past": "23-55", "q": "검고 가죽처럼 딱딱하며 바늘로 찔러도 아프지 않으므로 전층 화상인 3도입니다."},
+        {"past": "22-7", "q": "hard leathery eschar"},
+        {"past": "26-14", "q": "화상 24~72시간 이내에 가피절제술을 시행한다."},
+        {"past": "25-64", "q": "감염 예방 및 사망률 감소"}
+      ]
+    },
+    {
+      "group": "Ⅱ. 범위 · 전신 변화 · 입원 기준",
+      "name": "화상 체표면적 (Rule of nines)",
+      "sub": "TBSA 계산 · 2도 이상만 포함",
+      "marks": ["20ま", "23Pま", "23ま", "25Pま", "26Pま", "王Pま"],
+      "cells": [
+        "<b>2도 이상만 합산(1도 제외)</b>.<br><b>성인</b>: 머리 9%, 목 1%, 앞몸통 18%, 뒷몸통 18%, 팔 한쪽 9%(앞·뒤 각 4.5%), 다리 한쪽 18%(앞·뒤 각 9%).",
+        "<b>소아</b>: 머리 18%, 앞·뒷몸통 각 18%, 팔 한쪽 9%, 다리 한쪽 14%(성인보다 머리가 크고 다리가 짧음).<br>앞면·가슴 등 일부만 다치면 절반(예: 머리 앞쪽 4.5%, 가슴만 9%).",
+        "26-11: 양팔 18%+앞몸통 18% = 36%.<br>23-13: 오른팔 9%+오른다리 앞 9%+앞몸통 18% = 36%.<br>21-72: 얼굴 1도 제외, 몸통 전체 = 36%."
+      ],
+      "ev": [
+        {"l": 204, "q": "王Pま 大王기출ま- 수액량 결정에 중요!"},
+        {"l": 205, "q": "Rule of nines - 화상의 체표면적 구하는 공식 20ま23Pま23ま25Pま26王Pま"},
+        {"l": 206, "q": "Burn의 percentage를 결정하는 기준은 second-degree burn부터. (first-degree는 포함하지 않는다.)"},
+        {"l": 210, "q": "머리 = 9% , 목 = 1%"},
+        {"l": 211, "q": "ant. trunk = 18%"},
+        {"l": 214, "q": "(앞, 뒤 각각 4.5%)"},
+        {"l": 215, "q": "다리 한 쪽 전체 = 18%"},
+        {"l": 219, "q": "머리 = 18% (머리가 커서)"},
+        {"l": 223, "q": "다리 한 쪽 전체 = 14%"},
+        {"past": "26-11", "q": "양쪽 팔 18%와 앞쪽 몸통 18%를 더한 화상 면적은 36%입니다."},
+        {"past": "23-13", "q": "3도 화상 면적은 오른팔 9%, 오른다리 앞면 9%, 몸통 앞면 18%로 모두 36%입니다."},
+        {"past": "21-72", "q": "1도 화상은 계산에 넣지 않으므로 얼굴은 빼고, 몸통 전체 36%만 셉니다."}
+      ]
+    },
+    {
+      "group": "Ⅱ. 범위 · 전신 변화 · 입원 기준",
+      "name": "중증 화상의 전신 변화",
+      "sub": "Systemic changes · 2도 이상 TBSA ≥ 20%",
+      "marks": ["21ま", "22ま", "23Pま", "25Pま", "25ま", "26Pま"],
+      "cells": [
+        "① <b>혈관 투과성 증가 → 전신 부종(edema)</b>·저혈량성 쇼크<br>② <b>신혈류·GFR 감소</b>(핍뇨·ATN·신부전)<br>③ <b>장 점막 투과성 증가</b>·점막 위축(흡수 장애·영양실조)<br>④ <b>면역 억제</b>(2차 감염·사망 주원인)<br>⑤ <b>과대사(hypermetabolism, catabolic)</b>",
+        "과대사기 스트레스 호르몬: <b>catecholamine, corticoids, glucagon</b> 증가 → 에너지 소모·단백분해·음성 질소 균형.<br>장 점막은 12시간 내 위축, 48시간 후 회복. 회복기에 anabolic phase로 전환.",
+        "22-8: 거리가 먼 것 → increased renal blood flow(답 ②).<br>22-9: 거리가 먼 것 → hypometabolism(답 ①).<br>21-46: 아닌 것 → Increased renal flow(답 ③)."
+      ],
+      "ev": [
+        {"l": 235, "q": "4) Systemic Changes *2도 이상의 화상이 체표면적의 20% 이상 해당될 때 大王기출ま21ま22ま25Pま25ま26Pま"},
+        {"l": 245, "q": "massive inflammatory mediator가 방출이 되어 모세혈관 투과성이 증가"},
+        {"l": 251, "q": "blood flow가 줄어들고 GFR이 감소해 renal failure가 발생할 가능성이 있음."},
+        {"l": 254, "q": "Increased Gut mucosal permeability 23Pま"},
+        {"l": 258, "q": "화상 후 12시간 이내의 small bowel의 mucosal atrophy"},
+        {"l": 260, "q": "보통 48시간이 지나면 회복됨."},
+        {"l": 266, "q": "global immune depression : 화상 크기에 비례해서 면역기능 약화"},
+        {"l": 273, "q": "tachycardia, cardiac output↑, energy expenditure↑, O2 consumption↑, proteolysis, lipolysis, severe nitrogen loss, gluconeogenesis"},
+        {"l": 275, "q": "(스트레스 호르몬인 catecholamine, corticoids, glucagon) 23Pま"},
+        {"past": "22-8", "q": "increased renal blood flow"},
+        {"past": "22-9", "q": "hypometabolism"},
+        {"past": "21-46", "q": "Increased renal flow"}
+      ]
+    },
+    {
+      "group": "Ⅱ. 범위 · 전신 변화 · 입원 기준",
+      "name": "화상센터 입원 기준",
+      "sub": "Burn units 집중 치료 대상",
+      "marks": ["17ま", "21ま", "22ま", "23Pま"],
+      "cells": [
+        "① 2도 이상 TBSA <b>10% 이상</b><br>② <b>얼굴·손·발·생식기·회음부·큰 관절</b>(면적 무관)<br>③ <b>3도·4도 화상</b>(면적 무관)<br>④ <b>전기화상</b>·⑤ <b>화학화상</b>·⑥ <b>흡입화상</b><br>⑦ 회복에 영향 주는 만성질환 ⑧ 골절 등 동반 외상(외상센터 우선) ⑨ 인력·장비 부족 병원의 소아 ⑩ 장기 재활 필요",
+        "얼굴·손·발 등 주요 부위라도 <b>1도 화상은 입원 기준에 해당하지 않음</b>.<br>골절 등 외상 동반 시 화상센터보다 <b>trauma center 우선</b>.",
+        "22-10: 2도 이상 20%, 얼굴화상, 손가락 3도, 전류화상 → 모두 맞다(답 ⑤).<br>21-70: 반드시 입원 → 손등 3도 화상(답 ④); 얼굴 1도·가슴 절반 2도는 제외."
+      ],
+      "ev": [
+        {"l": 728, "q": "6. Burn units(화상센터)에서 집중적인 치료 요하는 경우 17ま21ま22ま23Pま"},
+        {"l": 729, "q": "① TBSA(전체 체표면적)의 10% 이상을 partial thickness(2도 화상 이상) 입은 경우"},
+        {"l": 730, "q": "② 화상 면적에 상관없이 face, hands, feet, genitalia, perineum, major joint 등 신체 중요한 부위에 화상을 입은 경우"},
+        {"l": 731, "q": "③ 화상 면적에 상관없이 3도, 4도 화상(Any full thickness burn) 입은 경우"},
+        {"l": 732, "q": "④ 번개와 같은 electrical burn(전기화상)을 입은 경우"},
+        {"l": 734, "q": "⑤ Chemical burn : 주로 실험실에서 산이나 알칼리 같은 화학물질에 화상 입은 경우"},
+        {"l": 736, "q": "⑥ Inhalation injury (흡입화상)"},
+        {"l": 740, "q": "화상과 동시에 fractures 같은 trauma를 동반한 환자는 화상 센터보다는 먼저 trauma center로 가야한다."},
+        {"past": "22-10", "q": "2도 이상의 화상을 체표면적의 20%정도 입은 경우"},
+        {"past": "21-70", "q": "35세 여자로 손등 부위에 3도 화상을 입은 경우"}
+      ]
+    },
+    {
+      "group": "Ⅲ. 초기 처치와 수액 소생술",
+      "name": "병원 전 처치 · 초기 드레싱 · 진통",
+      "sub": "Prehospital · Initial wound care",
+      "marks": ["25Pま", "26Pま"],
+      "cells": [
+        "<b>조사자 방호복 착용</b>(장갑·마스크·가운·보안경) → <b>열원 제거</b>·타는 옷과 벨트·반지·시계 즉시 제거.<br>넓은 화상(10% 이상): <b>15분 이내 실온의 물</b> 세척(찬물·얼음물·장시간 세척 시 저체온증).<br><b>clean dry dressing</b> + 담요(습한 드레싱 금지).",
+        "추락·폭발 동반 시 척수 손상 의심 → <b>cervical collar</b> 고정.<br><b>마약성 진통제(모르핀) IM·SC 금지</b>(초기 혈관수축 → 추후 확장 시 무호흡).<br>파상풍 예방: toxoid 0.5cc(불확실·10년 경과 시 Ig 250 U).",
+        "21-71: 2도 화상 초기 치료 옳은 것 → 흐르는 수돗물 30분(답 ④). 소주·치약·얼음물 1시간·즉시 실바딘은 틀림."
+      ],
+      "ev": [
+        {"l": 288, "q": "(1) Prehospital Management (병원 오기 전) 25Pま 열원 제거, 조사자 방호복 강조"},
+        {"l": 290, "q": "화상의 원인을 제거, 불에 타고 있는 과정을 멈추어야 한다. (열원제거) 25Pま"},
+        {"l": 292, "q": "조사자 방호복 착용: 환자가 감염되지 않도록 글러브, 마스크를 끼고 가운을 입고 보안경을 쓰고 접근한다. 26Pま"},
+        {"l": 297, "q": "15분 이내에 room temperature water(실온의 물)를 붓는다. (부위 넓은 경우 얼음이나 차가운 물 사용 시 hypothermia 발생) ま 26Pま"},
+        {"l": 312, "q": "spinal cord 손상이 의심된다면 현장에서 예방적으로 cervical spine에 cervical collar를 해주어 몸을 고정한 후 이동하여 환자를 살펴야 함. 25Pま"},
+        {"l": 317, "q": "내원 전에 clean dry dressing(깨끗하고 건조한 드레싱) 이나 sheet 로 involved part를 cover. 거즈로도 가능 (습한 dressing은 hypothermia가 올 수 있어서 안 됨!) 26Pま"},
+        {"l": 321, "q": "Never inject narcotics in IM or SC : 통증이 있기 때문에 narcotic agent를 사용하지만 초기에는 vasoconstriction 상태라 흡수가 좋지 않아 크게 효과가 없다가 갑자기 vasodilation되면서 apnea 초래할 수 있음. 25Pま"},
+        {"l": 382, "q": "10% 이상의 화상 환자에게 tetanus toxoid 0.5cc를 주입"},
+        {"l": 384, "q": "prior immunization이 불확실하거나 10년 이상 된 경우 tetanus immnunoglobulin 250 unit 주입"},
+        {"past": "21-71", "q": "화상 부위를 흐르는 수돗물에 30분 간 씻어준다."}
+      ]
+    },
+    {
+      "group": "Ⅲ. 초기 처치와 수액 소생술",
+      "name": "수액 선택과 Parkland 공식",
+      "sub": "Resuscitation · 첫 24시간 계산",
+      "marks": ["17ま", "18Pま", "20ま", "21ま", "22ま", "23Pま", "23ま", "25Pま", "25ま", "26Pま", "王Pま"],
+      "cells": [
+        "선택 수액: <b>포도당 없는 Lactated Ringer액(Hartmann)</b>. 첫 24시간 colloid·free water 없음.<br><b>총량 = 4 mL × 체중(kg) × %TBSA</b>(2도 이상).<br><b>절반을 수상 시점부터 첫 8시간</b>, 나머지 절반을 다음 16시간에 투여.",
+        "정맥로: 손상 없는 말초정맥 → saphenous vein cutdown → 중심정맥.<br>10,000 cc 초과 시 10,000 cc만 투여 후 소변량 보고 결정(교안 기준).<br><b>8시간 기준은 내원 시각이 아닌 사고 시각</b>. 예: 60 kg·30% → 7,200 cc(첫 8h 3,600 cc).",
+        "26-11: 80kg·36%, 4시간 지연 → 남은 4h <b>답 1,440 mL/hr</b>.<br>25-63: 52.5kg·40%, 2시간 지연 → 남은 6h 4,200 mL(답 ③).<br>23-13: 50kg·36% → 첫 8h 3,600 mL(답 ③).<br>21-72: 70kg·36%(1도 제외) → 첫 8h 5,040 mL(답 ②).<br>21-47: 초기 수액 → LR without dextrose(답 ①)."
+      ],
+      "ev": [
+        {"l": 334, "q": "Lactate Ringer's solution without dextrose (=Hartmann solution=crystalloid solution) 21ま"},
+        {"l": 348, "q": "minor burn(sunburn)에서는 수액치료가 불필요하다. 18pま"},
+        {"l": 349, "q": "Parkland formula : 4mL/kg per% TBSA burn (TBSA = total body surface area) 25Pま"},
+        {"l": 350, "q": "(계산1문제 출제)17ま20ま22ま23Pま25Pま23ま25ま25ま(최) 25,26 출제!!!"},
+        {"l": 351, "q": "26王Pま (Pf: “계산문제 꼭 한 문제 나오죠, 저도 꼭 냅니다.“)"},
+        {"l": 354, "q": "Colloid, Free water 일절 없이 Lactate Ringer’s solution만 사용"},
+        {"l": 355, "q": "① 첫 24시간 동안 공급할 수액량의 절반을 첫 8시간에 공급한다. 25Pま25ま"},
+        {"l": 356, "q": "pf) 병원에 와서의 시간이 아님. 처음 사건이 일어난 시간!"},
+        {"l": 359, "q": "예제 ) 60kg의 남성의 화상면적이 30%일 경우"},
+        {"l": 360, "q": "→ Parkland 공식에 의해 60kg × 30% × 4mL/kg% = 7200cc"},
+        {"l": 361, "q": "절반은 화상 첫 8시간에 3600cc를, 그리고 나머지 절반은 16시간에 걸쳐 3600cc를 공급해준다."},
+        {"l": 363, "q": "공급할 수액량이 10,000cc 이상인 경우에는 10,000cc만 투여 이후, 소변량을 보고 투여량 결정"},
+        {"past": "26-11", "q": "5,760 ÷ 4 = 1,440 mL/hr가 됩니다."},
+        {"past": "25-63", "q": "2시간 뒤에 온 환자에게는 남은 6시간 동안 4,200 mL를 모두 줍니다(시간당 700 mL)."},
+        {"past": "23-13", "q": "4 mL × 50 kg × 36 = 7,200 mL이고 처음 8시간에는 절반인 3,600 mL를 줍니다."},
+        {"past": "21-72", "q": "4 mL × 70 kg × 36 = 10,080 mL이고 처음 8시간에는 절반인 5,040 mL를 줍니다."},
+        {"past": "21-47", "q": "Lactated ringer's solution without dextrose"}
+      ]
+    },
+    {
+      "group": "Ⅲ. 초기 처치와 수액 소생술",
+      "name": "시간당 소변량 감시",
+      "sub": "수액 치료 적절성 최선 지표",
+      "marks": ["23Pま", "23ま", "26Pま"],
+      "cells": [
+        "수액이 적절한지 보는 가장 좋은 지표 = <b>시간당 소변량(hourly urine output)</b>.<br><b>성인 ≥ 0.5 mL/kg/hr</b><br><b>소아 ≥ 1.0 mL/kg/hr</b>",
+        "소변량이 적으면 <b>수액 증량</b>(초기 이뇨제 사용 X — 이뇨제는 24시간 지난 뒤 방법).<br>소변량이 많으면(성인 1.5~2 mL/kg/hr 이상) <b>수액 감량</b> 및 albumin·colloid 전환 고려.",
+        "23-66: 3도 40%, 4시간 수액 후 소변량 감소 → 수액부족 가능성으로 수액량 증량(답 ④). 이뇨제 투여는 틀림."
+      ],
+      "ev": [
+        {"l": 364, "q": "② 시간당 소변량(hourly urine out)을 보면서 투여(monitoring) 26Pま"},
+        {"l": 367, "q": "어른은 최소 0.5ml/kg/hour가 나와야 함"},
+        {"l": 369, "q": "어린이는 최소 1.0ml/kg/hour가 나와야 함"},
+        {"l": 372, "q": "시간당 소변량 많으면 수액량을 줄여야 하고 적으면 수액량을 늘려야 한다. 23Pま23ま"},
+        {"l": 374, "q": "A) 수액을 더 공급한다. (이뇨제 사용X, 24시간 지난 뒤의 방법)"},
+        {"l": 377, "q": "성인에서 소변량이 kg당 0.5ml가 아니라 1.5나 2ml 이상으로 나오면 많이 나오는 것. 이 경우 수액량을 줄이고 + 몸이 부을 수 있기 때문에 albumin이나 colloid 용액을 change해야 함"},
+        {"past": "23-66", "q": "수액부족 가능성이 있으므로 수액량을 늘린다."}
+      ]
+    },
+    {
+      "group": "Ⅲ. 초기 처치와 수액 소생술",
+      "name": "가피절개술 (Escharotomy)",
+      "sub": "구획증후군 · 말단 허혈 예방",
+      "marks": ["20ま", "23ま", "26Pま"],
+      "cells": [
+        "깊은 2도·3도 이상의 딱딱한 가피(eschar)가 부종으로 말단 혈류를 조일 때 시행. <b>적응증</b>: 사지 청색증, 심부 동통, 진행성 감각이상, <b>맥박 약화·소실</b>, 사지 냉감.<br>가피 전체에 <b>세로(longitudinal) 절개</b>.",
+        "<b>시술 전후 Doppler로 혈류 확인</b>, 지속적으로 구획 압력 평가.<br>3도 화상은 무통이므로 국소마취로 bedside 시행 가능.<br>용어 주의: 가피<b>제거술(-tectomy)이 아닌 절개술(-tomy)</b>.",
+        "23-42(전기화상): \"가피제거술(escharotomy)\"은 오답(근육 부종 구획증후군은 fasciotomy 필요, 답 ②)."
+      ],
+      "ev": [
+        {"l": 386, "q": "(5) Escharotomy(가피절개술) → 타이밍 놓치지 않고 incision하는 것이 중요!! 20ま23ま"},
+        {"l": 387, "q": "deep 2도 또는 3도 화상 이상이면 딱딱하게 변하는 가피가 생기고"},
+        {"l": 388, "q": "entire constricting eschar에 longitudinally incision을 하여 eschar 하부에 가해지는 압력을 낮춘다."},
+        {"l": 394, "q": "사지의 청색증, 심부 조직 동통, 진행성 감각 이상증, 맥박 약화 및 소실, 사지 냉감의 증후가 관찰되면"},
+        {"l": 395, "q": "시술 전후로 도플러를 이용해서 혈류를 확인하고 지속적으로 구획 압력을 평가해야함. 26Pま"},
+        {"l": 396, "q": "3도 화상의 경우, 통증을 느끼지 못하기 때문에, 국소마취만 하고 bedside에서 시행이 가능함"},
+        {"l": 398, "q": "25) 가피제거술이 아니라 가피절개술입니다. (-tectomy가 아니라 –tomy)"},
+        {"past": "23-42", "q": "가피제거술(escharotomy)"}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "흡입화상 진단과 기도 확보",
+      "sub": "Inhalation injury · 가장 주요한 사망 원인",
+      "marks": ["21ま", "25Pま", "25ま"],
+      "cells": [
+        "<b>의심 소견</b>: <b>밀폐 공간 노출</b>, <b>얼굴 화상</b>, <b>그을린 코털(singed nasal hairs)</b>, <b>탄소성(검은) 가래</b>, 빈호흡.<br><b>확진</b>: <b>기관지경(bronchoscopy)</b> — 기도 부종·점막 괴사·그을림·탄소성 물질 확인.",
+        "<b>100% 산소마스크</b> 투여.<br><b>진행성 쉰 목소리(progressive hoarseness)</b>나 대량 수액 소생으로 기도 부종 우려 시 부종 전에 <b>예방적 기관내삽관</b>(산소포화도 정상이어도 시행).",
+        "25-62: 얼굴 화상·쉰 목소리·코털 그을림, SpO2 98% → 예방적 기관삽관(답 ③).<br>21-48: 의심 소견(밀폐 공간·facial burn·탄 코털·carbonaceous sputum) → 모두 맞다(답 ⑤)."
+      ],
+      "ev": [
+        {"l": 291, "q": "inhalation injury (호흡기 계통의 화상) : 폐 손상 생길 수 있으므로 100% 산소마스크를 씌움 ま"},
+        {"l": 304, "q": "airway 의심할 수 있는 경우 (inhalation burn이 가장 주요한 사망원인 - 기도 손상 확인) 25ま"},
+        {"l": 305, "q": "facial burn, singed nasal hairs(그을린 코털), carbonaceous sputum(탄소성 (검은색) 가래), tachypnea"},
+        {"l": 308, "q": "airway obstruction의 징후이므로 airway의 손상이 있는지 확인하고 oxygen 마스크, intubation 조치를 염두해 두어야함. 25Pま 25ま"},
+        {"l": 310, "q": "massive resuscitation시 수액이 혈장에서 빠져나와 airway edema가 올 수 있으므로 조심해야 한다. 필요시 edema 전에 endotracheal intubation 25Pま"},
+        {"l": 404, "q": "Inhalation injury ま21ま 25)화재 사망의 80%는 흡인성 손상&초기 진단이 중요"},
+        {"l": 415, "q": "bronchoscopy(기관지경) 이용 : airway edema, inflammation, mucosal necrosis, airway에 그을린 자국, carbonaceous material in airway 등 눈으로 확인"},
+        {"past": "25-62", "q": "산소포화도가 98%여도 몇 시간 안에 기도가 부어 막히면 삽관할 수 없게 되므로 미리 기관삽관을 합니다."},
+        {"past": "21-48", "q": "Carbonaceous sputum"}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "흡입화상 경과와 폐렴 원인균",
+      "sub": "3단계 임상 경과 · 2주 기준 균주 변화",
+      "marks": ["23Pま", "26Pま"],
+      "cells": [
+        "<b>1기(1~2일)</b>: 급성 폐부전 — 질식·CO 중독·기관지경련·상기도 폐쇄.<br><b>2기(72~96시간)</b>: 저산소증, 미만성 엽성 침윤.<br><b>3기(5~10일)</b>: 임상적 기관지폐렴.",
+        "폐렴 원인균 시기별 감별:<br><b>조기(2주 이내)</b>: 페니실린 내성 포도상구균(<b>MRSA</b>).<br><b>후기(2주경부터)</b>: <b>G(-) Pseudomonas(녹농균)</b>, 녹색 객담·악취(화상에서 가장 문제 되는 균).",
+        "항생제 선택이 달라지므로 2주 이내(MRSA) vs 2주 이후(녹농균) 구분 강조."
+      ],
+      "ev": [
+        {"l": 417, "q": "(4) 3 clinical courses in inhalation injury"},
+        {"l": 420, "q": "(1st stage) 23Pま"},
+        {"l": 423, "q": "asphyxia(질식), CO poisoning, bronchospasm, upper airway obstruction과 같은 심각한 상태를 보임"},
+        {"l": 426, "q": "(injury 후 72~96시간 사이)"},
+        {"l": 429, "q": "3rd stage"},
+        {"l": 430, "q": "(injury 후 5~10일경)"},
+        {"l": 432, "q": "early pneumonia : 보통 penicillin-resistant staphylococcus species (MRSA)가 원인 (화상 입고 2주 이내) ま26Pま"},
+        {"l": 433, "q": "injury 후 2주경부터는 G(-) Pseudomonas가 폐렴의 주 원인으로 녹색 객담이 나옴. 23Pま26Pま"}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "창상 덮개(Covering)의 기능",
+      "sub": "거즈 드레싱 목적 · 5가지",
+      "marks": ["20ま", "23ま"],
+      "cells": [
+        "① 손상된 상피(표피·진피) 보호<br>② 세균·진균 집락화 최소화(패혈증 예방)<br>③ 상처 부위 고정(splinting)<br>④ 증발성 열 손실 감소·<b>cold stress 최소화</b>(저체온 예방)<br>⑤ 상처 통증 감소",
+        "목표: 빠르고 덜 아프고 감염되지 않는 치유.<br>2도 화상은 매일 생리식염수 세척·연고·마른 거즈 드레싱 원칙(얼굴은 개방 상태로 연고 도포).",
+        "23-12: 거즈 덮개 장점(표피 보호·세균 번식 극소화·cold stress 최소화·통증 감소) → 모두 맞다(답 ⑤)."
+      ],
+      "ev": [
+        {"l": 453, "q": "2) Burn wound의 적절한 covering의 기능 20ま 23ま ま예전 기출"},
+        {"l": 454, "q": "① Damaged epithelium(epidermis, dermis)을 보호"},
+        {"l": 455, "q": "② Bacterial and fungal colonization을 최소화 (sepsis 예방)"},
+        {"l": 456, "q": "③ Sprinting action (상처부위를 단단히 고정)"},
+        {"l": 457, "q": "④ Evaporative heat loss를 줄이고, cold stress를 극소화함(저체온 예방)."},
+        {"l": 458, "q": "⑤ Wound pain 감소시킨다."},
+        {"past": "23-12", "q": "상처부위를 거즈 등으로 덮어서 치료했을 때의 장점에 대한 설명으로 가장 옳은 것은?"}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "1% Silver sulfadiazine",
+      "sub": "Silvadene / 한국 silmazin · 국소 항균 연고",
+      "marks": ["17ま", "22ま", "25Pま", "25ま", "26Pま", "王Pま", "王ま"],
+      "cells": [
+        "<b>임상 최다 사용(M/C)</b>·사용 간편. 광범위 항균(G+, G-). <b>상대적으로 무통(painless)</b> = 최대 장점.<br>단점: <b>eschar(가피) 침투 못 함</b>(3도 화상에 부적합), <b>일시적 백혈구감소(leucopenia)</b>(빨리 회복), 햇빛 노출 시 흑색 착색(black tattoo), 상피화 경도 억제.",
+        "2도 화상처럼 통증 느끼고 가피 침투가 덜 필요한 상처에 선택.<br>Mafenide와 대조: 무통·가피 비투과·백혈구감소 ↔ 유통·가피 투과·대사성 산증.",
+        "26-13: 옳은 설명 → 사용하기 쉬워 가장 편하고 많이 쓰는 항균제(답 ④). 가피 투과·심한 통증·대사성 산증은 mafenide."
+      ],
+      "ev": [
+        {"l": 450, "q": "4. Wound care 25Pま26王Pま 25,26 연고 부분 출제!!!! (최p)"},
+        {"l": 486, "q": "(4) Anitimicrobials (=topical agents, 국소치료제) 25Pま 25 26王 Pま출제!!!"},
+        {"l": 491, "q": "2) Antimicrobial salves (연고) 17ま22ま25Pま25ま(최) 26王Pま"},
+        {"l": 493, "q": "1% silver sulfadiazine (silvadene) 王ま"},
+        {"l": 496, "q": "① m/c used 25) 응급실에서 제일 먼저 사용"},
+        {"l": 497, "q": "한국에서는 silmazin 이라는 연고 가장 많이 쓴다."},
+        {"l": 498, "q": "② broad spectrum antimicrobial (G+,G-)"},
+        {"l": 499, "q": "③ 상대적으로 painless ま → 최대 장점"},
+        {"l": 501, "q": "⑤ Eschar를 침투하지 못한다(3도 화상에는 쓸 수 없다는 게 큰 단점)ま"},
+        {"l": 504, "q": "⑧ leucopenia가 나타나지만 빨리 회복함. 26Pま"},
+        {"past": "26-13", "q": "사용하기 쉬워 가장 편하고 많이 쓰는 항균제이다."}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "11% Mafenide acetate",
+      "sub": "Sulfamylon · 국소 항균 연고",
+      "marks": ["17ま", "22ま", "25Pま", "25ま", "26Pま", "王Pま"],
+      "cells": [
+        "광범위 항균(<b>내성 녹농균·장구균</b>에 효과적). <b>eschar(가피) 침투 가능</b> → 심부 2도·3도, 녹색 고름·가피 있을 때 사용.<br>단점: 감각 있는 피부에서 <b>심한 통증</b>, <b>대사성 산증·알레르기 발진</b>(작은 부위에 사용), 상피화 억제, 피부 변색.",
+        "두 번째로 많이 쓰는 연고(화상 전문 병원 위주).<br>통증 없는 3도 화상·가피 통과가 필요할 때 선택.",
+        "26-13(silver sulfadiazine 문항): \"가피 투과력 높음\", \"통증 심함\", \"대사성 산증\" = mafenide 특성(silver sulfadiazine 오답 선지)."
+      ],
+      "ev": [
+        {"l": 491, "q": "2) Antimicrobial salves (연고) 17ま22ま25Pま25ま(최) 26王Pま"},
+        {"l": 494, "q": "11% Mafenide acetate"},
+        {"l": 495, "q": "(sulfamylon) ま"},
+        {"l": 508, "q": "- resistant pseudomonas, enterococcus species에 효과적"},
+        {"l": 509, "q": "② Eschar를 침투한다 (심부 2도 이상 화상에서 사용)"},
+        {"l": 512, "q": "③ Painful in sensate skin ま"},
+        {"l": 513, "q": "④ Metabolic acidosis, allergic rash 발생할 수 있어 크기가 작은 곳에 사용"},
+        {"l": 516, "q": "3도 화상은 eschar를 통과하지만 pain을 못 느끼므로 sulfamylon을 사용한다."},
+        {"past": "26-13", "q": "가피 투과력이 높고, 아프고, 탄산탈수효소를 억제해 대사성 산증을 일으키는 약은 mafenide acetate입니다."}
+      ]
+    },
+    {
+      "group": "Ⅳ. 흡입화상과 창상 국소치료",
+      "name": "0.5% Silver nitrate",
+      "sub": "Antimicrobial soaks · 습윤 드레싱액",
+      "marks": ["26Pま"],
+      "cells": [
+        "국내에서 wet dressing(적시는 소독)에 주로 쓰는 용액.<br>장점: <b>무통</b>, 완전한 항균 효과.<br>단점: 용액이 마르면서 표면이 <b>회색·검정색으로 얼룩덜룩 변색</b>.",
+        "비교:<br>• <b>Dakin 용액(0.25% sodium hypochlorite)</b>: 세포독성 있어 저농도 희석, 단백질 접촉 시 효과 감소해 지속 교체(국내 거의 미사용).<br>• <b>Mafenide 5% 용액</b>: 실제 거의 미사용.",
+        "올해 리뷰에서 soaks 드레싱 대표 용액(무통·변색)으로 강조."
+      ],
+      "ev": [
+        {"l": 526, "q": "① Silver nitrate 0.5% (우리나라에서는 이것만 씀!) 26Pま"},
+        {"l": 527, "q": "-painless on application, complete antimicrobial effectiveness : 통증은 없고 항균 효과가 있음"},
+        {"l": 528, "q": "-staining of surfaces to a dull gray or black when the solution dries"},
+        {"l": 530, "q": "② Dakin solution (0.25% sodium hypochlorite)"},
+        {"l": 532, "q": "-cytotoxic effects on the healing cells -> 세포독성 효과가 있어서 저농도로 희석해 사용"},
+        {"l": 535, "q": "- Mafenide acetate 5%"}
+      ]
+    },
+    {
+      "group": "Ⅴ. 특수 화상",
+      "name": "전기화상 (Electrical burns)",
+      "sub": "저압 vs 고압 · 횡문근융해증 · 구획증후군",
+      "marks": ["18ま", "23ま", "26Pま"],
+      "cells": [
+        "겉 면적은 작아도 저항 낮은 <b>신경·혈관·근육</b>(가장 광범위)을 타고 내부 손상 심함.<br><b>저압(110~220V)</b>: 열화상과 유사, 소아 구각(oral commissure) 최악.<br><b>고압(1000~10000V 이상)</b>: 입·출구(손·발) 3도 화상, <b>심장마비·부정맥(첫 24h)</b>.",
+        "<b>EKG 감시</b>: 부정맥·EKG 이상·CPR 기왕력 시 지속 모니터링·항부정맥제.<br><b>횡문근융해증</b>: <b>갈색뇨·myoglobin</b> 확인 → 수액 증량(필요량의 2배 이상 또는 소변량 ≥ 3 mL/kg/hr)·mannitol.<br>근육 부종 말단 허혈: <b>가피절개술(escharotomy)·근막절개술(fasciotomy)</b>.",
+        "23-42: 손·발 접촉점 전기화상, 수 시간 후 발 냉감·창백·맥박 소실 → <b>fasciotomy</b>(답 ②). escharotomy는 근육 내 압력 못 풂."
+      ],
+      "ev": [
+        {"l": 623, "q": "1) Electrical burns (전류화상) 18ま23ま"},
+        {"l": 629, "q": "전류에 저항이 낮은 부위, 즉 신경, 혈관, 근육 (가장 광범위)을 통과한다."},
+        {"l": 631, "q": "electronic burn 환자의 경우에는 myoglobin, rhabdomyolysis 없는지 잘 살펴야 한다! 26Pま"},
+        {"l": 632, "q": "urine이 갈색인지 잘 확인하고, 치료 시 필요 수액의 2배 이상 주면서 rhabdomyolysis 벗어날 수 있게 해야 한다."},
+        {"l": 641, "q": "(3) Low-voltage (110~220V)"},
+        {"l": 643, "q": "② mouth edge (oral commissure) 손상 시 최악"},
+        {"l": 648, "q": "(4) High voltage injury (1000~10000V이상) 거의 3도 화상 수준. 매우 심각!"},
+        {"l": 652, "q": "③ Cardiac arrest의 가능성이 있음. 26Pま"},
+        {"l": 657, "q": "④ 주로 손상 첫 24시간 안에 가장 심각한 cardiac derangement 발생 (실려오다가 사망)"},
+        {"l": 664, "q": "distal vascular bed에 장애 시 immediate escharotomy와 fasciotomy 필요: m.이 부으면서 혈관을 누를 수 있으므로 23ま"},
+        {"l": 777, "q": "electric burn + rhabdomyolysis 왔을 경우 소변이 시간, kg당 3mL 이상 나오게 해서 그 상태를 벗어나도록 해야 한다"},
+        {"past": "23-42", "q": "근막절개술(fasciotomy)"}
+      ]
+    },
+    {
+      "group": "Ⅴ. 특수 화상",
+      "name": "화학화상 (Chemical burns)",
+      "sub": "대량 물 세척 · 중화제 금기 · 불산",
+      "marks": ["23Pま", "26Pま"],
+      "cells": [
+        "손상 정도: 종류·농도·노출시간.<br><b>공통 처치</b>: 모든 옷 제거 → <b>대량의 깨끗한 물로 세척(lavage)</b>, 씻은 물의 <b>pH 측정</b>으로 효과 확인, Foley로 소변량 감시.<br><b>중화제 절대 금기</b>(중화 발열로 화상 악화).",
+        "<b>알칼리</b>: 산보다 심하고 더 많은 물 필요. <b>시멘트 화상(M/C)</b>(땀·물과 발열).<br><b>포름산(formic acid)</b>: <b>녹색</b>이면 깊은 손상 → 광범위 절제·bicarbonate·mannitol·투석.<br><b>불산(HF)</b>: <b>저칼슘혈증 → 치명적 부정맥</b>. EKG·전해질 감시, <b>calcium gluconate</b> 수액 혼합·2.5% 젤(15분 간격).",
+        "중화제 금기·불산 calcium gluconate 치료가 올해 강조됨."
+      ],
+      "ev": [
+        {"l": 693, "q": "씻은 물의 pH를 측정하는 것이 lavage (세척)의 효과를 확인할 수 있는 좋은 방법이 될 수 있음."},
+        {"l": 695, "q": "Alkali burn이 acid burn보다 더 많은 양의 물을 필요로 함."},
+        {"l": 697, "q": "모든 chemical burn의 경우 중화제를 사용하면 안 됨. 중화될 때 발생하는 열로 인해 화상을 더 입을 수 있기 때문. 23Pま26Pま"},
+        {"l": 699, "q": "Cement burn (m/c) : 주로 공사현장에서 발생하며, 땀 등 물과 닿으며 발열 반응"},
+        {"l": 704, "q": "Formic acid(포름산) injury : 생각보다 심하고 깊게 침투하는 경우 / 녹색을 띄는 경우 surgical excision이 필요."},
+        {"l": 707, "q": "Hydrofluric acid (불산) : 반도체 만들 때 꼭 필요한 재료이나 화상 입을 수 있다. 26Pま"},
+        {"l": 708, "q": "불산에 의한 화상 → 칼슘 없어짐 (hypocalcemia) → 생명에 위협이 있는 arrhythmia 유발 가능"},
+        {"l": 710, "q": "resuscitation 수액에 calcium gluconate를 2~3 ample씩 섞어야 함"},
+        {"l": 712, "q": "2.5% calcium gluconate gel 로 통증이 사라질 때 까지 15분 간격으로 계속 dressing해줘야 함"}
+      ]
+    }
+  ],
+  "skipped": [
+    {"l": 37, "why": "화상 원인 5가지(Flame·Scald M/C 등)는 기초 개론이라 별도 행으로 분리하지 않음"},
+    {"l": 64, "why": "미국 화상 역학·사망 통계 및 Box 21-1 화상센터 인력 구성은 시험 미출제 안내(지침상 통계 제외)"},
+    {"l": 185, "why": "4도 화상은 시험에 출제되지 않는다고 본문에 명시되어 별도 행을 만들지 않음"},
+    {"l": 232, "why": "Berkow formula는 임상에서 거의 쓰지 않으며 Rule of nines만 알면 된다고 안내됨"},
+    {"l": 378, "why": "Nasogastric tube(Levin tube) 삽입은 출제 표시·기출이 없어 제외"},
+    {"l": 518, "why": "Mupirocin 및 Polymyxin B/Neomycin/Bacitracin은 본문상 주요 출제 강조(실바딘·설파밀론)보다 우선순위가 낮아 제외"},
+    {"l": 540, "why": "합성·생물학적 덮개(Opsite 등)는 2026 출제 표시·기출이 없어 제외"},
+    {"l": 547, "why": "Multiorgan failure·개별 장기부전(569줄)·영양 요구량 공식(606줄)은 2026 강의안 미포함·시험 미출제 안내로 제외(단 48시간 내 괴사조직 제거는 3도 화상 행에 반영)"},
+    {"l": 683, "why": "전기화상의 지연 합병증(수년~수십 년 후)은 참고 항목이라 제외"},
+    {"l": 796, "why": "21-73(반흔구축 교정술 후 손 functional splinting 각도)은 11번 강의 본문에 각도 내용이 없어 의학 지식으로 채우지 않고 제외"}
+  ],
+  "doubts": [
+    {"l": 32, "why": "32줄 '사미투스', 33줄 '사비스톤'은 외과학 교과서 Sabiston의 오타로 보임"},
+    {"l": 210, "why": "성인 Rule of nines에 '머리 = 9% , 목 = 1%'로 적혀 있으나(회음부 대신 목으로 표기된 듯), 합계 100% 자체는 맞지만 부위 표기 확인 필요"},
+    {"l": 237, "why": "85·202·235줄은 severe(major) burn을 '2도 이상 TBSA 20% 이상'으로 정의하나, 237줄은 '40% 이상(또는 화학·전기화상)'으로 적혀 기준이 어긋남"},
+    {"l": 290, "why": "290줄은 첫 번째 처치로 '열원제거'를 적고 있으나 293~294줄은 '조사자가 방호복을 먼저 입는 것'이 가장 첫 번째라며 상충함"},
+    {"l": 297, "why": "본문 297~298줄은 '15분 이내 실온의 물'을 강조하나 기출 21-71 정답④와 해설은 '흐르는 수돗물 20~30분'으로 시간 기준이 다름"},
+    {"l": 338, "why": "338줄 Initial rate 공식(BW×TBSA/8)은 345줄 학생 메모대로 잘못된 식이며, 총량 4×BW×TBSA의 절반을 8시간으로 나누면 BW×TBSA/4가 됨"},
+    {"l": 348, "why": "348줄은 '2도 화상만' 계산한다고 적혔으나 206줄은 '2도부터(1도 제외)', 기출 23-13·23-66은 3도 화상도 TBSA에 포함함"},
+    {"l": 363, "why": "363줄은 '10,000cc 이상이면 10,000cc만 투여'라고 적혀 있으나 기출 26-11(총량 11,520mL)과 21-72(총량 10,080mL)는 상한 없이 전량 기준으로 계산함"},
+    {"l": 382, "why": "382줄은 10% 이상 화상에 파상풍 예방주사를 준다고 하나 383줄은 모든 화상 환자에게 준다고 적혀 기준이 다름"},
+    {"l": 394, "why": "가피절개술 깊이를 394줄은 '진피층까지', 397줄은 'dermis 밑 subcutaneous fat까지'로 다르게 적음"},
+    {"l": 456, "why": "'Sprinting action'은 splinting action의 오타로 보임"},
+    {"l": 497, "why": "'silver sulfadiazine은 미국 임상 상품명'이라고 적혀 있으나 493줄은 'silver sulfadiazine (silvadene)'으로 표기되어 성분명·상품명이 뒤바뀐 표현임"},
+    {"l": 504, "why": "기출 26-13 해설은 silver sulfadiazine이 칸디다에도 효과 있다고 하고 mafenide가 탄산탈수효소 억제로 대사성 산증을 일으킨다고 적으나 본문에는 칸디다와 탄산탈수효소 언급이 없음"},
+    {"l": 632, "why": "전기화상+횡문근융해증 수액 목표가 632줄(필요 수액의 2배 이상), 672줄(시간당 100~200cc), 777줄(3 mL/kg/hr 이상)로 서로 다르게 적힘"},
+    {"l": 655, "why": "655줄은 초기 ECG 정상·CPR 기왕력 없음이면 지속 모니터링 불필요라 적고 656줄은 응급실에서 항부정맥제를 처음부터 계속 쓴다고 적어 실무 설명이 다름"},
+    {"l": 662, "why": "662줄은 가피(eschar)를 찾아 fasciotomy를 한다고 적으나 664~666줄은 가피절개(escharotomy)와 근막절개(fasciotomy)를 구분함"},
+    {"l": 703, "why": "703줄 산 화상 설명에 '녹농균이 나올 수 있어서'가 적혀 있고 704줄은 포름산의 녹색 착색을 언급하는데, 녹농균이 산 화상 특유인지 확인 필요"},
+    {"l": 759, "why": "321줄은 마약성 진통제 IM·SC 금기, 322줄은 모르핀 지양, 759줄은 모르핀 종류 사용 금지로 표현 강도가 다름"},
+    {"l": 760, "why": "760줄은 '24시간 이후부터는 소변량 측정하며 필요 수액량 계산'으로 적혔으나 364~375줄은 첫 24시간 중에도 시간당 소변량을 보며 증감 조절함"}
+  ]
+}
