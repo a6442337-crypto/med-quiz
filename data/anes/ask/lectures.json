@@ -1,0 +1,170 @@
+[
+ {
+  "lec": 1,
+  "title": "외과의 역사",
+  "prof": "민영돈",
+  "ver": "검안",
+  "file": "lec01.txt"
+ },
+ {
+  "lec": 2,
+  "title": "쇼크 및 수액요법, 중환자관리",
+  "prof": "문성표",
+  "ver": "검안",
+  "file": "lec02.txt"
+ },
+ {
+  "lec": 3,
+  "title": "외상 총론, 영상검사, 얼굴과 목 외상, 호흡계질환",
+  "prof": "문성표",
+  "ver": "검안",
+  "file": "lec03.txt"
+ },
+ {
+  "lec": 4,
+  "title": "상처치유, 최소침습수술",
+  "prof": "신다겸",
+  "ver": "검안",
+  "file": "lec04.txt"
+ },
+ {
+  "lec": 5,
+  "title": "수술합병증",
+  "prof": "류성엽",
+  "ver": "검안",
+  "file": "lec05.txt"
+ },
+ {
+  "lec": 6,
+  "title": "성형외과의 일반원칙과 기본수기",
+  "prof": "천지선",
+  "ver": "검안",
+  "file": "lec06.txt"
+ },
+ {
+  "lec": 7,
+  "title": "외과환자의 대사, 영양요법",
+  "prof": "김경종",
+  "ver": "검안",
+  "file": "lec07.txt"
+ },
+ {
+  "lec": 8,
+  "title": "외과적 감염, 항생제",
+  "prof": "문성표",
+  "ver": "검안",
+  "file": "lec08.txt"
+ },
+ {
+  "lec": 9,
+  "title": "욕창, 미용성형외과의 기초",
+  "prof": "천지선",
+  "ver": "검안",
+  "file": "lec09.txt"
+ },
+ {
+  "lec": 10,
+  "title": "장기이식 II",
+  "prof": "신민호",
+  "ver": "검안",
+  "file": "lec10.txt"
+ },
+ {
+  "lec": 11,
+  "title": "열냉손상",
+  "prof": "김영훈",
+  "ver": "검안",
+  "file": "lec11.txt"
+ },
+ {
+  "lec": 12,
+  "title": "마취전 환자평가, 환자감시와 마취기록",
+  "prof": "정기태",
+  "ver": "검안",
+  "file": "lec12.txt"
+ },
+ {
+  "lec": 13,
+  "title": "수술 준비 및 수술 중 원칙",
+  "prof": "김유석",
+  "ver": "검안",
+  "file": "lec13.txt"
+ },
+ {
+  "lec": 14,
+  "title": "통증관리",
+  "prof": "임경준",
+  "ver": "검안",
+  "file": "lec14.txt"
+ },
+ {
+  "lec": 15,
+  "title": "중환자 관리",
+  "prof": "김동준",
+  "ver": "검안",
+  "file": "lec15.txt"
+ },
+ {
+  "lec": 16,
+  "title": "장기이식 1",
+  "prof": "최남규",
+  "ver": "검안",
+  "file": "lec16.txt"
+ },
+ {
+  "lec": 17,
+  "title": "신경근차단제",
+  "prof": "안태훈",
+  "ver": "검안",
+  "file": "lec17.txt"
+ },
+ {
+  "lec": 18,
+  "title": "순환호흡관리, 흡입마취",
+  "prof": "김상훈",
+  "ver": "검안",
+  "file": "lec18.txt"
+ },
+ {
+  "lec": 19,
+  "title": "심폐소생술",
+  "prof": "조수연",
+  "ver": "검안",
+  "file": "lec19.txt"
+ },
+ {
+  "lec": 20,
+  "title": "척추 및 경막외 마취",
+  "prof": "정화성",
+  "ver": "검안",
+  "file": "lec20.txt"
+ },
+ {
+  "lec": 21,
+  "title": "성형외과와 미세수술 기본, 화상관리",
+  "prof": "최우영",
+  "ver": "검안",
+  "file": "lec21.txt"
+ },
+ {
+  "lec": 22,
+  "title": "기도관리",
+  "prof": "이현영",
+  "ver": "검안",
+  "file": "lec22.txt"
+ },
+ {
+  "lec": 23,
+  "title": "노인환자의 수술",
+  "prof": "유영선",
+  "ver": "검안",
+  "file": "lec23.txt"
+ },
+ {
+  "lec": 24,
+  "title": "정맥마취제와 아편유사진통제",
+  "prof": "기영준",
+  "ver": "검안",
+  "file": "lec24.txt"
+ }
+]

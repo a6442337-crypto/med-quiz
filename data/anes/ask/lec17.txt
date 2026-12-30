@@ -1,0 +1,36 @@
+<신경근차단제>
+1. 신경근접합부(neuromuscular junction)
+- choline과 acetyl CoA가 결합해 아세틸콜린(ACh)이 만들어진다. 니코틴 아세틸콜린수용체는 소단위 5개로 이루어진다.
+- 태아형(미성숙)은 α2βδγ, 성숙형은 α2βδε, 신경형은 α7이 5개다. 탈신경, 화상, 척수손상에서는 접합부 밖 수용체가 늘어 succinylcholine을 쓰면 고칼륨혈증이 생긴다.
+- ACh는 α 소단위 두 곳에 모두 붙어야 통로가 열린다. 비탈분극성 차단제는 α 한 곳에만 붙어도 차단한다.
+2. 안전역(safety margin) 26Pま
+- 수용체의 75% 이상이 점유되어야 근력이 약해지기 시작하고 95%에서 완전히 차단된다.
+- 수용체가 25%만 비어도 일회호흡량(6 mL/kg)이 정상으로 보인다. 일회호흡량만 보고 회복되었다고 판단하면 안 된다.
+- ED95는 연축반응을 95% 억제하는 용량이고, 기관내삽관 용량은 ED95의 2배다.
+3. 이상적인 신경근차단제의 조건
+- 빠른 발현, 짧은 지속, 축적되지 않음, 해독제가 있음, 대사물의 활성이 없음, 높은 역가, 히스타민을 분비하지 않음, 심혈관 영향이 없음.
+4. 신경근차단제가 마취에 공헌한 점 26Pま
+- 마취 심도를 얕게 유지할 수 있음, 기관내삽관을 쉽게 함, 수술 시야 확보, 기계환기에 적응하게 함. 진통이나 의식소실 작용은 없다.
+5. 탈분극성: succinylcholine
+- 1분 안에 발현하고 7~10분 지속한다. 혈장의 pseudocholinesterase로 분해되고 길항제가 없다.
+- 부작용: 고칼륨혈증(화상, 외상, 탈신경 환자, 소아)과 심정지, 부정맥(서맥), 깨물근 경직(masseter spasm), 악성고열증(치료는 dantrolene), 근육통.
+- 소아에는 쓰지 않는다. 응급 기도확보는 예외다.
+6. 비탈분극성: ACh와 경쟁적으로 결합
+- benzylisoquinolinium 계열: atracurium은 Hofmann 제거와 에스터 가수분해로 없어지고 히스타민을 분비한다. cisatracurium은 역가가 3배이고 히스타민을 분비하지 않으며 Hofmann 제거로 없어져 간부전과 신부전 환자에게 쓴다. 대사물은 laudanosine. 국내에서는 공급이 중단되었다.
+- aminosteroid 계열: rocuronium이 지금 가장 많이 쓰인다. 역가가 낮아 발현이 빠르다(60초). 30~40분 지속하고 간 65%, 콩팥 35%로 배설된다. vecuronium, pancuronium도 있다.
+- 두 계열을 섞어 쓰면 상승작용이 나타나므로 섞지 않는다.
+7. 신경근 감시
+- TOF(사연속자극, train-of-four)를 가장 흔히 쓴다. 단일연축, 강축후 연축수(PTC), 이중방출자극(DBS)도 있다.
+- 자신경(ulnar nerve)을 자극해 엄지모음근(adductor pollicis)을 본다. 이 근육은 가장 늦게 회복한다. 손을 쓸 수 없으면 짧은엄지굽힘근(flexor hallucis brevis)을 본다.
+- 환기량, 악력, 머리 들기, 저작 같은 간접적인 방법은 정확도가 낮다.
+- TOF ratio 0.9 이상이면 회복된 것으로 본다.
+8. 작용을 바꾸는 요인
+- 증강: 흡입마취제, 국소마취제, aminoglycoside 항생제, magnesium, 저칼륨혈증, lithium.
+- 길항: 칼슘, 칼륨.
+9. 역전
+- 항콜린에스테라제: neostigmine, pyridostigmine에 glycopyrrolate나 atropine을 함께 준다. edrophonium은 중증근무력증 진단에 쓴다.
+- sugammadex: aminosteroid를 1:1로 감싸 콩팥으로 내보낸다. 친화도는 rocuronium > vecuronium ≫ pancuronium. benzylisoquinolinium 계열에는 듣지 않는다.
+- cysteine은 benzylisoquinolinium 계열을 역전하는 약으로 개발 중이다.
+10. 잔류 근이완(residual neuromuscular block)
+- TOF ratio 0.9 미만. 환자의 5~40%에서 생긴다. 회복 뒤 다시 근이완이 오는 것(recurarization)에 주의한다.
+11. 이름: 근이완제라는 이름 때문에 일반 근육이완제로 잘못 투여한 사고가 있어 신경근차단제로 부른다.
