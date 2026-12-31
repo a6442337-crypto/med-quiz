@@ -1,7 +1,241 @@
-[2025 학습부 저혈압 09번(검안) · 과민반응(아나필락시스)성 쇼크(선경훈) — 2026 강의 14]
-분포성 쇼크: 혈관이 열려 SVR 감소 — 패혈성, 아나필락시스, 신경성, 내분비, 약물성(verapamil 같은 CCB).
-기전: 1형 과민반응. 항원에 감작된 B세포가 IgE를 만들고 비만세포·호염기구에 결합 → 재노출 시 히스타민·tryptase 분비 → 전신 혈관 확장. 응급실 확진에 tryptase 검사.
-흔한 원인: NSAIDs(가장 흔함), 항생제, CT 조영제, 음식(외국은 땅콩), 벌.
-증상: 가려움, 팽진(wheal), 혈관부종(눈·입술·혀), 혀·목 부종으로 기도 폐쇄(목소리 변화, 천명, 협착음, 호흡곤란), 저혈압·어지럼·구토. 기도·심장·혈압이 가장 위험. 위장관 증상만 있을 수도.
-치료(23ま 표 내용 선지 출제): ① 기도 확보·산소 — 목소리 변화·호흡곤란·혀나 목 부종이면 에피네프린을 주면서 즉시 삽관 준비(늦으면 윤상갑상막절개). ② 에피네프린이 1차(23ま, 25Pま): 심정지가 아니면 근육주사 0.3~0.5 mg(1 mg/mL 앰플 반쯤), 반감기가 짧아 3~5분마다 반복. α1 혈관수축, β1 수축력 증가, β2 매개물질 억제·기관지 확장. ③ 수액: 상대적 저혈량이라 초기 500 mL~1 L, 필요시 4~6 L. ④ albuterol(β 작용제, 작은 기도 확장) — 천명이 있을 때 네뷸라이저. ⑤ 항히스타민제(H1·H2, 23ま) — 보조, 기도엔 효과 적음. ⑥ glucocorticoid(23ま, methylprednisolone 125 mg 정맥) — 급성 효과는 없고 이상성(지연성) 반응 예방.
-불응성 쇼크(근육주사 에피네프린·대량 수액에도 저혈압): 에피네프린 정맥 지속 주입(25Pま — 근육주사 2~3번 뒤에도 저혈압이면), 노르에피네프린·바소프레신, glucagon(β차단제 복용자에게 사용 23ま — 금기가 아님, cAMP 증가로 수축력·심박수 증가, 국내엔 거의 없음).
+과민반응성 쇼크 (2026/12/31)
+anaphylaxis 치료, 긴장성 기흉·심장압전의 처치, 소생 기준 수치가 반복출제 되었습니다. 25년 소생 기준 문제는 23년 문제에서 수치만 바꿔 나왔고, 회색 글씨였던 cap refill time도 선지로 나온적 있으니 참고해주세요.
+목차
+3. Hypovolemic shock
+4) Hypovolemic shock management
+5) 외상초음파 FAST
+4. Distributive shock
+1) Anaphylactic shock
+5. Obstructive shock
+1) Tension Pneumothorax
+2) Cardiac tamponade
+3) Pulmonary embolism
+6. Shock Treatment Goal
+1) Oxygen delivery maintaining
+2) End points of resuscitation
+7. 기출문제
+4) Hypovolemic shock management
+• Rapid identification of hemorrhagic or hypovolemic shock
+• Definitive hemostasis
+• Post hemostatic care
+- Reassess patient for ongoing bleeding
+- Transfusion (massive transfusion) 23Pま
+- Correction coagulopathy and tissue hypoxia
+[수액] 처음에는 crystalloid
+- crystalloid 1000cc IV → 250~300cc만 intravascular volume으로 남음 (나머지는 third space)
+: 혈압을 올리는 용도로는 부족
+- colloid(Voluven, pentastarch 등) : 삼투압으로 intravascular 공간으로 끌어당김
+→ 예전에는 많이 썼으나 acute kidney injury를 많이 유발해 지금은 거의 안 씀
+- 굳이 쓴다면 5% albumin (문헌상 가능)
+26pf) albumin은 비싸고 심평원 삭감 문제(20% albumin도 삭감)가 있어 intravascular volume을 늘리는 목적으로는 잘 안 씀 (수치가 많이 낮으면 쓰기는 함)
+[Hemorrhage] crystalloid 먼저 → 피가 필요하면 수혈
+- 수혈 기준 : 일반적으로 Hb 7 g/dL 이하에서 시작
+출혈이 심하면 7 이상을 목표로 / cardiovascular problem이 있으면 8~10까지 (정해진 건 없음)
+- massive transfusion : hemostasis 유지를 위해 FFP : platelet : RBC = 1 : 1 : 1
+- 대량 출혈 : antifibrinolytics인 tranexamic acid를 3시간 이내 투여
+5) 외상초음파 FAST; focused assessment with sonography for trauma
+FAST : 외상 초음파 → 물 성분(피, 체액)은 까맣게 보임
+[기본 view = 1, 2, 4, 5번] 외상에서는 1, 2, 4번을 가장 흔하게 봄
+① 1번 subxiphoid : probe를 위로 기울이면 간 다음에 심장
+심장 주변에 피가 차는지, 특히 CPR 때 원인 분석으로 pericardial tamponade 확인
+외상은 RV 쪽 문제일 확률이 높음 / color flow로 regurgitation·stenosis도 대략 확인
+② 2번 Morison pouch(liver와 kidney 사이) : 가장 sensitive 26Pま
+누워 있으면 중력 때문에 피·물이 모임 → 150~200cc만 돼도 보인다
+③ 4번 spleen과 kidney 사이(spleen injury가 있을 때): 용량이 더 필요해서 덜 sensitive
+④ 5번 pelvis : 여자는 cul-de-sac(vagina와 rectum 사이), 남자는 rectum과 방광·prostate 사이
+→ 복강 내 피·물이 200cc 이상이면 2, 4, 5번에서 보이고, 2번이 제일 sensitive
+[확장 view : 3, 6, 7번] 점점 extended된 부위
+- 3번 echo : AR, MR, AS, MS, vegetation, EF까지 대략 inspection ("누가 봐도 덜 뛴다" 판단)
+- 6번 lung sono : 정상 lung은 air가 차 있어 초음파가 통과 못 함 (예전엔 진단 불가가 일반적 의견)
+→ 요즘은 lung sono가 각광받음
+- 7번 optic nerve sheath diameter : 5mm 이상이면 ICP 상승 의심 (정상이면 ICP는 높지 않음)
+뇌출혈이 의심되는데 혈압이 낮아 CT를 못 찍을 때 사용
+ophthalmoscope로 papilledema를 보는 것보다 찾기 쉬움
+26pf) 7번은 솔직히 귀찮아서 잘 안 하지만 이런 게 있다고 알아두면 좋다
+[해석]
+- 외상 + LC history 없음(복수 X) + 이곳에 까만 것 → 복강 내 출혈 가능성 높음
+- 외상이 아닌 복통 여자 + 2, 4번에 fluid + pregnancy test 양성 → ectopic rupture
+- 복수(transudate)는 떠다니는 게 없어 깨끗 / 출혈은 RBC가 굳어 떠다니는 게 보임
+→ transudate인지 exudate나 피인지 약간 감별 가능
+[사진] 사진 속의 F는 fluid
+<왼쪽 사진 a~d : 정상>
+a. RUQ – 간(RLL)과 우측 신장(RK)
+- kidney, diaphragm이 보이고 신장에 닿아 있는 부분이 segment 6
+- portal vein(하얗고 두꺼운 벽)이 보이면 간 / 하얀 벽 없이 까만 갈래 = hepatic vein
+- 정상은 간과 신장이 붙어 있음(▶ 부분) → 피가 있으면 그 사이(Morison pouch)가 까맣게 보임 = 복강 내 출혈
+b. Subxiphoid(1번 view) – probe를 위로 기울이면 간(LLL) 다음에 심장(RV, RA, LV, LA)
+- 외상은 앞에서 치니까 RV 쪽 문제일 확률이 높음 (↓가 가리키는 RV)
+c. LUQ – 비장(S)과 좌측 신장(LK)
+- spleen은 portal vein이 안 보임 → 간과 구별
+- spleen injury : spleen과 신장 사이(▼ 부분)에 피가 까맣게 보임
+d. Pelvis(여자) – bladder(B), uterus(U)
+- rectum(▲ 부분, 가스 때문에 울퉁불퉁) → uterus와 rectum 사이 cul-de-sac에 fluid가 참
+<오른쪽 사진 a~c : fluid(F)가 찬 경우>
+- a, c : 간(RLL) 주변과 간–신장(RK) 사이에 까만 F → RUQ(Morison pouch) 쪽 fluid
+- b : bladder(B)·uterus(U) 주변에 까만 F → 골반(cul-de-sac) fluid
+- 까만 fluid가 보이면 피든 물이든 뭔가 있다고 의심 (transudate인지 exudate·피인지는 위 [해석]처럼 약간 감별 가능)
+4. Distributive shock
+• Septic shock
+• Anaphylactic shock
+• Neurogenic shock
+• Endocrine shock
+• Pharmacologic shock
+[핵심] SVR이 감소해서 shock이 발생한 것이 포인트 26Pま
+1) Anaphylactic shock
+1. 기전
+혈관 확장 + 혈관 부종
+면역반응 type 1 : antigen → plasma cell에서 IgE 분비 → mast cell에서 histamine 분비 → 증상
+흔한 원인 : 항생제, NSAID IM 주사(가장 흔함) > 조영제 allergy > 외국인은 땅콩 allergy
+2. 증상 : 매우 다양
+- 피부 : 가려움, Wheal, 몸에 발진(mc), 혈관 부종(눈, 입술, 혀가 부음)
+- 기도·호흡 : 혀와 목이 부어 기도가 막힘, 목소리 변화, wheezing, stridor, 가슴 답답, 숨쉬기 힘듦, 호흡 곤란
+- 순환 : hypotension, 어지러움
+- 기타 : 구토, 입술 감각 이상
+[주의할 점]
+- 피부 반응(wheal)이 100% 보이지는 않음 → 피부 반응 없이도 anaphylaxis 가능 26Pま
+피부 증상 없이 nausea, vomiting, 복통 등 GI symptom만 나타날 수도 있음
+→ antihistamine이나 steroid로 좋아지는 경우가 있다
+- angioedema(혈관 부종) : epinephrine을 쓸지 헷갈리는 gray zone (단순 urticaria와 anaphylaxis는 살짝 다름)
+26pf) 교수님은 쓸까 말까 하다 문제가 생기면 머리 아프니 그냥 epinephrine을 쓴다
+[Airway] 위험한 것은 airway와 저혈압 26Pま
+- 왜 위험? 혀·기도가 부어 늦어지면 intubation이 힘들어짐(안 들어감), 붓는 속도가 생각보다 빠름
+- 언제 꽂나? 애매하면 일단 intubation → 빨리 재워서 바로 꽂아야 함 26Pま
+- 무엇을 보나? 기침, epiglottitis 같은 증상, stridor, wheezing → 청진으로 확인
+epinephrine을 주면서 지켜보다 이상하면 바로 intubation (airway 확보가 제일 중요)
+26pf) 늦게 꽂으려다 너무 부어 안 들어가는 경우 때문에 소송 건도 심심치 않게 걸린다 / 특히 외국인은 잘 안 보일 정도로 갑자기 확 부음
+3. Treatment 23ま 26Pま
+26pf) 이 표는 귀찮더라도 다 알아놨으면 좋겠다고 하심 (언제 본인한테 올지 모름)
+[처치 순서] 산소 → 수액(Normal saline rapid bolus 1~2L IV) → Epinephrine → antihistamine → steroid (세트로 들어감)
+● Airway : angioedema로 기도 폐쇄 징후가 있으면 즉시 intubation (필요하면 cricothyrotomy)
+● Epinephrine = the first and most important treatment, 필수 26Pま
+- IM 0.3~0.5mg (1mg/mL), 반복 가능 23ま 25Pま
+- IM을 몇 번 줘도 안 되면 → IV shooting + continuous infusion 25ま 26Pま
+- infusion : 보통 0.05에서 시작, 중등도 용량 0.1 mcg(μg)/kg/min은 줘야 효과 25Pま
+26pf) infusion 용량을 외우라는 건 아님 / 이 정도는 알고 있어야 다른 처치를 안 해서 생기는 송사에 휘말리지 않는다
+● Adjunctive – Antihistamine (H1, H2; peniramine) : histamine이 유발 물질이라 acute한 효과도 있지만 필수는 아님
+- H1 antihistamine은 두드러기·가려움 완화용 23ま
+● Adjunctive – Glucocorticoid / steroid (methylprednisolone 125mg IV) : acute 증상 호전 효과는 없음 23ま
+- delayed로 오는 second attack 예방 + 붓기 감소 목적
+● Refractory : vasopressor 추가 (norepinephrine, vasopressin, epinephrine 등) / recumbent position, Albuterol
+4. Glucagon
+beta blocker를 먹어 epinephrine에 반응이 없으면 glucagon 23ま 26Pま
+- epinephrine은 alpha, beta agonist → beta blocker 복용자(어르신 등)는 beta 작용이 덜해 효과가 떨어짐
+- 기전 : beta receptor를 거치지 않고 cyclic AMP를 증가시켜 심장 수축력 증가
+26pf) 국내에는 갖고 있는 병원이 거의 없음 → 희귀의약품으로 광주·전남 희귀의약품 센터에서 관리해 급성기에는 쓰기 힘듦 → 알고는 있어야 하고, 이 정도만 알면 된다
+5. Case
+diclofenac(NSAID)을 맞고 온 환자
+① 혈압 안 잡히고 semicoma → epinephrine IM 0.3, 0.5를 3번 줘도 혈압이 안 오름
+② intubation, NS 2L, epinephrine IV
+③ 좋아졌다 떨어지기를 반복 → 3일간 중환자실에서 epinephrine infusion 후 퇴원
+5. Obstructive shock
+- Very similar to cardiogenic shock
+- Is associated with obstruction of great vessels or heart itself
+- Obstructive shock is defined as inability of heart to produce adequate cardiac output despite of normal intravascular volume and myocardial function
+2% of shock
+Classification
+- Pulmonary vascular obstruction (pulmonary embolism, pulmonary HTN)
+- Mechanical obstruction (cardiac tamponade, tension pneumothorax, constrictive pericarditis)
+[핵심] 가장 흔한 것 : PTE, tension pneumothorax, cardiac tamponade
+1) Tension pneumothorax 23ま
+<다음 환자에게 가장 적절한 조치는? 바늘감압>
+영상 : 교통사고로 흉부 타박상을 입은 환자를 의사가 긴장성 기흉으로 진단하고 needle thoracostomy로 해결하는 모습
+[기전] 흉강 압력 증가 → 피가 안 들어오고 LV, RV가 눌려 pumping을 못 함 → 혈압 저하 → decompression 필요
+[진단] Diagnosis : CXR 23Pま
+- 한쪽 lung marking(혈관)이 사라지고 까맣게 보임
+- 기도(trachea)와 심장이 한쪽으로 밀림 23Pま
+- 양쪽 폐 음영이 다르다 = 물이 찼거나(폐렴), 까만 쪽이 pneumothorax 가능성
+[치료] Treatment : Needle thoracostomy 23ま / CTD 23Pま
+- 응급은 needle thoracostomy, chest tube drainage는 안정된 후 25ま 26Pま
+- needle 위치 : 교과서적으로는 2nd ICS, midclavicular line 23Pま
+근육을 뚫어야 해서 바늘이 길어야 함
+요즘은 옆(chest tube 자리, 5th ICS)에서도 함 → 근육이 적어 바늘이 짧아도 됨
+- rib 상연을 따라 찔러야 함 (rib 아래쪽으로 vein, artery, nerve가 지나감) 26Pま
+intercostal artery 손상 시 embolization이 필요할 정도로 출혈
+- 압력이 많이 올라가 있으면 바늘을 찌를 때 "휙" 소리가 남
+- central line 시술이나 ventilator 압력 상승 중 pneumothorax로 혈압이 떨어지면
+→ 흉부외과를 기다리지 말고 바늘로 바로 감압
+- trauma CPR 중 피가 나오면 tension hemothorax·hemopneumothorax
+→ needle로는 해결 안 됨 → 바로 절개해 drain
+- 흉관으로 한 번에 1500cc 이상 또는 시간당 200cc씩 4시간 이상 → 수술
+[Case · 첨언]
+26pf) 교수님은 개인적으로 옆(chest tube 자리)을 추천 / 흉부외과를 불러 tubing을 기다리다 real arrest까지 간 경우도 있었다
+26pf) 경험상 심하지 않으면 50cc syringe로 200~300cc 빼내도 혈압이 많이 좋아진다 (책에는 없음)
+26pf) 교수님 인턴 때 X-ray의 하얀 부분을 cancer로 생각했는데 사실 짜부된(collapse) lung이었고 tension이었다.
+2) Cardiac tamponade 23ま <다음 CT 소견의 처치는? 심장막천자술>
+영상 : 교통사고 후 가슴 타박상만 있다던 환자가 갑자기 창백해지자 의사가 "심음 감소, 경정맥 팽대, 혈압 저하"를 보고 blunt injury에서 tamponade를 의심
+[증상] Beck’s triad : hypotension, jugular venous distension, muffled heart sounds
+[원인] uremia, cancer(유방암 등), pericarditis, 외상
+[진단] Diagnosis : 2D Echo 23Pま
+[치료] Treatment : Pericardiocentesis 23ま
+- 초음파 없이 blind로 할 때 : xiphoid process와 7번 rib 1cm 아래 사이에서 어깨 쪽으로 45°, 30° 각도
+- 요즘은 초음파로 보면서 : 양이 가장 많은 쪽에서, lung을 피해서 찌름
+[Case]
+① CT에서 심장 주위 fluid
+② 새벽에 혈압이 떨어져 pericardiocentesis
+③ central line set을 길게 subxiphoid로 넣어 배액 (오른쪽 CT의 하얀 것)
+④ 시술 후 fluid가 빠짐
+3) Pulmonary embolism
+1. 기전 · 진단
+Diagnosis : CT / Treatment : Embolysis, Embolectomy
+pulmonary embolism → pulmonary hypertension → RV strain
+→ RV가 LV를 눌러 혈압 저하
+→ 폐동맥을 지나 산소 교환이 안 돼서 산소 저하
+DVT (thromboembolism의 가장 흔한 원인): 올라가 RV를 지나 폐동맥을 막는다
+- 오래 누워 있는 입원·중환자실 환자에서 많음, IPC(intermittent pneumatic compression)로 예방
+2. Treatment
+Treatment : anticoagulation / thrombolysis / Embolectomy 23Pま
+[치료 흐름]
+① stable → heparin, LMWH (vital stable → enoxaparin 등)
+② unstable → thrombolytics(Actilyse, Metalyse)
+main trunk의 massive·submassive PE는 혈압이 떨어질 확률이 높음
+혈압이 떨어지거나 수액으로 교정이 안 되면 → 금기가 없다면 thrombolysis
+Actilyse : 100mg을 2시간 동안 / arrest 상황에서는 50mg shooting 후 2시간 동안 50mg
+stroke와 용량이 다름 : stroke는 0.9mg/kg 중 10%를 1분간 shooting, 나머지를 1시간 26Pま
+금기 : INR 증가, 혈소판, aneurysm, tumor, 2~3주 이내 복부 수술, 압박 지혈이 안 되는 경우 등
+③ 금기일 때 embolectomy (open thoracotomy보다 catheter-related) = mechanical thrombectomy
+ⓐ catheter : femoral로 들어가 suction = catheter-related thrombectomy
+ⓑ 수술 : pulmonary artery를 열어 제거 → 요즘은 수술보다 catheter
+④ 금기 + arrest로 돌아오지 않음 → ECPR(ECMO를 통한 CPR) + thrombectomy로 살릴 수 있다 25Pま
+Hypotension dyspnea d/t PTE
+Treatment : anticoagulation / thrombolysis / Embolectomy
+3. Case : DVT → PTE → arrest
+Lt iliac vein thrombosis without PTE
+① 척추 수술 2~3일 후 다리 부종으로 내원 → DVT(common iliac까지 thrombus) 진단
+② enoxaparin, Xarelto(NOAC) 처방 후 귀원
+③ 다음 날 악화되어 오는 도중 arrest → CPR 하며 내원, epinephrine을 계속 써도 돌아오지 않음
+④ 최근 척추 수술 → Actilyse contraindication (수술 부위 hematoma → 반신 마비 위험)
+⑤ CPR 하면서 ECPR(ECMO 삽입) → CT
+Percutaneous catheter-directed mechanical thrombectomy
+⑥ catheter로 thrombectomy → 혈관이 뚫림 → 의식 회복, 중환자실 치료 후 걸어서 퇴원
+6. Shock Treatment Goal
+1) Oxygen delivery maintaining 23Pま
+• Decrease oxygen demands
+• Provide analgesia and anxiolysis to relax muscles and avoid shivering
+• Maintain arterial oxygen saturation/content
+• Give supplemental oxygen
+• Maintain adequate hemoglobin ( >=7 ) 26Pま
+• Serial lactate levels or central venous oxygen saturations, or cap refill to assess tissue oxygenation
+[Hemoglobin] 7 이상이면 보통 괜찮고, 7 이하면 RBC를 줘서 oxygen delivery를 향상
+- oxygen content = 1.34 × saturation × hemoglobin + 0.003 × PaO2 → hemoglobin이 delivery에 중요
+[Lactate] 반복 F/U로 좋아지는지 확인
+- 목표 2 mmol/L (조대병원 기준 18~19 mg/dL)
+- 갑자기 좋아지지 않으므로 2시간마다 F/U → clearance 10% 정도 떨어지면 호전으로 판단
+2) End points of resuscitation 23ま
+• Goal of resuscitation is to maximize survival and minimize morbidity.
+• Use objective hemodynamic and physiologic values to guide therapy.
+• Goal directed approach:
+- Urine output > 0.5 mL/kg/hr 25ま
+- CVP 8-12 mm Hg
+- MAP 65-90 mm Hg 26Pま
+- Central venous oxygen concentration > 70%
+- Decreasing lactate or improving cap refill
+[perfusion 평가 두 가지] → kidney와 말초 perfusion 확인
+① urine output : 시간당 0.5mL/kg 이상 (60kg면 시간당 30cc)
+상황마다 다름 ex) rhabdomyolysis는 시간당 200cc 이상을 목표로 수액
+② capillary refill time : 정상 2초 이하, 최소 3초 미만
+[CVP] 목표 8~12mmHg → 1mmHg ≈ 1.36cmH2O이므로 약 10~15 cmH2O 23ま
+26pf) 수업에서는 mmHg에 1.34를 곱하면 cmH2O가 나온다고 하셨으나, 지난 강의(작년 학습부)에서는 1 mmHg ≈ 1.36 cmH2O로 설명하셨습니다. (1.34는 산소 함량 공식의 계수)
+[MAP] = (systolic + 2 × diastolic) / 3 → 65 이상 (70대 이상은 60~65도 무방) 26Pま
+26pf) 일단 65만 외워 놓으면 틀리지 않는다
+[ScvO2] 65~70% 이상 / lactate는 감소 추세(정상 2 mmol/L)
+26pf) 2월 말 CPX 실습 때 관련 항목이 있으니, 설명을 최대한 적게 하고도 할 수 있도록 연습해 오라고 하심
