@@ -1,0 +1,452 @@
+{
+ "id": "20270102-cp2-lec02-audit-dff226",
+ "kind": "audit",
+ "slug": "cp2",
+ "lec": 2,
+ "ids": [
+  "25-09",
+  "25-10",
+  "23-36",
+  "23-37",
+  "22-04",
+  "22-05",
+  "22-06",
+  "21-16",
+  "21-17",
+  "21-18",
+  "V04",
+  "V05",
+  "25-07",
+  "25-08",
+  "21-04",
+  "21-05",
+  "21-06",
+  "V01"
+ ],
+ "items": [
+  {
+   "q": "25-09",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 437,
+     "q": "Pleural rubs 들이마시고 내쉴 때 모두 들리는 소리. visceral pleura와 parietal pleura 사이에 inflammation이 있어 둘이 문질러지며 나는 소리. 25ま"
+    },
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    },
+    {
+     "l": 184,
+     "q": "25) 23ま 호흡 패턴 확인도 시진에 속한다."
+    },
+    {
+     "l": 109,
+     "q": "- neck vein distention: 숨을 내쉴 때 neck vein이 어디까지 올라가는가를 보는 것. 23ま 시진 25ま"
+    },
+    {
+     "l": 364,
+     "q": "(2) Palpation – Thoracic Expansion bilateral symmetric expansion 23Pま 23ま 25ま"
+    },
+    {
+     "l": 281,
+     "q": "· Exam steps 시진-촉진-타진-청진 순서로 진행 25ま"
+    }
+   ]
+  },
+  {
+   "q": "25-10",
+   "verdict": "다름",
+   "claim": "같은 증례인 2023 #37은 천명음 선지가 없어 좌측 기관편위가 답이었으므로, 선지에 천명음이 있는지 먼저 확인하세요.",
+   "ev": [
+    {
+     "l": 360,
+     "q": "Pulled to the same side 22ま: 병변 쪽으로 당겨져 있을 때는 그 쪽의 volume이 줄어든 것 25ま"
+    },
+    {
+     "l": 361,
+     "q": ": Collapsed lung atelectasis 22검) 주로 폐암에 의해서 폐 허탈이 있거나"
+    },
+    {
+     "l": 588,
+     "q": "천명음은 기관지 수축, 협착이 있는 경우 특징이며, 영상에서 폐렴 소견과 폐포의 경화 소견만으로는 특징이 될 수 없을 것이다."
+    },
+    {
+     "past": "23-37",
+     "q": "이 환자는 병변이 오른쪽이라 허탈이 있다면 오른쪽으로 당겨져야 하고, CT에서도 기관은 거의 가운데에 있어 좌측 편위로 볼 근거가 없습니다."
+    }
+   ],
+   "note": "해설 끝 문장은 2023 #37의 답을 좌측 기관편위라고 적었으나, 현재 23-37의 정답은 ② 피부혈관확장(상대정맥증후군)이며 23-37 해설에서도 병변이 오른쪽이라 허탈 시 오른쪽으로 당겨져야 하므로 좌측 편위는 근거가 없다고 설명한다(본문 360~361줄 원칙과 일치). 참고로 본문 588줄에 천명음이 기관지 수축·협착 시 특징적이라는 언급은 있으나 '국소적 천명음'이라는 표현 자체는 본문에 직접 나오지 않는다."
+  },
+  {
+   "q": "23-36",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 383,
+     "q": "> 손바닥에 전달되는 것을 느끼는 것이 tactile fremitus."
+    },
+    {
+     "l": 384,
+     "q": "> 같은 과정을 손바닥이 아닌 청진기로 들으면 vocal fremitus. 21ま"
+    },
+    {
+     "l": 364,
+     "q": "(2) Palpation – Thoracic Expansion bilateral symmetric expansion 23Pま 23ま 25ま"
+    },
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    },
+    {
+     "l": 184,
+     "q": "25) 23ま 호흡 패턴 확인도 시진에 속한다."
+    },
+    {
+     "l": 109,
+     "q": "- neck vein distention: 숨을 내쉴 때 neck vein이 어디까지 올라가는가를 보는 것. 23ま 시진 25ま"
+    }
+   ]
+  },
+  {
+   "q": "23-37",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 316,
+     "q": "Superior vena cava syndrome : “upper chest 특히 ant. chest wall의 collateral vessel 관찰 가능”"
+    },
+    {
+     "l": 321,
+     "q": "혈관을 무언가가 누른다면 venous return이 안되기 때문에 이를 회복하기 위해 collateral vessel이 만들어져 skin에서 나타난다."
+    },
+    {
+     "l": 323,
+     "q": "-small cell lung carcinoma(m/c), lymphoma"
+    },
+    {
+     "l": 357,
+     "q": ": 병변 반대편으로 밀려있을 때는 용적이 커져있는 것 – 공기나 물이 차 있다."
+    },
+    {
+     "l": 360,
+     "q": "Pulled to the same side 22ま: 병변 쪽으로 당겨져 있을 때는 그 쪽의 volume이 줄어든 것 25ま"
+    },
+    {
+     "l": 396,
+     "q": "→ Consolidation : 폐포에 경화가 있게 되면 bronchus에서 바로 skin으로 전달되기 때문에 진동감이 큼."
+    },
+    {
+     "l": 508,
+     "q": "Inspiratory sound : 주로 흡기시에 폐포에서 빠글빠글!!하는 소리 – 수포음이라 하죠"
+    },
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    }
+   ]
+  },
+  {
+   "q": "22-04",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 354,
+     "q": "sternal notch 상부에 손가락을 대고 좌우로 움직여서 tracheal deviation을 확인한다."
+    },
+    {
+     "l": 357,
+     "q": ": 병변 반대편으로 밀려있을 때는 용적이 커져있는 것 – 공기나 물이 차 있다."
+    },
+    {
+     "l": 358,
+     "q": ": Pneumothorax"
+    },
+    {
+     "l": 359,
+     "q": ": Pleural effusion"
+    },
+    {
+     "l": 360,
+     "q": "Pulled to the same side 22ま: 병변 쪽으로 당겨져 있을 때는 그 쪽의 volume이 줄어든 것 25ま"
+    },
+    {
+     "l": 361,
+     "q": ": Collapsed lung atelectasis 22검) 주로 폐암에 의해서 폐 허탈이 있거나"
+    },
+    {
+     "l": 362,
+     "q": ": Post pneumonectomy pneumonectomy, lobectomy 수술 후"
+    }
+   ]
+  },
+  {
+   "q": "22-05",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 396,
+     "q": "→ Consolidation : 폐포에 경화가 있게 되면 bronchus에서 바로 skin으로 전달되기 때문에 진동감이 큼."
+    },
+    {
+     "l": 413,
+     "q": "Dull (muffled and softer – fluid) : pneumonia, pleural effusion"
+    },
+    {
+     "l": 475,
+     "q": ": Consolidation 21Pま22Pま 폐포에 경화가 있어 공기가 흐르지 않아 vesicular sound가 들리지 않는다."
+    },
+    {
+     "l": 508,
+     "q": "Inspiratory sound : 주로 흡기시에 폐포에서 빠글빠글!!하는 소리 – 수포음이라 하죠"
+    },
+    {
+     "l": 511,
+     "q": "Pus in the alveoli (pneumonia) 21ま"
+    }
+   ]
+  },
+  {
+   "q": "22-06",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 316,
+     "q": "Superior vena cava syndrome : “upper chest 특히 ant. chest wall의 collateral vessel 관찰 가능”"
+    },
+    {
+     "l": 321,
+     "q": "혈관을 무언가가 누른다면 venous return이 안되기 때문에 이를 회복하기 위해 collateral vessel이 만들어져 skin에서 나타난다."
+    },
+    {
+     "l": 323,
+     "q": "-small cell lung carcinoma(m/c), lymphoma"
+    },
+    {
+     "l": 324,
+     "q": "-cvp환자: central venous쪽에 라인을 잡고 카테터를 넣다 보니 혈관이 좁아지게 된다."
+    }
+   ]
+  },
+  {
+   "q": "21-16",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 383,
+     "q": "> 손바닥에 전달되는 것을 느끼는 것이 tactile fremitus."
+    },
+    {
+     "l": 384,
+     "q": "> 같은 과정을 손바닥이 아닌 청진기로 들으면 vocal fremitus. 21ま"
+    },
+    {
+     "l": 442,
+     "q": "tactile fremitus – 손바닥 / vocal fremitus - 청진기"
+    },
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    },
+    {
+     "l": 184,
+     "q": "25) 23ま 호흡 패턴 확인도 시진에 속한다."
+    },
+    {
+     "l": 109,
+     "q": "- neck vein distention: 숨을 내쉴 때 neck vein이 어디까지 올라가는가를 보는 것. 23ま 시진 25ま"
+    }
+   ]
+  },
+  {
+   "q": "21-17",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 396,
+     "q": "→ Consolidation : 폐포에 경화가 있게 되면 bronchus에서 바로 skin으로 전달되기 때문에 진동감이 큼."
+    },
+    {
+     "l": 397,
+     "q": "bronchus는 열려있지만(intact) 폐포 내에 공기 대신에 inflammation에 의해서 secretion이 많아져"
+    },
+    {
+     "l": 400,
+     "q": "26pf) 병이 있는데 왜 이 상황에서 진동이 더 잘 전달되는지, 그럴 만하니까 시험에 자주 냄. 26Pま"
+    },
+    {
+     "l": 413,
+     "q": "Dull (muffled and softer – fluid) : pneumonia, pleural effusion"
+    },
+    {
+     "l": 414,
+     "q": "→ pneumonia : fremitus에선 증가였는데 여기선 감소!! 21Pま 21ま22ま"
+    },
+    {
+     "l": 508,
+     "q": "Inspiratory sound : 주로 흡기시에 폐포에서 빠글빠글!!하는 소리 – 수포음이라 하죠"
+    },
+    {
+     "l": 511,
+     "q": "Pus in the alveoli (pneumonia) 21ま"
+    }
+   ]
+  },
+  {
+   "q": "21-18",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 517,
+     "q": "Usually in expiration"
+    },
+    {
+     "l": 588,
+     "q": "천명음은 기관지 수축, 협착이 있는 경우 특징이며, 영상에서 폐렴 소견과 폐포의 경화 소견만으로는 특징이 될 수 없을 것이다."
+    },
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    },
+    {
+     "l": 396,
+     "q": "→ Consolidation : 폐포에 경화가 있게 되면 bronchus에서 바로 skin으로 전달되기 때문에 진동감이 큼."
+    },
+    {
+     "l": 499,
+     "q": "· Egophony : 염소울음소리 22검) consolidation이 있는 병변에서 나타남"
+    },
+    {
+     "l": 361,
+     "q": ": Collapsed lung atelectasis 22검) 주로 폐암에 의해서 폐 허탈이 있거나"
+    }
+   ]
+  },
+  {
+   "q": "V04",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 416,
+     "q": "Hyperresonant (louder and hollower than normal – air) : emphysema, bronchial asthma, pneumothorax 23,25ま"
+    },
+    {
+     "l": 367,
+     "q": "· The thumbs should separate by at least 5cm 21Pま22Pま 5cm 이상 벌어져야 정상."
+    },
+    {
+     "l": 383,
+     "q": "> 손바닥에 전달되는 것을 느끼는 것이 tactile fremitus."
+    },
+    {
+     "l": 437,
+     "q": "Pleural rubs 들이마시고 내쉴 때 모두 들리는 소리. visceral pleura와 parietal pleura 사이에 inflammation이 있어 둘이 문질러지며 나는 소리. 25ま"
+    },
+    {
+     "l": 184,
+     "q": "25) 23ま 호흡 패턴 확인도 시진에 속한다."
+    },
+    {
+     "l": 196,
+     "q": "· Kussmaul : rapid, deep, labored (metabolic acidosis) 23,25ま"
+    },
+    {
+     "l": 281,
+     "q": "· Exam steps 시진-촉진-타진-청진 순서로 진행 25ま"
+    }
+   ]
+  },
+  {
+   "q": "V05",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 357,
+     "q": ": 병변 반대편으로 밀려있을 때는 용적이 커져있는 것 – 공기나 물이 차 있다."
+    },
+    {
+     "l": 358,
+     "q": ": Pneumothorax"
+    },
+    {
+     "l": 359,
+     "q": ": Pleural effusion"
+    },
+    {
+     "l": 360,
+     "q": "Pulled to the same side 22ま: 병변 쪽으로 당겨져 있을 때는 그 쪽의 volume이 줄어든 것 25ま"
+    },
+    {
+     "l": 361,
+     "q": ": Collapsed lung atelectasis 22검) 주로 폐암에 의해서 폐 허탈이 있거나"
+    },
+    {
+     "l": 362,
+     "q": ": Post pneumonectomy pneumonectomy, lobectomy 수술 후"
+    }
+   ]
+  },
+  {
+   "q": "25-07",
+   "verdict": "근거없음",
+   "claim": "scalenes는 위쪽 늑골을 올리고(elevate upper ribs), external intercostals와 internal intercostals의 interchondral part도 늑골을 올립니다. abdominals와 internal intercostals(interchondral part 제외)는 늑골을 끌어내립니다(pull ribs down).",
+   "ev": [],
+   "note": "lec01.txt(2026 정윤영 교수님 강의)에 '기침에 관여하는 근육' 표나 scalenes, internal intercostals(interchondral part 포함), abdominals·external intercostals의 늑골 거상·하강 기능 설명이 없어 본문으로 대조할 수 없음(전년도 전용현 교수님 강의 범위 문항)."
+  },
+  {
+   "q": "25-08",
+   "verdict": "근거없음",
+   "claim": "인두 근육은 대부분 미주신경(CN X)의 지배를 받고 stylopharyngeus만 설인신경(CN IX)의 지배를 받습니다. 후두 근육(cricothyroid·vocalis 포함)도 CN X 지배입니다.",
+   "ev": [],
+   "note": "lec01.txt에는 인두와 후두 근육이 주로 CN X(vagus)의 지배를 받는다는 일반적 서술만 있고, 무어 교과서 표의 개별 근육(superior pharyngeal constrictor·salpingopharyngeus·stylopharyngeus·cricothyroid·vocalis)과 stylopharyngeus의 CN IX 지배 근거는 없음(lec08.txt에도 후두신경 SLN·RLN만 언급되고 인두 근육과 CN IX는 없음)."
+  },
+  {
+   "q": "21-04",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 1,
+     "l": 308,
+     "q": "cricothyroid ligament(반지방패인대); cricoid에서 thyroid까지"
+    },
+    {
+     "lec": 1,
+     "l": 309,
+     "q": "extending from cricoid C to thyroid cartilage"
+    },
+    {
+     "lec": 1,
+     "l": 310,
+     "q": "thyrohyoid membrane(방패목뿔막);"
+    },
+    {
+     "lec": 1,
+     "l": 311,
+     "q": "extending from thyroid cartilage to hyoid bone"
+    }
+   ]
+  },
+  {
+   "q": "21-05",
+   "verdict": "근거없음",
+   "claim": "흡기근: sternocleidomastoid(흉골 올림), scalenes(위쪽 늑골 올림), external intercostals·internal intercostals의 interchondral part(늑골 올림), diaphragm. 호기근: internal intercostals(interchondral part 제외)·abdominals(늑골을 끌어내림).",
+   "ev": [],
+   "note": "lec01.txt에 '기침에 관여하는 근육' 표와 sternocleidomastoid·scalenes·internal intercostals(interchondral part 포함)·abdominals의 늑골 거상·하강 기능 설명이 없어 본문으로 대조할 수 없음(전년도 전용현 교수님 강의 범위 문항)."
+  },
+  {
+   "q": "21-06",
+   "verdict": "근거없음",
+   "claim": "인두 근육은 대부분 CN X(미주신경 인두가지)의 지배를 받고, stylopharyngeus만 CN IX의 지배를 받습니다. cricothyroid는 상후두신경 외가지, vocalis 등 나머지 후두 근육은 하후두신경으로 모두 CN X입니다.",
+   "ev": [],
+   "note": "lec01.txt에는 인두·후두 근육이 주로 CN X 지배를 받는다는 일반적 서술만 있고, 개별 근육(superior pharyngeal constrictor·salpingopharyngeus·stylopharyngeus·cricothyroid·vocalis), stylopharyngeus의 CN IX 지배, 상후두신경 외가지·하후두신경 구분은 본문에 없음(lec08.txt에도 후두신경 SLN 외지→CT m., RLN→intrinsic laryngeal m.만 있고 인두 근육·CN IX는 없음)."
+  },
+  {
+   "q": "V01",
+   "verdict": "근거없음",
+   "claim": "인두 근육은 대부분 미주신경(CN X)의 지배를 받고, 경돌인두근(stylopharyngeus)만 설인신경(CN IX)의 지배를 받습니다. 이관인두근(salpingopharyngeus)은 CN X 지배이므로 CN IX와 짝지은 것이 틀립니다.",
+   "ev": [],
+   "note": "lec01.txt에는 인두·후두 근육이 주로 CN X 지배를 받는다는 일반적 서술만 있고, 개별 근육(salpingopharyngeus·stylopharyngeus·superior pharyngeal constrictor·cricothyroid·vocalis)과 stylopharyngeus의 CN IX 지배 근거는 본문에 없음(lec08.txt에도 인두 근육과 CN IX는 없음)."
+  }
+ ],
+ "doubts": []
+}
