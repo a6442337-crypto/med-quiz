@@ -426,47 +426,53 @@
   },
   "25-34": {
    "r": [
-    "mun-shock-classification#심장성 ⭐",
+    "mun-shock-classification#폐쇄성 '3T' (이완기장애) ⭐",
+    "mun-shock-classification#목정맥 ⭐",
     "sun-hypovolemic-obstructive#긴장성 기흉 ⭐"
    ]
   },
   "23-07": {
    "r": [
-    "mun-shock-classification#분포성 'NASA'",
-    "mun-shock-classification#심장성 ⭐"
+    "mun-shock-classification#혈관확장성 'NASA' ⭐",
+    "mun-shock-classification#심장성 (수축기장애)"
    ]
   },
   "23-08": {
    "r": [
-    "mun-shock-classification#분포성 'NASA'",
-    "mun-shock-classification#저혈량성"
+    "mun-shock-classification#피부 ⭐",
+    "mun-shock-classification#혈관확장성 'NASA' ⭐"
    ]
   },
   "23-09": {
    "r": [
-    "mun-shock-classification#심장성 ⭐"
+    "mun-shock-classification#목정맥 ⭐",
+    "mun-shock-classification#폐쇄성 '3T' (이완기장애) ⭐"
    ]
   },
   "23-10": {
    "r": [
-    "mun-shock-classification#심장성 ⭐"
+    "mun-shock-classification#심장성 (수축기장애)",
+    "mun-shock-classification#폐쇄성 '3T' (이완기장애) ⭐"
    ]
   },
   "23-11": {
    "r": [
-    "mun-shock-classification#초음파"
+    "mun-shock-classification#영상 ① 저혈량성·혈관확장성",
+    "sun-hypovolemic-obstructive#FAST"
    ]
   },
   "25-35": {
    "r": [
-    "mun-simman#아나필락시스(소크라티브)",
+    "mun-shock-classification#피부 ⭐",
+    "mun-shock-classification#NASA별 치료 ⭐",
     "sun-anaphylaxis#1차 치료 ⭐"
    ]
   },
   "25-36": {
    "r": [
     "mun-shock-classification#저혈량성",
-    "mun-simman#출혈성(비장·골반)"
+    "mun-shock-classification#영상 ① 저혈량성·혈관확장성",
+    "mun-shock-classification#출혈성 쇼크 치료 ⭐"
    ]
   },
   "25-25": {
@@ -506,6 +512,7 @@
   },
   "25-15": {
    "r": [
+    "sun-hypovolemic-obstructive#쇼크의 정의 ⭐",
     "sun-hypovolemic-obstructive#산소공급"
    ]
   },
@@ -569,8 +576,8 @@
   },
   "25-33": {
    "r": [
-    "kim-neurogenic-shock#혈역학 표",
-    "mun-simman#신경성(흉추 골절)"
+    "mun-shock-classification#신체검사 단서 ⭐",
+    "kim-neurogenic-shock#혈역학 표"
    ]
   },
   "23-20": {
@@ -593,8 +600,7 @@
   },
   "23-41": {
    "r": [
-    "mun-shock-classification#쇼크의 정의",
-    "sun-hypovolemic-obstructive#산소공급"
+    "sun-hypovolemic-obstructive#쇼크의 정의 ⭐"
    ]
   },
   "23-42": {
@@ -704,14 +710,14 @@
   },
   "V14": {
    "r": [
-    "mun-shock-classification#심장성 ⭐",
-    "mun-shock-classification#저혈량성"
+    "mun-shock-classification#목정맥 ⭐",
+    "mun-shock-classification#폐쇄성 '3T' (이완기장애) ⭐"
    ]
   },
   "V15": {
    "r": [
     "mun-shock-classification#저혈량성",
-    "mun-simman#출혈성(비장·골반)"
+    "mun-shock-classification#출혈성 쇼크 치료 ⭐"
    ]
   },
   "V16": {
@@ -791,6 +797,18 @@
    "r": [
     "yoon-chest-exam#질환별 소견 조합 ⭐",
     "yoon-chest-exam#청진"
+   ]
+  },
+  "V22": {
+   "r": [
+    "sun-hypovolemic-obstructive#수액 반응성 ⭐",
+    "sun-hypovolemic-obstructive#수액이냐 승압제냐"
+   ]
+  },
+  "V23": {
+   "r": [
+    "mun-shock-classification#출혈성 쇼크 치료 ⭐",
+    "mun-shock-classification#수액 ⭐"
    ]
   }
  }
