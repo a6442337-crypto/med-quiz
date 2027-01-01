@@ -60,7 +60,7 @@ SSC 2026: Sepsis-3 정의를 따름 + 선별은 qSOFA 대신 NEWS·MEWS·SIRS 26
 패혈성 쇼크(Septic shock): 적절한 수액 소생술에도 MAP ≥ 65 mmHg 유지에 승압제가 필요
 + 젖산 > 2 mmol/L 26Pま
 병원 사망률: 패혈증 > 10%(국내 18.5%), 패혈성 쇼크 > 40%(국내 43.2%)
-26pf) 패혈성 쇼크는 시험 문제에 무조건 나온다고 보면 된다.
+26pf) 패혈성 쇼크는 시험 문제에 무조건 나온다고 보면 된다. 26王Pま
 26pf) WBC, CRP가 높다고 septic condition이라고 하면 안 됨. 정의를 정확히 기억.
 26pf) 증례: APN으로 의심, 승압제만으로 심혈관 SOFA 3점 → sepsis,
 수액에도 승압제 필요 + lactate 4.1 → 패혈성 쇼크.
@@ -161,6 +161,7 @@ MAP 목표 65 mmHg(강한 권고), 65세 이상은 MAP 60–65 mmHg 제안(새 �
 Levosimendan, β-차단제(esmolol, landiolol) 반대 제안 / Midodrine 근거 부족 / 승압제 요구가 늘면 심초음파로 패혈성 심근병증 확인
 26pf) 강심제 사용하지 않음. Norepinephrine이나 epinephrine 사용.
 Dobutamine·dopamine은 부정맥 위험이 높아 권고하지 않는다.
+26검) 교수님은 dobutamine·dopamine을 권하지 않는다고 하셨으나, 강의안은 충분한 수액과 MAP에도 저관류와 심기능 저하가 있으면 강심제 추가를 제안함
 5) 스테로이드 — 쇼크에서만, 그리고 근거는 낮아졌다
 패혈성 쇼크에 정맥 코르티코스테로이드 조건부 제안(근거 확실성 중등도 → 낮음).
 하지 않는 것: 쇼크 없는 패혈증, 고용량 스테로이드

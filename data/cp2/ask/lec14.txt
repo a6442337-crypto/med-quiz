@@ -29,7 +29,7 @@ anaphylaxis 치료, 긴장성 기흉·심장압전의 처치, 소생 기준 수�
 - 굳이 쓴다면 5% albumin (문헌상 가능)
 26pf) albumin은 비싸고 심평원 삭감 문제(20% albumin도 삭감)가 있어 intravascular volume을 늘리는 목적으로는 잘 안 씀 (수치가 많이 낮으면 쓰기는 함)
 [Hemorrhage] crystalloid 먼저 → 피가 필요하면 수혈
-- 수혈 기준 : 일반적으로 Hb 7 g/dL 이하에서 시작
+- 수혈 기준 : 일반적으로 Hb 7 g/dL 이하에서 시작 26Pま
 출혈이 심하면 7 이상을 목표로 / cardiovascular problem이 있으면 8~10까지 (정해진 건 없음)
 - massive transfusion : hemostasis 유지를 위해 FFP : platelet : RBC = 1 : 1 : 1
 - 대량 출혈 : antifibrinolytics인 tranexamic acid를 3시간 이내 투여
@@ -105,6 +105,7 @@ epinephrine을 주면서 지켜보다 이상하면 바로 intubation (airway 확
 26pf) 늦게 꽂으려다 너무 부어 안 들어가는 경우 때문에 소송 건도 심심치 않게 걸린다 / 특히 외국인은 잘 안 보일 정도로 갑자기 확 부음
 3. Treatment 23ま 26Pま
 26pf) 이 표는 귀찮더라도 다 알아놨으면 좋겠다고 하심 (언제 본인한테 올지 모름)
+26검) 수액보다 Epinephrine 근육주사가 우선
 [처치 순서] 산소 → 수액(Normal saline rapid bolus 1~2L IV) → Epinephrine → antihistamine → steroid (세트로 들어감)
 ● Airway : angioedema로 기도 폐쇄 징후가 있으면 즉시 intubation (필요하면 cricothyrotomy)
 ● Epinephrine = the first and most important treatment, 필수 26Pま
@@ -139,7 +140,8 @@ Classification
 1) Tension pneumothorax 23ま
 <다음 환자에게 가장 적절한 조치는? 바늘감압>
 영상 : 교통사고로 흉부 타박상을 입은 환자를 의사가 긴장성 기흉으로 진단하고 needle thoracostomy로 해결하는 모습
-[기전] 흉강 압력 증가 → 피가 안 들어오고 LV, RV가 눌려 pumping을 못 함 → 혈압 저하 → decompression 필요
+[기전] 26검) 공기가 흉강으로 들어오기만 하고 나가지 못함 → 폐 허탈 → 정맥환류와 전부하 감소 → CO 감소
+흉강 압력 증가 → 피가 안 들어오고 LV, RV가 눌려 pumping을 못 함 → 혈압 저하 → decompression 필요
 [진단] Diagnosis : CXR 23Pま
 - 한쪽 lung marking(혈관)이 사라지고 까맣게 보임
 - 기도(trachea)와 심장이 한쪽으로 밀림 23Pま
@@ -189,8 +191,8 @@ Treatment : anticoagulation / thrombolysis / Embolectomy 23Pま
 ② unstable → thrombolytics(Actilyse, Metalyse)
 main trunk의 massive·submassive PE는 혈압이 떨어질 확률이 높음
 혈압이 떨어지거나 수액으로 교정이 안 되면 → 금기가 없다면 thrombolysis
-Actilyse : 100mg을 2시간 동안 / arrest 상황에서는 50mg shooting 후 2시간 동안 50mg
-stroke와 용량이 다름 : stroke는 0.9mg/kg 중 10%를 1분간 shooting, 나머지를 1시간 26Pま
+Actilyse : 100mg을 2시간 동안 / arrest 상황에서는 50mg shooting 후 2시간 동안 50mg 26Pま
+stroke와 용량이 다름 : stroke는 0.9mg/kg(최대 90mg) 중 10%를 1분간 shooting, 나머지를 1시간 26Pま
 금기 : INR 증가, 혈소판, aneurysm, tumor, 2~3주 이내 복부 수술, 압박 지혈이 안 되는 경우 등
 ③ 금기일 때 embolectomy (open thoracotomy보다 catheter-related) = mechanical thrombectomy
 ⓐ catheter : femoral로 들어가 suction = catheter-related thrombectomy
@@ -232,7 +234,7 @@ Percutaneous catheter-directed mechanical thrombectomy
 [perfusion 평가 두 가지] → kidney와 말초 perfusion 확인
 ① urine output : 시간당 0.5mL/kg 이상 (60kg면 시간당 30cc)
 상황마다 다름 ex) rhabdomyolysis는 시간당 200cc 이상을 목표로 수액
-② capillary refill time : 정상 2초 이하, 최소 3초 미만
+② capillary refill time : 정상 2초 이하, 최소 3초 미만 26Pま
 [CVP] 목표 8~12mmHg → 1mmHg ≈ 1.36cmH2O이므로 약 10~15 cmH2O 23ま
 26pf) 수업에서는 mmHg에 1.34를 곱하면 cmH2O가 나온다고 하셨으나, 지난 강의(작년 학습부)에서는 1 mmHg ≈ 1.36 cmH2O로 설명하셨습니다. (1.34는 산소 함량 공식의 계수)
 [MAP] = (systolic + 2 × diastolic) / 3 → 65 이상 (70대 이상은 60~65도 무방) 26Pま
