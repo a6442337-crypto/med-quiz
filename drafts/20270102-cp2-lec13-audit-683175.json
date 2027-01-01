@@ -1,0 +1,494 @@
+{
+ "id": "20270102-cp2-lec13-audit-683175",
+ "kind": "audit",
+ "slug": "cp2",
+ "lec": 13,
+ "ids": [
+  "25-15",
+  "25-16",
+  "25-17",
+  "23-22",
+  "23-23",
+  "V17",
+  "V22",
+  "25-19",
+  "25-20",
+  "23-14",
+  "23-15",
+  "23-24",
+  "25-18",
+  "23-25",
+  "V18",
+  "V19"
+ ],
+ "items": [
+  {
+   "q": "25-15",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 14,
+     "q": "치료가 잘 되는지는 lactate로 본다."
+    },
+    {
+     "l": 20,
+     "q": "산소 supply와 demand의 mismatch로 tissue perfusion이 안 되는 것이 shock"
+    },
+    {
+     "l": 21,
+     "q": "평소 SBP 180인 노인이 120으로 왔는데 lactate가 오르면 정상 혈압이어도 shock."
+    },
+    {
+     "l": 29,
+     "q": "Hypoperfusion이 지속되면 lactate가 증가"
+    },
+    {
+     "l": 50,
+     "q": "SvO2가 떨어져 있으면 산소를 많이 뽑아 쓴 것 → 아직 교정 안 됨."
+    }
+   ]
+  },
+  {
+   "q": "25-16",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 36,
+     "q": "Distributive(NASA) = 파이프가 넓어짐: afterload(SVR) 감소"
+    },
+    {
+     "l": 41,
+     "q": "distributive: SVR 감소. septic, neurogenic, anaphylactic, endocrine shock"
+    },
+    {
+     "l": 53,
+     "q": "hypovolemic: CVP ↓, PCWP ↓, CO ↓(초기엔 HR로 보상), SVR ↑, SvO2 ↓"
+    },
+    {
+     "l": 56,
+     "q": "distributive: CVP ↓, PCWP ↓, CO 초기 ↑, SVR ↓, SvO2 ↑"
+    },
+    {
+     "lec": 14,
+     "l": 83,
+     "q": "SVR이 감소해서 shock이 발생한 것이 포인트"
+    }
+   ]
+  },
+  {
+   "q": "25-17",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 72,
+     "q": "Static tests: clinical endpoints, CVP, PCWP, CXR, lactate, SvO2."
+    },
+    {
+     "l": 75,
+     "q": "hepatic vein이 IVC와 합쳐지는 곳에서 약 2 cm 아래에서 잰다."
+    },
+    {
+     "l": 75,
+     "q": "collapse > 50% + 직경 < 2 cm이면 hypovolemia. respiratory variation을 보는 가장 쉽고 현실적인 방법"
+    }
+   ]
+  },
+  {
+   "q": "23-22",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 52,
+     "q": "23ま hypovolemic에 해당하는 설명 = SVR 증가"
+    },
+    {
+     "l": 53,
+     "q": "hypovolemic: CVP ↓, PCWP ↓, CO ↓(초기엔 HR로 보상), SVR ↑, SvO2 ↓"
+    },
+    {
+     "l": 57,
+     "q": "SvO2는 distributive만 증가 26Pま. CVP는 물이 빠지면 ↓, cardiogenic·obstructive는 물이 고여 ↑."
+    }
+   ]
+  },
+  {
+   "q": "23-23",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 72,
+     "q": "Static tests: clinical endpoints, CVP, PCWP, CXR, lactate, SvO2."
+    },
+    {
+     "l": 76,
+     "q": "8~10%면 volume을 주지 않고 15% 이상이면 준다. 전제조건: AF 없음, 자발호흡 없음, TV > 7 mL/IBW(kg)"
+    }
+   ]
+  },
+  {
+   "q": "V17",
+   "verdict": "다름",
+   "claim": "CVP·PCWP 증가는 심장성·폐쇄성",
+   "ev": [
+    {
+     "l": 55,
+     "q": "obstructive: CVP ↑, PCWP는 tamponade ↑ / PE는 ↓ 또는 정상, CO ↓, SVR ↑, SvO2 ↓"
+    },
+    {
+     "l": 58,
+     "q": "CVP = RA 압력(RV preload), PCWP = LA 압력(LV preload). 둘이 차이가 나는 건 PE뿐"
+    },
+    {
+     "l": 60,
+     "q": "Septic/Hypovolemic: small IVC(collapse > 50%, 2 cm 이하), kissing LV."
+    },
+    {
+     "l": 61,
+     "q": "Cardiogenic: LV가 넓고 수축이 안 됨(LVEDD 5.5 cm 이상)"
+    },
+    {
+     "l": 62,
+     "q": "Distributive: hyperdynamic EF, flat IVC(< 2.1 cm, collapse > 50%)"
+    }
+   ],
+   "note": "해설은 'CVP·PCWP 증가는 심장성·폐쇄성'이라 묶었지만, 본문 혈역학 표는 폐쇄성 쇼크에서 CVP는 증가하되 PCWP는 tamponade에서만 증가하고 PE에서는 감소 또는 정상(CVP와 PCWP가 차이 나는 유일한 쇼크)이라고 구분한다. 또한 발문의 '심장이 크고 빠르게 뛰는 과역동(hyperdynamic) 상태'에서 LV가 넓은 것은 본문상 심장성 쇼크 소견이며, 패혈성·분포성 쇼크 초음파는 kissing LV·hyperdynamic EF로 기술되어 있다(정답 ② 자체는 본문과 맞음)."
+  },
+  {
+   "q": "V22",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "l": 31,
+     "q": "furosemide는 preload ↓ 목적"
+    },
+    {
+     "l": 76,
+     "q": "전제조건: AF 없음, 자발호흡 없음, TV > 7 mL/IBW(kg)"
+    },
+    {
+     "l": 78,
+     "q": "SVV 15% 이상이면 일단 volume. SVV 안정 + CO 낮으면 dobutamine(HR 느리면 dopamine). SVR(정상 700~1,500)이 2,000이면 NE 이득이 적고 300~400이면 혈관수축제가 효과적"
+    }
+   ]
+  },
+  {
+   "q": "25-19",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 143,
+     "q": "공기가 흉강으로 들어오기만 하고 나가지 못함 → 폐 허탈 → 정맥환류와 전부하 감소 → CO 감소"
+    },
+    {
+     "lec": 14,
+     "l": 147,
+     "q": "기도(trachea)와 심장이 한쪽으로 밀림"
+    },
+    {
+     "lec": 14,
+     "l": 150,
+     "q": "응급은 needle thoracostomy, chest tube drainage는 안정된 후"
+    },
+    {
+     "lec": 14,
+     "l": 151,
+     "q": "교과서적으로는 2nd ICS, midclavicular line"
+    },
+    {
+     "lec": 14,
+     "l": 153,
+     "q": "요즘은 옆(chest tube 자리, 5th ICS)에서도 함 → 근육이 적어 바늘이 짧아도 됨"
+    },
+    {
+     "lec": 14,
+     "l": 154,
+     "q": "rib 상연을 따라 찔러야 함 (rib 아래쪽으로 vein, artery, nerve가 지나감)"
+    }
+   ]
+  },
+  {
+   "q": "25-20",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 229,
+     "q": "Urine output > 0.5 mL/kg/hr"
+    },
+    {
+     "lec": 14,
+     "l": 230,
+     "q": "CVP 8-12 mm Hg"
+    },
+    {
+     "lec": 14,
+     "l": 231,
+     "q": "MAP 65-90 mm Hg"
+    },
+    {
+     "lec": 14,
+     "l": 232,
+     "q": "Central venous oxygen concentration > 70%"
+    },
+    {
+     "lec": 14,
+     "l": 237,
+     "q": "capillary refill time : 정상 2초 이하, 최소 3초 미만"
+    },
+    {
+     "lec": 14,
+     "l": 240,
+     "q": "65 이상 (70대 이상은 60~65도 무방)"
+    },
+    {
+     "lec": 14,
+     "l": 241,
+     "q": "일단 65만 외워 놓으면 틀리지 않는다"
+    }
+   ]
+  },
+  {
+   "q": "23-14",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 141,
+     "q": "<다음 환자에게 가장 적절한 조치는? 바늘감압>"
+    },
+    {
+     "lec": 14,
+     "l": 144,
+     "q": "흉강 압력 증가 → 피가 안 들어오고 LV, RV가 눌려 pumping을 못 함 → 혈압 저하 → decompression 필요"
+    },
+    {
+     "lec": 14,
+     "l": 150,
+     "q": "응급은 needle thoracostomy, chest tube drainage는 안정된 후"
+    },
+    {
+     "lec": 14,
+     "l": 158,
+     "q": "흉부외과를 기다리지 말고 바늘로 바로 감압"
+    }
+   ]
+  },
+  {
+   "q": "23-15",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 166,
+     "q": "2) Cardiac tamponade 23ま <다음 CT 소견의 처치는? 심장막천자술>"
+    },
+    {
+     "lec": 14,
+     "l": 168,
+     "q": "hypotension, jugular venous distension, muffled heart sounds"
+    },
+    {
+     "lec": 14,
+     "l": 170,
+     "q": "Diagnosis : 2D Echo"
+    },
+    {
+     "lec": 14,
+     "l": 171,
+     "q": "Treatment : Pericardiocentesis"
+    },
+    {
+     "lec": 14,
+     "l": 173,
+     "q": "요즘은 초음파로 보면서 : 양이 가장 많은 쪽에서, lung을 피해서 찌름"
+    }
+   ]
+  },
+  {
+   "q": "23-24",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 224,
+     "q": "2시간마다 F/U → clearance 10% 정도 떨어지면 호전으로 판단"
+    },
+    {
+     "lec": 14,
+     "l": 229,
+     "q": "Urine output > 0.5 mL/kg/hr"
+    },
+    {
+     "lec": 14,
+     "l": 230,
+     "q": "CVP 8-12 mm Hg"
+    },
+    {
+     "lec": 14,
+     "l": 231,
+     "q": "MAP 65-90 mm Hg"
+    },
+    {
+     "lec": 14,
+     "l": 232,
+     "q": "Central venous oxygen concentration > 70%"
+    },
+    {
+     "lec": 14,
+     "l": 238,
+     "q": "[CVP] 목표 8~12mmHg → 1mmHg ≈ 1.36cmH2O이므로 약 10~15 cmH2O"
+    }
+   ]
+  },
+  {
+   "q": "25-18",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 87,
+     "q": "면역반응 type 1 : antigen → plasma cell에서 IgE 분비 → mast cell에서 histamine 분비 → 증상"
+    },
+    {
+     "lec": 14,
+     "l": 102,
+     "q": "애매하면 일단 intubation → 빨리 재워서 바로 꽂아야 함"
+    },
+    {
+     "lec": 14,
+     "l": 108,
+     "q": "수액보다 Epinephrine 근육주사가 우선"
+    },
+    {
+     "lec": 14,
+     "l": 112,
+     "q": "IM 0.3~0.5mg (1mg/mL), 반복 가능"
+    },
+    {
+     "lec": 14,
+     "l": 113,
+     "q": "IM을 몇 번 줘도 안 되면 → IV shooting + continuous infusion"
+    },
+    {
+     "lec": 14,
+     "l": 118,
+     "q": "Glucocorticoid / steroid (methylprednisolone 125mg IV) : acute 증상 호전 효과는 없음"
+    },
+    {
+     "lec": 14,
+     "l": 119,
+     "q": "delayed로 오는 second attack 예방 + 붓기 감소 목적"
+    }
+   ]
+  },
+  {
+   "q": "23-25",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 112,
+     "q": "IM 0.3~0.5mg (1mg/mL), 반복 가능"
+    },
+    {
+     "lec": 14,
+     "l": 116,
+     "q": "Antihistamine (H1, H2; peniramine) : histamine이 유발 물질이라 acute한 효과도 있지만 필수는 아님"
+    },
+    {
+     "lec": 14,
+     "l": 117,
+     "q": "H1 antihistamine은 두드러기·가려움 완화용"
+    },
+    {
+     "lec": 14,
+     "l": 118,
+     "q": "Glucocorticoid / steroid (methylprednisolone 125mg IV) : acute 증상 호전 효과는 없음"
+    },
+    {
+     "lec": 14,
+     "l": 122,
+     "q": "beta blocker를 먹어 epinephrine에 반응이 없으면 glucagon"
+    },
+    {
+     "lec": 14,
+     "l": 124,
+     "q": "beta receptor를 거치지 않고 cyclic AMP를 증가시켜 심장 수축력 증가"
+    }
+   ]
+  },
+  {
+   "q": "V18",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 232,
+     "q": "Central venous oxygen concentration > 70%"
+    },
+    {
+     "lec": 14,
+     "l": 233,
+     "q": "Decreasing lactate or improving cap refill"
+    },
+    {
+     "lec": 14,
+     "l": 235,
+     "q": "urine output : 시간당 0.5mL/kg 이상 (60kg면 시간당 30cc)"
+    },
+    {
+     "lec": 14,
+     "l": 237,
+     "q": "capillary refill time : 정상 2초 이하, 최소 3초 미만"
+    },
+    {
+     "lec": 14,
+     "l": 240,
+     "q": "65 이상 (70대 이상은 60~65도 무방)"
+    }
+   ]
+  },
+  {
+   "q": "V19",
+   "verdict": "맞음",
+   "ev": [
+    {
+     "lec": 14,
+     "l": 113,
+     "q": "IM을 몇 번 줘도 안 되면 → IV shooting + continuous infusion"
+    },
+    {
+     "lec": 14,
+     "l": 117,
+     "q": "H1 antihistamine은 두드러기·가려움 완화용"
+    },
+    {
+     "lec": 14,
+     "l": 118,
+     "q": "Glucocorticoid / steroid (methylprednisolone 125mg IV) : acute 증상 호전 효과는 없음"
+    },
+    {
+     "lec": 14,
+     "l": 122,
+     "q": "beta blocker를 먹어 epinephrine에 반응이 없으면 glucagon"
+    },
+    {
+     "lec": 14,
+     "l": 123,
+     "q": "beta blocker 복용자(어르신 등)는 beta 작용이 덜해 효과가 떨어짐"
+    },
+    {
+     "lec": 14,
+     "l": 124,
+     "q": "beta receptor를 거치지 않고 cyclic AMP를 증가시켜 심장 수축력 증가"
+    },
+    {
+     "l": 36,
+     "q": "Distributive(NASA) = 파이프가 넓어짐: afterload(SVR) 감소 25ま, 상대적 volume 부족 → preload도 감소"
+    }
+   ]
+  }
+ ],
+ "doubts": []
+}
