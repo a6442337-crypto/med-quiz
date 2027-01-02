@@ -1,6 +1,8 @@
 // 학번 + PIN 로그인 → 마이노트(오답·북마크·메모·풀이 기록·시험 기록)를 계정에 동기화
 // 서버: cloudflare/notes.js (홍렌AI와 같은 Worker). 로그인하지 않으면 지금처럼 이 브라우저에만 저장.
 // quiz.html의 LS.set이 MQS.dirty(키)를 불러 변경을 알려 준다.
+// 이어 풀기(풀던 문제·시험의 진행)는 마이노트와 따로 '<slug>run' 칸에 둔다. 합치는 규칙은 quiz.html의 RUNS.
+//   올리는 때: 나가기·제출·지우기 직후, 창이 가려질 때, 풀고 있는 동안은 30초에 한 번. 받는 때: 페이지를 열 때, 창으로 돌아왔을 때.
 (() => {
   const W = ((D.sync && D.sync.worker) || '').replace(/\/$/, '');
   const btn = document.getElementById('loginbtn');
@@ -64,10 +66,39 @@
     else next = loc;
     if (!same(next, loc)) write(next);
     if (!srv || !same(next, srv)) await push(); else jset(MK, { at: r.j.updated, dirty: false, t: Date.now() });
-    if (!same(next, loc)) location.reload();
+    const re = !same(next, loc);
+    if (re) location.reload();
     paint();
+    return re;
   }
+
+  /* 이어 풀기 진행 맞추기: 받아서 합치고, 달라졌으면 올린다 */
+  const RS = slug + 'run', R = () => window.RUNS;
+  let rt = null, rdue = 0, rdirty = false, rbusy = false, rbase = -1; // rbase: 마지막으로 본 계정 쪽 시각. 그사이 다른 기기가 올렸으면 서버가 409로 거절한다
+  async function runSync() {
+    clearTimeout(rt); rt = null;
+    if (!slug || !auth() || !R()) return;
+    if (rbusy) return plan(1500);
+    rbusy = true;
+    try {
+      const r = await api('/notes?slug=' + RS);
+      if (!r.ok) return;
+      rbase = r.j.updated || 0;
+      const need = R().merge(r.j.data), d = R().pack();
+      rdirty = false;
+      if (need) {
+        const q = await api('/notes', { method: 'PUT', body: JSON.stringify({ slug: RS, data: d, base: rbase }) }).catch(() => ({}));
+        if (!q.ok) { rdirty = true; if (q.status === 409) plan(1500); return; }
+        rbase = q.j.updated;
+      }
+      R().synced(d);
+    } catch { } finally { rbusy = false; }
+  }
+  const plan = ms => { const t = Date.now() + ms; if (rt && rdue <= t) return; clearTimeout(rt); rdue = t; rt = setTimeout(runSync, ms); };
+  const start = async first => { if (!await pull(first)) await runSync(); };
+
   window.MQS = {
+    run(now) { if (!slug || !auth()) return; rdirty = true; plan(now ? 800 : 30000); },
     // 마이노트 모아보기(note.html)용: 로그인 여부, 과목별 서버 기록, 합치기
     authed: () => !!auth(),
     merge,
@@ -80,11 +111,22 @@
   };
   // 창을 닫거나 다른 앱으로 갈 때 밀린 변경을 보낸다
   const flush = () => {
+    if (slug && auth() && rdirty && !rbusy && rbase >= 0 && R()) {
+      const d = R().pack(), body = JSON.stringify({ slug: RS, data: d, base: rbase });
+      rdirty = false;
+      // keepalive 요청은 64KB까지만 보낼 수 있다
+      try { fetch(W + '/notes', { method: 'PUT', keepalive: new Blob([body]).size < 6e4, headers: { 'content-type': 'application/json', authorization: 'Bearer ' + auth().token }, body }).then(async r => { if (r.ok) { rbase = (await r.json()).updated; R().synced(d); } else rdirty = true; }).catch(() => { rdirty = true; }); } catch { }
+    }
     if (!slug || !auth() || !meta().dirty) return;
-    try { fetch(W + '/notes', { method: 'PUT', keepalive: true, headers: { 'content-type': 'application/json', authorization: 'Bearer ' + auth().token }, body: JSON.stringify({ slug, data: read() }) }); } catch { }
+    try { fetch(W + '/notes', { method: 'PUT', keepalive: true, headers: { 'content-type': 'application/json', authorization: 'Bearer ' + auth().token }, body: JSON.stringify({ slug, data: read() }) }).catch(() => { }); } catch { }
   };
   addEventListener('pagehide', flush);
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
+  // 창으로 돌아오면 그사이 다른 기기에서 푼 것을 먼저 받는다(옛 기록으로 계정을 덮어쓰지 않게)
+  let hid = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { hid = Date.now(); flush(); }
+    else if (hid && Date.now() - hid > 1e4) { hid = 0; if (auth()) runSync().then(() => pull(false)); }
+  });
 
   function paint(err) {
     const a = auth();
@@ -117,18 +159,20 @@
     if (a) {
       const t = meta().t;
       m.innerHTML = `<div class="acbox"><h3>내 계정</h3><div class="who">${esc(a.label)}</div>
-<p>오답노트·북마크·메모·풀이 기록이 이 계정에 저장돼 다른 기기에서도 이어서 볼 수 있어요.${t ? `<br>마지막 동기화 ${new Date(t).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
+<p>오답노트·북마크·메모·풀이 기록과 풀던 문제·시험이 이 계정에 저장돼 다른 기기에서도 이어서 볼 수 있어요.${t ? `<br>마지막 동기화 ${new Date(t).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
 <div class="acrow"><button type="button" class="sync">지금 동기화</button><button type="button" class="out">로그아웃</button></div>
 <div class="err"></div><p style="margin-top:10px">PIN을 잊으면 제작자 권홍록에게 알려 주세요.</p></div>`;
-      m.querySelector('.sync').onclick = async () => { await pull(false); await push(); modal(); };
+      m.querySelector('.sync').onclick = async () => { if (await pull(false)) return; await push(); await runSync(); modal(); };
       m.querySelector('.out').onclick = async () => {
         if (meta().dirty) await push();
+        if (rdirty) await runSync();
+        if (R()) R().forget();
         try { await api('/logout', { method: 'POST' }); } catch { }
         jset(AK, null); m.hidden = true; paint();
       };
     } else {
       m.innerHTML = `<form class="acbox"><h3>로그인</h3>
-<p>학번과 PIN으로 로그인하면 오답노트·북마크·메모·풀이 기록이 기기 사이에 동기화돼요. 처음이면 사용할 PIN(숫자 4~8자리)을 정하면 계정이 만들어져요.</p>
+<p>학번과 PIN으로 로그인하면 오답노트·북마크·메모·풀이 기록과 풀던 문제·시험이 기기 사이에 동기화돼요. 처음이면 사용할 PIN(숫자 4~8자리)을 정하면 계정이 만들어져요.</p>
 <label for="ac-sid">학번</label><input id="ac-sid" inputmode="numeric" autocomplete="username" maxlength="12" placeholder="예) 20224165" required>
 <label for="ac-pin">PIN</label><input id="ac-pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="숫자 4~8자리" required>
 <div class="new" hidden><label for="ac-pin2">PIN 확인</label><input id="ac-pin2" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8" placeholder="PIN을 한 번 더"></div>
@@ -156,7 +200,8 @@
         if (!r.ok) { err.textContent = r.j.error || '로그인하지 못했어요.'; return; }
         jset(AK, { token: r.j.token, label: sid });
         m.hidden = true; paint();
-        await pull(true);
+        if (R()) R().forget();
+        await start(true);
       };
     }
     m.hidden = false;
@@ -164,5 +209,5 @@
   }
   btn.onclick = modal;
   paint();
-  pull(false);
+  start(false);
 })();

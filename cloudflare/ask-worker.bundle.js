@@ -98,7 +98,8 @@ async function search(get, q, { k = 6, lecs = [], span = 0, extra = '' } = {}) {
 // 마이노트 계정 동기화 (학번 + PIN) — Cloudflare D1 (바인딩 이름 DB)
 //   POST /auth   {sid, pin, create?}  → {token, created} | 404 {need_create} | 401
 //   GET  /notes?slug=…                → {data, updated}        (Authorization: Bearer <token>)
-//   PUT  /notes  {slug, data}         → {updated}
+//   PUT  /notes  {slug, data, base?}  → {updated} | 409 (base = 마지막으로 본 updated. 그사이 다른 기기가 올렸으면 쓰지 않음)
+//        slug가 '<과목>run'이면 이어 풀기 진행(src/quiz.html의 RUNS) — 이용 통계에는 넣지 않는다
 //   POST /logout                      → {ok}
 //   POST /pin    {pin, newPin}        → {ok}
 //   POST /admin/reset {h}             → 제작자용 PIN 초기화(같은 STATS_KEY). 기록은 남기고 PIN·로그인만 지움
@@ -118,6 +119,7 @@ const SCHEMA = [
 let ready = false;
 const TTL = 180 * 864e5;            // 로그인 유지 180일
 const MAX = 400 * 1024;             // 과목 하나 기록 최대 400KB
+const isRun = slug => slug.length > 3 && slug.endsWith('run');  // 이어 풀기 진행 칸
 const enc = new TextEncoder();
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async s => hex(await crypto.subtle.digest('SHA-256', enc.encode(s)));
@@ -193,7 +195,7 @@ async function stats(req, env, out) {
   const bad = await ownerCheck(req, env, out); if (bad) return bad;
   const db = env.DB;
   // 예전 기록(요약 표가 생기기 전 동기화분)을 조금씩 채운다 — 무료 플랜 CPU 한도 때문에 한 번에 8개
-  const todo = (await db.prepare('SELECT n.sid, n.slug, n.data, n.updated FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL LIMIT 8').all()).results;
+  const todo = (await db.prepare("SELECT n.sid, n.slug, n.data, n.updated FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL AND n.slug NOT LIKE '%run' LIMIT 8").all()).results;
   if (todo.length) await db.batch(todo.map(r => { let d = {}; try { d = JSON.parse(r.data); } catch {} return putSum(db, r.sid, r.slug, d, r.updated); }));
   const now = Date.now(), t = d => now - d * 864e5, day = d => kday(t(d));
   const act = d => db.prepare('SELECT COUNT(*) n FROM (SELECT sid FROM sessions WHERE last >= ?1 UNION SELECT sid FROM notes WHERE updated >= ?1 UNION SELECT sid FROM daily WHERE day >= ?2)').bind(t(d), day(d - 1));
@@ -209,7 +211,7 @@ async function stats(req, env, out) {
     db.prepare('SELECT SUM(solved) s, COUNT(*) subj FROM nsum GROUP BY sid'),
     db.prepare('SELECT kind, slug, SUM(n) total, SUM(CASE WHEN day >= ? THEN n ELSE 0 END) d7 FROM events GROUP BY kind, slug').bind(day(6)),
     db.prepare('SELECT day, kind, SUM(n) n FROM events WHERE day >= ? GROUP BY day, kind').bind(day(29)),
-    db.prepare('SELECT COUNT(*) n FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL'),
+    db.prepare("SELECT COUNT(*) n FROM notes n LEFT JOIN nsum s ON s.sid = n.sid AND s.slug = n.slug WHERE s.sid IS NULL AND n.slug NOT LIKE '%run'"),
     // 계정 리스트(가입 순). 해시는 내보내지 않고 순번만 붙인다
     db.prepare(`SELECT u.sid h, (u.pin = '') reset, u.created, (SELECT MAX(last) FROM sessions s WHERE s.sid = u.sid) last, (SELECT MAX(day) FROM daily d WHERE d.sid = u.sid) lday,
       (SELECT COUNT(*) FROM daily d WHERE d.sid = u.sid AND d.day >= ?) d30, (SELECT MAX(updated) FROM notes n WHERE n.sid = u.sid) nupd,
@@ -315,6 +317,11 @@ async function notes(req, env, out) {
     const s = JSON.stringify(b.data);
     if (s.length > MAX) return out({ error: '기록이 너무 커요.' }, 413);
     const now = Date.now();
+    if (isRun(slug)) {
+      const base = Number.isFinite(b.base) ? b.base : Number.MAX_SAFE_INTEGER, t = Number.isFinite(b.base) ? Math.max(now, b.base + 1) : now;
+      const w = await env.DB.prepare('INSERT INTO notes (sid, slug, data, updated) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(sid, slug) DO UPDATE SET data = excluded.data, updated = excluded.updated WHERE notes.updated <= ?5').bind(me.sid, slug, s, t, base).run();
+      return w.meta && w.meta.changes === 0 ? out({ error: '다른 기기에서 먼저 저장했어요.' }, 409) : out({ updated: t });
+    }
     await env.DB.batch([
       env.DB.prepare('INSERT INTO notes (sid, slug, data, updated) VALUES (?, ?, ?, ?) ON CONFLICT(sid, slug) DO UPDATE SET data = excluded.data, updated = excluded.updated').bind(me.sid, slug, s, now),
       putSum(env.DB, me.sid, slug, b.data, now),
