@@ -16,6 +16,8 @@ meta.json에 {"mock": {"total": 92, "per_hour": 2}} 이 있으면 build.py가 �
   repeat 파트는 0(변형 문항을 넣지 않음). 쌍이 없으면 minor 0.5 · major 0.8.
 - 예상 문제: meta.mock.pred = {"교수": 문항 수}가 있으면 그 수만큼 예상 문제(pred)를 먼저 뽑고 나머지를 변형·기출로 채운다.
   설정이 없으면 예상 문제는 변형 문항과 함께 뽑힌다(전과 같음).
+- 올해 수업이 없는 교수님: meta.mock.add = {"교수": 문항 수}가 있으면 그 수만큼 먼저 떼어 놓고 나머지를 수업 시간으로 나눈다.
+  total은 그대로다(임상표현2 최석 교수님 2문항, 사용자 결정 2027-01-02).
 """
 import collections, json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -84,17 +86,28 @@ def plan(slug, meta, qs):
     if missing:
         raise SystemExit(f'{slug} 모의시험: 시간표 교수 {missing}가 meta.ch에 없습니다')
     profs = [p for p in by_prof if hours.get(p, {}).get('hours')]
+    # 올해 시간표에 없는 교수님도 정해 준 문항 수만큼 낸다(meta.mock.add, 임상표현2 2027-01-02).
+    # 시간표에 그 교수님 수업이 다시 생기면 add는 쓰지 않고 수업 시간으로 나눈다.
+    add = {p: int(k) for p, k in cfgm.get('add', {}).items() if p not in profs}
+    bad = [p for p in add if p not in by_prof]
+    if bad:
+        raise SystemExit(f'{slug} 모의시험: add 교수 {bad}가 meta.ch에 없습니다')
+    share = total - sum(add.values())
     H = sum(hours[p]['hours'] for p in profs)
     if not H:
         raise SystemExit(f'{slug} 모의시험: 시간표에서 강의 시간을 찾지 못했습니다')
     # 문항 수: 기본 시간당 ph, total에 맞게 비례 배분(최대 나머지)
-    raw = {p: total * hours[p]['hours'] / H for p in profs}
+    raw = {p: share * hours[p]['hours'] / H for p in profs}
     n = {p: int(raw[p]) for p in profs}
-    left = total - sum(n.values())
+    left = share - sum(n.values())
     order = sorted(profs, key=lambda p: (-(raw[p] - n[p]), -hours[p]['hours'], profs.index(p)))
     extra = set(order[:left])
     for p in extra:
         n[p] += 1
+    if add:
+        n.update(add)
+        hours.update({p: {'hours': 0, 'lectures': ['올해 강의 없음']} for p in add})
+        profs = [p for p in by_prof if p in n]
     # 주관식 비율: 주관식이 출제된 해만
     past = [x for x in qs if not x.get('v')]
     s_years = {y for x in past if x.get('t') == 's' for y in x.get('y', [])}
