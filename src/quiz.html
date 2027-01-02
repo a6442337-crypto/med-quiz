@@ -593,7 +593,7 @@ function mockPanelFixed(P,sv,nm,ns){const f1=v=>Math.round(v*10)/10;
  ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${f1(r.pts)}점</td><td><b>${r.n}</b></td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td></tr>`).join('')}</table></div>
  <div class="small">${P.profs.filter(r=>r.how).map(r=>`${esc(r.prof)}: ${esc(r.how)}`).join(' · ')}</div>
  <div class="small">변형 %는 목표치입니다. 그 교수님의 변형·예상 문항이 모자라면 기출로 채웁니다.</div></details>
- <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
+ <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn pri" id="mockre">이어 풀기</button>`:''}<button class="btn ${sv?'':'pri'}" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
 function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',null);
  const nm=P.profs.reduce((s,r)=>s+r.nm,0),ns=P.profs.reduce((s,r)=>s+r.ns,0);
  if(P.fixed)return mockPanelFixed(P,sv,nm,ns);
@@ -602,7 +602,7 @@ function mockPanel(){const P=D.mock;if(!P)return'';const sv=LS.get('mock_run',nu
  <details><summary>교수님별 구성 보기 (객관식 ${nm} · 주관식 ${ns})</summary><div class="ptw"><table class="pt"><tr><th>교수님 (강의)</th><th>수업</th><th>문항</th><th>객관식</th><th>주관식</th><th>변형</th>${pv?'<th>예상</th>':''}</tr>
  ${P.profs.map(r=>`<tr><td>${esc(r.prof)} <span class="small">(${r.lectures.map(n=>String(n).padStart(2,'0')).join('·')})</span></td><td>${r.hours}시간</td><td><b>${r.n}</b>${r.extra?'<span class="small">(+1)</span>':''}</td><td>${r.nm}</td><td>${r.ns}</td><td><span class="md ${isVary(r.mode)?'vary':''}">${MODEL[r.mode]||r.mode}</span>${TAGH(tagOf(r.prof))} ${Math.round(r.vshare*100)}%</td>${pv?`<td>${r.npred||0}</td>`:''}</tr>`).join('')}</table></div>
  <div class="small">${pv?'예상 문제는 올해 강의 내용으로 새로 만든 문항으로, 적힌 수만큼 먼저 섞습니다. ':''}변형 %는 목표치입니다. 그 교수님의 변형 문항이 모자라면 기출로 채웁니다(특히 객관식 변형은 아직 적습니다). 시간표: ${esc(P.timetable||'')}</div></details>
- <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn" id="mockre">이어 풀기</button>`:''}<button class="btn pri" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
+ <div class="row" style="margin-top:14px;justify-content:flex-end">${sv?`<span class="small">진행 중: ${Object.keys(sv.ans||{}).length}/${sv.ids.length}문항 답함</span><button class="btn pri" id="mockre">이어 풀기</button>`:''}<button class="btn ${sv?'':'pri'}" id="mock">${sv?'새로 시작':'모의시험 시작'}</button></div></div>`}
 function wireMock(){if(!D.mock)return;$('#mock').onclick=()=>{const sv=LS.get('mock_run',null);if(sv&&Object.keys(sv.ans||{}).length&&!confirm('진행 중인 모의시험을 지우고 새로 시작할까요?'))return;mockStart()};
  const r=$('#mockre');if(r)r.onclick=resumeMock}
 function examView(){const hs=LS.get('exam_hist',[]);const sv=D.mock&&LS.get('mock_run',null);
