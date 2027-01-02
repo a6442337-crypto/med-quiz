@@ -14,6 +14,7 @@ import ask_index
 import concepts as cpt
 import style as ptag
 import lecture_status
+import lecnum
 
 GEN_STUB = '/* 이 과목은 자동 생성 문항이 없습니다 */'
 
@@ -238,7 +239,8 @@ def build_subject(slug):
     ask = {'worker': jload('config/ask.json', {}).get('worker', ''), 'n': na, 'v': ask_ver()} if na else None
     # 재시 일정은 시간표에서만 온다(state/timetable.json subjects.<slug>.retake) → 과목 페이지는 시간표 PR에서 함께 바뀐다
     retake = (jload('state/timetable.json', {}).get('subjects', {}).get(slug) or {}).get('retake')
-    data = json.dumps({'meta': {**{k: v for k, v in meta.items() if k != 'notes'}, **({'retake': retake} if retake else {})}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': sver, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
+    lecs = lecnum.apply(slug, qs)  # 문항마다 학습부 번호 L(페이지에만 들어감), 번호·강의명 목록은 meta.lecs
+    data = json.dumps({'meta': {**{k: v for k, v in meta.items() if k != 'notes'}, **({'retake': retake} if retake else {}), 'lecs': lecs}, 'q': qs, 'trends': trends, 'mock': mock, 'ask': ask, 'summary': sver, 'concepts': cver, 'sync': {'worker': jload('config/ask.json', {}).get('worker', '')}},
                       ensure_ascii=False).replace('</', '<\\/')
     page = ((R / 'src/quiz.html').read_text()
             .replace('__NAME__', html.escape(meta['name'])).replace('__SUB__', sub).replace('__PDF__', pdf_link).replace('__FOOT__', foot_html(past))
