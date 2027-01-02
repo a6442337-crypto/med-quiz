@@ -11,6 +11,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
  const walk=a=>{for(const r of a){if(r.cssRules&&!r.selectorText)walk(r.cssRules);if(r.selectorText)for(const x of r.selectorText.split(',')){const m=x.trim().match(/^\.([\w-]+)$/);if(m)solo.add(m[1])}}};walk(rs)}
  const bad=new Set();for(const el of document.querySelectorAll('[class]')){const c=[...el.classList].filter(x=>solo.has(x));if(c.length>1&&!ok.includes(c.join(' ')))bad.add(el.tagName.toLowerCase()+'.'+[...el.classList].join('.'))}return [...bad]},[...CLS_OK]);
 (async()=>{const port=srv.address().port;const b=await chromium.launch();const pg=await b.newPage();const errs=[];
+ /* 주소로 새로 열 때는 이 탭에서 풀던 문제 표시(sessionStorage)를 지워 설정 화면부터 시작한다. 새로고침(pg.reload)은 풀던 문제로 돌아가는 것이 정상 */
+ {const g=pg.goto.bind(pg);pg.goto=async(u,o)=>{await pg.evaluate(()=>{try{sessionStorage.clear()}catch(e){}}).catch(()=>{});return g(u,o)}}
  /* 방문 통계(GoatCounter)는 외부 스크립트라 검사에서는 빈 응답으로 대신한다 */
  await pg.route(/gc\.zgo\.at|goatcounter\.com/,r=>r.fulfill({status:200,contentType:'text/javascript',body:''}));
  pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|favicon|404/.test(m.text()))errs.push(m.text())});
@@ -53,6 +55,10 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
   /* 다른 탭에 다녀와도 풀던 문제 유지 */
   {const before=await pg.$eval('.sbar .pg b',e=>e.textContent);await pg.click('[data-v="trend"]').catch(()=>{});await pg.click('[data-v="note"]');const bar=await pg.$('.backq');await pg.click('[data-v="study"]');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);
    console.log(s,'탭 이동 후 이어 풀기',bar&&after===before?'OK':'실패');if(!(bar&&after===before))errs.push(s+' 탭 이동 후 문제 유지 실패')}
+  /* 새로고침해도 풀던 문제로, 중단하고 나가면 설정 화면의 이어 풀기로, 안 푼 문제만·학습부 번호 */
+  {const S=()=>pg.evaluate(()=>run?JSON.stringify([run.i,run.q.map(x=>x.id),run.ans]):'');const a=await S();await pg.reload();await pg.waitForSelector('#home');const b=await S();
+   await pg.click('#home');const row=await pg.$('#rsm [data-rs]');const f=await pg.evaluate(()=>pool(true).every(x=>!H(x)[0])&&pool(false).length-pool(true).length===pool(false).filter(x=>H(x)[0]).length&&LECS.every(l=>D.q.some(x=>lecOf(x).includes(l.n))));
+   if(row)await row.click();const c=await S();const ok=a&&b===a&&c===a&&f;console.log(s,'새로고침·중단 뒤 이어 풀기',ok?'OK':'실패');if(!ok)errs.push(s+' 새로고침·중단 뒤 이어 풀기 실패')}
   if(await pg.$('#smgo')){const before=await pg.$eval('.sbar .pg b',e=>e.textContent);
    const ord=await pg.$eval('#smgo',e=>e.nextElementSibling&&e.nextElementSibling.id);if(ord!=='aiexp'&&await pg.$('#aiexp'))errs.push(s+' 요약자료 버튼이 AI 해설 바로 왼쪽이 아님');
    const pf=await pg.evaluate(()=>PROF[run.q[run.i].ch]);await pg.click('#smgo');await pg.waitForSelector('#smv details');const op=await pg.$$eval('#smv details[open]',x=>x.length);
@@ -88,6 +94,8 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
    await pg.evaluate(()=>{run=null;render()})}
   /* 셀프 시험: 시험 모드 켜기 → 시작 → 제출 → 결과 */
   await pg.click('#exsw');await pg.click('[data-n="10"]');await pg.click('#start');const et=await pg.$('.etop');if(await pg.$('.ex'))errs.push(s+' 셀프 시험 중 해설 노출');if(await pg.$('#cpt'))errs.push(s+' 셀프 시험 중 관련 개념 노출');
+  if(await pg.$('.opt')){await pg.click('.opt >> nth=0');const S=()=>pg.evaluate(()=>run&&run.exam?JSON.stringify([run.q.map(x=>x.id),run.ans]):'');const a=await S();await pg.reload();await pg.waitForSelector('.etop');const b=await S();await pg.click('#home');const row=await pg.$('#rsm [data-rs]');if(row)await row.click();const c=await S();
+   const ok=a&&b===a&&c===a;console.log(s,'셀프 시험 이어 풀기',ok?'OK':'실패');if(!ok)errs.push(s+' 셀프 시험 이어 풀기 실패')}
   await pg.click('#sub');await pg.click('#cfok');const ssc=await pg.$('.mock .score');console.log(s,'셀프 시험',et&&ssc?'OK':'실패');if(!(et&&ssc))errs.push(s+' 셀프 시험 실패');
   await pg.click('#home');await pg.click('[data-v="exam"]');
   if(await pg.$('#mock')){/* 모의시험: 계획대로 뽑히는지(20회) → 시작 → 답 고르기 → 마지막 문항에서 제출 → 결과·해설 */
