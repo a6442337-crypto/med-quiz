@@ -491,7 +491,7 @@ const cfgOf=()=>({...st,chs:[...st.chs],yrs:[...st.yrs],lecs:[...st.lecs]});
 function setCfg(c){const keep=(a,all)=>{const s=new Set((a||[]).filter(v=>all.includes(v)));return s.size?s:new Set(all)};
  Object.assign(st,c,{chs:keep(c.chs,M.ch.map(c=>c.id)),yrs:keep(c.yrs,YEARS),lecs:new Set((c.lecs||[]).filter(n=>n===''||LECS.some(l=>l.n===n)))})}
 function packRun(r){const dq={};for(const x of r.q)if(byId[x.id]!==x)dq[x.id]=x;
- return {sid:r.sid,title:r.title,lb:r.lb,ids:r.q.map(x=>x.id),cur:(r.q[r.i]||{}).id,i:r.i,ans:r.ans,sel:r.sel,strk:r.strk,perm:r.perm,flags:r.flags,dr:r.dr,exam:r.exam,self:r.self,mock:r.mock,fin:r.fin,lim:r.lim,t0:r.t0,t1:r.t1,
+ return {sid:r.sid,title:r.title,lb:r.lb,ids:r.q.map(x=>x.id),cur:(r.q[r.i]||{}).id,i:r.i,ans:r.ans,sel:r.sel,strk:r.strk,perm:r.perm,flags:r.flags,dr:r.dr,exam:r.exam,self:r.self,mock:r.mock,fin:r.fin,kp:r.kp,lim:r.lim,t0:r.t0,t1:r.t1,
   el:r.exam?Date.now()-r.t0:undefined,cfg:r.cfg,dq:Object.keys(dq).length?dq:undefined,back:r.back?packRun(r.back):undefined}}
 /* 저장한 뒤 사이트의 문항이 바뀌었으면(삭제·선지 수·형식) 그 문항의 답만 버리고 나머지는 살린다 */
 const okAns=(x,a)=>isS(x)?!!a&&typeof a==='object'&&!Array.isArray(a):Array.isArray(a)?isM(x)&&a.every(i=>i<x.o.length):typeof a==='number'&&(a===-1||!isM(x)&&a<x.o.length);
@@ -504,9 +504,9 @@ function openRun(e){const q=e.ids.map(id=>byId[id]||(e.dq||{})[id]).filter(Boole
  if(r.exam)r.t0=Date.now()-(el||0);if(back){const b=openRun(back);if(b)r.back=b}return r}
 const nAns=e=>e.ids.filter(id=>e.exam&&e.ans[id]&&e.ans[id].txt!==undefined?e.ans[id].txt.trim():e.ans[id]!==undefined).length;
 const leftOf=e=>e.ids.length-nAns(e);
-/* 이어 풀 것이 남았는지: 답을 하나라도 했거나 고른 것 + 아직 안 푼 문항(시험은 제출 전이면 언제나) */
+/* 이어 풀 것이 남았는지: 손댄 것(「나가기」를 눌렀거나(kp) 답·넘기기를 한 것) + 아직 안 푼 문항(시험은 제출 전이면 언제나) */
 const top1=e=>{while(e.back&&!leftOf(e))e=e.back;return e};
-const canResume=e=>{e=top1(e);return !e.fin&&(e.exam||leftOf(e)>0)&&(nAns(e)>0||Object.keys(e.sel||{}).length>0||Object.values(e.dr||{}).some(t=>t.trim())||Object.values(e.flags||{}).some(Boolean)||!!e.back)};
+const canResume=e=>{e=top1(e);return !e.fin&&(e.exam||leftOf(e)>0)&&(e.kp||e.i>0||nAns(e)>0||Object.keys(e.sel||{}).length>0||Object.values(e.dr||{}).some(t=>t.trim())||Object.values(e.flags||{}).some(Boolean)||!!e.back)};
 /* 바뀐 것이 없으면 at을 그대로 둔다. 시험은 나갈 때(hide) 지난 시간도 바뀐 것으로 본다 */
 let lastS={};
 function stamp(e,p,hide){const g=sig(e),q=p?{at:p.at,g:sig(p),ela:p.ela}:lastS.sid===e.sid?lastS:null;
@@ -588,7 +588,7 @@ function summaryView(){if(!D.summary){view='study';return render()}app.innerHTML
 /* 홍렌AI 탭: 큰 화면 대화 (assets/ask.js의 page) */
 function aiView(){if(!D.ask){view='study';return render()}app.innerHTML='<section id="aipage" aria-label="홍렌AI"><div class="small" style="padding:20px">불러오는 중…</div></section>';import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>{const el=$('#aipage');if(el)m.page(D,el)}).catch(e=>{app.innerHTML='<p class="small">불러오기 실패: '+esc(e.message)+'</p>'})}
 /* 나가기(나중에 이어 풀기) · 처음으로 */
-function home(){if(run){saveRun(true);if(!run.mock||!run.exam)sweep();runPush(true)}run=null;paused=null;act.set(null);render()}
+function home(){if(run){if(!run.fin)run.kp=true;saveRun(true);if(!run.mock||!run.exam)sweep();runPush(true)}run=null;paused=null;act.set(null);render()}
 /* 중단하기: 아예 끝낸다 — 이어 풀기 목록·다른 기기에서도 사라진다. 시험은 채점하지 않는다. 변형·같은 개념 문제였으면 그것만 끝내고 원래 문제로 */
 function quit(){if(!run)return;const n=Object.keys(run.ans).length;
  if(run.back&&!run.exam){if(!n||confirm('이 문제들을 그만 풀고 원래 풀던 문제로 돌아갈까요? 푼 기록과 오답노트는 그대로 남아요.'))goBack();return}
