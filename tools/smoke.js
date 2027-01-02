@@ -55,10 +55,10 @@ const clsClash=pg=>pg.evaluate(ok=>{const solo=new Set();for(const sh of documen
   /* 다른 탭에 다녀와도 풀던 문제 유지 */
   {const before=await pg.$eval('.sbar .pg b',e=>e.textContent);await pg.click('[data-v="trend"]').catch(()=>{});await pg.click('[data-v="note"]');const bar=await pg.$('.backq');await pg.click('[data-v="study"]');const after=await pg.$eval('.sbar .pg b',e=>e.textContent).catch(()=>null);
    console.log(s,'탭 이동 후 이어 풀기',bar&&after===before?'OK':'실패');if(!(bar&&after===before))errs.push(s+' 탭 이동 후 문제 유지 실패')}
-  /* 새로고침해도 풀던 문제로, 중단하고 나가면 설정 화면의 이어 풀기로, 안 푼 문제만·학습부 번호 */
+  /* 새로고침해도 풀던 문제로, 나가면 설정 화면의 이어 풀기로, 안 푼 문제만·학습부 번호 */
   {const S=()=>pg.evaluate(()=>run?JSON.stringify([run.i,run.q.map(x=>x.id),run.ans]):'');const a=await S();await pg.reload();await pg.waitForSelector('#home');const b=await S();
    await pg.click('#home');const row=await pg.$('#rsm [data-rs]');const f=await pg.evaluate(()=>pool(true).every(x=>!H(x)[0])&&pool(false).length-pool(true).length===pool(false).filter(x=>H(x)[0]).length&&LECS.every(l=>D.q.some(x=>lecOf(x).includes(l.n))));
-   if(row)await row.click();const c=await S();const ok=a&&b===a&&c===a&&f;console.log(s,'새로고침·중단 뒤 이어 풀기',ok?'OK':'실패');if(!ok)errs.push(s+' 새로고침·중단 뒤 이어 풀기 실패')}
+   if(row)await row.click();const c=await S();const ok=a&&b===a&&c===a&&f;console.log(s,'새로고침·나가기 뒤 이어 풀기',ok?'OK':'실패');if(!ok)errs.push(s+' 새로고침·나가기 뒤 이어 풀기 실패')}
   if(await pg.$('#smgo')){const before=await pg.$eval('.sbar .pg b',e=>e.textContent);
    const ord=await pg.$eval('#smgo',e=>e.nextElementSibling&&e.nextElementSibling.id);if(ord!=='aiexp'&&await pg.$('#aiexp'))errs.push(s+' 요약자료 버튼이 AI 해설 바로 왼쪽이 아님');
    const pf=await pg.evaluate(()=>PROF[run.q[run.i].ch]);await pg.click('#smgo');await pg.waitForSelector('#smv details');const op=await pg.$$eval('#smv details[open]',x=>x.length);

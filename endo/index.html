@@ -471,7 +471,7 @@ function setTabs(){document.querySelectorAll('.tabs [data-v]').forEach(a=>a.clas
 /* ── 이어 풀기: 풀던 상태를 이 기기(localStorage <slug>_runs)에 저장하고, 로그인했으면 다른 기기에서도 이어 풀게 계정에 맞춘다(사용자 요청 2027-01-02) ──
    항목 하나 = startRun 한 번(sid). 변형·같은 개념 문제로 들어가면(back) 같은 sid 안에 원래 문제까지 함께 담는다. 최근 RMAX개만 남긴다.
    실전 모의시험의 진행은 예전 키(mock_run)를 그대로 쓰고, 제출한 시험(fin)은 새로고침해도 결과를 다시 볼 수 있게만 담아 둔다(목록에는 안 나옴).
-   시험 시계는 푼 시간(el)을 저장해서 중단하거나 창이 닫힌 동안에는 가지 않는다. 자동 생성 문항은 문제은행에 없어 내용(dq)도 함께 담는다.
+   시험 시계는 푼 시간(el)을 저장해서 나가거나 창이 닫힌 동안에는 가지 않는다(「나가기」 = 남겨 두기, 「중단하기」 = 이 기록을 지우고 끝내기). 자동 생성 문항은 문제은행에 없어 내용(dq)도 함께 담는다.
    sessionStorage <slug>_active: 이 탭에서 지금 풀고 있는 것 → 새로고침되면(다른 앱에 다녀와 탭이 버려진 경우 포함) 바로 그 문제로 돌아간다
    계정: src/sync.js가 RUNS.pack()을 과목과 따로 '<slug>run' 칸에 올리고, 받은 것은 RUNS.merge()로 합친다(마이노트 기록과 섞이지 않는다).
    at = 마지막으로 내용이 바뀐 때(다시 저장만 하면 그대로) → 기기 사이에서는 at이 새것이 이긴다. runs_syn = 마지막으로 맞춘 at: 양쪽이 따로 바뀌었으면 답을 합친다.
@@ -558,7 +558,7 @@ function resumeMock(){const sv=mockGet();if(!sv||!D.mock)return render();
  if(sv.el!=null)run.t0=Date.now()-sv.el;for(const k of['ids','el','at','ela'])delete run[k];if(run.i>=run.q.length)run.i=0;examShow();top0()}
 const newSid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function resumeBox(f){const a=runsGet().filter(e=>canResume(e)&&(!f||f(e)));if(!a.length)return'';
- return `<section class="sec" id="rsm"><div class="sh"><h2>이어 풀기</h2><span class="small">· 중단한 문제 · ${authed()?'내 계정에 저장 · 다른 기기에서도 이어 풀 수 있어요':'이 기기에만 저장 · 로그인하면 다른 기기에서도 이어 풀 수 있어요'}</span></div><div class="box">${a.map(e=>{const t=top1(e);
+ return `<section class="sec" id="rsm"><div class="sh"><h2>이어 풀기</h2><span class="small">· 풀다가 나간 문제 · ${authed()?'내 계정에 저장 · 다른 기기에서도 이어 풀 수 있어요':'이 기기에만 저장 · 로그인하면 다른 기기에서도 이어 풀 수 있어요'}</span></div><div class="box">${a.map(e=>{const t=top1(e);
   return `<div class="rsr"><div><b>${esc(t.title||(t.lb||M.name)+(t.exam?' 셀프 시험':' 문제 풀기'))}</b><span class="small">${t.exam?'시험 모드':'학습 모드'} · ${t.ids.length}문항 중 ${nAns(t)}문항 ${t.exam?'답함':'풂'} · ${new Date(e.at).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit'})}</span></div><button class="btn pri" data-rs="${esc(e.sid)}">이어 풀기</button><button class="ib nb" data-rx="${esc(e.sid)}" aria-label="이 진행 기록 지우기" title="지우기">${IC.x}</button></div>`}).join('')}</div></section>`}
 function wireResume(){app.querySelectorAll('[data-rs]').forEach(b=>b.onclick=()=>{const e=runsGet().find(r=>r.sid===b.dataset.rs);e?resumeRun(e):render()});
  app.querySelectorAll('[data-rx]').forEach(b=>b.onclick=()=>{if(!confirm('이 진행 기록을 지울까요? 푼 기록과 마이노트는 그대로 남아요.'))return;bury([b.dataset.rx]);runsSet(runsGet().filter(r=>r.sid!==b.dataset.rx));runPush(true);render()})}
@@ -587,8 +587,14 @@ function summaryView(){if(!D.summary){view='study';return render()}app.innerHTML
    const p=window.__smOpen;window.__smOpen=null;if(p){const d=[...el.querySelectorAll('details')].find(d=>d.querySelector('summary').textContent.trim().startsWith(p));if(d){d.open=true;d.scrollIntoView({block:'start'})}}}).catch(e=>{const el=$('#smv');if(el)el.innerHTML='<p class="small">요약자료를 불러오지 못했어요: '+esc(e.message)+'</p>'})}
 /* 홍렌AI 탭: 큰 화면 대화 (assets/ask.js의 page) */
 function aiView(){if(!D.ask){view='study';return render()}app.innerHTML='<section id="aipage" aria-label="홍렌AI"><div class="small" style="padding:20px">불러오는 중…</div></section>';import('../assets/ask.js?v='+(D.ask.v||'')).then(m=>{const el=$('#aipage');if(el)m.page(D,el)}).catch(e=>{app.innerHTML='<p class="small">불러오기 실패: '+esc(e.message)+'</p>'})}
-/* 중단하고 나가기 · 처음으로 */
+/* 나가기(나중에 이어 풀기) · 처음으로 */
 function home(){if(run){saveRun(true);if(!run.mock||!run.exam)sweep();runPush(true)}run=null;paused=null;act.set(null);render()}
+/* 중단하기: 아예 끝낸다 — 이어 풀기 목록·다른 기기에서도 사라진다. 시험은 채점하지 않는다. 변형·같은 개념 문제였으면 그것만 끝내고 원래 문제로 */
+function quit(){if(!run)return;const n=Object.keys(run.ans).length;
+ if(run.back&&!run.exam){if(!n||confirm('이 문제들을 그만 풀고 원래 풀던 문제로 돌아갈까요? 푼 기록과 오답노트는 그대로 남아요.'))goBack();return}
+ if(n&&!confirm(run.exam?'시험을 중단할까요? 지금까지 고른 답은 채점하지 않고 지워지고, 이어서 풀 수 없어요. 잠깐 나갈 때는 「나가기」를 눌러 주세요.':'문제 풀기를 중단할까요? 남은 문제는 이어서 풀 수 없어요. 푼 기록과 오답노트는 그대로 남아요. 잠깐 나갈 때는 「나가기」를 눌러 주세요.'))return;
+ const sid=run.sid,m=run.exam&&run.mock;run=null;paused=null;act.set(null);if(m)mockDrop(sid);else{bury([sid]);runsSet(runsGet().filter(r=>r.sid!==sid))}runPush(true);render();top0()}
+const outBtns=()=>run.fin?'<button class="btn sm" id="home">나가기</button>':'<button class="btn sm danger" id="quit" title="이어 풀지 않고 아예 끝내기">중단하기</button><button class="btn sm" id="home" title="잠깐 나갔다가 나중에 이어 풀기">나가기</button>';
 function go(v){leave(v);view=v;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();top0()}
 document.querySelectorAll('.tabs [data-v]').forEach(t=>t.onclick=e=>{e.preventDefault();const v=t.dataset.v;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);leave(v);view=v;render();top0()});
 addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['study','exam','note','trend','ai','summary'].includes(v)&&v!==view){leave(v);view=v;render();top0()}});
@@ -662,7 +668,7 @@ function mark(x,ok){if(x.dyn){if(ok)delete wdyn[x.id];else wdyn[x.id]=x;LS.set('
 const backLink=()=>run&&run.back&&!run.exam?`<button class="backq" id="backo">← 원래 풀던 문제로 돌아가기 <b>${run.back.i+1} / ${run.back.q.length}</b></button>`:'';
 function goBack(){if(!run||!run.back)return;run=run.back;show();top0()}
 function sbar(){const N=run.q.length;return `${backLink()}<div class="sbar"><b style="font-size:15px">${run.exam?'시험 모드':'학습 모드'}</b><span class="small">${esc(run.title||(run.lb||M.name)+' · '+N+'문항')}${run.exam?'':` · 맞힌 문제 ${nOk()}`}</span>
- <div class="pg"><button class="btn sm" id="home">중단하고 나가기</button><button class="ib nb" id="pv" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b>${run.i+1} / ${N}</b><button class="ib nb" id="nx" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div><div class="prog"><i style="width:${(run.i+1)/N*100}%"></i></div>`}
+ <div class="pg">${outBtns()}<button class="ib nb" id="pv" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b>${run.i+1} / ${N}</b><button class="ib nb" id="nx" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div><div class="prog"><i style="width:${(run.i+1)/N*100}%"></i></div>`}
 function qhead(x){const h=H(x);return `<div class="qh"><b>${run.i+1}번</b><span class="tags">${tags(x)}</span><span class="small">${esc(PROF[x.ch])} 교수님${RTH(PROF[x.ch])}</span>${h[0]?`<span class="seen">${IC.eye}${h[0]}회 풀이</span>`:''}
  <div class="tools"><span class="fzb" role="group" aria-label="글자 크기"><button class="ib fz" data-fz="-1" aria-label="글자 작게" title="글자 작게">가<small>−</small></button><button class="ib fz" data-fz="1" aria-label="글자 크게" title="글자 크게">가<small>+</small></button></span><button class="ib ${bm.has(x.id)?'on':''}" id="bmk" aria-label="북마크" aria-pressed="${bm.has(x.id)}" title="북마크">${IC.bm(bm.has(x.id))}</button><button class="ib ${run.mo||memo[x.id]?'on':''}" id="mmo" aria-label="메모" aria-pressed="${!!run.mo}" title="메모">${IC.memo}</button>${SUMM&&!run.exam?`<button class="ib" id="smgo" aria-label="요약자료(교수님 정리표)" title="요약자료 — 이 문항 교수님 정리표">${IC.book}</button>`:''}${D.ask&&!run.exam?`<button class="ib aib" id="aiexp" aria-label="홍렌AI 해설" title="홍렌AI에게 이 문항 해설 듣기">${IC.ai}<span>AI 해설</span></button>`:''}${run.exam?`<button class="fbtn ${run.flags[x.id]?'on':''}" id="flag" aria-pressed="${!!run.flags[x.id]}">나중에 다시 보기</button>`:''}</div></div>
  ${run.mo?`<div class="memo"><label for="mtx">내 메모 · ${SAVEDTXT()}</label><textarea id="mtx" placeholder="헷갈린 포인트를 적어 두세요">${esc(memo[x.id]||'')}</textarea></div>`:''}`}
@@ -676,7 +682,7 @@ function wireHead(x,again){const b=$('#bmk');if(b)b.onclick=()=>{bm.has(x.id)?bm
  const s=$('#smode');if(s)s.onclick=()=>{run.sm=!run.sm;again()};
  const f=$('#flag');if(f)f.onclick=()=>{run.flags[x.id]=!run.flags[x.id];again()}}
 function navTo(j){run.i=j;(run.exam?examShow:show)();top0()}
-function wireNav(){const bo=$('#backo');if(bo)bo.onclick=goBack;$('#home').onclick=home;
+function wireNav(){const bo=$('#backo');if(bo)bo.onclick=goBack;$('#home').onclick=home;if($('#quit'))$('#quit').onclick=quit;
  const p=$('#pv'),n=$('#nx');if(p)p.onclick=()=>navTo(run.i-1);if(n)n.onclick=()=>navTo(run.i+1)}
 function exFoot(x){return `${x.N&&!x.v&&!(x.pred&&/^(주관식 예상|예상 ·)/.test(x.N))?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.v&&!x.dyn&&x.N&&!x.pred?`<div class="lv">${esc(x.N)}</div>`:''}${x.pred&&x.N&&!/^(주관식 예상|예상 ·)/.test(x.N)?`<div class="note">※ ${esc(x.N)}</div>`:''}${x.ok===false?(x.pred?'<div class="note">※ 미검증: 동기 정리본·교과서 기준 답이며 26 학습부와 대조하지 않았습니다.</div>':(M.answer_basis==='교과서'?'<div class="note">※ 미검증: 복원 답을 그대로 싣지 않고 교과서·일반 의학 지식으로 다시 푼 답입니다. 26 학습부와는 아직 대조하지 않았습니다.</div>':'<div class="note">※ 미검증: 복원 해설 기준 답입니다.</div>')):''}${x.B?`<div class="src">근거: ${esc(x.B)}</div>`:''}${(x.cr||[]).map(r=>`<div class="src">사진: <a class="ln" href="${esc(r.u)}" target="_blank" rel="noopener noreferrer">${esc(r.t)}</a></div>`).join('')}${(x.orig||[]).map(r=>`<div class="og"><a class="btn soft" href="${esc(r.u)}" target="_blank" rel="noopener noreferrer">원본 사진 보기</a><span>${esc(r.t)} · 학과 드라이브 권한이 있는 구글 계정으로 로그인해야 열립니다</span></div>`).join('')}`}
 /* 관련 개념: 요약표에서 이 문항과 같은 개념의 행 + 표에 없는 개념 보충 정리 + 같은 개념 다른 문항 */
@@ -823,7 +829,7 @@ function examShow(){const x=run.q[run.i],a=run.ans[x.id],N=run.q.length;
  keep();
  const P=run.perm[x.id]||[];const nA=run.q.filter(q=>answered(q,run.ans[q.id])).length;const sk=run.strk[x.id]||{};
  app.innerHTML=`<div class="etop"><b style="font-size:16px">${run.mock?'실전':'셀프'}</b><span class="clk" id="clk">${IC.clk}<span>${clockText()}</span></span><span class="small">${esc(run.title||(run.lb||M.name)+' 셀프 시험')} · ${N}문항${run.lim?` · ${run.lim}분`:''}</span>
- <div class="pg" style="margin-left:auto;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px"><button class="btn sm" id="home">중단하고 나가기</button><button class="btn sm pri" id="sub">제출하기</button><button class="ib nb" id="prev" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b style="min-width:64px;text-align:center;font-size:14px">${run.i+1} / ${N}</b><button class="ib nb" id="next" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div>
+ <div class="pg" style="margin-left:auto;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px">${outBtns()}<button class="btn sm pri" id="sub">제출하기</button><button class="ib nb" id="prev" aria-label="이전 문제" ${run.i?'':'disabled'}>${IC.l}</button><b style="min-width:64px;text-align:center;font-size:14px">${run.i+1} / ${N}</b><button class="ib nb" id="next" aria-label="다음 문제" ${run.i+1<N?'':'disabled'}>${IC.r}</button></div></div>
  <div class="ex-wrap"><article class="qv">${qhead(x)}${body(x)}
  ${isS(x)?`<div class="sa"><label for="sa" class="small">답 쓰기 (한글·영어 모두 가능)</label><textarea id="sa" placeholder="답을 적으세요">${esc((a&&a.txt)||'')}</textarea></div>`
  :`${isM(x)?'<div class="mhint">정답을 모두 고르세요 (복수 정답)</div>':''}<div role="${isM(x)?'group':'radiogroup'}" aria-label="선지">${P.map((i,pos)=>`<div class="ch"><button class="opt ${isM(x)?'multi':''} ${mine(a,i)?'sel':''} ${sk[i]?'struck':''}" data-i="${i}" role="${isM(x)?'checkbox':'radio'}" aria-checked="${mine(a,i)}"><i class="dot"></i><b>${CIR[pos]}</b><span>${esc(x.o[i])}</span></button><button class="sk ${sk[i]?'on':''}" data-s="${i}" aria-pressed="${!!sk[i]}" aria-label="${CIR[pos]} 오답 표시">오답</button></div>`).join('')}</div><div class="khint">‘오답’을 누르면 확실히 아닌 선지에 줄을 그어 둘 수 있어요. 채점에는 영향이 없어요.</div>`}
@@ -837,7 +843,7 @@ function examShow(){const x=run.q[run.i],a=run.ans[x.id],N=run.q.length;
  const ta=$('#sa');if(ta)ta.oninput=()=>{run.ans[x.id]={txt:ta.value};saveRun()};
  app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>navTo(+b.dataset.j));
  wireHead(x,examShow);
- $('#home').onclick=home;
+ $('#home').onclick=home;$('#quit').onclick=quit;
  $('#prev').onclick=$('#prev2').onclick=()=>navTo(run.i-1);if($('#next'))$('#next').onclick=()=>navTo(run.i+1);if($('#next2'))$('#next2').onclick=()=>navTo(run.i+1);
  $('#sub').onclick=openSubmit;if($('#sub2'))$('#sub2').onclick=openSubmit}
 function openSubmit(){const left=run.q.map((q,j)=>[q,j]).filter(([q])=>!answered(q,run.ans[q.id]));const fl=run.q.filter(q=>run.flags[q.id]).length;
